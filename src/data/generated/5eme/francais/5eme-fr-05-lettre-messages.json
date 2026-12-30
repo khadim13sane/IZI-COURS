@@ -1,0 +1,483 @@
+{
+  "id": "5eme-fr-05-lettre-messages",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "francais",
+  "numero_chapitre": 5,
+  "titre_chapitre": "La lettre et les messages courts",
+  "duree_heures": 8,
+  "objectifs_pedagogiques": [
+    "Connaître la mise en page d’une lettre familière et d’une lettre de demande simple.",
+    "Adapter le registre de langue et les formules d’appel et de politesse au destinataire.",
+    "Rédiger une lettre de demande claire et argumentée.",
+    "Rédiger un message court (carte postale, SMS, courriel) correct et poli."
+  ],
+  "prerequis": [
+    "Les registres de langue.",
+    "Le vouvoiement et le tutoiement.",
+    "La phrase interrogative et la politesse."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "À qui écrit-on « Monsieur le Directeur » ?",
+      "options": [
+        "À une personne que l’on respecte, dans une lettre officielle",
+        "À un ami très proche",
+        "À un animal",
+        "À soi-même"
+      ],
+      "correctIndex": 0,
+      "explanation": "Cette formule appartient au registre soutenu."
+    },
+    {
+      "question": "Quel pronom emploie-t-on pour écrire poliment à un adulte inconnu ?",
+      "options": [
+        "Vous",
+        "Tu",
+        "Il",
+        "On"
+      ],
+      "correctIndex": 0,
+      "explanation": "On vouvoie un adulte que l’on ne connaît pas bien."
+    },
+    {
+      "question": "Où place-t-on d’ordinaire la date dans une lettre ?",
+      "options": [
+        "En haut à droite",
+        "En bas à gauche",
+        "Au milieu du texte",
+        "Au verso"
+      ],
+      "correctIndex": 0,
+      "explanation": "Lieu et date sont en haut à droite."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Présenter une lettre",
+      "introduction": [
+        "Awa, élève à Dakar, veut demander au principal l'autorisation de créer un club de lecture, et le même soir elle écrit à son oncle de Touba pour lui raconter sa journée. Les deux lettres n'ont ni le même ton ni la même présentation : le destinataire change tout."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "La disposition d'une lettre",
+          "contenu": [
+            "Toute lettre obéit à une disposition précise, qui permet d'identifier d'un coup d'œil qui écrit, à qui, d'où et quand. En haut à gauche, on place les **coordonnées de l'expéditeur** (nom, adresse). En haut à droite, on place le **lieu et la date**. Dans une lettre officielle, on ajoute le **destinataire** sous la date et l'**objet** de la lettre.",
+            "Viennent ensuite la **formule d'appel** (« Monsieur le Principal, »), le **corps de la lettre** organisé en paragraphes, la **formule de politesse** et la **signature**. On saute une ligne entre chaque bloc pour aérer le texte. La signature est manuscrite, avec le prénom et le nom, et ne se rédige jamais en capitales ni avec un surnom dans une lettre officielle."
+          ],
+          "tableau": {
+            "titre": "Lettre familière et lettre de demande",
+            "headers": [
+              "Élément",
+              "Lettre familière",
+              "Lettre de demande simple"
+            ],
+            "rows": [
+              [
+                "Formule d’appel",
+                "Cher oncle, / Chère Awa,",
+                "Monsieur le Principal, / Madame la Directrice,"
+              ],
+              [
+                "Registre",
+                "Courant ou familier soigné",
+                "Courant à soutenu, vouvoiement"
+              ],
+              [
+                "Objet",
+                "Pas d’objet",
+                "Objet indiqué en haut"
+              ],
+              [
+                "Formule de congé",
+                "Je t’embrasse fort. / À très bientôt.",
+                "Je vous prie d’agréer, Monsieur, mes salutations respectueuses."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Adapter le registre au destinataire",
+          "contenu": [
+            "Avant d'écrire, pose-toi deux questions : **à qui** j'écris, et **pourquoi**. À un proche, on peut tutoyer, employer des expressions affectueuses et un registre familier soigné. À une personne que l'on respecte ou qui détient une autorité (principal, directrice, maire), on **vouvoie**, on emploie un registre courant à soutenu et on évite toute familiarité.",
+            "Le choix du registre se voit aussi dans les formules : « Je t'embrasse fort » à une tante, « Je vous prie d'agréer, Madame, l'expression de mes salutations distinguées » à une directrice. Les formules de politesse doivent correspondre à la formule d'appel : « Monsieur le Principal » appelle « Je vous prie d'agréer, Monsieur le Principal, mes salutations respectueuses »."
+          ],
+          "attention": "Méthode et pièges fréquents : dans une lettre officielle, ne tutoie jamais le destinataire, n'emploie pas d'abréviations de SMS (« slt », « pr », « svp ») et n'oublie ni la date ni la signature. Ne commence pas par « Je » dans la formule d'appel. Enfin, la formule de politesse doit reprendre le titre de l'appel (Monsieur, Madame)."
+        }
+      ],
+      "schema_ids": [
+        "5e-fr-05-lettre"
+      ]
+    },
+    {
+      "titre": "La lettre de demande",
+      "introduction": [
+        "Une lettre de demande vise un résultat : obtenir une autorisation, une inscription, un prêt de salle. Pour convaincre, elle doit être claire, polie et complète."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Structurer la demande",
+          "contenu": [
+            "On précise l'**objet de la demande** dès le premier paragraphe, sans longs détours : « Je me permets de vous demander l'autorisation d'organiser un club de lecture le mercredi après-midi. » Le deuxième paragraphe donne les **raisons** ou les informations utiles (classe, dates, nombre d'élèves, lieu). Le troisième paragraphe **remercie** et annonce que l'on attend une réponse.",
+            "On emploie des tournures polies : « Je me permets de... », « Serait-il possible de... ? », « Je vous serais reconnaissant de bien vouloir... ». On évite les ordres (« Donnez-moi... ») et les excès de flatterie. Une demande qui explique clairement ce que l'on veut et pourquoi a plus de chances d'être acceptée."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Un exemple de lettre",
+          "contenu": [
+            "Exemple : « Awa Diop, élève de 5ème B, Collège de Thiès, Thiès, le 12 mars. Monsieur le Principal, Je me permets de vous demander l'autorisation de créer un club de lecture dans la salle de documentation, le mercredi de 15 h à 16 h. Une vingtaine de camarades de ma classe sont intéressés ; nous lirons des livres empruntés à la bibliothèque et nous en parlerons. Je vous remercie de l'attention que vous porterez à ma demande. Je vous prie d'agréer, Monsieur le Principal, mes salutations respectueuses. Awa Diop. »",
+            "On y trouve l'objet de la demande dans la première phrase, des informations précises (lieu, jour, horaire, nombre d'élèves), un remerciement et une formule de politesse qui reprend l'appel. La lettre reste courte : une demande efficace tient en trois paragraphes."
+          ],
+          "methode": {
+            "titre": "Écrire une lettre de demande",
+            "etapes": [
+              "Placer expéditeur, lieu et date, destinataire, objet.",
+              "Écrire la formule d’appel adaptée au destinataire.",
+              "Énoncer la demande puis les raisons en deux paragraphes courts.",
+              "Remercier, écrire la formule de politesse et signer."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Carte postale et messages courts",
+      "introduction": [
+        "Une carte postale, un SMS ou un courriel doit rester bref tout en contenant l'essentiel. Même un message court respecte la politesse et l'orthographe."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "La carte postale",
+          "contenu": [
+            "Sur une carte postale, le texte est limité : on écrit **trois à cinq phrases**. On indique le lieu où l'on se trouve, une ou deux **impressions** (le temps, une visite, un repas), puis une marque d'affection. On date la carte, on écrit à la main et on adresse la carte sur la partie droite.",
+            "Exemple : « Saint-Louis, le 14 août. Chère Mariama, nous voici à Saint-Louis ! Le pont Faidherbe est magnifique au coucher du soleil et les pirogues de Guet Ndar sont toutes colorées. Je pense bien à toi. Je t'embrasse. Fatou. » Le texte est court, chaleureux, daté et signé."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "SMS et courriel",
+          "contenu": [
+            "Un **SMS** ou un **courriel** adressé à un professeur ou à un adulte garde une orthographe correcte, une salutation et une formule de politesse. On se présente (nom, classe), on donne l'information ou la demande en une ou deux phrases, on remercie. Dans un courriel, on indique un **objet** clair.",
+            "Exemple de SMS correct à un enseignant : « Bonjour Monsieur Ndiaye, je suis Oumar Diop (5e B). Je suis malade aujourd'hui et serai absent au cours de français. Je rattraperai la leçon dès mon retour. Merci, bonne journée. » Il contient une salutation, une présentation, une information, une promesse et un remerciement. Entre amis, on peut être plus libre, mais jamais illisible."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Corriger un message",
+              "enonce": "Réécris dans un registre correct : « slt m. diop, jsui malade, pas dcours, bne journé »",
+              "etapes": [
+                "On rétablit une salutation et une présentation : « Bonjour Monsieur Diop, je suis Aminata, de la 5e A. »",
+                "On écrit les mots en entier avec une formule de politesse : « Je suis malade et serai absente, merci. »"
+              ],
+              "conclusion": "Bonjour Monsieur Diop, je suis Aminata, de la 5e A. Je suis malade et serai absente aujourd'hui. Merci, bonne journée."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Remettre dans l'ordre",
+      "enonce": "Remets dans l'ordre les éléments d'une lettre : signature ; formule d'appel ; lieu et date ; corps de la lettre ; formule de politesse ; expéditeur.",
+      "corrige_etapes": [
+        "Ordre : expéditeur (en haut à gauche) ; lieu et date (en haut à droite) ; formule d'appel ; corps de la lettre ; formule de politesse ; signature.",
+        "Dans une lettre officielle, on ajoute le destinataire et l'objet entre la date et l'appel.",
+        "On saute une ligne entre chaque bloc."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Choisir la formule",
+      "enonce": "Associe chaque destinataire à une formule d'appel : a) ta tante Mame ; b) le maire de ta commune ; c) ta directrice d'école. Propose aussi une formule de congé pour b).",
+      "corrige_etapes": [
+        "a) « Chère tante, » : lettre familière.",
+        "b) « Monsieur le Maire, » et c) « Madame la Directrice, » : lettres officielles.",
+        "Formule de congé pour b) : « Je vous prie d'agréer, Monsieur le Maire, mes salutations respectueuses. »"
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Repérer les fautes de registre",
+      "enonce": "Dans une lettre au principal, relève ce qui est incorrect : « Salut m'sieur, tu peux nous prêter la salle ? Merci d'avance, bisous. »",
+      "corrige_etapes": [
+        "« Salut m'sieur » est trop familier ; il faut « Monsieur le Principal, ».",
+        "Le tutoiement « tu peux » est inapproprié ; on vouvoie : « pourriez-vous ».",
+        "« Merci d'avance, bisous » ne convient pas ; on écrit « Je vous prie d'agréer, Monsieur le Principal, mes salutations respectueuses »."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Rédiger l'objet de la demande",
+      "enonce": "Rédige la phrase d'ouverture d'une lettre qui demande au maire de Kaolack le prêt d'une salle pour une exposition de classe le 20 juin.",
+      "corrige_etapes": [
+        "Exemple : « Monsieur le Maire, je me permets de vous demander le prêt de la salle municipale le 20 juin pour une exposition de travaux d'élèves. »",
+        "L'objet de la demande est donné dès la première phrase : prêt de salle, date et motif.",
+        "La tournure « je me permets de » et le vouvoiement garantissent la politesse."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Écrire une carte postale",
+      "enonce": "Écris une carte postale de quatre phrases envoyée de Touba à une amie, avec la date, une impression et une formule d'affection.",
+      "corrige_etapes": [
+        "Exemple : « Touba, le 5 juillet. Chère Mariama, me voici à Touba pour les vacances ; la grande mosquée est impressionnante au lever du jour. Nous mangeons du thiéboudienne chez ma tante. Je pense à toi. Je t'embrasse. Fatou. »",
+        "Le texte contient la date, des impressions précises, un trait de vie quotidienne et une formule d'affection.",
+        "Il reste court (quatre phrases) et est signé."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Écrire une lettre de demande",
+      "enonce": "Sujet : tu es élève de 5ème au collège de Thiès. Écris au principal pour demander l'autorisation d'organiser une collecte de livres pour la bibliothèque, un samedi matin. Respecte la mise en page, le vouvoiement et la formule de politesse, en 10 à 12 lignes.",
+      "corrige_etapes": [
+        "La lettre comporte expéditeur, lieu et date, destinataire, objet, formule d'appel (Monsieur le Principal,), corps, politesse et signature.",
+        "La première phrase annonce la demande ; le deuxième paragraphe donne les raisons (enrichir la bibliothèque) et les modalités (samedi matin, élèves volontaires) ; le dernier paragraphe remercie.",
+        "Le vouvoiement est maintenu partout, sans abréviation, avec une formule finale reprenant « Monsieur le Principal »."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Le lieu et la date se placent :",
+      "options": [
+        "En haut à droite",
+        "En bas à gauche",
+        "Au verso",
+        "Dans le corps de la lettre"
+      ],
+      "correctIndex": 0,
+      "explanation": "C'est la disposition habituelle."
+    },
+    {
+      "question": "La formule d'appel d'une lettre au principal est :",
+      "options": [
+        "Monsieur le Principal,",
+        "Salut !",
+        "Coucou,",
+        "Cher ami,"
+      ],
+      "correctIndex": 0,
+      "explanation": "On emploie un titre respectueux."
+    },
+    {
+      "question": "Dans une lettre officielle, on :",
+      "options": [
+        "Vouvoie le destinataire",
+        "Tutoie le destinataire",
+        "Écrit en abrégé",
+        "N'écrit pas de date"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le vouvoiement est de rigueur."
+    },
+    {
+      "question": "L'objet de la demande se précise :",
+      "options": [
+        "Dès le premier paragraphe",
+        "À la fin seulement",
+        "Jamais",
+        "Dans la signature"
+      ],
+      "correctIndex": 0,
+      "explanation": "On va droit au but."
+    },
+    {
+      "question": "Une formule de politesse correcte est :",
+      "options": [
+        "Je vous prie d'agréer, Monsieur, mes salutations respectueuses.",
+        "Bisous",
+        "À plus",
+        "Ciao"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle convient à une lettre officielle."
+    },
+    {
+      "question": "La signature se place :",
+      "options": [
+        "En bas de la lettre",
+        "En haut de la lettre",
+        "Avant l'objet",
+        "Avant la date"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle clôt la lettre."
+    },
+    {
+      "question": "Un SMS à un professeur contient :",
+      "options": [
+        "Une salutation et une formule de politesse",
+        "Des abréviations seulement",
+        "Aucun nom",
+        "Des insultes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il reste correct et poli."
+    },
+    {
+      "question": "Une carte postale compte environ :",
+      "options": [
+        "Trois à cinq phrases",
+        "Cent phrases",
+        "Une page entière",
+        "Un seul mot"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle reste brève."
+    },
+    {
+      "question": "Dans une lettre familière, on peut :",
+      "options": [
+        "Tutoyer",
+        "Ne jamais saluer",
+        "Supprimer la date",
+        "Écrire en majuscules"
+      ],
+      "correctIndex": 0,
+      "explanation": "On écrit à un proche."
+    },
+    {
+      "question": "Les abréviations de SMS dans une lettre officielle sont :",
+      "options": [
+        "À éviter",
+        "Obligatoires",
+        "Recommandées",
+        "Sans importance"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elles sont incorrectes dans une lettre officielle."
+    },
+    {
+      "question": "La formule de politesse doit :",
+      "options": [
+        "Reprendre le titre de l'appel",
+        "Être choisie au hasard",
+        "Être absente",
+        "Être en abrégé"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle doit correspondre à la formule d'appel."
+    }
+  ],
+  "fiche_memo": [
+    "Lettre : expéditeur, lieu et date, destinataire, objet, appel, corps, politesse, signature.",
+    "Adapter le registre : tutoiement possible à un proche, vouvoiement obligatoire à une autorité.",
+    "Lettre de demande : objet dès le premier paragraphe, raisons, remerciements.",
+    "La formule de politesse reprend le titre de l'appel.",
+    "Carte postale : trois à cinq phrases, lieu, impressions, affection.",
+    "SMS à un adulte : salutation, présentation, information, politesse."
+  ],
+  "lexique": [
+    {
+      "terme": "Expéditeur",
+      "definition": "Personne qui écrit et envoie la lettre."
+    },
+    {
+      "terme": "Destinataire",
+      "definition": "Personne à qui la lettre est adressée."
+    },
+    {
+      "terme": "Formule d’appel",
+      "definition": "Mots qui ouvrent la lettre : « Monsieur le Principal, »."
+    },
+    {
+      "terme": "Formule de politesse",
+      "definition": "Phrase de congé qui termine la lettre."
+    },
+    {
+      "terme": "Objet",
+      "definition": "Résumé du sujet de la lettre en quelques mots."
+    },
+    {
+      "terme": "Registre",
+      "definition": "Niveau de langue : familier, courant ou soutenu."
+    },
+    {
+      "terme": "Courriel",
+      "definition": "Message écrit envoyé par voie électronique."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Mise en page",
+      "front": "Où place-t-on lieu et date ?",
+      "back": "En haut à droite de la lettre."
+    },
+    {
+      "tag": "Règle",
+      "front": "Tutoie-t-on le principal ?",
+      "back": "Non : on vouvoie et on emploie un registre soutenu."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Que contient une lettre de demande ?",
+      "back": "Objet, raisons, remerciements, politesse, signature."
+    },
+    {
+      "tag": "Formule",
+      "front": "Une formule de congé officielle ?",
+      "back": "Je vous prie d'agréer, Monsieur, mes salutations respectueuses."
+    },
+    {
+      "tag": "Carte postale",
+      "front": "Combien de phrases ?",
+      "back": "Trois à cinq, avec lieu, impressions et affection."
+    },
+    {
+      "tag": "SMS",
+      "front": "Que faut-il dans un SMS à un professeur ?",
+      "back": "Salutation, présentation, information, remerciement, orthographe correcte."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Lecture et expression",
+  "resume_court": "Connaître la mise en page d’une lettre familière et d’une lettre de demande, adapter le registre et les formules au destinataire, rédiger une carte postale et un message court clair, complet et poli.",
+  "schemas": [
+    {
+      "id": "5e-fr-05-lettre",
+      "titre": "La mise en page d'une lettre et le choix du registre",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Mise en page d'une lettre : lieu et date, expéditeur, destinataire, objet, formule d'appel, corps, formule de politesse, signature\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"190\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La mise en page d’une lettre</text>\n  <rect x=\"30\" y=\"36\" width=\"330\" height=\"284\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"40\" y=\"46\" width=\"130\" height=\"40\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"105\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Expéditeur</text><text x=\"105\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">nom, adresse</text>\n  <rect x=\"220\" y=\"46\" width=\"130\" height=\"40\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"285\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Lieu et date</text><text x=\"285\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Dakar, le 12 mars</text>\n  <rect x=\"220\" y=\"94\" width=\"130\" height=\"36\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"285\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Destinataire</text><text x=\"285\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">(lettre officielle)</text>\n  <rect x=\"40\" y=\"140\" width=\"310\" height=\"26\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"195\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Objet : demande d’autorisation</text>\n  <rect x=\"40\" y=\"174\" width=\"150\" height=\"26\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"115\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Formule d’appel</text>\n  <rect x=\"40\" y=\"208\" width=\"310\" height=\"56\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"195\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Corps de la lettre</text><text x=\"195\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">paragraphes : objet, raisons, remerciements</text>\n  <rect x=\"40\" y=\"272\" width=\"200\" height=\"26\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"140\" y=\"290\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Formule de politesse</text>\n  <rect x=\"250\" y=\"272\" width=\"100\" height=\"38\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"300\" y=\"296\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Signature</text>\n  <rect x=\"390\" y=\"40\" width=\"310\" height=\"130\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"545\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Lettre familière</text><text x=\"545\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Cher oncle, / Chère Awa,</text><text x=\"545\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">registre courant ou familier soigné</text><text x=\"545\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">tutoiement possible</text><text x=\"545\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">Je t’embrasse fort.</text>\n  <rect x=\"390\" y=\"184\" width=\"310\" height=\"136\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"545\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Lettre de demande</text><text x=\"545\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Monsieur le Principal,</text><text x=\"545\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">vouvoiement, registre soutenu</text><text x=\"545\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">objet précisé dès le début</text><text x=\"545\" y=\"296\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">Je vous prie d’agréer, Monsieur,</text><text x=\"545\" y=\"310\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">mes salutations respectueuses.</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Blocs de la lettre : expéditeur, lieu et date, destinataire, objet, appel, corps, politesse, signature."
+        },
+        {
+          "num": 2,
+          "label": "Lettre familière : tutoiement, registre courant ou familier soigné."
+        },
+        {
+          "num": 3,
+          "label": "Lettre de demande : vouvoiement, objet clair, formule de politesse respectueuse."
+        }
+      ]
+    }
+  ]
+}

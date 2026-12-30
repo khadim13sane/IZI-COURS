@@ -1,0 +1,534 @@
+{
+  "id": "5eme-fr-11-ecrire-sans-fautes",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "francais",
+  "numero_chapitre": 11,
+  "titre_chapitre": "Écrire sans fautes : accords particuliers et homophones",
+  "duree_heures": 10,
+  "objectifs_pedagogiques": [
+    "Accorder le participe passé employé avec être et avec avoir.",
+    "Former le pluriel des noms en -ou, -al et -ail.",
+    "Accorder correctement les adjectifs de couleur.",
+    "Distinguer les homophones ces/ses, ce/se, leur/leurs, quel/qu’elle."
+  ],
+  "prerequis": [
+    "Le sujet, le COD et le participe passé.",
+    "Les accords en genre et en nombre.",
+    "Les auxiliaires être et avoir."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Dans « Elles sont parties », le participe est accordé avec :",
+      "options": [
+        "Le sujet",
+        "Le COD",
+        "Le complément du nom",
+        "Rien"
+      ],
+      "correctIndex": 0,
+      "explanation": "Avec être, on accorde avec le sujet."
+    },
+    {
+      "question": "Le pluriel de « cheval » est :",
+      "options": [
+        "Chevaux",
+        "Chevals",
+        "Chevaus",
+        "Chevalx"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les noms en -al font -aux."
+    },
+    {
+      "question": "Quel mot s’écrit « ces » ?",
+      "options": [
+        "Ces enfants (ceux-là)",
+        "Ses sacs (ceux de lui)",
+        "Les deux",
+        "Aucun"
+      ],
+      "correctIndex": 0,
+      "explanation": "« Ces » est un démonstratif."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Accorder le participe passé",
+      "introduction": [
+        "« Les mangues que Fatou a cueillies sont mûres. » Pourquoi « cueillies » prend-il un -s et un -e, alors que « a cueilli » ne s'accorde jamais avec Fatou ? La réponse tient à deux règles que l'on peut appliquer en deux gestes."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Avec l'auxiliaire être",
+          "contenu": [
+            "Employé avec **être**, le participe passé s'accorde **toujours** en genre et en nombre avec le **sujet** : « Les filles sont **arrivées** tôt », « Le bateau est **parti** », « Aminata est **tombée** ». Cette règle vaut pour les verbes de mouvement conjugués avec être (aller, venir, partir, arriver, tomber, rester, naître...) et pour les verbes pronominaux, avec une nuance.",
+            "À la **voix passive**, le participe s'accorde aussi avec le sujet : « La fête est organisée par les élèves. » Pour vérifier, on identifie le sujet puis on accorde : « Les mangues sont **cueillies** par les enfants » (féminin pluriel, comme « les mangues »)."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Avec l'auxiliaire avoir",
+          "contenu": [
+            "Employé avec **avoir**, le participe passé **ne s'accorde jamais avec le sujet**. Il s'accorde seulement avec le **COD**, et **uniquement si celui-ci est placé avant le verbe**. Test : on cherche le COD avec « quoi ? » ou « qui ? », puis on regarde sa place. « J'ai lu ces lettres » : le COD « ces lettres » est après le verbe, donc « lu » est invariable. « Les lettres que j'ai **lues** » : le COD « que » (= les lettres) est avant, donc on accorde au féminin pluriel.",
+            "Le COD placé avant peut être un **pronom** (le, la, les, l', que, en général) : « Je les ai **vus**. », « La mangue que j'ai **mangée** était sucrée. » Si le COD est le pronom « en », le participe reste invariable : « Des mangues ? J'en ai **mangé**. » Sans COD (verbe intransitif), le participe avec avoir est invariable : « Ils ont **dormi**. »"
+          ],
+          "attention": "Méthode et pièges fréquents : avec « avoir », ne t'occupe jamais du sujet : cherche le COD, puis sa place. Avec « être », accorde toujours avec le sujet. N'accorde pas le participe avec « en » ni avec un COI (« Je leur ai parlé »). Enfin, vérifie le participe à l'oral en le remplaçant par un verbe du 3e groupe : « prise » (féminin) ou « pris » (masculin) révèle l'accord.",
+          "tableau": {
+            "titre": "Accord du participe passé",
+            "headers": [
+              "Auxiliaire",
+              "Règle",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Être",
+                "Accord avec le sujet",
+                "Les filles sont arrivées."
+              ],
+              [
+                "Avoir, COD après",
+                "Pas d’accord",
+                "J’ai lu ces lettres."
+              ],
+              [
+                "Avoir, COD avant",
+                "Accord avec le COD",
+                "Les lettres que j’ai lues."
+              ],
+              [
+                "Avoir, pas de COD",
+                "Pas d’accord",
+                "Ils ont dormi."
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "5e-fr-11-orthographe"
+      ]
+    },
+    {
+      "titre": "Accords particuliers : pluriels et couleurs",
+      "introduction": [
+        "Certains mots ne suivent pas la règle générale du pluriel ou de l'accord. Il faut connaître les cas fréquents et leurs exceptions."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Pluriels en -ou, -al, -ail",
+          "contenu": [
+            "Les noms en **-ou** prennent un **-s** au pluriel (un trou, des trous ; un clou, des clous), sauf sept exceptions qui prennent **-x** : **bijou, caillou, chou, genou, hibou, joujou, pou** (des bijoux, des cailloux...). Les noms en **-al** font **-aux** (un cheval, des chevaux ; un journal, des journaux), sauf **bal, carnaval, chacal, festival, régal, récital**, qui prennent -s.",
+            "Les noms en **-ail** prennent un **-s** (un détail, des détails ; un portail, des portails), sauf quelques-uns qui font **-aux** : **travail, vitrail, corail, émail, soupirail, bail, vantail** (des travaux, des vitraux). Le mot « ail » fait « ails » ou « aulx ». À Dakar, on dit « des festivals de musique », mais « des chevaux » à la ferme : l'exception se retient par cœur."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Les adjectifs de couleur",
+          "contenu": [
+            "Un **adjectif de couleur simple** s'accorde avec le nom : « des robes **bleues**, des boubous **blancs** ». Il reste **invariable** lorsqu'il vient d'un **nom** de fruit, de fleur, de pierre ou de matière : « des yeux **marron** », « des rideaux **orange** », « des robes **turquoise** ». Il reste aussi invariable quand il est **composé** de deux mots : « des yeux **bleu clair** », « des feuilles **vert foncé** ».",
+            "Quelques noms de couleur ont pris le statut d'adjectifs et **s'accordent** : **rose, mauve, pourpre, écarlate, fauve** : « des fleurs **roses** », « des joues **écarlates** ». Pour décider, on se demande : le mot est-il un adjectif seul (bleu, vert, noir) ? un nom de fruit ou de fleur (orange, marron) ? un composé (bleu clair) ? L'orthographe suit ces trois réponses."
+          ],
+          "tableau": {
+            "titre": "Accord des adjectifs de couleur",
+            "headers": [
+              "Cas",
+              "Règle",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Adjectif simple",
+                "S’accorde",
+                "des robes bleues"
+              ],
+              [
+                "Nom de fruit, fleur, pierre",
+                "Invariable",
+                "des yeux marron, des rideaux orange"
+              ],
+              [
+                "Couleur composée",
+                "Invariable",
+                "des yeux bleu clair"
+              ],
+              [
+                "Rose, mauve, pourpre, écarlate",
+                "S’accordent",
+                "des fleurs roses"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Les homophones grammaticaux",
+      "introduction": [
+        "Deux mots qui se prononcent de la même façon mais ne s'écrivent pas pareil sont des homophones. En orthographe grammaticale, un remplacement simple suffit à choisir la bonne forme."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Ces / ses, ce / se",
+          "contenu": [
+            "**Ces** est un déterminant démonstratif (pluriel de ce, cette) : « Regarde **ces** nuages. » On peut le remplacer par « ceux-là ». **Ses** est un déterminant possessif : « Il range **ses** cahiers. » On le remplace par « mes » ou « les siens ». **Ce** est un déterminant démonstratif devant un nom (ou le pronom de « c'est ») : « **Ce** conte est beau. » **Se** est un pronom devant un verbe pronominal : « Il **se** lève. »",
+            "Astuce : pour « ce » et « se », mets la phrase à une autre personne. Si « se » devient « me » ou « te » (« je me lève »), on écrit **se**. Pour « ces » et « ses », remplace par « mes » : « Il range mes cahiers » est possible, donc **ses**. « Regarde mes nuages » n'a pas de sens : donc **ces**."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Leur / leurs, quel / qu'elle",
+          "contenu": [
+            "**Leur**, pronom personnel, se place devant un **verbe** et reste **invariable** : « Je **leur** parle. » **Leur(s)**, déterminant possessif, se place devant un **nom** et s'accorde : « Ils prennent **leurs** sacs. » Test : on remplace « leur » par « lui » ; si c'est possible, c'est un pronom invariable.",
+            "**Quel(le)(s)** est un déterminant interrogatif ou exclamatif qui s'accorde avec le nom : « **Quelle** joie ! » **Qu'elle** est la contraction de « que » et « elle » : « Je crois **qu'elle** vient. » Test : on remplace « elle » par « il » : « je crois qu'il vient » est possible, donc **qu'elle**. « **Quels** livres choisis-tu ? » : on ne peut pas dire « qu'ils livres »."
+          ],
+          "tableau": {
+            "titre": "Homophones clés",
+            "headers": [
+              "Homophones",
+              "Astuce de vérification",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "ces / ses",
+                "ses = mes ; ces = ceux-là",
+                "Il range ses cahiers. Regarde ces nuages."
+              ],
+              [
+                "ce / se",
+                "se devient me, te : verbe pronominal",
+                "Ce conte est beau. Il se lève."
+              ],
+              [
+                "leur / leurs",
+                "leur + verbe : invariable ; leur(s) + nom : accord",
+                "Je leur parle. Ils prennent leurs sacs."
+              ],
+              [
+                "quelle / qu’elle",
+                "qu’elle = qu’il",
+                "Quelle joie ! Je crois qu’elle vient."
+              ]
+            ]
+          },
+          "exemples_resolus": [
+            {
+              "titre": "Choisir la bonne forme",
+              "enonce": "Complète : « (Ces/Ses) enfants ont perdu (leur/leurs) cahiers ; je (leur/leurs) rends (ces/ses) affaires. »",
+              "etapes": [
+                "« Ces enfants » : démonstratif (ceux-là) ; « leurs cahiers » : déterminant devant un nom pluriel.",
+                "« je leur rends » : pronom devant un verbe, invariable ; « ses affaires » : celles de chaque enfant, donc possessif."
+              ],
+              "conclusion": "Ces enfants ont perdu leurs cahiers ; je leur rends ses affaires."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Participe avec être",
+      "enonce": "Accorde le participe passé : a) Les filles sont (arriver) tôt. b) Awa est (tomber) dans la cour. c) Les bateaux sont (partir) à l'aube.",
+      "corrige_etapes": [
+        "a) Les filles sont arrivées : accord avec « les filles » (féminin pluriel).",
+        "b) Awa est tombée : accord avec le sujet féminin singulier.",
+        "c) Les bateaux sont partis : accord avec le sujet masculin pluriel."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Participe avec avoir",
+      "enonce": "Accorde si nécessaire : a) Les mangues que Fatou a (cueillir) sont mûres. b) Fatou a (cueillir) des mangues. c) Je les ai (voir) hier.",
+      "corrige_etapes": [
+        "a) cueillies : le COD « que » (= les mangues, féminin pluriel) est placé avant le verbe.",
+        "b) cueilli : le COD « des mangues » est placé après le verbe, donc pas d'accord.",
+        "c) vus ou vues : le COD « les » est avant le verbe, on accorde selon la personne ou la chose reprise."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Pluriels et couleurs",
+      "enonce": "Mets au pluriel : a) un bijou ; un festival ; un travail. b) Des yeux (marron) ; des robes (bleu) ; des robes (bleu clair).",
+      "corrige_etapes": [
+        "a) des bijoux (exception en -ou) ; des festivals (exception en -al) ; des travaux (exception en -ail).",
+        "b) des yeux marron : nom de fruit, invariable ; des robes bleues : adjectif simple, accord.",
+        "c) des robes bleu clair : couleur composée, invariable."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Homophones",
+      "enonce": "Complète par ces/ses, ce/se, leur/leurs, quelle/qu'elle : a) Il range (…) cahiers. b) (…) conte est beau. c) Je (…) parle. d) (…) joie ! e) Je pense (…) viendra.",
+      "corrige_etapes": [
+        "a) ses cahiers (mes cahiers) ; b) ce conte (devant un nom).",
+        "c) leur (pronom, invariable devant un verbe) ; d) quelle joie (déterminant exclamatif).",
+        "e) qu'elle viendra (qu'il viendra est possible)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Corriger un paragraphe",
+      "enonce": "Corrige les fautes : « Les élèves ont rangés leur cahier. Ils ce sont levé et ont pris ses sacs. »",
+      "corrige_etapes": [
+        "« ont rangé » : le COD « leurs cahiers » est après le verbe, donc invariable ; « leurs cahiers » avec accord.",
+        "« Ils se sont levés » : « se » pronom, participe accordé avec le sujet ; « leurs sacs » (ils prennent leurs sacs).",
+        "Version corrigée : « Les élèves ont rangé leurs cahiers. Ils se sont levés et ont pris leurs sacs. »"
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Dictée préparée",
+      "enonce": "Écris sous la dictée, puis justifie les accords soulignés : « Les pêcheurs sont rentrés à Saint-Louis. Les poissons qu'ils ont pêchés brillaient comme des bijoux argentés. Leurs filets, qu'ils avaient réparés, séchaient au soleil. »",
+      "corrige_etapes": [
+        "« sont rentrés » : être, accord avec le sujet « les pêcheurs » (masculin pluriel).",
+        "« pêchés » : COD « que » (= les poissons) placé avant, accord au masculin pluriel ; « réparés » : COD « que » (= les filets) placé avant.",
+        "« bijoux » : exception en -ou ; « leurs filets » : déterminant devant un nom, accord au pluriel ; « argentés » : adjectif accordé avec « bijoux »."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Avec être, le participe s'accorde avec :",
+      "options": [
+        "Le sujet",
+        "Le COD",
+        "Le verbe",
+        "L'adverbe"
+      ],
+      "correctIndex": 0,
+      "explanation": "C'est la règle générale."
+    },
+    {
+      "question": "Avec avoir, le participe s'accorde avec :",
+      "options": [
+        "Le COD placé avant le verbe",
+        "Le sujet",
+        "Le COI",
+        "Rien jamais"
+      ],
+      "correctIndex": 0,
+      "explanation": "Si le COD est avant."
+    },
+    {
+      "question": "« J'ai lu ces lettres » : « lu » est :",
+      "options": [
+        "Invariable",
+        "Au féminin pluriel",
+        "Au masculin pluriel",
+        "Au féminin singulier"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le COD est après le verbe."
+    },
+    {
+      "question": "Pluriel de « bijou » :",
+      "options": [
+        "Bijoux",
+        "Bijous",
+        "Bijouxs",
+        "Bijouss"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exception en -ou."
+    },
+    {
+      "question": "Pluriel de « festival » :",
+      "options": [
+        "Festivals",
+        "Festivaux",
+        "Festivales",
+        "Festivauxs"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exception en -al."
+    },
+    {
+      "question": "Pluriel de « travail » :",
+      "options": [
+        "Travaux",
+        "Travails",
+        "Travales",
+        "Travaus"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exception en -ail."
+    },
+    {
+      "question": "Des yeux « marron » est :",
+      "options": [
+        "Invariable",
+        "Marrons",
+        "Marronnes",
+        "Marronnés"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nom de fruit utilisé comme couleur."
+    },
+    {
+      "question": "« Ses » se remplace par :",
+      "options": [
+        "Mes",
+        "Ceux-là",
+        "Que",
+        "Se"
+      ],
+      "correctIndex": 0,
+      "explanation": "C'est un possessif."
+    },
+    {
+      "question": "« Se » est :",
+      "options": [
+        "Un pronom devant un verbe pronominal",
+        "Un déterminant",
+        "Un adjectif",
+        "Un nom"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il se lève."
+    },
+    {
+      "question": "« Leur » est invariable :",
+      "options": [
+        "Devant un verbe",
+        "Devant un nom pluriel",
+        "Jamais",
+        "Toujours devant un nom"
+      ],
+      "correctIndex": 0,
+      "explanation": "Je leur parle."
+    },
+    {
+      "question": "« Qu'elle » équivaut à :",
+      "options": [
+        "Que elle",
+        "Quel",
+        "Quelle",
+        "Quelles"
+      ],
+      "correctIndex": 0,
+      "explanation": "On peut dire « qu'il »."
+    }
+  ],
+  "fiche_memo": [
+    "Être : accord avec le sujet ; avoir : accord avec le COD placé avant, sinon invariable.",
+    "Noms en -ou : -s sauf bijou, caillou, chou, genou, hibou, joujou, pou.",
+    "Noms en -al : -aux sauf bal, carnaval, chacal, festival, régal, récital.",
+    "Noms en -ail : -s sauf travail, vitrail, corail, émail.",
+    "Couleurs : adjectif simple s'accorde ; nom de fruit et composé : invariables ; rose, mauve, pourpre, écarlate : accord.",
+    "Homophones : remplacer pour vérifier (ses/mes, se/me, qu'elle/qu'il, leur/lui)."
+  ],
+  "lexique": [
+    {
+      "terme": "Participe passé",
+      "definition": "Forme du verbe employée avec un auxiliaire."
+    },
+    {
+      "terme": "COD",
+      "definition": "Complément d’objet direct du verbe."
+    },
+    {
+      "terme": "Homophones",
+      "definition": "Mots qui se prononcent de la même façon et s’écrivent autrement."
+    },
+    {
+      "terme": "Adjectif de couleur",
+      "definition": "Adjectif qui indique la couleur."
+    },
+    {
+      "terme": "Invariable",
+      "definition": "Qui ne change pas de forme."
+    },
+    {
+      "terme": "Pronom personnel",
+      "definition": "Pronom qui remplace une personne ou une chose."
+    },
+    {
+      "terme": "Déterminant possessif",
+      "definition": "Déterminant qui indique la possession : mon, leur."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Règle",
+      "front": "Participe avec être ?",
+      "back": "Accord avec le sujet."
+    },
+    {
+      "tag": "Règle",
+      "front": "Participe avec avoir ?",
+      "back": "Accord avec le COD seulement s'il est placé avant."
+    },
+    {
+      "tag": "Exception",
+      "front": "Exceptions en -ou ?",
+      "back": "Bijou, caillou, chou, genou, hibou, joujou, pou : -x."
+    },
+    {
+      "tag": "Exception",
+      "front": "Exceptions en -al ?",
+      "back": "Bal, carnaval, chacal, festival, régal, récital : -s."
+    },
+    {
+      "tag": "Couleur",
+      "front": "Marron, orange, turquoise ?",
+      "back": "Invariables (noms de fruit ou de pierre)."
+    },
+    {
+      "tag": "Astuce",
+      "front": "ses ou ces ?",
+      "back": "ses = mes ; ces = ceux-là."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Langue",
+  "resume_court": "Accorder le participe passé avec être et avoir, appliquer les règles du pluriel des noms en -ou, -al, -ail et de l’accord des adjectifs de couleur, distinguer les principaux homophones grammaticaux.",
+  "schemas": [
+    {
+      "id": "5e-fr-11-orthographe",
+      "titre": "Accords particuliers et homophones",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Accord du participe passé avec être et avoir, pluriels particuliers, adjectifs de couleur et homophones grammaticaux\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Écrire sans fautes : quatre réflexes</text>\n  <rect x=\"15\" y=\"38\" width=\"335\" height=\"130\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"182\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Participe passé avec ÊTRE</text><text x=\"182\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">accord avec le sujet</text><text x=\"182\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">Les filles sont arrivées.</text>\n  <text x=\"182\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Participe passé avec AVOIR</text><text x=\"182\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">accord avec le COD placé avant</text><text x=\"182\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">Les lettres que j’ai lues</text>\n  <rect x=\"370\" y=\"38\" width=\"335\" height=\"130\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"537\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Pluriels particuliers</text><text x=\"537\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">-ou : -s sauf bijoux, cailloux, choux,</text><text x=\"537\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">genoux, hiboux, joujoux, poux</text><text x=\"537\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">-al : -aux sauf bals, carnavals,</text><text x=\"537\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">chacals, festivals, régals, récitals</text><text x=\"537\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">-ail : -ails, sauf travaux, vitraux, coraux</text>\n  <rect x=\"15\" y=\"182\" width=\"335\" height=\"128\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"182\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Adjectifs de couleur</text><text x=\"182\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">simple : s’accorde (des robes bleues)</text><text x=\"182\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">nom de fruit, fleur, pierre : invariable</text><text x=\"182\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">(orange, marron, turquoise)</text><text x=\"182\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">composé : invariable (des yeux bleu clair)</text><text x=\"182\" y=\"296\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#10B981\">rose, mauve, pourpre, écarlate : s’accordent</text>\n  <rect x=\"370\" y=\"182\" width=\"335\" height=\"128\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"537\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Homophones</text><text x=\"537\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">ces / ses · ce / se · leur / leurs</text><text x=\"537\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">quel(le) / qu’elle</text><text x=\"537\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Astuce : remplacer par un autre mot</text><text x=\"537\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">ses → mes ; se → me ; qu’elle → qu’il</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Avec être : accord avec le sujet. Avec avoir : accord avec le COD placé avant."
+        },
+        {
+          "num": 2,
+          "label": "Pluriels particuliers (-ou, -al, -ail) et adjectifs de couleur."
+        },
+        {
+          "num": 3,
+          "label": "Homophones : remplacer par un mot voisin pour vérifier."
+        }
+      ]
+    }
+  ]
+}

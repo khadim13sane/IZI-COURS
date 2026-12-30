@@ -1,0 +1,499 @@
+{
+  "id": "5eme-fr-07-groupe-nominal",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "francais",
+  "numero_chapitre": 7,
+  "titre_chapitre": "Le groupe nominal",
+  "duree_heures": 10,
+  "objectifs_pedagogiques": [
+    "Identifier le nom noyau, le déterminant et les expansions du groupe nominal.",
+    "Distinguer les classes de déterminants et ne pas les confondre avec les pronoms.",
+    "Utiliser les pronoms pour éviter les répétitions.",
+    "Former le comparatif et le superlatif de l’adjectif."
+  ],
+  "prerequis": [
+    "Les classes de mots : nom, adjectif, déterminant.",
+    "Le genre et le nombre.",
+    "La notion de sujet du verbe."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Dans « une mangue mûre », le nom est :",
+      "options": [
+        "mangue",
+        "une",
+        "mûre",
+        "aucun"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le nom est le mot noyau du groupe."
+    },
+    {
+      "question": "Quel mot est un déterminant ?",
+      "options": [
+        "Cette",
+        "Rapide",
+        "Courir",
+        "Souvent"
+      ],
+      "correctIndex": 0,
+      "explanation": "Cette accompagne un nom."
+    },
+    {
+      "question": "L’adjectif qualificatif s’accorde avec :",
+      "options": [
+        "Le nom",
+        "Le verbe",
+        "L’adverbe",
+        "La préposition"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il s’accorde en genre et en nombre avec le nom."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Structure du groupe nominal",
+      "introduction": [
+        "Au marché de Ziguinchor, une vendeuse dit : « Cette mangue mûre de Casamance, que j'ai cueillie ce matin, est délicieuse. » Dans cette phrase, un seul groupe de mots désigne la mangue et la précise de plusieurs façons : c'est un groupe nominal étendu."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Le noyau et ses déterminants",
+          "contenu": [
+            "Un **groupe nominal** (GN) minimal se compose d'un **déterminant** et d'un **nom noyau** : « cette mangue », « les élèves ». Le nom est le mot principal, que l'on ne peut pas supprimer ; le déterminant le précède et en indique le genre, le nombre et le sens. Un GN peut aussi être réduit à un nom propre (Aminata) ou à un nom sans déterminant (« Elle mange du riz » contient « du riz », un GN).",
+            "Les déterminants sont : les **articles** (le, la, les, un, une, des ; du, de la : articles partitifs), les **possessifs** (mon, ton, son, notre, leur), les **démonstratifs** (ce, cette, ces), les **numéraux** (deux, trois), les **indéfinis** (chaque, plusieurs, quelques) et les **interrogatifs ou exclamatifs** (quel, quelle). Un déterminant se place toujours avant le nom, et s'accorde avec lui."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les expansions du nom",
+          "contenu": [
+            "On enrichit le GN par des **expansions du nom**, qui le précisent. L'**adjectif qualificatif épithète** est placé juste à côté du nom : « une mangue mûre ». Le **complément du nom** est introduit par une préposition (de, à, en...) : « une mangue de Casamance », « un sac à dos ». La **proposition subordonnée relative** commence par un pronom relatif (qui, que, dont, où) : « une mangue que j'ai cueillie ».",
+            "Ces expansions peuvent s'accumuler : « Une grande pirogue bleue de Guet Ndar, que les pêcheurs ont repeinte, rentre au port. » Chaque expansion apporte une information. On peut les supprimer sans que la phrase devienne incorrecte : seul le nom noyau est indispensable. Pour identifier une expansion, on la supprime et l'on vérifie que la phrase reste correcte."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confonds pas déterminant et pronom. Le déterminant accompagne un nom (« Ce livre est neuf », « Leur classe est propre »), tandis que le pronom remplace un nom (« Celui-ci est neuf », « Je leur parle »). Pour l'épithète, vérifie l'accord en genre et en nombre. Enfin, n'oublie pas que le nom noyau seul reste obligatoire.",
+          "tableau": {
+            "titre": "Les trois expansions du nom",
+            "headers": [
+              "Expansion",
+              "Caractéristique",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Adjectif épithète",
+                "Mot à côté du nom, s’accorde avec lui",
+                "une mangue mûre"
+              ],
+              [
+                "Complément du nom",
+                "Groupe introduit par une préposition",
+                "une mangue de Casamance"
+              ],
+              [
+                "Proposition relative",
+                "Introduite par un pronom relatif",
+                "une mangue que j’ai cueillie"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "5e-fr-07-gn"
+      ]
+    },
+    {
+      "titre": "Déterminants et pronoms",
+      "introduction": [
+        "Les déterminants précisent le nom, tandis que les pronoms le remplacent. Les deux donnent de la cohésion à un texte, en évitant les répétitions et en reliant les idées."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Un même mot, deux emplois",
+          "contenu": [
+            "De nombreux mots existent à la fois comme déterminants et comme pronoms : **mon** cahier (déterminant) / **le mien** (pronom) ; **ce** village / **celui-ci** ; **chaque** élève / **chacun**. Le déterminant n'a de sens qu'avec un nom ; le pronom, lui, se suffit à lui-même : « Plusieurs élèves partent, plusieurs restent. »",
+            "Les **pronoms personnels** (je, tu, il, elle, nous, vous, ils, elles, le, la, lui, leur, en, y) ne sont jamais des déterminants. On les emploie pour reprendre un GN déjà nommé : « Aminata cueille des mangues ; elle les vend au marché. » Les pronoms assurent ainsi la **cohésion** d'un texte en évitant « Aminata... Aminata... Aminata... »."
+          ],
+          "tableau": {
+            "titre": "Déterminant ou pronom ?",
+            "headers": [
+              "Catégorie",
+              "Déterminant (+ nom)",
+              "Pronom (remplace le nom)"
+            ],
+            "rows": [
+              [
+                "Possessif",
+                "mon cahier, leurs sacs",
+                "le mien, les leurs"
+              ],
+              [
+                "Démonstratif",
+                "ce village, cette pirogue",
+                "celui-ci, celle-là"
+              ],
+              [
+                "Indéfini",
+                "chaque élève, plusieurs livres",
+                "chacun, plusieurs"
+              ],
+              [
+                "Personnel",
+                "— (jamais devant un nom)",
+                "il, elle, le, la, lui, leur, en, y"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Éviter les répétitions",
+          "contenu": [
+            "Reprendre sans cesse le même nom alourdit un texte : « Fatou prend le bus. Fatou arrive à Thiès. Fatou descend. » On le remplace par un **pronom** (« elle ») ou par un **groupe nominal différent** (« la jeune fille », « l'élève »). Ces reprises doivent rester claires : on doit savoir qui est désigné.",
+            "Exemple : « Mamadou a acheté un cahier. **Il** l'a donné à sa sœur. **Celle-ci** l'a rangé dans son sac. » « Il » reprend Mamadou, « l' » le cahier, « celle-ci » la sœur. Une reprise ambiguë, comme « Il lui a dit qu'il viendrait » avec deux garçons, est à corriger en nommant la personne."
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Les degrés de l'adjectif qualificatif",
+      "introduction": [
+        "Pour dire qu'une mangue est « plus sucrée » que l'autre ou que c'est « la plus belle » du marché, on emploie les degrés de l'adjectif : le comparatif et le superlatif."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Le comparatif",
+          "contenu": [
+            "Le **comparatif** compare deux éléments. Il peut exprimer la **supériorité** (plus... que), l'**égalité** (aussi... que) ou l'**infériorité** (moins... que) : « Dakar est plus peuplée que Thiès », « Cette pirogue est aussi rapide que l'autre », « Ce quartier est moins calme qu'avant ».",
+            "Le comparatif se construit avec l'adjectif **à sa place habituelle**, entouré de l'adverbe et du mot « que ». L'adjectif s'accorde avec le nom comparé : « Ces mangues sont plus mûres que celles-ci. » Le second terme de la comparaison peut être un groupe nominal, un pronom ou une proposition."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Le superlatif et les formes irrégulières",
+          "contenu": [
+            "Le **superlatif relatif** exprime le plus haut ou le plus bas degré **dans un ensemble** : « le plus... de », « le moins... de » : « Le Lac Rose est le plus coloré de la région. » Le **superlatif absolu** exprime un très haut degré sans comparaison : « très, extrêmement, fort, bien » : « Ce chemin est extrêmement étroit. »",
+            "Certaines formes sont irrégulières : on ne dit pas « plus bon » mais **meilleur**, ni « le plus bon » mais **le meilleur** ; pour l'adverbe « bien », le comparatif est **mieux**. On dit : « Ce thé est meilleur que l'autre » et « Elle chante mieux que moi ». Attention : « meilleur » est un adjectif et s'accorde ; « mieux » est un adverbe et ne s'accorde pas."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Former un degré",
+              "enonce": "Mets l'adjectif au degré demandé : « Cette route est (long, comparatif de supériorité) que l'autre. »",
+              "etapes": [
+                "On repère le comparatif de supériorité : plus... que.",
+                "On place « plus » devant l'adjectif et « que » après : plus longue que l'autre."
+              ],
+              "conclusion": "Cette route est plus longue que l'autre."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Analyser un GN",
+      "enonce": "Dans « cette grande pirogue de Saint-Louis que les pêcheurs ont repeinte », relève le déterminant, le nom noyau et chaque expansion en la nommant.",
+      "corrige_etapes": [
+        "Déterminant : « cette » ; nom noyau : « pirogue ».",
+        "Expansions : « grande » (adjectif épithète), « de Saint-Louis » (complément du nom), « que les pêcheurs ont repeinte » (proposition relative).",
+        "En supprimant les expansions, il reste « cette pirogue », qui est un GN minimal correct."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Déterminant ou pronom ?",
+      "enonce": "Dis si le mot en gras est un déterminant ou un pronom : a) **Leur** classe est propre. b) Je **leur** parle. c) **Ce** livre est neuf. d) **Celui-ci** est neuf.",
+      "corrige_etapes": [
+        "a) Déterminant possessif : il accompagne le nom « classe ».",
+        "b) Pronom personnel : il remplace un groupe nominal (à eux).",
+        "c) Déterminant démonstratif, devant « livre » ; d) pronom démonstratif : il remplace le nom."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Comparatifs et superlatifs",
+      "enonce": "Complète : a) Ce thé est (bon, comparatif de supériorité) que l'autre. b) Il chante (bien, comparatif de supériorité) que son frère. c) C'est (grand, superlatif relatif) marché de Dakar.",
+      "corrige_etapes": [
+        "a) meilleur que l'autre : « plus bon » n'existe pas.",
+        "b) mieux que son frère : comparatif de l'adverbe « bien ».",
+        "c) le plus grand marché de Dakar (« le plus grand de Dakar »)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Enrichir un GN",
+      "enonce": "Enrichis le GN « un marché » avec un adjectif, un complément du nom et une relative, puis fais une phrase.",
+      "corrige_etapes": [
+        "Exemple : « un grand marché de poissons que fréquentent les vendeuses de Soumbédioune ».",
+        "Phrase : « Un grand marché de poissons, que fréquentent les vendeuses de Soumbédioune, anime le quartier chaque matin. »",
+        "Les trois expansions apportent chacune une information sur le nom noyau."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Remplacer les répétitions",
+      "enonce": "Réécris sans répétition : « Moussa achète des mangues. Moussa porte les mangues à sa mère. La mère de Moussa remercie Moussa. »",
+      "corrige_etapes": [
+        "Exemple : « Moussa achète des mangues. Il les porte à sa mère. Celle-ci le remercie. »",
+        "« Il » reprend Moussa, « les » reprend des mangues, « celle-ci » reprend la mère, « le » reprend Moussa.",
+        "Le texte devient plus fluide et reste clair."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Rédiger avec des expansions",
+      "enonce": "Décris en 6 à 8 lignes un marché de ta ville. Emploie au moins trois GN étendus (adjectif, complément du nom, relative), deux comparatifs, un superlatif et des pronoms pour éviter les répétitions.",
+      "corrige_etapes": [
+        "Le texte contient des GN étendus, par exemple « une montagne de mangues dorées que les vendeuses empilent avec soin ».",
+        "Il comporte deux comparatifs (« plus bruyant que le quartier voisin », « aussi animé que le port ») et un superlatif (« le plus coloré de la ville »).",
+        "Les pronoms (il, elle, celui-ci, les) remplacent les noms répétés, et les accords sont corrects."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Le groupe nominal minimal contient :",
+      "options": [
+        "Un déterminant et un nom",
+        "Un verbe et un nom",
+        "Deux adjectifs",
+        "Un adverbe"
+      ],
+      "correctIndex": 0,
+      "explanation": "Déterminant plus nom noyau."
+    },
+    {
+      "question": "« De Casamance » dans « une mangue de Casamance » est :",
+      "options": [
+        "Un complément du nom",
+        "Une relative",
+        "Un verbe",
+        "Un déterminant"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il est introduit par une préposition."
+    },
+    {
+      "question": "« Que j'ai cueillie » est :",
+      "options": [
+        "Une proposition relative",
+        "Un déterminant",
+        "Un adjectif",
+        "Un adverbe"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle commence par le pronom relatif « que »."
+    },
+    {
+      "question": "« Ces » est :",
+      "options": [
+        "Un déterminant démonstratif",
+        "Un pronom",
+        "Un adjectif",
+        "Un verbe"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il accompagne un nom."
+    },
+    {
+      "question": "« Celui-ci » est :",
+      "options": [
+        "Un pronom démonstratif",
+        "Un déterminant",
+        "Un nom",
+        "Un verbe"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il remplace un nom."
+    },
+    {
+      "question": "« Plus grand que » exprime :",
+      "options": [
+        "La supériorité",
+        "L'égalité",
+        "L'infériorité",
+        "Un ordre"
+      ],
+      "correctIndex": 0,
+      "explanation": "C'est un comparatif de supériorité."
+    },
+    {
+      "question": "« Aussi rapide que » exprime :",
+      "options": [
+        "L'égalité",
+        "La supériorité",
+        "L'infériorité",
+        "La négation"
+      ],
+      "correctIndex": 0,
+      "explanation": "C'est un comparatif d'égalité."
+    },
+    {
+      "question": "Le comparatif de « bon » est :",
+      "options": [
+        "Meilleur",
+        "Plus bon",
+        "Mieux",
+        "Très bon"
+      ],
+      "correctIndex": 0,
+      "explanation": "« Plus bon » n'existe pas."
+    },
+    {
+      "question": "Le comparatif de « bien » est :",
+      "options": [
+        "Mieux",
+        "Meilleur",
+        "Plus bien",
+        "Bon"
+      ],
+      "correctIndex": 0,
+      "explanation": "C'est l'adverbe."
+    },
+    {
+      "question": "« Le plus beau de la ville » est :",
+      "options": [
+        "Un superlatif relatif",
+        "Un comparatif d'égalité",
+        "Un déterminant",
+        "Une relative"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il compare à l'ensemble."
+    },
+    {
+      "question": "« Extrêmement étroit » est :",
+      "options": [
+        "Un superlatif absolu",
+        "Un superlatif relatif",
+        "Un comparatif",
+        "Une expansion du verbe"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il ne compare pas."
+    }
+  ],
+  "fiche_memo": [
+    "GN minimal : déterminant plus nom noyau.",
+    "Trois expansions : adjectif épithète, complément du nom, proposition relative.",
+    "Déterminant accompagne un nom ; pronom remplace un nom.",
+    "Pronoms et reprises nominales évitent les répétitions.",
+    "Comparatif : plus, aussi, moins... que ; superlatif : le plus, le moins... de ; très, extrêmement.",
+    "Irréguliers : bon, meilleur, le meilleur ; bien, mieux."
+  ],
+  "lexique": [
+    {
+      "terme": "Groupe nominal",
+      "definition": "Groupe de mots organisé autour d’un nom noyau."
+    },
+    {
+      "terme": "Déterminant",
+      "definition": "Mot qui précède le nom et en précise le genre et le nombre."
+    },
+    {
+      "terme": "Expansion du nom",
+      "definition": "Mot ou groupe de mots qui précise le nom."
+    },
+    {
+      "terme": "Épithète",
+      "definition": "Adjectif placé directement à côté du nom."
+    },
+    {
+      "terme": "Pronom",
+      "definition": "Mot qui remplace un nom ou un groupe nominal."
+    },
+    {
+      "terme": "Comparatif",
+      "definition": "Degré qui compare deux éléments."
+    },
+    {
+      "terme": "Superlatif",
+      "definition": "Degré le plus haut ou le plus bas."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu'est-ce que le nom noyau ?",
+      "back": "Le mot principal du groupe nominal, indispensable."
+    },
+    {
+      "tag": "Distinction",
+      "front": "Déterminant ou pronom ?",
+      "back": "Le déterminant accompagne un nom, le pronom le remplace."
+    },
+    {
+      "tag": "Expansion",
+      "front": "Trois expansions du nom ?",
+      "back": "Adjectif épithète, complément du nom, proposition relative."
+    },
+    {
+      "tag": "Degré",
+      "front": "Comparatif de bon ?",
+      "back": "Meilleur."
+    },
+    {
+      "tag": "Degré",
+      "front": "Comparatif de bien ?",
+      "back": "Mieux."
+    },
+    {
+      "tag": "Degré",
+      "front": "Superlatif relatif ?",
+      "back": "Le plus... de, le moins... de."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Langue",
+  "resume_court": "Identifier le nom noyau, les déterminants et les expansions du groupe nominal, distinguer déterminants et pronoms, former et reconnaître les degrés de l’adjectif qualificatif.",
+  "schemas": [
+    {
+      "id": "5e-fr-07-gn",
+      "titre": "Le groupe nominal étendu",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Structure du groupe nominal : déterminant, nom noyau, expansions (adjectif épithète, complément du nom, relative) ; degrés de l'adjectif\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le groupe nominal et ses expansions</text>\n  <rect x=\"20\" y=\"40\" width=\"110\" height=\"60\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"75\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Déterminant</text><text x=\"75\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">une</text>\n  <rect x=\"140\" y=\"40\" width=\"110\" height=\"60\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"195\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Nom noyau</text><text x=\"195\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">mangue</text>\n  <rect x=\"260\" y=\"40\" width=\"130\" height=\"60\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"325\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Adjectif épithète</text><text x=\"325\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">mûre</text>\n  <rect x=\"400\" y=\"40\" width=\"150\" height=\"60\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"475\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Complément du nom</text><text x=\"475\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">de Casamance</text>\n  <rect x=\"560\" y=\"40\" width=\"140\" height=\"60\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"630\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Proposition relative</text><text x=\"630\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">que j’ai cueillie</text>\n  <text x=\"360\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Une mangue mûre de Casamance que j’ai cueillie</text>\n  <rect x=\"20\" y=\"150\" width=\"330\" height=\"80\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"185\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Déterminant : accompagne un nom</text><text x=\"185\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Ce livre est neuf.</text><text x=\"185\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Leur classe est propre.</text>\n  <rect x=\"370\" y=\"150\" width=\"330\" height=\"80\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"535\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Pronom : remplace un nom</text><text x=\"535\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Celui-ci est neuf.</text><text x=\"535\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Je leur parle.</text>\n  <rect x=\"20\" y=\"245\" width=\"680\" height=\"65\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Degrés de l’adjectif</text><text x=\"360\" y=\"288\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">plus… que · aussi… que · moins… que  |  le plus… de · le moins… de · très</text><text x=\"360\" y=\"304\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">bon → meilleur, le meilleur · bien → mieux</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Le groupe nominal contient un déterminant, un nom noyau et des expansions."
+        },
+        {
+          "num": 2,
+          "label": "Le déterminant accompagne un nom ; le pronom remplace un nom."
+        },
+        {
+          "num": 3,
+          "label": "Degrés de l'adjectif : comparatif, superlatif, formes irrégulières (meilleur, mieux)."
+        }
+      ]
+    }
+  ]
+}

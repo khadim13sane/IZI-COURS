@@ -1,0 +1,488 @@
+{
+  "id": "5eme-fr-03-texte-descriptif",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "francais",
+  "numero_chapitre": 3,
+  "titre_chapitre": "Le texte descriptif : le portrait et la description de lieu",
+  "duree_heures": 8,
+  "objectifs_pedagogiques": [
+    "Organiser une description de lieu à l’aide de repères spatiaux précis.",
+    "Rédiger un portrait complet en liant portrait physique et portrait moral.",
+    "Employer l’imparfait ou le présent et des verbes de perception.",
+    "Utiliser la comparaison, la métaphore et la personnification."
+  ],
+  "prerequis": [
+    "Les classes de mots : nom, adjectif, verbe.",
+    "L’imparfait de l’indicatif.",
+    "Les cinq sens."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Décrire, c’est :",
+      "options": [
+        "Montrer ce que l’on voit avec des mots",
+        "Résoudre un calcul",
+        "Raconter une action rapide",
+        "Dresser une liste de courses"
+      ],
+      "correctIndex": 0,
+      "explanation": "La description fait voir un lieu, une personne ou un objet."
+    },
+    {
+      "question": "Quel temps emploie-t-on surtout pour décrire dans un récit au passé ?",
+      "options": [
+        "L’imparfait",
+        "Le futur",
+        "Le passé simple",
+        "L’impératif"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’imparfait installe le décor."
+    },
+    {
+      "question": "« Il est rapide comme l’éclair » contient :",
+      "options": [
+        "Une comparaison",
+        "Une métaphore",
+        "Une rime",
+        "Un dialogue"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’outil « comme » rapproche deux éléments."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Décrire un lieu",
+      "introduction": [
+        "Le samedi matin, le marché de Kaolack se remplit : étals de poissons, tas de mangues, cris des vendeurs. Pour qu'un lecteur qui n'y est jamais allé puisse s'y croire, il faut décrire ce lieu avec ordre, précision et sensations."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Un ordre logique et des repères spatiaux",
+          "contenu": [
+            "Décrire un lieu (une place de Kaolack, le pont Faidherbe à Saint-Louis, la cour d'un collège) ne se fait pas au hasard : il faut suivre un **ordre logique** pour que le lecteur visualise la scène. On peut aller **du général au particulier** (vue d'ensemble puis détails), **de l'avant vers l'arrière** (premier plan, second plan, arrière-plan) ou **suivre le déplacement** d'un personnage qui découvre les lieux.",
+            "On balise la description avec des **connecteurs spatiaux** : au premier plan, à gauche, à droite, au fond, au-dessus, tout autour, à l'horizon. On les associe à des verbes précis : se dresser, s'étendre, longer, dominer, border, apercevoir. Un verbe comme « il y a » ou « se trouver » est fade ; « se dresser » ou « s'étendre » donne une image."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les cinq sens au service du lieu",
+          "contenu": [
+            "Une bonne description ne se limite pas à la **vue**. Elle appelle aussi l'**ouïe** (les cris des vendeurs, le moteur des pirogues), l'**odorat** (le poisson fumé, la fumée des braises), le **toucher** (le sable chaud) et le **goût** (le goût salé de l'air). Ces sensations rendent le lieu vivant, car elles donnent au lecteur l'impression d'y être.",
+            "Exemple : « Au centre de la place, les vendeuses de poisson de Soumbédioune trônaient derrière leurs bassines ; une odeur de braise et de poisson fumé flottait dans l'air chaud, et les cris des clients couvraient le bruit de la mer. » On y trouve un repère spatial (« au centre »), un verbe précis (« trônaient ») et trois sens : vue, odorat, ouïe."
+          ],
+          "attention": "Méthode et pièges fréquents : ne liste pas les éléments au hasard (un arbre, puis une maison, puis le ciel, puis un banc). Choisis un ordre et annonce-le par des connecteurs. Évite les verbes pauvres (« il y a », « on voit ») : remplace-les par se dresser, s'étendre, longer. Enfin, une description n'est pas un récit : rien n'y « arrive », on s'arrête pour montrer."
+        }
+      ],
+      "schema_ids": [
+        "5e-fr-03-description"
+      ]
+    },
+    {
+      "titre": "Faire un portrait",
+      "introduction": [
+        "Un portrait ne se résume pas à une taille et à une couleur de cheveux. Un bon portrait montre aussi ce que la personne est au fond : son caractère, ses habitudes, ses valeurs."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Portrait physique et portrait moral",
+          "contenu": [
+            "Le **portrait physique** décrit l'apparence : taille, silhouette, visage, cheveux, regard, tenue vestimentaire, gestes. Le **portrait moral** décrit le caractère : qualités, défauts, habitudes, manière de parler. Les deux se complètent quand on les relie : « Ses yeux vifs trahissaient sa curiosité », « Sa démarche lente montrait un homme qui ne se pressait jamais ».",
+            "On peut présenter le personnage en allant du **général** (âge, silhouette) au **détail** (un geste, une tache sur la chemise), puis du physique au moral. Un détail bien choisi, comme un boubou toujours repassé ou un chapelet serré dans la main, en dit plus que dix adjectifs."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Éviter « être » et « avoir »",
+          "contenu": [
+            "Un portrait écrit uniquement avec « être » et « avoir » est monotone : « Il était grand et il avait des yeux noirs. » On le rend vivant avec des **verbes d'état précis** (sembler, paraître, rester, devenir), des **verbes de perception** (apercevoir, distinguer, remarquer) et des **expansions du nom** : adjectifs, compléments du nom, propositions relatives.",
+            "Transformation : « Il était grand et avait des yeux noirs » devient « Sa haute silhouette dominait la cour ; sous d'épais sourcils brillaient deux yeux vifs ». On y gagne un verbe d'action (dominer), un verbe de lumière (briller), un complément du nom et des adjectifs précis."
+          ],
+          "tableau": {
+            "titre": "Enrichir un portrait",
+            "headers": [
+              "Phrase pauvre",
+              "Phrase enrichie",
+              "Procédé"
+            ],
+            "rows": [
+              [
+                "Il est grand.",
+                "Sa haute silhouette dominait la foule.",
+                "Verbe d’action et adjectif"
+              ],
+              [
+                "Elle a de beaux yeux.",
+                "Ses yeux brillants trahissaient sa joie.",
+                "Lien physique et moral"
+              ],
+              [
+                "Il est gentil.",
+                "Il offrait toujours sa place aux vieilles dames.",
+                "Montrer par un geste"
+              ],
+              [
+                "Il a une chemise.",
+                "Une chemise blanche, soigneusement repassée, le rendait distingué.",
+                "Détail et expansion"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Les temps et les figures de la description",
+      "introduction": [
+        "Pour que la description soit exacte et agréable, on choisit les bons temps verbaux et on ajoute des images qui rendent le texte vivant."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Imparfait ou présent",
+          "contenu": [
+            "Dans un **récit au passé**, la description se fait à l'**imparfait**, car elle installe un décor qui dure : « Le soleil chauffait la piste, les pirogues dormaient sur la plage. » Dans un **texte au présent** (un guide touristique, un portrait en direct), elle se fait au **présent** : « Le pont Faidherbe relie l'île de Saint-Louis à la terre ferme. »",
+            "Le **passé simple** sert à l'action : « Soudain, un vendeur cria. » Il interrompt la description. On peut donc alterner imparfait (décor) et passé simple (événement). Garde le même temps tout au long d'une description : passer du présent à l'imparfait sans raison est une faute de cohérence."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Comparaison, métaphore, personnification",
+          "contenu": [
+            "La **comparaison** rapproche deux éléments à l'aide d'un outil (comme, tel, pareil à, semblable à) : « La lagune brillait comme un miroir d'argent. » La **métaphore** rapproche directement, sans outil : « Ce vieux manguier est le gardien silencieux du quartier. » La **personnification** donne des traits humains à une chose ou à un animal : « Le vent murmurait dans les feuilles du manguier. »",
+            "Ces figures ne doivent pas être employées au hasard : une image juste fait comprendre ou sentir. Avant d'écrire une comparaison, demande-toi quel point commun relie les deux éléments : la lagune et le miroir ont en commun la surface lisse et brillante."
+          ],
+          "tableau": {
+            "titre": "Trois figures descriptives",
+            "headers": [
+              "Figure",
+              "Définition",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Comparaison",
+                "Rapproche deux éléments avec un outil",
+                "La lagune brillait comme un miroir d’argent."
+              ],
+              [
+                "Métaphore",
+                "Rapprochement direct, sans outil",
+                "Ce vieil arbre est le gardien du quartier."
+              ],
+              [
+                "Personnification",
+                "Donne des traits humains à une chose",
+                "Le vent murmurait dans les feuilles."
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Repérer l'ordre",
+      "enonce": "Lis : « Au premier plan, des enfants jouaient sur le sable. Plus loin, les pirogues colorées étaient alignées. À l'horizon, le soleil se couchait sur la mer. » Quel ordre suit la description ? Relève les connecteurs spatiaux.",
+      "corrige_etapes": [
+        "L'ordre va de l'avant vers l'arrière : premier plan, second plan, arrière-plan.",
+        "Les connecteurs spatiaux sont « au premier plan », « plus loin » et « à l'horizon ».",
+        "Ils guident le regard du lecteur du proche vers le lointain."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Nommer les figures",
+      "enonce": "Nomme la figure : a) « La mer était un tapis bleu » ; b) « La mer brillait comme un tapis bleu » ; c) « La mer chuchotait à l'oreille des pêcheurs ».",
+      "corrige_etapes": [
+        "a) Métaphore : rapprochement direct, sans outil de comparaison.",
+        "b) Comparaison : l'outil « comme » relie la mer et le tapis.",
+        "c) Personnification : la mer « chuchote », comme une personne."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Verbes plus précis",
+      "enonce": "Remplace « il y a » ou « être » par un verbe plus précis : a) Il y a une grande mosquée au centre de Touba. b) Il y a des palmiers le long de la plage. c) La route est entre deux champs de mil.",
+      "corrige_etapes": [
+        "a) Une grande mosquée se dresse au centre de Touba.",
+        "b) Des palmiers bordent la plage, ou des palmiers s'alignent le long de la plage.",
+        "c) La route traverse deux champs de mil, ou la route s'étire entre deux champs de mil."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Enrichir un portrait",
+      "enonce": "Réécris sans « être » ni « avoir » : « Mon grand-père est vieux. Il a une barbe blanche. Il est gentil avec les enfants. »",
+      "corrige_etapes": [
+        "Exemple : « Mon grand-père, vieilli par les années, portait une barbe blanche qui lui donnait un air sage. »",
+        "« Chaque soir, il réunissait les enfants autour de lui et leur offrait des mangues. »",
+        "On a remplacé « être » et « avoir » par des verbes précis, et le trait moral (la gentillesse) est montré par un geste."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Cohérence des temps",
+      "enonce": "Corrige les temps pour que la description soit cohérente : « Le marché de Kaolack s'étendait devant moi. Des vendeuses crient, des enfants courent et les mangues sont empilées en pyramides. »",
+      "corrige_etapes": [
+        "Le début est à l'imparfait ; il faut garder ce temps pour toute la description.",
+        "Version corrigée : « Des vendeuses criaient, des enfants couraient et les mangues étaient empilées en pyramides. »",
+        "La description reste ainsi au même temps, ce qui assure la cohérence du texte."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Rédiger une description",
+      "enonce": "Sujet : décris la cour de ton collège à la récréation, en 12 à 15 lignes. Utilise un ordre précis annoncé par des connecteurs, des verbes de perception, l'imparfait, une comparaison et une personnification, et fais le portrait d'un élève.",
+      "corrige_etapes": [
+        "Le texte suit un ordre (du proche au lointain, par exemple) annoncé par des connecteurs spatiaux : au premier plan, plus loin, au fond.",
+        "Il emploie l'imparfait tout du long et des verbes précis (se dresser, courir, apercevoir), sans abuser de « être » et « avoir ».",
+        "Il contient une comparaison (« criaient comme une volée d'oiseaux »), une personnification (« le vieux manguier veillait sur la cour ») et un portrait qui lie physique et moral."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Décrire un lieu demande :",
+      "options": [
+        "Un ordre logique",
+        "Un ordre au hasard",
+        "Aucun repère",
+        "Un dialogue"
+      ],
+      "correctIndex": 0,
+      "explanation": "On suit un ordre précis."
+    },
+    {
+      "question": "Quel groupe est un connecteur spatial ?",
+      "options": [
+        "Au fond",
+        "Soudain",
+        "Hier",
+        "Ensuite"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il situe dans l'espace."
+    },
+    {
+      "question": "Le portrait moral décrit :",
+      "options": [
+        "Le caractère",
+        "La taille",
+        "Les vêtements",
+        "Le décor"
+      ],
+      "correctIndex": 0,
+      "explanation": "Qualités, défauts, habitudes."
+    },
+    {
+      "question": "Le portrait physique décrit :",
+      "options": [
+        "L'apparence",
+        "Le caractère",
+        "Le passé",
+        "Les rêves"
+      ],
+      "correctIndex": 0,
+      "explanation": "Taille, visage, regard, tenue."
+    },
+    {
+      "question": "Dans un récit au passé, on décrit à :",
+      "options": [
+        "L'imparfait",
+        "Le futur",
+        "L'impératif",
+        "Le conditionnel"
+      ],
+      "correctIndex": 0,
+      "explanation": "L'imparfait installe le décor."
+    },
+    {
+      "question": "« La lagune brillait comme un miroir » est :",
+      "options": [
+        "Une comparaison",
+        "Une métaphore",
+        "Une personnification",
+        "Une rime"
+      ],
+      "correctIndex": 0,
+      "explanation": "L'outil est « comme »."
+    },
+    {
+      "question": "« Ce vieux manguier est le gardien du quartier » est :",
+      "options": [
+        "Une métaphore",
+        "Une comparaison",
+        "Une didascalie",
+        "Une apostrophe"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il n'y a pas d'outil de comparaison."
+    },
+    {
+      "question": "« Le vent murmurait » est :",
+      "options": [
+        "Une personnification",
+        "Une hyperbole",
+        "Une comparaison",
+        "Un proverbe"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le vent agit comme une personne."
+    },
+    {
+      "question": "Quel verbe est le plus précis ?",
+      "options": [
+        "Se dresser",
+        "Il y a",
+        "Être",
+        "Avoir"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il donne une image."
+    },
+    {
+      "question": "Un sens souvent oublié dans une description est :",
+      "options": [
+        "L'odorat",
+        "Le calcul",
+        "La mémoire",
+        "Le sommeil"
+      ],
+      "correctIndex": 0,
+      "explanation": "Odeurs, bruits, toucher et goût enrichissent le texte."
+    },
+    {
+      "question": "Dans une description, on doit :",
+      "options": [
+        "Garder le même temps",
+        "Changer de temps à chaque phrase",
+        "Raconter une action rapide",
+        "Supprimer les adjectifs"
+      ],
+      "correctIndex": 0,
+      "explanation": "La cohérence des temps est nécessaire."
+    }
+  ],
+  "fiche_memo": [
+    "Décrire un lieu : ordre logique et connecteurs spatiaux (au premier plan, au fond, à l'horizon).",
+    "Faire appel aux cinq sens, pas seulement à la vue.",
+    "Portrait : physique et moral, reliés par des détails.",
+    "Éviter « être » et « avoir » : verbes précis, expansions du nom.",
+    "Temps : imparfait au passé, présent au présent ; ne pas mélanger.",
+    "Figures : comparaison (outil), métaphore (sans outil), personnification."
+  ],
+  "lexique": [
+    {
+      "terme": "Description",
+      "definition": "Texte qui montre un lieu, une personne ou un objet."
+    },
+    {
+      "terme": "Portrait",
+      "definition": "Description d’une personne : physique et moral."
+    },
+    {
+      "terme": "Connecteur spatial",
+      "definition": "Mot ou groupe de mots qui situe dans l’espace."
+    },
+    {
+      "terme": "Comparaison",
+      "definition": "Rapprochement de deux éléments avec un outil."
+    },
+    {
+      "terme": "Métaphore",
+      "definition": "Rapprochement de deux éléments sans outil."
+    },
+    {
+      "terme": "Personnification",
+      "definition": "Figure qui donne des traits humains à une chose."
+    },
+    {
+      "terme": "Expansion du nom",
+      "definition": "Mot ou groupe qui précise un nom."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Méthode",
+      "front": "Comment organiser une description de lieu ?",
+      "back": "Choisir un ordre et le marquer par des connecteurs spatiaux."
+    },
+    {
+      "tag": "Définition",
+      "front": "Portrait physique et moral ?",
+      "back": "Apparence d'une part, caractère de l'autre."
+    },
+    {
+      "tag": "Conseil",
+      "front": "Comment éviter « être » et « avoir » ?",
+      "back": "Verbes précis, verbes de perception, expansions du nom."
+    },
+    {
+      "tag": "Grammaire",
+      "front": "Quel temps pour décrire dans un récit au passé ?",
+      "back": "L'imparfait."
+    },
+    {
+      "tag": "Figure",
+      "front": "Comparaison ou métaphore ?",
+      "back": "Comparaison : avec outil ; métaphore : sans outil."
+    },
+    {
+      "tag": "Figure",
+      "front": "Qu'est-ce que la personnification ?",
+      "back": "Donner des traits humains à une chose ou à un animal."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Lecture et expression",
+  "resume_court": "Organiser une description de lieu avec des repères spatiaux, rédiger un portrait physique et moral, choisir les temps de la description et enrichir le texte par la comparaison, la métaphore et la personnification.",
+  "schemas": [
+    {
+      "id": "5e-fr-03-description",
+      "titre": "Les plans d'une description et les figures de style",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Organiser une description : trois plans (premier plan, second plan, arrière-plan) et trois figures de style descriptives\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Décrire un lieu et un personnage</text>\n  <rect x=\"20\" y=\"40\" width=\"330\" height=\"160\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"30\" y=\"140\" width=\"310\" height=\"50\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"1.5\"/><text x=\"185\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Premier plan : détails proches</text>\n  <rect x=\"30\" y=\"90\" width=\"310\" height=\"50\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"1.5\"/><text x=\"185\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Second plan : bâtiments, foule</text>\n  <rect x=\"30\" y=\"50\" width=\"310\" height=\"40\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"1.5\"/><text x=\"185\" y=\"75\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Arrière-plan : horizon, ciel</text>\n  <text x=\"185\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Du lointain vers le proche, ou l’inverse : toujours un ordre</text>\n  <rect x=\"380\" y=\"40\" width=\"320\" height=\"50\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"540\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Comparaison (comme, tel, pareil à)</text><text x=\"540\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">La lagune brillait comme un miroir</text>\n  <rect x=\"380\" y=\"100\" width=\"320\" height=\"50\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"540\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Métaphore (sans outil)</text><text x=\"540\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Ce manguier est le gardien du quartier</text>\n  <rect x=\"380\" y=\"160\" width=\"320\" height=\"50\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"540\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Personnification</text><text x=\"540\" y=\"198\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Le vent murmurait dans les feuilles</text>\n  <rect x=\"20\" y=\"245\" width=\"680\" height=\"65\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Portrait : physique (taille, visage, regard, tenue) + moral (caractère, qualités, défauts)</text><text x=\"360\" y=\"292\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Temps : imparfait dans un récit au passé, présent dans un texte au présent</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Trois plans : premier plan, second plan et arrière-plan ordonnent la description d'un lieu."
+        },
+        {
+          "num": 2,
+          "label": "Comparaison, métaphore et personnification enrichissent le texte d'images."
+        },
+        {
+          "num": 3,
+          "label": "Un portrait associe détails physiques et traits moraux ; on garde un même temps verbal."
+        }
+      ]
+    }
+  ]
+}

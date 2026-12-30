@@ -1,0 +1,513 @@
+{
+  "id": "5eme-fr-04-recit-dialogue",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "francais",
+  "numero_chapitre": 4,
+  "titre_chapitre": "Raconter et faire parler les personnages : le récit et le dialogue",
+  "duree_heures": 8,
+  "objectifs_pedagogiques": [
+    "Structurer un récit complet selon les cinq étapes du schéma narratif.",
+    "Associer correctement imparfait et passé simple dans un récit au passé.",
+    "Insérer un dialogue en respectant deux-points, guillemets et tirets.",
+    "Varier les verbes introducteurs de parole selon le ton et l’intention."
+  ],
+  "prerequis": [
+    "L’imparfait et le passé simple.",
+    "La phrase interrogative et exclamative.",
+    "Les pronoms personnels sujets."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Le début d’un récit, avant le problème, s’appelle :",
+      "options": [
+        "La situation initiale",
+        "Le dénouement",
+        "La chute",
+        "La conclusion"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est le moment calme où l’on présente les personnages et le lieu."
+    },
+    {
+      "question": "Quel temps exprime une action brève et soudaine ?",
+      "options": [
+        "Le passé simple",
+        "L’imparfait",
+        "Le futur",
+        "Le conditionnel"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le passé simple marque les actions brèves de premier plan."
+    },
+    {
+      "question": "Quel signe annonce des paroles rapportées ?",
+      "options": [
+        "Les deux-points",
+        "Le point-virgule",
+        "Les points de suspension",
+        "La virgule"
+      ],
+      "correctIndex": 0,
+      "explanation": "On écrit : il dit : « ... »."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Construire un récit",
+      "introduction": [
+        "Quand une grand-mère de Ziguinchor raconte un souvenir, elle commence par installer le décor, puis annonce l'événement qui a tout changé, enchaîne les surprises et termine par la fin de l'histoire. Ce cheminement porte un nom : le schéma narratif."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les cinq étapes du schéma narratif",
+          "contenu": [
+            "Un récit bien construit s'organise en cinq étapes. La **situation initiale** présente le lieu, l'époque et les personnages dans un moment calme. L'**élément perturbateur** est l'événement qui rompt l'équilibre. Les **péripéties** sont les actions et les obstacles qui suivent. L'**élément de résolution** est ce qui permet de régler le problème. La **situation finale** montre le nouvel équilibre.",
+            "Exemple : à Ziguinchor, Fatou vend des beignets devant son école (situation initiale). Un matin, elle perd sa recette dans le marché (élément perturbateur). Elle interroge les vendeuses, remonte les allées, se perd dans la foule (péripéties). Une voisine retrouve le cahier (résolution). Fatou reprend ses beignets et recopie la recette (situation finale)."
+          ],
+          "tableau": {
+            "titre": "Le schéma narratif",
+            "headers": [
+              "Étape",
+              "Rôle",
+              "Temps habituels"
+            ],
+            "rows": [
+              [
+                "Situation initiale",
+                "Installer le cadre et les personnages",
+                "Imparfait"
+              ],
+              [
+                "Élément perturbateur",
+                "Rompre l’équilibre",
+                "Passé simple"
+              ],
+              [
+                "Péripéties",
+                "Enchaîner les actions et les obstacles",
+                "Passé simple et imparfait"
+              ],
+              [
+                "Résolution",
+                "Régler le problème",
+                "Passé simple"
+              ],
+              [
+                "Situation finale",
+                "Montrer le nouvel équilibre",
+                "Imparfait"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Imparfait et passé simple",
+          "contenu": [
+            "Dans un récit au passé, l'**imparfait** exprime l'**arrière-plan** : les descriptions, les actions qui durent ou se répètent. Le **passé simple** exprime le **premier plan** : les actions brèves, terminées, qui font avancer l'histoire. On les associe souvent : « Le soleil chauffait la piste de sable lorsque soudain une roue creva. » L'imparfait pose le décor ; le passé simple fait surgir l'événement.",
+            "Au passé simple, les verbes en -er ont les terminaisons -ai, -as, -a, -âmes, -âtes, -èrent ; les autres groupes ont surtout -is, -it ou -us, -ut. Le verbe « creva » et la forme « ils partirent » sont du passé simple. On l'emploie surtout à la troisième personne, dans les récits écrits."
+          ],
+          "attention": "Méthode et pièges fréquents : ne mélange pas les temps sans raison au sein d'un même plan. Le passé simple fait avancer l'action, l'imparfait la décrit. Évite aussi les « et puis » répétés : emploie des connecteurs temporels variés (soudain, peu après, au même moment, le lendemain). Enfin, un bon récit ne dit pas tout : il garde un détail pour la fin."
+        }
+      ],
+      "schema_ids": [
+        "5e-fr-04-recit"
+      ]
+    },
+    {
+      "titre": "Insérer un dialogue",
+      "introduction": [
+        "Faire parler les personnages rend un récit vivant : on entend leurs voix, on comprend leurs caractères. Mais le dialogue obéit à des règles de présentation précises."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "La ponctuation du dialogue",
+          "contenu": [
+            "Quand des personnages parlent directement (**discours direct**), on signale le passage de la narration aux paroles. On annonce le dialogue par les **deux-points** (:), on ouvre les **guillemets** (« ), puis on va à la ligne avec un **tiret** (—) à chaque changement d'interlocuteur, et on ferme les guillemets (») à la fin du dialogue.",
+            "Exemple (voir le schéma) : le professeur entra et demanda : « Avez-vous relu la consigne ? — Oui, monsieur, répondit Aminata. — Parfait, commençons ! » Les paroles sont séparées du récit par les guillemets et les tirets. Le verbe qui accompagne les paroles (répondit) se trouve dans une **incise**, c'est-à-dire un petit groupe placé à l'intérieur ou à la fin d'une réplique."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Les verbes de parole et les incises",
+          "contenu": [
+            "Pour ne pas répéter « dire », on choisit des **verbes de parole** précis, qui indiquent le ton, l'intensité ou l'intention : chuchoter, s'exclamer, protester, supplier, murmurer, répliquer. Dans une **incise**, le verbe et le sujet sont **inversés** : « ... », s'écria Moussa ; « ... », répondit-elle.",
+            "Un verbe de parole bien choisi remplace un adverbe : « dit-il avec colère » devient « s'indigna-t-il ». Mais n'abuse pas des verbes rares : « dit » reste le plus discret et convient souvent. Une bonne règle consiste à varier sans exagérer, en faisant correspondre le verbe et l'émotion du personnage."
+          ],
+          "methode": {
+            "titre": "Écrire un dialogue dans un récit",
+            "etapes": [
+              "Annoncer la prise de parole avec un verbe et les deux-points.",
+              "Ouvrir les guillemets, écrire la première réplique.",
+              "Aller à la ligne avec un tiret à chaque nouvel interlocuteur.",
+              "Ajouter des incises variées (verbe puis sujet) et fermer les guillemets."
+            ]
+          },
+          "tableau": {
+            "titre": "Verbes de parole selon l’intention",
+            "headers": [
+              "Intention ou ton",
+              "Verbes précis"
+            ],
+            "rows": [
+              [
+                "Poser une question",
+                "demander, interroger, s’enquérir, questionner"
+              ],
+              [
+                "Répondre",
+                "répondre, répliquer, rétorquer, objecter"
+              ],
+              [
+                "Parler fort ou avec émotion",
+                "s’écrier, hurler, protester, s’indigner"
+              ],
+              [
+                "Parler doucement ou hésiter",
+                "murmurer, chuchoter, balbutier, souffler"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Rédiger un récit avec dialogue",
+      "introduction": [
+        "Pour écrire un récit complet, on planifie d'abord, puis on rédige en pensant à chaque étape et on termine par une relecture."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Planifier avant d'écrire",
+          "contenu": [
+            "Avant d'écrire, note en cinq lignes les cinq étapes du schéma narratif : qui, où, quel problème, quelles péripéties, quelle fin. Choisis ensuite le moment où le dialogue sera le plus utile : une dispute, une rencontre, une découverte. Un dialogue qui n'apprend rien au lecteur est inutile ; il doit faire avancer l'action ou révéler un caractère.",
+            "Exemple de plan : à Thiès, deux élèves, Moussa et Awa, trouvent un portefeuille dans la cour (perturbateur). Ils hésitent, se disputent, puis décident de le rendre au directeur (péripéties et résolution). À la fin, le propriétaire les remercie et leur offre des livres (situation finale). Le dialogue le plus utile est leur hésitation : on y entend les deux caractères."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Rédiger et relire",
+          "contenu": [
+            "Pendant la rédaction, installe d'abord le décor à l'imparfait, puis fais surgir l'événement au passé simple. Varie les connecteurs temporels. Dans le dialogue, alterne répliques courtes et incises ; ne mets pas plus de deux répliques de suite sans rappeler qui parle si le doute est possible. Termine par une situation finale claire.",
+            "À la relecture, vérifie trois points : les temps (imparfait pour le décor, passé simple pour l'action), la ponctuation du dialogue (deux-points, guillemets, tirets) et les verbes de parole (variés mais naturels). Relis aussi à voix haute : un dialogue doit sonner juste, comme si l'on entendait les personnages."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Mettre un dialogue en forme",
+              "enonce": "Mets en forme : Moussa demande à Awa si elle a vu le portefeuille. Awa répond que non et propose d'aller voir le directeur.",
+              "etapes": [
+                "On annonce la parole : Moussa demanda :",
+                "On écrit les répliques avec guillemets et tiret, puis l'incise après la deuxième réplique."
+              ],
+              "conclusion": "Moussa demanda : « As-tu vu le portefeuille ? — Non, répondit Awa, allons voir le directeur ! »"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Classer les étapes",
+      "enonce": "Associe chaque phrase à une étape : a) Chaque matin, Ibrahima vendait du pain devant le lycée. b) Un jour, son vélo fut volé. c) Il alerta les voisins, interrogea les enfants. d) Un garçon retrouva le vélo. e) Désormais, Ibrahima fermait son vélo à clé.",
+      "corrige_etapes": [
+        "a) Situation initiale : imparfait, cadre habituel.",
+        "b) Élément perturbateur : le vol, au passé simple.",
+        "c) Péripéties : actions qui suivent ; d) résolution : le vélo retrouvé ; e) situation finale : nouvelle habitude, à l'imparfait."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Imparfait ou passé simple ?",
+      "enonce": "Conjugue : « Le soleil (se coucher) quand soudain un cri (retentir). Tout le village (accourir). »",
+      "corrige_etapes": [
+        "« Le soleil se couchait » : imparfait, il s'agit de l'arrière-plan.",
+        "« un cri retentit » et « tout le village accourut » : passé simple, actions brèves et soudaines.",
+        "L'imparfait pose le décor, le passé simple fait avancer l'action."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Ponctuer un dialogue",
+      "enonce": "Ponctue : Le vendeur dit bonjour madame que désirez-vous Awa répondit deux kilos de mangues s'il vous plaît.",
+      "corrige_etapes": [
+        "Le vendeur dit : « Bonjour madame, que désirez-vous ?",
+        "— Deux kilos de mangues, s'il vous plaît, répondit Awa. »",
+        "Deux-points, guillemets, tiret et incise (répondit Awa) sont employés."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Varier les verbes de parole",
+      "enonce": "Remplace « dit » par un verbe plus précis : a) « Au secours ! » dit-il (en criant). b) « Je ne sais pas... » dit-elle (à voix basse). c) « Non, ce n'est pas vrai ! » dit Moussa (en protestant).",
+      "corrige_etapes": [
+        "a) « Au secours ! » s'écria-t-il (ou hurla-t-il).",
+        "b) « Je ne sais pas... » murmura-t-elle (ou balbutia-t-elle).",
+        "c) « Non, ce n'est pas vrai ! » protesta Moussa. Le verbe exprime le ton et l'intention."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Corriger un extrait",
+      "enonce": "Corrige les fautes de présentation : « Awa dit \"Où vas-tu ?\" Moussa répond je vais au marché. »",
+      "corrige_etapes": [
+        "Il manque les deux-points avant la parole et le passage à la ligne avec tiret.",
+        "Version corrigée : Awa demanda : « Où vas-tu ?",
+        "— Je vais au marché, répondit Moussa. » Le verbe est aussi au passé simple pour rester cohérent avec le reste du récit."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Rédiger un récit avec dialogue",
+      "enonce": "Sujet : à Thiès, deux élèves trouvent un portefeuille dans la cour. Raconte la suite en 15 à 20 lignes, en respectant les cinq étapes du schéma narratif, en insérant un dialogue d'au moins quatre répliques et en variant les verbes de parole.",
+      "corrige_etapes": [
+        "Le récit suit les cinq étapes : cadre (imparfait), découverte du portefeuille (élément perturbateur), hésitation et recherche du propriétaire (péripéties), remise au directeur (résolution), remerciements (situation finale).",
+        "Le dialogue est ponctué correctement : deux-points, guillemets, tirets, incises avec verbe puis sujet.",
+        "Les temps sont cohérents : imparfait pour le décor, passé simple pour les actions. Les verbes de parole sont variés (demanda, s'écria, murmura)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "La situation initiale :",
+      "options": [
+        "Présente le cadre et les personnages",
+        "Résout le problème",
+        "Annonce le problème",
+        "Termine le récit"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle ouvre le récit."
+    },
+    {
+      "question": "L'élément perturbateur :",
+      "options": [
+        "Rompt l'équilibre",
+        "Termine le récit",
+        "Décrit le décor",
+        "Clôt le dialogue"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il déclenche l'action."
+    },
+    {
+      "question": "Dans un récit au passé, l'imparfait sert à :",
+      "options": [
+        "Décrire l'arrière-plan",
+        "Raconter un événement brusque",
+        "Poser une question",
+        "Donner un ordre"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il installe le décor et les habitudes."
+    },
+    {
+      "question": "Le passé simple sert à :",
+      "options": [
+        "Raconter des actions brèves",
+        "Décrire un paysage",
+        "Parler au futur",
+        "Donner un ordre"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il fait avancer l'action."
+    },
+    {
+      "question": "Avant un dialogue, on met :",
+      "options": [
+        "Les deux-points",
+        "Un point-virgule",
+        "Des points de suspension",
+        "Une parenthèse"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils annoncent la parole."
+    },
+    {
+      "question": "À chaque changement d'interlocuteur, on met :",
+      "options": [
+        "Un tiret",
+        "Un deux-points",
+        "Une virgule",
+        "Un point-virgule"
+      ],
+      "correctIndex": 0,
+      "explanation": "On va à la ligne avec un tiret."
+    },
+    {
+      "question": "Une incise contient :",
+      "options": [
+        "Le verbe de parole et son sujet",
+        "Seulement un adverbe",
+        "Un titre",
+        "Une date"
+      ],
+      "correctIndex": 0,
+      "explanation": "Par exemple « répondit Aminata »."
+    },
+    {
+      "question": "Dans « répondit-il », le sujet est placé :",
+      "options": [
+        "Après le verbe",
+        "Avant le verbe",
+        "Dans le titre",
+        "Nulle part"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dans une incise, on inverse le sujet."
+    },
+    {
+      "question": "Quel verbe indique un ton très fort ?",
+      "options": [
+        "S'écrier",
+        "Murmurer",
+        "Chuchoter",
+        "Souffler"
+      ],
+      "correctIndex": 0,
+      "explanation": "S'écrier exprime une voix forte."
+    },
+    {
+      "question": "Quel verbe indique une voix très basse ?",
+      "options": [
+        "Murmurer",
+        "Hurler",
+        "S'indigner",
+        "Protester"
+      ],
+      "correctIndex": 0,
+      "explanation": "Murmurer, chuchoter, souffler."
+    },
+    {
+      "question": "La situation finale :",
+      "options": [
+        "Montre le nouvel équilibre",
+        "Annonce le problème",
+        "Présente les personnages",
+        "Contient les péripéties"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle clôt l'histoire."
+    }
+  ],
+  "fiche_memo": [
+    "Schéma narratif : situation initiale, élément perturbateur, péripéties, résolution, situation finale.",
+    "Imparfait : décor, durée, habitude ; passé simple : actions brèves et successives.",
+    "Dialogue : deux-points, guillemets, tiret à chaque changement de parole.",
+    "Incise : verbe de parole puis sujet (répondit Awa).",
+    "Varier les verbes de parole selon le ton : s'écrier, murmurer, répliquer.",
+    "Relire : temps, ponctuation du dialogue, cohérence de l'histoire."
+  ],
+  "lexique": [
+    {
+      "terme": "Schéma narratif",
+      "definition": "Organisation d’un récit en cinq étapes."
+    },
+    {
+      "terme": "Élément perturbateur",
+      "definition": "Événement qui rompt l’équilibre de départ."
+    },
+    {
+      "terme": "Péripétie",
+      "definition": "Action ou obstacle qui fait avancer l’histoire."
+    },
+    {
+      "terme": "Discours direct",
+      "definition": "Paroles rapportées telles qu’elles sont dites, entre guillemets."
+    },
+    {
+      "terme": "Incise",
+      "definition": "Petit groupe qui indique qui parle, glissé dans une réplique."
+    },
+    {
+      "terme": "Verbe de parole",
+      "definition": "Verbe qui introduit des paroles : demander, s’écrier."
+    },
+    {
+      "terme": "Situation finale",
+      "definition": "Moment qui suit le dénouement et montre le nouvel équilibre."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Méthode",
+      "front": "Les étapes du schéma narratif ?",
+      "back": "Situation initiale, perturbateur, péripéties, résolution, situation finale."
+    },
+    {
+      "tag": "Grammaire",
+      "front": "Imparfait ou passé simple ?",
+      "back": "Imparfait : décor ; passé simple : actions brèves."
+    },
+    {
+      "tag": "Ponctuation",
+      "front": "Comment annoncer un dialogue ?",
+      "back": "Deux-points, guillemets, puis tiret à chaque nouvel interlocuteur."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu'est-ce qu'une incise ?",
+      "back": "Un groupe verbe-sujet qui indique qui parle."
+    },
+    {
+      "tag": "Style",
+      "front": "Pourquoi varier les verbes de parole ?",
+      "back": "Pour exprimer le ton et éviter la répétition de « dire »."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment relire un récit ?",
+      "back": "Vérifier les temps, le dialogue et la cohérence de l'histoire."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Lecture et expression",
+  "resume_court": "Structurer un récit selon le schéma narratif, associer imparfait et passé simple, insérer un dialogue en respectant la ponctuation, et varier les verbes introducteurs de parole.",
+  "schemas": [
+    {
+      "id": "5e-fr-04-recit",
+      "titre": "Schéma narratif et mise en forme d'un dialogue",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Le schéma narratif en cinq étapes et la présentation d'un dialogue (deux-points, guillemets, tirets)\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Raconter et faire parler les personnages</text>\n  <rect x=\"10\" y=\"40\" width=\"130\" height=\"70\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"75\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Situation</text><text x=\"75\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">initiale</text><text x=\"75\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">imparfait</text>\n  <line x1=\"140\" y1=\"75\" x2=\"146\" y2=\"75\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"146,67 160,75 146,83\" fill=\"#0F172A\"/>\n  <rect x=\"160\" y=\"40\" width=\"130\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"225\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Élément</text><text x=\"225\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">perturbateur</text><text x=\"225\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">passé simple</text>\n  <line x1=\"290\" y1=\"75\" x2=\"296\" y2=\"75\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"296,67 310,75 296,83\" fill=\"#0F172A\"/>\n  <rect x=\"310\" y=\"40\" width=\"130\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"375\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Péripéties</text><text x=\"375\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">actions successives</text>\n  <line x1=\"440\" y1=\"75\" x2=\"446\" y2=\"75\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"446,67 460,75 446,83\" fill=\"#0F172A\"/>\n  <rect x=\"460\" y=\"40\" width=\"120\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"520\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Résolution</text><text x=\"520\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">le problème se règle</text>\n  <line x1=\"580\" y1=\"75\" x2=\"586\" y2=\"75\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"586,67 600,75 586,83\" fill=\"#0F172A\"/>\n  <rect x=\"600\" y=\"40\" width=\"110\" height=\"70\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"655\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Situation</text><text x=\"655\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">finale</text><text x=\"655\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">nouvel équilibre</text>\n  <rect x=\"20\" y=\"140\" width=\"680\" height=\"170\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Présenter un dialogue dans un récit</text>\n  <text x=\"360\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Le professeur entra et demanda :</text>\n  <text x=\"360\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">« Avez-vous relu la consigne ?</text>\n  <text x=\"360\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">— Oui, monsieur, répondit Aminata.</text>\n  <text x=\"360\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">— Parfait, commençons ! »</text>\n  <text x=\"360\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">deux-points avant · guillemets ouverts au début, fermés à la fin · tiret à chaque changement</text>\n  <text x=\"360\" y=\"298\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">incise après la réplique : verbe puis sujet (répondit Aminata)</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Les cinq étapes : situation initiale, élément perturbateur, péripéties, résolution, situation finale."
+        },
+        {
+          "num": 2,
+          "label": "Imparfait pour le décor et les états, passé simple pour les actions brèves."
+        },
+        {
+          "num": 3,
+          "label": "Dialogue : deux-points, guillemets, tirets et incises avec verbe puis sujet."
+        }
+      ]
+    }
+  ]
+}

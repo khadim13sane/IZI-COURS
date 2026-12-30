@@ -1,0 +1,513 @@
+{
+  "id": "5eme-fr-12-mots-style",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "francais",
+  "numero_chapitre": 12,
+  "titre_chapitre": "Les mots et le style",
+  "duree_heures": 10,
+  "objectifs_pedagogiques": [
+    "Adapter le registre de langue (familier, courant, soutenu) à la situation.",
+    "Distinguer sens propre et sens figuré, synonymes, antonymes.",
+    "Repérer et construire un champ lexical.",
+    "Reconnaître et employer la comparaison, la métaphore, la personnification et l’hyperbole."
+  ],
+  "prerequis": [
+    "Les classes de mots.",
+    "La comparaison (comme).",
+    "Les lettres et messages : vouvoiement et tutoiement."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "« Un bouquin » est un mot du registre :",
+      "options": [
+        "Familier",
+        "Soutenu",
+        "Courant",
+        "Poétique"
+      ],
+      "correctIndex": 0,
+      "explanation": "On dit « un livre » en registre courant."
+    },
+    {
+      "question": "Deux mots de sens contraire sont :",
+      "options": [
+        "Des antonymes",
+        "Des synonymes",
+        "Des homophones",
+        "Des rimes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Courageux et lâche sont antonymes."
+    },
+    {
+      "question": "Quel mot est le plus recherché ?",
+      "options": [
+        "Un ouvrage",
+        "Un bouquin",
+        "Un truc",
+        "Un machin"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ouvrage appartient au registre soutenu."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Les registres de langue",
+      "introduction": [
+        "On ne parle pas de la même façon à un camarade dans la cour, à une commerçante du marché Sandaga à Dakar ou au directeur du collège. Cette adaptation s'appelle le choix du registre de langue."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Familier, courant, soutenu",
+          "contenu": [
+            "Le **registre familier** s'emploie à l'oral entre proches : vocabulaire relâché, phrases courtes, abréviations (« un bouquin », « avoir la trouille », « Tu viens ? »). Le **registre courant** est la langue neutre et correcte de tous les jours : « un livre », « avoir peur », « Est-ce que tu viens ? ». Le **registre soutenu** utilise un vocabulaire recherché et une syntaxe soignée : « un ouvrage », « éprouver de l'effroi », « Viendras-tu ? ».",
+            "Le registre dépend de la **situation de communication** : qui parle, à qui, où, pourquoi. À l'école, devant la classe, on emploie le courant ; dans une lettre au maire, le soutenu ; avec un ami, le familier est acceptable à l'oral. Le registre se reconnaît au vocabulaire, à la grammaire (négation sans « ne », inversion du sujet) et à la prononciation."
+          ],
+          "tableau": {
+            "titre": "Trois registres",
+            "headers": [
+              "Familier",
+              "Courant",
+              "Soutenu"
+            ],
+            "rows": [
+              [
+                "un bouquin",
+                "un livre",
+                "un ouvrage"
+              ],
+              [
+                "avoir la trouille",
+                "avoir peur",
+                "éprouver de l’effroi"
+              ],
+              [
+                "Tu viens ?",
+                "Est-ce que tu viens ?",
+                "Viendras-tu ?"
+              ],
+              [
+                "un gamin",
+                "un enfant",
+                "un bambin"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Changer de registre",
+          "contenu": [
+            "Pour transformer une phrase, on remplace les **mots** (verbes, noms, adjectifs), on change la **construction** (forme interrogative ou négative), puis on vérifie que le **ton** reste le même. Exemple : « Il a pas voulu bosser » (familier) devient « Il n'a pas voulu travailler » (courant) puis « Il a refusé de travailler » (soutenu).",
+            "Attention : un registre plus élevé n'est pas toujours meilleur. Un texte trop recherché devient lourd et artificiel ; un langage trop familier en situation officielle est mal perçu. L'important est la **cohérence** : on n'emploie pas « bouquin » et « ouvrage » dans la même phrase sans raison."
+          ],
+          "attention": "Méthode et pièges fréquents : ne mélange pas les registres dans un même texte. Ne confonds pas registre familier (« bagnole ») et vocabulaire incorrect (« chuis »). Dans une rédaction, vise le registre courant et évite l'argot et les abréviations de SMS. Retiens enfin que le registre soutenu se reconnaît surtout à la précision du vocabulaire, pas à la longueur des phrases."
+        }
+      ],
+      "schema_ids": [
+        "5e-fr-12-style"
+      ]
+    },
+    {
+      "titre": "Le sens des mots",
+      "introduction": [
+        "Un mot n'a pas toujours le même sens : il dépend du contexte. Savoir passer du sens propre au sens figuré, et reconnaître les mots qui vont ensemble, aide à comprendre et à écrire."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Sens propre, sens figuré",
+          "contenu": [
+            "Le **sens propre** est le sens premier, concret : « **dévorer** un fruit ». Le **sens figuré** est un sens imagé, né d'un rapprochement : « **dévorer** un roman » signifie le lire avec passion. De même, « une pluie de compliments » ne désigne pas de l'eau. On repère le sens figuré quand le sens propre n'a pas de sens dans le contexte.",
+            "Les **expressions figées** sont presque toujours figurées : « avoir un cœur d'or » (être très généreux), « prendre ses jambes à son cou » (s'enfuir). Pour les comprendre, on cherche l'image puis le sens. Le sens figuré enrichit le style, mais abuser des expressions toutes faites alourdit le texte."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Synonymes, antonymes, champ lexical",
+          "contenu": [
+            "Deux **synonymes** ont un sens voisin (courageux / brave) ; deux **antonymes** ont un sens contraire (courageux / lâche). Ils appartiennent à la **même classe grammaticale** : un nom a un synonyme nom, un verbe un synonyme verbe. Aucun synonyme n'est parfait : « maison » et « demeure » n'ont pas le même registre.",
+            "Un **champ lexical** regroupe tous les mots (noms, verbes, adjectifs) qui se rapportent à un même thème dans un texte. Le champ lexical de la mer comprend : vagues, pirogue, écume, naviguer, salé. Relever un champ lexical permet de trouver le thème d'un passage et l'atmosphère qu'il crée. Un champ lexical de la peur (trembler, frisson, ombre, silence) installe l'angoisse."
+          ],
+          "methode": {
+            "titre": "Relever un champ lexical",
+            "etapes": [
+              "Lire le texte et repérer le thème qui revient.",
+              "Relever les mots (noms, verbes, adjectifs) qui se rapportent à ce thème.",
+              "Les regrouper et leur donner un titre.",
+              "Expliquer l’effet produit sur le lecteur."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Les figures de style",
+      "introduction": [
+        "Les figures de style donnent du relief à l'expression : elles créent une image ou mettent une idée en valeur. En 5ème, on reconnaît et on produit quatre figures."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Comparaison et métaphore",
+          "contenu": [
+            "La **comparaison** rapproche deux éléments à l'aide d'un **outil de comparaison** (comme, tel, pareil à, semblable à) : « Il est fort **comme** un lion. » La **métaphore** les rapproche **sans outil** : « Ce lion sur le terrain a gagné le match. » Dans une comparaison, on retrouve le comparé (celui dont on parle), le comparant (l'image) et le point commun.",
+            "Exemple : « La lagune brillait comme un miroir d'argent. » Le comparé est la lagune, le comparant le miroir, le point commun la surface brillante. Pour transformer une comparaison en métaphore, on supprime l'outil : « La lagune était un miroir d'argent. » La métaphore est plus forte, mais aussi plus condensée."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Personnification et hyperbole",
+          "contenu": [
+            "La **personnification** donne à une chose, à un animal ou à une idée des traits ou des actions **humaines** : « Le soleil souriait à la ville », « La mer chuchote à l'oreille des pêcheurs ». L'**hyperbole** est une **exagération** qui grossit la réalité : « Je t'ai appelé mille fois ! », « Il y avait un monde fou au marché de Dakar ».",
+            "Ces figures traduisent une émotion : la personnification rend le décor vivant, l'hyperbole exprime l'enthousiasme, la colère ou l'admiration. Elles s'emploient avec mesure : un texte rempli d'hyperboles perd en force. Avant d'employer une figure, demande-toi quel effet tu veux produire sur le lecteur."
+          ],
+          "tableau": {
+            "titre": "Boîte à outils stylistique",
+            "headers": [
+              "Figure",
+              "Définition",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Comparaison",
+                "Rapprochement avec outil",
+                "Fort comme un lion"
+              ],
+              [
+                "Métaphore",
+                "Rapprochement sans outil",
+                "Ce lion sur le terrain"
+              ],
+              [
+                "Personnification",
+                "Traits humains donnés à une chose",
+                "Le soleil souriait à la ville"
+              ],
+              [
+                "Hyperbole",
+                "Exagération",
+                "Je t’ai appelé mille fois"
+              ]
+            ]
+          },
+          "exemples_resolus": [
+            {
+              "titre": "Identifier les figures",
+              "enonce": "Nomme la figure : « Le vent hurlait dans les ruelles de Saint-Louis. Les vagues, pareilles à des montagnes, s'abattaient sur la plage. »",
+              "etapes": [
+                "« Le vent hurlait » : le vent agit comme un être vivant, c'est une personnification.",
+                "« pareilles à des montagnes » : l'outil « pareilles à » relie les vagues et les montagnes ; c'est une comparaison, qui contient aussi une hyperbole."
+              ],
+              "conclusion": "Le texte contient une personnification et une comparaison avec une nuance d'hyperbole."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Classer les registres",
+      "enonce": "Classe en registre familier, courant ou soutenu : a) « Il a la trouille. » b) « Il a peur. » c) « Il éprouve de l'effroi. » d) « Tu viens ? » e) « Viendras-tu ? »",
+      "corrige_etapes": [
+        "a) Familier : « la trouille » est une expression de l'oral.",
+        "b) Courant : vocabulaire neutre ; c) soutenu : « éprouver de l'effroi » est recherché.",
+        "d) Familier ou courant selon le contexte (intonation) ; e) soutenu : inversion du sujet."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Propre ou figuré ?",
+      "enonce": "Dis si le mot en gras est employé au sens propre ou figuré : a) Il **dévore** un fruit. b) Elle **dévore** un roman. c) Une **pluie** de compliments. d) La **pluie** tombe sur Dakar.",
+      "corrige_etapes": [
+        "a) Sens propre : manger avidement.",
+        "b) Sens figuré : lire avec passion.",
+        "c) Sens figuré : beaucoup de compliments ; d) sens propre : l'eau qui tombe du ciel."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Synonymes et antonymes",
+      "enonce": "Donne un synonyme et un antonyme : a) rapide ; b) courageux ; c) petit.",
+      "corrige_etapes": [
+        "a) rapide : synonyme vif ou prompt ; antonyme lent.",
+        "b) courageux : synonyme brave ; antonyme lâche.",
+        "c) petit : synonyme minuscule ; antonyme grand. Chaque mot reste dans la même classe grammaticale (adjectif)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Reconnaître les figures",
+      "enonce": "Nomme la figure : a) « Cet homme est un roc. » b) « Elle court comme le vent. » c) « La nuit avalait la ville. » d) « J'ai mille choses à faire ! »",
+      "corrige_etapes": [
+        "a) Métaphore : pas d'outil de comparaison.",
+        "b) Comparaison : l'outil « comme » relie « elle » et « le vent ».",
+        "c) Personnification : la nuit « avale » ; d) hyperbole : « mille choses » est une exagération."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Champ lexical",
+      "enonce": "Relève le champ lexical dans : « Le marché de Kaolack s'éveillait : les étals débordaient de mangues, les vendeuses criaient les prix, les clients marchandaient. » Donne-lui un titre.",
+      "corrige_etapes": [
+        "Mots relevés : marché, étals, mangues, vendeuses, prix, clients, marchandaient.",
+        "Titre possible : le commerce, ou le marché.",
+        "Le champ lexical crée une atmosphère animée et montre que le thème du passage est la vie du marché."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Écrire avec style",
+      "enonce": "Sujet : décris en 8 à 10 lignes l'arrivée des pirogues au port de Mbour. Emploie le registre courant, un champ lexical de la mer, une comparaison, une métaphore, une personnification et une hyperbole. Souligne ensuite chaque figure et nomme-la.",
+      "corrige_etapes": [
+        "Le texte reste en registre courant, sans argot, avec un champ lexical de la mer : pirogue, vague, filet, écume, pêcheur.",
+        "Il contient par exemple : « les pirogues glissaient comme des oiseaux » (comparaison), « la plage était un tapis de voiles » (métaphore), « la mer chuchotait aux pêcheurs » (personnification), « mille mouettes criaient » (hyperbole).",
+        "Chaque figure est soulignée et nommée correctement ; les images servent la description et ne s'accumulent pas au hasard."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Le registre familier s'emploie :",
+      "options": [
+        "Entre proches, à l'oral",
+        "Dans un discours officiel",
+        "Dans une loi",
+        "Dans un traité"
+      ],
+      "correctIndex": 0,
+      "explanation": "C'est la langue de l'intimité."
+    },
+    {
+      "question": "« Un ouvrage » est du registre :",
+      "options": [
+        "Soutenu",
+        "Familier",
+        "Courant",
+        "Vulgaire"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il est plus recherché que « livre »."
+    },
+    {
+      "question": "Le sens propre est :",
+      "options": [
+        "Le sens premier, concret",
+        "Un sens imagé",
+        "Un sens inventé",
+        "Un sens contraire"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dévorer un fruit."
+    },
+    {
+      "question": "« Dévorer un roman » est :",
+      "options": [
+        "Au sens figuré",
+        "Au sens propre",
+        "Un antonyme",
+        "Une rime"
+      ],
+      "correctIndex": 0,
+      "explanation": "Cela signifie le lire avec passion."
+    },
+    {
+      "question": "Deux synonymes ont :",
+      "options": [
+        "Un sens voisin",
+        "Un sens contraire",
+        "La même orthographe",
+        "Aucun rapport"
+      ],
+      "correctIndex": 0,
+      "explanation": "Courageux et brave."
+    },
+    {
+      "question": "Deux antonymes ont :",
+      "options": [
+        "Un sens contraire",
+        "Un sens voisin",
+        "La même prononciation",
+        "Le même registre"
+      ],
+      "correctIndex": 0,
+      "explanation": "Courageux et lâche."
+    },
+    {
+      "question": "Un champ lexical regroupe :",
+      "options": [
+        "Les mots d'un même thème",
+        "Les mots de même sens",
+        "Les mots de même rime",
+        "Les mots de même longueur"
+      ],
+      "correctIndex": 0,
+      "explanation": "Par exemple les mots de la mer."
+    },
+    {
+      "question": "« Fort comme un lion » est :",
+      "options": [
+        "Une comparaison",
+        "Une métaphore",
+        "Une hyperbole",
+        "Une personnification"
+      ],
+      "correctIndex": 0,
+      "explanation": "L'outil est « comme »."
+    },
+    {
+      "question": "« Ce lion sur le terrain » est :",
+      "options": [
+        "Une métaphore",
+        "Une comparaison",
+        "Une hyperbole",
+        "Une rime"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il n'y a pas d'outil."
+    },
+    {
+      "question": "« Le soleil souriait » est :",
+      "options": [
+        "Une personnification",
+        "Une comparaison",
+        "Une métaphore",
+        "Un proverbe"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le soleil agit comme un humain."
+    },
+    {
+      "question": "« Je t'ai appelé mille fois » est :",
+      "options": [
+        "Une hyperbole",
+        "Une comparaison",
+        "Une personnification",
+        "Une définition"
+      ],
+      "correctIndex": 0,
+      "explanation": "C'est une exagération."
+    }
+  ],
+  "fiche_memo": [
+    "Trois registres : familier, courant, soutenu ; adapter à la situation.",
+    "Sens propre : concret ; sens figuré : imagé.",
+    "Synonymes : sens voisin ; antonymes : sens contraire ; même classe grammaticale.",
+    "Champ lexical : mots d'un même thème dans un texte.",
+    "Comparaison avec outil ; métaphore sans outil.",
+    "Personnification : traits humains à une chose ; hyperbole : exagération."
+  ],
+  "lexique": [
+    {
+      "terme": "Registre de langue",
+      "definition": "Niveau de langue : familier, courant ou soutenu."
+    },
+    {
+      "terme": "Sens figuré",
+      "definition": "Sens imagé d’un mot ou d’une expression."
+    },
+    {
+      "terme": "Synonyme",
+      "definition": "Mot de sens voisin d’un autre."
+    },
+    {
+      "terme": "Antonyme",
+      "definition": "Mot de sens contraire."
+    },
+    {
+      "terme": "Champ lexical",
+      "definition": "Ensemble de mots relatifs à un même thème."
+    },
+    {
+      "terme": "Figure de style",
+      "definition": "Procédé qui donne du relief à l’expression."
+    },
+    {
+      "terme": "Hyperbole",
+      "definition": "Exagération volontaire."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Trois registres de langue ?",
+      "back": "Familier, courant, soutenu."
+    },
+    {
+      "tag": "Distinction",
+      "front": "Sens propre ou figuré ?",
+      "back": "Propre : concret ; figuré : imagé."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu'est-ce qu'un champ lexical ?",
+      "back": "Les mots d'un même thème dans un texte."
+    },
+    {
+      "tag": "Figure",
+      "front": "Comparaison ou métaphore ?",
+      "back": "Comparaison : avec outil ; métaphore : sans outil."
+    },
+    {
+      "tag": "Figure",
+      "front": "Qu'est-ce que la personnification ?",
+      "back": "Donner des traits humains à une chose ou à un animal."
+    },
+    {
+      "tag": "Figure",
+      "front": "Qu'est-ce que l'hyperbole ?",
+      "back": "Une exagération qui grossit la réalité."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Langue",
+  "resume_court": "Adapter le registre de langue à la situation, distinguer sens propre et sens figuré, utiliser synonymes, antonymes et champs lexicaux, reconnaître et employer les figures de style essentielles de la classe de cinquième.",
+  "schemas": [
+    {
+      "id": "5e-fr-12-style",
+      "titre": "Registres de langue, sens des mots et figures de style",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Trois registres de langue, sens propre et figuré, champ lexical, et quatre figures de style : comparaison, métaphore, personnification, hyperbole\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les mots et le style</text>\n  <rect x=\"15\" y=\"38\" width=\"220\" height=\"100\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"125\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Familier</text><text x=\"125\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">un bouquin</text><text x=\"125\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">avoir la trouille</text><text x=\"125\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Tu viens ?</text>\n  <rect x=\"250\" y=\"38\" width=\"220\" height=\"100\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Courant</text><text x=\"360\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">un livre</text><text x=\"360\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">avoir peur</text><text x=\"360\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Est-ce que tu viens ?</text>\n  <rect x=\"485\" y=\"38\" width=\"220\" height=\"100\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"595\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Soutenu</text><text x=\"595\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">un ouvrage</text><text x=\"595\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">éprouver de l’effroi</text><text x=\"595\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Viendras-tu ?</text>\n  <text x=\"360\" y=\"162\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">On adapte le registre au destinataire et à la situation</text>\n  <rect x=\"15\" y=\"178\" width=\"340\" height=\"60\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"185\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Sens propre et sens figuré</text><text x=\"185\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">dévorer un fruit / dévorer un roman</text>\n  <rect x=\"365\" y=\"178\" width=\"340\" height=\"60\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"535\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Champ lexical</text><text x=\"535\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">mer : vagues, pirogue, écume, naviguer, salé</text>\n  <rect x=\"15\" y=\"252\" width=\"165\" height=\"62\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"97\" y=\"274\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Comparaison</text><text x=\"97\" y=\"294\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">fort comme un lion</text>\n  <rect x=\"192\" y=\"252\" width=\"165\" height=\"62\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"274\" y=\"274\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Métaphore</text><text x=\"274\" y=\"294\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">ce lion sur le terrain</text>\n  <rect x=\"369\" y=\"252\" width=\"165\" height=\"62\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"451\" y=\"274\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Personnification</text><text x=\"451\" y=\"294\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">le soleil souriait</text>\n  <rect x=\"546\" y=\"252\" width=\"159\" height=\"62\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"625\" y=\"274\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Hyperbole</text><text x=\"625\" y=\"294\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">je t’ai appelé mille fois</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Trois registres : familier, courant, soutenu, choisis selon la situation."
+        },
+        {
+          "num": 2,
+          "label": "Sens propre et sens figuré, synonymes, antonymes et champ lexical."
+        },
+        {
+          "num": 3,
+          "label": "Quatre figures : comparaison, métaphore, personnification, hyperbole."
+        }
+      ]
+    }
+  ]
+}

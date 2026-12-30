@@ -1,0 +1,500 @@
+{
+  "id": "5eme-fr-02-epopee-mythes",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "francais",
+  "numero_chapitre": 2,
+  "titre_chapitre": "L’épopée, les mythes et les légendes",
+  "duree_heures": 8,
+  "objectifs_pedagogiques": [
+    "Distinguer l’épopée, le mythe et la légende par leur but et leurs personnages.",
+    "Identifier les caractéristiques du héros épique et la présence du merveilleux.",
+    "Comprendre le rôle du griot dans la transmission de l’histoire orale africaine.",
+    "Repérer et employer l’hyperbole, l’apostrophe et la répétition dans un récit épique."
+  ],
+  "prerequis": [
+    "La notion de récit et de schéma narratif.",
+    "La comparaison et la métaphore.",
+    "La différence entre récit oral et récit écrit."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Un récit transmis à l’oral de génération en génération est :",
+      "options": [
+        "Un récit de tradition orale",
+        "Un roman policier",
+        "Un article de journal",
+        "Une lettre"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les épopées, mythes et légendes ont d’abord été racontés à voix haute."
+    },
+    {
+      "question": "Un héros est un personnage qui :",
+      "options": [
+        "Accomplit des exploits",
+        "Reste toujours caché",
+        "N’agit jamais",
+        "Est toujours un animal"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le héros se distingue par ses actions exceptionnelles."
+    },
+    {
+      "question": "Comment appelle-t-on une exagération volontaire ?",
+      "options": [
+        "Une hyperbole",
+        "Une rime",
+        "Une didascalie",
+        "Une strophe"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’hyperbole grossit la réalité pour impressionner."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Qu’est-ce qu’une épopée ?",
+      "introduction": [
+        "Le soir, dans un village du Sine, un vieux conteur rassemble les enfants autour de lui et commence : « Écoutez, fils du pays... ». Avant que les livres existent, c'est ainsi que les peuples se souvenaient de leur histoire : par la parole d'un homme qui avait appris par cœur les exploits de ses ancêtres."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Un long récit héroïque",
+          "contenu": [
+            "L'**épopée** est un long récit, souvent transmis à l'oral avant d'être écrit, qui célèbre les **exploits extraordinaires** d'un héros au service de tout un peuple. Elle raconte la fondation d'un royaume, une guerre décisive ou un voyage plein d'épreuves. Le narrateur y glorifie le héros et rappelle à ses auditeurs les valeurs de leur communauté : courage, solidarité, fidélité à la parole donnée.",
+            "Dans l'espace ouest-africain, l'exemple majeur est « Soundjata ou l'épopée mandingue », texte recueilli par l'écrivain guinéen Djibril Tamsir Niane et publié en 1960. Il raconte comment **Soundjata Keïta**, enfant infirme que l'on méprise, devient le fondateur de l'Empire du Mali : fils de Sogolon, il surmonte son handicap, se dresse sur ses jambes, rassemble une armée et vainc le roi sorcier Soumaoro Kanté à la bataille de Kirina, vers 1235."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Le héros épique et le merveilleux",
+          "contenu": [
+            "Le **héros épique** a un destin hors du commun : sa naissance est souvent **annoncée par une prophétie**, il traverse des **épreuves** qui font de lui un homme d'exception, il bénéficie de l'aide de forces surnaturelles et sa victoire fonde l'unité de la communauté. On le célèbre pour ce qu'il a fait, non pour sa vie privée.",
+            "Le **merveilleux** est l'ensemble des éléments surnaturels (devins, génies, objets magiques, pouvoirs étranges) que le récit accepte comme naturels. Dans l'épopée de Soundjata, la prophétie des devins, la force prodigieuse du héros et la magie du roi Soumaoro appartiennent au merveilleux. Contrairement au fantastique, personne ne doute : le surnaturel fait partie du monde du récit."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confonds pas le héros épique avec un héros de roman moderne : il ne change pas de caractère et n'a pas de doutes, il incarne un idéal. Ne confonds pas non plus merveilleux (le surnaturel est admis) et fantastique (le surnaturel inquiète et suscite le doute). Enfin, une épopée n'est pas un livre d'histoire : elle mêle des faits réels et des éléments imaginaires."
+        }
+      ],
+      "schema_ids": [
+        "5e-fr-02-epopee"
+      ]
+    },
+    {
+      "titre": "Le griot et la tradition orale",
+      "introduction": [
+        "Dans la tradition d'Afrique de l'Ouest, l'histoire ne s'apprend pas seulement dans les livres. Elle est portée par des hommes et des femmes dont le métier est de parler : les griots."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "La mémoire vivante du peuple",
+          "contenu": [
+            "Le **griot** (**djéli** en pays mandingue, **géwél** en wolof) est la **mémoire vivante** de sa communauté. Accompagné de la kora, du balafon ou du tambour, il récite les généalogies des grandes familles, raconte les exploits des ancêtres, conseille les rois et anime les cérémonies de mariage et de baptême. Il apprend de son père, qui l'a appris du sien : la transmission se fait de bouche à oreille.",
+            "Dans l'épopée de Soundjata, le griot du roi, Balla Fasséké, tient un rôle essentiel : il accompagne le héros, lui donne des conseils et chante ses victoires. Le griot n'est donc pas seulement un artiste : il est le gardien des règles et de la parole d'un peuple, et son récit donne une forme au souvenir collectif."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Le style épique",
+          "contenu": [
+            "Pour grandir le héros et retenir l'attention du public, le griot emploie des procédés qui se retrouvent dans les épopées du monde entier. L'**hyperbole** exagère pour impressionner : « Sa voix faisait trembler les murailles. » L'**apostrophe** interpelle directement l'auditoire : « Écoutez, fils du Mali ! » La **répétition** et les formules fixes aident la mémoire et rythment le récit.",
+            "La **comparaison** et la **métaphore** donnent des images grandioses : « Il était fort comme dix lions », « Cet homme est un baobab ». Les **proverbes** et les devises rappellent les valeurs transmises : le courage, la patience, le respect des anciens. Quand tu lis un récit épique, relève donc ces procédés : ils montrent comment le narrateur veut faire admirer son héros."
+          ],
+          "tableau": {
+            "titre": "Procédés du style épique",
+            "headers": [
+              "Procédé",
+              "Effet",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Hyperbole",
+                "Grandir le héros par l’exagération",
+                "« Il arracha le baobab à mains nues. »"
+              ],
+              [
+                "Apostrophe",
+                "S’adresser directement au public",
+                "« Écoutez, fils du pays ! »"
+              ],
+              [
+                "Répétition",
+                "Rythmer le récit, aider la mémoire",
+                "« Il marcha, marcha, marcha encore. »"
+              ],
+              [
+                "Comparaison",
+                "Donner une image forte",
+                "« Fort comme un lion »"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Comparer épopée, mythe et légende",
+      "introduction": [
+        "Ces trois genres appartiennent au patrimoine oral, mais chacun a son but. Savoir les distinguer évite bien des confusions dans les textes d'étude."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Trois genres, trois buts",
+          "contenu": [
+            "Le **mythe** explique l'**origine du monde**, des dieux ou d'une coutume ; ses personnages sont des dieux, des esprits ou des premiers ancêtres. La **légende** part d'un **lieu** ou d'un **fait réel** que l'imagination populaire transforme : à Saint-Louis, on raconte que Mame Coumba Bang, génie du fleuve, veille sur les eaux et sur les pêcheurs. L'**épopée** magnifie l'**histoire guerrière ou fondatrice d'un peuple**.",
+            "Un même récit peut mêler les genres : l'épopée de Soundjata contient des éléments de légende (le baobab arraché pour sa mère) et de mythe (la force donnée par les ancêtres). Pour classer un texte, pose-toi trois questions : explique-t-il l'origine de quelque chose ? Part-il d'un lieu ou d'un fait réel ? Raconte-t-il les exploits d'un chef pour son peuple ?"
+          ],
+          "tableau": {
+            "titre": "Comparer les trois genres",
+            "headers": [
+              "Genre",
+              "But principal",
+              "Personnages typiques"
+            ],
+            "rows": [
+              [
+                "Épopée",
+                "Célébrer les exploits fondateurs d’un peuple",
+                "Héros guerrier, roi, griot"
+              ],
+              [
+                "Mythe",
+                "Expliquer l’origine du monde ou d’une coutume",
+                "Dieux, esprits, premiers ancêtres"
+              ],
+              [
+                "Légende",
+                "Raconter un fait merveilleux lié à un lieu réel",
+                "Personnages historiques ou locaux idéalisés"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "3.2",
+          "titre": "Raconter à la manière du griot",
+          "contenu": [
+            "Pour écrire un passage épique, commence par une **apostrophe** au public, présente le héros par ses qualités, enchaîne les **épreuves** et utilise des **hyperboles** pour montrer sa force. Termine par une formule qui fixe la mémoire : « C'est ainsi que... ». Garde un rythme de parole : phrases courtes, répétitions, exclamations.",
+            "Exemple : « Écoutez, enfants de Thiès, l'histoire du forgeron Demba ! Quand il frappait le fer, la terre tremblait ; quand il levait son marteau, le soleil reculait. Seul, il bâtit le rempart de la ville en une nuit. C'est ainsi que Thiès fut sauvée. » On y repère une apostrophe, deux hyperboles et une formule finale."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Repérer les procédés",
+              "enonce": "Dans la phrase « Écoutez, fils du Mali ! Sa voix faisait trembler les murailles », quels procédés repères-tu ?",
+              "etapes": [
+                "« Écoutez, fils du Mali ! » s'adresse directement au public : c'est une apostrophe.",
+                "« Sa voix faisait trembler les murailles » exagère la puissance du héros : c'est une hyperbole."
+              ],
+              "conclusion": "La phrase combine une apostrophe et une hyperbole, deux procédés typiques du style épique."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Classer les récits",
+      "enonce": "Classe chaque récit en épopée, mythe ou légende : a) le récit des exploits de Soundjata, fondateur de l'Empire du Mali ; b) un récit qui explique pourquoi le baobab semble avoir ses racines en l'air ; c) l'histoire de Mame Coumba Bang, génie du fleuve de Saint-Louis.",
+      "corrige_etapes": [
+        "a) Épopée : elle célèbre un héros fondateur et son peuple.",
+        "b) Mythe : le récit explique l'origine d'une particularité de la nature, par une explication imaginaire.",
+        "c) Légende : elle part d'un lieu réel, le fleuve de Saint-Louis, et le transforme par l'imagination."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Hyperbole ou pas ?",
+      "enonce": "Dis quelles phrases contiennent une hyperbole : a) « Il arracha le baobab à mains nues. » b) « Il marcha vers le puits. » c) « Mille guerriers tombaient devant lui. » d) « Il ouvrit la porte. »",
+      "corrige_etapes": [
+        "a) Hyperbole : arracher un baobab à mains nues est une exagération.",
+        "c) Hyperbole : l'exagération (mille guerriers à lui seul) grandit le héros.",
+        "b) et d) Il n'y a pas d'hyperbole : ce sont des actions ordinaires, décrites simplement."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Le vocabulaire du griot",
+      "enonce": "Réponds : 1) Comment appelle-t-on le griot en pays mandingue et en wolof ? 2) Cite deux instruments qui l'accompagnent. 3) Cite deux choses qu'il récite ou raconte.",
+      "corrige_etapes": [
+        "1) Le griot se dit djéli en pays mandingue et géwél en wolof.",
+        "2) Il est accompagné par la kora et le balafon, ou par le tambour.",
+        "3) Il récite les généalogies et raconte les exploits des ancêtres."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Les traits du héros épique",
+      "enonce": "Soundjata, enfant infirme et méprisé, est annoncé par une prophétie, se lève un jour sur ses jambes, rassemble une armée et vainc Soumaoro Kanté. Relève trois traits du héros épique dans ce résumé et explique-les.",
+      "corrige_etapes": [
+        "Naissance annoncée : une prophétie annonce un destin hors du commun.",
+        "Épreuves surmontées : l'infirmité, le mépris, puis la guerre contre Soumaoro.",
+        "Victoire fondatrice : la victoire de Kirina crée l'Empire du Mali et unit les peuples ; le héros agit pour tout un peuple."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Écrire à la manière du griot",
+      "enonce": "Rédige cinq lignes qui célèbrent un champion de lutte de Dakar à la manière d'un griot, avec une apostrophe, deux hyperboles et une comparaison.",
+      "corrige_etapes": [
+        "Exemple : « Écoutez, gens de Dakar, l'histoire du lutteur Ibrahima ! Quand il entra dans l'arène, le sable trembla. Il saisit son adversaire comme on lève un sac de mil. »",
+        "L'apostrophe est « Écoutez, gens de Dakar » ; les hyperboles sont « le sable trembla » et l'exploit exagéré ; la comparaison est « comme on lève un sac de mil ».",
+        "Le texte garde un rythme oral : phrases courtes et formule d'ouverture."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Analyser un extrait épique",
+      "enonce": "Texte : « Écoutez, enfants de Thiès, la voix du temps ancien ! Il se leva, et la terre trembla comme sous le pas de mille éléphants. Le fleuve recula devant lui. Ses ennemis, pareils à des feuilles mortes, s'enfuirent dans la nuit. » Questions : 1) À qui s'adresse le narrateur ? 2) Relève deux hyperboles. 3) Relève une comparaison. 4) Quel genre de récit est-ce ? Justifie.",
+      "corrige_etapes": [
+        "1) Le narrateur s'adresse au public, « enfants de Thiès », par une apostrophe.",
+        "2) Hyperboles : « la terre trembla » et « le fleuve recula devant lui » (la nature obéit au héros).",
+        "3) Comparaisons : « comme sous le pas de mille éléphants » et « pareils à des feuilles mortes ».",
+        "4) C'est un extrait d'épopée : un héros extraordinaire, un style oral avec apostrophe, hyperboles et comparaisons, qui célèbre ses exploits."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "L'épopée raconte :",
+      "options": [
+        "Les exploits d'un héros au service d'un peuple",
+        "Un fait divers",
+        "Une recette",
+        "Un voyage touristique"
+      ],
+      "correctIndex": 0,
+      "explanation": "C'est sa définition."
+    },
+    {
+      "question": "Le mythe sert à :",
+      "options": [
+        "Expliquer l'origine du monde ou d'une coutume",
+        "Annoncer la météo",
+        "Raconter une journée ordinaire",
+        "Décrire un paysage"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le mythe explique les origines."
+    },
+    {
+      "question": "Une légende part :",
+      "options": [
+        "D'un lieu ou d'un fait réel",
+        "D'un dictionnaire",
+        "D'un calcul",
+        "D'un tableau"
+      ],
+      "correctIndex": 0,
+      "explanation": "L'imagination transforme un fait réel."
+    },
+    {
+      "question": "Soundjata Keïta est le fondateur :",
+      "options": [
+        "De l'Empire du Mali",
+        "De la ville de Dakar",
+        "Du royaume du Ghana",
+        "Du Sénégal actuel"
+      ],
+      "correctIndex": 0,
+      "explanation": "L'épopée raconte la fondation de l'Empire du Mali."
+    },
+    {
+      "question": "Le griot est appelé djéli :",
+      "options": [
+        "En pays mandingue",
+        "En Europe",
+        "Au Canada",
+        "En Asie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Djéli est le terme mandingue."
+    },
+    {
+      "question": "Une hyperbole est :",
+      "options": [
+        "Une exagération",
+        "Une rime",
+        "Une question",
+        "Un vers"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle grossit la réalité."
+    },
+    {
+      "question": "« Écoutez, fils du Mali ! » est :",
+      "options": [
+        "Une apostrophe",
+        "Une métaphore",
+        "Une didascalie",
+        "Une comparaison"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le narrateur interpelle son public."
+    },
+    {
+      "question": "Le merveilleux est :",
+      "options": [
+        "Le surnaturel admis comme normal",
+        "Le surnaturel qui inquiète",
+        "La réalité pure",
+        "Un genre de poésie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dans le merveilleux, personne ne doute."
+    },
+    {
+      "question": "Le héros épique est souvent annoncé par :",
+      "options": [
+        "Une prophétie",
+        "Un journal",
+        "Une carte",
+        "Un règlement"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sa naissance est souvent annoncée."
+    },
+    {
+      "question": "« Fort comme un lion » est :",
+      "options": [
+        "Une comparaison",
+        "Une métaphore",
+        "Une hyperbole seulement",
+        "Un proverbe"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle contient l'outil « comme »."
+    },
+    {
+      "question": "Le griot transmet les récits :",
+      "options": [
+        "À l'oral",
+        "Seulement par écrit",
+        "Par télévision",
+        "Par lettre"
+      ],
+      "correctIndex": 0,
+      "explanation": "La tradition est orale."
+    }
+  ],
+  "fiche_memo": [
+    "Épopée : exploits d'un héros fondateur au service de tout un peuple.",
+    "Mythe : explique l'origine du monde ; légende : transforme un fait ou un lieu réel.",
+    "Héros épique : prophétie, épreuves, aide surnaturelle, victoire fondatrice.",
+    "Le griot (djéli, géwél) est la mémoire vivante du peuple et transmet à l'oral.",
+    "Style épique : hyperbole, apostrophe, répétition, comparaison.",
+    "Merveilleux : le surnaturel est admis, sans doute."
+  ],
+  "lexique": [
+    {
+      "terme": "Épopée",
+      "definition": "Long récit célébrant les exploits d’un héros pour son peuple."
+    },
+    {
+      "terme": "Mythe",
+      "definition": "Récit qui explique l’origine du monde, des dieux ou d’une coutume."
+    },
+    {
+      "terme": "Légende",
+      "definition": "Récit né d’un fait ou d’un lieu réel transformé par l’imagination."
+    },
+    {
+      "terme": "Griot",
+      "definition": "Gardien de la mémoire orale d’un peuple, poète et musicien."
+    },
+    {
+      "terme": "Hyperbole",
+      "definition": "Figure qui exagère pour impressionner."
+    },
+    {
+      "terme": "Apostrophe",
+      "definition": "Procédé qui interpelle directement le public ou un personnage."
+    },
+    {
+      "terme": "Merveilleux",
+      "definition": "Ensemble d’éléments surnaturels admis dans le récit."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu'est-ce qu'une épopée ?",
+      "back": "Un long récit des exploits d'un héros au service de son peuple."
+    },
+    {
+      "tag": "Définition",
+      "front": "Quel est le rôle du griot ?",
+      "back": "Garder et transmettre à l'oral la mémoire du peuple."
+    },
+    {
+      "tag": "Distinction",
+      "front": "Mythe ou légende ?",
+      "back": "Mythe : origine du monde ; légende : fait ou lieu réel transformé."
+    },
+    {
+      "tag": "Procédé",
+      "front": "Qu'est-ce qu'une hyperbole ?",
+      "back": "Une exagération volontaire pour grandir quelqu'un ou quelque chose."
+    },
+    {
+      "tag": "Procédé",
+      "front": "Qu'est-ce qu'une apostrophe ?",
+      "back": "Une interpellation directe du public."
+    },
+    {
+      "tag": "Exemple",
+      "front": "Quelle est la grande épopée mandingue ?",
+      "back": "Soundjata ou l'épopée mandingue, recueillie par D. T. Niane."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Lecture et expression",
+  "resume_court": "Distinguer l’épopée, le mythe et la légende, reconnaître le héros épique et le merveilleux, comprendre le rôle du griot dans la transmission orale et repérer les procédés du style épique, en particulier l’hyperbole.",
+  "schemas": [
+    {
+      "id": "5e-fr-02-epopee",
+      "titre": "Épopée, mythe, légende et rôle du griot",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Épopée, mythe et légende : but, personnages et exemple ; le griot transmet la mémoire orale au public\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Épopée, mythe, légende : trois récits de la tradition</text>\n  <rect x=\"20\" y=\"40\" width=\"210\" height=\"140\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"125\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Épopée</text><text x=\"125\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">célèbre un héros fondateur</text><text x=\"125\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">et son peuple</text><text x=\"125\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">Exemple : Soundjata,</text><text x=\"125\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">fondateur de l’Empire du Mali</text>\n  <rect x=\"255\" y=\"40\" width=\"210\" height=\"140\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Mythe</text><text x=\"360\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">explique l’origine du monde,</text><text x=\"360\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">des dieux ou d’une coutume</text><text x=\"360\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">Personnages :</text><text x=\"360\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">dieux, esprits, ancêtres</text>\n  <rect x=\"490\" y=\"40\" width=\"210\" height=\"140\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"595\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Légende</text><text x=\"595\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">transforme un fait ou un lieu</text><text x=\"595\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">réel par l’imagination</text><text x=\"595\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#10B981\">Exemple : Mame Coumba Bang,</text><text x=\"595\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#10B981\">génie du fleuve à Saint-Louis</text>\n  <text x=\"360\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Le griot (djéli ou géwél) transmet ces récits à l’oral</text>\n  <rect x=\"40\" y=\"236\" width=\"170\" height=\"64\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"125\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Le griot</text><text x=\"125\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">kora, balafon, voix</text>\n  <line x1=\"210\" y1=\"268\" x2=\"256\" y2=\"268\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"256,260 270,268 256,276\" fill=\"#0F172A\"/>\n  <rect x=\"270\" y=\"236\" width=\"180\" height=\"64\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Procédés</text><text x=\"360\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">hyperbole, apostrophe, répétition</text>\n  <line x1=\"450\" y1=\"268\" x2=\"496\" y2=\"268\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"496,260 510,268 496,276\" fill=\"#0F172A\"/>\n  <rect x=\"510\" y=\"236\" width=\"170\" height=\"64\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"595\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Le public</text><text x=\"595\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">mémoire et valeurs du peuple</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "L'épopée célèbre un héros fondateur ; le mythe explique l'origine ; la légende transforme un fait réel."
+        },
+        {
+          "num": 2,
+          "label": "Le griot (djéli ou géwél) conserve et récite ces récits à l'oral."
+        },
+        {
+          "num": 3,
+          "label": "Ses procédés (hyperbole, apostrophe, répétition) font admirer le héros et fixent la mémoire du public."
+        }
+      ]
+    }
+  ]
+}

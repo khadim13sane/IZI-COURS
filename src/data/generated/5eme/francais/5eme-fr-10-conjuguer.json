@@ -1,0 +1,509 @@
+{
+  "id": "5eme-fr-10-conjuguer",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "francais",
+  "numero_chapitre": 10,
+  "titre_chapitre": "Conjuguer : formes et valeurs des temps",
+  "duree_heures": 12,
+  "objectifs_pedagogiques": [
+    "Conjuguer les verbes des trois groupes aux temps simples et composés de l’indicatif.",
+    "Associer chaque temps simple à son temps composé et comprendre l’antériorité.",
+    "Distinguer les valeurs du présent, de l’imparfait, du passé simple.",
+    "Employer le conditionnel présent et le subjonctif présent."
+  ],
+  "prerequis": [
+    "Les trois groupes de verbes.",
+    "Les auxiliaires être et avoir.",
+    "Le participe passé."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Le verbe « finir » appartient au :",
+      "options": [
+        "2e groupe",
+        "1er groupe",
+        "3e groupe",
+        "Aucun"
+      ],
+      "correctIndex": 0,
+      "explanation": "Finir fait finissons : c’est un verbe du 2e groupe."
+    },
+    {
+      "question": "L’auxiliaire du passé composé de « aller » est :",
+      "options": [
+        "Être",
+        "Avoir",
+        "Faire",
+        "Pouvoir"
+      ],
+      "correctIndex": 0,
+      "explanation": "Je suis allé."
+    },
+    {
+      "question": "« Je chanterai » est au :",
+      "options": [
+        "Futur simple",
+        "Conditionnel",
+        "Passé simple",
+        "Subjonctif"
+      ],
+      "correctIndex": 0,
+      "explanation": "La terminaison -rai marque le futur."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Temps simples et temps composés",
+      "introduction": [
+        "À Kolda, un conteur dit : « Quand j'aurai fini mon récit, vous partirez. » Deux actions s'y succèdent : finir, puis partir. Le français marque cet ordre en combinant un temps simple et un temps composé. C'est l'idée d'antériorité."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Le principe de l'antériorité",
+          "contenu": [
+            "À chaque **temps simple** de l'indicatif correspond un **temps composé**, formé avec l'auxiliaire **avoir** ou **être** conjugué à ce temps simple, suivi du **participe passé**. Présent donne passé composé ; imparfait donne plus-que-parfait ; futur simple donne futur antérieur ; passé simple donne passé antérieur.",
+            "Le temps composé exprime une action **achevée** ou **antérieure** à celle du temps simple : « Quand j'**aurai fini** (futur antérieur), vous **partirez** (futur simple). » « Il **avait fini** (plus-que-parfait) quand elle **arriva** (passé simple). » L'auxiliaire est « être » pour les verbes de mouvement (aller, venir, partir, arriver...) et pour les verbes pronominaux : « elle est arrivée », « il s'est levé »."
+          ],
+          "tableau": {
+            "titre": "Temps simples et temps composés",
+            "headers": [
+              "Temps simple",
+              "Temps composé",
+              "Exemple (finir)"
+            ],
+            "rows": [
+              [
+                "Présent",
+                "Passé composé",
+                "je finis → j’ai fini"
+              ],
+              [
+                "Imparfait",
+                "Plus-que-parfait",
+                "je finissais → j’avais fini"
+              ],
+              [
+                "Futur simple",
+                "Futur antérieur",
+                "je finirai → j’aurai fini"
+              ],
+              [
+                "Passé simple",
+                "Passé antérieur",
+                "je finis → j’eus fini"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Conjuguer aux temps simples",
+          "contenu": [
+            "Les verbes du **1er groupe** (-er) ont au présent : -e, -es, -e, -ons, -ez, -ent (je chante). Ceux du **2e groupe** (-ir, participe en -issant) : -is, -is, -it, -issons, -issez, -issent (je finis). Ceux du **3e groupe** sont irréguliers : aller, venir, prendre, faire, pouvoir. À l'imparfait, tous les verbes ont les terminaisons -ais, -ais, -ait, -ions, -iez, -aient, ajoutées au radical de la 1re personne du pluriel du présent : nous finissons, donc je finissais.",
+            "Au futur simple, on ajoute les terminaisons -ai, -as, -a, -ons, -ez, -ont à l'infinitif (je chanterai, je finirai) ; les verbes irréguliers changent de radical (aller : j'irai ; avoir : j'aurai ; être : je serai ; faire : je ferai ; venir : je viendrai). Au passé simple, les verbes en -er prennent -ai, -as, -a, -âmes, -âtes, -èrent."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confonds pas futur et conditionnel présent à la 1re personne : « je chanterai » (-ai, futur : action certaine) et « je chanterais » (-ais, conditionnel : hypothèse, souhait). Pour l'auxiliaire des temps composés, retiens que les verbes de mouvement et les pronominaux se conjuguent avec « être ». Enfin, le participe passé employé avec « être » s'accorde avec le sujet."
+        }
+      ],
+      "schema_ids": [
+        "5e-fr-10-temps"
+      ]
+    },
+    {
+      "titre": "Les valeurs des temps de l'indicatif",
+      "introduction": [
+        "Un même temps peut exprimer plusieurs nuances selon le contexte : on parle des valeurs du temps. Les repérer permet de comprendre un texte et de mieux écrire."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Le présent et l'imparfait",
+          "contenu": [
+            "Le **présent** exprime ce qui se passe **maintenant** (« Il pleut sur Dakar »), une **habitude** (« Chaque matin, je vais au marché »), une **vérité générale** (« L'eau bout à 100 °C ») ou, dans un récit, une action rendue vivante (**présent de narration**). L'**imparfait** exprime une **description** (« Le ciel était gris »), une **durée** (« Il pleuvait depuis des heures ») ou une **habitude passée** (« Chaque soir, nous allions à la plage »).",
+            "Dans un récit au passé, l'imparfait installe le décor et le passé simple fait avancer l'action : « Les enfants jouaient quand la pluie tomba. » Le **passé composé** exprime une action passée liée au présent (« Il a plu toute la nuit ») ; il remplace le passé simple à l'oral et dans une conversation."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Le passé simple, le futur et leurs nuances",
+          "contenu": [
+            "Le **passé simple** raconte des actions **brèves et successives** de premier plan : « Il entra, regarda autour de lui, puis s'assit. » Il s'emploie surtout à la 3e personne, dans les récits écrits. Le **futur simple** exprime une action **à venir** (« Demain, nous irons à Thiès »), un ordre poli (« Vous réviserez ce chapitre ») ou une probabilité.",
+            "Le **futur antérieur** exprime une action qui sera **terminée avant** une autre au futur : « Quand tu auras mangé, nous partirons. » Le **plus-que-parfait** exprime une action terminée **avant** une autre au passé : « Elle avait déjà lu le livre quand je le lui ai prêté. » Ces temps composés permettent de bien ordonner les événements dans le temps."
+          ],
+          "tableau": {
+            "titre": "Valeurs des temps",
+            "headers": [
+              "Temps",
+              "Valeur",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Présent",
+                "Actualité, habitude, vérité générale",
+                "L’eau bout à 100 °C."
+              ],
+              [
+                "Imparfait",
+                "Description, durée, habitude passée",
+                "Le ciel était gris."
+              ],
+              [
+                "Passé simple",
+                "Action brève de premier plan",
+                "Il entra et s’assit."
+              ],
+              [
+                "Plus-que-parfait",
+                "Action antérieure à une autre au passé",
+                "Elle avait déjà lu le livre."
+              ],
+              [
+                "Futur antérieur",
+                "Action terminée avant une autre au futur",
+                "Quand tu auras mangé, nous partirons."
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Le conditionnel et le subjonctif",
+      "introduction": [
+        "Au-delà de l'indicatif, le verbe peut exprimer un souhait, une hypothèse ou une nécessité. Deux modes sont étudiés en 5ème : le conditionnel et le subjonctif."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Le conditionnel présent",
+          "contenu": [
+            "Le **conditionnel présent** se forme avec le **radical du futur** et les **terminaisons de l'imparfait** : -ais, -ais, -ait, -ions, -iez, -aient (je chanterais, nous finirions, ils iraient). Il exprime un fait soumis à une **condition** (« Si j'avais le temps, je lirais plus »), un **souhait** (« Je voudrais partir ») ou une **demande polie** (« Pourriez-vous m'aider ? »).",
+            "Dans une phrase avec « si », on ne met pas le conditionnel après « si » : « Si j'avais de l'argent, j'achèterais une pirogue » (imparfait après si, conditionnel dans la principale). Le conditionnel sert aussi à signaler une information non certaine : « Le marché ouvrirait demain. »"
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Le subjonctif présent",
+          "contenu": [
+            "Le **subjonctif présent** est toujours précédé de « **que** » ; ses terminaisons sont **-e, -es, -e, -ions, -iez, -ent** pour la majorité des verbes : que je chante, que tu finisses, qu'il vienne. Il exprime un **ordre**, un **souhait**, une **nécessité** après des verbes comme vouloir, falloir, craindre, souhaiter : « Il faut que tu viennes. », « Je veux qu'il réussisse. »",
+            "Quelques verbes sont irréguliers : être (que je sois), avoir (que j'aie), aller (que j'aille), faire (que je fasse), pouvoir (que je puisse). Pour les repérer, on cherche « que » et un verbe de volonté ou de nécessité qui le précède. Ne confonds pas « Il faut que tu viennes » (subjonctif) et « Je sais que tu viens » (indicatif, après un verbe d'opinion ou de connaissance)."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Conjuguer et choisir le mode",
+              "enonce": "Complète : « Il faut que tu (venir) à Thiès. Si tu (pouvoir), tu (partir) demain. »",
+              "etapes": [
+                "« Il faut que » appelle le subjonctif présent : que tu viennes.",
+                "Après « si », on emploie l'imparfait (« pouvais ») et la principale est au conditionnel (« partirais »)."
+              ],
+              "conclusion": "Il faut que tu viennes à Thiès. Si tu pouvais, tu partirais demain."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Conjuguer aux temps composés",
+      "enonce": "Conjugue à la 1re personne du singulier : a) finir au passé composé ; b) aller au plus-que-parfait ; c) chanter au futur antérieur.",
+      "corrige_etapes": [
+        "a) J'ai fini : auxiliaire « avoir » au présent et participe passé.",
+        "b) J'étais allé(e) : « aller » est un verbe de mouvement, son auxiliaire est « être » à l'imparfait.",
+        "c) J'aurai chanté : auxiliaire « avoir » au futur simple et participe passé."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Valeurs de l'imparfait et du passé simple",
+      "enonce": "Conjugue les verbes : « Le soleil (briller) sur la plage quand une pirogue (apparaître) au loin. Les enfants (courir) vers le rivage. »",
+      "corrige_etapes": [
+        "« Le soleil brillait » : imparfait de description.",
+        "« une pirogue apparut » : passé simple, action brève et soudaine.",
+        "« Les enfants coururent » : passé simple, action de premier plan qui suit."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Futur ou conditionnel ?",
+      "enonce": "Dis si le verbe est au futur ou au conditionnel présent : a) Je chanterai demain. b) Je chanterais si j'avais une guitare. c) Nous partirions plus tôt. d) Ils viendront à Thiès.",
+      "corrige_etapes": [
+        "a) Futur simple : terminaison -ai, action certaine.",
+        "b) Conditionnel présent : terminaison -ais, hypothèse après « si ».",
+        "c) Conditionnel présent (-ions) ; d) futur simple (-ont), action à venir."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Employer le subjonctif",
+      "enonce": "Conjugue au subjonctif présent : a) Il faut que tu (finir) tes devoirs. b) Je veux qu'elle (venir) demain. c) Il faut que nous (être) à l'heure.",
+      "corrige_etapes": [
+        "a) que tu finisses : terminaison -es, subjonctif après « il faut que ».",
+        "b) qu'elle vienne : subjonctif après « je veux que ».",
+        "c) que nous soyons : « être » est irrégulier au subjonctif présent."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Corriger les temps",
+      "enonce": "Corrige les erreurs : a) « Si j'aurais le temps, j'irais à Saint-Louis. » b) « Il faut que tu viens demain. » c) « Quand il aura fini, il partit. »",
+      "corrige_etapes": [
+        "a) Après « si », on emploie l'imparfait : « Si j'avais le temps, j'irais à Saint-Louis. »",
+        "b) Après « il faut que », on emploie le subjonctif : « Il faut que tu viennes demain. »",
+        "c) Le futur antérieur appelle le futur simple : « Quand il aura fini, il partira. »"
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Rédiger avec les bons temps",
+      "enonce": "Sujet : raconte en 10 à 12 lignes une journée au marché de Kaolack. Emploie l'imparfait pour décrire, le passé simple pour les actions brèves, au moins deux temps composés pour marquer l'antériorité, un conditionnel et un subjonctif.",
+      "corrige_etapes": [
+        "Le décor est à l'imparfait (« Les étals débordaient de mangues »), les événements au passé simple (« Soudain, un vendeur cria »).",
+        "Les temps composés marquent l'antériorité (« Elle avait déjà vendu tous ses poissons quand la pluie tomba »).",
+        "Le conditionnel exprime un souhait (« Elle voudrait revenir demain ») et le subjonctif suit « il faut que » (« Il fallait que les marchandises soient prêtes »)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Le passé composé est le temps composé du :",
+      "options": [
+        "Présent",
+        "Futur",
+        "Conditionnel",
+        "Subjonctif"
+      ],
+      "correctIndex": 0,
+      "explanation": "Je finis → j'ai fini."
+    },
+    {
+      "question": "Le plus-que-parfait correspond à :",
+      "options": [
+        "L'imparfait",
+        "Le présent",
+        "Le passé simple",
+        "Le futur"
+      ],
+      "correctIndex": 0,
+      "explanation": "Je finissais → j'avais fini."
+    },
+    {
+      "question": "Le futur antérieur exprime :",
+      "options": [
+        "Une action terminée avant une autre au futur",
+        "Une action passée",
+        "Un ordre",
+        "Une habitude"
+      ],
+      "correctIndex": 0,
+      "explanation": "Quand tu auras mangé, nous partirons."
+    },
+    {
+      "question": "L'imparfait sert à :",
+      "options": [
+        "Décrire et exprimer la durée",
+        "Raconter une action brève",
+        "Donner un ordre",
+        "Poser une question"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il installe le décor."
+    },
+    {
+      "question": "Le passé simple sert à :",
+      "options": [
+        "Raconter des actions brèves et successives",
+        "Décrire un paysage",
+        "Exprimer un souhait",
+        "Poser une condition"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il fait avancer le récit."
+    },
+    {
+      "question": "« Je chanterais » est au :",
+      "options": [
+        "Conditionnel présent",
+        "Futur simple",
+        "Imparfait",
+        "Passé simple"
+      ],
+      "correctIndex": 0,
+      "explanation": "La terminaison est -ais."
+    },
+    {
+      "question": "Après « si », on emploie pour l'hypothèse :",
+      "options": [
+        "L'imparfait",
+        "Le conditionnel",
+        "Le futur",
+        "Le passé simple"
+      ],
+      "correctIndex": 0,
+      "explanation": "Si j'avais le temps, je viendrais."
+    },
+    {
+      "question": "Le subjonctif présent est précédé de :",
+      "options": [
+        "Que",
+        "Si",
+        "Quand",
+        "Car"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il faut que tu viennes."
+    },
+    {
+      "question": "Quel verbe appelle le subjonctif ?",
+      "options": [
+        "Falloir",
+        "Savoir",
+        "Dire",
+        "Penser"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il faut que..."
+    },
+    {
+      "question": "L'auxiliaire de « arriver » au passé composé est :",
+      "options": [
+        "Être",
+        "Avoir",
+        "Faire",
+        "Aller"
+      ],
+      "correctIndex": 0,
+      "explanation": "Je suis arrivé(e)."
+    },
+    {
+      "question": "Le subjonctif présent de « être » à la 1re personne est :",
+      "options": [
+        "Que je sois",
+        "Que je suis",
+        "Que je serai",
+        "Que je serais"
+      ],
+      "correctIndex": 0,
+      "explanation": "C'est une forme irrégulière."
+    }
+  ],
+  "fiche_memo": [
+    "Temps simple et temps composé : présent et passé composé, imparfait et plus-que-parfait, futur et futur antérieur.",
+    "Temps composé : être ou avoir au temps simple plus participe passé ; antériorité.",
+    "Imparfait : décor, durée, habitude ; passé simple : actions brèves de premier plan.",
+    "Futur : -ai ; conditionnel : -ais ; ne pas confondre.",
+    "Conditionnel : radical du futur plus terminaisons de l'imparfait ; après « si » : imparfait.",
+    "Subjonctif présent : « que » plus -e, -es, -e, -ions, -iez, -ent ; verbes de volonté et de nécessité."
+  ],
+  "lexique": [
+    {
+      "terme": "Temps simple",
+      "definition": "Temps formé d’un seul mot : je chante."
+    },
+    {
+      "terme": "Temps composé",
+      "definition": "Temps formé d’un auxiliaire et d’un participe passé : j’ai chanté."
+    },
+    {
+      "terme": "Antériorité",
+      "definition": "Fait d’avoir lieu avant une autre action."
+    },
+    {
+      "terme": "Participe passé",
+      "definition": "Forme du verbe employée dans les temps composés."
+    },
+    {
+      "terme": "Conditionnel",
+      "definition": "Mode qui exprime l’hypothèse, le souhait ou la politesse."
+    },
+    {
+      "terme": "Subjonctif",
+      "definition": "Mode qui exprime la volonté, la nécessité, le doute."
+    },
+    {
+      "terme": "Auxiliaire",
+      "definition": "Verbe (avoir ou être) qui aide à former un temps composé."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Règle",
+      "front": "Comment former un temps composé ?",
+      "back": "Auxiliaire avoir ou être au temps simple plus participe passé."
+    },
+    {
+      "tag": "Valeur",
+      "front": "Imparfait ou passé simple ?",
+      "back": "Imparfait : décor ; passé simple : action brève."
+    },
+    {
+      "tag": "Distinction",
+      "front": "Futur ou conditionnel (je chanterai/je chanterais) ?",
+      "back": "-ai : futur ; -ais : conditionnel."
+    },
+    {
+      "tag": "Règle",
+      "front": "Après « si » ?",
+      "back": "L'imparfait, puis le conditionnel dans la principale."
+    },
+    {
+      "tag": "Mode",
+      "front": "Quand emploie-t-on le subjonctif ?",
+      "back": "Après « que » et un verbe de volonté ou de nécessité."
+    },
+    {
+      "tag": "Auxiliaire",
+      "front": "Quand emploie-t-on « être » ?",
+      "back": "Pour les verbes de mouvement et les pronominaux."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Langue",
+  "resume_court": "Conjuguer les verbes des trois groupes aux temps simples et composés de l’indicatif, connaître les valeurs du présent, de l’imparfait, du passé simple et des temps composés, employer le conditionnel présent et le subjonctif présent.",
+  "schemas": [
+    {
+      "id": "5e-fr-10-temps",
+      "titre": "Temps simples, temps composés, conditionnel et subjonctif",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Temps simples et temps composés de l'indicatif, valeurs du présent, de l'imparfait et du passé simple, conditionnel et subjonctif\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Conjuguer : temps simples, temps composés, modes</text>\n  <rect x=\"20\" y=\"38\" width=\"150\" height=\"30\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"95\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Temps simple</text><rect x=\"190\" y=\"38\" width=\"220\" height=\"30\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"300\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Temps composé</text><rect x=\"430\" y=\"38\" width=\"270\" height=\"30\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"565\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Exemple (finir)</text>\n  <rect x=\"20\" y=\"76\" width=\"150\" height=\"30\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"95\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Présent</text><rect x=\"190\" y=\"76\" width=\"220\" height=\"30\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"300\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Passé composé</text><rect x=\"430\" y=\"76\" width=\"270\" height=\"30\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"565\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">je finis → j’ai fini</text>\n  <rect x=\"20\" y=\"112\" width=\"150\" height=\"30\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"95\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Imparfait</text><rect x=\"190\" y=\"112\" width=\"220\" height=\"30\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"300\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Plus-que-parfait</text><rect x=\"430\" y=\"112\" width=\"270\" height=\"30\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"565\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">je finissais → j’avais fini</text>\n  <rect x=\"20\" y=\"148\" width=\"150\" height=\"30\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"95\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Futur simple</text><rect x=\"190\" y=\"148\" width=\"220\" height=\"30\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"300\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Futur antérieur</text><rect x=\"430\" y=\"148\" width=\"270\" height=\"30\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"565\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">je finirai → j’aurai fini</text>\n  <rect x=\"20\" y=\"184\" width=\"150\" height=\"30\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"95\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Passé simple</text><rect x=\"190\" y=\"184\" width=\"220\" height=\"30\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"300\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Passé antérieur</text><rect x=\"430\" y=\"184\" width=\"270\" height=\"30\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"565\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">je finis → j’eus fini</text>\n  <rect x=\"20\" y=\"232\" width=\"335\" height=\"78\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"187\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Conditionnel présent</text><text x=\"187\" y=\"274\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">radical du futur + -ais, -ais, -ait, -ions, -iez, -aient</text><text x=\"187\" y=\"294\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">Si j’avais le temps, je lirais plus.</text>\n  <rect x=\"365\" y=\"232\" width=\"335\" height=\"78\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"532\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Subjonctif présent</text><text x=\"532\" y=\"274\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">que + -e, -es, -e, -ions, -iez, -ent</text><text x=\"532\" y=\"294\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#10B981\">Il faut que tu viennes.</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Chaque temps simple a un temps composé : présent et passé composé, imparfait et plus-que-parfait, futur simple et futur antérieur."
+        },
+        {
+          "num": 2,
+          "label": "Le conditionnel présent associe le radical du futur aux terminaisons de l'imparfait."
+        },
+        {
+          "num": 3,
+          "label": "Le subjonctif présent suit « que » après un verbe de volonté ou de nécessité."
+        }
+      ]
+    }
+  ]
+}

@@ -96529,6 +96529,6078 @@ export const GENERATED_CHAPTERS_RAW = [
     "resume_court": "Étude des séismes, de leur enregistrement par sismographe et de leur apport dans la compréhension de la structure interne du globe."
   },
   {
+    "id": "5eme-fr-01-theatre-comedie",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "francais",
+    "numero_chapitre": 1,
+    "titre_chapitre": "Le théâtre et la comédie",
+    "duree_heures": 8,
+    "objectifs_pedagogiques": [
+      "Distinguer les répliques, tirades, monologues, apartés et didascalies dans un texte de théâtre.",
+      "Identifier l’organisation d’une pièce : actes, scènes, scène d’exposition, nœud, dénouement.",
+      "Reconnaître les quatre procédés du comique : gestes, mots, situation, caractère.",
+      "Rédiger une courte scène comique en respectant la mise en page théâtrale."
+    ],
+    "prerequis": [
+      "Le schéma narratif : situation initiale, élément perturbateur, dénouement.",
+      "Le discours direct et sa ponctuation.",
+      "La différence entre auteur, narrateur et personnage."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Un texte de théâtre est écrit pour être :",
+        "options": [
+          "lu en silence seulement",
+          "joué devant un public",
+          "chanté",
+          "traduit"
+        ],
+        "correctIndex": 1,
+        "explanation": "Un texte de théâtre est écrit pour la scène : il est fait pour être joué."
+      },
+      {
+        "question": "Dans un récit, qui raconte l’histoire ?",
+        "options": [
+          "un narrateur",
+          "le décorateur",
+          "le public",
+          "le souffleur"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dans un récit, un narrateur raconte ; au théâtre, il n’y a pas de narrateur."
+      },
+      {
+        "question": "Que signifie « rire de quelqu’un » au théâtre ?",
+        "options": [
+          "Se moquer d’un défaut ou d’un travers",
+          "Pleurer",
+          "S’endormir",
+          "Applaudir"
+        ],
+        "correctIndex": 0,
+        "explanation": "La comédie fait rire des défauts humains."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Lire un texte de théâtre",
+        "introduction": [
+          "Chaque année, des élèves de Thiès montent une petite pièce pour la fête de fin d'année : ils apprennent des répliques, répètent les entrées et les sorties, installent un décor. Pour jouer, ils lisent d'abord un texte très particulier : le texte de théâtre, qui n'a pas de narrateur et ne vit pleinement que sur scène."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Répliques et didascalies",
+            "contenu": [
+              "Un texte de théâtre est écrit pour être **joué** devant un public. Il ne comporte pas de narrateur : tout passe par les **paroles des personnages** et par les **indications scéniques**. Le nom du personnage est écrit en majuscules, suivi de ses paroles : c'est la **réplique**. Quand un personnage parle longtemps sans être interrompu, on parle de **tirade** ; quand il parle seul sur scène, de **monologue**.",
+              "Les **didascalies** sont les indications de l'auteur au metteur en scène et aux acteurs : décor, entrées et sorties, gestes, ton de la voix. Elles sont écrites en italique ou entre parenthèses et ne sont **jamais prononcées**. Elles sont précieuses pour le lecteur, car elles lui font imaginer ce que le spectateur voit : « ARGAN, seul, compte sur ses doigts » indique à la fois un geste et une situation."
+            ],
+            "attention": "Méthode et pièges fréquents : dans une lecture à plusieurs voix, on ne lit pas les didascalies à haute voix, on les joue : l'élève acteur sourit, s'assoit ou parle bas. Ne confonds pas le monologue (le personnage est seul) et l'aparté (d'autres personnages sont présents mais ne l'entendent pas). Enfin, le nom en majuscules est celui du personnage, pas celui de l'acteur.",
+            "tableau": {
+              "titre": "Le vocabulaire du texte théâtral",
+              "headers": [
+                "Terme",
+                "Définition",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Réplique",
+                  "Parole d’un personnage en réponse à un autre",
+                  "« Je suis malade ! — Vous ? »"
+                ],
+                [
+                  "Tirade",
+                  "Longue réplique sans interruption",
+                  "Un personnage énumère ses plaintes"
+                ],
+                [
+                  "Monologue",
+                  "Un personnage parle seul sur scène",
+                  "Il se confie au public"
+                ],
+                [
+                  "Aparté",
+                  "Parole dite au public, que les autres personnages n’entendent pas",
+                  "(à part) « Quel naïf ! »"
+                ],
+                [
+                  "Didascalie",
+                  "Indication scénique non prononcée",
+                  "(Il sort en claquant la porte.)"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Actes, scènes et construction de la pièce",
+            "contenu": [
+              "Une pièce est découpée en **actes**, qui sont les grands moments de l'action, et chaque acte en **scènes**, marquées par l'entrée ou la sortie d'un personnage. La **scène d'exposition**, au début de l'acte I, présente les personnages, le lieu, l'époque et le conflit de départ. Dans l'acte du milieu, le **nœud** rassemble les obstacles, les rebondissements et les quiproquos. Le **dénouement** règle le conflit.",
+              "Un **coup de théâtre** est un événement inattendu qui renverse la situation et relance l'action. Dans « Le Malade imaginaire », comédie de Molière jouée en 1673, Argan se croit atteint de mille maladies et veut marier sa fille à un médecin : la pièce vit des ruses de la servante Toinette pour le guérir de sa manie. La comédie fait ainsi rire du **travers** d'un personnage tout en critiquant un défaut de la société."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "5e-fr-01-theatre"
+        ]
+      },
+      {
+        "titre": "Les procédés du comique",
+        "introduction": [
+          "À Dakar comme à Saint-Louis, les spectateurs rient quand un acteur glisse sur une peau de banane, quand un personnage comprend de travers ce qu'on lui dit ou quand un avare compte ses pièces. Ces rires ont des causes précises que l'on peut nommer."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Les quatre formes du comique",
+            "contenu": [
+              "Le **comique de gestes** repose sur le corps : grimaces, chutes, poursuites, coups de bâton. Le **comique de mots** joue sur la langue : répétitions, exagérations, déformations de mots, jeux de mots, injures inventées. Le **comique de situation** naît d'un malentendu, d'un **quiproquo** (une personne est prise pour une autre), d'un personnage caché qui écoute ce qu'il ne doit pas entendre.",
+              "Le **comique de caractère** met en scène un défaut poussé à l'extrême : l'avarice, la peur de la maladie, la vanité. Le spectateur rit parce qu'il reconnaît un travers humain grossi comme avec une loupe. Une même scène combine souvent plusieurs formes : un valet qui répète le mot de son maître (mots), en se cachant derrière une porte (situation), puis tombe en la poussant (gestes)."
+            ],
+            "tableau": {
+              "titre": "Reconnaître le comique",
+              "headers": [
+                "Forme",
+                "Ce qui fait rire",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Gestes",
+                  "Les mouvements du corps",
+                  "Un acteur trébuche et se rattrape de justesse"
+                ],
+                [
+                  "Mots",
+                  "Le langage déformé ou répété",
+                  "Un personnage répète trois fois la même phrase"
+                ],
+                [
+                  "Situation",
+                  "Le malentendu, le quiproquo",
+                  "On prend le tailleur pour le médecin"
+                ],
+                [
+                  "Caractère",
+                  "Le défaut exagéré",
+                  "L’avare refuse de payer une pièce de dix francs"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Analyser un extrait comique",
+            "contenu": [
+              "Pour analyser un extrait, on suit trois étapes. On **cite** d'abord une réplique ou une didascalie précise. On **nomme** ensuite le procédé : gestes, mots, situation ou caractère. On **explique** enfin pourquoi cela fait rire, en pensant au spectateur : il sait plus de choses que le personnage, ce qui renforce l'effet.",
+              "Exemple : dans une scène imaginée au marché de Kaolack, un client demande « un kilo de mil » et le vendeur, qui a mal entendu, lui apporte « un kilo de mille ». La phrase prononcée de travers est un **comique de mots** ; le fait que le client insiste de plus en plus fort sans que le vendeur comprenne est un **comique de situation**. Si le vendeur se met à compter les grains un par un parce qu'il tient à ne rien perdre, on rit aussi de son **caractère**."
+            ],
+            "methode": {
+              "titre": "Analyser un procédé comique",
+              "etapes": [
+                "Relever une réplique ou une didascalie précise du texte.",
+                "Nommer le procédé : gestes, mots, situation ou caractère.",
+                "Expliquer l’effet produit sur le spectateur.",
+                "Conclure sur ce que l’auteur critique ou montre."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Écrire une scène de théâtre",
+        "introduction": [
+          "Écrire une scène, c'est inventer des paroles qui se jouent : chaque phrase doit pouvoir être dite par un acteur, et chaque geste doit être indiqué à l'aide d'une didascalie."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "La mise en page théâtrale",
+            "contenu": [
+              "On écrit le **nom du personnage** en majuscules, suivi d'un point ou de deux-points, puis sa réplique. Chaque changement d'interlocuteur commence à la ligne. Les **didascalies** sont placées entre parenthèses, en italique ou à la ligne. On ne met pas de guillemets, car ce ne sont pas des paroles rapportées mais des paroles dites. Un titre, la liste des personnages et l'indication du lieu précèdent la scène.",
+              "Exemple de début : « Scène 1. Une salle de classe à Thiès. (MARIAMA entre en courant, son cartable ouvert.) MARIAMA, essoufflée : Monsieur, j'ai une excuse ! LE PROFESSEUR : Une excuse, encore ? Vous avez déjà épuisé les cinq premières ! » Les verbes de parole et les « dit-il » du récit disparaissent : le ton passe par la ponctuation et par les didascalies."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Construire une courte scène comique",
+            "contenu": [
+              "Pour une scène de vingt lignes, choisis **deux ou trois personnages** aux caractères opposés, un **lieu précis** et un **malentendu** de départ. Prévois un début (ce qui est faux), un milieu (le malentendu s'aggrave) et une chute (la vérité éclate). Alterne répliques courtes et rythmées et une ou deux tirades.",
+              "Relis ensuite ta scène à haute voix : si une phrase est trop longue, un acteur sera essoufflé. Vérifie que chaque didascalie sert au jeu (geste, ton, déplacement) et non à raconter. Enfin, assure-toi d'avoir employé **au moins deux procédés** du comique et de les avoir reconnus."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Une réplique avec didascalie",
+                "enonce": "Transforme cette phrase de récit en texte théâtral : « Le vendeur de Dakar cria qu'il n'avait plus de poisson, puis il s'assit, furieux. »",
+                "etapes": [
+                  "On repère la parole : « Je n'ai plus de poisson ! ».",
+                  "On note le geste en didascalie : (Il s'assoit, furieux.)."
+                ],
+                "conclusion": "LE VENDEUR, criant : Je n'ai plus de poisson ! (Il s'assoit, furieux.)"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Répliques et didascalies",
+        "enonce": "Dans cette scène, indique ce qui est réplique et ce qui est didascalie : « LE MARCHAND, (il compte ses pièces) : Dix, vingt, trente... LA CLIENTE : Vous avez fini ? LE MARCHAND, (sans lever les yeux) : Chut ! J'ai perdu le compte. »",
+        "corrige_etapes": [
+          "Les répliques : « Dix, vingt, trente... », « Vous avez fini ? » et « Chut ! J'ai perdu le compte. »",
+          "Les didascalies : (il compte ses pièces) et (sans lever les yeux), qui indiquent un geste et une attitude.",
+          "Elles ne se lisent pas à voix haute : elles se jouent."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Nommer le comique",
+        "enonce": "Donne la forme du comique (gestes, mots, situation, caractère) : a) un personnage tombe en voulant s'asseoir ; b) un valet est pris pour le médecin ; c) un avare refuse de dépenser un franc ; d) un personnage répète quatre fois « Je vous l'avais dit ».",
+        "corrige_etapes": [
+          "a) Comique de gestes : une chute.",
+          "b) Comique de situation : c'est un quiproquo.",
+          "c) Comique de caractère : l'avarice poussée à l'extrême.",
+          "d) Comique de mots : la répétition."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Aparté ou monologue ?",
+        "enonce": "Dans chaque cas, dis s'il s'agit d'un aparté ou d'un monologue : a) un personnage seul sur scène s'adresse à lui-même ; b) un valet murmure au public, devant son maître : « Il n'y comprend rien ! ».",
+        "corrige_etapes": [
+          "a) Monologue : le personnage est seul et parle sans interlocuteur.",
+          "b) Aparté : le valet parle au public alors que son maître est présent, mais ne l'entend pas.",
+          "La différence tient donc à la présence ou non d'autres personnages sur scène."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Actes et scènes",
+        "enonce": "Dans une pièce de trois actes, associe chaque événement à son moment : a) on découvre qu'Argan est trop attaché à ses maladies ; b) Toinette se déguise en médecin pour le tromper ; c) Argan comprend et accepte le mariage de sa fille avec celui qu'elle aime.",
+        "corrige_etapes": [
+          "a) Scène d'exposition, au début de l'acte I : on présente le personnage et son travers.",
+          "b) Le nœud, au milieu de la pièce : la ruse crée des rebondissements et des quiproquos.",
+          "c) Le dénouement : le conflit se résout et la pièce s'achève."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Passer du récit au théâtre",
+        "enonce": "Transforme ce récit en un extrait de théâtre : « Awa entra dans la boutique de Kaolack et demanda du sucre. Le vendeur, distrait, lui tendit du sel. Elle le regarda, surprise, et dit qu'il se trompait. »",
+        "corrige_etapes": [
+          "On écrit la scène : « Une boutique à Kaolack. AWA, entrant : Bonjour, je voudrais du sucre, s'il vous plaît. LE VENDEUR, distrait : (il lui tend un sachet) Voilà. »",
+          "AWA, surprise : Mais ceci, c'est du sel ! LE VENDEUR : Ah bon ? Je me trompe peut-être.",
+          "Les verbes de parole disparaissent ; les gestes passent en didascalies ; les noms des personnages sont en majuscules."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Écrire une scène comique",
+        "enonce": "Sujet de rédaction : à Saint-Louis, un client très pressé veut acheter un billet de pirogue, mais le guichetier le prend pour un inspecteur. Rédige une scène de dix à quinze lignes avec deux personnages, au moins deux didascalies et au moins deux formes de comique que tu nommeras ensuite.",
+        "corrige_etapes": [
+          "La scène respecte la mise en page : noms en majuscules, répliques à la ligne, didascalies entre parenthèses, aucun guillemet.",
+          "Le quiproquo (le client pris pour un inspecteur) est un comique de situation ; le guichetier qui s'excuse trop en bafouillant ajoute du comique de mots.",
+          "On peut ajouter un comique de gestes : le guichetier fait tomber ses tampons en se levant. Le texte se termine par une chute qui dénoue le malentendu."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Qu'est-ce qu'une réplique ?",
+        "options": [
+          "La parole d'un personnage répondant à un autre",
+          "Une indication de décor",
+          "Une description du narrateur",
+          "Un titre"
+        ],
+        "correctIndex": 0,
+        "explanation": "La réplique est la parole d'un personnage dans un dialogue."
+      },
+      {
+        "question": "Une didascalie est :",
+        "options": [
+          "Une indication scénique non prononcée",
+          "Une réplique très longue",
+          "Un acte",
+          "Un personnage"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les didascalies donnent des indications de jeu et de décor."
+      },
+      {
+        "question": "Une longue réplique sans interruption s'appelle :",
+        "options": [
+          "Une tirade",
+          "Un aparté",
+          "Une scène",
+          "Une didascalie"
+        ],
+        "correctIndex": 0,
+        "explanation": "C'est une tirade."
+      },
+      {
+        "question": "Un aparté est dit :",
+        "options": [
+          "Au public, sans que les autres personnages l'entendent",
+          "Par le narrateur",
+          "À la fin de la pièce",
+          "Par le souffleur"
+        ],
+        "correctIndex": 0,
+        "explanation": "L'aparté s'adresse au public."
+      },
+      {
+        "question": "Une pièce est découpée en :",
+        "options": [
+          "Actes et scènes",
+          "Chapitres et paragraphes",
+          "Strophes et vers",
+          "Parties et sous-parties"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les actes sont divisés en scènes."
+      },
+      {
+        "question": "La scène d'exposition sert à :",
+        "options": [
+          "Présenter les personnages, le lieu et le conflit",
+          "Résoudre le conflit",
+          "Terminer la pièce",
+          "Faire le noir"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle ouvre la pièce."
+      },
+      {
+        "question": "Un coup de théâtre est :",
+        "options": [
+          "Un événement inattendu qui relance l'action",
+          "Un décor",
+          "Un applaudissement",
+          "Une didascalie"
+        ],
+        "correctIndex": 0,
+        "explanation": "C'est un rebondissement surprenant."
+      },
+      {
+        "question": "Un quiproquo relève du comique de :",
+        "options": [
+          "Situation",
+          "Gestes",
+          "Caractère",
+          "Rimes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le malentendu est un comique de situation."
+      },
+      {
+        "question": "Un avare qui refuse de payer relève du comique de :",
+        "options": [
+          "Caractère",
+          "Gestes",
+          "Mots",
+          "Rimes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un défaut poussé à l'extrême est un comique de caractère."
+      },
+      {
+        "question": "Dans un texte de théâtre, les paroles :",
+        "options": [
+          "Ne sont pas entre guillemets",
+          "Sont toujours entre guillemets",
+          "Sont en italique",
+          "Sont en gras"
+        ],
+        "correctIndex": 0,
+        "explanation": "On ne met pas de guillemets au théâtre."
+      },
+      {
+        "question": "Dans « Le Malade imaginaire », Argan est :",
+        "options": [
+          "Un homme qui se croit toujours malade",
+          "Un médecin",
+          "Un valet",
+          "Un avare"
+        ],
+        "correctIndex": 0,
+        "explanation": "C'est le personnage hypocondriaque de Molière."
+      }
+    ],
+    "fiche_memo": [
+      "Texte de théâtre : pas de narrateur ; répliques, tirades, monologues, apartés.",
+      "Les didascalies sont des indications non prononcées : on les joue, on ne les lit pas.",
+      "Une pièce se divise en actes et en scènes ; exposition, nœud, dénouement.",
+      "Quatre comiques : gestes, mots, situation, caractère.",
+      "Mise en page : nom en majuscules, réplique à la ligne, didascalies entre parenthèses.",
+      "Analyser : citer, nommer le procédé, expliquer l'effet."
+    ],
+    "lexique": [
+      {
+        "terme": "Réplique",
+        "definition": "Parole d’un personnage en réponse à un autre."
+      },
+      {
+        "terme": "Tirade",
+        "definition": "Longue réplique dite sans interruption."
+      },
+      {
+        "terme": "Aparté",
+        "definition": "Parole dite au public, que les autres personnages n’entendent pas."
+      },
+      {
+        "terme": "Didascalie",
+        "definition": "Indication de l’auteur sur le décor, les gestes ou le ton."
+      },
+      {
+        "terme": "Quiproquo",
+        "definition": "Malentendu qui fait prendre une personne ou une chose pour une autre."
+      },
+      {
+        "terme": "Dénouement",
+        "definition": "Moment où le conflit de la pièce est résolu."
+      },
+      {
+        "terme": "Comédie",
+        "definition": "Pièce qui fait rire en montrant les défauts des hommes."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu'est-ce qu'une didascalie ?",
+        "back": "Une indication scénique qui n'est pas prononcée."
+      },
+      {
+        "tag": "Définition",
+        "front": "Quelle différence entre monologue et aparté ?",
+        "back": "Monologue : seul sur scène ; aparté : devant d'autres personnages qui n'entendent pas."
+      },
+      {
+        "tag": "Structure",
+        "front": "Comment est construite une pièce ?",
+        "back": "En actes, divisés en scènes : exposition, nœud, dénouement."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Les quatre formes du comique ?",
+        "back": "Gestes, mots, situation, caractère."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment présenter une réplique ?",
+        "back": "Nom en majuscules, paroles à la ligne, sans guillemets."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment analyser un procédé comique ?",
+        "back": "Citer, nommer le procédé, expliquer l'effet."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Lecture et expression",
+    "resume_court": "Lire un texte de théâtre (répliques, tirades, apartés, didascalies), comprendre la construction d’une pièce en actes et en scènes, reconnaître les quatre procédés du comique et écrire une courte scène comique en respectant la mise en page théâtrale.",
+    "schemas": [
+      {
+        "id": "5e-fr-01-theatre",
+        "titre": "Construction d'une comédie et formes du comique",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Structure d'une pièce de théâtre en trois actes (exposition, nœud, dénouement) et quatre formes du comique : gestes, mots, situation, caractère\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Une comédie : sa construction et ses ressorts comiques</text>\n  <rect x=\"30\" y=\"42\" width=\"200\" height=\"76\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"130\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Acte I</text><text x=\"130\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">scène d’exposition</text><text x=\"130\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">personnages, lieu, conflit</text>\n  <line x1=\"230\" y1=\"80\" x2=\"246\" y2=\"80\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"246,72 260,80 246,88\" fill=\"#0F172A\"/>\n  <rect x=\"260\" y=\"42\" width=\"200\" height=\"76\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Acte II</text><text x=\"360\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">le nœud</text><text x=\"360\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">quiproquos, rebondissements</text>\n  <line x1=\"460\" y1=\"80\" x2=\"476\" y2=\"80\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"476,72 490,80 476,88\" fill=\"#0F172A\"/>\n  <rect x=\"490\" y=\"42\" width=\"200\" height=\"76\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"590\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Acte III</text><text x=\"590\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">le dénouement</text><text x=\"590\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">le conflit se résout</text>\n  <text x=\"360\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Chaque acte se découpe en scènes : une nouvelle scène commence à chaque entrée ou sortie d’un personnage.</text>\n  <text x=\"360\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les quatre formes du comique</text>\n  <rect x=\"20\" y=\"198\" width=\"160\" height=\"100\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"100\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Gestes</text><text x=\"100\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">grimaces, chutes,</text><text x=\"100\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">coups de bâton</text>\n  <rect x=\"200\" y=\"198\" width=\"160\" height=\"100\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"280\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Mots</text><text x=\"280\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">répétitions, jeux de mots,</text><text x=\"280\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">déformations</text>\n  <rect x=\"380\" y=\"198\" width=\"160\" height=\"100\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"460\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Situation</text><text x=\"460\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">quiproquo, cachette,</text><text x=\"460\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">malentendu</text>\n  <rect x=\"560\" y=\"198\" width=\"140\" height=\"100\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"630\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Caractère</text><text x=\"630\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">défaut poussé</text><text x=\"630\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">à l’extrême</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Trois moments de la pièce : exposition (acte I), nœud (acte II), dénouement (acte III)."
+          },
+          {
+            "num": 2,
+            "label": "Chaque acte est composé de scènes, rythmées par les entrées et les sorties."
+          },
+          {
+            "num": 3,
+            "label": "Quatre sources du rire : les gestes, les mots, la situation et le caractère."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-fr-02-epopee-mythes",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "francais",
+    "numero_chapitre": 2,
+    "titre_chapitre": "L’épopée, les mythes et les légendes",
+    "duree_heures": 8,
+    "objectifs_pedagogiques": [
+      "Distinguer l’épopée, le mythe et la légende par leur but et leurs personnages.",
+      "Identifier les caractéristiques du héros épique et la présence du merveilleux.",
+      "Comprendre le rôle du griot dans la transmission de l’histoire orale africaine.",
+      "Repérer et employer l’hyperbole, l’apostrophe et la répétition dans un récit épique."
+    ],
+    "prerequis": [
+      "La notion de récit et de schéma narratif.",
+      "La comparaison et la métaphore.",
+      "La différence entre récit oral et récit écrit."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Un récit transmis à l’oral de génération en génération est :",
+        "options": [
+          "Un récit de tradition orale",
+          "Un roman policier",
+          "Un article de journal",
+          "Une lettre"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les épopées, mythes et légendes ont d’abord été racontés à voix haute."
+      },
+      {
+        "question": "Un héros est un personnage qui :",
+        "options": [
+          "Accomplit des exploits",
+          "Reste toujours caché",
+          "N’agit jamais",
+          "Est toujours un animal"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le héros se distingue par ses actions exceptionnelles."
+      },
+      {
+        "question": "Comment appelle-t-on une exagération volontaire ?",
+        "options": [
+          "Une hyperbole",
+          "Une rime",
+          "Une didascalie",
+          "Une strophe"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’hyperbole grossit la réalité pour impressionner."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Qu’est-ce qu’une épopée ?",
+        "introduction": [
+          "Le soir, dans un village du Sine, un vieux conteur rassemble les enfants autour de lui et commence : « Écoutez, fils du pays... ». Avant que les livres existent, c'est ainsi que les peuples se souvenaient de leur histoire : par la parole d'un homme qui avait appris par cœur les exploits de ses ancêtres."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Un long récit héroïque",
+            "contenu": [
+              "L'**épopée** est un long récit, souvent transmis à l'oral avant d'être écrit, qui célèbre les **exploits extraordinaires** d'un héros au service de tout un peuple. Elle raconte la fondation d'un royaume, une guerre décisive ou un voyage plein d'épreuves. Le narrateur y glorifie le héros et rappelle à ses auditeurs les valeurs de leur communauté : courage, solidarité, fidélité à la parole donnée.",
+              "Dans l'espace ouest-africain, l'exemple majeur est « Soundjata ou l'épopée mandingue », texte recueilli par l'écrivain guinéen Djibril Tamsir Niane et publié en 1960. Il raconte comment **Soundjata Keïta**, enfant infirme que l'on méprise, devient le fondateur de l'Empire du Mali : fils de Sogolon, il surmonte son handicap, se dresse sur ses jambes, rassemble une armée et vainc le roi sorcier Soumaoro Kanté à la bataille de Kirina, vers 1235."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Le héros épique et le merveilleux",
+            "contenu": [
+              "Le **héros épique** a un destin hors du commun : sa naissance est souvent **annoncée par une prophétie**, il traverse des **épreuves** qui font de lui un homme d'exception, il bénéficie de l'aide de forces surnaturelles et sa victoire fonde l'unité de la communauté. On le célèbre pour ce qu'il a fait, non pour sa vie privée.",
+              "Le **merveilleux** est l'ensemble des éléments surnaturels (devins, génies, objets magiques, pouvoirs étranges) que le récit accepte comme naturels. Dans l'épopée de Soundjata, la prophétie des devins, la force prodigieuse du héros et la magie du roi Soumaoro appartiennent au merveilleux. Contrairement au fantastique, personne ne doute : le surnaturel fait partie du monde du récit."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confonds pas le héros épique avec un héros de roman moderne : il ne change pas de caractère et n'a pas de doutes, il incarne un idéal. Ne confonds pas non plus merveilleux (le surnaturel est admis) et fantastique (le surnaturel inquiète et suscite le doute). Enfin, une épopée n'est pas un livre d'histoire : elle mêle des faits réels et des éléments imaginaires."
+          }
+        ],
+        "schema_ids": [
+          "5e-fr-02-epopee"
+        ]
+      },
+      {
+        "titre": "Le griot et la tradition orale",
+        "introduction": [
+          "Dans la tradition d'Afrique de l'Ouest, l'histoire ne s'apprend pas seulement dans les livres. Elle est portée par des hommes et des femmes dont le métier est de parler : les griots."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "La mémoire vivante du peuple",
+            "contenu": [
+              "Le **griot** (**djéli** en pays mandingue, **géwél** en wolof) est la **mémoire vivante** de sa communauté. Accompagné de la kora, du balafon ou du tambour, il récite les généalogies des grandes familles, raconte les exploits des ancêtres, conseille les rois et anime les cérémonies de mariage et de baptême. Il apprend de son père, qui l'a appris du sien : la transmission se fait de bouche à oreille.",
+              "Dans l'épopée de Soundjata, le griot du roi, Balla Fasséké, tient un rôle essentiel : il accompagne le héros, lui donne des conseils et chante ses victoires. Le griot n'est donc pas seulement un artiste : il est le gardien des règles et de la parole d'un peuple, et son récit donne une forme au souvenir collectif."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Le style épique",
+            "contenu": [
+              "Pour grandir le héros et retenir l'attention du public, le griot emploie des procédés qui se retrouvent dans les épopées du monde entier. L'**hyperbole** exagère pour impressionner : « Sa voix faisait trembler les murailles. » L'**apostrophe** interpelle directement l'auditoire : « Écoutez, fils du Mali ! » La **répétition** et les formules fixes aident la mémoire et rythment le récit.",
+              "La **comparaison** et la **métaphore** donnent des images grandioses : « Il était fort comme dix lions », « Cet homme est un baobab ». Les **proverbes** et les devises rappellent les valeurs transmises : le courage, la patience, le respect des anciens. Quand tu lis un récit épique, relève donc ces procédés : ils montrent comment le narrateur veut faire admirer son héros."
+            ],
+            "tableau": {
+              "titre": "Procédés du style épique",
+              "headers": [
+                "Procédé",
+                "Effet",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Hyperbole",
+                  "Grandir le héros par l’exagération",
+                  "« Il arracha le baobab à mains nues. »"
+                ],
+                [
+                  "Apostrophe",
+                  "S’adresser directement au public",
+                  "« Écoutez, fils du pays ! »"
+                ],
+                [
+                  "Répétition",
+                  "Rythmer le récit, aider la mémoire",
+                  "« Il marcha, marcha, marcha encore. »"
+                ],
+                [
+                  "Comparaison",
+                  "Donner une image forte",
+                  "« Fort comme un lion »"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Comparer épopée, mythe et légende",
+        "introduction": [
+          "Ces trois genres appartiennent au patrimoine oral, mais chacun a son but. Savoir les distinguer évite bien des confusions dans les textes d'étude."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Trois genres, trois buts",
+            "contenu": [
+              "Le **mythe** explique l'**origine du monde**, des dieux ou d'une coutume ; ses personnages sont des dieux, des esprits ou des premiers ancêtres. La **légende** part d'un **lieu** ou d'un **fait réel** que l'imagination populaire transforme : à Saint-Louis, on raconte que Mame Coumba Bang, génie du fleuve, veille sur les eaux et sur les pêcheurs. L'**épopée** magnifie l'**histoire guerrière ou fondatrice d'un peuple**.",
+              "Un même récit peut mêler les genres : l'épopée de Soundjata contient des éléments de légende (le baobab arraché pour sa mère) et de mythe (la force donnée par les ancêtres). Pour classer un texte, pose-toi trois questions : explique-t-il l'origine de quelque chose ? Part-il d'un lieu ou d'un fait réel ? Raconte-t-il les exploits d'un chef pour son peuple ?"
+            ],
+            "tableau": {
+              "titre": "Comparer les trois genres",
+              "headers": [
+                "Genre",
+                "But principal",
+                "Personnages typiques"
+              ],
+              "rows": [
+                [
+                  "Épopée",
+                  "Célébrer les exploits fondateurs d’un peuple",
+                  "Héros guerrier, roi, griot"
+                ],
+                [
+                  "Mythe",
+                  "Expliquer l’origine du monde ou d’une coutume",
+                  "Dieux, esprits, premiers ancêtres"
+                ],
+                [
+                  "Légende",
+                  "Raconter un fait merveilleux lié à un lieu réel",
+                  "Personnages historiques ou locaux idéalisés"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "3.2",
+            "titre": "Raconter à la manière du griot",
+            "contenu": [
+              "Pour écrire un passage épique, commence par une **apostrophe** au public, présente le héros par ses qualités, enchaîne les **épreuves** et utilise des **hyperboles** pour montrer sa force. Termine par une formule qui fixe la mémoire : « C'est ainsi que... ». Garde un rythme de parole : phrases courtes, répétitions, exclamations.",
+              "Exemple : « Écoutez, enfants de Thiès, l'histoire du forgeron Demba ! Quand il frappait le fer, la terre tremblait ; quand il levait son marteau, le soleil reculait. Seul, il bâtit le rempart de la ville en une nuit. C'est ainsi que Thiès fut sauvée. » On y repère une apostrophe, deux hyperboles et une formule finale."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Repérer les procédés",
+                "enonce": "Dans la phrase « Écoutez, fils du Mali ! Sa voix faisait trembler les murailles », quels procédés repères-tu ?",
+                "etapes": [
+                  "« Écoutez, fils du Mali ! » s'adresse directement au public : c'est une apostrophe.",
+                  "« Sa voix faisait trembler les murailles » exagère la puissance du héros : c'est une hyperbole."
+                ],
+                "conclusion": "La phrase combine une apostrophe et une hyperbole, deux procédés typiques du style épique."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Classer les récits",
+        "enonce": "Classe chaque récit en épopée, mythe ou légende : a) le récit des exploits de Soundjata, fondateur de l'Empire du Mali ; b) un récit qui explique pourquoi le baobab semble avoir ses racines en l'air ; c) l'histoire de Mame Coumba Bang, génie du fleuve de Saint-Louis.",
+        "corrige_etapes": [
+          "a) Épopée : elle célèbre un héros fondateur et son peuple.",
+          "b) Mythe : le récit explique l'origine d'une particularité de la nature, par une explication imaginaire.",
+          "c) Légende : elle part d'un lieu réel, le fleuve de Saint-Louis, et le transforme par l'imagination."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Hyperbole ou pas ?",
+        "enonce": "Dis quelles phrases contiennent une hyperbole : a) « Il arracha le baobab à mains nues. » b) « Il marcha vers le puits. » c) « Mille guerriers tombaient devant lui. » d) « Il ouvrit la porte. »",
+        "corrige_etapes": [
+          "a) Hyperbole : arracher un baobab à mains nues est une exagération.",
+          "c) Hyperbole : l'exagération (mille guerriers à lui seul) grandit le héros.",
+          "b) et d) Il n'y a pas d'hyperbole : ce sont des actions ordinaires, décrites simplement."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Le vocabulaire du griot",
+        "enonce": "Réponds : 1) Comment appelle-t-on le griot en pays mandingue et en wolof ? 2) Cite deux instruments qui l'accompagnent. 3) Cite deux choses qu'il récite ou raconte.",
+        "corrige_etapes": [
+          "1) Le griot se dit djéli en pays mandingue et géwél en wolof.",
+          "2) Il est accompagné par la kora et le balafon, ou par le tambour.",
+          "3) Il récite les généalogies et raconte les exploits des ancêtres."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Les traits du héros épique",
+        "enonce": "Soundjata, enfant infirme et méprisé, est annoncé par une prophétie, se lève un jour sur ses jambes, rassemble une armée et vainc Soumaoro Kanté. Relève trois traits du héros épique dans ce résumé et explique-les.",
+        "corrige_etapes": [
+          "Naissance annoncée : une prophétie annonce un destin hors du commun.",
+          "Épreuves surmontées : l'infirmité, le mépris, puis la guerre contre Soumaoro.",
+          "Victoire fondatrice : la victoire de Kirina crée l'Empire du Mali et unit les peuples ; le héros agit pour tout un peuple."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Écrire à la manière du griot",
+        "enonce": "Rédige cinq lignes qui célèbrent un champion de lutte de Dakar à la manière d'un griot, avec une apostrophe, deux hyperboles et une comparaison.",
+        "corrige_etapes": [
+          "Exemple : « Écoutez, gens de Dakar, l'histoire du lutteur Ibrahima ! Quand il entra dans l'arène, le sable trembla. Il saisit son adversaire comme on lève un sac de mil. »",
+          "L'apostrophe est « Écoutez, gens de Dakar » ; les hyperboles sont « le sable trembla » et l'exploit exagéré ; la comparaison est « comme on lève un sac de mil ».",
+          "Le texte garde un rythme oral : phrases courtes et formule d'ouverture."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Analyser un extrait épique",
+        "enonce": "Texte : « Écoutez, enfants de Thiès, la voix du temps ancien ! Il se leva, et la terre trembla comme sous le pas de mille éléphants. Le fleuve recula devant lui. Ses ennemis, pareils à des feuilles mortes, s'enfuirent dans la nuit. » Questions : 1) À qui s'adresse le narrateur ? 2) Relève deux hyperboles. 3) Relève une comparaison. 4) Quel genre de récit est-ce ? Justifie.",
+        "corrige_etapes": [
+          "1) Le narrateur s'adresse au public, « enfants de Thiès », par une apostrophe.",
+          "2) Hyperboles : « la terre trembla » et « le fleuve recula devant lui » (la nature obéit au héros).",
+          "3) Comparaisons : « comme sous le pas de mille éléphants » et « pareils à des feuilles mortes ».",
+          "4) C'est un extrait d'épopée : un héros extraordinaire, un style oral avec apostrophe, hyperboles et comparaisons, qui célèbre ses exploits."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "L'épopée raconte :",
+        "options": [
+          "Les exploits d'un héros au service d'un peuple",
+          "Un fait divers",
+          "Une recette",
+          "Un voyage touristique"
+        ],
+        "correctIndex": 0,
+        "explanation": "C'est sa définition."
+      },
+      {
+        "question": "Le mythe sert à :",
+        "options": [
+          "Expliquer l'origine du monde ou d'une coutume",
+          "Annoncer la météo",
+          "Raconter une journée ordinaire",
+          "Décrire un paysage"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le mythe explique les origines."
+      },
+      {
+        "question": "Une légende part :",
+        "options": [
+          "D'un lieu ou d'un fait réel",
+          "D'un dictionnaire",
+          "D'un calcul",
+          "D'un tableau"
+        ],
+        "correctIndex": 0,
+        "explanation": "L'imagination transforme un fait réel."
+      },
+      {
+        "question": "Soundjata Keïta est le fondateur :",
+        "options": [
+          "De l'Empire du Mali",
+          "De la ville de Dakar",
+          "Du royaume du Ghana",
+          "Du Sénégal actuel"
+        ],
+        "correctIndex": 0,
+        "explanation": "L'épopée raconte la fondation de l'Empire du Mali."
+      },
+      {
+        "question": "Le griot est appelé djéli :",
+        "options": [
+          "En pays mandingue",
+          "En Europe",
+          "Au Canada",
+          "En Asie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Djéli est le terme mandingue."
+      },
+      {
+        "question": "Une hyperbole est :",
+        "options": [
+          "Une exagération",
+          "Une rime",
+          "Une question",
+          "Un vers"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle grossit la réalité."
+      },
+      {
+        "question": "« Écoutez, fils du Mali ! » est :",
+        "options": [
+          "Une apostrophe",
+          "Une métaphore",
+          "Une didascalie",
+          "Une comparaison"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le narrateur interpelle son public."
+      },
+      {
+        "question": "Le merveilleux est :",
+        "options": [
+          "Le surnaturel admis comme normal",
+          "Le surnaturel qui inquiète",
+          "La réalité pure",
+          "Un genre de poésie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dans le merveilleux, personne ne doute."
+      },
+      {
+        "question": "Le héros épique est souvent annoncé par :",
+        "options": [
+          "Une prophétie",
+          "Un journal",
+          "Une carte",
+          "Un règlement"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sa naissance est souvent annoncée."
+      },
+      {
+        "question": "« Fort comme un lion » est :",
+        "options": [
+          "Une comparaison",
+          "Une métaphore",
+          "Une hyperbole seulement",
+          "Un proverbe"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle contient l'outil « comme »."
+      },
+      {
+        "question": "Le griot transmet les récits :",
+        "options": [
+          "À l'oral",
+          "Seulement par écrit",
+          "Par télévision",
+          "Par lettre"
+        ],
+        "correctIndex": 0,
+        "explanation": "La tradition est orale."
+      }
+    ],
+    "fiche_memo": [
+      "Épopée : exploits d'un héros fondateur au service de tout un peuple.",
+      "Mythe : explique l'origine du monde ; légende : transforme un fait ou un lieu réel.",
+      "Héros épique : prophétie, épreuves, aide surnaturelle, victoire fondatrice.",
+      "Le griot (djéli, géwél) est la mémoire vivante du peuple et transmet à l'oral.",
+      "Style épique : hyperbole, apostrophe, répétition, comparaison.",
+      "Merveilleux : le surnaturel est admis, sans doute."
+    ],
+    "lexique": [
+      {
+        "terme": "Épopée",
+        "definition": "Long récit célébrant les exploits d’un héros pour son peuple."
+      },
+      {
+        "terme": "Mythe",
+        "definition": "Récit qui explique l’origine du monde, des dieux ou d’une coutume."
+      },
+      {
+        "terme": "Légende",
+        "definition": "Récit né d’un fait ou d’un lieu réel transformé par l’imagination."
+      },
+      {
+        "terme": "Griot",
+        "definition": "Gardien de la mémoire orale d’un peuple, poète et musicien."
+      },
+      {
+        "terme": "Hyperbole",
+        "definition": "Figure qui exagère pour impressionner."
+      },
+      {
+        "terme": "Apostrophe",
+        "definition": "Procédé qui interpelle directement le public ou un personnage."
+      },
+      {
+        "terme": "Merveilleux",
+        "definition": "Ensemble d’éléments surnaturels admis dans le récit."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu'est-ce qu'une épopée ?",
+        "back": "Un long récit des exploits d'un héros au service de son peuple."
+      },
+      {
+        "tag": "Définition",
+        "front": "Quel est le rôle du griot ?",
+        "back": "Garder et transmettre à l'oral la mémoire du peuple."
+      },
+      {
+        "tag": "Distinction",
+        "front": "Mythe ou légende ?",
+        "back": "Mythe : origine du monde ; légende : fait ou lieu réel transformé."
+      },
+      {
+        "tag": "Procédé",
+        "front": "Qu'est-ce qu'une hyperbole ?",
+        "back": "Une exagération volontaire pour grandir quelqu'un ou quelque chose."
+      },
+      {
+        "tag": "Procédé",
+        "front": "Qu'est-ce qu'une apostrophe ?",
+        "back": "Une interpellation directe du public."
+      },
+      {
+        "tag": "Exemple",
+        "front": "Quelle est la grande épopée mandingue ?",
+        "back": "Soundjata ou l'épopée mandingue, recueillie par D. T. Niane."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Lecture et expression",
+    "resume_court": "Distinguer l’épopée, le mythe et la légende, reconnaître le héros épique et le merveilleux, comprendre le rôle du griot dans la transmission orale et repérer les procédés du style épique, en particulier l’hyperbole.",
+    "schemas": [
+      {
+        "id": "5e-fr-02-epopee",
+        "titre": "Épopée, mythe, légende et rôle du griot",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Épopée, mythe et légende : but, personnages et exemple ; le griot transmet la mémoire orale au public\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Épopée, mythe, légende : trois récits de la tradition</text>\n  <rect x=\"20\" y=\"40\" width=\"210\" height=\"140\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"125\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Épopée</text><text x=\"125\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">célèbre un héros fondateur</text><text x=\"125\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">et son peuple</text><text x=\"125\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">Exemple : Soundjata,</text><text x=\"125\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">fondateur de l’Empire du Mali</text>\n  <rect x=\"255\" y=\"40\" width=\"210\" height=\"140\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Mythe</text><text x=\"360\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">explique l’origine du monde,</text><text x=\"360\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">des dieux ou d’une coutume</text><text x=\"360\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">Personnages :</text><text x=\"360\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">dieux, esprits, ancêtres</text>\n  <rect x=\"490\" y=\"40\" width=\"210\" height=\"140\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"595\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Légende</text><text x=\"595\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">transforme un fait ou un lieu</text><text x=\"595\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">réel par l’imagination</text><text x=\"595\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#10B981\">Exemple : Mame Coumba Bang,</text><text x=\"595\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#10B981\">génie du fleuve à Saint-Louis</text>\n  <text x=\"360\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Le griot (djéli ou géwél) transmet ces récits à l’oral</text>\n  <rect x=\"40\" y=\"236\" width=\"170\" height=\"64\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"125\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Le griot</text><text x=\"125\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">kora, balafon, voix</text>\n  <line x1=\"210\" y1=\"268\" x2=\"256\" y2=\"268\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"256,260 270,268 256,276\" fill=\"#0F172A\"/>\n  <rect x=\"270\" y=\"236\" width=\"180\" height=\"64\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Procédés</text><text x=\"360\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">hyperbole, apostrophe, répétition</text>\n  <line x1=\"450\" y1=\"268\" x2=\"496\" y2=\"268\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"496,260 510,268 496,276\" fill=\"#0F172A\"/>\n  <rect x=\"510\" y=\"236\" width=\"170\" height=\"64\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"595\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Le public</text><text x=\"595\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">mémoire et valeurs du peuple</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "L'épopée célèbre un héros fondateur ; le mythe explique l'origine ; la légende transforme un fait réel."
+          },
+          {
+            "num": 2,
+            "label": "Le griot (djéli ou géwél) conserve et récite ces récits à l'oral."
+          },
+          {
+            "num": 3,
+            "label": "Ses procédés (hyperbole, apostrophe, répétition) font admirer le héros et fixent la mémoire du public."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-fr-03-texte-descriptif",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "francais",
+    "numero_chapitre": 3,
+    "titre_chapitre": "Le texte descriptif : le portrait et la description de lieu",
+    "duree_heures": 8,
+    "objectifs_pedagogiques": [
+      "Organiser une description de lieu à l’aide de repères spatiaux précis.",
+      "Rédiger un portrait complet en liant portrait physique et portrait moral.",
+      "Employer l’imparfait ou le présent et des verbes de perception.",
+      "Utiliser la comparaison, la métaphore et la personnification."
+    ],
+    "prerequis": [
+      "Les classes de mots : nom, adjectif, verbe.",
+      "L’imparfait de l’indicatif.",
+      "Les cinq sens."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Décrire, c’est :",
+        "options": [
+          "Montrer ce que l’on voit avec des mots",
+          "Résoudre un calcul",
+          "Raconter une action rapide",
+          "Dresser une liste de courses"
+        ],
+        "correctIndex": 0,
+        "explanation": "La description fait voir un lieu, une personne ou un objet."
+      },
+      {
+        "question": "Quel temps emploie-t-on surtout pour décrire dans un récit au passé ?",
+        "options": [
+          "L’imparfait",
+          "Le futur",
+          "Le passé simple",
+          "L’impératif"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’imparfait installe le décor."
+      },
+      {
+        "question": "« Il est rapide comme l’éclair » contient :",
+        "options": [
+          "Une comparaison",
+          "Une métaphore",
+          "Une rime",
+          "Un dialogue"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’outil « comme » rapproche deux éléments."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Décrire un lieu",
+        "introduction": [
+          "Le samedi matin, le marché de Kaolack se remplit : étals de poissons, tas de mangues, cris des vendeurs. Pour qu'un lecteur qui n'y est jamais allé puisse s'y croire, il faut décrire ce lieu avec ordre, précision et sensations."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Un ordre logique et des repères spatiaux",
+            "contenu": [
+              "Décrire un lieu (une place de Kaolack, le pont Faidherbe à Saint-Louis, la cour d'un collège) ne se fait pas au hasard : il faut suivre un **ordre logique** pour que le lecteur visualise la scène. On peut aller **du général au particulier** (vue d'ensemble puis détails), **de l'avant vers l'arrière** (premier plan, second plan, arrière-plan) ou **suivre le déplacement** d'un personnage qui découvre les lieux.",
+              "On balise la description avec des **connecteurs spatiaux** : au premier plan, à gauche, à droite, au fond, au-dessus, tout autour, à l'horizon. On les associe à des verbes précis : se dresser, s'étendre, longer, dominer, border, apercevoir. Un verbe comme « il y a » ou « se trouver » est fade ; « se dresser » ou « s'étendre » donne une image."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les cinq sens au service du lieu",
+            "contenu": [
+              "Une bonne description ne se limite pas à la **vue**. Elle appelle aussi l'**ouïe** (les cris des vendeurs, le moteur des pirogues), l'**odorat** (le poisson fumé, la fumée des braises), le **toucher** (le sable chaud) et le **goût** (le goût salé de l'air). Ces sensations rendent le lieu vivant, car elles donnent au lecteur l'impression d'y être.",
+              "Exemple : « Au centre de la place, les vendeuses de poisson de Soumbédioune trônaient derrière leurs bassines ; une odeur de braise et de poisson fumé flottait dans l'air chaud, et les cris des clients couvraient le bruit de la mer. » On y trouve un repère spatial (« au centre »), un verbe précis (« trônaient ») et trois sens : vue, odorat, ouïe."
+            ],
+            "attention": "Méthode et pièges fréquents : ne liste pas les éléments au hasard (un arbre, puis une maison, puis le ciel, puis un banc). Choisis un ordre et annonce-le par des connecteurs. Évite les verbes pauvres (« il y a », « on voit ») : remplace-les par se dresser, s'étendre, longer. Enfin, une description n'est pas un récit : rien n'y « arrive », on s'arrête pour montrer."
+          }
+        ],
+        "schema_ids": [
+          "5e-fr-03-description"
+        ]
+      },
+      {
+        "titre": "Faire un portrait",
+        "introduction": [
+          "Un portrait ne se résume pas à une taille et à une couleur de cheveux. Un bon portrait montre aussi ce que la personne est au fond : son caractère, ses habitudes, ses valeurs."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Portrait physique et portrait moral",
+            "contenu": [
+              "Le **portrait physique** décrit l'apparence : taille, silhouette, visage, cheveux, regard, tenue vestimentaire, gestes. Le **portrait moral** décrit le caractère : qualités, défauts, habitudes, manière de parler. Les deux se complètent quand on les relie : « Ses yeux vifs trahissaient sa curiosité », « Sa démarche lente montrait un homme qui ne se pressait jamais ».",
+              "On peut présenter le personnage en allant du **général** (âge, silhouette) au **détail** (un geste, une tache sur la chemise), puis du physique au moral. Un détail bien choisi, comme un boubou toujours repassé ou un chapelet serré dans la main, en dit plus que dix adjectifs."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Éviter « être » et « avoir »",
+            "contenu": [
+              "Un portrait écrit uniquement avec « être » et « avoir » est monotone : « Il était grand et il avait des yeux noirs. » On le rend vivant avec des **verbes d'état précis** (sembler, paraître, rester, devenir), des **verbes de perception** (apercevoir, distinguer, remarquer) et des **expansions du nom** : adjectifs, compléments du nom, propositions relatives.",
+              "Transformation : « Il était grand et avait des yeux noirs » devient « Sa haute silhouette dominait la cour ; sous d'épais sourcils brillaient deux yeux vifs ». On y gagne un verbe d'action (dominer), un verbe de lumière (briller), un complément du nom et des adjectifs précis."
+            ],
+            "tableau": {
+              "titre": "Enrichir un portrait",
+              "headers": [
+                "Phrase pauvre",
+                "Phrase enrichie",
+                "Procédé"
+              ],
+              "rows": [
+                [
+                  "Il est grand.",
+                  "Sa haute silhouette dominait la foule.",
+                  "Verbe d’action et adjectif"
+                ],
+                [
+                  "Elle a de beaux yeux.",
+                  "Ses yeux brillants trahissaient sa joie.",
+                  "Lien physique et moral"
+                ],
+                [
+                  "Il est gentil.",
+                  "Il offrait toujours sa place aux vieilles dames.",
+                  "Montrer par un geste"
+                ],
+                [
+                  "Il a une chemise.",
+                  "Une chemise blanche, soigneusement repassée, le rendait distingué.",
+                  "Détail et expansion"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Les temps et les figures de la description",
+        "introduction": [
+          "Pour que la description soit exacte et agréable, on choisit les bons temps verbaux et on ajoute des images qui rendent le texte vivant."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Imparfait ou présent",
+            "contenu": [
+              "Dans un **récit au passé**, la description se fait à l'**imparfait**, car elle installe un décor qui dure : « Le soleil chauffait la piste, les pirogues dormaient sur la plage. » Dans un **texte au présent** (un guide touristique, un portrait en direct), elle se fait au **présent** : « Le pont Faidherbe relie l'île de Saint-Louis à la terre ferme. »",
+              "Le **passé simple** sert à l'action : « Soudain, un vendeur cria. » Il interrompt la description. On peut donc alterner imparfait (décor) et passé simple (événement). Garde le même temps tout au long d'une description : passer du présent à l'imparfait sans raison est une faute de cohérence."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Comparaison, métaphore, personnification",
+            "contenu": [
+              "La **comparaison** rapproche deux éléments à l'aide d'un outil (comme, tel, pareil à, semblable à) : « La lagune brillait comme un miroir d'argent. » La **métaphore** rapproche directement, sans outil : « Ce vieux manguier est le gardien silencieux du quartier. » La **personnification** donne des traits humains à une chose ou à un animal : « Le vent murmurait dans les feuilles du manguier. »",
+              "Ces figures ne doivent pas être employées au hasard : une image juste fait comprendre ou sentir. Avant d'écrire une comparaison, demande-toi quel point commun relie les deux éléments : la lagune et le miroir ont en commun la surface lisse et brillante."
+            ],
+            "tableau": {
+              "titre": "Trois figures descriptives",
+              "headers": [
+                "Figure",
+                "Définition",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Comparaison",
+                  "Rapproche deux éléments avec un outil",
+                  "La lagune brillait comme un miroir d’argent."
+                ],
+                [
+                  "Métaphore",
+                  "Rapprochement direct, sans outil",
+                  "Ce vieil arbre est le gardien du quartier."
+                ],
+                [
+                  "Personnification",
+                  "Donne des traits humains à une chose",
+                  "Le vent murmurait dans les feuilles."
+                ]
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Repérer l'ordre",
+        "enonce": "Lis : « Au premier plan, des enfants jouaient sur le sable. Plus loin, les pirogues colorées étaient alignées. À l'horizon, le soleil se couchait sur la mer. » Quel ordre suit la description ? Relève les connecteurs spatiaux.",
+        "corrige_etapes": [
+          "L'ordre va de l'avant vers l'arrière : premier plan, second plan, arrière-plan.",
+          "Les connecteurs spatiaux sont « au premier plan », « plus loin » et « à l'horizon ».",
+          "Ils guident le regard du lecteur du proche vers le lointain."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Nommer les figures",
+        "enonce": "Nomme la figure : a) « La mer était un tapis bleu » ; b) « La mer brillait comme un tapis bleu » ; c) « La mer chuchotait à l'oreille des pêcheurs ».",
+        "corrige_etapes": [
+          "a) Métaphore : rapprochement direct, sans outil de comparaison.",
+          "b) Comparaison : l'outil « comme » relie la mer et le tapis.",
+          "c) Personnification : la mer « chuchote », comme une personne."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Verbes plus précis",
+        "enonce": "Remplace « il y a » ou « être » par un verbe plus précis : a) Il y a une grande mosquée au centre de Touba. b) Il y a des palmiers le long de la plage. c) La route est entre deux champs de mil.",
+        "corrige_etapes": [
+          "a) Une grande mosquée se dresse au centre de Touba.",
+          "b) Des palmiers bordent la plage, ou des palmiers s'alignent le long de la plage.",
+          "c) La route traverse deux champs de mil, ou la route s'étire entre deux champs de mil."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Enrichir un portrait",
+        "enonce": "Réécris sans « être » ni « avoir » : « Mon grand-père est vieux. Il a une barbe blanche. Il est gentil avec les enfants. »",
+        "corrige_etapes": [
+          "Exemple : « Mon grand-père, vieilli par les années, portait une barbe blanche qui lui donnait un air sage. »",
+          "« Chaque soir, il réunissait les enfants autour de lui et leur offrait des mangues. »",
+          "On a remplacé « être » et « avoir » par des verbes précis, et le trait moral (la gentillesse) est montré par un geste."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Cohérence des temps",
+        "enonce": "Corrige les temps pour que la description soit cohérente : « Le marché de Kaolack s'étendait devant moi. Des vendeuses crient, des enfants courent et les mangues sont empilées en pyramides. »",
+        "corrige_etapes": [
+          "Le début est à l'imparfait ; il faut garder ce temps pour toute la description.",
+          "Version corrigée : « Des vendeuses criaient, des enfants couraient et les mangues étaient empilées en pyramides. »",
+          "La description reste ainsi au même temps, ce qui assure la cohérence du texte."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Rédiger une description",
+        "enonce": "Sujet : décris la cour de ton collège à la récréation, en 12 à 15 lignes. Utilise un ordre précis annoncé par des connecteurs, des verbes de perception, l'imparfait, une comparaison et une personnification, et fais le portrait d'un élève.",
+        "corrige_etapes": [
+          "Le texte suit un ordre (du proche au lointain, par exemple) annoncé par des connecteurs spatiaux : au premier plan, plus loin, au fond.",
+          "Il emploie l'imparfait tout du long et des verbes précis (se dresser, courir, apercevoir), sans abuser de « être » et « avoir ».",
+          "Il contient une comparaison (« criaient comme une volée d'oiseaux »), une personnification (« le vieux manguier veillait sur la cour ») et un portrait qui lie physique et moral."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Décrire un lieu demande :",
+        "options": [
+          "Un ordre logique",
+          "Un ordre au hasard",
+          "Aucun repère",
+          "Un dialogue"
+        ],
+        "correctIndex": 0,
+        "explanation": "On suit un ordre précis."
+      },
+      {
+        "question": "Quel groupe est un connecteur spatial ?",
+        "options": [
+          "Au fond",
+          "Soudain",
+          "Hier",
+          "Ensuite"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il situe dans l'espace."
+      },
+      {
+        "question": "Le portrait moral décrit :",
+        "options": [
+          "Le caractère",
+          "La taille",
+          "Les vêtements",
+          "Le décor"
+        ],
+        "correctIndex": 0,
+        "explanation": "Qualités, défauts, habitudes."
+      },
+      {
+        "question": "Le portrait physique décrit :",
+        "options": [
+          "L'apparence",
+          "Le caractère",
+          "Le passé",
+          "Les rêves"
+        ],
+        "correctIndex": 0,
+        "explanation": "Taille, visage, regard, tenue."
+      },
+      {
+        "question": "Dans un récit au passé, on décrit à :",
+        "options": [
+          "L'imparfait",
+          "Le futur",
+          "L'impératif",
+          "Le conditionnel"
+        ],
+        "correctIndex": 0,
+        "explanation": "L'imparfait installe le décor."
+      },
+      {
+        "question": "« La lagune brillait comme un miroir » est :",
+        "options": [
+          "Une comparaison",
+          "Une métaphore",
+          "Une personnification",
+          "Une rime"
+        ],
+        "correctIndex": 0,
+        "explanation": "L'outil est « comme »."
+      },
+      {
+        "question": "« Ce vieux manguier est le gardien du quartier » est :",
+        "options": [
+          "Une métaphore",
+          "Une comparaison",
+          "Une didascalie",
+          "Une apostrophe"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il n'y a pas d'outil de comparaison."
+      },
+      {
+        "question": "« Le vent murmurait » est :",
+        "options": [
+          "Une personnification",
+          "Une hyperbole",
+          "Une comparaison",
+          "Un proverbe"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le vent agit comme une personne."
+      },
+      {
+        "question": "Quel verbe est le plus précis ?",
+        "options": [
+          "Se dresser",
+          "Il y a",
+          "Être",
+          "Avoir"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il donne une image."
+      },
+      {
+        "question": "Un sens souvent oublié dans une description est :",
+        "options": [
+          "L'odorat",
+          "Le calcul",
+          "La mémoire",
+          "Le sommeil"
+        ],
+        "correctIndex": 0,
+        "explanation": "Odeurs, bruits, toucher et goût enrichissent le texte."
+      },
+      {
+        "question": "Dans une description, on doit :",
+        "options": [
+          "Garder le même temps",
+          "Changer de temps à chaque phrase",
+          "Raconter une action rapide",
+          "Supprimer les adjectifs"
+        ],
+        "correctIndex": 0,
+        "explanation": "La cohérence des temps est nécessaire."
+      }
+    ],
+    "fiche_memo": [
+      "Décrire un lieu : ordre logique et connecteurs spatiaux (au premier plan, au fond, à l'horizon).",
+      "Faire appel aux cinq sens, pas seulement à la vue.",
+      "Portrait : physique et moral, reliés par des détails.",
+      "Éviter « être » et « avoir » : verbes précis, expansions du nom.",
+      "Temps : imparfait au passé, présent au présent ; ne pas mélanger.",
+      "Figures : comparaison (outil), métaphore (sans outil), personnification."
+    ],
+    "lexique": [
+      {
+        "terme": "Description",
+        "definition": "Texte qui montre un lieu, une personne ou un objet."
+      },
+      {
+        "terme": "Portrait",
+        "definition": "Description d’une personne : physique et moral."
+      },
+      {
+        "terme": "Connecteur spatial",
+        "definition": "Mot ou groupe de mots qui situe dans l’espace."
+      },
+      {
+        "terme": "Comparaison",
+        "definition": "Rapprochement de deux éléments avec un outil."
+      },
+      {
+        "terme": "Métaphore",
+        "definition": "Rapprochement de deux éléments sans outil."
+      },
+      {
+        "terme": "Personnification",
+        "definition": "Figure qui donne des traits humains à une chose."
+      },
+      {
+        "terme": "Expansion du nom",
+        "definition": "Mot ou groupe qui précise un nom."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Méthode",
+        "front": "Comment organiser une description de lieu ?",
+        "back": "Choisir un ordre et le marquer par des connecteurs spatiaux."
+      },
+      {
+        "tag": "Définition",
+        "front": "Portrait physique et moral ?",
+        "back": "Apparence d'une part, caractère de l'autre."
+      },
+      {
+        "tag": "Conseil",
+        "front": "Comment éviter « être » et « avoir » ?",
+        "back": "Verbes précis, verbes de perception, expansions du nom."
+      },
+      {
+        "tag": "Grammaire",
+        "front": "Quel temps pour décrire dans un récit au passé ?",
+        "back": "L'imparfait."
+      },
+      {
+        "tag": "Figure",
+        "front": "Comparaison ou métaphore ?",
+        "back": "Comparaison : avec outil ; métaphore : sans outil."
+      },
+      {
+        "tag": "Figure",
+        "front": "Qu'est-ce que la personnification ?",
+        "back": "Donner des traits humains à une chose ou à un animal."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Lecture et expression",
+    "resume_court": "Organiser une description de lieu avec des repères spatiaux, rédiger un portrait physique et moral, choisir les temps de la description et enrichir le texte par la comparaison, la métaphore et la personnification.",
+    "schemas": [
+      {
+        "id": "5e-fr-03-description",
+        "titre": "Les plans d'une description et les figures de style",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Organiser une description : trois plans (premier plan, second plan, arrière-plan) et trois figures de style descriptives\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Décrire un lieu et un personnage</text>\n  <rect x=\"20\" y=\"40\" width=\"330\" height=\"160\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"30\" y=\"140\" width=\"310\" height=\"50\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"1.5\"/><text x=\"185\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Premier plan : détails proches</text>\n  <rect x=\"30\" y=\"90\" width=\"310\" height=\"50\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"1.5\"/><text x=\"185\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Second plan : bâtiments, foule</text>\n  <rect x=\"30\" y=\"50\" width=\"310\" height=\"40\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"1.5\"/><text x=\"185\" y=\"75\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Arrière-plan : horizon, ciel</text>\n  <text x=\"185\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Du lointain vers le proche, ou l’inverse : toujours un ordre</text>\n  <rect x=\"380\" y=\"40\" width=\"320\" height=\"50\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"540\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Comparaison (comme, tel, pareil à)</text><text x=\"540\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">La lagune brillait comme un miroir</text>\n  <rect x=\"380\" y=\"100\" width=\"320\" height=\"50\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"540\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Métaphore (sans outil)</text><text x=\"540\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Ce manguier est le gardien du quartier</text>\n  <rect x=\"380\" y=\"160\" width=\"320\" height=\"50\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"540\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Personnification</text><text x=\"540\" y=\"198\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Le vent murmurait dans les feuilles</text>\n  <rect x=\"20\" y=\"245\" width=\"680\" height=\"65\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Portrait : physique (taille, visage, regard, tenue) + moral (caractère, qualités, défauts)</text><text x=\"360\" y=\"292\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Temps : imparfait dans un récit au passé, présent dans un texte au présent</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Trois plans : premier plan, second plan et arrière-plan ordonnent la description d'un lieu."
+          },
+          {
+            "num": 2,
+            "label": "Comparaison, métaphore et personnification enrichissent le texte d'images."
+          },
+          {
+            "num": 3,
+            "label": "Un portrait associe détails physiques et traits moraux ; on garde un même temps verbal."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-fr-04-recit-dialogue",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "francais",
+    "numero_chapitre": 4,
+    "titre_chapitre": "Raconter et faire parler les personnages : le récit et le dialogue",
+    "duree_heures": 8,
+    "objectifs_pedagogiques": [
+      "Structurer un récit complet selon les cinq étapes du schéma narratif.",
+      "Associer correctement imparfait et passé simple dans un récit au passé.",
+      "Insérer un dialogue en respectant deux-points, guillemets et tirets.",
+      "Varier les verbes introducteurs de parole selon le ton et l’intention."
+    ],
+    "prerequis": [
+      "L’imparfait et le passé simple.",
+      "La phrase interrogative et exclamative.",
+      "Les pronoms personnels sujets."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Le début d’un récit, avant le problème, s’appelle :",
+        "options": [
+          "La situation initiale",
+          "Le dénouement",
+          "La chute",
+          "La conclusion"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est le moment calme où l’on présente les personnages et le lieu."
+      },
+      {
+        "question": "Quel temps exprime une action brève et soudaine ?",
+        "options": [
+          "Le passé simple",
+          "L’imparfait",
+          "Le futur",
+          "Le conditionnel"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le passé simple marque les actions brèves de premier plan."
+      },
+      {
+        "question": "Quel signe annonce des paroles rapportées ?",
+        "options": [
+          "Les deux-points",
+          "Le point-virgule",
+          "Les points de suspension",
+          "La virgule"
+        ],
+        "correctIndex": 0,
+        "explanation": "On écrit : il dit : « ... »."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Construire un récit",
+        "introduction": [
+          "Quand une grand-mère de Ziguinchor raconte un souvenir, elle commence par installer le décor, puis annonce l'événement qui a tout changé, enchaîne les surprises et termine par la fin de l'histoire. Ce cheminement porte un nom : le schéma narratif."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les cinq étapes du schéma narratif",
+            "contenu": [
+              "Un récit bien construit s'organise en cinq étapes. La **situation initiale** présente le lieu, l'époque et les personnages dans un moment calme. L'**élément perturbateur** est l'événement qui rompt l'équilibre. Les **péripéties** sont les actions et les obstacles qui suivent. L'**élément de résolution** est ce qui permet de régler le problème. La **situation finale** montre le nouvel équilibre.",
+              "Exemple : à Ziguinchor, Fatou vend des beignets devant son école (situation initiale). Un matin, elle perd sa recette dans le marché (élément perturbateur). Elle interroge les vendeuses, remonte les allées, se perd dans la foule (péripéties). Une voisine retrouve le cahier (résolution). Fatou reprend ses beignets et recopie la recette (situation finale)."
+            ],
+            "tableau": {
+              "titre": "Le schéma narratif",
+              "headers": [
+                "Étape",
+                "Rôle",
+                "Temps habituels"
+              ],
+              "rows": [
+                [
+                  "Situation initiale",
+                  "Installer le cadre et les personnages",
+                  "Imparfait"
+                ],
+                [
+                  "Élément perturbateur",
+                  "Rompre l’équilibre",
+                  "Passé simple"
+                ],
+                [
+                  "Péripéties",
+                  "Enchaîner les actions et les obstacles",
+                  "Passé simple et imparfait"
+                ],
+                [
+                  "Résolution",
+                  "Régler le problème",
+                  "Passé simple"
+                ],
+                [
+                  "Situation finale",
+                  "Montrer le nouvel équilibre",
+                  "Imparfait"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Imparfait et passé simple",
+            "contenu": [
+              "Dans un récit au passé, l'**imparfait** exprime l'**arrière-plan** : les descriptions, les actions qui durent ou se répètent. Le **passé simple** exprime le **premier plan** : les actions brèves, terminées, qui font avancer l'histoire. On les associe souvent : « Le soleil chauffait la piste de sable lorsque soudain une roue creva. » L'imparfait pose le décor ; le passé simple fait surgir l'événement.",
+              "Au passé simple, les verbes en -er ont les terminaisons -ai, -as, -a, -âmes, -âtes, -èrent ; les autres groupes ont surtout -is, -it ou -us, -ut. Le verbe « creva » et la forme « ils partirent » sont du passé simple. On l'emploie surtout à la troisième personne, dans les récits écrits."
+            ],
+            "attention": "Méthode et pièges fréquents : ne mélange pas les temps sans raison au sein d'un même plan. Le passé simple fait avancer l'action, l'imparfait la décrit. Évite aussi les « et puis » répétés : emploie des connecteurs temporels variés (soudain, peu après, au même moment, le lendemain). Enfin, un bon récit ne dit pas tout : il garde un détail pour la fin."
+          }
+        ],
+        "schema_ids": [
+          "5e-fr-04-recit"
+        ]
+      },
+      {
+        "titre": "Insérer un dialogue",
+        "introduction": [
+          "Faire parler les personnages rend un récit vivant : on entend leurs voix, on comprend leurs caractères. Mais le dialogue obéit à des règles de présentation précises."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "La ponctuation du dialogue",
+            "contenu": [
+              "Quand des personnages parlent directement (**discours direct**), on signale le passage de la narration aux paroles. On annonce le dialogue par les **deux-points** (:), on ouvre les **guillemets** (« ), puis on va à la ligne avec un **tiret** (—) à chaque changement d'interlocuteur, et on ferme les guillemets (») à la fin du dialogue.",
+              "Exemple (voir le schéma) : le professeur entra et demanda : « Avez-vous relu la consigne ? — Oui, monsieur, répondit Aminata. — Parfait, commençons ! » Les paroles sont séparées du récit par les guillemets et les tirets. Le verbe qui accompagne les paroles (répondit) se trouve dans une **incise**, c'est-à-dire un petit groupe placé à l'intérieur ou à la fin d'une réplique."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Les verbes de parole et les incises",
+            "contenu": [
+              "Pour ne pas répéter « dire », on choisit des **verbes de parole** précis, qui indiquent le ton, l'intensité ou l'intention : chuchoter, s'exclamer, protester, supplier, murmurer, répliquer. Dans une **incise**, le verbe et le sujet sont **inversés** : « ... », s'écria Moussa ; « ... », répondit-elle.",
+              "Un verbe de parole bien choisi remplace un adverbe : « dit-il avec colère » devient « s'indigna-t-il ». Mais n'abuse pas des verbes rares : « dit » reste le plus discret et convient souvent. Une bonne règle consiste à varier sans exagérer, en faisant correspondre le verbe et l'émotion du personnage."
+            ],
+            "methode": {
+              "titre": "Écrire un dialogue dans un récit",
+              "etapes": [
+                "Annoncer la prise de parole avec un verbe et les deux-points.",
+                "Ouvrir les guillemets, écrire la première réplique.",
+                "Aller à la ligne avec un tiret à chaque nouvel interlocuteur.",
+                "Ajouter des incises variées (verbe puis sujet) et fermer les guillemets."
+              ]
+            },
+            "tableau": {
+              "titre": "Verbes de parole selon l’intention",
+              "headers": [
+                "Intention ou ton",
+                "Verbes précis"
+              ],
+              "rows": [
+                [
+                  "Poser une question",
+                  "demander, interroger, s’enquérir, questionner"
+                ],
+                [
+                  "Répondre",
+                  "répondre, répliquer, rétorquer, objecter"
+                ],
+                [
+                  "Parler fort ou avec émotion",
+                  "s’écrier, hurler, protester, s’indigner"
+                ],
+                [
+                  "Parler doucement ou hésiter",
+                  "murmurer, chuchoter, balbutier, souffler"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Rédiger un récit avec dialogue",
+        "introduction": [
+          "Pour écrire un récit complet, on planifie d'abord, puis on rédige en pensant à chaque étape et on termine par une relecture."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Planifier avant d'écrire",
+            "contenu": [
+              "Avant d'écrire, note en cinq lignes les cinq étapes du schéma narratif : qui, où, quel problème, quelles péripéties, quelle fin. Choisis ensuite le moment où le dialogue sera le plus utile : une dispute, une rencontre, une découverte. Un dialogue qui n'apprend rien au lecteur est inutile ; il doit faire avancer l'action ou révéler un caractère.",
+              "Exemple de plan : à Thiès, deux élèves, Moussa et Awa, trouvent un portefeuille dans la cour (perturbateur). Ils hésitent, se disputent, puis décident de le rendre au directeur (péripéties et résolution). À la fin, le propriétaire les remercie et leur offre des livres (situation finale). Le dialogue le plus utile est leur hésitation : on y entend les deux caractères."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Rédiger et relire",
+            "contenu": [
+              "Pendant la rédaction, installe d'abord le décor à l'imparfait, puis fais surgir l'événement au passé simple. Varie les connecteurs temporels. Dans le dialogue, alterne répliques courtes et incises ; ne mets pas plus de deux répliques de suite sans rappeler qui parle si le doute est possible. Termine par une situation finale claire.",
+              "À la relecture, vérifie trois points : les temps (imparfait pour le décor, passé simple pour l'action), la ponctuation du dialogue (deux-points, guillemets, tirets) et les verbes de parole (variés mais naturels). Relis aussi à voix haute : un dialogue doit sonner juste, comme si l'on entendait les personnages."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Mettre un dialogue en forme",
+                "enonce": "Mets en forme : Moussa demande à Awa si elle a vu le portefeuille. Awa répond que non et propose d'aller voir le directeur.",
+                "etapes": [
+                  "On annonce la parole : Moussa demanda :",
+                  "On écrit les répliques avec guillemets et tiret, puis l'incise après la deuxième réplique."
+                ],
+                "conclusion": "Moussa demanda : « As-tu vu le portefeuille ? — Non, répondit Awa, allons voir le directeur ! »"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Classer les étapes",
+        "enonce": "Associe chaque phrase à une étape : a) Chaque matin, Ibrahima vendait du pain devant le lycée. b) Un jour, son vélo fut volé. c) Il alerta les voisins, interrogea les enfants. d) Un garçon retrouva le vélo. e) Désormais, Ibrahima fermait son vélo à clé.",
+        "corrige_etapes": [
+          "a) Situation initiale : imparfait, cadre habituel.",
+          "b) Élément perturbateur : le vol, au passé simple.",
+          "c) Péripéties : actions qui suivent ; d) résolution : le vélo retrouvé ; e) situation finale : nouvelle habitude, à l'imparfait."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Imparfait ou passé simple ?",
+        "enonce": "Conjugue : « Le soleil (se coucher) quand soudain un cri (retentir). Tout le village (accourir). »",
+        "corrige_etapes": [
+          "« Le soleil se couchait » : imparfait, il s'agit de l'arrière-plan.",
+          "« un cri retentit » et « tout le village accourut » : passé simple, actions brèves et soudaines.",
+          "L'imparfait pose le décor, le passé simple fait avancer l'action."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Ponctuer un dialogue",
+        "enonce": "Ponctue : Le vendeur dit bonjour madame que désirez-vous Awa répondit deux kilos de mangues s'il vous plaît.",
+        "corrige_etapes": [
+          "Le vendeur dit : « Bonjour madame, que désirez-vous ?",
+          "— Deux kilos de mangues, s'il vous plaît, répondit Awa. »",
+          "Deux-points, guillemets, tiret et incise (répondit Awa) sont employés."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Varier les verbes de parole",
+        "enonce": "Remplace « dit » par un verbe plus précis : a) « Au secours ! » dit-il (en criant). b) « Je ne sais pas... » dit-elle (à voix basse). c) « Non, ce n'est pas vrai ! » dit Moussa (en protestant).",
+        "corrige_etapes": [
+          "a) « Au secours ! » s'écria-t-il (ou hurla-t-il).",
+          "b) « Je ne sais pas... » murmura-t-elle (ou balbutia-t-elle).",
+          "c) « Non, ce n'est pas vrai ! » protesta Moussa. Le verbe exprime le ton et l'intention."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Corriger un extrait",
+        "enonce": "Corrige les fautes de présentation : « Awa dit \"Où vas-tu ?\" Moussa répond je vais au marché. »",
+        "corrige_etapes": [
+          "Il manque les deux-points avant la parole et le passage à la ligne avec tiret.",
+          "Version corrigée : Awa demanda : « Où vas-tu ?",
+          "— Je vais au marché, répondit Moussa. » Le verbe est aussi au passé simple pour rester cohérent avec le reste du récit."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Rédiger un récit avec dialogue",
+        "enonce": "Sujet : à Thiès, deux élèves trouvent un portefeuille dans la cour. Raconte la suite en 15 à 20 lignes, en respectant les cinq étapes du schéma narratif, en insérant un dialogue d'au moins quatre répliques et en variant les verbes de parole.",
+        "corrige_etapes": [
+          "Le récit suit les cinq étapes : cadre (imparfait), découverte du portefeuille (élément perturbateur), hésitation et recherche du propriétaire (péripéties), remise au directeur (résolution), remerciements (situation finale).",
+          "Le dialogue est ponctué correctement : deux-points, guillemets, tirets, incises avec verbe puis sujet.",
+          "Les temps sont cohérents : imparfait pour le décor, passé simple pour les actions. Les verbes de parole sont variés (demanda, s'écria, murmura)."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "La situation initiale :",
+        "options": [
+          "Présente le cadre et les personnages",
+          "Résout le problème",
+          "Annonce le problème",
+          "Termine le récit"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle ouvre le récit."
+      },
+      {
+        "question": "L'élément perturbateur :",
+        "options": [
+          "Rompt l'équilibre",
+          "Termine le récit",
+          "Décrit le décor",
+          "Clôt le dialogue"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il déclenche l'action."
+      },
+      {
+        "question": "Dans un récit au passé, l'imparfait sert à :",
+        "options": [
+          "Décrire l'arrière-plan",
+          "Raconter un événement brusque",
+          "Poser une question",
+          "Donner un ordre"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il installe le décor et les habitudes."
+      },
+      {
+        "question": "Le passé simple sert à :",
+        "options": [
+          "Raconter des actions brèves",
+          "Décrire un paysage",
+          "Parler au futur",
+          "Donner un ordre"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il fait avancer l'action."
+      },
+      {
+        "question": "Avant un dialogue, on met :",
+        "options": [
+          "Les deux-points",
+          "Un point-virgule",
+          "Des points de suspension",
+          "Une parenthèse"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils annoncent la parole."
+      },
+      {
+        "question": "À chaque changement d'interlocuteur, on met :",
+        "options": [
+          "Un tiret",
+          "Un deux-points",
+          "Une virgule",
+          "Un point-virgule"
+        ],
+        "correctIndex": 0,
+        "explanation": "On va à la ligne avec un tiret."
+      },
+      {
+        "question": "Une incise contient :",
+        "options": [
+          "Le verbe de parole et son sujet",
+          "Seulement un adverbe",
+          "Un titre",
+          "Une date"
+        ],
+        "correctIndex": 0,
+        "explanation": "Par exemple « répondit Aminata »."
+      },
+      {
+        "question": "Dans « répondit-il », le sujet est placé :",
+        "options": [
+          "Après le verbe",
+          "Avant le verbe",
+          "Dans le titre",
+          "Nulle part"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dans une incise, on inverse le sujet."
+      },
+      {
+        "question": "Quel verbe indique un ton très fort ?",
+        "options": [
+          "S'écrier",
+          "Murmurer",
+          "Chuchoter",
+          "Souffler"
+        ],
+        "correctIndex": 0,
+        "explanation": "S'écrier exprime une voix forte."
+      },
+      {
+        "question": "Quel verbe indique une voix très basse ?",
+        "options": [
+          "Murmurer",
+          "Hurler",
+          "S'indigner",
+          "Protester"
+        ],
+        "correctIndex": 0,
+        "explanation": "Murmurer, chuchoter, souffler."
+      },
+      {
+        "question": "La situation finale :",
+        "options": [
+          "Montre le nouvel équilibre",
+          "Annonce le problème",
+          "Présente les personnages",
+          "Contient les péripéties"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle clôt l'histoire."
+      }
+    ],
+    "fiche_memo": [
+      "Schéma narratif : situation initiale, élément perturbateur, péripéties, résolution, situation finale.",
+      "Imparfait : décor, durée, habitude ; passé simple : actions brèves et successives.",
+      "Dialogue : deux-points, guillemets, tiret à chaque changement de parole.",
+      "Incise : verbe de parole puis sujet (répondit Awa).",
+      "Varier les verbes de parole selon le ton : s'écrier, murmurer, répliquer.",
+      "Relire : temps, ponctuation du dialogue, cohérence de l'histoire."
+    ],
+    "lexique": [
+      {
+        "terme": "Schéma narratif",
+        "definition": "Organisation d’un récit en cinq étapes."
+      },
+      {
+        "terme": "Élément perturbateur",
+        "definition": "Événement qui rompt l’équilibre de départ."
+      },
+      {
+        "terme": "Péripétie",
+        "definition": "Action ou obstacle qui fait avancer l’histoire."
+      },
+      {
+        "terme": "Discours direct",
+        "definition": "Paroles rapportées telles qu’elles sont dites, entre guillemets."
+      },
+      {
+        "terme": "Incise",
+        "definition": "Petit groupe qui indique qui parle, glissé dans une réplique."
+      },
+      {
+        "terme": "Verbe de parole",
+        "definition": "Verbe qui introduit des paroles : demander, s’écrier."
+      },
+      {
+        "terme": "Situation finale",
+        "definition": "Moment qui suit le dénouement et montre le nouvel équilibre."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Méthode",
+        "front": "Les étapes du schéma narratif ?",
+        "back": "Situation initiale, perturbateur, péripéties, résolution, situation finale."
+      },
+      {
+        "tag": "Grammaire",
+        "front": "Imparfait ou passé simple ?",
+        "back": "Imparfait : décor ; passé simple : actions brèves."
+      },
+      {
+        "tag": "Ponctuation",
+        "front": "Comment annoncer un dialogue ?",
+        "back": "Deux-points, guillemets, puis tiret à chaque nouvel interlocuteur."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu'est-ce qu'une incise ?",
+        "back": "Un groupe verbe-sujet qui indique qui parle."
+      },
+      {
+        "tag": "Style",
+        "front": "Pourquoi varier les verbes de parole ?",
+        "back": "Pour exprimer le ton et éviter la répétition de « dire »."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment relire un récit ?",
+        "back": "Vérifier les temps, le dialogue et la cohérence de l'histoire."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Lecture et expression",
+    "resume_court": "Structurer un récit selon le schéma narratif, associer imparfait et passé simple, insérer un dialogue en respectant la ponctuation, et varier les verbes introducteurs de parole.",
+    "schemas": [
+      {
+        "id": "5e-fr-04-recit",
+        "titre": "Schéma narratif et mise en forme d'un dialogue",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Le schéma narratif en cinq étapes et la présentation d'un dialogue (deux-points, guillemets, tirets)\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Raconter et faire parler les personnages</text>\n  <rect x=\"10\" y=\"40\" width=\"130\" height=\"70\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"75\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Situation</text><text x=\"75\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">initiale</text><text x=\"75\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">imparfait</text>\n  <line x1=\"140\" y1=\"75\" x2=\"146\" y2=\"75\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"146,67 160,75 146,83\" fill=\"#0F172A\"/>\n  <rect x=\"160\" y=\"40\" width=\"130\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"225\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Élément</text><text x=\"225\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">perturbateur</text><text x=\"225\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">passé simple</text>\n  <line x1=\"290\" y1=\"75\" x2=\"296\" y2=\"75\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"296,67 310,75 296,83\" fill=\"#0F172A\"/>\n  <rect x=\"310\" y=\"40\" width=\"130\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"375\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Péripéties</text><text x=\"375\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">actions successives</text>\n  <line x1=\"440\" y1=\"75\" x2=\"446\" y2=\"75\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"446,67 460,75 446,83\" fill=\"#0F172A\"/>\n  <rect x=\"460\" y=\"40\" width=\"120\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"520\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Résolution</text><text x=\"520\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">le problème se règle</text>\n  <line x1=\"580\" y1=\"75\" x2=\"586\" y2=\"75\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"586,67 600,75 586,83\" fill=\"#0F172A\"/>\n  <rect x=\"600\" y=\"40\" width=\"110\" height=\"70\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"655\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Situation</text><text x=\"655\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">finale</text><text x=\"655\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">nouvel équilibre</text>\n  <rect x=\"20\" y=\"140\" width=\"680\" height=\"170\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Présenter un dialogue dans un récit</text>\n  <text x=\"360\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Le professeur entra et demanda :</text>\n  <text x=\"360\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">« Avez-vous relu la consigne ?</text>\n  <text x=\"360\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">— Oui, monsieur, répondit Aminata.</text>\n  <text x=\"360\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">— Parfait, commençons ! »</text>\n  <text x=\"360\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">deux-points avant · guillemets ouverts au début, fermés à la fin · tiret à chaque changement</text>\n  <text x=\"360\" y=\"298\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">incise après la réplique : verbe puis sujet (répondit Aminata)</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Les cinq étapes : situation initiale, élément perturbateur, péripéties, résolution, situation finale."
+          },
+          {
+            "num": 2,
+            "label": "Imparfait pour le décor et les états, passé simple pour les actions brèves."
+          },
+          {
+            "num": 3,
+            "label": "Dialogue : deux-points, guillemets, tirets et incises avec verbe puis sujet."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-fr-05-lettre-messages",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "francais",
+    "numero_chapitre": 5,
+    "titre_chapitre": "La lettre et les messages courts",
+    "duree_heures": 8,
+    "objectifs_pedagogiques": [
+      "Connaître la mise en page d’une lettre familière et d’une lettre de demande simple.",
+      "Adapter le registre de langue et les formules d’appel et de politesse au destinataire.",
+      "Rédiger une lettre de demande claire et argumentée.",
+      "Rédiger un message court (carte postale, SMS, courriel) correct et poli."
+    ],
+    "prerequis": [
+      "Les registres de langue.",
+      "Le vouvoiement et le tutoiement.",
+      "La phrase interrogative et la politesse."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "À qui écrit-on « Monsieur le Directeur » ?",
+        "options": [
+          "À une personne que l’on respecte, dans une lettre officielle",
+          "À un ami très proche",
+          "À un animal",
+          "À soi-même"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cette formule appartient au registre soutenu."
+      },
+      {
+        "question": "Quel pronom emploie-t-on pour écrire poliment à un adulte inconnu ?",
+        "options": [
+          "Vous",
+          "Tu",
+          "Il",
+          "On"
+        ],
+        "correctIndex": 0,
+        "explanation": "On vouvoie un adulte que l’on ne connaît pas bien."
+      },
+      {
+        "question": "Où place-t-on d’ordinaire la date dans une lettre ?",
+        "options": [
+          "En haut à droite",
+          "En bas à gauche",
+          "Au milieu du texte",
+          "Au verso"
+        ],
+        "correctIndex": 0,
+        "explanation": "Lieu et date sont en haut à droite."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Présenter une lettre",
+        "introduction": [
+          "Awa, élève à Dakar, veut demander au principal l'autorisation de créer un club de lecture, et le même soir elle écrit à son oncle de Touba pour lui raconter sa journée. Les deux lettres n'ont ni le même ton ni la même présentation : le destinataire change tout."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "La disposition d'une lettre",
+            "contenu": [
+              "Toute lettre obéit à une disposition précise, qui permet d'identifier d'un coup d'œil qui écrit, à qui, d'où et quand. En haut à gauche, on place les **coordonnées de l'expéditeur** (nom, adresse). En haut à droite, on place le **lieu et la date**. Dans une lettre officielle, on ajoute le **destinataire** sous la date et l'**objet** de la lettre.",
+              "Viennent ensuite la **formule d'appel** (« Monsieur le Principal, »), le **corps de la lettre** organisé en paragraphes, la **formule de politesse** et la **signature**. On saute une ligne entre chaque bloc pour aérer le texte. La signature est manuscrite, avec le prénom et le nom, et ne se rédige jamais en capitales ni avec un surnom dans une lettre officielle."
+            ],
+            "tableau": {
+              "titre": "Lettre familière et lettre de demande",
+              "headers": [
+                "Élément",
+                "Lettre familière",
+                "Lettre de demande simple"
+              ],
+              "rows": [
+                [
+                  "Formule d’appel",
+                  "Cher oncle, / Chère Awa,",
+                  "Monsieur le Principal, / Madame la Directrice,"
+                ],
+                [
+                  "Registre",
+                  "Courant ou familier soigné",
+                  "Courant à soutenu, vouvoiement"
+                ],
+                [
+                  "Objet",
+                  "Pas d’objet",
+                  "Objet indiqué en haut"
+                ],
+                [
+                  "Formule de congé",
+                  "Je t’embrasse fort. / À très bientôt.",
+                  "Je vous prie d’agréer, Monsieur, mes salutations respectueuses."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Adapter le registre au destinataire",
+            "contenu": [
+              "Avant d'écrire, pose-toi deux questions : **à qui** j'écris, et **pourquoi**. À un proche, on peut tutoyer, employer des expressions affectueuses et un registre familier soigné. À une personne que l'on respecte ou qui détient une autorité (principal, directrice, maire), on **vouvoie**, on emploie un registre courant à soutenu et on évite toute familiarité.",
+              "Le choix du registre se voit aussi dans les formules : « Je t'embrasse fort » à une tante, « Je vous prie d'agréer, Madame, l'expression de mes salutations distinguées » à une directrice. Les formules de politesse doivent correspondre à la formule d'appel : « Monsieur le Principal » appelle « Je vous prie d'agréer, Monsieur le Principal, mes salutations respectueuses »."
+            ],
+            "attention": "Méthode et pièges fréquents : dans une lettre officielle, ne tutoie jamais le destinataire, n'emploie pas d'abréviations de SMS (« slt », « pr », « svp ») et n'oublie ni la date ni la signature. Ne commence pas par « Je » dans la formule d'appel. Enfin, la formule de politesse doit reprendre le titre de l'appel (Monsieur, Madame)."
+          }
+        ],
+        "schema_ids": [
+          "5e-fr-05-lettre"
+        ]
+      },
+      {
+        "titre": "La lettre de demande",
+        "introduction": [
+          "Une lettre de demande vise un résultat : obtenir une autorisation, une inscription, un prêt de salle. Pour convaincre, elle doit être claire, polie et complète."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Structurer la demande",
+            "contenu": [
+              "On précise l'**objet de la demande** dès le premier paragraphe, sans longs détours : « Je me permets de vous demander l'autorisation d'organiser un club de lecture le mercredi après-midi. » Le deuxième paragraphe donne les **raisons** ou les informations utiles (classe, dates, nombre d'élèves, lieu). Le troisième paragraphe **remercie** et annonce que l'on attend une réponse.",
+              "On emploie des tournures polies : « Je me permets de... », « Serait-il possible de... ? », « Je vous serais reconnaissant de bien vouloir... ». On évite les ordres (« Donnez-moi... ») et les excès de flatterie. Une demande qui explique clairement ce que l'on veut et pourquoi a plus de chances d'être acceptée."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Un exemple de lettre",
+            "contenu": [
+              "Exemple : « Awa Diop, élève de 5ème B, Collège de Thiès, Thiès, le 12 mars. Monsieur le Principal, Je me permets de vous demander l'autorisation de créer un club de lecture dans la salle de documentation, le mercredi de 15 h à 16 h. Une vingtaine de camarades de ma classe sont intéressés ; nous lirons des livres empruntés à la bibliothèque et nous en parlerons. Je vous remercie de l'attention que vous porterez à ma demande. Je vous prie d'agréer, Monsieur le Principal, mes salutations respectueuses. Awa Diop. »",
+              "On y trouve l'objet de la demande dans la première phrase, des informations précises (lieu, jour, horaire, nombre d'élèves), un remerciement et une formule de politesse qui reprend l'appel. La lettre reste courte : une demande efficace tient en trois paragraphes."
+            ],
+            "methode": {
+              "titre": "Écrire une lettre de demande",
+              "etapes": [
+                "Placer expéditeur, lieu et date, destinataire, objet.",
+                "Écrire la formule d’appel adaptée au destinataire.",
+                "Énoncer la demande puis les raisons en deux paragraphes courts.",
+                "Remercier, écrire la formule de politesse et signer."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Carte postale et messages courts",
+        "introduction": [
+          "Une carte postale, un SMS ou un courriel doit rester bref tout en contenant l'essentiel. Même un message court respecte la politesse et l'orthographe."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "La carte postale",
+            "contenu": [
+              "Sur une carte postale, le texte est limité : on écrit **trois à cinq phrases**. On indique le lieu où l'on se trouve, une ou deux **impressions** (le temps, une visite, un repas), puis une marque d'affection. On date la carte, on écrit à la main et on adresse la carte sur la partie droite.",
+              "Exemple : « Saint-Louis, le 14 août. Chère Mariama, nous voici à Saint-Louis ! Le pont Faidherbe est magnifique au coucher du soleil et les pirogues de Guet Ndar sont toutes colorées. Je pense bien à toi. Je t'embrasse. Fatou. » Le texte est court, chaleureux, daté et signé."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "SMS et courriel",
+            "contenu": [
+              "Un **SMS** ou un **courriel** adressé à un professeur ou à un adulte garde une orthographe correcte, une salutation et une formule de politesse. On se présente (nom, classe), on donne l'information ou la demande en une ou deux phrases, on remercie. Dans un courriel, on indique un **objet** clair.",
+              "Exemple de SMS correct à un enseignant : « Bonjour Monsieur Ndiaye, je suis Oumar Diop (5e B). Je suis malade aujourd'hui et serai absent au cours de français. Je rattraperai la leçon dès mon retour. Merci, bonne journée. » Il contient une salutation, une présentation, une information, une promesse et un remerciement. Entre amis, on peut être plus libre, mais jamais illisible."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Corriger un message",
+                "enonce": "Réécris dans un registre correct : « slt m. diop, jsui malade, pas dcours, bne journé »",
+                "etapes": [
+                  "On rétablit une salutation et une présentation : « Bonjour Monsieur Diop, je suis Aminata, de la 5e A. »",
+                  "On écrit les mots en entier avec une formule de politesse : « Je suis malade et serai absente, merci. »"
+                ],
+                "conclusion": "Bonjour Monsieur Diop, je suis Aminata, de la 5e A. Je suis malade et serai absente aujourd'hui. Merci, bonne journée."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Remettre dans l'ordre",
+        "enonce": "Remets dans l'ordre les éléments d'une lettre : signature ; formule d'appel ; lieu et date ; corps de la lettre ; formule de politesse ; expéditeur.",
+        "corrige_etapes": [
+          "Ordre : expéditeur (en haut à gauche) ; lieu et date (en haut à droite) ; formule d'appel ; corps de la lettre ; formule de politesse ; signature.",
+          "Dans une lettre officielle, on ajoute le destinataire et l'objet entre la date et l'appel.",
+          "On saute une ligne entre chaque bloc."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Choisir la formule",
+        "enonce": "Associe chaque destinataire à une formule d'appel : a) ta tante Mame ; b) le maire de ta commune ; c) ta directrice d'école. Propose aussi une formule de congé pour b).",
+        "corrige_etapes": [
+          "a) « Chère tante, » : lettre familière.",
+          "b) « Monsieur le Maire, » et c) « Madame la Directrice, » : lettres officielles.",
+          "Formule de congé pour b) : « Je vous prie d'agréer, Monsieur le Maire, mes salutations respectueuses. »"
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Repérer les fautes de registre",
+        "enonce": "Dans une lettre au principal, relève ce qui est incorrect : « Salut m'sieur, tu peux nous prêter la salle ? Merci d'avance, bisous. »",
+        "corrige_etapes": [
+          "« Salut m'sieur » est trop familier ; il faut « Monsieur le Principal, ».",
+          "Le tutoiement « tu peux » est inapproprié ; on vouvoie : « pourriez-vous ».",
+          "« Merci d'avance, bisous » ne convient pas ; on écrit « Je vous prie d'agréer, Monsieur le Principal, mes salutations respectueuses »."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Rédiger l'objet de la demande",
+        "enonce": "Rédige la phrase d'ouverture d'une lettre qui demande au maire de Kaolack le prêt d'une salle pour une exposition de classe le 20 juin.",
+        "corrige_etapes": [
+          "Exemple : « Monsieur le Maire, je me permets de vous demander le prêt de la salle municipale le 20 juin pour une exposition de travaux d'élèves. »",
+          "L'objet de la demande est donné dès la première phrase : prêt de salle, date et motif.",
+          "La tournure « je me permets de » et le vouvoiement garantissent la politesse."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Écrire une carte postale",
+        "enonce": "Écris une carte postale de quatre phrases envoyée de Touba à une amie, avec la date, une impression et une formule d'affection.",
+        "corrige_etapes": [
+          "Exemple : « Touba, le 5 juillet. Chère Mariama, me voici à Touba pour les vacances ; la grande mosquée est impressionnante au lever du jour. Nous mangeons du thiéboudienne chez ma tante. Je pense à toi. Je t'embrasse. Fatou. »",
+          "Le texte contient la date, des impressions précises, un trait de vie quotidienne et une formule d'affection.",
+          "Il reste court (quatre phrases) et est signé."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Écrire une lettre de demande",
+        "enonce": "Sujet : tu es élève de 5ème au collège de Thiès. Écris au principal pour demander l'autorisation d'organiser une collecte de livres pour la bibliothèque, un samedi matin. Respecte la mise en page, le vouvoiement et la formule de politesse, en 10 à 12 lignes.",
+        "corrige_etapes": [
+          "La lettre comporte expéditeur, lieu et date, destinataire, objet, formule d'appel (Monsieur le Principal,), corps, politesse et signature.",
+          "La première phrase annonce la demande ; le deuxième paragraphe donne les raisons (enrichir la bibliothèque) et les modalités (samedi matin, élèves volontaires) ; le dernier paragraphe remercie.",
+          "Le vouvoiement est maintenu partout, sans abréviation, avec une formule finale reprenant « Monsieur le Principal »."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Le lieu et la date se placent :",
+        "options": [
+          "En haut à droite",
+          "En bas à gauche",
+          "Au verso",
+          "Dans le corps de la lettre"
+        ],
+        "correctIndex": 0,
+        "explanation": "C'est la disposition habituelle."
+      },
+      {
+        "question": "La formule d'appel d'une lettre au principal est :",
+        "options": [
+          "Monsieur le Principal,",
+          "Salut !",
+          "Coucou,",
+          "Cher ami,"
+        ],
+        "correctIndex": 0,
+        "explanation": "On emploie un titre respectueux."
+      },
+      {
+        "question": "Dans une lettre officielle, on :",
+        "options": [
+          "Vouvoie le destinataire",
+          "Tutoie le destinataire",
+          "Écrit en abrégé",
+          "N'écrit pas de date"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le vouvoiement est de rigueur."
+      },
+      {
+        "question": "L'objet de la demande se précise :",
+        "options": [
+          "Dès le premier paragraphe",
+          "À la fin seulement",
+          "Jamais",
+          "Dans la signature"
+        ],
+        "correctIndex": 0,
+        "explanation": "On va droit au but."
+      },
+      {
+        "question": "Une formule de politesse correcte est :",
+        "options": [
+          "Je vous prie d'agréer, Monsieur, mes salutations respectueuses.",
+          "Bisous",
+          "À plus",
+          "Ciao"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle convient à une lettre officielle."
+      },
+      {
+        "question": "La signature se place :",
+        "options": [
+          "En bas de la lettre",
+          "En haut de la lettre",
+          "Avant l'objet",
+          "Avant la date"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle clôt la lettre."
+      },
+      {
+        "question": "Un SMS à un professeur contient :",
+        "options": [
+          "Une salutation et une formule de politesse",
+          "Des abréviations seulement",
+          "Aucun nom",
+          "Des insultes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il reste correct et poli."
+      },
+      {
+        "question": "Une carte postale compte environ :",
+        "options": [
+          "Trois à cinq phrases",
+          "Cent phrases",
+          "Une page entière",
+          "Un seul mot"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle reste brève."
+      },
+      {
+        "question": "Dans une lettre familière, on peut :",
+        "options": [
+          "Tutoyer",
+          "Ne jamais saluer",
+          "Supprimer la date",
+          "Écrire en majuscules"
+        ],
+        "correctIndex": 0,
+        "explanation": "On écrit à un proche."
+      },
+      {
+        "question": "Les abréviations de SMS dans une lettre officielle sont :",
+        "options": [
+          "À éviter",
+          "Obligatoires",
+          "Recommandées",
+          "Sans importance"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elles sont incorrectes dans une lettre officielle."
+      },
+      {
+        "question": "La formule de politesse doit :",
+        "options": [
+          "Reprendre le titre de l'appel",
+          "Être choisie au hasard",
+          "Être absente",
+          "Être en abrégé"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle doit correspondre à la formule d'appel."
+      }
+    ],
+    "fiche_memo": [
+      "Lettre : expéditeur, lieu et date, destinataire, objet, appel, corps, politesse, signature.",
+      "Adapter le registre : tutoiement possible à un proche, vouvoiement obligatoire à une autorité.",
+      "Lettre de demande : objet dès le premier paragraphe, raisons, remerciements.",
+      "La formule de politesse reprend le titre de l'appel.",
+      "Carte postale : trois à cinq phrases, lieu, impressions, affection.",
+      "SMS à un adulte : salutation, présentation, information, politesse."
+    ],
+    "lexique": [
+      {
+        "terme": "Expéditeur",
+        "definition": "Personne qui écrit et envoie la lettre."
+      },
+      {
+        "terme": "Destinataire",
+        "definition": "Personne à qui la lettre est adressée."
+      },
+      {
+        "terme": "Formule d’appel",
+        "definition": "Mots qui ouvrent la lettre : « Monsieur le Principal, »."
+      },
+      {
+        "terme": "Formule de politesse",
+        "definition": "Phrase de congé qui termine la lettre."
+      },
+      {
+        "terme": "Objet",
+        "definition": "Résumé du sujet de la lettre en quelques mots."
+      },
+      {
+        "terme": "Registre",
+        "definition": "Niveau de langue : familier, courant ou soutenu."
+      },
+      {
+        "terme": "Courriel",
+        "definition": "Message écrit envoyé par voie électronique."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Mise en page",
+        "front": "Où place-t-on lieu et date ?",
+        "back": "En haut à droite de la lettre."
+      },
+      {
+        "tag": "Règle",
+        "front": "Tutoie-t-on le principal ?",
+        "back": "Non : on vouvoie et on emploie un registre soutenu."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Que contient une lettre de demande ?",
+        "back": "Objet, raisons, remerciements, politesse, signature."
+      },
+      {
+        "tag": "Formule",
+        "front": "Une formule de congé officielle ?",
+        "back": "Je vous prie d'agréer, Monsieur, mes salutations respectueuses."
+      },
+      {
+        "tag": "Carte postale",
+        "front": "Combien de phrases ?",
+        "back": "Trois à cinq, avec lieu, impressions et affection."
+      },
+      {
+        "tag": "SMS",
+        "front": "Que faut-il dans un SMS à un professeur ?",
+        "back": "Salutation, présentation, information, remerciement, orthographe correcte."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Lecture et expression",
+    "resume_court": "Connaître la mise en page d’une lettre familière et d’une lettre de demande, adapter le registre et les formules au destinataire, rédiger une carte postale et un message court clair, complet et poli.",
+    "schemas": [
+      {
+        "id": "5e-fr-05-lettre",
+        "titre": "La mise en page d'une lettre et le choix du registre",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Mise en page d'une lettre : lieu et date, expéditeur, destinataire, objet, formule d'appel, corps, formule de politesse, signature\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"190\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La mise en page d’une lettre</text>\n  <rect x=\"30\" y=\"36\" width=\"330\" height=\"284\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"40\" y=\"46\" width=\"130\" height=\"40\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"105\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Expéditeur</text><text x=\"105\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">nom, adresse</text>\n  <rect x=\"220\" y=\"46\" width=\"130\" height=\"40\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"285\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Lieu et date</text><text x=\"285\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Dakar, le 12 mars</text>\n  <rect x=\"220\" y=\"94\" width=\"130\" height=\"36\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"285\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Destinataire</text><text x=\"285\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">(lettre officielle)</text>\n  <rect x=\"40\" y=\"140\" width=\"310\" height=\"26\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"195\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Objet : demande d’autorisation</text>\n  <rect x=\"40\" y=\"174\" width=\"150\" height=\"26\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"115\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Formule d’appel</text>\n  <rect x=\"40\" y=\"208\" width=\"310\" height=\"56\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"195\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Corps de la lettre</text><text x=\"195\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">paragraphes : objet, raisons, remerciements</text>\n  <rect x=\"40\" y=\"272\" width=\"200\" height=\"26\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"140\" y=\"290\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Formule de politesse</text>\n  <rect x=\"250\" y=\"272\" width=\"100\" height=\"38\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"300\" y=\"296\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Signature</text>\n  <rect x=\"390\" y=\"40\" width=\"310\" height=\"130\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"545\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Lettre familière</text><text x=\"545\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Cher oncle, / Chère Awa,</text><text x=\"545\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">registre courant ou familier soigné</text><text x=\"545\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">tutoiement possible</text><text x=\"545\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">Je t’embrasse fort.</text>\n  <rect x=\"390\" y=\"184\" width=\"310\" height=\"136\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"545\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Lettre de demande</text><text x=\"545\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Monsieur le Principal,</text><text x=\"545\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">vouvoiement, registre soutenu</text><text x=\"545\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">objet précisé dès le début</text><text x=\"545\" y=\"296\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">Je vous prie d’agréer, Monsieur,</text><text x=\"545\" y=\"310\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">mes salutations respectueuses.</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Blocs de la lettre : expéditeur, lieu et date, destinataire, objet, appel, corps, politesse, signature."
+          },
+          {
+            "num": 2,
+            "label": "Lettre familière : tutoiement, registre courant ou familier soigné."
+          },
+          {
+            "num": 3,
+            "label": "Lettre de demande : vouvoiement, objet clair, formule de politesse respectueuse."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-fr-06-informer-debattre",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "francais",
+    "numero_chapitre": 6,
+    "titre_chapitre": "S’informer, présenter, débattre",
+    "duree_heures": 8,
+    "objectifs_pedagogiques": [
+      "Utiliser un dictionnaire, une table des matières et un index pour trouver une information.",
+      "Vérifier la fiabilité d’une source.",
+      "Structurer un exposé oral : introduction, plan, conclusion.",
+      "Prendre part à un débat en argumentant avec politesse."
+    ],
+    "prerequis": [
+      "L’ordre alphabétique.",
+      "Les connecteurs logiques simples.",
+      "La différence entre fait et opinion."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Où trouve-t-on la définition d’un mot ?",
+        "options": [
+          "Dans un dictionnaire",
+          "Dans un atlas",
+          "Dans un horaire de bus",
+          "Dans un menu"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le dictionnaire donne le sens des mots."
+      },
+      {
+        "question": "Un argument sert à :",
+        "options": [
+          "Justifier une opinion",
+          "Décorer un texte",
+          "Poser une question",
+          "Compter"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un argument explique pourquoi on pense quelque chose."
+      },
+      {
+        "question": "Pour exposer devant la classe, il faut :",
+        "options": [
+          "Parler distinctement et regarder le public",
+          "Lire sans lever les yeux",
+          "Parler très vite",
+          "Tourner le dos"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’oral demande clarté et contact visuel."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Rechercher et vérifier une information",
+        "introduction": [
+          "Pour préparer un exposé sur la pêche à Saint-Louis ou sur les marchés de Dakar, il faut d'abord trouver des informations exactes. Tout ce qui est écrit n'est pas fiable : il faut savoir où chercher et comment vérifier."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les outils de la recherche",
+            "contenu": [
+              "Le **dictionnaire** donne la définition, l'orthographe et la classe grammaticale d'un mot. Un article indique la nature du mot (n.m., v., adj.), ses sens numérotés, des exemples et parfois des synonymes et des contraires. L'**encyclopédie** présente un sujet en détail. Le **manuel** et le **documentaire** organisent l'information par chapitres.",
+              "La **table des matières**, au début ou à la fin d'un livre, liste les chapitres et leurs pages. L'**index** est une liste alphabétique de mots-clés avec les pages où on les trouve : pour retrouver « mil » dans un livre sur l'agriculture, on cherche à la lettre M. Un sommaire sert à repérer rapidement la partie utile, sans tout lire. Dans un dictionnaire, les mots sont classés par ordre alphabétique : on s'aide des deux mots en haut de page, qui indiquent le premier et le dernier mot de la page."
+            ],
+            "tableau": {
+              "titre": "Où chercher ?",
+              "headers": [
+                "Besoin",
+                "Outil",
+                "Ce qu’on y trouve"
+              ],
+              "rows": [
+                [
+                  "Connaître le sens d’un mot",
+                  "Dictionnaire",
+                  "Définitions, exemples, synonymes"
+                ],
+                [
+                  "Comprendre un sujet",
+                  "Encyclopédie, manuel",
+                  "Explications organisées"
+                ],
+                [
+                  "Trouver une partie d’un livre",
+                  "Table des matières",
+                  "Chapitres et pages"
+                ],
+                [
+                  "Retrouver un mot-clé",
+                  "Index alphabétique",
+                  "Pages précises"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Vérifier une source",
+            "contenu": [
+              "Une source est **fiable** quand on sait qui l'a écrite, quand et pourquoi. Un manuel scolaire, une encyclopédie ou le site d'une institution reconnue sont plus sûrs qu'un message anonyme. On **croise** les informations : si deux ou trois sources fiables disent la même chose, on peut la retenir. On note toujours la source pour pouvoir la citer.",
+              "Une information se vérifie aussi par sa **date** (les chiffres de population changent) et par son **auteur** (un expert ou un simple témoin ?). Méfie-toi des titres choquants et des chiffres sans source : ce sont souvent des signes d'une information douteuse."
+            ],
+            "attention": "Méthode et pièges fréquents : ne recopie pas une source mot à mot : reformule avec tes propres mots et cite la source. Ne retiens pas une information trouvée dans un seul message sans vérification. N'oublie pas de noter la date et l'auteur, qui permettent de juger la fiabilité. Distingue enfin un fait (vérifiable) d'une opinion (un avis personnel)."
+          }
+        ],
+        "schema_ids": [
+          "5e-fr-06-oral"
+        ]
+      },
+      {
+        "titre": "Préparer et présenter un exposé",
+        "introduction": [
+          "Un exposé réussi ne consiste pas à lire une feuille : il s'agit de parler à un public pour lui expliquer quelque chose qu'il ne sait pas encore."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Construire le plan",
+            "contenu": [
+              "On prépare une **fiche de mots-clés** et un **plan simple** : introduction, deux ou trois parties, conclusion. L'**introduction** présente le sujet, explique pourquoi il est intéressant et **annonce le plan** : « D'abord nous verrons..., ensuite nous expliquerons... ». Chaque partie développe une idée avec une information et un exemple. La **conclusion** résume l'essentiel et peut ouvrir sur une question.",
+              "Exemple de plan pour un exposé sur le marché de Kaolack : 1) un lieu d'échanges (produits, vendeurs), 2) un lieu de vie (ambiance, métiers), 3) les défis (propreté, circulation). L'annonce du plan aide les camarades à suivre. Une affiche ou un schéma lisible soutient la parole sans la remplacer."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Parler en public",
+            "contenu": [
+              "À l'oral, il faut **parler distinctement**, à une vitesse modérée, avec une voix assez forte. On **regarde l'auditoire** plutôt que sa feuille, on explique les mots difficiles et on utilise des **gestes** naturels. Une pause après une idée importante donne au public le temps de comprendre.",
+              "Avant de passer devant la classe, répète à voix haute, chronomètre-toi et prépare une réponse aux questions possibles. À la fin, remercie les camarades pour leur attention. Si tu perds le fil, reprends la dernière phrase de ta fiche plutôt que de te taire ou de t'excuser longuement."
+            ],
+            "methode": {
+              "titre": "Préparer un exposé oral",
+              "etapes": [
+                "Rechercher des informations dans deux ou trois sources fiables.",
+                "Noter des mots-clés et organiser un plan en deux ou trois parties.",
+                "Rédiger une introduction qui annonce le plan et une conclusion.",
+                "S’entraîner à voix haute, avec un support lisible."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Participer à un débat",
+        "introduction": [
+          "Un débat réunit des personnes qui ne pensent pas la même chose, mais qui veulent comprendre l'avis des autres. La règle essentielle est le respect."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Opinion, argument, exemple",
+            "contenu": [
+              "Débattre, ce n'est pas crier pour imposer son avis : c'est échanger des idées opposées de façon polie et argumentée. Par exemple, on peut débattre de la question : « Faut-il interdire les sacs plastiques ? » Chaque intervention associe une **opinion** claire, un **argument** (pourquoi ?) et un **exemple** concret.",
+              "Exemple : « Je pense qu'il faut interdire les sacs plastiques (opinion), car ils polluent les rues et les canaux de Dakar (argument). Par exemple, après la pluie, ils bouchent les caniveaux et l'eau stagne (exemple). » Pour relier les idées, on emploie des connecteurs : d'abord, car, en effet, cependant, par exemple, c'est pourquoi."
+            ],
+            "tableau": {
+              "titre": "Connecteurs du débat",
+              "headers": [
+                "Fonction",
+                "Connecteurs"
+              ],
+              "rows": [
+                [
+                  "Donner son opinion",
+                  "je pense que, à mon avis, selon moi"
+                ],
+                [
+                  "Justifier",
+                  "car, parce que, en effet"
+                ],
+                [
+                  "Donner un exemple",
+                  "par exemple, ainsi, notamment"
+                ],
+                [
+                  "Nuancer ou s’opposer",
+                  "cependant, mais, pourtant, en revanche"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "3.2",
+            "titre": "Les règles du débat",
+            "contenu": [
+              "En classe, on **demande la parole** au modérateur et on attend son tour. On **écoute** l'autre sans l'interrompre. On répond aux **idées**, jamais en attaquant la personne. On exprime son accord ou son désaccord poliment : « Je comprends ton point de vue, cependant... ». Le modérateur distribue la parole et veille au temps.",
+              "Un bon débatteur reconnaît un bon argument adverse : « Tu as raison sur ce point, mais... ». Il évite les généralisations (« tout le monde pense que... ») et les arguments d'autorité sans preuve. À la fin du débat, on résume les accords et les désaccords : on n'est pas obligé de se mettre d'accord, mais on doit avoir mieux compris le sujet."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Construire une intervention",
+                "enonce": "Sujet : « Faut-il interdire les téléphones au collège ? » Construis une intervention d'opinion, argument et exemple.",
+                "etapes": [
+                  "Opinion : « Je pense qu'il faut les interdire en classe. »",
+                  "Argument : « car ils distraient les élèves. » Exemple : « Par exemple, un élève qui lit un message rate l'explication d'une leçon. »"
+                ],
+                "conclusion": "Je pense qu'il faut les interdire en classe, car ils distraient les élèves : par exemple, un élève qui lit un message rate l'explication d'une leçon."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Choisir l'outil",
+        "enonce": "Quel outil utiliser : a) pour connaître le sens du mot « pirogue » ; b) pour savoir à quelle page commence le chapitre sur les marchés ; c) pour retrouver toutes les pages où l'on parle du mil ?",
+        "corrige_etapes": [
+          "a) Le dictionnaire : définition et exemples.",
+          "b) La table des matières : liste des chapitres et pages.",
+          "c) L'index alphabétique : mot-clé « mil » et pages correspondantes."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Fait ou opinion ?",
+        "enonce": "Dis si chaque phrase est un fait ou une opinion : a) Dakar est la capitale du Sénégal. b) Le thiéboudienne est le meilleur plat du monde. c) Le pont Faidherbe relie Saint-Louis à la terre ferme.",
+        "corrige_etapes": [
+          "a) Fait : on peut le vérifier dans un atlas.",
+          "b) Opinion : c'est un goût personnel, non vérifiable.",
+          "c) Fait : on peut le vérifier dans un manuel ou sur une carte."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Annoncer le plan",
+        "enonce": "Rédige l'introduction d'un exposé sur la pêche à Saint-Louis avec trois parties : les pirogues, les poissons, les défis.",
+        "corrige_etapes": [
+          "Exemple : « Bonjour, aujourd'hui je vais vous présenter la pêche à Saint-Louis. D'abord, nous verrons les pirogues ; ensuite, les poissons pêchés ; enfin, les défis des pêcheurs. »",
+          "L'introduction présente le sujet et annonce le plan avec des connecteurs d'ordre.",
+          "Le public sait ainsi à quoi s'attendre et suit plus facilement."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Compléter une intervention",
+        "enonce": "Complète : « Je pense que ... (opinion), car ... (argument). Par exemple, ... (exemple). » Sujet : planter des arbres dans la cour du collège.",
+        "corrige_etapes": [
+          "Exemple : « Je pense qu'il faut planter des arbres dans la cour, car ils donnent de l'ombre. Par exemple, à midi, les élèves pourraient s'abriter du soleil sous un manguier. »",
+          "L'opinion est claire ; l'argument est introduit par « car » ; l'exemple est concret.",
+          "Les connecteurs structurent l'intervention."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Corriger un débat",
+        "enonce": "Relève ce qui est incorrect : « Toi, tu dis n'importe quoi ! Tout le monde sait que c'est faux, tais-toi et laisse-moi parler. »",
+        "corrige_etapes": [
+          "Attaque personnelle : « tu dis n'importe quoi » vise la personne, non l'idée.",
+          "Généralisation sans preuve : « tout le monde sait ».",
+          "Interruption : « tais-toi » ; on doit demander la parole. Version correcte : « Je ne suis pas d'accord, car... »"
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Préparer un débat",
+        "enonce": "Sujet de débat : « Faut-il interdire les sacs plastiques ? » Écris une intervention de 8 à 10 lignes qui donne ton opinion, deux arguments, un exemple tiré de Dakar ou de ta ville, et une phrase qui répond poliment à un avis contraire.",
+        "corrige_etapes": [
+          "L'opinion est énoncée clairement dès le début (« Je pense qu'il faut... »).",
+          "Deux arguments sont reliés par des connecteurs (car, en effet), par exemple la pollution des rues et la mort des animaux qui avalent les sacs.",
+          "Un exemple concret est donné (caniveaux bouchés à Dakar après la pluie) et la réponse est polie : « Je comprends ton point de vue, cependant... »."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Le dictionnaire donne :",
+        "options": [
+          "Le sens et l'orthographe des mots",
+          "Les horaires des bus",
+          "Les résultats sportifs",
+          "Des recettes seulement"
+        ],
+        "correctIndex": 0,
+        "explanation": "C'est son rôle."
+      },
+      {
+        "question": "L'index d'un livre est :",
+        "options": [
+          "Une liste alphabétique de mots-clés avec pages",
+          "Un résumé",
+          "Une conclusion",
+          "Une couverture"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il renvoie aux pages exactes."
+      },
+      {
+        "question": "La table des matières indique :",
+        "options": [
+          "Les chapitres et leurs pages",
+          "Les mots difficiles",
+          "Le prix du livre",
+          "Le nom de l'imprimeur seulement"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle présente le plan du livre."
+      },
+      {
+        "question": "Une source fiable est :",
+        "options": [
+          "Connue, datée et signée",
+          "Anonyme",
+          "Sans date",
+          "Un message de chaîne"
+        ],
+        "correctIndex": 0,
+        "explanation": "On sait qui parle et quand."
+      },
+      {
+        "question": "Croiser les sources, c'est :",
+        "options": [
+          "Comparer plusieurs sources",
+          "Recopier la première",
+          "Ne rien vérifier",
+          "Choisir au hasard"
+        ],
+        "correctIndex": 0,
+        "explanation": "On compare pour vérifier."
+      },
+      {
+        "question": "L'introduction d'un exposé doit :",
+        "options": [
+          "Annoncer le plan",
+          "Contenir toute la conclusion",
+          "Être inutile",
+          "Donner la bibliographie"
+        ],
+        "correctIndex": 0,
+        "explanation": "On annonce le plan dès le début."
+      },
+      {
+        "question": "Pendant un exposé, il faut :",
+        "options": [
+          "Regarder le public",
+          "Lire sans lever les yeux",
+          "Tourner le dos",
+          "Murmurer"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le contact visuel est important."
+      },
+      {
+        "question": "Une intervention de débat associe :",
+        "options": [
+          "Opinion, argument et exemple",
+          "Insulte et cri",
+          "Silence",
+          "Plan et titre"
+        ],
+        "correctIndex": 0,
+        "explanation": "C'est la structure de base."
+      },
+      {
+        "question": "Quel connecteur introduit un exemple ?",
+        "options": [
+          "Par exemple",
+          "Cependant",
+          "Car",
+          "Donc"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il annonce un exemple."
+      },
+      {
+        "question": "Quel connecteur exprime une opposition ?",
+        "options": [
+          "Cependant",
+          "Par exemple",
+          "Car",
+          "D'abord"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il introduit une idée contraire."
+      },
+      {
+        "question": "Dans un débat, on critique :",
+        "options": [
+          "L'idée, pas la personne",
+          "La personne",
+          "Le modérateur",
+          "Le public"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le respect est la règle."
+      }
+    ],
+    "fiche_memo": [
+      "Dictionnaire : sens, orthographe, exemples ; table des matières : chapitres ; index : mots-clés.",
+      "Source fiable : auteur, date, institution ; croiser plusieurs sources.",
+      "Distinguer fait (vérifiable) et opinion (personnelle).",
+      "Exposé : introduction avec plan, deux ou trois parties, conclusion.",
+      "Oral : voix claire, regard vers le public, fiche de mots-clés.",
+      "Débat : opinion, argument, exemple ; respecter la parole de l'autre."
+    ],
+    "lexique": [
+      {
+        "terme": "Source",
+        "definition": "Document ou personne d’où vient une information."
+      },
+      {
+        "terme": "Index",
+        "definition": "Liste alphabétique de mots-clés avec les pages."
+      },
+      {
+        "terme": "Table des matières",
+        "definition": "Liste des chapitres d’un livre avec leurs pages."
+      },
+      {
+        "terme": "Exposé",
+        "definition": "Présentation orale d’un sujet devant un public."
+      },
+      {
+        "terme": "Argument",
+        "definition": "Raison qui justifie une opinion."
+      },
+      {
+        "terme": "Modérateur",
+        "definition": "Personne qui distribue la parole dans un débat."
+      },
+      {
+        "terme": "Connecteur logique",
+        "definition": "Mot qui relie des idées : car, donc, cependant."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Outil",
+        "front": "À quoi sert l'index ?",
+        "back": "À retrouver les pages où se trouve un mot-clé."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment vérifier une information ?",
+        "back": "Croiser plusieurs sources fiables, vérifier auteur et date."
+      },
+      {
+        "tag": "Structure",
+        "front": "Plan d'un exposé ?",
+        "back": "Introduction avec plan, deux ou trois parties, conclusion."
+      },
+      {
+        "tag": "Oral",
+        "front": "Comment bien parler en public ?",
+        "back": "Distinctement, en regardant le public, sans lire mot à mot."
+      },
+      {
+        "tag": "Débat",
+        "front": "Structure d'une intervention ?",
+        "back": "Opinion, argument, exemple."
+      },
+      {
+        "tag": "Débat",
+        "front": "Règle d'or du débat ?",
+        "back": "Critiquer les idées, pas les personnes."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Lecture et expression",
+    "resume_court": "Rechercher une information dans des sources fiables, structurer et présenter un exposé oral, participer à un débat en justifiant son opinion par des arguments et des exemples.",
+    "schemas": [
+      {
+        "id": "5e-fr-06-oral",
+        "titre": "Chercher, présenter, débattre",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Trois compétences : chercher une information fiable, présenter un exposé (introduction, parties, conclusion), débattre (opinion, argument, exemple)\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">S’informer, présenter, débattre</text>\n  <rect x=\"15\" y=\"40\" width=\"220\" height=\"140\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"125\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">S’informer</text><text x=\"125\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">dictionnaire : sens, exemples</text><text x=\"125\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">table des matières : chapitres</text><text x=\"125\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">index : pages d’un mot-clé</text><text x=\"125\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">toujours vérifier la source</text>\n  <rect x=\"250\" y=\"40\" width=\"220\" height=\"140\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Présenter</text><text x=\"360\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">introduction + plan annoncé</text><text x=\"360\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">deux ou trois parties</text><text x=\"360\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">conclusion + remerciements</text><text x=\"360\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">fiche de mots-clés, pas de lecture</text>\n  <rect x=\"485\" y=\"40\" width=\"220\" height=\"140\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"595\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Débattre</text><text x=\"595\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">opinion + argument + exemple</text><text x=\"595\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">écouter sans interrompre</text><text x=\"595\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">critiquer l’idée, pas la personne</text><text x=\"595\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#10B981\">connecteurs : car, en effet</text>\n  <text x=\"360\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Structure d’une intervention argumentée</text>\n  <rect x=\"40\" y=\"232\" width=\"180\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"130\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Opinion</text><text x=\"130\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Je pense que…</text>\n  <line x1=\"220\" y1=\"267\" x2=\"246\" y2=\"267\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"246,259 260,267 246,275\" fill=\"#0F172A\"/>\n  <rect x=\"260\" y=\"232\" width=\"200\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Argument</text><text x=\"360\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">car, en effet, parce que…</text>\n  <line x1=\"460\" y1=\"267\" x2=\"486\" y2=\"267\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"486,259 500,267 486,275\" fill=\"#0F172A\"/>\n  <rect x=\"500\" y=\"232\" width=\"180\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"590\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Exemple</text><text x=\"590\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">par exemple, ainsi…</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "S'informer : dictionnaire, table des matières, index, sources vérifiées."
+          },
+          {
+            "num": 2,
+            "label": "Présenter : introduction avec plan, deux ou trois parties, conclusion."
+          },
+          {
+            "num": 3,
+            "label": "Débattre : opinion, argument, exemple, avec politesse."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-fr-07-groupe-nominal",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "francais",
+    "numero_chapitre": 7,
+    "titre_chapitre": "Le groupe nominal",
+    "duree_heures": 10,
+    "objectifs_pedagogiques": [
+      "Identifier le nom noyau, le déterminant et les expansions du groupe nominal.",
+      "Distinguer les classes de déterminants et ne pas les confondre avec les pronoms.",
+      "Utiliser les pronoms pour éviter les répétitions.",
+      "Former le comparatif et le superlatif de l’adjectif."
+    ],
+    "prerequis": [
+      "Les classes de mots : nom, adjectif, déterminant.",
+      "Le genre et le nombre.",
+      "La notion de sujet du verbe."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Dans « une mangue mûre », le nom est :",
+        "options": [
+          "mangue",
+          "une",
+          "mûre",
+          "aucun"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le nom est le mot noyau du groupe."
+      },
+      {
+        "question": "Quel mot est un déterminant ?",
+        "options": [
+          "Cette",
+          "Rapide",
+          "Courir",
+          "Souvent"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cette accompagne un nom."
+      },
+      {
+        "question": "L’adjectif qualificatif s’accorde avec :",
+        "options": [
+          "Le nom",
+          "Le verbe",
+          "L’adverbe",
+          "La préposition"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il s’accorde en genre et en nombre avec le nom."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Structure du groupe nominal",
+        "introduction": [
+          "Au marché de Ziguinchor, une vendeuse dit : « Cette mangue mûre de Casamance, que j'ai cueillie ce matin, est délicieuse. » Dans cette phrase, un seul groupe de mots désigne la mangue et la précise de plusieurs façons : c'est un groupe nominal étendu."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Le noyau et ses déterminants",
+            "contenu": [
+              "Un **groupe nominal** (GN) minimal se compose d'un **déterminant** et d'un **nom noyau** : « cette mangue », « les élèves ». Le nom est le mot principal, que l'on ne peut pas supprimer ; le déterminant le précède et en indique le genre, le nombre et le sens. Un GN peut aussi être réduit à un nom propre (Aminata) ou à un nom sans déterminant (« Elle mange du riz » contient « du riz », un GN).",
+              "Les déterminants sont : les **articles** (le, la, les, un, une, des ; du, de la : articles partitifs), les **possessifs** (mon, ton, son, notre, leur), les **démonstratifs** (ce, cette, ces), les **numéraux** (deux, trois), les **indéfinis** (chaque, plusieurs, quelques) et les **interrogatifs ou exclamatifs** (quel, quelle). Un déterminant se place toujours avant le nom, et s'accorde avec lui."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les expansions du nom",
+            "contenu": [
+              "On enrichit le GN par des **expansions du nom**, qui le précisent. L'**adjectif qualificatif épithète** est placé juste à côté du nom : « une mangue mûre ». Le **complément du nom** est introduit par une préposition (de, à, en...) : « une mangue de Casamance », « un sac à dos ». La **proposition subordonnée relative** commence par un pronom relatif (qui, que, dont, où) : « une mangue que j'ai cueillie ».",
+              "Ces expansions peuvent s'accumuler : « Une grande pirogue bleue de Guet Ndar, que les pêcheurs ont repeinte, rentre au port. » Chaque expansion apporte une information. On peut les supprimer sans que la phrase devienne incorrecte : seul le nom noyau est indispensable. Pour identifier une expansion, on la supprime et l'on vérifie que la phrase reste correcte."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confonds pas déterminant et pronom. Le déterminant accompagne un nom (« Ce livre est neuf », « Leur classe est propre »), tandis que le pronom remplace un nom (« Celui-ci est neuf », « Je leur parle »). Pour l'épithète, vérifie l'accord en genre et en nombre. Enfin, n'oublie pas que le nom noyau seul reste obligatoire.",
+            "tableau": {
+              "titre": "Les trois expansions du nom",
+              "headers": [
+                "Expansion",
+                "Caractéristique",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Adjectif épithète",
+                  "Mot à côté du nom, s’accorde avec lui",
+                  "une mangue mûre"
+                ],
+                [
+                  "Complément du nom",
+                  "Groupe introduit par une préposition",
+                  "une mangue de Casamance"
+                ],
+                [
+                  "Proposition relative",
+                  "Introduite par un pronom relatif",
+                  "une mangue que j’ai cueillie"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "5e-fr-07-gn"
+        ]
+      },
+      {
+        "titre": "Déterminants et pronoms",
+        "introduction": [
+          "Les déterminants précisent le nom, tandis que les pronoms le remplacent. Les deux donnent de la cohésion à un texte, en évitant les répétitions et en reliant les idées."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Un même mot, deux emplois",
+            "contenu": [
+              "De nombreux mots existent à la fois comme déterminants et comme pronoms : **mon** cahier (déterminant) / **le mien** (pronom) ; **ce** village / **celui-ci** ; **chaque** élève / **chacun**. Le déterminant n'a de sens qu'avec un nom ; le pronom, lui, se suffit à lui-même : « Plusieurs élèves partent, plusieurs restent. »",
+              "Les **pronoms personnels** (je, tu, il, elle, nous, vous, ils, elles, le, la, lui, leur, en, y) ne sont jamais des déterminants. On les emploie pour reprendre un GN déjà nommé : « Aminata cueille des mangues ; elle les vend au marché. » Les pronoms assurent ainsi la **cohésion** d'un texte en évitant « Aminata... Aminata... Aminata... »."
+            ],
+            "tableau": {
+              "titre": "Déterminant ou pronom ?",
+              "headers": [
+                "Catégorie",
+                "Déterminant (+ nom)",
+                "Pronom (remplace le nom)"
+              ],
+              "rows": [
+                [
+                  "Possessif",
+                  "mon cahier, leurs sacs",
+                  "le mien, les leurs"
+                ],
+                [
+                  "Démonstratif",
+                  "ce village, cette pirogue",
+                  "celui-ci, celle-là"
+                ],
+                [
+                  "Indéfini",
+                  "chaque élève, plusieurs livres",
+                  "chacun, plusieurs"
+                ],
+                [
+                  "Personnel",
+                  "— (jamais devant un nom)",
+                  "il, elle, le, la, lui, leur, en, y"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Éviter les répétitions",
+            "contenu": [
+              "Reprendre sans cesse le même nom alourdit un texte : « Fatou prend le bus. Fatou arrive à Thiès. Fatou descend. » On le remplace par un **pronom** (« elle ») ou par un **groupe nominal différent** (« la jeune fille », « l'élève »). Ces reprises doivent rester claires : on doit savoir qui est désigné.",
+              "Exemple : « Mamadou a acheté un cahier. **Il** l'a donné à sa sœur. **Celle-ci** l'a rangé dans son sac. » « Il » reprend Mamadou, « l' » le cahier, « celle-ci » la sœur. Une reprise ambiguë, comme « Il lui a dit qu'il viendrait » avec deux garçons, est à corriger en nommant la personne."
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Les degrés de l'adjectif qualificatif",
+        "introduction": [
+          "Pour dire qu'une mangue est « plus sucrée » que l'autre ou que c'est « la plus belle » du marché, on emploie les degrés de l'adjectif : le comparatif et le superlatif."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Le comparatif",
+            "contenu": [
+              "Le **comparatif** compare deux éléments. Il peut exprimer la **supériorité** (plus... que), l'**égalité** (aussi... que) ou l'**infériorité** (moins... que) : « Dakar est plus peuplée que Thiès », « Cette pirogue est aussi rapide que l'autre », « Ce quartier est moins calme qu'avant ».",
+              "Le comparatif se construit avec l'adjectif **à sa place habituelle**, entouré de l'adverbe et du mot « que ». L'adjectif s'accorde avec le nom comparé : « Ces mangues sont plus mûres que celles-ci. » Le second terme de la comparaison peut être un groupe nominal, un pronom ou une proposition."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Le superlatif et les formes irrégulières",
+            "contenu": [
+              "Le **superlatif relatif** exprime le plus haut ou le plus bas degré **dans un ensemble** : « le plus... de », « le moins... de » : « Le Lac Rose est le plus coloré de la région. » Le **superlatif absolu** exprime un très haut degré sans comparaison : « très, extrêmement, fort, bien » : « Ce chemin est extrêmement étroit. »",
+              "Certaines formes sont irrégulières : on ne dit pas « plus bon » mais **meilleur**, ni « le plus bon » mais **le meilleur** ; pour l'adverbe « bien », le comparatif est **mieux**. On dit : « Ce thé est meilleur que l'autre » et « Elle chante mieux que moi ». Attention : « meilleur » est un adjectif et s'accorde ; « mieux » est un adverbe et ne s'accorde pas."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Former un degré",
+                "enonce": "Mets l'adjectif au degré demandé : « Cette route est (long, comparatif de supériorité) que l'autre. »",
+                "etapes": [
+                  "On repère le comparatif de supériorité : plus... que.",
+                  "On place « plus » devant l'adjectif et « que » après : plus longue que l'autre."
+                ],
+                "conclusion": "Cette route est plus longue que l'autre."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Analyser un GN",
+        "enonce": "Dans « cette grande pirogue de Saint-Louis que les pêcheurs ont repeinte », relève le déterminant, le nom noyau et chaque expansion en la nommant.",
+        "corrige_etapes": [
+          "Déterminant : « cette » ; nom noyau : « pirogue ».",
+          "Expansions : « grande » (adjectif épithète), « de Saint-Louis » (complément du nom), « que les pêcheurs ont repeinte » (proposition relative).",
+          "En supprimant les expansions, il reste « cette pirogue », qui est un GN minimal correct."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Déterminant ou pronom ?",
+        "enonce": "Dis si le mot en gras est un déterminant ou un pronom : a) **Leur** classe est propre. b) Je **leur** parle. c) **Ce** livre est neuf. d) **Celui-ci** est neuf.",
+        "corrige_etapes": [
+          "a) Déterminant possessif : il accompagne le nom « classe ».",
+          "b) Pronom personnel : il remplace un groupe nominal (à eux).",
+          "c) Déterminant démonstratif, devant « livre » ; d) pronom démonstratif : il remplace le nom."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Comparatifs et superlatifs",
+        "enonce": "Complète : a) Ce thé est (bon, comparatif de supériorité) que l'autre. b) Il chante (bien, comparatif de supériorité) que son frère. c) C'est (grand, superlatif relatif) marché de Dakar.",
+        "corrige_etapes": [
+          "a) meilleur que l'autre : « plus bon » n'existe pas.",
+          "b) mieux que son frère : comparatif de l'adverbe « bien ».",
+          "c) le plus grand marché de Dakar (« le plus grand de Dakar »)."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Enrichir un GN",
+        "enonce": "Enrichis le GN « un marché » avec un adjectif, un complément du nom et une relative, puis fais une phrase.",
+        "corrige_etapes": [
+          "Exemple : « un grand marché de poissons que fréquentent les vendeuses de Soumbédioune ».",
+          "Phrase : « Un grand marché de poissons, que fréquentent les vendeuses de Soumbédioune, anime le quartier chaque matin. »",
+          "Les trois expansions apportent chacune une information sur le nom noyau."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Remplacer les répétitions",
+        "enonce": "Réécris sans répétition : « Moussa achète des mangues. Moussa porte les mangues à sa mère. La mère de Moussa remercie Moussa. »",
+        "corrige_etapes": [
+          "Exemple : « Moussa achète des mangues. Il les porte à sa mère. Celle-ci le remercie. »",
+          "« Il » reprend Moussa, « les » reprend des mangues, « celle-ci » reprend la mère, « le » reprend Moussa.",
+          "Le texte devient plus fluide et reste clair."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Rédiger avec des expansions",
+        "enonce": "Décris en 6 à 8 lignes un marché de ta ville. Emploie au moins trois GN étendus (adjectif, complément du nom, relative), deux comparatifs, un superlatif et des pronoms pour éviter les répétitions.",
+        "corrige_etapes": [
+          "Le texte contient des GN étendus, par exemple « une montagne de mangues dorées que les vendeuses empilent avec soin ».",
+          "Il comporte deux comparatifs (« plus bruyant que le quartier voisin », « aussi animé que le port ») et un superlatif (« le plus coloré de la ville »).",
+          "Les pronoms (il, elle, celui-ci, les) remplacent les noms répétés, et les accords sont corrects."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Le groupe nominal minimal contient :",
+        "options": [
+          "Un déterminant et un nom",
+          "Un verbe et un nom",
+          "Deux adjectifs",
+          "Un adverbe"
+        ],
+        "correctIndex": 0,
+        "explanation": "Déterminant plus nom noyau."
+      },
+      {
+        "question": "« De Casamance » dans « une mangue de Casamance » est :",
+        "options": [
+          "Un complément du nom",
+          "Une relative",
+          "Un verbe",
+          "Un déterminant"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il est introduit par une préposition."
+      },
+      {
+        "question": "« Que j'ai cueillie » est :",
+        "options": [
+          "Une proposition relative",
+          "Un déterminant",
+          "Un adjectif",
+          "Un adverbe"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle commence par le pronom relatif « que »."
+      },
+      {
+        "question": "« Ces » est :",
+        "options": [
+          "Un déterminant démonstratif",
+          "Un pronom",
+          "Un adjectif",
+          "Un verbe"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il accompagne un nom."
+      },
+      {
+        "question": "« Celui-ci » est :",
+        "options": [
+          "Un pronom démonstratif",
+          "Un déterminant",
+          "Un nom",
+          "Un verbe"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il remplace un nom."
+      },
+      {
+        "question": "« Plus grand que » exprime :",
+        "options": [
+          "La supériorité",
+          "L'égalité",
+          "L'infériorité",
+          "Un ordre"
+        ],
+        "correctIndex": 0,
+        "explanation": "C'est un comparatif de supériorité."
+      },
+      {
+        "question": "« Aussi rapide que » exprime :",
+        "options": [
+          "L'égalité",
+          "La supériorité",
+          "L'infériorité",
+          "La négation"
+        ],
+        "correctIndex": 0,
+        "explanation": "C'est un comparatif d'égalité."
+      },
+      {
+        "question": "Le comparatif de « bon » est :",
+        "options": [
+          "Meilleur",
+          "Plus bon",
+          "Mieux",
+          "Très bon"
+        ],
+        "correctIndex": 0,
+        "explanation": "« Plus bon » n'existe pas."
+      },
+      {
+        "question": "Le comparatif de « bien » est :",
+        "options": [
+          "Mieux",
+          "Meilleur",
+          "Plus bien",
+          "Bon"
+        ],
+        "correctIndex": 0,
+        "explanation": "C'est l'adverbe."
+      },
+      {
+        "question": "« Le plus beau de la ville » est :",
+        "options": [
+          "Un superlatif relatif",
+          "Un comparatif d'égalité",
+          "Un déterminant",
+          "Une relative"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il compare à l'ensemble."
+      },
+      {
+        "question": "« Extrêmement étroit » est :",
+        "options": [
+          "Un superlatif absolu",
+          "Un superlatif relatif",
+          "Un comparatif",
+          "Une expansion du verbe"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il ne compare pas."
+      }
+    ],
+    "fiche_memo": [
+      "GN minimal : déterminant plus nom noyau.",
+      "Trois expansions : adjectif épithète, complément du nom, proposition relative.",
+      "Déterminant accompagne un nom ; pronom remplace un nom.",
+      "Pronoms et reprises nominales évitent les répétitions.",
+      "Comparatif : plus, aussi, moins... que ; superlatif : le plus, le moins... de ; très, extrêmement.",
+      "Irréguliers : bon, meilleur, le meilleur ; bien, mieux."
+    ],
+    "lexique": [
+      {
+        "terme": "Groupe nominal",
+        "definition": "Groupe de mots organisé autour d’un nom noyau."
+      },
+      {
+        "terme": "Déterminant",
+        "definition": "Mot qui précède le nom et en précise le genre et le nombre."
+      },
+      {
+        "terme": "Expansion du nom",
+        "definition": "Mot ou groupe de mots qui précise le nom."
+      },
+      {
+        "terme": "Épithète",
+        "definition": "Adjectif placé directement à côté du nom."
+      },
+      {
+        "terme": "Pronom",
+        "definition": "Mot qui remplace un nom ou un groupe nominal."
+      },
+      {
+        "terme": "Comparatif",
+        "definition": "Degré qui compare deux éléments."
+      },
+      {
+        "terme": "Superlatif",
+        "definition": "Degré le plus haut ou le plus bas."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu'est-ce que le nom noyau ?",
+        "back": "Le mot principal du groupe nominal, indispensable."
+      },
+      {
+        "tag": "Distinction",
+        "front": "Déterminant ou pronom ?",
+        "back": "Le déterminant accompagne un nom, le pronom le remplace."
+      },
+      {
+        "tag": "Expansion",
+        "front": "Trois expansions du nom ?",
+        "back": "Adjectif épithète, complément du nom, proposition relative."
+      },
+      {
+        "tag": "Degré",
+        "front": "Comparatif de bon ?",
+        "back": "Meilleur."
+      },
+      {
+        "tag": "Degré",
+        "front": "Comparatif de bien ?",
+        "back": "Mieux."
+      },
+      {
+        "tag": "Degré",
+        "front": "Superlatif relatif ?",
+        "back": "Le plus... de, le moins... de."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Langue",
+    "resume_court": "Identifier le nom noyau, les déterminants et les expansions du groupe nominal, distinguer déterminants et pronoms, former et reconnaître les degrés de l’adjectif qualificatif.",
+    "schemas": [
+      {
+        "id": "5e-fr-07-gn",
+        "titre": "Le groupe nominal étendu",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Structure du groupe nominal : déterminant, nom noyau, expansions (adjectif épithète, complément du nom, relative) ; degrés de l'adjectif\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le groupe nominal et ses expansions</text>\n  <rect x=\"20\" y=\"40\" width=\"110\" height=\"60\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"75\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Déterminant</text><text x=\"75\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">une</text>\n  <rect x=\"140\" y=\"40\" width=\"110\" height=\"60\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"195\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Nom noyau</text><text x=\"195\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">mangue</text>\n  <rect x=\"260\" y=\"40\" width=\"130\" height=\"60\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"325\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Adjectif épithète</text><text x=\"325\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">mûre</text>\n  <rect x=\"400\" y=\"40\" width=\"150\" height=\"60\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"475\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Complément du nom</text><text x=\"475\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">de Casamance</text>\n  <rect x=\"560\" y=\"40\" width=\"140\" height=\"60\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"630\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Proposition relative</text><text x=\"630\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">que j’ai cueillie</text>\n  <text x=\"360\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Une mangue mûre de Casamance que j’ai cueillie</text>\n  <rect x=\"20\" y=\"150\" width=\"330\" height=\"80\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"185\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Déterminant : accompagne un nom</text><text x=\"185\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Ce livre est neuf.</text><text x=\"185\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Leur classe est propre.</text>\n  <rect x=\"370\" y=\"150\" width=\"330\" height=\"80\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"535\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Pronom : remplace un nom</text><text x=\"535\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Celui-ci est neuf.</text><text x=\"535\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Je leur parle.</text>\n  <rect x=\"20\" y=\"245\" width=\"680\" height=\"65\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Degrés de l’adjectif</text><text x=\"360\" y=\"288\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">plus… que · aussi… que · moins… que  |  le plus… de · le moins… de · très</text><text x=\"360\" y=\"304\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">bon → meilleur, le meilleur · bien → mieux</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Le groupe nominal contient un déterminant, un nom noyau et des expansions."
+          },
+          {
+            "num": 2,
+            "label": "Le déterminant accompagne un nom ; le pronom remplace un nom."
+          },
+          {
+            "num": 3,
+            "label": "Degrés de l'adjectif : comparatif, superlatif, formes irrégulières (meilleur, mieux)."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-fr-08-verbe-phrase",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "francais",
+    "numero_chapitre": 8,
+    "titre_chapitre": "Le verbe dans la phrase",
+    "duree_heures": 10,
+    "objectifs_pedagogiques": [
+      "Distinguer un verbe transitif direct, transitif indirect, intransitif et attributif.",
+      "Passer de la voix active à la voix passive et repérer le complément d’agent.",
+      "Reconnaître et employer la forme négative.",
+      "Reconnaître les verbes pronominaux et impersonnels."
+    ],
+    "prerequis": [
+      "Le sujet et le verbe.",
+      "Le passé composé avec avoir et être.",
+      "Le complément d’objet direct."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Dans « Fatou lit un roman », « un roman » est :",
+        "options": [
+          "COD",
+          "Sujet",
+          "Attribut",
+          "Complément du nom"
+        ],
+        "correctIndex": 0,
+        "explanation": "On répond à la question : Fatou lit quoi ?"
+      },
+      {
+        "question": "Quel verbe relie le sujet à une qualité ?",
+        "options": [
+          "Devenir",
+          "Manger",
+          "Courir",
+          "Parler"
+        ],
+        "correctIndex": 0,
+        "explanation": "Devenir est un verbe d’état."
+      },
+      {
+        "question": "Dans « Il pleut », le mot « il » désigne :",
+        "options": [
+          "Personne",
+          "Un garçon",
+          "Un animal",
+          "Le professeur"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est un « il » neutre."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Transitivité et verbes attributifs",
+        "introduction": [
+          "Dans « Fatou lit un roman », « Moussa parle à son camarade » et « Le soleil brille sur Dakar », le verbe est conjugué de la même façon, mais il ne se construit pas de la même manière : il admet ou non des compléments. Savoir le repérer permet d'analyser correctement la phrase."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les quatre constructions",
+            "contenu": [
+              "Un verbe est **transitif direct** quand il admet un **complément d'objet direct** (COD), construit sans préposition : « Fatou lit **un roman** » (lit quoi ?). Il est **transitif indirect** quand son complément est introduit par la préposition **à** ou **de** : « Moussa parle **à son camarade** » (COI). Il est **intransitif** quand il n'admet aucun complément d'objet : « Le soleil **brille** », « L'enfant **dort** ».",
+              "Un verbe est **attributif** quand il relie le sujet à son **attribut** : être, sembler, devenir, paraître, rester, demeurer, avoir l'air. L'attribut qualifie le sujet : « Cette élève devient **sérieuse**. » Un même verbe peut changer de construction selon le sens : « Il sent **la fleur** » (transitif), « La fleur **sent bon** » (attributif ou intransitif)."
+            ],
+            "tableau": {
+              "titre": "Les constructions du verbe",
+              "headers": [
+                "Construction",
+                "Test",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Transitif direct",
+                  "Admet un COD (quoi ? qui ?)",
+                  "Fatou lit « un roman »."
+                ],
+                [
+                  "Transitif indirect",
+                  "Admet un COI (à qui ? de quoi ?)",
+                  "Moussa parle « à son camarade »."
+                ],
+                [
+                  "Intransitif",
+                  "Aucun complément d’objet",
+                  "Le soleil « brille »."
+                ],
+                [
+                  "Attributif",
+                  "Introduit un attribut du sujet",
+                  "Cette élève devient « sérieuse »."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Repérer le COD, le COI et l'attribut",
+            "contenu": [
+              "Pour trouver le **COD**, on pose la question « quoi ? » ou « qui ? » après le verbe : « Awa porte **un sac** » (porte quoi ?). Pour le **COI**, on pose « à qui ? » ou « de quoi ? » : « Il parle **de son voyage** ». L'**attribut** ne répond pas à ces questions : il décrit le sujet et ne peut généralement pas être supprimé sans changer le sens.",
+              "Le COD peut être remplacé par un pronom (le, la, les) ; le COI, par « lui » ou « leur » (à une personne) ou par « en », « y ». L'attribut, lui, se remplace par « le » invariable : « Elle est sérieuse » → « Elle l'est. » Cette différence aide à distinguer un COD et un attribut dans les cas ambigus."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confonds pas COD et attribut. « Il mange du riz » : « du riz » est COD. « Il semble fatigué » : « fatigué » est attribut. Si le verbe est « être », « sembler » ou « devenir », cherche un attribut, pas un COD. Attention aussi à la préposition : « à » ou « de » signale un COI, mais pas un complément circonstanciel de lieu comme « à Dakar »."
+          }
+        ],
+        "schema_ids": [
+          "5e-fr-08-verbe"
+        ]
+      },
+      {
+        "titre": "Voix active et voix passive",
+        "introduction": [
+          "Une même information peut être donnée de deux manières : en insistant sur celui qui fait l'action ou sur ce qui la subit. Ce choix s'appelle la voix."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Transformer une phrase active en phrase passive",
+            "contenu": [
+              "À la **voix active**, le sujet fait l'action : « Le gardien ouvre le portail. » À la **voix passive**, le sujet subit l'action : « Le portail est ouvert par le gardien. » Pour passer de l'actif au passif : le **COD** devient **sujet** ; le verbe se conjugue avec l'auxiliaire **être** au même temps que le verbe actif, suivi du **participe passé** accordé avec le nouveau sujet ; l'ancien sujet devient **complément d'agent**, introduit par « par » ou « de ».",
+              "Exemple au passé composé : « Les pêcheurs ont réparé les filets. » devient « Les filets ont été réparés par les pêcheurs. » L'auxiliaire « avoir » (ont) devient « avoir été » (ont été) et le participe « réparés » s'accorde avec « les filets ». Le temps reste le même : le passé composé."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Quand employer le passif ?",
+            "contenu": [
+              "Le passif sert à mettre en valeur ce qui subit l'action, ou à ne pas nommer celui qui agit : « Le marché a été fermé à cause de la pluie. » Le complément d'agent peut disparaître quand il est inconnu ou sans intérêt. Les textes administratifs et les articles de presse emploient souvent cette forme.",
+              "Seuls les **verbes transitifs directs** ont une voix passive. On ne peut pas transformer une phrase avec un verbe intransitif (« Il court ») ni avec un COI (« Il téléphone à son père »). De même, un verbe passif n'est pas un verbe pronominal : « La porte est fermée » (passif) n'est pas « La porte se ferme » (pronominal)."
+            ],
+            "methode": {
+              "titre": "Passer de l'actif au passif",
+              "etapes": [
+                "Repérer le COD de la phrase active : il devient le sujet.",
+                "Conjuguer « être » au temps du verbe actif et ajouter le participe passé accordé avec le nouveau sujet.",
+                "Transformer l’ancien sujet en complément d’agent introduit par « par ».",
+                "Vérifier que le temps n’a pas changé."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Formes négative, pronominale et impersonnelle",
+        "introduction": [
+          "Une phrase peut dire non, faire agir quelqu'un sur lui-même ou parler d'un phénomène sans sujet réel. Ces trois formes ont chacune leurs marques."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "La forme négative",
+            "contenu": [
+              "La **forme négative** encadre le verbe par deux mots : **ne... pas**, **ne... jamais**, **ne... plus**, **ne... rien**, **ne... personne**. Aux temps simples, « ne » se place avant le verbe et « pas » après : « Il ne vient pas. » Aux temps composés, on encadre l'auxiliaire : « Il n'est pas venu. » À l'infinitif, les deux mots se placent avant le verbe : « Il décide de ne pas partir. »",
+              "À l'oral, « ne » disparaît souvent (« Il vient pas »), mais à l'écrit il est **obligatoire**. Devant une voyelle, « ne » devient « n' » : « Elle n'aime pas... ». On remplace « du, de la, des » par « de » après une négation : « Il mange du riz » → « Il ne mange pas **de** riz »."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Pronominale et impersonnelle",
+            "contenu": [
+              "Un verbe est à la **forme pronominale** s'il se conjugue avec un pronom réfléchi de la même personne que le sujet : « Je **me** lave », « Il **se** souvient ». Certains verbes sont toujours pronominaux (se souvenir, s'évanouir). Aux temps composés, ils prennent l'auxiliaire « être » : « Elle s'est levée tôt. »",
+              "Un verbe est **impersonnel** quand il ne se conjugue qu'à la **3e personne du singulier** avec le pronom neutre « il », qui ne désigne personne : « Il pleut sur Ziguinchor », « Il faut partir », « Il est nécessaire de réviser ». Dans « Il arrive de Touba », « il » désigne au contraire une personne : c'est un verbe personnel."
+            ],
+            "tableau": {
+              "titre": "Trois formes du verbe",
+              "headers": [
+                "Forme",
+                "Marque",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Négative",
+                  "ne… pas, ne… jamais, ne… rien",
+                  "Il ne vient jamais."
+                ],
+                [
+                  "Pronominale",
+                  "pronom réfléchi (me, te, se)",
+                  "Elle se lave."
+                ],
+                [
+                  "Impersonnelle",
+                  "il neutre, 3e personne du singulier",
+                  "Il pleut."
+                ]
+              ]
+            },
+            "exemples_resolus": [
+              {
+                "titre": "Repérer la construction",
+                "enonce": "Donne la construction du verbe : a) « Le vendeur compte ses pièces. » b) « La pirogue arrive. » c) « Cette mangue paraît mûre. » d) « Il parle de son village. »",
+                "etapes": [
+                  "a) « compte » admet le COD « ses pièces » : transitif direct. b) « arrive » n'a pas de complément d'objet : intransitif.",
+                  "c) « paraît » introduit l'attribut « mûre » : attributif. d) « de son village » est un COI : transitif indirect."
+                ],
+                "conclusion": "a) transitif direct ; b) intransitif ; c) attributif ; d) transitif indirect."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Construction du verbe",
+        "enonce": "Indique la construction du verbe : a) Le pêcheur répare son filet. b) La pluie tombe. c) Awa parle à sa tante. d) Ce quartier reste calme.",
+        "corrige_etapes": [
+          "a) Transitif direct : « son filet » est COD.",
+          "b) Intransitif : aucun complément d'objet ; c) transitif indirect : « à sa tante » est COI.",
+          "d) Attributif : « reste » relie le sujet à l'attribut « calme »."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Actif et passif",
+        "enonce": "Mets à la voix passive : a) Le gardien ouvre le portail. b) Les élèves ont préparé la fête. c) La directrice félicitera Awa.",
+        "corrige_etapes": [
+          "a) Le portail est ouvert par le gardien.",
+          "b) La fête a été préparée par les élèves : le participe « préparée » s'accorde avec « la fête ».",
+          "c) Awa sera félicitée par la directrice : le futur est conservé (sera) et le participe s'accorde avec Awa."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Forme négative",
+        "enonce": "Mets à la forme négative : a) Il mange du riz. b) Elle est venue. c) Ils aiment les mangues. Utilise ne... pas, ne... jamais, ne... plus.",
+        "corrige_etapes": [
+          "a) Il ne mange pas de riz : « du » devient « de » après la négation.",
+          "b) Elle n'est pas venue : on encadre l'auxiliaire.",
+          "c) Ils n'aiment plus les mangues, ou ils n'aiment jamais les mangues ; « ne » devient « n' » devant une voyelle."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "COD ou attribut ?",
+        "enonce": "Dis si le groupe en gras est un COD ou un attribut : a) Fatou mange **une mangue**. b) Fatou semble **fatiguée**. c) Moussa devient **un excellent footballeur**. d) Moussa regarde **le match**.",
+        "corrige_etapes": [
+          "a) COD : « mange quoi ? une mangue ».",
+          "b) Attribut du sujet : « fatiguée » qualifie Fatou avec le verbe d'état « semble ».",
+          "c) Attribut : « devient » est attributif ; d) COD : « regarde quoi ? le match »."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Il personnel ou impersonnel ?",
+        "enonce": "Dis si « il » est personnel ou impersonnel : a) Il pleut sur Dakar. b) Il arrive de Touba. c) Il faut réviser. d) Il lit un roman.",
+        "corrige_etapes": [
+          "a) Impersonnel : « il » ne désigne personne.",
+          "b) Personnel : « il » désigne quelqu'un qui arrive ; d) personnel : « il » est celui qui lit.",
+          "c) Impersonnel : « il faut » est toujours impersonnel."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Analyser et transformer",
+        "enonce": "Texte : « Les pêcheurs de Saint-Louis ont réparé leurs filets. Ils se sont levés tôt. Il ne pleuvait pas. » Questions : 1) Donne la construction de « ont réparé ». 2) Mets la première phrase au passif. 3) Relève un verbe pronominal. 4) Relève une négation et un verbe impersonnel.",
+        "corrige_etapes": [
+          "1) « ont réparé » est transitif direct : le COD est « leurs filets ».",
+          "2) Leurs filets ont été réparés par les pêcheurs de Saint-Louis.",
+          "3) « se sont levés » est pronominal. 4) La négation est « ne pleuvait pas » ; « pleuvait » est un verbe impersonnel (il neutre)."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Un verbe transitif direct admet :",
+        "options": [
+          "Un COD",
+          "Un COI seulement",
+          "Un attribut",
+          "Aucun complément"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il se construit sans préposition."
+      },
+      {
+        "question": "« Parler à quelqu'un » est :",
+        "options": [
+          "Transitif indirect",
+          "Transitif direct",
+          "Intransitif",
+          "Attributif"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le complément est introduit par « à »."
+      },
+      {
+        "question": "Quel verbe est attributif ?",
+        "options": [
+          "Devenir",
+          "Manger",
+          "Courir",
+          "Parler"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il relie le sujet à un attribut."
+      },
+      {
+        "question": "À la voix passive, le COD de l'actif devient :",
+        "options": [
+          "Le sujet",
+          "Le COI",
+          "L'attribut",
+          "Le verbe"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il passe en position de sujet."
+      },
+      {
+        "question": "À la voix passive, l'auxiliaire est :",
+        "options": [
+          "Être",
+          "Avoir",
+          "Aller",
+          "Faire"
+        ],
+        "correctIndex": 0,
+        "explanation": "On emploie être plus participe passé."
+      },
+      {
+        "question": "Le complément d'agent est introduit par :",
+        "options": [
+          "Par ou de",
+          "Ne ou pas",
+          "Que",
+          "Qui"
+        ],
+        "correctIndex": 0,
+        "explanation": "Souvent « par »."
+      },
+      {
+        "question": "Peut-on mettre « Il court » au passif ?",
+        "options": [
+          "Non, le verbe est intransitif",
+          "Oui",
+          "Seulement au futur",
+          "Seulement à l'oral"
+        ],
+        "correctIndex": 0,
+        "explanation": "Seuls les transitifs directs ont un passif."
+      },
+      {
+        "question": "La négation encadre :",
+        "options": [
+          "Le verbe",
+          "Le nom",
+          "L'adjectif",
+          "Le sujet"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ne... pas entoure le verbe."
+      },
+      {
+        "question": "Après une négation, « du » devient :",
+        "options": [
+          "De",
+          "Des",
+          "La",
+          "Le"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il ne mange pas de riz."
+      },
+      {
+        "question": "« Il se lave » est à la forme :",
+        "options": [
+          "Pronominale",
+          "Passive",
+          "Impersonnelle",
+          "Négative"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le pronom réfléchi est « se »."
+      },
+      {
+        "question": "« Il pleut » est un verbe :",
+        "options": [
+          "Impersonnel",
+          "Pronominal",
+          "Attributif",
+          "Transitif direct"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le pronom « il » est neutre."
+      }
+    ],
+    "fiche_memo": [
+      "Transitif direct : COD ; transitif indirect : COI (à, de) ; intransitif : aucun complément d'objet.",
+      "Verbes attributifs : être, sembler, devenir, paraître, rester.",
+      "Actif → passif : COD devient sujet ; être plus participe passé accordé ; sujet devient complément d'agent.",
+      "Seuls les transitifs directs ont un passif.",
+      "Négation : ne... pas, jamais, plus, rien ; après négation : du devient de.",
+      "Pronominal : pronom réfléchi ; impersonnel : il neutre, 3e personne du singulier."
+    ],
+    "lexique": [
+      {
+        "terme": "COD",
+        "definition": "Complément d’objet direct, sans préposition."
+      },
+      {
+        "terme": "COI",
+        "definition": "Complément d’objet indirect, introduit par à ou de."
+      },
+      {
+        "terme": "Attribut",
+        "definition": "Mot ou groupe qui qualifie le sujet par un verbe d’état."
+      },
+      {
+        "terme": "Voix passive",
+        "definition": "Forme où le sujet subit l’action."
+      },
+      {
+        "terme": "Complément d’agent",
+        "definition": "Complément qui indique qui fait l’action à la voix passive."
+      },
+      {
+        "terme": "Verbe pronominal",
+        "definition": "Verbe conjugué avec un pronom réfléchi."
+      },
+      {
+        "terme": "Verbe impersonnel",
+        "definition": "Verbe employé seulement à la 3e personne du singulier avec « il » neutre."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu'est-ce qu'un verbe attributif ?",
+        "back": "Un verbe qui relie le sujet à son attribut (être, devenir, sembler)."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment trouver le COD ?",
+        "back": "Poser « quoi ? » ou « qui ? » après le verbe."
+      },
+      {
+        "tag": "Transformation",
+        "front": "Comment passer au passif ?",
+        "back": "COD en sujet, être plus participe, sujet en complément d'agent."
+      },
+      {
+        "tag": "Règle",
+        "front": "Quels verbes ont un passif ?",
+        "back": "Seulement les transitifs directs."
+      },
+      {
+        "tag": "Négation",
+        "front": "Que devient « du » après une négation ?",
+        "back": "De : il ne mange pas de riz."
+      },
+      {
+        "tag": "Distinction",
+        "front": "Il personnel ou impersonnel ?",
+        "back": "Impersonnel si « il » ne désigne personne."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Langue",
+    "resume_court": "Distinguer les verbes transitifs directs, indirects, intransitifs et attributifs, passer de la voix active à la voix passive, reconnaître et employer les formes négative, pronominale et impersonnelle.",
+    "schemas": [
+      {
+        "id": "5e-fr-08-verbe",
+        "titre": "Constructions du verbe, voix passive et formes particulières",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Les constructions du verbe (transitif direct, indirect, intransitif, attributif), passage de l'actif au passif, formes négative, pronominale et impersonnelle\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le verbe dans la phrase</text>\n  <rect x=\"15\" y=\"38\" width=\"165\" height=\"78\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"97\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Transitif direct</text><text x=\"97\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">COD : quoi ? qui ?</text><text x=\"97\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">Fatou lit un roman.</text>\n  <rect x=\"190\" y=\"38\" width=\"165\" height=\"78\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"272\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Transitif indirect</text><text x=\"272\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">COI : à qui ? de quoi ?</text><text x=\"272\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">Moussa parle à Awa.</text>\n  <rect x=\"365\" y=\"38\" width=\"165\" height=\"78\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"447\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Intransitif</text><text x=\"447\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">pas de complément d’objet</text><text x=\"447\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#10B981\">Le soleil brille.</text>\n  <rect x=\"540\" y=\"38\" width=\"165\" height=\"78\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"622\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Attributif</text><text x=\"622\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">relie sujet et attribut</text><text x=\"622\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Elle devient sérieuse.</text>\n  <text x=\"360\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Voix active → voix passive</text>\n  <rect x=\"20\" y=\"160\" width=\"300\" height=\"62\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"170\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Active : le gardien ouvre le portail.</text><text x=\"170\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">sujet · verbe · COD</text>\n  <line x1=\"320\" y1=\"191\" x2=\"386\" y2=\"191\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"386,183 400,191 386,199\" fill=\"#0F172A\"/>\n  <rect x=\"400\" y=\"160\" width=\"300\" height=\"62\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"550\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Passive : le portail est ouvert par le gardien.</text><text x=\"550\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">sujet · être + participe · complément d’agent</text>\n  <rect x=\"20\" y=\"240\" width=\"215\" height=\"72\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"127\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Négative</text><text x=\"127\" y=\"282\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">ne… pas, jamais, plus, rien</text><text x=\"127\" y=\"300\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Il ne vient jamais.</text>\n  <rect x=\"252\" y=\"240\" width=\"215\" height=\"72\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Pronominale</text><text x=\"360\" y=\"282\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">pronom réfléchi : se, me, te</text><text x=\"360\" y=\"300\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Il se lave.</text>\n  <rect x=\"485\" y=\"240\" width=\"215\" height=\"72\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"592\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Impersonnelle</text><text x=\"592\" y=\"282\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">« il » neutre, 3e pers. du sing.</text><text x=\"592\" y=\"300\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Il pleut à Ziguinchor.</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Quatre constructions : transitif direct, transitif indirect, intransitif, attributif."
+          },
+          {
+            "num": 2,
+            "label": "Le COD de l'actif devient sujet du passif ; le sujet devient complément d'agent."
+          },
+          {
+            "num": 3,
+            "label": "Formes négative, pronominale et impersonnelle."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-fr-09-phrase-complexe",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "francais",
+    "numero_chapitre": 9,
+    "titre_chapitre": "La phrase complexe",
+    "duree_heures": 10,
+    "objectifs_pedagogiques": [
+      "Compter les verbes conjugués pour distinguer phrase simple et phrase complexe.",
+      "Identifier la juxtaposition, la coordination et la subordination.",
+      "Distinguer les subordonnées relatives, complétives et circonstancielles.",
+      "Construire des phrases complexes correctes."
+    ],
+    "prerequis": [
+      "Le verbe conjugué et le sujet.",
+      "Les conjonctions de coordination.",
+      "La ponctuation de la phrase."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Combien de verbes conjugués y a-t-il dans « Il pleut et le vent souffle » ?",
+        "options": [
+          "Deux",
+          "Un",
+          "Trois",
+          "Aucun"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pleut et souffle sont deux verbes conjugués."
+      },
+      {
+        "question": "Quelle conjonction de coordination exprime la cause ?",
+        "options": [
+          "Car",
+          "Mais",
+          "Ou",
+          "Et"
+        ],
+        "correctIndex": 0,
+        "explanation": "Car introduit une explication."
+      },
+      {
+        "question": "Une proposition est un groupe de mots organisé autour :",
+        "options": [
+          "D’un verbe conjugué",
+          "D’un adjectif",
+          "D’un adverbe",
+          "D’une préposition"
+        ],
+        "correctIndex": 0,
+        "explanation": "Chaque proposition contient un verbe conjugué."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Phrase simple et phrase complexe",
+        "introduction": [
+          "Au port de Mbour, un pêcheur dit : « Les pirogues rentrent. » Puis il ajoute : « Quand les pirogues rentrent, les enfants courent vers la plage, car ils veulent voir le poisson. » La première phrase est simple, la seconde est complexe. Le nombre de verbes conjugués fait toute la différence."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Le critère du verbe conjugué",
+            "contenu": [
+              "Une **phrase simple** ne contient qu'**un seul verbe conjugué**, donc une seule proposition : « Les élèves préparent la fête. » Une **phrase complexe** contient **au moins deux verbes conjugués**, donc au moins deux **propositions** : « Les élèves préparent la fête et les professeurs installent les chaises. » Une proposition est un groupe de mots organisé autour d'un verbe conjugué.",
+              "Attention : les verbes à l'infinitif ou au participe ne comptent pas. Dans « Les élèves veulent préparer la fête », il n'y a qu'un verbe conjugué (« veulent »), donc une phrase simple. Dans « Je crois que tu viendras », il y a deux verbes conjugués (« crois », « viendras ») : c'est une phrase complexe."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Une méthode sûre",
+            "contenu": [
+              "Pour analyser une phrase, on suit trois étapes. On **souligne tous les verbes conjugués**. On les **compte** : un verbe, phrase simple ; deux verbes ou plus, phrase complexe. On repère enfin le **mot ou le signe** qui relie les propositions : une virgule, une conjonction de coordination, ou un mot subordonnant (qui, que, quand, parce que...).",
+              "Exemple : « Quand la nuit tombe à Saint-Louis, les pêcheurs préparent leurs filets. » Les verbes conjugués sont « tombe » et « préparent » : la phrase est complexe. Le mot « quand » relie les deux propositions : c'est une subordination. La proposition « les pêcheurs préparent leurs filets » est la principale ; « quand la nuit tombe » est la subordonnée."
+            ],
+            "attention": "Méthode et pièges fréquents : compte les verbes conjugués, pas tous les verbes. Un infinitif ne forme pas une proposition. Ne confonds pas « que » pronom relatif (après un nom : « le film que j'aime ») et « que » conjonction (après un verbe : « je sais qu'il viendra »). Enfin, une subordonnée ne peut pas rester seule : « Quand il pleut. » est incomplète."
+          }
+        ],
+        "schema_ids": [
+          "5e-fr-09-complexe"
+        ]
+      },
+      {
+        "titre": "Juxtaposition et coordination",
+        "introduction": [
+          "Deux propositions peuvent être reliées sans mot de liaison, ou à l'aide d'un petit mot qui les place sur le même plan. Dans les deux cas, elles restent indépendantes l'une de l'autre."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "La juxtaposition",
+            "contenu": [
+              "Deux propositions sont **juxtaposées** quand elles sont simplement séparées par un **signe de ponctuation** : virgule, point-virgule ou deux-points. Aucun mot ne les relie : « Le ciel s'assombrit, le vent se lève. » Chaque proposition pourrait former une phrase seule. La juxtaposition donne un rythme rapide et sert à décrire des événements qui se suivent.",
+              "Les deux-points ajoutent un lien logique : « Il ne sortit pas : il pleuvait. » (explication). Le point-virgule marque une pause plus forte : « Le marché ouvre à six heures ; les premières vendeuses arrivent à l'aube. » On peut juxtaposer plus de deux propositions : « Il arriva, vit la foule, s'arrêta. »"
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "La coordination",
+            "contenu": [
+              "Deux propositions sont **coordonnées** quand elles sont reliées par une **conjonction de coordination** : **mais, ou, et, donc, or, ni, car** (« mais où est donc Ornicar ? »). On peut aussi les relier par un adverbe de liaison : puis, ensuite, cependant, pourtant, alors : « Le vent se lève et la pluie tombe. »",
+              "Chaque conjonction exprime un rapport précis : **et** ajoute, **mais** oppose, **ou** propose un choix, **donc** exprime la conséquence, **car** exprime la cause. Les propositions coordonnées sont sur le même plan : aucune ne dépend de l'autre. On met en général une virgule avant « mais », « car » et « donc »."
+            ],
+            "tableau": {
+              "titre": "Les conjonctions de coordination",
+              "headers": [
+                "Conjonction",
+                "Rapport",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "et",
+                  "Addition",
+                  "Il pleut et le vent souffle."
+                ],
+                [
+                  "mais",
+                  "Opposition",
+                  "Il pleut, mais il fait chaud."
+                ],
+                [
+                  "car",
+                  "Cause",
+                  "Il reste, car il pleut."
+                ],
+                [
+                  "donc",
+                  "Conséquence",
+                  "Il pleut, donc il reste."
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "La subordination",
+        "introduction": [
+          "Dans une subordination, une proposition dépend d'une autre : elle ne peut pas exister seule. La proposition qui porte la phrase s'appelle la principale ; celle qui en dépend est la subordonnée."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Les trois subordonnées",
+            "contenu": [
+              "La **proposition subordonnée relative** est introduite par un **pronom relatif** (qui, que, dont, où) et **complète un nom** appelé antécédent : « Le livre **que tu lis** est passionnant. » La **proposition subordonnée complétive** est introduite par la conjonction « **que** » après un verbe et complète ce verbe : « Je souhaite **que tu réussisses**. » La **proposition subordonnée circonstancielle** est introduite par une conjonction (quand, parce que, si, bien que...) et exprime le temps, la cause, le but, la condition : « **Quand il pleut**, la terre verdit. »",
+              "Ces trois types se distinguent par leur **fonction** : la relative complète un nom, la complétive complète un verbe (elle est COD le plus souvent), la circonstancielle complète toute la proposition principale et peut être déplacée ou supprimée. « Elle sait que tu es venu » : sans la complétive, le verbe « sait » reste incomplet."
+            ],
+            "tableau": {
+              "titre": "Les subordonnées",
+              "headers": [
+                "Type",
+                "Mot introducteur",
+                "Rôle et exemple"
+              ],
+              "rows": [
+                [
+                  "Relative",
+                  "Pronom relatif (qui, que, dont, où)",
+                  "Complète un nom : le livre « que tu lis »"
+                ],
+                [
+                  "Complétive",
+                  "Conjonction « que »",
+                  "Complète un verbe : je souhaite « que tu réussisses »"
+                ],
+                [
+                  "Circonstancielle",
+                  "Conjonction (quand, parce que, si)",
+                  "Temps, cause, but, condition : « Quand il pleut », la terre verdit"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "3.2",
+            "titre": "Distinguer « que » relatif et « que » conjonction",
+            "contenu": [
+              "Le mot « que » a deux emplois. S'il suit un **nom** (son antécédent) et le reprend, c'est un **pronom relatif** : « le film **que** j'aime » (que = le film). S'il suit un **verbe** et ne reprend rien, c'est une **conjonction** : « je sais **qu'**il viendra ». Le test consiste à chercher ce que « que » remplace : si l'on peut le remplacer par « lequel », c'est un relatif.",
+              "Exemple : « La mangue que tu as cueillie est mûre » : que = la mangue, c'est un pronom relatif, et la subordonnée est relative. « Je pense qu'elle est mûre » : « qu' » ne remplace rien, il suit le verbe « pense » ; c'est une conjonction et la subordonnée est complétive."
+            ],
+            "methode": {
+              "titre": "Analyser une phrase complexe",
+              "etapes": [
+                "Souligner tous les verbes conjugués et les compter.",
+                "Repérer les mots ou signes qui relient les propositions.",
+                "Si c’est une subordination, repérer le mot subordonnant et la principale.",
+                "Nommer la subordonnée : relative, complétive ou circonstancielle."
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Simple ou complexe ?",
+        "enonce": "Compte les verbes conjugués et dis si la phrase est simple ou complexe : a) Les pêcheurs rentrent au port. b) Les pêcheurs rentrent et les enfants courent. c) Je veux partir. d) Je crois qu'il viendra.",
+        "corrige_etapes": [
+          "a) Un verbe (rentrent) : phrase simple.",
+          "b) Deux verbes (rentrent, courent) : phrase complexe ; c) un seul verbe conjugué (veux), « partir » est un infinitif : phrase simple.",
+          "d) Deux verbes conjugués (crois, viendra) : phrase complexe."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Juxtaposition ou coordination ?",
+        "enonce": "Dis comment les propositions sont reliées : a) Le soleil se lève, les oiseaux chantent. b) Il pleut mais nous sortons. c) Il ne sortit pas : il pleuvait.",
+        "corrige_etapes": [
+          "a) Juxtaposition : une virgule sépare les deux propositions.",
+          "b) Coordination : la conjonction « mais » exprime l'opposition.",
+          "c) Juxtaposition : les deux-points relient les propositions et marquent l'explication."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Nommer la subordonnée",
+        "enonce": "Nomme la subordonnée en gras : a) Le livre **que tu lis** est passionnant. b) Je souhaite **que tu réussisses**. c) **Quand il pleut**, la terre verdit.",
+        "corrige_etapes": [
+          "a) Subordonnée relative : « que » reprend « le livre » et complète ce nom.",
+          "b) Subordonnée complétive : « que » suit le verbe « souhaite » et le complète.",
+          "c) Subordonnée circonstancielle de temps : « quand » exprime le moment."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Que relatif ou conjonction ?",
+        "enonce": "Dis si « que » est relatif ou conjonction : a) La mangue que tu as cueillie est mûre. b) Je pense que tu as raison. c) Le thé que j'ai bu était sucré. d) Il faut que nous partions.",
+        "corrige_etapes": [
+          "a) Pronom relatif : « que » reprend « la mangue ».",
+          "b) Conjonction : « que » suit le verbe « pense » et ne reprend aucun nom.",
+          "c) Pronom relatif (que = le thé) ; d) conjonction : « que » suit « il faut », la subordonnée est complétive."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Construire des phrases complexes",
+        "enonce": "Relie les deux phrases de trois manières différentes : juxtaposition, coordination, subordination. « Le marché ouvre. Les vendeuses arrivent. »",
+        "corrige_etapes": [
+          "Juxtaposition : « Le marché ouvre, les vendeuses arrivent. »",
+          "Coordination : « Le marché ouvre et les vendeuses arrivent. »",
+          "Subordination : « Quand le marché ouvre, les vendeuses arrivent. » (circonstancielle de temps)"
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Analyser un texte",
+        "enonce": "Texte : « Quand la nuit tombe à Saint-Louis, les pêcheurs préparent les filets qu'ils jetteront à l'aube, car le poisson abonde à cette heure. » 1) Combien de verbes conjugués ? 2) La phrase est-elle simple ou complexe ? 3) Relève chaque subordonnée et nomme-la. 4) Quelle conjonction de coordination relève-t-on ?",
+        "corrige_etapes": [
+          "1) Verbes conjugués : tombe, préparent, jetteront, abonde : quatre.",
+          "2) Phrase complexe : plusieurs propositions.",
+          "3) « Quand la nuit tombe » : circonstancielle de temps ; « qu'ils jetteront à l'aube » : relative (qu' = les filets).",
+          "4) « car » : conjonction de coordination exprimant la cause, qui introduit la proposition « le poisson abonde à cette heure »."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Une phrase simple contient :",
+        "options": [
+          "Un seul verbe conjugué",
+          "Deux verbes conjugués",
+          "Aucun verbe",
+          "Trois propositions"
+        ],
+        "correctIndex": 0,
+        "explanation": "C'est le critère de base."
+      },
+      {
+        "question": "Une phrase complexe contient :",
+        "options": [
+          "Au moins deux verbes conjugués",
+          "Un seul verbe",
+          "Seulement des noms",
+          "Un adjectif"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle compte plusieurs propositions."
+      },
+      {
+        "question": "Les infinitifs :",
+        "options": [
+          "Ne comptent pas comme verbes conjugués",
+          "Comptent toujours",
+          "Sont des noms",
+          "Sont des adverbes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Seuls les verbes conjugués forment des propositions."
+      },
+      {
+        "question": "La juxtaposition relie par :",
+        "options": [
+          "Un signe de ponctuation",
+          "Une conjonction de coordination",
+          "Un pronom relatif",
+          "Une préposition"
+        ],
+        "correctIndex": 0,
+        "explanation": "Virgule, point-virgule ou deux-points."
+      },
+      {
+        "question": "« Mais » est :",
+        "options": [
+          "Une conjonction de coordination",
+          "Un pronom relatif",
+          "Un déterminant",
+          "Un verbe"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle exprime l'opposition."
+      },
+      {
+        "question": "« Car » exprime :",
+        "options": [
+          "La cause",
+          "L'opposition",
+          "Le choix",
+          "La conséquence"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle justifie."
+      },
+      {
+        "question": "La relative complète :",
+        "options": [
+          "Un nom",
+          "Un verbe",
+          "Un adverbe",
+          "Un adjectif"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle précise son antécédent."
+      },
+      {
+        "question": "La complétive est introduite par :",
+        "options": [
+          "La conjonction « que »",
+          "Un pronom relatif",
+          "Une préposition",
+          "Un adjectif"
+        ],
+        "correctIndex": 0,
+        "explanation": "Après un verbe : je souhaite que..."
+      },
+      {
+        "question": "« Quand il pleut » est :",
+        "options": [
+          "Une subordonnée circonstancielle de temps",
+          "Une relative",
+          "Une complétive",
+          "Une principale"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle exprime le moment."
+      },
+      {
+        "question": "Dans « le film que j'aime », « que » est :",
+        "options": [
+          "Un pronom relatif",
+          "Une conjonction",
+          "Un adverbe",
+          "Un verbe"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il reprend « le film »."
+      },
+      {
+        "question": "Une subordonnée peut-elle former une phrase seule ?",
+        "options": [
+          "Non, elle dépend d'une principale",
+          "Oui toujours",
+          "Oui si elle est longue",
+          "Oui avec une virgule"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle est incomplète seule."
+      }
+    ],
+    "fiche_memo": [
+      "Phrase simple : un verbe conjugué ; phrase complexe : au moins deux.",
+      "Juxtaposition : ponctuation ; coordination : mais, ou, et, donc, or, ni, car.",
+      "Subordination : principale plus subordonnée introduite par un mot subordonnant.",
+      "Relative : pronom relatif, complète un nom.",
+      "Complétive : « que », complète un verbe ; circonstancielle : temps, cause, but, condition.",
+      "« Que » après un nom = relatif ; « que » après un verbe = conjonction."
+    ],
+    "lexique": [
+      {
+        "terme": "Proposition",
+        "definition": "Groupe de mots organisé autour d’un verbe conjugué."
+      },
+      {
+        "terme": "Juxtaposition",
+        "definition": "Liaison de deux propositions par un signe de ponctuation."
+      },
+      {
+        "terme": "Coordination",
+        "definition": "Liaison par une conjonction de coordination."
+      },
+      {
+        "terme": "Subordination",
+        "definition": "Liaison qui rend une proposition dépendante d’une autre."
+      },
+      {
+        "terme": "Proposition principale",
+        "definition": "Proposition dont dépend une subordonnée."
+      },
+      {
+        "terme": "Antécédent",
+        "definition": "Nom repris par un pronom relatif."
+      },
+      {
+        "terme": "Pronom relatif",
+        "definition": "Pronom qui relie une subordonnée à son antécédent."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Méthode",
+        "front": "Comment savoir si la phrase est complexe ?",
+        "back": "Compter les verbes conjugués : deux ou plus."
+      },
+      {
+        "tag": "Définition",
+        "front": "Juxtaposition ?",
+        "back": "Propositions séparées par un signe de ponctuation."
+      },
+      {
+        "tag": "Liste",
+        "front": "Conjonctions de coordination ?",
+        "back": "Mais, ou, et, donc, or, ni, car."
+      },
+      {
+        "tag": "Définition",
+        "front": "Relative ?",
+        "back": "Subordonnée introduite par un pronom relatif, qui complète un nom."
+      },
+      {
+        "tag": "Définition",
+        "front": "Complétive ?",
+        "back": "Subordonnée introduite par « que » après un verbe."
+      },
+      {
+        "tag": "Distinction",
+        "front": "Que relatif ou conjonction ?",
+        "back": "Après un nom : relatif ; après un verbe : conjonction."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Langue",
+    "resume_court": "Compter les verbes conjugués pour distinguer phrase simple et phrase complexe, reconnaître la juxtaposition, la coordination et la subordination, et distinguer les propositions subordonnées relatives, complétives et circonstancielles.",
+    "schemas": [
+      {
+        "id": "5e-fr-09-complexe",
+        "titre": "Phrase simple, phrase complexe et subordonnées",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Phrase simple (un verbe conjugué) et phrase complexe : juxtaposition, coordination, subordination (relative, complétive, circonstancielle)\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Compter les verbes pour analyser la phrase</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"70\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"127\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Phrase simple</text><text x=\"127\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">1 verbe conjugué</text><text x=\"127\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Les élèves préparent la fête.</text>\n  <rect x=\"255\" y=\"40\" width=\"445\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"477\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Phrase complexe : 2 verbes conjugués ou plus</text><text x=\"477\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">plusieurs propositions reliées de trois façons</text><text x=\"477\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">juxtaposition · coordination · subordination</text>\n  <rect x=\"20\" y=\"128\" width=\"215\" height=\"80\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"127\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Juxtaposition</text><text x=\"127\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">virgule, point-virgule,</text><text x=\"127\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">deux-points</text><text x=\"127\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Le ciel s’assombrit, le vent se lève.</text>\n  <rect x=\"255\" y=\"128\" width=\"215\" height=\"80\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"362\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Coordination</text><text x=\"362\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">mais, ou, et, donc, or, ni, car</text><text x=\"362\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Le vent se lève et la pluie tombe.</text>\n  <rect x=\"490\" y=\"128\" width=\"210\" height=\"80\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"595\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Subordination</text><text x=\"595\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">proposition principale +</text><text x=\"595\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">subordonnée introduite</text><text x=\"595\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">par un mot subordonnant</text>\n  <rect x=\"20\" y=\"226\" width=\"215\" height=\"84\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"127\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Relative</text><text x=\"127\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">qui, que, dont, où</text><text x=\"127\" y=\"288\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Le livre que tu lis</text><text x=\"127\" y=\"302\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">complète un nom</text>\n  <rect x=\"255\" y=\"226\" width=\"215\" height=\"84\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"362\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Complétive</text><text x=\"362\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">conjonction « que »</text><text x=\"362\" y=\"288\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Je souhaite que tu réussisses</text><text x=\"362\" y=\"302\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">complète un verbe</text>\n  <rect x=\"490\" y=\"226\" width=\"210\" height=\"84\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"595\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Circonstancielle</text><text x=\"595\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">quand, parce que, si</text><text x=\"595\" y=\"288\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Quand il pleut, la terre verdit</text><text x=\"595\" y=\"302\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">temps, cause, but, condition</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Un seul verbe conjugué : phrase simple ; au moins deux : phrase complexe."
+          },
+          {
+            "num": 2,
+            "label": "Trois liens possibles : juxtaposition, coordination, subordination."
+          },
+          {
+            "num": 3,
+            "label": "Trois subordonnées : relative (complète un nom), complétive (complète un verbe), circonstancielle."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-fr-10-conjuguer",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "francais",
+    "numero_chapitre": 10,
+    "titre_chapitre": "Conjuguer : formes et valeurs des temps",
+    "duree_heures": 12,
+    "objectifs_pedagogiques": [
+      "Conjuguer les verbes des trois groupes aux temps simples et composés de l’indicatif.",
+      "Associer chaque temps simple à son temps composé et comprendre l’antériorité.",
+      "Distinguer les valeurs du présent, de l’imparfait, du passé simple.",
+      "Employer le conditionnel présent et le subjonctif présent."
+    ],
+    "prerequis": [
+      "Les trois groupes de verbes.",
+      "Les auxiliaires être et avoir.",
+      "Le participe passé."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Le verbe « finir » appartient au :",
+        "options": [
+          "2e groupe",
+          "1er groupe",
+          "3e groupe",
+          "Aucun"
+        ],
+        "correctIndex": 0,
+        "explanation": "Finir fait finissons : c’est un verbe du 2e groupe."
+      },
+      {
+        "question": "L’auxiliaire du passé composé de « aller » est :",
+        "options": [
+          "Être",
+          "Avoir",
+          "Faire",
+          "Pouvoir"
+        ],
+        "correctIndex": 0,
+        "explanation": "Je suis allé."
+      },
+      {
+        "question": "« Je chanterai » est au :",
+        "options": [
+          "Futur simple",
+          "Conditionnel",
+          "Passé simple",
+          "Subjonctif"
+        ],
+        "correctIndex": 0,
+        "explanation": "La terminaison -rai marque le futur."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Temps simples et temps composés",
+        "introduction": [
+          "À Kolda, un conteur dit : « Quand j'aurai fini mon récit, vous partirez. » Deux actions s'y succèdent : finir, puis partir. Le français marque cet ordre en combinant un temps simple et un temps composé. C'est l'idée d'antériorité."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Le principe de l'antériorité",
+            "contenu": [
+              "À chaque **temps simple** de l'indicatif correspond un **temps composé**, formé avec l'auxiliaire **avoir** ou **être** conjugué à ce temps simple, suivi du **participe passé**. Présent donne passé composé ; imparfait donne plus-que-parfait ; futur simple donne futur antérieur ; passé simple donne passé antérieur.",
+              "Le temps composé exprime une action **achevée** ou **antérieure** à celle du temps simple : « Quand j'**aurai fini** (futur antérieur), vous **partirez** (futur simple). » « Il **avait fini** (plus-que-parfait) quand elle **arriva** (passé simple). » L'auxiliaire est « être » pour les verbes de mouvement (aller, venir, partir, arriver...) et pour les verbes pronominaux : « elle est arrivée », « il s'est levé »."
+            ],
+            "tableau": {
+              "titre": "Temps simples et temps composés",
+              "headers": [
+                "Temps simple",
+                "Temps composé",
+                "Exemple (finir)"
+              ],
+              "rows": [
+                [
+                  "Présent",
+                  "Passé composé",
+                  "je finis → j’ai fini"
+                ],
+                [
+                  "Imparfait",
+                  "Plus-que-parfait",
+                  "je finissais → j’avais fini"
+                ],
+                [
+                  "Futur simple",
+                  "Futur antérieur",
+                  "je finirai → j’aurai fini"
+                ],
+                [
+                  "Passé simple",
+                  "Passé antérieur",
+                  "je finis → j’eus fini"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Conjuguer aux temps simples",
+            "contenu": [
+              "Les verbes du **1er groupe** (-er) ont au présent : -e, -es, -e, -ons, -ez, -ent (je chante). Ceux du **2e groupe** (-ir, participe en -issant) : -is, -is, -it, -issons, -issez, -issent (je finis). Ceux du **3e groupe** sont irréguliers : aller, venir, prendre, faire, pouvoir. À l'imparfait, tous les verbes ont les terminaisons -ais, -ais, -ait, -ions, -iez, -aient, ajoutées au radical de la 1re personne du pluriel du présent : nous finissons, donc je finissais.",
+              "Au futur simple, on ajoute les terminaisons -ai, -as, -a, -ons, -ez, -ont à l'infinitif (je chanterai, je finirai) ; les verbes irréguliers changent de radical (aller : j'irai ; avoir : j'aurai ; être : je serai ; faire : je ferai ; venir : je viendrai). Au passé simple, les verbes en -er prennent -ai, -as, -a, -âmes, -âtes, -èrent."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confonds pas futur et conditionnel présent à la 1re personne : « je chanterai » (-ai, futur : action certaine) et « je chanterais » (-ais, conditionnel : hypothèse, souhait). Pour l'auxiliaire des temps composés, retiens que les verbes de mouvement et les pronominaux se conjuguent avec « être ». Enfin, le participe passé employé avec « être » s'accorde avec le sujet."
+          }
+        ],
+        "schema_ids": [
+          "5e-fr-10-temps"
+        ]
+      },
+      {
+        "titre": "Les valeurs des temps de l'indicatif",
+        "introduction": [
+          "Un même temps peut exprimer plusieurs nuances selon le contexte : on parle des valeurs du temps. Les repérer permet de comprendre un texte et de mieux écrire."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Le présent et l'imparfait",
+            "contenu": [
+              "Le **présent** exprime ce qui se passe **maintenant** (« Il pleut sur Dakar »), une **habitude** (« Chaque matin, je vais au marché »), une **vérité générale** (« L'eau bout à 100 °C ») ou, dans un récit, une action rendue vivante (**présent de narration**). L'**imparfait** exprime une **description** (« Le ciel était gris »), une **durée** (« Il pleuvait depuis des heures ») ou une **habitude passée** (« Chaque soir, nous allions à la plage »).",
+              "Dans un récit au passé, l'imparfait installe le décor et le passé simple fait avancer l'action : « Les enfants jouaient quand la pluie tomba. » Le **passé composé** exprime une action passée liée au présent (« Il a plu toute la nuit ») ; il remplace le passé simple à l'oral et dans une conversation."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Le passé simple, le futur et leurs nuances",
+            "contenu": [
+              "Le **passé simple** raconte des actions **brèves et successives** de premier plan : « Il entra, regarda autour de lui, puis s'assit. » Il s'emploie surtout à la 3e personne, dans les récits écrits. Le **futur simple** exprime une action **à venir** (« Demain, nous irons à Thiès »), un ordre poli (« Vous réviserez ce chapitre ») ou une probabilité.",
+              "Le **futur antérieur** exprime une action qui sera **terminée avant** une autre au futur : « Quand tu auras mangé, nous partirons. » Le **plus-que-parfait** exprime une action terminée **avant** une autre au passé : « Elle avait déjà lu le livre quand je le lui ai prêté. » Ces temps composés permettent de bien ordonner les événements dans le temps."
+            ],
+            "tableau": {
+              "titre": "Valeurs des temps",
+              "headers": [
+                "Temps",
+                "Valeur",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Présent",
+                  "Actualité, habitude, vérité générale",
+                  "L’eau bout à 100 °C."
+                ],
+                [
+                  "Imparfait",
+                  "Description, durée, habitude passée",
+                  "Le ciel était gris."
+                ],
+                [
+                  "Passé simple",
+                  "Action brève de premier plan",
+                  "Il entra et s’assit."
+                ],
+                [
+                  "Plus-que-parfait",
+                  "Action antérieure à une autre au passé",
+                  "Elle avait déjà lu le livre."
+                ],
+                [
+                  "Futur antérieur",
+                  "Action terminée avant une autre au futur",
+                  "Quand tu auras mangé, nous partirons."
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Le conditionnel et le subjonctif",
+        "introduction": [
+          "Au-delà de l'indicatif, le verbe peut exprimer un souhait, une hypothèse ou une nécessité. Deux modes sont étudiés en 5ème : le conditionnel et le subjonctif."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Le conditionnel présent",
+            "contenu": [
+              "Le **conditionnel présent** se forme avec le **radical du futur** et les **terminaisons de l'imparfait** : -ais, -ais, -ait, -ions, -iez, -aient (je chanterais, nous finirions, ils iraient). Il exprime un fait soumis à une **condition** (« Si j'avais le temps, je lirais plus »), un **souhait** (« Je voudrais partir ») ou une **demande polie** (« Pourriez-vous m'aider ? »).",
+              "Dans une phrase avec « si », on ne met pas le conditionnel après « si » : « Si j'avais de l'argent, j'achèterais une pirogue » (imparfait après si, conditionnel dans la principale). Le conditionnel sert aussi à signaler une information non certaine : « Le marché ouvrirait demain. »"
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Le subjonctif présent",
+            "contenu": [
+              "Le **subjonctif présent** est toujours précédé de « **que** » ; ses terminaisons sont **-e, -es, -e, -ions, -iez, -ent** pour la majorité des verbes : que je chante, que tu finisses, qu'il vienne. Il exprime un **ordre**, un **souhait**, une **nécessité** après des verbes comme vouloir, falloir, craindre, souhaiter : « Il faut que tu viennes. », « Je veux qu'il réussisse. »",
+              "Quelques verbes sont irréguliers : être (que je sois), avoir (que j'aie), aller (que j'aille), faire (que je fasse), pouvoir (que je puisse). Pour les repérer, on cherche « que » et un verbe de volonté ou de nécessité qui le précède. Ne confonds pas « Il faut que tu viennes » (subjonctif) et « Je sais que tu viens » (indicatif, après un verbe d'opinion ou de connaissance)."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Conjuguer et choisir le mode",
+                "enonce": "Complète : « Il faut que tu (venir) à Thiès. Si tu (pouvoir), tu (partir) demain. »",
+                "etapes": [
+                  "« Il faut que » appelle le subjonctif présent : que tu viennes.",
+                  "Après « si », on emploie l'imparfait (« pouvais ») et la principale est au conditionnel (« partirais »)."
+                ],
+                "conclusion": "Il faut que tu viennes à Thiès. Si tu pouvais, tu partirais demain."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Conjuguer aux temps composés",
+        "enonce": "Conjugue à la 1re personne du singulier : a) finir au passé composé ; b) aller au plus-que-parfait ; c) chanter au futur antérieur.",
+        "corrige_etapes": [
+          "a) J'ai fini : auxiliaire « avoir » au présent et participe passé.",
+          "b) J'étais allé(e) : « aller » est un verbe de mouvement, son auxiliaire est « être » à l'imparfait.",
+          "c) J'aurai chanté : auxiliaire « avoir » au futur simple et participe passé."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Valeurs de l'imparfait et du passé simple",
+        "enonce": "Conjugue les verbes : « Le soleil (briller) sur la plage quand une pirogue (apparaître) au loin. Les enfants (courir) vers le rivage. »",
+        "corrige_etapes": [
+          "« Le soleil brillait » : imparfait de description.",
+          "« une pirogue apparut » : passé simple, action brève et soudaine.",
+          "« Les enfants coururent » : passé simple, action de premier plan qui suit."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Futur ou conditionnel ?",
+        "enonce": "Dis si le verbe est au futur ou au conditionnel présent : a) Je chanterai demain. b) Je chanterais si j'avais une guitare. c) Nous partirions plus tôt. d) Ils viendront à Thiès.",
+        "corrige_etapes": [
+          "a) Futur simple : terminaison -ai, action certaine.",
+          "b) Conditionnel présent : terminaison -ais, hypothèse après « si ».",
+          "c) Conditionnel présent (-ions) ; d) futur simple (-ont), action à venir."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Employer le subjonctif",
+        "enonce": "Conjugue au subjonctif présent : a) Il faut que tu (finir) tes devoirs. b) Je veux qu'elle (venir) demain. c) Il faut que nous (être) à l'heure.",
+        "corrige_etapes": [
+          "a) que tu finisses : terminaison -es, subjonctif après « il faut que ».",
+          "b) qu'elle vienne : subjonctif après « je veux que ».",
+          "c) que nous soyons : « être » est irrégulier au subjonctif présent."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Corriger les temps",
+        "enonce": "Corrige les erreurs : a) « Si j'aurais le temps, j'irais à Saint-Louis. » b) « Il faut que tu viens demain. » c) « Quand il aura fini, il partit. »",
+        "corrige_etapes": [
+          "a) Après « si », on emploie l'imparfait : « Si j'avais le temps, j'irais à Saint-Louis. »",
+          "b) Après « il faut que », on emploie le subjonctif : « Il faut que tu viennes demain. »",
+          "c) Le futur antérieur appelle le futur simple : « Quand il aura fini, il partira. »"
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Rédiger avec les bons temps",
+        "enonce": "Sujet : raconte en 10 à 12 lignes une journée au marché de Kaolack. Emploie l'imparfait pour décrire, le passé simple pour les actions brèves, au moins deux temps composés pour marquer l'antériorité, un conditionnel et un subjonctif.",
+        "corrige_etapes": [
+          "Le décor est à l'imparfait (« Les étals débordaient de mangues »), les événements au passé simple (« Soudain, un vendeur cria »).",
+          "Les temps composés marquent l'antériorité (« Elle avait déjà vendu tous ses poissons quand la pluie tomba »).",
+          "Le conditionnel exprime un souhait (« Elle voudrait revenir demain ») et le subjonctif suit « il faut que » (« Il fallait que les marchandises soient prêtes »)."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Le passé composé est le temps composé du :",
+        "options": [
+          "Présent",
+          "Futur",
+          "Conditionnel",
+          "Subjonctif"
+        ],
+        "correctIndex": 0,
+        "explanation": "Je finis → j'ai fini."
+      },
+      {
+        "question": "Le plus-que-parfait correspond à :",
+        "options": [
+          "L'imparfait",
+          "Le présent",
+          "Le passé simple",
+          "Le futur"
+        ],
+        "correctIndex": 0,
+        "explanation": "Je finissais → j'avais fini."
+      },
+      {
+        "question": "Le futur antérieur exprime :",
+        "options": [
+          "Une action terminée avant une autre au futur",
+          "Une action passée",
+          "Un ordre",
+          "Une habitude"
+        ],
+        "correctIndex": 0,
+        "explanation": "Quand tu auras mangé, nous partirons."
+      },
+      {
+        "question": "L'imparfait sert à :",
+        "options": [
+          "Décrire et exprimer la durée",
+          "Raconter une action brève",
+          "Donner un ordre",
+          "Poser une question"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il installe le décor."
+      },
+      {
+        "question": "Le passé simple sert à :",
+        "options": [
+          "Raconter des actions brèves et successives",
+          "Décrire un paysage",
+          "Exprimer un souhait",
+          "Poser une condition"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il fait avancer le récit."
+      },
+      {
+        "question": "« Je chanterais » est au :",
+        "options": [
+          "Conditionnel présent",
+          "Futur simple",
+          "Imparfait",
+          "Passé simple"
+        ],
+        "correctIndex": 0,
+        "explanation": "La terminaison est -ais."
+      },
+      {
+        "question": "Après « si », on emploie pour l'hypothèse :",
+        "options": [
+          "L'imparfait",
+          "Le conditionnel",
+          "Le futur",
+          "Le passé simple"
+        ],
+        "correctIndex": 0,
+        "explanation": "Si j'avais le temps, je viendrais."
+      },
+      {
+        "question": "Le subjonctif présent est précédé de :",
+        "options": [
+          "Que",
+          "Si",
+          "Quand",
+          "Car"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il faut que tu viennes."
+      },
+      {
+        "question": "Quel verbe appelle le subjonctif ?",
+        "options": [
+          "Falloir",
+          "Savoir",
+          "Dire",
+          "Penser"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il faut que..."
+      },
+      {
+        "question": "L'auxiliaire de « arriver » au passé composé est :",
+        "options": [
+          "Être",
+          "Avoir",
+          "Faire",
+          "Aller"
+        ],
+        "correctIndex": 0,
+        "explanation": "Je suis arrivé(e)."
+      },
+      {
+        "question": "Le subjonctif présent de « être » à la 1re personne est :",
+        "options": [
+          "Que je sois",
+          "Que je suis",
+          "Que je serai",
+          "Que je serais"
+        ],
+        "correctIndex": 0,
+        "explanation": "C'est une forme irrégulière."
+      }
+    ],
+    "fiche_memo": [
+      "Temps simple et temps composé : présent et passé composé, imparfait et plus-que-parfait, futur et futur antérieur.",
+      "Temps composé : être ou avoir au temps simple plus participe passé ; antériorité.",
+      "Imparfait : décor, durée, habitude ; passé simple : actions brèves de premier plan.",
+      "Futur : -ai ; conditionnel : -ais ; ne pas confondre.",
+      "Conditionnel : radical du futur plus terminaisons de l'imparfait ; après « si » : imparfait.",
+      "Subjonctif présent : « que » plus -e, -es, -e, -ions, -iez, -ent ; verbes de volonté et de nécessité."
+    ],
+    "lexique": [
+      {
+        "terme": "Temps simple",
+        "definition": "Temps formé d’un seul mot : je chante."
+      },
+      {
+        "terme": "Temps composé",
+        "definition": "Temps formé d’un auxiliaire et d’un participe passé : j’ai chanté."
+      },
+      {
+        "terme": "Antériorité",
+        "definition": "Fait d’avoir lieu avant une autre action."
+      },
+      {
+        "terme": "Participe passé",
+        "definition": "Forme du verbe employée dans les temps composés."
+      },
+      {
+        "terme": "Conditionnel",
+        "definition": "Mode qui exprime l’hypothèse, le souhait ou la politesse."
+      },
+      {
+        "terme": "Subjonctif",
+        "definition": "Mode qui exprime la volonté, la nécessité, le doute."
+      },
+      {
+        "terme": "Auxiliaire",
+        "definition": "Verbe (avoir ou être) qui aide à former un temps composé."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Règle",
+        "front": "Comment former un temps composé ?",
+        "back": "Auxiliaire avoir ou être au temps simple plus participe passé."
+      },
+      {
+        "tag": "Valeur",
+        "front": "Imparfait ou passé simple ?",
+        "back": "Imparfait : décor ; passé simple : action brève."
+      },
+      {
+        "tag": "Distinction",
+        "front": "Futur ou conditionnel (je chanterai/je chanterais) ?",
+        "back": "-ai : futur ; -ais : conditionnel."
+      },
+      {
+        "tag": "Règle",
+        "front": "Après « si » ?",
+        "back": "L'imparfait, puis le conditionnel dans la principale."
+      },
+      {
+        "tag": "Mode",
+        "front": "Quand emploie-t-on le subjonctif ?",
+        "back": "Après « que » et un verbe de volonté ou de nécessité."
+      },
+      {
+        "tag": "Auxiliaire",
+        "front": "Quand emploie-t-on « être » ?",
+        "back": "Pour les verbes de mouvement et les pronominaux."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Langue",
+    "resume_court": "Conjuguer les verbes des trois groupes aux temps simples et composés de l’indicatif, connaître les valeurs du présent, de l’imparfait, du passé simple et des temps composés, employer le conditionnel présent et le subjonctif présent.",
+    "schemas": [
+      {
+        "id": "5e-fr-10-temps",
+        "titre": "Temps simples, temps composés, conditionnel et subjonctif",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Temps simples et temps composés de l'indicatif, valeurs du présent, de l'imparfait et du passé simple, conditionnel et subjonctif\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Conjuguer : temps simples, temps composés, modes</text>\n  <rect x=\"20\" y=\"38\" width=\"150\" height=\"30\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"95\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Temps simple</text><rect x=\"190\" y=\"38\" width=\"220\" height=\"30\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"300\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Temps composé</text><rect x=\"430\" y=\"38\" width=\"270\" height=\"30\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"565\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Exemple (finir)</text>\n  <rect x=\"20\" y=\"76\" width=\"150\" height=\"30\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"95\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Présent</text><rect x=\"190\" y=\"76\" width=\"220\" height=\"30\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"300\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Passé composé</text><rect x=\"430\" y=\"76\" width=\"270\" height=\"30\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"565\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">je finis → j’ai fini</text>\n  <rect x=\"20\" y=\"112\" width=\"150\" height=\"30\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"95\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Imparfait</text><rect x=\"190\" y=\"112\" width=\"220\" height=\"30\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"300\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Plus-que-parfait</text><rect x=\"430\" y=\"112\" width=\"270\" height=\"30\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"565\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">je finissais → j’avais fini</text>\n  <rect x=\"20\" y=\"148\" width=\"150\" height=\"30\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"95\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Futur simple</text><rect x=\"190\" y=\"148\" width=\"220\" height=\"30\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"300\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Futur antérieur</text><rect x=\"430\" y=\"148\" width=\"270\" height=\"30\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"565\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">je finirai → j’aurai fini</text>\n  <rect x=\"20\" y=\"184\" width=\"150\" height=\"30\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"95\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Passé simple</text><rect x=\"190\" y=\"184\" width=\"220\" height=\"30\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"300\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Passé antérieur</text><rect x=\"430\" y=\"184\" width=\"270\" height=\"30\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"565\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">je finis → j’eus fini</text>\n  <rect x=\"20\" y=\"232\" width=\"335\" height=\"78\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"187\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Conditionnel présent</text><text x=\"187\" y=\"274\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">radical du futur + -ais, -ais, -ait, -ions, -iez, -aient</text><text x=\"187\" y=\"294\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">Si j’avais le temps, je lirais plus.</text>\n  <rect x=\"365\" y=\"232\" width=\"335\" height=\"78\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"532\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Subjonctif présent</text><text x=\"532\" y=\"274\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">que + -e, -es, -e, -ions, -iez, -ent</text><text x=\"532\" y=\"294\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#10B981\">Il faut que tu viennes.</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Chaque temps simple a un temps composé : présent et passé composé, imparfait et plus-que-parfait, futur simple et futur antérieur."
+          },
+          {
+            "num": 2,
+            "label": "Le conditionnel présent associe le radical du futur aux terminaisons de l'imparfait."
+          },
+          {
+            "num": 3,
+            "label": "Le subjonctif présent suit « que » après un verbe de volonté ou de nécessité."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-fr-11-ecrire-sans-fautes",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "francais",
+    "numero_chapitre": 11,
+    "titre_chapitre": "Écrire sans fautes : accords particuliers et homophones",
+    "duree_heures": 10,
+    "objectifs_pedagogiques": [
+      "Accorder le participe passé employé avec être et avec avoir.",
+      "Former le pluriel des noms en -ou, -al et -ail.",
+      "Accorder correctement les adjectifs de couleur.",
+      "Distinguer les homophones ces/ses, ce/se, leur/leurs, quel/qu’elle."
+    ],
+    "prerequis": [
+      "Le sujet, le COD et le participe passé.",
+      "Les accords en genre et en nombre.",
+      "Les auxiliaires être et avoir."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Dans « Elles sont parties », le participe est accordé avec :",
+        "options": [
+          "Le sujet",
+          "Le COD",
+          "Le complément du nom",
+          "Rien"
+        ],
+        "correctIndex": 0,
+        "explanation": "Avec être, on accorde avec le sujet."
+      },
+      {
+        "question": "Le pluriel de « cheval » est :",
+        "options": [
+          "Chevaux",
+          "Chevals",
+          "Chevaus",
+          "Chevalx"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les noms en -al font -aux."
+      },
+      {
+        "question": "Quel mot s’écrit « ces » ?",
+        "options": [
+          "Ces enfants (ceux-là)",
+          "Ses sacs (ceux de lui)",
+          "Les deux",
+          "Aucun"
+        ],
+        "correctIndex": 0,
+        "explanation": "« Ces » est un démonstratif."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Accorder le participe passé",
+        "introduction": [
+          "« Les mangues que Fatou a cueillies sont mûres. » Pourquoi « cueillies » prend-il un -s et un -e, alors que « a cueilli » ne s'accorde jamais avec Fatou ? La réponse tient à deux règles que l'on peut appliquer en deux gestes."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Avec l'auxiliaire être",
+            "contenu": [
+              "Employé avec **être**, le participe passé s'accorde **toujours** en genre et en nombre avec le **sujet** : « Les filles sont **arrivées** tôt », « Le bateau est **parti** », « Aminata est **tombée** ». Cette règle vaut pour les verbes de mouvement conjugués avec être (aller, venir, partir, arriver, tomber, rester, naître...) et pour les verbes pronominaux, avec une nuance.",
+              "À la **voix passive**, le participe s'accorde aussi avec le sujet : « La fête est organisée par les élèves. » Pour vérifier, on identifie le sujet puis on accorde : « Les mangues sont **cueillies** par les enfants » (féminin pluriel, comme « les mangues »)."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Avec l'auxiliaire avoir",
+            "contenu": [
+              "Employé avec **avoir**, le participe passé **ne s'accorde jamais avec le sujet**. Il s'accorde seulement avec le **COD**, et **uniquement si celui-ci est placé avant le verbe**. Test : on cherche le COD avec « quoi ? » ou « qui ? », puis on regarde sa place. « J'ai lu ces lettres » : le COD « ces lettres » est après le verbe, donc « lu » est invariable. « Les lettres que j'ai **lues** » : le COD « que » (= les lettres) est avant, donc on accorde au féminin pluriel.",
+              "Le COD placé avant peut être un **pronom** (le, la, les, l', que, en général) : « Je les ai **vus**. », « La mangue que j'ai **mangée** était sucrée. » Si le COD est le pronom « en », le participe reste invariable : « Des mangues ? J'en ai **mangé**. » Sans COD (verbe intransitif), le participe avec avoir est invariable : « Ils ont **dormi**. »"
+            ],
+            "attention": "Méthode et pièges fréquents : avec « avoir », ne t'occupe jamais du sujet : cherche le COD, puis sa place. Avec « être », accorde toujours avec le sujet. N'accorde pas le participe avec « en » ni avec un COI (« Je leur ai parlé »). Enfin, vérifie le participe à l'oral en le remplaçant par un verbe du 3e groupe : « prise » (féminin) ou « pris » (masculin) révèle l'accord.",
+            "tableau": {
+              "titre": "Accord du participe passé",
+              "headers": [
+                "Auxiliaire",
+                "Règle",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Être",
+                  "Accord avec le sujet",
+                  "Les filles sont arrivées."
+                ],
+                [
+                  "Avoir, COD après",
+                  "Pas d’accord",
+                  "J’ai lu ces lettres."
+                ],
+                [
+                  "Avoir, COD avant",
+                  "Accord avec le COD",
+                  "Les lettres que j’ai lues."
+                ],
+                [
+                  "Avoir, pas de COD",
+                  "Pas d’accord",
+                  "Ils ont dormi."
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "5e-fr-11-orthographe"
+        ]
+      },
+      {
+        "titre": "Accords particuliers : pluriels et couleurs",
+        "introduction": [
+          "Certains mots ne suivent pas la règle générale du pluriel ou de l'accord. Il faut connaître les cas fréquents et leurs exceptions."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Pluriels en -ou, -al, -ail",
+            "contenu": [
+              "Les noms en **-ou** prennent un **-s** au pluriel (un trou, des trous ; un clou, des clous), sauf sept exceptions qui prennent **-x** : **bijou, caillou, chou, genou, hibou, joujou, pou** (des bijoux, des cailloux...). Les noms en **-al** font **-aux** (un cheval, des chevaux ; un journal, des journaux), sauf **bal, carnaval, chacal, festival, régal, récital**, qui prennent -s.",
+              "Les noms en **-ail** prennent un **-s** (un détail, des détails ; un portail, des portails), sauf quelques-uns qui font **-aux** : **travail, vitrail, corail, émail, soupirail, bail, vantail** (des travaux, des vitraux). Le mot « ail » fait « ails » ou « aulx ». À Dakar, on dit « des festivals de musique », mais « des chevaux » à la ferme : l'exception se retient par cœur."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Les adjectifs de couleur",
+            "contenu": [
+              "Un **adjectif de couleur simple** s'accorde avec le nom : « des robes **bleues**, des boubous **blancs** ». Il reste **invariable** lorsqu'il vient d'un **nom** de fruit, de fleur, de pierre ou de matière : « des yeux **marron** », « des rideaux **orange** », « des robes **turquoise** ». Il reste aussi invariable quand il est **composé** de deux mots : « des yeux **bleu clair** », « des feuilles **vert foncé** ».",
+              "Quelques noms de couleur ont pris le statut d'adjectifs et **s'accordent** : **rose, mauve, pourpre, écarlate, fauve** : « des fleurs **roses** », « des joues **écarlates** ». Pour décider, on se demande : le mot est-il un adjectif seul (bleu, vert, noir) ? un nom de fruit ou de fleur (orange, marron) ? un composé (bleu clair) ? L'orthographe suit ces trois réponses."
+            ],
+            "tableau": {
+              "titre": "Accord des adjectifs de couleur",
+              "headers": [
+                "Cas",
+                "Règle",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Adjectif simple",
+                  "S’accorde",
+                  "des robes bleues"
+                ],
+                [
+                  "Nom de fruit, fleur, pierre",
+                  "Invariable",
+                  "des yeux marron, des rideaux orange"
+                ],
+                [
+                  "Couleur composée",
+                  "Invariable",
+                  "des yeux bleu clair"
+                ],
+                [
+                  "Rose, mauve, pourpre, écarlate",
+                  "S’accordent",
+                  "des fleurs roses"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Les homophones grammaticaux",
+        "introduction": [
+          "Deux mots qui se prononcent de la même façon mais ne s'écrivent pas pareil sont des homophones. En orthographe grammaticale, un remplacement simple suffit à choisir la bonne forme."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Ces / ses, ce / se",
+            "contenu": [
+              "**Ces** est un déterminant démonstratif (pluriel de ce, cette) : « Regarde **ces** nuages. » On peut le remplacer par « ceux-là ». **Ses** est un déterminant possessif : « Il range **ses** cahiers. » On le remplace par « mes » ou « les siens ». **Ce** est un déterminant démonstratif devant un nom (ou le pronom de « c'est ») : « **Ce** conte est beau. » **Se** est un pronom devant un verbe pronominal : « Il **se** lève. »",
+              "Astuce : pour « ce » et « se », mets la phrase à une autre personne. Si « se » devient « me » ou « te » (« je me lève »), on écrit **se**. Pour « ces » et « ses », remplace par « mes » : « Il range mes cahiers » est possible, donc **ses**. « Regarde mes nuages » n'a pas de sens : donc **ces**."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Leur / leurs, quel / qu'elle",
+            "contenu": [
+              "**Leur**, pronom personnel, se place devant un **verbe** et reste **invariable** : « Je **leur** parle. » **Leur(s)**, déterminant possessif, se place devant un **nom** et s'accorde : « Ils prennent **leurs** sacs. » Test : on remplace « leur » par « lui » ; si c'est possible, c'est un pronom invariable.",
+              "**Quel(le)(s)** est un déterminant interrogatif ou exclamatif qui s'accorde avec le nom : « **Quelle** joie ! » **Qu'elle** est la contraction de « que » et « elle » : « Je crois **qu'elle** vient. » Test : on remplace « elle » par « il » : « je crois qu'il vient » est possible, donc **qu'elle**. « **Quels** livres choisis-tu ? » : on ne peut pas dire « qu'ils livres »."
+            ],
+            "tableau": {
+              "titre": "Homophones clés",
+              "headers": [
+                "Homophones",
+                "Astuce de vérification",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "ces / ses",
+                  "ses = mes ; ces = ceux-là",
+                  "Il range ses cahiers. Regarde ces nuages."
+                ],
+                [
+                  "ce / se",
+                  "se devient me, te : verbe pronominal",
+                  "Ce conte est beau. Il se lève."
+                ],
+                [
+                  "leur / leurs",
+                  "leur + verbe : invariable ; leur(s) + nom : accord",
+                  "Je leur parle. Ils prennent leurs sacs."
+                ],
+                [
+                  "quelle / qu’elle",
+                  "qu’elle = qu’il",
+                  "Quelle joie ! Je crois qu’elle vient."
+                ]
+              ]
+            },
+            "exemples_resolus": [
+              {
+                "titre": "Choisir la bonne forme",
+                "enonce": "Complète : « (Ces/Ses) enfants ont perdu (leur/leurs) cahiers ; je (leur/leurs) rends (ces/ses) affaires. »",
+                "etapes": [
+                  "« Ces enfants » : démonstratif (ceux-là) ; « leurs cahiers » : déterminant devant un nom pluriel.",
+                  "« je leur rends » : pronom devant un verbe, invariable ; « ses affaires » : celles de chaque enfant, donc possessif."
+                ],
+                "conclusion": "Ces enfants ont perdu leurs cahiers ; je leur rends ses affaires."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Participe avec être",
+        "enonce": "Accorde le participe passé : a) Les filles sont (arriver) tôt. b) Awa est (tomber) dans la cour. c) Les bateaux sont (partir) à l'aube.",
+        "corrige_etapes": [
+          "a) Les filles sont arrivées : accord avec « les filles » (féminin pluriel).",
+          "b) Awa est tombée : accord avec le sujet féminin singulier.",
+          "c) Les bateaux sont partis : accord avec le sujet masculin pluriel."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Participe avec avoir",
+        "enonce": "Accorde si nécessaire : a) Les mangues que Fatou a (cueillir) sont mûres. b) Fatou a (cueillir) des mangues. c) Je les ai (voir) hier.",
+        "corrige_etapes": [
+          "a) cueillies : le COD « que » (= les mangues, féminin pluriel) est placé avant le verbe.",
+          "b) cueilli : le COD « des mangues » est placé après le verbe, donc pas d'accord.",
+          "c) vus ou vues : le COD « les » est avant le verbe, on accorde selon la personne ou la chose reprise."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Pluriels et couleurs",
+        "enonce": "Mets au pluriel : a) un bijou ; un festival ; un travail. b) Des yeux (marron) ; des robes (bleu) ; des robes (bleu clair).",
+        "corrige_etapes": [
+          "a) des bijoux (exception en -ou) ; des festivals (exception en -al) ; des travaux (exception en -ail).",
+          "b) des yeux marron : nom de fruit, invariable ; des robes bleues : adjectif simple, accord.",
+          "c) des robes bleu clair : couleur composée, invariable."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Homophones",
+        "enonce": "Complète par ces/ses, ce/se, leur/leurs, quelle/qu'elle : a) Il range (…) cahiers. b) (…) conte est beau. c) Je (…) parle. d) (…) joie ! e) Je pense (…) viendra.",
+        "corrige_etapes": [
+          "a) ses cahiers (mes cahiers) ; b) ce conte (devant un nom).",
+          "c) leur (pronom, invariable devant un verbe) ; d) quelle joie (déterminant exclamatif).",
+          "e) qu'elle viendra (qu'il viendra est possible)."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Corriger un paragraphe",
+        "enonce": "Corrige les fautes : « Les élèves ont rangés leur cahier. Ils ce sont levé et ont pris ses sacs. »",
+        "corrige_etapes": [
+          "« ont rangé » : le COD « leurs cahiers » est après le verbe, donc invariable ; « leurs cahiers » avec accord.",
+          "« Ils se sont levés » : « se » pronom, participe accordé avec le sujet ; « leurs sacs » (ils prennent leurs sacs).",
+          "Version corrigée : « Les élèves ont rangé leurs cahiers. Ils se sont levés et ont pris leurs sacs. »"
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Dictée préparée",
+        "enonce": "Écris sous la dictée, puis justifie les accords soulignés : « Les pêcheurs sont rentrés à Saint-Louis. Les poissons qu'ils ont pêchés brillaient comme des bijoux argentés. Leurs filets, qu'ils avaient réparés, séchaient au soleil. »",
+        "corrige_etapes": [
+          "« sont rentrés » : être, accord avec le sujet « les pêcheurs » (masculin pluriel).",
+          "« pêchés » : COD « que » (= les poissons) placé avant, accord au masculin pluriel ; « réparés » : COD « que » (= les filets) placé avant.",
+          "« bijoux » : exception en -ou ; « leurs filets » : déterminant devant un nom, accord au pluriel ; « argentés » : adjectif accordé avec « bijoux »."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Avec être, le participe s'accorde avec :",
+        "options": [
+          "Le sujet",
+          "Le COD",
+          "Le verbe",
+          "L'adverbe"
+        ],
+        "correctIndex": 0,
+        "explanation": "C'est la règle générale."
+      },
+      {
+        "question": "Avec avoir, le participe s'accorde avec :",
+        "options": [
+          "Le COD placé avant le verbe",
+          "Le sujet",
+          "Le COI",
+          "Rien jamais"
+        ],
+        "correctIndex": 0,
+        "explanation": "Si le COD est avant."
+      },
+      {
+        "question": "« J'ai lu ces lettres » : « lu » est :",
+        "options": [
+          "Invariable",
+          "Au féminin pluriel",
+          "Au masculin pluriel",
+          "Au féminin singulier"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le COD est après le verbe."
+      },
+      {
+        "question": "Pluriel de « bijou » :",
+        "options": [
+          "Bijoux",
+          "Bijous",
+          "Bijouxs",
+          "Bijouss"
+        ],
+        "correctIndex": 0,
+        "explanation": "Exception en -ou."
+      },
+      {
+        "question": "Pluriel de « festival » :",
+        "options": [
+          "Festivals",
+          "Festivaux",
+          "Festivales",
+          "Festivauxs"
+        ],
+        "correctIndex": 0,
+        "explanation": "Exception en -al."
+      },
+      {
+        "question": "Pluriel de « travail » :",
+        "options": [
+          "Travaux",
+          "Travails",
+          "Travales",
+          "Travaus"
+        ],
+        "correctIndex": 0,
+        "explanation": "Exception en -ail."
+      },
+      {
+        "question": "Des yeux « marron » est :",
+        "options": [
+          "Invariable",
+          "Marrons",
+          "Marronnes",
+          "Marronnés"
+        ],
+        "correctIndex": 0,
+        "explanation": "Nom de fruit utilisé comme couleur."
+      },
+      {
+        "question": "« Ses » se remplace par :",
+        "options": [
+          "Mes",
+          "Ceux-là",
+          "Que",
+          "Se"
+        ],
+        "correctIndex": 0,
+        "explanation": "C'est un possessif."
+      },
+      {
+        "question": "« Se » est :",
+        "options": [
+          "Un pronom devant un verbe pronominal",
+          "Un déterminant",
+          "Un adjectif",
+          "Un nom"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il se lève."
+      },
+      {
+        "question": "« Leur » est invariable :",
+        "options": [
+          "Devant un verbe",
+          "Devant un nom pluriel",
+          "Jamais",
+          "Toujours devant un nom"
+        ],
+        "correctIndex": 0,
+        "explanation": "Je leur parle."
+      },
+      {
+        "question": "« Qu'elle » équivaut à :",
+        "options": [
+          "Que elle",
+          "Quel",
+          "Quelle",
+          "Quelles"
+        ],
+        "correctIndex": 0,
+        "explanation": "On peut dire « qu'il »."
+      }
+    ],
+    "fiche_memo": [
+      "Être : accord avec le sujet ; avoir : accord avec le COD placé avant, sinon invariable.",
+      "Noms en -ou : -s sauf bijou, caillou, chou, genou, hibou, joujou, pou.",
+      "Noms en -al : -aux sauf bal, carnaval, chacal, festival, régal, récital.",
+      "Noms en -ail : -s sauf travail, vitrail, corail, émail.",
+      "Couleurs : adjectif simple s'accorde ; nom de fruit et composé : invariables ; rose, mauve, pourpre, écarlate : accord.",
+      "Homophones : remplacer pour vérifier (ses/mes, se/me, qu'elle/qu'il, leur/lui)."
+    ],
+    "lexique": [
+      {
+        "terme": "Participe passé",
+        "definition": "Forme du verbe employée avec un auxiliaire."
+      },
+      {
+        "terme": "COD",
+        "definition": "Complément d’objet direct du verbe."
+      },
+      {
+        "terme": "Homophones",
+        "definition": "Mots qui se prononcent de la même façon et s’écrivent autrement."
+      },
+      {
+        "terme": "Adjectif de couleur",
+        "definition": "Adjectif qui indique la couleur."
+      },
+      {
+        "terme": "Invariable",
+        "definition": "Qui ne change pas de forme."
+      },
+      {
+        "terme": "Pronom personnel",
+        "definition": "Pronom qui remplace une personne ou une chose."
+      },
+      {
+        "terme": "Déterminant possessif",
+        "definition": "Déterminant qui indique la possession : mon, leur."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Règle",
+        "front": "Participe avec être ?",
+        "back": "Accord avec le sujet."
+      },
+      {
+        "tag": "Règle",
+        "front": "Participe avec avoir ?",
+        "back": "Accord avec le COD seulement s'il est placé avant."
+      },
+      {
+        "tag": "Exception",
+        "front": "Exceptions en -ou ?",
+        "back": "Bijou, caillou, chou, genou, hibou, joujou, pou : -x."
+      },
+      {
+        "tag": "Exception",
+        "front": "Exceptions en -al ?",
+        "back": "Bal, carnaval, chacal, festival, régal, récital : -s."
+      },
+      {
+        "tag": "Couleur",
+        "front": "Marron, orange, turquoise ?",
+        "back": "Invariables (noms de fruit ou de pierre)."
+      },
+      {
+        "tag": "Astuce",
+        "front": "ses ou ces ?",
+        "back": "ses = mes ; ces = ceux-là."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Langue",
+    "resume_court": "Accorder le participe passé avec être et avoir, appliquer les règles du pluriel des noms en -ou, -al, -ail et de l’accord des adjectifs de couleur, distinguer les principaux homophones grammaticaux.",
+    "schemas": [
+      {
+        "id": "5e-fr-11-orthographe",
+        "titre": "Accords particuliers et homophones",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Accord du participe passé avec être et avoir, pluriels particuliers, adjectifs de couleur et homophones grammaticaux\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Écrire sans fautes : quatre réflexes</text>\n  <rect x=\"15\" y=\"38\" width=\"335\" height=\"130\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"182\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Participe passé avec ÊTRE</text><text x=\"182\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">accord avec le sujet</text><text x=\"182\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">Les filles sont arrivées.</text>\n  <text x=\"182\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Participe passé avec AVOIR</text><text x=\"182\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">accord avec le COD placé avant</text><text x=\"182\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">Les lettres que j’ai lues</text>\n  <rect x=\"370\" y=\"38\" width=\"335\" height=\"130\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"537\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Pluriels particuliers</text><text x=\"537\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">-ou : -s sauf bijoux, cailloux, choux,</text><text x=\"537\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">genoux, hiboux, joujoux, poux</text><text x=\"537\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">-al : -aux sauf bals, carnavals,</text><text x=\"537\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">chacals, festivals, régals, récitals</text><text x=\"537\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">-ail : -ails, sauf travaux, vitraux, coraux</text>\n  <rect x=\"15\" y=\"182\" width=\"335\" height=\"128\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"182\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Adjectifs de couleur</text><text x=\"182\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">simple : s’accorde (des robes bleues)</text><text x=\"182\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">nom de fruit, fleur, pierre : invariable</text><text x=\"182\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">(orange, marron, turquoise)</text><text x=\"182\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">composé : invariable (des yeux bleu clair)</text><text x=\"182\" y=\"296\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#10B981\">rose, mauve, pourpre, écarlate : s’accordent</text>\n  <rect x=\"370\" y=\"182\" width=\"335\" height=\"128\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"537\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Homophones</text><text x=\"537\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">ces / ses · ce / se · leur / leurs</text><text x=\"537\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">quel(le) / qu’elle</text><text x=\"537\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Astuce : remplacer par un autre mot</text><text x=\"537\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">ses → mes ; se → me ; qu’elle → qu’il</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Avec être : accord avec le sujet. Avec avoir : accord avec le COD placé avant."
+          },
+          {
+            "num": 2,
+            "label": "Pluriels particuliers (-ou, -al, -ail) et adjectifs de couleur."
+          },
+          {
+            "num": 3,
+            "label": "Homophones : remplacer par un mot voisin pour vérifier."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-fr-12-mots-style",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "francais",
+    "numero_chapitre": 12,
+    "titre_chapitre": "Les mots et le style",
+    "duree_heures": 10,
+    "objectifs_pedagogiques": [
+      "Adapter le registre de langue (familier, courant, soutenu) à la situation.",
+      "Distinguer sens propre et sens figuré, synonymes, antonymes.",
+      "Repérer et construire un champ lexical.",
+      "Reconnaître et employer la comparaison, la métaphore, la personnification et l’hyperbole."
+    ],
+    "prerequis": [
+      "Les classes de mots.",
+      "La comparaison (comme).",
+      "Les lettres et messages : vouvoiement et tutoiement."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "« Un bouquin » est un mot du registre :",
+        "options": [
+          "Familier",
+          "Soutenu",
+          "Courant",
+          "Poétique"
+        ],
+        "correctIndex": 0,
+        "explanation": "On dit « un livre » en registre courant."
+      },
+      {
+        "question": "Deux mots de sens contraire sont :",
+        "options": [
+          "Des antonymes",
+          "Des synonymes",
+          "Des homophones",
+          "Des rimes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Courageux et lâche sont antonymes."
+      },
+      {
+        "question": "Quel mot est le plus recherché ?",
+        "options": [
+          "Un ouvrage",
+          "Un bouquin",
+          "Un truc",
+          "Un machin"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ouvrage appartient au registre soutenu."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les registres de langue",
+        "introduction": [
+          "On ne parle pas de la même façon à un camarade dans la cour, à une commerçante du marché Sandaga à Dakar ou au directeur du collège. Cette adaptation s'appelle le choix du registre de langue."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Familier, courant, soutenu",
+            "contenu": [
+              "Le **registre familier** s'emploie à l'oral entre proches : vocabulaire relâché, phrases courtes, abréviations (« un bouquin », « avoir la trouille », « Tu viens ? »). Le **registre courant** est la langue neutre et correcte de tous les jours : « un livre », « avoir peur », « Est-ce que tu viens ? ». Le **registre soutenu** utilise un vocabulaire recherché et une syntaxe soignée : « un ouvrage », « éprouver de l'effroi », « Viendras-tu ? ».",
+              "Le registre dépend de la **situation de communication** : qui parle, à qui, où, pourquoi. À l'école, devant la classe, on emploie le courant ; dans une lettre au maire, le soutenu ; avec un ami, le familier est acceptable à l'oral. Le registre se reconnaît au vocabulaire, à la grammaire (négation sans « ne », inversion du sujet) et à la prononciation."
+            ],
+            "tableau": {
+              "titre": "Trois registres",
+              "headers": [
+                "Familier",
+                "Courant",
+                "Soutenu"
+              ],
+              "rows": [
+                [
+                  "un bouquin",
+                  "un livre",
+                  "un ouvrage"
+                ],
+                [
+                  "avoir la trouille",
+                  "avoir peur",
+                  "éprouver de l’effroi"
+                ],
+                [
+                  "Tu viens ?",
+                  "Est-ce que tu viens ?",
+                  "Viendras-tu ?"
+                ],
+                [
+                  "un gamin",
+                  "un enfant",
+                  "un bambin"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Changer de registre",
+            "contenu": [
+              "Pour transformer une phrase, on remplace les **mots** (verbes, noms, adjectifs), on change la **construction** (forme interrogative ou négative), puis on vérifie que le **ton** reste le même. Exemple : « Il a pas voulu bosser » (familier) devient « Il n'a pas voulu travailler » (courant) puis « Il a refusé de travailler » (soutenu).",
+              "Attention : un registre plus élevé n'est pas toujours meilleur. Un texte trop recherché devient lourd et artificiel ; un langage trop familier en situation officielle est mal perçu. L'important est la **cohérence** : on n'emploie pas « bouquin » et « ouvrage » dans la même phrase sans raison."
+            ],
+            "attention": "Méthode et pièges fréquents : ne mélange pas les registres dans un même texte. Ne confonds pas registre familier (« bagnole ») et vocabulaire incorrect (« chuis »). Dans une rédaction, vise le registre courant et évite l'argot et les abréviations de SMS. Retiens enfin que le registre soutenu se reconnaît surtout à la précision du vocabulaire, pas à la longueur des phrases."
+          }
+        ],
+        "schema_ids": [
+          "5e-fr-12-style"
+        ]
+      },
+      {
+        "titre": "Le sens des mots",
+        "introduction": [
+          "Un mot n'a pas toujours le même sens : il dépend du contexte. Savoir passer du sens propre au sens figuré, et reconnaître les mots qui vont ensemble, aide à comprendre et à écrire."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Sens propre, sens figuré",
+            "contenu": [
+              "Le **sens propre** est le sens premier, concret : « **dévorer** un fruit ». Le **sens figuré** est un sens imagé, né d'un rapprochement : « **dévorer** un roman » signifie le lire avec passion. De même, « une pluie de compliments » ne désigne pas de l'eau. On repère le sens figuré quand le sens propre n'a pas de sens dans le contexte.",
+              "Les **expressions figées** sont presque toujours figurées : « avoir un cœur d'or » (être très généreux), « prendre ses jambes à son cou » (s'enfuir). Pour les comprendre, on cherche l'image puis le sens. Le sens figuré enrichit le style, mais abuser des expressions toutes faites alourdit le texte."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Synonymes, antonymes, champ lexical",
+            "contenu": [
+              "Deux **synonymes** ont un sens voisin (courageux / brave) ; deux **antonymes** ont un sens contraire (courageux / lâche). Ils appartiennent à la **même classe grammaticale** : un nom a un synonyme nom, un verbe un synonyme verbe. Aucun synonyme n'est parfait : « maison » et « demeure » n'ont pas le même registre.",
+              "Un **champ lexical** regroupe tous les mots (noms, verbes, adjectifs) qui se rapportent à un même thème dans un texte. Le champ lexical de la mer comprend : vagues, pirogue, écume, naviguer, salé. Relever un champ lexical permet de trouver le thème d'un passage et l'atmosphère qu'il crée. Un champ lexical de la peur (trembler, frisson, ombre, silence) installe l'angoisse."
+            ],
+            "methode": {
+              "titre": "Relever un champ lexical",
+              "etapes": [
+                "Lire le texte et repérer le thème qui revient.",
+                "Relever les mots (noms, verbes, adjectifs) qui se rapportent à ce thème.",
+                "Les regrouper et leur donner un titre.",
+                "Expliquer l’effet produit sur le lecteur."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Les figures de style",
+        "introduction": [
+          "Les figures de style donnent du relief à l'expression : elles créent une image ou mettent une idée en valeur. En 5ème, on reconnaît et on produit quatre figures."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Comparaison et métaphore",
+            "contenu": [
+              "La **comparaison** rapproche deux éléments à l'aide d'un **outil de comparaison** (comme, tel, pareil à, semblable à) : « Il est fort **comme** un lion. » La **métaphore** les rapproche **sans outil** : « Ce lion sur le terrain a gagné le match. » Dans une comparaison, on retrouve le comparé (celui dont on parle), le comparant (l'image) et le point commun.",
+              "Exemple : « La lagune brillait comme un miroir d'argent. » Le comparé est la lagune, le comparant le miroir, le point commun la surface brillante. Pour transformer une comparaison en métaphore, on supprime l'outil : « La lagune était un miroir d'argent. » La métaphore est plus forte, mais aussi plus condensée."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Personnification et hyperbole",
+            "contenu": [
+              "La **personnification** donne à une chose, à un animal ou à une idée des traits ou des actions **humaines** : « Le soleil souriait à la ville », « La mer chuchote à l'oreille des pêcheurs ». L'**hyperbole** est une **exagération** qui grossit la réalité : « Je t'ai appelé mille fois ! », « Il y avait un monde fou au marché de Dakar ».",
+              "Ces figures traduisent une émotion : la personnification rend le décor vivant, l'hyperbole exprime l'enthousiasme, la colère ou l'admiration. Elles s'emploient avec mesure : un texte rempli d'hyperboles perd en force. Avant d'employer une figure, demande-toi quel effet tu veux produire sur le lecteur."
+            ],
+            "tableau": {
+              "titre": "Boîte à outils stylistique",
+              "headers": [
+                "Figure",
+                "Définition",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Comparaison",
+                  "Rapprochement avec outil",
+                  "Fort comme un lion"
+                ],
+                [
+                  "Métaphore",
+                  "Rapprochement sans outil",
+                  "Ce lion sur le terrain"
+                ],
+                [
+                  "Personnification",
+                  "Traits humains donnés à une chose",
+                  "Le soleil souriait à la ville"
+                ],
+                [
+                  "Hyperbole",
+                  "Exagération",
+                  "Je t’ai appelé mille fois"
+                ]
+              ]
+            },
+            "exemples_resolus": [
+              {
+                "titre": "Identifier les figures",
+                "enonce": "Nomme la figure : « Le vent hurlait dans les ruelles de Saint-Louis. Les vagues, pareilles à des montagnes, s'abattaient sur la plage. »",
+                "etapes": [
+                  "« Le vent hurlait » : le vent agit comme un être vivant, c'est une personnification.",
+                  "« pareilles à des montagnes » : l'outil « pareilles à » relie les vagues et les montagnes ; c'est une comparaison, qui contient aussi une hyperbole."
+                ],
+                "conclusion": "Le texte contient une personnification et une comparaison avec une nuance d'hyperbole."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Classer les registres",
+        "enonce": "Classe en registre familier, courant ou soutenu : a) « Il a la trouille. » b) « Il a peur. » c) « Il éprouve de l'effroi. » d) « Tu viens ? » e) « Viendras-tu ? »",
+        "corrige_etapes": [
+          "a) Familier : « la trouille » est une expression de l'oral.",
+          "b) Courant : vocabulaire neutre ; c) soutenu : « éprouver de l'effroi » est recherché.",
+          "d) Familier ou courant selon le contexte (intonation) ; e) soutenu : inversion du sujet."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Propre ou figuré ?",
+        "enonce": "Dis si le mot en gras est employé au sens propre ou figuré : a) Il **dévore** un fruit. b) Elle **dévore** un roman. c) Une **pluie** de compliments. d) La **pluie** tombe sur Dakar.",
+        "corrige_etapes": [
+          "a) Sens propre : manger avidement.",
+          "b) Sens figuré : lire avec passion.",
+          "c) Sens figuré : beaucoup de compliments ; d) sens propre : l'eau qui tombe du ciel."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Synonymes et antonymes",
+        "enonce": "Donne un synonyme et un antonyme : a) rapide ; b) courageux ; c) petit.",
+        "corrige_etapes": [
+          "a) rapide : synonyme vif ou prompt ; antonyme lent.",
+          "b) courageux : synonyme brave ; antonyme lâche.",
+          "c) petit : synonyme minuscule ; antonyme grand. Chaque mot reste dans la même classe grammaticale (adjectif)."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Reconnaître les figures",
+        "enonce": "Nomme la figure : a) « Cet homme est un roc. » b) « Elle court comme le vent. » c) « La nuit avalait la ville. » d) « J'ai mille choses à faire ! »",
+        "corrige_etapes": [
+          "a) Métaphore : pas d'outil de comparaison.",
+          "b) Comparaison : l'outil « comme » relie « elle » et « le vent ».",
+          "c) Personnification : la nuit « avale » ; d) hyperbole : « mille choses » est une exagération."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Champ lexical",
+        "enonce": "Relève le champ lexical dans : « Le marché de Kaolack s'éveillait : les étals débordaient de mangues, les vendeuses criaient les prix, les clients marchandaient. » Donne-lui un titre.",
+        "corrige_etapes": [
+          "Mots relevés : marché, étals, mangues, vendeuses, prix, clients, marchandaient.",
+          "Titre possible : le commerce, ou le marché.",
+          "Le champ lexical crée une atmosphère animée et montre que le thème du passage est la vie du marché."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Écrire avec style",
+        "enonce": "Sujet : décris en 8 à 10 lignes l'arrivée des pirogues au port de Mbour. Emploie le registre courant, un champ lexical de la mer, une comparaison, une métaphore, une personnification et une hyperbole. Souligne ensuite chaque figure et nomme-la.",
+        "corrige_etapes": [
+          "Le texte reste en registre courant, sans argot, avec un champ lexical de la mer : pirogue, vague, filet, écume, pêcheur.",
+          "Il contient par exemple : « les pirogues glissaient comme des oiseaux » (comparaison), « la plage était un tapis de voiles » (métaphore), « la mer chuchotait aux pêcheurs » (personnification), « mille mouettes criaient » (hyperbole).",
+          "Chaque figure est soulignée et nommée correctement ; les images servent la description et ne s'accumulent pas au hasard."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Le registre familier s'emploie :",
+        "options": [
+          "Entre proches, à l'oral",
+          "Dans un discours officiel",
+          "Dans une loi",
+          "Dans un traité"
+        ],
+        "correctIndex": 0,
+        "explanation": "C'est la langue de l'intimité."
+      },
+      {
+        "question": "« Un ouvrage » est du registre :",
+        "options": [
+          "Soutenu",
+          "Familier",
+          "Courant",
+          "Vulgaire"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il est plus recherché que « livre »."
+      },
+      {
+        "question": "Le sens propre est :",
+        "options": [
+          "Le sens premier, concret",
+          "Un sens imagé",
+          "Un sens inventé",
+          "Un sens contraire"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dévorer un fruit."
+      },
+      {
+        "question": "« Dévorer un roman » est :",
+        "options": [
+          "Au sens figuré",
+          "Au sens propre",
+          "Un antonyme",
+          "Une rime"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cela signifie le lire avec passion."
+      },
+      {
+        "question": "Deux synonymes ont :",
+        "options": [
+          "Un sens voisin",
+          "Un sens contraire",
+          "La même orthographe",
+          "Aucun rapport"
+        ],
+        "correctIndex": 0,
+        "explanation": "Courageux et brave."
+      },
+      {
+        "question": "Deux antonymes ont :",
+        "options": [
+          "Un sens contraire",
+          "Un sens voisin",
+          "La même prononciation",
+          "Le même registre"
+        ],
+        "correctIndex": 0,
+        "explanation": "Courageux et lâche."
+      },
+      {
+        "question": "Un champ lexical regroupe :",
+        "options": [
+          "Les mots d'un même thème",
+          "Les mots de même sens",
+          "Les mots de même rime",
+          "Les mots de même longueur"
+        ],
+        "correctIndex": 0,
+        "explanation": "Par exemple les mots de la mer."
+      },
+      {
+        "question": "« Fort comme un lion » est :",
+        "options": [
+          "Une comparaison",
+          "Une métaphore",
+          "Une hyperbole",
+          "Une personnification"
+        ],
+        "correctIndex": 0,
+        "explanation": "L'outil est « comme »."
+      },
+      {
+        "question": "« Ce lion sur le terrain » est :",
+        "options": [
+          "Une métaphore",
+          "Une comparaison",
+          "Une hyperbole",
+          "Une rime"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il n'y a pas d'outil."
+      },
+      {
+        "question": "« Le soleil souriait » est :",
+        "options": [
+          "Une personnification",
+          "Une comparaison",
+          "Une métaphore",
+          "Un proverbe"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le soleil agit comme un humain."
+      },
+      {
+        "question": "« Je t'ai appelé mille fois » est :",
+        "options": [
+          "Une hyperbole",
+          "Une comparaison",
+          "Une personnification",
+          "Une définition"
+        ],
+        "correctIndex": 0,
+        "explanation": "C'est une exagération."
+      }
+    ],
+    "fiche_memo": [
+      "Trois registres : familier, courant, soutenu ; adapter à la situation.",
+      "Sens propre : concret ; sens figuré : imagé.",
+      "Synonymes : sens voisin ; antonymes : sens contraire ; même classe grammaticale.",
+      "Champ lexical : mots d'un même thème dans un texte.",
+      "Comparaison avec outil ; métaphore sans outil.",
+      "Personnification : traits humains à une chose ; hyperbole : exagération."
+    ],
+    "lexique": [
+      {
+        "terme": "Registre de langue",
+        "definition": "Niveau de langue : familier, courant ou soutenu."
+      },
+      {
+        "terme": "Sens figuré",
+        "definition": "Sens imagé d’un mot ou d’une expression."
+      },
+      {
+        "terme": "Synonyme",
+        "definition": "Mot de sens voisin d’un autre."
+      },
+      {
+        "terme": "Antonyme",
+        "definition": "Mot de sens contraire."
+      },
+      {
+        "terme": "Champ lexical",
+        "definition": "Ensemble de mots relatifs à un même thème."
+      },
+      {
+        "terme": "Figure de style",
+        "definition": "Procédé qui donne du relief à l’expression."
+      },
+      {
+        "terme": "Hyperbole",
+        "definition": "Exagération volontaire."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Trois registres de langue ?",
+        "back": "Familier, courant, soutenu."
+      },
+      {
+        "tag": "Distinction",
+        "front": "Sens propre ou figuré ?",
+        "back": "Propre : concret ; figuré : imagé."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu'est-ce qu'un champ lexical ?",
+        "back": "Les mots d'un même thème dans un texte."
+      },
+      {
+        "tag": "Figure",
+        "front": "Comparaison ou métaphore ?",
+        "back": "Comparaison : avec outil ; métaphore : sans outil."
+      },
+      {
+        "tag": "Figure",
+        "front": "Qu'est-ce que la personnification ?",
+        "back": "Donner des traits humains à une chose ou à un animal."
+      },
+      {
+        "tag": "Figure",
+        "front": "Qu'est-ce que l'hyperbole ?",
+        "back": "Une exagération qui grossit la réalité."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Langue",
+    "resume_court": "Adapter le registre de langue à la situation, distinguer sens propre et sens figuré, utiliser synonymes, antonymes et champs lexicaux, reconnaître et employer les figures de style essentielles de la classe de cinquième.",
+    "schemas": [
+      {
+        "id": "5e-fr-12-style",
+        "titre": "Registres de langue, sens des mots et figures de style",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Trois registres de langue, sens propre et figuré, champ lexical, et quatre figures de style : comparaison, métaphore, personnification, hyperbole\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les mots et le style</text>\n  <rect x=\"15\" y=\"38\" width=\"220\" height=\"100\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"125\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Familier</text><text x=\"125\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">un bouquin</text><text x=\"125\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">avoir la trouille</text><text x=\"125\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Tu viens ?</text>\n  <rect x=\"250\" y=\"38\" width=\"220\" height=\"100\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Courant</text><text x=\"360\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">un livre</text><text x=\"360\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">avoir peur</text><text x=\"360\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Est-ce que tu viens ?</text>\n  <rect x=\"485\" y=\"38\" width=\"220\" height=\"100\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"595\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Soutenu</text><text x=\"595\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">un ouvrage</text><text x=\"595\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">éprouver de l’effroi</text><text x=\"595\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Viendras-tu ?</text>\n  <text x=\"360\" y=\"162\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">On adapte le registre au destinataire et à la situation</text>\n  <rect x=\"15\" y=\"178\" width=\"340\" height=\"60\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"185\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Sens propre et sens figuré</text><text x=\"185\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">dévorer un fruit / dévorer un roman</text>\n  <rect x=\"365\" y=\"178\" width=\"340\" height=\"60\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"535\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Champ lexical</text><text x=\"535\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">mer : vagues, pirogue, écume, naviguer, salé</text>\n  <rect x=\"15\" y=\"252\" width=\"165\" height=\"62\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"97\" y=\"274\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Comparaison</text><text x=\"97\" y=\"294\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">fort comme un lion</text>\n  <rect x=\"192\" y=\"252\" width=\"165\" height=\"62\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"274\" y=\"274\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Métaphore</text><text x=\"274\" y=\"294\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">ce lion sur le terrain</text>\n  <rect x=\"369\" y=\"252\" width=\"165\" height=\"62\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"451\" y=\"274\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Personnification</text><text x=\"451\" y=\"294\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">le soleil souriait</text>\n  <rect x=\"546\" y=\"252\" width=\"159\" height=\"62\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"625\" y=\"274\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Hyperbole</text><text x=\"625\" y=\"294\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">je t’ai appelé mille fois</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Trois registres : familier, courant, soutenu, choisis selon la situation."
+          },
+          {
+            "num": 2,
+            "label": "Sens propre et sens figuré, synonymes, antonymes et champ lexical."
+          },
+          {
+            "num": 3,
+            "label": "Quatre figures : comparaison, métaphore, personnification, hyperbole."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "5eme-maths-01-puissances",
     "niveau": "5eme",
     "serie": "Tronc Commun",

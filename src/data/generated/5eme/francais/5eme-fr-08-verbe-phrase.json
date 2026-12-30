@@ -1,0 +1,508 @@
+{
+  "id": "5eme-fr-08-verbe-phrase",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "francais",
+  "numero_chapitre": 8,
+  "titre_chapitre": "Le verbe dans la phrase",
+  "duree_heures": 10,
+  "objectifs_pedagogiques": [
+    "Distinguer un verbe transitif direct, transitif indirect, intransitif et attributif.",
+    "Passer de la voix active à la voix passive et repérer le complément d’agent.",
+    "Reconnaître et employer la forme négative.",
+    "Reconnaître les verbes pronominaux et impersonnels."
+  ],
+  "prerequis": [
+    "Le sujet et le verbe.",
+    "Le passé composé avec avoir et être.",
+    "Le complément d’objet direct."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Dans « Fatou lit un roman », « un roman » est :",
+      "options": [
+        "COD",
+        "Sujet",
+        "Attribut",
+        "Complément du nom"
+      ],
+      "correctIndex": 0,
+      "explanation": "On répond à la question : Fatou lit quoi ?"
+    },
+    {
+      "question": "Quel verbe relie le sujet à une qualité ?",
+      "options": [
+        "Devenir",
+        "Manger",
+        "Courir",
+        "Parler"
+      ],
+      "correctIndex": 0,
+      "explanation": "Devenir est un verbe d’état."
+    },
+    {
+      "question": "Dans « Il pleut », le mot « il » désigne :",
+      "options": [
+        "Personne",
+        "Un garçon",
+        "Un animal",
+        "Le professeur"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est un « il » neutre."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Transitivité et verbes attributifs",
+      "introduction": [
+        "Dans « Fatou lit un roman », « Moussa parle à son camarade » et « Le soleil brille sur Dakar », le verbe est conjugué de la même façon, mais il ne se construit pas de la même manière : il admet ou non des compléments. Savoir le repérer permet d'analyser correctement la phrase."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les quatre constructions",
+          "contenu": [
+            "Un verbe est **transitif direct** quand il admet un **complément d'objet direct** (COD), construit sans préposition : « Fatou lit **un roman** » (lit quoi ?). Il est **transitif indirect** quand son complément est introduit par la préposition **à** ou **de** : « Moussa parle **à son camarade** » (COI). Il est **intransitif** quand il n'admet aucun complément d'objet : « Le soleil **brille** », « L'enfant **dort** ».",
+            "Un verbe est **attributif** quand il relie le sujet à son **attribut** : être, sembler, devenir, paraître, rester, demeurer, avoir l'air. L'attribut qualifie le sujet : « Cette élève devient **sérieuse**. » Un même verbe peut changer de construction selon le sens : « Il sent **la fleur** » (transitif), « La fleur **sent bon** » (attributif ou intransitif)."
+          ],
+          "tableau": {
+            "titre": "Les constructions du verbe",
+            "headers": [
+              "Construction",
+              "Test",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Transitif direct",
+                "Admet un COD (quoi ? qui ?)",
+                "Fatou lit « un roman »."
+              ],
+              [
+                "Transitif indirect",
+                "Admet un COI (à qui ? de quoi ?)",
+                "Moussa parle « à son camarade »."
+              ],
+              [
+                "Intransitif",
+                "Aucun complément d’objet",
+                "Le soleil « brille »."
+              ],
+              [
+                "Attributif",
+                "Introduit un attribut du sujet",
+                "Cette élève devient « sérieuse »."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Repérer le COD, le COI et l'attribut",
+          "contenu": [
+            "Pour trouver le **COD**, on pose la question « quoi ? » ou « qui ? » après le verbe : « Awa porte **un sac** » (porte quoi ?). Pour le **COI**, on pose « à qui ? » ou « de quoi ? » : « Il parle **de son voyage** ». L'**attribut** ne répond pas à ces questions : il décrit le sujet et ne peut généralement pas être supprimé sans changer le sens.",
+            "Le COD peut être remplacé par un pronom (le, la, les) ; le COI, par « lui » ou « leur » (à une personne) ou par « en », « y ». L'attribut, lui, se remplace par « le » invariable : « Elle est sérieuse » → « Elle l'est. » Cette différence aide à distinguer un COD et un attribut dans les cas ambigus."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confonds pas COD et attribut. « Il mange du riz » : « du riz » est COD. « Il semble fatigué » : « fatigué » est attribut. Si le verbe est « être », « sembler » ou « devenir », cherche un attribut, pas un COD. Attention aussi à la préposition : « à » ou « de » signale un COI, mais pas un complément circonstanciel de lieu comme « à Dakar »."
+        }
+      ],
+      "schema_ids": [
+        "5e-fr-08-verbe"
+      ]
+    },
+    {
+      "titre": "Voix active et voix passive",
+      "introduction": [
+        "Une même information peut être donnée de deux manières : en insistant sur celui qui fait l'action ou sur ce qui la subit. Ce choix s'appelle la voix."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Transformer une phrase active en phrase passive",
+          "contenu": [
+            "À la **voix active**, le sujet fait l'action : « Le gardien ouvre le portail. » À la **voix passive**, le sujet subit l'action : « Le portail est ouvert par le gardien. » Pour passer de l'actif au passif : le **COD** devient **sujet** ; le verbe se conjugue avec l'auxiliaire **être** au même temps que le verbe actif, suivi du **participe passé** accordé avec le nouveau sujet ; l'ancien sujet devient **complément d'agent**, introduit par « par » ou « de ».",
+            "Exemple au passé composé : « Les pêcheurs ont réparé les filets. » devient « Les filets ont été réparés par les pêcheurs. » L'auxiliaire « avoir » (ont) devient « avoir été » (ont été) et le participe « réparés » s'accorde avec « les filets ». Le temps reste le même : le passé composé."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Quand employer le passif ?",
+          "contenu": [
+            "Le passif sert à mettre en valeur ce qui subit l'action, ou à ne pas nommer celui qui agit : « Le marché a été fermé à cause de la pluie. » Le complément d'agent peut disparaître quand il est inconnu ou sans intérêt. Les textes administratifs et les articles de presse emploient souvent cette forme.",
+            "Seuls les **verbes transitifs directs** ont une voix passive. On ne peut pas transformer une phrase avec un verbe intransitif (« Il court ») ni avec un COI (« Il téléphone à son père »). De même, un verbe passif n'est pas un verbe pronominal : « La porte est fermée » (passif) n'est pas « La porte se ferme » (pronominal)."
+          ],
+          "methode": {
+            "titre": "Passer de l'actif au passif",
+            "etapes": [
+              "Repérer le COD de la phrase active : il devient le sujet.",
+              "Conjuguer « être » au temps du verbe actif et ajouter le participe passé accordé avec le nouveau sujet.",
+              "Transformer l’ancien sujet en complément d’agent introduit par « par ».",
+              "Vérifier que le temps n’a pas changé."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Formes négative, pronominale et impersonnelle",
+      "introduction": [
+        "Une phrase peut dire non, faire agir quelqu'un sur lui-même ou parler d'un phénomène sans sujet réel. Ces trois formes ont chacune leurs marques."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "La forme négative",
+          "contenu": [
+            "La **forme négative** encadre le verbe par deux mots : **ne... pas**, **ne... jamais**, **ne... plus**, **ne... rien**, **ne... personne**. Aux temps simples, « ne » se place avant le verbe et « pas » après : « Il ne vient pas. » Aux temps composés, on encadre l'auxiliaire : « Il n'est pas venu. » À l'infinitif, les deux mots se placent avant le verbe : « Il décide de ne pas partir. »",
+            "À l'oral, « ne » disparaît souvent (« Il vient pas »), mais à l'écrit il est **obligatoire**. Devant une voyelle, « ne » devient « n' » : « Elle n'aime pas... ». On remplace « du, de la, des » par « de » après une négation : « Il mange du riz » → « Il ne mange pas **de** riz »."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Pronominale et impersonnelle",
+          "contenu": [
+            "Un verbe est à la **forme pronominale** s'il se conjugue avec un pronom réfléchi de la même personne que le sujet : « Je **me** lave », « Il **se** souvient ». Certains verbes sont toujours pronominaux (se souvenir, s'évanouir). Aux temps composés, ils prennent l'auxiliaire « être » : « Elle s'est levée tôt. »",
+            "Un verbe est **impersonnel** quand il ne se conjugue qu'à la **3e personne du singulier** avec le pronom neutre « il », qui ne désigne personne : « Il pleut sur Ziguinchor », « Il faut partir », « Il est nécessaire de réviser ». Dans « Il arrive de Touba », « il » désigne au contraire une personne : c'est un verbe personnel."
+          ],
+          "tableau": {
+            "titre": "Trois formes du verbe",
+            "headers": [
+              "Forme",
+              "Marque",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Négative",
+                "ne… pas, ne… jamais, ne… rien",
+                "Il ne vient jamais."
+              ],
+              [
+                "Pronominale",
+                "pronom réfléchi (me, te, se)",
+                "Elle se lave."
+              ],
+              [
+                "Impersonnelle",
+                "il neutre, 3e personne du singulier",
+                "Il pleut."
+              ]
+            ]
+          },
+          "exemples_resolus": [
+            {
+              "titre": "Repérer la construction",
+              "enonce": "Donne la construction du verbe : a) « Le vendeur compte ses pièces. » b) « La pirogue arrive. » c) « Cette mangue paraît mûre. » d) « Il parle de son village. »",
+              "etapes": [
+                "a) « compte » admet le COD « ses pièces » : transitif direct. b) « arrive » n'a pas de complément d'objet : intransitif.",
+                "c) « paraît » introduit l'attribut « mûre » : attributif. d) « de son village » est un COI : transitif indirect."
+              ],
+              "conclusion": "a) transitif direct ; b) intransitif ; c) attributif ; d) transitif indirect."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Construction du verbe",
+      "enonce": "Indique la construction du verbe : a) Le pêcheur répare son filet. b) La pluie tombe. c) Awa parle à sa tante. d) Ce quartier reste calme.",
+      "corrige_etapes": [
+        "a) Transitif direct : « son filet » est COD.",
+        "b) Intransitif : aucun complément d'objet ; c) transitif indirect : « à sa tante » est COI.",
+        "d) Attributif : « reste » relie le sujet à l'attribut « calme »."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Actif et passif",
+      "enonce": "Mets à la voix passive : a) Le gardien ouvre le portail. b) Les élèves ont préparé la fête. c) La directrice félicitera Awa.",
+      "corrige_etapes": [
+        "a) Le portail est ouvert par le gardien.",
+        "b) La fête a été préparée par les élèves : le participe « préparée » s'accorde avec « la fête ».",
+        "c) Awa sera félicitée par la directrice : le futur est conservé (sera) et le participe s'accorde avec Awa."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Forme négative",
+      "enonce": "Mets à la forme négative : a) Il mange du riz. b) Elle est venue. c) Ils aiment les mangues. Utilise ne... pas, ne... jamais, ne... plus.",
+      "corrige_etapes": [
+        "a) Il ne mange pas de riz : « du » devient « de » après la négation.",
+        "b) Elle n'est pas venue : on encadre l'auxiliaire.",
+        "c) Ils n'aiment plus les mangues, ou ils n'aiment jamais les mangues ; « ne » devient « n' » devant une voyelle."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "COD ou attribut ?",
+      "enonce": "Dis si le groupe en gras est un COD ou un attribut : a) Fatou mange **une mangue**. b) Fatou semble **fatiguée**. c) Moussa devient **un excellent footballeur**. d) Moussa regarde **le match**.",
+      "corrige_etapes": [
+        "a) COD : « mange quoi ? une mangue ».",
+        "b) Attribut du sujet : « fatiguée » qualifie Fatou avec le verbe d'état « semble ».",
+        "c) Attribut : « devient » est attributif ; d) COD : « regarde quoi ? le match »."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Il personnel ou impersonnel ?",
+      "enonce": "Dis si « il » est personnel ou impersonnel : a) Il pleut sur Dakar. b) Il arrive de Touba. c) Il faut réviser. d) Il lit un roman.",
+      "corrige_etapes": [
+        "a) Impersonnel : « il » ne désigne personne.",
+        "b) Personnel : « il » désigne quelqu'un qui arrive ; d) personnel : « il » est celui qui lit.",
+        "c) Impersonnel : « il faut » est toujours impersonnel."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Analyser et transformer",
+      "enonce": "Texte : « Les pêcheurs de Saint-Louis ont réparé leurs filets. Ils se sont levés tôt. Il ne pleuvait pas. » Questions : 1) Donne la construction de « ont réparé ». 2) Mets la première phrase au passif. 3) Relève un verbe pronominal. 4) Relève une négation et un verbe impersonnel.",
+      "corrige_etapes": [
+        "1) « ont réparé » est transitif direct : le COD est « leurs filets ».",
+        "2) Leurs filets ont été réparés par les pêcheurs de Saint-Louis.",
+        "3) « se sont levés » est pronominal. 4) La négation est « ne pleuvait pas » ; « pleuvait » est un verbe impersonnel (il neutre)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Un verbe transitif direct admet :",
+      "options": [
+        "Un COD",
+        "Un COI seulement",
+        "Un attribut",
+        "Aucun complément"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il se construit sans préposition."
+    },
+    {
+      "question": "« Parler à quelqu'un » est :",
+      "options": [
+        "Transitif indirect",
+        "Transitif direct",
+        "Intransitif",
+        "Attributif"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le complément est introduit par « à »."
+    },
+    {
+      "question": "Quel verbe est attributif ?",
+      "options": [
+        "Devenir",
+        "Manger",
+        "Courir",
+        "Parler"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il relie le sujet à un attribut."
+    },
+    {
+      "question": "À la voix passive, le COD de l'actif devient :",
+      "options": [
+        "Le sujet",
+        "Le COI",
+        "L'attribut",
+        "Le verbe"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il passe en position de sujet."
+    },
+    {
+      "question": "À la voix passive, l'auxiliaire est :",
+      "options": [
+        "Être",
+        "Avoir",
+        "Aller",
+        "Faire"
+      ],
+      "correctIndex": 0,
+      "explanation": "On emploie être plus participe passé."
+    },
+    {
+      "question": "Le complément d'agent est introduit par :",
+      "options": [
+        "Par ou de",
+        "Ne ou pas",
+        "Que",
+        "Qui"
+      ],
+      "correctIndex": 0,
+      "explanation": "Souvent « par »."
+    },
+    {
+      "question": "Peut-on mettre « Il court » au passif ?",
+      "options": [
+        "Non, le verbe est intransitif",
+        "Oui",
+        "Seulement au futur",
+        "Seulement à l'oral"
+      ],
+      "correctIndex": 0,
+      "explanation": "Seuls les transitifs directs ont un passif."
+    },
+    {
+      "question": "La négation encadre :",
+      "options": [
+        "Le verbe",
+        "Le nom",
+        "L'adjectif",
+        "Le sujet"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ne... pas entoure le verbe."
+    },
+    {
+      "question": "Après une négation, « du » devient :",
+      "options": [
+        "De",
+        "Des",
+        "La",
+        "Le"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il ne mange pas de riz."
+    },
+    {
+      "question": "« Il se lave » est à la forme :",
+      "options": [
+        "Pronominale",
+        "Passive",
+        "Impersonnelle",
+        "Négative"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le pronom réfléchi est « se »."
+    },
+    {
+      "question": "« Il pleut » est un verbe :",
+      "options": [
+        "Impersonnel",
+        "Pronominal",
+        "Attributif",
+        "Transitif direct"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le pronom « il » est neutre."
+    }
+  ],
+  "fiche_memo": [
+    "Transitif direct : COD ; transitif indirect : COI (à, de) ; intransitif : aucun complément d'objet.",
+    "Verbes attributifs : être, sembler, devenir, paraître, rester.",
+    "Actif → passif : COD devient sujet ; être plus participe passé accordé ; sujet devient complément d'agent.",
+    "Seuls les transitifs directs ont un passif.",
+    "Négation : ne... pas, jamais, plus, rien ; après négation : du devient de.",
+    "Pronominal : pronom réfléchi ; impersonnel : il neutre, 3e personne du singulier."
+  ],
+  "lexique": [
+    {
+      "terme": "COD",
+      "definition": "Complément d’objet direct, sans préposition."
+    },
+    {
+      "terme": "COI",
+      "definition": "Complément d’objet indirect, introduit par à ou de."
+    },
+    {
+      "terme": "Attribut",
+      "definition": "Mot ou groupe qui qualifie le sujet par un verbe d’état."
+    },
+    {
+      "terme": "Voix passive",
+      "definition": "Forme où le sujet subit l’action."
+    },
+    {
+      "terme": "Complément d’agent",
+      "definition": "Complément qui indique qui fait l’action à la voix passive."
+    },
+    {
+      "terme": "Verbe pronominal",
+      "definition": "Verbe conjugué avec un pronom réfléchi."
+    },
+    {
+      "terme": "Verbe impersonnel",
+      "definition": "Verbe employé seulement à la 3e personne du singulier avec « il » neutre."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu'est-ce qu'un verbe attributif ?",
+      "back": "Un verbe qui relie le sujet à son attribut (être, devenir, sembler)."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment trouver le COD ?",
+      "back": "Poser « quoi ? » ou « qui ? » après le verbe."
+    },
+    {
+      "tag": "Transformation",
+      "front": "Comment passer au passif ?",
+      "back": "COD en sujet, être plus participe, sujet en complément d'agent."
+    },
+    {
+      "tag": "Règle",
+      "front": "Quels verbes ont un passif ?",
+      "back": "Seulement les transitifs directs."
+    },
+    {
+      "tag": "Négation",
+      "front": "Que devient « du » après une négation ?",
+      "back": "De : il ne mange pas de riz."
+    },
+    {
+      "tag": "Distinction",
+      "front": "Il personnel ou impersonnel ?",
+      "back": "Impersonnel si « il » ne désigne personne."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Langue",
+  "resume_court": "Distinguer les verbes transitifs directs, indirects, intransitifs et attributifs, passer de la voix active à la voix passive, reconnaître et employer les formes négative, pronominale et impersonnelle.",
+  "schemas": [
+    {
+      "id": "5e-fr-08-verbe",
+      "titre": "Constructions du verbe, voix passive et formes particulières",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Les constructions du verbe (transitif direct, indirect, intransitif, attributif), passage de l'actif au passif, formes négative, pronominale et impersonnelle\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le verbe dans la phrase</text>\n  <rect x=\"15\" y=\"38\" width=\"165\" height=\"78\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"97\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Transitif direct</text><text x=\"97\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">COD : quoi ? qui ?</text><text x=\"97\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">Fatou lit un roman.</text>\n  <rect x=\"190\" y=\"38\" width=\"165\" height=\"78\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"272\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Transitif indirect</text><text x=\"272\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">COI : à qui ? de quoi ?</text><text x=\"272\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">Moussa parle à Awa.</text>\n  <rect x=\"365\" y=\"38\" width=\"165\" height=\"78\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"447\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Intransitif</text><text x=\"447\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">pas de complément d’objet</text><text x=\"447\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#10B981\">Le soleil brille.</text>\n  <rect x=\"540\" y=\"38\" width=\"165\" height=\"78\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"622\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Attributif</text><text x=\"622\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">relie sujet et attribut</text><text x=\"622\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Elle devient sérieuse.</text>\n  <text x=\"360\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Voix active → voix passive</text>\n  <rect x=\"20\" y=\"160\" width=\"300\" height=\"62\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"170\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Active : le gardien ouvre le portail.</text><text x=\"170\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">sujet · verbe · COD</text>\n  <line x1=\"320\" y1=\"191\" x2=\"386\" y2=\"191\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"386,183 400,191 386,199\" fill=\"#0F172A\"/>\n  <rect x=\"400\" y=\"160\" width=\"300\" height=\"62\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"550\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Passive : le portail est ouvert par le gardien.</text><text x=\"550\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">sujet · être + participe · complément d’agent</text>\n  <rect x=\"20\" y=\"240\" width=\"215\" height=\"72\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"127\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Négative</text><text x=\"127\" y=\"282\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">ne… pas, jamais, plus, rien</text><text x=\"127\" y=\"300\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Il ne vient jamais.</text>\n  <rect x=\"252\" y=\"240\" width=\"215\" height=\"72\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Pronominale</text><text x=\"360\" y=\"282\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">pronom réfléchi : se, me, te</text><text x=\"360\" y=\"300\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Il se lave.</text>\n  <rect x=\"485\" y=\"240\" width=\"215\" height=\"72\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"592\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Impersonnelle</text><text x=\"592\" y=\"282\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">« il » neutre, 3e pers. du sing.</text><text x=\"592\" y=\"300\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Il pleut à Ziguinchor.</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Quatre constructions : transitif direct, transitif indirect, intransitif, attributif."
+        },
+        {
+          "num": 2,
+          "label": "Le COD de l'actif devient sujet du passif ; le sujet devient complément d'agent."
+        },
+        {
+          "num": 3,
+          "label": "Formes négative, pronominale et impersonnelle."
+        }
+      ]
+    }
+  ]
+}

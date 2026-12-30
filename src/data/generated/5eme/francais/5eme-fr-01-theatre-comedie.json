@@ -1,0 +1,519 @@
+{
+  "id": "5eme-fr-01-theatre-comedie",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "francais",
+  "numero_chapitre": 1,
+  "titre_chapitre": "Le théâtre et la comédie",
+  "duree_heures": 8,
+  "objectifs_pedagogiques": [
+    "Distinguer les répliques, tirades, monologues, apartés et didascalies dans un texte de théâtre.",
+    "Identifier l’organisation d’une pièce : actes, scènes, scène d’exposition, nœud, dénouement.",
+    "Reconnaître les quatre procédés du comique : gestes, mots, situation, caractère.",
+    "Rédiger une courte scène comique en respectant la mise en page théâtrale."
+  ],
+  "prerequis": [
+    "Le schéma narratif : situation initiale, élément perturbateur, dénouement.",
+    "Le discours direct et sa ponctuation.",
+    "La différence entre auteur, narrateur et personnage."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Un texte de théâtre est écrit pour être :",
+      "options": [
+        "lu en silence seulement",
+        "joué devant un public",
+        "chanté",
+        "traduit"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un texte de théâtre est écrit pour la scène : il est fait pour être joué."
+    },
+    {
+      "question": "Dans un récit, qui raconte l’histoire ?",
+      "options": [
+        "un narrateur",
+        "le décorateur",
+        "le public",
+        "le souffleur"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dans un récit, un narrateur raconte ; au théâtre, il n’y a pas de narrateur."
+    },
+    {
+      "question": "Que signifie « rire de quelqu’un » au théâtre ?",
+      "options": [
+        "Se moquer d’un défaut ou d’un travers",
+        "Pleurer",
+        "S’endormir",
+        "Applaudir"
+      ],
+      "correctIndex": 0,
+      "explanation": "La comédie fait rire des défauts humains."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Lire un texte de théâtre",
+      "introduction": [
+        "Chaque année, des élèves de Thiès montent une petite pièce pour la fête de fin d'année : ils apprennent des répliques, répètent les entrées et les sorties, installent un décor. Pour jouer, ils lisent d'abord un texte très particulier : le texte de théâtre, qui n'a pas de narrateur et ne vit pleinement que sur scène."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Répliques et didascalies",
+          "contenu": [
+            "Un texte de théâtre est écrit pour être **joué** devant un public. Il ne comporte pas de narrateur : tout passe par les **paroles des personnages** et par les **indications scéniques**. Le nom du personnage est écrit en majuscules, suivi de ses paroles : c'est la **réplique**. Quand un personnage parle longtemps sans être interrompu, on parle de **tirade** ; quand il parle seul sur scène, de **monologue**.",
+            "Les **didascalies** sont les indications de l'auteur au metteur en scène et aux acteurs : décor, entrées et sorties, gestes, ton de la voix. Elles sont écrites en italique ou entre parenthèses et ne sont **jamais prononcées**. Elles sont précieuses pour le lecteur, car elles lui font imaginer ce que le spectateur voit : « ARGAN, seul, compte sur ses doigts » indique à la fois un geste et une situation."
+          ],
+          "attention": "Méthode et pièges fréquents : dans une lecture à plusieurs voix, on ne lit pas les didascalies à haute voix, on les joue : l'élève acteur sourit, s'assoit ou parle bas. Ne confonds pas le monologue (le personnage est seul) et l'aparté (d'autres personnages sont présents mais ne l'entendent pas). Enfin, le nom en majuscules est celui du personnage, pas celui de l'acteur.",
+          "tableau": {
+            "titre": "Le vocabulaire du texte théâtral",
+            "headers": [
+              "Terme",
+              "Définition",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Réplique",
+                "Parole d’un personnage en réponse à un autre",
+                "« Je suis malade ! — Vous ? »"
+              ],
+              [
+                "Tirade",
+                "Longue réplique sans interruption",
+                "Un personnage énumère ses plaintes"
+              ],
+              [
+                "Monologue",
+                "Un personnage parle seul sur scène",
+                "Il se confie au public"
+              ],
+              [
+                "Aparté",
+                "Parole dite au public, que les autres personnages n’entendent pas",
+                "(à part) « Quel naïf ! »"
+              ],
+              [
+                "Didascalie",
+                "Indication scénique non prononcée",
+                "(Il sort en claquant la porte.)"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Actes, scènes et construction de la pièce",
+          "contenu": [
+            "Une pièce est découpée en **actes**, qui sont les grands moments de l'action, et chaque acte en **scènes**, marquées par l'entrée ou la sortie d'un personnage. La **scène d'exposition**, au début de l'acte I, présente les personnages, le lieu, l'époque et le conflit de départ. Dans l'acte du milieu, le **nœud** rassemble les obstacles, les rebondissements et les quiproquos. Le **dénouement** règle le conflit.",
+            "Un **coup de théâtre** est un événement inattendu qui renverse la situation et relance l'action. Dans « Le Malade imaginaire », comédie de Molière jouée en 1673, Argan se croit atteint de mille maladies et veut marier sa fille à un médecin : la pièce vit des ruses de la servante Toinette pour le guérir de sa manie. La comédie fait ainsi rire du **travers** d'un personnage tout en critiquant un défaut de la société."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "5e-fr-01-theatre"
+      ]
+    },
+    {
+      "titre": "Les procédés du comique",
+      "introduction": [
+        "À Dakar comme à Saint-Louis, les spectateurs rient quand un acteur glisse sur une peau de banane, quand un personnage comprend de travers ce qu'on lui dit ou quand un avare compte ses pièces. Ces rires ont des causes précises que l'on peut nommer."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Les quatre formes du comique",
+          "contenu": [
+            "Le **comique de gestes** repose sur le corps : grimaces, chutes, poursuites, coups de bâton. Le **comique de mots** joue sur la langue : répétitions, exagérations, déformations de mots, jeux de mots, injures inventées. Le **comique de situation** naît d'un malentendu, d'un **quiproquo** (une personne est prise pour une autre), d'un personnage caché qui écoute ce qu'il ne doit pas entendre.",
+            "Le **comique de caractère** met en scène un défaut poussé à l'extrême : l'avarice, la peur de la maladie, la vanité. Le spectateur rit parce qu'il reconnaît un travers humain grossi comme avec une loupe. Une même scène combine souvent plusieurs formes : un valet qui répète le mot de son maître (mots), en se cachant derrière une porte (situation), puis tombe en la poussant (gestes)."
+          ],
+          "tableau": {
+            "titre": "Reconnaître le comique",
+            "headers": [
+              "Forme",
+              "Ce qui fait rire",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Gestes",
+                "Les mouvements du corps",
+                "Un acteur trébuche et se rattrape de justesse"
+              ],
+              [
+                "Mots",
+                "Le langage déformé ou répété",
+                "Un personnage répète trois fois la même phrase"
+              ],
+              [
+                "Situation",
+                "Le malentendu, le quiproquo",
+                "On prend le tailleur pour le médecin"
+              ],
+              [
+                "Caractère",
+                "Le défaut exagéré",
+                "L’avare refuse de payer une pièce de dix francs"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Analyser un extrait comique",
+          "contenu": [
+            "Pour analyser un extrait, on suit trois étapes. On **cite** d'abord une réplique ou une didascalie précise. On **nomme** ensuite le procédé : gestes, mots, situation ou caractère. On **explique** enfin pourquoi cela fait rire, en pensant au spectateur : il sait plus de choses que le personnage, ce qui renforce l'effet.",
+            "Exemple : dans une scène imaginée au marché de Kaolack, un client demande « un kilo de mil » et le vendeur, qui a mal entendu, lui apporte « un kilo de mille ». La phrase prononcée de travers est un **comique de mots** ; le fait que le client insiste de plus en plus fort sans que le vendeur comprenne est un **comique de situation**. Si le vendeur se met à compter les grains un par un parce qu'il tient à ne rien perdre, on rit aussi de son **caractère**."
+          ],
+          "methode": {
+            "titre": "Analyser un procédé comique",
+            "etapes": [
+              "Relever une réplique ou une didascalie précise du texte.",
+              "Nommer le procédé : gestes, mots, situation ou caractère.",
+              "Expliquer l’effet produit sur le spectateur.",
+              "Conclure sur ce que l’auteur critique ou montre."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Écrire une scène de théâtre",
+      "introduction": [
+        "Écrire une scène, c'est inventer des paroles qui se jouent : chaque phrase doit pouvoir être dite par un acteur, et chaque geste doit être indiqué à l'aide d'une didascalie."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "La mise en page théâtrale",
+          "contenu": [
+            "On écrit le **nom du personnage** en majuscules, suivi d'un point ou de deux-points, puis sa réplique. Chaque changement d'interlocuteur commence à la ligne. Les **didascalies** sont placées entre parenthèses, en italique ou à la ligne. On ne met pas de guillemets, car ce ne sont pas des paroles rapportées mais des paroles dites. Un titre, la liste des personnages et l'indication du lieu précèdent la scène.",
+            "Exemple de début : « Scène 1. Une salle de classe à Thiès. (MARIAMA entre en courant, son cartable ouvert.) MARIAMA, essoufflée : Monsieur, j'ai une excuse ! LE PROFESSEUR : Une excuse, encore ? Vous avez déjà épuisé les cinq premières ! » Les verbes de parole et les « dit-il » du récit disparaissent : le ton passe par la ponctuation et par les didascalies."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Construire une courte scène comique",
+          "contenu": [
+            "Pour une scène de vingt lignes, choisis **deux ou trois personnages** aux caractères opposés, un **lieu précis** et un **malentendu** de départ. Prévois un début (ce qui est faux), un milieu (le malentendu s'aggrave) et une chute (la vérité éclate). Alterne répliques courtes et rythmées et une ou deux tirades.",
+            "Relis ensuite ta scène à haute voix : si une phrase est trop longue, un acteur sera essoufflé. Vérifie que chaque didascalie sert au jeu (geste, ton, déplacement) et non à raconter. Enfin, assure-toi d'avoir employé **au moins deux procédés** du comique et de les avoir reconnus."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Une réplique avec didascalie",
+              "enonce": "Transforme cette phrase de récit en texte théâtral : « Le vendeur de Dakar cria qu'il n'avait plus de poisson, puis il s'assit, furieux. »",
+              "etapes": [
+                "On repère la parole : « Je n'ai plus de poisson ! ».",
+                "On note le geste en didascalie : (Il s'assoit, furieux.)."
+              ],
+              "conclusion": "LE VENDEUR, criant : Je n'ai plus de poisson ! (Il s'assoit, furieux.)"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Répliques et didascalies",
+      "enonce": "Dans cette scène, indique ce qui est réplique et ce qui est didascalie : « LE MARCHAND, (il compte ses pièces) : Dix, vingt, trente... LA CLIENTE : Vous avez fini ? LE MARCHAND, (sans lever les yeux) : Chut ! J'ai perdu le compte. »",
+      "corrige_etapes": [
+        "Les répliques : « Dix, vingt, trente... », « Vous avez fini ? » et « Chut ! J'ai perdu le compte. »",
+        "Les didascalies : (il compte ses pièces) et (sans lever les yeux), qui indiquent un geste et une attitude.",
+        "Elles ne se lisent pas à voix haute : elles se jouent."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Nommer le comique",
+      "enonce": "Donne la forme du comique (gestes, mots, situation, caractère) : a) un personnage tombe en voulant s'asseoir ; b) un valet est pris pour le médecin ; c) un avare refuse de dépenser un franc ; d) un personnage répète quatre fois « Je vous l'avais dit ».",
+      "corrige_etapes": [
+        "a) Comique de gestes : une chute.",
+        "b) Comique de situation : c'est un quiproquo.",
+        "c) Comique de caractère : l'avarice poussée à l'extrême.",
+        "d) Comique de mots : la répétition."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Aparté ou monologue ?",
+      "enonce": "Dans chaque cas, dis s'il s'agit d'un aparté ou d'un monologue : a) un personnage seul sur scène s'adresse à lui-même ; b) un valet murmure au public, devant son maître : « Il n'y comprend rien ! ».",
+      "corrige_etapes": [
+        "a) Monologue : le personnage est seul et parle sans interlocuteur.",
+        "b) Aparté : le valet parle au public alors que son maître est présent, mais ne l'entend pas.",
+        "La différence tient donc à la présence ou non d'autres personnages sur scène."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Actes et scènes",
+      "enonce": "Dans une pièce de trois actes, associe chaque événement à son moment : a) on découvre qu'Argan est trop attaché à ses maladies ; b) Toinette se déguise en médecin pour le tromper ; c) Argan comprend et accepte le mariage de sa fille avec celui qu'elle aime.",
+      "corrige_etapes": [
+        "a) Scène d'exposition, au début de l'acte I : on présente le personnage et son travers.",
+        "b) Le nœud, au milieu de la pièce : la ruse crée des rebondissements et des quiproquos.",
+        "c) Le dénouement : le conflit se résout et la pièce s'achève."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Passer du récit au théâtre",
+      "enonce": "Transforme ce récit en un extrait de théâtre : « Awa entra dans la boutique de Kaolack et demanda du sucre. Le vendeur, distrait, lui tendit du sel. Elle le regarda, surprise, et dit qu'il se trompait. »",
+      "corrige_etapes": [
+        "On écrit la scène : « Une boutique à Kaolack. AWA, entrant : Bonjour, je voudrais du sucre, s'il vous plaît. LE VENDEUR, distrait : (il lui tend un sachet) Voilà. »",
+        "AWA, surprise : Mais ceci, c'est du sel ! LE VENDEUR : Ah bon ? Je me trompe peut-être.",
+        "Les verbes de parole disparaissent ; les gestes passent en didascalies ; les noms des personnages sont en majuscules."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Écrire une scène comique",
+      "enonce": "Sujet de rédaction : à Saint-Louis, un client très pressé veut acheter un billet de pirogue, mais le guichetier le prend pour un inspecteur. Rédige une scène de dix à quinze lignes avec deux personnages, au moins deux didascalies et au moins deux formes de comique que tu nommeras ensuite.",
+      "corrige_etapes": [
+        "La scène respecte la mise en page : noms en majuscules, répliques à la ligne, didascalies entre parenthèses, aucun guillemet.",
+        "Le quiproquo (le client pris pour un inspecteur) est un comique de situation ; le guichetier qui s'excuse trop en bafouillant ajoute du comique de mots.",
+        "On peut ajouter un comique de gestes : le guichetier fait tomber ses tampons en se levant. Le texte se termine par une chute qui dénoue le malentendu."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Qu'est-ce qu'une réplique ?",
+      "options": [
+        "La parole d'un personnage répondant à un autre",
+        "Une indication de décor",
+        "Une description du narrateur",
+        "Un titre"
+      ],
+      "correctIndex": 0,
+      "explanation": "La réplique est la parole d'un personnage dans un dialogue."
+    },
+    {
+      "question": "Une didascalie est :",
+      "options": [
+        "Une indication scénique non prononcée",
+        "Une réplique très longue",
+        "Un acte",
+        "Un personnage"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les didascalies donnent des indications de jeu et de décor."
+    },
+    {
+      "question": "Une longue réplique sans interruption s'appelle :",
+      "options": [
+        "Une tirade",
+        "Un aparté",
+        "Une scène",
+        "Une didascalie"
+      ],
+      "correctIndex": 0,
+      "explanation": "C'est une tirade."
+    },
+    {
+      "question": "Un aparté est dit :",
+      "options": [
+        "Au public, sans que les autres personnages l'entendent",
+        "Par le narrateur",
+        "À la fin de la pièce",
+        "Par le souffleur"
+      ],
+      "correctIndex": 0,
+      "explanation": "L'aparté s'adresse au public."
+    },
+    {
+      "question": "Une pièce est découpée en :",
+      "options": [
+        "Actes et scènes",
+        "Chapitres et paragraphes",
+        "Strophes et vers",
+        "Parties et sous-parties"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les actes sont divisés en scènes."
+    },
+    {
+      "question": "La scène d'exposition sert à :",
+      "options": [
+        "Présenter les personnages, le lieu et le conflit",
+        "Résoudre le conflit",
+        "Terminer la pièce",
+        "Faire le noir"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle ouvre la pièce."
+    },
+    {
+      "question": "Un coup de théâtre est :",
+      "options": [
+        "Un événement inattendu qui relance l'action",
+        "Un décor",
+        "Un applaudissement",
+        "Une didascalie"
+      ],
+      "correctIndex": 0,
+      "explanation": "C'est un rebondissement surprenant."
+    },
+    {
+      "question": "Un quiproquo relève du comique de :",
+      "options": [
+        "Situation",
+        "Gestes",
+        "Caractère",
+        "Rimes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le malentendu est un comique de situation."
+    },
+    {
+      "question": "Un avare qui refuse de payer relève du comique de :",
+      "options": [
+        "Caractère",
+        "Gestes",
+        "Mots",
+        "Rimes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un défaut poussé à l'extrême est un comique de caractère."
+    },
+    {
+      "question": "Dans un texte de théâtre, les paroles :",
+      "options": [
+        "Ne sont pas entre guillemets",
+        "Sont toujours entre guillemets",
+        "Sont en italique",
+        "Sont en gras"
+      ],
+      "correctIndex": 0,
+      "explanation": "On ne met pas de guillemets au théâtre."
+    },
+    {
+      "question": "Dans « Le Malade imaginaire », Argan est :",
+      "options": [
+        "Un homme qui se croit toujours malade",
+        "Un médecin",
+        "Un valet",
+        "Un avare"
+      ],
+      "correctIndex": 0,
+      "explanation": "C'est le personnage hypocondriaque de Molière."
+    }
+  ],
+  "fiche_memo": [
+    "Texte de théâtre : pas de narrateur ; répliques, tirades, monologues, apartés.",
+    "Les didascalies sont des indications non prononcées : on les joue, on ne les lit pas.",
+    "Une pièce se divise en actes et en scènes ; exposition, nœud, dénouement.",
+    "Quatre comiques : gestes, mots, situation, caractère.",
+    "Mise en page : nom en majuscules, réplique à la ligne, didascalies entre parenthèses.",
+    "Analyser : citer, nommer le procédé, expliquer l'effet."
+  ],
+  "lexique": [
+    {
+      "terme": "Réplique",
+      "definition": "Parole d’un personnage en réponse à un autre."
+    },
+    {
+      "terme": "Tirade",
+      "definition": "Longue réplique dite sans interruption."
+    },
+    {
+      "terme": "Aparté",
+      "definition": "Parole dite au public, que les autres personnages n’entendent pas."
+    },
+    {
+      "terme": "Didascalie",
+      "definition": "Indication de l’auteur sur le décor, les gestes ou le ton."
+    },
+    {
+      "terme": "Quiproquo",
+      "definition": "Malentendu qui fait prendre une personne ou une chose pour une autre."
+    },
+    {
+      "terme": "Dénouement",
+      "definition": "Moment où le conflit de la pièce est résolu."
+    },
+    {
+      "terme": "Comédie",
+      "definition": "Pièce qui fait rire en montrant les défauts des hommes."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu'est-ce qu'une didascalie ?",
+      "back": "Une indication scénique qui n'est pas prononcée."
+    },
+    {
+      "tag": "Définition",
+      "front": "Quelle différence entre monologue et aparté ?",
+      "back": "Monologue : seul sur scène ; aparté : devant d'autres personnages qui n'entendent pas."
+    },
+    {
+      "tag": "Structure",
+      "front": "Comment est construite une pièce ?",
+      "back": "En actes, divisés en scènes : exposition, nœud, dénouement."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Les quatre formes du comique ?",
+      "back": "Gestes, mots, situation, caractère."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment présenter une réplique ?",
+      "back": "Nom en majuscules, paroles à la ligne, sans guillemets."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment analyser un procédé comique ?",
+      "back": "Citer, nommer le procédé, expliquer l'effet."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Lecture et expression",
+  "resume_court": "Lire un texte de théâtre (répliques, tirades, apartés, didascalies), comprendre la construction d’une pièce en actes et en scènes, reconnaître les quatre procédés du comique et écrire une courte scène comique en respectant la mise en page théâtrale.",
+  "schemas": [
+    {
+      "id": "5e-fr-01-theatre",
+      "titre": "Construction d'une comédie et formes du comique",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Structure d'une pièce de théâtre en trois actes (exposition, nœud, dénouement) et quatre formes du comique : gestes, mots, situation, caractère\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Une comédie : sa construction et ses ressorts comiques</text>\n  <rect x=\"30\" y=\"42\" width=\"200\" height=\"76\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"130\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Acte I</text><text x=\"130\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">scène d’exposition</text><text x=\"130\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">personnages, lieu, conflit</text>\n  <line x1=\"230\" y1=\"80\" x2=\"246\" y2=\"80\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"246,72 260,80 246,88\" fill=\"#0F172A\"/>\n  <rect x=\"260\" y=\"42\" width=\"200\" height=\"76\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Acte II</text><text x=\"360\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">le nœud</text><text x=\"360\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">quiproquos, rebondissements</text>\n  <line x1=\"460\" y1=\"80\" x2=\"476\" y2=\"80\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"476,72 490,80 476,88\" fill=\"#0F172A\"/>\n  <rect x=\"490\" y=\"42\" width=\"200\" height=\"76\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"590\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Acte III</text><text x=\"590\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">le dénouement</text><text x=\"590\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">le conflit se résout</text>\n  <text x=\"360\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Chaque acte se découpe en scènes : une nouvelle scène commence à chaque entrée ou sortie d’un personnage.</text>\n  <text x=\"360\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les quatre formes du comique</text>\n  <rect x=\"20\" y=\"198\" width=\"160\" height=\"100\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"100\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Gestes</text><text x=\"100\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">grimaces, chutes,</text><text x=\"100\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">coups de bâton</text>\n  <rect x=\"200\" y=\"198\" width=\"160\" height=\"100\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"280\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Mots</text><text x=\"280\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">répétitions, jeux de mots,</text><text x=\"280\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">déformations</text>\n  <rect x=\"380\" y=\"198\" width=\"160\" height=\"100\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"460\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Situation</text><text x=\"460\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">quiproquo, cachette,</text><text x=\"460\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">malentendu</text>\n  <rect x=\"560\" y=\"198\" width=\"140\" height=\"100\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"630\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Caractère</text><text x=\"630\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">défaut poussé</text><text x=\"630\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">à l’extrême</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Trois moments de la pièce : exposition (acte I), nœud (acte II), dénouement (acte III)."
+        },
+        {
+          "num": 2,
+          "label": "Chaque acte est composé de scènes, rythmées par les entrées et les sorties."
+        },
+        {
+          "num": 3,
+          "label": "Quatre sources du rire : les gestes, les mots, la situation et le caractère."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,508 @@
+{
+  "id": "5eme-fr-06-informer-debattre",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "francais",
+  "numero_chapitre": 6,
+  "titre_chapitre": "S’informer, présenter, débattre",
+  "duree_heures": 8,
+  "objectifs_pedagogiques": [
+    "Utiliser un dictionnaire, une table des matières et un index pour trouver une information.",
+    "Vérifier la fiabilité d’une source.",
+    "Structurer un exposé oral : introduction, plan, conclusion.",
+    "Prendre part à un débat en argumentant avec politesse."
+  ],
+  "prerequis": [
+    "L’ordre alphabétique.",
+    "Les connecteurs logiques simples.",
+    "La différence entre fait et opinion."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Où trouve-t-on la définition d’un mot ?",
+      "options": [
+        "Dans un dictionnaire",
+        "Dans un atlas",
+        "Dans un horaire de bus",
+        "Dans un menu"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le dictionnaire donne le sens des mots."
+    },
+    {
+      "question": "Un argument sert à :",
+      "options": [
+        "Justifier une opinion",
+        "Décorer un texte",
+        "Poser une question",
+        "Compter"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un argument explique pourquoi on pense quelque chose."
+    },
+    {
+      "question": "Pour exposer devant la classe, il faut :",
+      "options": [
+        "Parler distinctement et regarder le public",
+        "Lire sans lever les yeux",
+        "Parler très vite",
+        "Tourner le dos"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’oral demande clarté et contact visuel."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Rechercher et vérifier une information",
+      "introduction": [
+        "Pour préparer un exposé sur la pêche à Saint-Louis ou sur les marchés de Dakar, il faut d'abord trouver des informations exactes. Tout ce qui est écrit n'est pas fiable : il faut savoir où chercher et comment vérifier."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les outils de la recherche",
+          "contenu": [
+            "Le **dictionnaire** donne la définition, l'orthographe et la classe grammaticale d'un mot. Un article indique la nature du mot (n.m., v., adj.), ses sens numérotés, des exemples et parfois des synonymes et des contraires. L'**encyclopédie** présente un sujet en détail. Le **manuel** et le **documentaire** organisent l'information par chapitres.",
+            "La **table des matières**, au début ou à la fin d'un livre, liste les chapitres et leurs pages. L'**index** est une liste alphabétique de mots-clés avec les pages où on les trouve : pour retrouver « mil » dans un livre sur l'agriculture, on cherche à la lettre M. Un sommaire sert à repérer rapidement la partie utile, sans tout lire. Dans un dictionnaire, les mots sont classés par ordre alphabétique : on s'aide des deux mots en haut de page, qui indiquent le premier et le dernier mot de la page."
+          ],
+          "tableau": {
+            "titre": "Où chercher ?",
+            "headers": [
+              "Besoin",
+              "Outil",
+              "Ce qu’on y trouve"
+            ],
+            "rows": [
+              [
+                "Connaître le sens d’un mot",
+                "Dictionnaire",
+                "Définitions, exemples, synonymes"
+              ],
+              [
+                "Comprendre un sujet",
+                "Encyclopédie, manuel",
+                "Explications organisées"
+              ],
+              [
+                "Trouver une partie d’un livre",
+                "Table des matières",
+                "Chapitres et pages"
+              ],
+              [
+                "Retrouver un mot-clé",
+                "Index alphabétique",
+                "Pages précises"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Vérifier une source",
+          "contenu": [
+            "Une source est **fiable** quand on sait qui l'a écrite, quand et pourquoi. Un manuel scolaire, une encyclopédie ou le site d'une institution reconnue sont plus sûrs qu'un message anonyme. On **croise** les informations : si deux ou trois sources fiables disent la même chose, on peut la retenir. On note toujours la source pour pouvoir la citer.",
+            "Une information se vérifie aussi par sa **date** (les chiffres de population changent) et par son **auteur** (un expert ou un simple témoin ?). Méfie-toi des titres choquants et des chiffres sans source : ce sont souvent des signes d'une information douteuse."
+          ],
+          "attention": "Méthode et pièges fréquents : ne recopie pas une source mot à mot : reformule avec tes propres mots et cite la source. Ne retiens pas une information trouvée dans un seul message sans vérification. N'oublie pas de noter la date et l'auteur, qui permettent de juger la fiabilité. Distingue enfin un fait (vérifiable) d'une opinion (un avis personnel)."
+        }
+      ],
+      "schema_ids": [
+        "5e-fr-06-oral"
+      ]
+    },
+    {
+      "titre": "Préparer et présenter un exposé",
+      "introduction": [
+        "Un exposé réussi ne consiste pas à lire une feuille : il s'agit de parler à un public pour lui expliquer quelque chose qu'il ne sait pas encore."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Construire le plan",
+          "contenu": [
+            "On prépare une **fiche de mots-clés** et un **plan simple** : introduction, deux ou trois parties, conclusion. L'**introduction** présente le sujet, explique pourquoi il est intéressant et **annonce le plan** : « D'abord nous verrons..., ensuite nous expliquerons... ». Chaque partie développe une idée avec une information et un exemple. La **conclusion** résume l'essentiel et peut ouvrir sur une question.",
+            "Exemple de plan pour un exposé sur le marché de Kaolack : 1) un lieu d'échanges (produits, vendeurs), 2) un lieu de vie (ambiance, métiers), 3) les défis (propreté, circulation). L'annonce du plan aide les camarades à suivre. Une affiche ou un schéma lisible soutient la parole sans la remplacer."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Parler en public",
+          "contenu": [
+            "À l'oral, il faut **parler distinctement**, à une vitesse modérée, avec une voix assez forte. On **regarde l'auditoire** plutôt que sa feuille, on explique les mots difficiles et on utilise des **gestes** naturels. Une pause après une idée importante donne au public le temps de comprendre.",
+            "Avant de passer devant la classe, répète à voix haute, chronomètre-toi et prépare une réponse aux questions possibles. À la fin, remercie les camarades pour leur attention. Si tu perds le fil, reprends la dernière phrase de ta fiche plutôt que de te taire ou de t'excuser longuement."
+          ],
+          "methode": {
+            "titre": "Préparer un exposé oral",
+            "etapes": [
+              "Rechercher des informations dans deux ou trois sources fiables.",
+              "Noter des mots-clés et organiser un plan en deux ou trois parties.",
+              "Rédiger une introduction qui annonce le plan et une conclusion.",
+              "S’entraîner à voix haute, avec un support lisible."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Participer à un débat",
+      "introduction": [
+        "Un débat réunit des personnes qui ne pensent pas la même chose, mais qui veulent comprendre l'avis des autres. La règle essentielle est le respect."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Opinion, argument, exemple",
+          "contenu": [
+            "Débattre, ce n'est pas crier pour imposer son avis : c'est échanger des idées opposées de façon polie et argumentée. Par exemple, on peut débattre de la question : « Faut-il interdire les sacs plastiques ? » Chaque intervention associe une **opinion** claire, un **argument** (pourquoi ?) et un **exemple** concret.",
+            "Exemple : « Je pense qu'il faut interdire les sacs plastiques (opinion), car ils polluent les rues et les canaux de Dakar (argument). Par exemple, après la pluie, ils bouchent les caniveaux et l'eau stagne (exemple). » Pour relier les idées, on emploie des connecteurs : d'abord, car, en effet, cependant, par exemple, c'est pourquoi."
+          ],
+          "tableau": {
+            "titre": "Connecteurs du débat",
+            "headers": [
+              "Fonction",
+              "Connecteurs"
+            ],
+            "rows": [
+              [
+                "Donner son opinion",
+                "je pense que, à mon avis, selon moi"
+              ],
+              [
+                "Justifier",
+                "car, parce que, en effet"
+              ],
+              [
+                "Donner un exemple",
+                "par exemple, ainsi, notamment"
+              ],
+              [
+                "Nuancer ou s’opposer",
+                "cependant, mais, pourtant, en revanche"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "3.2",
+          "titre": "Les règles du débat",
+          "contenu": [
+            "En classe, on **demande la parole** au modérateur et on attend son tour. On **écoute** l'autre sans l'interrompre. On répond aux **idées**, jamais en attaquant la personne. On exprime son accord ou son désaccord poliment : « Je comprends ton point de vue, cependant... ». Le modérateur distribue la parole et veille au temps.",
+            "Un bon débatteur reconnaît un bon argument adverse : « Tu as raison sur ce point, mais... ». Il évite les généralisations (« tout le monde pense que... ») et les arguments d'autorité sans preuve. À la fin du débat, on résume les accords et les désaccords : on n'est pas obligé de se mettre d'accord, mais on doit avoir mieux compris le sujet."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Construire une intervention",
+              "enonce": "Sujet : « Faut-il interdire les téléphones au collège ? » Construis une intervention d'opinion, argument et exemple.",
+              "etapes": [
+                "Opinion : « Je pense qu'il faut les interdire en classe. »",
+                "Argument : « car ils distraient les élèves. » Exemple : « Par exemple, un élève qui lit un message rate l'explication d'une leçon. »"
+              ],
+              "conclusion": "Je pense qu'il faut les interdire en classe, car ils distraient les élèves : par exemple, un élève qui lit un message rate l'explication d'une leçon."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Choisir l'outil",
+      "enonce": "Quel outil utiliser : a) pour connaître le sens du mot « pirogue » ; b) pour savoir à quelle page commence le chapitre sur les marchés ; c) pour retrouver toutes les pages où l'on parle du mil ?",
+      "corrige_etapes": [
+        "a) Le dictionnaire : définition et exemples.",
+        "b) La table des matières : liste des chapitres et pages.",
+        "c) L'index alphabétique : mot-clé « mil » et pages correspondantes."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Fait ou opinion ?",
+      "enonce": "Dis si chaque phrase est un fait ou une opinion : a) Dakar est la capitale du Sénégal. b) Le thiéboudienne est le meilleur plat du monde. c) Le pont Faidherbe relie Saint-Louis à la terre ferme.",
+      "corrige_etapes": [
+        "a) Fait : on peut le vérifier dans un atlas.",
+        "b) Opinion : c'est un goût personnel, non vérifiable.",
+        "c) Fait : on peut le vérifier dans un manuel ou sur une carte."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Annoncer le plan",
+      "enonce": "Rédige l'introduction d'un exposé sur la pêche à Saint-Louis avec trois parties : les pirogues, les poissons, les défis.",
+      "corrige_etapes": [
+        "Exemple : « Bonjour, aujourd'hui je vais vous présenter la pêche à Saint-Louis. D'abord, nous verrons les pirogues ; ensuite, les poissons pêchés ; enfin, les défis des pêcheurs. »",
+        "L'introduction présente le sujet et annonce le plan avec des connecteurs d'ordre.",
+        "Le public sait ainsi à quoi s'attendre et suit plus facilement."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Compléter une intervention",
+      "enonce": "Complète : « Je pense que ... (opinion), car ... (argument). Par exemple, ... (exemple). » Sujet : planter des arbres dans la cour du collège.",
+      "corrige_etapes": [
+        "Exemple : « Je pense qu'il faut planter des arbres dans la cour, car ils donnent de l'ombre. Par exemple, à midi, les élèves pourraient s'abriter du soleil sous un manguier. »",
+        "L'opinion est claire ; l'argument est introduit par « car » ; l'exemple est concret.",
+        "Les connecteurs structurent l'intervention."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Corriger un débat",
+      "enonce": "Relève ce qui est incorrect : « Toi, tu dis n'importe quoi ! Tout le monde sait que c'est faux, tais-toi et laisse-moi parler. »",
+      "corrige_etapes": [
+        "Attaque personnelle : « tu dis n'importe quoi » vise la personne, non l'idée.",
+        "Généralisation sans preuve : « tout le monde sait ».",
+        "Interruption : « tais-toi » ; on doit demander la parole. Version correcte : « Je ne suis pas d'accord, car... »"
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Préparer un débat",
+      "enonce": "Sujet de débat : « Faut-il interdire les sacs plastiques ? » Écris une intervention de 8 à 10 lignes qui donne ton opinion, deux arguments, un exemple tiré de Dakar ou de ta ville, et une phrase qui répond poliment à un avis contraire.",
+      "corrige_etapes": [
+        "L'opinion est énoncée clairement dès le début (« Je pense qu'il faut... »).",
+        "Deux arguments sont reliés par des connecteurs (car, en effet), par exemple la pollution des rues et la mort des animaux qui avalent les sacs.",
+        "Un exemple concret est donné (caniveaux bouchés à Dakar après la pluie) et la réponse est polie : « Je comprends ton point de vue, cependant... »."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Le dictionnaire donne :",
+      "options": [
+        "Le sens et l'orthographe des mots",
+        "Les horaires des bus",
+        "Les résultats sportifs",
+        "Des recettes seulement"
+      ],
+      "correctIndex": 0,
+      "explanation": "C'est son rôle."
+    },
+    {
+      "question": "L'index d'un livre est :",
+      "options": [
+        "Une liste alphabétique de mots-clés avec pages",
+        "Un résumé",
+        "Une conclusion",
+        "Une couverture"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il renvoie aux pages exactes."
+    },
+    {
+      "question": "La table des matières indique :",
+      "options": [
+        "Les chapitres et leurs pages",
+        "Les mots difficiles",
+        "Le prix du livre",
+        "Le nom de l'imprimeur seulement"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle présente le plan du livre."
+    },
+    {
+      "question": "Une source fiable est :",
+      "options": [
+        "Connue, datée et signée",
+        "Anonyme",
+        "Sans date",
+        "Un message de chaîne"
+      ],
+      "correctIndex": 0,
+      "explanation": "On sait qui parle et quand."
+    },
+    {
+      "question": "Croiser les sources, c'est :",
+      "options": [
+        "Comparer plusieurs sources",
+        "Recopier la première",
+        "Ne rien vérifier",
+        "Choisir au hasard"
+      ],
+      "correctIndex": 0,
+      "explanation": "On compare pour vérifier."
+    },
+    {
+      "question": "L'introduction d'un exposé doit :",
+      "options": [
+        "Annoncer le plan",
+        "Contenir toute la conclusion",
+        "Être inutile",
+        "Donner la bibliographie"
+      ],
+      "correctIndex": 0,
+      "explanation": "On annonce le plan dès le début."
+    },
+    {
+      "question": "Pendant un exposé, il faut :",
+      "options": [
+        "Regarder le public",
+        "Lire sans lever les yeux",
+        "Tourner le dos",
+        "Murmurer"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le contact visuel est important."
+    },
+    {
+      "question": "Une intervention de débat associe :",
+      "options": [
+        "Opinion, argument et exemple",
+        "Insulte et cri",
+        "Silence",
+        "Plan et titre"
+      ],
+      "correctIndex": 0,
+      "explanation": "C'est la structure de base."
+    },
+    {
+      "question": "Quel connecteur introduit un exemple ?",
+      "options": [
+        "Par exemple",
+        "Cependant",
+        "Car",
+        "Donc"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il annonce un exemple."
+    },
+    {
+      "question": "Quel connecteur exprime une opposition ?",
+      "options": [
+        "Cependant",
+        "Par exemple",
+        "Car",
+        "D'abord"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il introduit une idée contraire."
+    },
+    {
+      "question": "Dans un débat, on critique :",
+      "options": [
+        "L'idée, pas la personne",
+        "La personne",
+        "Le modérateur",
+        "Le public"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le respect est la règle."
+    }
+  ],
+  "fiche_memo": [
+    "Dictionnaire : sens, orthographe, exemples ; table des matières : chapitres ; index : mots-clés.",
+    "Source fiable : auteur, date, institution ; croiser plusieurs sources.",
+    "Distinguer fait (vérifiable) et opinion (personnelle).",
+    "Exposé : introduction avec plan, deux ou trois parties, conclusion.",
+    "Oral : voix claire, regard vers le public, fiche de mots-clés.",
+    "Débat : opinion, argument, exemple ; respecter la parole de l'autre."
+  ],
+  "lexique": [
+    {
+      "terme": "Source",
+      "definition": "Document ou personne d’où vient une information."
+    },
+    {
+      "terme": "Index",
+      "definition": "Liste alphabétique de mots-clés avec les pages."
+    },
+    {
+      "terme": "Table des matières",
+      "definition": "Liste des chapitres d’un livre avec leurs pages."
+    },
+    {
+      "terme": "Exposé",
+      "definition": "Présentation orale d’un sujet devant un public."
+    },
+    {
+      "terme": "Argument",
+      "definition": "Raison qui justifie une opinion."
+    },
+    {
+      "terme": "Modérateur",
+      "definition": "Personne qui distribue la parole dans un débat."
+    },
+    {
+      "terme": "Connecteur logique",
+      "definition": "Mot qui relie des idées : car, donc, cependant."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Outil",
+      "front": "À quoi sert l'index ?",
+      "back": "À retrouver les pages où se trouve un mot-clé."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment vérifier une information ?",
+      "back": "Croiser plusieurs sources fiables, vérifier auteur et date."
+    },
+    {
+      "tag": "Structure",
+      "front": "Plan d'un exposé ?",
+      "back": "Introduction avec plan, deux ou trois parties, conclusion."
+    },
+    {
+      "tag": "Oral",
+      "front": "Comment bien parler en public ?",
+      "back": "Distinctement, en regardant le public, sans lire mot à mot."
+    },
+    {
+      "tag": "Débat",
+      "front": "Structure d'une intervention ?",
+      "back": "Opinion, argument, exemple."
+    },
+    {
+      "tag": "Débat",
+      "front": "Règle d'or du débat ?",
+      "back": "Critiquer les idées, pas les personnes."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Lecture et expression",
+  "resume_court": "Rechercher une information dans des sources fiables, structurer et présenter un exposé oral, participer à un débat en justifiant son opinion par des arguments et des exemples.",
+  "schemas": [
+    {
+      "id": "5e-fr-06-oral",
+      "titre": "Chercher, présenter, débattre",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Trois compétences : chercher une information fiable, présenter un exposé (introduction, parties, conclusion), débattre (opinion, argument, exemple)\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">S’informer, présenter, débattre</text>\n  <rect x=\"15\" y=\"40\" width=\"220\" height=\"140\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"125\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">S’informer</text><text x=\"125\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">dictionnaire : sens, exemples</text><text x=\"125\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">table des matières : chapitres</text><text x=\"125\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">index : pages d’un mot-clé</text><text x=\"125\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">toujours vérifier la source</text>\n  <rect x=\"250\" y=\"40\" width=\"220\" height=\"140\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Présenter</text><text x=\"360\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">introduction + plan annoncé</text><text x=\"360\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">deux ou trois parties</text><text x=\"360\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">conclusion + remerciements</text><text x=\"360\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">fiche de mots-clés, pas de lecture</text>\n  <rect x=\"485\" y=\"40\" width=\"220\" height=\"140\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"595\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Débattre</text><text x=\"595\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">opinion + argument + exemple</text><text x=\"595\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">écouter sans interrompre</text><text x=\"595\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">critiquer l’idée, pas la personne</text><text x=\"595\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#10B981\">connecteurs : car, en effet</text>\n  <text x=\"360\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Structure d’une intervention argumentée</text>\n  <rect x=\"40\" y=\"232\" width=\"180\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"130\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Opinion</text><text x=\"130\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Je pense que…</text>\n  <line x1=\"220\" y1=\"267\" x2=\"246\" y2=\"267\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"246,259 260,267 246,275\" fill=\"#0F172A\"/>\n  <rect x=\"260\" y=\"232\" width=\"200\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Argument</text><text x=\"360\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">car, en effet, parce que…</text>\n  <line x1=\"460\" y1=\"267\" x2=\"486\" y2=\"267\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"486,259 500,267 486,275\" fill=\"#0F172A\"/>\n  <rect x=\"500\" y=\"232\" width=\"180\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"590\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Exemple</text><text x=\"590\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">par exemple, ainsi…</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "S'informer : dictionnaire, table des matières, index, sources vérifiées."
+        },
+        {
+          "num": 2,
+          "label": "Présenter : introduction avec plan, deux ou trois parties, conclusion."
+        },
+        {
+          "num": 3,
+          "label": "Débattre : opinion, argument, exemple, avec politesse."
+        }
+      ]
+    }
+  ]
+}

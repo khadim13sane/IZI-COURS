@@ -1,0 +1,498 @@
+{
+  "id": "5eme-fr-09-phrase-complexe",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "francais",
+  "numero_chapitre": 9,
+  "titre_chapitre": "La phrase complexe",
+  "duree_heures": 10,
+  "objectifs_pedagogiques": [
+    "Compter les verbes conjugués pour distinguer phrase simple et phrase complexe.",
+    "Identifier la juxtaposition, la coordination et la subordination.",
+    "Distinguer les subordonnées relatives, complétives et circonstancielles.",
+    "Construire des phrases complexes correctes."
+  ],
+  "prerequis": [
+    "Le verbe conjugué et le sujet.",
+    "Les conjonctions de coordination.",
+    "La ponctuation de la phrase."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Combien de verbes conjugués y a-t-il dans « Il pleut et le vent souffle » ?",
+      "options": [
+        "Deux",
+        "Un",
+        "Trois",
+        "Aucun"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pleut et souffle sont deux verbes conjugués."
+    },
+    {
+      "question": "Quelle conjonction de coordination exprime la cause ?",
+      "options": [
+        "Car",
+        "Mais",
+        "Ou",
+        "Et"
+      ],
+      "correctIndex": 0,
+      "explanation": "Car introduit une explication."
+    },
+    {
+      "question": "Une proposition est un groupe de mots organisé autour :",
+      "options": [
+        "D’un verbe conjugué",
+        "D’un adjectif",
+        "D’un adverbe",
+        "D’une préposition"
+      ],
+      "correctIndex": 0,
+      "explanation": "Chaque proposition contient un verbe conjugué."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Phrase simple et phrase complexe",
+      "introduction": [
+        "Au port de Mbour, un pêcheur dit : « Les pirogues rentrent. » Puis il ajoute : « Quand les pirogues rentrent, les enfants courent vers la plage, car ils veulent voir le poisson. » La première phrase est simple, la seconde est complexe. Le nombre de verbes conjugués fait toute la différence."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Le critère du verbe conjugué",
+          "contenu": [
+            "Une **phrase simple** ne contient qu'**un seul verbe conjugué**, donc une seule proposition : « Les élèves préparent la fête. » Une **phrase complexe** contient **au moins deux verbes conjugués**, donc au moins deux **propositions** : « Les élèves préparent la fête et les professeurs installent les chaises. » Une proposition est un groupe de mots organisé autour d'un verbe conjugué.",
+            "Attention : les verbes à l'infinitif ou au participe ne comptent pas. Dans « Les élèves veulent préparer la fête », il n'y a qu'un verbe conjugué (« veulent »), donc une phrase simple. Dans « Je crois que tu viendras », il y a deux verbes conjugués (« crois », « viendras ») : c'est une phrase complexe."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Une méthode sûre",
+          "contenu": [
+            "Pour analyser une phrase, on suit trois étapes. On **souligne tous les verbes conjugués**. On les **compte** : un verbe, phrase simple ; deux verbes ou plus, phrase complexe. On repère enfin le **mot ou le signe** qui relie les propositions : une virgule, une conjonction de coordination, ou un mot subordonnant (qui, que, quand, parce que...).",
+            "Exemple : « Quand la nuit tombe à Saint-Louis, les pêcheurs préparent leurs filets. » Les verbes conjugués sont « tombe » et « préparent » : la phrase est complexe. Le mot « quand » relie les deux propositions : c'est une subordination. La proposition « les pêcheurs préparent leurs filets » est la principale ; « quand la nuit tombe » est la subordonnée."
+          ],
+          "attention": "Méthode et pièges fréquents : compte les verbes conjugués, pas tous les verbes. Un infinitif ne forme pas une proposition. Ne confonds pas « que » pronom relatif (après un nom : « le film que j'aime ») et « que » conjonction (après un verbe : « je sais qu'il viendra »). Enfin, une subordonnée ne peut pas rester seule : « Quand il pleut. » est incomplète."
+        }
+      ],
+      "schema_ids": [
+        "5e-fr-09-complexe"
+      ]
+    },
+    {
+      "titre": "Juxtaposition et coordination",
+      "introduction": [
+        "Deux propositions peuvent être reliées sans mot de liaison, ou à l'aide d'un petit mot qui les place sur le même plan. Dans les deux cas, elles restent indépendantes l'une de l'autre."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "La juxtaposition",
+          "contenu": [
+            "Deux propositions sont **juxtaposées** quand elles sont simplement séparées par un **signe de ponctuation** : virgule, point-virgule ou deux-points. Aucun mot ne les relie : « Le ciel s'assombrit, le vent se lève. » Chaque proposition pourrait former une phrase seule. La juxtaposition donne un rythme rapide et sert à décrire des événements qui se suivent.",
+            "Les deux-points ajoutent un lien logique : « Il ne sortit pas : il pleuvait. » (explication). Le point-virgule marque une pause plus forte : « Le marché ouvre à six heures ; les premières vendeuses arrivent à l'aube. » On peut juxtaposer plus de deux propositions : « Il arriva, vit la foule, s'arrêta. »"
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "La coordination",
+          "contenu": [
+            "Deux propositions sont **coordonnées** quand elles sont reliées par une **conjonction de coordination** : **mais, ou, et, donc, or, ni, car** (« mais où est donc Ornicar ? »). On peut aussi les relier par un adverbe de liaison : puis, ensuite, cependant, pourtant, alors : « Le vent se lève et la pluie tombe. »",
+            "Chaque conjonction exprime un rapport précis : **et** ajoute, **mais** oppose, **ou** propose un choix, **donc** exprime la conséquence, **car** exprime la cause. Les propositions coordonnées sont sur le même plan : aucune ne dépend de l'autre. On met en général une virgule avant « mais », « car » et « donc »."
+          ],
+          "tableau": {
+            "titre": "Les conjonctions de coordination",
+            "headers": [
+              "Conjonction",
+              "Rapport",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "et",
+                "Addition",
+                "Il pleut et le vent souffle."
+              ],
+              [
+                "mais",
+                "Opposition",
+                "Il pleut, mais il fait chaud."
+              ],
+              [
+                "car",
+                "Cause",
+                "Il reste, car il pleut."
+              ],
+              [
+                "donc",
+                "Conséquence",
+                "Il pleut, donc il reste."
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "La subordination",
+      "introduction": [
+        "Dans une subordination, une proposition dépend d'une autre : elle ne peut pas exister seule. La proposition qui porte la phrase s'appelle la principale ; celle qui en dépend est la subordonnée."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Les trois subordonnées",
+          "contenu": [
+            "La **proposition subordonnée relative** est introduite par un **pronom relatif** (qui, que, dont, où) et **complète un nom** appelé antécédent : « Le livre **que tu lis** est passionnant. » La **proposition subordonnée complétive** est introduite par la conjonction « **que** » après un verbe et complète ce verbe : « Je souhaite **que tu réussisses**. » La **proposition subordonnée circonstancielle** est introduite par une conjonction (quand, parce que, si, bien que...) et exprime le temps, la cause, le but, la condition : « **Quand il pleut**, la terre verdit. »",
+            "Ces trois types se distinguent par leur **fonction** : la relative complète un nom, la complétive complète un verbe (elle est COD le plus souvent), la circonstancielle complète toute la proposition principale et peut être déplacée ou supprimée. « Elle sait que tu es venu » : sans la complétive, le verbe « sait » reste incomplet."
+          ],
+          "tableau": {
+            "titre": "Les subordonnées",
+            "headers": [
+              "Type",
+              "Mot introducteur",
+              "Rôle et exemple"
+            ],
+            "rows": [
+              [
+                "Relative",
+                "Pronom relatif (qui, que, dont, où)",
+                "Complète un nom : le livre « que tu lis »"
+              ],
+              [
+                "Complétive",
+                "Conjonction « que »",
+                "Complète un verbe : je souhaite « que tu réussisses »"
+              ],
+              [
+                "Circonstancielle",
+                "Conjonction (quand, parce que, si)",
+                "Temps, cause, but, condition : « Quand il pleut », la terre verdit"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "3.2",
+          "titre": "Distinguer « que » relatif et « que » conjonction",
+          "contenu": [
+            "Le mot « que » a deux emplois. S'il suit un **nom** (son antécédent) et le reprend, c'est un **pronom relatif** : « le film **que** j'aime » (que = le film). S'il suit un **verbe** et ne reprend rien, c'est une **conjonction** : « je sais **qu'**il viendra ». Le test consiste à chercher ce que « que » remplace : si l'on peut le remplacer par « lequel », c'est un relatif.",
+            "Exemple : « La mangue que tu as cueillie est mûre » : que = la mangue, c'est un pronom relatif, et la subordonnée est relative. « Je pense qu'elle est mûre » : « qu' » ne remplace rien, il suit le verbe « pense » ; c'est une conjonction et la subordonnée est complétive."
+          ],
+          "methode": {
+            "titre": "Analyser une phrase complexe",
+            "etapes": [
+              "Souligner tous les verbes conjugués et les compter.",
+              "Repérer les mots ou signes qui relient les propositions.",
+              "Si c’est une subordination, repérer le mot subordonnant et la principale.",
+              "Nommer la subordonnée : relative, complétive ou circonstancielle."
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Simple ou complexe ?",
+      "enonce": "Compte les verbes conjugués et dis si la phrase est simple ou complexe : a) Les pêcheurs rentrent au port. b) Les pêcheurs rentrent et les enfants courent. c) Je veux partir. d) Je crois qu'il viendra.",
+      "corrige_etapes": [
+        "a) Un verbe (rentrent) : phrase simple.",
+        "b) Deux verbes (rentrent, courent) : phrase complexe ; c) un seul verbe conjugué (veux), « partir » est un infinitif : phrase simple.",
+        "d) Deux verbes conjugués (crois, viendra) : phrase complexe."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Juxtaposition ou coordination ?",
+      "enonce": "Dis comment les propositions sont reliées : a) Le soleil se lève, les oiseaux chantent. b) Il pleut mais nous sortons. c) Il ne sortit pas : il pleuvait.",
+      "corrige_etapes": [
+        "a) Juxtaposition : une virgule sépare les deux propositions.",
+        "b) Coordination : la conjonction « mais » exprime l'opposition.",
+        "c) Juxtaposition : les deux-points relient les propositions et marquent l'explication."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Nommer la subordonnée",
+      "enonce": "Nomme la subordonnée en gras : a) Le livre **que tu lis** est passionnant. b) Je souhaite **que tu réussisses**. c) **Quand il pleut**, la terre verdit.",
+      "corrige_etapes": [
+        "a) Subordonnée relative : « que » reprend « le livre » et complète ce nom.",
+        "b) Subordonnée complétive : « que » suit le verbe « souhaite » et le complète.",
+        "c) Subordonnée circonstancielle de temps : « quand » exprime le moment."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Que relatif ou conjonction ?",
+      "enonce": "Dis si « que » est relatif ou conjonction : a) La mangue que tu as cueillie est mûre. b) Je pense que tu as raison. c) Le thé que j'ai bu était sucré. d) Il faut que nous partions.",
+      "corrige_etapes": [
+        "a) Pronom relatif : « que » reprend « la mangue ».",
+        "b) Conjonction : « que » suit le verbe « pense » et ne reprend aucun nom.",
+        "c) Pronom relatif (que = le thé) ; d) conjonction : « que » suit « il faut », la subordonnée est complétive."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Construire des phrases complexes",
+      "enonce": "Relie les deux phrases de trois manières différentes : juxtaposition, coordination, subordination. « Le marché ouvre. Les vendeuses arrivent. »",
+      "corrige_etapes": [
+        "Juxtaposition : « Le marché ouvre, les vendeuses arrivent. »",
+        "Coordination : « Le marché ouvre et les vendeuses arrivent. »",
+        "Subordination : « Quand le marché ouvre, les vendeuses arrivent. » (circonstancielle de temps)"
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Analyser un texte",
+      "enonce": "Texte : « Quand la nuit tombe à Saint-Louis, les pêcheurs préparent les filets qu'ils jetteront à l'aube, car le poisson abonde à cette heure. » 1) Combien de verbes conjugués ? 2) La phrase est-elle simple ou complexe ? 3) Relève chaque subordonnée et nomme-la. 4) Quelle conjonction de coordination relève-t-on ?",
+      "corrige_etapes": [
+        "1) Verbes conjugués : tombe, préparent, jetteront, abonde : quatre.",
+        "2) Phrase complexe : plusieurs propositions.",
+        "3) « Quand la nuit tombe » : circonstancielle de temps ; « qu'ils jetteront à l'aube » : relative (qu' = les filets).",
+        "4) « car » : conjonction de coordination exprimant la cause, qui introduit la proposition « le poisson abonde à cette heure »."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Une phrase simple contient :",
+      "options": [
+        "Un seul verbe conjugué",
+        "Deux verbes conjugués",
+        "Aucun verbe",
+        "Trois propositions"
+      ],
+      "correctIndex": 0,
+      "explanation": "C'est le critère de base."
+    },
+    {
+      "question": "Une phrase complexe contient :",
+      "options": [
+        "Au moins deux verbes conjugués",
+        "Un seul verbe",
+        "Seulement des noms",
+        "Un adjectif"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle compte plusieurs propositions."
+    },
+    {
+      "question": "Les infinitifs :",
+      "options": [
+        "Ne comptent pas comme verbes conjugués",
+        "Comptent toujours",
+        "Sont des noms",
+        "Sont des adverbes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Seuls les verbes conjugués forment des propositions."
+    },
+    {
+      "question": "La juxtaposition relie par :",
+      "options": [
+        "Un signe de ponctuation",
+        "Une conjonction de coordination",
+        "Un pronom relatif",
+        "Une préposition"
+      ],
+      "correctIndex": 0,
+      "explanation": "Virgule, point-virgule ou deux-points."
+    },
+    {
+      "question": "« Mais » est :",
+      "options": [
+        "Une conjonction de coordination",
+        "Un pronom relatif",
+        "Un déterminant",
+        "Un verbe"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle exprime l'opposition."
+    },
+    {
+      "question": "« Car » exprime :",
+      "options": [
+        "La cause",
+        "L'opposition",
+        "Le choix",
+        "La conséquence"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle justifie."
+    },
+    {
+      "question": "La relative complète :",
+      "options": [
+        "Un nom",
+        "Un verbe",
+        "Un adverbe",
+        "Un adjectif"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle précise son antécédent."
+    },
+    {
+      "question": "La complétive est introduite par :",
+      "options": [
+        "La conjonction « que »",
+        "Un pronom relatif",
+        "Une préposition",
+        "Un adjectif"
+      ],
+      "correctIndex": 0,
+      "explanation": "Après un verbe : je souhaite que..."
+    },
+    {
+      "question": "« Quand il pleut » est :",
+      "options": [
+        "Une subordonnée circonstancielle de temps",
+        "Une relative",
+        "Une complétive",
+        "Une principale"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle exprime le moment."
+    },
+    {
+      "question": "Dans « le film que j'aime », « que » est :",
+      "options": [
+        "Un pronom relatif",
+        "Une conjonction",
+        "Un adverbe",
+        "Un verbe"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il reprend « le film »."
+    },
+    {
+      "question": "Une subordonnée peut-elle former une phrase seule ?",
+      "options": [
+        "Non, elle dépend d'une principale",
+        "Oui toujours",
+        "Oui si elle est longue",
+        "Oui avec une virgule"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle est incomplète seule."
+    }
+  ],
+  "fiche_memo": [
+    "Phrase simple : un verbe conjugué ; phrase complexe : au moins deux.",
+    "Juxtaposition : ponctuation ; coordination : mais, ou, et, donc, or, ni, car.",
+    "Subordination : principale plus subordonnée introduite par un mot subordonnant.",
+    "Relative : pronom relatif, complète un nom.",
+    "Complétive : « que », complète un verbe ; circonstancielle : temps, cause, but, condition.",
+    "« Que » après un nom = relatif ; « que » après un verbe = conjonction."
+  ],
+  "lexique": [
+    {
+      "terme": "Proposition",
+      "definition": "Groupe de mots organisé autour d’un verbe conjugué."
+    },
+    {
+      "terme": "Juxtaposition",
+      "definition": "Liaison de deux propositions par un signe de ponctuation."
+    },
+    {
+      "terme": "Coordination",
+      "definition": "Liaison par une conjonction de coordination."
+    },
+    {
+      "terme": "Subordination",
+      "definition": "Liaison qui rend une proposition dépendante d’une autre."
+    },
+    {
+      "terme": "Proposition principale",
+      "definition": "Proposition dont dépend une subordonnée."
+    },
+    {
+      "terme": "Antécédent",
+      "definition": "Nom repris par un pronom relatif."
+    },
+    {
+      "terme": "Pronom relatif",
+      "definition": "Pronom qui relie une subordonnée à son antécédent."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Méthode",
+      "front": "Comment savoir si la phrase est complexe ?",
+      "back": "Compter les verbes conjugués : deux ou plus."
+    },
+    {
+      "tag": "Définition",
+      "front": "Juxtaposition ?",
+      "back": "Propositions séparées par un signe de ponctuation."
+    },
+    {
+      "tag": "Liste",
+      "front": "Conjonctions de coordination ?",
+      "back": "Mais, ou, et, donc, or, ni, car."
+    },
+    {
+      "tag": "Définition",
+      "front": "Relative ?",
+      "back": "Subordonnée introduite par un pronom relatif, qui complète un nom."
+    },
+    {
+      "tag": "Définition",
+      "front": "Complétive ?",
+      "back": "Subordonnée introduite par « que » après un verbe."
+    },
+    {
+      "tag": "Distinction",
+      "front": "Que relatif ou conjonction ?",
+      "back": "Après un nom : relatif ; après un verbe : conjonction."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Langue",
+  "resume_court": "Compter les verbes conjugués pour distinguer phrase simple et phrase complexe, reconnaître la juxtaposition, la coordination et la subordination, et distinguer les propositions subordonnées relatives, complétives et circonstancielles.",
+  "schemas": [
+    {
+      "id": "5e-fr-09-complexe",
+      "titre": "Phrase simple, phrase complexe et subordonnées",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Phrase simple (un verbe conjugué) et phrase complexe : juxtaposition, coordination, subordination (relative, complétive, circonstancielle)\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Compter les verbes pour analyser la phrase</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"70\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"127\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Phrase simple</text><text x=\"127\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">1 verbe conjugué</text><text x=\"127\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Les élèves préparent la fête.</text>\n  <rect x=\"255\" y=\"40\" width=\"445\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"477\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Phrase complexe : 2 verbes conjugués ou plus</text><text x=\"477\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">plusieurs propositions reliées de trois façons</text><text x=\"477\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">juxtaposition · coordination · subordination</text>\n  <rect x=\"20\" y=\"128\" width=\"215\" height=\"80\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"127\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Juxtaposition</text><text x=\"127\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">virgule, point-virgule,</text><text x=\"127\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">deux-points</text><text x=\"127\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Le ciel s’assombrit, le vent se lève.</text>\n  <rect x=\"255\" y=\"128\" width=\"215\" height=\"80\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"362\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Coordination</text><text x=\"362\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">mais, ou, et, donc, or, ni, car</text><text x=\"362\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Le vent se lève et la pluie tombe.</text>\n  <rect x=\"490\" y=\"128\" width=\"210\" height=\"80\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"595\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Subordination</text><text x=\"595\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">proposition principale +</text><text x=\"595\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">subordonnée introduite</text><text x=\"595\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">par un mot subordonnant</text>\n  <rect x=\"20\" y=\"226\" width=\"215\" height=\"84\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"127\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Relative</text><text x=\"127\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">qui, que, dont, où</text><text x=\"127\" y=\"288\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Le livre que tu lis</text><text x=\"127\" y=\"302\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">complète un nom</text>\n  <rect x=\"255\" y=\"226\" width=\"215\" height=\"84\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"362\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Complétive</text><text x=\"362\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">conjonction « que »</text><text x=\"362\" y=\"288\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Je souhaite que tu réussisses</text><text x=\"362\" y=\"302\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">complète un verbe</text>\n  <rect x=\"490\" y=\"226\" width=\"210\" height=\"84\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"595\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Circonstancielle</text><text x=\"595\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">quand, parce que, si</text><text x=\"595\" y=\"288\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Quand il pleut, la terre verdit</text><text x=\"595\" y=\"302\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">temps, cause, but, condition</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Un seul verbe conjugué : phrase simple ; au moins deux : phrase complexe."
+        },
+        {
+          "num": 2,
+          "label": "Trois liens possibles : juxtaposition, coordination, subordination."
+        },
+        {
+          "num": 3,
+          "label": "Trois subordonnées : relative (complète un nom), complétive (complète un verbe), circonstancielle."
+        }
+      ]
+    }
+  ]
+}
