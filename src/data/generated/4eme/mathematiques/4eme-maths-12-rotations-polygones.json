@@ -1,0 +1,514 @@
+{
+  "id": "4eme-maths-12-rotations-polygones",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "mathematiques",
+  "numero_chapitre": 12,
+  "titre_chapitre": "Rotations et polygones réguliers",
+  "duree_heures": 6,
+  "objectifs_pedagogiques": [
+    "Construire l’image d’un point et d’une figure par une rotation de centre, d’angle et de sens donnés.",
+    "Utiliser les propriétés de conservation de la rotation.",
+    "Reconnaître un polygone régulier et calculer son angle au centre et son angle au sommet.",
+    "Construire au compas et au rapporteur un hexagone, un triangle équilatéral, un carré et un octogone réguliers."
+  ],
+  "prerequis": [
+    "Utiliser le compas et le rapporteur pour tracer un cercle et mesurer un angle.",
+    "Somme des angles d’un triangle ($180°$) et propriétés du triangle isocèle.",
+    "Triangle équilatéral et carré."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Dans un triangle isocèle en $O$ dont l’angle au sommet vaut $60°$, chaque angle à la base vaut :",
+      "options": [
+        "$30°$",
+        "$45°$",
+        "$60°$",
+        "$120°$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$(180° - 60°) \\div 2 = 60°$ : le triangle est équilatéral."
+    },
+    {
+      "question": "Quelle est la somme des angles d’un triangle ?",
+      "options": [
+        "$90°$",
+        "$180°$",
+        "$270°$",
+        "$360°$"
+      ],
+      "correctIndex": 1,
+      "explanation": "La somme des angles d’un triangle vaut $180°$."
+    },
+    {
+      "question": "Un tour complet autour d’un point représente :",
+      "options": [
+        "$90°$",
+        "$180°$",
+        "$360°$",
+        "$720°$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Un tour complet vaut $360°$."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "La rotation dans le plan",
+      "introduction": [
+        "L'aiguille des minutes de l'horloge d'une salle de classe de Dakar décrit des rotations : en quinze minutes, elle tourne d'un quart de tour autour de son axe, sans que sa longueur change. La rotation est la transformation qui modélise ce mouvement, et elle sert aussi à décrire les figures régulières."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Définir une rotation",
+          "contenu": [
+            "Une **rotation** est définie par un **centre** $O$, un **angle** $\\alpha$ et un **sens**. Le sens **direct** est le sens contraire des aiguilles d'une montre ; le sens **indirect** (ou horaire) est celui des aiguilles d'une montre.",
+            "L'image d'un point $M$ différent de $O$ est le point $M'$ tel que $OM' = OM$ et $\\widehat{MOM'} = \\alpha$, dans le sens indiqué. Le centre $O$ est sa propre image. Le triangle $OMM'$ est isocèle en $O$."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Ce que la rotation conserve",
+          "contenu": [
+            "Comme la translation, la rotation est un déplacement sans déformation : elle conserve les longueurs, les angles, l'alignement, les aires et les milieux. L'image d'un segment est un segment de même longueur ; l'image d'un cercle est un cercle de même rayon.",
+            "Exemple : le segment $[AB]$ mesure $4$ cm. Son image $[A'B']$ par une rotation de $60°$ mesure encore $4$ cm. Si $I$ est le milieu de $[AB]$, alors son image $I'$ est le milieu de $[A'B']$. Seule la direction du segment change."
+          ]
+        },
+        {
+          "numero": "1.3",
+          "titre": "Construire l’image d’un point",
+          "contenu": [
+            "Pour tourner un point $M$ de $90°$ dans le sens direct autour de $O$, on trace $[OM]$, puis on mesure un angle droit en $O$ dans le sens contraire des aiguilles d'une montre. On reporte ensuite la longueur $OM$ au compas sur cette demi-droite. Pour une figure, on tourne chacun de ses sommets.",
+            "Cas particulier : une rotation de $180°$ (un demi-tour) est la symétrie centrale de centre $O$, car $O$ est alors le milieu de $[MM']$. Une rotation de $360°$ ramène chaque point à sa place : c'est l'identité. Plus généralement, deux rotations de même centre se composent en additionnant leurs angles : $90°$ puis $90°$ donne $180°$."
+          ],
+          "methode": {
+            "titre": "Construire l’image d’un point par une rotation",
+            "etapes": [
+              "On trace le segment [OM] qui relie le centre au point à tourner.",
+              "Avec le rapporteur centré en O, on trace la demi-droite qui fait l’angle donné avec [OM], dans le bon sens.",
+              "Avec le compas, on reporte la longueur OM sur cette demi-droite : on obtient M'.",
+              "On vérifie que OM' = OM et que l’angle MOM' a la bonne mesure."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Les polygones réguliers",
+      "introduction": [
+        "Les carreaux d'un carrelage, les alvéoles d'une ruche ou les rayons d'une roue forment souvent des polygones réguliers. Leur régularité vient d'une rotation : on retrouve la même figure en tournant autour du centre."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Définition et angle au centre",
+          "contenu": [
+            "Un **polygone régulier** a tous ses côtés de même longueur et tous ses angles égaux. Il est toujours inscrit dans un cercle de centre $O$. Les $n$ sommets partagent le cercle en $n$ arcs égaux, et l'**angle au centre** qui intercepte un côté vaut $\\frac{360°}{n}$.",
+            "Le schéma montre l'hexagone régulier ($n = 6$) : l'angle au centre vaut $\\frac{360°}{6} = 60°$. Si l'on tourne l'hexagone de $60°$ autour de $O$, il revient exactement sur lui-même : chaque sommet prend la place du suivant."
+          ],
+          "formules": [
+            "\\text{angle au centre} = \\frac{360°}{n}"
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Angle au centre et angle au sommet",
+          "contenu": [
+            "Soit $AB$ un côté du polygone. Le triangle $OAB$ est isocèle en $O$, et son angle au sommet vaut $\\frac{360°}{n}$. Chaque angle à la base vaut donc $\\frac{180° - 360°/n}{2}$. L'angle du polygone en $A$ est formé de deux angles à la base : il vaut $180° - \\frac{360°}{n}$."
+          ],
+          "tableau": {
+            "titre": "Polygones réguliers usuels",
+            "headers": [
+              "Polygone régulier",
+              "Côtés $n$",
+              "Angle au centre",
+              "Angle au sommet"
+            ],
+            "rows": [
+              [
+                "Triangle équilatéral",
+                "$3$",
+                "$120°$",
+                "$60°$"
+              ],
+              [
+                "Carré",
+                "$4$",
+                "$90°$",
+                "$90°$"
+              ],
+              [
+                "Pentagone",
+                "$5$",
+                "$72°$",
+                "$108°$"
+              ],
+              [
+                "Hexagone",
+                "$6$",
+                "$60°$",
+                "$120°$"
+              ],
+              [
+                "Octogone",
+                "$8$",
+                "$45°$",
+                "$135°$"
+              ],
+              [
+                "Décagone",
+                "$10$",
+                "$36°$",
+                "$144°$"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.3",
+          "titre": "Polygones réguliers et rotations",
+          "contenu": [
+            "Un polygone régulier à $n$ côtés est invariant par la rotation de centre $O$ et d'angle $\\frac{360°}{n}$ : l'image de chaque sommet est le sommet suivant, donc l'image de chaque côté est le côté suivant. Cela explique que tous les côtés ont la même longueur, car la rotation conserve les longueurs.",
+            "Par exemple, le carré est invariant par la rotation d'angle $90°$ : en le faisant tourner d'un quart de tour autour de son centre, on le superpose à lui-même. Le triangle équilatéral l'est pour $120°$, et l'hexagone pour $60°$. En revanche, un rectangle qui n'est pas un carré n'est invariant que par le demi-tour, car il n'est pas régulier."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "4e-maths-12-hexagone"
+      ]
+    },
+    {
+      "titre": "Construire des polygones réguliers",
+      "introduction": [
+        "Tracer un polygone régulier au compas et au rapporteur revient à reporter, autour du centre, des angles égaux de $\\frac{360°}{n}$, puis à relier les points obtenus."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "L’hexagone régulier au compas",
+          "contenu": [
+            "Dans l'hexagone régulier, l'angle au centre vaut $60°$ et $OA = OB$ : le triangle $OAB$ est isocèle avec un angle de $60°$ au sommet, donc équilatéral. Le **côté de l'hexagone est égal au rayon** du cercle : $AB = OA = R$.",
+            "Pour le construire, on trace un cercle de rayon $R$, on place un point $A$ sur ce cercle, puis on reporte six fois le rayon avec le compas, sans changer son écartement. Si $R = 5$ cm, chaque côté mesure $5$ cm et le périmètre vaut $6 \\times 5 = 30$ cm."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Triangle équilatéral, carré et octogone",
+          "contenu": [
+            "En gardant un sommet de l'hexagone sur deux, on obtient un **triangle équilatéral** inscrit dans le cercle (angle au centre de $120°$). Avec deux diamètres perpendiculaires, on obtient les sommets d'un **carré** (angle au centre de $90°$).",
+            "Pour l'**octogone régulier**, on part du carré, puis on trace les bissectrices des quatre angles droits au centre : on obtient huit demi-droites qui font $45°$ entre elles. Leurs points d'intersection avec le cercle sont les huit sommets."
+          ]
+        },
+        {
+          "numero": "3.3",
+          "titre": "Applications et pièges",
+          "contenu": [
+            "Un artisan de Thiès tisse un panier dont le fond est un hexagone régulier de $8$ cm de côté. Le cercle qui passe par les sommets a un rayon de $8$ cm, et le contour du fond mesure $6 \\times 8 = 48$ cm. Pour un fond octogonal de même côté, le contour vaudrait $8 \\times 8 = 64$ cm."
+          ],
+          "attention": "Méthode et pièges fréquents : l'angle au centre ($\\frac{360°}{n}$) n'est pas l'angle du polygone au sommet ($180° - \\frac{360°}{n}$). Pour une rotation, précise toujours le centre, l'angle et le **sens**, car une rotation de $90°$ dans un sens ne donne pas le même point que dans l'autre. Enfin, « le côté égale le rayon » est vrai pour l'hexagone seulement, pas pour le carré ou l'octogone."
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Angles au centre",
+      "enonce": "Calculer l'angle au centre et l'angle au sommet d'un polygone régulier de : a) $10$ côtés ; b) $12$ côtés ; c) $9$ côtés. d) Quel polygone régulier a un angle au centre de $45°$ ?",
+      "corrige_etapes": [
+        "a) Pour $n = 10$ : angle au centre $\\frac{360°}{10} = 36°$ ; angle au sommet $180° - 36° = 144°$.",
+        "b) Pour $n = 12$ : angle au centre $\\frac{360°}{12} = 30°$ ; angle au sommet $180° - 30° = 150°$.",
+        "c) Pour $n = 9$ : angle au centre $\\frac{360°}{9} = 40°$ ; angle au sommet $180° - 40° = 140°$.",
+        "d) $\\frac{360°}{n} = 45°$ donne $n = \\frac{360}{45} = 8$ : c'est l'octogone régulier."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Rotation d’un segment et d’un triangle",
+      "enonce": "Le segment $[AB]$ mesure $4$ cm. Son image $[A'B']$ par une rotation de centre $O$ et d'angle $60°$ est tracée. $I$ est le milieu de $[AB]$. 1) Combien mesure $A'B'$ ? 2) Que dit-on de $I'$, image de $I$ ? 3) Un triangle $ABC$ a une aire de $12$ cm$^2$ et un angle $\\widehat{A}$ de $50°$ : donner l'aire et l'angle en $A'$ du triangle image.",
+      "corrige_etapes": [
+        "1) La rotation conserve les longueurs : $A'B' = AB = 4$ cm.",
+        "2) La rotation conserve les milieux : $I'$ est le milieu de $[A'B']$, donc $A'I' = 2$ cm.",
+        "3) La rotation conserve les aires et les angles : le triangle image $A'B'C'$ a une aire de $12$ cm$^2$ et $\\widehat{A'} = 50°$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Un hexagone régulier de rayon 5 cm",
+      "enonce": "$ABCDEF$ est un hexagone régulier inscrit dans un cercle de centre $O$ et de rayon $5$ cm. 1) Calculer l'angle $\\widehat{AOB}$. 2) Quelle est la nature du triangle $OAB$ ? 3) Calculer $AB$ et le périmètre de l'hexagone. 4) Calculer l'angle $\\widehat{ABC}$.",
+      "corrige_etapes": [
+        "1) L'angle au centre vaut $\\frac{360°}{6} = 60°$.",
+        "2) $OA = OB$ car ce sont des rayons, donc $OAB$ est isocèle en $O$ ; ses angles à la base valent $\\frac{180° - 60°}{2} = 60°$. Le triangle $OAB$ est équilatéral.",
+        "3) $AB = OA = 5$ cm, et le périmètre vaut $6 \\times 5 = 30$ cm.",
+        "4) L'angle de l'hexagone en $B$ vaut $180° - 60° = 120°$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Un panier octogonal à Thiès",
+      "enonce": "Une artisane de Thiès veut tracer le fond octogonal d'un panier, inscrit dans un cercle de centre $O$. 1) Calculer l'angle au centre de l'octogone régulier. 2) Expliquer comment le construire à partir d'un carré inscrit. 3) Calculer l'angle au sommet. 4) Si chaque côté mesure $6$ cm, quel est le périmètre ? Si le ruban de bordure coûte $250$ FCFA le mètre, quel est le prix pour un seul tour ?",
+      "corrige_etapes": [
+        "1) $\\frac{360°}{8} = 45°$.",
+        "2) On trace deux diamètres perpendiculaires : leurs extrémités sont les sommets d'un carré. On trace ensuite les bissectrices des quatre angles droits au centre ; les huit demi-droites font $45°$ entre elles et coupent le cercle aux huit sommets.",
+        "3) L'angle au sommet vaut $180° - 45° = 135°$.",
+        "4) Le périmètre vaut $8 \\times 6 = 48$ cm, soit $0{,}48$ m. Le ruban coûte $0{,}48 \\times 250 = 120$ FCFA."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Une aiguille qui tourne",
+      "enonce": "L'aiguille des minutes d'une horloge de salle de classe de Dakar mesure $6$ cm. Elle est fixée en $O$. À $2$ h $00$, son extrémité est en $M$. 1) De quel angle l'aiguille tourne-t-elle en $15$ minutes, dans quel sens ? 2) $M'$ est la position de l'extrémité à $2$ h $15$ : calculer $OM'$ et préciser la nature du triangle $OMM'$. 3) Quelle est la position de l'extrémité à $2$ h $30$ par rapport à $M$ et à $O$ ?",
+      "corrige_etapes": [
+        "1) En une heure, l'aiguille fait un tour complet, soit $360°$. En $15$ minutes, c'est un quart d'heure : $360° \\div 4 = 90°$. Elle tourne dans le sens des aiguilles d'une montre (sens indirect).",
+        "2) La rotation conserve la distance au centre : $OM' = OM = 6$ cm. Le triangle $OMM'$ est isocèle en $O$ avec un angle droit en $O$ : il est rectangle isocèle.",
+        "3) En $30$ minutes, l'aiguille tourne de $180°$. L'extrémité $M''$ est alors le symétrique de $M$ par rapport à $O$ : $O$ est le milieu de $[MM'']$ et $MM'' = 12$ cm."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Problème : hexagone et rotations",
+      "enonce": "Soit $ABCDEF$ un hexagone régulier inscrit dans un cercle de centre $O$ et de rayon $6$ cm, les sommets étant nommés dans le sens direct. 1) Montrer que $OAB$ est équilatéral et en déduire $AB$. 2) Calculer le périmètre de l'hexagone. 3) Donner l'image de $A$ par la rotation de centre $O$ et d'angle $60°$ dans le sens direct, puis l'image de $A$ par la rotation de centre $O$ et d'angle $120°$ dans le même sens. 4) Quelle est l'image du triangle $OAB$ par la rotation de centre $O$ et d'angle $120°$ ? En déduire que $CD = 6$ cm.",
+      "corrige_etapes": [
+        "1) L'angle au centre vaut $\\frac{360°}{6} = 60°$. Comme $OA = OB = 6$ cm, le triangle $OAB$ est isocèle en $O$ avec deux angles à la base de $\\frac{180° - 60°}{2} = 60°$ : il est équilatéral, donc $AB = 6$ cm.",
+        "2) Les six côtés sont égaux : le périmètre vaut $6 \\times 6 = 36$ cm.",
+        "3) Une rotation de $60°$ amène chaque sommet sur le suivant : l'image de $A$ est $B$. Une rotation de $120°$ en fait deux fois autant : l'image de $A$ est $C$, car $A \\to B \\to C$.",
+        "4) La rotation de $120°$ envoie $A$ sur $C$, $B$ sur $D$ et laisse $O$ fixe : l'image de $OAB$ est $OCD$. La rotation conserve les longueurs, donc $CD = AB = 6$ cm, et $OCD$ est lui aussi équilatéral."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "La rotation de centre $O$ envoie $M$ sur $M'$ : on a toujours :",
+      "options": [
+        "$OM = MM'$",
+        "$OM' = OM$",
+        "$OM' = 2\\,OM$",
+        "$M' = O$"
+      ],
+      "correctIndex": 1,
+      "explanation": "La rotation conserve la distance au centre : $OM' = OM$."
+    },
+    {
+      "question": "Le sens direct est :",
+      "options": [
+        "le sens des aiguilles d’une montre",
+        "le sens contraire des aiguilles d’une montre",
+        "toujours vers la droite",
+        "toujours vers le haut"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le sens direct est le sens contraire des aiguilles d’une montre."
+    },
+    {
+      "question": "Une rotation conserve :",
+      "options": [
+        "seulement les angles",
+        "les longueurs, les angles et les aires",
+        "seulement les aires",
+        "rien"
+      ],
+      "correctIndex": 1,
+      "explanation": "Longueurs, angles, alignement, aires et milieux sont conservés."
+    },
+    {
+      "question": "L'angle au centre d'un polygone régulier à $n$ côtés vaut :",
+      "options": [
+        "$180° \\div n$",
+        "$360° \\div n$",
+        "$360° \\times n$",
+        "$90° \\div n$"
+      ],
+      "correctIndex": 1,
+      "explanation": "On partage le tour complet de $360°$ en $n$ angles égaux."
+    },
+    {
+      "question": "L'angle au centre d'un pentagone régulier vaut :",
+      "options": [
+        "$60°$",
+        "$72°$",
+        "$90°$",
+        "$108°$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$360° \\div 5 = 72°$."
+    },
+    {
+      "question": "Dans un hexagone régulier inscrit dans un cercle de rayon $5$ cm, un côté mesure :",
+      "options": [
+        "$2{,}5$ cm",
+        "$5$ cm",
+        "$10$ cm",
+        "$30$ cm"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le triangle $OAB$ est équilatéral : $AB = OA = 5$ cm."
+    },
+    {
+      "question": "L'angle au sommet d'un hexagone régulier vaut :",
+      "options": [
+        "$60°$",
+        "$90°$",
+        "$120°$",
+        "$135°$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$180° - 60° = 120°$."
+    },
+    {
+      "question": "Le segment $[AB]$ de $7$ cm tourne de $30°$ : son image mesure :",
+      "options": [
+        "$3{,}5$ cm",
+        "$7$ cm",
+        "$14$ cm",
+        "$37$ cm"
+      ],
+      "correctIndex": 1,
+      "explanation": "La rotation conserve les longueurs."
+    },
+    {
+      "question": "Quel polygone régulier a un angle au centre de $90°$ ?",
+      "options": [
+        "le triangle équilatéral",
+        "le carré",
+        "l’hexagone",
+        "l’octogone"
+      ],
+      "correctIndex": 1,
+      "explanation": "$360° \\div 4 = 90°$ : c’est le carré."
+    },
+    {
+      "question": "Pour construire un octogone régulier, on trace des demi-droites qui font entre elles :",
+      "options": [
+        "$30°$",
+        "$45°$",
+        "$60°$",
+        "$90°$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$360° \\div 8 = 45°$."
+    },
+    {
+      "question": "Une rotation de $180°$ de centre $O$ envoie $M$ sur un point $M'$ tel que :",
+      "options": [
+        "$M' = M$",
+        "$O$ est le milieu de $[MM']$",
+        "$M'$ est le milieu de $[OM]$",
+        "$OM' = 2\\,OM$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un demi-tour autour de $O$ place $M'$ de l’autre côté de $O$, à la même distance."
+    }
+  ],
+  "fiche_memo": [
+    "Rotation de centre $O$ et d'angle $\\alpha$ : $OM' = OM$ et $\\widehat{MOM'} = \\alpha$, dans le sens indiqué.",
+    "La rotation conserve les longueurs, les angles, l’alignement, les aires et les milieux.",
+    "Polygone régulier à $n$ côtés : angle au centre $\\frac{360°}{n}$ ; angle au sommet $180° - \\frac{360°}{n}$.",
+    "Hexagone régulier : le côté est égal au rayon du cercle circonscrit (triangles équilatéraux).",
+    "Octogone : on part du carré et on trace les bissectrices des angles droits au centre.",
+    "Le sens direct est le sens contraire des aiguilles d’une montre ; il faut toujours préciser le sens."
+  ],
+  "lexique": [
+    {
+      "terme": "Rotation",
+      "definition": "Transformation qui fait tourner tous les points du plan autour d’un centre, d’un même angle et dans le même sens."
+    },
+    {
+      "terme": "Centre de rotation",
+      "definition": "Point fixe autour duquel tourne la figure."
+    },
+    {
+      "terme": "Sens direct",
+      "definition": "Sens contraire des aiguilles d’une montre."
+    },
+    {
+      "terme": "Polygone régulier",
+      "definition": "Polygone dont tous les côtés sont égaux et tous les angles égaux."
+    },
+    {
+      "terme": "Angle au centre",
+      "definition": "Angle formé par deux rayons qui joignent le centre aux extrémités d’un côté."
+    },
+    {
+      "terme": "Cercle circonscrit",
+      "definition": "Cercle qui passe par tous les sommets d’un polygone."
+    },
+    {
+      "terme": "Bissectrice",
+      "definition": "Demi-droite qui partage un angle en deux angles égaux."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Que vérifie l’image M' de M par une rotation de centre O ?",
+      "back": "$OM' = OM$ et l'angle $\\widehat{MOM'}$ est égal à l'angle de la rotation, dans le sens indiqué."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Que conserve une rotation ?",
+      "back": "Les longueurs, les angles, l’alignement, les aires et les milieux."
+    },
+    {
+      "tag": "Formule",
+      "front": "Quel est l’angle au centre d’un polygone régulier à n côtés ?",
+      "back": "$\\frac{360°}{n}$."
+    },
+    {
+      "tag": "Formule",
+      "front": "Quel est l’angle au sommet d’un polygone régulier à n côtés ?",
+      "back": "$180° - \\frac{360°}{n}$."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Que vaut le côté d’un hexagone régulier ?",
+      "back": "Le rayon du cercle circonscrit."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment construire un octogone régulier ?",
+      "back": "On trace un carré inscrit, puis les bissectrices des angles au centre pour obtenir des angles de 45°."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Activités géométriques",
+  "resume_court": "Rotations et polygones réguliers en classe de quatrième : image d'un point et d'une figure par une rotation, propriétés de conservation, angle au centre 360° divisé par n, hexagone, triangle équilatéral, carré et octogone réguliers.",
+  "schemas": [
+    {
+      "id": "4e-maths-12-hexagone",
+      "titre": "Hexagone régulier inscrit dans un cercle",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Hexagone régulier ABCDEF inscrit dans un cercle de centre O : l'angle au centre vaut 60 degrés et le triangle OAB est équilatéral\" style=\"max-width:100%;height:auto\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">Hexagone régulier : angle au centre 360° ÷ 6 = 60°</text>\n  <circle cx=\"190\" cy=\"165\" r=\"105\" fill=\"none\" stroke=\"#0F172A\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/>\n  <polygon points=\"190,165 295.0,165.0 242.5,74.1\" fill=\"#FFEDD5\" stroke=\"none\"/>\n  <polygon points=\"295.0,165.0 242.5,74.1 137.5,74.1 85.0,165.0 137.5,255.9 242.5,255.9\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"3\"/>\n  <line x1=\"190\" y1=\"165\" x2=\"295.0\" y2=\"165.0\" stroke=\"#E85D3F\" stroke-width=\"2.5\"/>\n  <line x1=\"190\" y1=\"165\" x2=\"242.5\" y2=\"74.1\" stroke=\"#E85D3F\" stroke-width=\"2.5\"/>\n  <path d=\"M 224.0 165.0 A 34 34 0 0 0 207.0 135.6\" fill=\"none\" stroke=\"#10B981\" stroke-width=\"2.5\"/>\n  <circle cx=\"190\" cy=\"165\" r=\"3.5\" fill=\"#0F172A\"/>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">\n    <text x=\"174\" y=\"181\">O</text>\n    <text x=\"307.0\" y=\"170.0\">A</text><text x=\"246.0\" y=\"64.3\">B</text><text x=\"124.0\" y=\"64.3\">C</text><text x=\"63.0\" y=\"170.0\">D</text><text x=\"124.0\" y=\"275.7\">E</text><text x=\"246.0\" y=\"275.7\">F</text>\n    <text x=\"235.0\" y=\"139.0\" fill=\"#10B981\" font-size=\"12\">60°</text>\n  </g>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">\n    <text x=\"430\" y=\"70\" font-weight=\"700\">Hexagone régulier inscrit dans un cercle</text>\n    <text x=\"430\" y=\"92\">Six côtés égaux, six angles au centre de 60°.</text>\n    <text x=\"430\" y=\"132\" font-weight=\"700\" fill=\"#E85D3F\">OA = OB et angle AOB = 60°</text>\n    <text x=\"430\" y=\"152\">Le triangle OAB est isocèle avec un angle</text>\n    <text x=\"430\" y=\"170\">de 60° au sommet : il est équilatéral.</text>\n    <text x=\"430\" y=\"210\" font-weight=\"700\" fill=\"#3B82F6\">Donc AB = OA : le côté vaut le rayon.</text>\n    <text x=\"430\" y=\"236\" font-weight=\"700\" fill=\"#10B981\">Rotation de centre O et d'angle 60° :</text>\n    <text x=\"430\" y=\"254\" font-weight=\"700\" fill=\"#10B981\">A donne B, B donne C, etc.</text>\n  </g>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "L'angle au centre $\\widehat{AOB}$ vaut $\\frac{360°}{6} = 60°$ et $OA = OB$ : le triangle $OAB$ est équilatéral."
+        },
+        {
+          "num": 2,
+          "label": "Le côté $AB$ de l'hexagone est égal au rayon $OA$ du cercle circonscrit."
+        }
+      ]
+    }
+  ]
+}

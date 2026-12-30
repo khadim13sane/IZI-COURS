@@ -1,0 +1,490 @@
+{
+  "id": "4eme-maths-13-projection-orthogonale",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "mathematiques",
+  "numero_chapitre": 13,
+  "titre_chapitre": "Projection orthogonale dans le plan",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Construire le projeté orthogonal d’un point et d’un segment sur une droite.",
+    "Comparer la longueur d’un segment à celle de son projeté orthogonal.",
+    "Utiliser la conservation du milieu par projection orthogonale.",
+    "Utiliser la distance d’un point à une droite et le théorème de Pythagore dans des problèmes concrets."
+  ],
+  "prerequis": [
+    "Tracer une perpendiculaire à une droite avec l’équerre.",
+    "Théorème de Pythagore et théorème de la droite des milieux.",
+    "Rectangle et ses propriétés."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Deux droites perpendiculaires forment un angle de :",
+      "options": [
+        "$45°$",
+        "$90°$",
+        "$120°$",
+        "$180°$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Deux droites perpendiculaires se coupent à angle droit."
+    },
+    {
+      "question": "Dans un rectangle, les côtés opposés sont :",
+      "options": [
+        "parallèles et de même longueur",
+        "perpendiculaires",
+        "de longueurs différentes",
+        "sécants"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un rectangle est un parallélogramme : ses côtés opposés sont parallèles et égaux."
+    },
+    {
+      "question": "Dans un triangle rectangle, le côté le plus long est :",
+      "options": [
+        "un côté de l’angle droit",
+        "l’hypoténuse",
+        "la hauteur",
+        "toujours le plus petit"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’hypoténuse est le côté opposé à l’angle droit ; c’est le plus long."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Le projeté orthogonal d’un point",
+      "introduction": [
+        "À midi, le soleil est presque à la verticale et l'ombre d'un poteau se plaque sur le sol : chaque point du poteau est « écrasé » sur le sol selon la verticale. La projection orthogonale reproduit cette idée en géométrie : on laisse tomber chaque point sur une droite, à angle droit."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Définition",
+          "contenu": [
+            "Soit $(d)$ une droite et $M$ un point. Le **projeté orthogonal** de $M$ sur $(d)$ est le point $M'$ où la perpendiculaire à $(d)$ passant par $M$ coupe $(d)$. On dit aussi que $M'$ est le **pied de la perpendiculaire** abaissée de $M$ sur $(d)$.",
+            "Si $M$ appartient déjà à $(d)$, la perpendiculaire passe par $M$ et coupe $(d)$ en $M$ : le projeté de $M$ est $M$ lui-même, donc $M' = M$."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Construire un projeté orthogonal",
+          "contenu": [
+            "Pour construire le projeté d'un point, on place l'équerre contre la droite $(d)$, on la fait glisser jusqu'à ce que son second côté passe par $M$, puis on trace la perpendiculaire. Elle coupe $(d)$ au point cherché $M'$.",
+            "On peut aussi construire $M'$ au compas : on trace un arc de centre $M$ qui coupe $(d)$ en deux points $P$ et $Q$, puis on construit le milieu de $[PQ]$. Ce milieu est le projeté de $M$, car la médiatrice de $[PQ]$ passe par $M$ et est perpendiculaire à $(d)$. La méthode de l'équerre reste cependant la plus rapide."
+          ],
+          "methode": {
+            "titre": "Construire le projeté orthogonal de M sur (d)",
+            "etapes": [
+              "On pose un côté de l’angle droit de l’équerre sur la droite (d).",
+              "On glisse l’équerre le long de (d) jusqu’à ce que l’autre côté de l’angle droit passe par M.",
+              "On trace la perpendiculaire à (d) passant par M.",
+              "On nomme M' le point où elle coupe (d) et on marque l’angle droit."
+            ]
+          }
+        },
+        {
+          "numero": "1.3",
+          "titre": "Distance d’un point à une droite",
+          "contenu": [
+            "La longueur $MM'$ est la **distance du point $M$ à la droite $(d)$**. C'est la plus courte distance possible. En effet, si $N$ est un autre point de $(d)$, le triangle $MM'N$ est rectangle en $M'$ et, d'après Pythagore, $MN^2 = MM'^2 + M'N^2$. Donc $MN^2 \\ge MM'^2$, soit $MN \\ge MM'$.",
+            "Exemple : un poteau électrique $M$ est à $12$ m d'une route rectiligne $(d)$ de Kaolack. Un câble tendu jusqu'au point $N$ de la route situé à $5$ m du pied $M'$ mesure $MN$ avec $MN^2 = 12^2 + 5^2 = 169$, donc $MN = 13$ m. Le câble le plus court, perpendiculaire à la route, ne mesure que $12$ m."
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Le projeté orthogonal d’un segment",
+      "introduction": [
+        "Projeter un segment revient à projeter ses deux extrémités, puis à joindre les projetés. On obtient un segment (ou un point) sur la droite. Comment sa longueur se compare-t-elle à celle du segment de départ ?"
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Projeté d’un segment",
+          "contenu": [
+            "Le projeté orthogonal du segment $[AB]$ sur $(d)$ est le segment $[A'B']$, où $A'$ et $B'$ sont les projetés de $A$ et de $B$. Tout point du segment $[AB]$ se projette sur un point du segment $[A'B']$.",
+            "Deux cas particuliers sont à connaître. Si $(AB)$ est **parallèle** à $(d)$, alors $A'B' = AB$ : le segment est reproduit sans changement. Si $(AB)$ est **perpendiculaire** à $(d)$, alors $A'$ et $B'$ sont confondus : le projeté est réduit à un point."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Comparer A’B’ et AB",
+          "contenu": [
+            "**Propriété.** Pour tous points $A$ et $B$, on a $A'B' \\le AB$. La projection orthogonale ne peut jamais agrandir un segment.",
+            "Justification. Supposons $A$ et $B$ du même côté de $(d)$ et $BB' \\ge AA'$. La parallèle à $(d)$ menée par $A$ coupe $(BB')$ en $H$. Le quadrilatère $AA'B'H$ a trois angles droits : c'est un rectangle, donc $AH = A'B'$. Le triangle $AHB$ est rectangle en $H$ : son hypoténuse $[AB]$ est plus longue que le côté $[AH]$. Ainsi $A'B' = AH \\le AB$."
+          ],
+          "formules": [
+            "A'B' \\le AB"
+          ]
+        },
+        {
+          "numero": "2.3",
+          "titre": "Un calcul avec Pythagore",
+          "contenu": [
+            "Dans le triangle rectangle $AHB$ du paragraphe précédent, $AB^2 = AH^2 + HB^2$, c'est-à-dire $AB^2 = A'B'^2 + HB^2$. On peut donc calculer $A'B'$ (ou $AB$) quand on connaît les distances de $A$ et de $B$ à la droite.",
+            "Exemple : $AA' = 2$ cm, $BB' = 6$ cm et $A'B' = 3$ cm. Alors $HB = 6 - 2 = 4$ cm, et $AB^2 = 3^2 + 4^2 = 25$, donc $AB = 5$ cm. On vérifie bien que $A'B' = 3 \\le 5 = AB$."
+          ],
+          "tableau": {
+            "titre": "Position de (AB) et longueur du projeté",
+            "headers": [
+              "Position de $(AB)$ par rapport à $(d)$",
+              "Projeté de $[AB]$",
+              "Comparaison"
+            ],
+            "rows": [
+              [
+                "$(AB)$ parallèle à $(d)$",
+                "$[A'B']$",
+                "$A'B' = AB$"
+              ],
+              [
+                "$(AB)$ oblique",
+                "$[A'B']$",
+                "$A'B' < AB$"
+              ],
+              [
+                "$(AB)$ perpendiculaire à $(d)$",
+                "un seul point",
+                "$A'B' = 0$"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "4e-maths-13-projection"
+      ]
+    },
+    {
+      "titre": "Conservation du milieu",
+      "introduction": [
+        "La projection orthogonale écrase les longueurs, mais elle respecte les milieux. Cette propriété permet de trouver le milieu d'un segment projeté sans le mesurer."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Énoncé",
+          "contenu": [
+            "**Propriété.** Si $I$ est le milieu de $[AB]$, alors son projeté orthogonal $I'$ est le milieu de $[A'B']$. Par conséquent, si $A'B' = 8$ cm, alors $A'I' = I'B' = 4$ cm, quelle que soit l'inclinaison du segment $[AB]$.",
+            "Exemple : sur une carte de Thiès, un segment $[AB]$ représente une rue inclinée. Son projeté sur l'axe d'une avenue horizontale mesure $6$ cm. Le carrefour $I$ est à mi-chemin entre $A$ et $B$ : son projeté est donc à $3$ cm de $A'$ et de $B'$, sans qu'il soit nécessaire de connaître l'inclinaison de la rue."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Pourquoi le milieu est conservé",
+          "contenu": [
+            "Les droites $(AA')$, $(II')$ et $(BB')$ sont toutes perpendiculaires à $(d)$, donc parallèles entre elles. La parallèle à $(d)$ menée par $A$ coupe $(II')$ en $J$ et $(BB')$ en $H$. Dans le triangle $ABH$, le point $I$ est le milieu de $[AB]$ et $(IJ)$ est parallèle à $(BH)$ : d'après le théorème de la droite des milieux, $J$ est le milieu de $[AH]$.",
+            "Les rectangles $AA'I'J$ et $JI'B'H$ donnent $A'I' = AJ$ et $I'B' = JH$. Comme $AJ = JH$, on obtient $A'I' = I'B'$ : $I'$ est le milieu de $[A'B']$."
+          ]
+        },
+        {
+          "numero": "3.3",
+          "titre": "Applications et pièges",
+          "contenu": [
+            "Un chevron de toit mesure $5$ m ; il s'élève de $3$ m au-dessus de l'horizontale. Son projeté sur le sol a pour longueur $4$ m, car $5^2 - 3^2 = 16$. Le milieu du chevron se projette au milieu de ce segment, à $2$ m de chaque extrémité, et il est à $1{,}5$ m de hauteur, soit la moitié de $3$ m."
+          ],
+          "attention": "Méthode et pièges fréquents : la projection **orthogonale** se fait à angle droit sur la droite, et non en suivant une direction oblique. Le projeté d'un segment n'est jamais plus long que le segment : si un calcul donne $A'B' > AB$, il est faux. Enfin, la conservation du milieu ne signifie pas la conservation des longueurs : $A'I'$ vaut la moitié de $A'B'$, pas la moitié de $AB$."
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Projetés dans un triangle rectangle",
+      "enonce": "Le triangle $ABC$ est rectangle en $A$ et $H$ est le pied de la hauteur issue de $A$. 1) Quel est le projeté orthogonal de $C$ sur $(AB)$ ? de $B$ sur $(AC)$ ? 2) Quel est le projeté de $A$ sur $(BC)$ ? 3) Quel est le projeté de $B$ sur $(BC)$ ?",
+      "corrige_etapes": [
+        "1) Comme $(AC) \\perp (AB)$, la perpendiculaire à $(AB)$ passant par $C$ est $(AC)$ : elle coupe $(AB)$ en $A$. Le projeté de $C$ sur $(AB)$ est $A$. De même, le projeté de $B$ sur $(AC)$ est $A$.",
+        "2) Le projeté de $A$ sur $(BC)$ est le pied de la perpendiculaire à $(BC)$ passant par $A$, c'est-à-dire $H$.",
+        "3) $B$ appartient à $(BC)$ : son projeté est lui-même, donc $B$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Utiliser la conservation du milieu",
+      "enonce": "Le segment $[AB]$ a pour milieu $I$. Son projeté orthogonal sur la droite $(d)$ est le segment $[A'B']$ avec $A'B' = 8$ cm. 1) Calculer $A'I'$. 2) Si $I'B' = 3{,}5$ cm dans un autre dessin, quelle est la longueur $A'B'$ ? 3) Peut-on en déduire $AB$ ?",
+      "corrige_etapes": [
+        "1) $I'$ est le milieu de $[A'B']$ par conservation du milieu : $A'I' = \\frac{8}{2} = 4$ cm.",
+        "2) $I'$ est le milieu de $[A'B']$, donc $A'B' = 2 \\times I'B' = 2 \\times 3{,}5 = 7$ cm.",
+        "3) Non : on sait seulement que $AB \\ge A'B'$. La longueur $AB$ dépend de l'inclinaison de $[AB]$ par rapport à $(d)$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Comparer les longueurs",
+      "enonce": "Un segment $[AB]$ mesure $10$ cm. Parmi les longueurs $0$ cm, $6$ cm, $10$ cm et $12$ cm, lesquelles peuvent être celles de son projeté orthogonal sur une droite $(d)$ ? Pour chaque valeur possible, dire dans quel cas elle se produit.",
+      "corrige_etapes": [
+        "On sait que $A'B' \\le AB = 10$ cm : la valeur $12$ cm est impossible.",
+        "$10$ cm est possible quand $(AB)$ est parallèle à $(d)$ ; $0$ cm est possible quand $(AB)$ est perpendiculaire à $(d)$.",
+        "$6$ cm est possible si $(AB)$ est oblique : par exemple, si $HB = 8$ cm, alors $AB^2 = 6^2 + 8^2 = 100$, donc $AB = 10$ cm."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "La charpente d’une maison à Dakar",
+      "enonce": "Pour couvrir une maison de Dakar, un charpentier pose un chevron $[AB]$ de $5$ m, qui monte de $3$ m au-dessus de l'horizontale. 1) Faire un schéma et calculer la longueur $A'B'$ de son projeté sur le sol. 2) Quelle est la hauteur du milieu $I$ du chevron au-dessus du point $A$ ? 3) Le chevron coûte $4\\,500$ FCFA le mètre : combien coûtent $6$ chevrons identiques ?",
+      "corrige_etapes": [
+        "1) Le triangle $AHB$ est rectangle en $H$, avec $AB = 5$ m et $HB = 3$ m. Alors $A'B'^2 = AH^2 = 5^2 - 3^2 = 16$, donc $A'B' = 4$ m.",
+        "2) Le milieu $I$ du chevron se projette verticalement au milieu du segment vertical de longueur $3$ m. Sa hauteur au-dessus de $A$ est donc $\\frac{3}{2} = 1{,}5$ m.",
+        "3) Un chevron coûte $5 \\times 4\\,500 = 22\\,500$ FCFA ; six chevrons coûtent $6 \\times 22\\,500 = 135\\,000$ FCFA."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Le plus court chemin vers la route",
+      "enonce": "Un village est représenté par un point $M$ situé à $12$ km d'une route rectiligne $(d)$, dont le pied de la perpendiculaire est $M'$. Une piste part de $M$ et rejoint la route en un point $N$ tel que $M'N = 5$ km. 1) Calculer la longueur de la piste $MN$. 2) Montrer que $MN \\ge MM'$ pour tout point $N$ de la route. 3) Le goudronnage coûte $2\\,000\\,000$ FCFA le kilomètre : combien économise-t-on avec la piste perpendiculaire ?",
+      "corrige_etapes": [
+        "1) Le triangle $MM'N$ est rectangle en $M'$ : $MN^2 = 12^2 + 5^2 = 144 + 25 = 169$, donc $MN = 13$ km.",
+        "2) Pour tout $N$ de $(d)$, $MN^2 = MM'^2 + M'N^2 \\ge MM'^2$ puisque $M'N^2 \\ge 0$. Donc $MN \\ge MM'$ : la piste perpendiculaire est la plus courte.",
+        "3) On économise $13 - 12 = 1$ km de piste, soit $1 \\times 2\\,000\\,000 = 2\\,000\\,000$ FCFA."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Problème : un segment et son projeté",
+      "enonce": "Soit $(d)$ une droite, et $A$, $B$ deux points du même côté de $(d)$ avec $AA' = 3$ cm, $BB' = 9$ cm et $A'B' = 8$ cm, où $A'$ et $B'$ sont les projetés orthogonaux de $A$ et $B$ sur $(d)$. La parallèle à $(d)$ menée par $A$ coupe $(BB')$ en $H$. 1) Calculer $HB$ et $AH$. 2) Calculer $AB$ et vérifier que $A'B' \\le AB$. 3) Soit $I$ le milieu de $[AB]$ et $I'$ son projeté : calculer $A'I'$. 4) Soit $J$ le milieu de $[AH]$ : calculer $IJ$, puis la distance $II'$.",
+      "corrige_etapes": [
+        "1) $AA'B'H$ est un rectangle, donc $AH = A'B' = 8$ cm et $HB' = AA' = 3$ cm. Alors $HB = BB' - HB' = 9 - 3 = 6$ cm.",
+        "2) Le triangle $AHB$ est rectangle en $H$ : $AB^2 = AH^2 + HB^2 = 64 + 36 = 100$, donc $AB = 10$ cm. On a bien $A'B' = 8 \\le 10 = AB$.",
+        "3) La projection orthogonale conserve le milieu : $I'$ est le milieu de $[A'B']$, donc $A'I' = \\frac{8}{2} = 4$ cm.",
+        "4) Dans le triangle $ABH$, $I$ et $J$ sont les milieux de $[AB]$ et de $[AH]$ : d'après le théorème de la droite des milieux, $IJ = \\frac{HB}{2} = 3$ cm. Comme $JI' = AA' = 3$ cm, on obtient $II' = IJ + JI' = 3 + 3 = 6$ cm."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Le projeté orthogonal d'un point $M$ sur une droite $(d)$ est :",
+      "options": [
+        "le milieu de $(d)$",
+        "le pied de la perpendiculaire à $(d)$ passant par $M$",
+        "le point de $(d)$ le plus éloigné de $M$",
+        "le symétrique de $M$"
+      ],
+      "correctIndex": 1,
+      "explanation": "On abaisse la perpendiculaire à $(d)$ depuis $M$ : elle coupe $(d)$ au projeté $M'$."
+    },
+    {
+      "question": "Le projeté d'un point $P$ qui appartient à $(d)$ est :",
+      "options": [
+        "un point à $1$ cm de $P$",
+        "$P$ lui-même",
+        "le milieu de $(d)$",
+        "il n'existe pas"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un point de $(d)$ est son propre projeté."
+    },
+    {
+      "question": "Le projeté orthogonal de $[AB]$ est réduit à un point quand :",
+      "options": [
+        "$(AB)$ est parallèle à $(d)$",
+        "$(AB)$ est perpendiculaire à $(d)$",
+        "$AB = 5$ cm",
+        "jamais"
+      ],
+      "correctIndex": 1,
+      "explanation": "Si $(AB) \\perp (d)$, $A$ et $B$ se projettent au même point."
+    },
+    {
+      "question": "Pour tous points $A$ et $B$, on a toujours :",
+      "options": [
+        "$A'B' > AB$",
+        "$A'B' \\le AB$",
+        "$A'B' = 2\\,AB$",
+        "$A'B' = AB + 1$"
+      ],
+      "correctIndex": 1,
+      "explanation": "La projection orthogonale ne peut pas allonger un segment."
+    },
+    {
+      "question": "Si $(AB)$ est parallèle à $(d)$, alors :",
+      "options": [
+        "$A'B' = 0$",
+        "$A'B' = AB$",
+        "$A'B' = \\frac{AB}{2}$",
+        "$A'B' > AB$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$AA'B'B$ est un rectangle : $A'B' = AB$."
+    },
+    {
+      "question": "Le projeté du milieu de $[AB]$ est :",
+      "options": [
+        "le milieu de $[A'B']$",
+        "le point $A'$",
+        "le point $B'$",
+        "un point extérieur à $[A'B']$"
+      ],
+      "correctIndex": 0,
+      "explanation": "La projection orthogonale conserve les milieux."
+    },
+    {
+      "question": "$I$ est le milieu de $[AB]$ et $A'B' = 10$ cm. Alors $A'I'$ vaut :",
+      "options": [
+        "$5$ cm",
+        "$10$ cm",
+        "$20$ cm",
+        "on ne peut pas savoir"
+      ],
+      "correctIndex": 0,
+      "explanation": "$I'$ est le milieu de $[A'B']$ : $A'I' = 5$ cm."
+    },
+    {
+      "question": "La distance d'un point $M$ à une droite $(d)$ est :",
+      "options": [
+        "$MM'$, où $M'$ est le projeté de $M$",
+        "la longueur de $(d)$",
+        "la distance à un point quelconque de $(d)$",
+        "toujours $0$"
+      ],
+      "correctIndex": 0,
+      "explanation": "C'est la plus courte distance de $M$ à un point de $(d)$."
+    },
+    {
+      "question": "Si $N$ est un point de $(d)$ distinct de $M'$, alors :",
+      "options": [
+        "$MN < MM'$",
+        "$MN = MM'$",
+        "$MN > MM'$",
+        "$MN = 0$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$MN^2 = MM'^2 + M'N^2 > MM'^2$ : on a $MN > MM'$."
+    },
+    {
+      "question": "$ABC$ est rectangle en $A$. Le projeté de $C$ sur $(AB)$ est :",
+      "options": [
+        "$B$",
+        "$C$",
+        "$A$",
+        "le milieu de $[AB]$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$(AC)$ est perpendiculaire à $(AB)$ en $A$."
+    },
+    {
+      "question": "Un segment de $7$ cm peut avoir pour projeté un segment de :",
+      "options": [
+        "$7{,}5$ cm",
+        "$8$ cm",
+        "$7$ cm",
+        "$14$ cm"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le projeté est au plus aussi long que le segment : $7$ cm est le maximum."
+    }
+  ],
+  "fiche_memo": [
+    "Le projeté orthogonal de $M$ sur $(d)$ est le point $M'$ où la perpendiculaire à $(d)$ passant par $M$ coupe $(d)$.",
+    "Un point de $(d)$ est son propre projeté. La distance de $M$ à $(d)$ est $MM'$, la plus courte distance.",
+    "Le projeté de $[AB]$ est $[A'B']$ ; on a toujours $A'B' \\le AB$.",
+    "$A'B' = AB$ si $(AB) \\parallel (d)$ ; $A'B'$ est un point si $(AB) \\perp (d)$.",
+    "La projection orthogonale conserve les milieux : $I$ milieu de $[AB]$ donne $I'$ milieu de $[A'B']$.",
+    "Dans le triangle rectangle auxiliaire, le théorème de Pythagore relie AB, A'B' et la différence des distances à (d)."
+  ],
+  "lexique": [
+    {
+      "terme": "Projeté orthogonal",
+      "definition": "Pied de la perpendiculaire abaissée d’un point sur une droite."
+    },
+    {
+      "terme": "Perpendiculaire",
+      "definition": "Droite qui coupe une autre droite à angle droit."
+    },
+    {
+      "terme": "Distance d’un point à une droite",
+      "definition": "Longueur du segment qui joint le point à son projeté orthogonal ; c’est la plus courte distance."
+    },
+    {
+      "terme": "Pied de la perpendiculaire",
+      "definition": "Point d’intersection d’une droite et de la perpendiculaire qui lui est menée."
+    },
+    {
+      "terme": "Segment projeté",
+      "definition": "Segment joignant les projetés des deux extrémités d’un segment."
+    },
+    {
+      "terme": "Conservation du milieu",
+      "definition": "Propriété selon laquelle le projeté du milieu est le milieu du projeté."
+    },
+    {
+      "terme": "Théorème de la droite des milieux",
+      "definition": "Dans un triangle, la droite qui passe par les milieux de deux côtés est parallèle au troisième côté et sa longueur vaut la moitié de la sienne."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que le projeté orthogonal de M sur (d) ?",
+      "back": "Le point où la perpendiculaire à (d) passant par M coupe (d)."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Comment se comparent A’B’ et AB ?",
+      "back": "$A'B' \\le AB$, avec égalité si $(AB)$ est parallèle à $(d)$."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Que devient le milieu d’un segment par projection ?",
+      "back": "Il se projette sur le milieu du segment projeté."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Quel est le projeté d’un point qui est déjà sur (d) ?",
+      "back": "Lui-même."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que la distance d’un point à une droite ?",
+      "back": "La longueur MM', plus courte distance entre M et un point de la droite."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Quel théorème utilise-t-on pour calculer AB à partir de A’B’ ?",
+      "back": "Le théorème de Pythagore dans le triangle rectangle $AHB$ : $AB^2 = A'B'^2 + HB^2$."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Activités géométriques",
+  "resume_court": "Projection orthogonale dans le plan en classe de quatrième : projeté orthogonal d'un point et d'un segment sur une droite, distance d'un point à une droite, comparaison des longueurs A'B' et AB, conservation du milieu.",
+  "schemas": [
+    {
+      "id": "4e-maths-13-projection",
+      "titre": "Projection orthogonale d’un segment sur une droite",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Projection orthogonale d'un segment AB sur une droite d : A'B' est plus court que AB et le milieu I se projette au milieu I' de A'B'\" style=\"max-width:100%;height:auto\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">Projeté orthogonal d'un segment sur la droite (d)</text>\n  <line x1=\"40\" y1=\"250\" x2=\"400\" y2=\"250\" stroke=\"#0F172A\" stroke-width=\"2.5\"/>\n  <line x1=\"90\" y1=\"150\" x2=\"90\" y2=\"250\" stroke=\"#3B82F6\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/>\n  <line x1=\"200\" y1=\"110\" x2=\"200\" y2=\"250\" stroke=\"#E85D3F\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/>\n  <line x1=\"310\" y1=\"70\" x2=\"310\" y2=\"250\" stroke=\"#3B82F6\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/>\n  <line x1=\"90\" y1=\"150\" x2=\"310\" y2=\"150\" stroke=\"#10B981\" stroke-width=\"1.5\" stroke-dasharray=\"3 4\"/>\n  <line x1=\"90\" y1=\"150\" x2=\"310\" y2=\"70\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <line x1=\"90\" y1=\"250\" x2=\"310\" y2=\"250\" stroke=\"#10B981\" stroke-width=\"5\"/>\n  <polyline points=\"90,238 102,238 102,250\" fill=\"none\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n  <polyline points=\"200,238 212,238 212,250\" fill=\"none\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n  <polyline points=\"298,238 310,238 310,250\" fill=\"none\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n  <circle cx=\"90\" cy=\"150\" r=\"4\" fill=\"#0F172A\"/><circle cx=\"200\" cy=\"110\" r=\"4\" fill=\"#E85D3F\"/><circle cx=\"310\" cy=\"70\" r=\"4\" fill=\"#0F172A\"/>\n  <circle cx=\"90\" cy=\"250\" r=\"4\" fill=\"#3B82F6\"/><circle cx=\"200\" cy=\"250\" r=\"4\" fill=\"#E85D3F\"/><circle cx=\"310\" cy=\"250\" r=\"4\" fill=\"#3B82F6\"/>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">\n    <text x=\"72\" y=\"148\">A</text><text x=\"204\" y=\"104\" fill=\"#E85D3F\">I</text><text x=\"316\" y=\"68\">B</text>\n    <text x=\"72\" y=\"270\">A'</text><text x=\"204\" y=\"270\" fill=\"#E85D3F\">I'</text><text x=\"316\" y=\"270\">B'</text>\n    <text x=\"372\" y=\"244\">(d)</text>\n    <text x=\"316\" y=\"146\" font-size=\"12\" fill=\"#10B981\">H</text>\n  </g>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">\n    <text x=\"440\" y=\"70\" font-weight=\"700\">Projeté orthogonal sur (d)</text>\n    <text x=\"440\" y=\"92\">On abaisse la perpendiculaire à (d)</text>\n    <text x=\"440\" y=\"110\">depuis chaque point : A donne A',</text>\n    <text x=\"440\" y=\"128\">B donne B', I donne I'.</text>\n    <text x=\"440\" y=\"168\" font-weight=\"700\" fill=\"#10B981\">A'B' = AH, côté de l'angle droit,</text>\n    <text x=\"440\" y=\"186\" font-weight=\"700\" fill=\"#10B981\">donc A'B' est plus petit que AB.</text>\n    <text x=\"440\" y=\"226\" font-weight=\"700\" fill=\"#E85D3F\">I est le milieu de [AB] :</text>\n    <text x=\"440\" y=\"244\" font-weight=\"700\" fill=\"#E85D3F\">I' est le milieu de [A'B'].</text>\n  </g>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Les perpendiculaires à $(d)$ issues de $A$, $I$ et $B$ coupent $(d)$ en $A'$, $I'$ et $B'$."
+        },
+        {
+          "num": 2,
+          "label": "Le point $H$ forme avec $A$ et $B$ un triangle rectangle $AHB$ : $A'B' = AH \\le AB$, et $I'$ est le milieu de $[A'B']$."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,504 @@
+{
+  "id": "4eme-maths-11-translations-vecteurs",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "mathematiques",
+  "numero_chapitre": 11,
+  "titre_chapitre": "Translations et vecteurs",
+  "duree_heures": 8,
+  "objectifs_pedagogiques": [
+    "Construire l’image d’un point ou d’une figure par une translation.",
+    "Caractériser un vecteur par sa direction, son sens et sa longueur.",
+    "Utiliser l’égalité de deux vecteurs pour démontrer qu’un quadrilatère est un parallélogramme ou qu’un point est un milieu.",
+    "Simplifier une somme de vecteurs avec la relation de Chasles."
+  ],
+  "prerequis": [
+    "Propriétés du parallélogramme (côtés opposés parallèles et de même longueur, diagonales de même milieu).",
+    "Milieu d’un segment et symétrie centrale.",
+    "Tracer une parallèle à une droite donnée avec la règle et l’équerre."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Dans un parallélogramme $ABCD$, les côtés $[AB]$ et $[DC]$ sont :",
+      "options": [
+        "perpendiculaires",
+        "parallèles et de même longueur",
+        "de longueurs différentes",
+        "sécants en $A$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les côtés opposés d’un parallélogramme sont parallèles et de même longueur."
+    },
+    {
+      "question": "Les diagonales d’un parallélogramme ont :",
+      "options": [
+        "le même milieu",
+        "la même direction",
+        "des longueurs égales toujours",
+        "un angle de $45°$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les diagonales d’un parallélogramme se coupent en leur milieu."
+    },
+    {
+      "question": "Une translation transforme une figure en une figure :",
+      "options": [
+        "plus grande",
+        "plus petite",
+        "de même forme et de même taille",
+        "déformée"
+      ],
+      "correctIndex": 2,
+      "explanation": "La figure glisse sans être tournée ni déformée."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "La translation",
+      "introduction": [
+        "Quand le bac traverse le fleuve à Saint-Louis, il glisse d'une rive à l'autre sans tourner : chaque point du bateau se déplace dans la même direction, dans le même sens et sur la même distance. Les mathématiciens appellent ce mouvement une translation, et la flèche qui le décrit un vecteur."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Glisser une figure sans la tourner",
+          "contenu": [
+            "Soit $A$ et $B$ deux points distincts. La **translation de vecteur $\\overrightarrow{AB}$** fait glisser tout point $M$ du plan vers un point $M'$ tel que $MM'$ ait la même direction, le même sens et la même longueur que $AB$. On dit que $M'$ est l'**image** de $M$.",
+            "Dans le schéma, le triangle $EFG$ glisse du vecteur $\\vec{u}$ : les points $E'$, $F'$ et $G'$ sont les images de $E$, $F$ et $G$. Les trois flèches $EE'$, $FF'$ et $GG'$ sont parallèles, de même sens et de même longueur."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Ce que la translation conserve",
+          "contenu": [
+            "La translation ne déforme rien : l'image d'une figure lui est **superposable**. Une translation conserve les longueurs, les angles, l'alignement, le parallélisme, les aires et les milieux. L'image d'une droite est une droite qui lui est parallèle.",
+            "Par exemple, si $A'B'C'$ est l'image de $ABC$ avec $AB = 5$ cm et $\\widehat{B} = 90°$, alors $A'B' = 5$ cm et $\\widehat{B'} = 90°$. Seule la position change : les mesures restent les mêmes."
+          ]
+        },
+        {
+          "numero": "1.3",
+          "titre": "Construire l’image d’une figure",
+          "contenu": [
+            "Pour construire l'image $M'$ d'un point $M$ par la translation de vecteur $\\overrightarrow{AB}$, on trace la parallèle à $(AB)$ passant par $M$, puis on reporte sur elle la longueur $AB$ dans le sens de $A$ vers $B$ avec le compas. Pour une figure, on construit l'image de chacun de ses sommets, puis on les relie."
+          ],
+          "methode": {
+            "titre": "Construire l’image d’un triangle par une translation",
+            "etapes": [
+              "On repère le vecteur : sa direction, son sens et sa longueur.",
+              "Par chaque sommet, on trace la parallèle à la direction du vecteur.",
+              "Sur chaque parallèle, on reporte la longueur du vecteur dans le bon sens.",
+              "On relie les trois images et on contrôle que les côtés sont parallèles à ceux du triangle de départ."
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "4e-maths-11-translation"
+      ]
+    },
+    {
+      "titre": "Les vecteurs",
+      "introduction": [
+        "Un vecteur est le « programme de déplacement » d'une translation. Savoir quand deux vecteurs sont égaux permet de démontrer des propriétés de parallélogrammes et de milieux, sans refaire la figure."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Direction, sens et longueur",
+          "contenu": [
+            "Un vecteur non nul $\\overrightarrow{AB}$ est défini par trois caractéristiques : sa **direction** (celle de la droite $(AB)$), son **sens** (de $A$ vers $B$) et sa **longueur** (la distance $AB$). Le point $A$ est l'**origine** et $B$ l'**extrémité**.",
+            "Le vecteur $\\overrightarrow{AA}$ est le **vecteur nul**, noté $\\vec{0}$. Le vecteur $\\overrightarrow{BA}$ a la même direction et la même longueur que $\\overrightarrow{AB}$, mais le sens contraire : on dit que c'est son **opposé**."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Égalité de vecteurs et parallélogramme",
+          "contenu": [
+            "Deux vecteurs sont **égaux** s'ils ont la même direction, le même sens et la même longueur. Un vecteur peut donc être dessiné à plusieurs endroits du plan : seuls comptent ces trois caractéristiques, pas la position de la flèche.",
+            "**Propriété fondamentale.** $\\overrightarrow{AB} = \\overrightarrow{CD}$ équivaut à dire que $ABDC$ est un parallélogramme (éventuellement aplati). Dans un parallélogramme $ABCD$, on a donc $\\overrightarrow{AB} = \\overrightarrow{DC}$ et $\\overrightarrow{AD} = \\overrightarrow{BC}$."
+          ],
+          "formules": [
+            "\\overrightarrow{AB} = \\overrightarrow{CD} \\iff ABDC \\text{ est un parallélogramme}"
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Démontrer un parallélogramme",
+              "enonce": "$ABCD$ est un parallélogramme et $E$ est le point tel que $\\overrightarrow{BE} = \\overrightarrow{AB}$. Montrer que $BECD$ est un parallélogramme.",
+              "etapes": [
+                "$ABCD$ est un parallélogramme, donc $\\overrightarrow{AB} = \\overrightarrow{DC}$.",
+                "Par hypothèse, $\\overrightarrow{BE} = \\overrightarrow{AB}$. On en déduit $\\overrightarrow{BE} = \\overrightarrow{DC}$.",
+                "L'égalité $\\overrightarrow{BE} = \\overrightarrow{DC}$ signifie que $BECD$ est un parallélogramme."
+              ],
+              "conclusion": "$BECD$ est un parallélogramme."
+            }
+          ]
+        },
+        {
+          "numero": "2.3",
+          "titre": "Vecteurs et milieu d’un segment",
+          "contenu": [
+            "Le point $I$ est le **milieu** de $[AB]$ si et seulement si $\\overrightarrow{AI} = \\overrightarrow{IB}$. Dans ce cas, le vecteur $\\overrightarrow{AB}$ est le double de $\\overrightarrow{AI}$. Cette écriture est très utile : elle remplace la phrase « $I$ est le milieu » par une égalité qu'on peut calculer."
+          ],
+          "tableau": {
+            "titre": "Traduire une situation géométrique en vecteurs",
+            "headers": [
+              "Situation",
+              "Égalité vectorielle"
+            ],
+            "rows": [
+              [
+                "$I$ est le milieu de $[AB]$",
+                "$\\overrightarrow{AI} = \\overrightarrow{IB}$"
+              ],
+              [
+                "$ABCD$ est un parallélogramme",
+                "$\\overrightarrow{AB} = \\overrightarrow{DC}$"
+              ],
+              [
+                "$M'$ est l'image de $M$ par la translation de vecteur $\\overrightarrow{AB}$",
+                "$\\overrightarrow{MM'} = \\overrightarrow{AB}$"
+              ],
+              [
+                "Deux points $A$ et $B$ confondus",
+                "$\\overrightarrow{AB} = \\vec{0}$"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Somme de vecteurs et relation de Chasles",
+      "introduction": [
+        "Enchaîner deux déplacements revient à en faire un seul. Un livreur qui va de Dakar à Thiès, puis de Thiès à Kaolack, a fait le même déplacement résultant que s'il était allé directement de Dakar à Kaolack. Cette idée donne la somme de deux vecteurs."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "La relation de Chasles",
+          "contenu": [
+            "**Relation de Chasles.** Pour trois points quelconques $A$, $B$ et $C$ : $\\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{AC}$. L'extrémité du premier vecteur est l'origine du second, et la somme va de la première origine à la dernière extrémité.",
+            "On peut enchaîner autant de vecteurs que l'on veut : $\\overrightarrow{AB} + \\overrightarrow{BC} + \\overrightarrow{CD} = \\overrightarrow{AD}$. Les points intermédiaires $B$ et $C$ disparaissent."
+          ],
+          "formules": [
+            "\\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{AC}"
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Opposé et vecteur nul",
+          "contenu": [
+            "D'après Chasles, $\\overrightarrow{AB} + \\overrightarrow{BA} = \\overrightarrow{AA} = \\vec{0}$ : deux vecteurs opposés ont une somme nulle. Ajouter le vecteur nul ne change rien : $\\overrightarrow{AB} + \\vec{0} = \\overrightarrow{AB}$.",
+            "Si les vecteurs ne s'enchaînent pas, on réordonne la somme (l'addition de vecteurs peut se faire dans n'importe quel ordre) : $\\overrightarrow{AB} + \\overrightarrow{CA} + \\overrightarrow{BC} = \\overrightarrow{CA} + \\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{CC} = \\vec{0}$."
+          ]
+        },
+        {
+          "numero": "3.3",
+          "titre": "La règle du parallélogramme",
+          "contenu": [
+            "Si $ABCD$ est un parallélogramme, alors $\\overrightarrow{AB} + \\overrightarrow{AD} = \\overrightarrow{AC}$. En effet $\\overrightarrow{AD} = \\overrightarrow{BC}$, donc $\\overrightarrow{AB} + \\overrightarrow{AD} = \\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{AC}$ d'après Chasles. La somme de deux côtés consécutifs est la diagonale qui part du même sommet."
+          ],
+          "attention": "Méthode et pièges fréquents : dans $\\overrightarrow{AB} = \\overrightarrow{CD}$, le parallélogramme est $ABDC$ et non $ABCD$ : les sommets du parallélogramme se lisent en faisant le tour de la figure, donc $A$, $B$, $D$, $C$ dans cet ordre. Dessine toujours une figure rapide. Pour Chasles, vérifie que l'extrémité du premier vecteur est l'origine du suivant ; sinon, réordonne la somme. Enfin, $\\overrightarrow{AB}$ et $\\overrightarrow{BA}$ sont opposés, pas égaux, même s'ils ont la même longueur."
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Simplifier avec la relation de Chasles",
+      "enonce": "Simplifier chaque somme en un seul vecteur : a) $\\overrightarrow{AB} + \\overrightarrow{BC} + \\overrightarrow{CD}$ ; b) $\\overrightarrow{MN} + \\overrightarrow{NM}$ ; c) $\\overrightarrow{EF} + \\overrightarrow{GE} + \\overrightarrow{FG}$ ; d) $\\overrightarrow{PQ} + \\overrightarrow{QR} + \\overrightarrow{RP}$.",
+      "corrige_etapes": [
+        "a) D'après la relation de Chasles, les points $B$ et $C$ disparaissent : $\\overrightarrow{AB} + \\overrightarrow{BC} + \\overrightarrow{CD} = \\overrightarrow{AD}$.",
+        "b) $\\overrightarrow{MN} + \\overrightarrow{NM} = \\overrightarrow{MM} = \\vec{0}$ : deux vecteurs opposés ont une somme nulle.",
+        "c) On réordonne : $\\overrightarrow{GE} + \\overrightarrow{EF} + \\overrightarrow{FG} = \\overrightarrow{GG} = \\vec{0}$.",
+        "d) $\\overrightarrow{PQ} + \\overrightarrow{QR} = \\overrightarrow{PR}$, puis $\\overrightarrow{PR} + \\overrightarrow{RP} = \\overrightarrow{PP} = \\vec{0}$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Vecteurs égaux dans un parallélogramme",
+      "enonce": "$ABCD$ est un parallélogramme de centre $O$. 1) Citer un vecteur égal à $\\overrightarrow{AB}$, un vecteur égal à $\\overrightarrow{AD}$. 2) Citer deux vecteurs opposés à $\\overrightarrow{AB}$. 3) Que peut-on dire de $\\overrightarrow{AO}$ et de $\\overrightarrow{OC}$ ?",
+      "corrige_etapes": [
+        "1) Dans un parallélogramme $ABCD$, les côtés opposés sont parallèles et de même longueur : $\\overrightarrow{AB} = \\overrightarrow{DC}$ et $\\overrightarrow{AD} = \\overrightarrow{BC}$.",
+        "2) Les vecteurs opposés à $\\overrightarrow{AB}$ ont la même direction et la même longueur, mais le sens contraire : $\\overrightarrow{BA}$ et $\\overrightarrow{CD}$.",
+        "3) Les diagonales d'un parallélogramme se coupent en leur milieu : $O$ est le milieu de $[AC]$, donc $\\overrightarrow{AO} = \\overrightarrow{OC}$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Traduire un milieu en vecteurs",
+      "enonce": "$I$ est le milieu du segment $[AB]$ avec $AB = 12$ cm. 1) Écrire deux égalités vectorielles qui traduisent cette information. 2) Calculer $AI$ et $IB$. 3) Simplifier $\\overrightarrow{AI} + \\overrightarrow{IB}$ et $\\overrightarrow{AI} + \\overrightarrow{BI}$.",
+      "corrige_etapes": [
+        "1) $I$ est le milieu de $[AB]$, donc $\\overrightarrow{AI} = \\overrightarrow{IB}$. On a aussi $\\overrightarrow{AB} = \\overrightarrow{AI} + \\overrightarrow{IB} = 2\\overrightarrow{AI}$.",
+        "2) $AI = IB = \\frac{12}{2} = 6$ cm.",
+        "3) $\\overrightarrow{AI} + \\overrightarrow{IB} = \\overrightarrow{AB}$ d'après Chasles. Comme $\\overrightarrow{BI}$ est l'opposé de $\\overrightarrow{IB} = \\overrightarrow{AI}$, on obtient $\\overrightarrow{AI} + \\overrightarrow{BI} = \\vec{0}$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Un terrain en parallélogramme à Thiès",
+      "enonce": "Un terrain $ABCD$ de Thiès a la forme d'un parallélogramme. On prolonge le côté $[AB]$ au-delà de $B$ jusqu'au point $E$ tel que $\\overrightarrow{BE} = \\overrightarrow{AB}$. 1) Montrer que $B$ est le milieu de $[AE]$. 2) Montrer que $BECD$ est un parallélogramme. 3) Si $AB = 30$ m, calculer $AE$ et $DC$.",
+      "corrige_etapes": [
+        "1) $\\overrightarrow{BE} = \\overrightarrow{AB}$ s'écrit $\\overrightarrow{AB} = \\overrightarrow{BE}$ : c'est exactement la traduction de « $B$ est le milieu de $[AE]$ ».",
+        "2) $ABCD$ est un parallélogramme, donc $\\overrightarrow{AB} = \\overrightarrow{DC}$. Avec $\\overrightarrow{BE} = \\overrightarrow{AB}$, on obtient $\\overrightarrow{BE} = \\overrightarrow{DC}$ : $BECD$ est un parallélogramme.",
+        "3) $B$ est le milieu de $[AE]$ : $AE = 2 \\times AB = 60$ m. Comme $\\overrightarrow{AB} = \\overrightarrow{DC}$, les longueurs sont égales : $DC = 30$ m."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Image d’un triangle par une translation",
+      "enonce": "Sur le plan de la cour d'une école de Kaolack, le triangle $ABC$ a pour côtés $AB = 5$ cm, $BC = 12$ cm et $AC = 13$ cm. On le translate du vecteur $\\overrightarrow{AA'}$ avec $AA' = 4$ cm, et on obtient le triangle $A'B'C'$. 1) Donner les longueurs $A'B'$, $B'C'$ et $A'C'$. 2) Montrer que $ABC$ est rectangle, puis dire ce que l'on peut dire de $A'B'C'$. 3) Calculer $BB'$ et $CC'$.",
+      "corrige_etapes": [
+        "1) La translation conserve les longueurs : $A'B' = 5$ cm, $B'C' = 12$ cm et $A'C' = 13$ cm.",
+        "2) Le plus grand côté est $AC = 13$ cm : $13^2 = 169$ et $5^2 + 12^2 = 25 + 144 = 169$. D'après la réciproque de Pythagore, $ABC$ est rectangle en $B$. La translation conserve les angles : $A'B'C'$ est rectangle en $B'$.",
+        "3) Les vecteurs $\\overrightarrow{AA'}$, $\\overrightarrow{BB'}$ et $\\overrightarrow{CC'}$ sont égaux : ils ont la même longueur. Donc $BB' = CC' = 4$ cm."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Problème : un parallélogramme construit avec des vecteurs",
+      "enonce": "Soit $ABC$ un triangle. Soit $D$ le point tel que $\\overrightarrow{AD} = \\overrightarrow{BC}$. 1) Faire une figure et montrer que $ADCB$ est un parallélogramme. 2) Montrer que $\\overrightarrow{AB} + \\overrightarrow{AD} = \\overrightarrow{AC}$. 3) Soit $I$ le milieu de $[AC]$ : montrer que $I$ est aussi le milieu de $[BD]$. 4) On donne $AB = 7$ cm, $BC = 24$ cm et $AC = 25$ cm : calculer $AD$ et $CD$, puis préciser la nature de $ABC$.",
+      "corrige_etapes": [
+        "1) L'égalité $\\overrightarrow{AD} = \\overrightarrow{BC}$ signifie que $ADCB$ est un parallélogramme : les côtés $[AD]$ et $[BC]$ sont parallèles, de même longueur et de même sens.",
+        "2) Comme $\\overrightarrow{AD} = \\overrightarrow{BC}$, on écrit $\\overrightarrow{AB} + \\overrightarrow{AD} = \\overrightarrow{AB} + \\overrightarrow{BC}$, et d'après Chasles, $\\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{AC}$.",
+        "3) $[AC]$ et $[BD]$ sont les diagonales du parallélogramme $ADCB$ : elles se coupent en leur milieu. Le milieu $I$ de $[AC]$ est donc aussi le milieu de $[BD]$.",
+        "4) $AD = BC = 24$ cm. De plus $\\overrightarrow{DC} = \\overrightarrow{AB}$ (côtés opposés), donc $DC = 7$ cm. Dans $ABC$, $25^2 = 625$ et $7^2 + 24^2 = 49 + 576 = 625$ : $ABC$ est rectangle en $B$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Une translation transforme une droite en :",
+      "options": [
+        "une droite parallèle",
+        "une droite perpendiculaire",
+        "un cercle",
+        "un point"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’image d’une droite par une translation est une droite parallèle."
+    },
+    {
+      "question": "Un vecteur non nul est défini par :",
+      "options": [
+        "son origine seulement",
+        "sa direction, son sens et sa longueur",
+        "sa longueur seulement",
+        "son milieu"
+      ],
+      "correctIndex": 1,
+      "explanation": "Direction, sens et longueur caractérisent un vecteur."
+    },
+    {
+      "question": "Si $\\overrightarrow{AB} = \\overrightarrow{CD}$, alors le parallélogramme est :",
+      "options": [
+        "$ABCD$",
+        "$ABDC$",
+        "$ACBD$",
+        "$ADBC$"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’égalité $overrightarrow{AB} = overrightarrow{CD}$ signifie que $ABDC$ est un parallélogramme."
+    },
+    {
+      "question": "Dans un parallélogramme $ABCD$, on a :",
+      "options": [
+        "$\\overrightarrow{AB} = \\overrightarrow{BC}$",
+        "$\\overrightarrow{AB} = \\overrightarrow{DC}$",
+        "$\\overrightarrow{AB} = \\overrightarrow{CD}$",
+        "$\\overrightarrow{AB} = \\overrightarrow{AD}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les côtés opposés $[AB]$ et $[DC]$ donnent $\\overrightarrow{AB} = \\overrightarrow{DC}$."
+    },
+    {
+      "question": "$\\overrightarrow{EF} + \\overrightarrow{FG}$ est égal à :",
+      "options": [
+        "$\\overrightarrow{GE}$",
+        "$\\overrightarrow{EG}$",
+        "$\\vec{0}$",
+        "$\\overrightarrow{FE}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Relation de Chasles : $\\overrightarrow{EF} + \\overrightarrow{FG} = \\overrightarrow{EG}$."
+    },
+    {
+      "question": "$\\overrightarrow{MN} + \\overrightarrow{NM}$ est égal à :",
+      "options": [
+        "$\\overrightarrow{MN}$",
+        "$2\\overrightarrow{MN}$",
+        "$\\vec{0}$",
+        "$\\overrightarrow{NM}$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Deux vecteurs opposés ont une somme nulle."
+    },
+    {
+      "question": "$K$ est le milieu de $[AB]$ si et seulement si :",
+      "options": [
+        "$\\overrightarrow{AK} = \\overrightarrow{BK}$",
+        "$\\overrightarrow{AK} = \\overrightarrow{KB}$",
+        "$\\overrightarrow{AB} = \\overrightarrow{AK}$",
+        "$\\overrightarrow{KA} = \\overrightarrow{KB}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "De $A$ vers $K$ puis de $K$ vers $B$ : même direction, même sens, même longueur."
+    },
+    {
+      "question": "Les vecteurs $\\overrightarrow{AB}$ et $\\overrightarrow{BA}$ sont :",
+      "options": [
+        "égaux",
+        "opposés",
+        "perpendiculaires",
+        "de longueurs différentes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Même direction, même longueur, sens contraires : ils sont opposés."
+    },
+    {
+      "question": "Si $A'B'$ est l'image de $[AB]$ par une translation et $AB = 9$ cm, alors $A'B'$ vaut :",
+      "options": [
+        "$4{,}5$ cm",
+        "$9$ cm",
+        "$18$ cm",
+        "on ne peut pas savoir"
+      ],
+      "correctIndex": 1,
+      "explanation": "La translation conserve les longueurs."
+    },
+    {
+      "question": "Dans un parallélogramme $ABCD$, $\\overrightarrow{AB} + \\overrightarrow{AD}$ est égal à :",
+      "options": [
+        "$\\overrightarrow{BD}$",
+        "$\\overrightarrow{AC}$",
+        "$\\vec{0}$",
+        "$\\overrightarrow{CA}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Règle du parallélogramme : la somme donne la diagonale $\\overrightarrow{AC}$."
+    },
+    {
+      "question": "Une translation conserve :",
+      "options": [
+        "seulement les longueurs",
+        "les longueurs, les angles et les aires",
+        "rien",
+        "seulement les angles"
+      ],
+      "correctIndex": 1,
+      "explanation": "Une translation conserve longueurs, angles, parallélisme, aires et milieux."
+    }
+  ],
+  "fiche_memo": [
+    "Un vecteur est défini par sa direction, son sens et sa longueur ; deux vecteurs qui ont les trois mêmes caractéristiques sont égaux.",
+    "$\\overrightarrow{AB} = \\overrightarrow{CD}$ équivaut à : $ABDC$ est un parallélogramme. Dans $ABCD$ parallélogramme, $\\overrightarrow{AB} = \\overrightarrow{DC}$.",
+    "$I$ est le milieu de $[AB]$ équivaut à $\\overrightarrow{AI} = \\overrightarrow{IB}$.",
+    "Relation de Chasles : $\\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{AC}$ ; et $\\overrightarrow{AB} + \\overrightarrow{BA} = \\vec{0}$.",
+    "Règle du parallélogramme : si $ABCD$ est un parallélogramme, $\\overrightarrow{AB} + \\overrightarrow{AD} = \\overrightarrow{AC}$.",
+    "La translation conserve longueurs, angles, parallélisme, aires et milieux ; l’image d’une droite lui est parallèle."
+  ],
+  "lexique": [
+    {
+      "terme": "Translation",
+      "definition": "Transformation qui fait glisser tous les points du plan dans la même direction, le même sens et sur la même longueur."
+    },
+    {
+      "terme": "Vecteur",
+      "definition": "Objet défini par une direction, un sens et une longueur, représenté par une flèche."
+    },
+    {
+      "terme": "Origine et extrémité",
+      "definition": "Dans $\\overrightarrow{AB}$, $A$ est l'origine et $B$ l'extrémité."
+    },
+    {
+      "terme": "Vecteur nul",
+      "definition": "Vecteur $\\overrightarrow{AA} = \\vec{0}$ : il n'a ni direction ni longueur."
+    },
+    {
+      "terme": "Vecteurs opposés",
+      "definition": "Vecteurs de même direction et de même longueur mais de sens contraires, comme $\\overrightarrow{AB}$ et $\\overrightarrow{BA}$."
+    },
+    {
+      "terme": "Relation de Chasles",
+      "definition": "Propriété $\\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{AC}$, valable pour trois points quelconques."
+    },
+    {
+      "terme": "Image",
+      "definition": "Point ou figure obtenu par une transformation."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Comment caractérise-t-on un vecteur ?",
+      "back": "Par sa direction, son sens et sa longueur."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Que signifie $\\overrightarrow{AB} = \\overrightarrow{CD}$ ?",
+      "back": "Le quadrilatère $ABDC$ est un parallélogramme (éventuellement aplati)."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Comment traduit-on « I est le milieu de [AB] » ?",
+      "back": "Par l'égalité $\\overrightarrow{AI} = \\overrightarrow{IB}$."
+    },
+    {
+      "tag": "Formule",
+      "front": "Quelle est la relation de Chasles ?",
+      "back": "$\\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{AC}$."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Que conserve une translation ?",
+      "back": "Les longueurs, les angles, le parallélisme, les aires et les milieux."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment construire l’image d’un point par une translation ?",
+      "back": "On trace la parallèle à $(AB)$ par $M$, puis on reporte la longueur $AB$ dans le sens de $A$ vers $B$."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Activités géométriques",
+  "resume_court": "Translations et vecteurs en classe de quatrième : image d'une figure par une translation, direction, sens et longueur d'un vecteur, égalité de vecteurs et parallélogramme, milieu d'un segment et relation de Chasles.",
+  "schemas": [
+    {
+      "id": "4e-maths-11-translation",
+      "titre": "Translation d’un triangle par le vecteur u",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Translation d'un triangle EFG de vecteur u : chaque point glisse du même vecteur et EE'F'F est un parallélogramme\" style=\"max-width:100%;height:auto\">\n  <defs>\n    <marker id=\"a11o\" markerWidth=\"10\" markerHeight=\"8\" refX=\"9\" refY=\"4\" orient=\"auto\"><polygon points=\"0,0 10,4 0,8\" fill=\"#E85D3F\"/></marker>\n    <marker id=\"a11b\" markerWidth=\"10\" markerHeight=\"8\" refX=\"9\" refY=\"4\" orient=\"auto\"><polygon points=\"0,0 10,4 0,8\" fill=\"#3B82F6\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">Translation de vecteur u : tout glisse du même vecteur</text>\n  <polygon points=\"60,230 170,230 100,150\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <polygon points=\"270,160 380,160 310,80\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <line x1=\"170\" y1=\"230\" x2=\"378\" y2=\"162\" stroke=\"#3B82F6\" stroke-width=\"2\" stroke-dasharray=\"6 5\" marker-end=\"url(#a11b)\"/>\n  <line x1=\"100\" y1=\"150\" x2=\"308\" y2=\"82\" stroke=\"#3B82F6\" stroke-width=\"2\" stroke-dasharray=\"6 5\" marker-end=\"url(#a11b)\"/>\n  <line x1=\"60\" y1=\"230\" x2=\"268\" y2=\"162\" stroke=\"#E85D3F\" stroke-width=\"3\" marker-end=\"url(#a11o)\"/>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">\n    <text x=\"44\" y=\"246\">E</text><text x=\"172\" y=\"248\">F</text><text x=\"86\" y=\"144\">G</text>\n    <text x=\"256\" y=\"178\">E'</text><text x=\"384\" y=\"178\">F'</text><text x=\"316\" y=\"76\">G'</text>\n    <text x=\"150\" y=\"216\" fill=\"#E85D3F\">u</text>\n  </g>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">\n    <text x=\"430\" y=\"70\" font-weight=\"700\">Triangle EFG et son image E'F'G'</text>\n    <text x=\"430\" y=\"92\">Les trois flèches ont la même direction,</text>\n    <text x=\"430\" y=\"110\">le même sens et la même longueur.</text>\n    <text x=\"430\" y=\"150\" font-weight=\"700\" fill=\"#E85D3F\">EE' = FF' = GG' = u</text>\n    <text x=\"430\" y=\"172\">Donc EE'F'F est un parallélogramme.</text>\n    <text x=\"430\" y=\"212\" font-weight=\"700\" fill=\"#10B981\">La figure garde ses longueurs,</text>\n    <text x=\"430\" y=\"232\" font-weight=\"700\" fill=\"#10B981\">ses angles et ses directions.</text>\n  </g>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Le triangle $EFG$ glisse du vecteur $\\vec{u}$ et devient $E'F'G'$ : les flèches $EE'$, $FF'$ et $GG'$ sont égales."
+        },
+        {
+          "num": 2,
+          "label": "Comme $\\overrightarrow{EE'} = \\overrightarrow{FF'}$, le quadrilatère $EE'F'F$ est un parallélogramme."
+        }
+      ]
+    }
+  ]
+}

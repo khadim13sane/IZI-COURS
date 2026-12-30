@@ -1,0 +1,497 @@
+{
+  "id": "4eme-maths-14-geometrie-espace",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "mathematiques",
+  "numero_chapitre": 14,
+  "titre_chapitre": "Géométrie dans l’espace",
+  "duree_heures": 12,
+  "objectifs_pedagogiques": [
+    "Décrire les positions relatives de droites et de plans dans l’espace.",
+    "Représenter un solide en perspective cavalière et reconnaître le patron d’une pyramide ou d’un cône.",
+    "Calculer la génératrice d’un cône avec le théorème de Pythagore.",
+    "Calculer le volume d’une pyramide et d’un cône de révolution, et l’aire latérale d’un cône."
+  ],
+  "prerequis": [
+    "Prisme droit, cylindre, volume d’un solide (aire de la base multipliée par la hauteur).",
+    "Aire d’un disque et théorème de Pythagore.",
+    "Conversions d’unités de volume ($1$ L $= 1\\,000$ cm$^3$)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel est le volume d’un cylindre de rayon $2$ cm et de hauteur $5$ cm ? (on garde $\\pi$)",
+      "options": [
+        "$10\\pi$ cm$^3$",
+        "$20\\pi$ cm$^3$",
+        "$50\\pi$ cm$^3$",
+        "$100\\pi$ cm$^3$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\pi R^2 h = \\pi \\times 4 \\times 5 = 20\\pi$ cm$^3$."
+    },
+    {
+      "question": "Quelle est l’aire d’un disque de rayon $3$ cm ?",
+      "options": [
+        "$6\\pi$ cm$^2$",
+        "$9\\pi$ cm$^2$",
+        "$3\\pi$ cm$^2$",
+        "$18\\pi$ cm$^2$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\pi R^2 = 9\\pi$ cm$^2$."
+    },
+    {
+      "question": "Dans un triangle rectangle, de côtés $3$ et $4$ et d’hypoténuse $c$, on a :",
+      "options": [
+        "$c = 5$",
+        "$c = 7$",
+        "$c = 12$",
+        "$c = 25$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$c^2 = 9 + 16 = 25$ donc $c = 5$."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Droites et plans dans l’espace",
+      "introduction": [
+        "Le toit d'une case de Casamance, la pointe d'un cornet d'arachides vendu à Dakar ou la tour d'une mosquée ont tous des formes dans l'espace, qui n'est plus le plan de la feuille. Pour les étudier, il faut d'abord savoir comment se placent des droites et des plans les uns par rapport aux autres."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Positions relatives de deux droites",
+          "contenu": [
+            "Dans le plan, deux droites sont sécantes ou parallèles. Dans l'espace, il existe un troisième cas : les droites peuvent n'être contenues dans aucun plan commun, on dit qu'elles sont **non coplanaires**. Elles n'ont alors aucun point commun et ne sont pas parallèles.",
+            "Exemple dans une boîte parallélépipédique : l'arête verticale d'un coin du plafond et l'arête horizontale du sol à l'opposé ne se coupent jamais et ne sont pas parallèles. Deux droites coplanaires, elles, sont sécantes ou parallèles, comme dans le plan."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Droite et plan, deux plans",
+          "contenu": [
+            "Une droite et un plan peuvent être **sécants** (un seul point commun), **parallèles** (aucun point commun) ou la droite peut être **contenue** dans le plan. Deux plans distincts sont soit **parallèles**, soit **sécants** : dans ce cas, leur intersection est une droite.",
+            "Par exemple, le plancher et le plafond d'une salle de classe sont des plans parallèles, alors qu'un mur et le plancher sont des plans sécants qui se coupent suivant une droite : le bord du mur."
+          ]
+        },
+        {
+          "numero": "1.3",
+          "titre": "Droite perpendiculaire à un plan",
+          "contenu": [
+            "Une droite est **perpendiculaire à un plan** en un point $H$ si elle est perpendiculaire à deux droites sécantes de ce plan passant par $H$. Elle est alors perpendiculaire à **toutes** les droites du plan passant par $H$. Un poteau planté droit dans un sol plat est perpendiculaire au sol : il est perpendiculaire à toutes les directions du sol.",
+            "La **hauteur** d'un solide est la distance orthogonale d'un sommet à un plan. Dans une pyramide, la hauteur issue du sommet $S$ est le segment $[SH]$ où $H$ est le projeté orthogonal de $S$ sur le plan de la base."
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Pyramide et cône de révolution",
+      "introduction": [
+        "Ces deux solides se terminent en pointe. La pyramide a une base polygonale ; le cône de révolution a pour base un disque. Dans les deux cas, toutes les faces latérales se rejoignent en un même sommet."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "La pyramide",
+          "contenu": [
+            "Une **pyramide** a pour base un polygone et pour faces latérales des triangles qui ont un sommet commun $S$. Si la base a $n$ côtés, la pyramide a $n$ faces latérales, $n + 1$ sommets et $2n$ arêtes. Une pyramide à base carrée a donc $5$ faces, $5$ sommets et $8$ arêtes.",
+            "Sa **hauteur** $h$ est la distance du sommet $S$ au plan de la base. Une pyramide est **régulière** si sa base est un polygone régulier et si le pied de la hauteur est le centre de la base : ses faces latérales sont alors des triangles isocèles superposables."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Le cône de révolution",
+          "contenu": [
+            "Le **cône de révolution** est engendré par la rotation d'un triangle rectangle $SOA$ autour du côté $[SO]$ de l'angle droit. Sa base est un disque de centre $O$ et de rayon $R = OA$ ; sa hauteur est $h = SO$ ; sa **génératrice** est le segment $[SA]$ de longueur $g$.",
+            "Dans le triangle $SOA$ rectangle en $O$, le théorème de Pythagore donne $g^2 = R^2 + h^2$. Pour $R = 3$ cm et $h = 4$ cm, on obtient $g^2 = 9 + 16 = 25$, donc $g = 5$ cm. Le schéma représente ce cône en perspective cavalière."
+          ],
+          "formules": [
+            "g^2 = R^2 + h^2"
+          ]
+        },
+        {
+          "numero": "2.3",
+          "titre": "Perspective cavalière et patrons",
+          "contenu": [
+            "En **perspective cavalière**, on représente la face de devant en vraie grandeur, on dessine en pointillés les arêtes cachées, et deux droites parallèles dans l'espace restent parallèles sur le dessin. Les cercles horizontaux sont représentés par des ovales : sur le schéma, la base du cône est une ellipse dont la partie arrière est en pointillés.",
+            "Le **patron** d'un cône est formé d'un disque (la base) et d'un secteur circulaire de rayon $g$ (la surface latérale), dont l'arc a pour longueur $2\\pi R$. Pour $R = 3$ et $g = 5$, le secteur est un arc de $\\frac{3}{5}$ de tour, soit $360° \\times \\frac{3}{5} = 216°$. Le patron d'une pyramide est formé de sa base et de ses faces triangulaires accolées."
+          ],
+          "tableau": {
+            "titre": "Pyramide et cône de révolution",
+            "headers": [
+              "Solide",
+              "Base",
+              "Faces latérales",
+              "Hauteur"
+            ],
+            "rows": [
+              [
+                "Pyramide",
+                "polygone",
+                "triangles",
+                "distance de $S$ au plan de la base"
+              ],
+              [
+                "Cône de révolution",
+                "disque de rayon $R$",
+                "surface courbe de génératrice $g$",
+                "$SO$, avec $g^2 = R^2 + h^2$"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "4e-maths-14-cone"
+      ]
+    },
+    {
+      "titre": "Volumes et aire latérale",
+      "introduction": [
+        "Pour mesurer ce que peut contenir un cornet ou la quantité de matériau d'un toit, on calcule des volumes et des aires. Le volume d'une pointe est le tiers de celui du solide « plein » qui a la même base et la même hauteur."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Volume d’une pyramide",
+          "contenu": [
+            "**Propriété.** Le volume d'une pyramide de hauteur $h$ et d'aire de base $\\mathcal{B}$ est $V = \\frac{1}{3} \\times \\mathcal{B} \\times h$. Trois pyramides identiques de même base et de même hauteur remplissent un prisme de même base et de même hauteur, dont le volume est $\\mathcal{B} \\times h$.",
+            "Exemple : une pyramide a pour base un rectangle de $5$ cm sur $4$ cm et pour hauteur $9$ cm. L'aire de la base est $20$ cm$^2$, donc $V = \\frac{1}{3} \\times 20 \\times 9 = 60$ cm$^3$."
+          ],
+          "formules": [
+            "V = \\frac{1}{3} \\times \\mathcal{B} \\times h"
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Volume d’un cône de révolution",
+          "contenu": [
+            "La formule est la même, avec la base circulaire d'aire $\\pi R^2$ : $V = \\frac{1}{3} \\times \\pi R^2 \\times h$. Le cône occupe donc le tiers du volume d'un cylindre de même base et de même hauteur.",
+            "Exemple : un cornet de rayon $R = 3$ cm et de hauteur $h = 7$ cm a pour volume $V = \\frac{1}{3} \\times \\pi \\times 3^2 \\times 7 = 21\\pi$ cm$^3$, soit environ $65{,}94$ cm$^3$ avec $\\pi \\approx 3{,}14$."
+          ],
+          "formules": [
+            "V = \\frac{1}{3} \\times \\pi R^2 \\times h"
+          ],
+          "methode": {
+            "titre": "Calculer le volume d’un cône ou d’une pyramide",
+            "etapes": [
+              "On identifie la base et la hauteur (distance du sommet au plan de la base, et non la génératrice).",
+              "On calcule l’aire de la base : $\\pi R^2$ pour un cône, aire du polygone pour une pyramide.",
+              "On applique $V = \\frac{1}{3} \\times \\mathcal{B} \\times h$ en gardant les mêmes unités.",
+              "On donne le résultat avec l’unité de volume (cm$^3$, m$^3$) et, si besoin, une valeur approchée."
+            ]
+          }
+        },
+        {
+          "numero": "3.3",
+          "titre": "Aire latérale du cône et pièges",
+          "contenu": [
+            "L'aire de la surface latérale d'un cône de révolution est $\\mathcal{A} = \\pi \\times R \\times g$. Pour $R = 3$ cm et $g = 5$ cm, on trouve $\\mathcal{A} = 15\\pi$ cm$^2$, soit environ $47{,}1$ cm$^2$ : c'est la quantité de papier nécessaire pour la partie courbe d'un cornet.",
+            "Pour passer des cm$^3$ aux litres, on divise par $1\\,000$ : un récipient de $2\\,000$ cm$^3$ contient $2$ L. Ainsi un cornet de $300$ cm$^3$ contient environ $0{,}3$ L d'arachides."
+          ],
+          "attention": "Méthode et pièges fréquents : dans la formule du volume, on utilise la **hauteur** $h$ (perpendiculaire à la base) et non la génératrice $g$, qui est plus longue. N'oublie pas le facteur $\\frac{1}{3}$ : sans lui, tu calcules le volume du cylindre ou du prisme. Vérifie enfin les unités : une aire s'exprime en cm$^2$, un volume en cm$^3$, et tous les segments doivent être dans la même unité avant de calculer."
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Volumes de pyramides",
+      "enonce": "Calculer le volume de chaque pyramide : a) base rectangulaire de $5$ cm sur $4$ cm, hauteur $9$ cm ; b) base carrée de côté $6$ cm, hauteur $10$ cm ; c) base triangulaire rectangle de côtés $6$ cm et $8$ cm de l'angle droit, hauteur $9$ cm.",
+      "corrige_etapes": [
+        "a) L'aire de la base est $5 \\times 4 = 20$ cm$^2$ : $V = \\frac{1}{3} \\times 20 \\times 9 = 60$ cm$^3$.",
+        "b) L'aire de la base est $6^2 = 36$ cm$^2$ : $V = \\frac{1}{3} \\times 36 \\times 10 = 120$ cm$^3$.",
+        "c) L'aire de la base est $\\frac{6 \\times 8}{2} = 24$ cm$^2$ : $V = \\frac{1}{3} \\times 24 \\times 9 = 72$ cm$^3$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Volume d’un cône",
+      "enonce": "Un cône de révolution a pour rayon $R = 3$ cm et pour hauteur $h = 7$ cm. 1) Calculer son volume exact en fonction de $\\pi$. 2) Donner une valeur approchée en prenant $\\pi \\approx 3{,}14$, arrondie au cm$^3$ près. 3) Exprimer ce volume en millilitres, sachant que $1$ cm$^3$ $= 1$ mL.",
+      "corrige_etapes": [
+        "1) $V = \\frac{1}{3} \\times \\pi \\times 3^2 \\times 7 = \\frac{1}{3} \\times 63\\pi = 21\\pi$ cm$^3$.",
+        "2) $V \\approx 21 \\times 3{,}14 = 65{,}94$ cm$^3$, soit environ $66$ cm$^3$.",
+        "3) Comme $1$ cm$^3$ correspond à $1$ mL, le cône contient environ $66$ mL."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Génératrice et hauteur d’un cône",
+      "enonce": "1) Un cône a pour génératrice $g = 13$ cm et pour rayon $R = 5$ cm : calculer sa hauteur $h$. 2) Un cône a pour rayon $R = 6$ cm et pour hauteur $h = 8$ cm : calculer sa génératrice $g$. 3) Calculer le volume exact du cône de la question 1.",
+      "corrige_etapes": [
+        "1) Dans le triangle rectangle $SOA$, $h^2 = g^2 - R^2 = 169 - 25 = 144$, donc $h = 12$ cm.",
+        "2) $g^2 = R^2 + h^2 = 36 + 64 = 100$, donc $g = 10$ cm.",
+        "3) $V = \\frac{1}{3} \\times \\pi \\times 5^2 \\times 12 = \\frac{1}{3} \\times 300\\pi = 100\\pi$ cm$^3$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Les cornets d’arachides de Dakar",
+      "enonce": "Une marchande de Dakar vend des arachides dans des cornets en papier de forme conique, de rayon $R = 6$ cm et de hauteur $h = 8$ cm. On prend $\\pi \\approx 3{,}14$. 1) Calculer la génératrice $g$. 2) Calculer le volume d'un cornet, arrondi au cm$^3$ près. 3) Calculer l'aire latérale d'un cornet. 4) Un sac contient $2$ L d'arachides : combien de cornets entiers peut-on remplir ? Chaque cornet est vendu $150$ FCFA : quelle est la recette ?",
+      "corrige_etapes": [
+        "1) $g^2 = 6^2 + 8^2 = 36 + 64 = 100$, donc $g = 10$ cm.",
+        "2) $V = \\frac{1}{3} \\times \\pi \\times 6^2 \\times 8 = 96\\pi \\approx 96 \\times 3{,}14 = 301{,}44$ cm$^3$, soit environ $301$ cm$^3$.",
+        "3) $\\mathcal{A} = \\pi \\times R \\times g = 60\\pi \\approx 188{,}4$ cm$^2$.",
+        "4) Le sac contient $2\\,000$ cm$^3$ et $2\\,000 \\div 301{,}44 \\approx 6{,}63$ : on remplit $6$ cornets entiers. La recette vaut $6 \\times 150 = 900$ FCFA."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Le toit pyramidal d’une case",
+      "enonce": "Le toit d'une case de Casamance est une pyramide régulière à base carrée de côté $6$ m et de hauteur $4$ m. 1) Calculer le volume d'air sous le toit. 2) Soit $a$ la hauteur d'une face triangulaire (issue du sommet) : montrer que $a^2 = h^2 + 3^2$ et calculer $a$. 3) Calculer l'aire d'une face, puis l'aire totale du toit. 4) La paille coûte $2\\,500$ FCFA le m$^2$ : quel est le coût de la couverture ?",
+      "corrige_etapes": [
+        "1) $V = \\frac{1}{3} \\times 6^2 \\times 4 = \\frac{1}{3} \\times 36 \\times 4 = 48$ m$^3$.",
+        "2) La hauteur $h$, le demi-côté $3$ m de la base et la hauteur $a$ de la face forment un triangle rectangle d'hypoténuse $a$. D'après Pythagore, $a^2 = 4^2 + 3^2 = 16 + 9 = 25$, donc $a = 5$ m.",
+        "3) Une face triangulaire a pour aire $\\frac{6 \\times 5}{2} = 15$ m$^2$. Le toit a quatre faces : $4 \\times 15 = 60$ m$^2$.",
+        "4) Le coût de la couverture est $60 \\times 2\\,500 = 150\\,000$ FCFA."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Problème : un cône de révolution",
+      "enonce": "Un cône de révolution de sommet $S$ a pour base un disque de centre $O$ et de rayon $9$ cm, et sa hauteur $SO$ mesure $12$ cm. On prend $\\pi \\approx 3{,}14$. 1) Soit $A$ un point du cercle de base : donner la nature du triangle $SOA$ et calculer la génératrice $SA$. 2) Calculer le volume exact du cône, puis une valeur approchée. 3) Calculer l'aire latérale exacte, puis une valeur approchée. 4) On considère un cylindre de même base et de même hauteur : calculer son volume exact et le rapport entre le volume du cône et celui du cylindre.",
+      "corrige_etapes": [
+        "1) $[SO]$ est la hauteur, perpendiculaire au plan de la base : le triangle $SOA$ est rectangle en $O$. Par Pythagore, $SA^2 = 9^2 + 12^2 = 81 + 144 = 225$, donc $SA = 15$ cm.",
+        "2) $V = \\frac{1}{3} \\times \\pi \\times 9^2 \\times 12 = \\frac{1}{3} \\times 972\\pi = 324\\pi$ cm$^3$, soit environ $324 \\times 3{,}14 = 1\\,017{,}36$ cm$^3$.",
+        "3) $\\mathcal{A} = \\pi \\times R \\times g = \\pi \\times 9 \\times 15 = 135\\pi$ cm$^2$, soit environ $135 \\times 3{,}14 = 423{,}9$ cm$^2$.",
+        "4) Le cylindre a pour volume $\\pi \\times 9^2 \\times 12 = 972\\pi$ cm$^3$. Le rapport vaut $\\frac{324\\pi}{972\\pi} = \\frac{1}{3}$ : le cône occupe le tiers du cylindre."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Deux droites de l'espace qui n'ont aucun point commun et ne sont pas parallèles sont :",
+      "options": [
+        "sécantes",
+        "confondues",
+        "non coplanaires",
+        "perpendiculaires"
+      ],
+      "correctIndex": 2,
+      "explanation": "Elles ne sont contenues dans aucun plan commun : elles sont non coplanaires."
+    },
+    {
+      "question": "L'intersection de deux plans sécants est :",
+      "options": [
+        "un point",
+        "une droite",
+        "un plan",
+        "vide"
+      ],
+      "correctIndex": 1,
+      "explanation": "Deux plans sécants se coupent suivant une droite."
+    },
+    {
+      "question": "Une droite est perpendiculaire à un plan si elle est perpendiculaire à :",
+      "options": [
+        "une seule droite du plan",
+        "deux droites sécantes du plan",
+        "une droite parallèle au plan",
+        "aucune droite du plan"
+      ],
+      "correctIndex": 1,
+      "explanation": "Deux droites sécantes du plan, passant par le pied, suffisent."
+    },
+    {
+      "question": "Les faces latérales d'une pyramide sont des :",
+      "options": [
+        "rectangles",
+        "triangles",
+        "carrés",
+        "disques"
+      ],
+      "correctIndex": 1,
+      "explanation": "Elles sont triangulaires et se rejoignent au sommet."
+    },
+    {
+      "question": "Une pyramide à base carrée possède :",
+      "options": [
+        "$4$ faces",
+        "$5$ faces",
+        "$6$ faces",
+        "$8$ faces"
+      ],
+      "correctIndex": 1,
+      "explanation": "Quatre faces latérales et une base : $5$ faces."
+    },
+    {
+      "question": "Dans un cône de rayon $R = 3$ cm et de hauteur $h = 4$ cm, la génératrice vaut :",
+      "options": [
+        "$7$ cm",
+        "$5$ cm",
+        "$12$ cm",
+        "$25$ cm"
+      ],
+      "correctIndex": 1,
+      "explanation": "$g^2 = 9 + 16 = 25$ donc $g = 5$ cm."
+    },
+    {
+      "question": "Le volume d'une pyramide de base d'aire $\\\\mathcal{B}$ et de hauteur $h$ est :",
+      "options": [
+        "$\\mathcal{B} \\times h$",
+        "$\\frac{1}{3}\\mathcal{B} h$",
+        "$\\frac{1}{2}\\mathcal{B} h$",
+        "$3\\mathcal{B} h$"
+      ],
+      "correctIndex": 1,
+      "explanation": "On prend le tiers du produit de l'aire de la base par la hauteur."
+    },
+    {
+      "question": "Une pyramide a une base carrée de côté $6$ cm et une hauteur de $10$ cm. Son volume est :",
+      "options": [
+        "$360$ cm$^3$",
+        "$120$ cm$^3$",
+        "$60$ cm$^3$",
+        "$180$ cm$^3$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\frac{1}{3} \\times 36 \\times 10 = 120$ cm$^3$."
+    },
+    {
+      "question": "Un cône a une base d'aire $18$ cm$^2$ et une hauteur de $5$ cm. Son volume est :",
+      "options": [
+        "$90$ cm$^3$",
+        "$30$ cm$^3$",
+        "$45$ cm$^3$",
+        "$15$ cm$^3$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\frac{1}{3} \\times 18 \\times 5 = 30$ cm$^3$."
+    },
+    {
+      "question": "Le volume d'un cône de rayon $3$ cm et de hauteur $4$ cm est :",
+      "options": [
+        "$36\\pi$ cm$^3$",
+        "$12\\pi$ cm$^3$",
+        "$9\\pi$ cm$^3$",
+        "$15\\pi$ cm$^3$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\frac{1}{3} \\times \\pi \\times 9 \\times 4 = 12\\pi$ cm$^3$."
+    },
+    {
+      "question": "Dans la formule du volume d'un cône, on utilise :",
+      "options": [
+        "la génératrice $g$",
+        "la hauteur $h$",
+        "le diamètre seulement",
+        "le périmètre de la base"
+      ],
+      "correctIndex": 1,
+      "explanation": "On utilise la hauteur, perpendiculaire à la base, et non la génératrice."
+    }
+  ],
+  "fiche_memo": [
+    "Deux droites de l’espace peuvent être sécantes, parallèles ou non coplanaires ; deux plans distincts sont parallèles ou sécants suivant une droite.",
+    "Une droite est perpendiculaire à un plan si elle est perpendiculaire à deux droites sécantes de ce plan.",
+    "Pyramide : base polygonale, faces latérales triangulaires ; sa hauteur est la distance du sommet au plan de la base.",
+    "Cône de révolution : base de rayon $R$, hauteur $h$, génératrice $g$ avec $g^2 = R^2 + h^2$.",
+    "Volume d'une pyramide ou d'un cône : $V = \\frac{1}{3} \\times \\mathcal{B} \\times h$ ; pour un cône $\\mathcal{B} = \\pi R^2$.",
+    "Aire latérale d'un cône : $\\pi R g$ ; $1$ L $= 1\\,000$ cm$^3$."
+  ],
+  "lexique": [
+    {
+      "terme": "Droites non coplanaires",
+      "definition": "Droites de l’espace qui ne sont contenues dans aucun plan commun : ni sécantes ni parallèles."
+    },
+    {
+      "terme": "Perspective cavalière",
+      "definition": "Représentation d’un solide en conservant la face avant en vraie grandeur et le parallélisme."
+    },
+    {
+      "terme": "Pyramide",
+      "definition": "Solide ayant une base polygonale et des faces latérales triangulaires qui se rejoignent en un sommet."
+    },
+    {
+      "terme": "Cône de révolution",
+      "definition": "Solide engendré par la rotation d’un triangle rectangle autour d’un côté de l’angle droit."
+    },
+    {
+      "terme": "Génératrice",
+      "definition": "Segment qui joint le sommet du cône à un point du cercle de base."
+    },
+    {
+      "terme": "Patron",
+      "definition": "Figure plane qui, une fois pliée, forme le solide."
+    },
+    {
+      "terme": "Hauteur",
+      "definition": "Distance du sommet au plan de la base, mesurée perpendiculairement à celle-ci."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Que signifie « droites non coplanaires » ?",
+      "back": "Elles ne sont dans aucun plan commun : sans point commun et non parallèles."
+    },
+    {
+      "tag": "Propriété",
+      "front": "À quelle condition une droite est-elle perpendiculaire à un plan ?",
+      "back": "Si elle est perpendiculaire à deux droites sécantes de ce plan."
+    },
+    {
+      "tag": "Formule",
+      "front": "Quelle relation lie R, h et g dans un cône ?",
+      "back": "$g^2 = R^2 + h^2$ (Pythagore dans le triangle $SOA$)."
+    },
+    {
+      "tag": "Formule",
+      "front": "Quel est le volume d’une pyramide ?",
+      "back": "$V = \\frac{1}{3} \\times \\mathcal{B} \\times h$."
+    },
+    {
+      "tag": "Formule",
+      "front": "Quel est le volume d’un cône de révolution ?",
+      "back": "$V = \\frac{1}{3} \\times \\pi R^2 \\times h$."
+    },
+    {
+      "tag": "Formule",
+      "front": "Quelle est l’aire latérale d’un cône ?",
+      "back": "$\\pi \\times R \\times g$."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Activités géométriques",
+  "resume_court": "Géométrie dans l'espace en classe de quatrième : positions relatives de droites et de plans, perspective cavalière, pyramide et cône de révolution, génératrice, patron, aire latérale du cône et volume de la pyramide et du cône.",
+  "schemas": [
+    {
+      "id": "4e-maths-14-cone",
+      "titre": "Cône de révolution : rayon, hauteur et génératrice",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Cône de révolution de sommet S, de rayon R égal à 3, de hauteur h égale à 4 et de génératrice g égale à 5 en perspective cavalière\" style=\"max-width:100%;height:auto\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">Cône de révolution : R = 3, h = 4, g = 5</text>\n  <path d=\"M 110 232 A 90 26 0 0 1 290 232\" fill=\"none\" stroke=\"#0F172A\" stroke-width=\"1.8\" stroke-dasharray=\"6 5\"/>\n  <path d=\"M 110 232 A 90 26 0 0 0 290 232\" fill=\"#DBEAFE\" fill-opacity=\"0.6\" stroke=\"#0F172A\" stroke-width=\"2.5\"/>\n  <line x1=\"200\" y1=\"45\" x2=\"110\" y2=\"232\" stroke=\"#0F172A\" stroke-width=\"2.5\"/>\n  <line x1=\"200\" y1=\"45\" x2=\"290\" y2=\"232\" stroke=\"#10B981\" stroke-width=\"3.5\"/>\n  <line x1=\"200\" y1=\"45\" x2=\"200\" y2=\"232\" stroke=\"#E85D3F\" stroke-width=\"2.5\" stroke-dasharray=\"6 5\"/>\n  <line x1=\"200\" y1=\"232\" x2=\"290\" y2=\"232\" stroke=\"#3B82F6\" stroke-width=\"3.5\"/>\n  <polyline points=\"200,220 212,220 212,232\" fill=\"none\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n  <circle cx=\"200\" cy=\"45\" r=\"4\" fill=\"#0F172A\"/><circle cx=\"200\" cy=\"232\" r=\"4\" fill=\"#0F172A\"/>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">\n    <text x=\"208\" y=\"40\">S</text><text x=\"180\" y=\"250\">O</text><text x=\"296\" y=\"246\">A</text>\n    <text x=\"206\" y=\"140\" fill=\"#E85D3F\">h</text>\n    <text x=\"242\" y=\"226\" fill=\"#3B82F6\">R</text>\n    <text x=\"256\" y=\"138\" fill=\"#10B981\">g</text>\n  </g>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">\n    <text x=\"420\" y=\"70\" font-weight=\"700\">Triangle SOA rectangle en O</text>\n    <text x=\"420\" y=\"92\">Le cône est engendré par la rotation</text>\n    <text x=\"420\" y=\"110\">de ce triangle autour de la hauteur [SO].</text>\n    <text x=\"420\" y=\"150\" font-weight=\"700\" fill=\"#10B981\">g² = R² + h² : 9 + 16 = 25, g = 5</text>\n    <text x=\"420\" y=\"190\" font-weight=\"700\" fill=\"#E85D3F\">Volume : V = (1/3) × π × R² × h</text>\n    <text x=\"420\" y=\"210\" font-weight=\"700\" fill=\"#E85D3F\">V = (1/3) × π × 9 × 4 = 12π</text>\n    <text x=\"420\" y=\"250\" font-weight=\"700\" fill=\"#3B82F6\">Aire latérale : π × R × g = 15π</text>\n  </g>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Le triangle $SOA$ est rectangle en $O$ : $[SO]$ est la hauteur $h$, $[OA]$ le rayon $R$ de la base et $[SA]$ la génératrice $g$."
+        },
+        {
+          "num": 2,
+          "label": "Avec $R = 3$ et $h = 4$, on obtient $g = 5$ ; le volume est $\\frac{1}{3}\\pi R^2 h = 12\\pi$ et l'aire latérale $\\pi R g = 15\\pi$."
+        }
+      ]
+    }
+  ]
+}

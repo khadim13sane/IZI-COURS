@@ -52284,6 +52284,2011 @@ export const GENERATED_CHAPTERS_RAW = [
     ]
   },
   {
+    "id": "4eme-maths-11-translations-vecteurs",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "mathematiques",
+    "numero_chapitre": 11,
+    "titre_chapitre": "Translations et vecteurs",
+    "duree_heures": 8,
+    "objectifs_pedagogiques": [
+      "Construire l’image d’un point ou d’une figure par une translation.",
+      "Caractériser un vecteur par sa direction, son sens et sa longueur.",
+      "Utiliser l’égalité de deux vecteurs pour démontrer qu’un quadrilatère est un parallélogramme ou qu’un point est un milieu.",
+      "Simplifier une somme de vecteurs avec la relation de Chasles."
+    ],
+    "prerequis": [
+      "Propriétés du parallélogramme (côtés opposés parallèles et de même longueur, diagonales de même milieu).",
+      "Milieu d’un segment et symétrie centrale.",
+      "Tracer une parallèle à une droite donnée avec la règle et l’équerre."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Dans un parallélogramme $ABCD$, les côtés $[AB]$ et $[DC]$ sont :",
+        "options": [
+          "perpendiculaires",
+          "parallèles et de même longueur",
+          "de longueurs différentes",
+          "sécants en $A$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les côtés opposés d’un parallélogramme sont parallèles et de même longueur."
+      },
+      {
+        "question": "Les diagonales d’un parallélogramme ont :",
+        "options": [
+          "le même milieu",
+          "la même direction",
+          "des longueurs égales toujours",
+          "un angle de $45°$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les diagonales d’un parallélogramme se coupent en leur milieu."
+      },
+      {
+        "question": "Une translation transforme une figure en une figure :",
+        "options": [
+          "plus grande",
+          "plus petite",
+          "de même forme et de même taille",
+          "déformée"
+        ],
+        "correctIndex": 2,
+        "explanation": "La figure glisse sans être tournée ni déformée."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "La translation",
+        "introduction": [
+          "Quand le bac traverse le fleuve à Saint-Louis, il glisse d'une rive à l'autre sans tourner : chaque point du bateau se déplace dans la même direction, dans le même sens et sur la même distance. Les mathématiciens appellent ce mouvement une translation, et la flèche qui le décrit un vecteur."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Glisser une figure sans la tourner",
+            "contenu": [
+              "Soit $A$ et $B$ deux points distincts. La **translation de vecteur $\\overrightarrow{AB}$** fait glisser tout point $M$ du plan vers un point $M'$ tel que $MM'$ ait la même direction, le même sens et la même longueur que $AB$. On dit que $M'$ est l'**image** de $M$.",
+              "Dans le schéma, le triangle $EFG$ glisse du vecteur $\\vec{u}$ : les points $E'$, $F'$ et $G'$ sont les images de $E$, $F$ et $G$. Les trois flèches $EE'$, $FF'$ et $GG'$ sont parallèles, de même sens et de même longueur."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Ce que la translation conserve",
+            "contenu": [
+              "La translation ne déforme rien : l'image d'une figure lui est **superposable**. Une translation conserve les longueurs, les angles, l'alignement, le parallélisme, les aires et les milieux. L'image d'une droite est une droite qui lui est parallèle.",
+              "Par exemple, si $A'B'C'$ est l'image de $ABC$ avec $AB = 5$ cm et $\\widehat{B} = 90°$, alors $A'B' = 5$ cm et $\\widehat{B'} = 90°$. Seule la position change : les mesures restent les mêmes."
+            ]
+          },
+          {
+            "numero": "1.3",
+            "titre": "Construire l’image d’une figure",
+            "contenu": [
+              "Pour construire l'image $M'$ d'un point $M$ par la translation de vecteur $\\overrightarrow{AB}$, on trace la parallèle à $(AB)$ passant par $M$, puis on reporte sur elle la longueur $AB$ dans le sens de $A$ vers $B$ avec le compas. Pour une figure, on construit l'image de chacun de ses sommets, puis on les relie."
+            ],
+            "methode": {
+              "titre": "Construire l’image d’un triangle par une translation",
+              "etapes": [
+                "On repère le vecteur : sa direction, son sens et sa longueur.",
+                "Par chaque sommet, on trace la parallèle à la direction du vecteur.",
+                "Sur chaque parallèle, on reporte la longueur du vecteur dans le bon sens.",
+                "On relie les trois images et on contrôle que les côtés sont parallèles à ceux du triangle de départ."
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "4e-maths-11-translation"
+        ]
+      },
+      {
+        "titre": "Les vecteurs",
+        "introduction": [
+          "Un vecteur est le « programme de déplacement » d'une translation. Savoir quand deux vecteurs sont égaux permet de démontrer des propriétés de parallélogrammes et de milieux, sans refaire la figure."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Direction, sens et longueur",
+            "contenu": [
+              "Un vecteur non nul $\\overrightarrow{AB}$ est défini par trois caractéristiques : sa **direction** (celle de la droite $(AB)$), son **sens** (de $A$ vers $B$) et sa **longueur** (la distance $AB$). Le point $A$ est l'**origine** et $B$ l'**extrémité**.",
+              "Le vecteur $\\overrightarrow{AA}$ est le **vecteur nul**, noté $\\vec{0}$. Le vecteur $\\overrightarrow{BA}$ a la même direction et la même longueur que $\\overrightarrow{AB}$, mais le sens contraire : on dit que c'est son **opposé**."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Égalité de vecteurs et parallélogramme",
+            "contenu": [
+              "Deux vecteurs sont **égaux** s'ils ont la même direction, le même sens et la même longueur. Un vecteur peut donc être dessiné à plusieurs endroits du plan : seuls comptent ces trois caractéristiques, pas la position de la flèche.",
+              "**Propriété fondamentale.** $\\overrightarrow{AB} = \\overrightarrow{CD}$ équivaut à dire que $ABDC$ est un parallélogramme (éventuellement aplati). Dans un parallélogramme $ABCD$, on a donc $\\overrightarrow{AB} = \\overrightarrow{DC}$ et $\\overrightarrow{AD} = \\overrightarrow{BC}$."
+            ],
+            "formules": [
+              "\\overrightarrow{AB} = \\overrightarrow{CD} \\iff ABDC \\text{ est un parallélogramme}"
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Démontrer un parallélogramme",
+                "enonce": "$ABCD$ est un parallélogramme et $E$ est le point tel que $\\overrightarrow{BE} = \\overrightarrow{AB}$. Montrer que $BECD$ est un parallélogramme.",
+                "etapes": [
+                  "$ABCD$ est un parallélogramme, donc $\\overrightarrow{AB} = \\overrightarrow{DC}$.",
+                  "Par hypothèse, $\\overrightarrow{BE} = \\overrightarrow{AB}$. On en déduit $\\overrightarrow{BE} = \\overrightarrow{DC}$.",
+                  "L'égalité $\\overrightarrow{BE} = \\overrightarrow{DC}$ signifie que $BECD$ est un parallélogramme."
+                ],
+                "conclusion": "$BECD$ est un parallélogramme."
+              }
+            ]
+          },
+          {
+            "numero": "2.3",
+            "titre": "Vecteurs et milieu d’un segment",
+            "contenu": [
+              "Le point $I$ est le **milieu** de $[AB]$ si et seulement si $\\overrightarrow{AI} = \\overrightarrow{IB}$. Dans ce cas, le vecteur $\\overrightarrow{AB}$ est le double de $\\overrightarrow{AI}$. Cette écriture est très utile : elle remplace la phrase « $I$ est le milieu » par une égalité qu'on peut calculer."
+            ],
+            "tableau": {
+              "titre": "Traduire une situation géométrique en vecteurs",
+              "headers": [
+                "Situation",
+                "Égalité vectorielle"
+              ],
+              "rows": [
+                [
+                  "$I$ est le milieu de $[AB]$",
+                  "$\\overrightarrow{AI} = \\overrightarrow{IB}$"
+                ],
+                [
+                  "$ABCD$ est un parallélogramme",
+                  "$\\overrightarrow{AB} = \\overrightarrow{DC}$"
+                ],
+                [
+                  "$M'$ est l'image de $M$ par la translation de vecteur $\\overrightarrow{AB}$",
+                  "$\\overrightarrow{MM'} = \\overrightarrow{AB}$"
+                ],
+                [
+                  "Deux points $A$ et $B$ confondus",
+                  "$\\overrightarrow{AB} = \\vec{0}$"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Somme de vecteurs et relation de Chasles",
+        "introduction": [
+          "Enchaîner deux déplacements revient à en faire un seul. Un livreur qui va de Dakar à Thiès, puis de Thiès à Kaolack, a fait le même déplacement résultant que s'il était allé directement de Dakar à Kaolack. Cette idée donne la somme de deux vecteurs."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "La relation de Chasles",
+            "contenu": [
+              "**Relation de Chasles.** Pour trois points quelconques $A$, $B$ et $C$ : $\\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{AC}$. L'extrémité du premier vecteur est l'origine du second, et la somme va de la première origine à la dernière extrémité.",
+              "On peut enchaîner autant de vecteurs que l'on veut : $\\overrightarrow{AB} + \\overrightarrow{BC} + \\overrightarrow{CD} = \\overrightarrow{AD}$. Les points intermédiaires $B$ et $C$ disparaissent."
+            ],
+            "formules": [
+              "\\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{AC}"
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Opposé et vecteur nul",
+            "contenu": [
+              "D'après Chasles, $\\overrightarrow{AB} + \\overrightarrow{BA} = \\overrightarrow{AA} = \\vec{0}$ : deux vecteurs opposés ont une somme nulle. Ajouter le vecteur nul ne change rien : $\\overrightarrow{AB} + \\vec{0} = \\overrightarrow{AB}$.",
+              "Si les vecteurs ne s'enchaînent pas, on réordonne la somme (l'addition de vecteurs peut se faire dans n'importe quel ordre) : $\\overrightarrow{AB} + \\overrightarrow{CA} + \\overrightarrow{BC} = \\overrightarrow{CA} + \\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{CC} = \\vec{0}$."
+            ]
+          },
+          {
+            "numero": "3.3",
+            "titre": "La règle du parallélogramme",
+            "contenu": [
+              "Si $ABCD$ est un parallélogramme, alors $\\overrightarrow{AB} + \\overrightarrow{AD} = \\overrightarrow{AC}$. En effet $\\overrightarrow{AD} = \\overrightarrow{BC}$, donc $\\overrightarrow{AB} + \\overrightarrow{AD} = \\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{AC}$ d'après Chasles. La somme de deux côtés consécutifs est la diagonale qui part du même sommet."
+            ],
+            "attention": "Méthode et pièges fréquents : dans $\\overrightarrow{AB} = \\overrightarrow{CD}$, le parallélogramme est $ABDC$ et non $ABCD$ : les sommets du parallélogramme se lisent en faisant le tour de la figure, donc $A$, $B$, $D$, $C$ dans cet ordre. Dessine toujours une figure rapide. Pour Chasles, vérifie que l'extrémité du premier vecteur est l'origine du suivant ; sinon, réordonne la somme. Enfin, $\\overrightarrow{AB}$ et $\\overrightarrow{BA}$ sont opposés, pas égaux, même s'ils ont la même longueur."
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Simplifier avec la relation de Chasles",
+        "enonce": "Simplifier chaque somme en un seul vecteur : a) $\\overrightarrow{AB} + \\overrightarrow{BC} + \\overrightarrow{CD}$ ; b) $\\overrightarrow{MN} + \\overrightarrow{NM}$ ; c) $\\overrightarrow{EF} + \\overrightarrow{GE} + \\overrightarrow{FG}$ ; d) $\\overrightarrow{PQ} + \\overrightarrow{QR} + \\overrightarrow{RP}$.",
+        "corrige_etapes": [
+          "a) D'après la relation de Chasles, les points $B$ et $C$ disparaissent : $\\overrightarrow{AB} + \\overrightarrow{BC} + \\overrightarrow{CD} = \\overrightarrow{AD}$.",
+          "b) $\\overrightarrow{MN} + \\overrightarrow{NM} = \\overrightarrow{MM} = \\vec{0}$ : deux vecteurs opposés ont une somme nulle.",
+          "c) On réordonne : $\\overrightarrow{GE} + \\overrightarrow{EF} + \\overrightarrow{FG} = \\overrightarrow{GG} = \\vec{0}$.",
+          "d) $\\overrightarrow{PQ} + \\overrightarrow{QR} = \\overrightarrow{PR}$, puis $\\overrightarrow{PR} + \\overrightarrow{RP} = \\overrightarrow{PP} = \\vec{0}$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Vecteurs égaux dans un parallélogramme",
+        "enonce": "$ABCD$ est un parallélogramme de centre $O$. 1) Citer un vecteur égal à $\\overrightarrow{AB}$, un vecteur égal à $\\overrightarrow{AD}$. 2) Citer deux vecteurs opposés à $\\overrightarrow{AB}$. 3) Que peut-on dire de $\\overrightarrow{AO}$ et de $\\overrightarrow{OC}$ ?",
+        "corrige_etapes": [
+          "1) Dans un parallélogramme $ABCD$, les côtés opposés sont parallèles et de même longueur : $\\overrightarrow{AB} = \\overrightarrow{DC}$ et $\\overrightarrow{AD} = \\overrightarrow{BC}$.",
+          "2) Les vecteurs opposés à $\\overrightarrow{AB}$ ont la même direction et la même longueur, mais le sens contraire : $\\overrightarrow{BA}$ et $\\overrightarrow{CD}$.",
+          "3) Les diagonales d'un parallélogramme se coupent en leur milieu : $O$ est le milieu de $[AC]$, donc $\\overrightarrow{AO} = \\overrightarrow{OC}$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Traduire un milieu en vecteurs",
+        "enonce": "$I$ est le milieu du segment $[AB]$ avec $AB = 12$ cm. 1) Écrire deux égalités vectorielles qui traduisent cette information. 2) Calculer $AI$ et $IB$. 3) Simplifier $\\overrightarrow{AI} + \\overrightarrow{IB}$ et $\\overrightarrow{AI} + \\overrightarrow{BI}$.",
+        "corrige_etapes": [
+          "1) $I$ est le milieu de $[AB]$, donc $\\overrightarrow{AI} = \\overrightarrow{IB}$. On a aussi $\\overrightarrow{AB} = \\overrightarrow{AI} + \\overrightarrow{IB} = 2\\overrightarrow{AI}$.",
+          "2) $AI = IB = \\frac{12}{2} = 6$ cm.",
+          "3) $\\overrightarrow{AI} + \\overrightarrow{IB} = \\overrightarrow{AB}$ d'après Chasles. Comme $\\overrightarrow{BI}$ est l'opposé de $\\overrightarrow{IB} = \\overrightarrow{AI}$, on obtient $\\overrightarrow{AI} + \\overrightarrow{BI} = \\vec{0}$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Un terrain en parallélogramme à Thiès",
+        "enonce": "Un terrain $ABCD$ de Thiès a la forme d'un parallélogramme. On prolonge le côté $[AB]$ au-delà de $B$ jusqu'au point $E$ tel que $\\overrightarrow{BE} = \\overrightarrow{AB}$. 1) Montrer que $B$ est le milieu de $[AE]$. 2) Montrer que $BECD$ est un parallélogramme. 3) Si $AB = 30$ m, calculer $AE$ et $DC$.",
+        "corrige_etapes": [
+          "1) $\\overrightarrow{BE} = \\overrightarrow{AB}$ s'écrit $\\overrightarrow{AB} = \\overrightarrow{BE}$ : c'est exactement la traduction de « $B$ est le milieu de $[AE]$ ».",
+          "2) $ABCD$ est un parallélogramme, donc $\\overrightarrow{AB} = \\overrightarrow{DC}$. Avec $\\overrightarrow{BE} = \\overrightarrow{AB}$, on obtient $\\overrightarrow{BE} = \\overrightarrow{DC}$ : $BECD$ est un parallélogramme.",
+          "3) $B$ est le milieu de $[AE]$ : $AE = 2 \\times AB = 60$ m. Comme $\\overrightarrow{AB} = \\overrightarrow{DC}$, les longueurs sont égales : $DC = 30$ m."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Image d’un triangle par une translation",
+        "enonce": "Sur le plan de la cour d'une école de Kaolack, le triangle $ABC$ a pour côtés $AB = 5$ cm, $BC = 12$ cm et $AC = 13$ cm. On le translate du vecteur $\\overrightarrow{AA'}$ avec $AA' = 4$ cm, et on obtient le triangle $A'B'C'$. 1) Donner les longueurs $A'B'$, $B'C'$ et $A'C'$. 2) Montrer que $ABC$ est rectangle, puis dire ce que l'on peut dire de $A'B'C'$. 3) Calculer $BB'$ et $CC'$.",
+        "corrige_etapes": [
+          "1) La translation conserve les longueurs : $A'B' = 5$ cm, $B'C' = 12$ cm et $A'C' = 13$ cm.",
+          "2) Le plus grand côté est $AC = 13$ cm : $13^2 = 169$ et $5^2 + 12^2 = 25 + 144 = 169$. D'après la réciproque de Pythagore, $ABC$ est rectangle en $B$. La translation conserve les angles : $A'B'C'$ est rectangle en $B'$.",
+          "3) Les vecteurs $\\overrightarrow{AA'}$, $\\overrightarrow{BB'}$ et $\\overrightarrow{CC'}$ sont égaux : ils ont la même longueur. Donc $BB' = CC' = 4$ cm."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Problème : un parallélogramme construit avec des vecteurs",
+        "enonce": "Soit $ABC$ un triangle. Soit $D$ le point tel que $\\overrightarrow{AD} = \\overrightarrow{BC}$. 1) Faire une figure et montrer que $ADCB$ est un parallélogramme. 2) Montrer que $\\overrightarrow{AB} + \\overrightarrow{AD} = \\overrightarrow{AC}$. 3) Soit $I$ le milieu de $[AC]$ : montrer que $I$ est aussi le milieu de $[BD]$. 4) On donne $AB = 7$ cm, $BC = 24$ cm et $AC = 25$ cm : calculer $AD$ et $CD$, puis préciser la nature de $ABC$.",
+        "corrige_etapes": [
+          "1) L'égalité $\\overrightarrow{AD} = \\overrightarrow{BC}$ signifie que $ADCB$ est un parallélogramme : les côtés $[AD]$ et $[BC]$ sont parallèles, de même longueur et de même sens.",
+          "2) Comme $\\overrightarrow{AD} = \\overrightarrow{BC}$, on écrit $\\overrightarrow{AB} + \\overrightarrow{AD} = \\overrightarrow{AB} + \\overrightarrow{BC}$, et d'après Chasles, $\\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{AC}$.",
+          "3) $[AC]$ et $[BD]$ sont les diagonales du parallélogramme $ADCB$ : elles se coupent en leur milieu. Le milieu $I$ de $[AC]$ est donc aussi le milieu de $[BD]$.",
+          "4) $AD = BC = 24$ cm. De plus $\\overrightarrow{DC} = \\overrightarrow{AB}$ (côtés opposés), donc $DC = 7$ cm. Dans $ABC$, $25^2 = 625$ et $7^2 + 24^2 = 49 + 576 = 625$ : $ABC$ est rectangle en $B$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Une translation transforme une droite en :",
+        "options": [
+          "une droite parallèle",
+          "une droite perpendiculaire",
+          "un cercle",
+          "un point"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’image d’une droite par une translation est une droite parallèle."
+      },
+      {
+        "question": "Un vecteur non nul est défini par :",
+        "options": [
+          "son origine seulement",
+          "sa direction, son sens et sa longueur",
+          "sa longueur seulement",
+          "son milieu"
+        ],
+        "correctIndex": 1,
+        "explanation": "Direction, sens et longueur caractérisent un vecteur."
+      },
+      {
+        "question": "Si $\\overrightarrow{AB} = \\overrightarrow{CD}$, alors le parallélogramme est :",
+        "options": [
+          "$ABCD$",
+          "$ABDC$",
+          "$ACBD$",
+          "$ADBC$"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’égalité $overrightarrow{AB} = overrightarrow{CD}$ signifie que $ABDC$ est un parallélogramme."
+      },
+      {
+        "question": "Dans un parallélogramme $ABCD$, on a :",
+        "options": [
+          "$\\overrightarrow{AB} = \\overrightarrow{BC}$",
+          "$\\overrightarrow{AB} = \\overrightarrow{DC}$",
+          "$\\overrightarrow{AB} = \\overrightarrow{CD}$",
+          "$\\overrightarrow{AB} = \\overrightarrow{AD}$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les côtés opposés $[AB]$ et $[DC]$ donnent $\\overrightarrow{AB} = \\overrightarrow{DC}$."
+      },
+      {
+        "question": "$\\overrightarrow{EF} + \\overrightarrow{FG}$ est égal à :",
+        "options": [
+          "$\\overrightarrow{GE}$",
+          "$\\overrightarrow{EG}$",
+          "$\\vec{0}$",
+          "$\\overrightarrow{FE}$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Relation de Chasles : $\\overrightarrow{EF} + \\overrightarrow{FG} = \\overrightarrow{EG}$."
+      },
+      {
+        "question": "$\\overrightarrow{MN} + \\overrightarrow{NM}$ est égal à :",
+        "options": [
+          "$\\overrightarrow{MN}$",
+          "$2\\overrightarrow{MN}$",
+          "$\\vec{0}$",
+          "$\\overrightarrow{NM}$"
+        ],
+        "correctIndex": 2,
+        "explanation": "Deux vecteurs opposés ont une somme nulle."
+      },
+      {
+        "question": "$K$ est le milieu de $[AB]$ si et seulement si :",
+        "options": [
+          "$\\overrightarrow{AK} = \\overrightarrow{BK}$",
+          "$\\overrightarrow{AK} = \\overrightarrow{KB}$",
+          "$\\overrightarrow{AB} = \\overrightarrow{AK}$",
+          "$\\overrightarrow{KA} = \\overrightarrow{KB}$"
+        ],
+        "correctIndex": 1,
+        "explanation": "De $A$ vers $K$ puis de $K$ vers $B$ : même direction, même sens, même longueur."
+      },
+      {
+        "question": "Les vecteurs $\\overrightarrow{AB}$ et $\\overrightarrow{BA}$ sont :",
+        "options": [
+          "égaux",
+          "opposés",
+          "perpendiculaires",
+          "de longueurs différentes"
+        ],
+        "correctIndex": 1,
+        "explanation": "Même direction, même longueur, sens contraires : ils sont opposés."
+      },
+      {
+        "question": "Si $A'B'$ est l'image de $[AB]$ par une translation et $AB = 9$ cm, alors $A'B'$ vaut :",
+        "options": [
+          "$4{,}5$ cm",
+          "$9$ cm",
+          "$18$ cm",
+          "on ne peut pas savoir"
+        ],
+        "correctIndex": 1,
+        "explanation": "La translation conserve les longueurs."
+      },
+      {
+        "question": "Dans un parallélogramme $ABCD$, $\\overrightarrow{AB} + \\overrightarrow{AD}$ est égal à :",
+        "options": [
+          "$\\overrightarrow{BD}$",
+          "$\\overrightarrow{AC}$",
+          "$\\vec{0}$",
+          "$\\overrightarrow{CA}$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Règle du parallélogramme : la somme donne la diagonale $\\overrightarrow{AC}$."
+      },
+      {
+        "question": "Une translation conserve :",
+        "options": [
+          "seulement les longueurs",
+          "les longueurs, les angles et les aires",
+          "rien",
+          "seulement les angles"
+        ],
+        "correctIndex": 1,
+        "explanation": "Une translation conserve longueurs, angles, parallélisme, aires et milieux."
+      }
+    ],
+    "fiche_memo": [
+      "Un vecteur est défini par sa direction, son sens et sa longueur ; deux vecteurs qui ont les trois mêmes caractéristiques sont égaux.",
+      "$\\overrightarrow{AB} = \\overrightarrow{CD}$ équivaut à : $ABDC$ est un parallélogramme. Dans $ABCD$ parallélogramme, $\\overrightarrow{AB} = \\overrightarrow{DC}$.",
+      "$I$ est le milieu de $[AB]$ équivaut à $\\overrightarrow{AI} = \\overrightarrow{IB}$.",
+      "Relation de Chasles : $\\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{AC}$ ; et $\\overrightarrow{AB} + \\overrightarrow{BA} = \\vec{0}$.",
+      "Règle du parallélogramme : si $ABCD$ est un parallélogramme, $\\overrightarrow{AB} + \\overrightarrow{AD} = \\overrightarrow{AC}$.",
+      "La translation conserve longueurs, angles, parallélisme, aires et milieux ; l’image d’une droite lui est parallèle."
+    ],
+    "lexique": [
+      {
+        "terme": "Translation",
+        "definition": "Transformation qui fait glisser tous les points du plan dans la même direction, le même sens et sur la même longueur."
+      },
+      {
+        "terme": "Vecteur",
+        "definition": "Objet défini par une direction, un sens et une longueur, représenté par une flèche."
+      },
+      {
+        "terme": "Origine et extrémité",
+        "definition": "Dans $\\overrightarrow{AB}$, $A$ est l'origine et $B$ l'extrémité."
+      },
+      {
+        "terme": "Vecteur nul",
+        "definition": "Vecteur $\\overrightarrow{AA} = \\vec{0}$ : il n'a ni direction ni longueur."
+      },
+      {
+        "terme": "Vecteurs opposés",
+        "definition": "Vecteurs de même direction et de même longueur mais de sens contraires, comme $\\overrightarrow{AB}$ et $\\overrightarrow{BA}$."
+      },
+      {
+        "terme": "Relation de Chasles",
+        "definition": "Propriété $\\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{AC}$, valable pour trois points quelconques."
+      },
+      {
+        "terme": "Image",
+        "definition": "Point ou figure obtenu par une transformation."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Comment caractérise-t-on un vecteur ?",
+        "back": "Par sa direction, son sens et sa longueur."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Que signifie $\\overrightarrow{AB} = \\overrightarrow{CD}$ ?",
+        "back": "Le quadrilatère $ABDC$ est un parallélogramme (éventuellement aplati)."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Comment traduit-on « I est le milieu de [AB] » ?",
+        "back": "Par l'égalité $\\overrightarrow{AI} = \\overrightarrow{IB}$."
+      },
+      {
+        "tag": "Formule",
+        "front": "Quelle est la relation de Chasles ?",
+        "back": "$\\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{AC}$."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Que conserve une translation ?",
+        "back": "Les longueurs, les angles, le parallélisme, les aires et les milieux."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment construire l’image d’un point par une translation ?",
+        "back": "On trace la parallèle à $(AB)$ par $M$, puis on reporte la longueur $AB$ dans le sens de $A$ vers $B$."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Activités géométriques",
+    "resume_court": "Translations et vecteurs en classe de quatrième : image d'une figure par une translation, direction, sens et longueur d'un vecteur, égalité de vecteurs et parallélogramme, milieu d'un segment et relation de Chasles.",
+    "schemas": [
+      {
+        "id": "4e-maths-11-translation",
+        "titre": "Translation d’un triangle par le vecteur u",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Translation d'un triangle EFG de vecteur u : chaque point glisse du même vecteur et EE'F'F est un parallélogramme\" style=\"max-width:100%;height:auto\">\n  <defs>\n    <marker id=\"a11o\" markerWidth=\"10\" markerHeight=\"8\" refX=\"9\" refY=\"4\" orient=\"auto\"><polygon points=\"0,0 10,4 0,8\" fill=\"#E85D3F\"/></marker>\n    <marker id=\"a11b\" markerWidth=\"10\" markerHeight=\"8\" refX=\"9\" refY=\"4\" orient=\"auto\"><polygon points=\"0,0 10,4 0,8\" fill=\"#3B82F6\"/></marker>\n  </defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">Translation de vecteur u : tout glisse du même vecteur</text>\n  <polygon points=\"60,230 170,230 100,150\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <polygon points=\"270,160 380,160 310,80\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <line x1=\"170\" y1=\"230\" x2=\"378\" y2=\"162\" stroke=\"#3B82F6\" stroke-width=\"2\" stroke-dasharray=\"6 5\" marker-end=\"url(#a11b)\"/>\n  <line x1=\"100\" y1=\"150\" x2=\"308\" y2=\"82\" stroke=\"#3B82F6\" stroke-width=\"2\" stroke-dasharray=\"6 5\" marker-end=\"url(#a11b)\"/>\n  <line x1=\"60\" y1=\"230\" x2=\"268\" y2=\"162\" stroke=\"#E85D3F\" stroke-width=\"3\" marker-end=\"url(#a11o)\"/>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">\n    <text x=\"44\" y=\"246\">E</text><text x=\"172\" y=\"248\">F</text><text x=\"86\" y=\"144\">G</text>\n    <text x=\"256\" y=\"178\">E'</text><text x=\"384\" y=\"178\">F'</text><text x=\"316\" y=\"76\">G'</text>\n    <text x=\"150\" y=\"216\" fill=\"#E85D3F\">u</text>\n  </g>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">\n    <text x=\"430\" y=\"70\" font-weight=\"700\">Triangle EFG et son image E'F'G'</text>\n    <text x=\"430\" y=\"92\">Les trois flèches ont la même direction,</text>\n    <text x=\"430\" y=\"110\">le même sens et la même longueur.</text>\n    <text x=\"430\" y=\"150\" font-weight=\"700\" fill=\"#E85D3F\">EE' = FF' = GG' = u</text>\n    <text x=\"430\" y=\"172\">Donc EE'F'F est un parallélogramme.</text>\n    <text x=\"430\" y=\"212\" font-weight=\"700\" fill=\"#10B981\">La figure garde ses longueurs,</text>\n    <text x=\"430\" y=\"232\" font-weight=\"700\" fill=\"#10B981\">ses angles et ses directions.</text>\n  </g>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Le triangle $EFG$ glisse du vecteur $\\vec{u}$ et devient $E'F'G'$ : les flèches $EE'$, $FF'$ et $GG'$ sont égales."
+          },
+          {
+            "num": 2,
+            "label": "Comme $\\overrightarrow{EE'} = \\overrightarrow{FF'}$, le quadrilatère $EE'F'F$ est un parallélogramme."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-maths-12-rotations-polygones",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "mathematiques",
+    "numero_chapitre": 12,
+    "titre_chapitre": "Rotations et polygones réguliers",
+    "duree_heures": 6,
+    "objectifs_pedagogiques": [
+      "Construire l’image d’un point et d’une figure par une rotation de centre, d’angle et de sens donnés.",
+      "Utiliser les propriétés de conservation de la rotation.",
+      "Reconnaître un polygone régulier et calculer son angle au centre et son angle au sommet.",
+      "Construire au compas et au rapporteur un hexagone, un triangle équilatéral, un carré et un octogone réguliers."
+    ],
+    "prerequis": [
+      "Utiliser le compas et le rapporteur pour tracer un cercle et mesurer un angle.",
+      "Somme des angles d’un triangle ($180°$) et propriétés du triangle isocèle.",
+      "Triangle équilatéral et carré."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Dans un triangle isocèle en $O$ dont l’angle au sommet vaut $60°$, chaque angle à la base vaut :",
+        "options": [
+          "$30°$",
+          "$45°$",
+          "$60°$",
+          "$120°$"
+        ],
+        "correctIndex": 2,
+        "explanation": "$(180° - 60°) \\div 2 = 60°$ : le triangle est équilatéral."
+      },
+      {
+        "question": "Quelle est la somme des angles d’un triangle ?",
+        "options": [
+          "$90°$",
+          "$180°$",
+          "$270°$",
+          "$360°$"
+        ],
+        "correctIndex": 1,
+        "explanation": "La somme des angles d’un triangle vaut $180°$."
+      },
+      {
+        "question": "Un tour complet autour d’un point représente :",
+        "options": [
+          "$90°$",
+          "$180°$",
+          "$360°$",
+          "$720°$"
+        ],
+        "correctIndex": 2,
+        "explanation": "Un tour complet vaut $360°$."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "La rotation dans le plan",
+        "introduction": [
+          "L'aiguille des minutes de l'horloge d'une salle de classe de Dakar décrit des rotations : en quinze minutes, elle tourne d'un quart de tour autour de son axe, sans que sa longueur change. La rotation est la transformation qui modélise ce mouvement, et elle sert aussi à décrire les figures régulières."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Définir une rotation",
+            "contenu": [
+              "Une **rotation** est définie par un **centre** $O$, un **angle** $\\alpha$ et un **sens**. Le sens **direct** est le sens contraire des aiguilles d'une montre ; le sens **indirect** (ou horaire) est celui des aiguilles d'une montre.",
+              "L'image d'un point $M$ différent de $O$ est le point $M'$ tel que $OM' = OM$ et $\\widehat{MOM'} = \\alpha$, dans le sens indiqué. Le centre $O$ est sa propre image. Le triangle $OMM'$ est isocèle en $O$."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Ce que la rotation conserve",
+            "contenu": [
+              "Comme la translation, la rotation est un déplacement sans déformation : elle conserve les longueurs, les angles, l'alignement, les aires et les milieux. L'image d'un segment est un segment de même longueur ; l'image d'un cercle est un cercle de même rayon.",
+              "Exemple : le segment $[AB]$ mesure $4$ cm. Son image $[A'B']$ par une rotation de $60°$ mesure encore $4$ cm. Si $I$ est le milieu de $[AB]$, alors son image $I'$ est le milieu de $[A'B']$. Seule la direction du segment change."
+            ]
+          },
+          {
+            "numero": "1.3",
+            "titre": "Construire l’image d’un point",
+            "contenu": [
+              "Pour tourner un point $M$ de $90°$ dans le sens direct autour de $O$, on trace $[OM]$, puis on mesure un angle droit en $O$ dans le sens contraire des aiguilles d'une montre. On reporte ensuite la longueur $OM$ au compas sur cette demi-droite. Pour une figure, on tourne chacun de ses sommets.",
+              "Cas particulier : une rotation de $180°$ (un demi-tour) est la symétrie centrale de centre $O$, car $O$ est alors le milieu de $[MM']$. Une rotation de $360°$ ramène chaque point à sa place : c'est l'identité. Plus généralement, deux rotations de même centre se composent en additionnant leurs angles : $90°$ puis $90°$ donne $180°$."
+            ],
+            "methode": {
+              "titre": "Construire l’image d’un point par une rotation",
+              "etapes": [
+                "On trace le segment [OM] qui relie le centre au point à tourner.",
+                "Avec le rapporteur centré en O, on trace la demi-droite qui fait l’angle donné avec [OM], dans le bon sens.",
+                "Avec le compas, on reporte la longueur OM sur cette demi-droite : on obtient M'.",
+                "On vérifie que OM' = OM et que l’angle MOM' a la bonne mesure."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Les polygones réguliers",
+        "introduction": [
+          "Les carreaux d'un carrelage, les alvéoles d'une ruche ou les rayons d'une roue forment souvent des polygones réguliers. Leur régularité vient d'une rotation : on retrouve la même figure en tournant autour du centre."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Définition et angle au centre",
+            "contenu": [
+              "Un **polygone régulier** a tous ses côtés de même longueur et tous ses angles égaux. Il est toujours inscrit dans un cercle de centre $O$. Les $n$ sommets partagent le cercle en $n$ arcs égaux, et l'**angle au centre** qui intercepte un côté vaut $\\frac{360°}{n}$.",
+              "Le schéma montre l'hexagone régulier ($n = 6$) : l'angle au centre vaut $\\frac{360°}{6} = 60°$. Si l'on tourne l'hexagone de $60°$ autour de $O$, il revient exactement sur lui-même : chaque sommet prend la place du suivant."
+            ],
+            "formules": [
+              "\\text{angle au centre} = \\frac{360°}{n}"
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Angle au centre et angle au sommet",
+            "contenu": [
+              "Soit $AB$ un côté du polygone. Le triangle $OAB$ est isocèle en $O$, et son angle au sommet vaut $\\frac{360°}{n}$. Chaque angle à la base vaut donc $\\frac{180° - 360°/n}{2}$. L'angle du polygone en $A$ est formé de deux angles à la base : il vaut $180° - \\frac{360°}{n}$."
+            ],
+            "tableau": {
+              "titre": "Polygones réguliers usuels",
+              "headers": [
+                "Polygone régulier",
+                "Côtés $n$",
+                "Angle au centre",
+                "Angle au sommet"
+              ],
+              "rows": [
+                [
+                  "Triangle équilatéral",
+                  "$3$",
+                  "$120°$",
+                  "$60°$"
+                ],
+                [
+                  "Carré",
+                  "$4$",
+                  "$90°$",
+                  "$90°$"
+                ],
+                [
+                  "Pentagone",
+                  "$5$",
+                  "$72°$",
+                  "$108°$"
+                ],
+                [
+                  "Hexagone",
+                  "$6$",
+                  "$60°$",
+                  "$120°$"
+                ],
+                [
+                  "Octogone",
+                  "$8$",
+                  "$45°$",
+                  "$135°$"
+                ],
+                [
+                  "Décagone",
+                  "$10$",
+                  "$36°$",
+                  "$144°$"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.3",
+            "titre": "Polygones réguliers et rotations",
+            "contenu": [
+              "Un polygone régulier à $n$ côtés est invariant par la rotation de centre $O$ et d'angle $\\frac{360°}{n}$ : l'image de chaque sommet est le sommet suivant, donc l'image de chaque côté est le côté suivant. Cela explique que tous les côtés ont la même longueur, car la rotation conserve les longueurs.",
+              "Par exemple, le carré est invariant par la rotation d'angle $90°$ : en le faisant tourner d'un quart de tour autour de son centre, on le superpose à lui-même. Le triangle équilatéral l'est pour $120°$, et l'hexagone pour $60°$. En revanche, un rectangle qui n'est pas un carré n'est invariant que par le demi-tour, car il n'est pas régulier."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "4e-maths-12-hexagone"
+        ]
+      },
+      {
+        "titre": "Construire des polygones réguliers",
+        "introduction": [
+          "Tracer un polygone régulier au compas et au rapporteur revient à reporter, autour du centre, des angles égaux de $\\frac{360°}{n}$, puis à relier les points obtenus."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "L’hexagone régulier au compas",
+            "contenu": [
+              "Dans l'hexagone régulier, l'angle au centre vaut $60°$ et $OA = OB$ : le triangle $OAB$ est isocèle avec un angle de $60°$ au sommet, donc équilatéral. Le **côté de l'hexagone est égal au rayon** du cercle : $AB = OA = R$.",
+              "Pour le construire, on trace un cercle de rayon $R$, on place un point $A$ sur ce cercle, puis on reporte six fois le rayon avec le compas, sans changer son écartement. Si $R = 5$ cm, chaque côté mesure $5$ cm et le périmètre vaut $6 \\times 5 = 30$ cm."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Triangle équilatéral, carré et octogone",
+            "contenu": [
+              "En gardant un sommet de l'hexagone sur deux, on obtient un **triangle équilatéral** inscrit dans le cercle (angle au centre de $120°$). Avec deux diamètres perpendiculaires, on obtient les sommets d'un **carré** (angle au centre de $90°$).",
+              "Pour l'**octogone régulier**, on part du carré, puis on trace les bissectrices des quatre angles droits au centre : on obtient huit demi-droites qui font $45°$ entre elles. Leurs points d'intersection avec le cercle sont les huit sommets."
+            ]
+          },
+          {
+            "numero": "3.3",
+            "titre": "Applications et pièges",
+            "contenu": [
+              "Un artisan de Thiès tisse un panier dont le fond est un hexagone régulier de $8$ cm de côté. Le cercle qui passe par les sommets a un rayon de $8$ cm, et le contour du fond mesure $6 \\times 8 = 48$ cm. Pour un fond octogonal de même côté, le contour vaudrait $8 \\times 8 = 64$ cm."
+            ],
+            "attention": "Méthode et pièges fréquents : l'angle au centre ($\\frac{360°}{n}$) n'est pas l'angle du polygone au sommet ($180° - \\frac{360°}{n}$). Pour une rotation, précise toujours le centre, l'angle et le **sens**, car une rotation de $90°$ dans un sens ne donne pas le même point que dans l'autre. Enfin, « le côté égale le rayon » est vrai pour l'hexagone seulement, pas pour le carré ou l'octogone."
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Angles au centre",
+        "enonce": "Calculer l'angle au centre et l'angle au sommet d'un polygone régulier de : a) $10$ côtés ; b) $12$ côtés ; c) $9$ côtés. d) Quel polygone régulier a un angle au centre de $45°$ ?",
+        "corrige_etapes": [
+          "a) Pour $n = 10$ : angle au centre $\\frac{360°}{10} = 36°$ ; angle au sommet $180° - 36° = 144°$.",
+          "b) Pour $n = 12$ : angle au centre $\\frac{360°}{12} = 30°$ ; angle au sommet $180° - 30° = 150°$.",
+          "c) Pour $n = 9$ : angle au centre $\\frac{360°}{9} = 40°$ ; angle au sommet $180° - 40° = 140°$.",
+          "d) $\\frac{360°}{n} = 45°$ donne $n = \\frac{360}{45} = 8$ : c'est l'octogone régulier."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Rotation d’un segment et d’un triangle",
+        "enonce": "Le segment $[AB]$ mesure $4$ cm. Son image $[A'B']$ par une rotation de centre $O$ et d'angle $60°$ est tracée. $I$ est le milieu de $[AB]$. 1) Combien mesure $A'B'$ ? 2) Que dit-on de $I'$, image de $I$ ? 3) Un triangle $ABC$ a une aire de $12$ cm$^2$ et un angle $\\widehat{A}$ de $50°$ : donner l'aire et l'angle en $A'$ du triangle image.",
+        "corrige_etapes": [
+          "1) La rotation conserve les longueurs : $A'B' = AB = 4$ cm.",
+          "2) La rotation conserve les milieux : $I'$ est le milieu de $[A'B']$, donc $A'I' = 2$ cm.",
+          "3) La rotation conserve les aires et les angles : le triangle image $A'B'C'$ a une aire de $12$ cm$^2$ et $\\widehat{A'} = 50°$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Un hexagone régulier de rayon 5 cm",
+        "enonce": "$ABCDEF$ est un hexagone régulier inscrit dans un cercle de centre $O$ et de rayon $5$ cm. 1) Calculer l'angle $\\widehat{AOB}$. 2) Quelle est la nature du triangle $OAB$ ? 3) Calculer $AB$ et le périmètre de l'hexagone. 4) Calculer l'angle $\\widehat{ABC}$.",
+        "corrige_etapes": [
+          "1) L'angle au centre vaut $\\frac{360°}{6} = 60°$.",
+          "2) $OA = OB$ car ce sont des rayons, donc $OAB$ est isocèle en $O$ ; ses angles à la base valent $\\frac{180° - 60°}{2} = 60°$. Le triangle $OAB$ est équilatéral.",
+          "3) $AB = OA = 5$ cm, et le périmètre vaut $6 \\times 5 = 30$ cm.",
+          "4) L'angle de l'hexagone en $B$ vaut $180° - 60° = 120°$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Un panier octogonal à Thiès",
+        "enonce": "Une artisane de Thiès veut tracer le fond octogonal d'un panier, inscrit dans un cercle de centre $O$. 1) Calculer l'angle au centre de l'octogone régulier. 2) Expliquer comment le construire à partir d'un carré inscrit. 3) Calculer l'angle au sommet. 4) Si chaque côté mesure $6$ cm, quel est le périmètre ? Si le ruban de bordure coûte $250$ FCFA le mètre, quel est le prix pour un seul tour ?",
+        "corrige_etapes": [
+          "1) $\\frac{360°}{8} = 45°$.",
+          "2) On trace deux diamètres perpendiculaires : leurs extrémités sont les sommets d'un carré. On trace ensuite les bissectrices des quatre angles droits au centre ; les huit demi-droites font $45°$ entre elles et coupent le cercle aux huit sommets.",
+          "3) L'angle au sommet vaut $180° - 45° = 135°$.",
+          "4) Le périmètre vaut $8 \\times 6 = 48$ cm, soit $0{,}48$ m. Le ruban coûte $0{,}48 \\times 250 = 120$ FCFA."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Une aiguille qui tourne",
+        "enonce": "L'aiguille des minutes d'une horloge de salle de classe de Dakar mesure $6$ cm. Elle est fixée en $O$. À $2$ h $00$, son extrémité est en $M$. 1) De quel angle l'aiguille tourne-t-elle en $15$ minutes, dans quel sens ? 2) $M'$ est la position de l'extrémité à $2$ h $15$ : calculer $OM'$ et préciser la nature du triangle $OMM'$. 3) Quelle est la position de l'extrémité à $2$ h $30$ par rapport à $M$ et à $O$ ?",
+        "corrige_etapes": [
+          "1) En une heure, l'aiguille fait un tour complet, soit $360°$. En $15$ minutes, c'est un quart d'heure : $360° \\div 4 = 90°$. Elle tourne dans le sens des aiguilles d'une montre (sens indirect).",
+          "2) La rotation conserve la distance au centre : $OM' = OM = 6$ cm. Le triangle $OMM'$ est isocèle en $O$ avec un angle droit en $O$ : il est rectangle isocèle.",
+          "3) En $30$ minutes, l'aiguille tourne de $180°$. L'extrémité $M''$ est alors le symétrique de $M$ par rapport à $O$ : $O$ est le milieu de $[MM'']$ et $MM'' = 12$ cm."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Problème : hexagone et rotations",
+        "enonce": "Soit $ABCDEF$ un hexagone régulier inscrit dans un cercle de centre $O$ et de rayon $6$ cm, les sommets étant nommés dans le sens direct. 1) Montrer que $OAB$ est équilatéral et en déduire $AB$. 2) Calculer le périmètre de l'hexagone. 3) Donner l'image de $A$ par la rotation de centre $O$ et d'angle $60°$ dans le sens direct, puis l'image de $A$ par la rotation de centre $O$ et d'angle $120°$ dans le même sens. 4) Quelle est l'image du triangle $OAB$ par la rotation de centre $O$ et d'angle $120°$ ? En déduire que $CD = 6$ cm.",
+        "corrige_etapes": [
+          "1) L'angle au centre vaut $\\frac{360°}{6} = 60°$. Comme $OA = OB = 6$ cm, le triangle $OAB$ est isocèle en $O$ avec deux angles à la base de $\\frac{180° - 60°}{2} = 60°$ : il est équilatéral, donc $AB = 6$ cm.",
+          "2) Les six côtés sont égaux : le périmètre vaut $6 \\times 6 = 36$ cm.",
+          "3) Une rotation de $60°$ amène chaque sommet sur le suivant : l'image de $A$ est $B$. Une rotation de $120°$ en fait deux fois autant : l'image de $A$ est $C$, car $A \\to B \\to C$.",
+          "4) La rotation de $120°$ envoie $A$ sur $C$, $B$ sur $D$ et laisse $O$ fixe : l'image de $OAB$ est $OCD$. La rotation conserve les longueurs, donc $CD = AB = 6$ cm, et $OCD$ est lui aussi équilatéral."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "La rotation de centre $O$ envoie $M$ sur $M'$ : on a toujours :",
+        "options": [
+          "$OM = MM'$",
+          "$OM' = OM$",
+          "$OM' = 2\\,OM$",
+          "$M' = O$"
+        ],
+        "correctIndex": 1,
+        "explanation": "La rotation conserve la distance au centre : $OM' = OM$."
+      },
+      {
+        "question": "Le sens direct est :",
+        "options": [
+          "le sens des aiguilles d’une montre",
+          "le sens contraire des aiguilles d’une montre",
+          "toujours vers la droite",
+          "toujours vers le haut"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le sens direct est le sens contraire des aiguilles d’une montre."
+      },
+      {
+        "question": "Une rotation conserve :",
+        "options": [
+          "seulement les angles",
+          "les longueurs, les angles et les aires",
+          "seulement les aires",
+          "rien"
+        ],
+        "correctIndex": 1,
+        "explanation": "Longueurs, angles, alignement, aires et milieux sont conservés."
+      },
+      {
+        "question": "L'angle au centre d'un polygone régulier à $n$ côtés vaut :",
+        "options": [
+          "$180° \\div n$",
+          "$360° \\div n$",
+          "$360° \\times n$",
+          "$90° \\div n$"
+        ],
+        "correctIndex": 1,
+        "explanation": "On partage le tour complet de $360°$ en $n$ angles égaux."
+      },
+      {
+        "question": "L'angle au centre d'un pentagone régulier vaut :",
+        "options": [
+          "$60°$",
+          "$72°$",
+          "$90°$",
+          "$108°$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$360° \\div 5 = 72°$."
+      },
+      {
+        "question": "Dans un hexagone régulier inscrit dans un cercle de rayon $5$ cm, un côté mesure :",
+        "options": [
+          "$2{,}5$ cm",
+          "$5$ cm",
+          "$10$ cm",
+          "$30$ cm"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le triangle $OAB$ est équilatéral : $AB = OA = 5$ cm."
+      },
+      {
+        "question": "L'angle au sommet d'un hexagone régulier vaut :",
+        "options": [
+          "$60°$",
+          "$90°$",
+          "$120°$",
+          "$135°$"
+        ],
+        "correctIndex": 2,
+        "explanation": "$180° - 60° = 120°$."
+      },
+      {
+        "question": "Le segment $[AB]$ de $7$ cm tourne de $30°$ : son image mesure :",
+        "options": [
+          "$3{,}5$ cm",
+          "$7$ cm",
+          "$14$ cm",
+          "$37$ cm"
+        ],
+        "correctIndex": 1,
+        "explanation": "La rotation conserve les longueurs."
+      },
+      {
+        "question": "Quel polygone régulier a un angle au centre de $90°$ ?",
+        "options": [
+          "le triangle équilatéral",
+          "le carré",
+          "l’hexagone",
+          "l’octogone"
+        ],
+        "correctIndex": 1,
+        "explanation": "$360° \\div 4 = 90°$ : c’est le carré."
+      },
+      {
+        "question": "Pour construire un octogone régulier, on trace des demi-droites qui font entre elles :",
+        "options": [
+          "$30°$",
+          "$45°$",
+          "$60°$",
+          "$90°$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$360° \\div 8 = 45°$."
+      },
+      {
+        "question": "Une rotation de $180°$ de centre $O$ envoie $M$ sur un point $M'$ tel que :",
+        "options": [
+          "$M' = M$",
+          "$O$ est le milieu de $[MM']$",
+          "$M'$ est le milieu de $[OM]$",
+          "$OM' = 2\\,OM$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Un demi-tour autour de $O$ place $M'$ de l’autre côté de $O$, à la même distance."
+      }
+    ],
+    "fiche_memo": [
+      "Rotation de centre $O$ et d'angle $\\alpha$ : $OM' = OM$ et $\\widehat{MOM'} = \\alpha$, dans le sens indiqué.",
+      "La rotation conserve les longueurs, les angles, l’alignement, les aires et les milieux.",
+      "Polygone régulier à $n$ côtés : angle au centre $\\frac{360°}{n}$ ; angle au sommet $180° - \\frac{360°}{n}$.",
+      "Hexagone régulier : le côté est égal au rayon du cercle circonscrit (triangles équilatéraux).",
+      "Octogone : on part du carré et on trace les bissectrices des angles droits au centre.",
+      "Le sens direct est le sens contraire des aiguilles d’une montre ; il faut toujours préciser le sens."
+    ],
+    "lexique": [
+      {
+        "terme": "Rotation",
+        "definition": "Transformation qui fait tourner tous les points du plan autour d’un centre, d’un même angle et dans le même sens."
+      },
+      {
+        "terme": "Centre de rotation",
+        "definition": "Point fixe autour duquel tourne la figure."
+      },
+      {
+        "terme": "Sens direct",
+        "definition": "Sens contraire des aiguilles d’une montre."
+      },
+      {
+        "terme": "Polygone régulier",
+        "definition": "Polygone dont tous les côtés sont égaux et tous les angles égaux."
+      },
+      {
+        "terme": "Angle au centre",
+        "definition": "Angle formé par deux rayons qui joignent le centre aux extrémités d’un côté."
+      },
+      {
+        "terme": "Cercle circonscrit",
+        "definition": "Cercle qui passe par tous les sommets d’un polygone."
+      },
+      {
+        "terme": "Bissectrice",
+        "definition": "Demi-droite qui partage un angle en deux angles égaux."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Que vérifie l’image M' de M par une rotation de centre O ?",
+        "back": "$OM' = OM$ et l'angle $\\widehat{MOM'}$ est égal à l'angle de la rotation, dans le sens indiqué."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Que conserve une rotation ?",
+        "back": "Les longueurs, les angles, l’alignement, les aires et les milieux."
+      },
+      {
+        "tag": "Formule",
+        "front": "Quel est l’angle au centre d’un polygone régulier à n côtés ?",
+        "back": "$\\frac{360°}{n}$."
+      },
+      {
+        "tag": "Formule",
+        "front": "Quel est l’angle au sommet d’un polygone régulier à n côtés ?",
+        "back": "$180° - \\frac{360°}{n}$."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Que vaut le côté d’un hexagone régulier ?",
+        "back": "Le rayon du cercle circonscrit."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment construire un octogone régulier ?",
+        "back": "On trace un carré inscrit, puis les bissectrices des angles au centre pour obtenir des angles de 45°."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Activités géométriques",
+    "resume_court": "Rotations et polygones réguliers en classe de quatrième : image d'un point et d'une figure par une rotation, propriétés de conservation, angle au centre 360° divisé par n, hexagone, triangle équilatéral, carré et octogone réguliers.",
+    "schemas": [
+      {
+        "id": "4e-maths-12-hexagone",
+        "titre": "Hexagone régulier inscrit dans un cercle",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Hexagone régulier ABCDEF inscrit dans un cercle de centre O : l'angle au centre vaut 60 degrés et le triangle OAB est équilatéral\" style=\"max-width:100%;height:auto\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">Hexagone régulier : angle au centre 360° ÷ 6 = 60°</text>\n  <circle cx=\"190\" cy=\"165\" r=\"105\" fill=\"none\" stroke=\"#0F172A\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/>\n  <polygon points=\"190,165 295.0,165.0 242.5,74.1\" fill=\"#FFEDD5\" stroke=\"none\"/>\n  <polygon points=\"295.0,165.0 242.5,74.1 137.5,74.1 85.0,165.0 137.5,255.9 242.5,255.9\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"3\"/>\n  <line x1=\"190\" y1=\"165\" x2=\"295.0\" y2=\"165.0\" stroke=\"#E85D3F\" stroke-width=\"2.5\"/>\n  <line x1=\"190\" y1=\"165\" x2=\"242.5\" y2=\"74.1\" stroke=\"#E85D3F\" stroke-width=\"2.5\"/>\n  <path d=\"M 224.0 165.0 A 34 34 0 0 0 207.0 135.6\" fill=\"none\" stroke=\"#10B981\" stroke-width=\"2.5\"/>\n  <circle cx=\"190\" cy=\"165\" r=\"3.5\" fill=\"#0F172A\"/>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">\n    <text x=\"174\" y=\"181\">O</text>\n    <text x=\"307.0\" y=\"170.0\">A</text><text x=\"246.0\" y=\"64.3\">B</text><text x=\"124.0\" y=\"64.3\">C</text><text x=\"63.0\" y=\"170.0\">D</text><text x=\"124.0\" y=\"275.7\">E</text><text x=\"246.0\" y=\"275.7\">F</text>\n    <text x=\"235.0\" y=\"139.0\" fill=\"#10B981\" font-size=\"12\">60°</text>\n  </g>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">\n    <text x=\"430\" y=\"70\" font-weight=\"700\">Hexagone régulier inscrit dans un cercle</text>\n    <text x=\"430\" y=\"92\">Six côtés égaux, six angles au centre de 60°.</text>\n    <text x=\"430\" y=\"132\" font-weight=\"700\" fill=\"#E85D3F\">OA = OB et angle AOB = 60°</text>\n    <text x=\"430\" y=\"152\">Le triangle OAB est isocèle avec un angle</text>\n    <text x=\"430\" y=\"170\">de 60° au sommet : il est équilatéral.</text>\n    <text x=\"430\" y=\"210\" font-weight=\"700\" fill=\"#3B82F6\">Donc AB = OA : le côté vaut le rayon.</text>\n    <text x=\"430\" y=\"236\" font-weight=\"700\" fill=\"#10B981\">Rotation de centre O et d'angle 60° :</text>\n    <text x=\"430\" y=\"254\" font-weight=\"700\" fill=\"#10B981\">A donne B, B donne C, etc.</text>\n  </g>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "L'angle au centre $\\widehat{AOB}$ vaut $\\frac{360°}{6} = 60°$ et $OA = OB$ : le triangle $OAB$ est équilatéral."
+          },
+          {
+            "num": 2,
+            "label": "Le côté $AB$ de l'hexagone est égal au rayon $OA$ du cercle circonscrit."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-maths-13-projection-orthogonale",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "mathematiques",
+    "numero_chapitre": 13,
+    "titre_chapitre": "Projection orthogonale dans le plan",
+    "duree_heures": 4,
+    "objectifs_pedagogiques": [
+      "Construire le projeté orthogonal d’un point et d’un segment sur une droite.",
+      "Comparer la longueur d’un segment à celle de son projeté orthogonal.",
+      "Utiliser la conservation du milieu par projection orthogonale.",
+      "Utiliser la distance d’un point à une droite et le théorème de Pythagore dans des problèmes concrets."
+    ],
+    "prerequis": [
+      "Tracer une perpendiculaire à une droite avec l’équerre.",
+      "Théorème de Pythagore et théorème de la droite des milieux.",
+      "Rectangle et ses propriétés."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Deux droites perpendiculaires forment un angle de :",
+        "options": [
+          "$45°$",
+          "$90°$",
+          "$120°$",
+          "$180°$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Deux droites perpendiculaires se coupent à angle droit."
+      },
+      {
+        "question": "Dans un rectangle, les côtés opposés sont :",
+        "options": [
+          "parallèles et de même longueur",
+          "perpendiculaires",
+          "de longueurs différentes",
+          "sécants"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un rectangle est un parallélogramme : ses côtés opposés sont parallèles et égaux."
+      },
+      {
+        "question": "Dans un triangle rectangle, le côté le plus long est :",
+        "options": [
+          "un côté de l’angle droit",
+          "l’hypoténuse",
+          "la hauteur",
+          "toujours le plus petit"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’hypoténuse est le côté opposé à l’angle droit ; c’est le plus long."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Le projeté orthogonal d’un point",
+        "introduction": [
+          "À midi, le soleil est presque à la verticale et l'ombre d'un poteau se plaque sur le sol : chaque point du poteau est « écrasé » sur le sol selon la verticale. La projection orthogonale reproduit cette idée en géométrie : on laisse tomber chaque point sur une droite, à angle droit."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Définition",
+            "contenu": [
+              "Soit $(d)$ une droite et $M$ un point. Le **projeté orthogonal** de $M$ sur $(d)$ est le point $M'$ où la perpendiculaire à $(d)$ passant par $M$ coupe $(d)$. On dit aussi que $M'$ est le **pied de la perpendiculaire** abaissée de $M$ sur $(d)$.",
+              "Si $M$ appartient déjà à $(d)$, la perpendiculaire passe par $M$ et coupe $(d)$ en $M$ : le projeté de $M$ est $M$ lui-même, donc $M' = M$."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Construire un projeté orthogonal",
+            "contenu": [
+              "Pour construire le projeté d'un point, on place l'équerre contre la droite $(d)$, on la fait glisser jusqu'à ce que son second côté passe par $M$, puis on trace la perpendiculaire. Elle coupe $(d)$ au point cherché $M'$.",
+              "On peut aussi construire $M'$ au compas : on trace un arc de centre $M$ qui coupe $(d)$ en deux points $P$ et $Q$, puis on construit le milieu de $[PQ]$. Ce milieu est le projeté de $M$, car la médiatrice de $[PQ]$ passe par $M$ et est perpendiculaire à $(d)$. La méthode de l'équerre reste cependant la plus rapide."
+            ],
+            "methode": {
+              "titre": "Construire le projeté orthogonal de M sur (d)",
+              "etapes": [
+                "On pose un côté de l’angle droit de l’équerre sur la droite (d).",
+                "On glisse l’équerre le long de (d) jusqu’à ce que l’autre côté de l’angle droit passe par M.",
+                "On trace la perpendiculaire à (d) passant par M.",
+                "On nomme M' le point où elle coupe (d) et on marque l’angle droit."
+              ]
+            }
+          },
+          {
+            "numero": "1.3",
+            "titre": "Distance d’un point à une droite",
+            "contenu": [
+              "La longueur $MM'$ est la **distance du point $M$ à la droite $(d)$**. C'est la plus courte distance possible. En effet, si $N$ est un autre point de $(d)$, le triangle $MM'N$ est rectangle en $M'$ et, d'après Pythagore, $MN^2 = MM'^2 + M'N^2$. Donc $MN^2 \\ge MM'^2$, soit $MN \\ge MM'$.",
+              "Exemple : un poteau électrique $M$ est à $12$ m d'une route rectiligne $(d)$ de Kaolack. Un câble tendu jusqu'au point $N$ de la route situé à $5$ m du pied $M'$ mesure $MN$ avec $MN^2 = 12^2 + 5^2 = 169$, donc $MN = 13$ m. Le câble le plus court, perpendiculaire à la route, ne mesure que $12$ m."
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Le projeté orthogonal d’un segment",
+        "introduction": [
+          "Projeter un segment revient à projeter ses deux extrémités, puis à joindre les projetés. On obtient un segment (ou un point) sur la droite. Comment sa longueur se compare-t-elle à celle du segment de départ ?"
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Projeté d’un segment",
+            "contenu": [
+              "Le projeté orthogonal du segment $[AB]$ sur $(d)$ est le segment $[A'B']$, où $A'$ et $B'$ sont les projetés de $A$ et de $B$. Tout point du segment $[AB]$ se projette sur un point du segment $[A'B']$.",
+              "Deux cas particuliers sont à connaître. Si $(AB)$ est **parallèle** à $(d)$, alors $A'B' = AB$ : le segment est reproduit sans changement. Si $(AB)$ est **perpendiculaire** à $(d)$, alors $A'$ et $B'$ sont confondus : le projeté est réduit à un point."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Comparer A’B’ et AB",
+            "contenu": [
+              "**Propriété.** Pour tous points $A$ et $B$, on a $A'B' \\le AB$. La projection orthogonale ne peut jamais agrandir un segment.",
+              "Justification. Supposons $A$ et $B$ du même côté de $(d)$ et $BB' \\ge AA'$. La parallèle à $(d)$ menée par $A$ coupe $(BB')$ en $H$. Le quadrilatère $AA'B'H$ a trois angles droits : c'est un rectangle, donc $AH = A'B'$. Le triangle $AHB$ est rectangle en $H$ : son hypoténuse $[AB]$ est plus longue que le côté $[AH]$. Ainsi $A'B' = AH \\le AB$."
+            ],
+            "formules": [
+              "A'B' \\le AB"
+            ]
+          },
+          {
+            "numero": "2.3",
+            "titre": "Un calcul avec Pythagore",
+            "contenu": [
+              "Dans le triangle rectangle $AHB$ du paragraphe précédent, $AB^2 = AH^2 + HB^2$, c'est-à-dire $AB^2 = A'B'^2 + HB^2$. On peut donc calculer $A'B'$ (ou $AB$) quand on connaît les distances de $A$ et de $B$ à la droite.",
+              "Exemple : $AA' = 2$ cm, $BB' = 6$ cm et $A'B' = 3$ cm. Alors $HB = 6 - 2 = 4$ cm, et $AB^2 = 3^2 + 4^2 = 25$, donc $AB = 5$ cm. On vérifie bien que $A'B' = 3 \\le 5 = AB$."
+            ],
+            "tableau": {
+              "titre": "Position de (AB) et longueur du projeté",
+              "headers": [
+                "Position de $(AB)$ par rapport à $(d)$",
+                "Projeté de $[AB]$",
+                "Comparaison"
+              ],
+              "rows": [
+                [
+                  "$(AB)$ parallèle à $(d)$",
+                  "$[A'B']$",
+                  "$A'B' = AB$"
+                ],
+                [
+                  "$(AB)$ oblique",
+                  "$[A'B']$",
+                  "$A'B' < AB$"
+                ],
+                [
+                  "$(AB)$ perpendiculaire à $(d)$",
+                  "un seul point",
+                  "$A'B' = 0$"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "4e-maths-13-projection"
+        ]
+      },
+      {
+        "titre": "Conservation du milieu",
+        "introduction": [
+          "La projection orthogonale écrase les longueurs, mais elle respecte les milieux. Cette propriété permet de trouver le milieu d'un segment projeté sans le mesurer."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Énoncé",
+            "contenu": [
+              "**Propriété.** Si $I$ est le milieu de $[AB]$, alors son projeté orthogonal $I'$ est le milieu de $[A'B']$. Par conséquent, si $A'B' = 8$ cm, alors $A'I' = I'B' = 4$ cm, quelle que soit l'inclinaison du segment $[AB]$.",
+              "Exemple : sur une carte de Thiès, un segment $[AB]$ représente une rue inclinée. Son projeté sur l'axe d'une avenue horizontale mesure $6$ cm. Le carrefour $I$ est à mi-chemin entre $A$ et $B$ : son projeté est donc à $3$ cm de $A'$ et de $B'$, sans qu'il soit nécessaire de connaître l'inclinaison de la rue."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Pourquoi le milieu est conservé",
+            "contenu": [
+              "Les droites $(AA')$, $(II')$ et $(BB')$ sont toutes perpendiculaires à $(d)$, donc parallèles entre elles. La parallèle à $(d)$ menée par $A$ coupe $(II')$ en $J$ et $(BB')$ en $H$. Dans le triangle $ABH$, le point $I$ est le milieu de $[AB]$ et $(IJ)$ est parallèle à $(BH)$ : d'après le théorème de la droite des milieux, $J$ est le milieu de $[AH]$.",
+              "Les rectangles $AA'I'J$ et $JI'B'H$ donnent $A'I' = AJ$ et $I'B' = JH$. Comme $AJ = JH$, on obtient $A'I' = I'B'$ : $I'$ est le milieu de $[A'B']$."
+            ]
+          },
+          {
+            "numero": "3.3",
+            "titre": "Applications et pièges",
+            "contenu": [
+              "Un chevron de toit mesure $5$ m ; il s'élève de $3$ m au-dessus de l'horizontale. Son projeté sur le sol a pour longueur $4$ m, car $5^2 - 3^2 = 16$. Le milieu du chevron se projette au milieu de ce segment, à $2$ m de chaque extrémité, et il est à $1{,}5$ m de hauteur, soit la moitié de $3$ m."
+            ],
+            "attention": "Méthode et pièges fréquents : la projection **orthogonale** se fait à angle droit sur la droite, et non en suivant une direction oblique. Le projeté d'un segment n'est jamais plus long que le segment : si un calcul donne $A'B' > AB$, il est faux. Enfin, la conservation du milieu ne signifie pas la conservation des longueurs : $A'I'$ vaut la moitié de $A'B'$, pas la moitié de $AB$."
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Projetés dans un triangle rectangle",
+        "enonce": "Le triangle $ABC$ est rectangle en $A$ et $H$ est le pied de la hauteur issue de $A$. 1) Quel est le projeté orthogonal de $C$ sur $(AB)$ ? de $B$ sur $(AC)$ ? 2) Quel est le projeté de $A$ sur $(BC)$ ? 3) Quel est le projeté de $B$ sur $(BC)$ ?",
+        "corrige_etapes": [
+          "1) Comme $(AC) \\perp (AB)$, la perpendiculaire à $(AB)$ passant par $C$ est $(AC)$ : elle coupe $(AB)$ en $A$. Le projeté de $C$ sur $(AB)$ est $A$. De même, le projeté de $B$ sur $(AC)$ est $A$.",
+          "2) Le projeté de $A$ sur $(BC)$ est le pied de la perpendiculaire à $(BC)$ passant par $A$, c'est-à-dire $H$.",
+          "3) $B$ appartient à $(BC)$ : son projeté est lui-même, donc $B$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Utiliser la conservation du milieu",
+        "enonce": "Le segment $[AB]$ a pour milieu $I$. Son projeté orthogonal sur la droite $(d)$ est le segment $[A'B']$ avec $A'B' = 8$ cm. 1) Calculer $A'I'$. 2) Si $I'B' = 3{,}5$ cm dans un autre dessin, quelle est la longueur $A'B'$ ? 3) Peut-on en déduire $AB$ ?",
+        "corrige_etapes": [
+          "1) $I'$ est le milieu de $[A'B']$ par conservation du milieu : $A'I' = \\frac{8}{2} = 4$ cm.",
+          "2) $I'$ est le milieu de $[A'B']$, donc $A'B' = 2 \\times I'B' = 2 \\times 3{,}5 = 7$ cm.",
+          "3) Non : on sait seulement que $AB \\ge A'B'$. La longueur $AB$ dépend de l'inclinaison de $[AB]$ par rapport à $(d)$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Comparer les longueurs",
+        "enonce": "Un segment $[AB]$ mesure $10$ cm. Parmi les longueurs $0$ cm, $6$ cm, $10$ cm et $12$ cm, lesquelles peuvent être celles de son projeté orthogonal sur une droite $(d)$ ? Pour chaque valeur possible, dire dans quel cas elle se produit.",
+        "corrige_etapes": [
+          "On sait que $A'B' \\le AB = 10$ cm : la valeur $12$ cm est impossible.",
+          "$10$ cm est possible quand $(AB)$ est parallèle à $(d)$ ; $0$ cm est possible quand $(AB)$ est perpendiculaire à $(d)$.",
+          "$6$ cm est possible si $(AB)$ est oblique : par exemple, si $HB = 8$ cm, alors $AB^2 = 6^2 + 8^2 = 100$, donc $AB = 10$ cm."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "La charpente d’une maison à Dakar",
+        "enonce": "Pour couvrir une maison de Dakar, un charpentier pose un chevron $[AB]$ de $5$ m, qui monte de $3$ m au-dessus de l'horizontale. 1) Faire un schéma et calculer la longueur $A'B'$ de son projeté sur le sol. 2) Quelle est la hauteur du milieu $I$ du chevron au-dessus du point $A$ ? 3) Le chevron coûte $4\\,500$ FCFA le mètre : combien coûtent $6$ chevrons identiques ?",
+        "corrige_etapes": [
+          "1) Le triangle $AHB$ est rectangle en $H$, avec $AB = 5$ m et $HB = 3$ m. Alors $A'B'^2 = AH^2 = 5^2 - 3^2 = 16$, donc $A'B' = 4$ m.",
+          "2) Le milieu $I$ du chevron se projette verticalement au milieu du segment vertical de longueur $3$ m. Sa hauteur au-dessus de $A$ est donc $\\frac{3}{2} = 1{,}5$ m.",
+          "3) Un chevron coûte $5 \\times 4\\,500 = 22\\,500$ FCFA ; six chevrons coûtent $6 \\times 22\\,500 = 135\\,000$ FCFA."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Le plus court chemin vers la route",
+        "enonce": "Un village est représenté par un point $M$ situé à $12$ km d'une route rectiligne $(d)$, dont le pied de la perpendiculaire est $M'$. Une piste part de $M$ et rejoint la route en un point $N$ tel que $M'N = 5$ km. 1) Calculer la longueur de la piste $MN$. 2) Montrer que $MN \\ge MM'$ pour tout point $N$ de la route. 3) Le goudronnage coûte $2\\,000\\,000$ FCFA le kilomètre : combien économise-t-on avec la piste perpendiculaire ?",
+        "corrige_etapes": [
+          "1) Le triangle $MM'N$ est rectangle en $M'$ : $MN^2 = 12^2 + 5^2 = 144 + 25 = 169$, donc $MN = 13$ km.",
+          "2) Pour tout $N$ de $(d)$, $MN^2 = MM'^2 + M'N^2 \\ge MM'^2$ puisque $M'N^2 \\ge 0$. Donc $MN \\ge MM'$ : la piste perpendiculaire est la plus courte.",
+          "3) On économise $13 - 12 = 1$ km de piste, soit $1 \\times 2\\,000\\,000 = 2\\,000\\,000$ FCFA."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Problème : un segment et son projeté",
+        "enonce": "Soit $(d)$ une droite, et $A$, $B$ deux points du même côté de $(d)$ avec $AA' = 3$ cm, $BB' = 9$ cm et $A'B' = 8$ cm, où $A'$ et $B'$ sont les projetés orthogonaux de $A$ et $B$ sur $(d)$. La parallèle à $(d)$ menée par $A$ coupe $(BB')$ en $H$. 1) Calculer $HB$ et $AH$. 2) Calculer $AB$ et vérifier que $A'B' \\le AB$. 3) Soit $I$ le milieu de $[AB]$ et $I'$ son projeté : calculer $A'I'$. 4) Soit $J$ le milieu de $[AH]$ : calculer $IJ$, puis la distance $II'$.",
+        "corrige_etapes": [
+          "1) $AA'B'H$ est un rectangle, donc $AH = A'B' = 8$ cm et $HB' = AA' = 3$ cm. Alors $HB = BB' - HB' = 9 - 3 = 6$ cm.",
+          "2) Le triangle $AHB$ est rectangle en $H$ : $AB^2 = AH^2 + HB^2 = 64 + 36 = 100$, donc $AB = 10$ cm. On a bien $A'B' = 8 \\le 10 = AB$.",
+          "3) La projection orthogonale conserve le milieu : $I'$ est le milieu de $[A'B']$, donc $A'I' = \\frac{8}{2} = 4$ cm.",
+          "4) Dans le triangle $ABH$, $I$ et $J$ sont les milieux de $[AB]$ et de $[AH]$ : d'après le théorème de la droite des milieux, $IJ = \\frac{HB}{2} = 3$ cm. Comme $JI' = AA' = 3$ cm, on obtient $II' = IJ + JI' = 3 + 3 = 6$ cm."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Le projeté orthogonal d'un point $M$ sur une droite $(d)$ est :",
+        "options": [
+          "le milieu de $(d)$",
+          "le pied de la perpendiculaire à $(d)$ passant par $M$",
+          "le point de $(d)$ le plus éloigné de $M$",
+          "le symétrique de $M$"
+        ],
+        "correctIndex": 1,
+        "explanation": "On abaisse la perpendiculaire à $(d)$ depuis $M$ : elle coupe $(d)$ au projeté $M'$."
+      },
+      {
+        "question": "Le projeté d'un point $P$ qui appartient à $(d)$ est :",
+        "options": [
+          "un point à $1$ cm de $P$",
+          "$P$ lui-même",
+          "le milieu de $(d)$",
+          "il n'existe pas"
+        ],
+        "correctIndex": 1,
+        "explanation": "Un point de $(d)$ est son propre projeté."
+      },
+      {
+        "question": "Le projeté orthogonal de $[AB]$ est réduit à un point quand :",
+        "options": [
+          "$(AB)$ est parallèle à $(d)$",
+          "$(AB)$ est perpendiculaire à $(d)$",
+          "$AB = 5$ cm",
+          "jamais"
+        ],
+        "correctIndex": 1,
+        "explanation": "Si $(AB) \\perp (d)$, $A$ et $B$ se projettent au même point."
+      },
+      {
+        "question": "Pour tous points $A$ et $B$, on a toujours :",
+        "options": [
+          "$A'B' > AB$",
+          "$A'B' \\le AB$",
+          "$A'B' = 2\\,AB$",
+          "$A'B' = AB + 1$"
+        ],
+        "correctIndex": 1,
+        "explanation": "La projection orthogonale ne peut pas allonger un segment."
+      },
+      {
+        "question": "Si $(AB)$ est parallèle à $(d)$, alors :",
+        "options": [
+          "$A'B' = 0$",
+          "$A'B' = AB$",
+          "$A'B' = \\frac{AB}{2}$",
+          "$A'B' > AB$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$AA'B'B$ est un rectangle : $A'B' = AB$."
+      },
+      {
+        "question": "Le projeté du milieu de $[AB]$ est :",
+        "options": [
+          "le milieu de $[A'B']$",
+          "le point $A'$",
+          "le point $B'$",
+          "un point extérieur à $[A'B']$"
+        ],
+        "correctIndex": 0,
+        "explanation": "La projection orthogonale conserve les milieux."
+      },
+      {
+        "question": "$I$ est le milieu de $[AB]$ et $A'B' = 10$ cm. Alors $A'I'$ vaut :",
+        "options": [
+          "$5$ cm",
+          "$10$ cm",
+          "$20$ cm",
+          "on ne peut pas savoir"
+        ],
+        "correctIndex": 0,
+        "explanation": "$I'$ est le milieu de $[A'B']$ : $A'I' = 5$ cm."
+      },
+      {
+        "question": "La distance d'un point $M$ à une droite $(d)$ est :",
+        "options": [
+          "$MM'$, où $M'$ est le projeté de $M$",
+          "la longueur de $(d)$",
+          "la distance à un point quelconque de $(d)$",
+          "toujours $0$"
+        ],
+        "correctIndex": 0,
+        "explanation": "C'est la plus courte distance de $M$ à un point de $(d)$."
+      },
+      {
+        "question": "Si $N$ est un point de $(d)$ distinct de $M'$, alors :",
+        "options": [
+          "$MN < MM'$",
+          "$MN = MM'$",
+          "$MN > MM'$",
+          "$MN = 0$"
+        ],
+        "correctIndex": 2,
+        "explanation": "$MN^2 = MM'^2 + M'N^2 > MM'^2$ : on a $MN > MM'$."
+      },
+      {
+        "question": "$ABC$ est rectangle en $A$. Le projeté de $C$ sur $(AB)$ est :",
+        "options": [
+          "$B$",
+          "$C$",
+          "$A$",
+          "le milieu de $[AB]$"
+        ],
+        "correctIndex": 2,
+        "explanation": "$(AC)$ est perpendiculaire à $(AB)$ en $A$."
+      },
+      {
+        "question": "Un segment de $7$ cm peut avoir pour projeté un segment de :",
+        "options": [
+          "$7{,}5$ cm",
+          "$8$ cm",
+          "$7$ cm",
+          "$14$ cm"
+        ],
+        "correctIndex": 2,
+        "explanation": "Le projeté est au plus aussi long que le segment : $7$ cm est le maximum."
+      }
+    ],
+    "fiche_memo": [
+      "Le projeté orthogonal de $M$ sur $(d)$ est le point $M'$ où la perpendiculaire à $(d)$ passant par $M$ coupe $(d)$.",
+      "Un point de $(d)$ est son propre projeté. La distance de $M$ à $(d)$ est $MM'$, la plus courte distance.",
+      "Le projeté de $[AB]$ est $[A'B']$ ; on a toujours $A'B' \\le AB$.",
+      "$A'B' = AB$ si $(AB) \\parallel (d)$ ; $A'B'$ est un point si $(AB) \\perp (d)$.",
+      "La projection orthogonale conserve les milieux : $I$ milieu de $[AB]$ donne $I'$ milieu de $[A'B']$.",
+      "Dans le triangle rectangle auxiliaire, le théorème de Pythagore relie AB, A'B' et la différence des distances à (d)."
+    ],
+    "lexique": [
+      {
+        "terme": "Projeté orthogonal",
+        "definition": "Pied de la perpendiculaire abaissée d’un point sur une droite."
+      },
+      {
+        "terme": "Perpendiculaire",
+        "definition": "Droite qui coupe une autre droite à angle droit."
+      },
+      {
+        "terme": "Distance d’un point à une droite",
+        "definition": "Longueur du segment qui joint le point à son projeté orthogonal ; c’est la plus courte distance."
+      },
+      {
+        "terme": "Pied de la perpendiculaire",
+        "definition": "Point d’intersection d’une droite et de la perpendiculaire qui lui est menée."
+      },
+      {
+        "terme": "Segment projeté",
+        "definition": "Segment joignant les projetés des deux extrémités d’un segment."
+      },
+      {
+        "terme": "Conservation du milieu",
+        "definition": "Propriété selon laquelle le projeté du milieu est le milieu du projeté."
+      },
+      {
+        "terme": "Théorème de la droite des milieux",
+        "definition": "Dans un triangle, la droite qui passe par les milieux de deux côtés est parallèle au troisième côté et sa longueur vaut la moitié de la sienne."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que le projeté orthogonal de M sur (d) ?",
+        "back": "Le point où la perpendiculaire à (d) passant par M coupe (d)."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Comment se comparent A’B’ et AB ?",
+        "back": "$A'B' \\le AB$, avec égalité si $(AB)$ est parallèle à $(d)$."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Que devient le milieu d’un segment par projection ?",
+        "back": "Il se projette sur le milieu du segment projeté."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Quel est le projeté d’un point qui est déjà sur (d) ?",
+        "back": "Lui-même."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que la distance d’un point à une droite ?",
+        "back": "La longueur MM', plus courte distance entre M et un point de la droite."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Quel théorème utilise-t-on pour calculer AB à partir de A’B’ ?",
+        "back": "Le théorème de Pythagore dans le triangle rectangle $AHB$ : $AB^2 = A'B'^2 + HB^2$."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Activités géométriques",
+    "resume_court": "Projection orthogonale dans le plan en classe de quatrième : projeté orthogonal d'un point et d'un segment sur une droite, distance d'un point à une droite, comparaison des longueurs A'B' et AB, conservation du milieu.",
+    "schemas": [
+      {
+        "id": "4e-maths-13-projection",
+        "titre": "Projection orthogonale d’un segment sur une droite",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Projection orthogonale d'un segment AB sur une droite d : A'B' est plus court que AB et le milieu I se projette au milieu I' de A'B'\" style=\"max-width:100%;height:auto\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">Projeté orthogonal d'un segment sur la droite (d)</text>\n  <line x1=\"40\" y1=\"250\" x2=\"400\" y2=\"250\" stroke=\"#0F172A\" stroke-width=\"2.5\"/>\n  <line x1=\"90\" y1=\"150\" x2=\"90\" y2=\"250\" stroke=\"#3B82F6\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/>\n  <line x1=\"200\" y1=\"110\" x2=\"200\" y2=\"250\" stroke=\"#E85D3F\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/>\n  <line x1=\"310\" y1=\"70\" x2=\"310\" y2=\"250\" stroke=\"#3B82F6\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/>\n  <line x1=\"90\" y1=\"150\" x2=\"310\" y2=\"150\" stroke=\"#10B981\" stroke-width=\"1.5\" stroke-dasharray=\"3 4\"/>\n  <line x1=\"90\" y1=\"150\" x2=\"310\" y2=\"70\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <line x1=\"90\" y1=\"250\" x2=\"310\" y2=\"250\" stroke=\"#10B981\" stroke-width=\"5\"/>\n  <polyline points=\"90,238 102,238 102,250\" fill=\"none\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n  <polyline points=\"200,238 212,238 212,250\" fill=\"none\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n  <polyline points=\"298,238 310,238 310,250\" fill=\"none\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n  <circle cx=\"90\" cy=\"150\" r=\"4\" fill=\"#0F172A\"/><circle cx=\"200\" cy=\"110\" r=\"4\" fill=\"#E85D3F\"/><circle cx=\"310\" cy=\"70\" r=\"4\" fill=\"#0F172A\"/>\n  <circle cx=\"90\" cy=\"250\" r=\"4\" fill=\"#3B82F6\"/><circle cx=\"200\" cy=\"250\" r=\"4\" fill=\"#E85D3F\"/><circle cx=\"310\" cy=\"250\" r=\"4\" fill=\"#3B82F6\"/>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">\n    <text x=\"72\" y=\"148\">A</text><text x=\"204\" y=\"104\" fill=\"#E85D3F\">I</text><text x=\"316\" y=\"68\">B</text>\n    <text x=\"72\" y=\"270\">A'</text><text x=\"204\" y=\"270\" fill=\"#E85D3F\">I'</text><text x=\"316\" y=\"270\">B'</text>\n    <text x=\"372\" y=\"244\">(d)</text>\n    <text x=\"316\" y=\"146\" font-size=\"12\" fill=\"#10B981\">H</text>\n  </g>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">\n    <text x=\"440\" y=\"70\" font-weight=\"700\">Projeté orthogonal sur (d)</text>\n    <text x=\"440\" y=\"92\">On abaisse la perpendiculaire à (d)</text>\n    <text x=\"440\" y=\"110\">depuis chaque point : A donne A',</text>\n    <text x=\"440\" y=\"128\">B donne B', I donne I'.</text>\n    <text x=\"440\" y=\"168\" font-weight=\"700\" fill=\"#10B981\">A'B' = AH, côté de l'angle droit,</text>\n    <text x=\"440\" y=\"186\" font-weight=\"700\" fill=\"#10B981\">donc A'B' est plus petit que AB.</text>\n    <text x=\"440\" y=\"226\" font-weight=\"700\" fill=\"#E85D3F\">I est le milieu de [AB] :</text>\n    <text x=\"440\" y=\"244\" font-weight=\"700\" fill=\"#E85D3F\">I' est le milieu de [A'B'].</text>\n  </g>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Les perpendiculaires à $(d)$ issues de $A$, $I$ et $B$ coupent $(d)$ en $A'$, $I'$ et $B'$."
+          },
+          {
+            "num": 2,
+            "label": "Le point $H$ forme avec $A$ et $B$ un triangle rectangle $AHB$ : $A'B' = AH \\le AB$, et $I'$ est le milieu de $[A'B']$."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-maths-14-geometrie-espace",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "mathematiques",
+    "numero_chapitre": 14,
+    "titre_chapitre": "Géométrie dans l’espace",
+    "duree_heures": 12,
+    "objectifs_pedagogiques": [
+      "Décrire les positions relatives de droites et de plans dans l’espace.",
+      "Représenter un solide en perspective cavalière et reconnaître le patron d’une pyramide ou d’un cône.",
+      "Calculer la génératrice d’un cône avec le théorème de Pythagore.",
+      "Calculer le volume d’une pyramide et d’un cône de révolution, et l’aire latérale d’un cône."
+    ],
+    "prerequis": [
+      "Prisme droit, cylindre, volume d’un solide (aire de la base multipliée par la hauteur).",
+      "Aire d’un disque et théorème de Pythagore.",
+      "Conversions d’unités de volume ($1$ L $= 1\\,000$ cm$^3$)."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel est le volume d’un cylindre de rayon $2$ cm et de hauteur $5$ cm ? (on garde $\\pi$)",
+        "options": [
+          "$10\\pi$ cm$^3$",
+          "$20\\pi$ cm$^3$",
+          "$50\\pi$ cm$^3$",
+          "$100\\pi$ cm$^3$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$\\pi R^2 h = \\pi \\times 4 \\times 5 = 20\\pi$ cm$^3$."
+      },
+      {
+        "question": "Quelle est l’aire d’un disque de rayon $3$ cm ?",
+        "options": [
+          "$6\\pi$ cm$^2$",
+          "$9\\pi$ cm$^2$",
+          "$3\\pi$ cm$^2$",
+          "$18\\pi$ cm$^2$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$\\pi R^2 = 9\\pi$ cm$^2$."
+      },
+      {
+        "question": "Dans un triangle rectangle, de côtés $3$ et $4$ et d’hypoténuse $c$, on a :",
+        "options": [
+          "$c = 5$",
+          "$c = 7$",
+          "$c = 12$",
+          "$c = 25$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$c^2 = 9 + 16 = 25$ donc $c = 5$."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Droites et plans dans l’espace",
+        "introduction": [
+          "Le toit d'une case de Casamance, la pointe d'un cornet d'arachides vendu à Dakar ou la tour d'une mosquée ont tous des formes dans l'espace, qui n'est plus le plan de la feuille. Pour les étudier, il faut d'abord savoir comment se placent des droites et des plans les uns par rapport aux autres."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Positions relatives de deux droites",
+            "contenu": [
+              "Dans le plan, deux droites sont sécantes ou parallèles. Dans l'espace, il existe un troisième cas : les droites peuvent n'être contenues dans aucun plan commun, on dit qu'elles sont **non coplanaires**. Elles n'ont alors aucun point commun et ne sont pas parallèles.",
+              "Exemple dans une boîte parallélépipédique : l'arête verticale d'un coin du plafond et l'arête horizontale du sol à l'opposé ne se coupent jamais et ne sont pas parallèles. Deux droites coplanaires, elles, sont sécantes ou parallèles, comme dans le plan."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Droite et plan, deux plans",
+            "contenu": [
+              "Une droite et un plan peuvent être **sécants** (un seul point commun), **parallèles** (aucun point commun) ou la droite peut être **contenue** dans le plan. Deux plans distincts sont soit **parallèles**, soit **sécants** : dans ce cas, leur intersection est une droite.",
+              "Par exemple, le plancher et le plafond d'une salle de classe sont des plans parallèles, alors qu'un mur et le plancher sont des plans sécants qui se coupent suivant une droite : le bord du mur."
+            ]
+          },
+          {
+            "numero": "1.3",
+            "titre": "Droite perpendiculaire à un plan",
+            "contenu": [
+              "Une droite est **perpendiculaire à un plan** en un point $H$ si elle est perpendiculaire à deux droites sécantes de ce plan passant par $H$. Elle est alors perpendiculaire à **toutes** les droites du plan passant par $H$. Un poteau planté droit dans un sol plat est perpendiculaire au sol : il est perpendiculaire à toutes les directions du sol.",
+              "La **hauteur** d'un solide est la distance orthogonale d'un sommet à un plan. Dans une pyramide, la hauteur issue du sommet $S$ est le segment $[SH]$ où $H$ est le projeté orthogonal de $S$ sur le plan de la base."
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Pyramide et cône de révolution",
+        "introduction": [
+          "Ces deux solides se terminent en pointe. La pyramide a une base polygonale ; le cône de révolution a pour base un disque. Dans les deux cas, toutes les faces latérales se rejoignent en un même sommet."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "La pyramide",
+            "contenu": [
+              "Une **pyramide** a pour base un polygone et pour faces latérales des triangles qui ont un sommet commun $S$. Si la base a $n$ côtés, la pyramide a $n$ faces latérales, $n + 1$ sommets et $2n$ arêtes. Une pyramide à base carrée a donc $5$ faces, $5$ sommets et $8$ arêtes.",
+              "Sa **hauteur** $h$ est la distance du sommet $S$ au plan de la base. Une pyramide est **régulière** si sa base est un polygone régulier et si le pied de la hauteur est le centre de la base : ses faces latérales sont alors des triangles isocèles superposables."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Le cône de révolution",
+            "contenu": [
+              "Le **cône de révolution** est engendré par la rotation d'un triangle rectangle $SOA$ autour du côté $[SO]$ de l'angle droit. Sa base est un disque de centre $O$ et de rayon $R = OA$ ; sa hauteur est $h = SO$ ; sa **génératrice** est le segment $[SA]$ de longueur $g$.",
+              "Dans le triangle $SOA$ rectangle en $O$, le théorème de Pythagore donne $g^2 = R^2 + h^2$. Pour $R = 3$ cm et $h = 4$ cm, on obtient $g^2 = 9 + 16 = 25$, donc $g = 5$ cm. Le schéma représente ce cône en perspective cavalière."
+            ],
+            "formules": [
+              "g^2 = R^2 + h^2"
+            ]
+          },
+          {
+            "numero": "2.3",
+            "titre": "Perspective cavalière et patrons",
+            "contenu": [
+              "En **perspective cavalière**, on représente la face de devant en vraie grandeur, on dessine en pointillés les arêtes cachées, et deux droites parallèles dans l'espace restent parallèles sur le dessin. Les cercles horizontaux sont représentés par des ovales : sur le schéma, la base du cône est une ellipse dont la partie arrière est en pointillés.",
+              "Le **patron** d'un cône est formé d'un disque (la base) et d'un secteur circulaire de rayon $g$ (la surface latérale), dont l'arc a pour longueur $2\\pi R$. Pour $R = 3$ et $g = 5$, le secteur est un arc de $\\frac{3}{5}$ de tour, soit $360° \\times \\frac{3}{5} = 216°$. Le patron d'une pyramide est formé de sa base et de ses faces triangulaires accolées."
+            ],
+            "tableau": {
+              "titre": "Pyramide et cône de révolution",
+              "headers": [
+                "Solide",
+                "Base",
+                "Faces latérales",
+                "Hauteur"
+              ],
+              "rows": [
+                [
+                  "Pyramide",
+                  "polygone",
+                  "triangles",
+                  "distance de $S$ au plan de la base"
+                ],
+                [
+                  "Cône de révolution",
+                  "disque de rayon $R$",
+                  "surface courbe de génératrice $g$",
+                  "$SO$, avec $g^2 = R^2 + h^2$"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "4e-maths-14-cone"
+        ]
+      },
+      {
+        "titre": "Volumes et aire latérale",
+        "introduction": [
+          "Pour mesurer ce que peut contenir un cornet ou la quantité de matériau d'un toit, on calcule des volumes et des aires. Le volume d'une pointe est le tiers de celui du solide « plein » qui a la même base et la même hauteur."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Volume d’une pyramide",
+            "contenu": [
+              "**Propriété.** Le volume d'une pyramide de hauteur $h$ et d'aire de base $\\mathcal{B}$ est $V = \\frac{1}{3} \\times \\mathcal{B} \\times h$. Trois pyramides identiques de même base et de même hauteur remplissent un prisme de même base et de même hauteur, dont le volume est $\\mathcal{B} \\times h$.",
+              "Exemple : une pyramide a pour base un rectangle de $5$ cm sur $4$ cm et pour hauteur $9$ cm. L'aire de la base est $20$ cm$^2$, donc $V = \\frac{1}{3} \\times 20 \\times 9 = 60$ cm$^3$."
+            ],
+            "formules": [
+              "V = \\frac{1}{3} \\times \\mathcal{B} \\times h"
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Volume d’un cône de révolution",
+            "contenu": [
+              "La formule est la même, avec la base circulaire d'aire $\\pi R^2$ : $V = \\frac{1}{3} \\times \\pi R^2 \\times h$. Le cône occupe donc le tiers du volume d'un cylindre de même base et de même hauteur.",
+              "Exemple : un cornet de rayon $R = 3$ cm et de hauteur $h = 7$ cm a pour volume $V = \\frac{1}{3} \\times \\pi \\times 3^2 \\times 7 = 21\\pi$ cm$^3$, soit environ $65{,}94$ cm$^3$ avec $\\pi \\approx 3{,}14$."
+            ],
+            "formules": [
+              "V = \\frac{1}{3} \\times \\pi R^2 \\times h"
+            ],
+            "methode": {
+              "titre": "Calculer le volume d’un cône ou d’une pyramide",
+              "etapes": [
+                "On identifie la base et la hauteur (distance du sommet au plan de la base, et non la génératrice).",
+                "On calcule l’aire de la base : $\\pi R^2$ pour un cône, aire du polygone pour une pyramide.",
+                "On applique $V = \\frac{1}{3} \\times \\mathcal{B} \\times h$ en gardant les mêmes unités.",
+                "On donne le résultat avec l’unité de volume (cm$^3$, m$^3$) et, si besoin, une valeur approchée."
+              ]
+            }
+          },
+          {
+            "numero": "3.3",
+            "titre": "Aire latérale du cône et pièges",
+            "contenu": [
+              "L'aire de la surface latérale d'un cône de révolution est $\\mathcal{A} = \\pi \\times R \\times g$. Pour $R = 3$ cm et $g = 5$ cm, on trouve $\\mathcal{A} = 15\\pi$ cm$^2$, soit environ $47{,}1$ cm$^2$ : c'est la quantité de papier nécessaire pour la partie courbe d'un cornet.",
+              "Pour passer des cm$^3$ aux litres, on divise par $1\\,000$ : un récipient de $2\\,000$ cm$^3$ contient $2$ L. Ainsi un cornet de $300$ cm$^3$ contient environ $0{,}3$ L d'arachides."
+            ],
+            "attention": "Méthode et pièges fréquents : dans la formule du volume, on utilise la **hauteur** $h$ (perpendiculaire à la base) et non la génératrice $g$, qui est plus longue. N'oublie pas le facteur $\\frac{1}{3}$ : sans lui, tu calcules le volume du cylindre ou du prisme. Vérifie enfin les unités : une aire s'exprime en cm$^2$, un volume en cm$^3$, et tous les segments doivent être dans la même unité avant de calculer."
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Volumes de pyramides",
+        "enonce": "Calculer le volume de chaque pyramide : a) base rectangulaire de $5$ cm sur $4$ cm, hauteur $9$ cm ; b) base carrée de côté $6$ cm, hauteur $10$ cm ; c) base triangulaire rectangle de côtés $6$ cm et $8$ cm de l'angle droit, hauteur $9$ cm.",
+        "corrige_etapes": [
+          "a) L'aire de la base est $5 \\times 4 = 20$ cm$^2$ : $V = \\frac{1}{3} \\times 20 \\times 9 = 60$ cm$^3$.",
+          "b) L'aire de la base est $6^2 = 36$ cm$^2$ : $V = \\frac{1}{3} \\times 36 \\times 10 = 120$ cm$^3$.",
+          "c) L'aire de la base est $\\frac{6 \\times 8}{2} = 24$ cm$^2$ : $V = \\frac{1}{3} \\times 24 \\times 9 = 72$ cm$^3$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Volume d’un cône",
+        "enonce": "Un cône de révolution a pour rayon $R = 3$ cm et pour hauteur $h = 7$ cm. 1) Calculer son volume exact en fonction de $\\pi$. 2) Donner une valeur approchée en prenant $\\pi \\approx 3{,}14$, arrondie au cm$^3$ près. 3) Exprimer ce volume en millilitres, sachant que $1$ cm$^3$ $= 1$ mL.",
+        "corrige_etapes": [
+          "1) $V = \\frac{1}{3} \\times \\pi \\times 3^2 \\times 7 = \\frac{1}{3} \\times 63\\pi = 21\\pi$ cm$^3$.",
+          "2) $V \\approx 21 \\times 3{,}14 = 65{,}94$ cm$^3$, soit environ $66$ cm$^3$.",
+          "3) Comme $1$ cm$^3$ correspond à $1$ mL, le cône contient environ $66$ mL."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Génératrice et hauteur d’un cône",
+        "enonce": "1) Un cône a pour génératrice $g = 13$ cm et pour rayon $R = 5$ cm : calculer sa hauteur $h$. 2) Un cône a pour rayon $R = 6$ cm et pour hauteur $h = 8$ cm : calculer sa génératrice $g$. 3) Calculer le volume exact du cône de la question 1.",
+        "corrige_etapes": [
+          "1) Dans le triangle rectangle $SOA$, $h^2 = g^2 - R^2 = 169 - 25 = 144$, donc $h = 12$ cm.",
+          "2) $g^2 = R^2 + h^2 = 36 + 64 = 100$, donc $g = 10$ cm.",
+          "3) $V = \\frac{1}{3} \\times \\pi \\times 5^2 \\times 12 = \\frac{1}{3} \\times 300\\pi = 100\\pi$ cm$^3$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Les cornets d’arachides de Dakar",
+        "enonce": "Une marchande de Dakar vend des arachides dans des cornets en papier de forme conique, de rayon $R = 6$ cm et de hauteur $h = 8$ cm. On prend $\\pi \\approx 3{,}14$. 1) Calculer la génératrice $g$. 2) Calculer le volume d'un cornet, arrondi au cm$^3$ près. 3) Calculer l'aire latérale d'un cornet. 4) Un sac contient $2$ L d'arachides : combien de cornets entiers peut-on remplir ? Chaque cornet est vendu $150$ FCFA : quelle est la recette ?",
+        "corrige_etapes": [
+          "1) $g^2 = 6^2 + 8^2 = 36 + 64 = 100$, donc $g = 10$ cm.",
+          "2) $V = \\frac{1}{3} \\times \\pi \\times 6^2 \\times 8 = 96\\pi \\approx 96 \\times 3{,}14 = 301{,}44$ cm$^3$, soit environ $301$ cm$^3$.",
+          "3) $\\mathcal{A} = \\pi \\times R \\times g = 60\\pi \\approx 188{,}4$ cm$^2$.",
+          "4) Le sac contient $2\\,000$ cm$^3$ et $2\\,000 \\div 301{,}44 \\approx 6{,}63$ : on remplit $6$ cornets entiers. La recette vaut $6 \\times 150 = 900$ FCFA."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Le toit pyramidal d’une case",
+        "enonce": "Le toit d'une case de Casamance est une pyramide régulière à base carrée de côté $6$ m et de hauteur $4$ m. 1) Calculer le volume d'air sous le toit. 2) Soit $a$ la hauteur d'une face triangulaire (issue du sommet) : montrer que $a^2 = h^2 + 3^2$ et calculer $a$. 3) Calculer l'aire d'une face, puis l'aire totale du toit. 4) La paille coûte $2\\,500$ FCFA le m$^2$ : quel est le coût de la couverture ?",
+        "corrige_etapes": [
+          "1) $V = \\frac{1}{3} \\times 6^2 \\times 4 = \\frac{1}{3} \\times 36 \\times 4 = 48$ m$^3$.",
+          "2) La hauteur $h$, le demi-côté $3$ m de la base et la hauteur $a$ de la face forment un triangle rectangle d'hypoténuse $a$. D'après Pythagore, $a^2 = 4^2 + 3^2 = 16 + 9 = 25$, donc $a = 5$ m.",
+          "3) Une face triangulaire a pour aire $\\frac{6 \\times 5}{2} = 15$ m$^2$. Le toit a quatre faces : $4 \\times 15 = 60$ m$^2$.",
+          "4) Le coût de la couverture est $60 \\times 2\\,500 = 150\\,000$ FCFA."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Problème : un cône de révolution",
+        "enonce": "Un cône de révolution de sommet $S$ a pour base un disque de centre $O$ et de rayon $9$ cm, et sa hauteur $SO$ mesure $12$ cm. On prend $\\pi \\approx 3{,}14$. 1) Soit $A$ un point du cercle de base : donner la nature du triangle $SOA$ et calculer la génératrice $SA$. 2) Calculer le volume exact du cône, puis une valeur approchée. 3) Calculer l'aire latérale exacte, puis une valeur approchée. 4) On considère un cylindre de même base et de même hauteur : calculer son volume exact et le rapport entre le volume du cône et celui du cylindre.",
+        "corrige_etapes": [
+          "1) $[SO]$ est la hauteur, perpendiculaire au plan de la base : le triangle $SOA$ est rectangle en $O$. Par Pythagore, $SA^2 = 9^2 + 12^2 = 81 + 144 = 225$, donc $SA = 15$ cm.",
+          "2) $V = \\frac{1}{3} \\times \\pi \\times 9^2 \\times 12 = \\frac{1}{3} \\times 972\\pi = 324\\pi$ cm$^3$, soit environ $324 \\times 3{,}14 = 1\\,017{,}36$ cm$^3$.",
+          "3) $\\mathcal{A} = \\pi \\times R \\times g = \\pi \\times 9 \\times 15 = 135\\pi$ cm$^2$, soit environ $135 \\times 3{,}14 = 423{,}9$ cm$^2$.",
+          "4) Le cylindre a pour volume $\\pi \\times 9^2 \\times 12 = 972\\pi$ cm$^3$. Le rapport vaut $\\frac{324\\pi}{972\\pi} = \\frac{1}{3}$ : le cône occupe le tiers du cylindre."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Deux droites de l'espace qui n'ont aucun point commun et ne sont pas parallèles sont :",
+        "options": [
+          "sécantes",
+          "confondues",
+          "non coplanaires",
+          "perpendiculaires"
+        ],
+        "correctIndex": 2,
+        "explanation": "Elles ne sont contenues dans aucun plan commun : elles sont non coplanaires."
+      },
+      {
+        "question": "L'intersection de deux plans sécants est :",
+        "options": [
+          "un point",
+          "une droite",
+          "un plan",
+          "vide"
+        ],
+        "correctIndex": 1,
+        "explanation": "Deux plans sécants se coupent suivant une droite."
+      },
+      {
+        "question": "Une droite est perpendiculaire à un plan si elle est perpendiculaire à :",
+        "options": [
+          "une seule droite du plan",
+          "deux droites sécantes du plan",
+          "une droite parallèle au plan",
+          "aucune droite du plan"
+        ],
+        "correctIndex": 1,
+        "explanation": "Deux droites sécantes du plan, passant par le pied, suffisent."
+      },
+      {
+        "question": "Les faces latérales d'une pyramide sont des :",
+        "options": [
+          "rectangles",
+          "triangles",
+          "carrés",
+          "disques"
+        ],
+        "correctIndex": 1,
+        "explanation": "Elles sont triangulaires et se rejoignent au sommet."
+      },
+      {
+        "question": "Une pyramide à base carrée possède :",
+        "options": [
+          "$4$ faces",
+          "$5$ faces",
+          "$6$ faces",
+          "$8$ faces"
+        ],
+        "correctIndex": 1,
+        "explanation": "Quatre faces latérales et une base : $5$ faces."
+      },
+      {
+        "question": "Dans un cône de rayon $R = 3$ cm et de hauteur $h = 4$ cm, la génératrice vaut :",
+        "options": [
+          "$7$ cm",
+          "$5$ cm",
+          "$12$ cm",
+          "$25$ cm"
+        ],
+        "correctIndex": 1,
+        "explanation": "$g^2 = 9 + 16 = 25$ donc $g = 5$ cm."
+      },
+      {
+        "question": "Le volume d'une pyramide de base d'aire $\\\\mathcal{B}$ et de hauteur $h$ est :",
+        "options": [
+          "$\\mathcal{B} \\times h$",
+          "$\\frac{1}{3}\\mathcal{B} h$",
+          "$\\frac{1}{2}\\mathcal{B} h$",
+          "$3\\mathcal{B} h$"
+        ],
+        "correctIndex": 1,
+        "explanation": "On prend le tiers du produit de l'aire de la base par la hauteur."
+      },
+      {
+        "question": "Une pyramide a une base carrée de côté $6$ cm et une hauteur de $10$ cm. Son volume est :",
+        "options": [
+          "$360$ cm$^3$",
+          "$120$ cm$^3$",
+          "$60$ cm$^3$",
+          "$180$ cm$^3$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$\\frac{1}{3} \\times 36 \\times 10 = 120$ cm$^3$."
+      },
+      {
+        "question": "Un cône a une base d'aire $18$ cm$^2$ et une hauteur de $5$ cm. Son volume est :",
+        "options": [
+          "$90$ cm$^3$",
+          "$30$ cm$^3$",
+          "$45$ cm$^3$",
+          "$15$ cm$^3$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$\\frac{1}{3} \\times 18 \\times 5 = 30$ cm$^3$."
+      },
+      {
+        "question": "Le volume d'un cône de rayon $3$ cm et de hauteur $4$ cm est :",
+        "options": [
+          "$36\\pi$ cm$^3$",
+          "$12\\pi$ cm$^3$",
+          "$9\\pi$ cm$^3$",
+          "$15\\pi$ cm$^3$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$\\frac{1}{3} \\times \\pi \\times 9 \\times 4 = 12\\pi$ cm$^3$."
+      },
+      {
+        "question": "Dans la formule du volume d'un cône, on utilise :",
+        "options": [
+          "la génératrice $g$",
+          "la hauteur $h$",
+          "le diamètre seulement",
+          "le périmètre de la base"
+        ],
+        "correctIndex": 1,
+        "explanation": "On utilise la hauteur, perpendiculaire à la base, et non la génératrice."
+      }
+    ],
+    "fiche_memo": [
+      "Deux droites de l’espace peuvent être sécantes, parallèles ou non coplanaires ; deux plans distincts sont parallèles ou sécants suivant une droite.",
+      "Une droite est perpendiculaire à un plan si elle est perpendiculaire à deux droites sécantes de ce plan.",
+      "Pyramide : base polygonale, faces latérales triangulaires ; sa hauteur est la distance du sommet au plan de la base.",
+      "Cône de révolution : base de rayon $R$, hauteur $h$, génératrice $g$ avec $g^2 = R^2 + h^2$.",
+      "Volume d'une pyramide ou d'un cône : $V = \\frac{1}{3} \\times \\mathcal{B} \\times h$ ; pour un cône $\\mathcal{B} = \\pi R^2$.",
+      "Aire latérale d'un cône : $\\pi R g$ ; $1$ L $= 1\\,000$ cm$^3$."
+    ],
+    "lexique": [
+      {
+        "terme": "Droites non coplanaires",
+        "definition": "Droites de l’espace qui ne sont contenues dans aucun plan commun : ni sécantes ni parallèles."
+      },
+      {
+        "terme": "Perspective cavalière",
+        "definition": "Représentation d’un solide en conservant la face avant en vraie grandeur et le parallélisme."
+      },
+      {
+        "terme": "Pyramide",
+        "definition": "Solide ayant une base polygonale et des faces latérales triangulaires qui se rejoignent en un sommet."
+      },
+      {
+        "terme": "Cône de révolution",
+        "definition": "Solide engendré par la rotation d’un triangle rectangle autour d’un côté de l’angle droit."
+      },
+      {
+        "terme": "Génératrice",
+        "definition": "Segment qui joint le sommet du cône à un point du cercle de base."
+      },
+      {
+        "terme": "Patron",
+        "definition": "Figure plane qui, une fois pliée, forme le solide."
+      },
+      {
+        "terme": "Hauteur",
+        "definition": "Distance du sommet au plan de la base, mesurée perpendiculairement à celle-ci."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Que signifie « droites non coplanaires » ?",
+        "back": "Elles ne sont dans aucun plan commun : sans point commun et non parallèles."
+      },
+      {
+        "tag": "Propriété",
+        "front": "À quelle condition une droite est-elle perpendiculaire à un plan ?",
+        "back": "Si elle est perpendiculaire à deux droites sécantes de ce plan."
+      },
+      {
+        "tag": "Formule",
+        "front": "Quelle relation lie R, h et g dans un cône ?",
+        "back": "$g^2 = R^2 + h^2$ (Pythagore dans le triangle $SOA$)."
+      },
+      {
+        "tag": "Formule",
+        "front": "Quel est le volume d’une pyramide ?",
+        "back": "$V = \\frac{1}{3} \\times \\mathcal{B} \\times h$."
+      },
+      {
+        "tag": "Formule",
+        "front": "Quel est le volume d’un cône de révolution ?",
+        "back": "$V = \\frac{1}{3} \\times \\pi R^2 \\times h$."
+      },
+      {
+        "tag": "Formule",
+        "front": "Quelle est l’aire latérale d’un cône ?",
+        "back": "$\\pi \\times R \\times g$."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Activités géométriques",
+    "resume_court": "Géométrie dans l'espace en classe de quatrième : positions relatives de droites et de plans, perspective cavalière, pyramide et cône de révolution, génératrice, patron, aire latérale du cône et volume de la pyramide et du cône.",
+    "schemas": [
+      {
+        "id": "4e-maths-14-cone",
+        "titre": "Cône de révolution : rayon, hauteur et génératrice",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Cône de révolution de sommet S, de rayon R égal à 3, de hauteur h égale à 4 et de génératrice g égale à 5 en perspective cavalière\" style=\"max-width:100%;height:auto\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">Cône de révolution : R = 3, h = 4, g = 5</text>\n  <path d=\"M 110 232 A 90 26 0 0 1 290 232\" fill=\"none\" stroke=\"#0F172A\" stroke-width=\"1.8\" stroke-dasharray=\"6 5\"/>\n  <path d=\"M 110 232 A 90 26 0 0 0 290 232\" fill=\"#DBEAFE\" fill-opacity=\"0.6\" stroke=\"#0F172A\" stroke-width=\"2.5\"/>\n  <line x1=\"200\" y1=\"45\" x2=\"110\" y2=\"232\" stroke=\"#0F172A\" stroke-width=\"2.5\"/>\n  <line x1=\"200\" y1=\"45\" x2=\"290\" y2=\"232\" stroke=\"#10B981\" stroke-width=\"3.5\"/>\n  <line x1=\"200\" y1=\"45\" x2=\"200\" y2=\"232\" stroke=\"#E85D3F\" stroke-width=\"2.5\" stroke-dasharray=\"6 5\"/>\n  <line x1=\"200\" y1=\"232\" x2=\"290\" y2=\"232\" stroke=\"#3B82F6\" stroke-width=\"3.5\"/>\n  <polyline points=\"200,220 212,220 212,232\" fill=\"none\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n  <circle cx=\"200\" cy=\"45\" r=\"4\" fill=\"#0F172A\"/><circle cx=\"200\" cy=\"232\" r=\"4\" fill=\"#0F172A\"/>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">\n    <text x=\"208\" y=\"40\">S</text><text x=\"180\" y=\"250\">O</text><text x=\"296\" y=\"246\">A</text>\n    <text x=\"206\" y=\"140\" fill=\"#E85D3F\">h</text>\n    <text x=\"242\" y=\"226\" fill=\"#3B82F6\">R</text>\n    <text x=\"256\" y=\"138\" fill=\"#10B981\">g</text>\n  </g>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">\n    <text x=\"420\" y=\"70\" font-weight=\"700\">Triangle SOA rectangle en O</text>\n    <text x=\"420\" y=\"92\">Le cône est engendré par la rotation</text>\n    <text x=\"420\" y=\"110\">de ce triangle autour de la hauteur [SO].</text>\n    <text x=\"420\" y=\"150\" font-weight=\"700\" fill=\"#10B981\">g² = R² + h² : 9 + 16 = 25, g = 5</text>\n    <text x=\"420\" y=\"190\" font-weight=\"700\" fill=\"#E85D3F\">Volume : V = (1/3) × π × R² × h</text>\n    <text x=\"420\" y=\"210\" font-weight=\"700\" fill=\"#E85D3F\">V = (1/3) × π × 9 × 4 = 12π</text>\n    <text x=\"420\" y=\"250\" font-weight=\"700\" fill=\"#3B82F6\">Aire latérale : π × R × g = 15π</text>\n  </g>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Le triangle $SOA$ est rectangle en $O$ : $[SO]$ est la hauteur $h$, $[OA]$ le rayon $R$ de la base et $[SA]$ la génératrice $g$."
+          },
+          {
+            "num": 2,
+            "label": "Avec $R = 3$ et $h = 4$, on obtient $g = 5$ ; le volume est $\\frac{1}{3}\\pi R^2 h = 12\\pi$ et l'aire latérale $\\pi R g = 15\\pi$."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "4eme-physique-chimie-01-introduction-aux-sciences-physiques",
     "niveau": "4eme",
     "serie": "Tronc Commun",
