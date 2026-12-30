@@ -222,6 +222,19 @@
         "CONCLUSION — En liant la raison au courage moral, Kant rappelle que la liberté de pensée n’est jamais acquise une fois pour toutes : elle est une conquête quotidienne contre notre propre paresse et contre toutes les formes de tutelle."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Choisir et exploiter un exemple sénégalais dans une dissertation",
+      "enonce": "Vous traitez le sujet : « La légitimité d'un pouvoir repose-t-elle sur le consentement des citoyens ? » Un candidat propose quatre exemples. Pour chacun, dites s'il convient, et pourquoi, puis rédigez l'exploitation de l'un d'eux.\na) « Tout le monde sait qu'au Sénégal, on respecte les institutions. »\nb) « Mon oncle ne paie pas ses impôts parce qu'il trouve l'État injuste. »\nc) « L'alternance de mars 2000 : le président sortant reconnaît sa défaite à l'issue du second tour et transmet le pouvoir. »\nd) « Au Sénégal, on a toujours obéi aux chefs de village. »\n1) Rappelez les qualités d'un bon exemple.\n2) Évaluez les quatre exemples.\n3) Rédigez un paragraphe qui exploite l'exemple le plus pertinent.",
+      "corrige_etapes": [
+        "Étape 1 (Qualités d'un exemple) : un exemple est précis (date, lieu, acteurs), vérifiable, pertinent par rapport à la thèse défendue, et il est analysé : il illustre l'argument sans le remplacer. On l'introduit après l'idée, on le raconte brièvement, puis on en tire la leçon.",
+        "Étape 2 (Évaluation) : (a) est une généralité invérifiable, sans fait précis : à écarter. (b) est une anecdote personnelle isolée, qui ne porte pas sur la légitimité d'un pouvoir et ne peut pas être généralisée : à écarter. (c) est précis, daté, vérifiable et pertinent : il montre que le pouvoir tire sa légitimité du verdict des urnes. (d) est une généralisation vague et ambiguë, qui confond obéissance par tradition et consentement : utilisable seulement avec des précisions et dans une discussion sur d'autres formes de légitimité.",
+        "Étape 3 (Paragraphe rédigé) : « Le consentement des citoyens semble d'abord fonder la légitimité d'un pouvoir. L'alternance de mars 2000 en est une illustration : à l'issue du second tour, le président sortant Abdou Diouf reconnaît sa défaite et transmet le pouvoir à Abdoulaye Wade. Ce geste ne s'explique pas par une contrainte, mais par la reconnaissance que l'autorité repose sur le suffrage. On voit donc que la légitimité tient moins à la possession de la force qu'à l'accord, exprimé selon des règles, de ceux qui obéissent. Reste à se demander si ce consentement suffit : un peuple peut consentir à une loi injuste. »",
+        "Étape 4 (Conclusion) : un exemple sénégalais est utile quand il est précis et analysé ; il enrichit la copie sans tenir lieu de raisonnement."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

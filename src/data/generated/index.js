@@ -166868,6 +166868,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "4. DISCUSSION (INTÉRÊT ET LIMITES) : Intérêt : ce fragment condense magistralement l’anthropologie philosophique et rejoint Kant en fondant la dignité humaine sur la conscience et non sur la puissance matérielle. Limites / Prolongements : 1) La pensée consciente est-elle toujours transparente et souveraine ? Freud montrera l’importance de l’inconscient psychique, et Marx rappellera que nos pensées sont aussi conditionnées par nos conditions matérielles d’existence. 2) De plus, la dignité humaine ne réside-t-elle que dans la pensée, ou aussi dans la sensibilité, le corps et la relation fraternelle à autrui (Lévinas, philosophie africaine de la solidarité) ?"
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Une même situation, trois types de questions : l'hivernage qui tarde",
+        "enonce": "Dans un village du Ferlo, l'hivernage tarde à venir. Un instituteur explique les mécanismes de la mousson ; le chef du village organise des prières pour demander la pluie ; un élève de Terminale demande : « Peut-on espérer maîtriser la nature ? »\n1) Distinguez la question scientifique, la question religieuse et la question philosophique contenues dans cette situation.\n2) Appuyez-vous sur les trois questions de Kant (« Que puis-je savoir ? Que dois-je faire ? Que m'est-il permis d'espérer ? ») pour montrer ce qui fait la spécificité de la question philosophique.\n3) Pourquoi une question philosophique ne reçoit-elle pas de réponse définitive comme un problème de mathématiques ?",
+        "corrige_etapes": [
+          "Étape 1 (Trois types de questions) : la question scientifique est celle du comment : quels mécanismes (déplacement de la mousson, températures, pressions) expliquent le retard de la pluie ? Elle appelle une explication vérifiable par l'observation. La question religieuse relève de la foi : les prières s'adressent à une puissance supérieure, avec une réponse d'espérance et de confiance. La question philosophique, « peut-on espérer maîtriser la nature ? », porte sur le sens, les limites et les conséquences de l'action humaine ; elle ne se règle ni par une mesure ni par une révélation.",
+          "Étape 2 (Kant) : l'élève se demande ce que l'on peut savoir et prévoir de la nature (que puis-je savoir ?), ce qu'il convient de faire face à elle (que dois-je faire ?) et ce qu'il est raisonnable d'attendre (que m'est-il permis d'espérer ?). La philosophie examine ainsi les conditions et les limites de la connaissance, de l'action et de l'espérance, ce que ne fait aucune science particulière.",
+          "Étape 3 (Absence de réponse définitive) : une question philosophique engage des concepts (nature, maîtrise, progrès) dont le sens est discuté ; elle appelle un raisonnement argumenté, des objections et des examens, pas un calcul. Les réponses sont donc des positions justifiées que l'on peut comparer, non des résultats que l'on clôt.",
+          "Étape 4 (Conclusion) : science, religion et philosophie ne s'opposent pas ici ; elles posent des questions différentes sur la même situation, et la philosophie se distingue par l'exigence de justifier rationnellement chacune de ses réponses."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -167309,6 +167322,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "2. STRUCTURE LOGIQUE (3 mouvements) : Premier mouvement (« C’est proprement... par la philosophie ») : métaphore de la cécité volontaire et supériorité de la connaissance philosophique sur la simple perception sensible. Deuxième mouvement (« et enfin cette étude... pour guider nos pas ») : nécessité pratique et morale de la philosophie pour orienter notre conduite. Troisième mouvement (« Les bêtes brutes... vraie nourriture ») : fondement anthropologique — la distinction entre l’animal (limité à la survie corporelle) et l’homme (défini par l’esprit en quête de sagesse).",
           "3. EXPLICATION ANALYTIQUE : Descartes assimile le refus de philosopher à une cécité volontaire (« sans tâcher jamais de les ouvrir ») : vivre sans examiner ses préjugés, c’est avancer à l’aveugle dans l’existence. Il établit ensuite une hiérarchie entre le plaisir des sens (limité aux apparences) et la satisfaction intellectuelle de la vérité. Surtout, Descartes réfute l’idée d’une philosophie abstraite : elle est « plus nécessaire pour régler nos mœurs » que la vue ne l’est pour marcher, car une erreur morale ou existentielle engage toute une vie. Enfin, le dualisme cartésien (corps/esprit) justifie cette exigence : se réduire à la seule recherche matérielle (« nourrir son corps ») revient à s’aligner sur l’animalité, alors que la sagesse est la nourriture propre de l’âme humaine.",
           "4. DISCUSSION (INTÉRÊT ET LIMITES) : Intérêt : texte lumineux qui unit la vocation théorique (connaître), morale (régler nos mœurs) et anthropologique (accomplir son humanité) de la philosophie. Limites / Prolongements : 1) L’opposition cartésienne entre « bêtes brutes » et hommes (thèse de l’animal-machine) est aujourd’hui nuancée par l’éthologie et la philosophie animale contemporaine. 2) De plus, Marx rappellera que pour s’occuper de la « nourriture de l’esprit », encore faut-il que les conditions matérielles et sociales ne réduisent pas la majorité des hommes à une lutte épuisante pour la survie quotidienne."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "« La philosophie ne sert à rien » : un lycéen de Kaolack met la discipline en question",
+        "enonce": "Un élève de Terminale de Kaolack déclare : « La philosophie ne sert à rien : on ne gagne pas sa vie avec elle, et on ne construit ni pont ni route avec des idées. » Un camarade lui répond que Aristote écrivait que les hommes philosophent « par étonnement » (Métaphysique, A, 2) et que Kant disait qu'on n'apprend pas la philosophie mais à philosopher.\n1) Expliquez ce que l'élève entend par « servir » et quel type d'utilité il attend de la philosophie.\n2) Montrez, avec Aristote, en quel sens la philosophie est recherchée pour elle-même et non pour son utilité.\n3) Dégagez trois apports concrets de la pensée critique à un citoyen sénégalais.",
+        "corrige_etapes": [
+          "Étape 1 (Le sens de « servir ») : l'élève confond l'utile et le rentable : est utile ce qui produit un résultat matériel mesurable (un revenu, une infrastructure). Dans cette perspective, la philosophie, qui ne fabrique rien, paraît inutile. L'objection suppose que seule la valeur d'usage ou la valeur marchande donne un sens à une activité.",
+          "Étape 2 (Aristote) : pour Aristote, l'étonnement est le point de départ de la philosophie. Les premiers penseurs ont philosophé pour sortir de l'ignorance, non pour un profit. Il la nomme « la plus libre des sciences », car elle existe pour elle-même. Elle répond à un besoin de comprendre propre à l'homme, qui n'est pas un besoin matériel. Kant précise qu'elle s'exerce comme une pratique du jugement : apprendre à philosopher, c'est apprendre à penser par soi-même.",
+          "Étape 3 (Apports concrets) : (a) examiner une information avant de la croire ou de la partager (rumeurs, fausses nouvelles sur les réseaux sociaux) ; (b) argumenter pour débattre sans violence dans la famille, au quartier, à l'Assemblée ; (c) interroger les notions de justice, de liberté et de dignité qui fondent les lois et les choix collectifs. Ces compétences nourrissent aussi les métiers du droit, de l'enseignement, du journalisme et de la médecine.",
+          "Étape 4 (Conclusion) : la philosophie n'est pas utile au sens où une route l'est ; son utilité est de former des esprits libres, capables de juger. Le débat sur son utilité est lui-même une question philosophique."
         ],
         "necessite_schema": false
       }
@@ -168197,6 +168223,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "4. DISCUSSION (INTÉRÊT ET LIMITES) : Intérêt : texte pionnier de l’anthropologie moderne, qui annonce directement Lévi-Strauss (« Le barbare, c’est d’abord l’homme qui croit à la barbarie ») et détruit la légitimation idéologique de la colonisation. Limites / Prolongements : 1) Montaigne risque d’idéaliser la « nature » pure (mythe du « bon sauvage » que Rousseau nuancera) alors que les Amérindiens possèdent eux aussi une culture complexe faite de règles et de rites. 2) De plus, la critique de l’ethnocentrisme ne doit pas conduire à un relativisme moral intégral qui empêcherait de fonder des valeurs universelles (droits humains, dignité de la personne selon Kant)."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "La teranga est-elle naturelle ou culturelle ?",
+        "enonce": "Au Sénégal, la teranga désigne l'hospitalité : on accueille l'étranger, on partage le repas, on offre l'eau et le gîte. Un élève soutient : « C'est naturel de bien recevoir son hôte, tous les hommes le font. » Un autre répond : « Non, c'est une règle apprise, que chaque société organise à sa manière. » Rappelons les formules de Montaigne (« chacun appelle barbarie ce qui n'est pas de son usage ») et de Lévi-Strauss (« le barbare, c'est d'abord l'homme qui croit à la barbarie »).\n1) Définissez nature et culture et dites à quels critères on reconnaît un fait naturel.\n2) La teranga relève-t-elle de la nature ou de la culture ? Justifiez avec des arguments.\n3) Que nous apprennent Montaigne et Lévi-Strauss sur le jugement que nous portons sur les coutumes des autres ?",
+        "corrige_etapes": [
+          "Étape 1 (Critères) : est naturel ce qui est universel et spontané, indépendant de l'éducation (respirer, avoir faim) ; est culturel ce qui est appris, transmis, variable selon les sociétés (langues, rites, règles de politesse). La nature relève de la nécessité, la culture de la norme.",
+          "Étape 2 (La teranga) : accueillir, chercher à se rattacher à d'autres, relève sans doute d'une sociabilité naturelle : l'homme est un être qui vit en groupe. Mais la forme que prend l'accueil (qui sert, ce que l'on offre, qui mange en premier, les formules de salutation en wolof, en pulaar ou en sérère) est apprise et varie d'une société à l'autre. La teranga est donc une norme culturelle construite sur une disposition naturelle à la sociabilité : elle est culturelle dans sa forme, naturelle dans son fond.",
+          "Étape 3 (Montaigne et Lévi-Strauss) : tous deux dénoncent l'ethnocentrisme, qui consiste à juger des coutumes étrangères à l'aune des siennes et à traiter de « barbare » ce que l'on ne comprend pas. Une société peut avoir des règles d'hospitalité très différentes des nôtres sans être moins civilisée. Comprendre une culture demande de saisir le sens qu'elle donne à ses pratiques.",
+          "Étape 4 (Conclusion) : la distinction nature/culture est utile, mais la plupart des conduites humaines mêlent les deux ; reconnaître la diversité des cultures sans renoncer à des valeurs communes est un enjeu éthique et politique."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -169081,6 +169120,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "ÉTUDE ORDONNÉE — MOUVEMENT 2 (Les lacunes de la conscience comme preuve de nécessité) : Freud justifie la nécessité de l’inconscient par un argument d’intelligibilité. Les « données de la conscience sont extrêmement lacunaires » : nos pensées surgissent parfois sans origine apparente, nos oublis ou nos rêves paraissent absurdes. Précision capitale, cela vaut « aussi bien chez l’homme sain que chez le malade » : l’inconscient n’est pas réservé à la pathologie, il appartient à la condition humaine universelle. Sans lui, la vie psychique resterait discontinue et inexplicable.",
           "INTÉRÊT PHILOSOPHIQUE ET DISCUSSION CRITIQUE : L’intérêt majeur du texte réside dans la rupture avec le paradigme cartésien (Descartes réduisait toute pensée à la conscience transparente). Freud élargit la rationalité en donnant un sens à ce qui semblait irrationnel. Toutefois, cette thèse soulève deux objections majeures : sur le plan épistémologique, Karl Popper reprochera à la psychanalyse de ne pas être falsifiable (toute résistance du patient pouvant être interprétée comme une confirmation) ; sur le plan philosophique et moral, Sartre objecte dans L’Être et le Néant que l’inconscient fragmente l’unité du sujet et favorise la mauvaise foi. Néanmoins, la fécondité clinique et culturelle de Freud demeure précieuse si l’on comprend avec Paul Ricœur que l’inconscient invite à une conquête plus lucide de soi.",
           "CONCLUSION RÉDIGÉE : Cet extrait de la Métapsychologie illustre avec clarté la démarche scientifique de Freud : l’inconscient n’est pas un dogme irrationnel, mais une hypothèse explicative rendue nécessaire par les brèches de la vie consciente. S’il convient de garder un regard critique sur les dérives déterministes grâce aux objections de Popper et de Sartre, le texte conserve toute sa portée philosophique en rappelant que le sujet humain ne se connaît jamais d’emblée et doit sans cesse conquérir sa lucidité."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Lapsus, rêve et ndëpp : que nous apprend l'inconscient ?",
+        "enonce": "Un candidat à l'oral du Bac, très stressé, dit au jury : « Je suis heureux de vous mal recevoir » au lieu de « bien recevoir ». Par ailleurs, des psychiatres de l'hôpital de Fann, à Dakar, ont étudié dans les années 1960 le ndëpp, rite de soin collectif des Lébou et des Wolof qui fait intervenir chants, danses et parole du malade.\n1) Définissez lapsus et acte manqué, puis expliquez le lapsus du candidat selon Freud.\n2) Pourquoi Freud parle-t-il du rêve comme de la « voie royale » vers l'inconscient ?\n3) En quoi un rite comme le ndëpp et la cure psychanalytique permettent-ils de comparer deux manières de traiter la souffrance psychique ? Quelles limites a cette comparaison ?",
+        "corrige_etapes": [
+          "Étape 1 (Lapsus) : le lapsus est une erreur de langage involontaire ; l'acte manqué est un acte qui rate son but apparent. Pour Freud (Psychopathologie de la vie quotidienne), ils ne sont pas dus au hasard : ils expriment un désir ou une pensée refoulés qui s'imposent malgré la volonté. Le candidat, par peur d'être mal reçu, laisse échapper sa crainte inconsciente : le sens de l'erreur se lit dans ce qu'elle révèle.",
+          "Étape 2 (Le rêve) : dans L'Interprétation des rêves (1900), Freud montre que le rêve est la réalisation déguisée d'un désir refoulé. Pendant le sommeil, la censure se relâche et le désir s'exprime, sous une forme déformée (condensation, déplacement). Le rêve donne donc accès à l'inconscient, d'où l'expression de « voie royale ». Le contenu manifeste du rêve doit être interprété pour dégager le contenu latent.",
+          "Étape 3 (Comparaison) : dans la cure, le patient parle librement (association libre) et l'analyste l'aide à mettre en mots ce qui lui échappe ; dans le ndëpp, la communauté entoure la personne, la musique et la parole rituelle donnent forme à la souffrance et lui assignent un sens. Dans les deux cas, la parole et la mise en scène de la souffrance participent au soin ; le rapport du malade à son groupe n'est cependant pas le même : individuel et privé dans l'analyse, collectif et public dans le rite.",
+          "Étape 4 (Limites) : comparer ne veut pas dire assimiler : les cadres de croyance, les théories de la maladie et les objectifs diffèrent. Les psychiatres de Fann ont d'ailleurs cherché à comprendre ces pratiques sans les réduire aux catégories européennes.",
+          "Étape 5 (Conclusion) : la conscience n'est pas toute la vie psychique ; les actes manqués et les rêves montrent qu'il y a en nous une part que nous ne maîtrisons pas, et les sociétés ont élaboré des manières diverses d'y faire face."
         ],
         "necessite_schema": false
       }
@@ -169973,6 +170026,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "ÉTUDE ORDONNÉE — MOUVEMENT 3 (La liberté comme fin suprême) : La conclusion lapidaire « La fin de l’État est donc en réalité la liberté » renverse l’opposition simpliste entre ordre étatique et émancipation. L’État n’est légitime que dans la mesure où il crée les conditions d’une vie rationnelle et pacifique.",
           "INTÉRÊT PHILOSOPHIQUE ET DISCUSSION CRITIQUE : Ce texte constitue un manifeste majeur en faveur de la liberté de pensée et d’expression, en rupture directe avec l’absolutisme hobbesien qui subordonnait la liberté à la sécurité. Il préfigure l’État de droit libéral et démocratique (Locke, Montesquieu). On peut toutefois confronter cet idéal aux réalités historiques soulignées par Marx (l’État peut masquer des rapports de domination économique) et par Hannah Arendt (les États totalitaires ont précisément réalisé le cauchemar spinoziste de transformer les citoyens en automates). L’actualité du texte demeure donc entière comme critère normatif pour juger tout pouvoir politique.",
           "CONCLUSION RÉDIGÉE : En affirmant que l’État est institué pour permettre l’usage d’une raison libre dans la sûreté, Spinoza offre un critère décisif de légitimité politique. Tout pouvoir qui exige l’obéissance aveugle au prix de la dignité intellectuelle se condamne lui-même : la sécurité n’a de valeur que lorsqu’elle sert la liberté."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Légalité et légitimité : l'alternance de mars 2000 au Sénégal",
+        "enonce": "Le 19 mars 2000, à l'issue du second tour de l'élection présidentielle, le président sortant Abdou Diouf a reconnu sa défaite face à Abdoulaye Wade et lui a transmis le pouvoir. Cet événement est souvent cité comme exemple d'alternance démocratique au Sénégal.\n1) Distinguez la légalité et la légitimité d'un pouvoir. Quelle forme de légitimité est en jeu dans cet événement ?\n2) Appuyez-vous sur la typologie de Max Weber (domination traditionnelle, charismatique, légale-rationnelle) pour analyser la situation.\n3) Rousseau écrit que « le plus fort n'est jamais assez fort pour être toujours le maître, s'il ne transforme sa force en droit ». En quoi l'alternance de 2000 illustre-t-elle cette idée ?",
+        "corrige_etapes": [
+          "Étape 1 (Définitions) : la légalité est la conformité d'un acte ou d'un pouvoir aux lois en vigueur ; la légitimité est la reconnaissance, par ceux qui obéissent, d'un droit de commander fondé sur des principes jugés justes. Un pouvoir peut être légal sans être légitime (une loi injuste) ou légitime sans être légal (une résistance). Dans l'alternance de 2000, le pouvoir obtient sa légitimité du suffrage populaire et sa légalité du respect des règles électorales.",
+          "Étape 2 (Weber) : le pouvoir de 2000 relève de la domination légale-rationnelle : on obéit à des règles impersonnelles et à des institutions, non à une tradition ou à un chef charismatique. L'élection fixe une procédure reconnue par tous, et la reconnaissance de la défaite montre l'acceptation de cette procédure par le titulaire sortant. La dimension charismatique (le « Sopi », le changement) a joué dans la campagne, mais elle s'est exprimée dans un cadre légal.",
+          "Étape 3 (Rousseau) : la force seule ne fonde aucun droit : on n'obéit à la force que par nécessité, alors qu'on obéit au droit par devoir. En acceptant le verdict des urnes, le pouvoir sortant a reconnu que son autorité reposait sur le consentement du peuple, non sur le fait de détenir les moyens de contrainte.",
+          "Étape 4 (Conclusion) : l'alternance de 2000 montre que la légitimité démocratique naît d'un accord sur des règles ; elle suppose aussi la vigilance des citoyens, des institutions indépendantes et la confiance dans les résultats."
         ],
         "necessite_schema": false
       }
@@ -171307,6 +171373,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "CONCLUSION RÉDIGÉE : En renouvelant l’impératif kantien pour y intégrer la durée, la nature et les générations futures, Hans Jonas démontre que la croissance de notre pouvoir technique appelle une croissance égale de notre responsabilité morale. L’avenir de l’humanité n’est plus garanti par la nature : il dépend désormais de notre sagesse collective."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Sujet_Examen",
+        "titre": "Dissertation : La technique rend-elle l'homme plus libre ?",
+        "enonce": "Sujet de dissertation : « La technique rend-elle l'homme plus libre ? »\nAide : pensez à des exemples sénégalais comme la motorisation des pirogues, la pompe solaire pour l'irrigation, le paiement par téléphone mobile (Orange Money, Wave), le téléphone dans les zones rurales. Appuyez-vous sur Descartes (« maîtres et possesseurs de la nature », Discours de la méthode, VIe partie) et sur Hans Jonas (Le Principe responsabilité, 1979).\nConsignes : rédigez l'introduction (accroche, définition des termes, problématique, annonce du plan) et proposez un plan détaillé en trois parties avec des exemples précis.",
+        "corrige_etapes": [
+          "INTRODUCTION RÉDIGÉE : Depuis la maîtrise du feu jusqu'au téléphone mobile, les hommes ont multiplié les outils qui les libèrent de la fatigue, de la distance et de la nécessité. Au Sénégal, un pêcheur de Kayar qui dispose d'un moteur sur sa pirogue gagne du temps et des revenus. Pourtant, cette même technique l'enferme dans la dépendance au carburant et accélère l'épuisement des ressources. Il faut donc se demander si la technique, en accroissant la puissance de l'homme sur la nature, accroît aussi sa liberté, ou si elle crée de nouvelles servitudes. Nous verrons d'abord que la technique libère l'homme de la nécessité, puis qu'elle engendre de nouvelles dépendances, avant de montrer que la liberté dépend de l'usage que l'on en fait.",
+          "I. LA TECHNIQUE LIBÈRE : Descartes voit dans la technique le moyen de nous rendre « comme maîtres et possesseurs de la nature » et de soulager la condition humaine. La pompe solaire réduit le travail pénible d'arrosage ; le paiement mobile évite aux populations rurales de longs déplacements pour envoyer ou recevoir de l'argent ; le téléphone relie les familles et les marchés. La technique élargit ce que l'homme peut faire et réduit les contraintes naturelles.",
+          "II. MAIS ELLE CRÉE DE NOUVELLES SERVITUDES : la technique impose ses rythmes et ses coûts : l'agriculteur dépend de l'entretien et des pièces détachées de sa pompe, l'usager du paiement mobile dépend du réseau, de l'opérateur et de ses frais ; la fracture numérique exclut ceux qui n'y ont pas accès. L'accroissement de la puissance technique a aussi des effets de long terme (épuisement des stocks de poissons, déchets électroniques). La technique peut ainsi aliéner l'homme en le rendant dépendant des moyens qu'il s'est donnés.",
+          "III. LA LIBERTÉ DÉPEND DE L'USAGE : Hans Jonas demande d'agir de façon que les effets de notre action soient compatibles avec la permanence d'une vie humaine authentique sur terre : la liberté suppose la responsabilité. La technique n'est ni libératrice ni aliénante en elle-même ; elle dépend des choix politiques et éthiques : formation des utilisateurs, régulation, maîtrise locale des technologies, usage durable des ressources.",
+          "CONCLUSION : la technique accroît le pouvoir de l'homme, mais ce pouvoir n'est liberté que s'il est maîtrisé par la réflexion et la responsabilité. À nous de décider quelles techniques servent vraiment l'autonomie des personnes et des sociétés."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -171750,6 +171830,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "ÉTUDE ORDONNÉE — 2e mouvement (Choses de la nature vs redoublement de l’esprit) : Une pierre ou un arbre existent « immédiatement et d’une seule façon » : ils sont en soi, sans recul réflexif. L’homme existe doublement : d’une part comme corps naturel soumis aux lois physiques, d’autre part « pour soi » par la pensée et la représentation. L’activité artistique est l’un des lieux privilégiés de cet « être-pour-soi actif » : en sculptant, peignant ou écrivant, l’homme se regarde dans le miroir de son œuvre.",
           "INTÉRÊT PHILOSOPHIQUE ET DISCUSSION — Valeur de la thèse : Hegel arrache l’art à la gratuité frivole et à la copie servile (critique de la mimesis) pour en faire une conquête essentielle de la liberté et de la conscience de soi. Limites et confrontation : On peut toutefois confronter cet intellectualisme hégélien à Nietzsche (qui insiste sur la dimension corporelle, pulsionnelle et dionysiaque de l’art) ou à Freud (qui montre que l’œuvre exprime aussi des désirs inconscients que la conscience ne maîtrise pas totalement). De même, la beauté naturelle ne reste-t-elle pas une source d’émerveillement irréductible (Kant) ?",
           "CONCLUSION — En montrant que l’art est inscrit dans le mouvement même de l’esprit humain qui cherche à se connaître, Hegel établit la dignité philosophique des œuvres d’art : elles ne sont pas un luxe superflu, mais la preuve visible que l’homme n’est pas une simple chose de la nature."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Sous-verre et biennale de Dakar : l'art copie-t-il le réel ?",
+        "enonce": "À Dakar, la peinture sous verre est un art populaire qui représente scènes de la vie quotidienne, figures religieuses, proverbes. La Biennale d'art contemporain de Dakar (Dak'Art) expose aussi des œuvres abstraites ou conceptuelles qui ne représentent rien de reconnaissable. Platon (République, livre X) juge l'art mimétique « à trois degrés de la vérité » (l'Idée, l'objet fabriqué, l'imitation du peintre) ; Aristote (Poétique) voit dans l'imitation un plaisir naturel et un moyen de connaître.\n1) Expliquez la critique de Platon : pourquoi le peintre est-il, selon lui, éloigné de la vérité ?\n2) Comment Aristote répond-il à cette critique ?\n3) Les œuvres abstraites présentées à Dak'Art remettent-elles en cause l'idée que l'art est imitation du réel ?",
+        "corrige_etapes": [
+          "Étape 1 (Platon) : prenons l'exemple du lit : l'Idée de lit est la réalité véritable ; le menuisier fabrique un lit particulier d'après cette Idée ; le peintre n'imite que l'apparence d'un lit sous un seul angle. L'œuvre est donc la copie d'une copie, à deux degrés de la vérité, et elle entretient l'illusion en s'adressant aux sens et aux passions plutôt qu'à la raison.",
+          "Étape 2 (Aristote) : l'homme est naturellement porté à imiter, et il apprend en imitant. Les œuvres imitent non pas ce qui est arrivé, mais ce qui pourrait arriver, selon le vraisemblable ou le nécessaire : elles ont donc une portée plus universelle que le récit des faits. Voir une représentation donne le plaisir de reconnaître et de comprendre, et la tragédie provoque la purification des passions (catharsis).",
+          "Étape 3 (L'art abstrait) : les œuvres non figuratives de Dak'Art montrent que l'art ne se limite pas à copier le réel : il exprime des émotions, des idées, des formes. L'imitation reste un cas particulier d'une fonction plus large, qui est de produire du sens et de faire voir autrement. Même une œuvre abstraite entretient un rapport avec le réel : elle le transforme ou le questionne.",
+          "Étape 4 (Conclusion) : l'art est moins une copie de la réalité qu'une façon de la présenter et de la penser ; la querelle entre Platon et Aristote porte en réalité sur la valeur de connaissance de l'image."
         ],
         "necessite_schema": false
       }
@@ -172641,6 +172734,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "CONCLUSION — En dissociant la possession universelle de la raison et son application méthodique, Descartes libère l’homme du fatalisme intellectuel : accéder à la vérité n’est pas le privilège d’une élite de naissance, mais le fruit d’une discipline rigoureuse de l’esprit."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Appliquer la méthode de Descartes à une rumeur circulant sur WhatsApp",
+        "enonce": "Un message est transféré dans des groupes WhatsApp : « Une boisson vendue dans les marchés de Dakar est dangereuse, elle provoque une maladie grave ; partagez avant minuit ! » Descartes énonce dans la deuxième partie du Discours de la méthode quatre règles : l'évidence, la division, l'ordre, les dénombrements complets. Il écrit en ouverture que « le bon sens est la chose du monde la mieux partagée ».\n1) Rappelez les quatre règles de la méthode.\n2) Appliquez-les une à une pour examiner ce message.\n3) Pourquoi la règle de l'évidence conduit-elle à suspendre son jugement ? Quel rapport avec le doute méthodique ?",
+        "corrige_etapes": [
+          "Étape 1 (Les règles) : (1) ne recevoir pour vrai que ce qui est évident, c'est-à-dire clair et distinct, et éviter la précipitation et la prévention ; (2) diviser chaque difficulté en autant de parcelles qu'il se peut ; (3) conduire ses pensées par ordre, en allant du plus simple au plus complexe ; (4) faire partout des dénombrements si entiers qu'on soit sûr de ne rien omettre.",
+          "Étape 2 (Application) : (1) évidence : le message cite-t-il une source vérifiable (laboratoire, autorité sanitaire) ? Sinon, je ne le tiens pas pour vrai. (2) division : je sépare les affirmations (quelle boisson ? quelle maladie ? quelle preuve ? qui l'affirme ?). (3) ordre : je commence par ce qui est simple à vérifier (existence de la source, date) avant les questions plus complexes (cause médicale). (4) dénombrement : je recense toutes les sources disponibles (Ministère de la Santé, presse, professionnels de santé) pour ne rien omettre avant de conclure.",
+          "Étape 3 (Doute et suspension) : tant que la proposition n'est pas évidente, Descartes recommande de suspendre son jugement : le doute méthodique est un moyen d'écarter ce qui n'est pas certain, non un refus de croire. Partager le message sans examen revient à céder à la précipitation et à la prévention, les deux obstacles que la première règle dénonce.",
+          "Étape 4 (Conclusion) : le bon sens, capacité de bien juger, est également partagé ; mais il faut bien le conduire, d'où la nécessité d'une méthode. Appliquée à l'information numérique, elle protège de la manipulation."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -173085,6 +173191,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "CONCLUSION — En définissant la science comme l’enchaînement rationnel des vérités, Platon rappelle qu’il ne suffit pas de tomber juste par chance : penser véritablement, c’est savoir pourquoi ce qui est vrai est vrai."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Le dialogue socratique et l'arbre à palabres : apprendre en discutant",
+        "enonce": "Dans le Ménon, Socrate interroge un jeune esclave de Ménon qui ne sait pas de géométrie et l'amène à trouver, par ses réponses, comment construire un carré de surface double d'un carré donné. Il en conclut que savoir, c'est se ressouvenir (réminiscence). Dans de nombreuses sociétés d'Afrique de l'Ouest, l'arbre à palabres est le lieu où l'on discute en public des affaires du village jusqu'à ce que s'établisse un accord.\n1) Rappelez la question posée par Ménon au début du dialogue et le paradoxe de la recherche (« on ne peut chercher ni ce qu'on sait, ni ce qu'on ne sait pas »).\n2) Montrez comment la scène de l'esclave illustre la méthode de Socrate et la théorie de la réminiscence.\n3) Comparez le dialogue socratique et la palabre : quels points communs, quelles différences ?",
+        "corrige_etapes": [
+          "Étape 1 (Question et paradoxe) : Ménon demande si la vertu peut s'enseigner, si elle s'acquiert par l'exercice ou si elle est naturelle. Socrate ne peut y répondre sans savoir ce qu'est la vertu. Ménon objecte alors qu'on ne peut chercher ni ce que l'on sait (inutile) ni ce que l'on ne sait pas (on ne saurait pas le reconnaître) : la recherche semble impossible.",
+          "Étape 2 (L'esclave) : sans rien lui apprendre, Socrate pose des questions à l'esclave, qui se trompe d'abord (il propose de doubler le côté), perçoit son erreur, puis trouve que le carré cherché a pour côté la diagonale du carré donné. Pour Socrate, l'esclave a trouvé en lui un savoir déjà présent dans son âme : apprendre est un ressouvenir. Le paradoxe est dissous : on ne cherche ni ce que l'on sait ni l'inconnu absolu, mais ce que l'on sait confusément.",
+          "Étape 3 (Comparaison) : points communs : la parole est l'instrument de la recherche, l'erreur est dépassée par l'échange, la vérité n'est pas imposée par une autorité mais construite par la discussion. Différences : le dialogue socratique est une interrogation conduite par un maître qui sait où il va et qui cherche une vérité universelle ; la palabre est une délibération collective qui cherche un accord pratique et le maintien de la cohésion du groupe, et où l'âge et le statut comptent.",
+          "Étape 4 (Conclusion) : dans les deux cas, apprendre n'est pas recevoir passivement ; savoir se construit par un échange réglé, ce qui rapproche des traditions éloignées."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -173527,6 +173646,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "ÉTUDE ORDONNÉE — 3e mouvement (Paresse et lâcheté) : Kant identifie deux ressorts affectifs de la servitude volontaire : la « paresse » (il est tellement confortable qu’un livre, un directeur de conscience ou un gourou pense à notre place) et la « lâcheté » (la peur de se tromper, de déplaire ou d’assumer ses responsabilités).",
           "INTÉRÊT PHILOSOPHIQUE ET DISCUSSION — Portée : Ce texte fonde l’idéal moderne de l’autonomie critique, au cœur de la philosophie, de l’éducation et de la citoyenneté démocratique ; il garde une actualité brûlante face à la passivité devant les rumeurs numériques ou les algorithmes. Limites et confrontation : Kant n’exagère-t-il pas la seule responsabilité individuelle ? Karl Marx et Pierre Bourdieu montrent que l’émancipation intellectuelle dépend aussi de conditions matérielles, économiques et sociales (accès à l’instruction, liberté de la presse, lutte contre la pauvreté). De plus, penser par soi-même ne signifie pas rejeter tout maître ou toute tradition : comme le rappelle Aristote ou la tradition éducative, on apprend d’abord à penser avec les autres avant de pouvoir penser seul.",
           "CONCLUSION — En liant la raison au courage moral, Kant rappelle que la liberté de pensée n’est jamais acquise une fois pour toutes : elle est une conquête quotidienne contre notre propre paresse et contre toutes les formes de tutelle."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Choisir et exploiter un exemple sénégalais dans une dissertation",
+        "enonce": "Vous traitez le sujet : « La légitimité d'un pouvoir repose-t-elle sur le consentement des citoyens ? » Un candidat propose quatre exemples. Pour chacun, dites s'il convient, et pourquoi, puis rédigez l'exploitation de l'un d'eux.\na) « Tout le monde sait qu'au Sénégal, on respecte les institutions. »\nb) « Mon oncle ne paie pas ses impôts parce qu'il trouve l'État injuste. »\nc) « L'alternance de mars 2000 : le président sortant reconnaît sa défaite à l'issue du second tour et transmet le pouvoir. »\nd) « Au Sénégal, on a toujours obéi aux chefs de village. »\n1) Rappelez les qualités d'un bon exemple.\n2) Évaluez les quatre exemples.\n3) Rédigez un paragraphe qui exploite l'exemple le plus pertinent.",
+        "corrige_etapes": [
+          "Étape 1 (Qualités d'un exemple) : un exemple est précis (date, lieu, acteurs), vérifiable, pertinent par rapport à la thèse défendue, et il est analysé : il illustre l'argument sans le remplacer. On l'introduit après l'idée, on le raconte brièvement, puis on en tire la leçon.",
+          "Étape 2 (Évaluation) : (a) est une généralité invérifiable, sans fait précis : à écarter. (b) est une anecdote personnelle isolée, qui ne porte pas sur la légitimité d'un pouvoir et ne peut pas être généralisée : à écarter. (c) est précis, daté, vérifiable et pertinent : il montre que le pouvoir tire sa légitimité du verdict des urnes. (d) est une généralisation vague et ambiguë, qui confond obéissance par tradition et consentement : utilisable seulement avec des précisions et dans une discussion sur d'autres formes de légitimité.",
+          "Étape 3 (Paragraphe rédigé) : « Le consentement des citoyens semble d'abord fonder la légitimité d'un pouvoir. L'alternance de mars 2000 en est une illustration : à l'issue du second tour, le président sortant Abdou Diouf reconnaît sa défaite et transmet le pouvoir à Abdoulaye Wade. Ce geste ne s'explique pas par une contrainte, mais par la reconnaissance que l'autorité repose sur le suffrage. On voit donc que la légitimité tient moins à la possession de la force qu'à l'accord, exprimé selon des règles, de ceux qui obéissent. Reste à se demander si ce consentement suffit : un peuple peut consentir à une loi injuste. »",
+          "Étape 4 (Conclusion) : un exemple sénégalais est utile quand il est précis et analysé ; il enrichit la copie sans tenir lieu de raisonnement."
         ],
         "necessite_schema": false
       }

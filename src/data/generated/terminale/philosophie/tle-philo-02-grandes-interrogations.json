@@ -222,6 +222,19 @@
         "4. DISCUSSION (INTÉRÊT ET LIMITES) : Intérêt : ce fragment condense magistralement l’anthropologie philosophique et rejoint Kant en fondant la dignité humaine sur la conscience et non sur la puissance matérielle. Limites / Prolongements : 1) La pensée consciente est-elle toujours transparente et souveraine ? Freud montrera l’importance de l’inconscient psychique, et Marx rappellera que nos pensées sont aussi conditionnées par nos conditions matérielles d’existence. 2) De plus, la dignité humaine ne réside-t-elle que dans la pensée, ou aussi dans la sensibilité, le corps et la relation fraternelle à autrui (Lévinas, philosophie africaine de la solidarité) ?"
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Une même situation, trois types de questions : l'hivernage qui tarde",
+      "enonce": "Dans un village du Ferlo, l'hivernage tarde à venir. Un instituteur explique les mécanismes de la mousson ; le chef du village organise des prières pour demander la pluie ; un élève de Terminale demande : « Peut-on espérer maîtriser la nature ? »\n1) Distinguez la question scientifique, la question religieuse et la question philosophique contenues dans cette situation.\n2) Appuyez-vous sur les trois questions de Kant (« Que puis-je savoir ? Que dois-je faire ? Que m'est-il permis d'espérer ? ») pour montrer ce qui fait la spécificité de la question philosophique.\n3) Pourquoi une question philosophique ne reçoit-elle pas de réponse définitive comme un problème de mathématiques ?",
+      "corrige_etapes": [
+        "Étape 1 (Trois types de questions) : la question scientifique est celle du comment : quels mécanismes (déplacement de la mousson, températures, pressions) expliquent le retard de la pluie ? Elle appelle une explication vérifiable par l'observation. La question religieuse relève de la foi : les prières s'adressent à une puissance supérieure, avec une réponse d'espérance et de confiance. La question philosophique, « peut-on espérer maîtriser la nature ? », porte sur le sens, les limites et les conséquences de l'action humaine ; elle ne se règle ni par une mesure ni par une révélation.",
+        "Étape 2 (Kant) : l'élève se demande ce que l'on peut savoir et prévoir de la nature (que puis-je savoir ?), ce qu'il convient de faire face à elle (que dois-je faire ?) et ce qu'il est raisonnable d'attendre (que m'est-il permis d'espérer ?). La philosophie examine ainsi les conditions et les limites de la connaissance, de l'action et de l'espérance, ce que ne fait aucune science particulière.",
+        "Étape 3 (Absence de réponse définitive) : une question philosophique engage des concepts (nature, maîtrise, progrès) dont le sens est discuté ; elle appelle un raisonnement argumenté, des objections et des examens, pas un calcul. Les réponses sont donc des positions justifiées que l'on peut comparer, non des résultats que l'on clôt.",
+        "Étape 4 (Conclusion) : science, religion et philosophie ne s'opposent pas ici ; elles posent des questions différentes sur la même situation, et la philosophie se distingue par l'exigence de justifier rationnellement chacune de ses réponses."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

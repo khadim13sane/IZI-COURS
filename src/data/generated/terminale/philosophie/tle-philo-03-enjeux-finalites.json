@@ -222,6 +222,19 @@
         "4. DISCUSSION (INTÉRÊT ET LIMITES) : Intérêt : texte lumineux qui unit la vocation théorique (connaître), morale (régler nos mœurs) et anthropologique (accomplir son humanité) de la philosophie. Limites / Prolongements : 1) L’opposition cartésienne entre « bêtes brutes » et hommes (thèse de l’animal-machine) est aujourd’hui nuancée par l’éthologie et la philosophie animale contemporaine. 2) De plus, Marx rappellera que pour s’occuper de la « nourriture de l’esprit », encore faut-il que les conditions matérielles et sociales ne réduisent pas la majorité des hommes à une lutte épuisante pour la survie quotidienne."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "« La philosophie ne sert à rien » : un lycéen de Kaolack met la discipline en question",
+      "enonce": "Un élève de Terminale de Kaolack déclare : « La philosophie ne sert à rien : on ne gagne pas sa vie avec elle, et on ne construit ni pont ni route avec des idées. » Un camarade lui répond que Aristote écrivait que les hommes philosophent « par étonnement » (Métaphysique, A, 2) et que Kant disait qu'on n'apprend pas la philosophie mais à philosopher.\n1) Expliquez ce que l'élève entend par « servir » et quel type d'utilité il attend de la philosophie.\n2) Montrez, avec Aristote, en quel sens la philosophie est recherchée pour elle-même et non pour son utilité.\n3) Dégagez trois apports concrets de la pensée critique à un citoyen sénégalais.",
+      "corrige_etapes": [
+        "Étape 1 (Le sens de « servir ») : l'élève confond l'utile et le rentable : est utile ce qui produit un résultat matériel mesurable (un revenu, une infrastructure). Dans cette perspective, la philosophie, qui ne fabrique rien, paraît inutile. L'objection suppose que seule la valeur d'usage ou la valeur marchande donne un sens à une activité.",
+        "Étape 2 (Aristote) : pour Aristote, l'étonnement est le point de départ de la philosophie. Les premiers penseurs ont philosophé pour sortir de l'ignorance, non pour un profit. Il la nomme « la plus libre des sciences », car elle existe pour elle-même. Elle répond à un besoin de comprendre propre à l'homme, qui n'est pas un besoin matériel. Kant précise qu'elle s'exerce comme une pratique du jugement : apprendre à philosopher, c'est apprendre à penser par soi-même.",
+        "Étape 3 (Apports concrets) : (a) examiner une information avant de la croire ou de la partager (rumeurs, fausses nouvelles sur les réseaux sociaux) ; (b) argumenter pour débattre sans violence dans la famille, au quartier, à l'Assemblée ; (c) interroger les notions de justice, de liberté et de dignité qui fondent les lois et les choix collectifs. Ces compétences nourrissent aussi les métiers du droit, de l'enseignement, du journalisme et de la médecine.",
+        "Étape 4 (Conclusion) : la philosophie n'est pas utile au sens où une route l'est ; son utilité est de former des esprits libres, capables de juger. Le débat sur son utilité est lui-même une question philosophique."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

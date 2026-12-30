@@ -222,6 +222,19 @@
         "CONCLUSION — En définissant la science comme l’enchaînement rationnel des vérités, Platon rappelle qu’il ne suffit pas de tomber juste par chance : penser véritablement, c’est savoir pourquoi ce qui est vrai est vrai."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Le dialogue socratique et l'arbre à palabres : apprendre en discutant",
+      "enonce": "Dans le Ménon, Socrate interroge un jeune esclave de Ménon qui ne sait pas de géométrie et l'amène à trouver, par ses réponses, comment construire un carré de surface double d'un carré donné. Il en conclut que savoir, c'est se ressouvenir (réminiscence). Dans de nombreuses sociétés d'Afrique de l'Ouest, l'arbre à palabres est le lieu où l'on discute en public des affaires du village jusqu'à ce que s'établisse un accord.\n1) Rappelez la question posée par Ménon au début du dialogue et le paradoxe de la recherche (« on ne peut chercher ni ce qu'on sait, ni ce qu'on ne sait pas »).\n2) Montrez comment la scène de l'esclave illustre la méthode de Socrate et la théorie de la réminiscence.\n3) Comparez le dialogue socratique et la palabre : quels points communs, quelles différences ?",
+      "corrige_etapes": [
+        "Étape 1 (Question et paradoxe) : Ménon demande si la vertu peut s'enseigner, si elle s'acquiert par l'exercice ou si elle est naturelle. Socrate ne peut y répondre sans savoir ce qu'est la vertu. Ménon objecte alors qu'on ne peut chercher ni ce que l'on sait (inutile) ni ce que l'on ne sait pas (on ne saurait pas le reconnaître) : la recherche semble impossible.",
+        "Étape 2 (L'esclave) : sans rien lui apprendre, Socrate pose des questions à l'esclave, qui se trompe d'abord (il propose de doubler le côté), perçoit son erreur, puis trouve que le carré cherché a pour côté la diagonale du carré donné. Pour Socrate, l'esclave a trouvé en lui un savoir déjà présent dans son âme : apprendre est un ressouvenir. Le paradoxe est dissous : on ne cherche ni ce que l'on sait ni l'inconnu absolu, mais ce que l'on sait confusément.",
+        "Étape 3 (Comparaison) : points communs : la parole est l'instrument de la recherche, l'erreur est dépassée par l'échange, la vérité n'est pas imposée par une autorité mais construite par la discussion. Différences : le dialogue socratique est une interrogation conduite par un maître qui sait où il va et qui cherche une vérité universelle ; la palabre est une délibération collective qui cherche un accord pratique et le maintien de la cohésion du groupe, et où l'âge et le statut comptent.",
+        "Étape 4 (Conclusion) : dans les deux cas, apprendre n'est pas recevoir passivement ; savoir se construit par un échange réglé, ce qui rapproche des traditions éloignées."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

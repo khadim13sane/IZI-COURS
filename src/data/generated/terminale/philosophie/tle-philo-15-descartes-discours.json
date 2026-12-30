@@ -223,6 +223,19 @@
         "CONCLUSION — En dissociant la possession universelle de la raison et son application méthodique, Descartes libère l’homme du fatalisme intellectuel : accéder à la vérité n’est pas le privilège d’une élite de naissance, mais le fruit d’une discipline rigoureuse de l’esprit."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Appliquer la méthode de Descartes à une rumeur circulant sur WhatsApp",
+      "enonce": "Un message est transféré dans des groupes WhatsApp : « Une boisson vendue dans les marchés de Dakar est dangereuse, elle provoque une maladie grave ; partagez avant minuit ! » Descartes énonce dans la deuxième partie du Discours de la méthode quatre règles : l'évidence, la division, l'ordre, les dénombrements complets. Il écrit en ouverture que « le bon sens est la chose du monde la mieux partagée ».\n1) Rappelez les quatre règles de la méthode.\n2) Appliquez-les une à une pour examiner ce message.\n3) Pourquoi la règle de l'évidence conduit-elle à suspendre son jugement ? Quel rapport avec le doute méthodique ?",
+      "corrige_etapes": [
+        "Étape 1 (Les règles) : (1) ne recevoir pour vrai que ce qui est évident, c'est-à-dire clair et distinct, et éviter la précipitation et la prévention ; (2) diviser chaque difficulté en autant de parcelles qu'il se peut ; (3) conduire ses pensées par ordre, en allant du plus simple au plus complexe ; (4) faire partout des dénombrements si entiers qu'on soit sûr de ne rien omettre.",
+        "Étape 2 (Application) : (1) évidence : le message cite-t-il une source vérifiable (laboratoire, autorité sanitaire) ? Sinon, je ne le tiens pas pour vrai. (2) division : je sépare les affirmations (quelle boisson ? quelle maladie ? quelle preuve ? qui l'affirme ?). (3) ordre : je commence par ce qui est simple à vérifier (existence de la source, date) avant les questions plus complexes (cause médicale). (4) dénombrement : je recense toutes les sources disponibles (Ministère de la Santé, presse, professionnels de santé) pour ne rien omettre avant de conclure.",
+        "Étape 3 (Doute et suspension) : tant que la proposition n'est pas évidente, Descartes recommande de suspendre son jugement : le doute méthodique est un moyen d'écarter ce qui n'est pas certain, non un refus de croire. Partager le message sans examen revient à céder à la précipitation et à la prévention, les deux obstacles que la première règle dénonce.",
+        "Étape 4 (Conclusion) : le bon sens, capacité de bien juger, est également partagé ; mais il faut bien le conduire, d'où la nécessité d'une méthode. Appliquée à l'information numérique, elle protège de la manipulation."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

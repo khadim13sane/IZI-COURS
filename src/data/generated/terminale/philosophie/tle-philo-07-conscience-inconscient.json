@@ -223,6 +223,20 @@
         "CONCLUSION RÉDIGÉE : Cet extrait de la Métapsychologie illustre avec clarté la démarche scientifique de Freud : l’inconscient n’est pas un dogme irrationnel, mais une hypothèse explicative rendue nécessaire par les brèches de la vie consciente. S’il convient de garder un regard critique sur les dérives déterministes grâce aux objections de Popper et de Sartre, le texte conserve toute sa portée philosophique en rappelant que le sujet humain ne se connaît jamais d’emblée et doit sans cesse conquérir sa lucidité."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Lapsus, rêve et ndëpp : que nous apprend l'inconscient ?",
+      "enonce": "Un candidat à l'oral du Bac, très stressé, dit au jury : « Je suis heureux de vous mal recevoir » au lieu de « bien recevoir ». Par ailleurs, des psychiatres de l'hôpital de Fann, à Dakar, ont étudié dans les années 1960 le ndëpp, rite de soin collectif des Lébou et des Wolof qui fait intervenir chants, danses et parole du malade.\n1) Définissez lapsus et acte manqué, puis expliquez le lapsus du candidat selon Freud.\n2) Pourquoi Freud parle-t-il du rêve comme de la « voie royale » vers l'inconscient ?\n3) En quoi un rite comme le ndëpp et la cure psychanalytique permettent-ils de comparer deux manières de traiter la souffrance psychique ? Quelles limites a cette comparaison ?",
+      "corrige_etapes": [
+        "Étape 1 (Lapsus) : le lapsus est une erreur de langage involontaire ; l'acte manqué est un acte qui rate son but apparent. Pour Freud (Psychopathologie de la vie quotidienne), ils ne sont pas dus au hasard : ils expriment un désir ou une pensée refoulés qui s'imposent malgré la volonté. Le candidat, par peur d'être mal reçu, laisse échapper sa crainte inconsciente : le sens de l'erreur se lit dans ce qu'elle révèle.",
+        "Étape 2 (Le rêve) : dans L'Interprétation des rêves (1900), Freud montre que le rêve est la réalisation déguisée d'un désir refoulé. Pendant le sommeil, la censure se relâche et le désir s'exprime, sous une forme déformée (condensation, déplacement). Le rêve donne donc accès à l'inconscient, d'où l'expression de « voie royale ». Le contenu manifeste du rêve doit être interprété pour dégager le contenu latent.",
+        "Étape 3 (Comparaison) : dans la cure, le patient parle librement (association libre) et l'analyste l'aide à mettre en mots ce qui lui échappe ; dans le ndëpp, la communauté entoure la personne, la musique et la parole rituelle donnent forme à la souffrance et lui assignent un sens. Dans les deux cas, la parole et la mise en scène de la souffrance participent au soin ; le rapport du malade à son groupe n'est cependant pas le même : individuel et privé dans l'analyse, collectif et public dans le rite.",
+        "Étape 4 (Limites) : comparer ne veut pas dire assimiler : les cadres de croyance, les théories de la maladie et les objectifs diffèrent. Les psychiatres de Fann ont d'ailleurs cherché à comprendre ces pratiques sans les réduire aux catégories européennes.",
+        "Étape 5 (Conclusion) : la conscience n'est pas toute la vie psychique ; les actes manqués et les rêves montrent qu'il y a en nous une part que nous ne maîtrisons pas, et les sociétés ont élaboré des manières diverses d'y faire face."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

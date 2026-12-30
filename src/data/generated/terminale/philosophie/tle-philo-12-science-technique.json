@@ -222,6 +222,20 @@
         "CONCLUSION RÉDIGÉE : En renouvelant l’impératif kantien pour y intégrer la durée, la nature et les générations futures, Hans Jonas démontre que la croissance de notre pouvoir technique appelle une croissance égale de notre responsabilité morale. L’avenir de l’humanité n’est plus garanti par la nature : il dépend désormais de notre sagesse collective."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation : La technique rend-elle l'homme plus libre ?",
+      "enonce": "Sujet de dissertation : « La technique rend-elle l'homme plus libre ? »\nAide : pensez à des exemples sénégalais comme la motorisation des pirogues, la pompe solaire pour l'irrigation, le paiement par téléphone mobile (Orange Money, Wave), le téléphone dans les zones rurales. Appuyez-vous sur Descartes (« maîtres et possesseurs de la nature », Discours de la méthode, VIe partie) et sur Hans Jonas (Le Principe responsabilité, 1979).\nConsignes : rédigez l'introduction (accroche, définition des termes, problématique, annonce du plan) et proposez un plan détaillé en trois parties avec des exemples précis.",
+      "corrige_etapes": [
+        "INTRODUCTION RÉDIGÉE : Depuis la maîtrise du feu jusqu'au téléphone mobile, les hommes ont multiplié les outils qui les libèrent de la fatigue, de la distance et de la nécessité. Au Sénégal, un pêcheur de Kayar qui dispose d'un moteur sur sa pirogue gagne du temps et des revenus. Pourtant, cette même technique l'enferme dans la dépendance au carburant et accélère l'épuisement des ressources. Il faut donc se demander si la technique, en accroissant la puissance de l'homme sur la nature, accroît aussi sa liberté, ou si elle crée de nouvelles servitudes. Nous verrons d'abord que la technique libère l'homme de la nécessité, puis qu'elle engendre de nouvelles dépendances, avant de montrer que la liberté dépend de l'usage que l'on en fait.",
+        "I. LA TECHNIQUE LIBÈRE : Descartes voit dans la technique le moyen de nous rendre « comme maîtres et possesseurs de la nature » et de soulager la condition humaine. La pompe solaire réduit le travail pénible d'arrosage ; le paiement mobile évite aux populations rurales de longs déplacements pour envoyer ou recevoir de l'argent ; le téléphone relie les familles et les marchés. La technique élargit ce que l'homme peut faire et réduit les contraintes naturelles.",
+        "II. MAIS ELLE CRÉE DE NOUVELLES SERVITUDES : la technique impose ses rythmes et ses coûts : l'agriculteur dépend de l'entretien et des pièces détachées de sa pompe, l'usager du paiement mobile dépend du réseau, de l'opérateur et de ses frais ; la fracture numérique exclut ceux qui n'y ont pas accès. L'accroissement de la puissance technique a aussi des effets de long terme (épuisement des stocks de poissons, déchets électroniques). La technique peut ainsi aliéner l'homme en le rendant dépendant des moyens qu'il s'est donnés.",
+        "III. LA LIBERTÉ DÉPEND DE L'USAGE : Hans Jonas demande d'agir de façon que les effets de notre action soient compatibles avec la permanence d'une vie humaine authentique sur terre : la liberté suppose la responsabilité. La technique n'est ni libératrice ni aliénante en elle-même ; elle dépend des choix politiques et éthiques : formation des utilisateurs, régulation, maîtrise locale des technologies, usage durable des ressources.",
+        "CONCLUSION : la technique accroît le pouvoir de l'homme, mais ce pouvoir n'est liberté que s'il est maîtrisé par la réflexion et la responsabilité. À nous de décider quelles techniques servent vraiment l'autonomie des personnes et des sociétés."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

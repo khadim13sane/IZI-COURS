@@ -225,6 +225,19 @@
         "CONCLUSION RÉDIGÉE : En affirmant que l’État est institué pour permettre l’usage d’une raison libre dans la sûreté, Spinoza offre un critère décisif de légitimité politique. Tout pouvoir qui exige l’obéissance aveugle au prix de la dignité intellectuelle se condamne lui-même : la sécurité n’a de valeur que lorsqu’elle sert la liberté."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Légalité et légitimité : l'alternance de mars 2000 au Sénégal",
+      "enonce": "Le 19 mars 2000, à l'issue du second tour de l'élection présidentielle, le président sortant Abdou Diouf a reconnu sa défaite face à Abdoulaye Wade et lui a transmis le pouvoir. Cet événement est souvent cité comme exemple d'alternance démocratique au Sénégal.\n1) Distinguez la légalité et la légitimité d'un pouvoir. Quelle forme de légitimité est en jeu dans cet événement ?\n2) Appuyez-vous sur la typologie de Max Weber (domination traditionnelle, charismatique, légale-rationnelle) pour analyser la situation.\n3) Rousseau écrit que « le plus fort n'est jamais assez fort pour être toujours le maître, s'il ne transforme sa force en droit ». En quoi l'alternance de 2000 illustre-t-elle cette idée ?",
+      "corrige_etapes": [
+        "Étape 1 (Définitions) : la légalité est la conformité d'un acte ou d'un pouvoir aux lois en vigueur ; la légitimité est la reconnaissance, par ceux qui obéissent, d'un droit de commander fondé sur des principes jugés justes. Un pouvoir peut être légal sans être légitime (une loi injuste) ou légitime sans être légal (une résistance). Dans l'alternance de 2000, le pouvoir obtient sa légitimité du suffrage populaire et sa légalité du respect des règles électorales.",
+        "Étape 2 (Weber) : le pouvoir de 2000 relève de la domination légale-rationnelle : on obéit à des règles impersonnelles et à des institutions, non à une tradition ou à un chef charismatique. L'élection fixe une procédure reconnue par tous, et la reconnaissance de la défaite montre l'acceptation de cette procédure par le titulaire sortant. La dimension charismatique (le « Sopi », le changement) a joué dans la campagne, mais elle s'est exprimée dans un cadre légal.",
+        "Étape 3 (Rousseau) : la force seule ne fonde aucun droit : on n'obéit à la force que par nécessité, alors qu'on obéit au droit par devoir. En acceptant le verdict des urnes, le pouvoir sortant a reconnu que son autorité reposait sur le consentement du peuple, non sur le fait de détenir les moyens de contrainte.",
+        "Étape 4 (Conclusion) : l'alternance de 2000 montre que la légitimité démocratique naît d'un accord sur des règles ; elle suppose aussi la vigilance des citoyens, des institutions indépendantes et la confiance dans les résultats."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

@@ -223,6 +223,19 @@
         "CONCLUSION — En montrant que l’art est inscrit dans le mouvement même de l’esprit humain qui cherche à se connaître, Hegel établit la dignité philosophique des œuvres d’art : elles ne sont pas un luxe superflu, mais la preuve visible que l’homme n’est pas une simple chose de la nature."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Sous-verre et biennale de Dakar : l'art copie-t-il le réel ?",
+      "enonce": "À Dakar, la peinture sous verre est un art populaire qui représente scènes de la vie quotidienne, figures religieuses, proverbes. La Biennale d'art contemporain de Dakar (Dak'Art) expose aussi des œuvres abstraites ou conceptuelles qui ne représentent rien de reconnaissable. Platon (République, livre X) juge l'art mimétique « à trois degrés de la vérité » (l'Idée, l'objet fabriqué, l'imitation du peintre) ; Aristote (Poétique) voit dans l'imitation un plaisir naturel et un moyen de connaître.\n1) Expliquez la critique de Platon : pourquoi le peintre est-il, selon lui, éloigné de la vérité ?\n2) Comment Aristote répond-il à cette critique ?\n3) Les œuvres abstraites présentées à Dak'Art remettent-elles en cause l'idée que l'art est imitation du réel ?",
+      "corrige_etapes": [
+        "Étape 1 (Platon) : prenons l'exemple du lit : l'Idée de lit est la réalité véritable ; le menuisier fabrique un lit particulier d'après cette Idée ; le peintre n'imite que l'apparence d'un lit sous un seul angle. L'œuvre est donc la copie d'une copie, à deux degrés de la vérité, et elle entretient l'illusion en s'adressant aux sens et aux passions plutôt qu'à la raison.",
+        "Étape 2 (Aristote) : l'homme est naturellement porté à imiter, et il apprend en imitant. Les œuvres imitent non pas ce qui est arrivé, mais ce qui pourrait arriver, selon le vraisemblable ou le nécessaire : elles ont donc une portée plus universelle que le récit des faits. Voir une représentation donne le plaisir de reconnaître et de comprendre, et la tragédie provoque la purification des passions (catharsis).",
+        "Étape 3 (L'art abstrait) : les œuvres non figuratives de Dak'Art montrent que l'art ne se limite pas à copier le réel : il exprime des émotions, des idées, des formes. L'imitation reste un cas particulier d'une fonction plus large, qui est de produire du sens et de faire voir autrement. Même une œuvre abstraite entretient un rapport avec le réel : elle le transforme ou le questionne.",
+        "Étape 4 (Conclusion) : l'art est moins une copie de la réalité qu'une façon de la présenter et de la penser ; la querelle entre Platon et Aristote porte en réalité sur la valeur de connaissance de l'image."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

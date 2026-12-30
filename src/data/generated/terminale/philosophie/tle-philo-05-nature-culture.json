@@ -222,6 +222,19 @@
         "4. DISCUSSION (INTÉRÊT ET LIMITES) : Intérêt : texte pionnier de l’anthropologie moderne, qui annonce directement Lévi-Strauss (« Le barbare, c’est d’abord l’homme qui croit à la barbarie ») et détruit la légitimation idéologique de la colonisation. Limites / Prolongements : 1) Montaigne risque d’idéaliser la « nature » pure (mythe du « bon sauvage » que Rousseau nuancera) alors que les Amérindiens possèdent eux aussi une culture complexe faite de règles et de rites. 2) De plus, la critique de l’ethnocentrisme ne doit pas conduire à un relativisme moral intégral qui empêcherait de fonder des valeurs universelles (droits humains, dignité de la personne selon Kant)."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "La teranga est-elle naturelle ou culturelle ?",
+      "enonce": "Au Sénégal, la teranga désigne l'hospitalité : on accueille l'étranger, on partage le repas, on offre l'eau et le gîte. Un élève soutient : « C'est naturel de bien recevoir son hôte, tous les hommes le font. » Un autre répond : « Non, c'est une règle apprise, que chaque société organise à sa manière. » Rappelons les formules de Montaigne (« chacun appelle barbarie ce qui n'est pas de son usage ») et de Lévi-Strauss (« le barbare, c'est d'abord l'homme qui croit à la barbarie »).\n1) Définissez nature et culture et dites à quels critères on reconnaît un fait naturel.\n2) La teranga relève-t-elle de la nature ou de la culture ? Justifiez avec des arguments.\n3) Que nous apprennent Montaigne et Lévi-Strauss sur le jugement que nous portons sur les coutumes des autres ?",
+      "corrige_etapes": [
+        "Étape 1 (Critères) : est naturel ce qui est universel et spontané, indépendant de l'éducation (respirer, avoir faim) ; est culturel ce qui est appris, transmis, variable selon les sociétés (langues, rites, règles de politesse). La nature relève de la nécessité, la culture de la norme.",
+        "Étape 2 (La teranga) : accueillir, chercher à se rattacher à d'autres, relève sans doute d'une sociabilité naturelle : l'homme est un être qui vit en groupe. Mais la forme que prend l'accueil (qui sert, ce que l'on offre, qui mange en premier, les formules de salutation en wolof, en pulaar ou en sérère) est apprise et varie d'une société à l'autre. La teranga est donc une norme culturelle construite sur une disposition naturelle à la sociabilité : elle est culturelle dans sa forme, naturelle dans son fond.",
+        "Étape 3 (Montaigne et Lévi-Strauss) : tous deux dénoncent l'ethnocentrisme, qui consiste à juger des coutumes étrangères à l'aune des siennes et à traiter de « barbare » ce que l'on ne comprend pas. Une société peut avoir des règles d'hospitalité très différentes des nôtres sans être moins civilisée. Comprendre une culture demande de saisir le sens qu'elle donne à ses pratiques.",
+        "Étape 4 (Conclusion) : la distinction nature/culture est utile, mais la plupart des conduites humaines mêlent les deux ; reconnaître la diversité des cultures sans renoncer à des valeurs communes est un enjeu éthique et politique."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
