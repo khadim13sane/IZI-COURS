@@ -1,0 +1,549 @@
+{
+  "id": "4eme-fr-08-phrase-mise-en-relief",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "francais",
+  "numero_chapitre": 8,
+  "titre_chapitre": "La phrase : types, formes, fonctions et mise en relief",
+  "duree_heures": 6,
+  "objectifs_pedagogiques": [
+    "Distinguer les types de phrases et reconnaître les formes négative, passive, impersonnelle et emphatique.",
+    "Identifier les fonctions sujet, COD, COI, attribut, épithète et apposition.",
+    "Mettre un groupe en relief avec « c’est… qui / que » ou par détachement et reprise pronominale.",
+    "Accorder correctement le verbe après « c’est moi / toi / nous qui »."
+  ],
+  "prerequis": [
+    "Les types de phrases et les compléments d’objet vus en cinquième.",
+    "La reconnaissance du sujet, du verbe et des compléments.",
+    "Les pronoms personnels et relatifs."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle phrase est négative ?",
+      "options": [
+        "Il vient demain.",
+        "Il ne vient pas demain.",
+        "Vient-il demain ?",
+        "Viens demain !"
+      ],
+      "correctIndex": 1,
+      "explanation": "La négation encadre le verbe : ne ... pas."
+    },
+    {
+      "question": "Dans « Awa lit un livre », « un livre » est :",
+      "options": [
+        "le sujet",
+        "le COD",
+        "le verbe",
+        "un adjectif"
+      ],
+      "correctIndex": 1,
+      "explanation": "Il répond à la question « Awa lit quoi ? »."
+    },
+    {
+      "question": "Quel mot relie un nom à une proposition qui le complète ?",
+      "options": [
+        "un pronom relatif",
+        "une préposition de lieu",
+        "un adverbe de temps",
+        "un déterminant"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le pronom relatif (qui, que) introduit une relative."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Les types et les formes de phrases",
+      "introduction": [
+        "Pour dire la même chose, on peut utiliser des phrases très différentes : « Le maire inaugure le marché », « Le marché est inauguré par le maire », « Le maire n’inaugure pas le marché », « C’est le maire qui inaugure le marché ». Chacune a un sens ou une insistance particulière."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les types de phrases",
+          "contenu": [
+            "Toute phrase a un **type**, qui dépend de son intention : le type **déclaratif** donne une information (« Le car arrive à huit heures. »), le type **interrogatif** pose une question (« Le car arrive-t-il à huit heures ? »), le type **injonctif** donne un ordre ou un conseil (« Prends ton billet ! »). Une phrase peut en plus être **exclamative** quand elle exprime une émotion forte (« Quelle belle journée ! »).",
+            "La ponctuation et l’intonation signalent le type : le point final pour le déclaratif, le point d’interrogation pour l’interrogatif, le point d’exclamation ou le point final pour l’injonctif. Le type interrogatif se construit avec l’inversion du sujet (« Viens-tu ? »), avec « est-ce que » ou avec un mot interrogatif (où, quand, pourquoi)."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les formes de phrases",
+          "contenu": [
+            "À côté du type, la phrase prend une ou plusieurs **formes**. La forme **négative** encadre le verbe par « ne ... pas », « ne ... jamais » ou « ne ... plus ». La forme **passive** fait du COD le sujet : « La légende est racontée par le griot. » La forme **impersonnelle** emploie « il » sans valeur de personne : « Il faut partir. » La forme **emphatique** met un élément en relief.",
+            "On peut combiner type et forme : « Le marché n’est-il pas inauguré par le maire ? » est interrogative, négative et passive."
+          ],
+          "tableau": {
+            "titre": "Types et formes d’une même phrase",
+            "headers": [
+              "Forme",
+              "Transformation",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Active affirmative",
+                "Phrase de départ",
+                "Le maire inaugure le marché."
+              ],
+              [
+                "Négative",
+                "Ajout de ne ... pas",
+                "Le maire n’inaugure pas le marché."
+              ],
+              [
+                "Passive",
+                "Le COD devient sujet, le sujet devient complément d’agent",
+                "Le marché est inauguré par le maire."
+              ],
+              [
+                "Impersonnelle",
+                "Sujet « il » sans personne réelle",
+                "Il faut inaugurer le marché."
+              ],
+              [
+                "Emphatique",
+                "Mise en relief avec « c’est ... qui / que »",
+                "C’est le maire qui inaugure le marché."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.3",
+          "titre": "Passer de l’actif au passif",
+          "contenu": [
+            "Pour passer d’une phrase active à une phrase passive, on suit trois règles : le **COD** de la phrase active devient le **sujet** ; le verbe se met à la forme « être + participe passé » en gardant le même temps ; l’ancien sujet devient **complément d’agent**, introduit par « par » ou « de ». Seuls les verbes qui ont un COD ont une forme passive."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Transformer une phrase active en phrase passive",
+              "enonce": "Mettez à la forme passive : « Le griot raconte une belle légende. »",
+              "etapes": [
+                "On repère le COD : « une belle légende ». Il deviendra le sujet.",
+                "On conjugue « être » au présent (le temps de la phrase active) suivi du participe passé de « raconter » accordé avec le nouveau sujet féminin : « est racontée ».",
+                "L’ancien sujet « le griot » devient le complément d’agent : « par le griot »."
+              ],
+              "conclusion": "« Une belle légende est racontée par le griot. »"
+            }
+          ]
+        }
+      ],
+      "schema_ids": [
+        "4e-fr-08-relief"
+      ]
+    },
+    {
+      "titre": "Les fonctions dans la phrase",
+      "introduction": [
+        "Identifier les fonctions, c’est comprendre le rôle de chaque groupe de mots. Cette analyse sert à accorder correctement les verbes et les participes et à mettre un groupe en relief."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Sujet, COD, COI et attribut",
+          "contenu": [
+            "Le **sujet** fait l’action ou la subit ; on le trouve avec « qui est-ce qui ? » ou « qu’est-ce qui ? ». Le **COD** complète le verbe sans préposition : « Awa lit un livre » (lit quoi ?). Le **COI** complète le verbe avec une préposition (à, de) : « Moussa parle à son oncle » (parle à qui ?). L’**attribut du sujet** complète un verbe d’état (être, paraître, sembler, devenir, rester) : « Le marché semble animé. »"
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "L’épithète et l’apposition",
+          "contenu": [
+            "L’**épithète** est un adjectif qui qualifie un nom sans être séparé de lui : « une belle légende ». L’**apposition** est un nom ou un groupe nominal séparé du nom qu’il précise par des virgules : « Moussa, le fils du forgeron, parla. » L’**épithète détachée** est un adjectif séparé du nom par une virgule : « Fatigué par la marche, Moussa s’assit. » On peut la supprimer sans changer la structure de la phrase."
+          ],
+          "tableau": {
+            "titre": "Reconnaître les fonctions",
+            "headers": [
+              "Fonction",
+              "Question ou critère",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Sujet",
+                "Qui est-ce qui fait l’action ?",
+                "Le griot raconte une légende."
+              ],
+              [
+                "COD",
+                "Verbe + quoi ? sans préposition",
+                "Le griot raconte une légende."
+              ],
+              [
+                "COI",
+                "Verbe + à qui, de quoi ?",
+                "Moussa parle à son oncle."
+              ],
+              [
+                "Attribut du sujet",
+                "Verbe d’état + adjectif ou nom",
+                "Le marché semble animé."
+              ],
+              [
+                "Apposition",
+                "Groupe nominal entre virgules",
+                "Moussa, le fils du forgeron, parla."
+              ],
+              [
+                "Épithète détachée",
+                "Adjectif séparé par une virgule",
+                "Fatigué par la marche, Moussa s’assit."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.3",
+          "titre": "Analyser une phrase complète",
+          "contenu": [
+            "On procède toujours dans le même ordre : on cherche d’abord le verbe conjugué, puis son sujet, puis ses compléments (COD, COI), enfin les groupes détachés. Dans « Fatigué par la marche, Moussa, le fils du forgeron, parla à son oncle », le verbe est « parla », le sujet « Moussa », le COI « à son oncle », l’épithète détachée « Fatigué par la marche » et l’apposition « le fils du forgeron »."
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "La mise en relief",
+      "introduction": [
+        "Mettre un élément en relief, c’est l’isoler pour attirer l’attention du lecteur : « C’est Aminata qui a gagné le prix. » La phrase dit la même chose, mais elle insiste sur le gagnant."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "C’est ... qui et c’est ... que",
+          "contenu": [
+            "Le présentatif **« c’est ... qui »** met en relief le **sujet** : « C’est le griot qui raconte une belle légende. » Le présentatif **« c’est ... que »** met en relief un **complément** (COD, COI, complément circonstanciel) : « C’est une belle légende que raconte le griot. » On encadre le groupe à souligner entre « c’est » et « qui » ou « que »."
+          ],
+          "attention": "Méthode et pièges fréquents : « qui » remplace un sujet, « que » un complément. Après « c’est moi qui », le verbe s’accorde avec « moi » : on écrit « C’est moi qui suis » et non « qui est ». À l’écrit soutenu, on met « ce sont » devant un pronom ou un nom pluriel : « Ce sont eux qui partent. »"
+        },
+        {
+          "numero": "3.2",
+          "titre": "Le détachement avec reprise pronominale",
+          "contenu": [
+            "On peut aussi placer un groupe en tête ou en fin de phrase et le reprendre par un pronom : « Ce roman, je l’ai lu deux fois. » ; « Je l’ai lu deux fois, ce roman. » Le groupe détaché est repris par un pronom (le, la, les, lui, en) qui garde la fonction dans la phrase. Ce procédé est fréquent à l’oral et dans les dialogues."
+          ],
+          "methode": {
+            "titre": "Mettre en relief un groupe de mots",
+            "etapes": [
+              "Repérer la fonction du groupe à mettre en relief : sujet, COD, COI ou complément circonstanciel.",
+              "Choisir « c’est ... qui » pour un sujet, « c’est ... que » pour un complément.",
+              "Encadrer le groupe entre « c’est » et le relatif, puis recopier le reste de la phrase.",
+              "Vérifier l’accord du verbe avec le groupe mis en relief si c’est un pronom (moi, toi, nous, vous)."
+            ]
+          }
+        },
+        {
+          "numero": "3.3",
+          "titre": "Accorder le verbe après « qui »",
+          "contenu": [
+            "Le pronom relatif « qui » prend la personne et le nombre de son antécédent. Après « c’est moi qui », le verbe est à la première personne du singulier (« c’est moi qui viens ») ; après « c’est toi qui », à la deuxième (« c’est toi qui as raison ») ; après « c’est nous qui », à la première du pluriel (« c’est nous qui finissons »). Après un nom, le verbe est à la troisième personne.",
+            "Dans une rédaction, la mise en relief permet d’insister sur une information importante sans alourdir le style. On l’emploie avec mesure : une ou deux fois par paragraphe suffisent.",
+            "On peut aussi mettre en relief un complément circonstanciel : « C’est à Saint-Louis que se tient chaque année le festival de jazz. » Le groupe « à Saint-Louis » est un complément de lieu, encadré par « c’est ... que »."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Mettre en relief le sujet et le COD",
+      "enonce": "Mettez en relief d’abord le sujet, puis le COD, dans la phrase : « Le griot raconte une belle légende. »",
+      "corrige_etapes": [
+        "Sujet : « C’est le griot qui raconte une belle légende. » Le sujet est encadré par « c’est ... qui ».",
+        "COD : « C’est une belle légende que raconte le griot. » Le COD est encadré par « c’est ... que ».",
+        "On vérifie que les deux phrases gardent le même sens et que le verbe « raconte » reste à la troisième personne du singulier."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Détachement et reprise pronominale",
+      "enonce": "Transformez par détachement en tête de phrase avec reprise par un pronom. a) « Nous attendons les résultats avec impatience. » b) « Je parle souvent à mon voisin. » c) « Elle a lu ce roman deux fois. »",
+      "corrige_etapes": [
+        "a) « Les résultats, nous les attendons avec impatience. » Le pronom « les » reprend le COD.",
+        "b) « Mon voisin, je lui parle souvent. » Le pronom « lui » reprend le COI introduit par « à ».",
+        "c) « Ce roman, elle l’a lu deux fois. » Le pronom « l’ » reprend le COD."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Accorder le verbe après « qui »",
+      "enonce": "Conjuguez le verbe entre parenthèses au présent. a) C’est nous qui (finir) le projet aujourd’hui. b) C’est toi qui (avoir) raison. c) C’est moi qui (être) responsable. d) Ce sont eux qui (partir).",
+      "corrige_etapes": [
+        "a) « finissons » : « qui » reprend « nous », donc première personne du pluriel.",
+        "b) « as » : « qui » reprend « toi », donc deuxième personne du singulier.",
+        "c) « suis » : « qui » reprend « moi », donc première personne du singulier.",
+        "d) « partent » : « qui » reprend « eux », donc troisième personne du pluriel."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Identifier les fonctions",
+      "enonce": "Analysez la phrase : « Fatigué par la marche, Moussa, le fils du forgeron, parla à son oncle. » Donnez la fonction des groupes soulignés : « Fatigué par la marche », « Moussa », « le fils du forgeron », « à son oncle ».",
+      "corrige_etapes": [
+        "« Fatigué par la marche » : épithète détachée (adjectif séparé du nom par une virgule) qui qualifie Moussa.",
+        "« Moussa » : sujet du verbe « parla ». « le fils du forgeron » : apposition, groupe nominal entre virgules qui précise Moussa.",
+        "« à son oncle » : complément d’objet indirect du verbe « parler », introduit par la préposition « à »."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Transformer une phrase",
+      "enonce": "À partir de « Le maire inaugure le marché », écrivez : a) la phrase négative ; b) la phrase passive ; c) la phrase avec mise en relief du sujet ; d) la phrase avec mise en relief du COD.",
+      "corrige_etapes": [
+        "a) « Le maire n’inaugure pas le marché. » b) « Le marché est inauguré par le maire. »",
+        "c) « C’est le maire qui inaugure le marché. » d) « C’est le marché que le maire inaugure. »",
+        "Dans la phrase passive, le COD « le marché » devient sujet, le verbe prend la forme « est inauguré » et le sujet de départ devient complément d’agent."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Rédiger un paragraphe avec mise en relief",
+      "enonce": "Sujet : rédigez un paragraphe d’une dizaine de lignes sur la fête de fin d’année dans votre collège à Rufisque. Vous devez employer : 1) deux mises en relief (« c’est ... qui » et « c’est ... que ») ; 2) un détachement avec reprise pronominale ; 3) une apposition ; 4) une phrase passive ; 5) une phrase négative. Soulignez et nommez chaque procédé.",
+      "corrige_etapes": [
+        "Proposition : « Notre collège de Rufisque fête la fin de l’année. C’est la classe de quatrième A qui présente la pièce de théâtre. C’est le professeur de français que les élèves remercient d’abord. Mariama, la présidente du club, ouvre la fête. Les décorations sont préparées par les élèves. Cette fête, nous l’attendons toute l’année. Personne ne manque la danse finale. »",
+        "Procédés : « C’est ... qui » (sujet mis en relief) ; « C’est ... que » (COD mis en relief) ; « Mariama, la présidente du club » (apposition) ; « Les décorations sont préparées par les élèves » (passive) ; « Cette fête, nous l’attendons » (détachement avec reprise par « l’ ») ; « Personne ne manque » (négative).",
+        "Contrôle : chaque procédé est employé correctement, les accords sont respectés et le paragraphe reste cohérent. Tout paragraphe qui respecte ces cinq consignes est accepté."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle phrase met en relief le COD « cette chanson » ?",
+      "options": [
+        "J’aime cette chanson.",
+        "C’est cette chanson que j’aime.",
+        "J’aime beaucoup chanter.",
+        "Cette chanson est belle."
+      ],
+      "correctIndex": 1,
+      "explanation": "« C’est ... que » encadre le COD."
+    },
+    {
+      "question": "« C’est ... qui » met en relief :",
+      "options": [
+        "un complément",
+        "le sujet",
+        "le verbe",
+        "un adverbe"
+      ],
+      "correctIndex": 1,
+      "explanation": "« Qui » reprend un sujet."
+    },
+    {
+      "question": "Dans « Épuisé par la chaleur, le coureur ralentit », « Épuisé par la chaleur » est :",
+      "options": [
+        "COD",
+        "une épithète détachée",
+        "le sujet",
+        "un attribut du COD"
+      ],
+      "correctIndex": 1,
+      "explanation": "Séparé du nom par une virgule, c’est une épithète détachée."
+    },
+    {
+      "question": "Complétez : « C’est toi qui ... raison. »",
+      "options": [
+        "a",
+        "as",
+        "avons",
+        "ont"
+      ],
+      "correctIndex": 1,
+      "explanation": "« Qui » reprend « toi » : deuxième personne du singulier."
+    },
+    {
+      "question": "Dans « Mon voisin, je lui parle tous les matins », « lui » est :",
+      "options": [
+        "un pronom de reprise",
+        "un nom",
+        "un verbe",
+        "un adverbe"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il reprend « mon voisin », détaché en tête."
+    },
+    {
+      "question": "La phrase « Le marché est inauguré par le maire » est :",
+      "options": [
+        "à la forme passive",
+        "à la forme négative",
+        "impersonnelle",
+        "interrogative"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le COD est devenu sujet et le verbe est à la voix passive."
+    },
+    {
+      "question": "Dans « Il faut partir », « il » est :",
+      "options": [
+        "un sujet impersonnel",
+        "une personne précise",
+        "un COD",
+        "un attribut"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le « il » n’est pas une personne réelle."
+    },
+    {
+      "question": "« Le marché semble animé » : « animé » est :",
+      "options": [
+        "COD",
+        "attribut du sujet",
+        "épithète",
+        "sujet"
+      ],
+      "correctIndex": 1,
+      "explanation": "« Sembler » est un verbe d’état : « animé » est attribut du sujet."
+    },
+    {
+      "question": "« Moussa, le fils du forgeron, parla » : « le fils du forgeron » est :",
+      "options": [
+        "une apposition",
+        "un COD",
+        "un attribut",
+        "un sujet"
+      ],
+      "correctIndex": 0,
+      "explanation": "Groupe nominal détaché entre virgules."
+    },
+    {
+      "question": "Pour passer à la voix passive, le COD devient :",
+      "options": [
+        "le sujet",
+        "le verbe",
+        "un adverbe",
+        "l’attribut"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le COD de l’actif devient le sujet du passif."
+    },
+    {
+      "question": "Quelle phrase est négative ?",
+      "options": [
+        "Il ne vient pas.",
+        "Il vient.",
+        "Viendra-t-il ?",
+        "Viens !"
+      ],
+      "correctIndex": 0,
+      "explanation": "La négation encadre le verbe."
+    }
+  ],
+  "fiche_memo": [
+    "Types de phrases : déclaratif, interrogatif, injonctif ; formes : négative, passive, impersonnelle, exclamative, emphatique.",
+    "Passif : le COD devient sujet, le verbe se met à « être + participe passé », le sujet devient complément d’agent.",
+    "Fonctions : sujet, COD (sans préposition), COI (avec à ou de), attribut du sujet (verbe d’état).",
+    "Apposition : groupe nominal détaché par des virgules ; épithète détachée : adjectif détaché par une virgule.",
+    "Mise en relief : « c’est ... qui » pour le sujet, « c’est ... que » pour un complément, ou détachement avec reprise par un pronom.",
+    "Après « c’est moi / toi / nous qui », le verbe s’accorde avec le pronom : « c’est moi qui suis »."
+  ],
+  "lexique": [
+    {
+      "terme": "Forme emphatique",
+      "definition": "Forme de phrase qui met en relief un élément, par exemple avec « c’est ... qui »."
+    },
+    {
+      "terme": "Voix passive",
+      "definition": "Forme du verbe où le sujet subit l’action : « Le marché est inauguré par le maire »."
+    },
+    {
+      "terme": "Complément d’agent",
+      "definition": "Groupe introduit par « par » ou « de » qui désigne qui fait l’action dans une phrase passive."
+    },
+    {
+      "terme": "COD",
+      "definition": "Complément d’objet direct : complète le verbe sans préposition."
+    },
+    {
+      "terme": "COI",
+      "definition": "Complément d’objet indirect : complète le verbe avec une préposition (à, de)."
+    },
+    {
+      "terme": "Apposition",
+      "definition": "Nom ou groupe nominal séparé du nom qu’il précise par des virgules."
+    },
+    {
+      "terme": "Présentatif",
+      "definition": "Expression qui présente ou souligne un élément, comme « c’est ... qui »."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Quels sont les trois types de phrases ?",
+      "back": "Déclaratif, interrogatif et injonctif."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment passer d’une phrase active à une phrase passive ?",
+      "back": "Le COD devient sujet, le verbe se met à « être + participe passé », le sujet devient complément d’agent."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Quand emploie-t-on « c’est ... qui » et « c’est ... que » ?",
+      "back": "« Qui » pour mettre en relief un sujet, « que » pour un complément."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Comment accorde-t-on le verbe après « c’est moi qui » ?",
+      "back": "Avec le pronom : « c’est moi qui suis », « c’est nous qui finissons »."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’une apposition ?",
+      "back": "Un nom ou groupe nominal séparé du nom qu’il précise par des virgules."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment faire un détachement avec reprise ?",
+      "back": "On place le groupe en tête ou en fin de phrase et on le reprend par un pronom."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : Étude de la langue",
+  "resume_court": "La phrase en classe de quatrième : types et formes de phrases (négative, passive, impersonnelle, exclamative, emphatique), fonctions essentielles (sujet, COD, COI, attribut, apposition, épithète détachée) et procédés de mise en relief (c’est… qui / que, détachement avec reprise pronominale), avec l’accord du verbe après « qui ».",
+  "schemas": [
+    {
+      "id": "4e-fr-08-relief",
+      "titre": "Mettre en relief le sujet et le COD",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Mise en relief de la phrase : le griot raconte une belle légende devient C'est le griot qui raconte une belle légende (sujet) ou C'est une belle légende que raconte le griot (COD)\" style=\"max-width:100%;height:auto;background:#FFFFFF\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">Mettre en relief : encadrer avec « c’est ... qui / que »</text>\n  <text x=\"40\" y=\"58\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">Phrase de départ</text>\n  <rect x=\"40\" y=\"68\" width=\"110\" height=\"38\" rx=\"6\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <rect x=\"160\" y=\"68\" width=\"110\" height=\"38\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"280\" y=\"68\" width=\"160\" height=\"38\" rx=\"6\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\" text-anchor=\"middle\">\n    <text x=\"95\" y=\"92\">Le griot</text><text x=\"215\" y=\"92\">raconte</text><text x=\"360\" y=\"92\">une belle légende</text>\n    <text x=\"95\" y=\"124\" font-size=\"11\" fill=\"#3B82F6\" font-weight=\"700\">sujet</text>\n    <text x=\"215\" y=\"124\" font-size=\"11\" font-weight=\"700\">verbe</text>\n    <text x=\"360\" y=\"124\" font-size=\"11\" fill=\"#10B981\" font-weight=\"700\">COD</text>\n  </g>\n  <line x1=\"95\" y1=\"134\" x2=\"95\" y2=\"160\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <line x1=\"360\" y1=\"134\" x2=\"360\" y2=\"160\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"40\" y=\"180\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#3B82F6\">Mise en relief du sujet : c’est ... qui</text>\n  <rect x=\"40\" y=\"188\" width=\"70\" height=\"32\" rx=\"6\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <rect x=\"116\" y=\"188\" width=\"110\" height=\"32\" rx=\"6\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"188\" width=\"60\" height=\"32\" rx=\"6\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <rect x=\"298\" y=\"188\" width=\"260\" height=\"32\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\" text-anchor=\"middle\">\n    <text x=\"75\" y=\"209\" font-weight=\"700\">C’est</text><text x=\"171\" y=\"209\">le griot</text><text x=\"262\" y=\"209\" font-weight=\"700\">qui</text><text x=\"428\" y=\"209\">raconte une belle légende</text>\n  </g>\n  <text x=\"40\" y=\"250\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#10B981\">Mise en relief du COD : c’est ... que</text>\n  <rect x=\"40\" y=\"258\" width=\"70\" height=\"30\" rx=\"6\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <rect x=\"116\" y=\"258\" width=\"170\" height=\"30\" rx=\"6\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <rect x=\"292\" y=\"258\" width=\"50\" height=\"30\" rx=\"6\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <rect x=\"348\" y=\"258\" width=\"170\" height=\"30\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\" text-anchor=\"middle\">\n    <text x=\"75\" y=\"278\" font-weight=\"700\">C’est</text><text x=\"201\" y=\"278\">une belle légende</text><text x=\"317\" y=\"278\" font-weight=\"700\">que</text><text x=\"433\" y=\"278\">raconte le griot</text>\n  </g>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "La phrase de départ comporte un sujet (« le griot »), un verbe et un COD (« une belle légende »)."
+        },
+        {
+          "num": 2,
+          "label": "Pour mettre le sujet en relief, on l’encadre entre « c’est » et « qui »."
+        },
+        {
+          "num": 3,
+          "label": "Pour mettre le COD en relief, on l’encadre entre « c’est » et « que »."
+        }
+      ]
+    }
+  ]
+}

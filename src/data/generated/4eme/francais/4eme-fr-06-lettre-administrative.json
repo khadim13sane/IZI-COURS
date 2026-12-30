@@ -1,0 +1,540 @@
+{
+  "id": "4eme-fr-06-lettre-administrative",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "francais",
+  "numero_chapitre": 6,
+  "titre_chapitre": "La lettre de demande et la lettre administrative",
+  "duree_heures": 6,
+  "objectifs_pedagogiques": [
+    "Disposer correctement toutes les mentions d’une lettre administrative.",
+    "Rédiger un objet précis et un corps de lettre en trois paragraphes.",
+    "Employer le registre soutenu et les formules de politesse adaptées au destinataire.",
+    "Rédiger une demande argumentée (attestation, autorisation, stage, bourse)."
+  ],
+  "prerequis": [
+    "La lettre de demande simple vue en cinquième.",
+    "Les niveaux de langue : familier, courant, soutenu.",
+    "La conjugaison du conditionnel de politesse et du présent."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Une lettre à une autorité s’écrit en registre :",
+      "options": [
+        "familier",
+        "soutenu",
+        "argotique",
+        "humoristique"
+      ],
+      "correctIndex": 1,
+      "explanation": "Une demande officielle s’écrit dans un langage soutenu et poli."
+    },
+    {
+      "question": "La date d’une lettre se place :",
+      "options": [
+        "en haut à droite avec le lieu",
+        "au bas à gauche",
+        "au milieu du texte",
+        "on ne la met pas"
+      ],
+      "correctIndex": 0,
+      "explanation": "Lieu et date se placent en haut à droite."
+    },
+    {
+      "question": "Quelle formule d’appel convient pour un maire ?",
+      "options": [
+        "Salut !",
+        "Monsieur le Maire,",
+        "Cher copain,",
+        "Hey,"
+      ],
+      "correctIndex": 1,
+      "explanation": "On s’adresse à l’autorité par son titre."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Les mentions de la lettre administrative",
+      "introduction": [
+        "À Dakar comme à Ziguinchor, on écrit à l’administration pour obtenir un document, une autorisation, une place. Ces lettres suivent une présentation normalisée : le destinataire, qui reçoit beaucoup de courrier, doit repérer en quelques secondes qui écrit, à qui, pour quoi."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Expéditeur, lieu, date et destinataire",
+          "contenu": [
+            "En haut à gauche, l’**expéditeur** indique son nom, sa classe ou sa fonction et son adresse. En haut à droite, on place le **lieu et la date** (« Ziguinchor, le 12 octobre 2026 »). Sous la date, à droite, le **destinataire** : sa fonction d’abord, puis le nom de l’établissement ou du service et la ville (« Monsieur le Principal du collège de Ziguinchor »).",
+            "Chaque mention a une raison d’être : l’adresse de l’expéditeur permet de répondre, la date situe la demande dans le temps (utile si un délai court), la fonction du destinataire garantit que la lettre arrive au bon service. Une lettre sans date ni adresse risque de rester sans réponse."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "L’objet et la formule d’appel",
+          "contenu": [
+            "La ligne **« Objet : »** résume la demande en quelques mots, sans verbe conjugué : « Objet : demande d’attestation de scolarité ». Elle permet de classer la lettre immédiatement. Si la lettre répond à un courrier ou concerne un dossier, on ajoute une référence (« Réf. : dossier n° 24 »).",
+            "La **formule d’appel** s’adresse à la personne par son titre, suivie d’une virgule : « Monsieur le Principal, ». On n’écrit jamais « Cher » ni le prénom dans une lettre officielle."
+          ]
+        },
+        {
+          "numero": "1.3",
+          "titre": "Les éléments de fin de lettre",
+          "contenu": [
+            "La lettre se termine par la **formule de politesse**, la **signature** (prénom et nom, sans titre) et, si l’on joint des documents, la mention **« Pièce(s) jointe(s) »** ou **« PJ »** suivie de la liste : « PJ : copie du bulletin du premier trimestre ». On laisse de l’espace au-dessus de la signature pour signer à la main."
+          ],
+          "tableau": {
+            "titre": "Les mentions d’une lettre administrative et leur emplacement",
+            "headers": [
+              "Mention",
+              "Emplacement",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Expéditeur",
+                "En haut à gauche",
+                "Awa Ndiaye, élève de 4ème A, Ziguinchor"
+              ],
+              [
+                "Lieu et date",
+                "En haut à droite",
+                "Ziguinchor, le 12 octobre 2026"
+              ],
+              [
+                "Destinataire",
+                "Sous la date, à droite",
+                "Monsieur le Principal du collège"
+              ],
+              [
+                "Objet",
+                "Sous le destinataire, à gauche",
+                "Objet : demande d’attestation de scolarité"
+              ],
+              [
+                "Appel",
+                "Au début du texte",
+                "Monsieur le Principal,"
+              ],
+              [
+                "Pièces jointes",
+                "En bas à gauche",
+                "PJ : copie du bulletin"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "4e-fr-06-disposition"
+      ]
+    },
+    {
+      "titre": "Rédiger le corps de la lettre",
+      "introduction": [
+        "Le contenu d’une lettre de demande doit être clair, argumenté et poli. On sait en trois paragraphes ce que l’on veut, pourquoi on le demande et ce que l’on attend."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Les trois paragraphes",
+          "contenu": [
+            "Le **premier paragraphe** présente l’expéditeur et formule la demande : « Élève en classe de quatrième A dans votre établissement, j’ai l’honneur de solliciter la délivrance d’une attestation de scolarité. » Le **deuxième** apporte les justifications : pourquoi on en a besoin, pour quelle date, avec quels documents. Le **troisième** remercie et annonce sa disponibilité : « Dans l’attente d’une suite favorable, je reste à votre disposition pour tout renseignement complémentaire. »",
+            "Pour que le raisonnement soit clair, on relie les phrases avec des connecteurs logiques : « en effet », « c’est pourquoi », « afin de », « dans la mesure où ». Une demande bien argumentée ne se contente pas de dire « j’en ai besoin » : elle explique pourquoi et pour quand."
+          ],
+          "methode": {
+            "titre": "Rédiger une lettre de demande",
+            "etapes": [
+              "Rédiger l’en-tête : expéditeur, lieu et date, destinataire, objet, appel.",
+              "Écrire le premier paragraphe : se présenter et formuler la demande précise.",
+              "Écrire le deuxième paragraphe : justifier avec des faits (dates, classe, motif).",
+              "Écrire le troisième paragraphe : remercier et annoncer sa disponibilité.",
+              "Terminer par la formule de politesse, la signature et les pièces jointes."
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Le registre soutenu",
+          "contenu": [
+            "Une lettre officielle évite les tournures familières et les abréviations. On écrit « j’ai l’honneur de solliciter » ou « je me permets de vous demander » plutôt que « je veux ». On emploie le **conditionnel de politesse** (« je souhaiterais ») et des phrases complètes.",
+            "On vouvoie toujours le destinataire. On évite aussi les formules trop emphatiques ou démodées, et on reste précis : un nom, une date, un motif."
+          ]
+        },
+        {
+          "numero": "2.3",
+          "titre": "Les demandes les plus courantes",
+          "contenu": [
+            "Au collège, on écrit le plus souvent pour obtenir une **attestation** (de scolarité, d’inscription), une **autorisation** (d’absence, de sortie, de création d’un club), un **certificat**, un **stage d’observation**, une **bourse** ou un **duplicata** de bulletin. Chaque demande a son interlocuteur : le Principal pour le collège, l’Inspecteur d’académie pour l’académie, le Maire pour la commune.",
+            "Pour un stage ou une bourse, la lettre précise la durée souhaitée ou le montant concerné, les dates, la situation de la famille si elle justifie la demande, et les pièces fournies. Plus la demande est précise, plus la réponse sera rapide."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Rédiger les trois premières lignes",
+              "enonce": "Rédigez l’objet, l’appel et le début du premier paragraphe d’une demande d’attestation de scolarité adressée au Principal.",
+              "etapes": [
+                "Objet : la demande résumée sans verbe conjugué.",
+                "Appel : le titre du destinataire suivi d’une virgule.",
+                "Premier paragraphe : on se présente (classe, établissement) puis on formule la demande avec une formule soutenue."
+              ],
+              "conclusion": "Objet : demande d’attestation de scolarité. Monsieur le Principal, élève en classe de quatrième A dans votre établissement, j’ai l’honneur de solliciter la délivrance d’une attestation de scolarité pour l’année en cours."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Les formules de politesse",
+      "introduction": [
+        "La formule finale est la signature polie de la lettre. Elle suit des règles simples que l’on peut apprendre par cœur."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Reprendre l’appel dans la formule finale",
+          "contenu": [
+            "La formule de politesse **reprend toujours le titre employé dans l’appel**. Si l’on a commencé par « Madame la Directrice, », on termine par « Je vous prie d’agréer, Madame la Directrice, l’expression de mes salutations respectueuses ». La phrase est longue et complète : on ne la remplace pas par « cordialement » dans une lettre officielle."
+          ],
+          "tableau": {
+            "titre": "Formules de politesse selon le destinataire",
+            "headers": [
+              "Destinataire",
+              "Appel",
+              "Formule finale"
+            ],
+            "rows": [
+              [
+                "Le Principal",
+                "Monsieur le Principal,",
+                "Je vous prie d’agréer, Monsieur le Principal, l’expression de mes salutations respectueuses."
+              ],
+              [
+                "Le Maire",
+                "Monsieur le Maire,",
+                "Je vous prie d’agréer, Monsieur le Maire, l’expression de ma considération distinguée."
+              ],
+              [
+                "L’Inspecteur d’académie",
+                "Monsieur l’Inspecteur d’académie,",
+                "Veuillez agréer, Monsieur l’Inspecteur d’académie, l’expression de mon profond respect."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "3.2",
+          "titre": "Les erreurs les plus fréquentes",
+          "contenu": [
+            "On évite de commencer par « Je vous écris pour... » sans formule d’appel, d’oublier l’objet, de mélanger tutoiement et vouvoiement, d’écrire en abrégé (« stp », « mdr ») ou d’utiliser un ton trop familier. Il faut aussi relire l’orthographe : une demande remplie de fautes est moins bien reçue."
+          ],
+          "attention": "Méthode et pièges fréquents : ne terminez pas par « Salut » ou « amitiés » dans une lettre officielle, et n’oubliez pas de reprendre dans la formule finale le titre exact de l’appel. Vérifiez enfin que la lettre contient une seule demande clairement formulée, accompagnée de ses justifications."
+        },
+        {
+          "numero": "3.3",
+          "titre": "Relire avant d’envoyer",
+          "contenu": [
+            "Avant de remettre la lettre, on vérifie : toutes les mentions sont-elles présentes ? L’objet est-il précis ? Le destinataire est-il vouvoyé ? La demande est-elle justifiée ? L’orthographe est-elle correcte ? On recopie ensuite proprement la lettre, sans rature, et on la signe."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Rédiger un objet précis",
+      "enonce": "Rédigez la ligne « Objet : » pour chaque situation. a) Vous demandez au Principal la création d’un club scientifique. b) Vous demandez au Maire de Thiès l’autorisation d’organiser un tournoi de football. c) Vous demandez un duplicata de bulletin de notes.",
+      "corrige_etapes": [
+        "a) Objet : demande d’autorisation de création d’un club scientifique.",
+        "b) Objet : demande d’autorisation d’organiser un tournoi de football.",
+        "c) Objet : demande de duplicata de bulletin de notes. Chaque objet est une expression nominale précise, sans verbe conjugué ni formule de politesse."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Corriger une formule de politesse",
+      "enonce": "Corrigez cette fin de lettre adressée au maire : « Salut Monsieur le Maire, je vous prie d’agréer mes amitiés. » Expliquez les erreurs.",
+      "corrige_etapes": [
+        "Version corrigée : « Je vous prie d’agréer, Monsieur le Maire, l’expression de ma considération distinguée. »",
+        "Erreur 1 : « Salut » est familier, il n’a pas sa place dans une lettre officielle.",
+        "Erreur 2 : « mes amitiés » est un sentiment personnel inadapté à une autorité ; on emploie « l’expression de ma considération » ou « de mon profond respect »."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Remplacer les expressions familières",
+      "enonce": "Réécrivez en registre soutenu : a) « Je veux une autorisation. » b) « Donnez-moi une réponse vite. » c) « Je peux venir vous voir quand vous voulez. »",
+      "corrige_etapes": [
+        "a) « J’ai l’honneur de solliciter une autorisation. »",
+        "b) « Je vous serais reconnaissant de bien vouloir me communiquer votre réponse dans les meilleurs délais. »",
+        "c) « Je reste à votre disposition pour toute rencontre qu’il vous conviendrait de fixer. »"
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Repérer les erreurs d’une lettre",
+      "enonce": "Voici le début d’une lettre : « Cher Principal, je vous écris parce que je voudrais une attestation. Salut. Cheikh. » Relevez cinq erreurs et proposez une correction pour chacune.",
+      "corrige_etapes": [
+        "1) Il manque l’en-tête : expéditeur, lieu et date, destinataire. 2) Il manque l’objet.",
+        "3) « Cher Principal » est trop familier : « Monsieur le Principal, ». 4) La demande n’est pas justifiée : il faut préciser la classe et le motif.",
+        "5) La fin « Salut. » doit être remplacée par une formule de politesse complète qui reprend l’appel, suivie de la signature avec prénom et nom."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Écrire le deuxième paragraphe",
+      "enonce": "Une élève de Kaolack demande une attestation de scolarité pour un dossier de bourse qui doit être déposé avant le 30 novembre. Rédigez le deuxième paragraphe de sa lettre (justification et précisions) en trois phrases.",
+      "corrige_etapes": [
+        "Proposition : « Cette attestation m’est nécessaire pour compléter mon dossier de demande de bourse, qui doit être déposé avant le 30 novembre. Je suis régulièrement inscrite dans votre établissement depuis la rentrée d’octobre. Je joins une copie de mon bulletin du premier trimestre afin de faciliter l’établissement du document. »",
+        "Le paragraphe donne le motif (la bourse), une date limite précise (30 novembre), des faits vérifiables (inscription depuis octobre) et mentionne la pièce jointe.",
+        "Le registre est soutenu et le ton reste neutre : pas de familiarité, pas de supplication."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Rédiger une lettre complète",
+      "enonce": "Sujet : élève de quatrième B au collège de Louga, vous souhaitez obtenir l’autorisation de créer un club de lecture. Rédigez la lettre au Principal. Elle doit comporter : l’en-tête complet (expéditeur, lieu et date, destinataire, objet), la formule d’appel, trois paragraphes, la formule de politesse, la signature et une pièce jointe (la liste des élèves intéressés).",
+      "corrige_etapes": [
+        "En-tête attendu : « Cheikh Fall, élève de 4ème B, collège de Louga » en haut à gauche ; « Louga, le 3 novembre 2026 » en haut à droite ; « Monsieur le Principal du collège de Louga » ; « Objet : demande d’autorisation de création d’un club de lecture ». Appel : « Monsieur le Principal, ».",
+        "Corps : paragraphe 1, présentation et demande (« j’ai l’honneur de solliciter l’autorisation de créer un club de lecture ») ; paragraphe 2, justification (goût pour la lecture, vingt élèves volontaires, séances d’une heure le mercredi, animation par un professeur de français) ; paragraphe 3, remerciement et disponibilité.",
+        "Fin : « Je vous prie d’agréer, Monsieur le Principal, l’expression de mes salutations respectueuses. », signature, puis « PJ : liste des élèves intéressés ». La lettre est complète si les onze éléments de la disposition sont présents et le registre soutenu."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "À quoi sert la mention « Objet : » ?",
+      "options": [
+        "à saluer le lecteur",
+        "à résumer le motif de la lettre",
+        "à indiquer la signature",
+        "à remplacer la date"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’objet donne le sujet en quelques mots."
+    },
+    {
+      "question": "Où place-t-on l’expéditeur ?",
+      "options": [
+        "en haut à gauche",
+        "en bas à droite",
+        "au milieu",
+        "à la fin"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’expéditeur se place en haut à gauche."
+    },
+    {
+      "question": "Le lieu et la date se placent :",
+      "options": [
+        "en haut à droite",
+        "en bas à gauche",
+        "après la signature",
+        "dans l’objet"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils figurent en haut à droite."
+    },
+    {
+      "question": "Si l’appel est « Madame la Directrice, », la formule finale contient :",
+      "options": [
+        "« Madame la Directrice »",
+        "« Cher ami »",
+        "« Salut »",
+        "aucun titre"
+      ],
+      "correctIndex": 0,
+      "explanation": "On reprend le titre de l’appel."
+    },
+    {
+      "question": "Quelle formule est la plus adaptée à une demande ?",
+      "options": [
+        "Je veux",
+        "J’ai l’honneur de solliciter",
+        "Donnez-moi",
+        "Je réclame"
+      ],
+      "correctIndex": 1,
+      "explanation": "Formule consacrée et polie."
+    },
+    {
+      "question": "Combien de paragraphes compte le corps d’une lettre de demande de collège ?",
+      "options": [
+        "un seul",
+        "trois",
+        "dix",
+        "aucun"
+      ],
+      "correctIndex": 1,
+      "explanation": "Demande, justification, remerciement."
+    },
+    {
+      "question": "« PJ » signifie :",
+      "options": [
+        "pièce jointe",
+        "première jeunesse",
+        "police judiciaire",
+        "petit jeu"
+      ],
+      "correctIndex": 0,
+      "explanation": "PJ désigne les documents joints."
+    },
+    {
+      "question": "Dans une lettre officielle, on emploie :",
+      "options": [
+        "le tutoiement",
+        "le vouvoiement",
+        "les abréviations de SMS",
+        "des émoticônes"
+      ],
+      "correctIndex": 1,
+      "explanation": "On vouvoie le destinataire."
+    },
+    {
+      "question": "Un objet correct est :",
+      "options": [
+        "Je vous écris pour demander quelque chose",
+        "Demande d’attestation de scolarité",
+        "Coucou",
+        "Svp"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’objet est un groupe nominal précis."
+    },
+    {
+      "question": "Le troisième paragraphe sert à :",
+      "options": [
+        "remercier et annoncer sa disponibilité",
+        "décrire un paysage",
+        "raconter une blague",
+        "faire un reproche"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il conclut poliment."
+    },
+    {
+      "question": "La signature comprend :",
+      "options": [
+        "le prénom et le nom",
+        "un surnom",
+        "un dessin",
+        "rien"
+      ],
+      "correctIndex": 0,
+      "explanation": "On signe de son prénom et de son nom."
+    }
+  ],
+  "fiche_memo": [
+    "Mentions : expéditeur, lieu et date, destinataire, objet, appel, trois paragraphes, politesse, signature, pièces jointes.",
+    "Objet : groupe nominal précis, sans verbe conjugué.",
+    "Corps : demande, justification, remerciement et disponibilité.",
+    "Registre soutenu et vouvoiement : « j’ai l’honneur de solliciter », « je vous serais reconnaissant ».",
+    "La formule de politesse reprend exactement le titre de l’appel.",
+    "Relire : mentions complètes, orthographe, demande unique et justifiée."
+  ],
+  "lexique": [
+    {
+      "terme": "Expéditeur",
+      "definition": "Personne qui écrit et envoie la lettre."
+    },
+    {
+      "terme": "Destinataire",
+      "definition": "Personne à qui la lettre est adressée."
+    },
+    {
+      "terme": "Objet",
+      "definition": "Mention brève qui indique le motif de la lettre."
+    },
+    {
+      "terme": "Formule d’appel",
+      "definition": "Titre par lequel on s’adresse au destinataire au début de la lettre."
+    },
+    {
+      "terme": "Registre soutenu",
+      "definition": "Niveau de langue soigné, utilisé pour s’adresser à une autorité."
+    },
+    {
+      "terme": "Attestation",
+      "definition": "Document officiel qui certifie un fait, par exemple la scolarité."
+    },
+    {
+      "terme": "Pièce jointe",
+      "definition": "Document que l’on joint à la lettre pour appuyer la demande."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que l’objet d’une lettre ?",
+      "back": "Une mention brève, sans verbe conjugué, qui résume le motif de la lettre."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Où place-t-on l’expéditeur, la date et le destinataire ?",
+      "back": "Expéditeur en haut à gauche, lieu et date en haut à droite, destinataire sous la date."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Que contiennent les trois paragraphes ?",
+      "back": "La demande, les justifications, puis le remerciement et la disponibilité."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Comment réussir la formule de politesse ?",
+      "back": "Elle reprend exactement le titre de la formule d’appel."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Quel registre utiliser ?",
+      "back": "Le registre soutenu, avec le vouvoiement."
+    },
+    {
+      "tag": "Définition",
+      "front": "Que signifie PJ ?",
+      "back": "Pièce jointe : document annexé à la lettre."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Expression écrite",
+  "resume_court": "La lettre administrative en classe de quatrième : mentions obligatoires (expéditeur, lieu et date, destinataire, objet, appel), corps de la lettre en trois paragraphes, registre soutenu, formules de politesse qui reprennent l’appel, signature et pièces jointes.",
+  "schemas": [
+    {
+      "id": "4e-fr-06-disposition",
+      "titre": "Disposition d’une lettre administrative",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 340\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Disposition d'une lettre administrative : expéditeur en haut à gauche, lieu et date à droite, destinataire, objet, appel, trois paragraphes, formule de politesse, signature et pièces jointes\" style=\"max-width:100%;height:auto;background:#FFFFFF\">\n  <rect width=\"720\" height=\"340\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">Disposition d’une lettre administrative</text>\n  <rect x=\"40\" y=\"34\" width=\"330\" height=\"296\" rx=\"6\" fill=\"#F8FAFC\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"52\" y=\"46\" width=\"120\" height=\"30\" rx=\"4\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"46\" width=\"128\" height=\"18\" rx=\"4\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"72\" width=\"128\" height=\"30\" rx=\"4\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <rect x=\"52\" y=\"112\" width=\"170\" height=\"16\" rx=\"4\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <rect x=\"52\" y=\"136\" width=\"90\" height=\"14\" rx=\"4\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <rect x=\"62\" y=\"160\" width=\"298\" height=\"30\" rx=\"4\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n  <rect x=\"62\" y=\"196\" width=\"298\" height=\"30\" rx=\"4\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n  <rect x=\"62\" y=\"232\" width=\"298\" height=\"24\" rx=\"4\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n  <rect x=\"52\" y=\"264\" width=\"170\" height=\"16\" rx=\"4\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <rect x=\"250\" y=\"286\" width=\"110\" height=\"18\" rx=\"4\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <rect x=\"52\" y=\"308\" width=\"110\" height=\"14\" rx=\"4\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\" text-anchor=\"middle\">\n    <text x=\"112\" y=\"65\">1</text><text x=\"296\" y=\"59\">2</text><text x=\"296\" y=\"91\">3</text><text x=\"137\" y=\"124\">4</text><text x=\"97\" y=\"147\">5</text>\n    <text x=\"211\" y=\"179\">6</text><text x=\"211\" y=\"215\">7</text><text x=\"211\" y=\"249\">8</text><text x=\"137\" y=\"276\">9</text><text x=\"305\" y=\"299\">10</text><text x=\"107\" y=\"319\">11</text>\n  </g>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">\n    <text x=\"400\" y=\"52\" font-weight=\"700\">1. Expéditeur : nom, classe, adresse (en haut à gauche)</text>\n    <text x=\"400\" y=\"72\" font-weight=\"700\">2. Lieu et date (en haut à droite)</text>\n    <text x=\"400\" y=\"92\" font-weight=\"700\">3. Destinataire : fonction et adresse</text>\n    <text x=\"400\" y=\"112\" font-weight=\"700\">4. Objet : le motif en quelques mots</text>\n    <text x=\"400\" y=\"132\" font-weight=\"700\">5. Formule d’appel : Monsieur le Principal,</text>\n    <text x=\"400\" y=\"152\" font-weight=\"700\">6. Paragraphe 1 : la demande</text>\n    <text x=\"400\" y=\"172\" font-weight=\"700\">7. Paragraphe 2 : les justifications</text>\n    <text x=\"400\" y=\"192\" font-weight=\"700\">8. Paragraphe 3 : remerciement, disponibilité</text>\n    <text x=\"400\" y=\"212\" font-weight=\"700\">9. Formule de politesse (reprend l’appel)</text>\n    <text x=\"400\" y=\"232\" font-weight=\"700\">10. Signature : prénom et nom</text>\n    <text x=\"400\" y=\"252\" font-weight=\"700\">11. Pièces jointes (PJ), si besoin</text>\n    <text x=\"400\" y=\"288\" fill=\"#E85D3F\" font-weight=\"700\">Les cases orange sont les mentions que l’on</text>\n    <text x=\"400\" y=\"306\" fill=\"#E85D3F\" font-weight=\"700\">oublie le plus souvent : objet et politesse.</text>\n  </g>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "L’expéditeur est en haut à gauche, le lieu et la date en haut à droite, puis le destinataire."
+        },
+        {
+          "num": 2,
+          "label": "L’objet et l’appel ouvrent la lettre ; le corps se compose de trois paragraphes."
+        },
+        {
+          "num": 3,
+          "label": "La formule de politesse reprend l’appel, puis viennent la signature et les pièces jointes."
+        }
+      ]
+    }
+  ]
+}

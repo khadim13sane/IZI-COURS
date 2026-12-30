@@ -49232,6 +49232,2130 @@ export const GENERATED_CHAPTERS_RAW = [
     ]
   },
   {
+    "id": "4eme-fr-05-recit-enrichi",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "francais",
+    "numero_chapitre": 5,
+    "titre_chapitre": "Le récit enrichi : raconter, décrire, faire parler",
+    "duree_heures": 8,
+    "objectifs_pedagogiques": [
+      "Intégrer une description et un dialogue au cœur d’un récit sans casser le rythme.",
+      "Exprimer les perceptions et les sentiments d’un personnage.",
+      "Employer à bon escient le passé simple, l’imparfait et le plus-que-parfait.",
+      "Ponctuer correctement un dialogue et choisir des verbes de parole précis."
+    ],
+    "prerequis": [
+      "La ponctuation du dialogue (tirets, guillemets, deux-points).",
+      "L’organisation d’une description (du plus général au plus précis).",
+      "La conjugaison du passé simple et de l’imparfait."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel temps sert surtout à décrire dans un récit au passé ?",
+        "options": [
+          "le passé simple",
+          "l’imparfait",
+          "le futur",
+          "l’impératif"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’imparfait installe les décors et les situations durables."
+      },
+      {
+        "question": "Dans un dialogue, une nouvelle réplique commence :",
+        "options": [
+          "sur la même ligne",
+          "à la ligne, avec un tiret ou des guillemets",
+          "sans ponctuation",
+          "en majuscules"
+        ],
+        "correctIndex": 1,
+        "explanation": "Chaque changement de locuteur se fait à la ligne."
+      },
+      {
+        "question": "« Il avait fermé la porte » exprime :",
+        "options": [
+          "une action antérieure à une autre",
+          "un ordre",
+          "un futur",
+          "une description du présent"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le plus-que-parfait marque l’antériorité."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Trois écritures dans un même récit",
+        "introduction": [
+          "Quand une conteuse raconte une histoire à Fatick le soir, elle ne fait pas que raconter : elle décrit le décor, imite la voix des personnages et laisse sa voix monter ou descendre. Un récit écrit fait de même en mêlant trois formes d’écriture : la narration, la description et le dialogue."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "La narration : faire avancer l’action",
+            "contenu": [
+              "La **narration** raconte les événements dans l’ordre où ils font avancer l’histoire. Elle utilise surtout le **passé simple** pour les actions principales, brèves et successives (« Il ouvrit, entra, s’arrêta »). Elle s’appuie sur des connecteurs de temps (soudain, aussitôt, quelques instants plus tard) qui rythment l’enchaînement.",
+              "Le rythme dépend de la longueur des phrases : une suite de phrases courtes accélère l’action (« Il courut. Il glissa. Il tomba. »), alors qu’une phrase longue, avec des propositions enchaînées, ralentit et laisse place à l’émotion. Le narrateur choisit ce qu’il résume et ce qu’il développe : un trajet de plusieurs heures peut tenir en une phrase, un instant décisif en un paragraphe."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "La description : faire voir et ressentir",
+            "contenu": [
+              "La **description** arrête l’action un instant pour montrer un lieu, un objet ou un personnage. Elle emploie l’**imparfait**, qui exprime ce qui dure, et fait appel aux cinq sens : la vue (couleurs, formes), l’ouïe (bruits), l’odorat, le toucher, parfois le goût. Elle va du général au particulier, ou suit le regard du personnage.",
+              "Une bonne description n’est jamais gratuite : elle prépare l’action (un ciel noir annonce l’orage), révèle un caractère (une chambre en désordre) ou installe une émotion."
+            ]
+          },
+          {
+            "numero": "1.3",
+            "titre": "Le dialogue : donner la parole aux personnages",
+            "contenu": [
+              "Le **dialogue** rapporte les paroles au style direct. On saute une ligne à chaque changement de locuteur, on place un tiret ou des guillemets, et on introduit les répliques par un verbe de parole (dit, demanda, murmura, s’écria). Les verbes précis montrent le ton et l’émotion : « chuchota » n’est pas « hurla ».",
+              "Un dialogue réussi est court, naturel et utile : il révèle le caractère des personnages ou fait avancer l’action, au lieu de répéter ce que la narration a déjà dit."
+            ],
+            "tableau": {
+              "titre": "Choisir le bon temps selon la forme d’écriture",
+              "headers": [
+                "Écriture",
+                "Temps dominant",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Narration",
+                  "Passé simple",
+                  "Awa poussa la porte et entra."
+                ],
+                [
+                  "Description",
+                  "Imparfait",
+                  "La pièce sentait la poussière ; une lampe vacillait."
+                ],
+                [
+                  "Antériorité",
+                  "Plus-que-parfait",
+                  "Elle avait oublié de fermer la fenêtre."
+                ],
+                [
+                  "Dialogue",
+                  "Présent, futur, passé composé",
+                  "— Tu viens demain ? demanda-t-elle."
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "4e-fr-05-trois-ecritures"
+        ]
+      },
+      {
+        "titre": "Les temps, les transitions et les sentiments",
+        "introduction": [
+          "La cohérence d’un récit se joue dans les détails : le bon temps au bon moment, une transition naturelle d’une écriture à l’autre, un sentiment montré plutôt qu’annoncé."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Passé simple, imparfait et plus-que-parfait",
+            "contenu": [
+              "Le **passé simple** exprime les actions de premier plan, l’**imparfait** les actions de second plan (description, habitude, durée) et le **plus-que-parfait** ce qui s’est produit avant le moment raconté : « Quand Ibrahima arriva au marché de Kaolack, les marchandes avaient déjà installé leurs étals. »",
+              "Le plus-que-parfait sert à expliquer un événement : « Il était furieux : on lui avait volé son vélo. » Sans lui, on raconterait les faits dans le désordre."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Choisir le temps adapté",
+                "enonce": "Complétez : « Quand il ouvrit son sac, il comprit qu’il (oublier) ses clés chez lui. »",
+                "etapes": [
+                  "On repère deux actions passées : « il ouvrit son sac » et « il comprit » (premier plan, passé simple).",
+                  "L’oubli est antérieur à ces deux actions : il a eu lieu avant que le sac ne soit ouvert.",
+                  "L’antériorité se marque au plus-que-parfait : « avait oublié »."
+                ],
+                "conclusion": "« Quand il ouvrit son sac, il comprit qu’il avait oublié ses clés chez lui. »"
+              }
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Les transitions entre narration, description et dialogue",
+            "contenu": [
+              "Pour passer à la description sans rupture, on emploie un **verbe de perception** : « Il aperçut au bout du chemin une case aux murs de terre. » Le regard du personnage justifie ce que l’on décrit. Pour passer au dialogue, on introduit la parole par une action ou un sentiment : « Elle se tourna vers lui, hésita, puis murmura : ... »",
+              "Les connecteurs de temps (d’abord, puis, quelques minutes plus tard, soudain) et de lieu (au fond, à gauche, de l’autre côté) guident le lecteur et évitent les « trous » dans le récit."
+            ]
+          },
+          {
+            "numero": "2.3",
+            "titre": "Montrer les sentiments",
+            "contenu": [
+              "Un personnage ne dit pas toujours « j’ai peur ». L’auteur montre la peur par le corps (mains moites, souffle court), par les gestes (il recule), par les comparaisons (froid comme la pierre) et par le rythme des phrases, courtes quand l’émotion monte. On évite les étiquettes (« il était triste ») au profit de détails précis."
+            ],
+            "attention": "Méthode et pièges fréquents : ne mélangez pas passé simple et présent dans la narration. Un récit au passé garde le passé simple et l’imparfait ; seul le dialogue change de temps. Évitez aussi les descriptions interminables qui arrêtent l’action : deux ou trois phrases bien choisies valent mieux qu’un inventaire."
+          }
+        ]
+      },
+      {
+        "titre": "Construire un récit complet",
+        "introduction": [
+          "Une rédaction de quatrième demande de raconter une histoire complète en une page environ. Une démarche en trois temps évite les maladresses : planifier, rédiger, relire."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Planifier le récit",
+            "contenu": [
+              "On commence par noter le schéma narratif : situation initiale, élément perturbateur, péripéties, dénouement, situation finale. On décide ensuite où placer la description (un lieu clé, un personnage) et quel dialogue révélera une émotion ou une décision. Un plan de cinq lignes suffit.",
+              "Il faut aussi choisir le **point de vue** : un récit à la première personne (« je ») rend les sentiments plus proches, un récit à la troisième personne permet de suivre plusieurs personnages. Une fois choisi, on le garde du début à la fin, sans passer de « je » à « il » dans le même récit."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Mettre la description au service de l’action",
+            "contenu": [
+              "Un bon récit utilise la description pour **annoncer** (le ciel s’assombrit avant la bagarre), **expliquer** (la maison délabrée dit la pauvreté du héros) ou **retarder** (on décrit longuement la porte avant de l’ouvrir, pour faire monter le suspense). Quand on place une description, on se demande toujours : qu’apprend-elle au lecteur ?"
+            ]
+          },
+          {
+            "numero": "3.3",
+            "titre": "Relire et corriger",
+            "contenu": [
+              "La relecture suit une liste de contrôle : les temps sont-ils cohérents ? Les dialogues sont-ils bien ponctués ? Chaque description est-elle utile ? Les connecteurs relient-ils bien les parties ? Y a-t-il des répétitions de mots à remplacer ? On corrige enfin l’orthographe, en particulier les accords du participe passé avec avoir et être."
+            ],
+            "methode": {
+              "titre": "Rédiger un récit enrichi en cinq étapes",
+              "etapes": [
+                "Noter le schéma narratif en cinq lignes.",
+                "Choisir le lieu ou le personnage à décrire et le moment du dialogue.",
+                "Rédiger en gardant le passé simple pour les actions et l’imparfait pour les décors.",
+                "Relier les parties avec des verbes de perception et des connecteurs de temps.",
+                "Relire en vérifiant les temps, la ponctuation du dialogue et l’orthographe."
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Insérer une pause descriptive",
+        "enonce": "Enrichissez la phrase « Awa entra dans la vieille bibliothèque » en ajoutant deux phrases de description à l’imparfait qui font appel à la vue et à l’odorat. Utilisez un verbe de perception pour faire la transition.",
+        "corrige_etapes": [
+          "Proposition : « Awa entra dans la vieille bibliothèque. Elle aperçut de hautes étagères poussiéreuses qui montaient jusqu’au plafond, et une odeur de papier ancien flottait dans la pénombre. »",
+          "Le verbe de perception « aperçut » introduit la description par le regard du personnage ; « montaient » et « flottait » sont à l’imparfait.",
+          "La vue est représentée par « étagères poussiéreuses » et l’odorat par « odeur de papier ancien »."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Antériorité au plus-que-parfait",
+        "enonce": "Complétez avec le verbe entre parenthèses au temps qui convient. a) Quand Ibrahima arriva à Thiès, le train (partir) déjà. b) Elle pleurait parce qu’on (voler) son téléphone. c) Il (prendre) sa décision avant que le jour ne se lève.",
+        "corrige_etapes": [
+          "a) « était déjà parti » : le départ du train est antérieur à l’arrivée d’Ibrahima, donc plus-que-parfait (avec l’auxiliaire être, « partir » étant un verbe de mouvement).",
+          "b) « avait volé » : le vol précède les pleurs, donc plus-que-parfait.",
+          "c) « avait pris » : la décision est antérieure au lever du jour, donc plus-que-parfait."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Ponctuer un dialogue",
+        "enonce": "Mettez en forme ce dialogue avec la ponctuation correcte : Moussa demanda à sa sœur si elle avait fini ses devoirs. Elle répondit qu’il lui restait un exercice de maths. Il proposa de l’aider. Elle accepta en souriant.",
+        "corrige_etapes": [
+          "Proposition : Moussa demanda : — As-tu fini tes devoirs ? / — Il me reste un exercice de maths, répondit-elle. / — Je peux t’aider, proposa-t-il. / — Avec plaisir ! dit-elle en souriant.",
+          "On a transformé le discours rapporté en style direct, avec un tiret par réplique et un retour à la ligne à chaque changement de locuteur.",
+          "Les incises (« répondit-elle », « proposa-t-il », « dit-elle ») sont séparées de la réplique par une virgule et ne prennent pas de majuscule."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Remplacer les étiquettes de sentiments",
+        "enonce": "Réécrivez chaque phrase en montrant le sentiment par le corps ou les gestes, sans nommer l’émotion. a) « Mariama avait peur. » b) « Cheikh était très en colère. » c) « Khady était heureuse. »",
+        "corrige_etapes": [
+          "a) « Mariama recula d’un pas, les mains moites, et son souffle devint court. »",
+          "b) « Cheikh serra les poings, la mâchoire tendue, et claqua la porte sans un mot. »",
+          "c) « Khady rit aux éclats, serra son cahier contre elle et se mit à danser dans la cour. »"
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Raccorder narration et dialogue",
+        "enonce": "Rédigez en quatre ou cinq lignes un passage mêlant une action, un sentiment et une réplique : un élève de Louga attend les résultats du BFEM devant le tableau d’affichage. Utilisez le passé simple, l’imparfait et un verbe de parole précis.",
+        "corrige_etapes": [
+          "Proposition : « Devant le tableau d’affichage, la foule se pressait. Le cœur battant, Ousmane se fraya un passage et chercha son nom. Ses mains tremblaient. Soudain, il le trouva et poussa un cri : — Admis ! Je suis admis ! »",
+          "Vérification des temps : « se pressait », « tremblaient » à l’imparfait (décor, durée) ; « se fraya », « chercha », « trouva », « poussa » au passé simple (actions).",
+          "Le sentiment est montré par le corps (« le cœur battant », « mains tremblaient »), la réplique est introduite par un verbe d’action et ponctuée correctement."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Écrire un récit avec description et dialogue",
+        "enonce": "Sujet d’écriture : un soir, vous rentrez au village à Ziguinchor quand vous découvrez devant votre case un objet inattendu. Racontez la suite en une vingtaine de lignes. Votre récit doit comporter : 1) une description de l’objet ou du lieu (vue et odorat) ; 2) un dialogue d’au moins quatre répliques ; 3) un retour en arrière au plus-que-parfait ; 4) l’expression d’un sentiment par le corps.",
+        "corrige_etapes": [
+          "Plan attendu : situation initiale (le retour au village à la tombée de la nuit), élément perturbateur (la découverte de l’objet), péripéties (le héros s’en approche, interroge un voisin), dénouement (l’origine de l’objet est révélée).",
+          "Indices de réussite : une description à l’imparfait introduite par un verbe de perception (« j’aperçus ») ; un plus-que-parfait pour expliquer ce qui s’était passé avant (« ma mère avait laissé... ») ; un dialogue ponctué avec tirets et verbes de parole variés ; un sentiment montré par le corps (« mes mains tremblaient »).",
+          "Contrôle final : passé simple pour les actions de premier plan, imparfait pour les décors, plus-que-parfait pour l’antériorité, orthographe et accords relus. Un récit qui respecte ces quatre consignes et reste cohérent est complet."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quel temps exprime une action antérieure à une autre au passé ?",
+        "options": [
+          "le futur simple",
+          "le plus-que-parfait",
+          "le présent",
+          "l’impératif"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le plus-que-parfait marque l’antériorité."
+      },
+      {
+        "question": "Pour décrire un décor, on emploie surtout :",
+        "options": [
+          "le passé simple",
+          "l’imparfait",
+          "le futur",
+          "le conditionnel"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’imparfait exprime ce qui dure et installe le décor."
+      },
+      {
+        "question": "Un verbe de perception sert à :",
+        "options": [
+          "conclure le récit",
+          "passer naturellement à une description",
+          "poser une question",
+          "supprimer le dialogue"
+        ],
+        "correctIndex": 1,
+        "explanation": "Il justifie la description par le regard du personnage."
+      },
+      {
+        "question": "Dans un dialogue, on change de ligne :",
+        "options": [
+          "à chaque changement de locuteur",
+          "jamais",
+          "à chaque virgule",
+          "à la fin du chapitre uniquement"
+        ],
+        "correctIndex": 0,
+        "explanation": "Chaque locuteur a sa ligne."
+      },
+      {
+        "question": "Quel verbe de parole traduit un ton très bas ?",
+        "options": [
+          "hurla",
+          "chuchota",
+          "rugit",
+          "tonna"
+        ],
+        "correctIndex": 1,
+        "explanation": "Chuchoter, c’est parler à voix très basse."
+      },
+      {
+        "question": "Une description utile doit :",
+        "options": [
+          "arrêter l’action pour longtemps",
+          "servir le récit (annoncer, expliquer, retarder)",
+          "répéter la narration",
+          "remplacer le dialogue"
+        ],
+        "correctIndex": 1,
+        "explanation": "Chaque description a un rôle dans l’histoire."
+      },
+      {
+        "question": "« Il était en colère : on lui avait volé son vélo. » Le plus-que-parfait explique :",
+        "options": [
+          "un événement antérieur",
+          "un événement futur",
+          "une habitude",
+          "un ordre"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le vol précède la colère."
+      },
+      {
+        "question": "Pour montrer la peur sans la nommer, on écrit :",
+        "options": [
+          "« Il avait peur. »",
+          "« Ses mains devinrent moites et il recula. »",
+          "« La peur est mauvaise. »",
+          "« Il dormait. »"
+        ],
+        "correctIndex": 1,
+        "explanation": "On montre l’émotion par le corps et les gestes."
+      },
+      {
+        "question": "Dans la narration d’un récit au passé, on évite :",
+        "options": [
+          "le passé simple",
+          "l’imparfait",
+          "le présent mêlé au passé simple",
+          "le plus-que-parfait"
+        ],
+        "correctIndex": 2,
+        "explanation": "Le présent ne se mélange pas au passé dans la narration."
+      },
+      {
+        "question": "Un connecteur de temps est :",
+        "options": [
+          "soudain",
+          "car",
+          "mais",
+          "donc"
+        ],
+        "correctIndex": 0,
+        "explanation": "Soudain indique un moment de l’action."
+      },
+      {
+        "question": "La liste de contrôle de relecture vérifie notamment :",
+        "options": [
+          "la cohérence des temps et la ponctuation du dialogue",
+          "le nombre de pages du cahier",
+          "la couleur du stylo",
+          "le titre du livre lu"
+        ],
+        "correctIndex": 0,
+        "explanation": "On relit temps, dialogues, répétitions et orthographe."
+      }
+    ],
+    "fiche_memo": [
+      "Un récit enrichi alterne narration, description et dialogue.",
+      "Passé simple pour les actions principales, imparfait pour les décors et la durée, plus-que-parfait pour l’antériorité.",
+      "La transition se fait par un verbe de perception ou un connecteur de temps ou de lieu.",
+      "Dialogue : un tiret ou des guillemets, un retour à la ligne par locuteur, des verbes de parole précis.",
+      "On montre un sentiment par le corps et les gestes plutôt que de le nommer.",
+      "Relire : temps, ponctuation du dialogue, utilité de chaque description, orthographe."
+    ],
+    "lexique": [
+      {
+        "terme": "Narration",
+        "definition": "Partie du récit qui raconte les actions et fait avancer l’histoire."
+      },
+      {
+        "terme": "Description",
+        "definition": "Passage qui montre un lieu, un objet ou un personnage."
+      },
+      {
+        "terme": "Dialogue",
+        "definition": "Échange de paroles rapportées au style direct."
+      },
+      {
+        "terme": "Pause descriptive",
+        "definition": "Moment où l’action s’arrête brièvement pour décrire."
+      },
+      {
+        "terme": "Plus-que-parfait",
+        "definition": "Temps composé de l’imparfait de l’auxiliaire et du participe passé ; il exprime l’antériorité."
+      },
+      {
+        "terme": "Verbe de parole",
+        "definition": "Verbe qui introduit une réplique : dire, demander, murmurer."
+      },
+      {
+        "terme": "Connecteur de temps",
+        "definition": "Mot qui situe les actions dans le temps : soudain, puis, ensuite."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Quels sont les trois éléments d’un récit enrichi ?",
+        "back": "La narration, la description et le dialogue."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Quel temps pour les actions principales ?",
+        "back": "Le passé simple."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Quel temps pour décrire un décor ?",
+        "back": "L’imparfait."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Quel temps pour une action antérieure ?",
+        "back": "Le plus-que-parfait (avait + participe passé, était + participe passé)."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment passer de la narration à la description ?",
+        "back": "Avec un verbe de perception (apercevoir, entendre) ou un connecteur de lieu."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment montrer un sentiment ?",
+        "back": "Par le corps, les gestes et le rythme des phrases, sans nommer l’émotion."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Expression écrite",
+    "resume_court": "Le récit enrichi en classe de quatrième : alterner narration, description et dialogue, mettre la description au service de l’action, exprimer sensations et sentiments, assurer la cohérence des temps (passé simple, imparfait, plus-que-parfait) et soigner les transitions.",
+    "schemas": [
+      {
+        "id": "4e-fr-05-trois-ecritures",
+        "titre": "Narration, description et dialogue dans un récit enrichi",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Frise d'un récit enrichi : narration, description, dialogue alternés et retour en arrière au plus-que-parfait\" style=\"max-width:100%;height:auto;background:#FFFFFF\">\n  <defs><marker id=\"af5\" markerWidth=\"10\" markerHeight=\"8\" refX=\"9\" refY=\"4\" orient=\"auto\"><polygon points=\"0,0 10,4 0,8\" fill=\"#0F172A\"/></marker></defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">Un récit enrichi alterne trois écritures</text>\n  <rect x=\"40\" y=\"70\" width=\"110\" height=\"60\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <rect x=\"150\" y=\"70\" width=\"110\" height=\"60\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <rect x=\"260\" y=\"70\" width=\"110\" height=\"60\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <rect x=\"370\" y=\"70\" width=\"110\" height=\"60\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <rect x=\"480\" y=\"70\" width=\"110\" height=\"60\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <rect x=\"590\" y=\"70\" width=\"90\" height=\"60\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0F172A\" text-anchor=\"middle\">\n    <text x=\"95\" y=\"96\">Narration</text><text x=\"95\" y=\"114\" font-weight=\"400\" font-size=\"11\">passé simple</text>\n    <text x=\"205\" y=\"96\">Description</text><text x=\"205\" y=\"114\" font-weight=\"400\" font-size=\"11\">imparfait</text>\n    <text x=\"315\" y=\"96\">Narration</text><text x=\"315\" y=\"114\" font-weight=\"400\" font-size=\"11\">passé simple</text>\n    <text x=\"425\" y=\"96\">Dialogue</text><text x=\"425\" y=\"114\" font-weight=\"400\" font-size=\"11\">présent, tirets</text>\n    <text x=\"535\" y=\"96\">Narration</text><text x=\"535\" y=\"114\" font-weight=\"400\" font-size=\"11\">passé simple</text>\n    <text x=\"635\" y=\"96\">Dialogue</text><text x=\"635\" y=\"114\" font-weight=\"400\" font-size=\"11\">réplique</text>\n  </g>\n  <path d=\"M 315 140 C 315 200, 205 200, 205 144\" fill=\"none\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#af5)\" stroke-dasharray=\"6 4\"/>\n  <text x=\"260\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">plus-que-parfait : ce qui s’est passé avant</text>\n  <line x1=\"40\" y1=\"250\" x2=\"680\" y2=\"250\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#af5)\"/>\n  <text x=\"680\" y=\"272\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">déroulement du récit</text>\n  <text x=\"40\" y=\"292\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">Les trois types s’enchaînent par des verbes de perception et des connecteurs de temps.</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "La narration fait avancer l’action au passé simple."
+          },
+          {
+            "num": 2,
+            "label": "La description et le dialogue s’insèrent entre les actions, à l’imparfait pour l’une et dans un autre temps pour l’autre."
+          },
+          {
+            "num": 3,
+            "label": "Le plus-que-parfait ramène en arrière pour expliquer ce qui s’est passé avant."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-fr-06-lettre-administrative",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "francais",
+    "numero_chapitre": 6,
+    "titre_chapitre": "La lettre de demande et la lettre administrative",
+    "duree_heures": 6,
+    "objectifs_pedagogiques": [
+      "Disposer correctement toutes les mentions d’une lettre administrative.",
+      "Rédiger un objet précis et un corps de lettre en trois paragraphes.",
+      "Employer le registre soutenu et les formules de politesse adaptées au destinataire.",
+      "Rédiger une demande argumentée (attestation, autorisation, stage, bourse)."
+    ],
+    "prerequis": [
+      "La lettre de demande simple vue en cinquième.",
+      "Les niveaux de langue : familier, courant, soutenu.",
+      "La conjugaison du conditionnel de politesse et du présent."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Une lettre à une autorité s’écrit en registre :",
+        "options": [
+          "familier",
+          "soutenu",
+          "argotique",
+          "humoristique"
+        ],
+        "correctIndex": 1,
+        "explanation": "Une demande officielle s’écrit dans un langage soutenu et poli."
+      },
+      {
+        "question": "La date d’une lettre se place :",
+        "options": [
+          "en haut à droite avec le lieu",
+          "au bas à gauche",
+          "au milieu du texte",
+          "on ne la met pas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Lieu et date se placent en haut à droite."
+      },
+      {
+        "question": "Quelle formule d’appel convient pour un maire ?",
+        "options": [
+          "Salut !",
+          "Monsieur le Maire,",
+          "Cher copain,",
+          "Hey,"
+        ],
+        "correctIndex": 1,
+        "explanation": "On s’adresse à l’autorité par son titre."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les mentions de la lettre administrative",
+        "introduction": [
+          "À Dakar comme à Ziguinchor, on écrit à l’administration pour obtenir un document, une autorisation, une place. Ces lettres suivent une présentation normalisée : le destinataire, qui reçoit beaucoup de courrier, doit repérer en quelques secondes qui écrit, à qui, pour quoi."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Expéditeur, lieu, date et destinataire",
+            "contenu": [
+              "En haut à gauche, l’**expéditeur** indique son nom, sa classe ou sa fonction et son adresse. En haut à droite, on place le **lieu et la date** (« Ziguinchor, le 12 octobre 2026 »). Sous la date, à droite, le **destinataire** : sa fonction d’abord, puis le nom de l’établissement ou du service et la ville (« Monsieur le Principal du collège de Ziguinchor »).",
+              "Chaque mention a une raison d’être : l’adresse de l’expéditeur permet de répondre, la date situe la demande dans le temps (utile si un délai court), la fonction du destinataire garantit que la lettre arrive au bon service. Une lettre sans date ni adresse risque de rester sans réponse."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "L’objet et la formule d’appel",
+            "contenu": [
+              "La ligne **« Objet : »** résume la demande en quelques mots, sans verbe conjugué : « Objet : demande d’attestation de scolarité ». Elle permet de classer la lettre immédiatement. Si la lettre répond à un courrier ou concerne un dossier, on ajoute une référence (« Réf. : dossier n° 24 »).",
+              "La **formule d’appel** s’adresse à la personne par son titre, suivie d’une virgule : « Monsieur le Principal, ». On n’écrit jamais « Cher » ni le prénom dans une lettre officielle."
+            ]
+          },
+          {
+            "numero": "1.3",
+            "titre": "Les éléments de fin de lettre",
+            "contenu": [
+              "La lettre se termine par la **formule de politesse**, la **signature** (prénom et nom, sans titre) et, si l’on joint des documents, la mention **« Pièce(s) jointe(s) »** ou **« PJ »** suivie de la liste : « PJ : copie du bulletin du premier trimestre ». On laisse de l’espace au-dessus de la signature pour signer à la main."
+            ],
+            "tableau": {
+              "titre": "Les mentions d’une lettre administrative et leur emplacement",
+              "headers": [
+                "Mention",
+                "Emplacement",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Expéditeur",
+                  "En haut à gauche",
+                  "Awa Ndiaye, élève de 4ème A, Ziguinchor"
+                ],
+                [
+                  "Lieu et date",
+                  "En haut à droite",
+                  "Ziguinchor, le 12 octobre 2026"
+                ],
+                [
+                  "Destinataire",
+                  "Sous la date, à droite",
+                  "Monsieur le Principal du collège"
+                ],
+                [
+                  "Objet",
+                  "Sous le destinataire, à gauche",
+                  "Objet : demande d’attestation de scolarité"
+                ],
+                [
+                  "Appel",
+                  "Au début du texte",
+                  "Monsieur le Principal,"
+                ],
+                [
+                  "Pièces jointes",
+                  "En bas à gauche",
+                  "PJ : copie du bulletin"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "4e-fr-06-disposition"
+        ]
+      },
+      {
+        "titre": "Rédiger le corps de la lettre",
+        "introduction": [
+          "Le contenu d’une lettre de demande doit être clair, argumenté et poli. On sait en trois paragraphes ce que l’on veut, pourquoi on le demande et ce que l’on attend."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Les trois paragraphes",
+            "contenu": [
+              "Le **premier paragraphe** présente l’expéditeur et formule la demande : « Élève en classe de quatrième A dans votre établissement, j’ai l’honneur de solliciter la délivrance d’une attestation de scolarité. » Le **deuxième** apporte les justifications : pourquoi on en a besoin, pour quelle date, avec quels documents. Le **troisième** remercie et annonce sa disponibilité : « Dans l’attente d’une suite favorable, je reste à votre disposition pour tout renseignement complémentaire. »",
+              "Pour que le raisonnement soit clair, on relie les phrases avec des connecteurs logiques : « en effet », « c’est pourquoi », « afin de », « dans la mesure où ». Une demande bien argumentée ne se contente pas de dire « j’en ai besoin » : elle explique pourquoi et pour quand."
+            ],
+            "methode": {
+              "titre": "Rédiger une lettre de demande",
+              "etapes": [
+                "Rédiger l’en-tête : expéditeur, lieu et date, destinataire, objet, appel.",
+                "Écrire le premier paragraphe : se présenter et formuler la demande précise.",
+                "Écrire le deuxième paragraphe : justifier avec des faits (dates, classe, motif).",
+                "Écrire le troisième paragraphe : remercier et annoncer sa disponibilité.",
+                "Terminer par la formule de politesse, la signature et les pièces jointes."
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Le registre soutenu",
+            "contenu": [
+              "Une lettre officielle évite les tournures familières et les abréviations. On écrit « j’ai l’honneur de solliciter » ou « je me permets de vous demander » plutôt que « je veux ». On emploie le **conditionnel de politesse** (« je souhaiterais ») et des phrases complètes.",
+              "On vouvoie toujours le destinataire. On évite aussi les formules trop emphatiques ou démodées, et on reste précis : un nom, une date, un motif."
+            ]
+          },
+          {
+            "numero": "2.3",
+            "titre": "Les demandes les plus courantes",
+            "contenu": [
+              "Au collège, on écrit le plus souvent pour obtenir une **attestation** (de scolarité, d’inscription), une **autorisation** (d’absence, de sortie, de création d’un club), un **certificat**, un **stage d’observation**, une **bourse** ou un **duplicata** de bulletin. Chaque demande a son interlocuteur : le Principal pour le collège, l’Inspecteur d’académie pour l’académie, le Maire pour la commune.",
+              "Pour un stage ou une bourse, la lettre précise la durée souhaitée ou le montant concerné, les dates, la situation de la famille si elle justifie la demande, et les pièces fournies. Plus la demande est précise, plus la réponse sera rapide."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Rédiger les trois premières lignes",
+                "enonce": "Rédigez l’objet, l’appel et le début du premier paragraphe d’une demande d’attestation de scolarité adressée au Principal.",
+                "etapes": [
+                  "Objet : la demande résumée sans verbe conjugué.",
+                  "Appel : le titre du destinataire suivi d’une virgule.",
+                  "Premier paragraphe : on se présente (classe, établissement) puis on formule la demande avec une formule soutenue."
+                ],
+                "conclusion": "Objet : demande d’attestation de scolarité. Monsieur le Principal, élève en classe de quatrième A dans votre établissement, j’ai l’honneur de solliciter la délivrance d’une attestation de scolarité pour l’année en cours."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Les formules de politesse",
+        "introduction": [
+          "La formule finale est la signature polie de la lettre. Elle suit des règles simples que l’on peut apprendre par cœur."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Reprendre l’appel dans la formule finale",
+            "contenu": [
+              "La formule de politesse **reprend toujours le titre employé dans l’appel**. Si l’on a commencé par « Madame la Directrice, », on termine par « Je vous prie d’agréer, Madame la Directrice, l’expression de mes salutations respectueuses ». La phrase est longue et complète : on ne la remplace pas par « cordialement » dans une lettre officielle."
+            ],
+            "tableau": {
+              "titre": "Formules de politesse selon le destinataire",
+              "headers": [
+                "Destinataire",
+                "Appel",
+                "Formule finale"
+              ],
+              "rows": [
+                [
+                  "Le Principal",
+                  "Monsieur le Principal,",
+                  "Je vous prie d’agréer, Monsieur le Principal, l’expression de mes salutations respectueuses."
+                ],
+                [
+                  "Le Maire",
+                  "Monsieur le Maire,",
+                  "Je vous prie d’agréer, Monsieur le Maire, l’expression de ma considération distinguée."
+                ],
+                [
+                  "L’Inspecteur d’académie",
+                  "Monsieur l’Inspecteur d’académie,",
+                  "Veuillez agréer, Monsieur l’Inspecteur d’académie, l’expression de mon profond respect."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "3.2",
+            "titre": "Les erreurs les plus fréquentes",
+            "contenu": [
+              "On évite de commencer par « Je vous écris pour... » sans formule d’appel, d’oublier l’objet, de mélanger tutoiement et vouvoiement, d’écrire en abrégé (« stp », « mdr ») ou d’utiliser un ton trop familier. Il faut aussi relire l’orthographe : une demande remplie de fautes est moins bien reçue."
+            ],
+            "attention": "Méthode et pièges fréquents : ne terminez pas par « Salut » ou « amitiés » dans une lettre officielle, et n’oubliez pas de reprendre dans la formule finale le titre exact de l’appel. Vérifiez enfin que la lettre contient une seule demande clairement formulée, accompagnée de ses justifications."
+          },
+          {
+            "numero": "3.3",
+            "titre": "Relire avant d’envoyer",
+            "contenu": [
+              "Avant de remettre la lettre, on vérifie : toutes les mentions sont-elles présentes ? L’objet est-il précis ? Le destinataire est-il vouvoyé ? La demande est-elle justifiée ? L’orthographe est-elle correcte ? On recopie ensuite proprement la lettre, sans rature, et on la signe."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Rédiger un objet précis",
+        "enonce": "Rédigez la ligne « Objet : » pour chaque situation. a) Vous demandez au Principal la création d’un club scientifique. b) Vous demandez au Maire de Thiès l’autorisation d’organiser un tournoi de football. c) Vous demandez un duplicata de bulletin de notes.",
+        "corrige_etapes": [
+          "a) Objet : demande d’autorisation de création d’un club scientifique.",
+          "b) Objet : demande d’autorisation d’organiser un tournoi de football.",
+          "c) Objet : demande de duplicata de bulletin de notes. Chaque objet est une expression nominale précise, sans verbe conjugué ni formule de politesse."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Corriger une formule de politesse",
+        "enonce": "Corrigez cette fin de lettre adressée au maire : « Salut Monsieur le Maire, je vous prie d’agréer mes amitiés. » Expliquez les erreurs.",
+        "corrige_etapes": [
+          "Version corrigée : « Je vous prie d’agréer, Monsieur le Maire, l’expression de ma considération distinguée. »",
+          "Erreur 1 : « Salut » est familier, il n’a pas sa place dans une lettre officielle.",
+          "Erreur 2 : « mes amitiés » est un sentiment personnel inadapté à une autorité ; on emploie « l’expression de ma considération » ou « de mon profond respect »."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Remplacer les expressions familières",
+        "enonce": "Réécrivez en registre soutenu : a) « Je veux une autorisation. » b) « Donnez-moi une réponse vite. » c) « Je peux venir vous voir quand vous voulez. »",
+        "corrige_etapes": [
+          "a) « J’ai l’honneur de solliciter une autorisation. »",
+          "b) « Je vous serais reconnaissant de bien vouloir me communiquer votre réponse dans les meilleurs délais. »",
+          "c) « Je reste à votre disposition pour toute rencontre qu’il vous conviendrait de fixer. »"
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Repérer les erreurs d’une lettre",
+        "enonce": "Voici le début d’une lettre : « Cher Principal, je vous écris parce que je voudrais une attestation. Salut. Cheikh. » Relevez cinq erreurs et proposez une correction pour chacune.",
+        "corrige_etapes": [
+          "1) Il manque l’en-tête : expéditeur, lieu et date, destinataire. 2) Il manque l’objet.",
+          "3) « Cher Principal » est trop familier : « Monsieur le Principal, ». 4) La demande n’est pas justifiée : il faut préciser la classe et le motif.",
+          "5) La fin « Salut. » doit être remplacée par une formule de politesse complète qui reprend l’appel, suivie de la signature avec prénom et nom."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Écrire le deuxième paragraphe",
+        "enonce": "Une élève de Kaolack demande une attestation de scolarité pour un dossier de bourse qui doit être déposé avant le 30 novembre. Rédigez le deuxième paragraphe de sa lettre (justification et précisions) en trois phrases.",
+        "corrige_etapes": [
+          "Proposition : « Cette attestation m’est nécessaire pour compléter mon dossier de demande de bourse, qui doit être déposé avant le 30 novembre. Je suis régulièrement inscrite dans votre établissement depuis la rentrée d’octobre. Je joins une copie de mon bulletin du premier trimestre afin de faciliter l’établissement du document. »",
+          "Le paragraphe donne le motif (la bourse), une date limite précise (30 novembre), des faits vérifiables (inscription depuis octobre) et mentionne la pièce jointe.",
+          "Le registre est soutenu et le ton reste neutre : pas de familiarité, pas de supplication."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Rédiger une lettre complète",
+        "enonce": "Sujet : élève de quatrième B au collège de Louga, vous souhaitez obtenir l’autorisation de créer un club de lecture. Rédigez la lettre au Principal. Elle doit comporter : l’en-tête complet (expéditeur, lieu et date, destinataire, objet), la formule d’appel, trois paragraphes, la formule de politesse, la signature et une pièce jointe (la liste des élèves intéressés).",
+        "corrige_etapes": [
+          "En-tête attendu : « Cheikh Fall, élève de 4ème B, collège de Louga » en haut à gauche ; « Louga, le 3 novembre 2026 » en haut à droite ; « Monsieur le Principal du collège de Louga » ; « Objet : demande d’autorisation de création d’un club de lecture ». Appel : « Monsieur le Principal, ».",
+          "Corps : paragraphe 1, présentation et demande (« j’ai l’honneur de solliciter l’autorisation de créer un club de lecture ») ; paragraphe 2, justification (goût pour la lecture, vingt élèves volontaires, séances d’une heure le mercredi, animation par un professeur de français) ; paragraphe 3, remerciement et disponibilité.",
+          "Fin : « Je vous prie d’agréer, Monsieur le Principal, l’expression de mes salutations respectueuses. », signature, puis « PJ : liste des élèves intéressés ». La lettre est complète si les onze éléments de la disposition sont présents et le registre soutenu."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "À quoi sert la mention « Objet : » ?",
+        "options": [
+          "à saluer le lecteur",
+          "à résumer le motif de la lettre",
+          "à indiquer la signature",
+          "à remplacer la date"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’objet donne le sujet en quelques mots."
+      },
+      {
+        "question": "Où place-t-on l’expéditeur ?",
+        "options": [
+          "en haut à gauche",
+          "en bas à droite",
+          "au milieu",
+          "à la fin"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’expéditeur se place en haut à gauche."
+      },
+      {
+        "question": "Le lieu et la date se placent :",
+        "options": [
+          "en haut à droite",
+          "en bas à gauche",
+          "après la signature",
+          "dans l’objet"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils figurent en haut à droite."
+      },
+      {
+        "question": "Si l’appel est « Madame la Directrice, », la formule finale contient :",
+        "options": [
+          "« Madame la Directrice »",
+          "« Cher ami »",
+          "« Salut »",
+          "aucun titre"
+        ],
+        "correctIndex": 0,
+        "explanation": "On reprend le titre de l’appel."
+      },
+      {
+        "question": "Quelle formule est la plus adaptée à une demande ?",
+        "options": [
+          "Je veux",
+          "J’ai l’honneur de solliciter",
+          "Donnez-moi",
+          "Je réclame"
+        ],
+        "correctIndex": 1,
+        "explanation": "Formule consacrée et polie."
+      },
+      {
+        "question": "Combien de paragraphes compte le corps d’une lettre de demande de collège ?",
+        "options": [
+          "un seul",
+          "trois",
+          "dix",
+          "aucun"
+        ],
+        "correctIndex": 1,
+        "explanation": "Demande, justification, remerciement."
+      },
+      {
+        "question": "« PJ » signifie :",
+        "options": [
+          "pièce jointe",
+          "première jeunesse",
+          "police judiciaire",
+          "petit jeu"
+        ],
+        "correctIndex": 0,
+        "explanation": "PJ désigne les documents joints."
+      },
+      {
+        "question": "Dans une lettre officielle, on emploie :",
+        "options": [
+          "le tutoiement",
+          "le vouvoiement",
+          "les abréviations de SMS",
+          "des émoticônes"
+        ],
+        "correctIndex": 1,
+        "explanation": "On vouvoie le destinataire."
+      },
+      {
+        "question": "Un objet correct est :",
+        "options": [
+          "Je vous écris pour demander quelque chose",
+          "Demande d’attestation de scolarité",
+          "Coucou",
+          "Svp"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’objet est un groupe nominal précis."
+      },
+      {
+        "question": "Le troisième paragraphe sert à :",
+        "options": [
+          "remercier et annoncer sa disponibilité",
+          "décrire un paysage",
+          "raconter une blague",
+          "faire un reproche"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il conclut poliment."
+      },
+      {
+        "question": "La signature comprend :",
+        "options": [
+          "le prénom et le nom",
+          "un surnom",
+          "un dessin",
+          "rien"
+        ],
+        "correctIndex": 0,
+        "explanation": "On signe de son prénom et de son nom."
+      }
+    ],
+    "fiche_memo": [
+      "Mentions : expéditeur, lieu et date, destinataire, objet, appel, trois paragraphes, politesse, signature, pièces jointes.",
+      "Objet : groupe nominal précis, sans verbe conjugué.",
+      "Corps : demande, justification, remerciement et disponibilité.",
+      "Registre soutenu et vouvoiement : « j’ai l’honneur de solliciter », « je vous serais reconnaissant ».",
+      "La formule de politesse reprend exactement le titre de l’appel.",
+      "Relire : mentions complètes, orthographe, demande unique et justifiée."
+    ],
+    "lexique": [
+      {
+        "terme": "Expéditeur",
+        "definition": "Personne qui écrit et envoie la lettre."
+      },
+      {
+        "terme": "Destinataire",
+        "definition": "Personne à qui la lettre est adressée."
+      },
+      {
+        "terme": "Objet",
+        "definition": "Mention brève qui indique le motif de la lettre."
+      },
+      {
+        "terme": "Formule d’appel",
+        "definition": "Titre par lequel on s’adresse au destinataire au début de la lettre."
+      },
+      {
+        "terme": "Registre soutenu",
+        "definition": "Niveau de langue soigné, utilisé pour s’adresser à une autorité."
+      },
+      {
+        "terme": "Attestation",
+        "definition": "Document officiel qui certifie un fait, par exemple la scolarité."
+      },
+      {
+        "terme": "Pièce jointe",
+        "definition": "Document que l’on joint à la lettre pour appuyer la demande."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que l’objet d’une lettre ?",
+        "back": "Une mention brève, sans verbe conjugué, qui résume le motif de la lettre."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Où place-t-on l’expéditeur, la date et le destinataire ?",
+        "back": "Expéditeur en haut à gauche, lieu et date en haut à droite, destinataire sous la date."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Que contiennent les trois paragraphes ?",
+        "back": "La demande, les justifications, puis le remerciement et la disponibilité."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Comment réussir la formule de politesse ?",
+        "back": "Elle reprend exactement le titre de la formule d’appel."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Quel registre utiliser ?",
+        "back": "Le registre soutenu, avec le vouvoiement."
+      },
+      {
+        "tag": "Définition",
+        "front": "Que signifie PJ ?",
+        "back": "Pièce jointe : document annexé à la lettre."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Expression écrite",
+    "resume_court": "La lettre administrative en classe de quatrième : mentions obligatoires (expéditeur, lieu et date, destinataire, objet, appel), corps de la lettre en trois paragraphes, registre soutenu, formules de politesse qui reprennent l’appel, signature et pièces jointes.",
+    "schemas": [
+      {
+        "id": "4e-fr-06-disposition",
+        "titre": "Disposition d’une lettre administrative",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 340\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Disposition d'une lettre administrative : expéditeur en haut à gauche, lieu et date à droite, destinataire, objet, appel, trois paragraphes, formule de politesse, signature et pièces jointes\" style=\"max-width:100%;height:auto;background:#FFFFFF\">\n  <rect width=\"720\" height=\"340\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">Disposition d’une lettre administrative</text>\n  <rect x=\"40\" y=\"34\" width=\"330\" height=\"296\" rx=\"6\" fill=\"#F8FAFC\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"52\" y=\"46\" width=\"120\" height=\"30\" rx=\"4\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"46\" width=\"128\" height=\"18\" rx=\"4\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"72\" width=\"128\" height=\"30\" rx=\"4\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <rect x=\"52\" y=\"112\" width=\"170\" height=\"16\" rx=\"4\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <rect x=\"52\" y=\"136\" width=\"90\" height=\"14\" rx=\"4\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <rect x=\"62\" y=\"160\" width=\"298\" height=\"30\" rx=\"4\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n  <rect x=\"62\" y=\"196\" width=\"298\" height=\"30\" rx=\"4\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n  <rect x=\"62\" y=\"232\" width=\"298\" height=\"24\" rx=\"4\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n  <rect x=\"52\" y=\"264\" width=\"170\" height=\"16\" rx=\"4\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <rect x=\"250\" y=\"286\" width=\"110\" height=\"18\" rx=\"4\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <rect x=\"52\" y=\"308\" width=\"110\" height=\"14\" rx=\"4\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0F172A\" text-anchor=\"middle\">\n    <text x=\"112\" y=\"65\">1</text><text x=\"296\" y=\"59\">2</text><text x=\"296\" y=\"91\">3</text><text x=\"137\" y=\"124\">4</text><text x=\"97\" y=\"147\">5</text>\n    <text x=\"211\" y=\"179\">6</text><text x=\"211\" y=\"215\">7</text><text x=\"211\" y=\"249\">8</text><text x=\"137\" y=\"276\">9</text><text x=\"305\" y=\"299\">10</text><text x=\"107\" y=\"319\">11</text>\n  </g>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">\n    <text x=\"400\" y=\"52\" font-weight=\"700\">1. Expéditeur : nom, classe, adresse (en haut à gauche)</text>\n    <text x=\"400\" y=\"72\" font-weight=\"700\">2. Lieu et date (en haut à droite)</text>\n    <text x=\"400\" y=\"92\" font-weight=\"700\">3. Destinataire : fonction et adresse</text>\n    <text x=\"400\" y=\"112\" font-weight=\"700\">4. Objet : le motif en quelques mots</text>\n    <text x=\"400\" y=\"132\" font-weight=\"700\">5. Formule d’appel : Monsieur le Principal,</text>\n    <text x=\"400\" y=\"152\" font-weight=\"700\">6. Paragraphe 1 : la demande</text>\n    <text x=\"400\" y=\"172\" font-weight=\"700\">7. Paragraphe 2 : les justifications</text>\n    <text x=\"400\" y=\"192\" font-weight=\"700\">8. Paragraphe 3 : remerciement, disponibilité</text>\n    <text x=\"400\" y=\"212\" font-weight=\"700\">9. Formule de politesse (reprend l’appel)</text>\n    <text x=\"400\" y=\"232\" font-weight=\"700\">10. Signature : prénom et nom</text>\n    <text x=\"400\" y=\"252\" font-weight=\"700\">11. Pièces jointes (PJ), si besoin</text>\n    <text x=\"400\" y=\"288\" fill=\"#E85D3F\" font-weight=\"700\">Les cases orange sont les mentions que l’on</text>\n    <text x=\"400\" y=\"306\" fill=\"#E85D3F\" font-weight=\"700\">oublie le plus souvent : objet et politesse.</text>\n  </g>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "L’expéditeur est en haut à gauche, le lieu et la date en haut à droite, puis le destinataire."
+          },
+          {
+            "num": 2,
+            "label": "L’objet et l’appel ouvrent la lettre ; le corps se compose de trois paragraphes."
+          },
+          {
+            "num": 3,
+            "label": "La formule de politesse reprend l’appel, puis viennent la signature et les pièces jointes."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-fr-07-initiation-argumentation",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "francais",
+    "numero_chapitre": 7,
+    "titre_chapitre": "Initiation à l’argumentation : du paragraphe au plan",
+    "duree_heures": 8,
+    "objectifs_pedagogiques": [
+      "Distinguer une thèse, un argument et un exemple.",
+      "Rédiger un paragraphe argumentatif complet : argument, explication, exemple, bilan.",
+      "Employer les connecteurs logiques de classement, de cause, de conséquence et d’opposition.",
+      "Organiser un devoir argumentatif en introduction, développement et conclusion."
+    ],
+    "prerequis": [
+      "Le débat argumenté pratiqué en cinquième.",
+      "La distinction entre un fait et une opinion.",
+      "La construction de phrases complexes."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Une thèse est :",
+        "options": [
+          "un fait vérifiable",
+          "l’opinion que l’on défend",
+          "un exemple",
+          "une conclusion de roman"
+        ],
+        "correctIndex": 1,
+        "explanation": "La thèse est l’idée défendue par celui qui argumente."
+      },
+      {
+        "question": "Le mot « car » exprime :",
+        "options": [
+          "la cause",
+          "la conséquence",
+          "l’opposition",
+          "le temps"
+        ],
+        "correctIndex": 0,
+        "explanation": "« Car » introduit une cause."
+      },
+      {
+        "question": "Un exemple sert à :",
+        "options": [
+          "rendre l’argument concret",
+          "changer de sujet",
+          "allonger le texte sans raison",
+          "remplacer la conclusion"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’exemple illustre et rend l’argument crédible."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Thèse, argument et exemple",
+        "introduction": [
+          "À Dakar, sur un marché, la vendeuse qui veut convaincre un client ne se contente pas de dire « ma mangue est la meilleure » : elle explique pourquoi (elle est mûre, sucrée) et la fait goûter. Argumenter, c’est faire de même par écrit : défendre une idée avec des raisons et des preuves."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Argumenter pour convaincre ou persuader",
+            "contenu": [
+              "**Convaincre**, c’est amener quelqu’un à partager un point de vue par des raisons logiques ; **persuader**, c’est agir aussi sur ses émotions. Dans un texte argumentatif de quatrième, on s’efforce surtout de convaincre : on défend une **thèse** avec des **arguments** appuyés sur des **exemples**.",
+              "On rencontre l’argumentation partout : dans un débat à la radio, dans une lettre à un journal, dans une publicité ou dans une discussion en classe. Savoir repérer la thèse et les arguments d’un texte aide aussi à se défendre contre les affirmations sans preuve."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Trois notions à ne pas confondre",
+            "contenu": [
+              "La **thèse** est l’opinion défendue : « Le sport est utile au collège. » L’**argument** est une raison qui soutient la thèse : « Il améliore la santé. » L’**exemple** est un fait précis qui illustre l’argument : « Une séance de course chaque semaine réduit la fatigue en classe. » Un argument sans exemple reste abstrait ; un exemple sans argument ne prouve rien."
+            ],
+            "tableau": {
+              "titre": "Distinguer thèse, argument et exemple",
+              "headers": [
+                "Élément",
+                "Rôle",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Thèse",
+                  "Dire ce que l’on défend",
+                  "La lecture est indispensable au collège."
+                ],
+                [
+                  "Argument",
+                  "Donner une raison",
+                  "Elle développe la maîtrise de la langue."
+                ],
+                [
+                  "Exemple",
+                  "Illustrer par un fait précis",
+                  "Un élève qui lit chaque soir à Kaolack enrichit son vocabulaire."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.3",
+            "titre": "Fait, opinion et argument valable",
+            "contenu": [
+              "Un **fait** est vérifiable (« Le Sénégal compte quatorze régions »). Une **opinion** est un jugement personnel (« Dakar est la plus belle ville »). Un bon argument s’appuie sur des faits ou des raisons logiques, pas seulement sur l’opinion : « Tout le monde le dit » ne prouve rien.",
+              "On évite aussi de répondre à une thèse par une attaque contre la personne : on discute les idées, pas celui qui les défend."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confondez pas l’argument et l’exemple. L’argument répond à la question « pourquoi ? », l’exemple répond à la question « par exemple ? ». Évitez aussi de répéter la thèse sous forme d’argument (« le sport est utile parce qu’il est utile ») : une raison doit apporter une idée nouvelle."
+          }
+        ],
+        "schema_ids": [
+          "4e-fr-07-arbre"
+        ]
+      },
+      {
+        "titre": "Le paragraphe argumentatif",
+        "introduction": [
+          "Le paragraphe est la brique de base d’un devoir argumentatif. Il défend une seule idée et suit un enchaînement logique que le lecteur peut suivre sans effort."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Structure du paragraphe",
+            "contenu": [
+              "Un paragraphe argumentatif contient quatre éléments : un **connecteur** et l’**argument** (« D’abord, la pratique du sport est essentielle à la santé ») ; une **explication** (« En effet, l’exercice renforce le cœur ») ; un **exemple** (« Par exemple, une séance de course par semaine réduit la fatigue ») ; un **bilan** (« Ainsi, le sport favorise la réussite scolaire »). On passe à la ligne pour chaque nouvel argument.",
+              "Un paragraphe ne traite qu’**une seule idée** : si l’on en a deux, on écrit deux paragraphes. On varie aussi les exemples : un fait de la vie quotidienne, un chiffre, une situation que l’on a observée à l’école ou dans son quartier rendent la démonstration plus vivante."
+            ],
+            "methode": {
+              "titre": "Construire un paragraphe argumentatif",
+              "etapes": [
+                "Énoncer l’argument en une phrase, introduite par un connecteur de classement.",
+                "L’expliquer avec « en effet » ou « car » : pourquoi est-ce vrai ?",
+                "Donner un exemple précis (lieu, chiffre, situation connue des élèves).",
+                "Conclure par un mini-bilan avec « donc », « ainsi » ou « c’est pourquoi »."
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Les connecteurs logiques",
+            "contenu": [
+              "Les **connecteurs logiques** montrent le lien entre les idées. On les choisit selon la relation à exprimer : classer les arguments, indiquer une cause, une conséquence ou une opposition. Un devoir sans connecteurs paraît désordonné ; un devoir où ils sont trop nombreux paraît lourd."
+            ],
+            "tableau": {
+              "titre": "Les connecteurs logiques usuels",
+              "headers": [
+                "Relation",
+                "Connecteurs"
+              ],
+              "rows": [
+                [
+                  "Classement, addition",
+                  "d’abord, ensuite, de plus, en outre, enfin"
+                ],
+                [
+                  "Cause",
+                  "car, parce que, en effet, puisque, grâce à"
+                ],
+                [
+                  "Conséquence",
+                  "donc, ainsi, c’est pourquoi, par conséquent"
+                ],
+                [
+                  "Opposition, concession",
+                  "mais, cependant, pourtant, toutefois, bien que"
+                ],
+                [
+                  "Illustration",
+                  "par exemple, notamment, ainsi, comme"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.3",
+            "titre": "La concession et la réfutation",
+            "contenu": [
+              "Pour être plus convaincant, on peut reconnaître un argument adverse avant de le dépasser : c’est la **concession**. « Certes, le sport fatigue ; cependant, il améliore la concentration. » On peut aussi **réfuter** l’argument de l’adversaire en montrant ce qui est faux ou incomplet. Ces deux procédés montrent que l’on a réfléchi à l’avis opposé."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Rédiger un paragraphe argumentatif",
+                "enonce": "Rédigez un paragraphe défendant l’importance du sport au collège (un argument, un exemple, des connecteurs).",
+                "etapes": [
+                  "Argument avec connecteur : « D’abord, la pratique du sport est essentielle à la santé des élèves. »",
+                  "Explication : « En effet, l’exercice régulier renforce le cœur et réduit le stress des examens. »",
+                  "Exemple : « Par exemple, une séance de course ou de basket par semaine aide à mieux se concentrer en classe. »",
+                  "Bilan : « Ainsi, le sport favorise la réussite scolaire. »"
+                ],
+                "conclusion": "Les quatre éléments sont présents : argument, explication, exemple et bilan, reliés par des connecteurs."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Du paragraphe au devoir",
+        "introduction": [
+          "Un devoir argumentatif assemble plusieurs paragraphes dans un plan qui guide le lecteur de la question posée à la réponse donnée."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Introduction, développement, conclusion",
+            "contenu": [
+              "L’**introduction** présente le thème, pose le problème (« Faut-il rendre le sport obligatoire au collège ? »), annonce la thèse et le plan. Le **développement** comprend deux ou trois paragraphes, chacun consacré à un argument. La **conclusion** reprend l’essentiel de la démonstration et répond clairement à la question.",
+              "Chaque partie a sa fonction : l’introduction donne envie de lire et annonce le chemin, le développement prouve, la conclusion rassemble. Entre les paragraphes, on place un connecteur de transition (« Par ailleurs », « Un second argument... ») pour que le lecteur sache toujours où il en est."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Plan thématique et plan dialectique",
+            "contenu": [
+              "Dans un **plan thématique**, on classe les arguments par thèmes : santé, réussite scolaire, vie en groupe. Dans un **plan dialectique**, on présente d’abord un point de vue (les avantages), puis le point de vue opposé (les limites), enfin une position nuancée. Le plan thématique convient pour défendre une thèse, le plan dialectique pour discuter une question.",
+              "Avant de rédiger, on vérifie que chaque argument a bien un exemple, qu’aucun argument ne se répète et que l’ordre est logique : on place souvent l’argument le plus fort en dernier pour terminer sur une idée marquante."
+            ]
+          },
+          {
+            "numero": "3.3",
+            "titre": "Soigner l’introduction et la conclusion",
+            "contenu": [
+              "Une bonne introduction commence par une **amorce** (un fait, une question qui intéresse le lecteur), puis annonce le sujet, la thèse et le plan en une phrase. Elle ne développe aucun argument. La conclusion ne répète pas l’introduction mot pour mot : elle résume la démonstration et, si l’on veut, ouvre sur une question plus large (« et la pratique du sport en dehors de l’école ? »)."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Distinguer thèse, argument et exemple",
+        "enonce": "Classez chaque phrase (thèse, argument ou exemple). a) « La lecture est indispensable au collège. » b) « Elle développe la maîtrise de la langue. » c) « Par exemple, un élève de Kaolack qui lit chaque soir enrichit son vocabulaire. »",
+        "corrige_etapes": [
+          "a) Thèse : c’est l’opinion défendue, l’idée générale du texte.",
+          "b) Argument : elle donne une raison qui soutient la thèse.",
+          "c) Exemple : il illustre l’argument par un fait précis et concret, introduit par « par exemple »."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Choisir un connecteur logique",
+        "enonce": "Reliez chaque couple de phrases avec un connecteur adapté (cause, conséquence ou opposition). a) Il a beaucoup révisé ; ... il a réussi son devoir. b) Le marché est animé ; ... il est fermé le dimanche. c) Elle est en retard ; ... le car est tombé en panne.",
+        "corrige_etapes": [
+          "a) Conséquence : « donc », « par conséquent » ou « ainsi » (il a beaucoup révisé, donc il a réussi).",
+          "b) Opposition : « mais », « cependant » ou « pourtant » (le marché est animé, mais il est fermé le dimanche).",
+          "c) Cause : « car » ou « parce que » (elle est en retard car le car est tombé en panne)."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Fait ou opinion ?",
+        "enonce": "Dites si chaque phrase exprime un fait ou une opinion. a) « Le Sénégal est situé en Afrique de l’Ouest. » b) « Le thiéboudienne est le meilleur plat du monde. » c) « La ville de Thiès compte plus de deux cent mille habitants. »",
+        "corrige_etapes": [
+          "a) Fait : on peut le vérifier sur une carte.",
+          "b) Opinion : « le meilleur » est un jugement de goût qui varie selon les personnes.",
+          "c) Fait : le nombre d’habitants se vérifie dans des statistiques (même si le chiffre exact change avec les années)."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Compléter un paragraphe argumentatif",
+        "enonce": "Complétez ce paragraphe sur l’importance de lire : « D’abord, la lecture enrichit le vocabulaire. ... , un élève qui lit chaque soir rencontre des mots nouveaux. ... , il les utilise ensuite dans ses rédactions. » Choisissez les connecteurs adaptés et ajoutez un bilan.",
+        "corrige_etapes": [
+          "Premier blanc : « En effet » (explication de l’argument). Deuxième blanc : « Ensuite » ou « De plus » (suite de l’idée).",
+          "Bilan possible : « Ainsi, la lecture régulière améliore la qualité de l’expression écrite. »",
+          "Le paragraphe suit la structure argument, explication, exemple, bilan, avec des connecteurs de classement, de cause et de conséquence."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Écrire une concession",
+        "enonce": "Pour la thèse « Les téléphones doivent être interdits en classe », écrivez une phrase de concession (qui reconnaît un argument adverse) puis une phrase qui le dépasse. Utilisez « certes » et « cependant ».",
+        "corrige_etapes": [
+          "Proposition : « Certes, le téléphone peut servir à chercher un mot dans un dictionnaire en ligne ; cependant, il distrait les élèves et réduit l’attention pendant le cours. »",
+          "La partie « certes » reconnaît l’argument adverse (l’utilité du téléphone) ; la partie « cependant » le dépasse en défendant la thèse.",
+          "La concession rend le texte plus honnête et plus convaincant, car l’auteur montre qu’il a examiné l’avis opposé."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Rédiger un devoir argumentatif court",
+        "enonce": "Sujet : « Faut-il rendre le sport obligatoire au collège ? » Rédigez un devoir d’une page : une introduction (amorce, thème, thèse, annonce du plan), deux paragraphes d’arguments avec exemples, une concession et une conclusion. Le devoir doit s’appuyer sur au moins un exemple pris au Sénégal (un tournoi scolaire, la lutte, le football).",
+        "corrige_etapes": [
+          "Introduction attendue : amorce (« Chaque semaine, des milliers d’élèves du Sénégal suivent des cours d’éducation physique »), question posée, thèse (« je pense que le sport doit rester obligatoire »), annonce du plan (la santé, puis la réussite scolaire).",
+          "Développement : paragraphe 1, argument de santé (« en effet, l’exercice renforce le corps ») avec un exemple concret (la course ou la lutte) ; paragraphe 2, argument de réussite scolaire (« de plus, il améliore la concentration ») avec un exemple (le football scolaire) ; une concession (« certes, le sport fatigue, cependant... »).",
+          "Conclusion : bilan des deux arguments et réponse nette à la question (« ainsi, le sport doit être obligatoire »), éventuellement ouverture. Le devoir est réussi si la thèse est claire, chaque argument illustré, les connecteurs adaptés et la conclusion répond au sujet."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "La thèse est :",
+        "options": [
+          "l’exemple",
+          "l’idée défendue",
+          "la conclusion de l’exemple",
+          "un connecteur"
+        ],
+        "correctIndex": 1,
+        "explanation": "La thèse est l’opinion défendue."
+      },
+      {
+        "question": "Un exemple illustre :",
+        "options": [
+          "un argument",
+          "un titre",
+          "une rime",
+          "une date"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’exemple rend l’argument concret."
+      },
+      {
+        "question": "Quel connecteur exprime la conséquence ?",
+        "options": [
+          "car",
+          "cependant",
+          "par conséquent",
+          "bien que"
+        ],
+        "correctIndex": 2,
+        "explanation": "« Par conséquent » introduit une conséquence."
+      },
+      {
+        "question": "Quel connecteur exprime l’opposition ?",
+        "options": [
+          "de plus",
+          "toutefois",
+          "en effet",
+          "d’abord"
+        ],
+        "correctIndex": 1,
+        "explanation": "« Toutefois » marque l’opposition."
+      },
+      {
+        "question": "Quel connecteur exprime la cause ?",
+        "options": [
+          "donc",
+          "ainsi",
+          "parce que",
+          "pourtant"
+        ],
+        "correctIndex": 2,
+        "explanation": "« Parce que » introduit la cause."
+      },
+      {
+        "question": "Une concession consiste à :",
+        "options": [
+          "ignorer l’avis adverse",
+          "reconnaître un point adverse avant de le dépasser",
+          "insulter l’adversaire",
+          "changer de thèse"
+        ],
+        "correctIndex": 1,
+        "explanation": "Certes... cependant..."
+      },
+      {
+        "question": "L’introduction d’un devoir contient :",
+        "options": [
+          "tous les arguments développés",
+          "l’amorce, le thème, la thèse et le plan",
+          "uniquement un exemple",
+          "rien"
+        ],
+        "correctIndex": 1,
+        "explanation": "Elle annonce sans développer."
+      },
+      {
+        "question": "Un plan thématique classe les arguments :",
+        "options": [
+          "par thèmes",
+          "par ordre alphabétique",
+          "au hasard",
+          "par longueur"
+        ],
+        "correctIndex": 0,
+        "explanation": "On regroupe les arguments par thèmes."
+      },
+      {
+        "question": "Un plan dialectique présente :",
+        "options": [
+          "une seule idée",
+          "un point de vue, son contraire, puis une position nuancée",
+          "uniquement des exemples",
+          "une liste de mots"
+        ],
+        "correctIndex": 1,
+        "explanation": "Thèse, antithèse, nuance."
+      },
+      {
+        "question": "« Il pleut, donc je prends mon parapluie » exprime :",
+        "options": [
+          "une conséquence",
+          "une opposition",
+          "une cause seulement",
+          "un souhait"
+        ],
+        "correctIndex": 0,
+        "explanation": "« Donc » exprime la conséquence."
+      },
+      {
+        "question": "Dans la conclusion, on :",
+        "options": [
+          "répond clairement à la question posée",
+          "introduit un nouvel argument long",
+          "recopie l’introduction mot pour mot",
+          "supprime la thèse"
+        ],
+        "correctIndex": 0,
+        "explanation": "La conclusion fait le bilan et répond au sujet."
+      }
+    ],
+    "fiche_memo": [
+      "Thèse = idée défendue ; argument = raison qui la soutient ; exemple = fait précis qui illustre l’argument.",
+      "Paragraphe argumentatif : argument + explication + exemple + bilan.",
+      "Connecteurs : classement (d’abord, ensuite), cause (car), conséquence (donc), opposition (mais, cependant).",
+      "Concession : « certes... cependant... » pour reconnaître puis dépasser l’avis adverse.",
+      "Devoir : introduction (amorce, thème, thèse, plan), développement en paragraphes, conclusion qui répond au sujet.",
+      "Plan thématique pour défendre ; plan dialectique pour discuter une question."
+    ],
+    "lexique": [
+      {
+        "terme": "Thèse",
+        "definition": "Idée ou opinion principale défendue par celui qui argumente."
+      },
+      {
+        "terme": "Argument",
+        "definition": "Raison avancée pour soutenir une thèse."
+      },
+      {
+        "terme": "Exemple",
+        "definition": "Fait précis qui illustre un argument."
+      },
+      {
+        "terme": "Connecteur logique",
+        "definition": "Mot qui relie deux idées en exprimant un rapport logique."
+      },
+      {
+        "terme": "Concession",
+        "definition": "Procédé qui reconnaît un argument adverse avant de le dépasser."
+      },
+      {
+        "terme": "Plan dialectique",
+        "definition": "Plan qui oppose deux points de vue puis propose une position nuancée."
+      },
+      {
+        "terme": "Amorce",
+        "definition": "Début d’introduction qui attire l’attention du lecteur sur le sujet."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Quelle différence entre thèse, argument et exemple ?",
+        "back": "La thèse est l’idée défendue, l’argument une raison, l’exemple un fait précis qui l’illustre."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment est construit un paragraphe argumentatif ?",
+        "back": "Argument, explication, exemple, bilan, reliés par des connecteurs."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Quels connecteurs expriment la cause et la conséquence ?",
+        "back": "Cause : car, parce que, en effet ; conséquence : donc, ainsi, par conséquent."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Quels connecteurs expriment l’opposition ?",
+        "back": "Mais, cependant, pourtant, toutefois, bien que."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’une concession ?",
+        "back": "Reconnaître un point adverse (« certes ») avant de le dépasser (« cependant »)."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Quelles parties dans un devoir argumentatif ?",
+        "back": "Introduction, développement en deux ou trois paragraphes, conclusion."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Expression écrite",
+    "resume_court": "L’argumentation en classe de quatrième : distinguer thèse, argument et exemple, construire un paragraphe argumentatif avec des connecteurs logiques, utiliser la concession, puis organiser un devoir avec introduction, développement et conclusion selon un plan thématique ou dialectique.",
+    "schemas": [
+      {
+        "id": "4e-fr-07-arbre",
+        "titre": "L’arbre de l’argumentation",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Arbre de l'argumentation : une thèse soutenue par deux arguments, chacun illustré par un exemple\" style=\"max-width:100%;height:auto;background:#FFFFFF\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">Thèse, arguments, exemples : l’arbre de l’argumentation</text>\n  <rect x=\"200\" y=\"40\" width=\"320\" height=\"52\" rx=\"10\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0F172A\">THÈSE</text>\n  <text x=\"360\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">Le sport est utile au collège.</text>\n  <line x1=\"300\" y1=\"92\" x2=\"180\" y2=\"130\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"420\" y1=\"92\" x2=\"540\" y2=\"130\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"40\" y=\"130\" width=\"280\" height=\"56\" rx=\"10\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"180\" y=\"152\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0F172A\">ARGUMENT 1</text>\n  <text x=\"180\" y=\"171\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">Il améliore la santé.</text>\n  <rect x=\"400\" y=\"130\" width=\"280\" height=\"56\" rx=\"10\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"540\" y=\"152\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0F172A\">ARGUMENT 2</text>\n  <text x=\"540\" y=\"171\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">Il aide à se concentrer.</text>\n  <line x1=\"180\" y1=\"186\" x2=\"180\" y2=\"214\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"540\" y1=\"186\" x2=\"540\" y2=\"214\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"40\" y=\"214\" width=\"280\" height=\"56\" rx=\"10\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"180\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0F172A\">EXEMPLE 1</text>\n  <text x=\"180\" y=\"255\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">Une séance de course chaque semaine.</text>\n  <rect x=\"400\" y=\"214\" width=\"280\" height=\"56\" rx=\"10\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"540\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0F172A\">EXEMPLE 2</text>\n  <text x=\"540\" y=\"255\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">Les élèves actifs sont plus attentifs.</text>\n  <text x=\"360\" y=\"290\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#0F172A\">On passe de l’opinion (thèse) à la raison (argument) puis au fait concret (exemple).</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "La thèse est l’idée défendue, en haut de l’arbre."
+          },
+          {
+            "num": 2,
+            "label": "Chaque argument est une raison qui soutient la thèse."
+          },
+          {
+            "num": 3,
+            "label": "Chaque exemple est un fait concret qui illustre un argument."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-fr-08-phrase-mise-en-relief",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "francais",
+    "numero_chapitre": 8,
+    "titre_chapitre": "La phrase : types, formes, fonctions et mise en relief",
+    "duree_heures": 6,
+    "objectifs_pedagogiques": [
+      "Distinguer les types de phrases et reconnaître les formes négative, passive, impersonnelle et emphatique.",
+      "Identifier les fonctions sujet, COD, COI, attribut, épithète et apposition.",
+      "Mettre un groupe en relief avec « c’est… qui / que » ou par détachement et reprise pronominale.",
+      "Accorder correctement le verbe après « c’est moi / toi / nous qui »."
+    ],
+    "prerequis": [
+      "Les types de phrases et les compléments d’objet vus en cinquième.",
+      "La reconnaissance du sujet, du verbe et des compléments.",
+      "Les pronoms personnels et relatifs."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quelle phrase est négative ?",
+        "options": [
+          "Il vient demain.",
+          "Il ne vient pas demain.",
+          "Vient-il demain ?",
+          "Viens demain !"
+        ],
+        "correctIndex": 1,
+        "explanation": "La négation encadre le verbe : ne ... pas."
+      },
+      {
+        "question": "Dans « Awa lit un livre », « un livre » est :",
+        "options": [
+          "le sujet",
+          "le COD",
+          "le verbe",
+          "un adjectif"
+        ],
+        "correctIndex": 1,
+        "explanation": "Il répond à la question « Awa lit quoi ? »."
+      },
+      {
+        "question": "Quel mot relie un nom à une proposition qui le complète ?",
+        "options": [
+          "un pronom relatif",
+          "une préposition de lieu",
+          "un adverbe de temps",
+          "un déterminant"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le pronom relatif (qui, que) introduit une relative."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les types et les formes de phrases",
+        "introduction": [
+          "Pour dire la même chose, on peut utiliser des phrases très différentes : « Le maire inaugure le marché », « Le marché est inauguré par le maire », « Le maire n’inaugure pas le marché », « C’est le maire qui inaugure le marché ». Chacune a un sens ou une insistance particulière."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les types de phrases",
+            "contenu": [
+              "Toute phrase a un **type**, qui dépend de son intention : le type **déclaratif** donne une information (« Le car arrive à huit heures. »), le type **interrogatif** pose une question (« Le car arrive-t-il à huit heures ? »), le type **injonctif** donne un ordre ou un conseil (« Prends ton billet ! »). Une phrase peut en plus être **exclamative** quand elle exprime une émotion forte (« Quelle belle journée ! »).",
+              "La ponctuation et l’intonation signalent le type : le point final pour le déclaratif, le point d’interrogation pour l’interrogatif, le point d’exclamation ou le point final pour l’injonctif. Le type interrogatif se construit avec l’inversion du sujet (« Viens-tu ? »), avec « est-ce que » ou avec un mot interrogatif (où, quand, pourquoi)."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les formes de phrases",
+            "contenu": [
+              "À côté du type, la phrase prend une ou plusieurs **formes**. La forme **négative** encadre le verbe par « ne ... pas », « ne ... jamais » ou « ne ... plus ». La forme **passive** fait du COD le sujet : « La légende est racontée par le griot. » La forme **impersonnelle** emploie « il » sans valeur de personne : « Il faut partir. » La forme **emphatique** met un élément en relief.",
+              "On peut combiner type et forme : « Le marché n’est-il pas inauguré par le maire ? » est interrogative, négative et passive."
+            ],
+            "tableau": {
+              "titre": "Types et formes d’une même phrase",
+              "headers": [
+                "Forme",
+                "Transformation",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Active affirmative",
+                  "Phrase de départ",
+                  "Le maire inaugure le marché."
+                ],
+                [
+                  "Négative",
+                  "Ajout de ne ... pas",
+                  "Le maire n’inaugure pas le marché."
+                ],
+                [
+                  "Passive",
+                  "Le COD devient sujet, le sujet devient complément d’agent",
+                  "Le marché est inauguré par le maire."
+                ],
+                [
+                  "Impersonnelle",
+                  "Sujet « il » sans personne réelle",
+                  "Il faut inaugurer le marché."
+                ],
+                [
+                  "Emphatique",
+                  "Mise en relief avec « c’est ... qui / que »",
+                  "C’est le maire qui inaugure le marché."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.3",
+            "titre": "Passer de l’actif au passif",
+            "contenu": [
+              "Pour passer d’une phrase active à une phrase passive, on suit trois règles : le **COD** de la phrase active devient le **sujet** ; le verbe se met à la forme « être + participe passé » en gardant le même temps ; l’ancien sujet devient **complément d’agent**, introduit par « par » ou « de ». Seuls les verbes qui ont un COD ont une forme passive."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Transformer une phrase active en phrase passive",
+                "enonce": "Mettez à la forme passive : « Le griot raconte une belle légende. »",
+                "etapes": [
+                  "On repère le COD : « une belle légende ». Il deviendra le sujet.",
+                  "On conjugue « être » au présent (le temps de la phrase active) suivi du participe passé de « raconter » accordé avec le nouveau sujet féminin : « est racontée ».",
+                  "L’ancien sujet « le griot » devient le complément d’agent : « par le griot »."
+                ],
+                "conclusion": "« Une belle légende est racontée par le griot. »"
+              }
+            ]
+          }
+        ],
+        "schema_ids": [
+          "4e-fr-08-relief"
+        ]
+      },
+      {
+        "titre": "Les fonctions dans la phrase",
+        "introduction": [
+          "Identifier les fonctions, c’est comprendre le rôle de chaque groupe de mots. Cette analyse sert à accorder correctement les verbes et les participes et à mettre un groupe en relief."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Sujet, COD, COI et attribut",
+            "contenu": [
+              "Le **sujet** fait l’action ou la subit ; on le trouve avec « qui est-ce qui ? » ou « qu’est-ce qui ? ». Le **COD** complète le verbe sans préposition : « Awa lit un livre » (lit quoi ?). Le **COI** complète le verbe avec une préposition (à, de) : « Moussa parle à son oncle » (parle à qui ?). L’**attribut du sujet** complète un verbe d’état (être, paraître, sembler, devenir, rester) : « Le marché semble animé. »"
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "L’épithète et l’apposition",
+            "contenu": [
+              "L’**épithète** est un adjectif qui qualifie un nom sans être séparé de lui : « une belle légende ». L’**apposition** est un nom ou un groupe nominal séparé du nom qu’il précise par des virgules : « Moussa, le fils du forgeron, parla. » L’**épithète détachée** est un adjectif séparé du nom par une virgule : « Fatigué par la marche, Moussa s’assit. » On peut la supprimer sans changer la structure de la phrase."
+            ],
+            "tableau": {
+              "titre": "Reconnaître les fonctions",
+              "headers": [
+                "Fonction",
+                "Question ou critère",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Sujet",
+                  "Qui est-ce qui fait l’action ?",
+                  "Le griot raconte une légende."
+                ],
+                [
+                  "COD",
+                  "Verbe + quoi ? sans préposition",
+                  "Le griot raconte une légende."
+                ],
+                [
+                  "COI",
+                  "Verbe + à qui, de quoi ?",
+                  "Moussa parle à son oncle."
+                ],
+                [
+                  "Attribut du sujet",
+                  "Verbe d’état + adjectif ou nom",
+                  "Le marché semble animé."
+                ],
+                [
+                  "Apposition",
+                  "Groupe nominal entre virgules",
+                  "Moussa, le fils du forgeron, parla."
+                ],
+                [
+                  "Épithète détachée",
+                  "Adjectif séparé par une virgule",
+                  "Fatigué par la marche, Moussa s’assit."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.3",
+            "titre": "Analyser une phrase complète",
+            "contenu": [
+              "On procède toujours dans le même ordre : on cherche d’abord le verbe conjugué, puis son sujet, puis ses compléments (COD, COI), enfin les groupes détachés. Dans « Fatigué par la marche, Moussa, le fils du forgeron, parla à son oncle », le verbe est « parla », le sujet « Moussa », le COI « à son oncle », l’épithète détachée « Fatigué par la marche » et l’apposition « le fils du forgeron »."
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "La mise en relief",
+        "introduction": [
+          "Mettre un élément en relief, c’est l’isoler pour attirer l’attention du lecteur : « C’est Aminata qui a gagné le prix. » La phrase dit la même chose, mais elle insiste sur le gagnant."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "C’est ... qui et c’est ... que",
+            "contenu": [
+              "Le présentatif **« c’est ... qui »** met en relief le **sujet** : « C’est le griot qui raconte une belle légende. » Le présentatif **« c’est ... que »** met en relief un **complément** (COD, COI, complément circonstanciel) : « C’est une belle légende que raconte le griot. » On encadre le groupe à souligner entre « c’est » et « qui » ou « que »."
+            ],
+            "attention": "Méthode et pièges fréquents : « qui » remplace un sujet, « que » un complément. Après « c’est moi qui », le verbe s’accorde avec « moi » : on écrit « C’est moi qui suis » et non « qui est ». À l’écrit soutenu, on met « ce sont » devant un pronom ou un nom pluriel : « Ce sont eux qui partent. »"
+          },
+          {
+            "numero": "3.2",
+            "titre": "Le détachement avec reprise pronominale",
+            "contenu": [
+              "On peut aussi placer un groupe en tête ou en fin de phrase et le reprendre par un pronom : « Ce roman, je l’ai lu deux fois. » ; « Je l’ai lu deux fois, ce roman. » Le groupe détaché est repris par un pronom (le, la, les, lui, en) qui garde la fonction dans la phrase. Ce procédé est fréquent à l’oral et dans les dialogues."
+            ],
+            "methode": {
+              "titre": "Mettre en relief un groupe de mots",
+              "etapes": [
+                "Repérer la fonction du groupe à mettre en relief : sujet, COD, COI ou complément circonstanciel.",
+                "Choisir « c’est ... qui » pour un sujet, « c’est ... que » pour un complément.",
+                "Encadrer le groupe entre « c’est » et le relatif, puis recopier le reste de la phrase.",
+                "Vérifier l’accord du verbe avec le groupe mis en relief si c’est un pronom (moi, toi, nous, vous)."
+              ]
+            }
+          },
+          {
+            "numero": "3.3",
+            "titre": "Accorder le verbe après « qui »",
+            "contenu": [
+              "Le pronom relatif « qui » prend la personne et le nombre de son antécédent. Après « c’est moi qui », le verbe est à la première personne du singulier (« c’est moi qui viens ») ; après « c’est toi qui », à la deuxième (« c’est toi qui as raison ») ; après « c’est nous qui », à la première du pluriel (« c’est nous qui finissons »). Après un nom, le verbe est à la troisième personne.",
+              "Dans une rédaction, la mise en relief permet d’insister sur une information importante sans alourdir le style. On l’emploie avec mesure : une ou deux fois par paragraphe suffisent.",
+              "On peut aussi mettre en relief un complément circonstanciel : « C’est à Saint-Louis que se tient chaque année le festival de jazz. » Le groupe « à Saint-Louis » est un complément de lieu, encadré par « c’est ... que »."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Mettre en relief le sujet et le COD",
+        "enonce": "Mettez en relief d’abord le sujet, puis le COD, dans la phrase : « Le griot raconte une belle légende. »",
+        "corrige_etapes": [
+          "Sujet : « C’est le griot qui raconte une belle légende. » Le sujet est encadré par « c’est ... qui ».",
+          "COD : « C’est une belle légende que raconte le griot. » Le COD est encadré par « c’est ... que ».",
+          "On vérifie que les deux phrases gardent le même sens et que le verbe « raconte » reste à la troisième personne du singulier."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Détachement et reprise pronominale",
+        "enonce": "Transformez par détachement en tête de phrase avec reprise par un pronom. a) « Nous attendons les résultats avec impatience. » b) « Je parle souvent à mon voisin. » c) « Elle a lu ce roman deux fois. »",
+        "corrige_etapes": [
+          "a) « Les résultats, nous les attendons avec impatience. » Le pronom « les » reprend le COD.",
+          "b) « Mon voisin, je lui parle souvent. » Le pronom « lui » reprend le COI introduit par « à ».",
+          "c) « Ce roman, elle l’a lu deux fois. » Le pronom « l’ » reprend le COD."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Accorder le verbe après « qui »",
+        "enonce": "Conjuguez le verbe entre parenthèses au présent. a) C’est nous qui (finir) le projet aujourd’hui. b) C’est toi qui (avoir) raison. c) C’est moi qui (être) responsable. d) Ce sont eux qui (partir).",
+        "corrige_etapes": [
+          "a) « finissons » : « qui » reprend « nous », donc première personne du pluriel.",
+          "b) « as » : « qui » reprend « toi », donc deuxième personne du singulier.",
+          "c) « suis » : « qui » reprend « moi », donc première personne du singulier.",
+          "d) « partent » : « qui » reprend « eux », donc troisième personne du pluriel."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Identifier les fonctions",
+        "enonce": "Analysez la phrase : « Fatigué par la marche, Moussa, le fils du forgeron, parla à son oncle. » Donnez la fonction des groupes soulignés : « Fatigué par la marche », « Moussa », « le fils du forgeron », « à son oncle ».",
+        "corrige_etapes": [
+          "« Fatigué par la marche » : épithète détachée (adjectif séparé du nom par une virgule) qui qualifie Moussa.",
+          "« Moussa » : sujet du verbe « parla ». « le fils du forgeron » : apposition, groupe nominal entre virgules qui précise Moussa.",
+          "« à son oncle » : complément d’objet indirect du verbe « parler », introduit par la préposition « à »."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Transformer une phrase",
+        "enonce": "À partir de « Le maire inaugure le marché », écrivez : a) la phrase négative ; b) la phrase passive ; c) la phrase avec mise en relief du sujet ; d) la phrase avec mise en relief du COD.",
+        "corrige_etapes": [
+          "a) « Le maire n’inaugure pas le marché. » b) « Le marché est inauguré par le maire. »",
+          "c) « C’est le maire qui inaugure le marché. » d) « C’est le marché que le maire inaugure. »",
+          "Dans la phrase passive, le COD « le marché » devient sujet, le verbe prend la forme « est inauguré » et le sujet de départ devient complément d’agent."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Rédiger un paragraphe avec mise en relief",
+        "enonce": "Sujet : rédigez un paragraphe d’une dizaine de lignes sur la fête de fin d’année dans votre collège à Rufisque. Vous devez employer : 1) deux mises en relief (« c’est ... qui » et « c’est ... que ») ; 2) un détachement avec reprise pronominale ; 3) une apposition ; 4) une phrase passive ; 5) une phrase négative. Soulignez et nommez chaque procédé.",
+        "corrige_etapes": [
+          "Proposition : « Notre collège de Rufisque fête la fin de l’année. C’est la classe de quatrième A qui présente la pièce de théâtre. C’est le professeur de français que les élèves remercient d’abord. Mariama, la présidente du club, ouvre la fête. Les décorations sont préparées par les élèves. Cette fête, nous l’attendons toute l’année. Personne ne manque la danse finale. »",
+          "Procédés : « C’est ... qui » (sujet mis en relief) ; « C’est ... que » (COD mis en relief) ; « Mariama, la présidente du club » (apposition) ; « Les décorations sont préparées par les élèves » (passive) ; « Cette fête, nous l’attendons » (détachement avec reprise par « l’ ») ; « Personne ne manque » (négative).",
+          "Contrôle : chaque procédé est employé correctement, les accords sont respectés et le paragraphe reste cohérent. Tout paragraphe qui respecte ces cinq consignes est accepté."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quelle phrase met en relief le COD « cette chanson » ?",
+        "options": [
+          "J’aime cette chanson.",
+          "C’est cette chanson que j’aime.",
+          "J’aime beaucoup chanter.",
+          "Cette chanson est belle."
+        ],
+        "correctIndex": 1,
+        "explanation": "« C’est ... que » encadre le COD."
+      },
+      {
+        "question": "« C’est ... qui » met en relief :",
+        "options": [
+          "un complément",
+          "le sujet",
+          "le verbe",
+          "un adverbe"
+        ],
+        "correctIndex": 1,
+        "explanation": "« Qui » reprend un sujet."
+      },
+      {
+        "question": "Dans « Épuisé par la chaleur, le coureur ralentit », « Épuisé par la chaleur » est :",
+        "options": [
+          "COD",
+          "une épithète détachée",
+          "le sujet",
+          "un attribut du COD"
+        ],
+        "correctIndex": 1,
+        "explanation": "Séparé du nom par une virgule, c’est une épithète détachée."
+      },
+      {
+        "question": "Complétez : « C’est toi qui ... raison. »",
+        "options": [
+          "a",
+          "as",
+          "avons",
+          "ont"
+        ],
+        "correctIndex": 1,
+        "explanation": "« Qui » reprend « toi » : deuxième personne du singulier."
+      },
+      {
+        "question": "Dans « Mon voisin, je lui parle tous les matins », « lui » est :",
+        "options": [
+          "un pronom de reprise",
+          "un nom",
+          "un verbe",
+          "un adverbe"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il reprend « mon voisin », détaché en tête."
+      },
+      {
+        "question": "La phrase « Le marché est inauguré par le maire » est :",
+        "options": [
+          "à la forme passive",
+          "à la forme négative",
+          "impersonnelle",
+          "interrogative"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le COD est devenu sujet et le verbe est à la voix passive."
+      },
+      {
+        "question": "Dans « Il faut partir », « il » est :",
+        "options": [
+          "un sujet impersonnel",
+          "une personne précise",
+          "un COD",
+          "un attribut"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le « il » n’est pas une personne réelle."
+      },
+      {
+        "question": "« Le marché semble animé » : « animé » est :",
+        "options": [
+          "COD",
+          "attribut du sujet",
+          "épithète",
+          "sujet"
+        ],
+        "correctIndex": 1,
+        "explanation": "« Sembler » est un verbe d’état : « animé » est attribut du sujet."
+      },
+      {
+        "question": "« Moussa, le fils du forgeron, parla » : « le fils du forgeron » est :",
+        "options": [
+          "une apposition",
+          "un COD",
+          "un attribut",
+          "un sujet"
+        ],
+        "correctIndex": 0,
+        "explanation": "Groupe nominal détaché entre virgules."
+      },
+      {
+        "question": "Pour passer à la voix passive, le COD devient :",
+        "options": [
+          "le sujet",
+          "le verbe",
+          "un adverbe",
+          "l’attribut"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le COD de l’actif devient le sujet du passif."
+      },
+      {
+        "question": "Quelle phrase est négative ?",
+        "options": [
+          "Il ne vient pas.",
+          "Il vient.",
+          "Viendra-t-il ?",
+          "Viens !"
+        ],
+        "correctIndex": 0,
+        "explanation": "La négation encadre le verbe."
+      }
+    ],
+    "fiche_memo": [
+      "Types de phrases : déclaratif, interrogatif, injonctif ; formes : négative, passive, impersonnelle, exclamative, emphatique.",
+      "Passif : le COD devient sujet, le verbe se met à « être + participe passé », le sujet devient complément d’agent.",
+      "Fonctions : sujet, COD (sans préposition), COI (avec à ou de), attribut du sujet (verbe d’état).",
+      "Apposition : groupe nominal détaché par des virgules ; épithète détachée : adjectif détaché par une virgule.",
+      "Mise en relief : « c’est ... qui » pour le sujet, « c’est ... que » pour un complément, ou détachement avec reprise par un pronom.",
+      "Après « c’est moi / toi / nous qui », le verbe s’accorde avec le pronom : « c’est moi qui suis »."
+    ],
+    "lexique": [
+      {
+        "terme": "Forme emphatique",
+        "definition": "Forme de phrase qui met en relief un élément, par exemple avec « c’est ... qui »."
+      },
+      {
+        "terme": "Voix passive",
+        "definition": "Forme du verbe où le sujet subit l’action : « Le marché est inauguré par le maire »."
+      },
+      {
+        "terme": "Complément d’agent",
+        "definition": "Groupe introduit par « par » ou « de » qui désigne qui fait l’action dans une phrase passive."
+      },
+      {
+        "terme": "COD",
+        "definition": "Complément d’objet direct : complète le verbe sans préposition."
+      },
+      {
+        "terme": "COI",
+        "definition": "Complément d’objet indirect : complète le verbe avec une préposition (à, de)."
+      },
+      {
+        "terme": "Apposition",
+        "definition": "Nom ou groupe nominal séparé du nom qu’il précise par des virgules."
+      },
+      {
+        "terme": "Présentatif",
+        "definition": "Expression qui présente ou souligne un élément, comme « c’est ... qui »."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Quels sont les trois types de phrases ?",
+        "back": "Déclaratif, interrogatif et injonctif."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment passer d’une phrase active à une phrase passive ?",
+        "back": "Le COD devient sujet, le verbe se met à « être + participe passé », le sujet devient complément d’agent."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Quand emploie-t-on « c’est ... qui » et « c’est ... que » ?",
+        "back": "« Qui » pour mettre en relief un sujet, « que » pour un complément."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Comment accorde-t-on le verbe après « c’est moi qui » ?",
+        "back": "Avec le pronom : « c’est moi qui suis », « c’est nous qui finissons »."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’une apposition ?",
+        "back": "Un nom ou groupe nominal séparé du nom qu’il précise par des virgules."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment faire un détachement avec reprise ?",
+        "back": "On place le groupe en tête ou en fin de phrase et on le reprend par un pronom."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 3 : Étude de la langue",
+    "resume_court": "La phrase en classe de quatrième : types et formes de phrases (négative, passive, impersonnelle, exclamative, emphatique), fonctions essentielles (sujet, COD, COI, attribut, apposition, épithète détachée) et procédés de mise en relief (c’est… qui / que, détachement avec reprise pronominale), avec l’accord du verbe après « qui ».",
+    "schemas": [
+      {
+        "id": "4e-fr-08-relief",
+        "titre": "Mettre en relief le sujet et le COD",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Mise en relief de la phrase : le griot raconte une belle légende devient C'est le griot qui raconte une belle légende (sujet) ou C'est une belle légende que raconte le griot (COD)\" style=\"max-width:100%;height:auto;background:#FFFFFF\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">Mettre en relief : encadrer avec « c’est ... qui / que »</text>\n  <text x=\"40\" y=\"58\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">Phrase de départ</text>\n  <rect x=\"40\" y=\"68\" width=\"110\" height=\"38\" rx=\"6\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <rect x=\"160\" y=\"68\" width=\"110\" height=\"38\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"280\" y=\"68\" width=\"160\" height=\"38\" rx=\"6\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\" text-anchor=\"middle\">\n    <text x=\"95\" y=\"92\">Le griot</text><text x=\"215\" y=\"92\">raconte</text><text x=\"360\" y=\"92\">une belle légende</text>\n    <text x=\"95\" y=\"124\" font-size=\"11\" fill=\"#3B82F6\" font-weight=\"700\">sujet</text>\n    <text x=\"215\" y=\"124\" font-size=\"11\" font-weight=\"700\">verbe</text>\n    <text x=\"360\" y=\"124\" font-size=\"11\" fill=\"#10B981\" font-weight=\"700\">COD</text>\n  </g>\n  <line x1=\"95\" y1=\"134\" x2=\"95\" y2=\"160\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <line x1=\"360\" y1=\"134\" x2=\"360\" y2=\"160\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"40\" y=\"180\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#3B82F6\">Mise en relief du sujet : c’est ... qui</text>\n  <rect x=\"40\" y=\"188\" width=\"70\" height=\"32\" rx=\"6\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <rect x=\"116\" y=\"188\" width=\"110\" height=\"32\" rx=\"6\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"188\" width=\"60\" height=\"32\" rx=\"6\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <rect x=\"298\" y=\"188\" width=\"260\" height=\"32\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\" text-anchor=\"middle\">\n    <text x=\"75\" y=\"209\" font-weight=\"700\">C’est</text><text x=\"171\" y=\"209\">le griot</text><text x=\"262\" y=\"209\" font-weight=\"700\">qui</text><text x=\"428\" y=\"209\">raconte une belle légende</text>\n  </g>\n  <text x=\"40\" y=\"250\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#10B981\">Mise en relief du COD : c’est ... que</text>\n  <rect x=\"40\" y=\"258\" width=\"70\" height=\"30\" rx=\"6\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <rect x=\"116\" y=\"258\" width=\"170\" height=\"30\" rx=\"6\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <rect x=\"292\" y=\"258\" width=\"50\" height=\"30\" rx=\"6\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <rect x=\"348\" y=\"258\" width=\"170\" height=\"30\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\" text-anchor=\"middle\">\n    <text x=\"75\" y=\"278\" font-weight=\"700\">C’est</text><text x=\"201\" y=\"278\">une belle légende</text><text x=\"317\" y=\"278\" font-weight=\"700\">que</text><text x=\"433\" y=\"278\">raconte le griot</text>\n  </g>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "La phrase de départ comporte un sujet (« le griot »), un verbe et un COD (« une belle légende »)."
+          },
+          {
+            "num": 2,
+            "label": "Pour mettre le sujet en relief, on l’encadre entre « c’est » et « qui »."
+          },
+          {
+            "num": 3,
+            "label": "Pour mettre le COD en relief, on l’encadre entre « c’est » et « que »."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "4eme-maths-01-nombres-rationnels",
     "niveau": "4eme",
     "serie": "Tronc Commun",

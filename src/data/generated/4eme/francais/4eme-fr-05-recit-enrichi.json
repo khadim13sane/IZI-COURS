@@ -1,0 +1,506 @@
+{
+  "id": "4eme-fr-05-recit-enrichi",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "francais",
+  "numero_chapitre": 5,
+  "titre_chapitre": "Le récit enrichi : raconter, décrire, faire parler",
+  "duree_heures": 8,
+  "objectifs_pedagogiques": [
+    "Intégrer une description et un dialogue au cœur d’un récit sans casser le rythme.",
+    "Exprimer les perceptions et les sentiments d’un personnage.",
+    "Employer à bon escient le passé simple, l’imparfait et le plus-que-parfait.",
+    "Ponctuer correctement un dialogue et choisir des verbes de parole précis."
+  ],
+  "prerequis": [
+    "La ponctuation du dialogue (tirets, guillemets, deux-points).",
+    "L’organisation d’une description (du plus général au plus précis).",
+    "La conjugaison du passé simple et de l’imparfait."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel temps sert surtout à décrire dans un récit au passé ?",
+      "options": [
+        "le passé simple",
+        "l’imparfait",
+        "le futur",
+        "l’impératif"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’imparfait installe les décors et les situations durables."
+    },
+    {
+      "question": "Dans un dialogue, une nouvelle réplique commence :",
+      "options": [
+        "sur la même ligne",
+        "à la ligne, avec un tiret ou des guillemets",
+        "sans ponctuation",
+        "en majuscules"
+      ],
+      "correctIndex": 1,
+      "explanation": "Chaque changement de locuteur se fait à la ligne."
+    },
+    {
+      "question": "« Il avait fermé la porte » exprime :",
+      "options": [
+        "une action antérieure à une autre",
+        "un ordre",
+        "un futur",
+        "une description du présent"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le plus-que-parfait marque l’antériorité."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Trois écritures dans un même récit",
+      "introduction": [
+        "Quand une conteuse raconte une histoire à Fatick le soir, elle ne fait pas que raconter : elle décrit le décor, imite la voix des personnages et laisse sa voix monter ou descendre. Un récit écrit fait de même en mêlant trois formes d’écriture : la narration, la description et le dialogue."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "La narration : faire avancer l’action",
+          "contenu": [
+            "La **narration** raconte les événements dans l’ordre où ils font avancer l’histoire. Elle utilise surtout le **passé simple** pour les actions principales, brèves et successives (« Il ouvrit, entra, s’arrêta »). Elle s’appuie sur des connecteurs de temps (soudain, aussitôt, quelques instants plus tard) qui rythment l’enchaînement.",
+            "Le rythme dépend de la longueur des phrases : une suite de phrases courtes accélère l’action (« Il courut. Il glissa. Il tomba. »), alors qu’une phrase longue, avec des propositions enchaînées, ralentit et laisse place à l’émotion. Le narrateur choisit ce qu’il résume et ce qu’il développe : un trajet de plusieurs heures peut tenir en une phrase, un instant décisif en un paragraphe."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "La description : faire voir et ressentir",
+          "contenu": [
+            "La **description** arrête l’action un instant pour montrer un lieu, un objet ou un personnage. Elle emploie l’**imparfait**, qui exprime ce qui dure, et fait appel aux cinq sens : la vue (couleurs, formes), l’ouïe (bruits), l’odorat, le toucher, parfois le goût. Elle va du général au particulier, ou suit le regard du personnage.",
+            "Une bonne description n’est jamais gratuite : elle prépare l’action (un ciel noir annonce l’orage), révèle un caractère (une chambre en désordre) ou installe une émotion."
+          ]
+        },
+        {
+          "numero": "1.3",
+          "titre": "Le dialogue : donner la parole aux personnages",
+          "contenu": [
+            "Le **dialogue** rapporte les paroles au style direct. On saute une ligne à chaque changement de locuteur, on place un tiret ou des guillemets, et on introduit les répliques par un verbe de parole (dit, demanda, murmura, s’écria). Les verbes précis montrent le ton et l’émotion : « chuchota » n’est pas « hurla ».",
+            "Un dialogue réussi est court, naturel et utile : il révèle le caractère des personnages ou fait avancer l’action, au lieu de répéter ce que la narration a déjà dit."
+          ],
+          "tableau": {
+            "titre": "Choisir le bon temps selon la forme d’écriture",
+            "headers": [
+              "Écriture",
+              "Temps dominant",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Narration",
+                "Passé simple",
+                "Awa poussa la porte et entra."
+              ],
+              [
+                "Description",
+                "Imparfait",
+                "La pièce sentait la poussière ; une lampe vacillait."
+              ],
+              [
+                "Antériorité",
+                "Plus-que-parfait",
+                "Elle avait oublié de fermer la fenêtre."
+              ],
+              [
+                "Dialogue",
+                "Présent, futur, passé composé",
+                "— Tu viens demain ? demanda-t-elle."
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "4e-fr-05-trois-ecritures"
+      ]
+    },
+    {
+      "titre": "Les temps, les transitions et les sentiments",
+      "introduction": [
+        "La cohérence d’un récit se joue dans les détails : le bon temps au bon moment, une transition naturelle d’une écriture à l’autre, un sentiment montré plutôt qu’annoncé."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Passé simple, imparfait et plus-que-parfait",
+          "contenu": [
+            "Le **passé simple** exprime les actions de premier plan, l’**imparfait** les actions de second plan (description, habitude, durée) et le **plus-que-parfait** ce qui s’est produit avant le moment raconté : « Quand Ibrahima arriva au marché de Kaolack, les marchandes avaient déjà installé leurs étals. »",
+            "Le plus-que-parfait sert à expliquer un événement : « Il était furieux : on lui avait volé son vélo. » Sans lui, on raconterait les faits dans le désordre."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Choisir le temps adapté",
+              "enonce": "Complétez : « Quand il ouvrit son sac, il comprit qu’il (oublier) ses clés chez lui. »",
+              "etapes": [
+                "On repère deux actions passées : « il ouvrit son sac » et « il comprit » (premier plan, passé simple).",
+                "L’oubli est antérieur à ces deux actions : il a eu lieu avant que le sac ne soit ouvert.",
+                "L’antériorité se marque au plus-que-parfait : « avait oublié »."
+              ],
+              "conclusion": "« Quand il ouvrit son sac, il comprit qu’il avait oublié ses clés chez lui. »"
+            }
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Les transitions entre narration, description et dialogue",
+          "contenu": [
+            "Pour passer à la description sans rupture, on emploie un **verbe de perception** : « Il aperçut au bout du chemin une case aux murs de terre. » Le regard du personnage justifie ce que l’on décrit. Pour passer au dialogue, on introduit la parole par une action ou un sentiment : « Elle se tourna vers lui, hésita, puis murmura : ... »",
+            "Les connecteurs de temps (d’abord, puis, quelques minutes plus tard, soudain) et de lieu (au fond, à gauche, de l’autre côté) guident le lecteur et évitent les « trous » dans le récit."
+          ]
+        },
+        {
+          "numero": "2.3",
+          "titre": "Montrer les sentiments",
+          "contenu": [
+            "Un personnage ne dit pas toujours « j’ai peur ». L’auteur montre la peur par le corps (mains moites, souffle court), par les gestes (il recule), par les comparaisons (froid comme la pierre) et par le rythme des phrases, courtes quand l’émotion monte. On évite les étiquettes (« il était triste ») au profit de détails précis."
+          ],
+          "attention": "Méthode et pièges fréquents : ne mélangez pas passé simple et présent dans la narration. Un récit au passé garde le passé simple et l’imparfait ; seul le dialogue change de temps. Évitez aussi les descriptions interminables qui arrêtent l’action : deux ou trois phrases bien choisies valent mieux qu’un inventaire."
+        }
+      ]
+    },
+    {
+      "titre": "Construire un récit complet",
+      "introduction": [
+        "Une rédaction de quatrième demande de raconter une histoire complète en une page environ. Une démarche en trois temps évite les maladresses : planifier, rédiger, relire."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Planifier le récit",
+          "contenu": [
+            "On commence par noter le schéma narratif : situation initiale, élément perturbateur, péripéties, dénouement, situation finale. On décide ensuite où placer la description (un lieu clé, un personnage) et quel dialogue révélera une émotion ou une décision. Un plan de cinq lignes suffit.",
+            "Il faut aussi choisir le **point de vue** : un récit à la première personne (« je ») rend les sentiments plus proches, un récit à la troisième personne permet de suivre plusieurs personnages. Une fois choisi, on le garde du début à la fin, sans passer de « je » à « il » dans le même récit."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Mettre la description au service de l’action",
+          "contenu": [
+            "Un bon récit utilise la description pour **annoncer** (le ciel s’assombrit avant la bagarre), **expliquer** (la maison délabrée dit la pauvreté du héros) ou **retarder** (on décrit longuement la porte avant de l’ouvrir, pour faire monter le suspense). Quand on place une description, on se demande toujours : qu’apprend-elle au lecteur ?"
+          ]
+        },
+        {
+          "numero": "3.3",
+          "titre": "Relire et corriger",
+          "contenu": [
+            "La relecture suit une liste de contrôle : les temps sont-ils cohérents ? Les dialogues sont-ils bien ponctués ? Chaque description est-elle utile ? Les connecteurs relient-ils bien les parties ? Y a-t-il des répétitions de mots à remplacer ? On corrige enfin l’orthographe, en particulier les accords du participe passé avec avoir et être."
+          ],
+          "methode": {
+            "titre": "Rédiger un récit enrichi en cinq étapes",
+            "etapes": [
+              "Noter le schéma narratif en cinq lignes.",
+              "Choisir le lieu ou le personnage à décrire et le moment du dialogue.",
+              "Rédiger en gardant le passé simple pour les actions et l’imparfait pour les décors.",
+              "Relier les parties avec des verbes de perception et des connecteurs de temps.",
+              "Relire en vérifiant les temps, la ponctuation du dialogue et l’orthographe."
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Insérer une pause descriptive",
+      "enonce": "Enrichissez la phrase « Awa entra dans la vieille bibliothèque » en ajoutant deux phrases de description à l’imparfait qui font appel à la vue et à l’odorat. Utilisez un verbe de perception pour faire la transition.",
+      "corrige_etapes": [
+        "Proposition : « Awa entra dans la vieille bibliothèque. Elle aperçut de hautes étagères poussiéreuses qui montaient jusqu’au plafond, et une odeur de papier ancien flottait dans la pénombre. »",
+        "Le verbe de perception « aperçut » introduit la description par le regard du personnage ; « montaient » et « flottait » sont à l’imparfait.",
+        "La vue est représentée par « étagères poussiéreuses » et l’odorat par « odeur de papier ancien »."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Antériorité au plus-que-parfait",
+      "enonce": "Complétez avec le verbe entre parenthèses au temps qui convient. a) Quand Ibrahima arriva à Thiès, le train (partir) déjà. b) Elle pleurait parce qu’on (voler) son téléphone. c) Il (prendre) sa décision avant que le jour ne se lève.",
+      "corrige_etapes": [
+        "a) « était déjà parti » : le départ du train est antérieur à l’arrivée d’Ibrahima, donc plus-que-parfait (avec l’auxiliaire être, « partir » étant un verbe de mouvement).",
+        "b) « avait volé » : le vol précède les pleurs, donc plus-que-parfait.",
+        "c) « avait pris » : la décision est antérieure au lever du jour, donc plus-que-parfait."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Ponctuer un dialogue",
+      "enonce": "Mettez en forme ce dialogue avec la ponctuation correcte : Moussa demanda à sa sœur si elle avait fini ses devoirs. Elle répondit qu’il lui restait un exercice de maths. Il proposa de l’aider. Elle accepta en souriant.",
+      "corrige_etapes": [
+        "Proposition : Moussa demanda : — As-tu fini tes devoirs ? / — Il me reste un exercice de maths, répondit-elle. / — Je peux t’aider, proposa-t-il. / — Avec plaisir ! dit-elle en souriant.",
+        "On a transformé le discours rapporté en style direct, avec un tiret par réplique et un retour à la ligne à chaque changement de locuteur.",
+        "Les incises (« répondit-elle », « proposa-t-il », « dit-elle ») sont séparées de la réplique par une virgule et ne prennent pas de majuscule."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Remplacer les étiquettes de sentiments",
+      "enonce": "Réécrivez chaque phrase en montrant le sentiment par le corps ou les gestes, sans nommer l’émotion. a) « Mariama avait peur. » b) « Cheikh était très en colère. » c) « Khady était heureuse. »",
+      "corrige_etapes": [
+        "a) « Mariama recula d’un pas, les mains moites, et son souffle devint court. »",
+        "b) « Cheikh serra les poings, la mâchoire tendue, et claqua la porte sans un mot. »",
+        "c) « Khady rit aux éclats, serra son cahier contre elle et se mit à danser dans la cour. »"
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Raccorder narration et dialogue",
+      "enonce": "Rédigez en quatre ou cinq lignes un passage mêlant une action, un sentiment et une réplique : un élève de Louga attend les résultats du BFEM devant le tableau d’affichage. Utilisez le passé simple, l’imparfait et un verbe de parole précis.",
+      "corrige_etapes": [
+        "Proposition : « Devant le tableau d’affichage, la foule se pressait. Le cœur battant, Ousmane se fraya un passage et chercha son nom. Ses mains tremblaient. Soudain, il le trouva et poussa un cri : — Admis ! Je suis admis ! »",
+        "Vérification des temps : « se pressait », « tremblaient » à l’imparfait (décor, durée) ; « se fraya », « chercha », « trouva », « poussa » au passé simple (actions).",
+        "Le sentiment est montré par le corps (« le cœur battant », « mains tremblaient »), la réplique est introduite par un verbe d’action et ponctuée correctement."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Écrire un récit avec description et dialogue",
+      "enonce": "Sujet d’écriture : un soir, vous rentrez au village à Ziguinchor quand vous découvrez devant votre case un objet inattendu. Racontez la suite en une vingtaine de lignes. Votre récit doit comporter : 1) une description de l’objet ou du lieu (vue et odorat) ; 2) un dialogue d’au moins quatre répliques ; 3) un retour en arrière au plus-que-parfait ; 4) l’expression d’un sentiment par le corps.",
+      "corrige_etapes": [
+        "Plan attendu : situation initiale (le retour au village à la tombée de la nuit), élément perturbateur (la découverte de l’objet), péripéties (le héros s’en approche, interroge un voisin), dénouement (l’origine de l’objet est révélée).",
+        "Indices de réussite : une description à l’imparfait introduite par un verbe de perception (« j’aperçus ») ; un plus-que-parfait pour expliquer ce qui s’était passé avant (« ma mère avait laissé... ») ; un dialogue ponctué avec tirets et verbes de parole variés ; un sentiment montré par le corps (« mes mains tremblaient »).",
+        "Contrôle final : passé simple pour les actions de premier plan, imparfait pour les décors, plus-que-parfait pour l’antériorité, orthographe et accords relus. Un récit qui respecte ces quatre consignes et reste cohérent est complet."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel temps exprime une action antérieure à une autre au passé ?",
+      "options": [
+        "le futur simple",
+        "le plus-que-parfait",
+        "le présent",
+        "l’impératif"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le plus-que-parfait marque l’antériorité."
+    },
+    {
+      "question": "Pour décrire un décor, on emploie surtout :",
+      "options": [
+        "le passé simple",
+        "l’imparfait",
+        "le futur",
+        "le conditionnel"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’imparfait exprime ce qui dure et installe le décor."
+    },
+    {
+      "question": "Un verbe de perception sert à :",
+      "options": [
+        "conclure le récit",
+        "passer naturellement à une description",
+        "poser une question",
+        "supprimer le dialogue"
+      ],
+      "correctIndex": 1,
+      "explanation": "Il justifie la description par le regard du personnage."
+    },
+    {
+      "question": "Dans un dialogue, on change de ligne :",
+      "options": [
+        "à chaque changement de locuteur",
+        "jamais",
+        "à chaque virgule",
+        "à la fin du chapitre uniquement"
+      ],
+      "correctIndex": 0,
+      "explanation": "Chaque locuteur a sa ligne."
+    },
+    {
+      "question": "Quel verbe de parole traduit un ton très bas ?",
+      "options": [
+        "hurla",
+        "chuchota",
+        "rugit",
+        "tonna"
+      ],
+      "correctIndex": 1,
+      "explanation": "Chuchoter, c’est parler à voix très basse."
+    },
+    {
+      "question": "Une description utile doit :",
+      "options": [
+        "arrêter l’action pour longtemps",
+        "servir le récit (annoncer, expliquer, retarder)",
+        "répéter la narration",
+        "remplacer le dialogue"
+      ],
+      "correctIndex": 1,
+      "explanation": "Chaque description a un rôle dans l’histoire."
+    },
+    {
+      "question": "« Il était en colère : on lui avait volé son vélo. » Le plus-que-parfait explique :",
+      "options": [
+        "un événement antérieur",
+        "un événement futur",
+        "une habitude",
+        "un ordre"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le vol précède la colère."
+    },
+    {
+      "question": "Pour montrer la peur sans la nommer, on écrit :",
+      "options": [
+        "« Il avait peur. »",
+        "« Ses mains devinrent moites et il recula. »",
+        "« La peur est mauvaise. »",
+        "« Il dormait. »"
+      ],
+      "correctIndex": 1,
+      "explanation": "On montre l’émotion par le corps et les gestes."
+    },
+    {
+      "question": "Dans la narration d’un récit au passé, on évite :",
+      "options": [
+        "le passé simple",
+        "l’imparfait",
+        "le présent mêlé au passé simple",
+        "le plus-que-parfait"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le présent ne se mélange pas au passé dans la narration."
+    },
+    {
+      "question": "Un connecteur de temps est :",
+      "options": [
+        "soudain",
+        "car",
+        "mais",
+        "donc"
+      ],
+      "correctIndex": 0,
+      "explanation": "Soudain indique un moment de l’action."
+    },
+    {
+      "question": "La liste de contrôle de relecture vérifie notamment :",
+      "options": [
+        "la cohérence des temps et la ponctuation du dialogue",
+        "le nombre de pages du cahier",
+        "la couleur du stylo",
+        "le titre du livre lu"
+      ],
+      "correctIndex": 0,
+      "explanation": "On relit temps, dialogues, répétitions et orthographe."
+    }
+  ],
+  "fiche_memo": [
+    "Un récit enrichi alterne narration, description et dialogue.",
+    "Passé simple pour les actions principales, imparfait pour les décors et la durée, plus-que-parfait pour l’antériorité.",
+    "La transition se fait par un verbe de perception ou un connecteur de temps ou de lieu.",
+    "Dialogue : un tiret ou des guillemets, un retour à la ligne par locuteur, des verbes de parole précis.",
+    "On montre un sentiment par le corps et les gestes plutôt que de le nommer.",
+    "Relire : temps, ponctuation du dialogue, utilité de chaque description, orthographe."
+  ],
+  "lexique": [
+    {
+      "terme": "Narration",
+      "definition": "Partie du récit qui raconte les actions et fait avancer l’histoire."
+    },
+    {
+      "terme": "Description",
+      "definition": "Passage qui montre un lieu, un objet ou un personnage."
+    },
+    {
+      "terme": "Dialogue",
+      "definition": "Échange de paroles rapportées au style direct."
+    },
+    {
+      "terme": "Pause descriptive",
+      "definition": "Moment où l’action s’arrête brièvement pour décrire."
+    },
+    {
+      "terme": "Plus-que-parfait",
+      "definition": "Temps composé de l’imparfait de l’auxiliaire et du participe passé ; il exprime l’antériorité."
+    },
+    {
+      "terme": "Verbe de parole",
+      "definition": "Verbe qui introduit une réplique : dire, demander, murmurer."
+    },
+    {
+      "terme": "Connecteur de temps",
+      "definition": "Mot qui situe les actions dans le temps : soudain, puis, ensuite."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Quels sont les trois éléments d’un récit enrichi ?",
+      "back": "La narration, la description et le dialogue."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Quel temps pour les actions principales ?",
+      "back": "Le passé simple."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Quel temps pour décrire un décor ?",
+      "back": "L’imparfait."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Quel temps pour une action antérieure ?",
+      "back": "Le plus-que-parfait (avait + participe passé, était + participe passé)."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment passer de la narration à la description ?",
+      "back": "Avec un verbe de perception (apercevoir, entendre) ou un connecteur de lieu."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment montrer un sentiment ?",
+      "back": "Par le corps, les gestes et le rythme des phrases, sans nommer l’émotion."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Expression écrite",
+  "resume_court": "Le récit enrichi en classe de quatrième : alterner narration, description et dialogue, mettre la description au service de l’action, exprimer sensations et sentiments, assurer la cohérence des temps (passé simple, imparfait, plus-que-parfait) et soigner les transitions.",
+  "schemas": [
+    {
+      "id": "4e-fr-05-trois-ecritures",
+      "titre": "Narration, description et dialogue dans un récit enrichi",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Frise d'un récit enrichi : narration, description, dialogue alternés et retour en arrière au plus-que-parfait\" style=\"max-width:100%;height:auto;background:#FFFFFF\">\n  <defs><marker id=\"af5\" markerWidth=\"10\" markerHeight=\"8\" refX=\"9\" refY=\"4\" orient=\"auto\"><polygon points=\"0,0 10,4 0,8\" fill=\"#0F172A\"/></marker></defs>\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">Un récit enrichi alterne trois écritures</text>\n  <rect x=\"40\" y=\"70\" width=\"110\" height=\"60\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <rect x=\"150\" y=\"70\" width=\"110\" height=\"60\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <rect x=\"260\" y=\"70\" width=\"110\" height=\"60\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <rect x=\"370\" y=\"70\" width=\"110\" height=\"60\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <rect x=\"480\" y=\"70\" width=\"110\" height=\"60\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <rect x=\"590\" y=\"70\" width=\"90\" height=\"60\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0F172A\" text-anchor=\"middle\">\n    <text x=\"95\" y=\"96\">Narration</text><text x=\"95\" y=\"114\" font-weight=\"400\" font-size=\"11\">passé simple</text>\n    <text x=\"205\" y=\"96\">Description</text><text x=\"205\" y=\"114\" font-weight=\"400\" font-size=\"11\">imparfait</text>\n    <text x=\"315\" y=\"96\">Narration</text><text x=\"315\" y=\"114\" font-weight=\"400\" font-size=\"11\">passé simple</text>\n    <text x=\"425\" y=\"96\">Dialogue</text><text x=\"425\" y=\"114\" font-weight=\"400\" font-size=\"11\">présent, tirets</text>\n    <text x=\"535\" y=\"96\">Narration</text><text x=\"535\" y=\"114\" font-weight=\"400\" font-size=\"11\">passé simple</text>\n    <text x=\"635\" y=\"96\">Dialogue</text><text x=\"635\" y=\"114\" font-weight=\"400\" font-size=\"11\">réplique</text>\n  </g>\n  <path d=\"M 315 140 C 315 200, 205 200, 205 144\" fill=\"none\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#af5)\" stroke-dasharray=\"6 4\"/>\n  <text x=\"260\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#0F172A\">plus-que-parfait : ce qui s’est passé avant</text>\n  <line x1=\"40\" y1=\"250\" x2=\"680\" y2=\"250\" stroke=\"#0F172A\" stroke-width=\"2\" marker-end=\"url(#af5)\"/>\n  <text x=\"680\" y=\"272\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">déroulement du récit</text>\n  <text x=\"40\" y=\"292\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">Les trois types s’enchaînent par des verbes de perception et des connecteurs de temps.</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "La narration fait avancer l’action au passé simple."
+        },
+        {
+          "num": 2,
+          "label": "La description et le dialogue s’insèrent entre les actions, à l’imparfait pour l’une et dans un autre temps pour l’autre."
+        },
+        {
+          "num": 3,
+          "label": "Le plus-que-parfait ramène en arrière pour expliquer ce qui s’est passé avant."
+        }
+      ]
+    }
+  ]
+}
