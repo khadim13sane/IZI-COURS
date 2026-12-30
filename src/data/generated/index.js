@@ -137284,6 +137284,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "3. Cette récupération s'explique par la plasticité cérébrale stimulée par la kinésithérapie répétée : les neurones sains adjacents réorganisent leurs connexions synaptiques et prennent progressivement le relais fonctionnel de la commande de la main droite."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Accident vasculaire cérébral d'un commerçant du marché Sandaga",
+        "enonce": "M. D., commerçant de 58 ans au marché Sandaga de Dakar, est admis aux urgences après un accident vasculaire cérébral : l'obstruction d'une artère de l'hémisphère cérébral gauche a détruit la partie latérale de l'aire motrice primaire. L'examen montre une paralysie du bras droit et de la moitié droite du visage, avec une atteinte moindre de la jambe droite. Le patient comprend ce qu'on lui dit, la sensibilité de sa peau est normale.\n1) Pourquoi la lésion d'un hémisphère gauche entraîne-t-elle une paralysie du côté droit ? Préciser le trajet de la voie motrice.\n2) Pourquoi la main et le visage sont-ils plus touchés que la jambe ? Appuyer la réponse sur l'homoncule de Penfield.\n3) Pourquoi la sensibilité est-elle conservée ?\n4) Après quelques semaines de rééducation, M. D. récupère une partie des mouvements de la main. Proposer une explication.",
+        "corrige_etapes": [
+          "1) Les fibres de la voie pyramidale partent de l'aire motrice primaire (gyrus précentral), descendent par la capsule interne et le tronc cérébral, puis la majorité d'entre elles se croisent au niveau du bulbe rachidien (décussation des pyramides) avant de rejoindre la moelle épinière et les motoneurones. L'hémisphère gauche commande donc les muscles du côté droit du corps : sa destruction paralyse le côté droit.",
+          "2) Sur l'aire motrice primaire, la surface de cortex réservée à une partie du corps est proportionnelle à la précision de ses mouvements, non à sa taille (homoncule de Penfield) : la main et le visage occupent de très grandes zones, placées sur la partie latérale de l'aire, alors que la jambe est représentée sur la face interne de l'hémisphère. La lésion latérale détruit surtout les territoires de la main et du visage et épargne en grande partie celui de la jambe.",
+          "3) La sensibilité est traitée par les aires somesthésiques du gyrus postcentral, situées en arrière de l'aire motrice et non détruites. Les voies sensitives et les aires qui les reçoivent fonctionnent encore, d'où l'absence de trouble de la sensibilité.",
+          "4) Le cortex cérébral est plastique : les neurones voisins de la zone lésée et ceux de l'hémisphère sain peuvent établir de nouvelles connexions (synapses) et prendre en charge une partie de la commande de la main. Les exercices répétés de rééducation stimulent cette réorganisation, ce qui explique la récupération partielle."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -140989,6 +141002,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "Malgré l’insuline abondante, le glucose n’entre pas efficacement dans les cellules cibles (foie, muscles, tissu adipeux) : c’est une insulinorésistance caractéristique du diabète de type 2."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "La glycémie pendant le Ramadan : de la journée de jeûne au ndogou",
+        "enonce": "Pendant le Ramadan, une étudiante de Dakar jeûne de l'aube au coucher du soleil. On mesure sa glycémie et son insulinémie le jour du jeûne et au moment de la rupture (dattes, lait caillé et sucre) :\n\n- Heures : 12 h | 18 h 30 (avant la rupture) | 19 h | 20 h | 21 h\n- Glycémie (g/L) : 0,80 | 0,72 | 1,25 | 1,00 | 0,85\n- Insulinémie (unités arbitraires) : 5 | 4 | 40 | 22 | 10\n\n1) Comparer les valeurs de la glycémie de 12 h à 18 h 30 puis de 18 h 30 à 19 h. Qu'en conclure sur la constance de la glycémie ?\n2) Après plusieurs heures de jeûne, quelle hormone est sécrétée en plus grande quantité ? Par quelles cellules et avec quel effet sur le foie ?\n3) Expliquer la variation de l'insulinémie entre 18 h 30 et 19 h, puis le retour de la glycémie vers $0{,}85\\text{ g.L}^{-1}$.",
+        "corrige_etapes": [
+          "1) Pendant la journée de jeûne la glycémie ne baisse que très peu (de $0{,}80$ à $0{,}72\\text{ g.L}^{-1}$) et reste proche de $0{,}8$ à $1\\text{ g.L}^{-1}$. Après le ndogou elle monte à $1{,}25\\text{ g.L}^{-1}$, puis revient à $0{,}85\\text{ g.L}^{-1}$ en deux heures. La glycémie varie donc dans des limites étroites malgré l'absence d'apport ou l'apport massif de glucose : elle est régulée.",
+          "2) Pendant le jeûne, ce sont les cellules $\\alpha$ des îlots de Langerhans du pancréas qui sécrètent le glucagon, hormone hyperglycémiante. Le glucagon agit sur les cellules du foie : il stimule la glycogénolyse (hydrolyse du glycogène en glucose) et la libération de glucose dans le sang, ce qui compense la consommation de glucose par les tissus et maintient la glycémie.",
+          "3) À la rupture du jeûne, l'absorption intestinale du glucose élève la glycémie. Cette hausse stimule les cellules $\\beta$ des îlots de Langerhans, qui sécrètent de l'insuline : l'insulinémie passe de $4$ à $40$ unités. L'insuline, seule hormone hypoglycémiante, favorise l'entrée du glucose dans les cellules (muscles, tissu adipeux) et sa mise en réserve sous forme de glycogène dans le foie et les muscles (glycogénogenèse). La glycémie redescend, l'insulinémie diminue avec elle (rétrocontrôle négatif) et l'équilibre vers $0{,}85\\text{ g.L}^{-1}$ est retrouvé."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -142458,6 +142483,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "Le patient évite le stade sida, retrouve une immunité fonctionnelle et ne transmet plus le virus par voie sexuelle tant que le traitement est pris régulièrement."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Prévenir la transmission du VIH de la mère à l'enfant",
+        "enonce": "Lors d'une consultation prénatale dans un centre de santé de Ziguinchor, le test de dépistage ELISA d'une femme enceinte est positif ; le test de confirmation (Western Blot) l'est aussi. Elle reçoit un traitement antirétroviral pendant la grossesse. À la naissance, on cherche à savoir si le nouveau-né est infecté. Sa sérologie à $1$ mois est positive. On sait que sans traitement le risque de transmission de la mère à l'enfant va d'environ $15$ à $45\\ \\%$, et qu'il tombe sous $2\\ \\%$ lorsque la mère est correctement traitée.\n1) Que signifient les deux tests positifs chez la mère ? Pourquoi les enchaîne-t-on ?\n2) Pourquoi la sérologie positive du nourrisson ne prouve-t-elle pas qu'il est infecté ?\n3) Quel type d'examen permet de trancher avant l'âge de $18$ mois ? Justifier.\n4) Expliquer comment un traitement antirétroviral de la mère réduit le risque de transmission.",
+        "corrige_etapes": [
+          "1) Les deux tests mettent en évidence des anticorps dirigés contre le VIH : la femme est séropositive, donc infectée. Le test ELISA est sensible mais peut donner de faux positifs ; le Western Blot, plus spécifique, le confirme en identifiant des anticorps contre plusieurs protéines du virus. On les enchaîne pour éviter une erreur de diagnostic.",
+          "2) Pendant la grossesse, les anticorps maternels (IgG) traversent le placenta et passent dans le sang du fœtus. Le nouveau-né d'une mère séropositive possède donc des anticorps anti-VIH, même s'il n'a pas été infecté, et ils persistent plusieurs mois (jusqu'à environ $18$ mois). La sérologie ne distingue pas les anticorps de la mère de ceux que fabriquerait l'enfant.",
+          "3) Il faut rechercher le virus lui-même et non les anticorps : on détecte le génome du VIH (ARN viral ou ADN proviral) par PCR dès les premières semaines de vie. Ce test est positif seulement si l'enfant est réellement infecté.",
+          "4) Les antirétroviraux bloquent des étapes du cycle viral (par exemple la transcriptase inverse ou l'intégrase) et empêchent la multiplication du virus dans les lymphocytes T4 de la mère. La charge virale devient très faible, voire indétectable : le sang, les sécrétions et le lait qui peuvent contaminer l'enfant contiennent beaucoup moins de virus, d'où une transmission rare."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -142924,6 +142962,19 @@ export const GENERATED_CHAPTERS_RAW = [
         "enonce": "Partie II — Compétences méthodologiques (Type BAC S2). Entre 2005 et 2025, la proportion de souches bactériennes résistantes à un antibiotique très utilisé sans ordonnance est passée de 4 % à 52 %. Expliquer ce mécanisme évolutif.",
         "corrige_etapes": [
           "L’usage abusif ou incomplet d’antibiotiques élimine les bactéries sensibles mais laisse survivre et se multiplier les rares mutants résistants (sélection naturelle par l’antibiotique)."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Plaie à la machette et morsure de vipère : vaccin ou sérum ?",
+        "enonce": "À Kolda, un cultivateur se blesse profondément avec une machette souillée de terre. Il n'a jamais été vacciné contre le tétanos. À l'hôpital on lui injecte du sérum antitétanique (anticorps) en un point du corps et la première dose de vaccin antitétanique en un autre point. La même semaine, un enfant mordu par une vipère reçoit un sérum antivenimeux. On suit, en unités arbitraires, la quantité d'anticorps antitétaniques dans le sang du cultivateur selon leur origine :\n\n- Jours : 0 | 7 | 14 | 21 | 28\n- Anticorps apportés par le sérum : 8 | 6 | 4,5 | 3 | 2\n- Anticorps fabriqués après le vaccin : 0 | 0,5 | 2 | 6 | 9\n\n1) Comparer l'évolution des deux courbes. Quel type d'immunité chacune illustre-t-elle ?\n2) Pourquoi injecte-t-on à la fois un sérum et un vaccin au cultivateur ?\n3) Pourquoi le sérum antivenimeux convient-il à l'enfant mordu, alors qu'un vaccin ne conviendrait pas ?\n4) Pourquoi doit-on faire des rappels de vaccin ?",
+        "corrige_etapes": [
+          "1) Les anticorps du sérum sont présents dès le jour $0$ (valeur $8$) puis diminuent régulièrement, car ils sont éliminés : c'est une immunité passive, immédiate mais temporaire, sans mémoire. Les anticorps fabriqués après le vaccin apparaissent avec un retard (presque nuls au jour $7$) puis augmentent jusqu'à $9$ au jour $28$ : c'est une immunité active, lente à s'installer mais durable.",
+          "2) Le sérum protège tout de suite pendant les premiers jours, le temps que l'organisme fabrique ses propres anticorps ; le vaccin déclenche la réponse immunitaire qui prend le relais (les deux courbes se croisent vers le jour $18$). L'association couvre donc la période vulnérable. On les injecte en deux points différents pour que les anticorps du sérum ne neutralisent pas l'antigène du vaccin.",
+          "3) Le venin agit en quelques minutes ou quelques heures : il faut des anticorps immédiatement disponibles, qui neutralisent les toxines du venin. Un vaccin demanderait plusieurs jours pour déclencher la production d'anticorps, ce qui est trop tard.",
+          "4) Après la première injection, la réponse est faible et brève. Les rappels réactivent les lymphocytes mémoire : la réponse secondaire est plus rapide, plus intense et plus durable. Les rappels entretiennent donc une protection à long terme."
         ],
         "necessite_schema": false
       }
@@ -145882,6 +145933,14 @@ export const GENERATED_CHAPTERS_RAW = [
         "enonce": "Un jeune couple non marié souhaite une protection fiable à la fois contre une grossesse non désirée et contre les IST (dont le VIH). Ils envisagent d’utiliser uniquement la méthode du calendrier (Ogino) ou la pilule.\nÉvaluez ces deux propositions de manière argumentée et proposez la solution scientifiquement adaptée.",
         "corrige": "- **Méthode du calendrier** : taux d’échec élevé (cycles variables, survie des spermatozoïdes 3–5 jours) et **aucune protection contre les IST**.\n- **Pilule seule** : excellente efficacité contraceptive en prise rigoureuse, mais **aucune protection contre les IST/VIH**.\n- **Solution adaptée** : utilisation systématique du **préservatif** (seule barrière contre les IST et le VIH), éventuellement associée à une contraception hormonale (**double protection**).",
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "niveau": "Application",
+        "titre": "Implant ou pilule au centre de santé de Pikine",
+        "enonce": "Une jeune femme de $24$ ans consulte la sage-femme d'un centre de santé de Pikine pour choisir un moyen de contraception. La sage-femme lui présente : le préservatif masculin, le dispositif intra-utérin (DIU) au cuivre, la méthode des jours fixes avec le collier du cycle, la pilule combinée et l'implant sous-cutané, qui libère en continu un progestatif seul pendant trois ans.\n1) Classer ces cinq méthodes (mécanique, hormonale, naturelle, etc.).\n2) Expliquer comment un progestatif seul empêche la grossesse.\n3) Elle a un seul partenaire, mais celui-ci a déjà eu des infections sexuellement transmissibles. Quelle méthode devrait-elle utiliser en complément de l'implant ? Pourquoi ?\n4) Après le retrait de l'implant, la fertilité revient en quelques semaines. Pourquoi ?",
+        "corrige": "1) Préservatif masculin : méthode mécanique (barrière). DIU au cuivre : méthode mécanique (le cuivre rend aussi l'utérus hostile aux spermatozoïdes). Collier du cycle (jours fixes) : méthode naturelle fondée sur l'abstinence aux jours féconds. Pilule combinée : méthode hormonale (œstrogène et progestatif). Implant : méthode hormonale (progestatif seul).\n2) Le progestatif agit à plusieurs niveaux : il rend la glaire cervicale épaisse et peu perméable, ce qui bloque les spermatozoïdes ; il maintient l'endomètre mince, impropre à la nidation ; à dose suffisante il exerce un rétrocontrôle négatif sur le complexe hypothalamo-hypophysaire, ce qui diminue la sécrétion de LH et empêche le pic ovulatoire.\n3) Le préservatif : c'est la seule méthode de cette liste qui protège contre les infections sexuellement transmissibles (dont le VIH), alors que l'implant ne protège que contre la grossesse. L'association des deux assure la double protection.\n4) Le progestatif est libéré en continu par l'implant et son effet cesse dès qu'il est retiré et que l'hormone est éliminée. Les rétrocontrôles sur l'axe hypothalamo-hypophyso-ovarien disparaissent, les cycles ovariens reprennent et l'ovulation redevient possible.",
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -147276,6 +147335,14 @@ export const GENERATED_CHAPTERS_RAW = [
         "enonce": "Expliquez biologiquement pourquoi les mariages consanguins (entre cousins germains) augmentent significativement le risque d’apparition de maladies autosomiques récessives rares dans la descendance.",
         "corrige": "Un allèle morbide récessif rare présent chez un ancêtre commun (grand-parent) a une forte probabilité d’être hérité simultanément par les deux cousins germains. Leur union accroît fortement la probabilité de réunir deux allèles identiques par descendance chez l’enfant (**homozygotie $m//m$**), faisant apparaître la maladie récessive.",
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "niveau": "Approfondissement",
+        "titre": "Albinisme dans une famille de Fatick",
+        "enonce": "Dans une famille de Fatick, les parents $I_1$ et $I_2$, d'aspect normal, ont trois enfants : $II_1$, une fille albinos (peau et cheveux dépigmentés, très sensible au soleil), $II_2$, un garçon d'aspect normal, et $II_3$, une fille d'aspect normale. L'albinisme étudié est dû à un allèle $a$ ; l'allèle normal est $A$.\n1) Montrer que l'allèle de l'albinisme est récessif, puis qu'il est porté par un autosome et non par le chromosome $X$.\n2) Donner les génotypes de $I_1$, $I_2$ et $II_1$.\n3) Quelle est la probabilité que $II_2$ soit hétérozygote ?\n4) $II_2$ épouse une femme d'aspect normal d'une famille sans aucun cas d'albinisme (supposée de génotype $A//A$). Quelle est la probabilité que leur premier enfant soit albinos ? soit porteur sain ? Que devient la probabilité d'avoir un enfant albinos s'il épouse sa cousine, dont on suppose qu'elle a elle aussi la probabilité $\\frac{2}{3}$ d'être hétérozygote ?\n5) Quels conseils de protection donner à $II_1$ pour vivre au soleil du Sénégal ?",
+        "corrige": "1) Deux parents d'aspect normal ont une fille albinos : le caractère albinos était donc masqué chez les parents et réapparaît chez l'enfant, l'allèle $a$ est récessif. Si l'allèle était porté par $X$, la fille albinos ($X_a//X_a$) aurait reçu un $X_a$ de son père, qui serait lui-même albinos ; or le père est normal. L'allèle est donc porté par un autosome.\n2) $II_1$ est $a//a$. Elle a reçu un allèle $a$ de chacun de ses parents, qui sont normaux : $I_1$ et $I_2$ sont hétérozygotes $A//a$.\n3) Le croisement $A//a \\times A//a$ donne $\\frac{1}{4}$ $A//A$, $\\frac{2}{4}$ $A//a$, $\\frac{1}{4}$ $a//a$. $II_2$ est d'aspect normal, donc non $a//a$ : parmi les $\\frac{3}{4}$ possibles, $\\frac{2}{4}$ sont hétérozygotes. La probabilité est $\\frac{2/4}{3/4} = \\frac{2}{3}$.\n4) Avec une épouse $A//A$, aucun enfant ne peut être albinos : probabilité $0$. La probabilité qu'un enfant soit porteur sain est $\\frac{2}{3} \\times \\frac{1}{2} = \\frac{1}{3}$. Avec sa cousine, de probabilité $\\frac{2}{3}$ d'être hétérozygote : $p = \\frac{2}{3} \\times \\frac{2}{3} \\times \\frac{1}{4} = \\frac{1}{9} \\approx 11\\ \\%$. Le risque devient notable : l'union entre apparentés augmente la probabilité que deux porteurs d'un même allèle récessif se rencontrent.\n5) L'absence de mélanine ne protège pas des rayons ultraviolets : il faut porter des vêtements couvrants et un chapeau à large bord, utiliser une crème solaire à indice élevé, éviter le plein soleil aux heures chaudes, porter des lunettes de soleil (la vue est aussi fragile) et faire surveiller régulièrement la peau par un médecin.",
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -147722,6 +147789,14 @@ export const GENERATED_CHAPTERS_RAW = [
         "titre": "Type BAC S2 — Identification par empreinte génétique (PCR)",
         "enonce": "Lors d’une enquête médico-légale, une trace infime de sang est retrouvée. On amplifie des séquences polymorphes de l’ADN par PCR puis on compare le profil électrophorétique à celui de 3 suspects A, B et C : toutes les bandes de la trace coïncident exactement avec celles du suspect B.\n1. Quel est le rôle de la PCR dans cette analyse ?\n2. Quelle conclusion peut-on tirer concernant le suspect B et pourquoi cette méthode est-elle fiable ?",
         "corrige": "1. La **PCR** permet de copier des millions de fois les fragments d’ADN présents en quantité infime dans la trace de sang afin de les rendre détectables par électrophorèse.\n2. Le profil du suspect B correspond exactement à la trace biologique (forte présomption que le sang provient de B). Cette méthode est extrêmement fiable car la combinaison des régions hypervariables de l’ADN est **propre à chaque individu** (à l’exception des vrais jumeaux).",
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "niveau": "Approfondissement",
+        "titre": "Le vaccin recombinant contre l'hépatite B",
+        "enonce": "L'hépatite B, causée par un virus (VHB), est fréquente en Afrique de l'Ouest et peut évoluer en hépatite chronique, en cirrhose et en cancer du foie. Au Sénégal, la vaccination des nourrissons contre l'hépatite B est inscrite dans le calendrier vaccinal. Ce vaccin est dit recombinant : il est fabriqué par une levure dans laquelle on a introduit le gène de l'antigène de surface du virus (antigène HBs).\n1) Décrire, dans l'ordre, les étapes de fabrication de ce vaccin en citant les outils du génie génétique utilisés.\n2) Pourquoi ce vaccin ne peut-il pas donner l'hépatite B ?\n3) Quel avantage présente cette méthode sur la production d'un vaccin à partir de virus prélevés chez des malades ?\n4) Comment la vaccination protège-t-elle le nourrisson lors d'un contact ultérieur avec le virus ?",
+        "corrige": "1) a) On isole le gène codant l'antigène HBs à partir du génome du virus. b) On coupe ce gène et un plasmide vecteur avec la même enzyme de restriction, ce qui crée des extrémités cohésives complémentaires. c) On les réunit avec l'ADN ligase pour obtenir un plasmide recombinant. d) On introduit ce plasmide dans des cellules de levure (transformation) et on sélectionne celles qui l'ont reçu, grâce à un gène marqueur. e) On cultive la levure en cuve : elle fabrique l'antigène HBs, qu'on purifie pour en faire le vaccin.\n2) Le vaccin ne contient qu'une protéine du virus, l'antigène HBs, et pas le génome viral ni le virus entier. Il ne peut donc ni se multiplier ni infecter les cellules du foie : il est incapable de provoquer la maladie, mais l'antigène suffit à déclencher une réponse immunitaire.\n3) La production est possible en grande quantité, à un coût plus faible, sans manipuler de virus dangereux ni dépendre de prélèvements de sang de malades. Elle élimine le risque de contamination par d'autres agents infectieux et garantit un produit constant et standardisé.\n4) L'antigène HBs active des lymphocytes B et T qui produisent des anticorps anti-HBs et des cellules mémoire. Lors d'un contact ultérieur avec le virus, la réponse secondaire est rapide et intense : les anticorps neutralisent le virus avant qu'il infecte le foie.",
         "necessite_schema": false
       }
     ],

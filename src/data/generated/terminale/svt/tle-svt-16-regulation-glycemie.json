@@ -290,6 +290,18 @@
         "Malgré l’insuline abondante, le glucose n’entre pas efficacement dans les cellules cibles (foie, muscles, tissu adipeux) : c’est une insulinorésistance caractéristique du diabète de type 2."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "La glycémie pendant le Ramadan : de la journée de jeûne au ndogou",
+      "enonce": "Pendant le Ramadan, une étudiante de Dakar jeûne de l'aube au coucher du soleil. On mesure sa glycémie et son insulinémie le jour du jeûne et au moment de la rupture (dattes, lait caillé et sucre) :\n\n- Heures : 12 h | 18 h 30 (avant la rupture) | 19 h | 20 h | 21 h\n- Glycémie (g/L) : 0,80 | 0,72 | 1,25 | 1,00 | 0,85\n- Insulinémie (unités arbitraires) : 5 | 4 | 40 | 22 | 10\n\n1) Comparer les valeurs de la glycémie de 12 h à 18 h 30 puis de 18 h 30 à 19 h. Qu'en conclure sur la constance de la glycémie ?\n2) Après plusieurs heures de jeûne, quelle hormone est sécrétée en plus grande quantité ? Par quelles cellules et avec quel effet sur le foie ?\n3) Expliquer la variation de l'insulinémie entre 18 h 30 et 19 h, puis le retour de la glycémie vers $0{,}85\\text{ g.L}^{-1}$.",
+      "corrige_etapes": [
+        "1) Pendant la journée de jeûne la glycémie ne baisse que très peu (de $0{,}80$ à $0{,}72\\text{ g.L}^{-1}$) et reste proche de $0{,}8$ à $1\\text{ g.L}^{-1}$. Après le ndogou elle monte à $1{,}25\\text{ g.L}^{-1}$, puis revient à $0{,}85\\text{ g.L}^{-1}$ en deux heures. La glycémie varie donc dans des limites étroites malgré l'absence d'apport ou l'apport massif de glucose : elle est régulée.",
+        "2) Pendant le jeûne, ce sont les cellules $\\alpha$ des îlots de Langerhans du pancréas qui sécrètent le glucagon, hormone hyperglycémiante. Le glucagon agit sur les cellules du foie : il stimule la glycogénolyse (hydrolyse du glycogène en glucose) et la libération de glucose dans le sang, ce qui compense la consommation de glucose par les tissus et maintient la glycémie.",
+        "3) À la rupture du jeûne, l'absorption intestinale du glucose élève la glycémie. Cette hausse stimule les cellules $\\beta$ des îlots de Langerhans, qui sécrètent de l'insuline : l'insulinémie passe de $4$ à $40$ unités. L'insuline, seule hormone hypoglycémiante, favorise l'entrée du glucose dans les cellules (muscles, tissu adipeux) et sa mise en réserve sous forme de glycogène dans le foie et les muscles (glycogénogenèse). La glycémie redescend, l'insulinémie diminue avec elle (rétrocontrôle négatif) et l'équilibre vers $0{,}85\\text{ g.L}^{-1}$ est retrouvé."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

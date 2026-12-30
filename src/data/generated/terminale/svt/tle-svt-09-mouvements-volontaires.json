@@ -241,6 +241,19 @@
         "3. Cette récupération s'explique par la plasticité cérébrale stimulée par la kinésithérapie répétée : les neurones sains adjacents réorganisent leurs connexions synaptiques et prennent progressivement le relais fonctionnel de la commande de la main droite."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Accident vasculaire cérébral d'un commerçant du marché Sandaga",
+      "enonce": "M. D., commerçant de 58 ans au marché Sandaga de Dakar, est admis aux urgences après un accident vasculaire cérébral : l'obstruction d'une artère de l'hémisphère cérébral gauche a détruit la partie latérale de l'aire motrice primaire. L'examen montre une paralysie du bras droit et de la moitié droite du visage, avec une atteinte moindre de la jambe droite. Le patient comprend ce qu'on lui dit, la sensibilité de sa peau est normale.\n1) Pourquoi la lésion d'un hémisphère gauche entraîne-t-elle une paralysie du côté droit ? Préciser le trajet de la voie motrice.\n2) Pourquoi la main et le visage sont-ils plus touchés que la jambe ? Appuyer la réponse sur l'homoncule de Penfield.\n3) Pourquoi la sensibilité est-elle conservée ?\n4) Après quelques semaines de rééducation, M. D. récupère une partie des mouvements de la main. Proposer une explication.",
+      "corrige_etapes": [
+        "1) Les fibres de la voie pyramidale partent de l'aire motrice primaire (gyrus précentral), descendent par la capsule interne et le tronc cérébral, puis la majorité d'entre elles se croisent au niveau du bulbe rachidien (décussation des pyramides) avant de rejoindre la moelle épinière et les motoneurones. L'hémisphère gauche commande donc les muscles du côté droit du corps : sa destruction paralyse le côté droit.",
+        "2) Sur l'aire motrice primaire, la surface de cortex réservée à une partie du corps est proportionnelle à la précision de ses mouvements, non à sa taille (homoncule de Penfield) : la main et le visage occupent de très grandes zones, placées sur la partie latérale de l'aire, alors que la jambe est représentée sur la face interne de l'hémisphère. La lésion latérale détruit surtout les territoires de la main et du visage et épargne en grande partie celui de la jambe.",
+        "3) La sensibilité est traitée par les aires somesthésiques du gyrus postcentral, situées en arrière de l'aire motrice et non détruites. Les voies sensitives et les aires qui les reçoivent fonctionnent encore, d'où l'absence de trouble de la sensibilité.",
+        "4) Le cortex cérébral est plastique : les neurones voisins de la zone lésée et ceux de l'hémisphère sain peuvent établir de nouvelles connexions (synapses) et prendre en charge une partie de la commande de la main. Les exercices répétés de rééducation stimulent cette réorganisation, ce qui explique la récupération partielle."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

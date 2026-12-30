@@ -261,6 +261,19 @@
         "L’usage abusif ou incomplet d’antibiotiques élimine les bactéries sensibles mais laisse survivre et se multiplier les rares mutants résistants (sélection naturelle par l’antibiotique)."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Plaie à la machette et morsure de vipère : vaccin ou sérum ?",
+      "enonce": "À Kolda, un cultivateur se blesse profondément avec une machette souillée de terre. Il n'a jamais été vacciné contre le tétanos. À l'hôpital on lui injecte du sérum antitétanique (anticorps) en un point du corps et la première dose de vaccin antitétanique en un autre point. La même semaine, un enfant mordu par une vipère reçoit un sérum antivenimeux. On suit, en unités arbitraires, la quantité d'anticorps antitétaniques dans le sang du cultivateur selon leur origine :\n\n- Jours : 0 | 7 | 14 | 21 | 28\n- Anticorps apportés par le sérum : 8 | 6 | 4,5 | 3 | 2\n- Anticorps fabriqués après le vaccin : 0 | 0,5 | 2 | 6 | 9\n\n1) Comparer l'évolution des deux courbes. Quel type d'immunité chacune illustre-t-elle ?\n2) Pourquoi injecte-t-on à la fois un sérum et un vaccin au cultivateur ?\n3) Pourquoi le sérum antivenimeux convient-il à l'enfant mordu, alors qu'un vaccin ne conviendrait pas ?\n4) Pourquoi doit-on faire des rappels de vaccin ?",
+      "corrige_etapes": [
+        "1) Les anticorps du sérum sont présents dès le jour $0$ (valeur $8$) puis diminuent régulièrement, car ils sont éliminés : c'est une immunité passive, immédiate mais temporaire, sans mémoire. Les anticorps fabriqués après le vaccin apparaissent avec un retard (presque nuls au jour $7$) puis augmentent jusqu'à $9$ au jour $28$ : c'est une immunité active, lente à s'installer mais durable.",
+        "2) Le sérum protège tout de suite pendant les premiers jours, le temps que l'organisme fabrique ses propres anticorps ; le vaccin déclenche la réponse immunitaire qui prend le relais (les deux courbes se croisent vers le jour $18$). L'association couvre donc la période vulnérable. On les injecte en deux points différents pour que les anticorps du sérum ne neutralisent pas l'antigène du vaccin.",
+        "3) Le venin agit en quelques minutes ou quelques heures : il faut des anticorps immédiatement disponibles, qui neutralisent les toxines du venin. Un vaccin demanderait plusieurs jours pour déclencher la production d'anticorps, ce qui est trop tard.",
+        "4) Après la première injection, la réponse est faible et brève. Les rappels réactivent les lymphocytes mémoire : la réponse secondaire est plus rapide, plus intense et plus durable. Les rappels entretiennent donc une protection à long terme."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
