@@ -1,0 +1,483 @@
+{
+  "id": "4eme-hist-06-traite-consequences-monde",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 6,
+  "titre_chapitre": "Conséquences en Europe, en Amérique et en Asie",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Expliquer comment la traite enrichit l’Europe occidentale.",
+    "Décrire les transformations démographiques et culturelles des Amériques.",
+    "Présenter les effets de la traite dans l’océan Indien et en Asie.",
+    "Montrer le caractère inégal du bilan de la traite pour les continents."
+  ],
+  "prerequis": [
+    "Le commerce triangulaire (chapitre 4).",
+    "Les conséquences de la traite en Afrique (chapitre 5).",
+    "Notions de capital, d’industrie et de métissage."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel port français est un grand port négrier ?",
+      "options": [
+        "Nantes",
+        "Lyon",
+        "Grenoble",
+        "Dijon"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nantes, avec Bordeaux et La Rochelle."
+    },
+    {
+      "question": "Quelle musique est née chez les descendants d’esclaves aux États-Unis ?",
+      "options": [
+        "Le jazz et le blues",
+        "La valse",
+        "Le tango",
+        "Le flamenco"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le blues, puis le jazz."
+    },
+    {
+      "question": "Que produit une raffinerie ?",
+      "options": [
+        "Du sucre raffiné",
+        "Du fer",
+        "Du verre",
+        "Du papier"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle transforme le sucre brut en sucre blanc."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "En Europe : accumulation de richesses",
+      "introduction": [
+        "La traite a profondément transformé l’Europe de l’Ouest. Les villes de la façade atlantique et les familles d’armateurs s’y sont enrichies de façon spectaculaire."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les ports négriers",
+          "contenu": [
+            "Les grands ports comme **Nantes**, **Bordeaux**, **La Rochelle** en France, **Liverpool** et **Bristol** en Angleterre, **Lisbonne** au Portugal ou **Amsterdam** aux Pays-Bas organisent des milliers d’expéditions. Les armateurs y équipent les navires, des banquiers financent le voyage, des assureurs couvrent les risques, des artisans fabriquent les tissus, les armes et les chaînes. Au XVIIIe siècle, la ville de Nantes envoie à elle seule plus de 1 400 expéditions négrières, et Liverpool devient le premier port négrier d’Europe.",
+            "Les produits rapportés d’Amérique, comme le **sucre**, le **coton**, le **café**, le **tabac** et le **cacao**, sont raffinés ou transformés dans les villes. Les **raffineries de sucre**, les ateliers de textile et les manufactures de tabac emploient des milliers d’ouvriers. Des palais, des places et des théâtres sont construits avec ces bénéfices. Les fortunes des familles de négociants se transmettent et se placent dans l’immobilier, les banques et les domaines agricoles."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les capitaux de l’industrialisation",
+          "contenu": [
+            "Les profits du commerce colonial constituent une partie des **capitaux** qui financent la révolution industrielle, en particulier en Angleterre. Les historiens discutent de l’importance exacte de ce rôle, mais s’accordent sur un point : la traite et les plantations ont permis d’accumuler de l’argent, de développer la banque, l’assurance, les chantiers navals, et d’ouvrir des marchés pour les produits fabriqués en Europe (textile, quincaillerie). Le coton cultivé par des esclaves en Amérique alimente les usines de Manchester.",
+            "La traite renforce aussi la **puissance maritime** des États : chantiers navals, marins expérimentés, flottes de guerre pour protéger les routes. Elle favorise la rivalité entre les grandes puissances (France, Angleterre, Hollande), qui se disputent les îles à sucre. Mais elle développe aussi, par contraste, des idées nouvelles : l’horreur de l’esclavage inspire des philosophes et des militants qui ouvriront le mouvement abolitionniste (chapitre 8)."
+          ],
+          "attention": "Méthode et pièges fréquents : ne dites pas que la traite « explique à elle seule » la révolution industrielle. C’est l’un des facteurs, avec le charbon, les inventions techniques et l’épargne. Évitez aussi les chiffres inventés : utilisez les ordres de grandeur du cours. Enfin, n’oubliez pas que les profits ne bénéficient pas à toute la population européenne, mais surtout aux armateurs, aux banquiers et aux planteurs.",
+          "tableau": {
+            "titre": "Les bénéfices de la traite pour l’Europe",
+            "headers": [
+              "Domaine",
+              "Effet",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Commerce",
+                "Enrichissement des ports",
+                "Nantes, Bordeaux, Liverpool"
+              ],
+              [
+                "Industrie",
+                "Raffineries, textile, chantiers navals",
+                "Sucre raffiné, coton de Manchester"
+              ],
+              [
+                "Finance",
+                "Banques et assurances",
+                "Capitaux placés dans les usines"
+              ],
+              [
+                "Puissance",
+                "Flottes plus nombreuses",
+                "Rivalités maritimes entre États"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "4e-hist-06-bilan"
+      ]
+    },
+    {
+      "titre": "En Amérique : plantations, peuplement et cultures nouvelles",
+      "introduction": [
+        "Pour l’Amérique, la traite signifie le peuplement forcé de régions entières et la naissance de sociétés fondées sur l’inégalité."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Des sociétés de plantation",
+          "contenu": [
+            "Plus de **dix millions d’Africains** arrivent en Amérique, surtout au **Brésil** (près de la moitié), dans les **Antilles** (Saint-Domingue, Cuba, Jamaïque, Martinique, Guadeloupe) et dans le Sud des **États-Unis**. Dans ces régions, les esclaves forment parfois la majorité de la population. Ils travaillent du lever au coucher du soleil dans les champs de canne, de coton, de tabac, sous la surveillance de contremaîtres. La société est très inégale : au sommet, les planteurs blancs ; au milieu, des libres de couleur ; à la base, les esclaves.",
+            "Le système produit une **ségrégation** et un **racisme** durables. Les lois et les habitudes classent les personnes selon leur origine et leur couleur de peau. Même après l’abolition de l’esclavage, ces inégalités persistent pendant longtemps : lois ségrégationnistes dans le Sud des États-Unis jusqu’aux années 1960, discriminations au Brésil et aux Antilles. Étudier cette histoire aide à comprendre les luttes pour l’égalité des droits, comme celles de Martin Luther King."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer une part",
+              "enonce": "Sur environ 10 millions d’Africains arrivés en Amérique, 4 millions vont au Brésil. Quelle part cela représente-t-il ?",
+              "etapes": [
+                "La part est $\\dfrac{4}{10} = 0{,}4$, soit 40 %."
+              ],
+              "conclusion": "Le Brésil reçoit environ quatre captifs sur dix, ce qui en fait le plus grand pays d’arrivée de la traite."
+            }
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Une culture afro-américaine",
+          "contenu": [
+            "Malgré l’oppression, les Africains et leurs descendants conservent et transforment leurs cultures. De ce mélange avec les cultures européennes et amérindiennes naissent des créations nouvelles : le **blues**, le **jazz**, le **gospel** et le **rock** aux États-Unis ; la **samba** et la **capoeira** au Brésil ; le **reggae** en Jamaïque ; le **vaudou** et le **candomblé** pour les religions ; des langues créoles ; des cuisines (gombo, feijoada) ; des contes, comme ceux de Bouki l’hyène et de Leuk le lièvre, héros des récits wolof devenus célèbres aux Antilles et en Haïti.",
+            "Beaucoup de rythmes d’Afrique de l’Ouest, dont ceux du Sénégal, se retrouvent dans ces musiques. Le **tambour**, le chant à plusieurs voix, la danse et la parole improvisée sont des héritages africains. Aujourd’hui, des artistes sénégalais comme Youssou N’Dour dialoguent avec des musiciens des Amériques. Le retour de personnes d’ascendance africaine vers le Sénégal, notamment à Gorée, est devenu un acte de mémoire et de réconciliation."
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "En Asie et dans l’océan Indien",
+      "introduction": [
+        "La traite ne concerne pas seulement l’Atlantique. Elle a aussi des effets dans l’océan Indien et soutient l’expansion européenne en Asie."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Des profits qui financent l’expansion",
+          "contenu": [
+            "Les profits tirés de l’Amérique et de l’Afrique aident les compagnies européennes à armer des navires et des soldats pour l’Asie. La **Compagnie hollandaise des Indes orientales** et la **Compagnie britannique des Indes** s’appuient sur des capitaux nés du grand commerce. Les marchandises asiatiques (soie, épices, thé, indiennes) sont parfois échangées contre des captifs en Afrique : les cotonnades indiennes servent de monnaie d’échange sur les côtes africaines.",
+            "Ces échanges renforcent la domination des Européens sur les mers, mais pas encore sur les terres asiatiques, qui résistent jusqu’au XIXe siècle. L’Inde, par exemple, passe sous contrôle britannique par étapes, à partir de la bataille de Plassey en 1757. Dans ce processus, la richesse accumulée grâce à la traite joue un rôle de soutien."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Les îles de l’océan Indien",
+          "contenu": [
+            "Dans l’**océan Indien**, des captifs d’Afrique orientale et de Madagascar sont déportés vers les **Mascareignes** (La Réunion, île Maurice) et vers les plantations de sucre ou de girofle. Les Français y développent des plantations à partir du XVIIIe siècle. Une traite orientale, à destination du monde arabe et de l’Inde, existe depuis des siècles et se poursuit, notamment depuis Zanzibar. Elle est parfois appelée traite arabo-musulmane, bien que les acteurs en soient divers.",
+            "Ces traites ont des effets semblables à ceux de la traite atlantique, avec des pertes humaines et des déplacements de populations, mais elles sont moins étudiées. En comparant les trois traites (atlantique, orientale, transsaharienne), on comprend que l’esclavage a touché de nombreuses régions, mais que la traite atlantique, par son ampleur et sa durée, a eu le plus de conséquences sur les Amériques et l’Europe."
+          ],
+          "methode": {
+            "titre": "Faire un bilan historique",
+            "etapes": [
+              "Choisir les espaces à comparer (Afrique, Europe, Amérique, Asie).",
+              "Pour chacun, indiquer les gains et les pertes avec des exemples précis.",
+              "Nuancer : distinguer les bénéficiaires et les victimes.",
+              "Conclure par un jugement argumenté."
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Les ports négriers",
+      "enonce": "Citez quatre ports négriers européens et deux activités qu’ils développent grâce à la traite.",
+      "corrige_etapes": [
+        "Nantes, Bordeaux, Liverpool et Bristol sont de grands ports négriers ; Lisbonne et Amsterdam aussi.",
+        "Ils développent des raffineries de sucre et des ateliers de textile.",
+        "Ils développent aussi les banques, les assurances et les chantiers navals."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Vocabulaire",
+      "enonce": "Définissez : raffinerie, ségrégation, créole, afro-américain.",
+      "corrige_etapes": [
+        "Une raffinerie est une usine qui transforme le sucre brut en sucre blanc.",
+        "La ségrégation est la séparation légale ou de fait entre groupes selon l’origine ou la couleur.",
+        "Une langue créole est née du contact entre langues d’Europe et d’Afrique ; afro-américain qualifie ce qui vient des descendants d’Africains aux Amériques."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calcul de part",
+      "enonce": "Sur 10 millions d’Africains arrivés en Amérique, 4 millions vont au Brésil et 1 million aux États-Unis. Quelles parts cela représente-t-il ?",
+      "corrige_etapes": [
+        "Brésil : $\\dfrac{4}{10} = 0{,}4$, soit 40 %.",
+        "États-Unis : $\\dfrac{1}{10} = 0{,}1$, soit 10 %.",
+        "Le Brésil reçoit donc quatre fois plus de captifs que les États-Unis."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Traite et industrie",
+      "enonce": "Expliquez en quoi la traite a contribué à enrichir l’Europe et à préparer l’industrialisation.",
+      "corrige_etapes": [
+        "Elle enrichit les ports, les armateurs et les banquiers, grâce au commerce du sucre, du coton et des captifs.",
+        "Ces capitaux financent usines, chantiers navals et banques, notamment en Angleterre.",
+        "Le coton cultivé par des esclaves approvisionne les usines de Manchester, mais ce n’est qu’un facteur parmi d’autres."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Héritages culturels",
+      "enonce": "Citez trois créations culturelles nées chez les descendants d’Africains aux Amériques et leur lien avec l’Afrique.",
+      "corrige_etapes": [
+        "Le jazz et le blues aux États-Unis, la samba au Brésil, le reggae en Jamaïque.",
+        "Elles reprennent des rythmes, des chants et des instruments d’Afrique de l’Ouest, comme le tambour.",
+        "Elles se sont enrichies au contact des cultures européennes et amérindiennes, d’où leur caractère métissé."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Un bilan pour le monde",
+      "enonce": "Sujet : montrez que la traite a transformé les trois continents bordant l’Atlantique.",
+      "corrige_etapes": [
+        "Introduction : environ 12 millions d’Africains sont embarqués entre le XVIe et le XIXe siècle pour le profit de l’Europe.",
+        "En Europe : enrichissement des ports (Nantes, Liverpool), raffineries, banques, capitaux pour l’industrie, puissance maritime renforcée.",
+        "En Amérique : plus de dix millions d’Africains, sociétés de plantation, racisme et ségrégation durables, mais aussi culture afro-américaine (jazz, samba, reggae) ; en Asie et dans l’océan Indien : compagnies financées, plantations des Mascareignes.",
+        "Conclusion : un bilan inégal, qui enrichit l’Europe et les planteurs, mais dévaste l’Afrique et marque durablement les sociétés américaines."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel port anglais est le premier port négrier d’Europe ?",
+      "options": [
+        "Liverpool",
+        "Londres seulement",
+        "Manchester",
+        "Oxford"
+      ],
+      "correctIndex": 0,
+      "explanation": "Liverpool, au XVIIIe siècle."
+    },
+    {
+      "question": "Où va près de la moitié des captifs africains arrivés en Amérique ?",
+      "options": [
+        "Au Brésil",
+        "Au Canada",
+        "En Argentine",
+        "Au Mexique"
+      ],
+      "correctIndex": 0,
+      "explanation": "Au Brésil."
+    },
+    {
+      "question": "Quelle musique est née aux États-Unis chez les descendants d’esclaves ?",
+      "options": [
+        "Le jazz",
+        "La valse",
+        "Le fado",
+        "L’opéra"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le jazz, avec le blues."
+    },
+    {
+      "question": "Que fabrique une raffinerie de sucre ?",
+      "options": [
+        "Du sucre blanc",
+        "Des fusils",
+        "Du papier",
+        "Du fer"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle raffine le sucre brut."
+    },
+    {
+      "question": "Où est née la samba ?",
+      "options": [
+        "Au Brésil",
+        "Au Canada",
+        "En Chine",
+        "En Égypte"
+      ],
+      "correctIndex": 0,
+      "explanation": "Au Brésil."
+    },
+    {
+      "question": "Que signifie « ségrégation » ?",
+      "options": [
+        "Séparation entre groupes selon l’origine",
+        "Un impôt",
+        "Une fête",
+        "Un traité"
+      ],
+      "correctIndex": 0,
+      "explanation": "Séparation légale ou de fait."
+    },
+    {
+      "question": "Quelle compagnie hollandaise commerce avec l’Asie ?",
+      "options": [
+        "La Compagnie des Indes orientales",
+        "La Compagnie du Sénégal",
+        "La Banque de France",
+        "La Ligue hanséatique"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle est fondée en 1602."
+    },
+    {
+      "question": "Quelle île de l’océan Indien est une plantation française de sucre ?",
+      "options": [
+        "La Réunion",
+        "Gorée",
+        "Carabane",
+        "Zanzibar seulement"
+      ],
+      "correctIndex": 0,
+      "explanation": "La Réunion (Mascareignes)."
+    },
+    {
+      "question": "En quelle année la bataille de Plassey ouvre-t-elle la domination britannique en Inde ?",
+      "options": [
+        "1757",
+        "1444",
+        "1848",
+        "1960"
+      ],
+      "correctIndex": 0,
+      "explanation": "1757."
+    },
+    {
+      "question": "Que cultivent surtout les esclaves du Sud des États-Unis ?",
+      "options": [
+        "Le coton et le tabac",
+        "Le blé",
+        "La vigne",
+        "L’olivier"
+      ],
+      "correctIndex": 0,
+      "explanation": "Coton, tabac, riz."
+    },
+    {
+      "question": "Quel héritage africain est central dans le blues et le jazz ?",
+      "options": [
+        "Le rythme et le chant",
+        "Le violon",
+        "L’orgue",
+        "La harpe celtique"
+      ],
+      "correctIndex": 0,
+      "explanation": "Rythmes, chants, appels et réponses."
+    }
+  ],
+  "fiche_memo": [
+    "Ports négriers : Nantes, Bordeaux, Liverpool, Bristol, Lisbonne.",
+    "Les profits de la traite financent banques, raffineries et capitaux pour l’industrie.",
+    "Plus de dix millions d’Africains en Amérique, près de la moitié au Brésil.",
+    "Sociétés de plantation, racisme et ségrégation durables.",
+    "Cultures afro-américaines : blues, jazz, samba, reggae, créole.",
+    "Océan Indien : Mascareignes, traite orientale, compagnies des Indes."
+  ],
+  "lexique": [
+    {
+      "terme": "Port négrier",
+      "definition": "Port d’où partent les navires qui pratiquent la traite."
+    },
+    {
+      "terme": "Raffinerie",
+      "definition": "Usine qui purifie le sucre brut."
+    },
+    {
+      "terme": "Armateur",
+      "definition": "Personne qui équipe et finance des navires."
+    },
+    {
+      "terme": "Ségrégation",
+      "definition": "Séparation de groupes selon l’origine ou la couleur de peau."
+    },
+    {
+      "terme": "Afro-américain",
+      "definition": "Qui concerne les descendants d’Africains aux Amériques."
+    },
+    {
+      "terme": "Créole",
+      "definition": "Langue ou culture née du contact entre Européens, Africains et autochtones."
+    },
+    {
+      "terme": "Mascareignes",
+      "definition": "Îles de l’océan Indien : La Réunion, île Maurice, Rodrigues."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Lieu",
+      "front": "Premier port négrier d’Europe ?",
+      "back": "Liverpool."
+    },
+    {
+      "tag": "Chiffre",
+      "front": "Part des captifs arrivés au Brésil ?",
+      "back": "Près de la moitié."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’une raffinerie ?",
+      "back": "Une usine qui transforme le sucre brut en sucre blanc."
+    },
+    {
+      "tag": "Culture",
+      "front": "Quelles musiques naissent chez les descendants d’esclaves ?",
+      "back": "Blues, jazz, samba, reggae."
+    },
+    {
+      "tag": "Cause",
+      "front": "Comment la traite aide-t-elle l’industrie ?",
+      "back": "Elle fournit des capitaux et des marchés."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment faire un bilan historique ?",
+      "back": "Espaces, gains et pertes, nuance, conclusion."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : La traite négrière",
+  "resume_court": "Étudier les effets de la traite hors d’Afrique : enrichissement des ports européens et préparation de l’industrialisation, naissance de sociétés esclavagistes puis métissées en Amérique, effets sur l’océan Indien et l’Asie.",
+  "schemas": [
+    {
+      "id": "4e-hist-06-bilan",
+      "titre": "Les conséquences de la traite hors d’Afrique",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des conséquences de la traite hors d’Afrique : enrichissement des ports et de l’industrie en Europe, société de plantation et culture afro-américaine en Amérique, plantations des îles de l’océan Indien et intérêts en Asie\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Une traite, trois continents transformés</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"150\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"127\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">EUROPE</text><text x=\"127\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Ports : Nantes, Bordeaux,</text><text x=\"127\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Liverpool, Bristol, Lisbonne</text><text x=\"127\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Banques, assurances, raffineries</text><text x=\"127\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Capitaux pour l’industrie</text><text x=\"127\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Enrichissement</text>\n  <rect x=\"252\" y=\"40\" width=\"215\" height=\"150\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">AMÉRIQUE</text><text x=\"360\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Plantations de sucre, coton</text><text x=\"360\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Brésil, Antilles, Sud des États-Unis</text><text x=\"360\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Peuplement africain forcé</text><text x=\"360\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Blues, jazz, samba, reggae</text><text x=\"360\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Sociétés esclavagistes puis métissées</text>\n  <rect x=\"485\" y=\"40\" width=\"215\" height=\"150\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"592\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">ASIE ET OCÉAN INDIEN</text><text x=\"592\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Compagnies des Indes</text><text x=\"592\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">financées par les profits</text><text x=\"592\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Mascareignes : sucre</text><text x=\"592\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">et traite vers l’océan Indien</text><text x=\"592\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Puissance maritime renforcée</text>\n  <rect x=\"20\" y=\"210\" width=\"680\" height=\"70\" rx=\"10\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"234\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Un bilan inégal</text>\n  <text x=\"360\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">L’Europe et les planteurs s’enrichissent ; l’Afrique est vidée de ses habitants</text><text x=\"360\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Les descendants des captifs construisent des cultures nouvelles</text>\n  <text x=\"360\" y=\"312\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Comparaison : la musique sénégalaise (mbalax) garde des liens rythmiques avec les musiques afro-américaines</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Europe : ports, banques, raffineries, capitaux pour l’industrie."
+        },
+        {
+          "num": 2,
+          "label": "Amérique : plantations, peuplement africain forcé, cultures afro-américaines."
+        },
+        {
+          "num": 3,
+          "label": "Asie et océan Indien : financement des compagnies, plantations des Mascareignes."
+        }
+      ]
+    }
+  ]
+}

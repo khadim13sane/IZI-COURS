@@ -1,0 +1,478 @@
+{
+  "id": "4eme-hist-05-traite-consequences-afrique",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 5,
+  "titre_chapitre": "Conséquences de la traite en Afrique",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Mesurer l’impact démographique de la traite pour l’Afrique.",
+    "Expliquer le cercle vicieux entre armes, guerres et captures.",
+    "Décrire les conséquences économiques, sociales et politiques.",
+    "Citer des formes de résistance à la traite."
+  ],
+  "prerequis": [
+    "Le fonctionnement du commerce triangulaire (chapitre 4).",
+    "Notions de démographie : population, natalité, mortalité.",
+    "Les royaumes sénégambiens (Cayor, Jolof, Fouta Toro)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Que désigne le mot « razzia » ?",
+      "options": [
+        "Une attaque pour piller et capturer",
+        "Une fête",
+        "Un marché",
+        "Une récolte"
+      ],
+      "correctIndex": 0,
+      "explanation": "Attaque brutale pour piller et prendre des captifs."
+    },
+    {
+      "question": "Qui est capturé en priorité par les négriers ?",
+      "options": [
+        "Les jeunes adultes",
+        "Les rois uniquement",
+        "Les vieillards",
+        "Les marchands européens"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les hommes et femmes de 15 à 35 ans."
+    },
+    {
+      "question": "Quel royaume du Sénégal actuel a eu pour dirigeant l’Almamy Abdoul Kader Kane ?",
+      "options": [
+        "Le Fouta Toro",
+        "Le Sine",
+        "Le Saloum",
+        "Le Baol"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Fouta Toro, dans la vallée du fleuve Sénégal."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Une saignée démographique",
+      "introduction": [
+        "La première conséquence de la traite en Afrique est humaine. Pendant plus de deux siècles, le continent perd chaque année des milliers de personnes jeunes et en bonne santé."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Des millions de victimes",
+          "contenu": [
+            "Environ **12 millions** d’Africains sont embarqués vers l’Amérique entre le XVIe et le XIXe siècle. Mais le chiffre réel des victimes est beaucoup plus élevé, car il faut ajouter ceux qui meurent pendant les **razzias**, pendant la longue marche vers la côte, dans les forts ou pendant la traversée. Les captifs ont presque toujours entre 15 et 35 ans : les négriers choisissent les plus forts, **hommes et femmes en âge de travailler et d’avoir des enfants**. Un village qui perd ses jeunes perd en même temps ses futurs parents.",
+            "Résultat : la **population africaine stagne**, alors que celles de l’Europe et de l’Asie augmentent nettement aux XVIIe et XVIIIe siècles. Certaines régions sont particulièrement touchées : la Sénégambie, la Côte de l’Or, le golfe du Bénin, le Congo et l’Angola. Des villages entiers sont abandonnés, des terres restent en friche, et des peuples se réfugient dans des zones difficiles d’accès (collines, forêts, îles) pour échapper aux raids."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Un déséquilibre des sociétés",
+          "contenu": [
+            "La traite prend plus d’hommes que de femmes, ce qui crée un **déséquilibre** entre les sexes dans les sociétés africaines. Les familles sont brisées, les enfants grandissent sans leurs parents, les anciens manquent de soutien. Les savoir-faire se transmettent moins bien, car les artisans et les cultivateurs qui les détiennent sont capturés. La peur devient une habitude : on construit des villages fortifiés, on dort armé, on évite les routes. Ce climat d’**insécurité permanente** freine les échanges, l’école coranique et l’agriculture."
+          ],
+          "attention": "Méthode et pièges fréquents : ne dites pas que « l’Afrique s’est vendue elle-même ». Certains souverains et marchands ont participé à la traite, mais le système a été conçu, financé et armé par les Européens, et la plupart des populations en ont été les victimes. Ne faites pas non plus de généralités : les effets varient selon les régions et les périodes. Donnez toujours un exemple précis (Sénégambie, Kongo, Dahomey).",
+          "tableau": {
+            "titre": "Les effets démographiques de la traite",
+            "headers": [
+              "Cause",
+              "Effet sur la population",
+              "Effet sur la société"
+            ],
+            "rows": [
+              [
+                "Capture des 15-35 ans",
+                "Moins de naissances et de travailleurs",
+                "Familles brisées, manque de bras"
+              ],
+              [
+                "Razzias et guerres",
+                "Morts et réfugiés",
+                "Villages abandonnés"
+              ],
+              [
+                "Marches vers la côte",
+                "Décès avant l’embarquement",
+                "Peur et méfiance généralisées"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "4e-hist-05-cercle"
+      ]
+    },
+    {
+      "titre": "Insécurité, guerres et recomposition des pouvoirs",
+      "introduction": [
+        "La traite ne vide pas seulement les villages : elle transforme aussi les États et les rapports de force."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Les armes à feu et le cercle vicieux",
+          "contenu": [
+            "Les Européens donnent des **fusils** et de la poudre en échange de captifs. Un chef qui possède des armes devient plus puissant que ses voisins, ce qui l’incite à les attaquer pour prendre de nouveaux captifs et acheter encore plus de fusils. Chaque royaume est obligé de s’armer pour ne pas être vaincu, et donc de livrer des captifs. C’est un véritable **cercle vicieux** : plus il y a de guerres, plus il y a de captifs ; plus il y a de captifs, plus on peut acheter d’armes.",
+            "En Sénégambie, les guerriers de la couronne appelés **ceddo** participent à ces razzias et pillent aussi les paysans de leur propre royaume. Ailleurs, certains États s’agrandissent grâce à la traite : le **Dahomey** (Abomey) et l’**Empire ashanti** (Asante) deviennent puissants en vendant des captifs et en achetant des armes. Mais cette puissance est fragile, car elle dépend de la demande européenne et provoque une peur durable chez leurs voisins."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Mesurer un écart de population",
+              "enonce": "Une région compte 200 000 habitants. La traite en emporte 15 000 par génération pendant quatre générations. Quel est le total des pertes, et quel pourcentage de la population initiale cela représente-t-il ?",
+              "etapes": [
+                "Les pertes sont $15\\,000 \\times 4 = 60\\,000$.",
+                "Le pourcentage est $\\dfrac{60\\,000}{200\\,000} = 0{,}3$, soit 30 %."
+              ],
+              "conclusion": "La région perd 60 000 personnes, soit 30 % de sa population initiale, sans compter les enfants qui ne sont pas nés."
+            }
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Des royaumes fragilisés",
+          "contenu": [
+            "Dans le **Kongo**, le roi Afonso Ier, converti au christianisme, écrit en **1526** au roi du Portugal pour se plaindre : les marchands portugais enlèvent ses sujets, y compris des nobles, et dépeuplent son royaume. Sa lettre reste sans effet. Au Sénégal, la traite aggrave les rivalités entre le Cayor, le Baol, le Walo et les autres royaumes issus du Jolof. Les rois dépendent des armes et des produits européens, et les communautés musulmanes, qui refusent d’être vendues, entrent en conflit avec les souverains et leurs ceddo.",
+            "Ces tensions préparent les révolutions religieuses du XVIIIe siècle, comme celle du **Fouta Toro** en 1776. Elles expliquent aussi pourquoi l’Afrique est plus fragile face aux conquêtes coloniales du XIXe siècle : des États épuisés, divisés et dépendants des armes européennes résistent plus difficilement aux troupes françaises ou britanniques."
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Ruine économique et résistances",
+      "introduction": [
+        "La traite perturbe aussi l’économie. Mais les Africains ne subissent pas sans réagir : les résistances prennent de nombreuses formes."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Une économie appauvrie",
+          "contenu": [
+            "L’agriculture et l’artisanat manquent de bras. Les champs sont moins cultivés, les ateliers de forge, de tissage et de poterie ferment, car les artisans sont capturés ou fuient. Les marchandises européennes, souvent de peu de valeur (verroterie, tissus industriels bon marché), concurrencent les produits locaux. Les royaumes s’habituent à acheter plutôt qu’à produire, et leur économie devient dépendante d’un seul « produit » : les captifs. Le commerce de l’or, de l’ivoire ou de la gomme ne suffit pas à compenser.",
+            "Quelques effets limités existent : l’arrivée de **plantes américaines** (maïs, manioc, haricots, **arachide**) enrichit l’alimentation africaine. L’arachide, venue du Brésil, deviendra au XIXe siècle la grande culture du Sénégal. Mais ces apports ne compensent pas l’ampleur des pertes humaines. Les sociétés africaines gardent aussi leur dynamisme culturel : les langues, les religions et les musiques voyagent avec les captifs et se transforment en Amérique."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Les formes de résistance",
+          "contenu": [
+            "Les résistances sont nombreuses. À bord des navires, des captifs se **révoltent**, tuent des membres d’équipage ou se jettent à la mer. Dans les comptoirs, des évasions ont lieu. Sur le continent, des populations fuient dans des refuges ou construisent des villages fortifiés. Certains souverains s’opposent à la traite : au **Fouta Toro**, l’**Almamy Abdoul Kader Kane**, au pouvoir de 1776 à 1807, interdit le passage des convois de captifs sur son territoire et défend le principe qu’un musulman ne peut pas être vendu. Au **Kongo**, Afonso Ier proteste. Des chefs refusent de vendre leurs sujets.",
+            "Ces résistances rappellent que l’Afrique n’est pas une victime passive. Elles s’ajoutent à celles menées en Amérique, où les esclaves fuient, forment des communautés de marrons ou se soulèvent. Dans le chapitre 8, on verra que cette lutte, mêlée à celle des abolitionnistes européens, finit par abattre le système."
+          ],
+          "methode": {
+            "titre": "Rédiger un paragraphe sur les conséquences",
+            "etapes": [
+              "Annoncer une conséquence précise (démographique, politique, économique).",
+              "Donner un fait daté ou un exemple (Sénégambie, Kongo).",
+              "Expliquer le lien entre la traite et la conséquence.",
+              "Conclure par l’effet à long terme pour l’Afrique."
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Les victimes de la traite",
+      "enonce": "Pourquoi les négriers choisissent-ils surtout des captifs de 15 à 35 ans ? Quelle conséquence pour l’Afrique ?",
+      "corrige_etapes": [
+        "Ils veulent des personnes fortes, capables de travailler dans les plantations et les mines.",
+        "Ce sont aussi les adultes qui assurent les naissances et les récoltes dans les villages.",
+        "Leur perte freine la croissance de la population et affaiblit l’économie des régions touchées."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Vocabulaire",
+      "enonce": "Définissez : razzia, ceddo, cercle vicieux, résistance.",
+      "corrige_etapes": [
+        "Une razzia est une attaque rapide pour piller et capturer des hommes.",
+        "Les ceddo sont les guerriers de la couronne dans les royaumes sénégambiens, qui participent aux razzias.",
+        "Un cercle vicieux est une situation qui s’aggrave elle-même ; une résistance est une action pour refuser ou combattre la traite."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calcul de pertes",
+      "enonce": "Une région de 400 000 habitants perd 20 000 personnes par génération pendant trois générations. Quel pourcentage de la population initiale cela représente-t-il ?",
+      "corrige_etapes": [
+        "Les pertes sont $20\\,000 \\times 3 = 60\\,000$.",
+        "Le pourcentage est $\\dfrac{60\\,000}{400\\,000} = 0{,}15$, soit 15 %.",
+        "Cette perte, ajoutée aux naissances manquantes, explique la stagnation de la population africaine."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Le rôle des fusils",
+      "enonce": "Expliquez comment l’achat de fusils entretient les guerres en Afrique.",
+      "corrige_etapes": [
+        "Les chefs vendent des captifs pour acheter des armes européennes.",
+        "Les voisins doivent s’armer à leur tour pour ne pas être capturés, ce qui multiplie les razzias et les guerres.",
+        "Plus il y a de captifs vendus, plus il y a d’armes, d’où un cercle vicieux difficile à rompre."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Deux résistances",
+      "enonce": "Citez deux formes de résistance à la traite et un exemple sénégalais.",
+      "corrige_etapes": [
+        "À bord des navires, des révoltes de captifs ; sur le continent, des fuites vers des refuges.",
+        "Certains souverains refusent de collaborer, comme Afonso Ier du Kongo qui écrit au roi du Portugal en 1526.",
+        "Exemple sénégalais : l’Almamy Abdoul Kader Kane, au Fouta Toro, interdit le passage des convois de captifs."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Les conséquences de la traite en Afrique",
+      "enonce": "Sujet : montrez que la traite négrière a affaibli l’Afrique tout en suscitant des résistances.",
+      "corrige_etapes": [
+        "Introduction : environ 12 millions d’Africains sont embarqués entre le XVIe et le XIXe siècle, sans compter les victimes des razzias.",
+        "Première partie : saignée démographique (jeunes de 15 à 35 ans), déséquilibre des sociétés, villages abandonnés, stagnation de la population.",
+        "Deuxième partie : cercle vicieux des fusils et des razzias, royaumes fragilisés (Sénégambie, Kongo), économie appauvrie, mais aussi résistances (révoltes, Almamy Abdoul Kader Kane, Afonso Ier).",
+        "Conclusion : la traite laisse un continent affaibli, plus vulnérable à la colonisation du XIXe siècle."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel âge ont le plus souvent les captifs ?",
+      "options": [
+        "15 à 35 ans",
+        "60 à 80 ans",
+        "0 à 3 ans",
+        "40 à 60 ans"
+      ],
+      "correctIndex": 0,
+      "explanation": "Des jeunes adultes en pleine force."
+    },
+    {
+      "question": "Que désigne le mot « razzia » ?",
+      "options": [
+        "Une attaque pour piller et capturer",
+        "Un impôt",
+        "Une récolte",
+        "Une prière"
+      ],
+      "correctIndex": 0,
+      "explanation": "Une attaque brutale pour capturer des captifs."
+    },
+    {
+      "question": "Qui sont les ceddo en Sénégambie ?",
+      "options": [
+        "Des guerriers de la couronne",
+        "Des marabouts",
+        "Des pêcheurs",
+        "Des marchands européens"
+      ],
+      "correctIndex": 0,
+      "explanation": "Guerriers qui servent le roi."
+    },
+    {
+      "question": "Quel roi du Kongo écrit au roi du Portugal en 1526 ?",
+      "options": [
+        "Afonso Ier",
+        "Soundiata",
+        "Askia Mohammed",
+        "Lat Dior"
+      ],
+      "correctIndex": 0,
+      "explanation": "Afonso Ier se plaint des enlèvements."
+    },
+    {
+      "question": "Quel Almamy interdit le passage des convois de captifs au Fouta Toro ?",
+      "options": [
+        "Abdoul Kader Kane",
+        "El Hadji Omar",
+        "Samory Touré",
+        "Alboury Ndiaye"
+      ],
+      "correctIndex": 0,
+      "explanation": "Abdoul Kader Kane."
+    },
+    {
+      "question": "Quel effet la traite a-t-elle sur la population africaine ?",
+      "options": [
+        "Elle stagne",
+        "Elle explose",
+        "Elle double",
+        "Elle disparaît entièrement"
+      ],
+      "correctIndex": 0,
+      "explanation": "Stagnation pendant plus de deux siècles."
+    },
+    {
+      "question": "Quelle plante américaine devient une grande culture du Sénégal ?",
+      "options": [
+        "L’arachide",
+        "Le coton industriel",
+        "Le blé",
+        "Le cacao"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’arachide, au XIXe siècle."
+    },
+    {
+      "question": "Quel État devient puissant en vendant des captifs ?",
+      "options": [
+        "Le Dahomey",
+        "Le Ghana ancien",
+        "Le Mali ancien",
+        "L’empire aztèque"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Dahomey (Abomey), comme l’Asante."
+    },
+    {
+      "question": "Que signifie « cercle vicieux » ?",
+      "options": [
+        "Une situation qui s’aggrave d’elle-même",
+        "Une danse",
+        "Un impôt",
+        "Une alliance"
+      ],
+      "correctIndex": 0,
+      "explanation": "Armes, guerres, captifs, armes…"
+    },
+    {
+      "question": "Quelle forme de résistance existe à bord des navires ?",
+      "options": [
+        "Les révoltes de captifs",
+        "Les foires",
+        "Les élections",
+        "Les écoles"
+      ],
+      "correctIndex": 0,
+      "explanation": "Des captifs se révoltent."
+    },
+    {
+      "question": "Pourquoi l’Afrique est-elle plus fragile au XIXe siècle ?",
+      "options": [
+        "Ses États sont affaiblis par la traite",
+        "Elle manque d’eau",
+        "Elle est trop peuplée",
+        "Elle n’a pas de royaumes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les États sont épuisés et divisés."
+    }
+  ],
+  "fiche_memo": [
+    "Environ 12 millions d’embarqués, plus les victimes des razzias et des marches.",
+    "Les captifs ont 15 à 35 ans : la population africaine stagne.",
+    "Cercle vicieux : fusils, razzias, captifs, nouveaux fusils.",
+    "Royaumes fragilisés (Kongo, Sénégambie), certains s’agrandissent (Dahomey, Asante).",
+    "Économie appauvrie : agriculture et artisanat manquent de bras.",
+    "Résistances : révoltes, Afonso Ier (1526), Almamy Abdoul Kader Kane (Fouta Toro)."
+  ],
+  "lexique": [
+    {
+      "terme": "Razzia",
+      "definition": "Attaque rapide pour piller et capturer des hommes."
+    },
+    {
+      "terme": "Ceddo",
+      "definition": "Guerriers de la couronne dans les royaumes sénégambiens."
+    },
+    {
+      "terme": "Saignée démographique",
+      "definition": "Perte massive d’habitants qui freine la croissance de la population."
+    },
+    {
+      "terme": "Cercle vicieux",
+      "definition": "Situation qui s’aggrave elle-même."
+    },
+    {
+      "terme": "Almamy",
+      "definition": "Chef religieux et politique du Fouta Toro après 1776."
+    },
+    {
+      "terme": "Dahomey",
+      "definition": "Royaume du golfe de Guinée devenu puissant par la traite."
+    },
+    {
+      "terme": "Résistance",
+      "definition": "Action pour refuser ou combattre la traite."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Chiffre",
+      "front": "Âge des captifs ?",
+      "back": "De 15 à 35 ans."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’une razzia ?",
+      "back": "Une attaque pour piller et capturer."
+    },
+    {
+      "tag": "Cause",
+      "front": "Comment fonctionne le cercle vicieux ?",
+      "back": "Fusils, guerres, captifs, nouveaux fusils."
+    },
+    {
+      "tag": "Date",
+      "front": "Que fait Afonso Ier en 1526 ?",
+      "back": "Il écrit au roi du Portugal pour protester."
+    },
+    {
+      "tag": "Personnage",
+      "front": "Qui est Abdoul Kader Kane ?",
+      "back": "Almamy du Fouta Toro qui interdit les convois de captifs."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment rédiger un paragraphe sur les conséquences ?",
+      "back": "Conséquence, fait daté, explication, effet à long terme."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : La traite négrière",
+  "resume_court": "Mesurer les effets de la traite sur l’Afrique : pertes humaines, insécurité et guerres, ruine des économies et des sociétés, mais aussi résistances des peuples et de certains souverains.",
+  "schemas": [
+    {
+      "id": "4e-hist-05-cercle",
+      "titre": "Le cercle vicieux de la traite",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma du cercle vicieux de la traite en Afrique : fusils européens, guerres et razzias, captifs vendus, royaumes affaiblis, puis nouveau besoin de fusils\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le cercle vicieux de la traite</text>\n  <rect x=\"20\" y=\"45\" width=\"150\" height=\"80\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"95\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Fusils et pacotille</text><text x=\"95\" y=\"94\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">achetés aux Européens</text>\n  <line x1=\"172\" y1=\"85\" x2=\"179\" y2=\"85\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"179,77 193,85 179,93\" fill=\"#0F172A\"/>\n  <rect x=\"195\" y=\"45\" width=\"150\" height=\"80\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"270\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Guerres et razzias</text><text x=\"270\" y=\"94\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pour capturer des hommes</text>\n  <line x1=\"347\" y1=\"85\" x2=\"354\" y2=\"85\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"354,77 368,85 354,93\" fill=\"#0F172A\"/>\n  <rect x=\"370\" y=\"45\" width=\"150\" height=\"80\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"445\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Captifs vendus</text><text x=\"445\" y=\"94\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">contre de nouvelles armes</text>\n  <line x1=\"522\" y1=\"85\" x2=\"529\" y2=\"85\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"529,77 543,85 529,93\" fill=\"#0F172A\"/>\n  <rect x=\"545\" y=\"45\" width=\"155\" height=\"80\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"622\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Royaumes affaiblis</text><text x=\"622\" y=\"94\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">insécurité, économie ruinée</text>\n  <polyline points=\"622,127 622,155 95,155 95,133\" fill=\"none\" stroke=\"#E85D3F\" stroke-width=\"3\"/>\n  <polygon points=\"87,135 95,127 103,135\" fill=\"#E85D3F\"/>\n  <text x=\"360\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">Le besoin de nouveaux fusils recommence : cercle vicieux</text>\n  <rect x=\"20\" y=\"185\" width=\"680\" height=\"75\" rx=\"10\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Résistances</text><text x=\"360\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Révoltes à bord, refus de l’Almamy Abdoul Kader Kane au Fouta Toro</text><text x=\"360\" y=\"247\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Lettres du roi du Kongo Afonso Ier au roi du Portugal (1526)</text>\n  <text x=\"360\" y=\"295\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Conséquence durable : des régions entières du Sénégal sont vidées de leurs hommes</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Fusils achetés aux Européens, puis guerres et razzias pour capturer des hommes."
+        },
+        {
+          "num": 2,
+          "label": "Captifs vendus contre de nouvelles armes : royaumes affaiblis, économie ruinée."
+        },
+        {
+          "num": 3,
+          "label": "Résistances : révoltes à bord, refus de l’Almamy du Fouta Toro, lettres du roi du Kongo."
+        }
+      ]
+    }
+  ]
+}

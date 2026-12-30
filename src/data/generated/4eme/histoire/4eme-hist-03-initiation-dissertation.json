@@ -1,0 +1,484 @@
+{
+  "id": "4eme-hist-03-initiation-dissertation",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 3,
+  "titre_chapitre": "Initiation à la dissertation (activité complémentaire)",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Analyser les mots-clés, les bornes chronologiques et l’espace d’un sujet.",
+    "Construire un plan détaillé en deux ou trois parties équilibrées.",
+    "Rédiger une introduction avec accroche, problématique et annonce du plan.",
+    "Rédiger une conclusion qui répond à la question."
+  ],
+  "prerequis": [
+    "Le contenu des chapitres 1 et 2 (Afrique et Nouveau Monde au XVIe siècle).",
+    "Savoir écrire un paragraphe argumenté.",
+    "Connaître les repères chronologiques de la leçon."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Qu’est-ce que la problématique d’un sujet ?",
+      "options": [
+        "La question centrale à laquelle on répond",
+        "Le titre du manuel",
+        "La date de l’examen",
+        "La liste des élèves"
+      ],
+      "correctIndex": 0,
+      "explanation": "La problématique est la question qui guide toute la copie."
+    },
+    {
+      "question": "Combien de parties comporte en général un plan de dissertation ?",
+      "options": [
+        "Deux ou trois",
+        "Dix",
+        "Une seule",
+        "Cinq obligatoirement"
+      ],
+      "correctIndex": 0,
+      "explanation": "Deux ou trois parties équilibrées."
+    },
+    {
+      "question": "Où place-t-on la réponse finale à la question ?",
+      "options": [
+        "Dans la conclusion",
+        "Au début seulement",
+        "Dans le titre",
+        "Nulle part"
+      ],
+      "correctIndex": 0,
+      "explanation": "La conclusion répond clairement à la question posée."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Analyser le sujet et mobiliser ses connaissances",
+      "introduction": [
+        "Une bonne dissertation commence avant l’écriture. La majorité des erreurs viennent d’un sujet mal lu : on récite alors un cours entier au lieu de répondre à la question."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Lire le sujet avec méthode",
+          "contenu": [
+            "Prenons le sujet : « **Les conséquences de l’arrivée des Européens en Afrique au XVIe siècle.** » On relit lentement et l’on souligne quatre éléments. Le **thème** : l’arrivée des Européens. L’**espace** : l’Afrique. Les **bornes chronologiques** : le XVIe siècle, soit de 1501 à 1600, avec des repères un peu plus anciens (1444) et un peu plus récents si nécessaire. La **consigne** : le mot « conséquences » demande d’expliquer des effets, pas de raconter les voyages.",
+            "Chaque mot compte. Si le sujet dit « l’Afrique », il ne s’agit pas seulement du Sénégal, mais on peut utiliser des exemples sénégalais (Gorée, Cayor, Jolof). Si le sujet dit « les conséquences », il faut des causes puis des effets, et il faut éviter la simple chronologie. Une consigne différente (« Décrivez », « Expliquez », « Comparez », « Montrez que ») change la manière de construire la réponse."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Mobiliser ses connaissances",
+          "contenu": [
+            "Au brouillon, on note tout ce que l’on sait, en vrac : dates (1444, 1482, 1549, 1591), lieux (Arguin, Elmina, Gorée, Tombouctou), personnages (Amari Ngoné Sobel Fall, Djouder Pacha), notions (comptoir, commerce transsaharien, pacotille). On cherche ensuite à regrouper ces éléments par **thèmes** : les effets économiques, les effets politiques, les effets humains. Cette étape évite de s’arrêter à la première idée venue.",
+            "Les idées doivent être appuyées sur des **faits précis** : une date, un lieu, un exemple chiffré ou un nom. Une phrase comme « le commerce change beaucoup » n’a aucune valeur, alors que « en 1591, la défaite du Songhaï à Tondibi ruine les pistes sahariennes » est une vraie preuve. Au Sénégal, on peut aussi illustrer par Saint-Louis ou Gorée."
+          ],
+          "attention": "Méthode et pièges fréquents : ne récitez pas le cours en entier. Un sujet sur les conséquences ne demande pas de raconter le voyage de Vasco de Gama. Évitez aussi le hors-sujet chronologique : citer la traite du XVIIIe siècle sans lien avec la question est une erreur. Enfin, ne vous contentez pas de listes : chaque idée doit être expliquée et reliée à la question.",
+          "tableau": {
+            "titre": "Lire un sujet : les quatre repères",
+            "headers": [
+              "Repère",
+              "Question à se poser",
+              "Exemple pour le sujet étudié"
+            ],
+            "rows": [
+              [
+                "Thème",
+                "De quoi parle le sujet ?",
+                "L’arrivée des Européens"
+              ],
+              [
+                "Espace",
+                "Où cela se passe-t-il ?",
+                "L’Afrique, avec des exemples sénégalais"
+              ],
+              [
+                "Chronologie",
+                "Quelles bornes de temps ?",
+                "Le XVIe siècle (1501-1600)"
+              ],
+              [
+                "Consigne",
+                "Que demande-t-on de faire ?",
+                "Expliquer des conséquences"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "4e-hist-03-etapes"
+      ]
+    },
+    {
+      "titre": "Construire le plan et rédiger l’introduction",
+      "introduction": [
+        "Une fois les idées rassemblées, il faut leur donner un ordre logique, puis ouvrir la copie de façon claire."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Le plan détaillé",
+          "contenu": [
+            "Un plan se construit en **deux ou trois grandes parties**, de longueur proche, chacune porteuse d’une idée forte. Pour le sujet étudié, on peut proposer : **I. Une installation de comptoirs qui transforme les échanges** ; **II. Un déclin des routes sahariennes et des empires de l’intérieur** ; **III. Une recomposition politique au profit des royaumes côtiers.** Chaque partie est ensuite divisée en deux ou trois paragraphes, avec un exemple et une date.",
+            "Il existe plusieurs types de plans. Le plan **thématique** regroupe par thèmes (économie, politique, société). Le plan **chronologique** suit l’ordre du temps. Le plan **analytique** distingue causes puis conséquences. Le choix dépend de la consigne : pour « expliquer des conséquences », un plan thématique est souvent le plus clair. Dans tous les cas, on vérifie que le plan répond bien à la question et que les parties ne se chevauchent pas."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Écrire l’introduction",
+          "contenu": [
+            "L’introduction se compose de **trois temps** qui s’enchaînent en un seul paragraphe. D’abord l’**accroche** : une phrase qui situe le sujet dans le temps et l’espace (« Au XVe siècle, les Portugais longent les côtes africaines à la recherche d’or et d’épices »). Ensuite la **définition des termes** et la **problématique**, c’est-à-dire la question centrale (« En quoi l’arrivée des Européens bouleverse-t-elle les équilibres africains au XVIe siècle ? »). Enfin l’**annonce du plan** : « Nous verrons d’abord…, puis…, enfin… ».",
+            "Une bonne introduction est courte : sept à dix lignes suffisent. Elle ne répond pas encore à la question, elle la pose. On la rédige souvent après avoir fait le plan, mais on la recopie en tête de copie. Elle donne au lecteur une première impression de rigueur, qui joue beaucoup sur la note finale."
+          ],
+          "methode": {
+            "titre": "Rédiger une introduction",
+            "etapes": [
+              "Rédiger une accroche qui situe le sujet dans le temps et l’espace.",
+              "Définir les termes importants du sujet.",
+              "Poser la problématique sous forme de question.",
+              "Annoncer le plan en une ou deux phrases."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Rédiger le développement et la conclusion",
+      "introduction": [
+        "Le développement est la partie la plus longue ; la conclusion en est le point d’arrivée. Les deux doivent rester fidèles au plan annoncé."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Le développement : un paragraphe, une idée",
+          "contenu": [
+            "Chaque partie du plan est rédigée en **paragraphes**. Un paragraphe suit un modèle simple : une phrase qui annonce l’idée, deux ou trois phrases qui la prouvent avec des **faits, des dates et des exemples**, puis une phrase qui conclut ou prépare la suite. On saute une ligne entre deux parties et l’on utilise des **mots de liaison** : « d’abord », « en outre », « cependant », « par conséquent », « en effet ». Entre deux grandes parties, une phrase de **transition** résume ce qui vient d’être démontré et annonce la suite.",
+            "Un exemple pour la partie II : « Le commerce par mer concurrence les caravanes du Sahara. En effet, un navire transporte plus de marchandises qu’une caravane, pour un coût moindre. En 1591, la défaite du Songhaï à Tondibi achève de ruiner les routes. Ainsi, les richesses de l’intérieur se détournent vers les côtes. » On y trouve une idée, des preuves et une conclusion."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "La conclusion",
+          "contenu": [
+            "La conclusion contient **deux éléments**. D’abord un **bilan** : on répond clairement à la question posée en introduction, en résumant les idées fortes de chaque partie. Ensuite une **ouverture** : on propose un prolongement logique, par exemple « Cette réorientation du commerce prépare le développement de la traite négrière aux XVIIe et XVIIIe siècles ». La conclusion ne doit pas apporter de faits nouveaux, ni répéter mot pour mot l’introduction.",
+            "Avant de rendre la copie, on se relit : orthographe, dates exactes, noms propres, cohérence avec le plan. Une dissertation bien notée est claire, structurée et précise, pas nécessairement longue. Une copie d’une page et demie, avec des faits justes et un plan visible, vaut mieux que trois pages de généralités. Cette méthode servira dans toutes les évaluations d’histoire du collège, du BFEM au lycée."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Répartir le temps d’une épreuve",
+              "enonce": "Une dissertation dure 60 minutes. On consacre 10 minutes à l’analyse, 10 minutes au plan et 10 minutes à la relecture. Combien reste-t-il pour la rédaction ?",
+              "etapes": [
+                "Temps déjà prévu : $10 + 10 + 10 = 30$ minutes.",
+                "Temps de rédaction : $60 - 30 = 30$ minutes."
+              ],
+              "conclusion": "Il reste 30 minutes pour la rédaction : la moitié du temps est consacrée à la préparation et à la relecture."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Analyser un sujet",
+      "enonce": "Pour le sujet « Les conséquences de la traite en Afrique du XVIe au XIXe siècle », donnez le thème, l’espace, les bornes chronologiques et la consigne.",
+      "corrige_etapes": [
+        "Thème : la traite négrière ; espace : l’Afrique.",
+        "Bornes chronologiques : du XVIe au XIXe siècle, soit de 1501 à 1900 environ.",
+        "Consigne : expliquer des conséquences, donc des effets démographiques, politiques et économiques."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Reconnaître les étapes",
+      "enonce": "Remettez dans l’ordre : rédiger la conclusion ; analyser le sujet ; construire le plan ; rédiger l’introduction ; chercher des idées ; rédiger le développement.",
+      "corrige_etapes": [
+        "D’abord analyser le sujet, puis chercher des idées et construire le plan.",
+        "Ensuite rédiger l’introduction, puis le développement.",
+        "On termine par la conclusion, suivie d’une relecture de la copie."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calcul du temps",
+      "enonce": "Une épreuve dure 90 minutes. On prévoit 15 minutes d’analyse, 15 minutes de plan et 10 minutes de relecture. Combien de minutes pour rédiger ?",
+      "corrige_etapes": [
+        "Temps déjà prévu : $15 + 15 + 10 = 40$ minutes.",
+        "Temps de rédaction : $90 - 40 = 50$ minutes.",
+        "Plus de la moitié du temps est consacrée à l’écriture, le reste à la préparation et à la relecture."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Écrire une problématique",
+      "enonce": "Proposez une problématique pour le sujet « Les conséquences de l’arrivée des Européens en Afrique au XVIe siècle ».",
+      "corrige_etapes": [
+        "Exemple : « En quoi l’arrivée des Européens sur les côtes africaines bouleverse-t-elle les échanges et les équilibres politiques du continent au XVIe siècle ? »",
+        "Une bonne problématique est une question, reprend les mots du sujet et annonce les grands axes.",
+        "Elle ne se confond pas avec le titre et n’admet pas pour réponse un simple oui ou non."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Construire un plan",
+      "enonce": "Proposez un plan en trois parties pour le sujet « Les conséquences de l’arrivée des Européens en Afrique au XVIe siècle ».",
+      "corrige_etapes": [
+        "I. Une installation de comptoirs qui change les échanges (Arguin, Elmina, Gorée, commerce de l’or et des captifs).",
+        "II. Un déclin des routes du Sahara et des empires de l’intérieur (Tondibi en 1591).",
+        "III. Une recomposition politique au profit des royaumes côtiers (Cayor, Bénin, Kongo ; Jolof éclaté en 1549)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Rédiger une conclusion",
+      "enonce": "Rédigez en quelques lignes la conclusion du sujet « Les conséquences de l’arrivée des Européens en Afrique au XVIe siècle ».",
+      "corrige_etapes": [
+        "Bilan : l’arrivée des Européens oriente le commerce vers l’Atlantique, affaiblit les caravanes et les empires de l’intérieur et renforce les royaumes côtiers.",
+        "Réponse à la problématique : l’Afrique n’est pas isolée avant les Européens, mais ses équilibres changent profondément au XVIe siècle.",
+        "Ouverture : cette réorientation prépare l’essor de la traite négrière aux XVIIe et XVIIIe siècles.",
+        "Contrôle : pas de fait nouveau, un style clair, et une réponse nette à la question posée."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Que doit contenir une introduction ?",
+      "options": [
+        "Accroche, problématique, annonce du plan",
+        "Seulement une date",
+        "Une liste de mots",
+        "La conclusion"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les trois temps de l’introduction."
+    },
+    {
+      "question": "La problématique est…",
+      "options": [
+        "La question centrale du sujet",
+        "La date de l’épreuve",
+        "Le plan détaillé",
+        "La conclusion"
+      ],
+      "correctIndex": 0,
+      "explanation": "La question à laquelle la copie répond."
+    },
+    {
+      "question": "Combien de parties comporte un plan ?",
+      "options": [
+        "Deux ou trois",
+        "Une",
+        "Huit",
+        "Douze"
+      ],
+      "correctIndex": 0,
+      "explanation": "Deux ou trois parties équilibrées."
+    },
+    {
+      "question": "Un paragraphe doit contenir…",
+      "options": [
+        "Une idée et des preuves",
+        "Dix idées",
+        "Seulement une date",
+        "Aucun exemple"
+      ],
+      "correctIndex": 0,
+      "explanation": "Une idée, avec faits et exemples."
+    },
+    {
+      "question": "Que faut-il éviter dans une conclusion ?",
+      "options": [
+        "Les faits nouveaux",
+        "Le bilan",
+        "La réponse à la question",
+        "L’ouverture"
+      ],
+      "correctIndex": 0,
+      "explanation": "On n’y apporte pas de nouveaux faits."
+    },
+    {
+      "question": "Que signifie « bornes chronologiques » ?",
+      "options": [
+        "Les dates de début et de fin du sujet",
+        "Les noms de lieux",
+        "Les titres du cours",
+        "Les noms de rois"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elles délimitent la période étudiée."
+    },
+    {
+      "question": "Quel mot de consigne demande d’expliquer des effets ?",
+      "options": [
+        "Conséquences",
+        "Date",
+        "Lieu",
+        "Nom"
+      ],
+      "correctIndex": 0,
+      "explanation": "Conséquences, donc des effets."
+    },
+    {
+      "question": "Quel est le rôle d’une transition ?",
+      "options": [
+        "Relier deux parties",
+        "Remplacer la conclusion",
+        "Résumer le cours entier",
+        "Donner une date"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle relie les parties."
+    },
+    {
+      "question": "Que fait-on avant de rédiger ?",
+      "options": [
+        "Analyser le sujet et faire un plan",
+        "Recopier le cours",
+        "Dessiner une carte",
+        "Rendre la copie"
+      ],
+      "correctIndex": 0,
+      "explanation": "On prépare avant d’écrire."
+    },
+    {
+      "question": "Quel type de plan regroupe les idées par thèmes ?",
+      "options": [
+        "Le plan thématique",
+        "Le plan chronologique",
+        "Le plan unique",
+        "Le plan aléatoire"
+      ],
+      "correctIndex": 0,
+      "explanation": "Économie, politique, société, par exemple."
+    },
+    {
+      "question": "Que fait-on à la fin de l’épreuve ?",
+      "options": [
+        "On se relit",
+        "On rend sans relire",
+        "On efface le plan",
+        "On change de sujet"
+      ],
+      "correctIndex": 0,
+      "explanation": "La relecture corrige fautes et oublis."
+    }
+  ],
+  "fiche_memo": [
+    "Analyser le sujet : thème, espace, bornes chronologiques, consigne.",
+    "Chercher des idées, puis les regrouper en deux ou trois axes.",
+    "Introduction : accroche, définition, problématique, annonce du plan.",
+    "Développement : un paragraphe, une idée, des preuves précises.",
+    "Conclusion : bilan et ouverture, sans fait nouveau.",
+    "Se relire : dates, noms propres, orthographe, cohérence du plan."
+  ],
+  "lexique": [
+    {
+      "terme": "Dissertation",
+      "definition": "Exercice écrit qui répond à une question par un plan argumenté."
+    },
+    {
+      "terme": "Problématique",
+      "definition": "Question centrale posée par le sujet."
+    },
+    {
+      "terme": "Accroche",
+      "definition": "Première phrase qui introduit le sujet."
+    },
+    {
+      "terme": "Bornes chronologiques",
+      "definition": "Dates de début et de fin du sujet."
+    },
+    {
+      "terme": "Transition",
+      "definition": "Phrase qui relie deux parties."
+    },
+    {
+      "terme": "Plan thématique",
+      "definition": "Plan regroupant les idées par thèmes."
+    },
+    {
+      "terme": "Consigne",
+      "definition": "Verbe ou expression qui indique ce qu’il faut faire."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Méthode",
+      "front": "Quatre repères d’un sujet ?",
+      "back": "Thème, espace, chronologie, consigne."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que la problématique ?",
+      "back": "La question centrale du sujet."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Trois temps de l’introduction ?",
+      "back": "Accroche, problématique, annonce du plan."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Combien de parties dans le plan ?",
+      "back": "Deux ou trois."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Contenu de la conclusion ?",
+      "back": "Bilan et ouverture, sans fait nouveau."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Structure d’un paragraphe ?",
+      "back": "Idée, preuves, conclusion."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : L’Afrique, l’Asie et le Nouveau Monde au XVIe siècle",
+  "resume_court": "Apprendre la méthode de la dissertation d’histoire : analyser un sujet, chercher des idées, construire un plan, rédiger l’introduction, le développement et la conclusion, en s’appuyant sur un sujet traité en classe.",
+  "schemas": [
+    {
+      "id": "4e-hist-03-etapes",
+      "titre": "Les étapes de la dissertation",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des étapes d’une dissertation d’histoire : analyser le sujet, chercher les idées, construire un plan, rédiger l’introduction, le développement et la conclusion\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">De la lecture du sujet à la copie finale</text>\n  <rect x=\"20\" y=\"40\" width=\"150\" height=\"90\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"95\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Étape 1</text><text x=\"95\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Analyser le sujet</text><text x=\"95\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">mots-clés, dates,</text><text x=\"95\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">lieu, consigne</text>\n  <line x1=\"172\" y1=\"85\" x2=\"191\" y2=\"85\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"191,77 205,85 191,93\" fill=\"#0F172A\"/>\n  <rect x=\"210\" y=\"40\" width=\"150\" height=\"90\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"285\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Étape 2</text><text x=\"285\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Chercher les idées</text><text x=\"285\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">faits, dates,</text><text x=\"285\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">exemples</text>\n  <line x1=\"362\" y1=\"85\" x2=\"381\" y2=\"85\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"381,77 395,85 381,93\" fill=\"#0F172A\"/>\n  <rect x=\"400\" y=\"40\" width=\"150\" height=\"90\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"475\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Étape 3</text><text x=\"475\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Construire le plan</text><text x=\"475\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">2 ou 3 parties</text><text x=\"475\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">équilibrées</text>\n  <line x1=\"552\" y1=\"85\" x2=\"571\" y2=\"85\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"571,77 585,85 571,93\" fill=\"#0F172A\"/>\n  <rect x=\"590\" y=\"40\" width=\"110\" height=\"90\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"645\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Étape 4</text><text x=\"645\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Rédiger</text><text x=\"645\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">intro, parties,</text><text x=\"645\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">conclusion</text>\n  <rect x=\"20\" y=\"150\" width=\"680\" height=\"120\" rx=\"10\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"174\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Structure de la copie</text>\n  <text x=\"360\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Introduction : accroche, définition du sujet, problématique, annonce du plan</text><text x=\"360\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Partie I, Partie II (Partie III) : une idée par paragraphe, avec dates et exemples</text><text x=\"360\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Transitions entre les parties</text><text x=\"360\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Conclusion : réponse à la question, bilan, ouverture</text>\n  <text x=\"360\" y=\"305\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Exemple travaillé : « Les conséquences de l’arrivée des Européens en Afrique au XVIe siècle »</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Analyser le sujet : thème, espace, chronologie, consigne."
+        },
+        {
+          "num": 2,
+          "label": "Chercher les idées et les regrouper en deux ou trois axes."
+        },
+        {
+          "num": 3,
+          "label": "Rédiger : introduction (accroche, problématique, plan), développement, conclusion."
+        }
+      ]
+    }
+  ]
+}

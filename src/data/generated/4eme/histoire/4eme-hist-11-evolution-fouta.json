@@ -1,0 +1,491 @@
+{
+  "id": "4eme-hist-11-evolution-fouta",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 11,
+  "titre_chapitre": "L’évolution du Fouta du XVIIe au XIXe siècle",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Expliquer les causes de la révolution torodo de 1776.",
+    "Présenter l’œuvre de Souleymane Baal et d’Abdoul Kader Kane.",
+    "Décrire l’organisation politique de l’Almamyat.",
+    "Décrire l’évolution du Fouta au XIXe siècle."
+  ],
+  "prerequis": [
+    "Le mouvement Toubenan et le rôle des marabouts (chapitre 10).",
+    "La traite et ses conséquences (chapitres 4 à 7).",
+    "Situer le fleuve Sénégal et le Fouta Toro sur une carte."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Que signifie « Almamy » ?",
+      "options": [
+        "Le guide des croyants",
+        "Le roi des guerriers",
+        "Un marchand",
+        "Un poète"
+      ],
+      "correctIndex": 0,
+      "explanation": "Almamy vient de l’arabe al-imam, « le guide »."
+    },
+    {
+      "question": "Quel fleuve borde le Fouta Toro ?",
+      "options": [
+        "Le fleuve Sénégal",
+        "La Casamance",
+        "La Gambie",
+        "Le Saloum"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le fleuve Sénégal, au nord du pays."
+    },
+    {
+      "question": "Quelle ville du fleuve est une étape du Fouta ?",
+      "options": [
+        "Podor",
+        "Mbour",
+        "Thiès",
+        "Kolda"
+      ],
+      "correctIndex": 0,
+      "explanation": "Podor, sur le fleuve."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "La dynastie denianké et sa crise",
+      "introduction": [
+        "Le Fouta Toro, vallée fertile du fleuve Sénégal, est l’une des régions les plus anciennement islamisées de l’Afrique de l’Ouest. À partir du XVIe siècle, il est dirigé par une dynastie peule non maraboutique, les Denianké."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Koli Tenguella et la dynastie denianké",
+          "contenu": [
+            "Vers **1512**, un chef peul nommé **Koli Tenguella** conduit ses guerriers depuis le Fouta-Djalon, renverse les dynasties locales et fonde un nouvel État. Ses descendants, les **Denianké**, portent le titre de **Satigui**. Leur royaume s’étend sur la **rive gauche du fleuve Sénégal**, de Dagana à Bakel, divisée en provinces : le Toro, le Lao, le Ngenar, le Damga et d’autres. Les Denianké vivent de l’impôt sur les cultures de décrue et le bétail, du commerce avec Saint-Louis et du contrôle des convois du fleuve.",
+            "Ils s’appuient sur des guerriers peuls et sur des captifs royaux. Les marabouts torodbe (singulier : *toorodo*), qui sont des lettrés musulmans, enseignent le Coran et rendent la justice, mais sont tenus à l’écart du pouvoir. Pendant deux siècles, ce partage fonctionne, car la richesse du fleuve permet de contenter chacun."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les raisons de la crise",
+          "contenu": [
+            "Au XVIIIe siècle, la dynastie se fragilise. Les **querelles de succession** entre princes affaiblissent le pouvoir central. Les **Maures** du Trarza et du Brakna, guerriers venus du Nord, lancent des raids sur la rive gauche et exigent des tributs. La **traite négrière** et le commerce de la gomme poussent les rois à vendre des captifs, y compris des musulmans libres, ce qui indigne les marabouts. Les guerriers de la couronne pillent les villages et la famine frappe parfois la vallée.",
+            "Ces tensions provoquent un mécontentement général. Les Torodbe, qui se perçoivent comme les gardiens de la loi musulmane, veulent un pouvoir juste qui protège les paysans et interdise la vente des croyants. L’exemple du Toubenan du XVIIe siècle et de la révolution du Fouta-Djalon en 1725 les inspire : un État dirigé par des lettrés est possible."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas les Denianké, dynastie peule non maraboutique, et les Torodbe, lettrés musulmans qui les renversent. Ne confondez pas non plus le Fouta Toro (vallée du fleuve Sénégal) avec le Fouta-Djalon (massif de Guinée). Enfin, ne datez pas la révolution torodo de 1796 ou de 1807 : elle a lieu en 1776.",
+          "tableau": {
+            "titre": "Les causes de la révolution torodo",
+            "headers": [
+              "Cause",
+              "Explication",
+              "Effet"
+            ],
+            "rows": [
+              [
+                "Querelles de succession",
+                "Les princes denianké se disputent le trône",
+                "Pouvoir affaibli"
+              ],
+              [
+                "Raids maures",
+                "Trarza et Brakna attaquent la vallée",
+                "Insécurité, tributs"
+              ],
+              [
+                "Traite négrière",
+                "Des musulmans libres sont vendus",
+                "Colère des marabouts"
+              ],
+              [
+                "Pillages des guerriers",
+                "Les paysans sont rançonnés",
+                "Famine, fuite des villages"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "La révolution torodo et l’Almamyat",
+      "introduction": [
+        "En 1776, les lettrés musulmans renversent les Denianké et créent un État dirigé par un Almamy. Le Fouta Toro devient une théocratie élective."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Souleymane Baal et la victoire de 1776",
+          "contenu": [
+            "**Thierno Souleymane Baal**, un lettré torodo né à Dimar, prêche contre l’injustice des Denianké. Il s’appuie sur les paysans et sur des disciples nombreux. En **1776**, ses partisans battent les troupes du dernier Satigui denianké, et le pouvoir passe aux Torodbe. C’est la **révolution torodo**, l’un des grands mouvements du XVIIIe siècle en Afrique de l’Ouest. Souleymane Baal meurt peu après, au cours de la guerre, sans avoir pu organiser le nouvel État.",
+            "Les chefs de la révolution choisissent alors un nouveau dirigeant : **Abdoul Kader Kane**, un lettré respecté, formé à l’enseignement coranique, d’une grande piété et d’un grand courage. Il reçoit le titre d’**Almamy**, qui signifie « guide des croyants »."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "L’œuvre d’Abdoul Kader Kane",
+          "contenu": [
+            "Abdoul Kader Kane, Almamy de **1776 à 1807**, construit un État fondé sur la loi musulmane. Il fait rendre la justice par des **cadis**, développe les **écoles coraniques**, protège les paysans contre les pillages, et interdit la vente de **musulmans libres** : les convois de captifs ne peuvent plus traverser le Fouta. Il refuse que le fleuve serve de route à la traite. Il impose le respect des mosquées et des biens de la communauté.",
+            "Il mène aussi des guerres : contre les Maures du Trarza pour protéger la vallée, contre le Cayor et le Bambouk pour étendre l’influence de l’islam. En **1796**, son armée est vaincue à **Bunguye** par le Damel du Cayor, et il est retenu prisonnier quelques mois. Libéré, il retourne au Fouta, mais son prestige est atteint. Il meurt en 1807, au cours d’un combat contre les troupes du Kaarta, dans l’actuel Mali. Son œuvre reste un modèle de pouvoir juste."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer la durée d’un règne",
+              "enonce": "Abdoul Kader Kane est Almamy de 1776 à 1807. Combien d’années dure son règne ?",
+              "etapes": [
+                "$1807 - 1776 = 31$."
+              ],
+              "conclusion": "Son règne dure 31 ans, ce qui est long pour l’époque et lui permet de consolider l’État."
+            }
+          ]
+        },
+        {
+          "numero": "2.3",
+          "titre": "Organisation politique de l’Almamyat",
+          "contenu": [
+            "L’**Almamy** est choisi par un **conseil d’électeurs**, composé de chefs de grandes familles lettrées, qui peuvent aussi le contrôler et le destituer. Cette **monarchie élective** évite l’hérédité automatique. Chaque province est dirigée par un chef local, souvent un grand électeur. Le pays est administré par la loi islamique (charia), appliquée par des juges et des imams, et financé par l’aumône légale (*zakât*) et des impôts sur les récoltes et le bétail.",
+            "Cette organisation est originale : le pouvoir n’appartient pas à une dynastie mais à des lettrés qui doivent rendre compte. Elle garde pourtant une faiblesse : les grands électeurs, parfois rivaux, se disputent le choix de l’Almamy et peuvent bloquer ses réformes. Au fil des décennies, cette division affaiblira le pouvoir central."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "4e-hist-11-fouta"
+      ]
+    },
+    {
+      "titre": "Le Fouta Toro au XIXe siècle",
+      "introduction": [
+        "Après la mort d’Abdoul Kader, le Fouta Toro continue d’exister. Mais il est affaibli par des conflits internes et par l’avancée française."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Un foyer religieux et intellectuel",
+          "contenu": [
+            "Le Fouta Toro reste, au XIXe siècle, un **foyer de savoir** islamique. Ses écoles forment des lettrés qui voyagent dans toute l’Afrique de l’Ouest. C’est de là que partira **El Hadji Omar Tall** (né à Halwar, près de Podor, vers 1796), qui recrutera de nombreux partisans pour le jihad qu’il lancera à partir de 1852. Des familles lettrées, comme les Kane, les Ly, les Sy ou les Wane, donnent des chefs religieux et des enseignants à toute la région.",
+            "Le Fouta est aussi un grand pays d’agriculture (mil, sorgho, maïs de décrue, élevage) et d’échanges avec Saint-Louis. Sa culture, ses chants et sa langue, le pulaar, ont marqué l’ensemble du Sénégal. Les communautés du Fouta migrent vers Dakar et Saint-Louis, où leurs descendants sont nombreux aujourd’hui."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Divisions et pression française",
+          "contenu": [
+            "Après 1807, les Almamy se succèdent rapidement, souvent dans des conflits entre familles électrices. Les raids maures reprennent et les guerres épuisent la vallée. À partir des années 1850, le gouverneur **Faidherbe** installe des forts français sur le fleuve (Podor, Matam) et veut contrôler le commerce de la gomme et des produits du Haut-Sénégal. Il signe des traités avec les chefs du Fouta, puis intervient militairement.",
+            "À la fin du XIXe siècle, le Fouta est progressivement placé sous le contrôle de la France et annexé à la colonie du Sénégal vers 1891. L’Almamyat perd son indépendance, mais l’héritage religieux, culturel et social de cet État reste vivant dans le Sénégal actuel."
+          ],
+          "methode": {
+            "titre": "Présenter un État africain précoce",
+            "etapes": [
+              "Situer l’État (région, fleuve, voisins).",
+              "Expliquer sa naissance (causes, dates, chef fondateur).",
+              "Décrire son organisation (pouvoir, justice, économie).",
+              "Terminer par sa fin ou son héritage."
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Définir les mots clés",
+      "enonce": "Définissez : Satigui, Almamy, Torodbe, révolution torodo.",
+      "corrige_etapes": [
+        "Le Satigui est le titre du roi denianké du Fouta Toro.",
+        "L’Almamy est le chef religieux et politique du Fouta après 1776, élu par un conseil.",
+        "Les Torodbe sont les lettrés musulmans qui mènent la révolution torodo de 1776 contre les Denianké."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Les causes de 1776",
+      "enonce": "Citez trois causes de la révolution torodo.",
+      "corrige_etapes": [
+        "Les querelles de succession affaiblissent le pouvoir des Denianké.",
+        "Les raids des Maures du Trarza et du Brakna rendent la vallée peu sûre.",
+        "La traite négrière et les pillages des guerriers révoltent les marabouts et les paysans."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calcul de durée",
+      "enonce": "Combien d’années séparent la fondation de la dynastie denianké (vers 1512) de la révolution torodo (1776) ?",
+      "corrige_etapes": [
+        "On soustrait : $1776 - 1512 = 264$ ans.",
+        "La dynastie denianké a donc régné plus de deux siècles et demi.",
+        "Cette longue durée montre que la crise du XVIIIe siècle a été progressive."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "L’œuvre d’Abdoul Kader Kane",
+      "enonce": "Présentez trois décisions d’Abdoul Kader Kane et leur importance.",
+      "corrige_etapes": [
+        "Il applique la loi musulmane avec des juges, ce qui protège les paysans contre les pillages.",
+        "Il développe les écoles coraniques et fait du Fouta un foyer de savoir.",
+        "Il interdit la vente de musulmans libres et le passage des convois de captifs, ce qui s’oppose à la traite."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Une monarchie élective",
+      "enonce": "Expliquez comment l’Almamy est choisi et quel avantage et quelle faiblesse cela présente.",
+      "corrige_etapes": [
+        "Il est choisi par un conseil d’électeurs issus des grandes familles lettrées.",
+        "Avantage : le pouvoir n’est pas héréditaire et l’Almamy doit rendre compte.",
+        "Faiblesse : les électeurs, parfois rivaux, se disputent le choix et affaiblissent l’autorité centrale."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Du Satigui à l’Almamy",
+      "enonce": "Sujet : montrez comment le Fouta Toro passe d’une dynastie guerrière à un État dirigé par des lettrés.",
+      "corrige_etapes": [
+        "Introduction : depuis 1512, la dynastie denianké dirige le Fouta Toro, riche vallée du fleuve Sénégal.",
+        "Première partie : crise du XVIIIe siècle, querelles, raids maures, traite négrière, colère des Torodbe.",
+        "Deuxième partie : révolution torodo de 1776, Souleymane Baal, puis Abdoul Kader Kane Almamy (1776-1807), justice islamique, interdiction de la vente de musulmans libres, conseil d’électeurs.",
+        "Conclusion : le Fouta devient un foyer religieux d’où partira El Hadji Omar Tall, avant de passer sous contrôle français vers 1891."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "En quelle année a lieu la révolution torodo ?",
+      "options": [
+        "1776",
+        "1549",
+        "1848",
+        "1960"
+      ],
+      "correctIndex": 0,
+      "explanation": "En 1776, au Fouta Toro."
+    },
+    {
+      "question": "Quel est le titre des rois denianké ?",
+      "options": [
+        "Satigui",
+        "Damel",
+        "Brak",
+        "Bourba"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Satigui."
+    },
+    {
+      "question": "Qui est le premier Almamy du Fouta Toro ?",
+      "options": [
+        "Abdoul Kader Kane",
+        "Souleymane Baal",
+        "Koli Tenguella",
+        "Faidherbe"
+      ],
+      "correctIndex": 0,
+      "explanation": "Abdoul Kader Kane, élu en 1776."
+    },
+    {
+      "question": "Qui prépare la révolution de 1776 ?",
+      "options": [
+        "Thierno Souleymane Baal",
+        "Lat Dior",
+        "Samory Touré",
+        "Alboury Ndiaye"
+      ],
+      "correctIndex": 0,
+      "explanation": "Souleymane Baal, lettré torodo."
+    },
+    {
+      "question": "Que signifie « Almamy » ?",
+      "options": [
+        "Le guide des croyants",
+        "Le chef des guerriers",
+        "Un marchand",
+        "Un griot"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le guide de la communauté musulmane."
+    },
+    {
+      "question": "Que fait Abdoul Kader pour s’opposer à la traite ?",
+      "options": [
+        "Il interdit le passage des convois",
+        "Il vend des captifs",
+        "Il fonde Gorée",
+        "Il s’exile"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il protège les musulmans libres."
+    },
+    {
+      "question": "Comment est choisi l’Almamy ?",
+      "options": [
+        "Par un conseil d’électeurs",
+        "Par hérédité stricte",
+        "Par tirage au sort",
+        "Par un navire"
+      ],
+      "correctIndex": 0,
+      "explanation": "Monarchie élective."
+    },
+    {
+      "question": "Quel peuple pille souvent la vallée depuis le Nord ?",
+      "options": [
+        "Les Maures du Trarza et du Brakna",
+        "Les Lébous",
+        "Les Diolas",
+        "Les Bassaris"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les Maures."
+    },
+    {
+      "question": "Qui part du Fouta Toro pour lancer un jihad en 1852 ?",
+      "options": [
+        "El Hadji Omar Tall",
+        "Maba Diakhou",
+        "Lat Dior",
+        "Ibrahima Sarr"
+      ],
+      "correctIndex": 0,
+      "explanation": "El Hadji Omar Tall."
+    },
+    {
+      "question": "Où est vaincu Abdoul Kader en 1796 ?",
+      "options": [
+        "À Bunguye, face au Cayor",
+        "À Tondibi",
+        "À Danki",
+        "À Kansala"
+      ],
+      "correctIndex": 0,
+      "explanation": "À Bunguye."
+    },
+    {
+      "question": "Quelle langue parlent les habitants du Fouta ?",
+      "options": [
+        "Le pulaar",
+        "Le diola",
+        "Le balante",
+        "Le bambara seulement"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le pulaar."
+    }
+  ],
+  "fiche_memo": [
+    "Vers 1512 : Koli Tenguella fonde la dynastie denianké (titre : Satigui).",
+    "Crise : querelles de succession, raids maures, traite, pillages.",
+    "1776 : révolution torodo de Souleymane Baal, les lettrés prennent le pouvoir.",
+    "Almamy Abdoul Kader Kane (1776-1807) : justice islamique, écoles, refus de la traite des musulmans.",
+    "Monarchie élective : conseil d’électeurs issus de grandes familles lettrées.",
+    "XIXe siècle : foyer d’El Hadji Omar ; annexion française vers 1891."
+  ],
+  "lexique": [
+    {
+      "terme": "Satigui",
+      "definition": "Titre des rois denianké du Fouta Toro."
+    },
+    {
+      "terme": "Almamy",
+      "definition": "Chef religieux et politique élu, « guide des croyants »."
+    },
+    {
+      "terme": "Torodbe",
+      "definition": "Lettrés musulmans du Fouta Toro qui renversent les Denianké."
+    },
+    {
+      "terme": "Monarchie élective",
+      "definition": "Régime où le chef est choisi par des électeurs et non par hérédité."
+    },
+    {
+      "terme": "Cadi",
+      "definition": "Juge qui applique la loi musulmane."
+    },
+    {
+      "terme": "Pulaar",
+      "definition": "Langue des Peuls du Fouta Toro."
+    },
+    {
+      "terme": "Zakât",
+      "definition": "Aumône légale musulmane."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Date",
+      "front": "Que se passe-t-il en 1776 ?",
+      "back": "La révolution torodo renverse les Denianké."
+    },
+    {
+      "tag": "Personnage",
+      "front": "Qui est Abdoul Kader Kane ?",
+      "back": "Premier Almamy du Fouta Toro."
+    },
+    {
+      "tag": "Titre",
+      "front": "Roi denianké ?",
+      "back": "Le Satigui."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un Almamy ?",
+      "back": "Un chef religieux et politique élu."
+    },
+    {
+      "tag": "Cause",
+      "front": "Une cause de la révolution ?",
+      "back": "Raids maures, traite, pillages, querelles."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment présenter un État ?",
+      "back": "Situer, naissance, organisation, fin ou héritage."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : La Sénégambie et l’Afrique de l’Ouest du XVIe au XIXe siècle",
+  "resume_court": "Étudier le Fouta Toro : la dynastie denianké, la révolution torodo de 1776, l’almamyat d’Abdoul Kader Kane, son organisation politique et ses difficultés au XIXe siècle.",
+  "schemas": [
+    {
+      "id": "4e-hist-11-fouta",
+      "titre": "Le Fouta Toro : de la dynastie denianké à l’Almamyat",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 340\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de l’évolution du Fouta Toro : dynastie denianké, révolution torodo de 1776, almamyat d’Abdoul Kader Kane, organisation par provinces et conseil d’électeurs, puis affaiblissement au XIXe siècle\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"340\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le Fouta Toro du XVIe au XIXe siècle</text>\n  <line x1=\"40\" y1=\"80\" x2=\"680\" y2=\"80\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <circle cx=\"90\" cy=\"80\" r=\"8\" fill=\"#3B82F6\"/><circle cx=\"300\" cy=\"80\" r=\"8\" fill=\"#E85D3F\"/><circle cx=\"470\" cy=\"80\" r=\"8\" fill=\"#10B981\"/><circle cx=\"620\" cy=\"80\" r=\"8\" fill=\"#0F172A\"/>\n  <text x=\"90\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Vers 1512</text><text x=\"90\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Koli Tenguella</text><text x=\"90\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">dynastie denianké</text>\n  <text x=\"300\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1776</text><text x=\"300\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Révolution torodo</text><text x=\"300\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Souleymane Baal</text>\n  <text x=\"470\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1776-1807</text><text x=\"470\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Almamy</text><text x=\"470\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Abdoul Kader Kane</text>\n  <text x=\"620\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">XIXe siècle</text><text x=\"620\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Rivalités, Omar Tall,</text><text x=\"620\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pression française</text>\n  <rect x=\"20\" y=\"145\" width=\"330\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"185\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Pouvoir de l’Almamy</text><text x=\"185\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Choisi par un conseil d’électeurs</text><text x=\"185\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">parmi les grandes familles lettrées</text><text x=\"185\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Il applique la loi islamique</text><text x=\"185\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Il interdit la vente des musulmans</text>\n  <rect x=\"370\" y=\"145\" width=\"330\" height=\"120\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"535\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Territoire</text><text x=\"535\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Rive gauche du fleuve Sénégal</text><text x=\"535\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Provinces : Toro, Lao, Damga, Ngenar…</text><text x=\"535\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Villes : Podor, Matam</text><text x=\"535\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Voisins : Trarza, Brakna, Cayor, Bambouk</text>\n  <text x=\"360\" y=\"305\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Le Fouta Toro devient un foyer religieux d’où partira El Hadji Omar Tall</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Vers 1512 : Koli Tenguella fonde la dynastie denianké."
+        },
+        {
+          "num": 2,
+          "label": "1776 : la révolution torodo de Souleymane Baal renverse les Denianké."
+        },
+        {
+          "num": 3,
+          "label": "1776-1807 : l’Almamy Abdoul Kader Kane gouverne selon la loi musulmane et interdit la vente de musulmans libres."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,489 @@
+{
+  "id": "4eme-hist-09-goree-maison-esclaves",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 9,
+  "titre_chapitre": "Visite de la Maison des esclaves et/ou dossier sur Gorée (activité complémentaire)",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Situer Gorée dans l’histoire de la traite et expliquer son inscription à l’UNESCO.",
+    "Décrire l’architecture et la fonction de la Maison des esclaves.",
+    "Distinguer faits établis, symboles et débats d’historiens.",
+    "Réaliser un dossier ou un compte rendu de visite."
+  ],
+  "prerequis": [
+    "La traite au Sénégal (chapitre 7).",
+    "L’abolition et ses limites (chapitre 8).",
+    "Savoir rédiger un court compte rendu."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Que signifie UNESCO ?",
+      "options": [
+        "Organisation des Nations unies pour l’éducation, la science et la culture",
+        "Union nationale des écoles",
+        "Une banque",
+        "Un club sportif"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’UNESCO protège le patrimoine mondial."
+    },
+    {
+      "question": "À quelle distance de Dakar se trouve Gorée ?",
+      "options": [
+        "Environ 3 km",
+        "Environ 300 km",
+        "Environ 30 m",
+        "Environ 3 000 km"
+      ],
+      "correctIndex": 0,
+      "explanation": "Environ 3 km, traversée de 20 minutes."
+    },
+    {
+      "question": "Qu’est-ce que le devoir de mémoire ?",
+      "options": [
+        "Se souvenir pour ne pas répéter",
+        "Apprendre une poésie",
+        "Payer une dette",
+        "Oublier le passé"
+      ],
+      "correctIndex": 0,
+      "explanation": "Transmettre l’histoire, y compris les épisodes douloureux."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Gorée, île-mémoire face à Dakar",
+      "introduction": [
+        "À quelques minutes de bateau de Dakar, une petite île de rocher rassemble en quelques centaines de mètres cinq siècles d’histoire. Gorée est l’un des lieux les plus visités du Sénégal."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Une île disputée",
+          "contenu": [
+            "**Gorée** se trouve à environ **3 km** de la presqu’île du Cap-Vert, à vingt minutes de chaloupe du port de Dakar. L’île, longue d’environ 900 mètres et large de 300, était appelée *Beer* par les Lébous. Les Portugais la repèrent au XVe siècle, les **Hollandais** la rebaptisent *Goede Reede* (« bonne rade ») et s’y installent en **1617**. Les Anglais, puis les **Français** (1677) s’y succèdent. Entre 1617 et 1815, elle change plusieurs fois de mains, car sa position face à la grande rade de Dakar la rend très précieuse.",
+            "L’île sert de **comptoir** : on y stocke des marchandises (cuirs, cire, ivoire, gomme) et des captifs, avant de les embarquer. Elle est bordée de forts et de batteries de canons, comme le fort d’Estrées. Gorée est aussi une ville de **signares**, avec des maisons à étage, à véranda et à patio, aux murs colorés. Ce métissage de style européen et africain forme un ensemble architectural unique, protégé aujourd’hui."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Un site du patrimoine mondial",
+          "contenu": [
+            "En **1978**, Gorée est inscrite sur la liste du **patrimoine mondial** de l’UNESCO, parmi les tout premiers sites africains. Elle est reconnue comme symbole de la traite et comme exemple d’architecture coloniale. Des chefs d’État (Mandela en 1991, Clinton en 1998, Obama en 2013) et le pape Jean-Paul II (1992) y sont venus se recueillir. Des milliers d’élèves, de touristes et de descendants d’esclaves la visitent chaque année.",
+            "Les habitants de l’île, environ un millier, vivent de la pêche, du tourisme et de l’artisanat. Aucun véhicule à moteur n’y circule : les ruelles sablonneuses sont parcourues à pied. L’île est exposée à l’érosion marine et à la hausse du niveau de l’océan, ce qui impose de la protéger. Sa préservation concerne le Sénégal comme l’humanité entière, ce qui explique le classement."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas Gorée et Saint-Louis, ni 1617 (arrivée des Hollandais) et 1978 (UNESCO). Ne parlez pas de « l’île des esclaves » comme si elle avait été le principal port de la traite : les historiens estiment que le nombre de captifs embarqués depuis Gorée est bien inférieur aux chiffres parfois avancés. Parlez de **symbole** et de lieu de mémoire sans inventer de chiffres.",
+          "tableau": {
+            "titre": "Quelques repères sur Gorée",
+            "headers": [
+              "Date",
+              "Événement",
+              "Pourquoi c’est important"
+            ],
+            "rows": [
+              [
+                "XVe siècle",
+                "Les Portugais repèrent l’île",
+                "Début des contacts européens"
+              ],
+              [
+                "1617",
+                "Installation des Hollandais",
+                "Gorée devient un comptoir"
+              ],
+              [
+                "1677",
+                "Prise par les Français",
+                "Contrôle durable de l’île"
+              ],
+              [
+                "1848",
+                "Abolition de l’esclavage",
+                "Libération des esclaves de Gorée"
+              ],
+              [
+                "1978",
+                "Inscription à l’UNESCO",
+                "Reconnaissance mondiale"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "4e-hist-09-goree"
+      ]
+    },
+    {
+      "titre": "La Maison des esclaves",
+      "introduction": [
+        "La Maison des esclaves est le monument le plus connu de l’île. Elle illustre la vie d’un négociant et le sort des captifs, et attire des visiteurs du monde entier."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Architecture et fonctions",
+          "contenu": [
+            "Ce bâtiment rose à deux étages, construit autour de **1776-1780** par la famille Pépin, une famille de signares, est conçu comme une maison de négociant. Au **rez-de-chaussée**, des pièces étroites et sombres, ouvertes sur une cour, servaient de cellules : une pour les hommes, une pour les femmes, une pour les enfants, et un cachot pour les récalcitrants. À l’**étage**, un escalier en fer à cheval mène aux salons et aux chambres du maître, qui domine ainsi le commerce.",
+            "Au fond du couloir central, une ouverture donne sur l’océan : c’est la célèbre **« Porte du voyage sans retour »**. Selon la tradition, les captifs franchissaient cette porte pour monter dans les barques qui les conduisaient vers les navires. Elle est devenue un symbole mondial de la séparation, de la fin des liens familiaux et de l’arrachement à la terre natale."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Un conservateur, une mémoire, un débat",
+          "contenu": [
+            "**Boubacar Joseph Ndiaye** (1922-2009), conservateur de la maison pendant plusieurs décennies, a fait de ce lieu un sanctuaire de la mémoire. Il racontait l’histoire aux visiteurs et aux élèves avec passion. Les historiens modernes, en particulier ceux de l’IFAN, ont cependant montré que la maison était surtout une demeure de commerçants et que l’on ne peut pas prouver qu’elle ait servi à enfermer des centaines de captifs à la fois. Les chiffres anciens de millions de captifs partis de Gorée sont donc exagérés.",
+            "Ce débat ne diminue pas la valeur du lieu. La traite a bel et bien existé en Sénégambie, et des milliers de personnes ont été capturées, enfermées dans des forts puis déportées. Gorée est un **lieu de mémoire** qui représente toutes ces victimes. Un historien distingue ce qui est prouvé, ce qui est probable, et ce qui est symbolique ; un élève doit apprendre à faire de même."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer la durée d’une traversée en barque",
+              "enonce": "L’île de Gorée est à 3 km de Dakar. Une chaloupe fait 9 km par heure. Combien de minutes dure la traversée ?",
+              "etapes": [
+                "Le temps est $t = \\dfrac{3}{9} = \\dfrac{1}{3}$ heure.",
+                "En minutes : $\\dfrac{1}{3} \\times 60 = 20$."
+              ],
+              "conclusion": "La traversée dure 20 minutes, ce qui correspond à la durée habituelle."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Mémoire, droits humains et dossier",
+      "introduction": [
+        "Visiter Gorée ou préparer un dossier sur l’île invite à réfléchir. Cette activité demande aussi une méthode de travail précise."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Le devoir de mémoire et les droits humains",
+          "contenu": [
+            "Se souvenir de la traite, c’est refuser que de tels faits se reproduisent. Cela veut dire refuser le **racisme**, la discrimination et les formes modernes d’esclavage : travail forcé, traite des êtres humains, travail des enfants. Cela veut dire aussi respecter la **dignité** de chaque personne, un principe inscrit dans la Déclaration universelle des droits de l’homme (1948) et dans la Constitution du Sénégal.",
+            "La mémoire est aussi un moyen de dialogue entre les peuples. Des descendants d’esclaves venus des Amériques visitent Gorée pour retrouver leurs racines, et le Sénégal accueille des cérémonies de réconciliation. Les élèves participent à cette transmission en racontant, en dessinant, en écrivant sur ce qu’ils ont appris, afin que les jeunes générations connaissent ce passé."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Réaliser le dossier ou le compte rendu",
+          "contenu": [
+            "Pour un **dossier**, on choisit un thème (histoire de l’île, architecture, Maison des esclaves, signares, mémoire), on rassemble des sources (manuel, site de l’UNESCO, témoignage, photos) et on rédige quatre parties : présentation, faits, débat des historiens, conclusion personnelle. Pour une **visite**, on prépare cinq questions à poser, on prend des notes sur place (dates, noms, descriptions), puis l’on rédige un compte rendu d’une page, avec un croquis du lieu.",
+            "On cite toujours ses **sources** et on distingue les faits des opinions. Un bon dossier est illustré (plan de l’île, schéma de la maison, frise chronologique) et reste factuel. Il peut se terminer par un message de paix ou un engagement concret, par exemple organiser une exposition à l’école ou interviewer un ancien de Dakar sur l’histoire de l’île."
+          ],
+          "methode": {
+            "titre": "Préparer un compte rendu de visite",
+            "etapes": [
+              "Préparer cinq questions et une fiche de repères avant la visite.",
+              "Prendre des notes précises sur place : lieux, dates, noms, descriptions.",
+              "Rédiger un compte rendu en distinguant faits et impressions.",
+              "Ajouter un croquis, des sources et une conclusion."
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Situer Gorée",
+      "enonce": "Où se trouve Gorée ? Quand les Hollandais et les Français s’y installent-ils ?",
+      "corrige_etapes": [
+        "Gorée est une petite île à environ 3 km de Dakar, sur la côte atlantique.",
+        "Les Hollandais s’y installent en 1617.",
+        "Les Français la prennent en 1677 et la gardent, avec quelques interruptions, jusqu’à l’indépendance."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Décrire la maison",
+      "enonce": "Décrivez en quelques phrases l’organisation de la Maison des esclaves.",
+      "corrige_etapes": [
+        "Le rez-de-chaussée comprend des cellules pour les hommes, les femmes et les enfants et un cachot.",
+        "L’étage abrite le logement du négociant, relié par un escalier en fer à cheval.",
+        "Au fond, la porte du voyage sans retour s’ouvre sur l’océan et symbolise la séparation définitive."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calcul de trajet",
+      "enonce": "La traversée jusqu’à Gorée fait 3 km et le bateau avance à 6 km par heure. Combien de minutes dure-t-elle ?",
+      "corrige_etapes": [
+        "Le temps est $\\dfrac{3}{6} = 0{,}5$ heure.",
+        "En minutes : $0{,}5 \\times 60 = 30$.",
+        "La traversée dure 30 minutes à cette vitesse ; les chaloupes plus rapides la font en 20 minutes."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Un lieu et un débat",
+      "enonce": "Pourquoi les historiens critiquent-ils certains chiffres sur la Maison des esclaves ? Pourquoi Gorée reste-t-elle importante ?",
+      "corrige_etapes": [
+        "La maison était d’abord une demeure de négociants, et l’on ne peut pas prouver qu’elle ait enfermé des milliers de captifs.",
+        "Gorée a été un vrai comptoir de la traite, et des milliers de personnes y sont passées.",
+        "Elle reste un symbole universel de la traite, un lieu de mémoire reconnu par l’UNESCO."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Devoir de mémoire",
+      "enonce": "Expliquez ce que veut dire le devoir de mémoire et comment l’appliquer aujourd’hui.",
+      "corrige_etapes": [
+        "Se souvenir de la traite pour que de tels crimes ne se reproduisent pas.",
+        "Refuser le racisme, le travail forcé et la traite des êtres humains, respecter la dignité de chacun.",
+        "Transmettre l’histoire aux plus jeunes par des visites, des expositions, des témoignages."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Dossier sur Gorée",
+      "enonce": "Sujet : rédigez un plan de dossier sur Gorée, île de mémoire, en trois parties.",
+      "corrige_etapes": [
+        "I. Une île disputée : situation face à Dakar, Hollandais (1617), Français (1677), comptoir de la traite, signares.",
+        "II. Un patrimoine mondial : Maison des esclaves, porte du voyage sans retour, inscription UNESCO en 1978, débat des historiens sur les chiffres.",
+        "III. Un devoir de mémoire : lutte contre le racisme et les formes modernes d’esclavage, transmission aux jeunes, visites et cérémonies.",
+        "Chaque partie est illustrée de sources, d’un plan de l’île et d’une courte conclusion personnelle."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "À quelle distance de Dakar se trouve Gorée ?",
+      "options": [
+        "Environ 3 km",
+        "Environ 30 km",
+        "Environ 300 m",
+        "Environ 3 000 km"
+      ],
+      "correctIndex": 0,
+      "explanation": "À environ trois kilomètres."
+    },
+    {
+      "question": "En quelle année Gorée est-elle inscrite à l’UNESCO ?",
+      "options": [
+        "1978",
+        "1617",
+        "1848",
+        "2020"
+      ],
+      "correctIndex": 0,
+      "explanation": "En 1978."
+    },
+    {
+      "question": "Que signifie « Porte du voyage sans retour » ?",
+      "options": [
+        "Le point de départ des captifs vers les navires",
+        "La porte d’une école",
+        "Une porte de fort",
+        "Une porte de marché"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle symbolise la séparation définitive."
+    },
+    {
+      "question": "Qui est Boubacar Joseph Ndiaye ?",
+      "options": [
+        "Le conservateur de la Maison des esclaves",
+        "Un roi du Cayor",
+        "Un navigateur",
+        "Un colonel"
+      ],
+      "correctIndex": 0,
+      "explanation": "Conservateur historique de la maison."
+    },
+    {
+      "question": "Qui s’installe à Gorée en 1617 ?",
+      "options": [
+        "Les Hollandais",
+        "Les Allemands",
+        "Les Chinois",
+        "Les Danois"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les Hollandais, qui l’appellent Goede Reede."
+    },
+    {
+      "question": "Que contenait le rez-de-chaussée de la maison ?",
+      "options": [
+        "Des cellules",
+        "Un marché",
+        "Une école",
+        "Une mosquée"
+      ],
+      "correctIndex": 0,
+      "explanation": "Cellules pour hommes, femmes et enfants."
+    },
+    {
+      "question": "Que dit le débat des historiens ?",
+      "options": [
+        "Les chiffres anciens sont exagérés",
+        "Gorée n’a jamais existé",
+        "La traite n’a pas eu lieu",
+        "La maison est moderne"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le symbole reste, les chiffres sont nuancés."
+    },
+    {
+      "question": "Quel pape visite Gorée en 1992 ?",
+      "options": [
+        "Jean-Paul II",
+        "Pie X",
+        "Benoît XV",
+        "Jean XXIII"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jean-Paul II."
+    },
+    {
+      "question": "Que sont les signares ?",
+      "options": [
+        "Des femmes influentes de Gorée et Saint-Louis",
+        "Des guerriers",
+        "Des rois",
+        "Des marabouts"
+      ],
+      "correctIndex": 0,
+      "explanation": "Intermédiaires du commerce."
+    },
+    {
+      "question": "Quelle menace pèse sur l’île aujourd’hui ?",
+      "options": [
+        "L’érosion marine",
+        "Le gel",
+        "La neige",
+        "Les volcans"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’océan grignote le rivage."
+    },
+    {
+      "question": "Quelle règle est essentielle dans un dossier ?",
+      "options": [
+        "Citer ses sources",
+        "Recopier sans citer",
+        "Inventer des chiffres",
+        "Supprimer les dates"
+      ],
+      "correctIndex": 0,
+      "explanation": "On distingue faits et opinions et on cite ses sources."
+    }
+  ],
+  "fiche_memo": [
+    "Gorée : île à environ 3 km de Dakar ; Hollandais en 1617, Français en 1677.",
+    "Comptoir de la traite, ville de signares, maisons à véranda.",
+    "Maison des esclaves : cellules en bas, logement du maître en haut, porte du voyage sans retour.",
+    "UNESCO 1978 : symbole mondial de la traite, malgré un débat sur les chiffres.",
+    "Devoir de mémoire : refuser le racisme et les esclavages modernes.",
+    "Dossier ou compte rendu : sources, faits, débat, conclusion, croquis."
+  ],
+  "lexique": [
+    {
+      "terme": "UNESCO",
+      "definition": "Organisation des Nations unies pour l’éducation, la science et la culture."
+    },
+    {
+      "terme": "Patrimoine mondial",
+      "definition": "Ensemble de sites protégés pour leur valeur universelle."
+    },
+    {
+      "terme": "Devoir de mémoire",
+      "definition": "Obligation de se souvenir de faits graves pour ne pas les répéter."
+    },
+    {
+      "terme": "Lieu de mémoire",
+      "definition": "Endroit qui conserve et transmet le souvenir d’un événement."
+    },
+    {
+      "terme": "Conservateur",
+      "definition": "Personne qui garde et présente un monument ou un musée."
+    },
+    {
+      "terme": "Cachot",
+      "definition": "Cellule étroite réservée aux prisonniers punis."
+    },
+    {
+      "terme": "Compte rendu",
+      "definition": "Texte qui rapporte ce qu’on a vu ou appris."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Lieu",
+      "front": "Distance entre Gorée et Dakar ?",
+      "back": "Environ 3 km."
+    },
+    {
+      "tag": "Date",
+      "front": "Quand les Hollandais arrivent-ils à Gorée ?",
+      "back": "En 1617."
+    },
+    {
+      "tag": "Date",
+      "front": "Quand Gorée est-elle classée à l’UNESCO ?",
+      "back": "En 1978."
+    },
+    {
+      "tag": "Symbole",
+      "front": "Que représente la porte du voyage sans retour ?",
+      "back": "La séparation définitive des captifs."
+    },
+    {
+      "tag": "Débat",
+      "front": "Que disent les historiens des chiffres anciens ?",
+      "back": "Ils sont exagérés ; le lieu reste un symbole."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment préparer une visite ?",
+      "back": "Questions, notes, compte rendu, croquis."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : La traite négrière",
+  "resume_court": "Préparer une visite ou un dossier sur Gorée : histoire de l’île, description de la Maison des esclaves, débat des historiens sur ses chiffres, importance du devoir de mémoire et méthode pour réaliser un compte rendu.",
+  "schemas": [
+    {
+      "id": "4e-hist-09-goree",
+      "titre": "Gorée : un lieu de mémoire",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 340\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de l’île de Gorée : situation face à Dakar, Maison des esclaves, fort d’Estrées, musée historique, église Saint-Charles-Borromée et rôle de mémoire\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"340\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Gorée : une île, un lieu de mémoire</text>\n  <rect x=\"20\" y=\"40\" width=\"210\" height=\"120\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"125\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Situation</text><text x=\"125\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">À environ 3 km de Dakar</text><text x=\"125\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Traversée en chaloupe</text><text x=\"125\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Île d’environ 900 m de long</text><text x=\"125\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Rocher facile à défendre</text>\n  <rect x=\"255\" y=\"40\" width=\"210\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">La Maison des esclaves</text><text x=\"360\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Bâtie vers 1776-1780</text><text x=\"360\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Rez-de-chaussée : cellules</text><text x=\"360\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Étage : logement du maître</text><text x=\"360\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Porte du voyage sans retour</text>\n  <rect x=\"490\" y=\"40\" width=\"210\" height=\"120\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"595\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Autres sites</text><text x=\"595\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Fort d’Estrées (musée de la Mer)</text><text x=\"595\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Musée historique du fort</text><text x=\"595\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Église Saint-Charles-Borromée</text><text x=\"595\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Maisons à véranda des signares</text>\n  <rect x=\"20\" y=\"180\" width=\"680\" height=\"95\" rx=\"10\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Pourquoi un patrimoine mondial ?</text>\n  <text x=\"360\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">1978 : Gorée est inscrite par l’UNESCO, parmi les tout premiers sites africains</text><text x=\"360\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Symbole universel de la traite et de la souffrance des captifs</text><text x=\"360\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Visiteurs : papes, chefs d’État, élèves, descendants d’esclaves</text><text x=\"360\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Un historien débat des chiffres exacts, mais le lieu reste un symbole</text>\n  <text x=\"360\" y=\"315\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">À préparer : visite, carnet, questions, restitution à la classe</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Situation de l’île : environ 3 km de Dakar, rocher défendu par des forts."
+        },
+        {
+          "num": 2,
+          "label": "Maison des esclaves : cellules au rez-de-chaussée, logement du maître à l’étage, porte face à l’océan."
+        },
+        {
+          "num": 3,
+          "label": "Un lieu inscrit à l’UNESCO en 1978, dont les chiffres exacts font débat mais dont le symbole est fort."
+        }
+      ]
+    }
+  ]
+}

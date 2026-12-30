@@ -1,0 +1,475 @@
+{
+  "id": "4eme-hist-02-asie-nouveau-monde-xvie",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 2,
+  "titre_chapitre": "L’Asie et le Nouveau Monde au XVIe siècle : arrivée des Européens, implantation, organisation",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Décrire la conquête et l’organisation de l’Amérique espagnole et portugaise.",
+    "Expliquer le choc démographique subi par les Amérindiens.",
+    "Décrire l’implantation européenne en Asie par les comptoirs.",
+    "Comparer les deux modèles et en tirer les conséquences pour l’Afrique."
+  ],
+  "prerequis": [
+    "Les comptoirs et la route maritime des Portugais (chapitre 1).",
+    "Lire une carte du monde au XVIe siècle.",
+    "Notions de colonie, de conquête et de tribut."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Qui atteint l’Amérique en 1492 ?",
+      "options": [
+        "Christophe Colomb",
+        "Vasco de Gama",
+        "Magellan",
+        "Cortés"
+      ],
+      "correctIndex": 0,
+      "explanation": "Colomb arrive aux Antilles en 1492 au service de l’Espagne."
+    },
+    {
+      "question": "Quel produit est recherché en Asie par les Européens ?",
+      "options": [
+        "Les épices",
+        "Le pétrole",
+        "Le blé",
+        "Le cacao"
+      ],
+      "correctIndex": 0,
+      "explanation": "Poivre, cannelle, clou de girofle, muscade."
+    },
+    {
+      "question": "Quelle île de Dakar rappelle un comptoir européen ?",
+      "options": [
+        "Gorée",
+        "Ngor seulement",
+        "Carabane",
+        "Bétenty"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gorée, face à Dakar."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "La conquête de l’Amérique",
+      "introduction": [
+        "En 1492, Christophe Colomb atteint les Antilles. En quelques décennies, l’Espagne et le Portugal prennent possession d’un continent entier et y installent un système colonial qui change le monde."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Cortés, Pizarro et le partage du monde",
+          "contenu": [
+            "En 1519, le conquistador espagnol **Hernán Cortés** débarque au Mexique avec quelques centaines d’hommes. Aidé par des peuples ennemis des Aztèques, par ses chevaux, ses armes à feu et une épidémie de variole, il prend **Tenochtitlan** en **1521**. Dix ans plus tard, **Francisco Pizarro** s’empare de l’empire inca : il capture l’empereur Atahualpa à **Cajamarca** (1532) puis le fait exécuter en 1533. Ces deux empires, riches en or et en argent, tombent donc très vite, car ils sont affaiblis par des guerres civiles et par les maladies.",
+            "Pour éviter la guerre entre eux, l’Espagne et le Portugal se partagent le monde par le **traité de Tordesillas** (**1494**) : une ligne tracée dans l’Atlantique donne à l’Espagne les terres situées à l’ouest et au Portugal celles de l’est. Le Portugal reçoit ainsi le **Brésil**, atteint par Cabral en 1500, et l’Afrique côtière. Les autres puissances (Angleterre, France, Hollande) contesteront ce partage dès le XVIIe siècle."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Organisation de l’empire colonial",
+          "contenu": [
+            "L’Espagne divise ses possessions en deux grandes **vice-royautés** : la **Nouvelle-Espagne** (Mexique, 1535) et le **Pérou** (1542). Un **vice-roi** y représente le roi, assisté de juges et de gouverneurs. Les colons reçoivent des **encomiendas** : on leur confie des villages amérindiens, qui doivent travailler et payer un tribut en échange d’une protection et d’une éducation religieuse, mais qui sont en pratique soumis à un travail forcé. Les mines d’argent de **Potosí** (Bolivie actuelle), découvertes en 1545, fournissent à l’Espagne des quantités énormes de métal précieux.",
+            "Le **Brésil** portugais s’organise autour de **plantations de canne à sucre** installées sur la côte nord-est. Ces domaines, appelés engenhos, demandent une main-d’œuvre nombreuse et résistante. Les Portugais utilisent d’abord les Amérindiens, puis, très vite, des **captifs africains** achetés dans leurs comptoirs. Les premiers Africains arrivent au Brésil dès les années 1530. Les terres, l’or et le sucre font de l’Amérique un pilier de la richesse européenne."
+          ],
+          "attention": "Méthode et pièges fréquents : ne dites pas que les Européens ont « découvert » un continent vide. Des millions d’Amérindiens y vivaient, avec des États organisés. Évitez aussi de réduire la conquête aux armes : les maladies et les alliances avec les peuples dominés ont joué un rôle décisif. Enfin, n’oubliez pas la date de Tordesillas (1494), antérieure à la conquête du Mexique (1521).",
+          "tableau": {
+            "titre": "L’Amérique coloniale au XVIe siècle",
+            "headers": [
+              "Puissance",
+              "Territoire",
+              "Ressource principale",
+              "Main-d’œuvre"
+            ],
+            "rows": [
+              [
+                "Espagne",
+                "Nouvelle-Espagne, Pérou",
+                "Argent (Potosí), or",
+                "Amérindiens (encomienda), mines"
+              ],
+              [
+                "Portugal",
+                "Brésil",
+                "Sucre de canne, bois",
+                "Amérindiens puis captifs africains"
+              ],
+              [
+                "Autres puissances",
+                "Antilles, Amérique du Nord (plus tard)",
+                "Sucre, tabac, fourrures",
+                "Engagés puis captifs africains"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "4e-hist-02-deux-modeles"
+      ]
+    },
+    {
+      "titre": "Le choc démographique amérindien",
+      "introduction": [
+        "La conquête provoque l’une des plus grandes catastrophes démographiques de l’histoire, qui explique en partie le recours massif aux captifs africains."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Maladies, guerres et travail forcé",
+          "contenu": [
+            "Les Amérindiens ne connaissent pas les maladies venues d’Europe : **variole**, **rougeole**, **grippe**. Ces épidémies tuent des millions de personnes en quelques décennies. À cela s’ajoutent les massacres de la conquête, la destruction des villages, la faim provoquée par la perte des terres et surtout l’épuisement par le **travail forcé** dans les mines et les champs. Selon les estimations des historiens, la population du Mexique central a diminué de façon vertigineuse au XVIe siècle, parfois de plus de 80 %.",
+            "Certains hommes d’Église, comme le dominicain **Bartolomé de Las Casas**, dénoncent ces violences devant le roi d’Espagne. Des lois protectrices sont votées en 1542, mais elles sont mal appliquées, car les colons ont besoin de bras. Les autorités cherchent alors une autre main-d’œuvre, jugée plus résistante aux maladies tropicales : ils se tournent vers l’Afrique. C’est le point de départ de la **traite négrière** étudiée au chapitre 4."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer une baisse en pourcentage",
+              "enonce": "Une région compte 1 000 000 d’habitants au début du siècle et 150 000 à la fin. Quel est le pourcentage de baisse ?",
+              "etapes": [
+                "La baisse est $1\\,000\\,000 - 150\\,000 = 850\\,000$.",
+                "Le pourcentage est $\\dfrac{850\\,000}{1\\,000\\,000} = 0{,}85$, soit 85 %."
+              ],
+              "conclusion": "La population a baissé de 85 % : c’est l’ordre de grandeur du choc subi par certaines régions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "L’Asie : des comptoirs face à de puissants empires",
+      "introduction": [
+        "Les Européens veulent aussi atteindre l’Asie, source d’épices, de soie et de porcelaine. Mais ils y rencontrent des États beaucoup plus puissants que ceux d’Amérique."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "La route des Indes et les comptoirs",
+          "contenu": [
+            "En **1498**, le Portugais **Vasco de Gama** contourne l’Afrique et atteint **Calicut**, en Inde. Les Portugais fondent ensuite **Goa** (1510), **Malacca** (1511) et obtiennent **Macao** en Chine (vers 1557). Leur but est de contrôler les routes de l’océan Indien et le commerce des **épices** (poivre, cannelle, clou de girofle, noix muscade) plutôt que de conquérir des territoires. Leurs navires armés de canons dominent la mer, et ils obligent les marchands locaux à acheter des permis de navigation.",
+            "Au XVIIe siècle, les **Hollandais**, avec la **Compagnie des Indes orientales** (1602), les chassent de nombreux postes et fondent Batavia (1619) dans l’actuelle Indonésie. Anglais et Français créent aussi leurs compagnies. Comme sur la côte africaine, les comptoirs d’Asie sont des îles ou des pointes fortifiées, où l’on stocke les marchandises avant leur départ vers l’Europe. L’île de Gorée, à quelques kilomètres de Dakar, fonctionnera sur le même principe."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Des empires trop puissants pour être conquis",
+          "contenu": [
+            "En Asie, les Européens font face à des États solides : la **Chine des Ming**, dirigée par un empereur et une administration très organisée ; l’**Empire moghol** en Inde, fondé par Babur en 1526 et consolidé par Akbar ; le **Japon**, que les Portugais atteignent en 1543 et qui contrôle étroitement les étrangers. Ces empires sont très peuplés, disposent de grandes armées, de ports contrôlés et de marchands expérimentés. Les Européens ne peuvent que négocier des places côtières, payer des taxes ou accepter des règles strictes.",
+            "Cette différence explique le contraste entre les continents. En Amérique, des États plus petits, touchés par les maladies, sont rapidement conquis. En Asie, le rapport de force est équilibré, donc le commerce domine. En Afrique, les royaumes sont puissants et connaissent bien leur terrain, tandis que la fièvre et le paludisme limitent l’avancée des Européens : ils restent aussi dans des comptoirs côtiers jusqu’au XIXe siècle, mais y achètent massivement des captifs."
+          ],
+          "methode": {
+            "titre": "Comparer deux situations historiques",
+            "etapes": [
+              "Choisir les critères de comparaison (acteurs, moyens, but, résultat).",
+              "Décrire chaque situation avec des faits et des dates.",
+              "Relever ressemblances et différences.",
+              "Conclure en expliquant la cause principale de la différence."
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Dates à retenir",
+      "enonce": "Associez chaque événement à sa date : traité de Tordesillas ; prise de Tenochtitlan ; arrivée de Vasco de Gama à Calicut ; capture d’Atahualpa.",
+      "corrige_etapes": [
+        "Traité de Tordesillas : 1494.",
+        "Arrivée de Vasco de Gama à Calicut : 1498 ; prise de Tenochtitlan par Cortés : 1521.",
+        "Capture d’Atahualpa à Cajamarca : 1532, exécution en 1533."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Vocabulaire colonial",
+      "enonce": "Définissez : vice-royauté, encomienda, comptoir.",
+      "corrige_etapes": [
+        "Une vice-royauté est une grande province coloniale gouvernée par un vice-roi qui représente le roi.",
+        "Une encomienda est un groupe d’Amérindiens confié à un colon qui les fait travailler contre une prétendue protection.",
+        "Un comptoir est un poste de commerce fortifié installé sur une côte, comme Goa en Inde ou Gorée au Sénégal."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calcul de baisse",
+      "enonce": "Une population passe de 2 000 000 à 400 000 habitants. Calculez le pourcentage de baisse.",
+      "corrige_etapes": [
+        "La baisse est $2\\,000\\,000 - 400\\,000 = 1\\,600\\,000$.",
+        "Le pourcentage est $\\dfrac{1\\,600\\,000}{2\\,000\\,000} = 0{,}8$, soit 80 %.",
+        "Ce chiffre illustre l’ampleur du choc démographique amérindien."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Pourquoi des Africains en Amérique ?",
+      "enonce": "Expliquez pourquoi les colons font venir des captifs africains au XVIe siècle.",
+      "corrige_etapes": [
+        "La population amérindienne s’est effondrée à cause des maladies, des guerres et du travail forcé.",
+        "Les mines et les plantations de sucre manquent de bras.",
+        "Les Européens achètent donc des captifs dans leurs comptoirs africains, ce qui lance la traite négrière."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Deux continents, deux modèles",
+      "enonce": "Pourquoi les Européens conquièrent-ils l’Amérique mais pas l’Asie ?",
+      "corrige_etapes": [
+        "En Amérique, les empires aztèque et inca sont affaiblis par les maladies et les guerres internes.",
+        "En Asie, les empires chinois, moghol et japonais sont puissants et très peuplés.",
+        "Les Européens se contentent donc de comptoirs côtiers pour commercer les épices et la soie."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "L’Amérique et l’Asie face aux Européens",
+      "enonce": "Sujet : comparez l’implantation des Européens en Amérique et en Asie au XVIe siècle.",
+      "corrige_etapes": [
+        "Introduction : après Colomb (1492) et Vasco de Gama (1498), les Européens s’installent sur deux continents.",
+        "En Amérique : conquêtes de Cortés (1521) et Pizarro (1532), vice-royautés, encomienda, mines de Potosí, plantations du Brésil, effondrement démographique amérindien.",
+        "En Asie : comptoirs portugais (Goa, Malacca, Macao) puis hollandais, commerce des épices, empires Ming et moghol non conquis.",
+        "Conclusion : la conquête dépend du rapport de force ; le manque de main-d’œuvre américaine prépare la traite négrière."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel traité partage le monde entre l’Espagne et le Portugal ?",
+      "options": [
+        "Tordesillas",
+        "Versailles",
+        "Berlin",
+        "Vienne"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le traité de Tordesillas, en 1494."
+    },
+    {
+      "question": "Quel conquistador prend Tenochtitlan en 1521 ?",
+      "options": [
+        "Cortés",
+        "Pizarro",
+        "Colomb",
+        "Magellan"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hernán Cortés."
+    },
+    {
+      "question": "Quel empire est conquis par Pizarro ?",
+      "options": [
+        "L’empire inca",
+        "L’empire aztèque",
+        "L’empire du Mali",
+        "L’empire moghol"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’empire inca, au Pérou."
+    },
+    {
+      "question": "Que signifie « encomienda » ?",
+      "options": [
+        "Des Amérindiens confiés à un colon",
+        "Un navire",
+        "Une monnaie",
+        "Un traité"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un système de travail forcé."
+    },
+    {
+      "question": "Où se trouvent les mines d’argent de Potosí ?",
+      "options": [
+        "Dans l’actuelle Bolivie",
+        "Au Sénégal",
+        "En Inde",
+        "Au Japon"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dans les Andes, en Bolivie actuelle."
+    },
+    {
+      "question": "Quel Portugais atteint Calicut en 1498 ?",
+      "options": [
+        "Vasco de Gama",
+        "Cabral",
+        "Magellan",
+        "Colomb"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vasco de Gama."
+    },
+    {
+      "question": "Quelle ville de l’Inde devient un comptoir portugais en 1510 ?",
+      "options": [
+        "Goa",
+        "Calcutta",
+        "Delhi",
+        "Agra"
+      ],
+      "correctIndex": 0,
+      "explanation": "Goa."
+    },
+    {
+      "question": "Quelle maladie décime les Amérindiens ?",
+      "options": [
+        "La variole",
+        "Le paludisme seulement",
+        "Le choléra",
+        "La peste noire"
+      ],
+      "correctIndex": 0,
+      "explanation": "La variole, avec la rougeole et la grippe."
+    },
+    {
+      "question": "Quel empire de l’Inde est fondé en 1526 ?",
+      "options": [
+        "L’Empire moghol",
+        "L’empire Ming",
+        "Le Songhaï",
+        "L’empire du Mali"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’Empire moghol de Babur."
+    },
+    {
+      "question": "Pourquoi les Européens ne conquièrent-ils pas l’Asie ?",
+      "options": [
+        "Ses empires sont puissants",
+        "Elle est inconnue",
+        "Elle est vide",
+        "Elle est trop proche"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les empires asiatiques sont forts et peuplés."
+    },
+    {
+      "question": "Quel pays reçoit le Brésil à Tordesillas ?",
+      "options": [
+        "Le Portugal",
+        "L’Espagne",
+        "La France",
+        "L’Angleterre"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Portugal, qui l’occupe après Cabral (1500)."
+    }
+  ],
+  "fiche_memo": [
+    "1492 : Colomb en Amérique ; 1494 : Tordesillas ; 1498 : Vasco de Gama à Calicut.",
+    "Cortés prend Tenochtitlan en 1521 ; Pizarro capture Atahualpa en 1532.",
+    "Vice-royautés : Nouvelle-Espagne et Pérou ; encomienda ; mines de Potosí.",
+    "Brésil : plantations de sucre, d’abord amérindiennes, puis africaines.",
+    "Choc démographique amérindien : maladies, guerres, travail forcé.",
+    "Asie : comptoirs (Goa, Malacca, Macao) face à des empires puissants."
+  ],
+  "lexique": [
+    {
+      "terme": "Conquistador",
+      "definition": "Soldat espagnol qui conquiert des terres en Amérique."
+    },
+    {
+      "terme": "Vice-royauté",
+      "definition": "Grande province coloniale dirigée par un vice-roi."
+    },
+    {
+      "terme": "Encomienda",
+      "definition": "Système confiant des Amérindiens à un colon pour les faire travailler."
+    },
+    {
+      "terme": "Tordesillas",
+      "definition": "Traité de 1494 partageant le monde entre l’Espagne et le Portugal."
+    },
+    {
+      "terme": "Épices",
+      "definition": "Poivre, cannelle, girofle, muscade, très recherchés en Europe."
+    },
+    {
+      "terme": "Plantation",
+      "definition": "Grande exploitation agricole de cultures tropicales pour l’exportation."
+    },
+    {
+      "terme": "Compagnie des Indes",
+      "definition": "Société de commerce européenne détentrice d’un monopole en Asie."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Date",
+      "front": "Que se passe-t-il en 1494 ?",
+      "back": "Traité de Tordesillas."
+    },
+    {
+      "tag": "Date",
+      "front": "Que se passe-t-il en 1521 ?",
+      "back": "Cortés prend Tenochtitlan."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que l’encomienda ?",
+      "back": "Des Amérindiens confiés à un colon qui les fait travailler."
+    },
+    {
+      "tag": "Cause",
+      "front": "Pourquoi recourt-on aux captifs africains ?",
+      "back": "Les Amérindiens meurent massivement."
+    },
+    {
+      "tag": "Comparaison",
+      "front": "Amérique ou Asie : où conquiert-on ?",
+      "back": "En Amérique ; en Asie on garde des comptoirs."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment comparer deux situations ?",
+      "back": "Critères, faits, ressemblances et différences, conclusion."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : L’Afrique, l’Asie et le Nouveau Monde au XVIe siècle",
+  "resume_court": "Comparer la conquête de l’Amérique par l’Espagne et le Portugal avec l’implantation de comptoirs européens en Asie, et comprendre pourquoi ces deux mondes sont traités différemment.",
+  "schemas": [
+    {
+      "id": "4e-hist-02-deux-modeles",
+      "titre": "Conquête en Amérique, comptoirs en Asie",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma comparant deux modèles européens au XVIe siècle : conquête et colonisation de territoires en Amérique, réseau de comptoirs maritimes en Asie\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Deux manières de s’implanter</text>\n  <rect x=\"20\" y=\"40\" width=\"330\" height=\"150\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"185\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Amérique : conquête territoriale</text><text x=\"185\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Cortés : Mexique aztèque (1521)</text><text x=\"185\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Pizarro : Pérou inca (1532-1533)</text><text x=\"185\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Vice-royautés, mines (Potosí), plantations</text><text x=\"185\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Encomienda : travail forcé des Amérindiens</text><text x=\"185\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Effondrement de la population amérindienne</text>\n  <rect x=\"370\" y=\"40\" width=\"330\" height=\"150\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"535\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Asie : comptoirs maritimes</text><text x=\"535\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Goa (1510), Malacca (1511), Macao</text><text x=\"535\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Empires puissants : Ming, Moghols, Japon</text><text x=\"535\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Commerce des épices, de la soie, du coton</text><text x=\"535\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Pas de conquête : accord ou tribut</text><text x=\"535\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Les Européens restent sur les côtes</text>\n  <rect x=\"20\" y=\"210\" width=\"680\" height=\"75\" rx=\"10\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"234\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Pourquoi cette différence ?</text>\n  <text x=\"360\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">En Amérique, les États sont fragiles et les maladies tuent. En Asie, les États sont forts et très peuplés.</text><text x=\"360\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Besoin de main-d’œuvre en Amérique : début de la traite des Africains</text>\n  <text x=\"360\" y=\"312\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Comparaison : Gorée ressemble à Goa, un comptoir sur une petite île</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Amérique : conquêtes de Cortés et de Pizarro, vice-royautés, encomienda, mines, effondrement démographique."
+        },
+        {
+          "num": 2,
+          "label": "Asie : comptoirs maritimes (Goa, Malacca, Macao) face à de grands empires qu’on ne peut conquérir."
+        },
+        {
+          "num": 3,
+          "label": "Conséquence : la main-d’œuvre américaine manque, ce qui conduit à acheter des captifs africains."
+        }
+      ]
+    }
+  ]
+}

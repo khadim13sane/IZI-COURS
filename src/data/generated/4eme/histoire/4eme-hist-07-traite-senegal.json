@@ -1,0 +1,487 @@
+{
+  "id": "4eme-hist-07-traite-senegal",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 7,
+  "titre_chapitre": "La traite au Sénégal",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Localiser les comptoirs de la traite au Sénégal.",
+    "Expliquer le rôle des compagnies, des signares et des royaumes.",
+    "Citer les produits échangés : captifs, gomme arabique, or.",
+    "Décrire les effets de la traite sur les sociétés sénégambiennes."
+  ],
+  "prerequis": [
+    "Le commerce triangulaire (chapitre 4).",
+    "Les conséquences de la traite en Afrique (chapitre 5).",
+    "Les royaumes issus du Jolof (Cayor, Baol, Walo, Sine, Saloum)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle ville est fondée en 1659 à l’embouchure du fleuve Sénégal ?",
+      "options": [
+        "Saint-Louis",
+        "Dakar",
+        "Thiès",
+        "Kaolack"
+      ],
+      "correctIndex": 0,
+      "explanation": "Saint-Louis, fondée par les Français."
+    },
+    {
+      "question": "Qu’est-ce que la gomme arabique ?",
+      "options": [
+        "Une résine de l’acacia",
+        "Un tissu",
+        "Un métal",
+        "Un poisson"
+      ],
+      "correctIndex": 0,
+      "explanation": "Récoltée surtout par les Maures, elle sert à fixer les teintures."
+    },
+    {
+      "question": "Quelle île est située à environ 3 km de Dakar ?",
+      "options": [
+        "Gorée",
+        "Carabane",
+        "Fadiouth",
+        "Saint-Louis"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gorée, ancien comptoir de la traite."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Les comptoirs du Sénégal",
+      "introduction": [
+        "La côte sénégalaise est l’une des premières approchées par les Européens. Pendant trois siècles, elle est un lieu de rivalités entre puissances, qui y installent des forts et des compagnies de commerce."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Portugais, Hollandais, Anglais, Français",
+          "contenu": [
+            "Les **Portugais** arrivent les premiers, au Cap-Vert en **1444**. Ils s’installent sur la **Petite Côte** (Joal, Portudal, Rufisque), où des marchands portugais et métis, appelés **lançados**, vivent auprès des Sérères et des Wolofs et achètent des captifs, du cuir et de la cire. Au **XVIIe siècle**, les **Hollandais** s’emparent de Gorée (1617), puis les **Anglais** (1664) et les **Français**, qui s’imposent à Gorée en 1677, après une expédition de l’amiral d’Estrées. Cette île de rocher est facile à défendre et sert de base de stockage.",
+            "Sur le fleuve, les Français de la compagnie de Rouen, dirigés par **Thomas Lambert**, fondent en **1659** le fort de **Saint-Louis**, sur l’île de N’Dar. La ville devient la capitale du comptoir du Sénégal. La **Compagnie du Sénégal**, puis la **Compagnie des Indes**, reçoivent le monopole du commerce avec le roi de France. Les directeurs comme **André Brüe**, au début du XVIIIe siècle, remontent le fleuve jusqu’au Galam pour chercher l’or et les captifs. En 1763, le traité de Paris donne le Sénégal aux Anglais, qui le rendent aux Français en 1783."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "La Gambie et la Casamance",
+          "contenu": [
+            "Plus au sud, le fleuve **Gambie** est le deuxième grand axe du commerce. Les Anglais y tiennent **Fort James**, tandis que les Français ont le comptoir d’**Albreda**. Les deux puissances se surveillent. La Gambie fournit des captifs venus des régions situées en amont. En **Casamance**, les Portugais de **Ziguinchor** commercent avec les Diolas et les Mandingues. La côte sénégambienne forme donc une succession de postes où les navires viennent charger."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas Saint-Louis et Gorée. Saint-Louis est sur le fleuve, au nord, et exporte surtout la gomme ; Gorée est face à Dakar, au sud du Cap-Vert, et sert surtout de lieu de stockage des captifs. Ne confondez pas non plus la date de fondation (1659) avec celle de l’abolition (1848). Enfin, évitez de dire que Gorée a été le plus grand port de la traite : l’île reste modeste en nombre de captifs, mais très forte comme symbole.",
+          "tableau": {
+            "titre": "Les principaux comptoirs de la Sénégambie",
+            "headers": [
+              "Comptoir",
+              "Puissance dominante",
+              "Date repère",
+              "Produits recherchés"
+            ],
+            "rows": [
+              [
+                "Saint-Louis",
+                "France",
+                "Fondé en 1659",
+                "Gomme, captifs, or du Galam"
+              ],
+              [
+                "Gorée",
+                "Hollande, puis France",
+                "1617, 1677",
+                "Captifs, cuirs, cire, ivoire"
+              ],
+              [
+                "Rufisque, Portudal, Joal",
+                "Portugal, puis France",
+                "XVIe siècle",
+                "Captifs, cuirs, cire"
+              ],
+              [
+                "Fort James, Albreda",
+                "Angleterre, France",
+                "XVIIe siècle",
+                "Captifs de l’intérieur"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "4e-hist-07-senegambie"
+      ]
+    },
+    {
+      "titre": "Les acteurs et les produits de la traite sénégalaise",
+      "introduction": [
+        "La traite au Sénégal ne se résume pas à des navires étrangers. Elle fait intervenir des sociétés locales et un métissage particulier."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Signares, traitants et habitants",
+          "contenu": [
+            "À Gorée et à Saint-Louis vivent des femmes métisses ou africaines, les **signares** (du portugais *senhora*), qui s’unissent aux officiers et aux négociants européens par un « **mariage à la mode du pays** ». Elles possèdent des maisons, des captifs domestiques, des bateaux et dirigent de véritables affaires. Les plus célèbres, comme **Anne Pépin** à Gorée ou **Caty Louette**, sont des intermédiaires essentielles du commerce. Leurs descendants forment la communauté des **habitants**, une élite urbaine qui jouera un rôle important au XIXe siècle.",
+            "Les **traitants** sont des marchands, souvent noirs ou métis, qui remontent les fleuves pour acheter des captifs, de la gomme ou des peaux, puis les vendent aux compagnies. Les **laptots** sont des marins africains employés sur les bateaux du fleuve. Cette société est donc très liée à l’économie atlantique, avec des maisons à étages, un mode de vie original et une grande inégalité entre libres et captifs. Ce mélange nourrit la culture saint-louisienne et goréenne, aujourd’hui un patrimoine."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Captifs, gomme, or et ivoire",
+          "contenu": [
+            "Les comptoirs sénégalais exportent des **captifs**, mais aussi de la **gomme arabique**, récoltée par les Maures de la rive nord, qui devient le principal produit du fleuve au XVIIIe siècle. Cette résine est vendue aux manufactures textiles d’Europe pour fixer les teintures. Le Galam, en amont, fournit de l’**or** et de l’**ivoire**. En échange, les Européens apportent des tissus indiens, de la verroterie, du fer, de l’eau-de-vie et des **fusils**. La Sénégambie fournit environ **5 %** des captifs de toute la traite atlantique, soit plusieurs centaines de milliers de personnes sur trois siècles.",
+            "Ces captifs viennent de l’intérieur : prisonniers de guerre, personnes condamnées pour dettes ou pour crimes, victimes de razzias menées par les ceddo, ou personnes capturées dans le Haut-Sénégal et le Bambouk. Ils sont enfermés dans les forts de Saint-Louis et de Gorée, puis embarqués sur des navires qui les mènent vers les Antilles, surtout Saint-Domingue et la Louisiane."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer une part du total",
+              "enonce": "Si la Sénégambie fournit 5 % des 12 millions de captifs embarqués, combien de personnes cela représente-t-il ?",
+              "etapes": [
+                "On calcule $12\\,000\\,000 \\times 0{,}05 = 600\\,000$."
+              ],
+              "conclusion": "La Sénégambie fournit environ 600 000 captifs : un chiffre énorme pour une région aussi étroite."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Effets sur les royaumes et résistances",
+      "introduction": [
+        "La traite transforme profondément la vie politique et sociale de la Sénégambie. Elle provoque aussi des résistances importantes."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Guerres, ceddo et instabilité",
+          "contenu": [
+            "Les royaumes du **Cayor**, du **Baol**, du **Walo**, du **Sine** et du **Saloum**, qui ont succédé au Jolof, achètent des armes aux compagnies. Pour les payer, les souverains vendent des captifs pris dans des guerres ou dans des razzias menées contre les villages. Les **ceddo**, guerriers de la couronne, pillent les paysans, ce qui provoque la colère de la population et des marabouts. La **vallée du fleuve**, où le Walo est constamment attaqué par les Maures et les Français, se vide peu à peu de ses habitants.",
+            "Les populations de la **Petite Côte** et du Cayor subissent des raids réguliers. Certains peuples, comme les Sérères du Sine, se protègent en s’établissant dans des zones difficiles d’accès et en fortifiant leurs villages. Dans la région de Dakar, les **Lébous**, pêcheurs et agriculteurs, s’organisent en communauté autonome, en s’appuyant sur la mer, et cherchent à garder leur indépendance face aux rois du Cayor et aux Européens."
+          ],
+          "methode": {
+            "titre": "Étudier un comptoir",
+            "etapes": [
+              "Situer le comptoir sur une carte (fleuve, côte, île).",
+              "Dire qui l’a fondé, à quelle date et pour quel produit.",
+              "Identifier les acteurs (compagnie, signares, rois).",
+              "Expliquer son rôle dans la traite et ses effets sur la région."
+            ]
+          }
+        },
+        {
+          "numero": "3.2",
+          "titre": "Résistances et mémoire",
+          "contenu": [
+            "Plusieurs formes de résistance existent. Les **marabouts** dénoncent la vente des musulmans libres. Au **Fouta Toro**, l’**Almamy Abdoul Kader Kane** interdit le passage des convois de captifs à la fin du XVIIIe siècle. Des captifs s’évadent des forts ou se révoltent sur les navires. Des villages se déplacent loin de la côte. Au Walo ou au Cayor, des paysans refusent de payer les impôts aux ceddo. Ces mouvements annoncent les **révolutions maraboutiques** du XVIIIe et du XIXe siècle.",
+            "Aujourd’hui, la mémoire de la traite est très vive au Sénégal. **Gorée**, classée au patrimoine mondial de l’UNESCO en **1978**, et sa **Maison des esclaves** accueillent des visiteurs du monde entier, dont des chefs d’État. Le chapitre 9 est consacré à ce lieu. Saint-Louis, classée à l’UNESCO en 2000, rappelle quant à elle le rôle du fleuve dans le commerce de la gomme et de l’or. Ces lieux invitent à transmettre l’histoire aux jeunes générations."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Situer les comptoirs",
+      "enonce": "Placez Saint-Louis, Gorée et Albreda : sur quel cours d’eau ou quelle côte se trouvent-ils ? Qui les contrôle ?",
+      "corrige_etapes": [
+        "Saint-Louis est sur le fleuve Sénégal, au nord, fondé par les Français en 1659.",
+        "Gorée est une île face à Dakar, tenue par les Hollandais en 1617 puis par les Français depuis 1677.",
+        "Albreda est sur le fleuve Gambie, comptoir français face au Fort James anglais."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Vocabulaire",
+      "enonce": "Définissez : signare, traitant, laptot, gomme arabique.",
+      "corrige_etapes": [
+        "Une signare est une femme influente de Gorée ou de Saint-Louis, intermédiaire du commerce.",
+        "Un traitant est un marchand qui achète captifs et produits à l’intérieur pour les revendre aux compagnies.",
+        "Un laptot est un marin africain du fleuve ; la gomme arabique est une résine d’acacia exportée pour les teintures."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Part de la Sénégambie",
+      "enonce": "Si la Sénégambie fournit 5 % de 12 millions de captifs, combien de personnes cela fait-il ?",
+      "corrige_etapes": [
+        "On calcule $12\\,000\\,000 \\times 0{,}05 = 600\\,000$.",
+        "Cela représente environ six cent mille personnes déportées depuis la région.",
+        "Ce chiffre montre que la Sénégambie, même minoritaire dans le total, a été durement touchée."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Le rôle des signares",
+      "enonce": "Expliquez le rôle des signares dans la société de Gorée et de Saint-Louis.",
+      "corrige_etapes": [
+        "Elles s’unissent aux Européens selon le mariage à la mode du pays et possèdent maisons, bateaux et captifs domestiques.",
+        "Elles servent d’intermédiaires dans le commerce des captifs, de la gomme et d’autres produits.",
+        "Leurs descendants forment l’élite urbaine des habitants, importante au XIXe siècle."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Les effets sur les royaumes",
+      "enonce": "Montrez comment la traite fragilise les royaumes sénégambiens.",
+      "corrige_etapes": [
+        "Les rois vendent des captifs pour acheter des armes, ce qui multiplie les razzias et les guerres.",
+        "Les ceddo pillent les paysans, provoquant la colère des marabouts et des populations.",
+        "Des régions comme la vallée du fleuve se vident ; ces tensions préparent les révolutions maraboutiques."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "La traite au Sénégal",
+      "enonce": "Sujet : présentez les caractéristiques de la traite négrière au Sénégal du XVe au XVIIIe siècle.",
+      "corrige_etapes": [
+        "Introduction : au Cap-Vert dès 1444, les Portugais ouvrent la Sénégambie au commerce atlantique.",
+        "Première partie : comptoirs (Saint-Louis 1659, Gorée 1617 puis 1677, Joal, Rufisque, Albreda), compagnies à monopole, rivalités européennes.",
+        "Deuxième partie : acteurs et produits (signares, traitants, gomme, or, captifs, environ 5 % de la traite) ; effets sur les royaumes (ceddo, razzias) et résistances (marabouts, Almamy Abdoul Kader Kane).",
+        "Conclusion : une région dévastée mais dynamique, dont les lieux de mémoire (Gorée, Saint-Louis) sont aujourd’hui inscrits à l’UNESCO."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "En quelle année Saint-Louis est-elle fondée ?",
+      "options": [
+        "1659",
+        "1444",
+        "1848",
+        "1960"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fondée sur l’île de N’Dar en 1659."
+    },
+    {
+      "question": "Qui fonde Saint-Louis ?",
+      "options": [
+        "Thomas Lambert et la compagnie de Rouen",
+        "Vasco de Gama",
+        "Faidherbe",
+        "Louis XIV en personne"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les Français de la compagnie de Rouen."
+    },
+    {
+      "question": "Quel produit est l’exportation majeure du fleuve au XVIIIe siècle ?",
+      "options": [
+        "La gomme arabique",
+        "Le pétrole",
+        "Le blé",
+        "Le cacao"
+      ],
+      "correctIndex": 0,
+      "explanation": "La gomme servait à fixer les teintures."
+    },
+    {
+      "question": "Qui sont les signares ?",
+      "options": [
+        "Des femmes influentes de Gorée et Saint-Louis",
+        "Des rois",
+        "Des marins",
+        "Des marabouts"
+      ],
+      "correctIndex": 0,
+      "explanation": "Intermédiaires du commerce et maîtresses de maison."
+    },
+    {
+      "question": "Quel comptoir anglais se trouve sur la Gambie ?",
+      "options": [
+        "Fort James",
+        "Gorée",
+        "Joal",
+        "Carabane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fort James, face à Albreda."
+    },
+    {
+      "question": "Quelle part des captifs de la traite atlantique vient de la Sénégambie ?",
+      "options": [
+        "Environ 5 %",
+        "Environ 80 %",
+        "Environ 50 %",
+        "Aucune"
+      ],
+      "correctIndex": 0,
+      "explanation": "Environ cinq pour cent."
+    },
+    {
+      "question": "En quelle année Gorée est-elle classée à l’UNESCO ?",
+      "options": [
+        "1978",
+        "1659",
+        "1848",
+        "2020"
+      ],
+      "correctIndex": 0,
+      "explanation": "En 1978."
+    },
+    {
+      "question": "Qui sont les ceddo ?",
+      "options": [
+        "Des guerriers de la couronne",
+        "Des marabouts",
+        "Des pêcheurs",
+        "Des banquiers"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils participent aux razzias et pillent les paysans."
+    },
+    {
+      "question": "Quel Almamy refuse le passage des convois de captifs ?",
+      "options": [
+        "Abdoul Kader Kane",
+        "Lat Dior",
+        "Alboury Ndiaye",
+        "Maba Diakhou"
+      ],
+      "correctIndex": 0,
+      "explanation": "Abdoul Kader Kane, au Fouta Toro."
+    },
+    {
+      "question": "Quel peuple de la région de Dakar est organisé en communauté autonome ?",
+      "options": [
+        "Les Lébous",
+        "Les Bassaris",
+        "Les Peuls nomades",
+        "Les Maures"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les Lébous."
+    },
+    {
+      "question": "Quel traité de 1763 donne le Sénégal aux Anglais ?",
+      "options": [
+        "Le traité de Paris",
+        "Le traité de Tordesillas",
+        "Le traité de Versailles de 1919",
+        "Le traité de Vienne"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le traité de Paris, rendu en 1783."
+    }
+  ],
+  "fiche_memo": [
+    "Portugais au Cap-Vert en 1444 ; Gorée tenue par les Hollandais (1617) puis les Français (1677).",
+    "Saint-Louis fondée en 1659 : gomme, captifs, or du Galam.",
+    "Compagnies à monopole, signares, traitants, laptots.",
+    "La Sénégambie fournit environ 5 % des captifs de la traite atlantique.",
+    "Effets : razzias, ceddo, villages vidés, tensions avec les marabouts.",
+    "Résistances : Abdoul Kader Kane ; mémoire : Gorée (UNESCO 1978)."
+  ],
+  "lexique": [
+    {
+      "terme": "Signare",
+      "definition": "Femme influente de Gorée ou de Saint-Louis, intermédiaire du commerce."
+    },
+    {
+      "terme": "Traitant",
+      "definition": "Marchand qui achète captifs et produits à l’intérieur pour les compagnies."
+    },
+    {
+      "terme": "Laptot",
+      "definition": "Marin africain employé sur les bateaux du fleuve."
+    },
+    {
+      "terme": "Gomme arabique",
+      "definition": "Résine d’acacia exportée pour fixer les teintures."
+    },
+    {
+      "terme": "Compagnie à monopole",
+      "definition": "Société qui seule a le droit de commercer dans une région."
+    },
+    {
+      "terme": "Habitants",
+      "definition": "Communauté urbaine de Saint-Louis et de Gorée issue des signares et des Européens."
+    },
+    {
+      "terme": "Lançado",
+      "definition": "Marchand portugais ou métis installé sur la côte africaine."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Date",
+      "front": "Fondation de Saint-Louis ?",
+      "back": "1659."
+    },
+    {
+      "tag": "Lieu",
+      "front": "Où est Gorée ?",
+      "back": "Une île face à Dakar, à environ 3 km."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’une signare ?",
+      "back": "Une femme influente, intermédiaire du commerce."
+    },
+    {
+      "tag": "Chiffre",
+      "front": "Part de la Sénégambie dans la traite ?",
+      "back": "Environ 5 %."
+    },
+    {
+      "tag": "Produit",
+      "front": "Premier produit du fleuve au XVIIIe siècle ?",
+      "back": "La gomme arabique."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment étudier un comptoir ?",
+      "back": "Situer, fondateur et date, acteurs, rôle et effets."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : La traite négrière",
+  "resume_court": "Étudier la traite en Sénégambie : les comptoirs de Saint-Louis et de Gorée, les compagnies européennes, les signares, les produits échangés, les effets sur les royaumes sénégalais et les résistances locales.",
+  "schemas": [
+    {
+      "id": "4e-hist-07-senegambie",
+      "titre": "La traite en Sénégambie",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 340\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la traite au Sénégal : comptoirs de Saint-Louis, Gorée, Rufisque, Portudal et Joal, produits échangés (captifs, gomme, or) et acteurs (compagnies, signares, rois)\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"340\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La Sénégambie, une plaque tournante</text>\n  <rect x=\"20\" y=\"40\" width=\"210\" height=\"120\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"125\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Le fleuve Sénégal</text><text x=\"125\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Saint-Louis (1659)</text><text x=\"125\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Gomme arabique, captifs</text><text x=\"125\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Galam : or et ivoire</text><text x=\"125\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Compagnies françaises</text>\n  <rect x=\"255\" y=\"40\" width=\"210\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">La Petite Côte et Gorée</text><text x=\"360\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Gorée, Rufisque, Portudal, Joal</text><text x=\"360\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Captifs, cuirs, cire, ivoire</text><text x=\"360\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Signares et traitants</text><text x=\"360\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Portugais, Hollandais, Anglais, Français</text>\n  <rect x=\"490\" y=\"40\" width=\"210\" height=\"120\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"595\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">La Gambie</text><text x=\"595\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Fort James, Albreda</text><text x=\"595\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Captifs du haut fleuve</text><text x=\"595\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Rivalité anglo-française</text><text x=\"595\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Royaumes : Cayor, Baol, Sine, Saloum</text>\n  <rect x=\"20\" y=\"180\" width=\"680\" height=\"95\" rx=\"10\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Qui fait quoi ?</text>\n  <text x=\"360\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Compagnies : monopole, forts, navires</text><text x=\"360\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Rois et chefs : vendent des captifs, taxent le commerce</text><text x=\"360\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Signares : intermédiaires, maisons de Gorée et de Saint-Louis</text><text x=\"360\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Marabouts : protestent contre la vente des musulmans</text>\n  <text x=\"360\" y=\"315\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">La Sénégambie fournit environ 5 % des captifs de la traite atlantique</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Le fleuve Sénégal : Saint-Louis, gomme arabique, or du Galam."
+        },
+        {
+          "num": 2,
+          "label": "La Petite Côte et Gorée : captifs, cuirs, cire, signares et traitants."
+        },
+        {
+          "num": 3,
+          "label": "La Gambie : Fort James et Albreda, rivalité anglo-française."
+        }
+      ]
+    }
+  ]
+}

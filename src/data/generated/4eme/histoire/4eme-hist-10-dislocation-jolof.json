@@ -1,0 +1,493 @@
+{
+  "id": "4eme-hist-10-dislocation-jolof",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 10,
+  "titre_chapitre": "La Sénégambie : dislocation du Jolof, émergence de nouveaux royaumes",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Expliquer les causes et les conséquences de la dislocation du Jolof.",
+    "Présenter les nouveaux royaumes sénégambiens et leurs souverains.",
+    "Décrire l’organisation sociale et le rôle des ceddo.",
+    "Comprendre les tensions entre aristocratie guerrière et marabouts."
+  ],
+  "prerequis": [
+    "L’empire du Jolof (classe de 5ème).",
+    "Les comptoirs et la traite au Sénégal (chapitres 1 et 7).",
+    "Lire une carte historique du Sénégal."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel est le titre du roi du Cayor ?",
+      "options": [
+        "Damel",
+        "Brak",
+        "Almamy",
+        "Teigne"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le souverain du Cayor est le Damel."
+    },
+    {
+      "question": "Que signifie « disloquer » ?",
+      "options": [
+        "Briser un ensemble en plusieurs morceaux",
+        "Réunir",
+        "Agrandir",
+        "Enterrer"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un empire disloqué se divise en États séparés."
+    },
+    {
+      "question": "Quel fleuve traverse le nord du Sénégal ?",
+      "options": [
+        "Le fleuve Sénégal",
+        "La Casamance",
+        "La Gambie",
+        "Le Saloum"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le fleuve Sénégal, au nord."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "De l’empire du Jolof aux royaumes indépendants",
+      "introduction": [
+        "Au XVe siècle, le Jolof domine la plus grande partie de la Sénégambie. Au XVIe siècle, cette unité se brise : plusieurs royaumes prennent leur indépendance et deviennent les acteurs principaux de l’histoire du Sénégal."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "L’empire du Jolof et sa chute",
+          "contenu": [
+            "Le **Jolof** est fondé vers le milieu du XIVe siècle par **Ndiadiane Ndiaye**, selon la tradition. Son souverain, le **Bourba Jolof**, domine des provinces : Walo, Cayor, Baol, Sine, Saloum, parfois le Tékrour. Chaque province est gouvernée par un prince qui verse un tribut au Bourba. Le système fonctionne tant que l’empire est fort. Mais à partir du XVe siècle, les provinces s’enrichissent par le commerce avec les Portugais, alors que le Jolof, loin de la mer, perd des revenus.",
+            "En **1549**, à **Danki**, le **Damel du Cayor, Amari Ngoné Sobel Fall**, bat le Bourba Jolof **Lélé Fouli Fak**, qui est tué. Cette victoire consacre l’**indépendance du Cayor** et marque la **dislocation** de l’empire. Les autres provinces, qui voulaient aussi secouer le tribut, s’affranchissent à leur tour. Le Jolof subsiste comme petit royaume de l’intérieur, mais il ne dirige plus la Sénégambie."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les nouveaux royaumes",
+          "contenu": [
+            "Cinq royaumes dominent désormais la région. Le **Cayor** (souverain : le **Damel**), entre le fleuve et la presqu’île du Cap-Vert, est le plus puissant, avec Mboul puis Thiès comme centres. Le **Baol** (**Teigne**) est voisin au sud. Le **Walo** (**Brak**), dans la basse vallée du fleuve, est riche en cultures de décrue mais attaqué par les Maures et les Français. Le **Sine** (**Bour Sine**) et le **Saloum** (**Bour Saloum**), au sud, sont des royaumes sérères et mandingues liés à l’océan et au delta.",
+            "Ces royaumes s’allient parfois, se font la guerre souvent. Le Cayor et le Baol sont plusieurs fois réunis sous un même souverain, le **Damel-Teigne**, comme **Lat Soukabé Fall** (vers 1697-1720), qui rassemble un royaume fort. Le Sine et le Saloum, séparés au XVIe siècle, restent rivaux. La carte de la Sénégambie devient donc une mosaïque d’États, dont les capitales sont de grands villages royaux plutôt que de véritables villes."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas les titres : le roi du Cayor est le Damel, celui du Baol le Teigne, celui du Walo le Brak, celui du Jolof le Bourba. Ne dites pas que le Jolof « disparaît » en 1549 : il se réduit et continue d’exister. Enfin, ne mélangez pas Danki (1549, dislocation du Jolof) et Tondibi (1591, chute du Songhaï).",
+          "tableau": {
+            "titre": "Les royaumes issus du Jolof",
+            "headers": [
+              "Royaume",
+              "Titre du souverain",
+              "Région actuelle",
+              "Particularité"
+            ],
+            "rows": [
+              [
+                "Cayor",
+                "Damel",
+                "Louga, Thiès, nord-ouest",
+                "Le plus puissant ; proche de la mer"
+              ],
+              [
+                "Baol",
+                "Teigne",
+                "Diourbel, Mbacké",
+                "Souvent uni au Cayor"
+              ],
+              [
+                "Walo",
+                "Brak",
+                "Basse vallée du fleuve",
+                "Menacé par Maures et Français"
+              ],
+              [
+                "Sine",
+                "Bour Sine (Maad a Sinig)",
+                "Fatick",
+                "Royaume sérère"
+              ],
+              [
+                "Saloum",
+                "Bour Saloum (Maad Saloum)",
+                "Kaolack",
+                "Royaume de la vallée du Saloum"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "4e-hist-10-royaumes"
+      ]
+    },
+    {
+      "titre": "Société, pouvoir des ceddo et instabilité",
+      "introduction": [
+        "Ces royaumes ont une organisation proche, fondée sur des classes sociales et sur un pouvoir militaire souvent brutal."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Une société hiérarchisée",
+          "contenu": [
+            "La société wolof, comme celle des Sérères, est divisée en groupes. Au sommet, les **garmi**, nobles qui peuvent prétendre au trône par la lignée maternelle ; puis les **baadoolo** ou **jambuur**, hommes libres, paysans, éleveurs et pêcheurs ; les **ñeeño**, artisans et griots, détenteurs de savoir-faire ; enfin les **jaam**, captifs, nombreux, qui travaillent pour les maîtres. Le roi est choisi par un **conseil de grands électeurs** parmi les princes, ce qui provoque de fréquentes rivalités.",
+            "Le roi s’entoure de dignitaires (chef de l’armée, juge, chef des captifs) et d’un corps de guerriers professionnels. Il perçoit des impôts sur les récoltes, le bétail et le commerce, et reçoit des tributs de ses provinces. Au Cayor, le Damel dispose d’un domaine royal important, au Sine, le Bour Sine est entouré d’un conseil de grands notables, ce qui limite son autorité."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Les ceddo et l’instabilité politique",
+          "contenu": [
+            "Les **ceddo** sont des guerriers de la couronne, souvent d’origine servile, qui forment l’armée du roi. Ils lèvent l’impôt, escortent les convois de captifs et participent aux **querelles de succession** : à la mort d’un roi, plusieurs princes cherchent à prendre le pouvoir, et les ceddo soutiennent l’un ou l’autre. Beaucoup boivent de l’alcool, viennent à cheval, et pillent les villages. Leur comportement provoque une forte colère chez les paysans.",
+            "Les guerres entre royaumes et les razzias pour fournir des captifs aux comptoirs accroissent l’insécurité. Les récoltes sont détruites, les villages incendiés, les paysans vivent dans la peur. Dans ces conditions, de nombreux habitants se tournent vers les marabouts et vers l’islam, qui prêche la justice, la protection des faibles et le refus de vendre des musulmans libres. Ce sentiment prépare les révolutions religieuses."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer une durée de règne",
+              "enonce": "Un Damel-Teigne règne de 1697 à 1720. Combien d’années dure son règne ?",
+              "etapes": [
+                "$1720 - 1697 = 23$."
+              ],
+              "conclusion": "Son règne dure 23 ans, ce qui est long dans un système où les successions sont souvent violentes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "La réaction maraboutique",
+      "introduction": [
+        "Face à la brutalité des ceddo et à la traite, des chefs religieux musulmans prennent la tête de mouvements de protestation."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Le mouvement des marabouts",
+          "contenu": [
+            "L’islam s’est répandu en Sénégambie depuis le XIe siècle, d’abord dans la vallée du fleuve (Tékrour), puis vers le sud. Les **marabouts** sont des lettrés qui enseignent le Coran, rendent la justice et soutiennent les pauvres. Beaucoup de paysans se rangent derrière eux contre les ceddo et les rois jugés injustes. En **1673**, un marabout du sud mauritanien, **Nasir al-Din**, lance le mouvement **Toubenan** (« ceux qui se repentent »), qui rallie le Fouta Toro, le Walo, le Cayor et le Jolof.",
+            "Ce mouvement renverse plusieurs rois, mais Nasir al-Din meurt dès **1674** et le mouvement est vaincu en **1677** par les troupes des souverains, aidées par les Français. Cet échec n’éteint pas l’idée. Les mêmes revendications reviennent au XVIIIe siècle, notamment à la **révolution torodo** du Fouta Toro en 1776, puis au XIXe siècle avec **Maba Diakhou Bâ** dans le Rip et le Saloum. Le Toubenan est donc considéré comme le premier grand mouvement maraboutique de la Sénégambie."
+          ],
+          "methode": {
+            "titre": "Raconter une période de crise",
+            "etapes": [
+              "Situer la période et le lieu avec précision.",
+              "Identifier les causes de la crise (guerres, pillages, traite).",
+              "Présenter les acteurs en conflit (rois, ceddo, marabouts).",
+              "Conclure sur les conséquences à court et à long terme."
+            ]
+          }
+        },
+        {
+          "numero": "3.2",
+          "titre": "Un héritage durable",
+          "contenu": [
+            "La dislocation du Jolof et ses suites ont laissé une trace profonde au Sénégal. Les noms de **Cayor**, de **Sine** ou de **Saloum** sont restés dans les paysages et les régions. Les familles royales (Fall, Diouf, Ndiaye, Ndour) existent toujours, et leurs histoires sont transmises par les griots. Les confréries musulmanes, qui joueront un rôle central aux XIXe et XXe siècles, trouvent une partie de leurs origines dans cette recherche de justice et de paix, comme on le verra avec Lat Dior et les confréries mouride et tidjane."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Associer titres et royaumes",
+      "enonce": "Associez : Damel, Teigne, Brak, Bourba, Bour Sine.",
+      "corrige_etapes": [
+        "Damel : Cayor ; Teigne : Baol ; Brak : Walo.",
+        "Bourba : Jolof ; Bour Sine : Sine.",
+        "Bour Saloum est le titre du roi du Saloum, voisin du Sine."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Vocabulaire",
+      "enonce": "Définissez : dislocation, ceddo, garmi, marabout.",
+      "corrige_etapes": [
+        "La dislocation est l’éclatement d’un ensemble politique en plusieurs États.",
+        "Les ceddo sont les guerriers de la couronne dans les royaumes sénégambiens.",
+        "Les garmi sont les nobles qui peuvent accéder au trône ; un marabout est un lettré musulman qui enseigne et guide la communauté."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calcul de durée",
+      "enonce": "Combien d’années séparent la bataille de Danki (1549) de la fin du mouvement Toubenan (1677) ?",
+      "corrige_etapes": [
+        "On soustrait : $1677 - 1549 = 128$ ans.",
+        "Plus d’un siècle sépare l’éclatement du Jolof de la première grande révolte maraboutique.",
+        "Pendant ce temps, l’instabilité liée aux ceddo et à la traite s’est installée."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Les causes de la dislocation",
+      "enonce": "Expliquez pourquoi l’empire du Jolof se disloque au XVIe siècle.",
+      "corrige_etapes": [
+        "Les provinces côtières s’enrichissent par le commerce avec les Portugais, alors que le Jolof, éloigné de la mer, perd des revenus.",
+        "Elles veulent cesser de payer le tribut au Bourba Jolof.",
+        "La victoire du Damel du Cayor à Danki en 1549 donne le signal de l’indépendance de toutes les provinces."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Les ceddo et les paysans",
+      "enonce": "Pourquoi les paysans sont-ils mécontents des ceddo ? Vers qui se tournent-ils ?",
+      "corrige_etapes": [
+        "Les ceddo lèvent l’impôt, pillent les villages et participent aux guerres de succession.",
+        "Les paysans vivent dans l’insécurité et la peur, avec des récoltes détruites.",
+        "Ils se tournent vers les marabouts, qui promettent la justice et refusent de vendre les musulmans libres."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Un siècle de bouleversements en Sénégambie",
+      "enonce": "Sujet : montrez comment la Sénégambie change après la dislocation du Jolof (1549-1677).",
+      "corrige_etapes": [
+        "Introduction : en 1549, la bataille de Danki met fin à la domination du Jolof sur la Sénégambie.",
+        "Première partie : naissance de royaumes indépendants (Cayor, Baol, Walo, Sine, Saloum), titres des souverains, Damel-Teigne Lat Soukabé Fall.",
+        "Deuxième partie : société hiérarchisée (garmi, jambuur, ñeeño, jaam), pouvoir des ceddo, guerres et razzias liées à la traite, tensions avec les marabouts, mouvement Toubenan (1673-1677).",
+        "Conclusion : une Sénégambie morcelée, instable, où se préparent les révolutions religieuses du XVIIIe siècle."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle bataille marque la dislocation du Jolof ?",
+      "options": [
+        "Danki",
+        "Tondibi",
+        "Kansala",
+        "Cayor"
+      ],
+      "correctIndex": 0,
+      "explanation": "Danki, en 1549."
+    },
+    {
+      "question": "Qui bat le Bourba Jolof à Danki ?",
+      "options": [
+        "Amari Ngoné Sobel Fall",
+        "Lat Dior",
+        "El Hadji Omar",
+        "Alboury Ndiaye"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Damel du Cayor Amari Ngoné Sobel Fall."
+    },
+    {
+      "question": "Quel est le titre du roi du Baol ?",
+      "options": [
+        "Teigne",
+        "Damel",
+        "Brak",
+        "Bour Sine"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Teigne."
+    },
+    {
+      "question": "Quel est le titre du roi du Walo ?",
+      "options": [
+        "Brak",
+        "Damel",
+        "Almamy",
+        "Bourba"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Brak."
+    },
+    {
+      "question": "Qui sont les ceddo ?",
+      "options": [
+        "Les guerriers de la couronne",
+        "Les marabouts",
+        "Les griots",
+        "Les pêcheurs"
+      ],
+      "correctIndex": 0,
+      "explanation": "Guerriers du roi, souvent d’origine servile."
+    },
+    {
+      "question": "Quel mouvement maraboutique naît en 1673 ?",
+      "options": [
+        "Le Toubenan",
+        "Le Tidjanisme",
+        "Le Mouridisme",
+        "Le Fouta"
+      ],
+      "correctIndex": 0,
+      "explanation": "Toubenan, de Nasir al-Din."
+    },
+    {
+      "question": "Qui est Lat Soukabé Fall ?",
+      "options": [
+        "Un Damel-Teigne",
+        "Un marabout",
+        "Un colonel",
+        "Un traitant"
+      ],
+      "correctIndex": 0,
+      "explanation": "Souverain du Cayor et du Baol vers 1697-1720."
+    },
+    {
+      "question": "Que désignent les « jaam » ?",
+      "options": [
+        "Les captifs",
+        "Les nobles",
+        "Les artisans",
+        "Les marabouts"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les captifs, au bas de la société."
+    },
+    {
+      "question": "Quel royaume est dans la basse vallée du fleuve ?",
+      "options": [
+        "Le Walo",
+        "Le Saloum",
+        "Le Sine",
+        "Le Baol"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Walo, ou royaume du Brak."
+    },
+    {
+      "question": "Quel royaume est voisin du Sine ?",
+      "options": [
+        "Le Saloum",
+        "Le Walo",
+        "Le Fouta",
+        "Le Cayor"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Saloum, rival du Sine."
+    },
+    {
+      "question": "Quel groupe défend la justice contre les ceddo ?",
+      "options": [
+        "Les marabouts",
+        "Les armateurs",
+        "Les conquistadors",
+        "Les consuls"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les marabouts, soutenus par les paysans."
+    }
+  ],
+  "fiche_memo": [
+    "1549 : Danki ; le Damel Amari Ngoné Sobel Fall bat le Bourba Jolof ; le Jolof se disloque.",
+    "Cinq royaumes : Cayor (Damel), Baol (Teigne), Walo (Brak), Sine (Bour Sine), Saloum (Bour Saloum).",
+    "Société : garmi, jambuur, ñeeño, jaam.",
+    "Ceddo : guerriers de la couronne, pillages et querelles de succession.",
+    "Toubenan (1673-1677) : première révolte maraboutique, avec Nasir al-Din.",
+    "Damel-Teigne Lat Soukabé Fall, vers 1697-1720."
+  ],
+  "lexique": [
+    {
+      "terme": "Dislocation",
+      "definition": "Éclatement d’un empire en plusieurs États."
+    },
+    {
+      "terme": "Bourba Jolof",
+      "definition": "Souverain de l’empire du Jolof."
+    },
+    {
+      "terme": "Damel",
+      "definition": "Roi du Cayor."
+    },
+    {
+      "terme": "Ceddo",
+      "definition": "Guerrier de la couronne dans les royaumes sénégambiens."
+    },
+    {
+      "terme": "Garmi",
+      "definition": "Noble pouvant accéder au trône par sa lignée maternelle."
+    },
+    {
+      "terme": "Marabout",
+      "definition": "Lettré musulman qui enseigne et guide la communauté."
+    },
+    {
+      "terme": "Toubenan",
+      "definition": "Mouvement maraboutique de 1673-1677 contre les ceddo."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Date",
+      "front": "Que se passe-t-il en 1549 ?",
+      "back": "Bataille de Danki : le Jolof se disloque."
+    },
+    {
+      "tag": "Titre",
+      "front": "Roi du Cayor ?",
+      "back": "Le Damel."
+    },
+    {
+      "tag": "Titre",
+      "front": "Roi du Baol ?",
+      "back": "Le Teigne."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qui sont les ceddo ?",
+      "back": "Les guerriers de la couronne."
+    },
+    {
+      "tag": "Mouvement",
+      "front": "Qu’est-ce que le Toubenan ?",
+      "back": "Une révolte maraboutique, 1673-1677."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment raconter une période de crise ?",
+      "back": "Période, causes, acteurs, conséquences."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : La Sénégambie et l’Afrique de l’Ouest du XVIe au XIXe siècle",
+  "resume_court": "Étudier l’éclatement de l’empire du Jolof en 1549, la naissance des royaumes du Cayor, du Baol, du Walo, du Sine et du Saloum, le rôle des ceddo et les premières réactions maraboutiques.",
+  "schemas": [
+    {
+      "id": "4e-hist-10-royaumes",
+      "titre": "Du Jolof aux royaumes",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 340\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la Sénégambie après la dislocation du Jolof : royaumes du Walo, du Cayor, du Baol, du Sine et du Saloum, avec leurs souverains, et tensions entre ceddo et marabouts\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"340\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Du grand Jolof aux royaumes indépendants</text>\n  <rect x=\"260\" y=\"36\" width=\"200\" height=\"50\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Empire du Jolof (XIVe siècle)</text><text x=\"360\" y=\"74\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Bourba Jolof</text>\n  <line x1=\"360\" y1=\"88\" x2=\"360\" y2=\"108\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <text x=\"360\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">1549 : bataille de Danki</text>\n  <rect x=\"20\" y=\"145\" width=\"120\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"80\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Walo</text><text x=\"80\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Brak</text>\n  <rect x=\"150\" y=\"145\" width=\"120\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"210\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Cayor</text><text x=\"210\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Damel</text>\n  <rect x=\"280\" y=\"145\" width=\"120\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"340\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Baol</text><text x=\"340\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Teigne</text>\n  <rect x=\"410\" y=\"145\" width=\"120\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"470\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Sine</text><text x=\"470\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Bour Sine</text>\n  <rect x=\"540\" y=\"145\" width=\"160\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"620\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Saloum</text><text x=\"620\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Bour Saloum</text>\n  <rect x=\"20\" y=\"235\" width=\"680\" height=\"55\" rx=\"10\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Tensions : ceddo (guerriers de la couronne) contre marabouts et paysans</text><text x=\"360\" y=\"277\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Toubenan (1673-1677) : première grande révolte maraboutique</text>\n  <text x=\"360\" y=\"318\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Le Jolof subsiste, mais très réduit, à l’intérieur du pays</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Le Jolof, fondé par Ndiadiane Ndiaye, domine la Sénégambie avant 1549."
+        },
+        {
+          "num": 2,
+          "label": "Danki (1549) : Cayor, Baol, Walo, Sine et Saloum deviennent des royaumes indépendants."
+        },
+        {
+          "num": 3,
+          "label": "Les ceddo pillent les paysans ; les marabouts protestent (Toubenan, 1673-1677)."
+        }
+      ]
+    }
+  ]
+}

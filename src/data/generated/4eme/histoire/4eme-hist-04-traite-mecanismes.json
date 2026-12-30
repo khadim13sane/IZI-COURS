@@ -1,0 +1,482 @@
+{
+  "id": "4eme-hist-04-traite-mecanismes",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 4,
+  "titre_chapitre": "Naissance, mécanismes et évolution de la traite négrière",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Expliquer les causes économiques de la traite transatlantique.",
+    "Décrire les trois étapes du commerce triangulaire.",
+    "Décrire les conditions de la traversée et le sort des captifs.",
+    "Connaître l’ampleur, la chronologie et le cadre juridique de la traite (Code noir)."
+  ],
+  "prerequis": [
+    "Les comptoirs européens et le choc démographique amérindien (chapitres 1 et 2).",
+    "Lire un schéma ou une carte avec flèches.",
+    "Notions d’esclavage et de plantation."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Que cultive-t-on dans les plantations des Antilles ?",
+      "options": [
+        "De la canne à sucre",
+        "Du blé",
+        "Du riz seulement",
+        "De l’arachide uniquement"
+      ],
+      "correctIndex": 0,
+      "explanation": "Canne à sucre, tabac, café, coton."
+    },
+    {
+      "question": "Quel océan les captifs traversent-ils ?",
+      "options": [
+        "L’océan Atlantique",
+        "L’océan Indien",
+        "L’océan Pacifique",
+        "L’océan Arctique"
+      ],
+      "correctIndex": 0,
+      "explanation": "La traite transatlantique relie l’Afrique aux Amériques."
+    },
+    {
+      "question": "Quelle île sénégalaise est un grand lieu de mémoire de la traite ?",
+      "options": [
+        "Gorée",
+        "Fadiouth",
+        "Carabane",
+        "Ngor"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gorée, classée à l’UNESCO en 1978."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Les origines de la traite transatlantique",
+      "introduction": [
+        "L’esclavage existe depuis l’Antiquité. Mais à partir du XVIe siècle, l’Europe organise une traite d’une ampleur nouvelle : on déporte des Africains par millions pour travailler dans les Amériques."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Une demande de main-d’œuvre",
+          "contenu": [
+            "Après la conquête, les colons d’Amérique disposent de terres immenses mais de peu de travailleurs. Les Amérindiens meurent massivement, comme on l’a vu au chapitre 2. Or les **plantations** de canne à sucre, de tabac, de coton et de café, ainsi que les **mines** d’or et d’argent, demandent une main-d’œuvre nombreuse, gratuite et soumise. Les planteurs trouvent la solution la moins chère : acheter des **captifs africains**, que l’on peut faire travailler toute leur vie, sans salaire, et dont les enfants naissent eux aussi esclaves.",
+            "Les Portugais sont les premiers à organiser cette traite, dès le XVe siècle vers le Portugal puis, à partir du début du XVIe siècle, vers le Brésil et les îles atlantiques. L’Espagne signe des contrats appelés **asientos** qui autorisent des marchands à lui fournir des captifs. Les Hollandais, les Anglais et les Français entrent dans le commerce à leur tour au XVIIe siècle, en créant des **compagnies à monopole** comme la Compagnie des Indes occidentales (1664) pour la France."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les justifications de l’époque",
+          "contenu": [
+            "Pour justifier ce système, les Européens utilisent des arguments religieux (« convertir les païens »), juridiques (l’esclavage existe déjà en Afrique) et surtout racistes, qui présentent les Africains comme inférieurs. Ces arguments sont faux et injustes. En réalité, la seule vraie raison est économique : le **profit**. Les sucreries et les ports de Nantes, de Bordeaux, de Liverpool s’enrichissent grâce à la vente de produits tropicaux. Certains Africains participent aussi à la traite : rois, chefs de guerre et marchands vendent des captifs aux Européens. Cela ne diminue pas la responsabilité des organisateurs européens, qui fixent les règles, fournissent les armes et achètent à grande échelle."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas la traite avec l’esclavage en général. La traite est le commerce organisé des captifs, l’esclavage est la condition de la personne achetée. Ne parlez pas non plus d’une « traite africaine » : la traite transatlantique est un système conçu et financé par les Européens. Enfin, rappelez qu’il existait déjà des traites à travers le Sahara et vers l’océan Indien, mais que la traite atlantique est la plus massive."
+        }
+      ]
+    },
+    {
+      "titre": "Le commerce triangulaire et la traversée",
+      "introduction": [
+        "La traite transatlantique fonctionne selon un circuit en trois étapes, qui permet aux armateurs de gagner de l’argent à chaque escale."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Les trois côtés du triangle",
+          "contenu": [
+            "**Premier côté** : un navire quitte un port européen (Nantes, Bordeaux, Liverpool, Lisbonne) chargé de **pacotille** (tissus, verroterie, barres de fer, alcool, fusils, poudre). **Deuxième côté** : sur les côtes d’Afrique, de la Sénégambie à l’Angola, le capitaine échange ces produits contre des **captifs** dans les comptoirs, par exemple à **Gorée** ou à **Saint-Louis**. Les captifs sont ensuite entassés dans la cale et traversent l’Atlantique : c’est le **Passage du Milieu**. **Troisième côté** : en Amérique, les captifs sont vendus aux planteurs et le navire repart chargé de **sucre**, de coton, de café ou de tabac, vendus très cher en Europe.",
+            "Ce schéma est une simplification : certains navires font des allers-retours directs entre le Brésil et l’Angola. Mais il montre bien le principe : l’Europe fournit les navires et les marchandises, l’Afrique les captifs, l’Amérique les terres et les productions tropicales. À chaque étape, les armateurs réalisent un bénéfice, ce qui explique la durée et l’ampleur du système."
+          ],
+          "tableau": {
+            "titre": "Les trois côtés du commerce triangulaire",
+            "headers": [
+              "Étape",
+              "Trajet",
+              "Cargaison transportée",
+              "Acteurs principaux"
+            ],
+            "rows": [
+              [
+                "Premier côté",
+                "Europe vers côtes d’Afrique",
+                "Pacotille, fusils, tissus, alcool",
+                "Armateurs, capitaines, équipages"
+              ],
+              [
+                "Deuxième côté (Passage du Milieu)",
+                "Afrique vers Amériques",
+                "Captifs africains",
+                "Négriers, marchands, chefs africains"
+              ],
+              [
+                "Troisième côté",
+                "Amériques vers Europe",
+                "Sucre, coton, café, tabac, rhum",
+                "Planteurs, négociants, banquiers"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "La traversée de l’Atlantique",
+          "contenu": [
+            "Le **Passage du Milieu** dure de six à dix semaines selon les vents. Les captifs, enchaînés deux à deux, sont entassés dans des cales basses, sans air ni hygiène. Ils reçoivent peu d’eau et de nourriture, souffrent de la chaleur, de la dysenterie, de la variole et du désespoir. Environ **un captif sur huit** ou dix meurt pendant la traversée. Beaucoup meurent aussi pendant la marche vers la côte, pendant l’attente dans les forts, ou peu après l’arrivée. Certains se suicident, se révoltent ou refusent de manger ; les équipages répondent par la violence.",
+            "À l’arrivée, les captifs sont examinés, marqués, séparés de leur famille et vendus aux enchères. Au Sénégal, l’île de Gorée, avec sa **Maison des esclaves**, rappelle ce parcours. Les historiens estiment qu’environ **12 millions d’Africains** ont été embarqués de force entre le XVIe et le XIXe siècle et que plus de dix millions sont arrivés vivants en Amérique. D’autres millions de victimes ont péri pendant les razzias, les marches ou les guerres liées à la traite."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Estimer des pertes pendant la traversée",
+              "enonce": "Un navire embarque 400 captifs. Un captif sur huit meurt pendant la traversée. Combien arrivent vivants ?",
+              "etapes": [
+                "Les morts sont $\\dfrac{400}{8} = 50$.",
+                "Les survivants sont $400 - 50 = 350$."
+              ],
+              "conclusion": "350 captifs arrivent vivants, mais 50 personnes sont mortes pendant un seul voyage."
+            }
+          ]
+        }
+      ],
+      "schema_ids": [
+        "4e-hist-04-triangle"
+      ]
+    },
+    {
+      "titre": "L’évolution de la traite du XVIe au XIXe siècle",
+      "introduction": [
+        "La traite ne dure pas toujours au même rythme : elle augmente, atteint un sommet puis recule sous la pression des idées nouvelles."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Un sommet au XVIIIe siècle",
+          "contenu": [
+            "Au **XVIe siècle**, la traite reste modeste, avec environ **quelques centaines de milliers** de captifs, surtout transportés par les Portugais. Au **XVIIe siècle**, elle augmente avec l’essor du sucre aux Antilles. Au **XVIIIe siècle**, elle atteint son **sommet** : plus de la moitié des captifs de toute la période sont déportés pendant ce siècle, surtout par les Britanniques, les Portugais et les Français. Les grands ports négriers deviennent riches, tandis que des régions entières d’Afrique, de la Sénégambie à l’Angola, se vident de leur population.",
+            "Au **XIXe siècle**, la traite est interdite par plusieurs États, mais elle continue illégalement vers le Brésil et Cuba jusque vers 1860-1870. Cette traite clandestine, plus dangereuse, entasse encore plus de captifs dans les navires pour échapper à la marine britannique. Elle ne s’arrête réellement que lorsque l’esclavage est aboli au Brésil en 1888."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Le cadre légal : le Code noir",
+          "contenu": [
+            "En **1685**, le roi de France **Louis XIV** publie le **Code noir**, un ensemble de règles qui fixent la condition des esclaves dans les colonies françaises. Le texte autorise la propriété d’êtres humains, qui sont considérés juridiquement comme des « biens meubles », impose le baptême catholique, interdit certains rassemblements et prévoit des châtiments très durs en cas de fuite. Il contient aussi quelques limites formelles aux violences des maîtres, qui restent souvent ignorées.",
+            "Le Code noir montre que l’esclavage n’est pas seulement un abus individuel : il est organisé par la loi, avec l’accord de l’État. D’autres puissances ont des textes comparables, comme les **Slave Codes** des colonies anglaises. Le Code noir ne sera remplacé qu’avec l’abolition de 1848. Étudier cette règle permet de mesurer l’ampleur du déni de droits que subissaient les captifs."
+          ],
+          "methode": {
+            "titre": "Lire un document sur la traite",
+            "etapes": [
+              "Identifier l’auteur, la date et la nature du document (loi, récit, gravure).",
+              "Repérer ce qu’il décrit : captures, vente, traversée, travail.",
+              "Se demander quel est le point de vue de l’auteur (armateur, esclave, abolitionniste).",
+              "Conclure sur ce que le document apprend du système de la traite."
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Les trois côtés",
+      "enonce": "Décrivez en trois phrases les trois côtés du commerce triangulaire.",
+      "corrige_etapes": [
+        "Premier côté : l’Europe envoie vers l’Afrique des navires chargés de pacotille, d’armes et de tissus.",
+        "Deuxième côté : les captifs achetés en Afrique traversent l’Atlantique, c’est le Passage du Milieu.",
+        "Troisième côté : les navires reviennent d’Amérique avec du sucre, du coton et du café vendus en Europe."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Vocabulaire",
+      "enonce": "Définissez : traite, plantation, pacotille, asiento.",
+      "corrige_etapes": [
+        "La traite est le commerce organisé de captifs, achetés et vendus comme des marchandises.",
+        "Une plantation est une grande exploitation agricole de cultures tropicales pour l’exportation.",
+        "La pacotille désigne les marchandises de peu de valeur échangées en Afrique, et l’asiento est le contrat espagnol qui autorise la fourniture de captifs."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calcul de pertes",
+      "enonce": "Un navire embarque 480 captifs et un sur huit meurt pendant la traversée. Combien de captifs arrivent vivants ?",
+      "corrige_etapes": [
+        "Les morts sont $\\dfrac{480}{8} = 60$.",
+        "Les survivants sont $480 - 60 = 420$.",
+        "Soixante personnes sont donc mortes pendant la seule traversée, sans compter celles mortes avant l’embarquement."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Les causes de la traite",
+      "enonce": "Expliquez pourquoi la traite transatlantique se développe à partir du XVIe siècle.",
+      "corrige_etapes": [
+        "Les plantations et les mines américaines manquent de main-d’œuvre depuis l’effondrement des populations amérindiennes.",
+        "Les captifs africains sont achetés à bas prix et travaillent sans salaire, ce qui rapporte beaucoup aux planteurs et aux armateurs.",
+        "Des justifications religieuses et racistes sont avancées, mais la vraie cause est le profit."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Le Code noir",
+      "enonce": "Qu’est-ce que le Code noir et que montre-t-il sur l’esclavage ?",
+      "corrige_etapes": [
+        "Le Code noir est un texte de Louis XIV, publié en 1685, qui fixe le statut des esclaves dans les colonies françaises.",
+        "Il les traite comme des biens meubles et prévoit des châtiments sévères.",
+        "Il montre que l’esclavage est organisé par la loi et l’État, et non seulement par des abus individuels."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Naissance et fonctionnement de la traite",
+      "enonce": "Sujet : montrez comment naît et fonctionne la traite négrière transatlantique du XVIe au XVIIIe siècle.",
+      "corrige_etapes": [
+        "Introduction : après la conquête, l’Amérique manque de main-d’œuvre et l’Europe cherche du profit.",
+        "Première partie : causes, mortalité des Amérindiens, plantations et mines, rôle des armateurs et des compagnies (asiento, Compagnie des Indes).",
+        "Deuxième partie : le commerce triangulaire (pacotille, captifs, sucre), le Passage du Milieu, un captif sur huit mort pendant la traversée, environ 12 millions d’embarqués ; sommet au XVIIIe siècle.",
+        "Conclusion : un système organisé par les États (Code noir, 1685), qui enrichit l’Europe et dévaste l’Afrique."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Comment s’appelle la traversée de l’Atlantique avec des captifs ?",
+      "options": [
+        "Le Passage du Milieu",
+        "La Route de la soie",
+        "Le Grand Voyage",
+        "Le Cap de Bonne-Espérance"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le deuxième côté du triangle."
+    },
+    {
+      "question": "Que transportent les navires au premier côté du triangle ?",
+      "options": [
+        "De la pacotille, des fusils, des tissus",
+        "Du sucre",
+        "Des captifs",
+        "Du pétrole"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les marchandises échangées en Afrique."
+    },
+    {
+      "question": "Combien d’Africains environ sont embarqués de force ?",
+      "options": [
+        "Environ 12 millions",
+        "Environ 12 000",
+        "Environ 120",
+        "Environ 2 milliards"
+      ],
+      "correctIndex": 0,
+      "explanation": "Environ douze millions."
+    },
+    {
+      "question": "Quel siècle voit le sommet de la traite ?",
+      "options": [
+        "Le XVIIIe siècle",
+        "Le XIIe siècle",
+        "Le XXe siècle",
+        "Le Ve siècle"
+      ],
+      "correctIndex": 0,
+      "explanation": "Plus de la moitié des captifs y sont déportés."
+    },
+    {
+      "question": "Quel roi publie le Code noir en 1685 ?",
+      "options": [
+        "Louis XIV",
+        "Napoléon",
+        "Charlemagne",
+        "Henri IV"
+      ],
+      "correctIndex": 0,
+      "explanation": "Louis XIV."
+    },
+    {
+      "question": "Que cultive-t-on surtout dans les plantations des Antilles ?",
+      "options": [
+        "Canne à sucre, tabac, café",
+        "Blé et orge",
+        "Olives",
+        "Arachide uniquement"
+      ],
+      "correctIndex": 0,
+      "explanation": "Produits tropicaux d’exportation."
+    },
+    {
+      "question": "Que signifie « asiento » ?",
+      "options": [
+        "Contrat espagnol de fourniture de captifs",
+        "Un fort",
+        "Une monnaie",
+        "Un navire"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un contrat autorisant la traite."
+    },
+    {
+      "question": "Quelle part des captifs meurt environ pendant la traversée ?",
+      "options": [
+        "Un sur huit à un sur dix",
+        "La moitié",
+        "Aucun",
+        "Tous"
+      ],
+      "correctIndex": 0,
+      "explanation": "Environ 10 à 15 %."
+    },
+    {
+      "question": "Dans le Code noir, un esclave est considéré comme…",
+      "options": [
+        "Un bien meuble",
+        "Un citoyen",
+        "Un soldat",
+        "Un marchand"
+      ],
+      "correctIndex": 0,
+      "explanation": "Une propriété, sans droits."
+    },
+    {
+      "question": "Quel pays abolit l’esclavage en 1888 après avoir poursuivi la traite clandestine ?",
+      "options": [
+        "Le Brésil",
+        "La France",
+        "Le Sénégal",
+        "Le Japon"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Brésil, en 1888."
+    },
+    {
+      "question": "Quelle île sénégalaise abrite la Maison des esclaves ?",
+      "options": [
+        "Gorée",
+        "Carabane",
+        "Fadiouth",
+        "Saint-Louis"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’île de Gorée."
+    }
+  ],
+  "fiche_memo": [
+    "La traite naît du besoin de main-d’œuvre des plantations et des mines d’Amérique.",
+    "Commerce triangulaire : pacotille vers l’Afrique, captifs vers l’Amérique, sucre vers l’Europe.",
+    "Passage du Milieu : 6 à 10 semaines, un captif sur huit à dix meurt.",
+    "Environ 12 millions d’Africains embarqués du XVIe au XIXe siècle ; sommet au XVIIIe.",
+    "Code noir (1685) : l’esclave est un bien meuble.",
+    "La traite est organisée par les États et les compagnies européennes, pour le profit."
+  ],
+  "lexique": [
+    {
+      "terme": "Traite négrière",
+      "definition": "Commerce organisé de captifs africains vendus comme esclaves."
+    },
+    {
+      "terme": "Commerce triangulaire",
+      "definition": "Circuit Europe, Afrique, Amérique, avec trois étapes de commerce."
+    },
+    {
+      "terme": "Passage du Milieu",
+      "definition": "Traversée de l’Atlantique par les navires négriers."
+    },
+    {
+      "terme": "Plantation",
+      "definition": "Grande exploitation tropicale travaillée par des esclaves."
+    },
+    {
+      "terme": "Code noir",
+      "definition": "Texte de 1685 fixant le statut des esclaves dans les colonies françaises."
+    },
+    {
+      "terme": "Armateur",
+      "definition": "Personne qui équipe et finance un navire pour le commerce."
+    },
+    {
+      "terme": "Asiento",
+      "definition": "Contrat espagnol autorisant la fourniture de captifs."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que le Passage du Milieu ?",
+      "back": "La traversée de l’Atlantique avec les captifs."
+    },
+    {
+      "tag": "Chiffre",
+      "front": "Combien d’Africains embarqués ?",
+      "back": "Environ 12 millions."
+    },
+    {
+      "tag": "Date",
+      "front": "Que se passe-t-il en 1685 ?",
+      "back": "Louis XIV publie le Code noir."
+    },
+    {
+      "tag": "Cause",
+      "front": "Pourquoi la traite naît-elle ?",
+      "back": "Pour fournir de la main-d’œuvre aux plantations et aux mines."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Siècle du sommet de la traite ?",
+      "back": "Le XVIIIe siècle."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment lire un document sur la traite ?",
+      "back": "Auteur, contenu, point de vue, conclusion."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : La traite négrière",
+  "resume_court": "Comprendre pourquoi la traite négrière transatlantique naît, comment fonctionne le commerce triangulaire, ce qu’est la traversée de l’Atlantique et comment ce système évolue du XVIe au XIXe siècle.",
+  "schemas": [
+    {
+      "id": "4e-hist-04-triangle",
+      "titre": "Le commerce triangulaire",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 340\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma du commerce triangulaire : navires partant d’Europe vers les côtes d’Afrique avec de la pacotille, traversée de l’Atlantique avec des captifs, retour vers l’Europe avec le sucre, le coton et le café\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"340\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le commerce triangulaire</text>\n  <rect x=\"260\" y=\"40\" width=\"200\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">EUROPE</text><text x=\"360\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Nantes, Bordeaux, Liverpool, Lisbonne</text>\n  <rect x=\"20\" y=\"230\" width=\"200\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"120\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">AFRIQUE</text><text x=\"120\" y=\"274\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Gorée, Saint-Louis, Ouidah, Luanda</text>\n  <rect x=\"500\" y=\"230\" width=\"200\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"600\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">AMÉRIQUES</text><text x=\"600\" y=\"274\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Antilles, Brésil, États-Unis</text>\n  <line x1=\"280\" y1=\"115\" x2=\"140\" y2=\"225\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <line x1=\"225\" y1=\"265\" x2=\"495\" y2=\"265\" stroke=\"#E85D3F\" stroke-width=\"4\"/>\n  <line x1=\"580\" y1=\"225\" x2=\"440\" y2=\"115\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <text x=\"150\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">1. Pacotille, fusils, tissus</text>\n  <text x=\"360\" y=\"255\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">2. Passage du Milieu : captifs</text>\n  <text x=\"570\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">3. Sucre, coton, café</text>\n  <text x=\"360\" y=\"325\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Environ 12 millions d’Africains embarqués entre le XVIe et le XIXe siècle</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Premier côté : de l’Europe vers l’Afrique, pacotille, fusils, tissus."
+        },
+        {
+          "num": 2,
+          "label": "Deuxième côté : le Passage du Milieu, captifs africains déportés vers l’Amérique."
+        },
+        {
+          "num": 3,
+          "label": "Troisième côté : retour vers l’Europe avec sucre, coton, café."
+        }
+      ]
+    }
+  ]
+}

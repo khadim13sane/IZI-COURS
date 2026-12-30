@@ -1,0 +1,482 @@
+{
+  "id": "4eme-hist-12-declin-gaabu",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 12,
+  "titre_chapitre": "Les entités politiques nées du déclin du Gaabu",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Expliquer les causes du déclin du Gaabu et de la chute de Kansala en 1867.",
+    "Présenter le Fouladou d’Alfa Molo et de Moussa Molo.",
+    "Décrire le morcellement de la Casamance et de la Gambie.",
+    "Situer ces États sur une carte du sud du Sénégal."
+  ],
+  "prerequis": [
+    "Le Mali et l’origine des Mandingues (classe de 5ème).",
+    "Les royaumes sénégambiens (chapitre 10) et le Fouta Toro (chapitre 11).",
+    "Situer la Casamance, Kolda et la Gambie."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Dans quelle région du Sénégal se trouve Kolda ?",
+      "options": [
+        "En Casamance",
+        "Dans le Ferlo",
+        "Dans le Cayor",
+        "Dans la vallée du fleuve"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kolda est en Haute-Casamance."
+    },
+    {
+      "question": "Quel peuple parle le pulaar ?",
+      "options": [
+        "Les Peuls",
+        "Les Diolas",
+        "Les Sérères",
+        "Les Lébous"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le pulaar est la langue des Peuls."
+    },
+    {
+      "question": "Quel est le chef-lieu de la Casamance historique ?",
+      "options": [
+        "Ziguinchor",
+        "Saint-Louis",
+        "Thiès",
+        "Louga"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ziguinchor, au bord du fleuve Casamance."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Le Gaabu, un empire mandingue du sud",
+      "introduction": [
+        "Au sud de la Gambie, entre le Saloum et la Casamance, s’est élevé pendant des siècles un grand État mandingue : le Gaabu, issu de l’ancien empire du Mali."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Naissance et organisation",
+          "contenu": [
+            "Selon la tradition, le **Gaabu** (ou Kaabu) est fondé au XIIIe siècle par **Tiramakhan Traoré**, général de l’empereur du Mali Soundiata Keïta. Il devient indépendant au XVIe siècle, quand le Mali s’affaiblit. Sa capitale, **Kansala**, est une grande cité fortifiée. Le pays est dirigé par une **aristocratie guerrière**, les **Nianthio**, qui élisent le souverain, appelé **Mansa**, parmi les familles royales. Les nobles se déplacent à cheval, portent des armes et lèvent des tributs sur les paysans.",
+            "Le Gaabu domine de nombreuses populations : Mandingues, mais aussi **Peuls**, Balantes, Diolas, Bainouks. Les Peuls, souvent éleveurs et musulmans, sont soumis à des **tributs lourds** (bœufs, mil) et à des humiliations. Le Gaabu commerce avec les comptoirs européens (Ziguinchor, Cacheu, Gambie), vend des captifs, de la cire, du cuir, et reçoit des armes. Son influence se fait sentir du Saloum à la Guinée-Bissau actuelle."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Un système fragile",
+          "contenu": [
+            "La force du Gaabu repose sur la cavalerie des Nianthio. Mais cette puissance est inégalement partagée. Les **rivalités** entre grandes familles nianthio provoquent des guerres de succession. Les paysans peuls, balantes et diolas, qui supportent les tributs, supportent de moins en moins le système. L’influence des États musulmans voisins, notamment le **Fouta-Djalon**, où les Peuls ont renversé les anciens chefs en 1725, encourage les révoltes."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas le Gaabu (sud du Sénégal et Guinée-Bissau, dirigé par les Mandingues) avec le Mali (empire du XIIIe siècle) ou le Fouta Toro (nord, sur le fleuve Sénégal). Ne confondez pas non plus le Fouta-Djalon, massif de Guinée, et le Fouta Toro. Enfin, retenez la date de la chute de Kansala : 1867.",
+          "tableau": {
+            "titre": "Les causes du déclin du Gaabu",
+            "headers": [
+              "Cause",
+              "Explication",
+              "Conséquence"
+            ],
+            "rows": [
+              [
+                "Rivalités des Nianthio",
+                "Guerres de succession entre princes",
+                "Pouvoir central affaibli"
+              ],
+              [
+                "Révolte des Peuls",
+                "Tributs lourds et mépris",
+                "Soulèvements locaux"
+              ],
+              [
+                "Pression du Fouta-Djalon",
+                "Armée musulmane voisine",
+                "Menace sur Kansala"
+              ],
+              [
+                "Traite et commerce atlantique",
+                "Les rois dépendent des armes",
+                "Guerres permanentes"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "La chute de Kansala et le Fouladou",
+      "introduction": [
+        "Au XIXe siècle, le Gaabu vacille. Une coalition vient à bout de sa capitale en 1867, et un nouvel État peul émerge sur ses terres : le Fouladou."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Le siège de Kansala (1867)",
+          "contenu": [
+            "Les révoltes peules se multiplient dans le Gaabu. Un chef peul, **Alfa Molo Baldé**, soulève les populations de la Haute-Casamance contre les Nianthio. Il s’allie à l’armée du **Fouta-Djalon**, dirigée par l’almamy de Timbo. En **1867**, cette coalition assiège **Kansala**. Les défenseurs, malgré leur courage, ne peuvent résister. Selon la tradition orale, le dernier mansa, **Dianké Wali**, fait sauter la **poudrière** plutôt que de se rendre : il meurt avec ses guerriers, et la ville s’effondre.",
+            "Cet épisode, devenu légendaire, marque la **fin du Gaabu** après plus de trois siècles de puissance. Il est transmis par les griots, qui y voient un exemple de fierté et de sacrifice. Les populations mandingues se dispersent ou passent sous l’autorité des vainqueurs. Le sud du Sénégal et de la Guinée-Bissau change alors de visage."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Alfa Molo et Moussa Molo : le Fouladou",
+          "contenu": [
+            "Après sa victoire, **Alfa Molo Baldé** fonde le royaume du **Fouladou** (« pays des Peuls »), en Haute-Casamance, avec pour capitales successives **Ndorna** puis **Hamdallaye**, près de l’actuelle Kolda. Il organise le pays en provinces, instaure l’islam comme religion d’État et protège les éleveurs. Il meurt en **1881**. Son fils, **Moussa Molo Baldé**, lui succède et consolide le royaume.",
+            "Moussa Molo doit faire face aux ambitions de la **France** (qui est en Casamance depuis 1836) et du **Royaume-Uni** (installé en Gambie). Il joue d’abord de leur rivalité, puis résiste. Il signe des traités, mais refuse la tutelle coloniale. En **1903**, il est vaincu par les troupes françaises et le Fouladou est partagé entre colonie française et colonie britannique. Moussa Molo est déporté. Le Fouladou reste néanmoins dans la mémoire des Peuls de Kolda et de Vélingara, qui y voient un symbole de leur histoire."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer la durée de vie du Fouladou",
+              "enonce": "Le Fouladou est fondé vers 1867 et disparaît en 1903. Combien d’années dure-t-il ?",
+              "etapes": [
+                "$1903 - 1867 = 36$."
+              ],
+              "conclusion": "Le Fouladou dure trente-six ans, une période brève mais marquante entre la chute du Gaabu et la colonisation."
+            }
+          ]
+        }
+      ],
+      "schema_ids": [
+        "4e-hist-12-gaabu"
+      ]
+    },
+    {
+      "titre": "Un sud morcelé : Casamance et Gambie",
+      "introduction": [
+        "À la fin du XIXe siècle, la carte politique du sud est une véritable mosaïque. Elle reflète la diversité des peuples et la fragilité face aux Européens."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Diolas, Mandingues et petits royaumes",
+          "contenu": [
+            "En **Basse et Moyenne Casamance**, les **Diolas** vivent dans des villages autonomes, sans roi unique, organisés autour de conseils d’anciens et de prêtres de bois sacrés. Ils cultivent le riz de mangrove avec une grande technicité. D’autres petits royaumes existent : le **Pakao**, autour de Sédhiou, le **Fogny** et le **Kombo** (nord de la Casamance et sud de la Gambie), des États mandingues dirigés par des chefs rivaux.",
+            "En Gambie, le marabout guerrier **Fodé Kaba Doumbouya**, installé au Kombo à la fin du XIXe siècle, mène des guerres contre ces chefs et contre les Britanniques. Il est finalement vaincu et tué en 1901. Ces luttes locales rendent plus facile la conquête coloniale."
+          ],
+          "methode": {
+            "titre": "Lire une carte politique ancienne",
+            "etapes": [
+              "Lire le titre, la date et la légende de la carte.",
+              "Repérer les États et leurs capitales.",
+              "Comparer avec une carte actuelle : régions, villes, frontières.",
+              "Tirer une conclusion sur l’unité ou le morcellement du territoire."
+            ]
+          }
+        },
+        {
+          "numero": "3.2",
+          "titre": "Héritage et conséquences",
+          "contenu": [
+            "Le morcellement de la Casamance et de la Gambie a favorisé l’intervention de la France et de la Grande-Bretagne, qui se sont partagé la région par la convention de 1889. La frontière actuelle entre le Sénégal et la Gambie en est issue. Elle sépare des peuples qui partageaient la même langue et la même histoire : Mandingues, Peuls, Diolas.",
+            "Aujourd’hui, la Casamance, avec ses régions de Ziguinchor, Sédhiou et Kolda, est un pays de forêts, de rizières et de fleuves, de diversité culturelle et de traditions fortes. Connaître l’histoire du Gaabu et du Fouladou permet de comprendre cette diversité et de mieux saisir les liens entre Casamançais, Gambiens et Bissau-Guinéens."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Repères du Gaabu",
+      "enonce": "Donnez la capitale, le nom des nobles et le fondateur traditionnel du Gaabu.",
+      "corrige_etapes": [
+        "La capitale du Gaabu est Kansala.",
+        "Les nobles s’appellent les Nianthio et forment une aristocratie guerrière.",
+        "Le fondateur traditionnel est Tiramakhan Traoré, général du Mali au XIIIe siècle."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Vocabulaire",
+      "enonce": "Définissez : Nianthio, Mansa, Fouladou, tribut.",
+      "corrige_etapes": [
+        "Les Nianthio sont les nobles guerriers mandingues du Gaabu.",
+        "Le Mansa est le souverain du Gaabu, élu parmi les familles royales.",
+        "Le Fouladou est le « pays des Peuls » fondé par Alfa Molo ; un tribut est une part de la production remise à un chef."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calcul de durée",
+      "enonce": "Le Fouladou naît en 1867 et disparaît en 1903. Combien d’années dure-t-il ?",
+      "corrige_etapes": [
+        "On soustrait : $1903 - 1867 = 36$ ans.",
+        "Le Fouladou dure donc un peu plus d’une génération.",
+        "Il est né de la chute du Gaabu et disparaît avec la conquête coloniale."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Les causes du déclin",
+      "enonce": "Expliquez trois causes du déclin du Gaabu.",
+      "corrige_etapes": [
+        "Les rivalités entre princes nianthio provoquent des guerres de succession.",
+        "Les Peuls, soumis à de lourds tributs, se révoltent sous la conduite d’Alfa Molo.",
+        "Le Fouta-Djalon, État musulman voisin, fournit une armée qui assiège Kansala en 1867."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "La fin de Kansala",
+      "enonce": "Racontez la chute de Kansala en 1867 et son importance.",
+      "corrige_etapes": [
+        "Une coalition d’Alfa Molo et du Fouta-Djalon assiège la capitale.",
+        "Selon la tradition, le dernier mansa Dianké Wali fait sauter la poudrière plutôt que de se rendre.",
+        "C’est la fin du Gaabu et le début de nouvelles entités politiques dans le sud."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Après le Gaabu",
+      "enonce": "Sujet : présentez les États nés du déclin du Gaabu et expliquez leur sort.",
+      "corrige_etapes": [
+        "Introduction : empire mandingue fondé sur l’aristocratie des Nianthio, le Gaabu s’effondre à Kansala en 1867.",
+        "Première partie : causes du déclin (rivalités, révolte des Peuls, pression du Fouta-Djalon).",
+        "Deuxième partie : le Fouladou d’Alfa Molo (mort en 1881) et de Moussa Molo, les petits États de Casamance et de Gambie (Pakao, Fogny, Kombo, Diolas).",
+        "Conclusion : ce morcellement facilite l’intervention de la France et de la Grande-Bretagne, qui partagent la région en 1889, puis vainquent Moussa Molo en 1903."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est la capitale du Gaabu ?",
+      "options": [
+        "Kansala",
+        "Tombouctou",
+        "Saint-Louis",
+        "Thiès"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kansala."
+    },
+    {
+      "question": "En quelle année Kansala tombe-t-elle ?",
+      "options": [
+        "1867",
+        "1549",
+        "1776",
+        "1903"
+      ],
+      "correctIndex": 0,
+      "explanation": "En 1867."
+    },
+    {
+      "question": "Qui sont les Nianthio ?",
+      "options": [
+        "Les nobles guerriers du Gaabu",
+        "Les marabouts",
+        "Les pêcheurs",
+        "Les griots"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’aristocratie mandingue."
+    },
+    {
+      "question": "Quel chef peul fonde le Fouladou ?",
+      "options": [
+        "Alfa Molo Baldé",
+        "Lat Dior",
+        "Koli Tenguella",
+        "Faidherbe"
+      ],
+      "correctIndex": 0,
+      "explanation": "Alfa Molo Baldé."
+    },
+    {
+      "question": "Qui succède à Alfa Molo ?",
+      "options": [
+        "Son fils Moussa Molo",
+        "Tiramakhan",
+        "Dianké Wali",
+        "Fodé Kaba"
+      ],
+      "correctIndex": 0,
+      "explanation": "Moussa Molo Baldé."
+    },
+    {
+      "question": "Que fait Dianké Wali à Kansala ?",
+      "options": [
+        "Il fait sauter la poudrière",
+        "Il s’enfuit",
+        "Il se rend",
+        "Il signe un traité"
+      ],
+      "correctIndex": 0,
+      "explanation": "Selon la tradition."
+    },
+    {
+      "question": "Quelle ville est proche de Hamdallaye ?",
+      "options": [
+        "Kolda",
+        "Dakar",
+        "Saint-Louis",
+        "Louga"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kolda, en Haute-Casamance."
+    },
+    {
+      "question": "Quel massif de Guinée fournit une armée musulmane ?",
+      "options": [
+        "Le Fouta-Djalon",
+        "Le Fouta Toro",
+        "Le Ferlo",
+        "Le Cayor"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Fouta-Djalon."
+    },
+    {
+      "question": "Quel peuple vit en villages autonomes en Basse-Casamance ?",
+      "options": [
+        "Les Diolas",
+        "Les Lébous",
+        "Les Maures",
+        "Les Wolofs"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les Diolas."
+    },
+    {
+      "question": "En quelle année Moussa Molo est-il vaincu par la France ?",
+      "options": [
+        "1903",
+        "1960",
+        "1889",
+        "1776"
+      ],
+      "correctIndex": 0,
+      "explanation": "En 1903."
+    },
+    {
+      "question": "Qui est Fodé Kaba Doumbouya ?",
+      "options": [
+        "Un marabout guerrier du Kombo",
+        "Un roi du Cayor",
+        "Un gouverneur français",
+        "Un navigateur"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il combat en Gambie jusqu’en 1901."
+    }
+  ],
+  "fiche_memo": [
+    "Gaabu : empire mandingue des Nianthio, capitale Kansala, né du Mali.",
+    "Causes du déclin : rivalités, révoltes peules, pression du Fouta-Djalon.",
+    "1867 : chute de Kansala ; Dianké Wali fait sauter la poudrière.",
+    "Fouladou : Alfa Molo (mort en 1881) puis Moussa Molo, capitale Hamdallaye.",
+    "Casamance et Gambie morcelées : Diolas, Pakao, Fogny, Kombo.",
+    "1889 : partage franco-britannique ; 1903 : défaite de Moussa Molo."
+  ],
+  "lexique": [
+    {
+      "terme": "Gaabu",
+      "definition": "Empire mandingue du sud de la Sénégambie, capitale Kansala."
+    },
+    {
+      "terme": "Nianthio",
+      "definition": "Aristocratie guerrière mandingue du Gaabu."
+    },
+    {
+      "terme": "Mansa",
+      "definition": "Souverain du Gaabu."
+    },
+    {
+      "terme": "Tribut",
+      "definition": "Part de la production remise à un chef ou à un roi."
+    },
+    {
+      "terme": "Fouladou",
+      "definition": "Royaume peul de Haute-Casamance fondé après 1867."
+    },
+    {
+      "terme": "Poudrière",
+      "definition": "Dépôt de poudre à canon."
+    },
+    {
+      "terme": "Morcellement",
+      "definition": "Division d’un territoire en nombreux petits États."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Date",
+      "front": "Quand Kansala tombe-t-elle ?",
+      "back": "En 1867."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qui sont les Nianthio ?",
+      "back": "La noblesse guerrière du Gaabu."
+    },
+    {
+      "tag": "Personnage",
+      "front": "Qui est Alfa Molo ?",
+      "back": "Chef peul, fondateur du Fouladou."
+    },
+    {
+      "tag": "Cause",
+      "front": "Pourquoi le Gaabu décline-t-il ?",
+      "back": "Rivalités, révoltes des Peuls, pression du Fouta-Djalon."
+    },
+    {
+      "tag": "Date",
+      "front": "Que se passe-t-il en 1903 ?",
+      "back": "Moussa Molo est vaincu par la France."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment lire une carte ancienne ?",
+      "back": "Titre, États, comparaison avec aujourd’hui, conclusion."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : La Sénégambie et l’Afrique de l’Ouest du XVIe au XIXe siècle",
+  "resume_court": "Comprendre le déclin et la chute du Gaabu (Kansala, 1867), la naissance du Fouladou d’Alfa Molo et de Moussa Molo, et le morcellement politique de la Casamance et de la Gambie.",
+  "schemas": [
+    {
+      "id": "4e-hist-12-gaabu",
+      "titre": "Du Gaabu au Fouladou",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 340\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma du déclin du Gaabu : empire mandingue des Nianthio dominant des Peuls, siège de Kansala en 1867, naissance du Fouladou d’Alfa Molo et Moussa Molo, morcellement de la Casamance et de la Gambie\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"340\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Du Gaabu aux États de Haute-Casamance</text>\n  <rect x=\"20\" y=\"40\" width=\"210\" height=\"115\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"125\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Le Gaabu</text><text x=\"125\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Capitale : Kansala</text><text x=\"125\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Aristocratie : les Nianthio</text><text x=\"125\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Peuls soumis, tributs lourds</text><text x=\"125\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Puissance du XVIe au XVIIIe siècle</text>\n  <line x1=\"235\" y1=\"98\" x2=\"256\" y2=\"98\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"256,90 270,98 256,106\" fill=\"#0F172A\"/>\n  <rect x=\"275\" y=\"40\" width=\"210\" height=\"115\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"380\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">1867 : Kansala</text><text x=\"380\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Armée de Fouta-Djalon</text><text x=\"380\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">et Peuls révoltés (Alfa Molo)</text><text x=\"380\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Dianké Wali fait sauter</text><text x=\"380\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">la poudrière : fin du Gaabu</text>\n  <line x1=\"490\" y1=\"98\" x2=\"511\" y2=\"98\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"511,90 525,98 511,106\" fill=\"#0F172A\"/>\n  <rect x=\"530\" y=\"40\" width=\"170\" height=\"115\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"615\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Après 1867</text><text x=\"615\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Fouladou (Alfa Molo,</text><text x=\"615\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Moussa Molo)</text><text x=\"615\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Pakao, Fogny, Kombo</text><text x=\"615\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Petits États diolas</text>\n  <rect x=\"20\" y=\"180\" width=\"680\" height=\"95\" rx=\"10\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Causes du déclin</text>\n  <text x=\"360\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Rivalités entre princes nianthio</text><text x=\"360\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Révolte des Peuls soumis aux tributs et à l’humiliation</text><text x=\"360\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Pression des États musulmans voisins (Fouta-Djalon, Fouta Toro)</text><text x=\"360\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Arrivée des Européens sur les côtes de la Casamance</text>\n  <text x=\"360\" y=\"315\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">La Haute-Casamance, autour de Kolda, naît de ce bouleversement</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Le Gaabu : empire mandingue des Nianthio, capitale Kansala, Peuls soumis aux tributs."
+        },
+        {
+          "num": 2,
+          "label": "1867 : siège de Kansala, la poudrière explose, fin du Gaabu."
+        },
+        {
+          "num": 3,
+          "label": "Après 1867 : Fouladou d’Alfa Molo et Moussa Molo, petits États de Casamance et de Gambie."
+        }
+      ]
+    }
+  ]
+}

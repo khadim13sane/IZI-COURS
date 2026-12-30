@@ -1,0 +1,486 @@
+{
+  "id": "4eme-hist-01-afrique-xvie",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 1,
+  "titre_chapitre": "L’Afrique au XVIe siècle : arrivée des Européens, déclin du commerce transsaharien",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Expliquer pourquoi et comment les Européens s’installent sur les côtes africaines.",
+    "Décrire le commerce transsaharien et les causes de son déclin.",
+    "Situer les repères de 1549 (Danki) et de 1591 (Tondibi).",
+    "Montrer la réorganisation politique des royaumes africains au XVIe siècle."
+  ],
+  "prerequis": [
+    "Les grands empires du Soudan : Ghana, Mali, Songhaï (classe de 5ème).",
+    "Lire une frise chronologique et une carte historique.",
+    "Notions de commerce, de caravane et de comptoir."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel animal sert principalement à traverser le Sahara en caravane ?",
+      "options": [
+        "Le dromadaire",
+        "Le cheval",
+        "Le bœuf",
+        "L’âne seulement"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le dromadaire résiste à la soif et porte de lourdes charges."
+    },
+    {
+      "question": "Que signifie le mot « comptoir » ?",
+      "options": [
+        "Un établissement commercial fortifié sur une côte",
+        "Un champ de mil",
+        "Une école coranique",
+        "Un navire de guerre"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un comptoir est un poste de commerce installé à l’étranger."
+    },
+    {
+      "question": "Quelle île, face à Dakar, deviendra un grand comptoir européen ?",
+      "options": [
+        "Gorée",
+        "Ngor seulement",
+        "Carabane",
+        "Fadiouth"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gorée est située à environ 3 km de Dakar."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "L’Afrique avant l’arrivée des Européens",
+      "introduction": [
+        "Au début du XVe siècle, l’Afrique de l’Ouest est organisée autour de grands empires de l’intérieur. Leur richesse repose sur un commerce ancien à travers le désert. Comprendre ce monde est nécessaire pour mesurer ce qui change au XVIe siècle."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Le commerce transsaharien",
+          "contenu": [
+            "Depuis des siècles, des **caravanes de dromadaires** relient l’Afrique noire au Maghreb à travers le **Sahara**. Du sud vers le nord, elles transportent de l’**or** extrait au Bambouk, au Bouré et plus tard chez les Akans, de l’ivoire, de la gomme, des peaux et des captifs. Du nord vers le sud, elles apportent du **sel** de Taghaza, du cuivre, des tissus, des chevaux, des armes et des livres. Les villes étapes (Tombouctou, Gao, Djenné, Oualata) deviennent riches et savantes : elles abritent des marchés, des mosquées et des écoles.",
+            "Ce commerce a fait la puissance des empires du **Ghana**, du **Mali** puis du **Songhaï**. Les souverains prélèvent des taxes sur les marchandises qui passent, protègent les pistes et entretiennent des armées de cavaliers. Au XVIe siècle, l’askia Mohammed (1493-1528) gouverne le Songhaï, le plus vaste empire d’Afrique de l’Ouest, de la vallée du Sénégal jusqu’à l’actuel Niger. Au Sénégal actuel, le Tékrour et le Jolof ont eux aussi tiré profit de ces échanges."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les États de la côte et de la forêt",
+          "contenu": [
+            "Plus près de l’océan, d’autres royaumes existent déjà : le **Jolof** (qui domine alors une grande partie de la Sénégambie), le **royaume du Kongo** en Afrique centrale, le **royaume du Bénin** et les cités yoruba dans le golfe de Guinée. Leurs rois contrôlent des armées, des artisans (bronziers, forgerons, tisserands) et des marchés actifs. Ces États commercent entre eux par les fleuves et les pistes, mais le contact avec l’océan Atlantique reste faible : aucun navire africain ne traverse l’océan, et l’essentiel du commerce se fait vers l’intérieur du continent."
+          ],
+          "attention": "Méthode et pièges fréquents : ne dites pas que l’Afrique était « isolée » avant les Européens. Elle commerçait déjà avec le monde arabe, la Méditerranée et l’océan Indien. Ce qui change au XVIe siècle, c’est la direction du commerce (vers l’Atlantique) et la présence de nouveaux acteurs armés. Ne confondez pas non plus les dates : Danki (1549) concerne le Jolof, Tondibi (1591) concerne le Songhaï.",
+          "tableau": {
+            "titre": "Quelques États africains vers 1500",
+            "headers": [
+              "État",
+              "Région",
+              "Ressources et activités",
+              "Position"
+            ],
+            "rows": [
+              [
+                "Songhaï",
+                "Boucle du Niger",
+                "Or, sel, commerce, érudition",
+                "Empire de l’intérieur"
+              ],
+              [
+                "Jolof",
+                "Sénégambie",
+                "Agriculture, chevaux, commerce",
+                "Empire en recul au XVIe siècle"
+              ],
+              [
+                "Kongo",
+                "Bas-Congo",
+                "Cuivre, ivoire, tissus de raphia",
+                "Royaume proche de la côte"
+              ],
+              [
+                "Bénin",
+                "Golfe de Guinée",
+                "Bronze, ivoire, poivre",
+                "Royaume proche de la côte"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "L’installation des Européens sur les côtes",
+      "introduction": [
+        "Au XVe siècle, les Portugais cherchent une route maritime vers l’Inde et les richesses de l’Afrique. Leurs navires longent la côte atlantique et s’installent peu à peu."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Les comptoirs portugais puis européens",
+          "contenu": [
+            "Les **Portugais** sont les premiers. Ils atteignent le **Cap-Vert**, l’extrémité occidentale de l’Afrique près de l’actuelle Dakar, en **1444**, et fortifient l’île d’**Arguin**, au large de la Mauritanie, vers 1448. En 1482 ils bâtissent le château de **Saint-Georges-de-la-Mine (Elmina)**, sur la côte de l’actuel Ghana, pour acheter l’or directement. Ils s’installent ensuite en Angola (Luanda, 1576), au Congo et au Mozambique. Leurs navires, les **caravelles**, munis de voiles et de boussoles, naviguent bien plus loin que les anciennes pirogues de cabotage.",
+            "Au XVIIe siècle, **Hollandais, Anglais, Français** et Danois les rejoignent. Les Hollandais prennent **Gorée** en 1617 en la faisant acheter au Damel du Cayor ; les Français fondent Saint-Louis en 1659. Un **comptoir** est un établissement fortifié, souvent installé sur une île ou une pointe côtière, où l’on stocke les marchandises et les captifs avant le départ des navires. Les rois africains autorisent ces installations moyennant des cadeaux et des taxes, car ils veulent tirer profit du commerce avec les étrangers."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Ce que vendent et achètent les Européens",
+          "contenu": [
+            "Les Européens recherchent d’abord l’**or**, l’**ivoire**, le **poivre** de Guinée (la malaguette), la **gomme arabique** et les peaux. Très vite, ils achètent aussi des **captifs**, surtout à partir du XVIe siècle quand les plantations d’Amérique manquent de main-d’œuvre. En échange, ils offrent de la **pacotille** (verroterie, miroirs), des tissus, du fer en barres, de l’alcool, des chevaux et, de plus en plus, des **armes à feu**. Ce commerce est inégal : l’Afrique livre des hommes et des matières premières, l’Europe fournit des objets fabriqués souvent peu coûteux."
+          ],
+          "methode": {
+            "titre": "Analyser un document sur un comptoir",
+            "etapes": [
+              "Identifier la nature du document (carte, gravure, récit de voyage) et sa date.",
+              "Repérer le lieu : côte, île, fleuve.",
+              "Relever les produits cités et les acteurs (Européens, rois africains, intermédiaires).",
+              "Conclure sur la place du comptoir dans le commerce atlantique."
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "4e-hist-01-bascule"
+      ]
+    },
+    {
+      "titre": "Le déclin du commerce transsaharien et ses conséquences",
+      "introduction": [
+        "L’arrivée des navires européens ne se contente pas d’ajouter des acheteurs : elle modifie en profondeur l’équilibre entre l’intérieur et la côte."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Pourquoi les caravanes déclinent",
+          "contenu": [
+            "Le transport par **mer** coûte moins cher et transporte beaucoup plus de marchandises qu’une caravane de dromadaires. Une caravane met plusieurs semaines à traverser le désert, elle subit la soif, les pillards et les taxes à chaque étape. Un navire charge l’or ou les captifs au comptoir et les livre directement en Europe. Les marchands africains de la côte et les rois du littoral préfèrent donc de plus en plus vendre aux Européens. L’or du Ghana actuel, longtemps envoyé vers le nord, passe désormais par Elmina.",
+            "Un événement militaire aggrave le déclin : en **1591**, une armée marocaine armée de **fusils et de canons**, conduite par Djouder Pacha, bat l’armée du Songhaï à **Tondibi**, près de Gao. Les cavaliers de l’askia, sans armes à feu, sont vaincus. L’empire s’effondre, les villes du Niger sont pillées et les pistes deviennent peu sûres. Le commerce transsaharien ne disparaît pas, mais il perd son rôle dominant."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Une Afrique politiquement recomposée",
+          "contenu": [
+            "Les royaumes proches de l’Atlantique s’enrichissent : le **Cayor**, le **Bénin**, le **Kongo** vendent aux Européens et achètent des armes. Ils s’émancipent des anciens empires. C’est le cas en Sénégambie : en **1549**, à **Danki**, le Damel du Cayor Amari Ngoné Sobel Fall bat le Bourba Jolof et l’empire du **Jolof** éclate en plusieurs royaumes (Cayor, Baol, Walo, Sine, Saloum). Le centre de gravité se déplace du désert vers la côte.",
+            "Ce mouvement a un coût. Les rois deviennent dépendants des armes et des produits européens. Pour se les procurer, ils vendent des captifs, ce qui entretient les guerres et les razzias. Peu à peu, la traite des Africains devient la première activité des comptoirs. Au Sénégal, Gorée, Rufisque et plus tard Saint-Louis illustrent cette bascule : elles sont d’abord des postes de commerce, puis des ports où l’on embarque des captifs vers l’Amérique."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer une durée entre deux événements",
+              "enonce": "Combien d’années séparent la bataille de Danki (1549) de la bataille de Tondibi (1591) ?",
+              "etapes": [
+                "On soustrait les dates : $1591 - 1549 = 42$."
+              ],
+              "conclusion": "Quarante-deux ans séparent l’éclatement du Jolof de la chute du Songhaï : deux grands empires s’effondrent en moins d’un demi-siècle."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Définir et placer",
+      "enonce": "Définissez « comptoir » et citez trois comptoirs européens d’Afrique avec leur emplacement.",
+      "corrige_etapes": [
+        "Un comptoir est un établissement commercial fortifié installé sur une côte ou une île par une puissance étrangère.",
+        "Arguin se trouve au large de la Mauritanie, Elmina sur la côte de l’actuel Ghana, Gorée en face de Dakar.",
+        "Luanda (Angola) est un autre exemple, fondé par les Portugais en 1576."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Les produits échangés",
+      "enonce": "Classez en deux colonnes ce que l’Afrique vend aux Européens et ce qu’elle reçoit : or, fusils, ivoire, tissus, captifs, alcool, gomme arabique.",
+      "corrige_etapes": [
+        "L’Afrique vend l’or, l’ivoire, les captifs et la gomme arabique.",
+        "Elle reçoit des fusils, des tissus et de l’alcool, souvent de peu de valeur.",
+        "Le commerce est inégal : l’Afrique donne des hommes et des matières premières, l’Europe des objets fabriqués."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calcul de durée",
+      "enonce": "Combien d’années séparent l’arrivée des Portugais au Cap-Vert (1444) de la bataille de Tondibi (1591) ?",
+      "corrige_etapes": [
+        "On soustrait : $1591 - 1444 = 147$ ans.",
+        "Un siècle et demi environ sépare ces deux événements.",
+        "Pendant cette période, le commerce africain se réoriente vers l’Atlantique."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Pourquoi la mer l’emporte",
+      "enonce": "Expliquez en quelques lignes pourquoi le commerce par mer concurrence le commerce par le désert.",
+      "corrige_etapes": [
+        "Un navire transporte plus de marchandises qu’une caravane et pour moins cher.",
+        "La traversée du désert est longue, dangereuse et taxée à chaque étape.",
+        "Les rois du littoral préfèrent donc vendre directement aux Européens installés dans les comptoirs."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Tondibi, une victoire de la poudre",
+      "enonce": "Pourquoi l’armée marocaine bat-elle le Songhaï en 1591 alors qu’elle est moins nombreuse ?",
+      "corrige_etapes": [
+        "Elle dispose de fusils et de canons, que le Songhaï ne possède pas.",
+        "Les cavaliers de l’askia, armés de lances et de sabres, ne peuvent rien contre le feu.",
+        "La défaite montre le rôle décisif des armes à feu et prépare l’effondrement de l’empire songhaï."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Un siècle de bouleversements",
+      "enonce": "Sujet : montrez comment l’arrivée des Européens transforme l’Afrique au XVIe siècle.",
+      "corrige_etapes": [
+        "Introduction : au XVe siècle, les empires de l’intérieur vivent du commerce transsaharien ; les Portugais arrivent par mer dès 1444.",
+        "Première partie : installation de comptoirs (Arguin, Elmina, Luanda, plus tard Gorée) et échange d’or, d’ivoire, de gomme et de captifs contre de la pacotille et des armes.",
+        "Deuxième partie : déclin des caravanes, défaite du Songhaï à Tondibi en 1591, éclatement du Jolof en 1549, essor des royaumes côtiers comme le Cayor.",
+        "Conclusion : le centre de l’Afrique de l’Ouest se déplace du désert vers l’Atlantique, ce qui annonce la traite négrière."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "En quelle année les Portugais atteignent-ils le Cap-Vert ?",
+      "options": [
+        "1444",
+        "1591",
+        "1659",
+        "1848"
+      ],
+      "correctIndex": 0,
+      "explanation": "1444, près de l’actuelle Dakar."
+    },
+    {
+      "question": "Quel château portugais est bâti en 1482 sur la côte du Ghana ?",
+      "options": [
+        "Elmina",
+        "Tombouctou",
+        "Kansala",
+        "Hamdallaye"
+      ],
+      "correctIndex": 0,
+      "explanation": "Saint-Georges-de-la-Mine, ou Elmina."
+    },
+    {
+      "question": "Que transportent surtout les caravanes vers le sud ?",
+      "options": [
+        "Du sel et du cuivre",
+        "Du pétrole",
+        "Des bananes",
+        "Du coton industriel"
+      ],
+      "correctIndex": 0,
+      "explanation": "Du sel de Taghaza, du cuivre, des tissus."
+    },
+    {
+      "question": "Quelle bataille de 1591 provoque la chute du Songhaï ?",
+      "options": [
+        "Tondibi",
+        "Danki",
+        "Kansala",
+        "Fachoda"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tondibi, près de Gao."
+    },
+    {
+      "question": "Quelle bataille de 1549 marque l’éclatement de l’empire du Jolof ?",
+      "options": [
+        "Danki",
+        "Tondibi",
+        "Waterloo",
+        "Verdun"
+      ],
+      "correctIndex": 0,
+      "explanation": "Danki, en 1549."
+    },
+    {
+      "question": "Un comptoir est…",
+      "options": [
+        "Un poste de commerce fortifié sur une côte",
+        "Un village de pêcheurs",
+        "Une école",
+        "Un marché de quartier"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un établissement commercial fortifié."
+    },
+    {
+      "question": "Quelle arme donne l’avantage aux Marocains à Tondibi ?",
+      "options": [
+        "Le fusil et le canon",
+        "L’arc",
+        "La lance",
+        "Le bouclier"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les armes à feu."
+    },
+    {
+      "question": "Quel produit africain intéresse beaucoup les Européens pour l’industrie textile ?",
+      "options": [
+        "La gomme arabique",
+        "Le thé",
+        "Le blé",
+        "Le caoutchouc synthétique"
+      ],
+      "correctIndex": 0,
+      "explanation": "La gomme servait à fixer les teintures."
+    },
+    {
+      "question": "En quelle année les Hollandais prennent-ils Gorée ?",
+      "options": [
+        "1617",
+        "1444",
+        "1796",
+        "1960"
+      ],
+      "correctIndex": 0,
+      "explanation": "1617, en achetant l’île au Damel du Cayor."
+    },
+    {
+      "question": "Quel effet a la concurrence des navires sur les caravanes ?",
+      "options": [
+        "Elle fait décliner le commerce transsaharien",
+        "Elle le renforce",
+        "Elle l’interdit",
+        "Elle le déplace vers l’Asie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le commerce se déplace vers l’Atlantique."
+    },
+    {
+      "question": "Quel royaume proche de la côte s’enrichit avec les Européens ?",
+      "options": [
+        "Le Cayor",
+        "Le Songhaï",
+        "L’empire du Ghana",
+        "L’empire du Mali"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Cayor, le Bénin et le Kongo."
+    }
+  ],
+  "fiche_memo": [
+    "1444 : les Portugais atteignent le Cap-Vert ; Arguin fortifié vers 1448 ; Elmina en 1482.",
+    "Un comptoir est un poste de commerce fortifié sur une côte.",
+    "Le commerce par mer concurrence les caravanes : moins cher, plus de volume.",
+    "1549 : Danki, éclatement du Jolof ; 1591 : Tondibi, chute du Songhaï.",
+    "Les royaumes côtiers (Cayor, Bénin, Kongo) s’enrichissent et s’émancipent.",
+    "Les armes à feu et la demande de captifs préparent la traite négrière."
+  ],
+  "lexique": [
+    {
+      "terme": "Comptoir",
+      "definition": "Établissement commercial fortifié installé sur une côte par une puissance étrangère."
+    },
+    {
+      "terme": "Commerce transsaharien",
+      "definition": "Échanges par caravanes à travers le Sahara entre l’Afrique noire et le Maghreb."
+    },
+    {
+      "terme": "Caravelle",
+      "definition": "Navire portugais à voiles utilisé pour les grandes explorations."
+    },
+    {
+      "terme": "Pacotille",
+      "definition": "Marchandises de peu de valeur échangées contre de l’or ou des captifs."
+    },
+    {
+      "terme": "Songhaï",
+      "definition": "Empire de la boucle du Niger, vaincu à Tondibi en 1591."
+    },
+    {
+      "terme": "Gomme arabique",
+      "definition": "Résine de l’acacia, exportée pour fixer les teintures textiles."
+    },
+    {
+      "terme": "Askia",
+      "definition": "Titre des souverains de l’empire songhaï."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Date",
+      "front": "Que se passe-t-il en 1444 ?",
+      "back": "Les Portugais atteignent le Cap-Vert."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un comptoir ?",
+      "back": "Un poste de commerce fortifié sur une côte."
+    },
+    {
+      "tag": "Date",
+      "front": "Que se passe-t-il en 1591 ?",
+      "back": "Bataille de Tondibi : chute du Songhaï."
+    },
+    {
+      "tag": "Date",
+      "front": "Que se passe-t-il en 1549 ?",
+      "back": "Bataille de Danki : éclatement du Jolof."
+    },
+    {
+      "tag": "Cause",
+      "front": "Pourquoi les caravanes déclinent-elles ?",
+      "back": "La mer est moins chère et plus rapide."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment analyser un document sur un comptoir ?",
+      "back": "Nature, lieu, produits et acteurs, conclusion."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : L’Afrique, l’Asie et le Nouveau Monde au XVIe siècle",
+  "resume_court": "Comprendre comment l’arrivée des Européens sur les côtes africaines déplace les échanges du Sahara vers l’Atlantique, affaiblit les anciens empires de l’intérieur et recompose la carte politique de l’Afrique.",
+  "schemas": [
+    {
+      "id": "4e-hist-01-bascule",
+      "titre": "Du Sahara à l’Atlantique",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de l’Afrique au XVIe siècle : les routes transsahariennes déclinent tandis que les comptoirs européens attirent le commerce vers la côte atlantique\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le commerce africain bascule vers l’Atlantique</text>\n  <rect x=\"20\" y=\"40\" width=\"300\" height=\"130\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"170\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Avant : routes du Sahara</text><text x=\"170\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Caravanes de dromadaires</text><text x=\"170\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Or, sel, cuivre, esclaves, livres</text><text x=\"170\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Villes : Tombouctou, Gao, Djenné</text><text x=\"170\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Empire du Songhaï (jusqu’en 1591)</text>\n  <line x1=\"325\" y1=\"105\" x2=\"381\" y2=\"105\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"381,97 395,105 381,113\" fill=\"#0F172A\"/>\n  <rect x=\"400\" y=\"40\" width=\"300\" height=\"130\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"550\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Après : routes de l’océan</text><text x=\"550\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Navires européens, comptoirs côtiers</text><text x=\"550\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Arguin, Gorée, Elmina, Luanda</text><text x=\"550\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Or, ivoire, gomme, poivre, captifs</text><text x=\"550\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Cayor, Bénin, Kongo : royaumes côtiers</text>\n  <rect x=\"20\" y=\"190\" width=\"680\" height=\"95\" rx=\"10\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Trois dates repères</text>\n  <text x=\"360\" y=\"234\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">1444-1448 : les Portugais atteignent le Cap-Vert et fortifient Arguin</text><text x=\"360\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">1549 : bataille de Danki, éclatement de l’empire du Jolof</text><text x=\"360\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">1591 : bataille de Tondibi, chute du Songhaï</text>\n  <text x=\"360\" y=\"312\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Comparaison : Gorée, en face de Dakar, devient plus tard l’un de ces comptoirs</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Avant : le commerce passe par les caravanes et les grandes villes du Soudan."
+        },
+        {
+          "num": 2,
+          "label": "Après : les comptoirs côtiers attirent l’or, l’ivoire, la gomme et les captifs."
+        },
+        {
+          "num": 3,
+          "label": "Trois repères : Cap-Vert et Arguin (XVe siècle), Danki (1549), Tondibi (1591)."
+        }
+      ]
+    }
+  ]
+}

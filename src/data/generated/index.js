@@ -71948,6 +71948,5813 @@ export const GENERATED_CHAPTERS_RAW = [
     ]
   },
   {
+    "id": "4eme-hist-01-afrique-xvie",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 1,
+    "titre_chapitre": "L’Afrique au XVIe siècle : arrivée des Européens, déclin du commerce transsaharien",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Expliquer pourquoi et comment les Européens s’installent sur les côtes africaines.",
+      "Décrire le commerce transsaharien et les causes de son déclin.",
+      "Situer les repères de 1549 (Danki) et de 1591 (Tondibi).",
+      "Montrer la réorganisation politique des royaumes africains au XVIe siècle."
+    ],
+    "prerequis": [
+      "Les grands empires du Soudan : Ghana, Mali, Songhaï (classe de 5ème).",
+      "Lire une frise chronologique et une carte historique.",
+      "Notions de commerce, de caravane et de comptoir."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel animal sert principalement à traverser le Sahara en caravane ?",
+        "options": [
+          "Le dromadaire",
+          "Le cheval",
+          "Le bœuf",
+          "L’âne seulement"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le dromadaire résiste à la soif et porte de lourdes charges."
+      },
+      {
+        "question": "Que signifie le mot « comptoir » ?",
+        "options": [
+          "Un établissement commercial fortifié sur une côte",
+          "Un champ de mil",
+          "Une école coranique",
+          "Un navire de guerre"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un comptoir est un poste de commerce installé à l’étranger."
+      },
+      {
+        "question": "Quelle île, face à Dakar, deviendra un grand comptoir européen ?",
+        "options": [
+          "Gorée",
+          "Ngor seulement",
+          "Carabane",
+          "Fadiouth"
+        ],
+        "correctIndex": 0,
+        "explanation": "Gorée est située à environ 3 km de Dakar."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "L’Afrique avant l’arrivée des Européens",
+        "introduction": [
+          "Au début du XVe siècle, l’Afrique de l’Ouest est organisée autour de grands empires de l’intérieur. Leur richesse repose sur un commerce ancien à travers le désert. Comprendre ce monde est nécessaire pour mesurer ce qui change au XVIe siècle."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Le commerce transsaharien",
+            "contenu": [
+              "Depuis des siècles, des **caravanes de dromadaires** relient l’Afrique noire au Maghreb à travers le **Sahara**. Du sud vers le nord, elles transportent de l’**or** extrait au Bambouk, au Bouré et plus tard chez les Akans, de l’ivoire, de la gomme, des peaux et des captifs. Du nord vers le sud, elles apportent du **sel** de Taghaza, du cuivre, des tissus, des chevaux, des armes et des livres. Les villes étapes (Tombouctou, Gao, Djenné, Oualata) deviennent riches et savantes : elles abritent des marchés, des mosquées et des écoles.",
+              "Ce commerce a fait la puissance des empires du **Ghana**, du **Mali** puis du **Songhaï**. Les souverains prélèvent des taxes sur les marchandises qui passent, protègent les pistes et entretiennent des armées de cavaliers. Au XVIe siècle, l’askia Mohammed (1493-1528) gouverne le Songhaï, le plus vaste empire d’Afrique de l’Ouest, de la vallée du Sénégal jusqu’à l’actuel Niger. Au Sénégal actuel, le Tékrour et le Jolof ont eux aussi tiré profit de ces échanges."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les États de la côte et de la forêt",
+            "contenu": [
+              "Plus près de l’océan, d’autres royaumes existent déjà : le **Jolof** (qui domine alors une grande partie de la Sénégambie), le **royaume du Kongo** en Afrique centrale, le **royaume du Bénin** et les cités yoruba dans le golfe de Guinée. Leurs rois contrôlent des armées, des artisans (bronziers, forgerons, tisserands) et des marchés actifs. Ces États commercent entre eux par les fleuves et les pistes, mais le contact avec l’océan Atlantique reste faible : aucun navire africain ne traverse l’océan, et l’essentiel du commerce se fait vers l’intérieur du continent."
+            ],
+            "attention": "Méthode et pièges fréquents : ne dites pas que l’Afrique était « isolée » avant les Européens. Elle commerçait déjà avec le monde arabe, la Méditerranée et l’océan Indien. Ce qui change au XVIe siècle, c’est la direction du commerce (vers l’Atlantique) et la présence de nouveaux acteurs armés. Ne confondez pas non plus les dates : Danki (1549) concerne le Jolof, Tondibi (1591) concerne le Songhaï.",
+            "tableau": {
+              "titre": "Quelques États africains vers 1500",
+              "headers": [
+                "État",
+                "Région",
+                "Ressources et activités",
+                "Position"
+              ],
+              "rows": [
+                [
+                  "Songhaï",
+                  "Boucle du Niger",
+                  "Or, sel, commerce, érudition",
+                  "Empire de l’intérieur"
+                ],
+                [
+                  "Jolof",
+                  "Sénégambie",
+                  "Agriculture, chevaux, commerce",
+                  "Empire en recul au XVIe siècle"
+                ],
+                [
+                  "Kongo",
+                  "Bas-Congo",
+                  "Cuivre, ivoire, tissus de raphia",
+                  "Royaume proche de la côte"
+                ],
+                [
+                  "Bénin",
+                  "Golfe de Guinée",
+                  "Bronze, ivoire, poivre",
+                  "Royaume proche de la côte"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "L’installation des Européens sur les côtes",
+        "introduction": [
+          "Au XVe siècle, les Portugais cherchent une route maritime vers l’Inde et les richesses de l’Afrique. Leurs navires longent la côte atlantique et s’installent peu à peu."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Les comptoirs portugais puis européens",
+            "contenu": [
+              "Les **Portugais** sont les premiers. Ils atteignent le **Cap-Vert**, l’extrémité occidentale de l’Afrique près de l’actuelle Dakar, en **1444**, et fortifient l’île d’**Arguin**, au large de la Mauritanie, vers 1448. En 1482 ils bâtissent le château de **Saint-Georges-de-la-Mine (Elmina)**, sur la côte de l’actuel Ghana, pour acheter l’or directement. Ils s’installent ensuite en Angola (Luanda, 1576), au Congo et au Mozambique. Leurs navires, les **caravelles**, munis de voiles et de boussoles, naviguent bien plus loin que les anciennes pirogues de cabotage.",
+              "Au XVIIe siècle, **Hollandais, Anglais, Français** et Danois les rejoignent. Les Hollandais prennent **Gorée** en 1617 en la faisant acheter au Damel du Cayor ; les Français fondent Saint-Louis en 1659. Un **comptoir** est un établissement fortifié, souvent installé sur une île ou une pointe côtière, où l’on stocke les marchandises et les captifs avant le départ des navires. Les rois africains autorisent ces installations moyennant des cadeaux et des taxes, car ils veulent tirer profit du commerce avec les étrangers."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Ce que vendent et achètent les Européens",
+            "contenu": [
+              "Les Européens recherchent d’abord l’**or**, l’**ivoire**, le **poivre** de Guinée (la malaguette), la **gomme arabique** et les peaux. Très vite, ils achètent aussi des **captifs**, surtout à partir du XVIe siècle quand les plantations d’Amérique manquent de main-d’œuvre. En échange, ils offrent de la **pacotille** (verroterie, miroirs), des tissus, du fer en barres, de l’alcool, des chevaux et, de plus en plus, des **armes à feu**. Ce commerce est inégal : l’Afrique livre des hommes et des matières premières, l’Europe fournit des objets fabriqués souvent peu coûteux."
+            ],
+            "methode": {
+              "titre": "Analyser un document sur un comptoir",
+              "etapes": [
+                "Identifier la nature du document (carte, gravure, récit de voyage) et sa date.",
+                "Repérer le lieu : côte, île, fleuve.",
+                "Relever les produits cités et les acteurs (Européens, rois africains, intermédiaires).",
+                "Conclure sur la place du comptoir dans le commerce atlantique."
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "4e-hist-01-bascule"
+        ]
+      },
+      {
+        "titre": "Le déclin du commerce transsaharien et ses conséquences",
+        "introduction": [
+          "L’arrivée des navires européens ne se contente pas d’ajouter des acheteurs : elle modifie en profondeur l’équilibre entre l’intérieur et la côte."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Pourquoi les caravanes déclinent",
+            "contenu": [
+              "Le transport par **mer** coûte moins cher et transporte beaucoup plus de marchandises qu’une caravane de dromadaires. Une caravane met plusieurs semaines à traverser le désert, elle subit la soif, les pillards et les taxes à chaque étape. Un navire charge l’or ou les captifs au comptoir et les livre directement en Europe. Les marchands africains de la côte et les rois du littoral préfèrent donc de plus en plus vendre aux Européens. L’or du Ghana actuel, longtemps envoyé vers le nord, passe désormais par Elmina.",
+              "Un événement militaire aggrave le déclin : en **1591**, une armée marocaine armée de **fusils et de canons**, conduite par Djouder Pacha, bat l’armée du Songhaï à **Tondibi**, près de Gao. Les cavaliers de l’askia, sans armes à feu, sont vaincus. L’empire s’effondre, les villes du Niger sont pillées et les pistes deviennent peu sûres. Le commerce transsaharien ne disparaît pas, mais il perd son rôle dominant."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Une Afrique politiquement recomposée",
+            "contenu": [
+              "Les royaumes proches de l’Atlantique s’enrichissent : le **Cayor**, le **Bénin**, le **Kongo** vendent aux Européens et achètent des armes. Ils s’émancipent des anciens empires. C’est le cas en Sénégambie : en **1549**, à **Danki**, le Damel du Cayor Amari Ngoné Sobel Fall bat le Bourba Jolof et l’empire du **Jolof** éclate en plusieurs royaumes (Cayor, Baol, Walo, Sine, Saloum). Le centre de gravité se déplace du désert vers la côte.",
+              "Ce mouvement a un coût. Les rois deviennent dépendants des armes et des produits européens. Pour se les procurer, ils vendent des captifs, ce qui entretient les guerres et les razzias. Peu à peu, la traite des Africains devient la première activité des comptoirs. Au Sénégal, Gorée, Rufisque et plus tard Saint-Louis illustrent cette bascule : elles sont d’abord des postes de commerce, puis des ports où l’on embarque des captifs vers l’Amérique."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer une durée entre deux événements",
+                "enonce": "Combien d’années séparent la bataille de Danki (1549) de la bataille de Tondibi (1591) ?",
+                "etapes": [
+                  "On soustrait les dates : $1591 - 1549 = 42$."
+                ],
+                "conclusion": "Quarante-deux ans séparent l’éclatement du Jolof de la chute du Songhaï : deux grands empires s’effondrent en moins d’un demi-siècle."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Définir et placer",
+        "enonce": "Définissez « comptoir » et citez trois comptoirs européens d’Afrique avec leur emplacement.",
+        "corrige_etapes": [
+          "Un comptoir est un établissement commercial fortifié installé sur une côte ou une île par une puissance étrangère.",
+          "Arguin se trouve au large de la Mauritanie, Elmina sur la côte de l’actuel Ghana, Gorée en face de Dakar.",
+          "Luanda (Angola) est un autre exemple, fondé par les Portugais en 1576."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Les produits échangés",
+        "enonce": "Classez en deux colonnes ce que l’Afrique vend aux Européens et ce qu’elle reçoit : or, fusils, ivoire, tissus, captifs, alcool, gomme arabique.",
+        "corrige_etapes": [
+          "L’Afrique vend l’or, l’ivoire, les captifs et la gomme arabique.",
+          "Elle reçoit des fusils, des tissus et de l’alcool, souvent de peu de valeur.",
+          "Le commerce est inégal : l’Afrique donne des hommes et des matières premières, l’Europe des objets fabriqués."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calcul de durée",
+        "enonce": "Combien d’années séparent l’arrivée des Portugais au Cap-Vert (1444) de la bataille de Tondibi (1591) ?",
+        "corrige_etapes": [
+          "On soustrait : $1591 - 1444 = 147$ ans.",
+          "Un siècle et demi environ sépare ces deux événements.",
+          "Pendant cette période, le commerce africain se réoriente vers l’Atlantique."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Pourquoi la mer l’emporte",
+        "enonce": "Expliquez en quelques lignes pourquoi le commerce par mer concurrence le commerce par le désert.",
+        "corrige_etapes": [
+          "Un navire transporte plus de marchandises qu’une caravane et pour moins cher.",
+          "La traversée du désert est longue, dangereuse et taxée à chaque étape.",
+          "Les rois du littoral préfèrent donc vendre directement aux Européens installés dans les comptoirs."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Tondibi, une victoire de la poudre",
+        "enonce": "Pourquoi l’armée marocaine bat-elle le Songhaï en 1591 alors qu’elle est moins nombreuse ?",
+        "corrige_etapes": [
+          "Elle dispose de fusils et de canons, que le Songhaï ne possède pas.",
+          "Les cavaliers de l’askia, armés de lances et de sabres, ne peuvent rien contre le feu.",
+          "La défaite montre le rôle décisif des armes à feu et prépare l’effondrement de l’empire songhaï."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Un siècle de bouleversements",
+        "enonce": "Sujet : montrez comment l’arrivée des Européens transforme l’Afrique au XVIe siècle.",
+        "corrige_etapes": [
+          "Introduction : au XVe siècle, les empires de l’intérieur vivent du commerce transsaharien ; les Portugais arrivent par mer dès 1444.",
+          "Première partie : installation de comptoirs (Arguin, Elmina, Luanda, plus tard Gorée) et échange d’or, d’ivoire, de gomme et de captifs contre de la pacotille et des armes.",
+          "Deuxième partie : déclin des caravanes, défaite du Songhaï à Tondibi en 1591, éclatement du Jolof en 1549, essor des royaumes côtiers comme le Cayor.",
+          "Conclusion : le centre de l’Afrique de l’Ouest se déplace du désert vers l’Atlantique, ce qui annonce la traite négrière."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "En quelle année les Portugais atteignent-ils le Cap-Vert ?",
+        "options": [
+          "1444",
+          "1591",
+          "1659",
+          "1848"
+        ],
+        "correctIndex": 0,
+        "explanation": "1444, près de l’actuelle Dakar."
+      },
+      {
+        "question": "Quel château portugais est bâti en 1482 sur la côte du Ghana ?",
+        "options": [
+          "Elmina",
+          "Tombouctou",
+          "Kansala",
+          "Hamdallaye"
+        ],
+        "correctIndex": 0,
+        "explanation": "Saint-Georges-de-la-Mine, ou Elmina."
+      },
+      {
+        "question": "Que transportent surtout les caravanes vers le sud ?",
+        "options": [
+          "Du sel et du cuivre",
+          "Du pétrole",
+          "Des bananes",
+          "Du coton industriel"
+        ],
+        "correctIndex": 0,
+        "explanation": "Du sel de Taghaza, du cuivre, des tissus."
+      },
+      {
+        "question": "Quelle bataille de 1591 provoque la chute du Songhaï ?",
+        "options": [
+          "Tondibi",
+          "Danki",
+          "Kansala",
+          "Fachoda"
+        ],
+        "correctIndex": 0,
+        "explanation": "Tondibi, près de Gao."
+      },
+      {
+        "question": "Quelle bataille de 1549 marque l’éclatement de l’empire du Jolof ?",
+        "options": [
+          "Danki",
+          "Tondibi",
+          "Waterloo",
+          "Verdun"
+        ],
+        "correctIndex": 0,
+        "explanation": "Danki, en 1549."
+      },
+      {
+        "question": "Un comptoir est…",
+        "options": [
+          "Un poste de commerce fortifié sur une côte",
+          "Un village de pêcheurs",
+          "Une école",
+          "Un marché de quartier"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un établissement commercial fortifié."
+      },
+      {
+        "question": "Quelle arme donne l’avantage aux Marocains à Tondibi ?",
+        "options": [
+          "Le fusil et le canon",
+          "L’arc",
+          "La lance",
+          "Le bouclier"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les armes à feu."
+      },
+      {
+        "question": "Quel produit africain intéresse beaucoup les Européens pour l’industrie textile ?",
+        "options": [
+          "La gomme arabique",
+          "Le thé",
+          "Le blé",
+          "Le caoutchouc synthétique"
+        ],
+        "correctIndex": 0,
+        "explanation": "La gomme servait à fixer les teintures."
+      },
+      {
+        "question": "En quelle année les Hollandais prennent-ils Gorée ?",
+        "options": [
+          "1617",
+          "1444",
+          "1796",
+          "1960"
+        ],
+        "correctIndex": 0,
+        "explanation": "1617, en achetant l’île au Damel du Cayor."
+      },
+      {
+        "question": "Quel effet a la concurrence des navires sur les caravanes ?",
+        "options": [
+          "Elle fait décliner le commerce transsaharien",
+          "Elle le renforce",
+          "Elle l’interdit",
+          "Elle le déplace vers l’Asie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le commerce se déplace vers l’Atlantique."
+      },
+      {
+        "question": "Quel royaume proche de la côte s’enrichit avec les Européens ?",
+        "options": [
+          "Le Cayor",
+          "Le Songhaï",
+          "L’empire du Ghana",
+          "L’empire du Mali"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le Cayor, le Bénin et le Kongo."
+      }
+    ],
+    "fiche_memo": [
+      "1444 : les Portugais atteignent le Cap-Vert ; Arguin fortifié vers 1448 ; Elmina en 1482.",
+      "Un comptoir est un poste de commerce fortifié sur une côte.",
+      "Le commerce par mer concurrence les caravanes : moins cher, plus de volume.",
+      "1549 : Danki, éclatement du Jolof ; 1591 : Tondibi, chute du Songhaï.",
+      "Les royaumes côtiers (Cayor, Bénin, Kongo) s’enrichissent et s’émancipent.",
+      "Les armes à feu et la demande de captifs préparent la traite négrière."
+    ],
+    "lexique": [
+      {
+        "terme": "Comptoir",
+        "definition": "Établissement commercial fortifié installé sur une côte par une puissance étrangère."
+      },
+      {
+        "terme": "Commerce transsaharien",
+        "definition": "Échanges par caravanes à travers le Sahara entre l’Afrique noire et le Maghreb."
+      },
+      {
+        "terme": "Caravelle",
+        "definition": "Navire portugais à voiles utilisé pour les grandes explorations."
+      },
+      {
+        "terme": "Pacotille",
+        "definition": "Marchandises de peu de valeur échangées contre de l’or ou des captifs."
+      },
+      {
+        "terme": "Songhaï",
+        "definition": "Empire de la boucle du Niger, vaincu à Tondibi en 1591."
+      },
+      {
+        "terme": "Gomme arabique",
+        "definition": "Résine de l’acacia, exportée pour fixer les teintures textiles."
+      },
+      {
+        "terme": "Askia",
+        "definition": "Titre des souverains de l’empire songhaï."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Date",
+        "front": "Que se passe-t-il en 1444 ?",
+        "back": "Les Portugais atteignent le Cap-Vert."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un comptoir ?",
+        "back": "Un poste de commerce fortifié sur une côte."
+      },
+      {
+        "tag": "Date",
+        "front": "Que se passe-t-il en 1591 ?",
+        "back": "Bataille de Tondibi : chute du Songhaï."
+      },
+      {
+        "tag": "Date",
+        "front": "Que se passe-t-il en 1549 ?",
+        "back": "Bataille de Danki : éclatement du Jolof."
+      },
+      {
+        "tag": "Cause",
+        "front": "Pourquoi les caravanes déclinent-elles ?",
+        "back": "La mer est moins chère et plus rapide."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment analyser un document sur un comptoir ?",
+        "back": "Nature, lieu, produits et acteurs, conclusion."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : L’Afrique, l’Asie et le Nouveau Monde au XVIe siècle",
+    "resume_court": "Comprendre comment l’arrivée des Européens sur les côtes africaines déplace les échanges du Sahara vers l’Atlantique, affaiblit les anciens empires de l’intérieur et recompose la carte politique de l’Afrique.",
+    "schemas": [
+      {
+        "id": "4e-hist-01-bascule",
+        "titre": "Du Sahara à l’Atlantique",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de l’Afrique au XVIe siècle : les routes transsahariennes déclinent tandis que les comptoirs européens attirent le commerce vers la côte atlantique\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le commerce africain bascule vers l’Atlantique</text>\n  <rect x=\"20\" y=\"40\" width=\"300\" height=\"130\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"170\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Avant : routes du Sahara</text><text x=\"170\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Caravanes de dromadaires</text><text x=\"170\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Or, sel, cuivre, esclaves, livres</text><text x=\"170\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Villes : Tombouctou, Gao, Djenné</text><text x=\"170\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Empire du Songhaï (jusqu’en 1591)</text>\n  <line x1=\"325\" y1=\"105\" x2=\"381\" y2=\"105\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"381,97 395,105 381,113\" fill=\"#0F172A\"/>\n  <rect x=\"400\" y=\"40\" width=\"300\" height=\"130\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"550\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Après : routes de l’océan</text><text x=\"550\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Navires européens, comptoirs côtiers</text><text x=\"550\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Arguin, Gorée, Elmina, Luanda</text><text x=\"550\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Or, ivoire, gomme, poivre, captifs</text><text x=\"550\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Cayor, Bénin, Kongo : royaumes côtiers</text>\n  <rect x=\"20\" y=\"190\" width=\"680\" height=\"95\" rx=\"10\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Trois dates repères</text>\n  <text x=\"360\" y=\"234\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">1444-1448 : les Portugais atteignent le Cap-Vert et fortifient Arguin</text><text x=\"360\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">1549 : bataille de Danki, éclatement de l’empire du Jolof</text><text x=\"360\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">1591 : bataille de Tondibi, chute du Songhaï</text>\n  <text x=\"360\" y=\"312\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Comparaison : Gorée, en face de Dakar, devient plus tard l’un de ces comptoirs</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Avant : le commerce passe par les caravanes et les grandes villes du Soudan."
+          },
+          {
+            "num": 2,
+            "label": "Après : les comptoirs côtiers attirent l’or, l’ivoire, la gomme et les captifs."
+          },
+          {
+            "num": 3,
+            "label": "Trois repères : Cap-Vert et Arguin (XVe siècle), Danki (1549), Tondibi (1591)."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-hist-02-asie-nouveau-monde-xvie",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 2,
+    "titre_chapitre": "L’Asie et le Nouveau Monde au XVIe siècle : arrivée des Européens, implantation, organisation",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Décrire la conquête et l’organisation de l’Amérique espagnole et portugaise.",
+      "Expliquer le choc démographique subi par les Amérindiens.",
+      "Décrire l’implantation européenne en Asie par les comptoirs.",
+      "Comparer les deux modèles et en tirer les conséquences pour l’Afrique."
+    ],
+    "prerequis": [
+      "Les comptoirs et la route maritime des Portugais (chapitre 1).",
+      "Lire une carte du monde au XVIe siècle.",
+      "Notions de colonie, de conquête et de tribut."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Qui atteint l’Amérique en 1492 ?",
+        "options": [
+          "Christophe Colomb",
+          "Vasco de Gama",
+          "Magellan",
+          "Cortés"
+        ],
+        "correctIndex": 0,
+        "explanation": "Colomb arrive aux Antilles en 1492 au service de l’Espagne."
+      },
+      {
+        "question": "Quel produit est recherché en Asie par les Européens ?",
+        "options": [
+          "Les épices",
+          "Le pétrole",
+          "Le blé",
+          "Le cacao"
+        ],
+        "correctIndex": 0,
+        "explanation": "Poivre, cannelle, clou de girofle, muscade."
+      },
+      {
+        "question": "Quelle île de Dakar rappelle un comptoir européen ?",
+        "options": [
+          "Gorée",
+          "Ngor seulement",
+          "Carabane",
+          "Bétenty"
+        ],
+        "correctIndex": 0,
+        "explanation": "Gorée, face à Dakar."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "La conquête de l’Amérique",
+        "introduction": [
+          "En 1492, Christophe Colomb atteint les Antilles. En quelques décennies, l’Espagne et le Portugal prennent possession d’un continent entier et y installent un système colonial qui change le monde."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Cortés, Pizarro et le partage du monde",
+            "contenu": [
+              "En 1519, le conquistador espagnol **Hernán Cortés** débarque au Mexique avec quelques centaines d’hommes. Aidé par des peuples ennemis des Aztèques, par ses chevaux, ses armes à feu et une épidémie de variole, il prend **Tenochtitlan** en **1521**. Dix ans plus tard, **Francisco Pizarro** s’empare de l’empire inca : il capture l’empereur Atahualpa à **Cajamarca** (1532) puis le fait exécuter en 1533. Ces deux empires, riches en or et en argent, tombent donc très vite, car ils sont affaiblis par des guerres civiles et par les maladies.",
+              "Pour éviter la guerre entre eux, l’Espagne et le Portugal se partagent le monde par le **traité de Tordesillas** (**1494**) : une ligne tracée dans l’Atlantique donne à l’Espagne les terres situées à l’ouest et au Portugal celles de l’est. Le Portugal reçoit ainsi le **Brésil**, atteint par Cabral en 1500, et l’Afrique côtière. Les autres puissances (Angleterre, France, Hollande) contesteront ce partage dès le XVIIe siècle."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Organisation de l’empire colonial",
+            "contenu": [
+              "L’Espagne divise ses possessions en deux grandes **vice-royautés** : la **Nouvelle-Espagne** (Mexique, 1535) et le **Pérou** (1542). Un **vice-roi** y représente le roi, assisté de juges et de gouverneurs. Les colons reçoivent des **encomiendas** : on leur confie des villages amérindiens, qui doivent travailler et payer un tribut en échange d’une protection et d’une éducation religieuse, mais qui sont en pratique soumis à un travail forcé. Les mines d’argent de **Potosí** (Bolivie actuelle), découvertes en 1545, fournissent à l’Espagne des quantités énormes de métal précieux.",
+              "Le **Brésil** portugais s’organise autour de **plantations de canne à sucre** installées sur la côte nord-est. Ces domaines, appelés engenhos, demandent une main-d’œuvre nombreuse et résistante. Les Portugais utilisent d’abord les Amérindiens, puis, très vite, des **captifs africains** achetés dans leurs comptoirs. Les premiers Africains arrivent au Brésil dès les années 1530. Les terres, l’or et le sucre font de l’Amérique un pilier de la richesse européenne."
+            ],
+            "attention": "Méthode et pièges fréquents : ne dites pas que les Européens ont « découvert » un continent vide. Des millions d’Amérindiens y vivaient, avec des États organisés. Évitez aussi de réduire la conquête aux armes : les maladies et les alliances avec les peuples dominés ont joué un rôle décisif. Enfin, n’oubliez pas la date de Tordesillas (1494), antérieure à la conquête du Mexique (1521).",
+            "tableau": {
+              "titre": "L’Amérique coloniale au XVIe siècle",
+              "headers": [
+                "Puissance",
+                "Territoire",
+                "Ressource principale",
+                "Main-d’œuvre"
+              ],
+              "rows": [
+                [
+                  "Espagne",
+                  "Nouvelle-Espagne, Pérou",
+                  "Argent (Potosí), or",
+                  "Amérindiens (encomienda), mines"
+                ],
+                [
+                  "Portugal",
+                  "Brésil",
+                  "Sucre de canne, bois",
+                  "Amérindiens puis captifs africains"
+                ],
+                [
+                  "Autres puissances",
+                  "Antilles, Amérique du Nord (plus tard)",
+                  "Sucre, tabac, fourrures",
+                  "Engagés puis captifs africains"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "4e-hist-02-deux-modeles"
+        ]
+      },
+      {
+        "titre": "Le choc démographique amérindien",
+        "introduction": [
+          "La conquête provoque l’une des plus grandes catastrophes démographiques de l’histoire, qui explique en partie le recours massif aux captifs africains."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Maladies, guerres et travail forcé",
+            "contenu": [
+              "Les Amérindiens ne connaissent pas les maladies venues d’Europe : **variole**, **rougeole**, **grippe**. Ces épidémies tuent des millions de personnes en quelques décennies. À cela s’ajoutent les massacres de la conquête, la destruction des villages, la faim provoquée par la perte des terres et surtout l’épuisement par le **travail forcé** dans les mines et les champs. Selon les estimations des historiens, la population du Mexique central a diminué de façon vertigineuse au XVIe siècle, parfois de plus de 80 %.",
+              "Certains hommes d’Église, comme le dominicain **Bartolomé de Las Casas**, dénoncent ces violences devant le roi d’Espagne. Des lois protectrices sont votées en 1542, mais elles sont mal appliquées, car les colons ont besoin de bras. Les autorités cherchent alors une autre main-d’œuvre, jugée plus résistante aux maladies tropicales : ils se tournent vers l’Afrique. C’est le point de départ de la **traite négrière** étudiée au chapitre 4."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer une baisse en pourcentage",
+                "enonce": "Une région compte 1 000 000 d’habitants au début du siècle et 150 000 à la fin. Quel est le pourcentage de baisse ?",
+                "etapes": [
+                  "La baisse est $1\\,000\\,000 - 150\\,000 = 850\\,000$.",
+                  "Le pourcentage est $\\dfrac{850\\,000}{1\\,000\\,000} = 0{,}85$, soit 85 %."
+                ],
+                "conclusion": "La population a baissé de 85 % : c’est l’ordre de grandeur du choc subi par certaines régions."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "L’Asie : des comptoirs face à de puissants empires",
+        "introduction": [
+          "Les Européens veulent aussi atteindre l’Asie, source d’épices, de soie et de porcelaine. Mais ils y rencontrent des États beaucoup plus puissants que ceux d’Amérique."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "La route des Indes et les comptoirs",
+            "contenu": [
+              "En **1498**, le Portugais **Vasco de Gama** contourne l’Afrique et atteint **Calicut**, en Inde. Les Portugais fondent ensuite **Goa** (1510), **Malacca** (1511) et obtiennent **Macao** en Chine (vers 1557). Leur but est de contrôler les routes de l’océan Indien et le commerce des **épices** (poivre, cannelle, clou de girofle, noix muscade) plutôt que de conquérir des territoires. Leurs navires armés de canons dominent la mer, et ils obligent les marchands locaux à acheter des permis de navigation.",
+              "Au XVIIe siècle, les **Hollandais**, avec la **Compagnie des Indes orientales** (1602), les chassent de nombreux postes et fondent Batavia (1619) dans l’actuelle Indonésie. Anglais et Français créent aussi leurs compagnies. Comme sur la côte africaine, les comptoirs d’Asie sont des îles ou des pointes fortifiées, où l’on stocke les marchandises avant leur départ vers l’Europe. L’île de Gorée, à quelques kilomètres de Dakar, fonctionnera sur le même principe."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Des empires trop puissants pour être conquis",
+            "contenu": [
+              "En Asie, les Européens font face à des États solides : la **Chine des Ming**, dirigée par un empereur et une administration très organisée ; l’**Empire moghol** en Inde, fondé par Babur en 1526 et consolidé par Akbar ; le **Japon**, que les Portugais atteignent en 1543 et qui contrôle étroitement les étrangers. Ces empires sont très peuplés, disposent de grandes armées, de ports contrôlés et de marchands expérimentés. Les Européens ne peuvent que négocier des places côtières, payer des taxes ou accepter des règles strictes.",
+              "Cette différence explique le contraste entre les continents. En Amérique, des États plus petits, touchés par les maladies, sont rapidement conquis. En Asie, le rapport de force est équilibré, donc le commerce domine. En Afrique, les royaumes sont puissants et connaissent bien leur terrain, tandis que la fièvre et le paludisme limitent l’avancée des Européens : ils restent aussi dans des comptoirs côtiers jusqu’au XIXe siècle, mais y achètent massivement des captifs."
+            ],
+            "methode": {
+              "titre": "Comparer deux situations historiques",
+              "etapes": [
+                "Choisir les critères de comparaison (acteurs, moyens, but, résultat).",
+                "Décrire chaque situation avec des faits et des dates.",
+                "Relever ressemblances et différences.",
+                "Conclure en expliquant la cause principale de la différence."
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Dates à retenir",
+        "enonce": "Associez chaque événement à sa date : traité de Tordesillas ; prise de Tenochtitlan ; arrivée de Vasco de Gama à Calicut ; capture d’Atahualpa.",
+        "corrige_etapes": [
+          "Traité de Tordesillas : 1494.",
+          "Arrivée de Vasco de Gama à Calicut : 1498 ; prise de Tenochtitlan par Cortés : 1521.",
+          "Capture d’Atahualpa à Cajamarca : 1532, exécution en 1533."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Vocabulaire colonial",
+        "enonce": "Définissez : vice-royauté, encomienda, comptoir.",
+        "corrige_etapes": [
+          "Une vice-royauté est une grande province coloniale gouvernée par un vice-roi qui représente le roi.",
+          "Une encomienda est un groupe d’Amérindiens confié à un colon qui les fait travailler contre une prétendue protection.",
+          "Un comptoir est un poste de commerce fortifié installé sur une côte, comme Goa en Inde ou Gorée au Sénégal."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calcul de baisse",
+        "enonce": "Une population passe de 2 000 000 à 400 000 habitants. Calculez le pourcentage de baisse.",
+        "corrige_etapes": [
+          "La baisse est $2\\,000\\,000 - 400\\,000 = 1\\,600\\,000$.",
+          "Le pourcentage est $\\dfrac{1\\,600\\,000}{2\\,000\\,000} = 0{,}8$, soit 80 %.",
+          "Ce chiffre illustre l’ampleur du choc démographique amérindien."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Pourquoi des Africains en Amérique ?",
+        "enonce": "Expliquez pourquoi les colons font venir des captifs africains au XVIe siècle.",
+        "corrige_etapes": [
+          "La population amérindienne s’est effondrée à cause des maladies, des guerres et du travail forcé.",
+          "Les mines et les plantations de sucre manquent de bras.",
+          "Les Européens achètent donc des captifs dans leurs comptoirs africains, ce qui lance la traite négrière."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Deux continents, deux modèles",
+        "enonce": "Pourquoi les Européens conquièrent-ils l’Amérique mais pas l’Asie ?",
+        "corrige_etapes": [
+          "En Amérique, les empires aztèque et inca sont affaiblis par les maladies et les guerres internes.",
+          "En Asie, les empires chinois, moghol et japonais sont puissants et très peuplés.",
+          "Les Européens se contentent donc de comptoirs côtiers pour commercer les épices et la soie."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "L’Amérique et l’Asie face aux Européens",
+        "enonce": "Sujet : comparez l’implantation des Européens en Amérique et en Asie au XVIe siècle.",
+        "corrige_etapes": [
+          "Introduction : après Colomb (1492) et Vasco de Gama (1498), les Européens s’installent sur deux continents.",
+          "En Amérique : conquêtes de Cortés (1521) et Pizarro (1532), vice-royautés, encomienda, mines de Potosí, plantations du Brésil, effondrement démographique amérindien.",
+          "En Asie : comptoirs portugais (Goa, Malacca, Macao) puis hollandais, commerce des épices, empires Ming et moghol non conquis.",
+          "Conclusion : la conquête dépend du rapport de force ; le manque de main-d’œuvre américaine prépare la traite négrière."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quel traité partage le monde entre l’Espagne et le Portugal ?",
+        "options": [
+          "Tordesillas",
+          "Versailles",
+          "Berlin",
+          "Vienne"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le traité de Tordesillas, en 1494."
+      },
+      {
+        "question": "Quel conquistador prend Tenochtitlan en 1521 ?",
+        "options": [
+          "Cortés",
+          "Pizarro",
+          "Colomb",
+          "Magellan"
+        ],
+        "correctIndex": 0,
+        "explanation": "Hernán Cortés."
+      },
+      {
+        "question": "Quel empire est conquis par Pizarro ?",
+        "options": [
+          "L’empire inca",
+          "L’empire aztèque",
+          "L’empire du Mali",
+          "L’empire moghol"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’empire inca, au Pérou."
+      },
+      {
+        "question": "Que signifie « encomienda » ?",
+        "options": [
+          "Des Amérindiens confiés à un colon",
+          "Un navire",
+          "Une monnaie",
+          "Un traité"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un système de travail forcé."
+      },
+      {
+        "question": "Où se trouvent les mines d’argent de Potosí ?",
+        "options": [
+          "Dans l’actuelle Bolivie",
+          "Au Sénégal",
+          "En Inde",
+          "Au Japon"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dans les Andes, en Bolivie actuelle."
+      },
+      {
+        "question": "Quel Portugais atteint Calicut en 1498 ?",
+        "options": [
+          "Vasco de Gama",
+          "Cabral",
+          "Magellan",
+          "Colomb"
+        ],
+        "correctIndex": 0,
+        "explanation": "Vasco de Gama."
+      },
+      {
+        "question": "Quelle ville de l’Inde devient un comptoir portugais en 1510 ?",
+        "options": [
+          "Goa",
+          "Calcutta",
+          "Delhi",
+          "Agra"
+        ],
+        "correctIndex": 0,
+        "explanation": "Goa."
+      },
+      {
+        "question": "Quelle maladie décime les Amérindiens ?",
+        "options": [
+          "La variole",
+          "Le paludisme seulement",
+          "Le choléra",
+          "La peste noire"
+        ],
+        "correctIndex": 0,
+        "explanation": "La variole, avec la rougeole et la grippe."
+      },
+      {
+        "question": "Quel empire de l’Inde est fondé en 1526 ?",
+        "options": [
+          "L’Empire moghol",
+          "L’empire Ming",
+          "Le Songhaï",
+          "L’empire du Mali"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’Empire moghol de Babur."
+      },
+      {
+        "question": "Pourquoi les Européens ne conquièrent-ils pas l’Asie ?",
+        "options": [
+          "Ses empires sont puissants",
+          "Elle est inconnue",
+          "Elle est vide",
+          "Elle est trop proche"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les empires asiatiques sont forts et peuplés."
+      },
+      {
+        "question": "Quel pays reçoit le Brésil à Tordesillas ?",
+        "options": [
+          "Le Portugal",
+          "L’Espagne",
+          "La France",
+          "L’Angleterre"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le Portugal, qui l’occupe après Cabral (1500)."
+      }
+    ],
+    "fiche_memo": [
+      "1492 : Colomb en Amérique ; 1494 : Tordesillas ; 1498 : Vasco de Gama à Calicut.",
+      "Cortés prend Tenochtitlan en 1521 ; Pizarro capture Atahualpa en 1532.",
+      "Vice-royautés : Nouvelle-Espagne et Pérou ; encomienda ; mines de Potosí.",
+      "Brésil : plantations de sucre, d’abord amérindiennes, puis africaines.",
+      "Choc démographique amérindien : maladies, guerres, travail forcé.",
+      "Asie : comptoirs (Goa, Malacca, Macao) face à des empires puissants."
+    ],
+    "lexique": [
+      {
+        "terme": "Conquistador",
+        "definition": "Soldat espagnol qui conquiert des terres en Amérique."
+      },
+      {
+        "terme": "Vice-royauté",
+        "definition": "Grande province coloniale dirigée par un vice-roi."
+      },
+      {
+        "terme": "Encomienda",
+        "definition": "Système confiant des Amérindiens à un colon pour les faire travailler."
+      },
+      {
+        "terme": "Tordesillas",
+        "definition": "Traité de 1494 partageant le monde entre l’Espagne et le Portugal."
+      },
+      {
+        "terme": "Épices",
+        "definition": "Poivre, cannelle, girofle, muscade, très recherchés en Europe."
+      },
+      {
+        "terme": "Plantation",
+        "definition": "Grande exploitation agricole de cultures tropicales pour l’exportation."
+      },
+      {
+        "terme": "Compagnie des Indes",
+        "definition": "Société de commerce européenne détentrice d’un monopole en Asie."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Date",
+        "front": "Que se passe-t-il en 1494 ?",
+        "back": "Traité de Tordesillas."
+      },
+      {
+        "tag": "Date",
+        "front": "Que se passe-t-il en 1521 ?",
+        "back": "Cortés prend Tenochtitlan."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que l’encomienda ?",
+        "back": "Des Amérindiens confiés à un colon qui les fait travailler."
+      },
+      {
+        "tag": "Cause",
+        "front": "Pourquoi recourt-on aux captifs africains ?",
+        "back": "Les Amérindiens meurent massivement."
+      },
+      {
+        "tag": "Comparaison",
+        "front": "Amérique ou Asie : où conquiert-on ?",
+        "back": "En Amérique ; en Asie on garde des comptoirs."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment comparer deux situations ?",
+        "back": "Critères, faits, ressemblances et différences, conclusion."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : L’Afrique, l’Asie et le Nouveau Monde au XVIe siècle",
+    "resume_court": "Comparer la conquête de l’Amérique par l’Espagne et le Portugal avec l’implantation de comptoirs européens en Asie, et comprendre pourquoi ces deux mondes sont traités différemment.",
+    "schemas": [
+      {
+        "id": "4e-hist-02-deux-modeles",
+        "titre": "Conquête en Amérique, comptoirs en Asie",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma comparant deux modèles européens au XVIe siècle : conquête et colonisation de territoires en Amérique, réseau de comptoirs maritimes en Asie\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Deux manières de s’implanter</text>\n  <rect x=\"20\" y=\"40\" width=\"330\" height=\"150\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"185\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Amérique : conquête territoriale</text><text x=\"185\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Cortés : Mexique aztèque (1521)</text><text x=\"185\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Pizarro : Pérou inca (1532-1533)</text><text x=\"185\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Vice-royautés, mines (Potosí), plantations</text><text x=\"185\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Encomienda : travail forcé des Amérindiens</text><text x=\"185\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Effondrement de la population amérindienne</text>\n  <rect x=\"370\" y=\"40\" width=\"330\" height=\"150\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"535\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Asie : comptoirs maritimes</text><text x=\"535\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Goa (1510), Malacca (1511), Macao</text><text x=\"535\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Empires puissants : Ming, Moghols, Japon</text><text x=\"535\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Commerce des épices, de la soie, du coton</text><text x=\"535\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Pas de conquête : accord ou tribut</text><text x=\"535\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Les Européens restent sur les côtes</text>\n  <rect x=\"20\" y=\"210\" width=\"680\" height=\"75\" rx=\"10\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"234\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Pourquoi cette différence ?</text>\n  <text x=\"360\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">En Amérique, les États sont fragiles et les maladies tuent. En Asie, les États sont forts et très peuplés.</text><text x=\"360\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Besoin de main-d’œuvre en Amérique : début de la traite des Africains</text>\n  <text x=\"360\" y=\"312\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Comparaison : Gorée ressemble à Goa, un comptoir sur une petite île</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Amérique : conquêtes de Cortés et de Pizarro, vice-royautés, encomienda, mines, effondrement démographique."
+          },
+          {
+            "num": 2,
+            "label": "Asie : comptoirs maritimes (Goa, Malacca, Macao) face à de grands empires qu’on ne peut conquérir."
+          },
+          {
+            "num": 3,
+            "label": "Conséquence : la main-d’œuvre américaine manque, ce qui conduit à acheter des captifs africains."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-hist-03-initiation-dissertation",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 3,
+    "titre_chapitre": "Initiation à la dissertation (activité complémentaire)",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Analyser les mots-clés, les bornes chronologiques et l’espace d’un sujet.",
+      "Construire un plan détaillé en deux ou trois parties équilibrées.",
+      "Rédiger une introduction avec accroche, problématique et annonce du plan.",
+      "Rédiger une conclusion qui répond à la question."
+    ],
+    "prerequis": [
+      "Le contenu des chapitres 1 et 2 (Afrique et Nouveau Monde au XVIe siècle).",
+      "Savoir écrire un paragraphe argumenté.",
+      "Connaître les repères chronologiques de la leçon."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Qu’est-ce que la problématique d’un sujet ?",
+        "options": [
+          "La question centrale à laquelle on répond",
+          "Le titre du manuel",
+          "La date de l’examen",
+          "La liste des élèves"
+        ],
+        "correctIndex": 0,
+        "explanation": "La problématique est la question qui guide toute la copie."
+      },
+      {
+        "question": "Combien de parties comporte en général un plan de dissertation ?",
+        "options": [
+          "Deux ou trois",
+          "Dix",
+          "Une seule",
+          "Cinq obligatoirement"
+        ],
+        "correctIndex": 0,
+        "explanation": "Deux ou trois parties équilibrées."
+      },
+      {
+        "question": "Où place-t-on la réponse finale à la question ?",
+        "options": [
+          "Dans la conclusion",
+          "Au début seulement",
+          "Dans le titre",
+          "Nulle part"
+        ],
+        "correctIndex": 0,
+        "explanation": "La conclusion répond clairement à la question posée."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Analyser le sujet et mobiliser ses connaissances",
+        "introduction": [
+          "Une bonne dissertation commence avant l’écriture. La majorité des erreurs viennent d’un sujet mal lu : on récite alors un cours entier au lieu de répondre à la question."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Lire le sujet avec méthode",
+            "contenu": [
+              "Prenons le sujet : « **Les conséquences de l’arrivée des Européens en Afrique au XVIe siècle.** » On relit lentement et l’on souligne quatre éléments. Le **thème** : l’arrivée des Européens. L’**espace** : l’Afrique. Les **bornes chronologiques** : le XVIe siècle, soit de 1501 à 1600, avec des repères un peu plus anciens (1444) et un peu plus récents si nécessaire. La **consigne** : le mot « conséquences » demande d’expliquer des effets, pas de raconter les voyages.",
+              "Chaque mot compte. Si le sujet dit « l’Afrique », il ne s’agit pas seulement du Sénégal, mais on peut utiliser des exemples sénégalais (Gorée, Cayor, Jolof). Si le sujet dit « les conséquences », il faut des causes puis des effets, et il faut éviter la simple chronologie. Une consigne différente (« Décrivez », « Expliquez », « Comparez », « Montrez que ») change la manière de construire la réponse."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Mobiliser ses connaissances",
+            "contenu": [
+              "Au brouillon, on note tout ce que l’on sait, en vrac : dates (1444, 1482, 1549, 1591), lieux (Arguin, Elmina, Gorée, Tombouctou), personnages (Amari Ngoné Sobel Fall, Djouder Pacha), notions (comptoir, commerce transsaharien, pacotille). On cherche ensuite à regrouper ces éléments par **thèmes** : les effets économiques, les effets politiques, les effets humains. Cette étape évite de s’arrêter à la première idée venue.",
+              "Les idées doivent être appuyées sur des **faits précis** : une date, un lieu, un exemple chiffré ou un nom. Une phrase comme « le commerce change beaucoup » n’a aucune valeur, alors que « en 1591, la défaite du Songhaï à Tondibi ruine les pistes sahariennes » est une vraie preuve. Au Sénégal, on peut aussi illustrer par Saint-Louis ou Gorée."
+            ],
+            "attention": "Méthode et pièges fréquents : ne récitez pas le cours en entier. Un sujet sur les conséquences ne demande pas de raconter le voyage de Vasco de Gama. Évitez aussi le hors-sujet chronologique : citer la traite du XVIIIe siècle sans lien avec la question est une erreur. Enfin, ne vous contentez pas de listes : chaque idée doit être expliquée et reliée à la question.",
+            "tableau": {
+              "titre": "Lire un sujet : les quatre repères",
+              "headers": [
+                "Repère",
+                "Question à se poser",
+                "Exemple pour le sujet étudié"
+              ],
+              "rows": [
+                [
+                  "Thème",
+                  "De quoi parle le sujet ?",
+                  "L’arrivée des Européens"
+                ],
+                [
+                  "Espace",
+                  "Où cela se passe-t-il ?",
+                  "L’Afrique, avec des exemples sénégalais"
+                ],
+                [
+                  "Chronologie",
+                  "Quelles bornes de temps ?",
+                  "Le XVIe siècle (1501-1600)"
+                ],
+                [
+                  "Consigne",
+                  "Que demande-t-on de faire ?",
+                  "Expliquer des conséquences"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "4e-hist-03-etapes"
+        ]
+      },
+      {
+        "titre": "Construire le plan et rédiger l’introduction",
+        "introduction": [
+          "Une fois les idées rassemblées, il faut leur donner un ordre logique, puis ouvrir la copie de façon claire."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Le plan détaillé",
+            "contenu": [
+              "Un plan se construit en **deux ou trois grandes parties**, de longueur proche, chacune porteuse d’une idée forte. Pour le sujet étudié, on peut proposer : **I. Une installation de comptoirs qui transforme les échanges** ; **II. Un déclin des routes sahariennes et des empires de l’intérieur** ; **III. Une recomposition politique au profit des royaumes côtiers.** Chaque partie est ensuite divisée en deux ou trois paragraphes, avec un exemple et une date.",
+              "Il existe plusieurs types de plans. Le plan **thématique** regroupe par thèmes (économie, politique, société). Le plan **chronologique** suit l’ordre du temps. Le plan **analytique** distingue causes puis conséquences. Le choix dépend de la consigne : pour « expliquer des conséquences », un plan thématique est souvent le plus clair. Dans tous les cas, on vérifie que le plan répond bien à la question et que les parties ne se chevauchent pas."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Écrire l’introduction",
+            "contenu": [
+              "L’introduction se compose de **trois temps** qui s’enchaînent en un seul paragraphe. D’abord l’**accroche** : une phrase qui situe le sujet dans le temps et l’espace (« Au XVe siècle, les Portugais longent les côtes africaines à la recherche d’or et d’épices »). Ensuite la **définition des termes** et la **problématique**, c’est-à-dire la question centrale (« En quoi l’arrivée des Européens bouleverse-t-elle les équilibres africains au XVIe siècle ? »). Enfin l’**annonce du plan** : « Nous verrons d’abord…, puis…, enfin… ».",
+              "Une bonne introduction est courte : sept à dix lignes suffisent. Elle ne répond pas encore à la question, elle la pose. On la rédige souvent après avoir fait le plan, mais on la recopie en tête de copie. Elle donne au lecteur une première impression de rigueur, qui joue beaucoup sur la note finale."
+            ],
+            "methode": {
+              "titre": "Rédiger une introduction",
+              "etapes": [
+                "Rédiger une accroche qui situe le sujet dans le temps et l’espace.",
+                "Définir les termes importants du sujet.",
+                "Poser la problématique sous forme de question.",
+                "Annoncer le plan en une ou deux phrases."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Rédiger le développement et la conclusion",
+        "introduction": [
+          "Le développement est la partie la plus longue ; la conclusion en est le point d’arrivée. Les deux doivent rester fidèles au plan annoncé."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Le développement : un paragraphe, une idée",
+            "contenu": [
+              "Chaque partie du plan est rédigée en **paragraphes**. Un paragraphe suit un modèle simple : une phrase qui annonce l’idée, deux ou trois phrases qui la prouvent avec des **faits, des dates et des exemples**, puis une phrase qui conclut ou prépare la suite. On saute une ligne entre deux parties et l’on utilise des **mots de liaison** : « d’abord », « en outre », « cependant », « par conséquent », « en effet ». Entre deux grandes parties, une phrase de **transition** résume ce qui vient d’être démontré et annonce la suite.",
+              "Un exemple pour la partie II : « Le commerce par mer concurrence les caravanes du Sahara. En effet, un navire transporte plus de marchandises qu’une caravane, pour un coût moindre. En 1591, la défaite du Songhaï à Tondibi achève de ruiner les routes. Ainsi, les richesses de l’intérieur se détournent vers les côtes. » On y trouve une idée, des preuves et une conclusion."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "La conclusion",
+            "contenu": [
+              "La conclusion contient **deux éléments**. D’abord un **bilan** : on répond clairement à la question posée en introduction, en résumant les idées fortes de chaque partie. Ensuite une **ouverture** : on propose un prolongement logique, par exemple « Cette réorientation du commerce prépare le développement de la traite négrière aux XVIIe et XVIIIe siècles ». La conclusion ne doit pas apporter de faits nouveaux, ni répéter mot pour mot l’introduction.",
+              "Avant de rendre la copie, on se relit : orthographe, dates exactes, noms propres, cohérence avec le plan. Une dissertation bien notée est claire, structurée et précise, pas nécessairement longue. Une copie d’une page et demie, avec des faits justes et un plan visible, vaut mieux que trois pages de généralités. Cette méthode servira dans toutes les évaluations d’histoire du collège, du BFEM au lycée."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Répartir le temps d’une épreuve",
+                "enonce": "Une dissertation dure 60 minutes. On consacre 10 minutes à l’analyse, 10 minutes au plan et 10 minutes à la relecture. Combien reste-t-il pour la rédaction ?",
+                "etapes": [
+                  "Temps déjà prévu : $10 + 10 + 10 = 30$ minutes.",
+                  "Temps de rédaction : $60 - 30 = 30$ minutes."
+                ],
+                "conclusion": "Il reste 30 minutes pour la rédaction : la moitié du temps est consacrée à la préparation et à la relecture."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Analyser un sujet",
+        "enonce": "Pour le sujet « Les conséquences de la traite en Afrique du XVIe au XIXe siècle », donnez le thème, l’espace, les bornes chronologiques et la consigne.",
+        "corrige_etapes": [
+          "Thème : la traite négrière ; espace : l’Afrique.",
+          "Bornes chronologiques : du XVIe au XIXe siècle, soit de 1501 à 1900 environ.",
+          "Consigne : expliquer des conséquences, donc des effets démographiques, politiques et économiques."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Reconnaître les étapes",
+        "enonce": "Remettez dans l’ordre : rédiger la conclusion ; analyser le sujet ; construire le plan ; rédiger l’introduction ; chercher des idées ; rédiger le développement.",
+        "corrige_etapes": [
+          "D’abord analyser le sujet, puis chercher des idées et construire le plan.",
+          "Ensuite rédiger l’introduction, puis le développement.",
+          "On termine par la conclusion, suivie d’une relecture de la copie."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calcul du temps",
+        "enonce": "Une épreuve dure 90 minutes. On prévoit 15 minutes d’analyse, 15 minutes de plan et 10 minutes de relecture. Combien de minutes pour rédiger ?",
+        "corrige_etapes": [
+          "Temps déjà prévu : $15 + 15 + 10 = 40$ minutes.",
+          "Temps de rédaction : $90 - 40 = 50$ minutes.",
+          "Plus de la moitié du temps est consacrée à l’écriture, le reste à la préparation et à la relecture."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Écrire une problématique",
+        "enonce": "Proposez une problématique pour le sujet « Les conséquences de l’arrivée des Européens en Afrique au XVIe siècle ».",
+        "corrige_etapes": [
+          "Exemple : « En quoi l’arrivée des Européens sur les côtes africaines bouleverse-t-elle les échanges et les équilibres politiques du continent au XVIe siècle ? »",
+          "Une bonne problématique est une question, reprend les mots du sujet et annonce les grands axes.",
+          "Elle ne se confond pas avec le titre et n’admet pas pour réponse un simple oui ou non."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Construire un plan",
+        "enonce": "Proposez un plan en trois parties pour le sujet « Les conséquences de l’arrivée des Européens en Afrique au XVIe siècle ».",
+        "corrige_etapes": [
+          "I. Une installation de comptoirs qui change les échanges (Arguin, Elmina, Gorée, commerce de l’or et des captifs).",
+          "II. Un déclin des routes du Sahara et des empires de l’intérieur (Tondibi en 1591).",
+          "III. Une recomposition politique au profit des royaumes côtiers (Cayor, Bénin, Kongo ; Jolof éclaté en 1549)."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Rédiger une conclusion",
+        "enonce": "Rédigez en quelques lignes la conclusion du sujet « Les conséquences de l’arrivée des Européens en Afrique au XVIe siècle ».",
+        "corrige_etapes": [
+          "Bilan : l’arrivée des Européens oriente le commerce vers l’Atlantique, affaiblit les caravanes et les empires de l’intérieur et renforce les royaumes côtiers.",
+          "Réponse à la problématique : l’Afrique n’est pas isolée avant les Européens, mais ses équilibres changent profondément au XVIe siècle.",
+          "Ouverture : cette réorientation prépare l’essor de la traite négrière aux XVIIe et XVIIIe siècles.",
+          "Contrôle : pas de fait nouveau, un style clair, et une réponse nette à la question posée."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Que doit contenir une introduction ?",
+        "options": [
+          "Accroche, problématique, annonce du plan",
+          "Seulement une date",
+          "Une liste de mots",
+          "La conclusion"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les trois temps de l’introduction."
+      },
+      {
+        "question": "La problématique est…",
+        "options": [
+          "La question centrale du sujet",
+          "La date de l’épreuve",
+          "Le plan détaillé",
+          "La conclusion"
+        ],
+        "correctIndex": 0,
+        "explanation": "La question à laquelle la copie répond."
+      },
+      {
+        "question": "Combien de parties comporte un plan ?",
+        "options": [
+          "Deux ou trois",
+          "Une",
+          "Huit",
+          "Douze"
+        ],
+        "correctIndex": 0,
+        "explanation": "Deux ou trois parties équilibrées."
+      },
+      {
+        "question": "Un paragraphe doit contenir…",
+        "options": [
+          "Une idée et des preuves",
+          "Dix idées",
+          "Seulement une date",
+          "Aucun exemple"
+        ],
+        "correctIndex": 0,
+        "explanation": "Une idée, avec faits et exemples."
+      },
+      {
+        "question": "Que faut-il éviter dans une conclusion ?",
+        "options": [
+          "Les faits nouveaux",
+          "Le bilan",
+          "La réponse à la question",
+          "L’ouverture"
+        ],
+        "correctIndex": 0,
+        "explanation": "On n’y apporte pas de nouveaux faits."
+      },
+      {
+        "question": "Que signifie « bornes chronologiques » ?",
+        "options": [
+          "Les dates de début et de fin du sujet",
+          "Les noms de lieux",
+          "Les titres du cours",
+          "Les noms de rois"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elles délimitent la période étudiée."
+      },
+      {
+        "question": "Quel mot de consigne demande d’expliquer des effets ?",
+        "options": [
+          "Conséquences",
+          "Date",
+          "Lieu",
+          "Nom"
+        ],
+        "correctIndex": 0,
+        "explanation": "Conséquences, donc des effets."
+      },
+      {
+        "question": "Quel est le rôle d’une transition ?",
+        "options": [
+          "Relier deux parties",
+          "Remplacer la conclusion",
+          "Résumer le cours entier",
+          "Donner une date"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle relie les parties."
+      },
+      {
+        "question": "Que fait-on avant de rédiger ?",
+        "options": [
+          "Analyser le sujet et faire un plan",
+          "Recopier le cours",
+          "Dessiner une carte",
+          "Rendre la copie"
+        ],
+        "correctIndex": 0,
+        "explanation": "On prépare avant d’écrire."
+      },
+      {
+        "question": "Quel type de plan regroupe les idées par thèmes ?",
+        "options": [
+          "Le plan thématique",
+          "Le plan chronologique",
+          "Le plan unique",
+          "Le plan aléatoire"
+        ],
+        "correctIndex": 0,
+        "explanation": "Économie, politique, société, par exemple."
+      },
+      {
+        "question": "Que fait-on à la fin de l’épreuve ?",
+        "options": [
+          "On se relit",
+          "On rend sans relire",
+          "On efface le plan",
+          "On change de sujet"
+        ],
+        "correctIndex": 0,
+        "explanation": "La relecture corrige fautes et oublis."
+      }
+    ],
+    "fiche_memo": [
+      "Analyser le sujet : thème, espace, bornes chronologiques, consigne.",
+      "Chercher des idées, puis les regrouper en deux ou trois axes.",
+      "Introduction : accroche, définition, problématique, annonce du plan.",
+      "Développement : un paragraphe, une idée, des preuves précises.",
+      "Conclusion : bilan et ouverture, sans fait nouveau.",
+      "Se relire : dates, noms propres, orthographe, cohérence du plan."
+    ],
+    "lexique": [
+      {
+        "terme": "Dissertation",
+        "definition": "Exercice écrit qui répond à une question par un plan argumenté."
+      },
+      {
+        "terme": "Problématique",
+        "definition": "Question centrale posée par le sujet."
+      },
+      {
+        "terme": "Accroche",
+        "definition": "Première phrase qui introduit le sujet."
+      },
+      {
+        "terme": "Bornes chronologiques",
+        "definition": "Dates de début et de fin du sujet."
+      },
+      {
+        "terme": "Transition",
+        "definition": "Phrase qui relie deux parties."
+      },
+      {
+        "terme": "Plan thématique",
+        "definition": "Plan regroupant les idées par thèmes."
+      },
+      {
+        "terme": "Consigne",
+        "definition": "Verbe ou expression qui indique ce qu’il faut faire."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Méthode",
+        "front": "Quatre repères d’un sujet ?",
+        "back": "Thème, espace, chronologie, consigne."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que la problématique ?",
+        "back": "La question centrale du sujet."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Trois temps de l’introduction ?",
+        "back": "Accroche, problématique, annonce du plan."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Combien de parties dans le plan ?",
+        "back": "Deux ou trois."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Contenu de la conclusion ?",
+        "back": "Bilan et ouverture, sans fait nouveau."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Structure d’un paragraphe ?",
+        "back": "Idée, preuves, conclusion."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : L’Afrique, l’Asie et le Nouveau Monde au XVIe siècle",
+    "resume_court": "Apprendre la méthode de la dissertation d’histoire : analyser un sujet, chercher des idées, construire un plan, rédiger l’introduction, le développement et la conclusion, en s’appuyant sur un sujet traité en classe.",
+    "schemas": [
+      {
+        "id": "4e-hist-03-etapes",
+        "titre": "Les étapes de la dissertation",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des étapes d’une dissertation d’histoire : analyser le sujet, chercher les idées, construire un plan, rédiger l’introduction, le développement et la conclusion\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">De la lecture du sujet à la copie finale</text>\n  <rect x=\"20\" y=\"40\" width=\"150\" height=\"90\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"95\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Étape 1</text><text x=\"95\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Analyser le sujet</text><text x=\"95\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">mots-clés, dates,</text><text x=\"95\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">lieu, consigne</text>\n  <line x1=\"172\" y1=\"85\" x2=\"191\" y2=\"85\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"191,77 205,85 191,93\" fill=\"#0F172A\"/>\n  <rect x=\"210\" y=\"40\" width=\"150\" height=\"90\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"285\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Étape 2</text><text x=\"285\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Chercher les idées</text><text x=\"285\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">faits, dates,</text><text x=\"285\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">exemples</text>\n  <line x1=\"362\" y1=\"85\" x2=\"381\" y2=\"85\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"381,77 395,85 381,93\" fill=\"#0F172A\"/>\n  <rect x=\"400\" y=\"40\" width=\"150\" height=\"90\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"475\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Étape 3</text><text x=\"475\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Construire le plan</text><text x=\"475\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">2 ou 3 parties</text><text x=\"475\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">équilibrées</text>\n  <line x1=\"552\" y1=\"85\" x2=\"571\" y2=\"85\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"571,77 585,85 571,93\" fill=\"#0F172A\"/>\n  <rect x=\"590\" y=\"40\" width=\"110\" height=\"90\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"645\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Étape 4</text><text x=\"645\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Rédiger</text><text x=\"645\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">intro, parties,</text><text x=\"645\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">conclusion</text>\n  <rect x=\"20\" y=\"150\" width=\"680\" height=\"120\" rx=\"10\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"174\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Structure de la copie</text>\n  <text x=\"360\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Introduction : accroche, définition du sujet, problématique, annonce du plan</text><text x=\"360\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Partie I, Partie II (Partie III) : une idée par paragraphe, avec dates et exemples</text><text x=\"360\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Transitions entre les parties</text><text x=\"360\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Conclusion : réponse à la question, bilan, ouverture</text>\n  <text x=\"360\" y=\"305\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Exemple travaillé : « Les conséquences de l’arrivée des Européens en Afrique au XVIe siècle »</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Analyser le sujet : thème, espace, chronologie, consigne."
+          },
+          {
+            "num": 2,
+            "label": "Chercher les idées et les regrouper en deux ou trois axes."
+          },
+          {
+            "num": 3,
+            "label": "Rédiger : introduction (accroche, problématique, plan), développement, conclusion."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-hist-04-traite-mecanismes",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 4,
+    "titre_chapitre": "Naissance, mécanismes et évolution de la traite négrière",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Expliquer les causes économiques de la traite transatlantique.",
+      "Décrire les trois étapes du commerce triangulaire.",
+      "Décrire les conditions de la traversée et le sort des captifs.",
+      "Connaître l’ampleur, la chronologie et le cadre juridique de la traite (Code noir)."
+    ],
+    "prerequis": [
+      "Les comptoirs européens et le choc démographique amérindien (chapitres 1 et 2).",
+      "Lire un schéma ou une carte avec flèches.",
+      "Notions d’esclavage et de plantation."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Que cultive-t-on dans les plantations des Antilles ?",
+        "options": [
+          "De la canne à sucre",
+          "Du blé",
+          "Du riz seulement",
+          "De l’arachide uniquement"
+        ],
+        "correctIndex": 0,
+        "explanation": "Canne à sucre, tabac, café, coton."
+      },
+      {
+        "question": "Quel océan les captifs traversent-ils ?",
+        "options": [
+          "L’océan Atlantique",
+          "L’océan Indien",
+          "L’océan Pacifique",
+          "L’océan Arctique"
+        ],
+        "correctIndex": 0,
+        "explanation": "La traite transatlantique relie l’Afrique aux Amériques."
+      },
+      {
+        "question": "Quelle île sénégalaise est un grand lieu de mémoire de la traite ?",
+        "options": [
+          "Gorée",
+          "Fadiouth",
+          "Carabane",
+          "Ngor"
+        ],
+        "correctIndex": 0,
+        "explanation": "Gorée, classée à l’UNESCO en 1978."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les origines de la traite transatlantique",
+        "introduction": [
+          "L’esclavage existe depuis l’Antiquité. Mais à partir du XVIe siècle, l’Europe organise une traite d’une ampleur nouvelle : on déporte des Africains par millions pour travailler dans les Amériques."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Une demande de main-d’œuvre",
+            "contenu": [
+              "Après la conquête, les colons d’Amérique disposent de terres immenses mais de peu de travailleurs. Les Amérindiens meurent massivement, comme on l’a vu au chapitre 2. Or les **plantations** de canne à sucre, de tabac, de coton et de café, ainsi que les **mines** d’or et d’argent, demandent une main-d’œuvre nombreuse, gratuite et soumise. Les planteurs trouvent la solution la moins chère : acheter des **captifs africains**, que l’on peut faire travailler toute leur vie, sans salaire, et dont les enfants naissent eux aussi esclaves.",
+              "Les Portugais sont les premiers à organiser cette traite, dès le XVe siècle vers le Portugal puis, à partir du début du XVIe siècle, vers le Brésil et les îles atlantiques. L’Espagne signe des contrats appelés **asientos** qui autorisent des marchands à lui fournir des captifs. Les Hollandais, les Anglais et les Français entrent dans le commerce à leur tour au XVIIe siècle, en créant des **compagnies à monopole** comme la Compagnie des Indes occidentales (1664) pour la France."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les justifications de l’époque",
+            "contenu": [
+              "Pour justifier ce système, les Européens utilisent des arguments religieux (« convertir les païens »), juridiques (l’esclavage existe déjà en Afrique) et surtout racistes, qui présentent les Africains comme inférieurs. Ces arguments sont faux et injustes. En réalité, la seule vraie raison est économique : le **profit**. Les sucreries et les ports de Nantes, de Bordeaux, de Liverpool s’enrichissent grâce à la vente de produits tropicaux. Certains Africains participent aussi à la traite : rois, chefs de guerre et marchands vendent des captifs aux Européens. Cela ne diminue pas la responsabilité des organisateurs européens, qui fixent les règles, fournissent les armes et achètent à grande échelle."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confondez pas la traite avec l’esclavage en général. La traite est le commerce organisé des captifs, l’esclavage est la condition de la personne achetée. Ne parlez pas non plus d’une « traite africaine » : la traite transatlantique est un système conçu et financé par les Européens. Enfin, rappelez qu’il existait déjà des traites à travers le Sahara et vers l’océan Indien, mais que la traite atlantique est la plus massive."
+          }
+        ]
+      },
+      {
+        "titre": "Le commerce triangulaire et la traversée",
+        "introduction": [
+          "La traite transatlantique fonctionne selon un circuit en trois étapes, qui permet aux armateurs de gagner de l’argent à chaque escale."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Les trois côtés du triangle",
+            "contenu": [
+              "**Premier côté** : un navire quitte un port européen (Nantes, Bordeaux, Liverpool, Lisbonne) chargé de **pacotille** (tissus, verroterie, barres de fer, alcool, fusils, poudre). **Deuxième côté** : sur les côtes d’Afrique, de la Sénégambie à l’Angola, le capitaine échange ces produits contre des **captifs** dans les comptoirs, par exemple à **Gorée** ou à **Saint-Louis**. Les captifs sont ensuite entassés dans la cale et traversent l’Atlantique : c’est le **Passage du Milieu**. **Troisième côté** : en Amérique, les captifs sont vendus aux planteurs et le navire repart chargé de **sucre**, de coton, de café ou de tabac, vendus très cher en Europe.",
+              "Ce schéma est une simplification : certains navires font des allers-retours directs entre le Brésil et l’Angola. Mais il montre bien le principe : l’Europe fournit les navires et les marchandises, l’Afrique les captifs, l’Amérique les terres et les productions tropicales. À chaque étape, les armateurs réalisent un bénéfice, ce qui explique la durée et l’ampleur du système."
+            ],
+            "tableau": {
+              "titre": "Les trois côtés du commerce triangulaire",
+              "headers": [
+                "Étape",
+                "Trajet",
+                "Cargaison transportée",
+                "Acteurs principaux"
+              ],
+              "rows": [
+                [
+                  "Premier côté",
+                  "Europe vers côtes d’Afrique",
+                  "Pacotille, fusils, tissus, alcool",
+                  "Armateurs, capitaines, équipages"
+                ],
+                [
+                  "Deuxième côté (Passage du Milieu)",
+                  "Afrique vers Amériques",
+                  "Captifs africains",
+                  "Négriers, marchands, chefs africains"
+                ],
+                [
+                  "Troisième côté",
+                  "Amériques vers Europe",
+                  "Sucre, coton, café, tabac, rhum",
+                  "Planteurs, négociants, banquiers"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "La traversée de l’Atlantique",
+            "contenu": [
+              "Le **Passage du Milieu** dure de six à dix semaines selon les vents. Les captifs, enchaînés deux à deux, sont entassés dans des cales basses, sans air ni hygiène. Ils reçoivent peu d’eau et de nourriture, souffrent de la chaleur, de la dysenterie, de la variole et du désespoir. Environ **un captif sur huit** ou dix meurt pendant la traversée. Beaucoup meurent aussi pendant la marche vers la côte, pendant l’attente dans les forts, ou peu après l’arrivée. Certains se suicident, se révoltent ou refusent de manger ; les équipages répondent par la violence.",
+              "À l’arrivée, les captifs sont examinés, marqués, séparés de leur famille et vendus aux enchères. Au Sénégal, l’île de Gorée, avec sa **Maison des esclaves**, rappelle ce parcours. Les historiens estiment qu’environ **12 millions d’Africains** ont été embarqués de force entre le XVIe et le XIXe siècle et que plus de dix millions sont arrivés vivants en Amérique. D’autres millions de victimes ont péri pendant les razzias, les marches ou les guerres liées à la traite."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Estimer des pertes pendant la traversée",
+                "enonce": "Un navire embarque 400 captifs. Un captif sur huit meurt pendant la traversée. Combien arrivent vivants ?",
+                "etapes": [
+                  "Les morts sont $\\dfrac{400}{8} = 50$.",
+                  "Les survivants sont $400 - 50 = 350$."
+                ],
+                "conclusion": "350 captifs arrivent vivants, mais 50 personnes sont mortes pendant un seul voyage."
+              }
+            ]
+          }
+        ],
+        "schema_ids": [
+          "4e-hist-04-triangle"
+        ]
+      },
+      {
+        "titre": "L’évolution de la traite du XVIe au XIXe siècle",
+        "introduction": [
+          "La traite ne dure pas toujours au même rythme : elle augmente, atteint un sommet puis recule sous la pression des idées nouvelles."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Un sommet au XVIIIe siècle",
+            "contenu": [
+              "Au **XVIe siècle**, la traite reste modeste, avec environ **quelques centaines de milliers** de captifs, surtout transportés par les Portugais. Au **XVIIe siècle**, elle augmente avec l’essor du sucre aux Antilles. Au **XVIIIe siècle**, elle atteint son **sommet** : plus de la moitié des captifs de toute la période sont déportés pendant ce siècle, surtout par les Britanniques, les Portugais et les Français. Les grands ports négriers deviennent riches, tandis que des régions entières d’Afrique, de la Sénégambie à l’Angola, se vident de leur population.",
+              "Au **XIXe siècle**, la traite est interdite par plusieurs États, mais elle continue illégalement vers le Brésil et Cuba jusque vers 1860-1870. Cette traite clandestine, plus dangereuse, entasse encore plus de captifs dans les navires pour échapper à la marine britannique. Elle ne s’arrête réellement que lorsque l’esclavage est aboli au Brésil en 1888."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Le cadre légal : le Code noir",
+            "contenu": [
+              "En **1685**, le roi de France **Louis XIV** publie le **Code noir**, un ensemble de règles qui fixent la condition des esclaves dans les colonies françaises. Le texte autorise la propriété d’êtres humains, qui sont considérés juridiquement comme des « biens meubles », impose le baptême catholique, interdit certains rassemblements et prévoit des châtiments très durs en cas de fuite. Il contient aussi quelques limites formelles aux violences des maîtres, qui restent souvent ignorées.",
+              "Le Code noir montre que l’esclavage n’est pas seulement un abus individuel : il est organisé par la loi, avec l’accord de l’État. D’autres puissances ont des textes comparables, comme les **Slave Codes** des colonies anglaises. Le Code noir ne sera remplacé qu’avec l’abolition de 1848. Étudier cette règle permet de mesurer l’ampleur du déni de droits que subissaient les captifs."
+            ],
+            "methode": {
+              "titre": "Lire un document sur la traite",
+              "etapes": [
+                "Identifier l’auteur, la date et la nature du document (loi, récit, gravure).",
+                "Repérer ce qu’il décrit : captures, vente, traversée, travail.",
+                "Se demander quel est le point de vue de l’auteur (armateur, esclave, abolitionniste).",
+                "Conclure sur ce que le document apprend du système de la traite."
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Les trois côtés",
+        "enonce": "Décrivez en trois phrases les trois côtés du commerce triangulaire.",
+        "corrige_etapes": [
+          "Premier côté : l’Europe envoie vers l’Afrique des navires chargés de pacotille, d’armes et de tissus.",
+          "Deuxième côté : les captifs achetés en Afrique traversent l’Atlantique, c’est le Passage du Milieu.",
+          "Troisième côté : les navires reviennent d’Amérique avec du sucre, du coton et du café vendus en Europe."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Vocabulaire",
+        "enonce": "Définissez : traite, plantation, pacotille, asiento.",
+        "corrige_etapes": [
+          "La traite est le commerce organisé de captifs, achetés et vendus comme des marchandises.",
+          "Une plantation est une grande exploitation agricole de cultures tropicales pour l’exportation.",
+          "La pacotille désigne les marchandises de peu de valeur échangées en Afrique, et l’asiento est le contrat espagnol qui autorise la fourniture de captifs."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calcul de pertes",
+        "enonce": "Un navire embarque 480 captifs et un sur huit meurt pendant la traversée. Combien de captifs arrivent vivants ?",
+        "corrige_etapes": [
+          "Les morts sont $\\dfrac{480}{8} = 60$.",
+          "Les survivants sont $480 - 60 = 420$.",
+          "Soixante personnes sont donc mortes pendant la seule traversée, sans compter celles mortes avant l’embarquement."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Les causes de la traite",
+        "enonce": "Expliquez pourquoi la traite transatlantique se développe à partir du XVIe siècle.",
+        "corrige_etapes": [
+          "Les plantations et les mines américaines manquent de main-d’œuvre depuis l’effondrement des populations amérindiennes.",
+          "Les captifs africains sont achetés à bas prix et travaillent sans salaire, ce qui rapporte beaucoup aux planteurs et aux armateurs.",
+          "Des justifications religieuses et racistes sont avancées, mais la vraie cause est le profit."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Le Code noir",
+        "enonce": "Qu’est-ce que le Code noir et que montre-t-il sur l’esclavage ?",
+        "corrige_etapes": [
+          "Le Code noir est un texte de Louis XIV, publié en 1685, qui fixe le statut des esclaves dans les colonies françaises.",
+          "Il les traite comme des biens meubles et prévoit des châtiments sévères.",
+          "Il montre que l’esclavage est organisé par la loi et l’État, et non seulement par des abus individuels."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Naissance et fonctionnement de la traite",
+        "enonce": "Sujet : montrez comment naît et fonctionne la traite négrière transatlantique du XVIe au XVIIIe siècle.",
+        "corrige_etapes": [
+          "Introduction : après la conquête, l’Amérique manque de main-d’œuvre et l’Europe cherche du profit.",
+          "Première partie : causes, mortalité des Amérindiens, plantations et mines, rôle des armateurs et des compagnies (asiento, Compagnie des Indes).",
+          "Deuxième partie : le commerce triangulaire (pacotille, captifs, sucre), le Passage du Milieu, un captif sur huit mort pendant la traversée, environ 12 millions d’embarqués ; sommet au XVIIIe siècle.",
+          "Conclusion : un système organisé par les États (Code noir, 1685), qui enrichit l’Europe et dévaste l’Afrique."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Comment s’appelle la traversée de l’Atlantique avec des captifs ?",
+        "options": [
+          "Le Passage du Milieu",
+          "La Route de la soie",
+          "Le Grand Voyage",
+          "Le Cap de Bonne-Espérance"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le deuxième côté du triangle."
+      },
+      {
+        "question": "Que transportent les navires au premier côté du triangle ?",
+        "options": [
+          "De la pacotille, des fusils, des tissus",
+          "Du sucre",
+          "Des captifs",
+          "Du pétrole"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les marchandises échangées en Afrique."
+      },
+      {
+        "question": "Combien d’Africains environ sont embarqués de force ?",
+        "options": [
+          "Environ 12 millions",
+          "Environ 12 000",
+          "Environ 120",
+          "Environ 2 milliards"
+        ],
+        "correctIndex": 0,
+        "explanation": "Environ douze millions."
+      },
+      {
+        "question": "Quel siècle voit le sommet de la traite ?",
+        "options": [
+          "Le XVIIIe siècle",
+          "Le XIIe siècle",
+          "Le XXe siècle",
+          "Le Ve siècle"
+        ],
+        "correctIndex": 0,
+        "explanation": "Plus de la moitié des captifs y sont déportés."
+      },
+      {
+        "question": "Quel roi publie le Code noir en 1685 ?",
+        "options": [
+          "Louis XIV",
+          "Napoléon",
+          "Charlemagne",
+          "Henri IV"
+        ],
+        "correctIndex": 0,
+        "explanation": "Louis XIV."
+      },
+      {
+        "question": "Que cultive-t-on surtout dans les plantations des Antilles ?",
+        "options": [
+          "Canne à sucre, tabac, café",
+          "Blé et orge",
+          "Olives",
+          "Arachide uniquement"
+        ],
+        "correctIndex": 0,
+        "explanation": "Produits tropicaux d’exportation."
+      },
+      {
+        "question": "Que signifie « asiento » ?",
+        "options": [
+          "Contrat espagnol de fourniture de captifs",
+          "Un fort",
+          "Une monnaie",
+          "Un navire"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un contrat autorisant la traite."
+      },
+      {
+        "question": "Quelle part des captifs meurt environ pendant la traversée ?",
+        "options": [
+          "Un sur huit à un sur dix",
+          "La moitié",
+          "Aucun",
+          "Tous"
+        ],
+        "correctIndex": 0,
+        "explanation": "Environ 10 à 15 %."
+      },
+      {
+        "question": "Dans le Code noir, un esclave est considéré comme…",
+        "options": [
+          "Un bien meuble",
+          "Un citoyen",
+          "Un soldat",
+          "Un marchand"
+        ],
+        "correctIndex": 0,
+        "explanation": "Une propriété, sans droits."
+      },
+      {
+        "question": "Quel pays abolit l’esclavage en 1888 après avoir poursuivi la traite clandestine ?",
+        "options": [
+          "Le Brésil",
+          "La France",
+          "Le Sénégal",
+          "Le Japon"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le Brésil, en 1888."
+      },
+      {
+        "question": "Quelle île sénégalaise abrite la Maison des esclaves ?",
+        "options": [
+          "Gorée",
+          "Carabane",
+          "Fadiouth",
+          "Saint-Louis"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’île de Gorée."
+      }
+    ],
+    "fiche_memo": [
+      "La traite naît du besoin de main-d’œuvre des plantations et des mines d’Amérique.",
+      "Commerce triangulaire : pacotille vers l’Afrique, captifs vers l’Amérique, sucre vers l’Europe.",
+      "Passage du Milieu : 6 à 10 semaines, un captif sur huit à dix meurt.",
+      "Environ 12 millions d’Africains embarqués du XVIe au XIXe siècle ; sommet au XVIIIe.",
+      "Code noir (1685) : l’esclave est un bien meuble.",
+      "La traite est organisée par les États et les compagnies européennes, pour le profit."
+    ],
+    "lexique": [
+      {
+        "terme": "Traite négrière",
+        "definition": "Commerce organisé de captifs africains vendus comme esclaves."
+      },
+      {
+        "terme": "Commerce triangulaire",
+        "definition": "Circuit Europe, Afrique, Amérique, avec trois étapes de commerce."
+      },
+      {
+        "terme": "Passage du Milieu",
+        "definition": "Traversée de l’Atlantique par les navires négriers."
+      },
+      {
+        "terme": "Plantation",
+        "definition": "Grande exploitation tropicale travaillée par des esclaves."
+      },
+      {
+        "terme": "Code noir",
+        "definition": "Texte de 1685 fixant le statut des esclaves dans les colonies françaises."
+      },
+      {
+        "terme": "Armateur",
+        "definition": "Personne qui équipe et finance un navire pour le commerce."
+      },
+      {
+        "terme": "Asiento",
+        "definition": "Contrat espagnol autorisant la fourniture de captifs."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que le Passage du Milieu ?",
+        "back": "La traversée de l’Atlantique avec les captifs."
+      },
+      {
+        "tag": "Chiffre",
+        "front": "Combien d’Africains embarqués ?",
+        "back": "Environ 12 millions."
+      },
+      {
+        "tag": "Date",
+        "front": "Que se passe-t-il en 1685 ?",
+        "back": "Louis XIV publie le Code noir."
+      },
+      {
+        "tag": "Cause",
+        "front": "Pourquoi la traite naît-elle ?",
+        "back": "Pour fournir de la main-d’œuvre aux plantations et aux mines."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Siècle du sommet de la traite ?",
+        "back": "Le XVIIIe siècle."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment lire un document sur la traite ?",
+        "back": "Auteur, contenu, point de vue, conclusion."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : La traite négrière",
+    "resume_court": "Comprendre pourquoi la traite négrière transatlantique naît, comment fonctionne le commerce triangulaire, ce qu’est la traversée de l’Atlantique et comment ce système évolue du XVIe au XIXe siècle.",
+    "schemas": [
+      {
+        "id": "4e-hist-04-triangle",
+        "titre": "Le commerce triangulaire",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 340\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma du commerce triangulaire : navires partant d’Europe vers les côtes d’Afrique avec de la pacotille, traversée de l’Atlantique avec des captifs, retour vers l’Europe avec le sucre, le coton et le café\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"340\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le commerce triangulaire</text>\n  <rect x=\"260\" y=\"40\" width=\"200\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">EUROPE</text><text x=\"360\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Nantes, Bordeaux, Liverpool, Lisbonne</text>\n  <rect x=\"20\" y=\"230\" width=\"200\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"120\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">AFRIQUE</text><text x=\"120\" y=\"274\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Gorée, Saint-Louis, Ouidah, Luanda</text>\n  <rect x=\"500\" y=\"230\" width=\"200\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"600\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">AMÉRIQUES</text><text x=\"600\" y=\"274\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Antilles, Brésil, États-Unis</text>\n  <line x1=\"280\" y1=\"115\" x2=\"140\" y2=\"225\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <line x1=\"225\" y1=\"265\" x2=\"495\" y2=\"265\" stroke=\"#E85D3F\" stroke-width=\"4\"/>\n  <line x1=\"580\" y1=\"225\" x2=\"440\" y2=\"115\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <text x=\"150\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">1. Pacotille, fusils, tissus</text>\n  <text x=\"360\" y=\"255\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">2. Passage du Milieu : captifs</text>\n  <text x=\"570\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">3. Sucre, coton, café</text>\n  <text x=\"360\" y=\"325\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Environ 12 millions d’Africains embarqués entre le XVIe et le XIXe siècle</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Premier côté : de l’Europe vers l’Afrique, pacotille, fusils, tissus."
+          },
+          {
+            "num": 2,
+            "label": "Deuxième côté : le Passage du Milieu, captifs africains déportés vers l’Amérique."
+          },
+          {
+            "num": 3,
+            "label": "Troisième côté : retour vers l’Europe avec sucre, coton, café."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-hist-05-traite-consequences-afrique",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 5,
+    "titre_chapitre": "Conséquences de la traite en Afrique",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Mesurer l’impact démographique de la traite pour l’Afrique.",
+      "Expliquer le cercle vicieux entre armes, guerres et captures.",
+      "Décrire les conséquences économiques, sociales et politiques.",
+      "Citer des formes de résistance à la traite."
+    ],
+    "prerequis": [
+      "Le fonctionnement du commerce triangulaire (chapitre 4).",
+      "Notions de démographie : population, natalité, mortalité.",
+      "Les royaumes sénégambiens (Cayor, Jolof, Fouta Toro)."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Que désigne le mot « razzia » ?",
+        "options": [
+          "Une attaque pour piller et capturer",
+          "Une fête",
+          "Un marché",
+          "Une récolte"
+        ],
+        "correctIndex": 0,
+        "explanation": "Attaque brutale pour piller et prendre des captifs."
+      },
+      {
+        "question": "Qui est capturé en priorité par les négriers ?",
+        "options": [
+          "Les jeunes adultes",
+          "Les rois uniquement",
+          "Les vieillards",
+          "Les marchands européens"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les hommes et femmes de 15 à 35 ans."
+      },
+      {
+        "question": "Quel royaume du Sénégal actuel a eu pour dirigeant l’Almamy Abdoul Kader Kane ?",
+        "options": [
+          "Le Fouta Toro",
+          "Le Sine",
+          "Le Saloum",
+          "Le Baol"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le Fouta Toro, dans la vallée du fleuve Sénégal."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Une saignée démographique",
+        "introduction": [
+          "La première conséquence de la traite en Afrique est humaine. Pendant plus de deux siècles, le continent perd chaque année des milliers de personnes jeunes et en bonne santé."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Des millions de victimes",
+            "contenu": [
+              "Environ **12 millions** d’Africains sont embarqués vers l’Amérique entre le XVIe et le XIXe siècle. Mais le chiffre réel des victimes est beaucoup plus élevé, car il faut ajouter ceux qui meurent pendant les **razzias**, pendant la longue marche vers la côte, dans les forts ou pendant la traversée. Les captifs ont presque toujours entre 15 et 35 ans : les négriers choisissent les plus forts, **hommes et femmes en âge de travailler et d’avoir des enfants**. Un village qui perd ses jeunes perd en même temps ses futurs parents.",
+              "Résultat : la **population africaine stagne**, alors que celles de l’Europe et de l’Asie augmentent nettement aux XVIIe et XVIIIe siècles. Certaines régions sont particulièrement touchées : la Sénégambie, la Côte de l’Or, le golfe du Bénin, le Congo et l’Angola. Des villages entiers sont abandonnés, des terres restent en friche, et des peuples se réfugient dans des zones difficiles d’accès (collines, forêts, îles) pour échapper aux raids."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Un déséquilibre des sociétés",
+            "contenu": [
+              "La traite prend plus d’hommes que de femmes, ce qui crée un **déséquilibre** entre les sexes dans les sociétés africaines. Les familles sont brisées, les enfants grandissent sans leurs parents, les anciens manquent de soutien. Les savoir-faire se transmettent moins bien, car les artisans et les cultivateurs qui les détiennent sont capturés. La peur devient une habitude : on construit des villages fortifiés, on dort armé, on évite les routes. Ce climat d’**insécurité permanente** freine les échanges, l’école coranique et l’agriculture."
+            ],
+            "attention": "Méthode et pièges fréquents : ne dites pas que « l’Afrique s’est vendue elle-même ». Certains souverains et marchands ont participé à la traite, mais le système a été conçu, financé et armé par les Européens, et la plupart des populations en ont été les victimes. Ne faites pas non plus de généralités : les effets varient selon les régions et les périodes. Donnez toujours un exemple précis (Sénégambie, Kongo, Dahomey).",
+            "tableau": {
+              "titre": "Les effets démographiques de la traite",
+              "headers": [
+                "Cause",
+                "Effet sur la population",
+                "Effet sur la société"
+              ],
+              "rows": [
+                [
+                  "Capture des 15-35 ans",
+                  "Moins de naissances et de travailleurs",
+                  "Familles brisées, manque de bras"
+                ],
+                [
+                  "Razzias et guerres",
+                  "Morts et réfugiés",
+                  "Villages abandonnés"
+                ],
+                [
+                  "Marches vers la côte",
+                  "Décès avant l’embarquement",
+                  "Peur et méfiance généralisées"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "4e-hist-05-cercle"
+        ]
+      },
+      {
+        "titre": "Insécurité, guerres et recomposition des pouvoirs",
+        "introduction": [
+          "La traite ne vide pas seulement les villages : elle transforme aussi les États et les rapports de force."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Les armes à feu et le cercle vicieux",
+            "contenu": [
+              "Les Européens donnent des **fusils** et de la poudre en échange de captifs. Un chef qui possède des armes devient plus puissant que ses voisins, ce qui l’incite à les attaquer pour prendre de nouveaux captifs et acheter encore plus de fusils. Chaque royaume est obligé de s’armer pour ne pas être vaincu, et donc de livrer des captifs. C’est un véritable **cercle vicieux** : plus il y a de guerres, plus il y a de captifs ; plus il y a de captifs, plus on peut acheter d’armes.",
+              "En Sénégambie, les guerriers de la couronne appelés **ceddo** participent à ces razzias et pillent aussi les paysans de leur propre royaume. Ailleurs, certains États s’agrandissent grâce à la traite : le **Dahomey** (Abomey) et l’**Empire ashanti** (Asante) deviennent puissants en vendant des captifs et en achetant des armes. Mais cette puissance est fragile, car elle dépend de la demande européenne et provoque une peur durable chez leurs voisins."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Mesurer un écart de population",
+                "enonce": "Une région compte 200 000 habitants. La traite en emporte 15 000 par génération pendant quatre générations. Quel est le total des pertes, et quel pourcentage de la population initiale cela représente-t-il ?",
+                "etapes": [
+                  "Les pertes sont $15\\,000 \\times 4 = 60\\,000$.",
+                  "Le pourcentage est $\\dfrac{60\\,000}{200\\,000} = 0{,}3$, soit 30 %."
+                ],
+                "conclusion": "La région perd 60 000 personnes, soit 30 % de sa population initiale, sans compter les enfants qui ne sont pas nés."
+              }
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Des royaumes fragilisés",
+            "contenu": [
+              "Dans le **Kongo**, le roi Afonso Ier, converti au christianisme, écrit en **1526** au roi du Portugal pour se plaindre : les marchands portugais enlèvent ses sujets, y compris des nobles, et dépeuplent son royaume. Sa lettre reste sans effet. Au Sénégal, la traite aggrave les rivalités entre le Cayor, le Baol, le Walo et les autres royaumes issus du Jolof. Les rois dépendent des armes et des produits européens, et les communautés musulmanes, qui refusent d’être vendues, entrent en conflit avec les souverains et leurs ceddo.",
+              "Ces tensions préparent les révolutions religieuses du XVIIIe siècle, comme celle du **Fouta Toro** en 1776. Elles expliquent aussi pourquoi l’Afrique est plus fragile face aux conquêtes coloniales du XIXe siècle : des États épuisés, divisés et dépendants des armes européennes résistent plus difficilement aux troupes françaises ou britanniques."
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Ruine économique et résistances",
+        "introduction": [
+          "La traite perturbe aussi l’économie. Mais les Africains ne subissent pas sans réagir : les résistances prennent de nombreuses formes."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Une économie appauvrie",
+            "contenu": [
+              "L’agriculture et l’artisanat manquent de bras. Les champs sont moins cultivés, les ateliers de forge, de tissage et de poterie ferment, car les artisans sont capturés ou fuient. Les marchandises européennes, souvent de peu de valeur (verroterie, tissus industriels bon marché), concurrencent les produits locaux. Les royaumes s’habituent à acheter plutôt qu’à produire, et leur économie devient dépendante d’un seul « produit » : les captifs. Le commerce de l’or, de l’ivoire ou de la gomme ne suffit pas à compenser.",
+              "Quelques effets limités existent : l’arrivée de **plantes américaines** (maïs, manioc, haricots, **arachide**) enrichit l’alimentation africaine. L’arachide, venue du Brésil, deviendra au XIXe siècle la grande culture du Sénégal. Mais ces apports ne compensent pas l’ampleur des pertes humaines. Les sociétés africaines gardent aussi leur dynamisme culturel : les langues, les religions et les musiques voyagent avec les captifs et se transforment en Amérique."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Les formes de résistance",
+            "contenu": [
+              "Les résistances sont nombreuses. À bord des navires, des captifs se **révoltent**, tuent des membres d’équipage ou se jettent à la mer. Dans les comptoirs, des évasions ont lieu. Sur le continent, des populations fuient dans des refuges ou construisent des villages fortifiés. Certains souverains s’opposent à la traite : au **Fouta Toro**, l’**Almamy Abdoul Kader Kane**, au pouvoir de 1776 à 1807, interdit le passage des convois de captifs sur son territoire et défend le principe qu’un musulman ne peut pas être vendu. Au **Kongo**, Afonso Ier proteste. Des chefs refusent de vendre leurs sujets.",
+              "Ces résistances rappellent que l’Afrique n’est pas une victime passive. Elles s’ajoutent à celles menées en Amérique, où les esclaves fuient, forment des communautés de marrons ou se soulèvent. Dans le chapitre 8, on verra que cette lutte, mêlée à celle des abolitionnistes européens, finit par abattre le système."
+            ],
+            "methode": {
+              "titre": "Rédiger un paragraphe sur les conséquences",
+              "etapes": [
+                "Annoncer une conséquence précise (démographique, politique, économique).",
+                "Donner un fait daté ou un exemple (Sénégambie, Kongo).",
+                "Expliquer le lien entre la traite et la conséquence.",
+                "Conclure par l’effet à long terme pour l’Afrique."
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Les victimes de la traite",
+        "enonce": "Pourquoi les négriers choisissent-ils surtout des captifs de 15 à 35 ans ? Quelle conséquence pour l’Afrique ?",
+        "corrige_etapes": [
+          "Ils veulent des personnes fortes, capables de travailler dans les plantations et les mines.",
+          "Ce sont aussi les adultes qui assurent les naissances et les récoltes dans les villages.",
+          "Leur perte freine la croissance de la population et affaiblit l’économie des régions touchées."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Vocabulaire",
+        "enonce": "Définissez : razzia, ceddo, cercle vicieux, résistance.",
+        "corrige_etapes": [
+          "Une razzia est une attaque rapide pour piller et capturer des hommes.",
+          "Les ceddo sont les guerriers de la couronne dans les royaumes sénégambiens, qui participent aux razzias.",
+          "Un cercle vicieux est une situation qui s’aggrave elle-même ; une résistance est une action pour refuser ou combattre la traite."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calcul de pertes",
+        "enonce": "Une région de 400 000 habitants perd 20 000 personnes par génération pendant trois générations. Quel pourcentage de la population initiale cela représente-t-il ?",
+        "corrige_etapes": [
+          "Les pertes sont $20\\,000 \\times 3 = 60\\,000$.",
+          "Le pourcentage est $\\dfrac{60\\,000}{400\\,000} = 0{,}15$, soit 15 %.",
+          "Cette perte, ajoutée aux naissances manquantes, explique la stagnation de la population africaine."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Le rôle des fusils",
+        "enonce": "Expliquez comment l’achat de fusils entretient les guerres en Afrique.",
+        "corrige_etapes": [
+          "Les chefs vendent des captifs pour acheter des armes européennes.",
+          "Les voisins doivent s’armer à leur tour pour ne pas être capturés, ce qui multiplie les razzias et les guerres.",
+          "Plus il y a de captifs vendus, plus il y a d’armes, d’où un cercle vicieux difficile à rompre."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Deux résistances",
+        "enonce": "Citez deux formes de résistance à la traite et un exemple sénégalais.",
+        "corrige_etapes": [
+          "À bord des navires, des révoltes de captifs ; sur le continent, des fuites vers des refuges.",
+          "Certains souverains refusent de collaborer, comme Afonso Ier du Kongo qui écrit au roi du Portugal en 1526.",
+          "Exemple sénégalais : l’Almamy Abdoul Kader Kane, au Fouta Toro, interdit le passage des convois de captifs."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Les conséquences de la traite en Afrique",
+        "enonce": "Sujet : montrez que la traite négrière a affaibli l’Afrique tout en suscitant des résistances.",
+        "corrige_etapes": [
+          "Introduction : environ 12 millions d’Africains sont embarqués entre le XVIe et le XIXe siècle, sans compter les victimes des razzias.",
+          "Première partie : saignée démographique (jeunes de 15 à 35 ans), déséquilibre des sociétés, villages abandonnés, stagnation de la population.",
+          "Deuxième partie : cercle vicieux des fusils et des razzias, royaumes fragilisés (Sénégambie, Kongo), économie appauvrie, mais aussi résistances (révoltes, Almamy Abdoul Kader Kane, Afonso Ier).",
+          "Conclusion : la traite laisse un continent affaibli, plus vulnérable à la colonisation du XIXe siècle."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quel âge ont le plus souvent les captifs ?",
+        "options": [
+          "15 à 35 ans",
+          "60 à 80 ans",
+          "0 à 3 ans",
+          "40 à 60 ans"
+        ],
+        "correctIndex": 0,
+        "explanation": "Des jeunes adultes en pleine force."
+      },
+      {
+        "question": "Que désigne le mot « razzia » ?",
+        "options": [
+          "Une attaque pour piller et capturer",
+          "Un impôt",
+          "Une récolte",
+          "Une prière"
+        ],
+        "correctIndex": 0,
+        "explanation": "Une attaque brutale pour capturer des captifs."
+      },
+      {
+        "question": "Qui sont les ceddo en Sénégambie ?",
+        "options": [
+          "Des guerriers de la couronne",
+          "Des marabouts",
+          "Des pêcheurs",
+          "Des marchands européens"
+        ],
+        "correctIndex": 0,
+        "explanation": "Guerriers qui servent le roi."
+      },
+      {
+        "question": "Quel roi du Kongo écrit au roi du Portugal en 1526 ?",
+        "options": [
+          "Afonso Ier",
+          "Soundiata",
+          "Askia Mohammed",
+          "Lat Dior"
+        ],
+        "correctIndex": 0,
+        "explanation": "Afonso Ier se plaint des enlèvements."
+      },
+      {
+        "question": "Quel Almamy interdit le passage des convois de captifs au Fouta Toro ?",
+        "options": [
+          "Abdoul Kader Kane",
+          "El Hadji Omar",
+          "Samory Touré",
+          "Alboury Ndiaye"
+        ],
+        "correctIndex": 0,
+        "explanation": "Abdoul Kader Kane."
+      },
+      {
+        "question": "Quel effet la traite a-t-elle sur la population africaine ?",
+        "options": [
+          "Elle stagne",
+          "Elle explose",
+          "Elle double",
+          "Elle disparaît entièrement"
+        ],
+        "correctIndex": 0,
+        "explanation": "Stagnation pendant plus de deux siècles."
+      },
+      {
+        "question": "Quelle plante américaine devient une grande culture du Sénégal ?",
+        "options": [
+          "L’arachide",
+          "Le coton industriel",
+          "Le blé",
+          "Le cacao"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’arachide, au XIXe siècle."
+      },
+      {
+        "question": "Quel État devient puissant en vendant des captifs ?",
+        "options": [
+          "Le Dahomey",
+          "Le Ghana ancien",
+          "Le Mali ancien",
+          "L’empire aztèque"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le Dahomey (Abomey), comme l’Asante."
+      },
+      {
+        "question": "Que signifie « cercle vicieux » ?",
+        "options": [
+          "Une situation qui s’aggrave d’elle-même",
+          "Une danse",
+          "Un impôt",
+          "Une alliance"
+        ],
+        "correctIndex": 0,
+        "explanation": "Armes, guerres, captifs, armes…"
+      },
+      {
+        "question": "Quelle forme de résistance existe à bord des navires ?",
+        "options": [
+          "Les révoltes de captifs",
+          "Les foires",
+          "Les élections",
+          "Les écoles"
+        ],
+        "correctIndex": 0,
+        "explanation": "Des captifs se révoltent."
+      },
+      {
+        "question": "Pourquoi l’Afrique est-elle plus fragile au XIXe siècle ?",
+        "options": [
+          "Ses États sont affaiblis par la traite",
+          "Elle manque d’eau",
+          "Elle est trop peuplée",
+          "Elle n’a pas de royaumes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les États sont épuisés et divisés."
+      }
+    ],
+    "fiche_memo": [
+      "Environ 12 millions d’embarqués, plus les victimes des razzias et des marches.",
+      "Les captifs ont 15 à 35 ans : la population africaine stagne.",
+      "Cercle vicieux : fusils, razzias, captifs, nouveaux fusils.",
+      "Royaumes fragilisés (Kongo, Sénégambie), certains s’agrandissent (Dahomey, Asante).",
+      "Économie appauvrie : agriculture et artisanat manquent de bras.",
+      "Résistances : révoltes, Afonso Ier (1526), Almamy Abdoul Kader Kane (Fouta Toro)."
+    ],
+    "lexique": [
+      {
+        "terme": "Razzia",
+        "definition": "Attaque rapide pour piller et capturer des hommes."
+      },
+      {
+        "terme": "Ceddo",
+        "definition": "Guerriers de la couronne dans les royaumes sénégambiens."
+      },
+      {
+        "terme": "Saignée démographique",
+        "definition": "Perte massive d’habitants qui freine la croissance de la population."
+      },
+      {
+        "terme": "Cercle vicieux",
+        "definition": "Situation qui s’aggrave elle-même."
+      },
+      {
+        "terme": "Almamy",
+        "definition": "Chef religieux et politique du Fouta Toro après 1776."
+      },
+      {
+        "terme": "Dahomey",
+        "definition": "Royaume du golfe de Guinée devenu puissant par la traite."
+      },
+      {
+        "terme": "Résistance",
+        "definition": "Action pour refuser ou combattre la traite."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Chiffre",
+        "front": "Âge des captifs ?",
+        "back": "De 15 à 35 ans."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’une razzia ?",
+        "back": "Une attaque pour piller et capturer."
+      },
+      {
+        "tag": "Cause",
+        "front": "Comment fonctionne le cercle vicieux ?",
+        "back": "Fusils, guerres, captifs, nouveaux fusils."
+      },
+      {
+        "tag": "Date",
+        "front": "Que fait Afonso Ier en 1526 ?",
+        "back": "Il écrit au roi du Portugal pour protester."
+      },
+      {
+        "tag": "Personnage",
+        "front": "Qui est Abdoul Kader Kane ?",
+        "back": "Almamy du Fouta Toro qui interdit les convois de captifs."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment rédiger un paragraphe sur les conséquences ?",
+        "back": "Conséquence, fait daté, explication, effet à long terme."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : La traite négrière",
+    "resume_court": "Mesurer les effets de la traite sur l’Afrique : pertes humaines, insécurité et guerres, ruine des économies et des sociétés, mais aussi résistances des peuples et de certains souverains.",
+    "schemas": [
+      {
+        "id": "4e-hist-05-cercle",
+        "titre": "Le cercle vicieux de la traite",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma du cercle vicieux de la traite en Afrique : fusils européens, guerres et razzias, captifs vendus, royaumes affaiblis, puis nouveau besoin de fusils\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le cercle vicieux de la traite</text>\n  <rect x=\"20\" y=\"45\" width=\"150\" height=\"80\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"95\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Fusils et pacotille</text><text x=\"95\" y=\"94\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">achetés aux Européens</text>\n  <line x1=\"172\" y1=\"85\" x2=\"179\" y2=\"85\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"179,77 193,85 179,93\" fill=\"#0F172A\"/>\n  <rect x=\"195\" y=\"45\" width=\"150\" height=\"80\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"270\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Guerres et razzias</text><text x=\"270\" y=\"94\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pour capturer des hommes</text>\n  <line x1=\"347\" y1=\"85\" x2=\"354\" y2=\"85\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"354,77 368,85 354,93\" fill=\"#0F172A\"/>\n  <rect x=\"370\" y=\"45\" width=\"150\" height=\"80\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"445\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Captifs vendus</text><text x=\"445\" y=\"94\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">contre de nouvelles armes</text>\n  <line x1=\"522\" y1=\"85\" x2=\"529\" y2=\"85\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"529,77 543,85 529,93\" fill=\"#0F172A\"/>\n  <rect x=\"545\" y=\"45\" width=\"155\" height=\"80\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"622\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Royaumes affaiblis</text><text x=\"622\" y=\"94\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">insécurité, économie ruinée</text>\n  <polyline points=\"622,127 622,155 95,155 95,133\" fill=\"none\" stroke=\"#E85D3F\" stroke-width=\"3\"/>\n  <polygon points=\"87,135 95,127 103,135\" fill=\"#E85D3F\"/>\n  <text x=\"360\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">Le besoin de nouveaux fusils recommence : cercle vicieux</text>\n  <rect x=\"20\" y=\"185\" width=\"680\" height=\"75\" rx=\"10\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Résistances</text><text x=\"360\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Révoltes à bord, refus de l’Almamy Abdoul Kader Kane au Fouta Toro</text><text x=\"360\" y=\"247\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Lettres du roi du Kongo Afonso Ier au roi du Portugal (1526)</text>\n  <text x=\"360\" y=\"295\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Conséquence durable : des régions entières du Sénégal sont vidées de leurs hommes</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Fusils achetés aux Européens, puis guerres et razzias pour capturer des hommes."
+          },
+          {
+            "num": 2,
+            "label": "Captifs vendus contre de nouvelles armes : royaumes affaiblis, économie ruinée."
+          },
+          {
+            "num": 3,
+            "label": "Résistances : révoltes à bord, refus de l’Almamy du Fouta Toro, lettres du roi du Kongo."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-hist-06-traite-consequences-monde",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 6,
+    "titre_chapitre": "Conséquences en Europe, en Amérique et en Asie",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Expliquer comment la traite enrichit l’Europe occidentale.",
+      "Décrire les transformations démographiques et culturelles des Amériques.",
+      "Présenter les effets de la traite dans l’océan Indien et en Asie.",
+      "Montrer le caractère inégal du bilan de la traite pour les continents."
+    ],
+    "prerequis": [
+      "Le commerce triangulaire (chapitre 4).",
+      "Les conséquences de la traite en Afrique (chapitre 5).",
+      "Notions de capital, d’industrie et de métissage."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel port français est un grand port négrier ?",
+        "options": [
+          "Nantes",
+          "Lyon",
+          "Grenoble",
+          "Dijon"
+        ],
+        "correctIndex": 0,
+        "explanation": "Nantes, avec Bordeaux et La Rochelle."
+      },
+      {
+        "question": "Quelle musique est née chez les descendants d’esclaves aux États-Unis ?",
+        "options": [
+          "Le jazz et le blues",
+          "La valse",
+          "Le tango",
+          "Le flamenco"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le blues, puis le jazz."
+      },
+      {
+        "question": "Que produit une raffinerie ?",
+        "options": [
+          "Du sucre raffiné",
+          "Du fer",
+          "Du verre",
+          "Du papier"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle transforme le sucre brut en sucre blanc."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "En Europe : accumulation de richesses",
+        "introduction": [
+          "La traite a profondément transformé l’Europe de l’Ouest. Les villes de la façade atlantique et les familles d’armateurs s’y sont enrichies de façon spectaculaire."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les ports négriers",
+            "contenu": [
+              "Les grands ports comme **Nantes**, **Bordeaux**, **La Rochelle** en France, **Liverpool** et **Bristol** en Angleterre, **Lisbonne** au Portugal ou **Amsterdam** aux Pays-Bas organisent des milliers d’expéditions. Les armateurs y équipent les navires, des banquiers financent le voyage, des assureurs couvrent les risques, des artisans fabriquent les tissus, les armes et les chaînes. Au XVIIIe siècle, la ville de Nantes envoie à elle seule plus de 1 400 expéditions négrières, et Liverpool devient le premier port négrier d’Europe.",
+              "Les produits rapportés d’Amérique, comme le **sucre**, le **coton**, le **café**, le **tabac** et le **cacao**, sont raffinés ou transformés dans les villes. Les **raffineries de sucre**, les ateliers de textile et les manufactures de tabac emploient des milliers d’ouvriers. Des palais, des places et des théâtres sont construits avec ces bénéfices. Les fortunes des familles de négociants se transmettent et se placent dans l’immobilier, les banques et les domaines agricoles."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les capitaux de l’industrialisation",
+            "contenu": [
+              "Les profits du commerce colonial constituent une partie des **capitaux** qui financent la révolution industrielle, en particulier en Angleterre. Les historiens discutent de l’importance exacte de ce rôle, mais s’accordent sur un point : la traite et les plantations ont permis d’accumuler de l’argent, de développer la banque, l’assurance, les chantiers navals, et d’ouvrir des marchés pour les produits fabriqués en Europe (textile, quincaillerie). Le coton cultivé par des esclaves en Amérique alimente les usines de Manchester.",
+              "La traite renforce aussi la **puissance maritime** des États : chantiers navals, marins expérimentés, flottes de guerre pour protéger les routes. Elle favorise la rivalité entre les grandes puissances (France, Angleterre, Hollande), qui se disputent les îles à sucre. Mais elle développe aussi, par contraste, des idées nouvelles : l’horreur de l’esclavage inspire des philosophes et des militants qui ouvriront le mouvement abolitionniste (chapitre 8)."
+            ],
+            "attention": "Méthode et pièges fréquents : ne dites pas que la traite « explique à elle seule » la révolution industrielle. C’est l’un des facteurs, avec le charbon, les inventions techniques et l’épargne. Évitez aussi les chiffres inventés : utilisez les ordres de grandeur du cours. Enfin, n’oubliez pas que les profits ne bénéficient pas à toute la population européenne, mais surtout aux armateurs, aux banquiers et aux planteurs.",
+            "tableau": {
+              "titre": "Les bénéfices de la traite pour l’Europe",
+              "headers": [
+                "Domaine",
+                "Effet",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Commerce",
+                  "Enrichissement des ports",
+                  "Nantes, Bordeaux, Liverpool"
+                ],
+                [
+                  "Industrie",
+                  "Raffineries, textile, chantiers navals",
+                  "Sucre raffiné, coton de Manchester"
+                ],
+                [
+                  "Finance",
+                  "Banques et assurances",
+                  "Capitaux placés dans les usines"
+                ],
+                [
+                  "Puissance",
+                  "Flottes plus nombreuses",
+                  "Rivalités maritimes entre États"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "4e-hist-06-bilan"
+        ]
+      },
+      {
+        "titre": "En Amérique : plantations, peuplement et cultures nouvelles",
+        "introduction": [
+          "Pour l’Amérique, la traite signifie le peuplement forcé de régions entières et la naissance de sociétés fondées sur l’inégalité."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Des sociétés de plantation",
+            "contenu": [
+              "Plus de **dix millions d’Africains** arrivent en Amérique, surtout au **Brésil** (près de la moitié), dans les **Antilles** (Saint-Domingue, Cuba, Jamaïque, Martinique, Guadeloupe) et dans le Sud des **États-Unis**. Dans ces régions, les esclaves forment parfois la majorité de la population. Ils travaillent du lever au coucher du soleil dans les champs de canne, de coton, de tabac, sous la surveillance de contremaîtres. La société est très inégale : au sommet, les planteurs blancs ; au milieu, des libres de couleur ; à la base, les esclaves.",
+              "Le système produit une **ségrégation** et un **racisme** durables. Les lois et les habitudes classent les personnes selon leur origine et leur couleur de peau. Même après l’abolition de l’esclavage, ces inégalités persistent pendant longtemps : lois ségrégationnistes dans le Sud des États-Unis jusqu’aux années 1960, discriminations au Brésil et aux Antilles. Étudier cette histoire aide à comprendre les luttes pour l’égalité des droits, comme celles de Martin Luther King."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer une part",
+                "enonce": "Sur environ 10 millions d’Africains arrivés en Amérique, 4 millions vont au Brésil. Quelle part cela représente-t-il ?",
+                "etapes": [
+                  "La part est $\\dfrac{4}{10} = 0{,}4$, soit 40 %."
+                ],
+                "conclusion": "Le Brésil reçoit environ quatre captifs sur dix, ce qui en fait le plus grand pays d’arrivée de la traite."
+              }
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Une culture afro-américaine",
+            "contenu": [
+              "Malgré l’oppression, les Africains et leurs descendants conservent et transforment leurs cultures. De ce mélange avec les cultures européennes et amérindiennes naissent des créations nouvelles : le **blues**, le **jazz**, le **gospel** et le **rock** aux États-Unis ; la **samba** et la **capoeira** au Brésil ; le **reggae** en Jamaïque ; le **vaudou** et le **candomblé** pour les religions ; des langues créoles ; des cuisines (gombo, feijoada) ; des contes, comme ceux de Bouki l’hyène et de Leuk le lièvre, héros des récits wolof devenus célèbres aux Antilles et en Haïti.",
+              "Beaucoup de rythmes d’Afrique de l’Ouest, dont ceux du Sénégal, se retrouvent dans ces musiques. Le **tambour**, le chant à plusieurs voix, la danse et la parole improvisée sont des héritages africains. Aujourd’hui, des artistes sénégalais comme Youssou N’Dour dialoguent avec des musiciens des Amériques. Le retour de personnes d’ascendance africaine vers le Sénégal, notamment à Gorée, est devenu un acte de mémoire et de réconciliation."
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "En Asie et dans l’océan Indien",
+        "introduction": [
+          "La traite ne concerne pas seulement l’Atlantique. Elle a aussi des effets dans l’océan Indien et soutient l’expansion européenne en Asie."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Des profits qui financent l’expansion",
+            "contenu": [
+              "Les profits tirés de l’Amérique et de l’Afrique aident les compagnies européennes à armer des navires et des soldats pour l’Asie. La **Compagnie hollandaise des Indes orientales** et la **Compagnie britannique des Indes** s’appuient sur des capitaux nés du grand commerce. Les marchandises asiatiques (soie, épices, thé, indiennes) sont parfois échangées contre des captifs en Afrique : les cotonnades indiennes servent de monnaie d’échange sur les côtes africaines.",
+              "Ces échanges renforcent la domination des Européens sur les mers, mais pas encore sur les terres asiatiques, qui résistent jusqu’au XIXe siècle. L’Inde, par exemple, passe sous contrôle britannique par étapes, à partir de la bataille de Plassey en 1757. Dans ce processus, la richesse accumulée grâce à la traite joue un rôle de soutien."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Les îles de l’océan Indien",
+            "contenu": [
+              "Dans l’**océan Indien**, des captifs d’Afrique orientale et de Madagascar sont déportés vers les **Mascareignes** (La Réunion, île Maurice) et vers les plantations de sucre ou de girofle. Les Français y développent des plantations à partir du XVIIIe siècle. Une traite orientale, à destination du monde arabe et de l’Inde, existe depuis des siècles et se poursuit, notamment depuis Zanzibar. Elle est parfois appelée traite arabo-musulmane, bien que les acteurs en soient divers.",
+              "Ces traites ont des effets semblables à ceux de la traite atlantique, avec des pertes humaines et des déplacements de populations, mais elles sont moins étudiées. En comparant les trois traites (atlantique, orientale, transsaharienne), on comprend que l’esclavage a touché de nombreuses régions, mais que la traite atlantique, par son ampleur et sa durée, a eu le plus de conséquences sur les Amériques et l’Europe."
+            ],
+            "methode": {
+              "titre": "Faire un bilan historique",
+              "etapes": [
+                "Choisir les espaces à comparer (Afrique, Europe, Amérique, Asie).",
+                "Pour chacun, indiquer les gains et les pertes avec des exemples précis.",
+                "Nuancer : distinguer les bénéficiaires et les victimes.",
+                "Conclure par un jugement argumenté."
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Les ports négriers",
+        "enonce": "Citez quatre ports négriers européens et deux activités qu’ils développent grâce à la traite.",
+        "corrige_etapes": [
+          "Nantes, Bordeaux, Liverpool et Bristol sont de grands ports négriers ; Lisbonne et Amsterdam aussi.",
+          "Ils développent des raffineries de sucre et des ateliers de textile.",
+          "Ils développent aussi les banques, les assurances et les chantiers navals."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Vocabulaire",
+        "enonce": "Définissez : raffinerie, ségrégation, créole, afro-américain.",
+        "corrige_etapes": [
+          "Une raffinerie est une usine qui transforme le sucre brut en sucre blanc.",
+          "La ségrégation est la séparation légale ou de fait entre groupes selon l’origine ou la couleur.",
+          "Une langue créole est née du contact entre langues d’Europe et d’Afrique ; afro-américain qualifie ce qui vient des descendants d’Africains aux Amériques."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calcul de part",
+        "enonce": "Sur 10 millions d’Africains arrivés en Amérique, 4 millions vont au Brésil et 1 million aux États-Unis. Quelles parts cela représente-t-il ?",
+        "corrige_etapes": [
+          "Brésil : $\\dfrac{4}{10} = 0{,}4$, soit 40 %.",
+          "États-Unis : $\\dfrac{1}{10} = 0{,}1$, soit 10 %.",
+          "Le Brésil reçoit donc quatre fois plus de captifs que les États-Unis."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Traite et industrie",
+        "enonce": "Expliquez en quoi la traite a contribué à enrichir l’Europe et à préparer l’industrialisation.",
+        "corrige_etapes": [
+          "Elle enrichit les ports, les armateurs et les banquiers, grâce au commerce du sucre, du coton et des captifs.",
+          "Ces capitaux financent usines, chantiers navals et banques, notamment en Angleterre.",
+          "Le coton cultivé par des esclaves approvisionne les usines de Manchester, mais ce n’est qu’un facteur parmi d’autres."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Héritages culturels",
+        "enonce": "Citez trois créations culturelles nées chez les descendants d’Africains aux Amériques et leur lien avec l’Afrique.",
+        "corrige_etapes": [
+          "Le jazz et le blues aux États-Unis, la samba au Brésil, le reggae en Jamaïque.",
+          "Elles reprennent des rythmes, des chants et des instruments d’Afrique de l’Ouest, comme le tambour.",
+          "Elles se sont enrichies au contact des cultures européennes et amérindiennes, d’où leur caractère métissé."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Un bilan pour le monde",
+        "enonce": "Sujet : montrez que la traite a transformé les trois continents bordant l’Atlantique.",
+        "corrige_etapes": [
+          "Introduction : environ 12 millions d’Africains sont embarqués entre le XVIe et le XIXe siècle pour le profit de l’Europe.",
+          "En Europe : enrichissement des ports (Nantes, Liverpool), raffineries, banques, capitaux pour l’industrie, puissance maritime renforcée.",
+          "En Amérique : plus de dix millions d’Africains, sociétés de plantation, racisme et ségrégation durables, mais aussi culture afro-américaine (jazz, samba, reggae) ; en Asie et dans l’océan Indien : compagnies financées, plantations des Mascareignes.",
+          "Conclusion : un bilan inégal, qui enrichit l’Europe et les planteurs, mais dévaste l’Afrique et marque durablement les sociétés américaines."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quel port anglais est le premier port négrier d’Europe ?",
+        "options": [
+          "Liverpool",
+          "Londres seulement",
+          "Manchester",
+          "Oxford"
+        ],
+        "correctIndex": 0,
+        "explanation": "Liverpool, au XVIIIe siècle."
+      },
+      {
+        "question": "Où va près de la moitié des captifs africains arrivés en Amérique ?",
+        "options": [
+          "Au Brésil",
+          "Au Canada",
+          "En Argentine",
+          "Au Mexique"
+        ],
+        "correctIndex": 0,
+        "explanation": "Au Brésil."
+      },
+      {
+        "question": "Quelle musique est née aux États-Unis chez les descendants d’esclaves ?",
+        "options": [
+          "Le jazz",
+          "La valse",
+          "Le fado",
+          "L’opéra"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le jazz, avec le blues."
+      },
+      {
+        "question": "Que fabrique une raffinerie de sucre ?",
+        "options": [
+          "Du sucre blanc",
+          "Des fusils",
+          "Du papier",
+          "Du fer"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle raffine le sucre brut."
+      },
+      {
+        "question": "Où est née la samba ?",
+        "options": [
+          "Au Brésil",
+          "Au Canada",
+          "En Chine",
+          "En Égypte"
+        ],
+        "correctIndex": 0,
+        "explanation": "Au Brésil."
+      },
+      {
+        "question": "Que signifie « ségrégation » ?",
+        "options": [
+          "Séparation entre groupes selon l’origine",
+          "Un impôt",
+          "Une fête",
+          "Un traité"
+        ],
+        "correctIndex": 0,
+        "explanation": "Séparation légale ou de fait."
+      },
+      {
+        "question": "Quelle compagnie hollandaise commerce avec l’Asie ?",
+        "options": [
+          "La Compagnie des Indes orientales",
+          "La Compagnie du Sénégal",
+          "La Banque de France",
+          "La Ligue hanséatique"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle est fondée en 1602."
+      },
+      {
+        "question": "Quelle île de l’océan Indien est une plantation française de sucre ?",
+        "options": [
+          "La Réunion",
+          "Gorée",
+          "Carabane",
+          "Zanzibar seulement"
+        ],
+        "correctIndex": 0,
+        "explanation": "La Réunion (Mascareignes)."
+      },
+      {
+        "question": "En quelle année la bataille de Plassey ouvre-t-elle la domination britannique en Inde ?",
+        "options": [
+          "1757",
+          "1444",
+          "1848",
+          "1960"
+        ],
+        "correctIndex": 0,
+        "explanation": "1757."
+      },
+      {
+        "question": "Que cultivent surtout les esclaves du Sud des États-Unis ?",
+        "options": [
+          "Le coton et le tabac",
+          "Le blé",
+          "La vigne",
+          "L’olivier"
+        ],
+        "correctIndex": 0,
+        "explanation": "Coton, tabac, riz."
+      },
+      {
+        "question": "Quel héritage africain est central dans le blues et le jazz ?",
+        "options": [
+          "Le rythme et le chant",
+          "Le violon",
+          "L’orgue",
+          "La harpe celtique"
+        ],
+        "correctIndex": 0,
+        "explanation": "Rythmes, chants, appels et réponses."
+      }
+    ],
+    "fiche_memo": [
+      "Ports négriers : Nantes, Bordeaux, Liverpool, Bristol, Lisbonne.",
+      "Les profits de la traite financent banques, raffineries et capitaux pour l’industrie.",
+      "Plus de dix millions d’Africains en Amérique, près de la moitié au Brésil.",
+      "Sociétés de plantation, racisme et ségrégation durables.",
+      "Cultures afro-américaines : blues, jazz, samba, reggae, créole.",
+      "Océan Indien : Mascareignes, traite orientale, compagnies des Indes."
+    ],
+    "lexique": [
+      {
+        "terme": "Port négrier",
+        "definition": "Port d’où partent les navires qui pratiquent la traite."
+      },
+      {
+        "terme": "Raffinerie",
+        "definition": "Usine qui purifie le sucre brut."
+      },
+      {
+        "terme": "Armateur",
+        "definition": "Personne qui équipe et finance des navires."
+      },
+      {
+        "terme": "Ségrégation",
+        "definition": "Séparation de groupes selon l’origine ou la couleur de peau."
+      },
+      {
+        "terme": "Afro-américain",
+        "definition": "Qui concerne les descendants d’Africains aux Amériques."
+      },
+      {
+        "terme": "Créole",
+        "definition": "Langue ou culture née du contact entre Européens, Africains et autochtones."
+      },
+      {
+        "terme": "Mascareignes",
+        "definition": "Îles de l’océan Indien : La Réunion, île Maurice, Rodrigues."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Lieu",
+        "front": "Premier port négrier d’Europe ?",
+        "back": "Liverpool."
+      },
+      {
+        "tag": "Chiffre",
+        "front": "Part des captifs arrivés au Brésil ?",
+        "back": "Près de la moitié."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’une raffinerie ?",
+        "back": "Une usine qui transforme le sucre brut en sucre blanc."
+      },
+      {
+        "tag": "Culture",
+        "front": "Quelles musiques naissent chez les descendants d’esclaves ?",
+        "back": "Blues, jazz, samba, reggae."
+      },
+      {
+        "tag": "Cause",
+        "front": "Comment la traite aide-t-elle l’industrie ?",
+        "back": "Elle fournit des capitaux et des marchés."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment faire un bilan historique ?",
+        "back": "Espaces, gains et pertes, nuance, conclusion."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : La traite négrière",
+    "resume_court": "Étudier les effets de la traite hors d’Afrique : enrichissement des ports européens et préparation de l’industrialisation, naissance de sociétés esclavagistes puis métissées en Amérique, effets sur l’océan Indien et l’Asie.",
+    "schemas": [
+      {
+        "id": "4e-hist-06-bilan",
+        "titre": "Les conséquences de la traite hors d’Afrique",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des conséquences de la traite hors d’Afrique : enrichissement des ports et de l’industrie en Europe, société de plantation et culture afro-américaine en Amérique, plantations des îles de l’océan Indien et intérêts en Asie\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Une traite, trois continents transformés</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"150\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"127\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">EUROPE</text><text x=\"127\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Ports : Nantes, Bordeaux,</text><text x=\"127\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Liverpool, Bristol, Lisbonne</text><text x=\"127\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Banques, assurances, raffineries</text><text x=\"127\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Capitaux pour l’industrie</text><text x=\"127\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Enrichissement</text>\n  <rect x=\"252\" y=\"40\" width=\"215\" height=\"150\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">AMÉRIQUE</text><text x=\"360\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Plantations de sucre, coton</text><text x=\"360\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Brésil, Antilles, Sud des États-Unis</text><text x=\"360\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Peuplement africain forcé</text><text x=\"360\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Blues, jazz, samba, reggae</text><text x=\"360\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Sociétés esclavagistes puis métissées</text>\n  <rect x=\"485\" y=\"40\" width=\"215\" height=\"150\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"592\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">ASIE ET OCÉAN INDIEN</text><text x=\"592\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Compagnies des Indes</text><text x=\"592\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">financées par les profits</text><text x=\"592\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Mascareignes : sucre</text><text x=\"592\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">et traite vers l’océan Indien</text><text x=\"592\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Puissance maritime renforcée</text>\n  <rect x=\"20\" y=\"210\" width=\"680\" height=\"70\" rx=\"10\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"234\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Un bilan inégal</text>\n  <text x=\"360\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">L’Europe et les planteurs s’enrichissent ; l’Afrique est vidée de ses habitants</text><text x=\"360\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Les descendants des captifs construisent des cultures nouvelles</text>\n  <text x=\"360\" y=\"312\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Comparaison : la musique sénégalaise (mbalax) garde des liens rythmiques avec les musiques afro-américaines</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Europe : ports, banques, raffineries, capitaux pour l’industrie."
+          },
+          {
+            "num": 2,
+            "label": "Amérique : plantations, peuplement africain forcé, cultures afro-américaines."
+          },
+          {
+            "num": 3,
+            "label": "Asie et océan Indien : financement des compagnies, plantations des Mascareignes."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-hist-07-traite-senegal",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 7,
+    "titre_chapitre": "La traite au Sénégal",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Localiser les comptoirs de la traite au Sénégal.",
+      "Expliquer le rôle des compagnies, des signares et des royaumes.",
+      "Citer les produits échangés : captifs, gomme arabique, or.",
+      "Décrire les effets de la traite sur les sociétés sénégambiennes."
+    ],
+    "prerequis": [
+      "Le commerce triangulaire (chapitre 4).",
+      "Les conséquences de la traite en Afrique (chapitre 5).",
+      "Les royaumes issus du Jolof (Cayor, Baol, Walo, Sine, Saloum)."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quelle ville est fondée en 1659 à l’embouchure du fleuve Sénégal ?",
+        "options": [
+          "Saint-Louis",
+          "Dakar",
+          "Thiès",
+          "Kaolack"
+        ],
+        "correctIndex": 0,
+        "explanation": "Saint-Louis, fondée par les Français."
+      },
+      {
+        "question": "Qu’est-ce que la gomme arabique ?",
+        "options": [
+          "Une résine de l’acacia",
+          "Un tissu",
+          "Un métal",
+          "Un poisson"
+        ],
+        "correctIndex": 0,
+        "explanation": "Récoltée surtout par les Maures, elle sert à fixer les teintures."
+      },
+      {
+        "question": "Quelle île est située à environ 3 km de Dakar ?",
+        "options": [
+          "Gorée",
+          "Carabane",
+          "Fadiouth",
+          "Saint-Louis"
+        ],
+        "correctIndex": 0,
+        "explanation": "Gorée, ancien comptoir de la traite."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les comptoirs du Sénégal",
+        "introduction": [
+          "La côte sénégalaise est l’une des premières approchées par les Européens. Pendant trois siècles, elle est un lieu de rivalités entre puissances, qui y installent des forts et des compagnies de commerce."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Portugais, Hollandais, Anglais, Français",
+            "contenu": [
+              "Les **Portugais** arrivent les premiers, au Cap-Vert en **1444**. Ils s’installent sur la **Petite Côte** (Joal, Portudal, Rufisque), où des marchands portugais et métis, appelés **lançados**, vivent auprès des Sérères et des Wolofs et achètent des captifs, du cuir et de la cire. Au **XVIIe siècle**, les **Hollandais** s’emparent de Gorée (1617), puis les **Anglais** (1664) et les **Français**, qui s’imposent à Gorée en 1677, après une expédition de l’amiral d’Estrées. Cette île de rocher est facile à défendre et sert de base de stockage.",
+              "Sur le fleuve, les Français de la compagnie de Rouen, dirigés par **Thomas Lambert**, fondent en **1659** le fort de **Saint-Louis**, sur l’île de N’Dar. La ville devient la capitale du comptoir du Sénégal. La **Compagnie du Sénégal**, puis la **Compagnie des Indes**, reçoivent le monopole du commerce avec le roi de France. Les directeurs comme **André Brüe**, au début du XVIIIe siècle, remontent le fleuve jusqu’au Galam pour chercher l’or et les captifs. En 1763, le traité de Paris donne le Sénégal aux Anglais, qui le rendent aux Français en 1783."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "La Gambie et la Casamance",
+            "contenu": [
+              "Plus au sud, le fleuve **Gambie** est le deuxième grand axe du commerce. Les Anglais y tiennent **Fort James**, tandis que les Français ont le comptoir d’**Albreda**. Les deux puissances se surveillent. La Gambie fournit des captifs venus des régions situées en amont. En **Casamance**, les Portugais de **Ziguinchor** commercent avec les Diolas et les Mandingues. La côte sénégambienne forme donc une succession de postes où les navires viennent charger."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confondez pas Saint-Louis et Gorée. Saint-Louis est sur le fleuve, au nord, et exporte surtout la gomme ; Gorée est face à Dakar, au sud du Cap-Vert, et sert surtout de lieu de stockage des captifs. Ne confondez pas non plus la date de fondation (1659) avec celle de l’abolition (1848). Enfin, évitez de dire que Gorée a été le plus grand port de la traite : l’île reste modeste en nombre de captifs, mais très forte comme symbole.",
+            "tableau": {
+              "titre": "Les principaux comptoirs de la Sénégambie",
+              "headers": [
+                "Comptoir",
+                "Puissance dominante",
+                "Date repère",
+                "Produits recherchés"
+              ],
+              "rows": [
+                [
+                  "Saint-Louis",
+                  "France",
+                  "Fondé en 1659",
+                  "Gomme, captifs, or du Galam"
+                ],
+                [
+                  "Gorée",
+                  "Hollande, puis France",
+                  "1617, 1677",
+                  "Captifs, cuirs, cire, ivoire"
+                ],
+                [
+                  "Rufisque, Portudal, Joal",
+                  "Portugal, puis France",
+                  "XVIe siècle",
+                  "Captifs, cuirs, cire"
+                ],
+                [
+                  "Fort James, Albreda",
+                  "Angleterre, France",
+                  "XVIIe siècle",
+                  "Captifs de l’intérieur"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "4e-hist-07-senegambie"
+        ]
+      },
+      {
+        "titre": "Les acteurs et les produits de la traite sénégalaise",
+        "introduction": [
+          "La traite au Sénégal ne se résume pas à des navires étrangers. Elle fait intervenir des sociétés locales et un métissage particulier."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Signares, traitants et habitants",
+            "contenu": [
+              "À Gorée et à Saint-Louis vivent des femmes métisses ou africaines, les **signares** (du portugais *senhora*), qui s’unissent aux officiers et aux négociants européens par un « **mariage à la mode du pays** ». Elles possèdent des maisons, des captifs domestiques, des bateaux et dirigent de véritables affaires. Les plus célèbres, comme **Anne Pépin** à Gorée ou **Caty Louette**, sont des intermédiaires essentielles du commerce. Leurs descendants forment la communauté des **habitants**, une élite urbaine qui jouera un rôle important au XIXe siècle.",
+              "Les **traitants** sont des marchands, souvent noirs ou métis, qui remontent les fleuves pour acheter des captifs, de la gomme ou des peaux, puis les vendent aux compagnies. Les **laptots** sont des marins africains employés sur les bateaux du fleuve. Cette société est donc très liée à l’économie atlantique, avec des maisons à étages, un mode de vie original et une grande inégalité entre libres et captifs. Ce mélange nourrit la culture saint-louisienne et goréenne, aujourd’hui un patrimoine."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Captifs, gomme, or et ivoire",
+            "contenu": [
+              "Les comptoirs sénégalais exportent des **captifs**, mais aussi de la **gomme arabique**, récoltée par les Maures de la rive nord, qui devient le principal produit du fleuve au XVIIIe siècle. Cette résine est vendue aux manufactures textiles d’Europe pour fixer les teintures. Le Galam, en amont, fournit de l’**or** et de l’**ivoire**. En échange, les Européens apportent des tissus indiens, de la verroterie, du fer, de l’eau-de-vie et des **fusils**. La Sénégambie fournit environ **5 %** des captifs de toute la traite atlantique, soit plusieurs centaines de milliers de personnes sur trois siècles.",
+              "Ces captifs viennent de l’intérieur : prisonniers de guerre, personnes condamnées pour dettes ou pour crimes, victimes de razzias menées par les ceddo, ou personnes capturées dans le Haut-Sénégal et le Bambouk. Ils sont enfermés dans les forts de Saint-Louis et de Gorée, puis embarqués sur des navires qui les mènent vers les Antilles, surtout Saint-Domingue et la Louisiane."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer une part du total",
+                "enonce": "Si la Sénégambie fournit 5 % des 12 millions de captifs embarqués, combien de personnes cela représente-t-il ?",
+                "etapes": [
+                  "On calcule $12\\,000\\,000 \\times 0{,}05 = 600\\,000$."
+                ],
+                "conclusion": "La Sénégambie fournit environ 600 000 captifs : un chiffre énorme pour une région aussi étroite."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Effets sur les royaumes et résistances",
+        "introduction": [
+          "La traite transforme profondément la vie politique et sociale de la Sénégambie. Elle provoque aussi des résistances importantes."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Guerres, ceddo et instabilité",
+            "contenu": [
+              "Les royaumes du **Cayor**, du **Baol**, du **Walo**, du **Sine** et du **Saloum**, qui ont succédé au Jolof, achètent des armes aux compagnies. Pour les payer, les souverains vendent des captifs pris dans des guerres ou dans des razzias menées contre les villages. Les **ceddo**, guerriers de la couronne, pillent les paysans, ce qui provoque la colère de la population et des marabouts. La **vallée du fleuve**, où le Walo est constamment attaqué par les Maures et les Français, se vide peu à peu de ses habitants.",
+              "Les populations de la **Petite Côte** et du Cayor subissent des raids réguliers. Certains peuples, comme les Sérères du Sine, se protègent en s’établissant dans des zones difficiles d’accès et en fortifiant leurs villages. Dans la région de Dakar, les **Lébous**, pêcheurs et agriculteurs, s’organisent en communauté autonome, en s’appuyant sur la mer, et cherchent à garder leur indépendance face aux rois du Cayor et aux Européens."
+            ],
+            "methode": {
+              "titre": "Étudier un comptoir",
+              "etapes": [
+                "Situer le comptoir sur une carte (fleuve, côte, île).",
+                "Dire qui l’a fondé, à quelle date et pour quel produit.",
+                "Identifier les acteurs (compagnie, signares, rois).",
+                "Expliquer son rôle dans la traite et ses effets sur la région."
+              ]
+            }
+          },
+          {
+            "numero": "3.2",
+            "titre": "Résistances et mémoire",
+            "contenu": [
+              "Plusieurs formes de résistance existent. Les **marabouts** dénoncent la vente des musulmans libres. Au **Fouta Toro**, l’**Almamy Abdoul Kader Kane** interdit le passage des convois de captifs à la fin du XVIIIe siècle. Des captifs s’évadent des forts ou se révoltent sur les navires. Des villages se déplacent loin de la côte. Au Walo ou au Cayor, des paysans refusent de payer les impôts aux ceddo. Ces mouvements annoncent les **révolutions maraboutiques** du XVIIIe et du XIXe siècle.",
+              "Aujourd’hui, la mémoire de la traite est très vive au Sénégal. **Gorée**, classée au patrimoine mondial de l’UNESCO en **1978**, et sa **Maison des esclaves** accueillent des visiteurs du monde entier, dont des chefs d’État. Le chapitre 9 est consacré à ce lieu. Saint-Louis, classée à l’UNESCO en 2000, rappelle quant à elle le rôle du fleuve dans le commerce de la gomme et de l’or. Ces lieux invitent à transmettre l’histoire aux jeunes générations."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Situer les comptoirs",
+        "enonce": "Placez Saint-Louis, Gorée et Albreda : sur quel cours d’eau ou quelle côte se trouvent-ils ? Qui les contrôle ?",
+        "corrige_etapes": [
+          "Saint-Louis est sur le fleuve Sénégal, au nord, fondé par les Français en 1659.",
+          "Gorée est une île face à Dakar, tenue par les Hollandais en 1617 puis par les Français depuis 1677.",
+          "Albreda est sur le fleuve Gambie, comptoir français face au Fort James anglais."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Vocabulaire",
+        "enonce": "Définissez : signare, traitant, laptot, gomme arabique.",
+        "corrige_etapes": [
+          "Une signare est une femme influente de Gorée ou de Saint-Louis, intermédiaire du commerce.",
+          "Un traitant est un marchand qui achète captifs et produits à l’intérieur pour les revendre aux compagnies.",
+          "Un laptot est un marin africain du fleuve ; la gomme arabique est une résine d’acacia exportée pour les teintures."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Part de la Sénégambie",
+        "enonce": "Si la Sénégambie fournit 5 % de 12 millions de captifs, combien de personnes cela fait-il ?",
+        "corrige_etapes": [
+          "On calcule $12\\,000\\,000 \\times 0{,}05 = 600\\,000$.",
+          "Cela représente environ six cent mille personnes déportées depuis la région.",
+          "Ce chiffre montre que la Sénégambie, même minoritaire dans le total, a été durement touchée."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Le rôle des signares",
+        "enonce": "Expliquez le rôle des signares dans la société de Gorée et de Saint-Louis.",
+        "corrige_etapes": [
+          "Elles s’unissent aux Européens selon le mariage à la mode du pays et possèdent maisons, bateaux et captifs domestiques.",
+          "Elles servent d’intermédiaires dans le commerce des captifs, de la gomme et d’autres produits.",
+          "Leurs descendants forment l’élite urbaine des habitants, importante au XIXe siècle."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Les effets sur les royaumes",
+        "enonce": "Montrez comment la traite fragilise les royaumes sénégambiens.",
+        "corrige_etapes": [
+          "Les rois vendent des captifs pour acheter des armes, ce qui multiplie les razzias et les guerres.",
+          "Les ceddo pillent les paysans, provoquant la colère des marabouts et des populations.",
+          "Des régions comme la vallée du fleuve se vident ; ces tensions préparent les révolutions maraboutiques."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "La traite au Sénégal",
+        "enonce": "Sujet : présentez les caractéristiques de la traite négrière au Sénégal du XVe au XVIIIe siècle.",
+        "corrige_etapes": [
+          "Introduction : au Cap-Vert dès 1444, les Portugais ouvrent la Sénégambie au commerce atlantique.",
+          "Première partie : comptoirs (Saint-Louis 1659, Gorée 1617 puis 1677, Joal, Rufisque, Albreda), compagnies à monopole, rivalités européennes.",
+          "Deuxième partie : acteurs et produits (signares, traitants, gomme, or, captifs, environ 5 % de la traite) ; effets sur les royaumes (ceddo, razzias) et résistances (marabouts, Almamy Abdoul Kader Kane).",
+          "Conclusion : une région dévastée mais dynamique, dont les lieux de mémoire (Gorée, Saint-Louis) sont aujourd’hui inscrits à l’UNESCO."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "En quelle année Saint-Louis est-elle fondée ?",
+        "options": [
+          "1659",
+          "1444",
+          "1848",
+          "1960"
+        ],
+        "correctIndex": 0,
+        "explanation": "Fondée sur l’île de N’Dar en 1659."
+      },
+      {
+        "question": "Qui fonde Saint-Louis ?",
+        "options": [
+          "Thomas Lambert et la compagnie de Rouen",
+          "Vasco de Gama",
+          "Faidherbe",
+          "Louis XIV en personne"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les Français de la compagnie de Rouen."
+      },
+      {
+        "question": "Quel produit est l’exportation majeure du fleuve au XVIIIe siècle ?",
+        "options": [
+          "La gomme arabique",
+          "Le pétrole",
+          "Le blé",
+          "Le cacao"
+        ],
+        "correctIndex": 0,
+        "explanation": "La gomme servait à fixer les teintures."
+      },
+      {
+        "question": "Qui sont les signares ?",
+        "options": [
+          "Des femmes influentes de Gorée et Saint-Louis",
+          "Des rois",
+          "Des marins",
+          "Des marabouts"
+        ],
+        "correctIndex": 0,
+        "explanation": "Intermédiaires du commerce et maîtresses de maison."
+      },
+      {
+        "question": "Quel comptoir anglais se trouve sur la Gambie ?",
+        "options": [
+          "Fort James",
+          "Gorée",
+          "Joal",
+          "Carabane"
+        ],
+        "correctIndex": 0,
+        "explanation": "Fort James, face à Albreda."
+      },
+      {
+        "question": "Quelle part des captifs de la traite atlantique vient de la Sénégambie ?",
+        "options": [
+          "Environ 5 %",
+          "Environ 80 %",
+          "Environ 50 %",
+          "Aucune"
+        ],
+        "correctIndex": 0,
+        "explanation": "Environ cinq pour cent."
+      },
+      {
+        "question": "En quelle année Gorée est-elle classée à l’UNESCO ?",
+        "options": [
+          "1978",
+          "1659",
+          "1848",
+          "2020"
+        ],
+        "correctIndex": 0,
+        "explanation": "En 1978."
+      },
+      {
+        "question": "Qui sont les ceddo ?",
+        "options": [
+          "Des guerriers de la couronne",
+          "Des marabouts",
+          "Des pêcheurs",
+          "Des banquiers"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils participent aux razzias et pillent les paysans."
+      },
+      {
+        "question": "Quel Almamy refuse le passage des convois de captifs ?",
+        "options": [
+          "Abdoul Kader Kane",
+          "Lat Dior",
+          "Alboury Ndiaye",
+          "Maba Diakhou"
+        ],
+        "correctIndex": 0,
+        "explanation": "Abdoul Kader Kane, au Fouta Toro."
+      },
+      {
+        "question": "Quel peuple de la région de Dakar est organisé en communauté autonome ?",
+        "options": [
+          "Les Lébous",
+          "Les Bassaris",
+          "Les Peuls nomades",
+          "Les Maures"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les Lébous."
+      },
+      {
+        "question": "Quel traité de 1763 donne le Sénégal aux Anglais ?",
+        "options": [
+          "Le traité de Paris",
+          "Le traité de Tordesillas",
+          "Le traité de Versailles de 1919",
+          "Le traité de Vienne"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le traité de Paris, rendu en 1783."
+      }
+    ],
+    "fiche_memo": [
+      "Portugais au Cap-Vert en 1444 ; Gorée tenue par les Hollandais (1617) puis les Français (1677).",
+      "Saint-Louis fondée en 1659 : gomme, captifs, or du Galam.",
+      "Compagnies à monopole, signares, traitants, laptots.",
+      "La Sénégambie fournit environ 5 % des captifs de la traite atlantique.",
+      "Effets : razzias, ceddo, villages vidés, tensions avec les marabouts.",
+      "Résistances : Abdoul Kader Kane ; mémoire : Gorée (UNESCO 1978)."
+    ],
+    "lexique": [
+      {
+        "terme": "Signare",
+        "definition": "Femme influente de Gorée ou de Saint-Louis, intermédiaire du commerce."
+      },
+      {
+        "terme": "Traitant",
+        "definition": "Marchand qui achète captifs et produits à l’intérieur pour les compagnies."
+      },
+      {
+        "terme": "Laptot",
+        "definition": "Marin africain employé sur les bateaux du fleuve."
+      },
+      {
+        "terme": "Gomme arabique",
+        "definition": "Résine d’acacia exportée pour fixer les teintures."
+      },
+      {
+        "terme": "Compagnie à monopole",
+        "definition": "Société qui seule a le droit de commercer dans une région."
+      },
+      {
+        "terme": "Habitants",
+        "definition": "Communauté urbaine de Saint-Louis et de Gorée issue des signares et des Européens."
+      },
+      {
+        "terme": "Lançado",
+        "definition": "Marchand portugais ou métis installé sur la côte africaine."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Date",
+        "front": "Fondation de Saint-Louis ?",
+        "back": "1659."
+      },
+      {
+        "tag": "Lieu",
+        "front": "Où est Gorée ?",
+        "back": "Une île face à Dakar, à environ 3 km."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’une signare ?",
+        "back": "Une femme influente, intermédiaire du commerce."
+      },
+      {
+        "tag": "Chiffre",
+        "front": "Part de la Sénégambie dans la traite ?",
+        "back": "Environ 5 %."
+      },
+      {
+        "tag": "Produit",
+        "front": "Premier produit du fleuve au XVIIIe siècle ?",
+        "back": "La gomme arabique."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment étudier un comptoir ?",
+        "back": "Situer, fondateur et date, acteurs, rôle et effets."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : La traite négrière",
+    "resume_court": "Étudier la traite en Sénégambie : les comptoirs de Saint-Louis et de Gorée, les compagnies européennes, les signares, les produits échangés, les effets sur les royaumes sénégalais et les résistances locales.",
+    "schemas": [
+      {
+        "id": "4e-hist-07-senegambie",
+        "titre": "La traite en Sénégambie",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 340\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la traite au Sénégal : comptoirs de Saint-Louis, Gorée, Rufisque, Portudal et Joal, produits échangés (captifs, gomme, or) et acteurs (compagnies, signares, rois)\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"340\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La Sénégambie, une plaque tournante</text>\n  <rect x=\"20\" y=\"40\" width=\"210\" height=\"120\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"125\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Le fleuve Sénégal</text><text x=\"125\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Saint-Louis (1659)</text><text x=\"125\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Gomme arabique, captifs</text><text x=\"125\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Galam : or et ivoire</text><text x=\"125\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Compagnies françaises</text>\n  <rect x=\"255\" y=\"40\" width=\"210\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">La Petite Côte et Gorée</text><text x=\"360\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Gorée, Rufisque, Portudal, Joal</text><text x=\"360\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Captifs, cuirs, cire, ivoire</text><text x=\"360\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Signares et traitants</text><text x=\"360\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Portugais, Hollandais, Anglais, Français</text>\n  <rect x=\"490\" y=\"40\" width=\"210\" height=\"120\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"595\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">La Gambie</text><text x=\"595\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Fort James, Albreda</text><text x=\"595\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Captifs du haut fleuve</text><text x=\"595\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Rivalité anglo-française</text><text x=\"595\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Royaumes : Cayor, Baol, Sine, Saloum</text>\n  <rect x=\"20\" y=\"180\" width=\"680\" height=\"95\" rx=\"10\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Qui fait quoi ?</text>\n  <text x=\"360\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Compagnies : monopole, forts, navires</text><text x=\"360\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Rois et chefs : vendent des captifs, taxent le commerce</text><text x=\"360\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Signares : intermédiaires, maisons de Gorée et de Saint-Louis</text><text x=\"360\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Marabouts : protestent contre la vente des musulmans</text>\n  <text x=\"360\" y=\"315\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">La Sénégambie fournit environ 5 % des captifs de la traite atlantique</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Le fleuve Sénégal : Saint-Louis, gomme arabique, or du Galam."
+          },
+          {
+            "num": 2,
+            "label": "La Petite Côte et Gorée : captifs, cuirs, cire, signares et traitants."
+          },
+          {
+            "num": 3,
+            "label": "La Gambie : Fort James et Albreda, rivalité anglo-française."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-hist-08-mouvement-abolitionniste",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 8,
+    "titre_chapitre": "Le mouvement abolitionniste",
+    "duree_heures": 1,
+    "objectifs_pedagogiques": [
+      "Identifier les acteurs de la lutte abolitionniste.",
+      "Retenir les grandes dates de l’abolition : Haïti (1804), Angleterre (1807, 1833), France (1848).",
+      "Expliquer l’application de l’abolition au Sénégal.",
+      "Comprendre les limites de l’abolition : traite clandestine, travail forcé."
+    ],
+    "prerequis": [
+      "Le fonctionnement de la traite (chapitre 4).",
+      "Ses conséquences (chapitres 5 et 6).",
+      "Notions de liberté et de droits de l’homme."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Qu’est-ce que l’abolition ?",
+        "options": [
+          "La suppression légale d’une pratique",
+          "Une fête",
+          "Un impôt",
+          "Une récolte"
+        ],
+        "correctIndex": 0,
+        "explanation": "Abolir, c’est supprimer par la loi."
+      },
+      {
+        "question": "Qui dirige la révolte de Saint-Domingue ?",
+        "options": [
+          "Toussaint Louverture",
+          "Napoléon",
+          "Faidherbe",
+          "Lat Dior"
+        ],
+        "correctIndex": 0,
+        "explanation": "Toussaint Louverture, ancien esclave."
+      },
+      {
+        "question": "Quel pays est la première république noire indépendante ?",
+        "options": [
+          "Haïti",
+          "Le Sénégal",
+          "Le Brésil",
+          "Cuba"
+        ],
+        "correctIndex": 0,
+        "explanation": "Haïti, en 1804."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les résistances des esclaves et le combat des idées",
+        "introduction": [
+          "L’abolition n’est pas un cadeau des Européens. Elle résulte d’un long combat mené par les esclaves eux-mêmes, soutenus par des militants et des penseurs."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les résistances des esclaves",
+            "contenu": [
+              "Dès le début, les esclaves résistent. Ils refusent de travailler, sabotent les outils, font évader d’autres captifs, empoisonnent parfois leurs maîtres. Beaucoup pratiquent le **marronnage** : ils s’enfuient dans les montagnes, les forêts et les marais pour former des communautés libres, comme les *quilombos* du Brésil (Palmares, XVIIe siècle) ou les villages de marrons de la Jamaïque. Des révoltes éclatent sur les plantations, souvent réprimées dans le sang.",
+              "La plus importante commence en **août 1791** à **Saint-Domingue**, la colonie française la plus riche, où l’on compte environ 500 000 esclaves pour quelques dizaines de milliers de colons. Menée par **Toussaint Louverture**, un ancien esclave devenu général, la révolte oblige la France à proclamer l’abolition en 1793-1794. Après le rétablissement de l’esclavage par Napoléon en 1802, les insurgés résistent, battent l’armée française et proclament l’**indépendance d’Haïti** le **1er janvier 1804**, sous la direction de Jean-Jacques Dessalines : c’est la première république noire libre."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les idées et les militants",
+            "contenu": [
+              "En Europe, des **philosophes** des Lumières, comme Montesquieu, Voltaire ou Condorcet, critiquent l’esclavage au nom de la liberté et de la dignité humaine. En 1788, la **Société des Amis des Noirs**, fondée à Paris, réclame l’abolition. En Angleterre, des quakers, puis des militants comme **Thomas Clarkson** et **William Wilberforce**, mènent une campagne de pétitions, de brochures et de boycott du sucre. Des anciens esclaves, comme **Olaudah Equiano**, publient leur témoignage, qui bouleverse l’opinion.",
+              "Les motifs économiques jouent aussi : avec la révolution industrielle, le travail salarié devient plus rentable que le travail forcé, et les industriels cherchent des marchés plutôt que des captifs. Les mouvements religieux, notamment protestants, ajoutent une dimension morale. La pression combinée des révoltes d’esclaves, des militants et des intérêts économiques fait reculer le système."
+            ],
+            "attention": "Méthode et pièges fréquents : ne dites pas que l’abolition est due seulement à la générosité des Européens. Les esclaves ont joué un rôle décisif. Ne confondez pas non plus l’abolition de la traite (interdiction du commerce) et celle de l’esclavage (fin de la condition d’esclave) : l’Angleterre interdit la traite en 1807 mais n’abolit l’esclavage qu’en 1833.",
+            "tableau": {
+              "titre": "Trois moteurs de l’abolition",
+              "headers": [
+                "Moteur",
+                "Acteurs",
+                "Exemples"
+              ],
+              "rows": [
+                [
+                  "Résistance des esclaves",
+                  "Marrons, insurgés",
+                  "Saint-Domingue (1791), Palmares"
+                ],
+                [
+                  "Combat des idées",
+                  "Philosophes, militants",
+                  "Condorcet, Wilberforce, Schœlcher"
+                ],
+                [
+                  "Évolution économique",
+                  "Industriels, États",
+                  "Travail salarié plus rentable"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "4e-hist-08-etapes"
+        ]
+      },
+      {
+        "titre": "Les grandes étapes de l’abolition",
+        "introduction": [
+          "L’abolition se fait par étapes, selon les pays, sur près d’un siècle."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Angleterre, France et reste du monde",
+            "contenu": [
+              "L’**Angleterre** interdit la traite en **1807** et fait patrouiller sa marine pour l’empêcher, puis abolit l’esclavage dans ses colonies en **1833** (appliqué en 1834), avec une indemnisation pour les planteurs, mais non pour les esclaves. En **France**, la Convention abolit l’esclavage le **4 février 1794** ; Napoléon le rétablit en 1802. La traite est interdite en 1815-1817, mais l’esclavage ne disparaît définitivement qu’avec le décret du **27 avril 1848**, signé après la révolution qui instaure la Deuxième République, sous l’impulsion de **Victor Schœlcher**, sous-secrétaire d’État aux colonies.",
+              "Ailleurs, l’abolition arrive plus tard : au **Brésil**, la loi Áurea est signée en **1888** ; aux **États-Unis**, la guerre de Sécession (1861-1865) aboutit au 13e amendement de la Constitution (**1865**) ; à **Cuba**, l’abolition date de 1886. Chaque pays a son rythme, selon la force des planteurs et celle des militants. L’abolition complète prend donc plus d’un siècle, de 1791 à 1888."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer une durée",
+                "enonce": "Combien d’années séparent l’interdiction de la traite britannique (1807) de l’abolition de l’esclavage dans l’Empire britannique (1833) ?",
+                "etapes": [
+                  "$1833 - 1807 = 26$ ans."
+                ],
+                "conclusion": "Il faut 26 ans entre l’interdiction du commerce et l’abolition de la condition d’esclave, ce qui montre la résistance des planteurs."
+              }
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "L’abolition au Sénégal",
+            "contenu": [
+              "Le décret du **27 avril 1848** s’applique aux colonies françaises, dont **Saint-Louis** et **Gorée**. Les esclaves de ces deux villes, dont ceux des signares et des habitants, sont libérés, et les maîtres sont indemnisés. Le commissaire de la République, informé des mesures, proclame la liberté. Mais l’abolition ne concerne pas l’intérieur du pays : dans les royaumes du Cayor, du Walo ou du Fouta, l’esclavage domestique continue, et l’administration coloniale n’intervient pas pour ne pas heurter les chefs alliés.",
+              "Ce n’est qu’à partir de la fin du XIXe siècle et au début du XXe que la France interdit plus clairement l’esclavage dans toute l’Afrique-Occidentale française (décrets de 1903-1905), sans que le travail forcé disparaisse pour autant. Des « captifs de case » restent liés à leurs maîtres pendant des décennies. La liberté ne devient réelle qu’avec l’évolution des mentalités, le droit du travail et l’indépendance du Sénégal en 1960."
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Portée et limites de l’abolition",
+        "introduction": [
+          "L’abolition marque une grande victoire, mais elle n’efface ni les inégalités ni la mémoire."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Traite clandestine et travail forcé",
+            "contenu": [
+              "Après les interdictions, la traite continue **clandestinement**, surtout vers le Brésil et Cuba, jusque vers 1860-1870. Les navires, pourchassés par la marine britannique, sont plus petits et plus rapides, et les captifs y sont encore plus entassés. En Afrique, des traites persistent vers l’intérieur du continent et vers l’océan Indien. Les anciens esclaves libérés sont parfois remplacés par des travailleurs sous contrat très durs, comme les **engagés** indiens et chinois, ou soumis au **travail forcé** dans les colonies.",
+              "Les anciens esclaves ne reçoivent ni terre ni compensation. Ils restent souvent pauvres et subissent le racisme et la discrimination, comme dans le Sud des États-Unis où la ségrégation dure jusqu’aux années 1960. L’abolition est donc un début, non une fin : elle ouvre la lutte pour l’égalité des droits."
+            ],
+            "methode": {
+              "titre": "Faire une frise chronologique",
+              "etapes": [
+                "Tracer une ligne graduée et placer la première et la dernière date.",
+                "Reporter chaque événement à sa place exacte avec son pays.",
+                "Colorier différemment traite, abolition et rétablissement.",
+                "Rédiger une légende et un titre."
+              ]
+            }
+          },
+          {
+            "numero": "3.2",
+            "titre": "Un devoir de mémoire",
+            "contenu": [
+              "La traite et l’esclavage sont reconnus comme **crime contre l’humanité** (conférence de l’ONU à Durban et loi Taubira en France, en 2001). Le 10 mai est la journée nationale des mémoires de la traite en France ; le 25 mars est la journée internationale de commémoration des victimes de l’esclavage. Au Sénégal, **Gorée** et sa Maison des esclaves, visitée par un pape et par de nombreux chefs d’État, sont devenues un lieu central de la mémoire. L’histoire de l’abolition invite aussi à lutter aujourd’hui contre les formes modernes d’esclavage : travail des enfants, traite des êtres humains, travail forcé."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Dates à associer",
+        "enonce": "Associez : indépendance d’Haïti ; interdiction de la traite britannique ; abolition française définitive ; abolition au Brésil.",
+        "corrige_etapes": [
+          "Indépendance d’Haïti : 1804 ; interdiction de la traite britannique : 1807.",
+          "Abolition française définitive : 27 avril 1848.",
+          "Abolition au Brésil : 1888, avec la loi Áurea."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Vocabulaire",
+        "enonce": "Définissez : abolition, marronnage, abolitionniste, traite clandestine.",
+        "corrige_etapes": [
+          "L’abolition est la suppression légale de la traite ou de l’esclavage.",
+          "Le marronnage est la fuite d’un esclave pour vivre libre dans la nature.",
+          "Un abolitionniste lutte pour l’abolition ; la traite clandestine est le commerce de captifs continué malgré l’interdiction."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calcul de durée",
+        "enonce": "Combien d’années séparent la révolte de Saint-Domingue (1791) de l’abolition au Brésil (1888) ?",
+        "corrige_etapes": [
+          "On soustrait : $1888 - 1791 = 97$ ans.",
+          "Près d’un siècle sépare la première grande révolte victorieuse de l’abolition au Brésil.",
+          "L’abolition est donc un processus long, avec des rythmes différents selon les pays."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Les acteurs de l’abolition",
+        "enonce": "Montrez que l’abolition est due à plusieurs acteurs et pas à un seul.",
+        "corrige_etapes": [
+          "Les esclaves eux-mêmes se révoltent et fuient, comme à Saint-Domingue sous Toussaint Louverture.",
+          "Des militants et philosophes (Condorcet, Wilberforce, Schœlcher) mènent un combat d’opinion.",
+          "L’économie évolue : avec l’industrialisation, le travail salarié devient plus rentable que le travail forcé."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "L’abolition à Saint-Louis et à Gorée",
+        "enonce": "Que change le décret du 27 avril 1848 au Sénégal ? Quelles limites a-t-il ?",
+        "corrige_etapes": [
+          "Il libère les esclaves de Saint-Louis et de Gorée et indemnise leurs maîtres.",
+          "Il ne s’applique pas à l’intérieur du pays, où l’esclavage domestique continue.",
+          "Des interdictions plus claires n’arrivent qu’au début du XXe siècle, et le travail forcé reste un problème."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "L’abolition, un long combat",
+        "enonce": "Sujet : montrez que l’abolition de la traite et de l’esclavage est un long combat dont les limites sont réelles.",
+        "corrige_etapes": [
+          "Introduction : de 1791 à 1888, la traite et l’esclavage disparaissent peu à peu.",
+          "Première partie : résistances des esclaves (marronnage, Saint-Domingue 1791, Haïti 1804) et combat des idées (Amis des Noirs, Wilberforce, Schœlcher).",
+          "Deuxième partie : étapes (1807, 1833, 1848, 1865, 1888), application au Sénégal en 1848 ; limites (traite clandestine, travail forcé, racisme, esclavage domestique en Afrique).",
+          "Conclusion : l’abolition est une victoire, mais le combat pour l’égalité des droits continue."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Qui dirige la révolte de Saint-Domingue ?",
+        "options": [
+          "Toussaint Louverture",
+          "Schœlcher",
+          "Wilberforce",
+          "Napoléon"
+        ],
+        "correctIndex": 0,
+        "explanation": "Toussaint Louverture."
+      },
+      {
+        "question": "En quelle année Haïti devient-elle indépendante ?",
+        "options": [
+          "1804",
+          "1791",
+          "1848",
+          "1888"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le 1er janvier 1804."
+      },
+      {
+        "question": "Quel pays interdit la traite en 1807 ?",
+        "options": [
+          "L’Angleterre",
+          "La France",
+          "Le Brésil",
+          "Le Sénégal"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’Angleterre (Royaume-Uni)."
+      },
+      {
+        "question": "Quelle date marque l’abolition définitive en France ?",
+        "options": [
+          "27 avril 1848",
+          "14 juillet 1789",
+          "4 avril 1960",
+          "1er janvier 1804"
+        ],
+        "correctIndex": 0,
+        "explanation": "Décret du 27 avril 1848."
+      },
+      {
+        "question": "Quel homme politique français est lié à l’abolition de 1848 ?",
+        "options": [
+          "Victor Schœlcher",
+          "Faidherbe",
+          "Louis XIV",
+          "Richelieu"
+        ],
+        "correctIndex": 0,
+        "explanation": "Victor Schœlcher."
+      },
+      {
+        "question": "Quel pays abolit l’esclavage en 1888 ?",
+        "options": [
+          "Le Brésil",
+          "Les États-Unis",
+          "La France",
+          "L’Angleterre"
+        ],
+        "correctIndex": 0,
+        "explanation": "La loi Áurea, au Brésil."
+      },
+      {
+        "question": "Qu’est-ce que le marronnage ?",
+        "options": [
+          "La fuite d’un esclave pour vivre libre",
+          "Une danse",
+          "Un impôt",
+          "Une récolte"
+        ],
+        "correctIndex": 0,
+        "explanation": "Fuite dans les forêts ou les montagnes."
+      },
+      {
+        "question": "Quelle société est fondée en 1788 à Paris ?",
+        "options": [
+          "La Société des Amis des Noirs",
+          "La Compagnie des Indes",
+          "La Ligue de Moscou",
+          "L’Union africaine"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle réclame l’abolition."
+      },
+      {
+        "question": "Quelles villes sénégalaises sont concernées par le décret de 1848 ?",
+        "options": [
+          "Saint-Louis et Gorée",
+          "Kaolack et Thiès",
+          "Touba et Diourbel",
+          "Ziguinchor et Kolda"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les deux comptoirs français."
+      },
+      {
+        "question": "Qu’est-ce que la traite clandestine ?",
+        "options": [
+          "Un commerce continué malgré l’interdiction",
+          "Un marché public",
+          "Une fête",
+          "Une école"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle continue jusque vers 1860-1870."
+      },
+      {
+        "question": "Quel amendement abolit l’esclavage aux États-Unis ?",
+        "options": [
+          "Le 13e amendement",
+          "Le 1er amendement",
+          "Le 2e amendement",
+          "Le 10e amendement"
+        ],
+        "correctIndex": 0,
+        "explanation": "En 1865, après la guerre de Sécession."
+      }
+    ],
+    "fiche_memo": [
+      "1791 : révolte de Saint-Domingue ; 1804 : Haïti indépendante.",
+      "1807 : l’Angleterre interdit la traite ; 1833 : abolition de l’esclavage britannique.",
+      "27 avril 1848 : abolition française (Schœlcher), appliquée à Saint-Louis et Gorée.",
+      "1865 : États-Unis ; 1888 : Brésil.",
+      "Acteurs : esclaves, militants, philosophes, évolution économique.",
+      "Limites : traite clandestine, travail forcé, racisme, esclavage domestique en Afrique."
+    ],
+    "lexique": [
+      {
+        "terme": "Abolition",
+        "definition": "Suppression légale de la traite ou de l’esclavage."
+      },
+      {
+        "terme": "Abolitionniste",
+        "definition": "Personne qui lutte pour l’abolition."
+      },
+      {
+        "terme": "Marronnage",
+        "definition": "Fuite d’un esclave pour vivre libre."
+      },
+      {
+        "terme": "Traite clandestine",
+        "definition": "Commerce de captifs poursuivi malgré son interdiction."
+      },
+      {
+        "terme": "Indemnisation",
+        "definition": "Somme versée aux maîtres après l’abolition."
+      },
+      {
+        "terme": "Engagé",
+        "definition": "Travailleur sous contrat, souvent très dur, recruté après l’abolition."
+      },
+      {
+        "terme": "Crime contre l’humanité",
+        "definition": "Crime d’une gravité telle qu’il concerne toute l’humanité."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Date",
+        "front": "Que se passe-t-il en 1804 ?",
+        "back": "Haïti devient indépendante."
+      },
+      {
+        "tag": "Date",
+        "front": "Que se passe-t-il en 1807 ?",
+        "back": "L’Angleterre interdit la traite."
+      },
+      {
+        "tag": "Date",
+        "front": "Que se passe-t-il le 27 avril 1848 ?",
+        "back": "La France abolit l’esclavage."
+      },
+      {
+        "tag": "Personnage",
+        "front": "Qui est Toussaint Louverture ?",
+        "back": "Chef de la révolte de Saint-Domingue."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que le marronnage ?",
+        "back": "La fuite d’un esclave pour vivre libre."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment faire une frise ?",
+        "back": "Ligne graduée, événements, couleurs, légende."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : La traite négrière",
+    "resume_court": "Comprendre comment la traite et l’esclavage sont abolis : résistances des esclaves, combat des idées, grandes dates (1804, 1807, 1833, 1848), applications au Sénégal et limites de l’abolition.",
+    "schemas": [
+      {
+        "id": "4e-hist-08-etapes",
+        "titre": "Les grandes étapes de l’abolition",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Frise des grandes étapes de l’abolition de la traite et de l’esclavage : Saint-Domingue 1791, Haïti 1804, Angleterre 1807 et 1833, France 1848, États-Unis 1865, Brésil 1888\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les grandes étapes de l’abolition</text>\n  <line x1=\"40\" y1=\"120\" x2=\"680\" y2=\"120\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <circle cx=\"70\" cy=\"120\" r=\"8\" fill=\"#E85D3F\"/><circle cx=\"170\" cy=\"120\" r=\"8\" fill=\"#3B82F6\"/><circle cx=\"270\" cy=\"120\" r=\"8\" fill=\"#3B82F6\"/><circle cx=\"380\" cy=\"120\" r=\"8\" fill=\"#E85D3F\"/><circle cx=\"500\" cy=\"120\" r=\"8\" fill=\"#10B981\"/><circle cx=\"610\" cy=\"120\" r=\"8\" fill=\"#10B981\"/>\n  <text x=\"70\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1791</text><text x=\"70\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Révolte de</text><text x=\"70\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Saint-Domingue</text>\n  <text x=\"170\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1804</text><text x=\"170\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Haïti</text><text x=\"170\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">indépendante</text>\n  <text x=\"270\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1807</text><text x=\"270\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Angleterre :</text><text x=\"270\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">traite interdite</text>\n  <text x=\"380\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1848</text><text x=\"380\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">France : abolition</text><text x=\"380\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">27 avril (Schœlcher)</text>\n  <text x=\"500\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1865</text><text x=\"500\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">États-Unis :</text><text x=\"500\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">13e amendement</text>\n  <text x=\"610\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1888</text><text x=\"610\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Brésil : loi</text><text x=\"610\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Aurea</text>\n  <rect x=\"20\" y=\"195\" width=\"680\" height=\"85\" rx=\"10\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"219\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Qui mène le combat ?</text>\n  <text x=\"360\" y=\"239\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Les esclaves eux-mêmes : révoltes, marronnage, Toussaint Louverture</text><text x=\"360\" y=\"255\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Les militants et philosophes : Wilberforce, Clarkson, Condorcet, Schœlcher</text><text x=\"360\" y=\"271\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Les intérêts économiques changent : la main-d’œuvre salariée devient rentable</text>\n  <text x=\"360\" y=\"315\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">À Saint-Louis et à Gorée, l’abolition de 1848 ne met pas fin au travail forcé</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "1791-1804 : révolte de Saint-Domingue et indépendance d’Haïti."
+          },
+          {
+            "num": 2,
+            "label": "1807 : l’Angleterre interdit la traite ; 1833 : abolition de l’esclavage ; 1848 : la France abolit."
+          },
+          {
+            "num": 3,
+            "label": "1865 : États-Unis ; 1888 : Brésil. Limites : traite clandestine, travail forcé."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-hist-09-goree-maison-esclaves",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 9,
+    "titre_chapitre": "Visite de la Maison des esclaves et/ou dossier sur Gorée (activité complémentaire)",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Situer Gorée dans l’histoire de la traite et expliquer son inscription à l’UNESCO.",
+      "Décrire l’architecture et la fonction de la Maison des esclaves.",
+      "Distinguer faits établis, symboles et débats d’historiens.",
+      "Réaliser un dossier ou un compte rendu de visite."
+    ],
+    "prerequis": [
+      "La traite au Sénégal (chapitre 7).",
+      "L’abolition et ses limites (chapitre 8).",
+      "Savoir rédiger un court compte rendu."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Que signifie UNESCO ?",
+        "options": [
+          "Organisation des Nations unies pour l’éducation, la science et la culture",
+          "Union nationale des écoles",
+          "Une banque",
+          "Un club sportif"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’UNESCO protège le patrimoine mondial."
+      },
+      {
+        "question": "À quelle distance de Dakar se trouve Gorée ?",
+        "options": [
+          "Environ 3 km",
+          "Environ 300 km",
+          "Environ 30 m",
+          "Environ 3 000 km"
+        ],
+        "correctIndex": 0,
+        "explanation": "Environ 3 km, traversée de 20 minutes."
+      },
+      {
+        "question": "Qu’est-ce que le devoir de mémoire ?",
+        "options": [
+          "Se souvenir pour ne pas répéter",
+          "Apprendre une poésie",
+          "Payer une dette",
+          "Oublier le passé"
+        ],
+        "correctIndex": 0,
+        "explanation": "Transmettre l’histoire, y compris les épisodes douloureux."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Gorée, île-mémoire face à Dakar",
+        "introduction": [
+          "À quelques minutes de bateau de Dakar, une petite île de rocher rassemble en quelques centaines de mètres cinq siècles d’histoire. Gorée est l’un des lieux les plus visités du Sénégal."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Une île disputée",
+            "contenu": [
+              "**Gorée** se trouve à environ **3 km** de la presqu’île du Cap-Vert, à vingt minutes de chaloupe du port de Dakar. L’île, longue d’environ 900 mètres et large de 300, était appelée *Beer* par les Lébous. Les Portugais la repèrent au XVe siècle, les **Hollandais** la rebaptisent *Goede Reede* (« bonne rade ») et s’y installent en **1617**. Les Anglais, puis les **Français** (1677) s’y succèdent. Entre 1617 et 1815, elle change plusieurs fois de mains, car sa position face à la grande rade de Dakar la rend très précieuse.",
+              "L’île sert de **comptoir** : on y stocke des marchandises (cuirs, cire, ivoire, gomme) et des captifs, avant de les embarquer. Elle est bordée de forts et de batteries de canons, comme le fort d’Estrées. Gorée est aussi une ville de **signares**, avec des maisons à étage, à véranda et à patio, aux murs colorés. Ce métissage de style européen et africain forme un ensemble architectural unique, protégé aujourd’hui."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Un site du patrimoine mondial",
+            "contenu": [
+              "En **1978**, Gorée est inscrite sur la liste du **patrimoine mondial** de l’UNESCO, parmi les tout premiers sites africains. Elle est reconnue comme symbole de la traite et comme exemple d’architecture coloniale. Des chefs d’État (Mandela en 1991, Clinton en 1998, Obama en 2013) et le pape Jean-Paul II (1992) y sont venus se recueillir. Des milliers d’élèves, de touristes et de descendants d’esclaves la visitent chaque année.",
+              "Les habitants de l’île, environ un millier, vivent de la pêche, du tourisme et de l’artisanat. Aucun véhicule à moteur n’y circule : les ruelles sablonneuses sont parcourues à pied. L’île est exposée à l’érosion marine et à la hausse du niveau de l’océan, ce qui impose de la protéger. Sa préservation concerne le Sénégal comme l’humanité entière, ce qui explique le classement."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confondez pas Gorée et Saint-Louis, ni 1617 (arrivée des Hollandais) et 1978 (UNESCO). Ne parlez pas de « l’île des esclaves » comme si elle avait été le principal port de la traite : les historiens estiment que le nombre de captifs embarqués depuis Gorée est bien inférieur aux chiffres parfois avancés. Parlez de **symbole** et de lieu de mémoire sans inventer de chiffres.",
+            "tableau": {
+              "titre": "Quelques repères sur Gorée",
+              "headers": [
+                "Date",
+                "Événement",
+                "Pourquoi c’est important"
+              ],
+              "rows": [
+                [
+                  "XVe siècle",
+                  "Les Portugais repèrent l’île",
+                  "Début des contacts européens"
+                ],
+                [
+                  "1617",
+                  "Installation des Hollandais",
+                  "Gorée devient un comptoir"
+                ],
+                [
+                  "1677",
+                  "Prise par les Français",
+                  "Contrôle durable de l’île"
+                ],
+                [
+                  "1848",
+                  "Abolition de l’esclavage",
+                  "Libération des esclaves de Gorée"
+                ],
+                [
+                  "1978",
+                  "Inscription à l’UNESCO",
+                  "Reconnaissance mondiale"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "4e-hist-09-goree"
+        ]
+      },
+      {
+        "titre": "La Maison des esclaves",
+        "introduction": [
+          "La Maison des esclaves est le monument le plus connu de l’île. Elle illustre la vie d’un négociant et le sort des captifs, et attire des visiteurs du monde entier."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Architecture et fonctions",
+            "contenu": [
+              "Ce bâtiment rose à deux étages, construit autour de **1776-1780** par la famille Pépin, une famille de signares, est conçu comme une maison de négociant. Au **rez-de-chaussée**, des pièces étroites et sombres, ouvertes sur une cour, servaient de cellules : une pour les hommes, une pour les femmes, une pour les enfants, et un cachot pour les récalcitrants. À l’**étage**, un escalier en fer à cheval mène aux salons et aux chambres du maître, qui domine ainsi le commerce.",
+              "Au fond du couloir central, une ouverture donne sur l’océan : c’est la célèbre **« Porte du voyage sans retour »**. Selon la tradition, les captifs franchissaient cette porte pour monter dans les barques qui les conduisaient vers les navires. Elle est devenue un symbole mondial de la séparation, de la fin des liens familiaux et de l’arrachement à la terre natale."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Un conservateur, une mémoire, un débat",
+            "contenu": [
+              "**Boubacar Joseph Ndiaye** (1922-2009), conservateur de la maison pendant plusieurs décennies, a fait de ce lieu un sanctuaire de la mémoire. Il racontait l’histoire aux visiteurs et aux élèves avec passion. Les historiens modernes, en particulier ceux de l’IFAN, ont cependant montré que la maison était surtout une demeure de commerçants et que l’on ne peut pas prouver qu’elle ait servi à enfermer des centaines de captifs à la fois. Les chiffres anciens de millions de captifs partis de Gorée sont donc exagérés.",
+              "Ce débat ne diminue pas la valeur du lieu. La traite a bel et bien existé en Sénégambie, et des milliers de personnes ont été capturées, enfermées dans des forts puis déportées. Gorée est un **lieu de mémoire** qui représente toutes ces victimes. Un historien distingue ce qui est prouvé, ce qui est probable, et ce qui est symbolique ; un élève doit apprendre à faire de même."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer la durée d’une traversée en barque",
+                "enonce": "L’île de Gorée est à 3 km de Dakar. Une chaloupe fait 9 km par heure. Combien de minutes dure la traversée ?",
+                "etapes": [
+                  "Le temps est $t = \\dfrac{3}{9} = \\dfrac{1}{3}$ heure.",
+                  "En minutes : $\\dfrac{1}{3} \\times 60 = 20$."
+                ],
+                "conclusion": "La traversée dure 20 minutes, ce qui correspond à la durée habituelle."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Mémoire, droits humains et dossier",
+        "introduction": [
+          "Visiter Gorée ou préparer un dossier sur l’île invite à réfléchir. Cette activité demande aussi une méthode de travail précise."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Le devoir de mémoire et les droits humains",
+            "contenu": [
+              "Se souvenir de la traite, c’est refuser que de tels faits se reproduisent. Cela veut dire refuser le **racisme**, la discrimination et les formes modernes d’esclavage : travail forcé, traite des êtres humains, travail des enfants. Cela veut dire aussi respecter la **dignité** de chaque personne, un principe inscrit dans la Déclaration universelle des droits de l’homme (1948) et dans la Constitution du Sénégal.",
+              "La mémoire est aussi un moyen de dialogue entre les peuples. Des descendants d’esclaves venus des Amériques visitent Gorée pour retrouver leurs racines, et le Sénégal accueille des cérémonies de réconciliation. Les élèves participent à cette transmission en racontant, en dessinant, en écrivant sur ce qu’ils ont appris, afin que les jeunes générations connaissent ce passé."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Réaliser le dossier ou le compte rendu",
+            "contenu": [
+              "Pour un **dossier**, on choisit un thème (histoire de l’île, architecture, Maison des esclaves, signares, mémoire), on rassemble des sources (manuel, site de l’UNESCO, témoignage, photos) et on rédige quatre parties : présentation, faits, débat des historiens, conclusion personnelle. Pour une **visite**, on prépare cinq questions à poser, on prend des notes sur place (dates, noms, descriptions), puis l’on rédige un compte rendu d’une page, avec un croquis du lieu.",
+              "On cite toujours ses **sources** et on distingue les faits des opinions. Un bon dossier est illustré (plan de l’île, schéma de la maison, frise chronologique) et reste factuel. Il peut se terminer par un message de paix ou un engagement concret, par exemple organiser une exposition à l’école ou interviewer un ancien de Dakar sur l’histoire de l’île."
+            ],
+            "methode": {
+              "titre": "Préparer un compte rendu de visite",
+              "etapes": [
+                "Préparer cinq questions et une fiche de repères avant la visite.",
+                "Prendre des notes précises sur place : lieux, dates, noms, descriptions.",
+                "Rédiger un compte rendu en distinguant faits et impressions.",
+                "Ajouter un croquis, des sources et une conclusion."
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Situer Gorée",
+        "enonce": "Où se trouve Gorée ? Quand les Hollandais et les Français s’y installent-ils ?",
+        "corrige_etapes": [
+          "Gorée est une petite île à environ 3 km de Dakar, sur la côte atlantique.",
+          "Les Hollandais s’y installent en 1617.",
+          "Les Français la prennent en 1677 et la gardent, avec quelques interruptions, jusqu’à l’indépendance."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Décrire la maison",
+        "enonce": "Décrivez en quelques phrases l’organisation de la Maison des esclaves.",
+        "corrige_etapes": [
+          "Le rez-de-chaussée comprend des cellules pour les hommes, les femmes et les enfants et un cachot.",
+          "L’étage abrite le logement du négociant, relié par un escalier en fer à cheval.",
+          "Au fond, la porte du voyage sans retour s’ouvre sur l’océan et symbolise la séparation définitive."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calcul de trajet",
+        "enonce": "La traversée jusqu’à Gorée fait 3 km et le bateau avance à 6 km par heure. Combien de minutes dure-t-elle ?",
+        "corrige_etapes": [
+          "Le temps est $\\dfrac{3}{6} = 0{,}5$ heure.",
+          "En minutes : $0{,}5 \\times 60 = 30$.",
+          "La traversée dure 30 minutes à cette vitesse ; les chaloupes plus rapides la font en 20 minutes."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Un lieu et un débat",
+        "enonce": "Pourquoi les historiens critiquent-ils certains chiffres sur la Maison des esclaves ? Pourquoi Gorée reste-t-elle importante ?",
+        "corrige_etapes": [
+          "La maison était d’abord une demeure de négociants, et l’on ne peut pas prouver qu’elle ait enfermé des milliers de captifs.",
+          "Gorée a été un vrai comptoir de la traite, et des milliers de personnes y sont passées.",
+          "Elle reste un symbole universel de la traite, un lieu de mémoire reconnu par l’UNESCO."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Devoir de mémoire",
+        "enonce": "Expliquez ce que veut dire le devoir de mémoire et comment l’appliquer aujourd’hui.",
+        "corrige_etapes": [
+          "Se souvenir de la traite pour que de tels crimes ne se reproduisent pas.",
+          "Refuser le racisme, le travail forcé et la traite des êtres humains, respecter la dignité de chacun.",
+          "Transmettre l’histoire aux plus jeunes par des visites, des expositions, des témoignages."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Dossier sur Gorée",
+        "enonce": "Sujet : rédigez un plan de dossier sur Gorée, île de mémoire, en trois parties.",
+        "corrige_etapes": [
+          "I. Une île disputée : situation face à Dakar, Hollandais (1617), Français (1677), comptoir de la traite, signares.",
+          "II. Un patrimoine mondial : Maison des esclaves, porte du voyage sans retour, inscription UNESCO en 1978, débat des historiens sur les chiffres.",
+          "III. Un devoir de mémoire : lutte contre le racisme et les formes modernes d’esclavage, transmission aux jeunes, visites et cérémonies.",
+          "Chaque partie est illustrée de sources, d’un plan de l’île et d’une courte conclusion personnelle."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "À quelle distance de Dakar se trouve Gorée ?",
+        "options": [
+          "Environ 3 km",
+          "Environ 30 km",
+          "Environ 300 m",
+          "Environ 3 000 km"
+        ],
+        "correctIndex": 0,
+        "explanation": "À environ trois kilomètres."
+      },
+      {
+        "question": "En quelle année Gorée est-elle inscrite à l’UNESCO ?",
+        "options": [
+          "1978",
+          "1617",
+          "1848",
+          "2020"
+        ],
+        "correctIndex": 0,
+        "explanation": "En 1978."
+      },
+      {
+        "question": "Que signifie « Porte du voyage sans retour » ?",
+        "options": [
+          "Le point de départ des captifs vers les navires",
+          "La porte d’une école",
+          "Une porte de fort",
+          "Une porte de marché"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle symbolise la séparation définitive."
+      },
+      {
+        "question": "Qui est Boubacar Joseph Ndiaye ?",
+        "options": [
+          "Le conservateur de la Maison des esclaves",
+          "Un roi du Cayor",
+          "Un navigateur",
+          "Un colonel"
+        ],
+        "correctIndex": 0,
+        "explanation": "Conservateur historique de la maison."
+      },
+      {
+        "question": "Qui s’installe à Gorée en 1617 ?",
+        "options": [
+          "Les Hollandais",
+          "Les Allemands",
+          "Les Chinois",
+          "Les Danois"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les Hollandais, qui l’appellent Goede Reede."
+      },
+      {
+        "question": "Que contenait le rez-de-chaussée de la maison ?",
+        "options": [
+          "Des cellules",
+          "Un marché",
+          "Une école",
+          "Une mosquée"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cellules pour hommes, femmes et enfants."
+      },
+      {
+        "question": "Que dit le débat des historiens ?",
+        "options": [
+          "Les chiffres anciens sont exagérés",
+          "Gorée n’a jamais existé",
+          "La traite n’a pas eu lieu",
+          "La maison est moderne"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le symbole reste, les chiffres sont nuancés."
+      },
+      {
+        "question": "Quel pape visite Gorée en 1992 ?",
+        "options": [
+          "Jean-Paul II",
+          "Pie X",
+          "Benoît XV",
+          "Jean XXIII"
+        ],
+        "correctIndex": 0,
+        "explanation": "Jean-Paul II."
+      },
+      {
+        "question": "Que sont les signares ?",
+        "options": [
+          "Des femmes influentes de Gorée et Saint-Louis",
+          "Des guerriers",
+          "Des rois",
+          "Des marabouts"
+        ],
+        "correctIndex": 0,
+        "explanation": "Intermédiaires du commerce."
+      },
+      {
+        "question": "Quelle menace pèse sur l’île aujourd’hui ?",
+        "options": [
+          "L’érosion marine",
+          "Le gel",
+          "La neige",
+          "Les volcans"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’océan grignote le rivage."
+      },
+      {
+        "question": "Quelle règle est essentielle dans un dossier ?",
+        "options": [
+          "Citer ses sources",
+          "Recopier sans citer",
+          "Inventer des chiffres",
+          "Supprimer les dates"
+        ],
+        "correctIndex": 0,
+        "explanation": "On distingue faits et opinions et on cite ses sources."
+      }
+    ],
+    "fiche_memo": [
+      "Gorée : île à environ 3 km de Dakar ; Hollandais en 1617, Français en 1677.",
+      "Comptoir de la traite, ville de signares, maisons à véranda.",
+      "Maison des esclaves : cellules en bas, logement du maître en haut, porte du voyage sans retour.",
+      "UNESCO 1978 : symbole mondial de la traite, malgré un débat sur les chiffres.",
+      "Devoir de mémoire : refuser le racisme et les esclavages modernes.",
+      "Dossier ou compte rendu : sources, faits, débat, conclusion, croquis."
+    ],
+    "lexique": [
+      {
+        "terme": "UNESCO",
+        "definition": "Organisation des Nations unies pour l’éducation, la science et la culture."
+      },
+      {
+        "terme": "Patrimoine mondial",
+        "definition": "Ensemble de sites protégés pour leur valeur universelle."
+      },
+      {
+        "terme": "Devoir de mémoire",
+        "definition": "Obligation de se souvenir de faits graves pour ne pas les répéter."
+      },
+      {
+        "terme": "Lieu de mémoire",
+        "definition": "Endroit qui conserve et transmet le souvenir d’un événement."
+      },
+      {
+        "terme": "Conservateur",
+        "definition": "Personne qui garde et présente un monument ou un musée."
+      },
+      {
+        "terme": "Cachot",
+        "definition": "Cellule étroite réservée aux prisonniers punis."
+      },
+      {
+        "terme": "Compte rendu",
+        "definition": "Texte qui rapporte ce qu’on a vu ou appris."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Lieu",
+        "front": "Distance entre Gorée et Dakar ?",
+        "back": "Environ 3 km."
+      },
+      {
+        "tag": "Date",
+        "front": "Quand les Hollandais arrivent-ils à Gorée ?",
+        "back": "En 1617."
+      },
+      {
+        "tag": "Date",
+        "front": "Quand Gorée est-elle classée à l’UNESCO ?",
+        "back": "En 1978."
+      },
+      {
+        "tag": "Symbole",
+        "front": "Que représente la porte du voyage sans retour ?",
+        "back": "La séparation définitive des captifs."
+      },
+      {
+        "tag": "Débat",
+        "front": "Que disent les historiens des chiffres anciens ?",
+        "back": "Ils sont exagérés ; le lieu reste un symbole."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment préparer une visite ?",
+        "back": "Questions, notes, compte rendu, croquis."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : La traite négrière",
+    "resume_court": "Préparer une visite ou un dossier sur Gorée : histoire de l’île, description de la Maison des esclaves, débat des historiens sur ses chiffres, importance du devoir de mémoire et méthode pour réaliser un compte rendu.",
+    "schemas": [
+      {
+        "id": "4e-hist-09-goree",
+        "titre": "Gorée : un lieu de mémoire",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 340\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de l’île de Gorée : situation face à Dakar, Maison des esclaves, fort d’Estrées, musée historique, église Saint-Charles-Borromée et rôle de mémoire\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"340\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Gorée : une île, un lieu de mémoire</text>\n  <rect x=\"20\" y=\"40\" width=\"210\" height=\"120\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"125\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Situation</text><text x=\"125\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">À environ 3 km de Dakar</text><text x=\"125\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Traversée en chaloupe</text><text x=\"125\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Île d’environ 900 m de long</text><text x=\"125\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Rocher facile à défendre</text>\n  <rect x=\"255\" y=\"40\" width=\"210\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">La Maison des esclaves</text><text x=\"360\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Bâtie vers 1776-1780</text><text x=\"360\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Rez-de-chaussée : cellules</text><text x=\"360\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Étage : logement du maître</text><text x=\"360\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Porte du voyage sans retour</text>\n  <rect x=\"490\" y=\"40\" width=\"210\" height=\"120\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"595\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Autres sites</text><text x=\"595\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Fort d’Estrées (musée de la Mer)</text><text x=\"595\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Musée historique du fort</text><text x=\"595\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Église Saint-Charles-Borromée</text><text x=\"595\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Maisons à véranda des signares</text>\n  <rect x=\"20\" y=\"180\" width=\"680\" height=\"95\" rx=\"10\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Pourquoi un patrimoine mondial ?</text>\n  <text x=\"360\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">1978 : Gorée est inscrite par l’UNESCO, parmi les tout premiers sites africains</text><text x=\"360\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Symbole universel de la traite et de la souffrance des captifs</text><text x=\"360\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Visiteurs : papes, chefs d’État, élèves, descendants d’esclaves</text><text x=\"360\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Un historien débat des chiffres exacts, mais le lieu reste un symbole</text>\n  <text x=\"360\" y=\"315\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">À préparer : visite, carnet, questions, restitution à la classe</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Situation de l’île : environ 3 km de Dakar, rocher défendu par des forts."
+          },
+          {
+            "num": 2,
+            "label": "Maison des esclaves : cellules au rez-de-chaussée, logement du maître à l’étage, porte face à l’océan."
+          },
+          {
+            "num": 3,
+            "label": "Un lieu inscrit à l’UNESCO en 1978, dont les chiffres exacts font débat mais dont le symbole est fort."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-hist-10-dislocation-jolof",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 10,
+    "titre_chapitre": "La Sénégambie : dislocation du Jolof, émergence de nouveaux royaumes",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Expliquer les causes et les conséquences de la dislocation du Jolof.",
+      "Présenter les nouveaux royaumes sénégambiens et leurs souverains.",
+      "Décrire l’organisation sociale et le rôle des ceddo.",
+      "Comprendre les tensions entre aristocratie guerrière et marabouts."
+    ],
+    "prerequis": [
+      "L’empire du Jolof (classe de 5ème).",
+      "Les comptoirs et la traite au Sénégal (chapitres 1 et 7).",
+      "Lire une carte historique du Sénégal."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel est le titre du roi du Cayor ?",
+        "options": [
+          "Damel",
+          "Brak",
+          "Almamy",
+          "Teigne"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le souverain du Cayor est le Damel."
+      },
+      {
+        "question": "Que signifie « disloquer » ?",
+        "options": [
+          "Briser un ensemble en plusieurs morceaux",
+          "Réunir",
+          "Agrandir",
+          "Enterrer"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un empire disloqué se divise en États séparés."
+      },
+      {
+        "question": "Quel fleuve traverse le nord du Sénégal ?",
+        "options": [
+          "Le fleuve Sénégal",
+          "La Casamance",
+          "La Gambie",
+          "Le Saloum"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le fleuve Sénégal, au nord."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "De l’empire du Jolof aux royaumes indépendants",
+        "introduction": [
+          "Au XVe siècle, le Jolof domine la plus grande partie de la Sénégambie. Au XVIe siècle, cette unité se brise : plusieurs royaumes prennent leur indépendance et deviennent les acteurs principaux de l’histoire du Sénégal."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "L’empire du Jolof et sa chute",
+            "contenu": [
+              "Le **Jolof** est fondé vers le milieu du XIVe siècle par **Ndiadiane Ndiaye**, selon la tradition. Son souverain, le **Bourba Jolof**, domine des provinces : Walo, Cayor, Baol, Sine, Saloum, parfois le Tékrour. Chaque province est gouvernée par un prince qui verse un tribut au Bourba. Le système fonctionne tant que l’empire est fort. Mais à partir du XVe siècle, les provinces s’enrichissent par le commerce avec les Portugais, alors que le Jolof, loin de la mer, perd des revenus.",
+              "En **1549**, à **Danki**, le **Damel du Cayor, Amari Ngoné Sobel Fall**, bat le Bourba Jolof **Lélé Fouli Fak**, qui est tué. Cette victoire consacre l’**indépendance du Cayor** et marque la **dislocation** de l’empire. Les autres provinces, qui voulaient aussi secouer le tribut, s’affranchissent à leur tour. Le Jolof subsiste comme petit royaume de l’intérieur, mais il ne dirige plus la Sénégambie."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les nouveaux royaumes",
+            "contenu": [
+              "Cinq royaumes dominent désormais la région. Le **Cayor** (souverain : le **Damel**), entre le fleuve et la presqu’île du Cap-Vert, est le plus puissant, avec Mboul puis Thiès comme centres. Le **Baol** (**Teigne**) est voisin au sud. Le **Walo** (**Brak**), dans la basse vallée du fleuve, est riche en cultures de décrue mais attaqué par les Maures et les Français. Le **Sine** (**Bour Sine**) et le **Saloum** (**Bour Saloum**), au sud, sont des royaumes sérères et mandingues liés à l’océan et au delta.",
+              "Ces royaumes s’allient parfois, se font la guerre souvent. Le Cayor et le Baol sont plusieurs fois réunis sous un même souverain, le **Damel-Teigne**, comme **Lat Soukabé Fall** (vers 1697-1720), qui rassemble un royaume fort. Le Sine et le Saloum, séparés au XVIe siècle, restent rivaux. La carte de la Sénégambie devient donc une mosaïque d’États, dont les capitales sont de grands villages royaux plutôt que de véritables villes."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confondez pas les titres : le roi du Cayor est le Damel, celui du Baol le Teigne, celui du Walo le Brak, celui du Jolof le Bourba. Ne dites pas que le Jolof « disparaît » en 1549 : il se réduit et continue d’exister. Enfin, ne mélangez pas Danki (1549, dislocation du Jolof) et Tondibi (1591, chute du Songhaï).",
+            "tableau": {
+              "titre": "Les royaumes issus du Jolof",
+              "headers": [
+                "Royaume",
+                "Titre du souverain",
+                "Région actuelle",
+                "Particularité"
+              ],
+              "rows": [
+                [
+                  "Cayor",
+                  "Damel",
+                  "Louga, Thiès, nord-ouest",
+                  "Le plus puissant ; proche de la mer"
+                ],
+                [
+                  "Baol",
+                  "Teigne",
+                  "Diourbel, Mbacké",
+                  "Souvent uni au Cayor"
+                ],
+                [
+                  "Walo",
+                  "Brak",
+                  "Basse vallée du fleuve",
+                  "Menacé par Maures et Français"
+                ],
+                [
+                  "Sine",
+                  "Bour Sine (Maad a Sinig)",
+                  "Fatick",
+                  "Royaume sérère"
+                ],
+                [
+                  "Saloum",
+                  "Bour Saloum (Maad Saloum)",
+                  "Kaolack",
+                  "Royaume de la vallée du Saloum"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "4e-hist-10-royaumes"
+        ]
+      },
+      {
+        "titre": "Société, pouvoir des ceddo et instabilité",
+        "introduction": [
+          "Ces royaumes ont une organisation proche, fondée sur des classes sociales et sur un pouvoir militaire souvent brutal."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Une société hiérarchisée",
+            "contenu": [
+              "La société wolof, comme celle des Sérères, est divisée en groupes. Au sommet, les **garmi**, nobles qui peuvent prétendre au trône par la lignée maternelle ; puis les **baadoolo** ou **jambuur**, hommes libres, paysans, éleveurs et pêcheurs ; les **ñeeño**, artisans et griots, détenteurs de savoir-faire ; enfin les **jaam**, captifs, nombreux, qui travaillent pour les maîtres. Le roi est choisi par un **conseil de grands électeurs** parmi les princes, ce qui provoque de fréquentes rivalités.",
+              "Le roi s’entoure de dignitaires (chef de l’armée, juge, chef des captifs) et d’un corps de guerriers professionnels. Il perçoit des impôts sur les récoltes, le bétail et le commerce, et reçoit des tributs de ses provinces. Au Cayor, le Damel dispose d’un domaine royal important, au Sine, le Bour Sine est entouré d’un conseil de grands notables, ce qui limite son autorité."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Les ceddo et l’instabilité politique",
+            "contenu": [
+              "Les **ceddo** sont des guerriers de la couronne, souvent d’origine servile, qui forment l’armée du roi. Ils lèvent l’impôt, escortent les convois de captifs et participent aux **querelles de succession** : à la mort d’un roi, plusieurs princes cherchent à prendre le pouvoir, et les ceddo soutiennent l’un ou l’autre. Beaucoup boivent de l’alcool, viennent à cheval, et pillent les villages. Leur comportement provoque une forte colère chez les paysans.",
+              "Les guerres entre royaumes et les razzias pour fournir des captifs aux comptoirs accroissent l’insécurité. Les récoltes sont détruites, les villages incendiés, les paysans vivent dans la peur. Dans ces conditions, de nombreux habitants se tournent vers les marabouts et vers l’islam, qui prêche la justice, la protection des faibles et le refus de vendre des musulmans libres. Ce sentiment prépare les révolutions religieuses."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer une durée de règne",
+                "enonce": "Un Damel-Teigne règne de 1697 à 1720. Combien d’années dure son règne ?",
+                "etapes": [
+                  "$1720 - 1697 = 23$."
+                ],
+                "conclusion": "Son règne dure 23 ans, ce qui est long dans un système où les successions sont souvent violentes."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "La réaction maraboutique",
+        "introduction": [
+          "Face à la brutalité des ceddo et à la traite, des chefs religieux musulmans prennent la tête de mouvements de protestation."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Le mouvement des marabouts",
+            "contenu": [
+              "L’islam s’est répandu en Sénégambie depuis le XIe siècle, d’abord dans la vallée du fleuve (Tékrour), puis vers le sud. Les **marabouts** sont des lettrés qui enseignent le Coran, rendent la justice et soutiennent les pauvres. Beaucoup de paysans se rangent derrière eux contre les ceddo et les rois jugés injustes. En **1673**, un marabout du sud mauritanien, **Nasir al-Din**, lance le mouvement **Toubenan** (« ceux qui se repentent »), qui rallie le Fouta Toro, le Walo, le Cayor et le Jolof.",
+              "Ce mouvement renverse plusieurs rois, mais Nasir al-Din meurt dès **1674** et le mouvement est vaincu en **1677** par les troupes des souverains, aidées par les Français. Cet échec n’éteint pas l’idée. Les mêmes revendications reviennent au XVIIIe siècle, notamment à la **révolution torodo** du Fouta Toro en 1776, puis au XIXe siècle avec **Maba Diakhou Bâ** dans le Rip et le Saloum. Le Toubenan est donc considéré comme le premier grand mouvement maraboutique de la Sénégambie."
+            ],
+            "methode": {
+              "titre": "Raconter une période de crise",
+              "etapes": [
+                "Situer la période et le lieu avec précision.",
+                "Identifier les causes de la crise (guerres, pillages, traite).",
+                "Présenter les acteurs en conflit (rois, ceddo, marabouts).",
+                "Conclure sur les conséquences à court et à long terme."
+              ]
+            }
+          },
+          {
+            "numero": "3.2",
+            "titre": "Un héritage durable",
+            "contenu": [
+              "La dislocation du Jolof et ses suites ont laissé une trace profonde au Sénégal. Les noms de **Cayor**, de **Sine** ou de **Saloum** sont restés dans les paysages et les régions. Les familles royales (Fall, Diouf, Ndiaye, Ndour) existent toujours, et leurs histoires sont transmises par les griots. Les confréries musulmanes, qui joueront un rôle central aux XIXe et XXe siècles, trouvent une partie de leurs origines dans cette recherche de justice et de paix, comme on le verra avec Lat Dior et les confréries mouride et tidjane."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Associer titres et royaumes",
+        "enonce": "Associez : Damel, Teigne, Brak, Bourba, Bour Sine.",
+        "corrige_etapes": [
+          "Damel : Cayor ; Teigne : Baol ; Brak : Walo.",
+          "Bourba : Jolof ; Bour Sine : Sine.",
+          "Bour Saloum est le titre du roi du Saloum, voisin du Sine."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Vocabulaire",
+        "enonce": "Définissez : dislocation, ceddo, garmi, marabout.",
+        "corrige_etapes": [
+          "La dislocation est l’éclatement d’un ensemble politique en plusieurs États.",
+          "Les ceddo sont les guerriers de la couronne dans les royaumes sénégambiens.",
+          "Les garmi sont les nobles qui peuvent accéder au trône ; un marabout est un lettré musulman qui enseigne et guide la communauté."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calcul de durée",
+        "enonce": "Combien d’années séparent la bataille de Danki (1549) de la fin du mouvement Toubenan (1677) ?",
+        "corrige_etapes": [
+          "On soustrait : $1677 - 1549 = 128$ ans.",
+          "Plus d’un siècle sépare l’éclatement du Jolof de la première grande révolte maraboutique.",
+          "Pendant ce temps, l’instabilité liée aux ceddo et à la traite s’est installée."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Les causes de la dislocation",
+        "enonce": "Expliquez pourquoi l’empire du Jolof se disloque au XVIe siècle.",
+        "corrige_etapes": [
+          "Les provinces côtières s’enrichissent par le commerce avec les Portugais, alors que le Jolof, éloigné de la mer, perd des revenus.",
+          "Elles veulent cesser de payer le tribut au Bourba Jolof.",
+          "La victoire du Damel du Cayor à Danki en 1549 donne le signal de l’indépendance de toutes les provinces."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Les ceddo et les paysans",
+        "enonce": "Pourquoi les paysans sont-ils mécontents des ceddo ? Vers qui se tournent-ils ?",
+        "corrige_etapes": [
+          "Les ceddo lèvent l’impôt, pillent les villages et participent aux guerres de succession.",
+          "Les paysans vivent dans l’insécurité et la peur, avec des récoltes détruites.",
+          "Ils se tournent vers les marabouts, qui promettent la justice et refusent de vendre les musulmans libres."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Un siècle de bouleversements en Sénégambie",
+        "enonce": "Sujet : montrez comment la Sénégambie change après la dislocation du Jolof (1549-1677).",
+        "corrige_etapes": [
+          "Introduction : en 1549, la bataille de Danki met fin à la domination du Jolof sur la Sénégambie.",
+          "Première partie : naissance de royaumes indépendants (Cayor, Baol, Walo, Sine, Saloum), titres des souverains, Damel-Teigne Lat Soukabé Fall.",
+          "Deuxième partie : société hiérarchisée (garmi, jambuur, ñeeño, jaam), pouvoir des ceddo, guerres et razzias liées à la traite, tensions avec les marabouts, mouvement Toubenan (1673-1677).",
+          "Conclusion : une Sénégambie morcelée, instable, où se préparent les révolutions religieuses du XVIIIe siècle."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quelle bataille marque la dislocation du Jolof ?",
+        "options": [
+          "Danki",
+          "Tondibi",
+          "Kansala",
+          "Cayor"
+        ],
+        "correctIndex": 0,
+        "explanation": "Danki, en 1549."
+      },
+      {
+        "question": "Qui bat le Bourba Jolof à Danki ?",
+        "options": [
+          "Amari Ngoné Sobel Fall",
+          "Lat Dior",
+          "El Hadji Omar",
+          "Alboury Ndiaye"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le Damel du Cayor Amari Ngoné Sobel Fall."
+      },
+      {
+        "question": "Quel est le titre du roi du Baol ?",
+        "options": [
+          "Teigne",
+          "Damel",
+          "Brak",
+          "Bour Sine"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le Teigne."
+      },
+      {
+        "question": "Quel est le titre du roi du Walo ?",
+        "options": [
+          "Brak",
+          "Damel",
+          "Almamy",
+          "Bourba"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le Brak."
+      },
+      {
+        "question": "Qui sont les ceddo ?",
+        "options": [
+          "Les guerriers de la couronne",
+          "Les marabouts",
+          "Les griots",
+          "Les pêcheurs"
+        ],
+        "correctIndex": 0,
+        "explanation": "Guerriers du roi, souvent d’origine servile."
+      },
+      {
+        "question": "Quel mouvement maraboutique naît en 1673 ?",
+        "options": [
+          "Le Toubenan",
+          "Le Tidjanisme",
+          "Le Mouridisme",
+          "Le Fouta"
+        ],
+        "correctIndex": 0,
+        "explanation": "Toubenan, de Nasir al-Din."
+      },
+      {
+        "question": "Qui est Lat Soukabé Fall ?",
+        "options": [
+          "Un Damel-Teigne",
+          "Un marabout",
+          "Un colonel",
+          "Un traitant"
+        ],
+        "correctIndex": 0,
+        "explanation": "Souverain du Cayor et du Baol vers 1697-1720."
+      },
+      {
+        "question": "Que désignent les « jaam » ?",
+        "options": [
+          "Les captifs",
+          "Les nobles",
+          "Les artisans",
+          "Les marabouts"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les captifs, au bas de la société."
+      },
+      {
+        "question": "Quel royaume est dans la basse vallée du fleuve ?",
+        "options": [
+          "Le Walo",
+          "Le Saloum",
+          "Le Sine",
+          "Le Baol"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le Walo, ou royaume du Brak."
+      },
+      {
+        "question": "Quel royaume est voisin du Sine ?",
+        "options": [
+          "Le Saloum",
+          "Le Walo",
+          "Le Fouta",
+          "Le Cayor"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le Saloum, rival du Sine."
+      },
+      {
+        "question": "Quel groupe défend la justice contre les ceddo ?",
+        "options": [
+          "Les marabouts",
+          "Les armateurs",
+          "Les conquistadors",
+          "Les consuls"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les marabouts, soutenus par les paysans."
+      }
+    ],
+    "fiche_memo": [
+      "1549 : Danki ; le Damel Amari Ngoné Sobel Fall bat le Bourba Jolof ; le Jolof se disloque.",
+      "Cinq royaumes : Cayor (Damel), Baol (Teigne), Walo (Brak), Sine (Bour Sine), Saloum (Bour Saloum).",
+      "Société : garmi, jambuur, ñeeño, jaam.",
+      "Ceddo : guerriers de la couronne, pillages et querelles de succession.",
+      "Toubenan (1673-1677) : première révolte maraboutique, avec Nasir al-Din.",
+      "Damel-Teigne Lat Soukabé Fall, vers 1697-1720."
+    ],
+    "lexique": [
+      {
+        "terme": "Dislocation",
+        "definition": "Éclatement d’un empire en plusieurs États."
+      },
+      {
+        "terme": "Bourba Jolof",
+        "definition": "Souverain de l’empire du Jolof."
+      },
+      {
+        "terme": "Damel",
+        "definition": "Roi du Cayor."
+      },
+      {
+        "terme": "Ceddo",
+        "definition": "Guerrier de la couronne dans les royaumes sénégambiens."
+      },
+      {
+        "terme": "Garmi",
+        "definition": "Noble pouvant accéder au trône par sa lignée maternelle."
+      },
+      {
+        "terme": "Marabout",
+        "definition": "Lettré musulman qui enseigne et guide la communauté."
+      },
+      {
+        "terme": "Toubenan",
+        "definition": "Mouvement maraboutique de 1673-1677 contre les ceddo."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Date",
+        "front": "Que se passe-t-il en 1549 ?",
+        "back": "Bataille de Danki : le Jolof se disloque."
+      },
+      {
+        "tag": "Titre",
+        "front": "Roi du Cayor ?",
+        "back": "Le Damel."
+      },
+      {
+        "tag": "Titre",
+        "front": "Roi du Baol ?",
+        "back": "Le Teigne."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qui sont les ceddo ?",
+        "back": "Les guerriers de la couronne."
+      },
+      {
+        "tag": "Mouvement",
+        "front": "Qu’est-ce que le Toubenan ?",
+        "back": "Une révolte maraboutique, 1673-1677."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment raconter une période de crise ?",
+        "back": "Période, causes, acteurs, conséquences."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 3 : La Sénégambie et l’Afrique de l’Ouest du XVIe au XIXe siècle",
+    "resume_court": "Étudier l’éclatement de l’empire du Jolof en 1549, la naissance des royaumes du Cayor, du Baol, du Walo, du Sine et du Saloum, le rôle des ceddo et les premières réactions maraboutiques.",
+    "schemas": [
+      {
+        "id": "4e-hist-10-royaumes",
+        "titre": "Du Jolof aux royaumes",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 340\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la Sénégambie après la dislocation du Jolof : royaumes du Walo, du Cayor, du Baol, du Sine et du Saloum, avec leurs souverains, et tensions entre ceddo et marabouts\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"340\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Du grand Jolof aux royaumes indépendants</text>\n  <rect x=\"260\" y=\"36\" width=\"200\" height=\"50\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Empire du Jolof (XIVe siècle)</text><text x=\"360\" y=\"74\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Bourba Jolof</text>\n  <line x1=\"360\" y1=\"88\" x2=\"360\" y2=\"108\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <text x=\"360\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">1549 : bataille de Danki</text>\n  <rect x=\"20\" y=\"145\" width=\"120\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"80\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Walo</text><text x=\"80\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Brak</text>\n  <rect x=\"150\" y=\"145\" width=\"120\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"210\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Cayor</text><text x=\"210\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Damel</text>\n  <rect x=\"280\" y=\"145\" width=\"120\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"340\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Baol</text><text x=\"340\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Teigne</text>\n  <rect x=\"410\" y=\"145\" width=\"120\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"470\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Sine</text><text x=\"470\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Bour Sine</text>\n  <rect x=\"540\" y=\"145\" width=\"160\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"620\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Saloum</text><text x=\"620\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Bour Saloum</text>\n  <rect x=\"20\" y=\"235\" width=\"680\" height=\"55\" rx=\"10\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Tensions : ceddo (guerriers de la couronne) contre marabouts et paysans</text><text x=\"360\" y=\"277\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Toubenan (1673-1677) : première grande révolte maraboutique</text>\n  <text x=\"360\" y=\"318\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Le Jolof subsiste, mais très réduit, à l’intérieur du pays</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Le Jolof, fondé par Ndiadiane Ndiaye, domine la Sénégambie avant 1549."
+          },
+          {
+            "num": 2,
+            "label": "Danki (1549) : Cayor, Baol, Walo, Sine et Saloum deviennent des royaumes indépendants."
+          },
+          {
+            "num": 3,
+            "label": "Les ceddo pillent les paysans ; les marabouts protestent (Toubenan, 1673-1677)."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-hist-11-evolution-fouta",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 11,
+    "titre_chapitre": "L’évolution du Fouta du XVIIe au XIXe siècle",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Expliquer les causes de la révolution torodo de 1776.",
+      "Présenter l’œuvre de Souleymane Baal et d’Abdoul Kader Kane.",
+      "Décrire l’organisation politique de l’Almamyat.",
+      "Décrire l’évolution du Fouta au XIXe siècle."
+    ],
+    "prerequis": [
+      "Le mouvement Toubenan et le rôle des marabouts (chapitre 10).",
+      "La traite et ses conséquences (chapitres 4 à 7).",
+      "Situer le fleuve Sénégal et le Fouta Toro sur une carte."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Que signifie « Almamy » ?",
+        "options": [
+          "Le guide des croyants",
+          "Le roi des guerriers",
+          "Un marchand",
+          "Un poète"
+        ],
+        "correctIndex": 0,
+        "explanation": "Almamy vient de l’arabe al-imam, « le guide »."
+      },
+      {
+        "question": "Quel fleuve borde le Fouta Toro ?",
+        "options": [
+          "Le fleuve Sénégal",
+          "La Casamance",
+          "La Gambie",
+          "Le Saloum"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le fleuve Sénégal, au nord du pays."
+      },
+      {
+        "question": "Quelle ville du fleuve est une étape du Fouta ?",
+        "options": [
+          "Podor",
+          "Mbour",
+          "Thiès",
+          "Kolda"
+        ],
+        "correctIndex": 0,
+        "explanation": "Podor, sur le fleuve."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "La dynastie denianké et sa crise",
+        "introduction": [
+          "Le Fouta Toro, vallée fertile du fleuve Sénégal, est l’une des régions les plus anciennement islamisées de l’Afrique de l’Ouest. À partir du XVIe siècle, il est dirigé par une dynastie peule non maraboutique, les Denianké."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Koli Tenguella et la dynastie denianké",
+            "contenu": [
+              "Vers **1512**, un chef peul nommé **Koli Tenguella** conduit ses guerriers depuis le Fouta-Djalon, renverse les dynasties locales et fonde un nouvel État. Ses descendants, les **Denianké**, portent le titre de **Satigui**. Leur royaume s’étend sur la **rive gauche du fleuve Sénégal**, de Dagana à Bakel, divisée en provinces : le Toro, le Lao, le Ngenar, le Damga et d’autres. Les Denianké vivent de l’impôt sur les cultures de décrue et le bétail, du commerce avec Saint-Louis et du contrôle des convois du fleuve.",
+              "Ils s’appuient sur des guerriers peuls et sur des captifs royaux. Les marabouts torodbe (singulier : *toorodo*), qui sont des lettrés musulmans, enseignent le Coran et rendent la justice, mais sont tenus à l’écart du pouvoir. Pendant deux siècles, ce partage fonctionne, car la richesse du fleuve permet de contenter chacun."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les raisons de la crise",
+            "contenu": [
+              "Au XVIIIe siècle, la dynastie se fragilise. Les **querelles de succession** entre princes affaiblissent le pouvoir central. Les **Maures** du Trarza et du Brakna, guerriers venus du Nord, lancent des raids sur la rive gauche et exigent des tributs. La **traite négrière** et le commerce de la gomme poussent les rois à vendre des captifs, y compris des musulmans libres, ce qui indigne les marabouts. Les guerriers de la couronne pillent les villages et la famine frappe parfois la vallée.",
+              "Ces tensions provoquent un mécontentement général. Les Torodbe, qui se perçoivent comme les gardiens de la loi musulmane, veulent un pouvoir juste qui protège les paysans et interdise la vente des croyants. L’exemple du Toubenan du XVIIe siècle et de la révolution du Fouta-Djalon en 1725 les inspire : un État dirigé par des lettrés est possible."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confondez pas les Denianké, dynastie peule non maraboutique, et les Torodbe, lettrés musulmans qui les renversent. Ne confondez pas non plus le Fouta Toro (vallée du fleuve Sénégal) avec le Fouta-Djalon (massif de Guinée). Enfin, ne datez pas la révolution torodo de 1796 ou de 1807 : elle a lieu en 1776.",
+            "tableau": {
+              "titre": "Les causes de la révolution torodo",
+              "headers": [
+                "Cause",
+                "Explication",
+                "Effet"
+              ],
+              "rows": [
+                [
+                  "Querelles de succession",
+                  "Les princes denianké se disputent le trône",
+                  "Pouvoir affaibli"
+                ],
+                [
+                  "Raids maures",
+                  "Trarza et Brakna attaquent la vallée",
+                  "Insécurité, tributs"
+                ],
+                [
+                  "Traite négrière",
+                  "Des musulmans libres sont vendus",
+                  "Colère des marabouts"
+                ],
+                [
+                  "Pillages des guerriers",
+                  "Les paysans sont rançonnés",
+                  "Famine, fuite des villages"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "La révolution torodo et l’Almamyat",
+        "introduction": [
+          "En 1776, les lettrés musulmans renversent les Denianké et créent un État dirigé par un Almamy. Le Fouta Toro devient une théocratie élective."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Souleymane Baal et la victoire de 1776",
+            "contenu": [
+              "**Thierno Souleymane Baal**, un lettré torodo né à Dimar, prêche contre l’injustice des Denianké. Il s’appuie sur les paysans et sur des disciples nombreux. En **1776**, ses partisans battent les troupes du dernier Satigui denianké, et le pouvoir passe aux Torodbe. C’est la **révolution torodo**, l’un des grands mouvements du XVIIIe siècle en Afrique de l’Ouest. Souleymane Baal meurt peu après, au cours de la guerre, sans avoir pu organiser le nouvel État.",
+              "Les chefs de la révolution choisissent alors un nouveau dirigeant : **Abdoul Kader Kane**, un lettré respecté, formé à l’enseignement coranique, d’une grande piété et d’un grand courage. Il reçoit le titre d’**Almamy**, qui signifie « guide des croyants »."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "L’œuvre d’Abdoul Kader Kane",
+            "contenu": [
+              "Abdoul Kader Kane, Almamy de **1776 à 1807**, construit un État fondé sur la loi musulmane. Il fait rendre la justice par des **cadis**, développe les **écoles coraniques**, protège les paysans contre les pillages, et interdit la vente de **musulmans libres** : les convois de captifs ne peuvent plus traverser le Fouta. Il refuse que le fleuve serve de route à la traite. Il impose le respect des mosquées et des biens de la communauté.",
+              "Il mène aussi des guerres : contre les Maures du Trarza pour protéger la vallée, contre le Cayor et le Bambouk pour étendre l’influence de l’islam. En **1796**, son armée est vaincue à **Bunguye** par le Damel du Cayor, et il est retenu prisonnier quelques mois. Libéré, il retourne au Fouta, mais son prestige est atteint. Il meurt en 1807, au cours d’un combat contre les troupes du Kaarta, dans l’actuel Mali. Son œuvre reste un modèle de pouvoir juste."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer la durée d’un règne",
+                "enonce": "Abdoul Kader Kane est Almamy de 1776 à 1807. Combien d’années dure son règne ?",
+                "etapes": [
+                  "$1807 - 1776 = 31$."
+                ],
+                "conclusion": "Son règne dure 31 ans, ce qui est long pour l’époque et lui permet de consolider l’État."
+              }
+            ]
+          },
+          {
+            "numero": "2.3",
+            "titre": "Organisation politique de l’Almamyat",
+            "contenu": [
+              "L’**Almamy** est choisi par un **conseil d’électeurs**, composé de chefs de grandes familles lettrées, qui peuvent aussi le contrôler et le destituer. Cette **monarchie élective** évite l’hérédité automatique. Chaque province est dirigée par un chef local, souvent un grand électeur. Le pays est administré par la loi islamique (charia), appliquée par des juges et des imams, et financé par l’aumône légale (*zakât*) et des impôts sur les récoltes et le bétail.",
+              "Cette organisation est originale : le pouvoir n’appartient pas à une dynastie mais à des lettrés qui doivent rendre compte. Elle garde pourtant une faiblesse : les grands électeurs, parfois rivaux, se disputent le choix de l’Almamy et peuvent bloquer ses réformes. Au fil des décennies, cette division affaiblira le pouvoir central."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "4e-hist-11-fouta"
+        ]
+      },
+      {
+        "titre": "Le Fouta Toro au XIXe siècle",
+        "introduction": [
+          "Après la mort d’Abdoul Kader, le Fouta Toro continue d’exister. Mais il est affaibli par des conflits internes et par l’avancée française."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Un foyer religieux et intellectuel",
+            "contenu": [
+              "Le Fouta Toro reste, au XIXe siècle, un **foyer de savoir** islamique. Ses écoles forment des lettrés qui voyagent dans toute l’Afrique de l’Ouest. C’est de là que partira **El Hadji Omar Tall** (né à Halwar, près de Podor, vers 1796), qui recrutera de nombreux partisans pour le jihad qu’il lancera à partir de 1852. Des familles lettrées, comme les Kane, les Ly, les Sy ou les Wane, donnent des chefs religieux et des enseignants à toute la région.",
+              "Le Fouta est aussi un grand pays d’agriculture (mil, sorgho, maïs de décrue, élevage) et d’échanges avec Saint-Louis. Sa culture, ses chants et sa langue, le pulaar, ont marqué l’ensemble du Sénégal. Les communautés du Fouta migrent vers Dakar et Saint-Louis, où leurs descendants sont nombreux aujourd’hui."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Divisions et pression française",
+            "contenu": [
+              "Après 1807, les Almamy se succèdent rapidement, souvent dans des conflits entre familles électrices. Les raids maures reprennent et les guerres épuisent la vallée. À partir des années 1850, le gouverneur **Faidherbe** installe des forts français sur le fleuve (Podor, Matam) et veut contrôler le commerce de la gomme et des produits du Haut-Sénégal. Il signe des traités avec les chefs du Fouta, puis intervient militairement.",
+              "À la fin du XIXe siècle, le Fouta est progressivement placé sous le contrôle de la France et annexé à la colonie du Sénégal vers 1891. L’Almamyat perd son indépendance, mais l’héritage religieux, culturel et social de cet État reste vivant dans le Sénégal actuel."
+            ],
+            "methode": {
+              "titre": "Présenter un État africain précoce",
+              "etapes": [
+                "Situer l’État (région, fleuve, voisins).",
+                "Expliquer sa naissance (causes, dates, chef fondateur).",
+                "Décrire son organisation (pouvoir, justice, économie).",
+                "Terminer par sa fin ou son héritage."
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Définir les mots clés",
+        "enonce": "Définissez : Satigui, Almamy, Torodbe, révolution torodo.",
+        "corrige_etapes": [
+          "Le Satigui est le titre du roi denianké du Fouta Toro.",
+          "L’Almamy est le chef religieux et politique du Fouta après 1776, élu par un conseil.",
+          "Les Torodbe sont les lettrés musulmans qui mènent la révolution torodo de 1776 contre les Denianké."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Les causes de 1776",
+        "enonce": "Citez trois causes de la révolution torodo.",
+        "corrige_etapes": [
+          "Les querelles de succession affaiblissent le pouvoir des Denianké.",
+          "Les raids des Maures du Trarza et du Brakna rendent la vallée peu sûre.",
+          "La traite négrière et les pillages des guerriers révoltent les marabouts et les paysans."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calcul de durée",
+        "enonce": "Combien d’années séparent la fondation de la dynastie denianké (vers 1512) de la révolution torodo (1776) ?",
+        "corrige_etapes": [
+          "On soustrait : $1776 - 1512 = 264$ ans.",
+          "La dynastie denianké a donc régné plus de deux siècles et demi.",
+          "Cette longue durée montre que la crise du XVIIIe siècle a été progressive."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "L’œuvre d’Abdoul Kader Kane",
+        "enonce": "Présentez trois décisions d’Abdoul Kader Kane et leur importance.",
+        "corrige_etapes": [
+          "Il applique la loi musulmane avec des juges, ce qui protège les paysans contre les pillages.",
+          "Il développe les écoles coraniques et fait du Fouta un foyer de savoir.",
+          "Il interdit la vente de musulmans libres et le passage des convois de captifs, ce qui s’oppose à la traite."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Une monarchie élective",
+        "enonce": "Expliquez comment l’Almamy est choisi et quel avantage et quelle faiblesse cela présente.",
+        "corrige_etapes": [
+          "Il est choisi par un conseil d’électeurs issus des grandes familles lettrées.",
+          "Avantage : le pouvoir n’est pas héréditaire et l’Almamy doit rendre compte.",
+          "Faiblesse : les électeurs, parfois rivaux, se disputent le choix et affaiblissent l’autorité centrale."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Du Satigui à l’Almamy",
+        "enonce": "Sujet : montrez comment le Fouta Toro passe d’une dynastie guerrière à un État dirigé par des lettrés.",
+        "corrige_etapes": [
+          "Introduction : depuis 1512, la dynastie denianké dirige le Fouta Toro, riche vallée du fleuve Sénégal.",
+          "Première partie : crise du XVIIIe siècle, querelles, raids maures, traite négrière, colère des Torodbe.",
+          "Deuxième partie : révolution torodo de 1776, Souleymane Baal, puis Abdoul Kader Kane Almamy (1776-1807), justice islamique, interdiction de la vente de musulmans libres, conseil d’électeurs.",
+          "Conclusion : le Fouta devient un foyer religieux d’où partira El Hadji Omar Tall, avant de passer sous contrôle français vers 1891."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "En quelle année a lieu la révolution torodo ?",
+        "options": [
+          "1776",
+          "1549",
+          "1848",
+          "1960"
+        ],
+        "correctIndex": 0,
+        "explanation": "En 1776, au Fouta Toro."
+      },
+      {
+        "question": "Quel est le titre des rois denianké ?",
+        "options": [
+          "Satigui",
+          "Damel",
+          "Brak",
+          "Bourba"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le Satigui."
+      },
+      {
+        "question": "Qui est le premier Almamy du Fouta Toro ?",
+        "options": [
+          "Abdoul Kader Kane",
+          "Souleymane Baal",
+          "Koli Tenguella",
+          "Faidherbe"
+        ],
+        "correctIndex": 0,
+        "explanation": "Abdoul Kader Kane, élu en 1776."
+      },
+      {
+        "question": "Qui prépare la révolution de 1776 ?",
+        "options": [
+          "Thierno Souleymane Baal",
+          "Lat Dior",
+          "Samory Touré",
+          "Alboury Ndiaye"
+        ],
+        "correctIndex": 0,
+        "explanation": "Souleymane Baal, lettré torodo."
+      },
+      {
+        "question": "Que signifie « Almamy » ?",
+        "options": [
+          "Le guide des croyants",
+          "Le chef des guerriers",
+          "Un marchand",
+          "Un griot"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le guide de la communauté musulmane."
+      },
+      {
+        "question": "Que fait Abdoul Kader pour s’opposer à la traite ?",
+        "options": [
+          "Il interdit le passage des convois",
+          "Il vend des captifs",
+          "Il fonde Gorée",
+          "Il s’exile"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il protège les musulmans libres."
+      },
+      {
+        "question": "Comment est choisi l’Almamy ?",
+        "options": [
+          "Par un conseil d’électeurs",
+          "Par hérédité stricte",
+          "Par tirage au sort",
+          "Par un navire"
+        ],
+        "correctIndex": 0,
+        "explanation": "Monarchie élective."
+      },
+      {
+        "question": "Quel peuple pille souvent la vallée depuis le Nord ?",
+        "options": [
+          "Les Maures du Trarza et du Brakna",
+          "Les Lébous",
+          "Les Diolas",
+          "Les Bassaris"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les Maures."
+      },
+      {
+        "question": "Qui part du Fouta Toro pour lancer un jihad en 1852 ?",
+        "options": [
+          "El Hadji Omar Tall",
+          "Maba Diakhou",
+          "Lat Dior",
+          "Ibrahima Sarr"
+        ],
+        "correctIndex": 0,
+        "explanation": "El Hadji Omar Tall."
+      },
+      {
+        "question": "Où est vaincu Abdoul Kader en 1796 ?",
+        "options": [
+          "À Bunguye, face au Cayor",
+          "À Tondibi",
+          "À Danki",
+          "À Kansala"
+        ],
+        "correctIndex": 0,
+        "explanation": "À Bunguye."
+      },
+      {
+        "question": "Quelle langue parlent les habitants du Fouta ?",
+        "options": [
+          "Le pulaar",
+          "Le diola",
+          "Le balante",
+          "Le bambara seulement"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le pulaar."
+      }
+    ],
+    "fiche_memo": [
+      "Vers 1512 : Koli Tenguella fonde la dynastie denianké (titre : Satigui).",
+      "Crise : querelles de succession, raids maures, traite, pillages.",
+      "1776 : révolution torodo de Souleymane Baal, les lettrés prennent le pouvoir.",
+      "Almamy Abdoul Kader Kane (1776-1807) : justice islamique, écoles, refus de la traite des musulmans.",
+      "Monarchie élective : conseil d’électeurs issus de grandes familles lettrées.",
+      "XIXe siècle : foyer d’El Hadji Omar ; annexion française vers 1891."
+    ],
+    "lexique": [
+      {
+        "terme": "Satigui",
+        "definition": "Titre des rois denianké du Fouta Toro."
+      },
+      {
+        "terme": "Almamy",
+        "definition": "Chef religieux et politique élu, « guide des croyants »."
+      },
+      {
+        "terme": "Torodbe",
+        "definition": "Lettrés musulmans du Fouta Toro qui renversent les Denianké."
+      },
+      {
+        "terme": "Monarchie élective",
+        "definition": "Régime où le chef est choisi par des électeurs et non par hérédité."
+      },
+      {
+        "terme": "Cadi",
+        "definition": "Juge qui applique la loi musulmane."
+      },
+      {
+        "terme": "Pulaar",
+        "definition": "Langue des Peuls du Fouta Toro."
+      },
+      {
+        "terme": "Zakât",
+        "definition": "Aumône légale musulmane."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Date",
+        "front": "Que se passe-t-il en 1776 ?",
+        "back": "La révolution torodo renverse les Denianké."
+      },
+      {
+        "tag": "Personnage",
+        "front": "Qui est Abdoul Kader Kane ?",
+        "back": "Premier Almamy du Fouta Toro."
+      },
+      {
+        "tag": "Titre",
+        "front": "Roi denianké ?",
+        "back": "Le Satigui."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un Almamy ?",
+        "back": "Un chef religieux et politique élu."
+      },
+      {
+        "tag": "Cause",
+        "front": "Une cause de la révolution ?",
+        "back": "Raids maures, traite, pillages, querelles."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment présenter un État ?",
+        "back": "Situer, naissance, organisation, fin ou héritage."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 3 : La Sénégambie et l’Afrique de l’Ouest du XVIe au XIXe siècle",
+    "resume_court": "Étudier le Fouta Toro : la dynastie denianké, la révolution torodo de 1776, l’almamyat d’Abdoul Kader Kane, son organisation politique et ses difficultés au XIXe siècle.",
+    "schemas": [
+      {
+        "id": "4e-hist-11-fouta",
+        "titre": "Le Fouta Toro : de la dynastie denianké à l’Almamyat",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 340\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de l’évolution du Fouta Toro : dynastie denianké, révolution torodo de 1776, almamyat d’Abdoul Kader Kane, organisation par provinces et conseil d’électeurs, puis affaiblissement au XIXe siècle\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"340\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le Fouta Toro du XVIe au XIXe siècle</text>\n  <line x1=\"40\" y1=\"80\" x2=\"680\" y2=\"80\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <circle cx=\"90\" cy=\"80\" r=\"8\" fill=\"#3B82F6\"/><circle cx=\"300\" cy=\"80\" r=\"8\" fill=\"#E85D3F\"/><circle cx=\"470\" cy=\"80\" r=\"8\" fill=\"#10B981\"/><circle cx=\"620\" cy=\"80\" r=\"8\" fill=\"#0F172A\"/>\n  <text x=\"90\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Vers 1512</text><text x=\"90\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Koli Tenguella</text><text x=\"90\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">dynastie denianké</text>\n  <text x=\"300\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1776</text><text x=\"300\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Révolution torodo</text><text x=\"300\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Souleymane Baal</text>\n  <text x=\"470\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1776-1807</text><text x=\"470\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Almamy</text><text x=\"470\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Abdoul Kader Kane</text>\n  <text x=\"620\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">XIXe siècle</text><text x=\"620\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Rivalités, Omar Tall,</text><text x=\"620\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pression française</text>\n  <rect x=\"20\" y=\"145\" width=\"330\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"185\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Pouvoir de l’Almamy</text><text x=\"185\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Choisi par un conseil d’électeurs</text><text x=\"185\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">parmi les grandes familles lettrées</text><text x=\"185\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Il applique la loi islamique</text><text x=\"185\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Il interdit la vente des musulmans</text>\n  <rect x=\"370\" y=\"145\" width=\"330\" height=\"120\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"535\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Territoire</text><text x=\"535\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Rive gauche du fleuve Sénégal</text><text x=\"535\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Provinces : Toro, Lao, Damga, Ngenar…</text><text x=\"535\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Villes : Podor, Matam</text><text x=\"535\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Voisins : Trarza, Brakna, Cayor, Bambouk</text>\n  <text x=\"360\" y=\"305\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Le Fouta Toro devient un foyer religieux d’où partira El Hadji Omar Tall</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Vers 1512 : Koli Tenguella fonde la dynastie denianké."
+          },
+          {
+            "num": 2,
+            "label": "1776 : la révolution torodo de Souleymane Baal renverse les Denianké."
+          },
+          {
+            "num": 3,
+            "label": "1776-1807 : l’Almamy Abdoul Kader Kane gouverne selon la loi musulmane et interdit la vente de musulmans libres."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-hist-12-declin-gaabu",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 12,
+    "titre_chapitre": "Les entités politiques nées du déclin du Gaabu",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Expliquer les causes du déclin du Gaabu et de la chute de Kansala en 1867.",
+      "Présenter le Fouladou d’Alfa Molo et de Moussa Molo.",
+      "Décrire le morcellement de la Casamance et de la Gambie.",
+      "Situer ces États sur une carte du sud du Sénégal."
+    ],
+    "prerequis": [
+      "Le Mali et l’origine des Mandingues (classe de 5ème).",
+      "Les royaumes sénégambiens (chapitre 10) et le Fouta Toro (chapitre 11).",
+      "Situer la Casamance, Kolda et la Gambie."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Dans quelle région du Sénégal se trouve Kolda ?",
+        "options": [
+          "En Casamance",
+          "Dans le Ferlo",
+          "Dans le Cayor",
+          "Dans la vallée du fleuve"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kolda est en Haute-Casamance."
+      },
+      {
+        "question": "Quel peuple parle le pulaar ?",
+        "options": [
+          "Les Peuls",
+          "Les Diolas",
+          "Les Sérères",
+          "Les Lébous"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le pulaar est la langue des Peuls."
+      },
+      {
+        "question": "Quel est le chef-lieu de la Casamance historique ?",
+        "options": [
+          "Ziguinchor",
+          "Saint-Louis",
+          "Thiès",
+          "Louga"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ziguinchor, au bord du fleuve Casamance."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Le Gaabu, un empire mandingue du sud",
+        "introduction": [
+          "Au sud de la Gambie, entre le Saloum et la Casamance, s’est élevé pendant des siècles un grand État mandingue : le Gaabu, issu de l’ancien empire du Mali."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Naissance et organisation",
+            "contenu": [
+              "Selon la tradition, le **Gaabu** (ou Kaabu) est fondé au XIIIe siècle par **Tiramakhan Traoré**, général de l’empereur du Mali Soundiata Keïta. Il devient indépendant au XVIe siècle, quand le Mali s’affaiblit. Sa capitale, **Kansala**, est une grande cité fortifiée. Le pays est dirigé par une **aristocratie guerrière**, les **Nianthio**, qui élisent le souverain, appelé **Mansa**, parmi les familles royales. Les nobles se déplacent à cheval, portent des armes et lèvent des tributs sur les paysans.",
+              "Le Gaabu domine de nombreuses populations : Mandingues, mais aussi **Peuls**, Balantes, Diolas, Bainouks. Les Peuls, souvent éleveurs et musulmans, sont soumis à des **tributs lourds** (bœufs, mil) et à des humiliations. Le Gaabu commerce avec les comptoirs européens (Ziguinchor, Cacheu, Gambie), vend des captifs, de la cire, du cuir, et reçoit des armes. Son influence se fait sentir du Saloum à la Guinée-Bissau actuelle."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Un système fragile",
+            "contenu": [
+              "La force du Gaabu repose sur la cavalerie des Nianthio. Mais cette puissance est inégalement partagée. Les **rivalités** entre grandes familles nianthio provoquent des guerres de succession. Les paysans peuls, balantes et diolas, qui supportent les tributs, supportent de moins en moins le système. L’influence des États musulmans voisins, notamment le **Fouta-Djalon**, où les Peuls ont renversé les anciens chefs en 1725, encourage les révoltes."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confondez pas le Gaabu (sud du Sénégal et Guinée-Bissau, dirigé par les Mandingues) avec le Mali (empire du XIIIe siècle) ou le Fouta Toro (nord, sur le fleuve Sénégal). Ne confondez pas non plus le Fouta-Djalon, massif de Guinée, et le Fouta Toro. Enfin, retenez la date de la chute de Kansala : 1867.",
+            "tableau": {
+              "titre": "Les causes du déclin du Gaabu",
+              "headers": [
+                "Cause",
+                "Explication",
+                "Conséquence"
+              ],
+              "rows": [
+                [
+                  "Rivalités des Nianthio",
+                  "Guerres de succession entre princes",
+                  "Pouvoir central affaibli"
+                ],
+                [
+                  "Révolte des Peuls",
+                  "Tributs lourds et mépris",
+                  "Soulèvements locaux"
+                ],
+                [
+                  "Pression du Fouta-Djalon",
+                  "Armée musulmane voisine",
+                  "Menace sur Kansala"
+                ],
+                [
+                  "Traite et commerce atlantique",
+                  "Les rois dépendent des armes",
+                  "Guerres permanentes"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "La chute de Kansala et le Fouladou",
+        "introduction": [
+          "Au XIXe siècle, le Gaabu vacille. Une coalition vient à bout de sa capitale en 1867, et un nouvel État peul émerge sur ses terres : le Fouladou."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Le siège de Kansala (1867)",
+            "contenu": [
+              "Les révoltes peules se multiplient dans le Gaabu. Un chef peul, **Alfa Molo Baldé**, soulève les populations de la Haute-Casamance contre les Nianthio. Il s’allie à l’armée du **Fouta-Djalon**, dirigée par l’almamy de Timbo. En **1867**, cette coalition assiège **Kansala**. Les défenseurs, malgré leur courage, ne peuvent résister. Selon la tradition orale, le dernier mansa, **Dianké Wali**, fait sauter la **poudrière** plutôt que de se rendre : il meurt avec ses guerriers, et la ville s’effondre.",
+              "Cet épisode, devenu légendaire, marque la **fin du Gaabu** après plus de trois siècles de puissance. Il est transmis par les griots, qui y voient un exemple de fierté et de sacrifice. Les populations mandingues se dispersent ou passent sous l’autorité des vainqueurs. Le sud du Sénégal et de la Guinée-Bissau change alors de visage."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Alfa Molo et Moussa Molo : le Fouladou",
+            "contenu": [
+              "Après sa victoire, **Alfa Molo Baldé** fonde le royaume du **Fouladou** (« pays des Peuls »), en Haute-Casamance, avec pour capitales successives **Ndorna** puis **Hamdallaye**, près de l’actuelle Kolda. Il organise le pays en provinces, instaure l’islam comme religion d’État et protège les éleveurs. Il meurt en **1881**. Son fils, **Moussa Molo Baldé**, lui succède et consolide le royaume.",
+              "Moussa Molo doit faire face aux ambitions de la **France** (qui est en Casamance depuis 1836) et du **Royaume-Uni** (installé en Gambie). Il joue d’abord de leur rivalité, puis résiste. Il signe des traités, mais refuse la tutelle coloniale. En **1903**, il est vaincu par les troupes françaises et le Fouladou est partagé entre colonie française et colonie britannique. Moussa Molo est déporté. Le Fouladou reste néanmoins dans la mémoire des Peuls de Kolda et de Vélingara, qui y voient un symbole de leur histoire."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer la durée de vie du Fouladou",
+                "enonce": "Le Fouladou est fondé vers 1867 et disparaît en 1903. Combien d’années dure-t-il ?",
+                "etapes": [
+                  "$1903 - 1867 = 36$."
+                ],
+                "conclusion": "Le Fouladou dure trente-six ans, une période brève mais marquante entre la chute du Gaabu et la colonisation."
+              }
+            ]
+          }
+        ],
+        "schema_ids": [
+          "4e-hist-12-gaabu"
+        ]
+      },
+      {
+        "titre": "Un sud morcelé : Casamance et Gambie",
+        "introduction": [
+          "À la fin du XIXe siècle, la carte politique du sud est une véritable mosaïque. Elle reflète la diversité des peuples et la fragilité face aux Européens."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Diolas, Mandingues et petits royaumes",
+            "contenu": [
+              "En **Basse et Moyenne Casamance**, les **Diolas** vivent dans des villages autonomes, sans roi unique, organisés autour de conseils d’anciens et de prêtres de bois sacrés. Ils cultivent le riz de mangrove avec une grande technicité. D’autres petits royaumes existent : le **Pakao**, autour de Sédhiou, le **Fogny** et le **Kombo** (nord de la Casamance et sud de la Gambie), des États mandingues dirigés par des chefs rivaux.",
+              "En Gambie, le marabout guerrier **Fodé Kaba Doumbouya**, installé au Kombo à la fin du XIXe siècle, mène des guerres contre ces chefs et contre les Britanniques. Il est finalement vaincu et tué en 1901. Ces luttes locales rendent plus facile la conquête coloniale."
+            ],
+            "methode": {
+              "titre": "Lire une carte politique ancienne",
+              "etapes": [
+                "Lire le titre, la date et la légende de la carte.",
+                "Repérer les États et leurs capitales.",
+                "Comparer avec une carte actuelle : régions, villes, frontières.",
+                "Tirer une conclusion sur l’unité ou le morcellement du territoire."
+              ]
+            }
+          },
+          {
+            "numero": "3.2",
+            "titre": "Héritage et conséquences",
+            "contenu": [
+              "Le morcellement de la Casamance et de la Gambie a favorisé l’intervention de la France et de la Grande-Bretagne, qui se sont partagé la région par la convention de 1889. La frontière actuelle entre le Sénégal et la Gambie en est issue. Elle sépare des peuples qui partageaient la même langue et la même histoire : Mandingues, Peuls, Diolas.",
+              "Aujourd’hui, la Casamance, avec ses régions de Ziguinchor, Sédhiou et Kolda, est un pays de forêts, de rizières et de fleuves, de diversité culturelle et de traditions fortes. Connaître l’histoire du Gaabu et du Fouladou permet de comprendre cette diversité et de mieux saisir les liens entre Casamançais, Gambiens et Bissau-Guinéens."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Repères du Gaabu",
+        "enonce": "Donnez la capitale, le nom des nobles et le fondateur traditionnel du Gaabu.",
+        "corrige_etapes": [
+          "La capitale du Gaabu est Kansala.",
+          "Les nobles s’appellent les Nianthio et forment une aristocratie guerrière.",
+          "Le fondateur traditionnel est Tiramakhan Traoré, général du Mali au XIIIe siècle."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Vocabulaire",
+        "enonce": "Définissez : Nianthio, Mansa, Fouladou, tribut.",
+        "corrige_etapes": [
+          "Les Nianthio sont les nobles guerriers mandingues du Gaabu.",
+          "Le Mansa est le souverain du Gaabu, élu parmi les familles royales.",
+          "Le Fouladou est le « pays des Peuls » fondé par Alfa Molo ; un tribut est une part de la production remise à un chef."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calcul de durée",
+        "enonce": "Le Fouladou naît en 1867 et disparaît en 1903. Combien d’années dure-t-il ?",
+        "corrige_etapes": [
+          "On soustrait : $1903 - 1867 = 36$ ans.",
+          "Le Fouladou dure donc un peu plus d’une génération.",
+          "Il est né de la chute du Gaabu et disparaît avec la conquête coloniale."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Les causes du déclin",
+        "enonce": "Expliquez trois causes du déclin du Gaabu.",
+        "corrige_etapes": [
+          "Les rivalités entre princes nianthio provoquent des guerres de succession.",
+          "Les Peuls, soumis à de lourds tributs, se révoltent sous la conduite d’Alfa Molo.",
+          "Le Fouta-Djalon, État musulman voisin, fournit une armée qui assiège Kansala en 1867."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "La fin de Kansala",
+        "enonce": "Racontez la chute de Kansala en 1867 et son importance.",
+        "corrige_etapes": [
+          "Une coalition d’Alfa Molo et du Fouta-Djalon assiège la capitale.",
+          "Selon la tradition, le dernier mansa Dianké Wali fait sauter la poudrière plutôt que de se rendre.",
+          "C’est la fin du Gaabu et le début de nouvelles entités politiques dans le sud."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Après le Gaabu",
+        "enonce": "Sujet : présentez les États nés du déclin du Gaabu et expliquez leur sort.",
+        "corrige_etapes": [
+          "Introduction : empire mandingue fondé sur l’aristocratie des Nianthio, le Gaabu s’effondre à Kansala en 1867.",
+          "Première partie : causes du déclin (rivalités, révolte des Peuls, pression du Fouta-Djalon).",
+          "Deuxième partie : le Fouladou d’Alfa Molo (mort en 1881) et de Moussa Molo, les petits États de Casamance et de Gambie (Pakao, Fogny, Kombo, Diolas).",
+          "Conclusion : ce morcellement facilite l’intervention de la France et de la Grande-Bretagne, qui partagent la région en 1889, puis vainquent Moussa Molo en 1903."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quelle est la capitale du Gaabu ?",
+        "options": [
+          "Kansala",
+          "Tombouctou",
+          "Saint-Louis",
+          "Thiès"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kansala."
+      },
+      {
+        "question": "En quelle année Kansala tombe-t-elle ?",
+        "options": [
+          "1867",
+          "1549",
+          "1776",
+          "1903"
+        ],
+        "correctIndex": 0,
+        "explanation": "En 1867."
+      },
+      {
+        "question": "Qui sont les Nianthio ?",
+        "options": [
+          "Les nobles guerriers du Gaabu",
+          "Les marabouts",
+          "Les pêcheurs",
+          "Les griots"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’aristocratie mandingue."
+      },
+      {
+        "question": "Quel chef peul fonde le Fouladou ?",
+        "options": [
+          "Alfa Molo Baldé",
+          "Lat Dior",
+          "Koli Tenguella",
+          "Faidherbe"
+        ],
+        "correctIndex": 0,
+        "explanation": "Alfa Molo Baldé."
+      },
+      {
+        "question": "Qui succède à Alfa Molo ?",
+        "options": [
+          "Son fils Moussa Molo",
+          "Tiramakhan",
+          "Dianké Wali",
+          "Fodé Kaba"
+        ],
+        "correctIndex": 0,
+        "explanation": "Moussa Molo Baldé."
+      },
+      {
+        "question": "Que fait Dianké Wali à Kansala ?",
+        "options": [
+          "Il fait sauter la poudrière",
+          "Il s’enfuit",
+          "Il se rend",
+          "Il signe un traité"
+        ],
+        "correctIndex": 0,
+        "explanation": "Selon la tradition."
+      },
+      {
+        "question": "Quelle ville est proche de Hamdallaye ?",
+        "options": [
+          "Kolda",
+          "Dakar",
+          "Saint-Louis",
+          "Louga"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kolda, en Haute-Casamance."
+      },
+      {
+        "question": "Quel massif de Guinée fournit une armée musulmane ?",
+        "options": [
+          "Le Fouta-Djalon",
+          "Le Fouta Toro",
+          "Le Ferlo",
+          "Le Cayor"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le Fouta-Djalon."
+      },
+      {
+        "question": "Quel peuple vit en villages autonomes en Basse-Casamance ?",
+        "options": [
+          "Les Diolas",
+          "Les Lébous",
+          "Les Maures",
+          "Les Wolofs"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les Diolas."
+      },
+      {
+        "question": "En quelle année Moussa Molo est-il vaincu par la France ?",
+        "options": [
+          "1903",
+          "1960",
+          "1889",
+          "1776"
+        ],
+        "correctIndex": 0,
+        "explanation": "En 1903."
+      },
+      {
+        "question": "Qui est Fodé Kaba Doumbouya ?",
+        "options": [
+          "Un marabout guerrier du Kombo",
+          "Un roi du Cayor",
+          "Un gouverneur français",
+          "Un navigateur"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il combat en Gambie jusqu’en 1901."
+      }
+    ],
+    "fiche_memo": [
+      "Gaabu : empire mandingue des Nianthio, capitale Kansala, né du Mali.",
+      "Causes du déclin : rivalités, révoltes peules, pression du Fouta-Djalon.",
+      "1867 : chute de Kansala ; Dianké Wali fait sauter la poudrière.",
+      "Fouladou : Alfa Molo (mort en 1881) puis Moussa Molo, capitale Hamdallaye.",
+      "Casamance et Gambie morcelées : Diolas, Pakao, Fogny, Kombo.",
+      "1889 : partage franco-britannique ; 1903 : défaite de Moussa Molo."
+    ],
+    "lexique": [
+      {
+        "terme": "Gaabu",
+        "definition": "Empire mandingue du sud de la Sénégambie, capitale Kansala."
+      },
+      {
+        "terme": "Nianthio",
+        "definition": "Aristocratie guerrière mandingue du Gaabu."
+      },
+      {
+        "terme": "Mansa",
+        "definition": "Souverain du Gaabu."
+      },
+      {
+        "terme": "Tribut",
+        "definition": "Part de la production remise à un chef ou à un roi."
+      },
+      {
+        "terme": "Fouladou",
+        "definition": "Royaume peul de Haute-Casamance fondé après 1867."
+      },
+      {
+        "terme": "Poudrière",
+        "definition": "Dépôt de poudre à canon."
+      },
+      {
+        "terme": "Morcellement",
+        "definition": "Division d’un territoire en nombreux petits États."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Date",
+        "front": "Quand Kansala tombe-t-elle ?",
+        "back": "En 1867."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qui sont les Nianthio ?",
+        "back": "La noblesse guerrière du Gaabu."
+      },
+      {
+        "tag": "Personnage",
+        "front": "Qui est Alfa Molo ?",
+        "back": "Chef peul, fondateur du Fouladou."
+      },
+      {
+        "tag": "Cause",
+        "front": "Pourquoi le Gaabu décline-t-il ?",
+        "back": "Rivalités, révoltes des Peuls, pression du Fouta-Djalon."
+      },
+      {
+        "tag": "Date",
+        "front": "Que se passe-t-il en 1903 ?",
+        "back": "Moussa Molo est vaincu par la France."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment lire une carte ancienne ?",
+        "back": "Titre, États, comparaison avec aujourd’hui, conclusion."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 3 : La Sénégambie et l’Afrique de l’Ouest du XVIe au XIXe siècle",
+    "resume_court": "Comprendre le déclin et la chute du Gaabu (Kansala, 1867), la naissance du Fouladou d’Alfa Molo et de Moussa Molo, et le morcellement politique de la Casamance et de la Gambie.",
+    "schemas": [
+      {
+        "id": "4e-hist-12-gaabu",
+        "titre": "Du Gaabu au Fouladou",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 340\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma du déclin du Gaabu : empire mandingue des Nianthio dominant des Peuls, siège de Kansala en 1867, naissance du Fouladou d’Alfa Molo et Moussa Molo, morcellement de la Casamance et de la Gambie\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"340\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Du Gaabu aux États de Haute-Casamance</text>\n  <rect x=\"20\" y=\"40\" width=\"210\" height=\"115\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"125\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Le Gaabu</text><text x=\"125\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Capitale : Kansala</text><text x=\"125\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Aristocratie : les Nianthio</text><text x=\"125\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Peuls soumis, tributs lourds</text><text x=\"125\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Puissance du XVIe au XVIIIe siècle</text>\n  <line x1=\"235\" y1=\"98\" x2=\"256\" y2=\"98\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"256,90 270,98 256,106\" fill=\"#0F172A\"/>\n  <rect x=\"275\" y=\"40\" width=\"210\" height=\"115\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"380\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">1867 : Kansala</text><text x=\"380\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Armée de Fouta-Djalon</text><text x=\"380\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">et Peuls révoltés (Alfa Molo)</text><text x=\"380\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Dianké Wali fait sauter</text><text x=\"380\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">la poudrière : fin du Gaabu</text>\n  <line x1=\"490\" y1=\"98\" x2=\"511\" y2=\"98\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"511,90 525,98 511,106\" fill=\"#0F172A\"/>\n  <rect x=\"530\" y=\"40\" width=\"170\" height=\"115\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"615\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Après 1867</text><text x=\"615\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Fouladou (Alfa Molo,</text><text x=\"615\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Moussa Molo)</text><text x=\"615\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Pakao, Fogny, Kombo</text><text x=\"615\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Petits États diolas</text>\n  <rect x=\"20\" y=\"180\" width=\"680\" height=\"95\" rx=\"10\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Causes du déclin</text>\n  <text x=\"360\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Rivalités entre princes nianthio</text><text x=\"360\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Révolte des Peuls soumis aux tributs et à l’humiliation</text><text x=\"360\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Pression des États musulmans voisins (Fouta-Djalon, Fouta Toro)</text><text x=\"360\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Arrivée des Européens sur les côtes de la Casamance</text>\n  <text x=\"360\" y=\"315\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">La Haute-Casamance, autour de Kolda, naît de ce bouleversement</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Le Gaabu : empire mandingue des Nianthio, capitale Kansala, Peuls soumis aux tributs."
+          },
+          {
+            "num": 2,
+            "label": "1867 : siège de Kansala, la poudrière explose, fin du Gaabu."
+          },
+          {
+            "num": 3,
+            "label": "Après 1867 : Fouladou d’Alfa Molo et Moussa Molo, petits États de Casamance et de Gambie."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "4eme-maths-01-nombres-rationnels",
     "niveau": "4eme",
     "serie": "Tronc Commun",

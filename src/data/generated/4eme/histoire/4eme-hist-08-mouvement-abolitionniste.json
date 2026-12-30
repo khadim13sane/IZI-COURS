@@ -1,0 +1,477 @@
+{
+  "id": "4eme-hist-08-mouvement-abolitionniste",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 8,
+  "titre_chapitre": "Le mouvement abolitionniste",
+  "duree_heures": 1,
+  "objectifs_pedagogiques": [
+    "Identifier les acteurs de la lutte abolitionniste.",
+    "Retenir les grandes dates de l’abolition : Haïti (1804), Angleterre (1807, 1833), France (1848).",
+    "Expliquer l’application de l’abolition au Sénégal.",
+    "Comprendre les limites de l’abolition : traite clandestine, travail forcé."
+  ],
+  "prerequis": [
+    "Le fonctionnement de la traite (chapitre 4).",
+    "Ses conséquences (chapitres 5 et 6).",
+    "Notions de liberté et de droits de l’homme."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Qu’est-ce que l’abolition ?",
+      "options": [
+        "La suppression légale d’une pratique",
+        "Une fête",
+        "Un impôt",
+        "Une récolte"
+      ],
+      "correctIndex": 0,
+      "explanation": "Abolir, c’est supprimer par la loi."
+    },
+    {
+      "question": "Qui dirige la révolte de Saint-Domingue ?",
+      "options": [
+        "Toussaint Louverture",
+        "Napoléon",
+        "Faidherbe",
+        "Lat Dior"
+      ],
+      "correctIndex": 0,
+      "explanation": "Toussaint Louverture, ancien esclave."
+    },
+    {
+      "question": "Quel pays est la première république noire indépendante ?",
+      "options": [
+        "Haïti",
+        "Le Sénégal",
+        "Le Brésil",
+        "Cuba"
+      ],
+      "correctIndex": 0,
+      "explanation": "Haïti, en 1804."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Les résistances des esclaves et le combat des idées",
+      "introduction": [
+        "L’abolition n’est pas un cadeau des Européens. Elle résulte d’un long combat mené par les esclaves eux-mêmes, soutenus par des militants et des penseurs."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les résistances des esclaves",
+          "contenu": [
+            "Dès le début, les esclaves résistent. Ils refusent de travailler, sabotent les outils, font évader d’autres captifs, empoisonnent parfois leurs maîtres. Beaucoup pratiquent le **marronnage** : ils s’enfuient dans les montagnes, les forêts et les marais pour former des communautés libres, comme les *quilombos* du Brésil (Palmares, XVIIe siècle) ou les villages de marrons de la Jamaïque. Des révoltes éclatent sur les plantations, souvent réprimées dans le sang.",
+            "La plus importante commence en **août 1791** à **Saint-Domingue**, la colonie française la plus riche, où l’on compte environ 500 000 esclaves pour quelques dizaines de milliers de colons. Menée par **Toussaint Louverture**, un ancien esclave devenu général, la révolte oblige la France à proclamer l’abolition en 1793-1794. Après le rétablissement de l’esclavage par Napoléon en 1802, les insurgés résistent, battent l’armée française et proclament l’**indépendance d’Haïti** le **1er janvier 1804**, sous la direction de Jean-Jacques Dessalines : c’est la première république noire libre."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les idées et les militants",
+          "contenu": [
+            "En Europe, des **philosophes** des Lumières, comme Montesquieu, Voltaire ou Condorcet, critiquent l’esclavage au nom de la liberté et de la dignité humaine. En 1788, la **Société des Amis des Noirs**, fondée à Paris, réclame l’abolition. En Angleterre, des quakers, puis des militants comme **Thomas Clarkson** et **William Wilberforce**, mènent une campagne de pétitions, de brochures et de boycott du sucre. Des anciens esclaves, comme **Olaudah Equiano**, publient leur témoignage, qui bouleverse l’opinion.",
+            "Les motifs économiques jouent aussi : avec la révolution industrielle, le travail salarié devient plus rentable que le travail forcé, et les industriels cherchent des marchés plutôt que des captifs. Les mouvements religieux, notamment protestants, ajoutent une dimension morale. La pression combinée des révoltes d’esclaves, des militants et des intérêts économiques fait reculer le système."
+          ],
+          "attention": "Méthode et pièges fréquents : ne dites pas que l’abolition est due seulement à la générosité des Européens. Les esclaves ont joué un rôle décisif. Ne confondez pas non plus l’abolition de la traite (interdiction du commerce) et celle de l’esclavage (fin de la condition d’esclave) : l’Angleterre interdit la traite en 1807 mais n’abolit l’esclavage qu’en 1833.",
+          "tableau": {
+            "titre": "Trois moteurs de l’abolition",
+            "headers": [
+              "Moteur",
+              "Acteurs",
+              "Exemples"
+            ],
+            "rows": [
+              [
+                "Résistance des esclaves",
+                "Marrons, insurgés",
+                "Saint-Domingue (1791), Palmares"
+              ],
+              [
+                "Combat des idées",
+                "Philosophes, militants",
+                "Condorcet, Wilberforce, Schœlcher"
+              ],
+              [
+                "Évolution économique",
+                "Industriels, États",
+                "Travail salarié plus rentable"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "4e-hist-08-etapes"
+      ]
+    },
+    {
+      "titre": "Les grandes étapes de l’abolition",
+      "introduction": [
+        "L’abolition se fait par étapes, selon les pays, sur près d’un siècle."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Angleterre, France et reste du monde",
+          "contenu": [
+            "L’**Angleterre** interdit la traite en **1807** et fait patrouiller sa marine pour l’empêcher, puis abolit l’esclavage dans ses colonies en **1833** (appliqué en 1834), avec une indemnisation pour les planteurs, mais non pour les esclaves. En **France**, la Convention abolit l’esclavage le **4 février 1794** ; Napoléon le rétablit en 1802. La traite est interdite en 1815-1817, mais l’esclavage ne disparaît définitivement qu’avec le décret du **27 avril 1848**, signé après la révolution qui instaure la Deuxième République, sous l’impulsion de **Victor Schœlcher**, sous-secrétaire d’État aux colonies.",
+            "Ailleurs, l’abolition arrive plus tard : au **Brésil**, la loi Áurea est signée en **1888** ; aux **États-Unis**, la guerre de Sécession (1861-1865) aboutit au 13e amendement de la Constitution (**1865**) ; à **Cuba**, l’abolition date de 1886. Chaque pays a son rythme, selon la force des planteurs et celle des militants. L’abolition complète prend donc plus d’un siècle, de 1791 à 1888."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer une durée",
+              "enonce": "Combien d’années séparent l’interdiction de la traite britannique (1807) de l’abolition de l’esclavage dans l’Empire britannique (1833) ?",
+              "etapes": [
+                "$1833 - 1807 = 26$ ans."
+              ],
+              "conclusion": "Il faut 26 ans entre l’interdiction du commerce et l’abolition de la condition d’esclave, ce qui montre la résistance des planteurs."
+            }
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "L’abolition au Sénégal",
+          "contenu": [
+            "Le décret du **27 avril 1848** s’applique aux colonies françaises, dont **Saint-Louis** et **Gorée**. Les esclaves de ces deux villes, dont ceux des signares et des habitants, sont libérés, et les maîtres sont indemnisés. Le commissaire de la République, informé des mesures, proclame la liberté. Mais l’abolition ne concerne pas l’intérieur du pays : dans les royaumes du Cayor, du Walo ou du Fouta, l’esclavage domestique continue, et l’administration coloniale n’intervient pas pour ne pas heurter les chefs alliés.",
+            "Ce n’est qu’à partir de la fin du XIXe siècle et au début du XXe que la France interdit plus clairement l’esclavage dans toute l’Afrique-Occidentale française (décrets de 1903-1905), sans que le travail forcé disparaisse pour autant. Des « captifs de case » restent liés à leurs maîtres pendant des décennies. La liberté ne devient réelle qu’avec l’évolution des mentalités, le droit du travail et l’indépendance du Sénégal en 1960."
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Portée et limites de l’abolition",
+      "introduction": [
+        "L’abolition marque une grande victoire, mais elle n’efface ni les inégalités ni la mémoire."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Traite clandestine et travail forcé",
+          "contenu": [
+            "Après les interdictions, la traite continue **clandestinement**, surtout vers le Brésil et Cuba, jusque vers 1860-1870. Les navires, pourchassés par la marine britannique, sont plus petits et plus rapides, et les captifs y sont encore plus entassés. En Afrique, des traites persistent vers l’intérieur du continent et vers l’océan Indien. Les anciens esclaves libérés sont parfois remplacés par des travailleurs sous contrat très durs, comme les **engagés** indiens et chinois, ou soumis au **travail forcé** dans les colonies.",
+            "Les anciens esclaves ne reçoivent ni terre ni compensation. Ils restent souvent pauvres et subissent le racisme et la discrimination, comme dans le Sud des États-Unis où la ségrégation dure jusqu’aux années 1960. L’abolition est donc un début, non une fin : elle ouvre la lutte pour l’égalité des droits."
+          ],
+          "methode": {
+            "titre": "Faire une frise chronologique",
+            "etapes": [
+              "Tracer une ligne graduée et placer la première et la dernière date.",
+              "Reporter chaque événement à sa place exacte avec son pays.",
+              "Colorier différemment traite, abolition et rétablissement.",
+              "Rédiger une légende et un titre."
+            ]
+          }
+        },
+        {
+          "numero": "3.2",
+          "titre": "Un devoir de mémoire",
+          "contenu": [
+            "La traite et l’esclavage sont reconnus comme **crime contre l’humanité** (conférence de l’ONU à Durban et loi Taubira en France, en 2001). Le 10 mai est la journée nationale des mémoires de la traite en France ; le 25 mars est la journée internationale de commémoration des victimes de l’esclavage. Au Sénégal, **Gorée** et sa Maison des esclaves, visitée par un pape et par de nombreux chefs d’État, sont devenues un lieu central de la mémoire. L’histoire de l’abolition invite aussi à lutter aujourd’hui contre les formes modernes d’esclavage : travail des enfants, traite des êtres humains, travail forcé."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Dates à associer",
+      "enonce": "Associez : indépendance d’Haïti ; interdiction de la traite britannique ; abolition française définitive ; abolition au Brésil.",
+      "corrige_etapes": [
+        "Indépendance d’Haïti : 1804 ; interdiction de la traite britannique : 1807.",
+        "Abolition française définitive : 27 avril 1848.",
+        "Abolition au Brésil : 1888, avec la loi Áurea."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Vocabulaire",
+      "enonce": "Définissez : abolition, marronnage, abolitionniste, traite clandestine.",
+      "corrige_etapes": [
+        "L’abolition est la suppression légale de la traite ou de l’esclavage.",
+        "Le marronnage est la fuite d’un esclave pour vivre libre dans la nature.",
+        "Un abolitionniste lutte pour l’abolition ; la traite clandestine est le commerce de captifs continué malgré l’interdiction."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calcul de durée",
+      "enonce": "Combien d’années séparent la révolte de Saint-Domingue (1791) de l’abolition au Brésil (1888) ?",
+      "corrige_etapes": [
+        "On soustrait : $1888 - 1791 = 97$ ans.",
+        "Près d’un siècle sépare la première grande révolte victorieuse de l’abolition au Brésil.",
+        "L’abolition est donc un processus long, avec des rythmes différents selon les pays."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Les acteurs de l’abolition",
+      "enonce": "Montrez que l’abolition est due à plusieurs acteurs et pas à un seul.",
+      "corrige_etapes": [
+        "Les esclaves eux-mêmes se révoltent et fuient, comme à Saint-Domingue sous Toussaint Louverture.",
+        "Des militants et philosophes (Condorcet, Wilberforce, Schœlcher) mènent un combat d’opinion.",
+        "L’économie évolue : avec l’industrialisation, le travail salarié devient plus rentable que le travail forcé."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "L’abolition à Saint-Louis et à Gorée",
+      "enonce": "Que change le décret du 27 avril 1848 au Sénégal ? Quelles limites a-t-il ?",
+      "corrige_etapes": [
+        "Il libère les esclaves de Saint-Louis et de Gorée et indemnise leurs maîtres.",
+        "Il ne s’applique pas à l’intérieur du pays, où l’esclavage domestique continue.",
+        "Des interdictions plus claires n’arrivent qu’au début du XXe siècle, et le travail forcé reste un problème."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "L’abolition, un long combat",
+      "enonce": "Sujet : montrez que l’abolition de la traite et de l’esclavage est un long combat dont les limites sont réelles.",
+      "corrige_etapes": [
+        "Introduction : de 1791 à 1888, la traite et l’esclavage disparaissent peu à peu.",
+        "Première partie : résistances des esclaves (marronnage, Saint-Domingue 1791, Haïti 1804) et combat des idées (Amis des Noirs, Wilberforce, Schœlcher).",
+        "Deuxième partie : étapes (1807, 1833, 1848, 1865, 1888), application au Sénégal en 1848 ; limites (traite clandestine, travail forcé, racisme, esclavage domestique en Afrique).",
+        "Conclusion : l’abolition est une victoire, mais le combat pour l’égalité des droits continue."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Qui dirige la révolte de Saint-Domingue ?",
+      "options": [
+        "Toussaint Louverture",
+        "Schœlcher",
+        "Wilberforce",
+        "Napoléon"
+      ],
+      "correctIndex": 0,
+      "explanation": "Toussaint Louverture."
+    },
+    {
+      "question": "En quelle année Haïti devient-elle indépendante ?",
+      "options": [
+        "1804",
+        "1791",
+        "1848",
+        "1888"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le 1er janvier 1804."
+    },
+    {
+      "question": "Quel pays interdit la traite en 1807 ?",
+      "options": [
+        "L’Angleterre",
+        "La France",
+        "Le Brésil",
+        "Le Sénégal"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’Angleterre (Royaume-Uni)."
+    },
+    {
+      "question": "Quelle date marque l’abolition définitive en France ?",
+      "options": [
+        "27 avril 1848",
+        "14 juillet 1789",
+        "4 avril 1960",
+        "1er janvier 1804"
+      ],
+      "correctIndex": 0,
+      "explanation": "Décret du 27 avril 1848."
+    },
+    {
+      "question": "Quel homme politique français est lié à l’abolition de 1848 ?",
+      "options": [
+        "Victor Schœlcher",
+        "Faidherbe",
+        "Louis XIV",
+        "Richelieu"
+      ],
+      "correctIndex": 0,
+      "explanation": "Victor Schœlcher."
+    },
+    {
+      "question": "Quel pays abolit l’esclavage en 1888 ?",
+      "options": [
+        "Le Brésil",
+        "Les États-Unis",
+        "La France",
+        "L’Angleterre"
+      ],
+      "correctIndex": 0,
+      "explanation": "La loi Áurea, au Brésil."
+    },
+    {
+      "question": "Qu’est-ce que le marronnage ?",
+      "options": [
+        "La fuite d’un esclave pour vivre libre",
+        "Une danse",
+        "Un impôt",
+        "Une récolte"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fuite dans les forêts ou les montagnes."
+    },
+    {
+      "question": "Quelle société est fondée en 1788 à Paris ?",
+      "options": [
+        "La Société des Amis des Noirs",
+        "La Compagnie des Indes",
+        "La Ligue de Moscou",
+        "L’Union africaine"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle réclame l’abolition."
+    },
+    {
+      "question": "Quelles villes sénégalaises sont concernées par le décret de 1848 ?",
+      "options": [
+        "Saint-Louis et Gorée",
+        "Kaolack et Thiès",
+        "Touba et Diourbel",
+        "Ziguinchor et Kolda"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les deux comptoirs français."
+    },
+    {
+      "question": "Qu’est-ce que la traite clandestine ?",
+      "options": [
+        "Un commerce continué malgré l’interdiction",
+        "Un marché public",
+        "Une fête",
+        "Une école"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle continue jusque vers 1860-1870."
+    },
+    {
+      "question": "Quel amendement abolit l’esclavage aux États-Unis ?",
+      "options": [
+        "Le 13e amendement",
+        "Le 1er amendement",
+        "Le 2e amendement",
+        "Le 10e amendement"
+      ],
+      "correctIndex": 0,
+      "explanation": "En 1865, après la guerre de Sécession."
+    }
+  ],
+  "fiche_memo": [
+    "1791 : révolte de Saint-Domingue ; 1804 : Haïti indépendante.",
+    "1807 : l’Angleterre interdit la traite ; 1833 : abolition de l’esclavage britannique.",
+    "27 avril 1848 : abolition française (Schœlcher), appliquée à Saint-Louis et Gorée.",
+    "1865 : États-Unis ; 1888 : Brésil.",
+    "Acteurs : esclaves, militants, philosophes, évolution économique.",
+    "Limites : traite clandestine, travail forcé, racisme, esclavage domestique en Afrique."
+  ],
+  "lexique": [
+    {
+      "terme": "Abolition",
+      "definition": "Suppression légale de la traite ou de l’esclavage."
+    },
+    {
+      "terme": "Abolitionniste",
+      "definition": "Personne qui lutte pour l’abolition."
+    },
+    {
+      "terme": "Marronnage",
+      "definition": "Fuite d’un esclave pour vivre libre."
+    },
+    {
+      "terme": "Traite clandestine",
+      "definition": "Commerce de captifs poursuivi malgré son interdiction."
+    },
+    {
+      "terme": "Indemnisation",
+      "definition": "Somme versée aux maîtres après l’abolition."
+    },
+    {
+      "terme": "Engagé",
+      "definition": "Travailleur sous contrat, souvent très dur, recruté après l’abolition."
+    },
+    {
+      "terme": "Crime contre l’humanité",
+      "definition": "Crime d’une gravité telle qu’il concerne toute l’humanité."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Date",
+      "front": "Que se passe-t-il en 1804 ?",
+      "back": "Haïti devient indépendante."
+    },
+    {
+      "tag": "Date",
+      "front": "Que se passe-t-il en 1807 ?",
+      "back": "L’Angleterre interdit la traite."
+    },
+    {
+      "tag": "Date",
+      "front": "Que se passe-t-il le 27 avril 1848 ?",
+      "back": "La France abolit l’esclavage."
+    },
+    {
+      "tag": "Personnage",
+      "front": "Qui est Toussaint Louverture ?",
+      "back": "Chef de la révolte de Saint-Domingue."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que le marronnage ?",
+      "back": "La fuite d’un esclave pour vivre libre."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment faire une frise ?",
+      "back": "Ligne graduée, événements, couleurs, légende."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : La traite négrière",
+  "resume_court": "Comprendre comment la traite et l’esclavage sont abolis : résistances des esclaves, combat des idées, grandes dates (1804, 1807, 1833, 1848), applications au Sénégal et limites de l’abolition.",
+  "schemas": [
+    {
+      "id": "4e-hist-08-etapes",
+      "titre": "Les grandes étapes de l’abolition",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Frise des grandes étapes de l’abolition de la traite et de l’esclavage : Saint-Domingue 1791, Haïti 1804, Angleterre 1807 et 1833, France 1848, États-Unis 1865, Brésil 1888\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les grandes étapes de l’abolition</text>\n  <line x1=\"40\" y1=\"120\" x2=\"680\" y2=\"120\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <circle cx=\"70\" cy=\"120\" r=\"8\" fill=\"#E85D3F\"/><circle cx=\"170\" cy=\"120\" r=\"8\" fill=\"#3B82F6\"/><circle cx=\"270\" cy=\"120\" r=\"8\" fill=\"#3B82F6\"/><circle cx=\"380\" cy=\"120\" r=\"8\" fill=\"#E85D3F\"/><circle cx=\"500\" cy=\"120\" r=\"8\" fill=\"#10B981\"/><circle cx=\"610\" cy=\"120\" r=\"8\" fill=\"#10B981\"/>\n  <text x=\"70\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1791</text><text x=\"70\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Révolte de</text><text x=\"70\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Saint-Domingue</text>\n  <text x=\"170\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1804</text><text x=\"170\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Haïti</text><text x=\"170\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">indépendante</text>\n  <text x=\"270\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1807</text><text x=\"270\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Angleterre :</text><text x=\"270\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">traite interdite</text>\n  <text x=\"380\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1848</text><text x=\"380\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">France : abolition</text><text x=\"380\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">27 avril (Schœlcher)</text>\n  <text x=\"500\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1865</text><text x=\"500\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">États-Unis :</text><text x=\"500\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">13e amendement</text>\n  <text x=\"610\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1888</text><text x=\"610\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Brésil : loi</text><text x=\"610\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Aurea</text>\n  <rect x=\"20\" y=\"195\" width=\"680\" height=\"85\" rx=\"10\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"219\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Qui mène le combat ?</text>\n  <text x=\"360\" y=\"239\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Les esclaves eux-mêmes : révoltes, marronnage, Toussaint Louverture</text><text x=\"360\" y=\"255\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Les militants et philosophes : Wilberforce, Clarkson, Condorcet, Schœlcher</text><text x=\"360\" y=\"271\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Les intérêts économiques changent : la main-d’œuvre salariée devient rentable</text>\n  <text x=\"360\" y=\"315\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">À Saint-Louis et à Gorée, l’abolition de 1848 ne met pas fin au travail forcé</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "1791-1804 : révolte de Saint-Domingue et indépendance d’Haïti."
+        },
+        {
+          "num": 2,
+          "label": "1807 : l’Angleterre interdit la traite ; 1833 : abolition de l’esclavage ; 1848 : la France abolit."
+        },
+        {
+          "num": 3,
+          "label": "1865 : États-Unis ; 1888 : Brésil. Limites : traite clandestine, travail forcé."
+        }
+      ]
+    }
+  ]
+}
