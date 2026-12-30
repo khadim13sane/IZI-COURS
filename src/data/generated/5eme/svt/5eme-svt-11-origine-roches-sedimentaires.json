@@ -1,0 +1,515 @@
+{
+  "id": "5eme-svt-11-origine-roches-sedimentaires",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "svt",
+  "numero_chapitre": 11,
+  "titre_chapitre": "Origine des roches sédimentaires",
+  "duree_heures": 7,
+  "objectifs_pedagogiques": [
+    "Décrire les quatre étapes de formation d’une roche sédimentaire.",
+    "Reconnaître quelques roches sédimentaires courantes (sable, grès, argile, calcaire, sel gemme).",
+    "Expliquer comment les fossiles se forment et ce qu’ils nous apprennent sur le passé.",
+    "Ordonner des couches de roches de la plus ancienne à la plus récente."
+  ],
+  "prerequis": [
+    "La notion de roche.",
+    "L’érosion des sols.",
+    "Les fleuves et leur transport de matériaux."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Le sable est :",
+      "options": [
+        "un ensemble de grains de roches",
+        "un liquide",
+        "un gaz",
+        "un métal"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le sable est formé de grains issus de roches broyées."
+    },
+    {
+      "question": "Le calcaire réagit avec :",
+      "options": [
+        "un acide comme le vinaigre",
+        "l'huile",
+        "le sucre",
+        "le sable"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le calcaire fait effervescence avec un acide."
+    },
+    {
+      "question": "Un fossile est :",
+      "options": [
+        "un reste ou une trace d'être vivant ancien",
+        "un animal vivant",
+        "une plante cultivée",
+        "un minéral artificiel"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un fossile est conservé dans une roche."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Les quatre étapes de formation",
+      "introduction": [
+        "Sur la plage de Popenguine, les vagues déposent du sable. Quelques kilomètres plus loin, une falaise de la presqu'île du Cap-Vert montre des couches de roches superposées. Les unes et les autres ont la même origine : des débris accumulés puis transformés en roche."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "De la roche au sédiment",
+          "contenu": [
+            "Les **roches sédimentaires** se forment à la surface de la Terre, par **accumulation de débris** (les **sédiments**) ou par **précipitation chimique**. Le processus comporte quatre étapes. 1) **Érosion** : l'eau, le vent et les vagues arrachent des particules aux roches existantes. 2) **Transport** : les fleuves, les vents et les courants déplacent ces débris, qui s'usent et s'arrondissent. 3) **Sédimentation** : les sédiments se déposent en **couches horizontales**, les **strates**, au fond des mers, des lacs ou des vallées. 4) **Diagenèse** : sous le poids des couches supérieures, les sédiments sont **compactés** et **cimentés** en roche dure.",
+            "Le sable meuble devient ainsi du **grès**, la boue d'argile devient de l'**argilite**, les coquilles accumulées deviennent du **calcaire**. Ce processus est **très lent** : des couches de quelques centimètres représentent souvent des milliers d'années. Les **grains** les plus lourds se déposent près de la source, les plus fins plus loin, ce qui explique le **tri** des sédiments."
+          ],
+          "tableau": {
+            "titre": "Les étapes de formation",
+            "headers": [
+              "Étape",
+              "Ce qui se passe",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Érosion",
+                "Arrachement de particules",
+                "Falaise rongée par les vagues"
+              ],
+              [
+                "Transport",
+                "Déplacement des débris",
+                "Le fleuve Sénégal charrie du sable et de l’argile"
+              ],
+              [
+                "Sédimentation",
+                "Dépôt en strates",
+                "Sable déposé à l’embouchure"
+              ],
+              [
+                "Diagenèse",
+                "Compactage et cimentation",
+                "Le sable devient grès"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Observer des strates",
+          "contenu": [
+            "Dans une falaise ou une carrière, on voit les roches sédimentaires **empilées** en couches. Chaque strate se distingue par sa **couleur**, la **taille** de ses grains et son **épaisseur**. Une strate indique un moment de dépôt : une grande crue a apporté du sable, une période plus calme a laissé de l'argile fine.",
+            "Le **principe de superposition** dit que, si les couches n'ont pas été déformées, la strate du **bas** est la plus **ancienne** et celle du **haut** la plus **récente**. On peut ainsi ranger des couches du passé sans connaître leur âge exact : c'est une **datation relative**. Les couches inclinées ou plissées montrent que des mouvements de la Terre sont intervenus après le dépôt."
+          ],
+          "attention": "Méthode et pièges fréquents : pour ranger des strates, lis toujours de bas en haut : le bas est le plus ancien. Ne confonds pas érosion (arrachement) et sédimentation (dépôt), ni sédiment (débris meubles) et roche sédimentaire (sédiment devenu dur). Enfin, ne dis pas que la diagenèse « fond » les sédiments : elle les compacte et les cimente, sans les faire fondre."
+        }
+      ],
+      "schema_ids": [
+        "5e-svt-11-sediments"
+      ]
+    },
+    {
+      "titre": "Exemples de roches sédimentaires",
+      "introduction": [
+        "Dans une carrière de Bargny, des ouvriers extraient du calcaire pour fabriquer du ciment. Au Lac Rose, des sauniers récoltent du sel. Ce sont toutes des roches sédimentaires, mais elles n'ont pas la même origine."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Roches détritiques, biochimiques et chimiques",
+          "contenu": [
+            "Les roches **détritiques** sont faites de **débris** d'autres roches : le **sable** (grains de quartz), le **grès** (sable cimenté), l'**argile** (particules très fines, pâte plastique quand elle est humide). Les roches **biochimiques** sont formées avec l'aide d'êtres vivants : le **calcaire** est composé de coquilles, de squelettes et de précipités de carbonate de calcium.",
+            "Les roches **chimiques** se forment par **précipitation** d'un minéral dissous dans l'eau : le **sel gemme** apparaît quand l'eau de mer s'évapore. On reconnaît le calcaire à un test simple : une goutte de **vinaigre** ou d'acide chlorhydrique dilué provoque une **effervescence** (des bulles de dioxyde de carbone). Le sel gemme est **soluble** dans l'eau et a un goût salé. Le grès est dur et raye le verre ; le sable reste meuble."
+          ],
+          "tableau": {
+            "titre": "Quelques roches sédimentaires",
+            "headers": [
+              "Roche",
+              "Origine",
+              "Test ou propriété"
+            ],
+            "rows": [
+              [
+                "Sable, grès",
+                "Détritique : grains de quartz",
+                "Sable meuble ; grès dur"
+              ],
+              [
+                "Argile",
+                "Détritique : particules très fines",
+                "Pâte plastique quand elle est humide"
+              ],
+              [
+                "Calcaire",
+                "Biochimique : coquilles, précipitation",
+                "Effervescence avec le vinaigre"
+              ],
+              [
+                "Sel gemme",
+                "Chimique : évaporation d’eau salée",
+                "Soluble dans l’eau, goût salé"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Identifier une roche",
+          "contenu": [
+            "Pour identifier une roche, on procède par **tests** successifs. On observe d'abord l'**aspect** : grains visibles ? couches ? On teste la **dureté** (raye-t-elle le verre ?), la **solubilité** (se dissout-elle dans l'eau ?) et la **réaction à l'acide**. On note les résultats dans un tableau qui sert de clé de détermination.",
+            "Exemple : une roche blanche, tendre, qui se raye à l'ongle, fait effervescence avec le vinaigre : c'est du **calcaire**. Une roche brillante qui se dissout dans l'eau et a un goût salé : c'est du **sel gemme**. Une roche formée de grains agglomérés qui rayent le verre sans réaction à l'acide : c'est du **grès**. Il ne faut **jamais goûter** une roche inconnue en dehors d'un test encadré par le professeur."
+          ],
+          "methode": {
+            "titre": "Identifier une roche sédimentaire",
+            "etapes": [
+              "Observer l’aspect : grains, couleur, couches.",
+              "Tester la dureté (verre, ongle).",
+              "Tester la réaction au vinaigre et la solubilité dans l’eau.",
+              "Comparer avec le tableau des roches et conclure."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Les fossiles dans les roches sédimentaires",
+      "introduction": [
+        "Sur une plage de Casamance, un élève ramasse une coquille incrustée dans une roche : elle semble très vieille, bien plus que les coquillages actuels. Cette trace d'un être vivant ancien a été préservée par la roche."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Comment se forme un fossile",
+          "contenu": [
+            "Un **fossile** est une **trace** ou un **reste** d'être vivant ancien (coquille, os, dent, empreinte de feuille, trace de pas) conservé dans une roche sédimentaire. Il se forme quand un organisme meurt et est **rapidement recouvert** de sédiments qui le protègent de la décomposition. Les parties **dures** (coquilles, os, dents) se conservent le mieux.",
+            "Avec le temps, la **diagenèse** transforme les sédiments en roche et l'organisme peut être remplacé par des minéraux : il devient pierre. Les fossiles se trouvent presque uniquement dans les roches **sédimentaires** : la chaleur extrême des roches volcaniques détruirait les organismes. Un fossile ne se forme que dans des conditions particulières : voilà pourquoi tout organisme ne devient pas fossile."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Ce que nous apprennent les fossiles",
+          "contenu": [
+            "Les fossiles renseignent sur les **êtres vivants du passé** (disparus ou non) et sur les **milieux** où ils vivaient. Un coquillage marin trouvé dans une roche au milieu des terres prouve que la mer a autrefois recouvert cette région. Des fossiles de plantes tropicales dans une région froide montrent un climat plus chaud dans le passé.",
+            "Ils permettent aussi de **dater** les couches : une même espèce fossile dans deux endroits distants indique que les couches ont à peu près le même âge. Au Sénégal, des coquilles fossiles se trouvent dans certaines roches calcaires autour de Rufisque et de Bargny, témoins d'une ancienne mer. Un fossile est ainsi un **document** sur l'histoire de la Terre."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Raconter un paysage ancien",
+              "enonce": "Dans une carrière de Bargny, on trouve du calcaire contenant des coquilles marines. Que peut-on dire de l'histoire du lieu ?",
+              "etapes": [
+                "Le calcaire est une roche sédimentaire formée au fond d'une mer.",
+                "Les coquilles marines fossiles montrent que des animaux marins vivaient là."
+              ],
+              "conclusion": "La région était autrefois recouverte par la mer ; le calcaire s'est déposé puis la mer s'est retirée."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Ordre des étapes",
+      "enonce": "Range dans l'ordre : sédimentation, érosion, diagenèse, transport.",
+      "corrige_etapes": [
+        "1. Érosion : des particules sont arrachées.",
+        "2. Transport : elles sont déplacées.",
+        "3. Sédimentation : elles se déposent en couches.",
+        "4. Diagenèse : les sédiments sont compactés et cimentés en roche."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Reconnaître une roche",
+      "enonce": "Associe chaque test à une roche : a) effervescence avec le vinaigre ; b) goût salé et soluble dans l'eau ; c) pâte plastique quand elle est humide ; d) grains cimentés qui raient le verre.",
+      "corrige_etapes": [
+        "a) Calcaire : l'effervescence est le test de la présence de carbonate de calcium.",
+        "b) Sel gemme : roche chimique soluble, formée par évaporation de l'eau salée.",
+        "c) Argile : roche détritique faite de particules très fines.",
+        "d) Grès : sable cimenté dont les grains rayent le verre, sans réaction à l'acide."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Dater des strates",
+      "enonce": "Dans une falaise, de bas en haut : calcaire, argile, sable. Dis laquelle est la plus ancienne et la plus récente.",
+      "corrige_etapes": [
+        "La plus ancienne est le calcaire, en bas.",
+        "La plus récente est le sable, en haut.",
+        "Selon le principe de superposition, les couches du bas se sont déposées en premier."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Lire une falaise",
+      "enonce": "Une falaise montre, de bas en haut : calcaire à coquilles marines, argile avec des restes de plantes, sable avec des traces de pas d'animaux. Décris l'évolution possible du milieu.",
+      "corrige_etapes": [
+        "Le calcaire à coquilles marines indique une mer, d'abord.",
+        "L'argile avec des restes de plantes indique ensuite un milieu proche d'une côte ou d'un marais.",
+        "Le sable avec des traces de pas indique un milieu émergé, sans doute une plage ou une dune : la mer s'est retirée."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Un fossile exceptionnel",
+      "enonce": "Explique pourquoi les os et les coquilles deviennent plus facilement fossiles que la peau ou les feuilles fraîches.",
+      "corrige_etapes": [
+        "Les parties dures résistent mieux à la décomposition que les parties molles.",
+        "Elles restent intactes assez longtemps pour être recouvertes par des sédiments.",
+        "Les parties molles pourrissent avant d'être enfouies, sauf conditions exceptionnelles."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Du grain à la roche",
+      "enonce": "Sujet : un fleuve du Sénégal dépose du sable à son embouchure. Explique comment ce sable pourrait devenir du grès, de l'érosion à la diagenèse. Précise ensuite deux façons de reconnaître le grès et de le distinguer du calcaire.",
+      "corrige_etapes": [
+        "Érosion : l'eau arrache des grains aux roches de l'amont. Transport : le fleuve les entraîne et les trie. Sédimentation : le sable se dépose en couches à l'embouchure.",
+        "Diagenèse : sous le poids des couches supérieures, le sable est compacté et cimenté en grès.",
+        "Reconnaissance : le grès est formé de grains visibles, dur, raye le verre et ne fait pas effervescence avec le vinaigre ; le calcaire, plus tendre, fait effervescence."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Une roche sédimentaire se forme :",
+      "options": [
+        "Par accumulation de débris ou précipitation",
+        "Par fusion de la roche",
+        "Dans un volcan uniquement",
+        "À partir du sel marin seulement"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle se forme à la surface de la Terre."
+    },
+    {
+      "question": "Les strates sont :",
+      "options": [
+        "Des couches de sédiments superposées",
+        "Des cailloux",
+        "Des fruits",
+        "Des poissons"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elles se déposent horizontalement."
+    },
+    {
+      "question": "La diagenèse consiste à :",
+      "options": [
+        "Compacter et cimenter les sédiments",
+        "Fondre les sédiments",
+        "Arracher des particules",
+        "Transporter le sable"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle transforme les sédiments en roche."
+    },
+    {
+      "question": "Dans une série de strates non déformées, la plus ancienne est :",
+      "options": [
+        "Celle du bas",
+        "Celle du haut",
+        "La plus colorée",
+        "La plus épaisse"
+      ],
+      "correctIndex": 0,
+      "explanation": "Principe de superposition."
+    },
+    {
+      "question": "Le grès est du sable :",
+      "options": [
+        "Cimenté",
+        "Fondu",
+        "Liquide",
+        "Gazeux"
+      ],
+      "correctIndex": 0,
+      "explanation": "La cimentation le rend dur."
+    },
+    {
+      "question": "Le calcaire fait effervescence avec :",
+      "options": [
+        "Le vinaigre",
+        "L’huile",
+        "Le sel",
+        "Le sable"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il dégage du dioxyde de carbone."
+    },
+    {
+      "question": "Le sel gemme se forme par :",
+      "options": [
+        "Évaporation de l’eau salée",
+        "Fusion de la roche",
+        "Érosion du sable",
+        "Compactage du calcaire"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est une roche chimique."
+    },
+    {
+      "question": "L'argile est :",
+      "options": [
+        "Faite de particules très fines et plastique quand elle est humide",
+        "Un gaz",
+        "Un minéral dur à gros grains",
+        "Soluble dans l’eau"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est une roche détritique."
+    },
+    {
+      "question": "Un fossile est :",
+      "options": [
+        "Un reste ou une trace d’être vivant ancien",
+        "Une plante vivante",
+        "Un caillou noir",
+        "Un déchet récent"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il est conservé dans une roche."
+    },
+    {
+      "question": "Les fossiles se trouvent surtout dans :",
+      "options": [
+        "Les roches sédimentaires",
+        "Les laves",
+        "Le sel de cuisine",
+        "L’eau douce"
+      ],
+      "correctIndex": 0,
+      "explanation": "La chaleur des roches volcaniques détruit les organismes."
+    },
+    {
+      "question": "Un coquillage fossile trouvé loin de la mer prouve que :",
+      "options": [
+        "La mer a autrefois recouvert la région",
+        "Un enfant l’a jeté",
+        "Le coquillage a marché",
+        "Le vent l’a créé"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le fossile indique un milieu ancien."
+    }
+  ],
+  "fiche_memo": [
+    "Roche sédimentaire : érosion, transport, sédimentation, diagenèse.",
+    "Les couches (strates) se superposent : le bas est le plus ancien.",
+    "Roches détritiques : sable, grès, argile. Biochimique : calcaire. Chimique : sel gemme.",
+    "Calcaire : effervescence avec le vinaigre.",
+    "Un fossile est un reste ou une trace d'être vivant conservé dans une roche sédimentaire.",
+    "Les fossiles renseignent sur les milieux et les climats anciens."
+  ],
+  "lexique": [
+    {
+      "terme": "Sédiment",
+      "definition": "Débris meubles transportés puis déposés par l’eau ou le vent."
+    },
+    {
+      "terme": "Strate",
+      "definition": "Couche de sédiments ou de roche sédimentaire."
+    },
+    {
+      "terme": "Diagenèse",
+      "definition": "Transformation d’un sédiment en roche par compactage et cimentation."
+    },
+    {
+      "terme": "Détritique",
+      "definition": "Se dit d’une roche formée de débris d’autres roches."
+    },
+    {
+      "terme": "Calcaire",
+      "definition": "Roche sédimentaire qui fait effervescence avec un acide."
+    },
+    {
+      "terme": "Fossile",
+      "definition": "Reste ou trace d’être vivant ancien conservé dans une roche."
+    },
+    {
+      "terme": "Datation relative",
+      "definition": "Classement des couches du plus ancien au plus récent sans donner d’âge exact."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Chronologie",
+      "front": "Quatre étapes de formation ?",
+      "back": "Érosion, transport, sédimentation, diagenèse."
+    },
+    {
+      "tag": "Principe",
+      "front": "Quelle strate est la plus ancienne ?",
+      "back": "Celle du bas, si les couches ne sont pas déformées."
+    },
+    {
+      "tag": "Test",
+      "front": "Comment reconnaître le calcaire ?",
+      "back": "Il fait effervescence avec le vinaigre."
+    },
+    {
+      "tag": "Classement",
+      "front": "Roche chimique ?",
+      "back": "Le sel gemme, formé par évaporation de l'eau salée."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu'est-ce qu'un fossile ?",
+      "back": "Un reste ou une trace d'être vivant ancien conservé dans une roche."
+    },
+    {
+      "tag": "Interprétation",
+      "front": "Que montre un fossile marin sur la terre ferme ?",
+      "back": "Que la mer a recouvert cette région autrefois."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 4 : Le sol et les roches",
+  "resume_court": "Décrire les quatre étapes de formation d’une roche sédimentaire (érosion, transport, sédimentation, diagenèse), reconnaître les roches détritiques, biochimiques et chimiques courantes, comprendre la formation des fossiles et dater relativement des couches.",
+  "schemas": [
+    {
+      "id": "5e-svt-11-sediments",
+      "titre": "Formation d’une roche sédimentaire et strates",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Les quatre étapes de formation d'une roche sédimentaire : érosion, transport, sédimentation, diagenèse\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Du sable meuble au grès : quatre étapes</text>\n  <rect x=\"20\" y=\"42\" width=\"150\" height=\"100\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"95\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1. Érosion</text><text x=\"95\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">l'eau, le vent et</text><text x=\"95\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">les vagues arrachent</text><text x=\"95\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">des particules</text>\n  <line x1=\"170\" y1=\"92\" x2=\"181\" y2=\"92\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"181,84 195,92 181,100\" fill=\"#0F172A\"/>\n  <rect x=\"195\" y=\"42\" width=\"150\" height=\"100\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"270\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">2. Transport</text><text x=\"270\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">fleuves, vents,</text><text x=\"270\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">courants marins</text><text x=\"270\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">déplacent les débris</text>\n  <line x1=\"345\" y1=\"92\" x2=\"356\" y2=\"92\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"356,84 370,92 356,100\" fill=\"#0F172A\"/>\n  <rect x=\"370\" y=\"42\" width=\"150\" height=\"100\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"445\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">3. Sédimentation</text><text x=\"445\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">dépôt en couches</text><text x=\"445\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">(strates) au fond</text><text x=\"445\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">de la mer ou du lac</text>\n  <line x1=\"520\" y1=\"92\" x2=\"531\" y2=\"92\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"531,84 545,92 531,100\" fill=\"#0F172A\"/>\n  <rect x=\"545\" y=\"42\" width=\"155\" height=\"100\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"622\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">4. Diagenèse</text><text x=\"622\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">compactage et</text><text x=\"622\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">cimentation :</text><text x=\"622\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">le sable devient grès</text>\n  <text x=\"360\" y=\"178\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Strates d'un site avec fossile</text>\n  <rect x=\"160\" y=\"190\" width=\"400\" height=\"30\" fill=\"#FDE8E3\" stroke=\"#0F172A\" stroke-width=\"1.5\"/><text x=\"360\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">strate récente : sable</text>\n  <rect x=\"160\" y=\"220\" width=\"400\" height=\"30\" fill=\"#DBEAFE\" stroke=\"#0F172A\" stroke-width=\"1.5\"/><text x=\"360\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">strate intermédiaire : argile avec coquille fossile</text>\n  <rect x=\"160\" y=\"250\" width=\"400\" height=\"30\" fill=\"#D1FAE5\" stroke=\"#0F172A\" stroke-width=\"1.5\"/><text x=\"360\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">strate ancienne : calcaire</text>\n  <text x=\"360\" y=\"308\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">La strate la plus basse est la plus ancienne, celle du haut la plus récente.</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Quatre étapes : érosion, transport, sédimentation, diagenèse."
+        },
+        {
+          "num": 2,
+          "label": "Les strates se superposent : le bas est le plus ancien."
+        },
+        {
+          "num": 3,
+          "label": "Un fossile dans une strate informe sur le milieu et l'âge de la couche."
+        }
+      ]
+    }
+  ]
+}

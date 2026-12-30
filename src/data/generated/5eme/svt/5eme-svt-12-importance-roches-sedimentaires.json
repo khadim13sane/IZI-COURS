@@ -1,0 +1,545 @@
+{
+  "id": "5eme-svt-12-importance-roches-sedimentaires",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "svt",
+  "numero_chapitre": 12,
+  "titre_chapitre": "Importance et gestion des roches sédimentaires",
+  "duree_heures": 7,
+  "objectifs_pedagogiques": [
+    "Citer les principales utilisations des roches sédimentaires dans la vie quotidienne et l’industrie sénégalaise.",
+    "Comprendre que les roches sédimentaires sont des ressources non renouvelables à l’échelle humaine.",
+    "Analyser les impacts d’une exploitation anarchique : carrières, sable marin, poussière.",
+    "Proposer des mesures pour une gestion durable et pour la préservation du littoral."
+  ],
+  "prerequis": [
+    "Origine et reconnaissance des roches sédimentaires.",
+    "La notion de ressource naturelle.",
+    "L’érosion côtière."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Le ciment est fabriqué à partir de :",
+      "options": [
+        "calcaire",
+        "sable de plage uniquement",
+        "huile",
+        "eau de mer pure"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le calcaire est la matière première du ciment."
+    },
+    {
+      "question": "Les phosphates servent à fabriquer :",
+      "options": [
+        "des engrais",
+        "du verre",
+        "des piles",
+        "de l'huile"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les phosphates sont utilisés comme engrais."
+    },
+    {
+      "question": "Une ressource non renouvelable :",
+      "options": [
+        "ne se reconstitue pas à l'échelle humaine",
+        "se renouvelle chaque jour",
+        "ne sert à rien",
+        "est infinie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle met des millions d'années à se former."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Des ressources indispensables au quotidien",
+      "introduction": [
+        "À Dakar, chaque immeuble en construction utilise du ciment, du sable et des briques. À Kaolack, le sel est un produit important. À Thiès, des engrais phosphatés sont vendus aux cultivateurs. Toutes ces matières viennent de roches sédimentaires."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les usages principaux",
+          "contenu": [
+            "Les roches sédimentaires fournissent une grande partie des **matériaux de construction** et des **matières premières industrielles**. Le **calcaire**, chauffé, donne la **chaux** ; mélangé à de l'argile et cuit, il donne le **ciment**. Au Sénégal, des cimenteries sont installées à Bargny, Rufisque et Pout. Le **sable** et le **gravier** entrent dans la composition du **béton** et du **mortier**. L'**argile** sert à fabriquer des **briques**, des **tuiles** et de la **poterie**.",
+            "Les **phosphates**, roches sédimentaires riches en phosphore, sont exploités à Taïba, dans la région de Thiès, et leur exploitation est étudiée à Matam. Transformés en **engrais**, ils augmentent les rendements des cultures. Le **sel**, récolté dans les salines du Sine-Saloum et au Lac Rose, sert à l'alimentation et à la **conservation du poisson**. Ces ressources font vivre des milliers de familles."
+          ],
+          "tableau": {
+            "titre": "Usages des roches sédimentaires",
+            "headers": [
+              "Roche sédimentaire",
+              "Principaux usages",
+              "Exemples au Sénégal"
+            ],
+            "rows": [
+              [
+                "Calcaire",
+                "Ciment, chaux, granulats routiers",
+                "Cimenteries de Bargny, Rufisque, Pout"
+              ],
+              [
+                "Phosphates",
+                "Engrais agricoles",
+                "Gisements de Taïba et de Matam"
+              ],
+              [
+                "Argile",
+                "Briques, tuiles, poterie",
+                "Artisanat et briqueteries locales"
+              ],
+              [
+                "Sable et gravier",
+                "Béton, mortier",
+                "Carrières autorisées"
+              ],
+              [
+                "Sel",
+                "Alimentation, conservation du poisson",
+                "Lac Rose, salines du Sine-Saloum"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Une ressource qui ne se renouvelle pas",
+          "contenu": [
+            "Les roches sédimentaires mettent des **millions d'années** à se former. À l'échelle d'une vie humaine, elles ne se reconstituent pas : ce sont des **ressources non renouvelables**. Un gisement de phosphate exploité chaque année finit par s'épuiser, et le sable prélevé dans un lit de rivière met des siècles à revenir. À l'inverse, une énergie comme le soleil est renouvelable.",
+            "Cette particularité impose une **gestion prudente** : exploiter sans gaspiller, **économiser** les matériaux (réutiliser les gravats, recycler le verre), chercher des **substituts** (briques en terre stabilisée plutôt que béton quand c'est possible) et **planifier** l'exploitation pour qu'elle serve aussi les générations futures."
+          ],
+          "attention": "Méthode et pièges fréquents : ne dis pas qu'une roche est « infinie » parce qu'il y en a beaucoup : à l'échelle humaine, elle ne se renouvelle pas. Ne confonds pas ressource renouvelable (soleil, vent, forêt bien gérée) et non renouvelable (roches, pétrole, minerais). Pour répondre à une question sur les usages, cite toujours la roche, l'usage et un exemple du Sénégal."
+        }
+      ],
+      "schema_ids": [
+        "5e-svt-12-ressources"
+      ]
+    },
+    {
+      "titre": "Impacts de l’exploitation",
+      "introduction": [
+        "Sur certaines plages de la Petite-Côte, des camions viennent chercher du sable la nuit. Quelques années plus tard, la mer arrive au pied des maisons. Une exploitation désordonnée détruit ce qu'elle voulait utiliser."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Les risques pour l’environnement",
+          "contenu": [
+            "Le **prélèvement illégal de sable marin** fragilise les plages : le sable forme une barrière naturelle contre les vagues. Quand il disparaît, la mer **avance** et attaque les maisons, les routes et les hôtels : c'est l'**érosion côtière**. Les **carrières à ciel ouvert** défigurent le paysage, laissent des **fosses profondes** qui se remplissent d'eau pendant l'hivernage, dangereuses pour les enfants et les animaux, et libèrent de la **poussière** qui irrite les yeux et les poumons.",
+            "Les camions détériorent les pistes et font du **bruit**. Les rejets des cimenteries, s'ils ne sont pas filtrés, polluent l'air. L'extraction de phosphates produit des **déchets** et peut contaminer les eaux. Les **sols** et la **végétation** sont enlevés sur de grandes surfaces. Les populations voisines subissent ces nuisances sans toujours en profiter."
+          ],
+          "methode": {
+            "titre": "Évaluer l’impact d’une exploitation",
+            "etapes": [
+              "Nommer la ressource exploitée et son usage.",
+              "Repérer les milieux touchés : sol, eau, air, littoral.",
+              "Décrire les conséquences pour les habitants.",
+              "Proposer une mesure qui réduit l’impact."
+            ]
+          },
+          "tableau": {
+            "titre": "Impacts et conséquences",
+            "headers": [
+              "Activité",
+              "Impact",
+              "Conséquence"
+            ],
+            "rows": [
+              [
+                "Prélèvement de sable marin",
+                "Plage appauvrie",
+                "Érosion côtière, maisons menacées"
+              ],
+              [
+                "Carrière à ciel ouvert",
+                "Fosses profondes, destruction du sol",
+                "Risque de noyade, paysage abîmé"
+              ],
+              [
+                "Concassage et transport",
+                "Poussière et bruit",
+                "Maladies respiratoires, gêne"
+              ],
+              [
+                "Cimenterie sans filtre",
+                "Fumées",
+                "Pollution de l’air"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Peser avantages et inconvénients",
+          "contenu": [
+            "Une exploitation apporte des **emplois**, des **revenus** et des matériaux pour construire des logements, des routes et des écoles. Elle coûte aussi en **dégradations** : paysage détruit, risques pour la santé, perte d'espaces agricoles. Pour décider, on compare les avantages et les inconvénients à court et à long terme.",
+            "Exemple : une carrière autorisée loin des habitations, qui arrose ses pistes et remet le site en état, est acceptable. Le prélèvement de sable sur la plage, qui détruit la protection de la côte, ne l'est pas. La loi interdit d'ailleurs d'extraire du sable sur le littoral sans autorisation. La **population** a le droit de **signaler** les prélèvements illégaux aux autorités locales."
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Gérer durablement et réhabiliter",
+      "introduction": [
+        "À Rufisque, une ancienne carrière a été reboisée et transformée en espace vert. Ce type de réussite est possible quand on pense à la fin de l'exploitation dès le début."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Les règles d’une exploitation responsable",
+          "contenu": [
+            "Une gestion **responsable** commence **avant** l'exploitation : demander une **autorisation**, réaliser une **étude d'impact** qui prévoit les risques et les mesures. **Pendant** l'exploitation : travailler uniquement dans la zone **autorisée**, **arroser les pistes** pour limiter la poussière, filtrer les fumées, protéger les ouvriers (masques, casques) et **ne jamais prélever** de sable sur les plages.",
+            "**Après** l'exploitation, on **réhabilite** le site : remblaiement des fosses, remise en place de la terre végétale et **reboisement**. On peut ainsi créer un lac, un jardin, un espace de loisirs ou une zone agricole. Les **entreprises** financent cette remise en état, sous le contrôle de l'État."
+          ],
+          "tableau": {
+            "titre": "Gestion en trois temps",
+            "headers": [
+              "Moment",
+              "Action",
+              "But"
+            ],
+            "rows": [
+              [
+                "Avant",
+                "Autorisation et étude d’impact",
+                "Prévoir et limiter les risques"
+              ],
+              [
+                "Pendant",
+                "Arrosage, filtres, interdiction du sable de plage",
+                "Réduire poussière, fumées et érosion"
+              ],
+              [
+                "Après",
+                "Remblaiement et reboisement",
+                "Rendre le site utile et sûr"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "3.2",
+          "titre": "Économiser et substituer",
+          "contenu": [
+            "On ménage les ressources en **économisant** : bâtir avec précision pour réduire les pertes, **réutiliser les gravats** pour les remblais, **recycler** le verre et les métaux. On peut aussi **remplacer** une matière par une autre : les **briques de terre comprimée** réduisent la consommation de ciment dans certains bâtiments, le **compost** peut compléter les engrais phosphatés.",
+            "Chacun joue un rôle : le citoyen qui **refuse** le sable de plage, l'ingénieur qui conçoit des bâtiments économes, l'élu qui contrôle les carrières. Gérer les roches sédimentaires, c'est s'assurer qu'il en reste pour demain tout en protégeant les paysages et la santé."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Évaluer un projet",
+              "enonce": "Une entreprise propose d'ouvrir une carrière de calcaire à deux kilomètres d'un village de la Petite-Côte. Elle promet vingt emplois. Quelles conditions poser ?",
+              "etapes": [
+                "Avantages : emplois, ciment pour la construction.",
+                "Risques : poussière, bruit, fosses dangereuses, camions sur les pistes."
+              ],
+              "conclusion": "On accepte sous conditions : autorisation, étude d'impact, arrosage des pistes, protection des ouvriers et reboisement du site après exploitation."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Usages",
+      "enonce": "Associe chaque roche à un usage : a) calcaire ; b) phosphate ; c) argile ; d) sel.",
+      "corrige_etapes": [
+        "a) Calcaire : fabrication du ciment et de la chaux.",
+        "b) Phosphate : fabrication d'engrais pour les cultures.",
+        "c) Argile : fabrication de briques, de tuiles et de poterie.",
+        "d) Sel : alimentation et conservation du poisson."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Renouvelable ou non ?",
+      "enonce": "Classe en ressource renouvelable ou non renouvelable : calcaire, énergie solaire, phosphate, vent, sable d'une carrière.",
+      "corrige_etapes": [
+        "Non renouvelables : le calcaire, le phosphate et le sable de carrière, qui mettent des millions d'années à se former.",
+        "Renouvelables : l'énergie solaire et le vent, qui se reconstituent constamment."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Où ne pas prélever ?",
+      "enonce": "Dis si le prélèvement de sable est acceptable dans chaque cas : a) sur une plage près de maisons ; b) dans une carrière autorisée ; c) la nuit sans permis. Justifie.",
+      "corrige_etapes": [
+        "a) Non : le sable de plage protège la côte contre les vagues.",
+        "b) Oui, si la carrière est autorisée et respecte les règles de l'étude d'impact.",
+        "c) Non : sans permis, l'exploitation est illégale et sans contrôle."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Causes et conséquences",
+      "enonce": "Un village de la Petite-Côte voit la mer avancer depuis que des camions viennent prélever du sable sur la plage. Explique le lien et propose deux actions.",
+      "corrige_etapes": [
+        "Le sable de la plage est une barrière naturelle contre les vagues : en l'enlevant, on laisse la mer avancer.",
+        "Action 1 : signaler les prélèvements illégaux aux autorités et exiger leur arrêt.",
+        "Action 2 : restaurer la plage et planter des filaos ou des palétuviers pour fixer le sable."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Réhabiliter une carrière",
+      "enonce": "Une carrière de calcaire est abandonnée près de Rufisque. Des fosses se sont remplies d'eau. Propose un plan de réhabilitation en trois étapes.",
+      "corrige_etapes": [
+        "Étape 1 : sécuriser le site (clôture, remblaiement des fosses les plus dangereuses).",
+        "Étape 2 : remettre de la terre végétale et reboiser pour fixer le sol.",
+        "Étape 3 : donner une nouvelle utilité au site, par exemple un espace vert ou un bassin d'eau pour l'agriculture."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Dossier carrière",
+      "enonce": "Sujet : une carrière de calcaire doit alimenter une cimenterie près de Bargny. Cite deux usages du ciment, deux impacts négatifs possibles, trois mesures pendant l'exploitation, deux mesures après, et explique pourquoi le calcaire est dit non renouvelable.",
+      "corrige_etapes": [
+        "Usages du ciment : construire des logements et des routes.",
+        "Impacts possibles : poussière et bruit ; fosses dangereuses et destruction du sol.",
+        "Pendant : arroser les pistes, filtrer les fumées de la cimenterie, protéger les ouvriers et travailler dans la zone autorisée.",
+        "Après : remblayer les fosses et reboiser le site.",
+        "Le calcaire met des millions d'années à se former : une fois extrait, il ne se reconstitue pas à l'échelle humaine."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Le calcaire sert à fabriquer :",
+      "options": [
+        "Le ciment",
+        "Les piles",
+        "Le verre de lunettes uniquement",
+        "L’huile"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il est chauffé pour donner chaux et ciment."
+    },
+    {
+      "question": "Les phosphates sont utilisés pour :",
+      "options": [
+        "Les engrais",
+        "Le chauffage",
+        "Les voitures",
+        "Le sel de table"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils améliorent les rendements."
+    },
+    {
+      "question": "Où exploite-t-on des phosphates au Sénégal ?",
+      "options": [
+        "À Taïba",
+        "Sur la mer",
+        "Au Djoudj",
+        "Sur un fleuve"
+      ],
+      "correctIndex": 0,
+      "explanation": "Taïba est dans la région de Thiès."
+    },
+    {
+      "question": "L'argile sert à faire :",
+      "options": [
+        "Des briques et des tuiles",
+        "Du ciment seul",
+        "De l’huile",
+        "Des piles"
+      ],
+      "correctIndex": 0,
+      "explanation": "On la cuit pour la durcir."
+    },
+    {
+      "question": "Une ressource non renouvelable :",
+      "options": [
+        "Ne se reconstitue pas à l’échelle humaine",
+        "Revient chaque jour",
+        "Est le soleil",
+        "Est le vent"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle met des millions d’années à se former."
+    },
+    {
+      "question": "Le prélèvement de sable sur les plages cause :",
+      "options": [
+        "Une érosion côtière",
+        "Plus de plage",
+        "Plus de poissons",
+        "Moins de vagues"
+      ],
+      "correctIndex": 0,
+      "explanation": "La barrière naturelle disparaît."
+    },
+    {
+      "question": "Une carrière non réhabilitée laisse :",
+      "options": [
+        "Des fosses dangereuses",
+        "Des forêts",
+        "Des ruisseaux propres",
+        "Des jardins"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elles se remplissent d’eau et sont dangereuses."
+    },
+    {
+      "question": "Arroser les pistes sert à :",
+      "options": [
+        "Limiter la poussière",
+        "Augmenter le bruit",
+        "Détruire les routes",
+        "Brûler le sable"
+      ],
+      "correctIndex": 0,
+      "explanation": "La poussière irrite les poumons."
+    },
+    {
+      "question": "La réhabilitation d'un site comprend :",
+      "options": [
+        "Remblaiement et reboisement",
+        "Plus de camions",
+        "Plus de fumées",
+        "Abandon total"
+      ],
+      "correctIndex": 0,
+      "explanation": "On rend le site sûr et utile."
+    },
+    {
+      "question": "Une étude d'impact sert à :",
+      "options": [
+        "Prévoir les risques avant l’exploitation",
+        "Détruire le site",
+        "Vendre le sable",
+        "Remplacer la loi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle fixe des mesures de protection."
+    },
+    {
+      "question": "Pour économiser les roches sédimentaires, on peut :",
+      "options": [
+        "Réutiliser les gravats et recycler le verre",
+        "Prélever plus de sable",
+        "Jeter les gravats",
+        "Fabriquer plus de ciment"
+      ],
+      "correctIndex": 0,
+      "explanation": "Réutiliser évite d’extraire de nouvelles ressources."
+    }
+  ],
+  "fiche_memo": [
+    "Calcaire : ciment et chaux. Phosphates : engrais. Argile : briques et poterie. Sable : béton. Sel : alimentation et conservation.",
+    "Les roches sédimentaires sont des ressources non renouvelables à l'échelle humaine.",
+    "Le prélèvement de sable sur les plages provoque l'érosion côtière : il est interdit.",
+    "Carrières : poussière, bruit, fosses dangereuses, sol détruit.",
+    "Gestion durable : autorisation avant, arrosage et protection pendant, remblaiement et reboisement après.",
+    "Économiser, réutiliser, recycler et substituer réduisent les prélèvements."
+  ],
+  "lexique": [
+    {
+      "terme": "Ressource non renouvelable",
+      "definition": "Ressource qui ne se reconstitue pas à l’échelle humaine."
+    },
+    {
+      "terme": "Carrière",
+      "definition": "Site d’extraction de roches à ciel ouvert."
+    },
+    {
+      "terme": "Ciment",
+      "definition": "Liant fabriqué à partir de calcaire et d’argile cuits."
+    },
+    {
+      "terme": "Phosphate",
+      "definition": "Roche riche en phosphore utilisée pour les engrais."
+    },
+    {
+      "terme": "Étude d’impact",
+      "definition": "Étude qui prévoit les effets d’un projet sur l’environnement."
+    },
+    {
+      "terme": "Réhabilitation",
+      "definition": "Remise en état d’un site après exploitation."
+    },
+    {
+      "terme": "Érosion côtière",
+      "definition": "Recul du littoral sous l’action de la mer."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Usage",
+      "front": "À quoi sert le calcaire ?",
+      "back": "À fabriquer le ciment et la chaux."
+    },
+    {
+      "tag": "Usage",
+      "front": "À quoi servent les phosphates ?",
+      "back": "À fabriquer des engrais."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu'est-ce qu'une ressource non renouvelable ?",
+      "back": "Une ressource qui ne se reconstitue pas à l'échelle humaine."
+    },
+    {
+      "tag": "Risque",
+      "front": "Pourquoi interdire le sable de plage ?",
+      "back": "Il protège la côte : sans lui, la mer avance."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Trois temps d'une gestion responsable ?",
+      "back": "Avant : autorisation et étude. Pendant : limiter les nuisances. Après : réhabiliter."
+    },
+    {
+      "tag": "Action",
+      "front": "Comment économiser les roches ?",
+      "back": "Réutiliser, recycler et remplacer par d'autres matériaux."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 4 : Le sol et les roches",
+  "resume_court": "Citer les usages des roches sédimentaires dans la vie quotidienne et l’économie du Sénégal, comprendre qu’elles sont des ressources non renouvelables à l’échelle humaine, analyser les impacts des carrières et du prélèvement de sable, et proposer une gestion durable.",
+  "schemas": [
+    {
+      "id": "5e-svt-12-ressources",
+      "titre": "Usages et gestion des roches sédimentaires",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Usages des roches sédimentaires au Sénégal et gestion durable : exploiter, limiter les impacts, réhabiliter\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Des ressources utiles qui ne se renouvellent pas</text>\n  <rect x=\"20\" y=\"42\" width=\"130\" height=\"100\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"85\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Calcaire</text><text x=\"85\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">ciment, chaux</text><text x=\"85\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Bargny, Rufisque</text><text x=\"85\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Pout</text>\n  <rect x=\"160\" y=\"42\" width=\"130\" height=\"100\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"225\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Phosphates</text><text x=\"225\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">engrais</text><text x=\"225\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Taïba, Matam</text>\n  <rect x=\"300\" y=\"42\" width=\"130\" height=\"100\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"365\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Argile</text><text x=\"365\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">briques, poterie</text><text x=\"365\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">tuiles</text>\n  <rect x=\"440\" y=\"42\" width=\"130\" height=\"100\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"505\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Sable, gravier</text><text x=\"505\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">béton, mortier</text><text x=\"505\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">carrières autorisées</text>\n  <rect x=\"580\" y=\"42\" width=\"120\" height=\"100\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"640\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Sel</text><text x=\"640\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">alimentation</text><text x=\"640\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">conservation du</text><text x=\"640\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">poisson</text>\n  <text x=\"360\" y=\"178\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Gestion durable en trois temps</text>\n  <rect x=\"20\" y=\"194\" width=\"215\" height=\"100\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"127\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Avant</text><text x=\"127\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">autorisation,</text><text x=\"127\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">étude d'impact</text>\n  <line x1=\"235\" y1=\"244\" x2=\"248\" y2=\"244\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"248,236 262,244 248,252\" fill=\"#0F172A\"/>\n  <rect x=\"262\" y=\"194\" width=\"195\" height=\"100\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Pendant</text><text x=\"360\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">arrosage des pistes,</text><text x=\"360\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">pas de sable de plage</text>\n  <line x1=\"457\" y1=\"244\" x2=\"470\" y2=\"244\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"470,236 484,244 470,252\" fill=\"#0F172A\"/>\n  <rect x=\"484\" y=\"194\" width=\"216\" height=\"100\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"592\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Après</text><text x=\"592\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">remblaiement,</text><text x=\"592\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">reboisement</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Calcaire, phosphates, argile, sable et sel sont des roches sédimentaires utiles."
+        },
+        {
+          "num": 2,
+          "label": "Ces ressources ne se renouvellent pas à l'échelle humaine."
+        },
+        {
+          "num": 3,
+          "label": "Gestion durable : avant, pendant et après l'exploitation."
+        }
+      ]
+    }
+  ]
+}

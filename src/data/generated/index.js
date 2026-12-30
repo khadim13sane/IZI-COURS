@@ -108532,6 +108532,6285 @@ export const GENERATED_CHAPTERS_RAW = [
     ]
   },
   {
+    "id": "5eme-svt-01-cadre-de-vie",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "svt",
+    "numero_chapitre": 1,
+    "titre_chapitre": "Le cadre de vie",
+    "duree_heures": 6,
+    "objectifs_pedagogiques": [
+      "Identifier les composantes d’un cadre de vie sain en milieu urbain et rural.",
+      "Repérer les facteurs de dégradation du cadre de vie (ordures, eaux stagnantes, bruit).",
+      "Relier une dégradation à ses risques pour la santé et pour l’environnement.",
+      "Proposer des gestes simples et durables pour préserver et améliorer son environnement."
+    ],
+    "prerequis": [
+      "La notion de milieu de vie (urbain, rural).",
+      "Les maladies courantes : paludisme, diarrhée.",
+      "Lire un tableau simple et un schéma fléché."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Le cadre de vie désigne :",
+        "options": [
+          "l’espace où l’on vit chaque jour",
+          "un tableau de classe",
+          "un type de cadre photo",
+          "une maladie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le cadre de vie est l’espace de la vie quotidienne : maison, école, quartier ou village."
+      },
+      {
+        "question": "Quel animal transmet le paludisme ?",
+        "options": [
+          "Le moustique Anophèle",
+          "Le rat",
+          "La mouche",
+          "Le criquet"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le paludisme est transmis par la piqûre d’un moustique Anophèle femelle."
+      },
+      {
+        "question": "Un arbre en ville apporte :",
+        "options": [
+          "de l’ombre et de la fraîcheur",
+          "plus de bruit",
+          "plus de déchets",
+          "moins d’air"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les arbres ombragent, rafraîchissent et retiennent le sol."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Qu’est-ce qu’un cadre de vie sain ?",
+        "introduction": [
+          "Le matin, à Dakar, Aminata longe une rue où des sachets plastiques s'accumulent au bord d'un caniveau. Au village de sa grand-mère, près de Tambacounda, l'air est plus pur mais l'eau du puits est loin. Dans les deux cas, ce qui entoure les habitants influence leur santé et leur bien-être : c'est leur cadre de vie."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les composantes du cadre de vie",
+            "contenu": [
+              "Le **cadre de vie** est l'espace où l'on vit chaque jour : la maison, l'école, le quartier ou le village, les rues, les marchés et les espaces verts. Il regroupe des éléments **naturels** (air, eau, sol, arbres, animaux) et des éléments **aménagés par l'homme** (routes, bâtiments, réseaux d'eau et d'égouts, poubelles).",
+              "Un cadre de vie est **sain** lorsqu'il réunit plusieurs conditions : une **eau potable** en quantité suffisante, un **air** respirable, des rues **propres** sans dépôts sauvages, un **assainissement** correct (évacuation des eaux usées et des excréments), des **arbres** qui donnent de l'ombre et un niveau de **bruit** supportable. Quand l'une de ces conditions manque, la santé des habitants est menacée."
+            ],
+            "tableau": {
+              "titre": "Cadre de vie sain ou dégradé",
+              "headers": [
+                "Élément",
+                "Cadre sain",
+                "Cadre dégradé"
+              ],
+              "rows": [
+                [
+                  "Eau",
+                  "Eau potable au robinet ou au forage",
+                  "Eau stagnante, puits contaminé"
+                ],
+                [
+                  "Déchets",
+                  "Poubelles fermées, ramassage régulier",
+                  "Tas d’ordures et sachets dans les rues"
+                ],
+                [
+                  "Air",
+                  "Peu de fumée, arbres nombreux",
+                  "Fumée de brûlage, poussière"
+                ],
+                [
+                  "Bruit",
+                  "Calme la nuit",
+                  "Klaxons, sonorisation excessive"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Ville et village : des besoins différents",
+            "contenu": [
+              "En **milieu urbain**, comme à Dakar, Thiès ou Touba, la forte densité de population produit beaucoup de déchets et de bruit, et le sol est souvent couvert de béton. Le problème principal est la **gestion des ordures** et des eaux de pluie pendant l'hivernage, quand certains quartiers sont inondés.",
+              "En **milieu rural**, comme autour de Kolda ou de Matam, les habitants disposent de plus d'espace mais parfois de moins d'équipements : l'accès à l'eau potable, aux latrines et à la collecte des déchets est plus difficile. Les feux de brousse et la coupe d'arbres menacent aussi le cadre de vie. Dans les deux milieux, **chacun peut agir** à son échelle."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "5e-svt-01-cadre"
+        ]
+      },
+      {
+        "titre": "Les dégradations du cadre de vie et leurs risques",
+        "introduction": [
+          "Pendant l'hivernage, certains quartiers de Pikine se couvrent de flaques d'eau jaunâtres. Les enfants y jouent, les moustiques y pondent. Une simple flaque peut devenir la cause d'une maladie : il faut donc comprendre le lien entre l'état du milieu et la santé."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Déchets, eaux stagnantes et bruit",
+            "contenu": [
+              "L'accumulation de **déchets plastiques** bouche les caniveaux, attire les **mouches** et les **rats** et dégage des odeurs. Les sachets brûlés à l'air libre produisent une fumée toxique pour les poumons. Le déversement des **eaux usées** dans la rue contamine les mains, les aliments et parfois les puits : il favorise les **maladies diarrhéiques** et le choléra.",
+              "Les **eaux stagnantes** de l'hivernage (flaques, pneus abandonnés, boîtes de conserve remplies de pluie) sont des **gîtes larvaires** : le moustique Anophèle femelle y pond ses œufs. Le **bruit** excessif (klaxons, haut-parleurs) fatigue, trouble le sommeil et gêne la concentration. Enfin, la **disparition des arbres** augmente la chaleur, favorise l'érosion et laisse le sable envahir les rues."
+            ],
+            "attention": "Méthode et pièges fréquents : pour expliquer un risque, suis toujours la chaîne cause, conséquence, maladie. Exemple : eau stagnante, moustiques Anophèles, paludisme. Ne dis pas que la saleté « donne » directement le paludisme : la maladie est transmise par la piqûre du moustique, un être vivant qui profite de l'eau stagnante pour se reproduire. Ne confonds pas non plus déchets (objets jetés) et eaux usées (eaux sales évacuées)."
+          },
+          {
+            "numero": "2.2",
+            "titre": "Relier un problème à ses conséquences",
+            "contenu": [
+              "Pour analyser un problème de cadre de vie, on procède en trois temps : on **observe** ce qui est dégradé (un tas d'ordures, une flaque), on cherche la **cause** (absence de ramassage, mauvaise pente, comportement des habitants), puis on décrit les **conséquences** sur la santé, sur l'environnement et sur la vie sociale (quartier inondé, enfants malades, absences à l'école).",
+              "Exemple : à Rufisque, un dépôt sauvage s'est formé près d'un marché. Cause : la poubelle est trop loin. Conséquences : rats, mouches, odeurs, caniveau bouché, inondation à la première pluie forte. La solution passe par une action collective : poubelles à proximité, ramassage régulier et sensibilisation des vendeurs."
+            ],
+            "methode": {
+              "titre": "Analyser un problème de cadre de vie",
+              "etapes": [
+                "Observer et décrire le problème avec précision.",
+                "Chercher une ou deux causes possibles.",
+                "Décrire les conséquences pour la santé et l’environnement.",
+                "Proposer une action réaliste et dire qui la mène."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Agir pour améliorer son cadre de vie",
+        "introduction": [
+          "Chaque année, des élèves de Saint-Louis participent aux journées de nettoyage du quartier. En une matinée, une rue qui paraissait perdue retrouve son aspect propre. Agir ensemble donne des résultats rapides et visibles."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "La règle des 3 R et les gestes du quotidien",
+            "contenu": [
+              "Pour limiter les déchets, on applique la règle des **3 R**. **Réduire** : éviter les produits suremballés et les sachets jetables. **Réutiliser** : garder les bouteilles, les bidons et les sacs en tissu pour un nouvel usage. **Recycler** : transformer les déchets en nouvelles ressources, par exemple composter les épluchures pour fabriquer un engrais naturel.",
+              "D'autres gestes protègent le cadre de vie : jeter les déchets dans des **poubelles fermées**, vider chaque semaine les récipients qui retiennent l'eau de pluie, fermer les robinets qui fuient, **planter et arroser des arbres**, participer aux journées de nettoyage du quartier appelées **set-setal** (« être propre » en wolof) et signaler les dépôts sauvages à la mairie."
+            ],
+            "tableau": {
+              "titre": "Un problème, une action",
+              "headers": [
+                "Problème observé",
+                "Geste utile",
+                "Bénéfice"
+              ],
+              "rows": [
+                [
+                  "Flaques pendant l’hivernage",
+                  "Vider ou drainer les eaux stagnantes",
+                  "Moins de moustiques"
+                ],
+                [
+                  "Sachets dans la rue",
+                  "Réduire, utiliser un sac en tissu",
+                  "Caniveaux dégagés"
+                ],
+                [
+                  "Cour sans ombre",
+                  "Planter un arbre",
+                  "Fraîcheur, moins de poussière"
+                ],
+                [
+                  "Épluchures en tas",
+                  "Composter",
+                  "Engrais pour le jardin"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "3.2",
+            "titre": "Mener une action collective au collège",
+            "contenu": [
+              "Un projet d'amélioration se prépare : on **choisit** un problème précis (la cour est sale), on **fixe** un but mesurable (zéro sachet dans la cour en un mois), on **répartit** les tâches (qui ramasse, qui trie, qui affiche les consignes) et on **évalue** le résultat (photos avant et après, nombre de sacs ramassés).",
+              "L'action reste efficace seulement si elle se répète : un nettoyage unique ne suffit pas si les mêmes comportements reviennent. Le comité d'élèves, les parents et la mairie peuvent se relayer. Un cadre de vie sain est le résultat d'habitudes partagées, pas d'un effort isolé."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Préparer une action contre les moustiques",
+                "enonce": "Pendant l'hivernage, ton quartier de Dakar compte trois flaques durables et deux vieux pneus remplis d'eau. Propose un plan d'action.",
+                "etapes": [
+                  "On identifie les gîtes larvaires : trois flaques, deux pneus.",
+                  "On agit : combler ou drainer les flaques, retourner ou évacuer les pneus, couvrir les réservoirs d'eau.",
+                  "On répartit : chaque famille vérifie sa cour chaque semaine, et le comité de quartier contrôle les endroits publics."
+                ],
+                "conclusion": "En supprimant les eaux stagnantes, on prive les moustiques de lieu de ponte et on réduit le risque de paludisme."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Sain ou dégradé ?",
+        "enonce": "Classe chaque situation comme « cadre sain » ou « cadre dégradé » : a) poubelles fermées vidées chaque matin ; b) flaque d'eau stagnante depuis deux semaines ; c) arbres plantés dans la cour de l'école ; d) caniveau bouché par des sachets.",
+        "corrige_etapes": [
+          "a) Cadre sain : les déchets sont ramassés régulièrement.",
+          "b) Cadre dégradé : l'eau stagnante est un gîte larvaire pour les moustiques.",
+          "c) Cadre sain : les arbres apportent ombre et fraîcheur.",
+          "d) Cadre dégradé : le caniveau bouché provoque des inondations et attire les rats."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Les 3 R",
+        "enonce": "Pour chaque geste, dis s'il s'agit de réduire, de réutiliser ou de recycler : a) apporter son sac en tissu au marché ; b) refaire servir une bouteille en plastique pour l'eau fraîche ; c) transformer les épluchures en compost ; d) refuser un emballage inutile.",
+        "corrige_etapes": [
+          "a) Réduire : on évite les sachets jetables.",
+          "b) Réutiliser : la bouteille garde un nouvel usage.",
+          "c) Recycler : les épluchures deviennent un engrais.",
+          "d) Réduire : on diminue la quantité de déchets produits."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Compléter une chaîne",
+        "enonce": "Complète la chaîne : eaux de pluie stagnantes, puis ..., puis paludisme. Explique en une phrase le rôle de l'intermédiaire.",
+        "corrige_etapes": [
+          "Eaux de pluie stagnantes, puis moustiques Anophèles, puis paludisme.",
+          "Les eaux stagnantes servent de lieu de ponte aux moustiques ; la maladie est transmise par la piqûre du moustique, pas par l'eau elle-même."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Analyser un dépôt sauvage",
+        "enonce": "À Pikine, un tas d'ordures s'est formé au coin d'une rue. Donne deux causes possibles, trois conséquences et une action.",
+        "corrige_etapes": [
+          "Causes possibles : poubelle trop éloignée, ramassage irrégulier, manque de sensibilisation des habitants.",
+          "Conséquences : rats et mouches, odeurs, caniveau bouché, risque d'inondation et de maladies diarrhéiques.",
+          "Action : installer une poubelle commune proche, fixer des jours de ramassage et organiser un set-setal chaque mois."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Ville ou village",
+        "enonce": "Compare un problème de cadre de vie fréquent à Dakar et un problème fréquent dans un village de la région de Kolda. Propose une solution pour chacun.",
+        "corrige_etapes": [
+          "À Dakar : déchets et bruit liés à la forte densité ; solution : poubelles fermées, ramassage régulier et sensibilisation.",
+          "Dans un village de Kolda : accès difficile à l'eau potable ou aux latrines, et feux de brousse ; solution : forage ou puits protégé, latrines, pare-feux et reboisement.",
+          "Dans les deux cas, l'action collective des habitants est indispensable."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Projet de classe",
+        "enonce": "Sujet : la cour de ton collège, à Thiès, est jonchée de sachets et le robinet du fond de la cour fuit, formant une mare. Rédige un petit plan d'action (observation, causes, conséquences, trois actions et un moyen de vérifier le résultat).",
+        "corrige_etapes": [
+          "Observation : sachets dans la cour et mare formée par le robinet qui fuit.",
+          "Causes : poubelles insuffisantes ou mal utilisées, robinet non réparé.",
+          "Conséquences : caniveau bouché, moustiques dans la mare, gaspillage d'eau, risque de paludisme.",
+          "Actions : placer des poubelles fermées et trier, faire réparer le robinet et drainer la mare, organiser un set-setal chaque mois.",
+          "Vérification : compter les sacs ramassés et contrôler l'absence d'eau stagnante après une semaine."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Le cadre de vie est :",
+        "options": [
+          "L’espace où l’on vit chaque jour",
+          "Un type de maladie",
+          "Un outil de laboratoire",
+          "Un animal"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il comprend la maison, l’école, le quartier ou le village."
+      },
+      {
+        "question": "Un cadre de vie sain comporte :",
+        "options": [
+          "De l’eau potable et un bon assainissement",
+          "Des tas d’ordures",
+          "Des eaux stagnantes",
+          "Beaucoup de bruit"
+        ],
+        "correctIndex": 0,
+        "explanation": "Eau potable et assainissement sont indispensables."
+      },
+      {
+        "question": "Les eaux stagnantes favorisent :",
+        "options": [
+          "La ponte des moustiques",
+          "La croissance des arbres uniquement",
+          "La santé des poumons",
+          "Le calme"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ce sont des gîtes larvaires."
+      },
+      {
+        "question": "Le paludisme est transmis par :",
+        "options": [
+          "La piqûre du moustique Anophèle",
+          "Les mouches",
+          "Les rats",
+          "L’eau potable"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le moustique est le vecteur de la maladie."
+      },
+      {
+        "question": "Les sachets brûlés à l'air libre produisent :",
+        "options": [
+          "Une fumée toxique",
+          "Du dioxygène pur",
+          "De l’eau potable",
+          "Du compost"
+        ],
+        "correctIndex": 0,
+        "explanation": "La fumée est dangereuse pour les poumons."
+      },
+      {
+        "question": "« Set-setal » désigne :",
+        "options": [
+          "Une journée de nettoyage du quartier",
+          "Un plat sénégalais",
+          "Une maladie",
+          "Un outil de jardinage"
+        ],
+        "correctIndex": 0,
+        "explanation": "Set-setal vient du wolof et signifie « être propre »."
+      },
+      {
+        "question": "Réduire les déchets, c'est :",
+        "options": [
+          "Éviter les emballages et sachets inutiles",
+          "Brûler les ordures",
+          "Jeter dans la rue",
+          "Remplir les caniveaux"
+        ],
+        "correctIndex": 0,
+        "explanation": "On produit moins de déchets dès le départ."
+      },
+      {
+        "question": "Composter des épluchures est un exemple de :",
+        "options": [
+          "Recyclage",
+          "Pollution sonore",
+          "Érosion",
+          "Déboisement"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les déchets organiques deviennent un engrais."
+      },
+      {
+        "question": "Les arbres en ville servent à :",
+        "options": [
+          "Donner de l’ombre et retenir le sol",
+          "Augmenter la chaleur",
+          "Produire des ordures",
+          "Boucher les caniveaux"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils rafraîchissent l’air et fixent le sol."
+      },
+      {
+        "question": "Pour analyser un problème, on suit l'ordre :",
+        "options": [
+          "Observer, chercher la cause, décrire les conséquences",
+          "Deviner, brûler, oublier",
+          "Jeter, boucher, attendre",
+          "Répéter, copier, taire"
+        ],
+        "correctIndex": 0,
+        "explanation": "On observe d’abord, puis on explique."
+      },
+      {
+        "question": "Un caniveau bouché provoque surtout :",
+        "options": [
+          "Des inondations et des eaux stagnantes",
+          "Une baisse du bruit",
+          "Plus d’arbres",
+          "Moins de mouches"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’eau ne s’écoule plus et stagne."
+      }
+    ],
+    "fiche_memo": [
+      "Le cadre de vie est l'espace où l'on vit chaque jour : éléments naturels et aménagés.",
+      "Cadre sain : eau potable, air respirable, rues propres, assainissement, arbres, peu de bruit.",
+      "Eaux stagnantes, moustiques Anophèles, paludisme : une chaîne à connaître.",
+      "Déchets et eaux usées attirent mouches et rats et favorisent les maladies diarrhéiques.",
+      "Règle des 3 R : réduire, réutiliser, recycler.",
+      "Set-setal : journée collective de nettoyage du quartier."
+    ],
+    "lexique": [
+      {
+        "terme": "Cadre de vie",
+        "definition": "Espace où l’on vit chaque jour : maison, école, quartier, village."
+      },
+      {
+        "terme": "Assainissement",
+        "definition": "Ensemble des moyens qui évacuent les eaux usées et les déchets."
+      },
+      {
+        "terme": "Gîte larvaire",
+        "definition": "Endroit où les moustiques pondent leurs œufs, souvent une eau stagnante."
+      },
+      {
+        "terme": "Eau stagnante",
+        "definition": "Eau qui ne s’écoule pas et reste immobile."
+      },
+      {
+        "terme": "Dépôt sauvage",
+        "definition": "Tas de déchets jetés à un endroit non prévu."
+      },
+      {
+        "terme": "Compost",
+        "definition": "Engrais obtenu en laissant pourrir des déchets organiques."
+      },
+      {
+        "terme": "Set-setal",
+        "definition": "Mot wolof désignant la journée de nettoyage collectif."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu'est-ce que le cadre de vie ?",
+        "back": "L'espace où l'on vit chaque jour : maison, école, quartier ou village."
+      },
+      {
+        "tag": "Cause et effet",
+        "front": "Pourquoi vider les flaques et les pneus ?",
+        "back": "Ce sont des gîtes larvaires où les moustiques pondent."
+      },
+      {
+        "tag": "Santé",
+        "front": "Qui transmet le paludisme ?",
+        "back": "Le moustique Anophèle femelle, par sa piqûre."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Que signifie la règle des 3 R ?",
+        "back": "Réduire, réutiliser, recycler."
+      },
+      {
+        "tag": "Vocabulaire",
+        "front": "Que signifie set-setal ?",
+        "back": "Une journée de nettoyage du quartier, en wolof."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment analyser un problème ?",
+        "back": "Observer, chercher les causes, décrire les conséquences, proposer une action."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Vivre dans son environnement",
+    "resume_court": "Définir le cadre de vie, reconnaître ce qui le rend sain ou dégradé en ville comme au village, relier ordures, eaux stagnantes et bruit à leurs risques pour la santé (paludisme, diarrhées), et proposer des gestes concrets : règle des 3 R, set-setal, plantation d’arbres.",
+    "schemas": [
+      {
+        "id": "5e-svt-01-cadre",
+        "titre": "Du cadre de vie dégradé aux actions",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Du cadre de vie dégradé aux risques pour la santé, et les trois gestes pour agir : réduire, réutiliser, recycler\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Cadre de vie : causes, risques et gestes pour agir</text>\n  <rect x=\"20\" y=\"42\" width=\"190\" height=\"90\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"115\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Causes</text><text x=\"115\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">déchets en tas</text><text x=\"115\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">eaux stagnantes</text><text x=\"115\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">arbres coupés</text>\n  <line x1=\"210\" y1=\"87\" x2=\"236\" y2=\"87\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"236,79 250,87 236,95\" fill=\"#0F172A\"/>\n  <rect x=\"250\" y=\"42\" width=\"200\" height=\"90\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"350\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Conséquences</text><text x=\"350\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">mouches, rats, moustiques</text><text x=\"350\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">paludisme, diarrhées</text><text x=\"350\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">chaleur, érosion</text>\n  <line x1=\"450\" y1=\"87\" x2=\"476\" y2=\"87\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"476,79 490,87 476,95\" fill=\"#0F172A\"/>\n  <rect x=\"490\" y=\"42\" width=\"210\" height=\"90\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"595\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Actions</text><text x=\"595\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">trier, nettoyer, planter</text><text x=\"595\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">vider les eaux stagnantes</text><text x=\"595\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">journée set-setal</text>\n  <text x=\"360\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">La règle des 3 R pour les déchets</text>\n  <rect x=\"40\" y=\"186\" width=\"190\" height=\"90\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"135\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Réduire</text><text x=\"135\" y=\"234\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">moins de sachets</text><text x=\"135\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">jetables</text>\n  <rect x=\"265\" y=\"186\" width=\"190\" height=\"90\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Réutiliser</text><text x=\"360\" y=\"234\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">bouteilles, sacs</text><text x=\"360\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">en tissu</text>\n  <rect x=\"490\" y=\"186\" width=\"190\" height=\"90\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"585\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Recycler</text><text x=\"585\" y=\"234\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">compost des</text><text x=\"585\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">épluchures</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Chaîne d'analyse : causes, conséquences, actions."
+          },
+          {
+            "num": 2,
+            "label": "Les déchets, les eaux stagnantes et la disparition des arbres sont les causes principales de dégradation."
+          },
+          {
+            "num": 3,
+            "label": "Les 3 R : réduire, réutiliser, recycler."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-svt-02-pollutions",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "svt",
+    "numero_chapitre": 2,
+    "titre_chapitre": "Les pollutions et leurs conséquences",
+    "duree_heures": 7,
+    "objectifs_pedagogiques": [
+      "Distinguer les pollutions de l’air, de l’eau, des sols et la pollution sonore.",
+      "Relier chaque type de pollution à ses causes humaines principales.",
+      "Expliquer les conséquences des pollutions sur la santé et l’environnement.",
+      "Expliquer comment un polluant s’accumule dans une chaîne alimentaire.",
+      "Proposer des moyens de prévention et de lutte."
+    ],
+    "prerequis": [
+      "Le cadre de vie et ses dégradations.",
+      "La notion de chaîne alimentaire.",
+      "Lire un tableau à trois colonnes."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Les gaz d'échappement polluent surtout :",
+        "options": [
+          "l'air",
+          "le sol uniquement",
+          "les roches",
+          "le son"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les gaz rejetés par les moteurs polluent l'air."
+      },
+      {
+        "question": "Une marée noire est une pollution par :",
+        "options": [
+          "des hydrocarbures",
+          "des engrais",
+          "du bruit",
+          "du sable"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les hydrocarbures (pétrole) se répandent à la surface de l'eau."
+      },
+      {
+        "question": "Un déchet plastique se décompose :",
+        "options": [
+          "très lentement",
+          "en une journée",
+          "en une heure",
+          "jamais en dehors de l'eau"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le plastique persiste dans le milieu pendant très longtemps."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les principales formes de pollution",
+        "introduction": [
+          "Le long de la corniche de Dakar, certains jours, une odeur de fumée flotte au-dessus de la route. À Mbour, des pirogues rentrent avec moins de poissons qu'autrefois. Ces observations ont une origine commune : les activités humaines rejettent dans l'environnement des substances qu'il ne peut pas toujours absorber."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Définir une pollution",
+            "contenu": [
+              "Une **pollution** est la dégradation d'un milieu naturel (air, eau, sol) par l'introduction de **substances** ou de **nuisances** : fumées, produits chimiques, déchets, bruit. Ces éléments perturbent la vie des êtres vivants, y compris celle de l'être humain. Le **polluant** est la substance responsable : gaz, métal lourd, pesticide, plastique, huile.",
+              "On distingue les pollutions selon le **milieu touché**. La pollution de l'**air** vient surtout des transports, des usines et du brûlage des déchets. La pollution de l'**eau** vient des eaux usées, des engrais et des hydrocarbures. La pollution des **sols** vient des déchets, des piles usagées et des pesticides utilisés en excès. La pollution **sonore** vient des moteurs, des klaxons et de la musique à fort volume."
+            ],
+            "tableau": {
+              "titre": "Les pollutions : causes et conséquences",
+              "headers": [
+                "Milieu touché",
+                "Sources principales",
+                "Conséquences"
+              ],
+              "rows": [
+                [
+                  "Air",
+                  "Gaz d’échappement, usines, brûlage de déchets",
+                  "Asthme, bronchites, réchauffement climatique"
+                ],
+                [
+                  "Eau",
+                  "Eaux usées, engrais, pesticides, hydrocarbures",
+                  "Maladies hydriques (choléra), mort des poissons"
+                ],
+                [
+                  "Sol",
+                  "Piles usagées, plastiques, pesticides excessifs",
+                  "Baisse de fertilité, contamination des récoltes"
+                ],
+                [
+                  "Sonore",
+                  "Klaxons, moteurs, sonorisation excessive",
+                  "Fatigue, troubles du sommeil, baisse d’audition"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Pollutions naturelles et pollutions humaines",
+            "contenu": [
+              "Certaines pollutions ont une **origine naturelle** : l'éruption d'un volcan, la poussière du Sahara apportée par l'harmattan, le sel de la mer. Mais la plupart des pollutions graves sont dues aux **activités humaines** : circulation, industrie, agriculture intensive, urbanisation. Elles sont plus **durables** parce que beaucoup de produits fabriqués par l'homme ne se dégradent pas ou se dégradent très lentement.",
+              "Un **sachet plastique** reste dans le sol ou dans l'eau pendant des dizaines, voire des centaines d'années. Les **piles** contiennent des métaux toxiques qui s'infiltrent dans la terre. Les **hydrocarbures** forment un film à la surface de l'eau qui empêche le dioxygène de passer : les poissons étouffent. Plus la quantité de polluants est grande, plus le milieu a du mal à les éliminer seul."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "5e-svt-02-pollutions"
+        ]
+      },
+      {
+        "titre": "Conséquences sur les êtres vivants et les chaînes alimentaires",
+        "introduction": [
+          "Les pêcheurs de Joal signalent que certaines zones donnent moins de poisson après le passage de rejets industriels. Un polluant ne reste pas où il est déversé : il circule entre les êtres vivants et finit par atteindre l'homme."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Santé et environnement",
+            "contenu": [
+              "Respirer un air pollué irrite les voies respiratoires et provoque **toux, asthme et bronchites**, surtout chez les enfants. Boire une eau contaminée par des matières fécales provoque des maladies **hydriques** comme la diarrhée, la typhoïde ou le choléra. Manger des légumes arrosés d'eau polluée peut intoxiquer. Le bruit prolongé fatigue et abîme l'**audition**.",
+              "Pour l'environnement, la pollution **détruit** la faune et la flore : des poissons meurent, des arbres jaunissent, des sols perdent leur fertilité. Elle contribue aussi au **réchauffement climatique** quand les gaz rejetés retiennent la chaleur. Les populations perdent des ressources (pêche, agriculture) et doivent parfois migrer."
+            ],
+            "attention": "Méthode et pièges fréquents : pour répondre à une question sur une pollution, nomme toujours le milieu touché, la source et la conséquence, dans cet ordre. Ne confonds pas pollution (dégradation du milieu) et déchet (objet jeté) : un déchet devient polluant quand il abîme le milieu. N'écris pas que la pollution « disparaît » avec le temps : beaucoup de polluants persistent et s'accumulent."
+          },
+          {
+            "numero": "2.2",
+            "titre": "L’accumulation dans les chaînes alimentaires",
+            "contenu": [
+              "Les polluants chimiques comme les **pesticides** et les **métaux lourds** ne disparaissent pas facilement. Absorbés par les plantes ou par le **plancton**, ils passent dans les petits poissons qui mangent le plancton, puis dans les grands poissons qui mangent les petits. À chaque maillon, la quantité s'**accumule** : les derniers consommateurs, dont l'être humain, reçoivent la dose la plus forte.",
+              "Exemple : à Saint-Louis, un pêcheur capture un grand poisson prédateur. Ce poisson a mangé pendant des mois de nombreux petits poissons contaminés. Sa chair concentre donc plus de polluant que le plancton du départ. Voilà pourquoi la qualité de l'eau intéresse tout le monde, même ceux qui ne vivent pas au bord de la mer."
+            ],
+            "methode": {
+              "titre": "Expliquer une accumulation",
+              "etapes": [
+                "Nommer le polluant et le milieu où il est rejeté.",
+                "Placer les maillons dans l’ordre : producteur, consommateurs.",
+                "Montrer que la quantité augmente à chaque maillon.",
+                "Conclure sur le risque pour l’être humain."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Prévenir et lutter contre les pollutions",
+        "introduction": [
+          "À Kaolack, des associations de quartier organisent la collecte des piles usagées. À Dakar, de nouveaux transports collectifs réduisent le nombre de voitures sur certains axes. La lutte contre la pollution passe par des décisions publiques, des entreprises et des gestes personnels."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Les moyens de prévention",
+            "contenu": [
+              "Pour **réduire la pollution de l'air**, on entretient les moteurs, on privilégie les **transports collectifs**, on développe les **énergies renouvelables** (énergie solaire, éolienne) et on ne brûle jamais les plastiques à l'air libre. Pour **protéger l'eau**, on traite les eaux usées avant leur rejet en mer ou dans les fleuves, on interdit de jeter des huiles de vidange dans les caniveaux et on limite les engrais.",
+              "Pour **préserver le sol**, on trie les déchets, on rapporte les piles à des points de collecte et on utilise les pesticides avec modération. Pour **limiter le bruit**, on respecte les heures de calme et on éloigne les sources de bruit des écoles et des hôpitaux. Les lois fixent des **règles** que les entreprises doivent respecter, et les citoyens peuvent les **signaler** à la mairie."
+            ],
+            "tableau": {
+              "titre": "Prévenir selon le milieu",
+              "headers": [
+                "Milieu",
+                "Geste ou mesure",
+                "Effet attendu"
+              ],
+              "rows": [
+                [
+                  "Air",
+                  "Transports collectifs, énergie solaire",
+                  "Moins de fumées et de gaz"
+                ],
+                [
+                  "Eau",
+                  "Station d’épuration, huiles récupérées",
+                  "Rivières et mer plus propres"
+                ],
+                [
+                  "Sol",
+                  "Tri, points de collecte des piles",
+                  "Terre moins contaminée"
+                ],
+                [
+                  "Bruit",
+                  "Règles de voisinage, zones calmes",
+                  "Meilleur sommeil et concentration"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "3.2",
+            "titre": "Étudier un cas de pollution",
+            "contenu": [
+              "Pour étudier un cas, on identifie d'abord le **polluant** et sa **source**, puis le **milieu** touché et les **êtres vivants** concernés. On cherche ensuite les **conséquences** à court terme (poissons morts, odeur) et à long terme (accumulation, maladie). On propose enfin des **solutions** réalistes, à la fois techniques et civiques.",
+              "Les solutions les plus efficaces agissent à la **source** : mieux vaut éviter de polluer que nettoyer ensuite. Quand la pollution a eu lieu, on peut dépolluer (barrages flottants pour le pétrole, remise en état du sol), mais cela coûte cher et prend du temps. Le principe à retenir est donc la **prévention**."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Une huile de vidange déversée",
+                "enonce": "Un garagiste de Rufisque verse de l'huile de vidange dans un caniveau qui rejoint la mer. Analyse la situation.",
+                "etapes": [
+                  "Polluant et source : une huile (hydrocarbure) issue du garage.",
+                  "Milieu touché : l'eau du caniveau puis la mer ; l'huile forme un film qui limite l'entrée du dioxygène.",
+                  "Conséquences : poissons et crustacés intoxiqués ou étouffés, perte de pêche, accumulation dans la chaîne alimentaire."
+                ],
+                "conclusion": "La solution est de récupérer les huiles usagées dans des bidons étanches remis à un collecteur agréé."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Milieu touché",
+        "enonce": "Indique le milieu touché (air, eau, sol, bruit) : a) fumée d'un feu de plastique ; b) huile de vidange dans un caniveau ; c) piles jetées dans un champ ; d) klaxons permanents près d'une école.",
+        "corrige_etapes": [
+          "a) Air : la fumée contient des gaz toxiques.",
+          "b) Eau : l'huile se répand dans l'eau.",
+          "c) Sol : les métaux des piles s'infiltrent dans la terre.",
+          "d) Bruit : c'est une pollution sonore."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Source et conséquence",
+        "enonce": "Associe chaque source à une conséquence : a) engrais en excès ; b) gaz d'échappement ; c) eaux usées non traitées. Conséquences : asthme ; choléra ; mort des poissons.",
+        "corrige_etapes": [
+          "a) Engrais en excès : mort des poissons, car l'eau est polluée.",
+          "b) Gaz d'échappement : asthme, car l'air est pollué.",
+          "c) Eaux usées non traitées : choléra, car l'eau est contaminée."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Piège de l’accumulation",
+        "enonce": "Dans une chaîne plancton, petit poisson, grand poisson, être humain, un polluant est présent partout. Où sa quantité est-elle la plus forte ? Explique.",
+        "corrige_etapes": [
+          "La quantité est la plus forte chez l'être humain, dernier maillon.",
+          "À chaque étape, le consommateur mange beaucoup d'individus contaminés et accumule leur polluant dans son corps."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Plan de lutte",
+        "enonce": "À Dakar, une avenue très fréquentée sent la fumée et le bruit est constant. Propose trois mesures différentes et le milieu que chacune protège.",
+        "corrige_etapes": [
+          "Développer les transports collectifs : protège l'air en réduisant le nombre de voitures.",
+          "Contrôler et entretenir les moteurs : réduit les gaz et le bruit.",
+          "Créer une zone calme avec des arbres devant l'école : atténue le bruit et filtre la poussière."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Pollution durable ou non",
+        "enonce": "Explique pourquoi un sachet plastique est un polluant plus durable qu'une épluchure de mangue. Donne une conséquence sur le sol.",
+        "corrige_etapes": [
+          "L'épluchure est un déchet organique : les êtres vivants du sol la décomposent rapidement et la transforment en humus.",
+          "Le plastique n'est pas décomposé par les êtres vivants, il persiste pendant très longtemps.",
+          "Dans le sol, il empêche l'eau et l'air de circuler et gêne les racines."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Étude de cas : la baie",
+        "enonce": "Sujet : près d'une baie de Mbour, une usine rejette ses eaux sans traitement. Les pêcheurs observent des poissons morts et une eau colorée. Identifie le milieu et le polluant, décris deux conséquences, explique l'accumulation dans la chaîne alimentaire et propose trois solutions.",
+        "corrige_etapes": [
+          "Milieu touché : l'eau de la baie ; polluant : les produits chimiques rejetés par l'usine.",
+          "Conséquences : mort des poissons, baisse de la pêche et risque d'intoxication des habitants.",
+          "Les polluants sont absorbés par le plancton, puis s'accumulent chez les poissons et enfin chez l'être humain qui les consomme.",
+          "Solutions : installer une station de traitement à l'usine, contrôler les rejets et sensibiliser les pêcheurs et les habitants."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Une pollution est :",
+        "options": [
+          "Une dégradation du milieu par des substances ou des nuisances",
+          "Un fruit",
+          "Un roche",
+          "Une saison"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle perturbe la vie du milieu."
+      },
+      {
+        "question": "Un gaz d'échappement pollue :",
+        "options": [
+          "L’air",
+          "Le bruit seulement",
+          "Les roches uniquement",
+          "Rien"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les moteurs rejettent des gaz dans l’air."
+      },
+      {
+        "question": "Les eaux usées non traitées peuvent causer :",
+        "options": [
+          "Le choléra",
+          "Le rire",
+          "La croissance rapide",
+          "Le sommeil"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elles transportent des microbes."
+      },
+      {
+        "question": "Les piles usagées polluent surtout :",
+        "options": [
+          "Le sol",
+          "Le ciel uniquement",
+          "Le son",
+          "La lumière"
+        ],
+        "correctIndex": 0,
+        "explanation": "Leurs métaux s’infiltrent dans la terre."
+      },
+      {
+        "question": "Le bruit excessif provoque :",
+        "options": [
+          "Fatigue et troubles du sommeil",
+          "Une meilleure audition",
+          "Moins de stress",
+          "Plus d’eau"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est une nuisance pour la santé."
+      },
+      {
+        "question": "Les polluants chimiques dans une chaîne alimentaire :",
+        "options": [
+          "S’accumulent à chaque maillon",
+          "Disparaissent aussitôt",
+          "Restent chez le plancton seulement",
+          "Se transforment en eau"
+        ],
+        "correctIndex": 0,
+        "explanation": "La dose augmente jusqu’au dernier consommateur."
+      },
+      {
+        "question": "Le dernier maillon d'une chaîne contaminée reçoit :",
+        "options": [
+          "La dose la plus forte",
+          "La dose la plus faible",
+          "Aucune dose",
+          "Une dose nulle"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est l’effet d’accumulation."
+      },
+      {
+        "question": "Une marée noire est due à :",
+        "options": [
+          "Des hydrocarbures",
+          "Du sable",
+          "Du sel",
+          "Du vent"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le pétrole se répand à la surface de l’eau."
+      },
+      {
+        "question": "Parmi ces mesures, laquelle protège l'air ?",
+        "options": [
+          "Utiliser des transports collectifs",
+          "Brûler les plastiques",
+          "Jeter des huiles",
+          "Klaxonner"
+        ],
+        "correctIndex": 0,
+        "explanation": "Moins de voitures, moins de gaz."
+      },
+      {
+        "question": "Le meilleur principe de lutte est :",
+        "options": [
+          "La prévention à la source",
+          "Attendre",
+          "Jeter plus loin",
+          "Brûler"
+        ],
+        "correctIndex": 0,
+        "explanation": "Éviter de polluer vaut mieux que nettoyer."
+      },
+      {
+        "question": "Une énergie renouvelable est :",
+        "options": [
+          "L’énergie solaire",
+          "Le charbon",
+          "Le pétrole",
+          "Le gaz d’échappement"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le soleil est une source inépuisable à l’échelle humaine."
+      }
+    ],
+    "fiche_memo": [
+      "Pollution : dégradation d'un milieu par des substances ou des nuisances.",
+      "Quatre pollutions : air, eau, sol, bruit, chacune avec ses sources et ses conséquences.",
+      "Le plastique et les piles persistent longtemps dans le milieu.",
+      "Un polluant s'accumule le long de la chaîne alimentaire : le dernier maillon reçoit le plus.",
+      "Maladies hydriques : diarrhée, typhoïde, choléra.",
+      "Prévenir à la source vaut mieux que dépolluer."
+    ],
+    "lexique": [
+      {
+        "terme": "Pollution",
+        "definition": "Dégradation d’un milieu par des substances ou des nuisances."
+      },
+      {
+        "terme": "Polluant",
+        "definition": "Substance qui provoque une pollution."
+      },
+      {
+        "terme": "Hydrocarbure",
+        "definition": "Produit issu du pétrole : essence, gasoil, huile de vidange."
+      },
+      {
+        "terme": "Pesticide",
+        "definition": "Produit chimique qui détruit les animaux ou plantes nuisibles aux cultures."
+      },
+      {
+        "terme": "Maladie hydrique",
+        "definition": "Maladie transmise par une eau contaminée."
+      },
+      {
+        "terme": "Accumulation",
+        "definition": "Augmentation de la quantité d’un polluant le long d’une chaîne alimentaire."
+      },
+      {
+        "terme": "Énergie renouvelable",
+        "definition": "Énergie issue d’une source qui se renouvelle : soleil, vent."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu'est-ce qu'une pollution ?",
+        "back": "Une dégradation d'un milieu par des substances ou des nuisances."
+      },
+      {
+        "tag": "Classement",
+        "front": "Quels sont les quatre milieux étudiés ?",
+        "back": "Air, eau, sol et bruit."
+      },
+      {
+        "tag": "Cause et effet",
+        "front": "Pourquoi un polluant est-il plus dangereux chez le dernier consommateur ?",
+        "back": "Parce qu'il s'accumule à chaque maillon de la chaîne."
+      },
+      {
+        "tag": "Santé",
+        "front": "Quelle maladie vient d'une eau contaminée ?",
+        "back": "Les maladies hydriques : diarrhée, typhoïde, choléra."
+      },
+      {
+        "tag": "Prévention",
+        "front": "Une mesure pour l'air ?",
+        "back": "Transports collectifs, énergie solaire, pas de brûlage de plastiques."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment étudier un cas de pollution ?",
+        "back": "Polluant et source, milieu, conséquences, solutions."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Vivre dans son environnement",
+    "resume_court": "Définir une pollution, distinguer pollutions de l’air, de l’eau, du sol et sonore, relier chacune à ses causes humaines (transport, industrie, déchets, engrais), comprendre l’accumulation des polluants dans les chaînes alimentaires et proposer des moyens de prévention.",
+    "schemas": [
+      {
+        "id": "5e-svt-02-pollutions",
+        "titre": "Accumulation des polluants et quatre formes de pollution",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 310\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Accumulation d'un polluant le long d'une chaîne alimentaire : plancton, petit poisson, grand poisson, être humain\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"310\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Un polluant s'accumule le long de la chaîne alimentaire</text>\n  <rect x=\"20\" y=\"44\" width=\"140\" height=\"80\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"90\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Plancton</text><text x=\"90\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">absorbe le</text><text x=\"90\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">polluant</text>\n  <line x1=\"160\" y1=\"84\" x2=\"181\" y2=\"84\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"181,76 195,84 181,92\" fill=\"#0F172A\"/>\n  <rect x=\"195\" y=\"44\" width=\"140\" height=\"80\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"265\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Petit poisson</text><text x=\"265\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">mange beaucoup</text><text x=\"265\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">de plancton</text>\n  <line x1=\"335\" y1=\"84\" x2=\"356\" y2=\"84\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"356,76 370,84 356,92\" fill=\"#0F172A\"/>\n  <rect x=\"370\" y=\"44\" width=\"140\" height=\"80\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"440\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Grand poisson</text><text x=\"440\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">mange beaucoup</text><text x=\"440\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">de petits poissons</text>\n  <line x1=\"510\" y1=\"84\" x2=\"531\" y2=\"84\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"531,76 545,84 531,92\" fill=\"#0F172A\"/>\n  <rect x=\"545\" y=\"44\" width=\"155\" height=\"80\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"622\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Être humain</text><text x=\"622\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">mange le poisson :</text><text x=\"622\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">dose la plus forte</text>\n  <text x=\"360\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Quatre milieux, quatre pollutions</text>\n  <rect x=\"20\" y=\"176\" width=\"160\" height=\"110\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"100\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Air</text><text x=\"100\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">fumées, gaz</text><text x=\"100\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">d'échappement</text><text x=\"100\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">asthme</text>\n  <rect x=\"200\" y=\"176\" width=\"160\" height=\"110\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"280\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Eau</text><text x=\"280\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">eaux usées,</text><text x=\"280\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">engrais, huiles</text><text x=\"280\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">choléra</text>\n  <rect x=\"380\" y=\"176\" width=\"160\" height=\"110\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"460\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Sol</text><text x=\"460\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">piles, plastiques,</text><text x=\"460\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">pesticides</text><text x=\"460\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">sol appauvri</text>\n  <rect x=\"560\" y=\"176\" width=\"140\" height=\"110\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"630\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Bruit</text><text x=\"630\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">klaxons, moteurs</text><text x=\"630\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">fatigue</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Le polluant passe du plancton aux poissons puis à l'être humain, et sa quantité augmente à chaque maillon."
+          },
+          {
+            "num": 2,
+            "label": "Quatre milieux touchés : air, eau, sol, bruit."
+          },
+          {
+            "num": 3,
+            "label": "Chaque pollution a ses sources et ses conséquences propres."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-svt-03-regimes-alimentaires",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "svt",
+    "numero_chapitre": 3,
+    "titre_chapitre": "L’alimentation des animaux : adaptation aux régimes alimentaires",
+    "duree_heures": 7,
+    "objectifs_pedagogiques": [
+      "Classer les animaux selon leur régime alimentaire (phytophage, zoophage, omnivore).",
+      "Relier la forme des dents (ou du bec) à la nature des aliments consommés.",
+      "Comparer la longueur et l’organisation du tube digestif d’un herbivore et d’un carnivore.",
+      "Décrire la digestion d’un ruminant."
+    ],
+    "prerequis": [
+      "Les êtres vivants se nourrissent.",
+      "Le vocabulaire des organes : bouche, estomac, intestin.",
+      "Les chaînes alimentaires simples."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Un animal qui mange de l'herbe est :",
+        "options": [
+          "herbivore",
+          "carnivore",
+          "omnivore uniquement",
+          "décomposeur"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un herbivore (ou phytophage) se nourrit de végétaux."
+      },
+      {
+        "question": "Le lion mange surtout :",
+        "options": [
+          "de la viande",
+          "de l'herbe",
+          "des graines",
+          "des fruits"
+        ],
+        "correctIndex": 0,
+        "explanation": "C'est un carnivore."
+      },
+      {
+        "question": "À quoi servent les dents ?",
+        "options": [
+          "À couper, déchirer et broyer les aliments",
+          "À respirer",
+          "À entendre",
+          "À voir"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les dents préparent les aliments avant la digestion."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Diversité des régimes alimentaires",
+        "introduction": [
+          "Au marché de Kolda, on trouve des moutons qui broutent l'herbe, des chiens qui rongent un os et des poules qui picorent des graines. Chaque animal mange ce qui correspond à son corps : on parle de son régime alimentaire."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Phytophages, zoophages et omnivores",
+            "contenu": [
+              "Le **régime alimentaire** d'un animal est l'ensemble des aliments qu'il consomme habituellement. Un animal **phytophage** (ou herbivore) se nourrit de **végétaux** : mouton, vache, cheval, criquet. Un animal **zoophage** (ou carnivore) consomme d'**autres animaux** : lion, aigle, requin, crocodile. Un animal **omnivore** mange des aliments d'origine **végétale et animale** : être humain, porc, singe, rat.",
+              "On ajoute parfois d'autres termes plus précis. Les **granivores** mangent des graines (la poule, le moineau), les **frugivores** des fruits (la roussette, certains singes), les **insectivores** des insectes (le caméléon, l'hirondelle) et les **piscivores** des poissons (le pélican, le cormoran). Ces mots précisent le régime sans le changer : un granivore est un phytophage."
+            ],
+            "tableau": {
+              "titre": "Classer par régime alimentaire",
+              "headers": [
+                "Régime",
+                "Aliments",
+                "Exemples"
+              ],
+              "rows": [
+                [
+                  "Phytophage",
+                  "Végétaux",
+                  "Mouton, vache, criquet"
+                ],
+                [
+                  "Zoophage",
+                  "Animaux",
+                  "Lion, aigle, requin"
+                ],
+                [
+                  "Omnivore",
+                  "Végétaux et animaux",
+                  "Être humain, porc, singe"
+                ],
+                [
+                  "Granivore",
+                  "Graines",
+                  "Poule, moineau"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les chaînes alimentaires et le rôle des régimes",
+            "contenu": [
+              "Dans une chaîne alimentaire, la flèche signifie « est mangé par ». Un **herbivore** est un consommateur de premier ordre : il mange le végétal. Un **carnivore** qui mange l'herbivore est un consommateur de second ordre. Un **omnivore** peut occuper plusieurs places à la fois. Cette organisation explique pourquoi la disparition d'une espèce perturbe toutes les autres.",
+              "Exemple dans la savane de Niokolo-Koba : l'herbe est mangée par l'antilope, qui est mangée par le lion. Si l'on supprime les antilopes, les lions manquent de nourriture ; si l'on supprime les lions, les antilopes se multiplient et ravagent l'herbe. Le régime alimentaire d'un animal est donc un maillon indispensable de l'équilibre du milieu."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "5e-svt-03-regimes"
+        ]
+      },
+      {
+        "titre": "Adaptation de la denture et du bec",
+        "introduction": [
+          "Un boucher de Thiès sait qu'un os se ronge mais ne se broute pas. De même, les dents d'un animal sont faites pour son aliment : on peut deviner le régime d'un mammifère en regardant sa mâchoire."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "La denture des mammifères",
+            "contenu": [
+              "Chez les mammifères, la **forme** et le **rôle** des dents reflètent le régime alimentaire. Les **incisives** coupent, les **canines** déchirent, les **molaires** broient. Un **carnivore** a des canines longues et pointues pour saisir et tuer la proie, et des molaires tranchantes appelées **carnassières** qui découpent la viande comme des ciseaux.",
+              "Un **herbivore** n'a pas de canines : un espace vide appelé **barre** sépare les incisives des molaires. Ses incisives coupent l'herbe et ses molaires **larges et plates** la broient longuement. Un **omnivore**, comme l'être humain, possède une denture **complète** : incisives, canines courtes et molaires arrondies, adaptées à tous les aliments."
+            ],
+            "attention": "Méthode et pièges fréquents : pour déterminer un régime à partir d'un crâne ou d'un schéma, regarde d'abord les canines, puis les molaires. Des canines pointues et des molaires tranchantes indiquent un carnivore ; l'absence de canines et des molaires plates indiquent un herbivore. Ne confonds pas incisives (devant, qui coupent) et molaires (au fond, qui broient) : c'est la forme des dents, et non leur nombre, qui donne le régime.",
+            "tableau": {
+              "titre": "Denture et régime",
+              "headers": [
+                "Régime",
+                "Denture caractéristique",
+                "Rôle"
+              ],
+              "rows": [
+                [
+                  "Carnivore (lion, chien)",
+                  "Canines longues et pointues ; molaires tranchantes",
+                  "Tuer la proie et déchirer la viande"
+                ],
+                [
+                  "Herbivore (mouton, vache)",
+                  "Pas de canines ; incisives tranchantes ; molaires plates",
+                  "Couper l’herbe et la broyer longuement"
+                ],
+                [
+                  "Omnivore (être humain)",
+                  "Denture complète : incisives, canines courtes, molaires arrondies",
+                  "Couper, déchirer et broyer tous les aliments"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Le bec des oiseaux",
+            "contenu": [
+              "Les oiseaux n'ont pas de dents : leur **bec** remplace les dents, et sa forme dépend de l'aliment. Le **rapace** (aigle, vautour) possède un bec **crochu** qui déchire la chair. Le **granivore** (poule, moineau) a un bec **court et fort** qui casse les graines. Le **canard** a un bec **plat** qui filtre l'eau et la vase pour retenir de petits animaux.",
+              "Le **pélican**, que l'on observe au parc national des oiseaux du Djoudj, possède un grand bec muni d'une poche qui sert d'épuisette pour capturer des poissons. Le **colibri** a un bec fin pour aspirer le nectar des fleurs. La forme du bec est donc un indice précieux : à bec différent, régime différent."
+            ],
+            "methode": {
+              "titre": "Déduire un régime alimentaire",
+              "etapes": [
+                "Observer la denture ou le bec : forme et position.",
+                "Associer chaque forme à son rôle (couper, déchirer, broyer, filtrer).",
+                "En déduire le régime alimentaire.",
+                "Vérifier avec le tube digestif si on dispose du schéma."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Adaptation du tube digestif",
+        "introduction": [
+          "Un berger de Linguère remarque que ses vaches ruminent, couchées à l'ombre, tandis que son chien dévore sa ration en quelques minutes. Cette différence de comportement traduit une organisation différente du tube digestif."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Un tube court ou un tube long",
+            "contenu": [
+              "La **viande** est facile à digérer : le tube digestif d'un **carnivore** est **court et simple**, avec un estomac très acide qui attaque rapidement les protéines. Les **végétaux**, riches en **cellulose**, sont difficiles à digérer : l'**intestin** d'un herbivore est donc **très long** (parfois vingt fois la longueur du corps) pour laisser le temps de digérer et d'absorber les nutriments.",
+              "Certains herbivores, comme la vache, le mouton ou la chèvre, sont des **ruminants** : leur estomac comporte **quatre poches** (panse, bonnet, feuillet, caillette). L'herbe avalée gagne d'abord la panse, où des micro-organismes la transforment. Plus tard, l'animal la fait remonter dans la bouche pour la **remâcher** : c'est la **rumination**. Puis l'aliment passe dans les autres poches et dans l'intestin."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Interpréter une mesure",
+                "enonce": "Un élève mesure le tube digestif d'un chat (longueur du corps : 0,5 m) et celui d'un mouton (longueur du corps : 1 m). Il trouve 2 m pour le chat et 25 m pour le mouton. Que peut-il conclure ?",
+                "etapes": [
+                  "Chat : 2 m pour 0,5 m de corps, soit 4 fois la longueur du corps.",
+                  "Mouton : 25 m pour 1 m de corps, soit 25 fois la longueur du corps."
+                ],
+                "conclusion": "Le tube digestif du mouton herbivore est beaucoup plus long que celui du chat carnivore : il s'adapte à la digestion de la cellulose."
+              }
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Régime, denture et tube digestif forment un ensemble",
+            "contenu": [
+              "Chez un animal, trois caractéristiques vont **toujours ensemble** : la forme de la denture ou du bec, la longueur du tube digestif et le comportement de chasse ou de pâturage. Le lion a des canines puissantes, un tube court et chasse en groupe. Le mouton a des molaires plates, un intestin long et passe la journée à brouter.",
+              "Ce lien s'appelle une **adaptation** : le corps est ajusté au mode de vie. Quand on connaît un élément (par exemple un crâne sans canines), on peut en **déduire** les autres. C'est le raisonnement que les scientifiques utilisent pour reconstituer le régime d'espèces disparues à partir de leurs dents fossiles."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Classer",
+        "enonce": "Classe ces animaux en phytophages, zoophages ou omnivores : mouton, aigle, porc, criquet, requin, singe.",
+        "corrige_etapes": [
+          "Phytophages : le mouton et le criquet, qui se nourrissent de végétaux.",
+          "Zoophages : l'aigle et le requin, qui mangent d'autres animaux.",
+          "Omnivores : le porc et le singe, qui consomment des aliments végétaux et animaux."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Dents et aliments",
+        "enonce": "Associe à chaque dent son rôle : a) canine ; b) molaire plate ; c) incisive.",
+        "corrige_etapes": [
+          "a) Canine : déchire la chair et retient la proie ; elle est longue chez le carnivore.",
+          "b) Molaire plate : broie longuement les végétaux ; elle est typique de l'herbivore.",
+          "c) Incisive : coupe les aliments à l'avant de la bouche, par exemple l'herbe."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Lire un bec",
+        "enonce": "Associe chaque oiseau à son aliment d'après le bec : a) bec crochu ; b) bec court et fort ; c) bec plat qui filtre ; d) bec à poche.",
+        "corrige_etapes": [
+          "a) Bec crochu : rapace qui déchire de la chair.",
+          "b) Bec court et fort : granivore qui casse des graines.",
+          "c) Bec plat : canard qui filtre la vase.",
+          "d) Bec à poche : pélican qui capture des poissons."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Identifier un crâne",
+        "enonce": "Un crâne présente de longues canines pointues, des molaires tranchantes et pas de barre. De quel régime s'agit-il ? Justifie en deux arguments et précise le tube digestif attendu.",
+        "corrige_etapes": [
+          "C'est un régime carnivore (zoophage).",
+          "Argument 1 : les canines pointues servent à tuer et saisir les proies.",
+          "Argument 2 : les molaires tranchantes découpent la viande.",
+          "Le tube digestif attendu est court et simple, car la viande se digère vite."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Les ruminants",
+        "enonce": "Une chèvre se couche et remâche. Explique la rumination en trois phrases et dis pourquoi son intestin est long.",
+        "corrige_etapes": [
+          "La chèvre avale l'herbe, qui passe dans la panse où des micro-organismes la transforment.",
+          "Plus tard, elle fait remonter l'herbe dans la bouche pour la remâcher : c'est la rumination.",
+          "Ensuite l'aliment passe dans les autres poches puis dans l'intestin, très long, qui permet de digérer la cellulose des végétaux."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Étude comparée",
+        "enonce": "Sujet : on te donne les données suivantes. Animal A : canines longues, molaires tranchantes, tube digestif de 3 m pour un corps de 1 m. Animal B : pas de canines, molaires plates, tube digestif de 20 m pour un corps de 1 m. Déduis le régime de chaque animal, explique les liens entre denture et tube digestif, cite un exemple d'animal pour A et pour B au Sénégal.",
+        "corrige_etapes": [
+          "Animal A : carnivore ; ses canines et molaires tranchantes tuent et découpent la proie, son tube court convient à la digestion rapide de la viande. Exemple : le lion ou la hyène.",
+          "Animal B : herbivore ; ses molaires plates broient l'herbe, son long tube digère la cellulose. Exemple : le mouton ou la vache.",
+          "Dans les deux cas, denture et tube digestif sont des adaptations au régime alimentaire."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Un animal phytophage mange :",
+        "options": [
+          "Des végétaux",
+          "Des animaux uniquement",
+          "Des roches",
+          "Du sable"
+        ],
+        "correctIndex": 0,
+        "explanation": "Phytophage signifie qui mange des plantes."
+      },
+      {
+        "question": "Un zoophage est :",
+        "options": [
+          "Un carnivore",
+          "Un herbivore",
+          "Un végétal",
+          "Un minéral"
+        ],
+        "correctIndex": 0,
+        "explanation": "Zoophage vient de zoo, animal."
+      },
+      {
+        "question": "L'être humain est :",
+        "options": [
+          "Omnivore",
+          "Strictement carnivore",
+          "Strictement herbivore",
+          "Granivore uniquement"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il mange des aliments végétaux et animaux."
+      },
+      {
+        "question": "Les canines longues et pointues sont typiques :",
+        "options": [
+          "Des carnivores",
+          "Des herbivores",
+          "Des plantes",
+          "Des oiseaux sans bec"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elles servent à tuer et à retenir la proie."
+      },
+      {
+        "question": "La barre, chez un herbivore, désigne :",
+        "options": [
+          "L’espace vide à la place des canines",
+          "Une molaire",
+          "Un os du pied",
+          "Le bec"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un espace sépare incisives et molaires."
+      },
+      {
+        "question": "Les molaires larges et plates servent à :",
+        "options": [
+          "Broyer les végétaux",
+          "Déchirer la viande",
+          "Casser des os",
+          "Filtrer l’eau"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elles broient longuement l’herbe."
+      },
+      {
+        "question": "Un ruminant possède :",
+        "options": [
+          "Un estomac à quatre poches",
+          "Un estomac à une seule poche",
+          "Pas d’estomac",
+          "Un bec"
+        ],
+        "correctIndex": 0,
+        "explanation": "Panse, bonnet, feuillet, caillette."
+      },
+      {
+        "question": "La rumination consiste à :",
+        "options": [
+          "Remâcher les aliments remontés",
+          "Avaler sans mâcher",
+          "Boire de l’eau",
+          "Dormir"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’aliment remonte dans la bouche pour être remâché."
+      },
+      {
+        "question": "Le tube digestif d'un herbivore est :",
+        "options": [
+          "Très long",
+          "Très court",
+          "Absent",
+          "Sans intestin"
+        ],
+        "correctIndex": 0,
+        "explanation": "La cellulose est difficile à digérer."
+      },
+      {
+        "question": "Un bec crochu est typique d'un :",
+        "options": [
+          "Rapace",
+          "Canard",
+          "Granivore",
+          "Colibri"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il déchire la chair des proies."
+      },
+      {
+        "question": "Le canard filtre l'eau grâce à :",
+        "options": [
+          "Un bec plat",
+          "Des dents",
+          "Des griffes",
+          "Ses plumes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le bec plat retient les petits animaux de la vase."
+      }
+    ],
+    "fiche_memo": [
+      "Phytophage : végétaux ; zoophage : animaux ; omnivore : les deux.",
+      "Carnivore : canines pointues, molaires tranchantes, tube digestif court.",
+      "Herbivore : pas de canines, molaires plates, intestin très long.",
+      "Ruminant : estomac à quatre poches et rumination.",
+      "Oiseaux : le bec remplace les dents et s'adapte à l'aliment.",
+      "Régime, denture et tube digestif forment un ensemble d'adaptations."
+    ],
+    "lexique": [
+      {
+        "terme": "Régime alimentaire",
+        "definition": "Ensemble des aliments consommés habituellement par un animal."
+      },
+      {
+        "terme": "Phytophage",
+        "definition": "Animal qui se nourrit de végétaux."
+      },
+      {
+        "terme": "Zoophage",
+        "definition": "Animal qui se nourrit d’autres animaux."
+      },
+      {
+        "terme": "Omnivore",
+        "definition": "Animal qui mange des végétaux et des animaux."
+      },
+      {
+        "terme": "Carnassière",
+        "definition": "Molaire tranchante des carnivores qui découpe la viande."
+      },
+      {
+        "terme": "Cellulose",
+        "definition": "Matière des parois des végétaux, difficile à digérer."
+      },
+      {
+        "terme": "Rumination",
+        "definition": "Action de remâcher un aliment remonté de la panse."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Que signifie phytophage ?",
+        "back": "Qui se nourrit de végétaux."
+      },
+      {
+        "tag": "Comparaison",
+        "front": "Denture d'un carnivore ?",
+        "back": "Canines pointues et molaires tranchantes."
+      },
+      {
+        "tag": "Comparaison",
+        "front": "Denture d'un herbivore ?",
+        "back": "Pas de canines, incisives tranchantes et molaires plates."
+      },
+      {
+        "tag": "Cause et effet",
+        "front": "Pourquoi l'intestin d'un herbivore est-il long ?",
+        "back": "Pour digérer la cellulose, qui demande du temps."
+      },
+      {
+        "tag": "Vocabulaire",
+        "front": "Qu'est-ce que la rumination ?",
+        "back": "Remâcher l'aliment remonté de la panse."
+      },
+      {
+        "tag": "Oiseaux",
+        "front": "À quoi sert le bec ?",
+        "back": "Il remplace les dents et s'adapte à l'aliment."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Les êtres vivants et leurs besoins",
+    "resume_court": "Classer les animaux en phytophages, zoophages et omnivores, relier la forme des dents ou du bec à l’aliment consommé et comparer le tube digestif d’un carnivore, d’un herbivore et d’un ruminant.",
+    "schemas": [
+      {
+        "id": "5e-svt-03-regimes",
+        "titre": "Denture, tube digestif et bec selon le régime",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Comparaison de la denture et du tube digestif d'un carnivore et d'un herbivore\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Carnivore et herbivore : denture et tube digestif</text>\n  <rect x=\"20\" y=\"42\" width=\"330\" height=\"130\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"185\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Carnivore (lion, chien)</text>\n  <text x=\"185\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">canines longues et pointues</text><text x=\"185\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">molaires tranchantes (carnassières)</text>\n  <text x=\"185\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">tube digestif court et simple</text><text x=\"185\" y=\"152\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">viande : digestion rapide</text>\n  <rect x=\"370\" y=\"42\" width=\"330\" height=\"130\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"535\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Herbivore (mouton, vache)</text>\n  <text x=\"535\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">pas de canines, incisives tranchantes</text><text x=\"535\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">molaires larges et plates</text>\n  <text x=\"535\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">intestin très long</text><text x=\"535\" y=\"152\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">cellulose : digestion lente</text>\n  <text x=\"360\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Le bec des oiseaux selon l'aliment</text>\n  <rect x=\"20\" y=\"220\" width=\"160\" height=\"84\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"100\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Rapace</text><text x=\"100\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">bec crochu</text><text x=\"100\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">déchire la chair</text>\n  <rect x=\"200\" y=\"220\" width=\"160\" height=\"84\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"280\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Granivore</text><text x=\"280\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">bec court et fort</text><text x=\"280\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">casse les graines</text>\n  <rect x=\"380\" y=\"220\" width=\"160\" height=\"84\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"460\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Canard</text><text x=\"460\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">bec plat</text><text x=\"460\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">filtre l'eau et la vase</text>\n  <rect x=\"560\" y=\"220\" width=\"140\" height=\"84\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"630\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Pélican</text><text x=\"630\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">bec à poche</text><text x=\"630\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">capture les poissons</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Le carnivore a des canines pointues et un tube digestif court."
+          },
+          {
+            "num": 2,
+            "label": "L'herbivore a des molaires plates et un intestin très long."
+          },
+          {
+            "num": 3,
+            "label": "Le bec des oiseaux est adapté à l'aliment : crochu, court, plat ou à poche."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-svt-04-besoins-alimentation-humaine",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "svt",
+    "numero_chapitre": 4,
+    "titre_chapitre": "Les besoins de l’organisme et les conséquences d’une mauvaise alimentation",
+    "duree_heures": 8,
+    "objectifs_pedagogiques": [
+      "Classer les aliments selon leurs constituants et leurs rôles (bâtisseurs, énergétiques, protecteurs).",
+      "Définir une ration alimentaire équilibrée et son adaptation à l’âge, au sexe et à l’activité.",
+      "Identifier les causes et conséquences de la sous-alimentation, des carences et de la suralimentation.",
+      "Proposer des règles de prévention adaptées au contexte sénégalais."
+    ],
+    "prerequis": [
+      "Les régimes alimentaires des animaux.",
+      "Les aliments courants de la cuisine sénégalaise.",
+      "La notion de santé et de maladie."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Le riz apporte surtout :",
+        "options": [
+          "de l'énergie",
+          "des vitamines uniquement",
+          "du fer uniquement",
+          "de l'eau"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le riz est riche en glucides : c'est un aliment énergétique."
+      },
+      {
+        "question": "Le poisson contient beaucoup de :",
+        "options": [
+          "protides",
+          "sable",
+          "sucre pur",
+          "sel gemme"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le poisson est riche en protides, aliments bâtisseurs."
+      },
+      {
+        "question": "Un enfant qui grandit a besoin :",
+        "options": [
+          "de plus de protides",
+          "d'aucun aliment",
+          "d'eau seulement",
+          "de sucre seulement"
+        ],
+        "correctIndex": 0,
+        "explanation": "La croissance exige des aliments bâtisseurs."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les trois rôles des aliments",
+        "introduction": [
+          "À Dakar, le déjeuner de la famille est souvent un thiéboudienne : du riz, du poisson et des légumes. Ce plat, apparemment simple, réunit trois catégories d'aliments qui n'ont pas le même rôle dans le corps. Savoir les distinguer permet de composer des repas qui font grandir, donnent de la force et protègent de la maladie."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Aliments bâtisseurs, énergétiques et protecteurs",
+            "contenu": [
+              "Notre organisme a besoin chaque jour d'**eau** et de **nutriments** variés. On classe les aliments selon leur rôle principal. Les **aliments bâtisseurs** contiennent des **protides** (protéines) et du **calcium** : ils servent à fabriquer et réparer les tissus (muscles, os) et sont indispensables à la **croissance**. Les **aliments énergétiques**, riches en **glucides** et en **lipides**, fournissent l'énergie nécessaire à l'effort, à la chaleur du corps et aux organes. Les **aliments protecteurs** contiennent des **vitamines**, des **sels minéraux** et des **fibres** : ils protègent contre les maladies et assurent le bon fonctionnement du corps.",
+              "Les trois catégories sont **complémentaires** : aucun aliment ne contient tout ce dont le corps a besoin. Un repas équilibré associe donc un aliment de chaque groupe, auquel on ajoute de l'eau. Beaucoup d'aliments appartiennent à plusieurs groupes, mais on les classe d'après leur contribution principale."
+            ],
+            "tableau": {
+              "titre": "Trois groupes d’aliments",
+              "headers": [
+                "Catégorie",
+                "Constituants principaux",
+                "Exemples sénégalais"
+              ],
+              "rows": [
+                [
+                  "Aliments bâtisseurs (croissance)",
+                  "Protides et calcium",
+                  "Poisson, viande, œufs, lait caillé, niébé, arachide"
+                ],
+                [
+                  "Aliments énergétiques (force)",
+                  "Glucides et lipides",
+                  "Riz, mil, pain, manioc, huile"
+                ],
+                [
+                  "Aliments protecteurs (santé)",
+                  "Vitamines, sels minéraux, fibres",
+                  "Mangue, orange, bissap, carotte, gombo, légumes verts"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Composer un repas équilibré",
+            "contenu": [
+              "Un repas équilibré contient un aliment **énergétique** (riz, mil, pain), un aliment **bâtisseur** (poisson, viande, niébé, œuf), des **légumes ou un fruit** (protecteurs) et de l'**eau**. Le thiéboudienne bien garni associe ces groupes : le riz apporte l'énergie, le poisson les protides, les légumes (carotte, chou, aubergine) les vitamines et les fibres.",
+              "Un plat de seulement riz blanc, même copieux, est **déséquilibré** : il donne de l'énergie mais peu de protides et de vitamines. De même, un petit-déjeuner de pain et de sucre sans lait ni fruit manque de bâtisseurs et de protecteurs. L'équilibre se juge sur la **journée entière** et sur la **variété** des aliments."
+            ],
+            "attention": "Méthode et pièges fréquents : pour classer un aliment, cherche son constituant principal et non sa couleur ou son goût. Le lait caillé est un bâtisseur, l'arachide est à la fois bâtisseur (protides) et énergétique (lipides) : justifie ton choix. Ne confonds pas « manger beaucoup » et « manger équilibré » : un enfant qui mange énormément de riz peut manquer de protides et de vitamines."
+          }
+        ],
+        "schema_ids": [
+          "5e-svt-04-aliments"
+        ]
+      },
+      {
+        "titre": "La ration alimentaire et ses variations",
+        "introduction": [
+          "Le footballeur d'une équipe de Ziguinchor, la grand-mère de Fatick et le bébé de trois mois ne mangent pas les mêmes quantités ni les mêmes aliments. Chaque personne a une ration qui correspond à ses besoins."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Définition et facteurs de variation",
+            "contenu": [
+              "La **ration alimentaire** est la quantité et la qualité d'aliments qu'une personne doit consommer en **24 heures** pour rester en bonne santé. Elle est **équilibrée** lorsqu'elle couvre tous les besoins sans excès : énergie, protides, vitamines, sels minéraux et eau.",
+              "Elle varie selon plusieurs facteurs. L'**âge** : un adolescent en pleine croissance a besoin de beaucoup de protides et de calcium. L'**activité** : un maçon ou un sportif dépense plus d'énergie qu'un employé assis et doit manger davantage d'aliments énergétiques. Le **sexe** et la **taille** modifient aussi les besoins. L'**état physiologique** compte également : une femme enceinte ou qui allaite a besoin de plus de protides, de fer et de calcium. Enfin, le **climat** et l'état de santé jouent un rôle."
+            ],
+            "tableau": {
+              "titre": "Qui a besoin de quoi ?",
+              "headers": [
+                "Situation",
+                "Besoin accru en",
+                "Exemple de repas"
+              ],
+              "rows": [
+                [
+                  "Adolescent en croissance",
+                  "Protides et calcium",
+                  "Poisson, lait caillé, niébé"
+                ],
+                [
+                  "Maçon, sportif",
+                  "Énergie",
+                  "Riz, mil, huile, pain"
+                ],
+                [
+                  "Femme enceinte",
+                  "Protides, fer, calcium",
+                  "Viande, légumes verts, lait"
+                ],
+                [
+                  "Bébé de 0 à 6 mois",
+                  "Lait maternel exclusif",
+                  "Allaitement"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Analyser un menu",
+            "contenu": [
+              "Pour juger un menu, on classe chaque aliment (bâtisseur, énergétique, protecteur) puis on regarde ce qui manque. On vérifie la **variété**, la **quantité** adaptée à la personne et la présence d'**eau**. Un menu qui contient les trois catégories est équilibré ; s'il en manque une, on propose un aliment pour la compléter.",
+              "Exemple : un élève de Thiès mange du pain avec du chocolat le matin, du riz blanc à midi et du riz avec de l'huile le soir. Tous ces plats sont énergétiques. Il manque des **bâtisseurs** (poisson, œuf, lait, niébé) et des **protecteurs** (fruit, légumes). On propose d'ajouter un œuf ou du lait caillé le matin et des légumes au repas de midi."
+            ],
+            "methode": {
+              "titre": "Analyser un menu",
+              "etapes": [
+                "Lister les aliments du repas ou de la journée.",
+                "Classer chaque aliment : bâtisseur, énergétique ou protecteur.",
+                "Repérer la catégorie absente ou en excès.",
+                "Proposer un aliment local pour équilibrer."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Les conséquences d’une mauvaise alimentation",
+        "introduction": [
+          "Dans certains villages, après une mauvaise récolte, des enfants maigrissent. Dans certaines villes, au contraire, des adolescents grossissent en buvant beaucoup de boissons sucrées. Manger trop peu, mal ou trop provoque des maladies différentes."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "La sous-alimentation et les carences",
+            "contenu": [
+              "Une alimentation insuffisante ou déséquilibrée provoque des **maladies de carence**. Le **marasme** est une carence globale en énergie et en protides : l'enfant fond, devient très maigre, sa peau est plissée. Le **kwashiorkor** est un manque grave de **protides** chez le jeune enfant, souvent après le sevrage : le **ventre est gonflé**, les jambes et le visage sont enflés (œdèmes), les cheveux changent de couleur et l'enfant est apathique.",
+              "Le manque de **fer** provoque l'**anémie** : fatigue, pâleur, essoufflement. Le manque d'**iode** provoque le **goitre**, une grosse bosse au cou. Le manque de **vitamine A** gêne la vue, le manque de **vitamine C** fragilise les gencives et le manque de **calcium** fragilise les os. Ces carences touchent surtout les enfants et les femmes enceintes, mais elles se **préviennent** par une alimentation variée."
+            ],
+            "tableau": {
+              "titre": "Maladies de carence",
+              "headers": [
+                "Maladie",
+                "Ce qui manque",
+                "Signes principaux"
+              ],
+              "rows": [
+                [
+                  "Marasme",
+                  "Énergie et protides",
+                  "Amaigrissement extrême"
+                ],
+                [
+                  "Kwashiorkor",
+                  "Protides",
+                  "Ventre gonflé, œdèmes"
+                ],
+                [
+                  "Anémie",
+                  "Fer",
+                  "Fatigue, pâleur"
+                ],
+                [
+                  "Goitre",
+                  "Iode",
+                  "Grosseur au cou"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "3.2",
+            "titre": "La suralimentation et la prévention",
+            "contenu": [
+              "Un **excès** d'aliments sucrés et gras favorise les **caries dentaires**, l'**obésité**, le **diabète** et les maladies du cœur. Les boissons très sucrées, les fritures et les produits transformés apportent trop d'énergie par rapport aux dépenses du corps. Un manque d'activité physique aggrave le problème.",
+              "La prévention repose sur des gestes simples : **manger varié**, associer les trois catégories, utiliser du **sel iodé**, consommer des légumes et des fruits de saison, **limiter** les boissons sucrées et les fritures, se brosser les dents, pratiquer une **activité physique** et allaiter exclusivement les bébés pendant les six premiers mois. Dans les familles, la cuisine locale offre déjà de nombreuses solutions peu coûteuses : niébé, arachide, poisson séché, feuilles de moringa, fruits de saison."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Interpréter une consultation",
+                "enonce": "Un enfant de dix-huit mois, sevré récemment dans un village du Sine-Saloum, a le ventre gonflé et les pieds enflés, mais il n'est pas très maigre. De quoi souffre-t-il et que conseiller ?",
+                "etapes": [
+                  "Les signes (ventre gonflé, œdèmes) correspondent au kwashiorkor, un manque grave de protides.",
+                  "Le sevrage a remplacé le lait par une bouillie pauvre en protides."
+                ],
+                "conclusion": "On conseille d'enrichir l'alimentation en protides (lait, œuf, poisson, niébé) et de consulter le centre de santé."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Classer les aliments",
+        "enonce": "Classe en bâtisseurs, énergétiques ou protecteurs : poisson, mil, mangue, huile, niébé, gombo.",
+        "corrige_etapes": [
+          "Bâtisseurs : le poisson et le niébé, riches en protides.",
+          "Énergétiques : le mil et l'huile, riches en glucides ou en lipides.",
+          "Protecteurs : la mangue et le gombo, riches en vitamines et en fibres."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Reconnaître une carence",
+        "enonce": "Associe chaque signe à sa maladie : a) ventre gonflé et œdèmes ; b) grosseur au cou ; c) fatigue et pâleur ; d) amaigrissement extrême.",
+        "corrige_etapes": [
+          "a) Kwashiorkor : manque de protides.",
+          "b) Goitre : manque d'iode.",
+          "c) Anémie : manque de fer.",
+          "d) Marasme : manque global d'énergie et de protides."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Qui a besoin de plus ?",
+        "enonce": "Dans chaque cas, dis qui a besoin de plus d'énergie ou de protides, et pourquoi : a) un maçon ou un employé de bureau ; b) une femme enceinte ou une femme non enceinte.",
+        "corrige_etapes": [
+          "a) Le maçon a besoin de plus d'énergie : son travail physique dépense davantage.",
+          "b) La femme enceinte a besoin de plus de protides, de fer et de calcium pour elle et pour le bébé qui se forme."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Analyser un menu",
+        "enonce": "Menu d'un élève de Kaolack : petit-déjeuner pain et sucre ; déjeuner riz et sauce à l'huile ; dîner riz avec un peu de poisson. Classe les aliments, dis ce qui manque et propose deux corrections.",
+        "corrige_etapes": [
+          "Le pain, le sucre, le riz et l'huile sont énergétiques ; le poisson est un bâtisseur, en petite quantité.",
+          "Il manque des protecteurs (fruits, légumes) et des bâtisseurs en quantité suffisante.",
+          "Corrections : ajouter du lait caillé ou un œuf au petit-déjeuner, et des légumes ou un fruit au déjeuner et au dîner."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Prévenir l’obésité",
+        "enonce": "Un adolescent de Dakar boit quatre boissons sucrées par jour et ne pratique aucun sport. Explique le risque et donne trois conseils.",
+        "corrige_etapes": [
+          "Le risque : un excès de sucre et un manque d'activité provoquent une prise de poids, l'obésité et des caries.",
+          "Conseil 1 : remplacer les boissons sucrées par de l'eau ou du bissap peu sucré.",
+          "Conseil 2 : manger davantage de légumes et de fruits.",
+          "Conseil 3 : pratiquer une activité physique régulière, comme le football ou la marche."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Cas d’un village",
+        "enonce": "Sujet : dans un village de la région de Tambacounda, après deux mauvaises récoltes, des enfants de deux ans présentent un ventre gonflé et des jambes enflées. Nomme la maladie, explique ses causes, propose trois mesures pour la prévenir et cite des aliments locaux utiles.",
+        "corrige_etapes": [
+          "La maladie est le kwashiorkor, dû à un manque grave de protides.",
+          "Causes : la mauvaise récolte et le sevrage avec des aliments pauvres en protides.",
+          "Mesures : enrichir les repas en protides, maintenir l'allaitement exclusif pendant six mois, faire suivre les enfants au centre de santé.",
+          "Aliments locaux : niébé, arachide, poisson séché, lait caillé et œufs."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Les aliments bâtisseurs servent à :",
+        "options": [
+          "La croissance et la réparation des tissus",
+          "Uniquement donner du goût",
+          "Remplacer l’eau",
+          "Éclairer le corps"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils contiennent des protides et du calcium."
+      },
+      {
+        "question": "Les glucides et lipides sont :",
+        "options": [
+          "Énergétiques",
+          "Protecteurs",
+          "Minéraux",
+          "Bruyants"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils fournissent de l’énergie."
+      },
+      {
+        "question": "Les vitamines sont dans les aliments :",
+        "options": [
+          "Protecteurs",
+          "Bâtisseurs uniquement",
+          "Énergétiques uniquement",
+          "Aucun"
+        ],
+        "correctIndex": 0,
+        "explanation": "Fruits et légumes en contiennent beaucoup."
+      },
+      {
+        "question": "La ration alimentaire est la quantité d'aliments à consommer :",
+        "options": [
+          "En 24 heures",
+          "En une semaine",
+          "En un an",
+          "En une heure"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle se calcule sur une journée."
+      },
+      {
+        "question": "Une femme enceinte a besoin de plus de :",
+        "options": [
+          "Protides, fer et calcium",
+          "Bruit",
+          "Sable",
+          "Sel uniquement"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle nourrit aussi le bébé."
+      },
+      {
+        "question": "Le kwashiorkor est dû à :",
+        "options": [
+          "Un manque grave de protides",
+          "Un excès de sucre",
+          "Un manque d’iode",
+          "Le bruit"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le ventre gonfle et les pieds enflent."
+      },
+      {
+        "question": "Le goitre est dû à un manque :",
+        "options": [
+          "D’iode",
+          "De sable",
+          "De bruit",
+          "De sucre"
+        ],
+        "correctIndex": 0,
+        "explanation": "On utilise du sel iodé pour le prévenir."
+      },
+      {
+        "question": "L'anémie est due surtout à un manque :",
+        "options": [
+          "De fer",
+          "D’iode",
+          "D’eau salée",
+          "De sucre"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le fer sert à fabriquer le sang."
+      },
+      {
+        "question": "Un excès de boissons sucrées favorise :",
+        "options": [
+          "Les caries et l’obésité",
+          "La vue",
+          "La croissance des os uniquement",
+          "Aucun risque"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le sucre en excès est stocké sous forme de graisse."
+      },
+      {
+        "question": "Un repas équilibré contient :",
+        "options": [
+          "Les trois groupes d’aliments et de l’eau",
+          "Seulement du riz",
+          "Seulement du sucre",
+          "Seulement de la viande"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les groupes sont complémentaires."
+      },
+      {
+        "question": "Pour les six premiers mois d'un bébé, on recommande :",
+        "options": [
+          "L’allaitement exclusif",
+          "Le thé",
+          "Le riz",
+          "Le soda"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le lait maternel couvre tous les besoins du bébé."
+      }
+    ],
+    "fiche_memo": [
+      "Trois rôles : bâtisseurs (protides, calcium), énergétiques (glucides, lipides), protecteurs (vitamines, sels, fibres).",
+      "Un repas équilibré associe les trois groupes et de l'eau.",
+      "La ration alimentaire se calcule sur 24 heures et varie selon l'âge, l'activité et l'état physiologique.",
+      "Kwashiorkor : manque de protides. Marasme : manque global. Anémie : fer. Goitre : iode.",
+      "Excès de sucre et de graisse : caries, obésité, maladies du cœur.",
+      "Prévenir : manger varié, sel iodé, activité physique, allaitement exclusif."
+    ],
+    "lexique": [
+      {
+        "terme": "Ration alimentaire",
+        "definition": "Quantité et qualité d’aliments à consommer en 24 heures."
+      },
+      {
+        "terme": "Protides",
+        "definition": "Nutriments bâtisseurs, aussi appelés protéines."
+      },
+      {
+        "terme": "Glucides",
+        "definition": "Sucres et féculents qui donnent de l’énergie."
+      },
+      {
+        "terme": "Lipides",
+        "definition": "Graisses, source d’énergie concentrée."
+      },
+      {
+        "terme": "Carence",
+        "definition": "Manque d’un nutriment essentiel dans l’alimentation."
+      },
+      {
+        "terme": "Kwashiorkor",
+        "definition": "Maladie due à un manque grave de protides."
+      },
+      {
+        "terme": "Marasme",
+        "definition": "Maladie due à un manque global d’énergie et de protides."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Classement",
+        "front": "Trois groupes d'aliments ?",
+        "back": "Bâtisseurs, énergétiques, protecteurs."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu'est-ce que la ration alimentaire ?",
+        "back": "Ce qu'il faut manger en 24 heures pour rester en bonne santé."
+      },
+      {
+        "tag": "Santé",
+        "front": "Quelle maladie vient d'un manque d'iode ?",
+        "back": "Le goitre ; on le prévient avec du sel iodé."
+      },
+      {
+        "tag": "Santé",
+        "front": "Quelle maladie vient d'un manque de fer ?",
+        "back": "L'anémie : fatigue et pâleur."
+      },
+      {
+        "tag": "Comparaison",
+        "front": "Kwashiorkor ou marasme ?",
+        "back": "Kwashiorkor : manque de protides, ventre gonflé. Marasme : manque global, maigreur extrême."
+      },
+      {
+        "tag": "Prévention",
+        "front": "Une règle simple ?",
+        "back": "Manger varié, limiter le sucre et bouger."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Les êtres vivants et leurs besoins",
+    "resume_court": "Classer les aliments selon leurs rôles (bâtisseurs, énergétiques, protecteurs), définir la ration alimentaire et ses variations selon l’âge, l’activité et l’état physiologique, et identifier les causes, les signes et la prévention du marasme, du kwashiorkor, de l’anémie, du goitre et de l’obésité.",
+    "schemas": [
+      {
+        "id": "5e-svt-04-aliments",
+        "titre": "Les trois groupes d’aliments et les déséquilibres",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Les trois catégories d'aliments : bâtisseurs, énergétiques, protecteurs, avec des exemples sénégalais et les maladies de carence\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les trois rôles des aliments</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"130\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"127\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Bâtisseurs</text><text x=\"127\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">protides, calcium</text><text x=\"127\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">poisson, viande, œufs</text><text x=\"127\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">lait caillé, niébé</text><text x=\"127\" y=\"152\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">rôle : croissance</text>\n  <rect x=\"252\" y=\"40\" width=\"215\" height=\"130\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"359\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Énergétiques</text><text x=\"359\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">glucides, lipides</text><text x=\"359\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">riz, mil, pain, manioc</text><text x=\"359\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">huile, arachide</text><text x=\"359\" y=\"152\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">rôle : énergie, chaleur</text>\n  <rect x=\"484\" y=\"40\" width=\"216\" height=\"130\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"592\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Protecteurs</text><text x=\"592\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">vitamines, sels, fibres</text><text x=\"592\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">mangue, orange, bissap</text><text x=\"592\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">gombo, légumes verts</text><text x=\"592\" y=\"152\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">rôle : défense, santé</text>\n  <text x=\"360\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Quand l'alimentation est déséquilibrée</text>\n  <rect x=\"20\" y=\"220\" width=\"215\" height=\"84\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"127\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Manque de protides</text><text x=\"127\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">kwashiorkor</text><text x=\"127\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">ventre gonflé, œdèmes</text>\n  <rect x=\"252\" y=\"220\" width=\"215\" height=\"84\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"359\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Manque global</text><text x=\"359\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">marasme</text><text x=\"359\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">amaigrissement extrême</text>\n  <rect x=\"484\" y=\"220\" width=\"216\" height=\"84\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"592\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Excès de sucre, graisse</text><text x=\"592\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">obésité, caries</text><text x=\"592\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">maladies du cœur</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Bâtisseurs, énergétiques et protecteurs : trois rôles complémentaires."
+          },
+          {
+            "num": 2,
+            "label": "Chaque groupe est illustré par des aliments sénégalais."
+          },
+          {
+            "num": 3,
+            "label": "Manque de protides, manque global ou excès de sucre et de graisse provoquent des maladies différentes."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-svt-05-respiration-animaux",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "svt",
+    "numero_chapitre": 5,
+    "titre_chapitre": "La respiration chez les animaux : adaptation aux milieux",
+    "duree_heures": 7,
+    "objectifs_pedagogiques": [
+      "Définir la respiration comme un échange gazeux (entrée de O₂, rejet de CO₂).",
+      "Identifier les organes respiratoires adaptés au milieu de vie (poumons, trachées, branchies, peau).",
+      "Expliquer comment les animaux aquatiques et terrestres prélèvent le dioxygène.",
+      "Interpréter une expérience mettant en évidence les échanges gazeux."
+    ],
+    "prerequis": [
+      "Le milieu de vie des animaux.",
+      "Les gaz de l’air : dioxygène et dioxyde de carbone.",
+      "Le rôle du sang qui circule dans le corps."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Le gaz que les animaux prélèvent pour respirer est :",
+        "options": [
+          "le dioxygène",
+          "le dioxyde de carbone",
+          "le sable",
+          "l'azote uniquement"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les animaux prélèvent le dioxygène et rejettent le dioxyde de carbone."
+      },
+      {
+        "question": "Un poisson respire grâce à :",
+        "options": [
+          "ses branchies",
+          "ses poumons",
+          "ses trachées",
+          "ses plumes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les poissons respirent par des branchies."
+      },
+      {
+        "question": "Un criquet respire par :",
+        "options": [
+          "des trachées",
+          "des branchies",
+          "des poumons",
+          "des os"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les insectes respirent par un réseau de trachées."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Qu’est-ce que respirer ?",
+        "introduction": [
+          "Au bord du fleuve Sénégal, à Podor, un pêcheur remonte un poisson : hors de l'eau, celui-ci ouvre la bouche, s'agite, puis s'immobilise. Un chat, lui, respire tranquillement à côté. Tous deux ont besoin du même gaz, mais ne le prélèvent pas de la même façon."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Un échange gazeux",
+            "contenu": [
+              "Tous les animaux **respirent** : ils **prélèvent** du **dioxygène** (O₂) dans leur milieu de vie, l'air ou l'eau, et **rejettent** du **dioxyde de carbone** (CO₂). Cet échange de gaz s'appelle l'**échange gazeux**. Le dioxygène est transporté par le sang ou par un autre liquide jusqu'aux cellules, où il sert à libérer l'**énergie** contenue dans les aliments. Le dioxyde de carbone est un déchet que l'organisme doit évacuer.",
+              "L'échange se fait toujours à travers une **surface respiratoire** qui présente trois caractéristiques : elle est **fine** (les gaz la traversent facilement), **humide** (les gaz se dissolvent) et très **vascularisée** ou ramifiée (grande surface de contact). Les **organes respiratoires** sont les parties du corps qui portent cette surface : poumons, trachées, branchies, peau."
+            ],
+            "tableau": {
+              "titre": "L’échange gazeux",
+              "headers": [
+                "Gaz",
+                "Sens de l’échange",
+                "Rôle"
+              ],
+              "rows": [
+                [
+                  "Dioxygène (O₂)",
+                  "Du milieu vers le corps",
+                  "Libérer l’énergie des aliments"
+                ],
+                [
+                  "Dioxyde de carbone (CO₂)",
+                  "Du corps vers le milieu",
+                  "Évacuer un déchet"
+                ],
+                [
+                  "Vapeur d’eau",
+                  "Du corps vers le milieu",
+                  "Perte d’eau à l’expiration"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Mettre en évidence la respiration",
+            "contenu": [
+              "On peut montrer expérimentalement que les animaux respirent. On place un petit animal (un criquet ou un ver de terre) dans un récipient fermé contenant de l'air. Au bout de quelque temps, une **bougie** introduite dans l'enceinte s'éteint : le dioxygène a diminué. Si l'on ajoute de l'**eau de chaux**, elle se trouble : le dioxyde de carbone a augmenté.",
+              "Ces deux tests prouvent que l'animal a **consommé** du dioxygène et **produit** du dioxyde de carbone. Pour que l'expérience soit valable, on utilise un **témoin** : un récipient identique **sans animal**, dans lequel la bougie reste allumée et l'eau de chaux reste limpide. Sans témoin, on ne peut pas dire que le changement vient de l'animal."
+            ],
+            "attention": "Méthode et pièges fréquents : respirer ne veut pas dire seulement inspirer et expirer. La respiration est l'échange des gaz entre le corps et le milieu, et elle existe aussi chez les animaux sans poumons. Ne dis pas que l'animal « rejette de l'oxygène » : il rejette du dioxyde de carbone. Dans une expérience, pense toujours au témoin et à ce qui change entre les deux montages."
+          }
+        ],
+        "schema_ids": [
+          "5e-svt-05-respiration"
+        ]
+      },
+      {
+        "titre": "Les organes respiratoires adaptés au milieu",
+        "introduction": [
+          "Un marché de Joal présente des sardinelles, des criquets séchés vendus comme friandise, des grenouilles ramassées après l'hivernage et des poulets. Chaque animal respire avec un organe différent, adapté au milieu où il vit."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Poumons, trachées, branchies et peau",
+            "contenu": [
+              "Les **poumons** équipent les mammifères, les oiseaux, les reptiles et, chez la grenouille adulte, ils s'ajoutent à la peau. L'air entre par la bouche ou le nez, traverse la trachée et arrive dans les poumons où le sang capte le dioxygène. Les **trachées** sont des tubes ramifiés qui apportent l'air directement aux organes des **insectes** : l'air entre par de petits orifices, les **stigmates**, placés sur les côtés de l'abdomen.",
+              "Les **branchies** sont des lamelles rouges, très riches en vaisseaux sanguins, situées sous les **opercules** des poissons : elles prélèvent le dioxygène **dissous** dans l'eau. La **peau humide** assure la respiration du ver de terre, qui meurt si elle se dessèche, et participe à celle de la grenouille. Il n'existe pas un seul bon organe : chacun est adapté à son milieu de vie."
+            ],
+            "tableau": {
+              "titre": "Organe respiratoire selon le milieu",
+              "headers": [
+                "Animal ou groupe",
+                "Milieu de vie",
+                "Organe respiratoire"
+              ],
+              "rows": [
+                [
+                  "Mammifères, oiseaux, reptiles (chèvre, poule, margouillat)",
+                  "Aérien",
+                  "Poumons"
+                ],
+                [
+                  "Insectes (criquet, mouche, abeille)",
+                  "Aérien",
+                  "Trachées, avec stigmates"
+                ],
+                [
+                  "Poissons (thiof, tilapia, sardinelle)",
+                  "Aquatique",
+                  "Branchies"
+                ],
+                [
+                  "Ver de terre, grenouille",
+                  "Humide ou mixte",
+                  "Peau humide, et poumons chez la grenouille"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Pourquoi un poisson meurt hors de l’eau",
+            "contenu": [
+              "Dans l'eau, les lamelles des branchies sont **déployées** et soutenues par l'eau, ce qui offre une grande surface d'échange. Hors de l'eau, elles **s'affaissent** et **se collent** les unes aux autres : la surface disparaît, les branchies se dessèchent et le poisson **s'asphyxie**, même si l'air contient plus de dioxygène que l'eau.",
+              "À l'inverse, un animal terrestre noyé meurt parce que ses poumons se remplissent d'eau et ne peuvent plus échanger les gaz. Cette observation montre que **l'organe respiratoire est adapté à un milieu précis** : un organe qui fonctionne dans l'air ne fonctionne pas dans l'eau, et inversement."
+            ],
+            "methode": {
+              "titre": "Relier un organe respiratoire au milieu",
+              "etapes": [
+                "Identifier le milieu de vie : air, eau ou milieu humide.",
+                "Nommer l’organe respiratoire de l’animal.",
+                "Expliquer comment cet organe capte le dioxygène.",
+                "Conclure : l’organe est adapté au milieu."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Fonctionnement des branchies et des trachées",
+        "introduction": [
+          "Sur le quai de Mbour, un pêcheur observe une sardinelle qui ouvre et ferme la bouche par saccades. Ce mouvement n'est pas un cri : c'est une pompe qui fait passer l'eau sur les branchies."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Le trajet de l’eau sur les branchies",
+            "contenu": [
+              "Le poisson **ouvre la bouche** pour faire entrer l'eau riche en dioxygène dissous. Il **ferme la bouche** et **soulève ses opercules** : l'eau est poussée vers l'arrière et passe sur les **filaments rouges** des branchies. Là, le sang qui circule dans les fins vaisseaux **capte le dioxygène** et **libère le dioxyde de carbone** dans l'eau. L'eau, appauvrie en dioxygène, ressort par les ouïes.",
+              "Le courant d'eau est **à sens unique** : il entre par la bouche et sort par les opercules. Chez un poisson actif, comme le thon, la nage rapide suffit à renouveler l'eau. Une eau trop chaude, trop sale ou polluée contient **moins de dioxygène dissous** : les poissons peuvent alors mourir en grand nombre, comme on le constate parfois dans certaines lagunes."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Le trajet de l’air dans les trachées",
+            "contenu": [
+              "Chez le **criquet**, l'air entre par les **stigmates**, de petits orifices situés sur les côtés du thorax et de l'abdomen, puis circule dans un **réseau de tubes** (les trachées) qui se ramifient jusqu'aux organes. Le dioxygène est livré **directement** aux cellules, sans passer par le sang. Le dioxyde de carbone suit le chemin inverse.",
+              "Ce système convient aux **petits animaux** : les trachées sont efficaces sur de courtes distances. Si un insecte était géant, les gaz mettraient trop de temps à atteindre le centre du corps. C'est l'une des raisons pour lesquelles les insectes restent de petite taille. Le dessin d'un criquet montre souvent les stigmates alignés comme de petits points le long de l'abdomen."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Interpréter une expérience",
+                "enonce": "On place un criquet dans un bocal fermé A et rien dans un bocal fermé B. Après une heure, une bougie s'éteint dans A et reste allumée dans B. L'eau de chaux se trouble dans A seulement. Que conclure ?",
+                "etapes": [
+                  "Dans A, la bougie s'éteint : le dioxygène a diminué.",
+                  "Dans A, l'eau de chaux se trouble : le dioxyde de carbone a augmenté.",
+                  "Le bocal B, sans animal, sert de témoin : rien ne change."
+                ],
+                "conclusion": "Le criquet consomme du dioxygène et produit du dioxyde de carbone : il respire."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Organe et milieu",
+        "enonce": "Associe chaque animal à son organe respiratoire : thiof, criquet, chèvre, ver de terre.",
+        "corrige_etapes": [
+          "Thiof : branchies, car il vit dans l'eau.",
+          "Criquet : trachées, avec des stigmates.",
+          "Chèvre : poumons, car c'est un mammifère terrestre.",
+          "Ver de terre : peau humide, car il vit dans un sol humide."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Sens des gaz",
+        "enonce": "Pour chacun des gaz suivants, dis s'il entre dans le corps ou s'il en sort lors de la respiration : dioxygène et dioxyde de carbone.",
+        "corrige_etapes": [
+          "Le dioxygène entre dans le corps depuis le milieu (air ou eau).",
+          "Le dioxyde de carbone sort du corps : c'est un déchet évacué vers le milieu."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Caractéristiques d’une surface respiratoire",
+        "enonce": "Cite trois caractéristiques d'une surface respiratoire efficace et explique l'une d'elles.",
+        "corrige_etapes": [
+          "Elle est fine, humide et très irriguée ou ramifiée.",
+          "Exemple : une surface fine laisse les gaz la traverser facilement ; une grande surface permet d'échanger plus de dioxygène."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Poisson hors de l’eau",
+        "enonce": "Explique en quelques phrases pourquoi un thiof meurt hors de l'eau alors que l'air contient du dioxygène.",
+        "corrige_etapes": [
+          "Hors de l'eau, les lamelles des branchies s'affaissent et se collent.",
+          "La surface d'échange diminue fortement et les branchies se dessèchent.",
+          "Le poisson ne peut plus prélever assez de dioxygène : il s'asphyxie."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Interpréter un montage",
+        "enonce": "On met une grenouille dans un bocal A et une feuille de papier dans un bocal B. Dans A, la bougie s'éteint et l'eau de chaux se trouble ; dans B, rien ne change. Quel est le rôle de B et que conclure ?",
+        "corrige_etapes": [
+          "B est le bocal témoin : il montre que le changement ne vient pas du bocal ni du temps écoulé.",
+          "Dans A, l'animal a consommé du dioxygène et rejeté du dioxyde de carbone.",
+          "Conclusion : la grenouille respire."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Étude comparée",
+        "enonce": "Sujet : compare la respiration d'une sardinelle et d'un criquet (milieu, organe, trajet du dioxygène). Explique pourquoi une sardinelle ne survit pas dans l'air et pourquoi un criquet ne survit pas sous l'eau.",
+        "corrige_etapes": [
+          "Sardinelle : milieu aquatique, branchies ; l'eau entre par la bouche et passe sur les filaments où le sang capte le dioxygène dissous.",
+          "Criquet : milieu aérien, trachées ; l'air entre par les stigmates et circule dans les tubes jusqu'aux organes.",
+          "La sardinelle ne survit pas dans l'air car ses branchies s'affaissent et se dessèchent ; le criquet ne survit pas sous l'eau car ses stigmates et ses trachées se remplissent d'eau et ne peuvent plus échanger les gaz."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "La respiration est :",
+        "options": [
+          "Un échange gazeux entre le corps et le milieu",
+          "Un repas",
+          "Un mouvement du squelette",
+          "Une maladie"
+        ],
+        "correctIndex": 0,
+        "explanation": "O₂ entre, CO₂ sort."
+      },
+      {
+        "question": "Le gaz rejeté par les animaux est :",
+        "options": [
+          "Le dioxyde de carbone",
+          "Le dioxygène",
+          "L’azote pur",
+          "L’eau de chaux"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le CO₂ est un déchet."
+      },
+      {
+        "question": "Les poissons respirent par :",
+        "options": [
+          "Des branchies",
+          "Des poumons",
+          "Des trachées",
+          "Des stigmates"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les branchies sont sous les opercules."
+      },
+      {
+        "question": "Les insectes respirent par :",
+        "options": [
+          "Des trachées",
+          "Des branchies",
+          "Des poumons",
+          "La peau uniquement"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’air entre par les stigmates."
+      },
+      {
+        "question": "Le ver de terre respire par :",
+        "options": [
+          "Sa peau humide",
+          "Ses poumons",
+          "Ses branchies",
+          "Ses trachées"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il meurt si sa peau se dessèche."
+      },
+      {
+        "question": "L'eau de chaux se trouble en présence de :",
+        "options": [
+          "Dioxyde de carbone",
+          "Dioxygène",
+          "Azote",
+          "Eau"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est le test du CO₂."
+      },
+      {
+        "question": "Une bougie qui s'éteint dans un bocal montre que :",
+        "options": [
+          "Le dioxygène a diminué",
+          "Le dioxygène a augmenté",
+          "Rien n’a changé",
+          "L’eau a bouilli"
+        ],
+        "correctIndex": 0,
+        "explanation": "La flamme a besoin de dioxygène."
+      },
+      {
+        "question": "Un bocal témoin permet de :",
+        "options": [
+          "Montrer que l’effet vient de l’animal",
+          "Faire du bruit",
+          "Chauffer l’air",
+          "Ajouter de l’eau"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sans animal, rien ne change."
+      },
+      {
+        "question": "Les stigmates sont :",
+        "options": [
+          "Des orifices par où l’air entre chez l’insecte",
+          "Des poumons",
+          "Des branchies",
+          "Des ailes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils s’ouvrent sur le côté du corps."
+      },
+      {
+        "question": "Une surface respiratoire est :",
+        "options": [
+          "Fine, humide et irriguée",
+          "Épaisse et sèche",
+          "Dure et lisse",
+          "Sans vaisseaux"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ces qualités facilitent le passage des gaz."
+      },
+      {
+        "question": "Un poisson meurt hors de l'eau car :",
+        "options": [
+          "Ses branchies s’affaissent et se dessèchent",
+          "Il a trop chaud uniquement",
+          "Il a faim",
+          "Il n’a pas de bouche"
+        ],
+        "correctIndex": 0,
+        "explanation": "La surface d’échange disparaît."
+      }
+    ],
+    "fiche_memo": [
+      "Respirer, c'est prélever du dioxygène et rejeter du dioxyde de carbone.",
+      "La surface respiratoire est fine, humide et très irriguée.",
+      "Poumons et trachées pour l'air ; branchies pour l'eau ; peau pour un milieu humide.",
+      "Les stigmates sont les orifices des trachées chez les insectes.",
+      "Un poisson hors de l'eau s'asphyxie : ses branchies s'affaissent.",
+      "Une expérience de respiration utilise un témoin sans animal."
+    ],
+    "lexique": [
+      {
+        "terme": "Respiration",
+        "definition": "Échange de gaz entre l’organisme et le milieu."
+      },
+      {
+        "terme": "Dioxygène",
+        "definition": "Gaz de l’air et de l’eau dont les êtres vivants ont besoin."
+      },
+      {
+        "terme": "Dioxyde de carbone",
+        "definition": "Gaz rejeté par la respiration, déchet de l’organisme."
+      },
+      {
+        "terme": "Branchie",
+        "definition": "Organe respiratoire du poisson, qui capte le dioxygène dissous."
+      },
+      {
+        "terme": "Trachée",
+        "definition": "Tube ramifié qui conduit l’air jusqu’aux organes chez l’insecte."
+      },
+      {
+        "terme": "Stigmate",
+        "definition": "Orifice par lequel l’air entre chez l’insecte."
+      },
+      {
+        "terme": "Opercule",
+        "definition": "Plaque qui protège les branchies du poisson."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu'est-ce que respirer ?",
+        "back": "Prélever du dioxygène et rejeter du dioxyde de carbone."
+      },
+      {
+        "tag": "Classement",
+        "front": "Organe respiratoire du poisson ?",
+        "back": "Les branchies, sous les opercules."
+      },
+      {
+        "tag": "Classement",
+        "front": "Organe respiratoire de l'insecte ?",
+        "back": "Les trachées, qui s'ouvrent par les stigmates."
+      },
+      {
+        "tag": "Cause et effet",
+        "front": "Pourquoi un poisson meurt-il hors de l'eau ?",
+        "back": "Ses branchies s'affaissent et se dessèchent : il s'asphyxie."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Pourquoi un bocal témoin ?",
+        "back": "Pour montrer que le changement vient bien de l'animal."
+      },
+      {
+        "tag": "Test",
+        "front": "Comment reconnaître le dioxyde de carbone ?",
+        "back": "Il trouble l'eau de chaux."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Les êtres vivants et leurs besoins",
+    "resume_court": "Définir la respiration comme un échange gazeux, associer l’organe respiratoire au milieu de vie (poumons, trachées, branchies, peau), expliquer le trajet de l’eau sur les branchies et de l’air dans les trachées, et interpréter une expérience simple de respiration.",
+    "schemas": [
+      {
+        "id": "5e-svt-05-respiration",
+        "titre": "Organes respiratoires et milieux de vie",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Les organes respiratoires selon le milieu : poumons, trachées, branchies et peau\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Un échange gazeux, quatre organes respiratoires</text>\n  <rect x=\"20\" y=\"42\" width=\"680\" height=\"52\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Le corps prélève du dioxygène (O₂) et rejette du dioxyde de carbone (CO₂)</text><text x=\"360\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">à travers une surface fine, humide et très irriguée</text>\n  <rect x=\"20\" y=\"112\" width=\"160\" height=\"180\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"100\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Poumons</text><text x=\"100\" y=\"162\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">milieu aérien</text><text x=\"100\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">chèvre, poule,</text><text x=\"100\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">margouillat,</text><text x=\"100\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">être humain</text>\n  <rect x=\"200\" y=\"112\" width=\"160\" height=\"180\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"280\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Trachées</text><text x=\"280\" y=\"162\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">milieu aérien</text><text x=\"280\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">criquet, mouche,</text><text x=\"280\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">abeille</text><text x=\"280\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">air par les stigmates</text>\n  <rect x=\"380\" y=\"112\" width=\"160\" height=\"180\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"460\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Branchies</text><text x=\"460\" y=\"162\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">milieu aquatique</text><text x=\"460\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">thiof, tilapia,</text><text x=\"460\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">sardinelle</text><text x=\"460\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">sous les opercules</text>\n  <rect x=\"560\" y=\"112\" width=\"140\" height=\"180\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"630\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Peau</text><text x=\"630\" y=\"162\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">milieu humide</text><text x=\"630\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">ver de terre,</text><text x=\"630\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">grenouille</text><text x=\"630\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">doit rester humide</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Tous les animaux échangent des gaz : O₂ entre, CO₂ sort."
+          },
+          {
+            "num": 2,
+            "label": "Poumons et trachées pour le milieu aérien ; branchies pour l'eau ; peau pour un milieu humide."
+          },
+          {
+            "num": 3,
+            "label": "La surface respiratoire est fine, humide et irriguée."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-svt-06-reproduction-animaux",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "svt",
+    "numero_chapitre": 6,
+    "titre_chapitre": "La reproduction chez les animaux",
+    "duree_heures": 8,
+    "objectifs_pedagogiques": [
+      "Identifier les cellules reproductrices (spermatozoïde et ovule) et définir la fécondation.",
+      "Distinguer fécondation interne et fécondation externe, ainsi qu’animaux ovipares et vivipares.",
+      "Différencier développement direct et développement indirect avec métamorphose.",
+      "Suivre le cycle de vie d’un animal en classant ses étapes."
+    ],
+    "prerequis": [
+      "Les êtres vivants se reproduisent.",
+      "Le mâle et la femelle.",
+      "La notion de cellule."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "La poule est :",
+        "options": [
+          "ovipare",
+          "vivipare",
+          "une plante",
+          "un fossile"
+        ],
+        "correctIndex": 0,
+        "explanation": "La poule pond des œufs : elle est ovipare."
+      },
+      {
+        "question": "Un têtard devient :",
+        "options": [
+          "une grenouille",
+          "un poisson",
+          "un oiseau",
+          "un lézard"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le têtard est la larve de la grenouille."
+      },
+      {
+        "question": "La chèvre met au monde :",
+        "options": [
+          "des petits vivants",
+          "des œufs durs",
+          "des graines",
+          "des spores"
+        ],
+        "correctIndex": 0,
+        "explanation": "La chèvre est vivipare."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Cellules reproductrices et fécondation",
+        "introduction": [
+          "À Ziguinchor, pendant l'hivernage, les mares résonnent du chant des grenouilles. Quelques semaines plus tard, de petits têtards y grouillent. Comment passe-t-on d'un couple de grenouilles à des centaines de nouveaux individus ? La réponse se trouve dans l'union de deux cellules."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Le spermatozoïde, l’ovule et la fécondation",
+            "contenu": [
+              "La **reproduction sexuée** nécessite l'union de deux **cellules reproductrices**. La cellule reproductrice **mâle** est le **spermatozoïde**, petit et mobile, qui possède un flagelle pour nager. La cellule reproductrice **femelle** est l'**ovule**, plus grosse et immobile, riche en réserves. Les mâles les fabriquent dans les **testicules**, les femelles dans les **ovaires**.",
+              "L'union d'un spermatozoïde et d'un ovule s'appelle la **fécondation**. Elle donne une **cellule-œuf**, qui se divise de nombreuses fois pour former un **embryon**, puis un nouvel individu. Le nouvel individu hérite de caractères de ses deux parents : c'est pourquoi un chevreau ressemble à sa mère et à son père sans être identique à l'un ni à l'autre."
+            ],
+            "tableau": {
+              "titre": "Les cellules reproductrices",
+              "headers": [
+                "Cellule",
+                "Sexe",
+                "Caractères",
+                "Lieu de production"
+              ],
+              "rows": [
+                [
+                  "Spermatozoïde",
+                  "Mâle",
+                  "Petit, mobile, avec flagelle",
+                  "Testicules"
+                ],
+                [
+                  "Ovule",
+                  "Femelle",
+                  "Gros, immobile, riche en réserves",
+                  "Ovaires"
+                ],
+                [
+                  "Cellule-œuf",
+                  "Résultat de la fécondation",
+                  "Première cellule du futur individu",
+                  "Après l’union des deux cellules"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Fécondation interne et fécondation externe",
+            "contenu": [
+              "La fécondation est **interne** lorsque le spermatozoïde rencontre l'ovule **dans le corps de la femelle** : c'est le cas des mammifères, des oiseaux, des reptiles et des insectes. Les spermatozoïdes sont déposés dans les voies génitales de la femelle, ce qui protège les cellules et augmente les chances de rencontre.",
+              "La fécondation est **externe** lorsqu'elle a lieu **dans l'eau**, en dehors du corps : c'est le cas de la plupart des poissons et des amphibiens comme la grenouille. La femelle pond ses ovules, le mâle dépose ses spermatozoïdes dessus. Beaucoup de cellules sont perdues, c'est pourquoi les animaux à fécondation externe produisent des **centaines ou des milliers** d'ovules. À l'inverse, ceux à fécondation interne en produisent moins mais protègent mieux leur descendance."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confonds pas fécondation (union des cellules) et accouplement (rapprochement des deux adultes), ni fécondation interne ou externe (où elle a lieu) et ovipare ou vivipare (où se développe l'embryon). Une poule a une fécondation interne et pond des œufs : elle est interne et ovipare. Une grenouille a une fécondation externe et pond des œufs : elle est externe et ovipare."
+          }
+        ],
+        "schema_ids": [
+          "5e-svt-06-reproduction"
+        ]
+      },
+      {
+        "titre": "Ovipares et vivipares",
+        "introduction": [
+          "Au marché de Rufisque, on trouve des œufs de poule, des chevreaux vivants et du poisson frais. Les œufs et les chevreaux sont tous deux des débuts de vie, mais le chemin qui y mène est très différent."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Deux manières de se développer",
+            "contenu": [
+              "Chez les **ovipares**, la femelle **pond des œufs** dans le milieu extérieur ; l'embryon se développe **hors du corps** de la mère grâce aux **réserves** de l'œuf. C'est le cas de la poule, de la tortue, des poissons, des grenouilles et du criquet. L'œuf est protégé par une **coquille** (oiseaux, reptiles), par une **gelée** (amphibiens) ou par une **enveloppe fine** (poissons).",
+              "Chez les **vivipares**, l'embryon se développe **dans l'utérus** de la femelle et reçoit directement les **nutriments** de la mère par le placenta, jusqu'à la **naissance**. C'est le cas de la chèvre, de la vache, du lion et de l'espèce humaine. Après la naissance, les petits sont nourris au **lait maternel** : ce sont des **mammifères**."
+            ],
+            "tableau": {
+              "titre": "Ovipares et vivipares",
+              "headers": [
+                "Critère",
+                "Ovipare",
+                "Vivipare"
+              ],
+              "rows": [
+                [
+                  "Où se développe l’embryon ?",
+                  "Dans un œuf, hors du corps de la mère",
+                  "Dans l’utérus de la mère"
+                ],
+                [
+                  "Qui nourrit l’embryon ?",
+                  "Les réserves de l’œuf",
+                  "La mère, par le placenta"
+                ],
+                [
+                  "Exemples",
+                  "Poule, tortue, thiof, criquet",
+                  "Chèvre, vache, lion, être humain"
+                ],
+                [
+                  "Nombre de petits",
+                  "Souvent nombreux",
+                  "Peu nombreux"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Compter et comparer",
+            "contenu": [
+              "La **protection** des petits explique en partie le nombre de descendants. Un **thiof** pond des **milliers** d'œufs, mais très peu survivent, car ils sont mangés ou emportés. Une **chèvre** met au monde **un à trois** chevreaux, qui sont gardés et allaités : presque tous survivent. Plus les soins parentaux sont importants, moins il y a de petits.",
+              "Pour comparer deux animaux, on répond à quatre questions : où a lieu la **fécondation** ? où se développe l'**embryon** ? combien de **petits** naissent-ils ? les parents s'occupent-ils d'eux ? Cette grille permet de décrire n'importe quel animal sans le connaître d'avance."
+            ],
+            "methode": {
+              "titre": "Décrire la reproduction d’un animal",
+              "etapes": [
+                "Dire où a lieu la fécondation : interne ou externe.",
+                "Dire où se développe l’embryon : œuf ou utérus.",
+                "Indiquer le nombre approximatif de petits.",
+                "Conclure : ovipare ou vivipare."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Développement direct et développement indirect",
+        "introduction": [
+          "Au bord d'une mare de Kédougou, un enfant observe un têtard qui nage comme un petit poisson. Quelques semaines plus tard, le même animal marche sur le bord avec quatre pattes : le jeune ne ressemble pas à l'adulte."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Deux types de développement",
+            "contenu": [
+              "Dans un **développement direct**, le petit **ressemble déjà à l'adulte** à la naissance ou à l'éclosion : il grandit sans changer de forme. C'est le cas du chevreau, du poussin, du petit poisson. Dans un **développement indirect**, le jeune, appelé **larve**, est **très différent** de l'adulte et subit une transformation complète : la **métamorphose**.",
+              "Le **têtard** de la grenouille respire par des branchies et nage avec une queue ; il se transforme en grenouille avec des poumons et quatre pattes. La **chenille** du papillon mange des feuilles ; elle devient une **chrysalide** immobile, puis un papillon adulte qui boit du nectar. La larve et l'adulte occupent souvent des **milieux** et des **régimes alimentaires** différents, ce qui limite la concurrence entre eux."
+            ],
+            "tableau": {
+              "titre": "Direct ou indirect",
+              "headers": [
+                "Type",
+                "Définition",
+                "Exemples"
+              ],
+              "rows": [
+                [
+                  "Développement direct",
+                  "Le petit ressemble à l’adulte",
+                  "Chevreau, poussin, petit poisson"
+                ],
+                [
+                  "Développement indirect",
+                  "Le jeune est une larve qui se métamorphose",
+                  "Têtard puis grenouille ; chenille puis papillon"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "3.2",
+            "titre": "Un cycle de vie complet",
+            "contenu": [
+              "Un **cycle de vie** décrit toutes les étapes qui relient un individu à ses descendants. Pour la **grenouille** : adultes, accouplement, fécondation externe dans l'eau, œufs en gelée, têtard, têtard à pattes, jeune grenouille, adulte. Pour le **papillon** : œuf, chenille, chrysalide, adulte. Pour le **poulet** : œuf, poussin, jeune, adulte.",
+              "Connaître le cycle permet d'agir : détruire les larves de moustiques dans les eaux stagnantes est plus facile que de chasser les adultes. De même, protéger les mares où se reproduisent les grenouilles aide à garder un équilibre naturel, car elles mangent beaucoup d'insectes."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Classer des étapes",
+                "enonce": "Remets dans l'ordre les étapes d'un papillon : chrysalide, œuf, adulte, chenille.",
+                "etapes": [
+                  "Le cycle commence par l'œuf pondu par la femelle.",
+                  "De l'œuf sort une chenille, qui grossit en mangeant des feuilles.",
+                  "La chenille devient une chrysalide immobile, qui se transforme."
+                ],
+                "conclusion": "Ordre : œuf, chenille, chrysalide, adulte. Le développement est indirect."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Ovipare ou vivipare",
+        "enonce": "Classe ces animaux en ovipares ou vivipares : poule, chèvre, tortue, lion, thiof, vache.",
+        "corrige_etapes": [
+          "Ovipares : la poule, la tortue et le thiof, qui pondent des œufs.",
+          "Vivipares : la chèvre, le lion et la vache, dont l'embryon se développe dans l'utérus."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Fécondation interne ou externe",
+        "enonce": "Dis si la fécondation est interne ou externe chez : a) la grenouille ; b) la poule ; c) un poisson comme le thiof ; d) la vache.",
+        "corrige_etapes": [
+          "a) Externe : elle a lieu dans l'eau.",
+          "b) Interne : elle a lieu dans le corps de la poule.",
+          "c) Externe, dans l'eau, comme chez la plupart des poissons.",
+          "d) Interne : elle a lieu dans le corps de la vache."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Ordre des étapes",
+        "enonce": "Range dans l'ordre les étapes de la grenouille : grenouille adulte, œuf, têtard à quatre pattes, têtard à queue.",
+        "corrige_etapes": [
+          "Œuf, têtard à queue, têtard à quatre pattes, grenouille adulte.",
+          "Le développement est indirect, car le têtard est très différent de l'adulte."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Pourquoi tant d’œufs ?",
+        "enonce": "Un thiof pond des milliers d'œufs et une chèvre n'a qu'un ou deux petits. Explique cette différence.",
+        "corrige_etapes": [
+          "Chez le thiof, la fécondation est externe et les œufs sont peu protégés : beaucoup sont mangés ou perdus.",
+          "Il en pond donc des milliers pour que quelques-uns survivent.",
+          "La chèvre protège ses petits dans l'utérus puis les allaite : presque tous survivent, donc elle en produit peu."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Une larve de moustique",
+        "enonce": "La larve du moustique vit dans l'eau stagnante et se transforme en adulte volant. Quel type de développement est-ce ? Comment utiliser cette connaissance pour limiter le paludisme ?",
+        "corrige_etapes": [
+          "C'est un développement indirect : la larve est très différente de l'adulte et subit une métamorphose.",
+          "On peut supprimer les eaux stagnantes (flaques, pneus) ou les recouvrir, ce qui empêche le développement des larves.",
+          "Moins de moustiques adultes signifie moins de risque de paludisme."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Étude de deux animaux",
+        "enonce": "Sujet : compare la poule et la chèvre (fécondation, lieu de développement de l'embryon, nombre de petits, type de développement). Puis compare la grenouille et le chevreau pour le développement du jeune.",
+        "corrige_etapes": [
+          "Poule : fécondation interne, embryon dans un œuf pondu (ovipare), quelques œufs par ponte, développement direct (le poussin ressemble à l'adulte).",
+          "Chèvre : fécondation interne, embryon dans l'utérus (vivipare), un à trois petits, développement direct.",
+          "Grenouille : développement indirect (têtard puis métamorphose) ; chevreau : développement direct, car il ressemble déjà à une chèvre en plus petit."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "La cellule reproductrice mâle est :",
+        "options": [
+          "Le spermatozoïde",
+          "L’ovule",
+          "La spore",
+          "Le pollen"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il est petit et mobile."
+      },
+      {
+        "question": "L'ovule est produit par :",
+        "options": [
+          "Les ovaires",
+          "Les testicules",
+          "Les poumons",
+          "Les branchies"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les ovaires sont les organes reproducteurs femelles."
+      },
+      {
+        "question": "La fécondation est :",
+        "options": [
+          "L’union du spermatozoïde et de l’ovule",
+          "Un repas",
+          "Une pluie",
+          "Un abri"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle donne la cellule-œuf."
+      },
+      {
+        "question": "Une fécondation externe se fait :",
+        "options": [
+          "Dans l’eau, hors du corps",
+          "Dans l’utérus",
+          "Dans le nid uniquement",
+          "Dans le sol"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est le cas de la plupart des poissons."
+      },
+      {
+        "question": "Un animal ovipare :",
+        "options": [
+          "Pond des œufs",
+          "Met au monde des petits vivants",
+          "Fabrique des spores",
+          "Pollinise"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’embryon se développe dans l’œuf."
+      },
+      {
+        "question": "Un animal vivipare :",
+        "options": [
+          "Développe son embryon dans l’utérus",
+          "Pond des œufs",
+          "Produit des graines",
+          "Produit du pollen"
+        ],
+        "correctIndex": 0,
+        "explanation": "La mère nourrit l’embryon."
+      },
+      {
+        "question": "Le têtard est :",
+        "options": [
+          "La larve de la grenouille",
+          "Un oiseau",
+          "Un poisson adulte",
+          "Un reptile"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il se métamorphose en grenouille."
+      },
+      {
+        "question": "Un développement direct signifie que :",
+        "options": [
+          "Le petit ressemble à l’adulte",
+          "Le petit est une larve",
+          "Il y a une chrysalide",
+          "Il n’y a pas de petit"
+        ],
+        "correctIndex": 0,
+        "explanation": "Exemple : le poussin."
+      },
+      {
+        "question": "La métamorphose est :",
+        "options": [
+          "Une transformation complète de la larve en adulte",
+          "Un repas",
+          "Une fécondation",
+          "Une ponte"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle caractérise le développement indirect."
+      },
+      {
+        "question": "L'ordre correct pour le papillon est :",
+        "options": [
+          "Œuf, chenille, chrysalide, adulte",
+          "Chenille, œuf, adulte, chrysalide",
+          "Adulte, œuf, chrysalide, chenille",
+          "Œuf, adulte, chenille, chrysalide"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le cycle commence par l’œuf."
+      },
+      {
+        "question": "Un animal qui allaite ses petits est :",
+        "options": [
+          "Un mammifère",
+          "Un reptile",
+          "Un poisson",
+          "Un insecte"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les mammifères nourrissent leurs petits de lait."
+      }
+    ],
+    "fiche_memo": [
+      "Reproduction sexuée : union d'un spermatozoïde et d'un ovule, la fécondation, qui donne une cellule-œuf.",
+      "Fécondation interne : dans le corps de la femelle. Externe : dans l'eau.",
+      "Ovipare : œufs pondus. Vivipare : embryon dans l'utérus.",
+      "Plus les petits sont protégés, moins il y en a.",
+      "Développement direct : le petit ressemble à l'adulte. Indirect : larve puis métamorphose.",
+      "Cycle du papillon : œuf, chenille, chrysalide, adulte."
+    ],
+    "lexique": [
+      {
+        "terme": "Fécondation",
+        "definition": "Union d’un spermatozoïde et d’un ovule."
+      },
+      {
+        "terme": "Cellule-œuf",
+        "definition": "Première cellule d’un nouvel individu, issue de la fécondation."
+      },
+      {
+        "terme": "Ovipare",
+        "definition": "Animal qui pond des œufs."
+      },
+      {
+        "terme": "Vivipare",
+        "definition": "Animal dont l’embryon se développe dans le corps de la mère."
+      },
+      {
+        "terme": "Larve",
+        "definition": "Jeune d’un animal à développement indirect, différent de l’adulte."
+      },
+      {
+        "terme": "Métamorphose",
+        "definition": "Transformation de la larve en adulte."
+      },
+      {
+        "terme": "Chrysalide",
+        "definition": "Stade immobile du papillon entre la chenille et l’adulte."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu'est-ce que la fécondation ?",
+        "back": "L'union d'un spermatozoïde et d'un ovule, qui donne une cellule-œuf."
+      },
+      {
+        "tag": "Comparaison",
+        "front": "Fécondation interne ou externe ?",
+        "back": "Interne : dans le corps de la femelle. Externe : dans l'eau."
+      },
+      {
+        "tag": "Comparaison",
+        "front": "Ovipare ou vivipare ?",
+        "back": "Ovipare : œufs pondus. Vivipare : embryon dans l'utérus."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu'est-ce que la métamorphose ?",
+        "back": "La transformation de la larve en adulte."
+      },
+      {
+        "tag": "Cycle",
+        "front": "Étapes du papillon ?",
+        "back": "Œuf, chenille, chrysalide, adulte."
+      },
+      {
+        "tag": "Cause et effet",
+        "front": "Pourquoi le thiof pond-il des milliers d'œufs ?",
+        "back": "Les œufs sont peu protégés : il en faut beaucoup pour que quelques-uns survivent."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 3 : La reproduction des êtres vivants",
+    "resume_court": "Identifier les cellules reproductrices, définir la fécondation, distinguer fécondation interne et externe, animaux ovipares et vivipares, développement direct et indirect avec métamorphose, et suivre un exemple complet (poule, chèvre, grenouille, papillon).",
+    "schemas": [
+      {
+        "id": "5e-svt-06-reproduction",
+        "titre": "De la fécondation au nouvel individu",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Fécondation puis développement : cellule-œuf, œuf pondu ou embryon dans l'utérus, développement direct ou indirect\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">De la fécondation au nouvel individu</text>\n  <rect x=\"20\" y=\"44\" width=\"150\" height=\"64\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"95\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Spermatozoïde</text><text x=\"95\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">(cellule mâle)</text>\n  <rect x=\"20\" y=\"124\" width=\"150\" height=\"64\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"95\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Ovule</text><text x=\"95\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">(cellule femelle)</text>\n  <line x1=\"170\" y1=\"116\" x2=\"216\" y2=\"116\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"216,108 230,116 216,124\" fill=\"#0F172A\"/>\n  <rect x=\"230\" y=\"84\" width=\"150\" height=\"64\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"305\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Fécondation</text><text x=\"305\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">cellule-œuf</text>\n  <line x1=\"380\" y1=\"116\" x2=\"426\" y2=\"116\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"426,108 440,116 426,124\" fill=\"#0F172A\"/>\n  <rect x=\"440\" y=\"44\" width=\"260\" height=\"64\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"570\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Ovipare : œuf pondu</text><text x=\"570\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">poule, tortue, poisson, criquet</text>\n  <rect x=\"440\" y=\"124\" width=\"260\" height=\"64\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"570\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Vivipare : embryon dans l'utérus</text><text x=\"570\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">chèvre, vache, lion, être humain</text>\n  <text x=\"360\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Développement direct ou indirect</text>\n  <rect x=\"20\" y=\"238\" width=\"330\" height=\"76\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"185\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Direct : le petit ressemble à l'adulte</text><text x=\"185\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">poussin, chevreau, petit poisson</text>\n  <rect x=\"370\" y=\"238\" width=\"330\" height=\"76\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"535\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Indirect : larve puis métamorphose</text><text x=\"535\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">têtard, grenouille ; chenille, papillon</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Le spermatozoïde et l'ovule s'unissent : c'est la fécondation, qui donne une cellule-œuf."
+          },
+          {
+            "num": 2,
+            "label": "Ovipare : l'embryon se développe dans un œuf pondu. Vivipare : il se développe dans l'utérus."
+          },
+          {
+            "num": 3,
+            "label": "Développement direct : le petit ressemble à l'adulte. Indirect : une larve se métamorphose."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-svt-07-reproduction-plantes-fleurs",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "svt",
+    "numero_chapitre": 7,
+    "titre_chapitre": "La reproduction chez les plantes à fleurs",
+    "duree_heures": 8,
+    "objectifs_pedagogiques": [
+      "Identifier les pièces protectrices (sépales, pétales) et reproductrices (étamines, pistil) d’une fleur.",
+      "Expliquer la pollinisation (par le vent ou les insectes) et la fécondation.",
+      "Relier la formation du fruit (ovaire) et de la graine (ovule) à la fécondation.",
+      "Décrire la germination et ses conditions."
+    ],
+    "prerequis": [
+      "Une fleur donne un fruit.",
+      "La fécondation chez les animaux.",
+      "Le vocabulaire : graine, fruit, racine, tige."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Les organes mâles d'une fleur sont :",
+        "options": [
+          "les étamines",
+          "les sépales",
+          "l'ovaire",
+          "les racines"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les étamines produisent le pollen."
+      },
+      {
+        "question": "Un fruit se forme à partir de :",
+        "options": [
+          "l'ovaire",
+          "la racine",
+          "la tige",
+          "la feuille"
+        ],
+        "correctIndex": 0,
+        "explanation": "L'ovaire grossit et devient le fruit."
+      },
+      {
+        "question": "Une graine a besoin pour germer :",
+        "options": [
+          "d'eau et d'air",
+          "seulement de lumière",
+          "d'un animal",
+          "de sel"
+        ],
+        "correctIndex": 0,
+        "explanation": "L'eau, le dioxygène et une température douce sont nécessaires."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Organisation d’une fleur",
+        "introduction": [
+          "Au mois de mai, les manguiers de la région de Ziguinchor se couvrent de petites fleurs. Quelques semaines plus tard, les premiers fruits apparaissent. Entre la fleur et la mangue, il se passe une suite d'événements que l'on peut comprendre en observant la fleur de près."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les pièces de la fleur",
+            "contenu": [
+              "Une fleur complète, comme celle de l'hibiscus ou du manguier, comporte de l'**extérieur** vers le **centre** : les **sépales**, souvent verts, qui forment le **calice** et protègent le bouton ; les **pétales**, souvent colorés, qui forment la **corolle** et attirent les insectes ; puis les **organes reproducteurs**.",
+              "Les **étamines** sont les organes **mâles** : chacune porte une anthère qui fabrique les **grains de pollen**. Le **pistil** est l'organe **femelle** situé au centre : il comprend le **stigmate** (sommet collant qui reçoit le pollen), le **style** (tube) et l'**ovaire**, renflement à la base qui renferme un ou plusieurs **ovules**. Les grains de pollen contiennent les cellules reproductrices mâles, les ovules contiennent les cellules reproductrices femelles."
+            ],
+            "tableau": {
+              "titre": "Pièces d’une fleur",
+              "headers": [
+                "Pièce",
+                "Position",
+                "Rôle"
+              ],
+              "rows": [
+                [
+                  "Sépales (calice)",
+                  "À l’extérieur",
+                  "Protéger le bouton"
+                ],
+                [
+                  "Pétales (corolle)",
+                  "Au-dessus des sépales",
+                  "Attirer les insectes"
+                ],
+                [
+                  "Étamines",
+                  "Autour du pistil",
+                  "Fabriquer le pollen (mâle)"
+                ],
+                [
+                  "Pistil",
+                  "Au centre",
+                  "Contenir les ovules (femelle)"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Fleurs complètes et fleurs séparées",
+            "contenu": [
+              "Beaucoup de fleurs, comme l'hibiscus, contiennent à la fois des étamines et un pistil : elles sont **hermaphrodites**. D'autres sont **unisexuées** : sur un même pied ou sur des pieds différents, on trouve des fleurs mâles (avec des étamines) et des fleurs femelles (avec un pistil). C'est le cas du papayer, dont certains pieds ne produisent jamais de fruits parce qu'ils portent seulement des fleurs mâles.",
+              "Pour reconnaître une fleur, on la **dissèque** avec soin : on retire les sépales, puis les pétales, puis les étamines, et l'on observe le pistil à la loupe. On dessine ensuite une **coupe longitudinale** et on légende : on y reconnaît l'ovaire, les ovules, le style et le stigmate. Le schéma doit être clair, avec des traits fins et des légendes alignées."
+            ],
+            "attention": "Méthode et pièges fréquents : les pétales ne servent pas à la reproduction directe : ce sont les étamines et le pistil qui produisent les cellules reproductrices. Ne confonds pas pollinisation (transport du pollen) et fécondation (union d'une cellule du pollen et d'un ovule). Enfin, un schéma de fleur doit toujours avoir un titre, un trait pour chaque légende et une échelle ou une indication « grandeur naturelle »."
+          }
+        ],
+        "schema_ids": [
+          "5e-svt-07-fleur"
+        ]
+      },
+      {
+        "titre": "Pollinisation et fécondation",
+        "introduction": [
+          "Dans un verger de Bignona, les abeilles passent de fleur en fleur. Sans le savoir, elles transportent du pollen. Leur visite est une étape indispensable pour que les fleurs donnent des fruits."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "La pollinisation",
+            "contenu": [
+              "La **pollinisation** est le transport des grains de pollen depuis les **étamines** jusqu'au **stigmate** d'un pistil. Elle est assurée par les **insectes** (abeilles, papillons, coccinelles) qui visitent les fleurs pour se nourrir de nectar, ou par le **vent**, qui disperse le pollen léger. Les fleurs pollinisées par les insectes sont généralement **colorées**, **parfumées** et riches en **nectar** ; les fleurs pollinisées par le vent sont discrètes, souvent sans pétales colorés, et produisent **beaucoup de pollen**.",
+              "Le mil et le maïs sont pollinisés par le vent : le pollen vole d'un pied à l'autre. Le manguier et l'hibiscus sont pollinisés par des insectes. Si les insectes disparaissent, par exemple à cause de l'usage excessif de pesticides, les récoltes diminuent. Protéger les abeilles est donc important pour les agriculteurs et pour les apiculteurs, comme ceux de Casamance qui produisent du miel."
+            ],
+            "tableau": {
+              "titre": "Deux modes de pollinisation",
+              "headers": [
+                "Caractère",
+                "Pollinisation par les insectes",
+                "Pollinisation par le vent"
+              ],
+              "rows": [
+                [
+                  "Fleur",
+                  "Colorée, parfumée, avec nectar",
+                  "Discrète, sans parfum"
+                ],
+                [
+                  "Pollen",
+                  "Collant, en quantité moyenne",
+                  "Léger, en très grande quantité"
+                ],
+                [
+                  "Exemples",
+                  "Hibiscus, manguier",
+                  "Mil, maïs"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "De la fécondation au fruit",
+            "contenu": [
+              "Après la pollinisation, le grain de pollen déposé sur le stigmate **germe** : il émet un **tube pollinique** qui descend dans le style jusqu'à l'**ovule**. Une cellule reproductrice mâle passe dans l'ovule et s'unit à la cellule femelle : c'est la **fécondation**. Elle donne une **cellule-œuf** qui forme l'embryon de la future plante.",
+              "Après la fécondation, les **pétales** et les **étamines** se **flétrissent** et tombent. L'**ovule fécondé** se transforme en **graine**, qui contient l'embryon (la plantule) et des réserves. L'**ovaire** grossit et devient le **fruit**, qui protège les graines et aide parfois à leur dispersion. Dans la mangue, le noyau renferme la graine et la chair est la paroi de l'ovaire."
+            ],
+            "methode": {
+              "titre": "Raconter la formation d’un fruit",
+              "etapes": [
+                "Nommer la pollinisation : le pollen arrive sur le stigmate.",
+                "Décrire le tube pollinique qui atteint l’ovule.",
+                "Dire que la fécondation transforme l’ovule en graine.",
+                "Dire que l’ovaire devient le fruit."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "De la graine à la nouvelle plante",
+        "introduction": [
+          "Au début de l'hivernage, les paysans de la région de Kaolack sèment l'arachide et le mil. Ils savent que la graine ne germera que si le sol est assez humide : la germination obéit à des conditions précises."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Structure d’une graine et germination",
+            "contenu": [
+              "Une **graine**, par exemple celle du niébé ou de l'arachide, comporte une **plantule** (l'embryon, avec une petite racine, une petite tige et des petites feuilles), des **réserves** stockées dans les **cotylédons** et un **tégument**, une enveloppe qui protège l'ensemble. Quand les conditions sont favorables, la graine **germe** : la racine perce le tégument et s'enfonce dans le sol, la tige se dresse et les premières feuilles apparaissent.",
+              "La plantule vit d'abord sur les **réserves** des cotylédons, puis, quand ses feuilles sont vertes, elle fabrique sa propre nourriture. Les cotylédons se **flétrissent** alors. Un **semis** réussi donne une jeune plante capable de croître, de fleurir à son tour et de produire de nouvelles graines : le cycle est bouclé."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Les conditions de la germination",
+            "contenu": [
+              "La germination exige trois conditions : de l'**eau** (humidité qui gonfle la graine), de l'**air** (dioxygène pour respirer) et une **température** douce. La **lumière** n'est pas indispensable pour de nombreuses graines. On le montre par une **expérience** : on place des graines de haricot sur du coton humide (germent), sur du coton sec (ne germent pas), sous l'eau (ne germent pas, car il manque l'air) et dans un réfrigérateur (ne germent pas, car il fait trop froid).",
+              "Dans chaque montage, **un seul facteur change** et les autres restent identiques : c'est ce qui permet de conclure. Le montage complet (coton humide, air, température ambiante) sert de **témoin**. Les agriculteurs utilisent ces résultats : ils sèment après les premières pluies et enfouissent les graines à faible profondeur pour qu'elles reçoivent de l'air."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Lire une expérience de germination",
+                "enonce": "Quatre boîtes contiennent chacune dix graines de niébé : A (coton humide, 28 degrés), B (coton sec, 28 degrés), C (graines immergées, 28 degrés), D (coton humide, 4 degrés). Après une semaine, seules les graines de A ont germé. Que conclure ?",
+                "etapes": [
+                  "B ne germe pas : sans eau, pas de germination.",
+                  "C ne germe pas : sans air (immergées), pas de germination.",
+                  "D ne germe pas : à 4 degrés, la température est trop basse."
+                ],
+                "conclusion": "La germination exige de l'eau, de l'air et une température convenable."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Légender une fleur",
+        "enonce": "Dis quelle pièce de la fleur : a) produit le pollen ; b) contient les ovules ; c) attire les insectes ; d) protège le bouton.",
+        "corrige_etapes": [
+          "a) Les étamines produisent le pollen.",
+          "b) L'ovaire, dans le pistil, contient les ovules.",
+          "c) Les pétales colorés attirent les insectes.",
+          "d) Les sépales protègent le bouton."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Ovule et ovaire",
+        "enonce": "Après la fécondation, dis ce que deviennent : a) l'ovule fécondé ; b) l'ovaire ; c) les pétales.",
+        "corrige_etapes": [
+          "a) L'ovule fécondé devient la graine.",
+          "b) L'ovaire devient le fruit.",
+          "c) Les pétales se flétrissent et tombent, car ils ne servent plus."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Pollinisation",
+        "enonce": "Pour chaque plante, dis si elle est pollinisée par les insectes ou par le vent : hibiscus, mil, manguier, maïs.",
+        "corrige_etapes": [
+          "Hibiscus et manguier : insectes, car leurs fleurs sont colorées et riches en nectar.",
+          "Mil et maïs : vent, car leurs fleurs sont discrètes et produisent beaucoup de pollen."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Un papayer sans fruit",
+        "enonce": "Un cultivateur de Mbour a un papayer qui fleurit mais ne donne jamais de fruit. Propose une explication.",
+        "corrige_etapes": [
+          "Le papayer a des fleurs unisexuées : certains pieds portent seulement des fleurs mâles.",
+          "Un pied mâle n'a pas de pistil, donc pas d'ovaire ni de fruit.",
+          "Pour avoir des papayes, il faut des pieds avec des fleurs femelles et un pied mâle à proximité."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Interpréter la germination",
+        "enonce": "Des graines de haricot sont placées : en A sur du coton humide, en B sur du coton sec, en C sous l'eau. Seules celles de A germent. Quelles conclusions tires-tu ? Quel est le rôle de A ?",
+        "corrige_etapes": [
+          "B montre que l'eau est nécessaire.",
+          "C montre que l'air est nécessaire : sous l'eau, il manque du dioxygène.",
+          "A sert de témoin : toutes les conditions sont réunies, donc la graine germe."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Du pollen au fruit",
+        "enonce": "Sujet : explique, en cinq étapes, comment une fleur de manguier devient une mangue, puis comment la graine donnera un nouveau manguier. Nomme les pièces de la fleur impliquées.",
+        "corrige_etapes": [
+          "1. Les étamines produisent le pollen ; des insectes le transportent jusqu'au stigmate du pistil (pollinisation).",
+          "2. Le pollen émet un tube qui descend dans le style jusqu'à l'ovule.",
+          "3. La fécondation a lieu : l'ovule fécondé devient la graine.",
+          "4. L'ovaire grossit et devient le fruit, la mangue ; les pétales tombent.",
+          "5. Placée dans un sol humide, aéré et à bonne température, la graine germe et donne un jeune manguier."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Le calice est formé :",
+        "options": [
+          "Des sépales",
+          "Des pétales",
+          "Des étamines",
+          "Du pistil"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le calice est l’ensemble des sépales."
+      },
+      {
+        "question": "Les organes mâles de la fleur sont :",
+        "options": [
+          "Les étamines",
+          "Le pistil",
+          "Les pétales",
+          "Les sépales"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elles portent les anthères et le pollen."
+      },
+      {
+        "question": "L'organe femelle est :",
+        "options": [
+          "Le pistil",
+          "L’étamine",
+          "Le pétale",
+          "Le calice"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il contient l’ovaire et les ovules."
+      },
+      {
+        "question": "La pollinisation est :",
+        "options": [
+          "Le transport du pollen vers le stigmate",
+          "La formation du fruit",
+          "La germination",
+          "La chute des pétales"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est un transport, pas une union."
+      },
+      {
+        "question": "Une fleur colorée et parfumée est souvent pollinisée par :",
+        "options": [
+          "Les insectes",
+          "Le vent",
+          "La pluie",
+          "Le sol"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les insectes sont attirés par les couleurs et le nectar."
+      },
+      {
+        "question": "Après la fécondation, l'ovule devient :",
+        "options": [
+          "La graine",
+          "Le fruit",
+          "La racine",
+          "Le pétale"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’ovule fécondé se transforme en graine."
+      },
+      {
+        "question": "Après la fécondation, l'ovaire devient :",
+        "options": [
+          "Le fruit",
+          "La graine",
+          "La feuille",
+          "Le stigmate"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il grossit et protège les graines."
+      },
+      {
+        "question": "Les cotylédons contiennent :",
+        "options": [
+          "Des réserves",
+          "Du pollen",
+          "Du nectar",
+          "Des spores"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils nourrissent la plantule."
+      },
+      {
+        "question": "Une graine a besoin pour germer de :",
+        "options": [
+          "Eau, air et température convenable",
+          "Seulement de sel",
+          "Seulement de lumière",
+          "D’un animal"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ces trois conditions sont indispensables."
+      },
+      {
+        "question": "Dans une expérience de germination, le montage témoin :",
+        "options": [
+          "Réunit toutes les conditions",
+          "Est toujours sans eau",
+          "Est sous l’eau",
+          "Est dans le noir et au froid"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il sert de référence."
+      },
+      {
+        "question": "Le tégument de la graine :",
+        "options": [
+          "Protège la graine",
+          "Produit le pollen",
+          "Fabrique les fruits",
+          "Capte la lumière"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est l’enveloppe de la graine."
+      }
+    ],
+    "fiche_memo": [
+      "Fleur : sépales, pétales, étamines (mâles, pollen), pistil (femelle, ovules).",
+      "Pollinisation : transport du pollen vers le stigmate, par les insectes ou le vent.",
+      "Fécondation : union d'une cellule du pollen et de l'ovule.",
+      "Ovule fécondé devient graine ; ovaire devient fruit.",
+      "Graine : plantule, réserves (cotylédons) et tégument.",
+      "Germination : eau, air et température convenable."
+    ],
+    "lexique": [
+      {
+        "terme": "Étamine",
+        "definition": "Organe mâle de la fleur qui produit le pollen."
+      },
+      {
+        "terme": "Pistil",
+        "definition": "Organe femelle de la fleur : stigmate, style et ovaire."
+      },
+      {
+        "terme": "Pollinisation",
+        "definition": "Transport du pollen des étamines jusqu’au stigmate."
+      },
+      {
+        "terme": "Ovule",
+        "definition": "Cellule reproductrice femelle contenue dans l’ovaire."
+      },
+      {
+        "terme": "Cotylédon",
+        "definition": "Partie de la graine qui contient des réserves."
+      },
+      {
+        "terme": "Germination",
+        "definition": "Début du développement d’une graine en nouvelle plante."
+      },
+      {
+        "terme": "Tube pollinique",
+        "definition": "Tube émis par le grain de pollen qui conduit à l’ovule."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Structure",
+        "front": "Pièces d'une fleur complète ?",
+        "back": "Sépales, pétales, étamines et pistil."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu'est-ce que la pollinisation ?",
+        "back": "Le transport du pollen des étamines vers le stigmate."
+      },
+      {
+        "tag": "Cause et effet",
+        "front": "Que deviennent l'ovule et l'ovaire ?",
+        "back": "L'ovule devient la graine, l'ovaire devient le fruit."
+      },
+      {
+        "tag": "Structure",
+        "front": "Que contient une graine ?",
+        "back": "Une plantule, des réserves (cotylédons) et un tégument."
+      },
+      {
+        "tag": "Conditions",
+        "front": "Que faut-il pour germer ?",
+        "back": "De l'eau, de l'air et une température convenable."
+      },
+      {
+        "tag": "Comparaison",
+        "front": "Insectes ou vent ?",
+        "back": "Fleur colorée et parfumée : insectes. Fleur discrète avec beaucoup de pollen : vent."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 3 : La reproduction des êtres vivants",
+    "resume_court": "Identifier les pièces d’une fleur, expliquer la pollinisation par les insectes et par le vent, relier la fécondation à la formation du fruit et de la graine, et décrire la germination et ses conditions.",
+    "schemas": [
+      {
+        "id": "5e-svt-07-fleur",
+        "titre": "La fleur, le fruit et la graine",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Organisation d'une fleur et devenir de ses organes après la fécondation : ovule en graine, ovaire en fruit\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La fleur et la formation du fruit</text>\n  <rect x=\"20\" y=\"44\" width=\"320\" height=\"120\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"180\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Pièces protectrices</text>\n  <text x=\"180\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">sépales verts (calice)</text><text x=\"180\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">pétales colorés (corolle)</text><text x=\"180\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">protègent et attirent les insectes</text>\n  <rect x=\"380\" y=\"44\" width=\"150\" height=\"120\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"455\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Étamines</text><text x=\"455\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">organe mâle</text><text x=\"455\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">grains de pollen</text>\n  <rect x=\"550\" y=\"44\" width=\"150\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"625\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Pistil</text><text x=\"625\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">organe femelle</text><text x=\"625\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">ovaire et ovules</text><text x=\"625\" y=\"136\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">stigmate au sommet</text>\n  <text x=\"360\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Après la pollinisation et la fécondation</text>\n  <rect x=\"20\" y=\"216\" width=\"210\" height=\"90\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"125\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Ovule fécondé</text><text x=\"125\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">devient la graine</text>\n  <rect x=\"250\" y=\"216\" width=\"210\" height=\"90\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"355\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Ovaire</text><text x=\"355\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">devient le fruit</text>\n  <rect x=\"480\" y=\"216\" width=\"220\" height=\"90\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"590\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Graine + eau, air,</text><text x=\"590\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">température douce</text><text x=\"590\" y=\"282\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">germination</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Pièces protectrices : sépales et pétales."
+          },
+          {
+            "num": 2,
+            "label": "Pièces reproductrices : étamines (pollen) et pistil (ovules)."
+          },
+          {
+            "num": 3,
+            "label": "Après la fécondation : l'ovule devient la graine, l'ovaire devient le fruit."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-svt-08-reproduction-plantes-sans-fleurs",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "svt",
+    "numero_chapitre": 8,
+    "titre_chapitre": "La reproduction chez les plantes sans fleurs",
+    "duree_heures": 6,
+    "objectifs_pedagogiques": [
+      "Citer des exemples de plantes sans fleurs (fougères, mousses, algues).",
+      "Expliquer le rôle des spores dans la reproduction des fougères et des mousses.",
+      "Distinguer la reproduction par spores et la multiplication végétative.",
+      "Comparer les avantages de la reproduction par graines et de la multiplication végétative."
+    ],
+    "prerequis": [
+      "Les plantes à fleurs et leur reproduction.",
+      "Le vocabulaire : tige, racine, feuille.",
+      "Le rôle du sol humide pour les plantes."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Une fougère produit des fleurs :",
+        "options": [
+          "non, jamais",
+          "oui, toujours",
+          "oui, en hiver",
+          "seulement dans l'eau"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les fougères ne produisent ni fleurs, ni fruits, ni graines."
+      },
+      {
+        "question": "Le manioc se plante à partir :",
+        "options": [
+          "d'un morceau de tige",
+          "d'une fleur",
+          "d'un fruit",
+          "d'un caillou"
+        ],
+        "correctIndex": 0,
+        "explanation": "On plante des boutures de tige."
+      },
+      {
+        "question": "Les mousses vivent surtout :",
+        "options": [
+          "dans les endroits humides",
+          "dans le désert",
+          "dans l'air sec",
+          "sur le sable brûlant"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elles ont besoin d'eau pour se reproduire."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Des plantes sans fleurs ni graines",
+        "introduction": [
+          "Dans les Niayes, au nord de Dakar, les bas-fonds humides se couvrent de fougères vertes quelques semaines après les premières pluies. Contre un vieux mur de Gorée, on voit de la mousse verte et douce. Ces plantes n'ont jamais de fleurs et pourtant elles se reproduisent très bien."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Fougères, mousses et algues",
+            "contenu": [
+              "Les **fougères**, les **mousses** et les **algues** ne produisent ni **fleurs**, ni **fruits**, ni **graines**. Elles se reproduisent autrement et colonisent rapidement les milieux **humides**, où l'eau est abondante. Les fougères ont une vraie tige, des racines et de grandes feuilles découpées appelées **frondes**. Les mousses sont de petites plantes sans vraie racine, qui forment des coussins verts. Les algues vivent dans l'eau et n'ont ni racines, ni tiges, ni feuilles véritables.",
+              "Ces plantes sont parmi les **plus anciennes** de la planète : les fougères existaient bien avant les plantes à fleurs. On les trouve dans les sous-bois, au bord des cours d'eau, sur les rochers humides. Elles ont besoin d'**eau** pour se reproduire, ce qui explique pourquoi elles sont rares dans les zones sèches."
+            ],
+            "tableau": {
+              "titre": "Trois groupes de plantes sans fleurs",
+              "headers": [
+                "Groupe",
+                "Aspect",
+                "Milieu de vie"
+              ],
+              "rows": [
+                [
+                  "Fougères",
+                  "Grandes feuilles découpées, tige, racines",
+                  "Sous-bois humides, bords de ruisseaux"
+                ],
+                [
+                  "Mousses",
+                  "Petits coussins verts sans vraie racine",
+                  "Murs humides, troncs, sols ombragés"
+                ],
+                [
+                  "Algues",
+                  "Pas de tige ni de feuilles véritables",
+                  "Eau douce ou eau de mer"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Comment les reconnaître",
+            "contenu": [
+              "Pour reconnaître une plante sans fleurs, on cherche d'abord à savoir si elle porte des **fleurs** ou des **fruits** : si ce n'est jamais le cas, on regarde le **dessous des feuilles**. Chez la fougère, on trouve de petits amas brunâtres alignés, les **sores**, qui renferment les sporanges. Chez les mousses, de petites capsules sur une fine tige contiennent des spores.",
+              "Ces observations se font à la **loupe**. On compare avec une plante à fleurs, comme le haricot, qui possède fleurs, fruits et graines. Ce qui distingue les deux groupes n'est pas la taille ni la couleur, mais le **mode de reproduction** : spores d'un côté, graines de l'autre."
+            ],
+            "attention": "Méthode et pièges fréquents : les petits points bruns sous les feuilles d'une fougère ne sont pas une maladie ni des insectes : ce sont des sporanges, c'est-à-dire des organes de reproduction. Ne confonds pas spore (une cellule minuscule sans réserves) et graine (une plantule avec des réserves et une enveloppe). Enfin, une algue n'est pas une mousse : elle vit dans l'eau."
+          }
+        ],
+        "schema_ids": [
+          "5e-svt-08-spores"
+        ]
+      },
+      {
+        "titre": "La reproduction par les spores",
+        "introduction": [
+          "Si l'on secoue une feuille de fougère mûre au-dessus d'une feuille de papier blanc, une fine poussière brune se dépose. Cette poussière contient des milliers de spores, capables de donner de nouvelles fougères."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Du sporange à la nouvelle plante",
+            "contenu": [
+              "Sous les feuilles des fougères, on observe de petits amas bruns appelés **sporanges**. À maturité, ils s'ouvrent et libèrent des milliers de **spores**, poussières microscopiques. Transportées par le **vent** ou par l'**eau**, celles qui tombent sur un sol **humide** et **ombragé** germent. Chaque spore donne une toute petite plante verte en forme de cœur, le **prothalle**, sur lequel a lieu une fécondation qui nécessite de l'eau.",
+              "De cette fécondation naît une **jeune fougère** qui grandit et finit par produire à son tour des sporanges. Le cycle est complet : spore, prothalle, jeune fougère, fougère adulte, sporanges, spores. Chez les mousses, le principe est le même : une capsule s'ouvre et libère des spores qui germent sur un sol humide."
+            ],
+            "tableau": {
+              "titre": "Spore et graine",
+              "headers": [
+                "Critère",
+                "Spore",
+                "Graine"
+              ],
+              "rows": [
+                [
+                  "Taille",
+                  "Microscopique",
+                  "Visible à l’œil nu"
+                ],
+                [
+                  "Contenu",
+                  "Une cellule sans réserves",
+                  "Plantule et réserves"
+                ],
+                [
+                  "Formée par",
+                  "Sporanges",
+                  "Ovule fécondé de la fleur"
+                ],
+                [
+                  "Exemples",
+                  "Fougère, mousse",
+                  "Haricot, mil, arachide"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Un grand nombre de spores",
+            "contenu": [
+              "Une fougère produit des **millions de spores**, car la plupart n'ont aucune chance de germer : elles tombent sur un sol sec, sous une trop forte chaleur ou loin de l'eau. Comme les spores n'ont pas de réserves, elles ne peuvent survivre que dans un milieu qui leur fournit immédiatement de l'**humidité**.",
+              "On observe l'effet de la **production massive** : après une saison des pluies, des pelouses entières se couvrent de mousse et de fougères en quelques semaines. À l'inverse, en saison sèche, la mousse jaunit et semble morte, mais ses spores restent en attente jusqu'aux prochaines pluies. Les plantes sans fleurs dépendent donc du **climat** et de l'**eau** pour leur reproduction."
+            ],
+            "methode": {
+              "titre": "Décrire le cycle d’une fougère",
+              "etapes": [
+                "Observer les sporanges sous les feuilles.",
+                "Dire que les spores sont libérées et dispersées.",
+                "Dire que, sur un sol humide, elles germent en prothalle.",
+                "Conclure : une jeune fougère naît après fécondation."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "La multiplication végétative",
+        "introduction": [
+          "Un cultivateur de Kolda coupe une tige de manioc en tronçons de vingt centimètres et les enfonce en terre. Quelques semaines plus tard, de nouvelles pousses sortent de chaque morceau. Il n'a pas semé de graines : il a utilisé la multiplication végétative."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Définition et exemples",
+            "contenu": [
+              "La **multiplication végétative** est la formation d'une nouvelle plante **à partir d'un fragment** d'une plante mère : un morceau de tige, de racine, de feuille ou un organe de réserve, sans fleur ni graine. Elle est très répandue chez les plantes cultivées. Le **bouturage** consiste à planter un tronçon de tige dans la terre humide : des racines et des bourgeons apparaissent, comme pour le **manioc** et la **canne à sucre**.",
+              "Les **tubercules** sont des organes de réserve capables de donner de nouvelles plantes : l'**igname**, la **patate douce** et la **pomme de terre** se plantent à partir d'un morceau de tubercule portant un bourgeon, appelé « œil ». Le bananier se multiplie par des **rejets** qui poussent à la base du pied mère. Le **marcottage** consiste à coucher une tige et à la faire s'enraciner avant de la séparer."
+            ],
+            "tableau": {
+              "titre": "Procédés de multiplication végétative",
+              "headers": [
+                "Procédé",
+                "Organe utilisé",
+                "Exemples"
+              ],
+              "rows": [
+                [
+                  "Bouturage",
+                  "Tronçon de tige",
+                  "Manioc, canne à sucre"
+                ],
+                [
+                  "Plantation de tubercule",
+                  "Morceau avec un bourgeon",
+                  "Igname, patate douce, pomme de terre"
+                ],
+                [
+                  "Rejet",
+                  "Pousse à la base du pied mère",
+                  "Bananier"
+                ],
+                [
+                  "Marcottage",
+                  "Tige couchée qui s’enracine",
+                  "Certaines plantes ornementales"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "3.2",
+            "titre": "Avantages et limites",
+            "contenu": [
+              "La multiplication végétative est **rapide** et donne des plantes **identiques** à la plante mère : le cultivateur garde la variété qu'il aime (par exemple, un manguier dont les fruits sont très sucrés). Elle ne dépend pas de la pollinisation. Elle est **économique**, car un seul pied peut donner de nombreuses boutures.",
+              "Mais elle a des **limites** : toutes les plantes d'un champ de manioc sont **identiques**, donc une maladie qui attaque l'une peut les atteindre toutes. La reproduction par **graines**, qui mélange les caractères des deux parents, produit au contraire des plantes variées, plus aptes à s'adapter. L'agriculteur choisit selon ses besoins, parfois en combinant les deux procédés."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Choisir une méthode",
+                "enonce": "Un agriculteur de Casamance veut planter un champ de manioc avec la variété qu'il connaît bien. Doit-il semer des graines ou utiliser des boutures ? Justifie.",
+                "etapes": [
+                  "Le bouturage donne des plantes identiques à la plante mère.",
+                  "Il conserve donc la variété voulue et donne des récoltes plus rapides."
+                ],
+                "conclusion": "Il utilise des boutures de tige, mais il surveille les maladies car toutes les plantes sont identiques."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Avec ou sans fleurs ?",
+        "enonce": "Classe ces plantes en « avec fleurs » ou « sans fleurs » : fougère, hibiscus, mousse, manguier, algue verte, niébé.",
+        "corrige_etapes": [
+          "Sans fleurs : la fougère, la mousse et l'algue verte, qui se reproduisent par spores ou par fragments.",
+          "Avec fleurs : l'hibiscus, le manguier et le niébé, qui forment des fruits et des graines après la fécondation."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Organes de reproduction",
+        "enonce": "Associe : a) sporange ; b) spore ; c) tubercule ; d) bouture.",
+        "corrige_etapes": [
+          "a) Sporange : organe sous les feuilles de fougère qui contient les spores.",
+          "b) Spore : cellule microscopique libérée par le sporange.",
+          "c) Tubercule : organe de réserve utilisable pour planter (igname).",
+          "d) Bouture : fragment de tige planté pour donner une nouvelle plante (manioc)."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Spores ou multiplication",
+        "enonce": "Dis si la reproduction se fait par spores ou par multiplication végétative : a) la mousse sur un mur ; b) l'igname plantée par morceaux ; c) la fougère dans un bas-fond ; d) le manioc planté en tronçons.",
+        "corrige_etapes": [
+          "a) Spores : la mousse libère des spores.",
+          "b) Multiplication végétative : on plante un morceau de tubercule.",
+          "c) Spores : la fougère possède des sporanges.",
+          "d) Multiplication végétative : on plante des boutures de tige."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Une pelouse de mousse",
+        "enonce": "Après la saison des pluies, un mur du collège est couvert de mousse. En saison sèche, la mousse jaunit. Explique les deux observations.",
+        "corrige_etapes": [
+          "En saison des pluies, l'humidité permet aux spores de germer et aux mousses de se développer.",
+          "En saison sèche, le manque d'eau fait jaunir la mousse, mais les spores restent en attente.",
+          "Quand la pluie revient, elles germent à nouveau : les mousses dépendent de l'eau."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Avantages du bouturage",
+        "enonce": "Donne deux avantages et une limite du bouturage pour un agriculteur.",
+        "corrige_etapes": [
+          "Avantage 1 : c'est rapide et économique, car un seul pied donne beaucoup de boutures.",
+          "Avantage 2 : les nouvelles plantes sont identiques à la plante mère, donc la variété appréciée est conservée.",
+          "Limite : toutes les plantes étant identiques, une maladie peut les atteindre toutes."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Comparer deux modes de reproduction",
+        "enonce": "Sujet : compare la reproduction de la fougère et celle du haricot (organes, cellules ou structures de dispersion, conditions de germination). Cite ensuite un exemple de plante qui se multiplie par bouture au Sénégal et explique l'intérêt pour le cultivateur.",
+        "corrige_etapes": [
+          "La fougère n'a pas de fleurs : elle produit des spores dans des sporanges, dispersées par le vent ou l'eau, qui germent sur un sol humide.",
+          "Le haricot a des fleurs : la pollinisation puis la fécondation donnent une graine contenant une plantule et des réserves, qui germe avec de l'eau, de l'air et une température convenable.",
+          "Le manioc se multiplie par bouture de tige : c'est rapide, économique et les plantes sont identiques à la plante mère, ce qui conserve la variété choisie."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Les fougères produisent :",
+        "options": [
+          "Des spores",
+          "Des fleurs",
+          "Des fruits",
+          "Des graines"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elles n’ont ni fleurs, ni fruits, ni graines."
+      },
+      {
+        "question": "Les spores sont libérées par :",
+        "options": [
+          "Les sporanges",
+          "Les pétales",
+          "Les racines",
+          "Les graines"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les sporanges se trouvent sous les feuilles."
+      },
+      {
+        "question": "Les spores germent sur :",
+        "options": [
+          "Un sol humide",
+          "Un sol sec",
+          "Du sable brûlant",
+          "Un toit"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il leur faut de l’eau."
+      },
+      {
+        "question": "La spore est :",
+        "options": [
+          "Une cellule microscopique sans réserves",
+          "Un fruit",
+          "Une fleur",
+          "Un tubercule"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle ne contient pas de plantule."
+      },
+      {
+        "question": "La mousse vit surtout :",
+        "options": [
+          "Dans les endroits humides",
+          "Dans le désert",
+          "Dans le ciel",
+          "Sous le sable"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’eau est nécessaire à sa reproduction."
+      },
+      {
+        "question": "La multiplication végétative se fait à partir :",
+        "options": [
+          "D’un fragment de plante",
+          "D’une fleur seulement",
+          "D’un oiseau",
+          "D’un caillou"
+        ],
+        "correctIndex": 0,
+        "explanation": "Tige, racine, tubercule ou rejet."
+      },
+      {
+        "question": "Le bouturage du manioc consiste à planter :",
+        "options": [
+          "Un tronçon de tige",
+          "Une graine",
+          "Une spore",
+          "Une fleur"
+        ],
+        "correctIndex": 0,
+        "explanation": "Des racines et bourgeons apparaissent."
+      },
+      {
+        "question": "Les plantes issues d'un bouturage sont :",
+        "options": [
+          "Identiques à la plante mère",
+          "Totalement différentes",
+          "Toujours stériles",
+          "Sans racines"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elles ont les mêmes caractères."
+      },
+      {
+        "question": "L'igname se multiplie par :",
+        "options": [
+          "Un morceau de tubercule",
+          "Une spore",
+          "Un pétale",
+          "Une fougère"
+        ],
+        "correctIndex": 0,
+        "explanation": "On plante un morceau avec un bourgeon."
+      },
+      {
+        "question": "Un inconvénient de la multiplication végétative est :",
+        "options": [
+          "Une maladie peut atteindre toutes les plantes",
+          "Elle est trop lente",
+          "Elle exige des abeilles",
+          "Elle donne des fleurs rouges"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les plantes sont identiques, donc fragiles ensemble."
+      },
+      {
+        "question": "Les algues vivent :",
+        "options": [
+          "Dans l’eau",
+          "Dans le désert",
+          "Dans les nids",
+          "Dans l’air sec"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elles n’ont pas de vraies racines."
+      }
+    ],
+    "fiche_memo": [
+      "Fougères, mousses et algues n'ont ni fleurs, ni fruits, ni graines.",
+      "Les fougères portent des sporanges sous les feuilles : ils libèrent des spores.",
+      "Les spores germent sur un sol humide : elles ont besoin d'eau.",
+      "Multiplication végétative : bouture, tubercule, rejet, marcotte.",
+      "Elle est rapide et donne des plantes identiques à la plante mère.",
+      "La reproduction par graines mélange les caractères et crée de la variété."
+    ],
+    "lexique": [
+      {
+        "terme": "Spore",
+        "definition": "Cellule microscopique qui permet la reproduction de certaines plantes sans fleurs."
+      },
+      {
+        "terme": "Sporange",
+        "definition": "Organe qui contient les spores."
+      },
+      {
+        "terme": "Fronde",
+        "definition": "Feuille de fougère."
+      },
+      {
+        "terme": "Multiplication végétative",
+        "definition": "Formation d’une nouvelle plante à partir d’un fragment de plante mère."
+      },
+      {
+        "terme": "Bouturage",
+        "definition": "Plantation d’un fragment de tige pour obtenir une nouvelle plante."
+      },
+      {
+        "terme": "Tubercule",
+        "definition": "Organe de réserve renflé, comme l’igname ou la pomme de terre."
+      },
+      {
+        "terme": "Rejet",
+        "definition": "Pousse qui apparaît à la base d’un pied mère."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Que produit une fougère à la place des graines ?",
+        "back": "Des spores, libérées par les sporanges."
+      },
+      {
+        "tag": "Cause et effet",
+        "front": "Pourquoi les mousses aiment-elles l'humidité ?",
+        "back": "Parce que leurs spores ont besoin d'eau pour germer."
+      },
+      {
+        "tag": "Comparaison",
+        "front": "Spore ou graine ?",
+        "back": "La spore est une cellule sans réserves ; la graine contient une plantule et des réserves."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu'est-ce que la multiplication végétative ?",
+        "back": "Une nouvelle plante formée à partir d'un fragment de plante mère."
+      },
+      {
+        "tag": "Exemple",
+        "front": "Un exemple de bouturage ?",
+        "back": "Le manioc : on plante un tronçon de tige."
+      },
+      {
+        "tag": "Limite",
+        "front": "Un risque de la multiplication végétative ?",
+        "back": "Les plantes sont identiques : une maladie peut toutes les atteindre."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 3 : La reproduction des êtres vivants",
+    "resume_court": "Reconnaître des plantes sans fleurs (fougères, mousses, algues), expliquer le rôle des spores dans leur reproduction, distinguer reproduction sexuée et multiplication végétative (bouturage, tubercules, rejets) et en comprendre l’intérêt agricole.",
+    "schemas": [
+      {
+        "id": "5e-svt-08-spores",
+        "titre": "Spores et multiplication végétative",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Reproduction par spores chez la fougère et multiplication végétative par bouturage\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Sans fleurs ni graines : spores et multiplication végétative</text>\n  <rect x=\"20\" y=\"42\" width=\"150\" height=\"80\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"95\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Fougère adulte</text><text x=\"95\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">sporanges sous</text><text x=\"95\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">les feuilles</text>\n  <line x1=\"170\" y1=\"82\" x2=\"201\" y2=\"82\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"201,74 215,82 201,90\" fill=\"#0F172A\"/>\n  <rect x=\"215\" y=\"42\" width=\"150\" height=\"80\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"290\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Spores libérées</text><text x=\"290\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">poussières</text><text x=\"290\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">microscopiques</text>\n  <line x1=\"365\" y1=\"82\" x2=\"396\" y2=\"82\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"396,74 410,82 396,90\" fill=\"#0F172A\"/>\n  <rect x=\"410\" y=\"42\" width=\"140\" height=\"80\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"480\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Sol humide</text><text x=\"480\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">la spore germe</text>\n  <line x1=\"550\" y1=\"82\" x2=\"581\" y2=\"82\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"581,74 595,82 581,90\" fill=\"#0F172A\"/>\n  <rect x=\"595\" y=\"42\" width=\"105\" height=\"80\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"647\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Jeune</text><text x=\"647\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">fougère</text>\n  <text x=\"360\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Multiplication végétative : un fragment suffit</text>\n  <rect x=\"20\" y=\"172\" width=\"215\" height=\"126\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"127\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Bouture</text><text x=\"127\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">tronçon de tige</text><text x=\"127\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">manioc, canne</text><text x=\"127\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">à sucre</text>\n  <rect x=\"252\" y=\"172\" width=\"215\" height=\"126\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"359\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Tubercule</text><text x=\"359\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">igname, pomme</text><text x=\"359\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">de terre, patate</text><text x=\"359\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">douce</text>\n  <rect x=\"484\" y=\"172\" width=\"216\" height=\"126\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"592\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Marcotte, rejet</text><text x=\"592\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">tige couchée</text><text x=\"592\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">qui s'enracine</text><text x=\"592\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">bananier, rejets</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Cycle de la fougère : sporanges, spores, germination sur sol humide, jeune fougère."
+          },
+          {
+            "num": 2,
+            "label": "Multiplication végétative : bouture, tubercule, rejet."
+          },
+          {
+            "num": 3,
+            "label": "Ces plantes ne produisent ni fleurs ni graines."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-svt-09-les-sols",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "svt",
+    "numero_chapitre": 9,
+    "titre_chapitre": "Les sols",
+    "duree_heures": 7,
+    "objectifs_pedagogiques": [
+      "Identifier les constituants d’un sol par décantation dans l’eau et par observation.",
+      "Lire et légender un profil de sol.",
+      "Comparer la perméabilité et la capacité de rétention en eau d’un sol sableux et d’un sol argileux.",
+      "Comprendre le rôle des êtres vivants du sol dans la formation de l’humus."
+    ],
+    "prerequis": [
+      "Les plantes ont besoin d’eau et de sels minéraux.",
+      "Savoir lire un résultat d’expérience.",
+      "Les êtres vivants du sol : vers, termites, insectes."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Le sol est :",
+        "options": [
+          "la couche superficielle meuble qui porte les plantes",
+          "une roche très dure",
+          "un liquide",
+          "un gaz"
+        ],
+        "correctIndex": 0,
+        "explanation": "C'est la couche meuble de la surface de la Terre."
+      },
+      {
+        "question": "L'humus provient :",
+        "options": [
+          "de la décomposition des débris végétaux et animaux",
+          "du sable",
+          "du ciment",
+          "de la mer"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il est formé par la décomposition des débris organiques."
+      },
+      {
+        "question": "Un sol sableux laisse passer l'eau :",
+        "options": [
+          "rapidement",
+          "très lentement",
+          "jamais",
+          "seulement en hiver"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les grains de sable laissent de grands espaces."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les constituants du sol",
+        "introduction": [
+          "Dans les Niayes, les maraîchers cultivent des légumes dans un sol sombre et frais, alors que, à quelques kilomètres, les dunes de sable restent pauvres. À Kaolack, le sol rouge de certaines terres ne ressemble pas non plus au sol gris des bas-fonds. Que contient donc un sol pour être si différent d'un endroit à l'autre ?"
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Mettre en évidence les constituants",
+            "contenu": [
+              "Le **sol** est la **couche superficielle meuble** de la Terre qui porte la végétation. Pour connaître ses constituants, on prélève un échantillon de terre, on le met dans un **bocal d'eau**, on agite et on laisse **décanter**. Les éléments se classent de **bas en haut** : **graviers et sables** au fond, **limons** et **argiles** au-dessus (l'eau reste trouble), puis les **débris organiques**, ou **humus**, qui flottent.",
+              "Un sol contient aussi de l'**eau** et de l'**air**, présents dans les **pores**, c'est-à-dire les espaces entre les grains. Si l'on chauffe un échantillon de terre dans un tube, de la buée apparaît (l'eau) puis une odeur de brûlé (l'humus). Un sol contient enfin de nombreux **êtres vivants**, visibles (vers, fourmis) ou microscopiques (bactéries, champignons)."
+            ],
+            "tableau": {
+              "titre": "Constituants d’un sol",
+              "headers": [
+                "Constituant",
+                "Nature",
+                "Rôle"
+              ],
+              "rows": [
+                [
+                  "Sable et gravier",
+                  "Particules minérales grossières",
+                  "Laissent passer l’eau et l’air"
+                ],
+                [
+                  "Argile et limon",
+                  "Particules minérales très fines",
+                  "Retiennent l’eau et les sels minéraux"
+                ],
+                [
+                  "Humus",
+                  "Matière organique décomposée",
+                  "Nourrit les plantes, retient l’eau"
+                ],
+                [
+                  "Eau, air, êtres vivants",
+                  "Dans les pores du sol",
+                  "Respiration des racines et activité biologique"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Le profil d’un sol",
+            "contenu": [
+              "Quand on creuse une tranchée, on voit que le sol est organisé en **couches superposées** appelées **horizons**. L'**horizon superficiel**, sombre, riche en humus et en racines, est le plus fertile. L'**horizon intermédiaire**, plus clair, contient surtout du sable, de l'argile et des sels minéraux. L'**horizon profond** est formé de cailloux et de roche **altérée**. Tout en bas se trouve la **roche mère**, saine et dure.",
+              "L'ensemble de ces horizons forme le **profil du sol**. Son épaisseur varie : quelques dizaines de centimètres sur les dunes, plusieurs mètres dans certaines vallées. Les **racines** puisent l'eau et les sels minéraux dans les horizons supérieurs. On dessine un profil de sol en traçant des bandes horizontales, que l'on colorie et légende de haut en bas."
+            ],
+            "attention": "Méthode et pièges fréquents : dans un bocal de décantation, l'ordre dépend de la taille et de la densité des particules, pas de la couleur. Le sable tombe le premier, l'argile reste en suspension plus longtemps, et l'humus flotte. Ne confonds pas sol (couche meuble qui porte les plantes) et roche mère (roche dure en dessous), ni humus (matière organique) et argile (matière minérale)."
+          }
+        ],
+        "schema_ids": [
+          "5e-svt-09-sol"
+        ]
+      },
+      {
+        "titre": "Propriétés des sols : sableux, argileux, humifère",
+        "introduction": [
+          "Après une forte pluie à Dakar, l'eau disparaît vite dans les sables de Yoff, mais stagne longtemps sur les sols argileux de certains bas-fonds. Cette différence de comportement vient de la taille des grains."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Perméabilité et rétention",
+            "contenu": [
+              "La **perméabilité** est la capacité d'un sol à laisser passer l'eau. Un **sol sableux**, formé de gros grains avec de grands espaces entre eux, est très perméable : l'eau s'infiltre vite et le sol sèche rapidement. Un **sol argileux**, formé de grains très fins serrés les uns contre les autres, est peu perméable : il **retient l'eau**, devient lourd et boueux et sèche difficilement.",
+              "Le sol idéal pour l'agriculture est un sol **équilibré** (sablo-argilo-humifère), qui retient assez d'eau et de sels minéraux sans devenir boueux. L'**humus** améliore tous les sols : il aère un sol argileux et retient l'eau dans un sol sableux. C'est pourquoi les agriculteurs apportent du **fumier** ou du **compost**."
+            ],
+            "tableau": {
+              "titre": "Comparer trois sols",
+              "headers": [
+                "Type de sol",
+                "Perméabilité à l’eau",
+                "Intérêt agricole"
+              ],
+              "rows": [
+                [
+                  "Sol sableux",
+                  "Très perméable : l’eau s’infiltre vite",
+                  "Facile à travailler mais sèche vite ; pauvre sans humus"
+                ],
+                [
+                  "Sol argileux",
+                  "Peu perméable : l’eau est retenue",
+                  "Garde l’humidité mais devient lourd et boueux"
+                ],
+                [
+                  "Sol équilibré",
+                  "Perméabilité moyenne",
+                  "Idéal : retient l’eau et les sels, reste aéré"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Mesurer la perméabilité",
+            "contenu": [
+              "Pour comparer deux sols, on utilise deux **entonnoirs identiques** garnis d'un morceau de coton ou de papier-filtre. On verse dans l'un du **sable** et dans l'autre de l'**argile sèche**, avec la **même masse** de terre et le **même volume d'eau**. On mesure le temps d'écoulement et le volume d'eau recueilli au bout de dix minutes.",
+              "Résultat typique : avec le sable, 80 millilitres sur 100 s'écoulent en une minute ; avec l'argile, seulement 10 millilitres sur 100 en dix minutes. On calcule la quantité **retenue** : sable, 20 millilitres ; argile, 90 millilitres. Le sable est donc très perméable et retient peu d'eau ; l'argile est peu perméable et en retient beaucoup. Un seul facteur change : la nature du sol."
+            ],
+            "methode": {
+              "titre": "Comparer deux sols",
+              "etapes": [
+                "Garder identiques la masse de sol et le volume d’eau.",
+                "Mesurer le volume d’eau recueilli et le temps.",
+                "Calculer l’eau retenue : eau versée moins eau recueillie.",
+                "Conclure sur la perméabilité et la rétention."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Le sol, un milieu vivant",
+        "introduction": [
+          "Si l'on soulève une planche laissée quelque temps dans un jardin de Thiès, on découvre des vers, des fourmis, des cloportes et des termites. Ces animaux, souvent ignorés, entretiennent la fertilité du sol."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Les décomposeurs et la formation de l’humus",
+            "contenu": [
+              "Les **vers de terre**, les **fourmis**, les **termites**, les **champignons** et les **bactéries** vivent dans le sol. Ils se nourrissent des **feuilles mortes** et des débris tombés au sol, appelés **litière**, et les **décomposent**. Cette transformation donne l'**humus**, puis, en fin de décomposition, des **sels minéraux** que les racines peuvent absorber.",
+              "Ces êtres vivants **aèrent** aussi le sol : les galeries des vers et des termites laissent passer l'air et l'eau jusqu'aux racines et **mélangent** les couches. Sans eux, la litière s'accumulerait et les plantes manqueraient de sels minéraux. On dit que ces organismes sont les **décomposeurs** de la chaîne alimentaire."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Un cycle de la matière",
+            "contenu": [
+              "Les plantes **prélèvent** les sels minéraux du sol pour fabriquer leur matière. Elles perdent des feuilles, qui retombent au sol. Les décomposeurs les transforment en humus puis en sels minéraux, que les plantes réabsorberont : la matière **circule** en cycle. Le sol est donc un **milieu vivant**, pas un simple support inerte.",
+              "Ce cycle peut être **perturbé** : le brûlage des herbes détruit la litière et les décomposeurs ; l'usage excessif de pesticides les tue ; le piétinement tasse le sol. Pour protéger le sol, on évite de le laisser nu, on apporte du compost et on laisse les feuilles se décomposer sur place."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Lire une expérience de décantation",
+                "enonce": "On agite 100 grammes de terre de jardin dans un bocal d'eau. Après une heure : sable au fond (45 grammes), limon et argile au-dessus (40 grammes), débris végétaux à la surface (10 grammes). Le reste est de l'eau et des gaz. Que conclure sur ce sol ?",
+                "etapes": [
+                  "Sable : 45 pour cent ; limon et argile : 40 pour cent ; humus : 10 pour cent.",
+                  "Le total des solides est 45 + 40 + 10 = 95 grammes ; les 5 grammes restants correspondent à l'eau contenue dans la terre et aux particules trop fines pour être triées."
+                ],
+                "conclusion": "Le sol est un mélange équilibré, riche en humus : c'est un bon sol de jardin."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Ordre de décantation",
+        "enonce": "Dans un bocal d'eau où l'on a agité de la terre, place de bas en haut : humus, argile, sable.",
+        "corrige_etapes": [
+          "De bas en haut : sable, argile, humus.",
+          "Le sable, plus lourd, se dépose le premier ; l'argile reste longtemps en suspension ; l'humus, léger, flotte."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Sableux ou argileux ?",
+        "enonce": "Dis s'il s'agit d'un sol sableux ou argileux : a) l'eau disparaît en quelques secondes ; b) le sol devient une boue collante après la pluie ; c) le sol sèche très vite.",
+        "corrige_etapes": [
+          "a) Sableux : l'eau s'infiltre rapidement entre les grains.",
+          "b) Argileux : l'eau est retenue et le sol devient lourd.",
+          "c) Sableux : il retient peu d'eau."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Les décomposeurs",
+        "enonce": "Cite trois êtres vivants du sol et leur rôle.",
+        "corrige_etapes": [
+          "Le ver de terre : il aère le sol et mange les débris végétaux.",
+          "Le termite : il creuse des galeries et décompose le bois et les feuilles mortes.",
+          "Les bactéries et champignons : ils décomposent la litière et fabriquent des sels minéraux."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Calculer l’eau retenue",
+        "enonce": "On verse 100 millilitres d'eau sur 200 grammes de sable : 85 millilitres sont recueillis. On refait avec 200 grammes d'argile : 15 millilitres sont recueillis. Calcule l'eau retenue et conclus.",
+        "corrige_etapes": [
+          "Sable : 100 - 85 = 15 millilitres retenus.",
+          "Argile : 100 - 15 = 85 millilitres retenus.",
+          "L'argile retient beaucoup plus d'eau que le sable, qui est très perméable."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Améliorer un sol",
+        "enonce": "Un maraîcher de Pikine dispose d'un sol sableux qui sèche vite. Propose deux améliorations et justifie.",
+        "corrige_etapes": [
+          "Apporter du compost ou du fumier : l'humus retient l'eau et les sels minéraux.",
+          "Couvrir le sol de paille (paillage) : cela limite l'évaporation et protège les vers et les décomposeurs.",
+          "On peut aussi ajouter un peu d'argile pour améliorer la rétention en eau."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Étude d’un profil",
+        "enonce": "Sujet : on te présente trois sols. Sol A : très sableux, clair, sans humus. Sol B : sombre, riche en humus et en vers de terre. Sol C : argileux, boueux après la pluie. Classe-les du plus au moins fertile, justifie, puis propose une amélioration pour A et pour C.",
+        "corrige_etapes": [
+          "B est le plus fertile : l'humus nourrit les plantes et les vers aèrent le sol.",
+          "C vient ensuite : il retient l'eau et les sels minéraux mais manque d'air, car il est lourd et boueux.",
+          "A est le moins fertile : il sèche vite et ne retient ni eau ni sels minéraux.",
+          "Amélioration de A : compost et paillage. Amélioration de C : apporter du sable et de l'humus pour l'aérer et améliorer son drainage."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Le sol est :",
+        "options": [
+          "La couche superficielle meuble qui porte la végétation",
+          "Une roche dure",
+          "Un gaz",
+          "Un liquide"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est la surface meuble de la Terre."
+      },
+      {
+        "question": "Dans un bocal de décantation, ce qui flotte est :",
+        "options": [
+          "L’humus",
+          "Le sable",
+          "Le gravier",
+          "L’argile"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les débris organiques sont légers."
+      },
+      {
+        "question": "Les horizons du sol sont :",
+        "options": [
+          "Des couches superposées",
+          "Des poissons",
+          "Des roches fondues",
+          "Des nuages"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils forment le profil du sol."
+      },
+      {
+        "question": "L'argile est :",
+        "options": [
+          "Très fine et retient l’eau",
+          "Grossière et perméable",
+          "Liquide",
+          "Un gaz"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle est peu perméable."
+      },
+      {
+        "question": "Un sol sableux est :",
+        "options": [
+          "Très perméable",
+          "Imperméable",
+          "Toujours fertile",
+          "Boueux"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’eau passe vite."
+      },
+      {
+        "question": "L'humus est :",
+        "options": [
+          "De la matière organique décomposée",
+          "Du sable fin",
+          "De la roche",
+          "De l’eau salée"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il est produit par les décomposeurs."
+      },
+      {
+        "question": "La litière est formée de :",
+        "options": [
+          "Feuilles mortes et débris",
+          "Sable pur",
+          "Eau",
+          "Argile pure"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle est décomposée par les êtres vivants du sol."
+      },
+      {
+        "question": "Les vers de terre :",
+        "options": [
+          "Aèrent le sol par leurs galeries",
+          "Détruisent l’humus",
+          "Empêchent l’air de passer",
+          "Produisent du sel gemme"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils mélangent aussi les couches."
+      },
+      {
+        "question": "Le sol idéal est :",
+        "options": [
+          "Sablo-argilo-humifère",
+          "Seulement sableux",
+          "Seulement argileux",
+          "Sans humus"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il retient l’eau tout en restant aéré."
+      },
+      {
+        "question": "Le compost améliore le sol car il apporte :",
+        "options": [
+          "De l’humus",
+          "Du ciment",
+          "Du sable seul",
+          "Du sel marin"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il nourrit et structure le sol."
+      },
+      {
+        "question": "Dans l'expérience des entonnoirs, il faut garder identique :",
+        "options": [
+          "La masse de sol et le volume d’eau",
+          "La couleur du sol seulement",
+          "Rien",
+          "Le nom de l’élève"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un seul facteur change."
+      }
+    ],
+    "fiche_memo": [
+      "Le sol est la couche meuble qui porte les plantes : sable, argile, humus, eau, air et êtres vivants.",
+      "La décantation classe les constituants : sable au fond, argile au milieu, humus en surface.",
+      "Un profil de sol est formé d'horizons : humus, sable et argile, roche altérée, roche mère.",
+      "Sol sableux : très perméable. Sol argileux : retient l'eau.",
+      "Le sol idéal est sablo-argilo-humifère.",
+      "Les décomposeurs fabriquent l'humus et les sels minéraux."
+    ],
+    "lexique": [
+      {
+        "terme": "Sol",
+        "definition": "Couche superficielle meuble de la Terre qui porte la végétation."
+      },
+      {
+        "terme": "Humus",
+        "definition": "Matière organique décomposée, riche en éléments nutritifs."
+      },
+      {
+        "terme": "Argile",
+        "definition": "Particules minérales très fines qui retiennent l’eau."
+      },
+      {
+        "terme": "Perméabilité",
+        "definition": "Capacité d’un sol à laisser passer l’eau."
+      },
+      {
+        "terme": "Horizon",
+        "definition": "Couche d’un sol qui se distingue des autres par sa couleur et sa composition."
+      },
+      {
+        "terme": "Litière",
+        "definition": "Couche de feuilles mortes et de débris à la surface du sol."
+      },
+      {
+        "terme": "Décomposeur",
+        "definition": "Être vivant qui transforme les débris en humus et en sels minéraux."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Méthode",
+        "front": "Comment connaître les constituants d'un sol ?",
+        "back": "On agite de la terre dans l'eau et on la laisse décanter."
+      },
+      {
+        "tag": "Structure",
+        "front": "Que contient un profil de sol ?",
+        "back": "Humus, couche de sable et d'argile, roche altérée, roche mère."
+      },
+      {
+        "tag": "Comparaison",
+        "front": "Sableux ou argileux ?",
+        "back": "Sableux : très perméable. Argileux : retient l'eau."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu'est-ce que l'humus ?",
+        "back": "La matière organique décomposée du sol."
+      },
+      {
+        "tag": "Rôle",
+        "front": "À quoi servent les vers de terre ?",
+        "back": "Ils aèrent le sol et décomposent les débris."
+      },
+      {
+        "tag": "Amélioration",
+        "front": "Comment améliorer un sol sableux ?",
+        "back": "Compost, fumier et paillage."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 4 : Le sol et les roches",
+    "resume_court": "Identifier les constituants d’un sol par décantation et par observation, lire un profil de sol, comparer la perméabilité et la rétention en eau d’un sol sableux et d’un sol argileux, et comprendre le rôle des êtres vivants du sol dans la formation de l’humus.",
+    "schemas": [
+      {
+        "id": "5e-svt-09-sol",
+        "titre": "Profil du sol et décantation",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Profil d'un sol : humus, sable et argile, roche mère, et décantation dans un bocal d'eau\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le sol : couches et constituants</text>\n  <rect x=\"20\" y=\"40\" width=\"320\" height=\"56\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"180\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Horizon 1 : humus</text><text x=\"180\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">sombre, riche en débris et en êtres vivants</text>\n  <rect x=\"20\" y=\"100\" width=\"320\" height=\"56\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"180\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Horizon 2 : sable, argile, sels minéraux</text><text x=\"180\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">plus clair, racines profondes</text>\n  <rect x=\"20\" y=\"160\" width=\"320\" height=\"56\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"180\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Horizon 3 : roche mère altérée</text><text x=\"180\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">cailloux et blocs fissurés</text>\n  <rect x=\"20\" y=\"220\" width=\"320\" height=\"40\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"180\" y=\"245\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Roche mère saine</text>\n  <text x=\"540\" y=\"52\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Décantation dans un bocal</text>\n  <rect x=\"440\" y=\"62\" width=\"200\" height=\"190\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"442\" y=\"64\" width=\"196\" height=\"40\" fill=\"#D1FAE5\"/><text x=\"540\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">humus qui flotte</text>\n  <rect x=\"442\" y=\"104\" width=\"196\" height=\"50\" fill=\"#DBEAFE\"/><text x=\"540\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">eau trouble : argile</text>\n  <rect x=\"442\" y=\"154\" width=\"196\" height=\"50\" fill=\"#FDE8E3\"/><text x=\"540\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">limon</text>\n  <rect x=\"442\" y=\"204\" width=\"196\" height=\"46\" fill=\"#F1F5F9\"/><text x=\"540\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">sable et gravier</text>\n  <text x=\"360\" y=\"296\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Sol sableux : l'eau s'infiltre vite. Sol argileux : l'eau est retenue.</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Le profil montre l'humus, une couche de sable et d'argile, la roche altérée et la roche mère."
+          },
+          {
+            "num": 2,
+            "label": "La décantation classe les constituants : sable au fond, argile au milieu, humus en surface."
+          },
+          {
+            "num": 3,
+            "label": "Perméabilité : sable élevée, argile faible."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-svt-10-genese-evolution-sols",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "svt",
+    "numero_chapitre": 10,
+    "titre_chapitre": "La genèse et l’évolution des sols",
+    "duree_heures": 8,
+    "objectifs_pedagogiques": [
+      "Décrire les grandes étapes de formation d’un sol à partir d’une roche mère.",
+      "Identifier les causes naturelles et humaines de dégradation des sols.",
+      "Expliquer les techniques de protection et de restauration des sols au Sénégal.",
+      "Interpréter une expérience montrant le rôle de la végétation contre l’érosion."
+    ],
+    "prerequis": [
+      "Les constituants et le profil d’un sol.",
+      "Le rôle des êtres vivants du sol.",
+      "Les saisons au Sénégal : saison sèche et hivernage."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Un sol se forme à partir :",
+        "options": [
+          "d'une roche mère",
+          "d'un nuage",
+          "du sel marin",
+          "de l'air"
+        ],
+        "correctIndex": 0,
+        "explanation": "La roche mère se fragmente et donne les particules du sol."
+      },
+      {
+        "question": "Un sol nu, sans plantes, est :",
+        "options": [
+          "plus facilement emporté",
+          "mieux protégé",
+          "plus fertile",
+          "toujours humide"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sans végétation, la pluie et le vent l'emportent facilement."
+      },
+      {
+        "question": "Le reboisement sert à :",
+        "options": [
+          "fixer le sol avec les racines",
+          "détruire les arbres",
+          "polluer",
+          "creuser des carrières"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les racines retiennent la terre."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Comment naît un sol ?",
+        "introduction": [
+          "Sur une falaise rocheuse du cap Manuel, à Dakar, quelques touffes d'herbe poussent dans une fissure. Un jour, ces herbes auront créé un peu de terre. Un sol se forme ainsi, très lentement, à partir de la roche."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "L’altération de la roche mère",
+            "contenu": [
+              "Un sol se forme à partir d'une roche dure appelée **roche mère**. Sa formation, la **pédogenèse**, est **très lente** : plusieurs siècles pour quelques centimètres. La première étape est l'**altération** de la roche. L'**eau** s'infiltre dans les fissures et dissout certains minéraux, le **vent** charrie du sable qui érode la surface, les **écarts de température** entre le jour chaud et la nuit fraîche fissurent la roche, les **racines** s'enfoncent dans les cassures.",
+              "La roche se fragmente en blocs, puis en graviers, puis en grains de sable et en particules d'argile. On dit que la roche est **altérée**. Les particules obtenues, appelées **matériaux minéraux**, forment la base du sol, mais ne le rendent pas encore fertile : il leur manque la matière organique."
+            ],
+            "tableau": {
+              "titre": "Agents de l’altération",
+              "headers": [
+                "Agent",
+                "Action",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Eau",
+                  "S’infiltre et dissout certains minéraux",
+                  "Pluies de l’hivernage"
+                ],
+                [
+                  "Vent",
+                  "Emporte et frotte les grains de sable",
+                  "Harmattan en saison sèche"
+                ],
+                [
+                  "Température",
+                  "Dilatation et contraction : la roche se fissure",
+                  "Journée chaude, nuit fraîche"
+                ],
+                [
+                  "Racines",
+                  "Agrandissent les fentes",
+                  "Arbres sur la roche"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Colonisation par les êtres vivants",
+            "contenu": [
+              "Sur la roche altérée s'installent les **plantes pionnières** : lichens, mousses, puis herbes. Leurs racines fixent les particules et leurs **débris** tombent au sol. Les **décomposeurs** (bactéries, champignons, vers) les transforment en **humus**, qui forme une fine couche sombre. Plus il y a d'humus, plus les plantes sont nombreuses, plus de débris sont produits : le sol s'**enrichit** en boucle.",
+              "Peu à peu, le sol s'**épaissit** et se **structure** en **horizons** : humus en haut, sable et argile au milieu, roche altérée en dessous, roche mère à la base. D'autres plantes, puis des arbustes et des arbres, remplacent les pionnières. On observe le même phénomène sur un champ abandonné : après quelques années de jachère, l'herbe reprend et le sol redevient fertile."
+            ],
+            "attention": "Méthode et pièges fréquents : dans une question sur la formation d'un sol, respecte l'ordre des étapes : altération de la roche, installation des plantes pionnières, enrichissement en humus, formation des horizons. Ne dis pas qu'un sol se forme « en quelques années » : c'est un phénomène très lent, alors que sa destruction peut être très rapide. Distingue aussi altération (fragmentation de la roche) et décomposition (transformation des débris vivants en humus)."
+          }
+        ],
+        "schema_ids": [
+          "5e-svt-10-genese"
+        ]
+      },
+      {
+        "titre": "Dégradation et appauvrissement des sols",
+        "introduction": [
+          "À Louga, au début de l'hivernage, de violentes averses creusent des rigoles dans un champ resté nu après la saison sèche. En quelques heures, la couche la plus fertile du sol est emportée. Un sol met des siècles à se former et peut disparaître en quelques saisons."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Les érosions",
+            "contenu": [
+              "Un sol laissé **nu**, sans couverture végétale, est facilement emporté. L'**érosion hydrique** est causée par les pluies violentes : l'eau ruisselle, creuse des rigoles puis des ravines et emporte les particules fines et l'humus vers les bas-fonds, les cours d'eau et la mer. L'**érosion éolienne** est causée par le vent, notamment l'**harmattan**, un vent chaud et sec de la saison sèche qui soulève le sable et la poussière.",
+              "L'érosion emporte d'abord la couche **superficielle**, la plus riche en humus : le sol s'appauvrit, les rendements agricoles baissent et le paysage se dégrade. Le sable emporté peut ensevelir des champs, des routes et des canaux : on parle d'**ensablement**. L'**érosion côtière** menace aussi des quartiers de Saint-Louis ou de Rufisque, où la mer avance."
+            ],
+            "tableau": {
+              "titre": "Deux érosions",
+              "headers": [
+                "Type",
+                "Agent",
+                "Conséquences"
+              ],
+              "rows": [
+                [
+                  "Érosion hydrique",
+                  "Pluies violentes, ruissellement",
+                  "Rigoles, ravines, perte d’humus"
+                ],
+                [
+                  "Érosion éolienne",
+                  "Harmattan, vents secs",
+                  "Sol soufflé, dunes qui avancent"
+                ],
+                [
+                  "Érosion côtière",
+                  "Vagues, houle",
+                  "Recul du trait de côte"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Les actions humaines",
+            "contenu": [
+              "Les **feux de brousse** détruisent les herbes et la litière, brûlent l'humus et tuent les êtres vivants du sol. Le **déboisement** abusif (coupe de bois, fabrication de charbon) supprime les racines qui retiennent la terre. Le **surpâturage** (trop d'animaux sur une même zone) ronge l'herbe et tasse le sol. La **culture intensive** sans **jachère** ni fumure épuise les sels minéraux, comme dans le bassin arachidier.",
+              "Dans les zones côtières, le sel peut s'accumuler : c'est la **salinisation**. À Fatick, au Sine-Saloum, l'eau de mer remonte dans certaines terres à cause de la marée et des sécheresses : le sol devient blanc, salé, et plus aucune culture n'y pousse. La **désertification** est le stade extrême de cette dégradation : le sol perd sa capacité à porter la végétation."
+            ],
+            "methode": {
+              "titre": "Analyser une dégradation",
+              "etapes": [
+                "Décrire ce qu’on observe : sol nu, rigoles, croûte blanche.",
+                "Identifier l’agent : eau, vent, sel ou action humaine.",
+                "Expliquer le mécanisme : le sol est emporté ou appauvri.",
+                "Proposer une technique de protection adaptée."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Protéger et restaurer les sols",
+        "introduction": [
+          "Le long de la côte nord, entre Dakar et Saint-Louis, des filaos et des rôniers alignés protègent des champs de légumes contre le vent. Ailleurs, des paysans construisent de petites digues de pierres pour retenir l'eau des pluies. Ces gestes protègent le sol."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Les techniques de protection",
+            "contenu": [
+              "Pour **fixer** le sol, on plante des **haies brise-vent** et on **reboise** : les racines retiennent la terre et les feuilles ralentissent la pluie. La **Grande Muraille Verte**, projet africain, vise à créer une bande d'arbres à travers le Sahel, dont le Sénégal, pour freiner la désertification. Pour **ralentir le ruissellement**, on construit des **cordons pierreux** ou des diguettes en courbes de niveau.",
+              "Pour **enrichir** le sol, on pratique le **paillage** (couvrir de paille ou de feuilles), on apporte du **compost** ou du **fumier**, on fait la **rotation des cultures** (alterner mil, arachide, niébé) et on laisse des parcelles en **jachère**. Pour **éviter les feux**, on ouvre des pare-feux et on sensibilise les villages. Pour les sols salés, on construit de petits barrages anti-sel qui bloquent la remontée de l'eau de mer."
+            ],
+            "tableau": {
+              "titre": "Un problème, une technique",
+              "headers": [
+                "Problème",
+                "Technique",
+                "Effet"
+              ],
+              "rows": [
+                [
+                  "Vent",
+                  "Haie brise-vent, reboisement",
+                  "Sol fixé, vent ralenti"
+                ],
+                [
+                  "Ruissellement",
+                  "Cordons pierreux, diguettes",
+                  "Eau retenue, moins d’érosion"
+                ],
+                [
+                  "Sol appauvri",
+                  "Compost, fumier, jachère",
+                  "Humus et sels minéraux restitués"
+                ],
+                [
+                  "Salinisation",
+                  "Barrage anti-sel",
+                  "Remontée de l’eau salée freinée"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "3.2",
+            "titre": "Mettre en évidence le rôle de la végétation",
+            "contenu": [
+              "On peut montrer le rôle des plantes avec deux bacs inclinés remplis de la même terre. Le bac A est **nu** ; le bac B est couvert de **gazon**. On arrose les deux avec la **même quantité d'eau** au moyen d'un arrosoir et on recueille l'eau qui s'écoule en bas. L'eau du bac A est **trouble** et chargée de terre ; celle du bac B est **claire**.",
+              "Conclusion : les **racines** et les **feuilles** de la végétation retiennent le sol et freinent l'eau. Un seul facteur change, la présence de plantes. Dans les champs, on applique cette règle : ne jamais laisser un sol nu pendant l'hivernage, planter en **courbes de niveau** et garder des arbres. Protéger le sol, c'est protéger les récoltes de demain."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Choisir une technique",
+                "enonce": "Un champ de la région de Louga, sur un terrain en pente, perd sa terre à chaque forte pluie. Le propriétaire dispose de pierres ramassées dans le champ voisin. Que lui conseiller ?",
+                "etapes": [
+                  "Le problème est le ruissellement qui emporte la terre : c'est de l'érosion hydrique.",
+                  "Les pierres peuvent former des cordons suivant les courbes de niveau, qui freinent l'eau."
+                ],
+                "conclusion": "On construit des cordons pierreux en courbes de niveau et l'on y plante des herbes ou des arbustes pour fixer le sol."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Ordonner la formation d’un sol",
+        "enonce": "Range dans l'ordre : installation de plantes pionnières, altération de la roche mère, formation d'horizons, formation d'une couche d'humus.",
+        "corrige_etapes": [
+          "1. Altération de la roche mère par l'eau, le vent et la chaleur.",
+          "2. Installation de plantes pionnières.",
+          "3. Formation d'une couche d'humus.",
+          "4. Formation d'horizons distincts."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Cause ou technique",
+        "enonce": "Classe en « cause de dégradation » ou « technique de protection » : feu de brousse, paillage, surpâturage, haie brise-vent, jachère, déboisement.",
+        "corrige_etapes": [
+          "Causes de dégradation : feu de brousse, surpâturage, déboisement.",
+          "Techniques de protection : paillage, haie brise-vent, jachère."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Quel type d’érosion ?",
+        "enonce": "Dis s'il s'agit d'érosion hydrique ou éolienne : a) rigoles creusées après un orage ; b) sable soufflé par l'harmattan ; c) ravine dans un champ en pente.",
+        "corrige_etapes": [
+          "a) Érosion hydrique : c'est l'eau de pluie qui ruisselle.",
+          "b) Érosion éolienne : c'est le vent qui emporte le sable.",
+          "c) Érosion hydrique : le ruissellement creuse la pente."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Lire une expérience",
+        "enonce": "Deux bacs inclinés, A nu et B couvert de gazon, reçoivent 2 litres d'eau chacun. L'eau recueillie est trouble dans A et claire dans B. Conclus et dis pourquoi les deux bacs doivent avoir la même terre et la même quantité d'eau.",
+        "corrige_etapes": [
+          "La végétation retient la terre : l'eau qui coule sur B ne transporte presque pas de particules.",
+          "Les bacs doivent être identiques sauf pour un facteur, la présence de gazon.",
+          "Sinon on ne pourrait pas attribuer la différence au gazon : elle pourrait venir d'une autre cause."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Sine-Saloum",
+        "enonce": "Dans un village du Sine-Saloum, une terre autrefois cultivée est devenue blanche et salée. Explique la cause et propose deux mesures.",
+        "corrige_etapes": [
+          "Cause : la salinisation, c'est-à-dire l'accumulation de sel apportée par la remontée de l'eau de mer et l'évaporation.",
+          "Mesure 1 : construire des barrages anti-sel qui bloquent l'eau de mer.",
+          "Mesure 2 : replanter des palétuviers sur les rives et cultiver des plantes tolérantes au sel pour stabiliser le sol."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Plan de sauvetage",
+        "enonce": "Sujet : un village du bassin arachidier cultive de l'arachide chaque année sur les mêmes parcelles. Les rendements baissent, des rigoles apparaissent après les pluies et le vent soulève de la poussière. Explique ces trois observations puis propose un plan de protection en quatre actions.",
+        "corrige_etapes": [
+          "Les rendements baissent car la culture intensive sans jachère ni fumure épuise les sels minéraux et l'humus.",
+          "Les rigoles viennent de l'érosion hydrique : le sol nu est emporté par le ruissellement. La poussière vient de l'érosion éolienne.",
+          "Plan : 1. alterner les cultures (rotation avec mil et niébé) ; 2. apporter du fumier ou du compost ; 3. planter des haies brise-vent et des arbres ; 4. construire des cordons pierreux et laisser des parcelles en jachère."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "La roche dure à l'origine d'un sol s'appelle :",
+        "options": [
+          "La roche mère",
+          "Le sable",
+          "L’humus",
+          "La litière"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle est altérée puis transformée en particules."
+      },
+      {
+        "question": "La formation d'un sol est :",
+        "options": [
+          "Très lente",
+          "Instantanée",
+          "Impossible",
+          "Réalisée en un jour"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle demande plusieurs siècles."
+      },
+      {
+        "question": "Les plantes pionnières :",
+        "options": [
+          "S’installent les premières sur la roche altérée",
+          "Détruisent le sol",
+          "Poussent dans la mer",
+          "Produisent le sel"
+        ],
+        "correctIndex": 0,
+        "explanation": "Lichens, mousses et herbes les premières."
+      },
+      {
+        "question": "L'érosion hydrique est causée par :",
+        "options": [
+          "L’eau de pluie qui ruisselle",
+          "Le vent",
+          "Le sel",
+          "Le feu"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le ruissellement emporte les particules."
+      },
+      {
+        "question": "L'harmattan provoque surtout :",
+        "options": [
+          "L’érosion éolienne",
+          "L’érosion marine",
+          "Le paludisme",
+          "La pluie"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est un vent sec qui soulève le sable."
+      },
+      {
+        "question": "Les feux de brousse :",
+        "options": [
+          "Détruisent l’humus et les êtres vivants du sol",
+          "Fabriquent de l’humus",
+          "Protègent le sol",
+          "Arrosent les cultures"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils appauvrissent le sol."
+      },
+      {
+        "question": "La salinisation est :",
+        "options": [
+          "Une accumulation de sel dans le sol",
+          "Un excès d’eau douce",
+          "Une plante",
+          "Un animal"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle rend le sol stérile."
+      },
+      {
+        "question": "Le paillage consiste à :",
+        "options": [
+          "Couvrir le sol de paille ou de feuilles",
+          "Brûler les herbes",
+          "Creuser des puits",
+          "Arracher les arbres"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il limite l’évaporation et protège le sol."
+      },
+      {
+        "question": "La jachère est :",
+        "options": [
+          "Une période de repos du sol",
+          "Une maladie",
+          "Un outil",
+          "Une graine"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le sol retrouve sa fertilité."
+      },
+      {
+        "question": "Les haies brise-vent servent à :",
+        "options": [
+          "Ralentir le vent et fixer le sol",
+          "Augmenter l’érosion",
+          "Faire du bruit",
+          "Salir l’air"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les arbres protègent les cultures."
+      },
+      {
+        "question": "La Grande Muraille Verte vise à :",
+        "options": [
+          "Freiner la désertification du Sahel",
+          "Construire une route",
+          "Pêcher en mer",
+          "Extraire du sable"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est une bande d’arbres traversant le Sahel."
+      }
+    ],
+    "fiche_memo": [
+      "Un sol se forme lentement : altération de la roche mère, plantes pionnières, humus, horizons.",
+      "Agents d'altération : eau, vent, température, racines.",
+      "Érosion hydrique (pluie) et érosion éolienne (vent).",
+      "Causes humaines : feux, déboisement, surpâturage, culture sans jachère.",
+      "Salinisation : sel qui s'accumule, par exemple au Sine-Saloum.",
+      "Protéger : reboisement, haies, paillage, compost, rotation, jachère, cordons pierreux."
+    ],
+    "lexique": [
+      {
+        "terme": "Roche mère",
+        "definition": "Roche dure à partir de laquelle se forme un sol."
+      },
+      {
+        "terme": "Pédogenèse",
+        "definition": "Ensemble des processus de formation d’un sol."
+      },
+      {
+        "terme": "Érosion",
+        "definition": "Enlèvement des particules du sol par l’eau ou le vent."
+      },
+      {
+        "terme": "Salinisation",
+        "definition": "Accumulation de sel dans un sol."
+      },
+      {
+        "terme": "Jachère",
+        "definition": "Période pendant laquelle une terre est laissée au repos."
+      },
+      {
+        "terme": "Paillage",
+        "definition": "Couverture du sol par de la paille ou des feuilles."
+      },
+      {
+        "terme": "Désertification",
+        "definition": "Perte progressive de la capacité d’un sol à porter une végétation."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Chronologie",
+        "front": "Étapes de formation d'un sol ?",
+        "back": "Altération de la roche, pionnières, humus, horizons."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu'est-ce que l'érosion hydrique ?",
+        "back": "L'enlèvement des particules du sol par l'eau qui ruisselle."
+      },
+      {
+        "tag": "Cause et effet",
+        "front": "Pourquoi ne pas laisser un sol nu ?",
+        "back": "Sans plantes, la pluie et le vent l'emportent facilement."
+      },
+      {
+        "tag": "Technique",
+        "front": "À quoi sert une haie brise-vent ?",
+        "back": "À ralentir le vent et à fixer le sol."
+      },
+      {
+        "tag": "Technique",
+        "front": "Qu'est-ce que la jachère ?",
+        "back": "Une période de repos qui redonne sa fertilité au sol."
+      },
+      {
+        "tag": "Projet",
+        "front": "Qu'est-ce que la Grande Muraille Verte ?",
+        "back": "Une bande d'arbres du Sahel pour freiner la désertification."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 4 : Le sol et les roches",
+    "resume_court": "Décrire les étapes de formation d’un sol à partir d’une roche mère, identifier les causes naturelles et humaines de dégradation (érosions, feux, déboisement, surpâturage, salinisation), et connaître les techniques de protection et de restauration utilisées au Sénégal.",
+    "schemas": [
+      {
+        "id": "5e-svt-10-genese",
+        "titre": "Naissance d’un sol et dégradation",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Formation d'un sol en trois étapes, puis causes de dégradation et techniques de protection\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Naissance, dégradation et protection d'un sol</text>\n  <rect x=\"20\" y=\"42\" width=\"200\" height=\"90\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"120\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Étape 1</text><text x=\"120\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">altération de la roche</text><text x=\"120\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">mère par l'eau, le vent</text><text x=\"120\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">et la chaleur</text>\n  <line x1=\"220\" y1=\"87\" x2=\"246\" y2=\"87\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"246,79 260,87 246,95\" fill=\"#0F172A\"/>\n  <rect x=\"260\" y=\"42\" width=\"200\" height=\"90\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Étape 2</text><text x=\"360\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">plantes pionnières,</text><text x=\"360\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">premiers débris,</text><text x=\"360\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">fine couche d'humus</text>\n  <line x1=\"460\" y1=\"87\" x2=\"486\" y2=\"87\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"486,79 500,87 486,95\" fill=\"#0F172A\"/>\n  <rect x=\"500\" y=\"42\" width=\"200\" height=\"90\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"600\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Étape 3</text><text x=\"600\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">faune du sol, eau,</text><text x=\"600\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">approfondissement,</text><text x=\"600\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">horizons distincts</text>\n  <text x=\"360\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Dégradation et protection</text>\n  <rect x=\"20\" y=\"184\" width=\"330\" height=\"118\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"185\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Causes de dégradation</text>\n  <text x=\"185\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">pluies violentes : érosion hydrique</text><text x=\"185\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">harmattan : érosion éolienne</text><text x=\"185\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">feux de brousse, déboisement</text><text x=\"185\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">surpâturage, culture sans jachère</text>\n  <rect x=\"370\" y=\"184\" width=\"330\" height=\"118\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"535\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Techniques de protection</text>\n  <text x=\"535\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">haies brise-vent, reboisement</text><text x=\"535\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">paillage, compost, fumier</text><text x=\"535\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">rotation, jachère</text><text x=\"535\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">cordons pierreux</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Trois étapes : altération de la roche, colonisation par les plantes, structuration en horizons."
+          },
+          {
+            "num": 2,
+            "label": "Causes de dégradation : pluies, vent, feux, déboisement, surpâturage."
+          },
+          {
+            "num": 3,
+            "label": "Techniques de protection : haies brise-vent, paillage, rotation, cordons pierreux."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-svt-11-origine-roches-sedimentaires",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "svt",
+    "numero_chapitre": 11,
+    "titre_chapitre": "Origine des roches sédimentaires",
+    "duree_heures": 7,
+    "objectifs_pedagogiques": [
+      "Décrire les quatre étapes de formation d’une roche sédimentaire.",
+      "Reconnaître quelques roches sédimentaires courantes (sable, grès, argile, calcaire, sel gemme).",
+      "Expliquer comment les fossiles se forment et ce qu’ils nous apprennent sur le passé.",
+      "Ordonner des couches de roches de la plus ancienne à la plus récente."
+    ],
+    "prerequis": [
+      "La notion de roche.",
+      "L’érosion des sols.",
+      "Les fleuves et leur transport de matériaux."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Le sable est :",
+        "options": [
+          "un ensemble de grains de roches",
+          "un liquide",
+          "un gaz",
+          "un métal"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le sable est formé de grains issus de roches broyées."
+      },
+      {
+        "question": "Le calcaire réagit avec :",
+        "options": [
+          "un acide comme le vinaigre",
+          "l'huile",
+          "le sucre",
+          "le sable"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le calcaire fait effervescence avec un acide."
+      },
+      {
+        "question": "Un fossile est :",
+        "options": [
+          "un reste ou une trace d'être vivant ancien",
+          "un animal vivant",
+          "une plante cultivée",
+          "un minéral artificiel"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un fossile est conservé dans une roche."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les quatre étapes de formation",
+        "introduction": [
+          "Sur la plage de Popenguine, les vagues déposent du sable. Quelques kilomètres plus loin, une falaise de la presqu'île du Cap-Vert montre des couches de roches superposées. Les unes et les autres ont la même origine : des débris accumulés puis transformés en roche."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "De la roche au sédiment",
+            "contenu": [
+              "Les **roches sédimentaires** se forment à la surface de la Terre, par **accumulation de débris** (les **sédiments**) ou par **précipitation chimique**. Le processus comporte quatre étapes. 1) **Érosion** : l'eau, le vent et les vagues arrachent des particules aux roches existantes. 2) **Transport** : les fleuves, les vents et les courants déplacent ces débris, qui s'usent et s'arrondissent. 3) **Sédimentation** : les sédiments se déposent en **couches horizontales**, les **strates**, au fond des mers, des lacs ou des vallées. 4) **Diagenèse** : sous le poids des couches supérieures, les sédiments sont **compactés** et **cimentés** en roche dure.",
+              "Le sable meuble devient ainsi du **grès**, la boue d'argile devient de l'**argilite**, les coquilles accumulées deviennent du **calcaire**. Ce processus est **très lent** : des couches de quelques centimètres représentent souvent des milliers d'années. Les **grains** les plus lourds se déposent près de la source, les plus fins plus loin, ce qui explique le **tri** des sédiments."
+            ],
+            "tableau": {
+              "titre": "Les étapes de formation",
+              "headers": [
+                "Étape",
+                "Ce qui se passe",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Érosion",
+                  "Arrachement de particules",
+                  "Falaise rongée par les vagues"
+                ],
+                [
+                  "Transport",
+                  "Déplacement des débris",
+                  "Le fleuve Sénégal charrie du sable et de l’argile"
+                ],
+                [
+                  "Sédimentation",
+                  "Dépôt en strates",
+                  "Sable déposé à l’embouchure"
+                ],
+                [
+                  "Diagenèse",
+                  "Compactage et cimentation",
+                  "Le sable devient grès"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Observer des strates",
+            "contenu": [
+              "Dans une falaise ou une carrière, on voit les roches sédimentaires **empilées** en couches. Chaque strate se distingue par sa **couleur**, la **taille** de ses grains et son **épaisseur**. Une strate indique un moment de dépôt : une grande crue a apporté du sable, une période plus calme a laissé de l'argile fine.",
+              "Le **principe de superposition** dit que, si les couches n'ont pas été déformées, la strate du **bas** est la plus **ancienne** et celle du **haut** la plus **récente**. On peut ainsi ranger des couches du passé sans connaître leur âge exact : c'est une **datation relative**. Les couches inclinées ou plissées montrent que des mouvements de la Terre sont intervenus après le dépôt."
+            ],
+            "attention": "Méthode et pièges fréquents : pour ranger des strates, lis toujours de bas en haut : le bas est le plus ancien. Ne confonds pas érosion (arrachement) et sédimentation (dépôt), ni sédiment (débris meubles) et roche sédimentaire (sédiment devenu dur). Enfin, ne dis pas que la diagenèse « fond » les sédiments : elle les compacte et les cimente, sans les faire fondre."
+          }
+        ],
+        "schema_ids": [
+          "5e-svt-11-sediments"
+        ]
+      },
+      {
+        "titre": "Exemples de roches sédimentaires",
+        "introduction": [
+          "Dans une carrière de Bargny, des ouvriers extraient du calcaire pour fabriquer du ciment. Au Lac Rose, des sauniers récoltent du sel. Ce sont toutes des roches sédimentaires, mais elles n'ont pas la même origine."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Roches détritiques, biochimiques et chimiques",
+            "contenu": [
+              "Les roches **détritiques** sont faites de **débris** d'autres roches : le **sable** (grains de quartz), le **grès** (sable cimenté), l'**argile** (particules très fines, pâte plastique quand elle est humide). Les roches **biochimiques** sont formées avec l'aide d'êtres vivants : le **calcaire** est composé de coquilles, de squelettes et de précipités de carbonate de calcium.",
+              "Les roches **chimiques** se forment par **précipitation** d'un minéral dissous dans l'eau : le **sel gemme** apparaît quand l'eau de mer s'évapore. On reconnaît le calcaire à un test simple : une goutte de **vinaigre** ou d'acide chlorhydrique dilué provoque une **effervescence** (des bulles de dioxyde de carbone). Le sel gemme est **soluble** dans l'eau et a un goût salé. Le grès est dur et raye le verre ; le sable reste meuble."
+            ],
+            "tableau": {
+              "titre": "Quelques roches sédimentaires",
+              "headers": [
+                "Roche",
+                "Origine",
+                "Test ou propriété"
+              ],
+              "rows": [
+                [
+                  "Sable, grès",
+                  "Détritique : grains de quartz",
+                  "Sable meuble ; grès dur"
+                ],
+                [
+                  "Argile",
+                  "Détritique : particules très fines",
+                  "Pâte plastique quand elle est humide"
+                ],
+                [
+                  "Calcaire",
+                  "Biochimique : coquilles, précipitation",
+                  "Effervescence avec le vinaigre"
+                ],
+                [
+                  "Sel gemme",
+                  "Chimique : évaporation d’eau salée",
+                  "Soluble dans l’eau, goût salé"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Identifier une roche",
+            "contenu": [
+              "Pour identifier une roche, on procède par **tests** successifs. On observe d'abord l'**aspect** : grains visibles ? couches ? On teste la **dureté** (raye-t-elle le verre ?), la **solubilité** (se dissout-elle dans l'eau ?) et la **réaction à l'acide**. On note les résultats dans un tableau qui sert de clé de détermination.",
+              "Exemple : une roche blanche, tendre, qui se raye à l'ongle, fait effervescence avec le vinaigre : c'est du **calcaire**. Une roche brillante qui se dissout dans l'eau et a un goût salé : c'est du **sel gemme**. Une roche formée de grains agglomérés qui rayent le verre sans réaction à l'acide : c'est du **grès**. Il ne faut **jamais goûter** une roche inconnue en dehors d'un test encadré par le professeur."
+            ],
+            "methode": {
+              "titre": "Identifier une roche sédimentaire",
+              "etapes": [
+                "Observer l’aspect : grains, couleur, couches.",
+                "Tester la dureté (verre, ongle).",
+                "Tester la réaction au vinaigre et la solubilité dans l’eau.",
+                "Comparer avec le tableau des roches et conclure."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Les fossiles dans les roches sédimentaires",
+        "introduction": [
+          "Sur une plage de Casamance, un élève ramasse une coquille incrustée dans une roche : elle semble très vieille, bien plus que les coquillages actuels. Cette trace d'un être vivant ancien a été préservée par la roche."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Comment se forme un fossile",
+            "contenu": [
+              "Un **fossile** est une **trace** ou un **reste** d'être vivant ancien (coquille, os, dent, empreinte de feuille, trace de pas) conservé dans une roche sédimentaire. Il se forme quand un organisme meurt et est **rapidement recouvert** de sédiments qui le protègent de la décomposition. Les parties **dures** (coquilles, os, dents) se conservent le mieux.",
+              "Avec le temps, la **diagenèse** transforme les sédiments en roche et l'organisme peut être remplacé par des minéraux : il devient pierre. Les fossiles se trouvent presque uniquement dans les roches **sédimentaires** : la chaleur extrême des roches volcaniques détruirait les organismes. Un fossile ne se forme que dans des conditions particulières : voilà pourquoi tout organisme ne devient pas fossile."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Ce que nous apprennent les fossiles",
+            "contenu": [
+              "Les fossiles renseignent sur les **êtres vivants du passé** (disparus ou non) et sur les **milieux** où ils vivaient. Un coquillage marin trouvé dans une roche au milieu des terres prouve que la mer a autrefois recouvert cette région. Des fossiles de plantes tropicales dans une région froide montrent un climat plus chaud dans le passé.",
+              "Ils permettent aussi de **dater** les couches : une même espèce fossile dans deux endroits distants indique que les couches ont à peu près le même âge. Au Sénégal, des coquilles fossiles se trouvent dans certaines roches calcaires autour de Rufisque et de Bargny, témoins d'une ancienne mer. Un fossile est ainsi un **document** sur l'histoire de la Terre."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Raconter un paysage ancien",
+                "enonce": "Dans une carrière de Bargny, on trouve du calcaire contenant des coquilles marines. Que peut-on dire de l'histoire du lieu ?",
+                "etapes": [
+                  "Le calcaire est une roche sédimentaire formée au fond d'une mer.",
+                  "Les coquilles marines fossiles montrent que des animaux marins vivaient là."
+                ],
+                "conclusion": "La région était autrefois recouverte par la mer ; le calcaire s'est déposé puis la mer s'est retirée."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Ordre des étapes",
+        "enonce": "Range dans l'ordre : sédimentation, érosion, diagenèse, transport.",
+        "corrige_etapes": [
+          "1. Érosion : des particules sont arrachées.",
+          "2. Transport : elles sont déplacées.",
+          "3. Sédimentation : elles se déposent en couches.",
+          "4. Diagenèse : les sédiments sont compactés et cimentés en roche."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Reconnaître une roche",
+        "enonce": "Associe chaque test à une roche : a) effervescence avec le vinaigre ; b) goût salé et soluble dans l'eau ; c) pâte plastique quand elle est humide ; d) grains cimentés qui raient le verre.",
+        "corrige_etapes": [
+          "a) Calcaire : l'effervescence est le test de la présence de carbonate de calcium.",
+          "b) Sel gemme : roche chimique soluble, formée par évaporation de l'eau salée.",
+          "c) Argile : roche détritique faite de particules très fines.",
+          "d) Grès : sable cimenté dont les grains rayent le verre, sans réaction à l'acide."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Dater des strates",
+        "enonce": "Dans une falaise, de bas en haut : calcaire, argile, sable. Dis laquelle est la plus ancienne et la plus récente.",
+        "corrige_etapes": [
+          "La plus ancienne est le calcaire, en bas.",
+          "La plus récente est le sable, en haut.",
+          "Selon le principe de superposition, les couches du bas se sont déposées en premier."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Lire une falaise",
+        "enonce": "Une falaise montre, de bas en haut : calcaire à coquilles marines, argile avec des restes de plantes, sable avec des traces de pas d'animaux. Décris l'évolution possible du milieu.",
+        "corrige_etapes": [
+          "Le calcaire à coquilles marines indique une mer, d'abord.",
+          "L'argile avec des restes de plantes indique ensuite un milieu proche d'une côte ou d'un marais.",
+          "Le sable avec des traces de pas indique un milieu émergé, sans doute une plage ou une dune : la mer s'est retirée."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Un fossile exceptionnel",
+        "enonce": "Explique pourquoi les os et les coquilles deviennent plus facilement fossiles que la peau ou les feuilles fraîches.",
+        "corrige_etapes": [
+          "Les parties dures résistent mieux à la décomposition que les parties molles.",
+          "Elles restent intactes assez longtemps pour être recouvertes par des sédiments.",
+          "Les parties molles pourrissent avant d'être enfouies, sauf conditions exceptionnelles."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Du grain à la roche",
+        "enonce": "Sujet : un fleuve du Sénégal dépose du sable à son embouchure. Explique comment ce sable pourrait devenir du grès, de l'érosion à la diagenèse. Précise ensuite deux façons de reconnaître le grès et de le distinguer du calcaire.",
+        "corrige_etapes": [
+          "Érosion : l'eau arrache des grains aux roches de l'amont. Transport : le fleuve les entraîne et les trie. Sédimentation : le sable se dépose en couches à l'embouchure.",
+          "Diagenèse : sous le poids des couches supérieures, le sable est compacté et cimenté en grès.",
+          "Reconnaissance : le grès est formé de grains visibles, dur, raye le verre et ne fait pas effervescence avec le vinaigre ; le calcaire, plus tendre, fait effervescence."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Une roche sédimentaire se forme :",
+        "options": [
+          "Par accumulation de débris ou précipitation",
+          "Par fusion de la roche",
+          "Dans un volcan uniquement",
+          "À partir du sel marin seulement"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle se forme à la surface de la Terre."
+      },
+      {
+        "question": "Les strates sont :",
+        "options": [
+          "Des couches de sédiments superposées",
+          "Des cailloux",
+          "Des fruits",
+          "Des poissons"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elles se déposent horizontalement."
+      },
+      {
+        "question": "La diagenèse consiste à :",
+        "options": [
+          "Compacter et cimenter les sédiments",
+          "Fondre les sédiments",
+          "Arracher des particules",
+          "Transporter le sable"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle transforme les sédiments en roche."
+      },
+      {
+        "question": "Dans une série de strates non déformées, la plus ancienne est :",
+        "options": [
+          "Celle du bas",
+          "Celle du haut",
+          "La plus colorée",
+          "La plus épaisse"
+        ],
+        "correctIndex": 0,
+        "explanation": "Principe de superposition."
+      },
+      {
+        "question": "Le grès est du sable :",
+        "options": [
+          "Cimenté",
+          "Fondu",
+          "Liquide",
+          "Gazeux"
+        ],
+        "correctIndex": 0,
+        "explanation": "La cimentation le rend dur."
+      },
+      {
+        "question": "Le calcaire fait effervescence avec :",
+        "options": [
+          "Le vinaigre",
+          "L’huile",
+          "Le sel",
+          "Le sable"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il dégage du dioxyde de carbone."
+      },
+      {
+        "question": "Le sel gemme se forme par :",
+        "options": [
+          "Évaporation de l’eau salée",
+          "Fusion de la roche",
+          "Érosion du sable",
+          "Compactage du calcaire"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est une roche chimique."
+      },
+      {
+        "question": "L'argile est :",
+        "options": [
+          "Faite de particules très fines et plastique quand elle est humide",
+          "Un gaz",
+          "Un minéral dur à gros grains",
+          "Soluble dans l’eau"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est une roche détritique."
+      },
+      {
+        "question": "Un fossile est :",
+        "options": [
+          "Un reste ou une trace d’être vivant ancien",
+          "Une plante vivante",
+          "Un caillou noir",
+          "Un déchet récent"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il est conservé dans une roche."
+      },
+      {
+        "question": "Les fossiles se trouvent surtout dans :",
+        "options": [
+          "Les roches sédimentaires",
+          "Les laves",
+          "Le sel de cuisine",
+          "L’eau douce"
+        ],
+        "correctIndex": 0,
+        "explanation": "La chaleur des roches volcaniques détruit les organismes."
+      },
+      {
+        "question": "Un coquillage fossile trouvé loin de la mer prouve que :",
+        "options": [
+          "La mer a autrefois recouvert la région",
+          "Un enfant l’a jeté",
+          "Le coquillage a marché",
+          "Le vent l’a créé"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le fossile indique un milieu ancien."
+      }
+    ],
+    "fiche_memo": [
+      "Roche sédimentaire : érosion, transport, sédimentation, diagenèse.",
+      "Les couches (strates) se superposent : le bas est le plus ancien.",
+      "Roches détritiques : sable, grès, argile. Biochimique : calcaire. Chimique : sel gemme.",
+      "Calcaire : effervescence avec le vinaigre.",
+      "Un fossile est un reste ou une trace d'être vivant conservé dans une roche sédimentaire.",
+      "Les fossiles renseignent sur les milieux et les climats anciens."
+    ],
+    "lexique": [
+      {
+        "terme": "Sédiment",
+        "definition": "Débris meubles transportés puis déposés par l’eau ou le vent."
+      },
+      {
+        "terme": "Strate",
+        "definition": "Couche de sédiments ou de roche sédimentaire."
+      },
+      {
+        "terme": "Diagenèse",
+        "definition": "Transformation d’un sédiment en roche par compactage et cimentation."
+      },
+      {
+        "terme": "Détritique",
+        "definition": "Se dit d’une roche formée de débris d’autres roches."
+      },
+      {
+        "terme": "Calcaire",
+        "definition": "Roche sédimentaire qui fait effervescence avec un acide."
+      },
+      {
+        "terme": "Fossile",
+        "definition": "Reste ou trace d’être vivant ancien conservé dans une roche."
+      },
+      {
+        "terme": "Datation relative",
+        "definition": "Classement des couches du plus ancien au plus récent sans donner d’âge exact."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Chronologie",
+        "front": "Quatre étapes de formation ?",
+        "back": "Érosion, transport, sédimentation, diagenèse."
+      },
+      {
+        "tag": "Principe",
+        "front": "Quelle strate est la plus ancienne ?",
+        "back": "Celle du bas, si les couches ne sont pas déformées."
+      },
+      {
+        "tag": "Test",
+        "front": "Comment reconnaître le calcaire ?",
+        "back": "Il fait effervescence avec le vinaigre."
+      },
+      {
+        "tag": "Classement",
+        "front": "Roche chimique ?",
+        "back": "Le sel gemme, formé par évaporation de l'eau salée."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu'est-ce qu'un fossile ?",
+        "back": "Un reste ou une trace d'être vivant ancien conservé dans une roche."
+      },
+      {
+        "tag": "Interprétation",
+        "front": "Que montre un fossile marin sur la terre ferme ?",
+        "back": "Que la mer a recouvert cette région autrefois."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 4 : Le sol et les roches",
+    "resume_court": "Décrire les quatre étapes de formation d’une roche sédimentaire (érosion, transport, sédimentation, diagenèse), reconnaître les roches détritiques, biochimiques et chimiques courantes, comprendre la formation des fossiles et dater relativement des couches.",
+    "schemas": [
+      {
+        "id": "5e-svt-11-sediments",
+        "titre": "Formation d’une roche sédimentaire et strates",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Les quatre étapes de formation d'une roche sédimentaire : érosion, transport, sédimentation, diagenèse\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Du sable meuble au grès : quatre étapes</text>\n  <rect x=\"20\" y=\"42\" width=\"150\" height=\"100\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"95\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1. Érosion</text><text x=\"95\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">l'eau, le vent et</text><text x=\"95\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">les vagues arrachent</text><text x=\"95\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">des particules</text>\n  <line x1=\"170\" y1=\"92\" x2=\"181\" y2=\"92\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"181,84 195,92 181,100\" fill=\"#0F172A\"/>\n  <rect x=\"195\" y=\"42\" width=\"150\" height=\"100\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"270\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">2. Transport</text><text x=\"270\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">fleuves, vents,</text><text x=\"270\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">courants marins</text><text x=\"270\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">déplacent les débris</text>\n  <line x1=\"345\" y1=\"92\" x2=\"356\" y2=\"92\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"356,84 370,92 356,100\" fill=\"#0F172A\"/>\n  <rect x=\"370\" y=\"42\" width=\"150\" height=\"100\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"445\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">3. Sédimentation</text><text x=\"445\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">dépôt en couches</text><text x=\"445\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">(strates) au fond</text><text x=\"445\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">de la mer ou du lac</text>\n  <line x1=\"520\" y1=\"92\" x2=\"531\" y2=\"92\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"531,84 545,92 531,100\" fill=\"#0F172A\"/>\n  <rect x=\"545\" y=\"42\" width=\"155\" height=\"100\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"622\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">4. Diagenèse</text><text x=\"622\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">compactage et</text><text x=\"622\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">cimentation :</text><text x=\"622\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">le sable devient grès</text>\n  <text x=\"360\" y=\"178\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Strates d'un site avec fossile</text>\n  <rect x=\"160\" y=\"190\" width=\"400\" height=\"30\" fill=\"#FDE8E3\" stroke=\"#0F172A\" stroke-width=\"1.5\"/><text x=\"360\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">strate récente : sable</text>\n  <rect x=\"160\" y=\"220\" width=\"400\" height=\"30\" fill=\"#DBEAFE\" stroke=\"#0F172A\" stroke-width=\"1.5\"/><text x=\"360\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">strate intermédiaire : argile avec coquille fossile</text>\n  <rect x=\"160\" y=\"250\" width=\"400\" height=\"30\" fill=\"#D1FAE5\" stroke=\"#0F172A\" stroke-width=\"1.5\"/><text x=\"360\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">strate ancienne : calcaire</text>\n  <text x=\"360\" y=\"308\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">La strate la plus basse est la plus ancienne, celle du haut la plus récente.</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Quatre étapes : érosion, transport, sédimentation, diagenèse."
+          },
+          {
+            "num": 2,
+            "label": "Les strates se superposent : le bas est le plus ancien."
+          },
+          {
+            "num": 3,
+            "label": "Un fossile dans une strate informe sur le milieu et l'âge de la couche."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-svt-12-importance-roches-sedimentaires",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "svt",
+    "numero_chapitre": 12,
+    "titre_chapitre": "Importance et gestion des roches sédimentaires",
+    "duree_heures": 7,
+    "objectifs_pedagogiques": [
+      "Citer les principales utilisations des roches sédimentaires dans la vie quotidienne et l’industrie sénégalaise.",
+      "Comprendre que les roches sédimentaires sont des ressources non renouvelables à l’échelle humaine.",
+      "Analyser les impacts d’une exploitation anarchique : carrières, sable marin, poussière.",
+      "Proposer des mesures pour une gestion durable et pour la préservation du littoral."
+    ],
+    "prerequis": [
+      "Origine et reconnaissance des roches sédimentaires.",
+      "La notion de ressource naturelle.",
+      "L’érosion côtière."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Le ciment est fabriqué à partir de :",
+        "options": [
+          "calcaire",
+          "sable de plage uniquement",
+          "huile",
+          "eau de mer pure"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le calcaire est la matière première du ciment."
+      },
+      {
+        "question": "Les phosphates servent à fabriquer :",
+        "options": [
+          "des engrais",
+          "du verre",
+          "des piles",
+          "de l'huile"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les phosphates sont utilisés comme engrais."
+      },
+      {
+        "question": "Une ressource non renouvelable :",
+        "options": [
+          "ne se reconstitue pas à l'échelle humaine",
+          "se renouvelle chaque jour",
+          "ne sert à rien",
+          "est infinie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle met des millions d'années à se former."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Des ressources indispensables au quotidien",
+        "introduction": [
+          "À Dakar, chaque immeuble en construction utilise du ciment, du sable et des briques. À Kaolack, le sel est un produit important. À Thiès, des engrais phosphatés sont vendus aux cultivateurs. Toutes ces matières viennent de roches sédimentaires."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les usages principaux",
+            "contenu": [
+              "Les roches sédimentaires fournissent une grande partie des **matériaux de construction** et des **matières premières industrielles**. Le **calcaire**, chauffé, donne la **chaux** ; mélangé à de l'argile et cuit, il donne le **ciment**. Au Sénégal, des cimenteries sont installées à Bargny, Rufisque et Pout. Le **sable** et le **gravier** entrent dans la composition du **béton** et du **mortier**. L'**argile** sert à fabriquer des **briques**, des **tuiles** et de la **poterie**.",
+              "Les **phosphates**, roches sédimentaires riches en phosphore, sont exploités à Taïba, dans la région de Thiès, et leur exploitation est étudiée à Matam. Transformés en **engrais**, ils augmentent les rendements des cultures. Le **sel**, récolté dans les salines du Sine-Saloum et au Lac Rose, sert à l'alimentation et à la **conservation du poisson**. Ces ressources font vivre des milliers de familles."
+            ],
+            "tableau": {
+              "titre": "Usages des roches sédimentaires",
+              "headers": [
+                "Roche sédimentaire",
+                "Principaux usages",
+                "Exemples au Sénégal"
+              ],
+              "rows": [
+                [
+                  "Calcaire",
+                  "Ciment, chaux, granulats routiers",
+                  "Cimenteries de Bargny, Rufisque, Pout"
+                ],
+                [
+                  "Phosphates",
+                  "Engrais agricoles",
+                  "Gisements de Taïba et de Matam"
+                ],
+                [
+                  "Argile",
+                  "Briques, tuiles, poterie",
+                  "Artisanat et briqueteries locales"
+                ],
+                [
+                  "Sable et gravier",
+                  "Béton, mortier",
+                  "Carrières autorisées"
+                ],
+                [
+                  "Sel",
+                  "Alimentation, conservation du poisson",
+                  "Lac Rose, salines du Sine-Saloum"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Une ressource qui ne se renouvelle pas",
+            "contenu": [
+              "Les roches sédimentaires mettent des **millions d'années** à se former. À l'échelle d'une vie humaine, elles ne se reconstituent pas : ce sont des **ressources non renouvelables**. Un gisement de phosphate exploité chaque année finit par s'épuiser, et le sable prélevé dans un lit de rivière met des siècles à revenir. À l'inverse, une énergie comme le soleil est renouvelable.",
+              "Cette particularité impose une **gestion prudente** : exploiter sans gaspiller, **économiser** les matériaux (réutiliser les gravats, recycler le verre), chercher des **substituts** (briques en terre stabilisée plutôt que béton quand c'est possible) et **planifier** l'exploitation pour qu'elle serve aussi les générations futures."
+            ],
+            "attention": "Méthode et pièges fréquents : ne dis pas qu'une roche est « infinie » parce qu'il y en a beaucoup : à l'échelle humaine, elle ne se renouvelle pas. Ne confonds pas ressource renouvelable (soleil, vent, forêt bien gérée) et non renouvelable (roches, pétrole, minerais). Pour répondre à une question sur les usages, cite toujours la roche, l'usage et un exemple du Sénégal."
+          }
+        ],
+        "schema_ids": [
+          "5e-svt-12-ressources"
+        ]
+      },
+      {
+        "titre": "Impacts de l’exploitation",
+        "introduction": [
+          "Sur certaines plages de la Petite-Côte, des camions viennent chercher du sable la nuit. Quelques années plus tard, la mer arrive au pied des maisons. Une exploitation désordonnée détruit ce qu'elle voulait utiliser."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Les risques pour l’environnement",
+            "contenu": [
+              "Le **prélèvement illégal de sable marin** fragilise les plages : le sable forme une barrière naturelle contre les vagues. Quand il disparaît, la mer **avance** et attaque les maisons, les routes et les hôtels : c'est l'**érosion côtière**. Les **carrières à ciel ouvert** défigurent le paysage, laissent des **fosses profondes** qui se remplissent d'eau pendant l'hivernage, dangereuses pour les enfants et les animaux, et libèrent de la **poussière** qui irrite les yeux et les poumons.",
+              "Les camions détériorent les pistes et font du **bruit**. Les rejets des cimenteries, s'ils ne sont pas filtrés, polluent l'air. L'extraction de phosphates produit des **déchets** et peut contaminer les eaux. Les **sols** et la **végétation** sont enlevés sur de grandes surfaces. Les populations voisines subissent ces nuisances sans toujours en profiter."
+            ],
+            "methode": {
+              "titre": "Évaluer l’impact d’une exploitation",
+              "etapes": [
+                "Nommer la ressource exploitée et son usage.",
+                "Repérer les milieux touchés : sol, eau, air, littoral.",
+                "Décrire les conséquences pour les habitants.",
+                "Proposer une mesure qui réduit l’impact."
+              ]
+            },
+            "tableau": {
+              "titre": "Impacts et conséquences",
+              "headers": [
+                "Activité",
+                "Impact",
+                "Conséquence"
+              ],
+              "rows": [
+                [
+                  "Prélèvement de sable marin",
+                  "Plage appauvrie",
+                  "Érosion côtière, maisons menacées"
+                ],
+                [
+                  "Carrière à ciel ouvert",
+                  "Fosses profondes, destruction du sol",
+                  "Risque de noyade, paysage abîmé"
+                ],
+                [
+                  "Concassage et transport",
+                  "Poussière et bruit",
+                  "Maladies respiratoires, gêne"
+                ],
+                [
+                  "Cimenterie sans filtre",
+                  "Fumées",
+                  "Pollution de l’air"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Peser avantages et inconvénients",
+            "contenu": [
+              "Une exploitation apporte des **emplois**, des **revenus** et des matériaux pour construire des logements, des routes et des écoles. Elle coûte aussi en **dégradations** : paysage détruit, risques pour la santé, perte d'espaces agricoles. Pour décider, on compare les avantages et les inconvénients à court et à long terme.",
+              "Exemple : une carrière autorisée loin des habitations, qui arrose ses pistes et remet le site en état, est acceptable. Le prélèvement de sable sur la plage, qui détruit la protection de la côte, ne l'est pas. La loi interdit d'ailleurs d'extraire du sable sur le littoral sans autorisation. La **population** a le droit de **signaler** les prélèvements illégaux aux autorités locales."
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Gérer durablement et réhabiliter",
+        "introduction": [
+          "À Rufisque, une ancienne carrière a été reboisée et transformée en espace vert. Ce type de réussite est possible quand on pense à la fin de l'exploitation dès le début."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Les règles d’une exploitation responsable",
+            "contenu": [
+              "Une gestion **responsable** commence **avant** l'exploitation : demander une **autorisation**, réaliser une **étude d'impact** qui prévoit les risques et les mesures. **Pendant** l'exploitation : travailler uniquement dans la zone **autorisée**, **arroser les pistes** pour limiter la poussière, filtrer les fumées, protéger les ouvriers (masques, casques) et **ne jamais prélever** de sable sur les plages.",
+              "**Après** l'exploitation, on **réhabilite** le site : remblaiement des fosses, remise en place de la terre végétale et **reboisement**. On peut ainsi créer un lac, un jardin, un espace de loisirs ou une zone agricole. Les **entreprises** financent cette remise en état, sous le contrôle de l'État."
+            ],
+            "tableau": {
+              "titre": "Gestion en trois temps",
+              "headers": [
+                "Moment",
+                "Action",
+                "But"
+              ],
+              "rows": [
+                [
+                  "Avant",
+                  "Autorisation et étude d’impact",
+                  "Prévoir et limiter les risques"
+                ],
+                [
+                  "Pendant",
+                  "Arrosage, filtres, interdiction du sable de plage",
+                  "Réduire poussière, fumées et érosion"
+                ],
+                [
+                  "Après",
+                  "Remblaiement et reboisement",
+                  "Rendre le site utile et sûr"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "3.2",
+            "titre": "Économiser et substituer",
+            "contenu": [
+              "On ménage les ressources en **économisant** : bâtir avec précision pour réduire les pertes, **réutiliser les gravats** pour les remblais, **recycler** le verre et les métaux. On peut aussi **remplacer** une matière par une autre : les **briques de terre comprimée** réduisent la consommation de ciment dans certains bâtiments, le **compost** peut compléter les engrais phosphatés.",
+              "Chacun joue un rôle : le citoyen qui **refuse** le sable de plage, l'ingénieur qui conçoit des bâtiments économes, l'élu qui contrôle les carrières. Gérer les roches sédimentaires, c'est s'assurer qu'il en reste pour demain tout en protégeant les paysages et la santé."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Évaluer un projet",
+                "enonce": "Une entreprise propose d'ouvrir une carrière de calcaire à deux kilomètres d'un village de la Petite-Côte. Elle promet vingt emplois. Quelles conditions poser ?",
+                "etapes": [
+                  "Avantages : emplois, ciment pour la construction.",
+                  "Risques : poussière, bruit, fosses dangereuses, camions sur les pistes."
+                ],
+                "conclusion": "On accepte sous conditions : autorisation, étude d'impact, arrosage des pistes, protection des ouvriers et reboisement du site après exploitation."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Usages",
+        "enonce": "Associe chaque roche à un usage : a) calcaire ; b) phosphate ; c) argile ; d) sel.",
+        "corrige_etapes": [
+          "a) Calcaire : fabrication du ciment et de la chaux.",
+          "b) Phosphate : fabrication d'engrais pour les cultures.",
+          "c) Argile : fabrication de briques, de tuiles et de poterie.",
+          "d) Sel : alimentation et conservation du poisson."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Renouvelable ou non ?",
+        "enonce": "Classe en ressource renouvelable ou non renouvelable : calcaire, énergie solaire, phosphate, vent, sable d'une carrière.",
+        "corrige_etapes": [
+          "Non renouvelables : le calcaire, le phosphate et le sable de carrière, qui mettent des millions d'années à se former.",
+          "Renouvelables : l'énergie solaire et le vent, qui se reconstituent constamment."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Où ne pas prélever ?",
+        "enonce": "Dis si le prélèvement de sable est acceptable dans chaque cas : a) sur une plage près de maisons ; b) dans une carrière autorisée ; c) la nuit sans permis. Justifie.",
+        "corrige_etapes": [
+          "a) Non : le sable de plage protège la côte contre les vagues.",
+          "b) Oui, si la carrière est autorisée et respecte les règles de l'étude d'impact.",
+          "c) Non : sans permis, l'exploitation est illégale et sans contrôle."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Causes et conséquences",
+        "enonce": "Un village de la Petite-Côte voit la mer avancer depuis que des camions viennent prélever du sable sur la plage. Explique le lien et propose deux actions.",
+        "corrige_etapes": [
+          "Le sable de la plage est une barrière naturelle contre les vagues : en l'enlevant, on laisse la mer avancer.",
+          "Action 1 : signaler les prélèvements illégaux aux autorités et exiger leur arrêt.",
+          "Action 2 : restaurer la plage et planter des filaos ou des palétuviers pour fixer le sable."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Réhabiliter une carrière",
+        "enonce": "Une carrière de calcaire est abandonnée près de Rufisque. Des fosses se sont remplies d'eau. Propose un plan de réhabilitation en trois étapes.",
+        "corrige_etapes": [
+          "Étape 1 : sécuriser le site (clôture, remblaiement des fosses les plus dangereuses).",
+          "Étape 2 : remettre de la terre végétale et reboiser pour fixer le sol.",
+          "Étape 3 : donner une nouvelle utilité au site, par exemple un espace vert ou un bassin d'eau pour l'agriculture."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Dossier carrière",
+        "enonce": "Sujet : une carrière de calcaire doit alimenter une cimenterie près de Bargny. Cite deux usages du ciment, deux impacts négatifs possibles, trois mesures pendant l'exploitation, deux mesures après, et explique pourquoi le calcaire est dit non renouvelable.",
+        "corrige_etapes": [
+          "Usages du ciment : construire des logements et des routes.",
+          "Impacts possibles : poussière et bruit ; fosses dangereuses et destruction du sol.",
+          "Pendant : arroser les pistes, filtrer les fumées de la cimenterie, protéger les ouvriers et travailler dans la zone autorisée.",
+          "Après : remblayer les fosses et reboiser le site.",
+          "Le calcaire met des millions d'années à se former : une fois extrait, il ne se reconstitue pas à l'échelle humaine."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Le calcaire sert à fabriquer :",
+        "options": [
+          "Le ciment",
+          "Les piles",
+          "Le verre de lunettes uniquement",
+          "L’huile"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il est chauffé pour donner chaux et ciment."
+      },
+      {
+        "question": "Les phosphates sont utilisés pour :",
+        "options": [
+          "Les engrais",
+          "Le chauffage",
+          "Les voitures",
+          "Le sel de table"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils améliorent les rendements."
+      },
+      {
+        "question": "Où exploite-t-on des phosphates au Sénégal ?",
+        "options": [
+          "À Taïba",
+          "Sur la mer",
+          "Au Djoudj",
+          "Sur un fleuve"
+        ],
+        "correctIndex": 0,
+        "explanation": "Taïba est dans la région de Thiès."
+      },
+      {
+        "question": "L'argile sert à faire :",
+        "options": [
+          "Des briques et des tuiles",
+          "Du ciment seul",
+          "De l’huile",
+          "Des piles"
+        ],
+        "correctIndex": 0,
+        "explanation": "On la cuit pour la durcir."
+      },
+      {
+        "question": "Une ressource non renouvelable :",
+        "options": [
+          "Ne se reconstitue pas à l’échelle humaine",
+          "Revient chaque jour",
+          "Est le soleil",
+          "Est le vent"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle met des millions d’années à se former."
+      },
+      {
+        "question": "Le prélèvement de sable sur les plages cause :",
+        "options": [
+          "Une érosion côtière",
+          "Plus de plage",
+          "Plus de poissons",
+          "Moins de vagues"
+        ],
+        "correctIndex": 0,
+        "explanation": "La barrière naturelle disparaît."
+      },
+      {
+        "question": "Une carrière non réhabilitée laisse :",
+        "options": [
+          "Des fosses dangereuses",
+          "Des forêts",
+          "Des ruisseaux propres",
+          "Des jardins"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elles se remplissent d’eau et sont dangereuses."
+      },
+      {
+        "question": "Arroser les pistes sert à :",
+        "options": [
+          "Limiter la poussière",
+          "Augmenter le bruit",
+          "Détruire les routes",
+          "Brûler le sable"
+        ],
+        "correctIndex": 0,
+        "explanation": "La poussière irrite les poumons."
+      },
+      {
+        "question": "La réhabilitation d'un site comprend :",
+        "options": [
+          "Remblaiement et reboisement",
+          "Plus de camions",
+          "Plus de fumées",
+          "Abandon total"
+        ],
+        "correctIndex": 0,
+        "explanation": "On rend le site sûr et utile."
+      },
+      {
+        "question": "Une étude d'impact sert à :",
+        "options": [
+          "Prévoir les risques avant l’exploitation",
+          "Détruire le site",
+          "Vendre le sable",
+          "Remplacer la loi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle fixe des mesures de protection."
+      },
+      {
+        "question": "Pour économiser les roches sédimentaires, on peut :",
+        "options": [
+          "Réutiliser les gravats et recycler le verre",
+          "Prélever plus de sable",
+          "Jeter les gravats",
+          "Fabriquer plus de ciment"
+        ],
+        "correctIndex": 0,
+        "explanation": "Réutiliser évite d’extraire de nouvelles ressources."
+      }
+    ],
+    "fiche_memo": [
+      "Calcaire : ciment et chaux. Phosphates : engrais. Argile : briques et poterie. Sable : béton. Sel : alimentation et conservation.",
+      "Les roches sédimentaires sont des ressources non renouvelables à l'échelle humaine.",
+      "Le prélèvement de sable sur les plages provoque l'érosion côtière : il est interdit.",
+      "Carrières : poussière, bruit, fosses dangereuses, sol détruit.",
+      "Gestion durable : autorisation avant, arrosage et protection pendant, remblaiement et reboisement après.",
+      "Économiser, réutiliser, recycler et substituer réduisent les prélèvements."
+    ],
+    "lexique": [
+      {
+        "terme": "Ressource non renouvelable",
+        "definition": "Ressource qui ne se reconstitue pas à l’échelle humaine."
+      },
+      {
+        "terme": "Carrière",
+        "definition": "Site d’extraction de roches à ciel ouvert."
+      },
+      {
+        "terme": "Ciment",
+        "definition": "Liant fabriqué à partir de calcaire et d’argile cuits."
+      },
+      {
+        "terme": "Phosphate",
+        "definition": "Roche riche en phosphore utilisée pour les engrais."
+      },
+      {
+        "terme": "Étude d’impact",
+        "definition": "Étude qui prévoit les effets d’un projet sur l’environnement."
+      },
+      {
+        "terme": "Réhabilitation",
+        "definition": "Remise en état d’un site après exploitation."
+      },
+      {
+        "terme": "Érosion côtière",
+        "definition": "Recul du littoral sous l’action de la mer."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Usage",
+        "front": "À quoi sert le calcaire ?",
+        "back": "À fabriquer le ciment et la chaux."
+      },
+      {
+        "tag": "Usage",
+        "front": "À quoi servent les phosphates ?",
+        "back": "À fabriquer des engrais."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu'est-ce qu'une ressource non renouvelable ?",
+        "back": "Une ressource qui ne se reconstitue pas à l'échelle humaine."
+      },
+      {
+        "tag": "Risque",
+        "front": "Pourquoi interdire le sable de plage ?",
+        "back": "Il protège la côte : sans lui, la mer avance."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Trois temps d'une gestion responsable ?",
+        "back": "Avant : autorisation et étude. Pendant : limiter les nuisances. Après : réhabiliter."
+      },
+      {
+        "tag": "Action",
+        "front": "Comment économiser les roches ?",
+        "back": "Réutiliser, recycler et remplacer par d'autres matériaux."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 4 : Le sol et les roches",
+    "resume_court": "Citer les usages des roches sédimentaires dans la vie quotidienne et l’économie du Sénégal, comprendre qu’elles sont des ressources non renouvelables à l’échelle humaine, analyser les impacts des carrières et du prélèvement de sable, et proposer une gestion durable.",
+    "schemas": [
+      {
+        "id": "5e-svt-12-ressources",
+        "titre": "Usages et gestion des roches sédimentaires",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Usages des roches sédimentaires au Sénégal et gestion durable : exploiter, limiter les impacts, réhabiliter\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Des ressources utiles qui ne se renouvellent pas</text>\n  <rect x=\"20\" y=\"42\" width=\"130\" height=\"100\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"85\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Calcaire</text><text x=\"85\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">ciment, chaux</text><text x=\"85\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Bargny, Rufisque</text><text x=\"85\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Pout</text>\n  <rect x=\"160\" y=\"42\" width=\"130\" height=\"100\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"225\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Phosphates</text><text x=\"225\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">engrais</text><text x=\"225\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Taïba, Matam</text>\n  <rect x=\"300\" y=\"42\" width=\"130\" height=\"100\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"365\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Argile</text><text x=\"365\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">briques, poterie</text><text x=\"365\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">tuiles</text>\n  <rect x=\"440\" y=\"42\" width=\"130\" height=\"100\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"505\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Sable, gravier</text><text x=\"505\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">béton, mortier</text><text x=\"505\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">carrières autorisées</text>\n  <rect x=\"580\" y=\"42\" width=\"120\" height=\"100\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"640\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Sel</text><text x=\"640\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">alimentation</text><text x=\"640\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">conservation du</text><text x=\"640\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">poisson</text>\n  <text x=\"360\" y=\"178\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Gestion durable en trois temps</text>\n  <rect x=\"20\" y=\"194\" width=\"215\" height=\"100\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"127\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Avant</text><text x=\"127\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">autorisation,</text><text x=\"127\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">étude d'impact</text>\n  <line x1=\"235\" y1=\"244\" x2=\"248\" y2=\"244\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"248,236 262,244 248,252\" fill=\"#0F172A\"/>\n  <rect x=\"262\" y=\"194\" width=\"195\" height=\"100\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Pendant</text><text x=\"360\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">arrosage des pistes,</text><text x=\"360\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">pas de sable de plage</text>\n  <line x1=\"457\" y1=\"244\" x2=\"470\" y2=\"244\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"470,236 484,244 470,252\" fill=\"#0F172A\"/>\n  <rect x=\"484\" y=\"194\" width=\"216\" height=\"100\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"592\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Après</text><text x=\"592\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">remblaiement,</text><text x=\"592\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">reboisement</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Calcaire, phosphates, argile, sable et sel sont des roches sédimentaires utiles."
+          },
+          {
+            "num": 2,
+            "label": "Ces ressources ne se renouvellent pas à l'échelle humaine."
+          },
+          {
+            "num": 3,
+            "label": "Gestion durable : avant, pendant et après l'exploitation."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "6eme-svt-01-les-composantes-de-l-environnement",
     "niveau": "6eme",
     "serie": "Tronc Commun",

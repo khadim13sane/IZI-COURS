@@ -1,0 +1,539 @@
+{
+  "id": "5eme-svt-08-reproduction-plantes-sans-fleurs",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "svt",
+  "numero_chapitre": 8,
+  "titre_chapitre": "La reproduction chez les plantes sans fleurs",
+  "duree_heures": 6,
+  "objectifs_pedagogiques": [
+    "Citer des exemples de plantes sans fleurs (fougères, mousses, algues).",
+    "Expliquer le rôle des spores dans la reproduction des fougères et des mousses.",
+    "Distinguer la reproduction par spores et la multiplication végétative.",
+    "Comparer les avantages de la reproduction par graines et de la multiplication végétative."
+  ],
+  "prerequis": [
+    "Les plantes à fleurs et leur reproduction.",
+    "Le vocabulaire : tige, racine, feuille.",
+    "Le rôle du sol humide pour les plantes."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Une fougère produit des fleurs :",
+      "options": [
+        "non, jamais",
+        "oui, toujours",
+        "oui, en hiver",
+        "seulement dans l'eau"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les fougères ne produisent ni fleurs, ni fruits, ni graines."
+    },
+    {
+      "question": "Le manioc se plante à partir :",
+      "options": [
+        "d'un morceau de tige",
+        "d'une fleur",
+        "d'un fruit",
+        "d'un caillou"
+      ],
+      "correctIndex": 0,
+      "explanation": "On plante des boutures de tige."
+    },
+    {
+      "question": "Les mousses vivent surtout :",
+      "options": [
+        "dans les endroits humides",
+        "dans le désert",
+        "dans l'air sec",
+        "sur le sable brûlant"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elles ont besoin d'eau pour se reproduire."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Des plantes sans fleurs ni graines",
+      "introduction": [
+        "Dans les Niayes, au nord de Dakar, les bas-fonds humides se couvrent de fougères vertes quelques semaines après les premières pluies. Contre un vieux mur de Gorée, on voit de la mousse verte et douce. Ces plantes n'ont jamais de fleurs et pourtant elles se reproduisent très bien."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Fougères, mousses et algues",
+          "contenu": [
+            "Les **fougères**, les **mousses** et les **algues** ne produisent ni **fleurs**, ni **fruits**, ni **graines**. Elles se reproduisent autrement et colonisent rapidement les milieux **humides**, où l'eau est abondante. Les fougères ont une vraie tige, des racines et de grandes feuilles découpées appelées **frondes**. Les mousses sont de petites plantes sans vraie racine, qui forment des coussins verts. Les algues vivent dans l'eau et n'ont ni racines, ni tiges, ni feuilles véritables.",
+            "Ces plantes sont parmi les **plus anciennes** de la planète : les fougères existaient bien avant les plantes à fleurs. On les trouve dans les sous-bois, au bord des cours d'eau, sur les rochers humides. Elles ont besoin d'**eau** pour se reproduire, ce qui explique pourquoi elles sont rares dans les zones sèches."
+          ],
+          "tableau": {
+            "titre": "Trois groupes de plantes sans fleurs",
+            "headers": [
+              "Groupe",
+              "Aspect",
+              "Milieu de vie"
+            ],
+            "rows": [
+              [
+                "Fougères",
+                "Grandes feuilles découpées, tige, racines",
+                "Sous-bois humides, bords de ruisseaux"
+              ],
+              [
+                "Mousses",
+                "Petits coussins verts sans vraie racine",
+                "Murs humides, troncs, sols ombragés"
+              ],
+              [
+                "Algues",
+                "Pas de tige ni de feuilles véritables",
+                "Eau douce ou eau de mer"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Comment les reconnaître",
+          "contenu": [
+            "Pour reconnaître une plante sans fleurs, on cherche d'abord à savoir si elle porte des **fleurs** ou des **fruits** : si ce n'est jamais le cas, on regarde le **dessous des feuilles**. Chez la fougère, on trouve de petits amas brunâtres alignés, les **sores**, qui renferment les sporanges. Chez les mousses, de petites capsules sur une fine tige contiennent des spores.",
+            "Ces observations se font à la **loupe**. On compare avec une plante à fleurs, comme le haricot, qui possède fleurs, fruits et graines. Ce qui distingue les deux groupes n'est pas la taille ni la couleur, mais le **mode de reproduction** : spores d'un côté, graines de l'autre."
+          ],
+          "attention": "Méthode et pièges fréquents : les petits points bruns sous les feuilles d'une fougère ne sont pas une maladie ni des insectes : ce sont des sporanges, c'est-à-dire des organes de reproduction. Ne confonds pas spore (une cellule minuscule sans réserves) et graine (une plantule avec des réserves et une enveloppe). Enfin, une algue n'est pas une mousse : elle vit dans l'eau."
+        }
+      ],
+      "schema_ids": [
+        "5e-svt-08-spores"
+      ]
+    },
+    {
+      "titre": "La reproduction par les spores",
+      "introduction": [
+        "Si l'on secoue une feuille de fougère mûre au-dessus d'une feuille de papier blanc, une fine poussière brune se dépose. Cette poussière contient des milliers de spores, capables de donner de nouvelles fougères."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Du sporange à la nouvelle plante",
+          "contenu": [
+            "Sous les feuilles des fougères, on observe de petits amas bruns appelés **sporanges**. À maturité, ils s'ouvrent et libèrent des milliers de **spores**, poussières microscopiques. Transportées par le **vent** ou par l'**eau**, celles qui tombent sur un sol **humide** et **ombragé** germent. Chaque spore donne une toute petite plante verte en forme de cœur, le **prothalle**, sur lequel a lieu une fécondation qui nécessite de l'eau.",
+            "De cette fécondation naît une **jeune fougère** qui grandit et finit par produire à son tour des sporanges. Le cycle est complet : spore, prothalle, jeune fougère, fougère adulte, sporanges, spores. Chez les mousses, le principe est le même : une capsule s'ouvre et libère des spores qui germent sur un sol humide."
+          ],
+          "tableau": {
+            "titre": "Spore et graine",
+            "headers": [
+              "Critère",
+              "Spore",
+              "Graine"
+            ],
+            "rows": [
+              [
+                "Taille",
+                "Microscopique",
+                "Visible à l’œil nu"
+              ],
+              [
+                "Contenu",
+                "Une cellule sans réserves",
+                "Plantule et réserves"
+              ],
+              [
+                "Formée par",
+                "Sporanges",
+                "Ovule fécondé de la fleur"
+              ],
+              [
+                "Exemples",
+                "Fougère, mousse",
+                "Haricot, mil, arachide"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Un grand nombre de spores",
+          "contenu": [
+            "Une fougère produit des **millions de spores**, car la plupart n'ont aucune chance de germer : elles tombent sur un sol sec, sous une trop forte chaleur ou loin de l'eau. Comme les spores n'ont pas de réserves, elles ne peuvent survivre que dans un milieu qui leur fournit immédiatement de l'**humidité**.",
+            "On observe l'effet de la **production massive** : après une saison des pluies, des pelouses entières se couvrent de mousse et de fougères en quelques semaines. À l'inverse, en saison sèche, la mousse jaunit et semble morte, mais ses spores restent en attente jusqu'aux prochaines pluies. Les plantes sans fleurs dépendent donc du **climat** et de l'**eau** pour leur reproduction."
+          ],
+          "methode": {
+            "titre": "Décrire le cycle d’une fougère",
+            "etapes": [
+              "Observer les sporanges sous les feuilles.",
+              "Dire que les spores sont libérées et dispersées.",
+              "Dire que, sur un sol humide, elles germent en prothalle.",
+              "Conclure : une jeune fougère naît après fécondation."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "La multiplication végétative",
+      "introduction": [
+        "Un cultivateur de Kolda coupe une tige de manioc en tronçons de vingt centimètres et les enfonce en terre. Quelques semaines plus tard, de nouvelles pousses sortent de chaque morceau. Il n'a pas semé de graines : il a utilisé la multiplication végétative."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Définition et exemples",
+          "contenu": [
+            "La **multiplication végétative** est la formation d'une nouvelle plante **à partir d'un fragment** d'une plante mère : un morceau de tige, de racine, de feuille ou un organe de réserve, sans fleur ni graine. Elle est très répandue chez les plantes cultivées. Le **bouturage** consiste à planter un tronçon de tige dans la terre humide : des racines et des bourgeons apparaissent, comme pour le **manioc** et la **canne à sucre**.",
+            "Les **tubercules** sont des organes de réserve capables de donner de nouvelles plantes : l'**igname**, la **patate douce** et la **pomme de terre** se plantent à partir d'un morceau de tubercule portant un bourgeon, appelé « œil ». Le bananier se multiplie par des **rejets** qui poussent à la base du pied mère. Le **marcottage** consiste à coucher une tige et à la faire s'enraciner avant de la séparer."
+          ],
+          "tableau": {
+            "titre": "Procédés de multiplication végétative",
+            "headers": [
+              "Procédé",
+              "Organe utilisé",
+              "Exemples"
+            ],
+            "rows": [
+              [
+                "Bouturage",
+                "Tronçon de tige",
+                "Manioc, canne à sucre"
+              ],
+              [
+                "Plantation de tubercule",
+                "Morceau avec un bourgeon",
+                "Igname, patate douce, pomme de terre"
+              ],
+              [
+                "Rejet",
+                "Pousse à la base du pied mère",
+                "Bananier"
+              ],
+              [
+                "Marcottage",
+                "Tige couchée qui s’enracine",
+                "Certaines plantes ornementales"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "3.2",
+          "titre": "Avantages et limites",
+          "contenu": [
+            "La multiplication végétative est **rapide** et donne des plantes **identiques** à la plante mère : le cultivateur garde la variété qu'il aime (par exemple, un manguier dont les fruits sont très sucrés). Elle ne dépend pas de la pollinisation. Elle est **économique**, car un seul pied peut donner de nombreuses boutures.",
+            "Mais elle a des **limites** : toutes les plantes d'un champ de manioc sont **identiques**, donc une maladie qui attaque l'une peut les atteindre toutes. La reproduction par **graines**, qui mélange les caractères des deux parents, produit au contraire des plantes variées, plus aptes à s'adapter. L'agriculteur choisit selon ses besoins, parfois en combinant les deux procédés."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Choisir une méthode",
+              "enonce": "Un agriculteur de Casamance veut planter un champ de manioc avec la variété qu'il connaît bien. Doit-il semer des graines ou utiliser des boutures ? Justifie.",
+              "etapes": [
+                "Le bouturage donne des plantes identiques à la plante mère.",
+                "Il conserve donc la variété voulue et donne des récoltes plus rapides."
+              ],
+              "conclusion": "Il utilise des boutures de tige, mais il surveille les maladies car toutes les plantes sont identiques."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Avec ou sans fleurs ?",
+      "enonce": "Classe ces plantes en « avec fleurs » ou « sans fleurs » : fougère, hibiscus, mousse, manguier, algue verte, niébé.",
+      "corrige_etapes": [
+        "Sans fleurs : la fougère, la mousse et l'algue verte, qui se reproduisent par spores ou par fragments.",
+        "Avec fleurs : l'hibiscus, le manguier et le niébé, qui forment des fruits et des graines après la fécondation."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Organes de reproduction",
+      "enonce": "Associe : a) sporange ; b) spore ; c) tubercule ; d) bouture.",
+      "corrige_etapes": [
+        "a) Sporange : organe sous les feuilles de fougère qui contient les spores.",
+        "b) Spore : cellule microscopique libérée par le sporange.",
+        "c) Tubercule : organe de réserve utilisable pour planter (igname).",
+        "d) Bouture : fragment de tige planté pour donner une nouvelle plante (manioc)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Spores ou multiplication",
+      "enonce": "Dis si la reproduction se fait par spores ou par multiplication végétative : a) la mousse sur un mur ; b) l'igname plantée par morceaux ; c) la fougère dans un bas-fond ; d) le manioc planté en tronçons.",
+      "corrige_etapes": [
+        "a) Spores : la mousse libère des spores.",
+        "b) Multiplication végétative : on plante un morceau de tubercule.",
+        "c) Spores : la fougère possède des sporanges.",
+        "d) Multiplication végétative : on plante des boutures de tige."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Une pelouse de mousse",
+      "enonce": "Après la saison des pluies, un mur du collège est couvert de mousse. En saison sèche, la mousse jaunit. Explique les deux observations.",
+      "corrige_etapes": [
+        "En saison des pluies, l'humidité permet aux spores de germer et aux mousses de se développer.",
+        "En saison sèche, le manque d'eau fait jaunir la mousse, mais les spores restent en attente.",
+        "Quand la pluie revient, elles germent à nouveau : les mousses dépendent de l'eau."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Avantages du bouturage",
+      "enonce": "Donne deux avantages et une limite du bouturage pour un agriculteur.",
+      "corrige_etapes": [
+        "Avantage 1 : c'est rapide et économique, car un seul pied donne beaucoup de boutures.",
+        "Avantage 2 : les nouvelles plantes sont identiques à la plante mère, donc la variété appréciée est conservée.",
+        "Limite : toutes les plantes étant identiques, une maladie peut les atteindre toutes."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Comparer deux modes de reproduction",
+      "enonce": "Sujet : compare la reproduction de la fougère et celle du haricot (organes, cellules ou structures de dispersion, conditions de germination). Cite ensuite un exemple de plante qui se multiplie par bouture au Sénégal et explique l'intérêt pour le cultivateur.",
+      "corrige_etapes": [
+        "La fougère n'a pas de fleurs : elle produit des spores dans des sporanges, dispersées par le vent ou l'eau, qui germent sur un sol humide.",
+        "Le haricot a des fleurs : la pollinisation puis la fécondation donnent une graine contenant une plantule et des réserves, qui germe avec de l'eau, de l'air et une température convenable.",
+        "Le manioc se multiplie par bouture de tige : c'est rapide, économique et les plantes sont identiques à la plante mère, ce qui conserve la variété choisie."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Les fougères produisent :",
+      "options": [
+        "Des spores",
+        "Des fleurs",
+        "Des fruits",
+        "Des graines"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elles n’ont ni fleurs, ni fruits, ni graines."
+    },
+    {
+      "question": "Les spores sont libérées par :",
+      "options": [
+        "Les sporanges",
+        "Les pétales",
+        "Les racines",
+        "Les graines"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les sporanges se trouvent sous les feuilles."
+    },
+    {
+      "question": "Les spores germent sur :",
+      "options": [
+        "Un sol humide",
+        "Un sol sec",
+        "Du sable brûlant",
+        "Un toit"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il leur faut de l’eau."
+    },
+    {
+      "question": "La spore est :",
+      "options": [
+        "Une cellule microscopique sans réserves",
+        "Un fruit",
+        "Une fleur",
+        "Un tubercule"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle ne contient pas de plantule."
+    },
+    {
+      "question": "La mousse vit surtout :",
+      "options": [
+        "Dans les endroits humides",
+        "Dans le désert",
+        "Dans le ciel",
+        "Sous le sable"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’eau est nécessaire à sa reproduction."
+    },
+    {
+      "question": "La multiplication végétative se fait à partir :",
+      "options": [
+        "D’un fragment de plante",
+        "D’une fleur seulement",
+        "D’un oiseau",
+        "D’un caillou"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tige, racine, tubercule ou rejet."
+    },
+    {
+      "question": "Le bouturage du manioc consiste à planter :",
+      "options": [
+        "Un tronçon de tige",
+        "Une graine",
+        "Une spore",
+        "Une fleur"
+      ],
+      "correctIndex": 0,
+      "explanation": "Des racines et bourgeons apparaissent."
+    },
+    {
+      "question": "Les plantes issues d'un bouturage sont :",
+      "options": [
+        "Identiques à la plante mère",
+        "Totalement différentes",
+        "Toujours stériles",
+        "Sans racines"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elles ont les mêmes caractères."
+    },
+    {
+      "question": "L'igname se multiplie par :",
+      "options": [
+        "Un morceau de tubercule",
+        "Une spore",
+        "Un pétale",
+        "Une fougère"
+      ],
+      "correctIndex": 0,
+      "explanation": "On plante un morceau avec un bourgeon."
+    },
+    {
+      "question": "Un inconvénient de la multiplication végétative est :",
+      "options": [
+        "Une maladie peut atteindre toutes les plantes",
+        "Elle est trop lente",
+        "Elle exige des abeilles",
+        "Elle donne des fleurs rouges"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les plantes sont identiques, donc fragiles ensemble."
+    },
+    {
+      "question": "Les algues vivent :",
+      "options": [
+        "Dans l’eau",
+        "Dans le désert",
+        "Dans les nids",
+        "Dans l’air sec"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elles n’ont pas de vraies racines."
+    }
+  ],
+  "fiche_memo": [
+    "Fougères, mousses et algues n'ont ni fleurs, ni fruits, ni graines.",
+    "Les fougères portent des sporanges sous les feuilles : ils libèrent des spores.",
+    "Les spores germent sur un sol humide : elles ont besoin d'eau.",
+    "Multiplication végétative : bouture, tubercule, rejet, marcotte.",
+    "Elle est rapide et donne des plantes identiques à la plante mère.",
+    "La reproduction par graines mélange les caractères et crée de la variété."
+  ],
+  "lexique": [
+    {
+      "terme": "Spore",
+      "definition": "Cellule microscopique qui permet la reproduction de certaines plantes sans fleurs."
+    },
+    {
+      "terme": "Sporange",
+      "definition": "Organe qui contient les spores."
+    },
+    {
+      "terme": "Fronde",
+      "definition": "Feuille de fougère."
+    },
+    {
+      "terme": "Multiplication végétative",
+      "definition": "Formation d’une nouvelle plante à partir d’un fragment de plante mère."
+    },
+    {
+      "terme": "Bouturage",
+      "definition": "Plantation d’un fragment de tige pour obtenir une nouvelle plante."
+    },
+    {
+      "terme": "Tubercule",
+      "definition": "Organe de réserve renflé, comme l’igname ou la pomme de terre."
+    },
+    {
+      "terme": "Rejet",
+      "definition": "Pousse qui apparaît à la base d’un pied mère."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Que produit une fougère à la place des graines ?",
+      "back": "Des spores, libérées par les sporanges."
+    },
+    {
+      "tag": "Cause et effet",
+      "front": "Pourquoi les mousses aiment-elles l'humidité ?",
+      "back": "Parce que leurs spores ont besoin d'eau pour germer."
+    },
+    {
+      "tag": "Comparaison",
+      "front": "Spore ou graine ?",
+      "back": "La spore est une cellule sans réserves ; la graine contient une plantule et des réserves."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu'est-ce que la multiplication végétative ?",
+      "back": "Une nouvelle plante formée à partir d'un fragment de plante mère."
+    },
+    {
+      "tag": "Exemple",
+      "front": "Un exemple de bouturage ?",
+      "back": "Le manioc : on plante un tronçon de tige."
+    },
+    {
+      "tag": "Limite",
+      "front": "Un risque de la multiplication végétative ?",
+      "back": "Les plantes sont identiques : une maladie peut toutes les atteindre."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : La reproduction des êtres vivants",
+  "resume_court": "Reconnaître des plantes sans fleurs (fougères, mousses, algues), expliquer le rôle des spores dans leur reproduction, distinguer reproduction sexuée et multiplication végétative (bouturage, tubercules, rejets) et en comprendre l’intérêt agricole.",
+  "schemas": [
+    {
+      "id": "5e-svt-08-spores",
+      "titre": "Spores et multiplication végétative",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Reproduction par spores chez la fougère et multiplication végétative par bouturage\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Sans fleurs ni graines : spores et multiplication végétative</text>\n  <rect x=\"20\" y=\"42\" width=\"150\" height=\"80\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"95\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Fougère adulte</text><text x=\"95\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">sporanges sous</text><text x=\"95\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">les feuilles</text>\n  <line x1=\"170\" y1=\"82\" x2=\"201\" y2=\"82\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"201,74 215,82 201,90\" fill=\"#0F172A\"/>\n  <rect x=\"215\" y=\"42\" width=\"150\" height=\"80\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"290\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Spores libérées</text><text x=\"290\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">poussières</text><text x=\"290\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">microscopiques</text>\n  <line x1=\"365\" y1=\"82\" x2=\"396\" y2=\"82\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"396,74 410,82 396,90\" fill=\"#0F172A\"/>\n  <rect x=\"410\" y=\"42\" width=\"140\" height=\"80\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"480\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Sol humide</text><text x=\"480\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">la spore germe</text>\n  <line x1=\"550\" y1=\"82\" x2=\"581\" y2=\"82\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"581,74 595,82 581,90\" fill=\"#0F172A\"/>\n  <rect x=\"595\" y=\"42\" width=\"105\" height=\"80\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"647\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Jeune</text><text x=\"647\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">fougère</text>\n  <text x=\"360\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Multiplication végétative : un fragment suffit</text>\n  <rect x=\"20\" y=\"172\" width=\"215\" height=\"126\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"127\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Bouture</text><text x=\"127\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">tronçon de tige</text><text x=\"127\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">manioc, canne</text><text x=\"127\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">à sucre</text>\n  <rect x=\"252\" y=\"172\" width=\"215\" height=\"126\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"359\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Tubercule</text><text x=\"359\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">igname, pomme</text><text x=\"359\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">de terre, patate</text><text x=\"359\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">douce</text>\n  <rect x=\"484\" y=\"172\" width=\"216\" height=\"126\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"592\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Marcotte, rejet</text><text x=\"592\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">tige couchée</text><text x=\"592\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">qui s'enracine</text><text x=\"592\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">bananier, rejets</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Cycle de la fougère : sporanges, spores, germination sur sol humide, jeune fougère."
+        },
+        {
+          "num": 2,
+          "label": "Multiplication végétative : bouture, tubercule, rejet."
+        },
+        {
+          "num": 3,
+          "label": "Ces plantes ne produisent ni fleurs ni graines."
+        }
+      ]
+    }
+  ]
+}

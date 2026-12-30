@@ -1,0 +1,508 @@
+{
+  "id": "5eme-svt-09-les-sols",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "svt",
+  "numero_chapitre": 9,
+  "titre_chapitre": "Les sols",
+  "duree_heures": 7,
+  "objectifs_pedagogiques": [
+    "Identifier les constituants d’un sol par décantation dans l’eau et par observation.",
+    "Lire et légender un profil de sol.",
+    "Comparer la perméabilité et la capacité de rétention en eau d’un sol sableux et d’un sol argileux.",
+    "Comprendre le rôle des êtres vivants du sol dans la formation de l’humus."
+  ],
+  "prerequis": [
+    "Les plantes ont besoin d’eau et de sels minéraux.",
+    "Savoir lire un résultat d’expérience.",
+    "Les êtres vivants du sol : vers, termites, insectes."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Le sol est :",
+      "options": [
+        "la couche superficielle meuble qui porte les plantes",
+        "une roche très dure",
+        "un liquide",
+        "un gaz"
+      ],
+      "correctIndex": 0,
+      "explanation": "C'est la couche meuble de la surface de la Terre."
+    },
+    {
+      "question": "L'humus provient :",
+      "options": [
+        "de la décomposition des débris végétaux et animaux",
+        "du sable",
+        "du ciment",
+        "de la mer"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il est formé par la décomposition des débris organiques."
+    },
+    {
+      "question": "Un sol sableux laisse passer l'eau :",
+      "options": [
+        "rapidement",
+        "très lentement",
+        "jamais",
+        "seulement en hiver"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les grains de sable laissent de grands espaces."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Les constituants du sol",
+      "introduction": [
+        "Dans les Niayes, les maraîchers cultivent des légumes dans un sol sombre et frais, alors que, à quelques kilomètres, les dunes de sable restent pauvres. À Kaolack, le sol rouge de certaines terres ne ressemble pas non plus au sol gris des bas-fonds. Que contient donc un sol pour être si différent d'un endroit à l'autre ?"
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Mettre en évidence les constituants",
+          "contenu": [
+            "Le **sol** est la **couche superficielle meuble** de la Terre qui porte la végétation. Pour connaître ses constituants, on prélève un échantillon de terre, on le met dans un **bocal d'eau**, on agite et on laisse **décanter**. Les éléments se classent de **bas en haut** : **graviers et sables** au fond, **limons** et **argiles** au-dessus (l'eau reste trouble), puis les **débris organiques**, ou **humus**, qui flottent.",
+            "Un sol contient aussi de l'**eau** et de l'**air**, présents dans les **pores**, c'est-à-dire les espaces entre les grains. Si l'on chauffe un échantillon de terre dans un tube, de la buée apparaît (l'eau) puis une odeur de brûlé (l'humus). Un sol contient enfin de nombreux **êtres vivants**, visibles (vers, fourmis) ou microscopiques (bactéries, champignons)."
+          ],
+          "tableau": {
+            "titre": "Constituants d’un sol",
+            "headers": [
+              "Constituant",
+              "Nature",
+              "Rôle"
+            ],
+            "rows": [
+              [
+                "Sable et gravier",
+                "Particules minérales grossières",
+                "Laissent passer l’eau et l’air"
+              ],
+              [
+                "Argile et limon",
+                "Particules minérales très fines",
+                "Retiennent l’eau et les sels minéraux"
+              ],
+              [
+                "Humus",
+                "Matière organique décomposée",
+                "Nourrit les plantes, retient l’eau"
+              ],
+              [
+                "Eau, air, êtres vivants",
+                "Dans les pores du sol",
+                "Respiration des racines et activité biologique"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Le profil d’un sol",
+          "contenu": [
+            "Quand on creuse une tranchée, on voit que le sol est organisé en **couches superposées** appelées **horizons**. L'**horizon superficiel**, sombre, riche en humus et en racines, est le plus fertile. L'**horizon intermédiaire**, plus clair, contient surtout du sable, de l'argile et des sels minéraux. L'**horizon profond** est formé de cailloux et de roche **altérée**. Tout en bas se trouve la **roche mère**, saine et dure.",
+            "L'ensemble de ces horizons forme le **profil du sol**. Son épaisseur varie : quelques dizaines de centimètres sur les dunes, plusieurs mètres dans certaines vallées. Les **racines** puisent l'eau et les sels minéraux dans les horizons supérieurs. On dessine un profil de sol en traçant des bandes horizontales, que l'on colorie et légende de haut en bas."
+          ],
+          "attention": "Méthode et pièges fréquents : dans un bocal de décantation, l'ordre dépend de la taille et de la densité des particules, pas de la couleur. Le sable tombe le premier, l'argile reste en suspension plus longtemps, et l'humus flotte. Ne confonds pas sol (couche meuble qui porte les plantes) et roche mère (roche dure en dessous), ni humus (matière organique) et argile (matière minérale)."
+        }
+      ],
+      "schema_ids": [
+        "5e-svt-09-sol"
+      ]
+    },
+    {
+      "titre": "Propriétés des sols : sableux, argileux, humifère",
+      "introduction": [
+        "Après une forte pluie à Dakar, l'eau disparaît vite dans les sables de Yoff, mais stagne longtemps sur les sols argileux de certains bas-fonds. Cette différence de comportement vient de la taille des grains."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Perméabilité et rétention",
+          "contenu": [
+            "La **perméabilité** est la capacité d'un sol à laisser passer l'eau. Un **sol sableux**, formé de gros grains avec de grands espaces entre eux, est très perméable : l'eau s'infiltre vite et le sol sèche rapidement. Un **sol argileux**, formé de grains très fins serrés les uns contre les autres, est peu perméable : il **retient l'eau**, devient lourd et boueux et sèche difficilement.",
+            "Le sol idéal pour l'agriculture est un sol **équilibré** (sablo-argilo-humifère), qui retient assez d'eau et de sels minéraux sans devenir boueux. L'**humus** améliore tous les sols : il aère un sol argileux et retient l'eau dans un sol sableux. C'est pourquoi les agriculteurs apportent du **fumier** ou du **compost**."
+          ],
+          "tableau": {
+            "titre": "Comparer trois sols",
+            "headers": [
+              "Type de sol",
+              "Perméabilité à l’eau",
+              "Intérêt agricole"
+            ],
+            "rows": [
+              [
+                "Sol sableux",
+                "Très perméable : l’eau s’infiltre vite",
+                "Facile à travailler mais sèche vite ; pauvre sans humus"
+              ],
+              [
+                "Sol argileux",
+                "Peu perméable : l’eau est retenue",
+                "Garde l’humidité mais devient lourd et boueux"
+              ],
+              [
+                "Sol équilibré",
+                "Perméabilité moyenne",
+                "Idéal : retient l’eau et les sels, reste aéré"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Mesurer la perméabilité",
+          "contenu": [
+            "Pour comparer deux sols, on utilise deux **entonnoirs identiques** garnis d'un morceau de coton ou de papier-filtre. On verse dans l'un du **sable** et dans l'autre de l'**argile sèche**, avec la **même masse** de terre et le **même volume d'eau**. On mesure le temps d'écoulement et le volume d'eau recueilli au bout de dix minutes.",
+            "Résultat typique : avec le sable, 80 millilitres sur 100 s'écoulent en une minute ; avec l'argile, seulement 10 millilitres sur 100 en dix minutes. On calcule la quantité **retenue** : sable, 20 millilitres ; argile, 90 millilitres. Le sable est donc très perméable et retient peu d'eau ; l'argile est peu perméable et en retient beaucoup. Un seul facteur change : la nature du sol."
+          ],
+          "methode": {
+            "titre": "Comparer deux sols",
+            "etapes": [
+              "Garder identiques la masse de sol et le volume d’eau.",
+              "Mesurer le volume d’eau recueilli et le temps.",
+              "Calculer l’eau retenue : eau versée moins eau recueillie.",
+              "Conclure sur la perméabilité et la rétention."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Le sol, un milieu vivant",
+      "introduction": [
+        "Si l'on soulève une planche laissée quelque temps dans un jardin de Thiès, on découvre des vers, des fourmis, des cloportes et des termites. Ces animaux, souvent ignorés, entretiennent la fertilité du sol."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Les décomposeurs et la formation de l’humus",
+          "contenu": [
+            "Les **vers de terre**, les **fourmis**, les **termites**, les **champignons** et les **bactéries** vivent dans le sol. Ils se nourrissent des **feuilles mortes** et des débris tombés au sol, appelés **litière**, et les **décomposent**. Cette transformation donne l'**humus**, puis, en fin de décomposition, des **sels minéraux** que les racines peuvent absorber.",
+            "Ces êtres vivants **aèrent** aussi le sol : les galeries des vers et des termites laissent passer l'air et l'eau jusqu'aux racines et **mélangent** les couches. Sans eux, la litière s'accumulerait et les plantes manqueraient de sels minéraux. On dit que ces organismes sont les **décomposeurs** de la chaîne alimentaire."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Un cycle de la matière",
+          "contenu": [
+            "Les plantes **prélèvent** les sels minéraux du sol pour fabriquer leur matière. Elles perdent des feuilles, qui retombent au sol. Les décomposeurs les transforment en humus puis en sels minéraux, que les plantes réabsorberont : la matière **circule** en cycle. Le sol est donc un **milieu vivant**, pas un simple support inerte.",
+            "Ce cycle peut être **perturbé** : le brûlage des herbes détruit la litière et les décomposeurs ; l'usage excessif de pesticides les tue ; le piétinement tasse le sol. Pour protéger le sol, on évite de le laisser nu, on apporte du compost et on laisse les feuilles se décomposer sur place."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Lire une expérience de décantation",
+              "enonce": "On agite 100 grammes de terre de jardin dans un bocal d'eau. Après une heure : sable au fond (45 grammes), limon et argile au-dessus (40 grammes), débris végétaux à la surface (10 grammes). Le reste est de l'eau et des gaz. Que conclure sur ce sol ?",
+              "etapes": [
+                "Sable : 45 pour cent ; limon et argile : 40 pour cent ; humus : 10 pour cent.",
+                "Le total des solides est 45 + 40 + 10 = 95 grammes ; les 5 grammes restants correspondent à l'eau contenue dans la terre et aux particules trop fines pour être triées."
+              ],
+              "conclusion": "Le sol est un mélange équilibré, riche en humus : c'est un bon sol de jardin."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Ordre de décantation",
+      "enonce": "Dans un bocal d'eau où l'on a agité de la terre, place de bas en haut : humus, argile, sable.",
+      "corrige_etapes": [
+        "De bas en haut : sable, argile, humus.",
+        "Le sable, plus lourd, se dépose le premier ; l'argile reste longtemps en suspension ; l'humus, léger, flotte."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Sableux ou argileux ?",
+      "enonce": "Dis s'il s'agit d'un sol sableux ou argileux : a) l'eau disparaît en quelques secondes ; b) le sol devient une boue collante après la pluie ; c) le sol sèche très vite.",
+      "corrige_etapes": [
+        "a) Sableux : l'eau s'infiltre rapidement entre les grains.",
+        "b) Argileux : l'eau est retenue et le sol devient lourd.",
+        "c) Sableux : il retient peu d'eau."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Les décomposeurs",
+      "enonce": "Cite trois êtres vivants du sol et leur rôle.",
+      "corrige_etapes": [
+        "Le ver de terre : il aère le sol et mange les débris végétaux.",
+        "Le termite : il creuse des galeries et décompose le bois et les feuilles mortes.",
+        "Les bactéries et champignons : ils décomposent la litière et fabriquent des sels minéraux."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Calculer l’eau retenue",
+      "enonce": "On verse 100 millilitres d'eau sur 200 grammes de sable : 85 millilitres sont recueillis. On refait avec 200 grammes d'argile : 15 millilitres sont recueillis. Calcule l'eau retenue et conclus.",
+      "corrige_etapes": [
+        "Sable : 100 - 85 = 15 millilitres retenus.",
+        "Argile : 100 - 15 = 85 millilitres retenus.",
+        "L'argile retient beaucoup plus d'eau que le sable, qui est très perméable."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Améliorer un sol",
+      "enonce": "Un maraîcher de Pikine dispose d'un sol sableux qui sèche vite. Propose deux améliorations et justifie.",
+      "corrige_etapes": [
+        "Apporter du compost ou du fumier : l'humus retient l'eau et les sels minéraux.",
+        "Couvrir le sol de paille (paillage) : cela limite l'évaporation et protège les vers et les décomposeurs.",
+        "On peut aussi ajouter un peu d'argile pour améliorer la rétention en eau."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Étude d’un profil",
+      "enonce": "Sujet : on te présente trois sols. Sol A : très sableux, clair, sans humus. Sol B : sombre, riche en humus et en vers de terre. Sol C : argileux, boueux après la pluie. Classe-les du plus au moins fertile, justifie, puis propose une amélioration pour A et pour C.",
+      "corrige_etapes": [
+        "B est le plus fertile : l'humus nourrit les plantes et les vers aèrent le sol.",
+        "C vient ensuite : il retient l'eau et les sels minéraux mais manque d'air, car il est lourd et boueux.",
+        "A est le moins fertile : il sèche vite et ne retient ni eau ni sels minéraux.",
+        "Amélioration de A : compost et paillage. Amélioration de C : apporter du sable et de l'humus pour l'aérer et améliorer son drainage."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Le sol est :",
+      "options": [
+        "La couche superficielle meuble qui porte la végétation",
+        "Une roche dure",
+        "Un gaz",
+        "Un liquide"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est la surface meuble de la Terre."
+    },
+    {
+      "question": "Dans un bocal de décantation, ce qui flotte est :",
+      "options": [
+        "L’humus",
+        "Le sable",
+        "Le gravier",
+        "L’argile"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les débris organiques sont légers."
+    },
+    {
+      "question": "Les horizons du sol sont :",
+      "options": [
+        "Des couches superposées",
+        "Des poissons",
+        "Des roches fondues",
+        "Des nuages"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils forment le profil du sol."
+    },
+    {
+      "question": "L'argile est :",
+      "options": [
+        "Très fine et retient l’eau",
+        "Grossière et perméable",
+        "Liquide",
+        "Un gaz"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle est peu perméable."
+    },
+    {
+      "question": "Un sol sableux est :",
+      "options": [
+        "Très perméable",
+        "Imperméable",
+        "Toujours fertile",
+        "Boueux"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’eau passe vite."
+    },
+    {
+      "question": "L'humus est :",
+      "options": [
+        "De la matière organique décomposée",
+        "Du sable fin",
+        "De la roche",
+        "De l’eau salée"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il est produit par les décomposeurs."
+    },
+    {
+      "question": "La litière est formée de :",
+      "options": [
+        "Feuilles mortes et débris",
+        "Sable pur",
+        "Eau",
+        "Argile pure"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle est décomposée par les êtres vivants du sol."
+    },
+    {
+      "question": "Les vers de terre :",
+      "options": [
+        "Aèrent le sol par leurs galeries",
+        "Détruisent l’humus",
+        "Empêchent l’air de passer",
+        "Produisent du sel gemme"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils mélangent aussi les couches."
+    },
+    {
+      "question": "Le sol idéal est :",
+      "options": [
+        "Sablo-argilo-humifère",
+        "Seulement sableux",
+        "Seulement argileux",
+        "Sans humus"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il retient l’eau tout en restant aéré."
+    },
+    {
+      "question": "Le compost améliore le sol car il apporte :",
+      "options": [
+        "De l’humus",
+        "Du ciment",
+        "Du sable seul",
+        "Du sel marin"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il nourrit et structure le sol."
+    },
+    {
+      "question": "Dans l'expérience des entonnoirs, il faut garder identique :",
+      "options": [
+        "La masse de sol et le volume d’eau",
+        "La couleur du sol seulement",
+        "Rien",
+        "Le nom de l’élève"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un seul facteur change."
+    }
+  ],
+  "fiche_memo": [
+    "Le sol est la couche meuble qui porte les plantes : sable, argile, humus, eau, air et êtres vivants.",
+    "La décantation classe les constituants : sable au fond, argile au milieu, humus en surface.",
+    "Un profil de sol est formé d'horizons : humus, sable et argile, roche altérée, roche mère.",
+    "Sol sableux : très perméable. Sol argileux : retient l'eau.",
+    "Le sol idéal est sablo-argilo-humifère.",
+    "Les décomposeurs fabriquent l'humus et les sels minéraux."
+  ],
+  "lexique": [
+    {
+      "terme": "Sol",
+      "definition": "Couche superficielle meuble de la Terre qui porte la végétation."
+    },
+    {
+      "terme": "Humus",
+      "definition": "Matière organique décomposée, riche en éléments nutritifs."
+    },
+    {
+      "terme": "Argile",
+      "definition": "Particules minérales très fines qui retiennent l’eau."
+    },
+    {
+      "terme": "Perméabilité",
+      "definition": "Capacité d’un sol à laisser passer l’eau."
+    },
+    {
+      "terme": "Horizon",
+      "definition": "Couche d’un sol qui se distingue des autres par sa couleur et sa composition."
+    },
+    {
+      "terme": "Litière",
+      "definition": "Couche de feuilles mortes et de débris à la surface du sol."
+    },
+    {
+      "terme": "Décomposeur",
+      "definition": "Être vivant qui transforme les débris en humus et en sels minéraux."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Méthode",
+      "front": "Comment connaître les constituants d'un sol ?",
+      "back": "On agite de la terre dans l'eau et on la laisse décanter."
+    },
+    {
+      "tag": "Structure",
+      "front": "Que contient un profil de sol ?",
+      "back": "Humus, couche de sable et d'argile, roche altérée, roche mère."
+    },
+    {
+      "tag": "Comparaison",
+      "front": "Sableux ou argileux ?",
+      "back": "Sableux : très perméable. Argileux : retient l'eau."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu'est-ce que l'humus ?",
+      "back": "La matière organique décomposée du sol."
+    },
+    {
+      "tag": "Rôle",
+      "front": "À quoi servent les vers de terre ?",
+      "back": "Ils aèrent le sol et décomposent les débris."
+    },
+    {
+      "tag": "Amélioration",
+      "front": "Comment améliorer un sol sableux ?",
+      "back": "Compost, fumier et paillage."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 4 : Le sol et les roches",
+  "resume_court": "Identifier les constituants d’un sol par décantation et par observation, lire un profil de sol, comparer la perméabilité et la rétention en eau d’un sol sableux et d’un sol argileux, et comprendre le rôle des êtres vivants du sol dans la formation de l’humus.",
+  "schemas": [
+    {
+      "id": "5e-svt-09-sol",
+      "titre": "Profil du sol et décantation",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Profil d'un sol : humus, sable et argile, roche mère, et décantation dans un bocal d'eau\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le sol : couches et constituants</text>\n  <rect x=\"20\" y=\"40\" width=\"320\" height=\"56\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"180\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Horizon 1 : humus</text><text x=\"180\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">sombre, riche en débris et en êtres vivants</text>\n  <rect x=\"20\" y=\"100\" width=\"320\" height=\"56\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"180\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Horizon 2 : sable, argile, sels minéraux</text><text x=\"180\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">plus clair, racines profondes</text>\n  <rect x=\"20\" y=\"160\" width=\"320\" height=\"56\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"180\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Horizon 3 : roche mère altérée</text><text x=\"180\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">cailloux et blocs fissurés</text>\n  <rect x=\"20\" y=\"220\" width=\"320\" height=\"40\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"180\" y=\"245\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Roche mère saine</text>\n  <text x=\"540\" y=\"52\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Décantation dans un bocal</text>\n  <rect x=\"440\" y=\"62\" width=\"200\" height=\"190\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"442\" y=\"64\" width=\"196\" height=\"40\" fill=\"#D1FAE5\"/><text x=\"540\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">humus qui flotte</text>\n  <rect x=\"442\" y=\"104\" width=\"196\" height=\"50\" fill=\"#DBEAFE\"/><text x=\"540\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">eau trouble : argile</text>\n  <rect x=\"442\" y=\"154\" width=\"196\" height=\"50\" fill=\"#FDE8E3\"/><text x=\"540\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">limon</text>\n  <rect x=\"442\" y=\"204\" width=\"196\" height=\"46\" fill=\"#F1F5F9\"/><text x=\"540\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">sable et gravier</text>\n  <text x=\"360\" y=\"296\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Sol sableux : l'eau s'infiltre vite. Sol argileux : l'eau est retenue.</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Le profil montre l'humus, une couche de sable et d'argile, la roche altérée et la roche mère."
+        },
+        {
+          "num": 2,
+          "label": "La décantation classe les constituants : sable au fond, argile au milieu, humus en surface."
+        },
+        {
+          "num": 3,
+          "label": "Perméabilité : sable élevée, argile faible."
+        }
+      ]
+    }
+  ]
+}

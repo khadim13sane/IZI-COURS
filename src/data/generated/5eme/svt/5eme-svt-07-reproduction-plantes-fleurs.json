@@ -1,0 +1,511 @@
+{
+  "id": "5eme-svt-07-reproduction-plantes-fleurs",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "svt",
+  "numero_chapitre": 7,
+  "titre_chapitre": "La reproduction chez les plantes à fleurs",
+  "duree_heures": 8,
+  "objectifs_pedagogiques": [
+    "Identifier les pièces protectrices (sépales, pétales) et reproductrices (étamines, pistil) d’une fleur.",
+    "Expliquer la pollinisation (par le vent ou les insectes) et la fécondation.",
+    "Relier la formation du fruit (ovaire) et de la graine (ovule) à la fécondation.",
+    "Décrire la germination et ses conditions."
+  ],
+  "prerequis": [
+    "Une fleur donne un fruit.",
+    "La fécondation chez les animaux.",
+    "Le vocabulaire : graine, fruit, racine, tige."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Les organes mâles d'une fleur sont :",
+      "options": [
+        "les étamines",
+        "les sépales",
+        "l'ovaire",
+        "les racines"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les étamines produisent le pollen."
+    },
+    {
+      "question": "Un fruit se forme à partir de :",
+      "options": [
+        "l'ovaire",
+        "la racine",
+        "la tige",
+        "la feuille"
+      ],
+      "correctIndex": 0,
+      "explanation": "L'ovaire grossit et devient le fruit."
+    },
+    {
+      "question": "Une graine a besoin pour germer :",
+      "options": [
+        "d'eau et d'air",
+        "seulement de lumière",
+        "d'un animal",
+        "de sel"
+      ],
+      "correctIndex": 0,
+      "explanation": "L'eau, le dioxygène et une température douce sont nécessaires."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Organisation d’une fleur",
+      "introduction": [
+        "Au mois de mai, les manguiers de la région de Ziguinchor se couvrent de petites fleurs. Quelques semaines plus tard, les premiers fruits apparaissent. Entre la fleur et la mangue, il se passe une suite d'événements que l'on peut comprendre en observant la fleur de près."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les pièces de la fleur",
+          "contenu": [
+            "Une fleur complète, comme celle de l'hibiscus ou du manguier, comporte de l'**extérieur** vers le **centre** : les **sépales**, souvent verts, qui forment le **calice** et protègent le bouton ; les **pétales**, souvent colorés, qui forment la **corolle** et attirent les insectes ; puis les **organes reproducteurs**.",
+            "Les **étamines** sont les organes **mâles** : chacune porte une anthère qui fabrique les **grains de pollen**. Le **pistil** est l'organe **femelle** situé au centre : il comprend le **stigmate** (sommet collant qui reçoit le pollen), le **style** (tube) et l'**ovaire**, renflement à la base qui renferme un ou plusieurs **ovules**. Les grains de pollen contiennent les cellules reproductrices mâles, les ovules contiennent les cellules reproductrices femelles."
+          ],
+          "tableau": {
+            "titre": "Pièces d’une fleur",
+            "headers": [
+              "Pièce",
+              "Position",
+              "Rôle"
+            ],
+            "rows": [
+              [
+                "Sépales (calice)",
+                "À l’extérieur",
+                "Protéger le bouton"
+              ],
+              [
+                "Pétales (corolle)",
+                "Au-dessus des sépales",
+                "Attirer les insectes"
+              ],
+              [
+                "Étamines",
+                "Autour du pistil",
+                "Fabriquer le pollen (mâle)"
+              ],
+              [
+                "Pistil",
+                "Au centre",
+                "Contenir les ovules (femelle)"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Fleurs complètes et fleurs séparées",
+          "contenu": [
+            "Beaucoup de fleurs, comme l'hibiscus, contiennent à la fois des étamines et un pistil : elles sont **hermaphrodites**. D'autres sont **unisexuées** : sur un même pied ou sur des pieds différents, on trouve des fleurs mâles (avec des étamines) et des fleurs femelles (avec un pistil). C'est le cas du papayer, dont certains pieds ne produisent jamais de fruits parce qu'ils portent seulement des fleurs mâles.",
+            "Pour reconnaître une fleur, on la **dissèque** avec soin : on retire les sépales, puis les pétales, puis les étamines, et l'on observe le pistil à la loupe. On dessine ensuite une **coupe longitudinale** et on légende : on y reconnaît l'ovaire, les ovules, le style et le stigmate. Le schéma doit être clair, avec des traits fins et des légendes alignées."
+          ],
+          "attention": "Méthode et pièges fréquents : les pétales ne servent pas à la reproduction directe : ce sont les étamines et le pistil qui produisent les cellules reproductrices. Ne confonds pas pollinisation (transport du pollen) et fécondation (union d'une cellule du pollen et d'un ovule). Enfin, un schéma de fleur doit toujours avoir un titre, un trait pour chaque légende et une échelle ou une indication « grandeur naturelle »."
+        }
+      ],
+      "schema_ids": [
+        "5e-svt-07-fleur"
+      ]
+    },
+    {
+      "titre": "Pollinisation et fécondation",
+      "introduction": [
+        "Dans un verger de Bignona, les abeilles passent de fleur en fleur. Sans le savoir, elles transportent du pollen. Leur visite est une étape indispensable pour que les fleurs donnent des fruits."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "La pollinisation",
+          "contenu": [
+            "La **pollinisation** est le transport des grains de pollen depuis les **étamines** jusqu'au **stigmate** d'un pistil. Elle est assurée par les **insectes** (abeilles, papillons, coccinelles) qui visitent les fleurs pour se nourrir de nectar, ou par le **vent**, qui disperse le pollen léger. Les fleurs pollinisées par les insectes sont généralement **colorées**, **parfumées** et riches en **nectar** ; les fleurs pollinisées par le vent sont discrètes, souvent sans pétales colorés, et produisent **beaucoup de pollen**.",
+            "Le mil et le maïs sont pollinisés par le vent : le pollen vole d'un pied à l'autre. Le manguier et l'hibiscus sont pollinisés par des insectes. Si les insectes disparaissent, par exemple à cause de l'usage excessif de pesticides, les récoltes diminuent. Protéger les abeilles est donc important pour les agriculteurs et pour les apiculteurs, comme ceux de Casamance qui produisent du miel."
+          ],
+          "tableau": {
+            "titre": "Deux modes de pollinisation",
+            "headers": [
+              "Caractère",
+              "Pollinisation par les insectes",
+              "Pollinisation par le vent"
+            ],
+            "rows": [
+              [
+                "Fleur",
+                "Colorée, parfumée, avec nectar",
+                "Discrète, sans parfum"
+              ],
+              [
+                "Pollen",
+                "Collant, en quantité moyenne",
+                "Léger, en très grande quantité"
+              ],
+              [
+                "Exemples",
+                "Hibiscus, manguier",
+                "Mil, maïs"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "De la fécondation au fruit",
+          "contenu": [
+            "Après la pollinisation, le grain de pollen déposé sur le stigmate **germe** : il émet un **tube pollinique** qui descend dans le style jusqu'à l'**ovule**. Une cellule reproductrice mâle passe dans l'ovule et s'unit à la cellule femelle : c'est la **fécondation**. Elle donne une **cellule-œuf** qui forme l'embryon de la future plante.",
+            "Après la fécondation, les **pétales** et les **étamines** se **flétrissent** et tombent. L'**ovule fécondé** se transforme en **graine**, qui contient l'embryon (la plantule) et des réserves. L'**ovaire** grossit et devient le **fruit**, qui protège les graines et aide parfois à leur dispersion. Dans la mangue, le noyau renferme la graine et la chair est la paroi de l'ovaire."
+          ],
+          "methode": {
+            "titre": "Raconter la formation d’un fruit",
+            "etapes": [
+              "Nommer la pollinisation : le pollen arrive sur le stigmate.",
+              "Décrire le tube pollinique qui atteint l’ovule.",
+              "Dire que la fécondation transforme l’ovule en graine.",
+              "Dire que l’ovaire devient le fruit."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "De la graine à la nouvelle plante",
+      "introduction": [
+        "Au début de l'hivernage, les paysans de la région de Kaolack sèment l'arachide et le mil. Ils savent que la graine ne germera que si le sol est assez humide : la germination obéit à des conditions précises."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Structure d’une graine et germination",
+          "contenu": [
+            "Une **graine**, par exemple celle du niébé ou de l'arachide, comporte une **plantule** (l'embryon, avec une petite racine, une petite tige et des petites feuilles), des **réserves** stockées dans les **cotylédons** et un **tégument**, une enveloppe qui protège l'ensemble. Quand les conditions sont favorables, la graine **germe** : la racine perce le tégument et s'enfonce dans le sol, la tige se dresse et les premières feuilles apparaissent.",
+            "La plantule vit d'abord sur les **réserves** des cotylédons, puis, quand ses feuilles sont vertes, elle fabrique sa propre nourriture. Les cotylédons se **flétrissent** alors. Un **semis** réussi donne une jeune plante capable de croître, de fleurir à son tour et de produire de nouvelles graines : le cycle est bouclé."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Les conditions de la germination",
+          "contenu": [
+            "La germination exige trois conditions : de l'**eau** (humidité qui gonfle la graine), de l'**air** (dioxygène pour respirer) et une **température** douce. La **lumière** n'est pas indispensable pour de nombreuses graines. On le montre par une **expérience** : on place des graines de haricot sur du coton humide (germent), sur du coton sec (ne germent pas), sous l'eau (ne germent pas, car il manque l'air) et dans un réfrigérateur (ne germent pas, car il fait trop froid).",
+            "Dans chaque montage, **un seul facteur change** et les autres restent identiques : c'est ce qui permet de conclure. Le montage complet (coton humide, air, température ambiante) sert de **témoin**. Les agriculteurs utilisent ces résultats : ils sèment après les premières pluies et enfouissent les graines à faible profondeur pour qu'elles reçoivent de l'air."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Lire une expérience de germination",
+              "enonce": "Quatre boîtes contiennent chacune dix graines de niébé : A (coton humide, 28 degrés), B (coton sec, 28 degrés), C (graines immergées, 28 degrés), D (coton humide, 4 degrés). Après une semaine, seules les graines de A ont germé. Que conclure ?",
+              "etapes": [
+                "B ne germe pas : sans eau, pas de germination.",
+                "C ne germe pas : sans air (immergées), pas de germination.",
+                "D ne germe pas : à 4 degrés, la température est trop basse."
+              ],
+              "conclusion": "La germination exige de l'eau, de l'air et une température convenable."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Légender une fleur",
+      "enonce": "Dis quelle pièce de la fleur : a) produit le pollen ; b) contient les ovules ; c) attire les insectes ; d) protège le bouton.",
+      "corrige_etapes": [
+        "a) Les étamines produisent le pollen.",
+        "b) L'ovaire, dans le pistil, contient les ovules.",
+        "c) Les pétales colorés attirent les insectes.",
+        "d) Les sépales protègent le bouton."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Ovule et ovaire",
+      "enonce": "Après la fécondation, dis ce que deviennent : a) l'ovule fécondé ; b) l'ovaire ; c) les pétales.",
+      "corrige_etapes": [
+        "a) L'ovule fécondé devient la graine.",
+        "b) L'ovaire devient le fruit.",
+        "c) Les pétales se flétrissent et tombent, car ils ne servent plus."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Pollinisation",
+      "enonce": "Pour chaque plante, dis si elle est pollinisée par les insectes ou par le vent : hibiscus, mil, manguier, maïs.",
+      "corrige_etapes": [
+        "Hibiscus et manguier : insectes, car leurs fleurs sont colorées et riches en nectar.",
+        "Mil et maïs : vent, car leurs fleurs sont discrètes et produisent beaucoup de pollen."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Un papayer sans fruit",
+      "enonce": "Un cultivateur de Mbour a un papayer qui fleurit mais ne donne jamais de fruit. Propose une explication.",
+      "corrige_etapes": [
+        "Le papayer a des fleurs unisexuées : certains pieds portent seulement des fleurs mâles.",
+        "Un pied mâle n'a pas de pistil, donc pas d'ovaire ni de fruit.",
+        "Pour avoir des papayes, il faut des pieds avec des fleurs femelles et un pied mâle à proximité."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Interpréter la germination",
+      "enonce": "Des graines de haricot sont placées : en A sur du coton humide, en B sur du coton sec, en C sous l'eau. Seules celles de A germent. Quelles conclusions tires-tu ? Quel est le rôle de A ?",
+      "corrige_etapes": [
+        "B montre que l'eau est nécessaire.",
+        "C montre que l'air est nécessaire : sous l'eau, il manque du dioxygène.",
+        "A sert de témoin : toutes les conditions sont réunies, donc la graine germe."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Du pollen au fruit",
+      "enonce": "Sujet : explique, en cinq étapes, comment une fleur de manguier devient une mangue, puis comment la graine donnera un nouveau manguier. Nomme les pièces de la fleur impliquées.",
+      "corrige_etapes": [
+        "1. Les étamines produisent le pollen ; des insectes le transportent jusqu'au stigmate du pistil (pollinisation).",
+        "2. Le pollen émet un tube qui descend dans le style jusqu'à l'ovule.",
+        "3. La fécondation a lieu : l'ovule fécondé devient la graine.",
+        "4. L'ovaire grossit et devient le fruit, la mangue ; les pétales tombent.",
+        "5. Placée dans un sol humide, aéré et à bonne température, la graine germe et donne un jeune manguier."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Le calice est formé :",
+      "options": [
+        "Des sépales",
+        "Des pétales",
+        "Des étamines",
+        "Du pistil"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le calice est l’ensemble des sépales."
+    },
+    {
+      "question": "Les organes mâles de la fleur sont :",
+      "options": [
+        "Les étamines",
+        "Le pistil",
+        "Les pétales",
+        "Les sépales"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elles portent les anthères et le pollen."
+    },
+    {
+      "question": "L'organe femelle est :",
+      "options": [
+        "Le pistil",
+        "L’étamine",
+        "Le pétale",
+        "Le calice"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il contient l’ovaire et les ovules."
+    },
+    {
+      "question": "La pollinisation est :",
+      "options": [
+        "Le transport du pollen vers le stigmate",
+        "La formation du fruit",
+        "La germination",
+        "La chute des pétales"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est un transport, pas une union."
+    },
+    {
+      "question": "Une fleur colorée et parfumée est souvent pollinisée par :",
+      "options": [
+        "Les insectes",
+        "Le vent",
+        "La pluie",
+        "Le sol"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les insectes sont attirés par les couleurs et le nectar."
+    },
+    {
+      "question": "Après la fécondation, l'ovule devient :",
+      "options": [
+        "La graine",
+        "Le fruit",
+        "La racine",
+        "Le pétale"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’ovule fécondé se transforme en graine."
+    },
+    {
+      "question": "Après la fécondation, l'ovaire devient :",
+      "options": [
+        "Le fruit",
+        "La graine",
+        "La feuille",
+        "Le stigmate"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il grossit et protège les graines."
+    },
+    {
+      "question": "Les cotylédons contiennent :",
+      "options": [
+        "Des réserves",
+        "Du pollen",
+        "Du nectar",
+        "Des spores"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils nourrissent la plantule."
+    },
+    {
+      "question": "Une graine a besoin pour germer de :",
+      "options": [
+        "Eau, air et température convenable",
+        "Seulement de sel",
+        "Seulement de lumière",
+        "D’un animal"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ces trois conditions sont indispensables."
+    },
+    {
+      "question": "Dans une expérience de germination, le montage témoin :",
+      "options": [
+        "Réunit toutes les conditions",
+        "Est toujours sans eau",
+        "Est sous l’eau",
+        "Est dans le noir et au froid"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il sert de référence."
+    },
+    {
+      "question": "Le tégument de la graine :",
+      "options": [
+        "Protège la graine",
+        "Produit le pollen",
+        "Fabrique les fruits",
+        "Capte la lumière"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est l’enveloppe de la graine."
+    }
+  ],
+  "fiche_memo": [
+    "Fleur : sépales, pétales, étamines (mâles, pollen), pistil (femelle, ovules).",
+    "Pollinisation : transport du pollen vers le stigmate, par les insectes ou le vent.",
+    "Fécondation : union d'une cellule du pollen et de l'ovule.",
+    "Ovule fécondé devient graine ; ovaire devient fruit.",
+    "Graine : plantule, réserves (cotylédons) et tégument.",
+    "Germination : eau, air et température convenable."
+  ],
+  "lexique": [
+    {
+      "terme": "Étamine",
+      "definition": "Organe mâle de la fleur qui produit le pollen."
+    },
+    {
+      "terme": "Pistil",
+      "definition": "Organe femelle de la fleur : stigmate, style et ovaire."
+    },
+    {
+      "terme": "Pollinisation",
+      "definition": "Transport du pollen des étamines jusqu’au stigmate."
+    },
+    {
+      "terme": "Ovule",
+      "definition": "Cellule reproductrice femelle contenue dans l’ovaire."
+    },
+    {
+      "terme": "Cotylédon",
+      "definition": "Partie de la graine qui contient des réserves."
+    },
+    {
+      "terme": "Germination",
+      "definition": "Début du développement d’une graine en nouvelle plante."
+    },
+    {
+      "terme": "Tube pollinique",
+      "definition": "Tube émis par le grain de pollen qui conduit à l’ovule."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Structure",
+      "front": "Pièces d'une fleur complète ?",
+      "back": "Sépales, pétales, étamines et pistil."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu'est-ce que la pollinisation ?",
+      "back": "Le transport du pollen des étamines vers le stigmate."
+    },
+    {
+      "tag": "Cause et effet",
+      "front": "Que deviennent l'ovule et l'ovaire ?",
+      "back": "L'ovule devient la graine, l'ovaire devient le fruit."
+    },
+    {
+      "tag": "Structure",
+      "front": "Que contient une graine ?",
+      "back": "Une plantule, des réserves (cotylédons) et un tégument."
+    },
+    {
+      "tag": "Conditions",
+      "front": "Que faut-il pour germer ?",
+      "back": "De l'eau, de l'air et une température convenable."
+    },
+    {
+      "tag": "Comparaison",
+      "front": "Insectes ou vent ?",
+      "back": "Fleur colorée et parfumée : insectes. Fleur discrète avec beaucoup de pollen : vent."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : La reproduction des êtres vivants",
+  "resume_court": "Identifier les pièces d’une fleur, expliquer la pollinisation par les insectes et par le vent, relier la fécondation à la formation du fruit et de la graine, et décrire la germination et ses conditions.",
+  "schemas": [
+    {
+      "id": "5e-svt-07-fleur",
+      "titre": "La fleur, le fruit et la graine",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Organisation d'une fleur et devenir de ses organes après la fécondation : ovule en graine, ovaire en fruit\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La fleur et la formation du fruit</text>\n  <rect x=\"20\" y=\"44\" width=\"320\" height=\"120\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"180\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Pièces protectrices</text>\n  <text x=\"180\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">sépales verts (calice)</text><text x=\"180\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">pétales colorés (corolle)</text><text x=\"180\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">protègent et attirent les insectes</text>\n  <rect x=\"380\" y=\"44\" width=\"150\" height=\"120\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"455\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Étamines</text><text x=\"455\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">organe mâle</text><text x=\"455\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">grains de pollen</text>\n  <rect x=\"550\" y=\"44\" width=\"150\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"625\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Pistil</text><text x=\"625\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">organe femelle</text><text x=\"625\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">ovaire et ovules</text><text x=\"625\" y=\"136\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">stigmate au sommet</text>\n  <text x=\"360\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Après la pollinisation et la fécondation</text>\n  <rect x=\"20\" y=\"216\" width=\"210\" height=\"90\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"125\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Ovule fécondé</text><text x=\"125\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">devient la graine</text>\n  <rect x=\"250\" y=\"216\" width=\"210\" height=\"90\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"355\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Ovaire</text><text x=\"355\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">devient le fruit</text>\n  <rect x=\"480\" y=\"216\" width=\"220\" height=\"90\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"590\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Graine + eau, air,</text><text x=\"590\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">température douce</text><text x=\"590\" y=\"282\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">germination</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Pièces protectrices : sépales et pétales."
+        },
+        {
+          "num": 2,
+          "label": "Pièces reproductrices : étamines (pollen) et pistil (ovules)."
+        },
+        {
+          "num": 3,
+          "label": "Après la fécondation : l'ovule devient la graine, l'ovaire devient le fruit."
+        }
+      ]
+    }
+  ]
+}

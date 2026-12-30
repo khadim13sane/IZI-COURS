@@ -1,0 +1,532 @@
+{
+  "id": "5eme-svt-06-reproduction-animaux",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "svt",
+  "numero_chapitre": 6,
+  "titre_chapitre": "La reproduction chez les animaux",
+  "duree_heures": 8,
+  "objectifs_pedagogiques": [
+    "Identifier les cellules reproductrices (spermatozoïde et ovule) et définir la fécondation.",
+    "Distinguer fécondation interne et fécondation externe, ainsi qu’animaux ovipares et vivipares.",
+    "Différencier développement direct et développement indirect avec métamorphose.",
+    "Suivre le cycle de vie d’un animal en classant ses étapes."
+  ],
+  "prerequis": [
+    "Les êtres vivants se reproduisent.",
+    "Le mâle et la femelle.",
+    "La notion de cellule."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "La poule est :",
+      "options": [
+        "ovipare",
+        "vivipare",
+        "une plante",
+        "un fossile"
+      ],
+      "correctIndex": 0,
+      "explanation": "La poule pond des œufs : elle est ovipare."
+    },
+    {
+      "question": "Un têtard devient :",
+      "options": [
+        "une grenouille",
+        "un poisson",
+        "un oiseau",
+        "un lézard"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le têtard est la larve de la grenouille."
+    },
+    {
+      "question": "La chèvre met au monde :",
+      "options": [
+        "des petits vivants",
+        "des œufs durs",
+        "des graines",
+        "des spores"
+      ],
+      "correctIndex": 0,
+      "explanation": "La chèvre est vivipare."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Cellules reproductrices et fécondation",
+      "introduction": [
+        "À Ziguinchor, pendant l'hivernage, les mares résonnent du chant des grenouilles. Quelques semaines plus tard, de petits têtards y grouillent. Comment passe-t-on d'un couple de grenouilles à des centaines de nouveaux individus ? La réponse se trouve dans l'union de deux cellules."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Le spermatozoïde, l’ovule et la fécondation",
+          "contenu": [
+            "La **reproduction sexuée** nécessite l'union de deux **cellules reproductrices**. La cellule reproductrice **mâle** est le **spermatozoïde**, petit et mobile, qui possède un flagelle pour nager. La cellule reproductrice **femelle** est l'**ovule**, plus grosse et immobile, riche en réserves. Les mâles les fabriquent dans les **testicules**, les femelles dans les **ovaires**.",
+            "L'union d'un spermatozoïde et d'un ovule s'appelle la **fécondation**. Elle donne une **cellule-œuf**, qui se divise de nombreuses fois pour former un **embryon**, puis un nouvel individu. Le nouvel individu hérite de caractères de ses deux parents : c'est pourquoi un chevreau ressemble à sa mère et à son père sans être identique à l'un ni à l'autre."
+          ],
+          "tableau": {
+            "titre": "Les cellules reproductrices",
+            "headers": [
+              "Cellule",
+              "Sexe",
+              "Caractères",
+              "Lieu de production"
+            ],
+            "rows": [
+              [
+                "Spermatozoïde",
+                "Mâle",
+                "Petit, mobile, avec flagelle",
+                "Testicules"
+              ],
+              [
+                "Ovule",
+                "Femelle",
+                "Gros, immobile, riche en réserves",
+                "Ovaires"
+              ],
+              [
+                "Cellule-œuf",
+                "Résultat de la fécondation",
+                "Première cellule du futur individu",
+                "Après l’union des deux cellules"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Fécondation interne et fécondation externe",
+          "contenu": [
+            "La fécondation est **interne** lorsque le spermatozoïde rencontre l'ovule **dans le corps de la femelle** : c'est le cas des mammifères, des oiseaux, des reptiles et des insectes. Les spermatozoïdes sont déposés dans les voies génitales de la femelle, ce qui protège les cellules et augmente les chances de rencontre.",
+            "La fécondation est **externe** lorsqu'elle a lieu **dans l'eau**, en dehors du corps : c'est le cas de la plupart des poissons et des amphibiens comme la grenouille. La femelle pond ses ovules, le mâle dépose ses spermatozoïdes dessus. Beaucoup de cellules sont perdues, c'est pourquoi les animaux à fécondation externe produisent des **centaines ou des milliers** d'ovules. À l'inverse, ceux à fécondation interne en produisent moins mais protègent mieux leur descendance."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confonds pas fécondation (union des cellules) et accouplement (rapprochement des deux adultes), ni fécondation interne ou externe (où elle a lieu) et ovipare ou vivipare (où se développe l'embryon). Une poule a une fécondation interne et pond des œufs : elle est interne et ovipare. Une grenouille a une fécondation externe et pond des œufs : elle est externe et ovipare."
+        }
+      ],
+      "schema_ids": [
+        "5e-svt-06-reproduction"
+      ]
+    },
+    {
+      "titre": "Ovipares et vivipares",
+      "introduction": [
+        "Au marché de Rufisque, on trouve des œufs de poule, des chevreaux vivants et du poisson frais. Les œufs et les chevreaux sont tous deux des débuts de vie, mais le chemin qui y mène est très différent."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Deux manières de se développer",
+          "contenu": [
+            "Chez les **ovipares**, la femelle **pond des œufs** dans le milieu extérieur ; l'embryon se développe **hors du corps** de la mère grâce aux **réserves** de l'œuf. C'est le cas de la poule, de la tortue, des poissons, des grenouilles et du criquet. L'œuf est protégé par une **coquille** (oiseaux, reptiles), par une **gelée** (amphibiens) ou par une **enveloppe fine** (poissons).",
+            "Chez les **vivipares**, l'embryon se développe **dans l'utérus** de la femelle et reçoit directement les **nutriments** de la mère par le placenta, jusqu'à la **naissance**. C'est le cas de la chèvre, de la vache, du lion et de l'espèce humaine. Après la naissance, les petits sont nourris au **lait maternel** : ce sont des **mammifères**."
+          ],
+          "tableau": {
+            "titre": "Ovipares et vivipares",
+            "headers": [
+              "Critère",
+              "Ovipare",
+              "Vivipare"
+            ],
+            "rows": [
+              [
+                "Où se développe l’embryon ?",
+                "Dans un œuf, hors du corps de la mère",
+                "Dans l’utérus de la mère"
+              ],
+              [
+                "Qui nourrit l’embryon ?",
+                "Les réserves de l’œuf",
+                "La mère, par le placenta"
+              ],
+              [
+                "Exemples",
+                "Poule, tortue, thiof, criquet",
+                "Chèvre, vache, lion, être humain"
+              ],
+              [
+                "Nombre de petits",
+                "Souvent nombreux",
+                "Peu nombreux"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Compter et comparer",
+          "contenu": [
+            "La **protection** des petits explique en partie le nombre de descendants. Un **thiof** pond des **milliers** d'œufs, mais très peu survivent, car ils sont mangés ou emportés. Une **chèvre** met au monde **un à trois** chevreaux, qui sont gardés et allaités : presque tous survivent. Plus les soins parentaux sont importants, moins il y a de petits.",
+            "Pour comparer deux animaux, on répond à quatre questions : où a lieu la **fécondation** ? où se développe l'**embryon** ? combien de **petits** naissent-ils ? les parents s'occupent-ils d'eux ? Cette grille permet de décrire n'importe quel animal sans le connaître d'avance."
+          ],
+          "methode": {
+            "titre": "Décrire la reproduction d’un animal",
+            "etapes": [
+              "Dire où a lieu la fécondation : interne ou externe.",
+              "Dire où se développe l’embryon : œuf ou utérus.",
+              "Indiquer le nombre approximatif de petits.",
+              "Conclure : ovipare ou vivipare."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Développement direct et développement indirect",
+      "introduction": [
+        "Au bord d'une mare de Kédougou, un enfant observe un têtard qui nage comme un petit poisson. Quelques semaines plus tard, le même animal marche sur le bord avec quatre pattes : le jeune ne ressemble pas à l'adulte."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Deux types de développement",
+          "contenu": [
+            "Dans un **développement direct**, le petit **ressemble déjà à l'adulte** à la naissance ou à l'éclosion : il grandit sans changer de forme. C'est le cas du chevreau, du poussin, du petit poisson. Dans un **développement indirect**, le jeune, appelé **larve**, est **très différent** de l'adulte et subit une transformation complète : la **métamorphose**.",
+            "Le **têtard** de la grenouille respire par des branchies et nage avec une queue ; il se transforme en grenouille avec des poumons et quatre pattes. La **chenille** du papillon mange des feuilles ; elle devient une **chrysalide** immobile, puis un papillon adulte qui boit du nectar. La larve et l'adulte occupent souvent des **milieux** et des **régimes alimentaires** différents, ce qui limite la concurrence entre eux."
+          ],
+          "tableau": {
+            "titre": "Direct ou indirect",
+            "headers": [
+              "Type",
+              "Définition",
+              "Exemples"
+            ],
+            "rows": [
+              [
+                "Développement direct",
+                "Le petit ressemble à l’adulte",
+                "Chevreau, poussin, petit poisson"
+              ],
+              [
+                "Développement indirect",
+                "Le jeune est une larve qui se métamorphose",
+                "Têtard puis grenouille ; chenille puis papillon"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "3.2",
+          "titre": "Un cycle de vie complet",
+          "contenu": [
+            "Un **cycle de vie** décrit toutes les étapes qui relient un individu à ses descendants. Pour la **grenouille** : adultes, accouplement, fécondation externe dans l'eau, œufs en gelée, têtard, têtard à pattes, jeune grenouille, adulte. Pour le **papillon** : œuf, chenille, chrysalide, adulte. Pour le **poulet** : œuf, poussin, jeune, adulte.",
+            "Connaître le cycle permet d'agir : détruire les larves de moustiques dans les eaux stagnantes est plus facile que de chasser les adultes. De même, protéger les mares où se reproduisent les grenouilles aide à garder un équilibre naturel, car elles mangent beaucoup d'insectes."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Classer des étapes",
+              "enonce": "Remets dans l'ordre les étapes d'un papillon : chrysalide, œuf, adulte, chenille.",
+              "etapes": [
+                "Le cycle commence par l'œuf pondu par la femelle.",
+                "De l'œuf sort une chenille, qui grossit en mangeant des feuilles.",
+                "La chenille devient une chrysalide immobile, qui se transforme."
+              ],
+              "conclusion": "Ordre : œuf, chenille, chrysalide, adulte. Le développement est indirect."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Ovipare ou vivipare",
+      "enonce": "Classe ces animaux en ovipares ou vivipares : poule, chèvre, tortue, lion, thiof, vache.",
+      "corrige_etapes": [
+        "Ovipares : la poule, la tortue et le thiof, qui pondent des œufs.",
+        "Vivipares : la chèvre, le lion et la vache, dont l'embryon se développe dans l'utérus."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Fécondation interne ou externe",
+      "enonce": "Dis si la fécondation est interne ou externe chez : a) la grenouille ; b) la poule ; c) un poisson comme le thiof ; d) la vache.",
+      "corrige_etapes": [
+        "a) Externe : elle a lieu dans l'eau.",
+        "b) Interne : elle a lieu dans le corps de la poule.",
+        "c) Externe, dans l'eau, comme chez la plupart des poissons.",
+        "d) Interne : elle a lieu dans le corps de la vache."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Ordre des étapes",
+      "enonce": "Range dans l'ordre les étapes de la grenouille : grenouille adulte, œuf, têtard à quatre pattes, têtard à queue.",
+      "corrige_etapes": [
+        "Œuf, têtard à queue, têtard à quatre pattes, grenouille adulte.",
+        "Le développement est indirect, car le têtard est très différent de l'adulte."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Pourquoi tant d’œufs ?",
+      "enonce": "Un thiof pond des milliers d'œufs et une chèvre n'a qu'un ou deux petits. Explique cette différence.",
+      "corrige_etapes": [
+        "Chez le thiof, la fécondation est externe et les œufs sont peu protégés : beaucoup sont mangés ou perdus.",
+        "Il en pond donc des milliers pour que quelques-uns survivent.",
+        "La chèvre protège ses petits dans l'utérus puis les allaite : presque tous survivent, donc elle en produit peu."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Une larve de moustique",
+      "enonce": "La larve du moustique vit dans l'eau stagnante et se transforme en adulte volant. Quel type de développement est-ce ? Comment utiliser cette connaissance pour limiter le paludisme ?",
+      "corrige_etapes": [
+        "C'est un développement indirect : la larve est très différente de l'adulte et subit une métamorphose.",
+        "On peut supprimer les eaux stagnantes (flaques, pneus) ou les recouvrir, ce qui empêche le développement des larves.",
+        "Moins de moustiques adultes signifie moins de risque de paludisme."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Étude de deux animaux",
+      "enonce": "Sujet : compare la poule et la chèvre (fécondation, lieu de développement de l'embryon, nombre de petits, type de développement). Puis compare la grenouille et le chevreau pour le développement du jeune.",
+      "corrige_etapes": [
+        "Poule : fécondation interne, embryon dans un œuf pondu (ovipare), quelques œufs par ponte, développement direct (le poussin ressemble à l'adulte).",
+        "Chèvre : fécondation interne, embryon dans l'utérus (vivipare), un à trois petits, développement direct.",
+        "Grenouille : développement indirect (têtard puis métamorphose) ; chevreau : développement direct, car il ressemble déjà à une chèvre en plus petit."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "La cellule reproductrice mâle est :",
+      "options": [
+        "Le spermatozoïde",
+        "L’ovule",
+        "La spore",
+        "Le pollen"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il est petit et mobile."
+    },
+    {
+      "question": "L'ovule est produit par :",
+      "options": [
+        "Les ovaires",
+        "Les testicules",
+        "Les poumons",
+        "Les branchies"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les ovaires sont les organes reproducteurs femelles."
+    },
+    {
+      "question": "La fécondation est :",
+      "options": [
+        "L’union du spermatozoïde et de l’ovule",
+        "Un repas",
+        "Une pluie",
+        "Un abri"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle donne la cellule-œuf."
+    },
+    {
+      "question": "Une fécondation externe se fait :",
+      "options": [
+        "Dans l’eau, hors du corps",
+        "Dans l’utérus",
+        "Dans le nid uniquement",
+        "Dans le sol"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est le cas de la plupart des poissons."
+    },
+    {
+      "question": "Un animal ovipare :",
+      "options": [
+        "Pond des œufs",
+        "Met au monde des petits vivants",
+        "Fabrique des spores",
+        "Pollinise"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’embryon se développe dans l’œuf."
+    },
+    {
+      "question": "Un animal vivipare :",
+      "options": [
+        "Développe son embryon dans l’utérus",
+        "Pond des œufs",
+        "Produit des graines",
+        "Produit du pollen"
+      ],
+      "correctIndex": 0,
+      "explanation": "La mère nourrit l’embryon."
+    },
+    {
+      "question": "Le têtard est :",
+      "options": [
+        "La larve de la grenouille",
+        "Un oiseau",
+        "Un poisson adulte",
+        "Un reptile"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il se métamorphose en grenouille."
+    },
+    {
+      "question": "Un développement direct signifie que :",
+      "options": [
+        "Le petit ressemble à l’adulte",
+        "Le petit est une larve",
+        "Il y a une chrysalide",
+        "Il n’y a pas de petit"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exemple : le poussin."
+    },
+    {
+      "question": "La métamorphose est :",
+      "options": [
+        "Une transformation complète de la larve en adulte",
+        "Un repas",
+        "Une fécondation",
+        "Une ponte"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle caractérise le développement indirect."
+    },
+    {
+      "question": "L'ordre correct pour le papillon est :",
+      "options": [
+        "Œuf, chenille, chrysalide, adulte",
+        "Chenille, œuf, adulte, chrysalide",
+        "Adulte, œuf, chrysalide, chenille",
+        "Œuf, adulte, chenille, chrysalide"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le cycle commence par l’œuf."
+    },
+    {
+      "question": "Un animal qui allaite ses petits est :",
+      "options": [
+        "Un mammifère",
+        "Un reptile",
+        "Un poisson",
+        "Un insecte"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les mammifères nourrissent leurs petits de lait."
+    }
+  ],
+  "fiche_memo": [
+    "Reproduction sexuée : union d'un spermatozoïde et d'un ovule, la fécondation, qui donne une cellule-œuf.",
+    "Fécondation interne : dans le corps de la femelle. Externe : dans l'eau.",
+    "Ovipare : œufs pondus. Vivipare : embryon dans l'utérus.",
+    "Plus les petits sont protégés, moins il y en a.",
+    "Développement direct : le petit ressemble à l'adulte. Indirect : larve puis métamorphose.",
+    "Cycle du papillon : œuf, chenille, chrysalide, adulte."
+  ],
+  "lexique": [
+    {
+      "terme": "Fécondation",
+      "definition": "Union d’un spermatozoïde et d’un ovule."
+    },
+    {
+      "terme": "Cellule-œuf",
+      "definition": "Première cellule d’un nouvel individu, issue de la fécondation."
+    },
+    {
+      "terme": "Ovipare",
+      "definition": "Animal qui pond des œufs."
+    },
+    {
+      "terme": "Vivipare",
+      "definition": "Animal dont l’embryon se développe dans le corps de la mère."
+    },
+    {
+      "terme": "Larve",
+      "definition": "Jeune d’un animal à développement indirect, différent de l’adulte."
+    },
+    {
+      "terme": "Métamorphose",
+      "definition": "Transformation de la larve en adulte."
+    },
+    {
+      "terme": "Chrysalide",
+      "definition": "Stade immobile du papillon entre la chenille et l’adulte."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu'est-ce que la fécondation ?",
+      "back": "L'union d'un spermatozoïde et d'un ovule, qui donne une cellule-œuf."
+    },
+    {
+      "tag": "Comparaison",
+      "front": "Fécondation interne ou externe ?",
+      "back": "Interne : dans le corps de la femelle. Externe : dans l'eau."
+    },
+    {
+      "tag": "Comparaison",
+      "front": "Ovipare ou vivipare ?",
+      "back": "Ovipare : œufs pondus. Vivipare : embryon dans l'utérus."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu'est-ce que la métamorphose ?",
+      "back": "La transformation de la larve en adulte."
+    },
+    {
+      "tag": "Cycle",
+      "front": "Étapes du papillon ?",
+      "back": "Œuf, chenille, chrysalide, adulte."
+    },
+    {
+      "tag": "Cause et effet",
+      "front": "Pourquoi le thiof pond-il des milliers d'œufs ?",
+      "back": "Les œufs sont peu protégés : il en faut beaucoup pour que quelques-uns survivent."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : La reproduction des êtres vivants",
+  "resume_court": "Identifier les cellules reproductrices, définir la fécondation, distinguer fécondation interne et externe, animaux ovipares et vivipares, développement direct et indirect avec métamorphose, et suivre un exemple complet (poule, chèvre, grenouille, papillon).",
+  "schemas": [
+    {
+      "id": "5e-svt-06-reproduction",
+      "titre": "De la fécondation au nouvel individu",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Fécondation puis développement : cellule-œuf, œuf pondu ou embryon dans l'utérus, développement direct ou indirect\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">De la fécondation au nouvel individu</text>\n  <rect x=\"20\" y=\"44\" width=\"150\" height=\"64\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"95\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Spermatozoïde</text><text x=\"95\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">(cellule mâle)</text>\n  <rect x=\"20\" y=\"124\" width=\"150\" height=\"64\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"95\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Ovule</text><text x=\"95\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">(cellule femelle)</text>\n  <line x1=\"170\" y1=\"116\" x2=\"216\" y2=\"116\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"216,108 230,116 216,124\" fill=\"#0F172A\"/>\n  <rect x=\"230\" y=\"84\" width=\"150\" height=\"64\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"305\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Fécondation</text><text x=\"305\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">cellule-œuf</text>\n  <line x1=\"380\" y1=\"116\" x2=\"426\" y2=\"116\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"426,108 440,116 426,124\" fill=\"#0F172A\"/>\n  <rect x=\"440\" y=\"44\" width=\"260\" height=\"64\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"570\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Ovipare : œuf pondu</text><text x=\"570\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">poule, tortue, poisson, criquet</text>\n  <rect x=\"440\" y=\"124\" width=\"260\" height=\"64\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"570\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Vivipare : embryon dans l'utérus</text><text x=\"570\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">chèvre, vache, lion, être humain</text>\n  <text x=\"360\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Développement direct ou indirect</text>\n  <rect x=\"20\" y=\"238\" width=\"330\" height=\"76\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"185\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Direct : le petit ressemble à l'adulte</text><text x=\"185\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">poussin, chevreau, petit poisson</text>\n  <rect x=\"370\" y=\"238\" width=\"330\" height=\"76\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"535\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Indirect : larve puis métamorphose</text><text x=\"535\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">têtard, grenouille ; chenille, papillon</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Le spermatozoïde et l'ovule s'unissent : c'est la fécondation, qui donne une cellule-œuf."
+        },
+        {
+          "num": 2,
+          "label": "Ovipare : l'embryon se développe dans un œuf pondu. Vivipare : il se développe dans l'utérus."
+        },
+        {
+          "num": 3,
+          "label": "Développement direct : le petit ressemble à l'adulte. Indirect : une larve se métamorphose."
+        }
+      ]
+    }
+  ]
+}

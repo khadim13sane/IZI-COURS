@@ -1,0 +1,538 @@
+{
+  "id": "5eme-svt-10-genese-evolution-sols",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "svt",
+  "numero_chapitre": 10,
+  "titre_chapitre": "La genèse et l’évolution des sols",
+  "duree_heures": 8,
+  "objectifs_pedagogiques": [
+    "Décrire les grandes étapes de formation d’un sol à partir d’une roche mère.",
+    "Identifier les causes naturelles et humaines de dégradation des sols.",
+    "Expliquer les techniques de protection et de restauration des sols au Sénégal.",
+    "Interpréter une expérience montrant le rôle de la végétation contre l’érosion."
+  ],
+  "prerequis": [
+    "Les constituants et le profil d’un sol.",
+    "Le rôle des êtres vivants du sol.",
+    "Les saisons au Sénégal : saison sèche et hivernage."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Un sol se forme à partir :",
+      "options": [
+        "d'une roche mère",
+        "d'un nuage",
+        "du sel marin",
+        "de l'air"
+      ],
+      "correctIndex": 0,
+      "explanation": "La roche mère se fragmente et donne les particules du sol."
+    },
+    {
+      "question": "Un sol nu, sans plantes, est :",
+      "options": [
+        "plus facilement emporté",
+        "mieux protégé",
+        "plus fertile",
+        "toujours humide"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sans végétation, la pluie et le vent l'emportent facilement."
+    },
+    {
+      "question": "Le reboisement sert à :",
+      "options": [
+        "fixer le sol avec les racines",
+        "détruire les arbres",
+        "polluer",
+        "creuser des carrières"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les racines retiennent la terre."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Comment naît un sol ?",
+      "introduction": [
+        "Sur une falaise rocheuse du cap Manuel, à Dakar, quelques touffes d'herbe poussent dans une fissure. Un jour, ces herbes auront créé un peu de terre. Un sol se forme ainsi, très lentement, à partir de la roche."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "L’altération de la roche mère",
+          "contenu": [
+            "Un sol se forme à partir d'une roche dure appelée **roche mère**. Sa formation, la **pédogenèse**, est **très lente** : plusieurs siècles pour quelques centimètres. La première étape est l'**altération** de la roche. L'**eau** s'infiltre dans les fissures et dissout certains minéraux, le **vent** charrie du sable qui érode la surface, les **écarts de température** entre le jour chaud et la nuit fraîche fissurent la roche, les **racines** s'enfoncent dans les cassures.",
+            "La roche se fragmente en blocs, puis en graviers, puis en grains de sable et en particules d'argile. On dit que la roche est **altérée**. Les particules obtenues, appelées **matériaux minéraux**, forment la base du sol, mais ne le rendent pas encore fertile : il leur manque la matière organique."
+          ],
+          "tableau": {
+            "titre": "Agents de l’altération",
+            "headers": [
+              "Agent",
+              "Action",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Eau",
+                "S’infiltre et dissout certains minéraux",
+                "Pluies de l’hivernage"
+              ],
+              [
+                "Vent",
+                "Emporte et frotte les grains de sable",
+                "Harmattan en saison sèche"
+              ],
+              [
+                "Température",
+                "Dilatation et contraction : la roche se fissure",
+                "Journée chaude, nuit fraîche"
+              ],
+              [
+                "Racines",
+                "Agrandissent les fentes",
+                "Arbres sur la roche"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Colonisation par les êtres vivants",
+          "contenu": [
+            "Sur la roche altérée s'installent les **plantes pionnières** : lichens, mousses, puis herbes. Leurs racines fixent les particules et leurs **débris** tombent au sol. Les **décomposeurs** (bactéries, champignons, vers) les transforment en **humus**, qui forme une fine couche sombre. Plus il y a d'humus, plus les plantes sont nombreuses, plus de débris sont produits : le sol s'**enrichit** en boucle.",
+            "Peu à peu, le sol s'**épaissit** et se **structure** en **horizons** : humus en haut, sable et argile au milieu, roche altérée en dessous, roche mère à la base. D'autres plantes, puis des arbustes et des arbres, remplacent les pionnières. On observe le même phénomène sur un champ abandonné : après quelques années de jachère, l'herbe reprend et le sol redevient fertile."
+          ],
+          "attention": "Méthode et pièges fréquents : dans une question sur la formation d'un sol, respecte l'ordre des étapes : altération de la roche, installation des plantes pionnières, enrichissement en humus, formation des horizons. Ne dis pas qu'un sol se forme « en quelques années » : c'est un phénomène très lent, alors que sa destruction peut être très rapide. Distingue aussi altération (fragmentation de la roche) et décomposition (transformation des débris vivants en humus)."
+        }
+      ],
+      "schema_ids": [
+        "5e-svt-10-genese"
+      ]
+    },
+    {
+      "titre": "Dégradation et appauvrissement des sols",
+      "introduction": [
+        "À Louga, au début de l'hivernage, de violentes averses creusent des rigoles dans un champ resté nu après la saison sèche. En quelques heures, la couche la plus fertile du sol est emportée. Un sol met des siècles à se former et peut disparaître en quelques saisons."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Les érosions",
+          "contenu": [
+            "Un sol laissé **nu**, sans couverture végétale, est facilement emporté. L'**érosion hydrique** est causée par les pluies violentes : l'eau ruisselle, creuse des rigoles puis des ravines et emporte les particules fines et l'humus vers les bas-fonds, les cours d'eau et la mer. L'**érosion éolienne** est causée par le vent, notamment l'**harmattan**, un vent chaud et sec de la saison sèche qui soulève le sable et la poussière.",
+            "L'érosion emporte d'abord la couche **superficielle**, la plus riche en humus : le sol s'appauvrit, les rendements agricoles baissent et le paysage se dégrade. Le sable emporté peut ensevelir des champs, des routes et des canaux : on parle d'**ensablement**. L'**érosion côtière** menace aussi des quartiers de Saint-Louis ou de Rufisque, où la mer avance."
+          ],
+          "tableau": {
+            "titre": "Deux érosions",
+            "headers": [
+              "Type",
+              "Agent",
+              "Conséquences"
+            ],
+            "rows": [
+              [
+                "Érosion hydrique",
+                "Pluies violentes, ruissellement",
+                "Rigoles, ravines, perte d’humus"
+              ],
+              [
+                "Érosion éolienne",
+                "Harmattan, vents secs",
+                "Sol soufflé, dunes qui avancent"
+              ],
+              [
+                "Érosion côtière",
+                "Vagues, houle",
+                "Recul du trait de côte"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Les actions humaines",
+          "contenu": [
+            "Les **feux de brousse** détruisent les herbes et la litière, brûlent l'humus et tuent les êtres vivants du sol. Le **déboisement** abusif (coupe de bois, fabrication de charbon) supprime les racines qui retiennent la terre. Le **surpâturage** (trop d'animaux sur une même zone) ronge l'herbe et tasse le sol. La **culture intensive** sans **jachère** ni fumure épuise les sels minéraux, comme dans le bassin arachidier.",
+            "Dans les zones côtières, le sel peut s'accumuler : c'est la **salinisation**. À Fatick, au Sine-Saloum, l'eau de mer remonte dans certaines terres à cause de la marée et des sécheresses : le sol devient blanc, salé, et plus aucune culture n'y pousse. La **désertification** est le stade extrême de cette dégradation : le sol perd sa capacité à porter la végétation."
+          ],
+          "methode": {
+            "titre": "Analyser une dégradation",
+            "etapes": [
+              "Décrire ce qu’on observe : sol nu, rigoles, croûte blanche.",
+              "Identifier l’agent : eau, vent, sel ou action humaine.",
+              "Expliquer le mécanisme : le sol est emporté ou appauvri.",
+              "Proposer une technique de protection adaptée."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Protéger et restaurer les sols",
+      "introduction": [
+        "Le long de la côte nord, entre Dakar et Saint-Louis, des filaos et des rôniers alignés protègent des champs de légumes contre le vent. Ailleurs, des paysans construisent de petites digues de pierres pour retenir l'eau des pluies. Ces gestes protègent le sol."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Les techniques de protection",
+          "contenu": [
+            "Pour **fixer** le sol, on plante des **haies brise-vent** et on **reboise** : les racines retiennent la terre et les feuilles ralentissent la pluie. La **Grande Muraille Verte**, projet africain, vise à créer une bande d'arbres à travers le Sahel, dont le Sénégal, pour freiner la désertification. Pour **ralentir le ruissellement**, on construit des **cordons pierreux** ou des diguettes en courbes de niveau.",
+            "Pour **enrichir** le sol, on pratique le **paillage** (couvrir de paille ou de feuilles), on apporte du **compost** ou du **fumier**, on fait la **rotation des cultures** (alterner mil, arachide, niébé) et on laisse des parcelles en **jachère**. Pour **éviter les feux**, on ouvre des pare-feux et on sensibilise les villages. Pour les sols salés, on construit de petits barrages anti-sel qui bloquent la remontée de l'eau de mer."
+          ],
+          "tableau": {
+            "titre": "Un problème, une technique",
+            "headers": [
+              "Problème",
+              "Technique",
+              "Effet"
+            ],
+            "rows": [
+              [
+                "Vent",
+                "Haie brise-vent, reboisement",
+                "Sol fixé, vent ralenti"
+              ],
+              [
+                "Ruissellement",
+                "Cordons pierreux, diguettes",
+                "Eau retenue, moins d’érosion"
+              ],
+              [
+                "Sol appauvri",
+                "Compost, fumier, jachère",
+                "Humus et sels minéraux restitués"
+              ],
+              [
+                "Salinisation",
+                "Barrage anti-sel",
+                "Remontée de l’eau salée freinée"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "3.2",
+          "titre": "Mettre en évidence le rôle de la végétation",
+          "contenu": [
+            "On peut montrer le rôle des plantes avec deux bacs inclinés remplis de la même terre. Le bac A est **nu** ; le bac B est couvert de **gazon**. On arrose les deux avec la **même quantité d'eau** au moyen d'un arrosoir et on recueille l'eau qui s'écoule en bas. L'eau du bac A est **trouble** et chargée de terre ; celle du bac B est **claire**.",
+            "Conclusion : les **racines** et les **feuilles** de la végétation retiennent le sol et freinent l'eau. Un seul facteur change, la présence de plantes. Dans les champs, on applique cette règle : ne jamais laisser un sol nu pendant l'hivernage, planter en **courbes de niveau** et garder des arbres. Protéger le sol, c'est protéger les récoltes de demain."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Choisir une technique",
+              "enonce": "Un champ de la région de Louga, sur un terrain en pente, perd sa terre à chaque forte pluie. Le propriétaire dispose de pierres ramassées dans le champ voisin. Que lui conseiller ?",
+              "etapes": [
+                "Le problème est le ruissellement qui emporte la terre : c'est de l'érosion hydrique.",
+                "Les pierres peuvent former des cordons suivant les courbes de niveau, qui freinent l'eau."
+              ],
+              "conclusion": "On construit des cordons pierreux en courbes de niveau et l'on y plante des herbes ou des arbustes pour fixer le sol."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Ordonner la formation d’un sol",
+      "enonce": "Range dans l'ordre : installation de plantes pionnières, altération de la roche mère, formation d'horizons, formation d'une couche d'humus.",
+      "corrige_etapes": [
+        "1. Altération de la roche mère par l'eau, le vent et la chaleur.",
+        "2. Installation de plantes pionnières.",
+        "3. Formation d'une couche d'humus.",
+        "4. Formation d'horizons distincts."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Cause ou technique",
+      "enonce": "Classe en « cause de dégradation » ou « technique de protection » : feu de brousse, paillage, surpâturage, haie brise-vent, jachère, déboisement.",
+      "corrige_etapes": [
+        "Causes de dégradation : feu de brousse, surpâturage, déboisement.",
+        "Techniques de protection : paillage, haie brise-vent, jachère."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Quel type d’érosion ?",
+      "enonce": "Dis s'il s'agit d'érosion hydrique ou éolienne : a) rigoles creusées après un orage ; b) sable soufflé par l'harmattan ; c) ravine dans un champ en pente.",
+      "corrige_etapes": [
+        "a) Érosion hydrique : c'est l'eau de pluie qui ruisselle.",
+        "b) Érosion éolienne : c'est le vent qui emporte le sable.",
+        "c) Érosion hydrique : le ruissellement creuse la pente."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Lire une expérience",
+      "enonce": "Deux bacs inclinés, A nu et B couvert de gazon, reçoivent 2 litres d'eau chacun. L'eau recueillie est trouble dans A et claire dans B. Conclus et dis pourquoi les deux bacs doivent avoir la même terre et la même quantité d'eau.",
+      "corrige_etapes": [
+        "La végétation retient la terre : l'eau qui coule sur B ne transporte presque pas de particules.",
+        "Les bacs doivent être identiques sauf pour un facteur, la présence de gazon.",
+        "Sinon on ne pourrait pas attribuer la différence au gazon : elle pourrait venir d'une autre cause."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Sine-Saloum",
+      "enonce": "Dans un village du Sine-Saloum, une terre autrefois cultivée est devenue blanche et salée. Explique la cause et propose deux mesures.",
+      "corrige_etapes": [
+        "Cause : la salinisation, c'est-à-dire l'accumulation de sel apportée par la remontée de l'eau de mer et l'évaporation.",
+        "Mesure 1 : construire des barrages anti-sel qui bloquent l'eau de mer.",
+        "Mesure 2 : replanter des palétuviers sur les rives et cultiver des plantes tolérantes au sel pour stabiliser le sol."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Plan de sauvetage",
+      "enonce": "Sujet : un village du bassin arachidier cultive de l'arachide chaque année sur les mêmes parcelles. Les rendements baissent, des rigoles apparaissent après les pluies et le vent soulève de la poussière. Explique ces trois observations puis propose un plan de protection en quatre actions.",
+      "corrige_etapes": [
+        "Les rendements baissent car la culture intensive sans jachère ni fumure épuise les sels minéraux et l'humus.",
+        "Les rigoles viennent de l'érosion hydrique : le sol nu est emporté par le ruissellement. La poussière vient de l'érosion éolienne.",
+        "Plan : 1. alterner les cultures (rotation avec mil et niébé) ; 2. apporter du fumier ou du compost ; 3. planter des haies brise-vent et des arbres ; 4. construire des cordons pierreux et laisser des parcelles en jachère."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "La roche dure à l'origine d'un sol s'appelle :",
+      "options": [
+        "La roche mère",
+        "Le sable",
+        "L’humus",
+        "La litière"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle est altérée puis transformée en particules."
+    },
+    {
+      "question": "La formation d'un sol est :",
+      "options": [
+        "Très lente",
+        "Instantanée",
+        "Impossible",
+        "Réalisée en un jour"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle demande plusieurs siècles."
+    },
+    {
+      "question": "Les plantes pionnières :",
+      "options": [
+        "S’installent les premières sur la roche altérée",
+        "Détruisent le sol",
+        "Poussent dans la mer",
+        "Produisent le sel"
+      ],
+      "correctIndex": 0,
+      "explanation": "Lichens, mousses et herbes les premières."
+    },
+    {
+      "question": "L'érosion hydrique est causée par :",
+      "options": [
+        "L’eau de pluie qui ruisselle",
+        "Le vent",
+        "Le sel",
+        "Le feu"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le ruissellement emporte les particules."
+    },
+    {
+      "question": "L'harmattan provoque surtout :",
+      "options": [
+        "L’érosion éolienne",
+        "L’érosion marine",
+        "Le paludisme",
+        "La pluie"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est un vent sec qui soulève le sable."
+    },
+    {
+      "question": "Les feux de brousse :",
+      "options": [
+        "Détruisent l’humus et les êtres vivants du sol",
+        "Fabriquent de l’humus",
+        "Protègent le sol",
+        "Arrosent les cultures"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils appauvrissent le sol."
+    },
+    {
+      "question": "La salinisation est :",
+      "options": [
+        "Une accumulation de sel dans le sol",
+        "Un excès d’eau douce",
+        "Une plante",
+        "Un animal"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle rend le sol stérile."
+    },
+    {
+      "question": "Le paillage consiste à :",
+      "options": [
+        "Couvrir le sol de paille ou de feuilles",
+        "Brûler les herbes",
+        "Creuser des puits",
+        "Arracher les arbres"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il limite l’évaporation et protège le sol."
+    },
+    {
+      "question": "La jachère est :",
+      "options": [
+        "Une période de repos du sol",
+        "Une maladie",
+        "Un outil",
+        "Une graine"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le sol retrouve sa fertilité."
+    },
+    {
+      "question": "Les haies brise-vent servent à :",
+      "options": [
+        "Ralentir le vent et fixer le sol",
+        "Augmenter l’érosion",
+        "Faire du bruit",
+        "Salir l’air"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les arbres protègent les cultures."
+    },
+    {
+      "question": "La Grande Muraille Verte vise à :",
+      "options": [
+        "Freiner la désertification du Sahel",
+        "Construire une route",
+        "Pêcher en mer",
+        "Extraire du sable"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est une bande d’arbres traversant le Sahel."
+    }
+  ],
+  "fiche_memo": [
+    "Un sol se forme lentement : altération de la roche mère, plantes pionnières, humus, horizons.",
+    "Agents d'altération : eau, vent, température, racines.",
+    "Érosion hydrique (pluie) et érosion éolienne (vent).",
+    "Causes humaines : feux, déboisement, surpâturage, culture sans jachère.",
+    "Salinisation : sel qui s'accumule, par exemple au Sine-Saloum.",
+    "Protéger : reboisement, haies, paillage, compost, rotation, jachère, cordons pierreux."
+  ],
+  "lexique": [
+    {
+      "terme": "Roche mère",
+      "definition": "Roche dure à partir de laquelle se forme un sol."
+    },
+    {
+      "terme": "Pédogenèse",
+      "definition": "Ensemble des processus de formation d’un sol."
+    },
+    {
+      "terme": "Érosion",
+      "definition": "Enlèvement des particules du sol par l’eau ou le vent."
+    },
+    {
+      "terme": "Salinisation",
+      "definition": "Accumulation de sel dans un sol."
+    },
+    {
+      "terme": "Jachère",
+      "definition": "Période pendant laquelle une terre est laissée au repos."
+    },
+    {
+      "terme": "Paillage",
+      "definition": "Couverture du sol par de la paille ou des feuilles."
+    },
+    {
+      "terme": "Désertification",
+      "definition": "Perte progressive de la capacité d’un sol à porter une végétation."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Chronologie",
+      "front": "Étapes de formation d'un sol ?",
+      "back": "Altération de la roche, pionnières, humus, horizons."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu'est-ce que l'érosion hydrique ?",
+      "back": "L'enlèvement des particules du sol par l'eau qui ruisselle."
+    },
+    {
+      "tag": "Cause et effet",
+      "front": "Pourquoi ne pas laisser un sol nu ?",
+      "back": "Sans plantes, la pluie et le vent l'emportent facilement."
+    },
+    {
+      "tag": "Technique",
+      "front": "À quoi sert une haie brise-vent ?",
+      "back": "À ralentir le vent et à fixer le sol."
+    },
+    {
+      "tag": "Technique",
+      "front": "Qu'est-ce que la jachère ?",
+      "back": "Une période de repos qui redonne sa fertilité au sol."
+    },
+    {
+      "tag": "Projet",
+      "front": "Qu'est-ce que la Grande Muraille Verte ?",
+      "back": "Une bande d'arbres du Sahel pour freiner la désertification."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 4 : Le sol et les roches",
+  "resume_court": "Décrire les étapes de formation d’un sol à partir d’une roche mère, identifier les causes naturelles et humaines de dégradation (érosions, feux, déboisement, surpâturage, salinisation), et connaître les techniques de protection et de restauration utilisées au Sénégal.",
+  "schemas": [
+    {
+      "id": "5e-svt-10-genese",
+      "titre": "Naissance d’un sol et dégradation",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Formation d'un sol en trois étapes, puis causes de dégradation et techniques de protection\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Naissance, dégradation et protection d'un sol</text>\n  <rect x=\"20\" y=\"42\" width=\"200\" height=\"90\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"120\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Étape 1</text><text x=\"120\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">altération de la roche</text><text x=\"120\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">mère par l'eau, le vent</text><text x=\"120\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">et la chaleur</text>\n  <line x1=\"220\" y1=\"87\" x2=\"246\" y2=\"87\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"246,79 260,87 246,95\" fill=\"#0F172A\"/>\n  <rect x=\"260\" y=\"42\" width=\"200\" height=\"90\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Étape 2</text><text x=\"360\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">plantes pionnières,</text><text x=\"360\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">premiers débris,</text><text x=\"360\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">fine couche d'humus</text>\n  <line x1=\"460\" y1=\"87\" x2=\"486\" y2=\"87\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"486,79 500,87 486,95\" fill=\"#0F172A\"/>\n  <rect x=\"500\" y=\"42\" width=\"200\" height=\"90\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"600\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Étape 3</text><text x=\"600\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">faune du sol, eau,</text><text x=\"600\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">approfondissement,</text><text x=\"600\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">horizons distincts</text>\n  <text x=\"360\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Dégradation et protection</text>\n  <rect x=\"20\" y=\"184\" width=\"330\" height=\"118\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"185\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Causes de dégradation</text>\n  <text x=\"185\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">pluies violentes : érosion hydrique</text><text x=\"185\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">harmattan : érosion éolienne</text><text x=\"185\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">feux de brousse, déboisement</text><text x=\"185\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">surpâturage, culture sans jachère</text>\n  <rect x=\"370\" y=\"184\" width=\"330\" height=\"118\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"535\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Techniques de protection</text>\n  <text x=\"535\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">haies brise-vent, reboisement</text><text x=\"535\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">paillage, compost, fumier</text><text x=\"535\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">rotation, jachère</text><text x=\"535\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">cordons pierreux</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Trois étapes : altération de la roche, colonisation par les plantes, structuration en horizons."
+        },
+        {
+          "num": 2,
+          "label": "Causes de dégradation : pluies, vent, feux, déboisement, surpâturage."
+        },
+        {
+          "num": 3,
+          "label": "Techniques de protection : haies brise-vent, paillage, rotation, cordons pierreux."
+        }
+      ]
+    }
+  ]
+}

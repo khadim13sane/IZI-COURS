@@ -1,0 +1,510 @@
+{
+  "id": "5eme-svt-03-regimes-alimentaires",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "svt",
+  "numero_chapitre": 3,
+  "titre_chapitre": "L’alimentation des animaux : adaptation aux régimes alimentaires",
+  "duree_heures": 7,
+  "objectifs_pedagogiques": [
+    "Classer les animaux selon leur régime alimentaire (phytophage, zoophage, omnivore).",
+    "Relier la forme des dents (ou du bec) à la nature des aliments consommés.",
+    "Comparer la longueur et l’organisation du tube digestif d’un herbivore et d’un carnivore.",
+    "Décrire la digestion d’un ruminant."
+  ],
+  "prerequis": [
+    "Les êtres vivants se nourrissent.",
+    "Le vocabulaire des organes : bouche, estomac, intestin.",
+    "Les chaînes alimentaires simples."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Un animal qui mange de l'herbe est :",
+      "options": [
+        "herbivore",
+        "carnivore",
+        "omnivore uniquement",
+        "décomposeur"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un herbivore (ou phytophage) se nourrit de végétaux."
+    },
+    {
+      "question": "Le lion mange surtout :",
+      "options": [
+        "de la viande",
+        "de l'herbe",
+        "des graines",
+        "des fruits"
+      ],
+      "correctIndex": 0,
+      "explanation": "C'est un carnivore."
+    },
+    {
+      "question": "À quoi servent les dents ?",
+      "options": [
+        "À couper, déchirer et broyer les aliments",
+        "À respirer",
+        "À entendre",
+        "À voir"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les dents préparent les aliments avant la digestion."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Diversité des régimes alimentaires",
+      "introduction": [
+        "Au marché de Kolda, on trouve des moutons qui broutent l'herbe, des chiens qui rongent un os et des poules qui picorent des graines. Chaque animal mange ce qui correspond à son corps : on parle de son régime alimentaire."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Phytophages, zoophages et omnivores",
+          "contenu": [
+            "Le **régime alimentaire** d'un animal est l'ensemble des aliments qu'il consomme habituellement. Un animal **phytophage** (ou herbivore) se nourrit de **végétaux** : mouton, vache, cheval, criquet. Un animal **zoophage** (ou carnivore) consomme d'**autres animaux** : lion, aigle, requin, crocodile. Un animal **omnivore** mange des aliments d'origine **végétale et animale** : être humain, porc, singe, rat.",
+            "On ajoute parfois d'autres termes plus précis. Les **granivores** mangent des graines (la poule, le moineau), les **frugivores** des fruits (la roussette, certains singes), les **insectivores** des insectes (le caméléon, l'hirondelle) et les **piscivores** des poissons (le pélican, le cormoran). Ces mots précisent le régime sans le changer : un granivore est un phytophage."
+          ],
+          "tableau": {
+            "titre": "Classer par régime alimentaire",
+            "headers": [
+              "Régime",
+              "Aliments",
+              "Exemples"
+            ],
+            "rows": [
+              [
+                "Phytophage",
+                "Végétaux",
+                "Mouton, vache, criquet"
+              ],
+              [
+                "Zoophage",
+                "Animaux",
+                "Lion, aigle, requin"
+              ],
+              [
+                "Omnivore",
+                "Végétaux et animaux",
+                "Être humain, porc, singe"
+              ],
+              [
+                "Granivore",
+                "Graines",
+                "Poule, moineau"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les chaînes alimentaires et le rôle des régimes",
+          "contenu": [
+            "Dans une chaîne alimentaire, la flèche signifie « est mangé par ». Un **herbivore** est un consommateur de premier ordre : il mange le végétal. Un **carnivore** qui mange l'herbivore est un consommateur de second ordre. Un **omnivore** peut occuper plusieurs places à la fois. Cette organisation explique pourquoi la disparition d'une espèce perturbe toutes les autres.",
+            "Exemple dans la savane de Niokolo-Koba : l'herbe est mangée par l'antilope, qui est mangée par le lion. Si l'on supprime les antilopes, les lions manquent de nourriture ; si l'on supprime les lions, les antilopes se multiplient et ravagent l'herbe. Le régime alimentaire d'un animal est donc un maillon indispensable de l'équilibre du milieu."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "5e-svt-03-regimes"
+      ]
+    },
+    {
+      "titre": "Adaptation de la denture et du bec",
+      "introduction": [
+        "Un boucher de Thiès sait qu'un os se ronge mais ne se broute pas. De même, les dents d'un animal sont faites pour son aliment : on peut deviner le régime d'un mammifère en regardant sa mâchoire."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "La denture des mammifères",
+          "contenu": [
+            "Chez les mammifères, la **forme** et le **rôle** des dents reflètent le régime alimentaire. Les **incisives** coupent, les **canines** déchirent, les **molaires** broient. Un **carnivore** a des canines longues et pointues pour saisir et tuer la proie, et des molaires tranchantes appelées **carnassières** qui découpent la viande comme des ciseaux.",
+            "Un **herbivore** n'a pas de canines : un espace vide appelé **barre** sépare les incisives des molaires. Ses incisives coupent l'herbe et ses molaires **larges et plates** la broient longuement. Un **omnivore**, comme l'être humain, possède une denture **complète** : incisives, canines courtes et molaires arrondies, adaptées à tous les aliments."
+          ],
+          "attention": "Méthode et pièges fréquents : pour déterminer un régime à partir d'un crâne ou d'un schéma, regarde d'abord les canines, puis les molaires. Des canines pointues et des molaires tranchantes indiquent un carnivore ; l'absence de canines et des molaires plates indiquent un herbivore. Ne confonds pas incisives (devant, qui coupent) et molaires (au fond, qui broient) : c'est la forme des dents, et non leur nombre, qui donne le régime.",
+          "tableau": {
+            "titre": "Denture et régime",
+            "headers": [
+              "Régime",
+              "Denture caractéristique",
+              "Rôle"
+            ],
+            "rows": [
+              [
+                "Carnivore (lion, chien)",
+                "Canines longues et pointues ; molaires tranchantes",
+                "Tuer la proie et déchirer la viande"
+              ],
+              [
+                "Herbivore (mouton, vache)",
+                "Pas de canines ; incisives tranchantes ; molaires plates",
+                "Couper l’herbe et la broyer longuement"
+              ],
+              [
+                "Omnivore (être humain)",
+                "Denture complète : incisives, canines courtes, molaires arrondies",
+                "Couper, déchirer et broyer tous les aliments"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Le bec des oiseaux",
+          "contenu": [
+            "Les oiseaux n'ont pas de dents : leur **bec** remplace les dents, et sa forme dépend de l'aliment. Le **rapace** (aigle, vautour) possède un bec **crochu** qui déchire la chair. Le **granivore** (poule, moineau) a un bec **court et fort** qui casse les graines. Le **canard** a un bec **plat** qui filtre l'eau et la vase pour retenir de petits animaux.",
+            "Le **pélican**, que l'on observe au parc national des oiseaux du Djoudj, possède un grand bec muni d'une poche qui sert d'épuisette pour capturer des poissons. Le **colibri** a un bec fin pour aspirer le nectar des fleurs. La forme du bec est donc un indice précieux : à bec différent, régime différent."
+          ],
+          "methode": {
+            "titre": "Déduire un régime alimentaire",
+            "etapes": [
+              "Observer la denture ou le bec : forme et position.",
+              "Associer chaque forme à son rôle (couper, déchirer, broyer, filtrer).",
+              "En déduire le régime alimentaire.",
+              "Vérifier avec le tube digestif si on dispose du schéma."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Adaptation du tube digestif",
+      "introduction": [
+        "Un berger de Linguère remarque que ses vaches ruminent, couchées à l'ombre, tandis que son chien dévore sa ration en quelques minutes. Cette différence de comportement traduit une organisation différente du tube digestif."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Un tube court ou un tube long",
+          "contenu": [
+            "La **viande** est facile à digérer : le tube digestif d'un **carnivore** est **court et simple**, avec un estomac très acide qui attaque rapidement les protéines. Les **végétaux**, riches en **cellulose**, sont difficiles à digérer : l'**intestin** d'un herbivore est donc **très long** (parfois vingt fois la longueur du corps) pour laisser le temps de digérer et d'absorber les nutriments.",
+            "Certains herbivores, comme la vache, le mouton ou la chèvre, sont des **ruminants** : leur estomac comporte **quatre poches** (panse, bonnet, feuillet, caillette). L'herbe avalée gagne d'abord la panse, où des micro-organismes la transforment. Plus tard, l'animal la fait remonter dans la bouche pour la **remâcher** : c'est la **rumination**. Puis l'aliment passe dans les autres poches et dans l'intestin."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Interpréter une mesure",
+              "enonce": "Un élève mesure le tube digestif d'un chat (longueur du corps : 0,5 m) et celui d'un mouton (longueur du corps : 1 m). Il trouve 2 m pour le chat et 25 m pour le mouton. Que peut-il conclure ?",
+              "etapes": [
+                "Chat : 2 m pour 0,5 m de corps, soit 4 fois la longueur du corps.",
+                "Mouton : 25 m pour 1 m de corps, soit 25 fois la longueur du corps."
+              ],
+              "conclusion": "Le tube digestif du mouton herbivore est beaucoup plus long que celui du chat carnivore : il s'adapte à la digestion de la cellulose."
+            }
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Régime, denture et tube digestif forment un ensemble",
+          "contenu": [
+            "Chez un animal, trois caractéristiques vont **toujours ensemble** : la forme de la denture ou du bec, la longueur du tube digestif et le comportement de chasse ou de pâturage. Le lion a des canines puissantes, un tube court et chasse en groupe. Le mouton a des molaires plates, un intestin long et passe la journée à brouter.",
+            "Ce lien s'appelle une **adaptation** : le corps est ajusté au mode de vie. Quand on connaît un élément (par exemple un crâne sans canines), on peut en **déduire** les autres. C'est le raisonnement que les scientifiques utilisent pour reconstituer le régime d'espèces disparues à partir de leurs dents fossiles."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Classer",
+      "enonce": "Classe ces animaux en phytophages, zoophages ou omnivores : mouton, aigle, porc, criquet, requin, singe.",
+      "corrige_etapes": [
+        "Phytophages : le mouton et le criquet, qui se nourrissent de végétaux.",
+        "Zoophages : l'aigle et le requin, qui mangent d'autres animaux.",
+        "Omnivores : le porc et le singe, qui consomment des aliments végétaux et animaux."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Dents et aliments",
+      "enonce": "Associe à chaque dent son rôle : a) canine ; b) molaire plate ; c) incisive.",
+      "corrige_etapes": [
+        "a) Canine : déchire la chair et retient la proie ; elle est longue chez le carnivore.",
+        "b) Molaire plate : broie longuement les végétaux ; elle est typique de l'herbivore.",
+        "c) Incisive : coupe les aliments à l'avant de la bouche, par exemple l'herbe."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Lire un bec",
+      "enonce": "Associe chaque oiseau à son aliment d'après le bec : a) bec crochu ; b) bec court et fort ; c) bec plat qui filtre ; d) bec à poche.",
+      "corrige_etapes": [
+        "a) Bec crochu : rapace qui déchire de la chair.",
+        "b) Bec court et fort : granivore qui casse des graines.",
+        "c) Bec plat : canard qui filtre la vase.",
+        "d) Bec à poche : pélican qui capture des poissons."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Identifier un crâne",
+      "enonce": "Un crâne présente de longues canines pointues, des molaires tranchantes et pas de barre. De quel régime s'agit-il ? Justifie en deux arguments et précise le tube digestif attendu.",
+      "corrige_etapes": [
+        "C'est un régime carnivore (zoophage).",
+        "Argument 1 : les canines pointues servent à tuer et saisir les proies.",
+        "Argument 2 : les molaires tranchantes découpent la viande.",
+        "Le tube digestif attendu est court et simple, car la viande se digère vite."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Les ruminants",
+      "enonce": "Une chèvre se couche et remâche. Explique la rumination en trois phrases et dis pourquoi son intestin est long.",
+      "corrige_etapes": [
+        "La chèvre avale l'herbe, qui passe dans la panse où des micro-organismes la transforment.",
+        "Plus tard, elle fait remonter l'herbe dans la bouche pour la remâcher : c'est la rumination.",
+        "Ensuite l'aliment passe dans les autres poches puis dans l'intestin, très long, qui permet de digérer la cellulose des végétaux."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Étude comparée",
+      "enonce": "Sujet : on te donne les données suivantes. Animal A : canines longues, molaires tranchantes, tube digestif de 3 m pour un corps de 1 m. Animal B : pas de canines, molaires plates, tube digestif de 20 m pour un corps de 1 m. Déduis le régime de chaque animal, explique les liens entre denture et tube digestif, cite un exemple d'animal pour A et pour B au Sénégal.",
+      "corrige_etapes": [
+        "Animal A : carnivore ; ses canines et molaires tranchantes tuent et découpent la proie, son tube court convient à la digestion rapide de la viande. Exemple : le lion ou la hyène.",
+        "Animal B : herbivore ; ses molaires plates broient l'herbe, son long tube digère la cellulose. Exemple : le mouton ou la vache.",
+        "Dans les deux cas, denture et tube digestif sont des adaptations au régime alimentaire."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Un animal phytophage mange :",
+      "options": [
+        "Des végétaux",
+        "Des animaux uniquement",
+        "Des roches",
+        "Du sable"
+      ],
+      "correctIndex": 0,
+      "explanation": "Phytophage signifie qui mange des plantes."
+    },
+    {
+      "question": "Un zoophage est :",
+      "options": [
+        "Un carnivore",
+        "Un herbivore",
+        "Un végétal",
+        "Un minéral"
+      ],
+      "correctIndex": 0,
+      "explanation": "Zoophage vient de zoo, animal."
+    },
+    {
+      "question": "L'être humain est :",
+      "options": [
+        "Omnivore",
+        "Strictement carnivore",
+        "Strictement herbivore",
+        "Granivore uniquement"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il mange des aliments végétaux et animaux."
+    },
+    {
+      "question": "Les canines longues et pointues sont typiques :",
+      "options": [
+        "Des carnivores",
+        "Des herbivores",
+        "Des plantes",
+        "Des oiseaux sans bec"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elles servent à tuer et à retenir la proie."
+    },
+    {
+      "question": "La barre, chez un herbivore, désigne :",
+      "options": [
+        "L’espace vide à la place des canines",
+        "Une molaire",
+        "Un os du pied",
+        "Le bec"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un espace sépare incisives et molaires."
+    },
+    {
+      "question": "Les molaires larges et plates servent à :",
+      "options": [
+        "Broyer les végétaux",
+        "Déchirer la viande",
+        "Casser des os",
+        "Filtrer l’eau"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elles broient longuement l’herbe."
+    },
+    {
+      "question": "Un ruminant possède :",
+      "options": [
+        "Un estomac à quatre poches",
+        "Un estomac à une seule poche",
+        "Pas d’estomac",
+        "Un bec"
+      ],
+      "correctIndex": 0,
+      "explanation": "Panse, bonnet, feuillet, caillette."
+    },
+    {
+      "question": "La rumination consiste à :",
+      "options": [
+        "Remâcher les aliments remontés",
+        "Avaler sans mâcher",
+        "Boire de l’eau",
+        "Dormir"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’aliment remonte dans la bouche pour être remâché."
+    },
+    {
+      "question": "Le tube digestif d'un herbivore est :",
+      "options": [
+        "Très long",
+        "Très court",
+        "Absent",
+        "Sans intestin"
+      ],
+      "correctIndex": 0,
+      "explanation": "La cellulose est difficile à digérer."
+    },
+    {
+      "question": "Un bec crochu est typique d'un :",
+      "options": [
+        "Rapace",
+        "Canard",
+        "Granivore",
+        "Colibri"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il déchire la chair des proies."
+    },
+    {
+      "question": "Le canard filtre l'eau grâce à :",
+      "options": [
+        "Un bec plat",
+        "Des dents",
+        "Des griffes",
+        "Ses plumes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le bec plat retient les petits animaux de la vase."
+    }
+  ],
+  "fiche_memo": [
+    "Phytophage : végétaux ; zoophage : animaux ; omnivore : les deux.",
+    "Carnivore : canines pointues, molaires tranchantes, tube digestif court.",
+    "Herbivore : pas de canines, molaires plates, intestin très long.",
+    "Ruminant : estomac à quatre poches et rumination.",
+    "Oiseaux : le bec remplace les dents et s'adapte à l'aliment.",
+    "Régime, denture et tube digestif forment un ensemble d'adaptations."
+  ],
+  "lexique": [
+    {
+      "terme": "Régime alimentaire",
+      "definition": "Ensemble des aliments consommés habituellement par un animal."
+    },
+    {
+      "terme": "Phytophage",
+      "definition": "Animal qui se nourrit de végétaux."
+    },
+    {
+      "terme": "Zoophage",
+      "definition": "Animal qui se nourrit d’autres animaux."
+    },
+    {
+      "terme": "Omnivore",
+      "definition": "Animal qui mange des végétaux et des animaux."
+    },
+    {
+      "terme": "Carnassière",
+      "definition": "Molaire tranchante des carnivores qui découpe la viande."
+    },
+    {
+      "terme": "Cellulose",
+      "definition": "Matière des parois des végétaux, difficile à digérer."
+    },
+    {
+      "terme": "Rumination",
+      "definition": "Action de remâcher un aliment remonté de la panse."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Que signifie phytophage ?",
+      "back": "Qui se nourrit de végétaux."
+    },
+    {
+      "tag": "Comparaison",
+      "front": "Denture d'un carnivore ?",
+      "back": "Canines pointues et molaires tranchantes."
+    },
+    {
+      "tag": "Comparaison",
+      "front": "Denture d'un herbivore ?",
+      "back": "Pas de canines, incisives tranchantes et molaires plates."
+    },
+    {
+      "tag": "Cause et effet",
+      "front": "Pourquoi l'intestin d'un herbivore est-il long ?",
+      "back": "Pour digérer la cellulose, qui demande du temps."
+    },
+    {
+      "tag": "Vocabulaire",
+      "front": "Qu'est-ce que la rumination ?",
+      "back": "Remâcher l'aliment remonté de la panse."
+    },
+    {
+      "tag": "Oiseaux",
+      "front": "À quoi sert le bec ?",
+      "back": "Il remplace les dents et s'adapte à l'aliment."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Les êtres vivants et leurs besoins",
+  "resume_court": "Classer les animaux en phytophages, zoophages et omnivores, relier la forme des dents ou du bec à l’aliment consommé et comparer le tube digestif d’un carnivore, d’un herbivore et d’un ruminant.",
+  "schemas": [
+    {
+      "id": "5e-svt-03-regimes",
+      "titre": "Denture, tube digestif et bec selon le régime",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Comparaison de la denture et du tube digestif d'un carnivore et d'un herbivore\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Carnivore et herbivore : denture et tube digestif</text>\n  <rect x=\"20\" y=\"42\" width=\"330\" height=\"130\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"185\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Carnivore (lion, chien)</text>\n  <text x=\"185\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">canines longues et pointues</text><text x=\"185\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">molaires tranchantes (carnassières)</text>\n  <text x=\"185\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">tube digestif court et simple</text><text x=\"185\" y=\"152\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">viande : digestion rapide</text>\n  <rect x=\"370\" y=\"42\" width=\"330\" height=\"130\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"535\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Herbivore (mouton, vache)</text>\n  <text x=\"535\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">pas de canines, incisives tranchantes</text><text x=\"535\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">molaires larges et plates</text>\n  <text x=\"535\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">intestin très long</text><text x=\"535\" y=\"152\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">cellulose : digestion lente</text>\n  <text x=\"360\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Le bec des oiseaux selon l'aliment</text>\n  <rect x=\"20\" y=\"220\" width=\"160\" height=\"84\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"100\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Rapace</text><text x=\"100\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">bec crochu</text><text x=\"100\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">déchire la chair</text>\n  <rect x=\"200\" y=\"220\" width=\"160\" height=\"84\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"280\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Granivore</text><text x=\"280\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">bec court et fort</text><text x=\"280\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">casse les graines</text>\n  <rect x=\"380\" y=\"220\" width=\"160\" height=\"84\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"460\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Canard</text><text x=\"460\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">bec plat</text><text x=\"460\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">filtre l'eau et la vase</text>\n  <rect x=\"560\" y=\"220\" width=\"140\" height=\"84\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"630\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Pélican</text><text x=\"630\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">bec à poche</text><text x=\"630\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">capture les poissons</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Le carnivore a des canines pointues et un tube digestif court."
+        },
+        {
+          "num": 2,
+          "label": "L'herbivore a des molaires plates et un intestin très long."
+        },
+        {
+          "num": 3,
+          "label": "Le bec des oiseaux est adapté à l'aliment : crochu, court, plat ou à poche."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,516 @@
+{
+  "id": "5eme-svt-02-pollutions",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "svt",
+  "numero_chapitre": 2,
+  "titre_chapitre": "Les pollutions et leurs conséquences",
+  "duree_heures": 7,
+  "objectifs_pedagogiques": [
+    "Distinguer les pollutions de l’air, de l’eau, des sols et la pollution sonore.",
+    "Relier chaque type de pollution à ses causes humaines principales.",
+    "Expliquer les conséquences des pollutions sur la santé et l’environnement.",
+    "Expliquer comment un polluant s’accumule dans une chaîne alimentaire.",
+    "Proposer des moyens de prévention et de lutte."
+  ],
+  "prerequis": [
+    "Le cadre de vie et ses dégradations.",
+    "La notion de chaîne alimentaire.",
+    "Lire un tableau à trois colonnes."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Les gaz d'échappement polluent surtout :",
+      "options": [
+        "l'air",
+        "le sol uniquement",
+        "les roches",
+        "le son"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les gaz rejetés par les moteurs polluent l'air."
+    },
+    {
+      "question": "Une marée noire est une pollution par :",
+      "options": [
+        "des hydrocarbures",
+        "des engrais",
+        "du bruit",
+        "du sable"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les hydrocarbures (pétrole) se répandent à la surface de l'eau."
+    },
+    {
+      "question": "Un déchet plastique se décompose :",
+      "options": [
+        "très lentement",
+        "en une journée",
+        "en une heure",
+        "jamais en dehors de l'eau"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le plastique persiste dans le milieu pendant très longtemps."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Les principales formes de pollution",
+      "introduction": [
+        "Le long de la corniche de Dakar, certains jours, une odeur de fumée flotte au-dessus de la route. À Mbour, des pirogues rentrent avec moins de poissons qu'autrefois. Ces observations ont une origine commune : les activités humaines rejettent dans l'environnement des substances qu'il ne peut pas toujours absorber."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Définir une pollution",
+          "contenu": [
+            "Une **pollution** est la dégradation d'un milieu naturel (air, eau, sol) par l'introduction de **substances** ou de **nuisances** : fumées, produits chimiques, déchets, bruit. Ces éléments perturbent la vie des êtres vivants, y compris celle de l'être humain. Le **polluant** est la substance responsable : gaz, métal lourd, pesticide, plastique, huile.",
+            "On distingue les pollutions selon le **milieu touché**. La pollution de l'**air** vient surtout des transports, des usines et du brûlage des déchets. La pollution de l'**eau** vient des eaux usées, des engrais et des hydrocarbures. La pollution des **sols** vient des déchets, des piles usagées et des pesticides utilisés en excès. La pollution **sonore** vient des moteurs, des klaxons et de la musique à fort volume."
+          ],
+          "tableau": {
+            "titre": "Les pollutions : causes et conséquences",
+            "headers": [
+              "Milieu touché",
+              "Sources principales",
+              "Conséquences"
+            ],
+            "rows": [
+              [
+                "Air",
+                "Gaz d’échappement, usines, brûlage de déchets",
+                "Asthme, bronchites, réchauffement climatique"
+              ],
+              [
+                "Eau",
+                "Eaux usées, engrais, pesticides, hydrocarbures",
+                "Maladies hydriques (choléra), mort des poissons"
+              ],
+              [
+                "Sol",
+                "Piles usagées, plastiques, pesticides excessifs",
+                "Baisse de fertilité, contamination des récoltes"
+              ],
+              [
+                "Sonore",
+                "Klaxons, moteurs, sonorisation excessive",
+                "Fatigue, troubles du sommeil, baisse d’audition"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Pollutions naturelles et pollutions humaines",
+          "contenu": [
+            "Certaines pollutions ont une **origine naturelle** : l'éruption d'un volcan, la poussière du Sahara apportée par l'harmattan, le sel de la mer. Mais la plupart des pollutions graves sont dues aux **activités humaines** : circulation, industrie, agriculture intensive, urbanisation. Elles sont plus **durables** parce que beaucoup de produits fabriqués par l'homme ne se dégradent pas ou se dégradent très lentement.",
+            "Un **sachet plastique** reste dans le sol ou dans l'eau pendant des dizaines, voire des centaines d'années. Les **piles** contiennent des métaux toxiques qui s'infiltrent dans la terre. Les **hydrocarbures** forment un film à la surface de l'eau qui empêche le dioxygène de passer : les poissons étouffent. Plus la quantité de polluants est grande, plus le milieu a du mal à les éliminer seul."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "5e-svt-02-pollutions"
+      ]
+    },
+    {
+      "titre": "Conséquences sur les êtres vivants et les chaînes alimentaires",
+      "introduction": [
+        "Les pêcheurs de Joal signalent que certaines zones donnent moins de poisson après le passage de rejets industriels. Un polluant ne reste pas où il est déversé : il circule entre les êtres vivants et finit par atteindre l'homme."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Santé et environnement",
+          "contenu": [
+            "Respirer un air pollué irrite les voies respiratoires et provoque **toux, asthme et bronchites**, surtout chez les enfants. Boire une eau contaminée par des matières fécales provoque des maladies **hydriques** comme la diarrhée, la typhoïde ou le choléra. Manger des légumes arrosés d'eau polluée peut intoxiquer. Le bruit prolongé fatigue et abîme l'**audition**.",
+            "Pour l'environnement, la pollution **détruit** la faune et la flore : des poissons meurent, des arbres jaunissent, des sols perdent leur fertilité. Elle contribue aussi au **réchauffement climatique** quand les gaz rejetés retiennent la chaleur. Les populations perdent des ressources (pêche, agriculture) et doivent parfois migrer."
+          ],
+          "attention": "Méthode et pièges fréquents : pour répondre à une question sur une pollution, nomme toujours le milieu touché, la source et la conséquence, dans cet ordre. Ne confonds pas pollution (dégradation du milieu) et déchet (objet jeté) : un déchet devient polluant quand il abîme le milieu. N'écris pas que la pollution « disparaît » avec le temps : beaucoup de polluants persistent et s'accumulent."
+        },
+        {
+          "numero": "2.2",
+          "titre": "L’accumulation dans les chaînes alimentaires",
+          "contenu": [
+            "Les polluants chimiques comme les **pesticides** et les **métaux lourds** ne disparaissent pas facilement. Absorbés par les plantes ou par le **plancton**, ils passent dans les petits poissons qui mangent le plancton, puis dans les grands poissons qui mangent les petits. À chaque maillon, la quantité s'**accumule** : les derniers consommateurs, dont l'être humain, reçoivent la dose la plus forte.",
+            "Exemple : à Saint-Louis, un pêcheur capture un grand poisson prédateur. Ce poisson a mangé pendant des mois de nombreux petits poissons contaminés. Sa chair concentre donc plus de polluant que le plancton du départ. Voilà pourquoi la qualité de l'eau intéresse tout le monde, même ceux qui ne vivent pas au bord de la mer."
+          ],
+          "methode": {
+            "titre": "Expliquer une accumulation",
+            "etapes": [
+              "Nommer le polluant et le milieu où il est rejeté.",
+              "Placer les maillons dans l’ordre : producteur, consommateurs.",
+              "Montrer que la quantité augmente à chaque maillon.",
+              "Conclure sur le risque pour l’être humain."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Prévenir et lutter contre les pollutions",
+      "introduction": [
+        "À Kaolack, des associations de quartier organisent la collecte des piles usagées. À Dakar, de nouveaux transports collectifs réduisent le nombre de voitures sur certains axes. La lutte contre la pollution passe par des décisions publiques, des entreprises et des gestes personnels."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Les moyens de prévention",
+          "contenu": [
+            "Pour **réduire la pollution de l'air**, on entretient les moteurs, on privilégie les **transports collectifs**, on développe les **énergies renouvelables** (énergie solaire, éolienne) et on ne brûle jamais les plastiques à l'air libre. Pour **protéger l'eau**, on traite les eaux usées avant leur rejet en mer ou dans les fleuves, on interdit de jeter des huiles de vidange dans les caniveaux et on limite les engrais.",
+            "Pour **préserver le sol**, on trie les déchets, on rapporte les piles à des points de collecte et on utilise les pesticides avec modération. Pour **limiter le bruit**, on respecte les heures de calme et on éloigne les sources de bruit des écoles et des hôpitaux. Les lois fixent des **règles** que les entreprises doivent respecter, et les citoyens peuvent les **signaler** à la mairie."
+          ],
+          "tableau": {
+            "titre": "Prévenir selon le milieu",
+            "headers": [
+              "Milieu",
+              "Geste ou mesure",
+              "Effet attendu"
+            ],
+            "rows": [
+              [
+                "Air",
+                "Transports collectifs, énergie solaire",
+                "Moins de fumées et de gaz"
+              ],
+              [
+                "Eau",
+                "Station d’épuration, huiles récupérées",
+                "Rivières et mer plus propres"
+              ],
+              [
+                "Sol",
+                "Tri, points de collecte des piles",
+                "Terre moins contaminée"
+              ],
+              [
+                "Bruit",
+                "Règles de voisinage, zones calmes",
+                "Meilleur sommeil et concentration"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "3.2",
+          "titre": "Étudier un cas de pollution",
+          "contenu": [
+            "Pour étudier un cas, on identifie d'abord le **polluant** et sa **source**, puis le **milieu** touché et les **êtres vivants** concernés. On cherche ensuite les **conséquences** à court terme (poissons morts, odeur) et à long terme (accumulation, maladie). On propose enfin des **solutions** réalistes, à la fois techniques et civiques.",
+            "Les solutions les plus efficaces agissent à la **source** : mieux vaut éviter de polluer que nettoyer ensuite. Quand la pollution a eu lieu, on peut dépolluer (barrages flottants pour le pétrole, remise en état du sol), mais cela coûte cher et prend du temps. Le principe à retenir est donc la **prévention**."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Une huile de vidange déversée",
+              "enonce": "Un garagiste de Rufisque verse de l'huile de vidange dans un caniveau qui rejoint la mer. Analyse la situation.",
+              "etapes": [
+                "Polluant et source : une huile (hydrocarbure) issue du garage.",
+                "Milieu touché : l'eau du caniveau puis la mer ; l'huile forme un film qui limite l'entrée du dioxygène.",
+                "Conséquences : poissons et crustacés intoxiqués ou étouffés, perte de pêche, accumulation dans la chaîne alimentaire."
+              ],
+              "conclusion": "La solution est de récupérer les huiles usagées dans des bidons étanches remis à un collecteur agréé."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Milieu touché",
+      "enonce": "Indique le milieu touché (air, eau, sol, bruit) : a) fumée d'un feu de plastique ; b) huile de vidange dans un caniveau ; c) piles jetées dans un champ ; d) klaxons permanents près d'une école.",
+      "corrige_etapes": [
+        "a) Air : la fumée contient des gaz toxiques.",
+        "b) Eau : l'huile se répand dans l'eau.",
+        "c) Sol : les métaux des piles s'infiltrent dans la terre.",
+        "d) Bruit : c'est une pollution sonore."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Source et conséquence",
+      "enonce": "Associe chaque source à une conséquence : a) engrais en excès ; b) gaz d'échappement ; c) eaux usées non traitées. Conséquences : asthme ; choléra ; mort des poissons.",
+      "corrige_etapes": [
+        "a) Engrais en excès : mort des poissons, car l'eau est polluée.",
+        "b) Gaz d'échappement : asthme, car l'air est pollué.",
+        "c) Eaux usées non traitées : choléra, car l'eau est contaminée."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Piège de l’accumulation",
+      "enonce": "Dans une chaîne plancton, petit poisson, grand poisson, être humain, un polluant est présent partout. Où sa quantité est-elle la plus forte ? Explique.",
+      "corrige_etapes": [
+        "La quantité est la plus forte chez l'être humain, dernier maillon.",
+        "À chaque étape, le consommateur mange beaucoup d'individus contaminés et accumule leur polluant dans son corps."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Plan de lutte",
+      "enonce": "À Dakar, une avenue très fréquentée sent la fumée et le bruit est constant. Propose trois mesures différentes et le milieu que chacune protège.",
+      "corrige_etapes": [
+        "Développer les transports collectifs : protège l'air en réduisant le nombre de voitures.",
+        "Contrôler et entretenir les moteurs : réduit les gaz et le bruit.",
+        "Créer une zone calme avec des arbres devant l'école : atténue le bruit et filtre la poussière."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Pollution durable ou non",
+      "enonce": "Explique pourquoi un sachet plastique est un polluant plus durable qu'une épluchure de mangue. Donne une conséquence sur le sol.",
+      "corrige_etapes": [
+        "L'épluchure est un déchet organique : les êtres vivants du sol la décomposent rapidement et la transforment en humus.",
+        "Le plastique n'est pas décomposé par les êtres vivants, il persiste pendant très longtemps.",
+        "Dans le sol, il empêche l'eau et l'air de circuler et gêne les racines."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Étude de cas : la baie",
+      "enonce": "Sujet : près d'une baie de Mbour, une usine rejette ses eaux sans traitement. Les pêcheurs observent des poissons morts et une eau colorée. Identifie le milieu et le polluant, décris deux conséquences, explique l'accumulation dans la chaîne alimentaire et propose trois solutions.",
+      "corrige_etapes": [
+        "Milieu touché : l'eau de la baie ; polluant : les produits chimiques rejetés par l'usine.",
+        "Conséquences : mort des poissons, baisse de la pêche et risque d'intoxication des habitants.",
+        "Les polluants sont absorbés par le plancton, puis s'accumulent chez les poissons et enfin chez l'être humain qui les consomme.",
+        "Solutions : installer une station de traitement à l'usine, contrôler les rejets et sensibiliser les pêcheurs et les habitants."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Une pollution est :",
+      "options": [
+        "Une dégradation du milieu par des substances ou des nuisances",
+        "Un fruit",
+        "Un roche",
+        "Une saison"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle perturbe la vie du milieu."
+    },
+    {
+      "question": "Un gaz d'échappement pollue :",
+      "options": [
+        "L’air",
+        "Le bruit seulement",
+        "Les roches uniquement",
+        "Rien"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les moteurs rejettent des gaz dans l’air."
+    },
+    {
+      "question": "Les eaux usées non traitées peuvent causer :",
+      "options": [
+        "Le choléra",
+        "Le rire",
+        "La croissance rapide",
+        "Le sommeil"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elles transportent des microbes."
+    },
+    {
+      "question": "Les piles usagées polluent surtout :",
+      "options": [
+        "Le sol",
+        "Le ciel uniquement",
+        "Le son",
+        "La lumière"
+      ],
+      "correctIndex": 0,
+      "explanation": "Leurs métaux s’infiltrent dans la terre."
+    },
+    {
+      "question": "Le bruit excessif provoque :",
+      "options": [
+        "Fatigue et troubles du sommeil",
+        "Une meilleure audition",
+        "Moins de stress",
+        "Plus d’eau"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est une nuisance pour la santé."
+    },
+    {
+      "question": "Les polluants chimiques dans une chaîne alimentaire :",
+      "options": [
+        "S’accumulent à chaque maillon",
+        "Disparaissent aussitôt",
+        "Restent chez le plancton seulement",
+        "Se transforment en eau"
+      ],
+      "correctIndex": 0,
+      "explanation": "La dose augmente jusqu’au dernier consommateur."
+    },
+    {
+      "question": "Le dernier maillon d'une chaîne contaminée reçoit :",
+      "options": [
+        "La dose la plus forte",
+        "La dose la plus faible",
+        "Aucune dose",
+        "Une dose nulle"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est l’effet d’accumulation."
+    },
+    {
+      "question": "Une marée noire est due à :",
+      "options": [
+        "Des hydrocarbures",
+        "Du sable",
+        "Du sel",
+        "Du vent"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le pétrole se répand à la surface de l’eau."
+    },
+    {
+      "question": "Parmi ces mesures, laquelle protège l'air ?",
+      "options": [
+        "Utiliser des transports collectifs",
+        "Brûler les plastiques",
+        "Jeter des huiles",
+        "Klaxonner"
+      ],
+      "correctIndex": 0,
+      "explanation": "Moins de voitures, moins de gaz."
+    },
+    {
+      "question": "Le meilleur principe de lutte est :",
+      "options": [
+        "La prévention à la source",
+        "Attendre",
+        "Jeter plus loin",
+        "Brûler"
+      ],
+      "correctIndex": 0,
+      "explanation": "Éviter de polluer vaut mieux que nettoyer."
+    },
+    {
+      "question": "Une énergie renouvelable est :",
+      "options": [
+        "L’énergie solaire",
+        "Le charbon",
+        "Le pétrole",
+        "Le gaz d’échappement"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le soleil est une source inépuisable à l’échelle humaine."
+    }
+  ],
+  "fiche_memo": [
+    "Pollution : dégradation d'un milieu par des substances ou des nuisances.",
+    "Quatre pollutions : air, eau, sol, bruit, chacune avec ses sources et ses conséquences.",
+    "Le plastique et les piles persistent longtemps dans le milieu.",
+    "Un polluant s'accumule le long de la chaîne alimentaire : le dernier maillon reçoit le plus.",
+    "Maladies hydriques : diarrhée, typhoïde, choléra.",
+    "Prévenir à la source vaut mieux que dépolluer."
+  ],
+  "lexique": [
+    {
+      "terme": "Pollution",
+      "definition": "Dégradation d’un milieu par des substances ou des nuisances."
+    },
+    {
+      "terme": "Polluant",
+      "definition": "Substance qui provoque une pollution."
+    },
+    {
+      "terme": "Hydrocarbure",
+      "definition": "Produit issu du pétrole : essence, gasoil, huile de vidange."
+    },
+    {
+      "terme": "Pesticide",
+      "definition": "Produit chimique qui détruit les animaux ou plantes nuisibles aux cultures."
+    },
+    {
+      "terme": "Maladie hydrique",
+      "definition": "Maladie transmise par une eau contaminée."
+    },
+    {
+      "terme": "Accumulation",
+      "definition": "Augmentation de la quantité d’un polluant le long d’une chaîne alimentaire."
+    },
+    {
+      "terme": "Énergie renouvelable",
+      "definition": "Énergie issue d’une source qui se renouvelle : soleil, vent."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu'est-ce qu'une pollution ?",
+      "back": "Une dégradation d'un milieu par des substances ou des nuisances."
+    },
+    {
+      "tag": "Classement",
+      "front": "Quels sont les quatre milieux étudiés ?",
+      "back": "Air, eau, sol et bruit."
+    },
+    {
+      "tag": "Cause et effet",
+      "front": "Pourquoi un polluant est-il plus dangereux chez le dernier consommateur ?",
+      "back": "Parce qu'il s'accumule à chaque maillon de la chaîne."
+    },
+    {
+      "tag": "Santé",
+      "front": "Quelle maladie vient d'une eau contaminée ?",
+      "back": "Les maladies hydriques : diarrhée, typhoïde, choléra."
+    },
+    {
+      "tag": "Prévention",
+      "front": "Une mesure pour l'air ?",
+      "back": "Transports collectifs, énergie solaire, pas de brûlage de plastiques."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment étudier un cas de pollution ?",
+      "back": "Polluant et source, milieu, conséquences, solutions."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Vivre dans son environnement",
+  "resume_court": "Définir une pollution, distinguer pollutions de l’air, de l’eau, du sol et sonore, relier chacune à ses causes humaines (transport, industrie, déchets, engrais), comprendre l’accumulation des polluants dans les chaînes alimentaires et proposer des moyens de prévention.",
+  "schemas": [
+    {
+      "id": "5e-svt-02-pollutions",
+      "titre": "Accumulation des polluants et quatre formes de pollution",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 310\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Accumulation d'un polluant le long d'une chaîne alimentaire : plancton, petit poisson, grand poisson, être humain\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"310\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Un polluant s'accumule le long de la chaîne alimentaire</text>\n  <rect x=\"20\" y=\"44\" width=\"140\" height=\"80\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"90\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Plancton</text><text x=\"90\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">absorbe le</text><text x=\"90\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">polluant</text>\n  <line x1=\"160\" y1=\"84\" x2=\"181\" y2=\"84\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"181,76 195,84 181,92\" fill=\"#0F172A\"/>\n  <rect x=\"195\" y=\"44\" width=\"140\" height=\"80\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"265\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Petit poisson</text><text x=\"265\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">mange beaucoup</text><text x=\"265\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">de plancton</text>\n  <line x1=\"335\" y1=\"84\" x2=\"356\" y2=\"84\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"356,76 370,84 356,92\" fill=\"#0F172A\"/>\n  <rect x=\"370\" y=\"44\" width=\"140\" height=\"80\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"440\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Grand poisson</text><text x=\"440\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">mange beaucoup</text><text x=\"440\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">de petits poissons</text>\n  <line x1=\"510\" y1=\"84\" x2=\"531\" y2=\"84\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"531,76 545,84 531,92\" fill=\"#0F172A\"/>\n  <rect x=\"545\" y=\"44\" width=\"155\" height=\"80\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"622\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Être humain</text><text x=\"622\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">mange le poisson :</text><text x=\"622\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">dose la plus forte</text>\n  <text x=\"360\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Quatre milieux, quatre pollutions</text>\n  <rect x=\"20\" y=\"176\" width=\"160\" height=\"110\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"100\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Air</text><text x=\"100\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">fumées, gaz</text><text x=\"100\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">d'échappement</text><text x=\"100\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">asthme</text>\n  <rect x=\"200\" y=\"176\" width=\"160\" height=\"110\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"280\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Eau</text><text x=\"280\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">eaux usées,</text><text x=\"280\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">engrais, huiles</text><text x=\"280\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">choléra</text>\n  <rect x=\"380\" y=\"176\" width=\"160\" height=\"110\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"460\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Sol</text><text x=\"460\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">piles, plastiques,</text><text x=\"460\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">pesticides</text><text x=\"460\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">sol appauvri</text>\n  <rect x=\"560\" y=\"176\" width=\"140\" height=\"110\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"630\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Bruit</text><text x=\"630\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">klaxons, moteurs</text><text x=\"630\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">fatigue</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Le polluant passe du plancton aux poissons puis à l'être humain, et sa quantité augmente à chaque maillon."
+        },
+        {
+          "num": 2,
+          "label": "Quatre milieux touchés : air, eau, sol, bruit."
+        },
+        {
+          "num": 3,
+          "label": "Chaque pollution a ses sources et ses conséquences propres."
+        }
+      ]
+    }
+  ]
+}

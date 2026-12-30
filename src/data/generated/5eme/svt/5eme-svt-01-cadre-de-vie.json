@@ -1,0 +1,517 @@
+{
+  "id": "5eme-svt-01-cadre-de-vie",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "svt",
+  "numero_chapitre": 1,
+  "titre_chapitre": "Le cadre de vie",
+  "duree_heures": 6,
+  "objectifs_pedagogiques": [
+    "Identifier les composantes d’un cadre de vie sain en milieu urbain et rural.",
+    "Repérer les facteurs de dégradation du cadre de vie (ordures, eaux stagnantes, bruit).",
+    "Relier une dégradation à ses risques pour la santé et pour l’environnement.",
+    "Proposer des gestes simples et durables pour préserver et améliorer son environnement."
+  ],
+  "prerequis": [
+    "La notion de milieu de vie (urbain, rural).",
+    "Les maladies courantes : paludisme, diarrhée.",
+    "Lire un tableau simple et un schéma fléché."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Le cadre de vie désigne :",
+      "options": [
+        "l’espace où l’on vit chaque jour",
+        "un tableau de classe",
+        "un type de cadre photo",
+        "une maladie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le cadre de vie est l’espace de la vie quotidienne : maison, école, quartier ou village."
+    },
+    {
+      "question": "Quel animal transmet le paludisme ?",
+      "options": [
+        "Le moustique Anophèle",
+        "Le rat",
+        "La mouche",
+        "Le criquet"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le paludisme est transmis par la piqûre d’un moustique Anophèle femelle."
+    },
+    {
+      "question": "Un arbre en ville apporte :",
+      "options": [
+        "de l’ombre et de la fraîcheur",
+        "plus de bruit",
+        "plus de déchets",
+        "moins d’air"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les arbres ombragent, rafraîchissent et retiennent le sol."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Qu’est-ce qu’un cadre de vie sain ?",
+      "introduction": [
+        "Le matin, à Dakar, Aminata longe une rue où des sachets plastiques s'accumulent au bord d'un caniveau. Au village de sa grand-mère, près de Tambacounda, l'air est plus pur mais l'eau du puits est loin. Dans les deux cas, ce qui entoure les habitants influence leur santé et leur bien-être : c'est leur cadre de vie."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les composantes du cadre de vie",
+          "contenu": [
+            "Le **cadre de vie** est l'espace où l'on vit chaque jour : la maison, l'école, le quartier ou le village, les rues, les marchés et les espaces verts. Il regroupe des éléments **naturels** (air, eau, sol, arbres, animaux) et des éléments **aménagés par l'homme** (routes, bâtiments, réseaux d'eau et d'égouts, poubelles).",
+            "Un cadre de vie est **sain** lorsqu'il réunit plusieurs conditions : une **eau potable** en quantité suffisante, un **air** respirable, des rues **propres** sans dépôts sauvages, un **assainissement** correct (évacuation des eaux usées et des excréments), des **arbres** qui donnent de l'ombre et un niveau de **bruit** supportable. Quand l'une de ces conditions manque, la santé des habitants est menacée."
+          ],
+          "tableau": {
+            "titre": "Cadre de vie sain ou dégradé",
+            "headers": [
+              "Élément",
+              "Cadre sain",
+              "Cadre dégradé"
+            ],
+            "rows": [
+              [
+                "Eau",
+                "Eau potable au robinet ou au forage",
+                "Eau stagnante, puits contaminé"
+              ],
+              [
+                "Déchets",
+                "Poubelles fermées, ramassage régulier",
+                "Tas d’ordures et sachets dans les rues"
+              ],
+              [
+                "Air",
+                "Peu de fumée, arbres nombreux",
+                "Fumée de brûlage, poussière"
+              ],
+              [
+                "Bruit",
+                "Calme la nuit",
+                "Klaxons, sonorisation excessive"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Ville et village : des besoins différents",
+          "contenu": [
+            "En **milieu urbain**, comme à Dakar, Thiès ou Touba, la forte densité de population produit beaucoup de déchets et de bruit, et le sol est souvent couvert de béton. Le problème principal est la **gestion des ordures** et des eaux de pluie pendant l'hivernage, quand certains quartiers sont inondés.",
+            "En **milieu rural**, comme autour de Kolda ou de Matam, les habitants disposent de plus d'espace mais parfois de moins d'équipements : l'accès à l'eau potable, aux latrines et à la collecte des déchets est plus difficile. Les feux de brousse et la coupe d'arbres menacent aussi le cadre de vie. Dans les deux milieux, **chacun peut agir** à son échelle."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "5e-svt-01-cadre"
+      ]
+    },
+    {
+      "titre": "Les dégradations du cadre de vie et leurs risques",
+      "introduction": [
+        "Pendant l'hivernage, certains quartiers de Pikine se couvrent de flaques d'eau jaunâtres. Les enfants y jouent, les moustiques y pondent. Une simple flaque peut devenir la cause d'une maladie : il faut donc comprendre le lien entre l'état du milieu et la santé."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Déchets, eaux stagnantes et bruit",
+          "contenu": [
+            "L'accumulation de **déchets plastiques** bouche les caniveaux, attire les **mouches** et les **rats** et dégage des odeurs. Les sachets brûlés à l'air libre produisent une fumée toxique pour les poumons. Le déversement des **eaux usées** dans la rue contamine les mains, les aliments et parfois les puits : il favorise les **maladies diarrhéiques** et le choléra.",
+            "Les **eaux stagnantes** de l'hivernage (flaques, pneus abandonnés, boîtes de conserve remplies de pluie) sont des **gîtes larvaires** : le moustique Anophèle femelle y pond ses œufs. Le **bruit** excessif (klaxons, haut-parleurs) fatigue, trouble le sommeil et gêne la concentration. Enfin, la **disparition des arbres** augmente la chaleur, favorise l'érosion et laisse le sable envahir les rues."
+          ],
+          "attention": "Méthode et pièges fréquents : pour expliquer un risque, suis toujours la chaîne cause, conséquence, maladie. Exemple : eau stagnante, moustiques Anophèles, paludisme. Ne dis pas que la saleté « donne » directement le paludisme : la maladie est transmise par la piqûre du moustique, un être vivant qui profite de l'eau stagnante pour se reproduire. Ne confonds pas non plus déchets (objets jetés) et eaux usées (eaux sales évacuées)."
+        },
+        {
+          "numero": "2.2",
+          "titre": "Relier un problème à ses conséquences",
+          "contenu": [
+            "Pour analyser un problème de cadre de vie, on procède en trois temps : on **observe** ce qui est dégradé (un tas d'ordures, une flaque), on cherche la **cause** (absence de ramassage, mauvaise pente, comportement des habitants), puis on décrit les **conséquences** sur la santé, sur l'environnement et sur la vie sociale (quartier inondé, enfants malades, absences à l'école).",
+            "Exemple : à Rufisque, un dépôt sauvage s'est formé près d'un marché. Cause : la poubelle est trop loin. Conséquences : rats, mouches, odeurs, caniveau bouché, inondation à la première pluie forte. La solution passe par une action collective : poubelles à proximité, ramassage régulier et sensibilisation des vendeurs."
+          ],
+          "methode": {
+            "titre": "Analyser un problème de cadre de vie",
+            "etapes": [
+              "Observer et décrire le problème avec précision.",
+              "Chercher une ou deux causes possibles.",
+              "Décrire les conséquences pour la santé et l’environnement.",
+              "Proposer une action réaliste et dire qui la mène."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Agir pour améliorer son cadre de vie",
+      "introduction": [
+        "Chaque année, des élèves de Saint-Louis participent aux journées de nettoyage du quartier. En une matinée, une rue qui paraissait perdue retrouve son aspect propre. Agir ensemble donne des résultats rapides et visibles."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "La règle des 3 R et les gestes du quotidien",
+          "contenu": [
+            "Pour limiter les déchets, on applique la règle des **3 R**. **Réduire** : éviter les produits suremballés et les sachets jetables. **Réutiliser** : garder les bouteilles, les bidons et les sacs en tissu pour un nouvel usage. **Recycler** : transformer les déchets en nouvelles ressources, par exemple composter les épluchures pour fabriquer un engrais naturel.",
+            "D'autres gestes protègent le cadre de vie : jeter les déchets dans des **poubelles fermées**, vider chaque semaine les récipients qui retiennent l'eau de pluie, fermer les robinets qui fuient, **planter et arroser des arbres**, participer aux journées de nettoyage du quartier appelées **set-setal** (« être propre » en wolof) et signaler les dépôts sauvages à la mairie."
+          ],
+          "tableau": {
+            "titre": "Un problème, une action",
+            "headers": [
+              "Problème observé",
+              "Geste utile",
+              "Bénéfice"
+            ],
+            "rows": [
+              [
+                "Flaques pendant l’hivernage",
+                "Vider ou drainer les eaux stagnantes",
+                "Moins de moustiques"
+              ],
+              [
+                "Sachets dans la rue",
+                "Réduire, utiliser un sac en tissu",
+                "Caniveaux dégagés"
+              ],
+              [
+                "Cour sans ombre",
+                "Planter un arbre",
+                "Fraîcheur, moins de poussière"
+              ],
+              [
+                "Épluchures en tas",
+                "Composter",
+                "Engrais pour le jardin"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "3.2",
+          "titre": "Mener une action collective au collège",
+          "contenu": [
+            "Un projet d'amélioration se prépare : on **choisit** un problème précis (la cour est sale), on **fixe** un but mesurable (zéro sachet dans la cour en un mois), on **répartit** les tâches (qui ramasse, qui trie, qui affiche les consignes) et on **évalue** le résultat (photos avant et après, nombre de sacs ramassés).",
+            "L'action reste efficace seulement si elle se répète : un nettoyage unique ne suffit pas si les mêmes comportements reviennent. Le comité d'élèves, les parents et la mairie peuvent se relayer. Un cadre de vie sain est le résultat d'habitudes partagées, pas d'un effort isolé."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Préparer une action contre les moustiques",
+              "enonce": "Pendant l'hivernage, ton quartier de Dakar compte trois flaques durables et deux vieux pneus remplis d'eau. Propose un plan d'action.",
+              "etapes": [
+                "On identifie les gîtes larvaires : trois flaques, deux pneus.",
+                "On agit : combler ou drainer les flaques, retourner ou évacuer les pneus, couvrir les réservoirs d'eau.",
+                "On répartit : chaque famille vérifie sa cour chaque semaine, et le comité de quartier contrôle les endroits publics."
+              ],
+              "conclusion": "En supprimant les eaux stagnantes, on prive les moustiques de lieu de ponte et on réduit le risque de paludisme."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Sain ou dégradé ?",
+      "enonce": "Classe chaque situation comme « cadre sain » ou « cadre dégradé » : a) poubelles fermées vidées chaque matin ; b) flaque d'eau stagnante depuis deux semaines ; c) arbres plantés dans la cour de l'école ; d) caniveau bouché par des sachets.",
+      "corrige_etapes": [
+        "a) Cadre sain : les déchets sont ramassés régulièrement.",
+        "b) Cadre dégradé : l'eau stagnante est un gîte larvaire pour les moustiques.",
+        "c) Cadre sain : les arbres apportent ombre et fraîcheur.",
+        "d) Cadre dégradé : le caniveau bouché provoque des inondations et attire les rats."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Les 3 R",
+      "enonce": "Pour chaque geste, dis s'il s'agit de réduire, de réutiliser ou de recycler : a) apporter son sac en tissu au marché ; b) refaire servir une bouteille en plastique pour l'eau fraîche ; c) transformer les épluchures en compost ; d) refuser un emballage inutile.",
+      "corrige_etapes": [
+        "a) Réduire : on évite les sachets jetables.",
+        "b) Réutiliser : la bouteille garde un nouvel usage.",
+        "c) Recycler : les épluchures deviennent un engrais.",
+        "d) Réduire : on diminue la quantité de déchets produits."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Compléter une chaîne",
+      "enonce": "Complète la chaîne : eaux de pluie stagnantes, puis ..., puis paludisme. Explique en une phrase le rôle de l'intermédiaire.",
+      "corrige_etapes": [
+        "Eaux de pluie stagnantes, puis moustiques Anophèles, puis paludisme.",
+        "Les eaux stagnantes servent de lieu de ponte aux moustiques ; la maladie est transmise par la piqûre du moustique, pas par l'eau elle-même."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Analyser un dépôt sauvage",
+      "enonce": "À Pikine, un tas d'ordures s'est formé au coin d'une rue. Donne deux causes possibles, trois conséquences et une action.",
+      "corrige_etapes": [
+        "Causes possibles : poubelle trop éloignée, ramassage irrégulier, manque de sensibilisation des habitants.",
+        "Conséquences : rats et mouches, odeurs, caniveau bouché, risque d'inondation et de maladies diarrhéiques.",
+        "Action : installer une poubelle commune proche, fixer des jours de ramassage et organiser un set-setal chaque mois."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Ville ou village",
+      "enonce": "Compare un problème de cadre de vie fréquent à Dakar et un problème fréquent dans un village de la région de Kolda. Propose une solution pour chacun.",
+      "corrige_etapes": [
+        "À Dakar : déchets et bruit liés à la forte densité ; solution : poubelles fermées, ramassage régulier et sensibilisation.",
+        "Dans un village de Kolda : accès difficile à l'eau potable ou aux latrines, et feux de brousse ; solution : forage ou puits protégé, latrines, pare-feux et reboisement.",
+        "Dans les deux cas, l'action collective des habitants est indispensable."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Projet de classe",
+      "enonce": "Sujet : la cour de ton collège, à Thiès, est jonchée de sachets et le robinet du fond de la cour fuit, formant une mare. Rédige un petit plan d'action (observation, causes, conséquences, trois actions et un moyen de vérifier le résultat).",
+      "corrige_etapes": [
+        "Observation : sachets dans la cour et mare formée par le robinet qui fuit.",
+        "Causes : poubelles insuffisantes ou mal utilisées, robinet non réparé.",
+        "Conséquences : caniveau bouché, moustiques dans la mare, gaspillage d'eau, risque de paludisme.",
+        "Actions : placer des poubelles fermées et trier, faire réparer le robinet et drainer la mare, organiser un set-setal chaque mois.",
+        "Vérification : compter les sacs ramassés et contrôler l'absence d'eau stagnante après une semaine."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Le cadre de vie est :",
+      "options": [
+        "L’espace où l’on vit chaque jour",
+        "Un type de maladie",
+        "Un outil de laboratoire",
+        "Un animal"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il comprend la maison, l’école, le quartier ou le village."
+    },
+    {
+      "question": "Un cadre de vie sain comporte :",
+      "options": [
+        "De l’eau potable et un bon assainissement",
+        "Des tas d’ordures",
+        "Des eaux stagnantes",
+        "Beaucoup de bruit"
+      ],
+      "correctIndex": 0,
+      "explanation": "Eau potable et assainissement sont indispensables."
+    },
+    {
+      "question": "Les eaux stagnantes favorisent :",
+      "options": [
+        "La ponte des moustiques",
+        "La croissance des arbres uniquement",
+        "La santé des poumons",
+        "Le calme"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ce sont des gîtes larvaires."
+    },
+    {
+      "question": "Le paludisme est transmis par :",
+      "options": [
+        "La piqûre du moustique Anophèle",
+        "Les mouches",
+        "Les rats",
+        "L’eau potable"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le moustique est le vecteur de la maladie."
+    },
+    {
+      "question": "Les sachets brûlés à l'air libre produisent :",
+      "options": [
+        "Une fumée toxique",
+        "Du dioxygène pur",
+        "De l’eau potable",
+        "Du compost"
+      ],
+      "correctIndex": 0,
+      "explanation": "La fumée est dangereuse pour les poumons."
+    },
+    {
+      "question": "« Set-setal » désigne :",
+      "options": [
+        "Une journée de nettoyage du quartier",
+        "Un plat sénégalais",
+        "Une maladie",
+        "Un outil de jardinage"
+      ],
+      "correctIndex": 0,
+      "explanation": "Set-setal vient du wolof et signifie « être propre »."
+    },
+    {
+      "question": "Réduire les déchets, c'est :",
+      "options": [
+        "Éviter les emballages et sachets inutiles",
+        "Brûler les ordures",
+        "Jeter dans la rue",
+        "Remplir les caniveaux"
+      ],
+      "correctIndex": 0,
+      "explanation": "On produit moins de déchets dès le départ."
+    },
+    {
+      "question": "Composter des épluchures est un exemple de :",
+      "options": [
+        "Recyclage",
+        "Pollution sonore",
+        "Érosion",
+        "Déboisement"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les déchets organiques deviennent un engrais."
+    },
+    {
+      "question": "Les arbres en ville servent à :",
+      "options": [
+        "Donner de l’ombre et retenir le sol",
+        "Augmenter la chaleur",
+        "Produire des ordures",
+        "Boucher les caniveaux"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils rafraîchissent l’air et fixent le sol."
+    },
+    {
+      "question": "Pour analyser un problème, on suit l'ordre :",
+      "options": [
+        "Observer, chercher la cause, décrire les conséquences",
+        "Deviner, brûler, oublier",
+        "Jeter, boucher, attendre",
+        "Répéter, copier, taire"
+      ],
+      "correctIndex": 0,
+      "explanation": "On observe d’abord, puis on explique."
+    },
+    {
+      "question": "Un caniveau bouché provoque surtout :",
+      "options": [
+        "Des inondations et des eaux stagnantes",
+        "Une baisse du bruit",
+        "Plus d’arbres",
+        "Moins de mouches"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’eau ne s’écoule plus et stagne."
+    }
+  ],
+  "fiche_memo": [
+    "Le cadre de vie est l'espace où l'on vit chaque jour : éléments naturels et aménagés.",
+    "Cadre sain : eau potable, air respirable, rues propres, assainissement, arbres, peu de bruit.",
+    "Eaux stagnantes, moustiques Anophèles, paludisme : une chaîne à connaître.",
+    "Déchets et eaux usées attirent mouches et rats et favorisent les maladies diarrhéiques.",
+    "Règle des 3 R : réduire, réutiliser, recycler.",
+    "Set-setal : journée collective de nettoyage du quartier."
+  ],
+  "lexique": [
+    {
+      "terme": "Cadre de vie",
+      "definition": "Espace où l’on vit chaque jour : maison, école, quartier, village."
+    },
+    {
+      "terme": "Assainissement",
+      "definition": "Ensemble des moyens qui évacuent les eaux usées et les déchets."
+    },
+    {
+      "terme": "Gîte larvaire",
+      "definition": "Endroit où les moustiques pondent leurs œufs, souvent une eau stagnante."
+    },
+    {
+      "terme": "Eau stagnante",
+      "definition": "Eau qui ne s’écoule pas et reste immobile."
+    },
+    {
+      "terme": "Dépôt sauvage",
+      "definition": "Tas de déchets jetés à un endroit non prévu."
+    },
+    {
+      "terme": "Compost",
+      "definition": "Engrais obtenu en laissant pourrir des déchets organiques."
+    },
+    {
+      "terme": "Set-setal",
+      "definition": "Mot wolof désignant la journée de nettoyage collectif."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu'est-ce que le cadre de vie ?",
+      "back": "L'espace où l'on vit chaque jour : maison, école, quartier ou village."
+    },
+    {
+      "tag": "Cause et effet",
+      "front": "Pourquoi vider les flaques et les pneus ?",
+      "back": "Ce sont des gîtes larvaires où les moustiques pondent."
+    },
+    {
+      "tag": "Santé",
+      "front": "Qui transmet le paludisme ?",
+      "back": "Le moustique Anophèle femelle, par sa piqûre."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Que signifie la règle des 3 R ?",
+      "back": "Réduire, réutiliser, recycler."
+    },
+    {
+      "tag": "Vocabulaire",
+      "front": "Que signifie set-setal ?",
+      "back": "Une journée de nettoyage du quartier, en wolof."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment analyser un problème ?",
+      "back": "Observer, chercher les causes, décrire les conséquences, proposer une action."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Vivre dans son environnement",
+  "resume_court": "Définir le cadre de vie, reconnaître ce qui le rend sain ou dégradé en ville comme au village, relier ordures, eaux stagnantes et bruit à leurs risques pour la santé (paludisme, diarrhées), et proposer des gestes concrets : règle des 3 R, set-setal, plantation d’arbres.",
+  "schemas": [
+    {
+      "id": "5e-svt-01-cadre",
+      "titre": "Du cadre de vie dégradé aux actions",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Du cadre de vie dégradé aux risques pour la santé, et les trois gestes pour agir : réduire, réutiliser, recycler\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Cadre de vie : causes, risques et gestes pour agir</text>\n  <rect x=\"20\" y=\"42\" width=\"190\" height=\"90\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"115\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Causes</text><text x=\"115\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">déchets en tas</text><text x=\"115\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">eaux stagnantes</text><text x=\"115\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">arbres coupés</text>\n  <line x1=\"210\" y1=\"87\" x2=\"236\" y2=\"87\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"236,79 250,87 236,95\" fill=\"#0F172A\"/>\n  <rect x=\"250\" y=\"42\" width=\"200\" height=\"90\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"350\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Conséquences</text><text x=\"350\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">mouches, rats, moustiques</text><text x=\"350\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">paludisme, diarrhées</text><text x=\"350\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">chaleur, érosion</text>\n  <line x1=\"450\" y1=\"87\" x2=\"476\" y2=\"87\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"476,79 490,87 476,95\" fill=\"#0F172A\"/>\n  <rect x=\"490\" y=\"42\" width=\"210\" height=\"90\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"595\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Actions</text><text x=\"595\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">trier, nettoyer, planter</text><text x=\"595\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">vider les eaux stagnantes</text><text x=\"595\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">journée set-setal</text>\n  <text x=\"360\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">La règle des 3 R pour les déchets</text>\n  <rect x=\"40\" y=\"186\" width=\"190\" height=\"90\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"135\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Réduire</text><text x=\"135\" y=\"234\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">moins de sachets</text><text x=\"135\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">jetables</text>\n  <rect x=\"265\" y=\"186\" width=\"190\" height=\"90\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Réutiliser</text><text x=\"360\" y=\"234\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">bouteilles, sacs</text><text x=\"360\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">en tissu</text>\n  <rect x=\"490\" y=\"186\" width=\"190\" height=\"90\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"585\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Recycler</text><text x=\"585\" y=\"234\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">compost des</text><text x=\"585\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">épluchures</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Chaîne d'analyse : causes, conséquences, actions."
+        },
+        {
+          "num": 2,
+          "label": "Les déchets, les eaux stagnantes et la disparition des arbres sont les causes principales de dégradation."
+        },
+        {
+          "num": 3,
+          "label": "Les 3 R : réduire, réutiliser, recycler."
+        }
+      ]
+    }
+  ]
+}

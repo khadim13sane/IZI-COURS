@@ -1,0 +1,540 @@
+{
+  "id": "5eme-svt-04-besoins-alimentation-humaine",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "svt",
+  "numero_chapitre": 4,
+  "titre_chapitre": "Les besoins de l’organisme et les conséquences d’une mauvaise alimentation",
+  "duree_heures": 8,
+  "objectifs_pedagogiques": [
+    "Classer les aliments selon leurs constituants et leurs rôles (bâtisseurs, énergétiques, protecteurs).",
+    "Définir une ration alimentaire équilibrée et son adaptation à l’âge, au sexe et à l’activité.",
+    "Identifier les causes et conséquences de la sous-alimentation, des carences et de la suralimentation.",
+    "Proposer des règles de prévention adaptées au contexte sénégalais."
+  ],
+  "prerequis": [
+    "Les régimes alimentaires des animaux.",
+    "Les aliments courants de la cuisine sénégalaise.",
+    "La notion de santé et de maladie."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Le riz apporte surtout :",
+      "options": [
+        "de l'énergie",
+        "des vitamines uniquement",
+        "du fer uniquement",
+        "de l'eau"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le riz est riche en glucides : c'est un aliment énergétique."
+    },
+    {
+      "question": "Le poisson contient beaucoup de :",
+      "options": [
+        "protides",
+        "sable",
+        "sucre pur",
+        "sel gemme"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le poisson est riche en protides, aliments bâtisseurs."
+    },
+    {
+      "question": "Un enfant qui grandit a besoin :",
+      "options": [
+        "de plus de protides",
+        "d'aucun aliment",
+        "d'eau seulement",
+        "de sucre seulement"
+      ],
+      "correctIndex": 0,
+      "explanation": "La croissance exige des aliments bâtisseurs."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Les trois rôles des aliments",
+      "introduction": [
+        "À Dakar, le déjeuner de la famille est souvent un thiéboudienne : du riz, du poisson et des légumes. Ce plat, apparemment simple, réunit trois catégories d'aliments qui n'ont pas le même rôle dans le corps. Savoir les distinguer permet de composer des repas qui font grandir, donnent de la force et protègent de la maladie."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Aliments bâtisseurs, énergétiques et protecteurs",
+          "contenu": [
+            "Notre organisme a besoin chaque jour d'**eau** et de **nutriments** variés. On classe les aliments selon leur rôle principal. Les **aliments bâtisseurs** contiennent des **protides** (protéines) et du **calcium** : ils servent à fabriquer et réparer les tissus (muscles, os) et sont indispensables à la **croissance**. Les **aliments énergétiques**, riches en **glucides** et en **lipides**, fournissent l'énergie nécessaire à l'effort, à la chaleur du corps et aux organes. Les **aliments protecteurs** contiennent des **vitamines**, des **sels minéraux** et des **fibres** : ils protègent contre les maladies et assurent le bon fonctionnement du corps.",
+            "Les trois catégories sont **complémentaires** : aucun aliment ne contient tout ce dont le corps a besoin. Un repas équilibré associe donc un aliment de chaque groupe, auquel on ajoute de l'eau. Beaucoup d'aliments appartiennent à plusieurs groupes, mais on les classe d'après leur contribution principale."
+          ],
+          "tableau": {
+            "titre": "Trois groupes d’aliments",
+            "headers": [
+              "Catégorie",
+              "Constituants principaux",
+              "Exemples sénégalais"
+            ],
+            "rows": [
+              [
+                "Aliments bâtisseurs (croissance)",
+                "Protides et calcium",
+                "Poisson, viande, œufs, lait caillé, niébé, arachide"
+              ],
+              [
+                "Aliments énergétiques (force)",
+                "Glucides et lipides",
+                "Riz, mil, pain, manioc, huile"
+              ],
+              [
+                "Aliments protecteurs (santé)",
+                "Vitamines, sels minéraux, fibres",
+                "Mangue, orange, bissap, carotte, gombo, légumes verts"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Composer un repas équilibré",
+          "contenu": [
+            "Un repas équilibré contient un aliment **énergétique** (riz, mil, pain), un aliment **bâtisseur** (poisson, viande, niébé, œuf), des **légumes ou un fruit** (protecteurs) et de l'**eau**. Le thiéboudienne bien garni associe ces groupes : le riz apporte l'énergie, le poisson les protides, les légumes (carotte, chou, aubergine) les vitamines et les fibres.",
+            "Un plat de seulement riz blanc, même copieux, est **déséquilibré** : il donne de l'énergie mais peu de protides et de vitamines. De même, un petit-déjeuner de pain et de sucre sans lait ni fruit manque de bâtisseurs et de protecteurs. L'équilibre se juge sur la **journée entière** et sur la **variété** des aliments."
+          ],
+          "attention": "Méthode et pièges fréquents : pour classer un aliment, cherche son constituant principal et non sa couleur ou son goût. Le lait caillé est un bâtisseur, l'arachide est à la fois bâtisseur (protides) et énergétique (lipides) : justifie ton choix. Ne confonds pas « manger beaucoup » et « manger équilibré » : un enfant qui mange énormément de riz peut manquer de protides et de vitamines."
+        }
+      ],
+      "schema_ids": [
+        "5e-svt-04-aliments"
+      ]
+    },
+    {
+      "titre": "La ration alimentaire et ses variations",
+      "introduction": [
+        "Le footballeur d'une équipe de Ziguinchor, la grand-mère de Fatick et le bébé de trois mois ne mangent pas les mêmes quantités ni les mêmes aliments. Chaque personne a une ration qui correspond à ses besoins."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Définition et facteurs de variation",
+          "contenu": [
+            "La **ration alimentaire** est la quantité et la qualité d'aliments qu'une personne doit consommer en **24 heures** pour rester en bonne santé. Elle est **équilibrée** lorsqu'elle couvre tous les besoins sans excès : énergie, protides, vitamines, sels minéraux et eau.",
+            "Elle varie selon plusieurs facteurs. L'**âge** : un adolescent en pleine croissance a besoin de beaucoup de protides et de calcium. L'**activité** : un maçon ou un sportif dépense plus d'énergie qu'un employé assis et doit manger davantage d'aliments énergétiques. Le **sexe** et la **taille** modifient aussi les besoins. L'**état physiologique** compte également : une femme enceinte ou qui allaite a besoin de plus de protides, de fer et de calcium. Enfin, le **climat** et l'état de santé jouent un rôle."
+          ],
+          "tableau": {
+            "titre": "Qui a besoin de quoi ?",
+            "headers": [
+              "Situation",
+              "Besoin accru en",
+              "Exemple de repas"
+            ],
+            "rows": [
+              [
+                "Adolescent en croissance",
+                "Protides et calcium",
+                "Poisson, lait caillé, niébé"
+              ],
+              [
+                "Maçon, sportif",
+                "Énergie",
+                "Riz, mil, huile, pain"
+              ],
+              [
+                "Femme enceinte",
+                "Protides, fer, calcium",
+                "Viande, légumes verts, lait"
+              ],
+              [
+                "Bébé de 0 à 6 mois",
+                "Lait maternel exclusif",
+                "Allaitement"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Analyser un menu",
+          "contenu": [
+            "Pour juger un menu, on classe chaque aliment (bâtisseur, énergétique, protecteur) puis on regarde ce qui manque. On vérifie la **variété**, la **quantité** adaptée à la personne et la présence d'**eau**. Un menu qui contient les trois catégories est équilibré ; s'il en manque une, on propose un aliment pour la compléter.",
+            "Exemple : un élève de Thiès mange du pain avec du chocolat le matin, du riz blanc à midi et du riz avec de l'huile le soir. Tous ces plats sont énergétiques. Il manque des **bâtisseurs** (poisson, œuf, lait, niébé) et des **protecteurs** (fruit, légumes). On propose d'ajouter un œuf ou du lait caillé le matin et des légumes au repas de midi."
+          ],
+          "methode": {
+            "titre": "Analyser un menu",
+            "etapes": [
+              "Lister les aliments du repas ou de la journée.",
+              "Classer chaque aliment : bâtisseur, énergétique ou protecteur.",
+              "Repérer la catégorie absente ou en excès.",
+              "Proposer un aliment local pour équilibrer."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Les conséquences d’une mauvaise alimentation",
+      "introduction": [
+        "Dans certains villages, après une mauvaise récolte, des enfants maigrissent. Dans certaines villes, au contraire, des adolescents grossissent en buvant beaucoup de boissons sucrées. Manger trop peu, mal ou trop provoque des maladies différentes."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "La sous-alimentation et les carences",
+          "contenu": [
+            "Une alimentation insuffisante ou déséquilibrée provoque des **maladies de carence**. Le **marasme** est une carence globale en énergie et en protides : l'enfant fond, devient très maigre, sa peau est plissée. Le **kwashiorkor** est un manque grave de **protides** chez le jeune enfant, souvent après le sevrage : le **ventre est gonflé**, les jambes et le visage sont enflés (œdèmes), les cheveux changent de couleur et l'enfant est apathique.",
+            "Le manque de **fer** provoque l'**anémie** : fatigue, pâleur, essoufflement. Le manque d'**iode** provoque le **goitre**, une grosse bosse au cou. Le manque de **vitamine A** gêne la vue, le manque de **vitamine C** fragilise les gencives et le manque de **calcium** fragilise les os. Ces carences touchent surtout les enfants et les femmes enceintes, mais elles se **préviennent** par une alimentation variée."
+          ],
+          "tableau": {
+            "titre": "Maladies de carence",
+            "headers": [
+              "Maladie",
+              "Ce qui manque",
+              "Signes principaux"
+            ],
+            "rows": [
+              [
+                "Marasme",
+                "Énergie et protides",
+                "Amaigrissement extrême"
+              ],
+              [
+                "Kwashiorkor",
+                "Protides",
+                "Ventre gonflé, œdèmes"
+              ],
+              [
+                "Anémie",
+                "Fer",
+                "Fatigue, pâleur"
+              ],
+              [
+                "Goitre",
+                "Iode",
+                "Grosseur au cou"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "3.2",
+          "titre": "La suralimentation et la prévention",
+          "contenu": [
+            "Un **excès** d'aliments sucrés et gras favorise les **caries dentaires**, l'**obésité**, le **diabète** et les maladies du cœur. Les boissons très sucrées, les fritures et les produits transformés apportent trop d'énergie par rapport aux dépenses du corps. Un manque d'activité physique aggrave le problème.",
+            "La prévention repose sur des gestes simples : **manger varié**, associer les trois catégories, utiliser du **sel iodé**, consommer des légumes et des fruits de saison, **limiter** les boissons sucrées et les fritures, se brosser les dents, pratiquer une **activité physique** et allaiter exclusivement les bébés pendant les six premiers mois. Dans les familles, la cuisine locale offre déjà de nombreuses solutions peu coûteuses : niébé, arachide, poisson séché, feuilles de moringa, fruits de saison."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Interpréter une consultation",
+              "enonce": "Un enfant de dix-huit mois, sevré récemment dans un village du Sine-Saloum, a le ventre gonflé et les pieds enflés, mais il n'est pas très maigre. De quoi souffre-t-il et que conseiller ?",
+              "etapes": [
+                "Les signes (ventre gonflé, œdèmes) correspondent au kwashiorkor, un manque grave de protides.",
+                "Le sevrage a remplacé le lait par une bouillie pauvre en protides."
+              ],
+              "conclusion": "On conseille d'enrichir l'alimentation en protides (lait, œuf, poisson, niébé) et de consulter le centre de santé."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Classer les aliments",
+      "enonce": "Classe en bâtisseurs, énergétiques ou protecteurs : poisson, mil, mangue, huile, niébé, gombo.",
+      "corrige_etapes": [
+        "Bâtisseurs : le poisson et le niébé, riches en protides.",
+        "Énergétiques : le mil et l'huile, riches en glucides ou en lipides.",
+        "Protecteurs : la mangue et le gombo, riches en vitamines et en fibres."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Reconnaître une carence",
+      "enonce": "Associe chaque signe à sa maladie : a) ventre gonflé et œdèmes ; b) grosseur au cou ; c) fatigue et pâleur ; d) amaigrissement extrême.",
+      "corrige_etapes": [
+        "a) Kwashiorkor : manque de protides.",
+        "b) Goitre : manque d'iode.",
+        "c) Anémie : manque de fer.",
+        "d) Marasme : manque global d'énergie et de protides."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Qui a besoin de plus ?",
+      "enonce": "Dans chaque cas, dis qui a besoin de plus d'énergie ou de protides, et pourquoi : a) un maçon ou un employé de bureau ; b) une femme enceinte ou une femme non enceinte.",
+      "corrige_etapes": [
+        "a) Le maçon a besoin de plus d'énergie : son travail physique dépense davantage.",
+        "b) La femme enceinte a besoin de plus de protides, de fer et de calcium pour elle et pour le bébé qui se forme."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Analyser un menu",
+      "enonce": "Menu d'un élève de Kaolack : petit-déjeuner pain et sucre ; déjeuner riz et sauce à l'huile ; dîner riz avec un peu de poisson. Classe les aliments, dis ce qui manque et propose deux corrections.",
+      "corrige_etapes": [
+        "Le pain, le sucre, le riz et l'huile sont énergétiques ; le poisson est un bâtisseur, en petite quantité.",
+        "Il manque des protecteurs (fruits, légumes) et des bâtisseurs en quantité suffisante.",
+        "Corrections : ajouter du lait caillé ou un œuf au petit-déjeuner, et des légumes ou un fruit au déjeuner et au dîner."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Prévenir l’obésité",
+      "enonce": "Un adolescent de Dakar boit quatre boissons sucrées par jour et ne pratique aucun sport. Explique le risque et donne trois conseils.",
+      "corrige_etapes": [
+        "Le risque : un excès de sucre et un manque d'activité provoquent une prise de poids, l'obésité et des caries.",
+        "Conseil 1 : remplacer les boissons sucrées par de l'eau ou du bissap peu sucré.",
+        "Conseil 2 : manger davantage de légumes et de fruits.",
+        "Conseil 3 : pratiquer une activité physique régulière, comme le football ou la marche."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Cas d’un village",
+      "enonce": "Sujet : dans un village de la région de Tambacounda, après deux mauvaises récoltes, des enfants de deux ans présentent un ventre gonflé et des jambes enflées. Nomme la maladie, explique ses causes, propose trois mesures pour la prévenir et cite des aliments locaux utiles.",
+      "corrige_etapes": [
+        "La maladie est le kwashiorkor, dû à un manque grave de protides.",
+        "Causes : la mauvaise récolte et le sevrage avec des aliments pauvres en protides.",
+        "Mesures : enrichir les repas en protides, maintenir l'allaitement exclusif pendant six mois, faire suivre les enfants au centre de santé.",
+        "Aliments locaux : niébé, arachide, poisson séché, lait caillé et œufs."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Les aliments bâtisseurs servent à :",
+      "options": [
+        "La croissance et la réparation des tissus",
+        "Uniquement donner du goût",
+        "Remplacer l’eau",
+        "Éclairer le corps"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils contiennent des protides et du calcium."
+    },
+    {
+      "question": "Les glucides et lipides sont :",
+      "options": [
+        "Énergétiques",
+        "Protecteurs",
+        "Minéraux",
+        "Bruyants"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils fournissent de l’énergie."
+    },
+    {
+      "question": "Les vitamines sont dans les aliments :",
+      "options": [
+        "Protecteurs",
+        "Bâtisseurs uniquement",
+        "Énergétiques uniquement",
+        "Aucun"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fruits et légumes en contiennent beaucoup."
+    },
+    {
+      "question": "La ration alimentaire est la quantité d'aliments à consommer :",
+      "options": [
+        "En 24 heures",
+        "En une semaine",
+        "En un an",
+        "En une heure"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle se calcule sur une journée."
+    },
+    {
+      "question": "Une femme enceinte a besoin de plus de :",
+      "options": [
+        "Protides, fer et calcium",
+        "Bruit",
+        "Sable",
+        "Sel uniquement"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle nourrit aussi le bébé."
+    },
+    {
+      "question": "Le kwashiorkor est dû à :",
+      "options": [
+        "Un manque grave de protides",
+        "Un excès de sucre",
+        "Un manque d’iode",
+        "Le bruit"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le ventre gonfle et les pieds enflent."
+    },
+    {
+      "question": "Le goitre est dû à un manque :",
+      "options": [
+        "D’iode",
+        "De sable",
+        "De bruit",
+        "De sucre"
+      ],
+      "correctIndex": 0,
+      "explanation": "On utilise du sel iodé pour le prévenir."
+    },
+    {
+      "question": "L'anémie est due surtout à un manque :",
+      "options": [
+        "De fer",
+        "D’iode",
+        "D’eau salée",
+        "De sucre"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le fer sert à fabriquer le sang."
+    },
+    {
+      "question": "Un excès de boissons sucrées favorise :",
+      "options": [
+        "Les caries et l’obésité",
+        "La vue",
+        "La croissance des os uniquement",
+        "Aucun risque"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le sucre en excès est stocké sous forme de graisse."
+    },
+    {
+      "question": "Un repas équilibré contient :",
+      "options": [
+        "Les trois groupes d’aliments et de l’eau",
+        "Seulement du riz",
+        "Seulement du sucre",
+        "Seulement de la viande"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les groupes sont complémentaires."
+    },
+    {
+      "question": "Pour les six premiers mois d'un bébé, on recommande :",
+      "options": [
+        "L’allaitement exclusif",
+        "Le thé",
+        "Le riz",
+        "Le soda"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le lait maternel couvre tous les besoins du bébé."
+    }
+  ],
+  "fiche_memo": [
+    "Trois rôles : bâtisseurs (protides, calcium), énergétiques (glucides, lipides), protecteurs (vitamines, sels, fibres).",
+    "Un repas équilibré associe les trois groupes et de l'eau.",
+    "La ration alimentaire se calcule sur 24 heures et varie selon l'âge, l'activité et l'état physiologique.",
+    "Kwashiorkor : manque de protides. Marasme : manque global. Anémie : fer. Goitre : iode.",
+    "Excès de sucre et de graisse : caries, obésité, maladies du cœur.",
+    "Prévenir : manger varié, sel iodé, activité physique, allaitement exclusif."
+  ],
+  "lexique": [
+    {
+      "terme": "Ration alimentaire",
+      "definition": "Quantité et qualité d’aliments à consommer en 24 heures."
+    },
+    {
+      "terme": "Protides",
+      "definition": "Nutriments bâtisseurs, aussi appelés protéines."
+    },
+    {
+      "terme": "Glucides",
+      "definition": "Sucres et féculents qui donnent de l’énergie."
+    },
+    {
+      "terme": "Lipides",
+      "definition": "Graisses, source d’énergie concentrée."
+    },
+    {
+      "terme": "Carence",
+      "definition": "Manque d’un nutriment essentiel dans l’alimentation."
+    },
+    {
+      "terme": "Kwashiorkor",
+      "definition": "Maladie due à un manque grave de protides."
+    },
+    {
+      "terme": "Marasme",
+      "definition": "Maladie due à un manque global d’énergie et de protides."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Classement",
+      "front": "Trois groupes d'aliments ?",
+      "back": "Bâtisseurs, énergétiques, protecteurs."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu'est-ce que la ration alimentaire ?",
+      "back": "Ce qu'il faut manger en 24 heures pour rester en bonne santé."
+    },
+    {
+      "tag": "Santé",
+      "front": "Quelle maladie vient d'un manque d'iode ?",
+      "back": "Le goitre ; on le prévient avec du sel iodé."
+    },
+    {
+      "tag": "Santé",
+      "front": "Quelle maladie vient d'un manque de fer ?",
+      "back": "L'anémie : fatigue et pâleur."
+    },
+    {
+      "tag": "Comparaison",
+      "front": "Kwashiorkor ou marasme ?",
+      "back": "Kwashiorkor : manque de protides, ventre gonflé. Marasme : manque global, maigreur extrême."
+    },
+    {
+      "tag": "Prévention",
+      "front": "Une règle simple ?",
+      "back": "Manger varié, limiter le sucre et bouger."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Les êtres vivants et leurs besoins",
+  "resume_court": "Classer les aliments selon leurs rôles (bâtisseurs, énergétiques, protecteurs), définir la ration alimentaire et ses variations selon l’âge, l’activité et l’état physiologique, et identifier les causes, les signes et la prévention du marasme, du kwashiorkor, de l’anémie, du goitre et de l’obésité.",
+  "schemas": [
+    {
+      "id": "5e-svt-04-aliments",
+      "titre": "Les trois groupes d’aliments et les déséquilibres",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Les trois catégories d'aliments : bâtisseurs, énergétiques, protecteurs, avec des exemples sénégalais et les maladies de carence\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les trois rôles des aliments</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"130\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"127\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Bâtisseurs</text><text x=\"127\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">protides, calcium</text><text x=\"127\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">poisson, viande, œufs</text><text x=\"127\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">lait caillé, niébé</text><text x=\"127\" y=\"152\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">rôle : croissance</text>\n  <rect x=\"252\" y=\"40\" width=\"215\" height=\"130\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"359\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Énergétiques</text><text x=\"359\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">glucides, lipides</text><text x=\"359\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">riz, mil, pain, manioc</text><text x=\"359\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">huile, arachide</text><text x=\"359\" y=\"152\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">rôle : énergie, chaleur</text>\n  <rect x=\"484\" y=\"40\" width=\"216\" height=\"130\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"592\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Protecteurs</text><text x=\"592\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">vitamines, sels, fibres</text><text x=\"592\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">mangue, orange, bissap</text><text x=\"592\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">gombo, légumes verts</text><text x=\"592\" y=\"152\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">rôle : défense, santé</text>\n  <text x=\"360\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Quand l'alimentation est déséquilibrée</text>\n  <rect x=\"20\" y=\"220\" width=\"215\" height=\"84\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"127\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Manque de protides</text><text x=\"127\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">kwashiorkor</text><text x=\"127\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">ventre gonflé, œdèmes</text>\n  <rect x=\"252\" y=\"220\" width=\"215\" height=\"84\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"359\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Manque global</text><text x=\"359\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">marasme</text><text x=\"359\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">amaigrissement extrême</text>\n  <rect x=\"484\" y=\"220\" width=\"216\" height=\"84\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"592\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Excès de sucre, graisse</text><text x=\"592\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">obésité, caries</text><text x=\"592\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">maladies du cœur</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Bâtisseurs, énergétiques et protecteurs : trois rôles complémentaires."
+        },
+        {
+          "num": 2,
+          "label": "Chaque groupe est illustré par des aliments sénégalais."
+        },
+        {
+          "num": 3,
+          "label": "Manque de protides, manque global ou excès de sucre et de graisse provoquent des maladies différentes."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,508 @@
+{
+  "id": "5eme-svt-05-respiration-animaux",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "svt",
+  "numero_chapitre": 5,
+  "titre_chapitre": "La respiration chez les animaux : adaptation aux milieux",
+  "duree_heures": 7,
+  "objectifs_pedagogiques": [
+    "Définir la respiration comme un échange gazeux (entrée de O₂, rejet de CO₂).",
+    "Identifier les organes respiratoires adaptés au milieu de vie (poumons, trachées, branchies, peau).",
+    "Expliquer comment les animaux aquatiques et terrestres prélèvent le dioxygène.",
+    "Interpréter une expérience mettant en évidence les échanges gazeux."
+  ],
+  "prerequis": [
+    "Le milieu de vie des animaux.",
+    "Les gaz de l’air : dioxygène et dioxyde de carbone.",
+    "Le rôle du sang qui circule dans le corps."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Le gaz que les animaux prélèvent pour respirer est :",
+      "options": [
+        "le dioxygène",
+        "le dioxyde de carbone",
+        "le sable",
+        "l'azote uniquement"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les animaux prélèvent le dioxygène et rejettent le dioxyde de carbone."
+    },
+    {
+      "question": "Un poisson respire grâce à :",
+      "options": [
+        "ses branchies",
+        "ses poumons",
+        "ses trachées",
+        "ses plumes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les poissons respirent par des branchies."
+    },
+    {
+      "question": "Un criquet respire par :",
+      "options": [
+        "des trachées",
+        "des branchies",
+        "des poumons",
+        "des os"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les insectes respirent par un réseau de trachées."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Qu’est-ce que respirer ?",
+      "introduction": [
+        "Au bord du fleuve Sénégal, à Podor, un pêcheur remonte un poisson : hors de l'eau, celui-ci ouvre la bouche, s'agite, puis s'immobilise. Un chat, lui, respire tranquillement à côté. Tous deux ont besoin du même gaz, mais ne le prélèvent pas de la même façon."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Un échange gazeux",
+          "contenu": [
+            "Tous les animaux **respirent** : ils **prélèvent** du **dioxygène** (O₂) dans leur milieu de vie, l'air ou l'eau, et **rejettent** du **dioxyde de carbone** (CO₂). Cet échange de gaz s'appelle l'**échange gazeux**. Le dioxygène est transporté par le sang ou par un autre liquide jusqu'aux cellules, où il sert à libérer l'**énergie** contenue dans les aliments. Le dioxyde de carbone est un déchet que l'organisme doit évacuer.",
+            "L'échange se fait toujours à travers une **surface respiratoire** qui présente trois caractéristiques : elle est **fine** (les gaz la traversent facilement), **humide** (les gaz se dissolvent) et très **vascularisée** ou ramifiée (grande surface de contact). Les **organes respiratoires** sont les parties du corps qui portent cette surface : poumons, trachées, branchies, peau."
+          ],
+          "tableau": {
+            "titre": "L’échange gazeux",
+            "headers": [
+              "Gaz",
+              "Sens de l’échange",
+              "Rôle"
+            ],
+            "rows": [
+              [
+                "Dioxygène (O₂)",
+                "Du milieu vers le corps",
+                "Libérer l’énergie des aliments"
+              ],
+              [
+                "Dioxyde de carbone (CO₂)",
+                "Du corps vers le milieu",
+                "Évacuer un déchet"
+              ],
+              [
+                "Vapeur d’eau",
+                "Du corps vers le milieu",
+                "Perte d’eau à l’expiration"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Mettre en évidence la respiration",
+          "contenu": [
+            "On peut montrer expérimentalement que les animaux respirent. On place un petit animal (un criquet ou un ver de terre) dans un récipient fermé contenant de l'air. Au bout de quelque temps, une **bougie** introduite dans l'enceinte s'éteint : le dioxygène a diminué. Si l'on ajoute de l'**eau de chaux**, elle se trouble : le dioxyde de carbone a augmenté.",
+            "Ces deux tests prouvent que l'animal a **consommé** du dioxygène et **produit** du dioxyde de carbone. Pour que l'expérience soit valable, on utilise un **témoin** : un récipient identique **sans animal**, dans lequel la bougie reste allumée et l'eau de chaux reste limpide. Sans témoin, on ne peut pas dire que le changement vient de l'animal."
+          ],
+          "attention": "Méthode et pièges fréquents : respirer ne veut pas dire seulement inspirer et expirer. La respiration est l'échange des gaz entre le corps et le milieu, et elle existe aussi chez les animaux sans poumons. Ne dis pas que l'animal « rejette de l'oxygène » : il rejette du dioxyde de carbone. Dans une expérience, pense toujours au témoin et à ce qui change entre les deux montages."
+        }
+      ],
+      "schema_ids": [
+        "5e-svt-05-respiration"
+      ]
+    },
+    {
+      "titre": "Les organes respiratoires adaptés au milieu",
+      "introduction": [
+        "Un marché de Joal présente des sardinelles, des criquets séchés vendus comme friandise, des grenouilles ramassées après l'hivernage et des poulets. Chaque animal respire avec un organe différent, adapté au milieu où il vit."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Poumons, trachées, branchies et peau",
+          "contenu": [
+            "Les **poumons** équipent les mammifères, les oiseaux, les reptiles et, chez la grenouille adulte, ils s'ajoutent à la peau. L'air entre par la bouche ou le nez, traverse la trachée et arrive dans les poumons où le sang capte le dioxygène. Les **trachées** sont des tubes ramifiés qui apportent l'air directement aux organes des **insectes** : l'air entre par de petits orifices, les **stigmates**, placés sur les côtés de l'abdomen.",
+            "Les **branchies** sont des lamelles rouges, très riches en vaisseaux sanguins, situées sous les **opercules** des poissons : elles prélèvent le dioxygène **dissous** dans l'eau. La **peau humide** assure la respiration du ver de terre, qui meurt si elle se dessèche, et participe à celle de la grenouille. Il n'existe pas un seul bon organe : chacun est adapté à son milieu de vie."
+          ],
+          "tableau": {
+            "titre": "Organe respiratoire selon le milieu",
+            "headers": [
+              "Animal ou groupe",
+              "Milieu de vie",
+              "Organe respiratoire"
+            ],
+            "rows": [
+              [
+                "Mammifères, oiseaux, reptiles (chèvre, poule, margouillat)",
+                "Aérien",
+                "Poumons"
+              ],
+              [
+                "Insectes (criquet, mouche, abeille)",
+                "Aérien",
+                "Trachées, avec stigmates"
+              ],
+              [
+                "Poissons (thiof, tilapia, sardinelle)",
+                "Aquatique",
+                "Branchies"
+              ],
+              [
+                "Ver de terre, grenouille",
+                "Humide ou mixte",
+                "Peau humide, et poumons chez la grenouille"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Pourquoi un poisson meurt hors de l’eau",
+          "contenu": [
+            "Dans l'eau, les lamelles des branchies sont **déployées** et soutenues par l'eau, ce qui offre une grande surface d'échange. Hors de l'eau, elles **s'affaissent** et **se collent** les unes aux autres : la surface disparaît, les branchies se dessèchent et le poisson **s'asphyxie**, même si l'air contient plus de dioxygène que l'eau.",
+            "À l'inverse, un animal terrestre noyé meurt parce que ses poumons se remplissent d'eau et ne peuvent plus échanger les gaz. Cette observation montre que **l'organe respiratoire est adapté à un milieu précis** : un organe qui fonctionne dans l'air ne fonctionne pas dans l'eau, et inversement."
+          ],
+          "methode": {
+            "titre": "Relier un organe respiratoire au milieu",
+            "etapes": [
+              "Identifier le milieu de vie : air, eau ou milieu humide.",
+              "Nommer l’organe respiratoire de l’animal.",
+              "Expliquer comment cet organe capte le dioxygène.",
+              "Conclure : l’organe est adapté au milieu."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Fonctionnement des branchies et des trachées",
+      "introduction": [
+        "Sur le quai de Mbour, un pêcheur observe une sardinelle qui ouvre et ferme la bouche par saccades. Ce mouvement n'est pas un cri : c'est une pompe qui fait passer l'eau sur les branchies."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Le trajet de l’eau sur les branchies",
+          "contenu": [
+            "Le poisson **ouvre la bouche** pour faire entrer l'eau riche en dioxygène dissous. Il **ferme la bouche** et **soulève ses opercules** : l'eau est poussée vers l'arrière et passe sur les **filaments rouges** des branchies. Là, le sang qui circule dans les fins vaisseaux **capte le dioxygène** et **libère le dioxyde de carbone** dans l'eau. L'eau, appauvrie en dioxygène, ressort par les ouïes.",
+            "Le courant d'eau est **à sens unique** : il entre par la bouche et sort par les opercules. Chez un poisson actif, comme le thon, la nage rapide suffit à renouveler l'eau. Une eau trop chaude, trop sale ou polluée contient **moins de dioxygène dissous** : les poissons peuvent alors mourir en grand nombre, comme on le constate parfois dans certaines lagunes."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Le trajet de l’air dans les trachées",
+          "contenu": [
+            "Chez le **criquet**, l'air entre par les **stigmates**, de petits orifices situés sur les côtés du thorax et de l'abdomen, puis circule dans un **réseau de tubes** (les trachées) qui se ramifient jusqu'aux organes. Le dioxygène est livré **directement** aux cellules, sans passer par le sang. Le dioxyde de carbone suit le chemin inverse.",
+            "Ce système convient aux **petits animaux** : les trachées sont efficaces sur de courtes distances. Si un insecte était géant, les gaz mettraient trop de temps à atteindre le centre du corps. C'est l'une des raisons pour lesquelles les insectes restent de petite taille. Le dessin d'un criquet montre souvent les stigmates alignés comme de petits points le long de l'abdomen."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Interpréter une expérience",
+              "enonce": "On place un criquet dans un bocal fermé A et rien dans un bocal fermé B. Après une heure, une bougie s'éteint dans A et reste allumée dans B. L'eau de chaux se trouble dans A seulement. Que conclure ?",
+              "etapes": [
+                "Dans A, la bougie s'éteint : le dioxygène a diminué.",
+                "Dans A, l'eau de chaux se trouble : le dioxyde de carbone a augmenté.",
+                "Le bocal B, sans animal, sert de témoin : rien ne change."
+              ],
+              "conclusion": "Le criquet consomme du dioxygène et produit du dioxyde de carbone : il respire."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Organe et milieu",
+      "enonce": "Associe chaque animal à son organe respiratoire : thiof, criquet, chèvre, ver de terre.",
+      "corrige_etapes": [
+        "Thiof : branchies, car il vit dans l'eau.",
+        "Criquet : trachées, avec des stigmates.",
+        "Chèvre : poumons, car c'est un mammifère terrestre.",
+        "Ver de terre : peau humide, car il vit dans un sol humide."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Sens des gaz",
+      "enonce": "Pour chacun des gaz suivants, dis s'il entre dans le corps ou s'il en sort lors de la respiration : dioxygène et dioxyde de carbone.",
+      "corrige_etapes": [
+        "Le dioxygène entre dans le corps depuis le milieu (air ou eau).",
+        "Le dioxyde de carbone sort du corps : c'est un déchet évacué vers le milieu."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Caractéristiques d’une surface respiratoire",
+      "enonce": "Cite trois caractéristiques d'une surface respiratoire efficace et explique l'une d'elles.",
+      "corrige_etapes": [
+        "Elle est fine, humide et très irriguée ou ramifiée.",
+        "Exemple : une surface fine laisse les gaz la traverser facilement ; une grande surface permet d'échanger plus de dioxygène."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Poisson hors de l’eau",
+      "enonce": "Explique en quelques phrases pourquoi un thiof meurt hors de l'eau alors que l'air contient du dioxygène.",
+      "corrige_etapes": [
+        "Hors de l'eau, les lamelles des branchies s'affaissent et se collent.",
+        "La surface d'échange diminue fortement et les branchies se dessèchent.",
+        "Le poisson ne peut plus prélever assez de dioxygène : il s'asphyxie."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Interpréter un montage",
+      "enonce": "On met une grenouille dans un bocal A et une feuille de papier dans un bocal B. Dans A, la bougie s'éteint et l'eau de chaux se trouble ; dans B, rien ne change. Quel est le rôle de B et que conclure ?",
+      "corrige_etapes": [
+        "B est le bocal témoin : il montre que le changement ne vient pas du bocal ni du temps écoulé.",
+        "Dans A, l'animal a consommé du dioxygène et rejeté du dioxyde de carbone.",
+        "Conclusion : la grenouille respire."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Étude comparée",
+      "enonce": "Sujet : compare la respiration d'une sardinelle et d'un criquet (milieu, organe, trajet du dioxygène). Explique pourquoi une sardinelle ne survit pas dans l'air et pourquoi un criquet ne survit pas sous l'eau.",
+      "corrige_etapes": [
+        "Sardinelle : milieu aquatique, branchies ; l'eau entre par la bouche et passe sur les filaments où le sang capte le dioxygène dissous.",
+        "Criquet : milieu aérien, trachées ; l'air entre par les stigmates et circule dans les tubes jusqu'aux organes.",
+        "La sardinelle ne survit pas dans l'air car ses branchies s'affaissent et se dessèchent ; le criquet ne survit pas sous l'eau car ses stigmates et ses trachées se remplissent d'eau et ne peuvent plus échanger les gaz."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "La respiration est :",
+      "options": [
+        "Un échange gazeux entre le corps et le milieu",
+        "Un repas",
+        "Un mouvement du squelette",
+        "Une maladie"
+      ],
+      "correctIndex": 0,
+      "explanation": "O₂ entre, CO₂ sort."
+    },
+    {
+      "question": "Le gaz rejeté par les animaux est :",
+      "options": [
+        "Le dioxyde de carbone",
+        "Le dioxygène",
+        "L’azote pur",
+        "L’eau de chaux"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le CO₂ est un déchet."
+    },
+    {
+      "question": "Les poissons respirent par :",
+      "options": [
+        "Des branchies",
+        "Des poumons",
+        "Des trachées",
+        "Des stigmates"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les branchies sont sous les opercules."
+    },
+    {
+      "question": "Les insectes respirent par :",
+      "options": [
+        "Des trachées",
+        "Des branchies",
+        "Des poumons",
+        "La peau uniquement"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’air entre par les stigmates."
+    },
+    {
+      "question": "Le ver de terre respire par :",
+      "options": [
+        "Sa peau humide",
+        "Ses poumons",
+        "Ses branchies",
+        "Ses trachées"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il meurt si sa peau se dessèche."
+    },
+    {
+      "question": "L'eau de chaux se trouble en présence de :",
+      "options": [
+        "Dioxyde de carbone",
+        "Dioxygène",
+        "Azote",
+        "Eau"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est le test du CO₂."
+    },
+    {
+      "question": "Une bougie qui s'éteint dans un bocal montre que :",
+      "options": [
+        "Le dioxygène a diminué",
+        "Le dioxygène a augmenté",
+        "Rien n’a changé",
+        "L’eau a bouilli"
+      ],
+      "correctIndex": 0,
+      "explanation": "La flamme a besoin de dioxygène."
+    },
+    {
+      "question": "Un bocal témoin permet de :",
+      "options": [
+        "Montrer que l’effet vient de l’animal",
+        "Faire du bruit",
+        "Chauffer l’air",
+        "Ajouter de l’eau"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sans animal, rien ne change."
+    },
+    {
+      "question": "Les stigmates sont :",
+      "options": [
+        "Des orifices par où l’air entre chez l’insecte",
+        "Des poumons",
+        "Des branchies",
+        "Des ailes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils s’ouvrent sur le côté du corps."
+    },
+    {
+      "question": "Une surface respiratoire est :",
+      "options": [
+        "Fine, humide et irriguée",
+        "Épaisse et sèche",
+        "Dure et lisse",
+        "Sans vaisseaux"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ces qualités facilitent le passage des gaz."
+    },
+    {
+      "question": "Un poisson meurt hors de l'eau car :",
+      "options": [
+        "Ses branchies s’affaissent et se dessèchent",
+        "Il a trop chaud uniquement",
+        "Il a faim",
+        "Il n’a pas de bouche"
+      ],
+      "correctIndex": 0,
+      "explanation": "La surface d’échange disparaît."
+    }
+  ],
+  "fiche_memo": [
+    "Respirer, c'est prélever du dioxygène et rejeter du dioxyde de carbone.",
+    "La surface respiratoire est fine, humide et très irriguée.",
+    "Poumons et trachées pour l'air ; branchies pour l'eau ; peau pour un milieu humide.",
+    "Les stigmates sont les orifices des trachées chez les insectes.",
+    "Un poisson hors de l'eau s'asphyxie : ses branchies s'affaissent.",
+    "Une expérience de respiration utilise un témoin sans animal."
+  ],
+  "lexique": [
+    {
+      "terme": "Respiration",
+      "definition": "Échange de gaz entre l’organisme et le milieu."
+    },
+    {
+      "terme": "Dioxygène",
+      "definition": "Gaz de l’air et de l’eau dont les êtres vivants ont besoin."
+    },
+    {
+      "terme": "Dioxyde de carbone",
+      "definition": "Gaz rejeté par la respiration, déchet de l’organisme."
+    },
+    {
+      "terme": "Branchie",
+      "definition": "Organe respiratoire du poisson, qui capte le dioxygène dissous."
+    },
+    {
+      "terme": "Trachée",
+      "definition": "Tube ramifié qui conduit l’air jusqu’aux organes chez l’insecte."
+    },
+    {
+      "terme": "Stigmate",
+      "definition": "Orifice par lequel l’air entre chez l’insecte."
+    },
+    {
+      "terme": "Opercule",
+      "definition": "Plaque qui protège les branchies du poisson."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu'est-ce que respirer ?",
+      "back": "Prélever du dioxygène et rejeter du dioxyde de carbone."
+    },
+    {
+      "tag": "Classement",
+      "front": "Organe respiratoire du poisson ?",
+      "back": "Les branchies, sous les opercules."
+    },
+    {
+      "tag": "Classement",
+      "front": "Organe respiratoire de l'insecte ?",
+      "back": "Les trachées, qui s'ouvrent par les stigmates."
+    },
+    {
+      "tag": "Cause et effet",
+      "front": "Pourquoi un poisson meurt-il hors de l'eau ?",
+      "back": "Ses branchies s'affaissent et se dessèchent : il s'asphyxie."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Pourquoi un bocal témoin ?",
+      "back": "Pour montrer que le changement vient bien de l'animal."
+    },
+    {
+      "tag": "Test",
+      "front": "Comment reconnaître le dioxyde de carbone ?",
+      "back": "Il trouble l'eau de chaux."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Les êtres vivants et leurs besoins",
+  "resume_court": "Définir la respiration comme un échange gazeux, associer l’organe respiratoire au milieu de vie (poumons, trachées, branchies, peau), expliquer le trajet de l’eau sur les branchies et de l’air dans les trachées, et interpréter une expérience simple de respiration.",
+  "schemas": [
+    {
+      "id": "5e-svt-05-respiration",
+      "titre": "Organes respiratoires et milieux de vie",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Les organes respiratoires selon le milieu : poumons, trachées, branchies et peau\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Un échange gazeux, quatre organes respiratoires</text>\n  <rect x=\"20\" y=\"42\" width=\"680\" height=\"52\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Le corps prélève du dioxygène (O₂) et rejette du dioxyde de carbone (CO₂)</text><text x=\"360\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">à travers une surface fine, humide et très irriguée</text>\n  <rect x=\"20\" y=\"112\" width=\"160\" height=\"180\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"100\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Poumons</text><text x=\"100\" y=\"162\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">milieu aérien</text><text x=\"100\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">chèvre, poule,</text><text x=\"100\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">margouillat,</text><text x=\"100\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">être humain</text>\n  <rect x=\"200\" y=\"112\" width=\"160\" height=\"180\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"280\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Trachées</text><text x=\"280\" y=\"162\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">milieu aérien</text><text x=\"280\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">criquet, mouche,</text><text x=\"280\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">abeille</text><text x=\"280\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">air par les stigmates</text>\n  <rect x=\"380\" y=\"112\" width=\"160\" height=\"180\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"460\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Branchies</text><text x=\"460\" y=\"162\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">milieu aquatique</text><text x=\"460\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">thiof, tilapia,</text><text x=\"460\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">sardinelle</text><text x=\"460\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">sous les opercules</text>\n  <rect x=\"560\" y=\"112\" width=\"140\" height=\"180\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"630\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Peau</text><text x=\"630\" y=\"162\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">milieu humide</text><text x=\"630\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">ver de terre,</text><text x=\"630\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">grenouille</text><text x=\"630\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">doit rester humide</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Tous les animaux échangent des gaz : O₂ entre, CO₂ sort."
+        },
+        {
+          "num": 2,
+          "label": "Poumons et trachées pour le milieu aérien ; branchies pour l'eau ; peau pour un milieu humide."
+        },
+        {
+          "num": 3,
+          "label": "La surface respiratoire est fine, humide et irriguée."
+        }
+      ]
+    }
+  ]
+}
