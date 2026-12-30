@@ -1,7 +1,8 @@
 /* Page « Pass Daradji » (#/tarifs) : une carte Pass bleu nuit et une carte Gratuit.
    Couleurs de la charte DaradjiSN (bleu nuit, lavande, corail). Mobile d'abord. */
 
-.pass-page {
+.pass-page,
+.pass-home {
   --pass-navy-1: #0D1445;
   --pass-navy-2: #1B2A74;
   --pass-ink: #14204F;
@@ -270,3 +271,10 @@
   opacity: 0.8;
 }
 .pass-teaser-link:hover { opacity: 1; }
+
+/* Accueil : les mêmes cartes que la page Pass, les durées en simple affichage */
+.pass-home .pass-card { padding: 1.4rem 1.2rem; }
+.pass-home .pass-price-amount { font-size: clamp(2.2rem, 9vw, 2.8rem); }
+.pass-home .pass-list li { font-size: 0.95rem; }
+.pass-period--static { cursor: default; }
+.pass-period--static:hover { background: rgba(255, 255, 255, 0.08); }
