@@ -240,6 +240,19 @@
         "3) Le réflexe est traité dans la moelle, sans passage par le cortex : il est achevé en environ $21\\text{ ms}$. La douleur consciente exige la remontée de l'information jusqu'au cortex et son traitement, soit environ $150\\text{ ms}$. Le retrait précède donc la sensation, ce qui protège l'enfant."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Application",
+      "titre": "Tétanos après une blessure à la daba : le rôle de l'inhibition dans le réflexe myotatique",
+      "enonce": "Un cultivateur de la région de Kaolack se blesse la jambe avec une daba couverte de terre et ne se fait pas soigner. Dix jours plus tard, il présente une raideur de la mâchoire, des contractures douloureuses et des spasmes déclenchés par un simple bruit. La toxine de la bactérie Clostridium tetani remonte les nerfs jusqu'à la moelle épinière et bloque la libération du neurotransmetteur par les interneurones inhibiteurs.\nChez un sujet sain, la percussion du tendon du quadriceps étire le muscle : il se contracte (réflexe rotulien) et, par un interneurone inhibiteur, les muscles fléchisseurs antagonistes sont relâchés.\n1) Décrire l'arc du réflexe myotatique (récepteur, voies, centre, effecteur).\n2) Quel est l'intérêt de l'inhibition des fléchisseurs lors de la contraction du quadriceps ?\n3) Expliquer les contractures et les spasmes du patient.\n4) Proposer une mesure de prévention du tétanos.",
+      "corrige_etapes": [
+        "1) Récepteur : les fuseaux neuromusculaires du quadriceps, sensibles à l'étirement. Voie afférente : fibre sensitive passant par la racine dorsale. Centre : moelle épinière, où la fibre sensitive fait synapse avec le motoneurone du quadriceps. Voie efférente : fibre motrice sortant par la racine ventrale. Effecteur : le quadriceps, qui se contracte.",
+        "2) Quand un muscle se contracte, son antagoniste doit se relâcher pour que le mouvement soit efficace : l'extension de la jambe n'est pas freinée par les fléchisseurs.",
+        "3) La toxine empêche les interneurones inhibiteurs de libérer leur neurotransmetteur : les motoneurones ne sont plus freinés. Les muscles agonistes et antagonistes se contractent en même temps, d'où la raideur et les contractures, et toute stimulation, même un bruit, déclenche des spasmes intenses.",
+        "4) La vaccination antitétanique avec rappels réguliers, et le nettoyage immédiat de toute plaie souillée de terre avec consultation d'un agent de santé."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

@@ -254,6 +254,19 @@
         "3) Une fibre isolée obéit à la loi du tout ou rien : sous son seuil, pas de potentiel d'action ; au-dessus, un potentiel d'action d'amplitude constante, indépendante de l'intensité. La réponse graduée du nerf entier vient donc de la somme de réponses de fibres, non d'une réponse graduée de chaque fibre."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Approfondissement",
+      "titre": "Excitabilité d'un nerf de grenouille : rhéobase, chronaxie et anesthésique local",
+      "enonce": "Dans un laboratoire de physiologie de Dakar, on stimule le nerf sciatique d'une grenouille avec des chocs électriques rectangulaires. Pour chaque durée de choc, on cherche l'intensité minimale qui provoque une réponse du muscle (seuil), d'abord sur le nerf normal, puis après application d'un anesthésique local du type de ceux utilisés en dentisterie. Valeurs choisies pour l'exercice.\n- Durée du choc (ms) : 0,1 | 0,2 | 0,3 | 0,6 | 1 | 10\n- Seuil, nerf normal (V) : 8,0 | 5,0 | 4,0 | 3,0 | 2,6 | 2,1\n- Seuil, nerf anesthésié (V) : 12,0 | 7,5 | 6,0 | 4,5 | 3,9 | 3,1\n1) Décrire l'allure de la courbe seuil en fonction de la durée.\n2) Définir et déterminer la rhéobase de chaque nerf (on prendra la valeur du plateau, arrondie à l'unité).\n3) Définir la chronaxie et la déterminer pour chaque nerf.\n4) Comparer les deux nerfs et interpréter l'effet de l'anesthésique.",
+      "corrige_etapes": [
+        "1) Plus le choc est court, plus l'intensité nécessaire est grande : le seuil décroît quand la durée augmente, puis se stabilise sur un plateau pour les durées longues.",
+        "2) La rhéobase est l'intensité seuil minimale, obtenue avec un choc de durée très longue. Nerf normal : plateau vers $2{,}1\\text{ V}$, soit environ $2\\text{ V}$. Nerf anesthésié : plateau vers $3{,}1\\text{ V}$, soit environ $3\\text{ V}$.",
+        "3) La chronaxie est la durée du choc qui, à une intensité double de la rhéobase, atteint tout juste le seuil. Nerf normal : $2 \\times 2 = 4\\text{ V}$, lu à $0{,}3\\text{ ms}$. Nerf anesthésié : $2 \\times 3 = 6\\text{ V}$, lu à $0{,}3\\text{ ms}$. La chronaxie vaut $0{,}3\\text{ ms}$ dans les deux cas.",
+        "4) La rhéobase du nerf anesthésié est $\\frac{3}{2} = 1{,}5$ fois plus grande : il faut une stimulation plus forte pour obtenir le même effet, donc l'excitabilité a diminué. Les anesthésiques locaux bloquent les canaux sodium voltage-dépendants : la dépolarisation qui déclenche le potentiel d'action est plus difficile à atteindre, et le message douloureux ne se propage plus."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

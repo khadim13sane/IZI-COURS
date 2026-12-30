@@ -302,6 +302,19 @@
         "3) À la rupture du jeûne, l'absorption intestinale du glucose élève la glycémie. Cette hausse stimule les cellules $\\beta$ des îlots de Langerhans, qui sécrètent de l'insuline : l'insulinémie passe de $4$ à $40$ unités. L'insuline, seule hormone hypoglycémiante, favorise l'entrée du glucose dans les cellules (muscles, tissu adipeux) et sa mise en réserve sous forme de glycogène dans le foie et les muscles (glycogénogenèse). La glycémie redescend, l'insulinémie diminue avec elle (rétrocontrôle négatif) et l'équilibre vers $0{,}85\\text{ g.L}^{-1}$ est retrouvé."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Application",
+      "titre": "Glycémie pendant le Ramadan : un sujet sain et un patient diabétique",
+      "enonce": "Pendant le Ramadan, on mesure la glycémie de deux adultes à Dakar : un sujet sain et un patient dont le diabète n'a pas encore été diagnostiqué. Le jeûne dure de l'aube jusqu'au coucher du soleil ; la rupture du jeûne (ndogou) a lieu à $19\\text{ h }30$. Valeurs choisies pour l'exercice, glycémies en $\\text{g.L}^{-1}$.\n- Heure de la mesure : 5 h (avant l'aube) | 14 h | 19 h 30 (avant le repas) | 21 h 30 (2 h après le repas)\n- Sujet sain : 0,90 | 0,80 | 0,72 | 1,05\n- Patient : 1,35 | 1,30 | 1,25 | 2,40\n1) Chez le sujet sain, la glycémie reste supérieure à $0{,}7\\text{ g.L}^{-1}$ après $14$ heures sans manger. Expliquer par quels mécanismes hormonaux.\n2) Expliquer l'évolution de la glycémie du sujet sain après le repas.\n3) Repères usuels de diagnostic : glycémie à jeun $\\geq 1{,}26\\text{ g.L}^{-1}$, ou $\\geq 2{,}00\\text{ g.L}^{-1}$ deux heures après un apport de glucose. Que conclure pour le patient ?\n4) Quelle précaution doit prendre un patient diabétique avant de jeûner ?",
+      "corrige_etapes": [
+        "1) Quand la glycémie baisse, les cellules alpha du pancréas sécrètent du glucagon, qui stimule la dégradation du glycogène du foie (glycogénolyse) puis la fabrication de glucose à partir d'autres molécules (néoglucogenèse). La sécrétion d'insuline est freinée : le glucose est conservé pour le cerveau.",
+        "2) Après le repas, le glucose absorbé fait monter la glycémie ($1{,}05\\text{ g.L}^{-1}$ à $21\\text{ h }30$). Les cellules bêta du pancréas sécrètent de l'insuline, qui fait entrer le glucose dans les muscles et les cellules adipeuses et stimule sa mise en réserve sous forme de glycogène dans le foie ; la glycémie revient vers sa valeur normale.",
+        "3) À jeun, la glycémie du patient est $\\geq 1{,}26\\text{ g.L}^{-1}$ ($1{,}35$ à $5\\text{ h}$), et deux heures après le repas elle atteint $2{,}40\\text{ g.L}^{-1}$ ($\\geq 2{,}00$) : les deux repères sont dépassés, on conclut à un diabète. L'insuline est insuffisante ou inefficace, donc le glucose n'est plus capté correctement.",
+        "4) Demander l'avis de son médecin avant de jeûner : le traitement et les repas doivent être adaptés, car le jeûne expose à l'hypoglycémie (si le patient est sous traitement) et à une hyperglycémie importante après la rupture."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

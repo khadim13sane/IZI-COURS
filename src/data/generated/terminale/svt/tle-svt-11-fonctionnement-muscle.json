@@ -320,6 +320,19 @@
         "3) La bande A reste constante, la bande I et la zone H diminuent : les filaments ne raccourcissent pas, ils glissent les uns sur les autres. Les têtes de myosine se fixent sur l'actine, pivotent, puis se détachent grâce à la fixation d'une nouvelle molécule d'ATP, qu'elles hydrolysent pour recommencer. Pendant un effort intense, l'oxygène manque : la fermentation lactique produit de l'acide lactique, qui s'accumule et contribue à la fatigue et aux crampes."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Application",
+      "titre": "Sources d'énergie d'un coureur : sprint, 800 m et footing sur la Corniche",
+      "enonce": "Un athlète s'entraîne sur la Corniche de Dakar. Il effectue successivement un sprint de $100\\text{ m}$ (environ $10\\text{ s}$), un $800\\text{ m}$ (environ $2\\text{ min}$) et un footing d'une heure.\n1) Pour chaque effort, indiquer la voie principale de régénération de l'ATP (phosphocréatine, fermentation lactique, respiration) et justifier.\n2) Un glucose produit $38\\text{ ATP}$ par respiration et $2\\text{ ATP}$ par fermentation lactique. Calculer le nombre de molécules de glucose nécessaires pour produire $380\\text{ ATP}$ par chaque voie. Conclure.\n3) Pourquoi la fermentation lactique ne peut-elle pas assurer un effort de longue durée ?\n4) Pourquoi la fréquence cardiaque et la ventilation restent-elles élevées après l'arrivée d'un sprint ?",
+      "corrige_etapes": [
+        "1) Sprint de $100\\text{ m}$ : la phosphocréatine ($\\text{PC} + \\text{ADP} \\to \\text{créatine} + \\text{ATP}$), instantanée et puissante, qui suffit pour environ $5$ à $10\\text{ s}$. $800\\text{ m}$ : surtout la fermentation lactique, qui prend le relais (rapide, sans dioxygène), avec une part croissante de la respiration. Footing d'une heure : la respiration cellulaire, lente à démarrer mais capable de durer, avec un apport continu de dioxygène et de nutriments.",
+        "2) Respiration : $\\frac{380}{38} = 10$ glucoses. Fermentation lactique : $\\frac{380}{2} = 190$ glucoses. La fermentation consomme $19$ fois plus de glucose pour la même quantité d'ATP : elle est puissante mais très peu rentable.",
+        "3) Elle consomme beaucoup de glucose et produit de l'acide lactique, qui s'accumule dans le muscle et le sang, acidifie le milieu et provoque fatigue et crampes. Elle ne peut donc durer que quelques dizaines de secondes à quelques minutes.",
+        "4) Après l'effort, le muscle doit se réapprovisionner en dioxygène pour régénérer ses réserves de phosphocréatine et éliminer le lactate (dette en dioxygène) : le cœur et les poumons continuent à travailler plus que la normale pendant quelques minutes."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

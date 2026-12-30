@@ -326,6 +326,19 @@
         "3) Un excès de sodium retient l'eau dans le sang et augmente le volume sanguin, donc le débit et la pression sur les parois des artères. À long terme, la pression reste élevée, avec un risque d'accident vasculaire cérébral et d'atteinte rénale."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Application",
+      "titre": "Hypertension artérielle : débit cardiaque ou résistance périphérique ? Consultation à Thiès",
+      "enonce": "Dans un dispensaire de Thiès, on mesure les paramètres de deux patients au repos. Valeurs choisies pour l'exercice. On rappelle : pression artérielle moyenne $PAM = PD + \\frac{PS - PD}{3}$ ; débit cardiaque $Q = FC \\times VES$ ; résistance périphérique $R = \\frac{PAM}{Q}$.\n- Patient A : pression 120/80 mmHg | fréquence cardiaque 70 battements par minute | volume d'éjection systolique 70 mL\n- Patient B : pression 160/100 mmHg | fréquence cardiaque 70 battements par minute | volume d'éjection systolique 70 mL\n1) Quel patient est hypertendu ? (seuil usuel : $140/90\\text{ mmHg}$)\n2) Calculer pour chaque patient la pression artérielle moyenne, le débit cardiaque en $\\text{L.min}^{-1}$ et la résistance périphérique en $\\text{mmHg.min.L}^{-1}$.\n3) Comparer les deux résistances et conclure sur la cause probable de l'hypertension du patient B.\n4) Proposer deux conseils d'hygiène de vie.",
+      "corrige_etapes": [
+        "1) Le patient B ($160/100$) est hypertendu ; le patient A ($120/80$) a une pression normale.",
+        "2) A : $PAM = 80 + \\frac{40}{3} \\approx 93{,}3\\text{ mmHg}$ ; $Q = 70 \\times 70 = 4\\,900\\text{ mL.min}^{-1} = 4{,}9\\text{ L.min}^{-1}$ ; $R = \\frac{93{,}3}{4{,}9} \\approx 19{,}0$. B : $PAM = 100 + \\frac{60}{3} = 120\\text{ mmHg}$ ; $Q = 4{,}9\\text{ L.min}^{-1}$ ; $R = \\frac{120}{4{,}9} \\approx 24{,}5$.",
+        "3) Le débit cardiaque est le même, mais la résistance du patient B est environ $\\frac{24{,}5}{19{,}0} \\approx 1{,}29$ fois plus grande, soit $29\\ \\%$ de plus. Son hypertension vient donc d'une augmentation de la résistance périphérique (artères rétrécies ou rigides), non d'un cœur qui pomperait plus.",
+        "4) Réduire le sel (sel ajouté au plat, bouillons en cube) et pratiquer une activité physique régulière ; éviter le tabac et contrôler le poids. Un suivi médical régulier permet d'adapter le traitement."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

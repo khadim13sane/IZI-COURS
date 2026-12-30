@@ -32,13 +32,34 @@
       "type": "svg",
       "svgCode": "<svg viewBox=\"0 0 740 245\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma en coupe des enveloppes protectrices de l'encéphale\">\n  <defs>\n    <clipPath id=\"svt-dome-clip\"><rect x=\"20\" y=\"8\" width=\"530\" height=\"224\"/></clipPath>\n  </defs>\n  <rect x=\"0\" y=\"0\" width=\"740\" height=\"245\" fill=\"#ffffff\"/>\n  <g clip-path=\"url(#svt-dome-clip)\">\n    <!-- 1. Cuir chevelu -->\n    <path d=\"M 76 232 A 232 204 0 0 1 540 232\" fill=\"#9b6b3e\" stroke=\"#734c28\" stroke-width=\"2\"/>\n    <!-- Cheveux fins -->\n    <g stroke=\"#734c28\" stroke-width=\"1.1\" opacity=\"0.65\">\n      <line x1=\"96\" y1=\"162\" x2=\"86\" y2=\"155\"/><line x1=\"116\" y1=\"126\" x2=\"107\" y2=\"118\"/><line x1=\"144\" y1=\"92\" x2=\"136\" y2=\"83\"/>\n      <line x1=\"182\" y1=\"63\" x2=\"176\" y2=\"53\"/><line x1=\"226\" y1=\"43\" x2=\"222\" y2=\"32\"/><line x1=\"274\" y1=\"32\" x2=\"272\" y2=\"21\"/>\n      <line x1=\"322\" y1=\"29\" x2=\"322\" y2=\"18\"/><line x1=\"370\" y1=\"34\" x2=\"373\" y2=\"23\"/><line x1=\"416\" y1=\"47\" x2=\"421\" y2=\"37\"/>\n      <line x1=\"456\" y1=\"70\" x2=\"464\" y2=\"61\"/><line x1=\"490\" y1=\"101\" x2=\"499\" y2=\"93\"/><line x1=\"516\" y1=\"138\" x2=\"526\" y2=\"132\"/>\n    </g>\n    <!-- 2. Os du crâne -->\n    <path d=\"M 90 232 A 218 190 0 0 1 526 232\" fill=\"#efe0c4\" stroke=\"#c2aa82\" stroke-width=\"1.5\"/>\n    <!-- 3. Dure-mère -->\n    <path d=\"M 110 232 A 198 171 0 0 1 506 232\" fill=\"#d9c7b6\" stroke=\"#9c846f\" stroke-width=\"1.5\"/>\n    <!-- 4. Arachnoïde -->\n    <path d=\"M 118 232 A 190 163 0 0 1 498 232\" fill=\"#d7ecfa\" stroke=\"#7ba7c7\" stroke-width=\"1.4\"/>\n    <!-- 5. Espace sous-arachnoïdien + LCR + 6. Pie-mère + 7. Cerveau plissé -->\n    <path d=\"M 134 232 C 136 196 154 186 164 196 C 154 166 176 144 194 156 C 186 122 214 100 234 116 C 232 84 264 70 282 90 C 284 74 298 68 304 80 L 304 232 Z\" fill=\"#f6c9d2\" stroke=\"#c96c7e\" stroke-width=\"2.2\"/>\n    <path d=\"M 482 232 C 480 196 462 186 452 196 C 462 166 440 144 422 156 C 430 122 402 100 382 116 C 384 84 352 70 334 90 C 332 74 318 68 312 80 L 312 232 Z\" fill=\"#f6c9d2\" stroke=\"#c96c7e\" stroke-width=\"2.2\"/>\n    <!-- Substance blanche interne légère -->\n    <path d=\"M 164 232 C 170 185 208 132 298 115 L 298 232 Z\" fill=\"#fce8ec\" opacity=\"0.82\"/>\n    <path d=\"M 452 232 C 446 185 408 132 318 115 L 318 232 Z\" fill=\"#fce8ec\" opacity=\"0.82\"/>\n    <!-- Faux du cerveau (scissure interhémisphérique) -->\n    <rect x=\"304\" y=\"68\" width=\"8\" height=\"164\" fill=\"#d98b99\" opacity=\"0.85\"/>\n  </g>\n  <!-- Ligne de base -->\n  <line x1=\"18\" y1=\"232\" x2=\"722\" y2=\"232\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/>\n  <!-- Traits de rappel + pastilles numérotées + labels masquables -->\n  <g font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" fill=\"#1e293b\">\n    <!-- 1 Cuir chevelu -->\n    <line x1=\"422\" y1=\"47\" x2=\"565\" y2=\"34\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"422\" cy=\"47\" r=\"2.2\" fill=\"#1e3a6e\"/>\n    <circle cx=\"576\" cy=\"34\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"576\" y=\"38\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">1</text>\n    <text x=\"593\" y=\"38\" class=\"svt-label-text\">Cuir chevelu</text>\n    <!-- 2 Os du crâne -->\n    <line x1=\"446\" y1=\"73\" x2=\"565\" y2=\"64\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"446\" cy=\"73\" r=\"2.2\" fill=\"#1e3a6e\"/>\n    <circle cx=\"576\" cy=\"64\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"576\" y=\"68\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">2</text>\n    <text x=\"593\" y=\"68\" class=\"svt-label-text\">Os du crâne</text>\n    <!-- 3 Dure-mère -->\n    <line x1=\"466\" y1=\"101\" x2=\"565\" y2=\"94\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"466\" cy=\"101\" r=\"2.2\" fill=\"#1e3a6e\"/>\n    <circle cx=\"576\" cy=\"94\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"576\" y=\"98\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">3</text>\n    <text x=\"593\" y=\"98\" class=\"svt-label-text\">Dure-mère</text>\n    <!-- 4 Arachnoïde -->\n    <line x1=\"476\" y1=\"129\" x2=\"565\" y2=\"124\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"476\" cy=\"129\" r=\"2.2\" fill=\"#1e3a6e\"/>\n    <circle cx=\"576\" cy=\"124\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"576\" y=\"128\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">4</text>\n    <text x=\"593\" y=\"128\" class=\"svt-label-text\">Arachnoïde</text>\n    <!-- 5 Espace sous-arachnoïdien -->\n    <line x1=\"478\" y1=\"156\" x2=\"565\" y2=\"154\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"478\" cy=\"156\" r=\"2.2\" fill=\"#1e3a6e\"/>\n    <circle cx=\"576\" cy=\"154\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"576\" y=\"158\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">5</text>\n    <text x=\"593\" y=\"158\" class=\"svt-label-text\">Espace sous-arachnoïdien</text>\n    <!-- 6 Pie-mère -->\n    <line x1=\"464\" y1=\"185\" x2=\"565\" y2=\"184\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"464\" cy=\"185\" r=\"2.2\" fill=\"#1e3a6e\"/>\n    <circle cx=\"576\" cy=\"184\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"576\" y=\"188\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">6</text>\n    <text x=\"593\" y=\"188\" class=\"svt-label-text\">Pie-mère</text>\n    <!-- 7 Cerveau -->\n    <line x1=\"426\" y1=\"210\" x2=\"565\" y2=\"214\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"426\" cy=\"210\" r=\"2.2\" fill=\"#1e3a6e\"/>\n    <circle cx=\"576\" cy=\"214\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"576\" y=\"218\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">7</text>\n    <text x=\"593\" y=\"218\" class=\"svt-label-text\">Cerveau</text>\n  </g>\n</svg>",
       "legende": [
-        { "num": 1, "label": "cuir chevelu" },
-        { "num": 2, "label": "os du crâne" },
-        { "num": 3, "label": "dure-mère" },
-        { "num": 4, "label": "arachnoïde" },
-        { "num": 5, "label": "espace sous-arachnoïdien et liquide céphalo-rachidien" },
-        { "num": 6, "label": "pie-mère" },
-        { "num": 7, "label": "cerveau" }
+        {
+          "num": 1,
+          "label": "cuir chevelu"
+        },
+        {
+          "num": 2,
+          "label": "os du crâne"
+        },
+        {
+          "num": 3,
+          "label": "dure-mère"
+        },
+        {
+          "num": 4,
+          "label": "arachnoïde"
+        },
+        {
+          "num": 5,
+          "label": "espace sous-arachnoïdien et liquide céphalo-rachidien"
+        },
+        {
+          "num": 6,
+          "label": "pie-mère"
+        },
+        {
+          "num": 7,
+          "label": "cerveau"
+        }
       ]
     },
     {
@@ -47,14 +68,46 @@
       "type": "svg",
       "svgCode": "<svg viewBox=\"0 0 760 270\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Faces dorsale et ventrale de l'encéphale de mouton\">\n  <rect x=\"0\" y=\"0\" width=\"760\" height=\"270\" fill=\"#ffffff\"/>\n  <!-- En-têtes des deux vues -->\n  <g font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#475569\">\n    <text x=\"185\" y=\"22\" text-anchor=\"middle\">FACE DORSALE</text>\n    <text x=\"565\" y=\"22\" text-anchor=\"middle\">FACE VENTRALE</text>\n  </g>\n  <!-- Séparateur discret -->\n  <line x1=\"378\" y1=\"30\" x2=\"378\" y2=\"252\" stroke=\"#e2e8f0\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\"/>\n\n  <!-- === VUE GAUCHE : FACE DORSALE === -->\n  <g transform=\"translate(18, 28)\">\n    <!-- Bulbe rachidien (3) -->\n    <path d=\"M 272 95 L 332 98 L 332 132 L 272 135 Z\" fill=\"#e8cfd2\" stroke=\"#9c6b75\" stroke-width=\"1.6\"/>\n    <!-- Cervelet (2) -->\n    <ellipse cx=\"266\" cy=\"115\" rx=\"34\" ry=\"52\" fill=\"#dfa9b3\" stroke=\"#9c5d6b\" stroke-width=\"1.8\"/>\n    <g stroke=\"#9c5d6b\" stroke-width=\"1\" opacity=\"0.65\">\n      <line x1=\"242\" y1=\"84\" x2=\"290\" y2=\"84\"/><line x1=\"236\" y1=\"96\" x2=\"296\" y2=\"96\"/><line x1=\"234\" y1=\"108\" x2=\"298\" y2=\"108\"/>\n      <line x1=\"234\" y1=\"120\" x2=\"298\" y2=\"120\"/><line x1=\"236\" y1=\"132\" x2=\"296\" y2=\"132\"/><line x1=\"242\" y1=\"144\" x2=\"290\" y2=\"144\"/>\n    </g>\n    <!-- Hémisphères cérébraux (1) -->\n    <path d=\"M 42 115 C 42 62 110 38 182 42 C 228 45 248 72 248 112 L 42 112 Z\" fill=\"#f3c2cb\" stroke=\"#a35f6e\" stroke-width=\"1.8\"/>\n    <path d=\"M 42 118 C 42 171 110 195 182 191 C 228 188 248 161 248 121 L 42 121 Z\" fill=\"#f3c2cb\" stroke=\"#a35f6e\" stroke-width=\"1.8\"/>\n    <!-- Scissure interhémisphérique -->\n    <line x1=\"42\" y1=\"115\" x2=\"246\" y2=\"115\" stroke=\"#8c4a58\" stroke-width=\"2.4\"/>\n    <!-- Circonvolutions -->\n    <g fill=\"none\" stroke=\"#b26a7a\" stroke-width=\"1.3\">\n      <path d=\"M 76 92 C 95 75 118 82 132 95 C 148 74 176 68 198 86 C 212 72 228 84 232 100\"/>\n      <path d=\"M 102 62 C 122 55 148 58 165 72 C 184 56 208 58 220 72\"/>\n      <path d=\"M 76 138 C 95 155 118 148 132 135 C 148 156 176 162 198 144 C 212 158 228 146 232 130\"/>\n      <path d=\"M 102 168 C 122 175 148 172 165 158 C 184 174 208 172 220 158\"/>\n    </g>\n    <!-- Pastilles 1, 2, 3 -->\n    <g font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11.5\" font-weight=\"700\">\n      <line x1=\"145\" y1=\"82\" x2=\"145\" y2=\"24\" stroke=\"#475569\" stroke-width=\"1\"/>\n      <circle cx=\"145\" cy=\"24\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n      <text x=\"145\" y=\"28\" text-anchor=\"middle\" fill=\"#1e3a6e\">1</text>\n\n      <line x1=\"274\" y1=\"76\" x2=\"295\" y2=\"44\" stroke=\"#475569\" stroke-width=\"1\"/>\n      <circle cx=\"295\" cy=\"44\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n      <text x=\"295\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a6e\">2</text>\n\n      <line x1=\"312\" y1=\"128\" x2=\"312\" y2=\"186\" stroke=\"#475569\" stroke-width=\"1\"/>\n      <circle cx=\"312\" cy=\"186\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n      <text x=\"312\" y=\"190\" text-anchor=\"middle\" fill=\"#1e3a6e\">3</text>\n    </g>\n  </g>\n\n  <!-- === VUE DROITE : FACE VENTRALE === -->\n  <g transform=\"translate(396, 28)\">\n    <!-- Contour hémisphères face inférieure -->\n    <path d=\"M 92 115 C 92 55 155 34 218 44 C 258 50 278 78 278 115 C 278 152 258 180 218 186 C 155 196 92 175 92 115 Z\" fill=\"#f3c2cb\" stroke=\"#a35f6e\" stroke-width=\"1.8\"/>\n    <!-- Bulbes olfactifs (4) -->\n    <ellipse cx=\"68\" cy=\"94\" rx=\"32\" ry=\"15\" fill=\"#ecc0c7\" stroke=\"#9c5d6b\" stroke-width=\"1.6\"/>\n    <ellipse cx=\"68\" cy=\"136\" rx=\"32\" ry=\"15\" fill=\"#ecc0c7\" stroke=\"#9c5d6b\" stroke-width=\"1.6\"/>\n    <!-- Chiasma optique (5) -->\n    <path d=\"M 116 95 L 146 115 L 116 135 M 162 98 L 146 115 L 162 132\" fill=\"none\" stroke=\"#f9f1e2\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n    <path d=\"M 116 95 L 146 115 L 116 135 M 162 98 L 146 115 L 162 132\" fill=\"none\" stroke=\"#9c7a62\" stroke-width=\"1.4\" stroke-linecap=\"round\"/>\n    <!-- Hypophyse (6) -->\n    <ellipse cx=\"174\" cy=\"115\" rx=\"13\" ry=\"16\" fill=\"#e8d4b4\" stroke=\"#8c6b3f\" stroke-width=\"1.6\"/>\n    <!-- Protubérance annulaire / Pont (7) -->\n    <path d=\"M 196 86 C 218 82 232 95 232 115 C 232 135 218 148 196 144 C 190 132 190 98 196 86 Z\" fill=\"#ead8d8\" stroke=\"#9c6b75\" stroke-width=\"1.6\"/>\n    <!-- Bulbe rachidien ventral + nerfs crâniens (8) -->\n    <path d=\"M 232 95 L 332 100 L 332 130 L 232 135 Z\" fill=\"#e8cfd2\" stroke=\"#9c6b75\" stroke-width=\"1.6\"/>\n    <line x1=\"232\" y1=\"115\" x2=\"332\" y2=\"115\" stroke=\"#9c6b75\" stroke-width=\"1.1\"/>\n    <!-- Nerfs crâniens émergents -->\n    <g stroke=\"#7c5646\" stroke-width=\"1.5\" fill=\"none\">\n      <path d=\"M 244 96 L 268 78\"/><path d=\"M 260 97 L 286 82\"/><path d=\"M 278 98 L 304 86\"/>\n      <path d=\"M 244 134 L 268 152\"/><path d=\"M 260 133 L 286 148\"/><path d=\"M 278 132 L 304 144\"/>\n    </g>\n    <!-- Pastilles 4, 5, 6, 7, 8 -->\n    <g font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11.5\" font-weight=\"700\">\n      <line x1=\"62\" y1=\"82\" x2=\"44\" y2=\"44\" stroke=\"#475569\" stroke-width=\"1\"/>\n      <circle cx=\"44\" cy=\"44\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n      <text x=\"44\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a6e\">4</text>\n\n      <line x1=\"144\" y1=\"106\" x2=\"130\" y2=\"24\" stroke=\"#475569\" stroke-width=\"1\"/>\n      <circle cx=\"130\" cy=\"24\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n      <text x=\"130\" y=\"28\" text-anchor=\"middle\" fill=\"#1e3a6e\">5</text>\n\n      <line x1=\"174\" y1=\"131\" x2=\"156\" y2=\"204\" stroke=\"#475569\" stroke-width=\"1\"/>\n      <circle cx=\"156\" cy=\"204\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n      <text x=\"156\" y=\"208\" text-anchor=\"middle\" fill=\"#1e3a6e\">6</text>\n\n      <line x1=\"214\" y1=\"88\" x2=\"230\" y2=\"24\" stroke=\"#475569\" stroke-width=\"1\"/>\n      <circle cx=\"230\" cy=\"24\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n      <text x=\"230\" y=\"28\" text-anchor=\"middle\" fill=\"#1e3a6e\">7</text>\n\n      <line x1=\"288\" y1=\"146\" x2=\"314\" y2=\"186\" stroke=\"#475569\" stroke-width=\"1\"/>\n      <circle cx=\"314\" cy=\"186\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n      <text x=\"314\" y=\"190\" text-anchor=\"middle\" fill=\"#1e3a6e\">8</text>\n    </g>\n  </g>\n</svg>",
       "legende": [
-        { "num": 1, "group": "Face dorsale", "label": "hémisphère cérébral" },
-        { "num": 2, "group": "Face dorsale", "label": "cervelet" },
-        { "num": 3, "group": "Face dorsale", "label": "bulbe rachidien" },
-        { "num": 4, "group": "Face ventrale", "label": "lobe olfactif" },
-        { "num": 5, "group": "Face ventrale", "label": "chiasma optique" },
-        { "num": 6, "group": "Face ventrale", "label": "hypophyse" },
-        { "num": 7, "group": "Face ventrale", "label": "protubérance annulaire" },
-        { "num": 8, "group": "Face ventrale", "label": "nerf crânien" }
+        {
+          "num": 1,
+          "group": "Face dorsale",
+          "label": "hémisphère cérébral"
+        },
+        {
+          "num": 2,
+          "group": "Face dorsale",
+          "label": "cervelet"
+        },
+        {
+          "num": 3,
+          "group": "Face dorsale",
+          "label": "bulbe rachidien"
+        },
+        {
+          "num": 4,
+          "group": "Face ventrale",
+          "label": "lobe olfactif"
+        },
+        {
+          "num": 5,
+          "group": "Face ventrale",
+          "label": "chiasma optique"
+        },
+        {
+          "num": 6,
+          "group": "Face ventrale",
+          "label": "hypophyse"
+        },
+        {
+          "num": 7,
+          "group": "Face ventrale",
+          "label": "protubérance annulaire"
+        },
+        {
+          "num": 8,
+          "group": "Face ventrale",
+          "label": "nerf crânien"
+        }
       ]
     },
     {
@@ -63,14 +116,38 @@
       "type": "svg",
       "svgCode": "<svg viewBox=\"0 0 740 270\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Coupe sagittale médiane de l'encéphale\">\n  <rect x=\"0\" y=\"0\" width=\"740\" height=\"270\" fill=\"#ffffff\"/>\n  <!-- Hémisphère cérébral en coupe sagittale -->\n  <path d=\"M 218 148 C 202 108 228 52 295 36 C 362 20 434 32 478 72 C 495 88 498 112 486 126 C 460 130 435 128 416 142 C 392 158 352 174 300 174 C 258 174 228 168 218 148 Z\" fill=\"#f3dede\" stroke=\"#9c7a82\" stroke-width=\"2\"/>\n  <!-- Cortex périphérique plissé -->\n  <path d=\"M 232 142 C 222 108 242 66 298 52 C 356 38 418 48 458 80\" fill=\"none\" stroke=\"#b98e98\" stroke-width=\"1.5\" stroke-dasharray=\"6 4\"/>\n  <!-- 1. Corps calleux (arche blanche) -->\n  <path d=\"M 276 112 C 292 78 378 72 426 100 C 432 104 428 116 418 114 C 378 92 308 96 290 120 C 280 124 272 118 276 112 Z\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.6\"/>\n  <!-- Ventricules + Aqueduc de Sylvius (5) -->\n  <path d=\"M 300 116 C 325 100 375 100 402 114 C 414 122 426 134 446 144 C 456 150 458 164 448 176 L 434 166 C 436 154 424 142 406 132 C 380 118 330 116 300 124 Z\" fill=\"#cbe5f6\" stroke=\"#5b8fb9\" stroke-width=\"1.4\"/>\n  <!-- 2. Thalamus -->\n  <ellipse cx=\"356\" cy=\"136\" rx=\"32\" ry=\"20\" fill=\"#e8c4c4\" stroke=\"#9c6b6b\" stroke-width=\"1.6\"/>\n  <!-- 3. Hypothalamus -->\n  <path d=\"M 318 152 C 330 148 346 156 346 170 C 336 176 320 172 314 162 Z\" fill=\"#d9b4a8\" stroke=\"#8c6258\" stroke-width=\"1.4\"/>\n  <!-- 4. Hypophyse -->\n  <line x1=\"328\" y1=\"172\" x2=\"322\" y2=\"186\" stroke=\"#8c6258\" stroke-width=\"2\"/>\n  <ellipse cx=\"320\" cy=\"195\" rx=\"11\" ry=\"12\" fill=\"#e5cfa8\" stroke=\"#8c6b3f\" stroke-width=\"1.6\"/>\n  <!-- 7. Protubérance annulaire & 8. Bulbe rachidien -->\n  <path d=\"M 374 152 C 394 150 412 162 418 180 C 424 198 442 222 462 246 L 436 254 C 414 228 394 202 382 186 C 368 176 364 160 374 152 Z\" fill=\"#e9e2df\" stroke=\"#7c706c\" stroke-width=\"1.8\"/>\n  <path d=\"M 372 166 C 386 164 398 174 396 190 C 382 192 368 182 372 166 Z\" fill=\"#dcd2ce\" stroke=\"#7c706c\" stroke-width=\"1.3\"/>\n  <!-- 6. Cervelet (arbre de vie) -->\n  <path d=\"M 446 130 C 478 122 520 138 524 170 C 528 200 494 222 464 212 C 446 206 440 186 448 172 C 454 158 446 142 446 130 Z\" fill=\"#dfb6be\" stroke=\"#965d6a\" stroke-width=\"1.8\"/>\n  <!-- Arborisation blanche du cervelet -->\n  <g stroke=\"#ffffff\" stroke-width=\"2.2\" fill=\"none\" stroke-linecap=\"round\">\n    <path d=\"M 454 172 L 496 168 M 472 170 L 492 146 M 478 170 L 504 188 M 464 172 L 478 198\"/>\n  </g>\n\n  <!-- Traits de rappel, pastilles 1 à 8 et labels -->\n  <g font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11.5\" fill=\"#1e293b\">\n    <!-- 1 Corps calleux -->\n    <line x1=\"310\" y1=\"90\" x2=\"174\" y2=\"58\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"162\" cy=\"58\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"162\" y=\"62\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">1</text>\n    <text x=\"146\" y=\"62\" text-anchor=\"end\" class=\"svt-label-text\">Corps calleux</text>\n\n    <!-- 2 Thalamus -->\n    <line x1=\"346\" y1=\"136\" x2=\"174\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"162\" cy=\"114\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"162\" y=\"118\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">2</text>\n    <text x=\"146\" y=\"118\" text-anchor=\"end\" class=\"svt-label-text\">Thalamus</text>\n\n    <!-- 3 Hypothalamus -->\n    <line x1=\"320\" y1=\"162\" x2=\"174\" y2=\"168\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"162\" cy=\"168\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"162\" y=\"172\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">3</text>\n    <text x=\"146\" y=\"172\" text-anchor=\"end\" class=\"svt-label-text\">Hypothalamus</text>\n\n    <!-- 4 Hypophyse -->\n    <line x1=\"312\" y1=\"198\" x2=\"174\" y2=\"214\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"162\" cy=\"214\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"162\" y=\"218\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">4</text>\n    <text x=\"146\" y=\"218\" text-anchor=\"end\" class=\"svt-label-text\">Hypophyse</text>\n\n    <!-- 5 Ventricule & aqueduc -->\n    <line x1=\"414\" y1=\"124\" x2=\"560\" y2=\"78\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"572\" cy=\"78\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"572\" y=\"82\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">5</text>\n    <text x=\"588\" y=\"82\" class=\"svt-label-text\">Ventricules &amp; aqueduc</text>\n\n    <!-- 6 Cervelet -->\n    <line x1=\"516\" y1=\"156\" x2=\"560\" y2=\"144\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"572\" cy=\"144\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"572\" y=\"148\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">6</text>\n    <text x=\"588\" y=\"148\" class=\"svt-label-text\">Cervelet (arbre de vie)</text>\n\n    <!-- 7 Protubérance annulaire -->\n    <line x1=\"394\" y1=\"188\" x2=\"560\" y2=\"202\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"572\" cy=\"202\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"572\" y=\"206\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">7</text>\n    <text x=\"588\" y=\"206\" class=\"svt-label-text\">Protubérance annulaire</text>\n\n    <!-- 8 Bulbe rachidien -->\n    <line x1=\"448\" y1=\"244\" x2=\"560\" y2=\"246\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"572\" cy=\"246\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"572\" y=\"250\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">8</text>\n    <text x=\"588\" y=\"250\" class=\"svt-label-text\">Bulbe rachidien</text>\n  </g>\n</svg>",
       "legende": [
-        { "num": 1, "label": "corps calleux" },
-        { "num": 2, "label": "thalamus" },
-        { "num": 3, "label": "hypothalamus" },
-        { "num": 4, "label": "hypophyse" },
-        { "num": 5, "label": "ventricule et aqueduc de Sylvius" },
-        { "num": 6, "label": "cervelet (arbre de vie)" },
-        { "num": 7, "label": "protubérance annulaire" },
-        { "num": 8, "label": "bulbe rachidien" }
+        {
+          "num": 1,
+          "label": "corps calleux"
+        },
+        {
+          "num": 2,
+          "label": "thalamus"
+        },
+        {
+          "num": 3,
+          "label": "hypothalamus"
+        },
+        {
+          "num": 4,
+          "label": "hypophyse"
+        },
+        {
+          "num": 5,
+          "label": "ventricule et aqueduc de Sylvius"
+        },
+        {
+          "num": 6,
+          "label": "cervelet (arbre de vie)"
+        },
+        {
+          "num": 7,
+          "label": "protubérance annulaire"
+        },
+        {
+          "num": 8,
+          "label": "bulbe rachidien"
+        }
       ]
     }
   ],
@@ -128,7 +205,9 @@
             "Entre la paroi osseuse et le tissu nerveux s'interposent trois enveloppes conjonctives superposées, les **méninges**, qui se prolongent autour de la moelle épinière. De l'extérieur vers l'intérieur, on distingue : la **dure-mère**, membrane externe épaisse, fibreuse et très résistante collée à l'os ; l'**arachnoïde**, membrane intermédiaire fine d'aspect en toile d'araignée ; enfin la **pie-mère**, membrane interne très mince et richement vascularisée qui épouse chaque sillon et assure la nutrition directe du cortex.",
             "Entre l'arachnoïde et la pie-mère s'étend l'**espace sous-arachnoïdien**, dans lequel circule le **liquide céphalo-rachidien (LCR)**. Sécrété en continu par les plexus choroïdes dans les ventricules cérébraux ($\\approx 500\\text{ mL/jour}$ pour un volume stable d'environ $150\\text{ mL}$), ce liquide clair joue un rôle d'amortisseur hydraulique, allège le poids apparent de l'encéphale (réduit de $1400\\text{ g}$ à environ $50\\text{ g}$ par poussée d'Archimède) et participe aux échanges métaboliques."
           ],
-          "schema_ids": ["schema-enveloppes-encephale"],
+          "schema_ids": [
+            "schema-enveloppes-encephale"
+          ],
           "encadres_svt": [
             {
               "type": "definition",
@@ -165,7 +244,9 @@
             "En retournant délicatement l'encéphale, la face ventrale montre d'avant en arrière : les deux **lobes olfactifs** (ou bulbes olfactifs), très développés chez le mouton ; le **chiasma optique**, croisement en X des fibres issues des deux nerfs optiques indispensable à la vision binoculaire ; l'**hypophyse**, petite glande endocrine suspendue à la base de l'hypothalamus (souvent arrachée lors de l'extraction hors du crâne).",
             "En arrière du complexe hypothalamo-hypophysaire s'étend l'ensemble du **tronc cérébral**, constitué successivement des **pédoncules cérébraux** (mésencéphale), du bourrelet transversal de la **protubérance annulaire** (pont de Varole) et du **bulbe rachidien**. Douze paires de **nerfs crâniens** émergent symétriquement de cette face ventrale pour innerver la tête, le cou et certains viscères (comme le nerf pneumogastrique ou vague X)."
           ],
-          "schema_ids": ["schema-faces-dorsale-ventrale"],
+          "schema_ids": [
+            "schema-faces-dorsale-ventrale"
+          ],
           "encadres_svt": [
             {
               "type": "synthese",
@@ -186,7 +267,9 @@
             "Une coupe réalisée dans le plan de symétrie (coupe sagittale médiane, passant par la scissure interhémisphérique) révèle les grandes commissures de substance blanche qui relient les deux hémisphères, en particulier le **corps calleux** (épaisse lame arquée contenant plus de 200 millions d'axones) et le **trigone** (fornix) situé juste dessous.",
             "Sous le trigone apparaît le **diencéphale**, comprenant le **thalamus** (volumineux relais sensoriel), l'**hypothalamus** (centre neuro-endocrinien relié à l'hypophyse) et l'**épiphyse** à l'arrière. L'encéphale est également creusé de quatre cavités communicantes remplies de LCR, les **ventricules** : deux ventricules latéraux ($V_1, V_2$) dans les hémisphères, le troisième ventricule ($V_3$) entre les deux thalamus, relié par l'**aqueduc de Sylvius** au quatrième ventricule ($V_4$) situé entre le tronc cérébral et le cervelet. En coupe sagittale, la substance blanche ramifiée dans le cervelet dessine un motif caractéristique appelé l'**arbre de vie**."
           ],
-          "schema_ids": ["schema-coupe-sagittale"]
+          "schema_ids": [
+            "schema-coupe-sagittale"
+          ]
         },
         {
           "numero": "B",
@@ -225,14 +308,38 @@
     "Cette organisation anatomique n'est que la première étape : il faut maintenant étudier l'autre partie du système nerveux central, la **moelle épinière** (Leçon 2), puis le **tissu nerveux** lui-même (Leçon 3), pour comprendre comment ces centres élaborent et transmettent les messages nerveux."
   ],
   "vocabulaire": [
-    { "mot": "Encéphale", "sens": "partie du système nerveux central contenue dans la boîte crânienne (cerveau, cervelet, tronc cérébral)" },
-    { "mot": "Méninges", "sens": "les trois membranes qui enveloppent l'encéphale et la moelle épinière : dure-mère, arachnoïde, pie-mère" },
-    { "mot": "Liquide céphalo-rachidien", "sens": "liquide clair et stérile qui entoure et remplit les cavités du système nerveux central (protection et nutrition)" },
-    { "mot": "Circonvolution", "sens": "repli sinueux de la surface du cerveau, délimité par des sillons, augmentant la surface du cortex" },
-    { "mot": "Cortex", "sens": "couche superficielle de substance grise recouvrant le cerveau ou le cervelet" },
-    { "mot": "Corps calleux", "sens": "épaisse lame de substance blanche qui relie les deux hémisphères cérébraux" },
-    { "mot": "Ventricules", "sens": "cavités internes communicantes de l'encéphale, remplies de liquide céphalo-rachidien" },
-    { "mot": "Dualité structurale", "sens": "présence de deux substances distinctes : grise (corps cellulaires des neurones) et blanche (fibres myélinisées)" }
+    {
+      "mot": "Encéphale",
+      "sens": "partie du système nerveux central contenue dans la boîte crânienne (cerveau, cervelet, tronc cérébral)"
+    },
+    {
+      "mot": "Méninges",
+      "sens": "les trois membranes qui enveloppent l'encéphale et la moelle épinière : dure-mère, arachnoïde, pie-mère"
+    },
+    {
+      "mot": "Liquide céphalo-rachidien",
+      "sens": "liquide clair et stérile qui entoure et remplit les cavités du système nerveux central (protection et nutrition)"
+    },
+    {
+      "mot": "Circonvolution",
+      "sens": "repli sinueux de la surface du cerveau, délimité par des sillons, augmentant la surface du cortex"
+    },
+    {
+      "mot": "Cortex",
+      "sens": "couche superficielle de substance grise recouvrant le cerveau ou le cervelet"
+    },
+    {
+      "mot": "Corps calleux",
+      "sens": "épaisse lame de substance blanche qui relie les deux hémisphères cérébraux"
+    },
+    {
+      "mot": "Ventricules",
+      "sens": "cavités internes communicantes de l'encéphale, remplies de liquide céphalo-rachidien"
+    },
+    {
+      "mot": "Dualité structurale",
+      "sens": "présence de deux substances distinctes : grise (corps cellulaires des neurones) et blanche (fibres myélinisées)"
+    }
   ],
   "exercices": [
     {
@@ -308,12 +415,29 @@
         "2. La prévention repose sur la vaccination contre les méningocoques et pneumocoques, complétée par le diagnostic précoce et l'antibiothérapie d'urgence."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Localiser les lésions de trois motards blessés dans un accident",
+      "enonce": "Aux urgences d'un hôpital de Dakar, trois motards victimes d'accidents de la route sont examinés. Les symptômes observés sont les suivants.\n- Patient A : démarche instable, jambes écartées ; tremblement du bras quand il vise un objet ; force musculaire normale\n- Patient B : comprend les questions et les ordres simples mais ne prononce que quelques mots hachés ; faiblesse du bras droit\n- Patient C : coma profond, arrêt de la respiration spontanée, ventilation mécanique nécessaire\n1) Pour chaque patient, indiquer la région de l'encéphale probablement atteinte et justifier.\n2) Le patient B a une faiblesse du côté droit alors que sa lésion siège dans l'hémisphère gauche. Expliquer.\n3) Citer les trois protections naturelles de l'encéphale et expliquer pourquoi elles ne suffisent pas lors d'un choc violent sans casque.",
+      "corrige_etapes": [
+        "1) Patient A : le cervelet, car il coordonne les mouvements et assure l'équilibre ; la force est normale, donc le cortex moteur n'est pas en cause. Patient B : l'aire de Broca, dans le lobe frontal de l'hémisphère gauche, qui commande la production du langage ; la compréhension est conservée, donc l'aire de Wernicke est épargnée ; la faiblesse du bras s'explique par la proximité de l'aire motrice. Patient C : le tronc cérébral, en particulier le bulbe rachidien, qui contient les centres vitaux de commande de la respiration et du cœur.",
+        "2) Les fibres de la voie pyramidale se croisent au niveau du bulbe rachidien (décussation) : l'hémisphère gauche commande donc les muscles du côté droit du corps.",
+        "3) L'encéphale est protégé par la boîte crânienne osseuse, par les trois méninges et par le liquide céphalo-rachidien qui l'entoure et l'amortit. Lors d'un choc violent, la décélération brutale projette l'encéphale contre la paroi osseuse : le liquide ne suffit plus à amortir, d'où contusions et hémorragies. Le casque répartit et atténue l'énergie du choc avant qu'elle n'atteigne le crâne."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
     {
       "question": "Parmi les éléments suivants, lequel NE fait PAS partie de l'encéphale ?",
-      "options": ["Le cervelet", "Le bulbe rachidien", "La moelle épinière", "Le diencéphale"],
+      "options": [
+        "Le cervelet",
+        "Le bulbe rachidien",
+        "La moelle épinière",
+        "Le diencéphale"
+      ],
       "correctIndex": 2,
       "explanation": "L'encéphale comprend cerveau, cervelet et tronc cérébral ; la moelle épinière le prolonge dans le canal rachidien."
     },
@@ -330,7 +454,12 @@
     },
     {
       "question": "Quelle méninge est richement vascularisée et nourrit directement le cortex cérébral ?",
-      "options": ["La dure-mère", "L'arachnoïde", "La pie-mère", "La boîte crânienne"],
+      "options": [
+        "La dure-mère",
+        "L'arachnoïde",
+        "La pie-mère",
+        "La boîte crânienne"
+      ],
       "correctIndex": 2,
       "explanation": "La pie-mère, membrane interne très fine, porte les capillaires nourriciers qui épousent les circonvolutions."
     },
@@ -347,19 +476,34 @@
     },
     {
       "question": "Quel conduit relie le troisième ventricule (V3) au quatrième ventricule (V4) ?",
-      "options": ["Les trous de Monro", "Le canal de l'épendyme", "L'aqueduc de Sylvius", "La scissure de Rolando"],
+      "options": [
+        "Les trous de Monro",
+        "Le canal de l'épendyme",
+        "L'aqueduc de Sylvius",
+        "La scissure de Rolando"
+      ],
       "correctIndex": 2,
       "explanation": "L'aqueduc de Sylvius traverse les pédoncules cérébraux entre V3 et V4."
     },
     {
       "question": "Sur quelle face de l'encéphale observe-t-on le chiasma optique et l'hypophyse ?",
-      "options": ["La face dorsale", "La face ventrale", "Uniquement dans le cervelet", "Dans la moelle épinière"],
+      "options": [
+        "La face dorsale",
+        "La face ventrale",
+        "Uniquement dans le cervelet",
+        "Dans la moelle épinière"
+      ],
       "correctIndex": 1,
       "explanation": "Les bulbes olfactifs, le chiasma optique, l'hypophyse et l'émergence des 12 paires de nerfs crâniens sont visibles sur la face ventrale."
     },
     {
       "question": "Comment appelle-t-on le motif ramifié de la substance blanche visible dans le cervelet en coupe sagittale ?",
-      "options": ["Le corps calleux", "L'arbre de vie", "Le trigone", "L'homoncule"],
+      "options": [
+        "Le corps calleux",
+        "L'arbre de vie",
+        "Le trigone",
+        "L'homoncule"
+      ],
       "correctIndex": 1,
       "explanation": "En coupe sagittale, la substance blanche interne du cervelet se ramifie dans le cortex gris en formant « l'arbre de vie »."
     },
@@ -387,13 +531,23 @@
     },
     {
       "question": "Une lésion bilatérale du lobe occipital provoque :",
-      "options": ["Une hémiplégie", "Une cécité corticale malgré des yeux intacts", "Une surdité", "Une perte d'équilibre"],
+      "options": [
+        "Une hémiplégie",
+        "Une cécité corticale malgré des yeux intacts",
+        "Une surdité",
+        "Une perte d'équilibre"
+      ],
       "correctIndex": 1,
       "explanation": "Le lobe occipital renferme l'aire visuelle primaire."
     },
     {
       "question": "Un patient droitier comprend parfaitement ce qu'on lui dit mais ne peut plus articuler des phrases. Quelle aire est atteinte ?",
-      "options": ["Aire de Wernicke", "Aire de Broca (lobe frontal gauche)", "Cervelet", "Thalamus"],
+      "options": [
+        "Aire de Wernicke",
+        "Aire de Broca (lobe frontal gauche)",
+        "Cervelet",
+        "Thalamus"
+      ],
       "correctIndex": 1,
       "explanation": "L'aire de Broca assure la production motrice du langage articulé."
     },
@@ -418,14 +572,38 @@
     "Aires corticales : Motrice (frontal avant Rolando), Somesthésique (pariétal arrière Rolando), Visuelle (occipital), Auditive (temporal) ; Langage : Broca (production) et Wernicke (compréhension)."
   ],
   "lexique": [
-    { "terme": "Encéphale", "definition": "Partie du système nerveux central contenue dans la boîte crânienne (cerveau, cervelet, tronc cérébral)." },
-    { "terme": "Méninges", "definition": "Les trois membranes qui enveloppent l'encéphale et la moelle épinière : dure-mère, arachnoïde et pie-mère." },
-    { "terme": "Liquide céphalo-rachidien (LCR)", "definition": "Liquide clair et stérile qui entoure et remplit les cavités du système nerveux central." },
-    { "terme": "Circonvolution", "definition": "Repli sinueux de la surface du cerveau, délimité par des sillons." },
-    { "terme": "Cortex", "definition": "Couche superficielle de substance grise du cerveau ou du cervelet." },
-    { "terme": "Corps calleux", "definition": "Épaisse lame de substance blanche qui relie les deux hémisphères cérébraux." },
-    { "terme": "Ventricules", "definition": "Cavités internes communicantes de l'encéphale, remplies de liquide céphalo-rachidien." },
-    { "terme": "Dualité structurale", "definition": "Présence de deux substances distinctes : grise (corps cellulaires) et blanche (fibres myélinisées)." }
+    {
+      "terme": "Encéphale",
+      "definition": "Partie du système nerveux central contenue dans la boîte crânienne (cerveau, cervelet, tronc cérébral)."
+    },
+    {
+      "terme": "Méninges",
+      "definition": "Les trois membranes qui enveloppent l'encéphale et la moelle épinière : dure-mère, arachnoïde et pie-mère."
+    },
+    {
+      "terme": "Liquide céphalo-rachidien (LCR)",
+      "definition": "Liquide clair et stérile qui entoure et remplit les cavités du système nerveux central."
+    },
+    {
+      "terme": "Circonvolution",
+      "definition": "Repli sinueux de la surface du cerveau, délimité par des sillons."
+    },
+    {
+      "terme": "Cortex",
+      "definition": "Couche superficielle de substance grise du cerveau ou du cervelet."
+    },
+    {
+      "terme": "Corps calleux",
+      "definition": "Épaisse lame de substance blanche qui relie les deux hémisphères cérébraux."
+    },
+    {
+      "terme": "Ventricules",
+      "definition": "Cavités internes communicantes de l'encéphale, remplies de liquide céphalo-rachidien."
+    },
+    {
+      "terme": "Dualité structurale",
+      "definition": "Présence de deux substances distinctes : grise (corps cellulaires) et blanche (fibres myélinisées)."
+    }
   ],
   "flashcards": [
     {

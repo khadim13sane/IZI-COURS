@@ -275,6 +275,19 @@
         "4) Les antirétroviraux bloquent des étapes du cycle viral (par exemple la transcriptase inverse ou l'intégrase) et empêchent la multiplication du virus dans les lymphocytes T4 de la mère. La charge virale devient très faible, voire indétectable : le sang, les sécrétions et le lait qui peuvent contaminer l'enfant contiennent beaucoup moins de virus, d'où une transmission rare."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Application",
+      "titre": "Suivi d'un patient séropositif sous traitement antirétroviral",
+      "enonce": "Dans un centre de traitement ambulatoire de Dakar, on suit un patient séropositif au VIH. Il commence un traitement antirétroviral au mois $0$, puis interrompt son traitement après le mois $6$ faute de moyens de transport. Valeurs choisies pour l'exercice.\n- Mois : 0 | 3 | 6 | 12\n- Lymphocytes T4 (CD4) par mm³ : 150 | 320 | 450 | 260\n- Charge virale (copies/mL) : 200 000 | 400 | moins de 50 | 90 000\n1) Rappeler pourquoi le VIH détruit le système immunitaire. À quelle valeur de CD4 parle-t-on de sida ? Qu'en est-il à $\\text{M}0$ ?\n2) Calculer de combien de fois la charge virale a diminué entre $\\text{M}0$ et $\\text{M}3$.\n3) Interpréter l'évolution des CD4 entre $\\text{M}0$ et $\\text{M}6$.\n4) Expliquer ce qui se passe entre $\\text{M}6$ et $\\text{M}12$. Pourquoi l'interruption du traitement est-elle particulièrement dangereuse ?",
+      "corrige_etapes": [
+        "1) Le VIH infecte et détruit les lymphocytes T4 (CD4), cellules clés qui coordonnent la réponse immunitaire : sans eux, l'organisme ne se défend plus contre les infections opportunistes. On parle de sida en dessous de $200$ CD4 par $\\text{mm}^3$ (ou en présence de maladies opportunistes). À $\\text{M}0$, avec $150$ CD4/mm³, le patient est au stade sida.",
+        "2) $\\frac{200\\,000}{400} = 500$ : la charge virale a été divisée par $500$ en trois mois (environ $2{,}7$ unités sur une échelle logarithmique décimale).",
+        "3) Le traitement bloque la multiplication du virus : les lymphocytes T4 ne sont plus détruits en masse et l'organisme les renouvelle, d'où la remontée de $150$ à $450$ CD4 par $\\text{mm}^3$. La charge virale devient indétectable à $\\text{M}6$.",
+        "4) L'arrêt du traitement permet au virus de se multiplier de nouveau : la charge virale remonte à $90\\,000$ et les CD4 retombent à $260$. Les antirétroviraux bloquent la multiplication mais n'éliminent pas l'ADN viral intégré dans les cellules infectées au repos : le traitement doit donc être poursuivi à vie. Un traitement irrégulier favorise aussi la sélection de virus résistants aux médicaments."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

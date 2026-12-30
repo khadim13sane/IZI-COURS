@@ -232,6 +232,19 @@
         "3) Loi de Magendie : la racine dorsale (avec le ganglion spinal) est sensitive, la racine ventrale est motrice. La section de la seule racine dorsale supprime la sensibilité de la région concernée, mais la motricité volontaire reste possible ; le réflexe correspondant est lui aussi aboli, puisque l'entrée de l'arc est coupée."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Application",
+      "titre": "Chute d'un échafaudage : paralysie et réflexes d'un maçon de Rufisque",
+      "enonce": "Un maçon de Rufisque tombe d'un échafaudage. L'imagerie montre une section complète de la moelle épinière au niveau thoracique (vertèbre T10). Quelques semaines après la phase initiale de choc, le médecin note :\n- Mouvements volontaires des jambes : impossibles\n- Sensibilité des jambes : absente\n- Réflexe rotulien : présent et plus vif que la normale\n- Motricité et sensibilité des bras : normales\n1) Expliquer pourquoi les bras ne sont pas touchés.\n2) Expliquer la perte de la motricité volontaire et de la sensibilité des jambes.\n3) Expliquer pourquoi le réflexe rotulien persiste et pourquoi il est exagéré.\n4) Chez un autre patient, une tumeur détruit la racine dorsale d'un nerf rachidien, chez un troisième la racine ventrale du même nerf. Prévoir, dans chaque cas, le déficit observé.",
+      "corrige_etapes": [
+        "1) Les nerfs des bras naissent de la moelle cervicale, située au-dessus de la lésion : les voies qui les relient au cerveau sont intactes.",
+        "2) La section interrompt les voies descendantes (dont la voie pyramidale, qui porte l'ordre moteur volontaire) et les voies ascendantes (qui portent la sensibilité vers le cerveau). Sous la lésion, le cerveau ne peut plus commander les muscles ni recevoir les messages sensitifs.",
+        "3) L'arc du réflexe rotulien est entièrement contenu dans la moelle lombaire, située sous la lésion : récepteur, neurone sensitif, motoneurone et muscle sont intacts, donc le réflexe persiste. Il est exagéré parce que les commandes descendantes qui le freinent normalement sont coupées.",
+        "4) Racine dorsale (voie sensitive) détruite : perte de la sensibilité dans le territoire du nerf, motricité conservée. Racine ventrale (voie motrice) détruite : paralysie des muscles correspondants, sensibilité conservée. C'est la loi de Bell-Magendie : les messages sensitifs entrent par la racine dorsale, les ordres moteurs sortent par la racine ventrale."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

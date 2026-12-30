@@ -255,6 +255,19 @@
         "3) Avec la TTX, la dépolarisation s'arrête à $-60\\text{ mV}$, sous le seuil de $-55\\text{ mV}$ : les canaux à $\\text{Na}^+$ voltage-dépendants sont bloqués. Sans potentiel d'action, aucun influx ne se propage : les motoneurones ne commandent plus les muscles, notamment les muscles respiratoires, d'où la paralysie et le besoin d'assistance respiratoire."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Approfondissement",
+      "titre": "Hyperkaliémie d'un patient dialysé : effet sur le potentiel de repos",
+      "enonce": "Dans un service de néphrologie de Dakar, un patient insuffisant rénal arrive avec un excès de potassium dans le sang (hyperkaliémie). Pour comprendre ses effets, on mesure le potentiel de repos d'une fibre musculaire placée dans des solutions de concentration croissante en $\\text{K}^+$ extracellulaire. Valeurs choisies pour l'exercice ; le seuil de déclenchement d'un potentiel d'action de cette fibre est de $-55\\text{ mV}$.\n- Concentration extracellulaire en K+ (mmol/L) : 4 | 8 | 12 | 16\n- Potentiel de repos de la fibre (mV) : -90 | -75 | -62 | -55\n1) Expliquer l'origine du potentiel de repos d'une fibre excitable.\n2) Décrire l'effet de l'augmentation de la concentration extracellulaire en $\\text{K}^+$ et calculer, pour chaque valeur, l'écart entre le potentiel de repos et le seuil.\n3) À $16\\text{ mmol/L}$, la fibre est au seuil sans aucune stimulation. Pourquoi une hyperkaliémie sévère peut-elle pourtant rendre les fibres inexcitables et provoquer un arrêt cardiaque ?\n4) Pourquoi l'insuffisance rénale provoque-t-elle une hyperkaliémie, et pourquoi la dialyse la corrige-t-elle ?",
+      "corrige_etapes": [
+        "1) Le potentiel de repos résulte surtout de la sortie de $\\text{K}^+$ par des canaux de fuite, selon son gradient de concentration (plus concentré à l'intérieur de la fibre), la pompe $\\text{Na}^+/\\text{K}^+$ maintenant ces gradients. La sortie de charges positives rend l'intérieur négatif par rapport à l'extérieur.",
+        "2) Quand la concentration extracellulaire en $\\text{K}^+$ augmente, le gradient diminue, donc moins de $\\text{K}^+$ sort : la membrane est moins négative (dépolarisation). Écart au seuil : $-55 - (-90) = 35\\text{ mV}$ ; $-55 - (-75) = 20\\text{ mV}$ ; $-55 - (-62) = 7\\text{ mV}$ ; $-55 - (-55) = 0\\text{ mV}$. La fibre devient de plus en plus facile à exciter.",
+        "3) Une dépolarisation maintenue inactive les canaux sodium voltage-dépendants, qui ne peuvent plus s'ouvrir tant que la membrane reste dépolarisée : la fibre ne peut plus produire de potentiel d'action. Dans le cœur, les cellules deviennent inexcitables, d'où les troubles du rythme puis l'arrêt cardiaque.",
+        "4) Le rein élimine normalement l'excès de $\\text{K}^+$ dans l'urine ; défaillant, il laisse le potassium s'accumuler dans le sang. La dialyse filtre le sang à travers une membrane artificielle et retire le potassium en excès, ce qui ramène le potentiel de repos vers sa valeur normale."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

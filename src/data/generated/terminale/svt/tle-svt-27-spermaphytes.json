@@ -305,6 +305,14 @@
       "enonce": "On place des graines de mil dans 4 tubes : Tube 1 (coton humide, 28 °C, air) → germination 95 % ; Tube 2 (coton sec, 28 °C, air) → 0 % ; Tube 3 (coton humide, 4 °C, air) → 0 % ; Tube 4 (coton humide, 28 °C, sous vide d’air) → 0 %.\nDéduisez de ces résultats les trois facteurs externes indispensables à la germination et expliquez le rôle de chacun.",
       "corrige": "Les trois facteurs externes indispensables sont : (1) **l’eau** (Tubes 1 vs 2) pour réhydrater l’embryon et activer les enzymes digestives des réserves ; (2) **une température optimale** (Tubes 1 vs 3) permettant l’activité enzymatique ; (3) **le dioxygène de l’air** (Tubes 1 vs 4) nécessaire à la respiration cellulaire qui fournit l’ATP à la croissance de la plantule.",
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "niveau": "Application",
+      "titre": "De la fleur du manguier à la mangue de Casamance",
+      "enonce": "Dans un verger de Casamance, un arboriculteur étudie la formation de la mangue. Le manguier possède $2n = 40$ chromosomes (valeur donnée pour l'exercice). La mangue est formée d'une peau, d'une chair, d'un noyau dur et, à l'intérieur de celui-ci, d'une graine.\n1) Indiquer l'origine, dans la fleur, de chaque partie : peau, chair, noyau dur, graine.\n2) Donner le nombre de chromosomes d'une cellule de la chair, d'un grain de pollen, de l'oosphère et d'une cellule de l'embryon.\n3) Un paysan sème un noyau de mangue de la variété Kent (une variété qui forme un seul embryon par graine). L'arbre obtenu donnera-t-il des mangues identiques à celles de l'arbre mère ? Pourquoi les arboriculteurs greffent-ils leurs arbres ?",
+      "corrige": "1) Le fruit provient de l'ovaire, dont la paroi donne la peau, la chair et le noyau dur (péricarpe). La graine provient de l'ovule : ses téguments donnent l'enveloppe de la graine, et le zygote issu de la fécondation donne l'embryon.\n2) Chair : cellule issue de la paroi de l'ovaire, donc $2n = 40$. Grain de pollen : cellule haploïde, donc $n = 20$ (gamète mâle $n = 20$). Oosphère : $n = 20$. Cellule de l'embryon : issue du zygote par mitoses, $2n = 40$.\n3) Non, pas nécessairement. La graine est le résultat d'une reproduction sexuée : la méiose et la fécondation (avec un pollen provenant parfois d'un autre arbre) brassent les gènes, donc l'arbre obtenu a une combinaison génétique nouvelle. La greffe est une multiplication végétative : elle ne fait intervenir que des mitoses et reproduit un clone de l'arbre choisi, avec les mêmes qualités de fruit.",
+      "necessite_schema": false
     }
   ],
   "quiz": [

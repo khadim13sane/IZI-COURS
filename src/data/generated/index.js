@@ -161839,6 +161839,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "2. La prévention repose sur la vaccination contre les méningocoques et pneumocoques, complétée par le diagnostic précoce et l'antibiothérapie d'urgence."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Localiser les lésions de trois motards blessés dans un accident",
+        "enonce": "Aux urgences d'un hôpital de Dakar, trois motards victimes d'accidents de la route sont examinés. Les symptômes observés sont les suivants.\n- Patient A : démarche instable, jambes écartées ; tremblement du bras quand il vise un objet ; force musculaire normale\n- Patient B : comprend les questions et les ordres simples mais ne prononce que quelques mots hachés ; faiblesse du bras droit\n- Patient C : coma profond, arrêt de la respiration spontanée, ventilation mécanique nécessaire\n1) Pour chaque patient, indiquer la région de l'encéphale probablement atteinte et justifier.\n2) Le patient B a une faiblesse du côté droit alors que sa lésion siège dans l'hémisphère gauche. Expliquer.\n3) Citer les trois protections naturelles de l'encéphale et expliquer pourquoi elles ne suffisent pas lors d'un choc violent sans casque.",
+        "corrige_etapes": [
+          "1) Patient A : le cervelet, car il coordonne les mouvements et assure l'équilibre ; la force est normale, donc le cortex moteur n'est pas en cause. Patient B : l'aire de Broca, dans le lobe frontal de l'hémisphère gauche, qui commande la production du langage ; la compréhension est conservée, donc l'aire de Wernicke est épargnée ; la faiblesse du bras s'explique par la proximité de l'aire motrice. Patient C : le tronc cérébral, en particulier le bulbe rachidien, qui contient les centres vitaux de commande de la respiration et du cœur.",
+          "2) Les fibres de la voie pyramidale se croisent au niveau du bulbe rachidien (décussation) : l'hémisphère gauche commande donc les muscles du côté droit du corps.",
+          "3) L'encéphale est protégé par la boîte crânienne osseuse, par les trois méninges et par le liquide céphalo-rachidien qui l'entoure et l'amortit. Lors d'un choc violent, la décélération brutale projette l'encéphale contre la paroi osseuse : le liquide ne suffit plus à amortir, d'où contusions et hémorragies. Le casque répartit et atténue l'énergie du choc avant qu'elle n'atteigne le crâne."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -162285,6 +162297,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "1) Les messages sensitifs montent vers l'encéphale par des voies ascendantes de la substance blanche, et les ordres moteurs volontaires descendent par des voies descendantes. La section interrompt ces deux voies : l'information sensitive n'atteint plus le cortex (plus de sensation) et les ordres du cortex n'atteignent plus les motoneurones des jambes (plus de mouvement volontaire).",
           "2) L'arc du réflexe rotulien est entièrement contenu dans la moelle lombaire, située sous la lésion : neurone sensitif, centre nerveux médullaire, motoneurone. Cet arc est intact et ne dépend pas de l'encéphale, donc le réflexe persiste. Le blessé ne le ressent pas, car l'information ne remonte plus.",
           "3) Loi de Magendie : la racine dorsale (avec le ganglion spinal) est sensitive, la racine ventrale est motrice. La section de la seule racine dorsale supprime la sensibilité de la région concernée, mais la motricité volontaire reste possible ; le réflexe correspondant est lui aussi aboli, puisque l'entrée de l'arc est coupée."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Application",
+        "titre": "Chute d'un échafaudage : paralysie et réflexes d'un maçon de Rufisque",
+        "enonce": "Un maçon de Rufisque tombe d'un échafaudage. L'imagerie montre une section complète de la moelle épinière au niveau thoracique (vertèbre T10). Quelques semaines après la phase initiale de choc, le médecin note :\n- Mouvements volontaires des jambes : impossibles\n- Sensibilité des jambes : absente\n- Réflexe rotulien : présent et plus vif que la normale\n- Motricité et sensibilité des bras : normales\n1) Expliquer pourquoi les bras ne sont pas touchés.\n2) Expliquer la perte de la motricité volontaire et de la sensibilité des jambes.\n3) Expliquer pourquoi le réflexe rotulien persiste et pourquoi il est exagéré.\n4) Chez un autre patient, une tumeur détruit la racine dorsale d'un nerf rachidien, chez un troisième la racine ventrale du même nerf. Prévoir, dans chaque cas, le déficit observé.",
+        "corrige_etapes": [
+          "1) Les nerfs des bras naissent de la moelle cervicale, située au-dessus de la lésion : les voies qui les relient au cerveau sont intactes.",
+          "2) La section interrompt les voies descendantes (dont la voie pyramidale, qui porte l'ordre moteur volontaire) et les voies ascendantes (qui portent la sensibilité vers le cerveau). Sous la lésion, le cerveau ne peut plus commander les muscles ni recevoir les messages sensitifs.",
+          "3) L'arc du réflexe rotulien est entièrement contenu dans la moelle lombaire, située sous la lésion : récepteur, neurone sensitif, motoneurone et muscle sont intacts, donc le réflexe persiste. Il est exagéré parce que les commandes descendantes qui le freinent normalement sont coupées.",
+          "4) Racine dorsale (voie sensitive) détruite : perte de la sensibilité dans le territoire du nerf, motricité conservée. Racine ventrale (voie motrice) détruite : paralysie des muscles correspondants, sensibilité conservée. C'est la loi de Bell-Magendie : les messages sensitifs entrent par la racine dorsale, les ordres moteurs sortent par la racine ventrale."
         ],
         "necessite_schema": false
       }
@@ -162851,6 +162876,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "1) Les cellules de Schwann s'enroulent autour de l'axone et forment la gaine de myéline, isolant électrique. La myéline accélère la conduction : l'influx saute d'un nœud de Ranvier au suivant (conduction saltatoire) au lieu de se propager de proche en proche.",
           "2) $t = \\frac{d}{v}$. Fibre myélinisée : $t = \\frac{1{,}6}{80} = 0{,}020\\text{ s} = 20\\text{ ms}$. Fibre sans myéline : $t = \\frac{1{,}6}{1} = 1{,}6\\text{ s}$, soit 80 fois plus.",
           "3) La destruction de la myéline ralentit ou bloque l'influx sensitif : les messages de douleur et de chaleur n'arrivent plus, ou trop tard, au cerveau. Le malade ne se protège plus (retrait de la main) et s'expose aux brûlures et plaies non remarquées, qui s'infectent."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Application",
+        "titre": "Paralysie d'un enfant non vacciné : poliomyélite et neurone moteur",
+        "enonce": "Dans un district sanitaire du Sénégal, un enfant de 3 ans non vacciné présente une paralysie flasque de la jambe gauche, sans perte de sensibilité. Le virus de la poliomyélite détruit les corps cellulaires des neurones moteurs de la corne ventrale de la moelle épinière. L'examen révèle la dégénérescence des fibres du nerf de la jambe et une fonte du muscle correspondant.\n1) Indiquer où se trouvent les corps cellulaires des neurones moteurs et ceux des neurones sensitifs. Expliquer pourquoi la sensibilité est conservée.\n2) Expliquer la dégénérescence des fibres du nerf et la fonte du muscle.\n3) Un autre enfant a le nerf sciatique sectionné par un éclat de verre, à $18\\text{ cm}$ du muscle atteint ; ses corps cellulaires sont intacts. Les fibres repoussent à environ $1\\text{ mm}$ par jour (valeur admise pour l'exercice). Calculer le temps nécessaire pour que le muscle soit de nouveau relié au nerf. Pourquoi l'enfant atteint de poliomyélite ne bénéficie-t-il pas d'une telle repousse ?\n4) Proposer une mesure de prévention de la poliomyélite.",
+        "corrige_etapes": [
+          "1) Les corps cellulaires des neurones moteurs sont dans la corne ventrale (antérieure) de la moelle ; ceux des neurones sensitifs sont dans les ganglions rachidiens, sur la racine dorsale. Le virus détruit seulement les premiers : les neurones sensitifs sont épargnés, donc la sensibilité est conservée.",
+          "2) Le corps cellulaire est le centre trophique du neurone : il fabrique les molécules nécessaires à l'axone. Détruit, il n'alimente plus l'axone, qui dégénère. Le muscle, privé de toute commande nerveuse, ne se contracte plus et s'atrophie : c'est la paralysie flasque avec fonte musculaire.",
+          "3) $18\\text{ cm} = 180\\text{ mm}$, donc $t = \\frac{180}{1} = 180$ jours, soit environ $6$ mois. Chez l'enfant atteint de poliomyélite, les corps cellulaires sont détruits : aucune fibre ne peut repousser, car la source de la repousse a disparu ; les neurones du système nerveux central ne se remplacent pas.",
+          "4) La vaccination contre la poliomyélite, assurée par le programme élargi de vaccination (PEV), complétée par la surveillance des paralysies flasques chez l'enfant."
         ],
         "necessite_schema": false
       }
@@ -163426,6 +163464,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "3) Une fibre isolée obéit à la loi du tout ou rien : sous son seuil, pas de potentiel d'action ; au-dessus, un potentiel d'action d'amplitude constante, indépendante de l'intensité. La réponse graduée du nerf entier vient donc de la somme de réponses de fibres, non d'une réponse graduée de chaque fibre."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Approfondissement",
+        "titre": "Excitabilité d'un nerf de grenouille : rhéobase, chronaxie et anesthésique local",
+        "enonce": "Dans un laboratoire de physiologie de Dakar, on stimule le nerf sciatique d'une grenouille avec des chocs électriques rectangulaires. Pour chaque durée de choc, on cherche l'intensité minimale qui provoque une réponse du muscle (seuil), d'abord sur le nerf normal, puis après application d'un anesthésique local du type de ceux utilisés en dentisterie. Valeurs choisies pour l'exercice.\n- Durée du choc (ms) : 0,1 | 0,2 | 0,3 | 0,6 | 1 | 10\n- Seuil, nerf normal (V) : 8,0 | 5,0 | 4,0 | 3,0 | 2,6 | 2,1\n- Seuil, nerf anesthésié (V) : 12,0 | 7,5 | 6,0 | 4,5 | 3,9 | 3,1\n1) Décrire l'allure de la courbe seuil en fonction de la durée.\n2) Définir et déterminer la rhéobase de chaque nerf (on prendra la valeur du plateau, arrondie à l'unité).\n3) Définir la chronaxie et la déterminer pour chaque nerf.\n4) Comparer les deux nerfs et interpréter l'effet de l'anesthésique.",
+        "corrige_etapes": [
+          "1) Plus le choc est court, plus l'intensité nécessaire est grande : le seuil décroît quand la durée augmente, puis se stabilise sur un plateau pour les durées longues.",
+          "2) La rhéobase est l'intensité seuil minimale, obtenue avec un choc de durée très longue. Nerf normal : plateau vers $2{,}1\\text{ V}$, soit environ $2\\text{ V}$. Nerf anesthésié : plateau vers $3{,}1\\text{ V}$, soit environ $3\\text{ V}$.",
+          "3) La chronaxie est la durée du choc qui, à une intensité double de la rhéobase, atteint tout juste le seuil. Nerf normal : $2 \\times 2 = 4\\text{ V}$, lu à $0{,}3\\text{ ms}$. Nerf anesthésié : $2 \\times 3 = 6\\text{ V}$, lu à $0{,}3\\text{ ms}$. La chronaxie vaut $0{,}3\\text{ ms}$ dans les deux cas.",
+          "4) La rhéobase du nerf anesthésié est $\\frac{3}{2} = 1{,}5$ fois plus grande : il faut une stimulation plus forte pour obtenir le même effet, donc l'excitabilité a diminué. Les anesthésiques locaux bloquent les canaux sodium voltage-dépendants : la dépolarisation qui déclenche le potentiel d'action est plus difficile à atteindre, et le message douloureux ne se propage plus."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -163966,6 +164017,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "1) Amplitude $= +30 - (-70) = 100\\text{ mV}$.",
           "2) Quand le seuil est atteint, des canaux à $\\text{Na}^+$ voltage-dépendants s'ouvrent : l'entrée de $\\text{Na}^+$ dépolarise la membrane jusqu'à $+30\\text{ mV}$. Puis ces canaux se ferment, des canaux à $\\text{K}^+$ s'ouvrent : la sortie de $\\text{K}^+$ repolarise la membrane (avec une brève hyperpolarisation).",
           "3) Avec la TTX, la dépolarisation s'arrête à $-60\\text{ mV}$, sous le seuil de $-55\\text{ mV}$ : les canaux à $\\text{Na}^+$ voltage-dépendants sont bloqués. Sans potentiel d'action, aucun influx ne se propage : les motoneurones ne commandent plus les muscles, notamment les muscles respiratoires, d'où la paralysie et le besoin d'assistance respiratoire."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Approfondissement",
+        "titre": "Hyperkaliémie d'un patient dialysé : effet sur le potentiel de repos",
+        "enonce": "Dans un service de néphrologie de Dakar, un patient insuffisant rénal arrive avec un excès de potassium dans le sang (hyperkaliémie). Pour comprendre ses effets, on mesure le potentiel de repos d'une fibre musculaire placée dans des solutions de concentration croissante en $\\text{K}^+$ extracellulaire. Valeurs choisies pour l'exercice ; le seuil de déclenchement d'un potentiel d'action de cette fibre est de $-55\\text{ mV}$.\n- Concentration extracellulaire en K+ (mmol/L) : 4 | 8 | 12 | 16\n- Potentiel de repos de la fibre (mV) : -90 | -75 | -62 | -55\n1) Expliquer l'origine du potentiel de repos d'une fibre excitable.\n2) Décrire l'effet de l'augmentation de la concentration extracellulaire en $\\text{K}^+$ et calculer, pour chaque valeur, l'écart entre le potentiel de repos et le seuil.\n3) À $16\\text{ mmol/L}$, la fibre est au seuil sans aucune stimulation. Pourquoi une hyperkaliémie sévère peut-elle pourtant rendre les fibres inexcitables et provoquer un arrêt cardiaque ?\n4) Pourquoi l'insuffisance rénale provoque-t-elle une hyperkaliémie, et pourquoi la dialyse la corrige-t-elle ?",
+        "corrige_etapes": [
+          "1) Le potentiel de repos résulte surtout de la sortie de $\\text{K}^+$ par des canaux de fuite, selon son gradient de concentration (plus concentré à l'intérieur de la fibre), la pompe $\\text{Na}^+/\\text{K}^+$ maintenant ces gradients. La sortie de charges positives rend l'intérieur négatif par rapport à l'extérieur.",
+          "2) Quand la concentration extracellulaire en $\\text{K}^+$ augmente, le gradient diminue, donc moins de $\\text{K}^+$ sort : la membrane est moins négative (dépolarisation). Écart au seuil : $-55 - (-90) = 35\\text{ mV}$ ; $-55 - (-75) = 20\\text{ mV}$ ; $-55 - (-62) = 7\\text{ mV}$ ; $-55 - (-55) = 0\\text{ mV}$. La fibre devient de plus en plus facile à exciter.",
+          "3) Une dépolarisation maintenue inactive les canaux sodium voltage-dépendants, qui ne peuvent plus s'ouvrir tant que la membrane reste dépolarisée : la fibre ne peut plus produire de potentiel d'action. Dans le cœur, les cellules deviennent inexcitables, d'où les troubles du rythme puis l'arrêt cardiaque.",
+          "4) Le rein élimine normalement l'excès de $\\text{K}^+$ dans l'urine ; défaillant, il laisse le potassium s'accumuler dans le sang. La dialyse filtre le sang à travers une membrane artificielle et retire le potassium en excès, ce qui ramène le potentiel de repos vers sa valeur normale."
         ],
         "necessite_schema": false
       }
@@ -165611,6 +165675,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "3) Le réflexe est traité dans la moelle, sans passage par le cortex : il est achevé en environ $21\\text{ ms}$. La douleur consciente exige la remontée de l'information jusqu'au cortex et son traitement, soit environ $150\\text{ ms}$. Le retrait précède donc la sensation, ce qui protège l'enfant."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Application",
+        "titre": "Tétanos après une blessure à la daba : le rôle de l'inhibition dans le réflexe myotatique",
+        "enonce": "Un cultivateur de la région de Kaolack se blesse la jambe avec une daba couverte de terre et ne se fait pas soigner. Dix jours plus tard, il présente une raideur de la mâchoire, des contractures douloureuses et des spasmes déclenchés par un simple bruit. La toxine de la bactérie Clostridium tetani remonte les nerfs jusqu'à la moelle épinière et bloque la libération du neurotransmetteur par les interneurones inhibiteurs.\nChez un sujet sain, la percussion du tendon du quadriceps étire le muscle : il se contracte (réflexe rotulien) et, par un interneurone inhibiteur, les muscles fléchisseurs antagonistes sont relâchés.\n1) Décrire l'arc du réflexe myotatique (récepteur, voies, centre, effecteur).\n2) Quel est l'intérêt de l'inhibition des fléchisseurs lors de la contraction du quadriceps ?\n3) Expliquer les contractures et les spasmes du patient.\n4) Proposer une mesure de prévention du tétanos.",
+        "corrige_etapes": [
+          "1) Récepteur : les fuseaux neuromusculaires du quadriceps, sensibles à l'étirement. Voie afférente : fibre sensitive passant par la racine dorsale. Centre : moelle épinière, où la fibre sensitive fait synapse avec le motoneurone du quadriceps. Voie efférente : fibre motrice sortant par la racine ventrale. Effecteur : le quadriceps, qui se contracte.",
+          "2) Quand un muscle se contracte, son antagoniste doit se relâcher pour que le mouvement soit efficace : l'extension de la jambe n'est pas freinée par les fléchisseurs.",
+          "3) La toxine empêche les interneurones inhibiteurs de libérer leur neurotransmetteur : les motoneurones ne sont plus freinés. Les muscles agonistes et antagonistes se contractent en même temps, d'où la raideur et les contractures, et toute stimulation, même un bruit, déclenche des spasmes intenses.",
+          "4) La vaccination antitétanique avec rappels réguliers, et le nettoyage immédiat de toute plaie souillée de terre avec consultation d'un agent de santé."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -166158,6 +166235,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "2) Sur l'aire motrice primaire, la surface de cortex réservée à une partie du corps est proportionnelle à la précision de ses mouvements, non à sa taille (homoncule de Penfield) : la main et le visage occupent de très grandes zones, placées sur la partie latérale de l'aire, alors que la jambe est représentée sur la face interne de l'hémisphère. La lésion latérale détruit surtout les territoires de la main et du visage et épargne en grande partie celui de la jambe.",
           "3) La sensibilité est traitée par les aires somesthésiques du gyrus postcentral, situées en arrière de l'aire motrice et non détruites. Les voies sensitives et les aires qui les reçoivent fonctionnent encore, d'où l'absence de trouble de la sensibilité.",
           "4) Le cortex cérébral est plastique : les neurones voisins de la zone lésée et ceux de l'hémisphère sain peuvent établir de nouvelles connexions (synapses) et prendre en charge une partie de la commande de la main. Les exercices répétés de rééducation stimulent cette réorganisation, ce qui explique la récupération partielle."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Application",
+        "titre": "Paralysie du côté droit : accident vasculaire cérébral ou tumeur de la moelle cervicale",
+        "enonce": "Deux patients sont examinés dans un hôpital de Dakar.\n- Patient A, 62 ans, hypertendu : paralysie brutale du bras et de la jambe du côté droit. Le scanner montre une zone détruite dans l'aire motrice de l'hémisphère gauche.\n- Patient B, 45 ans : paralysie progressive du bras et de la jambe du côté droit. L'IRM montre une tumeur qui comprime la moitié droite de la moelle épinière cervicale, au-dessous du bulbe rachidien.\n1) Expliquer pourquoi le patient A est paralysé du côté opposé à sa lésion.\n2) Expliquer pourquoi le patient B est paralysé du même côté que sa lésion.\n3) Que prouve la comparaison des deux cas sur le trajet de la voie pyramidale ?\n4) Expliquer pourquoi l'hypertension artérielle est un facteur de risque d'accident vasculaire cérébral et comment une artère obstruée détruit des neurones.",
+        "corrige_etapes": [
+          "1) Les axones de la voie pyramidale partent de l'aire motrice gauche et se croisent au niveau du bulbe (décussation) : l'hémisphère gauche commande les muscles du côté droit. Détruire l'aire motrice gauche paralyse donc le côté droit.",
+          "2) La tumeur siège sous la décussation, où les fibres sont déjà croisées : la moitié droite de la moelle contient les fibres qui commandent les muscles du côté droit. La compression de cette moitié paralyse donc le côté droit, c'est-à-dire le même côté que la lésion.",
+          "3) La voie pyramidale se croise au niveau du bulbe : une lésion située en amont du croisement (cortex) donne une paralysie du côté opposé, une lésion située en aval (moelle) donne une paralysie du même côté.",
+          "4) Une pression artérielle élevée fragilise les artères du cerveau : elles peuvent se rompre (hémorragie) ou s'obstruer (caillot). Les neurones situés en aval ne reçoivent plus le dioxygène ni le glucose nécessaires à leur fonctionnement et meurent en quelques minutes ou quelques heures : d'où l'urgence de la prise en charge."
         ],
         "necessite_schema": false
       }
@@ -166792,6 +166882,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "3) L'entraînement augmente la synthèse de protéines contractiles (actine et myosine) : chaque fibre contient plus de myofibrilles et devient plus grosse. Le muscle gagne ainsi en volume et en force."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Application",
+        "titre": "Deux lutteurs, deux fibres musculaires : sarcomères en série et myofibrilles en parallèle",
+        "enonce": "Un entraîneur de lutte de Dakar compare une fibre du quadriceps de deux lutteurs. Valeurs choisies pour l'exercice. Au repos, un sarcomère mesure $2{,}5\\text{ µm}$ ; lors de la contraction, chaque sarcomère se raccourcit de $20\\ \\%$ de sa longueur en $50\\text{ ms}$.\n- Lutteur A : longueur de la fibre 4,0 cm | myofibrilles en parallèle 1 000\n- Lutteur B : longueur de la fibre 6,0 cm | myofibrilles en parallèle 1 500\n1) Calculer le nombre de sarcomères en série dans une myofibrille de chaque fibre.\n2) Calculer le raccourcissement de chaque fibre en $50\\text{ ms}$ et sa vitesse de raccourcissement.\n3) La force développée est proportionnelle au nombre de myofibrilles en parallèle. Comparer la force des deux fibres.\n4) Un lutteur augmente sa force par la musculation. Expliquer ce qui change dans ses fibres.",
+        "corrige_etapes": [
+          "1) A : $N = \\frac{4{,}0 \\times 10^{-2}}{2{,}5 \\times 10^{-6}} = 16\\,000$ sarcomères. B : $N = \\frac{6{,}0 \\times 10^{-2}}{2{,}5 \\times 10^{-6}} = 24\\,000$ sarcomères.",
+          "2) Chaque sarcomère se raccourcit de $0{,}20 \\times 2{,}5 = 0{,}5\\text{ µm}$. A : $16\\,000 \\times 0{,}5 = 8\\,000\\text{ µm} = 8\\text{ mm}$ en $50\\text{ ms}$, soit $0{,}16\\text{ m.s}^{-1}$. B : $24\\,000 \\times 0{,}5 = 12\\,000\\text{ µm} = 12\\text{ mm}$ en $50\\text{ ms}$, soit $0{,}24\\text{ m.s}^{-1}$. La fibre B se raccourcit $1{,}5$ fois plus vite : les raccourcissements des sarcomères placés en série s'additionnent.",
+          "3) $\\frac{F_B}{F_A} = \\frac{1\\,500}{1\\,000} = 1{,}5$ : la fibre B développe une force $1{,}5$ fois plus grande, car ses myofibrilles en parallèle additionnent leurs forces.",
+          "4) Avec l'entraînement en force, les fibres s'épaississent : chaque fibre fabrique davantage de myofibrilles en parallèle (hypertrophie). Le nombre de sarcomères en série par myofibrille ne change pas, donc la force augmente sans que la vitesse de raccourcissement de la fibre soit modifiée."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -167317,6 +167420,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "1) Bande I $=$ longueur du sarcomère $-$ bande A. Repos : $2{,}5 - 1{,}6 = 0{,}9\\text{ }\\mu\\text{m}$. Contraction : $1{,}9 - 1{,}6 = 0{,}3\\text{ }\\mu\\text{m}$.",
           "2) Zone H $=$ longueur du sarcomère $-$ $2 \\times$ filaments fins. Repos : $2{,}5 - 2{,}0 = 0{,}5\\text{ }\\mu\\text{m}$. Contraction : $1{,}9 - 2{,}0 < 0$, la zone H disparaît (les filaments fins se rejoignent et se chevauchent).",
           "3) La bande A reste constante, la bande I et la zone H diminuent : les filaments ne raccourcissent pas, ils glissent les uns sur les autres. Les têtes de myosine se fixent sur l'actine, pivotent, puis se détachent grâce à la fixation d'une nouvelle molécule d'ATP, qu'elles hydrolysent pour recommencer. Pendant un effort intense, l'oxygène manque : la fermentation lactique produit de l'acide lactique, qui s'accumule et contribue à la fatigue et aux crampes."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Application",
+        "titre": "Sources d'énergie d'un coureur : sprint, 800 m et footing sur la Corniche",
+        "enonce": "Un athlète s'entraîne sur la Corniche de Dakar. Il effectue successivement un sprint de $100\\text{ m}$ (environ $10\\text{ s}$), un $800\\text{ m}$ (environ $2\\text{ min}$) et un footing d'une heure.\n1) Pour chaque effort, indiquer la voie principale de régénération de l'ATP (phosphocréatine, fermentation lactique, respiration) et justifier.\n2) Un glucose produit $38\\text{ ATP}$ par respiration et $2\\text{ ATP}$ par fermentation lactique. Calculer le nombre de molécules de glucose nécessaires pour produire $380\\text{ ATP}$ par chaque voie. Conclure.\n3) Pourquoi la fermentation lactique ne peut-elle pas assurer un effort de longue durée ?\n4) Pourquoi la fréquence cardiaque et la ventilation restent-elles élevées après l'arrivée d'un sprint ?",
+        "corrige_etapes": [
+          "1) Sprint de $100\\text{ m}$ : la phosphocréatine ($\\text{PC} + \\text{ADP} \\to \\text{créatine} + \\text{ATP}$), instantanée et puissante, qui suffit pour environ $5$ à $10\\text{ s}$. $800\\text{ m}$ : surtout la fermentation lactique, qui prend le relais (rapide, sans dioxygène), avec une part croissante de la respiration. Footing d'une heure : la respiration cellulaire, lente à démarrer mais capable de durer, avec un apport continu de dioxygène et de nutriments.",
+          "2) Respiration : $\\frac{380}{38} = 10$ glucoses. Fermentation lactique : $\\frac{380}{2} = 190$ glucoses. La fermentation consomme $19$ fois plus de glucose pour la même quantité d'ATP : elle est puissante mais très peu rentable.",
+          "3) Elle consomme beaucoup de glucose et produit de l'acide lactique, qui s'accumule dans le muscle et le sang, acidifie le milieu et provoque fatigue et crampes. Elle ne peut donc durer que quelques dizaines de secondes à quelques minutes.",
+          "4) Après l'effort, le muscle doit se réapprovisionner en dioxygène pour régénérer ses réserves de phosphocréatine et éliminer le lactate (dette en dioxygène) : le cœur et les poumons continuent à travailler plus que la normale pendant quelques minutes."
         ],
         "necessite_schema": false
       }
@@ -168394,6 +168510,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "1) Patient : $\\text{PAM} = 100 + \\frac{160 - 100}{3} = 100 + 20 = 120\\text{ mmHg}$. Personne en bonne santé : $80 + \\frac{120 - 80}{3} \\approx 93\\text{ mmHg}$. La PAM du patient est nettement supérieure.",
           "2) Les barorécepteurs de la crosse aortique et des sinus carotidiens détectent la baisse de pression : la fréquence des influx qu'ils envoient au bulbe rachidien diminue. Le centre cardio-vasculaire augmente alors l'activité sympathique et diminue l'activité parasympathique : le cœur accélère et se contracte plus fortement, et les artérioles se resserrent. La pression remonte. La compression des carotides imite une baisse de pression en aval et déclenche la même réponse.",
           "3) Un excès de sodium retient l'eau dans le sang et augmente le volume sanguin, donc le débit et la pression sur les parois des artères. À long terme, la pression reste élevée, avec un risque d'accident vasculaire cérébral et d'atteinte rénale."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Application",
+        "titre": "Hypertension artérielle : débit cardiaque ou résistance périphérique ? Consultation à Thiès",
+        "enonce": "Dans un dispensaire de Thiès, on mesure les paramètres de deux patients au repos. Valeurs choisies pour l'exercice. On rappelle : pression artérielle moyenne $PAM = PD + \\frac{PS - PD}{3}$ ; débit cardiaque $Q = FC \\times VES$ ; résistance périphérique $R = \\frac{PAM}{Q}$.\n- Patient A : pression 120/80 mmHg | fréquence cardiaque 70 battements par minute | volume d'éjection systolique 70 mL\n- Patient B : pression 160/100 mmHg | fréquence cardiaque 70 battements par minute | volume d'éjection systolique 70 mL\n1) Quel patient est hypertendu ? (seuil usuel : $140/90\\text{ mmHg}$)\n2) Calculer pour chaque patient la pression artérielle moyenne, le débit cardiaque en $\\text{L.min}^{-1}$ et la résistance périphérique en $\\text{mmHg.min.L}^{-1}$.\n3) Comparer les deux résistances et conclure sur la cause probable de l'hypertension du patient B.\n4) Proposer deux conseils d'hygiène de vie.",
+        "corrige_etapes": [
+          "1) Le patient B ($160/100$) est hypertendu ; le patient A ($120/80$) a une pression normale.",
+          "2) A : $PAM = 80 + \\frac{40}{3} \\approx 93{,}3\\text{ mmHg}$ ; $Q = 70 \\times 70 = 4\\,900\\text{ mL.min}^{-1} = 4{,}9\\text{ L.min}^{-1}$ ; $R = \\frac{93{,}3}{4{,}9} \\approx 19{,}0$. B : $PAM = 100 + \\frac{60}{3} = 120\\text{ mmHg}$ ; $Q = 4{,}9\\text{ L.min}^{-1}$ ; $R = \\frac{120}{4{,}9} \\approx 24{,}5$.",
+          "3) Le débit cardiaque est le même, mais la résistance du patient B est environ $\\frac{24{,}5}{19{,}0} \\approx 1{,}29$ fois plus grande, soit $29\\ \\%$ de plus. Son hypertension vient donc d'une augmentation de la résistance périphérique (artères rétrécies ou rigides), non d'un cœur qui pomperait plus.",
+          "4) Réduire le sel (sel ajouté au plat, bouillons en cube) et pratiquer une activité physique régulière ; éviter le tabac et contrôler le poids. Un suivi médical régulier permet d'adapter le traitement."
         ],
         "necessite_schema": false
       }
@@ -169916,6 +170045,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "3) À la rupture du jeûne, l'absorption intestinale du glucose élève la glycémie. Cette hausse stimule les cellules $\\beta$ des îlots de Langerhans, qui sécrètent de l'insuline : l'insulinémie passe de $4$ à $40$ unités. L'insuline, seule hormone hypoglycémiante, favorise l'entrée du glucose dans les cellules (muscles, tissu adipeux) et sa mise en réserve sous forme de glycogène dans le foie et les muscles (glycogénogenèse). La glycémie redescend, l'insulinémie diminue avec elle (rétrocontrôle négatif) et l'équilibre vers $0{,}85\\text{ g.L}^{-1}$ est retrouvé."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Application",
+        "titre": "Glycémie pendant le Ramadan : un sujet sain et un patient diabétique",
+        "enonce": "Pendant le Ramadan, on mesure la glycémie de deux adultes à Dakar : un sujet sain et un patient dont le diabète n'a pas encore été diagnostiqué. Le jeûne dure de l'aube jusqu'au coucher du soleil ; la rupture du jeûne (ndogou) a lieu à $19\\text{ h }30$. Valeurs choisies pour l'exercice, glycémies en $\\text{g.L}^{-1}$.\n- Heure de la mesure : 5 h (avant l'aube) | 14 h | 19 h 30 (avant le repas) | 21 h 30 (2 h après le repas)\n- Sujet sain : 0,90 | 0,80 | 0,72 | 1,05\n- Patient : 1,35 | 1,30 | 1,25 | 2,40\n1) Chez le sujet sain, la glycémie reste supérieure à $0{,}7\\text{ g.L}^{-1}$ après $14$ heures sans manger. Expliquer par quels mécanismes hormonaux.\n2) Expliquer l'évolution de la glycémie du sujet sain après le repas.\n3) Repères usuels de diagnostic : glycémie à jeun $\\geq 1{,}26\\text{ g.L}^{-1}$, ou $\\geq 2{,}00\\text{ g.L}^{-1}$ deux heures après un apport de glucose. Que conclure pour le patient ?\n4) Quelle précaution doit prendre un patient diabétique avant de jeûner ?",
+        "corrige_etapes": [
+          "1) Quand la glycémie baisse, les cellules alpha du pancréas sécrètent du glucagon, qui stimule la dégradation du glycogène du foie (glycogénolyse) puis la fabrication de glucose à partir d'autres molécules (néoglucogenèse). La sécrétion d'insuline est freinée : le glucose est conservé pour le cerveau.",
+          "2) Après le repas, le glucose absorbé fait monter la glycémie ($1{,}05\\text{ g.L}^{-1}$ à $21\\text{ h }30$). Les cellules bêta du pancréas sécrètent de l'insuline, qui fait entrer le glucose dans les muscles et les cellules adipeuses et stimule sa mise en réserve sous forme de glycogène dans le foie ; la glycémie revient vers sa valeur normale.",
+          "3) À jeun, la glycémie du patient est $\\geq 1{,}26\\text{ g.L}^{-1}$ ($1{,}35$ à $5\\text{ h}$), et deux heures après le repas elle atteint $2{,}40\\text{ g.L}^{-1}$ ($\\geq 2{,}00$) : les deux repères sont dépassés, on conclut à un diabète. L'insuline est insuffisante ou inefficace, donc le glucose n'est plus capté correctement.",
+          "4) Demander l'avis de son médecin avant de jeûner : le traitement et les repas doivent être adaptés, car le jeûne expose à l'hypoglycémie (si le patient est sous traitement) et à une hyperglycémie importante après la rupture."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -171424,6 +171566,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "4) Les antirétroviraux bloquent des étapes du cycle viral (par exemple la transcriptase inverse ou l'intégrase) et empêchent la multiplication du virus dans les lymphocytes T4 de la mère. La charge virale devient très faible, voire indétectable : le sang, les sécrétions et le lait qui peuvent contaminer l'enfant contiennent beaucoup moins de virus, d'où une transmission rare."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Application",
+        "titre": "Suivi d'un patient séropositif sous traitement antirétroviral",
+        "enonce": "Dans un centre de traitement ambulatoire de Dakar, on suit un patient séropositif au VIH. Il commence un traitement antirétroviral au mois $0$, puis interrompt son traitement après le mois $6$ faute de moyens de transport. Valeurs choisies pour l'exercice.\n- Mois : 0 | 3 | 6 | 12\n- Lymphocytes T4 (CD4) par mm³ : 150 | 320 | 450 | 260\n- Charge virale (copies/mL) : 200 000 | 400 | moins de 50 | 90 000\n1) Rappeler pourquoi le VIH détruit le système immunitaire. À quelle valeur de CD4 parle-t-on de sida ? Qu'en est-il à $\\text{M}0$ ?\n2) Calculer de combien de fois la charge virale a diminué entre $\\text{M}0$ et $\\text{M}3$.\n3) Interpréter l'évolution des CD4 entre $\\text{M}0$ et $\\text{M}6$.\n4) Expliquer ce qui se passe entre $\\text{M}6$ et $\\text{M}12$. Pourquoi l'interruption du traitement est-elle particulièrement dangereuse ?",
+        "corrige_etapes": [
+          "1) Le VIH infecte et détruit les lymphocytes T4 (CD4), cellules clés qui coordonnent la réponse immunitaire : sans eux, l'organisme ne se défend plus contre les infections opportunistes. On parle de sida en dessous de $200$ CD4 par $\\text{mm}^3$ (ou en présence de maladies opportunistes). À $\\text{M}0$, avec $150$ CD4/mm³, le patient est au stade sida.",
+          "2) $\\frac{200\\,000}{400} = 500$ : la charge virale a été divisée par $500$ en trois mois (environ $2{,}7$ unités sur une échelle logarithmique décimale).",
+          "3) Le traitement bloque la multiplication du virus : les lymphocytes T4 ne sont plus détruits en masse et l'organisme les renouvelle, d'où la remontée de $150$ à $450$ CD4 par $\\text{mm}^3$. La charge virale devient indétectable à $\\text{M}6$.",
+          "4) L'arrêt du traitement permet au virus de se multiplier de nouveau : la charge virale remonte à $90\\,000$ et les CD4 retombent à $260$. Les antirétroviraux bloquent la multiplication mais n'éliminent pas l'ADN viral intégré dans les cellules infectées au repos : le traitement doit donc être poursuivi à vie. Un traitement irrégulier favorise aussi la sélection de virus résistants aux médicaments."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -171903,6 +172058,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "2) Le sérum protège tout de suite pendant les premiers jours, le temps que l'organisme fabrique ses propres anticorps ; le vaccin déclenche la réponse immunitaire qui prend le relais (les deux courbes se croisent vers le jour $18$). L'association couvre donc la période vulnérable. On les injecte en deux points différents pour que les anticorps du sérum ne neutralisent pas l'antigène du vaccin.",
           "3) Le venin agit en quelques minutes ou quelques heures : il faut des anticorps immédiatement disponibles, qui neutralisent les toxines du venin. Un vaccin demanderait plusieurs jours pour déclencher la production d'anticorps, ce qui est trop tard.",
           "4) Après la première injection, la réponse est faible et brève. Les rappels réactivent les lymphocytes mémoire : la réponse secondaire est plus rapide, plus intense et plus durable. Les rappels entretiennent donc une protection à long terme."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Application",
+        "titre": "Morsure de vipère : sérothérapie ou vaccination ?",
+        "enonce": "Un agriculteur de la région de Kédougou est mordu à la cheville par une vipère. À l'hôpital, on lui injecte un sérum antivenimeux, riche en anticorps prélevés chez un animal immunisé (souvent un cheval). On suit dans son sang le taux d'anticorps antivenimeux. Valeurs choisies pour l'exercice, en unités arbitraires.\n- Jour : 0 | 7 | 14 | 21 | 28\n- Taux d'anticorps : 100 | 50 | 25 | 12,5 | 6,25\n1) De quel type d'immunité bénéficie ce patient ? Justifier par l'allure du tableau.\n2) Déterminer la demi-vie des anticorps injectés, puis le taux au $35^{\\text{e}}$ jour.\n3) Pourquoi ne pas utiliser un vaccin pour traiter une morsure de vipère ?\n4) Quel risque présente l'injection d'un sérum d'origine animale ?",
+        "corrige_etapes": [
+          "1) Immunité passive acquise par sérothérapie : le patient reçoit des anticorps tout faits, actifs immédiatement, mais son organisme ne les fabrique pas et ne garde pas de mémoire immunitaire. Le taux diminue de moitié à intervalles réguliers : sans production, il s'épuise.",
+          "2) Le taux est divisé par $2$ tous les $7$ jours : la demi-vie est de $7$ jours. Au $35^{\\text{e}}$ jour, on aura $\\frac{100}{2^5} = \\frac{100}{32} \\approx 3{,}1$ unités.",
+          "3) Un vaccin déclenche une réponse immunitaire primaire qui met plusieurs jours à produire des anticorps, alors que le venin agit en quelques heures : seul un apport immédiat d'anticorps neutralise le venin à temps. La vaccination est préventive, la sérothérapie est curative.",
+          "4) Les protéines de l'animal sont étrangères pour le patient : elles peuvent provoquer une réaction allergique (choc anaphylactique), d'où la surveillance médicale pendant et après l'injection."
         ],
         "necessite_schema": false
       }
@@ -172956,6 +173124,14 @@ export const GENERATED_CHAPTERS_RAW = [
         "enonce": "Madame D., 32 ans, présente une obstruction bilatérale des trompes de Fallope diagnostiquée par hystérosalpingographie. Son cycle ovarien et le spermogramme de son mari sont normaux.\n1. Expliquez pourquoi une grossesse naturelle est impossible chez ce couple.\n2. Expliquez pourquoi une simple insémination artificielle serait inefficace.\n3. Présentez dans l’ordre les grandes étapes de la FIVETE qui permettront de contourner cet obstacle.",
         "corrige": "1. Les trompes étant obstruées des deux côtés, l’ovocyte II expulsé par l’ovaire et les spermatozoïdes venus de l’utérus **ne peuvent pas se rencontrer** dans l’ampoule tubaire.\n2. L’insémination artificielle dépose les spermatozoïdes dans l’utérus, mais ils restent bloqués avant les trompes bouchées : la rencontre des gamètes demeure impossible.\n3. La **FIVETE** contourne totalement les trompes : (1) stimulation ovarienne hormonale ; (2) ponction des ovocytes directement dans les ovaires ; (3) recueil et capacitation du sperme ; (4) fécondation in vitro en laboratoire puis culture embryonnaire 2 à 5 jours ; (5) transfert de l’embryon directement dans la cavité utérine pour la nidation.",
         "necessite_schema": true
+      },
+      {
+        "numero": 7,
+        "niveau": "Application",
+        "titre": "Fenêtre de fécondation d'un couple de Saint-Louis et risque de polyspermie",
+        "enonce": "Un couple de Saint-Louis souhaite concevoir un enfant. La femme a des cycles réguliers de $28$ jours (le jour $1$ est le premier jour des règles) et l'ovulation a lieu le $14^{\\text{e}}$ jour. On admet que l'ovocyte reste fécondable environ $24\\text{ h}$ après l'ovulation et que les spermatozoïdes gardent leur pouvoir fécondant jusqu'à $3$ jours dans les voies génitales féminines.\n1) Déterminer la période du cycle pendant laquelle un rapport sexuel peut aboutir à une fécondation.\n2) Où a lieu la fécondation ?\n3) Lors d'une anomalie, deux spermatozoïdes pénètrent dans un même ovocyte (polyspermie). Calculer le nombre de chromosomes du zygote obtenu et dire si l'embryon est viable. Quels mécanismes empêchent normalement la polyspermie ?",
+        "corrige": "1) Un spermatozoïde déposé jusqu'à $3$ jours avant l'ovulation peut encore féconder : début de la période au jour $14 - 3 = 11$. L'ovocyte reste fécondable jusqu'à $24\\text{ h}$ après l'ovulation : fin de la période au jour $15$. Un rapport entre les jours $11$ et $15$ peut donc aboutir à une fécondation.\n2) La fécondation a lieu dans le tiers supérieur de la trompe (ampoule), d'où l'œuf migre ensuite vers l'utérus pour s'y implanter.\n3) Chaque spermatozoïde apporte $23$ chromosomes et l'ovocyte $23$ : $23 + 23 + 23 = 69$ chromosomes, soit un zygote triploïde ($3n$). Cet embryon n'est pas viable. Normalement, la polyspermie est empêchée par la réaction corticale : après l'entrée du premier spermatozoïde, l'ovocyte libère le contenu de ses granules corticaux qui modifie la zone pellucide et la rend infranchissable, et la membrane de l'ovocyte se modifie aussi.",
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -174906,6 +175082,14 @@ export const GENERATED_CHAPTERS_RAW = [
         "enonce": "Une jeune femme de $24$ ans consulte la sage-femme d'un centre de santé de Pikine pour choisir un moyen de contraception. La sage-femme lui présente : le préservatif masculin, le dispositif intra-utérin (DIU) au cuivre, la méthode des jours fixes avec le collier du cycle, la pilule combinée et l'implant sous-cutané, qui libère en continu un progestatif seul pendant trois ans.\n1) Classer ces cinq méthodes (mécanique, hormonale, naturelle, etc.).\n2) Expliquer comment un progestatif seul empêche la grossesse.\n3) Elle a un seul partenaire, mais celui-ci a déjà eu des infections sexuellement transmissibles. Quelle méthode devrait-elle utiliser en complément de l'implant ? Pourquoi ?\n4) Après le retrait de l'implant, la fertilité revient en quelques semaines. Pourquoi ?",
         "corrige": "1) Préservatif masculin : méthode mécanique (barrière). DIU au cuivre : méthode mécanique (le cuivre rend aussi l'utérus hostile aux spermatozoïdes). Collier du cycle (jours fixes) : méthode naturelle fondée sur l'abstinence aux jours féconds. Pilule combinée : méthode hormonale (œstrogène et progestatif). Implant : méthode hormonale (progestatif seul).\n2) Le progestatif agit à plusieurs niveaux : il rend la glaire cervicale épaisse et peu perméable, ce qui bloque les spermatozoïdes ; il maintient l'endomètre mince, impropre à la nidation ; à dose suffisante il exerce un rétrocontrôle négatif sur le complexe hypothalamo-hypophysaire, ce qui diminue la sécrétion de LH et empêche le pic ovulatoire.\n3) Le préservatif : c'est la seule méthode de cette liste qui protège contre les infections sexuellement transmissibles (dont le VIH), alors que l'implant ne protège que contre la grossesse. L'association des deux assure la double protection.\n4) Le progestatif est libéré en continu par l'implant et son effet cesse dès qu'il est retiré et que l'hormone est éliminée. Les rétrocontrôles sur l'axe hypothalamo-hypophyso-ovarien disparaissent, les cycles ovariens reprennent et l'ovulation redevient possible.",
         "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "niveau": "Application",
+        "titre": "Conseil contraceptif dans un poste de santé du Saloum",
+        "enonce": "Une sage-femme d'un poste de santé du Saloum informe des femmes sur quatre méthodes contraceptives. Valeurs approximatives choisies pour l'exercice.\n- Méthode : pilule combinée | préservatif masculin | injectable trimestriel | implant\n- Grossesses pour 100 utilisatrices en un an (usage courant) : 9 | 18 | 6 | 0,1\n- Geste à accomplir : chaque jour | à chaque rapport | une injection tous les 3 mois | aucun pendant plusieurs années\n1) Calculer le nombre de grossesses attendues en un an pour $2\\,000$ utilisatrices de chaque méthode.\n2) Expliquer pourquoi l'écart d'efficacité entre les méthodes dépend du geste à accomplir.\n3) L'injectable et l'implant libèrent un progestatif. Expliquer leur mécanisme d'action.\n4) Une jeune femme veut aussi se protéger des infections sexuellement transmissibles. Quelle méthode lui conseiller et pourquoi ?",
+        "corrige": "1) Pilule : $2\\,000 \\times 0{,}09 = 180$ grossesses. Préservatif : $2\\,000 \\times 0{,}18 = 360$. Injectable : $2\\,000 \\times 0{,}06 = 120$. Implant : $2\\,000 \\times 0{,}001 = 2$.\n2) Les méthodes qui demandent un geste répété (prise quotidienne, utilisation à chaque rapport) sont exposées aux oublis et aux erreurs, ce qui augmente les échecs en usage courant. L'injection trimestrielle et surtout l'implant ne dépendent presque plus de l'utilisatrice : leur efficacité en usage courant est proche de leur efficacité théorique.\n3) Le progestatif exerce une rétroaction négative sur l'hypothalamus et l'hypophyse : la sécrétion de FSH et de LH diminue, il n'y a plus de pic de LH, donc pas d'ovulation. Il épaissit aussi la glaire cervicale, ce qui gêne le passage des spermatozoïdes.\n4) Le préservatif : c'est la seule des quatre méthodes qui forme une barrière physique contre les agents infectieux. Les méthodes hormonales empêchent l'ovulation mais ne protègent pas contre les infections, d'où l'intérêt de les associer au préservatif en cas de risque.",
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -175404,6 +175588,14 @@ export const GENERATED_CHAPTERS_RAW = [
         "titre": "Type BAC S2 — Conditions de germination d’une graine de mil",
         "enonce": "On place des graines de mil dans 4 tubes : Tube 1 (coton humide, 28 °C, air) → germination 95 % ; Tube 2 (coton sec, 28 °C, air) → 0 % ; Tube 3 (coton humide, 4 °C, air) → 0 % ; Tube 4 (coton humide, 28 °C, sous vide d’air) → 0 %.\nDéduisez de ces résultats les trois facteurs externes indispensables à la germination et expliquez le rôle de chacun.",
         "corrige": "Les trois facteurs externes indispensables sont : (1) **l’eau** (Tubes 1 vs 2) pour réhydrater l’embryon et activer les enzymes digestives des réserves ; (2) **une température optimale** (Tubes 1 vs 3) permettant l’activité enzymatique ; (3) **le dioxygène de l’air** (Tubes 1 vs 4) nécessaire à la respiration cellulaire qui fournit l’ATP à la croissance de la plantule.",
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "niveau": "Application",
+        "titre": "De la fleur du manguier à la mangue de Casamance",
+        "enonce": "Dans un verger de Casamance, un arboriculteur étudie la formation de la mangue. Le manguier possède $2n = 40$ chromosomes (valeur donnée pour l'exercice). La mangue est formée d'une peau, d'une chair, d'un noyau dur et, à l'intérieur de celui-ci, d'une graine.\n1) Indiquer l'origine, dans la fleur, de chaque partie : peau, chair, noyau dur, graine.\n2) Donner le nombre de chromosomes d'une cellule de la chair, d'un grain de pollen, de l'oosphère et d'une cellule de l'embryon.\n3) Un paysan sème un noyau de mangue de la variété Kent (une variété qui forme un seul embryon par graine). L'arbre obtenu donnera-t-il des mangues identiques à celles de l'arbre mère ? Pourquoi les arboriculteurs greffent-ils leurs arbres ?",
+        "corrige": "1) Le fruit provient de l'ovaire, dont la paroi donne la peau, la chair et le noyau dur (péricarpe). La graine provient de l'ovule : ses téguments donnent l'enveloppe de la graine, et le zygote issu de la fécondation donne l'embryon.\n2) Chair : cellule issue de la paroi de l'ovaire, donc $2n = 40$. Grain de pollen : cellule haploïde, donc $n = 20$ (gamète mâle $n = 20$). Oosphère : $n = 20$. Cellule de l'embryon : issue du zygote par mitoses, $2n = 40$.\n3) Non, pas nécessairement. La graine est le résultat d'une reproduction sexuée : la méiose et la fécondation (avec un pollen provenant parfois d'un autre arbre) brassent les gènes, donc l'arbre obtenu a une combinaison génétique nouvelle. La greffe est une multiplication végétative : elle ne fait intervenir que des mitoses et reproduit un clone de l'arbre choisi, avec les mêmes qualités de fruit.",
         "necessite_schema": false
       }
     ],
@@ -176316,6 +176508,14 @@ export const GENERATED_CHAPTERS_RAW = [
         "enonce": "Dans une famille de Fatick, les parents $I_1$ et $I_2$, d'aspect normal, ont trois enfants : $II_1$, une fille albinos (peau et cheveux dépigmentés, très sensible au soleil), $II_2$, un garçon d'aspect normal, et $II_3$, une fille d'aspect normale. L'albinisme étudié est dû à un allèle $a$ ; l'allèle normal est $A$.\n1) Montrer que l'allèle de l'albinisme est récessif, puis qu'il est porté par un autosome et non par le chromosome $X$.\n2) Donner les génotypes de $I_1$, $I_2$ et $II_1$.\n3) Quelle est la probabilité que $II_2$ soit hétérozygote ?\n4) $II_2$ épouse une femme d'aspect normal d'une famille sans aucun cas d'albinisme (supposée de génotype $A//A$). Quelle est la probabilité que leur premier enfant soit albinos ? soit porteur sain ? Que devient la probabilité d'avoir un enfant albinos s'il épouse sa cousine, dont on suppose qu'elle a elle aussi la probabilité $\\frac{2}{3}$ d'être hétérozygote ?\n5) Quels conseils de protection donner à $II_1$ pour vivre au soleil du Sénégal ?",
         "corrige": "1) Deux parents d'aspect normal ont une fille albinos : le caractère albinos était donc masqué chez les parents et réapparaît chez l'enfant, l'allèle $a$ est récessif. Si l'allèle était porté par $X$, la fille albinos ($X_a//X_a$) aurait reçu un $X_a$ de son père, qui serait lui-même albinos ; or le père est normal. L'allèle est donc porté par un autosome.\n2) $II_1$ est $a//a$. Elle a reçu un allèle $a$ de chacun de ses parents, qui sont normaux : $I_1$ et $I_2$ sont hétérozygotes $A//a$.\n3) Le croisement $A//a \\times A//a$ donne $\\frac{1}{4}$ $A//A$, $\\frac{2}{4}$ $A//a$, $\\frac{1}{4}$ $a//a$. $II_2$ est d'aspect normal, donc non $a//a$ : parmi les $\\frac{3}{4}$ possibles, $\\frac{2}{4}$ sont hétérozygotes. La probabilité est $\\frac{2/4}{3/4} = \\frac{2}{3}$.\n4) Avec une épouse $A//A$, aucun enfant ne peut être albinos : probabilité $0$. La probabilité qu'un enfant soit porteur sain est $\\frac{2}{3} \\times \\frac{1}{2} = \\frac{1}{3}$. Avec sa cousine, de probabilité $\\frac{2}{3}$ d'être hétérozygote : $p = \\frac{2}{3} \\times \\frac{2}{3} \\times \\frac{1}{4} = \\frac{1}{9} \\approx 11\\ \\%$. Le risque devient notable : l'union entre apparentés augmente la probabilité que deux porteurs d'un même allèle récessif se rencontrent.\n5) L'absence de mélanine ne protège pas des rayons ultraviolets : il faut porter des vêtements couvrants et un chapeau à large bord, utiliser une crème solaire à indice élevé, éviter le plein soleil aux heures chaudes, porter des lunettes de soleil (la vue est aussi fragile) et faire surveiller régulièrement la peau par un médecin.",
         "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "niveau": "Application",
+        "titre": "Arbre généalogique d'un déficit en G6PD (favisme)",
+        "enonce": "Le déficit en G6PD (favisme) est une anomalie héréditaire fréquente en Afrique : les hématies des personnes atteintes se détruisent après la consommation de fèves ou de certains médicaments, dont certains antipaludiques. On étudie une famille de Touba.\n- I1 (homme sain) et I2 (femme saine) ont trois enfants : II1 (garçon atteint), II2 (fille saine) et II3 (garçon sain).\n- II2 épouse II4 (homme sain) ; ils ont deux enfants : III1 (garçon atteint) et III2 (fille saine).\n1) Montrer que l'allèle responsable est récessif.\n2) L'hypothèse d'une localisation du gène sur le chromosome $X$ est-elle compatible avec l'arbre ? Que peut-on dire d'une transmission autosomique récessive ?\n3) Dans l'hypothèse d'une transmission récessive liée à $X$, donner (avec les allèles $X^N$ et $X^d$) le génotype de I1, I2, II1, II2, II4 et III1.\n4) II2 et II4 attendent un troisième enfant. Calculer la probabilité qu'il soit un garçon atteint, puis une fille atteinte.",
+        "corrige": "1) Les parents I1 et I2 sont sains et ont un garçon atteint (II1) : l'allèle de la maladie était masqué chez eux, il est donc récessif. De même pour II2 et II4, sains, qui ont un garçon atteint (III1).\n2) Seuls des garçons sont atteints, ce qui évoque une transmission récessive liée à $X$. Elle est compatible avec l'arbre : III1 reçoit son $X^d$ de sa mère II2 (son père lui a transmis $Y$). Une transmission autosomique récessive reste théoriquement possible, mais elle exigerait que II4 soit hétérozygote, ce qui est peu probable pour un allèle qui n'est pas très rare dans la population. On retient donc l'hypothèse liée à $X$.\n3) I1 : $X^N Y$. I2 : $X^N X^d$ (conductrice, puisque son fils II1 est $X^d Y$). II1 : $X^d Y$. II2 : $X^N X^d$ (conductrice, puisque son fils III1 est atteint et que son mari II4 est sain). II4 : $X^N Y$. III1 : $X^d Y$.\n4) Le couple est $X^N X^d \\times X^N Y$. Probabilité d'un garçon : $\\frac{1}{2}$ ; un garçon est atteint avec la probabilité $\\frac{1}{2}$ : $\\frac{1}{2} \\times \\frac{1}{2} = \\frac{1}{4}$. Une fille ne peut pas être atteinte, car son père lui transmet un $X^N$ : probabilité $0$ ; la moitié des filles sont conductrices.",
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -176770,6 +176970,14 @@ export const GENERATED_CHAPTERS_RAW = [
         "titre": "Le vaccin recombinant contre l'hépatite B",
         "enonce": "L'hépatite B, causée par un virus (VHB), est fréquente en Afrique de l'Ouest et peut évoluer en hépatite chronique, en cirrhose et en cancer du foie. Au Sénégal, la vaccination des nourrissons contre l'hépatite B est inscrite dans le calendrier vaccinal. Ce vaccin est dit recombinant : il est fabriqué par une levure dans laquelle on a introduit le gène de l'antigène de surface du virus (antigène HBs).\n1) Décrire, dans l'ordre, les étapes de fabrication de ce vaccin en citant les outils du génie génétique utilisés.\n2) Pourquoi ce vaccin ne peut-il pas donner l'hépatite B ?\n3) Quel avantage présente cette méthode sur la production d'un vaccin à partir de virus prélevés chez des malades ?\n4) Comment la vaccination protège-t-elle le nourrisson lors d'un contact ultérieur avec le virus ?",
         "corrige": "1) a) On isole le gène codant l'antigène HBs à partir du génome du virus. b) On coupe ce gène et un plasmide vecteur avec la même enzyme de restriction, ce qui crée des extrémités cohésives complémentaires. c) On les réunit avec l'ADN ligase pour obtenir un plasmide recombinant. d) On introduit ce plasmide dans des cellules de levure (transformation) et on sélectionne celles qui l'ont reçu, grâce à un gène marqueur. e) On cultive la levure en cuve : elle fabrique l'antigène HBs, qu'on purifie pour en faire le vaccin.\n2) Le vaccin ne contient qu'une protéine du virus, l'antigène HBs, et pas le génome viral ni le virus entier. Il ne peut donc ni se multiplier ni infecter les cellules du foie : il est incapable de provoquer la maladie, mais l'antigène suffit à déclencher une réponse immunitaire.\n3) La production est possible en grande quantité, à un coût plus faible, sans manipuler de virus dangereux ni dépendre de prélèvements de sang de malades. Elle élimine le risque de contamination par d'autres agents infectieux et garantit un produit constant et standardisé.\n4) L'antigène HBs active des lymphocytes B et T qui produisent des anticorps anti-HBs et des cellules mémoire. Lors d'un contact ultérieur avec le virus, la réponse secondaire est rapide et intense : les anticorps neutralisent le virus avant qu'il infecte le foie.",
+        "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "niveau": "Application",
+        "titre": "Dépister la drépanocytose par PCR et enzyme de restriction",
+        "enonce": "Dans un laboratoire de Dakar, on recherche la mutation responsable de la drépanocytose chez une famille. On amplifie par PCR un fragment de $300$ paires de bases (pb) du gène de la globine, puis on le coupe avec une enzyme de restriction (enzyme fictive, choisie pour l'exercice) et on sépare les fragments par électrophorèse. L'allèle normal A est coupé par l'enzyme en deux fragments de $180\\text{ pb}$ et $120\\text{ pb}$ ; la mutation de l'allèle S détruit le site de coupure : le fragment de $300\\text{ pb}$ n'est pas coupé.\nRésultats sur gel :\n- Mère : bandes à 300, 180 et 120 pb\n- Père : bandes à 300, 180 et 120 pb\n- Enfant 1 : bandes à 180 et 120 pb seulement\n- Enfant 2 : bande à 300 pb seulement\n1) Expliquer le rôle de la PCR, de l'enzyme de restriction et de l'électrophorèse.\n2) Donner le génotype de chacune des quatre personnes.\n3) Quelle est la probabilité qu'un troisième enfant soit atteint de drépanocytose ($SS$) ? Qu'il soit porteur sain ($AS$) ?\n4) Quel est l'intérêt de ce test pour la famille ?",
+        "corrige": "1) La PCR copie en grand nombre le fragment du gène, afin d'avoir assez d'ADN à analyser. L'enzyme de restriction coupe l'ADN à un site précis : elle coupe l'allèle A mais pas l'allèle S. L'électrophorèse sépare les fragments selon leur taille : l'ADN, chargé négativement, migre vers le pôle positif, les petits fragments allant plus loin que les grands.\n2) Mère et père : toutes les bandes sont présentes, donc un allèle A (coupé en $180 + 120$) et un allèle S (non coupé, $300$) : génotype $AS$ pour chacun. Enfant 1 : seulement $180$ et $120$ pb : $AA$. Enfant 2 : seulement $300$ pb : $SS$, il est atteint de drépanocytose.\n3) Le croisement $AS \\times AS$ donne $\\frac{1}{4}\\ AA$, $\\frac{1}{2}\\ AS$, $\\frac{1}{4}\\ SS$. Probabilité d'un enfant atteint : $\\frac{1}{4}$ ; d'un porteur sain : $\\frac{1}{2}$.\n4) Il permet de confirmer le diagnostic, d'identifier les porteurs sains et de proposer un conseil génétique aux parents avant une nouvelle grossesse, ainsi qu'une prise en charge précoce de l'enfant atteint.",
         "necessite_schema": false
       }
     ],

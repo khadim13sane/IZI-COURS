@@ -254,6 +254,19 @@
         "4) Le cortex cérébral est plastique : les neurones voisins de la zone lésée et ceux de l'hémisphère sain peuvent établir de nouvelles connexions (synapses) et prendre en charge une partie de la commande de la main. Les exercices répétés de rééducation stimulent cette réorganisation, ce qui explique la récupération partielle."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Application",
+      "titre": "Paralysie du côté droit : accident vasculaire cérébral ou tumeur de la moelle cervicale",
+      "enonce": "Deux patients sont examinés dans un hôpital de Dakar.\n- Patient A, 62 ans, hypertendu : paralysie brutale du bras et de la jambe du côté droit. Le scanner montre une zone détruite dans l'aire motrice de l'hémisphère gauche.\n- Patient B, 45 ans : paralysie progressive du bras et de la jambe du côté droit. L'IRM montre une tumeur qui comprime la moitié droite de la moelle épinière cervicale, au-dessous du bulbe rachidien.\n1) Expliquer pourquoi le patient A est paralysé du côté opposé à sa lésion.\n2) Expliquer pourquoi le patient B est paralysé du même côté que sa lésion.\n3) Que prouve la comparaison des deux cas sur le trajet de la voie pyramidale ?\n4) Expliquer pourquoi l'hypertension artérielle est un facteur de risque d'accident vasculaire cérébral et comment une artère obstruée détruit des neurones.",
+      "corrige_etapes": [
+        "1) Les axones de la voie pyramidale partent de l'aire motrice gauche et se croisent au niveau du bulbe (décussation) : l'hémisphère gauche commande les muscles du côté droit. Détruire l'aire motrice gauche paralyse donc le côté droit.",
+        "2) La tumeur siège sous la décussation, où les fibres sont déjà croisées : la moitié droite de la moelle contient les fibres qui commandent les muscles du côté droit. La compression de cette moitié paralyse donc le côté droit, c'est-à-dire le même côté que la lésion.",
+        "3) La voie pyramidale se croise au niveau du bulbe : une lésion située en amont du croisement (cortex) donne une paralysie du côté opposé, une lésion située en aval (moelle) donne une paralysie du même côté.",
+        "4) Une pression artérielle élevée fragilise les artères du cerveau : elles peuvent se rompre (hémorragie) ou s'obstruer (caillot). Les neurones situés en aval ne reçoivent plus le dioxygène ni le glucose nécessaires à leur fonctionnement et meurent en quelques minutes ou quelques heures : d'où l'urgence de la prise en charge."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

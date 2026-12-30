@@ -357,6 +357,19 @@
         "3) L'entraînement augmente la synthèse de protéines contractiles (actine et myosine) : chaque fibre contient plus de myofibrilles et devient plus grosse. Le muscle gagne ainsi en volume et en force."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Application",
+      "titre": "Deux lutteurs, deux fibres musculaires : sarcomères en série et myofibrilles en parallèle",
+      "enonce": "Un entraîneur de lutte de Dakar compare une fibre du quadriceps de deux lutteurs. Valeurs choisies pour l'exercice. Au repos, un sarcomère mesure $2{,}5\\text{ µm}$ ; lors de la contraction, chaque sarcomère se raccourcit de $20\\ \\%$ de sa longueur en $50\\text{ ms}$.\n- Lutteur A : longueur de la fibre 4,0 cm | myofibrilles en parallèle 1 000\n- Lutteur B : longueur de la fibre 6,0 cm | myofibrilles en parallèle 1 500\n1) Calculer le nombre de sarcomères en série dans une myofibrille de chaque fibre.\n2) Calculer le raccourcissement de chaque fibre en $50\\text{ ms}$ et sa vitesse de raccourcissement.\n3) La force développée est proportionnelle au nombre de myofibrilles en parallèle. Comparer la force des deux fibres.\n4) Un lutteur augmente sa force par la musculation. Expliquer ce qui change dans ses fibres.",
+      "corrige_etapes": [
+        "1) A : $N = \\frac{4{,}0 \\times 10^{-2}}{2{,}5 \\times 10^{-6}} = 16\\,000$ sarcomères. B : $N = \\frac{6{,}0 \\times 10^{-2}}{2{,}5 \\times 10^{-6}} = 24\\,000$ sarcomères.",
+        "2) Chaque sarcomère se raccourcit de $0{,}20 \\times 2{,}5 = 0{,}5\\text{ µm}$. A : $16\\,000 \\times 0{,}5 = 8\\,000\\text{ µm} = 8\\text{ mm}$ en $50\\text{ ms}$, soit $0{,}16\\text{ m.s}^{-1}$. B : $24\\,000 \\times 0{,}5 = 12\\,000\\text{ µm} = 12\\text{ mm}$ en $50\\text{ ms}$, soit $0{,}24\\text{ m.s}^{-1}$. La fibre B se raccourcit $1{,}5$ fois plus vite : les raccourcissements des sarcomères placés en série s'additionnent.",
+        "3) $\\frac{F_B}{F_A} = \\frac{1\\,500}{1\\,000} = 1{,}5$ : la fibre B développe une force $1{,}5$ fois plus grande, car ses myofibrilles en parallèle additionnent leurs forces.",
+        "4) Avec l'entraînement en force, les fibres s'épaississent : chaque fibre fabrique davantage de myofibrilles en parallèle (hypertrophie). Le nombre de sarcomères en série par myofibrille ne change pas, donc la force augmente sans que la vitesse de raccourcissement de la fibre soit modifiée."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

@@ -247,6 +247,19 @@
         "3) La destruction de la myéline ralentit ou bloque l'influx sensitif : les messages de douleur et de chaleur n'arrivent plus, ou trop tard, au cerveau. Le malade ne se protège plus (retrait de la main) et s'expose aux brûlures et plaies non remarquées, qui s'infectent."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Application",
+      "titre": "Paralysie d'un enfant non vacciné : poliomyélite et neurone moteur",
+      "enonce": "Dans un district sanitaire du Sénégal, un enfant de 3 ans non vacciné présente une paralysie flasque de la jambe gauche, sans perte de sensibilité. Le virus de la poliomyélite détruit les corps cellulaires des neurones moteurs de la corne ventrale de la moelle épinière. L'examen révèle la dégénérescence des fibres du nerf de la jambe et une fonte du muscle correspondant.\n1) Indiquer où se trouvent les corps cellulaires des neurones moteurs et ceux des neurones sensitifs. Expliquer pourquoi la sensibilité est conservée.\n2) Expliquer la dégénérescence des fibres du nerf et la fonte du muscle.\n3) Un autre enfant a le nerf sciatique sectionné par un éclat de verre, à $18\\text{ cm}$ du muscle atteint ; ses corps cellulaires sont intacts. Les fibres repoussent à environ $1\\text{ mm}$ par jour (valeur admise pour l'exercice). Calculer le temps nécessaire pour que le muscle soit de nouveau relié au nerf. Pourquoi l'enfant atteint de poliomyélite ne bénéficie-t-il pas d'une telle repousse ?\n4) Proposer une mesure de prévention de la poliomyélite.",
+      "corrige_etapes": [
+        "1) Les corps cellulaires des neurones moteurs sont dans la corne ventrale (antérieure) de la moelle ; ceux des neurones sensitifs sont dans les ganglions rachidiens, sur la racine dorsale. Le virus détruit seulement les premiers : les neurones sensitifs sont épargnés, donc la sensibilité est conservée.",
+        "2) Le corps cellulaire est le centre trophique du neurone : il fabrique les molécules nécessaires à l'axone. Détruit, il n'alimente plus l'axone, qui dégénère. Le muscle, privé de toute commande nerveuse, ne se contracte plus et s'atrophie : c'est la paralysie flasque avec fonte musculaire.",
+        "3) $18\\text{ cm} = 180\\text{ mm}$, donc $t = \\frac{180}{1} = 180$ jours, soit environ $6$ mois. Chez l'enfant atteint de poliomyélite, les corps cellulaires sont détruits : aucune fibre ne peut repousser, car la source de la repousse a disparu ; les neurones du système nerveux central ne se remplacent pas.",
+        "4) La vaccination contre la poliomyélite, assurée par le programme élargi de vaccination (PEV), complétée par la surveillance des paralysies flasques chez l'enfant."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

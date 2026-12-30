@@ -274,6 +274,19 @@
         "4) Après la première injection, la réponse est faible et brève. Les rappels réactivent les lymphocytes mémoire : la réponse secondaire est plus rapide, plus intense et plus durable. Les rappels entretiennent donc une protection à long terme."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Application",
+      "titre": "Morsure de vipère : sérothérapie ou vaccination ?",
+      "enonce": "Un agriculteur de la région de Kédougou est mordu à la cheville par une vipère. À l'hôpital, on lui injecte un sérum antivenimeux, riche en anticorps prélevés chez un animal immunisé (souvent un cheval). On suit dans son sang le taux d'anticorps antivenimeux. Valeurs choisies pour l'exercice, en unités arbitraires.\n- Jour : 0 | 7 | 14 | 21 | 28\n- Taux d'anticorps : 100 | 50 | 25 | 12,5 | 6,25\n1) De quel type d'immunité bénéficie ce patient ? Justifier par l'allure du tableau.\n2) Déterminer la demi-vie des anticorps injectés, puis le taux au $35^{\\text{e}}$ jour.\n3) Pourquoi ne pas utiliser un vaccin pour traiter une morsure de vipère ?\n4) Quel risque présente l'injection d'un sérum d'origine animale ?",
+      "corrige_etapes": [
+        "1) Immunité passive acquise par sérothérapie : le patient reçoit des anticorps tout faits, actifs immédiatement, mais son organisme ne les fabrique pas et ne garde pas de mémoire immunitaire. Le taux diminue de moitié à intervalles réguliers : sans production, il s'épuise.",
+        "2) Le taux est divisé par $2$ tous les $7$ jours : la demi-vie est de $7$ jours. Au $35^{\\text{e}}$ jour, on aura $\\frac{100}{2^5} = \\frac{100}{32} \\approx 3{,}1$ unités.",
+        "3) Un vaccin déclenche une réponse immunitaire primaire qui met plusieurs jours à produire des anticorps, alors que le venin agit en quelques heures : seul un apport immédiat d'anticorps neutralise le venin à temps. La vaccination est préventive, la sérothérapie est curative.",
+        "4) Les protéines de l'animal sont étrangères pour le patient : elles peuvent provoquer une réaction allergique (choc anaphylactique), d'où la surveillance médicale pendant et après l'injection."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
