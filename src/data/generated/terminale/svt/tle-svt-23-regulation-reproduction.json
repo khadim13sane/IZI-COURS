@@ -321,6 +321,14 @@
         "3) L'ovulation est déclenchée par le pic de LH (hormone lutéinisante), qui suit le pic d'œstrogènes. Pendant la phase lutéale, le corps jaune sécrète surtout de la progestérone (et des œstrogènes), qui prépare et maintient la muqueuse utérine."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "niveau": "Application",
+      "titre": "Ovulation et durée du cycle chez quatre jeunes femmes",
+      "enonce": "Dans une classe de lycée de Ziguinchor, un exposé sur le cycle menstruel compare quatre jeunes femmes dont la durée du cycle (du premier jour des règles au jour précédant les règles suivantes) est de $26$, $28$, $32$ et $35$ jours. On admet que la phase qui suit l'ovulation (phase lutéale) dure environ $14$ jours dans tous les cas, et que l'ovulation survient environ $1$ jour après le pic de LH.\n1) Pour chaque durée de cycle, calculer le jour de l'ovulation (le premier jour des règles étant le jour $1$) et le jour du pic de LH.\n2) Expliquer pourquoi la méthode « ovulation au jour $14$ » n'est valable que pour un cycle de $28$ jours.\n3) Décrire le rôle des hormones hypophysaires LH et FSH, puis celui des hormones ovariennes dans la régulation du cycle.\n4) Pourquoi la progestérone est-elle indispensable si une grossesse débute ?",
+      "corrige": "1) Jour de l'ovulation = durée du cycle $- 14$ ; pic de LH environ $1$ jour avant. Cycle de $26$ jours : ovulation au jour $12$, pic de LH au jour $11$. Cycle de $28$ jours : ovulation au jour $14$, pic de LH au jour $13$. Cycle de $32$ jours : ovulation au jour $18$, pic de LH au jour $17$. Cycle de $35$ jours : ovulation au jour $21$, pic de LH au jour $20$.\n2) C'est la phase folliculaire (avant l'ovulation) qui varie d'une femme à l'autre ; la phase lutéale est à peu près constante ($14$ jours). L'ovulation n'est au jour $14$ que si le cycle dure $28$ jours : pour les autres cycles elle est avancée ou retardée.\n3) La FSH stimule la croissance des follicules ; les follicules sécrètent des œstrogènes. Quand les œstrogènes atteignent un taux élevé pendant quelques jours, ils déclenchent par rétroaction positive la décharge de LH (pic de LH), qui provoque l'ovulation. Le follicule rompu devient le corps jaune, qui sécrète progestérone et œstrogènes ; ces hormones freinent (rétroaction négative) la libération de FSH et de LH.\n4) La progestérone prépare et maintient l'endomètre (la muqueuse de l'utérus) pour la nidation et inhibe les contractions de l'utérus ; sans grossesse, le corps jaune régresse et la chute des hormones provoque les règles. En cas de grossesse, la progestérone doit rester élevée, d'abord grâce au corps jaune, puis grâce au placenta.",
+      "necessite_schema": false
     }
   ],
   "quiz": [

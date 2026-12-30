@@ -284,6 +284,19 @@
         "3) Les polynucléaires neutrophiles quittent les vaisseaux, gagnent le foyer infectieux et détruisent les micro-organismes par phagocytose. Il s'agit de l'immunité innée (non spécifique), rapide et immédiate."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Application",
+      "titre": "Groupes sanguins au centre de transfusion sanguine de Dakar",
+      "enonce": "Au centre national de transfusion sanguine de Dakar, on détermine le groupe sanguin d'un patient en mélangeant ses globules rouges avec des sérums tests contenant des anticorps anti-A, anti-B ou anti-D. Résultats pour le patient :\n- Sérum anti-A : agglutination\n- Sérum anti-B : pas d'agglutination\n- Sérum anti-D : agglutination\n1) Quel est le groupe sanguin ABO et le rhésus du patient ? Justifier.\n2) Quels anticorps naturels contient son plasma pour le système ABO ?\n3) Un donneur de groupe B reçoit-il du sang de ce patient ? Un patient de ce groupe peut-il recevoir du sang du groupe B ? Expliquer ce qui se passe dans le cas d'une transfusion incompatible, en précisant l'interprétation « soi » et « non-soi ».\n4) Pourquoi la détermination du rhésus est-elle importante chez une femme enceinte rhésus négatif ?",
+      "corrige_etapes": [
+        "1) L'agglutination avec l'anti-A signifie que les globules portent l'antigène A, et l'absence d'agglutination avec l'anti-B qu'ils ne portent pas l'antigène B : groupe A. L'agglutination avec l'anti-D indique la présence de l'antigène D : rhésus positif. Le patient est de groupe A positif ($\\text{A}^+$).",
+        "2) Un individu possède dans son plasma les anticorps dirigés contre les antigènes qu'il n'a pas : le patient de groupe A possède des anticorps anti-B.",
+        "3) Le sang de ce patient (globules A) ne peut pas être donné à une personne de groupe B, qui possède des anticorps anti-A : ses globules seraient agglutinés. Réciproquement, le patient de groupe A, porteur d'anticorps anti-B, ne peut pas recevoir de sang B : ses anticorps agglutineraient les globules du donneur. Dans une transfusion incompatible, les globules du donneur portent un antigène reconnu comme non-soi par les anticorps du receveur : ils sont agglutinés puis détruits, ce qui peut provoquer un choc grave.",
+        "4) Une femme $\\text{Rh}^-$ enceinte d'un enfant $\\text{Rh}^+$ peut produire des anticorps anti-D à l'accouchement, lors du passage de globules du fœtus dans son sang. Ils risquent de détruire les globules d'un futur fœtus $\\text{Rh}^+$. Connaître le rhésus permet de proposer une prévention par injection d'immunoglobulines anti-D."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

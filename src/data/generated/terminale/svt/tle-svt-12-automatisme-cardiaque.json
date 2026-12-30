@@ -323,6 +323,19 @@
         "3) Les oreillettes battent au rythme du nœud sinusal, mais l'excitation ne passe plus aux ventricules : c'est un bloc auriculo-ventriculaire complet. Les ventricules se contractent alors au rythme plus lent d'un centre automatique situé plus bas (environ $38$ par minute), insuffisant pour irriguer le cerveau, d'où les vertiges. Le traitement est la pose d'un stimulateur cardiaque (pacemaker) qui impose un rythme normal aux ventricules."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Application",
+      "titre": "Un patient de Dakar à qui l'on pose un stimulateur cardiaque",
+      "enonce": "Un homme de 68 ans consulte à Dakar pour des malaises et un pouls très lent à $38$ battements par minute. L'électrocardiogramme montre des ondes $P$ (activité des oreillettes) régulières toutes les $0{,}8\\text{ s}$ et des complexes $QRS$ (activité des ventricules) réguliers toutes les $1{,}6\\text{ s}$, sans relation fixe entre les deux. Le médecin conclut à un bloc auriculo-ventriculaire complet.\n1) Calculer la fréquence des oreillettes et celle des ventricules chez ce patient.\n2) Rappeler le rôle du nœud sinusal et le trajet normal de l'excitation dans le cœur.\n3) Expliquer pourquoi les oreillettes et les ventricules battent ici à des rythmes différents, et pourquoi les ventricules gardent un rythme lent plutôt que de s'arrêter.\n4) Le cardiologue propose un stimulateur cardiaque (pacemaker). Quel est son rôle ? Pourquoi le cœur peut-il battre en dehors de l'organisme, tant qu'il est irrigué ?",
+      "corrige_etapes": [
+        "1) Oreillettes : $\\frac{60}{0{,}8} = 75$ battements par minute. Ventricules : $\\frac{60}{1{,}6} = 37{,}5$, soit environ $38$ battements par minute, ce qui correspond au pouls mesuré.",
+        "2) Le nœud sinusal, situé dans l'oreillette droite, est le centre d'automatisme principal : il se dépolarise spontanément et le plus vite (environ $70$ à $80$ fois par minute), imposant son rythme au cœur. L'excitation gagne les oreillettes, atteint le nœud auriculo-ventriculaire, passe par le faisceau de His et le réseau de Purkinje, puis se propage aux ventricules.",
+        "3) Dans le bloc complet, la conduction entre les oreillettes et les ventricules est interrompue : les ventricules ne reçoivent plus l'ordre du nœud sinusal. Les oreillettes suivent donc le nœud sinusal ($75/\\text{min}$), tandis que les ventricules sont commandés par un centre d'automatisme secondaire, plus lent (faisceau de His et réseau de Purkinje, environ $30$ à $40$ battements par minute). Ce rythme de secours évite l'arrêt du cœur, mais il est insuffisant pour l'irrigation du cerveau, d'où les malaises.",
+        "4) Le stimulateur envoie des impulsions électriques aux ventricules à une fréquence adaptée et remplace la commande défaillante. Le cœur est automatique : ses cellules nodales se dépolarisent spontanément, sans commande nerveuse. Un cœur isolé continue donc à battre tant qu'il est alimenté en oxygène et en nutriments (expérience du cœur de grenouille isolé)."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

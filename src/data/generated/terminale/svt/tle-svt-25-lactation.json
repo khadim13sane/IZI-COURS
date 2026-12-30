@@ -279,6 +279,14 @@
         "3) La succion fréquente maintient des taux élevés de prolactine, qui freinent la sécrétion hypothalamique de GnRH et donc de FSH et LH : l'ovulation est retardée. Cet effet varie selon les femmes et diminue quand les tétées s'espacent, une ovulation pouvant survenir avant le retour des règles : ce n'est pas une contraception sûre."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "niveau": "Application",
+      "titre": "Allaiter exclusivement pendant six mois",
+      "enonce": "À Kolda, une jeune mère reprend le travail et envisage de compléter l'allaitement de son bébé de $2$ mois avec du lait en poudre et de l'eau sucrée. Une sage-femme lui rappelle que l'allaitement maternel exclusif est recommandé par l'OMS pendant les $6$ premiers mois. On rappelle que la sécrétion de lait (prolactine) et son éjection (ocytocine) sont déclenchées par la tétée.\n1) Décrire le trajet de l'information, depuis la succion du mamelon jusqu'à l'éjection du lait. Préciser les voies nerveuse et hormonale.\n2) Expliquer pourquoi des tétées fréquentes entretiennent la production de lait et pourquoi la remplacer par des biberons la fait diminuer.\n3) Citer deux avantages du lait maternel pour le bébé, dont un lié au système immunitaire.\n4) Quels conseils donner à cette mère pour continuer à allaiter malgré son retour au travail ?",
+      "corrige": "1) La succion stimule des récepteurs sensoriels du mamelon ; les messages nerveux sont conduits à l'hypothalamus. Celui-ci commande l'hypophyse : l'hypophyse antérieure libère la prolactine (qui stimule la sécrétion de lait par les cellules des glandes mammaires) et l'hypophyse postérieure libère l'ocytocine (qui contracte les cellules entourant les alvéoles et provoque l'éjection du lait). Le début est nerveux, la suite est hormonale (voie sanguine) : c'est un réflexe neuro-hormonal.\n2) Chaque tétée stimule la libération de prolactine : plus les tétées sont fréquentes et la succion efficace, plus la production est importante. Si le bébé reçoit des biberons, il tète moins, la stimulation diminue, le sein se vide moins et la sécrétion baisse.\n3) Le lait maternel est un aliment complet, adapté et gratuit ; il contient des anticorps maternels (immunité passive) qui protègent le nourrisson contre les infections, notamment les diarrhées.\n4) Allaiter fréquemment quand elle est présente, exprimer son lait avant de partir et le conserver propre pour le donner à la tasse, éviter l'eau sucrée et les préparations qui diminuent les tétées, boire et manger suffisamment, et s'appuyer sur le soutien de la famille et des agents de santé.",
+      "necessite_schema": false
     }
   ],
   "quiz": [

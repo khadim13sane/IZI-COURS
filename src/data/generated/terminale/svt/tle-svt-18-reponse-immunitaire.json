@@ -301,6 +301,19 @@
         "3) Au rappel, les lymphocytes mémoire reconnaissent l'antigène et se multiplient très vite : la réponse est rapide et forte, la protection est durable. Le rappel renforce donc l'immunité de l'enfant contre la maladie."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Application",
+      "titre": "Courbes d'anticorps après une vaccination du PEV",
+      "enonce": "Dans le cadre du Programme élargi de vaccination du Sénégal, un enfant reçoit un vaccin inactivé. Un technicien de laboratoire suit la concentration d'anticorps spécifiques dans son sang (en unités arbitraires, UA). Les valeurs sont choisies pour l'exercice.\n- Première injection au jour $0$ : anticorps détectables au jour $10$, maximum de $1\\text{ UA}$ au jour $20$, puis baisse lente.\n- Rappel de la même dose au jour $28$ : anticorps détectables au jour $30$, maximum de $20\\text{ UA}$ au jour $35$, qui reste élevé longtemps.\n1) Représenter l'allure des deux courbes sur un même graphique.\n2) Comparer les deux réponses (délai d'apparition, intensité, durée) et nommer chacune.\n3) Quelle propriété du système immunitaire cette expérience met-elle en évidence ? Quelles cellules en sont responsables ?\n4) Pourquoi un vaccin nécessite-t-il souvent plusieurs injections, et pourquoi un vaccin ne protège-t-il que contre la maladie visée ?",
+      "corrige_etapes": [
+        "1) La première courbe monte lentement à partir du jour $10$ jusqu'à $1\\text{ UA}$ ; la seconde monte très vite dès le jour $30$ jusqu'à $20\\text{ UA}$ puis redescend lentement. (À tracer.)",
+        "2) Réponse primaire : délai de $10$ jours, faible intensité ($1\\text{ UA}$), courte durée. Réponse secondaire : délai de $2$ jours, intensité $20$ fois plus forte, durée beaucoup plus longue. La réponse à la seconde rencontre est plus rapide, plus forte et plus durable.",
+        "3) L'expérience met en évidence la mémoire immunitaire. Elle est portée par les lymphocytes B et T mémoire, issus de la prolifération et de la différenciation des lymphocytes lors du premier contact : ils sont très nombreux et réagissent immédiatement lors du second contact.",
+        "4) La première injection forme les cellules mémoire, le rappel les amplifie et prolonge la protection. La réponse est spécifique : les lymphocytes ne reconnaissent que l'antigène du vaccin ; un vaccin ne protège donc que contre l'agent infectieux qu'il vise."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

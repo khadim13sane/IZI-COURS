@@ -158707,6 +158707,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "3) Les fibres A sont myélinisées : l'influx saute de nœud de Ranvier en nœud de Ranvier (conduction saltatoire), ce qui accélère la propagation. Les fibres C, amyélinisées, conduisent de proche en proche et donc lentement."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Application",
+        "titre": "Mesurer la vitesse de conduction nerveuse à l'hôpital de Fann",
+        "enonce": "Dans un service de neurologie de Dakar, un médecin mesure la vitesse de conduction d'un nerf moteur du bras chez deux patients. Il stimule le nerf en deux points distants de $24\\text{ cm}$ (coude puis poignet) et note le délai entre la stimulation et la contraction du muscle de la main (latence). Les valeurs sont choisies pour l'exercice.\n- Patient A : latence avec stimulation au coude : 10,2 ms | au poignet : 6,2 ms\n- Patient B : latence avec stimulation au coude : 12,8 ms | au poignet : 6,8 ms\n1) Expliquer pourquoi la différence des deux latences permet de s'affranchir du temps de transmission à la jonction neuromusculaire et de la contraction musculaire.\n2) Calculer la vitesse de conduction dans le nerf de chaque patient.\n3) Chez l'adulte sain, cette vitesse est supérieure à $50\\text{ m.s}^{-1}$ pour une fibre myélinisée. Que peut-on dire de chaque patient ? Proposer une cause pour le patient B.\n4) Une fibre amyélinique conduit à environ $1\\text{ m.s}^{-1}$. Comparer le temps mis par l'influx pour parcourir $1{,}2\\text{ m}$ dans une fibre myélinisée ($60\\text{ m.s}^{-1}$) et dans une fibre amyélinique. Quel est l'intérêt de la myéline ?",
+        "corrige_etapes": [
+          "1) Dans chaque mesure, la latence comprend le trajet de l'influx dans le nerf, le délai de transmission synaptique à la plaque motrice et le temps de réponse du muscle. Ces deux derniers termes sont les mêmes pour les deux points de stimulation : en faisant la différence, ils s'annulent. Il ne reste que le temps de propagation sur les $24\\text{ cm}$ séparant les points.",
+          "2) Patient A : $\\Delta t = 10{,}2 - 6{,}2 = 4{,}0\\text{ ms}$ donc $v = \\frac{0{,}24}{4{,}0 \\times 10^{-3}} = 60\\text{ m.s}^{-1}$. Patient B : $\\Delta t = 12{,}8 - 6{,}8 = 6{,}0\\text{ ms}$ donc $v = \\frac{0{,}24}{6{,}0 \\times 10^{-3}} = 40\\text{ m.s}^{-1}$.",
+          "3) Le patient A a une conduction normale. Le patient B a une conduction ralentie ($40 < 50\\text{ m.s}^{-1}$), ce qui évoque une atteinte de la gaine de myéline du nerf (démyélinisation), par exemple une neuropathie liée à un diabète ancien ou à une carence. Seul un examen complet permet de poser le diagnostic.",
+          "4) Fibre myélinisée : $t = \\frac{1{,}2}{60} = 0{,}020\\text{ s} = 20\\text{ ms}$. Fibre amyélinique : $t = \\frac{1{,}2}{1} = 1{,}2\\text{ s}$, soit $60$ fois plus. La myéline permet la conduction saltatoire (l'influx saute d'un nœud de Ranvier au suivant) : l'information circule très vite, ce qui est vital pour un réflexe de retrait ou pour un mouvement rapide."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -159237,6 +159250,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "1) L'acétylcholine libérée par le motoneurone se fixe sur les récepteurs de la fibre musculaire, puis l'acétylcholinestérase la dégrade rapidement, ce qui arrête la stimulation et permet un nouveau cycle.",
           "2) Si l'enzyme est inhibée, l'acétylcholine reste dans la fente et stimule les récepteurs de manière continue : la fibre musculaire est dépolarisée en permanence et se contracte de façon incontrôlée. Une action semblable sur les synapses du système nerveux autonome explique salivation et sueurs.",
           "3) Le curare empêche l'acétylcholine d'agir : la fibre musculaire n'est plus stimulée, d'où une paralysie flasque. L'insecticide produit l'effet inverse (stimulation excessive et continue). Dans les deux cas la transmission synaptique est perturbée, et la mort peut venir d'une atteinte des muscles respiratoires."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Application",
+        "titre": "Intoxication d'un maraîcher des Niayes par un pesticide",
+        "enonce": "Un maraîcher des Niayes est amené au centre de santé après avoir pulvérisé un insecticide organophosphoré sans protection. Il présente des contractions musculaires incontrôlées, une salivation abondante et un ralentissement du rythme cardiaque. On sait que ce type de produit inhibe l'acétylcholinestérase, enzyme qui dégrade l'acétylcholine dans la fente synaptique. Un expérimentateur étudie une synapse neuromusculaire isolée.\n- Sans produit : un potentiel d'action présynaptique provoque un potentiel de plaque motrice qui dure environ $5\\text{ ms}$, et la libération d'acétylcholine cesse en $2\\text{ ms}$.\n- Avec l'insecticide : le même stimulus provoque un potentiel de plaque motrice qui dure environ $50\\text{ ms}$, avec de nouveaux potentiels d'action musculaires en salves.\n1) Rappeler les étapes de la transmission synaptique neuromusculaire, depuis le potentiel d'action présynaptique jusqu'à la contraction.\n2) Expliquer, à partir des résultats expérimentaux, pourquoi le muscle se contracte de façon prolongée et incontrôlée en présence de l'insecticide.\n3) L'atropine, qui bloque les récepteurs de l'acétylcholine du système parasympathique (cœur, glandes), est utilisée dans le traitement. Quel symptôme du maraîcher en explique l'utilisation ?\n4) Quelles mesures de prévention peut-on recommander aux maraîchers ?",
+        "corrige_etapes": [
+          "1) Le potentiel d'action arrive à la terminaison présynaptique, ouvre des canaux calciques ; les ions $\\text{Ca}^{2+}$ entrent et provoquent la fusion des vésicules avec la membrane : l'acétylcholine est libérée dans la fente synaptique. Elle se fixe sur les récepteurs de la membrane postsynaptique, ce qui ouvre des canaux cationiques et crée un potentiel de plaque motrice. S'il atteint le seuil, il déclenche un potentiel d'action musculaire, puis la contraction. L'acétylcholine est ensuite détruite par l'acétylcholinestérase, ce qui arrête le signal.",
+          "2) Avec l'insecticide, l'enzyme est inhibée : l'acétylcholine n'est plus dégradée et reste dans la fente. Elle continue à stimuler les récepteurs, d'où un potentiel de plaque motrice dix fois plus long ($50$ au lieu de $5\\text{ ms}$) et des potentiels d'action musculaires répétés : le muscle reste contracté et présente des contractions incontrôlées.",
+          "3) La salivation abondante et le ralentissement du rythme cardiaque traduisent un excès d'acétylcholine sur les récepteurs parasympathiques. L'atropine bloque ces récepteurs et diminue ces symptômes, sans agir sur la plaque motrice du muscle strié.",
+          "4) Porter gants, masque et vêtements de protection, respecter les doses et les délais avant récolte, ne pas manger ni boire pendant la pulvérisation, se laver après le travail, stocker les produits hors de portée des enfants et ne jamais réutiliser les contenants pour l'eau ou les aliments."
         ],
         "necessite_schema": false
       }
@@ -162017,6 +162043,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "3) Les oreillettes battent au rythme du nœud sinusal, mais l'excitation ne passe plus aux ventricules : c'est un bloc auriculo-ventriculaire complet. Les ventricules se contractent alors au rythme plus lent d'un centre automatique situé plus bas (environ $38$ par minute), insuffisant pour irriguer le cerveau, d'où les vertiges. Le traitement est la pose d'un stimulateur cardiaque (pacemaker) qui impose un rythme normal aux ventricules."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Application",
+        "titre": "Un patient de Dakar à qui l'on pose un stimulateur cardiaque",
+        "enonce": "Un homme de 68 ans consulte à Dakar pour des malaises et un pouls très lent à $38$ battements par minute. L'électrocardiogramme montre des ondes $P$ (activité des oreillettes) régulières toutes les $0{,}8\\text{ s}$ et des complexes $QRS$ (activité des ventricules) réguliers toutes les $1{,}6\\text{ s}$, sans relation fixe entre les deux. Le médecin conclut à un bloc auriculo-ventriculaire complet.\n1) Calculer la fréquence des oreillettes et celle des ventricules chez ce patient.\n2) Rappeler le rôle du nœud sinusal et le trajet normal de l'excitation dans le cœur.\n3) Expliquer pourquoi les oreillettes et les ventricules battent ici à des rythmes différents, et pourquoi les ventricules gardent un rythme lent plutôt que de s'arrêter.\n4) Le cardiologue propose un stimulateur cardiaque (pacemaker). Quel est son rôle ? Pourquoi le cœur peut-il battre en dehors de l'organisme, tant qu'il est irrigué ?",
+        "corrige_etapes": [
+          "1) Oreillettes : $\\frac{60}{0{,}8} = 75$ battements par minute. Ventricules : $\\frac{60}{1{,}6} = 37{,}5$, soit environ $38$ battements par minute, ce qui correspond au pouls mesuré.",
+          "2) Le nœud sinusal, situé dans l'oreillette droite, est le centre d'automatisme principal : il se dépolarise spontanément et le plus vite (environ $70$ à $80$ fois par minute), imposant son rythme au cœur. L'excitation gagne les oreillettes, atteint le nœud auriculo-ventriculaire, passe par le faisceau de His et le réseau de Purkinje, puis se propage aux ventricules.",
+          "3) Dans le bloc complet, la conduction entre les oreillettes et les ventricules est interrompue : les ventricules ne reçoivent plus l'ordre du nœud sinusal. Les oreillettes suivent donc le nœud sinusal ($75/\\text{min}$), tandis que les ventricules sont commandés par un centre d'automatisme secondaire, plus lent (faisceau de His et réseau de Purkinje, environ $30$ à $40$ battements par minute). Ce rythme de secours évite l'arrêt du cœur, mais il est insuffisant pour l'irrigation du cerveau, d'où les malaises.",
+          "4) Le stimulateur envoie des impulsions électriques aux ventricules à une fréquence adaptée et remplace la commande défaillante. Le cœur est automatique : ses cellules nodales se dépolarisent spontanément, sans commande nerveuse. Un cœur isolé continue donc à battre tant qu'il est alimenté en oxygène et en nutriments (expérience du cœur de grenouille isolé)."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -163044,6 +163083,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "3) La diarrhée fait perdre de l'eau et des sels minéraux, ce qui diminue le volume du plasma et modifie le milieu intérieur. La solution de réhydratation compense ces pertes : le glucose facilite l'absorption intestinale du sodium et de l'eau, ce qui rétablit le volume et la composition du milieu intérieur."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Application",
+        "titre": "Déshydratation d'un enfant par diarrhée",
+        "enonce": "Un enfant de $20\\text{ kg}$, vu dans un poste de santé de la banlieue de Dakar, souffre d'une diarrhée aiguë. Avant la maladie, son hématocrite (part du volume sanguin occupée par les globules) était de $40\\ \\%$. Une prise de sang pendant la crise donne $52\\ \\%$. On admet que son volume sanguin habituel est de $80\\text{ mL}$ par kg et que le nombre de globules ne varie pas. Ces valeurs sont choisies pour l'exercice.\n1) Définir le milieu intérieur et citer ses trois compartiments.\n2) Calculer le volume sanguin initial, puis le volume de globules.\n3) Calculer le volume sanguin pendant la crise et la perte d'eau (plasma) correspondante.\n4) Expliquer le danger d'une telle perte pour l'organisme et pourquoi la solution de réhydratation orale (eau, sel et sucre) est efficace.",
+        "corrige_etapes": [
+          "1) Le milieu intérieur est l'ensemble des liquides qui baignent les cellules de l'organisme et dont la composition reste à peu près constante. Il comprend le sang (plasma), la lymphe et le liquide interstitiel (qui est en contact direct avec les cellules).",
+          "2) $V_{\\text{sang}} = 20 \\times 80 = 1\\,600\\text{ mL} = 1{,}6\\text{ L}$. Volume de globules : $0{,}40 \\times 1{,}6 = 0{,}64\\text{ L}$.",
+          "3) Pendant la crise, les globules représentent $52\\ \\%$ du volume : $V' = \\frac{0{,}64}{0{,}52} \\approx 1{,}23\\text{ L}$. La perte est $1{,}6 - 1{,}23 \\approx 0{,}37\\text{ L}$, soit environ $370\\text{ mL}$ d'eau perdue par le plasma (près de $23\\ \\%$ du volume sanguin).",
+          "4) Avec moins de plasma, le sang est plus épais, le volume sanguin et la pression artérielle baissent, les organes sont moins irrigués et la composition du milieu intérieur se dérègle (sels minéraux, glycémie) : c'est un danger de choc, surtout chez l'enfant. La solution de réhydratation orale apporte de l'eau, du sel et du glucose : le glucose favorise l'absorption intestinale du sodium et donc de l'eau, ce qui rétablit le volume et la composition du milieu intérieur."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -163533,6 +163585,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "1) Chaleur évacuée $= 1{,}5 \\times 2\\,400 = 3\\,600\\text{ kJ}$. Perte de masse $= \\frac{1{,}5}{80} \\times 100 \\approx 1{,}9\\ \\%$, proche du seuil de $2\\ \\%$.",
           "2) Les thermorécepteurs informent l'hypothalamus, centre de régulation, qui commande la vasodilatation cutanée (la chaleur est cédée à l'air) et la sudation (l'évaporation refroidit la peau). La température interne reste voisine de $37\\text{ °C}$ : c'est l'homéostasie.",
           "3) La sueur contient de l'eau et des sels minéraux. Sans apport, le volume sanguin diminue, la sudation devient moins efficace et la température interne monte (risque de coup de chaleur). Boire compense les pertes et maintient la constance du milieu intérieur."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Application",
+        "titre": "Un ouvrier travaille sous le soleil de Kaolack",
+        "enonce": "Un ouvrier travaille sur un chantier de Kaolack par $38\\ °\\text{C}$ à l'ombre. Sa température interne reste pourtant proche de $37\\ °\\text{C}$. Son métabolisme dégage $700\\text{ W}$ de chaleur pendant l'effort. On admet que l'évaporation d'un litre de sueur absorbe $2\\,400\\text{ kJ}$ (valeurs arrondies, choisies pour l'exercice).\n1) Définir l'homéostasie et indiquer la grandeur ici régulée.\n2) Identifier le capteur, le centre intégrateur et les effecteurs de cette régulation.\n3) À $38\\ °\\text{C}$, l'air ne peut plus refroidir le corps par rayonnement ni par convection. Calculer la puissance évacuée par une sudation de $1\\text{ L}$ par heure et la comparer à la chaleur produite.\n4) Pourquoi l'ouvrier doit-il boire régulièrement, et quel risque y a-t-il s'il ne compense pas ses pertes ? Pourquoi la sudation est-elle moins efficace dans l'air très humide ?",
+        "corrige_etapes": [
+          "1) L'homéostasie est le maintien relatif de la constance des paramètres du milieu intérieur malgré les variations du milieu extérieur. Ici, la grandeur régulée est la température interne du corps (environ $37\\ °\\text{C}$).",
+          "2) Les capteurs sont les thermorécepteurs (cutanés et centraux) ; le centre intégrateur est l'hypothalamus ; les effecteurs sont les glandes sudoripares (sueur), les vaisseaux de la peau (vasodilatation) et, en cas de froid, les muscles (frissons).",
+          "3) $1\\text{ L}$ de sueur évaporé par heure absorbe $2\\,400\\text{ kJ}$ en $3\\,600\\text{ s}$ : $P = \\frac{2\\,400 \\times 10^3}{3\\,600} \\approx 667\\text{ W}$. C'est presque la chaleur produite ($700\\text{ W}$) : la sudation compense à peu près l'effort, la température reste stable.",
+          "4) La sudation fait perdre de l'eau et des sels minéraux ; sans compensation, le volume sanguin diminue, d'où fatigue, crampes, malaise, et risque de coup de chaleur si la température interne s'élève. Dans l'air très humide, la sueur s'évapore peu : elle ruisselle sans refroidir, la régulation est moins efficace et le risque de surchauffe augmente."
         ],
         "necessite_schema": false
       }
@@ -164536,6 +164601,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "3) Les polynucléaires neutrophiles quittent les vaisseaux, gagnent le foyer infectieux et détruisent les micro-organismes par phagocytose. Il s'agit de l'immunité innée (non spécifique), rapide et immédiate."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Application",
+        "titre": "Groupes sanguins au centre de transfusion sanguine de Dakar",
+        "enonce": "Au centre national de transfusion sanguine de Dakar, on détermine le groupe sanguin d'un patient en mélangeant ses globules rouges avec des sérums tests contenant des anticorps anti-A, anti-B ou anti-D. Résultats pour le patient :\n- Sérum anti-A : agglutination\n- Sérum anti-B : pas d'agglutination\n- Sérum anti-D : agglutination\n1) Quel est le groupe sanguin ABO et le rhésus du patient ? Justifier.\n2) Quels anticorps naturels contient son plasma pour le système ABO ?\n3) Un donneur de groupe B reçoit-il du sang de ce patient ? Un patient de ce groupe peut-il recevoir du sang du groupe B ? Expliquer ce qui se passe dans le cas d'une transfusion incompatible, en précisant l'interprétation « soi » et « non-soi ».\n4) Pourquoi la détermination du rhésus est-elle importante chez une femme enceinte rhésus négatif ?",
+        "corrige_etapes": [
+          "1) L'agglutination avec l'anti-A signifie que les globules portent l'antigène A, et l'absence d'agglutination avec l'anti-B qu'ils ne portent pas l'antigène B : groupe A. L'agglutination avec l'anti-D indique la présence de l'antigène D : rhésus positif. Le patient est de groupe A positif ($\\text{A}^+$).",
+          "2) Un individu possède dans son plasma les anticorps dirigés contre les antigènes qu'il n'a pas : le patient de groupe A possède des anticorps anti-B.",
+          "3) Le sang de ce patient (globules A) ne peut pas être donné à une personne de groupe B, qui possède des anticorps anti-A : ses globules seraient agglutinés. Réciproquement, le patient de groupe A, porteur d'anticorps anti-B, ne peut pas recevoir de sang B : ses anticorps agglutineraient les globules du donneur. Dans une transfusion incompatible, les globules du donneur portent un antigène reconnu comme non-soi par les anticorps du receveur : ils sont agglutinés puis détruits, ce qui peut provoquer un choc grave.",
+          "4) Une femme $\\text{Rh}^-$ enceinte d'un enfant $\\text{Rh}^+$ peut produire des anticorps anti-D à l'accouchement, lors du passage de globules du fœtus dans son sang. Ils risquent de détruire les globules d'un futur fœtus $\\text{Rh}^+$. Connaître le rhésus permet de proposer une prévention par injection d'immunoglobulines anti-D."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -165042,6 +165120,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "1) Après la première injection, les anticorps n'apparaissent qu'entre les jours 7 et 14 et atteignent seulement $15\\text{ UA}$ au jour 21. Après le rappel, ils montent dès le jour 31 ($60\\text{ UA}$) et atteignent $200\\text{ UA}$ au jour 35.",
           "2) La réponse secondaire est plus rapide (quelques jours contre plus d'une semaine) et plus intense ($200$ contre $15\\text{ UA}$) que la réponse primaire. Lors de la première rencontre avec l'antigène, des lymphocytes B et T spécifiques ont proliféré et donné des plasmocytes sécréteurs d'anticorps, mais aussi des lymphocytes mémoire, qui persistent.",
           "3) Au rappel, les lymphocytes mémoire reconnaissent l'antigène et se multiplient très vite : la réponse est rapide et forte, la protection est durable. Le rappel renforce donc l'immunité de l'enfant contre la maladie."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Application",
+        "titre": "Courbes d'anticorps après une vaccination du PEV",
+        "enonce": "Dans le cadre du Programme élargi de vaccination du Sénégal, un enfant reçoit un vaccin inactivé. Un technicien de laboratoire suit la concentration d'anticorps spécifiques dans son sang (en unités arbitraires, UA). Les valeurs sont choisies pour l'exercice.\n- Première injection au jour $0$ : anticorps détectables au jour $10$, maximum de $1\\text{ UA}$ au jour $20$, puis baisse lente.\n- Rappel de la même dose au jour $28$ : anticorps détectables au jour $30$, maximum de $20\\text{ UA}$ au jour $35$, qui reste élevé longtemps.\n1) Représenter l'allure des deux courbes sur un même graphique.\n2) Comparer les deux réponses (délai d'apparition, intensité, durée) et nommer chacune.\n3) Quelle propriété du système immunitaire cette expérience met-elle en évidence ? Quelles cellules en sont responsables ?\n4) Pourquoi un vaccin nécessite-t-il souvent plusieurs injections, et pourquoi un vaccin ne protège-t-il que contre la maladie visée ?",
+        "corrige_etapes": [
+          "1) La première courbe monte lentement à partir du jour $10$ jusqu'à $1\\text{ UA}$ ; la seconde monte très vite dès le jour $30$ jusqu'à $20\\text{ UA}$ puis redescend lentement. (À tracer.)",
+          "2) Réponse primaire : délai de $10$ jours, faible intensité ($1\\text{ UA}$), courte durée. Réponse secondaire : délai de $2$ jours, intensité $20$ fois plus forte, durée beaucoup plus longue. La réponse à la seconde rencontre est plus rapide, plus forte et plus durable.",
+          "3) L'expérience met en évidence la mémoire immunitaire. Elle est portée par les lymphocytes B et T mémoire, issus de la prolifération et de la différenciation des lymphocytes lors du premier contact : ils sont très nombreux et réagissent immédiatement lors du second contact.",
+          "4) La première injection forme les cellules mémoire, le rappel les amplifie et prolonge la protection. La réponse est spécifique : les lymphocytes ne reconnaissent que l'antigène du vaccin ; un vaccin ne protège donc que contre l'agent infectieux qu'il vise."
         ],
         "necessite_schema": false
       }
@@ -166516,6 +166607,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "3) La spermatogenèse commence à la puberté, se poursuit toute la vie, dure environ deux mois et demi et donne $4$ spermatozoïdes par cellule initiale, en très grand nombre. L'ovogenèse débute avant la naissance, se bloque, reprend à la puberté de façon cyclique, et ne donne qu'un seul ovule fonctionnel (plus des globules polaires) à chaque cycle."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Application",
+        "titre": "Lire un spermogramme à Dakar",
+        "enonce": "Un homme consulte pour une infertilité dans un centre de Dakar. Son spermogramme indique : volume de l'éjaculat $3\\text{ mL}$, concentration $5 \\times 10^6$ spermatozoïdes par mL, dont $40\\ \\%$ mobiles. Le laboratoire précise que le seuil de référence de concentration est d'environ $15 \\times 10^6$ par mL (valeurs choisies pour l'exercice). Le patient a eu un accès de fièvre élevée lors d'un paludisme environ $2$ mois et demi avant l'examen.\n1) Calculer le nombre total de spermatozoïdes dans l'éjaculat et le nombre de spermatozoïdes mobiles. Comparer à la référence.\n2) Décrire brièvement les étapes de la spermatogenèse dans le testicule et le lieu où elles se déroulent.\n3) La spermatogenèse dure environ $74$ jours. Expliquer pourquoi la fièvre peut avoir un effet visible plusieurs semaines plus tard et pourquoi un nouvel examen est conseillé dans quelques mois.\n4) Pourquoi la température des testicules (environ $2$ à $3\\ °\\text{C}$ sous celle du corps) est-elle importante ?",
+        "corrige_etapes": [
+          "1) Nombre total : $3 \\times 5 \\times 10^6 = 15 \\times 10^6$ spermatozoïdes. Spermatozoïdes mobiles : $0{,}40 \\times 15 \\times 10^6 = 6 \\times 10^6$. La concentration $5 \\times 10^6\\text{ mL}^{-1}$ est trois fois plus faible que le seuil de référence ($15 \\times 10^6\\text{ mL}^{-1}$) : l'homme présente une oligospermie.",
+          "2) Dans les tubes séminifères : multiplication des spermatogonies (mitoses), croissance en spermatocytes I, méiose (spermatocytes II puis spermatides, haploïdes), puis différenciation (spermiogenèse) des spermatides en spermatozoïdes qui gagnent l'épididyme où ils acquièrent leur mobilité.",
+          "3) Les spermatozoïdes présents dans l'éjaculat ont été formés pendant les semaines précédentes : une cellule en cours de spermatogenèse au moment de la fièvre n'arrive à maturité que plusieurs semaines plus tard, ce qui explique le décalage de $2$ mois et demi. L'effet d'un épisode passager disparaît quand une nouvelle série de cellules saines a achevé sa formation ; refaire l'examen après plus de $74$ jours permet de savoir si l'anomalie persiste.",
+          "4) La spermatogenèse n'a lieu normalement qu'à une température inférieure à celle du corps. Les bourses maintiennent cette température plus basse ; la chaleur excessive (fièvre, vêtements très serrés, chaleur prolongée) perturbe la production de spermatozoïdes."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -167569,6 +167673,14 @@ export const GENERATED_CHAPTERS_RAW = [
           "3) L'ovulation est déclenchée par le pic de LH (hormone lutéinisante), qui suit le pic d'œstrogènes. Pendant la phase lutéale, le corps jaune sécrète surtout de la progestérone (et des œstrogènes), qui prépare et maintient la muqueuse utérine."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "niveau": "Application",
+        "titre": "Ovulation et durée du cycle chez quatre jeunes femmes",
+        "enonce": "Dans une classe de lycée de Ziguinchor, un exposé sur le cycle menstruel compare quatre jeunes femmes dont la durée du cycle (du premier jour des règles au jour précédant les règles suivantes) est de $26$, $28$, $32$ et $35$ jours. On admet que la phase qui suit l'ovulation (phase lutéale) dure environ $14$ jours dans tous les cas, et que l'ovulation survient environ $1$ jour après le pic de LH.\n1) Pour chaque durée de cycle, calculer le jour de l'ovulation (le premier jour des règles étant le jour $1$) et le jour du pic de LH.\n2) Expliquer pourquoi la méthode « ovulation au jour $14$ » n'est valable que pour un cycle de $28$ jours.\n3) Décrire le rôle des hormones hypophysaires LH et FSH, puis celui des hormones ovariennes dans la régulation du cycle.\n4) Pourquoi la progestérone est-elle indispensable si une grossesse débute ?",
+        "corrige": "1) Jour de l'ovulation = durée du cycle $- 14$ ; pic de LH environ $1$ jour avant. Cycle de $26$ jours : ovulation au jour $12$, pic de LH au jour $11$. Cycle de $28$ jours : ovulation au jour $14$, pic de LH au jour $13$. Cycle de $32$ jours : ovulation au jour $18$, pic de LH au jour $17$. Cycle de $35$ jours : ovulation au jour $21$, pic de LH au jour $20$.\n2) C'est la phase folliculaire (avant l'ovulation) qui varie d'une femme à l'autre ; la phase lutéale est à peu près constante ($14$ jours). L'ovulation n'est au jour $14$ que si le cycle dure $28$ jours : pour les autres cycles elle est avancée ou retardée.\n3) La FSH stimule la croissance des follicules ; les follicules sécrètent des œstrogènes. Quand les œstrogènes atteignent un taux élevé pendant quelques jours, ils déclenchent par rétroaction positive la décharge de LH (pic de LH), qui provoque l'ovulation. Le follicule rompu devient le corps jaune, qui sécrète progestérone et œstrogènes ; ces hormones freinent (rétroaction négative) la libération de FSH et de LH.\n4) La progestérone prépare et maintient l'endomètre (la muqueuse de l'utérus) pour la nidation et inhibe les contractions de l'utérus ; sans grossesse, le corps jaune régresse et la chute des hormones provoque les règles. En cas de grossesse, la progestérone doit rester élevée, d'abord grâce au corps jaune, puis grâce au placenta.",
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -168038,6 +168150,14 @@ export const GENERATED_CHAPTERS_RAW = [
           "2) Le test détecte l'hormone hCG, produite dès la nidation par le trophoblaste puis le placenta. La hCG maintient le corps jaune, qui continue à sécréter progestérone et œstrogènes : la muqueuse utérine est conservée et les règles n'ont pas lieu.",
           "3) À terme, l'utérus devient plus sensible à l'ocytocine. Les contractions utérines débutantes dilatent le col, ce qui stimule la sécrétion d'ocytocine par l'hypophyse postérieure : les contractions s'amplifient (rétrocontrôle positif) jusqu'à l'expulsion du bébé, puis du placenta (délivrance)."
         ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "niveau": "Application",
+        "titre": "Suivre une grossesse au centre de santé",
+        "enonce": "Au centre de santé de Pikine, une sage-femme suit une femme dont les dernières règles ont débuté le $10$ mars. La grossesse dure environ $280$ jours à partir du premier jour des dernières règles.\n1) Déterminer la date probable de l'accouchement.\n2) À $6$ mois de grossesse, la femme prend des suppléments de fer. Expliquer, en utilisant le rôle du placenta, comment l'oxygène et les nutriments passent de la mère au fœtus sans que les sangs ne se mélangent.\n3) Citer le rôle de l'hormone hCG au début de la grossesse et celui de la progestérone pendant la gestation.\n4) Décrire les trois phases de l'accouchement. Quelle hormone déclenche et entretient les contractions de l'utérus, et pourquoi la tétée du nouveau-né favorise-t-elle ensuite le retour de l'utérus à son état antérieur ?",
+        "corrige": "1) $280$ jours après le $10$ mars, on arrive au $15$ décembre (de mars à décembre : $21 + 30 + 31 + 30 + 31 + 31 + 30 + 31 + 30 = 265$ jours jusqu'au $30$ novembre, puis $15$ jours de décembre). La date probable est donc autour du $15$ décembre ; l'accouchement a lieu, en pratique, à quelques jours près.\n2) Dans le placenta, le sang maternel (dans les lacunes sanguines) et celui du fœtus (dans les villosités) circulent côte à côte, séparés par une fine paroi : les échanges se font par diffusion à travers cette paroi (oxygène, glucose, acides aminés, fer de la mère vers le fœtus ; dioxyde de carbone et déchets en sens inverse). Les deux sangs ne se mélangent pas.\n3) La hCG, produite par l'embryon puis le placenta, maintient le corps jaune au début de la grossesse (et sert de test de grossesse). La progestérone maintient l'endomètre, inhibe les contractions et empêche de nouvelles ovulations.\n4) Les trois phases sont : la dilatation du col (contractions régulières), l'expulsion du bébé, puis la délivrance (expulsion du placenta). L'ocytocine stimule les contractions de l'utérus. Pendant la tétée, la succion provoque une libération d'ocytocine, qui contracte l'utérus et limite les saignements après l'accouchement.",
         "necessite_schema": false
       }
     ],
@@ -168515,6 +168635,14 @@ export const GENERATED_CHAPTERS_RAW = [
           "2) La succion stimule les récepteurs du mamelon ; des influx nerveux gagnent l'hypothalamus, qui commande la libération de prolactine et d'ocytocine. Plus l'enfant tète, plus ces hormones sont sécrétées : la production de lait s'adapte à la demande.",
           "3) La succion fréquente maintient des taux élevés de prolactine, qui freinent la sécrétion hypothalamique de GnRH et donc de FSH et LH : l'ovulation est retardée. Cet effet varie selon les femmes et diminue quand les tétées s'espacent, une ovulation pouvant survenir avant le retour des règles : ce n'est pas une contraception sûre."
         ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "niveau": "Application",
+        "titre": "Allaiter exclusivement pendant six mois",
+        "enonce": "À Kolda, une jeune mère reprend le travail et envisage de compléter l'allaitement de son bébé de $2$ mois avec du lait en poudre et de l'eau sucrée. Une sage-femme lui rappelle que l'allaitement maternel exclusif est recommandé par l'OMS pendant les $6$ premiers mois. On rappelle que la sécrétion de lait (prolactine) et son éjection (ocytocine) sont déclenchées par la tétée.\n1) Décrire le trajet de l'information, depuis la succion du mamelon jusqu'à l'éjection du lait. Préciser les voies nerveuse et hormonale.\n2) Expliquer pourquoi des tétées fréquentes entretiennent la production de lait et pourquoi la remplacer par des biberons la fait diminuer.\n3) Citer deux avantages du lait maternel pour le bébé, dont un lié au système immunitaire.\n4) Quels conseils donner à cette mère pour continuer à allaiter malgré son retour au travail ?",
+        "corrige": "1) La succion stimule des récepteurs sensoriels du mamelon ; les messages nerveux sont conduits à l'hypothalamus. Celui-ci commande l'hypophyse : l'hypophyse antérieure libère la prolactine (qui stimule la sécrétion de lait par les cellules des glandes mammaires) et l'hypophyse postérieure libère l'ocytocine (qui contracte les cellules entourant les alvéoles et provoque l'éjection du lait). Le début est nerveux, la suite est hormonale (voie sanguine) : c'est un réflexe neuro-hormonal.\n2) Chaque tétée stimule la libération de prolactine : plus les tétées sont fréquentes et la succion efficace, plus la production est importante. Si le bébé reçoit des biberons, il tète moins, la stimulation diminue, le sein se vide moins et la sécrétion baisse.\n3) Le lait maternel est un aliment complet, adapté et gratuit ; il contient des anticorps maternels (immunité passive) qui protègent le nourrisson contre les infections, notamment les diarrhées.\n4) Allaiter fréquemment quand elle est présente, exprimer son lait avant de partir et le conserver propre pour le donner à la tasse, éviter l'eau sucrée et les préparations qui diminuent les tétées, boire et manger suffisamment, et s'appuyer sur le soutien de la famille et des agents de santé.",
         "necessite_schema": false
       }
     ],
@@ -169925,6 +170053,14 @@ export const GENERATED_CHAPTERS_RAW = [
           "2) Gamètes de la F1 : $\\frac{1}{2}V$ et $\\frac{1}{2}v$. Échiquier : $\\frac{1}{4}VV$, $\\frac{1}{2}Vv$, $\\frac{1}{4}vv$, soit $\\frac{3}{4}$ de violets et $\\frac{1}{4}$ de blancs. Sur $1\\,600$ plants, on attend $1\\,200$ violets et $400$ blancs ; on observe $1\\,212$ et $388$ (rapport $\\frac{1\\,212}{388} \\approx 3{,}1$), très proche de $3 : 1$.",
           "3) $Vv \\times vv$ donne $\\frac{1}{2}Vv$ (violets) et $\\frac{1}{2}vv$ (blancs) : environ $25$ plants violets et $25$ blancs sur $50$. Le test-cross avec un homozygote récessif révèle le génotype d'un individu de phénotype dominant : le rapport $1 : 1$ prouve que le plant testé est hétérozygote."
         ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "niveau": "Approfondissement",
+        "titre": "Croisement de deux variétés de niébé à Louga",
+        "enonce": "Un chercheur d'une station agricole du Sénégal étudie deux caractères du niébé : la couleur de la gousse (verte $V$, jaune $v$) et l'aspect de la graine (lisse $L$, ridée $r$). Il croise une lignée pure à gousses vertes et graines lisses avec une lignée pure à gousses jaunes et graines ridées. Les génotypes et les effectifs sont choisis pour l'exercice. Les deux gènes sont situés sur deux paires de chromosomes différentes.\n1) Donner le génotype des parents et celui des plantes de la première génération $F_1$. Quel est leur phénotype ?\n2) Les plantes $F_1$ sont autofécondées. Dresser l'échiquier de croisement et donner les proportions phénotypiques attendues en $F_2$.\n3) Sur $1\\,600$ plantes de $F_2$, quels effectifs attend-on pour chaque phénotype ?\n4) Pour vérifier le génotype d'une plante $F_2$ à gousses vertes et graines lisses, on la croise avec une plante à gousses jaunes et graines ridées (test-cross). Quels résultats observe-t-on si elle est de génotype $\\frac{VL}{vr}$ (double hétérozygote) ? Et si elle est homozygote pour les deux gènes ?",
+        "corrige": "1) Parents : $\\frac{VL}{VL}$ et $\\frac{vr}{vr}$ (lignées pures). Tous les gamètes sont $VL$ pour l'un et $vr$ pour l'autre : la $F_1$ est $\\frac{VL}{vr}$ hétérozygote pour les deux gènes, de phénotype [gousse verte, graine lisse], ce qui montre que $V$ domine $v$ et $L$ domine $r$. Les plantes de $F_1$ sont toutes identiques.\n2) Chaque plante $F_1$ produit quatre types de gamètes équiprobables $VL$, $Vr$, $vL$, $vr$ (chacun $\\frac{1}{4}$) du fait de l'indépendance des gènes. L'échiquier $4 \\times 4$ donne $16$ combinaisons : $\\frac{9}{16}$ [verte, lisse], $\\frac{3}{16}$ [verte, ridée], $\\frac{3}{16}$ [jaune, lisse] et $\\frac{1}{16}$ [jaune, ridée].\n3) Sur $1\\,600$ plantes : $900$ [verte, lisse], $300$ [verte, ridée], $300$ [jaune, lisse], $100$ [jaune, ridée].\n4) Une plante $\\frac{VL}{vr}$ donne quatre sortes de gamètes équiprobables, alors que le testeur $\\frac{vr}{vr}$ n'en donne qu'un ($vr$) : la descendance comprend les quatre phénotypes en proportions égales ($\\frac{1}{4}$ chacun). Si la plante est homozygote $\\frac{VL}{VL}$, tous ses descendants sont [verte, lisse]. Un test-cross révèle ainsi les gamètes produits par la plante testée.",
         "necessite_schema": false
       }
     ],

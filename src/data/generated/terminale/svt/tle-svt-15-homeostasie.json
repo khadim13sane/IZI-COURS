@@ -284,6 +284,19 @@
         "3) La sueur contient de l'eau et des sels minéraux. Sans apport, le volume sanguin diminue, la sudation devient moins efficace et la température interne monte (risque de coup de chaleur). Boire compense les pertes et maintient la constance du milieu intérieur."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Application",
+      "titre": "Un ouvrier travaille sous le soleil de Kaolack",
+      "enonce": "Un ouvrier travaille sur un chantier de Kaolack par $38\\ °\\text{C}$ à l'ombre. Sa température interne reste pourtant proche de $37\\ °\\text{C}$. Son métabolisme dégage $700\\text{ W}$ de chaleur pendant l'effort. On admet que l'évaporation d'un litre de sueur absorbe $2\\,400\\text{ kJ}$ (valeurs arrondies, choisies pour l'exercice).\n1) Définir l'homéostasie et indiquer la grandeur ici régulée.\n2) Identifier le capteur, le centre intégrateur et les effecteurs de cette régulation.\n3) À $38\\ °\\text{C}$, l'air ne peut plus refroidir le corps par rayonnement ni par convection. Calculer la puissance évacuée par une sudation de $1\\text{ L}$ par heure et la comparer à la chaleur produite.\n4) Pourquoi l'ouvrier doit-il boire régulièrement, et quel risque y a-t-il s'il ne compense pas ses pertes ? Pourquoi la sudation est-elle moins efficace dans l'air très humide ?",
+      "corrige_etapes": [
+        "1) L'homéostasie est le maintien relatif de la constance des paramètres du milieu intérieur malgré les variations du milieu extérieur. Ici, la grandeur régulée est la température interne du corps (environ $37\\ °\\text{C}$).",
+        "2) Les capteurs sont les thermorécepteurs (cutanés et centraux) ; le centre intégrateur est l'hypothalamus ; les effecteurs sont les glandes sudoripares (sueur), les vaisseaux de la peau (vasodilatation) et, en cas de froid, les muscles (frissons).",
+        "3) $1\\text{ L}$ de sueur évaporé par heure absorbe $2\\,400\\text{ kJ}$ en $3\\,600\\text{ s}$ : $P = \\frac{2\\,400 \\times 10^3}{3\\,600} \\approx 667\\text{ W}$. C'est presque la chaleur produite ($700\\text{ W}$) : la sudation compense à peu près l'effort, la température reste stable.",
+        "4) La sudation fait perdre de l'eau et des sels minéraux ; sans compensation, le volume sanguin diminue, d'où fatigue, crampes, malaise, et risque de coup de chaleur si la température interne s'élève. Dans l'air très humide, la sueur s'évapore peu : elle ruisselle sans refroidir, la régulation est moins efficace et le risque de surchauffe augmente."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

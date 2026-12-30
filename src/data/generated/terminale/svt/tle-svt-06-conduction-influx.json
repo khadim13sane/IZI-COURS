@@ -251,6 +251,19 @@
         "3) Les fibres A sont myélinisées : l'influx saute de nœud de Ranvier en nœud de Ranvier (conduction saltatoire), ce qui accélère la propagation. Les fibres C, amyélinisées, conduisent de proche en proche et donc lentement."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Application",
+      "titre": "Mesurer la vitesse de conduction nerveuse à l'hôpital de Fann",
+      "enonce": "Dans un service de neurologie de Dakar, un médecin mesure la vitesse de conduction d'un nerf moteur du bras chez deux patients. Il stimule le nerf en deux points distants de $24\\text{ cm}$ (coude puis poignet) et note le délai entre la stimulation et la contraction du muscle de la main (latence). Les valeurs sont choisies pour l'exercice.\n- Patient A : latence avec stimulation au coude : 10,2 ms | au poignet : 6,2 ms\n- Patient B : latence avec stimulation au coude : 12,8 ms | au poignet : 6,8 ms\n1) Expliquer pourquoi la différence des deux latences permet de s'affranchir du temps de transmission à la jonction neuromusculaire et de la contraction musculaire.\n2) Calculer la vitesse de conduction dans le nerf de chaque patient.\n3) Chez l'adulte sain, cette vitesse est supérieure à $50\\text{ m.s}^{-1}$ pour une fibre myélinisée. Que peut-on dire de chaque patient ? Proposer une cause pour le patient B.\n4) Une fibre amyélinique conduit à environ $1\\text{ m.s}^{-1}$. Comparer le temps mis par l'influx pour parcourir $1{,}2\\text{ m}$ dans une fibre myélinisée ($60\\text{ m.s}^{-1}$) et dans une fibre amyélinique. Quel est l'intérêt de la myéline ?",
+      "corrige_etapes": [
+        "1) Dans chaque mesure, la latence comprend le trajet de l'influx dans le nerf, le délai de transmission synaptique à la plaque motrice et le temps de réponse du muscle. Ces deux derniers termes sont les mêmes pour les deux points de stimulation : en faisant la différence, ils s'annulent. Il ne reste que le temps de propagation sur les $24\\text{ cm}$ séparant les points.",
+        "2) Patient A : $\\Delta t = 10{,}2 - 6{,}2 = 4{,}0\\text{ ms}$ donc $v = \\frac{0{,}24}{4{,}0 \\times 10^{-3}} = 60\\text{ m.s}^{-1}$. Patient B : $\\Delta t = 12{,}8 - 6{,}8 = 6{,}0\\text{ ms}$ donc $v = \\frac{0{,}24}{6{,}0 \\times 10^{-3}} = 40\\text{ m.s}^{-1}$.",
+        "3) Le patient A a une conduction normale. Le patient B a une conduction ralentie ($40 < 50\\text{ m.s}^{-1}$), ce qui évoque une atteinte de la gaine de myéline du nerf (démyélinisation), par exemple une neuropathie liée à un diabète ancien ou à une carence. Seul un examen complet permet de poser le diagnostic.",
+        "4) Fibre myélinisée : $t = \\frac{1{,}2}{60} = 0{,}020\\text{ s} = 20\\text{ ms}$. Fibre amyélinique : $t = \\frac{1{,}2}{1} = 1{,}2\\text{ s}$, soit $60$ fois plus. La myéline permet la conduction saltatoire (l'influx saute d'un nœud de Ranvier au suivant) : l'information circule très vite, ce qui est vital pour un réflexe de retrait ou pour un mouvement rapide."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

@@ -257,6 +257,14 @@
         "3) $Vv \\times vv$ donne $\\frac{1}{2}Vv$ (violets) et $\\frac{1}{2}vv$ (blancs) : environ $25$ plants violets et $25$ blancs sur $50$. Le test-cross avec un homozygote récessif révèle le génotype d'un individu de phénotype dominant : le rapport $1 : 1$ prouve que le plant testé est hétérozygote."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "niveau": "Approfondissement",
+      "titre": "Croisement de deux variétés de niébé à Louga",
+      "enonce": "Un chercheur d'une station agricole du Sénégal étudie deux caractères du niébé : la couleur de la gousse (verte $V$, jaune $v$) et l'aspect de la graine (lisse $L$, ridée $r$). Il croise une lignée pure à gousses vertes et graines lisses avec une lignée pure à gousses jaunes et graines ridées. Les génotypes et les effectifs sont choisis pour l'exercice. Les deux gènes sont situés sur deux paires de chromosomes différentes.\n1) Donner le génotype des parents et celui des plantes de la première génération $F_1$. Quel est leur phénotype ?\n2) Les plantes $F_1$ sont autofécondées. Dresser l'échiquier de croisement et donner les proportions phénotypiques attendues en $F_2$.\n3) Sur $1\\,600$ plantes de $F_2$, quels effectifs attend-on pour chaque phénotype ?\n4) Pour vérifier le génotype d'une plante $F_2$ à gousses vertes et graines lisses, on la croise avec une plante à gousses jaunes et graines ridées (test-cross). Quels résultats observe-t-on si elle est de génotype $\\frac{VL}{vr}$ (double hétérozygote) ? Et si elle est homozygote pour les deux gènes ?",
+      "corrige": "1) Parents : $\\frac{VL}{VL}$ et $\\frac{vr}{vr}$ (lignées pures). Tous les gamètes sont $VL$ pour l'un et $vr$ pour l'autre : la $F_1$ est $\\frac{VL}{vr}$ hétérozygote pour les deux gènes, de phénotype [gousse verte, graine lisse], ce qui montre que $V$ domine $v$ et $L$ domine $r$. Les plantes de $F_1$ sont toutes identiques.\n2) Chaque plante $F_1$ produit quatre types de gamètes équiprobables $VL$, $Vr$, $vL$, $vr$ (chacun $\\frac{1}{4}$) du fait de l'indépendance des gènes. L'échiquier $4 \\times 4$ donne $16$ combinaisons : $\\frac{9}{16}$ [verte, lisse], $\\frac{3}{16}$ [verte, ridée], $\\frac{3}{16}$ [jaune, lisse] et $\\frac{1}{16}$ [jaune, ridée].\n3) Sur $1\\,600$ plantes : $900$ [verte, lisse], $300$ [verte, ridée], $300$ [jaune, lisse], $100$ [jaune, ridée].\n4) Une plante $\\frac{VL}{vr}$ donne quatre sortes de gamètes équiprobables, alors que le testeur $\\frac{vr}{vr}$ n'en donne qu'un ($vr$) : la descendance comprend les quatre phénotypes en proportions égales ($\\frac{1}{4}$ chacun). Si la plante est homozygote $\\frac{VL}{VL}$, tous ses descendants sont [verte, lisse]. Un test-cross révèle ainsi les gamètes produits par la plante testée.",
+      "necessite_schema": false
     }
   ],
   "quiz": [

@@ -241,6 +241,19 @@
         "3) Le curare empêche l'acétylcholine d'agir : la fibre musculaire n'est plus stimulée, d'où une paralysie flasque. L'insecticide produit l'effet inverse (stimulation excessive et continue). Dans les deux cas la transmission synaptique est perturbée, et la mort peut venir d'une atteinte des muscles respiratoires."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Application",
+      "titre": "Intoxication d'un maraîcher des Niayes par un pesticide",
+      "enonce": "Un maraîcher des Niayes est amené au centre de santé après avoir pulvérisé un insecticide organophosphoré sans protection. Il présente des contractions musculaires incontrôlées, une salivation abondante et un ralentissement du rythme cardiaque. On sait que ce type de produit inhibe l'acétylcholinestérase, enzyme qui dégrade l'acétylcholine dans la fente synaptique. Un expérimentateur étudie une synapse neuromusculaire isolée.\n- Sans produit : un potentiel d'action présynaptique provoque un potentiel de plaque motrice qui dure environ $5\\text{ ms}$, et la libération d'acétylcholine cesse en $2\\text{ ms}$.\n- Avec l'insecticide : le même stimulus provoque un potentiel de plaque motrice qui dure environ $50\\text{ ms}$, avec de nouveaux potentiels d'action musculaires en salves.\n1) Rappeler les étapes de la transmission synaptique neuromusculaire, depuis le potentiel d'action présynaptique jusqu'à la contraction.\n2) Expliquer, à partir des résultats expérimentaux, pourquoi le muscle se contracte de façon prolongée et incontrôlée en présence de l'insecticide.\n3) L'atropine, qui bloque les récepteurs de l'acétylcholine du système parasympathique (cœur, glandes), est utilisée dans le traitement. Quel symptôme du maraîcher en explique l'utilisation ?\n4) Quelles mesures de prévention peut-on recommander aux maraîchers ?",
+      "corrige_etapes": [
+        "1) Le potentiel d'action arrive à la terminaison présynaptique, ouvre des canaux calciques ; les ions $\\text{Ca}^{2+}$ entrent et provoquent la fusion des vésicules avec la membrane : l'acétylcholine est libérée dans la fente synaptique. Elle se fixe sur les récepteurs de la membrane postsynaptique, ce qui ouvre des canaux cationiques et crée un potentiel de plaque motrice. S'il atteint le seuil, il déclenche un potentiel d'action musculaire, puis la contraction. L'acétylcholine est ensuite détruite par l'acétylcholinestérase, ce qui arrête le signal.",
+        "2) Avec l'insecticide, l'enzyme est inhibée : l'acétylcholine n'est plus dégradée et reste dans la fente. Elle continue à stimuler les récepteurs, d'où un potentiel de plaque motrice dix fois plus long ($50$ au lieu de $5\\text{ ms}$) et des potentiels d'action musculaires répétés : le muscle reste contracté et présente des contractions incontrôlées.",
+        "3) La salivation abondante et le ralentissement du rythme cardiaque traduisent un excès d'acétylcholine sur les récepteurs parasympathiques. L'atropine bloque ces récepteurs et diminue ces symptômes, sans agir sur la plaque motrice du muscle strié.",
+        "4) Porter gants, masque et vêtements de protection, respecter les doses et les délais avant récolte, ne pas manger ni boire pendant la pulvérisation, se laver après le travail, stocker les produits hors de portée des enfants et ne jamais réutiliser les contenants pour l'eau ou les aliments."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

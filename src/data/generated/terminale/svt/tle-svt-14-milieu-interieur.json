@@ -286,6 +286,19 @@
         "3) La diarrhée fait perdre de l'eau et des sels minéraux, ce qui diminue le volume du plasma et modifie le milieu intérieur. La solution de réhydratation compense ces pertes : le glucose facilite l'absorption intestinale du sodium et de l'eau, ce qui rétablit le volume et la composition du milieu intérieur."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Application",
+      "titre": "Déshydratation d'un enfant par diarrhée",
+      "enonce": "Un enfant de $20\\text{ kg}$, vu dans un poste de santé de la banlieue de Dakar, souffre d'une diarrhée aiguë. Avant la maladie, son hématocrite (part du volume sanguin occupée par les globules) était de $40\\ \\%$. Une prise de sang pendant la crise donne $52\\ \\%$. On admet que son volume sanguin habituel est de $80\\text{ mL}$ par kg et que le nombre de globules ne varie pas. Ces valeurs sont choisies pour l'exercice.\n1) Définir le milieu intérieur et citer ses trois compartiments.\n2) Calculer le volume sanguin initial, puis le volume de globules.\n3) Calculer le volume sanguin pendant la crise et la perte d'eau (plasma) correspondante.\n4) Expliquer le danger d'une telle perte pour l'organisme et pourquoi la solution de réhydratation orale (eau, sel et sucre) est efficace.",
+      "corrige_etapes": [
+        "1) Le milieu intérieur est l'ensemble des liquides qui baignent les cellules de l'organisme et dont la composition reste à peu près constante. Il comprend le sang (plasma), la lymphe et le liquide interstitiel (qui est en contact direct avec les cellules).",
+        "2) $V_{\\text{sang}} = 20 \\times 80 = 1\\,600\\text{ mL} = 1{,}6\\text{ L}$. Volume de globules : $0{,}40 \\times 1{,}6 = 0{,}64\\text{ L}$.",
+        "3) Pendant la crise, les globules représentent $52\\ \\%$ du volume : $V' = \\frac{0{,}64}{0{,}52} \\approx 1{,}23\\text{ L}$. La perte est $1{,}6 - 1{,}23 \\approx 0{,}37\\text{ L}$, soit environ $370\\text{ mL}$ d'eau perdue par le plasma (près de $23\\ \\%$ du volume sanguin).",
+        "4) Avec moins de plasma, le sang est plus épais, le volume sanguin et la pression artérielle baissent, les organes sont moins irrigués et la composition du milieu intérieur se dérègle (sels minéraux, glycémie) : c'est un danger de choc, surtout chez l'enfant. La solution de réhydratation orale apporte de l'eau, du sel et du glucose : le glucose favorise l'absorption intestinale du sodium et donc de l'eau, ce qui rétablit le volume et la composition du milieu intérieur."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

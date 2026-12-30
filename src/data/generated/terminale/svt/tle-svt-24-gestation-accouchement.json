@@ -272,6 +272,14 @@
         "3) À terme, l'utérus devient plus sensible à l'ocytocine. Les contractions utérines débutantes dilatent le col, ce qui stimule la sécrétion d'ocytocine par l'hypophyse postérieure : les contractions s'amplifient (rétrocontrôle positif) jusqu'à l'expulsion du bébé, puis du placenta (délivrance)."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "niveau": "Application",
+      "titre": "Suivre une grossesse au centre de santé",
+      "enonce": "Au centre de santé de Pikine, une sage-femme suit une femme dont les dernières règles ont débuté le $10$ mars. La grossesse dure environ $280$ jours à partir du premier jour des dernières règles.\n1) Déterminer la date probable de l'accouchement.\n2) À $6$ mois de grossesse, la femme prend des suppléments de fer. Expliquer, en utilisant le rôle du placenta, comment l'oxygène et les nutriments passent de la mère au fœtus sans que les sangs ne se mélangent.\n3) Citer le rôle de l'hormone hCG au début de la grossesse et celui de la progestérone pendant la gestation.\n4) Décrire les trois phases de l'accouchement. Quelle hormone déclenche et entretient les contractions de l'utérus, et pourquoi la tétée du nouveau-né favorise-t-elle ensuite le retour de l'utérus à son état antérieur ?",
+      "corrige": "1) $280$ jours après le $10$ mars, on arrive au $15$ décembre (de mars à décembre : $21 + 30 + 31 + 30 + 31 + 31 + 30 + 31 + 30 = 265$ jours jusqu'au $30$ novembre, puis $15$ jours de décembre). La date probable est donc autour du $15$ décembre ; l'accouchement a lieu, en pratique, à quelques jours près.\n2) Dans le placenta, le sang maternel (dans les lacunes sanguines) et celui du fœtus (dans les villosités) circulent côte à côte, séparés par une fine paroi : les échanges se font par diffusion à travers cette paroi (oxygène, glucose, acides aminés, fer de la mère vers le fœtus ; dioxyde de carbone et déchets en sens inverse). Les deux sangs ne se mélangent pas.\n3) La hCG, produite par l'embryon puis le placenta, maintient le corps jaune au début de la grossesse (et sert de test de grossesse). La progestérone maintient l'endomètre, inhibe les contractions et empêche de nouvelles ovulations.\n4) Les trois phases sont : la dilatation du col (contractions régulières), l'expulsion du bébé, puis la délivrance (expulsion du placenta). L'ocytocine stimule les contractions de l'utérus. Pendant la tétée, la succion provoque une libération d'ocytocine, qui contracte l'utérus et limite les saignements après l'accouchement.",
+      "necessite_schema": false
     }
   ],
   "quiz": [

@@ -302,6 +302,19 @@
         "3) La spermatogenèse commence à la puberté, se poursuit toute la vie, dure environ deux mois et demi et donne $4$ spermatozoïdes par cellule initiale, en très grand nombre. L'ovogenèse débute avant la naissance, se bloque, reprend à la puberté de façon cyclique, et ne donne qu'un seul ovule fonctionnel (plus des globules polaires) à chaque cycle."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Application",
+      "titre": "Lire un spermogramme à Dakar",
+      "enonce": "Un homme consulte pour une infertilité dans un centre de Dakar. Son spermogramme indique : volume de l'éjaculat $3\\text{ mL}$, concentration $5 \\times 10^6$ spermatozoïdes par mL, dont $40\\ \\%$ mobiles. Le laboratoire précise que le seuil de référence de concentration est d'environ $15 \\times 10^6$ par mL (valeurs choisies pour l'exercice). Le patient a eu un accès de fièvre élevée lors d'un paludisme environ $2$ mois et demi avant l'examen.\n1) Calculer le nombre total de spermatozoïdes dans l'éjaculat et le nombre de spermatozoïdes mobiles. Comparer à la référence.\n2) Décrire brièvement les étapes de la spermatogenèse dans le testicule et le lieu où elles se déroulent.\n3) La spermatogenèse dure environ $74$ jours. Expliquer pourquoi la fièvre peut avoir un effet visible plusieurs semaines plus tard et pourquoi un nouvel examen est conseillé dans quelques mois.\n4) Pourquoi la température des testicules (environ $2$ à $3\\ °\\text{C}$ sous celle du corps) est-elle importante ?",
+      "corrige_etapes": [
+        "1) Nombre total : $3 \\times 5 \\times 10^6 = 15 \\times 10^6$ spermatozoïdes. Spermatozoïdes mobiles : $0{,}40 \\times 15 \\times 10^6 = 6 \\times 10^6$. La concentration $5 \\times 10^6\\text{ mL}^{-1}$ est trois fois plus faible que le seuil de référence ($15 \\times 10^6\\text{ mL}^{-1}$) : l'homme présente une oligospermie.",
+        "2) Dans les tubes séminifères : multiplication des spermatogonies (mitoses), croissance en spermatocytes I, méiose (spermatocytes II puis spermatides, haploïdes), puis différenciation (spermiogenèse) des spermatides en spermatozoïdes qui gagnent l'épididyme où ils acquièrent leur mobilité.",
+        "3) Les spermatozoïdes présents dans l'éjaculat ont été formés pendant les semaines précédentes : une cellule en cours de spermatogenèse au moment de la fièvre n'arrive à maturité que plusieurs semaines plus tard, ce qui explique le décalage de $2$ mois et demi. L'effet d'un épisode passager disparaît quand une nouvelle série de cellules saines a achevé sa formation ; refaire l'examen après plus de $74$ jours permet de savoir si l'anomalie persiste.",
+        "4) La spermatogenèse n'a lieu normalement qu'à une température inférieure à celle du corps. Les bourses maintiennent cette température plus basse ; la chaleur excessive (fièvre, vêtements très serrés, chaleur prolongée) perturbe la production de spermatozoïdes."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
