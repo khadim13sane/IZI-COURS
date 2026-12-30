@@ -1,0 +1,480 @@
+{
+  "id": "4eme-geo-13-amerique-unites-naturelles",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 13,
+  "titre_chapitre": "Les unités naturelles de l’Amérique",
+  "duree_heures": 1,
+  "objectifs_pedagogiques": [
+    "Décrire les grandes unités de relief.",
+    "Nommer les grands fleuves et lacs.",
+    "Associer climats et milieux naturels.",
+    "Citer des risques naturels."
+  ],
+  "prerequis": [
+    "Localisation de l’Amérique (chapitre 12).",
+    "Notions de relief et de climat.",
+    "Lire une coupe topographique."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle est la grande chaîne de montagnes de l’Ouest de l’Amérique du Sud ?",
+      "options": [
+        "Les Alpes",
+        "Les Andes",
+        "L’Atlas",
+        "L’Oural"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les Andes."
+    },
+    {
+      "question": "Quel est le plus grand fleuve d’Amérique du Sud ?",
+      "options": [
+        "Le Nil",
+        "L’Amazone",
+        "Le Rhin",
+        "Le Sénégal"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’Amazone."
+    },
+    {
+      "question": "Quel climat règne près de l’équateur ?",
+      "options": [
+        "Polaire",
+        "Équatorial",
+        "Désertique",
+        "Tempéré"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un climat équatorial chaud et humide."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Un relief en trois bandes",
+      "introduction": [
+        "De l’Ouest à l’Est, le relief américain se découpe en bandes presque parallèles du Nord au Sud : une immense cordillère, de vastes plaines, puis de vieux massifs. Cette organisation simple permet de lire facilement les cartes du continent."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "La cordillère de l’Ouest",
+          "contenu": [
+            "Sur toute la façade pacifique s’étire la **cordillère** américaine : les **Rocheuses** en Amérique du Nord, la Sierra Madre au Mexique, les **Andes** en Amérique du Sud. Les Andes sont longues d’environ **7 000 km** et culminent à l’Aconcagua (Argentine), à près de 6 960 m, le plus haut sommet américain. Ces montagnes sont **jeunes** et encore actives : elles résultent du choc entre plaques tectoniques.",
+            "Elles abritent de nombreux **volcans** et connaissent des **séismes** fréquents, notamment au Chili, au Pérou, au Mexique et en Californie. Le Sénégal n’est pas concerné : son relief est plat et ancien, ce qui rend la comparaison instructive. Les montagnes américaines sont aussi une réserve de minerais (cuivre au Chili, argent au Mexique) et d’eau, car elles retiennent la neige et alimentent les fleuves."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Plaines centrales et vieux massifs",
+          "contenu": [
+            "Au centre s’étendent de très vastes **plaines** : les Grandes Plaines d’Amérique du Nord, drainées par le **Mississippi** et le Missouri, la plaine amazonienne, celles de l’Orénoque et du Paraná. Ce sont des zones fertiles et faciles à cultiver : blé, maïs et soja y alimentent une grande partie du monde. À l’Est se dressent des massifs anciens et usés : les **Appalaches** en Amérique du Nord, le **plateau des Guyanes** et le **plateau brésilien** en Amérique du Sud, bien moins hauts que les Andes."
+          ],
+          "attention": "Méthode et pièges fréquents : ne placez pas les montagnes jeunes (Rocheuses, Andes) à l’Est. La cordillère se trouve à l’Ouest, le long du Pacifique, et les vieux massifs à l’Est. Pour décrire un relief, utilisez toujours trois éléments : situation, altitude et âge. Évitez enfin de dire « le Mississippi est le plus long fleuve d’Amérique » sans préciser qu’avec son affluent le Missouri, il est comparable à l’Amazone par la longueur mais très inférieur par le débit."
+        }
+      ],
+      "schema_ids": [
+        "4e-geo-13-coupe"
+      ]
+    },
+    {
+      "titre": "Des fleuves, des climats et des milieux variés",
+      "introduction": [
+        "Comme l’Amérique s’étend de l’Arctique à la Terre de Feu, elle possède presque tous les climats de la planète, du froid polaire au chaud humide."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Grands fleuves et lacs",
+          "contenu": [
+            "L’**Amazone** est le fleuve au plus grand débit du monde : il apporte à l’Atlantique plus d’eau que n’importe quel autre. Il traverse la plus grande forêt tropicale de la planète, l’**Amazonie**, qu’on surnomme « poumon de la Terre » à cause de sa végétation et de sa biodiversité. En Amérique du Nord, le Mississippi et le Saint-Laurent drainent le continent, et les **Grands Lacs** (Supérieur, Michigan, Huron, Érié, Ontario), partagés entre le Canada et les États-Unis, forment la plus grande réserve d’eau douce de surface du monde. Les **chutes du Niagara** attirent des millions de visiteurs. Au Sénégal, le fleuve Sénégal (1 750 km) paraît modeste à côté de l’Amazone, long d’environ 6 400 km."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Climats et milieux naturels",
+          "contenu": [
+            "Au Nord, le climat **polaire** et subpolaire règne sur le Grand Nord canadien et l’Alaska : toundra et forêt de conifères (taïga). Au centre-Nord, le climat **tempéré** donne les prairies et forêts mixtes des États-Unis. Au Sud des États-Unis et au Mexique, des zones sont **arides** (déserts du Nevada, du Sonora). La zone intertropicale est chaude : le climat **équatorial** couvre l’Amazonie (forêt dense, pluies toute l’année), le climat **tropical** couvre le Brésil central (savane, ou *cerrado*) et les Caraïbes. Au Sud, le climat redevient **tempéré** et **froid** en Patagonie et en Terre de Feu, avec des steppes froides et glaciers. Sur la côte pacifique de l’Amérique du Sud, le désert d’**Atacama** au Chili est l’un des plus secs du monde, à cause de l’influence d’un courant froid.",
+            "Les contrastes d’altitude expliquent aussi la répartition des activités. Dans les Andes, des villes comme La Paz ou Quito se situent à plus de 2 500 m d’altitude, où l’air est plus rare et le climat plus frais malgré la proximité de l’équateur : la température baisse d’environ un degré tous les 150 mètres. On étage ainsi les cultures, des plantations de bananes et de canne à sucre dans les vallées chaudes jusqu’aux pommes de terre et aux pâturages en altitude. Ce principe d’**étagement** n’existe pas au Sénégal, dont le point culminant ne dépasse pas quelques centaines de mètres.",
+            "Ces milieux sont exposés à des **risques naturels** : ouragans qui frappent les Caraïbes et le Sud-Est des États-Unis (Katrina en 2005), tornades dans les Grandes Plaines, séismes et éruptions volcaniques dans la cordillère, incendies et sécheresses, inondations de l’Amazone. Le réchauffement climatique aggrave ces phénomènes."
+          ],
+          "methode": {
+            "titre": "Décrire un paysage américain",
+            "etapes": [
+              "Situer le paysage (Ouest, centre, Est ; Nord ou Sud).",
+              "Décrire le relief (montagne, plaine, plateau) et l’altitude.",
+              "Nommer le climat et la végétation.",
+              "Citer un risque ou une ressource."
+            ]
+          },
+          "tableau": {
+            "titre": "Climats, milieux et exemples",
+            "headers": [
+              "Climat",
+              "Milieu naturel",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Polaire",
+                "Toundra, glace",
+                "Alaska, Nord du Canada"
+              ],
+              [
+                "Tempéré",
+                "Prairies, forêts",
+                "États-Unis, Argentine (Pampa)"
+              ],
+              [
+                "Aride",
+                "Déserts",
+                "Atacama, Sonora"
+              ],
+              [
+                "Tropical",
+                "Savane, cerrado",
+                "Brésil central, Caraïbes"
+              ],
+              [
+                "Équatorial",
+                "Forêt dense",
+                "Amazonie"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Des ressources et des défis",
+      "introduction": [
+        "Les milieux américains offrent des richesses importantes, mais leur exploitation pose des problèmes écologiques."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Ressources et protection de la nature",
+          "contenu": [
+            "Le sous-sol américain recèle du **pétrole** (États-Unis, Venezuela, Mexique, Canada), du **cuivre** (Chili, Pérou), de l’**or** et du **fer** (Brésil). Les plaines et les eaux fournissent l’agriculture et la pêche : le Pérou est l’un des premiers pays de pêche du monde, et la gestion de cette ressource rappelle celle des eaux sénégalaises, où la pêche fait vivre des dizaines de milliers de familles de Saint-Louis à Mbour.",
+            "Ces richesses entraînent des **déforestations** en Amazonie, de la pollution minière et la disparition d’espèces. Des **parcs nationaux** comme Yellowstone (États-Unis) ou des réserves protègent des milieux fragiles. La question de la forêt amazonienne concerne le monde entier, car elle influence le climat et la biodiversité de la planète, y compris celle de l’Afrique."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Comparer deux fleuves",
+              "enonce": "L’Amazone mesure environ 6 400 km et le fleuve Sénégal 1 750 km. Combien de fois l’Amazone est-il plus long ?",
+              "etapes": [
+                "On divise : $\\dfrac{6\\,400}{1\\,750} \\approx 3{,}7$."
+              ],
+              "conclusion": "L’Amazone est environ 3,7 fois plus long que le fleuve Sénégal."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Les trois bandes de relief",
+      "enonce": "Citez, d’Ouest en Est, les trois grandes unités de relief de l’Amérique avec un exemple pour chacune.",
+      "corrige_etapes": [
+        "À l’Ouest : la cordillère (Rocheuses, Andes), jeune et haute.",
+        "Au centre : de vastes plaines (Grandes Plaines, plaine amazonienne).",
+        "À l’Est : de vieux massifs usés (Appalaches, plateau brésilien)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Les grands fleuves",
+      "enonce": "Citez deux grands fleuves américains et un lac célèbre.",
+      "corrige_etapes": [
+        "L’Amazone en Amérique du Sud, le Mississippi en Amérique du Nord.",
+        "Les Grands Lacs, partagés entre le Canada et les États-Unis, sont les plus grands lacs d’eau douce.",
+        "L’Amazone a le plus fort débit du monde."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Comparer deux fleuves",
+      "enonce": "L’Amazone mesure 6 400 km et le Mississippi-Missouri environ 6 300 km. Calculez leur différence.",
+      "corrige_etapes": [
+        "On soustrait : $6\\,400 - 6\\,300 = 100$ km.",
+        "Les deux fleuves ont des longueurs voisines, mais l’Amazone a un débit bien supérieur.",
+        "Le fleuve Sénégal (1 750 km) est plus de trois fois plus court que chacun."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Pourquoi des séismes ?",
+      "enonce": "Pourquoi la côte pacifique de l’Amérique connaît-elle séismes et volcans alors que le Sénégal n’en connaît presque pas ?",
+      "corrige_etapes": [
+        "La cordillère se situe à la rencontre de plaques tectoniques, qui se heurtent et se déforment.",
+        "Ces zones instables produisent des séismes et des volcans, par exemple au Chili ou en Californie.",
+        "Le Sénégal repose sur une zone ancienne et stable, loin de ces limites de plaques."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "L’Amazonie",
+      "enonce": "Présentez l’Amazonie : climat, végétation et menaces.",
+      "corrige_etapes": [
+        "Elle a un climat équatorial chaud, avec des pluies toute l’année, et une forêt dense.",
+        "C’est la plus grande forêt tropicale du monde, très riche en espèces animales et végétales.",
+        "Elle est menacée par la déforestation due à l’élevage, aux cultures et aux mines, ce qui touche le climat mondial."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Décrire les milieux de l’Amérique",
+      "enonce": "Sujet : décrivez en une dizaine de lignes le relief, les fleuves, les climats et les risques de l’Amérique.",
+      "corrige_etapes": [
+        "Le relief est organisé en trois bandes : cordillère à l’Ouest, plaines au centre, vieux massifs à l’Est.",
+        "Les grands fleuves sont l’Amazone et le Mississippi, et les Grands Lacs forment une immense réserve d’eau douce.",
+        "Les climats vont du polaire au Nord à l’équatorial en Amazonie et au tempéré au Sud, avec des déserts comme l’Atacama.",
+        "Les risques naturels sont les séismes, volcans, ouragans et tornades. Le réchauffement climatique les aggrave.",
+        "Contrôle : trois unités de relief, deux fleuves, climats, risques."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est la grande chaîne de l’Amérique du Sud ?",
+      "options": [
+        "Les Rocheuses",
+        "Les Andes",
+        "Les Alpes",
+        "L’Oural"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les Andes, environ 7 000 km."
+    },
+    {
+      "question": "Quel fleuve a le plus grand débit du monde ?",
+      "options": [
+        "Le Nil",
+        "L’Amazone",
+        "Le Mississippi",
+        "Le Sénégal"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’Amazone."
+    },
+    {
+      "question": "Quel est le plus haut sommet américain ?",
+      "options": [
+        "Mont Blanc",
+        "Aconcagua",
+        "Kilimandjaro",
+        "Everest"
+      ],
+      "correctIndex": 1,
+      "explanation": "Aconcagua, près de 6 960 m."
+    },
+    {
+      "question": "Quel climat règne en Amazonie ?",
+      "options": [
+        "Polaire",
+        "Équatorial",
+        "Désertique",
+        "Méditerranéen"
+      ],
+      "correctIndex": 1,
+      "explanation": "Chaud et humide toute l’année."
+    },
+    {
+      "question": "Où se trouvent les vieux massifs ?",
+      "options": [
+        "À l’Est",
+        "À l’Ouest",
+        "Au Nord polaire",
+        "Dans l’océan"
+      ],
+      "correctIndex": 0,
+      "explanation": "Appalaches, plateau brésilien."
+    },
+    {
+      "question": "Quel désert est l’un des plus secs du monde ?",
+      "options": [
+        "Atacama",
+        "Kalahari",
+        "Gobi",
+        "Namib"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le désert d’Atacama, au Chili."
+    },
+    {
+      "question": "Quels lacs se partagent le Canada et les États-Unis ?",
+      "options": [
+        "Les Grands Lacs",
+        "Le lac Rose",
+        "Le lac Tchad",
+        "Le lac Victoria"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les Grands Lacs."
+    },
+    {
+      "question": "Quel risque est fréquent aux Caraïbes ?",
+      "options": [
+        "Ouragans",
+        "Neige",
+        "Verglas",
+        "Avalanches"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les ouragans."
+    },
+    {
+      "question": "Pourquoi la cordillère connaît-elle des séismes ?",
+      "options": [
+        "Plaques tectoniques",
+        "Pluie",
+        "Vent",
+        "Marée"
+      ],
+      "correctIndex": 0,
+      "explanation": "À cause du choc des plaques."
+    },
+    {
+      "question": "Quel est le surnom de l’Amazonie ?",
+      "options": [
+        "Poumon de la Terre",
+        "Grenier du monde",
+        "Toit du monde",
+        "Cœur de l’Afrique"
+      ],
+      "correctIndex": 0,
+      "explanation": "À cause de sa végétation."
+    },
+    {
+      "question": "Quelle ressource produit le Chili ?",
+      "options": [
+        "Cuivre",
+        "Neige",
+        "Arachide",
+        "Phosphates"
+      ],
+      "correctIndex": 0,
+      "explanation": "Grand producteur de cuivre."
+    }
+  ],
+  "fiche_memo": [
+    "Trois bandes de relief : cordillère à l’Ouest, plaines au centre, vieux massifs à l’Est.",
+    "Andes : environ 7 000 km ; Aconcagua : près de 6 960 m.",
+    "Amazone : plus grand débit du monde ; Mississippi ; Grands Lacs.",
+    "Climats : polaire au Nord, tempéré, aride, tropical et équatorial.",
+    "Risques : séismes, volcans, ouragans, tornades.",
+    "Ressources : pétrole, cuivre, or, fer ; déforestation en Amazonie."
+  ],
+  "lexique": [
+    {
+      "terme": "Cordillère",
+      "definition": "Grande chaîne de montagnes."
+    },
+    {
+      "terme": "Plaque tectonique",
+      "definition": "Grande portion de l’écorce terrestre qui se déplace lentement."
+    },
+    {
+      "terme": "Débit",
+      "definition": "Volume d’eau qu’un fleuve transporte par seconde."
+    },
+    {
+      "terme": "Toundra",
+      "definition": "Végétation basse des régions polaires."
+    },
+    {
+      "terme": "Ouragan",
+      "definition": "Violente tempête tropicale avec vents très forts."
+    },
+    {
+      "terme": "Déforestation",
+      "definition": "Disparition de forêts coupées par l’homme."
+    },
+    {
+      "terme": "Biodiversité",
+      "definition": "Variété des espèces vivantes d’un milieu."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Propriété",
+      "front": "Où est la cordillère américaine ?",
+      "back": "À l’Ouest, le long du Pacifique."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Quel fleuve a le plus grand débit ?",
+      "back": "L’Amazone."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’une cordillère ?",
+      "back": "Une grande chaîne de montagnes."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Quels risques naturels en Amérique ?",
+      "back": "Séismes, volcans, ouragans, tornades."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Quel désert est très sec au Chili ?",
+      "back": "L’Atacama."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment décrire un paysage ?",
+      "back": "Situation, relief, climat, risque ou ressource."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 4 : L’Amérique",
+  "resume_court": "Décrire le relief, les grands fleuves, les climats et les milieux naturels de l’Amérique, et les risques naturels qui y sont liés.",
+  "schemas": [
+    {
+      "id": "4e-geo-13-coupe",
+      "titre": "Coupe schématique du relief américain",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Coupe schématique de l’Amérique d’Ouest en Est : cordillère à l’Ouest, grandes plaines au centre, vieux reliefs à l’Est, et climats associés\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Trois unités naturelles, d’Ouest en Est</text>\n  <polygon points=\"20,230 60,90 100,160 140,70 190,230\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <rect x=\"190\" y=\"190\" width=\"300\" height=\"40\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <polygon points=\"490,230 540,150 590,175 640,140 700,230\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <rect x=\"20\" y=\"230\" width=\"680\" height=\"14\" fill=\"#0F172A\"/>\n  <text x=\"105\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Cordillère</text><text x=\"105\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Rocheuses, Andes</text><text x=\"105\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">jeune et haute</text>\n  <text x=\"340\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Grandes plaines</text><text x=\"340\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Mississippi, Amazone, Paraná</text>\n  <text x=\"595\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Vieux massifs</text><text x=\"595\" y=\"136\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Appalaches, plateau brésilien</text>\n  <text x=\"105\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Pacifique</text><text x=\"595\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Atlantique</text>\n  <rect x=\"20\" y=\"275\" width=\"200\" height=\"36\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"120\" y=\"297\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Andes : 7 000 km de long</text>\n  <rect x=\"260\" y=\"275\" width=\"200\" height=\"36\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"297\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Amazone : plus grand débit du monde</text>\n  <rect x=\"500\" y=\"275\" width=\"200\" height=\"36\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"600\" y=\"297\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Climats : polaire au tropical</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "À l’Ouest, la cordillère jeune et haute (Rocheuses, Andes)."
+        },
+        {
+          "num": 2,
+          "label": "Au centre, les grandes plaines drainées par de grands fleuves."
+        },
+        {
+          "num": 3,
+          "label": "À l’Est, de vieux massifs usés (Appalaches, plateau brésilien)."
+        }
+      ]
+    }
+  ]
+}

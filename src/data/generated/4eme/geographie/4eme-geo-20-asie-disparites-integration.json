@@ -1,0 +1,474 @@
+{
+  "id": "4eme-geo-20-asie-disparites-integration",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 20,
+  "titre_chapitre": "Disparités économiques et sociales et intégration de l’Asie",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Distinguer trois groupes de pays en Asie.",
+    "Expliquer le rôle du Japon, de la Chine et de l’Inde.",
+    "Décrire les inégalités sociales.",
+    "Citer les organisations régionales (ASEAN, APEC, Ligue arabe, OPEP) et leurs limites."
+  ],
+  "prerequis": [
+    "Localisation et population de l’Asie (chapitres 17 et 19).",
+    "PIB, IDH (chapitre 15).",
+    "Intégration régionale (chapitres 11 et 16)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel pays asiatique est la deuxième économie du monde ?",
+      "options": [
+        "Le Japon",
+        "La Chine",
+        "L’Inde",
+        "La Corée du Sud"
+      ],
+      "correctIndex": 1,
+      "explanation": "La Chine."
+    },
+    {
+      "question": "Que signifie le sigle OPEP ?",
+      "options": [
+        "Organisation des pays exportateurs de pétrole",
+        "Office des pays d’Europe",
+        "Organisation de la paix",
+        "Opération pétrolière"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle regroupe des producteurs de pétrole."
+    },
+    {
+      "question": "Quel produit asiatique est consommé tous les jours au Sénégal ?",
+      "options": [
+        "Le riz",
+        "Le blé d’hiver",
+        "La pomme de terre",
+        "Le colza"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le riz importé d’Asie."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Trois Asies économiques",
+      "introduction": [
+        "Aucun continent n’est plus contrasté que l’Asie : on y trouve à la fois des pays parmi les plus riches du monde et d’autres parmi les plus pauvres. On distingue trois grands groupes."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les pays riches et innovants",
+          "contenu": [
+            "Le **Japon**, détruit à la fin de la Seconde Guerre mondiale, est redevenu en quelques décennies une très grande puissance industrielle : automobiles (Toyota), électronique (Sony), robots, trains à grande vitesse. La **Corée du Sud** (Samsung, Hyundai), **Taïwan** et **Singapour**, surnommés « dragons » ou « tigres » asiatiques, ont suivi le même chemin, avec une industrie tournée vers l’exportation et une main-d’œuvre très qualifiée. Les États pétroliers du **Golfe** (Qatar, Émirats arabes unis, Arabie saoudite) ont un PIB par habitant très élevé grâce au pétrole et au gaz, mais leur économie dépend de ces ressources.",
+            "Le succès de ces pays repose sur plusieurs facteurs : une forte épargne, des gouvernements qui ont planifié l’industrialisation, l’importation puis la copie des techniques, et un marché mondial ouvert à leurs produits. Aujourd’hui, leur population vieillit et leurs salaires ont augmenté, ce qui pousse les entreprises à déplacer certaines usines vers des pays moins chers, comme le Vietnam ou le Bangladesh. Les réussites asiatiques sont souvent citées en exemple par les dirigeants africains, y compris au Sénégal, dont le plan Sénégal émergent s’inspire en partie de ces modèles.",
+            "Ces pays ont en commun un fort investissement dans l’**éducation** et la **recherche**, ou une rente pétrolière qu’ils réinvestissent dans de grands projets : ports, aéroports et gratte-ciel, comme à Dubaï, où transitent aussi de nombreux voyageurs sénégalais."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les puissances émergentes",
+          "contenu": [
+            "La **Chine** est devenue en quelques décennies la **deuxième économie du monde** et le premier exportateur mondial de marchandises. Depuis 1978, elle a ouvert son économie : zones économiques spéciales sur la côte, usines de textile, de jouets, d’électronique, puis technologies avancées. L’**Inde**, première population du monde, a une forte croissance fondée sur les services informatiques (Bangalore) et une agriculture importante. Plusieurs États d’Asie du Sud-Est, **Vietnam**, **Thaïlande**, **Malaisie**, **Indonésie**, deviennent à leur tour des ateliers industriels. Ces pays sont dits **émergents**.",
+            "Mais leur richesse totale cache de fortes **inégalités** : la Chine de l’Est, urbaine et industrielle, est bien plus riche que la Chine de l’Ouest, rurale ; en Inde, des quartiers modernes côtoient de vastes bidonvilles. La pauvreté, qui a beaucoup reculé en Chine, reste forte en Inde. Le PIB par habitant chinois est d’environ 12 000 dollars et l’indien d’environ 2 500, soit près de cinq fois moins."
+          ],
+          "attention": "Méthode et pièges fréquents : l’Asie ne se résume pas à la Chine et au Japon. Un pays à fort PIB total (l’Inde) n’est pas forcément riche par habitant. Ne confondez pas pays émergent (en croissance rapide) et pays développé (déjà riche). Enfin, évitez les généralités du type « l’Asie est riche » : il faut toujours préciser le pays et l’indicateur utilisé (PIB total, PIB par habitant, IDH).",
+          "tableau": {
+            "titre": "Les trois groupes de pays d’Asie",
+            "headers": [
+              "Groupe",
+              "Exemples",
+              "Moteur économique",
+              "IDH"
+            ],
+            "rows": [
+              [
+                "Riches",
+                "Japon, Corée du Sud, Singapour, Qatar",
+                "Technologie, exportation, pétrole",
+                "Très élevé"
+              ],
+              [
+                "Émergents",
+                "Chine, Inde, Vietnam, Indonésie",
+                "Industrie, services, main-d’œuvre",
+                "Moyen à élevé"
+              ],
+              [
+                "Pauvres",
+                "Afghanistan, Népal, Yémen",
+                "Agriculture de subsistance",
+                "Faible"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "4e-geo-20-disparites"
+      ]
+    },
+    {
+      "titre": "Pauvreté et inégalités",
+      "introduction": [
+        "À l’autre bout, de nombreux États asiatiques restent pauvres et fragiles, et même dans les États riches les écarts sociaux sont importants."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Les pays pauvres et leurs freins",
+          "contenu": [
+            "L’**Afghanistan**, le **Yémen**, le **Népal**, le **Laos** ou le **Bangladesh** comptent parmi les pays les plus pauvres du continent. Plusieurs facteurs expliquent cette situation : les **conflits** (guerres en Afghanistan, au Yémen, en Syrie), l’**enclavement** et le relief difficile (Népal), la **dépendance à une agriculture** de subsistance, des **catastrophes naturelles** fréquentes et le manque d’infrastructures. La pauvreté se traduit par la sous-alimentation, un faible accès à l’école et aux soins, et de nombreux migrants vers les pays du Golfe ou l’Europe. Des facteurs voisins expliquent la pauvreté en Afrique de l’Ouest."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Inégalités sociales",
+          "contenu": [
+            "Dans tous les États, les **inégalités** sont fortes : entre villes et campagnes, entre hommes et femmes (accès à l’école et au travail), entre castes et groupes sociaux en Inde, et entre travailleurs étrangers et nationaux dans les pays du Golfe. Le **travail des enfants** et les bas salaires dans certaines usines sont aussi des problèmes sociaux graves."
+          ],
+          "methode": {
+            "titre": "Classer un État asiatique",
+            "etapes": [
+              "Relever son PIB par habitant et son IDH.",
+              "Le placer dans l’un des trois groupes (riche, émergent, pauvre).",
+              "Expliquer son moteur économique ou ses freins.",
+              "Citer une inégalité interne."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Des organisations régionales à l’intégration limitée",
+      "introduction": [
+        "Comme l’Europe, l’Amérique et l’Afrique, l’Asie compte des organisations régionales, mais elles sont moins intégrées."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "ASEAN, APEC, Ligue arabe et OPEP",
+          "contenu": [
+            "L’**ASEAN**, créée en **1967**, rassemble les pays d’Asie du Sud-Est (Indonésie, Thaïlande, Singapour, Vietnam, Philippines…) ; elle vise la paix, la croissance et le commerce, avec un projet de marché commun. L’**APEC** (1989) favorise le commerce autour du Pacifique, avec les États-Unis, la Chine, le Japon. La **Ligue arabe** (1945) réunit les États arabes d’Asie et d’Afrique, dont l’Égypte et le Maroc. L’**OPEP**, fondée en 1960, regroupe des pays producteurs de pétrole pour coordonner leur production et leurs prix. Le **Conseil de coopération du Golfe** (1981) associe les monarchies du Golfe.",
+            "Ces organisations restent moins intégrées que l’Union européenne : pas de monnaie commune, peu d’institutions, des rivalités (Chine-Inde, Arabie saoudite-Iran, tensions en mer de Chine méridionale) et des différences politiques considérables. L’Asie n’a pas d’organisation commune à tout le continent. Pour le Sénégal, les organisations d’Asie sont avant tout des partenaires commerciaux et énergétiques."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Comparer deux PIB par habitant",
+              "enonce": "Le PIB par habitant est d’environ 12 000 dollars en Chine et 2 500 dollars en Inde. Combien de fois le premier est-il supérieur au second ?",
+              "etapes": [
+                "On divise : $\\dfrac{12\\,000}{2\\,500} = 4{,}8$."
+              ],
+              "conclusion": "Le PIB par habitant de la Chine est environ 4,8 fois celui de l’Inde."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Classer des pays",
+      "enonce": "Classez : Japon, Afghanistan, Chine, Singapour, Népal dans trois groupes.",
+      "corrige_etapes": [
+        "Pays riches : le Japon et Singapour, à haute technologie, avec un IDH très élevé.",
+        "Pays émergent : la Chine, en croissance rapide grâce à l’industrie et aux exportations.",
+        "Pays pauvres : l’Afghanistan et le Népal, touchés par les conflits, l’enclavement et la pauvreté."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Organisations régionales",
+      "enonce": "Associez : ASEAN, OPEP, Ligue arabe avec leur objectif.",
+      "corrige_etapes": [
+        "ASEAN : coopération et commerce en Asie du Sud-Est (1967).",
+        "OPEP : coordination du pétrole entre pays producteurs (1960).",
+        "Ligue arabe : coopération entre États arabes (1945)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calculer un rapport",
+      "enonce": "Le PIB par habitant est de 35 000 dollars au Japon et 2 500 dollars en Inde. Combien de fois le premier est-il plus grand ?",
+      "corrige_etapes": [
+        "On divise : $\\dfrac{35\\,000}{2\\,500} = 14$.",
+        "Le PIB par habitant du Japon est 14 fois celui de l’Inde.",
+        "Cet écart traduit des niveaux de développement très différents au sein du même continent."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "La réussite de la Chine",
+      "enonce": "Expliquez comment la Chine est devenue la deuxième économie du monde.",
+      "corrige_etapes": [
+        "Depuis 1978, elle a ouvert son économie et créé des zones économiques spéciales sur la côte.",
+        "Elle a profité d’une main-d’œuvre nombreuse et peu coûteuse pour exporter des produits manufacturés.",
+        "Elle monte aujourd’hui en gamme avec les technologies avancées, mais garde de fortes inégalités entre l’Est et l’Ouest."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Pauvreté en Asie",
+      "enonce": "Donnez trois causes de la pauvreté de pays comme l’Afghanistan ou le Népal.",
+      "corrige_etapes": [
+        "Les conflits armés et l’instabilité politique.",
+        "L’enclavement et un relief difficile qui limitent les échanges.",
+        "Une agriculture de subsistance, des catastrophes naturelles et le manque d’infrastructures."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Les disparités en Asie",
+      "enonce": "Sujet : montrez que l’Asie est un continent de grands contrastes économiques et que son intégration reste limitée.",
+      "corrige_etapes": [
+        "On distingue des pays riches (Japon, Corée du Sud, Singapour, Golfe), des émergents (Chine, Inde) et des pays pauvres (Afghanistan, Népal).",
+        "La Chine est la deuxième économie du monde, mais ses régions de l’Ouest restent pauvres ; l’Inde a une forte croissance mais une grande pauvreté.",
+        "Des organisations existent (ASEAN, APEC, Ligue arabe, OPEP), mais l’intégration est plus faible qu’en Europe.",
+        "Il n’y a ni monnaie commune ni organisation continentale, et des rivalités persistent.",
+        "Contrôle : trois groupes, deux exemples chiffrés ou causes, organisations, limites."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est la deuxième économie du monde ?",
+      "options": [
+        "La Chine",
+        "Le Japon",
+        "L’Inde",
+        "La Corée"
+      ],
+      "correctIndex": 0,
+      "explanation": "La Chine."
+    },
+    {
+      "question": "En quelle année est créée l’ASEAN ?",
+      "options": [
+        "1967",
+        "1957",
+        "1975",
+        "2002"
+      ],
+      "correctIndex": 0,
+      "explanation": "1967."
+    },
+    {
+      "question": "Que regroupe l’OPEP ?",
+      "options": [
+        "Des pays producteurs de pétrole",
+        "Des pays enclavés",
+        "Des pays insulaires",
+        "Des pays du Sahel"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les pays exportateurs de pétrole."
+    },
+    {
+      "question": "Quel pays est surnommé un « dragon » asiatique ?",
+      "options": [
+        "Corée du Sud",
+        "Népal",
+        "Afghanistan",
+        "Yémen"
+      ],
+      "correctIndex": 0,
+      "explanation": "La Corée du Sud."
+    },
+    {
+      "question": "Quel pays est le plus pauvre ?",
+      "options": [
+        "Afghanistan",
+        "Japon",
+        "Singapour",
+        "Qatar"
+      ],
+      "correctIndex": 0,
+      "explanation": "Afghanistan."
+    },
+    {
+      "question": "Quel pays a une économie fondée sur les services informatiques ?",
+      "options": [
+        "L’Inde",
+        "Le Népal",
+        "Le Laos",
+        "Le Yémen"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’Inde (Bangalore)."
+    },
+    {
+      "question": "Qu’est-ce qu’un pays émergent ?",
+      "options": [
+        "Un pays en croissance rapide",
+        "Un pays sans habitants",
+        "Un pays insulaire",
+        "Un pays très ancien"
+      ],
+      "correctIndex": 0,
+      "explanation": "Croissance économique rapide."
+    },
+    {
+      "question": "Quelle organisation regroupe les États arabes ?",
+      "options": [
+        "Ligue arabe",
+        "ASEAN",
+        "APEC",
+        "OPEP"
+      ],
+      "correctIndex": 0,
+      "explanation": "Créée en 1945."
+    },
+    {
+      "question": "Quelle est la principale ressource du Golfe ?",
+      "options": [
+        "Le pétrole et le gaz",
+        "Le riz",
+        "Le cuivre",
+        "Le café"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pétrole et gaz."
+    },
+    {
+      "question": "L’intégration asiatique est…",
+      "options": [
+        "Moins avancée que l’UE",
+        "Plus avancée que l’UE",
+        "Totale",
+        "Inexistante"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pas de monnaie ni d’institutions communes."
+    },
+    {
+      "question": "Où est produit l’essentiel des marchandises exportées à bas prix vers le Sénégal ?",
+      "options": [
+        "En Chine",
+        "Au Groenland",
+        "En Antarctique",
+        "En Islande"
+      ],
+      "correctIndex": 0,
+      "explanation": "La Chine, premier exportateur mondial."
+    }
+  ],
+  "fiche_memo": [
+    "Trois Asies : riches (Japon, Corée, Singapour, Golfe), émergents (Chine, Inde), pauvres (Afghanistan, Népal).",
+    "Chine : deuxième économie du monde depuis son ouverture de 1978.",
+    "Inde : première population, services informatiques, forte pauvreté.",
+    "Inégalités : villes et campagnes, hommes et femmes, groupes sociaux.",
+    "ASEAN 1967, APEC 1989, Ligue arabe 1945, OPEP 1960.",
+    "Intégration moins avancée qu’en Europe : pas de monnaie commune."
+  ],
+  "lexique": [
+    {
+      "terme": "Pays émergent",
+      "definition": "Pays en forte croissance économique, en voie de rattraper les pays riches."
+    },
+    {
+      "terme": "Dragon asiatique",
+      "definition": "Pays récemment industrialisé d’Asie de l’Est (Corée du Sud, Taïwan, Singapour)."
+    },
+    {
+      "terme": "Zone économique spéciale",
+      "definition": "Région où l’État facilite l’installation d’entreprises, notamment étrangères."
+    },
+    {
+      "terme": "Rente pétrolière",
+      "definition": "Revenus tirés de la vente du pétrole."
+    },
+    {
+      "terme": "ASEAN",
+      "definition": "Association des nations de l’Asie du Sud-Est."
+    },
+    {
+      "terme": "OPEP",
+      "definition": "Organisation des pays exportateurs de pétrole."
+    },
+    {
+      "terme": "Enclavement",
+      "definition": "Absence d’accès direct à la mer."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Propriété",
+      "front": "Deuxième économie du monde ?",
+      "back": "La Chine."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un pays émergent ?",
+      "back": "Un pays en croissance rapide."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Créée en 1967 ?",
+      "back": "L’ASEAN."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Créée en 1960 ?",
+      "back": "L’OPEP."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Pays pauvres d’Asie ?",
+      "back": "Afghanistan, Népal, Yémen."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment classer un État ?",
+      "back": "PIB par habitant, IDH, moteur économique."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 5 : L’Asie",
+  "resume_court": "Comparer les niveaux de développement des États d’Asie, expliquer les réussites du Japon et de la Chine, les inégalités internes, et présenter les organisations régionales et leurs limites.",
+  "schemas": [
+    {
+      "id": "4e-geo-20-disparites",
+      "titre": "Disparités et organisations régionales en Asie",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des disparités en Asie : pays très riches (Japon, Corée du Sud, Singapour, Golfe), puissances émergentes (Chine, Inde), pays pauvres (Népal, Afghanistan), et organisations régionales ASEAN, APEC, Ligue arabe, OPEP\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Une Asie à plusieurs vitesses</text>\n  <rect x=\"20\" y=\"40\" width=\"210\" height=\"110\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"125\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Pays très riches</text><text x=\"125\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Japon, Corée du Sud</text><text x=\"125\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Singapour, Qatar, Émirats</text><text x=\"125\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Haute technologie ou pétrole</text><text x=\"125\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">IDH très élevé</text>\n  <rect x=\"255\" y=\"40\" width=\"210\" height=\"110\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Puissances émergentes</text><text x=\"360\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Chine : 2e économie mondiale</text><text x=\"360\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Inde : croissance rapide</text><text x=\"360\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Indonésie, Vietnam, Thaïlande</text><text x=\"360\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Fortes inégalités internes</text>\n  <rect x=\"490\" y=\"40\" width=\"210\" height=\"110\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"595\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Pays pauvres</text><text x=\"595\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Afghanistan, Népal, Yémen</text><text x=\"595\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Bangladesh, Laos</text><text x=\"595\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Conflits, enclavement, pauvreté</text><text x=\"595\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">IDH faible</text>\n  <rect x=\"20\" y=\"172\" width=\"680\" height=\"94\" rx=\"10\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Organisations régionales</text>\n  <text x=\"360\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">ASEAN (1967) : Asie du Sud-Est, une dizaine d’États, marché commun en construction</text>\n  <text x=\"360\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">APEC (1989) : coopération économique autour du Pacifique</text><text x=\"360\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Ligue arabe (1945), OPEP (1960), Conseil de coopération du Golfe (1981)</text>\n  <text x=\"360\" y=\"296\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Pas d’union continentale : l’intégration reste plus faible qu’en Europe</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Pays riches : Japon, Corée du Sud, Singapour, États du Golfe."
+        },
+        {
+          "num": 2,
+          "label": "Émergents (Chine, Inde) et pays pauvres (Afghanistan, Népal)."
+        },
+        {
+          "num": 3,
+          "label": "Organisations régionales : ASEAN, APEC, Ligue arabe, OPEP."
+        }
+      ]
+    }
+  ]
+}

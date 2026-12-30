@@ -1,0 +1,481 @@
+{
+  "id": "4eme-geo-14-amerique-peuples",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 14,
+  "titre_chapitre": "La diversité des peuples de l’Amérique",
+  "duree_heures": 1,
+  "objectifs_pedagogiques": [
+    "Expliquer l’origine des différents peuples.",
+    "Décrire la colonisation et la traite négrière.",
+    "Expliquer le métissage et la diversité culturelle.",
+    "Décrire la répartition de la population."
+  ],
+  "prerequis": [
+    "Localisation de l’Amérique (chapitre 12).",
+    "Notion de colonisation.",
+    "La traite négrière en histoire."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Qui étaient les premiers habitants de l’Amérique ?",
+      "options": [
+        "Les Européens",
+        "Les Amérindiens",
+        "Les Africains",
+        "Les Chinois"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les Amérindiens."
+    },
+    {
+      "question": "Quel navigateur arrive en Amérique en 1492 ?",
+      "options": [
+        "Magellan",
+        "Christophe Colomb",
+        "Vasco de Gama",
+        "Cook"
+      ],
+      "correctIndex": 1,
+      "explanation": "Christophe Colomb."
+    },
+    {
+      "question": "De quelle île sénégalaise partaient des captifs ?",
+      "options": [
+        "Gorée",
+        "Ngor",
+        "Carabane",
+        "Madeleine"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’île de Gorée est un symbole de la traite."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Un peuplement venu de tous les continents",
+      "introduction": [
+        "L’Amérique est le continent du mélange. Presque tous ses habitants descendent de personnes venues d’ailleurs, soit il y a des milliers d’années, soit depuis cinq siècles. Cette histoire explique la diversité des visages, des langues et des cultures américaines."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Amérindiens et colonisation européenne",
+          "contenu": [
+            "Les premiers habitants, les **Amérindiens**, sont venus d’Asie il y a plus de 15 000 ans en passant par la région du détroit de Béring. Ils ont créé de grandes civilisations : les **Mayas** et les **Aztèques** en Amérique centrale et au Mexique, les **Incas** dans les Andes. D’autres peuples vivaient de chasse et d’agriculture, comme les Sioux dans les plaines d’Amérique du Nord.",
+            "À partir de **1492**, avec Christophe Colomb, les Européens conquièrent le continent. Espagnols et Portugais s’installent au Sud, Britanniques, Français et Néerlandais au Nord et aux Caraïbes. Les guerres de conquête, les travaux forcés et surtout les maladies venues d’Europe font disparaître la majorité des Amérindiens. Aujourd’hui, ils ne représentent plus qu’une minorité, importante en Bolivie, au Pérou, au Guatemala et au Mexique. Leurs langues, comme le **quechua** et le **guarani**, sont encore parlées par des millions de personnes."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "La traite négrière et les migrations",
+          "contenu": [
+            "Pour travailler dans les plantations de canne à sucre, de coton et de café et dans les mines, les colons ont déporté des millions d’Africains. Entre le XVIe et le XIXe siècle, la **traite négrière atlantique** a transporté environ **douze millions** de captifs, dont une grande partie partis des côtes d’Afrique de l’Ouest, entre autres de **Gorée**, de Saint-Louis et de la Gambie. Beaucoup sont morts pendant la traversée. Leurs descendants forment aujourd’hui une grande partie de la population du Brésil, des Caraïbes et des États-Unis. L’esclavage est aboli en 1865 aux États-Unis et en 1888 au Brésil.",
+            "Cette histoire explique aussi les inégalités actuelles : pendant des siècles, les Amérindiens et les descendants d’esclaves ont été privés de terres, d’instruction et de droits. Aux États-Unis, la ségrégation raciale n’a été interdite par la loi qu’en 1964, grâce au mouvement des droits civiques de Martin Luther King. En Amérique latine, les populations amérindiennes et noires restent souvent plus pauvres que le reste de la population. Comprendre cette histoire aide à expliquer les disparités étudiées au chapitre suivant.",
+            "Au XIXe et au XXe siècle arrivent de nouvelles vagues de migrants : Italiens, Irlandais, Allemands, mais aussi Chinois, Japonais, Indiens et Libanais. Les États-Unis sont devenus un pays d’immigration, souvent appelé « melting-pot ». Aujourd’hui, des migrants d’Amérique latine, d’Afrique et d’Asie continuent d’arriver, ce qui fait des États-Unis le premier pays d’accueil de migrants au monde."
+          ],
+          "attention": "Méthode et pièges fréquents : ne dites pas que « les Africains sont allés en Amérique » comme s’il s’agissait d’une migration volontaire : il s’agit d’une déportation forcée, la traite négrière. De même, la colonisation n’est pas une « découverte » vide : le continent était déjà peuplé de millions d’Amérindiens. Enfin, ne généralisez pas : le Brésil est très métissé, alors que la population du Canada ou de l’Argentine est surtout d’origine européenne."
+        }
+      ],
+      "schema_ids": [
+        "4e-geo-14-peuplement"
+      ]
+    },
+    {
+      "titre": "Métissage, langues et populations d’aujourd’hui",
+      "introduction": [
+        "Du mélange de ces peuples est née une société très variée, où chaque pays a trouvé sa manière de vivre ensemble."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Métissage et diversité culturelle",
+          "contenu": [
+            "Dans beaucoup de pays, les mariages entre Européens, Amérindiens et Africains ont produit des **métis**. Au Mexique et dans les Andes, une majorité de la population est métisse ; au Brésil, la population est un mélange de Blancs, de Noirs, de métis et d’Asiatiques ; en Haïti, elle est surtout noire. La diversité se lit dans la **langue** : anglais, espagnol, portugais, français et créoles, mais aussi quechua et guarani. On la lit dans les **religions** : le christianisme domine, mais l’on trouve aussi le vaudou en Haïti, le candomblé au Brésil et l’islam, importé par des Africains musulmans, parmi lesquels de nombreux Wolofs et Peuls partis du Sénégal.",
+            "Les cultures se sont mêlées : le **jazz** et le blues des États-Unis, la **samba** et la capoeira du Brésil, la salsa de Cuba portent l’héritage des rythmes africains. Beaucoup d’artistes sénégalais, comme Youssou N’Dour, ont collaboré avec des musiciens américains et brésiliens, et le célèbre festival de jazz de Saint-Louis rappelle cette parenté."
+          ],
+          "tableau": {
+            "titre": "Origines des populations de quelques pays",
+            "headers": [
+              "Pays",
+              "Population dominante",
+              "Particularité"
+            ],
+            "rows": [
+              [
+                "États-Unis",
+                "Européens, Afro-Américains, Hispaniques",
+                "Pays d’immigration"
+              ],
+              [
+                "Brésil",
+                "Blancs, Noirs, métis",
+                "Très importante population d’origine africaine"
+              ],
+              [
+                "Mexique",
+                "Métis, Amérindiens",
+                "Héritage aztèque et espagnol"
+              ],
+              [
+                "Pérou, Bolivie",
+                "Amérindiens, métis",
+                "Héritage inca, quechua"
+              ],
+              [
+                "Haïti",
+                "Noirs",
+                "Première république noire (1804)"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Répartition et urbanisation",
+          "contenu": [
+            "La population est très inégalement répartie : les côtes, les grandes villes et la façade Est des États-Unis sont densément peuplées, tandis que l’Amazonie, la Patagonie et le Nord du Canada sont presque vides. Plus de 80 % des Américains vivent en ville : New York, Mexico, São Paulo, Buenos Aires, Los Angeles sont des **mégapoles** de plusieurs millions d’habitants. Cette forte urbanisation est due à l’exode rural et à l’industrialisation, et elle s’accompagne de problèmes de logement, de transports et de pauvreté dans les quartiers périphériques."
+          ],
+          "methode": {
+            "titre": "Expliquer le peuplement d’un pays américain",
+            "etapes": [
+              "Citer les peuples d’origine (Amérindiens).",
+              "Indiquer la colonisation et le pays colonisateur.",
+              "Dire si la traite négrière et l’immigration y ont joué un rôle.",
+              "Conclure sur le métissage, la langue et les religions."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Mémoire et liens avec le Sénégal",
+      "introduction": [
+        "Le souvenir de la traite et de l’esclavage reste vivant des deux côtés de l’Atlantique, et les liens humains sont toujours actifs."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Gorée et la diaspora africaine",
+          "contenu": [
+            "La **Maison des Esclaves** de l’île de Gorée, classée au patrimoine mondial de l’UNESCO, accueille chaque année des visiteurs venus d’Amérique, dont des présidents américains. Elle est devenue un lieu de mémoire de la traite. Des Afro-Américains et des Brésiliens viennent y chercher leurs origines, et le Sénégal accueille volontiers ce tourisme de mémoire. Des écrivains comme Léopold Sédar Senghor ont porté ces liens entre l’Afrique et les Amériques dans leur œuvre."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer une proportion",
+              "enonce": "Sur 1 000 habitants d’une ville américaine, 120 sont d’origine africaine. Quelle est la part en pourcentage ?",
+              "etapes": [
+                "On divise : $\\dfrac{120}{1\\,000} = 0{,}12$.",
+                "On multiplie par 100 : $0{,}12 \\times 100 = 12$ %."
+              ],
+              "conclusion": "12 % des habitants de cette ville sont d’origine africaine."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Les peuples d’Amérique",
+      "enonce": "Citez quatre groupes de peuples qui ont peuplé l’Amérique et leur origine.",
+      "corrige_etapes": [
+        "Les Amérindiens, venus d’Asie, sont les premiers habitants.",
+        "Les Européens, depuis 1492, par la colonisation.",
+        "Les Africains, déportés par la traite négrière, et les Asiatiques, arrivés au XIXe et XXe siècle."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Langues d’Amérique",
+      "enonce": "Associez langue et pays : anglais, espagnol, portugais, français (Québec, Haïti).",
+      "corrige_etapes": [
+        "Anglais : États-Unis, Canada ; espagnol : Mexique, Argentine, Pérou.",
+        "Portugais : Brésil ; français : Québec, Haïti.",
+        "Ces langues rappellent la colonisation européenne."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calculer une proportion",
+      "enonce": "Supposons qu’un pays compte 215 millions d’habitants et que 55 % d’entre eux soient noirs ou métis. Estimez l’effectif.",
+      "corrige_etapes": [
+        "On calcule $215 \\times 0{,}55 \\approx 118$ millions.",
+        "Cela représente plus de la moitié de la population.",
+        "Le Brésil compte l’une des plus grandes populations d’origine africaine du monde, hors d’Afrique."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Pourquoi les Amérindiens ont-ils diminué ?",
+      "enonce": "Expliquez la baisse du nombre d’Amérindiens après 1492.",
+      "corrige_etapes": [
+        "Les guerres de conquête et les travaux forcés ont tué de nombreux habitants.",
+        "Les maladies européennes (variole, rougeole) contre lesquelles ils n’étaient pas protégés ont fait le plus de victimes.",
+        "Il n’en reste aujourd’hui qu’une minorité, importante dans les Andes et au Mexique."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "La traite négrière",
+      "enonce": "Qu’est-ce que la traite négrière ? Quel rôle a joué Gorée ?",
+      "corrige_etapes": [
+        "C’est le commerce et la déportation d’Africains réduits en esclavage vers l’Amérique, du XVIe au XIXe siècle.",
+        "Gorée était un comptoir d’où partaient des captifs ; la Maison des Esclaves est aujourd’hui un lieu de mémoire classé à l’UNESCO.",
+        "Environ douze millions d’Africains ont été déportés."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "La diversité des peuples d’Amérique",
+      "enonce": "Sujet : expliquez en une dizaine de lignes pourquoi la population américaine est si diversifiée.",
+      "corrige_etapes": [
+        "Les premiers habitants, les Amérindiens, ont été rejoints par les Européens à partir de 1492.",
+        "La traite négrière a déporté douze millions d’Africains, dont des Sénégambiens partis de Gorée.",
+        "Des migrants d’Europe et d’Asie sont venus ensuite.",
+        "Le mélange a donné des métis, des langues multiples, des religions variées et des cultures comme le jazz et la samba.",
+        "Contrôle : Amérindiens, colonisation, traite, migrations, métissage."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Qui sont les Amérindiens ?",
+      "options": [
+        "Les premiers habitants de l’Amérique",
+        "Les colons européens",
+        "Les Africains déportés",
+        "Les Asiatiques récents"
+      ],
+      "correctIndex": 0,
+      "explanation": "Venus d’Asie il y a des milliers d’années."
+    },
+    {
+      "question": "Quelle civilisation vivait dans les Andes ?",
+      "options": [
+        "Les Incas",
+        "Les Aztèques",
+        "Les Mayas",
+        "Les Sioux"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les Incas."
+    },
+    {
+      "question": "En quelle année Colomb arrive-t-il en Amérique ?",
+      "options": [
+        "1292",
+        "1492",
+        "1692",
+        "1892"
+      ],
+      "correctIndex": 1,
+      "explanation": "1492."
+    },
+    {
+      "question": "Combien d’Africains environ ont été déportés ?",
+      "options": [
+        "1 million",
+        "12 millions",
+        "100 millions",
+        "500 000"
+      ],
+      "correctIndex": 1,
+      "explanation": "Environ douze millions."
+    },
+    {
+      "question": "Quelle île sénégalaise est un lieu de mémoire de la traite ?",
+      "options": [
+        "Gorée",
+        "Ngor",
+        "Carabane",
+        "Saloum"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gorée."
+    },
+    {
+      "question": "Quelle langue parle-t-on au Brésil ?",
+      "options": [
+        "Portugais",
+        "Espagnol",
+        "Anglais",
+        "Français"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le portugais."
+    },
+    {
+      "question": "Que désigne le mot « métis » ?",
+      "options": [
+        "Un enfant de parents d’origines différentes",
+        "Un fleuve",
+        "Une langue",
+        "Une ville"
+      ],
+      "correctIndex": 0,
+      "explanation": "Personne d’origines mêlées."
+    },
+    {
+      "question": "Quelle langue amérindienne est parlée dans les Andes ?",
+      "options": [
+        "Le quechua",
+        "Le wolof",
+        "L’anglais",
+        "Le latin"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le quechua."
+    },
+    {
+      "question": "Quelle part des Américains vit en ville ?",
+      "options": [
+        "Moins de 20 %",
+        "Environ 40 %",
+        "Plus de 80 %",
+        "100 %"
+      ],
+      "correctIndex": 2,
+      "explanation": "Plus de 80 %."
+    },
+    {
+      "question": "Quel pays américain compte l’une des plus grandes populations d’origine africaine hors d’Afrique ?",
+      "options": [
+        "Brésil",
+        "Canada",
+        "Chili",
+        "Argentine"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Brésil, avec l’une des plus grandes populations d’origine africaine hors d’Afrique."
+    },
+    {
+      "question": "Quelle musique est née chez les Afro-Américains aux États-Unis ?",
+      "options": [
+        "Jazz",
+        "Opéra",
+        "Flamenco",
+        "Valse"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le jazz."
+    }
+  ],
+  "fiche_memo": [
+    "Amérindiens : premiers habitants, civilisations maya, aztèque, inca.",
+    "1492 : Colomb arrive ; colonisation européenne.",
+    "Traite négrière : environ douze millions d’Africains déportés (XVIe-XIXe siècle).",
+    "Migrations : Européens, Asiatiques, Libanais, puis Latino-Américains.",
+    "Métissage, langues multiples (anglais, espagnol, portugais, français) et religions variées.",
+    "Plus de 80 % d’urbains ; Gorée est un lieu de mémoire de la traite."
+  ],
+  "lexique": [
+    {
+      "terme": "Amérindien",
+      "definition": "Habitant d’origine de l’Amérique avant l’arrivée des Européens."
+    },
+    {
+      "terme": "Colonisation",
+      "definition": "Conquête et occupation d’un territoire par une puissance étrangère."
+    },
+    {
+      "terme": "Traite négrière",
+      "definition": "Commerce d’Africains réduits en esclavage."
+    },
+    {
+      "terme": "Métis",
+      "definition": "Personne née de parents d’origines différentes."
+    },
+    {
+      "terme": "Melting-pot",
+      "definition": "Société où des peuples d’origines diverses se mélangent."
+    },
+    {
+      "terme": "Mégapole",
+      "definition": "Très grande ville de plusieurs millions d’habitants."
+    },
+    {
+      "terme": "Exode rural",
+      "definition": "Départ des habitants des campagnes vers les villes."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qui sont les Amérindiens ?",
+      "back": "Les premiers habitants de l’Amérique."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Quand arrive Colomb ?",
+      "back": "En 1492."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Combien d’Africains déportés ?",
+      "back": "Environ douze millions."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un métis ?",
+      "back": "Une personne d’origines mêlées."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Quelle part d’urbains ?",
+      "back": "Plus de 80 %."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment expliquer un peuplement ?",
+      "back": "Amérindiens, colonisation, traite, migrations, métissage."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 4 : L’Amérique",
+  "resume_court": "Comprendre le peuplement de l’Amérique : Amérindiens, colonisation européenne, traite négrière, immigrations, métissage, langues, religions et répartition de la population.",
+  "schemas": [
+    {
+      "id": "4e-geo-14-peuplement",
+      "titre": "Les origines du peuplement américain",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 310\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des origines du peuplement de l’Amérique : Amérindiens, Européens, Africains déportés par la traite, Asiatiques, et résultat : métissage et diversité\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"310\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les origines du peuplement américain</text>\n  <rect x=\"20\" y=\"40\" width=\"150\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"95\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Amérindiens</text><text x=\"95\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">premiers habitants</text><text x=\"95\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">venus d’Asie</text>\n  <rect x=\"190\" y=\"40\" width=\"150\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"265\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Européens</text><text x=\"265\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">depuis 1492</text><text x=\"265\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">colons, migrants</text>\n  <rect x=\"360\" y=\"40\" width=\"150\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"435\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Africains</text><text x=\"435\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">traite négrière</text><text x=\"435\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">XVIe - XIXe siècle</text>\n  <rect x=\"530\" y=\"40\" width=\"170\" height=\"70\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"615\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Asiatiques</text><text x=\"615\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Chinois, Japonais</text><text x=\"615\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Indiens, XIXe-XXe</text>\n  <line x1=\"95\" y1=\"112\" x2=\"81\" y2=\"112\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"81,104 95,112 81,120\" fill=\"#0F172A\"/><line x1=\"265\" y1=\"112\" x2=\"251\" y2=\"112\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"251,104 265,112 251,120\" fill=\"#0F172A\"/><line x1=\"435\" y1=\"112\" x2=\"421\" y2=\"112\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"421,104 435,112 421,120\" fill=\"#0F172A\"/><line x1=\"615\" y1=\"112\" x2=\"601\" y2=\"112\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"601,104 615,112 601,120\" fill=\"#0F172A\"/>\n  <rect x=\"20\" y=\"152\" width=\"680\" height=\"60\" rx=\"10\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"178\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Une population très diverse : métis, Noirs, Blancs, Amérindiens, Asiatiques</text><text x=\"360\" y=\"198\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Brésil, États-Unis, Haïti, Mexique, Pérou : pays pluriculturels</text>\n  <text x=\"360\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Langues : anglais, espagnol, portugais, français, langues amérindiennes (quechua, guarani)</text>\n  <text x=\"360\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Religions : christianisme majoritaire, vaudou, candomblé, islam, religions amérindiennes</text>\n  <text x=\"360\" y=\"292\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Environ un milliard d’habitants, plus de 80 % vivant en ville</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Amérindiens : premiers habitants, venus d’Asie."
+        },
+        {
+          "num": 2,
+          "label": "Européens depuis 1492 et Africains déportés par la traite."
+        },
+        {
+          "num": 3,
+          "label": "Résultat : une population métissée et des cultures mêlées."
+        }
+      ]
+    }
+  ]
+}

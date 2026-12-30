@@ -1,0 +1,492 @@
+{
+  "id": "4eme-geo-12-amerique-localisation",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 12,
+  "titre_chapitre": "L’Amérique : localisation et carte",
+  "duree_heures": 1,
+  "objectifs_pedagogiques": [
+    "Donner la superficie et la population de l’Amérique.",
+    "Situer ses limites et ses océans.",
+    "Distinguer l’Amérique du Nord, centrale et du Sud.",
+    "Citer quelques États et capitales."
+  ],
+  "prerequis": [
+    "Localisation de l’Afrique et de l’Europe (chapitres 4 et 8).",
+    "Lire une carte et son échelle.",
+    "Connaître les océans."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel océan sépare l’Afrique de l’Amérique ?",
+      "options": [
+        "Pacifique",
+        "Atlantique",
+        "Indien",
+        "Arctique"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’océan Atlantique."
+    },
+    {
+      "question": "Quelle est la capitale des États-Unis ?",
+      "options": [
+        "New York",
+        "Washington",
+        "Los Angeles",
+        "Chicago"
+      ],
+      "correctIndex": 1,
+      "explanation": "Washington D.C."
+    },
+    {
+      "question": "Dans quelle langue parle-t-on au Brésil ?",
+      "options": [
+        "Espagnol",
+        "Portugais",
+        "Anglais",
+        "Français"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le portugais."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Un continent allongé du Nord au Sud",
+      "introduction": [
+        "Depuis Dakar, la côte américaine la plus proche est celle du Brésil, à environ 3 000 km à travers l’Atlantique. L’Amérique est le second plus grand continent après l’Asie. Elle est restée longtemps inconnue des Européens et des Africains, jusqu’au voyage de Christophe Colomb en 1492, qui ouvre une période décisive de l’histoire."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Dimensions et position",
+          "contenu": [
+            "L’Amérique couvre environ **42 millions de km²**, soit environ une fois et demie la superficie de l’Afrique. Elle compte environ **un milliard d’habitants**, c’est-à-dire autant que l’Afrique mais sur un territoire bien plus vaste : elle est donc faiblement peuplée en moyenne. Elle s’étend sur plus de **15 000 km** du Nord au Sud, de l’océan Arctique à la pointe de la Terre de Feu, ce qui explique la variété de ses climats.",
+            "Cette grande étendue a une conséquence simple : l’Amérique réunit des paysages polaires, tempérés, tropicaux et équatoriaux, et une très grande diversité de ressources (pétrole, minerais, forêts, terres agricoles). C’est aussi un continent de contrastes humains, que les chapitres suivants vont détailler.",
+            "Le continent est à cheval sur les deux hémisphères : le Nord de l’Amérique du Sud est traversé par l’**équateur** (Équateur, Colombie, Brésil), tandis que le Canada touche le cercle polaire arctique. Il est situé entièrement dans l’**hémisphère Ouest**, de l’autre côté du méridien de Greenwich par rapport à l’Afrique et à l’Europe : lorsqu’il est midi à Dakar, il est environ 7 h du matin à New York."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Limites et océans",
+          "contenu": [
+            "L’Amérique est bordée à l’Est par l’**océan Atlantique**, qui la sépare de l’Europe et de l’Afrique, à l’Ouest par l’**océan Pacifique**, au Nord par l’**océan Arctique**. Elle est séparée de l’Asie par le **détroit de Béring**, large d’environ 90 km, et de l’Antarctique par le passage de Drake. Les deux sous-continents sont reliés par l’étroit **isthme de Panama**, que traverse depuis 1914 le **canal de Panama**, qui permet aux navires de passer de l’Atlantique au Pacifique sans contourner le continent par le Sud."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas « Amérique » (le continent) et « États-Unis » (un seul État, d’Amérique du Nord). Le Canada, le Mexique et le Brésil sont aussi des pays d’Amérique. Ne confondez pas non plus Amérique du Nord (Canada, États-Unis, Mexique selon la définition retenue) et Amérique latine, où l’on parle surtout l’espagnol et le portugais : l’Amérique latine commence au Mexique et couvre l’Amérique centrale et du Sud."
+        }
+      ],
+      "schema_ids": [
+        "4e-geo-12-continent"
+      ]
+    },
+    {
+      "titre": "Trois grands ensembles et leurs États",
+      "introduction": [
+        "On distingue l’Amérique du Nord, l’Amérique centrale (avec les Caraïbes) et l’Amérique du Sud. Chacune a ses États et ses paysages propres."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Amérique du Nord, centrale et du Sud",
+          "contenu": [
+            "L’**Amérique du Nord** comprend le Canada (capitale Ottawa), les États-Unis (Washington D.C.) et le Mexique (Mexico). Les deux premiers sont parmi les États les plus vastes et les plus riches du monde. L’**Amérique centrale** est un mince ruban de terre qui relie le Nord au Sud : Guatemala, Honduras, Costa Rica, Panama… Elle inclut les **Caraïbes**, un chapelet d’îles comme Cuba, Haïti, la Jamaïque et la République dominicaine.",
+            "L’**Amérique du Sud** compte douze États : le Brésil (Brasilia), l’Argentine (Buenos Aires), le Pérou (Lima), la Colombie (Bogota), le Chili (Santiago), le Venezuela (Caracas)… Le **Brésil** occupe à lui seul près de la moitié de la superficie du sous-continent et compte plus de 200 millions d’habitants. C’est le plus grand pays de l’hémisphère Sud, un géant agricole et industriel qui devient un partenaire de plus en plus important de l’Afrique."
+          ],
+          "tableau": {
+            "titre": "Quelques États et capitales d’Amérique",
+            "headers": [
+              "Ensemble",
+              "État",
+              "Capitale"
+            ],
+            "rows": [
+              [
+                "Nord",
+                "Canada",
+                "Ottawa"
+              ],
+              [
+                "Nord",
+                "États-Unis",
+                "Washington D.C."
+              ],
+              [
+                "Nord",
+                "Mexique",
+                "Mexico"
+              ],
+              [
+                "Centrale",
+                "Panama",
+                "Panama"
+              ],
+              [
+                "Sud",
+                "Brésil",
+                "Brasilia"
+              ],
+              [
+                "Sud",
+                "Argentine",
+                "Buenos Aires"
+              ],
+              [
+                "Sud",
+                "Pérou",
+                "Lima"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Les langues et les repères",
+          "contenu": [
+            "Les langues rappellent la colonisation : l’**anglais** domine en Amérique du Nord, l’**espagnol** dans la plus grande partie de l’Amérique latine, le **portugais** au Brésil, le **français** au Québec, en Haïti et en Guyane. L’Amérique latine doit son nom à ces langues d’origine latine. Cette division entre Amérique anglo-saxonne et Amérique latine se retrouve dans les niveaux de richesse et dans les cultures.",
+            "Au Sénégal, les élèves connaissent bien ces repères par le football : le Brésil, l’Argentine ou le Mexique sont des équipes familières des Coupes du monde, et beaucoup de joueurs sénégalais ont affronté ou rencontré des clubs américains. Retenir les capitales et les langues de ces pays aide à lire les actualités sportives, culturelles et économiques du continent."
+          ],
+          "methode": {
+            "titre": "Situer un État d’Amérique",
+            "etapes": [
+              "Nommer l’ensemble (Nord, centrale, Sud) et la capitale.",
+              "Citer les États voisins et les océans ou mers bordant l’État.",
+              "Dire la langue officielle et le niveau de développement.",
+              "Donner, si on le demande, une distance par rapport à Dakar."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "L’Amérique et le Sénégal",
+      "introduction": [
+        "Malgré l’Atlantique, l’Amérique et l’Afrique sont liées depuis cinq siècles par des échanges humains et culturels."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Des liens anciens",
+          "contenu": [
+            "Entre le XVIe et le XIXe siècle, des millions d’Africains, partis en particulier des côtes d’Afrique de l’Ouest, dont l’île de **Gorée** face à Dakar, ont été déportés vers l’Amérique par la **traite négrière atlantique**. Leur descendance forme aujourd’hui une partie importante de la population du Brésil, des Caraïbes et des États-Unis. La musique (jazz, samba), la cuisine et plusieurs religions américaines portent la trace de ces origines africaines. Aujourd’hui, des Sénégalais vivent aux États-Unis, notamment à New York et à Harlem, où vit une communauté mouride qui célèbre chaque année le Magal.",
+            "Les relations économiques sont plus récentes. Les États-Unis sont un partenaire important du Sénégal (aide, programmes de santé, échanges), et le Brésil exporte vers l’Afrique du sucre, de la viande et des produits agricoles tout en coopérant dans l’agronomie. Plusieurs compagnies aériennes relient Dakar à New York en moins de dix heures."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Décalage horaire",
+              "enonce": "Il est 12 h à Dakar. Quelle heure est-il à New York, où l’on est en retard de 5 heures en hiver ?",
+              "etapes": [
+                "L’Amérique est à l’Ouest de Dakar, donc il y est plus tôt.",
+                "$12 - 5 = 7$ : il est 7 h à New York."
+              ],
+              "conclusion": "Quand il est midi à Dakar, il est 7 h du matin à New York en hiver."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Les limites de l’Amérique",
+      "enonce": "Citez les océans qui bordent l’Amérique et le détroit qui la sépare de l’Asie.",
+      "corrige_etapes": [
+        "À l’Est : l’océan Atlantique ; à l’Ouest : l’océan Pacifique ; au Nord : l’océan Arctique.",
+        "Le détroit de Béring, d’environ 90 km de large, la sépare de l’Asie.",
+        "Le canal de Panama relie l’Atlantique au Pacifique."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "États et capitales",
+      "enonce": "Associez : Brasilia, Ottawa, Mexico, Buenos Aires, Washington D.C.",
+      "corrige_etapes": [
+        "Brasilia : Brésil ; Ottawa : Canada ; Mexico : Mexique.",
+        "Buenos Aires : Argentine ; Washington D.C. : États-Unis.",
+        "Le Brésil et l’Argentine sont en Amérique du Sud, les trois autres en Amérique du Nord."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Décalage horaire",
+      "enonce": "Il est 15 h à Dakar. Quelle heure est-il à New York (5 heures de retard) ? Pourquoi ce retard ?",
+      "corrige_etapes": [
+        "$15 - 5 = 10$ : il est 10 h à New York.",
+        "L’Amérique est à l’Ouest de Dakar : le soleil s’y lève plus tard.",
+        "Le décalage dépend de la longitude."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Amérique du Nord ou latine ?",
+      "enonce": "Expliquez la différence entre Amérique anglo-saxonne et Amérique latine.",
+      "corrige_etapes": [
+        "L’Amérique anglo-saxonne (États-Unis, Canada) parle surtout anglais ; elle a été colonisée par les Britanniques.",
+        "L’Amérique latine (du Mexique à la Terre de Feu) parle surtout espagnol et portugais.",
+        "Cette différence se retrouve aussi dans le niveau de richesse et la culture."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Le canal de Panama",
+      "enonce": "Pourquoi le canal de Panama est-il important pour le commerce mondial ?",
+      "corrige_etapes": [
+        "Il relie l’Atlantique au Pacifique à travers l’isthme de Panama, inauguré en 1914.",
+        "Les navires évitent de contourner l’Amérique du Sud par le cap Horn, gagnant des milliers de kilomètres.",
+        "Il raccourcit les liaisons entre l’Asie, l’Amérique et l’Europe, donc aussi celles de Dakar vers le Pacifique."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Présenter l’Amérique",
+      "enonce": "Sujet : présentez l’Amérique : taille, limites, trois ensembles, langues et lien avec le Sénégal.",
+      "corrige_etapes": [
+        "L’Amérique couvre environ 42 millions de km² et compte environ un milliard d’habitants. Elle est située dans l’hémisphère Ouest.",
+        "Elle est bordée par l’Atlantique, le Pacifique et l’Arctique, et séparée de l’Asie par le détroit de Béring.",
+        "Elle comprend l’Amérique du Nord, centrale et du Sud. On y parle surtout anglais, espagnol et portugais.",
+        "Elle est liée à l’Afrique par la traite négrière, passée par Gorée, et par la diaspora sénégalaise à New York.",
+        "Contrôle : chiffres, limites, trois ensembles, un lien avec le Sénégal."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est la superficie approximative de l’Amérique ?",
+      "options": [
+        "10 millions de km²",
+        "42 millions de km²",
+        "100 millions de km²",
+        "3 millions de km²"
+      ],
+      "correctIndex": 1,
+      "explanation": "Environ 42 millions de km²."
+    },
+    {
+      "question": "Quel océan est à l’Ouest de l’Amérique ?",
+      "options": [
+        "Atlantique",
+        "Pacifique",
+        "Indien",
+        "Arctique"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le Pacifique."
+    },
+    {
+      "question": "Quel détroit sépare l’Amérique de l’Asie ?",
+      "options": [
+        "Gibraltar",
+        "Béring",
+        "Suez",
+        "Dover"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le détroit de Béring."
+    },
+    {
+      "question": "Quel canal relie l’Atlantique au Pacifique ?",
+      "options": [
+        "Suez",
+        "Panama",
+        "Corinthe",
+        "Kiel"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le canal de Panama."
+    },
+    {
+      "question": "Quelle est la capitale du Brésil ?",
+      "options": [
+        "Rio de Janeiro",
+        "Brasilia",
+        "São Paulo",
+        "Lima"
+      ],
+      "correctIndex": 1,
+      "explanation": "Brasilia."
+    },
+    {
+      "question": "Quelle langue parle-t-on au Brésil ?",
+      "options": [
+        "Espagnol",
+        "Portugais",
+        "Anglais",
+        "Français"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le portugais."
+    },
+    {
+      "question": "Combien d’ensembles distingue-t-on ici en Amérique ?",
+      "options": [
+        "2",
+        "3",
+        "5",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "Nord, centrale, Sud."
+    },
+    {
+      "question": "Quelle île sénégalaise est liée à la traite atlantique ?",
+      "options": [
+        "Gorée",
+        "Carabane",
+        "Saint-Louis",
+        "Bounoum"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’île de Gorée."
+    },
+    {
+      "question": "De quel pays Ottawa est-elle la capitale ?",
+      "options": [
+        "États-Unis",
+        "Canada",
+        "Mexique",
+        "Brésil"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le Canada."
+    },
+    {
+      "question": "Quelle distance sépare Dakar du Brésil ?",
+      "options": [
+        "Environ 300 km",
+        "Environ 3 000 km",
+        "Environ 30 000 km",
+        "Environ 30 km"
+      ],
+      "correctIndex": 1,
+      "explanation": "Environ 3 000 km."
+    },
+    {
+      "question": "Que signifie « Amérique latine » ?",
+      "options": [
+        "Anglophone",
+        "Hispanophone et lusophone",
+        "Arabophone",
+        "Germanophone"
+      ],
+      "correctIndex": 1,
+      "explanation": "Langues dérivées du latin."
+    }
+  ],
+  "fiche_memo": [
+    "Amérique : environ 42 millions de km², un milliard d’habitants, hémisphère Ouest.",
+    "Limites : Atlantique (Est), Pacifique (Ouest), Arctique (Nord), détroit de Béring avec l’Asie.",
+    "Trois ensembles : Nord, centrale et Caraïbes, Sud.",
+    "Canal de Panama (1914) relie les deux océans.",
+    "Anglais au Nord, espagnol et portugais au Sud.",
+    "Liens avec le Sénégal : traite négrière (Gorée), diaspora à New York."
+  ],
+  "lexique": [
+    {
+      "terme": "Isthme",
+      "definition": "Bande de terre étroite reliant deux terres plus vastes."
+    },
+    {
+      "terme": "Canal",
+      "definition": "Voie d’eau creusée par l’homme pour la navigation."
+    },
+    {
+      "terme": "Amérique latine",
+      "definition": "Partie de l’Amérique où l’on parle des langues dérivées du latin."
+    },
+    {
+      "terme": "Hémisphère Ouest",
+      "definition": "Moitié du globe à l’Ouest du méridien de Greenwich."
+    },
+    {
+      "terme": "Détroit",
+      "definition": "Bras de mer étroit entre deux terres."
+    },
+    {
+      "terme": "Traite négrière",
+      "definition": "Commerce et déportation d’Africains réduits en esclavage."
+    },
+    {
+      "terme": "Caraïbes",
+      "definition": "Archipel entre l’Amérique du Nord et du Sud."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Propriété",
+      "front": "Superficie de l’Amérique ?",
+      "back": "Environ 42 millions de km²."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Quel détroit sépare l’Amérique de l’Asie ?",
+      "back": "Le détroit de Béring."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que le canal de Panama ?",
+      "back": "Une voie d’eau reliant l’Atlantique au Pacifique."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Quels sont les trois ensembles ?",
+      "back": "Amérique du Nord, centrale, du Sud."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Distance Dakar-Brésil ?",
+      "back": "Environ 3 000 km."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment calculer un décalage horaire ?",
+      "back": "Soustraire les heures selon la longitude."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 4 : L’Amérique",
+  "resume_court": "Situer l’Amérique : superficie, population, océans et limites, trois grands ensembles, principaux États et distance avec le Sénégal.",
+  "schemas": [
+    {
+      "id": "4e-geo-12-continent",
+      "titre": "Les trois ensembles de l’Amérique",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de l’Amérique : trois ensembles (Amérique du Nord, centrale, du Sud), océans Pacifique et Atlantique, canal de Panama et distance Dakar-Natal\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">L’Amérique : un continent allongé entre deux océans</text>\n  <rect x=\"20\" y=\"34\" width=\"120\" height=\"250\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"80\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Océan</text><text x=\"80\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Pacifique</text>\n  <rect x=\"580\" y=\"34\" width=\"120\" height=\"250\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"640\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Océan</text><text x=\"640\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Atlantique</text><text x=\"640\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">vers l’Afrique</text><text x=\"640\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Dakar - Natal :</text><text x=\"640\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">environ 3 000 km</text>\n  <rect x=\"160\" y=\"34\" width=\"400\" height=\"80\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Amérique du Nord</text><text x=\"360\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Canada, États-Unis, Mexique</text><text x=\"360\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Rocheuses, Grands Lacs, Mississippi</text>\n  <rect x=\"160\" y=\"124\" width=\"400\" height=\"50\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Amérique centrale et Caraïbes</text><text x=\"360\" y=\"165\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">canal de Panama (1914) : relie les deux océans</text>\n  <rect x=\"160\" y=\"184\" width=\"400\" height=\"100\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Amérique du Sud</text><text x=\"360\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Brésil, Argentine, Pérou, Colombie…</text><text x=\"360\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Andes, Amazone, équateur au Nord</text><text x=\"360\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">environ 17,8 millions de km²</text>\n  <text x=\"360\" y=\"308\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Environ 42 millions de km² et un milliard d’habitants</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Pacifique à l’Ouest, Atlantique à l’Est : l’Amérique est entre deux océans."
+        },
+        {
+          "num": 2,
+          "label": "Trois ensembles : Nord, centrale et Caraïbes, Sud."
+        },
+        {
+          "num": 3,
+          "label": "Le canal de Panama relie l’Atlantique au Pacifique."
+        }
+      ]
+    }
+  ]
+}

@@ -66625,6 +66625,5329 @@ export const GENERATED_CHAPTERS_RAW = [
     ]
   },
   {
+    "id": "4eme-geo-12-amerique-localisation",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 12,
+    "titre_chapitre": "L’Amérique : localisation et carte",
+    "duree_heures": 1,
+    "objectifs_pedagogiques": [
+      "Donner la superficie et la population de l’Amérique.",
+      "Situer ses limites et ses océans.",
+      "Distinguer l’Amérique du Nord, centrale et du Sud.",
+      "Citer quelques États et capitales."
+    ],
+    "prerequis": [
+      "Localisation de l’Afrique et de l’Europe (chapitres 4 et 8).",
+      "Lire une carte et son échelle.",
+      "Connaître les océans."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel océan sépare l’Afrique de l’Amérique ?",
+        "options": [
+          "Pacifique",
+          "Atlantique",
+          "Indien",
+          "Arctique"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’océan Atlantique."
+      },
+      {
+        "question": "Quelle est la capitale des États-Unis ?",
+        "options": [
+          "New York",
+          "Washington",
+          "Los Angeles",
+          "Chicago"
+        ],
+        "correctIndex": 1,
+        "explanation": "Washington D.C."
+      },
+      {
+        "question": "Dans quelle langue parle-t-on au Brésil ?",
+        "options": [
+          "Espagnol",
+          "Portugais",
+          "Anglais",
+          "Français"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le portugais."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Un continent allongé du Nord au Sud",
+        "introduction": [
+          "Depuis Dakar, la côte américaine la plus proche est celle du Brésil, à environ 3 000 km à travers l’Atlantique. L’Amérique est le second plus grand continent après l’Asie. Elle est restée longtemps inconnue des Européens et des Africains, jusqu’au voyage de Christophe Colomb en 1492, qui ouvre une période décisive de l’histoire."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Dimensions et position",
+            "contenu": [
+              "L’Amérique couvre environ **42 millions de km²**, soit environ une fois et demie la superficie de l’Afrique. Elle compte environ **un milliard d’habitants**, c’est-à-dire autant que l’Afrique mais sur un territoire bien plus vaste : elle est donc faiblement peuplée en moyenne. Elle s’étend sur plus de **15 000 km** du Nord au Sud, de l’océan Arctique à la pointe de la Terre de Feu, ce qui explique la variété de ses climats.",
+              "Cette grande étendue a une conséquence simple : l’Amérique réunit des paysages polaires, tempérés, tropicaux et équatoriaux, et une très grande diversité de ressources (pétrole, minerais, forêts, terres agricoles). C’est aussi un continent de contrastes humains, que les chapitres suivants vont détailler.",
+              "Le continent est à cheval sur les deux hémisphères : le Nord de l’Amérique du Sud est traversé par l’**équateur** (Équateur, Colombie, Brésil), tandis que le Canada touche le cercle polaire arctique. Il est situé entièrement dans l’**hémisphère Ouest**, de l’autre côté du méridien de Greenwich par rapport à l’Afrique et à l’Europe : lorsqu’il est midi à Dakar, il est environ 7 h du matin à New York."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Limites et océans",
+            "contenu": [
+              "L’Amérique est bordée à l’Est par l’**océan Atlantique**, qui la sépare de l’Europe et de l’Afrique, à l’Ouest par l’**océan Pacifique**, au Nord par l’**océan Arctique**. Elle est séparée de l’Asie par le **détroit de Béring**, large d’environ 90 km, et de l’Antarctique par le passage de Drake. Les deux sous-continents sont reliés par l’étroit **isthme de Panama**, que traverse depuis 1914 le **canal de Panama**, qui permet aux navires de passer de l’Atlantique au Pacifique sans contourner le continent par le Sud."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confondez pas « Amérique » (le continent) et « États-Unis » (un seul État, d’Amérique du Nord). Le Canada, le Mexique et le Brésil sont aussi des pays d’Amérique. Ne confondez pas non plus Amérique du Nord (Canada, États-Unis, Mexique selon la définition retenue) et Amérique latine, où l’on parle surtout l’espagnol et le portugais : l’Amérique latine commence au Mexique et couvre l’Amérique centrale et du Sud."
+          }
+        ],
+        "schema_ids": [
+          "4e-geo-12-continent"
+        ]
+      },
+      {
+        "titre": "Trois grands ensembles et leurs États",
+        "introduction": [
+          "On distingue l’Amérique du Nord, l’Amérique centrale (avec les Caraïbes) et l’Amérique du Sud. Chacune a ses États et ses paysages propres."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Amérique du Nord, centrale et du Sud",
+            "contenu": [
+              "L’**Amérique du Nord** comprend le Canada (capitale Ottawa), les États-Unis (Washington D.C.) et le Mexique (Mexico). Les deux premiers sont parmi les États les plus vastes et les plus riches du monde. L’**Amérique centrale** est un mince ruban de terre qui relie le Nord au Sud : Guatemala, Honduras, Costa Rica, Panama… Elle inclut les **Caraïbes**, un chapelet d’îles comme Cuba, Haïti, la Jamaïque et la République dominicaine.",
+              "L’**Amérique du Sud** compte douze États : le Brésil (Brasilia), l’Argentine (Buenos Aires), le Pérou (Lima), la Colombie (Bogota), le Chili (Santiago), le Venezuela (Caracas)… Le **Brésil** occupe à lui seul près de la moitié de la superficie du sous-continent et compte plus de 200 millions d’habitants. C’est le plus grand pays de l’hémisphère Sud, un géant agricole et industriel qui devient un partenaire de plus en plus important de l’Afrique."
+            ],
+            "tableau": {
+              "titre": "Quelques États et capitales d’Amérique",
+              "headers": [
+                "Ensemble",
+                "État",
+                "Capitale"
+              ],
+              "rows": [
+                [
+                  "Nord",
+                  "Canada",
+                  "Ottawa"
+                ],
+                [
+                  "Nord",
+                  "États-Unis",
+                  "Washington D.C."
+                ],
+                [
+                  "Nord",
+                  "Mexique",
+                  "Mexico"
+                ],
+                [
+                  "Centrale",
+                  "Panama",
+                  "Panama"
+                ],
+                [
+                  "Sud",
+                  "Brésil",
+                  "Brasilia"
+                ],
+                [
+                  "Sud",
+                  "Argentine",
+                  "Buenos Aires"
+                ],
+                [
+                  "Sud",
+                  "Pérou",
+                  "Lima"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Les langues et les repères",
+            "contenu": [
+              "Les langues rappellent la colonisation : l’**anglais** domine en Amérique du Nord, l’**espagnol** dans la plus grande partie de l’Amérique latine, le **portugais** au Brésil, le **français** au Québec, en Haïti et en Guyane. L’Amérique latine doit son nom à ces langues d’origine latine. Cette division entre Amérique anglo-saxonne et Amérique latine se retrouve dans les niveaux de richesse et dans les cultures.",
+              "Au Sénégal, les élèves connaissent bien ces repères par le football : le Brésil, l’Argentine ou le Mexique sont des équipes familières des Coupes du monde, et beaucoup de joueurs sénégalais ont affronté ou rencontré des clubs américains. Retenir les capitales et les langues de ces pays aide à lire les actualités sportives, culturelles et économiques du continent."
+            ],
+            "methode": {
+              "titre": "Situer un État d’Amérique",
+              "etapes": [
+                "Nommer l’ensemble (Nord, centrale, Sud) et la capitale.",
+                "Citer les États voisins et les océans ou mers bordant l’État.",
+                "Dire la langue officielle et le niveau de développement.",
+                "Donner, si on le demande, une distance par rapport à Dakar."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "L’Amérique et le Sénégal",
+        "introduction": [
+          "Malgré l’Atlantique, l’Amérique et l’Afrique sont liées depuis cinq siècles par des échanges humains et culturels."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Des liens anciens",
+            "contenu": [
+              "Entre le XVIe et le XIXe siècle, des millions d’Africains, partis en particulier des côtes d’Afrique de l’Ouest, dont l’île de **Gorée** face à Dakar, ont été déportés vers l’Amérique par la **traite négrière atlantique**. Leur descendance forme aujourd’hui une partie importante de la population du Brésil, des Caraïbes et des États-Unis. La musique (jazz, samba), la cuisine et plusieurs religions américaines portent la trace de ces origines africaines. Aujourd’hui, des Sénégalais vivent aux États-Unis, notamment à New York et à Harlem, où vit une communauté mouride qui célèbre chaque année le Magal.",
+              "Les relations économiques sont plus récentes. Les États-Unis sont un partenaire important du Sénégal (aide, programmes de santé, échanges), et le Brésil exporte vers l’Afrique du sucre, de la viande et des produits agricoles tout en coopérant dans l’agronomie. Plusieurs compagnies aériennes relient Dakar à New York en moins de dix heures."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Décalage horaire",
+                "enonce": "Il est 12 h à Dakar. Quelle heure est-il à New York, où l’on est en retard de 5 heures en hiver ?",
+                "etapes": [
+                  "L’Amérique est à l’Ouest de Dakar, donc il y est plus tôt.",
+                  "$12 - 5 = 7$ : il est 7 h à New York."
+                ],
+                "conclusion": "Quand il est midi à Dakar, il est 7 h du matin à New York en hiver."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Les limites de l’Amérique",
+        "enonce": "Citez les océans qui bordent l’Amérique et le détroit qui la sépare de l’Asie.",
+        "corrige_etapes": [
+          "À l’Est : l’océan Atlantique ; à l’Ouest : l’océan Pacifique ; au Nord : l’océan Arctique.",
+          "Le détroit de Béring, d’environ 90 km de large, la sépare de l’Asie.",
+          "Le canal de Panama relie l’Atlantique au Pacifique."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "États et capitales",
+        "enonce": "Associez : Brasilia, Ottawa, Mexico, Buenos Aires, Washington D.C.",
+        "corrige_etapes": [
+          "Brasilia : Brésil ; Ottawa : Canada ; Mexico : Mexique.",
+          "Buenos Aires : Argentine ; Washington D.C. : États-Unis.",
+          "Le Brésil et l’Argentine sont en Amérique du Sud, les trois autres en Amérique du Nord."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Décalage horaire",
+        "enonce": "Il est 15 h à Dakar. Quelle heure est-il à New York (5 heures de retard) ? Pourquoi ce retard ?",
+        "corrige_etapes": [
+          "$15 - 5 = 10$ : il est 10 h à New York.",
+          "L’Amérique est à l’Ouest de Dakar : le soleil s’y lève plus tard.",
+          "Le décalage dépend de la longitude."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Amérique du Nord ou latine ?",
+        "enonce": "Expliquez la différence entre Amérique anglo-saxonne et Amérique latine.",
+        "corrige_etapes": [
+          "L’Amérique anglo-saxonne (États-Unis, Canada) parle surtout anglais ; elle a été colonisée par les Britanniques.",
+          "L’Amérique latine (du Mexique à la Terre de Feu) parle surtout espagnol et portugais.",
+          "Cette différence se retrouve aussi dans le niveau de richesse et la culture."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Le canal de Panama",
+        "enonce": "Pourquoi le canal de Panama est-il important pour le commerce mondial ?",
+        "corrige_etapes": [
+          "Il relie l’Atlantique au Pacifique à travers l’isthme de Panama, inauguré en 1914.",
+          "Les navires évitent de contourner l’Amérique du Sud par le cap Horn, gagnant des milliers de kilomètres.",
+          "Il raccourcit les liaisons entre l’Asie, l’Amérique et l’Europe, donc aussi celles de Dakar vers le Pacifique."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Présenter l’Amérique",
+        "enonce": "Sujet : présentez l’Amérique : taille, limites, trois ensembles, langues et lien avec le Sénégal.",
+        "corrige_etapes": [
+          "L’Amérique couvre environ 42 millions de km² et compte environ un milliard d’habitants. Elle est située dans l’hémisphère Ouest.",
+          "Elle est bordée par l’Atlantique, le Pacifique et l’Arctique, et séparée de l’Asie par le détroit de Béring.",
+          "Elle comprend l’Amérique du Nord, centrale et du Sud. On y parle surtout anglais, espagnol et portugais.",
+          "Elle est liée à l’Afrique par la traite négrière, passée par Gorée, et par la diaspora sénégalaise à New York.",
+          "Contrôle : chiffres, limites, trois ensembles, un lien avec le Sénégal."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quelle est la superficie approximative de l’Amérique ?",
+        "options": [
+          "10 millions de km²",
+          "42 millions de km²",
+          "100 millions de km²",
+          "3 millions de km²"
+        ],
+        "correctIndex": 1,
+        "explanation": "Environ 42 millions de km²."
+      },
+      {
+        "question": "Quel océan est à l’Ouest de l’Amérique ?",
+        "options": [
+          "Atlantique",
+          "Pacifique",
+          "Indien",
+          "Arctique"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le Pacifique."
+      },
+      {
+        "question": "Quel détroit sépare l’Amérique de l’Asie ?",
+        "options": [
+          "Gibraltar",
+          "Béring",
+          "Suez",
+          "Dover"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le détroit de Béring."
+      },
+      {
+        "question": "Quel canal relie l’Atlantique au Pacifique ?",
+        "options": [
+          "Suez",
+          "Panama",
+          "Corinthe",
+          "Kiel"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le canal de Panama."
+      },
+      {
+        "question": "Quelle est la capitale du Brésil ?",
+        "options": [
+          "Rio de Janeiro",
+          "Brasilia",
+          "São Paulo",
+          "Lima"
+        ],
+        "correctIndex": 1,
+        "explanation": "Brasilia."
+      },
+      {
+        "question": "Quelle langue parle-t-on au Brésil ?",
+        "options": [
+          "Espagnol",
+          "Portugais",
+          "Anglais",
+          "Français"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le portugais."
+      },
+      {
+        "question": "Combien d’ensembles distingue-t-on ici en Amérique ?",
+        "options": [
+          "2",
+          "3",
+          "5",
+          "8"
+        ],
+        "correctIndex": 1,
+        "explanation": "Nord, centrale, Sud."
+      },
+      {
+        "question": "Quelle île sénégalaise est liée à la traite atlantique ?",
+        "options": [
+          "Gorée",
+          "Carabane",
+          "Saint-Louis",
+          "Bounoum"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’île de Gorée."
+      },
+      {
+        "question": "De quel pays Ottawa est-elle la capitale ?",
+        "options": [
+          "États-Unis",
+          "Canada",
+          "Mexique",
+          "Brésil"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le Canada."
+      },
+      {
+        "question": "Quelle distance sépare Dakar du Brésil ?",
+        "options": [
+          "Environ 300 km",
+          "Environ 3 000 km",
+          "Environ 30 000 km",
+          "Environ 30 km"
+        ],
+        "correctIndex": 1,
+        "explanation": "Environ 3 000 km."
+      },
+      {
+        "question": "Que signifie « Amérique latine » ?",
+        "options": [
+          "Anglophone",
+          "Hispanophone et lusophone",
+          "Arabophone",
+          "Germanophone"
+        ],
+        "correctIndex": 1,
+        "explanation": "Langues dérivées du latin."
+      }
+    ],
+    "fiche_memo": [
+      "Amérique : environ 42 millions de km², un milliard d’habitants, hémisphère Ouest.",
+      "Limites : Atlantique (Est), Pacifique (Ouest), Arctique (Nord), détroit de Béring avec l’Asie.",
+      "Trois ensembles : Nord, centrale et Caraïbes, Sud.",
+      "Canal de Panama (1914) relie les deux océans.",
+      "Anglais au Nord, espagnol et portugais au Sud.",
+      "Liens avec le Sénégal : traite négrière (Gorée), diaspora à New York."
+    ],
+    "lexique": [
+      {
+        "terme": "Isthme",
+        "definition": "Bande de terre étroite reliant deux terres plus vastes."
+      },
+      {
+        "terme": "Canal",
+        "definition": "Voie d’eau creusée par l’homme pour la navigation."
+      },
+      {
+        "terme": "Amérique latine",
+        "definition": "Partie de l’Amérique où l’on parle des langues dérivées du latin."
+      },
+      {
+        "terme": "Hémisphère Ouest",
+        "definition": "Moitié du globe à l’Ouest du méridien de Greenwich."
+      },
+      {
+        "terme": "Détroit",
+        "definition": "Bras de mer étroit entre deux terres."
+      },
+      {
+        "terme": "Traite négrière",
+        "definition": "Commerce et déportation d’Africains réduits en esclavage."
+      },
+      {
+        "terme": "Caraïbes",
+        "definition": "Archipel entre l’Amérique du Nord et du Sud."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Propriété",
+        "front": "Superficie de l’Amérique ?",
+        "back": "Environ 42 millions de km²."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Quel détroit sépare l’Amérique de l’Asie ?",
+        "back": "Le détroit de Béring."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que le canal de Panama ?",
+        "back": "Une voie d’eau reliant l’Atlantique au Pacifique."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Quels sont les trois ensembles ?",
+        "back": "Amérique du Nord, centrale, du Sud."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Distance Dakar-Brésil ?",
+        "back": "Environ 3 000 km."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment calculer un décalage horaire ?",
+        "back": "Soustraire les heures selon la longitude."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 4 : L’Amérique",
+    "resume_court": "Situer l’Amérique : superficie, population, océans et limites, trois grands ensembles, principaux États et distance avec le Sénégal.",
+    "schemas": [
+      {
+        "id": "4e-geo-12-continent",
+        "titre": "Les trois ensembles de l’Amérique",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de l’Amérique : trois ensembles (Amérique du Nord, centrale, du Sud), océans Pacifique et Atlantique, canal de Panama et distance Dakar-Natal\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">L’Amérique : un continent allongé entre deux océans</text>\n  <rect x=\"20\" y=\"34\" width=\"120\" height=\"250\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"80\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Océan</text><text x=\"80\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Pacifique</text>\n  <rect x=\"580\" y=\"34\" width=\"120\" height=\"250\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"640\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Océan</text><text x=\"640\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Atlantique</text><text x=\"640\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">vers l’Afrique</text><text x=\"640\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Dakar - Natal :</text><text x=\"640\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">environ 3 000 km</text>\n  <rect x=\"160\" y=\"34\" width=\"400\" height=\"80\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Amérique du Nord</text><text x=\"360\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Canada, États-Unis, Mexique</text><text x=\"360\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Rocheuses, Grands Lacs, Mississippi</text>\n  <rect x=\"160\" y=\"124\" width=\"400\" height=\"50\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Amérique centrale et Caraïbes</text><text x=\"360\" y=\"165\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">canal de Panama (1914) : relie les deux océans</text>\n  <rect x=\"160\" y=\"184\" width=\"400\" height=\"100\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Amérique du Sud</text><text x=\"360\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Brésil, Argentine, Pérou, Colombie…</text><text x=\"360\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Andes, Amazone, équateur au Nord</text><text x=\"360\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">environ 17,8 millions de km²</text>\n  <text x=\"360\" y=\"308\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Environ 42 millions de km² et un milliard d’habitants</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Pacifique à l’Ouest, Atlantique à l’Est : l’Amérique est entre deux océans."
+          },
+          {
+            "num": 2,
+            "label": "Trois ensembles : Nord, centrale et Caraïbes, Sud."
+          },
+          {
+            "num": 3,
+            "label": "Le canal de Panama relie l’Atlantique au Pacifique."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-geo-13-amerique-unites-naturelles",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 13,
+    "titre_chapitre": "Les unités naturelles de l’Amérique",
+    "duree_heures": 1,
+    "objectifs_pedagogiques": [
+      "Décrire les grandes unités de relief.",
+      "Nommer les grands fleuves et lacs.",
+      "Associer climats et milieux naturels.",
+      "Citer des risques naturels."
+    ],
+    "prerequis": [
+      "Localisation de l’Amérique (chapitre 12).",
+      "Notions de relief et de climat.",
+      "Lire une coupe topographique."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quelle est la grande chaîne de montagnes de l’Ouest de l’Amérique du Sud ?",
+        "options": [
+          "Les Alpes",
+          "Les Andes",
+          "L’Atlas",
+          "L’Oural"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les Andes."
+      },
+      {
+        "question": "Quel est le plus grand fleuve d’Amérique du Sud ?",
+        "options": [
+          "Le Nil",
+          "L’Amazone",
+          "Le Rhin",
+          "Le Sénégal"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’Amazone."
+      },
+      {
+        "question": "Quel climat règne près de l’équateur ?",
+        "options": [
+          "Polaire",
+          "Équatorial",
+          "Désertique",
+          "Tempéré"
+        ],
+        "correctIndex": 1,
+        "explanation": "Un climat équatorial chaud et humide."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Un relief en trois bandes",
+        "introduction": [
+          "De l’Ouest à l’Est, le relief américain se découpe en bandes presque parallèles du Nord au Sud : une immense cordillère, de vastes plaines, puis de vieux massifs. Cette organisation simple permet de lire facilement les cartes du continent."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "La cordillère de l’Ouest",
+            "contenu": [
+              "Sur toute la façade pacifique s’étire la **cordillère** américaine : les **Rocheuses** en Amérique du Nord, la Sierra Madre au Mexique, les **Andes** en Amérique du Sud. Les Andes sont longues d’environ **7 000 km** et culminent à l’Aconcagua (Argentine), à près de 6 960 m, le plus haut sommet américain. Ces montagnes sont **jeunes** et encore actives : elles résultent du choc entre plaques tectoniques.",
+              "Elles abritent de nombreux **volcans** et connaissent des **séismes** fréquents, notamment au Chili, au Pérou, au Mexique et en Californie. Le Sénégal n’est pas concerné : son relief est plat et ancien, ce qui rend la comparaison instructive. Les montagnes américaines sont aussi une réserve de minerais (cuivre au Chili, argent au Mexique) et d’eau, car elles retiennent la neige et alimentent les fleuves."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Plaines centrales et vieux massifs",
+            "contenu": [
+              "Au centre s’étendent de très vastes **plaines** : les Grandes Plaines d’Amérique du Nord, drainées par le **Mississippi** et le Missouri, la plaine amazonienne, celles de l’Orénoque et du Paraná. Ce sont des zones fertiles et faciles à cultiver : blé, maïs et soja y alimentent une grande partie du monde. À l’Est se dressent des massifs anciens et usés : les **Appalaches** en Amérique du Nord, le **plateau des Guyanes** et le **plateau brésilien** en Amérique du Sud, bien moins hauts que les Andes."
+            ],
+            "attention": "Méthode et pièges fréquents : ne placez pas les montagnes jeunes (Rocheuses, Andes) à l’Est. La cordillère se trouve à l’Ouest, le long du Pacifique, et les vieux massifs à l’Est. Pour décrire un relief, utilisez toujours trois éléments : situation, altitude et âge. Évitez enfin de dire « le Mississippi est le plus long fleuve d’Amérique » sans préciser qu’avec son affluent le Missouri, il est comparable à l’Amazone par la longueur mais très inférieur par le débit."
+          }
+        ],
+        "schema_ids": [
+          "4e-geo-13-coupe"
+        ]
+      },
+      {
+        "titre": "Des fleuves, des climats et des milieux variés",
+        "introduction": [
+          "Comme l’Amérique s’étend de l’Arctique à la Terre de Feu, elle possède presque tous les climats de la planète, du froid polaire au chaud humide."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Grands fleuves et lacs",
+            "contenu": [
+              "L’**Amazone** est le fleuve au plus grand débit du monde : il apporte à l’Atlantique plus d’eau que n’importe quel autre. Il traverse la plus grande forêt tropicale de la planète, l’**Amazonie**, qu’on surnomme « poumon de la Terre » à cause de sa végétation et de sa biodiversité. En Amérique du Nord, le Mississippi et le Saint-Laurent drainent le continent, et les **Grands Lacs** (Supérieur, Michigan, Huron, Érié, Ontario), partagés entre le Canada et les États-Unis, forment la plus grande réserve d’eau douce de surface du monde. Les **chutes du Niagara** attirent des millions de visiteurs. Au Sénégal, le fleuve Sénégal (1 750 km) paraît modeste à côté de l’Amazone, long d’environ 6 400 km."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Climats et milieux naturels",
+            "contenu": [
+              "Au Nord, le climat **polaire** et subpolaire règne sur le Grand Nord canadien et l’Alaska : toundra et forêt de conifères (taïga). Au centre-Nord, le climat **tempéré** donne les prairies et forêts mixtes des États-Unis. Au Sud des États-Unis et au Mexique, des zones sont **arides** (déserts du Nevada, du Sonora). La zone intertropicale est chaude : le climat **équatorial** couvre l’Amazonie (forêt dense, pluies toute l’année), le climat **tropical** couvre le Brésil central (savane, ou *cerrado*) et les Caraïbes. Au Sud, le climat redevient **tempéré** et **froid** en Patagonie et en Terre de Feu, avec des steppes froides et glaciers. Sur la côte pacifique de l’Amérique du Sud, le désert d’**Atacama** au Chili est l’un des plus secs du monde, à cause de l’influence d’un courant froid.",
+              "Les contrastes d’altitude expliquent aussi la répartition des activités. Dans les Andes, des villes comme La Paz ou Quito se situent à plus de 2 500 m d’altitude, où l’air est plus rare et le climat plus frais malgré la proximité de l’équateur : la température baisse d’environ un degré tous les 150 mètres. On étage ainsi les cultures, des plantations de bananes et de canne à sucre dans les vallées chaudes jusqu’aux pommes de terre et aux pâturages en altitude. Ce principe d’**étagement** n’existe pas au Sénégal, dont le point culminant ne dépasse pas quelques centaines de mètres.",
+              "Ces milieux sont exposés à des **risques naturels** : ouragans qui frappent les Caraïbes et le Sud-Est des États-Unis (Katrina en 2005), tornades dans les Grandes Plaines, séismes et éruptions volcaniques dans la cordillère, incendies et sécheresses, inondations de l’Amazone. Le réchauffement climatique aggrave ces phénomènes."
+            ],
+            "methode": {
+              "titre": "Décrire un paysage américain",
+              "etapes": [
+                "Situer le paysage (Ouest, centre, Est ; Nord ou Sud).",
+                "Décrire le relief (montagne, plaine, plateau) et l’altitude.",
+                "Nommer le climat et la végétation.",
+                "Citer un risque ou une ressource."
+              ]
+            },
+            "tableau": {
+              "titre": "Climats, milieux et exemples",
+              "headers": [
+                "Climat",
+                "Milieu naturel",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Polaire",
+                  "Toundra, glace",
+                  "Alaska, Nord du Canada"
+                ],
+                [
+                  "Tempéré",
+                  "Prairies, forêts",
+                  "États-Unis, Argentine (Pampa)"
+                ],
+                [
+                  "Aride",
+                  "Déserts",
+                  "Atacama, Sonora"
+                ],
+                [
+                  "Tropical",
+                  "Savane, cerrado",
+                  "Brésil central, Caraïbes"
+                ],
+                [
+                  "Équatorial",
+                  "Forêt dense",
+                  "Amazonie"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Des ressources et des défis",
+        "introduction": [
+          "Les milieux américains offrent des richesses importantes, mais leur exploitation pose des problèmes écologiques."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Ressources et protection de la nature",
+            "contenu": [
+              "Le sous-sol américain recèle du **pétrole** (États-Unis, Venezuela, Mexique, Canada), du **cuivre** (Chili, Pérou), de l’**or** et du **fer** (Brésil). Les plaines et les eaux fournissent l’agriculture et la pêche : le Pérou est l’un des premiers pays de pêche du monde, et la gestion de cette ressource rappelle celle des eaux sénégalaises, où la pêche fait vivre des dizaines de milliers de familles de Saint-Louis à Mbour.",
+              "Ces richesses entraînent des **déforestations** en Amazonie, de la pollution minière et la disparition d’espèces. Des **parcs nationaux** comme Yellowstone (États-Unis) ou des réserves protègent des milieux fragiles. La question de la forêt amazonienne concerne le monde entier, car elle influence le climat et la biodiversité de la planète, y compris celle de l’Afrique."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Comparer deux fleuves",
+                "enonce": "L’Amazone mesure environ 6 400 km et le fleuve Sénégal 1 750 km. Combien de fois l’Amazone est-il plus long ?",
+                "etapes": [
+                  "On divise : $\\dfrac{6\\,400}{1\\,750} \\approx 3{,}7$."
+                ],
+                "conclusion": "L’Amazone est environ 3,7 fois plus long que le fleuve Sénégal."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Les trois bandes de relief",
+        "enonce": "Citez, d’Ouest en Est, les trois grandes unités de relief de l’Amérique avec un exemple pour chacune.",
+        "corrige_etapes": [
+          "À l’Ouest : la cordillère (Rocheuses, Andes), jeune et haute.",
+          "Au centre : de vastes plaines (Grandes Plaines, plaine amazonienne).",
+          "À l’Est : de vieux massifs usés (Appalaches, plateau brésilien)."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Les grands fleuves",
+        "enonce": "Citez deux grands fleuves américains et un lac célèbre.",
+        "corrige_etapes": [
+          "L’Amazone en Amérique du Sud, le Mississippi en Amérique du Nord.",
+          "Les Grands Lacs, partagés entre le Canada et les États-Unis, sont les plus grands lacs d’eau douce.",
+          "L’Amazone a le plus fort débit du monde."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Comparer deux fleuves",
+        "enonce": "L’Amazone mesure 6 400 km et le Mississippi-Missouri environ 6 300 km. Calculez leur différence.",
+        "corrige_etapes": [
+          "On soustrait : $6\\,400 - 6\\,300 = 100$ km.",
+          "Les deux fleuves ont des longueurs voisines, mais l’Amazone a un débit bien supérieur.",
+          "Le fleuve Sénégal (1 750 km) est plus de trois fois plus court que chacun."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Pourquoi des séismes ?",
+        "enonce": "Pourquoi la côte pacifique de l’Amérique connaît-elle séismes et volcans alors que le Sénégal n’en connaît presque pas ?",
+        "corrige_etapes": [
+          "La cordillère se situe à la rencontre de plaques tectoniques, qui se heurtent et se déforment.",
+          "Ces zones instables produisent des séismes et des volcans, par exemple au Chili ou en Californie.",
+          "Le Sénégal repose sur une zone ancienne et stable, loin de ces limites de plaques."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "L’Amazonie",
+        "enonce": "Présentez l’Amazonie : climat, végétation et menaces.",
+        "corrige_etapes": [
+          "Elle a un climat équatorial chaud, avec des pluies toute l’année, et une forêt dense.",
+          "C’est la plus grande forêt tropicale du monde, très riche en espèces animales et végétales.",
+          "Elle est menacée par la déforestation due à l’élevage, aux cultures et aux mines, ce qui touche le climat mondial."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Décrire les milieux de l’Amérique",
+        "enonce": "Sujet : décrivez en une dizaine de lignes le relief, les fleuves, les climats et les risques de l’Amérique.",
+        "corrige_etapes": [
+          "Le relief est organisé en trois bandes : cordillère à l’Ouest, plaines au centre, vieux massifs à l’Est.",
+          "Les grands fleuves sont l’Amazone et le Mississippi, et les Grands Lacs forment une immense réserve d’eau douce.",
+          "Les climats vont du polaire au Nord à l’équatorial en Amazonie et au tempéré au Sud, avec des déserts comme l’Atacama.",
+          "Les risques naturels sont les séismes, volcans, ouragans et tornades. Le réchauffement climatique les aggrave.",
+          "Contrôle : trois unités de relief, deux fleuves, climats, risques."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quelle est la grande chaîne de l’Amérique du Sud ?",
+        "options": [
+          "Les Rocheuses",
+          "Les Andes",
+          "Les Alpes",
+          "L’Oural"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les Andes, environ 7 000 km."
+      },
+      {
+        "question": "Quel fleuve a le plus grand débit du monde ?",
+        "options": [
+          "Le Nil",
+          "L’Amazone",
+          "Le Mississippi",
+          "Le Sénégal"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’Amazone."
+      },
+      {
+        "question": "Quel est le plus haut sommet américain ?",
+        "options": [
+          "Mont Blanc",
+          "Aconcagua",
+          "Kilimandjaro",
+          "Everest"
+        ],
+        "correctIndex": 1,
+        "explanation": "Aconcagua, près de 6 960 m."
+      },
+      {
+        "question": "Quel climat règne en Amazonie ?",
+        "options": [
+          "Polaire",
+          "Équatorial",
+          "Désertique",
+          "Méditerranéen"
+        ],
+        "correctIndex": 1,
+        "explanation": "Chaud et humide toute l’année."
+      },
+      {
+        "question": "Où se trouvent les vieux massifs ?",
+        "options": [
+          "À l’Est",
+          "À l’Ouest",
+          "Au Nord polaire",
+          "Dans l’océan"
+        ],
+        "correctIndex": 0,
+        "explanation": "Appalaches, plateau brésilien."
+      },
+      {
+        "question": "Quel désert est l’un des plus secs du monde ?",
+        "options": [
+          "Atacama",
+          "Kalahari",
+          "Gobi",
+          "Namib"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le désert d’Atacama, au Chili."
+      },
+      {
+        "question": "Quels lacs se partagent le Canada et les États-Unis ?",
+        "options": [
+          "Les Grands Lacs",
+          "Le lac Rose",
+          "Le lac Tchad",
+          "Le lac Victoria"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les Grands Lacs."
+      },
+      {
+        "question": "Quel risque est fréquent aux Caraïbes ?",
+        "options": [
+          "Ouragans",
+          "Neige",
+          "Verglas",
+          "Avalanches"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les ouragans."
+      },
+      {
+        "question": "Pourquoi la cordillère connaît-elle des séismes ?",
+        "options": [
+          "Plaques tectoniques",
+          "Pluie",
+          "Vent",
+          "Marée"
+        ],
+        "correctIndex": 0,
+        "explanation": "À cause du choc des plaques."
+      },
+      {
+        "question": "Quel est le surnom de l’Amazonie ?",
+        "options": [
+          "Poumon de la Terre",
+          "Grenier du monde",
+          "Toit du monde",
+          "Cœur de l’Afrique"
+        ],
+        "correctIndex": 0,
+        "explanation": "À cause de sa végétation."
+      },
+      {
+        "question": "Quelle ressource produit le Chili ?",
+        "options": [
+          "Cuivre",
+          "Neige",
+          "Arachide",
+          "Phosphates"
+        ],
+        "correctIndex": 0,
+        "explanation": "Grand producteur de cuivre."
+      }
+    ],
+    "fiche_memo": [
+      "Trois bandes de relief : cordillère à l’Ouest, plaines au centre, vieux massifs à l’Est.",
+      "Andes : environ 7 000 km ; Aconcagua : près de 6 960 m.",
+      "Amazone : plus grand débit du monde ; Mississippi ; Grands Lacs.",
+      "Climats : polaire au Nord, tempéré, aride, tropical et équatorial.",
+      "Risques : séismes, volcans, ouragans, tornades.",
+      "Ressources : pétrole, cuivre, or, fer ; déforestation en Amazonie."
+    ],
+    "lexique": [
+      {
+        "terme": "Cordillère",
+        "definition": "Grande chaîne de montagnes."
+      },
+      {
+        "terme": "Plaque tectonique",
+        "definition": "Grande portion de l’écorce terrestre qui se déplace lentement."
+      },
+      {
+        "terme": "Débit",
+        "definition": "Volume d’eau qu’un fleuve transporte par seconde."
+      },
+      {
+        "terme": "Toundra",
+        "definition": "Végétation basse des régions polaires."
+      },
+      {
+        "terme": "Ouragan",
+        "definition": "Violente tempête tropicale avec vents très forts."
+      },
+      {
+        "terme": "Déforestation",
+        "definition": "Disparition de forêts coupées par l’homme."
+      },
+      {
+        "terme": "Biodiversité",
+        "definition": "Variété des espèces vivantes d’un milieu."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Propriété",
+        "front": "Où est la cordillère américaine ?",
+        "back": "À l’Ouest, le long du Pacifique."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Quel fleuve a le plus grand débit ?",
+        "back": "L’Amazone."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’une cordillère ?",
+        "back": "Une grande chaîne de montagnes."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Quels risques naturels en Amérique ?",
+        "back": "Séismes, volcans, ouragans, tornades."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Quel désert est très sec au Chili ?",
+        "back": "L’Atacama."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment décrire un paysage ?",
+        "back": "Situation, relief, climat, risque ou ressource."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 4 : L’Amérique",
+    "resume_court": "Décrire le relief, les grands fleuves, les climats et les milieux naturels de l’Amérique, et les risques naturels qui y sont liés.",
+    "schemas": [
+      {
+        "id": "4e-geo-13-coupe",
+        "titre": "Coupe schématique du relief américain",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Coupe schématique de l’Amérique d’Ouest en Est : cordillère à l’Ouest, grandes plaines au centre, vieux reliefs à l’Est, et climats associés\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Trois unités naturelles, d’Ouest en Est</text>\n  <polygon points=\"20,230 60,90 100,160 140,70 190,230\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <rect x=\"190\" y=\"190\" width=\"300\" height=\"40\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <polygon points=\"490,230 540,150 590,175 640,140 700,230\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <rect x=\"20\" y=\"230\" width=\"680\" height=\"14\" fill=\"#0F172A\"/>\n  <text x=\"105\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Cordillère</text><text x=\"105\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Rocheuses, Andes</text><text x=\"105\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">jeune et haute</text>\n  <text x=\"340\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Grandes plaines</text><text x=\"340\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Mississippi, Amazone, Paraná</text>\n  <text x=\"595\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Vieux massifs</text><text x=\"595\" y=\"136\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Appalaches, plateau brésilien</text>\n  <text x=\"105\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Pacifique</text><text x=\"595\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Atlantique</text>\n  <rect x=\"20\" y=\"275\" width=\"200\" height=\"36\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"120\" y=\"297\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Andes : 7 000 km de long</text>\n  <rect x=\"260\" y=\"275\" width=\"200\" height=\"36\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"297\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Amazone : plus grand débit du monde</text>\n  <rect x=\"500\" y=\"275\" width=\"200\" height=\"36\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"600\" y=\"297\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Climats : polaire au tropical</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "À l’Ouest, la cordillère jeune et haute (Rocheuses, Andes)."
+          },
+          {
+            "num": 2,
+            "label": "Au centre, les grandes plaines drainées par de grands fleuves."
+          },
+          {
+            "num": 3,
+            "label": "À l’Est, de vieux massifs usés (Appalaches, plateau brésilien)."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-geo-14-amerique-peuples",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 14,
+    "titre_chapitre": "La diversité des peuples de l’Amérique",
+    "duree_heures": 1,
+    "objectifs_pedagogiques": [
+      "Expliquer l’origine des différents peuples.",
+      "Décrire la colonisation et la traite négrière.",
+      "Expliquer le métissage et la diversité culturelle.",
+      "Décrire la répartition de la population."
+    ],
+    "prerequis": [
+      "Localisation de l’Amérique (chapitre 12).",
+      "Notion de colonisation.",
+      "La traite négrière en histoire."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Qui étaient les premiers habitants de l’Amérique ?",
+        "options": [
+          "Les Européens",
+          "Les Amérindiens",
+          "Les Africains",
+          "Les Chinois"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les Amérindiens."
+      },
+      {
+        "question": "Quel navigateur arrive en Amérique en 1492 ?",
+        "options": [
+          "Magellan",
+          "Christophe Colomb",
+          "Vasco de Gama",
+          "Cook"
+        ],
+        "correctIndex": 1,
+        "explanation": "Christophe Colomb."
+      },
+      {
+        "question": "De quelle île sénégalaise partaient des captifs ?",
+        "options": [
+          "Gorée",
+          "Ngor",
+          "Carabane",
+          "Madeleine"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’île de Gorée est un symbole de la traite."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Un peuplement venu de tous les continents",
+        "introduction": [
+          "L’Amérique est le continent du mélange. Presque tous ses habitants descendent de personnes venues d’ailleurs, soit il y a des milliers d’années, soit depuis cinq siècles. Cette histoire explique la diversité des visages, des langues et des cultures américaines."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Amérindiens et colonisation européenne",
+            "contenu": [
+              "Les premiers habitants, les **Amérindiens**, sont venus d’Asie il y a plus de 15 000 ans en passant par la région du détroit de Béring. Ils ont créé de grandes civilisations : les **Mayas** et les **Aztèques** en Amérique centrale et au Mexique, les **Incas** dans les Andes. D’autres peuples vivaient de chasse et d’agriculture, comme les Sioux dans les plaines d’Amérique du Nord.",
+              "À partir de **1492**, avec Christophe Colomb, les Européens conquièrent le continent. Espagnols et Portugais s’installent au Sud, Britanniques, Français et Néerlandais au Nord et aux Caraïbes. Les guerres de conquête, les travaux forcés et surtout les maladies venues d’Europe font disparaître la majorité des Amérindiens. Aujourd’hui, ils ne représentent plus qu’une minorité, importante en Bolivie, au Pérou, au Guatemala et au Mexique. Leurs langues, comme le **quechua** et le **guarani**, sont encore parlées par des millions de personnes."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "La traite négrière et les migrations",
+            "contenu": [
+              "Pour travailler dans les plantations de canne à sucre, de coton et de café et dans les mines, les colons ont déporté des millions d’Africains. Entre le XVIe et le XIXe siècle, la **traite négrière atlantique** a transporté environ **douze millions** de captifs, dont une grande partie partis des côtes d’Afrique de l’Ouest, entre autres de **Gorée**, de Saint-Louis et de la Gambie. Beaucoup sont morts pendant la traversée. Leurs descendants forment aujourd’hui une grande partie de la population du Brésil, des Caraïbes et des États-Unis. L’esclavage est aboli en 1865 aux États-Unis et en 1888 au Brésil.",
+              "Cette histoire explique aussi les inégalités actuelles : pendant des siècles, les Amérindiens et les descendants d’esclaves ont été privés de terres, d’instruction et de droits. Aux États-Unis, la ségrégation raciale n’a été interdite par la loi qu’en 1964, grâce au mouvement des droits civiques de Martin Luther King. En Amérique latine, les populations amérindiennes et noires restent souvent plus pauvres que le reste de la population. Comprendre cette histoire aide à expliquer les disparités étudiées au chapitre suivant.",
+              "Au XIXe et au XXe siècle arrivent de nouvelles vagues de migrants : Italiens, Irlandais, Allemands, mais aussi Chinois, Japonais, Indiens et Libanais. Les États-Unis sont devenus un pays d’immigration, souvent appelé « melting-pot ». Aujourd’hui, des migrants d’Amérique latine, d’Afrique et d’Asie continuent d’arriver, ce qui fait des États-Unis le premier pays d’accueil de migrants au monde."
+            ],
+            "attention": "Méthode et pièges fréquents : ne dites pas que « les Africains sont allés en Amérique » comme s’il s’agissait d’une migration volontaire : il s’agit d’une déportation forcée, la traite négrière. De même, la colonisation n’est pas une « découverte » vide : le continent était déjà peuplé de millions d’Amérindiens. Enfin, ne généralisez pas : le Brésil est très métissé, alors que la population du Canada ou de l’Argentine est surtout d’origine européenne."
+          }
+        ],
+        "schema_ids": [
+          "4e-geo-14-peuplement"
+        ]
+      },
+      {
+        "titre": "Métissage, langues et populations d’aujourd’hui",
+        "introduction": [
+          "Du mélange de ces peuples est née une société très variée, où chaque pays a trouvé sa manière de vivre ensemble."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Métissage et diversité culturelle",
+            "contenu": [
+              "Dans beaucoup de pays, les mariages entre Européens, Amérindiens et Africains ont produit des **métis**. Au Mexique et dans les Andes, une majorité de la population est métisse ; au Brésil, la population est un mélange de Blancs, de Noirs, de métis et d’Asiatiques ; en Haïti, elle est surtout noire. La diversité se lit dans la **langue** : anglais, espagnol, portugais, français et créoles, mais aussi quechua et guarani. On la lit dans les **religions** : le christianisme domine, mais l’on trouve aussi le vaudou en Haïti, le candomblé au Brésil et l’islam, importé par des Africains musulmans, parmi lesquels de nombreux Wolofs et Peuls partis du Sénégal.",
+              "Les cultures se sont mêlées : le **jazz** et le blues des États-Unis, la **samba** et la capoeira du Brésil, la salsa de Cuba portent l’héritage des rythmes africains. Beaucoup d’artistes sénégalais, comme Youssou N’Dour, ont collaboré avec des musiciens américains et brésiliens, et le célèbre festival de jazz de Saint-Louis rappelle cette parenté."
+            ],
+            "tableau": {
+              "titre": "Origines des populations de quelques pays",
+              "headers": [
+                "Pays",
+                "Population dominante",
+                "Particularité"
+              ],
+              "rows": [
+                [
+                  "États-Unis",
+                  "Européens, Afro-Américains, Hispaniques",
+                  "Pays d’immigration"
+                ],
+                [
+                  "Brésil",
+                  "Blancs, Noirs, métis",
+                  "Très importante population d’origine africaine"
+                ],
+                [
+                  "Mexique",
+                  "Métis, Amérindiens",
+                  "Héritage aztèque et espagnol"
+                ],
+                [
+                  "Pérou, Bolivie",
+                  "Amérindiens, métis",
+                  "Héritage inca, quechua"
+                ],
+                [
+                  "Haïti",
+                  "Noirs",
+                  "Première république noire (1804)"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Répartition et urbanisation",
+            "contenu": [
+              "La population est très inégalement répartie : les côtes, les grandes villes et la façade Est des États-Unis sont densément peuplées, tandis que l’Amazonie, la Patagonie et le Nord du Canada sont presque vides. Plus de 80 % des Américains vivent en ville : New York, Mexico, São Paulo, Buenos Aires, Los Angeles sont des **mégapoles** de plusieurs millions d’habitants. Cette forte urbanisation est due à l’exode rural et à l’industrialisation, et elle s’accompagne de problèmes de logement, de transports et de pauvreté dans les quartiers périphériques."
+            ],
+            "methode": {
+              "titre": "Expliquer le peuplement d’un pays américain",
+              "etapes": [
+                "Citer les peuples d’origine (Amérindiens).",
+                "Indiquer la colonisation et le pays colonisateur.",
+                "Dire si la traite négrière et l’immigration y ont joué un rôle.",
+                "Conclure sur le métissage, la langue et les religions."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Mémoire et liens avec le Sénégal",
+        "introduction": [
+          "Le souvenir de la traite et de l’esclavage reste vivant des deux côtés de l’Atlantique, et les liens humains sont toujours actifs."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Gorée et la diaspora africaine",
+            "contenu": [
+              "La **Maison des Esclaves** de l’île de Gorée, classée au patrimoine mondial de l’UNESCO, accueille chaque année des visiteurs venus d’Amérique, dont des présidents américains. Elle est devenue un lieu de mémoire de la traite. Des Afro-Américains et des Brésiliens viennent y chercher leurs origines, et le Sénégal accueille volontiers ce tourisme de mémoire. Des écrivains comme Léopold Sédar Senghor ont porté ces liens entre l’Afrique et les Amériques dans leur œuvre."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer une proportion",
+                "enonce": "Sur 1 000 habitants d’une ville américaine, 120 sont d’origine africaine. Quelle est la part en pourcentage ?",
+                "etapes": [
+                  "On divise : $\\dfrac{120}{1\\,000} = 0{,}12$.",
+                  "On multiplie par 100 : $0{,}12 \\times 100 = 12$ %."
+                ],
+                "conclusion": "12 % des habitants de cette ville sont d’origine africaine."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Les peuples d’Amérique",
+        "enonce": "Citez quatre groupes de peuples qui ont peuplé l’Amérique et leur origine.",
+        "corrige_etapes": [
+          "Les Amérindiens, venus d’Asie, sont les premiers habitants.",
+          "Les Européens, depuis 1492, par la colonisation.",
+          "Les Africains, déportés par la traite négrière, et les Asiatiques, arrivés au XIXe et XXe siècle."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Langues d’Amérique",
+        "enonce": "Associez langue et pays : anglais, espagnol, portugais, français (Québec, Haïti).",
+        "corrige_etapes": [
+          "Anglais : États-Unis, Canada ; espagnol : Mexique, Argentine, Pérou.",
+          "Portugais : Brésil ; français : Québec, Haïti.",
+          "Ces langues rappellent la colonisation européenne."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calculer une proportion",
+        "enonce": "Supposons qu’un pays compte 215 millions d’habitants et que 55 % d’entre eux soient noirs ou métis. Estimez l’effectif.",
+        "corrige_etapes": [
+          "On calcule $215 \\times 0{,}55 \\approx 118$ millions.",
+          "Cela représente plus de la moitié de la population.",
+          "Le Brésil compte l’une des plus grandes populations d’origine africaine du monde, hors d’Afrique."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Pourquoi les Amérindiens ont-ils diminué ?",
+        "enonce": "Expliquez la baisse du nombre d’Amérindiens après 1492.",
+        "corrige_etapes": [
+          "Les guerres de conquête et les travaux forcés ont tué de nombreux habitants.",
+          "Les maladies européennes (variole, rougeole) contre lesquelles ils n’étaient pas protégés ont fait le plus de victimes.",
+          "Il n’en reste aujourd’hui qu’une minorité, importante dans les Andes et au Mexique."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "La traite négrière",
+        "enonce": "Qu’est-ce que la traite négrière ? Quel rôle a joué Gorée ?",
+        "corrige_etapes": [
+          "C’est le commerce et la déportation d’Africains réduits en esclavage vers l’Amérique, du XVIe au XIXe siècle.",
+          "Gorée était un comptoir d’où partaient des captifs ; la Maison des Esclaves est aujourd’hui un lieu de mémoire classé à l’UNESCO.",
+          "Environ douze millions d’Africains ont été déportés."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "La diversité des peuples d’Amérique",
+        "enonce": "Sujet : expliquez en une dizaine de lignes pourquoi la population américaine est si diversifiée.",
+        "corrige_etapes": [
+          "Les premiers habitants, les Amérindiens, ont été rejoints par les Européens à partir de 1492.",
+          "La traite négrière a déporté douze millions d’Africains, dont des Sénégambiens partis de Gorée.",
+          "Des migrants d’Europe et d’Asie sont venus ensuite.",
+          "Le mélange a donné des métis, des langues multiples, des religions variées et des cultures comme le jazz et la samba.",
+          "Contrôle : Amérindiens, colonisation, traite, migrations, métissage."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Qui sont les Amérindiens ?",
+        "options": [
+          "Les premiers habitants de l’Amérique",
+          "Les colons européens",
+          "Les Africains déportés",
+          "Les Asiatiques récents"
+        ],
+        "correctIndex": 0,
+        "explanation": "Venus d’Asie il y a des milliers d’années."
+      },
+      {
+        "question": "Quelle civilisation vivait dans les Andes ?",
+        "options": [
+          "Les Incas",
+          "Les Aztèques",
+          "Les Mayas",
+          "Les Sioux"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les Incas."
+      },
+      {
+        "question": "En quelle année Colomb arrive-t-il en Amérique ?",
+        "options": [
+          "1292",
+          "1492",
+          "1692",
+          "1892"
+        ],
+        "correctIndex": 1,
+        "explanation": "1492."
+      },
+      {
+        "question": "Combien d’Africains environ ont été déportés ?",
+        "options": [
+          "1 million",
+          "12 millions",
+          "100 millions",
+          "500 000"
+        ],
+        "correctIndex": 1,
+        "explanation": "Environ douze millions."
+      },
+      {
+        "question": "Quelle île sénégalaise est un lieu de mémoire de la traite ?",
+        "options": [
+          "Gorée",
+          "Ngor",
+          "Carabane",
+          "Saloum"
+        ],
+        "correctIndex": 0,
+        "explanation": "Gorée."
+      },
+      {
+        "question": "Quelle langue parle-t-on au Brésil ?",
+        "options": [
+          "Portugais",
+          "Espagnol",
+          "Anglais",
+          "Français"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le portugais."
+      },
+      {
+        "question": "Que désigne le mot « métis » ?",
+        "options": [
+          "Un enfant de parents d’origines différentes",
+          "Un fleuve",
+          "Une langue",
+          "Une ville"
+        ],
+        "correctIndex": 0,
+        "explanation": "Personne d’origines mêlées."
+      },
+      {
+        "question": "Quelle langue amérindienne est parlée dans les Andes ?",
+        "options": [
+          "Le quechua",
+          "Le wolof",
+          "L’anglais",
+          "Le latin"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le quechua."
+      },
+      {
+        "question": "Quelle part des Américains vit en ville ?",
+        "options": [
+          "Moins de 20 %",
+          "Environ 40 %",
+          "Plus de 80 %",
+          "100 %"
+        ],
+        "correctIndex": 2,
+        "explanation": "Plus de 80 %."
+      },
+      {
+        "question": "Quel pays américain compte l’une des plus grandes populations d’origine africaine hors d’Afrique ?",
+        "options": [
+          "Brésil",
+          "Canada",
+          "Chili",
+          "Argentine"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le Brésil, avec l’une des plus grandes populations d’origine africaine hors d’Afrique."
+      },
+      {
+        "question": "Quelle musique est née chez les Afro-Américains aux États-Unis ?",
+        "options": [
+          "Jazz",
+          "Opéra",
+          "Flamenco",
+          "Valse"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le jazz."
+      }
+    ],
+    "fiche_memo": [
+      "Amérindiens : premiers habitants, civilisations maya, aztèque, inca.",
+      "1492 : Colomb arrive ; colonisation européenne.",
+      "Traite négrière : environ douze millions d’Africains déportés (XVIe-XIXe siècle).",
+      "Migrations : Européens, Asiatiques, Libanais, puis Latino-Américains.",
+      "Métissage, langues multiples (anglais, espagnol, portugais, français) et religions variées.",
+      "Plus de 80 % d’urbains ; Gorée est un lieu de mémoire de la traite."
+    ],
+    "lexique": [
+      {
+        "terme": "Amérindien",
+        "definition": "Habitant d’origine de l’Amérique avant l’arrivée des Européens."
+      },
+      {
+        "terme": "Colonisation",
+        "definition": "Conquête et occupation d’un territoire par une puissance étrangère."
+      },
+      {
+        "terme": "Traite négrière",
+        "definition": "Commerce d’Africains réduits en esclavage."
+      },
+      {
+        "terme": "Métis",
+        "definition": "Personne née de parents d’origines différentes."
+      },
+      {
+        "terme": "Melting-pot",
+        "definition": "Société où des peuples d’origines diverses se mélangent."
+      },
+      {
+        "terme": "Mégapole",
+        "definition": "Très grande ville de plusieurs millions d’habitants."
+      },
+      {
+        "terme": "Exode rural",
+        "definition": "Départ des habitants des campagnes vers les villes."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qui sont les Amérindiens ?",
+        "back": "Les premiers habitants de l’Amérique."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Quand arrive Colomb ?",
+        "back": "En 1492."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Combien d’Africains déportés ?",
+        "back": "Environ douze millions."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un métis ?",
+        "back": "Une personne d’origines mêlées."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Quelle part d’urbains ?",
+        "back": "Plus de 80 %."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment expliquer un peuplement ?",
+        "back": "Amérindiens, colonisation, traite, migrations, métissage."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 4 : L’Amérique",
+    "resume_court": "Comprendre le peuplement de l’Amérique : Amérindiens, colonisation européenne, traite négrière, immigrations, métissage, langues, religions et répartition de la population.",
+    "schemas": [
+      {
+        "id": "4e-geo-14-peuplement",
+        "titre": "Les origines du peuplement américain",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 310\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des origines du peuplement de l’Amérique : Amérindiens, Européens, Africains déportés par la traite, Asiatiques, et résultat : métissage et diversité\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"310\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les origines du peuplement américain</text>\n  <rect x=\"20\" y=\"40\" width=\"150\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"95\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Amérindiens</text><text x=\"95\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">premiers habitants</text><text x=\"95\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">venus d’Asie</text>\n  <rect x=\"190\" y=\"40\" width=\"150\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"265\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Européens</text><text x=\"265\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">depuis 1492</text><text x=\"265\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">colons, migrants</text>\n  <rect x=\"360\" y=\"40\" width=\"150\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"435\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Africains</text><text x=\"435\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">traite négrière</text><text x=\"435\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">XVIe - XIXe siècle</text>\n  <rect x=\"530\" y=\"40\" width=\"170\" height=\"70\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"615\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Asiatiques</text><text x=\"615\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Chinois, Japonais</text><text x=\"615\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Indiens, XIXe-XXe</text>\n  <line x1=\"95\" y1=\"112\" x2=\"81\" y2=\"112\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"81,104 95,112 81,120\" fill=\"#0F172A\"/><line x1=\"265\" y1=\"112\" x2=\"251\" y2=\"112\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"251,104 265,112 251,120\" fill=\"#0F172A\"/><line x1=\"435\" y1=\"112\" x2=\"421\" y2=\"112\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"421,104 435,112 421,120\" fill=\"#0F172A\"/><line x1=\"615\" y1=\"112\" x2=\"601\" y2=\"112\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"601,104 615,112 601,120\" fill=\"#0F172A\"/>\n  <rect x=\"20\" y=\"152\" width=\"680\" height=\"60\" rx=\"10\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"178\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Une population très diverse : métis, Noirs, Blancs, Amérindiens, Asiatiques</text><text x=\"360\" y=\"198\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Brésil, États-Unis, Haïti, Mexique, Pérou : pays pluriculturels</text>\n  <text x=\"360\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Langues : anglais, espagnol, portugais, français, langues amérindiennes (quechua, guarani)</text>\n  <text x=\"360\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Religions : christianisme majoritaire, vaudou, candomblé, islam, religions amérindiennes</text>\n  <text x=\"360\" y=\"292\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Environ un milliard d’habitants, plus de 80 % vivant en ville</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Amérindiens : premiers habitants, venus d’Asie."
+          },
+          {
+            "num": 2,
+            "label": "Européens depuis 1492 et Africains déportés par la traite."
+          },
+          {
+            "num": 3,
+            "label": "Résultat : une population métissée et des cultures mêlées."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-geo-15-amerique-disparites",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 15,
+    "titre_chapitre": "Les disparités économiques et sociales en Amérique",
+    "duree_heures": 1,
+    "objectifs_pedagogiques": [
+      "Comparer les niveaux de développement des États américains.",
+      "Décrire la puissance des États-Unis.",
+      "Expliquer les inégalités sociales en Amérique latine.",
+      "Utiliser PIB par habitant et IDH."
+    ],
+    "prerequis": [
+      "Peuples de l’Amérique (chapitre 14).",
+      "PIB, IDH (chapitre 6).",
+      "Lire un tableau de données."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel pays américain est la première puissance économique mondiale ?",
+        "options": [
+          "Le Brésil",
+          "Les États-Unis",
+          "Le Canada",
+          "Le Mexique"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les États-Unis."
+      },
+      {
+        "question": "Que mesure l’IDH ?",
+        "options": [
+          "Le climat",
+          "Le développement humain",
+          "La superficie",
+          "Le relief"
+        ],
+        "correctIndex": 1,
+        "explanation": "Revenu, santé et éducation."
+      },
+      {
+        "question": "Comment appelle-t-on un quartier très pauvre au Brésil ?",
+        "options": [
+          "Une favela",
+          "Une pampa",
+          "Une savane",
+          "Un fjord"
+        ],
+        "correctIndex": 0,
+        "explanation": "Une favela."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Une grande inégalité entre les États",
+        "introduction": [
+          "L’Amérique rassemble à la fois la première puissance économique du monde, des pays émergents et l’un des pays les plus pauvres de la planète. Les écarts de richesse y sont parmi les plus grands de tous les continents."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les États-Unis et le Canada",
+            "contenu": [
+              "Les **États-Unis** sont la première puissance économique mondiale, avec un PIB supérieur à 25 000 milliards de dollars, soit environ le quart de la richesse du monde. Leur **PIB par habitant** dépasse 70 000 dollars, plus de quarante fois celui du Sénégal. Ils dominent l’agriculture (blé, maïs, soja), l’industrie (aéronautique, automobile, informatique), les services et la recherche. Des entreprises comme Apple, Microsoft, Amazon ou Google y sont nées, et le dollar est la monnaie la plus utilisée au monde. Le pays dispose aussi de la première armée du monde et d’universités très réputées.",
+              "Le **Canada**, riche en pétrole, en bois, en minerais et en eau, a un niveau de vie comparable, avec une population beaucoup moins nombreuse. Ces deux États font partie des pays développés à IDH très élevé. Mais cette richesse cache des inégalités : des quartiers très pauvres existent à Détroit ou à Baltimore, et des populations amérindiennes ou noires restent défavorisées."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "L’Amérique latine : émergence et inégalités",
+            "contenu": [
+              "En Amérique latine, plusieurs pays sont dits **émergents** : le **Brésil**, le **Mexique**, l’Argentine, le Chili, la Colombie. Le Brésil est la première économie d’Amérique latine et l’un des premiers producteurs mondiaux de café, de soja, de viande et de fer. Le Mexique fabrique des automobiles et des appareils électroniques vendus aux États-Unis. Le Chili est le premier producteur mondial de cuivre. Leur IDH est élevé ou assez élevé.",
+              "Les pays d’Amérique centrale et des Caraïbes sont souvent plus pauvres. **Haïti**, le plus pauvre pays de l’hémisphère occidental, a un PIB par habitant très faible, fortement touché par les séismes, la violence et l’instabilité politique. Le Honduras, le Nicaragua ou la Bolivie font aussi partie des pays à revenu faible ou moyen. L’économie de beaucoup de ces pays dépend de l’exportation de **matières premières** (pétrole, minerais, café, bananes) dont les prix varient, comme pour le Sénégal avec l’arachide ou le phosphate."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confondez pas pays riche et pays où tout le monde est riche. Un PIB par habitant élevé est une moyenne : il peut cacher de grandes inégalités. Quand on compare deux pays, on utilise au moins deux indicateurs (PIB par habitant et IDH). Enfin, ne dites pas « l’Amérique est riche » : l’Amérique est un continent très inégal, avec le Nord riche et le Sud plus contrasté.",
+            "tableau": {
+              "titre": "PIB par habitant (ordres de grandeur en dollars)",
+              "headers": [
+                "Pays",
+                "PIB par habitant",
+                "Niveau"
+              ],
+              "rows": [
+                [
+                  "États-Unis",
+                  "environ 75 000",
+                  "Très élevé"
+                ],
+                [
+                  "Canada",
+                  "environ 55 000",
+                  "Très élevé"
+                ],
+                [
+                  "Chili",
+                  "environ 17 000",
+                  "Élevé"
+                ],
+                [
+                  "Brésil",
+                  "environ 9 000",
+                  "Moyen supérieur"
+                ],
+                [
+                  "Sénégal (comparaison)",
+                  "environ 1 700",
+                  "Faible"
+                ],
+                [
+                  "Haïti",
+                  "environ 1 700",
+                  "Faible"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "4e-geo-15-disparites"
+        ]
+      },
+      {
+        "titre": "Inégalités sociales et urbaines",
+        "introduction": [
+          "Même dans les pays riches ou émergents, les inégalités sociales sont fortes. Elles se voient dans les villes."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Bidonvilles et quartiers fermés",
+            "contenu": [
+              "Plus de 80 % des Américains vivent en ville, mais tous n’ont pas un logement décent. Les grandes villes d’Amérique latine ont des **bidonvilles** : les **favelas** au Brésil (Rio, São Paulo), les *villas miserias* en Argentine, les *barriadas* au Pérou. Ils se construisent sur les pentes et les périphéries, souvent sans eau ni électricité régulières. À côté, des quartiers riches fermés, gardés par des vigiles, ressemblent à de petites villes séparées. Au Sénégal, des quartiers comme ceux de la banlieue de Dakar (Pikine, Guédiawaye) connaissent des problèmes proches d’habitat précaire.",
+              "Les inégalités concernent aussi la santé, l’éducation et le travail. Dans beaucoup de pays, une partie de la population travaille dans le **secteur informel** (petit commerce, services sans contrat), sans protection sociale. Les populations amérindiennes et noires ont en moyenne des revenus plus bas et un accès moins bon à l’école et aux soins."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Causes et conséquences",
+            "contenu": [
+              "Les inégalités s’expliquent par l’histoire (colonisation, esclavage, grandes propriétés), par la concentration des terres et des revenus entre quelques mains, par la dépendance à l’égard des matières premières et par l’exode rural qui gonfle les villes plus vite que les emplois. Leurs conséquences sont la violence urbaine, les trafics, la migration vers les États-Unis et l’instabilité politique. Des politiques sociales (allocations pour les familles pauvres au Brésil, programmes d’éducation) ont toutefois fait reculer la pauvreté dans plusieurs pays.",
+              "Pour le Sénégal, ces inégalités ont une résonance particulière : beaucoup de jeunes Sénégalais rêvent d’aller étudier ou travailler aux États-Unis, alors que des Mexicains et des Centraméricains traversent la frontière pour les mêmes raisons. La migration est donc un point commun entre les deux rives de l’Atlantique, et les sommes envoyées par les migrants à leurs familles, que l’on appelle **transferts de fonds**, représentent une part importante du revenu de pays comme le Honduras, Haïti ou le Salvador, comme celles de la diaspora sénégalaise en France ou en Italie."
+            ],
+            "methode": {
+              "titre": "Comparer deux pays avec des indicateurs",
+              "etapes": [
+                "Relever le PIB par habitant de chaque pays.",
+                "Relever l’IDH et le classer (très élevé, élevé, moyen, faible).",
+                "Comparer en utilisant des rapports (fois plus grand) et non seulement des différences.",
+                "Conclure en précisant les inégalités internes."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Mesurer et comparer",
+        "introduction": [
+          "Pour parler de disparités, on s’appuie sur des chiffres. Savoir les calculer est une compétence d’examen."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Un rapport de PIB par habitant",
+            "contenu": [
+              "Le PIB par habitant s’obtient en divisant le PIB d’un pays par sa population. Il permet de comparer des pays de tailles très différentes. Pour dire combien de fois un pays est plus riche qu’un autre, on divise les deux valeurs. Un habitant des États-Unis a en moyenne un revenu plus de quarante fois supérieur à celui d’un Sénégalais ou d’un Haïtien : cela traduit un écart de niveau de vie considérable, même si les prix ne sont pas les mêmes d’un pays à l’autre."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Comparer deux PIB par habitant",
+                "enonce": "Le PIB par habitant est d’environ 75 000 dollars aux États-Unis et 1 700 dollars au Sénégal. Combien de fois le premier est-il plus grand ?",
+                "etapes": [
+                  "On divise : $\\dfrac{75\\,000}{1\\,700} \\approx 44$."
+                ],
+                "conclusion": "Le PIB par habitant des États-Unis est environ 44 fois celui du Sénégal."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Classer des pays",
+        "enonce": "Classez du plus riche au plus pauvre : Haïti, États-Unis, Brésil, Canada.",
+        "corrige_etapes": [
+          "États-Unis, puis Canada (pays à très haut revenu).",
+          "Ensuite le Brésil (pays émergent à revenu moyen supérieur).",
+          "Enfin Haïti (revenu faible)."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Un rapport de PIB",
+        "enonce": "Le PIB par habitant est de 9 000 dollars au Brésil et de 1 800 dollars en Haïti. Combien de fois le Brésil est-il plus riche ?",
+        "corrige_etapes": [
+          "On divise : $\\dfrac{9\\,000}{1\\,800} = 5$.",
+          "Le Brésil a un PIB par habitant 5 fois supérieur à celui d’Haïti.",
+          "Ce rapport traduit un écart de développement, pas un niveau de vie individuel."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Définir une favela",
+        "enonce": "Qu’est-ce qu’une favela ? Citez deux de ses caractéristiques.",
+        "corrige_etapes": [
+          "Une favela est un bidonville des grandes villes du Brésil.",
+          "Elle est souvent construite sur des pentes ou en périphérie, avec un habitat précaire.",
+          "Ses habitants manquent d’eau, d’électricité régulière, de services publics et d’emplois stables."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Puissance des États-Unis",
+        "enonce": "Donnez trois signes de la puissance des États-Unis.",
+        "corrige_etapes": [
+          "Première économie mondiale, avec environ le quart de la richesse du monde.",
+          "Entreprises géantes (informatique, aéronautique) et monnaie dominante, le dollar.",
+          "Universités, recherche, armée et influence culturelle mondiales."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Causes des inégalités",
+        "enonce": "Expliquez deux causes des inégalités en Amérique latine.",
+        "corrige_etapes": [
+          "L’histoire : colonisation, esclavage et grandes propriétés ont concentré terres et richesses.",
+          "La dépendance aux matières premières, dont les prix fluctuent, et l’exode rural qui gonfle les villes plus vite que les emplois.",
+          "Il en résulte des bidonvilles et un secteur informel important."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Les disparités en Amérique",
+        "enonce": "Sujet : montrez que l’Amérique est un continent inégal. Utilisez des exemples de pays et des indicateurs.",
+        "corrige_etapes": [
+          "Le Nord est riche : les États-Unis, première puissance mondiale, ont un PIB par habitant d’environ 75 000 dollars.",
+          "L’Amérique latine compte des pays émergents (Brésil, Mexique, Chili) mais aussi des pays pauvres comme Haïti.",
+          "À l’intérieur des États, les inégalités sont fortes : favelas à côté de quartiers riches, secteur informel, populations noires et amérindiennes défavorisées.",
+          "Les causes sont historiques et économiques : colonisation, dépendance aux matières premières, exode rural.",
+          "Contrôle : trois niveaux de développement, chiffres, inégalités internes, causes."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quelle est la première puissance économique mondiale ?",
+        "options": [
+          "Brésil",
+          "États-Unis",
+          "Canada",
+          "Mexique"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les États-Unis."
+      },
+      {
+        "question": "Que désigne le sigle IDH ?",
+        "options": [
+          "Indicateur de développement humain",
+          "Indice de densité humaine",
+          "Institut de démographie",
+          "Impôt direct"
+        ],
+        "correctIndex": 0,
+        "explanation": "Revenu, santé, éducation."
+      },
+      {
+        "question": "Quel est le plus pauvre pays de l’hémisphère occidental ?",
+        "options": [
+          "Haïti",
+          "Canada",
+          "Chili",
+          "États-Unis"
+        ],
+        "correctIndex": 0,
+        "explanation": "Haïti."
+      },
+      {
+        "question": "Quel pays produit le plus de cuivre au monde ?",
+        "options": [
+          "Chili",
+          "Brésil",
+          "Mexique",
+          "Argentine"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le Chili."
+      },
+      {
+        "question": "Comment s’appellent les bidonvilles du Brésil ?",
+        "options": [
+          "Favelas",
+          "Barrios",
+          "Banlieues",
+          "Pampas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les favelas."
+      },
+      {
+        "question": "Un pays émergent est un pays…",
+        "options": [
+          "En forte croissance économique",
+          "Sans habitants",
+          "Très pauvre et stagnant",
+          "Insulaire seulement"
+        ],
+        "correctIndex": 0,
+        "explanation": "En croissance rapide."
+      },
+      {
+        "question": "Que signifie « secteur informel » ?",
+        "options": [
+          "Activités sans contrat ni protection",
+          "Banque centrale",
+          "Industrie lourde",
+          "Agriculture irriguée"
+        ],
+        "correctIndex": 0,
+        "explanation": "Petit commerce et services non déclarés."
+      },
+      {
+        "question": "Comment calcule-t-on le PIB par habitant ?",
+        "options": [
+          "PIB ÷ population",
+          "PIB × population",
+          "Population ÷ PIB",
+          "PIB − population"
+        ],
+        "correctIndex": 0,
+        "explanation": "On divise."
+      },
+      {
+        "question": "Quel pays est la première économie d’Amérique latine ?",
+        "options": [
+          "Brésil",
+          "Haïti",
+          "Bolivie",
+          "Paraguay"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le Brésil."
+      },
+      {
+        "question": "Une cause des inégalités en Amérique latine est…",
+        "options": [
+          "L’histoire coloniale et la concentration des terres",
+          "Le climat polaire",
+          "Le manque de mer",
+          "La neige"
+        ],
+        "correctIndex": 0,
+        "explanation": "Colonisation et inégale répartition."
+      },
+      {
+        "question": "Combien de fois le PIB par habitant américain dépasse-t-il celui du Sénégal ?",
+        "options": [
+          "Environ 2 fois",
+          "Environ 10 fois",
+          "Plus de 40 fois",
+          "Il est égal"
+        ],
+        "correctIndex": 2,
+        "explanation": "Plus de quarante fois."
+      }
+    ],
+    "fiche_memo": [
+      "États-Unis : première puissance mondiale, PIB par habitant très élevé.",
+      "Amérique latine : émergents (Brésil, Mexique, Chili) et pays pauvres (Haïti, Honduras).",
+      "Inégalités internes : favelas, quartiers fermés, secteur informel.",
+      "Causes : histoire coloniale, matières premières, exode rural.",
+      "PIB par habitant = PIB ÷ population ; IDH = revenu, santé, éducation.",
+      "Comparer avec des rapports : « fois plus grand »."
+    ],
+    "lexique": [
+      {
+        "terme": "PIB",
+        "definition": "Valeur des richesses produites par un pays en un an."
+      },
+      {
+        "terme": "PIB par habitant",
+        "definition": "PIB divisé par le nombre d’habitants."
+      },
+      {
+        "terme": "IDH",
+        "definition": "Indicateur combinant revenu, santé et éducation."
+      },
+      {
+        "terme": "Pays émergent",
+        "definition": "Pays en développement dont l’économie croît rapidement."
+      },
+      {
+        "terme": "Favela",
+        "definition": "Bidonville des villes brésiliennes."
+      },
+      {
+        "terme": "Secteur informel",
+        "definition": "Activités économiques non déclarées, sans protection sociale."
+      },
+      {
+        "terme": "Matières premières",
+        "definition": "Produits bruts exportés avant transformation."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Propriété",
+        "front": "Première puissance mondiale ?",
+        "back": "Les États-Unis."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que l’IDH ?",
+        "back": "Un indicateur de revenu, santé et éducation."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Plus pauvre pays américain ?",
+        "back": "Haïti."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’une favela ?",
+        "back": "Un bidonville brésilien."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Causes des inégalités ?",
+        "back": "Colonisation, matières premières, exode rural."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment comparer deux pays ?",
+        "back": "PIB par habitant, IDH, rapport, inégalités internes."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 4 : L’Amérique",
+    "resume_court": "Mesurer et expliquer les inégalités de richesse entre et à l’intérieur des États américains : puissance des États-Unis, Amérique latine émergente, pays pauvres, bidonvilles.",
+    "schemas": [
+      {
+        "id": "4e-geo-15-disparites",
+        "titre": "Disparités économiques et sociales en Amérique",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 310\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des disparités en Amérique : Nord riche (États-Unis, Canada), Amérique latine en développement, pays les plus pauvres (Haïti), avec inégalités internes\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"310\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Des Amériques inégales</text>\n  <rect x=\"20\" y=\"40\" width=\"210\" height=\"130\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"125\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Amérique du Nord</text><text x=\"125\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">États-Unis, Canada</text><text x=\"125\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">PIB par habitant très élevé</text><text x=\"125\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Première puissance mondiale</text><text x=\"125\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">IDH très élevé</text>\n  <rect x=\"255\" y=\"40\" width=\"210\" height=\"130\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Amérique latine émergente</text><text x=\"360\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Brésil, Mexique, Chili</text><text x=\"360\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Industries, services, agriculture</text><text x=\"360\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Fortes inégalités internes</text><text x=\"360\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">IDH élevé</text>\n  <rect x=\"490\" y=\"40\" width=\"210\" height=\"130\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"595\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Pays pauvres</text><text x=\"595\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Haïti, Honduras, Bolivie</text><text x=\"595\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Faible revenu, instabilité</text><text x=\"595\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Dépendance de l’aide</text><text x=\"595\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">IDH moyen ou faible</text>\n  <rect x=\"20\" y=\"190\" width=\"680\" height=\"80\" rx=\"10\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Inégalités à l’intérieur d’un même pays</text><text x=\"360\" y=\"234\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Quartiers riches fermés et favelas à São Paulo ou Rio</text><text x=\"360\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Villes riches et campagnes pauvres ; Blancs plus riches que Noirs et Amérindiens</text>\n  <text x=\"360\" y=\"296\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">IDH = indicateur de développement humain (revenu, santé, éducation)</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Amérique du Nord : pays développés, première puissance mondiale."
+          },
+          {
+            "num": 2,
+            "label": "Amérique latine : pays émergents avec de fortes inégalités."
+          },
+          {
+            "num": 3,
+            "label": "Pays pauvres comme Haïti et inégalités internes dans tous les États."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-geo-16-amerique-integration",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 16,
+    "titre_chapitre": "Les problèmes d’intégration en Amérique",
+    "duree_heures": 1,
+    "objectifs_pedagogiques": [
+      "Citer les principales organisations régionales américaines.",
+      "Décrire leurs objectifs et réalisations.",
+      "Expliquer les obstacles à l’intégration.",
+      "Comparer avec l’Union européenne et la CEDEAO."
+    ],
+    "prerequis": [
+      "Intégration africaine et européenne (chapitres 3 et 11).",
+      "Disparités américaines (chapitre 15).",
+      "Notion de libre-échange."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Que signifie libre-échange ?",
+        "options": [
+          "Commerce sans droits de douane entre États",
+          "Interdire les importations",
+          "Fermer les frontières",
+          "Un type de climat"
+        ],
+        "correctIndex": 0,
+        "explanation": "Suppression des droits de douane entre membres."
+      },
+      {
+        "question": "Quels États composent l’accord nord-américain ?",
+        "options": [
+          "États-Unis, Canada, Mexique",
+          "Brésil, Chili, Pérou",
+          "France, Italie, Espagne",
+          "Sénégal, Mali, Niger"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les trois États d’Amérique du Nord."
+      },
+      {
+        "question": "Quelle organisation africaine rassemble l’Afrique de l’Ouest ?",
+        "options": [
+          "CEDEAO",
+          "OTAN",
+          "ASEAN",
+          "Mercosur"
+        ],
+        "correctIndex": 0,
+        "explanation": "La CEDEAO."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "De nombreux blocs régionaux",
+        "introduction": [
+          "Comme en Europe et en Afrique, les États américains ont créé des organisations pour commercer plus librement et défendre leurs intérêts communs. Mais il n’existe pas d’union continentale : plusieurs blocs coexistent, avec des degrés d’intégration différents."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "L’accord nord-américain",
+            "contenu": [
+              "En **1994**, les États-Unis, le Canada et le Mexique créent l’**ALENA**, une zone de libre-échange : les marchandises circulent entre eux presque sans droits de douane. En 2020, il est remplacé par un nouvel accord, le **T-MEC** (ou ACEUM). Cette zone forme l’un des plus grands marchés du monde. Le Mexique y fabrique des voitures, des téléviseurs et des pièces électroniques à bas coût, vendus aux États-Unis, ce qui a créé de nombreux emplois mais aussi fait fermer certaines usines américaines.",
+              "Contrairement à l’Union européenne, cette zone n’a ni monnaie commune, ni parlement, ni circulation libre des personnes : les frontières restent contrôlées, et celle entre le Mexique et les États-Unis est l’une des plus surveillées du monde. L’intégration y est donc seulement commerciale, et dominée par la puissance des États-Unis.",
+              "Les échanges au sein de cette zone sont considérables : les États-Unis achètent au Mexique et au Canada une grande partie de leurs importations, et ces deux pays envoient la majorité de leurs exportations vers leur grand voisin. Cette forte dépendance explique pourquoi le Canada et le Mexique ont négocié durement le renouvellement de l’accord en 2020, de peur de perdre l’accès au marché américain."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Mercosur, Communauté andine et CARICOM",
+            "contenu": [
+              "Le **Mercosur** (« Marché commun du Sud »), créé en **1991**, réunit à l’origine l’Argentine, le Brésil, le Paraguay et l’Uruguay. Il a institué un tarif extérieur commun et la libre circulation de nombreux produits. Il est dominé par le Brésil, dont l’économie est la plus grande. La **Communauté andine** (Bolivie, Colombie, Équateur, Pérou) vise à rapprocher des pays de la cordillère. La **CARICOM**, fondée en 1973, rassemble des États anglophones de la Caraïbe pour coopérer sur le commerce et l’éducation. Au niveau politique, l’**Organisation des États américains (OEA)**, créée en 1948 et dont le siège est à Washington, regroupe 35 États pour défendre la paix et la démocratie."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confondez pas une zone de libre-échange (on supprime seulement les droits de douane) et un marché commun ou une union (on ajoute des règles communes, une monnaie, des institutions). Évitez aussi d’écrire que l’Amérique forme une « union » : il s’agit de plusieurs organisations régionales, sans intégration continentale. Enfin, distinguez les organisations économiques (Mercosur, accord nord-américain) et politiques (OEA).",
+            "tableau": {
+              "titre": "Principales organisations d’intégration en Amérique",
+              "headers": [
+                "Organisation",
+                "Date",
+                "Membres principaux",
+                "Objectif"
+              ],
+              "rows": [
+                [
+                  "ALENA puis T-MEC",
+                  "1994 puis 2020",
+                  "États-Unis, Canada, Mexique",
+                  "Libre-échange"
+                ],
+                [
+                  "Mercosur",
+                  "1991",
+                  "Argentine, Brésil, Paraguay, Uruguay",
+                  "Marché commun"
+                ],
+                [
+                  "Communauté andine",
+                  "1969",
+                  "Bolivie, Colombie, Équateur, Pérou",
+                  "Coopération andine"
+                ],
+                [
+                  "CARICOM",
+                  "1973",
+                  "États de la Caraïbe",
+                  "Coopération et commerce"
+                ],
+                [
+                  "OEA",
+                  "1948",
+                  "35 États",
+                  "Paix et démocratie"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "4e-geo-16-blocs"
+        ]
+      },
+      {
+        "titre": "Des obstacles à l’intégration",
+        "introduction": [
+          "Malgré ces organisations, l’intégration américaine reste limitée. Plusieurs obstacles expliquent pourquoi elle progresse moins vite qu’en Europe."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Inégalités, dépendance et rivalités",
+            "contenu": [
+              "Les **écarts de richesse** sont énormes : les États-Unis dominent le continent, et leurs partenaires craignent d’être dominés. Beaucoup d’économies d’Amérique latine **dépendent** de l’exportation de matières premières vers les États-Unis, l’Europe ou la Chine, et commercent peu entre elles. Les **infrastructures** manquent : la cordillère des Andes, la forêt amazonienne et les distances énormes rendent difficiles les routes et les voies ferrées entre pays.",
+              "Les **différences politiques** sont aussi un frein : certains États ont des gouvernements très différents, des crises politiques ou une forte instabilité. Les rivalités entre États, comme entre le Brésil et l’Argentine, compliquent les accords. Enfin, la **violence** et les trafics de drogue entre Amérique du Sud et du Nord, ainsi que les migrations vers les États-Unis, créent des tensions plus qu’une coopération. Le Mercosur lui-même est traversé de désaccords, par exemple sur les accords avec l’Union européenne."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Comparaison avec l’Europe et l’Afrique de l’Ouest",
+            "contenu": [
+              "Par rapport à l’**Union européenne**, les organisations américaines ont moins d’institutions communes, pas de monnaie commune et peu de transfert d’argent vers les régions pauvres. Par rapport à la **CEDEAO** et à l’**UEMOA**, elles sont plus puissantes sur le plan économique, grâce à la richesse des États-Unis et du Brésil, mais l’intégration y est moins avancée en matière de circulation des personnes : les Sénégalais voyagent librement dans la CEDEAO, alors qu’un Mexicain ne peut pas aller librement aux États-Unis. L’Afrique de l’Ouest partage aussi avec l’Amérique latine le problème de la dépendance aux matières premières, et le Sénégal vend, comme le Brésil, des produits agricoles à l’étranger."
+            ],
+            "methode": {
+              "titre": "Analyser un bloc régional",
+              "etapes": [
+                "Identifier la date de création et les membres.",
+                "Repérer le type d’intégration (libre-échange, marché commun, union).",
+                "Citer une réalisation et un obstacle.",
+                "Comparer avec une organisation connue (UE, CEDEAO)."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Quelles perspectives ?",
+        "introduction": [
+          "L’Amérique cherche à approfondir son intégration, mais elle doit pour cela surmonter ses contrastes."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Pistes d’avenir",
+            "contenu": [
+              "Plusieurs pistes sont avancées : développer les infrastructures (routes, ports, énergie) entre pays voisins, harmoniser les règles commerciales, soutenir les régions pauvres, lutter ensemble contre le trafic de drogue et les effets du changement climatique, et protéger l’Amazonie par une coopération entre les pays qui la partagent. Le commerce entre l’Amérique latine et l’Afrique, par exemple entre le Brésil et le Sénégal, pourrait aussi se développer pour diversifier les partenaires.",
+              "Pour un élève sénégalais, l’exemple américain montre qu’un rapprochement économique n’efface pas les différences de puissance. Il rappelle aussi que la CEDEAO et la ZLECAf devront, elles aussi, réduire les écarts entre leurs membres, construire des routes et des ports reliant les pays voisins, et protéger les ressources communes comme les fleuves et les forêts, si elles veulent produire autant de résultats que les grands blocs du monde."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Distinguer deux types d’organisation",
+                "enonce": "Le Mercosur applique un tarif extérieur commun, l’accord nord-américain seulement une suppression des droits de douane interne. Lequel est plus intégré ?",
+                "etapes": [
+                  "Un tarif extérieur commun ajoute une règle commune vis-à-vis des pays tiers.",
+                  "Une zone de libre-échange supprime seulement les droits de douane internes."
+                ],
+                "conclusion": "Le Mercosur, avec son tarif extérieur commun, est plus intégré qu’une simple zone de libre-échange."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Les blocs américains",
+        "enonce": "Associez : ALENA, Mercosur, OEA avec leur définition : libre-échange entre trois États, marché commun du Sud, organisation politique.",
+        "corrige_etapes": [
+          "ALENA (puis T-MEC) : libre-échange entre États-Unis, Canada et Mexique.",
+          "Mercosur : marché commun du Sud, avec tarif extérieur commun.",
+          "OEA : organisation politique de 35 États pour la paix et la démocratie."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Dates à retenir",
+        "enonce": "Donnez les dates de création de l’ALENA, du Mercosur et de l’OEA.",
+        "corrige_etapes": [
+          "OEA : 1948 ; Mercosur : 1991 ; ALENA : 1994 (remplacé par le T-MEC en 2020).",
+          "Les trois organisations sont donc postérieures à 1945.",
+          "La CEE européenne date de 1957, la CEDEAO de 1975."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Libre-échange ou marché commun",
+        "enonce": "Quelle est la différence entre zone de libre-échange et marché commun ?",
+        "corrige_etapes": [
+          "Une zone de libre-échange supprime les droits de douane entre ses membres.",
+          "Un marché commun ajoute un tarif extérieur commun et la libre circulation des facteurs de production.",
+          "L’Union européenne va encore plus loin avec l’euro et des institutions fortes."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Obstacles à l’intégration",
+        "enonce": "Citez trois obstacles à l’intégration américaine.",
+        "corrige_etapes": [
+          "Les écarts de richesse et la domination des États-Unis.",
+          "La dépendance aux matières premières et la faiblesse du commerce entre pays voisins.",
+          "Les infrastructures insuffisantes (cordillère, forêt), les rivalités et l’instabilité politique."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Comparer avec la CEDEAO",
+        "enonce": "Comparez l’intégration américaine et celle de la CEDEAO sur la libre circulation des personnes.",
+        "corrige_etapes": [
+          "Dans la CEDEAO, les citoyens peuvent circuler sans visa dans l’espace des États membres.",
+          "En Amérique, la circulation des personnes reste contrôlée, notamment à la frontière États-Unis – Mexique.",
+          "L’intégration américaine est plus commerciale ; celle de la CEDEAO vise aussi les personnes, mais manque de moyens."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Les organisations régionales américaines",
+        "enonce": "Sujet : présentez les organisations régionales américaines et expliquez pourquoi l’intégration reste limitée.",
+        "corrige_etapes": [
+          "L’accord nord-américain (1994, puis 2020) relie les États-Unis, le Canada et le Mexique par le libre-échange.",
+          "Le Mercosur (1991) forme un marché commun autour du Brésil et de l’Argentine ; il y a aussi la Communauté andine, la CARICOM et l’OEA.",
+          "L’intégration reste limitée à cause des inégalités, de la domination des États-Unis, de la dépendance aux matières premières, des infrastructures insuffisantes et des rivalités.",
+          "L’Europe, avec l’euro et des institutions fortes, est bien plus intégrée.",
+          "Contrôle : trois blocs, dates, trois obstacles, comparaison."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "En quelle année l’ALENA est-il créé ?",
+        "options": [
+          "1957",
+          "1994",
+          "2020",
+          "1975"
+        ],
+        "correctIndex": 1,
+        "explanation": "1994."
+      },
+      {
+        "question": "Quel accord remplace l’ALENA en 2020 ?",
+        "options": [
+          "Le T-MEC",
+          "Le Mercosur",
+          "La CEDEAO",
+          "Schengen"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le T-MEC."
+      },
+      {
+        "question": "Que signifie Mercosur ?",
+        "options": [
+          "Marché commun du Sud",
+          "Monnaie commune du Sud",
+          "Mer du Sud",
+          "Union du Sud"
+        ],
+        "correctIndex": 0,
+        "explanation": "Marché commun du Sud."
+      },
+      {
+        "question": "Quel État domine le Mercosur ?",
+        "options": [
+          "Brésil",
+          "Paraguay",
+          "Uruguay",
+          "Bolivie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le Brésil."
+      },
+      {
+        "question": "Où siège l’OEA ?",
+        "options": [
+          "Dakar",
+          "Washington",
+          "Bruxelles",
+          "Paris"
+        ],
+        "correctIndex": 1,
+        "explanation": "À Washington."
+      },
+      {
+        "question": "Quelle organisation a un tarif extérieur commun ?",
+        "options": [
+          "Mercosur",
+          "OEA",
+          "ONU",
+          "UNESCO"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le Mercosur."
+      },
+      {
+        "question": "L’Amérique forme-t-elle une union continentale ?",
+        "options": [
+          "Oui, comme l’UE",
+          "Non, plusieurs blocs",
+          "Oui, avec une monnaie",
+          "Oui, avec un parlement"
+        ],
+        "correctIndex": 1,
+        "explanation": "Plusieurs blocs coexistent."
+      },
+      {
+        "question": "Un obstacle à l’intégration est…",
+        "options": [
+          "Les écarts de richesse",
+          "L’absence de mer",
+          "Le manque de lacs",
+          "Le froid"
+        ],
+        "correctIndex": 0,
+        "explanation": "Et la domination des États-Unis."
+      },
+      {
+        "question": "Quelle organisation date de 1948 ?",
+        "options": [
+          "OEA",
+          "Mercosur",
+          "ALENA",
+          "CARICOM"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’OEA."
+      },
+      {
+        "question": "La CARICOM concerne…",
+        "options": [
+          "La Caraïbe",
+          "L’Afrique",
+          "L’Europe",
+          "L’Asie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les États de la Caraïbe."
+      },
+      {
+        "question": "Dans la CEDEAO, les personnes peuvent…",
+        "options": [
+          "Circuler sans visa",
+          "Être interdites",
+          "Payer l’euro",
+          "Voter à Bruxelles"
+        ],
+        "correctIndex": 0,
+        "explanation": "Circulation libre dans l’espace CEDEAO."
+      }
+    ],
+    "fiche_memo": [
+      "ALENA 1994 puis T-MEC 2020 : États-Unis, Canada, Mexique, libre-échange.",
+      "Mercosur 1991 : marché commun du Sud, tarif extérieur commun, dominé par le Brésil.",
+      "Communauté andine, CARICOM : blocs régionaux plus petits.",
+      "OEA 1948 : 35 États, siège à Washington.",
+      "Obstacles : inégalités, dépendance, infrastructures, rivalités.",
+      "Intégration moins avancée qu’en Europe."
+    ],
+    "lexique": [
+      {
+        "terme": "Libre-échange",
+        "definition": "Suppression des droits de douane entre États."
+      },
+      {
+        "terme": "Marché commun",
+        "definition": "Espace avec libre-échange et tarif extérieur commun."
+      },
+      {
+        "terme": "Tarif extérieur commun",
+        "definition": "Droit de douane identique pour les produits venus de l’extérieur."
+      },
+      {
+        "terme": "Bloc régional",
+        "definition": "Groupe d’États voisins liés par des accords."
+      },
+      {
+        "terme": "OEA",
+        "definition": "Organisation des États américains."
+      },
+      {
+        "terme": "Dépendance",
+        "definition": "Situation d’un pays qui repose sur l’exportation de peu de produits."
+      },
+      {
+        "terme": "Souveraineté",
+        "definition": "Pouvoir d’un État de décider seul."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Propriété",
+        "front": "Quand est créé l’ALENA ?",
+        "back": "En 1994, remplacé en 2020 par le T-MEC."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que le Mercosur ?",
+        "back": "Un marché commun du Sud, créé en 1991."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Où siège l’OEA ?",
+        "back": "À Washington."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que le libre-échange ?",
+        "back": "La suppression des droits de douane entre États."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Principaux obstacles ?",
+        "back": "Inégalités, dépendance, infrastructures, rivalités."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment analyser un bloc ?",
+        "back": "Date, membres, type, réalisation, obstacle, comparaison."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 4 : L’Amérique",
+    "resume_court": "Présenter les organisations régionales de l’Amérique (accord nord-américain, Mercosur, Communauté andine, CARICOM, OEA), leurs réalisations et leurs obstacles, en comparaison avec l’Europe et l’Afrique de l’Ouest.",
+    "schemas": [
+      {
+        "id": "4e-geo-16-blocs",
+        "titre": "Les organisations régionales d’Amérique",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 310\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des organisations d’intégration en Amérique : accord nord-américain (États-Unis, Canada, Mexique), Mercosur, Communauté andine, CARICOM, et Organisation des États américains qui les rassemble\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"310\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Des blocs régionaux en Amérique</text>\n  <rect x=\"20\" y=\"40\" width=\"210\" height=\"90\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"125\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Accord nord-américain</text><text x=\"125\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">ALENA (1994), puis T-MEC (2020)</text><text x=\"125\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">États-Unis, Canada, Mexique</text><text x=\"125\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Libre-échange</text>\n  <rect x=\"255\" y=\"40\" width=\"210\" height=\"90\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Mercosur (1991)</text><text x=\"360\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Brésil, Argentine, Uruguay, Paraguay</text><text x=\"360\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Marché commun du Sud</text><text x=\"360\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Tarif extérieur commun</text>\n  <rect x=\"490\" y=\"40\" width=\"210\" height=\"90\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"595\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Communauté andine et CARICOM</text><text x=\"595\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Pérou, Colombie, Équateur, Bolivie</text><text x=\"595\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Caraïbes anglophones</text><text x=\"595\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Petits marchés régionaux</text>\n  <rect x=\"20\" y=\"152\" width=\"680\" height=\"50\" rx=\"10\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"174\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Organisation des États américains (OEA, 1948)</text><text x=\"360\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">35 États, siège à Washington : paix, démocratie, droits de l’homme</text>\n  <text x=\"360\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Obstacles : inégalités, dépendance aux États-Unis, rivalités, instabilité</text>\n  <text x=\"360\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Comparaison : l’UE est plus intégrée ; la CEDEAO partage l’objectif de libre circulation</text>\n  <text x=\"360\" y=\"290\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Plusieurs blocs, mais aucune union continentale</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Accord nord-américain : libre-échange entre États-Unis, Canada, Mexique."
+          },
+          {
+            "num": 2,
+            "label": "Mercosur, Communauté andine, CARICOM : blocs régionaux plus petits."
+          },
+          {
+            "num": 3,
+            "label": "OEA : organisation politique de 35 États."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-geo-17-asie-localisation",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 17,
+    "titre_chapitre": "L’Asie : localisation et carte",
+    "duree_heures": 1,
+    "objectifs_pedagogiques": [
+      "Donner la superficie et la population de l’Asie.",
+      "Situer ses limites et ses mers.",
+      "Distinguer les grandes régions.",
+      "Citer des États et capitales."
+    ],
+    "prerequis": [
+      "Localisation de l’Europe (chapitre 8).",
+      "Notion d’Eurasie.",
+      "Lire une carte et son échelle."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel est le plus grand continent du monde ?",
+        "options": [
+          "L’Afrique",
+          "L’Asie",
+          "L’Amérique",
+          "L’Europe"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’Asie."
+      },
+      {
+        "question": "Quelle est la capitale de la Chine ?",
+        "options": [
+          "Tokyo",
+          "Pékin",
+          "New Delhi",
+          "Séoul"
+        ],
+        "correctIndex": 1,
+        "explanation": "Pékin."
+      },
+      {
+        "question": "Quel océan baigne l’Asie au Sud ?",
+        "options": [
+          "Atlantique",
+          "Indien",
+          "Arctique",
+          "Antarctique"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’océan Indien."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Le plus vaste et le plus peuplé des continents",
+        "introduction": [
+          "L’Asie est à la fois le plus grand continent par la superficie et le plus peuplé : elle abrite environ six personnes sur dix dans le monde. Elle est aussi très proche du Sénégal par les échanges, la religion et le commerce, même si plusieurs milliers de kilomètres nous en séparent."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Dimensions et position",
+            "contenu": [
+              "L’Asie couvre environ **44 millions de km²**, soit près de 30 % des terres émergées et près d’une fois et demie l’Afrique. Elle compte plus de **4,7 milliards d’habitants**, soit près de 60 % de la population mondiale. Les deux États les plus peuplés du monde, l’**Inde** et la **Chine**, dépassent chacun 1,4 milliard d’habitants. Son étendue Nord-Sud est immense : du cercle polaire arctique, en Sibérie, jusqu’à l’équateur en Indonésie, elle couvre presque toutes les latitudes.",
+              "Les conséquences de cette taille sont nombreuses. L’Asie contient les plus hauts reliefs du monde (l’Himalaya et l’Everest, 8 849 m), les plus grandes plaines alluviales, les déserts les plus étendus, et des climats qui vont de la toundra gelée de Sibérie à la forêt équatoriale de Bornéo. Elle compte aussi la plupart des plus grandes villes du monde : Tokyo, Delhi, Shanghai, Dacca. C’est donc un continent de contrastes, qu’il faut étudier région par région.",
+              "Elle se situe presque entièrement dans l’**hémisphère Nord** et l’**hémisphère Est**. Le décalage horaire avec Dakar est important : quand il est midi à Dakar, il est environ 20 h à Pékin, 21 h à Tokyo et 16 h à Dubaï, le pays le plus proche pour les voyageurs sénégalais vers le Golfe."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Limites, mers et océans",
+            "contenu": [
+              "L’Asie est bordée au Nord par l’**océan Arctique**, à l’Est par l’**océan Pacifique** et ses mers bordières (mer du Japon, mer de Chine), au Sud par l’**océan Indien** (golfe du Bengale, mer d’Arabie). À l’Ouest, sa limite avec l’Europe est conventionnelle : les monts **Oural**, le fleuve Oural, la mer Caspienne et le **Caucase**. Elle est séparée de l’Afrique par la **mer Rouge** et reliée à elle par l’isthme de **Suez**, que traverse le **canal de Suez** (1869), qui relie la Méditerranée à la mer Rouge et raccourcit la route maritime entre l’Europe et l’Asie.",
+              "On trouve de grandes péninsules (Arabie, Inde, Indochine, Corée) et de nombreuses îles : le **Japon**, les **Philippines**, l’**Indonésie** (plus de 17 000 îles), Sri Lanka. Entre l’Asie et l’Océanie, l’archipel indonésien forme un véritable pont d’îles."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confondez pas l’Asie (continent) avec la Chine (un État) et ne dites pas « les Asiatiques » comme s’ils formaient un seul peuple : l’Asie compte une cinquantaine d’États, des centaines de langues et de religions. De même, le Moyen-Orient (Asie occidentale) fait partie de l’Asie. Enfin, la Russie est transcontinentale : sa partie européenne est à l’Ouest, mais la majeure partie du territoire, la Sibérie, est en Asie."
+          }
+        ],
+        "schema_ids": [
+          "4e-geo-17-regions"
+        ]
+      },
+      {
+        "titre": "Des régions et des États nombreux",
+        "introduction": [
+          "L’Asie est si vaste qu’on la divise en grandes régions, qui ont chacune leur identité."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Six grandes régions",
+            "contenu": [
+              "On distingue l’**Asie du Nord** (Sibérie russe), l’**Asie centrale** (Kazakhstan, Ouzbékistan), l’**Asie de l’Est** (Chine, Japon, Corées, Mongolie), l’**Asie du Sud-Est** (Vietnam, Thaïlande, Indonésie, Philippines), l’**Asie du Sud** (Inde, Pakistan, Bangladesh, Népal) et l’**Asie occidentale** ou Moyen-Orient (Arabie saoudite, Iran, Turquie, Irak, Israël). Chaque région a ses caractères : l’Asie de l’Est est riche et industrielle, l’Asie du Sud est très peuplée, l’Asie occidentale produit du pétrole, l’Asie du Nord est froide et peu peuplée.",
+              "Quelques États illustrent cette diversité : la **Chine** (capitale Pékin), le **Japon** (Tokyo), l’**Inde** (New Delhi), l’**Indonésie** (Jakarta), l’**Arabie saoudite** (Riyad), où se situent les villes saintes de La Mecque et de Médine, que visitent chaque année des milliers de pèlerins sénégalais lors du hadj."
+            ],
+            "tableau": {
+              "titre": "Quelques États et capitales d’Asie",
+              "headers": [
+                "Région",
+                "État",
+                "Capitale"
+              ],
+              "rows": [
+                [
+                  "Est",
+                  "Chine",
+                  "Pékin"
+                ],
+                [
+                  "Est",
+                  "Japon",
+                  "Tokyo"
+                ],
+                [
+                  "Sud",
+                  "Inde",
+                  "New Delhi"
+                ],
+                [
+                  "Sud-Est",
+                  "Indonésie",
+                  "Jakarta"
+                ],
+                [
+                  "Occidentale",
+                  "Arabie saoudite",
+                  "Riyad"
+                ],
+                [
+                  "Occidentale",
+                  "Turquie",
+                  "Ankara"
+                ],
+                [
+                  "Centrale",
+                  "Kazakhstan",
+                  "Astana"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Méthode : situer un État asiatique",
+            "contenu": [
+              "Pour situer un pays d’Asie, on suit la même démarche que pour les autres continents : région, capitale, voisins, mers ou océans, puis une caractéristique (pays insulaire, enclavé, péninsule). Par exemple, le Japon est un archipel d’Asie de l’Est, entouré par l’océan Pacifique et la mer du Japon ; la Mongolie, elle, est enclavée entre la Russie et la Chine.",
+              "Un exemple complet : l’Inde est un État d’Asie du Sud, de capitale New Delhi, qui forme une grande péninsule baignée par la mer d’Arabie à l’Ouest et le golfe du Bengale à l’Est, et qui a pour voisins le Pakistan, la Chine, le Népal et le Bangladesh. Dakar se trouve à environ 10 000 km de New Delhi à vol d’oiseau. Cette démarche en quatre temps permet de décrire en quelques lignes n’importe quel État du continent, et c’est exactement ce que l’on attend dans un sujet d’examen."
+            ],
+            "methode": {
+              "titre": "Situer un État d’Asie",
+              "etapes": [
+                "Nommer la région et la capitale.",
+                "Citer les voisins et les mers ou océans.",
+                "Préciser s’il est insulaire, péninsulaire ou enclavé.",
+                "Si on le demande, donner une distance par rapport à Dakar."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "L’Asie et le Sénégal",
+        "introduction": [
+          "Les liens entre le Sénégal et l’Asie se sont intensifiés depuis le milieu du XXe siècle et touchent le commerce, la religion et la coopération."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Commerce, religion et coopération",
+            "contenu": [
+              "Le Sénégal importe chaque année d’importantes quantités de **riz** d’Asie (Inde, Thaïlande, Pakistan), qui est la base du thieboudienne, et de nombreux produits manufacturés (motos, téléphones, textiles, matériel électronique) fabriqués en Chine. La Chine a financé ou construit des équipements à Dakar, comme le Grand Théâtre national et le Musée des civilisations noires. De son côté, l’Inde et les pays du Golfe sont des partenaires pour l’énergie et le commerce. Les pèlerins sénégalais se rendent à La Mecque, en Arabie saoudite, et des liens religieux anciens unissent aussi les confréries du Sénégal à l’Orient."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer un décalage horaire",
+                "enonce": "À Dakar, il est 8 h. Quelle heure est-il à Pékin (8 heures d’avance par rapport à Dakar) ?",
+                "etapes": [
+                  "L’Asie de l’Est est à l’Est de Dakar : on ajoute les heures.",
+                  "$8 + 8 = 16$ : il est 16 h à Pékin."
+                ],
+                "conclusion": "Quand il est 8 h à Dakar, il est 16 h à Pékin."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Les limites de l’Asie",
+        "enonce": "Citez les océans qui bordent l’Asie et la limite avec l’Europe.",
+        "corrige_etapes": [
+          "Au Nord : océan Arctique ; à l’Est : Pacifique ; au Sud : océan Indien.",
+          "Avec l’Europe : monts Oural, Caspienne et Caucase (limite conventionnelle).",
+          "Avec l’Afrique : mer Rouge et canal de Suez."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "États et capitales",
+        "enonce": "Associez : Pékin, Tokyo, New Delhi, Riyad, Jakarta.",
+        "corrige_etapes": [
+          "Pékin : Chine ; Tokyo : Japon ; New Delhi : Inde.",
+          "Riyad : Arabie saoudite ; Jakarta : Indonésie.",
+          "Les trois premiers sont en Asie de l’Est ou du Sud, les deux autres en Asie occidentale et du Sud-Est."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Décalage horaire",
+        "enonce": "À Dakar, il est 6 h. Quelle heure est-il à Tokyo, qui a 9 heures d’avance ?",
+        "corrige_etapes": [
+          "Tokyo est à l’Est de Dakar, donc le soleil s’y lève plus tôt : on ajoute 9 heures.",
+          "$6 + 9 = 15$ : il est 15 h à Tokyo.",
+          "Le décalage dépend de la longitude : la Terre tourne d’Ouest en Est, et chaque tranche de 15° de longitude correspond à une heure d’écart."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Un continent immense",
+        "enonce": "Pourquoi dit-on que l’Asie est un continent de superlatifs ? Donnez trois chiffres.",
+        "corrige_etapes": [
+          "Elle est la plus grande avec environ 44 millions de km².",
+          "Elle est la plus peuplée, avec plus de 4,7 milliards d’habitants, soit près de 60 % de l’humanité.",
+          "Elle abrite les deux États les plus peuplés (Inde et Chine, plus de 1,4 milliard chacun)."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Le canal de Suez",
+        "enonce": "Pourquoi le canal de Suez est-il important ?",
+        "corrige_etapes": [
+          "Il relie la Méditerranée à la mer Rouge, donc l’Europe à l’Asie.",
+          "Il évite aux navires de contourner l’Afrique par le cap de Bonne-Espérance.",
+          "Il raccourcit beaucoup les routes entre l’Europe, l’Afrique du Nord et l’Asie."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Présenter l’Asie",
+        "enonce": "Sujet : présentez l’Asie : dimensions, limites, régions et liens avec le Sénégal.",
+        "corrige_etapes": [
+          "L’Asie couvre environ 44 millions de km² et compte plus de 4,7 milliards d’habitants.",
+          "Elle est bordée par l’Arctique, le Pacifique et l’Indien, avec une limite conventionnelle avec l’Europe.",
+          "On y distingue six régions : Nord, Centrale, Est, Sud-Est, Sud et Occidentale.",
+          "Le Sénégal lui est lié par le riz importé, les produits chinois, le pèlerinage à La Mecque et des coopérations comme le Grand Théâtre.",
+          "Contrôle : chiffres, limites, régions, un lien avec le Sénégal."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quelle est la superficie de l’Asie ?",
+        "options": [
+          "Environ 10 millions de km²",
+          "Environ 44 millions de km²",
+          "Environ 100 millions de km²",
+          "Environ 3 millions de km²"
+        ],
+        "correctIndex": 1,
+        "explanation": "Environ 44 millions de km²."
+      },
+      {
+        "question": "Quel pourcentage de la population mondiale vit en Asie ?",
+        "options": [
+          "10 %",
+          "Environ 30 %",
+          "Près de 60 %",
+          "90 %"
+        ],
+        "correctIndex": 2,
+        "explanation": "Près de 60 %."
+      },
+      {
+        "question": "Quel canal relie la Méditerranée à la mer Rouge ?",
+        "options": [
+          "Panama",
+          "Suez",
+          "Kiel",
+          "Corinthe"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le canal de Suez."
+      },
+      {
+        "question": "Quelle est la capitale du Japon ?",
+        "options": [
+          "Tokyo",
+          "Pékin",
+          "Séoul",
+          "Manille"
+        ],
+        "correctIndex": 0,
+        "explanation": "Tokyo."
+      },
+      {
+        "question": "Quelle est la capitale de l’Inde ?",
+        "options": [
+          "Mumbai",
+          "New Delhi",
+          "Karachi",
+          "Dacca"
+        ],
+        "correctIndex": 1,
+        "explanation": "New Delhi."
+      },
+      {
+        "question": "Quel océan est au Sud de l’Asie ?",
+        "options": [
+          "Indien",
+          "Atlantique",
+          "Arctique",
+          "Austral"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’océan Indien."
+      },
+      {
+        "question": "Combien de régions distingue-t-on ici ?",
+        "options": [
+          "2",
+          "6",
+          "12",
+          "20"
+        ],
+        "correctIndex": 1,
+        "explanation": "Six grandes régions."
+      },
+      {
+        "question": "Quel archipel compte plus de 17 000 îles ?",
+        "options": [
+          "L’Indonésie",
+          "Le Japon",
+          "Sri Lanka",
+          "La Corée"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’Indonésie."
+      },
+      {
+        "question": "Où se trouve La Mecque ?",
+        "options": [
+          "Arabie saoudite",
+          "Inde",
+          "Japon",
+          "Chine"
+        ],
+        "correctIndex": 0,
+        "explanation": "En Arabie saoudite."
+      },
+      {
+        "question": "D’où viennent beaucoup de riz importés au Sénégal ?",
+        "options": [
+          "D’Asie",
+          "D’Europe polaire",
+          "D’Australie seulement",
+          "Du Sahara"
+        ],
+        "correctIndex": 0,
+        "explanation": "Inde, Thaïlande, Pakistan."
+      },
+      {
+        "question": "Quelle limite sépare l’Asie de l’Europe ?",
+        "options": [
+          "Oural et Caucase",
+          "Atlas",
+          "Pyrénées",
+          "Andes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Oural, Caspienne, Caucase."
+      }
+    ],
+    "fiche_memo": [
+      "Asie : environ 44 millions de km², plus de 4,7 milliards d’habitants, près de 60 % de l’humanité.",
+      "Limites : Arctique, Pacifique, Indien ; Oural et Caucase avec l’Europe ; Suez avec l’Afrique.",
+      "Six régions : Nord, Centrale, Est, Sud-Est, Sud, Occidentale.",
+      "Chine et Inde : plus de 1,4 milliard d’habitants chacune.",
+      "Archipels : Japon, Philippines, Indonésie.",
+      "Liens avec le Sénégal : riz, produits chinois, pèlerinage à La Mecque."
+    ],
+    "lexique": [
+      {
+        "terme": "Archipel",
+        "definition": "Ensemble d’îles proches les unes des autres."
+      },
+      {
+        "terme": "Péninsule",
+        "definition": "Terre entourée d’eau sur trois côtés."
+      },
+      {
+        "terme": "Moyen-Orient",
+        "definition": "Région d’Asie occidentale autour du Golfe et de la Méditerranée orientale."
+      },
+      {
+        "terme": "Isthme",
+        "definition": "Bande de terre étroite entre deux mers."
+      },
+      {
+        "terme": "Transcontinental",
+        "definition": "État situé sur deux continents."
+      },
+      {
+        "terme": "Mousson",
+        "definition": "Vent saisonnier apportant de fortes pluies en Asie."
+      },
+      {
+        "terme": "Pèlerinage",
+        "definition": "Voyage religieux vers un lieu saint."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Propriété",
+        "front": "Superficie de l’Asie ?",
+        "back": "Environ 44 millions de km²."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Part de la population mondiale ?",
+        "back": "Près de 60 %."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Limite avec l’Europe ?",
+        "back": "Oural, Caspienne et Caucase."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un archipel ?",
+        "back": "Un ensemble d’îles proches."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Combien de régions ?",
+        "back": "Six grandes régions."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment situer un État asiatique ?",
+        "back": "Région, capitale, voisins, mers, caractère."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 5 : L’Asie",
+    "resume_court": "Situer l’Asie : dimensions, limites, océans et mers, grandes régions, principaux États et capitales, liens avec le Sénégal.",
+    "schemas": [
+      {
+        "id": "4e-geo-17-regions",
+        "titre": "Limites et grandes régions de l’Asie",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de l’Asie : limites (océan Arctique, Pacifique, Indien, Oural, Suez) et six grandes régions : Nord, Centrale, Est, Sud-Est, Sud, Ouest\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">L’Asie : le plus grand continent</text>\n  <rect x=\"150\" y=\"30\" width=\"420\" height=\"34\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"52\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Océan Arctique</text>\n  <rect x=\"20\" y=\"76\" width=\"110\" height=\"200\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"75\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Limite Ouest :</text><text x=\"75\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">monts Oural,</text><text x=\"75\" y=\"162\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Caucase,</text><text x=\"75\" y=\"178\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">mer Rouge,</text><text x=\"75\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">canal de Suez</text>\n  <rect x=\"590\" y=\"76\" width=\"110\" height=\"200\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"645\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Océan</text><text x=\"645\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Pacifique</text>\n  <rect x=\"150\" y=\"76\" width=\"420\" height=\"200\" rx=\"10\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <rect x=\"164\" y=\"88\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"227\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Asie du Nord</text><text x=\"227\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Sibérie russe</text>\n  <rect x=\"297\" y=\"88\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Asie centrale</text><text x=\"360\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Kazakhstan…</text>\n  <rect x=\"430\" y=\"88\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"493\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Asie de l’Est</text><text x=\"493\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Chine, Japon</text>\n  <rect x=\"164\" y=\"152\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"227\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Asie occidentale</text><text x=\"227\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Moyen-Orient</text>\n  <rect x=\"297\" y=\"152\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Asie du Sud</text><text x=\"360\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Inde, Pakistan</text>\n  <rect x=\"430\" y=\"152\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"493\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Asie du Sud-Est</text><text x=\"493\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Vietnam, Indonésie</text>\n  <text x=\"360\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Océan Indien au Sud</text><text x=\"360\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Environ 44 millions de km² - plus de 4,7 milliards d’habitants</text>\n  <text x=\"360\" y=\"300\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Latitudes de 80° Nord à 10° Sud environ : tous les climats</text><text x=\"360\" y=\"320\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Dakar - Dubaï : plus de 6 000 km</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "L’Asie est bordée par trois océans : Arctique, Pacifique, Indien."
+          },
+          {
+            "num": 2,
+            "label": "Sa limite avec l’Europe est conventionnelle (Oural, Caucase) ; elle touche l’Afrique à Suez."
+          },
+          {
+            "num": 3,
+            "label": "Six grandes régions : Nord, Centrale, Est, Sud-Est, Sud, Occidentale."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-geo-18-asie-contrastes",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 18,
+    "titre_chapitre": "Les contrastes naturels de l’Asie",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Décrire les grands ensembles de relief.",
+      "Nommer les grands fleuves et leur rôle.",
+      "Expliquer la mousson et les autres climats.",
+      "Citer les risques naturels."
+    ],
+    "prerequis": [
+      "Localisation de l’Asie (chapitre 17).",
+      "Notions de relief, de climat et de fleuve.",
+      "Lire une carte de climats."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel est le plus haut sommet du monde ?",
+        "options": [
+          "Mont Blanc",
+          "Everest",
+          "Kilimandjaro",
+          "Aconcagua"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’Everest, dans l’Himalaya."
+      },
+      {
+        "question": "Quel vent apporte la pluie en Asie du Sud ?",
+        "options": [
+          "L’alizé",
+          "La mousson",
+          "L’harmattan",
+          "Le mistral"
+        ],
+        "correctIndex": 1,
+        "explanation": "La mousson."
+      },
+      {
+        "question": "Quel vent sec souffle au Sénégal en saison sèche ?",
+        "options": [
+          "L’harmattan",
+          "La mousson",
+          "Le mistral",
+          "Le foehn"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’harmattan."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Des reliefs et des fleuves puissants",
+        "introduction": [
+          "L’Asie réunit les extrêmes : le plus haut sommet du monde et l’une des plus basses dépressions, des déserts et des deltas parmi les plus fertiles. Pour la comprendre, on commence par son relief et ses fleuves."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Le relief : un cœur montagneux",
+            "contenu": [
+              "Au centre du continent s’élève un immense ensemble montagneux : l’**Himalaya** (« demeure des neiges »), qui compte les plus hauts sommets de la planète, dont l’**Everest** (8 849 m), le **plateau du Tibet**, haut de plus de 4 000 m, le Karakoram, le Pamir. Ces montagnes sont **jeunes** : elles sont nées de la collision entre l’Inde et le reste de l’Asie, qui continue aujourd’hui et provoque de nombreux séismes. Au Nord s’étendent les hauts plateaux et les déserts (**Gobi**, Taklamakan), puis la Sibérie, vaste plaine froide.",
+              "Autour de ce cœur, on trouve de grandes **plaines** : la plaine du Gange en Inde, la plaine de Chine du Nord, les plaines côtières de l’Asie du Sud-Est. À l’Ouest, la péninsule arabique est un plateau désertique. Le point le plus bas de la Terre est la mer Morte (environ -430 m), en Asie occidentale. Dans l’océan Pacifique, des chaînes d’îles volcaniques comme le Japon et les Philippines forment la « ceinture de feu »."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les grands fleuves",
+            "contenu": [
+              "Beaucoup de grands fleuves prennent leur source dans l’Himalaya et le Tibet : l’**Indus**, le **Gange** et le Brahmapoutre en Asie du Sud, le **Mékong** en Asie du Sud-Est, le **Yangzi** (ou fleuve Bleu, environ 6 300 km) et le **fleuve Jaune** en Chine. Au Nord, l’Ob, l’Ienisseï et la Léna coulent vers l’océan Arctique, où ils gèlent en hiver. Ces fleuves alimentent d’immenses **plaines et deltas** très fertiles, où l’on cultive le **riz**, et fournissent de l’eau, de l’énergie (le barrage des Trois-Gorges, sur le Yangzi, est l’un des plus puissants du monde) et des voies de transport. Ils sont aussi à l’origine de crues meurtrières. Le Sénégal connaît une situation comparable avec le fleuve Sénégal et son barrage de Manantali, mais à une bien plus petite échelle."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confondez pas le Gange (Inde) et le Yangzi (Chine), ni la mousson (vent saisonnier chargé de pluie) avec la mer. Quand on décrit le relief d’un continent, on cite d’abord les grands ensembles (montagnes, plateaux, plaines) avant d’entrer dans le détail. N’oubliez pas non plus que le Tibet est un plateau et non une chaîne : l’Himalaya borde ce plateau au Sud."
+          }
+        ],
+        "schema_ids": [
+          "4e-geo-18-contrastes"
+        ]
+      },
+      {
+        "titre": "Des climats variés commandés par la mousson",
+        "introduction": [
+          "Comme l’Asie s’étend sur plus de 90 degrés de latitude et que ses montagnes arrêtent les vents, ses climats sont extrêmement variés."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Les grands climats",
+            "contenu": [
+              "Au Nord, le climat **froid** et polaire domine en Sibérie, où l’on relève parfois -50 °C en hiver : taïga (forêt de conifères) et toundra. Au centre et à l’Ouest, le climat est **aride** : déserts d’Arabie, de Gobi, de Thar. En Asie de l’Est, le climat est **tempéré**. En Asie du Sud et du Sud-Est règne le climat de **mousson**, tropical, avec une saison sèche et une saison des pluies, et le climat **équatorial** en Indonésie et en Malaisie, qui donne la forêt dense. Les montagnes ont un climat d’altitude, froid et sec.",
+              "La **mousson** est un vent saisonnier. En été, l’air chaud du continent attire l’air humide de l’océan Indien : la pluie tombe en abondance de juin à septembre et nourrit les cultures de riz. En hiver, le vent s’inverse et devient sec. Un retard de mousson peut provoquer sécheresse et famine, une mousson trop forte provoque des inondations. Le Sénégal connaît un système voisin avec la mousson ouest-africaine, qui apporte l’hivernage de juillet à octobre, alors que l’harmattan, vent sec et poussiéreux, souffle en saison sèche."
+            ],
+            "tableau": {
+              "titre": "Climats d’Asie et milieux",
+              "headers": [
+                "Région",
+                "Climat",
+                "Milieu et activité"
+              ],
+              "rows": [
+                [
+                  "Sibérie",
+                  "Froid, polaire",
+                  "Taïga, toundra, élevage de rennes"
+                ],
+                [
+                  "Asie centrale, Arabie",
+                  "Aride",
+                  "Désert, oasis, pétrole"
+                ],
+                [
+                  "Chine orientale, Japon",
+                  "Tempéré",
+                  "Cultures, forêts, industries"
+                ],
+                [
+                  "Inde, Asie du Sud-Est",
+                  "Mousson",
+                  "Riziculture"
+                ],
+                [
+                  "Indonésie, Malaisie",
+                  "Équatorial",
+                  "Forêt dense, palmier à huile"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Les risques naturels",
+            "contenu": [
+              "L’Asie est le continent qui subit le plus de **catastrophes naturelles**. Les **séismes** et les **éruptions volcaniques** frappent la ceinture de feu du Pacifique (Japon, Indonésie, Philippines). Ils provoquent des **tsunamis** : celui de décembre 2004 dans l’océan Indien a fait environ 230 000 morts, celui de 2011 au Japon a causé l’accident de la centrale de Fukushima. Les **typhons** (cyclones) ravagent les côtes d’Asie de l’Est et du Sud-Est, les **inondations** de mousson touchent le Bangladesh et l’Inde, et les **sécheresses** frappent les zones arides. Comme beaucoup d’habitants vivent dans les deltas et sur les côtes, ces catastrophes touchent des millions de personnes."
+            ],
+            "methode": {
+              "titre": "Décrire le climat d’une région",
+              "etapes": [
+                "Situer la région (latitude, distance à la mer).",
+                "Nommer le climat et les saisons.",
+                "Décrire la végétation et les activités.",
+                "Citer un risque associé (mousson, typhon, sécheresse)."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Milieux, ressources et défis environnementaux",
+        "introduction": [
+          "Les milieux asiatiques offrent d’immenses ressources, mais ils sont aussi fragiles face à la pression d’une population nombreuse."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Ressources et environnement",
+            "contenu": [
+              "Le sous-sol asiatique est riche : **pétrole** et **gaz** du golfe Persique, **charbon** de Chine et d’Inde, **étain** de Malaisie. Les plaines et les deltas produisent plus de 90 % du **riz** mondial. Les forêts équatoriales d’Indonésie fournissent du bois et de l’huile de palme, mais elles reculent. La pollution de l’air dans les grandes villes (Delhi, Pékin), la disparition de la mer d’Aral et la fonte des glaciers de l’Himalaya, qui alimentent les grands fleuves, sont des problèmes majeurs. Ces défis rappellent ceux de l’Afrique de l’Ouest : désertification au Sahel, érosion côtière à Saint-Louis et à Rufisque."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer une durée",
+                "enonce": "La mousson dure de juin à septembre inclus. Combien de mois de pluie cela représente-t-il ?",
+                "etapes": [
+                  "On compte les mois : juin, juillet, août, septembre.",
+                  "$4$ mois."
+                ],
+                "conclusion": "La saison des pluies de mousson dure quatre mois, comme l’hivernage sénégalais de juillet à octobre."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Le relief de l’Asie",
+        "enonce": "Citez trois grands ensembles de relief d’Asie et un exemple pour chacun.",
+        "corrige_etapes": [
+          "Hautes montagnes : l’Himalaya avec l’Everest (8 849 m).",
+          "Plateaux : le plateau du Tibet, haut de plus de 4 000 m.",
+          "Plaines et deltas : la plaine du Gange, celle de Chine du Nord, le delta du Mékong."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Les grands fleuves",
+        "enonce": "Citez quatre grands fleuves d’Asie et leur pays.",
+        "corrige_etapes": [
+          "Le Gange et l’Indus : Inde et Pakistan ; le Brahmapoutre : Inde et Bangladesh.",
+          "Le Yangzi et le fleuve Jaune : Chine.",
+          "Le Mékong : Asie du Sud-Est (Vietnam, Cambodge, Thaïlande, Laos)."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "La mousson",
+        "enonce": "Qu’est-ce que la mousson ? Quelle est son importance pour l’agriculture ?",
+        "corrige_etapes": [
+          "C’est un vent saisonnier : en été il apporte la pluie de l’océan, en hiver il est sec.",
+          "La pluie de juin à septembre nourrit les rizières.",
+          "Une mousson en retard cause la sécheresse, une mousson excessive, des inondations."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Pourquoi l’Himalaya est-il si haut ?",
+        "enonce": "Expliquez la naissance de l’Himalaya et son lien avec les séismes.",
+        "corrige_etapes": [
+          "L’Inde, plaque en mouvement, entre en collision avec l’Asie et soulève la croûte terrestre.",
+          "Cette poussée, toujours active, forme des montagnes jeunes et très hautes.",
+          "Elle provoque aussi de nombreux séismes dans la région."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Risques et densité de population",
+        "enonce": "Pourquoi les catastrophes naturelles font-elles tant de victimes en Asie ?",
+        "corrige_etapes": [
+          "Beaucoup de régions exposées (deltas, côtes, ceinture de feu) sont très densément peuplées.",
+          "Les typhons, tsunamis, séismes et inondations frappent donc des millions de personnes à la fois.",
+          "La pauvreté et un habitat fragile aggravent encore les dégâts."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Les contrastes de l’Asie",
+        "enonce": "Sujet : décrivez en une dizaine de lignes le relief, les fleuves, les climats et les risques de l’Asie.",
+        "corrige_etapes": [
+          "L’Asie a un cœur montagneux (Himalaya, Tibet) entouré de plaines et de deltas.",
+          "Ses grands fleuves (Gange, Yangzi, Mékong) naissent dans ces montagnes et nourrissent de grandes rizières.",
+          "Ses climats vont du froid sibérien à l’aride, de la mousson au climat équatorial.",
+          "Les risques sont les séismes, tsunamis, typhons et inondations, aggravés par la forte densité des côtes et deltas.",
+          "Contrôle : relief, fleuves, climats, mousson, risques."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quel est le plus haut sommet du monde ?",
+        "options": [
+          "Everest",
+          "Mont Blanc",
+          "Aconcagua",
+          "Kilimandjaro"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’Everest, 8 849 m."
+      },
+      {
+        "question": "Quel plateau est le plus haut du monde ?",
+        "options": [
+          "Le Tibet",
+          "Le Deccan",
+          "Le Sahel",
+          "La Patagonie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le plateau du Tibet."
+      },
+      {
+        "question": "Quel fleuve traverse l’Inde ?",
+        "options": [
+          "Le Gange",
+          "Le Danube",
+          "Le Congo",
+          "L’Amazone"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le Gange."
+      },
+      {
+        "question": "Quel vent saisonnier apporte la pluie ?",
+        "options": [
+          "La mousson",
+          "Le mistral",
+          "L’harmattan",
+          "Le sirocco"
+        ],
+        "correctIndex": 0,
+        "explanation": "La mousson."
+      },
+      {
+        "question": "Quel désert est en Mongolie et en Chine ?",
+        "options": [
+          "Le Gobi",
+          "Le Sahara",
+          "Le Namib",
+          "L’Atacama"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le Gobi."
+      },
+      {
+        "question": "Quelle céréale est cultivée dans les deltas ?",
+        "options": [
+          "Le riz",
+          "Le blé d’hiver",
+          "Le mil",
+          "L’avoine"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le riz."
+      },
+      {
+        "question": "Qu’est-ce qu’un typhon ?",
+        "options": [
+          "Un cyclone tropical",
+          "Un tremblement de terre",
+          "Une éruption",
+          "Un fleuve"
+        ],
+        "correctIndex": 0,
+        "explanation": "Une tempête tropicale."
+      },
+      {
+        "question": "Quel est le point le plus bas de la Terre ?",
+        "options": [
+          "Mer Morte",
+          "Everest",
+          "Lac Victoria",
+          "Mer Rouge"
+        ],
+        "correctIndex": 0,
+        "explanation": "Environ -430 m."
+      },
+      {
+        "question": "Quel vent sec souffle au Sénégal ?",
+        "options": [
+          "L’harmattan",
+          "La mousson",
+          "Le typhon",
+          "Le mistral"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’harmattan."
+      },
+      {
+        "question": "Quelle catastrophe a fait environ 230 000 morts en 2004 ?",
+        "options": [
+          "Un tsunami",
+          "Une sécheresse",
+          "Une tornade",
+          "Un incendie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le tsunami de l’océan Indien."
+      },
+      {
+        "question": "Où trouve-t-on la taïga ?",
+        "options": [
+          "En Sibérie",
+          "En Indonésie",
+          "En Arabie",
+          "Au Sénégal"
+        ],
+        "correctIndex": 0,
+        "explanation": "En Sibérie."
+      }
+    ],
+    "fiche_memo": [
+      "Cœur montagneux : Himalaya (Everest 8 849 m) et plateau du Tibet.",
+      "Grands fleuves : Indus, Gange, Mékong, Yangzi, fleuve Jaune.",
+      "Climats : froid (Sibérie), aride, tempéré, mousson, équatorial.",
+      "Mousson : vent saisonnier, pluie de juin à septembre.",
+      "Risques : séismes, tsunamis, typhons, inondations.",
+      "Ressources : pétrole, charbon, riz ; problèmes : pollution, désertification."
+    ],
+    "lexique": [
+      {
+        "terme": "Mousson",
+        "definition": "Vent saisonnier qui change de sens et apporte la pluie en été."
+      },
+      {
+        "terme": "Delta",
+        "definition": "Zone d’embouchure d’un fleuve en plusieurs bras."
+      },
+      {
+        "terme": "Typhon",
+        "definition": "Cyclone tropical d’Asie."
+      },
+      {
+        "terme": "Tsunami",
+        "definition": "Raz de marée provoqué par un séisme sous-marin."
+      },
+      {
+        "terme": "Taïga",
+        "definition": "Forêt de conifères du Grand Nord."
+      },
+      {
+        "terme": "Ceinture de feu",
+        "definition": "Zone du Pacifique à forte activité volcanique et sismique."
+      },
+      {
+        "terme": "Aride",
+        "definition": "Très sec, avec moins de 250 mm de pluie par an."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Propriété",
+        "front": "Plus haut sommet du monde ?",
+        "back": "L’Everest, 8 849 m, dans l’Himalaya."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que la mousson ?",
+        "back": "Un vent saisonnier apportant la pluie en été."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Où naissent les grands fleuves ?",
+        "back": "Dans l’Himalaya et le Tibet."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un tsunami ?",
+        "back": "Une vague géante après un séisme sous-marin."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Climat de la Sibérie ?",
+        "back": "Froid, avec taïga et toundra."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment décrire un climat ?",
+        "back": "Situation, saisons, végétation, risque."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 5 : L’Asie",
+    "resume_court": "Décrire le relief, les grands fleuves, les climats (mousson, aride, froid), les milieux et les risques naturels de l’Asie.",
+    "schemas": [
+      {
+        "id": "4e-geo-18-contrastes",
+        "titre": "Contrastes naturels de l’Asie",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des contrastes naturels de l’Asie : hauts reliefs au centre (Himalaya, Tibet), grandes plaines et deltas, déserts, et climats de mousson, aride et froid\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Des contrastes naturels extrêmes</text>\n  <polygon points=\"40,230 120,150 200,60 260,110 300,40 340,100 400,160 480,230\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"250\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Himalaya</text><text x=\"250\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Everest : 8 849 m</text>\n  <rect x=\"480\" y=\"150\" width=\"220\" height=\"80\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"590\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Grandes plaines et deltas</text><text x=\"590\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Gange, Yangzi, Mékong</text><text x=\"590\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">très fertiles et peuplées</text>\n  <rect x=\"20\" y=\"40\" width=\"130\" height=\"80\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"85\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Déserts et steppes</text><text x=\"85\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Arabie, Gobi</text><text x=\"85\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">climat aride</text>\n  <rect x=\"20\" y=\"240\" width=\"680\" height=\"1\" fill=\"#0F172A\"/>\n  <rect x=\"20\" y=\"258\" width=\"210\" height=\"52\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"125\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Mousson : été humide</text><text x=\"125\" y=\"296\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Inde, Asie du Sud-Est</text>\n  <rect x=\"255\" y=\"258\" width=\"210\" height=\"52\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Froid : Sibérie, -50 °C</text><text x=\"360\" y=\"296\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">taïga, toundra</text>\n  <rect x=\"490\" y=\"258\" width=\"210\" height=\"52\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"595\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Risques : typhons, séismes</text><text x=\"595\" y=\"296\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">tsunamis, inondations</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Un cœur montagneux : Himalaya, Tibet, avec l’Everest à 8 849 m."
+          },
+          {
+            "num": 2,
+            "label": "Des plaines et deltas fertiles autour : Gange, Yangzi, Mékong."
+          },
+          {
+            "num": 3,
+            "label": "Climats froid, aride, mousson, équatorial, et de nombreux risques naturels."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-geo-19-asie-populations",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 19,
+    "titre_chapitre": "Les populations de l’Asie",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Donner l’effectif et la répartition de la population asiatique.",
+      "Expliquer les fortes et faibles densités.",
+      "Décrire la croissance et les politiques démographiques.",
+      "Présenter les religions, langues et la ville."
+    ],
+    "prerequis": [
+      "Localisation et milieux de l’Asie (chapitres 17 et 18).",
+      "Calcul d’une densité (chapitre 10).",
+      "Lire une pyramide des âges."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel pays asiatique a la plus grande population depuis 2023 ?",
+        "options": [
+          "La Chine",
+          "L’Inde",
+          "Le Japon",
+          "L’Indonésie"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’Inde."
+      },
+      {
+        "question": "Que mesure la densité ?",
+        "options": [
+          "Habitants au km²",
+          "Altitude",
+          "Température",
+          "Nombre de villes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le nombre moyen d’habitants au km²."
+      },
+      {
+        "question": "Quelle religion est la plus pratiquée au Sénégal ?",
+        "options": [
+          "Islam",
+          "Bouddhisme",
+          "Hindouisme",
+          "Shinto"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’islam."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Un continent très peuplé et inégalement habité",
+        "introduction": [
+          "Près de six habitants de la Terre sur dix vivent en Asie. Mais ce milliard de personnes n’est pas uniformément réparti : les plaines et les deltas sont surpeuplés, alors que les montagnes, les déserts et le Grand Nord sont presque vides."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Effectifs et densités",
+            "contenu": [
+              "L’Asie compte plus de **4,7 milliards d’habitants**. Les deux États les plus peuplés sont l’**Inde** et la **Chine**, qui dépassent chacun **1,4 milliard** d’habitants. Depuis 2023, l’Inde a dépassé la Chine. Viennent ensuite l’Indonésie (environ 275 millions), le Pakistan (environ 235 millions) et le Bangladesh (environ 170 millions). À elles seules, l’Inde et la Chine rassemblent plus de 35 % de l’humanité.",
+              "La densité moyenne de l’Asie est d’environ 105 habitants au km², mais elle varie énormément. Le **Bangladesh**, avec environ 170 millions d’habitants sur 148 000 km², dépasse **1 100 habitants au km²**. L’île de **Java** (Indonésie) abrite plus de la moitié de la population du pays sur une petite partie du territoire. À l’inverse, la **Mongolie** a moins de 3 habitants au km², comme la Sibérie.",
+              "Pour se représenter ces chiffres, comparons avec le Sénégal : il compte environ 17 millions d’habitants, soit moins de 1,2 % de la population de la Chine. Il faudrait réunir plus de quatre-vingts Sénégal pour égaler la population de l’Inde. En revanche, la densité du Sénégal (environ 90 habitants au km²) est inférieure à celle de la plupart des grands États asiatiques, ce qui montre que la surpopulation ne se mesure pas seulement au nombre d’habitants, mais aussi à l’espace et aux ressources disponibles."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Pourquoi une telle répartition ?",
+            "contenu": [
+              "Les hommes se sont installés là où la terre est fertile et l’eau abondante : les **plaines alluviales** et les **deltas** (Gange, Yangzi, Mékong) permettent la riziculture, qui nourrit beaucoup de monde sur peu de terre. Ces régions sont aussi les plus anciennement peuplées, avec de grandes civilisations (Chine, Inde, Mésopotamie). Dans les zones de mousson, deux ou trois récoltes de riz par an sont possibles là où l’irrigation existe, ce qui permet d’accueillir des familles nombreuses sur de petites parcelles. Les **côtes** attirent le commerce et l’industrie. À l’inverse, les **hautes montagnes** (Himalaya, Tibet), les **déserts** (Arabie, Gobi) et le **froid** de la Sibérie sont presque inhabités."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confondez pas effectif (nombre total d’habitants) et densité (habitants au km²). La Chine a presque autant d’habitants que l’Inde mais une densité bien plus faible, car elle est plus étendue et compte de vastes déserts et montagnes. Une moyenne nationale ne dit rien de la répartition : la Chine a plus de 90 % de sa population à l’Est. Enfin, ne dites pas que l’Asie est « trop peuplée » sans préciser qu’elle est aussi très vaste.",
+            "tableau": {
+              "titre": "Population et densité de quelques États (ordres de grandeur)",
+              "headers": [
+                "État",
+                "Population (millions)",
+                "Densité (hab./km²)"
+              ],
+              "rows": [
+                [
+                  "Inde",
+                  "environ 1 430",
+                  "environ 430"
+                ],
+                [
+                  "Chine",
+                  "environ 1 410",
+                  "environ 150"
+                ],
+                [
+                  "Indonésie",
+                  "environ 275",
+                  "environ 145"
+                ],
+                [
+                  "Bangladesh",
+                  "environ 170",
+                  "plus de 1 100"
+                ],
+                [
+                  "Japon",
+                  "environ 125",
+                  "environ 330"
+                ],
+                [
+                  "Mongolie",
+                  "environ 3,4",
+                  "moins de 3"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "4e-geo-19-population"
+        ]
+      },
+      {
+        "titre": "Croissance, villes et diversité",
+        "introduction": [
+          "L’évolution de la population asiatique a été spectaculaire depuis un siècle, et elle change aujourd’hui de rythme."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Croissance et politiques démographiques",
+            "contenu": [
+              "La population asiatique a été multipliée par plus de trois depuis 1950, grâce au recul de la mortalité (médecine, vaccination) alors que la natalité restait forte. Pour freiner cette croissance, la **Chine** a imposé de 1979 à 2015 la **politique de l’enfant unique**. Elle a réduit les naissances, mais produit un **vieillissement** rapide et un déséquilibre entre garçons et filles. Depuis 2015, elle autorise deux puis trois enfants. L’**Inde** a mené des campagnes de planning familial et sa population reste jeune ; la fécondité y est tombée à environ 2 enfants par femme. Le **Japon** est le pays le plus vieux du monde : près de 30 % de ses habitants ont plus de 65 ans et sa population baisse. Au Sénégal, la fécondité reste plus élevée et la population plus jeune."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "L’urbanisation",
+            "contenu": [
+              "Environ la moitié des Asiatiques vivent en ville, mais la proportion augmente vite. Le continent compte la plupart des **mégapoles** du monde : **Tokyo** (plus de 35 millions d’habitants avec son agglomération), **Delhi**, **Shanghai**, **Dacca**, **Mumbai**, **Pékin**. Cette urbanisation s’explique par l’exode rural et par la création d’usines. Elle entraîne des problèmes : pollution de l’air, embouteillages, manque de logements et grands **bidonvilles** comme Dharavi à Mumbai. Les villes d’Asie ressemblent donc par certains côtés à Dakar, en plus grand."
+            ]
+          },
+          {
+            "numero": "2.3",
+            "titre": "Langues, religions et cultures",
+            "contenu": [
+              "L’Asie est le berceau des grandes religions du monde : l’**hindouisme** et le **bouddhisme** en Inde, l’**islam** en Arabie, le **christianisme** et le **judaïsme** au Proche-Orient, le **confucianisme**, le **taoïsme** et le **shinto** en Asie de l’Est. L’Indonésie est le pays comptant le plus de musulmans du monde, bien plus que l’Arabie saoudite. On y parle des centaines de langues : le mandarin (plus d’un milliard de locuteurs), l’hindi, l’arabe, le bengali, le japonais, le malais. Le Sénégal partage avec l’Asie occidentale la religion musulmane, et les pèlerins sénégalais se rendent à La Mecque, ce qui crée un lien culturel profond."
+            ],
+            "methode": {
+              "titre": "Analyser la population d’un État asiatique",
+              "etapes": [
+                "Donner l’effectif et la densité.",
+                "Décrire la répartition (plaines, côtes, villes).",
+                "Indiquer la croissance et les politiques démographiques.",
+                "Citer les principales langues et religions."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Populations et migrations",
+        "introduction": [
+          "Beaucoup d’Asiatiques migrent, à l’intérieur de leur pays comme vers d’autres régions du monde."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Migrations et liens avec le Sénégal",
+            "contenu": [
+              "De nombreux travailleurs d’Asie du Sud partent vers les pays du Golfe pour travailler dans le bâtiment et les services ; d’autres migrent vers l’Europe et l’Amérique. En Chine, plus de 100 millions de paysans sont partis vers les villes industrielles de l’Est. Des commerçants chinois, indiens et libanais sont installés à Dakar, et des commerçants sénégalais, notamment mourides, se rendent en Chine, à Guangzhou, pour acheter des marchandises qu’ils revendent à Sandaga et dans toute l’Afrique de l’Ouest."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer une densité",
+                "enonce": "Le Bangladesh compte environ 170 millions d’habitants pour 148 000 km². Calculez sa densité arrondie.",
+                "etapes": [
+                  "$d = \\dfrac{P}{S} = \\dfrac{170\\,000\\,000}{148\\,000}$.",
+                  "$d \\approx 1\\,149$ habitants au km²."
+                ],
+                "conclusion": "Le Bangladesh a une densité d’environ 1 150 habitants au km², l’une des plus fortes du monde pour un grand pays."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Calculer une densité",
+        "enonce": "Le Japon compte environ 125 millions d’habitants pour 378 000 km². Calculez sa densité arrondie.",
+        "corrige_etapes": [
+          "$d = \\dfrac{125\\,000\\,000}{378\\,000}$.",
+          "$d \\approx 331$ habitants au km².",
+          "C’est une densité très élevée, car la population se concentre sur les plaines côtières."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Fortes et faibles densités",
+        "enonce": "Citez deux régions d’Asie à forte densité et deux à faible densité, avec une raison pour chacune.",
+        "corrige_etapes": [
+          "Forte : le delta du Gange et l’Est de la Chine, plaines fertiles propices au riz.",
+          "Forte aussi : l’île de Java, sol volcanique très fertile.",
+          "Faible : la Sibérie (froid) et le Tibet (altitude), ainsi que les déserts d’Arabie ou du Gobi (aridité)."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Les religions d’Asie",
+        "enonce": "Associez religion et région : hindouisme, bouddhisme, islam, confucianisme.",
+        "corrige_etapes": [
+          "Hindouisme : Inde ; bouddhisme : Inde puis Asie de l’Est et du Sud-Est ; islam : Arabie, Indonésie, Pakistan.",
+          "Confucianisme : Chine.",
+          "L’Asie est le berceau de la plupart des grandes religions du monde."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "La politique de l’enfant unique",
+        "enonce": "Expliquez la politique de l’enfant unique en Chine et ses conséquences.",
+        "corrige_etapes": [
+          "De 1979 à 2015, les familles ne devaient avoir qu’un enfant pour freiner la croissance de la population.",
+          "Elle a réduit les naissances, mais a produit un vieillissement rapide et un déséquilibre garçons-filles.",
+          "Depuis 2015, la Chine autorise deux puis trois enfants."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Les mégapoles asiatiques",
+        "enonce": "Citez trois mégapoles d’Asie et deux problèmes qu’elles rencontrent.",
+        "corrige_etapes": [
+          "Tokyo, Delhi, Shanghai (ou Dacca, Mumbai).",
+          "Problèmes : pollution de l’air et embouteillages.",
+          "Autres problèmes : manque de logements et bidonvilles, comme Dharavi à Mumbai."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "La population de l’Asie",
+        "enonce": "Sujet : présentez la population de l’Asie : effectif, répartition, croissance, villes et diversité.",
+        "corrige_etapes": [
+          "L’Asie compte plus de 4,7 milliards d’habitants, dont plus de 1,4 milliard chacune pour l’Inde et la Chine.",
+          "Elle est très inégalement répartie : très dense dans les plaines et deltas, presque vide en Sibérie, au Tibet et dans les déserts.",
+          "La croissance a été forte mais ralentit ; la Chine a mené une politique de l’enfant unique et le Japon vieillit.",
+          "Environ la moitié des habitants vit en ville, avec de grandes mégapoles ; l’Asie est aussi le berceau de grandes religions et de centaines de langues.",
+          "Contrôle : effectif, densités, croissance, villes, diversité culturelle."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quel pays est le plus peuplé du monde depuis 2023 ?",
+        "options": [
+          "La Chine",
+          "L’Inde",
+          "Le Japon",
+          "Le Pakistan"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’Inde."
+      },
+      {
+        "question": "Quelle part de l’humanité vit en Asie ?",
+        "options": [
+          "Environ 10 %",
+          "Environ 30 %",
+          "Près de 60 %",
+          "90 %"
+        ],
+        "correctIndex": 2,
+        "explanation": "Près de 60 %."
+      },
+      {
+        "question": "Où la densité est-elle très forte ?",
+        "options": [
+          "Deltas et plaines",
+          "Sibérie",
+          "Tibet",
+          "Désert du Gobi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les plaines fertiles."
+      },
+      {
+        "question": "Quelle politique démographique la Chine a-t-elle menée ?",
+        "options": [
+          "Enfant unique",
+          "Cinq enfants",
+          "Aucune",
+          "Immigration"
+        ],
+        "correctIndex": 0,
+        "explanation": "De 1979 à 2015."
+      },
+      {
+        "question": "Quel pays est le plus vieux du monde ?",
+        "options": [
+          "Le Japon",
+          "L’Inde",
+          "Le Bangladesh",
+          "L’Indonésie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le Japon."
+      },
+      {
+        "question": "Quelle religion est née en Inde ?",
+        "options": [
+          "Hindouisme",
+          "Islam",
+          "Christianisme",
+          "Shinto"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’hindouisme."
+      },
+      {
+        "question": "Quel pays compte le plus de musulmans ?",
+        "options": [
+          "Indonésie",
+          "Arabie saoudite",
+          "Japon",
+          "Chine"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’Indonésie."
+      },
+      {
+        "question": "Quelle est la plus grande agglomération du monde ?",
+        "options": [
+          "Tokyo",
+          "Dakar",
+          "Paris",
+          "Londres"
+        ],
+        "correctIndex": 0,
+        "explanation": "Tokyo, plus de 35 millions."
+      },
+      {
+        "question": "Quel bidonville est célèbre à Mumbai ?",
+        "options": [
+          "Dharavi",
+          "Pikine",
+          "Favela",
+          "Soweto"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dharavi."
+      },
+      {
+        "question": "Que désigne le mot « mégapole » ?",
+        "options": [
+          "Très grande ville",
+          "Village",
+          "Fleuve",
+          "Montagne"
+        ],
+        "correctIndex": 0,
+        "explanation": "Plusieurs millions d’habitants."
+      },
+      {
+        "question": "Pourquoi le riz nourrit-il autant de monde en Asie ?",
+        "options": [
+          "Il rend beaucoup sur peu de terre",
+          "Il pousse dans le désert",
+          "Il est gratuit",
+          "Il se conserve sans eau"
+        ],
+        "correctIndex": 0,
+        "explanation": "Rendement élevé dans les deltas."
+      }
+    ],
+    "fiche_memo": [
+      "Asie : plus de 4,7 milliards d’habitants, près de 60 % de l’humanité.",
+      "Inde et Chine : plus de 1,4 milliard chacune ; l’Inde est première depuis 2023.",
+      "Fortes densités : plaines, deltas, côtes ; faibles : Sibérie, Tibet, déserts.",
+      "Chine : enfant unique 1979-2015, vieillissement ; Japon : population la plus âgée.",
+      "Environ la moitié d’urbains ; mégapoles : Tokyo, Delhi, Shanghai.",
+      "Berceau des grandes religions ; centaines de langues."
+    ],
+    "lexique": [
+      {
+        "terme": "Densité",
+        "definition": "Nombre moyen d’habitants au kilomètre carré."
+      },
+      {
+        "terme": "Mégapole",
+        "definition": "Ville de plusieurs millions d’habitants."
+      },
+      {
+        "terme": "Vieillissement",
+        "definition": "Augmentation de la part des personnes âgées."
+      },
+      {
+        "terme": "Exode rural",
+        "definition": "Départ des campagnes vers les villes."
+      },
+      {
+        "terme": "Delta",
+        "definition": "Zone d’embouchure d’un fleuve, très fertile."
+      },
+      {
+        "terme": "Politique de l’enfant unique",
+        "definition": "Politique chinoise limitant les naissances de 1979 à 2015."
+      },
+      {
+        "terme": "Bidonville",
+        "definition": "Quartier d’habitat précaire dans une ville."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Propriété",
+        "front": "Population de l’Asie ?",
+        "back": "Plus de 4,7 milliards d’habitants."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Plus grand pays par la population ?",
+        "back": "L’Inde depuis 2023."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que la densité ?",
+        "back": "Habitants au km²."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Politique chinoise de 1979 à 2015 ?",
+        "back": "L’enfant unique."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Pays le plus vieux ?",
+        "back": "Le Japon."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment analyser une population ?",
+        "back": "Effectif, densité, répartition, croissance, culture."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 5 : L’Asie",
+    "resume_court": "Étudier la population de l’Asie : effectif, répartition, densités, croissance, politiques de population, urbanisation, diversité des langues et des religions.",
+    "schemas": [
+      {
+        "id": "4e-geo-19-population",
+        "titre": "Répartition de la population en Asie",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 310\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la répartition de la population en Asie : fortes densités dans les plaines et deltas (Chine de l’Est, Inde du Nord, Java), faibles densités en Sibérie, Asie centrale, Arabie et Tibet\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"310\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Une population très inégalement répartie</text>\n  <rect x=\"20\" y=\"40\" width=\"330\" height=\"100\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"185\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Fortes densités</text><text x=\"185\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Plaines et deltas : Gange, Yangzi, Java</text><text x=\"185\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Côtes et grandes villes</text><text x=\"185\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Plus de 400 habitants au km²</text>\n  <rect x=\"370\" y=\"40\" width=\"330\" height=\"100\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"535\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Faibles densités</text><text x=\"535\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Sibérie, Tibet, déserts d’Arabie et de Gobi</text><text x=\"535\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Froid, altitude ou aridité</text><text x=\"535\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Moins de 5 habitants au km²</text>\n  <rect x=\"20\" y=\"160\" width=\"680\" height=\"100\" rx=\"10\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Deux géants : Inde et Chine, plus de 1,4 milliard d’habitants chacune</text>\n  <text x=\"360\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Chine : politique de l’enfant unique (1979-2015), vieillissement</text><text x=\"360\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Inde : population jeune, la plus nombreuse du monde depuis 2023</text><text x=\"360\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Environ 50 % d’urbains en moyenne, mégapoles : Tokyo, Delhi, Shanghai</text>\n  <text x=\"360\" y=\"290\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Plus de 4,7 milliards d’habitants, soit près de 60 % de l’humanité</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Fortes densités dans les plaines, deltas et côtes."
+          },
+          {
+            "num": 2,
+            "label": "Faibles densités en Sibérie, au Tibet et dans les déserts."
+          },
+          {
+            "num": 3,
+            "label": "Inde et Chine : plus de 1,4 milliard d’habitants chacune."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-geo-20-asie-disparites-integration",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 20,
+    "titre_chapitre": "Disparités économiques et sociales et intégration de l’Asie",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Distinguer trois groupes de pays en Asie.",
+      "Expliquer le rôle du Japon, de la Chine et de l’Inde.",
+      "Décrire les inégalités sociales.",
+      "Citer les organisations régionales (ASEAN, APEC, Ligue arabe, OPEP) et leurs limites."
+    ],
+    "prerequis": [
+      "Localisation et population de l’Asie (chapitres 17 et 19).",
+      "PIB, IDH (chapitre 15).",
+      "Intégration régionale (chapitres 11 et 16)."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel pays asiatique est la deuxième économie du monde ?",
+        "options": [
+          "Le Japon",
+          "La Chine",
+          "L’Inde",
+          "La Corée du Sud"
+        ],
+        "correctIndex": 1,
+        "explanation": "La Chine."
+      },
+      {
+        "question": "Que signifie le sigle OPEP ?",
+        "options": [
+          "Organisation des pays exportateurs de pétrole",
+          "Office des pays d’Europe",
+          "Organisation de la paix",
+          "Opération pétrolière"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle regroupe des producteurs de pétrole."
+      },
+      {
+        "question": "Quel produit asiatique est consommé tous les jours au Sénégal ?",
+        "options": [
+          "Le riz",
+          "Le blé d’hiver",
+          "La pomme de terre",
+          "Le colza"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le riz importé d’Asie."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Trois Asies économiques",
+        "introduction": [
+          "Aucun continent n’est plus contrasté que l’Asie : on y trouve à la fois des pays parmi les plus riches du monde et d’autres parmi les plus pauvres. On distingue trois grands groupes."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les pays riches et innovants",
+            "contenu": [
+              "Le **Japon**, détruit à la fin de la Seconde Guerre mondiale, est redevenu en quelques décennies une très grande puissance industrielle : automobiles (Toyota), électronique (Sony), robots, trains à grande vitesse. La **Corée du Sud** (Samsung, Hyundai), **Taïwan** et **Singapour**, surnommés « dragons » ou « tigres » asiatiques, ont suivi le même chemin, avec une industrie tournée vers l’exportation et une main-d’œuvre très qualifiée. Les États pétroliers du **Golfe** (Qatar, Émirats arabes unis, Arabie saoudite) ont un PIB par habitant très élevé grâce au pétrole et au gaz, mais leur économie dépend de ces ressources.",
+              "Le succès de ces pays repose sur plusieurs facteurs : une forte épargne, des gouvernements qui ont planifié l’industrialisation, l’importation puis la copie des techniques, et un marché mondial ouvert à leurs produits. Aujourd’hui, leur population vieillit et leurs salaires ont augmenté, ce qui pousse les entreprises à déplacer certaines usines vers des pays moins chers, comme le Vietnam ou le Bangladesh. Les réussites asiatiques sont souvent citées en exemple par les dirigeants africains, y compris au Sénégal, dont le plan Sénégal émergent s’inspire en partie de ces modèles.",
+              "Ces pays ont en commun un fort investissement dans l’**éducation** et la **recherche**, ou une rente pétrolière qu’ils réinvestissent dans de grands projets : ports, aéroports et gratte-ciel, comme à Dubaï, où transitent aussi de nombreux voyageurs sénégalais."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les puissances émergentes",
+            "contenu": [
+              "La **Chine** est devenue en quelques décennies la **deuxième économie du monde** et le premier exportateur mondial de marchandises. Depuis 1978, elle a ouvert son économie : zones économiques spéciales sur la côte, usines de textile, de jouets, d’électronique, puis technologies avancées. L’**Inde**, première population du monde, a une forte croissance fondée sur les services informatiques (Bangalore) et une agriculture importante. Plusieurs États d’Asie du Sud-Est, **Vietnam**, **Thaïlande**, **Malaisie**, **Indonésie**, deviennent à leur tour des ateliers industriels. Ces pays sont dits **émergents**.",
+              "Mais leur richesse totale cache de fortes **inégalités** : la Chine de l’Est, urbaine et industrielle, est bien plus riche que la Chine de l’Ouest, rurale ; en Inde, des quartiers modernes côtoient de vastes bidonvilles. La pauvreté, qui a beaucoup reculé en Chine, reste forte en Inde. Le PIB par habitant chinois est d’environ 12 000 dollars et l’indien d’environ 2 500, soit près de cinq fois moins."
+            ],
+            "attention": "Méthode et pièges fréquents : l’Asie ne se résume pas à la Chine et au Japon. Un pays à fort PIB total (l’Inde) n’est pas forcément riche par habitant. Ne confondez pas pays émergent (en croissance rapide) et pays développé (déjà riche). Enfin, évitez les généralités du type « l’Asie est riche » : il faut toujours préciser le pays et l’indicateur utilisé (PIB total, PIB par habitant, IDH).",
+            "tableau": {
+              "titre": "Les trois groupes de pays d’Asie",
+              "headers": [
+                "Groupe",
+                "Exemples",
+                "Moteur économique",
+                "IDH"
+              ],
+              "rows": [
+                [
+                  "Riches",
+                  "Japon, Corée du Sud, Singapour, Qatar",
+                  "Technologie, exportation, pétrole",
+                  "Très élevé"
+                ],
+                [
+                  "Émergents",
+                  "Chine, Inde, Vietnam, Indonésie",
+                  "Industrie, services, main-d’œuvre",
+                  "Moyen à élevé"
+                ],
+                [
+                  "Pauvres",
+                  "Afghanistan, Népal, Yémen",
+                  "Agriculture de subsistance",
+                  "Faible"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "4e-geo-20-disparites"
+        ]
+      },
+      {
+        "titre": "Pauvreté et inégalités",
+        "introduction": [
+          "À l’autre bout, de nombreux États asiatiques restent pauvres et fragiles, et même dans les États riches les écarts sociaux sont importants."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Les pays pauvres et leurs freins",
+            "contenu": [
+              "L’**Afghanistan**, le **Yémen**, le **Népal**, le **Laos** ou le **Bangladesh** comptent parmi les pays les plus pauvres du continent. Plusieurs facteurs expliquent cette situation : les **conflits** (guerres en Afghanistan, au Yémen, en Syrie), l’**enclavement** et le relief difficile (Népal), la **dépendance à une agriculture** de subsistance, des **catastrophes naturelles** fréquentes et le manque d’infrastructures. La pauvreté se traduit par la sous-alimentation, un faible accès à l’école et aux soins, et de nombreux migrants vers les pays du Golfe ou l’Europe. Des facteurs voisins expliquent la pauvreté en Afrique de l’Ouest."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Inégalités sociales",
+            "contenu": [
+              "Dans tous les États, les **inégalités** sont fortes : entre villes et campagnes, entre hommes et femmes (accès à l’école et au travail), entre castes et groupes sociaux en Inde, et entre travailleurs étrangers et nationaux dans les pays du Golfe. Le **travail des enfants** et les bas salaires dans certaines usines sont aussi des problèmes sociaux graves."
+            ],
+            "methode": {
+              "titre": "Classer un État asiatique",
+              "etapes": [
+                "Relever son PIB par habitant et son IDH.",
+                "Le placer dans l’un des trois groupes (riche, émergent, pauvre).",
+                "Expliquer son moteur économique ou ses freins.",
+                "Citer une inégalité interne."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Des organisations régionales à l’intégration limitée",
+        "introduction": [
+          "Comme l’Europe, l’Amérique et l’Afrique, l’Asie compte des organisations régionales, mais elles sont moins intégrées."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "ASEAN, APEC, Ligue arabe et OPEP",
+            "contenu": [
+              "L’**ASEAN**, créée en **1967**, rassemble les pays d’Asie du Sud-Est (Indonésie, Thaïlande, Singapour, Vietnam, Philippines…) ; elle vise la paix, la croissance et le commerce, avec un projet de marché commun. L’**APEC** (1989) favorise le commerce autour du Pacifique, avec les États-Unis, la Chine, le Japon. La **Ligue arabe** (1945) réunit les États arabes d’Asie et d’Afrique, dont l’Égypte et le Maroc. L’**OPEP**, fondée en 1960, regroupe des pays producteurs de pétrole pour coordonner leur production et leurs prix. Le **Conseil de coopération du Golfe** (1981) associe les monarchies du Golfe.",
+              "Ces organisations restent moins intégrées que l’Union européenne : pas de monnaie commune, peu d’institutions, des rivalités (Chine-Inde, Arabie saoudite-Iran, tensions en mer de Chine méridionale) et des différences politiques considérables. L’Asie n’a pas d’organisation commune à tout le continent. Pour le Sénégal, les organisations d’Asie sont avant tout des partenaires commerciaux et énergétiques."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Comparer deux PIB par habitant",
+                "enonce": "Le PIB par habitant est d’environ 12 000 dollars en Chine et 2 500 dollars en Inde. Combien de fois le premier est-il supérieur au second ?",
+                "etapes": [
+                  "On divise : $\\dfrac{12\\,000}{2\\,500} = 4{,}8$."
+                ],
+                "conclusion": "Le PIB par habitant de la Chine est environ 4,8 fois celui de l’Inde."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Classer des pays",
+        "enonce": "Classez : Japon, Afghanistan, Chine, Singapour, Népal dans trois groupes.",
+        "corrige_etapes": [
+          "Pays riches : le Japon et Singapour, à haute technologie, avec un IDH très élevé.",
+          "Pays émergent : la Chine, en croissance rapide grâce à l’industrie et aux exportations.",
+          "Pays pauvres : l’Afghanistan et le Népal, touchés par les conflits, l’enclavement et la pauvreté."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Organisations régionales",
+        "enonce": "Associez : ASEAN, OPEP, Ligue arabe avec leur objectif.",
+        "corrige_etapes": [
+          "ASEAN : coopération et commerce en Asie du Sud-Est (1967).",
+          "OPEP : coordination du pétrole entre pays producteurs (1960).",
+          "Ligue arabe : coopération entre États arabes (1945)."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calculer un rapport",
+        "enonce": "Le PIB par habitant est de 35 000 dollars au Japon et 2 500 dollars en Inde. Combien de fois le premier est-il plus grand ?",
+        "corrige_etapes": [
+          "On divise : $\\dfrac{35\\,000}{2\\,500} = 14$.",
+          "Le PIB par habitant du Japon est 14 fois celui de l’Inde.",
+          "Cet écart traduit des niveaux de développement très différents au sein du même continent."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "La réussite de la Chine",
+        "enonce": "Expliquez comment la Chine est devenue la deuxième économie du monde.",
+        "corrige_etapes": [
+          "Depuis 1978, elle a ouvert son économie et créé des zones économiques spéciales sur la côte.",
+          "Elle a profité d’une main-d’œuvre nombreuse et peu coûteuse pour exporter des produits manufacturés.",
+          "Elle monte aujourd’hui en gamme avec les technologies avancées, mais garde de fortes inégalités entre l’Est et l’Ouest."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Pauvreté en Asie",
+        "enonce": "Donnez trois causes de la pauvreté de pays comme l’Afghanistan ou le Népal.",
+        "corrige_etapes": [
+          "Les conflits armés et l’instabilité politique.",
+          "L’enclavement et un relief difficile qui limitent les échanges.",
+          "Une agriculture de subsistance, des catastrophes naturelles et le manque d’infrastructures."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Les disparités en Asie",
+        "enonce": "Sujet : montrez que l’Asie est un continent de grands contrastes économiques et que son intégration reste limitée.",
+        "corrige_etapes": [
+          "On distingue des pays riches (Japon, Corée du Sud, Singapour, Golfe), des émergents (Chine, Inde) et des pays pauvres (Afghanistan, Népal).",
+          "La Chine est la deuxième économie du monde, mais ses régions de l’Ouest restent pauvres ; l’Inde a une forte croissance mais une grande pauvreté.",
+          "Des organisations existent (ASEAN, APEC, Ligue arabe, OPEP), mais l’intégration est plus faible qu’en Europe.",
+          "Il n’y a ni monnaie commune ni organisation continentale, et des rivalités persistent.",
+          "Contrôle : trois groupes, deux exemples chiffrés ou causes, organisations, limites."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quelle est la deuxième économie du monde ?",
+        "options": [
+          "La Chine",
+          "Le Japon",
+          "L’Inde",
+          "La Corée"
+        ],
+        "correctIndex": 0,
+        "explanation": "La Chine."
+      },
+      {
+        "question": "En quelle année est créée l’ASEAN ?",
+        "options": [
+          "1967",
+          "1957",
+          "1975",
+          "2002"
+        ],
+        "correctIndex": 0,
+        "explanation": "1967."
+      },
+      {
+        "question": "Que regroupe l’OPEP ?",
+        "options": [
+          "Des pays producteurs de pétrole",
+          "Des pays enclavés",
+          "Des pays insulaires",
+          "Des pays du Sahel"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les pays exportateurs de pétrole."
+      },
+      {
+        "question": "Quel pays est surnommé un « dragon » asiatique ?",
+        "options": [
+          "Corée du Sud",
+          "Népal",
+          "Afghanistan",
+          "Yémen"
+        ],
+        "correctIndex": 0,
+        "explanation": "La Corée du Sud."
+      },
+      {
+        "question": "Quel pays est le plus pauvre ?",
+        "options": [
+          "Afghanistan",
+          "Japon",
+          "Singapour",
+          "Qatar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Afghanistan."
+      },
+      {
+        "question": "Quel pays a une économie fondée sur les services informatiques ?",
+        "options": [
+          "L’Inde",
+          "Le Népal",
+          "Le Laos",
+          "Le Yémen"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’Inde (Bangalore)."
+      },
+      {
+        "question": "Qu’est-ce qu’un pays émergent ?",
+        "options": [
+          "Un pays en croissance rapide",
+          "Un pays sans habitants",
+          "Un pays insulaire",
+          "Un pays très ancien"
+        ],
+        "correctIndex": 0,
+        "explanation": "Croissance économique rapide."
+      },
+      {
+        "question": "Quelle organisation regroupe les États arabes ?",
+        "options": [
+          "Ligue arabe",
+          "ASEAN",
+          "APEC",
+          "OPEP"
+        ],
+        "correctIndex": 0,
+        "explanation": "Créée en 1945."
+      },
+      {
+        "question": "Quelle est la principale ressource du Golfe ?",
+        "options": [
+          "Le pétrole et le gaz",
+          "Le riz",
+          "Le cuivre",
+          "Le café"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pétrole et gaz."
+      },
+      {
+        "question": "L’intégration asiatique est…",
+        "options": [
+          "Moins avancée que l’UE",
+          "Plus avancée que l’UE",
+          "Totale",
+          "Inexistante"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pas de monnaie ni d’institutions communes."
+      },
+      {
+        "question": "Où est produit l’essentiel des marchandises exportées à bas prix vers le Sénégal ?",
+        "options": [
+          "En Chine",
+          "Au Groenland",
+          "En Antarctique",
+          "En Islande"
+        ],
+        "correctIndex": 0,
+        "explanation": "La Chine, premier exportateur mondial."
+      }
+    ],
+    "fiche_memo": [
+      "Trois Asies : riches (Japon, Corée, Singapour, Golfe), émergents (Chine, Inde), pauvres (Afghanistan, Népal).",
+      "Chine : deuxième économie du monde depuis son ouverture de 1978.",
+      "Inde : première population, services informatiques, forte pauvreté.",
+      "Inégalités : villes et campagnes, hommes et femmes, groupes sociaux.",
+      "ASEAN 1967, APEC 1989, Ligue arabe 1945, OPEP 1960.",
+      "Intégration moins avancée qu’en Europe : pas de monnaie commune."
+    ],
+    "lexique": [
+      {
+        "terme": "Pays émergent",
+        "definition": "Pays en forte croissance économique, en voie de rattraper les pays riches."
+      },
+      {
+        "terme": "Dragon asiatique",
+        "definition": "Pays récemment industrialisé d’Asie de l’Est (Corée du Sud, Taïwan, Singapour)."
+      },
+      {
+        "terme": "Zone économique spéciale",
+        "definition": "Région où l’État facilite l’installation d’entreprises, notamment étrangères."
+      },
+      {
+        "terme": "Rente pétrolière",
+        "definition": "Revenus tirés de la vente du pétrole."
+      },
+      {
+        "terme": "ASEAN",
+        "definition": "Association des nations de l’Asie du Sud-Est."
+      },
+      {
+        "terme": "OPEP",
+        "definition": "Organisation des pays exportateurs de pétrole."
+      },
+      {
+        "terme": "Enclavement",
+        "definition": "Absence d’accès direct à la mer."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Propriété",
+        "front": "Deuxième économie du monde ?",
+        "back": "La Chine."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un pays émergent ?",
+        "back": "Un pays en croissance rapide."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Créée en 1967 ?",
+        "back": "L’ASEAN."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Créée en 1960 ?",
+        "back": "L’OPEP."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Pays pauvres d’Asie ?",
+        "back": "Afghanistan, Népal, Yémen."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment classer un État ?",
+        "back": "PIB par habitant, IDH, moteur économique."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 5 : L’Asie",
+    "resume_court": "Comparer les niveaux de développement des États d’Asie, expliquer les réussites du Japon et de la Chine, les inégalités internes, et présenter les organisations régionales et leurs limites.",
+    "schemas": [
+      {
+        "id": "4e-geo-20-disparites",
+        "titre": "Disparités et organisations régionales en Asie",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des disparités en Asie : pays très riches (Japon, Corée du Sud, Singapour, Golfe), puissances émergentes (Chine, Inde), pays pauvres (Népal, Afghanistan), et organisations régionales ASEAN, APEC, Ligue arabe, OPEP\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Une Asie à plusieurs vitesses</text>\n  <rect x=\"20\" y=\"40\" width=\"210\" height=\"110\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"125\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Pays très riches</text><text x=\"125\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Japon, Corée du Sud</text><text x=\"125\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Singapour, Qatar, Émirats</text><text x=\"125\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Haute technologie ou pétrole</text><text x=\"125\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">IDH très élevé</text>\n  <rect x=\"255\" y=\"40\" width=\"210\" height=\"110\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Puissances émergentes</text><text x=\"360\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Chine : 2e économie mondiale</text><text x=\"360\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Inde : croissance rapide</text><text x=\"360\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Indonésie, Vietnam, Thaïlande</text><text x=\"360\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Fortes inégalités internes</text>\n  <rect x=\"490\" y=\"40\" width=\"210\" height=\"110\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"595\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Pays pauvres</text><text x=\"595\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Afghanistan, Népal, Yémen</text><text x=\"595\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Bangladesh, Laos</text><text x=\"595\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Conflits, enclavement, pauvreté</text><text x=\"595\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">IDH faible</text>\n  <rect x=\"20\" y=\"172\" width=\"680\" height=\"94\" rx=\"10\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Organisations régionales</text>\n  <text x=\"360\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">ASEAN (1967) : Asie du Sud-Est, une dizaine d’États, marché commun en construction</text>\n  <text x=\"360\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">APEC (1989) : coopération économique autour du Pacifique</text><text x=\"360\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Ligue arabe (1945), OPEP (1960), Conseil de coopération du Golfe (1981)</text>\n  <text x=\"360\" y=\"296\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Pas d’union continentale : l’intégration reste plus faible qu’en Europe</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Pays riches : Japon, Corée du Sud, Singapour, États du Golfe."
+          },
+          {
+            "num": 2,
+            "label": "Émergents (Chine, Inde) et pays pauvres (Afghanistan, Népal)."
+          },
+          {
+            "num": 3,
+            "label": "Organisations régionales : ASEAN, APEC, Ligue arabe, OPEP."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-geo-21-oceanie-localisation",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 21,
+    "titre_chapitre": "L’Océanie : localisation et carte",
+    "duree_heures": 1,
+    "objectifs_pedagogiques": [
+      "Donner les dimensions et la position de l’Océanie.",
+      "Situer l’Australie et la Nouvelle-Zélande.",
+      "Distinguer Mélanésie, Micronésie et Polynésie.",
+      "Citer des États et capitales."
+    ],
+    "prerequis": [
+      "Les continents et les océans.",
+      "Localisation de l’Asie (chapitre 17).",
+      "Lire une carte et une échelle."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel est le plus petit continent par la superficie ?",
+        "options": [
+          "L’Europe",
+          "L’Océanie",
+          "L’Antarctique",
+          "L’Amérique"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’Océanie, en comptant les terres émergées."
+      },
+      {
+        "question": "Quelle est la capitale de l’Australie ?",
+        "options": [
+          "Sydney",
+          "Canberra",
+          "Melbourne",
+          "Perth"
+        ],
+        "correctIndex": 1,
+        "explanation": "Canberra."
+      },
+      {
+        "question": "Quel océan baigne l’Océanie à l’Est ?",
+        "options": [
+          "Pacifique",
+          "Atlantique",
+          "Arctique",
+          "Indien"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le Pacifique."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Un continent d’îles",
+        "introduction": [
+          "L’Océanie est un continent à part : une grande île-continent, l’Australie, entourée de milliers d’îles dispersées sur des millions de kilomètres carrés d’océan. Elle est aux antipodes de l’Europe et de l’Afrique de l’Ouest, très loin du Sénégal."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Dimensions et position",
+            "contenu": [
+              "L’Océanie occupe environ **8,5 millions de km²** de terres émergées, ce qui en fait le **plus petit continent** par la superficie des terres. Mais si l’on compte l’océan qui l’entoure, elle s’étend sur près de 30 millions de km² de mers. Elle compte environ **45 millions d’habitants**, soit moins de 1 % de la population mondiale. L’**Australie** représente à elle seule plus de 90 % des terres, avec **7,7 millions de km²**, soit près de quarante fois le Sénégal, et environ 26 millions d’habitants.",
+              "L’Océanie est située en grande partie dans l’**hémisphère Sud**, entre l’océan Pacifique et l’océan Indien. Les saisons y sont inversées par rapport au Sénégal : Noël tombe en plein été et il fait chaud en décembre. Le décalage horaire est très important : à Sydney, il est 10 heures de plus qu’à Dakar en hiver et 11 heures de plus en été (heure d’été de l’hémisphère Sud). La distance entre Dakar et Sydney dépasse **16 000 km**, ce qui impose deux escales par avion."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Limites et mers",
+            "contenu": [
+              "L’Océanie est entourée par l’**océan Pacifique** à l’Est et au Nord, et par l’**océan Indien** à l’Ouest. Au Nord de l’Australie, la **mer de Timor** et la **mer d’Arafura** la séparent de l’Indonésie et de la Nouvelle-Guinée ; la **mer de Tasmanie** sépare l’Australie de la Nouvelle-Zélande, à environ 2 000 km. Son extrémité Nord-Ouest est proche de l’Asie du Sud-Est : l’archipel indonésien sert de pont entre les deux continents. À l’Est, des milliers d’îles volcaniques et d’**atolls** (îles de corail) sont dispersées sur des milliers de kilomètres."
+            ],
+            "attention": "Méthode et pièges fréquents : l’Océanie n’est pas un seul pays, ni seulement l’Australie. Distinguez l’Australie (un État-continent), la Nouvelle-Zélande (deux grandes îles) et les États insulaires du Pacifique. Ne confondez pas non plus superficie des terres (8,5 millions de km², la plus petite) et étendue maritime (immense). Enfin, certains territoires d’Océanie, comme la Polynésie française et la Nouvelle-Calédonie, sont rattachés à la France, mais restent à plus de 15 000 km de Paris."
+          }
+        ],
+        "schema_ids": [
+          "4e-geo-21-oceanie"
+        ]
+      },
+      {
+        "titre": "Australie, Nouvelle-Zélande et îles du Pacifique",
+        "introduction": [
+          "On distingue deux ensembles : les deux grands États développés (Australie et Nouvelle-Zélande) et les îles du Pacifique, regroupées en trois zones."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Les deux États principaux",
+            "contenu": [
+              "L’**Australie** (capitale **Canberra**, et non Sydney) est un État fédéral de six États. Ses grandes villes, Sydney, Melbourne, Brisbane, Perth, sont presque toutes sur la côte, car l’intérieur est un désert, l’**outback**. La **Nouvelle-Zélande** (capitale **Wellington**) est formée de deux grandes îles, l’île du Nord et l’île du Sud, avec plus de 5 millions d’habitants, plus de moutons que d’habitants, et un paysage de volcans, de lacs et de montagnes.",
+              "Ces deux États sont d’anciennes colonies britanniques, qui font toujours partie du **Commonwealth**. On y parle **anglais**. La Papouasie-Nouvelle-Guinée, avec environ 10 millions d’habitants et des centaines de langues, est le troisième État en population. Les Aborigènes d’Australie et les Maoris de Nouvelle-Zélande sont les peuples premiers de ces terres.",
+              "Le continent doit sa découverte par les Européens à des navigateurs comme le Néerlandais Abel Tasman (1642) et le Britannique James Cook (1770), qui prend possession de la côte Est de l’Australie. Les Britanniques y installent d’abord des colonies pénitentiaires, puis des colons libres. L’Océanie est donc, comme l’Amérique, un continent peuplé par la colonisation européenne, mais dont les populations d’origine ont longtemps été marginalisées."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Mélanésie, Micronésie et Polynésie",
+            "contenu": [
+              "Les îles du Pacifique sont regroupées en trois ensembles. La **Mélanésie** (« îles noires »), au Sud-Ouest, comprend la Papouasie-Nouvelle-Guinée, les îles Salomon, Vanuatu, les Fidji et la Nouvelle-Calédonie. La **Micronésie** (« petites îles »), au Nord, regroupe Kiribati, Nauru, les îles Marshall, Palaos. La **Polynésie** (« nombreuses îles »), à l’Est, forme un grand triangle entre Hawaï, la Nouvelle-Zélande et l’île de Pâques, avec Samoa, Tonga, Tuvalu et la Polynésie française. Ces États sont minuscules : Tuvalu compte à peine 11 000 habitants. Un État comme le Sénégal, avec ses 17 millions d’habitants, serait un géant démographique à côté de la plupart d’entre eux."
+            ],
+            "tableau": {
+              "titre": "Quelques États et capitales d’Océanie",
+              "headers": [
+                "Ensemble",
+                "État",
+                "Capitale"
+              ],
+              "rows": [
+                [
+                  "Australie",
+                  "Australie",
+                  "Canberra"
+                ],
+                [
+                  "Nouvelle-Zélande",
+                  "Nouvelle-Zélande",
+                  "Wellington"
+                ],
+                [
+                  "Mélanésie",
+                  "Papouasie-Nouvelle-Guinée",
+                  "Port Moresby"
+                ],
+                [
+                  "Mélanésie",
+                  "Fidji",
+                  "Suva"
+                ],
+                [
+                  "Micronésie",
+                  "Kiribati",
+                  "Tarawa"
+                ],
+                [
+                  "Polynésie",
+                  "Samoa",
+                  "Apia"
+                ],
+                [
+                  "Polynésie",
+                  "Tonga",
+                  "Nukuʻalofa"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Une Océanie éloignée mais reliée",
+        "introduction": [
+          "Malgré la distance, l’Océanie est liée au reste du monde par le commerce, la langue et la culture."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Distances et liens",
+            "contenu": [
+              "Pour l’Océanie, la grande difficulté est la **distance** : les îles sont dispersées sur des milliers de kilomètres, ce qui rend les transports aériens et maritimes coûteux. Elle est proche de l’Asie, qui est son premier partenaire commercial, notamment la Chine et le Japon, qui achètent du minerai de fer, du charbon, de la viande et de la laine australiens. Avec le Sénégal, les liens sont faibles, mais on observe des similitudes : comme au Sénégal, l’anglais ou le français (en Nouvelle-Calédonie et en Polynésie française) y sont des langues officielles ; et l’Australie et le Sénégal exportent tous deux de l’or et des produits de la mer."
+            ],
+            "methode": {
+              "titre": "Situer un État d’Océanie",
+              "etapes": [
+                "Dire à quel ensemble il appartient (Australie, Nouvelle-Zélande, Mélanésie, Micronésie, Polynésie).",
+                "Donner sa capitale et ses voisins maritimes.",
+                "Préciser s’il s’agit d’une grande île ou d’un archipel de petites îles.",
+                "Estimer la distance par rapport à Dakar."
+              ]
+            },
+            "exemples_resolus": [
+              {
+                "titre": "Comparer deux superficies",
+                "enonce": "L’Australie couvre 7,7 millions de km² et le Sénégal environ 197 000 km². Combien de fois l’Australie est-elle plus grande ?",
+                "etapes": [
+                  "On divise : $\\dfrac{7\\,700\\,000}{197\\,000} \\approx 39$."
+                ],
+                "conclusion": "L’Australie est environ 39 fois plus grande que le Sénégal."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Les ensembles de l’Océanie",
+        "enonce": "Citez les trois ensembles d’îles du Pacifique et un État pour chacun.",
+        "corrige_etapes": [
+          "Mélanésie : Papouasie-Nouvelle-Guinée ou Fidji.",
+          "Micronésie : Kiribati ou Palaos.",
+          "Polynésie : Samoa, Tonga ou la Polynésie française."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "États et capitales",
+        "enonce": "Associez : Canberra, Wellington, Suva, Port Moresby.",
+        "corrige_etapes": [
+          "Canberra : Australie ; Wellington : Nouvelle-Zélande.",
+          "Suva : Fidji ; Port Moresby : Papouasie-Nouvelle-Guinée.",
+          "Attention : la capitale de l’Australie n’est pas Sydney, la plus grande ville."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Comparer des superficies",
+        "enonce": "L’Australie mesure 7,7 millions de km² et la Nouvelle-Zélande 270 000 km². Combien de fois l’Australie est-elle plus grande ?",
+        "corrige_etapes": [
+          "On divise : $\\dfrac{7\\,700\\,000}{270\\,000} \\approx 28{,}5$.",
+          "L’Australie est environ 28 fois plus grande que la Nouvelle-Zélande.",
+          "Elle représente plus de 90 % des terres d’Océanie."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Un continent d’eau",
+        "enonce": "Pourquoi dit-on que l’Océanie est un continent surtout maritime ?",
+        "corrige_etapes": [
+          "Ses terres ne couvrent que 8,5 millions de km², mais elle s’étend sur près de 30 millions de km² d’océan.",
+          "Elle est formée de milliers d’îles et d’atolls dispersés dans le Pacifique.",
+          "Les transports se font donc surtout par mer et par avion, sur de grandes distances."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Saisons inversées",
+        "enonce": "Pourquoi les saisons sont-elles inversées entre l’Australie et le Sénégal ?",
+        "corrige_etapes": [
+          "L’Australie est dans l’hémisphère Sud, le Sénégal dans l’hémisphère Nord.",
+          "Quand l’hémisphère Nord est incliné vers le Soleil, l’hémisphère Sud l’est moins.",
+          "Noël tombe donc en été en Australie, alors que c’est la saison fraîche au Sénégal."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Présenter l’Océanie",
+        "enonce": "Sujet : présentez l’Océanie : taille, position, ensembles, États principaux et distance avec le Sénégal.",
+        "corrige_etapes": [
+          "L’Océanie couvre environ 8,5 millions de km² de terres et compte environ 45 millions d’habitants ; c’est le plus petit continent.",
+          "Elle se situe surtout dans l’hémisphère Sud, entre le Pacifique et l’océan Indien.",
+          "Elle comprend l’Australie, la Nouvelle-Zélande et trois ensembles d’îles : Mélanésie, Micronésie, Polynésie.",
+          "Dakar est à plus de 16 000 km de Sydney.",
+          "Contrôle : chiffres, position, ensembles, États, distance."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quelle est la superficie des terres d’Océanie ?",
+        "options": [
+          "Environ 8,5 millions de km²",
+          "Environ 44 millions de km²",
+          "Environ 1 million de km²",
+          "Environ 100 millions de km²"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le plus petit continent."
+      },
+      {
+        "question": "Quelle est la capitale de l’Australie ?",
+        "options": [
+          "Canberra",
+          "Sydney",
+          "Melbourne",
+          "Perth"
+        ],
+        "correctIndex": 0,
+        "explanation": "Canberra."
+      },
+      {
+        "question": "Quelle est la capitale de la Nouvelle-Zélande ?",
+        "options": [
+          "Wellington",
+          "Auckland",
+          "Suva",
+          "Apia"
+        ],
+        "correctIndex": 0,
+        "explanation": "Wellington."
+      },
+      {
+        "question": "Que signifie Polynésie ?",
+        "options": [
+          "Nombreuses îles",
+          "Îles noires",
+          "Petites îles",
+          "Îles froides"
+        ],
+        "correctIndex": 0,
+        "explanation": "Nombreuses îles."
+      },
+      {
+        "question": "Dans quel hémisphère est l’Australie ?",
+        "options": [
+          "Sud",
+          "Nord",
+          "Les deux",
+          "Aucun"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’hémisphère Sud."
+      },
+      {
+        "question": "Qu’est-ce qu’un atoll ?",
+        "options": [
+          "Une île de corail",
+          "Un volcan",
+          "Un fleuve",
+          "Un désert"
+        ],
+        "correctIndex": 0,
+        "explanation": "Une île corallienne en anneau."
+      },
+      {
+        "question": "Quelle mer sépare l’Australie de la Nouvelle-Zélande ?",
+        "options": [
+          "Mer de Tasmanie",
+          "Mer Baltique",
+          "Mer Rouge",
+          "Mer du Nord"
+        ],
+        "correctIndex": 0,
+        "explanation": "La mer de Tasmanie."
+      },
+      {
+        "question": "Quel État est le troisième en population en Océanie ?",
+        "options": [
+          "Papouasie-Nouvelle-Guinée",
+          "Tuvalu",
+          "Nauru",
+          "Palaos"
+        ],
+        "correctIndex": 0,
+        "explanation": "Environ 10 millions d’habitants."
+      },
+      {
+        "question": "À quelle distance de Dakar se trouve Sydney ?",
+        "options": [
+          "Plus de 16 000 km",
+          "Environ 1 600 km",
+          "Environ 600 km",
+          "Environ 60 km"
+        ],
+        "correctIndex": 0,
+        "explanation": "Plus de 16 000 km."
+      },
+      {
+        "question": "Quelle organisation relie l’Australie et la Nouvelle-Zélande à l’ex-empire britannique ?",
+        "options": [
+          "Le Commonwealth",
+          "La CEDEAO",
+          "L’Union européenne",
+          "L’OPEP"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le Commonwealth."
+      },
+      {
+        "question": "Comment s’appelle le désert intérieur australien ?",
+        "options": [
+          "L’outback",
+          "La pampa",
+          "La taïga",
+          "Le fjord"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’outback."
+      }
+    ],
+    "fiche_memo": [
+      "Océanie : environ 8,5 millions de km² de terres, environ 45 millions d’habitants.",
+      "Australie : 7,7 millions de km², capitale Canberra ; Nouvelle-Zélande : Wellington.",
+      "Trois ensembles insulaires : Mélanésie, Micronésie, Polynésie.",
+      "Entre Pacifique et océan Indien, surtout dans l’hémisphère Sud.",
+      "Saisons inversées par rapport au Sénégal.",
+      "Dakar - Sydney : plus de 16 000 km."
+    ],
+    "lexique": [
+      {
+        "terme": "Atoll",
+        "definition": "Île de corail en forme d’anneau autour d’un lagon."
+      },
+      {
+        "terme": "Archipel",
+        "definition": "Ensemble d’îles proches les unes des autres."
+      },
+      {
+        "terme": "Mélanésie",
+        "definition": "Ensemble d’îles du Sud-Ouest du Pacifique."
+      },
+      {
+        "terme": "Micronésie",
+        "definition": "Ensemble de petites îles du Nord-Ouest du Pacifique."
+      },
+      {
+        "terme": "Polynésie",
+        "definition": "Ensemble d’îles de l’Est du Pacifique."
+      },
+      {
+        "terme": "Outback",
+        "definition": "Intérieur désertique de l’Australie."
+      },
+      {
+        "terme": "Commonwealth",
+        "definition": "Association d’États ayant appartenu à l’empire britannique."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Propriété",
+        "front": "Superficie des terres d’Océanie ?",
+        "back": "Environ 8,5 millions de km²."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Capitale de l’Australie ?",
+        "back": "Canberra."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un atoll ?",
+        "back": "Une île de corail en anneau."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Trois ensembles d’îles ?",
+        "back": "Mélanésie, Micronésie, Polynésie."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Distance Dakar-Sydney ?",
+        "back": "Plus de 16 000 km."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment situer un État d’Océanie ?",
+        "back": "Ensemble, capitale, voisins, type d’île, distance."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 6 : L’Océanie",
+    "resume_court": "Situer l’Océanie : le plus petit des continents, son immense étendue maritime, l’Australie, la Nouvelle-Zélande et les trois grands ensembles insulaires, ses distances avec le Sénégal.",
+    "schemas": [
+      {
+        "id": "4e-geo-21-oceanie",
+        "titre": "Localisation de l’Océanie",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de l’Océanie : Australie et Nouvelle-Zélande, trois ensembles insulaires (Mélanésie, Micronésie, Polynésie), océan Pacifique et océan Indien, hémisphère Sud\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">L’Océanie : un continent d’îles dans le Pacifique</text>\n  <rect x=\"20\" y=\"34\" width=\"680\" height=\"250\" rx=\"12\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"56\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Océan Pacifique</text>\n  <rect x=\"40\" y=\"150\" width=\"240\" height=\"110\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"160\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Australie</text><text x=\"160\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Canberra, 7,7 millions de km²</text><text x=\"160\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Désert au centre, côtes peuplées</text><text x=\"160\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Océan Indien à l’Ouest</text>\n  <rect x=\"300\" y=\"190\" width=\"110\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"355\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Nouvelle-Zélande</text><text x=\"355\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Wellington</text>\n  <rect x=\"300\" y=\"70\" width=\"130\" height=\"56\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"365\" y=\"94\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Mélanésie</text><text x=\"365\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">Papouasie-N.-Guinée, Fidji</text>\n  <rect x=\"450\" y=\"70\" width=\"120\" height=\"56\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"510\" y=\"94\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Micronésie</text><text x=\"510\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">Kiribati, Palaos</text>\n  <rect x=\"520\" y=\"150\" width=\"160\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"600\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Polynésie</text><text x=\"600\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">Samoa, Tonga, Polynésie fr.</text><text x=\"600\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">Hawaï (États-Unis)</text>\n  <text x=\"360\" y=\"308\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Environ 8,5 millions de km² de terres, quelque 45 millions d’habitants</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "L’Australie et la Nouvelle-Zélande sont les deux États principaux."
+          },
+          {
+            "num": 2,
+            "label": "Trois ensembles insulaires : Mélanésie, Micronésie, Polynésie."
+          },
+          {
+            "num": 3,
+            "label": "Pacifique à l’Est, Indien à l’Ouest : le continent est dans l’hémisphère Sud."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-geo-22-oceanie-disparites-integration",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 22,
+    "titre_chapitre": "Disparités économiques et sociales et intégration de l’Océanie",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Comparer Australie, Nouvelle-Zélande et îles du Pacifique.",
+      "Décrire les activités économiques.",
+      "Expliquer les menaces climatiques pour les atolls.",
+      "Citer les organisations régionales et leurs limites."
+    ],
+    "prerequis": [
+      "Localisation de l’Océanie (chapitre 21).",
+      "PIB et IDH (chapitres 15 et 20).",
+      "Intégration régionale (chapitres 11, 16 et 20)."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Que mesure le PIB par habitant ?",
+        "options": [
+          "La richesse moyenne par personne",
+          "La superficie",
+          "Le climat",
+          "L’altitude"
+        ],
+        "correctIndex": 0,
+        "explanation": "PIB divisé par la population."
+      },
+      {
+        "question": "Quelle menace pèse sur les atolls ?",
+        "options": [
+          "La montée des eaux",
+          "Le gel",
+          "La neige",
+          "Les avalanches"
+        ],
+        "correctIndex": 0,
+        "explanation": "La montée du niveau de la mer."
+      },
+      {
+        "question": "Quelle ville sénégalaise subit l’érosion côtière ?",
+        "options": [
+          "Saint-Louis",
+          "Tambacounda",
+          "Kédougou",
+          "Kolda"
+        ],
+        "correctIndex": 0,
+        "explanation": "Saint-Louis, sur la Langue de Barbarie."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Deux Océanies économiques",
+        "introduction": [
+          "L’Océanie réunit deux mondes très différents : deux États riches, l’Australie et la Nouvelle-Zélande, et une multitude de petits États insulaires aux ressources limitées."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "L’Australie et la Nouvelle-Zélande",
+            "contenu": [
+              "L’**Australie** est une économie développée, avec un PIB par habitant supérieur à 60 000 dollars, bien plus de trente fois celui du Sénégal. Elle est l’un des premiers exportateurs mondiaux de **minerai de fer**, de **charbon**, de **gaz**, d’**or** et de **bauxite**, extraits de grandes mines à ciel ouvert dans l’Ouest. Elle élève des moutons et des bovins sur d’immenses fermes, et produit du **blé** et de la **laine**. Les services (tourisme, éducation, finance) représentent aujourd’hui l’essentiel de l’économie. Son principal client est la **Chine**.",
+              "La **Nouvelle-Zélande** vit surtout de l’élevage (lait, viande d’agneau, laine), de l’agriculture et du tourisme (paysages, randonnée, cinéma). Les deux pays ont un IDH très élevé, une espérance de vie supérieure à 80 ans et plus de 85 % d’urbains. Leurs habitants sont concentrés sur les côtes, surtout dans le Sud-Est australien (Sydney, Melbourne), alors que le centre est désert."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les îles du Pacifique",
+            "contenu": [
+              "Les autres États sont petits, isolés, sans grande ressource. Leur économie repose sur la **pêche** (thon), l’**agriculture** (coprah, taro, cacao), le **tourisme** (Fidji, Polynésie française) et l’**aide extérieure**, ainsi que les **transferts** des émigrés. La **Papouasie-Nouvelle-Guinée**, grande et riche en minerais (or, cuivre) et en gaz, reste pourtant très pauvre : la population est dispersée, les infrastructures sont insuffisantes et les inégalités fortes. Des îles minuscules comme **Nauru**, jadis riche grâce au phosphate, ont vu leurs ressources s’épuiser. La situation rappelle celle du Sénégal, dont le phosphate de Taïba nourrit aussi l’économie, avec les mêmes risques d’épuisement."
+            ],
+            "attention": "Méthode et pièges fréquents : ne résumez pas l’Océanie à l’Australie. La grande majorité des États de la région sont des îles pauvres, dont l’économie dépend de l’aide. Évitez aussi de confondre PIB total (élevé en Australie) et PIB par habitant. Enfin, quand on parle de changement climatique, précisez que ce sont les plus petits États, qui émettent le moins de gaz à effet de serre, qui sont les plus menacés.",
+            "tableau": {
+              "titre": "Deux groupes d’États d’Océanie",
+              "headers": [
+                "Groupe",
+                "Exemples",
+                "Ressources",
+                "Niveau de développement"
+              ],
+              "rows": [
+                [
+                  "États riches",
+                  "Australie, Nouvelle-Zélande",
+                  "Mines, élevage, services",
+                  "IDH très élevé"
+                ],
+                [
+                  "Îles moyennes",
+                  "Fidji, Polynésie française",
+                  "Tourisme, pêche",
+                  "IDH moyen à élevé"
+                ],
+                [
+                  "Îles pauvres",
+                  "Papouasie-N.-Guinée, Salomon, Kiribati",
+                  "Agriculture, pêche, aide",
+                  "IDH moyen à faible"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "4e-geo-22-disparites"
+        ]
+      },
+      {
+        "titre": "Inégalités et menaces",
+        "introduction": [
+          "Même dans les pays riches, les inégalités sociales demeurent. Et l’environnement fait peser sur les îles des risques particuliers."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Inégalités sociales",
+            "contenu": [
+              "En Australie, les **Aborigènes**, qui forment environ 3 % de la population, ont une espérance de vie bien plus basse que le reste du pays, un accès plus difficile à l’école et aux soins, et des revenus plus faibles. En Nouvelle-Zélande, les **Maoris** (environ 17 % de la population) connaissent des écarts comparables, mais leur culture est mieux reconnue. Dans les îles, les inégalités se lisent entre la capitale, où se concentrent les services, et les îles éloignées, qui en manquent.",
+              "Pour tous ces États, la question de l’éducation et de la santé est difficile à résoudre à cause de l’éloignement : un élève de Kiribati doit parfois prendre un bateau ou un avion pour rejoindre le collège, et les médecins sont rares dans les petites îles. Comme au Sénégal, où l’on cherche à rapprocher les services publics des villages éloignés du Sine-Saloum ou du Sénégal oriental, les États d’Océanie misent sur la téléphonie, l’enseignement à distance et la santé mobile pour réduire ces écarts."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Les menaces climatiques",
+            "contenu": [
+              "La plupart des atolls culminent à 2 ou 3 mètres au-dessus de la mer. La **montée du niveau des océans**, liée au réchauffement climatique, menace de submerger **Tuvalu**, **Kiribati** ou les îles Marshall, et salit déjà les nappes d’eau douce. Des habitants doivent quitter leurs îles : on parle de « réfugiés climatiques ». Les **cyclones**, plus violents, détruisent les maisons, les cultures et les routes. En Australie, les **sécheresses** et les **feux de brousse** (comme ceux de 2019-2020) détruisent forêts et fermes, et le **blanchissement du corail** menace la **Grande Barrière de corail**, qui s’étend sur environ 2 300 km et abrite une immense biodiversité. Le Sénégal connaît des problèmes voisins : l’érosion côtière menace Saint-Louis, Rufisque et la Petite-Côte."
+            ],
+            "methode": {
+              "titre": "Étudier une menace environnementale",
+              "etapes": [
+                "Identifier la menace (montée des eaux, cyclone, sécheresse).",
+                "Dire quelles régions ou quels États sont touchés.",
+                "Décrire les conséquences pour la population et l’économie.",
+                "Citer des solutions (aide, protection, énergies propres, déplacement)."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Des organisations régionales",
+        "introduction": [
+          "Pour faire entendre leur voix et se développer, les États d’Océanie se sont réunis dans plusieurs organisations."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Coopération et limites",
+            "contenu": [
+              "Le **Forum des îles du Pacifique**, créé en **1971**, réunit les États insulaires, l’Australie et la Nouvelle-Zélande pour discuter de la pêche, du climat et du développement. La **Communauté du Pacifique**, plus ancienne (1947), aide les îles dans la santé et l’agriculture. L’**ANZUS** (1951) associe l’Australie, la Nouvelle-Zélande et les États-Unis pour la sécurité, et l’accord commercial entre l’Australie et la Nouvelle-Zélande (1983) supprime presque tous les droits de douane. Ces deux grands États participent aussi à l’**APEC** et restent liés au **Commonwealth**.",
+              "Malgré ces liens, l’intégration est limitée : les États sont très éloignés, très inégaux en taille et en richesse, et l’Australie domine économiquement la région, au point que les petites îles craignent d’être marginalisées. La Chine, les États-Unis et la France y ont des intérêts, ce qui crée des rivalités. Il n’existe pas de monnaie commune, ni de véritable union. Comme le Sénégal dans la CEDEAO, les petits États y cherchent à peser ensemble dans les négociations internationales sur le climat."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer un rapport de richesse",
+                "enonce": "Le PIB par habitant est d’environ 65 000 dollars en Australie et 1 700 dollars au Sénégal. Combien de fois le premier est-il supérieur ?",
+                "etapes": [
+                  "On divise : $\\dfrac{65\\,000}{1\\,700} \\approx 38$."
+                ],
+                "conclusion": "Le PIB par habitant de l’Australie est environ 38 fois celui du Sénégal."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Deux groupes d’États",
+        "enonce": "Classez : Australie, Kiribati, Nouvelle-Zélande, Papouasie-Nouvelle-Guinée, Fidji. Justifiez.",
+        "corrige_etapes": [
+          "États riches à IDH très élevé : Australie et Nouvelle-Zélande (mines, élevage, services).",
+          "États insulaires plus fragiles : Kiribati, Papouasie-Nouvelle-Guinée, Fidji (pêche, agriculture, tourisme, aide).",
+          "Fidji est plus avancée grâce au tourisme, mais reste loin des deux grands États."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Les richesses de l’Australie",
+        "enonce": "Citez quatre richesses de l’Australie et son premier client.",
+        "corrige_etapes": [
+          "Minerai de fer, charbon, gaz, or et bauxite pour les mines.",
+          "Élevage de moutons et de bovins, blé et laine pour l’agriculture.",
+          "Son premier client est la Chine, grande acheteuse de minerai de fer."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Comparer deux PIB",
+        "enonce": "Le PIB par habitant est de 65 000 dollars en Australie et 2 000 dollars en Papouasie-Nouvelle-Guinée. Combien de fois le premier est-il plus grand ?",
+        "corrige_etapes": [
+          "On divise : $\\dfrac{65\\,000}{2\\,000} = 32{,}5$.",
+          "L’Australie a un PIB par habitant environ 32 fois supérieur.",
+          "Cet écart illustre la coupure entre les deux Océanies."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Atolls menacés",
+        "enonce": "Pourquoi Tuvalu et Kiribati sont-ils menacés par le réchauffement climatique ?",
+        "corrige_etapes": [
+          "Leurs atolls sont très bas : ils ne dépassent pas 2 à 3 mètres au-dessus de la mer.",
+          "La montée du niveau des océans les submerge peu à peu et rend l’eau douce salée.",
+          "Leurs habitants pourraient devenir des réfugiés climatiques ; ces États émettent pourtant très peu de gaz à effet de serre."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Inégalités en Australie",
+        "enonce": "Citez deux inégalités touchant les Aborigènes d’Australie.",
+        "corrige_etapes": [
+          "Une espérance de vie plus basse que celle du reste de la population.",
+          "Un accès plus difficile à l’école et aux soins, et des revenus plus faibles.",
+          "Ces inégalités viennent de la colonisation et de la perte de leurs terres."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Les contrastes de l’Océanie",
+        "enonce": "Sujet : montrez que l’Océanie est un continent de contrastes et que son intégration reste limitée.",
+        "corrige_etapes": [
+          "L’Australie et la Nouvelle-Zélande ont un IDH très élevé, vivent de mines, d’élevage et de services, et sont très urbanisées.",
+          "Les petites îles du Pacifique sont pauvres et isolées, et dépendent de la pêche, du tourisme et de l’aide.",
+          "Les atolls sont menacés par la montée des eaux ; les peuples premiers (Aborigènes, Maoris) restent défavorisés.",
+          "Des organisations existent (Forum des îles, Communauté du Pacifique, ANZUS), mais l’éloignement et les inégalités freinent l’intégration.",
+          "Contrôle : deux Océanies, chiffres, menaces, organisations, limites."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quel est le premier client de l’Australie ?",
+        "options": [
+          "La Chine",
+          "Le Sénégal",
+          "L’Islande",
+          "Le Chili"
+        ],
+        "correctIndex": 0,
+        "explanation": "La Chine."
+      },
+      {
+        "question": "Que menace la montée des eaux ?",
+        "options": [
+          "Les atolls",
+          "Les Alpes",
+          "Le Sahara",
+          "Les Andes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les îles basses comme Tuvalu."
+      },
+      {
+        "question": "En quelle année est créé le Forum des îles du Pacifique ?",
+        "options": [
+          "1971",
+          "1957",
+          "2002",
+          "1492"
+        ],
+        "correctIndex": 0,
+        "explanation": "1971."
+      },
+      {
+        "question": "Quel pays a un IDH très élevé ?",
+        "options": [
+          "Australie",
+          "Kiribati",
+          "Papouasie-Nouvelle-Guinée",
+          "Salomon"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’Australie."
+      },
+      {
+        "question": "Quel peuple premier vit en Nouvelle-Zélande ?",
+        "options": [
+          "Les Maoris",
+          "Les Aborigènes",
+          "Les Incas",
+          "Les Sioux"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les Maoris."
+      },
+      {
+        "question": "Quelle est la longueur de la Grande Barrière de corail ?",
+        "options": [
+          "Environ 2 300 km",
+          "Environ 23 km",
+          "Environ 230 km",
+          "Environ 23 000 km"
+        ],
+        "correctIndex": 0,
+        "explanation": "Environ 2 300 km."
+      },
+      {
+        "question": "Quelle ressource a fait la richesse passée de Nauru ?",
+        "options": [
+          "Le phosphate",
+          "Le pétrole",
+          "Le diamant",
+          "Le café"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le phosphate."
+      },
+      {
+        "question": "Quelle organisation réunit l’Australie, la Nouvelle-Zélande et les États-Unis ?",
+        "options": [
+          "ANZUS",
+          "ASEAN",
+          "OPEP",
+          "CEDEAO"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’ANZUS (1951)."
+      },
+      {
+        "question": "Un réfugié climatique est…",
+        "options": [
+          "Une personne qui quitte son lieu à cause du climat",
+          "Un touriste",
+          "Un marin",
+          "Un agriculteur"
+        ],
+        "correctIndex": 0,
+        "explanation": "Chassé par les effets du climat."
+      },
+      {
+        "question": "La Papouasie-Nouvelle-Guinée est…",
+        "options": [
+          "Riche en minerais mais pauvre",
+          "Très riche et développée",
+          "Sans ressources",
+          "Un État enclavé"
+        ],
+        "correctIndex": 0,
+        "explanation": "Beaucoup de ressources mais peu de développement."
+      },
+      {
+        "question": "Qu’est-ce que le blanchissement du corail ?",
+        "options": [
+          "La mort des coraux due à la chaleur",
+          "La neige",
+          "Une peinture",
+          "Un sel"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dû au réchauffement de l’eau."
+      }
+    ],
+    "fiche_memo": [
+      "Deux Océanies : Australie et Nouvelle-Zélande riches ; îles du Pacifique petites et fragiles.",
+      "Australie : fer, charbon, gaz, laine ; premier client : la Chine.",
+      "Îles : pêche, tourisme, aide extérieure.",
+      "Menaces : montée des eaux, cyclones, sécheresses, blanchissement du corail.",
+      "Inégalités : Aborigènes, Maoris, îles éloignées.",
+      "Organisations : Forum des îles (1971), Communauté du Pacifique (1947), ANZUS (1951)."
+    ],
+    "lexique": [
+      {
+        "terme": "Atoll",
+        "definition": "Île de corail très basse."
+      },
+      {
+        "terme": "Réfugié climatique",
+        "definition": "Personne contrainte de quitter son lieu de vie à cause du changement climatique."
+      },
+      {
+        "terme": "Peuples premiers",
+        "definition": "Premiers habitants d’un territoire (Aborigènes, Maoris)."
+      },
+      {
+        "terme": "Blanchissement du corail",
+        "definition": "Mort des coraux due à une eau trop chaude."
+      },
+      {
+        "terme": "Forum des îles du Pacifique",
+        "definition": "Organisation régionale créée en 1971."
+      },
+      {
+        "terme": "ANZUS",
+        "definition": "Alliance de sécurité Australie, Nouvelle-Zélande, États-Unis."
+      },
+      {
+        "terme": "Aide extérieure",
+        "definition": "Argent ou services reçus d’autres États ou d’organisations."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Propriété",
+        "front": "Premier client de l’Australie ?",
+        "back": "La Chine."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un atoll ?",
+        "back": "Une île de corail très basse."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Menace sur Tuvalu et Kiribati ?",
+        "back": "La montée des eaux."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Forum des îles du Pacifique ?",
+        "back": "Créé en 1971."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Peuples premiers ?",
+        "back": "Aborigènes et Maoris."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment étudier une menace ?",
+        "back": "Identifier, localiser, conséquences, solutions."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 6 : L’Océanie",
+    "resume_court": "Étudier les contrastes de l’Océanie : économies riches d’Australie et de Nouvelle-Zélande, petites îles fragiles, inégalités sociales, menaces climatiques et organisations régionales.",
+    "schemas": [
+      {
+        "id": "4e-geo-22-disparites",
+        "titre": "Disparités et menaces en Océanie",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des disparités en Océanie : Australie et Nouvelle-Zélande riches et développées, îles du Pacifique plus fragiles et pauvres, menacées par la montée des eaux, et organisations régionales\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Une Océanie à deux vitesses</text>\n  <rect x=\"20\" y=\"40\" width=\"330\" height=\"120\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"185\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Australie et Nouvelle-Zélande</text><text x=\"185\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Pays riches, IDH très élevé</text><text x=\"185\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Mines, agriculture, services, tourisme</text><text x=\"185\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">80 à 90 % d’urbains</text><text x=\"185\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Commonwealth, ANZUS, APEC</text>\n  <rect x=\"370\" y=\"40\" width=\"330\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"535\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Îles du Pacifique</text><text x=\"535\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Petites économies, isolement</text><text x=\"535\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Pêche, tourisme, aide extérieure</text><text x=\"535\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Papouasie, Salomon : pauvreté</text><text x=\"535\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Forum des îles du Pacifique</text>\n  <rect x=\"20\" y=\"180\" width=\"680\" height=\"90\" rx=\"10\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Menaces communes</text>\n  <text x=\"360\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Montée des eaux : Tuvalu, Kiribati (atolls à 2 ou 3 m d’altitude)</text><text x=\"360\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Cyclones, sécheresses, incendies, blanchissement du corail</text><text x=\"360\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Peuples premiers défavorisés : Aborigènes, Maoris, Papous</text>\n  <text x=\"360\" y=\"300\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Comparaison : le littoral sénégalais est lui aussi menacé (Saint-Louis, Rufisque)</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Australie et Nouvelle-Zélande : économies riches, IDH très élevé."
+          },
+          {
+            "num": 2,
+            "label": "Îles du Pacifique : petites économies, dépendantes de la pêche, du tourisme et de l’aide."
+          },
+          {
+            "num": 3,
+            "label": "Menaces communes : montée des eaux, cyclones, sécheresses, blanchissement du corail."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "4eme-maths-01-nombres-rationnels",
     "niveau": "4eme",
     "serie": "Tronc Commun",

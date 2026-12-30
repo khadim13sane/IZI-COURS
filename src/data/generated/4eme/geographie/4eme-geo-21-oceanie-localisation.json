@@ -1,0 +1,489 @@
+{
+  "id": "4eme-geo-21-oceanie-localisation",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 21,
+  "titre_chapitre": "L’Océanie : localisation et carte",
+  "duree_heures": 1,
+  "objectifs_pedagogiques": [
+    "Donner les dimensions et la position de l’Océanie.",
+    "Situer l’Australie et la Nouvelle-Zélande.",
+    "Distinguer Mélanésie, Micronésie et Polynésie.",
+    "Citer des États et capitales."
+  ],
+  "prerequis": [
+    "Les continents et les océans.",
+    "Localisation de l’Asie (chapitre 17).",
+    "Lire une carte et une échelle."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel est le plus petit continent par la superficie ?",
+      "options": [
+        "L’Europe",
+        "L’Océanie",
+        "L’Antarctique",
+        "L’Amérique"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’Océanie, en comptant les terres émergées."
+    },
+    {
+      "question": "Quelle est la capitale de l’Australie ?",
+      "options": [
+        "Sydney",
+        "Canberra",
+        "Melbourne",
+        "Perth"
+      ],
+      "correctIndex": 1,
+      "explanation": "Canberra."
+    },
+    {
+      "question": "Quel océan baigne l’Océanie à l’Est ?",
+      "options": [
+        "Pacifique",
+        "Atlantique",
+        "Arctique",
+        "Indien"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Pacifique."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Un continent d’îles",
+      "introduction": [
+        "L’Océanie est un continent à part : une grande île-continent, l’Australie, entourée de milliers d’îles dispersées sur des millions de kilomètres carrés d’océan. Elle est aux antipodes de l’Europe et de l’Afrique de l’Ouest, très loin du Sénégal."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Dimensions et position",
+          "contenu": [
+            "L’Océanie occupe environ **8,5 millions de km²** de terres émergées, ce qui en fait le **plus petit continent** par la superficie des terres. Mais si l’on compte l’océan qui l’entoure, elle s’étend sur près de 30 millions de km² de mers. Elle compte environ **45 millions d’habitants**, soit moins de 1 % de la population mondiale. L’**Australie** représente à elle seule plus de 90 % des terres, avec **7,7 millions de km²**, soit près de quarante fois le Sénégal, et environ 26 millions d’habitants.",
+            "L’Océanie est située en grande partie dans l’**hémisphère Sud**, entre l’océan Pacifique et l’océan Indien. Les saisons y sont inversées par rapport au Sénégal : Noël tombe en plein été et il fait chaud en décembre. Le décalage horaire est très important : à Sydney, il est 10 heures de plus qu’à Dakar en hiver et 11 heures de plus en été (heure d’été de l’hémisphère Sud). La distance entre Dakar et Sydney dépasse **16 000 km**, ce qui impose deux escales par avion."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Limites et mers",
+          "contenu": [
+            "L’Océanie est entourée par l’**océan Pacifique** à l’Est et au Nord, et par l’**océan Indien** à l’Ouest. Au Nord de l’Australie, la **mer de Timor** et la **mer d’Arafura** la séparent de l’Indonésie et de la Nouvelle-Guinée ; la **mer de Tasmanie** sépare l’Australie de la Nouvelle-Zélande, à environ 2 000 km. Son extrémité Nord-Ouest est proche de l’Asie du Sud-Est : l’archipel indonésien sert de pont entre les deux continents. À l’Est, des milliers d’îles volcaniques et d’**atolls** (îles de corail) sont dispersées sur des milliers de kilomètres."
+          ],
+          "attention": "Méthode et pièges fréquents : l’Océanie n’est pas un seul pays, ni seulement l’Australie. Distinguez l’Australie (un État-continent), la Nouvelle-Zélande (deux grandes îles) et les États insulaires du Pacifique. Ne confondez pas non plus superficie des terres (8,5 millions de km², la plus petite) et étendue maritime (immense). Enfin, certains territoires d’Océanie, comme la Polynésie française et la Nouvelle-Calédonie, sont rattachés à la France, mais restent à plus de 15 000 km de Paris."
+        }
+      ],
+      "schema_ids": [
+        "4e-geo-21-oceanie"
+      ]
+    },
+    {
+      "titre": "Australie, Nouvelle-Zélande et îles du Pacifique",
+      "introduction": [
+        "On distingue deux ensembles : les deux grands États développés (Australie et Nouvelle-Zélande) et les îles du Pacifique, regroupées en trois zones."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Les deux États principaux",
+          "contenu": [
+            "L’**Australie** (capitale **Canberra**, et non Sydney) est un État fédéral de six États. Ses grandes villes, Sydney, Melbourne, Brisbane, Perth, sont presque toutes sur la côte, car l’intérieur est un désert, l’**outback**. La **Nouvelle-Zélande** (capitale **Wellington**) est formée de deux grandes îles, l’île du Nord et l’île du Sud, avec plus de 5 millions d’habitants, plus de moutons que d’habitants, et un paysage de volcans, de lacs et de montagnes.",
+            "Ces deux États sont d’anciennes colonies britanniques, qui font toujours partie du **Commonwealth**. On y parle **anglais**. La Papouasie-Nouvelle-Guinée, avec environ 10 millions d’habitants et des centaines de langues, est le troisième État en population. Les Aborigènes d’Australie et les Maoris de Nouvelle-Zélande sont les peuples premiers de ces terres.",
+            "Le continent doit sa découverte par les Européens à des navigateurs comme le Néerlandais Abel Tasman (1642) et le Britannique James Cook (1770), qui prend possession de la côte Est de l’Australie. Les Britanniques y installent d’abord des colonies pénitentiaires, puis des colons libres. L’Océanie est donc, comme l’Amérique, un continent peuplé par la colonisation européenne, mais dont les populations d’origine ont longtemps été marginalisées."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Mélanésie, Micronésie et Polynésie",
+          "contenu": [
+            "Les îles du Pacifique sont regroupées en trois ensembles. La **Mélanésie** (« îles noires »), au Sud-Ouest, comprend la Papouasie-Nouvelle-Guinée, les îles Salomon, Vanuatu, les Fidji et la Nouvelle-Calédonie. La **Micronésie** (« petites îles »), au Nord, regroupe Kiribati, Nauru, les îles Marshall, Palaos. La **Polynésie** (« nombreuses îles »), à l’Est, forme un grand triangle entre Hawaï, la Nouvelle-Zélande et l’île de Pâques, avec Samoa, Tonga, Tuvalu et la Polynésie française. Ces États sont minuscules : Tuvalu compte à peine 11 000 habitants. Un État comme le Sénégal, avec ses 17 millions d’habitants, serait un géant démographique à côté de la plupart d’entre eux."
+          ],
+          "tableau": {
+            "titre": "Quelques États et capitales d’Océanie",
+            "headers": [
+              "Ensemble",
+              "État",
+              "Capitale"
+            ],
+            "rows": [
+              [
+                "Australie",
+                "Australie",
+                "Canberra"
+              ],
+              [
+                "Nouvelle-Zélande",
+                "Nouvelle-Zélande",
+                "Wellington"
+              ],
+              [
+                "Mélanésie",
+                "Papouasie-Nouvelle-Guinée",
+                "Port Moresby"
+              ],
+              [
+                "Mélanésie",
+                "Fidji",
+                "Suva"
+              ],
+              [
+                "Micronésie",
+                "Kiribati",
+                "Tarawa"
+              ],
+              [
+                "Polynésie",
+                "Samoa",
+                "Apia"
+              ],
+              [
+                "Polynésie",
+                "Tonga",
+                "Nukuʻalofa"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Une Océanie éloignée mais reliée",
+      "introduction": [
+        "Malgré la distance, l’Océanie est liée au reste du monde par le commerce, la langue et la culture."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Distances et liens",
+          "contenu": [
+            "Pour l’Océanie, la grande difficulté est la **distance** : les îles sont dispersées sur des milliers de kilomètres, ce qui rend les transports aériens et maritimes coûteux. Elle est proche de l’Asie, qui est son premier partenaire commercial, notamment la Chine et le Japon, qui achètent du minerai de fer, du charbon, de la viande et de la laine australiens. Avec le Sénégal, les liens sont faibles, mais on observe des similitudes : comme au Sénégal, l’anglais ou le français (en Nouvelle-Calédonie et en Polynésie française) y sont des langues officielles ; et l’Australie et le Sénégal exportent tous deux de l’or et des produits de la mer."
+          ],
+          "methode": {
+            "titre": "Situer un État d’Océanie",
+            "etapes": [
+              "Dire à quel ensemble il appartient (Australie, Nouvelle-Zélande, Mélanésie, Micronésie, Polynésie).",
+              "Donner sa capitale et ses voisins maritimes.",
+              "Préciser s’il s’agit d’une grande île ou d’un archipel de petites îles.",
+              "Estimer la distance par rapport à Dakar."
+            ]
+          },
+          "exemples_resolus": [
+            {
+              "titre": "Comparer deux superficies",
+              "enonce": "L’Australie couvre 7,7 millions de km² et le Sénégal environ 197 000 km². Combien de fois l’Australie est-elle plus grande ?",
+              "etapes": [
+                "On divise : $\\dfrac{7\\,700\\,000}{197\\,000} \\approx 39$."
+              ],
+              "conclusion": "L’Australie est environ 39 fois plus grande que le Sénégal."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Les ensembles de l’Océanie",
+      "enonce": "Citez les trois ensembles d’îles du Pacifique et un État pour chacun.",
+      "corrige_etapes": [
+        "Mélanésie : Papouasie-Nouvelle-Guinée ou Fidji.",
+        "Micronésie : Kiribati ou Palaos.",
+        "Polynésie : Samoa, Tonga ou la Polynésie française."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "États et capitales",
+      "enonce": "Associez : Canberra, Wellington, Suva, Port Moresby.",
+      "corrige_etapes": [
+        "Canberra : Australie ; Wellington : Nouvelle-Zélande.",
+        "Suva : Fidji ; Port Moresby : Papouasie-Nouvelle-Guinée.",
+        "Attention : la capitale de l’Australie n’est pas Sydney, la plus grande ville."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Comparer des superficies",
+      "enonce": "L’Australie mesure 7,7 millions de km² et la Nouvelle-Zélande 270 000 km². Combien de fois l’Australie est-elle plus grande ?",
+      "corrige_etapes": [
+        "On divise : $\\dfrac{7\\,700\\,000}{270\\,000} \\approx 28{,}5$.",
+        "L’Australie est environ 28 fois plus grande que la Nouvelle-Zélande.",
+        "Elle représente plus de 90 % des terres d’Océanie."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Un continent d’eau",
+      "enonce": "Pourquoi dit-on que l’Océanie est un continent surtout maritime ?",
+      "corrige_etapes": [
+        "Ses terres ne couvrent que 8,5 millions de km², mais elle s’étend sur près de 30 millions de km² d’océan.",
+        "Elle est formée de milliers d’îles et d’atolls dispersés dans le Pacifique.",
+        "Les transports se font donc surtout par mer et par avion, sur de grandes distances."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Saisons inversées",
+      "enonce": "Pourquoi les saisons sont-elles inversées entre l’Australie et le Sénégal ?",
+      "corrige_etapes": [
+        "L’Australie est dans l’hémisphère Sud, le Sénégal dans l’hémisphère Nord.",
+        "Quand l’hémisphère Nord est incliné vers le Soleil, l’hémisphère Sud l’est moins.",
+        "Noël tombe donc en été en Australie, alors que c’est la saison fraîche au Sénégal."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Présenter l’Océanie",
+      "enonce": "Sujet : présentez l’Océanie : taille, position, ensembles, États principaux et distance avec le Sénégal.",
+      "corrige_etapes": [
+        "L’Océanie couvre environ 8,5 millions de km² de terres et compte environ 45 millions d’habitants ; c’est le plus petit continent.",
+        "Elle se situe surtout dans l’hémisphère Sud, entre le Pacifique et l’océan Indien.",
+        "Elle comprend l’Australie, la Nouvelle-Zélande et trois ensembles d’îles : Mélanésie, Micronésie, Polynésie.",
+        "Dakar est à plus de 16 000 km de Sydney.",
+        "Contrôle : chiffres, position, ensembles, États, distance."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est la superficie des terres d’Océanie ?",
+      "options": [
+        "Environ 8,5 millions de km²",
+        "Environ 44 millions de km²",
+        "Environ 1 million de km²",
+        "Environ 100 millions de km²"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le plus petit continent."
+    },
+    {
+      "question": "Quelle est la capitale de l’Australie ?",
+      "options": [
+        "Canberra",
+        "Sydney",
+        "Melbourne",
+        "Perth"
+      ],
+      "correctIndex": 0,
+      "explanation": "Canberra."
+    },
+    {
+      "question": "Quelle est la capitale de la Nouvelle-Zélande ?",
+      "options": [
+        "Wellington",
+        "Auckland",
+        "Suva",
+        "Apia"
+      ],
+      "correctIndex": 0,
+      "explanation": "Wellington."
+    },
+    {
+      "question": "Que signifie Polynésie ?",
+      "options": [
+        "Nombreuses îles",
+        "Îles noires",
+        "Petites îles",
+        "Îles froides"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nombreuses îles."
+    },
+    {
+      "question": "Dans quel hémisphère est l’Australie ?",
+      "options": [
+        "Sud",
+        "Nord",
+        "Les deux",
+        "Aucun"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’hémisphère Sud."
+    },
+    {
+      "question": "Qu’est-ce qu’un atoll ?",
+      "options": [
+        "Une île de corail",
+        "Un volcan",
+        "Un fleuve",
+        "Un désert"
+      ],
+      "correctIndex": 0,
+      "explanation": "Une île corallienne en anneau."
+    },
+    {
+      "question": "Quelle mer sépare l’Australie de la Nouvelle-Zélande ?",
+      "options": [
+        "Mer de Tasmanie",
+        "Mer Baltique",
+        "Mer Rouge",
+        "Mer du Nord"
+      ],
+      "correctIndex": 0,
+      "explanation": "La mer de Tasmanie."
+    },
+    {
+      "question": "Quel État est le troisième en population en Océanie ?",
+      "options": [
+        "Papouasie-Nouvelle-Guinée",
+        "Tuvalu",
+        "Nauru",
+        "Palaos"
+      ],
+      "correctIndex": 0,
+      "explanation": "Environ 10 millions d’habitants."
+    },
+    {
+      "question": "À quelle distance de Dakar se trouve Sydney ?",
+      "options": [
+        "Plus de 16 000 km",
+        "Environ 1 600 km",
+        "Environ 600 km",
+        "Environ 60 km"
+      ],
+      "correctIndex": 0,
+      "explanation": "Plus de 16 000 km."
+    },
+    {
+      "question": "Quelle organisation relie l’Australie et la Nouvelle-Zélande à l’ex-empire britannique ?",
+      "options": [
+        "Le Commonwealth",
+        "La CEDEAO",
+        "L’Union européenne",
+        "L’OPEP"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Commonwealth."
+    },
+    {
+      "question": "Comment s’appelle le désert intérieur australien ?",
+      "options": [
+        "L’outback",
+        "La pampa",
+        "La taïga",
+        "Le fjord"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’outback."
+    }
+  ],
+  "fiche_memo": [
+    "Océanie : environ 8,5 millions de km² de terres, environ 45 millions d’habitants.",
+    "Australie : 7,7 millions de km², capitale Canberra ; Nouvelle-Zélande : Wellington.",
+    "Trois ensembles insulaires : Mélanésie, Micronésie, Polynésie.",
+    "Entre Pacifique et océan Indien, surtout dans l’hémisphère Sud.",
+    "Saisons inversées par rapport au Sénégal.",
+    "Dakar - Sydney : plus de 16 000 km."
+  ],
+  "lexique": [
+    {
+      "terme": "Atoll",
+      "definition": "Île de corail en forme d’anneau autour d’un lagon."
+    },
+    {
+      "terme": "Archipel",
+      "definition": "Ensemble d’îles proches les unes des autres."
+    },
+    {
+      "terme": "Mélanésie",
+      "definition": "Ensemble d’îles du Sud-Ouest du Pacifique."
+    },
+    {
+      "terme": "Micronésie",
+      "definition": "Ensemble de petites îles du Nord-Ouest du Pacifique."
+    },
+    {
+      "terme": "Polynésie",
+      "definition": "Ensemble d’îles de l’Est du Pacifique."
+    },
+    {
+      "terme": "Outback",
+      "definition": "Intérieur désertique de l’Australie."
+    },
+    {
+      "terme": "Commonwealth",
+      "definition": "Association d’États ayant appartenu à l’empire britannique."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Propriété",
+      "front": "Superficie des terres d’Océanie ?",
+      "back": "Environ 8,5 millions de km²."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Capitale de l’Australie ?",
+      "back": "Canberra."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un atoll ?",
+      "back": "Une île de corail en anneau."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Trois ensembles d’îles ?",
+      "back": "Mélanésie, Micronésie, Polynésie."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Distance Dakar-Sydney ?",
+      "back": "Plus de 16 000 km."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment situer un État d’Océanie ?",
+      "back": "Ensemble, capitale, voisins, type d’île, distance."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 6 : L’Océanie",
+  "resume_court": "Situer l’Océanie : le plus petit des continents, son immense étendue maritime, l’Australie, la Nouvelle-Zélande et les trois grands ensembles insulaires, ses distances avec le Sénégal.",
+  "schemas": [
+    {
+      "id": "4e-geo-21-oceanie",
+      "titre": "Localisation de l’Océanie",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de l’Océanie : Australie et Nouvelle-Zélande, trois ensembles insulaires (Mélanésie, Micronésie, Polynésie), océan Pacifique et océan Indien, hémisphère Sud\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">L’Océanie : un continent d’îles dans le Pacifique</text>\n  <rect x=\"20\" y=\"34\" width=\"680\" height=\"250\" rx=\"12\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"56\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Océan Pacifique</text>\n  <rect x=\"40\" y=\"150\" width=\"240\" height=\"110\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"160\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Australie</text><text x=\"160\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Canberra, 7,7 millions de km²</text><text x=\"160\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Désert au centre, côtes peuplées</text><text x=\"160\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Océan Indien à l’Ouest</text>\n  <rect x=\"300\" y=\"190\" width=\"110\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"355\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Nouvelle-Zélande</text><text x=\"355\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Wellington</text>\n  <rect x=\"300\" y=\"70\" width=\"130\" height=\"56\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"365\" y=\"94\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Mélanésie</text><text x=\"365\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">Papouasie-N.-Guinée, Fidji</text>\n  <rect x=\"450\" y=\"70\" width=\"120\" height=\"56\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"510\" y=\"94\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Micronésie</text><text x=\"510\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">Kiribati, Palaos</text>\n  <rect x=\"520\" y=\"150\" width=\"160\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"600\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Polynésie</text><text x=\"600\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">Samoa, Tonga, Polynésie fr.</text><text x=\"600\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">Hawaï (États-Unis)</text>\n  <text x=\"360\" y=\"308\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Environ 8,5 millions de km² de terres, quelque 45 millions d’habitants</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "L’Australie et la Nouvelle-Zélande sont les deux États principaux."
+        },
+        {
+          "num": 2,
+          "label": "Trois ensembles insulaires : Mélanésie, Micronésie, Polynésie."
+        },
+        {
+          "num": 3,
+          "label": "Pacifique à l’Est, Indien à l’Ouest : le continent est dans l’hémisphère Sud."
+        }
+      ]
+    }
+  ]
+}

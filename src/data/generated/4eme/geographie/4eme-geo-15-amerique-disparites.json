@@ -1,0 +1,485 @@
+{
+  "id": "4eme-geo-15-amerique-disparites",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 15,
+  "titre_chapitre": "Les disparités économiques et sociales en Amérique",
+  "duree_heures": 1,
+  "objectifs_pedagogiques": [
+    "Comparer les niveaux de développement des États américains.",
+    "Décrire la puissance des États-Unis.",
+    "Expliquer les inégalités sociales en Amérique latine.",
+    "Utiliser PIB par habitant et IDH."
+  ],
+  "prerequis": [
+    "Peuples de l’Amérique (chapitre 14).",
+    "PIB, IDH (chapitre 6).",
+    "Lire un tableau de données."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel pays américain est la première puissance économique mondiale ?",
+      "options": [
+        "Le Brésil",
+        "Les États-Unis",
+        "Le Canada",
+        "Le Mexique"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les États-Unis."
+    },
+    {
+      "question": "Que mesure l’IDH ?",
+      "options": [
+        "Le climat",
+        "Le développement humain",
+        "La superficie",
+        "Le relief"
+      ],
+      "correctIndex": 1,
+      "explanation": "Revenu, santé et éducation."
+    },
+    {
+      "question": "Comment appelle-t-on un quartier très pauvre au Brésil ?",
+      "options": [
+        "Une favela",
+        "Une pampa",
+        "Une savane",
+        "Un fjord"
+      ],
+      "correctIndex": 0,
+      "explanation": "Une favela."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Une grande inégalité entre les États",
+      "introduction": [
+        "L’Amérique rassemble à la fois la première puissance économique du monde, des pays émergents et l’un des pays les plus pauvres de la planète. Les écarts de richesse y sont parmi les plus grands de tous les continents."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les États-Unis et le Canada",
+          "contenu": [
+            "Les **États-Unis** sont la première puissance économique mondiale, avec un PIB supérieur à 25 000 milliards de dollars, soit environ le quart de la richesse du monde. Leur **PIB par habitant** dépasse 70 000 dollars, plus de quarante fois celui du Sénégal. Ils dominent l’agriculture (blé, maïs, soja), l’industrie (aéronautique, automobile, informatique), les services et la recherche. Des entreprises comme Apple, Microsoft, Amazon ou Google y sont nées, et le dollar est la monnaie la plus utilisée au monde. Le pays dispose aussi de la première armée du monde et d’universités très réputées.",
+            "Le **Canada**, riche en pétrole, en bois, en minerais et en eau, a un niveau de vie comparable, avec une population beaucoup moins nombreuse. Ces deux États font partie des pays développés à IDH très élevé. Mais cette richesse cache des inégalités : des quartiers très pauvres existent à Détroit ou à Baltimore, et des populations amérindiennes ou noires restent défavorisées."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "L’Amérique latine : émergence et inégalités",
+          "contenu": [
+            "En Amérique latine, plusieurs pays sont dits **émergents** : le **Brésil**, le **Mexique**, l’Argentine, le Chili, la Colombie. Le Brésil est la première économie d’Amérique latine et l’un des premiers producteurs mondiaux de café, de soja, de viande et de fer. Le Mexique fabrique des automobiles et des appareils électroniques vendus aux États-Unis. Le Chili est le premier producteur mondial de cuivre. Leur IDH est élevé ou assez élevé.",
+            "Les pays d’Amérique centrale et des Caraïbes sont souvent plus pauvres. **Haïti**, le plus pauvre pays de l’hémisphère occidental, a un PIB par habitant très faible, fortement touché par les séismes, la violence et l’instabilité politique. Le Honduras, le Nicaragua ou la Bolivie font aussi partie des pays à revenu faible ou moyen. L’économie de beaucoup de ces pays dépend de l’exportation de **matières premières** (pétrole, minerais, café, bananes) dont les prix varient, comme pour le Sénégal avec l’arachide ou le phosphate."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas pays riche et pays où tout le monde est riche. Un PIB par habitant élevé est une moyenne : il peut cacher de grandes inégalités. Quand on compare deux pays, on utilise au moins deux indicateurs (PIB par habitant et IDH). Enfin, ne dites pas « l’Amérique est riche » : l’Amérique est un continent très inégal, avec le Nord riche et le Sud plus contrasté.",
+          "tableau": {
+            "titre": "PIB par habitant (ordres de grandeur en dollars)",
+            "headers": [
+              "Pays",
+              "PIB par habitant",
+              "Niveau"
+            ],
+            "rows": [
+              [
+                "États-Unis",
+                "environ 75 000",
+                "Très élevé"
+              ],
+              [
+                "Canada",
+                "environ 55 000",
+                "Très élevé"
+              ],
+              [
+                "Chili",
+                "environ 17 000",
+                "Élevé"
+              ],
+              [
+                "Brésil",
+                "environ 9 000",
+                "Moyen supérieur"
+              ],
+              [
+                "Sénégal (comparaison)",
+                "environ 1 700",
+                "Faible"
+              ],
+              [
+                "Haïti",
+                "environ 1 700",
+                "Faible"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "4e-geo-15-disparites"
+      ]
+    },
+    {
+      "titre": "Inégalités sociales et urbaines",
+      "introduction": [
+        "Même dans les pays riches ou émergents, les inégalités sociales sont fortes. Elles se voient dans les villes."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Bidonvilles et quartiers fermés",
+          "contenu": [
+            "Plus de 80 % des Américains vivent en ville, mais tous n’ont pas un logement décent. Les grandes villes d’Amérique latine ont des **bidonvilles** : les **favelas** au Brésil (Rio, São Paulo), les *villas miserias* en Argentine, les *barriadas* au Pérou. Ils se construisent sur les pentes et les périphéries, souvent sans eau ni électricité régulières. À côté, des quartiers riches fermés, gardés par des vigiles, ressemblent à de petites villes séparées. Au Sénégal, des quartiers comme ceux de la banlieue de Dakar (Pikine, Guédiawaye) connaissent des problèmes proches d’habitat précaire.",
+            "Les inégalités concernent aussi la santé, l’éducation et le travail. Dans beaucoup de pays, une partie de la population travaille dans le **secteur informel** (petit commerce, services sans contrat), sans protection sociale. Les populations amérindiennes et noires ont en moyenne des revenus plus bas et un accès moins bon à l’école et aux soins."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Causes et conséquences",
+          "contenu": [
+            "Les inégalités s’expliquent par l’histoire (colonisation, esclavage, grandes propriétés), par la concentration des terres et des revenus entre quelques mains, par la dépendance à l’égard des matières premières et par l’exode rural qui gonfle les villes plus vite que les emplois. Leurs conséquences sont la violence urbaine, les trafics, la migration vers les États-Unis et l’instabilité politique. Des politiques sociales (allocations pour les familles pauvres au Brésil, programmes d’éducation) ont toutefois fait reculer la pauvreté dans plusieurs pays.",
+            "Pour le Sénégal, ces inégalités ont une résonance particulière : beaucoup de jeunes Sénégalais rêvent d’aller étudier ou travailler aux États-Unis, alors que des Mexicains et des Centraméricains traversent la frontière pour les mêmes raisons. La migration est donc un point commun entre les deux rives de l’Atlantique, et les sommes envoyées par les migrants à leurs familles, que l’on appelle **transferts de fonds**, représentent une part importante du revenu de pays comme le Honduras, Haïti ou le Salvador, comme celles de la diaspora sénégalaise en France ou en Italie."
+          ],
+          "methode": {
+            "titre": "Comparer deux pays avec des indicateurs",
+            "etapes": [
+              "Relever le PIB par habitant de chaque pays.",
+              "Relever l’IDH et le classer (très élevé, élevé, moyen, faible).",
+              "Comparer en utilisant des rapports (fois plus grand) et non seulement des différences.",
+              "Conclure en précisant les inégalités internes."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Mesurer et comparer",
+      "introduction": [
+        "Pour parler de disparités, on s’appuie sur des chiffres. Savoir les calculer est une compétence d’examen."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Un rapport de PIB par habitant",
+          "contenu": [
+            "Le PIB par habitant s’obtient en divisant le PIB d’un pays par sa population. Il permet de comparer des pays de tailles très différentes. Pour dire combien de fois un pays est plus riche qu’un autre, on divise les deux valeurs. Un habitant des États-Unis a en moyenne un revenu plus de quarante fois supérieur à celui d’un Sénégalais ou d’un Haïtien : cela traduit un écart de niveau de vie considérable, même si les prix ne sont pas les mêmes d’un pays à l’autre."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Comparer deux PIB par habitant",
+              "enonce": "Le PIB par habitant est d’environ 75 000 dollars aux États-Unis et 1 700 dollars au Sénégal. Combien de fois le premier est-il plus grand ?",
+              "etapes": [
+                "On divise : $\\dfrac{75\\,000}{1\\,700} \\approx 44$."
+              ],
+              "conclusion": "Le PIB par habitant des États-Unis est environ 44 fois celui du Sénégal."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Classer des pays",
+      "enonce": "Classez du plus riche au plus pauvre : Haïti, États-Unis, Brésil, Canada.",
+      "corrige_etapes": [
+        "États-Unis, puis Canada (pays à très haut revenu).",
+        "Ensuite le Brésil (pays émergent à revenu moyen supérieur).",
+        "Enfin Haïti (revenu faible)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Un rapport de PIB",
+      "enonce": "Le PIB par habitant est de 9 000 dollars au Brésil et de 1 800 dollars en Haïti. Combien de fois le Brésil est-il plus riche ?",
+      "corrige_etapes": [
+        "On divise : $\\dfrac{9\\,000}{1\\,800} = 5$.",
+        "Le Brésil a un PIB par habitant 5 fois supérieur à celui d’Haïti.",
+        "Ce rapport traduit un écart de développement, pas un niveau de vie individuel."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Définir une favela",
+      "enonce": "Qu’est-ce qu’une favela ? Citez deux de ses caractéristiques.",
+      "corrige_etapes": [
+        "Une favela est un bidonville des grandes villes du Brésil.",
+        "Elle est souvent construite sur des pentes ou en périphérie, avec un habitat précaire.",
+        "Ses habitants manquent d’eau, d’électricité régulière, de services publics et d’emplois stables."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Puissance des États-Unis",
+      "enonce": "Donnez trois signes de la puissance des États-Unis.",
+      "corrige_etapes": [
+        "Première économie mondiale, avec environ le quart de la richesse du monde.",
+        "Entreprises géantes (informatique, aéronautique) et monnaie dominante, le dollar.",
+        "Universités, recherche, armée et influence culturelle mondiales."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Causes des inégalités",
+      "enonce": "Expliquez deux causes des inégalités en Amérique latine.",
+      "corrige_etapes": [
+        "L’histoire : colonisation, esclavage et grandes propriétés ont concentré terres et richesses.",
+        "La dépendance aux matières premières, dont les prix fluctuent, et l’exode rural qui gonfle les villes plus vite que les emplois.",
+        "Il en résulte des bidonvilles et un secteur informel important."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Les disparités en Amérique",
+      "enonce": "Sujet : montrez que l’Amérique est un continent inégal. Utilisez des exemples de pays et des indicateurs.",
+      "corrige_etapes": [
+        "Le Nord est riche : les États-Unis, première puissance mondiale, ont un PIB par habitant d’environ 75 000 dollars.",
+        "L’Amérique latine compte des pays émergents (Brésil, Mexique, Chili) mais aussi des pays pauvres comme Haïti.",
+        "À l’intérieur des États, les inégalités sont fortes : favelas à côté de quartiers riches, secteur informel, populations noires et amérindiennes défavorisées.",
+        "Les causes sont historiques et économiques : colonisation, dépendance aux matières premières, exode rural.",
+        "Contrôle : trois niveaux de développement, chiffres, inégalités internes, causes."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est la première puissance économique mondiale ?",
+      "options": [
+        "Brésil",
+        "États-Unis",
+        "Canada",
+        "Mexique"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les États-Unis."
+    },
+    {
+      "question": "Que désigne le sigle IDH ?",
+      "options": [
+        "Indicateur de développement humain",
+        "Indice de densité humaine",
+        "Institut de démographie",
+        "Impôt direct"
+      ],
+      "correctIndex": 0,
+      "explanation": "Revenu, santé, éducation."
+    },
+    {
+      "question": "Quel est le plus pauvre pays de l’hémisphère occidental ?",
+      "options": [
+        "Haïti",
+        "Canada",
+        "Chili",
+        "États-Unis"
+      ],
+      "correctIndex": 0,
+      "explanation": "Haïti."
+    },
+    {
+      "question": "Quel pays produit le plus de cuivre au monde ?",
+      "options": [
+        "Chili",
+        "Brésil",
+        "Mexique",
+        "Argentine"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Chili."
+    },
+    {
+      "question": "Comment s’appellent les bidonvilles du Brésil ?",
+      "options": [
+        "Favelas",
+        "Barrios",
+        "Banlieues",
+        "Pampas"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les favelas."
+    },
+    {
+      "question": "Un pays émergent est un pays…",
+      "options": [
+        "En forte croissance économique",
+        "Sans habitants",
+        "Très pauvre et stagnant",
+        "Insulaire seulement"
+      ],
+      "correctIndex": 0,
+      "explanation": "En croissance rapide."
+    },
+    {
+      "question": "Que signifie « secteur informel » ?",
+      "options": [
+        "Activités sans contrat ni protection",
+        "Banque centrale",
+        "Industrie lourde",
+        "Agriculture irriguée"
+      ],
+      "correctIndex": 0,
+      "explanation": "Petit commerce et services non déclarés."
+    },
+    {
+      "question": "Comment calcule-t-on le PIB par habitant ?",
+      "options": [
+        "PIB ÷ population",
+        "PIB × population",
+        "Population ÷ PIB",
+        "PIB − population"
+      ],
+      "correctIndex": 0,
+      "explanation": "On divise."
+    },
+    {
+      "question": "Quel pays est la première économie d’Amérique latine ?",
+      "options": [
+        "Brésil",
+        "Haïti",
+        "Bolivie",
+        "Paraguay"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Brésil."
+    },
+    {
+      "question": "Une cause des inégalités en Amérique latine est…",
+      "options": [
+        "L’histoire coloniale et la concentration des terres",
+        "Le climat polaire",
+        "Le manque de mer",
+        "La neige"
+      ],
+      "correctIndex": 0,
+      "explanation": "Colonisation et inégale répartition."
+    },
+    {
+      "question": "Combien de fois le PIB par habitant américain dépasse-t-il celui du Sénégal ?",
+      "options": [
+        "Environ 2 fois",
+        "Environ 10 fois",
+        "Plus de 40 fois",
+        "Il est égal"
+      ],
+      "correctIndex": 2,
+      "explanation": "Plus de quarante fois."
+    }
+  ],
+  "fiche_memo": [
+    "États-Unis : première puissance mondiale, PIB par habitant très élevé.",
+    "Amérique latine : émergents (Brésil, Mexique, Chili) et pays pauvres (Haïti, Honduras).",
+    "Inégalités internes : favelas, quartiers fermés, secteur informel.",
+    "Causes : histoire coloniale, matières premières, exode rural.",
+    "PIB par habitant = PIB ÷ population ; IDH = revenu, santé, éducation.",
+    "Comparer avec des rapports : « fois plus grand »."
+  ],
+  "lexique": [
+    {
+      "terme": "PIB",
+      "definition": "Valeur des richesses produites par un pays en un an."
+    },
+    {
+      "terme": "PIB par habitant",
+      "definition": "PIB divisé par le nombre d’habitants."
+    },
+    {
+      "terme": "IDH",
+      "definition": "Indicateur combinant revenu, santé et éducation."
+    },
+    {
+      "terme": "Pays émergent",
+      "definition": "Pays en développement dont l’économie croît rapidement."
+    },
+    {
+      "terme": "Favela",
+      "definition": "Bidonville des villes brésiliennes."
+    },
+    {
+      "terme": "Secteur informel",
+      "definition": "Activités économiques non déclarées, sans protection sociale."
+    },
+    {
+      "terme": "Matières premières",
+      "definition": "Produits bruts exportés avant transformation."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Propriété",
+      "front": "Première puissance mondiale ?",
+      "back": "Les États-Unis."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que l’IDH ?",
+      "back": "Un indicateur de revenu, santé et éducation."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Plus pauvre pays américain ?",
+      "back": "Haïti."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’une favela ?",
+      "back": "Un bidonville brésilien."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Causes des inégalités ?",
+      "back": "Colonisation, matières premières, exode rural."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment comparer deux pays ?",
+      "back": "PIB par habitant, IDH, rapport, inégalités internes."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 4 : L’Amérique",
+  "resume_court": "Mesurer et expliquer les inégalités de richesse entre et à l’intérieur des États américains : puissance des États-Unis, Amérique latine émergente, pays pauvres, bidonvilles.",
+  "schemas": [
+    {
+      "id": "4e-geo-15-disparites",
+      "titre": "Disparités économiques et sociales en Amérique",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 310\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des disparités en Amérique : Nord riche (États-Unis, Canada), Amérique latine en développement, pays les plus pauvres (Haïti), avec inégalités internes\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"310\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Des Amériques inégales</text>\n  <rect x=\"20\" y=\"40\" width=\"210\" height=\"130\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"125\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Amérique du Nord</text><text x=\"125\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">États-Unis, Canada</text><text x=\"125\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">PIB par habitant très élevé</text><text x=\"125\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Première puissance mondiale</text><text x=\"125\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">IDH très élevé</text>\n  <rect x=\"255\" y=\"40\" width=\"210\" height=\"130\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Amérique latine émergente</text><text x=\"360\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Brésil, Mexique, Chili</text><text x=\"360\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Industries, services, agriculture</text><text x=\"360\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Fortes inégalités internes</text><text x=\"360\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">IDH élevé</text>\n  <rect x=\"490\" y=\"40\" width=\"210\" height=\"130\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"595\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Pays pauvres</text><text x=\"595\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Haïti, Honduras, Bolivie</text><text x=\"595\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Faible revenu, instabilité</text><text x=\"595\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Dépendance de l’aide</text><text x=\"595\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">IDH moyen ou faible</text>\n  <rect x=\"20\" y=\"190\" width=\"680\" height=\"80\" rx=\"10\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Inégalités à l’intérieur d’un même pays</text><text x=\"360\" y=\"234\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Quartiers riches fermés et favelas à São Paulo ou Rio</text><text x=\"360\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Villes riches et campagnes pauvres ; Blancs plus riches que Noirs et Amérindiens</text>\n  <text x=\"360\" y=\"296\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">IDH = indicateur de développement humain (revenu, santé, éducation)</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Amérique du Nord : pays développés, première puissance mondiale."
+        },
+        {
+          "num": 2,
+          "label": "Amérique latine : pays émergents avec de fortes inégalités."
+        },
+        {
+          "num": 3,
+          "label": "Pays pauvres comme Haïti et inégalités internes dans tous les États."
+        }
+      ]
+    }
+  ]
+}

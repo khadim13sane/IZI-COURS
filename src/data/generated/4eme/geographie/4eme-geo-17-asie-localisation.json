@@ -1,0 +1,492 @@
+{
+  "id": "4eme-geo-17-asie-localisation",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 17,
+  "titre_chapitre": "L’Asie : localisation et carte",
+  "duree_heures": 1,
+  "objectifs_pedagogiques": [
+    "Donner la superficie et la population de l’Asie.",
+    "Situer ses limites et ses mers.",
+    "Distinguer les grandes régions.",
+    "Citer des États et capitales."
+  ],
+  "prerequis": [
+    "Localisation de l’Europe (chapitre 8).",
+    "Notion d’Eurasie.",
+    "Lire une carte et son échelle."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel est le plus grand continent du monde ?",
+      "options": [
+        "L’Afrique",
+        "L’Asie",
+        "L’Amérique",
+        "L’Europe"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’Asie."
+    },
+    {
+      "question": "Quelle est la capitale de la Chine ?",
+      "options": [
+        "Tokyo",
+        "Pékin",
+        "New Delhi",
+        "Séoul"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pékin."
+    },
+    {
+      "question": "Quel océan baigne l’Asie au Sud ?",
+      "options": [
+        "Atlantique",
+        "Indien",
+        "Arctique",
+        "Antarctique"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’océan Indien."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Le plus vaste et le plus peuplé des continents",
+      "introduction": [
+        "L’Asie est à la fois le plus grand continent par la superficie et le plus peuplé : elle abrite environ six personnes sur dix dans le monde. Elle est aussi très proche du Sénégal par les échanges, la religion et le commerce, même si plusieurs milliers de kilomètres nous en séparent."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Dimensions et position",
+          "contenu": [
+            "L’Asie couvre environ **44 millions de km²**, soit près de 30 % des terres émergées et près d’une fois et demie l’Afrique. Elle compte plus de **4,7 milliards d’habitants**, soit près de 60 % de la population mondiale. Les deux États les plus peuplés du monde, l’**Inde** et la **Chine**, dépassent chacun 1,4 milliard d’habitants. Son étendue Nord-Sud est immense : du cercle polaire arctique, en Sibérie, jusqu’à l’équateur en Indonésie, elle couvre presque toutes les latitudes.",
+            "Les conséquences de cette taille sont nombreuses. L’Asie contient les plus hauts reliefs du monde (l’Himalaya et l’Everest, 8 849 m), les plus grandes plaines alluviales, les déserts les plus étendus, et des climats qui vont de la toundra gelée de Sibérie à la forêt équatoriale de Bornéo. Elle compte aussi la plupart des plus grandes villes du monde : Tokyo, Delhi, Shanghai, Dacca. C’est donc un continent de contrastes, qu’il faut étudier région par région.",
+            "Elle se situe presque entièrement dans l’**hémisphère Nord** et l’**hémisphère Est**. Le décalage horaire avec Dakar est important : quand il est midi à Dakar, il est environ 20 h à Pékin, 21 h à Tokyo et 16 h à Dubaï, le pays le plus proche pour les voyageurs sénégalais vers le Golfe."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Limites, mers et océans",
+          "contenu": [
+            "L’Asie est bordée au Nord par l’**océan Arctique**, à l’Est par l’**océan Pacifique** et ses mers bordières (mer du Japon, mer de Chine), au Sud par l’**océan Indien** (golfe du Bengale, mer d’Arabie). À l’Ouest, sa limite avec l’Europe est conventionnelle : les monts **Oural**, le fleuve Oural, la mer Caspienne et le **Caucase**. Elle est séparée de l’Afrique par la **mer Rouge** et reliée à elle par l’isthme de **Suez**, que traverse le **canal de Suez** (1869), qui relie la Méditerranée à la mer Rouge et raccourcit la route maritime entre l’Europe et l’Asie.",
+            "On trouve de grandes péninsules (Arabie, Inde, Indochine, Corée) et de nombreuses îles : le **Japon**, les **Philippines**, l’**Indonésie** (plus de 17 000 îles), Sri Lanka. Entre l’Asie et l’Océanie, l’archipel indonésien forme un véritable pont d’îles."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas l’Asie (continent) avec la Chine (un État) et ne dites pas « les Asiatiques » comme s’ils formaient un seul peuple : l’Asie compte une cinquantaine d’États, des centaines de langues et de religions. De même, le Moyen-Orient (Asie occidentale) fait partie de l’Asie. Enfin, la Russie est transcontinentale : sa partie européenne est à l’Ouest, mais la majeure partie du territoire, la Sibérie, est en Asie."
+        }
+      ],
+      "schema_ids": [
+        "4e-geo-17-regions"
+      ]
+    },
+    {
+      "titre": "Des régions et des États nombreux",
+      "introduction": [
+        "L’Asie est si vaste qu’on la divise en grandes régions, qui ont chacune leur identité."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Six grandes régions",
+          "contenu": [
+            "On distingue l’**Asie du Nord** (Sibérie russe), l’**Asie centrale** (Kazakhstan, Ouzbékistan), l’**Asie de l’Est** (Chine, Japon, Corées, Mongolie), l’**Asie du Sud-Est** (Vietnam, Thaïlande, Indonésie, Philippines), l’**Asie du Sud** (Inde, Pakistan, Bangladesh, Népal) et l’**Asie occidentale** ou Moyen-Orient (Arabie saoudite, Iran, Turquie, Irak, Israël). Chaque région a ses caractères : l’Asie de l’Est est riche et industrielle, l’Asie du Sud est très peuplée, l’Asie occidentale produit du pétrole, l’Asie du Nord est froide et peu peuplée.",
+            "Quelques États illustrent cette diversité : la **Chine** (capitale Pékin), le **Japon** (Tokyo), l’**Inde** (New Delhi), l’**Indonésie** (Jakarta), l’**Arabie saoudite** (Riyad), où se situent les villes saintes de La Mecque et de Médine, que visitent chaque année des milliers de pèlerins sénégalais lors du hadj."
+          ],
+          "tableau": {
+            "titre": "Quelques États et capitales d’Asie",
+            "headers": [
+              "Région",
+              "État",
+              "Capitale"
+            ],
+            "rows": [
+              [
+                "Est",
+                "Chine",
+                "Pékin"
+              ],
+              [
+                "Est",
+                "Japon",
+                "Tokyo"
+              ],
+              [
+                "Sud",
+                "Inde",
+                "New Delhi"
+              ],
+              [
+                "Sud-Est",
+                "Indonésie",
+                "Jakarta"
+              ],
+              [
+                "Occidentale",
+                "Arabie saoudite",
+                "Riyad"
+              ],
+              [
+                "Occidentale",
+                "Turquie",
+                "Ankara"
+              ],
+              [
+                "Centrale",
+                "Kazakhstan",
+                "Astana"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Méthode : situer un État asiatique",
+          "contenu": [
+            "Pour situer un pays d’Asie, on suit la même démarche que pour les autres continents : région, capitale, voisins, mers ou océans, puis une caractéristique (pays insulaire, enclavé, péninsule). Par exemple, le Japon est un archipel d’Asie de l’Est, entouré par l’océan Pacifique et la mer du Japon ; la Mongolie, elle, est enclavée entre la Russie et la Chine.",
+            "Un exemple complet : l’Inde est un État d’Asie du Sud, de capitale New Delhi, qui forme une grande péninsule baignée par la mer d’Arabie à l’Ouest et le golfe du Bengale à l’Est, et qui a pour voisins le Pakistan, la Chine, le Népal et le Bangladesh. Dakar se trouve à environ 10 000 km de New Delhi à vol d’oiseau. Cette démarche en quatre temps permet de décrire en quelques lignes n’importe quel État du continent, et c’est exactement ce que l’on attend dans un sujet d’examen."
+          ],
+          "methode": {
+            "titre": "Situer un État d’Asie",
+            "etapes": [
+              "Nommer la région et la capitale.",
+              "Citer les voisins et les mers ou océans.",
+              "Préciser s’il est insulaire, péninsulaire ou enclavé.",
+              "Si on le demande, donner une distance par rapport à Dakar."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "L’Asie et le Sénégal",
+      "introduction": [
+        "Les liens entre le Sénégal et l’Asie se sont intensifiés depuis le milieu du XXe siècle et touchent le commerce, la religion et la coopération."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Commerce, religion et coopération",
+          "contenu": [
+            "Le Sénégal importe chaque année d’importantes quantités de **riz** d’Asie (Inde, Thaïlande, Pakistan), qui est la base du thieboudienne, et de nombreux produits manufacturés (motos, téléphones, textiles, matériel électronique) fabriqués en Chine. La Chine a financé ou construit des équipements à Dakar, comme le Grand Théâtre national et le Musée des civilisations noires. De son côté, l’Inde et les pays du Golfe sont des partenaires pour l’énergie et le commerce. Les pèlerins sénégalais se rendent à La Mecque, en Arabie saoudite, et des liens religieux anciens unissent aussi les confréries du Sénégal à l’Orient."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer un décalage horaire",
+              "enonce": "À Dakar, il est 8 h. Quelle heure est-il à Pékin (8 heures d’avance par rapport à Dakar) ?",
+              "etapes": [
+                "L’Asie de l’Est est à l’Est de Dakar : on ajoute les heures.",
+                "$8 + 8 = 16$ : il est 16 h à Pékin."
+              ],
+              "conclusion": "Quand il est 8 h à Dakar, il est 16 h à Pékin."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Les limites de l’Asie",
+      "enonce": "Citez les océans qui bordent l’Asie et la limite avec l’Europe.",
+      "corrige_etapes": [
+        "Au Nord : océan Arctique ; à l’Est : Pacifique ; au Sud : océan Indien.",
+        "Avec l’Europe : monts Oural, Caspienne et Caucase (limite conventionnelle).",
+        "Avec l’Afrique : mer Rouge et canal de Suez."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "États et capitales",
+      "enonce": "Associez : Pékin, Tokyo, New Delhi, Riyad, Jakarta.",
+      "corrige_etapes": [
+        "Pékin : Chine ; Tokyo : Japon ; New Delhi : Inde.",
+        "Riyad : Arabie saoudite ; Jakarta : Indonésie.",
+        "Les trois premiers sont en Asie de l’Est ou du Sud, les deux autres en Asie occidentale et du Sud-Est."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Décalage horaire",
+      "enonce": "À Dakar, il est 6 h. Quelle heure est-il à Tokyo, qui a 9 heures d’avance ?",
+      "corrige_etapes": [
+        "Tokyo est à l’Est de Dakar, donc le soleil s’y lève plus tôt : on ajoute 9 heures.",
+        "$6 + 9 = 15$ : il est 15 h à Tokyo.",
+        "Le décalage dépend de la longitude : la Terre tourne d’Ouest en Est, et chaque tranche de 15° de longitude correspond à une heure d’écart."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Un continent immense",
+      "enonce": "Pourquoi dit-on que l’Asie est un continent de superlatifs ? Donnez trois chiffres.",
+      "corrige_etapes": [
+        "Elle est la plus grande avec environ 44 millions de km².",
+        "Elle est la plus peuplée, avec plus de 4,7 milliards d’habitants, soit près de 60 % de l’humanité.",
+        "Elle abrite les deux États les plus peuplés (Inde et Chine, plus de 1,4 milliard chacun)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Le canal de Suez",
+      "enonce": "Pourquoi le canal de Suez est-il important ?",
+      "corrige_etapes": [
+        "Il relie la Méditerranée à la mer Rouge, donc l’Europe à l’Asie.",
+        "Il évite aux navires de contourner l’Afrique par le cap de Bonne-Espérance.",
+        "Il raccourcit beaucoup les routes entre l’Europe, l’Afrique du Nord et l’Asie."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Présenter l’Asie",
+      "enonce": "Sujet : présentez l’Asie : dimensions, limites, régions et liens avec le Sénégal.",
+      "corrige_etapes": [
+        "L’Asie couvre environ 44 millions de km² et compte plus de 4,7 milliards d’habitants.",
+        "Elle est bordée par l’Arctique, le Pacifique et l’Indien, avec une limite conventionnelle avec l’Europe.",
+        "On y distingue six régions : Nord, Centrale, Est, Sud-Est, Sud et Occidentale.",
+        "Le Sénégal lui est lié par le riz importé, les produits chinois, le pèlerinage à La Mecque et des coopérations comme le Grand Théâtre.",
+        "Contrôle : chiffres, limites, régions, un lien avec le Sénégal."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est la superficie de l’Asie ?",
+      "options": [
+        "Environ 10 millions de km²",
+        "Environ 44 millions de km²",
+        "Environ 100 millions de km²",
+        "Environ 3 millions de km²"
+      ],
+      "correctIndex": 1,
+      "explanation": "Environ 44 millions de km²."
+    },
+    {
+      "question": "Quel pourcentage de la population mondiale vit en Asie ?",
+      "options": [
+        "10 %",
+        "Environ 30 %",
+        "Près de 60 %",
+        "90 %"
+      ],
+      "correctIndex": 2,
+      "explanation": "Près de 60 %."
+    },
+    {
+      "question": "Quel canal relie la Méditerranée à la mer Rouge ?",
+      "options": [
+        "Panama",
+        "Suez",
+        "Kiel",
+        "Corinthe"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le canal de Suez."
+    },
+    {
+      "question": "Quelle est la capitale du Japon ?",
+      "options": [
+        "Tokyo",
+        "Pékin",
+        "Séoul",
+        "Manille"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tokyo."
+    },
+    {
+      "question": "Quelle est la capitale de l’Inde ?",
+      "options": [
+        "Mumbai",
+        "New Delhi",
+        "Karachi",
+        "Dacca"
+      ],
+      "correctIndex": 1,
+      "explanation": "New Delhi."
+    },
+    {
+      "question": "Quel océan est au Sud de l’Asie ?",
+      "options": [
+        "Indien",
+        "Atlantique",
+        "Arctique",
+        "Austral"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’océan Indien."
+    },
+    {
+      "question": "Combien de régions distingue-t-on ici ?",
+      "options": [
+        "2",
+        "6",
+        "12",
+        "20"
+      ],
+      "correctIndex": 1,
+      "explanation": "Six grandes régions."
+    },
+    {
+      "question": "Quel archipel compte plus de 17 000 îles ?",
+      "options": [
+        "L’Indonésie",
+        "Le Japon",
+        "Sri Lanka",
+        "La Corée"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’Indonésie."
+    },
+    {
+      "question": "Où se trouve La Mecque ?",
+      "options": [
+        "Arabie saoudite",
+        "Inde",
+        "Japon",
+        "Chine"
+      ],
+      "correctIndex": 0,
+      "explanation": "En Arabie saoudite."
+    },
+    {
+      "question": "D’où viennent beaucoup de riz importés au Sénégal ?",
+      "options": [
+        "D’Asie",
+        "D’Europe polaire",
+        "D’Australie seulement",
+        "Du Sahara"
+      ],
+      "correctIndex": 0,
+      "explanation": "Inde, Thaïlande, Pakistan."
+    },
+    {
+      "question": "Quelle limite sépare l’Asie de l’Europe ?",
+      "options": [
+        "Oural et Caucase",
+        "Atlas",
+        "Pyrénées",
+        "Andes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Oural, Caspienne, Caucase."
+    }
+  ],
+  "fiche_memo": [
+    "Asie : environ 44 millions de km², plus de 4,7 milliards d’habitants, près de 60 % de l’humanité.",
+    "Limites : Arctique, Pacifique, Indien ; Oural et Caucase avec l’Europe ; Suez avec l’Afrique.",
+    "Six régions : Nord, Centrale, Est, Sud-Est, Sud, Occidentale.",
+    "Chine et Inde : plus de 1,4 milliard d’habitants chacune.",
+    "Archipels : Japon, Philippines, Indonésie.",
+    "Liens avec le Sénégal : riz, produits chinois, pèlerinage à La Mecque."
+  ],
+  "lexique": [
+    {
+      "terme": "Archipel",
+      "definition": "Ensemble d’îles proches les unes des autres."
+    },
+    {
+      "terme": "Péninsule",
+      "definition": "Terre entourée d’eau sur trois côtés."
+    },
+    {
+      "terme": "Moyen-Orient",
+      "definition": "Région d’Asie occidentale autour du Golfe et de la Méditerranée orientale."
+    },
+    {
+      "terme": "Isthme",
+      "definition": "Bande de terre étroite entre deux mers."
+    },
+    {
+      "terme": "Transcontinental",
+      "definition": "État situé sur deux continents."
+    },
+    {
+      "terme": "Mousson",
+      "definition": "Vent saisonnier apportant de fortes pluies en Asie."
+    },
+    {
+      "terme": "Pèlerinage",
+      "definition": "Voyage religieux vers un lieu saint."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Propriété",
+      "front": "Superficie de l’Asie ?",
+      "back": "Environ 44 millions de km²."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Part de la population mondiale ?",
+      "back": "Près de 60 %."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Limite avec l’Europe ?",
+      "back": "Oural, Caspienne et Caucase."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un archipel ?",
+      "back": "Un ensemble d’îles proches."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Combien de régions ?",
+      "back": "Six grandes régions."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment situer un État asiatique ?",
+      "back": "Région, capitale, voisins, mers, caractère."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 5 : L’Asie",
+  "resume_court": "Situer l’Asie : dimensions, limites, océans et mers, grandes régions, principaux États et capitales, liens avec le Sénégal.",
+  "schemas": [
+    {
+      "id": "4e-geo-17-regions",
+      "titre": "Limites et grandes régions de l’Asie",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de l’Asie : limites (océan Arctique, Pacifique, Indien, Oural, Suez) et six grandes régions : Nord, Centrale, Est, Sud-Est, Sud, Ouest\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">L’Asie : le plus grand continent</text>\n  <rect x=\"150\" y=\"30\" width=\"420\" height=\"34\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"52\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Océan Arctique</text>\n  <rect x=\"20\" y=\"76\" width=\"110\" height=\"200\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"75\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Limite Ouest :</text><text x=\"75\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">monts Oural,</text><text x=\"75\" y=\"162\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Caucase,</text><text x=\"75\" y=\"178\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">mer Rouge,</text><text x=\"75\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">canal de Suez</text>\n  <rect x=\"590\" y=\"76\" width=\"110\" height=\"200\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"645\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Océan</text><text x=\"645\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Pacifique</text>\n  <rect x=\"150\" y=\"76\" width=\"420\" height=\"200\" rx=\"10\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <rect x=\"164\" y=\"88\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"227\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Asie du Nord</text><text x=\"227\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Sibérie russe</text>\n  <rect x=\"297\" y=\"88\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Asie centrale</text><text x=\"360\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Kazakhstan…</text>\n  <rect x=\"430\" y=\"88\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"493\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Asie de l’Est</text><text x=\"493\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Chine, Japon</text>\n  <rect x=\"164\" y=\"152\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"227\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Asie occidentale</text><text x=\"227\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Moyen-Orient</text>\n  <rect x=\"297\" y=\"152\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Asie du Sud</text><text x=\"360\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Inde, Pakistan</text>\n  <rect x=\"430\" y=\"152\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"493\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Asie du Sud-Est</text><text x=\"493\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Vietnam, Indonésie</text>\n  <text x=\"360\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Océan Indien au Sud</text><text x=\"360\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Environ 44 millions de km² - plus de 4,7 milliards d’habitants</text>\n  <text x=\"360\" y=\"300\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Latitudes de 80° Nord à 10° Sud environ : tous les climats</text><text x=\"360\" y=\"320\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Dakar - Dubaï : plus de 6 000 km</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "L’Asie est bordée par trois océans : Arctique, Pacifique, Indien."
+        },
+        {
+          "num": 2,
+          "label": "Sa limite avec l’Europe est conventionnelle (Oural, Caucase) ; elle touche l’Afrique à Suez."
+        },
+        {
+          "num": 3,
+          "label": "Six grandes régions : Nord, Centrale, Est, Sud-Est, Sud, Occidentale."
+        }
+      ]
+    }
+  ]
+}

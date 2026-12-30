@@ -1,0 +1,473 @@
+{
+  "id": "4eme-geo-22-oceanie-disparites-integration",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 22,
+  "titre_chapitre": "Disparités économiques et sociales et intégration de l’Océanie",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Comparer Australie, Nouvelle-Zélande et îles du Pacifique.",
+    "Décrire les activités économiques.",
+    "Expliquer les menaces climatiques pour les atolls.",
+    "Citer les organisations régionales et leurs limites."
+  ],
+  "prerequis": [
+    "Localisation de l’Océanie (chapitre 21).",
+    "PIB et IDH (chapitres 15 et 20).",
+    "Intégration régionale (chapitres 11, 16 et 20)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Que mesure le PIB par habitant ?",
+      "options": [
+        "La richesse moyenne par personne",
+        "La superficie",
+        "Le climat",
+        "L’altitude"
+      ],
+      "correctIndex": 0,
+      "explanation": "PIB divisé par la population."
+    },
+    {
+      "question": "Quelle menace pèse sur les atolls ?",
+      "options": [
+        "La montée des eaux",
+        "Le gel",
+        "La neige",
+        "Les avalanches"
+      ],
+      "correctIndex": 0,
+      "explanation": "La montée du niveau de la mer."
+    },
+    {
+      "question": "Quelle ville sénégalaise subit l’érosion côtière ?",
+      "options": [
+        "Saint-Louis",
+        "Tambacounda",
+        "Kédougou",
+        "Kolda"
+      ],
+      "correctIndex": 0,
+      "explanation": "Saint-Louis, sur la Langue de Barbarie."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Deux Océanies économiques",
+      "introduction": [
+        "L’Océanie réunit deux mondes très différents : deux États riches, l’Australie et la Nouvelle-Zélande, et une multitude de petits États insulaires aux ressources limitées."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "L’Australie et la Nouvelle-Zélande",
+          "contenu": [
+            "L’**Australie** est une économie développée, avec un PIB par habitant supérieur à 60 000 dollars, bien plus de trente fois celui du Sénégal. Elle est l’un des premiers exportateurs mondiaux de **minerai de fer**, de **charbon**, de **gaz**, d’**or** et de **bauxite**, extraits de grandes mines à ciel ouvert dans l’Ouest. Elle élève des moutons et des bovins sur d’immenses fermes, et produit du **blé** et de la **laine**. Les services (tourisme, éducation, finance) représentent aujourd’hui l’essentiel de l’économie. Son principal client est la **Chine**.",
+            "La **Nouvelle-Zélande** vit surtout de l’élevage (lait, viande d’agneau, laine), de l’agriculture et du tourisme (paysages, randonnée, cinéma). Les deux pays ont un IDH très élevé, une espérance de vie supérieure à 80 ans et plus de 85 % d’urbains. Leurs habitants sont concentrés sur les côtes, surtout dans le Sud-Est australien (Sydney, Melbourne), alors que le centre est désert."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les îles du Pacifique",
+          "contenu": [
+            "Les autres États sont petits, isolés, sans grande ressource. Leur économie repose sur la **pêche** (thon), l’**agriculture** (coprah, taro, cacao), le **tourisme** (Fidji, Polynésie française) et l’**aide extérieure**, ainsi que les **transferts** des émigrés. La **Papouasie-Nouvelle-Guinée**, grande et riche en minerais (or, cuivre) et en gaz, reste pourtant très pauvre : la population est dispersée, les infrastructures sont insuffisantes et les inégalités fortes. Des îles minuscules comme **Nauru**, jadis riche grâce au phosphate, ont vu leurs ressources s’épuiser. La situation rappelle celle du Sénégal, dont le phosphate de Taïba nourrit aussi l’économie, avec les mêmes risques d’épuisement."
+          ],
+          "attention": "Méthode et pièges fréquents : ne résumez pas l’Océanie à l’Australie. La grande majorité des États de la région sont des îles pauvres, dont l’économie dépend de l’aide. Évitez aussi de confondre PIB total (élevé en Australie) et PIB par habitant. Enfin, quand on parle de changement climatique, précisez que ce sont les plus petits États, qui émettent le moins de gaz à effet de serre, qui sont les plus menacés.",
+          "tableau": {
+            "titre": "Deux groupes d’États d’Océanie",
+            "headers": [
+              "Groupe",
+              "Exemples",
+              "Ressources",
+              "Niveau de développement"
+            ],
+            "rows": [
+              [
+                "États riches",
+                "Australie, Nouvelle-Zélande",
+                "Mines, élevage, services",
+                "IDH très élevé"
+              ],
+              [
+                "Îles moyennes",
+                "Fidji, Polynésie française",
+                "Tourisme, pêche",
+                "IDH moyen à élevé"
+              ],
+              [
+                "Îles pauvres",
+                "Papouasie-N.-Guinée, Salomon, Kiribati",
+                "Agriculture, pêche, aide",
+                "IDH moyen à faible"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "4e-geo-22-disparites"
+      ]
+    },
+    {
+      "titre": "Inégalités et menaces",
+      "introduction": [
+        "Même dans les pays riches, les inégalités sociales demeurent. Et l’environnement fait peser sur les îles des risques particuliers."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Inégalités sociales",
+          "contenu": [
+            "En Australie, les **Aborigènes**, qui forment environ 3 % de la population, ont une espérance de vie bien plus basse que le reste du pays, un accès plus difficile à l’école et aux soins, et des revenus plus faibles. En Nouvelle-Zélande, les **Maoris** (environ 17 % de la population) connaissent des écarts comparables, mais leur culture est mieux reconnue. Dans les îles, les inégalités se lisent entre la capitale, où se concentrent les services, et les îles éloignées, qui en manquent.",
+            "Pour tous ces États, la question de l’éducation et de la santé est difficile à résoudre à cause de l’éloignement : un élève de Kiribati doit parfois prendre un bateau ou un avion pour rejoindre le collège, et les médecins sont rares dans les petites îles. Comme au Sénégal, où l’on cherche à rapprocher les services publics des villages éloignés du Sine-Saloum ou du Sénégal oriental, les États d’Océanie misent sur la téléphonie, l’enseignement à distance et la santé mobile pour réduire ces écarts."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Les menaces climatiques",
+          "contenu": [
+            "La plupart des atolls culminent à 2 ou 3 mètres au-dessus de la mer. La **montée du niveau des océans**, liée au réchauffement climatique, menace de submerger **Tuvalu**, **Kiribati** ou les îles Marshall, et salit déjà les nappes d’eau douce. Des habitants doivent quitter leurs îles : on parle de « réfugiés climatiques ». Les **cyclones**, plus violents, détruisent les maisons, les cultures et les routes. En Australie, les **sécheresses** et les **feux de brousse** (comme ceux de 2019-2020) détruisent forêts et fermes, et le **blanchissement du corail** menace la **Grande Barrière de corail**, qui s’étend sur environ 2 300 km et abrite une immense biodiversité. Le Sénégal connaît des problèmes voisins : l’érosion côtière menace Saint-Louis, Rufisque et la Petite-Côte."
+          ],
+          "methode": {
+            "titre": "Étudier une menace environnementale",
+            "etapes": [
+              "Identifier la menace (montée des eaux, cyclone, sécheresse).",
+              "Dire quelles régions ou quels États sont touchés.",
+              "Décrire les conséquences pour la population et l’économie.",
+              "Citer des solutions (aide, protection, énergies propres, déplacement)."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Des organisations régionales",
+      "introduction": [
+        "Pour faire entendre leur voix et se développer, les États d’Océanie se sont réunis dans plusieurs organisations."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Coopération et limites",
+          "contenu": [
+            "Le **Forum des îles du Pacifique**, créé en **1971**, réunit les États insulaires, l’Australie et la Nouvelle-Zélande pour discuter de la pêche, du climat et du développement. La **Communauté du Pacifique**, plus ancienne (1947), aide les îles dans la santé et l’agriculture. L’**ANZUS** (1951) associe l’Australie, la Nouvelle-Zélande et les États-Unis pour la sécurité, et l’accord commercial entre l’Australie et la Nouvelle-Zélande (1983) supprime presque tous les droits de douane. Ces deux grands États participent aussi à l’**APEC** et restent liés au **Commonwealth**.",
+            "Malgré ces liens, l’intégration est limitée : les États sont très éloignés, très inégaux en taille et en richesse, et l’Australie domine économiquement la région, au point que les petites îles craignent d’être marginalisées. La Chine, les États-Unis et la France y ont des intérêts, ce qui crée des rivalités. Il n’existe pas de monnaie commune, ni de véritable union. Comme le Sénégal dans la CEDEAO, les petits États y cherchent à peser ensemble dans les négociations internationales sur le climat."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer un rapport de richesse",
+              "enonce": "Le PIB par habitant est d’environ 65 000 dollars en Australie et 1 700 dollars au Sénégal. Combien de fois le premier est-il supérieur ?",
+              "etapes": [
+                "On divise : $\\dfrac{65\\,000}{1\\,700} \\approx 38$."
+              ],
+              "conclusion": "Le PIB par habitant de l’Australie est environ 38 fois celui du Sénégal."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Deux groupes d’États",
+      "enonce": "Classez : Australie, Kiribati, Nouvelle-Zélande, Papouasie-Nouvelle-Guinée, Fidji. Justifiez.",
+      "corrige_etapes": [
+        "États riches à IDH très élevé : Australie et Nouvelle-Zélande (mines, élevage, services).",
+        "États insulaires plus fragiles : Kiribati, Papouasie-Nouvelle-Guinée, Fidji (pêche, agriculture, tourisme, aide).",
+        "Fidji est plus avancée grâce au tourisme, mais reste loin des deux grands États."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Les richesses de l’Australie",
+      "enonce": "Citez quatre richesses de l’Australie et son premier client.",
+      "corrige_etapes": [
+        "Minerai de fer, charbon, gaz, or et bauxite pour les mines.",
+        "Élevage de moutons et de bovins, blé et laine pour l’agriculture.",
+        "Son premier client est la Chine, grande acheteuse de minerai de fer."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Comparer deux PIB",
+      "enonce": "Le PIB par habitant est de 65 000 dollars en Australie et 2 000 dollars en Papouasie-Nouvelle-Guinée. Combien de fois le premier est-il plus grand ?",
+      "corrige_etapes": [
+        "On divise : $\\dfrac{65\\,000}{2\\,000} = 32{,}5$.",
+        "L’Australie a un PIB par habitant environ 32 fois supérieur.",
+        "Cet écart illustre la coupure entre les deux Océanies."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Atolls menacés",
+      "enonce": "Pourquoi Tuvalu et Kiribati sont-ils menacés par le réchauffement climatique ?",
+      "corrige_etapes": [
+        "Leurs atolls sont très bas : ils ne dépassent pas 2 à 3 mètres au-dessus de la mer.",
+        "La montée du niveau des océans les submerge peu à peu et rend l’eau douce salée.",
+        "Leurs habitants pourraient devenir des réfugiés climatiques ; ces États émettent pourtant très peu de gaz à effet de serre."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Inégalités en Australie",
+      "enonce": "Citez deux inégalités touchant les Aborigènes d’Australie.",
+      "corrige_etapes": [
+        "Une espérance de vie plus basse que celle du reste de la population.",
+        "Un accès plus difficile à l’école et aux soins, et des revenus plus faibles.",
+        "Ces inégalités viennent de la colonisation et de la perte de leurs terres."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Les contrastes de l’Océanie",
+      "enonce": "Sujet : montrez que l’Océanie est un continent de contrastes et que son intégration reste limitée.",
+      "corrige_etapes": [
+        "L’Australie et la Nouvelle-Zélande ont un IDH très élevé, vivent de mines, d’élevage et de services, et sont très urbanisées.",
+        "Les petites îles du Pacifique sont pauvres et isolées, et dépendent de la pêche, du tourisme et de l’aide.",
+        "Les atolls sont menacés par la montée des eaux ; les peuples premiers (Aborigènes, Maoris) restent défavorisés.",
+        "Des organisations existent (Forum des îles, Communauté du Pacifique, ANZUS), mais l’éloignement et les inégalités freinent l’intégration.",
+        "Contrôle : deux Océanies, chiffres, menaces, organisations, limites."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel est le premier client de l’Australie ?",
+      "options": [
+        "La Chine",
+        "Le Sénégal",
+        "L’Islande",
+        "Le Chili"
+      ],
+      "correctIndex": 0,
+      "explanation": "La Chine."
+    },
+    {
+      "question": "Que menace la montée des eaux ?",
+      "options": [
+        "Les atolls",
+        "Les Alpes",
+        "Le Sahara",
+        "Les Andes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les îles basses comme Tuvalu."
+    },
+    {
+      "question": "En quelle année est créé le Forum des îles du Pacifique ?",
+      "options": [
+        "1971",
+        "1957",
+        "2002",
+        "1492"
+      ],
+      "correctIndex": 0,
+      "explanation": "1971."
+    },
+    {
+      "question": "Quel pays a un IDH très élevé ?",
+      "options": [
+        "Australie",
+        "Kiribati",
+        "Papouasie-Nouvelle-Guinée",
+        "Salomon"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’Australie."
+    },
+    {
+      "question": "Quel peuple premier vit en Nouvelle-Zélande ?",
+      "options": [
+        "Les Maoris",
+        "Les Aborigènes",
+        "Les Incas",
+        "Les Sioux"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les Maoris."
+    },
+    {
+      "question": "Quelle est la longueur de la Grande Barrière de corail ?",
+      "options": [
+        "Environ 2 300 km",
+        "Environ 23 km",
+        "Environ 230 km",
+        "Environ 23 000 km"
+      ],
+      "correctIndex": 0,
+      "explanation": "Environ 2 300 km."
+    },
+    {
+      "question": "Quelle ressource a fait la richesse passée de Nauru ?",
+      "options": [
+        "Le phosphate",
+        "Le pétrole",
+        "Le diamant",
+        "Le café"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le phosphate."
+    },
+    {
+      "question": "Quelle organisation réunit l’Australie, la Nouvelle-Zélande et les États-Unis ?",
+      "options": [
+        "ANZUS",
+        "ASEAN",
+        "OPEP",
+        "CEDEAO"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’ANZUS (1951)."
+    },
+    {
+      "question": "Un réfugié climatique est…",
+      "options": [
+        "Une personne qui quitte son lieu à cause du climat",
+        "Un touriste",
+        "Un marin",
+        "Un agriculteur"
+      ],
+      "correctIndex": 0,
+      "explanation": "Chassé par les effets du climat."
+    },
+    {
+      "question": "La Papouasie-Nouvelle-Guinée est…",
+      "options": [
+        "Riche en minerais mais pauvre",
+        "Très riche et développée",
+        "Sans ressources",
+        "Un État enclavé"
+      ],
+      "correctIndex": 0,
+      "explanation": "Beaucoup de ressources mais peu de développement."
+    },
+    {
+      "question": "Qu’est-ce que le blanchissement du corail ?",
+      "options": [
+        "La mort des coraux due à la chaleur",
+        "La neige",
+        "Une peinture",
+        "Un sel"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dû au réchauffement de l’eau."
+    }
+  ],
+  "fiche_memo": [
+    "Deux Océanies : Australie et Nouvelle-Zélande riches ; îles du Pacifique petites et fragiles.",
+    "Australie : fer, charbon, gaz, laine ; premier client : la Chine.",
+    "Îles : pêche, tourisme, aide extérieure.",
+    "Menaces : montée des eaux, cyclones, sécheresses, blanchissement du corail.",
+    "Inégalités : Aborigènes, Maoris, îles éloignées.",
+    "Organisations : Forum des îles (1971), Communauté du Pacifique (1947), ANZUS (1951)."
+  ],
+  "lexique": [
+    {
+      "terme": "Atoll",
+      "definition": "Île de corail très basse."
+    },
+    {
+      "terme": "Réfugié climatique",
+      "definition": "Personne contrainte de quitter son lieu de vie à cause du changement climatique."
+    },
+    {
+      "terme": "Peuples premiers",
+      "definition": "Premiers habitants d’un territoire (Aborigènes, Maoris)."
+    },
+    {
+      "terme": "Blanchissement du corail",
+      "definition": "Mort des coraux due à une eau trop chaude."
+    },
+    {
+      "terme": "Forum des îles du Pacifique",
+      "definition": "Organisation régionale créée en 1971."
+    },
+    {
+      "terme": "ANZUS",
+      "definition": "Alliance de sécurité Australie, Nouvelle-Zélande, États-Unis."
+    },
+    {
+      "terme": "Aide extérieure",
+      "definition": "Argent ou services reçus d’autres États ou d’organisations."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Propriété",
+      "front": "Premier client de l’Australie ?",
+      "back": "La Chine."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un atoll ?",
+      "back": "Une île de corail très basse."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Menace sur Tuvalu et Kiribati ?",
+      "back": "La montée des eaux."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Forum des îles du Pacifique ?",
+      "back": "Créé en 1971."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Peuples premiers ?",
+      "back": "Aborigènes et Maoris."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment étudier une menace ?",
+      "back": "Identifier, localiser, conséquences, solutions."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 6 : L’Océanie",
+  "resume_court": "Étudier les contrastes de l’Océanie : économies riches d’Australie et de Nouvelle-Zélande, petites îles fragiles, inégalités sociales, menaces climatiques et organisations régionales.",
+  "schemas": [
+    {
+      "id": "4e-geo-22-disparites",
+      "titre": "Disparités et menaces en Océanie",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des disparités en Océanie : Australie et Nouvelle-Zélande riches et développées, îles du Pacifique plus fragiles et pauvres, menacées par la montée des eaux, et organisations régionales\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Une Océanie à deux vitesses</text>\n  <rect x=\"20\" y=\"40\" width=\"330\" height=\"120\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"185\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Australie et Nouvelle-Zélande</text><text x=\"185\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Pays riches, IDH très élevé</text><text x=\"185\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Mines, agriculture, services, tourisme</text><text x=\"185\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">80 à 90 % d’urbains</text><text x=\"185\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Commonwealth, ANZUS, APEC</text>\n  <rect x=\"370\" y=\"40\" width=\"330\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"535\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Îles du Pacifique</text><text x=\"535\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Petites économies, isolement</text><text x=\"535\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Pêche, tourisme, aide extérieure</text><text x=\"535\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Papouasie, Salomon : pauvreté</text><text x=\"535\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Forum des îles du Pacifique</text>\n  <rect x=\"20\" y=\"180\" width=\"680\" height=\"90\" rx=\"10\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Menaces communes</text>\n  <text x=\"360\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Montée des eaux : Tuvalu, Kiribati (atolls à 2 ou 3 m d’altitude)</text><text x=\"360\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Cyclones, sécheresses, incendies, blanchissement du corail</text><text x=\"360\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Peuples premiers défavorisés : Aborigènes, Maoris, Papous</text>\n  <text x=\"360\" y=\"300\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Comparaison : le littoral sénégalais est lui aussi menacé (Saint-Louis, Rufisque)</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Australie et Nouvelle-Zélande : économies riches, IDH très élevé."
+        },
+        {
+          "num": 2,
+          "label": "Îles du Pacifique : petites économies, dépendantes de la pêche, du tourisme et de l’aide."
+        },
+        {
+          "num": 3,
+          "label": "Menaces communes : montée des eaux, cyclones, sécheresses, blanchissement du corail."
+        }
+      ]
+    }
+  ]
+}

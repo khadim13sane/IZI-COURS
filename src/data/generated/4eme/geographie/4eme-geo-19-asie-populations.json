@@ -1,0 +1,491 @@
+{
+  "id": "4eme-geo-19-asie-populations",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 19,
+  "titre_chapitre": "Les populations de l’Asie",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Donner l’effectif et la répartition de la population asiatique.",
+    "Expliquer les fortes et faibles densités.",
+    "Décrire la croissance et les politiques démographiques.",
+    "Présenter les religions, langues et la ville."
+  ],
+  "prerequis": [
+    "Localisation et milieux de l’Asie (chapitres 17 et 18).",
+    "Calcul d’une densité (chapitre 10).",
+    "Lire une pyramide des âges."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel pays asiatique a la plus grande population depuis 2023 ?",
+      "options": [
+        "La Chine",
+        "L’Inde",
+        "Le Japon",
+        "L’Indonésie"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’Inde."
+    },
+    {
+      "question": "Que mesure la densité ?",
+      "options": [
+        "Habitants au km²",
+        "Altitude",
+        "Température",
+        "Nombre de villes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le nombre moyen d’habitants au km²."
+    },
+    {
+      "question": "Quelle religion est la plus pratiquée au Sénégal ?",
+      "options": [
+        "Islam",
+        "Bouddhisme",
+        "Hindouisme",
+        "Shinto"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’islam."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Un continent très peuplé et inégalement habité",
+      "introduction": [
+        "Près de six habitants de la Terre sur dix vivent en Asie. Mais ce milliard de personnes n’est pas uniformément réparti : les plaines et les deltas sont surpeuplés, alors que les montagnes, les déserts et le Grand Nord sont presque vides."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Effectifs et densités",
+          "contenu": [
+            "L’Asie compte plus de **4,7 milliards d’habitants**. Les deux États les plus peuplés sont l’**Inde** et la **Chine**, qui dépassent chacun **1,4 milliard** d’habitants. Depuis 2023, l’Inde a dépassé la Chine. Viennent ensuite l’Indonésie (environ 275 millions), le Pakistan (environ 235 millions) et le Bangladesh (environ 170 millions). À elles seules, l’Inde et la Chine rassemblent plus de 35 % de l’humanité.",
+            "La densité moyenne de l’Asie est d’environ 105 habitants au km², mais elle varie énormément. Le **Bangladesh**, avec environ 170 millions d’habitants sur 148 000 km², dépasse **1 100 habitants au km²**. L’île de **Java** (Indonésie) abrite plus de la moitié de la population du pays sur une petite partie du territoire. À l’inverse, la **Mongolie** a moins de 3 habitants au km², comme la Sibérie.",
+            "Pour se représenter ces chiffres, comparons avec le Sénégal : il compte environ 17 millions d’habitants, soit moins de 1,2 % de la population de la Chine. Il faudrait réunir plus de quatre-vingts Sénégal pour égaler la population de l’Inde. En revanche, la densité du Sénégal (environ 90 habitants au km²) est inférieure à celle de la plupart des grands États asiatiques, ce qui montre que la surpopulation ne se mesure pas seulement au nombre d’habitants, mais aussi à l’espace et aux ressources disponibles."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Pourquoi une telle répartition ?",
+          "contenu": [
+            "Les hommes se sont installés là où la terre est fertile et l’eau abondante : les **plaines alluviales** et les **deltas** (Gange, Yangzi, Mékong) permettent la riziculture, qui nourrit beaucoup de monde sur peu de terre. Ces régions sont aussi les plus anciennement peuplées, avec de grandes civilisations (Chine, Inde, Mésopotamie). Dans les zones de mousson, deux ou trois récoltes de riz par an sont possibles là où l’irrigation existe, ce qui permet d’accueillir des familles nombreuses sur de petites parcelles. Les **côtes** attirent le commerce et l’industrie. À l’inverse, les **hautes montagnes** (Himalaya, Tibet), les **déserts** (Arabie, Gobi) et le **froid** de la Sibérie sont presque inhabités."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas effectif (nombre total d’habitants) et densité (habitants au km²). La Chine a presque autant d’habitants que l’Inde mais une densité bien plus faible, car elle est plus étendue et compte de vastes déserts et montagnes. Une moyenne nationale ne dit rien de la répartition : la Chine a plus de 90 % de sa population à l’Est. Enfin, ne dites pas que l’Asie est « trop peuplée » sans préciser qu’elle est aussi très vaste.",
+          "tableau": {
+            "titre": "Population et densité de quelques États (ordres de grandeur)",
+            "headers": [
+              "État",
+              "Population (millions)",
+              "Densité (hab./km²)"
+            ],
+            "rows": [
+              [
+                "Inde",
+                "environ 1 430",
+                "environ 430"
+              ],
+              [
+                "Chine",
+                "environ 1 410",
+                "environ 150"
+              ],
+              [
+                "Indonésie",
+                "environ 275",
+                "environ 145"
+              ],
+              [
+                "Bangladesh",
+                "environ 170",
+                "plus de 1 100"
+              ],
+              [
+                "Japon",
+                "environ 125",
+                "environ 330"
+              ],
+              [
+                "Mongolie",
+                "environ 3,4",
+                "moins de 3"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "4e-geo-19-population"
+      ]
+    },
+    {
+      "titre": "Croissance, villes et diversité",
+      "introduction": [
+        "L’évolution de la population asiatique a été spectaculaire depuis un siècle, et elle change aujourd’hui de rythme."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Croissance et politiques démographiques",
+          "contenu": [
+            "La population asiatique a été multipliée par plus de trois depuis 1950, grâce au recul de la mortalité (médecine, vaccination) alors que la natalité restait forte. Pour freiner cette croissance, la **Chine** a imposé de 1979 à 2015 la **politique de l’enfant unique**. Elle a réduit les naissances, mais produit un **vieillissement** rapide et un déséquilibre entre garçons et filles. Depuis 2015, elle autorise deux puis trois enfants. L’**Inde** a mené des campagnes de planning familial et sa population reste jeune ; la fécondité y est tombée à environ 2 enfants par femme. Le **Japon** est le pays le plus vieux du monde : près de 30 % de ses habitants ont plus de 65 ans et sa population baisse. Au Sénégal, la fécondité reste plus élevée et la population plus jeune."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "L’urbanisation",
+          "contenu": [
+            "Environ la moitié des Asiatiques vivent en ville, mais la proportion augmente vite. Le continent compte la plupart des **mégapoles** du monde : **Tokyo** (plus de 35 millions d’habitants avec son agglomération), **Delhi**, **Shanghai**, **Dacca**, **Mumbai**, **Pékin**. Cette urbanisation s’explique par l’exode rural et par la création d’usines. Elle entraîne des problèmes : pollution de l’air, embouteillages, manque de logements et grands **bidonvilles** comme Dharavi à Mumbai. Les villes d’Asie ressemblent donc par certains côtés à Dakar, en plus grand."
+          ]
+        },
+        {
+          "numero": "2.3",
+          "titre": "Langues, religions et cultures",
+          "contenu": [
+            "L’Asie est le berceau des grandes religions du monde : l’**hindouisme** et le **bouddhisme** en Inde, l’**islam** en Arabie, le **christianisme** et le **judaïsme** au Proche-Orient, le **confucianisme**, le **taoïsme** et le **shinto** en Asie de l’Est. L’Indonésie est le pays comptant le plus de musulmans du monde, bien plus que l’Arabie saoudite. On y parle des centaines de langues : le mandarin (plus d’un milliard de locuteurs), l’hindi, l’arabe, le bengali, le japonais, le malais. Le Sénégal partage avec l’Asie occidentale la religion musulmane, et les pèlerins sénégalais se rendent à La Mecque, ce qui crée un lien culturel profond."
+          ],
+          "methode": {
+            "titre": "Analyser la population d’un État asiatique",
+            "etapes": [
+              "Donner l’effectif et la densité.",
+              "Décrire la répartition (plaines, côtes, villes).",
+              "Indiquer la croissance et les politiques démographiques.",
+              "Citer les principales langues et religions."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Populations et migrations",
+      "introduction": [
+        "Beaucoup d’Asiatiques migrent, à l’intérieur de leur pays comme vers d’autres régions du monde."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Migrations et liens avec le Sénégal",
+          "contenu": [
+            "De nombreux travailleurs d’Asie du Sud partent vers les pays du Golfe pour travailler dans le bâtiment et les services ; d’autres migrent vers l’Europe et l’Amérique. En Chine, plus de 100 millions de paysans sont partis vers les villes industrielles de l’Est. Des commerçants chinois, indiens et libanais sont installés à Dakar, et des commerçants sénégalais, notamment mourides, se rendent en Chine, à Guangzhou, pour acheter des marchandises qu’ils revendent à Sandaga et dans toute l’Afrique de l’Ouest."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer une densité",
+              "enonce": "Le Bangladesh compte environ 170 millions d’habitants pour 148 000 km². Calculez sa densité arrondie.",
+              "etapes": [
+                "$d = \\dfrac{P}{S} = \\dfrac{170\\,000\\,000}{148\\,000}$.",
+                "$d \\approx 1\\,149$ habitants au km²."
+              ],
+              "conclusion": "Le Bangladesh a une densité d’environ 1 150 habitants au km², l’une des plus fortes du monde pour un grand pays."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Calculer une densité",
+      "enonce": "Le Japon compte environ 125 millions d’habitants pour 378 000 km². Calculez sa densité arrondie.",
+      "corrige_etapes": [
+        "$d = \\dfrac{125\\,000\\,000}{378\\,000}$.",
+        "$d \\approx 331$ habitants au km².",
+        "C’est une densité très élevée, car la population se concentre sur les plaines côtières."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Fortes et faibles densités",
+      "enonce": "Citez deux régions d’Asie à forte densité et deux à faible densité, avec une raison pour chacune.",
+      "corrige_etapes": [
+        "Forte : le delta du Gange et l’Est de la Chine, plaines fertiles propices au riz.",
+        "Forte aussi : l’île de Java, sol volcanique très fertile.",
+        "Faible : la Sibérie (froid) et le Tibet (altitude), ainsi que les déserts d’Arabie ou du Gobi (aridité)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Les religions d’Asie",
+      "enonce": "Associez religion et région : hindouisme, bouddhisme, islam, confucianisme.",
+      "corrige_etapes": [
+        "Hindouisme : Inde ; bouddhisme : Inde puis Asie de l’Est et du Sud-Est ; islam : Arabie, Indonésie, Pakistan.",
+        "Confucianisme : Chine.",
+        "L’Asie est le berceau de la plupart des grandes religions du monde."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "La politique de l’enfant unique",
+      "enonce": "Expliquez la politique de l’enfant unique en Chine et ses conséquences.",
+      "corrige_etapes": [
+        "De 1979 à 2015, les familles ne devaient avoir qu’un enfant pour freiner la croissance de la population.",
+        "Elle a réduit les naissances, mais a produit un vieillissement rapide et un déséquilibre garçons-filles.",
+        "Depuis 2015, la Chine autorise deux puis trois enfants."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Les mégapoles asiatiques",
+      "enonce": "Citez trois mégapoles d’Asie et deux problèmes qu’elles rencontrent.",
+      "corrige_etapes": [
+        "Tokyo, Delhi, Shanghai (ou Dacca, Mumbai).",
+        "Problèmes : pollution de l’air et embouteillages.",
+        "Autres problèmes : manque de logements et bidonvilles, comme Dharavi à Mumbai."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "La population de l’Asie",
+      "enonce": "Sujet : présentez la population de l’Asie : effectif, répartition, croissance, villes et diversité.",
+      "corrige_etapes": [
+        "L’Asie compte plus de 4,7 milliards d’habitants, dont plus de 1,4 milliard chacune pour l’Inde et la Chine.",
+        "Elle est très inégalement répartie : très dense dans les plaines et deltas, presque vide en Sibérie, au Tibet et dans les déserts.",
+        "La croissance a été forte mais ralentit ; la Chine a mené une politique de l’enfant unique et le Japon vieillit.",
+        "Environ la moitié des habitants vit en ville, avec de grandes mégapoles ; l’Asie est aussi le berceau de grandes religions et de centaines de langues.",
+        "Contrôle : effectif, densités, croissance, villes, diversité culturelle."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel pays est le plus peuplé du monde depuis 2023 ?",
+      "options": [
+        "La Chine",
+        "L’Inde",
+        "Le Japon",
+        "Le Pakistan"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’Inde."
+    },
+    {
+      "question": "Quelle part de l’humanité vit en Asie ?",
+      "options": [
+        "Environ 10 %",
+        "Environ 30 %",
+        "Près de 60 %",
+        "90 %"
+      ],
+      "correctIndex": 2,
+      "explanation": "Près de 60 %."
+    },
+    {
+      "question": "Où la densité est-elle très forte ?",
+      "options": [
+        "Deltas et plaines",
+        "Sibérie",
+        "Tibet",
+        "Désert du Gobi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les plaines fertiles."
+    },
+    {
+      "question": "Quelle politique démographique la Chine a-t-elle menée ?",
+      "options": [
+        "Enfant unique",
+        "Cinq enfants",
+        "Aucune",
+        "Immigration"
+      ],
+      "correctIndex": 0,
+      "explanation": "De 1979 à 2015."
+    },
+    {
+      "question": "Quel pays est le plus vieux du monde ?",
+      "options": [
+        "Le Japon",
+        "L’Inde",
+        "Le Bangladesh",
+        "L’Indonésie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Japon."
+    },
+    {
+      "question": "Quelle religion est née en Inde ?",
+      "options": [
+        "Hindouisme",
+        "Islam",
+        "Christianisme",
+        "Shinto"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’hindouisme."
+    },
+    {
+      "question": "Quel pays compte le plus de musulmans ?",
+      "options": [
+        "Indonésie",
+        "Arabie saoudite",
+        "Japon",
+        "Chine"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’Indonésie."
+    },
+    {
+      "question": "Quelle est la plus grande agglomération du monde ?",
+      "options": [
+        "Tokyo",
+        "Dakar",
+        "Paris",
+        "Londres"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tokyo, plus de 35 millions."
+    },
+    {
+      "question": "Quel bidonville est célèbre à Mumbai ?",
+      "options": [
+        "Dharavi",
+        "Pikine",
+        "Favela",
+        "Soweto"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dharavi."
+    },
+    {
+      "question": "Que désigne le mot « mégapole » ?",
+      "options": [
+        "Très grande ville",
+        "Village",
+        "Fleuve",
+        "Montagne"
+      ],
+      "correctIndex": 0,
+      "explanation": "Plusieurs millions d’habitants."
+    },
+    {
+      "question": "Pourquoi le riz nourrit-il autant de monde en Asie ?",
+      "options": [
+        "Il rend beaucoup sur peu de terre",
+        "Il pousse dans le désert",
+        "Il est gratuit",
+        "Il se conserve sans eau"
+      ],
+      "correctIndex": 0,
+      "explanation": "Rendement élevé dans les deltas."
+    }
+  ],
+  "fiche_memo": [
+    "Asie : plus de 4,7 milliards d’habitants, près de 60 % de l’humanité.",
+    "Inde et Chine : plus de 1,4 milliard chacune ; l’Inde est première depuis 2023.",
+    "Fortes densités : plaines, deltas, côtes ; faibles : Sibérie, Tibet, déserts.",
+    "Chine : enfant unique 1979-2015, vieillissement ; Japon : population la plus âgée.",
+    "Environ la moitié d’urbains ; mégapoles : Tokyo, Delhi, Shanghai.",
+    "Berceau des grandes religions ; centaines de langues."
+  ],
+  "lexique": [
+    {
+      "terme": "Densité",
+      "definition": "Nombre moyen d’habitants au kilomètre carré."
+    },
+    {
+      "terme": "Mégapole",
+      "definition": "Ville de plusieurs millions d’habitants."
+    },
+    {
+      "terme": "Vieillissement",
+      "definition": "Augmentation de la part des personnes âgées."
+    },
+    {
+      "terme": "Exode rural",
+      "definition": "Départ des campagnes vers les villes."
+    },
+    {
+      "terme": "Delta",
+      "definition": "Zone d’embouchure d’un fleuve, très fertile."
+    },
+    {
+      "terme": "Politique de l’enfant unique",
+      "definition": "Politique chinoise limitant les naissances de 1979 à 2015."
+    },
+    {
+      "terme": "Bidonville",
+      "definition": "Quartier d’habitat précaire dans une ville."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Propriété",
+      "front": "Population de l’Asie ?",
+      "back": "Plus de 4,7 milliards d’habitants."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Plus grand pays par la population ?",
+      "back": "L’Inde depuis 2023."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que la densité ?",
+      "back": "Habitants au km²."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Politique chinoise de 1979 à 2015 ?",
+      "back": "L’enfant unique."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Pays le plus vieux ?",
+      "back": "Le Japon."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment analyser une population ?",
+      "back": "Effectif, densité, répartition, croissance, culture."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 5 : L’Asie",
+  "resume_court": "Étudier la population de l’Asie : effectif, répartition, densités, croissance, politiques de population, urbanisation, diversité des langues et des religions.",
+  "schemas": [
+    {
+      "id": "4e-geo-19-population",
+      "titre": "Répartition de la population en Asie",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 310\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la répartition de la population en Asie : fortes densités dans les plaines et deltas (Chine de l’Est, Inde du Nord, Java), faibles densités en Sibérie, Asie centrale, Arabie et Tibet\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"310\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Une population très inégalement répartie</text>\n  <rect x=\"20\" y=\"40\" width=\"330\" height=\"100\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"185\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Fortes densités</text><text x=\"185\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Plaines et deltas : Gange, Yangzi, Java</text><text x=\"185\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Côtes et grandes villes</text><text x=\"185\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Plus de 400 habitants au km²</text>\n  <rect x=\"370\" y=\"40\" width=\"330\" height=\"100\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"535\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Faibles densités</text><text x=\"535\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Sibérie, Tibet, déserts d’Arabie et de Gobi</text><text x=\"535\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Froid, altitude ou aridité</text><text x=\"535\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Moins de 5 habitants au km²</text>\n  <rect x=\"20\" y=\"160\" width=\"680\" height=\"100\" rx=\"10\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Deux géants : Inde et Chine, plus de 1,4 milliard d’habitants chacune</text>\n  <text x=\"360\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Chine : politique de l’enfant unique (1979-2015), vieillissement</text><text x=\"360\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Inde : population jeune, la plus nombreuse du monde depuis 2023</text><text x=\"360\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Environ 50 % d’urbains en moyenne, mégapoles : Tokyo, Delhi, Shanghai</text>\n  <text x=\"360\" y=\"290\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Plus de 4,7 milliards d’habitants, soit près de 60 % de l’humanité</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Fortes densités dans les plaines, deltas et côtes."
+        },
+        {
+          "num": 2,
+          "label": "Faibles densités en Sibérie, au Tibet et dans les déserts."
+        },
+        {
+          "num": 3,
+          "label": "Inde et Chine : plus de 1,4 milliard d’habitants chacune."
+        }
+      ]
+    }
+  ]
+}

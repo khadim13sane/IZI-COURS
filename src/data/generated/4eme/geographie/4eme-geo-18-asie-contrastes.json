@@ -1,0 +1,479 @@
+{
+  "id": "4eme-geo-18-asie-contrastes",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 18,
+  "titre_chapitre": "Les contrastes naturels de l’Asie",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Décrire les grands ensembles de relief.",
+    "Nommer les grands fleuves et leur rôle.",
+    "Expliquer la mousson et les autres climats.",
+    "Citer les risques naturels."
+  ],
+  "prerequis": [
+    "Localisation de l’Asie (chapitre 17).",
+    "Notions de relief, de climat et de fleuve.",
+    "Lire une carte de climats."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel est le plus haut sommet du monde ?",
+      "options": [
+        "Mont Blanc",
+        "Everest",
+        "Kilimandjaro",
+        "Aconcagua"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’Everest, dans l’Himalaya."
+    },
+    {
+      "question": "Quel vent apporte la pluie en Asie du Sud ?",
+      "options": [
+        "L’alizé",
+        "La mousson",
+        "L’harmattan",
+        "Le mistral"
+      ],
+      "correctIndex": 1,
+      "explanation": "La mousson."
+    },
+    {
+      "question": "Quel vent sec souffle au Sénégal en saison sèche ?",
+      "options": [
+        "L’harmattan",
+        "La mousson",
+        "Le mistral",
+        "Le foehn"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’harmattan."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Des reliefs et des fleuves puissants",
+      "introduction": [
+        "L’Asie réunit les extrêmes : le plus haut sommet du monde et l’une des plus basses dépressions, des déserts et des deltas parmi les plus fertiles. Pour la comprendre, on commence par son relief et ses fleuves."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Le relief : un cœur montagneux",
+          "contenu": [
+            "Au centre du continent s’élève un immense ensemble montagneux : l’**Himalaya** (« demeure des neiges »), qui compte les plus hauts sommets de la planète, dont l’**Everest** (8 849 m), le **plateau du Tibet**, haut de plus de 4 000 m, le Karakoram, le Pamir. Ces montagnes sont **jeunes** : elles sont nées de la collision entre l’Inde et le reste de l’Asie, qui continue aujourd’hui et provoque de nombreux séismes. Au Nord s’étendent les hauts plateaux et les déserts (**Gobi**, Taklamakan), puis la Sibérie, vaste plaine froide.",
+            "Autour de ce cœur, on trouve de grandes **plaines** : la plaine du Gange en Inde, la plaine de Chine du Nord, les plaines côtières de l’Asie du Sud-Est. À l’Ouest, la péninsule arabique est un plateau désertique. Le point le plus bas de la Terre est la mer Morte (environ -430 m), en Asie occidentale. Dans l’océan Pacifique, des chaînes d’îles volcaniques comme le Japon et les Philippines forment la « ceinture de feu »."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les grands fleuves",
+          "contenu": [
+            "Beaucoup de grands fleuves prennent leur source dans l’Himalaya et le Tibet : l’**Indus**, le **Gange** et le Brahmapoutre en Asie du Sud, le **Mékong** en Asie du Sud-Est, le **Yangzi** (ou fleuve Bleu, environ 6 300 km) et le **fleuve Jaune** en Chine. Au Nord, l’Ob, l’Ienisseï et la Léna coulent vers l’océan Arctique, où ils gèlent en hiver. Ces fleuves alimentent d’immenses **plaines et deltas** très fertiles, où l’on cultive le **riz**, et fournissent de l’eau, de l’énergie (le barrage des Trois-Gorges, sur le Yangzi, est l’un des plus puissants du monde) et des voies de transport. Ils sont aussi à l’origine de crues meurtrières. Le Sénégal connaît une situation comparable avec le fleuve Sénégal et son barrage de Manantali, mais à une bien plus petite échelle."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas le Gange (Inde) et le Yangzi (Chine), ni la mousson (vent saisonnier chargé de pluie) avec la mer. Quand on décrit le relief d’un continent, on cite d’abord les grands ensembles (montagnes, plateaux, plaines) avant d’entrer dans le détail. N’oubliez pas non plus que le Tibet est un plateau et non une chaîne : l’Himalaya borde ce plateau au Sud."
+        }
+      ],
+      "schema_ids": [
+        "4e-geo-18-contrastes"
+      ]
+    },
+    {
+      "titre": "Des climats variés commandés par la mousson",
+      "introduction": [
+        "Comme l’Asie s’étend sur plus de 90 degrés de latitude et que ses montagnes arrêtent les vents, ses climats sont extrêmement variés."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Les grands climats",
+          "contenu": [
+            "Au Nord, le climat **froid** et polaire domine en Sibérie, où l’on relève parfois -50 °C en hiver : taïga (forêt de conifères) et toundra. Au centre et à l’Ouest, le climat est **aride** : déserts d’Arabie, de Gobi, de Thar. En Asie de l’Est, le climat est **tempéré**. En Asie du Sud et du Sud-Est règne le climat de **mousson**, tropical, avec une saison sèche et une saison des pluies, et le climat **équatorial** en Indonésie et en Malaisie, qui donne la forêt dense. Les montagnes ont un climat d’altitude, froid et sec.",
+            "La **mousson** est un vent saisonnier. En été, l’air chaud du continent attire l’air humide de l’océan Indien : la pluie tombe en abondance de juin à septembre et nourrit les cultures de riz. En hiver, le vent s’inverse et devient sec. Un retard de mousson peut provoquer sécheresse et famine, une mousson trop forte provoque des inondations. Le Sénégal connaît un système voisin avec la mousson ouest-africaine, qui apporte l’hivernage de juillet à octobre, alors que l’harmattan, vent sec et poussiéreux, souffle en saison sèche."
+          ],
+          "tableau": {
+            "titre": "Climats d’Asie et milieux",
+            "headers": [
+              "Région",
+              "Climat",
+              "Milieu et activité"
+            ],
+            "rows": [
+              [
+                "Sibérie",
+                "Froid, polaire",
+                "Taïga, toundra, élevage de rennes"
+              ],
+              [
+                "Asie centrale, Arabie",
+                "Aride",
+                "Désert, oasis, pétrole"
+              ],
+              [
+                "Chine orientale, Japon",
+                "Tempéré",
+                "Cultures, forêts, industries"
+              ],
+              [
+                "Inde, Asie du Sud-Est",
+                "Mousson",
+                "Riziculture"
+              ],
+              [
+                "Indonésie, Malaisie",
+                "Équatorial",
+                "Forêt dense, palmier à huile"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Les risques naturels",
+          "contenu": [
+            "L’Asie est le continent qui subit le plus de **catastrophes naturelles**. Les **séismes** et les **éruptions volcaniques** frappent la ceinture de feu du Pacifique (Japon, Indonésie, Philippines). Ils provoquent des **tsunamis** : celui de décembre 2004 dans l’océan Indien a fait environ 230 000 morts, celui de 2011 au Japon a causé l’accident de la centrale de Fukushima. Les **typhons** (cyclones) ravagent les côtes d’Asie de l’Est et du Sud-Est, les **inondations** de mousson touchent le Bangladesh et l’Inde, et les **sécheresses** frappent les zones arides. Comme beaucoup d’habitants vivent dans les deltas et sur les côtes, ces catastrophes touchent des millions de personnes."
+          ],
+          "methode": {
+            "titre": "Décrire le climat d’une région",
+            "etapes": [
+              "Situer la région (latitude, distance à la mer).",
+              "Nommer le climat et les saisons.",
+              "Décrire la végétation et les activités.",
+              "Citer un risque associé (mousson, typhon, sécheresse)."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Milieux, ressources et défis environnementaux",
+      "introduction": [
+        "Les milieux asiatiques offrent d’immenses ressources, mais ils sont aussi fragiles face à la pression d’une population nombreuse."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Ressources et environnement",
+          "contenu": [
+            "Le sous-sol asiatique est riche : **pétrole** et **gaz** du golfe Persique, **charbon** de Chine et d’Inde, **étain** de Malaisie. Les plaines et les deltas produisent plus de 90 % du **riz** mondial. Les forêts équatoriales d’Indonésie fournissent du bois et de l’huile de palme, mais elles reculent. La pollution de l’air dans les grandes villes (Delhi, Pékin), la disparition de la mer d’Aral et la fonte des glaciers de l’Himalaya, qui alimentent les grands fleuves, sont des problèmes majeurs. Ces défis rappellent ceux de l’Afrique de l’Ouest : désertification au Sahel, érosion côtière à Saint-Louis et à Rufisque."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer une durée",
+              "enonce": "La mousson dure de juin à septembre inclus. Combien de mois de pluie cela représente-t-il ?",
+              "etapes": [
+                "On compte les mois : juin, juillet, août, septembre.",
+                "$4$ mois."
+              ],
+              "conclusion": "La saison des pluies de mousson dure quatre mois, comme l’hivernage sénégalais de juillet à octobre."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Le relief de l’Asie",
+      "enonce": "Citez trois grands ensembles de relief d’Asie et un exemple pour chacun.",
+      "corrige_etapes": [
+        "Hautes montagnes : l’Himalaya avec l’Everest (8 849 m).",
+        "Plateaux : le plateau du Tibet, haut de plus de 4 000 m.",
+        "Plaines et deltas : la plaine du Gange, celle de Chine du Nord, le delta du Mékong."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Les grands fleuves",
+      "enonce": "Citez quatre grands fleuves d’Asie et leur pays.",
+      "corrige_etapes": [
+        "Le Gange et l’Indus : Inde et Pakistan ; le Brahmapoutre : Inde et Bangladesh.",
+        "Le Yangzi et le fleuve Jaune : Chine.",
+        "Le Mékong : Asie du Sud-Est (Vietnam, Cambodge, Thaïlande, Laos)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "La mousson",
+      "enonce": "Qu’est-ce que la mousson ? Quelle est son importance pour l’agriculture ?",
+      "corrige_etapes": [
+        "C’est un vent saisonnier : en été il apporte la pluie de l’océan, en hiver il est sec.",
+        "La pluie de juin à septembre nourrit les rizières.",
+        "Une mousson en retard cause la sécheresse, une mousson excessive, des inondations."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Pourquoi l’Himalaya est-il si haut ?",
+      "enonce": "Expliquez la naissance de l’Himalaya et son lien avec les séismes.",
+      "corrige_etapes": [
+        "L’Inde, plaque en mouvement, entre en collision avec l’Asie et soulève la croûte terrestre.",
+        "Cette poussée, toujours active, forme des montagnes jeunes et très hautes.",
+        "Elle provoque aussi de nombreux séismes dans la région."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Risques et densité de population",
+      "enonce": "Pourquoi les catastrophes naturelles font-elles tant de victimes en Asie ?",
+      "corrige_etapes": [
+        "Beaucoup de régions exposées (deltas, côtes, ceinture de feu) sont très densément peuplées.",
+        "Les typhons, tsunamis, séismes et inondations frappent donc des millions de personnes à la fois.",
+        "La pauvreté et un habitat fragile aggravent encore les dégâts."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Les contrastes de l’Asie",
+      "enonce": "Sujet : décrivez en une dizaine de lignes le relief, les fleuves, les climats et les risques de l’Asie.",
+      "corrige_etapes": [
+        "L’Asie a un cœur montagneux (Himalaya, Tibet) entouré de plaines et de deltas.",
+        "Ses grands fleuves (Gange, Yangzi, Mékong) naissent dans ces montagnes et nourrissent de grandes rizières.",
+        "Ses climats vont du froid sibérien à l’aride, de la mousson au climat équatorial.",
+        "Les risques sont les séismes, tsunamis, typhons et inondations, aggravés par la forte densité des côtes et deltas.",
+        "Contrôle : relief, fleuves, climats, mousson, risques."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel est le plus haut sommet du monde ?",
+      "options": [
+        "Everest",
+        "Mont Blanc",
+        "Aconcagua",
+        "Kilimandjaro"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’Everest, 8 849 m."
+    },
+    {
+      "question": "Quel plateau est le plus haut du monde ?",
+      "options": [
+        "Le Tibet",
+        "Le Deccan",
+        "Le Sahel",
+        "La Patagonie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le plateau du Tibet."
+    },
+    {
+      "question": "Quel fleuve traverse l’Inde ?",
+      "options": [
+        "Le Gange",
+        "Le Danube",
+        "Le Congo",
+        "L’Amazone"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Gange."
+    },
+    {
+      "question": "Quel vent saisonnier apporte la pluie ?",
+      "options": [
+        "La mousson",
+        "Le mistral",
+        "L’harmattan",
+        "Le sirocco"
+      ],
+      "correctIndex": 0,
+      "explanation": "La mousson."
+    },
+    {
+      "question": "Quel désert est en Mongolie et en Chine ?",
+      "options": [
+        "Le Gobi",
+        "Le Sahara",
+        "Le Namib",
+        "L’Atacama"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Gobi."
+    },
+    {
+      "question": "Quelle céréale est cultivée dans les deltas ?",
+      "options": [
+        "Le riz",
+        "Le blé d’hiver",
+        "Le mil",
+        "L’avoine"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le riz."
+    },
+    {
+      "question": "Qu’est-ce qu’un typhon ?",
+      "options": [
+        "Un cyclone tropical",
+        "Un tremblement de terre",
+        "Une éruption",
+        "Un fleuve"
+      ],
+      "correctIndex": 0,
+      "explanation": "Une tempête tropicale."
+    },
+    {
+      "question": "Quel est le point le plus bas de la Terre ?",
+      "options": [
+        "Mer Morte",
+        "Everest",
+        "Lac Victoria",
+        "Mer Rouge"
+      ],
+      "correctIndex": 0,
+      "explanation": "Environ -430 m."
+    },
+    {
+      "question": "Quel vent sec souffle au Sénégal ?",
+      "options": [
+        "L’harmattan",
+        "La mousson",
+        "Le typhon",
+        "Le mistral"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’harmattan."
+    },
+    {
+      "question": "Quelle catastrophe a fait environ 230 000 morts en 2004 ?",
+      "options": [
+        "Un tsunami",
+        "Une sécheresse",
+        "Une tornade",
+        "Un incendie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le tsunami de l’océan Indien."
+    },
+    {
+      "question": "Où trouve-t-on la taïga ?",
+      "options": [
+        "En Sibérie",
+        "En Indonésie",
+        "En Arabie",
+        "Au Sénégal"
+      ],
+      "correctIndex": 0,
+      "explanation": "En Sibérie."
+    }
+  ],
+  "fiche_memo": [
+    "Cœur montagneux : Himalaya (Everest 8 849 m) et plateau du Tibet.",
+    "Grands fleuves : Indus, Gange, Mékong, Yangzi, fleuve Jaune.",
+    "Climats : froid (Sibérie), aride, tempéré, mousson, équatorial.",
+    "Mousson : vent saisonnier, pluie de juin à septembre.",
+    "Risques : séismes, tsunamis, typhons, inondations.",
+    "Ressources : pétrole, charbon, riz ; problèmes : pollution, désertification."
+  ],
+  "lexique": [
+    {
+      "terme": "Mousson",
+      "definition": "Vent saisonnier qui change de sens et apporte la pluie en été."
+    },
+    {
+      "terme": "Delta",
+      "definition": "Zone d’embouchure d’un fleuve en plusieurs bras."
+    },
+    {
+      "terme": "Typhon",
+      "definition": "Cyclone tropical d’Asie."
+    },
+    {
+      "terme": "Tsunami",
+      "definition": "Raz de marée provoqué par un séisme sous-marin."
+    },
+    {
+      "terme": "Taïga",
+      "definition": "Forêt de conifères du Grand Nord."
+    },
+    {
+      "terme": "Ceinture de feu",
+      "definition": "Zone du Pacifique à forte activité volcanique et sismique."
+    },
+    {
+      "terme": "Aride",
+      "definition": "Très sec, avec moins de 250 mm de pluie par an."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Propriété",
+      "front": "Plus haut sommet du monde ?",
+      "back": "L’Everest, 8 849 m, dans l’Himalaya."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que la mousson ?",
+      "back": "Un vent saisonnier apportant la pluie en été."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Où naissent les grands fleuves ?",
+      "back": "Dans l’Himalaya et le Tibet."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un tsunami ?",
+      "back": "Une vague géante après un séisme sous-marin."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Climat de la Sibérie ?",
+      "back": "Froid, avec taïga et toundra."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment décrire un climat ?",
+      "back": "Situation, saisons, végétation, risque."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 5 : L’Asie",
+  "resume_court": "Décrire le relief, les grands fleuves, les climats (mousson, aride, froid), les milieux et les risques naturels de l’Asie.",
+  "schemas": [
+    {
+      "id": "4e-geo-18-contrastes",
+      "titre": "Contrastes naturels de l’Asie",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des contrastes naturels de l’Asie : hauts reliefs au centre (Himalaya, Tibet), grandes plaines et deltas, déserts, et climats de mousson, aride et froid\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Des contrastes naturels extrêmes</text>\n  <polygon points=\"40,230 120,150 200,60 260,110 300,40 340,100 400,160 480,230\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"250\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Himalaya</text><text x=\"250\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Everest : 8 849 m</text>\n  <rect x=\"480\" y=\"150\" width=\"220\" height=\"80\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"590\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Grandes plaines et deltas</text><text x=\"590\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Gange, Yangzi, Mékong</text><text x=\"590\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">très fertiles et peuplées</text>\n  <rect x=\"20\" y=\"40\" width=\"130\" height=\"80\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"85\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Déserts et steppes</text><text x=\"85\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Arabie, Gobi</text><text x=\"85\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">climat aride</text>\n  <rect x=\"20\" y=\"240\" width=\"680\" height=\"1\" fill=\"#0F172A\"/>\n  <rect x=\"20\" y=\"258\" width=\"210\" height=\"52\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"125\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Mousson : été humide</text><text x=\"125\" y=\"296\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Inde, Asie du Sud-Est</text>\n  <rect x=\"255\" y=\"258\" width=\"210\" height=\"52\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Froid : Sibérie, -50 °C</text><text x=\"360\" y=\"296\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">taïga, toundra</text>\n  <rect x=\"490\" y=\"258\" width=\"210\" height=\"52\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"595\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Risques : typhons, séismes</text><text x=\"595\" y=\"296\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">tsunamis, inondations</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Un cœur montagneux : Himalaya, Tibet, avec l’Everest à 8 849 m."
+        },
+        {
+          "num": 2,
+          "label": "Des plaines et deltas fertiles autour : Gange, Yangzi, Mékong."
+        },
+        {
+          "num": 3,
+          "label": "Climats froid, aride, mousson, équatorial, et de nombreux risques naturels."
+        }
+      ]
+    }
+  ]
+}

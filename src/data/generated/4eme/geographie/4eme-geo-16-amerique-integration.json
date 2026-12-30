@@ -1,0 +1,487 @@
+{
+  "id": "4eme-geo-16-amerique-integration",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 16,
+  "titre_chapitre": "Les problèmes d’intégration en Amérique",
+  "duree_heures": 1,
+  "objectifs_pedagogiques": [
+    "Citer les principales organisations régionales américaines.",
+    "Décrire leurs objectifs et réalisations.",
+    "Expliquer les obstacles à l’intégration.",
+    "Comparer avec l’Union européenne et la CEDEAO."
+  ],
+  "prerequis": [
+    "Intégration africaine et européenne (chapitres 3 et 11).",
+    "Disparités américaines (chapitre 15).",
+    "Notion de libre-échange."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Que signifie libre-échange ?",
+      "options": [
+        "Commerce sans droits de douane entre États",
+        "Interdire les importations",
+        "Fermer les frontières",
+        "Un type de climat"
+      ],
+      "correctIndex": 0,
+      "explanation": "Suppression des droits de douane entre membres."
+    },
+    {
+      "question": "Quels États composent l’accord nord-américain ?",
+      "options": [
+        "États-Unis, Canada, Mexique",
+        "Brésil, Chili, Pérou",
+        "France, Italie, Espagne",
+        "Sénégal, Mali, Niger"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les trois États d’Amérique du Nord."
+    },
+    {
+      "question": "Quelle organisation africaine rassemble l’Afrique de l’Ouest ?",
+      "options": [
+        "CEDEAO",
+        "OTAN",
+        "ASEAN",
+        "Mercosur"
+      ],
+      "correctIndex": 0,
+      "explanation": "La CEDEAO."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "De nombreux blocs régionaux",
+      "introduction": [
+        "Comme en Europe et en Afrique, les États américains ont créé des organisations pour commercer plus librement et défendre leurs intérêts communs. Mais il n’existe pas d’union continentale : plusieurs blocs coexistent, avec des degrés d’intégration différents."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "L’accord nord-américain",
+          "contenu": [
+            "En **1994**, les États-Unis, le Canada et le Mexique créent l’**ALENA**, une zone de libre-échange : les marchandises circulent entre eux presque sans droits de douane. En 2020, il est remplacé par un nouvel accord, le **T-MEC** (ou ACEUM). Cette zone forme l’un des plus grands marchés du monde. Le Mexique y fabrique des voitures, des téléviseurs et des pièces électroniques à bas coût, vendus aux États-Unis, ce qui a créé de nombreux emplois mais aussi fait fermer certaines usines américaines.",
+            "Contrairement à l’Union européenne, cette zone n’a ni monnaie commune, ni parlement, ni circulation libre des personnes : les frontières restent contrôlées, et celle entre le Mexique et les États-Unis est l’une des plus surveillées du monde. L’intégration y est donc seulement commerciale, et dominée par la puissance des États-Unis.",
+            "Les échanges au sein de cette zone sont considérables : les États-Unis achètent au Mexique et au Canada une grande partie de leurs importations, et ces deux pays envoient la majorité de leurs exportations vers leur grand voisin. Cette forte dépendance explique pourquoi le Canada et le Mexique ont négocié durement le renouvellement de l’accord en 2020, de peur de perdre l’accès au marché américain."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Mercosur, Communauté andine et CARICOM",
+          "contenu": [
+            "Le **Mercosur** (« Marché commun du Sud »), créé en **1991**, réunit à l’origine l’Argentine, le Brésil, le Paraguay et l’Uruguay. Il a institué un tarif extérieur commun et la libre circulation de nombreux produits. Il est dominé par le Brésil, dont l’économie est la plus grande. La **Communauté andine** (Bolivie, Colombie, Équateur, Pérou) vise à rapprocher des pays de la cordillère. La **CARICOM**, fondée en 1973, rassemble des États anglophones de la Caraïbe pour coopérer sur le commerce et l’éducation. Au niveau politique, l’**Organisation des États américains (OEA)**, créée en 1948 et dont le siège est à Washington, regroupe 35 États pour défendre la paix et la démocratie."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas une zone de libre-échange (on supprime seulement les droits de douane) et un marché commun ou une union (on ajoute des règles communes, une monnaie, des institutions). Évitez aussi d’écrire que l’Amérique forme une « union » : il s’agit de plusieurs organisations régionales, sans intégration continentale. Enfin, distinguez les organisations économiques (Mercosur, accord nord-américain) et politiques (OEA).",
+          "tableau": {
+            "titre": "Principales organisations d’intégration en Amérique",
+            "headers": [
+              "Organisation",
+              "Date",
+              "Membres principaux",
+              "Objectif"
+            ],
+            "rows": [
+              [
+                "ALENA puis T-MEC",
+                "1994 puis 2020",
+                "États-Unis, Canada, Mexique",
+                "Libre-échange"
+              ],
+              [
+                "Mercosur",
+                "1991",
+                "Argentine, Brésil, Paraguay, Uruguay",
+                "Marché commun"
+              ],
+              [
+                "Communauté andine",
+                "1969",
+                "Bolivie, Colombie, Équateur, Pérou",
+                "Coopération andine"
+              ],
+              [
+                "CARICOM",
+                "1973",
+                "États de la Caraïbe",
+                "Coopération et commerce"
+              ],
+              [
+                "OEA",
+                "1948",
+                "35 États",
+                "Paix et démocratie"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "4e-geo-16-blocs"
+      ]
+    },
+    {
+      "titre": "Des obstacles à l’intégration",
+      "introduction": [
+        "Malgré ces organisations, l’intégration américaine reste limitée. Plusieurs obstacles expliquent pourquoi elle progresse moins vite qu’en Europe."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Inégalités, dépendance et rivalités",
+          "contenu": [
+            "Les **écarts de richesse** sont énormes : les États-Unis dominent le continent, et leurs partenaires craignent d’être dominés. Beaucoup d’économies d’Amérique latine **dépendent** de l’exportation de matières premières vers les États-Unis, l’Europe ou la Chine, et commercent peu entre elles. Les **infrastructures** manquent : la cordillère des Andes, la forêt amazonienne et les distances énormes rendent difficiles les routes et les voies ferrées entre pays.",
+            "Les **différences politiques** sont aussi un frein : certains États ont des gouvernements très différents, des crises politiques ou une forte instabilité. Les rivalités entre États, comme entre le Brésil et l’Argentine, compliquent les accords. Enfin, la **violence** et les trafics de drogue entre Amérique du Sud et du Nord, ainsi que les migrations vers les États-Unis, créent des tensions plus qu’une coopération. Le Mercosur lui-même est traversé de désaccords, par exemple sur les accords avec l’Union européenne."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Comparaison avec l’Europe et l’Afrique de l’Ouest",
+          "contenu": [
+            "Par rapport à l’**Union européenne**, les organisations américaines ont moins d’institutions communes, pas de monnaie commune et peu de transfert d’argent vers les régions pauvres. Par rapport à la **CEDEAO** et à l’**UEMOA**, elles sont plus puissantes sur le plan économique, grâce à la richesse des États-Unis et du Brésil, mais l’intégration y est moins avancée en matière de circulation des personnes : les Sénégalais voyagent librement dans la CEDEAO, alors qu’un Mexicain ne peut pas aller librement aux États-Unis. L’Afrique de l’Ouest partage aussi avec l’Amérique latine le problème de la dépendance aux matières premières, et le Sénégal vend, comme le Brésil, des produits agricoles à l’étranger."
+          ],
+          "methode": {
+            "titre": "Analyser un bloc régional",
+            "etapes": [
+              "Identifier la date de création et les membres.",
+              "Repérer le type d’intégration (libre-échange, marché commun, union).",
+              "Citer une réalisation et un obstacle.",
+              "Comparer avec une organisation connue (UE, CEDEAO)."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Quelles perspectives ?",
+      "introduction": [
+        "L’Amérique cherche à approfondir son intégration, mais elle doit pour cela surmonter ses contrastes."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Pistes d’avenir",
+          "contenu": [
+            "Plusieurs pistes sont avancées : développer les infrastructures (routes, ports, énergie) entre pays voisins, harmoniser les règles commerciales, soutenir les régions pauvres, lutter ensemble contre le trafic de drogue et les effets du changement climatique, et protéger l’Amazonie par une coopération entre les pays qui la partagent. Le commerce entre l’Amérique latine et l’Afrique, par exemple entre le Brésil et le Sénégal, pourrait aussi se développer pour diversifier les partenaires.",
+            "Pour un élève sénégalais, l’exemple américain montre qu’un rapprochement économique n’efface pas les différences de puissance. Il rappelle aussi que la CEDEAO et la ZLECAf devront, elles aussi, réduire les écarts entre leurs membres, construire des routes et des ports reliant les pays voisins, et protéger les ressources communes comme les fleuves et les forêts, si elles veulent produire autant de résultats que les grands blocs du monde."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Distinguer deux types d’organisation",
+              "enonce": "Le Mercosur applique un tarif extérieur commun, l’accord nord-américain seulement une suppression des droits de douane interne. Lequel est plus intégré ?",
+              "etapes": [
+                "Un tarif extérieur commun ajoute une règle commune vis-à-vis des pays tiers.",
+                "Une zone de libre-échange supprime seulement les droits de douane internes."
+              ],
+              "conclusion": "Le Mercosur, avec son tarif extérieur commun, est plus intégré qu’une simple zone de libre-échange."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Les blocs américains",
+      "enonce": "Associez : ALENA, Mercosur, OEA avec leur définition : libre-échange entre trois États, marché commun du Sud, organisation politique.",
+      "corrige_etapes": [
+        "ALENA (puis T-MEC) : libre-échange entre États-Unis, Canada et Mexique.",
+        "Mercosur : marché commun du Sud, avec tarif extérieur commun.",
+        "OEA : organisation politique de 35 États pour la paix et la démocratie."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Dates à retenir",
+      "enonce": "Donnez les dates de création de l’ALENA, du Mercosur et de l’OEA.",
+      "corrige_etapes": [
+        "OEA : 1948 ; Mercosur : 1991 ; ALENA : 1994 (remplacé par le T-MEC en 2020).",
+        "Les trois organisations sont donc postérieures à 1945.",
+        "La CEE européenne date de 1957, la CEDEAO de 1975."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Libre-échange ou marché commun",
+      "enonce": "Quelle est la différence entre zone de libre-échange et marché commun ?",
+      "corrige_etapes": [
+        "Une zone de libre-échange supprime les droits de douane entre ses membres.",
+        "Un marché commun ajoute un tarif extérieur commun et la libre circulation des facteurs de production.",
+        "L’Union européenne va encore plus loin avec l’euro et des institutions fortes."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Obstacles à l’intégration",
+      "enonce": "Citez trois obstacles à l’intégration américaine.",
+      "corrige_etapes": [
+        "Les écarts de richesse et la domination des États-Unis.",
+        "La dépendance aux matières premières et la faiblesse du commerce entre pays voisins.",
+        "Les infrastructures insuffisantes (cordillère, forêt), les rivalités et l’instabilité politique."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Comparer avec la CEDEAO",
+      "enonce": "Comparez l’intégration américaine et celle de la CEDEAO sur la libre circulation des personnes.",
+      "corrige_etapes": [
+        "Dans la CEDEAO, les citoyens peuvent circuler sans visa dans l’espace des États membres.",
+        "En Amérique, la circulation des personnes reste contrôlée, notamment à la frontière États-Unis – Mexique.",
+        "L’intégration américaine est plus commerciale ; celle de la CEDEAO vise aussi les personnes, mais manque de moyens."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Les organisations régionales américaines",
+      "enonce": "Sujet : présentez les organisations régionales américaines et expliquez pourquoi l’intégration reste limitée.",
+      "corrige_etapes": [
+        "L’accord nord-américain (1994, puis 2020) relie les États-Unis, le Canada et le Mexique par le libre-échange.",
+        "Le Mercosur (1991) forme un marché commun autour du Brésil et de l’Argentine ; il y a aussi la Communauté andine, la CARICOM et l’OEA.",
+        "L’intégration reste limitée à cause des inégalités, de la domination des États-Unis, de la dépendance aux matières premières, des infrastructures insuffisantes et des rivalités.",
+        "L’Europe, avec l’euro et des institutions fortes, est bien plus intégrée.",
+        "Contrôle : trois blocs, dates, trois obstacles, comparaison."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "En quelle année l’ALENA est-il créé ?",
+      "options": [
+        "1957",
+        "1994",
+        "2020",
+        "1975"
+      ],
+      "correctIndex": 1,
+      "explanation": "1994."
+    },
+    {
+      "question": "Quel accord remplace l’ALENA en 2020 ?",
+      "options": [
+        "Le T-MEC",
+        "Le Mercosur",
+        "La CEDEAO",
+        "Schengen"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le T-MEC."
+    },
+    {
+      "question": "Que signifie Mercosur ?",
+      "options": [
+        "Marché commun du Sud",
+        "Monnaie commune du Sud",
+        "Mer du Sud",
+        "Union du Sud"
+      ],
+      "correctIndex": 0,
+      "explanation": "Marché commun du Sud."
+    },
+    {
+      "question": "Quel État domine le Mercosur ?",
+      "options": [
+        "Brésil",
+        "Paraguay",
+        "Uruguay",
+        "Bolivie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Brésil."
+    },
+    {
+      "question": "Où siège l’OEA ?",
+      "options": [
+        "Dakar",
+        "Washington",
+        "Bruxelles",
+        "Paris"
+      ],
+      "correctIndex": 1,
+      "explanation": "À Washington."
+    },
+    {
+      "question": "Quelle organisation a un tarif extérieur commun ?",
+      "options": [
+        "Mercosur",
+        "OEA",
+        "ONU",
+        "UNESCO"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Mercosur."
+    },
+    {
+      "question": "L’Amérique forme-t-elle une union continentale ?",
+      "options": [
+        "Oui, comme l’UE",
+        "Non, plusieurs blocs",
+        "Oui, avec une monnaie",
+        "Oui, avec un parlement"
+      ],
+      "correctIndex": 1,
+      "explanation": "Plusieurs blocs coexistent."
+    },
+    {
+      "question": "Un obstacle à l’intégration est…",
+      "options": [
+        "Les écarts de richesse",
+        "L’absence de mer",
+        "Le manque de lacs",
+        "Le froid"
+      ],
+      "correctIndex": 0,
+      "explanation": "Et la domination des États-Unis."
+    },
+    {
+      "question": "Quelle organisation date de 1948 ?",
+      "options": [
+        "OEA",
+        "Mercosur",
+        "ALENA",
+        "CARICOM"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’OEA."
+    },
+    {
+      "question": "La CARICOM concerne…",
+      "options": [
+        "La Caraïbe",
+        "L’Afrique",
+        "L’Europe",
+        "L’Asie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les États de la Caraïbe."
+    },
+    {
+      "question": "Dans la CEDEAO, les personnes peuvent…",
+      "options": [
+        "Circuler sans visa",
+        "Être interdites",
+        "Payer l’euro",
+        "Voter à Bruxelles"
+      ],
+      "correctIndex": 0,
+      "explanation": "Circulation libre dans l’espace CEDEAO."
+    }
+  ],
+  "fiche_memo": [
+    "ALENA 1994 puis T-MEC 2020 : États-Unis, Canada, Mexique, libre-échange.",
+    "Mercosur 1991 : marché commun du Sud, tarif extérieur commun, dominé par le Brésil.",
+    "Communauté andine, CARICOM : blocs régionaux plus petits.",
+    "OEA 1948 : 35 États, siège à Washington.",
+    "Obstacles : inégalités, dépendance, infrastructures, rivalités.",
+    "Intégration moins avancée qu’en Europe."
+  ],
+  "lexique": [
+    {
+      "terme": "Libre-échange",
+      "definition": "Suppression des droits de douane entre États."
+    },
+    {
+      "terme": "Marché commun",
+      "definition": "Espace avec libre-échange et tarif extérieur commun."
+    },
+    {
+      "terme": "Tarif extérieur commun",
+      "definition": "Droit de douane identique pour les produits venus de l’extérieur."
+    },
+    {
+      "terme": "Bloc régional",
+      "definition": "Groupe d’États voisins liés par des accords."
+    },
+    {
+      "terme": "OEA",
+      "definition": "Organisation des États américains."
+    },
+    {
+      "terme": "Dépendance",
+      "definition": "Situation d’un pays qui repose sur l’exportation de peu de produits."
+    },
+    {
+      "terme": "Souveraineté",
+      "definition": "Pouvoir d’un État de décider seul."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Propriété",
+      "front": "Quand est créé l’ALENA ?",
+      "back": "En 1994, remplacé en 2020 par le T-MEC."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que le Mercosur ?",
+      "back": "Un marché commun du Sud, créé en 1991."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Où siège l’OEA ?",
+      "back": "À Washington."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que le libre-échange ?",
+      "back": "La suppression des droits de douane entre États."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Principaux obstacles ?",
+      "back": "Inégalités, dépendance, infrastructures, rivalités."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment analyser un bloc ?",
+      "back": "Date, membres, type, réalisation, obstacle, comparaison."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 4 : L’Amérique",
+  "resume_court": "Présenter les organisations régionales de l’Amérique (accord nord-américain, Mercosur, Communauté andine, CARICOM, OEA), leurs réalisations et leurs obstacles, en comparaison avec l’Europe et l’Afrique de l’Ouest.",
+  "schemas": [
+    {
+      "id": "4e-geo-16-blocs",
+      "titre": "Les organisations régionales d’Amérique",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 310\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des organisations d’intégration en Amérique : accord nord-américain (États-Unis, Canada, Mexique), Mercosur, Communauté andine, CARICOM, et Organisation des États américains qui les rassemble\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"310\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Des blocs régionaux en Amérique</text>\n  <rect x=\"20\" y=\"40\" width=\"210\" height=\"90\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"125\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Accord nord-américain</text><text x=\"125\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">ALENA (1994), puis T-MEC (2020)</text><text x=\"125\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">États-Unis, Canada, Mexique</text><text x=\"125\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Libre-échange</text>\n  <rect x=\"255\" y=\"40\" width=\"210\" height=\"90\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Mercosur (1991)</text><text x=\"360\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Brésil, Argentine, Uruguay, Paraguay</text><text x=\"360\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Marché commun du Sud</text><text x=\"360\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Tarif extérieur commun</text>\n  <rect x=\"490\" y=\"40\" width=\"210\" height=\"90\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"595\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Communauté andine et CARICOM</text><text x=\"595\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Pérou, Colombie, Équateur, Bolivie</text><text x=\"595\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Caraïbes anglophones</text><text x=\"595\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Petits marchés régionaux</text>\n  <rect x=\"20\" y=\"152\" width=\"680\" height=\"50\" rx=\"10\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"174\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Organisation des États américains (OEA, 1948)</text><text x=\"360\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">35 États, siège à Washington : paix, démocratie, droits de l’homme</text>\n  <text x=\"360\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Obstacles : inégalités, dépendance aux États-Unis, rivalités, instabilité</text>\n  <text x=\"360\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Comparaison : l’UE est plus intégrée ; la CEDEAO partage l’objectif de libre circulation</text>\n  <text x=\"360\" y=\"290\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Plusieurs blocs, mais aucune union continentale</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Accord nord-américain : libre-échange entre États-Unis, Canada, Mexique."
+        },
+        {
+          "num": 2,
+          "label": "Mercosur, Communauté andine, CARICOM : blocs régionaux plus petits."
+        },
+        {
+          "num": 3,
+          "label": "OEA : organisation politique de 35 États."
+        }
+      ]
+    }
+  ]
+}
