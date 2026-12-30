@@ -1,0 +1,519 @@
+{
+  "id": "4eme-maths-03-equations",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "mathematiques",
+  "numero_chapitre": 3,
+  "titre_chapitre": "Équations à une inconnue",
+  "duree_heures": 6,
+  "objectifs_pedagogiques": [
+    "Résoudre toute équation du premier degré à une inconnue dans $\\mathbb{Q}$.",
+    "Reconnaître une équation sans solution ou vérifiée par tous les nombres.",
+    "Résoudre une équation-produit de la forme $(ax+b)(cx+d)=0$.",
+    "Mettre un problème concret en équation, le résoudre et vérifier la solution."
+  ],
+  "prerequis": [
+    "Calcul sur les nombres rationnels.",
+    "Réduction et développement d’une expression algébrique.",
+    "Factorisation par un facteur commun et identités remarquables."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel nombre vérifie $x - 4 = 9$ ?",
+      "options": [
+        "$5$",
+        "$13$",
+        "$-5$",
+        "$36$"
+      ],
+      "correctIndex": 1,
+      "explanation": "On ajoute $4$ aux deux membres : $x = 9 + 4 = 13$."
+    },
+    {
+      "question": "Si $5 \\times a = 0$, que vaut $a$ ?",
+      "options": [
+        "$5$",
+        "$1$",
+        "$0$",
+        "$-5$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Un produit est nul si l’un de ses facteurs est nul ; comme $5 \\neq 0$, alors $a = 0$."
+    },
+    {
+      "question": "Quelle est la valeur de $2x + 1$ pour $x = 3$ ?",
+      "options": [
+        "$6$",
+        "$7$",
+        "$8$",
+        "$5$"
+      ],
+      "correctIndex": 1,
+      "explanation": "On remplace $x$ par $3$ : $2 \\times 3 + 1 = 7$."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Résoudre une équation du premier degré",
+      "introduction": [
+        "Un boutiquier de Dakar paie $2\\,000$ FCFA de transport, puis $3\\,000$ FCFA par carton de savon, et il dépense $11\\,000$ FCFA au total. Combien de cartons a-t-il pris ? En milliers de FCFA, on cherche un nombre $x$ tel que $3x + 2 = 11$ : c'est une équation."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Équation, inconnue, solution",
+          "contenu": [
+            "Une **équation à une inconnue** est une égalité qui contient une lettre, souvent $x$, appelée **inconnue**. **Résoudre** l'équation, c'est trouver toutes les valeurs de $x$ pour lesquelles l'égalité est vraie ; chacune est une **solution**. On note $S$ l'ensemble des solutions.",
+            "Pour savoir si un nombre est solution, on le remplace dans les deux membres. Pour $3x + 2 = 11$ : avec $x = 3$, le membre de gauche vaut $3 \\times 3 + 2 = 11$, donc $3$ est solution. Avec $x = 2$, il vaut $8 \\ne 11$, donc $2$ n'est pas solution."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les règles d’équivalence",
+          "contenu": [
+            "Deux équations sont **équivalentes** si elles ont les mêmes solutions. On passe d'une équation à une équation équivalente en appliquant deux règles : on peut **ajouter ou soustraire** le même nombre aux deux membres ; on peut **multiplier ou diviser** les deux membres par le même nombre **non nul**.",
+            "Résoudre $3x + 2 = 11$ : on soustrait $2$ aux deux membres, ce qui donne $3x = 9$ ; on divise par $3$, ce qui donne $x = 3$. L'ensemble des solutions est $S = \\{3\\}$."
+          ],
+          "methode": {
+            "titre": "Résoudre une équation du premier degré",
+            "etapes": [
+              "On développe et on réduit chaque membre.",
+              "On regroupe les termes en $x$ dans un membre et les nombres dans l’autre, en changeant le signe d’un terme qui change de membre.",
+              "On divise les deux membres par le coefficient de $x$.",
+              "On vérifie en remplaçant $x$ dans l’équation de départ."
+            ]
+          },
+          "exemples_resolus": [
+            {
+              "titre": "Une équation avec inconnue des deux côtés",
+              "enonce": "Résoudre $6x - 5 = 2x + 11$.",
+              "etapes": [
+                "On soustrait $2x$ aux deux membres : $4x - 5 = 11$.",
+                "On ajoute $5$ aux deux membres : $4x = 16$.",
+                "On divise par $4$ : $x = 4$.",
+                "Vérification : à gauche $6 \\times 4 - 5 = 19$ ; à droite $2 \\times 4 + 11 = 19$."
+              ],
+              "conclusion": "$S = \\{4\\}$."
+            }
+          ]
+        },
+        {
+          "numero": "1.3",
+          "titre": "Équations avec parenthèses ou fractions, cas particuliers",
+          "contenu": [
+            "Quand l'équation contient des parenthèses, on développe d'abord : $3(x - 2) = x + 4$ devient $3x - 6 = x + 4$, puis $2x = 10$, donc $x = 5$. Quand elle contient des fractions, on multiplie les deux membres par le plus petit dénominateur commun : pour $\\frac{x}{2} + \\frac{1}{3} = \\frac{5}{6}$, on multiplie par $6$ et on obtient $3x + 2 = 5$, donc $x = 1$.",
+            "Certaines équations ont un résultat étonnant. Si l'on aboutit à une égalité **fausse** comme $3 = 5$, l'équation n'a **aucune solution** : $S = \\varnothing$. Si l'on aboutit à une égalité **toujours vraie** comme $0 = 0$, tous les nombres sont solutions. Exemple : $2x + 3 = 2x + 5$ donne $3 = 5$, donc aucune solution."
+          ],
+          "attention": "Méthode et pièges fréquents : quand un terme passe de l'autre côté du signe égal, son signe change. Dans $3(x - 2)$, on multiplie $x$ **et** $-2$ par $3$ : l'erreur $3x - 2$ est classique. Vérifie toujours ta solution dans l'équation de départ."
+        },
+        {
+          "numero": "1.4",
+          "titre": "Traduire une phrase en écriture algébrique",
+          "contenu": [
+            "Avant de résoudre un problème, il faut savoir traduire les phrases. \"Le double d'un nombre\" s'écrit $2x$ ; \"le nombre augmenté de $5$\" s'écrit $x + 5$ ; \"le tiers du nombre\" s'écrit $\\frac{x}{3}$ ; \"le carré du nombre\" s'écrit $x^2$ ; \"le prix de $x$ kilos à $800$ FCFA le kilo\" s'écrit $800x$. Deux entiers consécutifs s'écrivent $x$ et $x + 1$.",
+            "Exemple : trouver trois entiers consécutifs dont la somme est $51$. Si le premier est $x$, les trois entiers sont $x$, $x + 1$ et $x + 2$. L'équation est $x + (x + 1) + (x + 2) = 51$, soit $3x + 3 = 51$, donc $3x = 48$ et $x = 16$. Les trois entiers sont $16$, $17$ et $18$, et $16 + 17 + 18 = 51$."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "4e-maths-03-balance"
+      ]
+    },
+    {
+      "titre": "Les équations-produits",
+      "introduction": [
+        "Certaines équations se présentent sous la forme d'un produit égal à zéro. Elles sont très simples à résoudre grâce à une propriété fondamentale."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Produit nul",
+          "contenu": [
+            "Un produit de facteurs est **nul si et seulement si l'un au moins de ses facteurs est nul** : $A \\times B = 0$ équivaut à $A = 0$ ou $B = 0$. On résout donc chaque facteur séparément.",
+            "Exemple : $(3x - 9)(x + 4) = 0$ équivaut à $3x - 9 = 0$ ou $x + 4 = 0$, soit $x = 3$ ou $x = -4$. L'ensemble des solutions est $S = \\{-4\\ ;\\ 3\\}$."
+          ],
+          "formules": [
+            "A \\times B = 0 \\iff A = 0 \\text{ ou } B = 0"
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Une équation-produit à deux facteurs",
+              "enonce": "Résoudre $(2x + 1)(5 - x) = 0$.",
+              "etapes": [
+                "Un produit est nul si l'un de ses facteurs est nul : $2x + 1 = 0$ ou $5 - x = 0$.",
+                "Première équation : $2x = -1$, donc $x = -\\frac{1}{2}$.",
+                "Seconde équation : $5 = x$, donc $x = 5$."
+              ],
+              "conclusion": "$S = \\left\\{-\\frac{1}{2}\\ ;\\ 5\\right\\}$."
+            }
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Se ramener à une équation-produit",
+          "contenu": [
+            "Si l'équation n'est pas déjà un produit, on met tout dans un seul membre et on **factorise**. Exemples : $x^2 - 4x = 0$ s'écrit $x(x - 4) = 0$, donc $x = 0$ ou $x = 4$. $x^2 - 25 = 0$ s'écrit $(x - 5)(x + 5) = 0$, donc $x = 5$ ou $x = -5$.",
+            "On ne simplifie jamais par $x$ en divisant les deux membres : en passant de $x^2 = 4x$ à $x = 4$, on perdrait la solution $x = 0$."
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Résoudre un problème par une équation",
+      "introduction": [
+        "La plupart des problèmes concrets se résolvent en suivant toujours les mêmes étapes."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Les étapes de la résolution",
+          "contenu": [
+            "On commence par **choisir l'inconnue** avec une phrase précise (\"soit $x$ le nombre d'années\"). On traduit ensuite l'énoncé par une **équation**, on la **résout**, on **vérifie** que la solution convient à l'énoncé (un âge ne peut pas être négatif) et on termine par une **phrase de réponse** claire, avec l'unité (années, FCFA, kilomètres)."
+          ],
+          "tableau": {
+            "titre": "Résoudre un problème en cinq étapes",
+            "headers": [
+              "Étape",
+              "Ce que l’on fait",
+              "Exemple (âges)"
+            ],
+            "rows": [
+              [
+                "1. Inconnue",
+                "On définit $x$ par une phrase",
+                "$x$ est le nombre d'années à attendre"
+              ],
+              [
+                "2. Équation",
+                "On traduit l’énoncé",
+                "$38 + x = 2(14 + x)$"
+              ],
+              [
+                "3. Résolution",
+                "On résout l’équation",
+                "$38 + x = 28 + 2x$ donc $x = 10$"
+              ],
+              [
+                "4. Vérification",
+                "On teste dans l’énoncé",
+                "Mère $48$ ans, Awa $24$ ans : $48 = 2 \\times 24$"
+              ],
+              [
+                "5. Réponse",
+                "On répond par une phrase",
+                "Dans 10 ans, la mère aura le double de l’âge d’Awa."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "3.2",
+          "titre": "Un exemple complet",
+          "contenu": [
+            "Awa a $14$ ans et sa mère $38$ ans. Dans combien d'années l'âge de la mère sera-t-il le double de celui d'Awa ? Soit $x$ le nombre d'années à attendre. Dans $x$ années, la mère aura $38 + x$ ans et Awa $14 + x$ ans. On résout $38 + x = 2(14 + x)$, c'est-à-dire $38 + x = 28 + 2x$, donc $x = 10$. Dans $10$ ans, la mère aura $48$ ans et Awa $24$ ans : $48 = 2 \\times 24$. La solution convient.",
+            "Deuxième exemple : au marché de Kaolack, $5$ kg de tomates et un sac de $2\\,000$ FCFA coûtent en tout $5\\,500$ FCFA. Soit $x$ le prix d'un kilo de tomates en FCFA. L'équation est $5x + 2\\,000 = 5\\,500$, donc $5x = 3\\,500$ et $x = 700$. Le kilo de tomates coûte $700$ FCFA. On vérifie : $5 \\times 700 + 2\\,000 = 5\\,500$."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Équations du premier degré",
+      "enonce": "Résoudre : a) $6x - 5 = 2x + 11$ ; b) $3(x - 2) = x + 4$ ; c) $5 - 2x = 3x - 10$.",
+      "corrige_etapes": [
+        "a) $6x - 2x = 11 + 5$, donc $4x = 16$ et $x = 4$. Vérification : $6 \\times 4 - 5 = 19$ et $2 \\times 4 + 11 = 19$. $S = \\{4\\}$.",
+        "b) On développe : $3x - 6 = x + 4$, donc $2x = 10$ et $x = 5$. Vérification : $3 \\times 3 = 9$ et $5 + 4 = 9$. $S = \\{5\\}$.",
+        "c) $5 + 10 = 3x + 2x$, donc $15 = 5x$ et $x = 3$. Vérification : $5 - 6 = -1$ et $9 - 10 = -1$. $S = \\{3\\}$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Équations avec des fractions",
+      "enonce": "Résoudre : a) $\\frac{x}{2} + \\frac{1}{3} = \\frac{5}{6}$ ; b) $\\frac{2x - 1}{3} = \\frac{x + 4}{2}$.",
+      "corrige_etapes": [
+        "a) On multiplie les deux membres par $6$ : $3x + 2 = 5$. Donc $3x = 3$ et $x = 1$. Vérification : $\\frac{1}{2} + \\frac{1}{3} = \\frac{5}{6}$.",
+        "b) On multiplie par $6$ : $2(2x - 1) = 3(x + 4)$, soit $4x - 2 = 3x + 12$. Donc $x = 14$.",
+        "Vérification : $\\frac{2 \\times 14 - 1}{3} = \\frac{27}{3} = 9$ et $\\frac{14 + 4}{2} = 9$. $S = \\{14\\}$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Équations-produits",
+      "enonce": "Résoudre : a) $(3x - 9)(x + 4) = 0$ ; b) $(2x + 1)(5 - x) = 0$ ; c) $x^2 - 25 = 0$ ; d) $x^2 - 4x = 0$.",
+      "corrige_etapes": [
+        "a) $3x - 9 = 0$ donne $x = 3$ ; $x + 4 = 0$ donne $x = -4$. $S = \\{-4\\ ;\\ 3\\}$.",
+        "b) $2x + 1 = 0$ donne $x = -\\frac{1}{2}$ ; $5 - x = 0$ donne $x = 5$. $S = \\left\\{-\\frac{1}{2}\\ ;\\ 5\\right\\}$.",
+        "c) $x^2 - 25 = (x - 5)(x + 5) = 0$ donc $x = 5$ ou $x = -5$.",
+        "d) $x^2 - 4x = x(x - 4) = 0$ donc $x = 0$ ou $x = 4$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Aucune solution ou toutes les valeurs",
+      "enonce": "Résoudre : a) $2x + 3 = 2x + 5$ ; b) $3(x - 1) + 4 = 3x + 1$ ; c) $5x - 3 = 5x + 2$. Que remarque-t-on ?",
+      "corrige_etapes": [
+        "a) On soustrait $2x$ : $3 = 5$, égalité fausse. L'équation n'a aucune solution : $S = \\varnothing$.",
+        "b) On développe : $3x - 3 + 4 = 3x + 1$, soit $3x + 1 = 3x + 1$. L'égalité est toujours vraie : tout nombre est solution.",
+        "c) On soustrait $5x$ : $-3 = 2$, égalité fausse. Aucune solution : $S = \\varnothing$.",
+        "On remarque que lorsque les termes en $x$ disparaissent, il ne reste qu’une égalité entre nombres, vraie ou fausse."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Problème d’âges",
+      "enonce": "Awa a $14$ ans et sa mère $38$ ans. 1) Dans combien d'années l'âge de la mère sera-t-il le double de celui d'Awa ? 2) Il y a combien d'années l'âge de la mère était-il le triple de celui d'Awa ?",
+      "corrige_etapes": [
+        "1) Soit $x$ le nombre d'années à attendre. On a $38 + x = 2(14 + x) = 28 + 2x$, donc $x = 10$. Dans $10$ ans, la mère aura $48$ ans et Awa $24$ ans : $48 = 2 \\times 24$.",
+        "2) Soit $y$ le nombre d'années écoulées. On a $38 - y = 3(14 - y) = 42 - 3y$, donc $2y = 4$ et $y = 2$.",
+        "Vérification : il y a $2$ ans, la mère avait $36$ ans et Awa $12$ ans, et $36 = 3 \\times 12$. La réponse est donc : il y a $2$ ans."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Problème : choisir entre deux taxis à Dakar",
+      "enonce": "À Dakar, le taxi A facture $500$ FCFA de prise en charge plus $250$ FCFA par kilomètre. Le taxi B facture $300$ FCFA par kilomètre sans prise en charge. 1) Exprimer en fonction du nombre $d$ de kilomètres le prix $P_A$ du taxi A et le prix $P_B$ du taxi B. 2) Pour quelle distance les deux taxis coûtent-ils le même prix ? 3) Comparer les prix pour $15$ km, puis pour $6$ km.",
+      "corrige_etapes": [
+        "1) $P_A = 500 + 250d$ et $P_B = 300d$.",
+        "2) Les prix sont égaux si $500 + 250d = 300d$, donc $500 = 50d$ et $d = 10$. Pour $10$ km, chaque taxi coûte $3\\,000$ FCFA.",
+        "3) Pour $d = 15$ : $P_A = 500 + 250 \\times 15 = 4\\,250$ FCFA et $P_B = 300 \\times 15 = 4\\,500$ FCFA. Le taxi A est moins cher de $250$ FCFA.",
+        "Pour $d = 6$ : $P_A = 500 + 1\\,500 = 2\\,000$ FCFA et $P_B = 1\\,800$ FCFA. Le taxi B est moins cher de $200$ FCFA. Le taxi A devient donc avantageux au-delà de $10$ km."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "La solution de $x + 7 = 12$ est :",
+      "options": [
+        "$x = 5$",
+        "$x = 19$",
+        "$x = -5$",
+        "$x = 7$"
+      ],
+      "correctIndex": 0,
+      "explanation": "On soustrait $7$ aux deux membres : $x = 12 - 7 = 5$."
+    },
+    {
+      "question": "La solution de $3x = 18$ est :",
+      "options": [
+        "$x = 15$",
+        "$x = 21$",
+        "$x = 6$",
+        "$x = 54$"
+      ],
+      "correctIndex": 2,
+      "explanation": "On divise les deux membres par $3$ : $x = 6$."
+    },
+    {
+      "question": "La solution de $2x - 5 = 9$ est :",
+      "options": [
+        "$x = 2$",
+        "$x = 7$",
+        "$x = 4$",
+        "$x = 14$"
+      ],
+      "correctIndex": 1,
+      "explanation": "On ajoute $5$ : $2x = 14$, puis on divise par $2$ : $x = 7$."
+    },
+    {
+      "question": "La solution de $6x - 5 = 2x + 11$ est :",
+      "options": [
+        "$x = 4$",
+        "$x = 3$",
+        "$x = 1{,}5$",
+        "$x = 16$"
+      ],
+      "correctIndex": 0,
+      "explanation": "On obtient $4x = 16$, donc $x = 4$."
+    },
+    {
+      "question": "Quelle est la solution de $3(x - 2) = x + 4$ ?",
+      "options": [
+        "$x = 1$",
+        "$x = 3$",
+        "$x = 5$",
+        "$x = 7$"
+      ],
+      "correctIndex": 2,
+      "explanation": "On développe : $3x - 6 = x + 4$, donc $2x = 10$ et $x = 5$."
+    },
+    {
+      "question": "L'équation $2x + 3 = 2x + 5$ a :",
+      "options": [
+        "une solution : $x = 1$",
+        "aucune solution",
+        "une infinité de solutions",
+        "deux solutions"
+      ],
+      "correctIndex": 1,
+      "explanation": "On obtient $3 = 5$, égalité fausse : aucune solution."
+    },
+    {
+      "question": "Les solutions de $(3x - 9)(x + 4) = 0$ sont :",
+      "options": [
+        "$3$ et $-4$",
+        "$-3$ et $4$",
+        "$9$ et $4$",
+        "seulement $3$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$3x - 9 = 0$ donne $x = 3$ ; $x + 4 = 0$ donne $x = -4$."
+    },
+    {
+      "question": "Les solutions de $x^2 - 25 = 0$ sont :",
+      "options": [
+        "seulement $5$",
+        "$5$ et $-5$",
+        "$25$ et $-25$",
+        "aucune"
+      ],
+      "correctIndex": 1,
+      "explanation": "$x^2 - 25 = (x - 5)(x + 5)$ s'annule pour $x = 5$ ou $x = -5$."
+    },
+    {
+      "question": "Les solutions de $x^2 - 4x = 0$ sont :",
+      "options": [
+        "seulement $4$",
+        "$2$ et $-2$",
+        "$0$ et $4$",
+        "$0$ et $-4$"
+      ],
+      "correctIndex": 2,
+      "explanation": "On factorise : $x(x - 4) = 0$, donc $x = 0$ ou $x = 4$."
+    },
+    {
+      "question": "Quelle est la première étape pour résoudre un problème ?",
+      "options": [
+        "Résoudre l’équation",
+        "Écrire la réponse",
+        "Choisir et définir l’inconnue",
+        "Vérifier la solution"
+      ],
+      "correctIndex": 2,
+      "explanation": "On commence par définir l’inconnue avec une phrase précise."
+    },
+    {
+      "question": "Pour $\\frac{x}{2} + \\frac{1}{3} = \\frac{5}{6}$, par quel nombre multiplie-t-on les deux membres ?",
+      "options": [
+        "$2$",
+        "$3$",
+        "$5$",
+        "$6$"
+      ],
+      "correctIndex": 3,
+      "explanation": "Le plus petit dénominateur commun de $2$, $3$ et $6$ est $6$."
+    }
+  ],
+  "fiche_memo": [
+    "Une équation est une égalité avec une inconnue ; une solution est une valeur qui la rend vraie.",
+    "On ne change pas les solutions en ajoutant ou soustrayant le même nombre, ou en multipliant ou divisant par un même nombre non nul.",
+    "Pour résoudre : développer, réduire, regrouper les $x$ d’un côté, diviser par le coefficient de $x$, puis vérifier.",
+    "Si l’on obtient une égalité fausse entre nombres, il n’y a aucune solution ; si elle est toujours vraie, tout nombre est solution.",
+    "Un produit est nul si l'un de ses facteurs est nul : $A \\times B = 0$ équivaut à $A = 0$ ou $B = 0$.",
+    "Pour un problème : inconnue, équation, résolution, vérification, phrase de réponse."
+  ],
+  "lexique": [
+    {
+      "terme": "Équation",
+      "definition": "Égalité contenant une inconnue."
+    },
+    {
+      "terme": "Inconnue",
+      "definition": "Lettre, souvent $x$, qui représente le nombre cherché."
+    },
+    {
+      "terme": "Solution",
+      "definition": "Valeur de l’inconnue qui rend l’égalité vraie."
+    },
+    {
+      "terme": "Membre",
+      "definition": "Chacun des deux côtés du signe égal."
+    },
+    {
+      "terme": "Équations équivalentes",
+      "definition": "Équations qui ont exactement les mêmes solutions."
+    },
+    {
+      "terme": "Équation-produit",
+      "definition": "Équation de la forme $A \\times B = 0$."
+    },
+    {
+      "terme": "Ensemble des solutions",
+      "definition": "Ensemble noté $S$ qui regroupe toutes les solutions d’une équation."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Que signifie résoudre une équation ?",
+      "back": "Trouver toutes les valeurs de l’inconnue pour lesquelles l’égalité est vraie."
+    },
+    {
+      "tag": "Règle",
+      "front": "Que peut-on faire aux deux membres d’une équation ?",
+      "back": "Ajouter ou soustraire le même nombre, multiplier ou diviser par le même nombre non nul."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment résoudre $ax + b = c$ ?",
+      "back": "On soustrait $b$ puis on divise par $a$ : $x = \\frac{c - b}{a}$."
+    },
+    {
+      "tag": "Règle",
+      "front": "Quand un produit est-il nul ?",
+      "back": "Quand l’un de ses facteurs est nul."
+    },
+    {
+      "tag": "Piège",
+      "front": "Que se passe-t-il si l’on obtient $3 = 5$ ?",
+      "back": "L’équation n’a aucune solution ($S = \\varnothing$)."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Quelles sont les étapes d’un problème ?",
+      "back": "Inconnue, équation, résolution, vérification, phrase de réponse."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Activités numériques",
+  "resume_court": "Les équations à une inconnue en classe de quatrième : règles d'équivalence, équations du premier degré dans Q, cas sans solution, équations-produits et mise en équation d'un problème.",
+  "schemas": [
+    {
+      "id": "4e-maths-03-balance",
+      "titre": "L’équation 3x + 2 = 11 vue comme une balance en équilibre",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Balance en équilibre illustrant la résolution de 3x + 2 = 11 en retirant 2 puis en divisant par 3\" style=\"max-width:100%;height:auto\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">Une équation est une balance en équilibre</text>\n  <g stroke=\"#0F172A\" stroke-width=\"3\" fill=\"none\">\n    <line x1=\"140\" y1=\"90\" x2=\"580\" y2=\"90\"/>\n    <line x1=\"360\" y1=\"90\" x2=\"360\" y2=\"250\"/>\n    <line x1=\"300\" y1=\"250\" x2=\"420\" y2=\"250\"/>\n  </g>\n  <circle cx=\"360\" cy=\"90\" r=\"7\" fill=\"#0F172A\"/>\n  <g stroke=\"#0F172A\" stroke-width=\"2\" fill=\"none\">\n    <path d=\"M140 90 L110 160 L250 160 L220 90\"/>\n    <path d=\"M500 90 L470 160 L610 160 L580 90\"/>\n  </g>\n  <rect x=\"112\" y=\"162\" width=\"136\" height=\"44\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <rect x=\"472\" y=\"162\" width=\"136\" height=\"44\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0F172A\">\n    <text x=\"180\" y=\"192\">3x + 2</text>\n    <text x=\"540\" y=\"192\">11</text>\n  </g>\n  <text x=\"360\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#E85D3F\">=</text>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\" text-anchor=\"middle\">\n    <text x=\"180\" y=\"236\">1) On retire 2 de chaque côté : 3x = 9</text>\n    <text x=\"540\" y=\"236\">2) On divise par 3 : x = 3</text>\n  </g>\n  <text x=\"360\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12.5\" fill=\"#0F172A\">Ce que l'on fait d'un côté, on le fait de l'autre : la balance reste en équilibre.</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "On retire $2$ de chaque plateau : l'équilibre est conservé et $3x = 9$."
+        },
+        {
+          "num": 2,
+          "label": "On divise chaque plateau par $3$ : $x = 3$."
+        }
+      ]
+    }
+  ]
+}

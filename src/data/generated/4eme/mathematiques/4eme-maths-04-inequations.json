@@ -1,0 +1,496 @@
+{
+  "id": "4eme-maths-04-inequations",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "mathematiques",
+  "numero_chapitre": 4,
+  "titre_chapitre": "Inéquations et systèmes de deux inéquations à une inconnue",
+  "duree_heures": 6,
+  "objectifs_pedagogiques": [
+    "Résoudre une inéquation du premier degré à une inconnue en respectant le sens de l’inégalité.",
+    "Représenter l’ensemble des solutions sur une droite graduée en utilisant correctement les crochets.",
+    "Résoudre un système de deux inéquations à une inconnue par intersection des solutions.",
+    "Mettre un problème en inéquation et interpréter la solution."
+  ],
+  "prerequis": [
+    "Comparaison de nombres relatifs et de nombres rationnels.",
+    "Résolution d’une équation du premier degré à une inconnue.",
+    "Règle des signes."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel nombre est supérieur à $-2$ ?",
+      "options": [
+        "$-5$",
+        "$-3$",
+        "$-1$",
+        "$-2$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sur la droite graduée, $-1$ est à droite de $-2$ : $-1 > -2$."
+    },
+    {
+      "question": "Résoudre $x + 2 = 7$ donne :",
+      "options": [
+        "$x = 9$",
+        "$x = 5$",
+        "$x = -5$",
+        "$x = 14$"
+      ],
+      "correctIndex": 1,
+      "explanation": "On soustrait $2$ aux deux membres : $x = 5$."
+    },
+    {
+      "question": "Que vaut $(-2) \\times 3$ ?",
+      "options": [
+        "$6$",
+        "$-6$",
+        "$5$",
+        "$-5$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le produit d’un négatif par un positif est négatif : $-6$."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Ordre et inéquation du premier degré",
+      "introduction": [
+        "Un élève de Thiès dispose de $15\\,000$ FCFA et veut acheter des paquets d'arachides. Combien peut-il en prendre au maximum ? La réponse n'est pas une valeur exacte mais un ensemble de valeurs possibles : c'est le rôle des inéquations."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Ordre et opérations",
+          "contenu": [
+            "Une **inégalité** compare deux nombres avec l'un des signes $<$, $>$, $\\le$ ou $\\ge$. Si $a < b$, on peut ajouter ou soustraire un même nombre aux deux membres sans changer le sens : $a + c < b + c$.",
+            "On peut aussi multiplier ou diviser par un même nombre **strictement positif** sans changer le sens : si $a < b$ et $c > 0$, alors $ac < bc$. En revanche, si l'on multiplie ou divise par un nombre **strictement négatif**, le sens de l'inégalité **change** : si $a < b$ et $c < 0$, alors $ac > bc$. Exemple : $-3 < 2$ mais $(-3) \\times (-2) = 6 > 2 \\times (-2) = -4$.",
+            "Pour comprendre ce changement de sens, on peut penser à des températures : $-3$ °C est plus froid que $2$ °C. Si l'on prend les opposés, on passe à $3$ °C et $-2$ °C, et l'ordre est inversé : $3$ est plus grand que $-2$. Prendre l'opposé revient à multiplier par $-1$."
+          ],
+          "formules": [
+            "a < b \\Rightarrow a + c < b + c",
+            "a < b \\text{ et } c > 0 \\Rightarrow ac < bc",
+            "a < b \\text{ et } c < 0 \\Rightarrow ac > bc"
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Résoudre une inéquation du premier degré",
+          "contenu": [
+            "Une **inéquation** est une inégalité contenant une inconnue. **Résoudre** l'inéquation, c'est trouver toutes les valeurs de $x$ qui la rendent vraie ; elles forment l'**ensemble des solutions**. On procède comme pour une équation, avec une seule précaution : le sens change quand on multiplie ou divise par un nombre négatif.",
+            "Exemple 1 : $5x + 2 \\le 2x - 7$. On soustrait $2x$ puis $2$ : $3x \\le -9$. On divise par $3$ (positif) : $x \\le -3$.",
+            "Exemple 2 : $4 - 3x > 16$. On soustrait $4$ : $-3x > 12$. On divise par $-3$ (négatif) : le sens change, donc $x < -4$."
+          ],
+          "attention": "Méthode et pièges fréquents : l'erreur la plus courante est d'oublier de retourner le signe quand on divise par un nombre négatif. Contrôle toujours avec un nombre : pour $4 - 3x > 16$, $x = -5$ donne $4 + 15 = 19 > 16$ (vrai) alors que $x = 0$ donne $4 > 16$ (faux), ce qui confirme $x < -4$.",
+          "methode": {
+            "titre": "Résoudre une inéquation",
+            "etapes": [
+              "On développe et on réduit chaque membre.",
+              "On isole les termes en $x$ d’un côté et les nombres de l’autre.",
+              "On divise par le coefficient de $x$ en changeant le sens s’il est négatif.",
+              "On écrit l’ensemble des solutions et on le représente sur la droite graduée."
+            ]
+          }
+        },
+        {
+          "numero": "1.3",
+          "titre": "Représenter les solutions sur une droite graduée",
+          "contenu": [
+            "On colorie la partie de la droite qui correspond aux solutions. À chaque borne, on place un **crochet** : il est tourné vers la partie coloriée si la borne est **comprise** ($\\le$ ou $\\ge$), et tourné vers l'extérieur si elle est **exclue** ($<$ ou $>$). On écrit aussi les solutions avec un intervalle : $x \\le -3$ se note $x \\in ]-\\infty\\ ;\\ -3]$ et $x < -4$ se note $x \\in ]-\\infty\\ ;\\ -4[$.",
+            "Un crochet est toujours tourné vers l'extérieur du côté de $-\\infty$ ou de $+\\infty$, car l'infini n'est jamais atteint."
+          ],
+          "tableau": {
+            "titre": "Lire et écrire un ensemble de solutions",
+            "headers": [
+              "Inégalité",
+              "Crochet à la borne",
+              "Intervalle"
+            ],
+            "rows": [
+              [
+                "$x \\ge 2$",
+                "tourné vers la solution (borne comprise)",
+                "$[2\\ ;\\ +\\infty[$"
+              ],
+              [
+                "$x > 2$",
+                "tourné vers l’extérieur (borne exclue)",
+                "$]2\\ ;\\ +\\infty[$"
+              ],
+              [
+                "$x \\le -3$",
+                "tourné vers la solution (borne comprise)",
+                "$]-\\infty\\ ;\\ -3]$"
+              ],
+              [
+                "$x < 5$",
+                "tourné vers l’extérieur (borne exclue)",
+                "$]-\\infty\\ ;\\ 5[$"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Systèmes de deux inéquations",
+      "introduction": [
+        "Souvent, une même inconnue doit vérifier **deux** conditions en même temps. On parle alors d'un système de deux inéquations."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Résoudre un système par intersection",
+          "contenu": [
+            "Les solutions d'un système sont les nombres qui vérifient **les deux** inéquations à la fois. On résout chaque inéquation séparément, on représente les deux ensembles sur la même droite graduée, puis on garde la partie **commune** : c'est l'**intersection** des deux ensembles.",
+            "Exemple : $\\begin{cases} 2x - 1 \\ge 3 \\\\ x + 2 < 7 \\end{cases}$. La première donne $2x \\ge 4$, donc $x \\ge 2$. La seconde donne $x < 5$. Les nombres qui vérifient les deux conditions sont ceux de l'intervalle $[2\\ ;\\ 5[$ (voir le schéma).",
+            "Exemple concret : une pirogue du Sine-Saloum transporte au plus $20$ personnes, et le propriétaire ne la fait partir qu'avec au moins $8$ passagers. Le nombre $x$ de passagers vérifie le système $x \\ge 8$ et $x \\le 20$, c'est-à-dire $x \\in [8\\ ;\\ 20]$ : les deux bornes sont comprises."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Un système de deux inéquations",
+              "enonce": "Résoudre $\\begin{cases} 3x + 1 > 10 \\\\ 2x - 3 < 5 \\end{cases}$.",
+              "etapes": [
+                "Première inéquation : $3x > 9$, donc $x > 3$.",
+                "Seconde inéquation : $2x < 8$, donc $x < 4$.",
+                "On cherche les nombres qui vérifient $x > 3$ et $x < 4$ à la fois."
+              ],
+              "conclusion": "L'ensemble des solutions est $]3\\ ;\\ 4[$."
+            }
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Quand il n’y a aucune solution",
+          "contenu": [
+            "Les deux ensembles de solutions n'ont parfois aucun point commun. Pour $\\begin{cases} x - 2 > 3 \\\\ x + 1 < 2 \\end{cases}$, on trouve $x > 5$ et $x < 1$ : aucun nombre n'est à la fois supérieur à $5$ et inférieur à $1$. Le système n'a pas de solution, ce que l'on note $S = \\varnothing$ (ensemble vide).",
+            "On peut aussi chercher des solutions particulières : les **entiers** solutions de $[2\\ ;\\ 5[$ sont $2$, $3$ et $4$ (le $5$ est exclu)."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "4e-maths-04-systeme"
+      ]
+    },
+    {
+      "titre": "Résoudre un problème par une inéquation",
+      "introduction": [
+        "La démarche est la même que pour une équation : on choisit l'inconnue, on traduit l'énoncé, on résout, puis on interprète le résultat."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Mettre un problème en inéquation",
+          "contenu": [
+            "Les expressions \"au plus\", \"au maximum\", \"ne dépasse pas\" se traduisent par $\\le$ ; \"au moins\", \"au minimum\" par $\\ge$ ; \"strictement moins de\" par $<$ et \"strictement plus de\" par $>$.",
+            "Exemple : un élève de Thiès a $15\\,000$ FCFA. Il paie $1\\,500$ FCFA de transport et achète des paquets d'arachides à $250$ FCFA l'un. Soit $x$ le nombre de paquets. La condition est $1\\,500 + 250x \\le 15\\,000$, donc $250x \\le 13\\,500$ et $x \\le 54$. Comme $x$ est un nombre entier de paquets, il peut en acheter au maximum $54$. On vérifie : $1\\,500 + 250 \\times 54 = 15\\,000$."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Interpréter la solution",
+          "contenu": [
+            "La solution d'une inéquation est souvent un intervalle, mais la réponse à un problème dépend du contexte. Un nombre de paquets doit être un **entier positif** : on retient donc les entiers de l'intervalle trouvé. Une durée peut au contraire prendre toutes les valeurs d'un intervalle. On termine toujours par une phrase de réponse qui précise l'unité."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Résoudre des inéquations",
+      "enonce": "Résoudre et représenter les solutions : a) $5x + 2 \\le 2x - 7$ ; b) $4 - 3x > 16$ ; c) $2(x - 1) < x + 5$.",
+      "corrige_etapes": [
+        "a) $5x - 2x \\le -7 - 2$, donc $3x \\le -9$ et $x \\le -3$. Solutions : $]-\\infty\\ ;\\ -3]$, avec le crochet en $-3$ tourné vers la gauche.",
+        "b) $-3x > 16 - 4 = 12$. On divise par $-3$ et on change le sens : $x < -4$. Solutions : $]-\\infty\\ ;\\ -4[$.",
+        "c) On développe : $2x - 2 < x + 5$, donc $x < 7$. Solutions : $]-\\infty\\ ;\\ 7[$. Test : pour $x = 0$, $-2 < 5$ est vrai."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Inéquations avec des fractions",
+      "enonce": "Résoudre : a) $\\frac{x}{2} - 1 \\ge \\frac{1}{3}$ ; b) $\\frac{x - 1}{3} < \\frac{x + 2}{2}$.",
+      "corrige_etapes": [
+        "a) On multiplie par $6$ (positif) : $3x - 6 \\ge 2$, donc $3x \\ge 8$ et $x \\ge \\frac{8}{3}$. Solutions : $\\left[\\frac{8}{3}\\ ;\\ +\\infty\\right[$.",
+        "b) On multiplie par $6$ : $2(x - 1) < 3(x + 2)$, soit $2x - 2 < 3x + 6$, donc $-x < 8$. On multiplie par $-1$ et on change le sens : $x > -8$.",
+        "Test pour b) avec $x = 0$ : $-\\frac{1}{3} < 1$ est vrai, et $0 > -8$ est bien vrai."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Systèmes de deux inéquations",
+      "enonce": "Résoudre : a) $\\begin{cases} 2x - 1 \\ge 3 \\\\ x + 2 < 7 \\end{cases}$ ; b) $\\begin{cases} 3x + 1 > 10 \\\\ 2x - 3 < 5 \\end{cases}$ ; c) $\\begin{cases} x - 2 > 3 \\\\ x + 1 < 2 \\end{cases}$.",
+      "corrige_etapes": [
+        "a) $2x \\ge 4$ donne $x \\ge 2$ ; $x < 5$. Intersection : $[2\\ ;\\ 5[$.",
+        "b) $3x > 9$ donne $x > 3$ ; $2x < 8$ donne $x < 4$. Intersection : $]3\\ ;\\ 4[$.",
+        "c) $x > 5$ et $x < 1$ : aucun nombre n'est à la fois supérieur à $5$ et inférieur à $1$. Le système n'a pas de solution : $S = \\varnothing$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Entiers solutions",
+      "enonce": "1) Donner les entiers naturels solutions de $\\begin{cases} 2x - 1 \\ge 3 \\\\ x + 2 < 7 \\end{cases}$. 2) Donner les entiers relatifs solutions de $\\begin{cases} 3x - 5 \\le 7 \\\\ x > -2 \\end{cases}$.",
+      "corrige_etapes": [
+        "1) Les solutions sont les nombres de $[2\\ ;\\ 5[$. Les entiers naturels de cet intervalle sont $2$, $3$ et $4$.",
+        "2) $3x \\le 12$ donne $x \\le 4$ ; la seconde condition est $x > -2$. Les solutions sont les nombres de $]-2\\ ;\\ 4]$.",
+        "Les entiers relatifs de cet intervalle sont $-1$, $0$, $1$, $2$, $3$ et $4$. Le nombre $-2$ est exclu et $4$ est compris : il y a $6$ entiers solutions."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Le budget de Moussa à Thiès",
+      "enonce": "Moussa dispose de $15\\,000$ FCFA. Il paie $1\\,500$ FCFA de transport et achète des paquets d'arachides à $250$ FCFA l'un. 1) Combien de paquets peut-il acheter au maximum ? 2) Il veut garder au moins $2\\,000$ FCFA : combien de paquets au maximum ?",
+      "corrige_etapes": [
+        "1) Soit $x$ le nombre de paquets. La dépense est $1\\,500 + 250x$, qui ne doit pas dépasser $15\\,000$ : $250x \\le 13\\,500$, donc $x \\le 54$. Moussa peut acheter au maximum $54$ paquets.",
+        "Vérification : $1\\,500 + 250 \\times 54 = 15\\,000$ FCFA, il ne reste rien.",
+        "2) La dépense doit rester inférieure ou égale à $15\\,000 - 2\\,000 = 13\\,000$ FCFA : $1\\,500 + 250x \\le 13\\,000$, donc $250x \\le 11\\,500$ et $x \\le 46$. Il peut acheter au maximum $46$ paquets, et il lui reste alors $15\\,000 - (1\\,500 + 11\\,500) = 2\\,000$ FCFA."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Problème : deux offres de téléphone à Dakar",
+      "enonce": "À Dakar, l'offre A coûte $2\\,000$ FCFA d'abonnement plus $25$ FCFA par minute. L'offre B coûte $50$ FCFA par minute, sans abonnement. 1) Exprimer en fonction du nombre $m$ de minutes le prix $P_A$ de l'offre A et le prix $P_B$ de l'offre B. 2) Résoudre $P_B < P_A$ et conclure. 3) Calculer les deux prix pour $60$ minutes, puis pour $100$ minutes.",
+      "corrige_etapes": [
+        "1) $P_A = 2\\,000 + 25m$ et $P_B = 50m$.",
+        "2) $P_B < P_A$ équivaut à $50m < 2\\,000 + 25m$, donc $25m < 2\\,000$ et $m < 80$. L'offre B est moins chère quand on téléphone moins de $80$ minutes ; elles sont égales à $80$ minutes ; l'offre A est moins chère au-delà.",
+        "3) Pour $60$ minutes : $P_A = 2\\,000 + 1\\,500 = 3\\,500$ FCFA et $P_B = 3\\,000$ FCFA ; B est moins chère.",
+        "Pour $100$ minutes : $P_A = 2\\,000 + 2\\,500 = 4\\,500$ FCFA et $P_B = 5\\,000$ FCFA ; A est moins chère. Ces calculs confirment le seuil de $80$ minutes."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Si $a < b$, alors $-2a$ et $-2b$ vérifient :",
+      "options": [
+        "$-2a < -2b$",
+        "$-2a > -2b$",
+        "$-2a = -2b$",
+        "on ne peut pas savoir"
+      ],
+      "correctIndex": 1,
+      "explanation": "On multiplie par un nombre négatif : le sens de l’inégalité change."
+    },
+    {
+      "question": "La solution de $x + 3 < 7$ est :",
+      "options": [
+        "$x < 4$",
+        "$x > 4$",
+        "$x < 10$",
+        "$x > 10$"
+      ],
+      "correctIndex": 0,
+      "explanation": "On soustrait $3$ : $x < 4$."
+    },
+    {
+      "question": "La solution de $-2x < 6$ est :",
+      "options": [
+        "$x < -3$",
+        "$x > -3$",
+        "$x < 3$",
+        "$x > 3$"
+      ],
+      "correctIndex": 1,
+      "explanation": "On divise par $-2$ et on change le sens : $x > -3$."
+    },
+    {
+      "question": "La solution de $5x + 2 \\le 2x - 7$ est :",
+      "options": [
+        "$x \\le -3$",
+        "$x \\ge -3$",
+        "$x \\le 3$",
+        "$x \\ge 3$"
+      ],
+      "correctIndex": 0,
+      "explanation": "On obtient $3x \\le -9$, donc $x \\le -3$."
+    },
+    {
+      "question": "La solution de $4 - 3x > 16$ est :",
+      "options": [
+        "$x > -4$",
+        "$x < 4$",
+        "$x < -4$",
+        "$x > 4$"
+      ],
+      "correctIndex": 2,
+      "explanation": "On obtient $-3x > 12$ ; on divise par $-3$ et on change le sens : $x < -4$."
+    },
+    {
+      "question": "L'inégalité $x \\ge 2$ s'écrit avec un intervalle :",
+      "options": [
+        "$]2\\ ;\\ +\\infty[$",
+        "$[2\\ ;\\ +\\infty[$",
+        "$]-\\infty\\ ;\\ 2]$",
+        "$]-\\infty\\ ;\\ 2[$"
+      ],
+      "correctIndex": 1,
+      "explanation": "La borne $2$ est comprise (crochet fermé) et on va vers $+\\infty$."
+    },
+    {
+      "question": "Pour $x < 5$, le crochet à la borne $5$ est :",
+      "options": [
+        "tourné vers la solution",
+        "tourné vers l’extérieur",
+        "absent",
+        "doublé"
+      ],
+      "correctIndex": 1,
+      "explanation": "La borne est exclue : le crochet est tourné vers l’extérieur de la partie coloriée."
+    },
+    {
+      "question": "Les solutions de $\\begin{cases} x \\ge 2 \\\\ x < 5 \\end{cases}$ forment :",
+      "options": [
+        "$]2\\ ;\\ 5[$",
+        "$[2\\ ;\\ 5]$",
+        "$[2\\ ;\\ 5[$",
+        "$]2\\ ;\\ 5]$"
+      ],
+      "correctIndex": 2,
+      "explanation": "On garde les nombres vérifiant les deux conditions : $2$ compris, $5$ exclu."
+    },
+    {
+      "question": "Le système $\\begin{cases} x > 4 \\\\ x < 1 \\end{cases}$ a :",
+      "options": [
+        "une solution",
+        "une infinité de solutions",
+        "aucune solution",
+        "deux solutions"
+      ],
+      "correctIndex": 2,
+      "explanation": "Aucun nombre n’est à la fois supérieur à $4$ et inférieur à $1$."
+    },
+    {
+      "question": "Combien d'entiers naturels sont solutions de $1 < x \\le 4$ ?",
+      "options": [
+        "$2$",
+        "$3$",
+        "$4$",
+        "$5$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les entiers sont $2$, $3$ et $4$."
+    },
+    {
+      "question": "\"Au plus $54$ paquets\" se traduit par :",
+      "options": [
+        "$x < 54$",
+        "$x \\le 54$",
+        "$x \\ge 54$",
+        "$x > 54$"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"Au plus\" signifie \"inférieur ou égal\"."
+    }
+  ],
+  "fiche_memo": [
+    "Ajouter ou soustraire un même nombre, multiplier ou diviser par un nombre positif ne change pas le sens d’une inégalité.",
+    "Multiplier ou diviser par un nombre négatif change le sens de l’inégalité.",
+    "On résout une inéquation comme une équation, puis on écrit l'ensemble des solutions, par exemple $]-\\infty\\ ;\\ -3]$.",
+    "Le crochet est tourné vers la solution quand la borne est comprise, vers l’extérieur quand elle est exclue.",
+    "Un système de deux inéquations se résout par intersection des deux ensembles de solutions ; il peut n’avoir aucune solution.",
+    "\"Au plus\" se traduit par $\\le$ et \"au moins\" par $\\ge$ ; une solution doit être adaptée au contexte (entier, positif)."
+  ],
+  "lexique": [
+    {
+      "terme": "Inégalité",
+      "definition": "Comparaison de deux nombres avec $<$, $>$, $\\le$ ou $\\ge$."
+    },
+    {
+      "terme": "Inéquation",
+      "definition": "Inégalité contenant une inconnue."
+    },
+    {
+      "terme": "Ensemble des solutions",
+      "definition": "Ensemble de toutes les valeurs de l’inconnue qui rendent l’inéquation vraie."
+    },
+    {
+      "terme": "Intervalle",
+      "definition": "Ensemble de tous les nombres compris entre deux bornes, comme $[2\\ ;\\ 5[$."
+    },
+    {
+      "terme": "Borne",
+      "definition": "Nombre qui limite un intervalle ; elle est comprise ou exclue."
+    },
+    {
+      "terme": "Système d’inéquations",
+      "definition": "Ensemble de deux inéquations que l’inconnue doit vérifier en même temps."
+    },
+    {
+      "terme": "Intersection",
+      "definition": "Partie commune à deux ensembles."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Règle",
+      "front": "Que se passe-t-il quand on multiplie une inégalité par un nombre négatif ?",
+      "back": "Le sens de l’inégalité change."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment résoudre $4 - 3x > 16$ ?",
+      "back": "$-3x > 12$ puis on divise par $-3$ en changeant le sens : $x < -4$."
+    },
+    {
+      "tag": "Notation",
+      "front": "Comment écrire $x \\le -3$ avec un intervalle ?",
+      "back": "$]-\\infty\\ ;\\ -3]$ : le crochet en $-3$ est tourné vers la solution."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment résoudre un système de deux inéquations ?",
+      "back": "On résout chaque inéquation puis on garde l’intersection des solutions."
+    },
+    {
+      "tag": "Vocabulaire",
+      "front": "Que signifie \"au plus\" ?",
+      "back": "Inférieur ou égal : le signe $\\le$."
+    },
+    {
+      "tag": "Piège",
+      "front": "Que peut-on dire si les deux ensembles de solutions n’ont rien en commun ?",
+      "back": "Le système n’a pas de solution : $S = \\varnothing$."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Activités numériques",
+  "resume_court": "Les inéquations en classe de quatrième : ordre et opérations, résolution d'une inéquation du premier degré, représentation des solutions sur une droite graduée, systèmes de deux inéquations et problèmes.",
+  "schemas": [
+    {
+      "id": "4e-maths-04-systeme",
+      "titre": "Un système de deux inéquations résolu sur la droite graduée",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 230\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Droite graduée montrant l'ensemble des solutions du système x supérieur ou égal à 2 et x strictement inférieur à 5\" style=\"max-width:100%;height:auto\">\n  <rect width=\"720\" height=\"230\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"26\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">Système : x ≥ 2 et x &lt; 5, soit x ∈ [2 ; 5[</text>\n  <line x1=\"40\" y1=\"150\" x2=\"680\" y2=\"150\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <polygon points=\"680,150 668,144 668,156\" fill=\"#0F172A\"/>\n  <g stroke=\"#0F172A\" stroke-width=\"2\">\n    <line x1=\"90\" y1=\"143\" x2=\"90\" y2=\"157\"/><line x1=\"170\" y1=\"143\" x2=\"170\" y2=\"157\"/>\n    <line x1=\"250\" y1=\"143\" x2=\"250\" y2=\"157\"/><line x1=\"330\" y1=\"143\" x2=\"330\" y2=\"157\"/>\n    <line x1=\"410\" y1=\"143\" x2=\"410\" y2=\"157\"/><line x1=\"490\" y1=\"143\" x2=\"490\" y2=\"157\"/>\n    <line x1=\"570\" y1=\"143\" x2=\"570\" y2=\"157\"/><line x1=\"650\" y1=\"143\" x2=\"650\" y2=\"157\"/>\n  </g>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\" text-anchor=\"middle\">\n    <text x=\"90\" y=\"178\">0</text><text x=\"170\" y=\"178\">1</text><text x=\"250\" y=\"178\" font-weight=\"700\">2</text>\n    <text x=\"330\" y=\"178\">3</text><text x=\"410\" y=\"178\">4</text><text x=\"490\" y=\"178\" font-weight=\"700\">5</text>\n    <text x=\"570\" y=\"178\">6</text><text x=\"650\" y=\"178\">7</text>\n  </g>\n  <g stroke-width=\"6\" stroke-linecap=\"butt\">\n    <line x1=\"40\" y1=\"64\" x2=\"250\" y2=\"64\" stroke=\"#3B82F6\" opacity=\"0.25\"/>\n    <line x1=\"250\" y1=\"64\" x2=\"680\" y2=\"64\" stroke=\"#3B82F6\"/>\n    <line x1=\"40\" y1=\"94\" x2=\"490\" y2=\"94\" stroke=\"#10B981\"/>\n    <line x1=\"490\" y1=\"94\" x2=\"680\" y2=\"94\" stroke=\"#10B981\" opacity=\"0.25\"/>\n    <line x1=\"250\" y1=\"124\" x2=\"490\" y2=\"124\" stroke=\"#E85D3F\" stroke-width=\"8\"/>\n  </g>\n  <g fill=\"none\" stroke=\"#0F172A\" stroke-width=\"2.5\">\n    <path d=\"M258 56 L250 56 L250 72 L258 72\"/>\n    <path d=\"M482 86 L490 86 L490 102 L482 102\"/>\n    <path d=\"M258 116 L250 116 L250 132 L258 132\"/>\n    <path d=\"M482 116 L490 116 L490 132 L482 132\"/>\n  </g>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">\n    <text x=\"30\" y=\"52\" font-weight=\"700\" fill=\"#3B82F6\">x ≥ 2</text>\n    <text x=\"30\" y=\"82\" font-weight=\"700\" fill=\"#10B981\">x &lt; 5</text>\n    <text x=\"520\" y=\"128\" font-weight=\"700\" fill=\"#E85D3F\">Intersection : [2 ; 5[</text>\n  </g>\n  <text x=\"360\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12.5\" fill=\"#0F172A\">Le crochet est tourné vers la solution quand la borne est comprise, vers l'extérieur quand elle est exclue.</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "La première inéquation donne $x \\ge 2$ : la partie colorée en bleu part de $2$ vers la droite."
+        },
+        {
+          "num": 2,
+          "label": "La seconde donne $x < 5$ : la partie verte s'arrête à $5$, exclu. L'intersection est $[2\\ ;\\ 5[$."
+        }
+      ]
+    }
+  ]
+}

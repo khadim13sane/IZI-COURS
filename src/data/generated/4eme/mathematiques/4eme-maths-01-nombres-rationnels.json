@@ -1,0 +1,524 @@
+{
+  "id": "4eme-maths-01-nombres-rationnels",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "mathematiques",
+  "numero_chapitre": 1,
+  "titre_chapitre": "Nombres rationnels",
+  "duree_heures": 14,
+  "objectifs_pedagogiques": [
+    "Définir un nombre rationnel $\\frac{a}{b}$ (avec $a$ entier relatif et $b$ entier relatif non nul) et simplifier son écriture.",
+    "Comparer et ranger des nombres rationnels en les réduisant au même dénominateur.",
+    "Additionner, soustraire, multiplier et diviser des nombres rationnels.",
+    "Calculer avec les puissances d'exposant entier relatif, écrire un nombre en notation scientifique et donner un encadrement décimal."
+  ],
+  "prerequis": [
+    "Fractions et opérations sur les nombres décimaux en classe de cinquième.",
+    "Règle des signes pour les nombres relatifs.",
+    "Notion de PGCD et critères de divisibilité (par 2, 3, 5, 9, 10)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle fraction est égale à $\\frac{6}{8}$ ?",
+      "options": [
+        "$\\frac{3}{4}$",
+        "$\\frac{2}{3}$",
+        "$\\frac{4}{6}$",
+        "$\\frac{8}{6}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "On divise le numérateur et le dénominateur par 2 : $\\frac{6}{8} = \\frac{3}{4}$."
+    },
+    {
+      "question": "Combien vaut $(-4) \\times (-3)$ ?",
+      "options": [
+        "$-12$",
+        "$12$",
+        "$-7$",
+        "$7$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le produit de deux nombres négatifs est positif : $(-4)\\times(-3)=12$."
+    },
+    {
+      "question": "Quel est le plus grand : $0{,}7$ ou $0{,}65$ ?",
+      "options": [
+        "$0{,}65$",
+        "$0{,}7$",
+        "Ils sont égaux",
+        "On ne peut pas savoir"
+      ],
+      "correctIndex": 1,
+      "explanation": "On compare les dixièmes : $0{,}7 = 0{,}70$ et $0{,}70 > 0{,}65$."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Le nombre rationnel : écriture, simplification et comparaison",
+      "introduction": [
+        "Au marché de Sandaga, à Dakar, une commerçante partage 3 mètres de tissu entre 4 clientes : chacune reçoit $\\frac{3}{4}$ de mètre. Ce nombre n'est ni un entier ni toujours un décimal simple. Il appartient à l'ensemble des nombres rationnels."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Définition et écriture fractionnaire",
+          "contenu": [
+            "Un **nombre rationnel** est un nombre qui peut s'écrire sous la forme $\\frac{a}{b}$, où $a$ est un entier relatif et $b$ un entier relatif **non nul**. L'ensemble des nombres rationnels se note $\\mathbb{Q}$. Tout entier est rationnel : $5 = \\frac{5}{1}$. Tout nombre décimal l'est aussi : $0{,}75 = \\frac{75}{100} = \\frac{3}{4}$.",
+            "Le signe d'un rationnel se place devant la fraction : $\\frac{-3}{4} = \\frac{3}{-4} = -\\frac{3}{4}$. Le quotient de deux nombres de même signe est positif ; il est négatif si les signes sont différents. On ne divise jamais par zéro : $\\frac{5}{0}$ n'existe pas.",
+            "Sur une droite graduée, on place $\\frac{a}{b}$ en partageant l'unité en $b$ parts égales puis en reportant $a$ parts à partir de $0$, vers la droite si $a>0$ et vers la gauche si $a<0$. Par exemple, $-\\frac{5}{2} = -2{,}5$ est au milieu de $-3$ et $-2$."
+          ],
+          "formules": [
+            "\\frac{-a}{b} = \\frac{a}{-b} = -\\frac{a}{b}",
+            "\\mathbb{Z} ⊂ \\mathbb{D} ⊂ \\mathbb{Q}"
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Fractions égales et simplification",
+          "contenu": [
+            "Deux écritures $\\frac{a}{b}$ et $\\frac{c}{d}$ représentent le même nombre si $a \\times d = b \\times c$ (égalité des produits en croix). On obtient une fraction égale en multipliant ou en divisant le numérateur et le dénominateur par un **même entier non nul** : $\\frac{a}{b} = \\frac{a \\times k}{b \\times k}$.",
+            "**Simplifier** une fraction, c'est la remplacer par une fraction égale dont les termes sont plus petits. Une fraction est **irréductible** quand son numérateur et son dénominateur n'ont aucun diviseur commun autre que $1$. Pour y arriver d'un coup, on divise par le PGCD des deux termes. Exemple : $\\frac{84}{-126}$ : le PGCD de $84$ et $126$ est $42$, donc $\\frac{84}{-126} = \\frac{2}{-3} = -\\frac{2}{3}$."
+          ],
+          "methode": {
+            "titre": "Rendre une fraction irréductible",
+            "etapes": [
+              "On place le signe moins devant la fraction (ou au numérateur), jamais au dénominateur.",
+              "On cherche le PGCD du numérateur et du dénominateur, ou on divise plusieurs fois par 2, 3, 5.",
+              "On divise les deux termes par ce PGCD.",
+              "On vérifie qu’aucun diviseur commun ne reste."
+            ]
+          }
+        },
+        {
+          "numero": "1.3",
+          "titre": "Comparer et ranger des rationnels",
+          "contenu": [
+            "Pour comparer deux rationnels, on les écrit avec le **même dénominateur positif** : le plus grand est celui qui a le plus grand numérateur. Ainsi $\\frac{5}{6}$ et $\\frac{3}{4}$ deviennent $\\frac{10}{12}$ et $\\frac{9}{12}$ ; donc $\\frac{5}{6} > \\frac{3}{4}$.",
+            "Quand les signes sont différents, tout nombre positif est supérieur à tout nombre négatif. Entre deux négatifs, le plus grand est celui qui est le plus proche de $0$ : $-\\frac{2}{3} > -\\frac{3}{4}$ car $-\\frac{8}{12} > -\\frac{9}{12}$."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Ranger quatre rationnels",
+              "enonce": "Ranger dans l'ordre croissant : $-\\frac{3}{4}$ ; $\\frac{5}{6}$ ; $-\\frac{2}{3}$ ; $\\frac{1}{2}$.",
+              "etapes": [
+                "Le plus petit dénominateur commun est $12$.",
+                "On écrit : $-\\frac{9}{12}$ ; $\\frac{10}{12}$ ; $-\\frac{8}{12}$ ; $\\frac{6}{12}$.",
+                "On range les numérateurs : $-9 < -8 < 6 < 10$."
+              ],
+              "conclusion": "$-\\frac{3}{4} < -\\frac{2}{3} < \\frac{1}{2} < \\frac{5}{6}$."
+            }
+          ]
+        }
+      ],
+      "schema_ids": [
+        "4e-maths-01-rationnels-droite"
+      ]
+    },
+    {
+      "titre": "Les quatre opérations sur les rationnels",
+      "introduction": [
+        "Les règles de calcul sur les fractions apprises en cinquième restent valables. On y ajoute simplement la règle des signes des nombres relatifs."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Additionner et soustraire",
+          "contenu": [
+            "Pour additionner ou soustraire deux rationnels, on les réduit **au même dénominateur**, puis on additionne ou soustrait les numérateurs et on garde le dénominateur : $\\frac{a}{d} + \\frac{b}{d} = \\frac{a+b}{d}$. Soustraire un rationnel revient à ajouter son **opposé** : $x - y = x + (-y)$.",
+            "Exemple : $\\frac{3}{4} - \\frac{5}{6} + \\frac{1}{3} = \\frac{9}{12} - \\frac{10}{12} + \\frac{4}{12} = \\frac{3}{12} = \\frac{1}{4}$. Le dénominateur commun choisi est le plus petit multiple commun de $4$, $6$ et $3$, c'est-à-dire $12$."
+          ],
+          "attention": "Méthode et pièges fréquents : on n'additionne jamais les dénominateurs. $\\frac{1}{2} + \\frac{1}{3}$ ne vaut pas $\\frac{2}{5}$ mais $\\frac{3}{6} + \\frac{2}{6} = \\frac{5}{6}$. Pense aussi à simplifier le résultat final, et à changer tous les signes quand tu retires une parenthèse précédée du signe moins."
+        },
+        {
+          "numero": "2.2",
+          "titre": "Multiplier et diviser",
+          "contenu": [
+            "Le produit de deux rationnels est le rationnel dont le numérateur est le produit des numérateurs et le dénominateur le produit des dénominateurs : $\\frac{a}{b} \\times \\frac{c}{d} = \\frac{a \\times c}{b \\times d}$. On simplifie avant de multiplier pour alléger les calculs.",
+            "L'**inverse** d'un rationnel non nul $\\frac{a}{b}$ est $\\frac{b}{a}$ : leur produit vaut $1$. Diviser par un rationnel revient à multiplier par son inverse : $\\frac{a}{b} \\div \\frac{c}{d} = \\frac{a}{b} \\times \\frac{d}{c}$."
+          ],
+          "tableau": {
+            "titre": "Résumé des règles de calcul",
+            "headers": [
+              "Opération",
+              "Règle",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Addition",
+                "$\\frac{a}{d} + \\frac{b}{d} = \\frac{a+b}{d}$",
+                "$\\frac{2}{5} + \\frac{1}{5} = \\frac{3}{5}$"
+              ],
+              [
+                "Soustraction",
+                "$\\frac{a}{d} - \\frac{b}{d} = \\frac{a-b}{d}$",
+                "$\\frac{2}{5} - \\frac{4}{5} = -\\frac{2}{5}$"
+              ],
+              [
+                "Multiplication",
+                "$\\frac{a}{b} \\times \\frac{c}{d} = \\frac{ac}{bd}$",
+                "$\\frac{2}{3} \\times \\frac{-9}{4} = -\\frac{3}{2}$"
+              ],
+              [
+                "Division",
+                "$\\frac{a}{b} \\div \\frac{c}{d} = \\frac{a}{b} \\times \\frac{d}{c}$",
+                "$\\frac{3}{4} \\div \\frac{9}{8} = \\frac{2}{3}$"
+              ]
+            ]
+          },
+          "exemples_resolus": [
+            {
+              "titre": "Un quotient de rationnels",
+              "enonce": "Calculer $A = -\\frac{5}{6} \\div \\frac{10}{9}$.",
+              "etapes": [
+                "On remplace la division par la multiplication par l'inverse : $A = -\\frac{5}{6} \\times \\frac{9}{10}$.",
+                "On simplifie : $5$ et $10$ par $5$, $9$ et $6$ par $3$ : $A = -\\frac{1}{2} \\times \\frac{3}{2}$.",
+                "On multiplie : $A = -\\frac{3}{4}$."
+              ],
+              "conclusion": "$A = -\\frac{3}{4}$."
+            }
+          ]
+        },
+        {
+          "numero": "2.3",
+          "titre": "Priorités opératoires",
+          "contenu": [
+            "Dans une expression sans parenthèses, on calcule d'abord les puissances, puis les multiplications et divisions de gauche à droite, enfin les additions et soustractions. Les parenthèses passent avant tout. Exemple : $\\frac{1}{2} - \\frac{1}{3} \\times \\frac{3}{4} = \\frac{1}{2} - \\frac{1}{4} = \\frac{1}{4}$."
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Puissances, notation scientifique et encadrement",
+      "introduction": [
+        "Pour écrire très simplement de grands ou de petits nombres, on utilise les puissances de 10, dont l’exposant peut être négatif."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Puissances d’exposant entier relatif",
+          "contenu": [
+            "Pour un nombre $a$ non nul et un entier naturel $n$, on pose $a^{-n} = \\frac{1}{a^n}$ et $a^0 = 1$. Ainsi $5^{-2} = \\frac{1}{25}$ et $(-3)^{-2} = \\frac{1}{9}$. Attention : $(-3)^{-2}$ est positif, alors que $-3^{-2} = -\\frac{1}{9}$ est négatif.",
+            "Les règles restent valables pour tous les exposants entiers relatifs : $a^m \\times a^n = a^{m+n}$, $\\frac{a^m}{a^n} = a^{m-n}$, $(a^m)^n = a^{m \\times n}$ et $(a \\times b)^n = a^n \\times b^n$. Exemple : $10^4 \\times 10^{-7} = 10^{-3}$."
+          ],
+          "formules": [
+            "a^{-n} = \\frac{1}{a^n}",
+            "a^m \\times a^n = a^{m+n}",
+            "\\frac{a^m}{a^n} = a^{m-n}",
+            "(a^m)^n = a^{mn}"
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Notation scientifique et encadrement décimal",
+          "contenu": [
+            "Un nombre décimal positif est écrit en **notation scientifique** lorsqu'il est de la forme $a \\times 10^n$, avec $1 \\le a < 10$ et $n$ entier relatif. Exemples : $340\\,000 = 3{,}4 \\times 10^5$ et $0{,}0051 = 5{,}1 \\times 10^{-3}$. Un exposant positif désigne un grand nombre, un exposant négatif un petit nombre.",
+            "Un rationnel n'est pas toujours décimal : $\\frac{7}{3} = 2{,}333\\ldots$ Pour le situer, on donne un **encadrement décimal** d'amplitude $10^{-n}$. Par exemple, $2{,}33 < \\frac{7}{3} < 2{,}34$ (amplitude $0{,}01$), ou $2{,}3 < \\frac{7}{3} < 2{,}4$ (amplitude $0{,}1$). Plus l'amplitude est petite, plus l'encadrement est précis."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Simplifier des fractions",
+      "enonce": "Rendre irréductibles les fractions : $a)\\ \\frac{18}{24}$ ; $b)\\ \\frac{-45}{30}$ ; $c)\\ \\frac{84}{-126}$.",
+      "corrige_etapes": [
+        "a) Le PGCD de $18$ et $24$ est $6$. On divise : $\\frac{18}{24} = \\frac{3}{4}$.",
+        "b) Le PGCD de $45$ et $30$ est $15$. On divise : $\\frac{-45}{30} = \\frac{-3}{2} = -\\frac{3}{2}$.",
+        "c) Le PGCD de $84$ et $126$ est $42$. On divise : $\\frac{84}{-126} = \\frac{2}{-3} = -\\frac{2}{3}$. Le signe moins est placé devant la fraction."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Ranger des rationnels",
+      "enonce": "Ranger dans l'ordre croissant : $-\\frac{3}{4}$ ; $\\frac{5}{6}$ ; $-\\frac{2}{3}$ ; $\\frac{1}{2}$, puis placer ces quatre nombres sur une droite graduée.",
+      "corrige_etapes": [
+        "Le plus petit dénominateur commun de $4$, $6$, $3$ et $2$ est $12$.",
+        "On écrit : $-\\frac{3}{4} = -\\frac{9}{12}$ ; $\\frac{5}{6} = \\frac{10}{12}$ ; $-\\frac{2}{3} = -\\frac{8}{12}$ ; $\\frac{1}{2} = \\frac{6}{12}$.",
+        "On range les numérateurs : $-9 < -8 < 6 < 10$.",
+        "Ordre croissant : $-\\frac{3}{4} < -\\frac{2}{3} < \\frac{1}{2} < \\frac{5}{6}$. Sur la droite, les deux négatifs sont à gauche de $0$ et $-\\frac{3}{4}$ est plus à gauche que $-\\frac{2}{3}$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calculs avec les quatre opérations",
+      "enonce": "Calculer et donner le résultat sous forme irréductible : $A = \\frac{3}{4} - \\frac{5}{6} + \\frac{1}{3}$ ; $B = \\left(-\\frac{5}{6}\\right) \\times \\frac{9}{10} \\times \\frac{4}{3}$ ; $C = -\\frac{5}{6} \\div \\frac{10}{9}$ ; $D = \\left(\\frac{1}{2} - \\frac{1}{3}\\right) \\div \\frac{1}{4}$.",
+      "corrige_etapes": [
+        "$A$ : dénominateur commun $12$ : $A = \\frac{9}{12} - \\frac{10}{12} + \\frac{4}{12} = \\frac{9-10+4}{12} = \\frac{3}{12} = \\frac{1}{4}$.",
+        "$B$ : on multiplie les numérateurs et les dénominateurs : $B = -\\frac{5 \\times 9 \\times 4}{6 \\times 10 \\times 3} = -\\frac{180}{180} = -1$.",
+        "$C$ : on multiplie par l'inverse : $C = -\\frac{5}{6} \\times \\frac{9}{10} = -\\frac{45}{60} = -\\frac{3}{4}$.",
+        "$D$ : on calcule d'abord la parenthèse : $\\frac{1}{2} - \\frac{1}{3} = \\frac{3}{6} - \\frac{2}{6} = \\frac{1}{6}$. Puis $D = \\frac{1}{6} \\div \\frac{1}{4} = \\frac{1}{6} \\times 4 = \\frac{4}{6} = \\frac{2}{3}$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Puissances d’exposant négatif",
+      "enonce": "Calculer : $a)\\ 5^{-2}$ ; $b)\\ (-3)^{-2}$ ; $c)\\ \\left(\\frac{2}{3}\\right)^{-3}$ ; $d)\\ 10^4 \\times 10^{-7}$ ; $e)\\ 2^5 \\times 2^{-8}$.",
+      "corrige_etapes": [
+        "a) $5^{-2} = \\frac{1}{5^2} = \\frac{1}{25}$.",
+        "b) $(-3)^{-2} = \\frac{1}{(-3)^2} = \\frac{1}{9}$, car le carré d'un nombre négatif est positif.",
+        "c) L'inverse d'une puissance retourne la fraction : $\\left(\\frac{2}{3}\\right)^{-3} = \\left(\\frac{3}{2}\\right)^3 = \\frac{27}{8}$.",
+        "d) On additionne les exposants : $10^4 \\times 10^{-7} = 10^{4-7} = 10^{-3} = 0{,}001$.",
+        "e) $2^5 \\times 2^{-8} = 2^{-3} = \\frac{1}{8}$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Notation scientifique et encadrement : le riz de Kaolack",
+      "enonce": "Un grossiste de Kaolack vend $4\\,500$ sacs de riz de $50$ kg. 1) Calculer la masse totale en kg et l'écrire en notation scientifique. 2) Écrire en notation scientifique : $340\\,000$ et $0{,}0051$. 3) Donner un encadrement décimal d'amplitude $0{,}01$ de $\\frac{7}{3}$ et de $-\\frac{5}{7}$.",
+      "corrige_etapes": [
+        "1) Masse totale : $4\\,500 \\times 50 = 225\\,000$ kg. En notation scientifique : $225\\,000 = 2{,}25 \\times 10^5$ kg.",
+        "2) $340\\,000 = 3{,}4 \\times 10^5$ et $0{,}0051 = 5{,}1 \\times 10^{-3}$. Le coefficient est bien compris entre $1$ et $10$.",
+        "3) $\\frac{7}{3} = 2{,}3333\\ldots$ donc $2{,}33 < \\frac{7}{3} < 2{,}34$.",
+        "$-\\frac{5}{7} = -0{,}714285\\ldots$ donc $-0{,}72 < -\\frac{5}{7} < -0{,}71$. Pour un négatif, la valeur la plus petite est celle qui a la plus grande valeur absolue."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Problème : le budget d’Awa au marché de Sandaga",
+      "enonce": "Awa part de Thiès avec $60\\,000$ FCFA pour acheter du tissu à Sandaga, à Dakar. Elle dépense $\\frac{1}{4}$ de sa somme pour le transport, puis $\\frac{2}{5}$ de ce qui lui reste pour le tissu, puis $\\frac{1}{3}$ du nouveau reste pour la nourriture. 1) Quelle fraction de la somme initiale reste-t-il après le transport ? 2) Quelle fraction de la somme initiale représente le tissu ? 3) Quelle fraction de la somme initiale reste-t-il à la fin ? 4) Calculer cette somme en FCFA et vérifier avec les montants dépensés.",
+      "corrige_etapes": [
+        "1) Après le transport il reste $1 - \\frac{1}{4} = \\frac{3}{4}$ de la somme.",
+        "2) Le tissu coûte $\\frac{2}{5}$ de $\\frac{3}{4}$ : $\\frac{2}{5} \\times \\frac{3}{4} = \\frac{6}{20} = \\frac{3}{10}$ de la somme initiale. Il reste donc $\\frac{3}{4} - \\frac{3}{10} = \\frac{15}{20} - \\frac{6}{20} = \\frac{9}{20}$.",
+        "3) La nourriture coûte $\\frac{1}{3}$ de $\\frac{9}{20}$ : $\\frac{9}{60} = \\frac{3}{20}$. Il reste $\\frac{9}{20} - \\frac{3}{20} = \\frac{6}{20} = \\frac{3}{10}$ de la somme initiale.",
+        "4) Somme restante : $\\frac{3}{10} \\times 60\\,000 = 18\\,000$ FCFA. Vérification : transport $15\\,000$ F, tissu $\\frac{3}{10} \\times 60\\,000 = 18\\,000$ F, nourriture $\\frac{3}{20} \\times 60\\,000 = 9\\,000$ F ; total dépensé $42\\,000$ F, et $60\\,000 - 42\\,000 = 18\\,000$ F. Le résultat est cohérent."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Parmi ces nombres, lequel n'est pas un nombre rationnel ?",
+      "options": [
+        "$\\frac{3}{4}$",
+        "$-5$",
+        "$0{,}25$",
+        "$\\frac{7}{0}$"
+      ],
+      "correctIndex": 3,
+      "explanation": "Une fraction de dénominateur nul n’est pas définie. Les entiers et les décimaux sont rationnels."
+    },
+    {
+      "question": "La forme irréductible de $\\frac{-45}{30}$ est :",
+      "options": [
+        "$-\\frac{3}{2}$",
+        "$\\frac{3}{2}$",
+        "$-\\frac{9}{6}$",
+        "$-\\frac{15}{10}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le PGCD est 15 : on obtient $\\frac{-3}{2} = -\\frac{3}{2}$."
+    },
+    {
+      "question": "Quel est le plus petit nombre ?",
+      "options": [
+        "$-\\frac{2}{3}$",
+        "$-\\frac{3}{4}$",
+        "$\\frac{1}{2}$",
+        "$0$"
+      ],
+      "correctIndex": 1,
+      "explanation": "En dénominateur 12 : $-\\frac{9}{12} < -\\frac{8}{12} < 0 < \\frac{6}{12}$."
+    },
+    {
+      "question": "Combien vaut $\\frac{1}{2} + \\frac{1}{3}$ ?",
+      "options": [
+        "$\\frac{2}{5}$",
+        "$\\frac{5}{6}$",
+        "$\\frac{1}{6}$",
+        "$\\frac{2}{6}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "On réduit : $\\frac{3}{6} + \\frac{2}{6} = \\frac{5}{6}$. On n'additionne pas les dénominateurs."
+    },
+    {
+      "question": "L'inverse de $-\\frac{3}{5}$ est :",
+      "options": [
+        "$\\frac{3}{5}$",
+        "$-\\frac{5}{3}$",
+        "$\\frac{5}{3}$",
+        "$-\\frac{3}{5}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'inverse de $\\frac{a}{b}$ est $\\frac{b}{a}$, et le signe est conservé : $-\\frac{5}{3}$."
+    },
+    {
+      "question": "Combien vaut $\\frac{3}{4} \\div \\frac{9}{8}$ ?",
+      "options": [
+        "$\\frac{27}{32}$",
+        "$\\frac{2}{3}$",
+        "$\\frac{3}{2}$",
+        "$\\frac{4}{3}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\frac{3}{4} \\times \\frac{8}{9} = \\frac{24}{36} = \\frac{2}{3}$."
+    },
+    {
+      "question": "Combien vaut $5^{-2}$ ?",
+      "options": [
+        "$-25$",
+        "$-10$",
+        "$\\frac{1}{25}$",
+        "$\\frac{1}{10}$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$5^{-2} = \\frac{1}{5^2} = \\frac{1}{25}$."
+    },
+    {
+      "question": "Combien vaut $10^4 \\times 10^{-7}$ ?",
+      "options": [
+        "$10^{-3}$",
+        "$10^{11}$",
+        "$10^{-28}$",
+        "$10^{3}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "On additionne les exposants : $4 + (-7) = -3$."
+    },
+    {
+      "question": "Quelle écriture est la notation scientifique de $0{,}0051$ ?",
+      "options": [
+        "$51 \\times 10^{-4}$",
+        "$0{,}51 \\times 10^{-2}$",
+        "$5{,}1 \\times 10^{-3}$",
+        "$5{,}1 \\times 10^{3}$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le coefficient doit être compris entre 1 et 10 : $5{,}1 \\times 10^{-3}$."
+    },
+    {
+      "question": "Un encadrement de $\\frac{7}{3}$ d'amplitude $0{,}01$ est :",
+      "options": [
+        "$2{,}3 < \\frac{7}{3} < 2{,}4$",
+        "$2{,}33 < \\frac{7}{3} < 2{,}34$",
+        "$2{,}34 < \\frac{7}{3} < 2{,}35$",
+        "$2 < \\frac{7}{3} < 3$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\frac{7}{3} = 2{,}3333\\ldots$ donc $2{,}33 < \\frac{7}{3} < 2{,}34$."
+    },
+    {
+      "question": "Quelle égalité est vraie ?",
+      "options": [
+        "$(-3)^{-2} = -\\frac{1}{9}$",
+        "$(-3)^{-2} = \\frac{1}{9}$",
+        "$(-3)^{-2} = 9$",
+        "$(-3)^{-2} = -9$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$(-3)^{-2} = \\frac{1}{(-3)^2} = \\frac{1}{9}$ : le carré est positif."
+    }
+  ],
+  "fiche_memo": [
+    "Un nombre rationnel s'écrit $\\frac{a}{b}$ avec $a$ entier relatif et $b$ entier relatif non nul ; l'ensemble se note $\\mathbb{Q}$.",
+    "Pour simplifier, on divise le numérateur et le dénominateur par leur PGCD ; le signe moins se place devant la fraction.",
+    "Pour comparer ou additionner, on réduit au même dénominateur positif ; on n’additionne jamais les dénominateurs.",
+    "Diviser par $\\frac{c}{d}$ revient à multiplier par son inverse $\\frac{d}{c}$.",
+    "$a^{-n} = \\frac{1}{a^n}$ et $a^0 = 1$ ; les produits de puissances s'obtiennent en additionnant les exposants.",
+    "La notation scientifique est $a \\times 10^n$ avec $1 \\le a < 10$ ; un encadrement décimal d'amplitude $10^{-n}$ situe un nombre précisément."
+  ],
+  "lexique": [
+    {
+      "terme": "Nombre rationnel",
+      "definition": "Nombre qui peut s'écrire $\\frac{a}{b}$ avec $a$ entier relatif et $b$ entier relatif non nul."
+    },
+    {
+      "terme": "Fraction irréductible",
+      "definition": "Fraction dont le numérateur et le dénominateur n’ont aucun diviseur commun autre que 1."
+    },
+    {
+      "terme": "PGCD",
+      "definition": "Plus grand diviseur commun de deux entiers : il sert à simplifier une fraction en une seule étape."
+    },
+    {
+      "terme": "Opposé",
+      "definition": "L’opposé de $x$ est $-x$ : leur somme vaut 0."
+    },
+    {
+      "terme": "Inverse",
+      "definition": "L'inverse d'un rationnel non nul $\\frac{a}{b}$ est $\\frac{b}{a}$ : leur produit vaut 1."
+    },
+    {
+      "terme": "Notation scientifique",
+      "definition": "Écriture $a \\times 10^n$ avec $1 \\le a < 10$ et $n$ entier relatif."
+    },
+    {
+      "terme": "Encadrement décimal",
+      "definition": "Écriture d’un nombre entre deux décimaux qui diffèrent d’une puissance de 10 (amplitude)."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un nombre rationnel ?",
+      "back": "Un nombre de la forme $\\frac{a}{b}$ avec $a$ entier relatif et $b$ entier relatif non nul."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment rendre une fraction irréductible ?",
+      "back": "On divise le numérateur et le dénominateur par leur PGCD, et on place le signe moins devant la fraction."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment comparer deux rationnels ?",
+      "back": "On les réduit au même dénominateur positif et on compare les numérateurs."
+    },
+    {
+      "tag": "Formule",
+      "front": "Comment calculer $\\frac{a}{b} \\div \\frac{c}{d}$ ?",
+      "back": "$\\frac{a}{b} \\times \\frac{d}{c}$ : on multiplie par l'inverse du diviseur."
+    },
+    {
+      "tag": "Formule",
+      "front": "Que vaut $a^{-n}$ ?",
+      "back": "$a^{-n} = \\frac{1}{a^n}$ pour $a$ non nul."
+    },
+    {
+      "tag": "Définition",
+      "front": "Quand un nombre est-il en notation scientifique ?",
+      "back": "Quand il s'écrit $a \\times 10^n$ avec $1 \\le a < 10$ et $n$ entier relatif."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Activités numériques",
+  "resume_court": "Les nombres rationnels en classe de quatrième : écriture fractionnaire, simplification, comparaison, quatre opérations, puissances d'exposant entier relatif, notation scientifique et encadrement décimal.",
+  "schemas": [
+    {
+      "id": "4e-maths-01-rationnels-droite",
+      "titre": "Placer des nombres rationnels sur une droite graduée",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 210\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Droite graduée avec les nombres rationnels -5/2, -3/4, 1/2 et 7/4\" style=\"max-width:100%;height:auto\">\n  <rect width=\"720\" height=\"210\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"26\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">Placer des nombres rationnels sur une droite graduée</text>\n  <line x1=\"40\" y1=\"110\" x2=\"680\" y2=\"110\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <polygon points=\"680,110 668,104 668,116\" fill=\"#0F172A\"/>\n  <g stroke=\"#0F172A\" stroke-width=\"2\">\n    <line x1=\"120\" y1=\"102\" x2=\"120\" y2=\"118\"/><line x1=\"200\" y1=\"102\" x2=\"200\" y2=\"118\"/>\n    <line x1=\"280\" y1=\"102\" x2=\"280\" y2=\"118\"/><line x1=\"360\" y1=\"100\" x2=\"360\" y2=\"120\"/>\n    <line x1=\"440\" y1=\"102\" x2=\"440\" y2=\"118\"/><line x1=\"520\" y1=\"102\" x2=\"520\" y2=\"118\"/>\n    <line x1=\"600\" y1=\"102\" x2=\"600\" y2=\"118\"/>\n  </g>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\" text-anchor=\"middle\">\n    <text x=\"120\" y=\"142\">-3</text><text x=\"200\" y=\"142\">-2</text><text x=\"280\" y=\"142\">-1</text>\n    <text x=\"360\" y=\"142\" font-weight=\"700\">0</text><text x=\"440\" y=\"142\">1</text>\n    <text x=\"520\" y=\"142\">2</text><text x=\"600\" y=\"142\">3</text>\n  </g>\n  <g stroke=\"#3B82F6\" stroke-width=\"1\" stroke-dasharray=\"3 3\" opacity=\"0.6\">\n    <line x1=\"160\" y1=\"110\" x2=\"160\" y2=\"150\"/><line x1=\"220\" y1=\"110\" x2=\"220\" y2=\"150\"/>\n  </g>\n  <circle cx=\"160\" cy=\"110\" r=\"6\" fill=\"#E85D3F\"/>\n  <circle cx=\"300\" cy=\"110\" r=\"6\" fill=\"#E85D3F\"/>\n  <circle cx=\"400\" cy=\"110\" r=\"6\" fill=\"#10B981\"/>\n  <circle cx=\"500\" cy=\"110\" r=\"6\" fill=\"#3B82F6\"/>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\">\n    <text x=\"160\" y=\"84\" fill=\"#E85D3F\">-5/2</text>\n    <text x=\"300\" y=\"84\" fill=\"#E85D3F\">-3/4</text>\n    <text x=\"400\" y=\"84\" fill=\"#10B981\">1/2</text>\n    <text x=\"500\" y=\"84\" fill=\"#3B82F6\">7/4</text>\n  </g>\n  <text x=\"360\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12.5\" fill=\"#0F172A\">Entre deux entiers, on partage l'unité en parts égales : -5/2 = -2,5 se trouve au milieu de -3 et -2.</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "$-\\frac{5}{2}$ se place au milieu de $-3$ et $-2$."
+        },
+        {
+          "num": 2,
+          "label": "$\\frac{7}{4}$ se place entre $1$ et $2$, aux trois quarts de la graduation."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,509 @@
+{
+  "id": "4eme-maths-02-calcul-algebrique",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "mathematiques",
+  "numero_chapitre": 2,
+  "titre_chapitre": "Calcul algébrique",
+  "duree_heures": 12,
+  "objectifs_pedagogiques": [
+    "Calculer la valeur numérique d’une expression littérale et la réduire en regroupant les termes semblables.",
+    "Développer une expression avec $k(a+b)$ et $(a+b)(c+d)$.",
+    "Utiliser les trois identités remarquables pour développer rapidement.",
+    "Factoriser par un facteur commun ou à l’aide d’une identité remarquable."
+  ],
+  "prerequis": [
+    "Règle des signes et opérations sur les nombres relatifs.",
+    "Notion d’expression littérale et de puissances d’un nombre (carré, cube).",
+    "Aire d’un rectangle et d’un carré."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Combien vaut $3x + 5x$ ?",
+      "options": [
+        "$8x$",
+        "$8x^2$",
+        "$15x$",
+        "$35x$"
+      ],
+      "correctIndex": 0,
+      "explanation": "On additionne les coefficients des termes semblables : $3 + 5 = 8$, donc $8x$."
+    },
+    {
+      "question": "Quelle est la valeur de $2x - 1$ pour $x = 4$ ?",
+      "options": [
+        "$5$",
+        "$7$",
+        "$9$",
+        "$-7$"
+      ],
+      "correctIndex": 1,
+      "explanation": "On remplace $x$ par $4$ : $2 \\times 4 - 1 = 8 - 1 = 7$."
+    },
+    {
+      "question": "Quelle est l’aire d’un carré de côté $5$ cm ?",
+      "options": [
+        "$10$ cm²",
+        "$20$ cm²",
+        "$25$ cm²",
+        "$5$ cm²"
+      ],
+      "correctIndex": 2,
+      "explanation": "Aire du carré : $5 \\times 5 = 25$ cm²."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Expressions littérales : valeur numérique et réduction",
+      "introduction": [
+        "Pour calculer le prix de $n$ kilos de mangues à $750$ FCFA le kilo, on écrit $750 \\times n$. Cette écriture avec une lettre s'appelle une expression littérale. Elle permet de traiter tous les cas d'un seul coup."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Expression littérale et valeur numérique",
+          "contenu": [
+            "Une **expression littérale** est un calcul où une ou plusieurs lettres représentent des nombres. Dans $3x^2 - 2x + 1$, on distingue trois **termes** : $3x^2$, $-2x$ et $1$. Les nombres $3$ et $-2$ sont des **coefficients**.",
+            "Calculer une **valeur numérique**, c'est remplacer la lettre par un nombre, en mettant ce nombre entre parenthèses s'il est négatif. Pour $x = -2$ : $3 \\times (-2)^2 - 2 \\times (-2) + 1 = 3 \\times 4 + 4 + 1 = 17$."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Réduire une expression",
+          "contenu": [
+            "Deux termes sont **semblables** s'ils ont la même partie littérale : $5x^2$ et $-2x^2$ le sont, mais $3x$ et $3x^2$ ne le sont pas. **Réduire** une expression, c'est regrouper les termes semblables en additionnant leurs coefficients. On range ensuite les termes par puissances décroissantes de $x$.",
+            "Exemple : $5x^2 - 3x + 2 - 2x^2 + 7x - 6 = (5-2)x^2 + (-3+7)x + (2-6) = 3x^2 + 4x - 4$."
+          ],
+          "attention": "Méthode et pièges fréquents : on ne mélange jamais $x$ et $x^2$ : $2x + 3x^2$ ne se réduit pas en $5x^3$. Quand un signe moins précède une parenthèse, il change tous les signes de la parenthèse : $5 - (2x - 3) = 5 - 2x + 3 = 8 - 2x$."
+        },
+        {
+          "numero": "1.3",
+          "titre": "Supprimer des parenthèses",
+          "contenu": [
+            "Quand une parenthèse est précédée du signe $+$, on la supprime sans rien changer : $4x + (3x - 2) = 4x + 3x - 2 = 7x - 2$. Quand elle est précédée du signe $-$, on la supprime en **changeant le signe de chaque terme** qu'elle contient : $4x - (3x - 2) = 4x - 3x + 2 = x + 2$.",
+            "Cette règle vient du fait que retrancher un nombre revient à ajouter son opposé. Elle sert souvent pour calculer une différence d'aires ou une différence de prix. Exemple : un commerçant de Kaolack vend un article $(5x + 2)$ FCFA après l'avoir acheté $(2x - 1)$ FCFA : son bénéfice est $(5x + 2) - (2x - 1) = 5x + 2 - 2x + 1 = 3x + 3$ FCFA."
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Développer une expression",
+      "introduction": [
+        "**Développer**, c'est transformer un produit en une somme. Les trois formules de cette partie servent toute l'année et dans les classes suivantes."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Simple distributivité",
+          "contenu": [
+            "Pour tous nombres $k$, $a$ et $b$ : $k(a + b) = ka + kb$ et $k(a - b) = ka - kb$. On multiplie le facteur $k$ par **chaque** terme de la parenthèse, en respectant la règle des signes.",
+            "Exemples : $3(2x - 5) = 6x - 15$ et $-2(x^2 - 3x + 4) = -2x^2 + 6x - 8$. Le facteur peut aussi être une lettre : $x(x + 4) = x^2 + 4x$.",
+            "La distributivité sert aussi au calcul mental : $7 \\times 98 = 7 \\times (100 - 2) = 700 - 14 = 686$. Pour un prix de $98$ FCFA l'unité et $7$ unités, on retrouve ainsi $686$ FCFA sans poser la multiplication."
+          ],
+          "formules": [
+            "k(a+b) = ka + kb"
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Double distributivité",
+          "contenu": [
+            "Pour développer un produit de deux sommes, on multiplie chaque terme de la première parenthèse par chaque terme de la seconde : $(a + b)(c + d) = ac + ad + bc + bd$.",
+            "Exemple : $(2x + 3)(x - 4) = 2x \\times x + 2x \\times (-4) + 3 \\times x + 3 \\times (-4) = 2x^2 - 8x + 3x - 12 = 2x^2 - 5x - 12$."
+          ],
+          "formules": [
+            "(a+b)(c+d) = ac + ad + bc + bd"
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Double distributivité",
+              "enonce": "Développer et réduire $(x + 5)(x - 2)$.",
+              "etapes": [
+                "On distribue : $(x + 5)(x - 2) = x \\times x + x \\times (-2) + 5 \\times x + 5 \\times (-2)$.",
+                "On calcule : $= x^2 - 2x + 5x - 10$.",
+                "On réduit : $-2x + 5x = 3x$."
+              ],
+              "conclusion": "$(x + 5)(x - 2) = x^2 + 3x - 10$."
+            }
+          ]
+        },
+        {
+          "numero": "2.3",
+          "titre": "Les trois identités remarquables",
+          "contenu": [
+            "Quand les deux parenthèses ont une forme particulière, le résultat se connaît par cœur. Pour tous nombres $a$ et $b$ : $(a+b)^2 = a^2 + 2ab + b^2$, $(a-b)^2 = a^2 - 2ab + b^2$ et $(a+b)(a-b) = a^2 - b^2$. La première se visualise par l'aire d'un carré de côté $a+b$ découpé en quatre zones (voir le schéma).",
+            "Exemples : $(3x - 2)^2 = (3x)^2 - 2 \\times 3x \\times 2 + 2^2 = 9x^2 - 12x + 4$ ; $(4x + 5)(4x - 5) = 16x^2 - 25$. On les emploie aussi pour calculer de tête : $101^2 = (100 + 1)^2 = 10\\,000 + 200 + 1 = 10\\,201$."
+          ],
+          "attention": "Piège fréquent : $(a+b)^2$ n'est pas égal à $a^2 + b^2$. Il manque toujours le double produit $2ab$. Pour s'en convaincre : $(3+4)^2 = 49$ alors que $3^2 + 4^2 = 25$.",
+          "tableau": {
+            "titre": "Les identités remarquables",
+            "headers": [
+              "Identité",
+              "Forme développée",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "$(a+b)^2$",
+                "$a^2 + 2ab + b^2$",
+                "$(x+7)^2 = x^2 + 14x + 49$"
+              ],
+              [
+                "$(a-b)^2$",
+                "$a^2 - 2ab + b^2$",
+                "$(3x-2)^2 = 9x^2 - 12x + 4$"
+              ],
+              [
+                "$(a+b)(a-b)$",
+                "$a^2 - b^2$",
+                "$(4x+5)(4x-5) = 16x^2 - 25$"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "4e-maths-02-carre-aire"
+      ]
+    },
+    {
+      "titre": "Factoriser une expression",
+      "introduction": [
+        "**Factoriser**, c'est l'opération inverse du développement : on transforme une somme en un produit. C'est ce qui permettra, plus tard, de résoudre des équations."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Factoriser par un facteur commun",
+          "contenu": [
+            "Si tous les termes d'une somme contiennent un même facteur, on le met en évidence : $ka + kb = k(a + b)$. Exemple : $6x^2 - 9x = 3x(2x - 3)$, car $3x$ est le plus grand facteur commun de $6x^2$ et de $9x$.",
+            "Le facteur commun peut être une parenthèse : $(x + 2)(3x - 1) + (x + 2)(x + 5) = (x + 2)\\left[(3x - 1) + (x + 5)\\right] = (x + 2)(4x + 4) = 4(x + 2)(x + 1)$."
+          ],
+          "methode": {
+            "titre": "Factoriser par un facteur commun",
+            "etapes": [
+              "On repère le facteur présent dans tous les termes (nombre, lettre ou parenthèse).",
+              "On l’écrit devant, puis on met entre parenthèses ce qui reste de chaque terme.",
+              "On réduit l’intérieur de la parenthèse et on contrôle en redéveloppant."
+            ]
+          }
+        },
+        {
+          "numero": "3.2",
+          "titre": "Factoriser avec une identité remarquable",
+          "contenu": [
+            "On lit les identités de droite à gauche : $a^2 + 2ab + b^2 = (a+b)^2$, $a^2 - 2ab + b^2 = (a-b)^2$ et $a^2 - b^2 = (a-b)(a+b)$. Il faut reconnaître deux carrés et, dans les deux premières, le double produit.",
+            "Exemples : $x^2 + 10x + 25 = (x + 5)^2$ ; $4x^2 - 12x + 9 = (2x - 3)^2$ car $4x^2 = (2x)^2$, $9 = 3^2$ et $2 \\times 2x \\times 3 = 12x$ ; $25x^2 - 49 = (5x - 7)(5x + 7)$."
+          ]
+        },
+        {
+          "numero": "3.3",
+          "titre": "Développer ou factoriser : que choisir ?",
+          "contenu": [
+            "Développer et factoriser sont deux opérations inverses. On développe quand on veut **réduire** ou **comparer** des expressions, ou calculer une valeur numérique simplement. On factorise quand on veut **simplifier** un quotient ou **résoudre** une équation, car un produit est facile à étudier : il est nul si l'un de ses facteurs est nul.",
+            "Pour savoir si une factorisation est correcte, on la redéveloppe : $3x(2x - 3) = 6x^2 - 9x$ retombe bien sur l'expression de départ. Cette vérification prend dix secondes et évite la plupart des erreurs de signe."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Valeur numérique et réduction",
+      "enonce": "Soit $E = 5x^2 - 3x + 2 - 2x^2 + 7x - 6$. 1) Réduire $E$. 2) Calculer la valeur de $E$ pour $x = 2$, puis pour $x = -1$.",
+      "corrige_etapes": [
+        "1) On regroupe les termes semblables : $E = (5-2)x^2 + (-3+7)x + (2-6) = 3x^2 + 4x - 4$.",
+        "2) Pour $x = 2$ : $E = 3 \\times 2^2 + 4 \\times 2 - 4 = 12 + 8 - 4 = 16$.",
+        "Pour $x = -1$ : $E = 3 \\times (-1)^2 + 4 \\times (-1) - 4 = 3 - 4 - 4 = -5$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Distributivité simple et double",
+      "enonce": "Développer et réduire : $A = (2x + 3)(x - 4)$ ; $B = -2(x^2 - 3x + 4)$ ; $C = (x + 5)(x - 2)$.",
+      "corrige_etapes": [
+        "$A = 2x \\times x + 2x \\times (-4) + 3 \\times x + 3 \\times (-4) = 2x^2 - 8x + 3x - 12 = 2x^2 - 5x - 12$.",
+        "$B = -2 \\times x^2 + (-2) \\times (-3x) + (-2) \\times 4 = -2x^2 + 6x - 8$.",
+        "$C = x^2 - 2x + 5x - 10 = x^2 + 3x - 10$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Identités remarquables et calcul mental",
+      "enonce": "1) Développer : $(3x - 2)^2$ ; $(4x + 5)(4x - 5)$ ; $(x + 7)^2$. 2) Calculer de tête, avec une identité remarquable : $101^2$ et $99 \\times 101$.",
+      "corrige_etapes": [
+        "1) $(3x-2)^2 = 9x^2 - 12x + 4$ ; $(4x+5)(4x-5) = 16x^2 - 25$ ; $(x+7)^2 = x^2 + 14x + 49$.",
+        "2) $101^2 = (100+1)^2 = 100^2 + 2 \\times 100 \\times 1 + 1 = 10\\,000 + 200 + 1 = 10\\,201$.",
+        "$99 \\times 101 = (100-1)(100+1) = 100^2 - 1 = 9\\,999$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Factoriser",
+      "enonce": "Factoriser : $D = (x + 2)(3x - 1) + (x + 2)(x + 5)$ ; $E = 4x^2 - 12x + 9$ ; $F = 25x^2 - 49$ ; $G = 6x^2 - 9x$.",
+      "corrige_etapes": [
+        "$D$ : le facteur commun est $(x+2)$. $D = (x+2)\\left[(3x-1) + (x+5)\\right] = (x+2)(4x+4) = 4(x+2)(x+1)$.",
+        "$E$ : $4x^2 = (2x)^2$, $9 = 3^2$ et $2 \\times 2x \\times 3 = 12x$, donc $E = (2x - 3)^2$.",
+        "$F$ : $25x^2 = (5x)^2$ et $49 = 7^2$, donc $F = (5x-7)(5x+7)$.",
+        "$G$ : le facteur commun est $3x$, donc $G = 3x(2x - 3)$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Un terrain à Touba",
+      "enonce": "Un terrain carré de côté $x$ mètres est agrandi à Touba : on ajoute $5$ m en longueur et on retire $2$ m en largeur, ce qui donne un rectangle. 1) Exprimer l'aire du rectangle, puis la développer. 2) Calculer cette aire pour $x = 20$. 3) De combien de m² l'aire a-t-elle augmenté par rapport au carré ? 4) À $15\\,000$ FCFA le m², que coûte cette augmentation de surface ?",
+      "corrige_etapes": [
+        "1) Longueur $x + 5$ et largeur $x - 2$ : aire $= (x+5)(x-2) = x^2 - 2x + 5x - 10 = x^2 + 3x - 10$.",
+        "2) Pour $x = 20$ : $(20+5)(20-2) = 25 \\times 18 = 450$ m². Avec la forme développée : $400 + 60 - 10 = 450$ m². Les deux résultats concordent.",
+        "3) L'aire du carré est $x^2$. L'augmentation est $x^2 + 3x - 10 - x^2 = 3x - 10$, soit $60 - 10 = 50$ m² pour $x = 20$.",
+        "4) Coût : $50 \\times 15\\,000 = 750\\,000$ FCFA."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Problème de synthèse sur les identités remarquables",
+      "enonce": "1) Montrer que, pour tout nombre $n$, $(n+1)^2 - n^2 = 2n + 1$. En déduire $2\\,025^2 - 2\\,024^2$. 2) Factoriser $H = (2x - 1)^2 - 9$. 3) Développer et réduire $(x+3)^2 - (x-3)^2$, puis calculer $1\\,003^2 - 997^2$.",
+      "corrige_etapes": [
+        "1) $(n+1)^2 - n^2 = n^2 + 2n + 1 - n^2 = 2n + 1$. Avec $n = 2\\,024$ : $2\\,025^2 - 2\\,024^2 = 2 \\times 2\\,024 + 1 = 4\\,049$.",
+        "2) $H$ est de la forme $a^2 - b^2$ avec $a = 2x - 1$ et $b = 3$ : $H = (2x - 1 - 3)(2x - 1 + 3) = (2x - 4)(2x + 2) = 4(x - 2)(x + 1)$.",
+        "3) $(x+3)^2 - (x-3)^2 = (x^2 + 6x + 9) - (x^2 - 6x + 9) = x^2 + 6x + 9 - x^2 + 6x - 9 = 12x$.",
+        "Pour $1\\,003^2 - 997^2$ : on pose $x = 1\\,000$ ; $1\\,003^2 - 997^2 = (x+3)^2 - (x-3)^2 = 12x = 12\\,000$. On le vérifie par $a^2 - b^2$ : $(1\\,003 - 997)(1\\,003 + 997) = 6 \\times 2\\,000 = 12\\,000$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Après réduction, $2x + 3x^2 - x + x^2$ vaut :",
+      "options": [
+        "$x + 4x^2$",
+        "$4x^3$",
+        "$5x^2$",
+        "$x^2 + 4x$"
+      ],
+      "correctIndex": 0,
+      "explanation": "On regroupe : $2x - x = x$ et $3x^2 + x^2 = 4x^2$. On ne mélange pas $x$ et $x^2$."
+    },
+    {
+      "question": "Développer $3(x - 4)$ :",
+      "options": [
+        "$3x - 4$",
+        "$3x - 12$",
+        "$3x + 12$",
+        "$x - 12$"
+      ],
+      "correctIndex": 1,
+      "explanation": "On multiplie chaque terme par $3$ : $3x - 12$."
+    },
+    {
+      "question": "Développer $(x + 2)(x + 3)$ :",
+      "options": [
+        "$x^2 + 6$",
+        "$x^2 + 5x + 6$",
+        "$x^2 + 5x + 5$",
+        "$2x + 5$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$x^2 + 3x + 2x + 6 = x^2 + 5x + 6$."
+    },
+    {
+      "question": "Développer $(x + 3)^2$ :",
+      "options": [
+        "$x^2 + 9$",
+        "$x^2 + 3x + 9$",
+        "$x^2 + 6x + 9$",
+        "$x^2 + 6x + 6$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Identité remarquable : $a^2 + 2ab + b^2$ avec $a = x$ et $b = 3$."
+    },
+    {
+      "question": "Développer $(x - 5)(x + 5)$ :",
+      "options": [
+        "$x^2 - 10x + 25$",
+        "$x^2 + 25$",
+        "$x^2 - 25$",
+        "$x^2 - 10$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Identité remarquable : $(a-b)(a+b) = a^2 - b^2$."
+    },
+    {
+      "question": "Développer $(2x - 1)^2$ :",
+      "options": [
+        "$4x^2 - 1$",
+        "$4x^2 - 2x + 1$",
+        "$4x^2 - 4x + 1$",
+        "$2x^2 - 4x + 1$"
+      ],
+      "correctIndex": 2,
+      "explanation": "On a $(2x)^2 - 2 \\times 2x \\times 1 + 1^2 = 4x^2 - 4x + 1$."
+    },
+    {
+      "question": "Factoriser $6x + 9$ :",
+      "options": [
+        "$3(2x + 3)$",
+        "$6(x + 9)$",
+        "$3(2x + 9)$",
+        "$9(x + 6)$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le facteur commun est $3$ : $6x = 3 \\times 2x$ et $9 = 3 \\times 3$."
+    },
+    {
+      "question": "Factoriser $x^2 - 16$ :",
+      "options": [
+        "$(x - 4)^2$",
+        "$(x - 8)(x + 8)$",
+        "$(x - 4)(x + 4)$",
+        "$x(x - 16)$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$x^2 - 4^2 = (x - 4)(x + 4)$."
+    },
+    {
+      "question": "Factoriser $x^2 + 4x + 4$ :",
+      "options": [
+        "$(x + 2)^2$",
+        "$(x + 4)^2$",
+        "$(x - 2)^2$",
+        "$(x + 2)(x - 2)$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$x^2 + 2 \\times x \\times 2 + 2^2 = (x + 2)^2$."
+    },
+    {
+      "question": "La valeur de $2x^2 - x$ pour $x = -1$ est :",
+      "options": [
+        "$1$",
+        "$3$",
+        "$-3$",
+        "$-1$"
+      ],
+      "correctIndex": 1,
+      "explanation": "On calcule : $2 \\times (-1)^2 - (-1) = 2 + 1 = 3$."
+    },
+    {
+      "question": "Quelle égalité est fausse ?",
+      "options": [
+        "$(a+b)^2 = a^2 + 2ab + b^2$",
+        "$(a-b)(a+b) = a^2 - b^2$",
+        "$(a+b)^2 = a^2 + b^2$",
+        "$k(a+b) = ka + kb$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le double produit $2ab$ manque : par exemple $(3+4)^2 = 49$ et $3^2 + 4^2 = 25$."
+    }
+  ],
+  "fiche_memo": [
+    "Une expression littérale contient des lettres ; sa valeur numérique s’obtient en remplaçant la lettre par un nombre (entre parenthèses s’il est négatif).",
+    "Réduire, c’est regrouper les termes semblables ; on ne mélange jamais $x$ et $x^2$.",
+    "Simple distributivité : $k(a+b) = ka + kb$. Double distributivité : $(a+b)(c+d) = ac + ad + bc + bd$.",
+    "$(a+b)^2 = a^2 + 2ab + b^2$ ; $(a-b)^2 = a^2 - 2ab + b^2$ ; $(a+b)(a-b) = a^2 - b^2$.",
+    "Factoriser, c’est transformer une somme en produit : facteur commun d’abord, puis identité remarquable.",
+    "Pour contrôler une factorisation, on redéveloppe et on retrouve l’expression de départ."
+  ],
+  "lexique": [
+    {
+      "terme": "Expression littérale",
+      "definition": "Calcul contenant une ou plusieurs lettres qui représentent des nombres."
+    },
+    {
+      "terme": "Terme",
+      "definition": "Chacun des éléments d’une somme, par exemple $3x^2$, $-2x$ et $1$ dans $3x^2 - 2x + 1$."
+    },
+    {
+      "terme": "Coefficient",
+      "definition": "Nombre qui multiplie la partie littérale d’un terme."
+    },
+    {
+      "terme": "Termes semblables",
+      "definition": "Termes qui ont la même partie littérale et que l’on peut additionner."
+    },
+    {
+      "terme": "Développer",
+      "definition": "Transformer un produit en une somme."
+    },
+    {
+      "terme": "Factoriser",
+      "definition": "Transformer une somme en un produit."
+    },
+    {
+      "terme": "Identité remarquable",
+      "definition": "Égalité vraie pour tous les nombres, qui permet de développer ou de factoriser rapidement."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Formule",
+      "front": "Que vaut $(a+b)^2$ ?",
+      "back": "$a^2 + 2ab + b^2$. Le double produit $2ab$ ne s'oublie jamais."
+    },
+    {
+      "tag": "Formule",
+      "front": "Que vaut $(a-b)^2$ ?",
+      "back": "$a^2 - 2ab + b^2$."
+    },
+    {
+      "tag": "Formule",
+      "front": "Que vaut $(a+b)(a-b)$ ?",
+      "back": "$a^2 - b^2$."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment développer $(a+b)(c+d)$ ?",
+      "back": "On multiplie chaque terme de la première parenthèse par chaque terme de la seconde : $ac + ad + bc + bd$."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment factoriser une somme ?",
+      "back": "On cherche d’abord un facteur commun ; sinon on reconnaît une identité remarquable."
+    },
+    {
+      "tag": "Définition",
+      "front": "Que sont des termes semblables ?",
+      "back": "Des termes qui ont la même partie littérale, comme $5x^2$ et $-2x^2$."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Activités numériques",
+  "resume_court": "Le calcul algébrique en classe de quatrième : expressions littérales et valeur numérique, réduction, simple et double distributivité, identités remarquables et factorisation.",
+  "schemas": [
+    {
+      "id": "4e-maths-02-carre-aire",
+      "titre": "Visualiser (a + b)² avec l’aire d’un carré",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Carré de côté a plus b découpé en quatre zones d'aires a au carré, a b, a b et b au carré\" style=\"max-width:100%;height:auto\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">(a + b)² = a² + 2ab + b² : l'aire d'un grand carré</text>\n  <rect x=\"210\" y=\"48\" width=\"170\" height=\"170\" fill=\"#DBEAFE\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"380\" y=\"48\" width=\"85\" height=\"170\" fill=\"#FDE8E2\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"210\" y=\"218\" width=\"170\" height=\"85\" fill=\"#FDE8E2\" stroke=\"#0F172A\" stroke-width=\"2\" transform=\"translate(0,-2)\"/>\n  <rect x=\"380\" y=\"216\" width=\"85\" height=\"85\" fill=\"#D1FAE5\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0F172A\">\n    <text x=\"295\" y=\"140\" fill=\"#3B82F6\">a²</text>\n    <text x=\"422\" y=\"140\" fill=\"#E85D3F\">ab</text>\n    <text x=\"295\" y=\"268\" fill=\"#E85D3F\">ab</text>\n    <text x=\"422\" y=\"264\" fill=\"#10B981\">b²</text>\n  </g>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"14\" fill=\"#0F172A\" text-anchor=\"middle\">\n    <text x=\"295\" y=\"42\">a</text><text x=\"422\" y=\"42\">b</text>\n  </g>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"14\" fill=\"#0F172A\" text-anchor=\"end\">\n    <text x=\"196\" y=\"138\">a</text><text x=\"196\" y=\"262\">b</text>\n  </g>\n  <text x=\"540\" y=\"138\" font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">Aire totale :</text>\n  <text x=\"540\" y=\"160\" font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">a² + ab + ab + b²</text>\n  <text x=\"540\" y=\"182\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#E85D3F\">= a² + 2ab + b²</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Le grand carré a pour côté $a+b$, donc pour aire $(a+b)^2$."
+        },
+        {
+          "num": 2,
+          "label": "Il est formé d'un carré $a^2$, de deux rectangles $ab$ et d'un carré $b^2$."
+        }
+      ]
+    }
+  ]
+}

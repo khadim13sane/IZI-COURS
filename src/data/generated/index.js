@@ -47185,6 +47185,2526 @@ export const GENERATED_CHAPTERS_RAW = [
     }
   },
   {
+    "id": "4eme-maths-01-nombres-rationnels",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "mathematiques",
+    "numero_chapitre": 1,
+    "titre_chapitre": "Nombres rationnels",
+    "duree_heures": 14,
+    "objectifs_pedagogiques": [
+      "Définir un nombre rationnel $\\frac{a}{b}$ (avec $a$ entier relatif et $b$ entier relatif non nul) et simplifier son écriture.",
+      "Comparer et ranger des nombres rationnels en les réduisant au même dénominateur.",
+      "Additionner, soustraire, multiplier et diviser des nombres rationnels.",
+      "Calculer avec les puissances d'exposant entier relatif, écrire un nombre en notation scientifique et donner un encadrement décimal."
+    ],
+    "prerequis": [
+      "Fractions et opérations sur les nombres décimaux en classe de cinquième.",
+      "Règle des signes pour les nombres relatifs.",
+      "Notion de PGCD et critères de divisibilité (par 2, 3, 5, 9, 10)."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quelle fraction est égale à $\\frac{6}{8}$ ?",
+        "options": [
+          "$\\frac{3}{4}$",
+          "$\\frac{2}{3}$",
+          "$\\frac{4}{6}$",
+          "$\\frac{8}{6}$"
+        ],
+        "correctIndex": 0,
+        "explanation": "On divise le numérateur et le dénominateur par 2 : $\\frac{6}{8} = \\frac{3}{4}$."
+      },
+      {
+        "question": "Combien vaut $(-4) \\times (-3)$ ?",
+        "options": [
+          "$-12$",
+          "$12$",
+          "$-7$",
+          "$7$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le produit de deux nombres négatifs est positif : $(-4)\\times(-3)=12$."
+      },
+      {
+        "question": "Quel est le plus grand : $0{,}7$ ou $0{,}65$ ?",
+        "options": [
+          "$0{,}65$",
+          "$0{,}7$",
+          "Ils sont égaux",
+          "On ne peut pas savoir"
+        ],
+        "correctIndex": 1,
+        "explanation": "On compare les dixièmes : $0{,}7 = 0{,}70$ et $0{,}70 > 0{,}65$."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Le nombre rationnel : écriture, simplification et comparaison",
+        "introduction": [
+          "Au marché de Sandaga, à Dakar, une commerçante partage 3 mètres de tissu entre 4 clientes : chacune reçoit $\\frac{3}{4}$ de mètre. Ce nombre n'est ni un entier ni toujours un décimal simple. Il appartient à l'ensemble des nombres rationnels."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Définition et écriture fractionnaire",
+            "contenu": [
+              "Un **nombre rationnel** est un nombre qui peut s'écrire sous la forme $\\frac{a}{b}$, où $a$ est un entier relatif et $b$ un entier relatif **non nul**. L'ensemble des nombres rationnels se note $\\mathbb{Q}$. Tout entier est rationnel : $5 = \\frac{5}{1}$. Tout nombre décimal l'est aussi : $0{,}75 = \\frac{75}{100} = \\frac{3}{4}$.",
+              "Le signe d'un rationnel se place devant la fraction : $\\frac{-3}{4} = \\frac{3}{-4} = -\\frac{3}{4}$. Le quotient de deux nombres de même signe est positif ; il est négatif si les signes sont différents. On ne divise jamais par zéro : $\\frac{5}{0}$ n'existe pas.",
+              "Sur une droite graduée, on place $\\frac{a}{b}$ en partageant l'unité en $b$ parts égales puis en reportant $a$ parts à partir de $0$, vers la droite si $a>0$ et vers la gauche si $a<0$. Par exemple, $-\\frac{5}{2} = -2{,}5$ est au milieu de $-3$ et $-2$."
+            ],
+            "formules": [
+              "\\frac{-a}{b} = \\frac{a}{-b} = -\\frac{a}{b}",
+              "\\mathbb{Z} ⊂ \\mathbb{D} ⊂ \\mathbb{Q}"
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Fractions égales et simplification",
+            "contenu": [
+              "Deux écritures $\\frac{a}{b}$ et $\\frac{c}{d}$ représentent le même nombre si $a \\times d = b \\times c$ (égalité des produits en croix). On obtient une fraction égale en multipliant ou en divisant le numérateur et le dénominateur par un **même entier non nul** : $\\frac{a}{b} = \\frac{a \\times k}{b \\times k}$.",
+              "**Simplifier** une fraction, c'est la remplacer par une fraction égale dont les termes sont plus petits. Une fraction est **irréductible** quand son numérateur et son dénominateur n'ont aucun diviseur commun autre que $1$. Pour y arriver d'un coup, on divise par le PGCD des deux termes. Exemple : $\\frac{84}{-126}$ : le PGCD de $84$ et $126$ est $42$, donc $\\frac{84}{-126} = \\frac{2}{-3} = -\\frac{2}{3}$."
+            ],
+            "methode": {
+              "titre": "Rendre une fraction irréductible",
+              "etapes": [
+                "On place le signe moins devant la fraction (ou au numérateur), jamais au dénominateur.",
+                "On cherche le PGCD du numérateur et du dénominateur, ou on divise plusieurs fois par 2, 3, 5.",
+                "On divise les deux termes par ce PGCD.",
+                "On vérifie qu’aucun diviseur commun ne reste."
+              ]
+            }
+          },
+          {
+            "numero": "1.3",
+            "titre": "Comparer et ranger des rationnels",
+            "contenu": [
+              "Pour comparer deux rationnels, on les écrit avec le **même dénominateur positif** : le plus grand est celui qui a le plus grand numérateur. Ainsi $\\frac{5}{6}$ et $\\frac{3}{4}$ deviennent $\\frac{10}{12}$ et $\\frac{9}{12}$ ; donc $\\frac{5}{6} > \\frac{3}{4}$.",
+              "Quand les signes sont différents, tout nombre positif est supérieur à tout nombre négatif. Entre deux négatifs, le plus grand est celui qui est le plus proche de $0$ : $-\\frac{2}{3} > -\\frac{3}{4}$ car $-\\frac{8}{12} > -\\frac{9}{12}$."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Ranger quatre rationnels",
+                "enonce": "Ranger dans l'ordre croissant : $-\\frac{3}{4}$ ; $\\frac{5}{6}$ ; $-\\frac{2}{3}$ ; $\\frac{1}{2}$.",
+                "etapes": [
+                  "Le plus petit dénominateur commun est $12$.",
+                  "On écrit : $-\\frac{9}{12}$ ; $\\frac{10}{12}$ ; $-\\frac{8}{12}$ ; $\\frac{6}{12}$.",
+                  "On range les numérateurs : $-9 < -8 < 6 < 10$."
+                ],
+                "conclusion": "$-\\frac{3}{4} < -\\frac{2}{3} < \\frac{1}{2} < \\frac{5}{6}$."
+              }
+            ]
+          }
+        ],
+        "schema_ids": [
+          "4e-maths-01-rationnels-droite"
+        ]
+      },
+      {
+        "titre": "Les quatre opérations sur les rationnels",
+        "introduction": [
+          "Les règles de calcul sur les fractions apprises en cinquième restent valables. On y ajoute simplement la règle des signes des nombres relatifs."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Additionner et soustraire",
+            "contenu": [
+              "Pour additionner ou soustraire deux rationnels, on les réduit **au même dénominateur**, puis on additionne ou soustrait les numérateurs et on garde le dénominateur : $\\frac{a}{d} + \\frac{b}{d} = \\frac{a+b}{d}$. Soustraire un rationnel revient à ajouter son **opposé** : $x - y = x + (-y)$.",
+              "Exemple : $\\frac{3}{4} - \\frac{5}{6} + \\frac{1}{3} = \\frac{9}{12} - \\frac{10}{12} + \\frac{4}{12} = \\frac{3}{12} = \\frac{1}{4}$. Le dénominateur commun choisi est le plus petit multiple commun de $4$, $6$ et $3$, c'est-à-dire $12$."
+            ],
+            "attention": "Méthode et pièges fréquents : on n'additionne jamais les dénominateurs. $\\frac{1}{2} + \\frac{1}{3}$ ne vaut pas $\\frac{2}{5}$ mais $\\frac{3}{6} + \\frac{2}{6} = \\frac{5}{6}$. Pense aussi à simplifier le résultat final, et à changer tous les signes quand tu retires une parenthèse précédée du signe moins."
+          },
+          {
+            "numero": "2.2",
+            "titre": "Multiplier et diviser",
+            "contenu": [
+              "Le produit de deux rationnels est le rationnel dont le numérateur est le produit des numérateurs et le dénominateur le produit des dénominateurs : $\\frac{a}{b} \\times \\frac{c}{d} = \\frac{a \\times c}{b \\times d}$. On simplifie avant de multiplier pour alléger les calculs.",
+              "L'**inverse** d'un rationnel non nul $\\frac{a}{b}$ est $\\frac{b}{a}$ : leur produit vaut $1$. Diviser par un rationnel revient à multiplier par son inverse : $\\frac{a}{b} \\div \\frac{c}{d} = \\frac{a}{b} \\times \\frac{d}{c}$."
+            ],
+            "tableau": {
+              "titre": "Résumé des règles de calcul",
+              "headers": [
+                "Opération",
+                "Règle",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Addition",
+                  "$\\frac{a}{d} + \\frac{b}{d} = \\frac{a+b}{d}$",
+                  "$\\frac{2}{5} + \\frac{1}{5} = \\frac{3}{5}$"
+                ],
+                [
+                  "Soustraction",
+                  "$\\frac{a}{d} - \\frac{b}{d} = \\frac{a-b}{d}$",
+                  "$\\frac{2}{5} - \\frac{4}{5} = -\\frac{2}{5}$"
+                ],
+                [
+                  "Multiplication",
+                  "$\\frac{a}{b} \\times \\frac{c}{d} = \\frac{ac}{bd}$",
+                  "$\\frac{2}{3} \\times \\frac{-9}{4} = -\\frac{3}{2}$"
+                ],
+                [
+                  "Division",
+                  "$\\frac{a}{b} \\div \\frac{c}{d} = \\frac{a}{b} \\times \\frac{d}{c}$",
+                  "$\\frac{3}{4} \\div \\frac{9}{8} = \\frac{2}{3}$"
+                ]
+              ]
+            },
+            "exemples_resolus": [
+              {
+                "titre": "Un quotient de rationnels",
+                "enonce": "Calculer $A = -\\frac{5}{6} \\div \\frac{10}{9}$.",
+                "etapes": [
+                  "On remplace la division par la multiplication par l'inverse : $A = -\\frac{5}{6} \\times \\frac{9}{10}$.",
+                  "On simplifie : $5$ et $10$ par $5$, $9$ et $6$ par $3$ : $A = -\\frac{1}{2} \\times \\frac{3}{2}$.",
+                  "On multiplie : $A = -\\frac{3}{4}$."
+                ],
+                "conclusion": "$A = -\\frac{3}{4}$."
+              }
+            ]
+          },
+          {
+            "numero": "2.3",
+            "titre": "Priorités opératoires",
+            "contenu": [
+              "Dans une expression sans parenthèses, on calcule d'abord les puissances, puis les multiplications et divisions de gauche à droite, enfin les additions et soustractions. Les parenthèses passent avant tout. Exemple : $\\frac{1}{2} - \\frac{1}{3} \\times \\frac{3}{4} = \\frac{1}{2} - \\frac{1}{4} = \\frac{1}{4}$."
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Puissances, notation scientifique et encadrement",
+        "introduction": [
+          "Pour écrire très simplement de grands ou de petits nombres, on utilise les puissances de 10, dont l’exposant peut être négatif."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Puissances d’exposant entier relatif",
+            "contenu": [
+              "Pour un nombre $a$ non nul et un entier naturel $n$, on pose $a^{-n} = \\frac{1}{a^n}$ et $a^0 = 1$. Ainsi $5^{-2} = \\frac{1}{25}$ et $(-3)^{-2} = \\frac{1}{9}$. Attention : $(-3)^{-2}$ est positif, alors que $-3^{-2} = -\\frac{1}{9}$ est négatif.",
+              "Les règles restent valables pour tous les exposants entiers relatifs : $a^m \\times a^n = a^{m+n}$, $\\frac{a^m}{a^n} = a^{m-n}$, $(a^m)^n = a^{m \\times n}$ et $(a \\times b)^n = a^n \\times b^n$. Exemple : $10^4 \\times 10^{-7} = 10^{-3}$."
+            ],
+            "formules": [
+              "a^{-n} = \\frac{1}{a^n}",
+              "a^m \\times a^n = a^{m+n}",
+              "\\frac{a^m}{a^n} = a^{m-n}",
+              "(a^m)^n = a^{mn}"
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Notation scientifique et encadrement décimal",
+            "contenu": [
+              "Un nombre décimal positif est écrit en **notation scientifique** lorsqu'il est de la forme $a \\times 10^n$, avec $1 \\le a < 10$ et $n$ entier relatif. Exemples : $340\\,000 = 3{,}4 \\times 10^5$ et $0{,}0051 = 5{,}1 \\times 10^{-3}$. Un exposant positif désigne un grand nombre, un exposant négatif un petit nombre.",
+              "Un rationnel n'est pas toujours décimal : $\\frac{7}{3} = 2{,}333\\ldots$ Pour le situer, on donne un **encadrement décimal** d'amplitude $10^{-n}$. Par exemple, $2{,}33 < \\frac{7}{3} < 2{,}34$ (amplitude $0{,}01$), ou $2{,}3 < \\frac{7}{3} < 2{,}4$ (amplitude $0{,}1$). Plus l'amplitude est petite, plus l'encadrement est précis."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Simplifier des fractions",
+        "enonce": "Rendre irréductibles les fractions : $a)\\ \\frac{18}{24}$ ; $b)\\ \\frac{-45}{30}$ ; $c)\\ \\frac{84}{-126}$.",
+        "corrige_etapes": [
+          "a) Le PGCD de $18$ et $24$ est $6$. On divise : $\\frac{18}{24} = \\frac{3}{4}$.",
+          "b) Le PGCD de $45$ et $30$ est $15$. On divise : $\\frac{-45}{30} = \\frac{-3}{2} = -\\frac{3}{2}$.",
+          "c) Le PGCD de $84$ et $126$ est $42$. On divise : $\\frac{84}{-126} = \\frac{2}{-3} = -\\frac{2}{3}$. Le signe moins est placé devant la fraction."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Ranger des rationnels",
+        "enonce": "Ranger dans l'ordre croissant : $-\\frac{3}{4}$ ; $\\frac{5}{6}$ ; $-\\frac{2}{3}$ ; $\\frac{1}{2}$, puis placer ces quatre nombres sur une droite graduée.",
+        "corrige_etapes": [
+          "Le plus petit dénominateur commun de $4$, $6$, $3$ et $2$ est $12$.",
+          "On écrit : $-\\frac{3}{4} = -\\frac{9}{12}$ ; $\\frac{5}{6} = \\frac{10}{12}$ ; $-\\frac{2}{3} = -\\frac{8}{12}$ ; $\\frac{1}{2} = \\frac{6}{12}$.",
+          "On range les numérateurs : $-9 < -8 < 6 < 10$.",
+          "Ordre croissant : $-\\frac{3}{4} < -\\frac{2}{3} < \\frac{1}{2} < \\frac{5}{6}$. Sur la droite, les deux négatifs sont à gauche de $0$ et $-\\frac{3}{4}$ est plus à gauche que $-\\frac{2}{3}$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calculs avec les quatre opérations",
+        "enonce": "Calculer et donner le résultat sous forme irréductible : $A = \\frac{3}{4} - \\frac{5}{6} + \\frac{1}{3}$ ; $B = \\left(-\\frac{5}{6}\\right) \\times \\frac{9}{10} \\times \\frac{4}{3}$ ; $C = -\\frac{5}{6} \\div \\frac{10}{9}$ ; $D = \\left(\\frac{1}{2} - \\frac{1}{3}\\right) \\div \\frac{1}{4}$.",
+        "corrige_etapes": [
+          "$A$ : dénominateur commun $12$ : $A = \\frac{9}{12} - \\frac{10}{12} + \\frac{4}{12} = \\frac{9-10+4}{12} = \\frac{3}{12} = \\frac{1}{4}$.",
+          "$B$ : on multiplie les numérateurs et les dénominateurs : $B = -\\frac{5 \\times 9 \\times 4}{6 \\times 10 \\times 3} = -\\frac{180}{180} = -1$.",
+          "$C$ : on multiplie par l'inverse : $C = -\\frac{5}{6} \\times \\frac{9}{10} = -\\frac{45}{60} = -\\frac{3}{4}$.",
+          "$D$ : on calcule d'abord la parenthèse : $\\frac{1}{2} - \\frac{1}{3} = \\frac{3}{6} - \\frac{2}{6} = \\frac{1}{6}$. Puis $D = \\frac{1}{6} \\div \\frac{1}{4} = \\frac{1}{6} \\times 4 = \\frac{4}{6} = \\frac{2}{3}$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Puissances d’exposant négatif",
+        "enonce": "Calculer : $a)\\ 5^{-2}$ ; $b)\\ (-3)^{-2}$ ; $c)\\ \\left(\\frac{2}{3}\\right)^{-3}$ ; $d)\\ 10^4 \\times 10^{-7}$ ; $e)\\ 2^5 \\times 2^{-8}$.",
+        "corrige_etapes": [
+          "a) $5^{-2} = \\frac{1}{5^2} = \\frac{1}{25}$.",
+          "b) $(-3)^{-2} = \\frac{1}{(-3)^2} = \\frac{1}{9}$, car le carré d'un nombre négatif est positif.",
+          "c) L'inverse d'une puissance retourne la fraction : $\\left(\\frac{2}{3}\\right)^{-3} = \\left(\\frac{3}{2}\\right)^3 = \\frac{27}{8}$.",
+          "d) On additionne les exposants : $10^4 \\times 10^{-7} = 10^{4-7} = 10^{-3} = 0{,}001$.",
+          "e) $2^5 \\times 2^{-8} = 2^{-3} = \\frac{1}{8}$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Notation scientifique et encadrement : le riz de Kaolack",
+        "enonce": "Un grossiste de Kaolack vend $4\\,500$ sacs de riz de $50$ kg. 1) Calculer la masse totale en kg et l'écrire en notation scientifique. 2) Écrire en notation scientifique : $340\\,000$ et $0{,}0051$. 3) Donner un encadrement décimal d'amplitude $0{,}01$ de $\\frac{7}{3}$ et de $-\\frac{5}{7}$.",
+        "corrige_etapes": [
+          "1) Masse totale : $4\\,500 \\times 50 = 225\\,000$ kg. En notation scientifique : $225\\,000 = 2{,}25 \\times 10^5$ kg.",
+          "2) $340\\,000 = 3{,}4 \\times 10^5$ et $0{,}0051 = 5{,}1 \\times 10^{-3}$. Le coefficient est bien compris entre $1$ et $10$.",
+          "3) $\\frac{7}{3} = 2{,}3333\\ldots$ donc $2{,}33 < \\frac{7}{3} < 2{,}34$.",
+          "$-\\frac{5}{7} = -0{,}714285\\ldots$ donc $-0{,}72 < -\\frac{5}{7} < -0{,}71$. Pour un négatif, la valeur la plus petite est celle qui a la plus grande valeur absolue."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Problème : le budget d’Awa au marché de Sandaga",
+        "enonce": "Awa part de Thiès avec $60\\,000$ FCFA pour acheter du tissu à Sandaga, à Dakar. Elle dépense $\\frac{1}{4}$ de sa somme pour le transport, puis $\\frac{2}{5}$ de ce qui lui reste pour le tissu, puis $\\frac{1}{3}$ du nouveau reste pour la nourriture. 1) Quelle fraction de la somme initiale reste-t-il après le transport ? 2) Quelle fraction de la somme initiale représente le tissu ? 3) Quelle fraction de la somme initiale reste-t-il à la fin ? 4) Calculer cette somme en FCFA et vérifier avec les montants dépensés.",
+        "corrige_etapes": [
+          "1) Après le transport il reste $1 - \\frac{1}{4} = \\frac{3}{4}$ de la somme.",
+          "2) Le tissu coûte $\\frac{2}{5}$ de $\\frac{3}{4}$ : $\\frac{2}{5} \\times \\frac{3}{4} = \\frac{6}{20} = \\frac{3}{10}$ de la somme initiale. Il reste donc $\\frac{3}{4} - \\frac{3}{10} = \\frac{15}{20} - \\frac{6}{20} = \\frac{9}{20}$.",
+          "3) La nourriture coûte $\\frac{1}{3}$ de $\\frac{9}{20}$ : $\\frac{9}{60} = \\frac{3}{20}$. Il reste $\\frac{9}{20} - \\frac{3}{20} = \\frac{6}{20} = \\frac{3}{10}$ de la somme initiale.",
+          "4) Somme restante : $\\frac{3}{10} \\times 60\\,000 = 18\\,000$ FCFA. Vérification : transport $15\\,000$ F, tissu $\\frac{3}{10} \\times 60\\,000 = 18\\,000$ F, nourriture $\\frac{3}{20} \\times 60\\,000 = 9\\,000$ F ; total dépensé $42\\,000$ F, et $60\\,000 - 42\\,000 = 18\\,000$ F. Le résultat est cohérent."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Parmi ces nombres, lequel n'est pas un nombre rationnel ?",
+        "options": [
+          "$\\frac{3}{4}$",
+          "$-5$",
+          "$0{,}25$",
+          "$\\frac{7}{0}$"
+        ],
+        "correctIndex": 3,
+        "explanation": "Une fraction de dénominateur nul n’est pas définie. Les entiers et les décimaux sont rationnels."
+      },
+      {
+        "question": "La forme irréductible de $\\frac{-45}{30}$ est :",
+        "options": [
+          "$-\\frac{3}{2}$",
+          "$\\frac{3}{2}$",
+          "$-\\frac{9}{6}$",
+          "$-\\frac{15}{10}$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le PGCD est 15 : on obtient $\\frac{-3}{2} = -\\frac{3}{2}$."
+      },
+      {
+        "question": "Quel est le plus petit nombre ?",
+        "options": [
+          "$-\\frac{2}{3}$",
+          "$-\\frac{3}{4}$",
+          "$\\frac{1}{2}$",
+          "$0$"
+        ],
+        "correctIndex": 1,
+        "explanation": "En dénominateur 12 : $-\\frac{9}{12} < -\\frac{8}{12} < 0 < \\frac{6}{12}$."
+      },
+      {
+        "question": "Combien vaut $\\frac{1}{2} + \\frac{1}{3}$ ?",
+        "options": [
+          "$\\frac{2}{5}$",
+          "$\\frac{5}{6}$",
+          "$\\frac{1}{6}$",
+          "$\\frac{2}{6}$"
+        ],
+        "correctIndex": 1,
+        "explanation": "On réduit : $\\frac{3}{6} + \\frac{2}{6} = \\frac{5}{6}$. On n'additionne pas les dénominateurs."
+      },
+      {
+        "question": "L'inverse de $-\\frac{3}{5}$ est :",
+        "options": [
+          "$\\frac{3}{5}$",
+          "$-\\frac{5}{3}$",
+          "$\\frac{5}{3}$",
+          "$-\\frac{3}{5}$"
+        ],
+        "correctIndex": 1,
+        "explanation": "L'inverse de $\\frac{a}{b}$ est $\\frac{b}{a}$, et le signe est conservé : $-\\frac{5}{3}$."
+      },
+      {
+        "question": "Combien vaut $\\frac{3}{4} \\div \\frac{9}{8}$ ?",
+        "options": [
+          "$\\frac{27}{32}$",
+          "$\\frac{2}{3}$",
+          "$\\frac{3}{2}$",
+          "$\\frac{4}{3}$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$\\frac{3}{4} \\times \\frac{8}{9} = \\frac{24}{36} = \\frac{2}{3}$."
+      },
+      {
+        "question": "Combien vaut $5^{-2}$ ?",
+        "options": [
+          "$-25$",
+          "$-10$",
+          "$\\frac{1}{25}$",
+          "$\\frac{1}{10}$"
+        ],
+        "correctIndex": 2,
+        "explanation": "$5^{-2} = \\frac{1}{5^2} = \\frac{1}{25}$."
+      },
+      {
+        "question": "Combien vaut $10^4 \\times 10^{-7}$ ?",
+        "options": [
+          "$10^{-3}$",
+          "$10^{11}$",
+          "$10^{-28}$",
+          "$10^{3}$"
+        ],
+        "correctIndex": 0,
+        "explanation": "On additionne les exposants : $4 + (-7) = -3$."
+      },
+      {
+        "question": "Quelle écriture est la notation scientifique de $0{,}0051$ ?",
+        "options": [
+          "$51 \\times 10^{-4}$",
+          "$0{,}51 \\times 10^{-2}$",
+          "$5{,}1 \\times 10^{-3}$",
+          "$5{,}1 \\times 10^{3}$"
+        ],
+        "correctIndex": 2,
+        "explanation": "Le coefficient doit être compris entre 1 et 10 : $5{,}1 \\times 10^{-3}$."
+      },
+      {
+        "question": "Un encadrement de $\\frac{7}{3}$ d'amplitude $0{,}01$ est :",
+        "options": [
+          "$2{,}3 < \\frac{7}{3} < 2{,}4$",
+          "$2{,}33 < \\frac{7}{3} < 2{,}34$",
+          "$2{,}34 < \\frac{7}{3} < 2{,}35$",
+          "$2 < \\frac{7}{3} < 3$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$\\frac{7}{3} = 2{,}3333\\ldots$ donc $2{,}33 < \\frac{7}{3} < 2{,}34$."
+      },
+      {
+        "question": "Quelle égalité est vraie ?",
+        "options": [
+          "$(-3)^{-2} = -\\frac{1}{9}$",
+          "$(-3)^{-2} = \\frac{1}{9}$",
+          "$(-3)^{-2} = 9$",
+          "$(-3)^{-2} = -9$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$(-3)^{-2} = \\frac{1}{(-3)^2} = \\frac{1}{9}$ : le carré est positif."
+      }
+    ],
+    "fiche_memo": [
+      "Un nombre rationnel s'écrit $\\frac{a}{b}$ avec $a$ entier relatif et $b$ entier relatif non nul ; l'ensemble se note $\\mathbb{Q}$.",
+      "Pour simplifier, on divise le numérateur et le dénominateur par leur PGCD ; le signe moins se place devant la fraction.",
+      "Pour comparer ou additionner, on réduit au même dénominateur positif ; on n’additionne jamais les dénominateurs.",
+      "Diviser par $\\frac{c}{d}$ revient à multiplier par son inverse $\\frac{d}{c}$.",
+      "$a^{-n} = \\frac{1}{a^n}$ et $a^0 = 1$ ; les produits de puissances s'obtiennent en additionnant les exposants.",
+      "La notation scientifique est $a \\times 10^n$ avec $1 \\le a < 10$ ; un encadrement décimal d'amplitude $10^{-n}$ situe un nombre précisément."
+    ],
+    "lexique": [
+      {
+        "terme": "Nombre rationnel",
+        "definition": "Nombre qui peut s'écrire $\\frac{a}{b}$ avec $a$ entier relatif et $b$ entier relatif non nul."
+      },
+      {
+        "terme": "Fraction irréductible",
+        "definition": "Fraction dont le numérateur et le dénominateur n’ont aucun diviseur commun autre que 1."
+      },
+      {
+        "terme": "PGCD",
+        "definition": "Plus grand diviseur commun de deux entiers : il sert à simplifier une fraction en une seule étape."
+      },
+      {
+        "terme": "Opposé",
+        "definition": "L’opposé de $x$ est $-x$ : leur somme vaut 0."
+      },
+      {
+        "terme": "Inverse",
+        "definition": "L'inverse d'un rationnel non nul $\\frac{a}{b}$ est $\\frac{b}{a}$ : leur produit vaut 1."
+      },
+      {
+        "terme": "Notation scientifique",
+        "definition": "Écriture $a \\times 10^n$ avec $1 \\le a < 10$ et $n$ entier relatif."
+      },
+      {
+        "terme": "Encadrement décimal",
+        "definition": "Écriture d’un nombre entre deux décimaux qui diffèrent d’une puissance de 10 (amplitude)."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un nombre rationnel ?",
+        "back": "Un nombre de la forme $\\frac{a}{b}$ avec $a$ entier relatif et $b$ entier relatif non nul."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment rendre une fraction irréductible ?",
+        "back": "On divise le numérateur et le dénominateur par leur PGCD, et on place le signe moins devant la fraction."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment comparer deux rationnels ?",
+        "back": "On les réduit au même dénominateur positif et on compare les numérateurs."
+      },
+      {
+        "tag": "Formule",
+        "front": "Comment calculer $\\frac{a}{b} \\div \\frac{c}{d}$ ?",
+        "back": "$\\frac{a}{b} \\times \\frac{d}{c}$ : on multiplie par l'inverse du diviseur."
+      },
+      {
+        "tag": "Formule",
+        "front": "Que vaut $a^{-n}$ ?",
+        "back": "$a^{-n} = \\frac{1}{a^n}$ pour $a$ non nul."
+      },
+      {
+        "tag": "Définition",
+        "front": "Quand un nombre est-il en notation scientifique ?",
+        "back": "Quand il s'écrit $a \\times 10^n$ avec $1 \\le a < 10$ et $n$ entier relatif."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Activités numériques",
+    "resume_court": "Les nombres rationnels en classe de quatrième : écriture fractionnaire, simplification, comparaison, quatre opérations, puissances d'exposant entier relatif, notation scientifique et encadrement décimal.",
+    "schemas": [
+      {
+        "id": "4e-maths-01-rationnels-droite",
+        "titre": "Placer des nombres rationnels sur une droite graduée",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 210\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Droite graduée avec les nombres rationnels -5/2, -3/4, 1/2 et 7/4\" style=\"max-width:100%;height:auto\">\n  <rect width=\"720\" height=\"210\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"26\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">Placer des nombres rationnels sur une droite graduée</text>\n  <line x1=\"40\" y1=\"110\" x2=\"680\" y2=\"110\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <polygon points=\"680,110 668,104 668,116\" fill=\"#0F172A\"/>\n  <g stroke=\"#0F172A\" stroke-width=\"2\">\n    <line x1=\"120\" y1=\"102\" x2=\"120\" y2=\"118\"/><line x1=\"200\" y1=\"102\" x2=\"200\" y2=\"118\"/>\n    <line x1=\"280\" y1=\"102\" x2=\"280\" y2=\"118\"/><line x1=\"360\" y1=\"100\" x2=\"360\" y2=\"120\"/>\n    <line x1=\"440\" y1=\"102\" x2=\"440\" y2=\"118\"/><line x1=\"520\" y1=\"102\" x2=\"520\" y2=\"118\"/>\n    <line x1=\"600\" y1=\"102\" x2=\"600\" y2=\"118\"/>\n  </g>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\" text-anchor=\"middle\">\n    <text x=\"120\" y=\"142\">-3</text><text x=\"200\" y=\"142\">-2</text><text x=\"280\" y=\"142\">-1</text>\n    <text x=\"360\" y=\"142\" font-weight=\"700\">0</text><text x=\"440\" y=\"142\">1</text>\n    <text x=\"520\" y=\"142\">2</text><text x=\"600\" y=\"142\">3</text>\n  </g>\n  <g stroke=\"#3B82F6\" stroke-width=\"1\" stroke-dasharray=\"3 3\" opacity=\"0.6\">\n    <line x1=\"160\" y1=\"110\" x2=\"160\" y2=\"150\"/><line x1=\"220\" y1=\"110\" x2=\"220\" y2=\"150\"/>\n  </g>\n  <circle cx=\"160\" cy=\"110\" r=\"6\" fill=\"#E85D3F\"/>\n  <circle cx=\"300\" cy=\"110\" r=\"6\" fill=\"#E85D3F\"/>\n  <circle cx=\"400\" cy=\"110\" r=\"6\" fill=\"#10B981\"/>\n  <circle cx=\"500\" cy=\"110\" r=\"6\" fill=\"#3B82F6\"/>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\">\n    <text x=\"160\" y=\"84\" fill=\"#E85D3F\">-5/2</text>\n    <text x=\"300\" y=\"84\" fill=\"#E85D3F\">-3/4</text>\n    <text x=\"400\" y=\"84\" fill=\"#10B981\">1/2</text>\n    <text x=\"500\" y=\"84\" fill=\"#3B82F6\">7/4</text>\n  </g>\n  <text x=\"360\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12.5\" fill=\"#0F172A\">Entre deux entiers, on partage l'unité en parts égales : -5/2 = -2,5 se trouve au milieu de -3 et -2.</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "$-\\frac{5}{2}$ se place au milieu de $-3$ et $-2$."
+          },
+          {
+            "num": 2,
+            "label": "$\\frac{7}{4}$ se place entre $1$ et $2$, aux trois quarts de la graduation."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-maths-02-calcul-algebrique",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "mathematiques",
+    "numero_chapitre": 2,
+    "titre_chapitre": "Calcul algébrique",
+    "duree_heures": 12,
+    "objectifs_pedagogiques": [
+      "Calculer la valeur numérique d’une expression littérale et la réduire en regroupant les termes semblables.",
+      "Développer une expression avec $k(a+b)$ et $(a+b)(c+d)$.",
+      "Utiliser les trois identités remarquables pour développer rapidement.",
+      "Factoriser par un facteur commun ou à l’aide d’une identité remarquable."
+    ],
+    "prerequis": [
+      "Règle des signes et opérations sur les nombres relatifs.",
+      "Notion d’expression littérale et de puissances d’un nombre (carré, cube).",
+      "Aire d’un rectangle et d’un carré."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Combien vaut $3x + 5x$ ?",
+        "options": [
+          "$8x$",
+          "$8x^2$",
+          "$15x$",
+          "$35x$"
+        ],
+        "correctIndex": 0,
+        "explanation": "On additionne les coefficients des termes semblables : $3 + 5 = 8$, donc $8x$."
+      },
+      {
+        "question": "Quelle est la valeur de $2x - 1$ pour $x = 4$ ?",
+        "options": [
+          "$5$",
+          "$7$",
+          "$9$",
+          "$-7$"
+        ],
+        "correctIndex": 1,
+        "explanation": "On remplace $x$ par $4$ : $2 \\times 4 - 1 = 8 - 1 = 7$."
+      },
+      {
+        "question": "Quelle est l’aire d’un carré de côté $5$ cm ?",
+        "options": [
+          "$10$ cm²",
+          "$20$ cm²",
+          "$25$ cm²",
+          "$5$ cm²"
+        ],
+        "correctIndex": 2,
+        "explanation": "Aire du carré : $5 \\times 5 = 25$ cm²."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Expressions littérales : valeur numérique et réduction",
+        "introduction": [
+          "Pour calculer le prix de $n$ kilos de mangues à $750$ FCFA le kilo, on écrit $750 \\times n$. Cette écriture avec une lettre s'appelle une expression littérale. Elle permet de traiter tous les cas d'un seul coup."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Expression littérale et valeur numérique",
+            "contenu": [
+              "Une **expression littérale** est un calcul où une ou plusieurs lettres représentent des nombres. Dans $3x^2 - 2x + 1$, on distingue trois **termes** : $3x^2$, $-2x$ et $1$. Les nombres $3$ et $-2$ sont des **coefficients**.",
+              "Calculer une **valeur numérique**, c'est remplacer la lettre par un nombre, en mettant ce nombre entre parenthèses s'il est négatif. Pour $x = -2$ : $3 \\times (-2)^2 - 2 \\times (-2) + 1 = 3 \\times 4 + 4 + 1 = 17$."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Réduire une expression",
+            "contenu": [
+              "Deux termes sont **semblables** s'ils ont la même partie littérale : $5x^2$ et $-2x^2$ le sont, mais $3x$ et $3x^2$ ne le sont pas. **Réduire** une expression, c'est regrouper les termes semblables en additionnant leurs coefficients. On range ensuite les termes par puissances décroissantes de $x$.",
+              "Exemple : $5x^2 - 3x + 2 - 2x^2 + 7x - 6 = (5-2)x^2 + (-3+7)x + (2-6) = 3x^2 + 4x - 4$."
+            ],
+            "attention": "Méthode et pièges fréquents : on ne mélange jamais $x$ et $x^2$ : $2x + 3x^2$ ne se réduit pas en $5x^3$. Quand un signe moins précède une parenthèse, il change tous les signes de la parenthèse : $5 - (2x - 3) = 5 - 2x + 3 = 8 - 2x$."
+          },
+          {
+            "numero": "1.3",
+            "titre": "Supprimer des parenthèses",
+            "contenu": [
+              "Quand une parenthèse est précédée du signe $+$, on la supprime sans rien changer : $4x + (3x - 2) = 4x + 3x - 2 = 7x - 2$. Quand elle est précédée du signe $-$, on la supprime en **changeant le signe de chaque terme** qu'elle contient : $4x - (3x - 2) = 4x - 3x + 2 = x + 2$.",
+              "Cette règle vient du fait que retrancher un nombre revient à ajouter son opposé. Elle sert souvent pour calculer une différence d'aires ou une différence de prix. Exemple : un commerçant de Kaolack vend un article $(5x + 2)$ FCFA après l'avoir acheté $(2x - 1)$ FCFA : son bénéfice est $(5x + 2) - (2x - 1) = 5x + 2 - 2x + 1 = 3x + 3$ FCFA."
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Développer une expression",
+        "introduction": [
+          "**Développer**, c'est transformer un produit en une somme. Les trois formules de cette partie servent toute l'année et dans les classes suivantes."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Simple distributivité",
+            "contenu": [
+              "Pour tous nombres $k$, $a$ et $b$ : $k(a + b) = ka + kb$ et $k(a - b) = ka - kb$. On multiplie le facteur $k$ par **chaque** terme de la parenthèse, en respectant la règle des signes.",
+              "Exemples : $3(2x - 5) = 6x - 15$ et $-2(x^2 - 3x + 4) = -2x^2 + 6x - 8$. Le facteur peut aussi être une lettre : $x(x + 4) = x^2 + 4x$.",
+              "La distributivité sert aussi au calcul mental : $7 \\times 98 = 7 \\times (100 - 2) = 700 - 14 = 686$. Pour un prix de $98$ FCFA l'unité et $7$ unités, on retrouve ainsi $686$ FCFA sans poser la multiplication."
+            ],
+            "formules": [
+              "k(a+b) = ka + kb"
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Double distributivité",
+            "contenu": [
+              "Pour développer un produit de deux sommes, on multiplie chaque terme de la première parenthèse par chaque terme de la seconde : $(a + b)(c + d) = ac + ad + bc + bd$.",
+              "Exemple : $(2x + 3)(x - 4) = 2x \\times x + 2x \\times (-4) + 3 \\times x + 3 \\times (-4) = 2x^2 - 8x + 3x - 12 = 2x^2 - 5x - 12$."
+            ],
+            "formules": [
+              "(a+b)(c+d) = ac + ad + bc + bd"
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Double distributivité",
+                "enonce": "Développer et réduire $(x + 5)(x - 2)$.",
+                "etapes": [
+                  "On distribue : $(x + 5)(x - 2) = x \\times x + x \\times (-2) + 5 \\times x + 5 \\times (-2)$.",
+                  "On calcule : $= x^2 - 2x + 5x - 10$.",
+                  "On réduit : $-2x + 5x = 3x$."
+                ],
+                "conclusion": "$(x + 5)(x - 2) = x^2 + 3x - 10$."
+              }
+            ]
+          },
+          {
+            "numero": "2.3",
+            "titre": "Les trois identités remarquables",
+            "contenu": [
+              "Quand les deux parenthèses ont une forme particulière, le résultat se connaît par cœur. Pour tous nombres $a$ et $b$ : $(a+b)^2 = a^2 + 2ab + b^2$, $(a-b)^2 = a^2 - 2ab + b^2$ et $(a+b)(a-b) = a^2 - b^2$. La première se visualise par l'aire d'un carré de côté $a+b$ découpé en quatre zones (voir le schéma).",
+              "Exemples : $(3x - 2)^2 = (3x)^2 - 2 \\times 3x \\times 2 + 2^2 = 9x^2 - 12x + 4$ ; $(4x + 5)(4x - 5) = 16x^2 - 25$. On les emploie aussi pour calculer de tête : $101^2 = (100 + 1)^2 = 10\\,000 + 200 + 1 = 10\\,201$."
+            ],
+            "attention": "Piège fréquent : $(a+b)^2$ n'est pas égal à $a^2 + b^2$. Il manque toujours le double produit $2ab$. Pour s'en convaincre : $(3+4)^2 = 49$ alors que $3^2 + 4^2 = 25$.",
+            "tableau": {
+              "titre": "Les identités remarquables",
+              "headers": [
+                "Identité",
+                "Forme développée",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "$(a+b)^2$",
+                  "$a^2 + 2ab + b^2$",
+                  "$(x+7)^2 = x^2 + 14x + 49$"
+                ],
+                [
+                  "$(a-b)^2$",
+                  "$a^2 - 2ab + b^2$",
+                  "$(3x-2)^2 = 9x^2 - 12x + 4$"
+                ],
+                [
+                  "$(a+b)(a-b)$",
+                  "$a^2 - b^2$",
+                  "$(4x+5)(4x-5) = 16x^2 - 25$"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "4e-maths-02-carre-aire"
+        ]
+      },
+      {
+        "titre": "Factoriser une expression",
+        "introduction": [
+          "**Factoriser**, c'est l'opération inverse du développement : on transforme une somme en un produit. C'est ce qui permettra, plus tard, de résoudre des équations."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Factoriser par un facteur commun",
+            "contenu": [
+              "Si tous les termes d'une somme contiennent un même facteur, on le met en évidence : $ka + kb = k(a + b)$. Exemple : $6x^2 - 9x = 3x(2x - 3)$, car $3x$ est le plus grand facteur commun de $6x^2$ et de $9x$.",
+              "Le facteur commun peut être une parenthèse : $(x + 2)(3x - 1) + (x + 2)(x + 5) = (x + 2)\\left[(3x - 1) + (x + 5)\\right] = (x + 2)(4x + 4) = 4(x + 2)(x + 1)$."
+            ],
+            "methode": {
+              "titre": "Factoriser par un facteur commun",
+              "etapes": [
+                "On repère le facteur présent dans tous les termes (nombre, lettre ou parenthèse).",
+                "On l’écrit devant, puis on met entre parenthèses ce qui reste de chaque terme.",
+                "On réduit l’intérieur de la parenthèse et on contrôle en redéveloppant."
+              ]
+            }
+          },
+          {
+            "numero": "3.2",
+            "titre": "Factoriser avec une identité remarquable",
+            "contenu": [
+              "On lit les identités de droite à gauche : $a^2 + 2ab + b^2 = (a+b)^2$, $a^2 - 2ab + b^2 = (a-b)^2$ et $a^2 - b^2 = (a-b)(a+b)$. Il faut reconnaître deux carrés et, dans les deux premières, le double produit.",
+              "Exemples : $x^2 + 10x + 25 = (x + 5)^2$ ; $4x^2 - 12x + 9 = (2x - 3)^2$ car $4x^2 = (2x)^2$, $9 = 3^2$ et $2 \\times 2x \\times 3 = 12x$ ; $25x^2 - 49 = (5x - 7)(5x + 7)$."
+            ]
+          },
+          {
+            "numero": "3.3",
+            "titre": "Développer ou factoriser : que choisir ?",
+            "contenu": [
+              "Développer et factoriser sont deux opérations inverses. On développe quand on veut **réduire** ou **comparer** des expressions, ou calculer une valeur numérique simplement. On factorise quand on veut **simplifier** un quotient ou **résoudre** une équation, car un produit est facile à étudier : il est nul si l'un de ses facteurs est nul.",
+              "Pour savoir si une factorisation est correcte, on la redéveloppe : $3x(2x - 3) = 6x^2 - 9x$ retombe bien sur l'expression de départ. Cette vérification prend dix secondes et évite la plupart des erreurs de signe."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Valeur numérique et réduction",
+        "enonce": "Soit $E = 5x^2 - 3x + 2 - 2x^2 + 7x - 6$. 1) Réduire $E$. 2) Calculer la valeur de $E$ pour $x = 2$, puis pour $x = -1$.",
+        "corrige_etapes": [
+          "1) On regroupe les termes semblables : $E = (5-2)x^2 + (-3+7)x + (2-6) = 3x^2 + 4x - 4$.",
+          "2) Pour $x = 2$ : $E = 3 \\times 2^2 + 4 \\times 2 - 4 = 12 + 8 - 4 = 16$.",
+          "Pour $x = -1$ : $E = 3 \\times (-1)^2 + 4 \\times (-1) - 4 = 3 - 4 - 4 = -5$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Distributivité simple et double",
+        "enonce": "Développer et réduire : $A = (2x + 3)(x - 4)$ ; $B = -2(x^2 - 3x + 4)$ ; $C = (x + 5)(x - 2)$.",
+        "corrige_etapes": [
+          "$A = 2x \\times x + 2x \\times (-4) + 3 \\times x + 3 \\times (-4) = 2x^2 - 8x + 3x - 12 = 2x^2 - 5x - 12$.",
+          "$B = -2 \\times x^2 + (-2) \\times (-3x) + (-2) \\times 4 = -2x^2 + 6x - 8$.",
+          "$C = x^2 - 2x + 5x - 10 = x^2 + 3x - 10$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Identités remarquables et calcul mental",
+        "enonce": "1) Développer : $(3x - 2)^2$ ; $(4x + 5)(4x - 5)$ ; $(x + 7)^2$. 2) Calculer de tête, avec une identité remarquable : $101^2$ et $99 \\times 101$.",
+        "corrige_etapes": [
+          "1) $(3x-2)^2 = 9x^2 - 12x + 4$ ; $(4x+5)(4x-5) = 16x^2 - 25$ ; $(x+7)^2 = x^2 + 14x + 49$.",
+          "2) $101^2 = (100+1)^2 = 100^2 + 2 \\times 100 \\times 1 + 1 = 10\\,000 + 200 + 1 = 10\\,201$.",
+          "$99 \\times 101 = (100-1)(100+1) = 100^2 - 1 = 9\\,999$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Factoriser",
+        "enonce": "Factoriser : $D = (x + 2)(3x - 1) + (x + 2)(x + 5)$ ; $E = 4x^2 - 12x + 9$ ; $F = 25x^2 - 49$ ; $G = 6x^2 - 9x$.",
+        "corrige_etapes": [
+          "$D$ : le facteur commun est $(x+2)$. $D = (x+2)\\left[(3x-1) + (x+5)\\right] = (x+2)(4x+4) = 4(x+2)(x+1)$.",
+          "$E$ : $4x^2 = (2x)^2$, $9 = 3^2$ et $2 \\times 2x \\times 3 = 12x$, donc $E = (2x - 3)^2$.",
+          "$F$ : $25x^2 = (5x)^2$ et $49 = 7^2$, donc $F = (5x-7)(5x+7)$.",
+          "$G$ : le facteur commun est $3x$, donc $G = 3x(2x - 3)$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Un terrain à Touba",
+        "enonce": "Un terrain carré de côté $x$ mètres est agrandi à Touba : on ajoute $5$ m en longueur et on retire $2$ m en largeur, ce qui donne un rectangle. 1) Exprimer l'aire du rectangle, puis la développer. 2) Calculer cette aire pour $x = 20$. 3) De combien de m² l'aire a-t-elle augmenté par rapport au carré ? 4) À $15\\,000$ FCFA le m², que coûte cette augmentation de surface ?",
+        "corrige_etapes": [
+          "1) Longueur $x + 5$ et largeur $x - 2$ : aire $= (x+5)(x-2) = x^2 - 2x + 5x - 10 = x^2 + 3x - 10$.",
+          "2) Pour $x = 20$ : $(20+5)(20-2) = 25 \\times 18 = 450$ m². Avec la forme développée : $400 + 60 - 10 = 450$ m². Les deux résultats concordent.",
+          "3) L'aire du carré est $x^2$. L'augmentation est $x^2 + 3x - 10 - x^2 = 3x - 10$, soit $60 - 10 = 50$ m² pour $x = 20$.",
+          "4) Coût : $50 \\times 15\\,000 = 750\\,000$ FCFA."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Problème de synthèse sur les identités remarquables",
+        "enonce": "1) Montrer que, pour tout nombre $n$, $(n+1)^2 - n^2 = 2n + 1$. En déduire $2\\,025^2 - 2\\,024^2$. 2) Factoriser $H = (2x - 1)^2 - 9$. 3) Développer et réduire $(x+3)^2 - (x-3)^2$, puis calculer $1\\,003^2 - 997^2$.",
+        "corrige_etapes": [
+          "1) $(n+1)^2 - n^2 = n^2 + 2n + 1 - n^2 = 2n + 1$. Avec $n = 2\\,024$ : $2\\,025^2 - 2\\,024^2 = 2 \\times 2\\,024 + 1 = 4\\,049$.",
+          "2) $H$ est de la forme $a^2 - b^2$ avec $a = 2x - 1$ et $b = 3$ : $H = (2x - 1 - 3)(2x - 1 + 3) = (2x - 4)(2x + 2) = 4(x - 2)(x + 1)$.",
+          "3) $(x+3)^2 - (x-3)^2 = (x^2 + 6x + 9) - (x^2 - 6x + 9) = x^2 + 6x + 9 - x^2 + 6x - 9 = 12x$.",
+          "Pour $1\\,003^2 - 997^2$ : on pose $x = 1\\,000$ ; $1\\,003^2 - 997^2 = (x+3)^2 - (x-3)^2 = 12x = 12\\,000$. On le vérifie par $a^2 - b^2$ : $(1\\,003 - 997)(1\\,003 + 997) = 6 \\times 2\\,000 = 12\\,000$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Après réduction, $2x + 3x^2 - x + x^2$ vaut :",
+        "options": [
+          "$x + 4x^2$",
+          "$4x^3$",
+          "$5x^2$",
+          "$x^2 + 4x$"
+        ],
+        "correctIndex": 0,
+        "explanation": "On regroupe : $2x - x = x$ et $3x^2 + x^2 = 4x^2$. On ne mélange pas $x$ et $x^2$."
+      },
+      {
+        "question": "Développer $3(x - 4)$ :",
+        "options": [
+          "$3x - 4$",
+          "$3x - 12$",
+          "$3x + 12$",
+          "$x - 12$"
+        ],
+        "correctIndex": 1,
+        "explanation": "On multiplie chaque terme par $3$ : $3x - 12$."
+      },
+      {
+        "question": "Développer $(x + 2)(x + 3)$ :",
+        "options": [
+          "$x^2 + 6$",
+          "$x^2 + 5x + 6$",
+          "$x^2 + 5x + 5$",
+          "$2x + 5$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$x^2 + 3x + 2x + 6 = x^2 + 5x + 6$."
+      },
+      {
+        "question": "Développer $(x + 3)^2$ :",
+        "options": [
+          "$x^2 + 9$",
+          "$x^2 + 3x + 9$",
+          "$x^2 + 6x + 9$",
+          "$x^2 + 6x + 6$"
+        ],
+        "correctIndex": 2,
+        "explanation": "Identité remarquable : $a^2 + 2ab + b^2$ avec $a = x$ et $b = 3$."
+      },
+      {
+        "question": "Développer $(x - 5)(x + 5)$ :",
+        "options": [
+          "$x^2 - 10x + 25$",
+          "$x^2 + 25$",
+          "$x^2 - 25$",
+          "$x^2 - 10$"
+        ],
+        "correctIndex": 2,
+        "explanation": "Identité remarquable : $(a-b)(a+b) = a^2 - b^2$."
+      },
+      {
+        "question": "Développer $(2x - 1)^2$ :",
+        "options": [
+          "$4x^2 - 1$",
+          "$4x^2 - 2x + 1$",
+          "$4x^2 - 4x + 1$",
+          "$2x^2 - 4x + 1$"
+        ],
+        "correctIndex": 2,
+        "explanation": "On a $(2x)^2 - 2 \\times 2x \\times 1 + 1^2 = 4x^2 - 4x + 1$."
+      },
+      {
+        "question": "Factoriser $6x + 9$ :",
+        "options": [
+          "$3(2x + 3)$",
+          "$6(x + 9)$",
+          "$3(2x + 9)$",
+          "$9(x + 6)$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le facteur commun est $3$ : $6x = 3 \\times 2x$ et $9 = 3 \\times 3$."
+      },
+      {
+        "question": "Factoriser $x^2 - 16$ :",
+        "options": [
+          "$(x - 4)^2$",
+          "$(x - 8)(x + 8)$",
+          "$(x - 4)(x + 4)$",
+          "$x(x - 16)$"
+        ],
+        "correctIndex": 2,
+        "explanation": "$x^2 - 4^2 = (x - 4)(x + 4)$."
+      },
+      {
+        "question": "Factoriser $x^2 + 4x + 4$ :",
+        "options": [
+          "$(x + 2)^2$",
+          "$(x + 4)^2$",
+          "$(x - 2)^2$",
+          "$(x + 2)(x - 2)$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$x^2 + 2 \\times x \\times 2 + 2^2 = (x + 2)^2$."
+      },
+      {
+        "question": "La valeur de $2x^2 - x$ pour $x = -1$ est :",
+        "options": [
+          "$1$",
+          "$3$",
+          "$-3$",
+          "$-1$"
+        ],
+        "correctIndex": 1,
+        "explanation": "On calcule : $2 \\times (-1)^2 - (-1) = 2 + 1 = 3$."
+      },
+      {
+        "question": "Quelle égalité est fausse ?",
+        "options": [
+          "$(a+b)^2 = a^2 + 2ab + b^2$",
+          "$(a-b)(a+b) = a^2 - b^2$",
+          "$(a+b)^2 = a^2 + b^2$",
+          "$k(a+b) = ka + kb$"
+        ],
+        "correctIndex": 2,
+        "explanation": "Le double produit $2ab$ manque : par exemple $(3+4)^2 = 49$ et $3^2 + 4^2 = 25$."
+      }
+    ],
+    "fiche_memo": [
+      "Une expression littérale contient des lettres ; sa valeur numérique s’obtient en remplaçant la lettre par un nombre (entre parenthèses s’il est négatif).",
+      "Réduire, c’est regrouper les termes semblables ; on ne mélange jamais $x$ et $x^2$.",
+      "Simple distributivité : $k(a+b) = ka + kb$. Double distributivité : $(a+b)(c+d) = ac + ad + bc + bd$.",
+      "$(a+b)^2 = a^2 + 2ab + b^2$ ; $(a-b)^2 = a^2 - 2ab + b^2$ ; $(a+b)(a-b) = a^2 - b^2$.",
+      "Factoriser, c’est transformer une somme en produit : facteur commun d’abord, puis identité remarquable.",
+      "Pour contrôler une factorisation, on redéveloppe et on retrouve l’expression de départ."
+    ],
+    "lexique": [
+      {
+        "terme": "Expression littérale",
+        "definition": "Calcul contenant une ou plusieurs lettres qui représentent des nombres."
+      },
+      {
+        "terme": "Terme",
+        "definition": "Chacun des éléments d’une somme, par exemple $3x^2$, $-2x$ et $1$ dans $3x^2 - 2x + 1$."
+      },
+      {
+        "terme": "Coefficient",
+        "definition": "Nombre qui multiplie la partie littérale d’un terme."
+      },
+      {
+        "terme": "Termes semblables",
+        "definition": "Termes qui ont la même partie littérale et que l’on peut additionner."
+      },
+      {
+        "terme": "Développer",
+        "definition": "Transformer un produit en une somme."
+      },
+      {
+        "terme": "Factoriser",
+        "definition": "Transformer une somme en un produit."
+      },
+      {
+        "terme": "Identité remarquable",
+        "definition": "Égalité vraie pour tous les nombres, qui permet de développer ou de factoriser rapidement."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Formule",
+        "front": "Que vaut $(a+b)^2$ ?",
+        "back": "$a^2 + 2ab + b^2$. Le double produit $2ab$ ne s'oublie jamais."
+      },
+      {
+        "tag": "Formule",
+        "front": "Que vaut $(a-b)^2$ ?",
+        "back": "$a^2 - 2ab + b^2$."
+      },
+      {
+        "tag": "Formule",
+        "front": "Que vaut $(a+b)(a-b)$ ?",
+        "back": "$a^2 - b^2$."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment développer $(a+b)(c+d)$ ?",
+        "back": "On multiplie chaque terme de la première parenthèse par chaque terme de la seconde : $ac + ad + bc + bd$."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment factoriser une somme ?",
+        "back": "On cherche d’abord un facteur commun ; sinon on reconnaît une identité remarquable."
+      },
+      {
+        "tag": "Définition",
+        "front": "Que sont des termes semblables ?",
+        "back": "Des termes qui ont la même partie littérale, comme $5x^2$ et $-2x^2$."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Activités numériques",
+    "resume_court": "Le calcul algébrique en classe de quatrième : expressions littérales et valeur numérique, réduction, simple et double distributivité, identités remarquables et factorisation.",
+    "schemas": [
+      {
+        "id": "4e-maths-02-carre-aire",
+        "titre": "Visualiser (a + b)² avec l’aire d’un carré",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Carré de côté a plus b découpé en quatre zones d'aires a au carré, a b, a b et b au carré\" style=\"max-width:100%;height:auto\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">(a + b)² = a² + 2ab + b² : l'aire d'un grand carré</text>\n  <rect x=\"210\" y=\"48\" width=\"170\" height=\"170\" fill=\"#DBEAFE\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"380\" y=\"48\" width=\"85\" height=\"170\" fill=\"#FDE8E2\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"210\" y=\"218\" width=\"170\" height=\"85\" fill=\"#FDE8E2\" stroke=\"#0F172A\" stroke-width=\"2\" transform=\"translate(0,-2)\"/>\n  <rect x=\"380\" y=\"216\" width=\"85\" height=\"85\" fill=\"#D1FAE5\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0F172A\">\n    <text x=\"295\" y=\"140\" fill=\"#3B82F6\">a²</text>\n    <text x=\"422\" y=\"140\" fill=\"#E85D3F\">ab</text>\n    <text x=\"295\" y=\"268\" fill=\"#E85D3F\">ab</text>\n    <text x=\"422\" y=\"264\" fill=\"#10B981\">b²</text>\n  </g>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"14\" fill=\"#0F172A\" text-anchor=\"middle\">\n    <text x=\"295\" y=\"42\">a</text><text x=\"422\" y=\"42\">b</text>\n  </g>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"14\" fill=\"#0F172A\" text-anchor=\"end\">\n    <text x=\"196\" y=\"138\">a</text><text x=\"196\" y=\"262\">b</text>\n  </g>\n  <text x=\"540\" y=\"138\" font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">Aire totale :</text>\n  <text x=\"540\" y=\"160\" font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">a² + ab + ab + b²</text>\n  <text x=\"540\" y=\"182\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#E85D3F\">= a² + 2ab + b²</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Le grand carré a pour côté $a+b$, donc pour aire $(a+b)^2$."
+          },
+          {
+            "num": 2,
+            "label": "Il est formé d'un carré $a^2$, de deux rectangles $ab$ et d'un carré $b^2$."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-maths-03-equations",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "mathematiques",
+    "numero_chapitre": 3,
+    "titre_chapitre": "Équations à une inconnue",
+    "duree_heures": 6,
+    "objectifs_pedagogiques": [
+      "Résoudre toute équation du premier degré à une inconnue dans $\\mathbb{Q}$.",
+      "Reconnaître une équation sans solution ou vérifiée par tous les nombres.",
+      "Résoudre une équation-produit de la forme $(ax+b)(cx+d)=0$.",
+      "Mettre un problème concret en équation, le résoudre et vérifier la solution."
+    ],
+    "prerequis": [
+      "Calcul sur les nombres rationnels.",
+      "Réduction et développement d’une expression algébrique.",
+      "Factorisation par un facteur commun et identités remarquables."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel nombre vérifie $x - 4 = 9$ ?",
+        "options": [
+          "$5$",
+          "$13$",
+          "$-5$",
+          "$36$"
+        ],
+        "correctIndex": 1,
+        "explanation": "On ajoute $4$ aux deux membres : $x = 9 + 4 = 13$."
+      },
+      {
+        "question": "Si $5 \\times a = 0$, que vaut $a$ ?",
+        "options": [
+          "$5$",
+          "$1$",
+          "$0$",
+          "$-5$"
+        ],
+        "correctIndex": 2,
+        "explanation": "Un produit est nul si l’un de ses facteurs est nul ; comme $5 \\neq 0$, alors $a = 0$."
+      },
+      {
+        "question": "Quelle est la valeur de $2x + 1$ pour $x = 3$ ?",
+        "options": [
+          "$6$",
+          "$7$",
+          "$8$",
+          "$5$"
+        ],
+        "correctIndex": 1,
+        "explanation": "On remplace $x$ par $3$ : $2 \\times 3 + 1 = 7$."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Résoudre une équation du premier degré",
+        "introduction": [
+          "Un boutiquier de Dakar paie $2\\,000$ FCFA de transport, puis $3\\,000$ FCFA par carton de savon, et il dépense $11\\,000$ FCFA au total. Combien de cartons a-t-il pris ? En milliers de FCFA, on cherche un nombre $x$ tel que $3x + 2 = 11$ : c'est une équation."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Équation, inconnue, solution",
+            "contenu": [
+              "Une **équation à une inconnue** est une égalité qui contient une lettre, souvent $x$, appelée **inconnue**. **Résoudre** l'équation, c'est trouver toutes les valeurs de $x$ pour lesquelles l'égalité est vraie ; chacune est une **solution**. On note $S$ l'ensemble des solutions.",
+              "Pour savoir si un nombre est solution, on le remplace dans les deux membres. Pour $3x + 2 = 11$ : avec $x = 3$, le membre de gauche vaut $3 \\times 3 + 2 = 11$, donc $3$ est solution. Avec $x = 2$, il vaut $8 \\ne 11$, donc $2$ n'est pas solution."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les règles d’équivalence",
+            "contenu": [
+              "Deux équations sont **équivalentes** si elles ont les mêmes solutions. On passe d'une équation à une équation équivalente en appliquant deux règles : on peut **ajouter ou soustraire** le même nombre aux deux membres ; on peut **multiplier ou diviser** les deux membres par le même nombre **non nul**.",
+              "Résoudre $3x + 2 = 11$ : on soustrait $2$ aux deux membres, ce qui donne $3x = 9$ ; on divise par $3$, ce qui donne $x = 3$. L'ensemble des solutions est $S = \\{3\\}$."
+            ],
+            "methode": {
+              "titre": "Résoudre une équation du premier degré",
+              "etapes": [
+                "On développe et on réduit chaque membre.",
+                "On regroupe les termes en $x$ dans un membre et les nombres dans l’autre, en changeant le signe d’un terme qui change de membre.",
+                "On divise les deux membres par le coefficient de $x$.",
+                "On vérifie en remplaçant $x$ dans l’équation de départ."
+              ]
+            },
+            "exemples_resolus": [
+              {
+                "titre": "Une équation avec inconnue des deux côtés",
+                "enonce": "Résoudre $6x - 5 = 2x + 11$.",
+                "etapes": [
+                  "On soustrait $2x$ aux deux membres : $4x - 5 = 11$.",
+                  "On ajoute $5$ aux deux membres : $4x = 16$.",
+                  "On divise par $4$ : $x = 4$.",
+                  "Vérification : à gauche $6 \\times 4 - 5 = 19$ ; à droite $2 \\times 4 + 11 = 19$."
+                ],
+                "conclusion": "$S = \\{4\\}$."
+              }
+            ]
+          },
+          {
+            "numero": "1.3",
+            "titre": "Équations avec parenthèses ou fractions, cas particuliers",
+            "contenu": [
+              "Quand l'équation contient des parenthèses, on développe d'abord : $3(x - 2) = x + 4$ devient $3x - 6 = x + 4$, puis $2x = 10$, donc $x = 5$. Quand elle contient des fractions, on multiplie les deux membres par le plus petit dénominateur commun : pour $\\frac{x}{2} + \\frac{1}{3} = \\frac{5}{6}$, on multiplie par $6$ et on obtient $3x + 2 = 5$, donc $x = 1$.",
+              "Certaines équations ont un résultat étonnant. Si l'on aboutit à une égalité **fausse** comme $3 = 5$, l'équation n'a **aucune solution** : $S = \\varnothing$. Si l'on aboutit à une égalité **toujours vraie** comme $0 = 0$, tous les nombres sont solutions. Exemple : $2x + 3 = 2x + 5$ donne $3 = 5$, donc aucune solution."
+            ],
+            "attention": "Méthode et pièges fréquents : quand un terme passe de l'autre côté du signe égal, son signe change. Dans $3(x - 2)$, on multiplie $x$ **et** $-2$ par $3$ : l'erreur $3x - 2$ est classique. Vérifie toujours ta solution dans l'équation de départ."
+          },
+          {
+            "numero": "1.4",
+            "titre": "Traduire une phrase en écriture algébrique",
+            "contenu": [
+              "Avant de résoudre un problème, il faut savoir traduire les phrases. \"Le double d'un nombre\" s'écrit $2x$ ; \"le nombre augmenté de $5$\" s'écrit $x + 5$ ; \"le tiers du nombre\" s'écrit $\\frac{x}{3}$ ; \"le carré du nombre\" s'écrit $x^2$ ; \"le prix de $x$ kilos à $800$ FCFA le kilo\" s'écrit $800x$. Deux entiers consécutifs s'écrivent $x$ et $x + 1$.",
+              "Exemple : trouver trois entiers consécutifs dont la somme est $51$. Si le premier est $x$, les trois entiers sont $x$, $x + 1$ et $x + 2$. L'équation est $x + (x + 1) + (x + 2) = 51$, soit $3x + 3 = 51$, donc $3x = 48$ et $x = 16$. Les trois entiers sont $16$, $17$ et $18$, et $16 + 17 + 18 = 51$."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "4e-maths-03-balance"
+        ]
+      },
+      {
+        "titre": "Les équations-produits",
+        "introduction": [
+          "Certaines équations se présentent sous la forme d'un produit égal à zéro. Elles sont très simples à résoudre grâce à une propriété fondamentale."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Produit nul",
+            "contenu": [
+              "Un produit de facteurs est **nul si et seulement si l'un au moins de ses facteurs est nul** : $A \\times B = 0$ équivaut à $A = 0$ ou $B = 0$. On résout donc chaque facteur séparément.",
+              "Exemple : $(3x - 9)(x + 4) = 0$ équivaut à $3x - 9 = 0$ ou $x + 4 = 0$, soit $x = 3$ ou $x = -4$. L'ensemble des solutions est $S = \\{-4\\ ;\\ 3\\}$."
+            ],
+            "formules": [
+              "A \\times B = 0 \\iff A = 0 \\text{ ou } B = 0"
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Une équation-produit à deux facteurs",
+                "enonce": "Résoudre $(2x + 1)(5 - x) = 0$.",
+                "etapes": [
+                  "Un produit est nul si l'un de ses facteurs est nul : $2x + 1 = 0$ ou $5 - x = 0$.",
+                  "Première équation : $2x = -1$, donc $x = -\\frac{1}{2}$.",
+                  "Seconde équation : $5 = x$, donc $x = 5$."
+                ],
+                "conclusion": "$S = \\left\\{-\\frac{1}{2}\\ ;\\ 5\\right\\}$."
+              }
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Se ramener à une équation-produit",
+            "contenu": [
+              "Si l'équation n'est pas déjà un produit, on met tout dans un seul membre et on **factorise**. Exemples : $x^2 - 4x = 0$ s'écrit $x(x - 4) = 0$, donc $x = 0$ ou $x = 4$. $x^2 - 25 = 0$ s'écrit $(x - 5)(x + 5) = 0$, donc $x = 5$ ou $x = -5$.",
+              "On ne simplifie jamais par $x$ en divisant les deux membres : en passant de $x^2 = 4x$ à $x = 4$, on perdrait la solution $x = 0$."
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Résoudre un problème par une équation",
+        "introduction": [
+          "La plupart des problèmes concrets se résolvent en suivant toujours les mêmes étapes."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Les étapes de la résolution",
+            "contenu": [
+              "On commence par **choisir l'inconnue** avec une phrase précise (\"soit $x$ le nombre d'années\"). On traduit ensuite l'énoncé par une **équation**, on la **résout**, on **vérifie** que la solution convient à l'énoncé (un âge ne peut pas être négatif) et on termine par une **phrase de réponse** claire, avec l'unité (années, FCFA, kilomètres)."
+            ],
+            "tableau": {
+              "titre": "Résoudre un problème en cinq étapes",
+              "headers": [
+                "Étape",
+                "Ce que l’on fait",
+                "Exemple (âges)"
+              ],
+              "rows": [
+                [
+                  "1. Inconnue",
+                  "On définit $x$ par une phrase",
+                  "$x$ est le nombre d'années à attendre"
+                ],
+                [
+                  "2. Équation",
+                  "On traduit l’énoncé",
+                  "$38 + x = 2(14 + x)$"
+                ],
+                [
+                  "3. Résolution",
+                  "On résout l’équation",
+                  "$38 + x = 28 + 2x$ donc $x = 10$"
+                ],
+                [
+                  "4. Vérification",
+                  "On teste dans l’énoncé",
+                  "Mère $48$ ans, Awa $24$ ans : $48 = 2 \\times 24$"
+                ],
+                [
+                  "5. Réponse",
+                  "On répond par une phrase",
+                  "Dans 10 ans, la mère aura le double de l’âge d’Awa."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "3.2",
+            "titre": "Un exemple complet",
+            "contenu": [
+              "Awa a $14$ ans et sa mère $38$ ans. Dans combien d'années l'âge de la mère sera-t-il le double de celui d'Awa ? Soit $x$ le nombre d'années à attendre. Dans $x$ années, la mère aura $38 + x$ ans et Awa $14 + x$ ans. On résout $38 + x = 2(14 + x)$, c'est-à-dire $38 + x = 28 + 2x$, donc $x = 10$. Dans $10$ ans, la mère aura $48$ ans et Awa $24$ ans : $48 = 2 \\times 24$. La solution convient.",
+              "Deuxième exemple : au marché de Kaolack, $5$ kg de tomates et un sac de $2\\,000$ FCFA coûtent en tout $5\\,500$ FCFA. Soit $x$ le prix d'un kilo de tomates en FCFA. L'équation est $5x + 2\\,000 = 5\\,500$, donc $5x = 3\\,500$ et $x = 700$. Le kilo de tomates coûte $700$ FCFA. On vérifie : $5 \\times 700 + 2\\,000 = 5\\,500$."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Équations du premier degré",
+        "enonce": "Résoudre : a) $6x - 5 = 2x + 11$ ; b) $3(x - 2) = x + 4$ ; c) $5 - 2x = 3x - 10$.",
+        "corrige_etapes": [
+          "a) $6x - 2x = 11 + 5$, donc $4x = 16$ et $x = 4$. Vérification : $6 \\times 4 - 5 = 19$ et $2 \\times 4 + 11 = 19$. $S = \\{4\\}$.",
+          "b) On développe : $3x - 6 = x + 4$, donc $2x = 10$ et $x = 5$. Vérification : $3 \\times 3 = 9$ et $5 + 4 = 9$. $S = \\{5\\}$.",
+          "c) $5 + 10 = 3x + 2x$, donc $15 = 5x$ et $x = 3$. Vérification : $5 - 6 = -1$ et $9 - 10 = -1$. $S = \\{3\\}$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Équations avec des fractions",
+        "enonce": "Résoudre : a) $\\frac{x}{2} + \\frac{1}{3} = \\frac{5}{6}$ ; b) $\\frac{2x - 1}{3} = \\frac{x + 4}{2}$.",
+        "corrige_etapes": [
+          "a) On multiplie les deux membres par $6$ : $3x + 2 = 5$. Donc $3x = 3$ et $x = 1$. Vérification : $\\frac{1}{2} + \\frac{1}{3} = \\frac{5}{6}$.",
+          "b) On multiplie par $6$ : $2(2x - 1) = 3(x + 4)$, soit $4x - 2 = 3x + 12$. Donc $x = 14$.",
+          "Vérification : $\\frac{2 \\times 14 - 1}{3} = \\frac{27}{3} = 9$ et $\\frac{14 + 4}{2} = 9$. $S = \\{14\\}$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Équations-produits",
+        "enonce": "Résoudre : a) $(3x - 9)(x + 4) = 0$ ; b) $(2x + 1)(5 - x) = 0$ ; c) $x^2 - 25 = 0$ ; d) $x^2 - 4x = 0$.",
+        "corrige_etapes": [
+          "a) $3x - 9 = 0$ donne $x = 3$ ; $x + 4 = 0$ donne $x = -4$. $S = \\{-4\\ ;\\ 3\\}$.",
+          "b) $2x + 1 = 0$ donne $x = -\\frac{1}{2}$ ; $5 - x = 0$ donne $x = 5$. $S = \\left\\{-\\frac{1}{2}\\ ;\\ 5\\right\\}$.",
+          "c) $x^2 - 25 = (x - 5)(x + 5) = 0$ donc $x = 5$ ou $x = -5$.",
+          "d) $x^2 - 4x = x(x - 4) = 0$ donc $x = 0$ ou $x = 4$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Aucune solution ou toutes les valeurs",
+        "enonce": "Résoudre : a) $2x + 3 = 2x + 5$ ; b) $3(x - 1) + 4 = 3x + 1$ ; c) $5x - 3 = 5x + 2$. Que remarque-t-on ?",
+        "corrige_etapes": [
+          "a) On soustrait $2x$ : $3 = 5$, égalité fausse. L'équation n'a aucune solution : $S = \\varnothing$.",
+          "b) On développe : $3x - 3 + 4 = 3x + 1$, soit $3x + 1 = 3x + 1$. L'égalité est toujours vraie : tout nombre est solution.",
+          "c) On soustrait $5x$ : $-3 = 2$, égalité fausse. Aucune solution : $S = \\varnothing$.",
+          "On remarque que lorsque les termes en $x$ disparaissent, il ne reste qu’une égalité entre nombres, vraie ou fausse."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Problème d’âges",
+        "enonce": "Awa a $14$ ans et sa mère $38$ ans. 1) Dans combien d'années l'âge de la mère sera-t-il le double de celui d'Awa ? 2) Il y a combien d'années l'âge de la mère était-il le triple de celui d'Awa ?",
+        "corrige_etapes": [
+          "1) Soit $x$ le nombre d'années à attendre. On a $38 + x = 2(14 + x) = 28 + 2x$, donc $x = 10$. Dans $10$ ans, la mère aura $48$ ans et Awa $24$ ans : $48 = 2 \\times 24$.",
+          "2) Soit $y$ le nombre d'années écoulées. On a $38 - y = 3(14 - y) = 42 - 3y$, donc $2y = 4$ et $y = 2$.",
+          "Vérification : il y a $2$ ans, la mère avait $36$ ans et Awa $12$ ans, et $36 = 3 \\times 12$. La réponse est donc : il y a $2$ ans."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Problème : choisir entre deux taxis à Dakar",
+        "enonce": "À Dakar, le taxi A facture $500$ FCFA de prise en charge plus $250$ FCFA par kilomètre. Le taxi B facture $300$ FCFA par kilomètre sans prise en charge. 1) Exprimer en fonction du nombre $d$ de kilomètres le prix $P_A$ du taxi A et le prix $P_B$ du taxi B. 2) Pour quelle distance les deux taxis coûtent-ils le même prix ? 3) Comparer les prix pour $15$ km, puis pour $6$ km.",
+        "corrige_etapes": [
+          "1) $P_A = 500 + 250d$ et $P_B = 300d$.",
+          "2) Les prix sont égaux si $500 + 250d = 300d$, donc $500 = 50d$ et $d = 10$. Pour $10$ km, chaque taxi coûte $3\\,000$ FCFA.",
+          "3) Pour $d = 15$ : $P_A = 500 + 250 \\times 15 = 4\\,250$ FCFA et $P_B = 300 \\times 15 = 4\\,500$ FCFA. Le taxi A est moins cher de $250$ FCFA.",
+          "Pour $d = 6$ : $P_A = 500 + 1\\,500 = 2\\,000$ FCFA et $P_B = 1\\,800$ FCFA. Le taxi B est moins cher de $200$ FCFA. Le taxi A devient donc avantageux au-delà de $10$ km."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "La solution de $x + 7 = 12$ est :",
+        "options": [
+          "$x = 5$",
+          "$x = 19$",
+          "$x = -5$",
+          "$x = 7$"
+        ],
+        "correctIndex": 0,
+        "explanation": "On soustrait $7$ aux deux membres : $x = 12 - 7 = 5$."
+      },
+      {
+        "question": "La solution de $3x = 18$ est :",
+        "options": [
+          "$x = 15$",
+          "$x = 21$",
+          "$x = 6$",
+          "$x = 54$"
+        ],
+        "correctIndex": 2,
+        "explanation": "On divise les deux membres par $3$ : $x = 6$."
+      },
+      {
+        "question": "La solution de $2x - 5 = 9$ est :",
+        "options": [
+          "$x = 2$",
+          "$x = 7$",
+          "$x = 4$",
+          "$x = 14$"
+        ],
+        "correctIndex": 1,
+        "explanation": "On ajoute $5$ : $2x = 14$, puis on divise par $2$ : $x = 7$."
+      },
+      {
+        "question": "La solution de $6x - 5 = 2x + 11$ est :",
+        "options": [
+          "$x = 4$",
+          "$x = 3$",
+          "$x = 1{,}5$",
+          "$x = 16$"
+        ],
+        "correctIndex": 0,
+        "explanation": "On obtient $4x = 16$, donc $x = 4$."
+      },
+      {
+        "question": "Quelle est la solution de $3(x - 2) = x + 4$ ?",
+        "options": [
+          "$x = 1$",
+          "$x = 3$",
+          "$x = 5$",
+          "$x = 7$"
+        ],
+        "correctIndex": 2,
+        "explanation": "On développe : $3x - 6 = x + 4$, donc $2x = 10$ et $x = 5$."
+      },
+      {
+        "question": "L'équation $2x + 3 = 2x + 5$ a :",
+        "options": [
+          "une solution : $x = 1$",
+          "aucune solution",
+          "une infinité de solutions",
+          "deux solutions"
+        ],
+        "correctIndex": 1,
+        "explanation": "On obtient $3 = 5$, égalité fausse : aucune solution."
+      },
+      {
+        "question": "Les solutions de $(3x - 9)(x + 4) = 0$ sont :",
+        "options": [
+          "$3$ et $-4$",
+          "$-3$ et $4$",
+          "$9$ et $4$",
+          "seulement $3$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$3x - 9 = 0$ donne $x = 3$ ; $x + 4 = 0$ donne $x = -4$."
+      },
+      {
+        "question": "Les solutions de $x^2 - 25 = 0$ sont :",
+        "options": [
+          "seulement $5$",
+          "$5$ et $-5$",
+          "$25$ et $-25$",
+          "aucune"
+        ],
+        "correctIndex": 1,
+        "explanation": "$x^2 - 25 = (x - 5)(x + 5)$ s'annule pour $x = 5$ ou $x = -5$."
+      },
+      {
+        "question": "Les solutions de $x^2 - 4x = 0$ sont :",
+        "options": [
+          "seulement $4$",
+          "$2$ et $-2$",
+          "$0$ et $4$",
+          "$0$ et $-4$"
+        ],
+        "correctIndex": 2,
+        "explanation": "On factorise : $x(x - 4) = 0$, donc $x = 0$ ou $x = 4$."
+      },
+      {
+        "question": "Quelle est la première étape pour résoudre un problème ?",
+        "options": [
+          "Résoudre l’équation",
+          "Écrire la réponse",
+          "Choisir et définir l’inconnue",
+          "Vérifier la solution"
+        ],
+        "correctIndex": 2,
+        "explanation": "On commence par définir l’inconnue avec une phrase précise."
+      },
+      {
+        "question": "Pour $\\frac{x}{2} + \\frac{1}{3} = \\frac{5}{6}$, par quel nombre multiplie-t-on les deux membres ?",
+        "options": [
+          "$2$",
+          "$3$",
+          "$5$",
+          "$6$"
+        ],
+        "correctIndex": 3,
+        "explanation": "Le plus petit dénominateur commun de $2$, $3$ et $6$ est $6$."
+      }
+    ],
+    "fiche_memo": [
+      "Une équation est une égalité avec une inconnue ; une solution est une valeur qui la rend vraie.",
+      "On ne change pas les solutions en ajoutant ou soustrayant le même nombre, ou en multipliant ou divisant par un même nombre non nul.",
+      "Pour résoudre : développer, réduire, regrouper les $x$ d’un côté, diviser par le coefficient de $x$, puis vérifier.",
+      "Si l’on obtient une égalité fausse entre nombres, il n’y a aucune solution ; si elle est toujours vraie, tout nombre est solution.",
+      "Un produit est nul si l'un de ses facteurs est nul : $A \\times B = 0$ équivaut à $A = 0$ ou $B = 0$.",
+      "Pour un problème : inconnue, équation, résolution, vérification, phrase de réponse."
+    ],
+    "lexique": [
+      {
+        "terme": "Équation",
+        "definition": "Égalité contenant une inconnue."
+      },
+      {
+        "terme": "Inconnue",
+        "definition": "Lettre, souvent $x$, qui représente le nombre cherché."
+      },
+      {
+        "terme": "Solution",
+        "definition": "Valeur de l’inconnue qui rend l’égalité vraie."
+      },
+      {
+        "terme": "Membre",
+        "definition": "Chacun des deux côtés du signe égal."
+      },
+      {
+        "terme": "Équations équivalentes",
+        "definition": "Équations qui ont exactement les mêmes solutions."
+      },
+      {
+        "terme": "Équation-produit",
+        "definition": "Équation de la forme $A \\times B = 0$."
+      },
+      {
+        "terme": "Ensemble des solutions",
+        "definition": "Ensemble noté $S$ qui regroupe toutes les solutions d’une équation."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Que signifie résoudre une équation ?",
+        "back": "Trouver toutes les valeurs de l’inconnue pour lesquelles l’égalité est vraie."
+      },
+      {
+        "tag": "Règle",
+        "front": "Que peut-on faire aux deux membres d’une équation ?",
+        "back": "Ajouter ou soustraire le même nombre, multiplier ou diviser par le même nombre non nul."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment résoudre $ax + b = c$ ?",
+        "back": "On soustrait $b$ puis on divise par $a$ : $x = \\frac{c - b}{a}$."
+      },
+      {
+        "tag": "Règle",
+        "front": "Quand un produit est-il nul ?",
+        "back": "Quand l’un de ses facteurs est nul."
+      },
+      {
+        "tag": "Piège",
+        "front": "Que se passe-t-il si l’on obtient $3 = 5$ ?",
+        "back": "L’équation n’a aucune solution ($S = \\varnothing$)."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Quelles sont les étapes d’un problème ?",
+        "back": "Inconnue, équation, résolution, vérification, phrase de réponse."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Activités numériques",
+    "resume_court": "Les équations à une inconnue en classe de quatrième : règles d'équivalence, équations du premier degré dans Q, cas sans solution, équations-produits et mise en équation d'un problème.",
+    "schemas": [
+      {
+        "id": "4e-maths-03-balance",
+        "titre": "L’équation 3x + 2 = 11 vue comme une balance en équilibre",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Balance en équilibre illustrant la résolution de 3x + 2 = 11 en retirant 2 puis en divisant par 3\" style=\"max-width:100%;height:auto\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">Une équation est une balance en équilibre</text>\n  <g stroke=\"#0F172A\" stroke-width=\"3\" fill=\"none\">\n    <line x1=\"140\" y1=\"90\" x2=\"580\" y2=\"90\"/>\n    <line x1=\"360\" y1=\"90\" x2=\"360\" y2=\"250\"/>\n    <line x1=\"300\" y1=\"250\" x2=\"420\" y2=\"250\"/>\n  </g>\n  <circle cx=\"360\" cy=\"90\" r=\"7\" fill=\"#0F172A\"/>\n  <g stroke=\"#0F172A\" stroke-width=\"2\" fill=\"none\">\n    <path d=\"M140 90 L110 160 L250 160 L220 90\"/>\n    <path d=\"M500 90 L470 160 L610 160 L580 90\"/>\n  </g>\n  <rect x=\"112\" y=\"162\" width=\"136\" height=\"44\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <rect x=\"472\" y=\"162\" width=\"136\" height=\"44\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0F172A\">\n    <text x=\"180\" y=\"192\">3x + 2</text>\n    <text x=\"540\" y=\"192\">11</text>\n  </g>\n  <text x=\"360\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#E85D3F\">=</text>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\" text-anchor=\"middle\">\n    <text x=\"180\" y=\"236\">1) On retire 2 de chaque côté : 3x = 9</text>\n    <text x=\"540\" y=\"236\">2) On divise par 3 : x = 3</text>\n  </g>\n  <text x=\"360\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12.5\" fill=\"#0F172A\">Ce que l'on fait d'un côté, on le fait de l'autre : la balance reste en équilibre.</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "On retire $2$ de chaque plateau : l'équilibre est conservé et $3x = 9$."
+          },
+          {
+            "num": 2,
+            "label": "On divise chaque plateau par $3$ : $x = 3$."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-maths-04-inequations",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "mathematiques",
+    "numero_chapitre": 4,
+    "titre_chapitre": "Inéquations et systèmes de deux inéquations à une inconnue",
+    "duree_heures": 6,
+    "objectifs_pedagogiques": [
+      "Résoudre une inéquation du premier degré à une inconnue en respectant le sens de l’inégalité.",
+      "Représenter l’ensemble des solutions sur une droite graduée en utilisant correctement les crochets.",
+      "Résoudre un système de deux inéquations à une inconnue par intersection des solutions.",
+      "Mettre un problème en inéquation et interpréter la solution."
+    ],
+    "prerequis": [
+      "Comparaison de nombres relatifs et de nombres rationnels.",
+      "Résolution d’une équation du premier degré à une inconnue.",
+      "Règle des signes."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel nombre est supérieur à $-2$ ?",
+        "options": [
+          "$-5$",
+          "$-3$",
+          "$-1$",
+          "$-2$"
+        ],
+        "correctIndex": 2,
+        "explanation": "Sur la droite graduée, $-1$ est à droite de $-2$ : $-1 > -2$."
+      },
+      {
+        "question": "Résoudre $x + 2 = 7$ donne :",
+        "options": [
+          "$x = 9$",
+          "$x = 5$",
+          "$x = -5$",
+          "$x = 14$"
+        ],
+        "correctIndex": 1,
+        "explanation": "On soustrait $2$ aux deux membres : $x = 5$."
+      },
+      {
+        "question": "Que vaut $(-2) \\times 3$ ?",
+        "options": [
+          "$6$",
+          "$-6$",
+          "$5$",
+          "$-5$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le produit d’un négatif par un positif est négatif : $-6$."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Ordre et inéquation du premier degré",
+        "introduction": [
+          "Un élève de Thiès dispose de $15\\,000$ FCFA et veut acheter des paquets d'arachides. Combien peut-il en prendre au maximum ? La réponse n'est pas une valeur exacte mais un ensemble de valeurs possibles : c'est le rôle des inéquations."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Ordre et opérations",
+            "contenu": [
+              "Une **inégalité** compare deux nombres avec l'un des signes $<$, $>$, $\\le$ ou $\\ge$. Si $a < b$, on peut ajouter ou soustraire un même nombre aux deux membres sans changer le sens : $a + c < b + c$.",
+              "On peut aussi multiplier ou diviser par un même nombre **strictement positif** sans changer le sens : si $a < b$ et $c > 0$, alors $ac < bc$. En revanche, si l'on multiplie ou divise par un nombre **strictement négatif**, le sens de l'inégalité **change** : si $a < b$ et $c < 0$, alors $ac > bc$. Exemple : $-3 < 2$ mais $(-3) \\times (-2) = 6 > 2 \\times (-2) = -4$.",
+              "Pour comprendre ce changement de sens, on peut penser à des températures : $-3$ °C est plus froid que $2$ °C. Si l'on prend les opposés, on passe à $3$ °C et $-2$ °C, et l'ordre est inversé : $3$ est plus grand que $-2$. Prendre l'opposé revient à multiplier par $-1$."
+            ],
+            "formules": [
+              "a < b \\Rightarrow a + c < b + c",
+              "a < b \\text{ et } c > 0 \\Rightarrow ac < bc",
+              "a < b \\text{ et } c < 0 \\Rightarrow ac > bc"
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Résoudre une inéquation du premier degré",
+            "contenu": [
+              "Une **inéquation** est une inégalité contenant une inconnue. **Résoudre** l'inéquation, c'est trouver toutes les valeurs de $x$ qui la rendent vraie ; elles forment l'**ensemble des solutions**. On procède comme pour une équation, avec une seule précaution : le sens change quand on multiplie ou divise par un nombre négatif.",
+              "Exemple 1 : $5x + 2 \\le 2x - 7$. On soustrait $2x$ puis $2$ : $3x \\le -9$. On divise par $3$ (positif) : $x \\le -3$.",
+              "Exemple 2 : $4 - 3x > 16$. On soustrait $4$ : $-3x > 12$. On divise par $-3$ (négatif) : le sens change, donc $x < -4$."
+            ],
+            "attention": "Méthode et pièges fréquents : l'erreur la plus courante est d'oublier de retourner le signe quand on divise par un nombre négatif. Contrôle toujours avec un nombre : pour $4 - 3x > 16$, $x = -5$ donne $4 + 15 = 19 > 16$ (vrai) alors que $x = 0$ donne $4 > 16$ (faux), ce qui confirme $x < -4$.",
+            "methode": {
+              "titre": "Résoudre une inéquation",
+              "etapes": [
+                "On développe et on réduit chaque membre.",
+                "On isole les termes en $x$ d’un côté et les nombres de l’autre.",
+                "On divise par le coefficient de $x$ en changeant le sens s’il est négatif.",
+                "On écrit l’ensemble des solutions et on le représente sur la droite graduée."
+              ]
+            }
+          },
+          {
+            "numero": "1.3",
+            "titre": "Représenter les solutions sur une droite graduée",
+            "contenu": [
+              "On colorie la partie de la droite qui correspond aux solutions. À chaque borne, on place un **crochet** : il est tourné vers la partie coloriée si la borne est **comprise** ($\\le$ ou $\\ge$), et tourné vers l'extérieur si elle est **exclue** ($<$ ou $>$). On écrit aussi les solutions avec un intervalle : $x \\le -3$ se note $x \\in ]-\\infty\\ ;\\ -3]$ et $x < -4$ se note $x \\in ]-\\infty\\ ;\\ -4[$.",
+              "Un crochet est toujours tourné vers l'extérieur du côté de $-\\infty$ ou de $+\\infty$, car l'infini n'est jamais atteint."
+            ],
+            "tableau": {
+              "titre": "Lire et écrire un ensemble de solutions",
+              "headers": [
+                "Inégalité",
+                "Crochet à la borne",
+                "Intervalle"
+              ],
+              "rows": [
+                [
+                  "$x \\ge 2$",
+                  "tourné vers la solution (borne comprise)",
+                  "$[2\\ ;\\ +\\infty[$"
+                ],
+                [
+                  "$x > 2$",
+                  "tourné vers l’extérieur (borne exclue)",
+                  "$]2\\ ;\\ +\\infty[$"
+                ],
+                [
+                  "$x \\le -3$",
+                  "tourné vers la solution (borne comprise)",
+                  "$]-\\infty\\ ;\\ -3]$"
+                ],
+                [
+                  "$x < 5$",
+                  "tourné vers l’extérieur (borne exclue)",
+                  "$]-\\infty\\ ;\\ 5[$"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Systèmes de deux inéquations",
+        "introduction": [
+          "Souvent, une même inconnue doit vérifier **deux** conditions en même temps. On parle alors d'un système de deux inéquations."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Résoudre un système par intersection",
+            "contenu": [
+              "Les solutions d'un système sont les nombres qui vérifient **les deux** inéquations à la fois. On résout chaque inéquation séparément, on représente les deux ensembles sur la même droite graduée, puis on garde la partie **commune** : c'est l'**intersection** des deux ensembles.",
+              "Exemple : $\\begin{cases} 2x - 1 \\ge 3 \\\\ x + 2 < 7 \\end{cases}$. La première donne $2x \\ge 4$, donc $x \\ge 2$. La seconde donne $x < 5$. Les nombres qui vérifient les deux conditions sont ceux de l'intervalle $[2\\ ;\\ 5[$ (voir le schéma).",
+              "Exemple concret : une pirogue du Sine-Saloum transporte au plus $20$ personnes, et le propriétaire ne la fait partir qu'avec au moins $8$ passagers. Le nombre $x$ de passagers vérifie le système $x \\ge 8$ et $x \\le 20$, c'est-à-dire $x \\in [8\\ ;\\ 20]$ : les deux bornes sont comprises."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Un système de deux inéquations",
+                "enonce": "Résoudre $\\begin{cases} 3x + 1 > 10 \\\\ 2x - 3 < 5 \\end{cases}$.",
+                "etapes": [
+                  "Première inéquation : $3x > 9$, donc $x > 3$.",
+                  "Seconde inéquation : $2x < 8$, donc $x < 4$.",
+                  "On cherche les nombres qui vérifient $x > 3$ et $x < 4$ à la fois."
+                ],
+                "conclusion": "L'ensemble des solutions est $]3\\ ;\\ 4[$."
+              }
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Quand il n’y a aucune solution",
+            "contenu": [
+              "Les deux ensembles de solutions n'ont parfois aucun point commun. Pour $\\begin{cases} x - 2 > 3 \\\\ x + 1 < 2 \\end{cases}$, on trouve $x > 5$ et $x < 1$ : aucun nombre n'est à la fois supérieur à $5$ et inférieur à $1$. Le système n'a pas de solution, ce que l'on note $S = \\varnothing$ (ensemble vide).",
+              "On peut aussi chercher des solutions particulières : les **entiers** solutions de $[2\\ ;\\ 5[$ sont $2$, $3$ et $4$ (le $5$ est exclu)."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "4e-maths-04-systeme"
+        ]
+      },
+      {
+        "titre": "Résoudre un problème par une inéquation",
+        "introduction": [
+          "La démarche est la même que pour une équation : on choisit l'inconnue, on traduit l'énoncé, on résout, puis on interprète le résultat."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Mettre un problème en inéquation",
+            "contenu": [
+              "Les expressions \"au plus\", \"au maximum\", \"ne dépasse pas\" se traduisent par $\\le$ ; \"au moins\", \"au minimum\" par $\\ge$ ; \"strictement moins de\" par $<$ et \"strictement plus de\" par $>$.",
+              "Exemple : un élève de Thiès a $15\\,000$ FCFA. Il paie $1\\,500$ FCFA de transport et achète des paquets d'arachides à $250$ FCFA l'un. Soit $x$ le nombre de paquets. La condition est $1\\,500 + 250x \\le 15\\,000$, donc $250x \\le 13\\,500$ et $x \\le 54$. Comme $x$ est un nombre entier de paquets, il peut en acheter au maximum $54$. On vérifie : $1\\,500 + 250 \\times 54 = 15\\,000$."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Interpréter la solution",
+            "contenu": [
+              "La solution d'une inéquation est souvent un intervalle, mais la réponse à un problème dépend du contexte. Un nombre de paquets doit être un **entier positif** : on retient donc les entiers de l'intervalle trouvé. Une durée peut au contraire prendre toutes les valeurs d'un intervalle. On termine toujours par une phrase de réponse qui précise l'unité."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Résoudre des inéquations",
+        "enonce": "Résoudre et représenter les solutions : a) $5x + 2 \\le 2x - 7$ ; b) $4 - 3x > 16$ ; c) $2(x - 1) < x + 5$.",
+        "corrige_etapes": [
+          "a) $5x - 2x \\le -7 - 2$, donc $3x \\le -9$ et $x \\le -3$. Solutions : $]-\\infty\\ ;\\ -3]$, avec le crochet en $-3$ tourné vers la gauche.",
+          "b) $-3x > 16 - 4 = 12$. On divise par $-3$ et on change le sens : $x < -4$. Solutions : $]-\\infty\\ ;\\ -4[$.",
+          "c) On développe : $2x - 2 < x + 5$, donc $x < 7$. Solutions : $]-\\infty\\ ;\\ 7[$. Test : pour $x = 0$, $-2 < 5$ est vrai."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Inéquations avec des fractions",
+        "enonce": "Résoudre : a) $\\frac{x}{2} - 1 \\ge \\frac{1}{3}$ ; b) $\\frac{x - 1}{3} < \\frac{x + 2}{2}$.",
+        "corrige_etapes": [
+          "a) On multiplie par $6$ (positif) : $3x - 6 \\ge 2$, donc $3x \\ge 8$ et $x \\ge \\frac{8}{3}$. Solutions : $\\left[\\frac{8}{3}\\ ;\\ +\\infty\\right[$.",
+          "b) On multiplie par $6$ : $2(x - 1) < 3(x + 2)$, soit $2x - 2 < 3x + 6$, donc $-x < 8$. On multiplie par $-1$ et on change le sens : $x > -8$.",
+          "Test pour b) avec $x = 0$ : $-\\frac{1}{3} < 1$ est vrai, et $0 > -8$ est bien vrai."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Systèmes de deux inéquations",
+        "enonce": "Résoudre : a) $\\begin{cases} 2x - 1 \\ge 3 \\\\ x + 2 < 7 \\end{cases}$ ; b) $\\begin{cases} 3x + 1 > 10 \\\\ 2x - 3 < 5 \\end{cases}$ ; c) $\\begin{cases} x - 2 > 3 \\\\ x + 1 < 2 \\end{cases}$.",
+        "corrige_etapes": [
+          "a) $2x \\ge 4$ donne $x \\ge 2$ ; $x < 5$. Intersection : $[2\\ ;\\ 5[$.",
+          "b) $3x > 9$ donne $x > 3$ ; $2x < 8$ donne $x < 4$. Intersection : $]3\\ ;\\ 4[$.",
+          "c) $x > 5$ et $x < 1$ : aucun nombre n'est à la fois supérieur à $5$ et inférieur à $1$. Le système n'a pas de solution : $S = \\varnothing$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Entiers solutions",
+        "enonce": "1) Donner les entiers naturels solutions de $\\begin{cases} 2x - 1 \\ge 3 \\\\ x + 2 < 7 \\end{cases}$. 2) Donner les entiers relatifs solutions de $\\begin{cases} 3x - 5 \\le 7 \\\\ x > -2 \\end{cases}$.",
+        "corrige_etapes": [
+          "1) Les solutions sont les nombres de $[2\\ ;\\ 5[$. Les entiers naturels de cet intervalle sont $2$, $3$ et $4$.",
+          "2) $3x \\le 12$ donne $x \\le 4$ ; la seconde condition est $x > -2$. Les solutions sont les nombres de $]-2\\ ;\\ 4]$.",
+          "Les entiers relatifs de cet intervalle sont $-1$, $0$, $1$, $2$, $3$ et $4$. Le nombre $-2$ est exclu et $4$ est compris : il y a $6$ entiers solutions."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Le budget de Moussa à Thiès",
+        "enonce": "Moussa dispose de $15\\,000$ FCFA. Il paie $1\\,500$ FCFA de transport et achète des paquets d'arachides à $250$ FCFA l'un. 1) Combien de paquets peut-il acheter au maximum ? 2) Il veut garder au moins $2\\,000$ FCFA : combien de paquets au maximum ?",
+        "corrige_etapes": [
+          "1) Soit $x$ le nombre de paquets. La dépense est $1\\,500 + 250x$, qui ne doit pas dépasser $15\\,000$ : $250x \\le 13\\,500$, donc $x \\le 54$. Moussa peut acheter au maximum $54$ paquets.",
+          "Vérification : $1\\,500 + 250 \\times 54 = 15\\,000$ FCFA, il ne reste rien.",
+          "2) La dépense doit rester inférieure ou égale à $15\\,000 - 2\\,000 = 13\\,000$ FCFA : $1\\,500 + 250x \\le 13\\,000$, donc $250x \\le 11\\,500$ et $x \\le 46$. Il peut acheter au maximum $46$ paquets, et il lui reste alors $15\\,000 - (1\\,500 + 11\\,500) = 2\\,000$ FCFA."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Problème : deux offres de téléphone à Dakar",
+        "enonce": "À Dakar, l'offre A coûte $2\\,000$ FCFA d'abonnement plus $25$ FCFA par minute. L'offre B coûte $50$ FCFA par minute, sans abonnement. 1) Exprimer en fonction du nombre $m$ de minutes le prix $P_A$ de l'offre A et le prix $P_B$ de l'offre B. 2) Résoudre $P_B < P_A$ et conclure. 3) Calculer les deux prix pour $60$ minutes, puis pour $100$ minutes.",
+        "corrige_etapes": [
+          "1) $P_A = 2\\,000 + 25m$ et $P_B = 50m$.",
+          "2) $P_B < P_A$ équivaut à $50m < 2\\,000 + 25m$, donc $25m < 2\\,000$ et $m < 80$. L'offre B est moins chère quand on téléphone moins de $80$ minutes ; elles sont égales à $80$ minutes ; l'offre A est moins chère au-delà.",
+          "3) Pour $60$ minutes : $P_A = 2\\,000 + 1\\,500 = 3\\,500$ FCFA et $P_B = 3\\,000$ FCFA ; B est moins chère.",
+          "Pour $100$ minutes : $P_A = 2\\,000 + 2\\,500 = 4\\,500$ FCFA et $P_B = 5\\,000$ FCFA ; A est moins chère. Ces calculs confirment le seuil de $80$ minutes."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Si $a < b$, alors $-2a$ et $-2b$ vérifient :",
+        "options": [
+          "$-2a < -2b$",
+          "$-2a > -2b$",
+          "$-2a = -2b$",
+          "on ne peut pas savoir"
+        ],
+        "correctIndex": 1,
+        "explanation": "On multiplie par un nombre négatif : le sens de l’inégalité change."
+      },
+      {
+        "question": "La solution de $x + 3 < 7$ est :",
+        "options": [
+          "$x < 4$",
+          "$x > 4$",
+          "$x < 10$",
+          "$x > 10$"
+        ],
+        "correctIndex": 0,
+        "explanation": "On soustrait $3$ : $x < 4$."
+      },
+      {
+        "question": "La solution de $-2x < 6$ est :",
+        "options": [
+          "$x < -3$",
+          "$x > -3$",
+          "$x < 3$",
+          "$x > 3$"
+        ],
+        "correctIndex": 1,
+        "explanation": "On divise par $-2$ et on change le sens : $x > -3$."
+      },
+      {
+        "question": "La solution de $5x + 2 \\le 2x - 7$ est :",
+        "options": [
+          "$x \\le -3$",
+          "$x \\ge -3$",
+          "$x \\le 3$",
+          "$x \\ge 3$"
+        ],
+        "correctIndex": 0,
+        "explanation": "On obtient $3x \\le -9$, donc $x \\le -3$."
+      },
+      {
+        "question": "La solution de $4 - 3x > 16$ est :",
+        "options": [
+          "$x > -4$",
+          "$x < 4$",
+          "$x < -4$",
+          "$x > 4$"
+        ],
+        "correctIndex": 2,
+        "explanation": "On obtient $-3x > 12$ ; on divise par $-3$ et on change le sens : $x < -4$."
+      },
+      {
+        "question": "L'inégalité $x \\ge 2$ s'écrit avec un intervalle :",
+        "options": [
+          "$]2\\ ;\\ +\\infty[$",
+          "$[2\\ ;\\ +\\infty[$",
+          "$]-\\infty\\ ;\\ 2]$",
+          "$]-\\infty\\ ;\\ 2[$"
+        ],
+        "correctIndex": 1,
+        "explanation": "La borne $2$ est comprise (crochet fermé) et on va vers $+\\infty$."
+      },
+      {
+        "question": "Pour $x < 5$, le crochet à la borne $5$ est :",
+        "options": [
+          "tourné vers la solution",
+          "tourné vers l’extérieur",
+          "absent",
+          "doublé"
+        ],
+        "correctIndex": 1,
+        "explanation": "La borne est exclue : le crochet est tourné vers l’extérieur de la partie coloriée."
+      },
+      {
+        "question": "Les solutions de $\\begin{cases} x \\ge 2 \\\\ x < 5 \\end{cases}$ forment :",
+        "options": [
+          "$]2\\ ;\\ 5[$",
+          "$[2\\ ;\\ 5]$",
+          "$[2\\ ;\\ 5[$",
+          "$]2\\ ;\\ 5]$"
+        ],
+        "correctIndex": 2,
+        "explanation": "On garde les nombres vérifiant les deux conditions : $2$ compris, $5$ exclu."
+      },
+      {
+        "question": "Le système $\\begin{cases} x > 4 \\\\ x < 1 \\end{cases}$ a :",
+        "options": [
+          "une solution",
+          "une infinité de solutions",
+          "aucune solution",
+          "deux solutions"
+        ],
+        "correctIndex": 2,
+        "explanation": "Aucun nombre n’est à la fois supérieur à $4$ et inférieur à $1$."
+      },
+      {
+        "question": "Combien d'entiers naturels sont solutions de $1 < x \\le 4$ ?",
+        "options": [
+          "$2$",
+          "$3$",
+          "$4$",
+          "$5$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les entiers sont $2$, $3$ et $4$."
+      },
+      {
+        "question": "\"Au plus $54$ paquets\" se traduit par :",
+        "options": [
+          "$x < 54$",
+          "$x \\le 54$",
+          "$x \\ge 54$",
+          "$x > 54$"
+        ],
+        "correctIndex": 1,
+        "explanation": "\"Au plus\" signifie \"inférieur ou égal\"."
+      }
+    ],
+    "fiche_memo": [
+      "Ajouter ou soustraire un même nombre, multiplier ou diviser par un nombre positif ne change pas le sens d’une inégalité.",
+      "Multiplier ou diviser par un nombre négatif change le sens de l’inégalité.",
+      "On résout une inéquation comme une équation, puis on écrit l'ensemble des solutions, par exemple $]-\\infty\\ ;\\ -3]$.",
+      "Le crochet est tourné vers la solution quand la borne est comprise, vers l’extérieur quand elle est exclue.",
+      "Un système de deux inéquations se résout par intersection des deux ensembles de solutions ; il peut n’avoir aucune solution.",
+      "\"Au plus\" se traduit par $\\le$ et \"au moins\" par $\\ge$ ; une solution doit être adaptée au contexte (entier, positif)."
+    ],
+    "lexique": [
+      {
+        "terme": "Inégalité",
+        "definition": "Comparaison de deux nombres avec $<$, $>$, $\\le$ ou $\\ge$."
+      },
+      {
+        "terme": "Inéquation",
+        "definition": "Inégalité contenant une inconnue."
+      },
+      {
+        "terme": "Ensemble des solutions",
+        "definition": "Ensemble de toutes les valeurs de l’inconnue qui rendent l’inéquation vraie."
+      },
+      {
+        "terme": "Intervalle",
+        "definition": "Ensemble de tous les nombres compris entre deux bornes, comme $[2\\ ;\\ 5[$."
+      },
+      {
+        "terme": "Borne",
+        "definition": "Nombre qui limite un intervalle ; elle est comprise ou exclue."
+      },
+      {
+        "terme": "Système d’inéquations",
+        "definition": "Ensemble de deux inéquations que l’inconnue doit vérifier en même temps."
+      },
+      {
+        "terme": "Intersection",
+        "definition": "Partie commune à deux ensembles."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Règle",
+        "front": "Que se passe-t-il quand on multiplie une inégalité par un nombre négatif ?",
+        "back": "Le sens de l’inégalité change."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment résoudre $4 - 3x > 16$ ?",
+        "back": "$-3x > 12$ puis on divise par $-3$ en changeant le sens : $x < -4$."
+      },
+      {
+        "tag": "Notation",
+        "front": "Comment écrire $x \\le -3$ avec un intervalle ?",
+        "back": "$]-\\infty\\ ;\\ -3]$ : le crochet en $-3$ est tourné vers la solution."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment résoudre un système de deux inéquations ?",
+        "back": "On résout chaque inéquation puis on garde l’intersection des solutions."
+      },
+      {
+        "tag": "Vocabulaire",
+        "front": "Que signifie \"au plus\" ?",
+        "back": "Inférieur ou égal : le signe $\\le$."
+      },
+      {
+        "tag": "Piège",
+        "front": "Que peut-on dire si les deux ensembles de solutions n’ont rien en commun ?",
+        "back": "Le système n’a pas de solution : $S = \\varnothing$."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Activités numériques",
+    "resume_court": "Les inéquations en classe de quatrième : ordre et opérations, résolution d'une inéquation du premier degré, représentation des solutions sur une droite graduée, systèmes de deux inéquations et problèmes.",
+    "schemas": [
+      {
+        "id": "4e-maths-04-systeme",
+        "titre": "Un système de deux inéquations résolu sur la droite graduée",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 230\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Droite graduée montrant l'ensemble des solutions du système x supérieur ou égal à 2 et x strictement inférieur à 5\" style=\"max-width:100%;height:auto\">\n  <rect width=\"720\" height=\"230\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"26\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">Système : x ≥ 2 et x &lt; 5, soit x ∈ [2 ; 5[</text>\n  <line x1=\"40\" y1=\"150\" x2=\"680\" y2=\"150\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <polygon points=\"680,150 668,144 668,156\" fill=\"#0F172A\"/>\n  <g stroke=\"#0F172A\" stroke-width=\"2\">\n    <line x1=\"90\" y1=\"143\" x2=\"90\" y2=\"157\"/><line x1=\"170\" y1=\"143\" x2=\"170\" y2=\"157\"/>\n    <line x1=\"250\" y1=\"143\" x2=\"250\" y2=\"157\"/><line x1=\"330\" y1=\"143\" x2=\"330\" y2=\"157\"/>\n    <line x1=\"410\" y1=\"143\" x2=\"410\" y2=\"157\"/><line x1=\"490\" y1=\"143\" x2=\"490\" y2=\"157\"/>\n    <line x1=\"570\" y1=\"143\" x2=\"570\" y2=\"157\"/><line x1=\"650\" y1=\"143\" x2=\"650\" y2=\"157\"/>\n  </g>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\" text-anchor=\"middle\">\n    <text x=\"90\" y=\"178\">0</text><text x=\"170\" y=\"178\">1</text><text x=\"250\" y=\"178\" font-weight=\"700\">2</text>\n    <text x=\"330\" y=\"178\">3</text><text x=\"410\" y=\"178\">4</text><text x=\"490\" y=\"178\" font-weight=\"700\">5</text>\n    <text x=\"570\" y=\"178\">6</text><text x=\"650\" y=\"178\">7</text>\n  </g>\n  <g stroke-width=\"6\" stroke-linecap=\"butt\">\n    <line x1=\"40\" y1=\"64\" x2=\"250\" y2=\"64\" stroke=\"#3B82F6\" opacity=\"0.25\"/>\n    <line x1=\"250\" y1=\"64\" x2=\"680\" y2=\"64\" stroke=\"#3B82F6\"/>\n    <line x1=\"40\" y1=\"94\" x2=\"490\" y2=\"94\" stroke=\"#10B981\"/>\n    <line x1=\"490\" y1=\"94\" x2=\"680\" y2=\"94\" stroke=\"#10B981\" opacity=\"0.25\"/>\n    <line x1=\"250\" y1=\"124\" x2=\"490\" y2=\"124\" stroke=\"#E85D3F\" stroke-width=\"8\"/>\n  </g>\n  <g fill=\"none\" stroke=\"#0F172A\" stroke-width=\"2.5\">\n    <path d=\"M258 56 L250 56 L250 72 L258 72\"/>\n    <path d=\"M482 86 L490 86 L490 102 L482 102\"/>\n    <path d=\"M258 116 L250 116 L250 132 L258 132\"/>\n    <path d=\"M482 116 L490 116 L490 132 L482 132\"/>\n  </g>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">\n    <text x=\"30\" y=\"52\" font-weight=\"700\" fill=\"#3B82F6\">x ≥ 2</text>\n    <text x=\"30\" y=\"82\" font-weight=\"700\" fill=\"#10B981\">x &lt; 5</text>\n    <text x=\"520\" y=\"128\" font-weight=\"700\" fill=\"#E85D3F\">Intersection : [2 ; 5[</text>\n  </g>\n  <text x=\"360\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12.5\" fill=\"#0F172A\">Le crochet est tourné vers la solution quand la borne est comprise, vers l'extérieur quand elle est exclue.</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "La première inéquation donne $x \\ge 2$ : la partie colorée en bleu part de $2$ vers la droite."
+          },
+          {
+            "num": 2,
+            "label": "La seconde donne $x < 5$ : la partie verte s'arrête à $5$, exclu. L'intersection est $[2\\ ;\\ 5[$."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-maths-05-applications-lineaires",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "mathematiques",
+    "numero_chapitre": 5,
+    "titre_chapitre": "Applications linéaires",
+    "duree_heures": 6,
+    "objectifs_pedagogiques": [
+      "Reconnaître une application linéaire $f(x) = ax$ et déterminer son coefficient $a$.",
+      "Calculer l’image d’un nombre et l’antécédent d’un nombre.",
+      "Tracer et interpréter la représentation graphique d’une application linéaire.",
+      "Utiliser une application linéaire pour résoudre des problèmes de proportionnalité, de pourcentage et de tarif."
+    ],
+    "prerequis": [
+      "Proportionnalité et tableaux de proportionnalité.",
+      "Repérage dans le plan : abscisse, ordonnée, repère orthogonal.",
+      "Résolution d’une équation du premier degré."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Trois cahiers coûtent $900$ FCFA. Combien coûtent cinq cahiers ?",
+        "options": [
+          "$1\\,200$ FCFA",
+          "$1\\,500$ FCFA",
+          "$1\\,800$ FCFA",
+          "$2\\,700$ FCFA"
+        ],
+        "correctIndex": 1,
+        "explanation": "Un cahier coûte $900 \\div 3 = 300$ FCFA, donc cinq cahiers coûtent $5 \\times 300 = 1\\,500$ FCFA."
+      },
+      {
+        "question": "Quelles sont les coordonnées de l’origine du repère ?",
+        "options": [
+          "$(1\\ ;\\ 1)$",
+          "$(0\\ ;\\ 1)$",
+          "$(1\\ ;\\ 0)$",
+          "$(0\\ ;\\ 0)$"
+        ],
+        "correctIndex": 3,
+        "explanation": "L’origine a pour abscisse $0$ et pour ordonnée $0$."
+      },
+      {
+        "question": "Combien vaut $2{,}5 \\times 4$ ?",
+        "options": [
+          "$8$",
+          "$9$",
+          "$10$",
+          "$12$"
+        ],
+        "correctIndex": 2,
+        "explanation": "$2{,}5 \\times 4 = 10$."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Définition, image et antécédent",
+        "introduction": [
+          "Un taxi de Dakar facture $300$ FCFA par kilomètre. Pour $1$ km on paie $300$ F, pour $2$ km $600$ F, pour $7$ km $2\\,100$ F. Le prix est **proportionnel** à la distance : chaque fois que l'on multiplie la distance par un nombre, on multiplie le prix par le même nombre. Les applications linéaires traduisent cette situation."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Application linéaire et coefficient",
+            "contenu": [
+              "Une **application linéaire** est une règle qui associe à tout nombre $x$ le nombre $a \\times x$, où $a$ est un nombre fixé, appelé **coefficient**. On la note $f : x ↦ ax$ ou $f(x) = ax$. Le prix du taxi est l'application $P : d ↦ 300d$ de coefficient $a = 300$.",
+              "Le nombre $f(x) = ax$ est l'**image** de $x$ par $f$. Inversement, $x$ est un **antécédent** de $ax$. Pour $f(x) = -2{,}5x$ : l'image de $4$ est $f(4) = -2{,}5 \\times 4 = -10$ ; l'antécédent de $15$ est le nombre $x$ tel que $-2{,}5x = 15$, soit $x = \\frac{15}{-2{,}5} = -6$."
+            ],
+            "formules": [
+              "f(x) = ax",
+              "f(0) = 0",
+              "a = \\frac{f(x)}{x} \\quad (x \\neq 0)"
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Propriétés et détermination du coefficient",
+            "contenu": [
+              "Une application linéaire conserve les sommes et les multiples : $f(x + y) = f(x) + f(y)$ et $f(kx) = k \\times f(x)$. De plus, $f(0) = 0$ : l'image de zéro est toujours zéro. Le rapport $\\frac{f(x)}{x}$ est constant et vaut $a$ : c'est ce qui caractérise la proportionnalité.",
+              "Pour **déterminer le coefficient**, il suffit de connaître une image non nulle. Si $g$ est linéaire et $g(3) = -9$, alors $a = \\frac{-9}{3} = -3$ et $g(x) = -3x$. On vérifie : $g(3) = -3 \\times 3 = -9$."
+            ],
+            "attention": "Méthode et pièges fréquents : $f(x) = 2x + 1$ n'est pas linéaire, car $f(0) = 1 \\ne 0$. Pour tester une application, calcule d'abord l'image de $0$. Ne confonds pas image et antécédent : pour trouver l'image on **multiplie** par $a$, pour trouver l'antécédent on **divise** par $a$."
+          },
+          {
+            "numero": "1.3",
+            "titre": "Tableau de proportionnalité",
+            "contenu": [
+              "Toute application linéaire se résume par un **tableau de proportionnalité** : la première ligne contient les nombres $x$, la seconde leurs images $f(x)$, et le coefficient $a$ est le coefficient de proportionnalité. Pour $f(x) = 0{,}75x$, on complète le tableau en multipliant par $0{,}75$ ou, pour retrouver un antécédent, en divisant par $0{,}75$."
+            ],
+            "tableau": {
+              "titre": "Tableau de valeurs de f(x) = 0,75x",
+              "headers": [
+                "x",
+                "4",
+                "8",
+                "12",
+                "20"
+              ],
+              "rows": [
+                [
+                  "f(x)",
+                  "3",
+                  "6",
+                  "9",
+                  "15"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Représentation graphique",
+        "introduction": [
+          "Pour **voir** une application linéaire, on place dans un repère les points de coordonnées $(x\\ ;\\ f(x))$. Ils sont tous alignés."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Tracer une droite passant par l’origine",
+            "contenu": [
+              "La représentation graphique d'une application linéaire $f(x) = ax$ est une **droite qui passe par l'origine** $O$ du repère. Comme $f(1) = a$, elle passe aussi par le point de coordonnées $(1\\ ;\\ a)$. Deux points suffisent donc pour la tracer : $O(0\\ ;\\ 0)$ et $(1\\ ;\\ a)$, ou un point plus éloigné pour gagner en précision.",
+              "Le signe de $a$ donne le sens de la droite : si $a > 0$, la droite **monte** de gauche à droite ; si $a < 0$, elle **descend**. Plus la valeur absolue de $a$ est grande, plus la droite est raide. Pour $f(x) = 2x$, elle passe par $(1\\ ;\\ 2)$ ; pour $g(x) = -\\frac{x}{2}$, elle passe par $(2\\ ;\\ -1)$."
+            ],
+            "methode": {
+              "titre": "Tracer la représentation de f(x) = ax",
+              "etapes": [
+                "On trace un repère orthogonal et on choisit une unité adaptée.",
+                "On calcule l’image d’un nombre simple, par exemple $f(2)$ pour éviter les décimales.",
+                "On place l’origine et ce point, puis on trace la droite à la règle.",
+                "On vérifie avec un troisième point."
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Lire et utiliser le graphique",
+            "contenu": [
+              "Sur la droite, on lit l'**image** d'un nombre en partant de son abscisse jusqu'à la droite, puis en lisant l'ordonnée. On lit un **antécédent** en partant d'une ordonnée jusqu'à la droite, puis en lisant l'abscisse. On retrouve le coefficient avec un point $M(x\\ ;\\ y)$ de la droite : $a = \\frac{y}{x}$.",
+              "Pour savoir si un point appartient à la droite d'une application, on vérifie que ses coordonnées respectent $y = ax$. Le point $A(3\\ ;\\ 6)$ est sur la droite de $f(x) = 2x$ car $2 \\times 3 = 6$ ; le point $B(4\\ ;\\ -3)$ n'est pas sur celle de $g(x) = -\\frac{x}{2}$ car $-\\frac{4}{2} = -2 \\ne -3$.",
+              "Enfin, on compare deux applications linéaires en comparant leurs coefficients : la droite de coefficient $a = 3$ est plus raide que celle de coefficient $a = 2$. Deux droites passant par l'origine et ayant le même coefficient sont confondues ; deux droites ayant des coefficients différents ne se coupent qu'à l'origine."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "4e-maths-05-droites"
+        ]
+      },
+      {
+        "titre": "Applications : proportionnalité, tarifs et pourcentages",
+        "introduction": [
+          "Les applications linéaires servent chaque fois qu'une grandeur est proportionnelle à une autre."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Tarifs et proportionnalité",
+            "contenu": [
+              "Si un taxi facture $300$ FCFA par kilomètre sans prise en charge, le prix pour $d$ kilomètres est $P(d) = 300d$. Pour $d = 7$ : $P(7) = 2\\,100$ FCFA. Pour savoir combien de kilomètres correspondent à $4\\,500$ FCFA, on cherche l'antécédent : $300d = 4\\,500$, donc $d = 15$ km.",
+              "On reconnaît une situation de proportionnalité quand on peut écrire $y = ax$ : le prix de $x$ kilos de mil à $a$ FCFA le kilo, la distance parcourue à vitesse constante, ou la masse d'un volume donné d'un liquide.",
+              "Autre exemple : un car roule à vitesse constante de $60$ km/h. La distance parcourue en $t$ heures est $d(t) = 60t$, application linéaire de coefficient $60$. Pour aller de Dakar à Thiès, soit $70$ km environ, on résout $60t = 70$, donc $t = \\frac{70}{60} \\approx 1{,}17$ h, soit à peu près $1$ h $10$ min."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Pourcentages : remise et augmentation",
+            "contenu": [
+              "Une remise de $20\\ \\%$ revient à multiplier le prix par $1 - 0{,}20 = 0{,}8$ : l'application est $x ↦ 0{,}8x$. Une augmentation de $15\\ \\%$ revient à multiplier par $1 + 0{,}15 = 1{,}15$ : $x ↦ 1{,}15x$. Ce sont deux applications linéaires.",
+              "Exemple : un sac vendu $25\\,000$ FCFA à Dakar est soldé à $-20\\ \\%$ : $0{,}8 \\times 25\\,000 = 20\\,000$ FCFA. Si l'on ne connaît que le prix soldé, par exemple $14\\,400$ FCFA, on cherche l'antécédent : $0{,}8x = 14\\,400$, donc $x = 18\\,000$ FCFA."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Image et antécédent",
+        "enonce": "Soit $f(x) = -2{,}5x$. 1) Calculer $f(4)$ et $f(-2)$. 2) Trouver l'antécédent de $15$ et celui de $0$.",
+        "corrige_etapes": [
+          "1) $f(4) = -2{,}5 \\times 4 = -10$ et $f(-2) = -2{,}5 \\times (-2) = 5$.",
+          "2) Pour l'antécédent de $15$ : $-2{,}5x = 15$, donc $x = \\frac{15}{-2{,}5} = -6$. Vérification : $f(-6) = -2{,}5 \\times (-6) = 15$.",
+          "Pour l'antécédent de $0$ : $-2{,}5x = 0$, donc $x = 0$ : seul $0$ a pour image $0$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Déterminer une application linéaire",
+        "enonce": "1) La droite d'une application linéaire $g$ passe par $B(3\\ ;\\ -9)$. Donner $g(x)$. 2) Une application linéaire $h$ vérifie $h(2) = 5$. Donner $h(x)$ puis calculer $h(-4)$.",
+        "corrige_etapes": [
+          "1) Le coefficient est $a = \\frac{y_B}{x_B} = \\frac{-9}{3} = -3$, donc $g(x) = -3x$. Vérification : $g(3) = -9$.",
+          "2) $a = \\frac{h(2)}{2} = \\frac{5}{2} = 2{,}5$, donc $h(x) = 2{,}5x$.",
+          "Alors $h(-4) = 2{,}5 \\times (-4) = -10$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Compléter un tableau de proportionnalité",
+        "enonce": "Soit $f(x) = 0{,}75x$. Compléter le tableau : $x = 4$ ; $x = 12$ ; $x = 20$ ; et le nombre $x$ dont l'image est $6$. Quel est le coefficient de proportionnalité ?",
+        "corrige_etapes": [
+          "Le coefficient de proportionnalité est $a = 0{,}75$.",
+          "$f(4) = 0{,}75 \\times 4 = 3$ ; $f(12) = 0{,}75 \\times 12 = 9$ ; $f(20) = 0{,}75 \\times 20 = 15$.",
+          "Pour l'antécédent de $6$ : $0{,}75x = 6$, donc $x = \\frac{6}{0{,}75} = 8$. Le tableau est complet : $(4\\ ;\\ 3)$, $(8\\ ;\\ 6)$, $(12\\ ;\\ 9)$ et $(20\\ ;\\ 15)$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Représentations graphiques",
+        "enonce": "Dans un repère orthogonal, tracer les représentations de $f(x) = 2x$ et de $g(x) = -\\frac{x}{2}$. 1) Donner deux points de chaque droite. 2) Lire l'antécédent de $3$ par $f$ et l'image de $-3$ par $g$. 3) Les points $A(3\\ ;\\ 6)$ et $B(4\\ ;\\ -3)$ appartiennent-ils à ces droites ?",
+        "corrige_etapes": [
+          "1) Pour $f$ : $O(0\\ ;\\ 0)$ et $(1\\ ;\\ 2)$, ou $(-2\\ ;\\ -4)$. Pour $g$ : $O(0\\ ;\\ 0)$ et $(2\\ ;\\ -1)$, ou $(-4\\ ;\\ 2)$.",
+          "2) L'antécédent de $3$ par $f$ vérifie $2x = 3$, donc $x = 1{,}5$. L'image de $-3$ par $g$ est $g(-3) = -\\frac{-3}{2} = 1{,}5$.",
+          "3) $A(3\\ ;\\ 6)$ : $f(3) = 6$, donc $A$ est sur la droite de $f$. $B(4\\ ;\\ -3)$ : $g(4) = -2 \\ne -3$, donc $B$ n'est pas sur la droite de $g$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Le tarif d’un taxi entre Dakar et Mbour",
+        "enonce": "Un taxi facture $300$ FCFA par kilomètre, sans prise en charge. 1) Exprimer le prix $P(d)$ pour $d$ km et calculer $P(7)$. 2) Pour quelle distance paie-t-on $4\\,500$ FCFA ? 3) Dakar est à $80$ km de Mbour : quel est le prix du trajet ?",
+        "corrige_etapes": [
+          "1) $P(d) = 300d$, donc $P(7) = 300 \\times 7 = 2\\,100$ FCFA.",
+          "2) On résout $300d = 4\\,500$, donc $d = \\frac{4\\,500}{300} = 15$ km.",
+          "3) Pour $80$ km : $P(80) = 300 \\times 80 = 24\\,000$ FCFA. Le prix est bien proportionnel à la distance."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Problème : soldes et augmentations à Dakar",
+        "enonce": "Un commerçant de Dakar solde ses articles à $-20\\ \\%$, puis un fournisseur augmente ses prix de $15\\ \\%$. 1) Donner les applications linéaires $r : x ↦$ prix soldé et $h : x ↦$ prix augmenté. 2) Un sac coûte $25\\,000$ FCFA : calculer son prix soldé. Un autre sac soldé coûte $14\\,400$ FCFA : calculer son prix initial. 3) Un article de $25\\,000$ FCFA est d'abord soldé, puis augmenté : calculer le prix final et l'application linéaire équivalente. Que peut-on dire de la variation totale ?",
+        "corrige_etapes": [
+          "1) $r(x) = 0{,}8x$ car $1 - 0{,}20 = 0{,}8$ ; $h(x) = 1{,}15x$ car $1 + 0{,}15 = 1{,}15$.",
+          "2) $r(25\\,000) = 0{,}8 \\times 25\\,000 = 20\\,000$ FCFA. Pour le prix initial : $0{,}8x = 14\\,400$, donc $x = \\frac{14\\,400}{0{,}8} = 18\\,000$ FCFA.",
+          "3) Après la remise : $20\\,000$ FCFA ; après l'augmentation : $1{,}15 \\times 20\\,000 = 23\\,000$ FCFA. L'application équivalente est $x ↦ 1{,}15 \\times 0{,}8 \\, x = 0{,}92x$, et $0{,}92 \\times 25\\,000 = 23\\,000$ FCFA.",
+          "Comme $0{,}92 = 1 - 0{,}08$, la variation totale est une baisse de $8\\ \\%$, et non une hausse de $15 - 20 = -5\\ \\%$ : les pourcentages ne s'additionnent pas."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Si $f(x) = 3x$, alors $f(-2)$ vaut :",
+        "options": [
+          "$6$",
+          "$-6$",
+          "$5$",
+          "$-1$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$3 \\times (-2) = -6$."
+      },
+      {
+        "question": "Le coefficient de $f(x) = -2{,}5x$ est :",
+        "options": [
+          "$2{,}5$",
+          "$-2{,}5$",
+          "$-2$",
+          "$0$"
+        ],
+        "correctIndex": 1,
+        "explanation": "C’est le nombre qui multiplie $x$ : $-2{,}5$."
+      },
+      {
+        "question": "L'antécédent de $12$ par $x ↦ 4x$ est :",
+        "options": [
+          "$48$",
+          "$8$",
+          "$3$",
+          "$16$"
+        ],
+        "correctIndex": 2,
+        "explanation": "On divise par $4$ : $12 \\div 4 = 3$."
+      },
+      {
+        "question": "Pour une application linéaire $f$, $f(0)$ vaut :",
+        "options": [
+          "$1$",
+          "$a$",
+          "$0$",
+          "on ne peut pas savoir"
+        ],
+        "correctIndex": 2,
+        "explanation": "Toujours $f(0) = a \\times 0 = 0$."
+      },
+      {
+        "question": "Une application linéaire passe par $(3\\ ;\\ -9)$. Son coefficient est :",
+        "options": [
+          "$-3$",
+          "$3$",
+          "$-6$",
+          "$-27$"
+        ],
+        "correctIndex": 0,
+        "explanation": "On calcule $a = \\frac{-9}{3} = -3$."
+      },
+      {
+        "question": "La représentation graphique d'une application linéaire est :",
+        "options": [
+          "une parabole",
+          "une droite quelconque",
+          "une droite passant par l’origine",
+          "une droite horizontale uniquement"
+        ],
+        "correctIndex": 2,
+        "explanation": "La droite passe toujours par l’origine car $f(0) = 0$."
+      },
+      {
+        "question": "Si $a > 0$, la droite de $f(x) = ax$ :",
+        "options": [
+          "monte",
+          "descend",
+          "est horizontale",
+          "est verticale"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pour $a > 0$, quand $x$ augmente, $f(x)$ augmente : la droite monte."
+      },
+      {
+        "question": "Quel point est sur la droite de $f(x) = 2x$ ?",
+        "options": [
+          "$(3\\ ;\\ 5)$",
+          "$(3\\ ;\\ 6)$",
+          "$(2\\ ;\\ 6)$",
+          "$(6\\ ;\\ 3)$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Pour $x = 3$, $f(3) = 6$ : le point $(3\\ ;\\ 6)$ convient."
+      },
+      {
+        "question": "Laquelle de ces applications est linéaire ?",
+        "options": [
+          "$x ↦ 2x + 1$",
+          "$x ↦ x^2$",
+          "$x ↦ 5x$",
+          "$x ↦ x - 3$"
+        ],
+        "correctIndex": 2,
+        "explanation": "Seule $x ↦ 5x$ est de la forme $ax$."
+      },
+      {
+        "question": "Un taxi facture $300$ FCFA par km. Le prix de $7$ km est :",
+        "options": [
+          "$1\\,800$ FCFA",
+          "$2\\,100$ FCFA",
+          "$2\\,400$ FCFA",
+          "$3\\,000$ FCFA"
+        ],
+        "correctIndex": 1,
+        "explanation": "$P(7) = 300 \\times 7 = 2\\,100$ FCFA."
+      },
+      {
+        "question": "Une remise de $20\\ \\%$ revient à multiplier le prix par :",
+        "options": [
+          "$0{,}2$",
+          "$0{,}8$",
+          "$1{,}2$",
+          "$20$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$1 - 0{,}20 = 0{,}8$."
+      }
+    ],
+    "fiche_memo": [
+      "Une application linéaire s'écrit $f(x) = ax$ ; $a$ est le coefficient et $f(0) = 0$.",
+      "L’image de $x$ s’obtient en multipliant par $a$ ; l’antécédent d’un nombre s’obtient en le divisant par $a$.",
+      "On trouve le coefficient avec un point $(x\\ ;\\ y)$ de la droite : $a = \\frac{y}{x}$.",
+      "La représentation graphique est une droite qui passe par l'origine et par le point $(1\\ ;\\ a)$.",
+      "Si $a > 0$ la droite monte, si $a < 0$ elle descend.",
+      "Une remise de $t\\ \\%$ revient à multiplier par $1 - \\frac{t}{100}$ ; une augmentation, par $1 + \\frac{t}{100}$."
+    ],
+    "lexique": [
+      {
+        "terme": "Application linéaire",
+        "definition": "Règle qui associe à tout nombre $x$ le nombre $ax$, avec $a$ fixé."
+      },
+      {
+        "terme": "Coefficient",
+        "definition": "Nombre $a$ par lequel on multiplie $x$ ; c’est le coefficient de proportionnalité."
+      },
+      {
+        "terme": "Image",
+        "definition": "Nombre $f(x)$ obtenu à partir de $x$."
+      },
+      {
+        "terme": "Antécédent",
+        "definition": "Nombre dont l’image est un nombre donné."
+      },
+      {
+        "terme": "Proportionnalité",
+        "definition": "Situation où l’on passe d’une grandeur à l’autre en multipliant toujours par le même nombre."
+      },
+      {
+        "terme": "Repère orthogonal",
+        "definition": "Deux axes perpendiculaires qui permettent de placer un point par ses coordonnées."
+      },
+      {
+        "terme": "Origine",
+        "definition": "Point $O(0\\ ;\\ 0)$ où se croisent les axes du repère."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’une application linéaire ?",
+        "back": "Une application $f : x ↦ ax$ où $a$ est un nombre fixé."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment calculer l’image de $x$ ?",
+        "back": "On multiplie $x$ par le coefficient : $f(x) = ax$."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment trouver un antécédent ?",
+        "back": "On divise le nombre par le coefficient $a$."
+      },
+      {
+        "tag": "Graphique",
+        "front": "Quelle est la représentation graphique de $f(x) = ax$ ?",
+        "back": "Une droite qui passe par l'origine et par $(1\\ ;\\ a)$."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Que vaut $f(0)$ pour une application linéaire ?",
+        "back": "Toujours $0$."
+      },
+      {
+        "tag": "Pourcentage",
+        "front": "Comment appliquer une remise de $20\\ \\%$ ?",
+        "back": "On multiplie le prix par $0{,}8$ : $x ↦ 0{,}8x$."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Activités numériques",
+    "resume_court": "Les applications linéaires en classe de quatrième : définition de f(x) = ax, image et antécédent, détermination du coefficient, représentation graphique par une droite passant par l'origine, applications à la proportionnalité et aux pourcentages.",
+    "schemas": [
+      {
+        "id": "4e-maths-05-droites",
+        "titre": "Représentations graphiques de f(x) = 2x et de g(x) = -x/2",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Repère avec les droites représentant f(x) = 2x et g(x) = -x/2, qui passent par l'origine\" style=\"max-width:100%;height:auto\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">Deux applications linéaires : des droites qui passent par l'origine</text>\n  <g stroke=\"#E2E8F0\" stroke-width=\"1\">\n    <line x1=\"135\" y1=\"35\" x2=\"135\" y2=\"285\"/><line x1=\"160\" y1=\"35\" x2=\"160\" y2=\"285\"/><line x1=\"185\" y1=\"35\" x2=\"185\" y2=\"285\"/>\n    <line x1=\"210\" y1=\"35\" x2=\"210\" y2=\"285\"/><line x1=\"235\" y1=\"35\" x2=\"235\" y2=\"285\"/><line x1=\"285\" y1=\"35\" x2=\"285\" y2=\"285\"/>\n    <line x1=\"310\" y1=\"35\" x2=\"310\" y2=\"285\"/><line x1=\"335\" y1=\"35\" x2=\"335\" y2=\"285\"/><line x1=\"360\" y1=\"35\" x2=\"360\" y2=\"285\"/>\n    <line x1=\"385\" y1=\"35\" x2=\"385\" y2=\"285\"/>\n    <line x1=\"110\" y1=\"50\" x2=\"410\" y2=\"50\"/><line x1=\"110\" y1=\"75\" x2=\"410\" y2=\"75\"/><line x1=\"110\" y1=\"100\" x2=\"410\" y2=\"100\"/>\n    <line x1=\"110\" y1=\"125\" x2=\"410\" y2=\"125\"/><line x1=\"110\" y1=\"175\" x2=\"410\" y2=\"175\"/><line x1=\"110\" y1=\"200\" x2=\"410\" y2=\"200\"/>\n    <line x1=\"110\" y1=\"225\" x2=\"410\" y2=\"225\"/><line x1=\"110\" y1=\"250\" x2=\"410\" y2=\"250\"/><line x1=\"110\" y1=\"275\" x2=\"410\" y2=\"275\"/>\n  </g>\n  <g stroke=\"#0F172A\" stroke-width=\"2\">\n    <line x1=\"110\" y1=\"150\" x2=\"410\" y2=\"150\"/>\n    <line x1=\"260\" y1=\"30\" x2=\"260\" y2=\"290\"/>\n  </g>\n  <polygon points=\"410,150 400,145 400,155\" fill=\"#0F172A\"/>\n  <polygon points=\"260,30 255,40 265,40\" fill=\"#0F172A\"/>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">\n    <text x=\"414\" y=\"154\">x</text><text x=\"268\" y=\"38\">y</text>\n    <text x=\"285\" y=\"164\">1</text><text x=\"310\" y=\"164\">2</text><text x=\"335\" y=\"164\">3</text>\n    <text x=\"264\" y=\"125\">1</text><text x=\"264\" y=\"100\">2</text><text x=\"264\" y=\"75\">3</text>\n    <text x=\"244\" y=\"164\">O</text>\n  </g>\n  <line x1=\"197.5\" y1=\"275\" x2=\"322.5\" y2=\"25\" stroke=\"#3B82F6\" stroke-width=\"3\"/>\n  <line x1=\"135\" y1=\"87.5\" x2=\"385\" y2=\"212.5\" stroke=\"#E85D3F\" stroke-width=\"3\"/>\n  <circle cx=\"285\" cy=\"100\" r=\"5\" fill=\"#3B82F6\"/>\n  <circle cx=\"310\" cy=\"175\" r=\"5\" fill=\"#E85D3F\"/>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\">\n    <text x=\"296\" y=\"94\" fill=\"#3B82F6\">(1 ; 2)</text>\n    <text x=\"318\" y=\"194\" fill=\"#E85D3F\">(2 ; -1)</text>\n  </g>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">\n    <text x=\"450\" y=\"80\" font-weight=\"700\" fill=\"#3B82F6\">f(x) = 2x</text>\n    <text x=\"450\" y=\"100\">a = 2 &gt; 0 : la droite monte.</text>\n    <text x=\"450\" y=\"124\">Elle passe par O et par (1 ; 2).</text>\n    <text x=\"450\" y=\"170\" font-weight=\"700\" fill=\"#E85D3F\">g(x) = -x/2</text>\n    <text x=\"450\" y=\"190\">a = -0,5 &lt; 0 : la droite descend.</text>\n    <text x=\"450\" y=\"214\">Elle passe par O et par (2 ; -1).</text>\n    <text x=\"450\" y=\"260\" font-weight=\"700\">Le coefficient a est l'ordonnée du point d'abscisse 1.</text>\n  </g>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "La droite de $f(x) = 2x$ monte car $a = 2 > 0$ ; elle passe par $O$ et par $(1\\ ;\\ 2)$."
+          },
+          {
+            "num": 2,
+            "label": "La droite de $g(x) = -\\frac{x}{2}$ descend car $a < 0$ ; elle passe par $O$ et par $(2\\ ;\\ -1)$."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "4eme-physique-chimie-01-introduction-aux-sciences-physiques",
     "niveau": "4eme",
     "serie": "Tronc Commun",

@@ -1,0 +1,472 @@
+{
+  "id": "4eme-maths-05-applications-lineaires",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "mathematiques",
+  "numero_chapitre": 5,
+  "titre_chapitre": "Applications linéaires",
+  "duree_heures": 6,
+  "objectifs_pedagogiques": [
+    "Reconnaître une application linéaire $f(x) = ax$ et déterminer son coefficient $a$.",
+    "Calculer l’image d’un nombre et l’antécédent d’un nombre.",
+    "Tracer et interpréter la représentation graphique d’une application linéaire.",
+    "Utiliser une application linéaire pour résoudre des problèmes de proportionnalité, de pourcentage et de tarif."
+  ],
+  "prerequis": [
+    "Proportionnalité et tableaux de proportionnalité.",
+    "Repérage dans le plan : abscisse, ordonnée, repère orthogonal.",
+    "Résolution d’une équation du premier degré."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Trois cahiers coûtent $900$ FCFA. Combien coûtent cinq cahiers ?",
+      "options": [
+        "$1\\,200$ FCFA",
+        "$1\\,500$ FCFA",
+        "$1\\,800$ FCFA",
+        "$2\\,700$ FCFA"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un cahier coûte $900 \\div 3 = 300$ FCFA, donc cinq cahiers coûtent $5 \\times 300 = 1\\,500$ FCFA."
+    },
+    {
+      "question": "Quelles sont les coordonnées de l’origine du repère ?",
+      "options": [
+        "$(1\\ ;\\ 1)$",
+        "$(0\\ ;\\ 1)$",
+        "$(1\\ ;\\ 0)$",
+        "$(0\\ ;\\ 0)$"
+      ],
+      "correctIndex": 3,
+      "explanation": "L’origine a pour abscisse $0$ et pour ordonnée $0$."
+    },
+    {
+      "question": "Combien vaut $2{,}5 \\times 4$ ?",
+      "options": [
+        "$8$",
+        "$9$",
+        "$10$",
+        "$12$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$2{,}5 \\times 4 = 10$."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Définition, image et antécédent",
+      "introduction": [
+        "Un taxi de Dakar facture $300$ FCFA par kilomètre. Pour $1$ km on paie $300$ F, pour $2$ km $600$ F, pour $7$ km $2\\,100$ F. Le prix est **proportionnel** à la distance : chaque fois que l'on multiplie la distance par un nombre, on multiplie le prix par le même nombre. Les applications linéaires traduisent cette situation."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Application linéaire et coefficient",
+          "contenu": [
+            "Une **application linéaire** est une règle qui associe à tout nombre $x$ le nombre $a \\times x$, où $a$ est un nombre fixé, appelé **coefficient**. On la note $f : x ↦ ax$ ou $f(x) = ax$. Le prix du taxi est l'application $P : d ↦ 300d$ de coefficient $a = 300$.",
+            "Le nombre $f(x) = ax$ est l'**image** de $x$ par $f$. Inversement, $x$ est un **antécédent** de $ax$. Pour $f(x) = -2{,}5x$ : l'image de $4$ est $f(4) = -2{,}5 \\times 4 = -10$ ; l'antécédent de $15$ est le nombre $x$ tel que $-2{,}5x = 15$, soit $x = \\frac{15}{-2{,}5} = -6$."
+          ],
+          "formules": [
+            "f(x) = ax",
+            "f(0) = 0",
+            "a = \\frac{f(x)}{x} \\quad (x \\neq 0)"
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Propriétés et détermination du coefficient",
+          "contenu": [
+            "Une application linéaire conserve les sommes et les multiples : $f(x + y) = f(x) + f(y)$ et $f(kx) = k \\times f(x)$. De plus, $f(0) = 0$ : l'image de zéro est toujours zéro. Le rapport $\\frac{f(x)}{x}$ est constant et vaut $a$ : c'est ce qui caractérise la proportionnalité.",
+            "Pour **déterminer le coefficient**, il suffit de connaître une image non nulle. Si $g$ est linéaire et $g(3) = -9$, alors $a = \\frac{-9}{3} = -3$ et $g(x) = -3x$. On vérifie : $g(3) = -3 \\times 3 = -9$."
+          ],
+          "attention": "Méthode et pièges fréquents : $f(x) = 2x + 1$ n'est pas linéaire, car $f(0) = 1 \\ne 0$. Pour tester une application, calcule d'abord l'image de $0$. Ne confonds pas image et antécédent : pour trouver l'image on **multiplie** par $a$, pour trouver l'antécédent on **divise** par $a$."
+        },
+        {
+          "numero": "1.3",
+          "titre": "Tableau de proportionnalité",
+          "contenu": [
+            "Toute application linéaire se résume par un **tableau de proportionnalité** : la première ligne contient les nombres $x$, la seconde leurs images $f(x)$, et le coefficient $a$ est le coefficient de proportionnalité. Pour $f(x) = 0{,}75x$, on complète le tableau en multipliant par $0{,}75$ ou, pour retrouver un antécédent, en divisant par $0{,}75$."
+          ],
+          "tableau": {
+            "titre": "Tableau de valeurs de f(x) = 0,75x",
+            "headers": [
+              "x",
+              "4",
+              "8",
+              "12",
+              "20"
+            ],
+            "rows": [
+              [
+                "f(x)",
+                "3",
+                "6",
+                "9",
+                "15"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Représentation graphique",
+      "introduction": [
+        "Pour **voir** une application linéaire, on place dans un repère les points de coordonnées $(x\\ ;\\ f(x))$. Ils sont tous alignés."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Tracer une droite passant par l’origine",
+          "contenu": [
+            "La représentation graphique d'une application linéaire $f(x) = ax$ est une **droite qui passe par l'origine** $O$ du repère. Comme $f(1) = a$, elle passe aussi par le point de coordonnées $(1\\ ;\\ a)$. Deux points suffisent donc pour la tracer : $O(0\\ ;\\ 0)$ et $(1\\ ;\\ a)$, ou un point plus éloigné pour gagner en précision.",
+            "Le signe de $a$ donne le sens de la droite : si $a > 0$, la droite **monte** de gauche à droite ; si $a < 0$, elle **descend**. Plus la valeur absolue de $a$ est grande, plus la droite est raide. Pour $f(x) = 2x$, elle passe par $(1\\ ;\\ 2)$ ; pour $g(x) = -\\frac{x}{2}$, elle passe par $(2\\ ;\\ -1)$."
+          ],
+          "methode": {
+            "titre": "Tracer la représentation de f(x) = ax",
+            "etapes": [
+              "On trace un repère orthogonal et on choisit une unité adaptée.",
+              "On calcule l’image d’un nombre simple, par exemple $f(2)$ pour éviter les décimales.",
+              "On place l’origine et ce point, puis on trace la droite à la règle.",
+              "On vérifie avec un troisième point."
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Lire et utiliser le graphique",
+          "contenu": [
+            "Sur la droite, on lit l'**image** d'un nombre en partant de son abscisse jusqu'à la droite, puis en lisant l'ordonnée. On lit un **antécédent** en partant d'une ordonnée jusqu'à la droite, puis en lisant l'abscisse. On retrouve le coefficient avec un point $M(x\\ ;\\ y)$ de la droite : $a = \\frac{y}{x}$.",
+            "Pour savoir si un point appartient à la droite d'une application, on vérifie que ses coordonnées respectent $y = ax$. Le point $A(3\\ ;\\ 6)$ est sur la droite de $f(x) = 2x$ car $2 \\times 3 = 6$ ; le point $B(4\\ ;\\ -3)$ n'est pas sur celle de $g(x) = -\\frac{x}{2}$ car $-\\frac{4}{2} = -2 \\ne -3$.",
+            "Enfin, on compare deux applications linéaires en comparant leurs coefficients : la droite de coefficient $a = 3$ est plus raide que celle de coefficient $a = 2$. Deux droites passant par l'origine et ayant le même coefficient sont confondues ; deux droites ayant des coefficients différents ne se coupent qu'à l'origine."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "4e-maths-05-droites"
+      ]
+    },
+    {
+      "titre": "Applications : proportionnalité, tarifs et pourcentages",
+      "introduction": [
+        "Les applications linéaires servent chaque fois qu'une grandeur est proportionnelle à une autre."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Tarifs et proportionnalité",
+          "contenu": [
+            "Si un taxi facture $300$ FCFA par kilomètre sans prise en charge, le prix pour $d$ kilomètres est $P(d) = 300d$. Pour $d = 7$ : $P(7) = 2\\,100$ FCFA. Pour savoir combien de kilomètres correspondent à $4\\,500$ FCFA, on cherche l'antécédent : $300d = 4\\,500$, donc $d = 15$ km.",
+            "On reconnaît une situation de proportionnalité quand on peut écrire $y = ax$ : le prix de $x$ kilos de mil à $a$ FCFA le kilo, la distance parcourue à vitesse constante, ou la masse d'un volume donné d'un liquide.",
+            "Autre exemple : un car roule à vitesse constante de $60$ km/h. La distance parcourue en $t$ heures est $d(t) = 60t$, application linéaire de coefficient $60$. Pour aller de Dakar à Thiès, soit $70$ km environ, on résout $60t = 70$, donc $t = \\frac{70}{60} \\approx 1{,}17$ h, soit à peu près $1$ h $10$ min."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Pourcentages : remise et augmentation",
+          "contenu": [
+            "Une remise de $20\\ \\%$ revient à multiplier le prix par $1 - 0{,}20 = 0{,}8$ : l'application est $x ↦ 0{,}8x$. Une augmentation de $15\\ \\%$ revient à multiplier par $1 + 0{,}15 = 1{,}15$ : $x ↦ 1{,}15x$. Ce sont deux applications linéaires.",
+            "Exemple : un sac vendu $25\\,000$ FCFA à Dakar est soldé à $-20\\ \\%$ : $0{,}8 \\times 25\\,000 = 20\\,000$ FCFA. Si l'on ne connaît que le prix soldé, par exemple $14\\,400$ FCFA, on cherche l'antécédent : $0{,}8x = 14\\,400$, donc $x = 18\\,000$ FCFA."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Image et antécédent",
+      "enonce": "Soit $f(x) = -2{,}5x$. 1) Calculer $f(4)$ et $f(-2)$. 2) Trouver l'antécédent de $15$ et celui de $0$.",
+      "corrige_etapes": [
+        "1) $f(4) = -2{,}5 \\times 4 = -10$ et $f(-2) = -2{,}5 \\times (-2) = 5$.",
+        "2) Pour l'antécédent de $15$ : $-2{,}5x = 15$, donc $x = \\frac{15}{-2{,}5} = -6$. Vérification : $f(-6) = -2{,}5 \\times (-6) = 15$.",
+        "Pour l'antécédent de $0$ : $-2{,}5x = 0$, donc $x = 0$ : seul $0$ a pour image $0$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Déterminer une application linéaire",
+      "enonce": "1) La droite d'une application linéaire $g$ passe par $B(3\\ ;\\ -9)$. Donner $g(x)$. 2) Une application linéaire $h$ vérifie $h(2) = 5$. Donner $h(x)$ puis calculer $h(-4)$.",
+      "corrige_etapes": [
+        "1) Le coefficient est $a = \\frac{y_B}{x_B} = \\frac{-9}{3} = -3$, donc $g(x) = -3x$. Vérification : $g(3) = -9$.",
+        "2) $a = \\frac{h(2)}{2} = \\frac{5}{2} = 2{,}5$, donc $h(x) = 2{,}5x$.",
+        "Alors $h(-4) = 2{,}5 \\times (-4) = -10$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Compléter un tableau de proportionnalité",
+      "enonce": "Soit $f(x) = 0{,}75x$. Compléter le tableau : $x = 4$ ; $x = 12$ ; $x = 20$ ; et le nombre $x$ dont l'image est $6$. Quel est le coefficient de proportionnalité ?",
+      "corrige_etapes": [
+        "Le coefficient de proportionnalité est $a = 0{,}75$.",
+        "$f(4) = 0{,}75 \\times 4 = 3$ ; $f(12) = 0{,}75 \\times 12 = 9$ ; $f(20) = 0{,}75 \\times 20 = 15$.",
+        "Pour l'antécédent de $6$ : $0{,}75x = 6$, donc $x = \\frac{6}{0{,}75} = 8$. Le tableau est complet : $(4\\ ;\\ 3)$, $(8\\ ;\\ 6)$, $(12\\ ;\\ 9)$ et $(20\\ ;\\ 15)$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Représentations graphiques",
+      "enonce": "Dans un repère orthogonal, tracer les représentations de $f(x) = 2x$ et de $g(x) = -\\frac{x}{2}$. 1) Donner deux points de chaque droite. 2) Lire l'antécédent de $3$ par $f$ et l'image de $-3$ par $g$. 3) Les points $A(3\\ ;\\ 6)$ et $B(4\\ ;\\ -3)$ appartiennent-ils à ces droites ?",
+      "corrige_etapes": [
+        "1) Pour $f$ : $O(0\\ ;\\ 0)$ et $(1\\ ;\\ 2)$, ou $(-2\\ ;\\ -4)$. Pour $g$ : $O(0\\ ;\\ 0)$ et $(2\\ ;\\ -1)$, ou $(-4\\ ;\\ 2)$.",
+        "2) L'antécédent de $3$ par $f$ vérifie $2x = 3$, donc $x = 1{,}5$. L'image de $-3$ par $g$ est $g(-3) = -\\frac{-3}{2} = 1{,}5$.",
+        "3) $A(3\\ ;\\ 6)$ : $f(3) = 6$, donc $A$ est sur la droite de $f$. $B(4\\ ;\\ -3)$ : $g(4) = -2 \\ne -3$, donc $B$ n'est pas sur la droite de $g$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Le tarif d’un taxi entre Dakar et Mbour",
+      "enonce": "Un taxi facture $300$ FCFA par kilomètre, sans prise en charge. 1) Exprimer le prix $P(d)$ pour $d$ km et calculer $P(7)$. 2) Pour quelle distance paie-t-on $4\\,500$ FCFA ? 3) Dakar est à $80$ km de Mbour : quel est le prix du trajet ?",
+      "corrige_etapes": [
+        "1) $P(d) = 300d$, donc $P(7) = 300 \\times 7 = 2\\,100$ FCFA.",
+        "2) On résout $300d = 4\\,500$, donc $d = \\frac{4\\,500}{300} = 15$ km.",
+        "3) Pour $80$ km : $P(80) = 300 \\times 80 = 24\\,000$ FCFA. Le prix est bien proportionnel à la distance."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Problème : soldes et augmentations à Dakar",
+      "enonce": "Un commerçant de Dakar solde ses articles à $-20\\ \\%$, puis un fournisseur augmente ses prix de $15\\ \\%$. 1) Donner les applications linéaires $r : x ↦$ prix soldé et $h : x ↦$ prix augmenté. 2) Un sac coûte $25\\,000$ FCFA : calculer son prix soldé. Un autre sac soldé coûte $14\\,400$ FCFA : calculer son prix initial. 3) Un article de $25\\,000$ FCFA est d'abord soldé, puis augmenté : calculer le prix final et l'application linéaire équivalente. Que peut-on dire de la variation totale ?",
+      "corrige_etapes": [
+        "1) $r(x) = 0{,}8x$ car $1 - 0{,}20 = 0{,}8$ ; $h(x) = 1{,}15x$ car $1 + 0{,}15 = 1{,}15$.",
+        "2) $r(25\\,000) = 0{,}8 \\times 25\\,000 = 20\\,000$ FCFA. Pour le prix initial : $0{,}8x = 14\\,400$, donc $x = \\frac{14\\,400}{0{,}8} = 18\\,000$ FCFA.",
+        "3) Après la remise : $20\\,000$ FCFA ; après l'augmentation : $1{,}15 \\times 20\\,000 = 23\\,000$ FCFA. L'application équivalente est $x ↦ 1{,}15 \\times 0{,}8 \\, x = 0{,}92x$, et $0{,}92 \\times 25\\,000 = 23\\,000$ FCFA.",
+        "Comme $0{,}92 = 1 - 0{,}08$, la variation totale est une baisse de $8\\ \\%$, et non une hausse de $15 - 20 = -5\\ \\%$ : les pourcentages ne s'additionnent pas."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Si $f(x) = 3x$, alors $f(-2)$ vaut :",
+      "options": [
+        "$6$",
+        "$-6$",
+        "$5$",
+        "$-1$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$3 \\times (-2) = -6$."
+    },
+    {
+      "question": "Le coefficient de $f(x) = -2{,}5x$ est :",
+      "options": [
+        "$2{,}5$",
+        "$-2{,}5$",
+        "$-2$",
+        "$0$"
+      ],
+      "correctIndex": 1,
+      "explanation": "C’est le nombre qui multiplie $x$ : $-2{,}5$."
+    },
+    {
+      "question": "L'antécédent de $12$ par $x ↦ 4x$ est :",
+      "options": [
+        "$48$",
+        "$8$",
+        "$3$",
+        "$16$"
+      ],
+      "correctIndex": 2,
+      "explanation": "On divise par $4$ : $12 \\div 4 = 3$."
+    },
+    {
+      "question": "Pour une application linéaire $f$, $f(0)$ vaut :",
+      "options": [
+        "$1$",
+        "$a$",
+        "$0$",
+        "on ne peut pas savoir"
+      ],
+      "correctIndex": 2,
+      "explanation": "Toujours $f(0) = a \\times 0 = 0$."
+    },
+    {
+      "question": "Une application linéaire passe par $(3\\ ;\\ -9)$. Son coefficient est :",
+      "options": [
+        "$-3$",
+        "$3$",
+        "$-6$",
+        "$-27$"
+      ],
+      "correctIndex": 0,
+      "explanation": "On calcule $a = \\frac{-9}{3} = -3$."
+    },
+    {
+      "question": "La représentation graphique d'une application linéaire est :",
+      "options": [
+        "une parabole",
+        "une droite quelconque",
+        "une droite passant par l’origine",
+        "une droite horizontale uniquement"
+      ],
+      "correctIndex": 2,
+      "explanation": "La droite passe toujours par l’origine car $f(0) = 0$."
+    },
+    {
+      "question": "Si $a > 0$, la droite de $f(x) = ax$ :",
+      "options": [
+        "monte",
+        "descend",
+        "est horizontale",
+        "est verticale"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pour $a > 0$, quand $x$ augmente, $f(x)$ augmente : la droite monte."
+    },
+    {
+      "question": "Quel point est sur la droite de $f(x) = 2x$ ?",
+      "options": [
+        "$(3\\ ;\\ 5)$",
+        "$(3\\ ;\\ 6)$",
+        "$(2\\ ;\\ 6)$",
+        "$(6\\ ;\\ 3)$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pour $x = 3$, $f(3) = 6$ : le point $(3\\ ;\\ 6)$ convient."
+    },
+    {
+      "question": "Laquelle de ces applications est linéaire ?",
+      "options": [
+        "$x ↦ 2x + 1$",
+        "$x ↦ x^2$",
+        "$x ↦ 5x$",
+        "$x ↦ x - 3$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Seule $x ↦ 5x$ est de la forme $ax$."
+    },
+    {
+      "question": "Un taxi facture $300$ FCFA par km. Le prix de $7$ km est :",
+      "options": [
+        "$1\\,800$ FCFA",
+        "$2\\,100$ FCFA",
+        "$2\\,400$ FCFA",
+        "$3\\,000$ FCFA"
+      ],
+      "correctIndex": 1,
+      "explanation": "$P(7) = 300 \\times 7 = 2\\,100$ FCFA."
+    },
+    {
+      "question": "Une remise de $20\\ \\%$ revient à multiplier le prix par :",
+      "options": [
+        "$0{,}2$",
+        "$0{,}8$",
+        "$1{,}2$",
+        "$20$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$1 - 0{,}20 = 0{,}8$."
+    }
+  ],
+  "fiche_memo": [
+    "Une application linéaire s'écrit $f(x) = ax$ ; $a$ est le coefficient et $f(0) = 0$.",
+    "L’image de $x$ s’obtient en multipliant par $a$ ; l’antécédent d’un nombre s’obtient en le divisant par $a$.",
+    "On trouve le coefficient avec un point $(x\\ ;\\ y)$ de la droite : $a = \\frac{y}{x}$.",
+    "La représentation graphique est une droite qui passe par l'origine et par le point $(1\\ ;\\ a)$.",
+    "Si $a > 0$ la droite monte, si $a < 0$ elle descend.",
+    "Une remise de $t\\ \\%$ revient à multiplier par $1 - \\frac{t}{100}$ ; une augmentation, par $1 + \\frac{t}{100}$."
+  ],
+  "lexique": [
+    {
+      "terme": "Application linéaire",
+      "definition": "Règle qui associe à tout nombre $x$ le nombre $ax$, avec $a$ fixé."
+    },
+    {
+      "terme": "Coefficient",
+      "definition": "Nombre $a$ par lequel on multiplie $x$ ; c’est le coefficient de proportionnalité."
+    },
+    {
+      "terme": "Image",
+      "definition": "Nombre $f(x)$ obtenu à partir de $x$."
+    },
+    {
+      "terme": "Antécédent",
+      "definition": "Nombre dont l’image est un nombre donné."
+    },
+    {
+      "terme": "Proportionnalité",
+      "definition": "Situation où l’on passe d’une grandeur à l’autre en multipliant toujours par le même nombre."
+    },
+    {
+      "terme": "Repère orthogonal",
+      "definition": "Deux axes perpendiculaires qui permettent de placer un point par ses coordonnées."
+    },
+    {
+      "terme": "Origine",
+      "definition": "Point $O(0\\ ;\\ 0)$ où se croisent les axes du repère."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’une application linéaire ?",
+      "back": "Une application $f : x ↦ ax$ où $a$ est un nombre fixé."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment calculer l’image de $x$ ?",
+      "back": "On multiplie $x$ par le coefficient : $f(x) = ax$."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment trouver un antécédent ?",
+      "back": "On divise le nombre par le coefficient $a$."
+    },
+    {
+      "tag": "Graphique",
+      "front": "Quelle est la représentation graphique de $f(x) = ax$ ?",
+      "back": "Une droite qui passe par l'origine et par $(1\\ ;\\ a)$."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Que vaut $f(0)$ pour une application linéaire ?",
+      "back": "Toujours $0$."
+    },
+    {
+      "tag": "Pourcentage",
+      "front": "Comment appliquer une remise de $20\\ \\%$ ?",
+      "back": "On multiplie le prix par $0{,}8$ : $x ↦ 0{,}8x$."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Activités numériques",
+  "resume_court": "Les applications linéaires en classe de quatrième : définition de f(x) = ax, image et antécédent, détermination du coefficient, représentation graphique par une droite passant par l'origine, applications à la proportionnalité et aux pourcentages.",
+  "schemas": [
+    {
+      "id": "4e-maths-05-droites",
+      "titre": "Représentations graphiques de f(x) = 2x et de g(x) = -x/2",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Repère avec les droites représentant f(x) = 2x et g(x) = -x/2, qui passent par l'origine\" style=\"max-width:100%;height:auto\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"20\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">Deux applications linéaires : des droites qui passent par l'origine</text>\n  <g stroke=\"#E2E8F0\" stroke-width=\"1\">\n    <line x1=\"135\" y1=\"35\" x2=\"135\" y2=\"285\"/><line x1=\"160\" y1=\"35\" x2=\"160\" y2=\"285\"/><line x1=\"185\" y1=\"35\" x2=\"185\" y2=\"285\"/>\n    <line x1=\"210\" y1=\"35\" x2=\"210\" y2=\"285\"/><line x1=\"235\" y1=\"35\" x2=\"235\" y2=\"285\"/><line x1=\"285\" y1=\"35\" x2=\"285\" y2=\"285\"/>\n    <line x1=\"310\" y1=\"35\" x2=\"310\" y2=\"285\"/><line x1=\"335\" y1=\"35\" x2=\"335\" y2=\"285\"/><line x1=\"360\" y1=\"35\" x2=\"360\" y2=\"285\"/>\n    <line x1=\"385\" y1=\"35\" x2=\"385\" y2=\"285\"/>\n    <line x1=\"110\" y1=\"50\" x2=\"410\" y2=\"50\"/><line x1=\"110\" y1=\"75\" x2=\"410\" y2=\"75\"/><line x1=\"110\" y1=\"100\" x2=\"410\" y2=\"100\"/>\n    <line x1=\"110\" y1=\"125\" x2=\"410\" y2=\"125\"/><line x1=\"110\" y1=\"175\" x2=\"410\" y2=\"175\"/><line x1=\"110\" y1=\"200\" x2=\"410\" y2=\"200\"/>\n    <line x1=\"110\" y1=\"225\" x2=\"410\" y2=\"225\"/><line x1=\"110\" y1=\"250\" x2=\"410\" y2=\"250\"/><line x1=\"110\" y1=\"275\" x2=\"410\" y2=\"275\"/>\n  </g>\n  <g stroke=\"#0F172A\" stroke-width=\"2\">\n    <line x1=\"110\" y1=\"150\" x2=\"410\" y2=\"150\"/>\n    <line x1=\"260\" y1=\"30\" x2=\"260\" y2=\"290\"/>\n  </g>\n  <polygon points=\"410,150 400,145 400,155\" fill=\"#0F172A\"/>\n  <polygon points=\"260,30 255,40 265,40\" fill=\"#0F172A\"/>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">\n    <text x=\"414\" y=\"154\">x</text><text x=\"268\" y=\"38\">y</text>\n    <text x=\"285\" y=\"164\">1</text><text x=\"310\" y=\"164\">2</text><text x=\"335\" y=\"164\">3</text>\n    <text x=\"264\" y=\"125\">1</text><text x=\"264\" y=\"100\">2</text><text x=\"264\" y=\"75\">3</text>\n    <text x=\"244\" y=\"164\">O</text>\n  </g>\n  <line x1=\"197.5\" y1=\"275\" x2=\"322.5\" y2=\"25\" stroke=\"#3B82F6\" stroke-width=\"3\"/>\n  <line x1=\"135\" y1=\"87.5\" x2=\"385\" y2=\"212.5\" stroke=\"#E85D3F\" stroke-width=\"3\"/>\n  <circle cx=\"285\" cy=\"100\" r=\"5\" fill=\"#3B82F6\"/>\n  <circle cx=\"310\" cy=\"175\" r=\"5\" fill=\"#E85D3F\"/>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\">\n    <text x=\"296\" y=\"94\" fill=\"#3B82F6\">(1 ; 2)</text>\n    <text x=\"318\" y=\"194\" fill=\"#E85D3F\">(2 ; -1)</text>\n  </g>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">\n    <text x=\"450\" y=\"80\" font-weight=\"700\" fill=\"#3B82F6\">f(x) = 2x</text>\n    <text x=\"450\" y=\"100\">a = 2 &gt; 0 : la droite monte.</text>\n    <text x=\"450\" y=\"124\">Elle passe par O et par (1 ; 2).</text>\n    <text x=\"450\" y=\"170\" font-weight=\"700\" fill=\"#E85D3F\">g(x) = -x/2</text>\n    <text x=\"450\" y=\"190\">a = -0,5 &lt; 0 : la droite descend.</text>\n    <text x=\"450\" y=\"214\">Elle passe par O et par (2 ; -1).</text>\n    <text x=\"450\" y=\"260\" font-weight=\"700\">Le coefficient a est l'ordonnée du point d'abscisse 1.</text>\n  </g>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "La droite de $f(x) = 2x$ monte car $a = 2 > 0$ ; elle passe par $O$ et par $(1\\ ;\\ 2)$."
+        },
+        {
+          "num": 2,
+          "label": "La droite de $g(x) = -\\frac{x}{2}$ descend car $a < 0$ ; elle passe par $O$ et par $(2\\ ;\\ -1)$."
+        }
+      ]
+    }
+  ]
+}
