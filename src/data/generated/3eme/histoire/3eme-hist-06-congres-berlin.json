@@ -217,6 +217,19 @@
         "4) Mépris des peuples africains : les puissances européennes ne s’adressent qu’entre elles (« aux autres Puissances signataires ») pour valider leurs réclamations, sans jamais demander l’accord des souverains ni des populations africaines, traitant leurs terres comme vacantes (terra nullius)."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Pourquoi la Gambie est-elle enclavée dans le Sénégal ?",
+      "enonce": "Document : sur la carte, la Gambie forme une bande étroite de part et d'autre du fleuve Gambie, entièrement entourée par le Sénégal sauf du côté de l'océan. La frontière est fixée par un accord franco-britannique de 1889 à la suite de la Conférence de Berlin (1884-1885). Le Sénégal et la Gambie ont formé de 1982 à 1989 une confédération, la Sénégambie.\nRépondez aux questions :\n1) Quelle règle fixe la Conférence de Berlin pour se partager l'Afrique ?\n2) Comment s'explique la forme de la Gambie ?\n3) Quelles conséquences ce découpage a-t-il sur les populations de part et d'autre de la frontière ?\n4) Pourquoi les États africains ont-ils conservé ces frontières après les indépendances ?",
+      "corrige_etapes": [
+        "1) La règle de l'occupation effective : pour revendiquer un territoire, une puissance doit l'occuper réellement (administration, forces de police ou armée) et notifier les autres puissances. Cette règle déclenche la course à l'occupation.",
+        "2) Les Britanniques contrôlaient l'embouchure et la navigation sur le fleuve Gambie depuis longtemps, et la France contrôlait le reste de la région. L'accord de 1889 a tracé une frontière suivant le cours du fleuve, de chaque côté, sans tenir compte des peuples : la Gambie est ainsi une enclave britannique dans l'espace français.",
+        "3) Des peuples (Wolofs, Mandingues, Peuls, Diolas) se retrouvent séparés par la frontière, avec des familles, des marchés et des langues partagés. Ces frontières compliquent les échanges mais aussi, pour une partie, les rendent possibles par le commerce transfrontalier.",
+        "4) À l'indépendance, l'Organisation de l'unité africaine (1963) choisit de conserver les frontières héritées pour éviter des guerres ; la Sénégambie (1982-1989) a montré les difficultés d'une union politique, mais la coopération reste d'actualité."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

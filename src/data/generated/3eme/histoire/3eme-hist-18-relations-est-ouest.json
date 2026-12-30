@@ -203,6 +203,19 @@
         "3) Politique annoncée et prolongement : Truman définit la doctrine de l'endiguement (containment), qui engage les États-Unis à soutenir financièrement et militairement les pays menacés par le communisme. Elle est complétée dès juin 1947 par le plan Marshall, vaste programme d'aide à la reconstruction de l'Europe occidentale."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "La Guerre froide vue depuis le Sénégal indépendant",
+      "enonce": "Document : après 1945, le monde est divisé en deux blocs : le bloc de l'Ouest dirigé par les États-Unis (OTAN, 1949) et le bloc de l'Est dirigé par l'URSS (pacte de Varsovie, 1955). Le Sénégal devient indépendant en 1960 et est admis à l'ONU le 28 septembre 1960. Il choisit de garder des liens étroits avec la France, tout en rejoignant les pays africains qui refusent de s'aligner.\nRépondez aux questions :\n1) Quelles sont les causes de la Guerre froide ?\n2) Citez deux crises de la Guerre froide (Berlin 1948-1949, Cuba 1962…).\n3) Pourquoi la Guerre froide est-elle une « guerre » sans affrontement direct ?\n4) Quel choix s'offre à un jeune État comme le Sénégal en 1960 ?",
+      "corrige_etapes": [
+        "1) L'opposition des idéologies (capitalisme et démocratie libérale contre communisme), la rivalité pour l'influence en Europe et dans le monde, la peur de l'autre bloc, la course à la puissance et à l'arme nucléaire.",
+        "2) Blocus de Berlin (1948-1949) et pont aérien ; guerre de Corée (1950-1953) ; construction du mur de Berlin (1961) ; crise des missiles de Cuba (1962).",
+        "3) Les deux superpuissances possèdent la bombe atomique et savent qu'une guerre directe serait destructrice ; elles s'affrontent donc par la propagande, la course aux armements, l'espionnage et le soutien à des guerres menées par d'autres (Corée, Viêt Nam).",
+        "4) Choisir un bloc, rester proche de l'ancienne puissance coloniale, ou se rapprocher du non-alignement pour garder son indépendance et recevoir l'aide des deux côtés. Le Sénégal de 1960 choisit une politique de coopération avec la France et de présence active dans les organisations internationales, comme l'ONU."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

@@ -217,6 +217,19 @@
         "Question 3 (Comparaison) : Contrairement à l’Indirect Rule, l’administration directe française en AOF centralise le pouvoir depuis Paris et Dakar, place des fonctionnaires européens (commandants de cercle) à la tête de chaque circonscription, destitue ou réduit les chefs traditionnels au rang de simples agents d’exécution et applique uniformément le code de l’indigénat."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Assimilation française et administration indirecte britannique : Sénégal et Gambie",
+      "enonce": "Document : le Sénégal est une colonie française, rattachée à l'AOF (Afrique-Occidentale française), dont Dakar devient la capitale en 1902. Les habitants des quatre communes (Saint-Louis, Gorée, Rufisque, Dakar) ont un statut particulier et élisent un député à Paris ; Blaise Diagne est élu en 1914, premier Africain noir député. La Gambie voisine est une colonie britannique, administrée en s'appuyant sur les chefs locaux.\nRépondez aux questions :\n1) Décrivez l'organisation de l'AOF.\n2) Définissez assimilation et administration indirecte.\n3) Quel était le statut des habitants des quatre communes et celui des autres Sénégalais ?\n4) Comparez les deux systèmes colonial français et britannique.",
+      "corrige_etapes": [
+        "1) L'AOF (créée en 1895) regroupe plusieurs colonies (Sénégal, Soudan français, Guinée, Côte d'Ivoire, Dahomey, etc.) sous l'autorité d'un gouverneur général, installé à Saint-Louis puis à Dakar à partir de 1902 ; chaque colonie a un gouverneur ou un lieutenant-gouverneur, divisée en cercles dirigés par des commandants.",
+        "2) L'assimilation vise à faire des colonisés des Français par la langue, les lois et les institutions de la métropole. L'administration indirecte gouverne par l'intermédiaire des chefs traditionnels, en conservant une partie des coutumes locales.",
+        "3) Les habitants des quatre communes sont citoyens français (originaires) et votent ; les autres, les sujets, relèvent du code de l'indigénat, doivent payer l'impôt, accomplir des corvées et ne disposent pas des mêmes droits.",
+        "4) Dans la pratique, le système français se montre centralisé et inégalitaire malgré l'idée d'assimilation, qui ne concerne qu'une minorité ; le système britannique, plus souple, s'appuie sur les chefs mais maintient aussi la domination. Dans les deux cas, la colonie sert la métropole."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

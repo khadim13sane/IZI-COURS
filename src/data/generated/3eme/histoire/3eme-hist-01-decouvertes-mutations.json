@@ -317,6 +317,19 @@
         "Rôle des banques dans l'apport des capitaux nécessaires à cette concentration industrielle internationale."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Application",
+      "titre": "Le chemin de fer Dakar–Saint-Louis, enfant de la révolution industrielle",
+      "enonce": "Document : la ligne de chemin de fer Dakar–Saint-Louis, longue d'environ 264 km, est inaugurée en 1885. Plus tard, la ligne Dakar–Niger relie Dakar au fleuve Niger et est achevée en 1923. Elle sert à transporter l'arachide, les marchandises et les militaires.\nRépondez aux questions :\n1) Quelle découverte scientifique a rendu possible le chemin de fer ?\n2) Pourquoi la France construit-elle ces lignes dans sa colonie du Sénégal ?\n3) Un train roule à 40 km/h de moyenne (vitesse supposée pour l'exercice). Combien de temps met-il pour parcourir 264 km ?\n4) Quels changements ces lignes apportent-elles à l'économie et à la vie des Sénégalais ?",
+      "corrige_etapes": [
+        "1) La machine à vapeur, perfectionnée par James Watt au XVIIIe siècle et appliquée aux locomotives au XIXe siècle (Stephenson). Elle est un symbole de la première révolution industrielle.",
+        "2) Pour évacuer rapidement les produits de la colonie vers le port de Dakar (arachide, gomme, coton), pour faire venir les produits manufacturés européens, pour déplacer les troupes et pour contrôler le territoire. La colonie sert la métropole, qui a besoin de matières premières pour ses industries.",
+        "3) Durée $= \\frac{264}{40} = 6{,}6$ heures, soit 6 h 36 min.",
+        "4) Le rail accélère le commerce de l'arachide et fait grandir des villes comme Thiès et Dakar ; il favorise les migrations de travailleurs et la circulation des idées. Mais il est conçu pour servir l'économie coloniale et non les besoins des populations : les voies partent de l'intérieur vers la côte."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

@@ -18891,6 +18891,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "Rôle des banques dans l'apport des capitaux nécessaires à cette concentration industrielle internationale."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Application",
+        "titre": "Le chemin de fer Dakar–Saint-Louis, enfant de la révolution industrielle",
+        "enonce": "Document : la ligne de chemin de fer Dakar–Saint-Louis, longue d'environ 264 km, est inaugurée en 1885. Plus tard, la ligne Dakar–Niger relie Dakar au fleuve Niger et est achevée en 1923. Elle sert à transporter l'arachide, les marchandises et les militaires.\nRépondez aux questions :\n1) Quelle découverte scientifique a rendu possible le chemin de fer ?\n2) Pourquoi la France construit-elle ces lignes dans sa colonie du Sénégal ?\n3) Un train roule à 40 km/h de moyenne (vitesse supposée pour l'exercice). Combien de temps met-il pour parcourir 264 km ?\n4) Quels changements ces lignes apportent-elles à l'économie et à la vie des Sénégalais ?",
+        "corrige_etapes": [
+          "1) La machine à vapeur, perfectionnée par James Watt au XVIIIe siècle et appliquée aux locomotives au XIXe siècle (Stephenson). Elle est un symbole de la première révolution industrielle.",
+          "2) Pour évacuer rapidement les produits de la colonie vers le port de Dakar (arachide, gomme, coton), pour faire venir les produits manufacturés européens, pour déplacer les troupes et pour contrôler le territoire. La colonie sert la métropole, qui a besoin de matières premières pour ses industries.",
+          "3) Durée $= \\frac{264}{40} = 6{,}6$ heures, soit 6 h 36 min.",
+          "4) Le rail accélère le commerce de l'arachide et fait grandir des villes comme Thiès et Dakar ; il favorise les migrations de travailleurs et la circulation des idées. Mais il est conçu pour servir l'économie coloniale et non les besoins des populations : les voies partent de l'intérieur vers la côte."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -21170,6 +21183,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "4) Mépris des peuples africains : les puissances européennes ne s’adressent qu’entre elles (« aux autres Puissances signataires ») pour valider leurs réclamations, sans jamais demander l’accord des souverains ni des populations africaines, traitant leurs terres comme vacantes (terra nullius)."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Pourquoi la Gambie est-elle enclavée dans le Sénégal ?",
+        "enonce": "Document : sur la carte, la Gambie forme une bande étroite de part et d'autre du fleuve Gambie, entièrement entourée par le Sénégal sauf du côté de l'océan. La frontière est fixée par un accord franco-britannique de 1889 à la suite de la Conférence de Berlin (1884-1885). Le Sénégal et la Gambie ont formé de 1982 à 1989 une confédération, la Sénégambie.\nRépondez aux questions :\n1) Quelle règle fixe la Conférence de Berlin pour se partager l'Afrique ?\n2) Comment s'explique la forme de la Gambie ?\n3) Quelles conséquences ce découpage a-t-il sur les populations de part et d'autre de la frontière ?\n4) Pourquoi les États africains ont-ils conservé ces frontières après les indépendances ?",
+        "corrige_etapes": [
+          "1) La règle de l'occupation effective : pour revendiquer un territoire, une puissance doit l'occuper réellement (administration, forces de police ou armée) et notifier les autres puissances. Cette règle déclenche la course à l'occupation.",
+          "2) Les Britanniques contrôlaient l'embouchure et la navigation sur le fleuve Gambie depuis longtemps, et la France contrôlait le reste de la région. L'accord de 1889 a tracé une frontière suivant le cours du fleuve, de chaque côté, sans tenir compte des peuples : la Gambie est ainsi une enclave britannique dans l'espace français.",
+          "3) Des peuples (Wolofs, Mandingues, Peuls, Diolas) se retrouvent séparés par la frontière, avec des familles, des marchés et des langues partagés. Ces frontières compliquent les échanges mais aussi, pour une partie, les rendent possibles par le commerce transfrontalier.",
+          "4) À l'indépendance, l'Organisation de l'unité africaine (1963) choisit de conserver les frontières héritées pour éviter des guerres ; la Sénégambie (1982-1989) a montré les difficultés d'une union politique, mais la coopération reste d'actualité."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -22066,6 +22092,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "Question 1 (Présentation) : Extrait adapté de l’ouvrage The Dual Mandate (1922) de Lord Frederick Lugard, haut administrateur colonial britannique au Nigeria. Le texte expose la doctrine officielle de l’Indirect Rule au moment où les puissances européennes consolident la gestion de leurs empires africains après la Première Guerre mondiale.",
           "Question 2 (Analyse du texte) : Première règle : gouverner par l’intermédiaire des chefs traditionnels en maintenant leur prestige plutôt que de multiplier les fonctionnaires européens. Deuxième règle : subordonner strictement ces chefs à l’autorité britannique, puisqu’ils ne sont pas souverains mais « délégués » placés « sous le contrôle constant du Résident ».",
           "Question 3 (Comparaison) : Contrairement à l’Indirect Rule, l’administration directe française en AOF centralise le pouvoir depuis Paris et Dakar, place des fonctionnaires européens (commandants de cercle) à la tête de chaque circonscription, destitue ou réduit les chefs traditionnels au rang de simples agents d’exécution et applique uniformément le code de l’indigénat."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Assimilation française et administration indirecte britannique : Sénégal et Gambie",
+        "enonce": "Document : le Sénégal est une colonie française, rattachée à l'AOF (Afrique-Occidentale française), dont Dakar devient la capitale en 1902. Les habitants des quatre communes (Saint-Louis, Gorée, Rufisque, Dakar) ont un statut particulier et élisent un député à Paris ; Blaise Diagne est élu en 1914, premier Africain noir député. La Gambie voisine est une colonie britannique, administrée en s'appuyant sur les chefs locaux.\nRépondez aux questions :\n1) Décrivez l'organisation de l'AOF.\n2) Définissez assimilation et administration indirecte.\n3) Quel était le statut des habitants des quatre communes et celui des autres Sénégalais ?\n4) Comparez les deux systèmes colonial français et britannique.",
+        "corrige_etapes": [
+          "1) L'AOF (créée en 1895) regroupe plusieurs colonies (Sénégal, Soudan français, Guinée, Côte d'Ivoire, Dahomey, etc.) sous l'autorité d'un gouverneur général, installé à Saint-Louis puis à Dakar à partir de 1902 ; chaque colonie a un gouverneur ou un lieutenant-gouverneur, divisée en cercles dirigés par des commandants.",
+          "2) L'assimilation vise à faire des colonisés des Français par la langue, les lois et les institutions de la métropole. L'administration indirecte gouverne par l'intermédiaire des chefs traditionnels, en conservant une partie des coutumes locales.",
+          "3) Les habitants des quatre communes sont citoyens français (originaires) et votent ; les autres, les sujets, relèvent du code de l'indigénat, doivent payer l'impôt, accomplir des corvées et ne disposent pas des mêmes droits.",
+          "4) Dans la pratique, le système français se montre centralisé et inégalitaire malgré l'idée d'assimilation, qui ne concerne qu'une minorité ; le système britannique, plus souple, s'appuie sur les chefs mais maintient aussi la domination. Dans les deux cas, la colonie sert la métropole."
         ],
         "necessite_schema": false
       }
@@ -26695,6 +26734,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "1) Présentation : discours politique prononcé le 12 mars 1947 devant le Congrès par Harry Truman, président des États-Unis, au début de la rupture entre anciens alliés (installation de régimes communistes en Europe de l'Est, guerre civile en Grèce).",
           "2) Opposition idéologique : le premier mode de vie désigne le modèle démocratique libéral et capitaliste du bloc de l'Ouest ; le second désigne le régime communiste soviétique, dénoncé comme une dictature imposée par la force.",
           "3) Politique annoncée et prolongement : Truman définit la doctrine de l'endiguement (containment), qui engage les États-Unis à soutenir financièrement et militairement les pays menacés par le communisme. Elle est complétée dès juin 1947 par le plan Marshall, vaste programme d'aide à la reconstruction de l'Europe occidentale."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "La Guerre froide vue depuis le Sénégal indépendant",
+        "enonce": "Document : après 1945, le monde est divisé en deux blocs : le bloc de l'Ouest dirigé par les États-Unis (OTAN, 1949) et le bloc de l'Est dirigé par l'URSS (pacte de Varsovie, 1955). Le Sénégal devient indépendant en 1960 et est admis à l'ONU le 28 septembre 1960. Il choisit de garder des liens étroits avec la France, tout en rejoignant les pays africains qui refusent de s'aligner.\nRépondez aux questions :\n1) Quelles sont les causes de la Guerre froide ?\n2) Citez deux crises de la Guerre froide (Berlin 1948-1949, Cuba 1962…).\n3) Pourquoi la Guerre froide est-elle une « guerre » sans affrontement direct ?\n4) Quel choix s'offre à un jeune État comme le Sénégal en 1960 ?",
+        "corrige_etapes": [
+          "1) L'opposition des idéologies (capitalisme et démocratie libérale contre communisme), la rivalité pour l'influence en Europe et dans le monde, la peur de l'autre bloc, la course à la puissance et à l'arme nucléaire.",
+          "2) Blocus de Berlin (1948-1949) et pont aérien ; guerre de Corée (1950-1953) ; construction du mur de Berlin (1961) ; crise des missiles de Cuba (1962).",
+          "3) Les deux superpuissances possèdent la bombe atomique et savent qu'une guerre directe serait destructrice ; elles s'affrontent donc par la propagande, la course aux armements, l'espionnage et le soutien à des guerres menées par d'autres (Corée, Viêt Nam).",
+          "4) Choisir un bloc, rester proche de l'ancienne puissance coloniale, ou se rapprocher du non-alignement pour garder son indépendance et recevoir l'aide des deux côtés. Le Sénégal de 1960 choisit une politique de coopération avec la France et de présence active dans les organisations internationales, comme l'ONU."
         ],
         "necessite_schema": false
       }
