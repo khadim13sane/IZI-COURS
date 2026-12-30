@@ -138,6 +138,19 @@
         "3. Explication : elle permet un passage rapide et massif des nutriments vers la circulation sanguine pour subvenir aux besoins énergétiques de l'organisme."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Application",
+      "titre": "Du plat de thiéboudiène au sang : suivre le trajet des aliments",
+      "enonce": "Awa mange un plat de riz au poisson accompagné de légumes et d'huile. Le riz contient surtout de l'amidon, le poisson des protéines, l'huile des lipides, les légumes des fibres, des vitamines et des sels minéraux.\n1) Classe ces aliments en aliments constructeurs, énergétiques et protecteurs.\n2) L'eau iodée devient bleu-noir en présence d'amidon. Que se passe-t-il si tu mâches longtemps un morceau de riz, puis que tu ajoutes de l'eau iodée ? Explique avec le rôle de la salive.\n3) En quoi consiste la digestion ? Où se fait l'absorption des nutriments ?\n4) Pourquoi l'intestin grêle est-il bien adapté à l'absorption ?",
+      "corrige_etapes": [
+        "1) Constructeurs : protéines du poisson. Énergétiques : amidon du riz et lipides de l'huile. Protecteurs : légumes (vitamines, sels minéraux) et eau.",
+        "2) La coloration bleu-noir diminue ou disparaît : l'amidon a été transformé par la salive, qui contient une enzyme (l'amylase salivaire) qui coupe l'amidon en sucres simples (maltose, puis glucose). C'est pourquoi un morceau de riz mâché longtemps devient légèrement sucré.",
+        "3) La digestion est la transformation des aliments en nutriments assez petits (glucose, acides aminés, acides gras) pour passer dans le sang. Elle se fait grâce aux enzymes du tube digestif. L'absorption se fait surtout dans l'intestin grêle, à travers sa paroi, vers le sang et la lymphe.",
+        "4) L'intestin grêle est très long (environ $6\\text{ m}$), et sa paroi est plissée et couverte de villosités : cela forme une très grande surface d'échange, riche en vaisseaux sanguins, ce qui permet d'absorber beaucoup de nutriments."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

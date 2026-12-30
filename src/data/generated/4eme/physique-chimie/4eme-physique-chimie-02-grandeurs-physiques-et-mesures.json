@@ -128,6 +128,19 @@
       ],
       "necessite_schema": true,
       "description_schema": "Schéma d'une éprouvette graduée verticale avec un ménisque de liquide positionné à 42 mL."
+    },
+    {
+      "numero": 5,
+      "type": "Application",
+      "titre": "Combien de seaux pour remplir un fût ? Volumes et unités",
+      "enonce": "Dans un quartier de Kaolack, une famille remplit un fût avec des seaux de $10\\text{ L}$ puisés à la borne-fontaine. Elle verse $12$ seaux dans le fût.\n1) Calcule le volume d'eau versé en litres.\n2) Convertis ce volume en $\\text{dm}^3$, puis en $\\text{m}^3$.\n3) Le fût a une capacité de $200\\text{ L}$. Combien de seaux faut-il au total pour le remplir ?\n4) Pour mesurer précisément $250\\text{ mL}$ d'eau au laboratoire, quel instrument choisir ? Comment lire le niveau ?",
+      "corrige_etapes": [
+        "1) $12 \\times 10 = 120\\text{ L}$.",
+        "2) $1\\text{ L} = 1\\text{ dm}^3$, donc $120\\text{ L} = 120\\text{ dm}^3$ ; $1\\text{ m}^3 = 1\\,000\\text{ dm}^3$, donc $120\\text{ dm}^3 = 0{,}12\\text{ m}^3$.",
+        "3) $\\frac{200}{10} = 20$ seaux au total, soit $8$ seaux de plus.",
+        "4) On choisit une éprouvette graduée de capacité proche de $250\\text{ mL}$. On la pose sur une table horizontale, on lit le niveau en plaçant l'œil à la hauteur du ménisque (partie basse de la surface du liquide)."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

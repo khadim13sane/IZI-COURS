@@ -154,6 +154,19 @@
       ],
       "necessite_schema": true,
       "description_schema": "Schéma d'une pyramide à base carrée et d'un piquet vertical éclairés par les rayons solaires parallèles, formant des ombres au sol."
+    },
+    {
+      "numero": 6,
+      "type": "Application",
+      "titre": "Mesurer la hauteur d'un baobab avec son ombre",
+      "enonce": "À Joal-Fadiouth, des élèves veulent mesurer la hauteur d'un baobab sans y monter. Ils plantent verticalement un bâton de $1{,}0\\text{ m}$ : son ombre mesure $0{,}8\\text{ m}$. Au même moment, l'ombre du baobab mesure $12\\text{ m}$. Valeurs choisies pour l'exercice.\n1) Pourquoi une ombre apparaît-elle derrière un objet éclairé ? Quelle propriété de la lumière est utilisée ?\n2) Le Soleil est-il une source ponctuelle ou étendue ? Que se produit-il pour l'ombre ?\n3) Calcule la hauteur du baobab par proportionnalité.\n4) Pourquoi doit-on mesurer les deux ombres au même moment ?",
+      "corrige_etapes": [
+        "1) La lumière se propage en ligne droite dans un milieu transparent et homogène (l'air). L'objet opaque arrête les rayons : la zone derrière lui qui n'est pas éclairée forme l'ombre.",
+        "2) Le Soleil est une source étendue très éloignée, dont les rayons arrivent presque parallèles ; il produit une ombre bien marquée accompagnée d'une zone de pénombre sur les bords.",
+        "3) Le rapport hauteur/ombre est le même : $\\frac{1{,}0}{0{,}8} = \\frac{h}{12}$, donc $h = \\frac{12}{0{,}8} = 15\\text{ m}$.",
+        "4) La longueur de l'ombre dépend de la hauteur du Soleil dans le ciel : elle change au cours de la journée. En mesurant au même moment, les rayons ont la même inclinaison pour le bâton et pour l'arbre."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

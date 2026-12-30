@@ -147,6 +147,19 @@
         "Étape 5 : Calculer la masse volumique de l'alcool : $\\rho_{\\text{alcool}} = \\frac{m_{\\text{alcool}}}{V} = \\frac{3,945 \\text{ kg}}{5,0 \\text{ L}} = 0,789 \\text{ kg/L}$ (ou $789 \\text{ kg/m}^3$)."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Détecter du lait coupé d'eau avec la masse volumique",
+      "enonce": "Une vendeuse de lait frais du marché de Louga est soupçonnée d'avoir ajouté de l'eau dans son lait. Un contrôleur mesure la masse d'un volume de $250\\text{ mL}$ de lait : il trouve $257{,}5\\text{ g}$. La masse volumique du lait pur est environ $1{,}03\\text{ g/cm}^3$ ; celle de l'eau est $1\\text{ g/cm}^3$. Valeurs choisies pour l'exercice.\n1) Calcule la masse volumique du lait contrôlé.\n2) Compare avec la valeur du lait pur. Le lait est-il suspect ?\n3) Quelle est la masse de $1\\text{ L}$ d'huile d'arachide de masse volumique $0{,}91\\text{ g/cm}^3$ ?\n4) Pourquoi l'huile flotte-t-elle sur l'eau ?",
+      "corrige_etapes": [
+        "1) $V = 250\\text{ mL} = 250\\text{ cm}^3$, donc $\\rho = \\frac{m}{V} = \\frac{257{,}5}{250} = 1{,}03\\text{ g/cm}^3$.",
+        "2) La valeur est égale à celle du lait pur : le lait n'est pas suspect d'être coupé d'eau (si de l'eau avait été ajoutée, la masse volumique se rapprocherait de $1\\text{ g/cm}^3$ et serait plus faible).",
+        "3) $1\\text{ L} = 1\\,000\\text{ cm}^3$, donc $m = \\rho \\times V = 0{,}91 \\times 1\\,000 = 910\\text{ g}$.",
+        "4) La masse volumique de l'huile ($0{,}91\\text{ g/cm}^3$) est inférieure à celle de l'eau ($1\\text{ g/cm}^3$) : à volume égal, l'huile est plus légère, donc elle flotte."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

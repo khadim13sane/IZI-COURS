@@ -124,6 +124,19 @@
         "3. Solutions : Développer l'utilisation des énergies renouvelables (solaire, éolienne), améliorer l'efficacité énergétique des transports et des industries, et encourager le recyclage."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Approfondissement",
+      "titre": "Forêt de Tambacounda : couper sans replanter ?",
+      "enonce": "Dans une forêt classée de la région de Tambacounda, on estime la surface boisée à $1\\,000\\text{ ha}$. Chaque année, les villageois coupent du bois pour le charbon de bois et les cultures : environ $50\\text{ ha}$ disparaissent. Le service des eaux et forêts replante $30\\text{ ha}$ par an (valeurs choisies pour l'exercice).\n1) Calcule la perte nette de forêt en un an.\n2) Calcule la surface boisée restante après $10$ ans si rien ne change.\n3) Combien d'hectares faudrait-il replanter par an pour que la forêt ne diminue plus ?\n4) Cite deux mesures qui permettent de gérer durablement cette ressource.",
+      "corrige_etapes": [
+        "1) Perte nette $= 50 - 30 = 20\\text{ ha}$ par an.",
+        "2) En $10$ ans : $20 \\times 10 = 200\\text{ ha}$ perdus ; il reste $1\\,000 - 200 = 800\\text{ ha}$.",
+        "3) Pour que la surface reste stable, il faut replanter autant que l'on coupe : $50\\text{ ha}$ par an.",
+        "4) Mesures : replanter et protéger les jeunes arbres, limiter les coupes et les feux de brousse, promouvoir des foyers améliorés et le gaz butane pour réduire la consommation de charbon, créer des forêts communautaires gérées par les villages. Une ressource est gérée durablement quand on en prélève autant qu'elle peut se renouveler."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

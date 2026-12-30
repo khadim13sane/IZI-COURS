@@ -125,6 +125,19 @@
       ],
       "necessite_schema": true,
       "description_schema": "Schéma complet d'une personne devant un miroir vertical avec les rayons lumineux issus des extrémités."
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Le pêcheur de Saint-Louis et le poisson qui n'est pas là où on le voit",
+      "enonce": "Un pêcheur de Saint-Louis, debout dans sa pirogue, lance une sagaie vers un poisson qu'il voit sous l'eau, mais il le rate : le poisson était un peu plus bas et plus loin. Par ailleurs, au laboratoire, un rayon lumineux frappe un miroir plan en faisant un angle d'incidence de $30^\\circ$.\n1) Énonce les deux lois de la réflexion. Quelle est la valeur de l'angle de réflexion pour le rayon du laboratoire ?\n2) Qu'est-ce que la réfraction de la lumière ? Dans quel cas se produit-elle ?\n3) Explique pourquoi le pêcheur rate le poisson.\n4) Que doit faire le pêcheur pour mieux viser ?",
+      "corrige_etapes": [
+        "1) Première loi : le rayon réfléchi est dans le plan d'incidence (formé par le rayon incident et la normale). Deuxième loi : l'angle de réflexion est égal à l'angle d'incidence ($r = i$). Ici $r = 30^\\circ$.",
+        "2) La réfraction est le changement de direction d'un rayon lumineux quand il passe d'un milieu transparent à un autre (par exemple de l'eau à l'air). Elle se produit à la surface de séparation des deux milieux.",
+        "3) Les rayons venant du poisson changent de direction en passant de l'eau à l'air ; l'œil du pêcheur les prolonge en ligne droite et voit une image du poisson, plus haute et plus proche de la surface que le poisson réel. Il vise cette image et rate la cible.",
+        "4) Il doit viser en dessous et un peu plus loin que l'image qu'il voit (les pêcheurs expérimentés compensent cette déviation), ou se placer pour que le rayon soit presque perpendiculaire à la surface."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

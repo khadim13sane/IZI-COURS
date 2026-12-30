@@ -138,6 +138,19 @@
       ],
       "necessite_schema": true,
       "description_schema": "Schéma simplifié de la photosynthèse montrant une plante absorbant l'eau et le dioxyde de carbone sous l'effet de la lumière solaire et rejetant du dioxygène."
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Charbon de bois, gaz butane et monoxyde de carbone dans la cuisine",
+      "enonce": "Dans une cuisine de Ziguinchor, une famille cuit le repas sur un réchaud à charbon de bois, dans une pièce fermée. On considère que le charbon de bois est du carbone pur $\\text{C}$. Données : $M(\\text{C}) = 12\\text{ g/mol}$, $M(\\text{O}_2) = 32\\text{ g/mol}$, $M(\\text{CO}_2) = 44\\text{ g/mol}$. La combustion complète du carbone s'écrit $\\text{C} + \\text{O}_2 \\rightarrow \\text{CO}_2$.\n1) Quels sont les réactifs et le produit de cette réaction ? Quelles conditions sont nécessaires à la combustion ?\n2) On brûle $6\\text{ g}$ de carbone. Quelle masse de dioxygène est consommée ? Quelle masse de dioxyde de carbone est formée ?\n3) Équilibre l'équation de la combustion du butane (gaz de cuisine) : $\\text{C}_4\\text{H}_{10} + \\text{O}_2 \\rightarrow \\text{CO}_2 + \\text{H}_2\\text{O}$.\n4) Pourquoi brûler du charbon dans une pièce fermée est-il dangereux ?",
+      "corrige_etapes": [
+        "1) Réactifs : le carbone et le dioxygène ; produit : le dioxyde de carbone. Il faut un combustible, un comburant (dioxygène de l'air) et une température suffisante pour démarrer la combustion.",
+        "2) $6\\text{ g}$ de carbone correspondent à $\\frac{6}{12} = 0{,}5\\text{ mol}$. D'après l'équation, il faut $0{,}5\\text{ mol}$ de $\\text{O}_2$, soit $0{,}5 \\times 32 = 16\\text{ g}$ ; il se forme $0{,}5\\text{ mol}$ de $\\text{CO}_2$, soit $0{,}5 \\times 44 = 22\\text{ g}$. On vérifie la conservation de la masse : $6 + 16 = 22\\text{ g}$.",
+        "3) $2\\,\\text{C}_4\\text{H}_{10} + 13\\,\\text{O}_2 \\rightarrow 8\\,\\text{CO}_2 + 10\\,\\text{H}_2\\text{O}$ (vérification : $8$ C, $20$ H, $26$ O de chaque côté).",
+        "4) Dans une pièce fermée, le dioxygène s'épuise : la combustion devient incomplète et produit du monoxyde de carbone (CO), gaz incolore, inodore et très toxique, qui empêche le sang de transporter le dioxygène. Il faut cuisiner dehors ou dans un endroit bien aéré et ne jamais dormir près d'un réchaud allumé."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

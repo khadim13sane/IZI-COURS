@@ -125,6 +125,19 @@
         "Etape 3 : Decrire la formation de la coulee de boue (lahar) devalant les pentes."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Application",
+      "titre": "Les Mamelles de Dakar et le volcan Fogo",
+      "enonce": "À Dakar, les collines des Mamelles, près du phare, sont les restes d'anciens volcans éteints, formés il y a plusieurs millions d'années. À plusieurs centaines de kilomètres de Dakar, dans l'archipel du Cap-Vert, le volcan Fogo est entré en éruption en novembre 2014 : des coulées de lave ont détruit des villages.\n1) Cite les produits émis lors d'une éruption volcanique.\n2) Quelle différence fais-tu entre un volcan éteint et un volcan actif ?\n3) Quels dangers présente une éruption pour les habitants ? Cite aussi un avantage de la présence d'un volcan.\n4) Explique pourquoi on peut étudier les Mamelles sans danger.",
+      "corrige_etapes": [
+        "1) Un volcan émet des coulées de lave, des gaz (vapeur d'eau, dioxyde de carbone, dioxyde de soufre) et des projections solides (cendres, lapilli, bombes).",
+        "2) Un volcan actif est susceptible d'entrer en éruption ; un volcan éteint n'a plus d'activité : la source de magma s'est tarie et la cheminée est bouchée.",
+        "3) Dangers : coulées de lave, cendres qui étouffent les cultures et rendent l'air irrespirable, gaz toxiques. Avantage : les sols volcaniques sont fertiles, et les roches fournissent des matériaux de construction.",
+        "4) Les Mamelles sont des volcans éteints depuis très longtemps : il n'y a plus de risque d'éruption ; il ne reste que des roches volcaniques (basalte) que l'on peut observer."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

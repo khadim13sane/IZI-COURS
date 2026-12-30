@@ -149,6 +149,19 @@
         "Étape 2 : Le changement d'état correspondant à l'ébullition est le passage de l'état liquide à l'état gazeux (vaporisation)."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Application",
+      "titre": "Les salines du lac Rose : séparer le sel de l'eau",
+      "enonce": "Au lac Retba (le « lac Rose »), près de Dakar, l'eau est très salée. Les récoltants du sel puisent le sel au fond du lac, tandis que l'eau reste dans le lac. Dans un laboratoire, un élève prépare un mélange d'eau salée et de sable.\n1) L'eau du lac est-elle un corps pur ou un mélange ? Justifie.\n2) Le mélange eau salée et sable est-il homogène ou hétérogène ?\n3) Comment séparer, dans l'ordre, le sable, puis le sel, de ce mélange ? Nomme chaque technique.\n4) Quelle technique permet d'obtenir de l'eau pure à partir d'eau salée ?",
+      "corrige_etapes": [
+        "1) C'est un mélange : l'eau contient du sel dissous (et d'autres substances). Un corps pur n'est composé que d'une seule espèce chimique.",
+        "2) Le mélange est hétérogène : on distingue à l'œil nu le sable déposé au fond de l'eau. L'eau salée seule est un mélange homogène (on ne distingue pas le sel).",
+        "3) D'abord la filtration (ou la décantation) pour retenir le sable et récupérer l'eau salée ; ensuite l'évaporation de l'eau, qui laisse le sel (technique utilisée dans les salines, grâce au soleil et au vent).",
+        "4) La distillation : on chauffe l'eau salée, la vapeur est condensée sur une paroi froide, et on récupère l'eau pure ; le sel reste dans le ballon."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

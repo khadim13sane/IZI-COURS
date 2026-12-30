@@ -137,6 +137,19 @@
         "3. Caractéristiques : Point d'application (centre de gravité G de la caisse), Droite d'action (la verticale du lieu), Sens (du haut vers le bas), Intensité ($245 \\text{ N}$)."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Application",
+      "titre": "Le sac de riz de $50\\text{ kg}$ : masse, poids et gravité",
+      "enonce": "Un commerçant de Sandaga soulève un sac de riz de masse $m = 50\\text{ kg}$. On prend $g = 10\\text{ N/kg}$ sur Terre et $g_L = 1{,}6\\text{ N/kg}$ sur la Lune.\n1) Différencie masse et poids : unité, instrument de mesure.\n2) Calcule le poids du sac sur Terre.\n3) Calcule le poids du même sac sur la Lune. Que remarques-tu ?\n4) Représente le poids du sac sur Terre par un vecteur (point d'application, direction, sens, valeur) avec l'échelle $1\\text{ cm}$ pour $250\\text{ N}$.",
+      "corrige_etapes": [
+        "1) La masse mesure la quantité de matière ; elle s'exprime en kilogramme et se mesure avec une balance. Le poids est la force d'attraction exercée par la Terre ; il s'exprime en newton et se mesure avec un dynamomètre.",
+        "2) $P = m \\times g = 50 \\times 10 = 500\\text{ N}$.",
+        "3) $P_L = 50 \\times 1{,}6 = 80\\text{ N}$. La masse est la même ($50\\text{ kg}$), mais le poids est plus faible sur la Lune, car la gravité y est plus faible.",
+        "4) Point d'application : le centre de gravité du sac ; direction : verticale ; sens : vers le bas ; valeur : $500\\text{ N}$, soit une flèche de $\\frac{500}{250} = 2\\text{ cm}$."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

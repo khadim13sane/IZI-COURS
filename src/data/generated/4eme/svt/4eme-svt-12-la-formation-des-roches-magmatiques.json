@@ -111,6 +111,19 @@
         "2- Conditions de formation : montée d'un magma depuis des zones profondes, immobilisation en profondeur dans la croûte, refroidissement lent et mise à l'air libre ultérieure par l'érosion."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Basalte des Mamelles et granite du Sénégal oriental",
+      "enonce": "Une classe de 4ème étudie deux échantillons : le basalte, roche sombre aux cristaux très petits, que l'on trouve aux Mamelles de Dakar ; le granite, roche claire aux gros cristaux visibles, que l'on trouve dans le Sénégal oriental, vers Kédougou.\n1) Définis une roche magmatique.\n2) Où le magma du basalte a-t-il refroidi ? Et celui du granite ?\n3) Explique la différence de taille des cristaux entre ces deux roches.\n4) Donne une utilisation de ces roches.",
+      "corrige_etapes": [
+        "1) Une roche magmatique est une roche formée par le refroidissement et la solidification d'un magma.",
+        "2) Le basalte est une roche volcanique : le magma est sorti en surface et a refroidi à l'air. Le granite est une roche plutonique : le magma a refroidi en profondeur, sous la surface.",
+        "3) Dans le basalte, le refroidissement est rapide, donc les cristaux n'ont pas le temps de grossir : ils sont très petits. Dans le granite, le refroidissement est très lent, ce qui permet de former de gros cristaux visibles à l'œil nu.",
+        "4) Le basalte et le granite servent de granulats pour les routes et le béton, de pierres de construction et de décoration ; le granite se polit pour faire des plans de travail."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

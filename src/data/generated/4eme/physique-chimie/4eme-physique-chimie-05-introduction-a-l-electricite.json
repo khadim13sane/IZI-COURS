@@ -146,6 +146,19 @@
       ],
       "necessite_schema": true,
       "description_schema": "Schéma en série comportant un générateur, deux lampes L1 et L2, et deux voltmètres V1 et V2 branchés respectivement aux bornes de L1 et du générateur."
+    },
+    {
+      "numero": 5,
+      "type": "Application",
+      "titre": "Lampe torche et fil électrique tombé : circuits et sécurité",
+      "enonce": "Un élève de Fatick construit une lampe torche avec une pile, une lampe, un interrupteur et des fils conducteurs. Après un orage, il voit un fil électrique tombé dans une rue inondée.\n1) Dessine le schéma normalisé du circuit de la lampe torche (pile, interrupteur, lampe).\n2) Dans quelles conditions la lampe brille-t-elle ?\n3) Classe dans le tableau suivant : cuivre, plastique, aluminium, bois sec, fer, caoutchouc. (Conducteurs : ... ; isolants : ...)\n4) Pourquoi ne faut-il jamais toucher un fil électrique tombé, surtout dans l'eau ? Que faire ?",
+      "corrige_etapes": [
+        "1) Le circuit est une boucle fermée contenant, en série, la pile (symbole : deux traits de longueurs différentes), l'interrupteur et la lampe (cercle avec une croix), reliés par des fils.",
+        "2) Elle brille quand le circuit est fermé : l'interrupteur est fermé, tous les fils sont bien connectés et la pile n'est pas usée. Si le circuit est ouvert, aucun courant ne circule.",
+        "3) Conducteurs : cuivre, aluminium, fer. Isolants : plastique, bois sec, caoutchouc.",
+        "4) Le corps humain est conducteur, et l'eau (surtout salée ou sale) l'est aussi : le courant peut passer par la personne et provoquer une électrocution mortelle. Il faut s'éloigner, empêcher les autres d'approcher et alerter la Senelec ou les sapeurs-pompiers."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

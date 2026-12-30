@@ -142,6 +142,19 @@
         "3. Conseils de prévention : Pratiquer une activité physique régulière, adopter une alimentation équilibrée pauvre en sel et en graisses, et consulter régulièrement un médecin."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Application",
+      "titre": "Le sel, le bouillon cube et l'hypertension",
+      "enonce": "Un commerçant de marché de Thiès, âgé de $52$ ans, mange très salé et ajoute plusieurs bouillons cubes dans chaque repas. Il a souvent des maux de tête. Le médecin mesure sa pression artérielle : $17{,}5\\text{ / }10{,}5$ (en cmHg). Une pression normale d'adulte est proche de $12\\text{ / }8$. Valeurs choisies pour l'exercice.\n1) Que signifient les deux nombres d'une mesure de pression artérielle ?\n2) Le commerçant est-il en situation normale ? Justifie.\n3) Quels risques cette situation fait-elle courir ?\n4) Donne quatre conseils pour la prévention de l'hypertension.",
+      "corrige_etapes": [
+        "1) Le premier nombre est la pression systolique (maximale, quand le cœur se contracte) ; le second est la pression diastolique (minimale, quand le cœur se relâche).",
+        "2) Non : $17{,}5 / 10{,}5$ est nettement supérieur à $12 / 8$. Il s'agit d'une hypertension artérielle.",
+        "3) L'hypertension fatigue le cœur et abîme les artères ; elle augmente le risque d'accident vasculaire cérébral (AVC), de crise cardiaque et d'insuffisance rénale.",
+        "4) Réduire le sel et les bouillons cubes, manger plus de fruits et de légumes, faire de l'exercice régulièrement (marche), éviter le tabac et surveiller son poids, et faire contrôler sa tension régulièrement."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

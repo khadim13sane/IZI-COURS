@@ -90865,6 +90865,19 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": true,
         "description_schema": "Schéma simplifié du cycle de l'eau montrant l'océan, les flèches d'évaporation vers les nuages, la condensation et les précipitations."
+      },
+      {
+        "numero": 5,
+        "type": "Application",
+        "titre": "Lire les pictogrammes d'un bidon d'eau de Javel",
+        "enonce": "Au laboratoire du collège, le professeur montre un bidon d'eau de Javel. L'étiquette porte deux pictogrammes : un symbole « corrosif » et un symbole « nocif pour l'environnement ». Il rappelle que l'eau de Javel ne doit jamais être mélangée à un autre produit d'entretien.\n1) Que signifie le pictogramme « corrosif » ? Quelle précaution prendre ?\n2) Pourquoi parle-t-on de risque pour l'environnement ?\n3) Cite trois règles de sécurité à respecter au laboratoire.\n4) Cite trois objets de verrerie utilisés pour mesurer ou manipuler des liquides.",
+        "corrige_etapes": [
+          "1) « Corrosif » signifie que le produit peut attaquer la peau, les yeux et certains matériaux. Il faut porter des gants et des lunettes, manipuler avec soin et rincer abondamment à l'eau en cas de contact.",
+          "2) Rejeté en grande quantité dans la nature (rivières, mer, sols), le produit peut tuer des poissons et des organismes aquatiques. Il faut donc l'utiliser en quantité nécessaire et éviter de le déverser.",
+          "3) Règles : lire les étiquettes avant d'utiliser un produit, ne jamais goûter ni sentir directement, porter une blouse et des lunettes, ne pas mélanger des produits au hasard, ne pas courir, se laver les mains en fin de séance.",
+          "4) Éprouvette graduée, bécher, erlenmeyer, pipette, entonnoir, tube à essai."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -91084,6 +91097,19 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": true,
         "description_schema": "Schéma d'une éprouvette graduée verticale avec un ménisque de liquide positionné à 42 mL."
+      },
+      {
+        "numero": 5,
+        "type": "Application",
+        "titre": "Combien de seaux pour remplir un fût ? Volumes et unités",
+        "enonce": "Dans un quartier de Kaolack, une famille remplit un fût avec des seaux de $10\\text{ L}$ puisés à la borne-fontaine. Elle verse $12$ seaux dans le fût.\n1) Calcule le volume d'eau versé en litres.\n2) Convertis ce volume en $\\text{dm}^3$, puis en $\\text{m}^3$.\n3) Le fût a une capacité de $200\\text{ L}$. Combien de seaux faut-il au total pour le remplir ?\n4) Pour mesurer précisément $250\\text{ mL}$ d'eau au laboratoire, quel instrument choisir ? Comment lire le niveau ?",
+        "corrige_etapes": [
+          "1) $12 \\times 10 = 120\\text{ L}$.",
+          "2) $1\\text{ L} = 1\\text{ dm}^3$, donc $120\\text{ L} = 120\\text{ dm}^3$ ; $1\\text{ m}^3 = 1\\,000\\text{ dm}^3$, donc $120\\text{ dm}^3 = 0{,}12\\text{ m}^3$.",
+          "3) $\\frac{200}{10} = 20$ seaux au total, soit $8$ seaux de plus.",
+          "4) On choisit une éprouvette graduée de capacité proche de $250\\text{ mL}$. On la pose sur une table horizontale, on lit le niveau en plaçant l'œil à la hauteur du ménisque (partie basse de la surface du liquide)."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -91299,6 +91325,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "Étape 3 : En déduire la masse de la bouteille vide : $m_{\\text{bouteille}} = m_{\\text{total}} - m_{\\text{eau}} = 2,7 - 2,5 = 0,2 \\text{ kg}$ (soit $200 \\text{ g}$).",
           "Étape 4 : Calculer la masse de l'alcool quand la bouteille est pleine ($5,0 \\text{ L}$) : $m_{\\text{alcool}} = m_{\\text{total, alcool}} - m_{\\text{bouteille}} = 4,145 - 0,2 = 3,945 \\text{ kg}$.",
           "Étape 5 : Calculer la masse volumique de l'alcool : $\\rho_{\\text{alcool}} = \\frac{m_{\\text{alcool}}}{V} = \\frac{3,945 \\text{ kg}}{5,0 \\text{ L}} = 0,789 \\text{ kg/L}$ (ou $789 \\text{ kg/m}^3$)."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Détecter du lait coupé d'eau avec la masse volumique",
+        "enonce": "Une vendeuse de lait frais du marché de Louga est soupçonnée d'avoir ajouté de l'eau dans son lait. Un contrôleur mesure la masse d'un volume de $250\\text{ mL}$ de lait : il trouve $257{,}5\\text{ g}$. La masse volumique du lait pur est environ $1{,}03\\text{ g/cm}^3$ ; celle de l'eau est $1\\text{ g/cm}^3$. Valeurs choisies pour l'exercice.\n1) Calcule la masse volumique du lait contrôlé.\n2) Compare avec la valeur du lait pur. Le lait est-il suspect ?\n3) Quelle est la masse de $1\\text{ L}$ d'huile d'arachide de masse volumique $0{,}91\\text{ g/cm}^3$ ?\n4) Pourquoi l'huile flotte-t-elle sur l'eau ?",
+        "corrige_etapes": [
+          "1) $V = 250\\text{ mL} = 250\\text{ cm}^3$, donc $\\rho = \\frac{m}{V} = \\frac{257{,}5}{250} = 1{,}03\\text{ g/cm}^3$.",
+          "2) La valeur est égale à celle du lait pur : le lait n'est pas suspect d'être coupé d'eau (si de l'eau avait été ajoutée, la masse volumique se rapprocherait de $1\\text{ g/cm}^3$ et serait plus faible).",
+          "3) $1\\text{ L} = 1\\,000\\text{ cm}^3$, donc $m = \\rho \\times V = 0{,}91 \\times 1\\,000 = 910\\text{ g}$.",
+          "4) La masse volumique de l'huile ($0{,}91\\text{ g/cm}^3$) est inférieure à celle de l'eau ($1\\text{ g/cm}^3$) : à volume égal, l'huile est plus légère, donc elle flotte."
         ],
         "necessite_schema": false
       }
@@ -91545,6 +91584,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "1. Le poids d'un corps est la force d'attraction exercée par la Terre sur ce corps.",
           "2. Calcul du poids : $P = m \\times g = 25 \\times 9,8 = 245 \\text{ N}$.",
           "3. Caractéristiques : Point d'application (centre de gravité G de la caisse), Droite d'action (la verticale du lieu), Sens (du haut vers le bas), Intensité ($245 \\text{ N}$)."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Application",
+        "titre": "Le sac de riz de $50\\text{ kg}$ : masse, poids et gravité",
+        "enonce": "Un commerçant de Sandaga soulève un sac de riz de masse $m = 50\\text{ kg}$. On prend $g = 10\\text{ N/kg}$ sur Terre et $g_L = 1{,}6\\text{ N/kg}$ sur la Lune.\n1) Différencie masse et poids : unité, instrument de mesure.\n2) Calcule le poids du sac sur Terre.\n3) Calcule le poids du même sac sur la Lune. Que remarques-tu ?\n4) Représente le poids du sac sur Terre par un vecteur (point d'application, direction, sens, valeur) avec l'échelle $1\\text{ cm}$ pour $250\\text{ N}$.",
+        "corrige_etapes": [
+          "1) La masse mesure la quantité de matière ; elle s'exprime en kilogramme et se mesure avec une balance. Le poids est la force d'attraction exercée par la Terre ; il s'exprime en newton et se mesure avec un dynamomètre.",
+          "2) $P = m \\times g = 50 \\times 10 = 500\\text{ N}$.",
+          "3) $P_L = 50 \\times 1{,}6 = 80\\text{ N}$. La masse est la même ($50\\text{ kg}$), mais le poids est plus faible sur la Lune, car la gravité y est plus faible.",
+          "4) Point d'application : le centre de gravité du sac ; direction : verticale ; sens : vers le bas ; valeur : $500\\text{ N}$, soit une flèche de $\\frac{500}{250} = 2\\text{ cm}$."
         ],
         "necessite_schema": false
       }
@@ -91794,6 +91846,19 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": true,
         "description_schema": "Schéma en série comportant un générateur, deux lampes L1 et L2, et deux voltmètres V1 et V2 branchés respectivement aux bornes de L1 et du générateur."
+      },
+      {
+        "numero": 5,
+        "type": "Application",
+        "titre": "Lampe torche et fil électrique tombé : circuits et sécurité",
+        "enonce": "Un élève de Fatick construit une lampe torche avec une pile, une lampe, un interrupteur et des fils conducteurs. Après un orage, il voit un fil électrique tombé dans une rue inondée.\n1) Dessine le schéma normalisé du circuit de la lampe torche (pile, interrupteur, lampe).\n2) Dans quelles conditions la lampe brille-t-elle ?\n3) Classe dans le tableau suivant : cuivre, plastique, aluminium, bois sec, fer, caoutchouc. (Conducteurs : ... ; isolants : ...)\n4) Pourquoi ne faut-il jamais toucher un fil électrique tombé, surtout dans l'eau ? Que faire ?",
+        "corrige_etapes": [
+          "1) Le circuit est une boucle fermée contenant, en série, la pile (symbole : deux traits de longueurs différentes), l'interrupteur et la lampe (cercle avec une croix), reliés par des fils.",
+          "2) Elle brille quand le circuit est fermé : l'interrupteur est fermé, tous les fils sont bien connectés et la pile n'est pas usée. Si le circuit est ouvert, aucun courant ne circule.",
+          "3) Conducteurs : cuivre, aluminium, fer. Isolants : plastique, bois sec, caoutchouc.",
+          "4) Le corps humain est conducteur, et l'eau (surtout salée ou sale) l'est aussi : le courant peut passer par la personne et provoquer une électrocution mortelle. Il faut s'éloigner, empêcher les autres d'approcher et alerter la Senelec ou les sapeurs-pompiers."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -92066,6 +92131,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "Étape 3 : Identifier l'élément qui capte la lumière pour permettre la vision. C'est la rétine de l'œil de Fatou (récepteur biologique naturel)."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Application",
+        "titre": "Le kit solaire d'un village du Sine-Saloum",
+        "enonce": "Dans un village du Sine-Saloum sans électricité, une famille installe un kit solaire : un panneau, une batterie et une lampe. Le soir, les enfants font leurs devoirs à la lumière de la lampe. La Lune brille dans le ciel.\n1) Distingue source primaire et source secondaire de lumière. Classe : le Soleil, la lampe du kit, la Lune, la flamme d'une bougie, une page de cahier.\n2) Le panneau solaire est-il une source ou un récepteur de lumière ? Que reçoit-il et que produit-il ?\n3) Cite deux récepteurs de lumière naturels ou artificiels.\n4) Compare l'éclairage du kit solaire avec celui d'une lampe à pétrole.",
+        "corrige_etapes": [
+          "1) Une source primaire produit sa propre lumière : le Soleil, la lampe du kit, la flamme de la bougie. Une source secondaire renvoie la lumière reçue : la Lune, la page du cahier (on parle aussi d'objets diffusants).",
+          "2) Le panneau solaire est un récepteur : il reçoit la lumière du Soleil et la transforme en électricité (énergie électrique).",
+          "3) Récepteurs : l'œil (naturel), la cellule photoélectrique, l'appareil photo, le panneau solaire.",
+          "4) Le kit solaire donne un éclairage plus puissant, propre et sûr (pas de fumée, pas de risque d'incendie), mais il demande un investissement initial. La lampe à pétrole coûte moins cher à l'achat, mais fume, présente un risque d'incendie et coûte du carburant."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -92327,6 +92405,19 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": true,
         "description_schema": "Schéma d'une pyramide à base carrée et d'un piquet vertical éclairés par les rayons solaires parallèles, formant des ombres au sol."
+      },
+      {
+        "numero": 6,
+        "type": "Application",
+        "titre": "Mesurer la hauteur d'un baobab avec son ombre",
+        "enonce": "À Joal-Fadiouth, des élèves veulent mesurer la hauteur d'un baobab sans y monter. Ils plantent verticalement un bâton de $1{,}0\\text{ m}$ : son ombre mesure $0{,}8\\text{ m}$. Au même moment, l'ombre du baobab mesure $12\\text{ m}$. Valeurs choisies pour l'exercice.\n1) Pourquoi une ombre apparaît-elle derrière un objet éclairé ? Quelle propriété de la lumière est utilisée ?\n2) Le Soleil est-il une source ponctuelle ou étendue ? Que se produit-il pour l'ombre ?\n3) Calcule la hauteur du baobab par proportionnalité.\n4) Pourquoi doit-on mesurer les deux ombres au même moment ?",
+        "corrige_etapes": [
+          "1) La lumière se propage en ligne droite dans un milieu transparent et homogène (l'air). L'objet opaque arrête les rayons : la zone derrière lui qui n'est pas éclairée forme l'ombre.",
+          "2) Le Soleil est une source étendue très éloignée, dont les rayons arrivent presque parallèles ; il produit une ombre bien marquée accompagnée d'une zone de pénombre sur les bords.",
+          "3) Le rapport hauteur/ombre est le même : $\\frac{1{,}0}{0{,}8} = \\frac{h}{12}$, donc $h = \\frac{12}{0{,}8} = 15\\text{ m}$.",
+          "4) La longueur de l'ombre dépend de la hauteur du Soleil dans le ciel : elle change au cours de la journée. En mesurant au même moment, les rayons ont la même inclinaison pour le bâton et pour l'arbre."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -92569,6 +92660,19 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": true,
         "description_schema": "Schéma complet d'une personne devant un miroir vertical avec les rayons lumineux issus des extrémités."
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Le pêcheur de Saint-Louis et le poisson qui n'est pas là où on le voit",
+        "enonce": "Un pêcheur de Saint-Louis, debout dans sa pirogue, lance une sagaie vers un poisson qu'il voit sous l'eau, mais il le rate : le poisson était un peu plus bas et plus loin. Par ailleurs, au laboratoire, un rayon lumineux frappe un miroir plan en faisant un angle d'incidence de $30^\\circ$.\n1) Énonce les deux lois de la réflexion. Quelle est la valeur de l'angle de réflexion pour le rayon du laboratoire ?\n2) Qu'est-ce que la réfraction de la lumière ? Dans quel cas se produit-elle ?\n3) Explique pourquoi le pêcheur rate le poisson.\n4) Que doit faire le pêcheur pour mieux viser ?",
+        "corrige_etapes": [
+          "1) Première loi : le rayon réfléchi est dans le plan d'incidence (formé par le rayon incident et la normale). Deuxième loi : l'angle de réflexion est égal à l'angle d'incidence ($r = i$). Ici $r = 30^\\circ$.",
+          "2) La réfraction est le changement de direction d'un rayon lumineux quand il passe d'un milieu transparent à un autre (par exemple de l'eau à l'air). Elle se produit à la surface de séparation des deux milieux.",
+          "3) Les rayons venant du poisson changent de direction en passant de l'eau à l'air ; l'œil du pêcheur les prolonge en ligne droite et voit une image du poisson, plus haute et plus proche de la surface que le poisson réel. Il vise cette image et rate la cible.",
+          "4) Il doit viser en dessous et un peu plus loin que l'image qu'il voit (les pêcheurs expérimentés compensent cette déviation), ou se placer pour que le rayon soit presque perpendiculaire à la surface."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -92801,6 +92905,19 @@ export const GENERATED_CHAPTERS_RAW = [
         "corrige_etapes": [
           "Étape 1 : L'eau pure bout à une température constante rigoureusement égale à $100^{\\circ}\\text{C}$ sous la pression normale. Puisque la température observée est de $102^{\\circ}\\text{C}$, il s'agit d'un mélange (eau minéralisée ou impure).",
           "Étape 2 : Le changement d'état correspondant à l'ébullition est le passage de l'état liquide à l'état gazeux (vaporisation)."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Application",
+        "titre": "Les salines du lac Rose : séparer le sel de l'eau",
+        "enonce": "Au lac Retba (le « lac Rose »), près de Dakar, l'eau est très salée. Les récoltants du sel puisent le sel au fond du lac, tandis que l'eau reste dans le lac. Dans un laboratoire, un élève prépare un mélange d'eau salée et de sable.\n1) L'eau du lac est-elle un corps pur ou un mélange ? Justifie.\n2) Le mélange eau salée et sable est-il homogène ou hétérogène ?\n3) Comment séparer, dans l'ordre, le sable, puis le sel, de ce mélange ? Nomme chaque technique.\n4) Quelle technique permet d'obtenir de l'eau pure à partir d'eau salée ?",
+        "corrige_etapes": [
+          "1) C'est un mélange : l'eau contient du sel dissous (et d'autres substances). Un corps pur n'est composé que d'une seule espèce chimique.",
+          "2) Le mélange est hétérogène : on distingue à l'œil nu le sable déposé au fond de l'eau. L'eau salée seule est un mélange homogène (on ne distingue pas le sel).",
+          "3) D'abord la filtration (ou la décantation) pour retenir le sable et récupérer l'eau salée ; ensuite l'évaporation de l'eau, qui laisse le sel (technique utilisée dans les salines, grâce au soleil et au vent).",
+          "4) La distillation : on chauffe l'eau salée, la vapeur est condensée sur une paroi froide, et on récupère l'eau pure ; le sel reste dans le ballon."
         ],
         "necessite_schema": false
       }
@@ -93046,6 +93163,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "1. Poser le rapport des masses : $R = \\frac{1{,}05 \\times 10^{-25}}{2{,}64 \\times 10^{-29}}$.",
           "2. Effectuer le calcul : $R \\approx 3977$ (soit près de $4000$).",
           "3. Conclure : Le noyau est près de $4000$ fois plus lourd que l'ensemble des électrons, ce qui justifie que la masse de l'atome est quasi-exclusivement concentrée dans son noyau."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Application",
+        "titre": "Le sucre de Richard-Toll : atomes et molécules",
+        "enonce": "Le sucre de table, produit notamment à Richard-Toll à partir de la canne à sucre, est du saccharose, de formule $\\text{C}_{12}\\text{H}_{22}\\text{O}_{11}$. Le sel de cuisine est du chlorure de sodium, $\\text{NaCl}$. L'eau a pour formule $\\text{H}_2\\text{O}$.\n1) Cite les éléments chimiques qui composent le saccharose et indique le nombre d'atomes de chaque élément dans une molécule.\n2) Combien d'atomes contient une molécule de saccharose en tout ? une molécule d'eau ?\n3) Rappelle la structure d'un atome. Où se trouvent les électrons ?\n4) Quelle différence fais-tu entre un atome, une molécule et un corps pur ?",
+        "corrige_etapes": [
+          "1) Carbone (C) : $12$ atomes ; hydrogène (H) : $22$ atomes ; oxygène (O) : $11$ atomes.",
+          "2) Saccharose : $12 + 22 + 11 = 45$ atomes ; eau : $2 + 1 = 3$ atomes.",
+          "3) Un atome est formé d'un noyau (qui contient les protons, chargés positivement, et les neutrons, neutres) et d'électrons chargés négativement qui tournent autour du noyau, en nuage. L'atome est électriquement neutre.",
+          "4) Un atome est la plus petite particule d'un élément chimique ; une molécule est un assemblage d'atomes liés ; un corps pur est une substance constituée d'une seule sorte de molécules ou d'entités (le sucre est un corps pur formé de molécules de saccharose)."
         ],
         "necessite_schema": false
       }
@@ -93322,6 +93452,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "Étape 3 : Conclure : La densité étant supérieure à 1, ce gaz est plus lourd que l'air. Il s'accumule dans les zones basses (puits, caves, fosses), ce qui présente un risque d'asphyxie."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Application",
+        "titre": "Combien de moles dans le sel du lac Rose et dans un morceau de sucre ?",
+        "enonce": "Données : $M(\\text{Na}) = 23\\text{ g/mol}$, $M(\\text{Cl}) = 35{,}5\\text{ g/mol}$, $M(\\text{C}) = 12\\text{ g/mol}$, $M(\\text{H}) = 1\\text{ g/mol}$, $M(\\text{O}) = 16\\text{ g/mol}$. Volume molaire des gaz dans les conditions de l'exercice : $V_m = 24\\text{ L/mol}$.\nUne saunière du lac Rose récolte un échantillon de $117\\text{ g}$ de sel ($\\text{NaCl}$). Un morceau de sucre ($\\text{C}_{12}\\text{H}_{22}\\text{O}_{11}$) a une masse de $5\\text{ g}$.\n1) Calcule la masse molaire du chlorure de sodium, puis la quantité de matière dans $117\\text{ g}$ de sel.\n2) Calcule la masse molaire du saccharose, puis la quantité de matière contenue dans le morceau de sucre (arrondis à $10^{-3}$).\n3) Quel volume occupent $0{,}5\\text{ mol}$ de dioxyde de carbone ?",
+        "corrige_etapes": [
+          "1) $M(\\text{NaCl}) = 23 + 35{,}5 = 58{,}5\\text{ g/mol}$ ; $n = \\frac{m}{M} = \\frac{117}{58{,}5} = 2{,}0\\text{ mol}$.",
+          "2) $M(\\text{C}_{12}\\text{H}_{22}\\text{O}_{11}) = 12 \\times 12 + 22 \\times 1 + 11 \\times 16 = 144 + 22 + 176 = 342\\text{ g/mol}$ ; $n = \\frac{5}{342} \\approx 0{,}015\\text{ mol}$.",
+          "3) $V = n \\times V_m = 0{,}5 \\times 24 = 12\\text{ L}$."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -93573,6 +93715,19 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": true,
         "description_schema": "Schéma simplifié de la photosynthèse montrant une plante absorbant l'eau et le dioxyde de carbone sous l'effet de la lumière solaire et rejetant du dioxygène."
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Charbon de bois, gaz butane et monoxyde de carbone dans la cuisine",
+        "enonce": "Dans une cuisine de Ziguinchor, une famille cuit le repas sur un réchaud à charbon de bois, dans une pièce fermée. On considère que le charbon de bois est du carbone pur $\\text{C}$. Données : $M(\\text{C}) = 12\\text{ g/mol}$, $M(\\text{O}_2) = 32\\text{ g/mol}$, $M(\\text{CO}_2) = 44\\text{ g/mol}$. La combustion complète du carbone s'écrit $\\text{C} + \\text{O}_2 \\rightarrow \\text{CO}_2$.\n1) Quels sont les réactifs et le produit de cette réaction ? Quelles conditions sont nécessaires à la combustion ?\n2) On brûle $6\\text{ g}$ de carbone. Quelle masse de dioxygène est consommée ? Quelle masse de dioxyde de carbone est formée ?\n3) Équilibre l'équation de la combustion du butane (gaz de cuisine) : $\\text{C}_4\\text{H}_{10} + \\text{O}_2 \\rightarrow \\text{CO}_2 + \\text{H}_2\\text{O}$.\n4) Pourquoi brûler du charbon dans une pièce fermée est-il dangereux ?",
+        "corrige_etapes": [
+          "1) Réactifs : le carbone et le dioxygène ; produit : le dioxyde de carbone. Il faut un combustible, un comburant (dioxygène de l'air) et une température suffisante pour démarrer la combustion.",
+          "2) $6\\text{ g}$ de carbone correspondent à $\\frac{6}{12} = 0{,}5\\text{ mol}$. D'après l'équation, il faut $0{,}5\\text{ mol}$ de $\\text{O}_2$, soit $0{,}5 \\times 32 = 16\\text{ g}$ ; il se forme $0{,}5\\text{ mol}$ de $\\text{CO}_2$, soit $0{,}5 \\times 44 = 22\\text{ g}$. On vérifie la conservation de la masse : $6 + 16 = 22\\text{ g}$.",
+          "3) $2\\,\\text{C}_4\\text{H}_{10} + 13\\,\\text{O}_2 \\rightarrow 8\\,\\text{CO}_2 + 10\\,\\text{H}_2\\text{O}$ (vérification : $8$ C, $20$ H, $26$ O de chaque côté).",
+          "4) Dans une pièce fermée, le dioxygène s'épuise : la combustion devient incomplète et produit du monoxyde de carbone (CO), gaz incolore, inodore et très toxique, qui empêche le sang de transporter le dioxygène. Il faut cuisiner dehors ou dans un endroit bien aéré et ne jamais dormir près d'un réchaud allumé."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -93807,6 +93962,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "1. Analyse comparative : Les réserves mondiales de pétrole s'élèvent à $475{,}9 \\times 10^9$ tonnes pour une consommation annuelle de $273{,}8 \\times 10^9$ tonnes, ce qui laisse un stock net très restreint en proportion.",
           "2. Conclusion : Le stock de pétrole est menacé d'épuisement à brève échéance si le rythme de consommation se maintient ou s'accélère.",
           "3. Solutions : Développer l'utilisation des énergies renouvelables (solaire, éolienne), améliorer l'efficacité énergétique des transports et des industries, et encourager le recyclage."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Approfondissement",
+        "titre": "Forêt de Tambacounda : couper sans replanter ?",
+        "enonce": "Dans une forêt classée de la région de Tambacounda, on estime la surface boisée à $1\\,000\\text{ ha}$. Chaque année, les villageois coupent du bois pour le charbon de bois et les cultures : environ $50\\text{ ha}$ disparaissent. Le service des eaux et forêts replante $30\\text{ ha}$ par an (valeurs choisies pour l'exercice).\n1) Calcule la perte nette de forêt en un an.\n2) Calcule la surface boisée restante après $10$ ans si rien ne change.\n3) Combien d'hectares faudrait-il replanter par an pour que la forêt ne diminue plus ?\n4) Cite deux mesures qui permettent de gérer durablement cette ressource.",
+        "corrige_etapes": [
+          "1) Perte nette $= 50 - 30 = 20\\text{ ha}$ par an.",
+          "2) En $10$ ans : $20 \\times 10 = 200\\text{ ha}$ perdus ; il reste $1\\,000 - 200 = 800\\text{ ha}$.",
+          "3) Pour que la surface reste stable, il faut replanter autant que l'on coupe : $50\\text{ ha}$ par an.",
+          "4) Mesures : replanter et protéger les jeunes arbres, limiter les coupes et les feux de brousse, promouvoir des foyers améliorés et le gaz butane pour réduire la consommation de charbon, créer des forêts communautaires gérées par les villages. Une ressource est gérée durablement quand on en prélève autant qu'elle peut se renouveler."
         ],
         "necessite_schema": false
       }
@@ -94054,6 +94222,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "3. Explication : elle permet un passage rapide et massif des nutriments vers la circulation sanguine pour subvenir aux besoins énergétiques de l'organisme."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Application",
+        "titre": "Du plat de thiéboudiène au sang : suivre le trajet des aliments",
+        "enonce": "Awa mange un plat de riz au poisson accompagné de légumes et d'huile. Le riz contient surtout de l'amidon, le poisson des protéines, l'huile des lipides, les légumes des fibres, des vitamines et des sels minéraux.\n1) Classe ces aliments en aliments constructeurs, énergétiques et protecteurs.\n2) L'eau iodée devient bleu-noir en présence d'amidon. Que se passe-t-il si tu mâches longtemps un morceau de riz, puis que tu ajoutes de l'eau iodée ? Explique avec le rôle de la salive.\n3) En quoi consiste la digestion ? Où se fait l'absorption des nutriments ?\n4) Pourquoi l'intestin grêle est-il bien adapté à l'absorption ?",
+        "corrige_etapes": [
+          "1) Constructeurs : protéines du poisson. Énergétiques : amidon du riz et lipides de l'huile. Protecteurs : légumes (vitamines, sels minéraux) et eau.",
+          "2) La coloration bleu-noir diminue ou disparaît : l'amidon a été transformé par la salive, qui contient une enzyme (l'amylase salivaire) qui coupe l'amidon en sucres simples (maltose, puis glucose). C'est pourquoi un morceau de riz mâché longtemps devient légèrement sucré.",
+          "3) La digestion est la transformation des aliments en nutriments assez petits (glucose, acides aminés, acides gras) pour passer dans le sang. Elle se fait grâce aux enzymes du tube digestif. L'absorption se fait surtout dans l'intestin grêle, à travers sa paroi, vers le sang et la lymphe.",
+          "4) L'intestin grêle est très long (environ $6\\text{ m}$), et sa paroi est plissée et couverte de villosités : cela forme une très grande surface d'échange, riche en vaisseaux sanguins, ce qui permet d'absorber beaucoup de nutriments."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -94285,6 +94466,19 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": true,
         "description_schema": "Illustration d'un frottis sanguin pathologique montrant des hématies normales en disques biconcaves aux côtés d'hématies falciformes allongées en forme de croissant."
+      },
+      {
+        "numero": 5,
+        "type": "Application",
+        "titre": "L'analyse de sang d'un enfant de Kolda : anémie",
+        "enonce": "Un enfant de $8$ ans, fatigué et très pâle, consulte au poste de santé de Kolda. L'analyse de son sang donne $3{,}2$ millions de globules rouges par $\\text{mm}^3$ (valeur normale chez l'enfant : entre $4$ et $5$ millions par $\\text{mm}^3$) et un nombre de globules blancs normal. Valeurs choisies pour l'exercice.\n1) Cite les trois types de cellules du sang et leur rôle.\n2) Compare le résultat de l'enfant à la valeur normale. Quel est le nom de cette maladie ?\n3) Explique pourquoi l'enfant est fatigué.\n4) Propose deux conseils alimentaires et un conseil de prévention.",
+        "corrige_etapes": [
+          "1) Les globules rouges (hématies) transportent le dioxygène grâce à l'hémoglobine ; les globules blancs (leucocytes) défendent l'organisme contre les microbes ; les plaquettes interviennent dans la coagulation du sang.",
+          "2) $3{,}2$ millions est inférieur à la valeur minimale normale ($4$ millions) : le nombre de globules rouges est trop faible. La maladie s'appelle l'anémie.",
+          "3) Avec moins de globules rouges, le sang transporte moins de dioxygène vers les muscles et les organes ; ils produisent moins d'énergie, d'où la fatigue et la pâleur.",
+          "4) Aliments riches en fer : viande, poisson, foie, niébé, feuilles vertes. Prévention : dormir sous moustiquaire imprégnée pour éviter le paludisme (qui détruit des globules rouges) et prendre les traitements recommandés au poste de santé, notamment contre les vers intestinaux."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -94520,6 +94714,19 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": true,
         "description_schema": "Schéma annoté d'un muscle en activité relié par un vaisseau rouge (entrant) et un vaisseau bleu (sortant), avec indication des flux de gaz et de glucose."
+      },
+      {
+        "numero": 5,
+        "type": "Application",
+        "titre": "Le footballeur du tournoi navétane : le cœur à l'effort",
+        "enonce": "Pendant un match du tournoi navétane de son quartier, Moussa joue en attaque. Au repos, son cœur bat $70$ fois par minute et éjecte $70\\text{ mL}$ de sang à chaque battement. Pendant l'effort, il bat $150$ fois par minute et éjecte $100\\text{ mL}$ par battement (valeurs choisies pour l'exercice).\n1) Calcule le débit cardiaque de Moussa au repos, en $\\text{L/min}$.\n2) Calcule son débit cardiaque à l'effort.\n3) Combien de fois le débit a-t-il augmenté ?\n4) Explique pourquoi le cœur doit battre plus vite pendant l'effort.",
+        "corrige_etapes": [
+          "1) Débit $= 70 \\times 70 = 4\\,900\\text{ mL/min} = 4{,}9\\text{ L/min}$.",
+          "2) Débit $= 150 \\times 100 = 15\\,000\\text{ mL/min} = 15\\text{ L/min}$.",
+          "3) $\\frac{15}{4{,}9} \\approx 3{,}1$ : le débit est multiplié par environ $3$.",
+          "4) Les muscles qui travaillent consomment beaucoup plus de dioxygène et de glucose et produisent plus de déchets (dioxyde de carbone) : le sang doit les apporter et les évacuer plus vite. C'est pourquoi le cœur accélère, et que la respiration s'accélère aussi."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -94746,6 +94953,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "1. Identification de la maladie : Fatou souffre d'hypertension artérielle car sa tension mesurée (15/10) dépasse la valeur limite normale (14,5/9).",
           "2. Causes possibles : L'obésité (poids élevé par rapport à la taille), le manque d'activité physique (sédentarité) et potentiellement une alimentation trop riche en sel.",
           "3. Conseils de prévention : Pratiquer une activité physique régulière, adopter une alimentation équilibrée pauvre en sel et en graisses, et consulter régulièrement un médecin."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Application",
+        "titre": "Le sel, le bouillon cube et l'hypertension",
+        "enonce": "Un commerçant de marché de Thiès, âgé de $52$ ans, mange très salé et ajoute plusieurs bouillons cubes dans chaque repas. Il a souvent des maux de tête. Le médecin mesure sa pression artérielle : $17{,}5\\text{ / }10{,}5$ (en cmHg). Une pression normale d'adulte est proche de $12\\text{ / }8$. Valeurs choisies pour l'exercice.\n1) Que signifient les deux nombres d'une mesure de pression artérielle ?\n2) Le commerçant est-il en situation normale ? Justifie.\n3) Quels risques cette situation fait-elle courir ?\n4) Donne quatre conseils pour la prévention de l'hypertension.",
+        "corrige_etapes": [
+          "1) Le premier nombre est la pression systolique (maximale, quand le cœur se contracte) ; le second est la pression diastolique (minimale, quand le cœur se relâche).",
+          "2) Non : $17{,}5 / 10{,}5$ est nettement supérieur à $12 / 8$. Il s'agit d'une hypertension artérielle.",
+          "3) L'hypertension fatigue le cœur et abîme les artères ; elle augmente le risque d'accident vasculaire cérébral (AVC), de crise cardiaque et d'insuffisance rénale.",
+          "4) Réduire le sel et les bouillons cubes, manger plus de fruits et de légumes, faire de l'exercice régulièrement (marche), éviter le tabac et surveiller son poids, et faire contrôler sa tension régulièrement."
         ],
         "necessite_schema": false
       }
@@ -94975,6 +95195,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "3. Conclusion : Le testicule agit par l'intermédiaire du sang en sécrétant des substances chimiques (hormones) responsables des caractères sexuels secondaires."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 4,
+        "type": "Application",
+        "titre": "Une séance d'éducation à la vie familiale en classe de 4ème",
+        "enonce": "Lors d'une séance d'éducation à la vie familiale dans un collège de Mbour, l'enseignant explique que la puberté est la période où le corps se transforme et devient capable de se reproduire. Des élèves posent des questions : « Pourquoi ne grandit-on pas tous au même âge ? », « Pourquoi la voix des garçons change-t-elle ? ».\n1) Définis la puberté et cite deux signes chez la fille et deux signes chez le garçon.\n2) Quel rôle jouent les hormones sexuelles ?\n3) Réponds aux deux questions des élèves.\n4) Où sont produits les gamètes chez le garçon et chez la fille ?",
+        "corrige_etapes": [
+          "1) La puberté est la période de transformation du corps qui permet la reproduction. Fille : apparition des seins, premières règles, élargissement du bassin. Garçon : mue de la voix, apparition de la barbe, développement des testicules et du pénis ; chez les deux : poils, poussée de croissance.",
+          "2) Les hormones sexuelles (testostérone chez le garçon ; œstrogènes et progestérone chez la fille), produites par les testicules et les ovaires, provoquent ces changements et permettent la production des gamètes.",
+          "3) Chaque personne a son propre rythme : l'âge de la puberté varie selon l'hérédité, l'alimentation, la santé. Chez le garçon, le larynx grandit et les cordes vocales s'allongent, ce qui rend la voix plus grave.",
+          "4) Les spermatozoïdes sont produits dans les testicules ; les ovules sont produits par les ovaires, à partir de la puberté."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -95186,6 +95419,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "Analyse comparative : Le taux de mortalité infantile est divisé par quatre entre l'absence de suivi (24 pour mille) et le dispositif complet (6 pour mille).",
           "Interprétation : Les visites prénatales et les villages maternité permettent de dépister précocement les anomalies, d'anticiper les risques d'accouchement difficile et d'assurer une prise en charge médicale adéquate.",
           "Conclusion : Le suivi médical de la grossesse est un facteur déterminant pour la préservation de la santé de la mère et de l'enfant."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Application",
+        "titre": "Suivre une grossesse au poste de santé : la date prévue de l'accouchement",
+        "enonce": "Mariama, qui habite à Kaffrine, apprend qu'elle est enceinte. Ses dernières règles ont débuté le $10$ mars. Au poste de santé, la sage-femme lui explique que la grossesse dure environ $280$ jours (soit $40$ semaines) à partir du premier jour des dernières règles et qu'elle devra faire plusieurs consultations prénatales.\n1) Définis la fécondation. Où a-t-elle lieu ?\n2) Estime la date prévue de l'accouchement de Mariama. (Aide : $280$ jours après le $10$ mars, c'est mi-décembre.)\n3) Pourquoi les consultations prénatales sont-elles importantes ?\n4) Quels aliments et quelles précautions la femme enceinte doit-elle privilégier ?",
+        "corrige_etapes": [
+          "1) La fécondation est la rencontre et la fusion d'un spermatozoïde et d'un ovule pour former un œuf (cellule œuf). Elle a lieu dans le tiers supérieur de la trompe de Fallope (oviducte).",
+          "2) $280$ jours après le $10$ mars, on arrive vers le $15$ décembre : la date prévue de l'accouchement est autour du 15 décembre (en règle générale, à quelques jours près).",
+          "3) Elles permettent de surveiller la santé de la mère et du bébé (poids, tension, échographie), de dépister des problèmes (anémie, paludisme, infections) et de vacciner contre le tétanos, afin de réduire les risques à l'accouchement.",
+          "4) Alimentation variée et riche en fer et en protéines (poisson, viande, niébé, légumes verts), moustiquaire imprégnée, éviter l'alcool, le tabac et les médicaments sans avis médical, et accoucher dans une structure de santé avec une sage-femme."
         ],
         "necessite_schema": false
       }
@@ -95419,6 +95665,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "1. Recommandation des méthodes médicales (stérilet ou pilule) car elles offrent un taux de fiabilité très élevé et sont adaptées aux besoins de planification familiale.",
           "2. Évaluation de la méthode de la voisine : elle présente un risque important d'échec en raison des variations possibles du cycle menstruel.",
           "3. Conclusion : Orienter Fama vers le choix médical encadré par un professionnel de la santé."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Application",
+        "titre": "Choisir une méthode : planification familiale et prévention",
+        "enonce": "Lors d'un forum de santé à l'école, une sage-femme du centre de santé de Pikine présente plusieurs moyens d'éviter une grossesse : l'abstinence, le préservatif, la pilule, l'implant, le calendrier des cycles. Elle précise que les grossesses précoces mettent en danger la santé des jeunes filles et interrompent souvent leur scolarité.\n1) Pourquoi une grossesse est-elle risquée pour une adolescente ?\n2) Classe les moyens cités en méthodes naturelles et méthodes artificielles.\n3) Quelle méthode protège aussi contre les infections sexuellement transmissibles (IST) et le VIH ?\n4) Quel conseil donnerais-tu à une camarade qui se pose des questions ?",
+        "corrige_etapes": [
+          "1) Le corps d'une adolescente n'a pas fini sa croissance : risques de complications à l'accouchement, d'anémie et de naissance prématurée ; la grossesse précoce menace aussi la scolarité et l'avenir.",
+          "2) Méthodes naturelles : abstinence, méthode du calendrier. Méthodes artificielles : préservatif, pilule, implant.",
+          "3) Seul le préservatif protège aussi contre les IST et le VIH, en plus d'éviter la grossesse. Les autres méthodes ne protègent pas contre les IST.",
+          "4) Lui conseiller de parler à un adulte de confiance (parent, enseignant, sage-femme), d'aller se renseigner au centre de santé, de ne pas céder à la pression et d'attendre d'être prête, car l'abstinence est le seul moyen sûr à $100\\text{ \\%}$."
         ],
         "necessite_schema": false
       }
@@ -95662,6 +95921,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "Étape 3 : Conclure que la récurrence de ce trait au sein de la même famille démontre son origine génétique et héréditaire."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Application",
+        "titre": "Chromosomes et sexe du bébé : une question de chance",
+        "enonce": "Dans une famille de Fatick, les parents attendent un enfant. Un élève de 4ème explique que chaque cellule du corps humain contient $46$ chromosomes, et que la fille a deux chromosomes sexuels X (XX) alors que le garçon a un X et un Y (XY).\n1) Combien de chromosomes contiennent un spermatozoïde et un ovule ? Pourquoi ?\n2) Combien de chromosomes contient l'œuf après la fécondation ?\n3) Quels chromosomes sexuels peut contenir un ovule ? un spermatozoïde ?\n4) Quelle est la probabilité d'avoir une fille ? un garçon ? Justifie.",
+        "corrige_etapes": [
+          "1) Chaque gamète contient $23$ chromosomes, soit la moitié de $46$ : la formation des gamètes sépare les paires de chromosomes.",
+          "2) La fécondation réunit les $23$ chromosomes du spermatozoïde et les $23$ de l'ovule : l'œuf contient donc $46$ chromosomes, comme les autres cellules du corps.",
+          "3) Un ovule contient toujours un chromosome X. Un spermatozoïde contient soit un X, soit un Y, en proportions égales.",
+          "4) Si le spermatozoïde porte X, l'œuf est XX (fille) ; s'il porte Y, l'œuf est XY (garçon). Les deux cas ont autant de chances : $1$ chance sur $2$, soit $50\\text{ \\%}$ pour une fille et $50\\text{ \\%}$ pour un garçon. Le sexe est déterminé par le spermatozoïde, jamais par la mère."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -95884,6 +96156,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "c) Stérilisation des instruments chirurgicaux : Asepsie (élimination de tout germe avant l'intervention)."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "L'eau du seau, les bactéries et le paludisme",
+        "enonce": "Dans un quartier de Rufisque, une famille garde de l'eau dans un seau non couvert pendant la journée. Une bactérie qui tombe dans l'eau se divise en deux toutes les $20$ minutes (hypothèse simplifiée). Par ailleurs, plusieurs enfants du quartier ont eu le paludisme pendant l'hivernage.\n1) Combien de bactéries obtient-on, à partir d'une bactérie, au bout de $2$ heures ? de $6$ heures ?\n2) Pourquoi l'eau stockée découverte peut-elle rendre malade ?\n3) Cite deux gestes pour rendre l'eau plus sûre.\n4) Comment le paludisme est-il transmis ? Cite deux moyens de s'en protéger.",
+        "corrige_etapes": [
+          "1) $20$ minutes : une division ; $2$ heures $= 6$ divisions, donc $2^6 = 64$ bactéries ; $6$ heures $= 18$ divisions, donc $2^{18} = 262\\,144$ bactéries. La multiplication est très rapide.",
+          "2) L'eau peut recevoir des microbes (poussières, mains sales, insectes) ; ils s'y multiplient. En la buvant, on peut attraper des maladies comme la diarrhée, la typhoïde ou le choléra.",
+          "3) Couvrir le récipient et le laver régulièrement, filtrer puis traiter l'eau (eau de Javel dosée, ébullition), se laver les mains avant de manipuler l'eau et avant les repas.",
+          "4) Le paludisme est causé par un parasite, le Plasmodium, transmis par la piqûre d'un moustique, l'anophèle femelle. Protection : dormir sous moustiquaire imprégnée, supprimer les eaux stagnantes où le moustique pond, utiliser les traitements recommandés."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -96098,6 +96383,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "Etape 3 : Decrire la formation de la coulee de boue (lahar) devalant les pentes."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Application",
+        "titre": "Les Mamelles de Dakar et le volcan Fogo",
+        "enonce": "À Dakar, les collines des Mamelles, près du phare, sont les restes d'anciens volcans éteints, formés il y a plusieurs millions d'années. À plusieurs centaines de kilomètres de Dakar, dans l'archipel du Cap-Vert, le volcan Fogo est entré en éruption en novembre 2014 : des coulées de lave ont détruit des villages.\n1) Cite les produits émis lors d'une éruption volcanique.\n2) Quelle différence fais-tu entre un volcan éteint et un volcan actif ?\n3) Quels dangers présente une éruption pour les habitants ? Cite aussi un avantage de la présence d'un volcan.\n4) Explique pourquoi on peut étudier les Mamelles sans danger.",
+        "corrige_etapes": [
+          "1) Un volcan émet des coulées de lave, des gaz (vapeur d'eau, dioxyde de carbone, dioxyde de soufre) et des projections solides (cendres, lapilli, bombes).",
+          "2) Un volcan actif est susceptible d'entrer en éruption ; un volcan éteint n'a plus d'activité : la source de magma s'est tarie et la cheminée est bouchée.",
+          "3) Dangers : coulées de lave, cendres qui étouffent les cultures et rendent l'air irrespirable, gaz toxiques. Avantage : les sols volcaniques sont fertiles, et les roches fournissent des matériaux de construction.",
+          "4) Les Mamelles sont des volcans éteints depuis très longtemps : il n'y a plus de risque d'éruption ; il ne reste que des roches volcaniques (basalte) que l'on peut observer."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -96277,6 +96575,19 @@ export const GENERATED_CHAPTERS_RAW = [
         "corrige_etapes": [
           "1- Éléments du texte indiquant le caractère plutonique : absence d'éruption volcanique, le magma est resté en profondeur, absence d'atteinte de la surface.",
           "2- Conditions de formation : montée d'un magma depuis des zones profondes, immobilisation en profondeur dans la croûte, refroidissement lent et mise à l'air libre ultérieure par l'érosion."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Basalte des Mamelles et granite du Sénégal oriental",
+        "enonce": "Une classe de 4ème étudie deux échantillons : le basalte, roche sombre aux cristaux très petits, que l'on trouve aux Mamelles de Dakar ; le granite, roche claire aux gros cristaux visibles, que l'on trouve dans le Sénégal oriental, vers Kédougou.\n1) Définis une roche magmatique.\n2) Où le magma du basalte a-t-il refroidi ? Et celui du granite ?\n3) Explique la différence de taille des cristaux entre ces deux roches.\n4) Donne une utilisation de ces roches.",
+        "corrige_etapes": [
+          "1) Une roche magmatique est une roche formée par le refroidissement et la solidification d'un magma.",
+          "2) Le basalte est une roche volcanique : le magma est sorti en surface et a refroidi à l'air. Le granite est une roche plutonique : le magma a refroidi en profondeur, sous la surface.",
+          "3) Dans le basalte, le refroidissement est rapide, donc les cristaux n'ont pas le temps de grossir : ils sont très petits. Dans le granite, le refroidissement est très lent, ce qui permet de former de gros cristaux visibles à l'œil nu.",
+          "4) Le basalte et le granite servent de granulats pour les routes et le béton, de pierres de construction et de décoration ; le granite se polit pour faire des plans de travail."
         ],
         "necessite_schema": false
       }
@@ -96475,6 +96786,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "Affirmation a : Exacte.",
           "Affirmation b : Inexacte, l échelle de Richter mesure la magnitude.",
           "Affirmation c : Exacte, les ondes P arrivent en premier sur les sismogrammes."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Application",
+        "titre": "Localiser un séisme grâce aux ondes P et S",
+        "enonce": "Une station sismique enregistre un séisme. Les ondes P (rapides) se propagent à $8\\text{ km/s}$ et les ondes S (plus lentes) à $4\\text{ km/s}$ (valeurs simplifiées pour l'exercice). L'onde S arrive $40\\text{ s}$ après l'onde P. La région de Dakar a une activité sismique faible, mais des séismes lointains sont enregistrés par les stations.\n1) Quelle onde arrive la première à la station ? Pourquoi ?\n2) Soit $d$ la distance entre l'épicentre et la station. Écris le temps mis par chaque onde, puis calcule $d$.\n3) Cite les trois couches principales du globe terrestre.\n4) Pourquoi dit-on que l'étude des séismes permet de connaître l'intérieur de la Terre ?",
+        "corrige_etapes": [
+          "1) L'onde P arrive la première car elle est plus rapide ($8\\text{ km/s}$ contre $4\\text{ km/s}$).",
+          "2) Temps de l'onde P : $t_P = \\frac{d}{8}$ ; temps de l'onde S : $t_S = \\frac{d}{4}$. On a $t_S - t_P = 40$, donc $\\frac{d}{4} - \\frac{d}{8} = \\frac{d}{8} = 40$, soit $d = 320\\text{ km}$.",
+          "3) La croûte (couche externe, mince), le manteau (couche épaisse intermédiaire) et le noyau (centre, métallique).",
+          "4) Les ondes sismiques changent de vitesse et de direction selon les matériaux qu'elles traversent : leur enregistrement par les stations du monde entier permet de déduire la nature et l'épaisseur des couches du globe, que l'on ne peut pas observer directement."
         ],
         "necessite_schema": false
       }

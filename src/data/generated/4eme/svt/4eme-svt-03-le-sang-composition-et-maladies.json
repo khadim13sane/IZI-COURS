@@ -118,6 +118,19 @@
       ],
       "necessite_schema": true,
       "description_schema": "Illustration d'un frottis sanguin pathologique montrant des hématies normales en disques biconcaves aux côtés d'hématies falciformes allongées en forme de croissant."
+    },
+    {
+      "numero": 5,
+      "type": "Application",
+      "titre": "L'analyse de sang d'un enfant de Kolda : anémie",
+      "enonce": "Un enfant de $8$ ans, fatigué et très pâle, consulte au poste de santé de Kolda. L'analyse de son sang donne $3{,}2$ millions de globules rouges par $\\text{mm}^3$ (valeur normale chez l'enfant : entre $4$ et $5$ millions par $\\text{mm}^3$) et un nombre de globules blancs normal. Valeurs choisies pour l'exercice.\n1) Cite les trois types de cellules du sang et leur rôle.\n2) Compare le résultat de l'enfant à la valeur normale. Quel est le nom de cette maladie ?\n3) Explique pourquoi l'enfant est fatigué.\n4) Propose deux conseils alimentaires et un conseil de prévention.",
+      "corrige_etapes": [
+        "1) Les globules rouges (hématies) transportent le dioxygène grâce à l'hémoglobine ; les globules blancs (leucocytes) défendent l'organisme contre les microbes ; les plaquettes interviennent dans la coagulation du sang.",
+        "2) $3{,}2$ millions est inférieur à la valeur minimale normale ($4$ millions) : le nombre de globules rouges est trop faible. La maladie s'appelle l'anémie.",
+        "3) Avec moins de globules rouges, le sang transporte moins de dioxygène vers les muscles et les organes ; ils produisent moins d'énergie, d'où la fatigue et la pâleur.",
+        "4) Aliments riches en fer : viande, poisson, foie, niébé, feuilles vertes. Prévention : dormir sous moustiquaire imprégnée pour éviter le paludisme (qui détruit des globules rouges) et prendre les traitements recommandés au poste de santé, notamment contre les vers intestinaux."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

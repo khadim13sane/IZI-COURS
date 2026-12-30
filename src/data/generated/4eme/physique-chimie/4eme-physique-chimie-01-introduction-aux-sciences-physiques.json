@@ -112,6 +112,19 @@
       ],
       "necessite_schema": true,
       "description_schema": "Schéma simplifié du cycle de l'eau montrant l'océan, les flèches d'évaporation vers les nuages, la condensation et les précipitations."
+    },
+    {
+      "numero": 5,
+      "type": "Application",
+      "titre": "Lire les pictogrammes d'un bidon d'eau de Javel",
+      "enonce": "Au laboratoire du collège, le professeur montre un bidon d'eau de Javel. L'étiquette porte deux pictogrammes : un symbole « corrosif » et un symbole « nocif pour l'environnement ». Il rappelle que l'eau de Javel ne doit jamais être mélangée à un autre produit d'entretien.\n1) Que signifie le pictogramme « corrosif » ? Quelle précaution prendre ?\n2) Pourquoi parle-t-on de risque pour l'environnement ?\n3) Cite trois règles de sécurité à respecter au laboratoire.\n4) Cite trois objets de verrerie utilisés pour mesurer ou manipuler des liquides.",
+      "corrige_etapes": [
+        "1) « Corrosif » signifie que le produit peut attaquer la peau, les yeux et certains matériaux. Il faut porter des gants et des lunettes, manipuler avec soin et rincer abondamment à l'eau en cas de contact.",
+        "2) Rejeté en grande quantité dans la nature (rivières, mer, sols), le produit peut tuer des poissons et des organismes aquatiques. Il faut donc l'utiliser en quantité nécessaire et éviter de le déverser.",
+        "3) Règles : lire les étiquettes avant d'utiliser un produit, ne jamais goûter ni sentir directement, porter une blouse et des lunettes, ne pas mélanger des produits au hasard, ne pas courir, se laver les mains en fin de séance.",
+        "4) Éprouvette graduée, bécher, erlenmeyer, pipette, entonnoir, tube à essai."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

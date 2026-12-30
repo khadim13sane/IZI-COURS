@@ -155,6 +155,19 @@
         "3. Conclure : Le noyau est près de $4000$ fois plus lourd que l'ensemble des électrons, ce qui justifie que la masse de l'atome est quasi-exclusivement concentrée dans son noyau."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Application",
+      "titre": "Le sucre de Richard-Toll : atomes et molécules",
+      "enonce": "Le sucre de table, produit notamment à Richard-Toll à partir de la canne à sucre, est du saccharose, de formule $\\text{C}_{12}\\text{H}_{22}\\text{O}_{11}$. Le sel de cuisine est du chlorure de sodium, $\\text{NaCl}$. L'eau a pour formule $\\text{H}_2\\text{O}$.\n1) Cite les éléments chimiques qui composent le saccharose et indique le nombre d'atomes de chaque élément dans une molécule.\n2) Combien d'atomes contient une molécule de saccharose en tout ? une molécule d'eau ?\n3) Rappelle la structure d'un atome. Où se trouvent les électrons ?\n4) Quelle différence fais-tu entre un atome, une molécule et un corps pur ?",
+      "corrige_etapes": [
+        "1) Carbone (C) : $12$ atomes ; hydrogène (H) : $22$ atomes ; oxygène (O) : $11$ atomes.",
+        "2) Saccharose : $12 + 22 + 11 = 45$ atomes ; eau : $2 + 1 = 3$ atomes.",
+        "3) Un atome est formé d'un noyau (qui contient les protons, chargés positivement, et les neutrons, neutres) et d'électrons chargés négativement qui tournent autour du noyau, en nuage. L'atome est électriquement neutre.",
+        "4) Un atome est la plus petite particule d'un élément chimique ; une molécule est un assemblage d'atomes liés ; un corps pur est une substance constituée d'une seule sorte de molécules ou d'entités (le sucre est un corps pur formé de molécules de saccharose)."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

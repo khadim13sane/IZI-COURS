@@ -110,6 +110,19 @@
         "3. Conclusion : Le testicule agit par l'intermédiaire du sang en sécrétant des substances chimiques (hormones) responsables des caractères sexuels secondaires."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Application",
+      "titre": "Une séance d'éducation à la vie familiale en classe de 4ème",
+      "enonce": "Lors d'une séance d'éducation à la vie familiale dans un collège de Mbour, l'enseignant explique que la puberté est la période où le corps se transforme et devient capable de se reproduire. Des élèves posent des questions : « Pourquoi ne grandit-on pas tous au même âge ? », « Pourquoi la voix des garçons change-t-elle ? ».\n1) Définis la puberté et cite deux signes chez la fille et deux signes chez le garçon.\n2) Quel rôle jouent les hormones sexuelles ?\n3) Réponds aux deux questions des élèves.\n4) Où sont produits les gamètes chez le garçon et chez la fille ?",
+      "corrige_etapes": [
+        "1) La puberté est la période de transformation du corps qui permet la reproduction. Fille : apparition des seins, premières règles, élargissement du bassin. Garçon : mue de la voix, apparition de la barbe, développement des testicules et du pénis ; chez les deux : poils, poussée de croissance.",
+        "2) Les hormones sexuelles (testostérone chez le garçon ; œstrogènes et progestérone chez la fille), produites par les testicules et les ovaires, provoquent ces changements et permettent la production des gamètes.",
+        "3) Chaque personne a son propre rythme : l'âge de la puberté varie selon l'hérédité, l'alimentation, la santé. Chez le garçon, le larynx grandit et les cordes vocales s'allongent, ce qui rend la voix plus grave.",
+        "4) Les spermatozoïdes sont produits dans les testicules ; les ovules sont produits par les ovaires, à partir de la puberté."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

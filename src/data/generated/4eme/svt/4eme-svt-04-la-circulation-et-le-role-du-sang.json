@@ -134,6 +134,19 @@
       ],
       "necessite_schema": true,
       "description_schema": "Schéma annoté d'un muscle en activité relié par un vaisseau rouge (entrant) et un vaisseau bleu (sortant), avec indication des flux de gaz et de glucose."
+    },
+    {
+      "numero": 5,
+      "type": "Application",
+      "titre": "Le footballeur du tournoi navétane : le cœur à l'effort",
+      "enonce": "Pendant un match du tournoi navétane de son quartier, Moussa joue en attaque. Au repos, son cœur bat $70$ fois par minute et éjecte $70\\text{ mL}$ de sang à chaque battement. Pendant l'effort, il bat $150$ fois par minute et éjecte $100\\text{ mL}$ par battement (valeurs choisies pour l'exercice).\n1) Calcule le débit cardiaque de Moussa au repos, en $\\text{L/min}$.\n2) Calcule son débit cardiaque à l'effort.\n3) Combien de fois le débit a-t-il augmenté ?\n4) Explique pourquoi le cœur doit battre plus vite pendant l'effort.",
+      "corrige_etapes": [
+        "1) Débit $= 70 \\times 70 = 4\\,900\\text{ mL/min} = 4{,}9\\text{ L/min}$.",
+        "2) Débit $= 150 \\times 100 = 15\\,000\\text{ mL/min} = 15\\text{ L/min}$.",
+        "3) $\\frac{15}{4{,}9} \\approx 3{,}1$ : le débit est multiplié par environ $3$.",
+        "4) Les muscles qui travaillent consomment beaucoup plus de dioxygène et de glucose et produisent plus de déchets (dioxyde de carbone) : le sang doit les apporter et les évacuer plus vite. C'est pourquoi le cœur accélère, et que la respiration s'accélère aussi."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

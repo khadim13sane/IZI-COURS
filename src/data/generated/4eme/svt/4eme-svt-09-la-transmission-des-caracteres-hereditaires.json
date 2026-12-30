@@ -128,6 +128,19 @@
         "Étape 3 : Conclure que la récurrence de ce trait au sein de la même famille démontre son origine génétique et héréditaire."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Application",
+      "titre": "Chromosomes et sexe du bébé : une question de chance",
+      "enonce": "Dans une famille de Fatick, les parents attendent un enfant. Un élève de 4ème explique que chaque cellule du corps humain contient $46$ chromosomes, et que la fille a deux chromosomes sexuels X (XX) alors que le garçon a un X et un Y (XY).\n1) Combien de chromosomes contiennent un spermatozoïde et un ovule ? Pourquoi ?\n2) Combien de chromosomes contient l'œuf après la fécondation ?\n3) Quels chromosomes sexuels peut contenir un ovule ? un spermatozoïde ?\n4) Quelle est la probabilité d'avoir une fille ? un garçon ? Justifie.",
+      "corrige_etapes": [
+        "1) Chaque gamète contient $23$ chromosomes, soit la moitié de $46$ : la formation des gamètes sépare les paires de chromosomes.",
+        "2) La fécondation réunit les $23$ chromosomes du spermatozoïde et les $23$ de l'ovule : l'œuf contient donc $46$ chromosomes, comme les autres cellules du corps.",
+        "3) Un ovule contient toujours un chromosome X. Un spermatozoïde contient soit un X, soit un Y, en proportions égales.",
+        "4) Si le spermatozoïde porte X, l'œuf est XX (fille) ; s'il porte Y, l'œuf est XY (garçon). Les deux cas ont autant de chances : $1$ chance sur $2$, soit $50\\text{ \\%}$ pour une fille et $50\\text{ \\%}$ pour un garçon. Le sexe est déterminé par le spermatozoïde, jamais par la mère."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

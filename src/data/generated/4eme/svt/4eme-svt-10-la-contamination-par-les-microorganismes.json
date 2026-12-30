@@ -114,6 +114,19 @@
         "c) Stérilisation des instruments chirurgicaux : Asepsie (élimination de tout germe avant l'intervention)."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "L'eau du seau, les bactéries et le paludisme",
+      "enonce": "Dans un quartier de Rufisque, une famille garde de l'eau dans un seau non couvert pendant la journée. Une bactérie qui tombe dans l'eau se divise en deux toutes les $20$ minutes (hypothèse simplifiée). Par ailleurs, plusieurs enfants du quartier ont eu le paludisme pendant l'hivernage.\n1) Combien de bactéries obtient-on, à partir d'une bactérie, au bout de $2$ heures ? de $6$ heures ?\n2) Pourquoi l'eau stockée découverte peut-elle rendre malade ?\n3) Cite deux gestes pour rendre l'eau plus sûre.\n4) Comment le paludisme est-il transmis ? Cite deux moyens de s'en protéger.",
+      "corrige_etapes": [
+        "1) $20$ minutes : une division ; $2$ heures $= 6$ divisions, donc $2^6 = 64$ bactéries ; $6$ heures $= 18$ divisions, donc $2^{18} = 262\\,144$ bactéries. La multiplication est très rapide.",
+        "2) L'eau peut recevoir des microbes (poussières, mains sales, insectes) ; ils s'y multiplient. En la buvant, on peut attraper des maladies comme la diarrhée, la typhoïde ou le choléra.",
+        "3) Couvrir le récipient et le laver régulièrement, filtrer puis traiter l'eau (eau de Javel dosée, ébullition), se laver les mains avant de manipuler l'eau et avant les repas.",
+        "4) Le paludisme est causé par un parasite, le Plasmodium, transmis par la piqûre d'un moustique, l'anophèle femelle. Protection : dormir sous moustiquaire imprégnée, supprimer les eaux stagnantes où le moustique pond, utiliser les traitements recommandés."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
