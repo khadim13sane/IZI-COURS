@@ -223,7 +223,7 @@ export const BAC_OFFICIAL_PDF_2020_2024 = [
     ],
     "year": 2024,
     "sessionLabel": "Session normale de juillet · 1er groupe",
-    "statusLabel": "PDF officiel Office du Bac · Sujet + Corrigé",
+    "statusLabel": "PDF officiel Office du Bac · Sujet + Grille de correction",
     "title": "BAC 2024 — Histoire-Géographie S/L · 1er groupe (PDF officiel)",
     "durationMinutes": 240,
     "durationLabel": "Épreuve 1er groupe",
@@ -235,6 +235,7 @@ export const BAC_OFFICIAL_PDF_2020_2024 = [
     "description": "Épreuve officielle PDF de Histoire-Géographie (série S/L, session normale 2024, 1er groupe) publiée par l’Office du Baccalauréat.",
     "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2024/07/histo-geo-LS-1ER-GR-.pdf",
     "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2024/07/Grille-HG-Bac-2024.pdf",
+    "correctionKind": "grille",
     "exercises": []
   },
   {
@@ -366,7 +367,7 @@ export const BAC_OFFICIAL_PDF_2020_2024 = [
     ],
     "year": 2024,
     "sessionLabel": "Session normale de juillet · 1er groupe",
-    "statusLabel": "PDF officiel Office du Bac · Sujet + Corrigé",
+    "statusLabel": "PDF officiel Office du Bac · Sujet + Grille de correction",
     "title": "BAC 2024 — Philosophie S · 1er groupe (PDF officiel)",
     "durationMinutes": 240,
     "durationLabel": "Épreuve 1er groupe",
@@ -378,6 +379,7 @@ export const BAC_OFFICIAL_PDF_2020_2024 = [
     "description": "Épreuve officielle PDF de Philosophie (série S, session normale 2024, 1er groupe) publiée par l’Office du Baccalauréat.",
     "subjectPdfUrl": "https://officedubac.sn/wp-content/uploads/2024/07/philo-s-1er-gr-.pdf",
     "correctionPdfUrl": "https://officedubac.sn/wp-content/uploads/2024/07/Canevas-Bac-S-philo-2024.pdf",
+    "correctionKind": "grille",
     "exercises": []
   },
   {
