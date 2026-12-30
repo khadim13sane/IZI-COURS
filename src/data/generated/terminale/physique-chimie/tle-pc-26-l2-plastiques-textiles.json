@@ -290,6 +290,19 @@
         "4) Pour $1\\text{ kg}$ de polyester, la quantité de motifs est $\\frac{1\\,000}{192} \\approx 5{,}21\\text{ mol}$. Chaque motif provient d'une molécule d'acide ($M = 166\\text{ g.mol}^{-1}$) et d'une molécule de diol ($M = 62\\text{ g.mol}^{-1}$) : $m_{\\text{acide}} = 5{,}21 \\times 166 \\approx 865\\text{ g}$ et $m_{\\text{diol}} = 5{,}21 \\times 62 \\approx 323\\text{ g}$. L'eau libérée vaut $\\approx 2 \\times 5{,}21 \\times 18 \\approx 188\\text{ g}$ (en négligeant les extrémités de chaîne). Vérification par conservation de la masse : $865 + 323 - 188 = 1\\,000\\text{ g}$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Application",
+      "titre": "Le polyéthylène des sachets plastiques : un déchet encombrant",
+      "enonce": "Au Sénégal, l'usage des sachets plastiques est encadré par la loi à cause des déchets qu'ils laissent dans les rues et les canaux de Dakar. Ces sachets sont souvent en polyéthylène, obtenu par polymérisation de l'éthène $\\text{CH}_2=\\text{CH}_2$.\n1) Écrire l'équation de polymérisation, nommer le motif et calculer la masse molaire du monomère ($M(\\text{C}) = 12$, $M(\\text{H}) = 1\\text{ g.mol}^{-1}$).\n2) La masse molaire moyenne d'un échantillon est $100\\,000\\text{ g.mol}^{-1}$. Calculer le degré de polymérisation moyen.\n3) On brûle $1{,}0\\text{ kg}$ de polyéthylène. Sachant que le motif $\\text{CH}_2$ donne une molécule de dioxyde de carbone, calculer la masse de $\\text{CO}_2$ rejetée ($M(\\text{O}) = 16\\text{ g.mol}^{-1}$).\n4) Citer deux raisons de limiter ces déchets et deux solutions possibles.",
+      "corrige_etapes": [
+        "1) $n\\,\\text{CH}_2=\\text{CH}_2 \\to \\left(-\\text{CH}_2-\\text{CH}_2-\\right)_n$. Le motif est $-\\text{CH}_2-\\text{CH}_2-$ et le monomère l'éthène : $M = 2 \\times 12 + 4 \\times 1 = 28\\text{ g.mol}^{-1}$.",
+        "2) $n = \\frac{M_{polymère}}{M_{monomère}} = \\frac{100\\,000}{28} \\approx 3\\,570$.",
+        "3) $\\frac{1\\,000}{28} \\approx 35{,}7\\text{ mol}$ de motifs $\\text{C}_2\\text{H}_4$, donc $2 \\times 35{,}7 = 71{,}4\\text{ mol}$ d'atomes de carbone et autant de $\\text{CO}_2$. $m = 71{,}4 \\times 44 \\approx 3\\,140\\text{ g}$, soit environ $3{,}1\\text{ kg}$ de $\\text{CO}_2$ pour $1\\text{ kg}$ de plastique brûlé.",
+        "4) Raisons : le polyéthylène se dégrade très lentement dans l'environnement ; les sachets bouchent les canaux d'évacuation et polluent le sol et les cours d'eau. Solutions : réduire l'usage (sacs réutilisables, emballages biodégradables) ; collecter, trier et recycler le plastique plutôt que le brûler à l'air libre, qui libère du $\\text{CO}_2$ et d'autres polluants."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

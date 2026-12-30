@@ -290,6 +290,19 @@
         "3) Dans l'eau pure, $[\\text{H}_3\\text{O}^+] = \\frac{1{,}0 \\times 10^{-3}}{0{,}101} \\approx 9{,}9 \\times 10^{-3}\\text{ mol.L}^{-1}$, soit $\\text{pH} \\approx 2{,}0$ : la variation est de plus de $5$ unités, ce qui montre l'intérêt du tampon."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Application",
+      "titre": "Dosage de l'acide benzoïque d'une boisson",
+      "enonce": "L'acide benzoïque $\\text{C}_6\\text{H}_5\\text{COOH}$ ($pK_a = 4{,}2$) est utilisé comme conservateur dans certaines boissons vendues dans les boutiques de Dakar. Pour contrôler une solution aqueuse modèle, on en dose $V_a = 20{,}0\\text{ mL}$ par une solution de soude de concentration $C_b = 0{,}050\\text{ mol.L}^{-1}$. Valeurs choisies pour l'exercice : la concentration de l'acide est $C_a = 0{,}025\\text{ mol.L}^{-1}$.\n1) Écrire l'équation de la réaction de dosage. Pourquoi est-elle quasi totale ?\n2) Calculer le volume de soude versé à l'équivalence.\n3) Que vaut le pH quand on a versé la moitié du volume équivalent ? Quel nom donne-t-on à ce point ?\n4) Calculer le pH à l'équivalence et choisir l'indicateur coloré adapté parmi : hélianthine ($3{,}1$-$4{,}4$), bleu de bromothymol ($6{,}0$-$7{,}6$), phénolphtaléine ($8{,}2$-$10{,}0$).",
+      "corrige_etapes": [
+        "1) $\\text{C}_6\\text{H}_5\\text{COOH} + \\text{HO}^- \\to \\text{C}_6\\text{H}_5\\text{COO}^- + \\text{H}_2\\text{O}$. Sa constante $K = \\frac{K_a}{K_e} = 10^{14 - 4{,}2} \\approx 6 \\times 10^{9}$ est très grande : la réaction est quasi totale.",
+        "2) À l'équivalence, $C_a V_a = C_b V_{bE}$, donc $V_{bE} = \\frac{0{,}025 \\times 20{,}0}{0{,}050} = 10{,}0\\text{ mL}$.",
+        "3) À $V_b = \\frac{V_{bE}}{2} = 5{,}0\\text{ mL}$, la moitié de l'acide a été transformée : $[\\text{A}^-] = [\\text{HA}]$, donc $pH = pK_a = 4{,}2$. C'est le point de demi-équivalence, où la solution se comporte comme une solution tampon.",
+        "4) À l'équivalence, il ne reste que la base conjuguée $\\text{A}^-$ : $n = 0{,}025 \\times 20{,}0 = 0{,}50\\text{ mmol}$ dans $30{,}0\\text{ mL}$, soit $C = 1{,}7 \\times 10^{-2}\\text{ mol.L}^{-1}$. Pour une base faible, $pH = 7 + \\frac{1}{2}(pK_a + \\log C) = 7 + \\frac{1}{2}(4{,}2 - 1{,}78) \\approx 8{,}2$. La zone de virage de la phénolphtaléine ($8{,}2$-$10{,}0$) encadre ce pH : c'est l'indicateur adapté."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

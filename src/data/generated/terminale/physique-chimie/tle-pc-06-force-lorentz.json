@@ -288,6 +288,18 @@
         "4) Les points d'impact sont distants de $2R$ de leur point d'entrée : l'écart est $2(R_{14} - R_{12}) = 2 \\times (5{,}81 - 4{,}98) \\times 10^{-2} \\approx 1{,}7 \\times 10^{-2}\\text{ m} = 1{,}7\\text{ cm}$. Les deux isotopes arrivent en deux endroits distincts de la plaque, que l'on peut équiper de deux détecteurs : on compte séparément les atomes de $^{14}\\text{C}$ et de $^{12}\\text{C}$, et le rapport des deux donne l'âge de l'échantillon."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 9,
+      "type": "Application",
+      "titre": "Tube cathodique : des électrons accélérés puis déviés par un champ magnétique",
+      "enonce": "Dans un atelier de réparation de Dakar, un technicien étudie le canon à électrons d'un vieux téléviseur à tube cathodique. Les électrons, émis avec une vitesse négligeable, sont accélérés par une tension $U = 2{,}0\\text{ kV}$, puis pénètrent dans un champ magnétique uniforme $B = 1{,}0 \\times 10^{-3}\\text{ T}$, perpendiculaire à leur vitesse. On donne $e = 1{,}60 \\times 10^{-19}\\text{ C}$ et $m = 9{,}11 \\times 10^{-31}\\text{ kg}$ ; le poids est négligeable.\n1) Calculer la vitesse des électrons à la sortie de la zone d'accélération.\n2) Montrer que le mouvement dans le champ magnétique est circulaire et uniforme, et calculer le rayon de la trajectoire.\n3) Calculer la période de rotation. Dépend-elle de la vitesse ?",
+      "corrige_etapes": [
+        "1) Le théorème de l'énergie cinétique entre les plaques donne $\\frac{1}{2}mv^2 = eU$, donc $v = \\sqrt{\\frac{2eU}{m}} = \\sqrt{\\frac{2 \\times 1{,}60 \\times 10^{-19} \\times 2\\,000}{9{,}11 \\times 10^{-31}}} \\approx 2{,}65 \\times 10^7\\text{ m.s}^{-1}$.",
+        "2) La force de Lorentz $\\vec{F} = -e\\vec{v} \\wedge \\vec{B}$ est perpendiculaire à la vitesse : elle ne travaille pas, donc la vitesse est constante en valeur. L'accélération est centripète, de valeur $a = \\frac{evB}{m}$, ce qui correspond à un mouvement circulaire uniforme de rayon $R = \\frac{mv}{eB} = \\frac{9{,}11 \\times 10^{-31} \\times 2{,}65 \\times 10^7}{1{,}60 \\times 10^{-19} \\times 1{,}0 \\times 10^{-3}} \\approx 0{,}15\\text{ m}$, soit $15\\text{ cm}$.",
+        "3) $T = \\frac{2\\pi R}{v} = \\frac{2\\pi m}{eB} \\approx 3{,}6 \\times 10^{-8}\\text{ s}$, soit environ $36\\text{ ns}$. La période ne dépend pas de la vitesse : des électrons plus rapides décrivent un cercle plus grand dans le même temps."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

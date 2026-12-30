@@ -288,6 +288,19 @@
         "3) Nombre de photons par seconde : $N = \\frac{P}{\\mathcal{E}} = \\frac{5{,}0 \\times 10^{-3}}{3{,}38 \\times 10^{-19}} \\approx 1{,}5 \\times 10^{16}\\text{ s}^{-1}$. Un photon sur $20$ libère un électron : $\\frac{N}{20} \\approx 7{,}4 \\times 10^{14}$ électrons par seconde. L'intensité du courant est $I = \\frac{N}{20}\\,e \\approx 7{,}4 \\times 10^{14} \\times 1{,}6 \\times 10^{-19} \\approx 1{,}2 \\times 10^{-4}\\text{ A} = 0{,}12\\text{ mA}$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Application",
+      "titre": "Capteur d'ensoleillement d'une ferme solaire du nord du Sénégal",
+      "enonce": "Dans une ferme solaire du nord du Sénégal, un capteur d'ensoleillement contient une cathode dont le travail d'extraction est $W_0 = 2{,}1\\text{ eV}$. On donne $h = 6{,}63 \\times 10^{-34}\\text{ J.s}$, $c = 3{,}00 \\times 10^8\\text{ m.s}^{-1}$, $1\\text{ eV} = 1{,}60 \\times 10^{-19}\\text{ J}$, $m_e = 9{,}11 \\times 10^{-31}\\text{ kg}$. Valeurs choisies pour l'exercice.\n1) Calculer la longueur d'onde seuil $\\lambda_0$ de la cathode. Dans quel domaine se situe-t-elle ?\n2) La cathode reçoit une lumière de longueur d'onde $\\lambda = 450\\text{ nm}$ (bleue). Calculer l'énergie d'un photon en eV. Y a-t-il émission d'électrons ?\n3) Calculer l'énergie cinétique maximale et la vitesse maximale des électrons émis.\n4) Calculer la tension d'arrêt. Que se passe-t-il avec une lumière rouge de $700\\text{ nm}$ très intense ?",
+      "corrige_etapes": [
+        "1) $\\lambda_0 = \\frac{hc}{W_0} = \\frac{6{,}63 \\times 10^{-34} \\times 3{,}00 \\times 10^8}{2{,}1 \\times 1{,}60 \\times 10^{-19}} \\approx 5{,}9 \\times 10^{-7}\\text{ m} = 590\\text{ nm}$, dans le visible (jaune-orangé).",
+        "2) $E = \\frac{hc}{\\lambda} = \\frac{6{,}63 \\times 10^{-34} \\times 3{,}00 \\times 10^8}{450 \\times 10^{-9}} \\approx 4{,}42 \\times 10^{-19}\\text{ J} \\approx 2{,}76\\text{ eV}$. Comme $E > W_0$ (ou $\\lambda < \\lambda_0$), l'effet photoélectrique se produit.",
+        "3) $E_{c,max} = E - W_0 = 2{,}76 - 2{,}10 \\approx 0{,}66\\text{ eV} \\approx 1{,}05 \\times 10^{-19}\\text{ J}$. $v_{max} = \\sqrt{\\frac{2E_{c,max}}{m_e}} = \\sqrt{\\frac{2 \\times 1{,}05 \\times 10^{-19}}{9{,}11 \\times 10^{-31}}} \\approx 4{,}8 \\times 10^{5}\\text{ m.s}^{-1}$.",
+        "4) La tension d'arrêt vérifie $eU_0 = E_{c,max}$, donc $U_0 \\approx 0{,}66\\text{ V}$. Avec une lumière rouge de $700\\text{ nm}$, $\\lambda > \\lambda_0$ : l'énergie d'un photon ($\\approx 1{,}77\\text{ eV}$) est inférieure à $W_0$, et aucune émission n'a lieu, quelle que soit l'intensité : l'énergie est transférée par photons, un par un, et non cumulée."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

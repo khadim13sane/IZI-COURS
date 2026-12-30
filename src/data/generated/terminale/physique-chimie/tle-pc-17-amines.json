@@ -294,6 +294,19 @@
         "4) $\\text{pH} = \\frac{1}{2}\\left(4{,}6 - \\log 0{,}050\\right) = \\frac{1}{2}(4{,}6 + 1{,}30) \\approx 2{,}95$. À l'équivalence, la solution ne contient plus que l'ion anilinium, qui est un acide faible : il libère des ions $\\text{H}_3\\text{O}^+$ en réagissant avec l'eau, donc le pH est inférieur à $7$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 9,
+      "type": "Application",
+      "titre": "Pourquoi le citron atténue l'odeur du poisson",
+      "enonce": "À Dakar, les vendeuses de poisson frottent souvent le poisson avec du citron pour atténuer son odeur. L'odeur du poisson avarié est due surtout à la triméthylamine $(\\text{CH}_3)_3\\text{N}$, une amine volatile. Le couple $(\\text{CH}_3)_3\\text{NH}^+/(\\text{CH}_3)_3\\text{N}$ a un $pK_a = 9{,}8$. Le jus de citron a un pH voisin de $2{,}5$, la surface d'un poisson frais un pH voisin de $7$. Valeurs approchées.\n1) Donner la classe de la triméthylamine et justifier son caractère basique.\n2) Écrire l'équation de sa réaction avec les ions oxonium du jus de citron.\n3) Calculer, à pH $= 7$ puis à pH $= 2{,}5$, le rapport $\\frac{[(\\text{CH}_3)_3\\text{N}]}{[(\\text{CH}_3)_3\\text{NH}^+]}$, puis la proportion d'amine sous forme volatile dans chaque cas.\n4) Conclure sur l'effet du citron.",
+      "corrige_etapes": [
+        "1) C'est une amine tertiaire : l'atome d'azote est lié à trois groupes alkyle et porte un doublet non liant qui lui permet de capter un proton $\\text{H}^+$.",
+        "2) $(\\text{CH}_3)_3\\text{N} + \\text{H}_3\\text{O}^+ \\to (\\text{CH}_3)_3\\text{NH}^+ + \\text{H}_2\\text{O}$.",
+        "3) $\\frac{[\\text{base}]}{[\\text{acide}]} = 10^{pH - pK_a}$. À pH $= 7$ : $10^{7 - 9{,}8} = 10^{-2{,}8} \\approx 1{,}6 \\times 10^{-3}$, soit environ $0{,}16\\ \\%$ d'amine sous forme volatile. À pH $= 2{,}5$ : $10^{2{,}5 - 9{,}8} = 10^{-7{,}3} \\approx 5 \\times 10^{-8}$, soit environ $5 \\times 10^{-6}\\ \\%$.",
+        "4) Dans le jus de citron, la triméthylamine est transformée presque entièrement en ion triméthylammonium $(\\text{CH}_3)_3\\text{NH}^+$, ionique et non volatil : la quantité d'amine volatile est divisée par environ $30\\,000$ et l'odeur disparaît. L'odeur peut revenir si le milieu redevient neutre ou basique."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

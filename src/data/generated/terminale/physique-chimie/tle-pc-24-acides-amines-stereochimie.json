@@ -291,6 +291,19 @@
         "3) La liaison peptidique se forme entre le groupe $-\\text{COOH}$ de la glycine et le groupe $-\\text{NH}_2$ de l'alanine, avec élimination d'eau : $\\text{H}_2\\text{N}-\\text{CH}_2-\\text{COOH} + \\text{H}_2\\text{N}-\\text{CH}(\\text{CH}_3)-\\text{COOH} \\longrightarrow \\text{H}_2\\text{N}-\\text{CH}_2-\\text{CO}-\\text{NH}-\\text{CH}(\\text{CH}_3)-\\text{COOH} + \\text{H}_2\\text{O}$. $M = 75 + 89 - 18 = 146\\text{ g.mol}^{-1}$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Application",
+      "titre": "La lysine, acide aminé du niébé",
+      "enonce": "Dans l'alimentation traditionnelle, on associe souvent le mil et le niébé : le mil est pauvre en lysine, acide aminé indispensable abondant dans le niébé. La lysine a pour formule $\\text{H}_2\\text{N-(CH}_2)_4\\text{-CH(NH}_2)\\text{-COOH}$. Ses trois groupes ionisables ont pour $pK_a$ : $2{,}2$ ($\\text{COOH}$), $9{,}0$ ($\\alpha\\text{-NH}_3^+$) et $10{,}5$ ($\\varepsilon\\text{-NH}_3^+$).\n1) Pourquoi la lysine est-elle un acide $\\alpha$-aminé ? Montrer qu'elle possède un seul carbone asymétrique et dessiner en représentation de Fischer la forme L.\n2) La forme prédominante à $pH = 6$ porte une charge globale positive. Justifier.\n3) Calculer le point isoélectrique de la lysine. Dans quel sens migre-t-elle à $pH = 6$ puis à $pH = 12$ lors d'une électrophorèse ?\n4) Écrire la formule du dipeptide Lys-Gly (la lysine, côté $\\text{N}$-terminal, liée à la glycine) et nommer la liaison formée.",
+      "corrige_etapes": [
+        "1) Le groupe amine est porté par le carbone voisin du groupe carboxyle (carbone $\\alpha$). Le carbone $\\alpha$ est lié à quatre groupes différents ($\\text{NH}_2$, $\\text{COOH}$, $\\text{H}$, chaîne latérale) : c'est le seul carbone asymétrique. Dans la représentation de Fischer, la chaîne verticale place $\\text{COOH}$ en haut et la chaîne latérale en bas ; pour la forme L, le groupe $\\text{NH}_2$ est à gauche.",
+        "2) À $pH = 6$, supérieur à $pK_a(\\text{COOH}) = 2{,}2$, le groupe carboxyle est sous forme $\\text{COO}^-$ ($-1$). Les deux groupes amine, de $pK_a$ supérieurs à $6$, sont sous forme $\\text{NH}_3^+$ ($+2$). La charge globale est donc $+1$.",
+        "3) La lysine possède deux groupes basiques ; le point isoélectrique est la moyenne des deux $pK_a$ encadrant la forme neutre : $pH_i = \\frac{9{,}0 + 10{,}5}{2} = 9{,}75$. À $pH = 6 < pH_i$, la lysine est un cation et migre vers la cathode (pôle $-$). À $pH = 12 > pH_i$, c'est un anion et il migre vers l'anode (pôle $+$).",
+        "4) $\\text{H}_2\\text{N-(CH}_2)_4\\text{-CH(NH}_2)\\text{-CO-NH-CH}_2\\text{-COOH}$. La liaison $\\text{-CO-NH-}$ est une liaison peptidique (fonction amide), formée par condensation avec élimination d'une molécule d'eau."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

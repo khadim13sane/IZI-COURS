@@ -284,6 +284,19 @@
         "3) Non : l'eau pure reste neutre, car $[\\text{H}_3\\text{O}^+] = [\\text{HO}^-]$. Le $\\text{pH}$ de neutralité dépend de la température ; $\\text{pH} = 7$ n'est la neutralité qu'à $25\\ °\\text{C}$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Application",
+      "titre": "Le jus de bissap : un indicateur coloré naturel",
+      "enonce": "À Dakar, le jus de bissap (hibiscus) est une boisson très répandue. Ses pigments rouges changent de couleur selon le pH, ce qui permet de s'en servir comme indicateur. On mesure le pH d'un jus de bissap à $25^\\circ\\text{C}$ : $pH = 2{,}8$. On donne $K_e = 1{,}0 \\times 10^{-14}$ à $25^\\circ\\text{C}$ et les zones de virage : hélianthine ($3{,}1$ à $4{,}4$), bleu de bromothymol ($6{,}0$ à $7{,}6$), phénolphtaléine ($8{,}2$ à $10{,}0$).\n1) Calculer les concentrations en ions oxonium et hydroxyde du jus. La solution est-elle acide, neutre ou basique ?\n2) On ajoute progressivement une solution basique au jus : sa couleur passe du rouge au violet puis au bleu-vert. Que traduit ce changement de couleur ?\n3) Quel indicateur de la liste serait rouge-orangé dans le jus de bissap pur ? Justifier.\n4) On dilue ce jus $100$ fois avec de l'eau pure en supposant l'acide fort. Quel serait le pH ? Pourquoi ce calcul est-il discutable pour un acide faible ?",
+      "corrige_etapes": [
+        "1) $[\\text{H}_3\\text{O}^+] = 10^{-pH} = 10^{-2{,}8} \\approx 1{,}6 \\times 10^{-3}\\text{ mol.L}^{-1}$ ; $[\\text{HO}^-] = \\frac{K_e}{[\\text{H}_3\\text{O}^+]} \\approx 6{,}3 \\times 10^{-12}\\text{ mol.L}^{-1}$. Comme $[\\text{H}_3\\text{O}^+] > [\\text{HO}^-]$, la solution est acide.",
+        "2) Les pigments du bissap sont des couples acido-basiques dont la forme acide et la forme basique n'ont pas la même couleur. En ajoutant une base, le pH augmente et l'équilibre se déplace vers la forme basique : la couleur change.",
+        "3) À $pH = 2{,}8$, inférieur à $3{,}1$, l'hélianthine est dans sa forme acide (rouge). Le bleu de bromothymol est jaune (forme acide, $pH < 6{,}0$) et la phénolphtaléine incolore ($pH < 8{,}2$) : ils ne permettent pas de distinguer ce jus d'une autre solution acide.",
+        "4) Pour un acide fort, diluer $100$ fois divise $[\\text{H}_3\\text{O}^+]$ par $100$ : $pH = 2{,}8 + 2 = 4{,}8$. Pour un acide faible, la dilution déplace l'équilibre vers la dissociation (le taux d'avancement augmente) : le pH augmente de moins de $2$ unités. Le jus de bissap contient des acides faibles, donc le calcul n'est qu'une approximation par excès."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

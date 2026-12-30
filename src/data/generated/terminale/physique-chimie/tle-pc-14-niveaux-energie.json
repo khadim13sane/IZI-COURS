@@ -275,6 +275,19 @@
         "L’électron peut donc exciter l’atome vers $n = 2$ (il repart avec $12,5 - 10,2 = 2,3\\text{ eV}$) ou vers $n = 3$ (il repart avec $12,5 - 12,09 = 0,41\\text{ eV}$)."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Le spectre de l'hydrogène observé dans un lycée de Louga",
+      "enonce": "Dans un lycée de Louga, des élèves observent au spectroscope la lumière d'un tube contenant de l'hydrogène. Les niveaux d'énergie de l'atome d'hydrogène sont donnés par $E_n = -\\frac{13{,}6}{n^2}\\text{ eV}$ ($n$ entier non nul). On donne $hc = 1\\,240\\text{ eV.nm}$.\n1) Calculer l'énergie des niveaux $n = 1$, $2$, $3$, $4$ et $5$. Que représente $n = 1$ ?\n2) Calculer les longueurs d'onde des transitions $3 \\to 2$, $4 \\to 2$ et $5 \\to 2$ (série de Balmer). Quelles sont celles qui sont visibles ($400$ à $800\\text{ nm}$) ?\n3) Quelle est l'énergie minimale à fournir à un atome dans son état fondamental pour l'ioniser ? Calculer la longueur d'onde correspondante.\n4) Un photon de $12{,}0\\text{ eV}$ peut-il être absorbé par un atome dans l'état fondamental ?",
+      "corrige_etapes": [
+        "1) $E_1 = -13{,}6\\text{ eV}$ ; $E_2 = -3{,}40\\text{ eV}$ ; $E_3 = -1{,}51\\text{ eV}$ ; $E_4 = -0{,}85\\text{ eV}$ ; $E_5 = -0{,}54\\text{ eV}$. Le niveau $n = 1$ est l'état fondamental, d'énergie la plus basse.",
+        "2) $3 \\to 2$ : $\\Delta E = 1{,}89\\text{ eV}$, $\\lambda = \\frac{1\\,240}{1{,}89} \\approx 656\\text{ nm}$ (rouge). $4 \\to 2$ : $\\Delta E = 2{,}55\\text{ eV}$, $\\lambda \\approx 486\\text{ nm}$ (bleu-vert). $5 \\to 2$ : $\\Delta E = 2{,}86\\text{ eV}$, $\\lambda \\approx 434\\text{ nm}$ (violet). Les trois sont dans le domaine visible.",
+        "3) L'énergie d'ionisation est $E_\\infty - E_1 = 0 - (-13{,}6) = 13{,}6\\text{ eV}$. La longueur d'onde correspondante est $\\lambda = \\frac{1\\,240}{13{,}6} \\approx 91\\text{ nm}$, dans l'ultraviolet.",
+        "4) Un atome n'absorbe un photon que si son énergie est exactement égale à l'écart entre deux niveaux. Les écarts depuis $n = 1$ valent $10{,}2\\text{ eV}$ ($n = 2$), $12{,}1\\text{ eV}$ ($n = 3$), $12{,}75\\text{ eV}$ ($n = 4$)... et $12{,}0\\text{ eV}$ n'en correspond à aucun : le photon n'est pas absorbé."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

@@ -278,6 +278,19 @@
         "3) $E_m = \\frac{1}{2}LI_0^2 = \\frac{1}{2} \\times 0{,}20 \\times 0{,}30^2 = 9{,}0 \\times 10^{-3}\\text{ J} = 9{,}0\\text{ mJ}$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Application",
+      "titre": "Un alternateur d'éolienne : force électromotrice induite dans une bobine tournante",
+      "enonce": "Dans le parc éolien de Taïba Ndiaye, l'énergie du vent fait tourner un alternateur. On étudie un modèle simplifié : une bobine plate de $N = 100$ spires, de surface $S = 5{,}0 \\times 10^{-2}\\text{ m}^2$, tourne à la fréquence de $50\\text{ tr.s}^{-1}$ dans un champ magnétique uniforme $B = 0{,}20\\text{ T}$ perpendiculaire à l'axe de rotation. Le flux à travers la bobine s'écrit $\\Phi = NBS\\cos(\\omega t)$. Valeurs choisies pour l'exercice.\n1) Calculer la pulsation $\\omega$ et la période du mouvement.\n2) Établir l'expression de la force électromotrice induite $e(t)$ et calculer sa valeur maximale.\n3) Calculer la valeur efficace de la tension, sachant que $U_{eff} = \\frac{E_{max}}{\\sqrt{2}}$.\n4) Comment évolue $E_{max}$ si le vent faiblit et divise la fréquence de rotation par deux ?",
+      "corrige_etapes": [
+        "1) $\\omega = 2\\pi f = 2\\pi \\times 50 \\approx 314\\text{ rad.s}^{-1}$ ; $T = \\frac{1}{f} = 20\\text{ ms}$.",
+        "2) D'après la loi de Faraday, $e = -\\frac{d\\Phi}{dt} = NBS\\omega\\sin(\\omega t)$. Valeur maximale : $E_{max} = NBS\\omega = 100 \\times 0{,}20 \\times 5{,}0 \\times 10^{-2} \\times 314 \\approx 314\\text{ V}$.",
+        "3) $U_{eff} = \\frac{314}{\\sqrt{2}} \\approx 222\\text{ V}$, valeur proche de la tension du réseau domestique ($220\\text{ V}$, $50\\text{ Hz}$).",
+        "4) $E_{max}$ est proportionnel à $\\omega$ : il est divisé par deux, de même que la fréquence de la tension produite. Un alternateur directement couplé au réseau doit donc tourner à vitesse régulée pour garder $50\\text{ Hz}$."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

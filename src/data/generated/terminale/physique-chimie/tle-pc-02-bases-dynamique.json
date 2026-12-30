@@ -307,6 +307,19 @@
         "3) Moteur coupé, seule la force de frottement agit : $-f = ma'$, d'où $a' = -\\frac{3\\,000}{12\\,000} = -0{,}25\\text{ m.s}^{-2}$. Le camion s'arrête quand $v' = 10 - 0{,}25\\,\\Delta t = 0$, soit $\\Delta t = 40\\text{ s}$. La distance d'arrêt est $d' = \\frac{v^2}{2|a'|} = \\frac{100}{0{,}5} = 200\\text{ m}$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Application",
+      "titre": "Une charrette tirée par un cheval sur une piste sableuse",
+      "enonce": "Dans un village du Sine, un cheval tire une charrette chargée de sacs de mil. L'ensemble a une masse $m = 450\\text{ kg}$. Les traits de l'attelage font un angle $\\alpha = 15^\\circ$ avec l'horizontale ; la force de traction a pour valeur $F = 900\\text{ N}$. La piste, plane et horizontale, exerce des frottements équivalents à une force constante $f = 650\\text{ N}$ opposée au mouvement. On prend $g = 9{,}8\\text{ m.s}^{-2}$. Valeurs choisies pour l'exercice. La charrette part du repos.\n1) Faire le bilan des forces et appliquer la deuxième loi de Newton selon l'horizontale pour calculer l'accélération.\n2) Calculer la valeur de la réaction normale du sol.\n3) Calculer la vitesse et la distance parcourue au bout de $6{,}0\\text{ s}$.\n4) Le cheval cesse de tirer à cet instant. Calculer la distance parcourue avant l'arrêt, en supposant $f$ inchangée.",
+      "corrige_etapes": [
+        "1) Forces : poids $\\vec{P}$, réaction normale $\\vec{R}$, traction $\\vec{F}$, frottement $\\vec{f}$. Selon l'horizontale : $F\\cos\\alpha - f = ma$, donc $a = \\frac{900\\cos 15^\\circ - 650}{450} = \\frac{869 - 650}{450} \\approx 0{,}49\\text{ m.s}^{-2}$.",
+        "2) Selon la verticale, le mouvement étant horizontal : $R + F\\sin\\alpha - mg = 0$, donc $R = 450 \\times 9{,}8 - 900\\sin 15^\\circ = 4\\,410 - 233 \\approx 4\\,177\\text{ N}$. La traction oblique soulage légèrement le sol.",
+        "3) $v = at = 0{,}487 \\times 6{,}0 \\approx 2{,}9\\text{ m.s}^{-1}$ (environ $10{,}5\\text{ km.h}^{-1}$) ; $x = \\frac{1}{2}at^2 = \\frac{1}{2} \\times 0{,}487 \\times 36 \\approx 8{,}8\\text{ m}$.",
+        "4) Sans traction, $-f = ma'$, donc $a' = -\\frac{650}{450} \\approx -1{,}44\\text{ m.s}^{-2}$. La distance d'arrêt vaut $d = \\frac{v^2}{2|a'|} = \\frac{2{,}92^2}{2 \\times 1{,}44} \\approx 3{,}0\\text{ m}$, atteinte en environ $2{,}0\\text{ s}$."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

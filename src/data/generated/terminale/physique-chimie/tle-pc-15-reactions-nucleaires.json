@@ -305,6 +305,19 @@
         "3) $A(t) = A_0\\,e^{-\\lambda t} = A_0 \\times 2^{-t/T}$, donc $A(10\\text{ ans}) = 2{,}0 \\times 10^{14} \\times 2^{-10/5{,}27} \\approx 5{,}4 \\times 10^{13}\\text{ Bq}$. L'activité est divisée par $4$ au bout de $2T = 10{,}5\\text{ ans}$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Approfondissement",
+      "titre": "Combien de combustible pour une centrale imaginaire de $400\text{ MW}$ ?",
+      "enonce": "Le Sénégal ne possède pas de centrale nucléaire. Pour comparer les sources d'énergie, on étudie un réacteur imaginaire qui fournirait une puissance électrique moyenne de $400\\text{ MW}$ avec un rendement global de $33\\ \\%$. Chaque fission d'un noyau d'uranium 235 libère en moyenne $200\\text{ MeV}$. On donne $1\\text{ eV} = 1{,}60 \\times 10^{-19}\\text{ J}$, $N_A = 6{,}02 \\times 10^{23}\\text{ mol}^{-1}$ et $M(^{235}\\text{U}) = 235\\text{ g.mol}^{-1}$. Valeurs choisies pour l'exercice.\n1) Calculer la puissance thermique que doit fournir le réacteur.\n2) Calculer l'énergie libérée par une fission en joules, puis le nombre de fissions par seconde.\n3) Calculer la masse d'uranium 235 consommée en une journée.\n4) Une centrale au fioul (pouvoir calorifique $42\\text{ MJ.kg}^{-1}$) fournirait la même énergie thermique. Calculer la masse de fioul brûlée par jour et la comparer à la masse d'uranium.",
+      "corrige_etapes": [
+        "1) $P_{th} = \\frac{P_{el}}{\\eta} = \\frac{400}{0{,}33} \\approx 1\\,212\\text{ MW} = 1{,}21 \\times 10^9\\text{ W}$.",
+        "2) $E_f = 200 \\times 10^6 \\times 1{,}60 \\times 10^{-19} = 3{,}2 \\times 10^{-11}\\text{ J}$. Nombre de fissions par seconde : $\\frac{1{,}21 \\times 10^9}{3{,}2 \\times 10^{-11}} \\approx 3{,}8 \\times 10^{19}\\text{ s}^{-1}$.",
+        "3) Par jour ($86\\,400\\text{ s}$) : $3{,}8 \\times 10^{19} \\times 86\\,400 \\approx 3{,}3 \\times 10^{24}$ noyaux, soit $\\frac{3{,}3 \\times 10^{24}}{6{,}02 \\times 10^{23}} \\approx 5{,}4\\text{ mol}$ et $m = 5{,}4 \\times 235 \\approx 1{,}3 \\times 10^{3}\\text{ g}$, soit environ $1{,}3\\text{ kg}$ d'uranium 235 par jour.",
+        "4) Énergie thermique par jour : $1{,}21 \\times 10^9 \\times 86\\,400 \\approx 1{,}05 \\times 10^{14}\\text{ J}$. Masse de fioul : $\\frac{1{,}05 \\times 10^{14}}{42 \\times 10^6} \\approx 2{,}5 \\times 10^6\\text{ kg}$, soit environ $2\\,500$ tonnes par jour. Le rapport est d'environ $2 \\times 10^6$ : une fission libère un million de fois plus d'énergie par unité de masse qu'une combustion, mais il faut gérer les déchets radioactifs."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

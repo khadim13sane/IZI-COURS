@@ -293,6 +293,19 @@
         "3) Théoriquement $n(\\text{savon}) = 3{,}39\\text{ mol}$, soit $3{,}39 \\times 304 \\approx 1\\,031\\text{ g}$. Avec un rendement de $90\\ \\%$ : $m = 0{,}90 \\times 1\\,031 \\approx 928\\text{ g}$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Approfondissement",
+      "titre": "Arôme de banane : rendement d'une estérification et effet d'un excès d'alcool",
+      "enonce": "Une petite entreprise de cosmétiques de Thiès fabrique des parfums d'ambiance. Pour un arôme de banane, on prépare un ester par réaction de l'acide éthanoïque sur le 3-méthylbutan-1-ol (alcool isoamylique). La constante d'équilibre de cette estérification, avec un alcool primaire, vaut $K = 4$ à la température de travail. Valeurs choisies pour l'exercice.\n1) Écrire l'équation de la réaction, nommer l'ester formé et rappeler ses deux caractéristiques.\n2) On mélange $1{,}0\\text{ mol}$ d'acide et $1{,}0\\text{ mol}$ d'alcool. Calculer l'avancement à l'équilibre et le rendement.\n3) On mélange $1{,}0\\text{ mol}$ d'acide et $5{,}0\\text{ mol}$ d'alcool. Calculer le nouveau rendement (par rapport à l'acide).\n4) Citer deux moyens d'améliorer le rendement.",
+      "corrige_etapes": [
+        "1) $\\text{CH}_3\\text{COOH} + \\text{HOCH}_2\\text{CH}_2\\text{CH(CH}_3)_2 \\rightleftharpoons \\text{CH}_3\\text{COOCH}_2\\text{CH}_2\\text{CH(CH}_3)_2 + \\text{H}_2\\text{O}$. L'ester est l'éthanoate de 3-méthylbutyle (éthanoate d'isoamyle). La réaction est lente et limitée (équilibre).",
+        "2) Le volume se simplifie dans $K$ : $K = \\frac{x^2}{(1-x)^2} = 4$, donc $\\frac{x}{1-x} = 2$ et $x = \\frac{2}{3} \\approx 0{,}67\\text{ mol}$. Le rendement est de $67\\ \\%$.",
+        "3) $K = \\frac{x^2}{(1-x)(5-x)} = 4$ donne $x^2 = 4(5 - 6x + x^2)$, soit $3x^2 - 24x + 20 = 0$. La racine inférieure à $1$ est $x = \\frac{24 - \\sqrt{336}}{6} \\approx 0{,}945\\text{ mol}$. Le rendement est d'environ $94{,}5\\ \\%$ : un excès d'un réactif déplace l'équilibre dans le sens direct.",
+        "4) On peut utiliser un excès de l'un des réactifs (peu coûteux) et éliminer l'eau formée (distillation, ou eau captée au fur et à mesure). Un catalyseur acide et le chauffage accélèrent seulement la réaction : ils ne modifient pas l'état d'équilibre."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

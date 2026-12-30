@@ -274,6 +274,19 @@
         "3) $i$ est proportionnel à $\\lambda$ : il diminue. $i' = \\frac{532 \\times 10^{-9} \\times 2{,}0}{0{,}50 \\times 10^{-3}} \\approx 2{,}1\\text{ mm}$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Application",
+      "titre": "Fentes d'Young éclairées par deux radiations dans un lycée de Fatick",
+      "enonce": "Dans un lycée de Fatick, un dispositif de fentes d'Young est éclairé par une source monochromatique orange de longueur d'onde $\\lambda_1 = 600\\text{ nm}$. Les fentes sont distantes de $a = 0{,}30\\text{ mm}$ ; l'écran est à $D = 2{,}0\\text{ m}$ des fentes. Valeurs choisies pour l'exercice.\n1) Établir l'expression de l'interfrange $i$ et calculer sa valeur pour $\\lambda_1$.\n2) On mesure la distance entre la première et la neuvième frange brillante : quelle valeur obtient-on ?\n3) On remplace la source par une radiation violette de longueur d'onde $\\lambda_2 = 400\\text{ nm}$. Calculer le nouvel interfrange.\n4) On éclaire ensuite avec les deux radiations à la fois. À quelle distance de la frange centrale observe-t-on la première coïncidence de franges brillantes ?",
+      "corrige_etapes": [
+        "1) La différence de marche en un point d'abscisse $x$ est $\\delta = \\frac{ax}{D}$ ; les franges brillantes vérifient $\\delta = k\\lambda$, donc $x_k = \\frac{k\\lambda D}{a}$ et $i = \\frac{\\lambda D}{a}$. Pour $\\lambda_1$ : $i_1 = \\frac{600 \\times 10^{-9} \\times 2{,}0}{0{,}30 \\times 10^{-3}} = 4{,}0 \\times 10^{-3}\\text{ m} = 4{,}0\\text{ mm}$.",
+        "2) De la première à la neuvième frange brillante, il y a $8$ interfranges : $8 \\times 4{,}0 = 32\\text{ mm}$.",
+        "3) $i_2 = \\frac{400 \\times 10^{-9} \\times 2{,}0}{0{,}30 \\times 10^{-3}} \\approx 2{,}7\\text{ mm}$. Les franges sont plus serrées avec une longueur d'onde plus courte.",
+        "4) Coïncidence quand $k_1\\lambda_1 = k_2\\lambda_2$ : $600\\,k_1 = 400\\,k_2$, soit $\\frac{k_1}{k_2} = \\frac{2}{3}$. La première coïncidence (hors frange centrale) a lieu pour $k_1 = 2$ et $k_2 = 3$ : $x = 2 \\times 4{,}0 = 8{,}0\\text{ mm}$ (et $3 \\times 2{,}67 = 8{,}0\\text{ mm}$)."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

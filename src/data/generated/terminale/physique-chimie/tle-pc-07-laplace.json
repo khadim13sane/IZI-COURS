@@ -270,6 +270,18 @@
         "3) $F = ILB = 2{,}73 \\times 0{,}20 \\times 0{,}10 \\approx 5{,}5 \\times 10^{-2}\\text{ N}$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Application",
+      "titre": "Balance de Laplace dans un lycée de Ziguinchor",
+      "enonce": "Dans un lycée de Ziguinchor, des élèves réalisent une balance de Laplace. Une tige de cuivre horizontale de longueur $\\ell = 20\\text{ cm}$ et de masse $m = 30\\text{ g}$ est suspendue par deux fils conducteurs verticaux. Elle est plongée sur toute sa longueur dans un champ magnétique uniforme vertical de valeur $B = 0{,}050\\text{ T}$ et parcourue par un courant $I = 8{,}0\\text{ A}$. On prend $g = 9{,}8\\text{ m.s}^{-2}$. Valeurs choisies pour l'exercice.\n1) Calculer la valeur de la force de Laplace et préciser sa direction par rapport à $\\vec{B}$ et à la tige.\n2) La tige s'écarte de la verticale d'un angle $\\alpha$ à l'équilibre. Établir la relation entre $\\alpha$, $F$ et $mg$ puis calculer $\\alpha$.\n3) Que se passe-t-il si l'on inverse le sens du courant ?",
+      "corrige_etapes": [
+        "1) $F = BI\\ell\\sin 90^\\circ = 0{,}050 \\times 8{,}0 \\times 0{,}20 = 0{,}080\\text{ N}$. La force est perpendiculaire à la fois au champ vertical et à la tige : elle est horizontale, perpendiculaire à la tige.",
+        "2) La tige est soumise à son poids $\\vec{P}$ (vertical), à la force de Laplace $\\vec{F}$ (horizontale) et à la tension des fils $\\vec{T}$. À l'équilibre, la somme est nulle : $T\\cos\\alpha = mg$ et $T\\sin\\alpha = F$, donc $\\tan\\alpha = \\frac{F}{mg} = \\frac{0{,}080}{0{,}030 \\times 9{,}8} \\approx 0{,}272$, soit $\\alpha \\approx 15^\\circ$.",
+        "3) Le sens de la force s'inverse : la tige s'écarte de la verticale du même angle $\\alpha \\approx 15^\\circ$, mais de l'autre côté."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

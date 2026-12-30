@@ -267,6 +267,19 @@
         "3) $[\\text{H}_3\\text{O}^+] = 10^{-2{,}88} \\approx 1{,}3 \\times 10^{-3}\\text{ mol.L}^{-1}$ donc $\\alpha = \\frac{[\\text{H}_3\\text{O}^+]}{C} \\approx 1{,}3\\ \\%$. L'acide est très peu dissocié ($\\alpha \\ll 1$) : l'hypothèse est vérifiée."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Application",
+      "titre": "L'acide lactique du lait caillé",
+      "enonce": "Le lait caillé, très consommé au Sénégal, doit son goût acide à l'acide lactique $\\text{CH}_3\\text{CH(OH)COOH}$, noté $\\text{HA}$, de $pK_a = 3{,}86$ à $25^\\circ\\text{C}$. On étudie une solution modèle d'acide lactique de concentration $C = 0{,}10\\text{ mol.L}^{-1}$. Valeurs choisies pour l'exercice.\n1) Écrire l'équation de la réaction de l'acide lactique avec l'eau et exprimer la constante d'acidité $K_a$. Calculer $K_a$.\n2) Calculer le pH de la solution en utilisant l'approximation $pH = \\frac{1}{2}(pK_a - \\log C)$, puis calculer le taux d'avancement final.\n3) Vérifier que l'approximation est acceptable.\n4) Dans le lait caillé, le pH vaut environ $4{,}2$. Calculer le rapport $\\frac{[\\text{A}^-]}{[\\text{HA}]}$ et indiquer l'espèce prédominante.",
+      "corrige_etapes": [
+        "1) $\\text{HA} + \\text{H}_2\\text{O} \\rightleftharpoons \\text{A}^- + \\text{H}_3\\text{O}^+$, avec $K_a = \\frac{[\\text{A}^-]\\,[\\text{H}_3\\text{O}^+]}{[\\text{HA}]}$. $K_a = 10^{-pK_a} = 10^{-3{,}86} \\approx 1{,}4 \\times 10^{-4}$.",
+        "2) $pH = \\frac{1}{2}(3{,}86 - \\log 0{,}10) = \\frac{1}{2}(3{,}86 + 1) = 2{,}43$. Alors $[\\text{H}_3\\text{O}^+] = 10^{-2{,}43} \\approx 3{,}7 \\times 10^{-3}\\text{ mol.L}^{-1}$ et $\\tau = \\frac{3{,}7 \\times 10^{-3}}{0{,}10} \\approx 3{,}7\\ \\%$ : l'acide est faiblement dissocié.",
+        "3) L'approximation suppose $[\\text{HA}] \\approx C$, valable quand $\\tau$ est petit devant $1$ (ici $\\tau < 5\\ \\%$). La résolution exacte de $\\frac{x^2}{C - x} = K_a$ donne $x \\approx 3{,}65 \\times 10^{-3}$, soit $pH \\approx 2{,}44$ : l'écart avec $2{,}43$ est négligeable.",
+        "4) $\\frac{[\\text{A}^-]}{[\\text{HA}]} = 10^{pH - pK_a} = 10^{4{,}2 - 3{,}86} = 10^{0{,}34} \\approx 2{,}2$. Comme $pH > pK_a$, la forme basique $\\text{A}^-$ (ion lactate) prédomine."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

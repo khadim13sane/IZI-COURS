@@ -269,6 +269,19 @@
         "3) $\\Delta f = \\frac{f_0}{Q} = \\frac{900}{113} \\approx 8\\text{ kHz}$. Cette bande est étroite devant la fréquence d'accord : le poste sépare bien deux stations voisines (bonne sélectivité)."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Application",
+      "titre": "Un détecteur de métaux pour la prospection de l'or à Kédougou",
+      "enonce": "Un orpailleur de la région de Kédougou utilise un détecteur de métaux dont l'oscillateur est un circuit $LC$ idéal : une bobine d'inductance $L = 10\\text{ mH}$ et un condensateur de capacité $C$. La fréquence propre du circuit vaut $f_0 = 10\\text{ kHz}$. Valeurs choisies pour l'exercice.\n1) Établir l'équation différentielle vérifiée par la charge $q$ du condensateur et donner l'expression de la période propre $T_0$.\n2) Calculer la capacité $C$ du condensateur.\n3) Près d'un morceau de métal, l'inductance apparente de la bobine diminue de $2\\ \\%$. Calculer la nouvelle fréquence et la variation de fréquence.\n4) Expliquer comment cette variation permet de détecter le métal.",
+      "corrige_etapes": [
+        "1) Loi des mailles : $\\frac{q}{C} + L\\frac{di}{dt} = 0$ avec $i = \\frac{dq}{dt}$, donc $\\frac{d^2q}{dt^2} + \\frac{1}{LC}q = 0$. C'est l'équation d'un oscillateur harmonique de pulsation $\\omega_0 = \\frac{1}{\\sqrt{LC}}$ et de période $T_0 = 2\\pi\\sqrt{LC}$.",
+        "2) $f_0 = \\frac{1}{2\\pi\\sqrt{LC}}$ donne $C = \\frac{1}{4\\pi^2 f_0^2 L} = \\frac{1}{4\\pi^2 \\times (10^4)^2 \\times 0{,}010} \\approx 2{,}5 \\times 10^{-8}\\text{ F} = 25\\text{ nF}$.",
+        "3) $L' = 0{,}98 L = 9{,}8\\text{ mH}$ donc $f' = \\frac{f_0}{\\sqrt{0{,}98}} \\approx 10\\,100\\text{ Hz}$. La variation est $\\Delta f \\approx +100\\text{ Hz}$, soit $+1\\ \\%$.",
+        "4) La fréquence de l'oscillateur augmente dès qu'un métal approche de la bobine. L'appareil compare cette fréquence à la fréquence de référence et signale la différence par un son : c'est ce qui révèle la présence du métal enfoui."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

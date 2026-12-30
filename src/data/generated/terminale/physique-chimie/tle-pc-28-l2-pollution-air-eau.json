@@ -276,6 +276,19 @@
         "4) Prévention : ne jamais laisser un moteur tourner dans un local fermé, ouvrir largement les portes et assurer une ventilation, entretenir le pot catalytique et le moteur. Le $\\text{CO}$ est incolore, inodore et non irritant, donc indétectable par les sens ; il se fixe sur l'hémoglobine du sang à la place du dioxygène, ce qui prive les organes d'oxygène et peut entraîner la perte de connaissance puis la mort."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Application",
+      "titre": "Nitrates dans les puits des Niayes : une pollution par les engrais",
+      "enonce": "Dans les Niayes, au nord de Dakar, le maraîchage utilise beaucoup d'engrais azotés, comme l'urée $\\text{CO(NH}_2)_2$. Une partie de l'azote est entraînée vers la nappe sous forme de nitrates $\\text{NO}_3^-$ et peut polluer les puits où les familles puisent leur eau. La valeur guide de l'OMS pour l'eau de boisson est de $50\\text{ mg.L}^{-1}$ de nitrates. On donne $M(\\text{C}) = 12$, $M(\\text{H}) = 1$, $M(\\text{N}) = 14$, $M(\\text{O}) = 16\\text{ g.mol}^{-1}$. Valeurs choisies pour l'exercice.\n1) Un maraîcher épand $200\\text{ kg}$ d'urée. Calculer la masse d'azote apportée.\n2) On suppose que $30\\ \\%$ de cet azote est entraîné vers la nappe et transformé en nitrates. Calculer la masse de nitrates correspondante.\n3) Ces nitrates se dissolvent dans un volume d'eau de nappe de $1\\,000\\text{ m}^3$. Calculer la concentration obtenue en $\\text{mg.L}^{-1}$ et la comparer à la valeur guide.\n4) Citer un risque sanitaire (notamment pour les nourrissons) et deux pratiques agricoles qui limitent cette pollution.",
+      "corrige_etapes": [
+        "1) $M(\\text{CO(NH}_2)_2) = 12 + 16 + 2 \\times 14 + 4 \\times 1 = 60\\text{ g.mol}^{-1}$ ; la fraction massique d'azote est $\\frac{28}{60} \\approx 0{,}467$. Masse d'azote : $200 \\times 0{,}467 \\approx 93\\text{ kg}$.",
+        "2) Azote entraîné : $0{,}30 \\times 93{,}3 \\approx 28\\text{ kg}$. Un atome d'azote donne un ion $\\text{NO}_3^-$ : $M(\\text{NO}_3^-) = 62\\text{ g.mol}^{-1}$, donc $m(\\text{NO}_3^-) = 28 \\times \\frac{62}{14} \\approx 124\\text{ kg}$.",
+        "3) $1\\,000\\text{ m}^3 = 10^6\\text{ L}$. $C = \\frac{124 \\times 10^6\\text{ mg}}{10^6\\text{ L}} \\approx 124\\text{ mg.L}^{-1}$, soit un peu plus de $2$ fois la valeur guide de $50\\text{ mg.L}^{-1}$ : l'eau n'est plus propre à la consommation.",
+        "4) Risque : chez le nourrisson, les nitrates sont transformés en nitrites, qui gênent le transport du dioxygène par le sang (méthémoglobinémie). Pratiques : fractionner les apports d'engrais selon les besoins des plantes ; éviter les excès avant les pluies ou l'irrigation ; utiliser du compost ou une irrigation localisée (goutte à goutte) ; éloigner les puits des zones fortement fertilisées."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

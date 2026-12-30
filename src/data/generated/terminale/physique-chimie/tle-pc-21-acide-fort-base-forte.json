@@ -260,6 +260,19 @@
         "3) Acide fort : $\\text{pH}_S = -\\log C_S = -\\log(0{,}075) \\approx 1{,}1$. La masse par litre vaut $C_0 \\times M = 0{,}75 \\times 36{,}5 \\approx 27\\text{ g.L}^{-1}$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Application",
+      "titre": "Dosage de la soude d'une savonnière artisanale de Thiès",
+      "enonce": "Une savonnière de Thiès prépare une solution de soude (hydroxyde de sodium) pour fabriquer du savon. Pour connaître sa concentration, un technicien dilue $20$ fois la solution commerciale $S_0$ en solution $S$, puis dose un prélèvement de $V_b = 20{,}0\\text{ mL}$ de $S$ par de l'acide chlorhydrique de concentration $C_a = 0{,}100\\text{ mol.L}^{-1}$. L'équivalence est obtenue pour un volume $V_{aE} = 15{,}0\\text{ mL}$. On donne $M(\\text{NaOH}) = 40\\text{ g.mol}^{-1}$. Valeurs choisies pour l'exercice.\n1) Écrire l'équation de la réaction de dosage et la relation à l'équivalence.\n2) Calculer la concentration de $S$ puis de $S_0$ et la masse de soude par litre de $S_0$.\n3) Quelle est la valeur du pH à l'équivalence ? Quel indicateur coloré choisir : hélianthine ($3{,}1$-$4{,}4$), bleu de bromothymol ($6{,}0$-$7{,}6$) ou phénolphtaléine ($8{,}2$-$10{,}0$) ?\n4) Calculer le pH après ajout de $10{,}0\\text{ mL}$ d'acide.",
+      "corrige_etapes": [
+        "1) $\\text{H}_3\\text{O}^+ + \\text{HO}^- \\to 2\\,\\text{H}_2\\text{O}$. À l'équivalence, les quantités de matière sont égales : $C_a V_{aE} = C_b V_b$.",
+        "2) $C_b = \\frac{C_a V_{aE}}{V_b} = \\frac{0{,}100 \\times 15{,}0}{20{,}0} = 0{,}075\\text{ mol.L}^{-1}$. $C_0 = 20 \\times 0{,}075 = 1{,}5\\text{ mol.L}^{-1}$ et $m = C_0 M = 1{,}5 \\times 40 = 60\\text{ g.L}^{-1}$.",
+        "3) Le dosage met en jeu un acide fort et une base forte : à l'équivalence, la solution ne contient que des ions $\\text{Na}^+$ et $\\text{Cl}^-$ spectateurs, donc $pH = 7$ à $25^\\circ\\text{C}$. Le bleu de bromothymol (zone de virage de $6{,}0$ à $7{,}6$) convient.",
+        "4) Avant l'équivalence, les ions hydroxyde sont en excès : $n(\\text{HO}^-)_{restant} = 0{,}075 \\times 20{,}0 - 0{,}100 \\times 10{,}0 = 1{,}5 - 1{,}0 = 0{,}50\\text{ mmol}$ dans $30{,}0\\text{ mL}$, soit $[\\text{HO}^-] \\approx 1{,}7 \\times 10^{-2}\\text{ mol.L}^{-1}$ et $pH = 14 + \\log(1{,}7 \\times 10^{-2}) \\approx 12{,}2$."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

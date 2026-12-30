@@ -284,6 +284,19 @@
         "3) $B = B_h \\implies I = \\frac{B_h L}{\\mu_0 N} = \\frac{3 \\times 10^{-5} \\times 0{,}50}{4\\pi \\times 10^{-7} \\times 500} \\approx 2{,}4 \\times 10^{-2}\\text{ A} = 24\\text{ mA}$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Application",
+      "titre": "Une boussole près d'un câble d'alimentation dans un atelier de Mbour",
+      "enonce": "Dans un atelier de Mbour, une boussole est posée à $d = 10\\text{ cm}$ d'un long câble rectiligne vertical qui alimente un groupe électrogène. Sans courant, l'aiguille s'oriente selon la composante horizontale du champ magnétique terrestre, de valeur $B_H = 3{,}0 \\times 10^{-5}\\text{ T}$ (valeur choisie). Lorsque le câble est parcouru par un courant d'intensité $I$, il crée en un point à la distance $d$ un champ de valeur $B = \\frac{\\mu_0 I}{2\\pi d} = 2 \\times 10^{-7} \\times \\frac{I}{d}$ (en teslas, avec $I$ en ampères et $d$ en mètres), perpendiculaire à $B_H$ dans le plan horizontal.\n1) Calculer la valeur du champ créé par le câble pour $I = 15\\text{ A}$.\n2) L'aiguille dévie d'un angle $\\theta$ tel que $\\tan\\theta = \\frac{B}{B_H}$. Calculer $\\theta$.\n3) On double l'intensité du courant. Calculer la nouvelle déviation.\n4) Comment l'aiguille réagit-elle si l'on inverse le sens du courant ?",
+      "corrige_etapes": [
+        "1) $B = 2 \\times 10^{-7} \\times \\frac{15}{0{,}10} = 3{,}0 \\times 10^{-5}\\text{ T}$.",
+        "2) $\\tan\\theta = \\frac{3{,}0 \\times 10^{-5}}{3{,}0 \\times 10^{-5}} = 1$, donc $\\theta = 45^\\circ$ : l'aiguille s'oriente suivant la direction du champ total, somme vectorielle des deux champs perpendiculaires.",
+        "3) Pour $I = 30\\text{ A}$, $B = 6{,}0 \\times 10^{-5}\\text{ T}$ et $\\tan\\theta = 2$, donc $\\theta \\approx 63^\\circ$. Doubler l'intensité double $B$, mais la déviation ne double pas : $\\theta$ n'est pas proportionnel à $B$.",
+        "4) Le champ créé par le câble change de sens (règle de la main droite) : l'aiguille dévie du même angle, mais de l'autre côté de la direction nord-sud."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

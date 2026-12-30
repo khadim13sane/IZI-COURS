@@ -280,6 +280,19 @@
         "5) Dans une eau dure riche en ions calcium, l'ion oléate précipite : $2\\,\\text{C}_{17}\\text{H}_{33}\\text{COO}^- + \\text{Ca}^{2+} \\longrightarrow \\left(\\text{C}_{17}\\text{H}_{33}\\text{COO}\\right)_2\\text{Ca}\\ (s)$. Le savon est consommé sous forme d'un précipité (le dépôt) et ne mousse plus tant que tous les ions $\\text{Ca}^{2+}$ ne sont pas précipités."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 9,
+      "type": "Application",
+      "titre": "Désinfecter avec de l'eau de Javel lors d'un grand rassemblement",
+      "enonce": "Lors d'un grand rassemblement religieux, les équipes d'hygiène désinfectent les sanitaires avec de l'eau de Javel diluée. L'eau de Javel du commerce contient $2{,}6\\ \\%$ de chlore actif ; la solution de désinfection recommandée contient $0{,}5\\ \\%$ de chlore actif. L'ion hypochlorite $\\text{ClO}^-$ est le principe actif. Valeurs choisies pour l'exercice.\n1) Quelle est la différence entre un antiseptique et un désinfectant ? Dans quelle catégorie classer l'eau de Javel utilisée sur des sanitaires ?\n2) Calculer le facteur de dilution puis le volume d'eau de Javel du commerce à prélever pour préparer $10\\text{ L}$ de solution de désinfection.\n3) Une équipe mélange par erreur de l'eau de Javel et un détartrant acide (acide chlorhydrique) : il se forme du dichlore $\\text{Cl}_2$, gaz toxique. Écrire l'équation $\\text{ClO}^- + \\text{Cl}^- + 2\\text{H}^+ \\to \\text{Cl}_2 + \\text{H}_2\\text{O}$ et donner la consigne de sécurité.\n4) Pourquoi l'eau de Javel est-elle un oxydant efficace contre les microbes ?",
+      "corrige_etapes": [
+        "1) Un antiseptique s'applique sur les tissus vivants (peau, plaies) pour détruire ou arrêter la prolifération des microbes sans léser les tissus ; un désinfectant s'applique sur des surfaces ou des objets inertes. L'eau de Javel, irritante et corrosive pour les tissus, est un désinfectant : elle sert pour les sanitaires, le sol et le matériel.",
+        "2) Facteur de dilution : $\\frac{2{,}6}{0{,}5} = 5{,}2$. Volume à prélever : $V_0 = \\frac{10}{5{,}2} \\approx 1{,}9\\text{ L}$ d'eau de Javel, complété avec de l'eau jusqu'à $10\\text{ L}$ (environ $8{,}1\\text{ L}$ d'eau).",
+        "3) L'équation est $\\text{ClO}^- + \\text{Cl}^- + 2\\,\\text{H}^+ \\to \\text{Cl}_2 + \\text{H}_2\\text{O}$. Le dichlore est un gaz irritant et toxique : il ne faut jamais mélanger l'eau de Javel avec un produit acide, ni avec un autre produit d'entretien, et il faut aérer les locaux.",
+        "4) L'ion hypochlorite est un oxydant fort : il oxyde les constituants des microorganismes (protéines, acides nucléiques), ce qui les détruit ou les rend inactifs."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

@@ -334,6 +334,18 @@
         "5) L'oxydation ménagée de l'éthanol (alcool primaire) donne d'abord l'éthanal $\\text{CH}_3\\text{CHO}$, puis, avec un excès d'oxydant, l'acide éthanoïque $\\text{CH}_3\\text{COOH}$ : c'est la formation du vinaigre. L'équation globale s'écrit $\\text{CH}_3\\text{CH}_2\\text{OH} + \\text{O}_2 \\longrightarrow \\text{CH}_3\\text{COOH} + \\text{H}_2\\text{O}$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 9,
+      "type": "Application",
+      "titre": "Identifier trois solvants isomères par oxydation ménagée dans un laboratoire de Dakar",
+      "enonce": "Un laboratoire d'analyse de Dakar contrôle trois flacons de solvant non étiquetés, A, B et C, qui sont les trois alcools isomères de formule $\\text{C}_4\\text{H}_{10}\\text{O}$ suivants : butan-1-ol, butan-2-ol et 2-méthylpropan-2-ol. On les oxyde séparément par une solution acidifiée de permanganate de potassium.\n- Flacon A : oxydation en deux étapes, formation d'un aldéhyde puis d'un acide carboxylique\n- Flacon B : formation d'un composé qui donne un test positif à la 2,4-DNPH mais négatif à la liqueur de Fehling\n- Flacon C : aucune oxydation\n1) Donner la formule semi-développée et la classe de chacun des trois alcools.\n2) Identifier A, B et C en justifiant.\n3) On oxyde $7{,}4\\text{ g}$ de l'alcool A par un excès de permanganate. Écrire la formule du produit final, calculer la masse théorique obtenue puis la masse réellement obtenue pour un rendement de $80\\ \\%$. On donne $M(\\text{C}) = 12$, $M(\\text{H}) = 1$, $M(\\text{O}) = 16\\text{ g.mol}^{-1}$.",
+      "corrige_etapes": [
+        "1) Butan-1-ol : $\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{CH}_2\\text{OH}$, alcool primaire. Butan-2-ol : $\\text{CH}_3\\text{CH}_2\\text{CH(OH)CH}_3$, alcool secondaire. 2-méthylpropan-2-ol : $(\\text{CH}_3)_3\\text{COH}$, alcool tertiaire.",
+        "2) A est le butan-1-ol : un alcool primaire s'oxyde en aldéhyde puis en acide carboxylique. B est le butan-2-ol : un alcool secondaire s'oxyde en cétone (butanone), qui réagit avec la 2,4-DNPH mais pas avec la liqueur de Fehling. C est le 2-méthylpropan-2-ol : un alcool tertiaire ne s'oxyde pas (le carbone fonctionnel ne porte pas d'hydrogène).",
+        "3) Le produit final est l'acide butanoïque $\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{COOH}$ ($\\text{C}_4\\text{H}_8\\text{O}_2$, $M = 88\\text{ g.mol}^{-1}$). $M(\\text{C}_4\\text{H}_{10}\\text{O}) = 74\\text{ g.mol}^{-1}$, donc $n = \\frac{7{,}4}{74} = 0{,}10\\text{ mol}$. Masse théorique : $0{,}10 \\times 88 = 8{,}8\\text{ g}$. Masse obtenue : $0{,}80 \\times 8{,}8 \\approx 7{,}0\\text{ g}$."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

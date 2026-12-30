@@ -302,6 +302,19 @@
         "3) $T_L = 2\\pi\\sqrt{\\frac{\\ell}{g_L}} = 2\\pi\\sqrt{\\frac{1{,}00}{1{,}6}} \\approx 5{,}0\\text{ s}$ : la période est environ $2{,}5$ fois plus grande."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Application",
+      "titre": "Balance à ressort d'une vendeuse de poisson à Soumbédioune",
+      "enonce": "Sur la plage de Soumbédioune, à Dakar, une vendeuse pèse le poisson avec une balance à ressort. Le ressort, de raideur $k = 200\\text{ N.m}^{-1}$ et de masse négligeable, est suspendu verticalement ; on accroche un panier avec son poisson, de masse totale $m = 1{,}5\\text{ kg}$. On prend $g = 9{,}8\\text{ m.s}^{-2}$. Valeurs choisies pour l'exercice.\n1) Calculer l'allongement du ressort à l'équilibre.\n2) On tire le panier de $2{,}0\\text{ cm}$ vers le bas puis on le lâche sans vitesse. Établir l'équation différentielle du mouvement autour de la position d'équilibre et calculer la période.\n3) Calculer la vitesse maximale et l'énergie mécanique de l'oscillateur.\n4) Quelle serait la période avec une masse de $3{,}0\\text{ kg}$ ?",
+      "corrige_etapes": [
+        "1) À l'équilibre, $k\\Delta\\ell = mg$, donc $\\Delta\\ell = \\frac{1{,}5 \\times 9{,}8}{200} \\approx 7{,}4 \\times 10^{-2}\\text{ m}$, soit $7{,}4\\text{ cm}$.",
+        "2) La deuxième loi de Newton selon l'axe vertical, avec $x$ l'écart à l'équilibre, donne $m\\ddot{x} = -kx$ (le poids est compensé par la tension statique), soit $\\ddot{x} + \\frac{k}{m}x = 0$. La pulsation est $\\omega_0 = \\sqrt{\\frac{k}{m}} = \\sqrt{\\frac{200}{1{,}5}} \\approx 11{,}5\\text{ rad.s}^{-1}$ et la période $T_0 = 2\\pi\\sqrt{\\frac{m}{k}} \\approx 0{,}54\\text{ s}$.",
+        "3) $v_{max} = A\\omega_0 = 0{,}020 \\times 11{,}5 \\approx 0{,}23\\text{ m.s}^{-1}$ ; $\\mathcal{E}_m = \\frac{1}{2}kA^2 = \\frac{1}{2} \\times 200 \\times (0{,}020)^2 = 4{,}0 \\times 10^{-2}\\text{ J}$.",
+        "4) $T_0' = 2\\pi\\sqrt{\\frac{3{,}0}{200}} \\approx 0{,}77\\text{ s}$. Doubler la masse multiplie la période par $\\sqrt{2}$."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

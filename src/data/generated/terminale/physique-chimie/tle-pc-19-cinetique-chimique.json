@@ -257,6 +257,19 @@
         "3) La température est un facteur cinétique : la chaleur (très présente à Dakar une grande partie de l'année) augmente $k$ et accélère la décomposition ; la lumière favorise aussi la décomposition du peroxyde d'hydrogène. Conserver au frais et à l'abri de la lumière ralentit la perte d'efficacité du produit."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Application",
+      "titre": "Vieillissement d'une eau de Javel stockée au soleil",
+      "enonce": "Dans une boutique de Dakar, un bidon d'eau de Javel est stocké à l'extérieur, à la chaleur. L'ion hypochlorite $\\text{ClO}^-$, principe actif, se décompose lentement. On suit sa concentration (valeurs choisies pour l'exercice).\n- Durée t (jours) : 0 | 10 | 20 | 30\n- Concentration [ClO-] (mol/L) : 0,80 | 0,64 | 0,51 | 0,41\n1) Montrer que cette décomposition suit une loi de vitesse du premier ordre et déterminer la constante de vitesse $k$ (en $\\text{jour}^{-1}$).\n2) Calculer le temps de demi-réaction.\n3) Calculer la vitesse volumique de disparition à $t = 0$.\n4) Au bout de combien de temps la concentration est-elle divisée par $4$ ? Quel conseil donner pour le stockage ?",
+      "corrige_etapes": [
+        "1) Pour un ordre $1$, $\\ln[\\text{ClO}^-]$ est une fonction affine du temps. On trouve $\\ln 0{,}80 = -0{,}223$, $\\ln 0{,}64 = -0{,}446$, $\\ln 0{,}51 = -0{,}673$, $\\ln 0{,}41 = -0{,}892$ : la pente est constante, voisine de $-0{,}022\\text{ jour}^{-1}$. Donc $k \\approx 0{,}022\\text{ jour}^{-1}$.",
+        "2) $t_{1/2} = \\frac{\\ln 2}{k} = \\frac{0{,}693}{0{,}0223} \\approx 31\\text{ jours}$ (la concentration passe de $0{,}80$ à $0{,}40\\text{ mol.L}^{-1}$ en un peu plus de $30$ jours).",
+        "3) $v = k\\,[\\text{ClO}^-]_0 = 0{,}0223 \\times 0{,}80 \\approx 1{,}8 \\times 10^{-2}\\text{ mol.L}^{-1}.\\text{jour}^{-1}$.",
+        "4) Diviser par $4$ revient à deux temps de demi-réaction : $t = 2t_{1/2} = \\frac{\\ln 4}{k} \\approx 62\\text{ jours}$. La chaleur et la lumière accélèrent la décomposition : il faut stocker l'eau de Javel à l'abri du soleil, dans un récipient fermé et frais, et ne pas la conserver trop longtemps."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

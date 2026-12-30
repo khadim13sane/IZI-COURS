@@ -145723,6 +145723,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "3) $\\dot{x} = -0,4\\pi\\sin(10\\pi t + \\frac{\\pi}{3})$, $\\ddot{x} = -4\\pi^2\\cos(10\\pi t + \\frac{\\pi}{3}) = -100\\pi^2 x(t)$, d’où $\\ddot{x} + 100\\pi^2 x = 0$."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Une rame de TER entre deux gares de la ligne Dakar–Diamniadio",
+        "enonce": "Une rame de TER relie deux gares distantes de $6{,}0\\text{ km}$ en ligne droite. Valeurs choisies pour l'exercice. Le mouvement comporte trois phases : accélération constante depuis l'arrêt pendant $50\\text{ s}$ jusqu'à $100\\text{ km.h}^{-1}$ ; vitesse constante ; freinage à décélération constante de valeur $0{,}50\\text{ m.s}^{-2}$ jusqu'à l'arrêt en gare.\n1) Convertir $100\\text{ km.h}^{-1}$ en $\\text{m.s}^{-1}$ et calculer l'accélération de la phase 1.\n2) Calculer la distance parcourue et la durée de la phase de freinage.\n3) Calculer la distance parcourue pendant la phase 1, puis la durée de la phase à vitesse constante.\n4) Calculer la durée totale du trajet et la vitesse moyenne en $\\text{km.h}^{-1}$.",
+        "corrige_etapes": [
+          "1) $v = \\frac{100}{3{,}6} \\approx 27{,}8\\text{ m.s}^{-1}$ ; $a_1 = \\frac{27{,}8}{50} \\approx 0{,}556\\text{ m.s}^{-2}$.",
+          "2) Freinage : $t_3 = \\frac{v}{a} = \\frac{27{,}8}{0{,}50} \\approx 55{,}6\\text{ s}$ ; $d_3 = \\frac{v^2}{2a} = \\frac{27{,}8^2}{2 \\times 0{,}50} \\approx 772\\text{ m}$.",
+          "3) Phase 1 : $d_1 = \\frac{1}{2} a_1 t_1^2 = \\frac{1}{2} \\times 0{,}556 \\times 50^2 \\approx 694\\text{ m}$. Phase 2 : $d_2 = 6\\,000 - 694 - 772 \\approx 4\\,534\\text{ m}$, donc $t_2 = \\frac{4\\,534}{27{,}8} \\approx 163\\text{ s}$.",
+          "4) $T = 50 + 163 + 55{,}6 \\approx 269\\text{ s}$, soit environ $4{,}5\\text{ min}$. $v_{moy} = \\frac{6\\,000}{269} \\approx 22{,}3\\text{ m.s}^{-1} \\approx 80\\text{ km.h}^{-1}$, inférieure à la vitesse de croisière puisque les phases d'accélération et de freinage ralentissent la moyenne."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -146256,6 +146269,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "3) Moteur coupé, seule la force de frottement agit : $-f = ma'$, d'où $a' = -\\frac{3\\,000}{12\\,000} = -0{,}25\\text{ m.s}^{-2}$. Le camion s'arrête quand $v' = 10 - 0{,}25\\,\\Delta t = 0$, soit $\\Delta t = 40\\text{ s}$. La distance d'arrêt est $d' = \\frac{v^2}{2|a'|} = \\frac{100}{0{,}5} = 200\\text{ m}$."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Application",
+        "titre": "Une charrette tirée par un cheval sur une piste sableuse",
+        "enonce": "Dans un village du Sine, un cheval tire une charrette chargée de sacs de mil. L'ensemble a une masse $m = 450\\text{ kg}$. Les traits de l'attelage font un angle $\\alpha = 15^\\circ$ avec l'horizontale ; la force de traction a pour valeur $F = 900\\text{ N}$. La piste, plane et horizontale, exerce des frottements équivalents à une force constante $f = 650\\text{ N}$ opposée au mouvement. On prend $g = 9{,}8\\text{ m.s}^{-2}$. Valeurs choisies pour l'exercice. La charrette part du repos.\n1) Faire le bilan des forces et appliquer la deuxième loi de Newton selon l'horizontale pour calculer l'accélération.\n2) Calculer la valeur de la réaction normale du sol.\n3) Calculer la vitesse et la distance parcourue au bout de $6{,}0\\text{ s}$.\n4) Le cheval cesse de tirer à cet instant. Calculer la distance parcourue avant l'arrêt, en supposant $f$ inchangée.",
+        "corrige_etapes": [
+          "1) Forces : poids $\\vec{P}$, réaction normale $\\vec{R}$, traction $\\vec{F}$, frottement $\\vec{f}$. Selon l'horizontale : $F\\cos\\alpha - f = ma$, donc $a = \\frac{900\\cos 15^\\circ - 650}{450} = \\frac{869 - 650}{450} \\approx 0{,}49\\text{ m.s}^{-2}$.",
+          "2) Selon la verticale, le mouvement étant horizontal : $R + F\\sin\\alpha - mg = 0$, donc $R = 450 \\times 9{,}8 - 900\\sin 15^\\circ = 4\\,410 - 233 \\approx 4\\,177\\text{ N}$. La traction oblique soulage légèrement le sol.",
+          "3) $v = at = 0{,}487 \\times 6{,}0 \\approx 2{,}9\\text{ m.s}^{-1}$ (environ $10{,}5\\text{ km.h}^{-1}$) ; $x = \\frac{1}{2}at^2 = \\frac{1}{2} \\times 0{,}487 \\times 36 \\approx 8{,}8\\text{ m}$.",
+          "4) Sans traction, $-f = ma'$, donc $a' = -\\frac{650}{450} \\approx -1{,}44\\text{ m.s}^{-2}$. La distance d'arrêt vaut $d = \\frac{v^2}{2|a'|} = \\frac{2{,}92^2}{2 \\times 1{,}44} \\approx 3{,}0\\text{ m}$, atteinte en environ $2{,}0\\text{ s}$."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -146759,6 +146785,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "3) Pour $x = 9{,}15\\text{ m}$ : $y = -\\frac{10}{2 \\times 400 \\times 0{,}75} \\times 9{,}15^2 + 0{,}577 \\times 9{,}15 \\approx -1{,}40 + 5{,}28 \\approx 3{,}9\\text{ m}$. Comme $3{,}9\\text{ m} > 1{,}80\\text{ m}$, le ballon passe largement au-dessus du mur."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Application",
+        "titre": "Chargement de sacs d'arachide sur la rampe d'un camion",
+        "enonce": "Dans un port de Kaolack, des dockers chargent des sacs d'arachide de $50\\text{ kg}$ sur un camion à l'aide d'une rampe inclinée de $\\alpha = 20^\\circ$ sur l'horizontale et longue de $3{,}0\\text{ m}$. Le coefficient de frottement entre le sac et la rampe est $\\mu = 0{,}30$ (frottement de glissement). On prend $g = 9{,}8\\text{ m.s}^{-2}$. Valeurs choisies pour l'exercice.\n1) Un sac est lâché sans vitesse en haut de la rampe. Montrer qu'il glisse et calculer son accélération.\n2) Calculer la durée de la descente et la vitesse en bas.\n3) Pour monter un sac à vitesse constante, un docker tire parallèlement à la rampe. Calculer la valeur de la force à exercer.",
+        "corrige_etapes": [
+          "1) Le sac glisse si la composante du poids selon la rampe dépasse le frottement : $mg\\sin\\alpha = 168\\text{ N}$ contre $\\mu mg\\cos\\alpha = 138\\text{ N}$, donc il glisse. Selon la rampe : $ma = mg\\sin\\alpha - \\mu mg\\cos\\alpha$, d'où $a = g(\\sin\\alpha - \\mu\\cos\\alpha) = 9{,}8\\,(0{,}342 - 0{,}282) \\approx 0{,}59\\text{ m.s}^{-2}$.",
+          "2) $L = \\frac{1}{2}at^2$ donne $t = \\sqrt{\\frac{2 \\times 3{,}0}{0{,}589}} \\approx 3{,}2\\text{ s}$. La vitesse en bas est $v = \\sqrt{2aL} = \\sqrt{2 \\times 0{,}589 \\times 3{,}0} \\approx 1{,}9\\text{ m.s}^{-1}$.",
+          "3) À vitesse constante, la somme des forces est nulle. En montée, le frottement s'oppose au mouvement et est dirigé vers le bas de la rampe : $F = mg\\sin\\alpha + \\mu mg\\cos\\alpha = 50 \\times 9{,}8\\,(0{,}342 + 0{,}282) \\approx 306\\text{ N}$."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -147259,6 +147297,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "2) Le système est le satellite, soumis à la seule force de gravitation $\\vec{F} = m\\,\\vec{g}(h)$, dirigée vers le centre de la Terre. La deuxième loi de Newton donne $\\vec{a} = \\vec{g}(h)$ : l'accélération est centripète et de valeur constante. La composante tangentielle $a_t = \\frac{dv}{dt}$ est nulle, donc $v$ est constante : le mouvement est circulaire uniforme. Avec $a = \\frac{v^2}{r} = g(h)$ et $r = R + h$ : $v = \\sqrt{g(h)\\,r} = R\\sqrt{\\frac{g_0}{R+h}} \\approx 7\\,627\\text{ m.s}^{-1} \\approx 2{,}75 \\times 10^{4}\\text{ km.h}^{-1}$.",
           "3) $T = \\frac{2\\pi r}{v} = \\frac{2\\pi \\times 6{,}9 \\times 10^{6}}{7\\,627} \\approx 5\\,684\\text{ s} \\approx 94{,}7\\text{ min}$. En un jour ($86\\,400\\text{ s}$), le satellite effectue $\\frac{86\\,400}{5\\,684} \\approx 15{,}2$ révolutions, soit environ 15 passages par jour autour de la Terre.",
           "4) $\\frac{T^2}{r^3} = \\frac{(5\\,684)^2}{(6{,}9 \\times 10^{6})^3} \\approx 9{,}83 \\times 10^{-14}\\text{ s}^2.\\text{m}^{-3}$ et $\\frac{4\\pi^2}{g_0 R^2} = \\frac{39{,}48}{9{,}8 \\times (6{,}4 \\times 10^{6})^2} \\approx 9{,}83 \\times 10^{-14}\\text{ s}^2.\\text{m}^{-3}$. Les deux valeurs sont égales : la troisième loi de Kepler $\\frac{T^2}{r^3} = \\frac{4\\pi^2}{G M_T}$ est vérifiée."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Application",
+        "titre": "Pourquoi les paraboles de Dakar visent-elles un point fixe du ciel ?",
+        "enonce": "Les antennes paraboliques installées sur les toits de Dakar restent pointées vers un même point du ciel : elles visent un satellite géostationnaire. On donne : constante $\\mathcal{G}M_T = 3{,}986 \\times 10^{14}\\text{ m}^3.\\text{s}^{-2}$ ; rayon de la Terre $R_T = 6\\,378\\text{ km}$ ; période de rotation de la Terre sur elle-même $T = 86\\,164\\text{ s}$ (jour sidéral).\n1) Quelles conditions doit remplir un satellite pour être géostationnaire ?\n2) Établir l'expression de la vitesse d'un satellite en orbite circulaire de rayon $r$ autour de la Terre, puis celle de sa période.\n3) En déduire le rayon de l'orbite géostationnaire puis son altitude.\n4) Calculer la vitesse du satellite sur son orbite.",
+        "corrige_etapes": [
+          "1) Il doit être en orbite circulaire dans le plan équatorial, tourner dans le même sens que la Terre et avoir une période égale à $T = 86\\,164\\text{ s}$ : il reste alors au-dessus du même point de l'équateur.",
+          "2) Dans le référentiel géocentrique, la seule force est la gravitation : $\\frac{\\mathcal{G}M_T m}{r^2} = m\\frac{v^2}{r}$, donc $v = \\sqrt{\\frac{\\mathcal{G}M_T}{r}}$. La période est $T = \\frac{2\\pi r}{v}$, soit $T^2 = \\frac{4\\pi^2 r^3}{\\mathcal{G}M_T}$.",
+          "3) $r = \\left(\\frac{\\mathcal{G}M_T T^2}{4\\pi^2}\\right)^{1/3} = \\left(\\frac{3{,}986 \\times 10^{14} \\times 86\\,164^2}{4\\pi^2}\\right)^{1/3} \\approx 4{,}216 \\times 10^7\\text{ m}$. L'altitude est $h = r - R_T \\approx 4{,}216 \\times 10^7 - 6{,}378 \\times 10^6 \\approx 3{,}58 \\times 10^7\\text{ m}$, soit environ $35\\,800\\text{ km}$.",
+          "4) $v = \\frac{2\\pi r}{T} = \\frac{2\\pi \\times 4{,}216 \\times 10^7}{86\\,164} \\approx 3{,}07 \\times 10^3\\text{ m.s}^{-1}$, soit environ $3{,}1\\text{ km.s}^{-1}$."
         ],
         "necessite_schema": false
       }
@@ -147769,6 +147820,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "1) $B = \\mu_0\\frac{N}{L}I = 4\\pi \\times 10^{-7} \\times \\frac{500}{0{,}50} \\times 2{,}0 \\approx 2{,}5 \\times 10^{-3}\\text{ T} = 2{,}5\\text{ mT}$.",
           "2) Les deux champs sont perpendiculaires. L'aiguille s'oriente suivant le champ résultant, d'où $\\tan\\theta = \\frac{B}{B_h} = \\frac{2{,}5 \\times 10^{-3}}{3 \\times 10^{-5}} \\approx 84$, soit $\\theta \\approx 89°$ : l'aiguille s'aligne presque sur l'axe du solénoïde.",
           "3) $B = B_h \\implies I = \\frac{B_h L}{\\mu_0 N} = \\frac{3 \\times 10^{-5} \\times 0{,}50}{4\\pi \\times 10^{-7} \\times 500} \\approx 2{,}4 \\times 10^{-2}\\text{ A} = 24\\text{ mA}$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Application",
+        "titre": "Une boussole près d'un câble d'alimentation dans un atelier de Mbour",
+        "enonce": "Dans un atelier de Mbour, une boussole est posée à $d = 10\\text{ cm}$ d'un long câble rectiligne vertical qui alimente un groupe électrogène. Sans courant, l'aiguille s'oriente selon la composante horizontale du champ magnétique terrestre, de valeur $B_H = 3{,}0 \\times 10^{-5}\\text{ T}$ (valeur choisie). Lorsque le câble est parcouru par un courant d'intensité $I$, il crée en un point à la distance $d$ un champ de valeur $B = \\frac{\\mu_0 I}{2\\pi d} = 2 \\times 10^{-7} \\times \\frac{I}{d}$ (en teslas, avec $I$ en ampères et $d$ en mètres), perpendiculaire à $B_H$ dans le plan horizontal.\n1) Calculer la valeur du champ créé par le câble pour $I = 15\\text{ A}$.\n2) L'aiguille dévie d'un angle $\\theta$ tel que $\\tan\\theta = \\frac{B}{B_H}$. Calculer $\\theta$.\n3) On double l'intensité du courant. Calculer la nouvelle déviation.\n4) Comment l'aiguille réagit-elle si l'on inverse le sens du courant ?",
+        "corrige_etapes": [
+          "1) $B = 2 \\times 10^{-7} \\times \\frac{15}{0{,}10} = 3{,}0 \\times 10^{-5}\\text{ T}$.",
+          "2) $\\tan\\theta = \\frac{3{,}0 \\times 10^{-5}}{3{,}0 \\times 10^{-5}} = 1$, donc $\\theta = 45^\\circ$ : l'aiguille s'oriente suivant la direction du champ total, somme vectorielle des deux champs perpendiculaires.",
+          "3) Pour $I = 30\\text{ A}$, $B = 6{,}0 \\times 10^{-5}\\text{ T}$ et $\\tan\\theta = 2$, donc $\\theta \\approx 63^\\circ$. Doubler l'intensité double $B$, mais la déviation ne double pas : $\\theta$ n'est pas proportionnel à $B$.",
+          "4) Le champ créé par le câble change de sens (règle de la main droite) : l'aiguille dévie du même angle, mais de l'autre côté de la direction nord-sud."
         ],
         "necessite_schema": false
       }
@@ -148285,6 +148349,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "4) Les points d'impact sont distants de $2R$ de leur point d'entrée : l'écart est $2(R_{14} - R_{12}) = 2 \\times (5{,}81 - 4{,}98) \\times 10^{-2} \\approx 1{,}7 \\times 10^{-2}\\text{ m} = 1{,}7\\text{ cm}$. Les deux isotopes arrivent en deux endroits distincts de la plaque, que l'on peut équiper de deux détecteurs : on compte séparément les atomes de $^{14}\\text{C}$ et de $^{12}\\text{C}$, et le rapport des deux donne l'âge de l'échantillon."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 9,
+        "type": "Application",
+        "titre": "Tube cathodique : des électrons accélérés puis déviés par un champ magnétique",
+        "enonce": "Dans un atelier de réparation de Dakar, un technicien étudie le canon à électrons d'un vieux téléviseur à tube cathodique. Les électrons, émis avec une vitesse négligeable, sont accélérés par une tension $U = 2{,}0\\text{ kV}$, puis pénètrent dans un champ magnétique uniforme $B = 1{,}0 \\times 10^{-3}\\text{ T}$, perpendiculaire à leur vitesse. On donne $e = 1{,}60 \\times 10^{-19}\\text{ C}$ et $m = 9{,}11 \\times 10^{-31}\\text{ kg}$ ; le poids est négligeable.\n1) Calculer la vitesse des électrons à la sortie de la zone d'accélération.\n2) Montrer que le mouvement dans le champ magnétique est circulaire et uniforme, et calculer le rayon de la trajectoire.\n3) Calculer la période de rotation. Dépend-elle de la vitesse ?",
+        "corrige_etapes": [
+          "1) Le théorème de l'énergie cinétique entre les plaques donne $\\frac{1}{2}mv^2 = eU$, donc $v = \\sqrt{\\frac{2eU}{m}} = \\sqrt{\\frac{2 \\times 1{,}60 \\times 10^{-19} \\times 2\\,000}{9{,}11 \\times 10^{-31}}} \\approx 2{,}65 \\times 10^7\\text{ m.s}^{-1}$.",
+          "2) La force de Lorentz $\\vec{F} = -e\\vec{v} \\wedge \\vec{B}$ est perpendiculaire à la vitesse : elle ne travaille pas, donc la vitesse est constante en valeur. L'accélération est centripète, de valeur $a = \\frac{evB}{m}$, ce qui correspond à un mouvement circulaire uniforme de rayon $R = \\frac{mv}{eB} = \\frac{9{,}11 \\times 10^{-31} \\times 2{,}65 \\times 10^7}{1{,}60 \\times 10^{-19} \\times 1{,}0 \\times 10^{-3}} \\approx 0{,}15\\text{ m}$, soit $15\\text{ cm}$.",
+          "3) $T = \\frac{2\\pi R}{v} = \\frac{2\\pi m}{eB} \\approx 3{,}6 \\times 10^{-8}\\text{ s}$, soit environ $36\\text{ ns}$. La période ne dépend pas de la vitesse : des électrons plus rapides décrivent un cercle plus grand dans le même temps."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -148779,6 +148855,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "1) La tige est soumise à son poids $\\vec{P}$ (vertical, vers le bas), à la réaction des rails $\\vec{R}$ (perpendiculaire aux rails, sans frottement) et à la force de Laplace $\\vec{F} = I\\vec{L} \\wedge \\vec{B}$. Comme $\\vec{B}$ est vertical et la tige horizontale, $\\vec{F}$ est horizontale et perpendiculaire à la tige.",
           "2) À l'équilibre, la somme des projections sur la ligne de plus grande pente est nulle : $F\\cos\\alpha - mg\\sin\\alpha = 0$, avec $F = ILB$. D'où $I = \\frac{mg\\tan\\alpha}{LB} = \\frac{0{,}015 \\times 10 \\times \\tan 20°}{0{,}20 \\times 0{,}10} \\approx \\frac{0{,}15 \\times 0{,}364}{0{,}020} \\approx 2{,}7\\text{ A}$.",
           "3) $F = ILB = 2{,}73 \\times 0{,}20 \\times 0{,}10 \\approx 5{,}5 \\times 10^{-2}\\text{ N}$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Application",
+        "titre": "Balance de Laplace dans un lycée de Ziguinchor",
+        "enonce": "Dans un lycée de Ziguinchor, des élèves réalisent une balance de Laplace. Une tige de cuivre horizontale de longueur $\\ell = 20\\text{ cm}$ et de masse $m = 30\\text{ g}$ est suspendue par deux fils conducteurs verticaux. Elle est plongée sur toute sa longueur dans un champ magnétique uniforme vertical de valeur $B = 0{,}050\\text{ T}$ et parcourue par un courant $I = 8{,}0\\text{ A}$. On prend $g = 9{,}8\\text{ m.s}^{-2}$. Valeurs choisies pour l'exercice.\n1) Calculer la valeur de la force de Laplace et préciser sa direction par rapport à $\\vec{B}$ et à la tige.\n2) La tige s'écarte de la verticale d'un angle $\\alpha$ à l'équilibre. Établir la relation entre $\\alpha$, $F$ et $mg$ puis calculer $\\alpha$.\n3) Que se passe-t-il si l'on inverse le sens du courant ?",
+        "corrige_etapes": [
+          "1) $F = BI\\ell\\sin 90^\\circ = 0{,}050 \\times 8{,}0 \\times 0{,}20 = 0{,}080\\text{ N}$. La force est perpendiculaire à la fois au champ vertical et à la tige : elle est horizontale, perpendiculaire à la tige.",
+          "2) La tige est soumise à son poids $\\vec{P}$ (vertical), à la force de Laplace $\\vec{F}$ (horizontale) et à la tension des fils $\\vec{T}$. À l'équilibre, la somme est nulle : $T\\cos\\alpha = mg$ et $T\\sin\\alpha = F$, donc $\\tan\\alpha = \\frac{F}{mg} = \\frac{0{,}080}{0{,}030 \\times 9{,}8} \\approx 0{,}272$, soit $\\alpha \\approx 15^\\circ$.",
+          "3) Le sens de la force s'inverse : la tige s'écarte de la verticale du même angle $\\alpha \\approx 15^\\circ$, mais de l'autre côté."
         ],
         "necessite_schema": false
       }
@@ -149285,6 +149373,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "3) $E_m = \\frac{1}{2}LI_0^2 = \\frac{1}{2} \\times 0{,}20 \\times 0{,}30^2 = 9{,}0 \\times 10^{-3}\\text{ J} = 9{,}0\\text{ mJ}$."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Application",
+        "titre": "Un alternateur d'éolienne : force électromotrice induite dans une bobine tournante",
+        "enonce": "Dans le parc éolien de Taïba Ndiaye, l'énergie du vent fait tourner un alternateur. On étudie un modèle simplifié : une bobine plate de $N = 100$ spires, de surface $S = 5{,}0 \\times 10^{-2}\\text{ m}^2$, tourne à la fréquence de $50\\text{ tr.s}^{-1}$ dans un champ magnétique uniforme $B = 0{,}20\\text{ T}$ perpendiculaire à l'axe de rotation. Le flux à travers la bobine s'écrit $\\Phi = NBS\\cos(\\omega t)$. Valeurs choisies pour l'exercice.\n1) Calculer la pulsation $\\omega$ et la période du mouvement.\n2) Établir l'expression de la force électromotrice induite $e(t)$ et calculer sa valeur maximale.\n3) Calculer la valeur efficace de la tension, sachant que $U_{eff} = \\frac{E_{max}}{\\sqrt{2}}$.\n4) Comment évolue $E_{max}$ si le vent faiblit et divise la fréquence de rotation par deux ?",
+        "corrige_etapes": [
+          "1) $\\omega = 2\\pi f = 2\\pi \\times 50 \\approx 314\\text{ rad.s}^{-1}$ ; $T = \\frac{1}{f} = 20\\text{ ms}$.",
+          "2) D'après la loi de Faraday, $e = -\\frac{d\\Phi}{dt} = NBS\\omega\\sin(\\omega t)$. Valeur maximale : $E_{max} = NBS\\omega = 100 \\times 0{,}20 \\times 5{,}0 \\times 10^{-2} \\times 314 \\approx 314\\text{ V}$.",
+          "3) $U_{eff} = \\frac{314}{\\sqrt{2}} \\approx 222\\text{ V}$, valeur proche de la tension du réseau domestique ($220\\text{ V}$, $50\\text{ Hz}$).",
+          "4) $E_{max}$ est proportionnel à $\\omega$ : il est divisé par deux, de même que la fréquence de la tension produite. Un alternateur directement couplé au réseau doit donc tourner à vitesse régulée pour garder $50\\text{ Hz}$."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -149789,6 +149890,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "3) $E_e = \\frac{1}{2}CE^2 = \\frac{1}{2} \\times 100 \\times 10^{-6} \\times 6{,}0^2 = 1{,}8 \\times 10^{-3}\\text{ J} = 1{,}8\\text{ mJ}$."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Application",
+        "titre": "Minuterie d'éclairage d'un escalier d'immeuble à Dakar",
+        "enonce": "La lumière d'un escalier d'immeuble à Dakar est commandée par une minuterie. Un condensateur de capacité $C = 100\\text{ µF}$, initialement déchargé, se charge à travers un conducteur ohmique de résistance $R = 47\\text{ k}\\Omega$ branché sur une source de tension continue $E = 12\\text{ V}$. Un comparateur éteint la lampe lorsque la tension $u_C$ atteint $8{,}0\\text{ V}$. Valeurs choisies pour l'exercice.\n1) Établir l'équation différentielle vérifiée par $u_C$ et donner sa solution.\n2) Calculer la constante de temps $\\tau$.\n3) Calculer la durée pendant laquelle la lampe reste allumée.\n4) Calculer l'énergie emmagasinée dans le condensateur à la fin de la charge complète.",
+        "corrige_etapes": [
+          "1) Loi des mailles : $E = Ri + u_C$ avec $i = C\\frac{du_C}{dt}$, donc $RC\\frac{du_C}{dt} + u_C = E$. Avec $u_C(0) = 0$, la solution est $u_C(t) = E\\left(1 - e^{-t/\\tau}\\right)$ avec $\\tau = RC$.",
+          "2) $\\tau = RC = 47 \\times 10^3 \\times 100 \\times 10^{-6} = 4{,}7\\text{ s}$.",
+          "3) $u_C(t_1) = 8{,}0$ donne $1 - e^{-t_1/\\tau} = \\frac{8{,}0}{12}$, donc $e^{-t_1/\\tau} = \\frac{1}{3}$ et $t_1 = \\tau\\ln 3 = 4{,}7 \\times 1{,}10 \\approx 5{,}2\\text{ s}$. La lampe reste allumée environ $5\\text{ s}$.",
+          "4) $\\mathcal{E} = \\frac{1}{2}CE^2 = \\frac{1}{2} \\times 100 \\times 10^{-6} \\times 12^2 = 7{,}2 \\times 10^{-3}\\text{ J}$, soit $7{,}2\\text{ mJ}$ (charge $Q = CE = 1{,}2\\text{ mC}$)."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -150282,6 +150396,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "1) À la résonance d'intensité, $f_0 = \\frac{1}{2\\pi\\sqrt{LC}}$, donc $C = \\frac{1}{4\\pi^2f_0^2L} = \\frac{1}{4\\pi^2 \\times (9{,}0 \\times 10^{5})^2 \\times 0{,}20 \\times 10^{-3}} \\approx 1{,}6 \\times 10^{-10}\\text{ F} = 160\\text{ pF}$.",
           "2) $Q = \\frac{L\\omega_0}{R} = \\frac{2\\pi f_0 L}{R} = \\frac{2\\pi \\times 9{,}0 \\times 10^{5} \\times 0{,}20 \\times 10^{-3}}{10} \\approx 113$.",
           "3) $\\Delta f = \\frac{f_0}{Q} = \\frac{900}{113} \\approx 8\\text{ kHz}$. Cette bande est étroite devant la fréquence d'accord : le poste sépare bien deux stations voisines (bonne sélectivité)."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Application",
+        "titre": "Un détecteur de métaux pour la prospection de l'or à Kédougou",
+        "enonce": "Un orpailleur de la région de Kédougou utilise un détecteur de métaux dont l'oscillateur est un circuit $LC$ idéal : une bobine d'inductance $L = 10\\text{ mH}$ et un condensateur de capacité $C$. La fréquence propre du circuit vaut $f_0 = 10\\text{ kHz}$. Valeurs choisies pour l'exercice.\n1) Établir l'équation différentielle vérifiée par la charge $q$ du condensateur et donner l'expression de la période propre $T_0$.\n2) Calculer la capacité $C$ du condensateur.\n3) Près d'un morceau de métal, l'inductance apparente de la bobine diminue de $2\\ \\%$. Calculer la nouvelle fréquence et la variation de fréquence.\n4) Expliquer comment cette variation permet de détecter le métal.",
+        "corrige_etapes": [
+          "1) Loi des mailles : $\\frac{q}{C} + L\\frac{di}{dt} = 0$ avec $i = \\frac{dq}{dt}$, donc $\\frac{d^2q}{dt^2} + \\frac{1}{LC}q = 0$. C'est l'équation d'un oscillateur harmonique de pulsation $\\omega_0 = \\frac{1}{\\sqrt{LC}}$ et de période $T_0 = 2\\pi\\sqrt{LC}$.",
+          "2) $f_0 = \\frac{1}{2\\pi\\sqrt{LC}}$ donne $C = \\frac{1}{4\\pi^2 f_0^2 L} = \\frac{1}{4\\pi^2 \\times (10^4)^2 \\times 0{,}010} \\approx 2{,}5 \\times 10^{-8}\\text{ F} = 25\\text{ nF}$.",
+          "3) $L' = 0{,}98 L = 9{,}8\\text{ mH}$ donc $f' = \\frac{f_0}{\\sqrt{0{,}98}} \\approx 10\\,100\\text{ Hz}$. La variation est $\\Delta f \\approx +100\\text{ Hz}$, soit $+1\\ \\%$.",
+          "4) La fréquence de l'oscillateur augmente dès qu'un métal approche de la bobine. L'appareil compare cette fréquence à la fréquence de référence et signale la différence par un son : c'est ce qui révèle la présence du métal enfoui."
         ],
         "necessite_schema": false
       }
@@ -150812,6 +150939,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "3) $T_L = 2\\pi\\sqrt{\\frac{\\ell}{g_L}} = 2\\pi\\sqrt{\\frac{1{,}00}{1{,}6}} \\approx 5{,}0\\text{ s}$ : la période est environ $2{,}5$ fois plus grande."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Application",
+        "titre": "Balance à ressort d'une vendeuse de poisson à Soumbédioune",
+        "enonce": "Sur la plage de Soumbédioune, à Dakar, une vendeuse pèse le poisson avec une balance à ressort. Le ressort, de raideur $k = 200\\text{ N.m}^{-1}$ et de masse négligeable, est suspendu verticalement ; on accroche un panier avec son poisson, de masse totale $m = 1{,}5\\text{ kg}$. On prend $g = 9{,}8\\text{ m.s}^{-2}$. Valeurs choisies pour l'exercice.\n1) Calculer l'allongement du ressort à l'équilibre.\n2) On tire le panier de $2{,}0\\text{ cm}$ vers le bas puis on le lâche sans vitesse. Établir l'équation différentielle du mouvement autour de la position d'équilibre et calculer la période.\n3) Calculer la vitesse maximale et l'énergie mécanique de l'oscillateur.\n4) Quelle serait la période avec une masse de $3{,}0\\text{ kg}$ ?",
+        "corrige_etapes": [
+          "1) À l'équilibre, $k\\Delta\\ell = mg$, donc $\\Delta\\ell = \\frac{1{,}5 \\times 9{,}8}{200} \\approx 7{,}4 \\times 10^{-2}\\text{ m}$, soit $7{,}4\\text{ cm}$.",
+          "2) La deuxième loi de Newton selon l'axe vertical, avec $x$ l'écart à l'équilibre, donne $m\\ddot{x} = -kx$ (le poids est compensé par la tension statique), soit $\\ddot{x} + \\frac{k}{m}x = 0$. La pulsation est $\\omega_0 = \\sqrt{\\frac{k}{m}} = \\sqrt{\\frac{200}{1{,}5}} \\approx 11{,}5\\text{ rad.s}^{-1}$ et la période $T_0 = 2\\pi\\sqrt{\\frac{m}{k}} \\approx 0{,}54\\text{ s}$.",
+          "3) $v_{max} = A\\omega_0 = 0{,}020 \\times 11{,}5 \\approx 0{,}23\\text{ m.s}^{-1}$ ; $\\mathcal{E}_m = \\frac{1}{2}kA^2 = \\frac{1}{2} \\times 200 \\times (0{,}020)^2 = 4{,}0 \\times 10^{-2}\\text{ J}$.",
+          "4) $T_0' = 2\\pi\\sqrt{\\frac{3{,}0}{200}} \\approx 0{,}77\\text{ s}$. Doubler la masse multiplie la période par $\\sqrt{2}$."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -151310,6 +151450,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "1) $i = \\frac{\\lambda D}{a} = \\frac{650 \\times 10^{-9} \\times 2{,}0}{0{,}50 \\times 10^{-3}} = 2{,}6 \\times 10^{-3}\\text{ m} = 2{,}6\\text{ mm}$.",
           "2) La $k$-ième frange brillante est en $x_k = k\\,i$ ; pour $k = 4$ : $x_4 = 4 \\times 2{,}6 = 10{,}4\\text{ mm}$.",
           "3) $i$ est proportionnel à $\\lambda$ : il diminue. $i' = \\frac{532 \\times 10^{-9} \\times 2{,}0}{0{,}50 \\times 10^{-3}} \\approx 2{,}1\\text{ mm}$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Application",
+        "titre": "Fentes d'Young éclairées par deux radiations dans un lycée de Fatick",
+        "enonce": "Dans un lycée de Fatick, un dispositif de fentes d'Young est éclairé par une source monochromatique orange de longueur d'onde $\\lambda_1 = 600\\text{ nm}$. Les fentes sont distantes de $a = 0{,}30\\text{ mm}$ ; l'écran est à $D = 2{,}0\\text{ m}$ des fentes. Valeurs choisies pour l'exercice.\n1) Établir l'expression de l'interfrange $i$ et calculer sa valeur pour $\\lambda_1$.\n2) On mesure la distance entre la première et la neuvième frange brillante : quelle valeur obtient-on ?\n3) On remplace la source par une radiation violette de longueur d'onde $\\lambda_2 = 400\\text{ nm}$. Calculer le nouvel interfrange.\n4) On éclaire ensuite avec les deux radiations à la fois. À quelle distance de la frange centrale observe-t-on la première coïncidence de franges brillantes ?",
+        "corrige_etapes": [
+          "1) La différence de marche en un point d'abscisse $x$ est $\\delta = \\frac{ax}{D}$ ; les franges brillantes vérifient $\\delta = k\\lambda$, donc $x_k = \\frac{k\\lambda D}{a}$ et $i = \\frac{\\lambda D}{a}$. Pour $\\lambda_1$ : $i_1 = \\frac{600 \\times 10^{-9} \\times 2{,}0}{0{,}30 \\times 10^{-3}} = 4{,}0 \\times 10^{-3}\\text{ m} = 4{,}0\\text{ mm}$.",
+          "2) De la première à la neuvième frange brillante, il y a $8$ interfranges : $8 \\times 4{,}0 = 32\\text{ mm}$.",
+          "3) $i_2 = \\frac{400 \\times 10^{-9} \\times 2{,}0}{0{,}30 \\times 10^{-3}} \\approx 2{,}7\\text{ mm}$. Les franges sont plus serrées avec une longueur d'onde plus courte.",
+          "4) Coïncidence quand $k_1\\lambda_1 = k_2\\lambda_2$ : $600\\,k_1 = 400\\,k_2$, soit $\\frac{k_1}{k_2} = \\frac{2}{3}$. La première coïncidence (hors frange centrale) a lieu pour $k_1 = 2$ et $k_2 = 3$ : $x = 2 \\times 4{,}0 = 8{,}0\\text{ mm}$ (et $3 \\times 2{,}67 = 8{,}0\\text{ mm}$)."
         ],
         "necessite_schema": false
       }
@@ -151826,6 +151979,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "3) Nombre de photons par seconde : $N = \\frac{P}{\\mathcal{E}} = \\frac{5{,}0 \\times 10^{-3}}{3{,}38 \\times 10^{-19}} \\approx 1{,}5 \\times 10^{16}\\text{ s}^{-1}$. Un photon sur $20$ libère un électron : $\\frac{N}{20} \\approx 7{,}4 \\times 10^{14}$ électrons par seconde. L'intensité du courant est $I = \\frac{N}{20}\\,e \\approx 7{,}4 \\times 10^{14} \\times 1{,}6 \\times 10^{-19} \\approx 1{,}2 \\times 10^{-4}\\text{ A} = 0{,}12\\text{ mA}$."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Application",
+        "titre": "Capteur d'ensoleillement d'une ferme solaire du nord du Sénégal",
+        "enonce": "Dans une ferme solaire du nord du Sénégal, un capteur d'ensoleillement contient une cathode dont le travail d'extraction est $W_0 = 2{,}1\\text{ eV}$. On donne $h = 6{,}63 \\times 10^{-34}\\text{ J.s}$, $c = 3{,}00 \\times 10^8\\text{ m.s}^{-1}$, $1\\text{ eV} = 1{,}60 \\times 10^{-19}\\text{ J}$, $m_e = 9{,}11 \\times 10^{-31}\\text{ kg}$. Valeurs choisies pour l'exercice.\n1) Calculer la longueur d'onde seuil $\\lambda_0$ de la cathode. Dans quel domaine se situe-t-elle ?\n2) La cathode reçoit une lumière de longueur d'onde $\\lambda = 450\\text{ nm}$ (bleue). Calculer l'énergie d'un photon en eV. Y a-t-il émission d'électrons ?\n3) Calculer l'énergie cinétique maximale et la vitesse maximale des électrons émis.\n4) Calculer la tension d'arrêt. Que se passe-t-il avec une lumière rouge de $700\\text{ nm}$ très intense ?",
+        "corrige_etapes": [
+          "1) $\\lambda_0 = \\frac{hc}{W_0} = \\frac{6{,}63 \\times 10^{-34} \\times 3{,}00 \\times 10^8}{2{,}1 \\times 1{,}60 \\times 10^{-19}} \\approx 5{,}9 \\times 10^{-7}\\text{ m} = 590\\text{ nm}$, dans le visible (jaune-orangé).",
+          "2) $E = \\frac{hc}{\\lambda} = \\frac{6{,}63 \\times 10^{-34} \\times 3{,}00 \\times 10^8}{450 \\times 10^{-9}} \\approx 4{,}42 \\times 10^{-19}\\text{ J} \\approx 2{,}76\\text{ eV}$. Comme $E > W_0$ (ou $\\lambda < \\lambda_0$), l'effet photoélectrique se produit.",
+          "3) $E_{c,max} = E - W_0 = 2{,}76 - 2{,}10 \\approx 0{,}66\\text{ eV} \\approx 1{,}05 \\times 10^{-19}\\text{ J}$. $v_{max} = \\sqrt{\\frac{2E_{c,max}}{m_e}} = \\sqrt{\\frac{2 \\times 1{,}05 \\times 10^{-19}}{9{,}11 \\times 10^{-31}}} \\approx 4{,}8 \\times 10^{5}\\text{ m.s}^{-1}$.",
+          "4) La tension d'arrêt vérifie $eU_0 = E_{c,max}$, donc $U_0 \\approx 0{,}66\\text{ V}$. Avec une lumière rouge de $700\\text{ nm}$, $\\lambda > \\lambda_0$ : l'énergie d'un photon ($\\approx 1{,}77\\text{ eV}$) est inférieure à $W_0$, et aucune émission n'a lieu, quelle que soit l'intensité : l'énergie est transférée par photons, un par un, et non cumulée."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -152325,6 +152491,19 @@ export const GENERATED_CHAPTERS_RAW = [
         "corrige_etapes": [
           "Écarts depuis $n = 1$ : $E_2 - E_1 = 10,2\\text{ eV}$ ; $E_3 - E_1 = 12,09\\text{ eV}$ ; $E_4 - E_1 = 12,75\\text{ eV} > 12,5\\text{ eV}$.",
           "L’électron peut donc exciter l’atome vers $n = 2$ (il repart avec $12,5 - 10,2 = 2,3\\text{ eV}$) ou vers $n = 3$ (il repart avec $12,5 - 12,09 = 0,41\\text{ eV}$)."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Le spectre de l'hydrogène observé dans un lycée de Louga",
+        "enonce": "Dans un lycée de Louga, des élèves observent au spectroscope la lumière d'un tube contenant de l'hydrogène. Les niveaux d'énergie de l'atome d'hydrogène sont donnés par $E_n = -\\frac{13{,}6}{n^2}\\text{ eV}$ ($n$ entier non nul). On donne $hc = 1\\,240\\text{ eV.nm}$.\n1) Calculer l'énergie des niveaux $n = 1$, $2$, $3$, $4$ et $5$. Que représente $n = 1$ ?\n2) Calculer les longueurs d'onde des transitions $3 \\to 2$, $4 \\to 2$ et $5 \\to 2$ (série de Balmer). Quelles sont celles qui sont visibles ($400$ à $800\\text{ nm}$) ?\n3) Quelle est l'énergie minimale à fournir à un atome dans son état fondamental pour l'ioniser ? Calculer la longueur d'onde correspondante.\n4) Un photon de $12{,}0\\text{ eV}$ peut-il être absorbé par un atome dans l'état fondamental ?",
+        "corrige_etapes": [
+          "1) $E_1 = -13{,}6\\text{ eV}$ ; $E_2 = -3{,}40\\text{ eV}$ ; $E_3 = -1{,}51\\text{ eV}$ ; $E_4 = -0{,}85\\text{ eV}$ ; $E_5 = -0{,}54\\text{ eV}$. Le niveau $n = 1$ est l'état fondamental, d'énergie la plus basse.",
+          "2) $3 \\to 2$ : $\\Delta E = 1{,}89\\text{ eV}$, $\\lambda = \\frac{1\\,240}{1{,}89} \\approx 656\\text{ nm}$ (rouge). $4 \\to 2$ : $\\Delta E = 2{,}55\\text{ eV}$, $\\lambda \\approx 486\\text{ nm}$ (bleu-vert). $5 \\to 2$ : $\\Delta E = 2{,}86\\text{ eV}$, $\\lambda \\approx 434\\text{ nm}$ (violet). Les trois sont dans le domaine visible.",
+          "3) L'énergie d'ionisation est $E_\\infty - E_1 = 0 - (-13{,}6) = 13{,}6\\text{ eV}$. La longueur d'onde correspondante est $\\lambda = \\frac{1\\,240}{13{,}6} \\approx 91\\text{ nm}$, dans l'ultraviolet.",
+          "4) Un atome n'absorbe un photon que si son énergie est exactement égale à l'écart entre deux niveaux. Les écarts depuis $n = 1$ valent $10{,}2\\text{ eV}$ ($n = 2$), $12{,}1\\text{ eV}$ ($n = 3$), $12{,}75\\text{ eV}$ ($n = 4$)... et $12{,}0\\text{ eV}$ n'en correspond à aucun : le photon n'est pas absorbé."
         ],
         "necessite_schema": false
       }
@@ -152856,6 +153035,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "1) $\\lambda = \\frac{\\ln 2}{T} = \\frac{0{,}693}{5{,}27 \\times 3{,}16 \\times 10^{7}} \\approx 4{,}2 \\times 10^{-9}\\text{ s}^{-1}$.",
           "2) $A_0 = \\lambda N_0$ donc $N_0 = \\frac{A_0}{\\lambda} = \\frac{2{,}0 \\times 10^{14}}{4{,}16 \\times 10^{-9}} \\approx 4{,}8 \\times 10^{22}$ noyaux. La masse est $m = \\frac{N_0}{N_A}M = \\frac{4{,}8 \\times 10^{22}}{6{,}02 \\times 10^{23}} \\times 60 \\approx 4{,}8\\text{ g}$.",
           "3) $A(t) = A_0\\,e^{-\\lambda t} = A_0 \\times 2^{-t/T}$, donc $A(10\\text{ ans}) = 2{,}0 \\times 10^{14} \\times 2^{-10/5{,}27} \\approx 5{,}4 \\times 10^{13}\\text{ Bq}$. L'activité est divisée par $4$ au bout de $2T = 10{,}5\\text{ ans}$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Approfondissement",
+        "titre": "Combien de combustible pour une centrale imaginaire de $400\text{ MW}$ ?",
+        "enonce": "Le Sénégal ne possède pas de centrale nucléaire. Pour comparer les sources d'énergie, on étudie un réacteur imaginaire qui fournirait une puissance électrique moyenne de $400\\text{ MW}$ avec un rendement global de $33\\ \\%$. Chaque fission d'un noyau d'uranium 235 libère en moyenne $200\\text{ MeV}$. On donne $1\\text{ eV} = 1{,}60 \\times 10^{-19}\\text{ J}$, $N_A = 6{,}02 \\times 10^{23}\\text{ mol}^{-1}$ et $M(^{235}\\text{U}) = 235\\text{ g.mol}^{-1}$. Valeurs choisies pour l'exercice.\n1) Calculer la puissance thermique que doit fournir le réacteur.\n2) Calculer l'énergie libérée par une fission en joules, puis le nombre de fissions par seconde.\n3) Calculer la masse d'uranium 235 consommée en une journée.\n4) Une centrale au fioul (pouvoir calorifique $42\\text{ MJ.kg}^{-1}$) fournirait la même énergie thermique. Calculer la masse de fioul brûlée par jour et la comparer à la masse d'uranium.",
+        "corrige_etapes": [
+          "1) $P_{th} = \\frac{P_{el}}{\\eta} = \\frac{400}{0{,}33} \\approx 1\\,212\\text{ MW} = 1{,}21 \\times 10^9\\text{ W}$.",
+          "2) $E_f = 200 \\times 10^6 \\times 1{,}60 \\times 10^{-19} = 3{,}2 \\times 10^{-11}\\text{ J}$. Nombre de fissions par seconde : $\\frac{1{,}21 \\times 10^9}{3{,}2 \\times 10^{-11}} \\approx 3{,}8 \\times 10^{19}\\text{ s}^{-1}$.",
+          "3) Par jour ($86\\,400\\text{ s}$) : $3{,}8 \\times 10^{19} \\times 86\\,400 \\approx 3{,}3 \\times 10^{24}$ noyaux, soit $\\frac{3{,}3 \\times 10^{24}}{6{,}02 \\times 10^{23}} \\approx 5{,}4\\text{ mol}$ et $m = 5{,}4 \\times 235 \\approx 1{,}3 \\times 10^{3}\\text{ g}$, soit environ $1{,}3\\text{ kg}$ d'uranium 235 par jour.",
+          "4) Énergie thermique par jour : $1{,}21 \\times 10^9 \\times 86\\,400 \\approx 1{,}05 \\times 10^{14}\\text{ J}$. Masse de fioul : $\\frac{1{,}05 \\times 10^{14}}{42 \\times 10^6} \\approx 2{,}5 \\times 10^6\\text{ kg}$, soit environ $2\\,500$ tonnes par jour. Le rapport est d'environ $2 \\times 10^6$ : une fission libère un million de fois plus d'énergie par unité de masse qu'une combustion, mais il faut gérer les déchets radioactifs."
         ],
         "necessite_schema": false
       }
@@ -153418,6 +153610,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "5) L'oxydation ménagée de l'éthanol (alcool primaire) donne d'abord l'éthanal $\\text{CH}_3\\text{CHO}$, puis, avec un excès d'oxydant, l'acide éthanoïque $\\text{CH}_3\\text{COOH}$ : c'est la formation du vinaigre. L'équation globale s'écrit $\\text{CH}_3\\text{CH}_2\\text{OH} + \\text{O}_2 \\longrightarrow \\text{CH}_3\\text{COOH} + \\text{H}_2\\text{O}$."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 9,
+        "type": "Application",
+        "titre": "Identifier trois solvants isomères par oxydation ménagée dans un laboratoire de Dakar",
+        "enonce": "Un laboratoire d'analyse de Dakar contrôle trois flacons de solvant non étiquetés, A, B et C, qui sont les trois alcools isomères de formule $\\text{C}_4\\text{H}_{10}\\text{O}$ suivants : butan-1-ol, butan-2-ol et 2-méthylpropan-2-ol. On les oxyde séparément par une solution acidifiée de permanganate de potassium.\n- Flacon A : oxydation en deux étapes, formation d'un aldéhyde puis d'un acide carboxylique\n- Flacon B : formation d'un composé qui donne un test positif à la 2,4-DNPH mais négatif à la liqueur de Fehling\n- Flacon C : aucune oxydation\n1) Donner la formule semi-développée et la classe de chacun des trois alcools.\n2) Identifier A, B et C en justifiant.\n3) On oxyde $7{,}4\\text{ g}$ de l'alcool A par un excès de permanganate. Écrire la formule du produit final, calculer la masse théorique obtenue puis la masse réellement obtenue pour un rendement de $80\\ \\%$. On donne $M(\\text{C}) = 12$, $M(\\text{H}) = 1$, $M(\\text{O}) = 16\\text{ g.mol}^{-1}$.",
+        "corrige_etapes": [
+          "1) Butan-1-ol : $\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{CH}_2\\text{OH}$, alcool primaire. Butan-2-ol : $\\text{CH}_3\\text{CH}_2\\text{CH(OH)CH}_3$, alcool secondaire. 2-méthylpropan-2-ol : $(\\text{CH}_3)_3\\text{COH}$, alcool tertiaire.",
+          "2) A est le butan-1-ol : un alcool primaire s'oxyde en aldéhyde puis en acide carboxylique. B est le butan-2-ol : un alcool secondaire s'oxyde en cétone (butanone), qui réagit avec la 2,4-DNPH mais pas avec la liqueur de Fehling. C est le 2-méthylpropan-2-ol : un alcool tertiaire ne s'oxyde pas (le carbone fonctionnel ne porte pas d'hydrogène).",
+          "3) Le produit final est l'acide butanoïque $\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{COOH}$ ($\\text{C}_4\\text{H}_8\\text{O}_2$, $M = 88\\text{ g.mol}^{-1}$). $M(\\text{C}_4\\text{H}_{10}\\text{O}) = 74\\text{ g.mol}^{-1}$, donc $n = \\frac{7{,}4}{74} = 0{,}10\\text{ mol}$. Masse théorique : $0{,}10 \\times 88 = 8{,}8\\text{ g}$. Masse obtenue : $0{,}80 \\times 8{,}8 \\approx 7{,}0\\text{ g}$."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -153936,6 +154140,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "2) $\\text{C}_6\\text{H}_5\\text{NH}_2 + \\text{H}_2\\text{O} \\rightleftharpoons \\text{C}_6\\text{H}_5\\text{NH}_3^+ + \\text{HO}^-$. Alors $\\text{pH} = \\frac{1}{2}\\left(14 + 4{,}6 + \\log 0{,}10\\right) = \\frac{1}{2}(14 + 4{,}6 - 1) = 8{,}8$. La solution est faiblement basique.",
           "3) $\\text{C}_6\\text{H}_5\\text{NH}_2 + \\text{H}_3\\text{O}^+ \\longrightarrow \\text{C}_6\\text{H}_5\\text{NH}_3^+ + \\text{H}_2\\text{O}$. À l'équivalence, $n_{\\text{acide}} = n_{\\text{base}}$ : $0{,}10 \\times V_E = 0{,}10 \\times 20$, donc $V_E = 20\\text{ mL}$.",
           "4) $\\text{pH} = \\frac{1}{2}\\left(4{,}6 - \\log 0{,}050\\right) = \\frac{1}{2}(4{,}6 + 1{,}30) \\approx 2{,}95$. À l'équivalence, la solution ne contient plus que l'ion anilinium, qui est un acide faible : il libère des ions $\\text{H}_3\\text{O}^+$ en réagissant avec l'eau, donc le pH est inférieur à $7$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 9,
+        "type": "Application",
+        "titre": "Pourquoi le citron atténue l'odeur du poisson",
+        "enonce": "À Dakar, les vendeuses de poisson frottent souvent le poisson avec du citron pour atténuer son odeur. L'odeur du poisson avarié est due surtout à la triméthylamine $(\\text{CH}_3)_3\\text{N}$, une amine volatile. Le couple $(\\text{CH}_3)_3\\text{NH}^+/(\\text{CH}_3)_3\\text{N}$ a un $pK_a = 9{,}8$. Le jus de citron a un pH voisin de $2{,}5$, la surface d'un poisson frais un pH voisin de $7$. Valeurs approchées.\n1) Donner la classe de la triméthylamine et justifier son caractère basique.\n2) Écrire l'équation de sa réaction avec les ions oxonium du jus de citron.\n3) Calculer, à pH $= 7$ puis à pH $= 2{,}5$, le rapport $\\frac{[(\\text{CH}_3)_3\\text{N}]}{[(\\text{CH}_3)_3\\text{NH}^+]}$, puis la proportion d'amine sous forme volatile dans chaque cas.\n4) Conclure sur l'effet du citron.",
+        "corrige_etapes": [
+          "1) C'est une amine tertiaire : l'atome d'azote est lié à trois groupes alkyle et porte un doublet non liant qui lui permet de capter un proton $\\text{H}^+$.",
+          "2) $(\\text{CH}_3)_3\\text{N} + \\text{H}_3\\text{O}^+ \\to (\\text{CH}_3)_3\\text{NH}^+ + \\text{H}_2\\text{O}$.",
+          "3) $\\frac{[\\text{base}]}{[\\text{acide}]} = 10^{pH - pK_a}$. À pH $= 7$ : $10^{7 - 9{,}8} = 10^{-2{,}8} \\approx 1{,}6 \\times 10^{-3}$, soit environ $0{,}16\\ \\%$ d'amine sous forme volatile. À pH $= 2{,}5$ : $10^{2{,}5 - 9{,}8} = 10^{-7{,}3} \\approx 5 \\times 10^{-8}$, soit environ $5 \\times 10^{-6}\\ \\%$.",
+          "4) Dans le jus de citron, la triméthylamine est transformée presque entièrement en ion triméthylammonium $(\\text{CH}_3)_3\\text{NH}^+$, ionique et non volatil : la quantité d'amine volatile est divisée par environ $30\\,000$ et l'odeur disparaît. L'odeur peut revenir si le milieu redevient neutre ou basique."
         ],
         "necessite_schema": false
       }
@@ -154457,6 +154674,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "3) Théoriquement $n(\\text{savon}) = 3{,}39\\text{ mol}$, soit $3{,}39 \\times 304 \\approx 1\\,031\\text{ g}$. Avec un rendement de $90\\ \\%$ : $m = 0{,}90 \\times 1\\,031 \\approx 928\\text{ g}$."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Approfondissement",
+        "titre": "Arôme de banane : rendement d'une estérification et effet d'un excès d'alcool",
+        "enonce": "Une petite entreprise de cosmétiques de Thiès fabrique des parfums d'ambiance. Pour un arôme de banane, on prépare un ester par réaction de l'acide éthanoïque sur le 3-méthylbutan-1-ol (alcool isoamylique). La constante d'équilibre de cette estérification, avec un alcool primaire, vaut $K = 4$ à la température de travail. Valeurs choisies pour l'exercice.\n1) Écrire l'équation de la réaction, nommer l'ester formé et rappeler ses deux caractéristiques.\n2) On mélange $1{,}0\\text{ mol}$ d'acide et $1{,}0\\text{ mol}$ d'alcool. Calculer l'avancement à l'équilibre et le rendement.\n3) On mélange $1{,}0\\text{ mol}$ d'acide et $5{,}0\\text{ mol}$ d'alcool. Calculer le nouveau rendement (par rapport à l'acide).\n4) Citer deux moyens d'améliorer le rendement.",
+        "corrige_etapes": [
+          "1) $\\text{CH}_3\\text{COOH} + \\text{HOCH}_2\\text{CH}_2\\text{CH(CH}_3)_2 \\rightleftharpoons \\text{CH}_3\\text{COOCH}_2\\text{CH}_2\\text{CH(CH}_3)_2 + \\text{H}_2\\text{O}$. L'ester est l'éthanoate de 3-méthylbutyle (éthanoate d'isoamyle). La réaction est lente et limitée (équilibre).",
+          "2) Le volume se simplifie dans $K$ : $K = \\frac{x^2}{(1-x)^2} = 4$, donc $\\frac{x}{1-x} = 2$ et $x = \\frac{2}{3} \\approx 0{,}67\\text{ mol}$. Le rendement est de $67\\ \\%$.",
+          "3) $K = \\frac{x^2}{(1-x)(5-x)} = 4$ donne $x^2 = 4(5 - 6x + x^2)$, soit $3x^2 - 24x + 20 = 0$. La racine inférieure à $1$ est $x = \\frac{24 - \\sqrt{336}}{6} \\approx 0{,}945\\text{ mol}$. Le rendement est d'environ $94{,}5\\ \\%$ : un excès d'un réactif déplace l'équilibre dans le sens direct.",
+          "4) On peut utiliser un excès de l'un des réactifs (peu coûteux) et éliminer l'eau formée (distillation, ou eau captée au fur et à mesure). Un catalyseur acide et le chauffage accélèrent seulement la réaction : ils ne modifient pas l'état d'équilibre."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -154938,6 +155168,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "1) Le temps de demi-réaction est la durée au bout de laquelle la moitié du réactif initial a disparu. Ici $C$ passe de $0{,}100$ à $0{,}050\\text{ mol.L}^{-1}$ en $30\\text{ min}$ : $t_{1/2} = 30\\text{ min}$ (la concentration est ensuite divisée par $2$ toutes les $30\\text{ min}$).",
           "2) Pour une réaction du premier ordre, $k = \\frac{\\ln 2}{t_{1/2}} = \\frac{0{,}693}{30} \\approx 2{,}3 \\times 10^{-2}\\text{ min}^{-1}$. La vitesse volumique initiale de disparition est $v_0 = kC_0 = 2{,}3 \\times 10^{-2} \\times 0{,}100 \\approx 2{,}3 \\times 10^{-3}\\text{ mol.L}^{-1}.\\text{min}^{-1}$.",
           "3) La température est un facteur cinétique : la chaleur (très présente à Dakar une grande partie de l'année) augmente $k$ et accélère la décomposition ; la lumière favorise aussi la décomposition du peroxyde d'hydrogène. Conserver au frais et à l'abri de la lumière ralentit la perte d'efficacité du produit."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Application",
+        "titre": "Vieillissement d'une eau de Javel stockée au soleil",
+        "enonce": "Dans une boutique de Dakar, un bidon d'eau de Javel est stocké à l'extérieur, à la chaleur. L'ion hypochlorite $\\text{ClO}^-$, principe actif, se décompose lentement. On suit sa concentration (valeurs choisies pour l'exercice).\n- Durée t (jours) : 0 | 10 | 20 | 30\n- Concentration [ClO-] (mol/L) : 0,80 | 0,64 | 0,51 | 0,41\n1) Montrer que cette décomposition suit une loi de vitesse du premier ordre et déterminer la constante de vitesse $k$ (en $\\text{jour}^{-1}$).\n2) Calculer le temps de demi-réaction.\n3) Calculer la vitesse volumique de disparition à $t = 0$.\n4) Au bout de combien de temps la concentration est-elle divisée par $4$ ? Quel conseil donner pour le stockage ?",
+        "corrige_etapes": [
+          "1) Pour un ordre $1$, $\\ln[\\text{ClO}^-]$ est une fonction affine du temps. On trouve $\\ln 0{,}80 = -0{,}223$, $\\ln 0{,}64 = -0{,}446$, $\\ln 0{,}51 = -0{,}673$, $\\ln 0{,}41 = -0{,}892$ : la pente est constante, voisine de $-0{,}022\\text{ jour}^{-1}$. Donc $k \\approx 0{,}022\\text{ jour}^{-1}$.",
+          "2) $t_{1/2} = \\frac{\\ln 2}{k} = \\frac{0{,}693}{0{,}0223} \\approx 31\\text{ jours}$ (la concentration passe de $0{,}80$ à $0{,}40\\text{ mol.L}^{-1}$ en un peu plus de $30$ jours).",
+          "3) $v = k\\,[\\text{ClO}^-]_0 = 0{,}0223 \\times 0{,}80 \\approx 1{,}8 \\times 10^{-2}\\text{ mol.L}^{-1}.\\text{jour}^{-1}$.",
+          "4) Diviser par $4$ revient à deux temps de demi-réaction : $t = 2t_{1/2} = \\frac{\\ln 4}{k} \\approx 62\\text{ jours}$. La chaleur et la lumière accélèrent la décomposition : il faut stocker l'eau de Javel à l'abri du soleil, dans un récipient fermé et frais, et ne pas la conserver trop longtemps."
         ],
         "necessite_schema": false
       }
@@ -155450,6 +155693,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "3) Non : l'eau pure reste neutre, car $[\\text{H}_3\\text{O}^+] = [\\text{HO}^-]$. Le $\\text{pH}$ de neutralité dépend de la température ; $\\text{pH} = 7$ n'est la neutralité qu'à $25\\ °\\text{C}$."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Application",
+        "titre": "Le jus de bissap : un indicateur coloré naturel",
+        "enonce": "À Dakar, le jus de bissap (hibiscus) est une boisson très répandue. Ses pigments rouges changent de couleur selon le pH, ce qui permet de s'en servir comme indicateur. On mesure le pH d'un jus de bissap à $25^\\circ\\text{C}$ : $pH = 2{,}8$. On donne $K_e = 1{,}0 \\times 10^{-14}$ à $25^\\circ\\text{C}$ et les zones de virage : hélianthine ($3{,}1$ à $4{,}4$), bleu de bromothymol ($6{,}0$ à $7{,}6$), phénolphtaléine ($8{,}2$ à $10{,}0$).\n1) Calculer les concentrations en ions oxonium et hydroxyde du jus. La solution est-elle acide, neutre ou basique ?\n2) On ajoute progressivement une solution basique au jus : sa couleur passe du rouge au violet puis au bleu-vert. Que traduit ce changement de couleur ?\n3) Quel indicateur de la liste serait rouge-orangé dans le jus de bissap pur ? Justifier.\n4) On dilue ce jus $100$ fois avec de l'eau pure en supposant l'acide fort. Quel serait le pH ? Pourquoi ce calcul est-il discutable pour un acide faible ?",
+        "corrige_etapes": [
+          "1) $[\\text{H}_3\\text{O}^+] = 10^{-pH} = 10^{-2{,}8} \\approx 1{,}6 \\times 10^{-3}\\text{ mol.L}^{-1}$ ; $[\\text{HO}^-] = \\frac{K_e}{[\\text{H}_3\\text{O}^+]} \\approx 6{,}3 \\times 10^{-12}\\text{ mol.L}^{-1}$. Comme $[\\text{H}_3\\text{O}^+] > [\\text{HO}^-]$, la solution est acide.",
+          "2) Les pigments du bissap sont des couples acido-basiques dont la forme acide et la forme basique n'ont pas la même couleur. En ajoutant une base, le pH augmente et l'équilibre se déplace vers la forme basique : la couleur change.",
+          "3) À $pH = 2{,}8$, inférieur à $3{,}1$, l'hélianthine est dans sa forme acide (rouge). Le bleu de bromothymol est jaune (forme acide, $pH < 6{,}0$) et la phénolphtaléine incolore ($pH < 8{,}2$) : ils ne permettent pas de distinguer ce jus d'une autre solution acide.",
+          "4) Pour un acide fort, diluer $100$ fois divise $[\\text{H}_3\\text{O}^+]$ par $100$ : $pH = 2{,}8 + 2 = 4{,}8$. Pour un acide faible, la dilution déplace l'équilibre vers la dissociation (le taux d'avancement augmente) : le pH augmente de moins de $2$ unités. Le jus de bissap contient des acides faibles, donc le calcul n'est qu'une approximation par excès."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -155934,6 +156190,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "1) $\\text{H}_3\\text{O}^+ + \\text{HO}^- \\longrightarrow 2\\,\\text{H}_2\\text{O}$. Dosage d'un acide fort par une base forte : à l'équivalence, la solution ne contient que $\\text{Na}^+$ et $\\text{Cl}^-$, ions spectateurs, donc $\\text{pH} = 7$ à $25\\ °\\text{C}$.",
           "2) À l'équivalence, $C_S V_S = C_B V_{BE}$, donc $C_S = \\frac{0{,}100 \\times 15{,}0}{20{,}0} = 0{,}075\\text{ mol.L}^{-1}$. La solution commerciale étant $10$ fois plus concentrée, $C_0 = 10\\,C_S = 0{,}75\\text{ mol.L}^{-1}$.",
           "3) Acide fort : $\\text{pH}_S = -\\log C_S = -\\log(0{,}075) \\approx 1{,}1$. La masse par litre vaut $C_0 \\times M = 0{,}75 \\times 36{,}5 \\approx 27\\text{ g.L}^{-1}$."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Application",
+        "titre": "Dosage de la soude d'une savonnière artisanale de Thiès",
+        "enonce": "Une savonnière de Thiès prépare une solution de soude (hydroxyde de sodium) pour fabriquer du savon. Pour connaître sa concentration, un technicien dilue $20$ fois la solution commerciale $S_0$ en solution $S$, puis dose un prélèvement de $V_b = 20{,}0\\text{ mL}$ de $S$ par de l'acide chlorhydrique de concentration $C_a = 0{,}100\\text{ mol.L}^{-1}$. L'équivalence est obtenue pour un volume $V_{aE} = 15{,}0\\text{ mL}$. On donne $M(\\text{NaOH}) = 40\\text{ g.mol}^{-1}$. Valeurs choisies pour l'exercice.\n1) Écrire l'équation de la réaction de dosage et la relation à l'équivalence.\n2) Calculer la concentration de $S$ puis de $S_0$ et la masse de soude par litre de $S_0$.\n3) Quelle est la valeur du pH à l'équivalence ? Quel indicateur coloré choisir : hélianthine ($3{,}1$-$4{,}4$), bleu de bromothymol ($6{,}0$-$7{,}6$) ou phénolphtaléine ($8{,}2$-$10{,}0$) ?\n4) Calculer le pH après ajout de $10{,}0\\text{ mL}$ d'acide.",
+        "corrige_etapes": [
+          "1) $\\text{H}_3\\text{O}^+ + \\text{HO}^- \\to 2\\,\\text{H}_2\\text{O}$. À l'équivalence, les quantités de matière sont égales : $C_a V_{aE} = C_b V_b$.",
+          "2) $C_b = \\frac{C_a V_{aE}}{V_b} = \\frac{0{,}100 \\times 15{,}0}{20{,}0} = 0{,}075\\text{ mol.L}^{-1}$. $C_0 = 20 \\times 0{,}075 = 1{,}5\\text{ mol.L}^{-1}$ et $m = C_0 M = 1{,}5 \\times 40 = 60\\text{ g.L}^{-1}$.",
+          "3) Le dosage met en jeu un acide fort et une base forte : à l'équivalence, la solution ne contient que des ions $\\text{Na}^+$ et $\\text{Cl}^-$ spectateurs, donc $pH = 7$ à $25^\\circ\\text{C}$. Le bleu de bromothymol (zone de virage de $6{,}0$ à $7{,}6$) convient.",
+          "4) Avant l'équivalence, les ions hydroxyde sont en excès : $n(\\text{HO}^-)_{restant} = 0{,}075 \\times 20{,}0 - 0{,}100 \\times 10{,}0 = 1{,}5 - 1{,}0 = 0{,}50\\text{ mmol}$ dans $30{,}0\\text{ mL}$, soit $[\\text{HO}^-] \\approx 1{,}7 \\times 10^{-2}\\text{ mol.L}^{-1}$ et $pH = 14 + \\log(1{,}7 \\times 10^{-2}) \\approx 12{,}2$."
         ],
         "necessite_schema": false
       }
@@ -156427,6 +156696,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "1) $\\text{CH}_3\\text{COOH} + \\text{H}_2\\text{O} \\rightleftharpoons \\text{CH}_3\\text{COO}^- + \\text{H}_3\\text{O}^+$ et $K_a = \\frac{[\\text{CH}_3\\text{COO}^-][\\text{H}_3\\text{O}^+]}{[\\text{CH}_3\\text{COOH}]}$.",
           "2) Avec $[\\text{CH}_3\\text{COO}^-] = [\\text{H}_3\\text{O}^+]$ et $[\\text{CH}_3\\text{COOH}] \\approx C$ : $K_a = \\frac{[\\text{H}_3\\text{O}^+]^2}{C}$, d'où $\\text{pH} = \\frac{1}{2}\\left(\\text{p}K_a - \\log C\\right) = \\frac{1}{2}(4{,}75 + 1) \\approx 2{,}9$.",
           "3) $[\\text{H}_3\\text{O}^+] = 10^{-2{,}88} \\approx 1{,}3 \\times 10^{-3}\\text{ mol.L}^{-1}$ donc $\\alpha = \\frac{[\\text{H}_3\\text{O}^+]}{C} \\approx 1{,}3\\ \\%$. L'acide est très peu dissocié ($\\alpha \\ll 1$) : l'hypothèse est vérifiée."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Application",
+        "titre": "L'acide lactique du lait caillé",
+        "enonce": "Le lait caillé, très consommé au Sénégal, doit son goût acide à l'acide lactique $\\text{CH}_3\\text{CH(OH)COOH}$, noté $\\text{HA}$, de $pK_a = 3{,}86$ à $25^\\circ\\text{C}$. On étudie une solution modèle d'acide lactique de concentration $C = 0{,}10\\text{ mol.L}^{-1}$. Valeurs choisies pour l'exercice.\n1) Écrire l'équation de la réaction de l'acide lactique avec l'eau et exprimer la constante d'acidité $K_a$. Calculer $K_a$.\n2) Calculer le pH de la solution en utilisant l'approximation $pH = \\frac{1}{2}(pK_a - \\log C)$, puis calculer le taux d'avancement final.\n3) Vérifier que l'approximation est acceptable.\n4) Dans le lait caillé, le pH vaut environ $4{,}2$. Calculer le rapport $\\frac{[\\text{A}^-]}{[\\text{HA}]}$ et indiquer l'espèce prédominante.",
+        "corrige_etapes": [
+          "1) $\\text{HA} + \\text{H}_2\\text{O} \\rightleftharpoons \\text{A}^- + \\text{H}_3\\text{O}^+$, avec $K_a = \\frac{[\\text{A}^-]\\,[\\text{H}_3\\text{O}^+]}{[\\text{HA}]}$. $K_a = 10^{-pK_a} = 10^{-3{,}86} \\approx 1{,}4 \\times 10^{-4}$.",
+          "2) $pH = \\frac{1}{2}(3{,}86 - \\log 0{,}10) = \\frac{1}{2}(3{,}86 + 1) = 2{,}43$. Alors $[\\text{H}_3\\text{O}^+] = 10^{-2{,}43} \\approx 3{,}7 \\times 10^{-3}\\text{ mol.L}^{-1}$ et $\\tau = \\frac{3{,}7 \\times 10^{-3}}{0{,}10} \\approx 3{,}7\\ \\%$ : l'acide est faiblement dissocié.",
+          "3) L'approximation suppose $[\\text{HA}] \\approx C$, valable quand $\\tau$ est petit devant $1$ (ici $\\tau < 5\\ \\%$). La résolution exacte de $\\frac{x^2}{C - x} = K_a$ donne $x \\approx 3{,}65 \\times 10^{-3}$, soit $pH \\approx 2{,}44$ : l'écart avec $2{,}43$ est négligeable.",
+          "4) $\\frac{[\\text{A}^-]}{[\\text{HA}]} = 10^{pH - pK_a} = 10^{4{,}2 - 3{,}86} = 10^{0{,}34} \\approx 2{,}2$. Comme $pH > pK_a$, la forme basique $\\text{A}^-$ (ion lactate) prédomine."
         ],
         "necessite_schema": false
       }
@@ -156943,6 +157225,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "1) Les quantités sont égales : $n(\\text{acide}) = n(\\text{base}) = 5{,}0 \\times 10^{-3}\\text{ mol}$, donc $\\text{pH} = \\text{p}K_a + \\log\\frac{n(\\text{base})}{n(\\text{acide})} = 4{,}75$. Une solution tampon voit son $\\text{pH}$ varier très peu par ajout modéré d'acide ou de base, ou par dilution.",
           "2) L'acide ajouté contient $1{,}0 \\times 10^{-3}\\text{ mol}$ d'ions $\\text{H}_3\\text{O}^+$, qui réagissent totalement avec la base : $n(\\text{base}) = 4{,}0 \\times 10^{-3}\\text{ mol}$ et $n(\\text{acide}) = 6{,}0 \\times 10^{-3}\\text{ mol}$. Donc $\\text{pH} = 4{,}75 + \\log\\frac{4{,}0}{6{,}0} \\approx 4{,}57$ : le $\\text{pH}$ n'a baissé que de $0{,}18$ unité.",
           "3) Dans l'eau pure, $[\\text{H}_3\\text{O}^+] = \\frac{1{,}0 \\times 10^{-3}}{0{,}101} \\approx 9{,}9 \\times 10^{-3}\\text{ mol.L}^{-1}$, soit $\\text{pH} \\approx 2{,}0$ : la variation est de plus de $5$ unités, ce qui montre l'intérêt du tampon."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Application",
+        "titre": "Dosage de l'acide benzoïque d'une boisson",
+        "enonce": "L'acide benzoïque $\\text{C}_6\\text{H}_5\\text{COOH}$ ($pK_a = 4{,}2$) est utilisé comme conservateur dans certaines boissons vendues dans les boutiques de Dakar. Pour contrôler une solution aqueuse modèle, on en dose $V_a = 20{,}0\\text{ mL}$ par une solution de soude de concentration $C_b = 0{,}050\\text{ mol.L}^{-1}$. Valeurs choisies pour l'exercice : la concentration de l'acide est $C_a = 0{,}025\\text{ mol.L}^{-1}$.\n1) Écrire l'équation de la réaction de dosage. Pourquoi est-elle quasi totale ?\n2) Calculer le volume de soude versé à l'équivalence.\n3) Que vaut le pH quand on a versé la moitié du volume équivalent ? Quel nom donne-t-on à ce point ?\n4) Calculer le pH à l'équivalence et choisir l'indicateur coloré adapté parmi : hélianthine ($3{,}1$-$4{,}4$), bleu de bromothymol ($6{,}0$-$7{,}6$), phénolphtaléine ($8{,}2$-$10{,}0$).",
+        "corrige_etapes": [
+          "1) $\\text{C}_6\\text{H}_5\\text{COOH} + \\text{HO}^- \\to \\text{C}_6\\text{H}_5\\text{COO}^- + \\text{H}_2\\text{O}$. Sa constante $K = \\frac{K_a}{K_e} = 10^{14 - 4{,}2} \\approx 6 \\times 10^{9}$ est très grande : la réaction est quasi totale.",
+          "2) À l'équivalence, $C_a V_a = C_b V_{bE}$, donc $V_{bE} = \\frac{0{,}025 \\times 20{,}0}{0{,}050} = 10{,}0\\text{ mL}$.",
+          "3) À $V_b = \\frac{V_{bE}}{2} = 5{,}0\\text{ mL}$, la moitié de l'acide a été transformée : $[\\text{A}^-] = [\\text{HA}]$, donc $pH = pK_a = 4{,}2$. C'est le point de demi-équivalence, où la solution se comporte comme une solution tampon.",
+          "4) À l'équivalence, il ne reste que la base conjuguée $\\text{A}^-$ : $n = 0{,}025 \\times 20{,}0 = 0{,}50\\text{ mmol}$ dans $30{,}0\\text{ mL}$, soit $C = 1{,}7 \\times 10^{-2}\\text{ mol.L}^{-1}$. Pour une base faible, $pH = 7 + \\frac{1}{2}(pK_a + \\log C) = 7 + \\frac{1}{2}(4{,}2 - 1{,}78) \\approx 8{,}2$. La zone de virage de la phénolphtaléine ($8{,}2$-$10{,}0$) encadre ce pH : c'est l'indicateur adapté."
         ],
         "necessite_schema": false
       }
@@ -157462,6 +157757,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "3) La liaison peptidique se forme entre le groupe $-\\text{COOH}$ de la glycine et le groupe $-\\text{NH}_2$ de l'alanine, avec élimination d'eau : $\\text{H}_2\\text{N}-\\text{CH}_2-\\text{COOH} + \\text{H}_2\\text{N}-\\text{CH}(\\text{CH}_3)-\\text{COOH} \\longrightarrow \\text{H}_2\\text{N}-\\text{CH}_2-\\text{CO}-\\text{NH}-\\text{CH}(\\text{CH}_3)-\\text{COOH} + \\text{H}_2\\text{O}$. $M = 75 + 89 - 18 = 146\\text{ g.mol}^{-1}$."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Application",
+        "titre": "La lysine, acide aminé du niébé",
+        "enonce": "Dans l'alimentation traditionnelle, on associe souvent le mil et le niébé : le mil est pauvre en lysine, acide aminé indispensable abondant dans le niébé. La lysine a pour formule $\\text{H}_2\\text{N-(CH}_2)_4\\text{-CH(NH}_2)\\text{-COOH}$. Ses trois groupes ionisables ont pour $pK_a$ : $2{,}2$ ($\\text{COOH}$), $9{,}0$ ($\\alpha\\text{-NH}_3^+$) et $10{,}5$ ($\\varepsilon\\text{-NH}_3^+$).\n1) Pourquoi la lysine est-elle un acide $\\alpha$-aminé ? Montrer qu'elle possède un seul carbone asymétrique et dessiner en représentation de Fischer la forme L.\n2) La forme prédominante à $pH = 6$ porte une charge globale positive. Justifier.\n3) Calculer le point isoélectrique de la lysine. Dans quel sens migre-t-elle à $pH = 6$ puis à $pH = 12$ lors d'une électrophorèse ?\n4) Écrire la formule du dipeptide Lys-Gly (la lysine, côté $\\text{N}$-terminal, liée à la glycine) et nommer la liaison formée.",
+        "corrige_etapes": [
+          "1) Le groupe amine est porté par le carbone voisin du groupe carboxyle (carbone $\\alpha$). Le carbone $\\alpha$ est lié à quatre groupes différents ($\\text{NH}_2$, $\\text{COOH}$, $\\text{H}$, chaîne latérale) : c'est le seul carbone asymétrique. Dans la représentation de Fischer, la chaîne verticale place $\\text{COOH}$ en haut et la chaîne latérale en bas ; pour la forme L, le groupe $\\text{NH}_2$ est à gauche.",
+          "2) À $pH = 6$, supérieur à $pK_a(\\text{COOH}) = 2{,}2$, le groupe carboxyle est sous forme $\\text{COO}^-$ ($-1$). Les deux groupes amine, de $pK_a$ supérieurs à $6$, sont sous forme $\\text{NH}_3^+$ ($+2$). La charge globale est donc $+1$.",
+          "3) La lysine possède deux groupes basiques ; le point isoélectrique est la moyenne des deux $pK_a$ encadrant la forme neutre : $pH_i = \\frac{9{,}0 + 10{,}5}{2} = 9{,}75$. À $pH = 6 < pH_i$, la lysine est un cation et migre vers la cathode (pôle $-$). À $pH = 12 > pH_i$, c'est un anion et il migre vers l'anode (pôle $+$).",
+          "4) $\\text{H}_2\\text{N-(CH}_2)_4\\text{-CH(NH}_2)\\text{-CO-NH-CH}_2\\text{-COOH}$. La liaison $\\text{-CO-NH-}$ est une liaison peptidique (fonction amide), formée par condensation avec élimination d'une molécule d'eau."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -157964,6 +158272,19 @@ export const GENERATED_CHAPTERS_RAW = [
         "corrige_etapes": [
           "$I = \\frac{U}{R} = \\frac{220}{1\\,100} = 0,20\\text{ A} = 200\\text{ mA}$ (largement au-dessus du seuil mortel de $30\\text{–}50\\text{ mA}$ !).",
           "Le disjoncteur différentiel détecte la fuite vers la terre dès $30\\text{ mA}$ et ouvre le circuit en moins de $30\\text{ ms}$, évitant l’électrocution."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Pourquoi transporter l'électricité à haute tension ?",
+        "enonce": "Le réseau électrique du Sénégal transporte l'électricité des centrales vers les villes par des lignes à haute tension. On étudie un modèle simplifié d'une ligne de résistance totale $R = 5{,}0\\ \\Omega$ qui transmet une puissance $P = 20\\text{ MW}$. La puissance perdue par effet Joule est $P_J = RI^2$ avec $I = \\frac{P}{U}$ (modèle monophasé simplifié). Valeurs choisies pour l'exercice.\n1) Calculer l'intensité du courant dans la ligne pour une tension $U = 225\\text{ kV}$, puis pour $U = 30\\text{ kV}$.\n2) Calculer, dans chaque cas, la puissance perdue en ligne et le pourcentage de la puissance transmise.\n3) Pourquoi élève-t-on la tension avant le transport avec un transformateur ?\n4) Un transformateur de poste reçoit $225\\text{ kV}$ et fournit $30\\text{ kV}$. Si le primaire a $9\\,000$ spires, combien de spires le secondaire doit-il avoir ?",
+        "corrige_etapes": [
+          "1) $I = \\frac{P}{U}$ : pour $225\\text{ kV}$, $I = \\frac{20 \\times 10^6}{225 \\times 10^3} \\approx 89\\text{ A}$ ; pour $30\\text{ kV}$, $I = \\frac{20 \\times 10^6}{30 \\times 10^3} \\approx 667\\text{ A}$.",
+          "2) À $225\\text{ kV}$ : $P_J = 5{,}0 \\times 89^2 \\approx 3{,}9 \\times 10^4\\text{ W} = 39\\text{ kW}$, soit $0{,}2\\ \\%$ de la puissance. À $30\\text{ kV}$ : $P_J = 5{,}0 \\times 667^2 \\approx 2{,}2 \\times 10^6\\text{ W} = 2{,}2\\text{ MW}$, soit $11\\ \\%$.",
+          "3) À puissance égale, une tension plus élevée donne une intensité plus faible, donc des pertes par effet Joule bien moindres (proportionnelles à $I^2$). Le transformateur élève la tension à la sortie de la centrale et l'abaisse ensuite près des utilisateurs, ce qui est impossible avec un courant continu.",
+          "4) Pour un transformateur idéal, $\\frac{U_2}{U_1} = \\frac{N_2}{N_1}$, donc $N_2 = N_1 \\times \\frac{U_2}{U_1} = 9\\,000 \\times \\frac{30}{225} = 1\\,200$ spires."
         ],
         "necessite_schema": false
       }
@@ -158482,6 +158803,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "4) Pour $1\\text{ kg}$ de polyester, la quantité de motifs est $\\frac{1\\,000}{192} \\approx 5{,}21\\text{ mol}$. Chaque motif provient d'une molécule d'acide ($M = 166\\text{ g.mol}^{-1}$) et d'une molécule de diol ($M = 62\\text{ g.mol}^{-1}$) : $m_{\\text{acide}} = 5{,}21 \\times 166 \\approx 865\\text{ g}$ et $m_{\\text{diol}} = 5{,}21 \\times 62 \\approx 323\\text{ g}$. L'eau libérée vaut $\\approx 2 \\times 5{,}21 \\times 18 \\approx 188\\text{ g}$ (en négligeant les extrémités de chaîne). Vérification par conservation de la masse : $865 + 323 - 188 = 1\\,000\\text{ g}$."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Application",
+        "titre": "Le polyéthylène des sachets plastiques : un déchet encombrant",
+        "enonce": "Au Sénégal, l'usage des sachets plastiques est encadré par la loi à cause des déchets qu'ils laissent dans les rues et les canaux de Dakar. Ces sachets sont souvent en polyéthylène, obtenu par polymérisation de l'éthène $\\text{CH}_2=\\text{CH}_2$.\n1) Écrire l'équation de polymérisation, nommer le motif et calculer la masse molaire du monomère ($M(\\text{C}) = 12$, $M(\\text{H}) = 1\\text{ g.mol}^{-1}$).\n2) La masse molaire moyenne d'un échantillon est $100\\,000\\text{ g.mol}^{-1}$. Calculer le degré de polymérisation moyen.\n3) On brûle $1{,}0\\text{ kg}$ de polyéthylène. Sachant que le motif $\\text{CH}_2$ donne une molécule de dioxyde de carbone, calculer la masse de $\\text{CO}_2$ rejetée ($M(\\text{O}) = 16\\text{ g.mol}^{-1}$).\n4) Citer deux raisons de limiter ces déchets et deux solutions possibles.",
+        "corrige_etapes": [
+          "1) $n\\,\\text{CH}_2=\\text{CH}_2 \\to \\left(-\\text{CH}_2-\\text{CH}_2-\\right)_n$. Le motif est $-\\text{CH}_2-\\text{CH}_2-$ et le monomère l'éthène : $M = 2 \\times 12 + 4 \\times 1 = 28\\text{ g.mol}^{-1}$.",
+          "2) $n = \\frac{M_{polymère}}{M_{monomère}} = \\frac{100\\,000}{28} \\approx 3\\,570$.",
+          "3) $\\frac{1\\,000}{28} \\approx 35{,}7\\text{ mol}$ de motifs $\\text{C}_2\\text{H}_4$, donc $2 \\times 35{,}7 = 71{,}4\\text{ mol}$ d'atomes de carbone et autant de $\\text{CO}_2$. $m = 71{,}4 \\times 44 \\approx 3\\,140\\text{ g}$, soit environ $3{,}1\\text{ kg}$ de $\\text{CO}_2$ pour $1\\text{ kg}$ de plastique brûlé.",
+          "4) Raisons : le polyéthylène se dégrade très lentement dans l'environnement ; les sachets bouchent les canaux d'évacuation et polluent le sol et les cours d'eau. Solutions : réduire l'usage (sacs réutilisables, emballages biodégradables) ; collecter, trier et recycler le plastique plutôt que le brûler à l'air libre, qui libère du $\\text{CO}_2$ et d'autres polluants."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -158988,6 +159322,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "5) Dans une eau dure riche en ions calcium, l'ion oléate précipite : $2\\,\\text{C}_{17}\\text{H}_{33}\\text{COO}^- + \\text{Ca}^{2+} \\longrightarrow \\left(\\text{C}_{17}\\text{H}_{33}\\text{COO}\\right)_2\\text{Ca}\\ (s)$. Le savon est consommé sous forme d'un précipité (le dépôt) et ne mousse plus tant que tous les ions $\\text{Ca}^{2+}$ ne sont pas précipités."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 9,
+        "type": "Application",
+        "titre": "Désinfecter avec de l'eau de Javel lors d'un grand rassemblement",
+        "enonce": "Lors d'un grand rassemblement religieux, les équipes d'hygiène désinfectent les sanitaires avec de l'eau de Javel diluée. L'eau de Javel du commerce contient $2{,}6\\ \\%$ de chlore actif ; la solution de désinfection recommandée contient $0{,}5\\ \\%$ de chlore actif. L'ion hypochlorite $\\text{ClO}^-$ est le principe actif. Valeurs choisies pour l'exercice.\n1) Quelle est la différence entre un antiseptique et un désinfectant ? Dans quelle catégorie classer l'eau de Javel utilisée sur des sanitaires ?\n2) Calculer le facteur de dilution puis le volume d'eau de Javel du commerce à prélever pour préparer $10\\text{ L}$ de solution de désinfection.\n3) Une équipe mélange par erreur de l'eau de Javel et un détartrant acide (acide chlorhydrique) : il se forme du dichlore $\\text{Cl}_2$, gaz toxique. Écrire l'équation $\\text{ClO}^- + \\text{Cl}^- + 2\\text{H}^+ \\to \\text{Cl}_2 + \\text{H}_2\\text{O}$ et donner la consigne de sécurité.\n4) Pourquoi l'eau de Javel est-elle un oxydant efficace contre les microbes ?",
+        "corrige_etapes": [
+          "1) Un antiseptique s'applique sur les tissus vivants (peau, plaies) pour détruire ou arrêter la prolifération des microbes sans léser les tissus ; un désinfectant s'applique sur des surfaces ou des objets inertes. L'eau de Javel, irritante et corrosive pour les tissus, est un désinfectant : elle sert pour les sanitaires, le sol et le matériel.",
+          "2) Facteur de dilution : $\\frac{2{,}6}{0{,}5} = 5{,}2$. Volume à prélever : $V_0 = \\frac{10}{5{,}2} \\approx 1{,}9\\text{ L}$ d'eau de Javel, complété avec de l'eau jusqu'à $10\\text{ L}$ (environ $8{,}1\\text{ L}$ d'eau).",
+          "3) L'équation est $\\text{ClO}^- + \\text{Cl}^- + 2\\,\\text{H}^+ \\to \\text{Cl}_2 + \\text{H}_2\\text{O}$. Le dichlore est un gaz irritant et toxique : il ne faut jamais mélanger l'eau de Javel avec un produit acide, ni avec un autre produit d'entretien, et il faut aérer les locaux.",
+          "4) L'ion hypochlorite est un oxydant fort : il oxyde les constituants des microorganismes (protéines, acides nucléiques), ce qui les détruit ou les rend inactifs."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -159488,6 +159835,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "2) $V(\\text{CO}) = 0{,}1\\,\\% \\times 30\\text{ m}^3 = 0{,}030\\text{ m}^3 = 30\\text{ L}$, d'où $n(\\text{CO}) = \\frac{V(\\text{CO})}{V_m} = \\frac{30}{24} = 1{,}25\\text{ mol}$.",
           "3) D'après l'équation, $16$ moles de $\\text{CO}$ sont formées pour $2$ moles d'octane, soit $n(\\text{C}_8\\text{H}_{18}) = \\frac{n(\\text{CO})}{8} = \\frac{1{,}25}{8} \\approx 0{,}156\\text{ mol}$. La masse est $m = 0{,}156 \\times 114 \\approx 17{,}8\\text{ g}$, soit un volume d'essence $\\frac{17{,}8}{0{,}74} \\approx 24\\text{ mL}$. Le moteur consomme $1{,}5\\text{ L.h}^{-1} = 1\\,500\\text{ mL}$ par heure, soit $\\frac{1\\,500}{3\\,600} \\approx 0{,}42\\text{ mL.s}^{-1}$ : la durée est $\\frac{24}{0{,}42} \\approx 58\\text{ s}$. En moins d'une minute, l'air du garage devient dangereux (la valeur est même un minimum, car la combustion réelle est en partie complète).",
           "4) Prévention : ne jamais laisser un moteur tourner dans un local fermé, ouvrir largement les portes et assurer une ventilation, entretenir le pot catalytique et le moteur. Le $\\text{CO}$ est incolore, inodore et non irritant, donc indétectable par les sens ; il se fixe sur l'hémoglobine du sang à la place du dioxygène, ce qui prive les organes d'oxygène et peut entraîner la perte de connaissance puis la mort."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Application",
+        "titre": "Nitrates dans les puits des Niayes : une pollution par les engrais",
+        "enonce": "Dans les Niayes, au nord de Dakar, le maraîchage utilise beaucoup d'engrais azotés, comme l'urée $\\text{CO(NH}_2)_2$. Une partie de l'azote est entraînée vers la nappe sous forme de nitrates $\\text{NO}_3^-$ et peut polluer les puits où les familles puisent leur eau. La valeur guide de l'OMS pour l'eau de boisson est de $50\\text{ mg.L}^{-1}$ de nitrates. On donne $M(\\text{C}) = 12$, $M(\\text{H}) = 1$, $M(\\text{N}) = 14$, $M(\\text{O}) = 16\\text{ g.mol}^{-1}$. Valeurs choisies pour l'exercice.\n1) Un maraîcher épand $200\\text{ kg}$ d'urée. Calculer la masse d'azote apportée.\n2) On suppose que $30\\ \\%$ de cet azote est entraîné vers la nappe et transformé en nitrates. Calculer la masse de nitrates correspondante.\n3) Ces nitrates se dissolvent dans un volume d'eau de nappe de $1\\,000\\text{ m}^3$. Calculer la concentration obtenue en $\\text{mg.L}^{-1}$ et la comparer à la valeur guide.\n4) Citer un risque sanitaire (notamment pour les nourrissons) et deux pratiques agricoles qui limitent cette pollution.",
+        "corrige_etapes": [
+          "1) $M(\\text{CO(NH}_2)_2) = 12 + 16 + 2 \\times 14 + 4 \\times 1 = 60\\text{ g.mol}^{-1}$ ; la fraction massique d'azote est $\\frac{28}{60} \\approx 0{,}467$. Masse d'azote : $200 \\times 0{,}467 \\approx 93\\text{ kg}$.",
+          "2) Azote entraîné : $0{,}30 \\times 93{,}3 \\approx 28\\text{ kg}$. Un atome d'azote donne un ion $\\text{NO}_3^-$ : $M(\\text{NO}_3^-) = 62\\text{ g.mol}^{-1}$, donc $m(\\text{NO}_3^-) = 28 \\times \\frac{62}{14} \\approx 124\\text{ kg}$.",
+          "3) $1\\,000\\text{ m}^3 = 10^6\\text{ L}$. $C = \\frac{124 \\times 10^6\\text{ mg}}{10^6\\text{ L}} \\approx 124\\text{ mg.L}^{-1}$, soit un peu plus de $2$ fois la valeur guide de $50\\text{ mg.L}^{-1}$ : l'eau n'est plus propre à la consommation.",
+          "4) Risque : chez le nourrisson, les nitrates sont transformés en nitrites, qui gênent le transport du dioxygène par le sang (méthémoglobinémie). Pratiques : fractionner les apports d'engrais selon les besoins des plantes ; éviter les excès avant les pluies ou l'irrigation ; utiliser du compost ou une irrigation localisée (goutte à goutte) ; éloigner les puits des zones fortement fertilisées."
         ],
         "necessite_schema": false
       }

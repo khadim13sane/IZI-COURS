@@ -306,6 +306,19 @@
         "3) $\\dot{x} = -0,4\\pi\\sin(10\\pi t + \\frac{\\pi}{3})$, $\\ddot{x} = -4\\pi^2\\cos(10\\pi t + \\frac{\\pi}{3}) = -100\\pi^2 x(t)$, d’où $\\ddot{x} + 100\\pi^2 x = 0$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Une rame de TER entre deux gares de la ligne Dakar–Diamniadio",
+      "enonce": "Une rame de TER relie deux gares distantes de $6{,}0\\text{ km}$ en ligne droite. Valeurs choisies pour l'exercice. Le mouvement comporte trois phases : accélération constante depuis l'arrêt pendant $50\\text{ s}$ jusqu'à $100\\text{ km.h}^{-1}$ ; vitesse constante ; freinage à décélération constante de valeur $0{,}50\\text{ m.s}^{-2}$ jusqu'à l'arrêt en gare.\n1) Convertir $100\\text{ km.h}^{-1}$ en $\\text{m.s}^{-1}$ et calculer l'accélération de la phase 1.\n2) Calculer la distance parcourue et la durée de la phase de freinage.\n3) Calculer la distance parcourue pendant la phase 1, puis la durée de la phase à vitesse constante.\n4) Calculer la durée totale du trajet et la vitesse moyenne en $\\text{km.h}^{-1}$.",
+      "corrige_etapes": [
+        "1) $v = \\frac{100}{3{,}6} \\approx 27{,}8\\text{ m.s}^{-1}$ ; $a_1 = \\frac{27{,}8}{50} \\approx 0{,}556\\text{ m.s}^{-2}$.",
+        "2) Freinage : $t_3 = \\frac{v}{a} = \\frac{27{,}8}{0{,}50} \\approx 55{,}6\\text{ s}$ ; $d_3 = \\frac{v^2}{2a} = \\frac{27{,}8^2}{2 \\times 0{,}50} \\approx 772\\text{ m}$.",
+        "3) Phase 1 : $d_1 = \\frac{1}{2} a_1 t_1^2 = \\frac{1}{2} \\times 0{,}556 \\times 50^2 \\approx 694\\text{ m}$. Phase 2 : $d_2 = 6\\,000 - 694 - 772 \\approx 4\\,534\\text{ m}$, donc $t_2 = \\frac{4\\,534}{27{,}8} \\approx 163\\text{ s}$.",
+        "4) $T = 50 + 163 + 55{,}6 \\approx 269\\text{ s}$, soit environ $4{,}5\\text{ min}$. $v_{moy} = \\frac{6\\,000}{269} \\approx 22{,}3\\text{ m.s}^{-1} \\approx 80\\text{ km.h}^{-1}$, inférieure à la vitesse de croisière puisque les phases d'accélération et de freinage ralentissent la moyenne."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

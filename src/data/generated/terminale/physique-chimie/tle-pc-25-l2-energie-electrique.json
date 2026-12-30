@@ -278,6 +278,19 @@
         "Le disjoncteur différentiel détecte la fuite vers la terre dès $30\\text{ mA}$ et ouvre le circuit en moins de $30\\text{ ms}$, évitant l’électrocution."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Pourquoi transporter l'électricité à haute tension ?",
+      "enonce": "Le réseau électrique du Sénégal transporte l'électricité des centrales vers les villes par des lignes à haute tension. On étudie un modèle simplifié d'une ligne de résistance totale $R = 5{,}0\\ \\Omega$ qui transmet une puissance $P = 20\\text{ MW}$. La puissance perdue par effet Joule est $P_J = RI^2$ avec $I = \\frac{P}{U}$ (modèle monophasé simplifié). Valeurs choisies pour l'exercice.\n1) Calculer l'intensité du courant dans la ligne pour une tension $U = 225\\text{ kV}$, puis pour $U = 30\\text{ kV}$.\n2) Calculer, dans chaque cas, la puissance perdue en ligne et le pourcentage de la puissance transmise.\n3) Pourquoi élève-t-on la tension avant le transport avec un transformateur ?\n4) Un transformateur de poste reçoit $225\\text{ kV}$ et fournit $30\\text{ kV}$. Si le primaire a $9\\,000$ spires, combien de spires le secondaire doit-il avoir ?",
+      "corrige_etapes": [
+        "1) $I = \\frac{P}{U}$ : pour $225\\text{ kV}$, $I = \\frac{20 \\times 10^6}{225 \\times 10^3} \\approx 89\\text{ A}$ ; pour $30\\text{ kV}$, $I = \\frac{20 \\times 10^6}{30 \\times 10^3} \\approx 667\\text{ A}$.",
+        "2) À $225\\text{ kV}$ : $P_J = 5{,}0 \\times 89^2 \\approx 3{,}9 \\times 10^4\\text{ W} = 39\\text{ kW}$, soit $0{,}2\\ \\%$ de la puissance. À $30\\text{ kV}$ : $P_J = 5{,}0 \\times 667^2 \\approx 2{,}2 \\times 10^6\\text{ W} = 2{,}2\\text{ MW}$, soit $11\\ \\%$.",
+        "3) À puissance égale, une tension plus élevée donne une intensité plus faible, donc des pertes par effet Joule bien moindres (proportionnelles à $I^2$). Le transformateur élève la tension à la sortie de la centrale et l'abaisse ensuite près des utilisateurs, ce qui est impossible avec un courant continu.",
+        "4) Pour un transformateur idéal, $\\frac{U_2}{U_1} = \\frac{N_2}{N_1}$, donc $N_2 = N_1 \\times \\frac{U_2}{U_1} = 9\\,000 \\times \\frac{30}{225} = 1\\,200$ spires."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
