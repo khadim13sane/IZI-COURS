@@ -51356,6 +51356,2220 @@ export const GENERATED_CHAPTERS_RAW = [
     ]
   },
   {
+    "id": "4eme-fr-09-circonstances-paroles-rapportees",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "francais",
+    "numero_chapitre": 9,
+    "titre_chapitre": "Exprimer les circonstances et rapporter des paroles",
+    "duree_heures": 6,
+    "objectifs_pedagogiques": [
+      "Reconnaître les nuances circonstancielles et choisir la conjonction qui convient.",
+      "Employer le bon mode (indicatif ou subjonctif) après la conjonction de subordination.",
+      "Passer du discours direct au discours indirect en adaptant pronoms, temps et repères.",
+      "Rapporter correctement une question ou un ordre."
+    ],
+    "prerequis": [
+      "La phrase simple et la phrase complexe, la proposition subordonnée.",
+      "Les temps de l’indicatif et le présent du subjonctif.",
+      "Les signes du discours direct : deux-points, guillemets, tirets."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quelle conjonction exprime le but ?",
+        "options": [
+          "parce que",
+          "pour que",
+          "bien que",
+          "quand"
+        ],
+        "correctIndex": 1,
+        "explanation": "« Pour que » exprime le but et se construit avec le subjonctif."
+      },
+      {
+        "question": "Awa dit : « Je viens. » Au discours indirect avec « Awa a dit » : Awa a dit qu’elle ...",
+        "options": [
+          "vient",
+          "venait",
+          "viendra",
+          "est venue"
+        ],
+        "correctIndex": 1,
+        "explanation": "Verbe introducteur au passé : le présent devient imparfait."
+      },
+      {
+        "question": "Quelle phrase est au discours indirect ?",
+        "options": [
+          "Il dit : « Je sors. »",
+          "Il dit qu’il sort.",
+          "Sors ! dit-il.",
+          "« Il sort », dit-il."
+        ],
+        "correctIndex": 1,
+        "explanation": "Pas de guillemets, une subordonnée introduite par « que »."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les subordonnées circonstancielles",
+        "introduction": [
+          "Quand Aïssatou explique à sa mère pourquoi elle rentre tard de l’école de Thiès, elle peut dire : « Je suis en retard parce que le car est tombé en panne », « Dès que le car est reparti, j’ai couru », « Bien que je sois fatiguée, je t’aide ». Chaque phrase contient une **proposition subordonnée circonstancielle**, qui précise une circonstance de l’action : la cause, le moment, l’opposition.",
+          "Une subordonnée circonstancielle est introduite par une **conjonction de subordination** (parce que, quand, pour que, bien que…). Elle complète le verbe de la principale, comme un complément circonstanciel, mais avec son propre verbe conjugué. On peut la déplacer ou la supprimer sans casser la phrase : « Je t’aide bien que je sois fatiguée » ou « Bien que je sois fatiguée, je t’aide »."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Temps, cause et conséquence",
+            "contenu": [
+              "La **circonstancielle de temps** situe l’action : « Quand le soleil se couche, les pêcheurs rentrent à Soumbédioune. » Les conjonctions les plus courantes sont quand, lorsque, dès que, après que, pendant que, tandis que, au moment où. Elles se construisent avec l’**indicatif**. Seules « avant que » et « jusqu’à ce que » demandent le **subjonctif** : « Attends jusqu’à ce que le bus parte. »",
+              "La **circonstancielle de cause** répond à la question « pourquoi ? » : « Il a réussi parce qu’il a beaucoup travaillé. » On emploie « parce que » pour une cause nouvelle, « puisque » pour une cause évidente que tout le monde connaît, « comme » en début de phrase. Ces conjonctions sont suivies de l’**indicatif**.",
+              "La **circonstancielle de conséquence** indique le résultat de l’action principale : « Il a plu si fort que la rue de Pikine est inondée. » Les tournures « si bien que », « de sorte que », « tellement … que », « si … que » sont suivies de l’**indicatif** quand la conséquence est réelle."
+            ],
+            "tableau": {
+              "titre": "Temps, cause, conséquence",
+              "headers": [
+                "Nuance",
+                "Conjonctions",
+                "Mode",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Temps",
+                  "quand, lorsque, dès que, après que",
+                  "indicatif",
+                  "Dès que la cloche sonne, les élèves sortent."
+                ],
+                [
+                  "Temps",
+                  "avant que, jusqu’à ce que",
+                  "subjonctif",
+                  "Attends avant que le car ne parte."
+                ],
+                [
+                  "Cause",
+                  "parce que, puisque, comme",
+                  "indicatif",
+                  "Il est absent parce qu’il est malade."
+                ],
+                [
+                  "Conséquence",
+                  "si bien que, de sorte que, tellement … que",
+                  "indicatif",
+                  "Il a tellement couru qu’il est essoufflé."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "But, condition et concession",
+            "contenu": [
+              "La **circonstancielle de but** indique l’intention : « Je t’aide pour que tu comprennes. » Les conjonctions « pour que », « afin que » et « de peur que » sont toujours suivies du **subjonctif**, car le but n’est pas encore réalisé.",
+              "La **circonstancielle de condition** pose une hypothèse. Avec « si », on respecte une règle de concordance : « si + présent » appelle le futur (« S’il pleut demain, nous resterons à la maison ») ; « si + imparfait » appelle le conditionnel présent (« S’il pleuvait, nous resterions »). Jamais de futur ou de conditionnel juste après « si ». Avec « à condition que » ou « pourvu que », on emploie le subjonctif.",
+              "La **circonstancielle de concession** exprime une opposition inattendue : « Bien qu’il soit fatigué, il continue. » On emploie « bien que » et « quoique » avec le **subjonctif**, « même si » et « alors que » avec l’**indicatif** : « Il ne mange pas, alors qu’il a faim. »"
+            ],
+            "attention": "Méthode et pièges fréquents : ne confondez pas « parce que » (cause, indicatif) et « pour que » (but, subjonctif). Un truc simple : si l’on peut remplacer par « afin que », c’est le but et il faut le subjonctif. Autre piège : on écrit « Bien qu’il pleuve » (subjonctif) et non « bien qu’il pleut »."
+          },
+          {
+            "numero": "1.3",
+            "titre": "Choisir la bonne conjonction",
+            "contenu": [
+              "Pour reconnaître la nuance, on pose la question à la proposition : quand ? (temps), pourquoi ? (cause), dans quel but ? (but), avec quel résultat ? (conséquence), à quelle condition ? (condition), malgré quoi ? (concession). On choisit ensuite la conjonction et on vérifie le mode du verbe."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Compléter une phrase avec la bonne conjonction",
+                "enonce": "Complétez et conjuguez : « Fatou prend un parapluie ... (pour que / parce que) il (pleuvoir). »",
+                "etapes": [
+                  "Fatou prend un parapluie parce qu’il pleut : le fait de pleuvoir explique son geste, c’est donc une cause.",
+                  "La cause est suivie de l’indicatif : « il pleut ». Si on avait choisi « pour que », il aurait fallu écrire « il pleuve » avec le sens étrange d’un but."
+                ],
+                "conclusion": "« Fatou prend un parapluie parce qu’il pleut. » (cause, indicatif)"
+              }
+            ]
+          }
+        ],
+        "schema_ids": [
+          "4e-fr-09-transposition"
+        ]
+      },
+      {
+        "titre": "Du discours direct au discours indirect",
+        "introduction": [
+          "Au **discours direct**, on cite exactement les paroles : « Je partirai demain », dit Moussa. Au **discours indirect**, on les intègre dans le récit sans guillemets : Moussa dit qu’il partira le lendemain. Le narrateur rapporte alors les paroles avec ses propres repères."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Les trois changements",
+            "contenu": [
+              "Passer du direct à l’indirect entraîne trois changements : la **ponctuation** disparaît (plus de deux-points ni de guillemets) et on emploie une conjonction (que, si, de) ; les **pronoms et déterminants** changent selon la personne qui parle (« je » devient « il » ou « elle », « mon » devient « son ») ; les **temps** et les **repères** s’adaptent à la situation du narrateur.",
+              "Quand le verbe introducteur est au présent (« Moussa dit que… »), les temps ne changent pas : « Moussa dit : “Je pars.” » devient « Moussa dit qu’il part. » C’est quand le verbe introducteur est au passé (« a dit », « déclara », « annonça ») qu’on applique la **concordance des temps**."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "La concordance des temps",
+            "contenu": [
+              "Avec un verbe introducteur au passé : le présent devient **imparfait** ; le passé composé devient **plus-que-parfait** ; le futur devient **conditionnel présent** ; le futur antérieur devient **conditionnel passé** ; l’imparfait et le plus-que-parfait ne changent pas.",
+              "Les **repères de temps et de lieu** changent aussi : « aujourd’hui » devient « ce jour-là », « demain » devient « le lendemain », « hier » devient « la veille », « maintenant » devient « alors », « ici » devient « là », « la semaine prochaine » devient « la semaine suivante »."
+            ],
+            "tableau": {
+              "titre": "Concordance des temps et repères",
+              "headers": [
+                "Discours direct",
+                "Discours indirect (introducteur au passé)"
+              ],
+              "rows": [
+                [
+                  "présent : « Je pars. »",
+                  "imparfait : qu’il partait"
+                ],
+                [
+                  "passé composé : « J’ai fini. »",
+                  "plus-que-parfait : qu’il avait fini"
+                ],
+                [
+                  "futur : « Je viendrai. »",
+                  "conditionnel présent : qu’il viendrait"
+                ],
+                [
+                  "demain, hier, aujourd’hui",
+                  "le lendemain, la veille, ce jour-là"
+                ],
+                [
+                  "ici, maintenant",
+                  "là, alors"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.3",
+            "titre": "Rapporter une question ou un ordre",
+            "contenu": [
+              "Une **question totale** (réponse par oui ou non) devient une subordonnée en « si » : « Viens-tu à la fête ? » devient « Il demande si je viens à la fête. » Une **question partielle** garde son mot interrogatif (où, quand, pourquoi, comment) : « Où vas-tu ? » devient « Il demande où je vais. » Le « est-ce que » disparaît, et l’ordre sujet-verbe est celui d’une phrase déclarative. « Qu’est-ce que » devient « ce que », « qu’est-ce qui » devient « ce qui ».",
+              "Un **ordre** ou un conseil se transpose avec « de » et l’infinitif : « Sortez ! » devient « Il leur ordonne de sortir. » Le verbe introducteur indique la nature de la parole : ordonner, demander, conseiller, interdire, supplier."
+            ],
+            "methode": {
+              "titre": "Transposer une phrase au discours indirect",
+              "etapes": [
+                "Choisir le verbe introducteur et son temps (dire, demander, ordonner, annoncer).",
+                "Choisir le mot de liaison : « que » pour une déclaration, « si » pour une question totale, le mot interrogatif pour une question partielle, « de » pour un ordre.",
+                "Changer les pronoms et les déterminants selon la personne qui parle.",
+                "Si le verbe introducteur est au passé, appliquer la concordance des temps et changer les repères de temps et de lieu.",
+                "Supprimer les guillemets, le tiret et le point d’exclamation ou d’interrogation du discours direct."
+              ]
+            }
+          },
+          {
+            "numero": "2.4",
+            "titre": "Pourquoi rapporter des paroles ?",
+            "contenu": [
+              "Le discours indirect résume les échanges et garde la maîtrise du récit : le narrateur peut condenser une longue conversation en une phrase. On l’emploie dans les comptes rendus, les articles de presse et les rédactions. Le discours direct, plus vivant, donne la parole aux personnages : on l’emploie pour les dialogues et les moments forts.",
+              "Dans un récit, on alterne souvent les deux : « Le professeur annonça que le devoir aurait lieu le lendemain. Awa s’écria : “Déjà !” » Cette alternance rend le texte plus varié et plus naturel."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Reconnaître la nuance circonstancielle",
+        "enonce": "Donnez la nuance de chaque subordonnée soulignée. a) Comme il faisait chaud, nous sommes restés à l’ombre. b) Il faisait si chaud que nous sommes restés à l’ombre. c) Nous sommes restés à l’ombre pour que les enfants ne soient pas brûlés. d) Si tu viens, je t’attendrai.",
+        "corrige_etapes": [
+          "a) Cause : « comme » explique pourquoi on est resté à l’ombre. b) Conséquence : « si … que » indique le résultat de la forte chaleur.",
+          "c) But : « pour que » exprime l’intention et se construit avec le subjonctif (« soient »). d) Condition : « si » + présent dans la subordonnée, futur dans la principale.",
+          "Astuce : on pose la question pourquoi ? pour la cause, avec quel résultat ? pour la conséquence, dans quel but ? pour le but et à quelle condition ? pour la condition."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Choisir le mode",
+        "enonce": "Conjuguez le verbe entre parenthèses. a) Bien qu’il (pleuvoir), les pêcheurs partent. b) Je t’explique afin que tu (comprendre). c) Il est resté parce qu’il (avoir) peur. d) Attends jusqu’à ce que le car (arriver).",
+        "corrige_etapes": [
+          "a) « pleuve » : « bien que » exprime la concession et appelle le subjonctif. b) « comprennes » : « afin que » exprime le but, donc subjonctif.",
+          "c) « avait » : « parce que » exprime la cause et se construit avec l’indicatif ; l’imparfait convient car l’action est passée. d) « arrive » : « jusqu’à ce que » demande le subjonctif présent.",
+          "On retient : but, concession, « avant que » et « jusqu’à ce que » appellent le subjonctif ; cause, conséquence réelle et temps appellent l’indicatif."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Passer au discours indirect",
+        "enonce": "Transposez au discours indirect avec un verbe introducteur au passé. a) Moussa déclara à son ami : « J’ai terminé mon devoir hier. » b) Awa annonça : « Je partirai demain. » c) Le directeur dit : « Nous sommes ici depuis ce matin. »",
+        "corrige_etapes": [
+          "a) « Moussa déclara à son ami qu’il avait terminé son devoir la veille. » Le passé composé devient plus-que-parfait, « hier » devient « la veille », « mon » devient « son ».",
+          "b) « Awa annonça qu’elle partirait le lendemain. » Le futur devient conditionnel présent et « demain » devient « le lendemain ».",
+          "c) « Le directeur dit qu’ils étaient là depuis le matin. » Le présent devient imparfait, « nous » devient « ils », « ici » devient « là »."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Rapporter des questions et des ordres",
+        "enonce": "Transposez avec « Le professeur demanda… » ou « Le professeur ordonna… ». a) « Avez-vous fait vos devoirs ? » b) « Où habites-tu ? » c) « Sortez immédiatement ! » d) « Qu’est-ce que tu cherches ? »",
+        "corrige_etapes": [
+          "a) Question totale : « Le professeur demanda si nous avions fait nos devoirs. » Le passé composé devient plus-que-parfait.",
+          "b) Question partielle : « Le professeur demanda où j’habitais. » Le mot interrogatif « où » est conservé et le verbe passe à l’imparfait.",
+          "c) Ordre : « Le professeur ordonna de sortir immédiatement. » d) « Le professeur demanda ce que je cherchais. » « Qu’est-ce que » devient « ce que »."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Relier avec une conjonction",
+        "enonce": "Reliez chaque couple de phrases avec la conjonction demandée et conjuguez correctement. a) Il a raté le car. Il était en retard. (conséquence : si bien que) b) Elle étudie. Elle veut réussir son BFEM. (but : pour que / afin de) c) Il est malade. Il vient à l’école. (concession : bien que)",
+        "corrige_etapes": [
+          "a) « Il était en retard, si bien qu’il a raté le car. » Conséquence réelle, donc indicatif.",
+          "b) « Elle étudie afin de réussir son BFEM. » Quand le sujet est le même, on emploie « afin de » + infinitif ; avec deux sujets différents : « afin que ses parents soient fiers » (subjonctif).",
+          "c) « Bien qu’il soit malade, il vient à l’école. » La concession est suivie du subjonctif présent « soit »."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Transposer un court dialogue",
+        "enonce": "Sujet : à Kaolack, Fatou rencontre son amie Aïssatou au marché. Fatou dit : « J’ai acheté du tissu hier et je coudrai ma robe demain. Pourquoi ne viens-tu pas m’aider ? Apporte tes ciseaux ! » Aïssatou répond : « Je viens si ma mère me laisse sortir. » Réécrivez ce passage au discours indirect, en commençant par « Fatou raconta à Aïssatou… » et en employant au moins une subordonnée circonstancielle.",
+        "corrige_etapes": [
+          "Proposition : « Fatou raconta à Aïssatou qu’elle avait acheté du tissu la veille et qu’elle coudrait sa robe le lendemain. Elle lui demanda pourquoi elle ne venait pas l’aider et lui ordonna d’apporter ses ciseaux. Aïssatou répondit qu’elle viendrait si sa mère la laissait sortir. »",
+          "Contrôle : passé composé en plus-que-parfait, futur en conditionnel, hier en « la veille », demain en « le lendemain », « tu » en « elle », « m’ » en « l’ », impératif en « de » + infinitif, question partielle avec « pourquoi » conservé.",
+          "La subordonnée circonstancielle est « si sa mère la laissait sortir » : condition, avec « si + imparfait » et conditionnel dans la principale."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quel mode emploie-t-on toujours après « pour que » et « bien que » ?",
+        "options": [
+          "L’indicatif",
+          "Le subjonctif",
+          "L’impératif",
+          "Le conditionnel"
+        ],
+        "correctIndex": 1,
+        "explanation": "But et concession exigent le subjonctif."
+      },
+      {
+        "question": "Awa a dit : « Je partirai demain. » Au discours indirect :",
+        "options": [
+          "Awa a dit qu’elle partirait le lendemain.",
+          "Awa a dit qu’elle partira demain.",
+          "Awa a dit si elle part.",
+          "Awa a dit de partir."
+        ],
+        "correctIndex": 0,
+        "explanation": "Introducteur au passé : futur en conditionnel, demain en le lendemain."
+      },
+      {
+        "question": "« Le professeur demande : “Est-ce que vous avez compris ?” » devient :",
+        "options": [
+          "Le professeur demande est-ce que nous avons compris.",
+          "Le professeur demande si nous avons compris.",
+          "Le professeur demande que nous avons compris.",
+          "Le professeur demande pourquoi."
+        ],
+        "correctIndex": 1,
+        "explanation": "Une question totale est introduite par « si »."
+      },
+      {
+        "question": "Quelle nuance exprime « tellement … que » ?",
+        "options": [
+          "La cause",
+          "La conséquence",
+          "Le but",
+          "La condition"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’intensité est suivie de sa conséquence."
+      },
+      {
+        "question": "Dans « S’il pleuvait, nous resterions », la condition est :",
+        "options": [
+          "si + imparfait, conditionnel présent",
+          "si + futur, futur",
+          "si + conditionnel, imparfait",
+          "si + passé simple, futur"
+        ],
+        "correctIndex": 0,
+        "explanation": "Hypothèse irréelle : imparfait puis conditionnel."
+      },
+      {
+        "question": "« Hier » devient au discours indirect passé :",
+        "options": [
+          "la veille",
+          "le lendemain",
+          "ce jour-là",
+          "aujourd’hui"
+        ],
+        "correctIndex": 0,
+        "explanation": "Hier devient la veille."
+      },
+      {
+        "question": "Dans « Il reste jusqu’à ce que le car (arriver) », on écrit :",
+        "options": [
+          "arrive",
+          "arrivera",
+          "arrivait",
+          "arriverait"
+        ],
+        "correctIndex": 0,
+        "explanation": "« Jusqu’à ce que » est suivi du subjonctif."
+      },
+      {
+        "question": "Quelle conjonction exprime la cause ?",
+        "options": [
+          "parce que",
+          "afin que",
+          "bien que",
+          "avant que"
+        ],
+        "correctIndex": 0,
+        "explanation": "« Parce que » répond à la question pourquoi ?"
+      },
+      {
+        "question": "Un ordre au discours indirect se construit avec :",
+        "options": [
+          "de + infinitif",
+          "si + indicatif",
+          "que + indicatif",
+          "est-ce que"
+        ],
+        "correctIndex": 0,
+        "explanation": "« Il ordonne de sortir. »"
+      },
+      {
+        "question": "« Où vas-tu ? » devient :",
+        "options": [
+          "Il demande où je vais.",
+          "Il demande si je vais.",
+          "Il demande où est-ce que je vais.",
+          "Il demande que je vais."
+        ],
+        "correctIndex": 0,
+        "explanation": "On garde le mot interrogatif et on supprime l’inversion."
+      },
+      {
+        "question": "« Bien qu’il (être) fatigué, il travaille. » On écrit :",
+        "options": [
+          "est",
+          "soit",
+          "sera",
+          "serait"
+        ],
+        "correctIndex": 1,
+        "explanation": "« Bien que » est suivi du subjonctif présent."
+      }
+    ],
+    "fiche_memo": [
+      "Circonstancielles : temps (quand), cause (parce que), conséquence (si bien que), but (pour que), condition (si), concession (bien que).",
+      "Subjonctif après pour que, afin que, bien que, quoique, avant que, jusqu’à ce que ; indicatif après parce que, quand, si bien que.",
+      "Après « si » de condition : jamais de futur ni de conditionnel ; si + présent → futur, si + imparfait → conditionnel.",
+      "Discours indirect au passé : présent → imparfait, passé composé → plus-que-parfait, futur → conditionnel présent.",
+      "Repères : demain → le lendemain, hier → la veille, ici → là, maintenant → alors.",
+      "Question totale : si ; question partielle : mot interrogatif conservé ; ordre : de + infinitif."
+    ],
+    "lexique": [
+      {
+        "terme": "Subordonnée circonstancielle",
+        "definition": "Proposition introduite par une conjonction, qui précise une circonstance de l’action : temps, cause, but…"
+      },
+      {
+        "terme": "Conjonction de subordination",
+        "definition": "Mot qui introduit une subordonnée : quand, parce que, pour que, bien que, si."
+      },
+      {
+        "terme": "Concession",
+        "definition": "Rapport logique où une cause n’a pas l’effet attendu : « Bien qu’il soit fatigué, il travaille »."
+      },
+      {
+        "terme": "Discours direct",
+        "definition": "Paroles citées exactement, avec deux-points, guillemets ou tirets."
+      },
+      {
+        "terme": "Discours indirect",
+        "definition": "Paroles rapportées dans une subordonnée, sans guillemets, avec adaptation des pronoms et des temps."
+      },
+      {
+        "terme": "Concordance des temps",
+        "definition": "Adaptation du temps du verbe subordonné au temps du verbe principal."
+      },
+      {
+        "terme": "Verbe introducteur",
+        "definition": "Verbe qui présente les paroles rapportées : dire, demander, ordonner, annoncer."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Propriété",
+        "front": "Quel mode suit « pour que » et « bien que » ?",
+        "back": "Le subjonctif."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment reconnaître une cause ?",
+        "back": "On pose la question « pourquoi ? » : la subordonnée est introduite par parce que, puisque ou comme, avec l’indicatif."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Que devient le présent au discours indirect passé ?",
+        "back": "L’imparfait ; le passé composé devient plus-que-parfait et le futur devient conditionnel."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Comment change « demain » au discours indirect passé ?",
+        "back": "En « le lendemain » ; hier devient la veille."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment rapporter une question totale ?",
+        "back": "Avec « si » : « Il demande si je viens. »"
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment rapporter un ordre ?",
+        "back": "Avec « de » et l’infinitif : « Il ordonne de sortir. »"
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 3 : Étude de la langue",
+    "resume_court": "Les subordonnées circonstancielles (temps, cause, conséquence, but, condition, concession) avec le choix du mode après la conjonction, puis le passage du discours direct au discours indirect : verbe introducteur, changement des pronoms, concordance des temps, changement des repères de temps et de lieu, transposition des questions et des ordres.",
+    "schemas": [
+      {
+        "id": "4e-fr-09-transposition",
+        "titre": "Concordance des temps et repères au discours indirect",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Du discours direct au discours indirect avec un verbe introducteur au passé : présent devient imparfait, passé composé devient plus-que-parfait, futur devient conditionnel, demain devient le lendemain, hier devient la veille, ici devient là\" style=\"max-width:100%;height:auto;background:#FFFFFF\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">Transposer au discours indirect : verbe introducteur au passé</text>\n  <text x=\"120\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#3B82F6\">Discours direct</text>\n  <text x=\"370\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#10B981\">Discours indirect</text>\n  <rect x=\"30\" y=\"78\" width=\"180\" height=\"26\" rx=\"6\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"120\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">Je pars</text>\n  <line x1=\"214\" y1=\"91\" x2=\"262\" y2=\"91\" stroke=\"#E85D3F\" stroke-width=\"2.5\"/>\n  <polygon points=\"262,85 274,91 262,97\" fill=\"#E85D3F\"/>\n  <rect x=\"280\" y=\"78\" width=\"180\" height=\"26\" rx=\"6\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"370\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">il partait</text>\n  <text x=\"472\" y=\"96\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">présent → imparfait</text>\n  <rect x=\"30\" y=\"112\" width=\"180\" height=\"26\" rx=\"6\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"120\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">J’ai fini</text>\n  <line x1=\"214\" y1=\"125\" x2=\"262\" y2=\"125\" stroke=\"#E85D3F\" stroke-width=\"2.5\"/>\n  <polygon points=\"262,119 274,125 262,131\" fill=\"#E85D3F\"/>\n  <rect x=\"280\" y=\"112\" width=\"180\" height=\"26\" rx=\"6\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"370\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">il avait fini</text>\n  <text x=\"472\" y=\"130\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">passé composé → plus-que-parfait</text>\n  <rect x=\"30\" y=\"146\" width=\"180\" height=\"26\" rx=\"6\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"120\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">Je viendrai</text>\n  <line x1=\"214\" y1=\"159\" x2=\"262\" y2=\"159\" stroke=\"#E85D3F\" stroke-width=\"2.5\"/>\n  <polygon points=\"262,153 274,159 262,165\" fill=\"#E85D3F\"/>\n  <rect x=\"280\" y=\"146\" width=\"180\" height=\"26\" rx=\"6\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"370\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">il viendrait</text>\n  <text x=\"472\" y=\"164\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">futur → conditionnel</text>\n  <rect x=\"30\" y=\"180\" width=\"180\" height=\"26\" rx=\"6\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"120\" y=\"198\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">demain</text>\n  <line x1=\"214\" y1=\"193\" x2=\"262\" y2=\"193\" stroke=\"#E85D3F\" stroke-width=\"2.5\"/>\n  <polygon points=\"262,187 274,193 262,199\" fill=\"#E85D3F\"/>\n  <rect x=\"280\" y=\"180\" width=\"180\" height=\"26\" rx=\"6\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"370\" y=\"198\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">le lendemain</text>\n  <text x=\"472\" y=\"198\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">repère de temps</text>\n  <rect x=\"30\" y=\"214\" width=\"180\" height=\"26\" rx=\"6\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"120\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">hier</text>\n  <line x1=\"214\" y1=\"227\" x2=\"262\" y2=\"227\" stroke=\"#E85D3F\" stroke-width=\"2.5\"/>\n  <polygon points=\"262,221 274,227 262,233\" fill=\"#E85D3F\"/>\n  <rect x=\"280\" y=\"214\" width=\"180\" height=\"26\" rx=\"6\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"370\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">la veille</text>\n  <text x=\"472\" y=\"232\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">repère de temps</text>\n  <rect x=\"30\" y=\"248\" width=\"180\" height=\"26\" rx=\"6\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"120\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">ici</text>\n  <line x1=\"214\" y1=\"261\" x2=\"262\" y2=\"261\" stroke=\"#E85D3F\" stroke-width=\"2.5\"/>\n  <polygon points=\"262,255 274,261 262,267\" fill=\"#E85D3F\"/>\n  <rect x=\"280\" y=\"248\" width=\"180\" height=\"26\" rx=\"6\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"370\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">là</text>\n  <text x=\"472\" y=\"266\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">repère de lieu</text>\n  \n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Les paroles du discours direct sont transposées quand le verbe introducteur est au passé."
+          },
+          {
+            "num": 2,
+            "label": "Les temps changent : présent en imparfait, passé composé en plus-que-parfait, futur en conditionnel."
+          },
+          {
+            "num": 3,
+            "label": "Les repères changent aussi : demain devient le lendemain, hier devient la veille, ici devient là."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-fr-10-systeme-verbal",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "francais",
+    "numero_chapitre": 10,
+    "titre_chapitre": "Le système verbal : modes, temps et aspects",
+    "duree_heures": 8,
+    "objectifs_pedagogiques": [
+      "Distinguer les modes personnels et impersonnels et donner la valeur de chacun.",
+      "Employer les temps du récit selon leur valeur et leur aspect (accompli, inaccompli, borné, non borné).",
+      "Conjuguer correctement le subjonctif présent, le conditionnel présent et l’impératif.",
+      "Distinguer le participe présent, l’adjectif verbal et le gérondif."
+    ],
+    "prerequis": [
+      "Les temps simples et composés de l’indicatif vus en cinquième.",
+      "La notion de radical et de terminaison du verbe.",
+      "La différence entre verbe conjugué et verbe à l’infinitif."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel mode exprime un ordre ?",
+        "options": [
+          "L’indicatif",
+          "L’impératif",
+          "Le subjonctif",
+          "Le participe"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’impératif donne un ordre ou un conseil."
+      },
+      {
+        "question": "Dans « Il lit en marchant », « en marchant » est :",
+        "options": [
+          "un gérondif",
+          "un subjonctif",
+          "un passé simple",
+          "un nom"
+        ],
+        "correctIndex": 0,
+        "explanation": "« En + participe présent » forme le gérondif."
+      },
+      {
+        "question": "Quel temps convient : « Il faut que tu ... » ?",
+        "options": [
+          "viens",
+          "viendras",
+          "viennes",
+          "viendrais"
+        ],
+        "correctIndex": 2,
+        "explanation": "Après « il faut que », on emploie le subjonctif."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les modes du verbe",
+        "introduction": [
+          "Un verbe porte plusieurs informations : qui agit (la personne), quand (le temps) et comment l’action est présentée (le mode). Le **mode** exprime l’attitude de celui qui parle : certitude, doute, ordre, hypothèse. Lire un conte du griot ou rédiger un récit exige de maîtriser ces valeurs.",
+          "On distingue quatre **modes personnels**, qui varient avec la personne, et trois **modes impersonnels**, qui ne portent pas de marque de personne."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les quatre modes personnels",
+            "contenu": [
+              "L’**indicatif** présente l’action comme réelle et certaine : « Le car arrive à Thiès. » C’est le mode du récit et de l’information, qui possède le plus de temps (présent, imparfait, passé simple, futur et leurs temps composés).",
+              "Le **subjonctif** présente l’action comme possible, souhaitée, redoutée ou nécessaire : « Il faut que le car arrive à l’heure. » Il s’emploie surtout dans les subordonnées, après « il faut que », « je veux que », « bien que », « pour que ».",
+              "L’**impératif** donne un ordre, un conseil ou une prière, sans sujet exprimé, à trois personnes seulement : « Viens ! », « Venons ! », « Venez ! » Le **conditionnel** exprime l’hypothèse, le souhait, la politesse ou un fait incertain : « Je voudrais un verre d’eau », « Si j’avais un vélo, j’irais à Mbour. »"
+            ],
+            "tableau": {
+              "titre": "Les valeurs des quatre modes personnels",
+              "headers": [
+                "Mode",
+                "Valeur",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Indicatif",
+                  "Réalité, certitude",
+                  "Fatou lit un roman."
+                ],
+                [
+                  "Subjonctif",
+                  "Doute, souhait, nécessité",
+                  "Il faut que Fatou lise ce roman."
+                ],
+                [
+                  "Impératif",
+                  "Ordre, conseil, prière",
+                  "Lis ce roman !"
+                ],
+                [
+                  "Conditionnel",
+                  "Hypothèse, politesse, souhait",
+                  "Fatou lirait ce roman si elle avait le temps."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les trois modes impersonnels",
+            "contenu": [
+              "L’**infinitif** est la forme du nom du verbe : chanter, finir, prendre. Il peut être sujet (« Partir est difficile »), complément (« Il veut partir ») ou servir d’ordre (« Ne pas fumer »). Le **participe** existe au présent (chantant) et au passé (chanté) : il sert à former les temps composés et peut qualifier un nom. Le **gérondif** s’obtient avec « en + participe présent » : « Il révise en écoutant la radio. »"
+            ]
+          },
+          {
+            "numero": "1.3",
+            "titre": "Former le subjonctif présent",
+            "contenu": [
+              "Au subjonctif présent, on prend le radical de la troisième personne du pluriel du présent de l’indicatif (« ils finissent » donne « finiss- ») et on ajoute les terminaisons -e, -es, -e, -ions, -iez, -ent : « que je finisse, que tu finisses, qu’il finisse, que nous finissions, que vous finissiez, qu’ils finissent. »",
+              "Certains verbes ont un radical irrégulier : être (que je sois, que nous soyons), avoir (que j’aie, que nous ayons), aller (que j’aille, que nous allions), faire (que je fasse), pouvoir (que je puisse), savoir (que je sache), vouloir (que je veuille). Il faut les connaître par cœur."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Conjuguer au subjonctif présent",
+                "enonce": "Complétez : « Il faut que tu (venir) et que nous (aller) au marché de Kaolack. »",
+                "etapes": [
+                  "« Il faut que » est suivi du subjonctif. Pour « venir », on part de « ils viennent » : radical « vienn- », terminaison « -es » pour « tu ».",
+                  "Pour « aller », le radical est irrégulier à la première personne du pluriel : « que nous allions »."
+                ],
+                "conclusion": "« Il faut que tu viennes et que nous allions au marché de Kaolack. »"
+              }
+            ]
+          }
+        ],
+        "schema_ids": [
+          "4e-fr-10-modes"
+        ]
+      },
+      {
+        "titre": "Les temps, l’aspect et le récit",
+        "introduction": [
+          "Un temps ne situe pas seulement l’action dans le passé, le présent ou le futur : il la montre aussi sous un certain angle, que l’on appelle l’**aspect**. Choisir l’imparfait plutôt que le passé simple change la façon dont le lecteur voit l’action."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "L’aspect accompli et inaccompli",
+            "contenu": [
+              "Les **temps simples** (présent, imparfait, futur, passé simple) présentent l’action en train de se dérouler : c’est l’aspect **inaccompli**. « Moussa lit » : la lecture est en cours. Les **temps composés** (passé composé, plus-que-parfait, futur antérieur) présentent l’action comme terminée : c’est l’aspect **accompli**. « Moussa a lu » : la lecture est achevée et on en voit le résultat."
+            ],
+            "tableau": {
+              "titre": "Aspect des temps de l’indicatif",
+              "headers": [
+                "Aspect",
+                "Temps",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Inaccompli",
+                  "présent, imparfait, futur",
+                  "Il lisait quand je suis entré."
+                ],
+                [
+                  "Accompli",
+                  "passé composé, plus-que-parfait, futur antérieur",
+                  "Il avait lu le livre quand je suis entré."
+                ],
+                [
+                  "Borné (limité)",
+                  "passé simple, passé composé",
+                  "Il entra dans la salle."
+                ],
+                [
+                  "Non borné",
+                  "imparfait",
+                  "Il marchait lentement dans la rue."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Imparfait, passé simple et plus-que-parfait dans le récit",
+            "contenu": [
+              "Dans un récit au passé, l’**imparfait** sert à décrire le décor, à présenter l’arrière-plan et à exprimer des habitudes : « Le pêcheur partait chaque matin à l’aube. » Le **passé simple** raconte les actions principales qui font avancer l’histoire : « Soudain, une vague souleva la pirogue. » Le **plus-que-parfait** exprime une action antérieure à une autre action passée : « Il avait vérifié ses filets avant de partir. »",
+              "On résume souvent : l’imparfait pour l’arrière-plan, le passé simple pour le premier plan, le plus-que-parfait pour l’antériorité. Cette répartition rend un récit vivant et clair."
+            ],
+            "attention": "Méthode et pièges fréquents : ne mélangez pas passé simple et passé composé dans un même récit au passé. À l’oral on emploie le passé composé ; à l’écrit littéraire, le passé simple. Autre piège : le passé simple de la première personne du pluriel prend un accent circonflexe (« nous chantâmes ») ; vérifiez toujours les terminaisons -a / -ai, -âmes, -âtes."
+          },
+          {
+            "numero": "2.3",
+            "titre": "Le conditionnel présent et l’impératif",
+            "contenu": [
+              "Le **conditionnel présent** se forme avec le radical du futur et les terminaisons de l’imparfait : « je chanterai » devient « je chanterais » ; « j’irai » devient « j’irais » ; « je serai » devient « je serais ». Il exprime l’hypothèse (« Si j’avais le temps, j’irais à Saint-Louis »), la politesse (« Pourriez-vous m’aider ? ») ou le futur dans le passé (« Il annonça qu’il viendrait »).",
+              "À l’**impératif**, les verbes du premier groupe perdent le « s » à la deuxième personne du singulier : « tu chantes » donne « chante ! ». Mais on le garde devant « y » et « en » : « Vas-y ! », « Parles-en ! » Les verbes être, avoir, savoir et vouloir ont un impératif irrégulier : « sois », « aie », « sache », « veuille »."
+            ],
+            "methode": {
+              "titre": "Identifier un temps et un mode",
+              "etapes": [
+                "Repérer le verbe conjugué et son sujet.",
+                "Regarder la terminaison et les auxiliaires : un temps composé contient « être » ou « avoir » plus un participe passé.",
+                "Chercher les mots qui imposent un mode : « il faut que » (subjonctif), « si » (hypothèse), un ordre sans sujet (impératif).",
+                "Remplacer le verbe par un autre du même groupe pour vérifier la terminaison."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Participe présent, adjectif verbal et gérondif",
+        "introduction": [
+          "Trois formes se terminent par « -ant » et se ressemblent : le participe présent, l’adjectif verbal et le gérondif. Il faut les distinguer pour bien accorder."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Participe présent ou adjectif verbal ?",
+            "contenu": [
+              "Le **participe présent** exprime une action ; il est **invariable** et peut avoir un complément : « Des enfants courant dans la cour de l’école. » L’**adjectif verbal** exprime un état, une qualité ; il **s’accorde** avec le nom et peut être précédé de « très » : « Des eaux courantes », « des élèves très obéissants ».",
+              "Pour les différencier, on remplace par un adjectif (« courant » par « agité ») ou par une proposition relative (« qui courent »). Si le remplacement par un adjectif est possible, c’est un adjectif verbal. Attention à l’orthographe : certains participes et adjectifs ne s’écrivent pas de la même façon : fatiguant (participe), fatigant (adjectif) ; précédant (participe), précédent (adjectif) ; différant (participe), différent (adjectif)."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Le gérondif",
+            "contenu": [
+              "Le **gérondif** est toujours précédé de « en » et reste invariable. Il exprime la simultanéité (« Il chante en travaillant »), le moyen (« On apprend en lisant »), la cause ou la condition (« En partant tôt, vous éviterez les embouteillages de Dakar »). Il se rapporte au sujet du verbe principal.",
+              "Le participe présent et le gérondif ne sont pas interchangeables : « Il a vu un enfant courant dans la rue » (l’enfant court) n’a pas le même sens que « Il a vu un enfant en courant dans la rue » (c’est lui qui court)."
+            ]
+          },
+          {
+            "numero": "3.3",
+            "titre": "Réviser une conjugaison complète",
+            "contenu": [
+              "Pour s’exercer, on conjugue un même verbe à tous les modes : prendre. Indicatif présent : je prends ; imparfait : je prenais ; passé simple : je pris ; futur : je prendrai. Subjonctif : que je prenne, que nous prenions. Conditionnel : je prendrais. Impératif : prends, prenons, prenez. Infinitif : prendre ; participe : prenant, pris ; gérondif : en prenant."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Identifier le mode",
+        "enonce": "Donnez le mode de chaque verbe souligné. a) Venez ici ! b) Il faut qu’il parte. c) En courant, il est tombé. d) Si j’avais un vélo, j’irais à Mbour.",
+        "corrige_etapes": [
+          "a) Impératif : ordre sans sujet exprimé. b) Subjonctif présent : « il faut que » impose ce mode.",
+          "c) Gérondif : « en courant » est formé de « en » et du participe présent (mode impersonnel). d) Conditionnel présent : « j’irais » exprime l’hypothèse, le radical « ir- » du futur étant suivi de la terminaison -ais.",
+          "On vérifie en se demandant : est-ce un ordre, un doute, une certitude, une hypothèse ?"
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Conjuguer au subjonctif présent",
+        "enonce": "Conjuguez au subjonctif présent. a) Il faut que tu (finir) ton travail. b) Je veux que nous (aller) à Dakar. c) Bien qu’elle (avoir) peur, elle avance. d) Il est possible qu’ils (faire) du thé.",
+        "corrige_etapes": [
+          "a) « finisses » : radical « finiss- » + -es. b) « allions » : radical irrégulier d’aller à la première personne du pluriel.",
+          "c) « ait » : subjonctif présent d’avoir (« qu’elle ait »). d) « fassent » : radical irrégulier « fass- » + terminaison -ent.",
+          "On retient que ces verbes très fréquents ont un subjonctif irrégulier : être, avoir, aller, faire, pouvoir, savoir, vouloir."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Participe présent ou adjectif verbal",
+        "enonce": "Écrivez correctement la forme demandée. a) Des élèves (obéir) à leurs maîtres. b) Des élèves très (obéir). c) Des enfants (rire) dans la cour. d) Des histoires (amuser).",
+        "corrige_etapes": [
+          "a) « obéissant » : participe présent invariable, suivi d’un complément (« à leurs maîtres »). b) « obéissants » : adjectif verbal, précédé de « très », il s’accorde.",
+          "c) « riant » : participe présent invariable (action en cours). d) « amusantes » : adjectif verbal féminin pluriel, il exprime une qualité des histoires.",
+          "Test : si on peut remplacer par « qui + verbe conjugué », c’est un participe présent ; si on peut ajouter « très », c’est un adjectif verbal."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Aspect accompli ou inaccompli",
+        "enonce": "Comparez les phrases a) « Je lis ce roman » et b) « J’ai lu ce roman », puis c) « Il lisait quand je suis entré » et d) « Il avait lu quand je suis entré ». Indiquez l’aspect de chaque verbe.",
+        "corrige_etapes": [
+          "a) « Je lis » est au présent, temps simple : aspect inaccompli (lecture en cours). b) « J’ai lu » est au passé composé : aspect accompli (lecture terminée).",
+          "c) « Il lisait » : imparfait, aspect inaccompli, la lecture est en cours quand l’autre action arrive. d) « Il avait lu » : plus-que-parfait, aspect accompli, la lecture était finie avant mon arrivée.",
+          "Les temps simples montrent le déroulement de l’action, les temps composés montrent son résultat."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Les temps du récit",
+        "enonce": "Mettez les verbes au temps qui convient (imparfait, passé simple ou plus-que-parfait) : « Ce matin-là, le pêcheur (se lever) très tôt. Il (préparer) ses filets la veille. La mer (être) calme. Soudain, une vague (soulever) la pirogue. »",
+        "corrige_etapes": [
+          "« Ce matin-là, le pêcheur se leva très tôt. » Le passé simple raconte l’action principale, bornée dans le temps.",
+          "« Il avait préparé ses filets la veille. » Le plus-que-parfait exprime une action antérieure. « La mer était calme. » L’imparfait décrit le décor.",
+          "« Soudain, une vague souleva la pirogue. » Le passé simple fait avancer l’histoire ; « soudain » annonce une action brève et bornée."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Écrire un court récit au passé",
+        "enonce": "Sujet : à Joal-Fadiouth, un jeune pêcheur nommé Cheikh part en mer pour la première fois. Rédigez un récit d’une dizaine de lignes en employant : 1) l’imparfait pour décrire le décor ; 2) le passé simple pour les actions principales ; 3) un plus-que-parfait ; 4) un conditionnel exprimant le futur dans le passé ; 5) un gérondif. Soulignez et nommez chaque forme.",
+        "corrige_etapes": [
+          "Proposition : « Ce matin-là, la mer était calme et le ciel rosissait au-dessus de Joal-Fadiouth. Cheikh avait préparé ses filets la veille. Il monta dans la pirogue, ramant en chantant. Son père lui avait promis qu’il rapporterait un grand poisson. Soudain, une vague souleva la pirogue et Cheikh serra les avirons. »",
+          "Formes : « était », « rosissait » (imparfait de description) ; « monta », « souleva », « serra » (passé simple) ; « avait préparé », « avait promis » (plus-que-parfait) ; « rapporterait » (conditionnel, futur dans le passé) ; « en chantant » (gérondif).",
+          "Contrôle : les terminaisons du passé simple sont correctes (« monta », « souleva »), l’imparfait garde l’arrière-plan, le récit reste cohérent et le temps est conservé jusqu’à la fin."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Lequel de ces modes est impersonnel ?",
+        "options": [
+          "Le subjonctif",
+          "L’infinitif",
+          "L’impératif",
+          "Le conditionnel"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’infinitif et le participe n’ont pas de marque de personne."
+      },
+      {
+        "question": "Quel aspect expriment les temps composés ?",
+        "options": [
+          "L’aspect inaccompli",
+          "L’aspect accompli",
+          "L’ordre",
+          "L’hypothèse"
+        ],
+        "correctIndex": 1,
+        "explanation": "Un temps composé présente l’action comme achevée."
+      },
+      {
+        "question": "Dans « Elle chante en marchant », « en marchant » est :",
+        "options": [
+          "un gérondif",
+          "un adjectif verbal",
+          "un subjonctif",
+          "un participe passé"
+        ],
+        "correctIndex": 0,
+        "explanation": "« En + participe présent » forme le gérondif."
+      },
+      {
+        "question": "Quelle forme est un participe présent invariable ?",
+        "options": [
+          "Des filles souriantes",
+          "Des filles souriant à leurs amies",
+          "Des robes brillantes",
+          "Des histoires amusantes"
+        ],
+        "correctIndex": 1,
+        "explanation": "Suivi d’un complément, « souriant » est invariable."
+      },
+      {
+        "question": "Quel temps sert à décrire le décor dans un récit ?",
+        "options": [
+          "Le passé simple",
+          "L’imparfait",
+          "Le futur",
+          "Le passé antérieur"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’imparfait installe l’arrière-plan."
+      },
+      {
+        "question": "Le conditionnel présent se forme avec :",
+        "options": [
+          "le radical du futur et les terminaisons de l’imparfait",
+          "le radical du présent et les terminaisons du futur",
+          "l’infinitif et -ons",
+          "le participe passé"
+        ],
+        "correctIndex": 0,
+        "explanation": "Je chanterai devient je chanterais."
+      },
+      {
+        "question": "À l’impératif, « tu chantes » devient :",
+        "options": [
+          "chantes",
+          "chante",
+          "chantez",
+          "chantons"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les verbes en -er perdent le « s »."
+      },
+      {
+        "question": "Le subjonctif présent de « être » à la première personne : « que je ... »",
+        "options": [
+          "suis",
+          "sois",
+          "serai",
+          "serais"
+        ],
+        "correctIndex": 1,
+        "explanation": "Que je sois."
+      },
+      {
+        "question": "Quel temps exprime une action antérieure à une autre action passée ?",
+        "options": [
+          "L’imparfait",
+          "Le passé simple",
+          "Le plus-que-parfait",
+          "Le futur simple"
+        ],
+        "correctIndex": 2,
+        "explanation": "Le plus-que-parfait marque l’antériorité."
+      },
+      {
+        "question": "Dans « Il faut que tu viennes », « viennes » est :",
+        "options": [
+          "à l’indicatif",
+          "au subjonctif",
+          "à l’impératif",
+          "au conditionnel"
+        ],
+        "correctIndex": 1,
+        "explanation": "« Il faut que » impose le subjonctif."
+      },
+      {
+        "question": "Quelle forme est un adjectif verbal ?",
+        "options": [
+          "en courant",
+          "des eaux courantes",
+          "courant vers la mer",
+          "ayant couru"
+        ],
+        "correctIndex": 1,
+        "explanation": "Il s’accorde avec le nom : des eaux courantes."
+      }
+    ],
+    "fiche_memo": [
+      "Modes personnels : indicatif (certitude), subjonctif (doute, nécessité), impératif (ordre), conditionnel (hypothèse, politesse).",
+      "Modes impersonnels : infinitif, participe, gérondif (en + participe présent).",
+      "Temps simples = aspect inaccompli ; temps composés = aspect accompli.",
+      "Récit : imparfait pour l’arrière-plan, passé simple pour les actions, plus-que-parfait pour l’antériorité.",
+      "Subjonctif : radical de « ils » + -e, -es, -e, -ions, -iez, -ent ; conditionnel : radical du futur + terminaisons de l’imparfait.",
+      "Participe présent invariable, adjectif verbal variable, gérondif invariable et précédé de « en »."
+    ],
+    "lexique": [
+      {
+        "terme": "Mode",
+        "definition": "Manière dont le verbe présente l’action : certitude, doute, ordre, hypothèse."
+      },
+      {
+        "terme": "Aspect",
+        "definition": "Manière dont l’action est vue : en cours (inaccompli) ou achevée (accompli)."
+      },
+      {
+        "terme": "Gérondif",
+        "definition": "Forme « en + participe présent » exprimant la simultanéité, le moyen ou la cause."
+      },
+      {
+        "terme": "Adjectif verbal",
+        "definition": "Forme en -ant qui exprime une qualité et s’accorde avec le nom."
+      },
+      {
+        "terme": "Passé simple",
+        "definition": "Temps du récit littéraire qui exprime une action brève et délimitée."
+      },
+      {
+        "terme": "Concordance des temps",
+        "definition": "Accord du temps du verbe subordonné avec celui du verbe principal."
+      },
+      {
+        "terme": "Plus-que-parfait",
+        "definition": "Temps composé exprimant une action passée antérieure à une autre action passée."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Quels sont les modes personnels ?",
+        "back": "L’indicatif, le subjonctif, l’impératif et le conditionnel."
+      },
+      {
+        "tag": "Définition",
+        "front": "Quels sont les modes impersonnels ?",
+        "back": "L’infinitif, le participe et le gérondif."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Quel est l’aspect des temps composés ?",
+        "back": "L’aspect accompli : l’action est terminée."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment forme-t-on le subjonctif présent ?",
+        "back": "Radical de « ils » au présent + -e, -es, -e, -ions, -iez, -ent."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment forme-t-on le conditionnel présent ?",
+        "back": "Radical du futur + terminaisons de l’imparfait : je chanterais."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Participe présent ou adjectif verbal ?",
+        "back": "Le participe présent est invariable et exprime une action ; l’adjectif verbal s’accorde et exprime un état."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 3 : Étude de la langue",
+    "resume_court": "Le système verbal en quatrième : modes personnels (indicatif, subjonctif, impératif, conditionnel) et impersonnels (infinitif, participe, gérondif), valeur des temps du récit (imparfait, passé simple, plus-que-parfait), aspect accompli ou inaccompli, formation du subjonctif présent et du conditionnel présent, participe présent, adjectif verbal et gérondif.",
+    "schemas": [
+      {
+        "id": "4e-fr-10-modes",
+        "titre": "Modes personnels et modes impersonnels",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Les modes du verbe : quatre modes personnels (indicatif, subjonctif, impératif, conditionnel) et trois modes impersonnels (infinitif, participe, gérondif)\" style=\"max-width:100%;height:auto;background:#FFFFFF\">\n  <rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <rect x=\"270\" y=\"14\" width=\"180\" height=\"38\" rx=\"8\" fill=\"#0F172A\"/>\n  <text x=\"360\" y=\"38\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#FFFFFF\">Les modes du verbe</text>\n  <line x1=\"360\" y1=\"52\" x2=\"360\" y2=\"68\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"190\" y1=\"68\" x2=\"540\" y2=\"68\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"190\" y1=\"68\" x2=\"190\" y2=\"90\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"540\" y1=\"68\" x2=\"540\" y2=\"90\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"60\" y=\"90\" width=\"260\" height=\"46\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"190\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0F172A\">Modes personnels</text>\n  <text x=\"190\" y=\"127\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#0F172A\">ils varient avec la personne</text>\n  <rect x=\"400\" y=\"90\" width=\"260\" height=\"46\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"530\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0F172A\">Modes impersonnels</text>\n  <text x=\"530\" y=\"127\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#0F172A\">pas de marque de personne</text>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" text-anchor=\"middle\">\n    <rect x=\"20\" y=\"170\" width=\"160\" height=\"56\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n    <text x=\"100\" y=\"192\" font-weight=\"700\">Indicatif</text><text x=\"100\" y=\"212\" font-size=\"11\">réalité, certitude</text>\n    <rect x=\"190\" y=\"170\" width=\"160\" height=\"56\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n    <text x=\"270\" y=\"192\" font-weight=\"700\">Subjonctif</text><text x=\"270\" y=\"212\" font-size=\"11\">doute, souhait, nécessité</text>\n    <rect x=\"20\" y=\"238\" width=\"160\" height=\"56\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n    <text x=\"100\" y=\"260\" font-weight=\"700\">Impératif</text><text x=\"100\" y=\"280\" font-size=\"11\">ordre, conseil</text>\n    <rect x=\"190\" y=\"238\" width=\"160\" height=\"56\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n    <text x=\"270\" y=\"260\" font-weight=\"700\">Conditionnel</text><text x=\"270\" y=\"280\" font-size=\"11\">hypothèse, politesse</text>\n    <rect x=\"400\" y=\"170\" width=\"150\" height=\"56\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#10B981\" stroke-width=\"2\"/>\n    <text x=\"475\" y=\"192\" font-weight=\"700\">Infinitif</text><text x=\"475\" y=\"212\" font-size=\"11\">chanter</text>\n    <rect x=\"560\" y=\"170\" width=\"140\" height=\"56\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#10B981\" stroke-width=\"2\"/>\n    <text x=\"630\" y=\"192\" font-weight=\"700\">Participe</text><text x=\"630\" y=\"212\" font-size=\"11\">chantant, chanté</text>\n    <rect x=\"400\" y=\"238\" width=\"300\" height=\"56\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n    <text x=\"550\" y=\"260\" font-weight=\"700\">Gérondif</text><text x=\"550\" y=\"280\" font-size=\"11\">en + participe présent : en chantant</text>\n  </g>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Les modes personnels varient avec la personne : indicatif, subjonctif, impératif, conditionnel."
+          },
+          {
+            "num": 2,
+            "label": "Les modes impersonnels n’ont pas de marque de personne : infinitif, participe, gérondif."
+          },
+          {
+            "num": 3,
+            "label": "Chaque mode exprime une attitude : certitude, doute, ordre, hypothèse."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-fr-11-ecrire-sans-fautes",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "francais",
+    "numero_chapitre": 11,
+    "titre_chapitre": "Écrire sans fautes : accords particuliers, homophones, noms à double genre",
+    "duree_heures": 6,
+    "objectifs_pedagogiques": [
+      "Accorder correctement le participe passé des verbes pronominaux.",
+      "Maîtriser les accords de « tout », « même » et « quelque ».",
+      "Distinguer les homophones courants et délicats.",
+      "Connaître les noms qui changent de sens selon leur genre."
+    ],
+    "prerequis": [
+      "L’accord du participe passé avec « être » et avec « avoir ».",
+      "La reconnaissance du COD et du COI.",
+      "Les homophones grammaticaux simples (a / à, et / est, son / sont)."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Complétez : « Elles se sont ... au téléphone. »",
+        "options": [
+          "parlées",
+          "parlé",
+          "parlés",
+          "parlée"
+        ],
+        "correctIndex": 1,
+        "explanation": "On parle à quelqu’un : « se » est COI, donc invariable."
+      },
+      {
+        "question": "Quelle forme est correcte ?",
+        "options": [
+          "Quel que soit ton choix",
+          "Quelque soit ton choix",
+          "Quelques soit ton choix",
+          "Quelle que soit ton choix"
+        ],
+        "correctIndex": 0,
+        "explanation": "« Quel que » en deux mots devant le verbe « être » au subjonctif."
+      },
+      {
+        "question": "Laquelle est correcte ?",
+        "options": [
+          "Il est prés à partir.",
+          "Il est prêt à partir.",
+          "Il est près à partir.",
+          "Il est pret à partir."
+        ],
+        "correctIndex": 1,
+        "explanation": "« Prêt à » signifie disposé à."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Le participe passé des verbes pronominaux",
+        "introduction": [
+          "Écrire « Les filles se sont lavé les mains » ou « Les filles se sont lavées » ? La différence tient à une règle précise. Les verbes pronominaux (se laver, se parler, s’enfuir) se conjuguent toujours avec l’auxiliaire **être**, mais l’accord de leur participe passé ne suit pas toujours la règle de « être ». Il faut en général appliquer la règle de « avoir » : accord avec le COD s’il est placé avant le verbe.",
+          "Une bonne maîtrise de ces accords est attendue au BFEM, notamment dans la dictée et l’expression écrite."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Verbes essentiellement pronominaux",
+            "contenu": [
+              "Certains verbes n’existent qu’à la forme pronominale : s’enfuir, s’évanouir, se souvenir, s’absenter, se moquer, s’envoler, se méfier. Le « se » n’a pas de fonction : on ne peut pas dire « enfuir quelqu’un ». Leur participe passé **s’accorde avec le sujet**, comme avec « être » : « Les prisonniers se sont enfuis », « Awa s’est évanouie ».",
+              "Il existe une exception à connaître : « s’arroger », dont le participe suit le COD (« les droits qu’il s’est arrogés »). Elle est rare au collège, mais elle explique pourquoi on vérifie toujours la nature du verbe."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Verbes occasionnellement pronominaux",
+            "contenu": [
+              "Les autres verbes sont pronominaux par emploi : laver devient se laver, parler devient se parler. Pour accorder, on cherche la fonction de « se » : on le remplace par « à lui-même » ou « l’un l’autre » et on pose la question « qui ? » ou « quoi ? ».",
+              "Si « se » est **COD** (se = qui ?), l’accord se fait avec lui s’il est placé avant le participe : « Elles se sont lavées » (elles ont lavé qui ? elles-mêmes). Si « se » est **COI** (se = à qui ?), le participe est **invariable** : « Elles se sont parlé » (on parle à quelqu’un), « Elles se sont téléphoné ». Si le verbe a un **COD placé après**, le participe est invariable : « Elles se sont lavé les mains ». Si le COD est placé avant : « Les mains qu’elles se sont lavées »."
+            ],
+            "tableau": {
+              "titre": "Accord du participe passé des verbes pronominaux",
+              "headers": [
+                "Cas",
+                "Accord",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Essentiellement pronominal",
+                  "Avec le sujet",
+                  "Les oiseaux se sont envolés."
+                ],
+                [
+                  "« se » COD placé avant",
+                  "Avec « se »",
+                  "Elles se sont rencontrées au marché."
+                ],
+                [
+                  "« se » COI",
+                  "Invariable",
+                  "Elles se sont écrit des lettres."
+                ],
+                [
+                  "COD placé après",
+                  "Invariable",
+                  "Elles se sont lavé les mains."
+                ],
+                [
+                  "COD placé avant (relative)",
+                  "Avec le COD",
+                  "Les lettres qu’elles se sont écrites."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.3",
+            "titre": "Cas particuliers",
+            "contenu": [
+              "Plusieurs verbes pronominaux se construisent avec un COI et ne s’accordent jamais : se parler, se téléphoner, se sourire, se nuire, se succéder, se plaire, se ressembler, se mentir. Le participe de « se rendre compte » reste invariable (« Ils se sont rendu compte de leur erreur ») : « compte » est le COD placé après. Le participe de « se faire » suivi d’un infinitif est aussi invariable : « Elle s’est fait coudre une robe. »"
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Accorder un participe pronominal",
+                "enonce": "Accordez : « Fatou et Aïssatou se sont (écrire) pendant les vacances » puis « Les lettres qu’elles se sont (écrire) étaient longues ».",
+                "etapes": [
+                  "On cherche la fonction de « se » : elles ont écrit à qui ? Elles se sont écrit l’une à l’autre. « Se » est COI, donc il n’y a pas d’accord.",
+                  "Dans la seconde phrase, le COD « que » (les lettres) est placé avant le participe et il est féminin pluriel : on accorde."
+                ],
+                "conclusion": "« Fatou et Aïssatou se sont écrit pendant les vacances. » « Les lettres qu’elles se sont écrites étaient longues. »"
+              }
+            ]
+          }
+        ],
+        "schema_ids": [
+          "4e-fr-11-pronominaux"
+        ]
+      },
+      {
+        "titre": "Tout, même, quelque et les homophones délicats",
+        "introduction": [
+          "Quelques petits mots changent de forme selon leur nature. Pour écrire correctement « tout », « même » ou « quelque », il faut d’abord reconnaître s’ils sont adverbes, adjectifs ou pronoms."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Tout, même, quelque",
+            "contenu": [
+              "**Tout** est adjectif ou pronom quand il s’accorde (« toutes les filles », « tous sont venus »). Il est **adverbe** (« tout à fait », « complètement ») devant un adjectif ou un adverbe : il est alors invariable (« des élèves tout contents »). Exception : devant un adjectif féminin qui commence par une consonne ou un h aspiré, il s’accorde pour l’oreille : « elle est toute contente », « elles sont toutes honteuses », mais « elle est tout étonnée ».",
+              "**Même** est adverbe et invariable quand il signifie « aussi » (« Même les élèves sont venus »). Il est adjectif et s’accorde quand il suit un nom ou un pronom (« les élèves mêmes », « eux-mêmes »). **Quelque** est adjectif et prend un s au pluriel (« quelques livres ») ; il est invariable devant un nombre (« quelque cinquante personnes », soit environ) et devant un adjectif suivi de « que » (« quelque fatigué qu’il soit »)."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Les homophones délicats",
+            "contenu": [
+              "Les homophones se prononcent de la même façon mais s’écrivent différemment. Pour les distinguer, on remplace le mot par un synonyme ou on change le temps du verbe : « quelque » est un adjectif ou un adverbe (« quelques jours »), « quel que » est suivi du verbe être au subjonctif (« quelle que soit ta décision »).",
+              "« Quoique » équivaut à « bien que » (« Quoiqu’il pleuve, il sort »), « quoi que » équivaut à « quelle que soit la chose que » (« Quoi que tu dises, il rira »). « Près de » signifie proche de, « prêt à » signifie disposé à et s’accorde (« Ils sont prêts à partir »). « Quand » exprime le temps, « quant à » introduit un sujet (« Quant à Moussa, il resta »), « qu’en » est la contraction de « que + en ». « Sans » est une préposition, « s’en » est formé du pronom « se » et du pronom « en » (« Il s’en va »)."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confondez pas « quelque soit » (faute) et « quel que soit ». Devant le verbe être, on écrit toujours « quel que » en deux mots, et « quel » s’accorde avec le sujet : « quelles que soient les raisons ». Autre piège : « tout » reste invariable devant un adjectif masculin (« tout content »), mais s’accorde devant un adjectif féminin commençant par une consonne.",
+            "tableau": {
+              "titre": "Homophones à ne pas confondre",
+              "headers": [
+                "Formes",
+                "Astuce",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "quel que / quelque",
+                  "Devant « être » au subjonctif : quel que",
+                  "Quelle que soit la réponse."
+                ],
+                [
+                  "quoique / quoi que",
+                  "Remplacer par « bien que » : quoique",
+                  "Quoiqu’il soit tard, il lit."
+                ],
+                [
+                  "près de / prêt à",
+                  "Proche : près ; disposé : prêt",
+                  "Elle est prête à partir."
+                ],
+                [
+                  "quand / quant à / qu’en",
+                  "Temps : quand ; sujet : quant à",
+                  "Quant à lui, il part quand il veut."
+                ],
+                [
+                  "sans / s’en",
+                  "Si l’on peut mettre « se » devant : s’en",
+                  "Il s’en va sans bruit."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.3",
+            "titre": "Se relire efficacement",
+            "contenu": [
+              "Une bonne relecture suit toujours le même ordre : on repère d’abord les verbes et leurs sujets, puis les accords dans le groupe nominal, ensuite les participes passés, enfin les homophones. On relit en pointant chaque mot avec un crayon pour ne rien sauter. En dictée, on garde deux minutes à la fin pour cette relecture : elle fait gagner plusieurs points."
+            ],
+            "methode": {
+              "titre": "Accorder le participe passé d’un verbe pronominal",
+              "etapes": [
+                "Vérifier si le verbe est essentiellement pronominal (s’enfuir, se souvenir) : accord avec le sujet.",
+                "Sinon, chercher la fonction de « se » en posant la question « qui ? » : « se » est-il COD ou COI ?",
+                "Si « se » est COI (se parler, se téléphoner), le participe est invariable.",
+                "Si « se » est COD, l’accord se fait avec lui, sauf si un autre COD est placé après le verbe.",
+                "Vérifier à la relecture avec la question « elles ont lavé qui ? » ou « elles ont écrit quoi ? »."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Noms à double genre et pluriels particuliers",
+        "introduction": [
+          "Certains noms changent de sens selon qu’ils sont masculins ou féminins. Une erreur de genre peut fausser la phrase : « une livre de riz » (le poids) n’a pas le même sens que « un livre de contes » (l’ouvrage)."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Les noms qui changent de sens",
+            "contenu": [
+              "Un livre est un ouvrage imprimé, une livre une unité de poids ou de monnaie. Un tour est une promenade ou un mouvement, une tour est un édifice élevé. Un poste est un emploi ou un appareil, la poste est le service du courrier. Un manche est la partie d’un outil, une manche est la partie d’un vêtement. Un voile est un tissu léger qui couvre le visage, une voile est la toile d’un bateau. Un mode est une manière, la mode est l’usage du moment. Un vase est un récipient, la vase est la boue du fond d’un étang.",
+              "D’autres noms ont un sens différent selon le genre : un mémoire (travail écrit) et la mémoire (faculté de se souvenir) ; un critique (personne qui juge) et une critique (jugement) ; un page (jeune serviteur) et une page (feuille d’un livre)."
+            ],
+            "tableau": {
+              "titre": "Noms à double genre",
+              "headers": [
+                "Masculin",
+                "Féminin"
+              ],
+              "rows": [
+                [
+                  "un livre (ouvrage)",
+                  "une livre (poids, monnaie)"
+                ],
+                [
+                  "un tour (promenade)",
+                  "une tour (édifice)"
+                ],
+                [
+                  "un poste (emploi)",
+                  "la poste (courrier)"
+                ],
+                [
+                  "un manche (d’outil)",
+                  "une manche (de vêtement)"
+                ],
+                [
+                  "un voile (tissu)",
+                  "une voile (de bateau)"
+                ],
+                [
+                  "un mode (manière)",
+                  "la mode (usage)"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "3.2",
+            "titre": "Le nom « gens » et les pluriels particuliers",
+            "contenu": [
+              "Le nom « gens » est masculin pluriel. Les adjectifs qui le suivent sont au masculin (« des gens heureux »). Mais les adjectifs placés juste avant lui se mettent au féminin : « les vieilles gens », « de bonnes gens ». Quand « tous » précède « les gens », il reste au masculin : « tous les gens sont venus ».",
+              "Quelques pluriels sont irréguliers : un travail devient des travaux, un œil des yeux, un ciel des cieux (littéraire) ou des ciels (peinture), un aïeul des aïeux. Les noms « amour », « délice » et « orgue » sont masculins au singulier et féminins au pluriel dans la langue littéraire : « un grand amour », « de grandes amours »."
+            ]
+          },
+          {
+            "numero": "3.3",
+            "titre": "S’entraîner à la dictée",
+            "contenu": [
+              "En dictée, on applique toutes ces règles à la fois. Par exemple : « Toutes contentes, les filles se sont rencontrées sur le marché de Kaolack, quelque cinquante mètres plus loin. Quelles que soient leurs raisons, elles se sont écrit chaque semaine. » On y retrouve « toutes » devant un adjectif féminin, un participe avec « se » COD, « quelque » devant un nombre, « quelles que » devant « soient » et un participe invariable avec « se » COI."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Accorder les pronominaux",
+        "enonce": "Accordez les participes. a) Elles se sont (écrire) des lettres. b) Elles se sont (rencontrer) au marché. c) Les oiseaux se sont (envoler). d) Fatou s’est (laver) les mains.",
+        "corrige_etapes": [
+          "a) « écrit » : « se » est COI (elles ont écrit à l’une l’autre) ; « des lettres » est le COD placé après, donc invariable. b) « rencontrées » : « se » est COD placé avant.",
+          "c) « envolés » : « s’envoler » est essentiellement pronominal, donc accord avec le sujet « les oiseaux ». d) « lavé » : le COD « les mains » est placé après, le participe reste invariable.",
+          "On retient la question à poser : « se » veut dire qui ? (COD, accord) ou à qui ? (COI, invariable)."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Choisir l’homophone",
+        "enonce": "Complétez. a) Il habite ... de chez lui (près / prêt). b) ... fatigué qu’il soit, il sourit (Quelque / Quel que). c) ... soient tes raisons, reste (Quelles que / Quelque). d) ... à Moussa, il reste à Dakar (Quand / Quant).",
+        "corrige_etapes": [
+          "a) « près de chez lui » : près signifie proche. b) « Quelque fatigué qu’il soit » : quelque est adverbe invariable devant un adjectif suivi de « que ».",
+          "c) « Quelles que soient tes raisons » : devant « soient », on écrit quel que en deux mots et on accorde quel avec le sujet « raisons ». d) « Quant à Moussa » : quant à introduit un sujet.",
+          "On confirme chaque choix par une substitution : près de = proche de ; quant à = en ce qui concerne."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Accorder tout, même, quelque",
+        "enonce": "Accordez si nécessaire. a) Elles sont (tout) contentes. b) Elle est (tout) heureuse. c) Les élèves (même) sont venus. d) Il y avait (quelque) quarante personnes.",
+        "corrige_etapes": [
+          "a) « tout » devant un adjectif pluriel commençant par une consonne : « toutes contentes ». b) Devant l’adjectif « heureuse », qui commence par un h muet, tout reste invariable : « tout heureuse ».",
+          "c) « mêmes » : même suit le nom et s’accorde, c’est un adjectif (les élèves eux-mêmes). d) « quelque quarante personnes » : quelque devant un nombre signifie environ, donc invariable.",
+          "On vérifie en remplaçant par un synonyme : tout par complètement, même par aussi, quelque par environ."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Double genre",
+        "enonce": "Donnez la différence de sens entre : a) un voile et une voile ; b) un tour et une tour ; c) le mode et la mode ; d) un poste et la poste. Puis complétez avec le bon déterminant : « J’ai envoyé ... lettre à ... poste de Rufisque. »",
+        "corrige_etapes": [
+          "a) Un voile : tissu léger qui couvre le visage ; une voile : toile d’un bateau qui prend le vent. b) Un tour : promenade ou mouvement de rotation ; une tour : édifice élevé.",
+          "c) Un mode : manière d’être, comme le mode d’emploi ; la mode : usage du moment. d) Un poste : emploi ou appareil ; la poste : service du courrier.",
+          "Phrase complétée : « J’ai envoyé une lettre à la poste de Rufisque. » Le féminin « la poste » désigne le service du courrier."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Corriger les fautes",
+        "enonce": "Corrigez les fautes dans ce texte : « Les élèves se sont rendus compte de leur erreur. Quelque soit le sujet, ils se sont parlés calmement. Tout les filles étaient prêtent à repartir. Quand à Awa, elle s’est lavée les mains. »",
+        "corrige_etapes": [
+          "« Les élèves se sont rendu compte de leur erreur » : « compte » est le COD placé après, donc invariable. « Quel que soit le sujet » : devant « soit », on écrit quel que en deux mots.",
+          "« Ils se sont parlé calmement » : « se » est COI, donc invariable. « Toutes les filles étaient prêtes à repartir » : tout adjectif s’accorde, prêtes est un adjectif féminin pluriel.",
+          "« Quant à Awa » (et non quand) ; « Elle s’est lavé les mains » : le COD « les mains » est placé après, donc invariable."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Dictée préparée et rédaction",
+        "enonce": "Sujet : recopiez en accordant correctement, puis rédigez trois phrases de votre choix en employant un verbe pronominal. « Après la fête de Thiès, Mariama et Khady se sont (téléphoner) toute la soirée. Les photos qu’elles se sont (envoyer) étaient (tout) belles. (Quel que) soient leurs soucis, elles se sont (souvenir) de cette journée. »",
+        "corrige_etapes": [
+          "Texte corrigé : « Après la fête de Thiès, Mariama et Khady se sont téléphoné toute la soirée. Les photos qu’elles se sont envoyées étaient toutes belles. Quels que soient leurs soucis, elles se sont souvenues de cette journée. »",
+          "Explications : « téléphoné » (COI, invariable) ; « envoyées » (COD « que » placé avant, féminin pluriel) ; « toutes belles » (tout devant adjectif féminin pluriel commençant par une consonne) ; « Quels que » (devant « soient », accord avec « soucis ») ; « souvenues » (essentiellement pronominal, accord avec le sujet féminin pluriel).",
+          "Les trois phrases de rédaction sont acceptées si le verbe pronominal est conjugué avec « être » et si l’accord du participe est justifié (par exemple : « Les amies se sont retrouvées à Dakar »)."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Complétez : « Elles se sont ... pendant une heure au téléphone. »",
+        "options": [
+          "parlée",
+          "parlées",
+          "parlé",
+          "parlés"
+        ],
+        "correctIndex": 2,
+        "explanation": "On parle à quelqu’un : « se » est COI, donc invariable."
+      },
+      {
+        "question": "Complétez : « ... soient tes difficultés, ne renonce pas ! »",
+        "options": [
+          "Quelque",
+          "Quelles que",
+          "Quel que",
+          "Quelques"
+        ],
+        "correctIndex": 1,
+        "explanation": "Devant « soient », avec « difficultés » : quelles que."
+      },
+      {
+        "question": "Complétez : « Les athlètes sont ... à courir. »",
+        "options": [
+          "près",
+          "prêts",
+          "prêt",
+          "prêtes"
+        ],
+        "correctIndex": 1,
+        "explanation": "Adjectif « prêt » accordé au masculin pluriel."
+      },
+      {
+        "question": "Que désigne « une manche » ?",
+        "options": [
+          "La poignée d’un marteau",
+          "La partie d’un vêtement qui couvre le bras",
+          "Un ouvrage imprimé",
+          "Une promenade"
+        ],
+        "correctIndex": 1,
+        "explanation": "Un manche est masculin ; une manche est féminine."
+      },
+      {
+        "question": "« Ils se sont enfuis » : le participe s’accorde avec :",
+        "options": [
+          "le sujet",
+          "le COD placé après",
+          "le COI",
+          "rien"
+        ],
+        "correctIndex": 0,
+        "explanation": "S’enfuir est essentiellement pronominal."
+      },
+      {
+        "question": "Complétez : « Elle est ... contente. »",
+        "options": [
+          "tout",
+          "toute",
+          "tous",
+          "toutes"
+        ],
+        "correctIndex": 1,
+        "explanation": "Devant un adjectif féminin commençant par une consonne, tout s’accorde."
+      },
+      {
+        "question": "« Quoique » peut être remplacé par :",
+        "options": [
+          "bien que",
+          "quelle que soit",
+          "parce que",
+          "avant que"
+        ],
+        "correctIndex": 0,
+        "explanation": "Quoique équivaut à bien que."
+      },
+      {
+        "question": "Complétez : « ... à Moussa, il reste à Dakar. »",
+        "options": [
+          "Quand",
+          "Quant",
+          "Qu’en",
+          "Quans"
+        ],
+        "correctIndex": 1,
+        "explanation": "« Quant à » introduit le sujet dont on parle : quant à Moussa."
+      },
+      {
+        "question": "Le pluriel de « un œil » est :",
+        "options": [
+          "des œils",
+          "des yeux",
+          "des ouils",
+          "des yeus"
+        ],
+        "correctIndex": 1,
+        "explanation": "Pluriel irrégulier."
+      },
+      {
+        "question": "« Les vieilles gens » : « vieilles » est au féminin parce que :",
+        "options": [
+          "il précède « gens »",
+          "gens est féminin partout",
+          "c’est une faute",
+          "il suit « gens »"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les adjectifs placés juste avant « gens » prennent le féminin."
+      },
+      {
+        "question": "« Elles se sont lavé les mains » : « lavé » est invariable car :",
+        "options": [
+          "le COD est placé après",
+          "se est COI",
+          "le verbe est essentiellement pronominal",
+          "c’est un adjectif"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le COD « les mains » suit le participe."
+      }
+    ],
+    "fiche_memo": [
+      "Essentiellement pronominal (s’enfuir, se souvenir) : accord avec le sujet.",
+      "Autres pronominaux : accord avec « se » COD placé avant ; invariable si « se » est COI ou si le COD est placé après.",
+      "Tout : adverbe invariable devant adjectif, sauf devant un adjectif féminin commençant par une consonne.",
+      "Quel que (devant être au subjonctif), quoique = bien que, quoi que = quelle que soit la chose que.",
+      "Prêt à = disposé (variable) ; près de = proche (invariable).",
+      "Noms à double genre : un livre / une livre, un tour / une tour, un manche / une manche ; « gens » : adjectif avant au féminin, après au masculin."
+    ],
+    "lexique": [
+      {
+        "terme": "Verbe essentiellement pronominal",
+        "definition": "Verbe qui n’existe qu’à la forme pronominale : s’enfuir, s’évanouir, se souvenir."
+      },
+      {
+        "terme": "Verbe occasionnellement pronominal",
+        "definition": "Verbe qui peut aussi s’employer sans pronom : laver, se laver."
+      },
+      {
+        "terme": "COD",
+        "definition": "Complément d’objet direct, qui complète le verbe sans préposition."
+      },
+      {
+        "terme": "COI",
+        "definition": "Complément d’objet indirect, introduit par une préposition (à, de)."
+      },
+      {
+        "terme": "Homophone",
+        "definition": "Mot qui se prononce comme un autre mais s’écrit différemment : prêt et près."
+      },
+      {
+        "terme": "Adverbe",
+        "definition": "Mot invariable qui modifie un verbe, un adjectif ou un autre adverbe."
+      },
+      {
+        "terme": "Double genre",
+        "definition": "Nom qui change de sens selon qu’il est masculin ou féminin."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Méthode",
+        "front": "Comment accorder un participe pronominal ?",
+        "back": "On cherche la fonction de « se » : COD placé avant, accord ; COI, invariable."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Que dire de s’enfuir et se souvenir ?",
+        "back": "Ils sont essentiellement pronominaux : accord avec le sujet."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Quand écrit-on « quel que » ?",
+        "back": "Devant le verbe être au subjonctif : quelle que soit ta décision."
+      },
+      {
+        "tag": "Définition",
+        "front": "Que signifie « quoique » ?",
+        "back": "Bien que : quoiqu’il pleuve, il sort."
+      },
+      {
+        "tag": "Définition",
+        "front": "Quelle est la différence entre « près de » et « prêt à » ?",
+        "back": "Près de : proche ; prêt à : disposé à, adjectif variable."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Comment accorde-t-on les adjectifs avec « gens » ?",
+        "back": "Au féminin avant « gens », au masculin après : les vieilles gens heureux."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 3 : Étude de la langue",
+    "resume_court": "L’orthographe en quatrième : accord du participe passé des verbes pronominaux, accords de « tout », « même » et « quelque », homophones délicats (quel que / quelque, quoique / quoi que, près / prêt, sans / s’en, quand / quant), noms à double genre et pluriels particuliers, méthode de relecture.",
+    "schemas": [
+      {
+        "id": "4e-fr-11-pronominaux",
+        "titre": "Accorder le participe passé d’un verbe pronominal",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Arbre de décision pour accorder le participe passé d'un verbe pronominal : verbe essentiellement pronominal, accord avec le sujet ; sinon, accord avec le COD s'il est placé avant ; sinon invariable\" style=\"max-width:100%;height:auto;background:#FFFFFF\">\n  <rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <rect x=\"255\" y=\"12\" width=\"210\" height=\"34\" rx=\"8\" fill=\"#0F172A\"/>\n  <text x=\"360\" y=\"34\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#FFFFFF\">Verbe pronominal au passé composé</text>\n  <line x1=\"360\" y1=\"46\" x2=\"360\" y2=\"70\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"230\" y=\"70\" width=\"260\" height=\"46\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" >Essentiellement pronominal ?</text>\n  <text x=\"360\" y=\"107\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">(s’enfuir, se souvenir, s’évanouir)</text>\n  <line x1=\"230\" y1=\"93\" x2=\"120\" y2=\"93\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"120\" y1=\"93\" x2=\"120\" y2=\"150\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"175\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#10B981\">OUI</text>\n  <rect x=\"20\" y=\"150\" width=\"200\" height=\"56\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"120\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">Accord avec le sujet</text>\n  <text x=\"120\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Ils se sont enfuis.</text>\n  <line x1=\"360\" y1=\"116\" x2=\"360\" y2=\"150\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"382\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#E85D3F\">NON</text>\n  <rect x=\"230\" y=\"150\" width=\"260\" height=\"46\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" >« se » est-il COD et placé avant ?</text>\n  <text x=\"360\" y=\"187\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">(se = qui ? quoi ?)</text>\n  <line x1=\"360\" y1=\"196\" x2=\"360\" y2=\"240\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"490\" y1=\"173\" x2=\"600\" y2=\"173\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"600\" y1=\"173\" x2=\"600\" y2=\"240\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"545\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#10B981\">OUI</text>\n  <text x=\"382\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#E85D3F\">NON</text>\n  <rect x=\"500\" y=\"240\" width=\"200\" height=\"56\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"600\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">Accord avec le COD</text>\n  <text x=\"600\" y=\"282\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Elles se sont lavées.</text>\n  <rect x=\"240\" y=\"240\" width=\"240\" height=\"56\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">Participe invariable</text>\n  <text x=\"360\" y=\"282\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Elles se sont parlé. Elles se sont lavé les mains.</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "On repère d’abord si le verbe est essentiellement pronominal : accord avec le sujet."
+          },
+          {
+            "num": 2,
+            "label": "Sinon, on cherche si « se » est COD placé avant : accord avec lui."
+          },
+          {
+            "num": 3,
+            "label": "Sinon, le participe passé reste invariable."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4eme-fr-12-vocabulaire-style",
+    "niveau": "4eme",
+    "serie": "Tronc Commun",
+    "matiere": "francais",
+    "numero_chapitre": 12,
+    "titre_chapitre": "Vocabulaire et style : figures, registres et origine des mots",
+    "duree_heures": 6,
+    "objectifs_pedagogiques": [
+      "Analyser la formation d’un mot : préfixe, radical, suffixe, composition, racines et emprunts.",
+      "Distinguer dénotation et connotation et reconnaître les registres de langue.",
+      "Identifier et employer l’antithèse, l’anaphore, la gradation, l’euphémisme, la litote et l’oxymore.",
+      "Enrichir son expression écrite avec des mots précis et des figures adaptées."
+    ],
+    "prerequis": [
+      "Les figures de style de cinquième : comparaison, métaphore, personnification, hyperbole.",
+      "La notion de nature et de fonction d’un mot.",
+      "Savoir chercher un mot dans un dictionnaire."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Dans « inconnu », que signifie le préfixe in- ?",
+        "options": [
+          "la négation",
+          "la répétition",
+          "le lieu",
+          "la quantité"
+        ],
+        "correctIndex": 0,
+        "explanation": "In- exprime le contraire : inconnu = pas connu."
+      },
+      {
+        "question": "« Il nous a quittés » pour dire « il est mort » est :",
+        "options": [
+          "un euphémisme",
+          "une hyperbole",
+          "une antithèse",
+          "une comparaison"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’euphémisme adoucit une réalité pénible."
+      },
+      {
+        "question": "Quel mot appartient à la famille de « terre » ?",
+        "options": [
+          "atterrir",
+          "terrible",
+          "tertiaire",
+          "taire"
+        ],
+        "correctIndex": 0,
+        "explanation": "Atterrir vient du radical « terre »."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Comment les mots se forment",
+        "introduction": [
+          "Le français compte des centaines de milliers de mots, mais la plupart se construisent à partir d’éléments connus. Quand on sait décomposer un mot, on devine son sens, on évite les fautes d’orthographe et on enrichit son vocabulaire. Pour un élève de Dakar ou de Ziguinchor qui lit un texte difficile, c’est un outil très efficace."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "La dérivation : préfixe, radical, suffixe",
+            "contenu": [
+              "Un mot dérivé se compose d’un **radical** (le sens de base), souvent précédé d’un **préfixe** et suivi d’un **suffixe**. Le préfixe modifie le sens sans changer la nature du mot : in- (négation), dé- (contraire), re- (répétition), pré- (avant), sur- (au-dessus). Le suffixe change souvent la nature : -ment forme un nom (« encouragement ») ou un adverbe (« rapidement »), -eux forme un adjectif (« courageux »), -eur forme un nom d’agent (« pêcheur »).",
+              "Tous les mots construits sur le même radical forment une **famille de mots** : courage, courageux, encourager, décourager, découragement. Les mots d’une famille partagent souvent la même orthographe de base, ce qui aide à écrire correctement : on écrit « un chant » avec un « t » à cause de « chanter »."
+            ],
+            "tableau": {
+              "titre": "Préfixes et suffixes fréquents",
+              "headers": [
+                "Élément",
+                "Sens ou rôle",
+                "Exemples"
+              ],
+              "rows": [
+                [
+                  "in-, im-, il-, ir-",
+                  "négation, contraire",
+                  "inconnu, impossible, illisible, irréel"
+                ],
+                [
+                  "dé-, dés-",
+                  "contraire, retrait",
+                  "décourager, désobéir"
+                ],
+                [
+                  "re-, r-",
+                  "répétition",
+                  "relire, refaire"
+                ],
+                [
+                  "-eur, -eux",
+                  "agent ; qualité",
+                  "pêcheur, courageux"
+                ],
+                [
+                  "-able, -ible",
+                  "possibilité",
+                  "mangeable, lisible"
+                ],
+                [
+                  "-ment, -tion",
+                  "forment un nom",
+                  "découragement, création"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "La composition et les racines savantes",
+            "contenu": [
+              "La **composition** assemble deux mots existants : porte-monnaie (porter + monnaie), chou-fleur, timbre-poste, grand-père, rez-de-chaussée. Certains composés s’écrivent en un seul mot (portefeuille), d’autres avec un trait d’union.",
+              "Beaucoup de mots savants sont construits avec des **racines grecques ou latines** : chrono (temps) donne chronologie et chronomètre ; bio (vie) donne biologie et biographie ; géo (terre) donne géographie et géologie ; télé (loin) et phone (voix) donnent téléphone ; thermo (chaleur) et mètre (mesure) donnent thermomètre ; démos (peuple) et cratie (pouvoir) donnent démocratie ; aqua (eau) donne aquatique et aquarium. Connaître ces racines permet de comprendre des mots inconnus en sciences et en histoire-géographie."
+            ]
+          },
+          {
+            "numero": "1.3",
+            "titre": "Les emprunts",
+            "contenu": [
+              "Une langue vivante emprunte des mots à d’autres langues. Le français a emprunté à l’arabe (algèbre, café, sucre), à l’anglais (sport, football, week-end, ticket) et aux langues d’Afrique de l’Ouest (téranga, bissap, tamarin). Ces emprunts racontent l’histoire des échanges entre les peuples : un mot comme « teranga » (l’hospitalité) est désormais compris bien au-delà du Sénégal."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Décomposer un mot",
+                "enonce": "Décomposez « incompréhensible » et donnez le sens de chaque élément.",
+                "etapes": [
+                  "On repère le radical « compréhens- », qui vient du verbe « comprendre ».",
+                  "On repère le préfixe « in- » (négation, avec la variante « im- » devant p, b, m) et le suffixe « -ible » (possibilité)."
+                ],
+                "conclusion": "« Incompréhensible » = in- (pas) + compréhens- (comprendre) + -ible (qui peut être) : qui ne peut pas être compris."
+              }
+            ]
+          }
+        ],
+        "schema_ids": [
+          "4e-fr-12-derivation"
+        ]
+      },
+      {
+        "titre": "Le sens des mots et les registres",
+        "introduction": [
+          "Un mot ne dit pas seulement ce qu’il désigne : il porte aussi des images, des sentiments, un niveau de langue. Savoir le mesurer permet d’écrire avec nuance."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Dénotation et connotation",
+            "contenu": [
+              "La **dénotation** est le sens objectif donné par le dictionnaire : « nuit » signifie « période entre le coucher et le lever du soleil ». La **connotation** regroupe les valeurs que le mot évoque selon le contexte, la culture ou l’auteur : la nuit peut évoquer le repos, le mystère ou l’angoisse.",
+              "Dans un poème, le mot « baobab » dénote un grand arbre, mais il connote aussi la force, la durée et la mémoire du village. Repérer les connotations aide à interpréter un texte."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Synonymes, antonymes, polysémie",
+            "contenu": [
+              "Les **synonymes** ont un sens proche mais rarement identique : « beau », « joli », « splendide » n’ont pas la même intensité. Les **antonymes** ont des sens opposés : grand et petit, joie et tristesse. Un mot est **polysémique** quand il a plusieurs sens : « le pied de la table », « le pied de Moussa », « le pied de la montagne ». Le contexte indique le sens.",
+              "Un **champ lexical** réunit les mots d’un même thème dans un texte : mer, pirogue, filet, vague et poisson appartiennent au champ lexical de la pêche. Un **champ sémantique** rassemble les différents sens d’un seul mot."
+            ],
+            "tableau": {
+              "titre": "Les registres de langue",
+              "headers": [
+                "Registre",
+                "Caractéristiques",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Familier",
+                  "oral, relâché, abréviations",
+                  "Il est crevé, ce gars."
+                ],
+                [
+                  "Courant",
+                  "neutre, correct, quotidien",
+                  "Il est très fatigué."
+                ],
+                [
+                  "Soutenu",
+                  "recherché, littéraire, précis",
+                  "Il est harassé de fatigue."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.3",
+            "titre": "Choisir le bon registre",
+            "contenu": [
+              "On choisit son registre selon la situation : une lettre à l’inspecteur demande le registre soutenu ou courant ; un message à un camarade accepte le registre familier. Dans une rédaction, on évite les mots familiers sauf dans les dialogues. Le registre doit rester cohérent du début à la fin du texte."
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Les figures de style de quatrième",
+        "introduction": [
+          "Une **figure de style** est un procédé d’expression qui donne plus de force ou d’originalité à un énoncé. À côté de la comparaison, de la métaphore et de l’hyperbole vues en cinquième, la quatrième ajoute six figures importantes."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Antithèse, anaphore, gradation",
+            "contenu": [
+              "L’**antithèse** rapproche deux termes ou deux idées opposés pour les faire ressortir : « Je vis, je meurs ; je me brûle et me noie » (Louise Labé). L’**anaphore** répète le même mot ou le même groupe en début de phrases ou de vers successifs : « Paris ! Paris outragé ! Paris brisé ! Paris martyrisé ! » La **gradation** enchaîne des termes d’intensité croissante ou décroissante : « Va, cours, vole et nous venge ! » (Corneille)."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Euphémisme, litote, oxymore",
+            "contenu": [
+              "L’**euphémisme** atténue une réalité brutale ou triste : « Il nous a quittés » pour « il est mort ». La **litote** dit moins pour faire entendre plus : « Va, je ne te hais point » (Corneille) signifie « je t’aime ». L’**oxymore** réunit deux mots contradictoires dans un même groupe : « cette obscure clarté qui tombe des étoiles » (Corneille).",
+              "Chez les poètes africains, le jeu des répétitions est fréquent : « Femme nue, femme noire » (Senghor) installe un rythme proche du chant par la reprise du mot « femme »."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confondez pas antithèse et oxymore. L’antithèse oppose deux idées dans une phrase (« ombre et lumière »), l’oxymore les fusionne dans un même groupe (« obscure clarté »). Ne confondez pas non plus euphémisme (on adoucit) et litote (on suggère plus en disant moins).",
+            "tableau": {
+              "titre": "Les figures de quatrième",
+              "headers": [
+                "Figure",
+                "Définition",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Antithèse",
+                  "Oppose deux idées contraires",
+                  "Je vis, je meurs."
+                ],
+                [
+                  "Anaphore",
+                  "Répète un mot en début de phrases ou de vers",
+                  "Paris ! Paris outragé !"
+                ],
+                [
+                  "Gradation",
+                  "Enchaîne des termes d’intensité croissante",
+                  "Va, cours, vole !"
+                ],
+                [
+                  "Euphémisme",
+                  "Atténue une réalité pénible",
+                  "Il nous a quittés."
+                ],
+                [
+                  "Litote",
+                  "Dit moins pour suggérer plus",
+                  "Ce n’est pas mauvais."
+                ],
+                [
+                  "Oxymore",
+                  "Unit deux mots contradictoires",
+                  "Une obscure clarté."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "3.3",
+            "titre": "Repérer et employer les figures",
+            "contenu": [
+              "Pour identifier une figure, on se demande ce que le texte fait avec les mots : il répète (anaphore), il oppose (antithèse), il intensifie (gradation), il adoucit (euphémisme). On nomme ensuite la figure et on explique son effet : l’anaphore donne du rythme, l’antithèse crée un contraste, la gradation fait monter l’émotion.",
+              "Dans une rédaction, une ou deux figures bien choisies suffisent : trop de figures alourdit le texte. On les emploie pour souligner une idée essentielle ou pour créer une émotion."
+            ],
+            "methode": {
+              "titre": "Identifier une figure de style",
+              "etapes": [
+                "Lire la phrase et repérer ce qui est inhabituel : une répétition, un contraste, une intensité qui monte.",
+                "Nommer la figure à l’aide du tableau : antithèse, anaphore, gradation, euphémisme, litote, oxymore.",
+                "Citer les mots qui la forment, sans paraphraser.",
+                "Expliquer l’effet produit sur le lecteur : rythme, émotion, insistance, douceur."
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Racines grecques et latines",
+        "enonce": "Donnez le sens des racines dans : a) téléphone ; b) biographie ; c) thermomètre ; d) aquatique.",
+        "corrige_etapes": [
+          "a) télé (loin) + phone (voix, son) : instrument qui transmet la voix au loin. b) bio (vie) + graphie (écriture) : récit écrit de la vie de quelqu’un.",
+          "c) thermo (chaleur) + mètre (mesure) : instrument qui mesure la température. d) aqua (eau) + -tique : qui vit dans l’eau ou qui concerne l’eau.",
+          "On retient ces racines pour comprendre un mot nouveau : géographie, géologie et géométrie viennent aussi de « géo » (terre)."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Décomposer des mots",
+        "enonce": "Décomposez en préfixe, radical et suffixe. a) découragement ; b) imprévisible ; c) relecture ; d) irréalisable.",
+        "corrige_etapes": [
+          "a) dé- + courag(e) + -ement : le fait de perdre le courage. b) im- + prévis(ion) + -ible : qui ne peut pas être prévu.",
+          "c) re- + lect(ure) : action de lire à nouveau. d) ir- + réalis(er) + -able : qui ne peut pas être réalisé.",
+          "On vérifie le sens en reconstituant le mot : préfixe négatif + radical + suffixe de possibilité donne « qui ne peut pas être »."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Identifier les figures",
+        "enonce": "Nommez la figure. a) « Heureux ceux qui rient, heureux ceux qui chantent… » b) « Il a choisi l’ombre pour mieux voir la lumière. » c) « Il a rendu l’âme. » d) « Va, cours, vole ! » e) « Cette obscure clarté. »",
+        "corrige_etapes": [
+          "a) Anaphore : « heureux ceux qui » est répété en début de propositions. b) Antithèse : ombre s’oppose à lumière.",
+          "c) Euphémisme : l’expression adoucit l’idée de la mort. d) Gradation : aller, courir, voler, l’intensité augmente à chaque verbe.",
+          "e) Oxymore : « obscure » et « clarté » sont deux mots contradictoires unis dans un même groupe."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Connotation et registre",
+        "enonce": "a) Donnez la dénotation et une connotation du mot « baobab ». b) Classez en familier, courant ou soutenu : « bagnole », « voiture », « automobile ». c) Réécrivez au registre courant : « Ce mec est vraiment crevé. »",
+        "corrige_etapes": [
+          "a) Dénotation : très grand arbre des régions sèches d’Afrique ; connotation : force, longévité, mémoire du village, sagesse.",
+          "b) « bagnole » est familier ; « voiture » est courant ; « automobile » est plus soutenu. c) « Cet homme est vraiment très fatigué. »",
+          "On adapte le registre à la situation : une lettre à l’inspecteur exige le registre courant ou soutenu."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Réécrire avec des figures",
+        "enonce": "Réécrivez chaque phrase en employant la figure demandée. a) « Il est mort. » (euphémisme) b) « Elle est contente. » (gradation avec trois termes) c) « Il y avait beaucoup de monde au marché de Kaolack. » (anaphore) d) « C’est une très bonne idée. » (litote)",
+        "corrige_etapes": [
+          "a) « Il nous a quittés. » ou « Il s’en est allé. » b) « Elle est contente, ravie, enchantée. » : trois termes d’intensité croissante.",
+          "c) « Au marché de Kaolack, il y avait des cris ; il y avait des couleurs ; il y avait des parfums. » : la reprise de « il y avait » forme une anaphore.",
+          "d) « Ce n’est pas une mauvaise idée. » : la litote dit moins (pas mauvaise) pour suggérer plus (excellente)."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Rédiger un paragraphe descriptif",
+        "enonce": "Sujet : décrivez en une dizaine de lignes l’arrivée des pirogues sur la plage de Saint-Louis, au coucher du soleil. Vous devez employer : 1) une anaphore ; 2) une antithèse ; 3) une gradation ; 4) un mot dérivé formé avec un préfixe ; 5) un mot emprunté à une langue d’Afrique de l’Ouest. Soulignez et nommez chaque procédé.",
+        "corrige_etapes": [
+          "Proposition : « Les pirogues arrivent. Elles arrivent chargées de poissons, elles arrivent dans un grand bruit de voix, elles arrivent sous un ciel rouge. Le soleil descend, la nuit monte : l’ombre et la lumière se mêlent sur la plage. Les enfants courent, crient, éclatent de joie. Le sourire des pêcheurs, c’est la téranga de Saint-Louis ; personne n’est découragé par ce retour tardif. »",
+          "Procédés : « elles arrivent » répété (anaphore) ; « ombre » et « lumière » (antithèse) ; « courent, crient, éclatent de joie » (gradation) ; « découragé » (préfixe dé-) ; « téranga » (emprunt wolof).",
+          "Contrôle : les cinq procédés sont présents, le registre est courant et cohérent, le décor est bien situé dans l’espace et dans le temps. Tout paragraphe qui respecte ces consignes est accepté."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Que signifie la racine grecque « chrono- » ?",
+        "options": [
+          "La terre",
+          "Le temps",
+          "La lumière",
+          "L’eau"
+        ],
+        "correctIndex": 1,
+        "explanation": "Chronos signifie le temps."
+      },
+      {
+        "question": "Quelle figure se trouve dans « Va, cours, vole ! » ?",
+        "options": [
+          "Un euphémisme",
+          "Une gradation",
+          "Une antithèse",
+          "Une personnification"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’intensité augmente à chaque verbe."
+      },
+      {
+        "question": "Quelle figure oppose deux idées contraires ?",
+        "options": [
+          "L’antithèse",
+          "L’anaphore",
+          "L’assonance",
+          "La dénotation"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’antithèse met face à face deux contraires."
+      },
+      {
+        "question": "« Du troisième âge » plutôt que « vieux » est :",
+        "options": [
+          "Une hyperbole",
+          "Un euphémisme",
+          "Une allitération",
+          "Une anaphore"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’euphémisme adoucit une expression jugée trop directe."
+      },
+      {
+        "question": "« Va, je ne te hais point » est :",
+        "options": [
+          "Une litote",
+          "Une hyperbole",
+          "Un oxymore",
+          "Une anaphore"
+        ],
+        "correctIndex": 0,
+        "explanation": "On dit moins pour suggérer plus : je t’aime."
+      },
+      {
+        "question": "« Une obscure clarté » est :",
+        "options": [
+          "Un oxymore",
+          "Une gradation",
+          "Une comparaison",
+          "Un euphémisme"
+        ],
+        "correctIndex": 0,
+        "explanation": "Deux mots contradictoires sont unis."
+      },
+      {
+        "question": "Dans « incompréhensible », « in- » exprime :",
+        "options": [
+          "la négation",
+          "la répétition",
+          "le lieu",
+          "le temps"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le préfixe in- exprime le contraire."
+      },
+      {
+        "question": "Un mot polysémique est un mot qui :",
+        "options": [
+          "a plusieurs sens",
+          "a un seul sens",
+          "vient du grec",
+          "est toujours familier"
+        ],
+        "correctIndex": 0,
+        "explanation": "Polysémie : plusieurs sens."
+      },
+      {
+        "question": "La connotation désigne :",
+        "options": [
+          "le sens du dictionnaire",
+          "les valeurs et images associées au mot",
+          "l’orthographe",
+          "la nature du mot"
+        ],
+        "correctIndex": 1,
+        "explanation": "La dénotation est le sens objectif ; la connotation est subjective."
+      },
+      {
+        "question": "« Porte-monnaie » est formé par :",
+        "options": [
+          "dérivation",
+          "composition",
+          "emprunt",
+          "abréviation"
+        ],
+        "correctIndex": 1,
+        "explanation": "Deux mots : porter et monnaie."
+      },
+      {
+        "question": "« Teranga » est :",
+        "options": [
+          "un emprunt à une langue ouest-africaine",
+          "un mot grec",
+          "un préfixe",
+          "un adverbe"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mot emprunté à une langue ouest-africaine et utilisé en français."
+      }
+    ],
+    "fiche_memo": [
+      "Dérivation : préfixe + radical + suffixe ; famille de mots = même radical.",
+      "Composition : deux mots réunis (porte-monnaie, chou-fleur) ; racines grecques et latines : chrono, bio, géo, télé, aqua.",
+      "Dénotation : sens du dictionnaire ; connotation : valeurs et images associées.",
+      "Registres : familier, courant, soutenu.",
+      "Antithèse (opposition), anaphore (répétition en tête), gradation (intensité), euphémisme (atténuation).",
+      "Litote : dire moins pour suggérer plus ; oxymore : deux mots contradictoires unis."
+    ],
+    "lexique": [
+      {
+        "terme": "Radical",
+        "definition": "Partie du mot qui porte le sens de base et commune à une famille de mots."
+      },
+      {
+        "terme": "Préfixe",
+        "definition": "Élément placé avant le radical qui modifie le sens du mot."
+      },
+      {
+        "terme": "Suffixe",
+        "definition": "Élément placé après le radical qui forme un mot de nature différente."
+      },
+      {
+        "terme": "Emprunt",
+        "definition": "Mot pris à une autre langue et intégré au français."
+      },
+      {
+        "terme": "Polysémie",
+        "definition": "Propriété d’un mot qui possède plusieurs sens."
+      },
+      {
+        "terme": "Connotation",
+        "definition": "Valeur affective ou culturelle associée à un mot, en plus de son sens du dictionnaire."
+      },
+      {
+        "terme": "Figure de style",
+        "definition": "Procédé d’expression qui donne plus de force ou d’originalité à un énoncé."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que la dérivation ?",
+        "back": "La formation d’un mot avec un préfixe et un suffixe autour d’un radical."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que la composition ?",
+        "back": "L’assemblage de deux mots existants : porte-monnaie, chou-fleur."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Dénotation ou connotation ?",
+        "back": "Dénotation : sens du dictionnaire ; connotation : sens évoqué selon le contexte."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’une anaphore ?",
+        "back": "La répétition d’un même mot en début de phrases ou de vers."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Antithèse ou oxymore ?",
+        "back": "Antithèse : deux idées opposées ; oxymore : deux mots contradictoires dans un même groupe."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’une litote ?",
+        "back": "Une expression qui dit moins pour suggérer plus : « Va, je ne te hais point »."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 3 : Étude de la langue",
+    "resume_court": "Le vocabulaire en quatrième : formation des mots (dérivation, composition, racines grecques et latines, emprunts), famille de mots, synonymes, antonymes et polysémie, dénotation et connotation, registres de langue, et figures de style nouvelles (antithèse, anaphore, gradation, euphémisme, litote, oxymore).",
+    "schemas": [
+      {
+        "id": "4e-fr-12-derivation",
+        "titre": "La dérivation : préfixe, radical et suffixe",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 310\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Formation d'un mot par dérivation : le mot découragement se décompose en préfixe dé, radical courag et suffixe ement, et appartient à la famille de courage\" style=\"max-width:100%;height:auto;background:#FFFFFF\">\n  <rect width=\"720\" height=\"310\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La dérivation : préfixe + radical + suffixe</text>\n  <rect x=\"110\" y=\"50\" width=\"120\" height=\"50\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"170\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"18\" font-weight=\"700\">dé-</text>\n  <rect x=\"240\" y=\"50\" width=\"240\" height=\"50\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"18\" font-weight=\"700\">courag(e)</text>\n  <rect x=\"490\" y=\"50\" width=\"120\" height=\"50\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"550\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"18\" font-weight=\"700\">-ement</text>\n  <text x=\"170\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">préfixe</text>\n  <text x=\"360\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#3B82F6\">radical (sens de base)</text>\n  <text x=\"550\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#10B981\">suffixe</text>\n  <text x=\"170\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">sens contraire</text>\n  <text x=\"550\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">forme un nom</text>\n  <line x1=\"360\" y1=\"150\" x2=\"360\" y2=\"176\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <polygon points=\"354,176 366,176 360,188\" fill=\"#0F172A\"/>\n  <text x=\"360\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Famille de mots du radical « courag- »</text>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" text-anchor=\"middle\">\n    <rect x=\"40\" y=\"220\" width=\"120\" height=\"34\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"1.5\"/><text x=\"100\" y=\"242\">courage</text>\n    <rect x=\"170\" y=\"220\" width=\"120\" height=\"34\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"1.5\"/><text x=\"230\" y=\"242\">courageux</text>\n    <rect x=\"300\" y=\"220\" width=\"120\" height=\"34\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"1.5\"/><text x=\"360\" y=\"242\">encourager</text>\n    <rect x=\"430\" y=\"220\" width=\"120\" height=\"34\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"1.5\"/><text x=\"490\" y=\"242\">décourager</text>\n    <rect x=\"560\" y=\"220\" width=\"130\" height=\"34\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"1.5\"/><text x=\"625\" y=\"242\">découragement</text>\n  </g>\n  <text x=\"360\" y=\"286\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Le sens du radical se retrouve dans toute la famille de mots</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Le préfixe « dé- » se place avant le radical et donne un sens contraire."
+          },
+          {
+            "num": 2,
+            "label": "Le radical « courag- » porte le sens de base commun à toute la famille."
+          },
+          {
+            "num": 3,
+            "label": "Le suffixe « -ement » forme un nom ; les mots de la même famille partagent le radical."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "4eme-maths-01-nombres-rationnels",
     "niveau": "4eme",
     "serie": "Tronc Commun",

@@ -1,0 +1,579 @@
+{
+  "id": "4eme-fr-12-vocabulaire-style",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "francais",
+  "numero_chapitre": 12,
+  "titre_chapitre": "Vocabulaire et style : figures, registres et origine des mots",
+  "duree_heures": 6,
+  "objectifs_pedagogiques": [
+    "Analyser la formation d’un mot : préfixe, radical, suffixe, composition, racines et emprunts.",
+    "Distinguer dénotation et connotation et reconnaître les registres de langue.",
+    "Identifier et employer l’antithèse, l’anaphore, la gradation, l’euphémisme, la litote et l’oxymore.",
+    "Enrichir son expression écrite avec des mots précis et des figures adaptées."
+  ],
+  "prerequis": [
+    "Les figures de style de cinquième : comparaison, métaphore, personnification, hyperbole.",
+    "La notion de nature et de fonction d’un mot.",
+    "Savoir chercher un mot dans un dictionnaire."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Dans « inconnu », que signifie le préfixe in- ?",
+      "options": [
+        "la négation",
+        "la répétition",
+        "le lieu",
+        "la quantité"
+      ],
+      "correctIndex": 0,
+      "explanation": "In- exprime le contraire : inconnu = pas connu."
+    },
+    {
+      "question": "« Il nous a quittés » pour dire « il est mort » est :",
+      "options": [
+        "un euphémisme",
+        "une hyperbole",
+        "une antithèse",
+        "une comparaison"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’euphémisme adoucit une réalité pénible."
+    },
+    {
+      "question": "Quel mot appartient à la famille de « terre » ?",
+      "options": [
+        "atterrir",
+        "terrible",
+        "tertiaire",
+        "taire"
+      ],
+      "correctIndex": 0,
+      "explanation": "Atterrir vient du radical « terre »."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Comment les mots se forment",
+      "introduction": [
+        "Le français compte des centaines de milliers de mots, mais la plupart se construisent à partir d’éléments connus. Quand on sait décomposer un mot, on devine son sens, on évite les fautes d’orthographe et on enrichit son vocabulaire. Pour un élève de Dakar ou de Ziguinchor qui lit un texte difficile, c’est un outil très efficace."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "La dérivation : préfixe, radical, suffixe",
+          "contenu": [
+            "Un mot dérivé se compose d’un **radical** (le sens de base), souvent précédé d’un **préfixe** et suivi d’un **suffixe**. Le préfixe modifie le sens sans changer la nature du mot : in- (négation), dé- (contraire), re- (répétition), pré- (avant), sur- (au-dessus). Le suffixe change souvent la nature : -ment forme un nom (« encouragement ») ou un adverbe (« rapidement »), -eux forme un adjectif (« courageux »), -eur forme un nom d’agent (« pêcheur »).",
+            "Tous les mots construits sur le même radical forment une **famille de mots** : courage, courageux, encourager, décourager, découragement. Les mots d’une famille partagent souvent la même orthographe de base, ce qui aide à écrire correctement : on écrit « un chant » avec un « t » à cause de « chanter »."
+          ],
+          "tableau": {
+            "titre": "Préfixes et suffixes fréquents",
+            "headers": [
+              "Élément",
+              "Sens ou rôle",
+              "Exemples"
+            ],
+            "rows": [
+              [
+                "in-, im-, il-, ir-",
+                "négation, contraire",
+                "inconnu, impossible, illisible, irréel"
+              ],
+              [
+                "dé-, dés-",
+                "contraire, retrait",
+                "décourager, désobéir"
+              ],
+              [
+                "re-, r-",
+                "répétition",
+                "relire, refaire"
+              ],
+              [
+                "-eur, -eux",
+                "agent ; qualité",
+                "pêcheur, courageux"
+              ],
+              [
+                "-able, -ible",
+                "possibilité",
+                "mangeable, lisible"
+              ],
+              [
+                "-ment, -tion",
+                "forment un nom",
+                "découragement, création"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "La composition et les racines savantes",
+          "contenu": [
+            "La **composition** assemble deux mots existants : porte-monnaie (porter + monnaie), chou-fleur, timbre-poste, grand-père, rez-de-chaussée. Certains composés s’écrivent en un seul mot (portefeuille), d’autres avec un trait d’union.",
+            "Beaucoup de mots savants sont construits avec des **racines grecques ou latines** : chrono (temps) donne chronologie et chronomètre ; bio (vie) donne biologie et biographie ; géo (terre) donne géographie et géologie ; télé (loin) et phone (voix) donnent téléphone ; thermo (chaleur) et mètre (mesure) donnent thermomètre ; démos (peuple) et cratie (pouvoir) donnent démocratie ; aqua (eau) donne aquatique et aquarium. Connaître ces racines permet de comprendre des mots inconnus en sciences et en histoire-géographie."
+          ]
+        },
+        {
+          "numero": "1.3",
+          "titre": "Les emprunts",
+          "contenu": [
+            "Une langue vivante emprunte des mots à d’autres langues. Le français a emprunté à l’arabe (algèbre, café, sucre), à l’anglais (sport, football, week-end, ticket) et aux langues d’Afrique de l’Ouest (téranga, bissap, tamarin). Ces emprunts racontent l’histoire des échanges entre les peuples : un mot comme « teranga » (l’hospitalité) est désormais compris bien au-delà du Sénégal."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Décomposer un mot",
+              "enonce": "Décomposez « incompréhensible » et donnez le sens de chaque élément.",
+              "etapes": [
+                "On repère le radical « compréhens- », qui vient du verbe « comprendre ».",
+                "On repère le préfixe « in- » (négation, avec la variante « im- » devant p, b, m) et le suffixe « -ible » (possibilité)."
+              ],
+              "conclusion": "« Incompréhensible » = in- (pas) + compréhens- (comprendre) + -ible (qui peut être) : qui ne peut pas être compris."
+            }
+          ]
+        }
+      ],
+      "schema_ids": [
+        "4e-fr-12-derivation"
+      ]
+    },
+    {
+      "titre": "Le sens des mots et les registres",
+      "introduction": [
+        "Un mot ne dit pas seulement ce qu’il désigne : il porte aussi des images, des sentiments, un niveau de langue. Savoir le mesurer permet d’écrire avec nuance."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Dénotation et connotation",
+          "contenu": [
+            "La **dénotation** est le sens objectif donné par le dictionnaire : « nuit » signifie « période entre le coucher et le lever du soleil ». La **connotation** regroupe les valeurs que le mot évoque selon le contexte, la culture ou l’auteur : la nuit peut évoquer le repos, le mystère ou l’angoisse.",
+            "Dans un poème, le mot « baobab » dénote un grand arbre, mais il connote aussi la force, la durée et la mémoire du village. Repérer les connotations aide à interpréter un texte."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Synonymes, antonymes, polysémie",
+          "contenu": [
+            "Les **synonymes** ont un sens proche mais rarement identique : « beau », « joli », « splendide » n’ont pas la même intensité. Les **antonymes** ont des sens opposés : grand et petit, joie et tristesse. Un mot est **polysémique** quand il a plusieurs sens : « le pied de la table », « le pied de Moussa », « le pied de la montagne ». Le contexte indique le sens.",
+            "Un **champ lexical** réunit les mots d’un même thème dans un texte : mer, pirogue, filet, vague et poisson appartiennent au champ lexical de la pêche. Un **champ sémantique** rassemble les différents sens d’un seul mot."
+          ],
+          "tableau": {
+            "titre": "Les registres de langue",
+            "headers": [
+              "Registre",
+              "Caractéristiques",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Familier",
+                "oral, relâché, abréviations",
+                "Il est crevé, ce gars."
+              ],
+              [
+                "Courant",
+                "neutre, correct, quotidien",
+                "Il est très fatigué."
+              ],
+              [
+                "Soutenu",
+                "recherché, littéraire, précis",
+                "Il est harassé de fatigue."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.3",
+          "titre": "Choisir le bon registre",
+          "contenu": [
+            "On choisit son registre selon la situation : une lettre à l’inspecteur demande le registre soutenu ou courant ; un message à un camarade accepte le registre familier. Dans une rédaction, on évite les mots familiers sauf dans les dialogues. Le registre doit rester cohérent du début à la fin du texte."
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Les figures de style de quatrième",
+      "introduction": [
+        "Une **figure de style** est un procédé d’expression qui donne plus de force ou d’originalité à un énoncé. À côté de la comparaison, de la métaphore et de l’hyperbole vues en cinquième, la quatrième ajoute six figures importantes."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Antithèse, anaphore, gradation",
+          "contenu": [
+            "L’**antithèse** rapproche deux termes ou deux idées opposés pour les faire ressortir : « Je vis, je meurs ; je me brûle et me noie » (Louise Labé). L’**anaphore** répète le même mot ou le même groupe en début de phrases ou de vers successifs : « Paris ! Paris outragé ! Paris brisé ! Paris martyrisé ! » La **gradation** enchaîne des termes d’intensité croissante ou décroissante : « Va, cours, vole et nous venge ! » (Corneille)."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Euphémisme, litote, oxymore",
+          "contenu": [
+            "L’**euphémisme** atténue une réalité brutale ou triste : « Il nous a quittés » pour « il est mort ». La **litote** dit moins pour faire entendre plus : « Va, je ne te hais point » (Corneille) signifie « je t’aime ». L’**oxymore** réunit deux mots contradictoires dans un même groupe : « cette obscure clarté qui tombe des étoiles » (Corneille).",
+            "Chez les poètes africains, le jeu des répétitions est fréquent : « Femme nue, femme noire » (Senghor) installe un rythme proche du chant par la reprise du mot « femme »."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas antithèse et oxymore. L’antithèse oppose deux idées dans une phrase (« ombre et lumière »), l’oxymore les fusionne dans un même groupe (« obscure clarté »). Ne confondez pas non plus euphémisme (on adoucit) et litote (on suggère plus en disant moins).",
+          "tableau": {
+            "titre": "Les figures de quatrième",
+            "headers": [
+              "Figure",
+              "Définition",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Antithèse",
+                "Oppose deux idées contraires",
+                "Je vis, je meurs."
+              ],
+              [
+                "Anaphore",
+                "Répète un mot en début de phrases ou de vers",
+                "Paris ! Paris outragé !"
+              ],
+              [
+                "Gradation",
+                "Enchaîne des termes d’intensité croissante",
+                "Va, cours, vole !"
+              ],
+              [
+                "Euphémisme",
+                "Atténue une réalité pénible",
+                "Il nous a quittés."
+              ],
+              [
+                "Litote",
+                "Dit moins pour suggérer plus",
+                "Ce n’est pas mauvais."
+              ],
+              [
+                "Oxymore",
+                "Unit deux mots contradictoires",
+                "Une obscure clarté."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "3.3",
+          "titre": "Repérer et employer les figures",
+          "contenu": [
+            "Pour identifier une figure, on se demande ce que le texte fait avec les mots : il répète (anaphore), il oppose (antithèse), il intensifie (gradation), il adoucit (euphémisme). On nomme ensuite la figure et on explique son effet : l’anaphore donne du rythme, l’antithèse crée un contraste, la gradation fait monter l’émotion.",
+            "Dans une rédaction, une ou deux figures bien choisies suffisent : trop de figures alourdit le texte. On les emploie pour souligner une idée essentielle ou pour créer une émotion."
+          ],
+          "methode": {
+            "titre": "Identifier une figure de style",
+            "etapes": [
+              "Lire la phrase et repérer ce qui est inhabituel : une répétition, un contraste, une intensité qui monte.",
+              "Nommer la figure à l’aide du tableau : antithèse, anaphore, gradation, euphémisme, litote, oxymore.",
+              "Citer les mots qui la forment, sans paraphraser.",
+              "Expliquer l’effet produit sur le lecteur : rythme, émotion, insistance, douceur."
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Racines grecques et latines",
+      "enonce": "Donnez le sens des racines dans : a) téléphone ; b) biographie ; c) thermomètre ; d) aquatique.",
+      "corrige_etapes": [
+        "a) télé (loin) + phone (voix, son) : instrument qui transmet la voix au loin. b) bio (vie) + graphie (écriture) : récit écrit de la vie de quelqu’un.",
+        "c) thermo (chaleur) + mètre (mesure) : instrument qui mesure la température. d) aqua (eau) + -tique : qui vit dans l’eau ou qui concerne l’eau.",
+        "On retient ces racines pour comprendre un mot nouveau : géographie, géologie et géométrie viennent aussi de « géo » (terre)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Décomposer des mots",
+      "enonce": "Décomposez en préfixe, radical et suffixe. a) découragement ; b) imprévisible ; c) relecture ; d) irréalisable.",
+      "corrige_etapes": [
+        "a) dé- + courag(e) + -ement : le fait de perdre le courage. b) im- + prévis(ion) + -ible : qui ne peut pas être prévu.",
+        "c) re- + lect(ure) : action de lire à nouveau. d) ir- + réalis(er) + -able : qui ne peut pas être réalisé.",
+        "On vérifie le sens en reconstituant le mot : préfixe négatif + radical + suffixe de possibilité donne « qui ne peut pas être »."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Identifier les figures",
+      "enonce": "Nommez la figure. a) « Heureux ceux qui rient, heureux ceux qui chantent… » b) « Il a choisi l’ombre pour mieux voir la lumière. » c) « Il a rendu l’âme. » d) « Va, cours, vole ! » e) « Cette obscure clarté. »",
+      "corrige_etapes": [
+        "a) Anaphore : « heureux ceux qui » est répété en début de propositions. b) Antithèse : ombre s’oppose à lumière.",
+        "c) Euphémisme : l’expression adoucit l’idée de la mort. d) Gradation : aller, courir, voler, l’intensité augmente à chaque verbe.",
+        "e) Oxymore : « obscure » et « clarté » sont deux mots contradictoires unis dans un même groupe."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Connotation et registre",
+      "enonce": "a) Donnez la dénotation et une connotation du mot « baobab ». b) Classez en familier, courant ou soutenu : « bagnole », « voiture », « automobile ». c) Réécrivez au registre courant : « Ce mec est vraiment crevé. »",
+      "corrige_etapes": [
+        "a) Dénotation : très grand arbre des régions sèches d’Afrique ; connotation : force, longévité, mémoire du village, sagesse.",
+        "b) « bagnole » est familier ; « voiture » est courant ; « automobile » est plus soutenu. c) « Cet homme est vraiment très fatigué. »",
+        "On adapte le registre à la situation : une lettre à l’inspecteur exige le registre courant ou soutenu."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Réécrire avec des figures",
+      "enonce": "Réécrivez chaque phrase en employant la figure demandée. a) « Il est mort. » (euphémisme) b) « Elle est contente. » (gradation avec trois termes) c) « Il y avait beaucoup de monde au marché de Kaolack. » (anaphore) d) « C’est une très bonne idée. » (litote)",
+      "corrige_etapes": [
+        "a) « Il nous a quittés. » ou « Il s’en est allé. » b) « Elle est contente, ravie, enchantée. » : trois termes d’intensité croissante.",
+        "c) « Au marché de Kaolack, il y avait des cris ; il y avait des couleurs ; il y avait des parfums. » : la reprise de « il y avait » forme une anaphore.",
+        "d) « Ce n’est pas une mauvaise idée. » : la litote dit moins (pas mauvaise) pour suggérer plus (excellente)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Rédiger un paragraphe descriptif",
+      "enonce": "Sujet : décrivez en une dizaine de lignes l’arrivée des pirogues sur la plage de Saint-Louis, au coucher du soleil. Vous devez employer : 1) une anaphore ; 2) une antithèse ; 3) une gradation ; 4) un mot dérivé formé avec un préfixe ; 5) un mot emprunté à une langue d’Afrique de l’Ouest. Soulignez et nommez chaque procédé.",
+      "corrige_etapes": [
+        "Proposition : « Les pirogues arrivent. Elles arrivent chargées de poissons, elles arrivent dans un grand bruit de voix, elles arrivent sous un ciel rouge. Le soleil descend, la nuit monte : l’ombre et la lumière se mêlent sur la plage. Les enfants courent, crient, éclatent de joie. Le sourire des pêcheurs, c’est la téranga de Saint-Louis ; personne n’est découragé par ce retour tardif. »",
+        "Procédés : « elles arrivent » répété (anaphore) ; « ombre » et « lumière » (antithèse) ; « courent, crient, éclatent de joie » (gradation) ; « découragé » (préfixe dé-) ; « téranga » (emprunt wolof).",
+        "Contrôle : les cinq procédés sont présents, le registre est courant et cohérent, le décor est bien situé dans l’espace et dans le temps. Tout paragraphe qui respecte ces consignes est accepté."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Que signifie la racine grecque « chrono- » ?",
+      "options": [
+        "La terre",
+        "Le temps",
+        "La lumière",
+        "L’eau"
+      ],
+      "correctIndex": 1,
+      "explanation": "Chronos signifie le temps."
+    },
+    {
+      "question": "Quelle figure se trouve dans « Va, cours, vole ! » ?",
+      "options": [
+        "Un euphémisme",
+        "Une gradation",
+        "Une antithèse",
+        "Une personnification"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’intensité augmente à chaque verbe."
+    },
+    {
+      "question": "Quelle figure oppose deux idées contraires ?",
+      "options": [
+        "L’antithèse",
+        "L’anaphore",
+        "L’assonance",
+        "La dénotation"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’antithèse met face à face deux contraires."
+    },
+    {
+      "question": "« Du troisième âge » plutôt que « vieux » est :",
+      "options": [
+        "Une hyperbole",
+        "Un euphémisme",
+        "Une allitération",
+        "Une anaphore"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’euphémisme adoucit une expression jugée trop directe."
+    },
+    {
+      "question": "« Va, je ne te hais point » est :",
+      "options": [
+        "Une litote",
+        "Une hyperbole",
+        "Un oxymore",
+        "Une anaphore"
+      ],
+      "correctIndex": 0,
+      "explanation": "On dit moins pour suggérer plus : je t’aime."
+    },
+    {
+      "question": "« Une obscure clarté » est :",
+      "options": [
+        "Un oxymore",
+        "Une gradation",
+        "Une comparaison",
+        "Un euphémisme"
+      ],
+      "correctIndex": 0,
+      "explanation": "Deux mots contradictoires sont unis."
+    },
+    {
+      "question": "Dans « incompréhensible », « in- » exprime :",
+      "options": [
+        "la négation",
+        "la répétition",
+        "le lieu",
+        "le temps"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le préfixe in- exprime le contraire."
+    },
+    {
+      "question": "Un mot polysémique est un mot qui :",
+      "options": [
+        "a plusieurs sens",
+        "a un seul sens",
+        "vient du grec",
+        "est toujours familier"
+      ],
+      "correctIndex": 0,
+      "explanation": "Polysémie : plusieurs sens."
+    },
+    {
+      "question": "La connotation désigne :",
+      "options": [
+        "le sens du dictionnaire",
+        "les valeurs et images associées au mot",
+        "l’orthographe",
+        "la nature du mot"
+      ],
+      "correctIndex": 1,
+      "explanation": "La dénotation est le sens objectif ; la connotation est subjective."
+    },
+    {
+      "question": "« Porte-monnaie » est formé par :",
+      "options": [
+        "dérivation",
+        "composition",
+        "emprunt",
+        "abréviation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Deux mots : porter et monnaie."
+    },
+    {
+      "question": "« Teranga » est :",
+      "options": [
+        "un emprunt à une langue ouest-africaine",
+        "un mot grec",
+        "un préfixe",
+        "un adverbe"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mot emprunté à une langue ouest-africaine et utilisé en français."
+    }
+  ],
+  "fiche_memo": [
+    "Dérivation : préfixe + radical + suffixe ; famille de mots = même radical.",
+    "Composition : deux mots réunis (porte-monnaie, chou-fleur) ; racines grecques et latines : chrono, bio, géo, télé, aqua.",
+    "Dénotation : sens du dictionnaire ; connotation : valeurs et images associées.",
+    "Registres : familier, courant, soutenu.",
+    "Antithèse (opposition), anaphore (répétition en tête), gradation (intensité), euphémisme (atténuation).",
+    "Litote : dire moins pour suggérer plus ; oxymore : deux mots contradictoires unis."
+  ],
+  "lexique": [
+    {
+      "terme": "Radical",
+      "definition": "Partie du mot qui porte le sens de base et commune à une famille de mots."
+    },
+    {
+      "terme": "Préfixe",
+      "definition": "Élément placé avant le radical qui modifie le sens du mot."
+    },
+    {
+      "terme": "Suffixe",
+      "definition": "Élément placé après le radical qui forme un mot de nature différente."
+    },
+    {
+      "terme": "Emprunt",
+      "definition": "Mot pris à une autre langue et intégré au français."
+    },
+    {
+      "terme": "Polysémie",
+      "definition": "Propriété d’un mot qui possède plusieurs sens."
+    },
+    {
+      "terme": "Connotation",
+      "definition": "Valeur affective ou culturelle associée à un mot, en plus de son sens du dictionnaire."
+    },
+    {
+      "terme": "Figure de style",
+      "definition": "Procédé d’expression qui donne plus de force ou d’originalité à un énoncé."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que la dérivation ?",
+      "back": "La formation d’un mot avec un préfixe et un suffixe autour d’un radical."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que la composition ?",
+      "back": "L’assemblage de deux mots existants : porte-monnaie, chou-fleur."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Dénotation ou connotation ?",
+      "back": "Dénotation : sens du dictionnaire ; connotation : sens évoqué selon le contexte."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’une anaphore ?",
+      "back": "La répétition d’un même mot en début de phrases ou de vers."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Antithèse ou oxymore ?",
+      "back": "Antithèse : deux idées opposées ; oxymore : deux mots contradictoires dans un même groupe."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’une litote ?",
+      "back": "Une expression qui dit moins pour suggérer plus : « Va, je ne te hais point »."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : Étude de la langue",
+  "resume_court": "Le vocabulaire en quatrième : formation des mots (dérivation, composition, racines grecques et latines, emprunts), famille de mots, synonymes, antonymes et polysémie, dénotation et connotation, registres de langue, et figures de style nouvelles (antithèse, anaphore, gradation, euphémisme, litote, oxymore).",
+  "schemas": [
+    {
+      "id": "4e-fr-12-derivation",
+      "titre": "La dérivation : préfixe, radical et suffixe",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 310\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Formation d'un mot par dérivation : le mot découragement se décompose en préfixe dé, radical courag et suffixe ement, et appartient à la famille de courage\" style=\"max-width:100%;height:auto;background:#FFFFFF\">\n  <rect width=\"720\" height=\"310\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La dérivation : préfixe + radical + suffixe</text>\n  <rect x=\"110\" y=\"50\" width=\"120\" height=\"50\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"170\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"18\" font-weight=\"700\">dé-</text>\n  <rect x=\"240\" y=\"50\" width=\"240\" height=\"50\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"18\" font-weight=\"700\">courag(e)</text>\n  <rect x=\"490\" y=\"50\" width=\"120\" height=\"50\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"550\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"18\" font-weight=\"700\">-ement</text>\n  <text x=\"170\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">préfixe</text>\n  <text x=\"360\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#3B82F6\">radical (sens de base)</text>\n  <text x=\"550\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#10B981\">suffixe</text>\n  <text x=\"170\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">sens contraire</text>\n  <text x=\"550\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">forme un nom</text>\n  <line x1=\"360\" y1=\"150\" x2=\"360\" y2=\"176\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <polygon points=\"354,176 366,176 360,188\" fill=\"#0F172A\"/>\n  <text x=\"360\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Famille de mots du radical « courag- »</text>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" text-anchor=\"middle\">\n    <rect x=\"40\" y=\"220\" width=\"120\" height=\"34\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"1.5\"/><text x=\"100\" y=\"242\">courage</text>\n    <rect x=\"170\" y=\"220\" width=\"120\" height=\"34\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"1.5\"/><text x=\"230\" y=\"242\">courageux</text>\n    <rect x=\"300\" y=\"220\" width=\"120\" height=\"34\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"1.5\"/><text x=\"360\" y=\"242\">encourager</text>\n    <rect x=\"430\" y=\"220\" width=\"120\" height=\"34\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"1.5\"/><text x=\"490\" y=\"242\">décourager</text>\n    <rect x=\"560\" y=\"220\" width=\"130\" height=\"34\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"1.5\"/><text x=\"625\" y=\"242\">découragement</text>\n  </g>\n  <text x=\"360\" y=\"286\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Le sens du radical se retrouve dans toute la famille de mots</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Le préfixe « dé- » se place avant le radical et donne un sens contraire."
+        },
+        {
+          "num": 2,
+          "label": "Le radical « courag- » porte le sens de base commun à toute la famille."
+        },
+        {
+          "num": 3,
+          "label": "Le suffixe « -ement » forme un nom ; les mots de la même famille partagent le radical."
+        }
+      ]
+    }
+  ]
+}

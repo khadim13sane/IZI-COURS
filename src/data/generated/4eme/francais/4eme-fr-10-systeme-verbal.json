@@ -1,0 +1,536 @@
+{
+  "id": "4eme-fr-10-systeme-verbal",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "francais",
+  "numero_chapitre": 10,
+  "titre_chapitre": "Le système verbal : modes, temps et aspects",
+  "duree_heures": 8,
+  "objectifs_pedagogiques": [
+    "Distinguer les modes personnels et impersonnels et donner la valeur de chacun.",
+    "Employer les temps du récit selon leur valeur et leur aspect (accompli, inaccompli, borné, non borné).",
+    "Conjuguer correctement le subjonctif présent, le conditionnel présent et l’impératif.",
+    "Distinguer le participe présent, l’adjectif verbal et le gérondif."
+  ],
+  "prerequis": [
+    "Les temps simples et composés de l’indicatif vus en cinquième.",
+    "La notion de radical et de terminaison du verbe.",
+    "La différence entre verbe conjugué et verbe à l’infinitif."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel mode exprime un ordre ?",
+      "options": [
+        "L’indicatif",
+        "L’impératif",
+        "Le subjonctif",
+        "Le participe"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’impératif donne un ordre ou un conseil."
+    },
+    {
+      "question": "Dans « Il lit en marchant », « en marchant » est :",
+      "options": [
+        "un gérondif",
+        "un subjonctif",
+        "un passé simple",
+        "un nom"
+      ],
+      "correctIndex": 0,
+      "explanation": "« En + participe présent » forme le gérondif."
+    },
+    {
+      "question": "Quel temps convient : « Il faut que tu ... » ?",
+      "options": [
+        "viens",
+        "viendras",
+        "viennes",
+        "viendrais"
+      ],
+      "correctIndex": 2,
+      "explanation": "Après « il faut que », on emploie le subjonctif."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Les modes du verbe",
+      "introduction": [
+        "Un verbe porte plusieurs informations : qui agit (la personne), quand (le temps) et comment l’action est présentée (le mode). Le **mode** exprime l’attitude de celui qui parle : certitude, doute, ordre, hypothèse. Lire un conte du griot ou rédiger un récit exige de maîtriser ces valeurs.",
+        "On distingue quatre **modes personnels**, qui varient avec la personne, et trois **modes impersonnels**, qui ne portent pas de marque de personne."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les quatre modes personnels",
+          "contenu": [
+            "L’**indicatif** présente l’action comme réelle et certaine : « Le car arrive à Thiès. » C’est le mode du récit et de l’information, qui possède le plus de temps (présent, imparfait, passé simple, futur et leurs temps composés).",
+            "Le **subjonctif** présente l’action comme possible, souhaitée, redoutée ou nécessaire : « Il faut que le car arrive à l’heure. » Il s’emploie surtout dans les subordonnées, après « il faut que », « je veux que », « bien que », « pour que ».",
+            "L’**impératif** donne un ordre, un conseil ou une prière, sans sujet exprimé, à trois personnes seulement : « Viens ! », « Venons ! », « Venez ! » Le **conditionnel** exprime l’hypothèse, le souhait, la politesse ou un fait incertain : « Je voudrais un verre d’eau », « Si j’avais un vélo, j’irais à Mbour. »"
+          ],
+          "tableau": {
+            "titre": "Les valeurs des quatre modes personnels",
+            "headers": [
+              "Mode",
+              "Valeur",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Indicatif",
+                "Réalité, certitude",
+                "Fatou lit un roman."
+              ],
+              [
+                "Subjonctif",
+                "Doute, souhait, nécessité",
+                "Il faut que Fatou lise ce roman."
+              ],
+              [
+                "Impératif",
+                "Ordre, conseil, prière",
+                "Lis ce roman !"
+              ],
+              [
+                "Conditionnel",
+                "Hypothèse, politesse, souhait",
+                "Fatou lirait ce roman si elle avait le temps."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les trois modes impersonnels",
+          "contenu": [
+            "L’**infinitif** est la forme du nom du verbe : chanter, finir, prendre. Il peut être sujet (« Partir est difficile »), complément (« Il veut partir ») ou servir d’ordre (« Ne pas fumer »). Le **participe** existe au présent (chantant) et au passé (chanté) : il sert à former les temps composés et peut qualifier un nom. Le **gérondif** s’obtient avec « en + participe présent » : « Il révise en écoutant la radio. »"
+          ]
+        },
+        {
+          "numero": "1.3",
+          "titre": "Former le subjonctif présent",
+          "contenu": [
+            "Au subjonctif présent, on prend le radical de la troisième personne du pluriel du présent de l’indicatif (« ils finissent » donne « finiss- ») et on ajoute les terminaisons -e, -es, -e, -ions, -iez, -ent : « que je finisse, que tu finisses, qu’il finisse, que nous finissions, que vous finissiez, qu’ils finissent. »",
+            "Certains verbes ont un radical irrégulier : être (que je sois, que nous soyons), avoir (que j’aie, que nous ayons), aller (que j’aille, que nous allions), faire (que je fasse), pouvoir (que je puisse), savoir (que je sache), vouloir (que je veuille). Il faut les connaître par cœur."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Conjuguer au subjonctif présent",
+              "enonce": "Complétez : « Il faut que tu (venir) et que nous (aller) au marché de Kaolack. »",
+              "etapes": [
+                "« Il faut que » est suivi du subjonctif. Pour « venir », on part de « ils viennent » : radical « vienn- », terminaison « -es » pour « tu ».",
+                "Pour « aller », le radical est irrégulier à la première personne du pluriel : « que nous allions »."
+              ],
+              "conclusion": "« Il faut que tu viennes et que nous allions au marché de Kaolack. »"
+            }
+          ]
+        }
+      ],
+      "schema_ids": [
+        "4e-fr-10-modes"
+      ]
+    },
+    {
+      "titre": "Les temps, l’aspect et le récit",
+      "introduction": [
+        "Un temps ne situe pas seulement l’action dans le passé, le présent ou le futur : il la montre aussi sous un certain angle, que l’on appelle l’**aspect**. Choisir l’imparfait plutôt que le passé simple change la façon dont le lecteur voit l’action."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "L’aspect accompli et inaccompli",
+          "contenu": [
+            "Les **temps simples** (présent, imparfait, futur, passé simple) présentent l’action en train de se dérouler : c’est l’aspect **inaccompli**. « Moussa lit » : la lecture est en cours. Les **temps composés** (passé composé, plus-que-parfait, futur antérieur) présentent l’action comme terminée : c’est l’aspect **accompli**. « Moussa a lu » : la lecture est achevée et on en voit le résultat."
+          ],
+          "tableau": {
+            "titre": "Aspect des temps de l’indicatif",
+            "headers": [
+              "Aspect",
+              "Temps",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Inaccompli",
+                "présent, imparfait, futur",
+                "Il lisait quand je suis entré."
+              ],
+              [
+                "Accompli",
+                "passé composé, plus-que-parfait, futur antérieur",
+                "Il avait lu le livre quand je suis entré."
+              ],
+              [
+                "Borné (limité)",
+                "passé simple, passé composé",
+                "Il entra dans la salle."
+              ],
+              [
+                "Non borné",
+                "imparfait",
+                "Il marchait lentement dans la rue."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Imparfait, passé simple et plus-que-parfait dans le récit",
+          "contenu": [
+            "Dans un récit au passé, l’**imparfait** sert à décrire le décor, à présenter l’arrière-plan et à exprimer des habitudes : « Le pêcheur partait chaque matin à l’aube. » Le **passé simple** raconte les actions principales qui font avancer l’histoire : « Soudain, une vague souleva la pirogue. » Le **plus-que-parfait** exprime une action antérieure à une autre action passée : « Il avait vérifié ses filets avant de partir. »",
+            "On résume souvent : l’imparfait pour l’arrière-plan, le passé simple pour le premier plan, le plus-que-parfait pour l’antériorité. Cette répartition rend un récit vivant et clair."
+          ],
+          "attention": "Méthode et pièges fréquents : ne mélangez pas passé simple et passé composé dans un même récit au passé. À l’oral on emploie le passé composé ; à l’écrit littéraire, le passé simple. Autre piège : le passé simple de la première personne du pluriel prend un accent circonflexe (« nous chantâmes ») ; vérifiez toujours les terminaisons -a / -ai, -âmes, -âtes."
+        },
+        {
+          "numero": "2.3",
+          "titre": "Le conditionnel présent et l’impératif",
+          "contenu": [
+            "Le **conditionnel présent** se forme avec le radical du futur et les terminaisons de l’imparfait : « je chanterai » devient « je chanterais » ; « j’irai » devient « j’irais » ; « je serai » devient « je serais ». Il exprime l’hypothèse (« Si j’avais le temps, j’irais à Saint-Louis »), la politesse (« Pourriez-vous m’aider ? ») ou le futur dans le passé (« Il annonça qu’il viendrait »).",
+            "À l’**impératif**, les verbes du premier groupe perdent le « s » à la deuxième personne du singulier : « tu chantes » donne « chante ! ». Mais on le garde devant « y » et « en » : « Vas-y ! », « Parles-en ! » Les verbes être, avoir, savoir et vouloir ont un impératif irrégulier : « sois », « aie », « sache », « veuille »."
+          ],
+          "methode": {
+            "titre": "Identifier un temps et un mode",
+            "etapes": [
+              "Repérer le verbe conjugué et son sujet.",
+              "Regarder la terminaison et les auxiliaires : un temps composé contient « être » ou « avoir » plus un participe passé.",
+              "Chercher les mots qui imposent un mode : « il faut que » (subjonctif), « si » (hypothèse), un ordre sans sujet (impératif).",
+              "Remplacer le verbe par un autre du même groupe pour vérifier la terminaison."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Participe présent, adjectif verbal et gérondif",
+      "introduction": [
+        "Trois formes se terminent par « -ant » et se ressemblent : le participe présent, l’adjectif verbal et le gérondif. Il faut les distinguer pour bien accorder."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Participe présent ou adjectif verbal ?",
+          "contenu": [
+            "Le **participe présent** exprime une action ; il est **invariable** et peut avoir un complément : « Des enfants courant dans la cour de l’école. » L’**adjectif verbal** exprime un état, une qualité ; il **s’accorde** avec le nom et peut être précédé de « très » : « Des eaux courantes », « des élèves très obéissants ».",
+            "Pour les différencier, on remplace par un adjectif (« courant » par « agité ») ou par une proposition relative (« qui courent »). Si le remplacement par un adjectif est possible, c’est un adjectif verbal. Attention à l’orthographe : certains participes et adjectifs ne s’écrivent pas de la même façon : fatiguant (participe), fatigant (adjectif) ; précédant (participe), précédent (adjectif) ; différant (participe), différent (adjectif)."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Le gérondif",
+          "contenu": [
+            "Le **gérondif** est toujours précédé de « en » et reste invariable. Il exprime la simultanéité (« Il chante en travaillant »), le moyen (« On apprend en lisant »), la cause ou la condition (« En partant tôt, vous éviterez les embouteillages de Dakar »). Il se rapporte au sujet du verbe principal.",
+            "Le participe présent et le gérondif ne sont pas interchangeables : « Il a vu un enfant courant dans la rue » (l’enfant court) n’a pas le même sens que « Il a vu un enfant en courant dans la rue » (c’est lui qui court)."
+          ]
+        },
+        {
+          "numero": "3.3",
+          "titre": "Réviser une conjugaison complète",
+          "contenu": [
+            "Pour s’exercer, on conjugue un même verbe à tous les modes : prendre. Indicatif présent : je prends ; imparfait : je prenais ; passé simple : je pris ; futur : je prendrai. Subjonctif : que je prenne, que nous prenions. Conditionnel : je prendrais. Impératif : prends, prenons, prenez. Infinitif : prendre ; participe : prenant, pris ; gérondif : en prenant."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Identifier le mode",
+      "enonce": "Donnez le mode de chaque verbe souligné. a) Venez ici ! b) Il faut qu’il parte. c) En courant, il est tombé. d) Si j’avais un vélo, j’irais à Mbour.",
+      "corrige_etapes": [
+        "a) Impératif : ordre sans sujet exprimé. b) Subjonctif présent : « il faut que » impose ce mode.",
+        "c) Gérondif : « en courant » est formé de « en » et du participe présent (mode impersonnel). d) Conditionnel présent : « j’irais » exprime l’hypothèse, le radical « ir- » du futur étant suivi de la terminaison -ais.",
+        "On vérifie en se demandant : est-ce un ordre, un doute, une certitude, une hypothèse ?"
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Conjuguer au subjonctif présent",
+      "enonce": "Conjuguez au subjonctif présent. a) Il faut que tu (finir) ton travail. b) Je veux que nous (aller) à Dakar. c) Bien qu’elle (avoir) peur, elle avance. d) Il est possible qu’ils (faire) du thé.",
+      "corrige_etapes": [
+        "a) « finisses » : radical « finiss- » + -es. b) « allions » : radical irrégulier d’aller à la première personne du pluriel.",
+        "c) « ait » : subjonctif présent d’avoir (« qu’elle ait »). d) « fassent » : radical irrégulier « fass- » + terminaison -ent.",
+        "On retient que ces verbes très fréquents ont un subjonctif irrégulier : être, avoir, aller, faire, pouvoir, savoir, vouloir."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Participe présent ou adjectif verbal",
+      "enonce": "Écrivez correctement la forme demandée. a) Des élèves (obéir) à leurs maîtres. b) Des élèves très (obéir). c) Des enfants (rire) dans la cour. d) Des histoires (amuser).",
+      "corrige_etapes": [
+        "a) « obéissant » : participe présent invariable, suivi d’un complément (« à leurs maîtres »). b) « obéissants » : adjectif verbal, précédé de « très », il s’accorde.",
+        "c) « riant » : participe présent invariable (action en cours). d) « amusantes » : adjectif verbal féminin pluriel, il exprime une qualité des histoires.",
+        "Test : si on peut remplacer par « qui + verbe conjugué », c’est un participe présent ; si on peut ajouter « très », c’est un adjectif verbal."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Aspect accompli ou inaccompli",
+      "enonce": "Comparez les phrases a) « Je lis ce roman » et b) « J’ai lu ce roman », puis c) « Il lisait quand je suis entré » et d) « Il avait lu quand je suis entré ». Indiquez l’aspect de chaque verbe.",
+      "corrige_etapes": [
+        "a) « Je lis » est au présent, temps simple : aspect inaccompli (lecture en cours). b) « J’ai lu » est au passé composé : aspect accompli (lecture terminée).",
+        "c) « Il lisait » : imparfait, aspect inaccompli, la lecture est en cours quand l’autre action arrive. d) « Il avait lu » : plus-que-parfait, aspect accompli, la lecture était finie avant mon arrivée.",
+        "Les temps simples montrent le déroulement de l’action, les temps composés montrent son résultat."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Les temps du récit",
+      "enonce": "Mettez les verbes au temps qui convient (imparfait, passé simple ou plus-que-parfait) : « Ce matin-là, le pêcheur (se lever) très tôt. Il (préparer) ses filets la veille. La mer (être) calme. Soudain, une vague (soulever) la pirogue. »",
+      "corrige_etapes": [
+        "« Ce matin-là, le pêcheur se leva très tôt. » Le passé simple raconte l’action principale, bornée dans le temps.",
+        "« Il avait préparé ses filets la veille. » Le plus-que-parfait exprime une action antérieure. « La mer était calme. » L’imparfait décrit le décor.",
+        "« Soudain, une vague souleva la pirogue. » Le passé simple fait avancer l’histoire ; « soudain » annonce une action brève et bornée."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Écrire un court récit au passé",
+      "enonce": "Sujet : à Joal-Fadiouth, un jeune pêcheur nommé Cheikh part en mer pour la première fois. Rédigez un récit d’une dizaine de lignes en employant : 1) l’imparfait pour décrire le décor ; 2) le passé simple pour les actions principales ; 3) un plus-que-parfait ; 4) un conditionnel exprimant le futur dans le passé ; 5) un gérondif. Soulignez et nommez chaque forme.",
+      "corrige_etapes": [
+        "Proposition : « Ce matin-là, la mer était calme et le ciel rosissait au-dessus de Joal-Fadiouth. Cheikh avait préparé ses filets la veille. Il monta dans la pirogue, ramant en chantant. Son père lui avait promis qu’il rapporterait un grand poisson. Soudain, une vague souleva la pirogue et Cheikh serra les avirons. »",
+        "Formes : « était », « rosissait » (imparfait de description) ; « monta », « souleva », « serra » (passé simple) ; « avait préparé », « avait promis » (plus-que-parfait) ; « rapporterait » (conditionnel, futur dans le passé) ; « en chantant » (gérondif).",
+        "Contrôle : les terminaisons du passé simple sont correctes (« monta », « souleva »), l’imparfait garde l’arrière-plan, le récit reste cohérent et le temps est conservé jusqu’à la fin."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Lequel de ces modes est impersonnel ?",
+      "options": [
+        "Le subjonctif",
+        "L’infinitif",
+        "L’impératif",
+        "Le conditionnel"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’infinitif et le participe n’ont pas de marque de personne."
+    },
+    {
+      "question": "Quel aspect expriment les temps composés ?",
+      "options": [
+        "L’aspect inaccompli",
+        "L’aspect accompli",
+        "L’ordre",
+        "L’hypothèse"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un temps composé présente l’action comme achevée."
+    },
+    {
+      "question": "Dans « Elle chante en marchant », « en marchant » est :",
+      "options": [
+        "un gérondif",
+        "un adjectif verbal",
+        "un subjonctif",
+        "un participe passé"
+      ],
+      "correctIndex": 0,
+      "explanation": "« En + participe présent » forme le gérondif."
+    },
+    {
+      "question": "Quelle forme est un participe présent invariable ?",
+      "options": [
+        "Des filles souriantes",
+        "Des filles souriant à leurs amies",
+        "Des robes brillantes",
+        "Des histoires amusantes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Suivi d’un complément, « souriant » est invariable."
+    },
+    {
+      "question": "Quel temps sert à décrire le décor dans un récit ?",
+      "options": [
+        "Le passé simple",
+        "L’imparfait",
+        "Le futur",
+        "Le passé antérieur"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’imparfait installe l’arrière-plan."
+    },
+    {
+      "question": "Le conditionnel présent se forme avec :",
+      "options": [
+        "le radical du futur et les terminaisons de l’imparfait",
+        "le radical du présent et les terminaisons du futur",
+        "l’infinitif et -ons",
+        "le participe passé"
+      ],
+      "correctIndex": 0,
+      "explanation": "Je chanterai devient je chanterais."
+    },
+    {
+      "question": "À l’impératif, « tu chantes » devient :",
+      "options": [
+        "chantes",
+        "chante",
+        "chantez",
+        "chantons"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les verbes en -er perdent le « s »."
+    },
+    {
+      "question": "Le subjonctif présent de « être » à la première personne : « que je ... »",
+      "options": [
+        "suis",
+        "sois",
+        "serai",
+        "serais"
+      ],
+      "correctIndex": 1,
+      "explanation": "Que je sois."
+    },
+    {
+      "question": "Quel temps exprime une action antérieure à une autre action passée ?",
+      "options": [
+        "L’imparfait",
+        "Le passé simple",
+        "Le plus-que-parfait",
+        "Le futur simple"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le plus-que-parfait marque l’antériorité."
+    },
+    {
+      "question": "Dans « Il faut que tu viennes », « viennes » est :",
+      "options": [
+        "à l’indicatif",
+        "au subjonctif",
+        "à l’impératif",
+        "au conditionnel"
+      ],
+      "correctIndex": 1,
+      "explanation": "« Il faut que » impose le subjonctif."
+    },
+    {
+      "question": "Quelle forme est un adjectif verbal ?",
+      "options": [
+        "en courant",
+        "des eaux courantes",
+        "courant vers la mer",
+        "ayant couru"
+      ],
+      "correctIndex": 1,
+      "explanation": "Il s’accorde avec le nom : des eaux courantes."
+    }
+  ],
+  "fiche_memo": [
+    "Modes personnels : indicatif (certitude), subjonctif (doute, nécessité), impératif (ordre), conditionnel (hypothèse, politesse).",
+    "Modes impersonnels : infinitif, participe, gérondif (en + participe présent).",
+    "Temps simples = aspect inaccompli ; temps composés = aspect accompli.",
+    "Récit : imparfait pour l’arrière-plan, passé simple pour les actions, plus-que-parfait pour l’antériorité.",
+    "Subjonctif : radical de « ils » + -e, -es, -e, -ions, -iez, -ent ; conditionnel : radical du futur + terminaisons de l’imparfait.",
+    "Participe présent invariable, adjectif verbal variable, gérondif invariable et précédé de « en »."
+  ],
+  "lexique": [
+    {
+      "terme": "Mode",
+      "definition": "Manière dont le verbe présente l’action : certitude, doute, ordre, hypothèse."
+    },
+    {
+      "terme": "Aspect",
+      "definition": "Manière dont l’action est vue : en cours (inaccompli) ou achevée (accompli)."
+    },
+    {
+      "terme": "Gérondif",
+      "definition": "Forme « en + participe présent » exprimant la simultanéité, le moyen ou la cause."
+    },
+    {
+      "terme": "Adjectif verbal",
+      "definition": "Forme en -ant qui exprime une qualité et s’accorde avec le nom."
+    },
+    {
+      "terme": "Passé simple",
+      "definition": "Temps du récit littéraire qui exprime une action brève et délimitée."
+    },
+    {
+      "terme": "Concordance des temps",
+      "definition": "Accord du temps du verbe subordonné avec celui du verbe principal."
+    },
+    {
+      "terme": "Plus-que-parfait",
+      "definition": "Temps composé exprimant une action passée antérieure à une autre action passée."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Quels sont les modes personnels ?",
+      "back": "L’indicatif, le subjonctif, l’impératif et le conditionnel."
+    },
+    {
+      "tag": "Définition",
+      "front": "Quels sont les modes impersonnels ?",
+      "back": "L’infinitif, le participe et le gérondif."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Quel est l’aspect des temps composés ?",
+      "back": "L’aspect accompli : l’action est terminée."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment forme-t-on le subjonctif présent ?",
+      "back": "Radical de « ils » au présent + -e, -es, -e, -ions, -iez, -ent."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment forme-t-on le conditionnel présent ?",
+      "back": "Radical du futur + terminaisons de l’imparfait : je chanterais."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Participe présent ou adjectif verbal ?",
+      "back": "Le participe présent est invariable et exprime une action ; l’adjectif verbal s’accorde et exprime un état."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : Étude de la langue",
+  "resume_court": "Le système verbal en quatrième : modes personnels (indicatif, subjonctif, impératif, conditionnel) et impersonnels (infinitif, participe, gérondif), valeur des temps du récit (imparfait, passé simple, plus-que-parfait), aspect accompli ou inaccompli, formation du subjonctif présent et du conditionnel présent, participe présent, adjectif verbal et gérondif.",
+  "schemas": [
+    {
+      "id": "4e-fr-10-modes",
+      "titre": "Modes personnels et modes impersonnels",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Les modes du verbe : quatre modes personnels (indicatif, subjonctif, impératif, conditionnel) et trois modes impersonnels (infinitif, participe, gérondif)\" style=\"max-width:100%;height:auto;background:#FFFFFF\">\n  <rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <rect x=\"270\" y=\"14\" width=\"180\" height=\"38\" rx=\"8\" fill=\"#0F172A\"/>\n  <text x=\"360\" y=\"38\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#FFFFFF\">Les modes du verbe</text>\n  <line x1=\"360\" y1=\"52\" x2=\"360\" y2=\"68\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"190\" y1=\"68\" x2=\"540\" y2=\"68\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"190\" y1=\"68\" x2=\"190\" y2=\"90\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"540\" y1=\"68\" x2=\"540\" y2=\"90\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"60\" y=\"90\" width=\"260\" height=\"46\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"190\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0F172A\">Modes personnels</text>\n  <text x=\"190\" y=\"127\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#0F172A\">ils varient avec la personne</text>\n  <rect x=\"400\" y=\"90\" width=\"260\" height=\"46\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"530\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#0F172A\">Modes impersonnels</text>\n  <text x=\"530\" y=\"127\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" fill=\"#0F172A\">pas de marque de personne</text>\n  <g font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" text-anchor=\"middle\">\n    <rect x=\"20\" y=\"170\" width=\"160\" height=\"56\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n    <text x=\"100\" y=\"192\" font-weight=\"700\">Indicatif</text><text x=\"100\" y=\"212\" font-size=\"11\">réalité, certitude</text>\n    <rect x=\"190\" y=\"170\" width=\"160\" height=\"56\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n    <text x=\"270\" y=\"192\" font-weight=\"700\">Subjonctif</text><text x=\"270\" y=\"212\" font-size=\"11\">doute, souhait, nécessité</text>\n    <rect x=\"20\" y=\"238\" width=\"160\" height=\"56\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n    <text x=\"100\" y=\"260\" font-weight=\"700\">Impératif</text><text x=\"100\" y=\"280\" font-size=\"11\">ordre, conseil</text>\n    <rect x=\"190\" y=\"238\" width=\"160\" height=\"56\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n    <text x=\"270\" y=\"260\" font-weight=\"700\">Conditionnel</text><text x=\"270\" y=\"280\" font-size=\"11\">hypothèse, politesse</text>\n    <rect x=\"400\" y=\"170\" width=\"150\" height=\"56\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#10B981\" stroke-width=\"2\"/>\n    <text x=\"475\" y=\"192\" font-weight=\"700\">Infinitif</text><text x=\"475\" y=\"212\" font-size=\"11\">chanter</text>\n    <rect x=\"560\" y=\"170\" width=\"140\" height=\"56\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#10B981\" stroke-width=\"2\"/>\n    <text x=\"630\" y=\"192\" font-weight=\"700\">Participe</text><text x=\"630\" y=\"212\" font-size=\"11\">chantant, chanté</text>\n    <rect x=\"400\" y=\"238\" width=\"300\" height=\"56\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n    <text x=\"550\" y=\"260\" font-weight=\"700\">Gérondif</text><text x=\"550\" y=\"280\" font-size=\"11\">en + participe présent : en chantant</text>\n  </g>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Les modes personnels varient avec la personne : indicatif, subjonctif, impératif, conditionnel."
+        },
+        {
+          "num": 2,
+          "label": "Les modes impersonnels n’ont pas de marque de personne : infinitif, participe, gérondif."
+        },
+        {
+          "num": 3,
+          "label": "Chaque mode exprime une attitude : certitude, doute, ordre, hypothèse."
+        }
+      ]
+    }
+  ]
+}

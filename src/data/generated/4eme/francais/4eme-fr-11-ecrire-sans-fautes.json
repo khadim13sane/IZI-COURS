@@ -1,0 +1,579 @@
+{
+  "id": "4eme-fr-11-ecrire-sans-fautes",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "francais",
+  "numero_chapitre": 11,
+  "titre_chapitre": "Écrire sans fautes : accords particuliers, homophones, noms à double genre",
+  "duree_heures": 6,
+  "objectifs_pedagogiques": [
+    "Accorder correctement le participe passé des verbes pronominaux.",
+    "Maîtriser les accords de « tout », « même » et « quelque ».",
+    "Distinguer les homophones courants et délicats.",
+    "Connaître les noms qui changent de sens selon leur genre."
+  ],
+  "prerequis": [
+    "L’accord du participe passé avec « être » et avec « avoir ».",
+    "La reconnaissance du COD et du COI.",
+    "Les homophones grammaticaux simples (a / à, et / est, son / sont)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Complétez : « Elles se sont ... au téléphone. »",
+      "options": [
+        "parlées",
+        "parlé",
+        "parlés",
+        "parlée"
+      ],
+      "correctIndex": 1,
+      "explanation": "On parle à quelqu’un : « se » est COI, donc invariable."
+    },
+    {
+      "question": "Quelle forme est correcte ?",
+      "options": [
+        "Quel que soit ton choix",
+        "Quelque soit ton choix",
+        "Quelques soit ton choix",
+        "Quelle que soit ton choix"
+      ],
+      "correctIndex": 0,
+      "explanation": "« Quel que » en deux mots devant le verbe « être » au subjonctif."
+    },
+    {
+      "question": "Laquelle est correcte ?",
+      "options": [
+        "Il est prés à partir.",
+        "Il est prêt à partir.",
+        "Il est près à partir.",
+        "Il est pret à partir."
+      ],
+      "correctIndex": 1,
+      "explanation": "« Prêt à » signifie disposé à."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Le participe passé des verbes pronominaux",
+      "introduction": [
+        "Écrire « Les filles se sont lavé les mains » ou « Les filles se sont lavées » ? La différence tient à une règle précise. Les verbes pronominaux (se laver, se parler, s’enfuir) se conjuguent toujours avec l’auxiliaire **être**, mais l’accord de leur participe passé ne suit pas toujours la règle de « être ». Il faut en général appliquer la règle de « avoir » : accord avec le COD s’il est placé avant le verbe.",
+        "Une bonne maîtrise de ces accords est attendue au BFEM, notamment dans la dictée et l’expression écrite."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Verbes essentiellement pronominaux",
+          "contenu": [
+            "Certains verbes n’existent qu’à la forme pronominale : s’enfuir, s’évanouir, se souvenir, s’absenter, se moquer, s’envoler, se méfier. Le « se » n’a pas de fonction : on ne peut pas dire « enfuir quelqu’un ». Leur participe passé **s’accorde avec le sujet**, comme avec « être » : « Les prisonniers se sont enfuis », « Awa s’est évanouie ».",
+            "Il existe une exception à connaître : « s’arroger », dont le participe suit le COD (« les droits qu’il s’est arrogés »). Elle est rare au collège, mais elle explique pourquoi on vérifie toujours la nature du verbe."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Verbes occasionnellement pronominaux",
+          "contenu": [
+            "Les autres verbes sont pronominaux par emploi : laver devient se laver, parler devient se parler. Pour accorder, on cherche la fonction de « se » : on le remplace par « à lui-même » ou « l’un l’autre » et on pose la question « qui ? » ou « quoi ? ».",
+            "Si « se » est **COD** (se = qui ?), l’accord se fait avec lui s’il est placé avant le participe : « Elles se sont lavées » (elles ont lavé qui ? elles-mêmes). Si « se » est **COI** (se = à qui ?), le participe est **invariable** : « Elles se sont parlé » (on parle à quelqu’un), « Elles se sont téléphoné ». Si le verbe a un **COD placé après**, le participe est invariable : « Elles se sont lavé les mains ». Si le COD est placé avant : « Les mains qu’elles se sont lavées »."
+          ],
+          "tableau": {
+            "titre": "Accord du participe passé des verbes pronominaux",
+            "headers": [
+              "Cas",
+              "Accord",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Essentiellement pronominal",
+                "Avec le sujet",
+                "Les oiseaux se sont envolés."
+              ],
+              [
+                "« se » COD placé avant",
+                "Avec « se »",
+                "Elles se sont rencontrées au marché."
+              ],
+              [
+                "« se » COI",
+                "Invariable",
+                "Elles se sont écrit des lettres."
+              ],
+              [
+                "COD placé après",
+                "Invariable",
+                "Elles se sont lavé les mains."
+              ],
+              [
+                "COD placé avant (relative)",
+                "Avec le COD",
+                "Les lettres qu’elles se sont écrites."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.3",
+          "titre": "Cas particuliers",
+          "contenu": [
+            "Plusieurs verbes pronominaux se construisent avec un COI et ne s’accordent jamais : se parler, se téléphoner, se sourire, se nuire, se succéder, se plaire, se ressembler, se mentir. Le participe de « se rendre compte » reste invariable (« Ils se sont rendu compte de leur erreur ») : « compte » est le COD placé après. Le participe de « se faire » suivi d’un infinitif est aussi invariable : « Elle s’est fait coudre une robe. »"
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Accorder un participe pronominal",
+              "enonce": "Accordez : « Fatou et Aïssatou se sont (écrire) pendant les vacances » puis « Les lettres qu’elles se sont (écrire) étaient longues ».",
+              "etapes": [
+                "On cherche la fonction de « se » : elles ont écrit à qui ? Elles se sont écrit l’une à l’autre. « Se » est COI, donc il n’y a pas d’accord.",
+                "Dans la seconde phrase, le COD « que » (les lettres) est placé avant le participe et il est féminin pluriel : on accorde."
+              ],
+              "conclusion": "« Fatou et Aïssatou se sont écrit pendant les vacances. » « Les lettres qu’elles se sont écrites étaient longues. »"
+            }
+          ]
+        }
+      ],
+      "schema_ids": [
+        "4e-fr-11-pronominaux"
+      ]
+    },
+    {
+      "titre": "Tout, même, quelque et les homophones délicats",
+      "introduction": [
+        "Quelques petits mots changent de forme selon leur nature. Pour écrire correctement « tout », « même » ou « quelque », il faut d’abord reconnaître s’ils sont adverbes, adjectifs ou pronoms."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Tout, même, quelque",
+          "contenu": [
+            "**Tout** est adjectif ou pronom quand il s’accorde (« toutes les filles », « tous sont venus »). Il est **adverbe** (« tout à fait », « complètement ») devant un adjectif ou un adverbe : il est alors invariable (« des élèves tout contents »). Exception : devant un adjectif féminin qui commence par une consonne ou un h aspiré, il s’accorde pour l’oreille : « elle est toute contente », « elles sont toutes honteuses », mais « elle est tout étonnée ».",
+            "**Même** est adverbe et invariable quand il signifie « aussi » (« Même les élèves sont venus »). Il est adjectif et s’accorde quand il suit un nom ou un pronom (« les élèves mêmes », « eux-mêmes »). **Quelque** est adjectif et prend un s au pluriel (« quelques livres ») ; il est invariable devant un nombre (« quelque cinquante personnes », soit environ) et devant un adjectif suivi de « que » (« quelque fatigué qu’il soit »)."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Les homophones délicats",
+          "contenu": [
+            "Les homophones se prononcent de la même façon mais s’écrivent différemment. Pour les distinguer, on remplace le mot par un synonyme ou on change le temps du verbe : « quelque » est un adjectif ou un adverbe (« quelques jours »), « quel que » est suivi du verbe être au subjonctif (« quelle que soit ta décision »).",
+            "« Quoique » équivaut à « bien que » (« Quoiqu’il pleuve, il sort »), « quoi que » équivaut à « quelle que soit la chose que » (« Quoi que tu dises, il rira »). « Près de » signifie proche de, « prêt à » signifie disposé à et s’accorde (« Ils sont prêts à partir »). « Quand » exprime le temps, « quant à » introduit un sujet (« Quant à Moussa, il resta »), « qu’en » est la contraction de « que + en ». « Sans » est une préposition, « s’en » est formé du pronom « se » et du pronom « en » (« Il s’en va »)."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas « quelque soit » (faute) et « quel que soit ». Devant le verbe être, on écrit toujours « quel que » en deux mots, et « quel » s’accorde avec le sujet : « quelles que soient les raisons ». Autre piège : « tout » reste invariable devant un adjectif masculin (« tout content »), mais s’accorde devant un adjectif féminin commençant par une consonne.",
+          "tableau": {
+            "titre": "Homophones à ne pas confondre",
+            "headers": [
+              "Formes",
+              "Astuce",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "quel que / quelque",
+                "Devant « être » au subjonctif : quel que",
+                "Quelle que soit la réponse."
+              ],
+              [
+                "quoique / quoi que",
+                "Remplacer par « bien que » : quoique",
+                "Quoiqu’il soit tard, il lit."
+              ],
+              [
+                "près de / prêt à",
+                "Proche : près ; disposé : prêt",
+                "Elle est prête à partir."
+              ],
+              [
+                "quand / quant à / qu’en",
+                "Temps : quand ; sujet : quant à",
+                "Quant à lui, il part quand il veut."
+              ],
+              [
+                "sans / s’en",
+                "Si l’on peut mettre « se » devant : s’en",
+                "Il s’en va sans bruit."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.3",
+          "titre": "Se relire efficacement",
+          "contenu": [
+            "Une bonne relecture suit toujours le même ordre : on repère d’abord les verbes et leurs sujets, puis les accords dans le groupe nominal, ensuite les participes passés, enfin les homophones. On relit en pointant chaque mot avec un crayon pour ne rien sauter. En dictée, on garde deux minutes à la fin pour cette relecture : elle fait gagner plusieurs points."
+          ],
+          "methode": {
+            "titre": "Accorder le participe passé d’un verbe pronominal",
+            "etapes": [
+              "Vérifier si le verbe est essentiellement pronominal (s’enfuir, se souvenir) : accord avec le sujet.",
+              "Sinon, chercher la fonction de « se » en posant la question « qui ? » : « se » est-il COD ou COI ?",
+              "Si « se » est COI (se parler, se téléphoner), le participe est invariable.",
+              "Si « se » est COD, l’accord se fait avec lui, sauf si un autre COD est placé après le verbe.",
+              "Vérifier à la relecture avec la question « elles ont lavé qui ? » ou « elles ont écrit quoi ? »."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Noms à double genre et pluriels particuliers",
+      "introduction": [
+        "Certains noms changent de sens selon qu’ils sont masculins ou féminins. Une erreur de genre peut fausser la phrase : « une livre de riz » (le poids) n’a pas le même sens que « un livre de contes » (l’ouvrage)."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Les noms qui changent de sens",
+          "contenu": [
+            "Un livre est un ouvrage imprimé, une livre une unité de poids ou de monnaie. Un tour est une promenade ou un mouvement, une tour est un édifice élevé. Un poste est un emploi ou un appareil, la poste est le service du courrier. Un manche est la partie d’un outil, une manche est la partie d’un vêtement. Un voile est un tissu léger qui couvre le visage, une voile est la toile d’un bateau. Un mode est une manière, la mode est l’usage du moment. Un vase est un récipient, la vase est la boue du fond d’un étang.",
+            "D’autres noms ont un sens différent selon le genre : un mémoire (travail écrit) et la mémoire (faculté de se souvenir) ; un critique (personne qui juge) et une critique (jugement) ; un page (jeune serviteur) et une page (feuille d’un livre)."
+          ],
+          "tableau": {
+            "titre": "Noms à double genre",
+            "headers": [
+              "Masculin",
+              "Féminin"
+            ],
+            "rows": [
+              [
+                "un livre (ouvrage)",
+                "une livre (poids, monnaie)"
+              ],
+              [
+                "un tour (promenade)",
+                "une tour (édifice)"
+              ],
+              [
+                "un poste (emploi)",
+                "la poste (courrier)"
+              ],
+              [
+                "un manche (d’outil)",
+                "une manche (de vêtement)"
+              ],
+              [
+                "un voile (tissu)",
+                "une voile (de bateau)"
+              ],
+              [
+                "un mode (manière)",
+                "la mode (usage)"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "3.2",
+          "titre": "Le nom « gens » et les pluriels particuliers",
+          "contenu": [
+            "Le nom « gens » est masculin pluriel. Les adjectifs qui le suivent sont au masculin (« des gens heureux »). Mais les adjectifs placés juste avant lui se mettent au féminin : « les vieilles gens », « de bonnes gens ». Quand « tous » précède « les gens », il reste au masculin : « tous les gens sont venus ».",
+            "Quelques pluriels sont irréguliers : un travail devient des travaux, un œil des yeux, un ciel des cieux (littéraire) ou des ciels (peinture), un aïeul des aïeux. Les noms « amour », « délice » et « orgue » sont masculins au singulier et féminins au pluriel dans la langue littéraire : « un grand amour », « de grandes amours »."
+          ]
+        },
+        {
+          "numero": "3.3",
+          "titre": "S’entraîner à la dictée",
+          "contenu": [
+            "En dictée, on applique toutes ces règles à la fois. Par exemple : « Toutes contentes, les filles se sont rencontrées sur le marché de Kaolack, quelque cinquante mètres plus loin. Quelles que soient leurs raisons, elles se sont écrit chaque semaine. » On y retrouve « toutes » devant un adjectif féminin, un participe avec « se » COD, « quelque » devant un nombre, « quelles que » devant « soient » et un participe invariable avec « se » COI."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Accorder les pronominaux",
+      "enonce": "Accordez les participes. a) Elles se sont (écrire) des lettres. b) Elles se sont (rencontrer) au marché. c) Les oiseaux se sont (envoler). d) Fatou s’est (laver) les mains.",
+      "corrige_etapes": [
+        "a) « écrit » : « se » est COI (elles ont écrit à l’une l’autre) ; « des lettres » est le COD placé après, donc invariable. b) « rencontrées » : « se » est COD placé avant.",
+        "c) « envolés » : « s’envoler » est essentiellement pronominal, donc accord avec le sujet « les oiseaux ». d) « lavé » : le COD « les mains » est placé après, le participe reste invariable.",
+        "On retient la question à poser : « se » veut dire qui ? (COD, accord) ou à qui ? (COI, invariable)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Choisir l’homophone",
+      "enonce": "Complétez. a) Il habite ... de chez lui (près / prêt). b) ... fatigué qu’il soit, il sourit (Quelque / Quel que). c) ... soient tes raisons, reste (Quelles que / Quelque). d) ... à Moussa, il reste à Dakar (Quand / Quant).",
+      "corrige_etapes": [
+        "a) « près de chez lui » : près signifie proche. b) « Quelque fatigué qu’il soit » : quelque est adverbe invariable devant un adjectif suivi de « que ».",
+        "c) « Quelles que soient tes raisons » : devant « soient », on écrit quel que en deux mots et on accorde quel avec le sujet « raisons ». d) « Quant à Moussa » : quant à introduit un sujet.",
+        "On confirme chaque choix par une substitution : près de = proche de ; quant à = en ce qui concerne."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Accorder tout, même, quelque",
+      "enonce": "Accordez si nécessaire. a) Elles sont (tout) contentes. b) Elle est (tout) heureuse. c) Les élèves (même) sont venus. d) Il y avait (quelque) quarante personnes.",
+      "corrige_etapes": [
+        "a) « tout » devant un adjectif pluriel commençant par une consonne : « toutes contentes ». b) Devant l’adjectif « heureuse », qui commence par un h muet, tout reste invariable : « tout heureuse ».",
+        "c) « mêmes » : même suit le nom et s’accorde, c’est un adjectif (les élèves eux-mêmes). d) « quelque quarante personnes » : quelque devant un nombre signifie environ, donc invariable.",
+        "On vérifie en remplaçant par un synonyme : tout par complètement, même par aussi, quelque par environ."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Double genre",
+      "enonce": "Donnez la différence de sens entre : a) un voile et une voile ; b) un tour et une tour ; c) le mode et la mode ; d) un poste et la poste. Puis complétez avec le bon déterminant : « J’ai envoyé ... lettre à ... poste de Rufisque. »",
+      "corrige_etapes": [
+        "a) Un voile : tissu léger qui couvre le visage ; une voile : toile d’un bateau qui prend le vent. b) Un tour : promenade ou mouvement de rotation ; une tour : édifice élevé.",
+        "c) Un mode : manière d’être, comme le mode d’emploi ; la mode : usage du moment. d) Un poste : emploi ou appareil ; la poste : service du courrier.",
+        "Phrase complétée : « J’ai envoyé une lettre à la poste de Rufisque. » Le féminin « la poste » désigne le service du courrier."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Corriger les fautes",
+      "enonce": "Corrigez les fautes dans ce texte : « Les élèves se sont rendus compte de leur erreur. Quelque soit le sujet, ils se sont parlés calmement. Tout les filles étaient prêtent à repartir. Quand à Awa, elle s’est lavée les mains. »",
+      "corrige_etapes": [
+        "« Les élèves se sont rendu compte de leur erreur » : « compte » est le COD placé après, donc invariable. « Quel que soit le sujet » : devant « soit », on écrit quel que en deux mots.",
+        "« Ils se sont parlé calmement » : « se » est COI, donc invariable. « Toutes les filles étaient prêtes à repartir » : tout adjectif s’accorde, prêtes est un adjectif féminin pluriel.",
+        "« Quant à Awa » (et non quand) ; « Elle s’est lavé les mains » : le COD « les mains » est placé après, donc invariable."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Dictée préparée et rédaction",
+      "enonce": "Sujet : recopiez en accordant correctement, puis rédigez trois phrases de votre choix en employant un verbe pronominal. « Après la fête de Thiès, Mariama et Khady se sont (téléphoner) toute la soirée. Les photos qu’elles se sont (envoyer) étaient (tout) belles. (Quel que) soient leurs soucis, elles se sont (souvenir) de cette journée. »",
+      "corrige_etapes": [
+        "Texte corrigé : « Après la fête de Thiès, Mariama et Khady se sont téléphoné toute la soirée. Les photos qu’elles se sont envoyées étaient toutes belles. Quels que soient leurs soucis, elles se sont souvenues de cette journée. »",
+        "Explications : « téléphoné » (COI, invariable) ; « envoyées » (COD « que » placé avant, féminin pluriel) ; « toutes belles » (tout devant adjectif féminin pluriel commençant par une consonne) ; « Quels que » (devant « soient », accord avec « soucis ») ; « souvenues » (essentiellement pronominal, accord avec le sujet féminin pluriel).",
+        "Les trois phrases de rédaction sont acceptées si le verbe pronominal est conjugué avec « être » et si l’accord du participe est justifié (par exemple : « Les amies se sont retrouvées à Dakar »)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Complétez : « Elles se sont ... pendant une heure au téléphone. »",
+      "options": [
+        "parlée",
+        "parlées",
+        "parlé",
+        "parlés"
+      ],
+      "correctIndex": 2,
+      "explanation": "On parle à quelqu’un : « se » est COI, donc invariable."
+    },
+    {
+      "question": "Complétez : « ... soient tes difficultés, ne renonce pas ! »",
+      "options": [
+        "Quelque",
+        "Quelles que",
+        "Quel que",
+        "Quelques"
+      ],
+      "correctIndex": 1,
+      "explanation": "Devant « soient », avec « difficultés » : quelles que."
+    },
+    {
+      "question": "Complétez : « Les athlètes sont ... à courir. »",
+      "options": [
+        "près",
+        "prêts",
+        "prêt",
+        "prêtes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Adjectif « prêt » accordé au masculin pluriel."
+    },
+    {
+      "question": "Que désigne « une manche » ?",
+      "options": [
+        "La poignée d’un marteau",
+        "La partie d’un vêtement qui couvre le bras",
+        "Un ouvrage imprimé",
+        "Une promenade"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un manche est masculin ; une manche est féminine."
+    },
+    {
+      "question": "« Ils se sont enfuis » : le participe s’accorde avec :",
+      "options": [
+        "le sujet",
+        "le COD placé après",
+        "le COI",
+        "rien"
+      ],
+      "correctIndex": 0,
+      "explanation": "S’enfuir est essentiellement pronominal."
+    },
+    {
+      "question": "Complétez : « Elle est ... contente. »",
+      "options": [
+        "tout",
+        "toute",
+        "tous",
+        "toutes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Devant un adjectif féminin commençant par une consonne, tout s’accorde."
+    },
+    {
+      "question": "« Quoique » peut être remplacé par :",
+      "options": [
+        "bien que",
+        "quelle que soit",
+        "parce que",
+        "avant que"
+      ],
+      "correctIndex": 0,
+      "explanation": "Quoique équivaut à bien que."
+    },
+    {
+      "question": "Complétez : « ... à Moussa, il reste à Dakar. »",
+      "options": [
+        "Quand",
+        "Quant",
+        "Qu’en",
+        "Quans"
+      ],
+      "correctIndex": 1,
+      "explanation": "« Quant à » introduit le sujet dont on parle : quant à Moussa."
+    },
+    {
+      "question": "Le pluriel de « un œil » est :",
+      "options": [
+        "des œils",
+        "des yeux",
+        "des ouils",
+        "des yeus"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pluriel irrégulier."
+    },
+    {
+      "question": "« Les vieilles gens » : « vieilles » est au féminin parce que :",
+      "options": [
+        "il précède « gens »",
+        "gens est féminin partout",
+        "c’est une faute",
+        "il suit « gens »"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les adjectifs placés juste avant « gens » prennent le féminin."
+    },
+    {
+      "question": "« Elles se sont lavé les mains » : « lavé » est invariable car :",
+      "options": [
+        "le COD est placé après",
+        "se est COI",
+        "le verbe est essentiellement pronominal",
+        "c’est un adjectif"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le COD « les mains » suit le participe."
+    }
+  ],
+  "fiche_memo": [
+    "Essentiellement pronominal (s’enfuir, se souvenir) : accord avec le sujet.",
+    "Autres pronominaux : accord avec « se » COD placé avant ; invariable si « se » est COI ou si le COD est placé après.",
+    "Tout : adverbe invariable devant adjectif, sauf devant un adjectif féminin commençant par une consonne.",
+    "Quel que (devant être au subjonctif), quoique = bien que, quoi que = quelle que soit la chose que.",
+    "Prêt à = disposé (variable) ; près de = proche (invariable).",
+    "Noms à double genre : un livre / une livre, un tour / une tour, un manche / une manche ; « gens » : adjectif avant au féminin, après au masculin."
+  ],
+  "lexique": [
+    {
+      "terme": "Verbe essentiellement pronominal",
+      "definition": "Verbe qui n’existe qu’à la forme pronominale : s’enfuir, s’évanouir, se souvenir."
+    },
+    {
+      "terme": "Verbe occasionnellement pronominal",
+      "definition": "Verbe qui peut aussi s’employer sans pronom : laver, se laver."
+    },
+    {
+      "terme": "COD",
+      "definition": "Complément d’objet direct, qui complète le verbe sans préposition."
+    },
+    {
+      "terme": "COI",
+      "definition": "Complément d’objet indirect, introduit par une préposition (à, de)."
+    },
+    {
+      "terme": "Homophone",
+      "definition": "Mot qui se prononce comme un autre mais s’écrit différemment : prêt et près."
+    },
+    {
+      "terme": "Adverbe",
+      "definition": "Mot invariable qui modifie un verbe, un adjectif ou un autre adverbe."
+    },
+    {
+      "terme": "Double genre",
+      "definition": "Nom qui change de sens selon qu’il est masculin ou féminin."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Méthode",
+      "front": "Comment accorder un participe pronominal ?",
+      "back": "On cherche la fonction de « se » : COD placé avant, accord ; COI, invariable."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Que dire de s’enfuir et se souvenir ?",
+      "back": "Ils sont essentiellement pronominaux : accord avec le sujet."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Quand écrit-on « quel que » ?",
+      "back": "Devant le verbe être au subjonctif : quelle que soit ta décision."
+    },
+    {
+      "tag": "Définition",
+      "front": "Que signifie « quoique » ?",
+      "back": "Bien que : quoiqu’il pleuve, il sort."
+    },
+    {
+      "tag": "Définition",
+      "front": "Quelle est la différence entre « près de » et « prêt à » ?",
+      "back": "Près de : proche ; prêt à : disposé à, adjectif variable."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Comment accorde-t-on les adjectifs avec « gens » ?",
+      "back": "Au féminin avant « gens », au masculin après : les vieilles gens heureux."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : Étude de la langue",
+  "resume_court": "L’orthographe en quatrième : accord du participe passé des verbes pronominaux, accords de « tout », « même » et « quelque », homophones délicats (quel que / quelque, quoique / quoi que, près / prêt, sans / s’en, quand / quant), noms à double genre et pluriels particuliers, méthode de relecture.",
+  "schemas": [
+    {
+      "id": "4e-fr-11-pronominaux",
+      "titre": "Accorder le participe passé d’un verbe pronominal",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Arbre de décision pour accorder le participe passé d'un verbe pronominal : verbe essentiellement pronominal, accord avec le sujet ; sinon, accord avec le COD s'il est placé avant ; sinon invariable\" style=\"max-width:100%;height:auto;background:#FFFFFF\">\n  <rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <rect x=\"255\" y=\"12\" width=\"210\" height=\"34\" rx=\"8\" fill=\"#0F172A\"/>\n  <text x=\"360\" y=\"34\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#FFFFFF\">Verbe pronominal au passé composé</text>\n  <line x1=\"360\" y1=\"46\" x2=\"360\" y2=\"70\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"230\" y=\"70\" width=\"260\" height=\"46\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" >Essentiellement pronominal ?</text>\n  <text x=\"360\" y=\"107\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">(s’enfuir, se souvenir, s’évanouir)</text>\n  <line x1=\"230\" y1=\"93\" x2=\"120\" y2=\"93\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"120\" y1=\"93\" x2=\"120\" y2=\"150\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"175\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#10B981\">OUI</text>\n  <rect x=\"20\" y=\"150\" width=\"200\" height=\"56\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"120\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">Accord avec le sujet</text>\n  <text x=\"120\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Ils se sont enfuis.</text>\n  <line x1=\"360\" y1=\"116\" x2=\"360\" y2=\"150\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"382\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#E85D3F\">NON</text>\n  <rect x=\"230\" y=\"150\" width=\"260\" height=\"46\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" >« se » est-il COD et placé avant ?</text>\n  <text x=\"360\" y=\"187\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">(se = qui ? quoi ?)</text>\n  <line x1=\"360\" y1=\"196\" x2=\"360\" y2=\"240\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"490\" y1=\"173\" x2=\"600\" y2=\"173\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"600\" y1=\"173\" x2=\"600\" y2=\"240\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"545\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#10B981\">OUI</text>\n  <text x=\"382\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\"  font-weight=\"700\" fill=\"#E85D3F\">NON</text>\n  <rect x=\"500\" y=\"240\" width=\"200\" height=\"56\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"600\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">Accord avec le COD</text>\n  <text x=\"600\" y=\"282\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Elles se sont lavées.</text>\n  <rect x=\"240\" y=\"240\" width=\"240\" height=\"56\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" font-weight=\"700\">Participe invariable</text>\n  <text x=\"360\" y=\"282\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Elles se sont parlé. Elles se sont lavé les mains.</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "On repère d’abord si le verbe est essentiellement pronominal : accord avec le sujet."
+        },
+        {
+          "num": 2,
+          "label": "Sinon, on cherche si « se » est COD placé avant : accord avec lui."
+        },
+        {
+          "num": 3,
+          "label": "Sinon, le participe passé reste invariable."
+        }
+      ]
+    }
+  ]
+}

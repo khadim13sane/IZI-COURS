@@ -1,0 +1,520 @@
+{
+  "id": "4eme-fr-09-circonstances-paroles-rapportees",
+  "niveau": "4eme",
+  "serie": "Tronc Commun",
+  "matiere": "francais",
+  "numero_chapitre": 9,
+  "titre_chapitre": "Exprimer les circonstances et rapporter des paroles",
+  "duree_heures": 6,
+  "objectifs_pedagogiques": [
+    "Reconnaître les nuances circonstancielles et choisir la conjonction qui convient.",
+    "Employer le bon mode (indicatif ou subjonctif) après la conjonction de subordination.",
+    "Passer du discours direct au discours indirect en adaptant pronoms, temps et repères.",
+    "Rapporter correctement une question ou un ordre."
+  ],
+  "prerequis": [
+    "La phrase simple et la phrase complexe, la proposition subordonnée.",
+    "Les temps de l’indicatif et le présent du subjonctif.",
+    "Les signes du discours direct : deux-points, guillemets, tirets."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle conjonction exprime le but ?",
+      "options": [
+        "parce que",
+        "pour que",
+        "bien que",
+        "quand"
+      ],
+      "correctIndex": 1,
+      "explanation": "« Pour que » exprime le but et se construit avec le subjonctif."
+    },
+    {
+      "question": "Awa dit : « Je viens. » Au discours indirect avec « Awa a dit » : Awa a dit qu’elle ...",
+      "options": [
+        "vient",
+        "venait",
+        "viendra",
+        "est venue"
+      ],
+      "correctIndex": 1,
+      "explanation": "Verbe introducteur au passé : le présent devient imparfait."
+    },
+    {
+      "question": "Quelle phrase est au discours indirect ?",
+      "options": [
+        "Il dit : « Je sors. »",
+        "Il dit qu’il sort.",
+        "Sors ! dit-il.",
+        "« Il sort », dit-il."
+      ],
+      "correctIndex": 1,
+      "explanation": "Pas de guillemets, une subordonnée introduite par « que »."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Les subordonnées circonstancielles",
+      "introduction": [
+        "Quand Aïssatou explique à sa mère pourquoi elle rentre tard de l’école de Thiès, elle peut dire : « Je suis en retard parce que le car est tombé en panne », « Dès que le car est reparti, j’ai couru », « Bien que je sois fatiguée, je t’aide ». Chaque phrase contient une **proposition subordonnée circonstancielle**, qui précise une circonstance de l’action : la cause, le moment, l’opposition.",
+        "Une subordonnée circonstancielle est introduite par une **conjonction de subordination** (parce que, quand, pour que, bien que…). Elle complète le verbe de la principale, comme un complément circonstanciel, mais avec son propre verbe conjugué. On peut la déplacer ou la supprimer sans casser la phrase : « Je t’aide bien que je sois fatiguée » ou « Bien que je sois fatiguée, je t’aide »."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Temps, cause et conséquence",
+          "contenu": [
+            "La **circonstancielle de temps** situe l’action : « Quand le soleil se couche, les pêcheurs rentrent à Soumbédioune. » Les conjonctions les plus courantes sont quand, lorsque, dès que, après que, pendant que, tandis que, au moment où. Elles se construisent avec l’**indicatif**. Seules « avant que » et « jusqu’à ce que » demandent le **subjonctif** : « Attends jusqu’à ce que le bus parte. »",
+            "La **circonstancielle de cause** répond à la question « pourquoi ? » : « Il a réussi parce qu’il a beaucoup travaillé. » On emploie « parce que » pour une cause nouvelle, « puisque » pour une cause évidente que tout le monde connaît, « comme » en début de phrase. Ces conjonctions sont suivies de l’**indicatif**.",
+            "La **circonstancielle de conséquence** indique le résultat de l’action principale : « Il a plu si fort que la rue de Pikine est inondée. » Les tournures « si bien que », « de sorte que », « tellement … que », « si … que » sont suivies de l’**indicatif** quand la conséquence est réelle."
+          ],
+          "tableau": {
+            "titre": "Temps, cause, conséquence",
+            "headers": [
+              "Nuance",
+              "Conjonctions",
+              "Mode",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Temps",
+                "quand, lorsque, dès que, après que",
+                "indicatif",
+                "Dès que la cloche sonne, les élèves sortent."
+              ],
+              [
+                "Temps",
+                "avant que, jusqu’à ce que",
+                "subjonctif",
+                "Attends avant que le car ne parte."
+              ],
+              [
+                "Cause",
+                "parce que, puisque, comme",
+                "indicatif",
+                "Il est absent parce qu’il est malade."
+              ],
+              [
+                "Conséquence",
+                "si bien que, de sorte que, tellement … que",
+                "indicatif",
+                "Il a tellement couru qu’il est essoufflé."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "But, condition et concession",
+          "contenu": [
+            "La **circonstancielle de but** indique l’intention : « Je t’aide pour que tu comprennes. » Les conjonctions « pour que », « afin que » et « de peur que » sont toujours suivies du **subjonctif**, car le but n’est pas encore réalisé.",
+            "La **circonstancielle de condition** pose une hypothèse. Avec « si », on respecte une règle de concordance : « si + présent » appelle le futur (« S’il pleut demain, nous resterons à la maison ») ; « si + imparfait » appelle le conditionnel présent (« S’il pleuvait, nous resterions »). Jamais de futur ou de conditionnel juste après « si ». Avec « à condition que » ou « pourvu que », on emploie le subjonctif.",
+            "La **circonstancielle de concession** exprime une opposition inattendue : « Bien qu’il soit fatigué, il continue. » On emploie « bien que » et « quoique » avec le **subjonctif**, « même si » et « alors que » avec l’**indicatif** : « Il ne mange pas, alors qu’il a faim. »"
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas « parce que » (cause, indicatif) et « pour que » (but, subjonctif). Un truc simple : si l’on peut remplacer par « afin que », c’est le but et il faut le subjonctif. Autre piège : on écrit « Bien qu’il pleuve » (subjonctif) et non « bien qu’il pleut »."
+        },
+        {
+          "numero": "1.3",
+          "titre": "Choisir la bonne conjonction",
+          "contenu": [
+            "Pour reconnaître la nuance, on pose la question à la proposition : quand ? (temps), pourquoi ? (cause), dans quel but ? (but), avec quel résultat ? (conséquence), à quelle condition ? (condition), malgré quoi ? (concession). On choisit ensuite la conjonction et on vérifie le mode du verbe."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Compléter une phrase avec la bonne conjonction",
+              "enonce": "Complétez et conjuguez : « Fatou prend un parapluie ... (pour que / parce que) il (pleuvoir). »",
+              "etapes": [
+                "Fatou prend un parapluie parce qu’il pleut : le fait de pleuvoir explique son geste, c’est donc une cause.",
+                "La cause est suivie de l’indicatif : « il pleut ». Si on avait choisi « pour que », il aurait fallu écrire « il pleuve » avec le sens étrange d’un but."
+              ],
+              "conclusion": "« Fatou prend un parapluie parce qu’il pleut. » (cause, indicatif)"
+            }
+          ]
+        }
+      ],
+      "schema_ids": [
+        "4e-fr-09-transposition"
+      ]
+    },
+    {
+      "titre": "Du discours direct au discours indirect",
+      "introduction": [
+        "Au **discours direct**, on cite exactement les paroles : « Je partirai demain », dit Moussa. Au **discours indirect**, on les intègre dans le récit sans guillemets : Moussa dit qu’il partira le lendemain. Le narrateur rapporte alors les paroles avec ses propres repères."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Les trois changements",
+          "contenu": [
+            "Passer du direct à l’indirect entraîne trois changements : la **ponctuation** disparaît (plus de deux-points ni de guillemets) et on emploie une conjonction (que, si, de) ; les **pronoms et déterminants** changent selon la personne qui parle (« je » devient « il » ou « elle », « mon » devient « son ») ; les **temps** et les **repères** s’adaptent à la situation du narrateur.",
+            "Quand le verbe introducteur est au présent (« Moussa dit que… »), les temps ne changent pas : « Moussa dit : “Je pars.” » devient « Moussa dit qu’il part. » C’est quand le verbe introducteur est au passé (« a dit », « déclara », « annonça ») qu’on applique la **concordance des temps**."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "La concordance des temps",
+          "contenu": [
+            "Avec un verbe introducteur au passé : le présent devient **imparfait** ; le passé composé devient **plus-que-parfait** ; le futur devient **conditionnel présent** ; le futur antérieur devient **conditionnel passé** ; l’imparfait et le plus-que-parfait ne changent pas.",
+            "Les **repères de temps et de lieu** changent aussi : « aujourd’hui » devient « ce jour-là », « demain » devient « le lendemain », « hier » devient « la veille », « maintenant » devient « alors », « ici » devient « là », « la semaine prochaine » devient « la semaine suivante »."
+          ],
+          "tableau": {
+            "titre": "Concordance des temps et repères",
+            "headers": [
+              "Discours direct",
+              "Discours indirect (introducteur au passé)"
+            ],
+            "rows": [
+              [
+                "présent : « Je pars. »",
+                "imparfait : qu’il partait"
+              ],
+              [
+                "passé composé : « J’ai fini. »",
+                "plus-que-parfait : qu’il avait fini"
+              ],
+              [
+                "futur : « Je viendrai. »",
+                "conditionnel présent : qu’il viendrait"
+              ],
+              [
+                "demain, hier, aujourd’hui",
+                "le lendemain, la veille, ce jour-là"
+              ],
+              [
+                "ici, maintenant",
+                "là, alors"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.3",
+          "titre": "Rapporter une question ou un ordre",
+          "contenu": [
+            "Une **question totale** (réponse par oui ou non) devient une subordonnée en « si » : « Viens-tu à la fête ? » devient « Il demande si je viens à la fête. » Une **question partielle** garde son mot interrogatif (où, quand, pourquoi, comment) : « Où vas-tu ? » devient « Il demande où je vais. » Le « est-ce que » disparaît, et l’ordre sujet-verbe est celui d’une phrase déclarative. « Qu’est-ce que » devient « ce que », « qu’est-ce qui » devient « ce qui ».",
+            "Un **ordre** ou un conseil se transpose avec « de » et l’infinitif : « Sortez ! » devient « Il leur ordonne de sortir. » Le verbe introducteur indique la nature de la parole : ordonner, demander, conseiller, interdire, supplier."
+          ],
+          "methode": {
+            "titre": "Transposer une phrase au discours indirect",
+            "etapes": [
+              "Choisir le verbe introducteur et son temps (dire, demander, ordonner, annoncer).",
+              "Choisir le mot de liaison : « que » pour une déclaration, « si » pour une question totale, le mot interrogatif pour une question partielle, « de » pour un ordre.",
+              "Changer les pronoms et les déterminants selon la personne qui parle.",
+              "Si le verbe introducteur est au passé, appliquer la concordance des temps et changer les repères de temps et de lieu.",
+              "Supprimer les guillemets, le tiret et le point d’exclamation ou d’interrogation du discours direct."
+            ]
+          }
+        },
+        {
+          "numero": "2.4",
+          "titre": "Pourquoi rapporter des paroles ?",
+          "contenu": [
+            "Le discours indirect résume les échanges et garde la maîtrise du récit : le narrateur peut condenser une longue conversation en une phrase. On l’emploie dans les comptes rendus, les articles de presse et les rédactions. Le discours direct, plus vivant, donne la parole aux personnages : on l’emploie pour les dialogues et les moments forts.",
+            "Dans un récit, on alterne souvent les deux : « Le professeur annonça que le devoir aurait lieu le lendemain. Awa s’écria : “Déjà !” » Cette alternance rend le texte plus varié et plus naturel."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Reconnaître la nuance circonstancielle",
+      "enonce": "Donnez la nuance de chaque subordonnée soulignée. a) Comme il faisait chaud, nous sommes restés à l’ombre. b) Il faisait si chaud que nous sommes restés à l’ombre. c) Nous sommes restés à l’ombre pour que les enfants ne soient pas brûlés. d) Si tu viens, je t’attendrai.",
+      "corrige_etapes": [
+        "a) Cause : « comme » explique pourquoi on est resté à l’ombre. b) Conséquence : « si … que » indique le résultat de la forte chaleur.",
+        "c) But : « pour que » exprime l’intention et se construit avec le subjonctif (« soient »). d) Condition : « si » + présent dans la subordonnée, futur dans la principale.",
+        "Astuce : on pose la question pourquoi ? pour la cause, avec quel résultat ? pour la conséquence, dans quel but ? pour le but et à quelle condition ? pour la condition."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Choisir le mode",
+      "enonce": "Conjuguez le verbe entre parenthèses. a) Bien qu’il (pleuvoir), les pêcheurs partent. b) Je t’explique afin que tu (comprendre). c) Il est resté parce qu’il (avoir) peur. d) Attends jusqu’à ce que le car (arriver).",
+      "corrige_etapes": [
+        "a) « pleuve » : « bien que » exprime la concession et appelle le subjonctif. b) « comprennes » : « afin que » exprime le but, donc subjonctif.",
+        "c) « avait » : « parce que » exprime la cause et se construit avec l’indicatif ; l’imparfait convient car l’action est passée. d) « arrive » : « jusqu’à ce que » demande le subjonctif présent.",
+        "On retient : but, concession, « avant que » et « jusqu’à ce que » appellent le subjonctif ; cause, conséquence réelle et temps appellent l’indicatif."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Passer au discours indirect",
+      "enonce": "Transposez au discours indirect avec un verbe introducteur au passé. a) Moussa déclara à son ami : « J’ai terminé mon devoir hier. » b) Awa annonça : « Je partirai demain. » c) Le directeur dit : « Nous sommes ici depuis ce matin. »",
+      "corrige_etapes": [
+        "a) « Moussa déclara à son ami qu’il avait terminé son devoir la veille. » Le passé composé devient plus-que-parfait, « hier » devient « la veille », « mon » devient « son ».",
+        "b) « Awa annonça qu’elle partirait le lendemain. » Le futur devient conditionnel présent et « demain » devient « le lendemain ».",
+        "c) « Le directeur dit qu’ils étaient là depuis le matin. » Le présent devient imparfait, « nous » devient « ils », « ici » devient « là »."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Rapporter des questions et des ordres",
+      "enonce": "Transposez avec « Le professeur demanda… » ou « Le professeur ordonna… ». a) « Avez-vous fait vos devoirs ? » b) « Où habites-tu ? » c) « Sortez immédiatement ! » d) « Qu’est-ce que tu cherches ? »",
+      "corrige_etapes": [
+        "a) Question totale : « Le professeur demanda si nous avions fait nos devoirs. » Le passé composé devient plus-que-parfait.",
+        "b) Question partielle : « Le professeur demanda où j’habitais. » Le mot interrogatif « où » est conservé et le verbe passe à l’imparfait.",
+        "c) Ordre : « Le professeur ordonna de sortir immédiatement. » d) « Le professeur demanda ce que je cherchais. » « Qu’est-ce que » devient « ce que »."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Relier avec une conjonction",
+      "enonce": "Reliez chaque couple de phrases avec la conjonction demandée et conjuguez correctement. a) Il a raté le car. Il était en retard. (conséquence : si bien que) b) Elle étudie. Elle veut réussir son BFEM. (but : pour que / afin de) c) Il est malade. Il vient à l’école. (concession : bien que)",
+      "corrige_etapes": [
+        "a) « Il était en retard, si bien qu’il a raté le car. » Conséquence réelle, donc indicatif.",
+        "b) « Elle étudie afin de réussir son BFEM. » Quand le sujet est le même, on emploie « afin de » + infinitif ; avec deux sujets différents : « afin que ses parents soient fiers » (subjonctif).",
+        "c) « Bien qu’il soit malade, il vient à l’école. » La concession est suivie du subjonctif présent « soit »."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Transposer un court dialogue",
+      "enonce": "Sujet : à Kaolack, Fatou rencontre son amie Aïssatou au marché. Fatou dit : « J’ai acheté du tissu hier et je coudrai ma robe demain. Pourquoi ne viens-tu pas m’aider ? Apporte tes ciseaux ! » Aïssatou répond : « Je viens si ma mère me laisse sortir. » Réécrivez ce passage au discours indirect, en commençant par « Fatou raconta à Aïssatou… » et en employant au moins une subordonnée circonstancielle.",
+      "corrige_etapes": [
+        "Proposition : « Fatou raconta à Aïssatou qu’elle avait acheté du tissu la veille et qu’elle coudrait sa robe le lendemain. Elle lui demanda pourquoi elle ne venait pas l’aider et lui ordonna d’apporter ses ciseaux. Aïssatou répondit qu’elle viendrait si sa mère la laissait sortir. »",
+        "Contrôle : passé composé en plus-que-parfait, futur en conditionnel, hier en « la veille », demain en « le lendemain », « tu » en « elle », « m’ » en « l’ », impératif en « de » + infinitif, question partielle avec « pourquoi » conservé.",
+        "La subordonnée circonstancielle est « si sa mère la laissait sortir » : condition, avec « si + imparfait » et conditionnel dans la principale."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel mode emploie-t-on toujours après « pour que » et « bien que » ?",
+      "options": [
+        "L’indicatif",
+        "Le subjonctif",
+        "L’impératif",
+        "Le conditionnel"
+      ],
+      "correctIndex": 1,
+      "explanation": "But et concession exigent le subjonctif."
+    },
+    {
+      "question": "Awa a dit : « Je partirai demain. » Au discours indirect :",
+      "options": [
+        "Awa a dit qu’elle partirait le lendemain.",
+        "Awa a dit qu’elle partira demain.",
+        "Awa a dit si elle part.",
+        "Awa a dit de partir."
+      ],
+      "correctIndex": 0,
+      "explanation": "Introducteur au passé : futur en conditionnel, demain en le lendemain."
+    },
+    {
+      "question": "« Le professeur demande : “Est-ce que vous avez compris ?” » devient :",
+      "options": [
+        "Le professeur demande est-ce que nous avons compris.",
+        "Le professeur demande si nous avons compris.",
+        "Le professeur demande que nous avons compris.",
+        "Le professeur demande pourquoi."
+      ],
+      "correctIndex": 1,
+      "explanation": "Une question totale est introduite par « si »."
+    },
+    {
+      "question": "Quelle nuance exprime « tellement … que » ?",
+      "options": [
+        "La cause",
+        "La conséquence",
+        "Le but",
+        "La condition"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’intensité est suivie de sa conséquence."
+    },
+    {
+      "question": "Dans « S’il pleuvait, nous resterions », la condition est :",
+      "options": [
+        "si + imparfait, conditionnel présent",
+        "si + futur, futur",
+        "si + conditionnel, imparfait",
+        "si + passé simple, futur"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hypothèse irréelle : imparfait puis conditionnel."
+    },
+    {
+      "question": "« Hier » devient au discours indirect passé :",
+      "options": [
+        "la veille",
+        "le lendemain",
+        "ce jour-là",
+        "aujourd’hui"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hier devient la veille."
+    },
+    {
+      "question": "Dans « Il reste jusqu’à ce que le car (arriver) », on écrit :",
+      "options": [
+        "arrive",
+        "arrivera",
+        "arrivait",
+        "arriverait"
+      ],
+      "correctIndex": 0,
+      "explanation": "« Jusqu’à ce que » est suivi du subjonctif."
+    },
+    {
+      "question": "Quelle conjonction exprime la cause ?",
+      "options": [
+        "parce que",
+        "afin que",
+        "bien que",
+        "avant que"
+      ],
+      "correctIndex": 0,
+      "explanation": "« Parce que » répond à la question pourquoi ?"
+    },
+    {
+      "question": "Un ordre au discours indirect se construit avec :",
+      "options": [
+        "de + infinitif",
+        "si + indicatif",
+        "que + indicatif",
+        "est-ce que"
+      ],
+      "correctIndex": 0,
+      "explanation": "« Il ordonne de sortir. »"
+    },
+    {
+      "question": "« Où vas-tu ? » devient :",
+      "options": [
+        "Il demande où je vais.",
+        "Il demande si je vais.",
+        "Il demande où est-ce que je vais.",
+        "Il demande que je vais."
+      ],
+      "correctIndex": 0,
+      "explanation": "On garde le mot interrogatif et on supprime l’inversion."
+    },
+    {
+      "question": "« Bien qu’il (être) fatigué, il travaille. » On écrit :",
+      "options": [
+        "est",
+        "soit",
+        "sera",
+        "serait"
+      ],
+      "correctIndex": 1,
+      "explanation": "« Bien que » est suivi du subjonctif présent."
+    }
+  ],
+  "fiche_memo": [
+    "Circonstancielles : temps (quand), cause (parce que), conséquence (si bien que), but (pour que), condition (si), concession (bien que).",
+    "Subjonctif après pour que, afin que, bien que, quoique, avant que, jusqu’à ce que ; indicatif après parce que, quand, si bien que.",
+    "Après « si » de condition : jamais de futur ni de conditionnel ; si + présent → futur, si + imparfait → conditionnel.",
+    "Discours indirect au passé : présent → imparfait, passé composé → plus-que-parfait, futur → conditionnel présent.",
+    "Repères : demain → le lendemain, hier → la veille, ici → là, maintenant → alors.",
+    "Question totale : si ; question partielle : mot interrogatif conservé ; ordre : de + infinitif."
+  ],
+  "lexique": [
+    {
+      "terme": "Subordonnée circonstancielle",
+      "definition": "Proposition introduite par une conjonction, qui précise une circonstance de l’action : temps, cause, but…"
+    },
+    {
+      "terme": "Conjonction de subordination",
+      "definition": "Mot qui introduit une subordonnée : quand, parce que, pour que, bien que, si."
+    },
+    {
+      "terme": "Concession",
+      "definition": "Rapport logique où une cause n’a pas l’effet attendu : « Bien qu’il soit fatigué, il travaille »."
+    },
+    {
+      "terme": "Discours direct",
+      "definition": "Paroles citées exactement, avec deux-points, guillemets ou tirets."
+    },
+    {
+      "terme": "Discours indirect",
+      "definition": "Paroles rapportées dans une subordonnée, sans guillemets, avec adaptation des pronoms et des temps."
+    },
+    {
+      "terme": "Concordance des temps",
+      "definition": "Adaptation du temps du verbe subordonné au temps du verbe principal."
+    },
+    {
+      "terme": "Verbe introducteur",
+      "definition": "Verbe qui présente les paroles rapportées : dire, demander, ordonner, annoncer."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Propriété",
+      "front": "Quel mode suit « pour que » et « bien que » ?",
+      "back": "Le subjonctif."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment reconnaître une cause ?",
+      "back": "On pose la question « pourquoi ? » : la subordonnée est introduite par parce que, puisque ou comme, avec l’indicatif."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Que devient le présent au discours indirect passé ?",
+      "back": "L’imparfait ; le passé composé devient plus-que-parfait et le futur devient conditionnel."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Comment change « demain » au discours indirect passé ?",
+      "back": "En « le lendemain » ; hier devient la veille."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment rapporter une question totale ?",
+      "back": "Avec « si » : « Il demande si je viens. »"
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment rapporter un ordre ?",
+      "back": "Avec « de » et l’infinitif : « Il ordonne de sortir. »"
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : Étude de la langue",
+  "resume_court": "Les subordonnées circonstancielles (temps, cause, conséquence, but, condition, concession) avec le choix du mode après la conjonction, puis le passage du discours direct au discours indirect : verbe introducteur, changement des pronoms, concordance des temps, changement des repères de temps et de lieu, transposition des questions et des ordres.",
+  "schemas": [
+    {
+      "id": "4e-fr-09-transposition",
+      "titre": "Concordance des temps et repères au discours indirect",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Du discours direct au discours indirect avec un verbe introducteur au passé : présent devient imparfait, passé composé devient plus-que-parfait, futur devient conditionnel, demain devient le lendemain, hier devient la veille, ici devient là\" style=\"max-width:100%;height:auto;background:#FFFFFF\">\n  <rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#0F172A\">Transposer au discours indirect : verbe introducteur au passé</text>\n  <text x=\"120\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#3B82F6\">Discours direct</text>\n  <text x=\"370\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#10B981\">Discours indirect</text>\n  <rect x=\"30\" y=\"78\" width=\"180\" height=\"26\" rx=\"6\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"120\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">Je pars</text>\n  <line x1=\"214\" y1=\"91\" x2=\"262\" y2=\"91\" stroke=\"#E85D3F\" stroke-width=\"2.5\"/>\n  <polygon points=\"262,85 274,91 262,97\" fill=\"#E85D3F\"/>\n  <rect x=\"280\" y=\"78\" width=\"180\" height=\"26\" rx=\"6\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"370\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">il partait</text>\n  <text x=\"472\" y=\"96\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">présent → imparfait</text>\n  <rect x=\"30\" y=\"112\" width=\"180\" height=\"26\" rx=\"6\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"120\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">J’ai fini</text>\n  <line x1=\"214\" y1=\"125\" x2=\"262\" y2=\"125\" stroke=\"#E85D3F\" stroke-width=\"2.5\"/>\n  <polygon points=\"262,119 274,125 262,131\" fill=\"#E85D3F\"/>\n  <rect x=\"280\" y=\"112\" width=\"180\" height=\"26\" rx=\"6\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"370\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">il avait fini</text>\n  <text x=\"472\" y=\"130\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">passé composé → plus-que-parfait</text>\n  <rect x=\"30\" y=\"146\" width=\"180\" height=\"26\" rx=\"6\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"120\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">Je viendrai</text>\n  <line x1=\"214\" y1=\"159\" x2=\"262\" y2=\"159\" stroke=\"#E85D3F\" stroke-width=\"2.5\"/>\n  <polygon points=\"262,153 274,159 262,165\" fill=\"#E85D3F\"/>\n  <rect x=\"280\" y=\"146\" width=\"180\" height=\"26\" rx=\"6\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"370\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">il viendrait</text>\n  <text x=\"472\" y=\"164\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">futur → conditionnel</text>\n  <rect x=\"30\" y=\"180\" width=\"180\" height=\"26\" rx=\"6\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"120\" y=\"198\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">demain</text>\n  <line x1=\"214\" y1=\"193\" x2=\"262\" y2=\"193\" stroke=\"#E85D3F\" stroke-width=\"2.5\"/>\n  <polygon points=\"262,187 274,193 262,199\" fill=\"#E85D3F\"/>\n  <rect x=\"280\" y=\"180\" width=\"180\" height=\"26\" rx=\"6\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"370\" y=\"198\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">le lendemain</text>\n  <text x=\"472\" y=\"198\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">repère de temps</text>\n  <rect x=\"30\" y=\"214\" width=\"180\" height=\"26\" rx=\"6\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"120\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">hier</text>\n  <line x1=\"214\" y1=\"227\" x2=\"262\" y2=\"227\" stroke=\"#E85D3F\" stroke-width=\"2.5\"/>\n  <polygon points=\"262,221 274,227 262,233\" fill=\"#E85D3F\"/>\n  <rect x=\"280\" y=\"214\" width=\"180\" height=\"26\" rx=\"6\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"370\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">la veille</text>\n  <text x=\"472\" y=\"232\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">repère de temps</text>\n  <rect x=\"30\" y=\"248\" width=\"180\" height=\"26\" rx=\"6\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"120\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">ici</text>\n  <line x1=\"214\" y1=\"261\" x2=\"262\" y2=\"261\" stroke=\"#E85D3F\" stroke-width=\"2.5\"/>\n  <polygon points=\"262,255 274,261 262,267\" fill=\"#E85D3F\"/>\n  <rect x=\"280\" y=\"248\" width=\"180\" height=\"26\" rx=\"6\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"370\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" fill=\"#0F172A\">là</text>\n  <text x=\"472\" y=\"266\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\">repère de lieu</text>\n  \n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Les paroles du discours direct sont transposées quand le verbe introducteur est au passé."
+        },
+        {
+          "num": 2,
+          "label": "Les temps changent : présent en imparfait, passé composé en plus-que-parfait, futur en conditionnel."
+        },
+        {
+          "num": 3,
+          "label": "Les repères changent aussi : demain devient le lendemain, hier devient la veille, ici devient là."
+        }
+      ]
+    }
+  ]
+}
