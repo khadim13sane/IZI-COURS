@@ -673,6 +673,12 @@ export const LESSONS_6EME_MATHS_GEOM_FIN = [
         title: 'Exercice 3 (Niveau 3 — Figure composée)',
         statement: 'Une cour a la forme d’un rectangle de 20 m sur 12 m prolongé d’un triangle de base 12 m et de hauteur 5 m.\nCalcule l’aire totale de la cour.',
         solution: 'Aire du rectangle : 20 × 12 = 240 m².\nAire du triangle : (12 × 5) ÷ 2 = 30 m².\nAire totale : 240 + 30 = 270 m².'
+      },
+      {
+        id: 'ex-6m17-4',
+        title: 'Exercice 4 (Niveau 3 — Un champ dans les Niayes)',
+        statement: 'Un maraîcher des Niayes cultive un champ rectangulaire de 150 m de long et 80 m de large. Il y réserve un carré de 30 m de côté pour sa pépinière (valeurs choisies pour l’exercice).\na) Calcule l’aire du champ en m², puis en hectares.\nb) Calcule l’aire de la pépinière, puis l’aire qui reste pour les légumes.\nc) Il loue ce champ 100 000 FCFA par hectare et par an. Quel loyer annuel paie-t-il ?',
+        solution: 'a) Aire du champ : 150 × 80 = 12 000 m². Comme 1 ha = 10 000 m², 12 000 ÷ 10 000 = 1,2 ha.\nb) Aire de la pépinière : 30 × 30 = 900 m². Aire pour les légumes : 12 000 − 900 = 11 100 m².\nc) Loyer : 1,2 × 100 000 = 120 000 FCFA par an.'
       }
     ],
     memo: [
