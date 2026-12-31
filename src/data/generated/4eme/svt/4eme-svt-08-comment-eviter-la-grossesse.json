@@ -151,7 +151,7 @@
     },
     {
       "numero": 6,
-      "type": "Application",
+      "type": "Approfondissement",
       "titre": "Choisir une méthode : planification familiale et prévention",
       "enonce": "Lors d'un forum de santé à l'école, une sage-femme du centre de santé de Pikine présente plusieurs moyens d'éviter une grossesse : l'abstinence, le préservatif, la pilule, l'implant, le calendrier des cycles. Elle précise que les grossesses précoces mettent en danger la santé des jeunes filles et interrompent souvent leur scolarité.\n1) Pourquoi une grossesse est-elle risquée pour une adolescente ?\n2) Classe les moyens cités en méthodes naturelles et méthodes artificielles.\n3) Quelle méthode protège aussi contre les infections sexuellement transmissibles (IST) et le VIH ?\n4) Quel conseil donnerais-tu à une camarade qui se pose des questions ?",
       "corrige_etapes": [

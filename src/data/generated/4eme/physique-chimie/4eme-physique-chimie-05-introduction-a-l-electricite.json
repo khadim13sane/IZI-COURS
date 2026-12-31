@@ -162,7 +162,7 @@
     },
     {
       "numero": 6,
-      "type": "Application",
+      "type": "Approfondissement",
       "titre": "La lampe solaire d’un village près de Tambacounda",
       "enonce": "Dans un village près de Tambacounda, une batterie alimente deux lampes $L_1$ et $L_2$. 1) Les lampes sont montées en dérivation : le courant débité par la batterie est $I = 0{,}50$ A et la lampe $L_1$ est traversée par $I_1 = 0{,}30$ A. Calculez l’intensité $I_2$ dans $L_2$ puis exprimez $I_1$ en mA. 2) On les remonte ensuite en série. La tension aux bornes de la batterie est $U = 6{,}0$ V et la tension aux bornes de $L_1$ est $U_1 = 2{,}5$ V. Calculez la tension $U_2$ aux bornes de $L_2$. (Toutes les valeurs sont choisies pour l’exercice.) 3) Dans le montage en série, si $L_1$ grille, que devient $L_2$ ? Et en dérivation ?",
       "corrige_etapes": [

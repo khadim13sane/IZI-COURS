@@ -158,7 +158,7 @@
     },
     {
       "numero": 6,
-      "type": "Application",
+      "type": "Approfondissement",
       "titre": "La tension d’Aminata à Pikine",
       "enonce": "Aminata, 52 ans, vend des beignets au marché de Pikine. À la case de santé du quartier, l’infirmier mesure sa pression artérielle : 17/10 (en cmHg). Il lui explique qu’une pression normale d’un adulte au repos est inférieure à 14/9, et que l’hypertension est reconnue à partir de 14/9 de façon répétée. Aminata mange très salé, bouge peu pendant la journée et dort mal. 1) Que représentent les deux nombres 17 et 10 ? 2) Convertissez cette mesure en mmHg (1 cmHg = 10 mmHg). 3) De combien de cmHg la pression maximale d’Aminata dépasse-t-elle 14 ? 4) Citez trois facteurs de risque visibles chez Aminata et un conseil pour chacun.",
       "corrige_etapes": [

@@ -163,7 +163,7 @@
     },
     {
       "numero": 5,
-      "type": "Application",
+      "type": "Approfondissement",
       "titre": "Le kit solaire d'un village du Sine-Saloum",
       "enonce": "Dans un village du Sine-Saloum sans électricité, une famille installe un kit solaire : un panneau, une batterie et une lampe. Le soir, les enfants font leurs devoirs à la lumière de la lampe. La Lune brille dans le ciel.\n1) Distingue source primaire et source secondaire de lumière. Classe : le Soleil, la lampe du kit, la Lune, la flamme d'une bougie, une page de cahier.\n2) Le panneau solaire est-il une source ou un récepteur de lumière ? Que reçoit-il et que produit-il ?\n3) Cite deux récepteurs de lumière naturels ou artificiels.\n4) Compare l'éclairage du kit solaire avec celui d'une lampe à pétrole.",
       "corrige_etapes": [

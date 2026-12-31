@@ -161,7 +161,7 @@
     },
     {
       "numero": 5,
-      "type": "Application",
+      "type": "Approfondissement",
       "titre": "Combien de moles dans le sel du lac Rose et dans un morceau de sucre ?",
       "enonce": "Données : $M(\\text{Na}) = 23\\text{ g/mol}$, $M(\\text{Cl}) = 35{,}5\\text{ g/mol}$, $M(\\text{C}) = 12\\text{ g/mol}$, $M(\\text{H}) = 1\\text{ g/mol}$, $M(\\text{O}) = 16\\text{ g/mol}$. Volume molaire des gaz dans les conditions de l'exercice : $V_m = 24\\text{ L/mol}$.\nUne saunière du lac Rose récolte un échantillon de $117\\text{ g}$ de sel ($\\text{NaCl}$). Un morceau de sucre ($\\text{C}_{12}\\text{H}_{22}\\text{O}_{11}$) a une masse de $5\\text{ g}$.\n1) Calcule la masse molaire du chlorure de sodium, puis la quantité de matière dans $117\\text{ g}$ de sel.\n2) Calcule la masse molaire du saccharose, puis la quantité de matière contenue dans le morceau de sucre (arrondis à $10^{-3}$).\n3) Quel volume occupent $0{,}5\\text{ mol}$ de dioxyde de carbone ?",
       "corrige_etapes": [

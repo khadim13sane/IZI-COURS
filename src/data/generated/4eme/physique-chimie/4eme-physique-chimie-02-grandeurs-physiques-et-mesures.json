@@ -144,7 +144,7 @@
     },
     {
       "numero": 6,
-      "type": "Application",
+      "type": "Approfondissement",
       "titre": "Clôturer un terrain à Thiès",
       "enonce": "Un commerçant de Thiès achète un terrain rectangulaire de longueur $L = 25{,}0$ m et de largeur $l = 12{,}5$ m (valeurs choisies pour l’exercice). Il veut l’entourer d’un grillage vendu 1 500 FCFA le mètre. 1) Calculez l’aire du terrain. 2) Calculez la longueur de grillage nécessaire et son prix. 3) Combien de chiffres significatifs la valeur $25{,}0$ m comporte-t-elle ? 4) Pour arroser ses plants, il remplit un bidon de 20 L. Exprimez ce volume en dm$^3$ puis en m$^3$.",
       "corrige_etapes": [

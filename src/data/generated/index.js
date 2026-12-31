@@ -94036,7 +94036,7 @@ export const GENERATED_CHAPTERS_RAW = [
       },
       {
         "numero": 5,
-        "type": "Application",
+        "type": "Approfondissement",
         "titre": "Lire les pictogrammes d'un bidon d'eau de Javel",
         "enonce": "Au laboratoire du collège, le professeur montre un bidon d'eau de Javel. L'étiquette porte deux pictogrammes : un symbole « corrosif » et un symbole « nocif pour l'environnement ». Il rappelle que l'eau de Javel ne doit jamais être mélangée à un autre produit d'entretien.\n1) Que signifie le pictogramme « corrosif » ? Quelle précaution prendre ?\n2) Pourquoi parle-t-on de risque pour l'environnement ?\n3) Cite trois règles de sécurité à respecter au laboratoire.\n4) Cite trois objets de verrerie utilisés pour mesurer ou manipuler des liquides.",
         "corrige_etapes": [
@@ -94293,7 +94293,7 @@ export const GENERATED_CHAPTERS_RAW = [
       },
       {
         "numero": 6,
-        "type": "Application",
+        "type": "Approfondissement",
         "titre": "Clôturer un terrain à Thiès",
         "enonce": "Un commerçant de Thiès achète un terrain rectangulaire de longueur $L = 25{,}0$ m et de largeur $l = 12{,}5$ m (valeurs choisies pour l’exercice). Il veut l’entourer d’un grillage vendu 1 500 FCFA le mètre. 1) Calculez l’aire du terrain. 2) Calculez la longueur de grillage nécessaire et son prix. 3) Combien de chiffres significatifs la valeur $25{,}0$ m comporte-t-elle ? 4) Pour arroser ses plants, il remplit un bidon de 20 L. Exprimez ce volume en dm$^3$ puis en m$^3$.",
         "corrige_etapes": [
@@ -95084,7 +95084,7 @@ export const GENERATED_CHAPTERS_RAW = [
       },
       {
         "numero": 6,
-        "type": "Application",
+        "type": "Approfondissement",
         "titre": "La lampe solaire d’un village près de Tambacounda",
         "enonce": "Dans un village près de Tambacounda, une batterie alimente deux lampes $L_1$ et $L_2$. 1) Les lampes sont montées en dérivation : le courant débité par la batterie est $I = 0{,}50$ A et la lampe $L_1$ est traversée par $I_1 = 0{,}30$ A. Calculez l’intensité $I_2$ dans $L_2$ puis exprimez $I_1$ en mA. 2) On les remonte ensuite en série. La tension aux bornes de la batterie est $U = 6{,}0$ V et la tension aux bornes de $L_1$ est $U_1 = 2{,}5$ V. Calculez la tension $U_2$ aux bornes de $L_2$. (Toutes les valeurs sont choisies pour l’exercice.) 3) Dans le montage en série, si $L_1$ grille, que devient $L_2$ ? Et en dérivation ?",
         "corrige_etapes": [
@@ -95369,7 +95369,7 @@ export const GENERATED_CHAPTERS_RAW = [
       },
       {
         "numero": 5,
-        "type": "Application",
+        "type": "Approfondissement",
         "titre": "Le kit solaire d'un village du Sine-Saloum",
         "enonce": "Dans un village du Sine-Saloum sans électricité, une famille installe un kit solaire : un panneau, une batterie et une lampe. Le soir, les enfants font leurs devoirs à la lumière de la lampe. La Lune brille dans le ciel.\n1) Distingue source primaire et source secondaire de lumière. Classe : le Soleil, la lampe du kit, la Lune, la flamme d'une bougie, une page de cahier.\n2) Le panneau solaire est-il une source ou un récepteur de lumière ? Que reçoit-il et que produit-il ?\n3) Cite deux récepteurs de lumière naturels ou artificiels.\n4) Compare l'éclairage du kit solaire avec celui d'une lampe à pétrole.",
         "corrige_etapes": [
@@ -96184,7 +96184,7 @@ export const GENERATED_CHAPTERS_RAW = [
       },
       {
         "numero": 5,
-        "type": "Application",
+        "type": "Approfondissement",
         "titre": "Les salines du lac Rose : séparer le sel de l'eau",
         "enonce": "Au lac Retba (le « lac Rose »), près de Dakar, l'eau est très salée. Les récoltants du sel puisent le sel au fond du lac, tandis que l'eau reste dans le lac. Dans un laboratoire, un élève prépare un mélange d'eau salée et de sable.\n1) L'eau du lac est-elle un corps pur ou un mélange ? Justifie.\n2) Le mélange eau salée et sable est-il homogène ou hétérogène ?\n3) Comment séparer, dans l'ordre, le sable, puis le sel, de ce mélange ? Nomme chaque technique.\n4) Quelle technique permet d'obtenir de l'eau pure à partir d'eau salée ?",
         "corrige_etapes": [
@@ -96455,7 +96455,7 @@ export const GENERATED_CHAPTERS_RAW = [
       },
       {
         "numero": 5,
-        "type": "Application",
+        "type": "Approfondissement",
         "titre": "Le sucre de Richard-Toll : atomes et molécules",
         "enonce": "Le sucre de table, produit notamment à Richard-Toll à partir de la canne à sucre, est du saccharose, de formule $\\text{C}_{12}\\text{H}_{22}\\text{O}_{11}$. Le sel de cuisine est du chlorure de sodium, $\\text{NaCl}$. L'eau a pour formule $\\text{H}_2\\text{O}$.\n1) Cite les éléments chimiques qui composent le saccharose et indique le nombre d'atomes de chaque élément dans une molécule.\n2) Combien d'atomes contient une molécule de saccharose en tout ? une molécule d'eau ?\n3) Rappelle la structure d'un atome. Où se trouvent les électrons ?\n4) Quelle différence fais-tu entre un atome, une molécule et un corps pur ?",
         "corrige_etapes": [
@@ -96754,7 +96754,7 @@ export const GENERATED_CHAPTERS_RAW = [
       },
       {
         "numero": 5,
-        "type": "Application",
+        "type": "Approfondissement",
         "titre": "Combien de moles dans le sel du lac Rose et dans un morceau de sucre ?",
         "enonce": "Données : $M(\\text{Na}) = 23\\text{ g/mol}$, $M(\\text{Cl}) = 35{,}5\\text{ g/mol}$, $M(\\text{C}) = 12\\text{ g/mol}$, $M(\\text{H}) = 1\\text{ g/mol}$, $M(\\text{O}) = 16\\text{ g/mol}$. Volume molaire des gaz dans les conditions de l'exercice : $V_m = 24\\text{ L/mol}$.\nUne saunière du lac Rose récolte un échantillon de $117\\text{ g}$ de sel ($\\text{NaCl}$). Un morceau de sucre ($\\text{C}_{12}\\text{H}_{22}\\text{O}_{11}$) a une masse de $5\\text{ g}$.\n1) Calcule la masse molaire du chlorure de sodium, puis la quantité de matière dans $117\\text{ g}$ de sel.\n2) Calcule la masse molaire du saccharose, puis la quantité de matière contenue dans le morceau de sucre (arrondis à $10^{-3}$).\n3) Quel volume occupent $0{,}5\\text{ mol}$ de dioxyde de carbone ?",
         "corrige_etapes": [
@@ -97564,7 +97564,7 @@ export const GENERATED_CHAPTERS_RAW = [
       },
       {
         "numero": 6,
-        "type": "Application",
+        "type": "Approfondissement",
         "titre": "Pourquoi le couscous de mil devient sucré en bouche",
         "enonce": "À Dakar, Mamadou mâche longtemps une bouchée de couscous de mil. Au bout d’une minute, il trouve que le goût devient légèrement sucré. Au laboratoire, son professeur mélange de l’empois d’amidon (préparé avec du mil) et de la salive, place le tube à 37 °C, puis teste le contenu avec de l’eau iodée à intervalles réguliers : au début, la couleur est bleu-noir ; après 15 minutes, elle n’apparaît plus. 1) Quel aliment contient surtout de l’amidon dans ce repas ? 2) Que signifie la disparition de la couleur bleu-noir avec l’eau iodée ? 3) Quelle substance de la salive agit et quel est le produit formé qui explique le goût sucré ? 4) Pourquoi le tube est-il placé à 37 °C ?",
         "corrige_etapes": [
@@ -98337,7 +98337,7 @@ export const GENERATED_CHAPTERS_RAW = [
       },
       {
         "numero": 6,
-        "type": "Application",
+        "type": "Approfondissement",
         "titre": "La tension d’Aminata à Pikine",
         "enonce": "Aminata, 52 ans, vend des beignets au marché de Pikine. À la case de santé du quartier, l’infirmier mesure sa pression artérielle : 17/10 (en cmHg). Il lui explique qu’une pression normale d’un adulte au repos est inférieure à 14/9, et que l’hypertension est reconnue à partir de 14/9 de façon répétée. Aminata mange très salé, bouge peu pendant la journée et dort mal. 1) Que représentent les deux nombres 17 et 10 ? 2) Convertissez cette mesure en mmHg (1 cmHg = 10 mmHg). 3) De combien de cmHg la pression maximale d’Aminata dépasse-t-elle 14 ? 4) Citez trois facteurs de risque visibles chez Aminata et un conseil pour chacun.",
         "corrige_etapes": [
@@ -98832,7 +98832,7 @@ export const GENERATED_CHAPTERS_RAW = [
       },
       {
         "numero": 5,
-        "type": "Application",
+        "type": "Approfondissement",
         "titre": "Suivre une grossesse au poste de santé : la date prévue de l'accouchement",
         "enonce": "Mariama, qui habite à Kaffrine, apprend qu'elle est enceinte. Ses dernières règles ont débuté le $10$ mars. Au poste de santé, la sage-femme lui explique que la grossesse dure environ $280$ jours (soit $40$ semaines) à partir du premier jour des dernières règles et qu'elle devra faire plusieurs consultations prénatales.\n1) Définis la fécondation. Où a-t-elle lieu ?\n2) Estime la date prévue de l'accouchement de Mariama. (Aide : $280$ jours après le $10$ mars, c'est mi-décembre.)\n3) Pourquoi les consultations prénatales sont-elles importantes ?\n4) Quels aliments et quelles précautions la femme enceinte doit-elle privilégier ?",
         "corrige_etapes": [
@@ -99091,7 +99091,7 @@ export const GENERATED_CHAPTERS_RAW = [
       },
       {
         "numero": 6,
-        "type": "Application",
+        "type": "Approfondissement",
         "titre": "Choisir une méthode : planification familiale et prévention",
         "enonce": "Lors d'un forum de santé à l'école, une sage-femme du centre de santé de Pikine présente plusieurs moyens d'éviter une grossesse : l'abstinence, le préservatif, la pilule, l'implant, le calendrier des cycles. Elle précise que les grossesses précoces mettent en danger la santé des jeunes filles et interrompent souvent leur scolarité.\n1) Pourquoi une grossesse est-elle risquée pour une adolescente ?\n2) Classe les moyens cités en méthodes naturelles et méthodes artificielles.\n3) Quelle méthode protège aussi contre les infections sexuellement transmissibles (IST) et le VIH ?\n4) Quel conseil donnerais-tu à une camarade qui se pose des questions ?",
         "corrige_etapes": [
@@ -99371,7 +99371,7 @@ export const GENERATED_CHAPTERS_RAW = [
       },
       {
         "numero": 6,
-        "type": "Application",
+        "type": "Approfondissement",
         "titre": "Les chromosomes du mouton Ladoum",
         "enonce": "Le mouton Ladoum, très apprécié au Sénégal, possède 54 chromosomes dans ses cellules ordinaires, contre 46 chez l’être humain (valeurs à retenir pour l’exercice). 1) Combien de paires de chromosomes ont l’être humain et le mouton ? 2) Combien de chromosomes contient une cellule reproductrice (spermatozoïde ou ovule) dans chaque espèce ? 3) Combien de chromosomes aura le jeune issu de la fécondation chez le mouton ? 4) Si on clonait un bélier en utilisant le noyau d’une de ses cellules ordinaires, combien de chromosomes aurait l’agneau cloné ? Que peut-on dire de son patrimoine héréditaire ?",
         "corrige_etapes": [
@@ -99847,7 +99847,7 @@ export const GENERATED_CHAPTERS_RAW = [
       },
       {
         "numero": 5,
-        "type": "Application",
+        "type": "Approfondissement",
         "titre": "Les Mamelles de Dakar et le volcan Fogo",
         "enonce": "À Dakar, les collines des Mamelles, près du phare, sont les restes d'anciens volcans éteints, formés il y a plusieurs millions d'années. À plusieurs centaines de kilomètres de Dakar, dans l'archipel du Cap-Vert, le volcan Fogo est entré en éruption en novembre 2014 : des coulées de lave ont détruit des villages.\n1) Cite les produits émis lors d'une éruption volcanique.\n2) Quelle différence fais-tu entre un volcan éteint et un volcan actif ?\n3) Quels dangers présente une éruption pour les habitants ? Cite aussi un avantage de la présence d'un volcan.\n4) Explique pourquoi on peut étudier les Mamelles sans danger.",
         "corrige_etapes": [
@@ -100278,7 +100278,7 @@ export const GENERATED_CHAPTERS_RAW = [
       },
       {
         "numero": 5,
-        "type": "Application",
+        "type": "Approfondissement",
         "titre": "Localiser un séisme grâce aux ondes P et S",
         "enonce": "Une station sismique enregistre un séisme. Les ondes P (rapides) se propagent à $8\\text{ km/s}$ et les ondes S (plus lentes) à $4\\text{ km/s}$ (valeurs simplifiées pour l'exercice). L'onde S arrive $40\\text{ s}$ après l'onde P. La région de Dakar a une activité sismique faible, mais des séismes lointains sont enregistrés par les stations.\n1) Quelle onde arrive la première à la station ? Pourquoi ?\n2) Soit $d$ la distance entre l'épicentre et la station. Écris le temps mis par chaque onde, puis calcule $d$.\n3) Cite les trois couches principales du globe terrestre.\n4) Pourquoi dit-on que l'étude des séismes permet de connaître l'intérieur de la Terre ?",
         "corrige_etapes": [

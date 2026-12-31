@@ -144,7 +144,7 @@
     },
     {
       "numero": 6,
-      "type": "Application",
+      "type": "Approfondissement",
       "titre": "Les chromosomes du mouton Ladoum",
       "enonce": "Le mouton Ladoum, très apprécié au Sénégal, possède 54 chromosomes dans ses cellules ordinaires, contre 46 chez l’être humain (valeurs à retenir pour l’exercice). 1) Combien de paires de chromosomes ont l’être humain et le mouton ? 2) Combien de chromosomes contient une cellule reproductrice (spermatozoïde ou ovule) dans chaque espèce ? 3) Combien de chromosomes aura le jeune issu de la fécondation chez le mouton ? 4) Si on clonait un bélier en utilisant le noyau d’une de ses cellules ordinaires, combien de chromosomes aurait l’agneau cloné ? Que peut-on dire de son patrimoine héréditaire ?",
       "corrige_etapes": [

@@ -115,7 +115,7 @@
     },
     {
       "numero": 5,
-      "type": "Application",
+      "type": "Approfondissement",
       "titre": "Lire les pictogrammes d'un bidon d'eau de Javel",
       "enonce": "Au laboratoire du collège, le professeur montre un bidon d'eau de Javel. L'étiquette porte deux pictogrammes : un symbole « corrosif » et un symbole « nocif pour l'environnement ». Il rappelle que l'eau de Javel ne doit jamais être mélangée à un autre produit d'entretien.\n1) Que signifie le pictogramme « corrosif » ? Quelle précaution prendre ?\n2) Pourquoi parle-t-on de risque pour l'environnement ?\n3) Cite trois règles de sécurité à respecter au laboratoire.\n4) Cite trois objets de verrerie utilisés pour mesurer ou manipuler des liquides.",
       "corrige_etapes": [

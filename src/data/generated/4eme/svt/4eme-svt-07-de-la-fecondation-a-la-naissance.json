@@ -130,7 +130,7 @@
     },
     {
       "numero": 5,
-      "type": "Application",
+      "type": "Approfondissement",
       "titre": "Suivre une grossesse au poste de santé : la date prévue de l'accouchement",
       "enonce": "Mariama, qui habite à Kaffrine, apprend qu'elle est enceinte. Ses dernières règles ont débuté le $10$ mars. Au poste de santé, la sage-femme lui explique que la grossesse dure environ $280$ jours (soit $40$ semaines) à partir du premier jour des dernières règles et qu'elle devra faire plusieurs consultations prénatales.\n1) Définis la fécondation. Où a-t-elle lieu ?\n2) Estime la date prévue de l'accouchement de Mariama. (Aide : $280$ jours après le $10$ mars, c'est mi-décembre.)\n3) Pourquoi les consultations prénatales sont-elles importantes ?\n4) Quels aliments et quelles précautions la femme enceinte doit-elle privilégier ?",
       "corrige_etapes": [

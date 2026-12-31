@@ -158,7 +158,7 @@
     },
     {
       "numero": 5,
-      "type": "Application",
+      "type": "Approfondissement",
       "titre": "Le sucre de Richard-Toll : atomes et molécules",
       "enonce": "Le sucre de table, produit notamment à Richard-Toll à partir de la canne à sucre, est du saccharose, de formule $\\text{C}_{12}\\text{H}_{22}\\text{O}_{11}$. Le sel de cuisine est du chlorure de sodium, $\\text{NaCl}$. L'eau a pour formule $\\text{H}_2\\text{O}$.\n1) Cite les éléments chimiques qui composent le saccharose et indique le nombre d'atomes de chaque élément dans une molécule.\n2) Combien d'atomes contient une molécule de saccharose en tout ? une molécule d'eau ?\n3) Rappelle la structure d'un atome. Où se trouvent les électrons ?\n4) Quelle différence fais-tu entre un atome, une molécule et un corps pur ?",
       "corrige_etapes": [

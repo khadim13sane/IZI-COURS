@@ -126,7 +126,7 @@
     },
     {
       "numero": 5,
-      "type": "Application",
+      "type": "Approfondissement",
       "titre": "Localiser un séisme grâce aux ondes P et S",
       "enonce": "Une station sismique enregistre un séisme. Les ondes P (rapides) se propagent à $8\\text{ km/s}$ et les ondes S (plus lentes) à $4\\text{ km/s}$ (valeurs simplifiées pour l'exercice). L'onde S arrive $40\\text{ s}$ après l'onde P. La région de Dakar a une activité sismique faible, mais des séismes lointains sont enregistrés par les stations.\n1) Quelle onde arrive la première à la station ? Pourquoi ?\n2) Soit $d$ la distance entre l'épicentre et la station. Écris le temps mis par chaque onde, puis calcule $d$.\n3) Cite les trois couches principales du globe terrestre.\n4) Pourquoi dit-on que l'étude des séismes permet de connaître l'intérieur de la Terre ?",
       "corrige_etapes": [
