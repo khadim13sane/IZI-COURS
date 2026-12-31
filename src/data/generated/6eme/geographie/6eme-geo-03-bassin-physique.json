@@ -1,0 +1,458 @@
+{
+  "id": "6eme-geo-03-bassin-physique",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 3,
+  "titre_chapitre": "Les conditions physiques",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Décrire le relief du Bassin arachidier.",
+    "Expliquer le climat sahélo-soudanien et ses deux saisons.",
+    "Reconnaître les principaux sols et la végétation de savane.",
+    "Montrer que les conditions physiques expliquent les cultures."
+  ],
+  "prerequis": [
+    "Savoir situer le Bassin arachidier.",
+    "Connaître les cultures principales : arachide et mil."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Le relief du Bassin arachidier est surtout :",
+      "options": [
+        "plat",
+        "montagneux",
+        "volcanique",
+        "glaciaire"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est une vaste plaine."
+    },
+    {
+      "question": "Combien de saisons y a-t-il au Sénégal ?",
+      "options": [
+        "Deux",
+        "Quatre",
+        "Six",
+        "Une"
+      ],
+      "correctIndex": 0,
+      "explanation": "La saison sèche et l’hivernage."
+    },
+    {
+      "question": "Quel arbre géant voit-on souvent dans les villages ?",
+      "options": [
+        "Le baobab",
+        "Le sapin",
+        "Le chêne",
+        "Le bouleau"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le baobab est un symbole du Sénégal."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Un relief plat et un climat à deux saisons",
+      "introduction": [
+        "Pour comprendre pourquoi on cultive l’arachide et le mil dans le Bassin arachidier, il faut d’abord connaître le milieu physique : le relief, le climat, les sols, l’eau et la végétation. Chacun de ces éléments a une influence directe sur le travail des paysans."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Une grande plaine",
+          "contenu": [
+            "Le relief du Bassin arachidier est très **plat**. Presque partout, l’altitude reste inférieure à 50 mètres. Les paysages sont de vastes plaines sableuses, parsemées de villages et d’arbres isolés. Seuls quelques **bas plateaux** et quelques collines modestes apparaissent à l’ouest, autour de **Thiès**, où l’altitude dépasse un peu une centaine de mètres.",
+            "Ce relief plat a des avantages : on peut cultiver de grandes surfaces, tracer des routes droites et installer des chemins de fer sans difficulté. Il a aussi des inconvénients : sans pente, l’eau de pluie s’écoule mal et le vent souffle librement. Pendant la saison sèche, le vent emporte la terre des champs nus : c’est l’**érosion éolienne**."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Le climat sahélo-soudanien",
+          "contenu": [
+            "Le climat du Bassin est dit **sahélo-soudanien** : il est intermédiaire entre le climat sahélien du nord, très sec, et le climat soudanien du sud, plus humide. Il fait chaud toute l’année. On distingue deux saisons. La **saison sèche** dure environ sept mois, de novembre à mai : il ne pleut presque jamais. L’**hivernage**, ou saison des pluies, dure de juin à octobre.",
+            "Deux vents expliquent ces saisons. En saison sèche, l’**harmattan**, un vent chaud, sec et poussiéreux, souffle du nord-est ou de l’est depuis le désert : il couvre l’air de poussière et dessèche la végétation. En hivernage, la **mousson**, un vent humide venu de l’océan, souffle du sud-ouest et apporte les pluies. Sur la côte, vers Mbour et Joal, l’**alizé maritime**, un vent frais venu de l’océan, adoucit les températures.",
+            "Les pluies sont **irrégulières** et **inégalement réparties**. Elles augmentent **du nord vers le sud** : environ 400 mm par an à Louga, entre 500 et 600 mm à Thiès et Diourbel, 700 à 800 mm à Kaolack et à Kaffrine. Ces chiffres varient d’une année à l’autre : certaines années, la pluie arrive tard ou s’arrête trop tôt, ce qui met en danger les cultures."
+          ],
+          "attention": "Méthode et pièges fréquents : pour décrire le climat, cite toujours les deux saisons, leur durée et la quantité de pluie. Ne confonds pas l’harmattan, vent sec de saison sèche, et la mousson, vent humide d’hivernage. Quand tu lis un chiffre de pluie, vérifie l’unité : on mesure en millimètres par an.",
+          "tableau": {
+            "titre": "Les deux saisons du Bassin arachidier",
+            "headers": [
+              "Caractère",
+              "Saison sèche",
+              "Hivernage"
+            ],
+            "rows": [
+              [
+                "Durée",
+                "Environ 7 mois (novembre – mai)",
+                "Environ 5 mois (juin – octobre)"
+              ],
+              [
+                "Vent dominant",
+                "Harmattan, chaud et sec",
+                "Mousson, humide, venue de l’océan"
+              ],
+              [
+                "Aspect du paysage",
+                "Herbes jaunes, champs nus",
+                "Herbes hautes, champs verts"
+              ],
+              [
+                "Travail des paysans",
+                "Réparer, aller au marché, migrer",
+                "Semer, sarcler, récolter"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "6g-03-milieu"
+      ]
+    },
+    {
+      "titre": "Les sols, l’eau et la végétation",
+      "introduction": [
+        "Les sols, l’eau et la végétation dépendent du climat. Dans le Bassin arachidier, ils expliquent le choix des cultures et la manière de travailler la terre."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Dior, deck et sols salés",
+          "contenu": [
+            "Les sols les plus répandus sont les sols **dior** : ils sont sableux, de couleur claire à rougeâtre, légers et très perméables. L’eau de pluie les traverse vite, et le sol se travaille facilement. Ce sont les sols de prédilection de l’arachide et du mil. Mais ils sont pauvres en éléments nutritifs et s’épuisent rapidement si on les cultive sans repos.",
+            "Dans les bas-fonds, on trouve les sols **deck**, plus argileux et plus sombres, qui retiennent mieux l’eau. Ils conviennent au riz, aux légumes et à certaines variétés de sorgho. Près du **Sine-Saloum**, l’eau de mer remonte dans les terres et dépose du sel : on y trouve des sols salés, appelés **tanns**, presque nus, où presque rien ne pousse."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "L’eau : peu de cours d’eau, des puits et des forages",
+          "contenu": [
+            "Le Bassin arachidier n’a pas de grand fleuve. Les seules eaux importantes sont les bras de mer du **Sine** et du **Saloum**, salés, au sud-ouest. Les villages dépendent donc de l’eau de pluie, des mares temporaires de l’hivernage, de l’eau des **puits** creusés à la main et, de plus en plus, des **forages** équipés de pompes.",
+            "Dans de nombreux villages, aller chercher l’eau est une tâche quotidienne, souvent confiée aux femmes et aux jeunes filles. L’installation d’un forage dans un village change la vie : on gagne du temps, on limite certaines maladies et l’élevage devient plus facile. Mais l’eau des forages est parfois trop salée ou trop chargée en fluor, notamment dans la région de Kaolack et de Fatick, et elle doit être surveillée."
+          ]
+        },
+        {
+          "numero": "2.3",
+          "titre": "La savane et ses arbres",
+          "contenu": [
+            "La végétation est une **savane arbustive** : de hautes herbes qui verdissent en hivernage et jaunissent en saison sèche, avec des arbres espacés. Le **baobab** y emmagasine l’eau dans son tronc épais ; son fruit, le pain de singe, sert à faire le bouye, une boisson très appréciée. Le **rônier**, le tamarinier, le neem et diverses acacias sont aussi courants.",
+            "L’arbre le plus précieux pour les paysans est le **kad** (Faidherbia albida). Il a une particularité rare : il perd ses feuilles en hivernage, laissant passer la lumière pour les cultures, et les retrouve en saison sèche, quand il offre de l’ombre et ses feuilles servent de fourrage. Ses feuilles tombées fertilisent le sol. Beaucoup de champs de mil autour de Diourbel et de Kaolack sont ainsi parsemés de kads. Les éleveurs peuls qui passent par la région en saison sèche conduisent volontiers leurs troupeaux sous ces arbres, ce qui laisse du fumier sur place : l’arbre, le bétail et le champ se rendent service."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Comparer les pluies",
+              "enonce": "Il tombe environ 400 mm par an à Louga et 750 mm à Kaolack. Quelle est la différence ?",
+              "etapes": [
+                "On compare les deux valeurs de pluie : 750 mm et 400 mm.",
+                "On soustrait : $750 - 400 = 350$."
+              ],
+              "conclusion": "Kaolack reçoit environ 350 mm de pluie de plus que Louga : plus on va vers le sud, plus il pleut."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Le milieu physique",
+      "enonce": "Pourquoi le sol dior convient-il à l’arachide mais demande-t-il des précautions ?",
+      "corrige_etapes": [
+        "Il est sableux, léger et meuble : la fleur de l’arachide peut s’y enfoncer et la gousse s’y former facilement.",
+        "Mais il est pauvre et perméable : sans repos, sans fumier ni arbres, il s’épuise vite.",
+        "Il est aussi exposé à l’érosion éolienne quand le champ reste nu en saison sèche."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Les deux saisons",
+      "enonce": "Nomme les deux saisons du Bassin arachidier. Donne la durée de chacune et le vent qui les caractérise.",
+      "corrige_etapes": [
+        "La saison sèche dure environ sept mois, de novembre à mai ; le vent dominant est l’harmattan, chaud et sec.",
+        "L’hivernage dure environ cinq mois, de juin à octobre ; la mousson humide apporte les pluies.",
+        "Les paysans sèment et récoltent pendant l’hivernage, et se reposent ou migrent en saison sèche."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Un arbre utile",
+      "enonce": "Cite deux arbres de la savane du Bassin arachidier et un usage de chacun.",
+      "corrige_etapes": [
+        "Le baobab : son fruit sert à faire le bouye, et son tronc stocke l’eau.",
+        "Le kad : il fertilise le sol et donne de l’ombre et du fourrage en saison sèche.",
+        "On peut aussi citer le rônier, utilisé pour la construction."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Lire des chiffres de pluie",
+      "enonce": "Pluies annuelles : Louga 400 mm, Diourbel 550 mm, Kaolack 750 mm. 1) Range les villes de la moins arrosée à la plus arrosée. 2) Calcule l’écart entre Diourbel et Louga. 3) Quelle ville est la plus favorable à l’arachide et pourquoi ?",
+      "corrige_etapes": [
+        "1) Louga (400), Diourbel (550), Kaolack (750).",
+        "2) $550 - 400 = 150$ mm de pluie de plus à Diourbel.",
+        "3) Kaolack, car les pluies y sont plus abondantes et plus régulières : le risque de manquer d’eau pendant la croissance est moindre."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Eau et vie du village",
+      "enonce": "Un village du Bassin n’a ni fleuve ni mare permanente. 1) Cite deux sources d’eau possibles. 2) Explique en deux phrases ce que change l’installation d’un forage.",
+      "corrige_etapes": [
+        "1) Les puits creusés à la main et les forages équipés de pompes ; l’eau de pluie recueillie en hivernage.",
+        "2) Le forage rapproche l’eau des habitations : les femmes et les enfants gagnent du temps, et l’élevage est plus facile.",
+        "Il faut toutefois surveiller la qualité de l’eau, parfois salée dans la région de Fatick et de Kaolack."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet : le milieu du Bassin arachidier",
+      "enonce": "Sujet : a) Décris le relief du Bassin arachidier. b) Quel est son climat et combien a-t-il de saisons ? c) Comment les pluies évoluent-elles du nord au sud ? d) Cite deux sols et dis lequel convient à l’arachide.",
+      "corrige_etapes": [
+        "a) Le relief est plat : une vaste plaine de moins de 50 m d’altitude, avec quelques bas plateaux près de Thiès.",
+        "b) Le climat est sahélo-soudanien : une saison sèche d’environ sept mois et un hivernage d’environ cinq mois.",
+        "c) Les pluies augmentent du nord (environ 400 mm à Louga) vers le sud (700 à 800 mm à Kaolack). d) Le dior sableux convient à l’arachide ; le deck argileux retient l’eau."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Le relief du Bassin arachidier est :",
+      "options": [
+        "une plaine plate",
+        "une chaîne de montagnes",
+        "un volcan",
+        "un glacier"
+      ],
+      "correctIndex": 0,
+      "explanation": "Altitude souvent inférieure à 50 m."
+    },
+    {
+      "question": "Le climat du Bassin est :",
+      "options": [
+        "sahélo-soudanien",
+        "polaire",
+        "méditerranéen",
+        "équatorial"
+      ],
+      "correctIndex": 0,
+      "explanation": "Entre Sahel et zone soudanienne."
+    },
+    {
+      "question": "L’hivernage dure environ :",
+      "options": [
+        "de juin à octobre",
+        "de janvier à mars",
+        "toute l’année",
+        "de décembre à février"
+      ],
+      "correctIndex": 0,
+      "explanation": "Cinq mois de pluies."
+    },
+    {
+      "question": "L’harmattan est un vent :",
+      "options": [
+        "chaud et sec",
+        "froid et humide",
+        "tropical et pluvieux",
+        "maritime et frais"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il souffle en saison sèche."
+    },
+    {
+      "question": "Les pluies augmentent :",
+      "options": [
+        "du nord vers le sud",
+        "du sud vers le nord",
+        "de l’est vers l’ouest",
+        "ne changent pas"
+      ],
+      "correctIndex": 0,
+      "explanation": "Louga est moins arrosée que Kaolack."
+    },
+    {
+      "question": "Le sol dior est :",
+      "options": [
+        "sableux et perméable",
+        "argileux et noir",
+        "rocheux",
+        "salé"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il convient à l’arachide et au mil."
+    },
+    {
+      "question": "Les sols salés près du Saloum s’appellent :",
+      "options": [
+        "des tanns",
+        "des decks",
+        "des diors",
+        "des louma"
+      ],
+      "correctIndex": 0,
+      "explanation": "On y cultive très peu."
+    },
+    {
+      "question": "L’arbre kad est précieux parce qu’il :",
+      "options": [
+        "fertilise le sol",
+        "donne du pétrole",
+        "bloque la pluie",
+        "attire la sécheresse"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ses feuilles enrichissent la terre."
+    },
+    {
+      "question": "Le baobab stocke dans son tronc :",
+      "options": [
+        "de l’eau",
+        "du sel",
+        "du pétrole",
+        "du sable"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il résiste ainsi à la saison sèche."
+    },
+    {
+      "question": "Une source d’eau fréquente dans les villages est :",
+      "options": [
+        "le puits et le forage",
+        "le grand fleuve",
+        "le glacier",
+        "la neige"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il n’y a pas de grand fleuve."
+    },
+    {
+      "question": "L’érosion éolienne est causée par :",
+      "options": [
+        "le vent",
+        "la pluie",
+        "la neige",
+        "la marée"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le vent emporte la terre des champs nus."
+    }
+  ],
+  "fiche_memo": [
+    "Relief : plaine très plate, moins de 50 m, bas plateaux près de Thiès.",
+    "Climat sahélo-soudanien : saison sèche (novembre – mai) et hivernage (juin – octobre).",
+    "Vents : harmattan (sec) en saison sèche, mousson (humide) en hivernage.",
+    "Pluies : environ 400 mm au nord (Louga), 700 à 800 mm au sud (Kaolack).",
+    "Sols : dior (sableux), deck (argileux), tanns (salés).",
+    "Végétation : savane arbustive avec baobab, kad et rônier ; eau : puits et forages."
+  ],
+  "lexique": [
+    {
+      "terme": "Relief",
+      "definition": "Forme de la surface terrestre."
+    },
+    {
+      "terme": "Climat",
+      "definition": "Ensemble des conditions de température et de pluie sur de longues années."
+    },
+    {
+      "terme": "Hivernage",
+      "definition": "Saison des pluies."
+    },
+    {
+      "terme": "Harmattan",
+      "definition": "Vent chaud et sec de saison sèche."
+    },
+    {
+      "terme": "Dior",
+      "definition": "Sol sableux, perméable et léger."
+    },
+    {
+      "terme": "Savane",
+      "definition": "Végétation de hautes herbes et d’arbres espacés."
+    },
+    {
+      "terme": "Forage",
+      "definition": "Puits profond équipé d’une pompe."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que l’hivernage ?",
+      "back": "La saison des pluies, de juin à octobre."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que l’harmattan ?",
+      "back": "Un vent chaud et sec de saison sèche."
+    },
+    {
+      "tag": "Fait",
+      "front": "Comment varient les pluies dans le Bassin ?",
+      "back": "Elles augmentent du nord vers le sud."
+    },
+    {
+      "tag": "Sol",
+      "front": "Quel sol convient à l’arachide ?",
+      "back": "Le sol dior, sableux et léger."
+    },
+    {
+      "tag": "Arbre",
+      "front": "Pourquoi le kad est-il précieux ?",
+      "back": "Il fertilise le sol et donne du fourrage."
+    },
+    {
+      "tag": "Relief",
+      "front": "Quel est le relief du Bassin ?",
+      "back": "Une plaine très plate."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Le Bassin arachidier",
+  "resume_court": "Décrire le relief plat, le climat sahélo-soudanien et ses deux saisons, les pluies qui augmentent du nord vers le sud, les sols dior, deck et salés, l’eau et la végétation de savane du Bassin arachidier.",
+  "schemas": [
+    {
+      "id": "6g-03-milieu",
+      "titre": "Le milieu naturel du Bassin arachidier",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des conditions physiques du Bassin arachidier : un relief plat, deux saisons avec des pluies qui augmentent du nord vers le sud (environ 400 millimètres à Louga, 700 à 800 à Kaolack), trois types de sols (dior sableux, deck argileux, sols salés) et une végétation de savane avec baobab et kad\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le milieu naturel du Bassin arachidier</text>\n  <rect x=\"20\" y=\"40\" width=\"210\" height=\"120\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"125\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Relief</text><text x=\"125\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">plaine très plate</text><text x=\"125\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">moins de 50 m d’altitude</text><text x=\"125\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">quelques bas plateaux</text><text x=\"125\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">autour de Thiès</text>\n  <rect x=\"255\" y=\"40\" width=\"210\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Climat</text><text x=\"360\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">sahélo-soudanien</text><text x=\"360\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">saison sèche : nov. – mai</text><text x=\"360\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">hivernage : juin – oct.</text><text x=\"360\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">chaleur toute l’année</text>\n  <rect x=\"490\" y=\"40\" width=\"210\" height=\"120\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"595\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Végétation</text><text x=\"595\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">savane arbustive</text><text x=\"595\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">baobab, kad, rônier</text><text x=\"595\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">herbes hautes en hivernage</text><text x=\"595\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">steppe plus au nord</text>\n  <text x=\"360\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Des pluies qui augmentent du nord vers le sud</text>\n  <rect x=\"20\" y=\"200\" width=\"215\" height=\"40\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"127\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Louga (nord)</text><text x=\"127\" y=\"233\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">environ 400 mm par an</text>\n  <line x1=\"237\" y1=\"220\" x2=\"237\" y2=\"220\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"237,212 251,220 237,228\" fill=\"#0F172A\"/>\n  <rect x=\"253\" y=\"200\" width=\"215\" height=\"40\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Thiès, Diourbel</text><text x=\"360\" y=\"233\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">environ 500 à 600 mm</text>\n  <line x1=\"470\" y1=\"220\" x2=\"470\" y2=\"220\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"470,212 484,220 470,228\" fill=\"#0F172A\"/>\n  <rect x=\"486\" y=\"200\" width=\"214\" height=\"40\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"593\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Kaolack, Kaffrine (sud)</text><text x=\"593\" y=\"233\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">environ 700 à 800 mm</text>\n  <rect x=\"20\" y=\"256\" width=\"215\" height=\"60\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"127\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Sol dior</text><text x=\"127\" y=\"293\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">sableux, perméable</text><text x=\"127\" y=\"307\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">arachide et mil</text>\n  <rect x=\"253\" y=\"256\" width=\"215\" height=\"60\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Sol deck</text><text x=\"360\" y=\"293\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">argileux, bas-fonds</text><text x=\"360\" y=\"307\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">garde l’eau, riz, maraîchage</text>\n  <rect x=\"486\" y=\"256\" width=\"214\" height=\"60\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"593\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Sols salés (tanns)</text><text x=\"593\" y=\"293\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">près du Sine-Saloum</text><text x=\"593\" y=\"307\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">peu cultivables</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Un relief plat, un climat à deux saisons et une végétation de savane."
+        },
+        {
+          "num": 2,
+          "label": "Les pluies augmentent du nord (Louga) vers le sud (Kaolack, Kaffrine)."
+        },
+        {
+          "num": 3,
+          "label": "Trois sols : dior sableux, deck argileux et sols salés près du Saloum."
+        }
+      ]
+    }
+  ]
+}

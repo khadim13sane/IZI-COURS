@@ -1,0 +1,453 @@
+{
+  "id": "6eme-geo-01-bassin-situation",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 1,
+  "titre_chapitre": "Étude de situation : localisation et carte",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Citer les quatre éléments d’une carte et expliquer leur rôle.",
+    "Calculer une distance réelle à partir de l’échelle d’une carte.",
+    "Situer le Bassin arachidier au Sénégal et citer ses régions.",
+    "Donner les limites du Bassin arachidier avec les points cardinaux."
+  ],
+  "prerequis": [
+    "Connaître les quatre points cardinaux.",
+    "Savoir multiplier un nombre par 25 ou par 20."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Dans quelle direction pointe le haut d’une carte, en général ?",
+      "options": [
+        "Le nord",
+        "Le sud",
+        "L’est",
+        "L’ouest"
+      ],
+      "correctIndex": 0,
+      "explanation": "Par convention, le nord est en haut."
+    },
+    {
+      "question": "Quelle plante a donné son nom au Bassin arachidier ?",
+      "options": [
+        "L’arachide",
+        "Le coton",
+        "Le cacao",
+        "Le blé"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’arachide y est cultivée depuis plus d’un siècle."
+    },
+    {
+      "question": "Quelle ville est la capitale du Sénégal ?",
+      "options": [
+        "Dakar",
+        "Kaolack",
+        "Thiès",
+        "Touba"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dakar est la capitale, à l’ouest du pays."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Savoir lire une carte",
+      "introduction": [
+        "Une **carte** est un dessin réduit d’un territoire, vu d’en haut. Pour la lire sans se tromper, le géographe regarde toujours quatre éléments, dans le même ordre. Cette méthode te servira pour tout le programme de géographie, de la 6ème à la Terminale."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les quatre éléments d’une carte",
+          "contenu": [
+            "Le **titre** dit de quoi parle la carte : « Les régions du Sénégal », « Les routes du Bassin arachidier ». Sans titre, on ne sait pas ce que l’on regarde. Ensuite vient l’**orientation** : une flèche ou une rose des vents indique où se trouve le nord. En l’absence de flèche, on admet que le nord est en haut de la carte, le sud en bas, l’est à droite et l’ouest à gauche.",
+            "La **légende** est le tableau qui explique les signes dessinés : un point pour une ville, un trait épais pour une route goudronnée, un trait double pour une voie ferrée, une couleur verte pour une zone cultivée. On ne peut pas comprendre une carte sans sa légende, car chaque carte choisit ses propres signes. Enfin, l’**échelle** compare la carte à la réalité. Une échelle « 1 cm pour 25 km » signifie que chaque centimètre mesuré sur le papier représente 25 kilomètres sur le terrain.",
+            "Quand tu observes une carte en classe, suis toujours le même ordre : titre, orientation, légende, échelle. Puis seulement, cherche les lieux que l’on te demande de situer. Cette habitude évite les erreurs de lecture, surtout quand la carte contient beaucoup de noms."
+          ],
+          "attention": "Méthode et pièges fréquents : mesure toujours avec une règle, du centre d’une ville au centre de l’autre, puis multiplie par la valeur de l’échelle. Une erreur courante est d’oublier l’unité : écris « km » dans ta réponse. Autre piège : ne confonds pas la légende, qui explique les signes, avec le titre, qui donne le sujet.",
+          "tableau": {
+            "titre": "Les quatre éléments d’une carte",
+            "headers": [
+              "Élément",
+              "Question à se poser",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Titre",
+                "De quoi parle la carte ?",
+                "« Le Bassin arachidier »"
+              ],
+              [
+                "Orientation",
+                "Où est le nord ?",
+                "Flèche ou rose des vents"
+              ],
+              [
+                "Légende",
+                "Que signifient les signes ?",
+                "Point noir = ville, trait rouge = route"
+              ],
+              [
+                "Échelle",
+                "Quelle distance réelle ?",
+                "1 cm = 25 km"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Calculer une distance avec l’échelle",
+          "contenu": [
+            "L’échelle permet de passer de la carte à la réalité par une multiplication. Si 1 cm représente 25 km, alors 4 cm représentent $4 \\times 25 = 100$ km. On mesure d’abord la distance sur la carte, avec une règle, puis on la multiplie par le nombre de kilomètres que représente 1 cm.",
+            "Plus le nombre de kilomètres par centimètre est grand, plus la carte montre un grand territoire avec peu de détails. Une carte du monde a une échelle très petite ; la carte d’un quartier de Thiès a une échelle très grande. Sur une carte du Sénégal entier, Thiès et Kaolack sont très proches l’une de l’autre ; sur une carte du seul Bassin, elles paraissent éloignées : l’échelle change l’impression que l’on a de la distance. Pour étudier le Bassin arachidier, on utilise souvent une carte où 1 cm correspond à 20 ou 25 km : on y voit les villes principales, les routes et les limites des régions."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Distance entre deux villes",
+              "enonce": "Sur une carte à l’échelle 1 cm = 20 km, Thiès et Kaolack sont distantes de 9 cm. Quelle est la distance réelle à vol d’oiseau ?",
+              "etapes": [
+                "On repère l’échelle : 1 cm représente 20 km.",
+                "On multiplie la mesure par l’échelle : $9 \\times 20 = 180$."
+              ],
+              "conclusion": "La distance réelle est d’environ 180 km, à vol d’oiseau. Par la route, elle est un peu plus longue."
+            }
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6g-01-situation"
+      ]
+    },
+    {
+      "titre": "Situer le Bassin arachidier",
+      "introduction": [
+        "Le **Bassin arachidier** est une grande région naturelle et agricole du Sénégal. Ce n’est pas une région administrative : il regroupe plusieurs régions voisines qui ont les mêmes paysages et les mêmes cultures. On l’appelle ainsi parce que l’arachide y est cultivée sur de très grandes surfaces depuis la fin du XIXe siècle."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Un espace au centre-ouest du pays",
+          "contenu": [
+            "Le Bassin arachidier occupe le **centre-ouest** du Sénégal. Il couvre les régions administratives de **Thiès**, de **Diourbel**, de **Fatick**, de **Kaolack** et de **Kaffrine**, auxquelles on ajoute souvent le sud de la région de **Louga**. Ces régions forment une large bande qui va de la côte atlantique jusqu’aux portes du Sénégal oriental.",
+            "Plusieurs villes importantes s’y trouvent : **Thiès**, carrefour des routes et du chemin de fer ; **Touba** et **Mbacké**, dans la région de Diourbel ; **Diourbel**, **Kaolack**, **Fatick** et **Kaffrine**. Les petites villes comme Mbour, Tivaouane, Joal-Fadiouth ou Nioro du Rip complètent ce réseau. Presque tous ces noms te sont sans doute familiers : beaucoup de familles sénégalaises ont de la parenté dans l’une de ces villes.",
+            "Pour situer le Bassin avec les coordonnées géographiques, on peut retenir que Kaolack est à peu près à 14° de latitude nord et 16° de longitude ouest. Cela confirme que la région se trouve dans le Sahel et la zone soudanienne, au nord de l’équateur et à l’ouest du méridien de Greenwich."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Les limites du Bassin arachidier",
+          "contenu": [
+            "Pour décrire les limites d’une région, on utilise les points cardinaux. À l’**ouest**, le Bassin touche l’océan Atlantique par la côte de Mbour et de Joal, et se trouve juste à côté de la région de Dakar. Au **nord**, il est limité par la région de Louga, le Ferlo et, plus loin, la vallée du fleuve Sénégal.",
+            "À l’**est**, il rejoint le Sénégal oriental, c’est-à-dire la région de Tambacounda, où les pluies sont plus fortes mais où la population est moins nombreuse. Au **sud**, il touche la **Gambie**, petit pays enclavé dans le Sénégal, et la Casamance. Le Bassin se trouve donc au cœur du pays : il est proche de la capitale, du port de Dakar et des grands axes routiers qui conduisent vers le Mali.",
+            "Cette situation centrale explique son importance historique. À la fin du XIXe siècle, le chemin de fer Dakar–Saint-Louis puis la ligne vers le Mali ont permis de transporter l’arachide jusqu’au port de Dakar, d’où elle partait vers l’Europe. Aujourd’hui encore, les routes nationales qui traversent le Bassin relient Dakar à Touba, à Kaolack et à la Gambie."
+          ],
+          "attention": "Méthode et pièges fréquents : ne dis pas « la région du Bassin arachidier » comme s’il s’agissait d’une région administrative. C’est un ensemble de plusieurs régions. Pour donner les limites, nomme à chaque fois le point cardinal puis ce qui s’y trouve, par exemple « au sud, la Gambie »."
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Lire une échelle",
+      "enonce": "Sur une carte à l’échelle 1 cm = 25 km, Thiès et Diourbel sont distantes de 4 cm. Quelle est la distance réelle ?",
+      "corrige_etapes": [
+        "On repère l’échelle : 1 cm sur la carte représente 25 km sur le terrain.",
+        "On multiplie la mesure par l’échelle : $4 \\times 25 = 100$.",
+        "La distance réelle entre Thiès et Diourbel est d’environ 100 km à vol d’oiseau."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Régions du Bassin",
+      "enonce": "Cite quatre régions administratives qui forment le Bassin arachidier, puis une grande ville de chacune.",
+      "corrige_etapes": [
+        "Thiès, avec la ville de Thiès (ou Mbour, Tivaouane).",
+        "Diourbel, avec Touba, Mbacké ou Diourbel.",
+        "Kaolack, avec la ville de Kaolack ; Fatick, avec Fatick ou Kaffrine pour la région du même nom."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Les éléments d’une carte",
+      "enonce": "Associe chaque élément à son rôle : titre, orientation, légende, échelle. Rôles : A) donner le nord ; B) expliquer les signes ; C) comparer carte et réalité ; D) donner le sujet.",
+      "corrige_etapes": [
+        "Titre → D : il donne le sujet de la carte.",
+        "Orientation → A : elle indique où se trouve le nord.",
+        "Légende → B : elle explique les signes ; échelle → C : elle compare la carte à la réalité."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Décrire les limites",
+      "enonce": "Complète : « Le Bassin arachidier est limité à l’ouest par … , au nord par … , à l’est par … et au sud par … ». Explique ensuite pourquoi sa situation centrale est un avantage.",
+      "corrige_etapes": [
+        "À l’ouest : l’océan Atlantique et la région de Dakar ; au nord : Louga et le Ferlo ; à l’est : le Sénégal oriental ; au sud : la Gambie.",
+        "Le Bassin est proche du port et de la capitale, ce qui facilite l’envoi des récoltes vers Dakar.",
+        "Il est aussi traversé par les grandes routes vers le Mali et la Gambie, ce qui favorise le commerce."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Plusieurs distances",
+      "enonce": "Sur la carte à l’échelle 1 cm = 20 km, Kaolack est à 3 cm de Kaffrine, 9 cm de Thiès et 6 cm de Touba. 1) Calcule les trois distances réelles. 2) Quelle ville est la plus éloignée de Kaolack ?",
+      "corrige_etapes": [
+        "Kaffrine : $3 \\times 20 = 60$ km ; Thiès : $9 \\times 20 = 180$ km ; Touba : $6 \\times 20 = 120$ km.",
+        "Thiès est la plus éloignée de Kaolack, avec 180 km à vol d’oiseau.",
+        "Ce sont des distances à vol d’oiseau : par la route, il faut compter un peu plus."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet : situer le Bassin arachidier",
+      "enonce": "Sujet : a) Quels sont les quatre éléments d’une carte ? b) Dans quelle partie du Sénégal se trouve le Bassin arachidier ? c) Cite quatre régions qui le composent. d) Une distance de 5 cm sur une carte 1 cm = 20 km représente combien de kilomètres ?",
+      "corrige_etapes": [
+        "a) Le titre, l’orientation, la légende et l’échelle.",
+        "b) Le Bassin arachidier se trouve au centre-ouest du Sénégal, entre l’océan Atlantique et le Sénégal oriental.",
+        "c) Thiès, Diourbel, Fatick, Kaolack et Kaffrine (au choix quatre d’entre elles). d) $5 \\times 20 = 100$ km."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "La légende d’une carte sert à :",
+      "options": [
+        "expliquer les signes",
+        "donner l’échelle",
+        "indiquer le nord",
+        "dater la carte"
+      ],
+      "correctIndex": 0,
+      "explanation": "Chaque carte a ses propres signes."
+    },
+    {
+      "question": "Le haut d’une carte indique, par convention :",
+      "options": [
+        "le nord",
+        "le sud",
+        "l’est",
+        "l’ouest"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sans flèche, le nord est en haut."
+    },
+    {
+      "question": "1 cm = 25 km : 4 cm représentent :",
+      "options": [
+        "100 km",
+        "29 km",
+        "20 km",
+        "250 km"
+      ],
+      "correctIndex": 0,
+      "explanation": "$4 \\times 25 = 100$."
+    },
+    {
+      "question": "Le Bassin arachidier se trouve :",
+      "options": [
+        "au centre-ouest du Sénégal",
+        "au sud-est",
+        "au nord-est",
+        "à l’extrême nord"
+      ],
+      "correctIndex": 0,
+      "explanation": "Entre l’océan et le Sénégal oriental."
+    },
+    {
+      "question": "Quelle région fait partie du Bassin arachidier ?",
+      "options": [
+        "Kaolack",
+        "Kédougou",
+        "Ziguinchor",
+        "Saint-Louis"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kaolack est au cœur du Bassin."
+    },
+    {
+      "question": "Touba se trouve dans la région de :",
+      "options": [
+        "Diourbel",
+        "Fatick",
+        "Matam",
+        "Sédhiou"
+      ],
+      "correctIndex": 0,
+      "explanation": "Touba et Mbacké sont dans la région de Diourbel."
+    },
+    {
+      "question": "Au sud du Bassin arachidier se trouve :",
+      "options": [
+        "la Gambie",
+        "le Mali",
+        "la Mauritanie",
+        "la Guinée-Bissau"
+      ],
+      "correctIndex": 0,
+      "explanation": "La Gambie est enclavée au sud."
+    },
+    {
+      "question": "Le Bassin arachidier est :",
+      "options": [
+        "un ensemble de régions",
+        "une seule région administrative",
+        "un fleuve",
+        "un pays"
+      ],
+      "correctIndex": 0,
+      "explanation": "Plusieurs régions aux mêmes paysages."
+    },
+    {
+      "question": "À l’est du Bassin, on trouve :",
+      "options": [
+        "le Sénégal oriental",
+        "l’océan Atlantique",
+        "la Mauritanie",
+        "la Casamance"
+      ],
+      "correctIndex": 0,
+      "explanation": "Région de Tambacounda."
+    },
+    {
+      "question": "Une grande échelle montre :",
+      "options": [
+        "un petit territoire avec beaucoup de détails",
+        "le monde entier",
+        "seulement les océans",
+        "aucun détail"
+      ],
+      "correctIndex": 0,
+      "explanation": "Comme la carte d’un quartier."
+    },
+    {
+      "question": "Quel est le premier réflexe en lisant une carte ?",
+      "options": [
+        "lire le titre",
+        "regarder les couleurs",
+        "mesurer les distances",
+        "chercher la mer"
+      ],
+      "correctIndex": 0,
+      "explanation": "Titre, orientation, légende, échelle."
+    }
+  ],
+  "fiche_memo": [
+    "Une carte se lit avec quatre éléments : titre, orientation, légende, échelle.",
+    "Distance réelle = mesure sur la carte × valeur de l’échelle (ex. 4 cm × 25 km = 100 km).",
+    "Le Bassin arachidier est au centre-ouest du Sénégal : Thiès, Diourbel, Fatick, Kaolack, Kaffrine.",
+    "Limites : océan et Dakar à l’ouest, Ferlo au nord, Sénégal oriental à l’est, Gambie au sud.",
+    "Villes : Thiès, Touba, Diourbel, Kaolack, Fatick, Kaffrine.",
+    "Ce n’est pas une région administrative, mais un ensemble de régions."
+  ],
+  "lexique": [
+    {
+      "terme": "Carte",
+      "definition": "Représentation réduite d’un territoire vu d’en haut."
+    },
+    {
+      "terme": "Légende",
+      "definition": "Tableau qui explique les signes d’une carte."
+    },
+    {
+      "terme": "Échelle",
+      "definition": "Rapport entre une distance sur la carte et la distance réelle."
+    },
+    {
+      "terme": "Orientation",
+      "definition": "Indication de la direction du nord sur une carte."
+    },
+    {
+      "terme": "Région naturelle",
+      "definition": "Espace aux paysages et au climat semblables."
+    },
+    {
+      "terme": "Limite",
+      "definition": "Ligne qui sépare deux espaces."
+    },
+    {
+      "terme": "Coordonnées",
+      "definition": "Latitude et longitude qui situent un lieu."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "À quoi sert l’échelle d’une carte ?",
+      "back": "À calculer les distances réelles."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment calculer une distance réelle ?",
+      "back": "Mesure sur la carte × valeur de l’échelle."
+    },
+    {
+      "tag": "Liste",
+      "front": "Quels sont les quatre éléments d’une carte ?",
+      "back": "Titre, orientation, légende, échelle."
+    },
+    {
+      "tag": "Lieu",
+      "front": "Où se trouve le Bassin arachidier ?",
+      "back": "Au centre-ouest du Sénégal."
+    },
+    {
+      "tag": "Liste",
+      "front": "Quelles régions forment le Bassin ?",
+      "back": "Thiès, Diourbel, Fatick, Kaolack, Kaffrine."
+    },
+    {
+      "tag": "Lieu",
+      "front": "Quel pays borde le Bassin au sud ?",
+      "back": "La Gambie."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Le Bassin arachidier",
+  "resume_court": "Lire une carte avec ses quatre éléments (titre, orientation, légende, échelle), calculer une distance réelle, puis situer le Bassin arachidier au centre-ouest du Sénégal, citer ses régions et ses limites.",
+  "schemas": [
+    {
+      "id": "6g-01-situation",
+      "titre": "Situer le Bassin arachidier et lire une carte",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de situation du Bassin arachidier : Thiès et l’océan à l’ouest, Louga et le Ferlo au nord, Diourbel et Fatick au centre, Kaolack et Kaffrine au sud-est, la Gambie au sud et le Sénégal oriental à l’est ; en bas, les quatre éléments d’une carte\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le Bassin arachidier : cinq régions au centre-ouest du Sénégal</text>\n  <rect x=\"20\" y=\"40\" width=\"110\" height=\"200\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"75\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Océan</text><text x=\"75\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Atlantique</text><text x=\"75\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">et Dakar</text>\n  <rect x=\"140\" y=\"40\" width=\"400\" height=\"44\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"340\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Nord : Louga, Ferlo et vallée du Sénégal</text><text x=\"340\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Louga touche le nord du Bassin</text>\n  <rect x=\"140\" y=\"94\" width=\"130\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"205\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">THIÈS</text><text x=\"205\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Mbour, Tivaouane</text>\n  <rect x=\"280\" y=\"94\" width=\"130\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"345\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">DIOURBEL</text><text x=\"345\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Touba, Mbacké</text>\n  <rect x=\"140\" y=\"174\" width=\"130\" height=\"66\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"205\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">FATICK</text><text x=\"205\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Sine-Saloum</text>\n  <rect x=\"280\" y=\"174\" width=\"130\" height=\"66\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"345\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">KAOLACK</text><text x=\"345\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Saloum, port</text>\n  <rect x=\"420\" y=\"94\" width=\"120\" height=\"146\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"480\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">KAFFRINE</text><text x=\"480\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">sud-est du Bassin</text>\n  <rect x=\"550\" y=\"40\" width=\"150\" height=\"200\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"625\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Est :</text><text x=\"625\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Sénégal oriental</text><text x=\"625\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Tambacounda</text>\n  <rect x=\"140\" y=\"248\" width=\"400\" height=\"22\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"340\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Sud : la Gambie</text>\n  <rect x=\"20\" y=\"280\" width=\"680\" height=\"40\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"296\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Pour lire une carte : 1 titre   2 orientation (nord)   3 légende   4 échelle</text><text x=\"360\" y=\"311\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">Exemple d’échelle : 1 cm sur la carte = 25 km sur le terrain</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Cinq régions forment le Bassin : Thiès, Diourbel, Fatick, Kaolack et Kaffrine."
+        },
+        {
+          "num": 2,
+          "label": "Limites : l’océan à l’ouest, le Ferlo au nord, le Sénégal oriental à l’est, la Gambie au sud."
+        },
+        {
+          "num": 3,
+          "label": "Les quatre éléments d’une carte : titre, orientation, légende, échelle."
+        }
+      ]
+    }
+  ]
+}

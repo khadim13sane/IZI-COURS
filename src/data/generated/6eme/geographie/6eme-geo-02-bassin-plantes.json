@@ -1,0 +1,457 @@
+{
+  "id": "6eme-geo-02-bassin-plantes",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 2,
+  "titre_chapitre": "Connaissance des plantes : arachide, mil et autres",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Décrire l’arachide et le mil et dire à quoi ils servent.",
+    "Distinguer culture vivrière et culture de rente avec des exemples.",
+    "Citer d’autres cultures : niébé, sorgho, maïs, pastèque, manioc.",
+    "Replacer les travaux agricoles dans le calendrier de l’année."
+  ],
+  "prerequis": [
+    "Savoir situer le Bassin arachidier.",
+    "Connaître les deux saisons du Sénégal : saison sèche et hivernage."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Où se forment les gousses de l’arachide ?",
+      "options": [
+        "Dans le sol",
+        "Au bout des branches",
+        "Dans l’eau",
+        "Sur le tronc"
+      ],
+      "correctIndex": 0,
+      "explanation": "La fleur s’enfonce dans le sol, où la gousse grossit."
+    },
+    {
+      "question": "Le mil est une :",
+      "options": [
+        "céréale",
+        "légumineuse",
+        "racine",
+        "viande"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il donne des grains que l’on pile pour faire de la farine."
+    },
+    {
+      "question": "Quand commencent les pluies au Sénégal, en général ?",
+      "options": [
+        "En juin-juillet",
+        "En janvier",
+        "En mars",
+        "En décembre"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est le début de l’hivernage."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "L’arachide et le mil, deux plantes de base",
+      "introduction": [
+        "Quand tu traverses le Bassin arachidier en saison des pluies, tu vois presque partout deux plantes : l’arachide, aux petites feuilles rondes, et le mil, haut comme un adulte. Ces deux cultures structurent la vie des familles rurales depuis plus d’un siècle."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "L’arachide, plante de rente",
+          "contenu": [
+            "L’**arachide** est une **légumineuse**, comme le niébé ou le haricot. Sa particularité est de faire mûrir ses fruits sous terre. Après la floraison, la fleur se penche, s’enfonce dans le sol meuble et forme une gousse qui contient deux ou trois graines. C’est pourquoi on dit que l’arachide pousse dans les sols sableux, faciles à percer.",
+            "Comme toutes les légumineuses, l’arachide enrichit le sol en **azote**, un élément qui nourrit les plantes. Un champ d’arachide prépare donc bien le champ pour la culture du mil l’année suivante. Elle sert à fabriquer de l’**huile**, de la **pâte** que l’on utilise dans les sauces, et des graines grillées que l’on vend dans la rue. Ce qui reste après le pressage de l’huile, le **tourteau**, nourrit les animaux. Les fanes, c’est-à-dire les tiges et les feuilles séchées, sont un très bon fourrage pour les moutons et les bœufs.",
+            "L’arachide est une **culture de rente** : le paysan la cultive surtout pour la **vendre** et gagner de l’argent. Elle a été introduite à grande échelle à la fin du XIXe siècle, quand l’administration coloniale a encouragé sa production pour l’exporter vers l’Europe. Les familles de Kaolack, de Diourbel ou de Kaffrine en tirent encore une part de leurs revenus, même si les prix varient d’une année à l’autre."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Le mil, céréale de base",
+          "contenu": [
+            "Le **mil** est une **céréale** : on récolte ses épis, on bat les grains, puis on les pile pour obtenir de la farine. Au Sénégal, on distingue le mil précoce, appelé **souna**, qui mûrit en trois mois environ, et le mil tardif, appelé **sanio**, plus long à mûrir. Le mil résiste bien à la sécheresse et pousse sur les sols pauvres : il convient donc au Bassin arachidier, où la pluie est limitée.",
+            "Le mil est une **culture vivrière**, destinée d’abord à **nourrir** la famille. On en fait du couscous, de la bouillie ou du **lakh**, un plat consommé le soir et lors des fêtes. Dans beaucoup de villages, le grenier à mil est le signe de la richesse d’une famille : il contient la réserve pour toute l’année. Si la récolte est mauvaise, c’est toute la famille qui manque de nourriture."
+          ],
+          "attention": "Méthode et pièges fréquents : une culture n’est pas vivrière ou de rente par nature, mais selon son usage. Une partie de l’arachide peut être mangée en famille, et un excédent de mil peut être vendu au marché. Pour répondre à une question de classement, cite toujours l’usage principal : nourrir ou vendre.",
+          "tableau": {
+            "titre": "Culture vivrière et culture de rente",
+            "headers": [
+              "Critère",
+              "Culture vivrière",
+              "Culture de rente"
+            ],
+            "rows": [
+              [
+                "But principal",
+                "Nourrir la famille",
+                "Vendre pour avoir de l’argent"
+              ],
+              [
+                "Exemples",
+                "Mil, sorgho, maïs, niébé",
+                "Arachide, coton"
+              ],
+              [
+                "Dans le Bassin",
+                "Le mil est la céréale de base",
+                "L’arachide est la culture de rente"
+              ],
+              [
+                "Risque",
+                "Mauvaise récolte : la famille manque de nourriture",
+                "Baisse des prix : le revenu diminue"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "6g-02-cultures"
+      ]
+    },
+    {
+      "titre": "Les autres cultures et le calendrier agricole",
+      "introduction": [
+        "À côté de l’arachide et du mil, les paysans cultivent d’autres plantes qui complètent l’alimentation et protègent le sol. Toutes dépendent de la pluie : on dit que l’agriculture est **pluviale**."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Niébé, sorgho, maïs et autres cultures",
+          "contenu": [
+            "Le **niébé**, que l’on appelle aussi haricot, est une légumineuse très riche en protéines : on l’associe souvent au mil dans le même champ. Le **sorgho** est une céréale proche du mil, plus fréquente dans le sud du Bassin où il pleut davantage. Le **maïs** se cultive près des habitations, dans les champs de case, car il demande plus d’eau et de fumier.",
+            "On trouve aussi la **pastèque**, dont on mange les graines et la chair, et le **bissap** ou oseille de Guinée, utilisé pour des boissons fraîches. Le **manioc**, présent surtout dans le sud du Sénégal, se rencontre dans quelques villages au sud du Bassin. Cette variété de plantes protège les familles : si l’une des cultures échoue, les autres permettent de manger."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Une année agricole du Bassin arachidier",
+          "contenu": [
+            "L’année agricole suit le rythme des saisons. De novembre à mai, c’est la **saison sèche** : il ne pleut pas, les champs sont nus, les paysans réparent le matériel, vont au marché ou partent travailler en ville. En mai-juin, on **prépare les champs** : on nettoie, on brûle les herbes, on répand le fumier. Dès les **premières pluies**, en juin-juillet, on **sème** l’arachide et le mil.",
+            "Pendant l’hivernage, de juillet à septembre, il faut **sarcler** : désherber le champ pour que les plantes ne manquent pas d’eau. La **récolte** a lieu en octobre-novembre : on arrache l’arachide, on la laisse sécher en meules, puis on bat les gousses ; le mil se coupe en épis. Cette régularité donne à l’année un rythme très net : travail intense pendant quatre à cinq mois, repos et recherche de revenus le reste du temps."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Durée de la saison de culture",
+              "enonce": "Les semis ont lieu à la mi-juillet et la récolte à la mi-octobre. Combien de mois s’écoulent entre les deux ?",
+              "etapes": [
+                "De mi-juillet à mi-août : 1 mois ; à mi-septembre : 2 mois ; à mi-octobre : 3 mois.",
+                "On vérifie avec les numéros des mois : $10 - 7 = 3$."
+              ],
+              "conclusion": "Il s’écoule environ 3 mois entre les semis et la récolte, ce qui correspond au cycle d’une variété précoce."
+            }
+          ]
+        },
+        {
+          "numero": "2.3",
+          "titre": "La rotation des cultures",
+          "contenu": [
+            "Pour préserver la qualité du sol, les paysans alternent souvent les cultures d’une année à l’autre : c’est la **rotation**. L’année où l’on plante de l’arachide, le sol reçoit de l’azote. L’année suivante, on cultive du mil sur le même champ : il profite de cette fertilité. Cette pratique ancienne limite le besoin d’engrais, qui coûtent cher. Elle est un exemple de savoir paysan transmis de génération en génération. Dans les villages autour de Kaffrine ou de Nioro du Rip, de nombreux anciens savent encore quel champ est « fatigué » et lequel peut recevoir l’arachide cette année."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Classer les cultures",
+      "enonce": "Classe en culture vivrière ou culture de rente : mil, arachide, niébé, sorgho.",
+      "corrige_etapes": [
+        "Culture de rente : l’arachide, cultivée surtout pour être vendue.",
+        "Cultures vivrières : le mil, le niébé et le sorgho, cultivés d’abord pour nourrir la famille.",
+        "On classe selon l’usage principal : vendre pour la rente, manger pour le vivrier."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Le calendrier agricole",
+      "enonce": "À quelle période sème-t-on l’arachide et le mil ? À quelle période les récolte-t-on ?",
+      "corrige_etapes": [
+        "On sème au début de l’hivernage, en juin-juillet, dès les premières pluies.",
+        "On récolte en octobre-novembre, à la fin de la saison des pluies.",
+        "Le reste de l’année, de novembre à mai, correspond à la saison sèche."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Les usages de l’arachide",
+      "enonce": "Cite trois produits que l’on obtient à partir de l’arachide et leur usage.",
+      "corrige_etapes": [
+        "L’huile, utilisée pour la cuisine.",
+        "La pâte d’arachide, utilisée dans les sauces, et les graines grillées vendues dans la rue.",
+        "Le tourteau et les fanes, qui servent à nourrir les animaux d’élevage."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Pourquoi alterner arachide et mil ?",
+      "enonce": "1) Pourquoi dit-on que l’arachide enrichit le sol ? 2) Quel avantage a une famille qui cultive à la fois du mil et de l’arachide ?",
+      "corrige_etapes": [
+        "1) L’arachide est une légumineuse : elle apporte de l’azote au sol, ce qui profite à la culture suivante.",
+        "2) Le mil nourrit la famille et l’arachide procure de l’argent. Si une culture échoue, l’autre limite les pertes.",
+        "La rotation maintient aussi la fertilité du champ sans acheter beaucoup d’engrais."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Un grenier à mil",
+      "enonce": "Une famille de 8 personnes mange en moyenne 1 kg de mil par jour pour toute la famille. 1) Combien de kilogrammes faut-il pour 30 jours ? 2) Et pour une année de 365 jours ? 3) Que se passe-t-il si la récolte est mauvaise ?",
+      "corrige_etapes": [
+        "1) $1 \\times 30 = 30$ kg de mil pour un mois.",
+        "2) $1 \\times 365 = 365$ kg pour une année entière.",
+        "3) Si la récolte est mauvaise, la réserve ne suffit pas : la famille doit acheter du mil au marché ou réduire ses repas, d’où l’intérêt de diversifier les cultures."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet : les cultures du Bassin",
+      "enonce": "Sujet : a) Quelle est la principale culture de rente du Bassin arachidier ? b) Quelle est la céréale de base ? c) Quelle différence y a-t-il entre culture vivrière et culture de rente ? d) Pourquoi l’arachide est-elle bonne pour le sol ?",
+      "corrige_etapes": [
+        "a) L’arachide. b) Le mil, appelé souna ou sanio selon la durée du cycle.",
+        "c) La culture vivrière sert d’abord à nourrir la famille ; la culture de rente est destinée à être vendue.",
+        "d) L’arachide est une légumineuse : elle enrichit le sol en azote, ce qui prépare la culture suivante."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "L’arachide est cultivée surtout :",
+      "options": [
+        "pour être vendue",
+        "pour décorer",
+        "pour la pêche",
+        "pour le bois"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est la culture de rente."
+    },
+    {
+      "question": "Les gousses d’arachide mûrissent :",
+      "options": [
+        "sous terre",
+        "dans les arbres",
+        "dans l’eau",
+        "sur le toit"
+      ],
+      "correctIndex": 0,
+      "explanation": "La fleur s’enfonce dans le sol."
+    },
+    {
+      "question": "Le mil est :",
+      "options": [
+        "une céréale vivrière",
+        "une légumineuse de rente",
+        "un arbre",
+        "un fruit"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il nourrit la famille."
+    },
+    {
+      "question": "Le mil précoce s’appelle :",
+      "options": [
+        "souna",
+        "sanio",
+        "kad",
+        "louma"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le sanio est le mil tardif."
+    },
+    {
+      "question": "Quelle plante est une légumineuse ?",
+      "options": [
+        "Le niébé",
+        "Le mil",
+        "Le sorgho",
+        "Le maïs"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le niébé, comme l’arachide."
+    },
+    {
+      "question": "Les semis ont lieu :",
+      "options": [
+        "au début de l’hivernage",
+        "en pleine saison sèche",
+        "en décembre",
+        "en février"
+      ],
+      "correctIndex": 0,
+      "explanation": "En juin-juillet, avec les premières pluies."
+    },
+    {
+      "question": "La récolte de l’arachide se fait en :",
+      "options": [
+        "octobre-novembre",
+        "février",
+        "avril",
+        "juin"
+      ],
+      "correctIndex": 0,
+      "explanation": "À la fin de l’hivernage."
+    },
+    {
+      "question": "Le sarclage consiste à :",
+      "options": [
+        "enlever les mauvaises herbes",
+        "récolter les gousses",
+        "semer",
+        "irriguer"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il se fait pendant l’hivernage."
+    },
+    {
+      "question": "Le tourteau est :",
+      "options": [
+        "un résidu qui nourrit le bétail",
+        "une boisson",
+        "un outil",
+        "un engrais chimique"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il reste après l’extraction de l’huile."
+    },
+    {
+      "question": "Alterner les cultures s’appelle :",
+      "options": [
+        "la rotation",
+        "la transhumance",
+        "l’exode",
+        "l’irrigation"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle protège la fertilité du sol."
+    },
+    {
+      "question": "Une agriculture qui dépend de la pluie est :",
+      "options": [
+        "pluviale",
+        "irriguée",
+        "industrielle",
+        "maritime"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle dépend de l’hivernage."
+    }
+  ],
+  "fiche_memo": [
+    "Arachide : légumineuse, culture de rente ; huile, pâte, tourteau, fanes.",
+    "Mil : céréale, culture vivrière de base ; souna (précoce) et sanio (tardif).",
+    "Autres cultures : niébé, sorgho, maïs, pastèque, bissap.",
+    "Calendrier : préparation en mai-juin, semis en juin-juillet, sarclage, récolte en octobre-novembre.",
+    "Saison sèche de novembre à mai : peu de travail agricole.",
+    "Rotation arachide-mil : l’arachide enrichit le sol en azote."
+  ],
+  "lexique": [
+    {
+      "terme": "Culture vivrière",
+      "definition": "Culture destinée à nourrir la famille."
+    },
+    {
+      "terme": "Culture de rente",
+      "definition": "Culture destinée à être vendue."
+    },
+    {
+      "terme": "Légumineuse",
+      "definition": "Plante qui enrichit le sol en azote (arachide, niébé)."
+    },
+    {
+      "terme": "Hivernage",
+      "definition": "Saison des pluies, de juin à octobre environ."
+    },
+    {
+      "terme": "Sarclage",
+      "definition": "Désherbage du champ pendant la croissance."
+    },
+    {
+      "terme": "Rotation",
+      "definition": "Alternance des cultures sur un même champ."
+    },
+    {
+      "terme": "Tourteau",
+      "definition": "Résidu de l’huile d’arachide, aliment du bétail."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’une culture de rente ?",
+      "back": "Une culture faite pour être vendue."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’une culture vivrière ?",
+      "back": "Une culture faite pour nourrir la famille."
+    },
+    {
+      "tag": "Exemple",
+      "front": "Quelle est la céréale de base du Bassin ?",
+      "back": "Le mil (souna ou sanio)."
+    },
+    {
+      "tag": "Fait",
+      "front": "Pourquoi l’arachide enrichit-elle le sol ?",
+      "back": "C’est une légumineuse qui apporte de l’azote."
+    },
+    {
+      "tag": "Date",
+      "front": "Quand sème-t-on ?",
+      "back": "En juin-juillet, aux premières pluies."
+    },
+    {
+      "tag": "Date",
+      "front": "Quand récolte-t-on ?",
+      "back": "En octobre-novembre."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Le Bassin arachidier",
+  "resume_court": "Connaître l’arachide, le mil et les autres cultures du Bassin arachidier, distinguer culture de rente et culture vivrière, et suivre le calendrier d’une année agricole, des semis de juin à la récolte d’octobre.",
+  "schemas": [
+    {
+      "id": "6g-02-cultures",
+      "titre": "Culture de rente, cultures vivrières et calendrier agricole",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des cultures du Bassin arachidier : cultures de rente avec l’arachide, cultures vivrières avec le mil, le sorgho, le niébé et le maïs, et calendrier agricole de la préparation en mai à la récolte en octobre-novembre\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les cultures du Bassin arachidier</text>\n  <rect x=\"20\" y=\"40\" width=\"335\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"187\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Culture de rente</text><text x=\"187\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">L’arachide</text><text x=\"187\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">vendue pour gagner de l’argent</text><text x=\"187\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">huile, pâte, graines, tourteaux</text><text x=\"187\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">légumineuse : enrichit le sol</text>\n  <rect x=\"365\" y=\"40\" width=\"335\" height=\"120\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"532\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Cultures vivrières</text><text x=\"532\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">mil, sorgho, maïs, niébé</text><text x=\"532\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">d’abord pour nourrir la famille</text><text x=\"532\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">couscous, bouillie, sauces</text><text x=\"532\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">le mil : céréale de base</text>\n  <text x=\"360\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Le calendrier de l’année agricole</text>\n  <rect x=\"20\" y=\"204\" width=\"125\" height=\"56\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"82\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Mai – juin</text><text x=\"82\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">préparer les champs</text>\n  <line x1=\"147\" y1=\"232\" x2=\"147\" y2=\"232\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"147,224 161,232 147,240\" fill=\"#0F172A\"/>\n  <rect x=\"163\" y=\"204\" width=\"125\" height=\"56\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"225\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Juin – juillet</text><text x=\"225\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">premières pluies : semis</text>\n  <line x1=\"290\" y1=\"232\" x2=\"290\" y2=\"232\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"290,224 304,232 290,240\" fill=\"#0F172A\"/>\n  <rect x=\"306\" y=\"204\" width=\"125\" height=\"56\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"368\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Juillet – sept.</text><text x=\"368\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">sarclage, croissance</text>\n  <line x1=\"433\" y1=\"232\" x2=\"433\" y2=\"232\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"433,224 447,232 433,240\" fill=\"#0F172A\"/>\n  <rect x=\"449\" y=\"204\" width=\"125\" height=\"56\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"511\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Oct. – nov.</text><text x=\"511\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">récolte, séchage</text>\n  <rect x=\"584\" y=\"204\" width=\"116\" height=\"56\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"642\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Nov. – mai</text><text x=\"642\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">saison sèche</text>\n  <rect x=\"20\" y=\"280\" width=\"680\" height=\"36\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"303\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Mil et arachide sont souvent alternés d’une année à l’autre sur le même champ : c’est la rotation</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "L’arachide est la culture de rente : on la vend."
+        },
+        {
+          "num": 2,
+          "label": "Le mil, le sorgho, le maïs et le niébé nourrissent la famille."
+        },
+        {
+          "num": 3,
+          "label": "Le calendrier va de la préparation des champs en mai à la récolte d’octobre-novembre."
+        }
+      ]
+    }
+  ]
+}

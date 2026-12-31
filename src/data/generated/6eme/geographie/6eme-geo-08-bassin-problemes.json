@@ -1,0 +1,459 @@
+{
+  "id": "6eme-geo-08-bassin-problemes",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 8,
+  "titre_chapitre": "Les problèmes et les perspectives",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Citer les quatre grands problèmes du Bassin arachidier.",
+    "Expliquer le lien entre cause et conséquence.",
+    "Proposer des solutions adaptées.",
+    "Présenter l’importance de la protection des sols et des arbres."
+  ],
+  "prerequis": [
+    "Connaître les cultures et le climat du Bassin.",
+    "Savoir distinguer cause et conséquence."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Un sol épuisé est un sol :",
+      "options": [
+        "qui a perdu ses éléments fertiles",
+        "couvert de neige",
+        "toujours inondé",
+        "transformé en montagne"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les cultures répétées l’appauvrissent."
+    },
+    {
+      "question": "Planter des arbres s’appelle :",
+      "options": [
+        "le reboisement",
+        "le sarclage",
+        "le battage",
+        "l’exode rural"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les arbres protègent le sol du vent et de l’eau."
+    },
+    {
+      "question": "Le compost est :",
+      "options": [
+        "un engrais naturel fait de déchets végétaux",
+        "un carburant",
+        "un tissu",
+        "un outil"
+      ],
+      "correctIndex": 0,
+      "explanation": "On le fabrique avec des feuilles et des déchets de cuisine."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Les problèmes du Bassin arachidier",
+      "introduction": [
+        "Le Bassin arachidier a longtemps été le cœur de l’économie sénégalaise. Mais depuis plusieurs décennies, ses habitants rencontrent de graves difficultés : un problème en entraîne souvent un autre, et c’est toute la vie du paysan qui devient plus fragile."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Des sols épuisés",
+          "contenu": [
+            "Pendant des décennies, on a cultivé l’arachide et le mil sur les mêmes champs, année après année, sans laisser le sol se reposer. Le sol perd peu à peu ses éléments nutritifs : on dit qu’il est **épuisé**. Le vent et la pluie emportent la couche fertile de surface, c’est l’**érosion**. Les rendements, c’est-à-dire la quantité récoltée par hectare, baissent : un champ qui donnait autrefois 1 000 kg d’arachide à l’hectare en donne parfois moins de 700.",
+            "Cet épuisement a plusieurs causes. La population augmente, donc les familles raccourcissent les jachères pour cultiver davantage. Les arbres sont coupés pour le bois de chauffe ou pour agrandir les champs, ce qui laisse le sol nu. Enfin, les engrais sont chers, et beaucoup de paysans n’ont pas les moyens d’en acheter assez."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Des pluies irrégulières et un sol qui se salit",
+          "contenu": [
+            "Dans le Bassin, la pluie est capricieuse. Certaines années, les premières pluies arrivent tard ; d’autres, elles s’arrêtent trop tôt, au moment où les plants ont besoin d’eau. Depuis les grandes sécheresses des années 1970, la pluie a globalement diminué et la saison humide s’est raccourcie. Une mauvaise pluie provoque une mauvaise récolte, et il arrive que des familles n’aient pas de quoi manger toute l’année.",
+            "Dans le Sine-Saloum, un autre problème s’ajoute : la **salinisation**. L’eau salée de l’océan remonte dans les bras du Saloum et se mêle à l’eau douce. Quand elle s’évapore, elle laisse du sel dans le sol, et ces terres, appelées **tannes**, deviennent trop salées pour être cultivées. De grandes surfaces autrefois utiles à l’agriculture sont ainsi perdues."
+          ],
+          "attention": "Méthode et pièges fréquents : pour un problème de géographie, distingue toujours la cause (pourquoi cela arrive), la conséquence (ce que cela provoque) et la solution (ce que l’on peut faire). Dans un calcul de baisse, soustrais l’ancienne et la nouvelle valeur, puis divise par l’ancienne valeur pour obtenir un pourcentage.",
+          "exemples_resolus": [
+            {
+              "titre": "Mesurer la baisse des rendements",
+              "enonce": "Un champ de 4 hectares donnait 1 000 kg d’arachide à l’hectare. Aujourd’hui il donne 700 kg à l’hectare. De combien le rendement a-t-il baissé, et quelle récolte totale perd-on ?",
+              "etapes": [
+                "Baisse du rendement : $1\\,000 - 700 = 300$ kg par hectare.",
+                "Perte sur le champ : $300 \\times 4 = 1\\,200$ kg.",
+                "En pourcentage : $300 \\div 1\\,000 = 0{,}3$, soit 30 %."
+              ],
+              "conclusion": "Le rendement a baissé de 300 kg par hectare, soit 30 %, et la famille perd 1 200 kg de graines chaque année sur ce champ."
+            }
+          ]
+        },
+        {
+          "numero": "1.3",
+          "titre": "Un cercle vicieux",
+          "contenu": [
+            "Ces problèmes s’enchaînent et forment un **cercle vicieux**. Un sol épuisé donne peu ; le paysan, pour compenser, cultive plus de terre et raccourcit les jachères, ce qui épuise encore le sol. Un manque de pluie réduit la récolte ; sans argent, la famille ne peut pas acheter d’engrais ni de bonnes semences l’année suivante, et la récolte sera encore plus faible. Pour rompre ce cercle, il faut agir à la fois sur le sol, sur l’eau, sur les arbres et sur les revenus.",
+            "Comprendre ce mécanisme est le premier pas du géographe : on ne se contente pas de décrire un problème, on cherche ses causes et ses liens avec les autres."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6g-08-problemes"
+      ]
+    },
+    {
+      "titre": "Les conséquences et les solutions",
+      "introduction": [
+        "Ces difficultés ne touchent pas seulement les champs : elles modifient la vie des familles. Mais les habitants, l’État et les associations cherchent des solutions."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Des revenus qui baissent",
+          "contenu": [
+            "Quand les rendements baissent et que les prix restent bas, les revenus des paysans diminuent. Les familles s’endettent pour acheter des semences et du matériel, et certaines ne peuvent plus rembourser. Les jeunes, sans perspective au village, partent vers les villes ou vers l’étranger : c’est l’exode rural. Les campagnes perdent leurs bras valides, et les villes, comme Dakar, grandissent trop vite, avec des difficultés de logement et d’emploi.",
+            "Les conséquences sont aussi alimentaires : une mauvaise récolte entraîne des périodes de soudure, ce moment difficile de l’année, avant la récolte suivante, où les greniers sont vides. Les enfants sont alors plus fragiles, et l’école peut être abandonnée faute d’argent."
+          ],
+          "tableau": {
+            "titre": "Problème, cause et conséquence",
+            "headers": [
+              "Problème",
+              "Cause principale",
+              "Conséquence"
+            ],
+            "rows": [
+              [
+                "Sols épuisés",
+                "Cultures répétées, jachères trop courtes, déboisement",
+                "Rendements en baisse"
+              ],
+              [
+                "Pluies irrégulières",
+                "Climat sahélien, sécheresses",
+                "Mauvaises récoltes, soudure difficile"
+              ],
+              [
+                "Salinisation",
+                "Remontée d’eau salée dans le Saloum",
+                "Perte de terres cultivables (tannes)"
+              ],
+              [
+                "Revenus faibles",
+                "Faibles récoltes et prix bas",
+                "Endettement et exode rural"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Des solutions pour l’avenir",
+          "contenu": [
+            "Pour protéger les sols, de nombreux paysans réapprennent à laisser des jachères et à utiliser le **fumier** et le **compost**, un engrais naturel fabriqué avec des feuilles, des fanes et des déchets de cuisine qui pourrissent dans une fosse. Le **reboisement** consiste à planter des arbres, comme le **kad** (ou acacia albida) dont les feuilles tombent en hivernage et enrichissent le sol : on parle de **parcs agroforestiers**. Les arbres protègent aussi les champs du vent et de l’érosion.",
+            "Pour s’adapter à la pluie, on utilise des variétés d’arachide et de mil à **cycle court**, qui mûrissent en moins de temps. Dans le Sine-Saloum, des **digues anti-sel** retiennent l’eau de mer. Enfin, pour garantir des revenus plus réguliers, on **diversifie** : on cultive aussi du niébé, de la pastèque, du sorgho, du maraîchage en saison sèche, on élève des volailles, on transforme sur place et on vend directement aux marchés. Chaque famille ne dépend ainsi plus d’une seule culture.",
+            "Ces efforts sont soutenus par l’État, par des associations et par des écoles d’agriculture : des techniciens conseillent les paysans, distribuent des semences améliorées et organisent des journées de plantation d’arbres. Le Sénégal participe aussi au grand projet africain de la **Grande Muraille Verte**, une bande d’arbres plantée au sud du Sahara pour freiner l’avancée du désert. Mais rien ne remplace l’engagement des habitants eux-mêmes, qui protègent leurs arbres et leurs sols au quotidien."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Cause ou conséquence",
+      "enonce": "Classe chaque phrase en cause ou en conséquence : a) les jachères sont trop courtes ; b) les rendements baissent ; c) les arbres sont coupés ; d) les jeunes partent en ville.",
+      "corrige_etapes": [
+        "a) Cause de l’épuisement des sols.",
+        "b) Conséquence de l’épuisement des sols.",
+        "c) Cause de l’érosion. d) Conséquence des mauvais revenus : les jeunes partent en ville (exode rural)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Solutions",
+      "enonce": "Associe chaque problème à une solution : a) sol épuisé ; b) érosion par le vent ; c) revenus trop faibles. Solutions : 1) planter des arbres ; 2) diversifier et transformer ; 3) fumier, compost et jachère.",
+      "corrige_etapes": [
+        "a) Sol épuisé : 3) le fumier, le compost et la jachère redonnent de la fertilité.",
+        "b) Érosion par le vent : 1) planter des arbres, qui protègent le sol.",
+        "c) Revenus trop faibles : 2) diversifier les cultures et transformer les récoltes sur place."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Le reboisement",
+      "enonce": "Explique en deux phrases pourquoi planter des arbres aide les paysans du Bassin.",
+      "corrige_etapes": [
+        "Les arbres retiennent le sol avec leurs racines et le protègent du vent et de la pluie.",
+        "Certains, comme le kad, enrichissent la terre avec leurs feuilles et donnent de l’ombre, du bois et du fourrage."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Calculer une perte",
+      "enonce": "Un paysan cultive 3 hectares. Le rendement passe de 900 kg à 600 kg par hectare. 1) Calcule la baisse par hectare. 2) Calcule la perte totale. 3) Avec le kilogramme à 250 FCFA, quelle perte de revenu cela représente-t-il ?",
+      "corrige_etapes": [
+        "1) Baisse par hectare : $900 - 600 = 300$ kg.",
+        "2) Perte totale : $300 \\times 3 = 900$ kg.",
+        "3) Perte de revenu : $900 \\times 250 = 225\\,000$ FCFA."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "La salinisation",
+      "enonce": "Explique ce qu’est la salinisation, où elle se produit dans le Bassin, et propose une solution.",
+      "corrige_etapes": [
+        "La salinisation est l’augmentation de la quantité de sel dans le sol ou dans l’eau.",
+        "Elle se produit surtout dans le Sine-Saloum, où l’eau salée de l’océan remonte dans les bras du Saloum et laisse du sel sur les terres, appelées tannes.",
+        "Une solution consiste à construire des digues anti-sel qui retiennent l’eau de mer, et à replanter des arbres."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet : les difficultés du Bassin arachidier",
+      "enonce": "Sujet : a) Cite trois problèmes du Bassin arachidier. b) Explique pourquoi les sols s’épuisent. c) Propose deux solutions. d) Pourquoi dit-on que diversifier les cultures protège les familles ?",
+      "corrige_etapes": [
+        "a) Les sols épuisés, les pluies irrégulières et la baisse des revenus (ou la salinisation).",
+        "b) On cultive les mêmes champs sans jachère, on coupe les arbres, et le vent et la pluie emportent la couche fertile.",
+        "c) Planter des arbres et utiliser le compost ou le fumier ; installer des digues anti-sel ou semer des variétés à cycle court.",
+        "d) Si une culture échoue, les autres permettent à la famille de se nourrir et de garder des revenus."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "L’érosion est :",
+      "options": [
+        "l’enlèvement de la terre fertile par le vent et l’eau",
+        "la pousse des arbres",
+        "la fabrication de l’huile",
+        "l’arrivée de la pluie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle appauvrit les champs."
+    },
+    {
+      "question": "Un sol épuisé donne :",
+      "options": [
+        "de faibles rendements",
+        "de très fortes récoltes",
+        "de l’eau douce",
+        "de la neige"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il a perdu ses éléments nutritifs."
+    },
+    {
+      "question": "Le reboisement consiste à :",
+      "options": [
+        "planter des arbres",
+        "couper des arbres",
+        "creuser des puits",
+        "vendre du bétail"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les arbres protègent le sol."
+    },
+    {
+      "question": "Le kad est :",
+      "options": [
+        "un arbre qui enrichit le sol",
+        "un outil",
+        "un marché",
+        "une usine"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il perd ses feuilles en hivernage et fertilise le champ."
+    },
+    {
+      "question": "Les tannes sont :",
+      "options": [
+        "des terres devenues trop salées",
+        "des forêts",
+        "des fleuves",
+        "des villes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le sel les rend impropres à la culture."
+    },
+    {
+      "question": "Le compost est fabriqué avec :",
+      "options": [
+        "des déchets végétaux",
+        "du sable",
+        "du plastique",
+        "de l’essence"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il pourrit dans une fosse et devient un engrais."
+    },
+    {
+      "question": "Diversifier les cultures permet de :",
+      "options": [
+        "réduire les risques",
+        "tout perdre",
+        "supprimer la pluie",
+        "fermer les marchés"
+      ],
+      "correctIndex": 0,
+      "explanation": "On ne dépend pas d’une seule récolte."
+    },
+    {
+      "question": "La période de soudure est :",
+      "options": [
+        "avant la récolte, quand les greniers sont vides",
+        "après la récolte",
+        "la nuit",
+        "un jour de marché"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est un moment difficile de l’année."
+    },
+    {
+      "question": "Les variétés à cycle court :",
+      "options": [
+        "mûrissent plus vite",
+        "poussent sans eau",
+        "sont toujours salées",
+        "servent de routes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elles s’adaptent mieux aux pluies courtes."
+    },
+    {
+      "question": "La baisse de la pluie date surtout :",
+      "options": [
+        "des grandes sécheresses des années 1970",
+        "des années 1700",
+        "de l’an 2500",
+        "de la préhistoire"
+      ],
+      "correctIndex": 0,
+      "explanation": "La saison humide s’est raccourcie."
+    },
+    {
+      "question": "L’exode rural est aggravé par :",
+      "options": [
+        "la baisse des revenus",
+        "l’abondance de la pluie",
+        "la construction d’écoles seulement",
+        "la fin du commerce"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les jeunes cherchent du travail ailleurs."
+    }
+  ],
+  "fiche_memo": [
+    "Quatre problèmes : sols épuisés, pluies irrégulières, salinisation, revenus qui baissent.",
+    "L’érosion enlève la couche fertile du sol ; les rendements baissent.",
+    "La salinisation touche surtout le Sine-Saloum : les terres salées s’appellent les tannes.",
+    "Solutions : jachère, fumier et compost, reboisement (kad), digues anti-sel.",
+    "Diversifier les cultures, transformer sur place et faire du maraîchage assurent des revenus plus réguliers.",
+    "La soudure est la période difficile avant la récolte suivante."
+  ],
+  "lexique": [
+    {
+      "terme": "Érosion",
+      "definition": "Enlèvement de la terre de surface par le vent ou l’eau."
+    },
+    {
+      "terme": "Rendement",
+      "definition": "Quantité récoltée par hectare."
+    },
+    {
+      "terme": "Salinisation",
+      "definition": "Augmentation de la quantité de sel dans le sol ou l’eau."
+    },
+    {
+      "terme": "Tanne",
+      "definition": "Terre devenue trop salée pour être cultivée."
+    },
+    {
+      "terme": "Reboisement",
+      "definition": "Plantation d’arbres sur un terrain dégarni."
+    },
+    {
+      "terme": "Compost",
+      "definition": "Engrais naturel fabriqué avec des déchets végétaux."
+    },
+    {
+      "terme": "Soudure",
+      "definition": "Période difficile avant la récolte, quand les réserves sont épuisées."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que l’érosion ?",
+      "back": "L’enlèvement de la terre fertile de surface par le vent ou l’eau."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que la salinisation ?",
+      "back": "L’augmentation du sel dans le sol ou l’eau."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un tanne ?",
+      "back": "Une terre devenue trop salée pour être cultivée."
+    },
+    {
+      "tag": "Solution",
+      "front": "Cite une solution à l’épuisement des sols.",
+      "back": "La jachère, le fumier ou le compost."
+    },
+    {
+      "tag": "Solution",
+      "front": "À quoi sert le reboisement ?",
+      "back": "À protéger le sol du vent et de l’érosion."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que diversifier ?",
+      "back": "Cultiver plusieurs produits pour ne pas dépendre d’une seule récolte."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Le Bassin arachidier",
+  "resume_court": "Identifier les principaux problèmes du Bassin arachidier (sols épuisés, pluies irrégulières, salinisation, baisse des revenus), comprendre leurs causes, et présenter des solutions : jachère, compost, reboisement, diversification et maraîchage.",
+  "schemas": [
+    {
+      "id": "6g-08-problemes",
+      "titre": "Problèmes et solutions du Bassin arachidier",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des problèmes du Bassin arachidier et de leurs solutions : sols épuisés, pluies irrégulières, salinisation et baisse des revenus face au reboisement, au compost, à la diversification et au maraîchage\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Problèmes et solutions dans le Bassin arachidier</text>\n  <rect x=\"20\" y=\"40\" width=\"320\" height=\"40\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"180\" y=\"65\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Problème : sols épuisés</text>\n  <line x1=\"340\" y1=\"60\" x2=\"366\" y2=\"60\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"366,52 380,60 366,68\" fill=\"#0F172A\"/>\n  <rect x=\"382\" y=\"40\" width=\"318\" height=\"40\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"541\" y=\"65\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Solution : jachère, compost, fumier</text>\n  <rect x=\"20\" y=\"92\" width=\"320\" height=\"40\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"180\" y=\"117\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Problème : pluies irrégulières</text>\n  <line x1=\"340\" y1=\"112\" x2=\"366\" y2=\"112\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"366,104 380,112 366,120\" fill=\"#0F172A\"/>\n  <rect x=\"382\" y=\"92\" width=\"318\" height=\"40\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"541\" y=\"117\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Solution : variétés à cycle court, mil</text>\n  <rect x=\"20\" y=\"144\" width=\"320\" height=\"40\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"180\" y=\"169\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Problème : sel dans les sols</text>\n  <line x1=\"340\" y1=\"164\" x2=\"366\" y2=\"164\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"366,156 380,164 366,172\" fill=\"#0F172A\"/>\n  <rect x=\"382\" y=\"144\" width=\"318\" height=\"40\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"541\" y=\"169\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Solution : digues anti-sel, reboisement</text>\n  <rect x=\"20\" y=\"196\" width=\"320\" height=\"40\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"180\" y=\"221\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Problème : revenus qui baissent</text>\n  <line x1=\"340\" y1=\"216\" x2=\"366\" y2=\"216\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"366,208 380,216 366,224\" fill=\"#0F172A\"/>\n  <rect x=\"382\" y=\"196\" width=\"318\" height=\"40\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"541\" y=\"221\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Solution : diversifier, transformer</text>\n  <rect x=\"20\" y=\"252\" width=\"680\" height=\"62\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"274\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Un Bassin arachidier plus durable demande :</text><text x=\"360\" y=\"294\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">protéger les sols, économiser l’eau, planter des arbres, former les jeunes</text><text x=\"360\" y=\"308\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">et mieux transformer et vendre les récoltes</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Chaque problème (sols épuisés, pluies irrégulières, sel, revenus) a des solutions adaptées."
+        },
+        {
+          "num": 2,
+          "label": "Les arbres, le compost et la jachère protègent les sols."
+        },
+        {
+          "num": 3,
+          "label": "Diversifier les cultures et transformer sur place assure des revenus plus réguliers."
+        }
+      ]
+    }
+  ]
+}

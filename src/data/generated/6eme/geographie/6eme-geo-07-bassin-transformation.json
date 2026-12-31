@@ -1,0 +1,463 @@
+{
+  "id": "6eme-geo-07-bassin-transformation",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 7,
+  "titre_chapitre": "La transformation des produits",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Définir transformer un produit agricole.",
+    "Distinguer transformation artisanale et industrielle.",
+    "Citer les produits dérivés de l’arachide.",
+    "Citer les principales ressources minières du Bassin."
+  ],
+  "prerequis": [
+    "Savoir décrire la culture de l’arachide.",
+    "Connaître les villes de Kaolack et de Thiès."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "L’huile d’arachide est obtenue en :",
+      "options": [
+        "pressant les graines",
+        "chauffant du sable",
+        "filtrant l’eau de mer",
+        "cuisant des poissons"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les graines sont pressées dans une huilerie."
+    },
+    {
+      "question": "Le tourteau est destiné surtout :",
+      "options": [
+        "au bétail",
+        "aux avions",
+        "aux téléphones",
+        "aux routes"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est un aliment riche en protéines."
+    },
+    {
+      "question": "Le sel marin s’obtient dans :",
+      "options": [
+        "les salines",
+        "les écoles",
+        "les gares",
+        "les stades"
+      ],
+      "correctIndex": 0,
+      "explanation": "On fait évaporer l’eau salée au soleil."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Transformer l’arachide",
+      "introduction": [
+        "Une graine d’arachide peut être mangée telle quelle, mais elle devient bien plus utile quand on la transforme. **Transformer** un produit, c’est lui faire subir des opérations pour obtenir un autre produit, qui a plus de valeur : la graine devient de l’huile, de la pâte ou de l’aliment pour le bétail."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "La transformation artisanale",
+          "contenu": [
+            "Dans les villages et les marchés, les femmes transforment l’arachide à la main ou avec de petites machines. Elles la **décortiquent**, c’est-à-dire qu’elles enlèvent la coque, puis la font griller et la pilent dans un mortier pour obtenir de la **pâte d’arachide**. Elles fabriquent aussi de l’huile à la presse manuelle, des **arachides grillées** vendues en petits sachets, et des sauces pour le **mafé**. D’autres produits viennent du mil et du maïs : le couscous, le **thiakry**, l’**araw** ou la farine de mil pour les bouillies.",
+            "Cette transformation artisanale emploie beaucoup de femmes et de jeunes, avec très peu d’argent investi. Elle donne des produits vendus localement, souvent le jour du marché. Mais elle est lente, fatigante et ne traite que de petites quantités."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "La transformation industrielle",
+          "contenu": [
+            "La plus grande part de la récolte commercialisée est traitée dans des **huileries**, qui sont des usines équipées de grandes machines. Les graines sont triées, décortiquées, broyées et pressées. On obtient d’un côté l’**huile brute**, qui est raffinée avant d’être vendue pour la cuisine, et de l’autre le **tourteau**, la matière solide qui reste après le pressage et qui sert à nourrir le bétail. L’industrie des huileries est installée surtout à **Kaolack**, à **Diourbel**, à Louga et à Ziguinchor, près des zones de production.",
+            "La transformation industrielle traite de très grandes quantités et fabrique des produits réguliers, vendus dans tout le pays et à l’étranger. Mais elle dépend de la qualité des récoltes : quand la pluie manque, les huileries n’ont pas assez de graines et tournent au ralenti. Une partie de l’arachide est aussi exportée sans transformation, ce qui fait perdre au pays une partie de la valeur ajoutée."
+          ],
+          "tableau": {
+            "titre": "Transformation artisanale et transformation industrielle",
+            "headers": [
+              "Critère",
+              "Artisanale",
+              "Industrielle"
+            ],
+            "rows": [
+              [
+                "Lieu",
+                "Village, marché, domicile",
+                "Huilerie, usine en ville"
+              ],
+              [
+                "Outils",
+                "Mortier, pilon, presse manuelle",
+                "Machines, presses, raffinerie"
+              ],
+              [
+                "Quantité traitée",
+                "Petite",
+                "Très grande"
+              ],
+              [
+                "Produits",
+                "Pâte, arachide grillée, huile locale",
+                "Huile raffinée, tourteau"
+              ],
+              [
+                "Emplois",
+                "Surtout des femmes, petits revenus",
+                "Ouvriers et techniciens salariés"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.3",
+          "titre": "Le circuit de la graine jusqu’à l’huilerie",
+          "contenu": [
+            "Le chemin d’une graine d’arachide est long. Après le battage, le paysan vend ses graines dans un **seccos**, un point de collecte installé dans le village ou au bord de la route. Des camions les emmènent ensuite vers l’huilerie la plus proche. Là, elles sont pesées, stockées dans de grands magasins, puis traitées. L’huile part en citernes ou en bidons vers les villes, les boutiques et les marchés ; le tourteau est ensaché et vendu aux éleveurs ou exporté.",
+            "Chaque étape fait travailler des personnes : les collecteurs, les chauffeurs, les manutentionnaires, les ouvriers de l’usine, les grossistes et les détaillants. La transformation de l’arachide forme donc une véritable **filière**, c’est-à-dire une chaîne d’activités qui relie le champ au consommateur. Quand une étape se bloque, par exemple un camion en panne ou un retard de paiement aux paysans, toute la filière en souffre."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6g-07-transformation"
+      ]
+    },
+    {
+      "titre": "Les autres ressources et industries",
+      "introduction": [
+        "Le Bassin arachidier ne vit pas que de l’arachide. Son sol et sa côte donnent d’autres richesses qui sont exploitées à l’échelle industrielle."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Le sel, les phosphates et le ciment",
+          "contenu": [
+            "Autour du Saloum, à **Kaolack**, des **salines** produisent du sel marin : on laisse l’eau salée s’évaporer au soleil dans de grands bassins, et il reste le sel, que l’on récolte, lave et conditionne. Ce sel est utilisé dans la cuisine et pour la conservation du poisson ; il est vendu dans tout le pays.",
+            "À l’ouest, près de Thiès, les gisements de **phosphates** de **Taïba** et de **Lam-Lam** sont exploités depuis longtemps. Le phosphate est une roche riche en phosphore. On la transforme en **engrais** qui fertilisent les champs, y compris ceux du Bassin arachidier, ou on l’exporte. Plus à l’ouest, dans la région de Dakar, des **cimenteries** transforment le calcaire en ciment pour les maisons et les routes. Ces industries emploient des milliers de personnes et font circuler de l’argent dans toute la région."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confonds pas les produits d’une huilerie (huile et tourteau) avec les produits de la transformation artisanale (pâte, arachides grillées). Pour un calcul de répartition, additionne les parts pour vérifier que tu retrouves le total. Enfin, un produit transformé a plus de valeur que la matière première : c’est la valeur ajoutée.",
+          "exemples_resolus": [
+            {
+              "titre": "Calculer la production d’huile",
+              "enonce": "Une huilerie reçoit 10 000 tonnes de graines d’arachide. On suppose qu’elle obtient 4 000 tonnes d’huile et le reste en tourteau. Combien de tonnes de tourteau produit-elle ?",
+              "etapes": [
+                "On calcule le reste : $10\\,000 - 4\\,000 = 6\\,000$ tonnes.",
+                "On vérifie : $4\\,000 + 6\\,000 = 10\\,000$ tonnes."
+              ],
+              "conclusion": "L’huilerie produit 6 000 tonnes de tourteau, destinées à nourrir le bétail ; il faut en réalité tenir compte des pertes, mais cet exemple simplifié permet de comprendre le principe."
+            }
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Des industries qui créent des emplois",
+          "contenu": [
+            "Les industries du Bassin créent des emplois dans les usines, mais aussi tout autour : transporteurs qui apportent les graines, commerçants qui vendent l’huile, ouvriers qui réparent les machines. Les villes où elles sont installées, comme Kaolack ou Thiès, grandissent plus vite que les autres.",
+            "Elles sont toutefois fragiles. Une mauvaise récolte, la chute du prix mondial de l’huile ou la concurrence des produits importés peuvent les mettre en difficulté. Beaucoup de Sénégalais souhaitent donc transformer davantage sur place, pour créer des emplois et garder la valeur ajoutée dans le pays. Les écoles de formation, les petites unités de transformation soutenues par des coopératives de femmes et l’amélioration des routes sont des pistes pour y arriver."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Les produits de l’arachide",
+      "enonce": "Cite trois produits obtenus à partir de l’arachide et indique pour chacun s’il est plutôt artisanal ou industriel.",
+      "corrige_etapes": [
+        "L’huile raffinée est un produit industriel, fabriqué dans les huileries.",
+        "Le tourteau est un produit industriel, utilisé pour nourrir le bétail.",
+        "La pâte d’arachide et les arachides grillées sont des produits artisanaux, préparés au village et vendus au marché."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Définir transformer",
+      "enonce": "Définis le mot transformer, puis explique pourquoi un produit transformé a plus de valeur qu’une matière première.",
+      "corrige_etapes": [
+        "Transformer, c’est faire subir à un produit des opérations pour obtenir un autre produit.",
+        "Le produit transformé demande du travail, des machines et de l’énergie, et il est plus facile à utiliser ou à vendre.",
+        "Cette différence de valeur entre le produit brut et le produit transformé s’appelle la valeur ajoutée."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Où transforme-t-on ?",
+      "enonce": "Associe chaque lieu à son activité : a) Kaolack, b) Taïba, c) Diourbel. Activités : 1) phosphates, 2) huilerie, 3) salines et huilerie.",
+      "corrige_etapes": [
+        "a) Kaolack : 3) salines et huilerie.",
+        "b) Taïba : 1) phosphates, utilisés pour fabriquer des engrais.",
+        "c) Diourbel : 2) huilerie, qui presse les graines d’arachide de la région."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Calculer la production",
+      "enonce": "Une huilerie reçoit 12 000 tonnes de graines. Elle obtient 4 800 tonnes d’huile. 1) Calcule la quantité de tourteau. 2) Quelle part de la production représente l’huile, en pourcentage ?",
+      "corrige_etapes": [
+        "1) Tourteau : $12\\,000 - 4\\,800 = 7\\,200$ tonnes.",
+        "2) Part de l’huile : $4\\,800 \\div 12\\,000 = 0{,}4$, soit 40 %.",
+        "Le tourteau représente donc 60 % de la production."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Artisanale ou industrielle",
+      "enonce": "Compare la transformation artisanale et industrielle de l’arachide : cite deux différences et un avantage de chacune.",
+      "corrige_etapes": [
+        "Différences : le lieu (village ou usine), les outils (pilon ou machines), la quantité traitée (petite ou très grande).",
+        "Avantage de l’artisanale : elle emploie beaucoup de femmes et demande peu d’argent.",
+        "Avantage de l’industrielle : elle traite de grandes quantités, fabrique des produits réguliers et crée des emplois salariés."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet : transformer l’arachide",
+      "enonce": "Sujet : a) Définis la transformation d’un produit agricole. b) Cite deux produits d’une huilerie. c) Nomme deux villes du Bassin où se trouvent des huileries. d) Pourquoi vaut-il mieux transformer l’arachide sur place que l’exporter brute ?",
+      "corrige_etapes": [
+        "a) Transformer, c’est faire subir des opérations à un produit pour obtenir un autre produit de plus grande valeur.",
+        "b) L’huile et le tourteau.",
+        "c) Kaolack et Diourbel.",
+        "d) La transformation sur place crée des emplois, donne des produits plus chers et garde la valeur ajoutée dans le pays."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Transformer un produit, c’est :",
+      "options": [
+        "lui faire subir des opérations",
+        "le jeter",
+        "le cacher",
+        "le peindre"
+      ],
+      "correctIndex": 0,
+      "explanation": "On obtient un nouveau produit."
+    },
+    {
+      "question": "L’huile d’arachide s’obtient en :",
+      "options": [
+        "pressant les graines",
+        "coupant le mil",
+        "pêchant des poissons",
+        "cuisant du sel"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dans une huilerie ou à la presse manuelle."
+    },
+    {
+      "question": "Le tourteau sert surtout à :",
+      "options": [
+        "nourrir le bétail",
+        "fabriquer des routes",
+        "faire du ciment",
+        "alimenter les trains"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il est riche en protéines."
+    },
+    {
+      "question": "Une huilerie est :",
+      "options": [
+        "une usine qui presse les graines",
+        "un marché de bétail",
+        "un port",
+        "une école"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle produit de l’huile et du tourteau."
+    },
+    {
+      "question": "Le sel marin est produit dans :",
+      "options": [
+        "les salines",
+        "les forêts",
+        "les champs de mil",
+        "les gares"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’eau salée s’évapore au soleil."
+    },
+    {
+      "question": "Les phosphates de Taïba servent à fabriquer :",
+      "options": [
+        "des engrais",
+        "des téléphones",
+        "des bateaux",
+        "du papier"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils fertilisent les champs."
+    },
+    {
+      "question": "Décortiquer l’arachide, c’est :",
+      "options": [
+        "enlever la coque",
+        "la planter",
+        "la vendre",
+        "l’arroser"
+      ],
+      "correctIndex": 0,
+      "explanation": "On sépare la graine de la coque."
+    },
+    {
+      "question": "La pâte d’arachide est un produit :",
+      "options": [
+        "artisanal",
+        "minier",
+        "maritime uniquement",
+        "aérien"
+      ],
+      "correctIndex": 0,
+      "explanation": "Préparé au mortier ou à la machine."
+    },
+    {
+      "question": "Kaolack est connue pour :",
+      "options": [
+        "ses salines et ses huileries",
+        "son volcan",
+        "ses glaciers",
+        "ses mines d’or"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sur les bords du Saloum."
+    },
+    {
+      "question": "La valeur ajoutée est :",
+      "options": [
+        "la valeur gagnée par la transformation",
+        "une taxe",
+        "un puits",
+        "un marché"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un produit transformé vaut plus que la matière brute."
+    },
+    {
+      "question": "Si la récolte est mauvaise, les huileries :",
+      "options": [
+        "manquent de graines",
+        "produisent plus",
+        "ferment à jamais",
+        "se déplacent"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elles tournent au ralenti."
+    }
+  ],
+  "fiche_memo": [
+    "Transformer, c’est obtenir un nouveau produit de plus grande valeur.",
+    "L’arachide donne de l’huile, du tourteau (aliment du bétail), de la pâte et des arachides grillées.",
+    "Artisanale : au village, à la main ; industrielle : en usine, avec des machines.",
+    "Huileries du Bassin : Kaolack, Diourbel (aussi Louga et Ziguinchor).",
+    "Autres richesses : sel de Kaolack, phosphates de Taïba et de Lam-Lam.",
+    "Les phosphates deviennent des engrais ; le tourteau nourrit le bétail."
+  ],
+  "lexique": [
+    {
+      "terme": "Transformation",
+      "definition": "Ensemble des opérations qui changent un produit en un autre."
+    },
+    {
+      "terme": "Huilerie",
+      "definition": "Usine qui presse les graines pour obtenir de l’huile."
+    },
+    {
+      "terme": "Tourteau",
+      "definition": "Résidu solide du pressage, aliment du bétail."
+    },
+    {
+      "terme": "Saline",
+      "definition": "Bassin où l’on fait évaporer l’eau de mer pour récolter le sel."
+    },
+    {
+      "terme": "Phosphate",
+      "definition": "Roche riche en phosphore, utilisée pour les engrais."
+    },
+    {
+      "terme": "Valeur ajoutée",
+      "definition": "Valeur gagnée par un produit grâce à la transformation."
+    },
+    {
+      "terme": "Décortiquer",
+      "definition": "Enlever la coque d’une graine."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’une huilerie ?",
+      "back": "Une usine qui presse les graines pour obtenir de l’huile et du tourteau."
+    },
+    {
+      "tag": "Définition",
+      "front": "À quoi sert le tourteau ?",
+      "back": "À nourrir le bétail."
+    },
+    {
+      "tag": "Lieu",
+      "front": "Où trouve-t-on des salines dans le Bassin ?",
+      "back": "À Kaolack, sur le Saloum."
+    },
+    {
+      "tag": "Lieu",
+      "front": "Où exploite-t-on des phosphates ?",
+      "back": "À Taïba et à Lam-Lam, près de Thiès."
+    },
+    {
+      "tag": "Comparaison",
+      "front": "Que veut dire transformation artisanale ?",
+      "back": "Une transformation faite à la main, au village, en petites quantités."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que la valeur ajoutée ?",
+      "back": "La valeur gagnée par un produit grâce à sa transformation."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Le Bassin arachidier",
+  "resume_court": "Distinguer la transformation artisanale et industrielle de l’arachide, citer les produits obtenus (huile, tourteau, pâte), les huileries du Bassin, et présenter les autres industries liées aux ressources du sol et de la mer (sel, phosphates).",
+  "schemas": [
+    {
+      "id": "6g-07-transformation",
+      "titre": "La transformation de l’arachide et les autres industries du Bassin",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la transformation de l’arachide : la graine donne l’huile, le tourteau et les fanes ; transformation artisanale au village et industrielle dans les huileries de Kaolack et de Diourbel\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Du champ à l’assiette : la transformation de l’arachide</text>\n  <rect x=\"14\" y=\"50\" width=\"150\" height=\"90\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"89\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Arachide</text><text x=\"89\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">gousses</text><text x=\"89\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">récoltées</text><text x=\"89\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">et battues</text>\n  <line x1=\"164\" y1=\"95\" x2=\"186\" y2=\"95\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"186,87 200,95 186,103\" fill=\"#0F172A\"/>\n  <rect x=\"202\" y=\"50\" width=\"160\" height=\"90\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"282\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Transformation</text><text x=\"282\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">artisanale ou</text><text x=\"282\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">industrielle</text><text x=\"282\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">décorticage, pressage</text>\n  <line x1=\"362\" y1=\"95\" x2=\"384\" y2=\"95\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"384,87 398,95 384,103\" fill=\"#0F172A\"/>\n  <rect x=\"400\" y=\"38\" width=\"306\" height=\"36\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"553\" y=\"61\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Huile : cuisine, savon, huilerie</text>\n  <rect x=\"400\" y=\"82\" width=\"306\" height=\"36\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"553\" y=\"105\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Tourteau : aliment du bétail</text>\n  <rect x=\"400\" y=\"126\" width=\"306\" height=\"36\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"553\" y=\"149\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Pâte, arachide grillée, confiseries</text>\n  <rect x=\"20\" y=\"184\" width=\"330\" height=\"62\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"185\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Transformation artisanale</text><text x=\"185\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pilon, mortier, presse manuelle</text>\n  <rect x=\"370\" y=\"184\" width=\"330\" height=\"62\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"535\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Transformation industrielle</text><text x=\"535\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">huileries de Kaolack et de Diourbel</text>\n  <rect x=\"20\" y=\"262\" width=\"680\" height=\"46\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"282\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Autres industries du Bassin : salines de Kaolack, phosphates de Taïba et de Lam-Lam</text><text x=\"360\" y=\"299\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">engrais, ciment, sel marin</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "La graine d’arachide est transformée en huile, en tourteau ou en pâte."
+        },
+        {
+          "num": 2,
+          "label": "La transformation artisanale se fait au village ; la transformation industrielle dans les huileries."
+        },
+        {
+          "num": 3,
+          "label": "Les salines et les phosphates complètent les richesses du Bassin."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,458 @@
+{
+  "id": "6eme-geo-06-bassin-rurales",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 6,
+  "titre_chapitre": "Les activités rurales",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Ordonner les étapes de la culture de l’arachide.",
+    "Citer les outils traditionnels et la culture attelée.",
+    "Montrer le lien entre agriculture et élevage.",
+    "Expliquer comment le paysan vend sa récolte."
+  ],
+  "prerequis": [
+    "Connaître le calendrier agricole du Bassin arachidier.",
+    "Savoir lire un tableau simple."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Le sarclage consiste à :",
+      "options": [
+        "arracher les mauvaises herbes",
+        "récolter les graines",
+        "creuser un puits",
+        "construire une route"
+      ],
+      "correctIndex": 0,
+      "explanation": "On l’effectue entre le semis et la récolte."
+    },
+    {
+      "question": "Les semis se font :",
+      "options": [
+        "après les premières pluies",
+        "en pleine saison sèche",
+        "en plein hiver au Nord",
+        "la nuit seulement"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il faut que la terre soit humide."
+    },
+    {
+      "question": "La principale activité des habitants du Bassin est :",
+      "options": [
+        "l’agriculture",
+        "l’exploitation d’un volcan",
+        "la pêche en haute mer",
+        "la chasse à la baleine"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surtout l’arachide et le mil."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "L’agriculture : du semis à la vente",
+      "introduction": [
+        "L’agriculture occupe la grande majorité des familles du Bassin arachidier. Son rythme est dicté par la pluie : tout le travail de l’année se concentre pendant l’hivernage et les semaines qui le précèdent ou le suivent."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les étapes de la culture de l’arachide",
+          "contenu": [
+            "La culture de l’arachide suit un calendrier précis. En **mai et juin**, on prépare le sol : on enlève les herbes et les souches, on répand le fumier, on laboure ou on gratte le sol avec la houe. Après les premières pluies, en **juin et juillet**, on **sème** : les graines sont enfouies à quelques centimètres de profondeur, en lignes régulières. Il faut semer au bon moment, car des graines mises en terre trop tôt, avant que la pluie soit installée, peuvent sécher et ne pas lever.",
+            "Pendant l’hivernage, le **sarclage** est le travail le plus important : on arrache les mauvaises herbes qui étouffent les plants et volent l’eau. On le fait en général deux fois, en **juillet et août**. À la fin des pluies, en **octobre et novembre**, vient la **récolte** : on arrache les plants avec leurs gousses, on les laisse sécher au soleil, puis on les empile en **meules** pour éviter que la pluie ou l’humidité ne pourrissent les gousses. Enfin, le **battage** détache les graines des gousses, avant la vente."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les outils et la force de travail",
+          "contenu": [
+            "La plupart des cultivateurs travaillent avec des outils simples : la **houe** et la **daba** pour gratter le sol, le **semoir** pour poser les graines, la **faucille** pour couper le mil. Beaucoup de familles possèdent aussi une **charrue** ou un semoir tiré par un cheval, un âne ou un bœuf : c’est la **culture attelée**, qui permet de travailler plus de surface en moins de temps. Quelques grosses exploitations utilisent des tracteurs, mais ils restent rares.",
+            "Le travail est surtout familial : hommes, femmes et enfants participent, chacun selon ses forces. Les hommes labourent et sèment les grandes parcelles d’arachide et de mil. Les femmes cultivent souvent leurs propres parcelles de niébé, de maïs ou de légumes, et participent au sarclage et à la récolte. Pendant les semaines de pointe, des voisins s’entraident, ou l’on embauche des journaliers venus d’autres villages."
+          ],
+          "attention": "Méthode et pièges fréquents : respecte l’ordre des étapes (préparation, semis, sarclage, récolte, séchage, battage). Dans un calcul de revenu, multiplie d’abord pour obtenir la quantité totale, puis par le prix, et n’oublie pas l’unité (kg, FCFA). Un revenu brut n’est pas un bénéfice : il faut retirer les dépenses.",
+          "exemples_resolus": [
+            {
+              "titre": "Calculer une récolte",
+              "enonce": "Un paysan cultive 5 hectares d’arachide et obtient 800 kilogrammes de graines par hectare. Quelle est sa récolte totale ? S’il vend le kilogramme 250 FCFA, quel revenu obtient-il ?",
+              "etapes": [
+                "Récolte totale : $5 \\times 800 = 4\\,000$ kg.",
+                "Revenu : $4\\,000 \\times 250 = 1\\,000\\,000$ FCFA."
+              ],
+              "conclusion": "Le paysan récolte 4 000 kg de graines et gagne 1 000 000 FCFA, avant de payer les semences, les engrais et la main-d’œuvre."
+            }
+          ]
+        },
+        {
+          "numero": "1.3",
+          "titre": "Le mil et les autres cultures",
+          "contenu": [
+            "À côté de l’arachide, le **mil** reste la base de l’alimentation. Il est semé à la même période, mais il demande moins d’eau et supporte mieux les années de pluie irrégulière. On le récolte plus tôt, dès septembre, en coupant les épis à la faucille. Après le battage au pilon, les grains sont transformés en farine, puis en couscous, en **lakh** ou en bouillie. Le **niébé** se cultive souvent entre les lignes de mil, ce qui économise la terre ; le **sorgho**, le maïs, le manioc et le bissap complètent les récoltes.",
+            "Cette diversité protège la famille : si l’arachide est mal vendue, le mil nourrit la maison ; si la pluie est faible, le niébé et le sorgho, plus résistants, sauvent une partie de la récolte. Les femmes jouent un rôle central dans ces cultures vivrières, ainsi que dans le petit maraîchage de saison sèche, autour des puits."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6g-06-calendrier"
+      ]
+    },
+    {
+      "titre": "L’élevage et la commercialisation",
+      "introduction": [
+        "L’agriculture ne vit pas seule : elle s’associe à l’élevage, et la récolte doit être vendue pour que la famille en tire un revenu."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "L’élevage et ses liens avec les cultures",
+          "contenu": [
+            "Presque toutes les familles du Bassin élèvent des animaux : bovins, moutons, chèvres, volailles, chevaux et ânes pour le transport et le labour. Ces animaux se nourrissent des herbes de la brousse, des jachères et des **fanes d’arachide**, c’est-à-dire des tiges et des feuilles séchées qui restent après la récolte. Les fanes sont un fourrage précieux pendant la saison sèche, quand l’herbe manque.",
+            "L’élevage rend aussi service aux cultures : le **fumier** enrichit les champs de case, et un troupeau qui passe sur une jachère y laisse ses bouses, ce qui fertilise la terre pour la saison suivante. Les animaux fournissent enfin du lait, de la viande, et sont une épargne : en cas de besoin d’argent, on peut vendre un mouton ou un bœuf. Cette association de l’agriculture et de l’élevage s’appelle la **polyculture-élevage**."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "La vente de la récolte",
+          "contenu": [
+            "Le paysan garde une partie de sa récolte pour sa famille : le mil, le niébé et une partie de l’arachide servent à l’alimentation et aux semences de l’année suivante. Le reste est vendu. L’arachide était autrefois achetée à un prix fixé par l’État ; aujourd’hui, le prix dépend en partie du marché, et les graines sont vendues aux **commerçants**, aux collecteurs ou directement aux **huileries**, qui les transforment.",
+            "Le paysan est donc dépendant de deux incertitudes : la pluie, qui décide de la récolte, et le prix, qui décide du revenu. Une année de bonne pluie mais de prix bas peut rapporter moins qu’une année de pluie moyenne et de prix élevé. C’est pourquoi de nombreuses familles diversifient leurs cultures et cherchent d’autres sources de revenus."
+          ],
+          "tableau": {
+            "titre": "Les cultures du Bassin et leur destination",
+            "headers": [
+              "Culture",
+              "Rôle principal",
+              "Destination"
+            ],
+            "rows": [
+              [
+                "Arachide",
+                "Culture de rente",
+                "Vendue aux commerçants et aux huileries"
+              ],
+              [
+                "Mil",
+                "Culture vivrière",
+                "Consommé par la famille"
+              ],
+              [
+                "Niébé",
+                "Culture vivrière",
+                "Consommé, vendu au marché"
+              ],
+              [
+                "Fanes d’arachide",
+                "Fourrage",
+                "Donné au bétail en saison sèche"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Ranger les étapes",
+      "enonce": "Range dans l’ordre les étapes de la culture de l’arachide : récolte, semis, sarclage, préparation du sol, battage, séchage en meules.",
+      "corrige_etapes": [
+        "1. Préparation du sol (mai–juin). 2. Semis (juin–juillet). 3. Sarclage (juillet–août).",
+        "4. Récolte (octobre–novembre). 5. Séchage en meules. 6. Battage des gousses.",
+        "Chaque étape suit le rythme de la pluie, du début de l’hivernage jusqu’à la saison sèche."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Les outils",
+      "enonce": "Cite deux outils manuels et un moyen de traction animale utilisés dans le Bassin arachidier, puis explique l’intérêt de la culture attelée.",
+      "corrige_etapes": [
+        "Outils manuels : la houe et la daba (ou le semoir manuel, ou la faucille).",
+        "Traction animale : une charrue ou un semoir tiré par un cheval, un âne ou un bœuf.",
+        "La culture attelée permet de cultiver une plus grande surface en moins de temps et avec moins de fatigue."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Le rôle des fanes",
+      "enonce": "Que sont les fanes d’arachide et à quoi servent-elles ?",
+      "corrige_etapes": [
+        "Les fanes sont les tiges et les feuilles de l’arachide, séchées après la récolte.",
+        "Elles servent de fourrage pour le bétail pendant la saison sèche, quand l’herbe de la brousse manque.",
+        "Elles relient donc l’agriculture à l’élevage : le champ nourrit les animaux, qui fertilisent ensuite les champs par leur fumier."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Calculer une récolte",
+      "enonce": "Une famille cultive 6 hectares d’arachide à 700 kg par hectare, puis vend toute sa récolte à 250 FCFA le kilogramme. 1) Calcule la récolte totale. 2) Calcule le revenu. 3) Elle a dépensé 400 000 FCFA pour les semences et les ouvriers : quel est son gain ?",
+      "corrige_etapes": [
+        "1) Récolte : $6 \\times 700 = 4\\,200$ kg.",
+        "2) Revenu : $4\\,200 \\times 250 = 1\\,050\\,000$ FCFA.",
+        "3) Gain : $1\\,050\\,000 - 400\\,000 = 650\\,000$ FCFA."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Pourquoi semer au bon moment ?",
+      "enonce": "Un paysan sème ses graines d’arachide en mai, avant les premières pluies. 1) Quel risque prend-il ? 2) Que doit-il attendre pour semer ? 3) Pourquoi le sarclage est-il nécessaire ensuite ?",
+      "corrige_etapes": [
+        "1) Les graines risquent de sécher au soleil ou d’être mangées avant de lever : il faudra peut-être ressemer.",
+        "2) Il doit attendre que les pluies soient bien installées et que le sol soit humide, vers juin ou juillet.",
+        "3) Les mauvaises herbes prennent l’eau et la lumière aux plants d’arachide ; en les arrachant, on protège la récolte."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet : agriculture et élevage dans le Bassin",
+      "enonce": "Sujet : a) Cite trois étapes de la culture de l’arachide dans l’ordre. b) Explique pourquoi les fanes sont utiles à l’élevage. c) Montre le lien entre le fumier et les champs de case. d) Pourquoi le revenu du paysan est-il incertain ?",
+      "corrige_etapes": [
+        "a) La préparation du sol, le semis, puis le sarclage (suivis de la récolte et du battage).",
+        "b) Les fanes nourrissent le bétail en saison sèche, quand l’herbe de la brousse manque.",
+        "c) Le fumier du bétail est épandu sur les champs de case : il enrichit le sol et permet de cultiver chaque année.",
+        "d) Il dépend de la pluie, qui peut être trop faible ou irrégulière, et du prix de vente, qui peut baisser."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "La première étape de la culture de l’arachide est :",
+      "options": [
+        "la préparation du sol",
+        "le battage",
+        "la vente",
+        "le séchage en meules"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle a lieu en mai et juin."
+    },
+    {
+      "question": "On sème après :",
+      "options": [
+        "les premières pluies",
+        "la fin de l’hivernage",
+        "la récolte",
+        "le battage"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il faut que la terre soit humide."
+    },
+    {
+      "question": "Le sarclage consiste à :",
+      "options": [
+        "arracher les mauvaises herbes",
+        "moissonner",
+        "creuser un puits",
+        "vendre les graines"
+      ],
+      "correctIndex": 0,
+      "explanation": "On le fait en juillet et août."
+    },
+    {
+      "question": "La récolte de l’arachide a lieu en :",
+      "options": [
+        "octobre–novembre",
+        "janvier",
+        "mars",
+        "mai"
+      ],
+      "correctIndex": 0,
+      "explanation": "À la fin de l’hivernage."
+    },
+    {
+      "question": "Une meule est :",
+      "options": [
+        "un tas de plants mis à sécher",
+        "un marché",
+        "un puits",
+        "un bateau"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle protège les gousses de l’humidité."
+    },
+    {
+      "question": "La culture attelée utilise :",
+      "options": [
+        "des animaux de trait",
+        "des fusées",
+        "des bateaux",
+        "des téléphériques"
+      ],
+      "correctIndex": 0,
+      "explanation": "Cheval, âne ou bœuf tirent la charrue."
+    },
+    {
+      "question": "Les fanes d’arachide servent à :",
+      "options": [
+        "nourrir le bétail",
+        "fabriquer de l’essence",
+        "construire des routes",
+        "filtrer l’eau"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elles sont données au bétail en saison sèche."
+    },
+    {
+      "question": "Le fumier sert à :",
+      "options": [
+        "fertiliser les champs",
+        "creuser les puits",
+        "faire les routes",
+        "éclairer la nuit"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il enrichit les champs de case."
+    },
+    {
+      "question": "Le mil est surtout une culture :",
+      "options": [
+        "vivrière",
+        "de rente",
+        "minière",
+        "maritime"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il nourrit la famille."
+    },
+    {
+      "question": "L’arachide est surtout vendue :",
+      "options": [
+        "aux commerçants et aux huileries",
+        "aux pêcheurs",
+        "aux marins",
+        "aux mineurs"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les huileries la transforment en huile."
+    },
+    {
+      "question": "Un revenu brut est :",
+      "options": [
+        "la somme gagnée avant les dépenses",
+        "la somme restant après impôts",
+        "une dette",
+        "un impôt"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pour obtenir le gain, il faut retirer les dépenses."
+    }
+  ],
+  "fiche_memo": [
+    "Étapes de l’arachide : préparation du sol, semis, sarclage, récolte, séchage en meules, battage.",
+    "On sème après les premières pluies, en juin et juillet.",
+    "La culture attelée utilise un cheval, un âne ou un bœuf pour tirer la charrue.",
+    "Les fanes d’arachide nourrissent le bétail en saison sèche.",
+    "Le fumier fertilise les champs de case : agriculture et élevage s’associent.",
+    "Le revenu du paysan dépend de la pluie et du prix de vente."
+  ],
+  "lexique": [
+    {
+      "terme": "Sarclage",
+      "definition": "Action d’arracher les mauvaises herbes entre les plants."
+    },
+    {
+      "terme": "Semis",
+      "definition": "Mise en terre des graines."
+    },
+    {
+      "terme": "Meule",
+      "definition": "Tas de plants d’arachide mis à sécher."
+    },
+    {
+      "terme": "Battage",
+      "definition": "Opération qui détache les graines des gousses."
+    },
+    {
+      "terme": "Culture attelée",
+      "definition": "Travail des champs avec des animaux de trait."
+    },
+    {
+      "terme": "Fanes",
+      "definition": "Tiges et feuilles séchées de l’arachide, fourrage pour le bétail."
+    },
+    {
+      "terme": "Houe",
+      "definition": "Outil à main pour gratter et ameublir le sol."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que le sarclage ?",
+      "back": "Arracher les mauvaises herbes qui gênent les plants."
+    },
+    {
+      "tag": "Ordre",
+      "front": "Quelle étape vient juste après le semis ?",
+      "back": "Le sarclage."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’une meule ?",
+      "back": "Un tas de plants d’arachide mis à sécher pour protéger les gousses."
+    },
+    {
+      "tag": "Définition",
+      "front": "Que sont les fanes ?",
+      "back": "Les tiges et feuilles séchées de l’arachide, qui nourrissent le bétail."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que la culture attelée ?",
+      "back": "Le travail des champs avec des animaux de trait."
+    },
+    {
+      "tag": "Calcul",
+      "front": "Comment calcule-t-on le revenu brut d’une récolte ?",
+      "back": "Quantité récoltée × prix de vente."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Le Bassin arachidier",
+  "resume_court": "Décrire les étapes de la culture de l’arachide et du mil, présenter l’élevage associé aux cultures, les outils utilisés, et expliquer comment la récolte est vendue.",
+  "schemas": [
+    {
+      "id": "6g-06-calendrier",
+      "titre": "Les étapes de la culture de l’arachide",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma du calendrier de l’arachide dans le Bassin arachidier : préparation du sol, semis, sarclage, récolte, séchage en meules et battage, avec le moment de l’année de chaque étape\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les étapes de la culture de l’arachide</text>\n  <rect x=\"14\" y=\"44\" width=\"104\" height=\"96\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"66\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"16\" font-weight=\"700\">1</text><text x=\"66\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Préparation</text><text x=\"66\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">du sol</text><text x=\"66\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">mai–juin</text>\n  <line x1=\"118\" y1=\"92\" x2=\"118\" y2=\"92\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"118,84 132,92 118,100\" fill=\"#0F172A\"/>\n  <rect x=\"134\" y=\"44\" width=\"104\" height=\"96\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"186\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"16\" font-weight=\"700\">2</text><text x=\"186\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Semis</text><text x=\"186\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">après les 1res pluies</text><text x=\"186\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">juin–juillet</text>\n  <line x1=\"238\" y1=\"92\" x2=\"238\" y2=\"92\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"238,84 252,92 238,100\" fill=\"#0F172A\"/>\n  <rect x=\"254\" y=\"44\" width=\"104\" height=\"96\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"306\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"16\" font-weight=\"700\">3</text><text x=\"306\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Sarclage</text><text x=\"306\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">arracher les herbes</text><text x=\"306\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">juillet–août</text>\n  <line x1=\"358\" y1=\"92\" x2=\"358\" y2=\"92\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"358,84 372,92 358,100\" fill=\"#0F172A\"/>\n  <rect x=\"374\" y=\"44\" width=\"104\" height=\"96\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"426\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"16\" font-weight=\"700\">4</text><text x=\"426\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Récolte</text><text x=\"426\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">arracher les plants</text><text x=\"426\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">octobre–novembre</text>\n  <line x1=\"478\" y1=\"92\" x2=\"478\" y2=\"92\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"478,84 492,92 478,100\" fill=\"#0F172A\"/>\n  <rect x=\"494\" y=\"44\" width=\"104\" height=\"96\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"546\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"16\" font-weight=\"700\">5</text><text x=\"546\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Séchage</text><text x=\"546\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">en meules</text><text x=\"546\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">novembre</text>\n  <line x1=\"598\" y1=\"92\" x2=\"598\" y2=\"92\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"598,84 612,92 598,100\" fill=\"#0F172A\"/>\n  <rect x=\"614\" y=\"44\" width=\"94\" height=\"96\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"661\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"16\" font-weight=\"700\">6</text><text x=\"661\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Battage</text><text x=\"661\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">et vente</text><text x=\"661\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">nov.–déc.</text>\n  <rect x=\"20\" y=\"164\" width=\"330\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"185\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Élevage associé</text><text x=\"185\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">bovins, ovins, chevaux, ânes</text><text x=\"185\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">fumier pour les champs, fanes pour le bétail</text>\n  <rect x=\"370\" y=\"164\" width=\"330\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"535\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Outils</text><text x=\"535\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">houe, daba, semoir, charrue attelée</text><text x=\"535\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">cheval ou âne pour tirer</text>\n  <rect x=\"20\" y=\"250\" width=\"680\" height=\"56\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Vente : le paysan vend ses graines aux commerçants et aux huileries</text><text x=\"360\" y=\"292\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">le revenu sert à acheter des vivres, des semences et à payer l’école</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "La préparation du sol a lieu avant les pluies, en mai et juin."
+        },
+        {
+          "num": 2,
+          "label": "Le semis suit les premières pluies ; le sarclage dure toute la saison des pluies."
+        },
+        {
+          "num": 3,
+          "label": "La récolte, le séchage en meules et le battage précèdent la vente aux commerçants et aux huileries."
+        }
+      ]
+    }
+  ]
+}

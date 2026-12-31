@@ -160832,6 +160832,3673 @@ export const GENERATED_CHAPTERS_RAW = [
     ]
   },
   {
+    "id": "6eme-geo-01-bassin-situation",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 1,
+    "titre_chapitre": "Étude de situation : localisation et carte",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Citer les quatre éléments d’une carte et expliquer leur rôle.",
+      "Calculer une distance réelle à partir de l’échelle d’une carte.",
+      "Situer le Bassin arachidier au Sénégal et citer ses régions.",
+      "Donner les limites du Bassin arachidier avec les points cardinaux."
+    ],
+    "prerequis": [
+      "Connaître les quatre points cardinaux.",
+      "Savoir multiplier un nombre par 25 ou par 20."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Dans quelle direction pointe le haut d’une carte, en général ?",
+        "options": [
+          "Le nord",
+          "Le sud",
+          "L’est",
+          "L’ouest"
+        ],
+        "correctIndex": 0,
+        "explanation": "Par convention, le nord est en haut."
+      },
+      {
+        "question": "Quelle plante a donné son nom au Bassin arachidier ?",
+        "options": [
+          "L’arachide",
+          "Le coton",
+          "Le cacao",
+          "Le blé"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’arachide y est cultivée depuis plus d’un siècle."
+      },
+      {
+        "question": "Quelle ville est la capitale du Sénégal ?",
+        "options": [
+          "Dakar",
+          "Kaolack",
+          "Thiès",
+          "Touba"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dakar est la capitale, à l’ouest du pays."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Savoir lire une carte",
+        "introduction": [
+          "Une **carte** est un dessin réduit d’un territoire, vu d’en haut. Pour la lire sans se tromper, le géographe regarde toujours quatre éléments, dans le même ordre. Cette méthode te servira pour tout le programme de géographie, de la 6ème à la Terminale."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les quatre éléments d’une carte",
+            "contenu": [
+              "Le **titre** dit de quoi parle la carte : « Les régions du Sénégal », « Les routes du Bassin arachidier ». Sans titre, on ne sait pas ce que l’on regarde. Ensuite vient l’**orientation** : une flèche ou une rose des vents indique où se trouve le nord. En l’absence de flèche, on admet que le nord est en haut de la carte, le sud en bas, l’est à droite et l’ouest à gauche.",
+              "La **légende** est le tableau qui explique les signes dessinés : un point pour une ville, un trait épais pour une route goudronnée, un trait double pour une voie ferrée, une couleur verte pour une zone cultivée. On ne peut pas comprendre une carte sans sa légende, car chaque carte choisit ses propres signes. Enfin, l’**échelle** compare la carte à la réalité. Une échelle « 1 cm pour 25 km » signifie que chaque centimètre mesuré sur le papier représente 25 kilomètres sur le terrain.",
+              "Quand tu observes une carte en classe, suis toujours le même ordre : titre, orientation, légende, échelle. Puis seulement, cherche les lieux que l’on te demande de situer. Cette habitude évite les erreurs de lecture, surtout quand la carte contient beaucoup de noms."
+            ],
+            "attention": "Méthode et pièges fréquents : mesure toujours avec une règle, du centre d’une ville au centre de l’autre, puis multiplie par la valeur de l’échelle. Une erreur courante est d’oublier l’unité : écris « km » dans ta réponse. Autre piège : ne confonds pas la légende, qui explique les signes, avec le titre, qui donne le sujet.",
+            "tableau": {
+              "titre": "Les quatre éléments d’une carte",
+              "headers": [
+                "Élément",
+                "Question à se poser",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Titre",
+                  "De quoi parle la carte ?",
+                  "« Le Bassin arachidier »"
+                ],
+                [
+                  "Orientation",
+                  "Où est le nord ?",
+                  "Flèche ou rose des vents"
+                ],
+                [
+                  "Légende",
+                  "Que signifient les signes ?",
+                  "Point noir = ville, trait rouge = route"
+                ],
+                [
+                  "Échelle",
+                  "Quelle distance réelle ?",
+                  "1 cm = 25 km"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Calculer une distance avec l’échelle",
+            "contenu": [
+              "L’échelle permet de passer de la carte à la réalité par une multiplication. Si 1 cm représente 25 km, alors 4 cm représentent $4 \\times 25 = 100$ km. On mesure d’abord la distance sur la carte, avec une règle, puis on la multiplie par le nombre de kilomètres que représente 1 cm.",
+              "Plus le nombre de kilomètres par centimètre est grand, plus la carte montre un grand territoire avec peu de détails. Une carte du monde a une échelle très petite ; la carte d’un quartier de Thiès a une échelle très grande. Sur une carte du Sénégal entier, Thiès et Kaolack sont très proches l’une de l’autre ; sur une carte du seul Bassin, elles paraissent éloignées : l’échelle change l’impression que l’on a de la distance. Pour étudier le Bassin arachidier, on utilise souvent une carte où 1 cm correspond à 20 ou 25 km : on y voit les villes principales, les routes et les limites des régions."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Distance entre deux villes",
+                "enonce": "Sur une carte à l’échelle 1 cm = 20 km, Thiès et Kaolack sont distantes de 9 cm. Quelle est la distance réelle à vol d’oiseau ?",
+                "etapes": [
+                  "On repère l’échelle : 1 cm représente 20 km.",
+                  "On multiplie la mesure par l’échelle : $9 \\times 20 = 180$."
+                ],
+                "conclusion": "La distance réelle est d’environ 180 km, à vol d’oiseau. Par la route, elle est un peu plus longue."
+              }
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6g-01-situation"
+        ]
+      },
+      {
+        "titre": "Situer le Bassin arachidier",
+        "introduction": [
+          "Le **Bassin arachidier** est une grande région naturelle et agricole du Sénégal. Ce n’est pas une région administrative : il regroupe plusieurs régions voisines qui ont les mêmes paysages et les mêmes cultures. On l’appelle ainsi parce que l’arachide y est cultivée sur de très grandes surfaces depuis la fin du XIXe siècle."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Un espace au centre-ouest du pays",
+            "contenu": [
+              "Le Bassin arachidier occupe le **centre-ouest** du Sénégal. Il couvre les régions administratives de **Thiès**, de **Diourbel**, de **Fatick**, de **Kaolack** et de **Kaffrine**, auxquelles on ajoute souvent le sud de la région de **Louga**. Ces régions forment une large bande qui va de la côte atlantique jusqu’aux portes du Sénégal oriental.",
+              "Plusieurs villes importantes s’y trouvent : **Thiès**, carrefour des routes et du chemin de fer ; **Touba** et **Mbacké**, dans la région de Diourbel ; **Diourbel**, **Kaolack**, **Fatick** et **Kaffrine**. Les petites villes comme Mbour, Tivaouane, Joal-Fadiouth ou Nioro du Rip complètent ce réseau. Presque tous ces noms te sont sans doute familiers : beaucoup de familles sénégalaises ont de la parenté dans l’une de ces villes.",
+              "Pour situer le Bassin avec les coordonnées géographiques, on peut retenir que Kaolack est à peu près à 14° de latitude nord et 16° de longitude ouest. Cela confirme que la région se trouve dans le Sahel et la zone soudanienne, au nord de l’équateur et à l’ouest du méridien de Greenwich."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Les limites du Bassin arachidier",
+            "contenu": [
+              "Pour décrire les limites d’une région, on utilise les points cardinaux. À l’**ouest**, le Bassin touche l’océan Atlantique par la côte de Mbour et de Joal, et se trouve juste à côté de la région de Dakar. Au **nord**, il est limité par la région de Louga, le Ferlo et, plus loin, la vallée du fleuve Sénégal.",
+              "À l’**est**, il rejoint le Sénégal oriental, c’est-à-dire la région de Tambacounda, où les pluies sont plus fortes mais où la population est moins nombreuse. Au **sud**, il touche la **Gambie**, petit pays enclavé dans le Sénégal, et la Casamance. Le Bassin se trouve donc au cœur du pays : il est proche de la capitale, du port de Dakar et des grands axes routiers qui conduisent vers le Mali.",
+              "Cette situation centrale explique son importance historique. À la fin du XIXe siècle, le chemin de fer Dakar–Saint-Louis puis la ligne vers le Mali ont permis de transporter l’arachide jusqu’au port de Dakar, d’où elle partait vers l’Europe. Aujourd’hui encore, les routes nationales qui traversent le Bassin relient Dakar à Touba, à Kaolack et à la Gambie."
+            ],
+            "attention": "Méthode et pièges fréquents : ne dis pas « la région du Bassin arachidier » comme s’il s’agissait d’une région administrative. C’est un ensemble de plusieurs régions. Pour donner les limites, nomme à chaque fois le point cardinal puis ce qui s’y trouve, par exemple « au sud, la Gambie »."
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Lire une échelle",
+        "enonce": "Sur une carte à l’échelle 1 cm = 25 km, Thiès et Diourbel sont distantes de 4 cm. Quelle est la distance réelle ?",
+        "corrige_etapes": [
+          "On repère l’échelle : 1 cm sur la carte représente 25 km sur le terrain.",
+          "On multiplie la mesure par l’échelle : $4 \\times 25 = 100$.",
+          "La distance réelle entre Thiès et Diourbel est d’environ 100 km à vol d’oiseau."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Régions du Bassin",
+        "enonce": "Cite quatre régions administratives qui forment le Bassin arachidier, puis une grande ville de chacune.",
+        "corrige_etapes": [
+          "Thiès, avec la ville de Thiès (ou Mbour, Tivaouane).",
+          "Diourbel, avec Touba, Mbacké ou Diourbel.",
+          "Kaolack, avec la ville de Kaolack ; Fatick, avec Fatick ou Kaffrine pour la région du même nom."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Les éléments d’une carte",
+        "enonce": "Associe chaque élément à son rôle : titre, orientation, légende, échelle. Rôles : A) donner le nord ; B) expliquer les signes ; C) comparer carte et réalité ; D) donner le sujet.",
+        "corrige_etapes": [
+          "Titre → D : il donne le sujet de la carte.",
+          "Orientation → A : elle indique où se trouve le nord.",
+          "Légende → B : elle explique les signes ; échelle → C : elle compare la carte à la réalité."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Décrire les limites",
+        "enonce": "Complète : « Le Bassin arachidier est limité à l’ouest par … , au nord par … , à l’est par … et au sud par … ». Explique ensuite pourquoi sa situation centrale est un avantage.",
+        "corrige_etapes": [
+          "À l’ouest : l’océan Atlantique et la région de Dakar ; au nord : Louga et le Ferlo ; à l’est : le Sénégal oriental ; au sud : la Gambie.",
+          "Le Bassin est proche du port et de la capitale, ce qui facilite l’envoi des récoltes vers Dakar.",
+          "Il est aussi traversé par les grandes routes vers le Mali et la Gambie, ce qui favorise le commerce."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Plusieurs distances",
+        "enonce": "Sur la carte à l’échelle 1 cm = 20 km, Kaolack est à 3 cm de Kaffrine, 9 cm de Thiès et 6 cm de Touba. 1) Calcule les trois distances réelles. 2) Quelle ville est la plus éloignée de Kaolack ?",
+        "corrige_etapes": [
+          "Kaffrine : $3 \\times 20 = 60$ km ; Thiès : $9 \\times 20 = 180$ km ; Touba : $6 \\times 20 = 120$ km.",
+          "Thiès est la plus éloignée de Kaolack, avec 180 km à vol d’oiseau.",
+          "Ce sont des distances à vol d’oiseau : par la route, il faut compter un peu plus."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : situer le Bassin arachidier",
+        "enonce": "Sujet : a) Quels sont les quatre éléments d’une carte ? b) Dans quelle partie du Sénégal se trouve le Bassin arachidier ? c) Cite quatre régions qui le composent. d) Une distance de 5 cm sur une carte 1 cm = 20 km représente combien de kilomètres ?",
+        "corrige_etapes": [
+          "a) Le titre, l’orientation, la légende et l’échelle.",
+          "b) Le Bassin arachidier se trouve au centre-ouest du Sénégal, entre l’océan Atlantique et le Sénégal oriental.",
+          "c) Thiès, Diourbel, Fatick, Kaolack et Kaffrine (au choix quatre d’entre elles). d) $5 \\times 20 = 100$ km."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "La légende d’une carte sert à :",
+        "options": [
+          "expliquer les signes",
+          "donner l’échelle",
+          "indiquer le nord",
+          "dater la carte"
+        ],
+        "correctIndex": 0,
+        "explanation": "Chaque carte a ses propres signes."
+      },
+      {
+        "question": "Le haut d’une carte indique, par convention :",
+        "options": [
+          "le nord",
+          "le sud",
+          "l’est",
+          "l’ouest"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sans flèche, le nord est en haut."
+      },
+      {
+        "question": "1 cm = 25 km : 4 cm représentent :",
+        "options": [
+          "100 km",
+          "29 km",
+          "20 km",
+          "250 km"
+        ],
+        "correctIndex": 0,
+        "explanation": "$4 \\times 25 = 100$."
+      },
+      {
+        "question": "Le Bassin arachidier se trouve :",
+        "options": [
+          "au centre-ouest du Sénégal",
+          "au sud-est",
+          "au nord-est",
+          "à l’extrême nord"
+        ],
+        "correctIndex": 0,
+        "explanation": "Entre l’océan et le Sénégal oriental."
+      },
+      {
+        "question": "Quelle région fait partie du Bassin arachidier ?",
+        "options": [
+          "Kaolack",
+          "Kédougou",
+          "Ziguinchor",
+          "Saint-Louis"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kaolack est au cœur du Bassin."
+      },
+      {
+        "question": "Touba se trouve dans la région de :",
+        "options": [
+          "Diourbel",
+          "Fatick",
+          "Matam",
+          "Sédhiou"
+        ],
+        "correctIndex": 0,
+        "explanation": "Touba et Mbacké sont dans la région de Diourbel."
+      },
+      {
+        "question": "Au sud du Bassin arachidier se trouve :",
+        "options": [
+          "la Gambie",
+          "le Mali",
+          "la Mauritanie",
+          "la Guinée-Bissau"
+        ],
+        "correctIndex": 0,
+        "explanation": "La Gambie est enclavée au sud."
+      },
+      {
+        "question": "Le Bassin arachidier est :",
+        "options": [
+          "un ensemble de régions",
+          "une seule région administrative",
+          "un fleuve",
+          "un pays"
+        ],
+        "correctIndex": 0,
+        "explanation": "Plusieurs régions aux mêmes paysages."
+      },
+      {
+        "question": "À l’est du Bassin, on trouve :",
+        "options": [
+          "le Sénégal oriental",
+          "l’océan Atlantique",
+          "la Mauritanie",
+          "la Casamance"
+        ],
+        "correctIndex": 0,
+        "explanation": "Région de Tambacounda."
+      },
+      {
+        "question": "Une grande échelle montre :",
+        "options": [
+          "un petit territoire avec beaucoup de détails",
+          "le monde entier",
+          "seulement les océans",
+          "aucun détail"
+        ],
+        "correctIndex": 0,
+        "explanation": "Comme la carte d’un quartier."
+      },
+      {
+        "question": "Quel est le premier réflexe en lisant une carte ?",
+        "options": [
+          "lire le titre",
+          "regarder les couleurs",
+          "mesurer les distances",
+          "chercher la mer"
+        ],
+        "correctIndex": 0,
+        "explanation": "Titre, orientation, légende, échelle."
+      }
+    ],
+    "fiche_memo": [
+      "Une carte se lit avec quatre éléments : titre, orientation, légende, échelle.",
+      "Distance réelle = mesure sur la carte × valeur de l’échelle (ex. 4 cm × 25 km = 100 km).",
+      "Le Bassin arachidier est au centre-ouest du Sénégal : Thiès, Diourbel, Fatick, Kaolack, Kaffrine.",
+      "Limites : océan et Dakar à l’ouest, Ferlo au nord, Sénégal oriental à l’est, Gambie au sud.",
+      "Villes : Thiès, Touba, Diourbel, Kaolack, Fatick, Kaffrine.",
+      "Ce n’est pas une région administrative, mais un ensemble de régions."
+    ],
+    "lexique": [
+      {
+        "terme": "Carte",
+        "definition": "Représentation réduite d’un territoire vu d’en haut."
+      },
+      {
+        "terme": "Légende",
+        "definition": "Tableau qui explique les signes d’une carte."
+      },
+      {
+        "terme": "Échelle",
+        "definition": "Rapport entre une distance sur la carte et la distance réelle."
+      },
+      {
+        "terme": "Orientation",
+        "definition": "Indication de la direction du nord sur une carte."
+      },
+      {
+        "terme": "Région naturelle",
+        "definition": "Espace aux paysages et au climat semblables."
+      },
+      {
+        "terme": "Limite",
+        "definition": "Ligne qui sépare deux espaces."
+      },
+      {
+        "terme": "Coordonnées",
+        "definition": "Latitude et longitude qui situent un lieu."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "À quoi sert l’échelle d’une carte ?",
+        "back": "À calculer les distances réelles."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment calculer une distance réelle ?",
+        "back": "Mesure sur la carte × valeur de l’échelle."
+      },
+      {
+        "tag": "Liste",
+        "front": "Quels sont les quatre éléments d’une carte ?",
+        "back": "Titre, orientation, légende, échelle."
+      },
+      {
+        "tag": "Lieu",
+        "front": "Où se trouve le Bassin arachidier ?",
+        "back": "Au centre-ouest du Sénégal."
+      },
+      {
+        "tag": "Liste",
+        "front": "Quelles régions forment le Bassin ?",
+        "back": "Thiès, Diourbel, Fatick, Kaolack, Kaffrine."
+      },
+      {
+        "tag": "Lieu",
+        "front": "Quel pays borde le Bassin au sud ?",
+        "back": "La Gambie."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Le Bassin arachidier",
+    "resume_court": "Lire une carte avec ses quatre éléments (titre, orientation, légende, échelle), calculer une distance réelle, puis situer le Bassin arachidier au centre-ouest du Sénégal, citer ses régions et ses limites.",
+    "schemas": [
+      {
+        "id": "6g-01-situation",
+        "titre": "Situer le Bassin arachidier et lire une carte",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de situation du Bassin arachidier : Thiès et l’océan à l’ouest, Louga et le Ferlo au nord, Diourbel et Fatick au centre, Kaolack et Kaffrine au sud-est, la Gambie au sud et le Sénégal oriental à l’est ; en bas, les quatre éléments d’une carte\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le Bassin arachidier : cinq régions au centre-ouest du Sénégal</text>\n  <rect x=\"20\" y=\"40\" width=\"110\" height=\"200\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"75\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Océan</text><text x=\"75\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Atlantique</text><text x=\"75\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">et Dakar</text>\n  <rect x=\"140\" y=\"40\" width=\"400\" height=\"44\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"340\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Nord : Louga, Ferlo et vallée du Sénégal</text><text x=\"340\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Louga touche le nord du Bassin</text>\n  <rect x=\"140\" y=\"94\" width=\"130\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"205\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">THIÈS</text><text x=\"205\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Mbour, Tivaouane</text>\n  <rect x=\"280\" y=\"94\" width=\"130\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"345\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">DIOURBEL</text><text x=\"345\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Touba, Mbacké</text>\n  <rect x=\"140\" y=\"174\" width=\"130\" height=\"66\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"205\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">FATICK</text><text x=\"205\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Sine-Saloum</text>\n  <rect x=\"280\" y=\"174\" width=\"130\" height=\"66\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"345\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">KAOLACK</text><text x=\"345\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Saloum, port</text>\n  <rect x=\"420\" y=\"94\" width=\"120\" height=\"146\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"480\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">KAFFRINE</text><text x=\"480\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">sud-est du Bassin</text>\n  <rect x=\"550\" y=\"40\" width=\"150\" height=\"200\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"625\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Est :</text><text x=\"625\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Sénégal oriental</text><text x=\"625\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Tambacounda</text>\n  <rect x=\"140\" y=\"248\" width=\"400\" height=\"22\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"340\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Sud : la Gambie</text>\n  <rect x=\"20\" y=\"280\" width=\"680\" height=\"40\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"296\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Pour lire une carte : 1 titre   2 orientation (nord)   3 légende   4 échelle</text><text x=\"360\" y=\"311\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">Exemple d’échelle : 1 cm sur la carte = 25 km sur le terrain</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Cinq régions forment le Bassin : Thiès, Diourbel, Fatick, Kaolack et Kaffrine."
+          },
+          {
+            "num": 2,
+            "label": "Limites : l’océan à l’ouest, le Ferlo au nord, le Sénégal oriental à l’est, la Gambie au sud."
+          },
+          {
+            "num": 3,
+            "label": "Les quatre éléments d’une carte : titre, orientation, légende, échelle."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-geo-02-bassin-plantes",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 2,
+    "titre_chapitre": "Connaissance des plantes : arachide, mil et autres",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Décrire l’arachide et le mil et dire à quoi ils servent.",
+      "Distinguer culture vivrière et culture de rente avec des exemples.",
+      "Citer d’autres cultures : niébé, sorgho, maïs, pastèque, manioc.",
+      "Replacer les travaux agricoles dans le calendrier de l’année."
+    ],
+    "prerequis": [
+      "Savoir situer le Bassin arachidier.",
+      "Connaître les deux saisons du Sénégal : saison sèche et hivernage."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Où se forment les gousses de l’arachide ?",
+        "options": [
+          "Dans le sol",
+          "Au bout des branches",
+          "Dans l’eau",
+          "Sur le tronc"
+        ],
+        "correctIndex": 0,
+        "explanation": "La fleur s’enfonce dans le sol, où la gousse grossit."
+      },
+      {
+        "question": "Le mil est une :",
+        "options": [
+          "céréale",
+          "légumineuse",
+          "racine",
+          "viande"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il donne des grains que l’on pile pour faire de la farine."
+      },
+      {
+        "question": "Quand commencent les pluies au Sénégal, en général ?",
+        "options": [
+          "En juin-juillet",
+          "En janvier",
+          "En mars",
+          "En décembre"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est le début de l’hivernage."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "L’arachide et le mil, deux plantes de base",
+        "introduction": [
+          "Quand tu traverses le Bassin arachidier en saison des pluies, tu vois presque partout deux plantes : l’arachide, aux petites feuilles rondes, et le mil, haut comme un adulte. Ces deux cultures structurent la vie des familles rurales depuis plus d’un siècle."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "L’arachide, plante de rente",
+            "contenu": [
+              "L’**arachide** est une **légumineuse**, comme le niébé ou le haricot. Sa particularité est de faire mûrir ses fruits sous terre. Après la floraison, la fleur se penche, s’enfonce dans le sol meuble et forme une gousse qui contient deux ou trois graines. C’est pourquoi on dit que l’arachide pousse dans les sols sableux, faciles à percer.",
+              "Comme toutes les légumineuses, l’arachide enrichit le sol en **azote**, un élément qui nourrit les plantes. Un champ d’arachide prépare donc bien le champ pour la culture du mil l’année suivante. Elle sert à fabriquer de l’**huile**, de la **pâte** que l’on utilise dans les sauces, et des graines grillées que l’on vend dans la rue. Ce qui reste après le pressage de l’huile, le **tourteau**, nourrit les animaux. Les fanes, c’est-à-dire les tiges et les feuilles séchées, sont un très bon fourrage pour les moutons et les bœufs.",
+              "L’arachide est une **culture de rente** : le paysan la cultive surtout pour la **vendre** et gagner de l’argent. Elle a été introduite à grande échelle à la fin du XIXe siècle, quand l’administration coloniale a encouragé sa production pour l’exporter vers l’Europe. Les familles de Kaolack, de Diourbel ou de Kaffrine en tirent encore une part de leurs revenus, même si les prix varient d’une année à l’autre."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Le mil, céréale de base",
+            "contenu": [
+              "Le **mil** est une **céréale** : on récolte ses épis, on bat les grains, puis on les pile pour obtenir de la farine. Au Sénégal, on distingue le mil précoce, appelé **souna**, qui mûrit en trois mois environ, et le mil tardif, appelé **sanio**, plus long à mûrir. Le mil résiste bien à la sécheresse et pousse sur les sols pauvres : il convient donc au Bassin arachidier, où la pluie est limitée.",
+              "Le mil est une **culture vivrière**, destinée d’abord à **nourrir** la famille. On en fait du couscous, de la bouillie ou du **lakh**, un plat consommé le soir et lors des fêtes. Dans beaucoup de villages, le grenier à mil est le signe de la richesse d’une famille : il contient la réserve pour toute l’année. Si la récolte est mauvaise, c’est toute la famille qui manque de nourriture."
+            ],
+            "attention": "Méthode et pièges fréquents : une culture n’est pas vivrière ou de rente par nature, mais selon son usage. Une partie de l’arachide peut être mangée en famille, et un excédent de mil peut être vendu au marché. Pour répondre à une question de classement, cite toujours l’usage principal : nourrir ou vendre.",
+            "tableau": {
+              "titre": "Culture vivrière et culture de rente",
+              "headers": [
+                "Critère",
+                "Culture vivrière",
+                "Culture de rente"
+              ],
+              "rows": [
+                [
+                  "But principal",
+                  "Nourrir la famille",
+                  "Vendre pour avoir de l’argent"
+                ],
+                [
+                  "Exemples",
+                  "Mil, sorgho, maïs, niébé",
+                  "Arachide, coton"
+                ],
+                [
+                  "Dans le Bassin",
+                  "Le mil est la céréale de base",
+                  "L’arachide est la culture de rente"
+                ],
+                [
+                  "Risque",
+                  "Mauvaise récolte : la famille manque de nourriture",
+                  "Baisse des prix : le revenu diminue"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "6g-02-cultures"
+        ]
+      },
+      {
+        "titre": "Les autres cultures et le calendrier agricole",
+        "introduction": [
+          "À côté de l’arachide et du mil, les paysans cultivent d’autres plantes qui complètent l’alimentation et protègent le sol. Toutes dépendent de la pluie : on dit que l’agriculture est **pluviale**."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Niébé, sorgho, maïs et autres cultures",
+            "contenu": [
+              "Le **niébé**, que l’on appelle aussi haricot, est une légumineuse très riche en protéines : on l’associe souvent au mil dans le même champ. Le **sorgho** est une céréale proche du mil, plus fréquente dans le sud du Bassin où il pleut davantage. Le **maïs** se cultive près des habitations, dans les champs de case, car il demande plus d’eau et de fumier.",
+              "On trouve aussi la **pastèque**, dont on mange les graines et la chair, et le **bissap** ou oseille de Guinée, utilisé pour des boissons fraîches. Le **manioc**, présent surtout dans le sud du Sénégal, se rencontre dans quelques villages au sud du Bassin. Cette variété de plantes protège les familles : si l’une des cultures échoue, les autres permettent de manger."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Une année agricole du Bassin arachidier",
+            "contenu": [
+              "L’année agricole suit le rythme des saisons. De novembre à mai, c’est la **saison sèche** : il ne pleut pas, les champs sont nus, les paysans réparent le matériel, vont au marché ou partent travailler en ville. En mai-juin, on **prépare les champs** : on nettoie, on brûle les herbes, on répand le fumier. Dès les **premières pluies**, en juin-juillet, on **sème** l’arachide et le mil.",
+              "Pendant l’hivernage, de juillet à septembre, il faut **sarcler** : désherber le champ pour que les plantes ne manquent pas d’eau. La **récolte** a lieu en octobre-novembre : on arrache l’arachide, on la laisse sécher en meules, puis on bat les gousses ; le mil se coupe en épis. Cette régularité donne à l’année un rythme très net : travail intense pendant quatre à cinq mois, repos et recherche de revenus le reste du temps."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Durée de la saison de culture",
+                "enonce": "Les semis ont lieu à la mi-juillet et la récolte à la mi-octobre. Combien de mois s’écoulent entre les deux ?",
+                "etapes": [
+                  "De mi-juillet à mi-août : 1 mois ; à mi-septembre : 2 mois ; à mi-octobre : 3 mois.",
+                  "On vérifie avec les numéros des mois : $10 - 7 = 3$."
+                ],
+                "conclusion": "Il s’écoule environ 3 mois entre les semis et la récolte, ce qui correspond au cycle d’une variété précoce."
+              }
+            ]
+          },
+          {
+            "numero": "2.3",
+            "titre": "La rotation des cultures",
+            "contenu": [
+              "Pour préserver la qualité du sol, les paysans alternent souvent les cultures d’une année à l’autre : c’est la **rotation**. L’année où l’on plante de l’arachide, le sol reçoit de l’azote. L’année suivante, on cultive du mil sur le même champ : il profite de cette fertilité. Cette pratique ancienne limite le besoin d’engrais, qui coûtent cher. Elle est un exemple de savoir paysan transmis de génération en génération. Dans les villages autour de Kaffrine ou de Nioro du Rip, de nombreux anciens savent encore quel champ est « fatigué » et lequel peut recevoir l’arachide cette année."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Classer les cultures",
+        "enonce": "Classe en culture vivrière ou culture de rente : mil, arachide, niébé, sorgho.",
+        "corrige_etapes": [
+          "Culture de rente : l’arachide, cultivée surtout pour être vendue.",
+          "Cultures vivrières : le mil, le niébé et le sorgho, cultivés d’abord pour nourrir la famille.",
+          "On classe selon l’usage principal : vendre pour la rente, manger pour le vivrier."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Le calendrier agricole",
+        "enonce": "À quelle période sème-t-on l’arachide et le mil ? À quelle période les récolte-t-on ?",
+        "corrige_etapes": [
+          "On sème au début de l’hivernage, en juin-juillet, dès les premières pluies.",
+          "On récolte en octobre-novembre, à la fin de la saison des pluies.",
+          "Le reste de l’année, de novembre à mai, correspond à la saison sèche."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Les usages de l’arachide",
+        "enonce": "Cite trois produits que l’on obtient à partir de l’arachide et leur usage.",
+        "corrige_etapes": [
+          "L’huile, utilisée pour la cuisine.",
+          "La pâte d’arachide, utilisée dans les sauces, et les graines grillées vendues dans la rue.",
+          "Le tourteau et les fanes, qui servent à nourrir les animaux d’élevage."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Pourquoi alterner arachide et mil ?",
+        "enonce": "1) Pourquoi dit-on que l’arachide enrichit le sol ? 2) Quel avantage a une famille qui cultive à la fois du mil et de l’arachide ?",
+        "corrige_etapes": [
+          "1) L’arachide est une légumineuse : elle apporte de l’azote au sol, ce qui profite à la culture suivante.",
+          "2) Le mil nourrit la famille et l’arachide procure de l’argent. Si une culture échoue, l’autre limite les pertes.",
+          "La rotation maintient aussi la fertilité du champ sans acheter beaucoup d’engrais."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Un grenier à mil",
+        "enonce": "Une famille de 8 personnes mange en moyenne 1 kg de mil par jour pour toute la famille. 1) Combien de kilogrammes faut-il pour 30 jours ? 2) Et pour une année de 365 jours ? 3) Que se passe-t-il si la récolte est mauvaise ?",
+        "corrige_etapes": [
+          "1) $1 \\times 30 = 30$ kg de mil pour un mois.",
+          "2) $1 \\times 365 = 365$ kg pour une année entière.",
+          "3) Si la récolte est mauvaise, la réserve ne suffit pas : la famille doit acheter du mil au marché ou réduire ses repas, d’où l’intérêt de diversifier les cultures."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : les cultures du Bassin",
+        "enonce": "Sujet : a) Quelle est la principale culture de rente du Bassin arachidier ? b) Quelle est la céréale de base ? c) Quelle différence y a-t-il entre culture vivrière et culture de rente ? d) Pourquoi l’arachide est-elle bonne pour le sol ?",
+        "corrige_etapes": [
+          "a) L’arachide. b) Le mil, appelé souna ou sanio selon la durée du cycle.",
+          "c) La culture vivrière sert d’abord à nourrir la famille ; la culture de rente est destinée à être vendue.",
+          "d) L’arachide est une légumineuse : elle enrichit le sol en azote, ce qui prépare la culture suivante."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "L’arachide est cultivée surtout :",
+        "options": [
+          "pour être vendue",
+          "pour décorer",
+          "pour la pêche",
+          "pour le bois"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est la culture de rente."
+      },
+      {
+        "question": "Les gousses d’arachide mûrissent :",
+        "options": [
+          "sous terre",
+          "dans les arbres",
+          "dans l’eau",
+          "sur le toit"
+        ],
+        "correctIndex": 0,
+        "explanation": "La fleur s’enfonce dans le sol."
+      },
+      {
+        "question": "Le mil est :",
+        "options": [
+          "une céréale vivrière",
+          "une légumineuse de rente",
+          "un arbre",
+          "un fruit"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il nourrit la famille."
+      },
+      {
+        "question": "Le mil précoce s’appelle :",
+        "options": [
+          "souna",
+          "sanio",
+          "kad",
+          "louma"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le sanio est le mil tardif."
+      },
+      {
+        "question": "Quelle plante est une légumineuse ?",
+        "options": [
+          "Le niébé",
+          "Le mil",
+          "Le sorgho",
+          "Le maïs"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le niébé, comme l’arachide."
+      },
+      {
+        "question": "Les semis ont lieu :",
+        "options": [
+          "au début de l’hivernage",
+          "en pleine saison sèche",
+          "en décembre",
+          "en février"
+        ],
+        "correctIndex": 0,
+        "explanation": "En juin-juillet, avec les premières pluies."
+      },
+      {
+        "question": "La récolte de l’arachide se fait en :",
+        "options": [
+          "octobre-novembre",
+          "février",
+          "avril",
+          "juin"
+        ],
+        "correctIndex": 0,
+        "explanation": "À la fin de l’hivernage."
+      },
+      {
+        "question": "Le sarclage consiste à :",
+        "options": [
+          "enlever les mauvaises herbes",
+          "récolter les gousses",
+          "semer",
+          "irriguer"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il se fait pendant l’hivernage."
+      },
+      {
+        "question": "Le tourteau est :",
+        "options": [
+          "un résidu qui nourrit le bétail",
+          "une boisson",
+          "un outil",
+          "un engrais chimique"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il reste après l’extraction de l’huile."
+      },
+      {
+        "question": "Alterner les cultures s’appelle :",
+        "options": [
+          "la rotation",
+          "la transhumance",
+          "l’exode",
+          "l’irrigation"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle protège la fertilité du sol."
+      },
+      {
+        "question": "Une agriculture qui dépend de la pluie est :",
+        "options": [
+          "pluviale",
+          "irriguée",
+          "industrielle",
+          "maritime"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle dépend de l’hivernage."
+      }
+    ],
+    "fiche_memo": [
+      "Arachide : légumineuse, culture de rente ; huile, pâte, tourteau, fanes.",
+      "Mil : céréale, culture vivrière de base ; souna (précoce) et sanio (tardif).",
+      "Autres cultures : niébé, sorgho, maïs, pastèque, bissap.",
+      "Calendrier : préparation en mai-juin, semis en juin-juillet, sarclage, récolte en octobre-novembre.",
+      "Saison sèche de novembre à mai : peu de travail agricole.",
+      "Rotation arachide-mil : l’arachide enrichit le sol en azote."
+    ],
+    "lexique": [
+      {
+        "terme": "Culture vivrière",
+        "definition": "Culture destinée à nourrir la famille."
+      },
+      {
+        "terme": "Culture de rente",
+        "definition": "Culture destinée à être vendue."
+      },
+      {
+        "terme": "Légumineuse",
+        "definition": "Plante qui enrichit le sol en azote (arachide, niébé)."
+      },
+      {
+        "terme": "Hivernage",
+        "definition": "Saison des pluies, de juin à octobre environ."
+      },
+      {
+        "terme": "Sarclage",
+        "definition": "Désherbage du champ pendant la croissance."
+      },
+      {
+        "terme": "Rotation",
+        "definition": "Alternance des cultures sur un même champ."
+      },
+      {
+        "terme": "Tourteau",
+        "definition": "Résidu de l’huile d’arachide, aliment du bétail."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’une culture de rente ?",
+        "back": "Une culture faite pour être vendue."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’une culture vivrière ?",
+        "back": "Une culture faite pour nourrir la famille."
+      },
+      {
+        "tag": "Exemple",
+        "front": "Quelle est la céréale de base du Bassin ?",
+        "back": "Le mil (souna ou sanio)."
+      },
+      {
+        "tag": "Fait",
+        "front": "Pourquoi l’arachide enrichit-elle le sol ?",
+        "back": "C’est une légumineuse qui apporte de l’azote."
+      },
+      {
+        "tag": "Date",
+        "front": "Quand sème-t-on ?",
+        "back": "En juin-juillet, aux premières pluies."
+      },
+      {
+        "tag": "Date",
+        "front": "Quand récolte-t-on ?",
+        "back": "En octobre-novembre."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Le Bassin arachidier",
+    "resume_court": "Connaître l’arachide, le mil et les autres cultures du Bassin arachidier, distinguer culture de rente et culture vivrière, et suivre le calendrier d’une année agricole, des semis de juin à la récolte d’octobre.",
+    "schemas": [
+      {
+        "id": "6g-02-cultures",
+        "titre": "Culture de rente, cultures vivrières et calendrier agricole",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des cultures du Bassin arachidier : cultures de rente avec l’arachide, cultures vivrières avec le mil, le sorgho, le niébé et le maïs, et calendrier agricole de la préparation en mai à la récolte en octobre-novembre\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les cultures du Bassin arachidier</text>\n  <rect x=\"20\" y=\"40\" width=\"335\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"187\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Culture de rente</text><text x=\"187\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">L’arachide</text><text x=\"187\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">vendue pour gagner de l’argent</text><text x=\"187\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">huile, pâte, graines, tourteaux</text><text x=\"187\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">légumineuse : enrichit le sol</text>\n  <rect x=\"365\" y=\"40\" width=\"335\" height=\"120\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"532\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Cultures vivrières</text><text x=\"532\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">mil, sorgho, maïs, niébé</text><text x=\"532\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">d’abord pour nourrir la famille</text><text x=\"532\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">couscous, bouillie, sauces</text><text x=\"532\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">le mil : céréale de base</text>\n  <text x=\"360\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Le calendrier de l’année agricole</text>\n  <rect x=\"20\" y=\"204\" width=\"125\" height=\"56\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"82\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Mai – juin</text><text x=\"82\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">préparer les champs</text>\n  <line x1=\"147\" y1=\"232\" x2=\"147\" y2=\"232\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"147,224 161,232 147,240\" fill=\"#0F172A\"/>\n  <rect x=\"163\" y=\"204\" width=\"125\" height=\"56\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"225\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Juin – juillet</text><text x=\"225\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">premières pluies : semis</text>\n  <line x1=\"290\" y1=\"232\" x2=\"290\" y2=\"232\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"290,224 304,232 290,240\" fill=\"#0F172A\"/>\n  <rect x=\"306\" y=\"204\" width=\"125\" height=\"56\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"368\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Juillet – sept.</text><text x=\"368\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">sarclage, croissance</text>\n  <line x1=\"433\" y1=\"232\" x2=\"433\" y2=\"232\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"433,224 447,232 433,240\" fill=\"#0F172A\"/>\n  <rect x=\"449\" y=\"204\" width=\"125\" height=\"56\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"511\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Oct. – nov.</text><text x=\"511\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">récolte, séchage</text>\n  <rect x=\"584\" y=\"204\" width=\"116\" height=\"56\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"642\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Nov. – mai</text><text x=\"642\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">saison sèche</text>\n  <rect x=\"20\" y=\"280\" width=\"680\" height=\"36\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"303\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Mil et arachide sont souvent alternés d’une année à l’autre sur le même champ : c’est la rotation</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "L’arachide est la culture de rente : on la vend."
+          },
+          {
+            "num": 2,
+            "label": "Le mil, le sorgho, le maïs et le niébé nourrissent la famille."
+          },
+          {
+            "num": 3,
+            "label": "Le calendrier va de la préparation des champs en mai à la récolte d’octobre-novembre."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-geo-03-bassin-physique",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 3,
+    "titre_chapitre": "Les conditions physiques",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Décrire le relief du Bassin arachidier.",
+      "Expliquer le climat sahélo-soudanien et ses deux saisons.",
+      "Reconnaître les principaux sols et la végétation de savane.",
+      "Montrer que les conditions physiques expliquent les cultures."
+    ],
+    "prerequis": [
+      "Savoir situer le Bassin arachidier.",
+      "Connaître les cultures principales : arachide et mil."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Le relief du Bassin arachidier est surtout :",
+        "options": [
+          "plat",
+          "montagneux",
+          "volcanique",
+          "glaciaire"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est une vaste plaine."
+      },
+      {
+        "question": "Combien de saisons y a-t-il au Sénégal ?",
+        "options": [
+          "Deux",
+          "Quatre",
+          "Six",
+          "Une"
+        ],
+        "correctIndex": 0,
+        "explanation": "La saison sèche et l’hivernage."
+      },
+      {
+        "question": "Quel arbre géant voit-on souvent dans les villages ?",
+        "options": [
+          "Le baobab",
+          "Le sapin",
+          "Le chêne",
+          "Le bouleau"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le baobab est un symbole du Sénégal."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Un relief plat et un climat à deux saisons",
+        "introduction": [
+          "Pour comprendre pourquoi on cultive l’arachide et le mil dans le Bassin arachidier, il faut d’abord connaître le milieu physique : le relief, le climat, les sols, l’eau et la végétation. Chacun de ces éléments a une influence directe sur le travail des paysans."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Une grande plaine",
+            "contenu": [
+              "Le relief du Bassin arachidier est très **plat**. Presque partout, l’altitude reste inférieure à 50 mètres. Les paysages sont de vastes plaines sableuses, parsemées de villages et d’arbres isolés. Seuls quelques **bas plateaux** et quelques collines modestes apparaissent à l’ouest, autour de **Thiès**, où l’altitude dépasse un peu une centaine de mètres.",
+              "Ce relief plat a des avantages : on peut cultiver de grandes surfaces, tracer des routes droites et installer des chemins de fer sans difficulté. Il a aussi des inconvénients : sans pente, l’eau de pluie s’écoule mal et le vent souffle librement. Pendant la saison sèche, le vent emporte la terre des champs nus : c’est l’**érosion éolienne**."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Le climat sahélo-soudanien",
+            "contenu": [
+              "Le climat du Bassin est dit **sahélo-soudanien** : il est intermédiaire entre le climat sahélien du nord, très sec, et le climat soudanien du sud, plus humide. Il fait chaud toute l’année. On distingue deux saisons. La **saison sèche** dure environ sept mois, de novembre à mai : il ne pleut presque jamais. L’**hivernage**, ou saison des pluies, dure de juin à octobre.",
+              "Deux vents expliquent ces saisons. En saison sèche, l’**harmattan**, un vent chaud, sec et poussiéreux, souffle du nord-est ou de l’est depuis le désert : il couvre l’air de poussière et dessèche la végétation. En hivernage, la **mousson**, un vent humide venu de l’océan, souffle du sud-ouest et apporte les pluies. Sur la côte, vers Mbour et Joal, l’**alizé maritime**, un vent frais venu de l’océan, adoucit les températures.",
+              "Les pluies sont **irrégulières** et **inégalement réparties**. Elles augmentent **du nord vers le sud** : environ 400 mm par an à Louga, entre 500 et 600 mm à Thiès et Diourbel, 700 à 800 mm à Kaolack et à Kaffrine. Ces chiffres varient d’une année à l’autre : certaines années, la pluie arrive tard ou s’arrête trop tôt, ce qui met en danger les cultures."
+            ],
+            "attention": "Méthode et pièges fréquents : pour décrire le climat, cite toujours les deux saisons, leur durée et la quantité de pluie. Ne confonds pas l’harmattan, vent sec de saison sèche, et la mousson, vent humide d’hivernage. Quand tu lis un chiffre de pluie, vérifie l’unité : on mesure en millimètres par an.",
+            "tableau": {
+              "titre": "Les deux saisons du Bassin arachidier",
+              "headers": [
+                "Caractère",
+                "Saison sèche",
+                "Hivernage"
+              ],
+              "rows": [
+                [
+                  "Durée",
+                  "Environ 7 mois (novembre – mai)",
+                  "Environ 5 mois (juin – octobre)"
+                ],
+                [
+                  "Vent dominant",
+                  "Harmattan, chaud et sec",
+                  "Mousson, humide, venue de l’océan"
+                ],
+                [
+                  "Aspect du paysage",
+                  "Herbes jaunes, champs nus",
+                  "Herbes hautes, champs verts"
+                ],
+                [
+                  "Travail des paysans",
+                  "Réparer, aller au marché, migrer",
+                  "Semer, sarcler, récolter"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "6g-03-milieu"
+        ]
+      },
+      {
+        "titre": "Les sols, l’eau et la végétation",
+        "introduction": [
+          "Les sols, l’eau et la végétation dépendent du climat. Dans le Bassin arachidier, ils expliquent le choix des cultures et la manière de travailler la terre."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Dior, deck et sols salés",
+            "contenu": [
+              "Les sols les plus répandus sont les sols **dior** : ils sont sableux, de couleur claire à rougeâtre, légers et très perméables. L’eau de pluie les traverse vite, et le sol se travaille facilement. Ce sont les sols de prédilection de l’arachide et du mil. Mais ils sont pauvres en éléments nutritifs et s’épuisent rapidement si on les cultive sans repos.",
+              "Dans les bas-fonds, on trouve les sols **deck**, plus argileux et plus sombres, qui retiennent mieux l’eau. Ils conviennent au riz, aux légumes et à certaines variétés de sorgho. Près du **Sine-Saloum**, l’eau de mer remonte dans les terres et dépose du sel : on y trouve des sols salés, appelés **tanns**, presque nus, où presque rien ne pousse."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "L’eau : peu de cours d’eau, des puits et des forages",
+            "contenu": [
+              "Le Bassin arachidier n’a pas de grand fleuve. Les seules eaux importantes sont les bras de mer du **Sine** et du **Saloum**, salés, au sud-ouest. Les villages dépendent donc de l’eau de pluie, des mares temporaires de l’hivernage, de l’eau des **puits** creusés à la main et, de plus en plus, des **forages** équipés de pompes.",
+              "Dans de nombreux villages, aller chercher l’eau est une tâche quotidienne, souvent confiée aux femmes et aux jeunes filles. L’installation d’un forage dans un village change la vie : on gagne du temps, on limite certaines maladies et l’élevage devient plus facile. Mais l’eau des forages est parfois trop salée ou trop chargée en fluor, notamment dans la région de Kaolack et de Fatick, et elle doit être surveillée."
+            ]
+          },
+          {
+            "numero": "2.3",
+            "titre": "La savane et ses arbres",
+            "contenu": [
+              "La végétation est une **savane arbustive** : de hautes herbes qui verdissent en hivernage et jaunissent en saison sèche, avec des arbres espacés. Le **baobab** y emmagasine l’eau dans son tronc épais ; son fruit, le pain de singe, sert à faire le bouye, une boisson très appréciée. Le **rônier**, le tamarinier, le neem et diverses acacias sont aussi courants.",
+              "L’arbre le plus précieux pour les paysans est le **kad** (Faidherbia albida). Il a une particularité rare : il perd ses feuilles en hivernage, laissant passer la lumière pour les cultures, et les retrouve en saison sèche, quand il offre de l’ombre et ses feuilles servent de fourrage. Ses feuilles tombées fertilisent le sol. Beaucoup de champs de mil autour de Diourbel et de Kaolack sont ainsi parsemés de kads. Les éleveurs peuls qui passent par la région en saison sèche conduisent volontiers leurs troupeaux sous ces arbres, ce qui laisse du fumier sur place : l’arbre, le bétail et le champ se rendent service."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Comparer les pluies",
+                "enonce": "Il tombe environ 400 mm par an à Louga et 750 mm à Kaolack. Quelle est la différence ?",
+                "etapes": [
+                  "On compare les deux valeurs de pluie : 750 mm et 400 mm.",
+                  "On soustrait : $750 - 400 = 350$."
+                ],
+                "conclusion": "Kaolack reçoit environ 350 mm de pluie de plus que Louga : plus on va vers le sud, plus il pleut."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Le milieu physique",
+        "enonce": "Pourquoi le sol dior convient-il à l’arachide mais demande-t-il des précautions ?",
+        "corrige_etapes": [
+          "Il est sableux, léger et meuble : la fleur de l’arachide peut s’y enfoncer et la gousse s’y former facilement.",
+          "Mais il est pauvre et perméable : sans repos, sans fumier ni arbres, il s’épuise vite.",
+          "Il est aussi exposé à l’érosion éolienne quand le champ reste nu en saison sèche."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Les deux saisons",
+        "enonce": "Nomme les deux saisons du Bassin arachidier. Donne la durée de chacune et le vent qui les caractérise.",
+        "corrige_etapes": [
+          "La saison sèche dure environ sept mois, de novembre à mai ; le vent dominant est l’harmattan, chaud et sec.",
+          "L’hivernage dure environ cinq mois, de juin à octobre ; la mousson humide apporte les pluies.",
+          "Les paysans sèment et récoltent pendant l’hivernage, et se reposent ou migrent en saison sèche."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Un arbre utile",
+        "enonce": "Cite deux arbres de la savane du Bassin arachidier et un usage de chacun.",
+        "corrige_etapes": [
+          "Le baobab : son fruit sert à faire le bouye, et son tronc stocke l’eau.",
+          "Le kad : il fertilise le sol et donne de l’ombre et du fourrage en saison sèche.",
+          "On peut aussi citer le rônier, utilisé pour la construction."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Lire des chiffres de pluie",
+        "enonce": "Pluies annuelles : Louga 400 mm, Diourbel 550 mm, Kaolack 750 mm. 1) Range les villes de la moins arrosée à la plus arrosée. 2) Calcule l’écart entre Diourbel et Louga. 3) Quelle ville est la plus favorable à l’arachide et pourquoi ?",
+        "corrige_etapes": [
+          "1) Louga (400), Diourbel (550), Kaolack (750).",
+          "2) $550 - 400 = 150$ mm de pluie de plus à Diourbel.",
+          "3) Kaolack, car les pluies y sont plus abondantes et plus régulières : le risque de manquer d’eau pendant la croissance est moindre."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Eau et vie du village",
+        "enonce": "Un village du Bassin n’a ni fleuve ni mare permanente. 1) Cite deux sources d’eau possibles. 2) Explique en deux phrases ce que change l’installation d’un forage.",
+        "corrige_etapes": [
+          "1) Les puits creusés à la main et les forages équipés de pompes ; l’eau de pluie recueillie en hivernage.",
+          "2) Le forage rapproche l’eau des habitations : les femmes et les enfants gagnent du temps, et l’élevage est plus facile.",
+          "Il faut toutefois surveiller la qualité de l’eau, parfois salée dans la région de Fatick et de Kaolack."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : le milieu du Bassin arachidier",
+        "enonce": "Sujet : a) Décris le relief du Bassin arachidier. b) Quel est son climat et combien a-t-il de saisons ? c) Comment les pluies évoluent-elles du nord au sud ? d) Cite deux sols et dis lequel convient à l’arachide.",
+        "corrige_etapes": [
+          "a) Le relief est plat : une vaste plaine de moins de 50 m d’altitude, avec quelques bas plateaux près de Thiès.",
+          "b) Le climat est sahélo-soudanien : une saison sèche d’environ sept mois et un hivernage d’environ cinq mois.",
+          "c) Les pluies augmentent du nord (environ 400 mm à Louga) vers le sud (700 à 800 mm à Kaolack). d) Le dior sableux convient à l’arachide ; le deck argileux retient l’eau."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Le relief du Bassin arachidier est :",
+        "options": [
+          "une plaine plate",
+          "une chaîne de montagnes",
+          "un volcan",
+          "un glacier"
+        ],
+        "correctIndex": 0,
+        "explanation": "Altitude souvent inférieure à 50 m."
+      },
+      {
+        "question": "Le climat du Bassin est :",
+        "options": [
+          "sahélo-soudanien",
+          "polaire",
+          "méditerranéen",
+          "équatorial"
+        ],
+        "correctIndex": 0,
+        "explanation": "Entre Sahel et zone soudanienne."
+      },
+      {
+        "question": "L’hivernage dure environ :",
+        "options": [
+          "de juin à octobre",
+          "de janvier à mars",
+          "toute l’année",
+          "de décembre à février"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cinq mois de pluies."
+      },
+      {
+        "question": "L’harmattan est un vent :",
+        "options": [
+          "chaud et sec",
+          "froid et humide",
+          "tropical et pluvieux",
+          "maritime et frais"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il souffle en saison sèche."
+      },
+      {
+        "question": "Les pluies augmentent :",
+        "options": [
+          "du nord vers le sud",
+          "du sud vers le nord",
+          "de l’est vers l’ouest",
+          "ne changent pas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Louga est moins arrosée que Kaolack."
+      },
+      {
+        "question": "Le sol dior est :",
+        "options": [
+          "sableux et perméable",
+          "argileux et noir",
+          "rocheux",
+          "salé"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il convient à l’arachide et au mil."
+      },
+      {
+        "question": "Les sols salés près du Saloum s’appellent :",
+        "options": [
+          "des tanns",
+          "des decks",
+          "des diors",
+          "des louma"
+        ],
+        "correctIndex": 0,
+        "explanation": "On y cultive très peu."
+      },
+      {
+        "question": "L’arbre kad est précieux parce qu’il :",
+        "options": [
+          "fertilise le sol",
+          "donne du pétrole",
+          "bloque la pluie",
+          "attire la sécheresse"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ses feuilles enrichissent la terre."
+      },
+      {
+        "question": "Le baobab stocke dans son tronc :",
+        "options": [
+          "de l’eau",
+          "du sel",
+          "du pétrole",
+          "du sable"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il résiste ainsi à la saison sèche."
+      },
+      {
+        "question": "Une source d’eau fréquente dans les villages est :",
+        "options": [
+          "le puits et le forage",
+          "le grand fleuve",
+          "le glacier",
+          "la neige"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il n’y a pas de grand fleuve."
+      },
+      {
+        "question": "L’érosion éolienne est causée par :",
+        "options": [
+          "le vent",
+          "la pluie",
+          "la neige",
+          "la marée"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le vent emporte la terre des champs nus."
+      }
+    ],
+    "fiche_memo": [
+      "Relief : plaine très plate, moins de 50 m, bas plateaux près de Thiès.",
+      "Climat sahélo-soudanien : saison sèche (novembre – mai) et hivernage (juin – octobre).",
+      "Vents : harmattan (sec) en saison sèche, mousson (humide) en hivernage.",
+      "Pluies : environ 400 mm au nord (Louga), 700 à 800 mm au sud (Kaolack).",
+      "Sols : dior (sableux), deck (argileux), tanns (salés).",
+      "Végétation : savane arbustive avec baobab, kad et rônier ; eau : puits et forages."
+    ],
+    "lexique": [
+      {
+        "terme": "Relief",
+        "definition": "Forme de la surface terrestre."
+      },
+      {
+        "terme": "Climat",
+        "definition": "Ensemble des conditions de température et de pluie sur de longues années."
+      },
+      {
+        "terme": "Hivernage",
+        "definition": "Saison des pluies."
+      },
+      {
+        "terme": "Harmattan",
+        "definition": "Vent chaud et sec de saison sèche."
+      },
+      {
+        "terme": "Dior",
+        "definition": "Sol sableux, perméable et léger."
+      },
+      {
+        "terme": "Savane",
+        "definition": "Végétation de hautes herbes et d’arbres espacés."
+      },
+      {
+        "terme": "Forage",
+        "definition": "Puits profond équipé d’une pompe."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que l’hivernage ?",
+        "back": "La saison des pluies, de juin à octobre."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que l’harmattan ?",
+        "back": "Un vent chaud et sec de saison sèche."
+      },
+      {
+        "tag": "Fait",
+        "front": "Comment varient les pluies dans le Bassin ?",
+        "back": "Elles augmentent du nord vers le sud."
+      },
+      {
+        "tag": "Sol",
+        "front": "Quel sol convient à l’arachide ?",
+        "back": "Le sol dior, sableux et léger."
+      },
+      {
+        "tag": "Arbre",
+        "front": "Pourquoi le kad est-il précieux ?",
+        "back": "Il fertilise le sol et donne du fourrage."
+      },
+      {
+        "tag": "Relief",
+        "front": "Quel est le relief du Bassin ?",
+        "back": "Une plaine très plate."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Le Bassin arachidier",
+    "resume_court": "Décrire le relief plat, le climat sahélo-soudanien et ses deux saisons, les pluies qui augmentent du nord vers le sud, les sols dior, deck et salés, l’eau et la végétation de savane du Bassin arachidier.",
+    "schemas": [
+      {
+        "id": "6g-03-milieu",
+        "titre": "Le milieu naturel du Bassin arachidier",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des conditions physiques du Bassin arachidier : un relief plat, deux saisons avec des pluies qui augmentent du nord vers le sud (environ 400 millimètres à Louga, 700 à 800 à Kaolack), trois types de sols (dior sableux, deck argileux, sols salés) et une végétation de savane avec baobab et kad\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le milieu naturel du Bassin arachidier</text>\n  <rect x=\"20\" y=\"40\" width=\"210\" height=\"120\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"125\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Relief</text><text x=\"125\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">plaine très plate</text><text x=\"125\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">moins de 50 m d’altitude</text><text x=\"125\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">quelques bas plateaux</text><text x=\"125\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">autour de Thiès</text>\n  <rect x=\"255\" y=\"40\" width=\"210\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Climat</text><text x=\"360\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">sahélo-soudanien</text><text x=\"360\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">saison sèche : nov. – mai</text><text x=\"360\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">hivernage : juin – oct.</text><text x=\"360\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">chaleur toute l’année</text>\n  <rect x=\"490\" y=\"40\" width=\"210\" height=\"120\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"595\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Végétation</text><text x=\"595\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">savane arbustive</text><text x=\"595\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">baobab, kad, rônier</text><text x=\"595\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">herbes hautes en hivernage</text><text x=\"595\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">steppe plus au nord</text>\n  <text x=\"360\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Des pluies qui augmentent du nord vers le sud</text>\n  <rect x=\"20\" y=\"200\" width=\"215\" height=\"40\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"127\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Louga (nord)</text><text x=\"127\" y=\"233\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">environ 400 mm par an</text>\n  <line x1=\"237\" y1=\"220\" x2=\"237\" y2=\"220\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"237,212 251,220 237,228\" fill=\"#0F172A\"/>\n  <rect x=\"253\" y=\"200\" width=\"215\" height=\"40\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Thiès, Diourbel</text><text x=\"360\" y=\"233\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">environ 500 à 600 mm</text>\n  <line x1=\"470\" y1=\"220\" x2=\"470\" y2=\"220\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"470,212 484,220 470,228\" fill=\"#0F172A\"/>\n  <rect x=\"486\" y=\"200\" width=\"214\" height=\"40\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"593\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Kaolack, Kaffrine (sud)</text><text x=\"593\" y=\"233\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">environ 700 à 800 mm</text>\n  <rect x=\"20\" y=\"256\" width=\"215\" height=\"60\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"127\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Sol dior</text><text x=\"127\" y=\"293\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">sableux, perméable</text><text x=\"127\" y=\"307\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">arachide et mil</text>\n  <rect x=\"253\" y=\"256\" width=\"215\" height=\"60\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Sol deck</text><text x=\"360\" y=\"293\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">argileux, bas-fonds</text><text x=\"360\" y=\"307\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">garde l’eau, riz, maraîchage</text>\n  <rect x=\"486\" y=\"256\" width=\"214\" height=\"60\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"593\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Sols salés (tanns)</text><text x=\"593\" y=\"293\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">près du Sine-Saloum</text><text x=\"593\" y=\"307\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">peu cultivables</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Un relief plat, un climat à deux saisons et une végétation de savane."
+          },
+          {
+            "num": 2,
+            "label": "Les pluies augmentent du nord (Louga) vers le sud (Kaolack, Kaffrine)."
+          },
+          {
+            "num": 3,
+            "label": "Trois sols : dior sableux, deck argileux et sols salés près du Saloum."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-geo-04-bassin-population",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 4,
+    "titre_chapitre": "La population",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Citer les principaux groupes humains du Bassin arachidier.",
+      "Calculer et interpréter une densité de population.",
+      "Expliquer l’exode rural et les migrations saisonnières.",
+      "Montrer l’importance des grandes villes religieuses."
+    ],
+    "prerequis": [
+      "Savoir situer les régions du Bassin arachidier.",
+      "Savoir diviser deux nombres."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Le départ des habitants des campagnes vers les villes s’appelle :",
+        "options": [
+          "l’exode rural",
+          "la transhumance",
+          "l’irrigation",
+          "le reboisement"
+        ],
+        "correctIndex": 0,
+        "explanation": "On quitte le village pour la ville."
+      },
+      {
+        "question": "Quelle est la langue la plus parlée au Sénégal ?",
+        "options": [
+          "Le wolof",
+          "Le japonais",
+          "Le russe",
+          "L’anglais"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le wolof sert de langue de contact dans beaucoup de villes."
+      },
+      {
+        "question": "Touba est une ville :",
+        "options": [
+          "religieuse très peuplée",
+          "minière",
+          "située sur le fleuve Sénégal",
+          "située en Casamance"
+        ],
+        "correctIndex": 0,
+        "explanation": "Touba est la ville sainte des mourides."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les peuples, la densité et les villes",
+        "introduction": [
+          "Le Bassin arachidier est l’une des parties les plus peuplées du Sénégal. Après la région de Dakar, c’est ici que l’on rencontre les densités de population les plus fortes et les plus grandes villes de l’intérieur du pays."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Des peuples variés, une langue commune",
+            "contenu": [
+              "Les habitants du Bassin arachidier appartiennent à plusieurs groupes. Les **Wolofs** sont nombreux dans les régions de Diourbel, de Louga et de Kaolack, autour de Touba et de Mbacké. Les **Sérères** vivent surtout dans la région de Fatick, dans le Sine, et sur la côte de Mbour et de Joal. On y trouve aussi des **Peuls**, souvent éleveurs, des **Toucouleurs**, des Mandingues et d’autres communautés venues d’autres régions du pays.",
+              "Ces groupes vivent ensemble depuis des siècles. Les mariages entre familles, les échanges commerciaux et le travail dans les champs les ont rapprochés. Le **wolof** est la langue la plus utilisée dans les marchés, les gares routières et les villes : même quand on est sérère ou peul, on le parle pour se faire comprendre. Le Bassin arachidier montre ainsi un exemple de vivre-ensemble, que l’on appelle aussi la **teranga** sénégalaise."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "La densité de population",
+            "contenu": [
+              "Pour savoir si une région est très ou peu peuplée, on calcule sa **densité de population**. C’est le nombre moyen d’habitants sur un kilomètre carré. On l’obtient en divisant la population par la superficie : $\\text{densité} = \\dfrac{\\text{habitants}}{\\text{km}^2}$. Elle s’exprime en habitants par km², notés hab./km².",
+              "Dans le Bassin arachidier, de nombreuses zones dépassent 100 habitants par km², alors que la moyenne du Sénégal est bien plus faible : le pays compte de vastes zones très peu habitées, comme le Ferlo ou l’est. Cette forte densité s’explique par des sols faciles à cultiver, par la présence de grandes villes religieuses et commerciales, et par une ancienne tradition de peuplement agricole. Elle est surtout élevée dans la région de Diourbel, où Touba attire beaucoup d’habitants."
+            ],
+            "attention": "Méthode et pièges fréquents : divise toujours la population par la superficie, et pas l’inverse. N’oublie pas l’unité : hab./km². Une densité est une moyenne : elle ne dit pas que les habitants sont répartis régulièrement, car les villes sont bien plus denses que les campagnes.",
+            "exemples_resolus": [
+              {
+                "titre": "Calculer une densité",
+                "enonce": "Une zone du Bassin compte 300 000 habitants sur 3 000 km². Quelle est sa densité ?",
+                "etapes": [
+                  "On écrit la formule : densité = habitants ÷ superficie.",
+                  "On calcule : $300\\,000 \\div 3\\,000 = 100$."
+                ],
+                "conclusion": "La densité est de 100 habitants par km² : en moyenne, 100 personnes vivent sur chaque kilomètre carré."
+              }
+            ]
+          },
+          {
+            "numero": "1.3",
+            "titre": "Des villes religieuses et commerciales",
+            "contenu": [
+              "Les grandes villes du Bassin sont souvent des centres religieux. **Touba**, ville sainte de la confrérie mouride, accueille chaque année le **Grand Magal**, qui rassemble des millions de fidèles. **Tivaouane**, près de Thiès, est un grand centre de la confrérie tidjane et accueille le **Gamou**. À **Kaolack**, le quartier de Médina Baye est lui aussi un lieu de pèlerinage. Dans le Sine et à Joal-Fadiouth, une partie importante de la population est chrétienne, ce qui montre la diversité religieuse de la région.",
+              "Ces rassemblements ont des conséquences géographiques : routes élargies, forages, marchés et logements sont construits pour accueillir les visiteurs. Ils font aussi circuler des commerçants et des transporteurs de tout le pays.",
+              "Au quotidien, la vie des villages du Bassin suit le rythme des travaux : les familles vivent souvent en concessions où plusieurs générations se côtoient, le chef de famille répartit les champs entre ses fils, et les femmes cultivent leurs propres parcelles de légumes ou d’arachide. Cette organisation explique pourquoi les enfants sont nombreux et pourquoi la pression sur la terre augmente d’une génération à l’autre."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6g-04-population"
+        ]
+      },
+      {
+        "titre": "Les mouvements de population",
+        "introduction": [
+          "La population ne reste pas immobile : beaucoup de personnes quittent leur village pour une période ou pour toujours. On parle de **migrations**."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "L’exode rural et les causes du départ",
+            "contenu": [
+              "L’**exode rural** désigne le départ des habitants des campagnes vers les villes. Dans le Bassin arachidier, il s’explique par plusieurs causes. Les terres s’épuisent et les récoltes sont parfois insuffisantes. La pluie est irrégulière. Les familles sont nombreuses et les champs ne suffisent plus pour tous. Enfin, la ville offre des écoles, des hôpitaux et des emplois plus variés.",
+              "Les jeunes partent d’abord vers les villes proches, comme Thiès, Kaolack ou Touba, puis vers **Dakar**, qui concentre les emplois, les universités et les commerces. Certains continuent jusqu’à l’étranger, en Europe ou en Afrique centrale. Cet exode a des effets contrastés : les villages perdent des bras pour travailler la terre, mais l’argent envoyé par les migrants permet de construire des maisons, d’acheter des vivres ou de financer les études des plus jeunes."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Les migrations saisonnières",
+            "contenu": [
+              "Tous les départs ne sont pas définitifs. Pendant la longue saison sèche, quand il n’y a plus de travail aux champs, de nombreux jeunes partent quelques mois en ville pour travailler comme commerçants, ouvriers ou conducteurs de charrette. Ils reviennent au village au début de l’hivernage pour semer. Ce sont des **migrations saisonnières**. On a aussi appelé **navétanes** les travailleurs qui venaient, autrefois, de régions plus lointaines pour cultiver l’arachide pendant la saison des pluies.",
+              "Ces mouvements créent des liens entre les villages et les villes, et participent à la circulation des idées et de l’argent. Ils expliquent aussi pourquoi, dans certaines familles, le grand-père cultive la terre à Kaffrine pendant que le petit-fils vend des téléphones au marché Sandaga de Dakar."
+            ],
+            "tableau": {
+              "titre": "Exode rural et migration saisonnière",
+              "headers": [
+                "Critère",
+                "Exode rural",
+                "Migration saisonnière"
+              ],
+              "rows": [
+                [
+                  "Durée",
+                  "Longue, souvent définitive",
+                  "Quelques mois, en saison sèche"
+                ],
+                [
+                  "Lieu d’arrivée",
+                  "Villes, surtout Dakar",
+                  "Villes proches ou Dakar"
+                ],
+                [
+                  "Retour",
+                  "Rare",
+                  "Au début de l’hivernage"
+                ],
+                [
+                  "Effet sur le village",
+                  "Moins de bras pour travailler",
+                  "Revenus supplémentaires pour la famille"
+                ]
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Causes de l’exode rural",
+        "enonce": "Cite deux raisons qui poussent les jeunes du Bassin arachidier à partir vers Dakar.",
+        "corrige_etapes": [
+          "Le manque de travail agricole pendant la longue saison sèche, quand les champs sont nus.",
+          "La recherche d’un emploi, d’un revenu, d’une formation ou d’une université qui n’existent pas au village.",
+          "On peut ajouter l’épuisement des sols et l’irrégularité des pluies, qui rendent les récoltes incertaines."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Peuples du Bassin",
+        "enonce": "Cite trois groupes humains présents dans le Bassin arachidier et un lieu où chacun est nombreux.",
+        "corrige_etapes": [
+          "Les Wolofs, nombreux à Diourbel, Touba et Mbacké.",
+          "Les Sérères, nombreux dans la région de Fatick, dans le Sine et à Joal-Fadiouth.",
+          "Les Peuls, souvent éleveurs, présents dans toute la région ; le wolof sert de langue commune."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calculer une densité",
+        "enonce": "Une zone du Bassin compte 240 000 habitants sur 2 000 km². Calcule sa densité de population.",
+        "corrige_etapes": [
+          "On écrit la formule : densité = nombre d’habitants ÷ superficie.",
+          "On calcule : $240\\,000 \\div 2\\,000 = 120$.",
+          "La densité est de 120 habitants par km²."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Comparer deux densités",
+        "enonce": "La zone A compte 500 000 habitants sur 2 500 km² ; la zone B en compte 90 000 sur 3 000 km². 1) Calcule les deux densités. 2) Laquelle est la plus peuplée ? 3) Donne une raison possible de cette différence.",
+        "corrige_etapes": [
+          "1) Zone A : $500\\,000 \\div 2\\,500 = 200$ hab./km². Zone B : $90\\,000 \\div 3\\,000 = 30$ hab./km².",
+          "2) La zone A est bien plus peuplée : sa densité est plus de six fois supérieure.",
+          "3) Elle peut contenir une grande ville ou un lieu de pèlerinage, des terres fertiles et de l’eau, alors que la zone B est plus sèche et plus isolée."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Migration saisonnière",
+        "enonce": "Un jeune de Kaffrine part à Dakar en décembre et revient en juin. 1) Combien de mois passe-t-il à Dakar ? 2) De quel type de migration s’agit-il ? 3) Cite un avantage et un inconvénient pour son village.",
+        "corrige_etapes": [
+          "1) De décembre à juin, il passe 6 mois à Dakar ($6 - 12 + 12 = 6$ mois).",
+          "2) C’est une migration saisonnière : il revient au début de l’hivernage pour semer.",
+          "3) Avantage : il rapporte de l’argent à sa famille. Inconvénient : il n’aide pas aux travaux de la saison sèche, comme la réparation des clôtures et des puits."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : la population du Bassin",
+        "enonce": "Sujet : a) Pourquoi dit-on que le Bassin arachidier est densément peuplé ? b) Cite deux peuples qui y vivent. c) Définis l’exode rural. d) Cite deux conséquences de l’exode rural sur les villages.",
+        "corrige_etapes": [
+          "a) Beaucoup de zones dépassent 100 habitants par km², bien plus que la moyenne nationale.",
+          "b) Les Wolofs et les Sérères, ainsi que des Peuls.",
+          "c) L’exode rural est le départ des habitants des campagnes vers les villes. d) Les villages perdent des bras jeunes pour les champs, mais reçoivent de l’argent envoyé par les migrants."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "La densité de population se calcule :",
+        "options": [
+          "habitants ÷ superficie",
+          "superficie ÷ habitants",
+          "habitants × superficie",
+          "habitants + superficie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle s’exprime en hab./km²."
+      },
+      {
+        "question": "300 000 hab. sur 3 000 km² donnent :",
+        "options": [
+          "100 hab./km²",
+          "10 hab./km²",
+          "1 000 hab./km²",
+          "900 hab./km²"
+        ],
+        "correctIndex": 0,
+        "explanation": "$300\\,000 \\div 3\\,000 = 100$."
+      },
+      {
+        "question": "Le Grand Magal a lieu à :",
+        "options": [
+          "Touba",
+          "Saint-Louis",
+          "Kédougou",
+          "Ziguinchor"
+        ],
+        "correctIndex": 0,
+        "explanation": "Touba est la ville sainte des mourides."
+      },
+      {
+        "question": "Le Gamou est un grand rassemblement à :",
+        "options": [
+          "Tivaouane",
+          "Matam",
+          "Podor",
+          "Bignona"
+        ],
+        "correctIndex": 0,
+        "explanation": "Tivaouane est un centre de la confrérie tidjane."
+      },
+      {
+        "question": "Les Sérères vivent surtout dans la région de :",
+        "options": [
+          "Fatick",
+          "Matam",
+          "Kédougou",
+          "Saint-Louis"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dans le Sine et à Joal-Fadiouth."
+      },
+      {
+        "question": "L’exode rural est un départ :",
+        "options": [
+          "des campagnes vers les villes",
+          "des villes vers les campagnes",
+          "vers l’océan",
+          "vers la montagne"
+        ],
+        "correctIndex": 0,
+        "explanation": "Souvent vers Dakar."
+      },
+      {
+        "question": "Une migration saisonnière dure :",
+        "options": [
+          "quelques mois",
+          "toute la vie",
+          "un jour",
+          "cent ans"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle suit la saison sèche."
+      },
+      {
+        "question": "Les jeunes quittent le village pour :",
+        "options": [
+          "trouver un travail",
+          "éviter l’école",
+          "chercher des glaciers",
+          "pêcher en montagne"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le travail manque en saison sèche."
+      },
+      {
+        "question": "La langue de contact la plus utilisée est :",
+        "options": [
+          "le wolof",
+          "le grec",
+          "le latin",
+          "l’anglais"
+        ],
+        "correctIndex": 0,
+        "explanation": "On l’entend dans les marchés et les gares routières."
+      },
+      {
+        "question": "La population du Bassin arachidier est surtout :",
+        "options": [
+          "jeune",
+          "très âgée",
+          "inexistante",
+          "nomade uniquement"
+        ],
+        "correctIndex": 0,
+        "explanation": "Beaucoup d’enfants et d’adolescents."
+      },
+      {
+        "question": "Les migrants envoient souvent à leur famille :",
+        "options": [
+          "de l’argent",
+          "de la neige",
+          "du pétrole",
+          "des glaciers"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les transferts permettent de construire et d’acheter des vivres."
+      }
+    ],
+    "fiche_memo": [
+      "Peuples : Wolofs, Sérères, Peuls, Toucouleurs ; le wolof sert de langue de contact.",
+      "Densité = habitants ÷ superficie, en hab./km² ; le Bassin dépasse souvent 100 hab./km².",
+      "Villes religieuses : Touba (Grand Magal), Tivaouane (Gamou), Médina Baye à Kaolack.",
+      "Exode rural : départ des campagnes vers les villes, surtout Dakar.",
+      "Causes : sols épuisés, pluies irrégulières, manque d’emplois en saison sèche.",
+      "Migration saisonnière : départ de quelques mois en saison sèche, retour pour les semis."
+    ],
+    "lexique": [
+      {
+        "terme": "Densité de population",
+        "definition": "Nombre moyen d’habitants par km²."
+      },
+      {
+        "terme": "Exode rural",
+        "definition": "Départ des habitants des campagnes vers les villes."
+      },
+      {
+        "terme": "Migration",
+        "definition": "Déplacement de personnes d’un lieu à un autre."
+      },
+      {
+        "terme": "Navétane",
+        "definition": "Travailleur saisonnier venu cultiver l’arachide."
+      },
+      {
+        "terme": "Magal",
+        "definition": "Grand pèlerinage annuel de Touba."
+      },
+      {
+        "terme": "Peuplement",
+        "definition": "Manière dont un espace est occupé par les hommes."
+      },
+      {
+        "terme": "Urbanisation",
+        "definition": "Croissance des villes et de la population urbaine."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que l’exode rural ?",
+        "back": "Le départ des habitants des campagnes vers les villes."
+      },
+      {
+        "tag": "Formule",
+        "front": "Comment calcule-t-on la densité ?",
+        "back": "Habitants ÷ superficie en km²."
+      },
+      {
+        "tag": "Lieu",
+        "front": "Où a lieu le Grand Magal ?",
+        "back": "À Touba."
+      },
+      {
+        "tag": "Lieu",
+        "front": "Où a lieu le Gamou de la Tidjaniya ?",
+        "back": "À Tivaouane."
+      },
+      {
+        "tag": "Peuple",
+        "front": "Quel peuple est nombreux dans le Sine ?",
+        "back": "Les Sérères."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’une migration saisonnière ?",
+        "back": "Un départ de quelques mois, avec retour pour l’hivernage."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Le Bassin arachidier",
+    "resume_court": "Décrire le peuplement du Bassin arachidier, calculer une densité de population, expliquer l’exode rural et les migrations saisonnières, et présenter les grands rassemblements religieux de Touba et de Tivaouane.",
+    "schemas": [
+      {
+        "id": "6g-04-population",
+        "titre": "Peuples, densité et exode rural du Bassin arachidier",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la population du Bassin arachidier : peuples (Wolofs, Sérères, Peuls), formule de la densité de population, et flèche de l’exode rural des villages vers les villes et vers Dakar\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La population du Bassin arachidier</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"124\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"127\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Wolofs</text><text x=\"127\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Diourbel, Louga, Kaolack</text><text x=\"127\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Touba, Mbacké</text><text x=\"127\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">wolof : langue de contact</text><text x=\"127\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">souvent cultivateurs</text>\n  <rect x=\"253\" y=\"40\" width=\"215\" height=\"124\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Sérères</text><text x=\"360\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Fatick, Thiès, Mbour, Joal</text><text x=\"360\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Sine et Petite Côte</text><text x=\"360\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pêcheurs et cultivateurs</text><text x=\"360\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">aussi Peuls, Toucouleurs</text>\n  <rect x=\"486\" y=\"40\" width=\"214\" height=\"124\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"593\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Une population jeune</text><text x=\"593\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">beaucoup d’enfants</text><text x=\"593\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">et d’adolescents</text><text x=\"593\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">forte densité de population</text><text x=\"593\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">surtout autour de Touba</text>\n  <rect x=\"20\" y=\"182\" width=\"330\" height=\"62\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"185\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Densité = nombre d’habitants ÷ superficie (en km²)</text><text x=\"185\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">exemple : 300 000 hab. ÷ 3 000 km² = 100 hab./km²</text>\n  <rect x=\"370\" y=\"182\" width=\"330\" height=\"62\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"535\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Exode rural</text><text x=\"535\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">villages → villes (Touba, Thiès) → Dakar</text>\n  <rect x=\"20\" y=\"258\" width=\"680\" height=\"58\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Deux grands rassemblements religieux : le Grand Magal de Touba et le Gamou de Tivaouane</text><text x=\"360\" y=\"300\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">ils rassemblent des centaines de milliers de personnes venues de tout le pays</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Wolofs, Sérères, Peuls et autres communautés vivent ensemble, avec le wolof comme langue de contact."
+          },
+          {
+            "num": 2,
+            "label": "La densité se calcule en divisant le nombre d’habitants par la superficie en km²."
+          },
+          {
+            "num": 3,
+            "label": "L’exode rural conduit des villages vers les villes puis vers Dakar."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-geo-05-bassin-espace",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 5,
+    "titre_chapitre": "L’organisation de l’espace",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Définir un terroir et un finage.",
+      "Distinguer champs de case et champs de brousse.",
+      "Situer les principales villes du Bassin arachidier.",
+      "Expliquer le rôle des routes, du rail et des marchés hebdomadaires."
+    ],
+    "prerequis": [
+      "Savoir situer les régions du Bassin arachidier.",
+      "Savoir lire une légende de carte."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Un champ proche des maisons, cultivé chaque année, est un :",
+        "options": [
+          "champ de case",
+          "champ de brousse",
+          "champ de neige",
+          "port"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il reçoit le fumier et les eaux ménagères."
+      },
+      {
+        "question": "Thiès est avant tout :",
+        "options": [
+          "une ville carrefour",
+          "un village de pêcheurs en Casamance",
+          "une montagne",
+          "un désert"
+        ],
+        "correctIndex": 0,
+        "explanation": "Routes et chemin de fer s’y croisent."
+      },
+      {
+        "question": "Un loumo est :",
+        "options": [
+          "un marché hebdomadaire rural",
+          "une école",
+          "un barrage",
+          "un aéroport"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il se tient un jour fixe de la semaine."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Le village et son terroir",
+        "introduction": [
+          "Dans le Bassin arachidier, la plupart des habitants vivent dans des villages et tirent leur nourriture des champs voisins. Pour comprendre comment ces villages fonctionnent, on regarde comment l’espace autour d’eux est utilisé : où sont les maisons, où sont les cultures, où le bétail va paître. On dit que l’on étudie l’organisation de l’espace."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Le terroir : l’espace du village",
+            "contenu": [
+              "Le **terroir** est l’ensemble des terres qu’un village cultive, fait paître et exploite. Il comprend les habitations, les champs, les jachères, les pâturages et les points d’eau. La limite extérieure du terroir s’appelle le **finage** : au-delà, on entre sur les terres d’un autre village.",
+              "Les habitants du village sont organisés autour d’une chefferie traditionnelle, qui répartit les terres entre les familles et règle les conflits liés aux champs ou au passage du bétail. Un champ appartient souvent à une famille depuis plusieurs générations, et la terre est transmise de père en fils. Un village du Bassin compte en général quelques centaines d’habitants, parfois un millier ou plus, regroupés dans des **concessions**, c’est-à-dire des enclos où vivent plusieurs ménages d’une même famille, avec leurs cases, leur grenier et leur puits."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Champs de case et champs de brousse",
+            "contenu": [
+              "L’espace du village est disposé en cercles successifs autour de la concession. Les **champs de case** sont les plus proches des maisons. On y sème chaque année du mil, du maïs ou des légumes, parce qu’ils reçoivent le fumier du bétail, les cendres et les eaux ménagères. Leur sol reste donc fertile, et les femmes peuvent les surveiller facilement.",
+              "Plus loin se trouvent les **champs de brousse**. On y cultive surtout l’arachide et une partie du mil. Ils sont plus grands, mais plus éloignés : les cultivateurs partent tôt le matin avec leur houe ou leur charrue tirée par un cheval ou un âne. Comme les sols s’y fatiguent, une partie des champs est laissée en **jachère**, c’est-à-dire au repos, pendant une ou plusieurs saisons. Au-delà s’étend la **brousse**, avec ses arbres, ses pâturages et le bois de chauffe."
+            ],
+            "attention": "Méthode et pièges fréquents : pour classer un champ, regarde d’abord sa distance aux maisons, puis la culture qu’on y fait. Ne confonds pas jachère et champ abandonné : la jachère est un repos volontaire, après lequel la terre sera cultivée de nouveau. Ne confonds pas non plus le terroir (tout l’espace utilisé) et la concession (l’enclos familial).",
+            "exemples_resolus": [
+              {
+                "titre": "Classer des parcelles",
+                "enonce": "Un village possède trois parcelles : A, à 100 mètres des cases, cultivée en mil chaque année et fumée avec le fumier de la concession ; B, à 4 kilomètres, plantée en arachide ; C, laissée sans culture depuis deux ans. De quel type est chaque parcelle ?",
+                "etapes": [
+                  "A est proche des cases et fumée : c’est un champ de case.",
+                  "B est éloignée et plantée en arachide : c’est un champ de brousse.",
+                  "C est au repos : c’est une jachère."
+                ],
+                "conclusion": "Le terroir du village associe donc des champs de case, des champs de brousse et des jachères."
+              }
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6g-05-espace"
+        ]
+      },
+      {
+        "titre": "Les villes, les routes et les échanges",
+        "introduction": [
+          "Les villages ne vivent pas isolés. Ils vendent leur récolte, achètent des produits qu’ils ne fabriquent pas et envoient leurs enfants à l’école ou à l’hôpital dans des villes proches. Les routes, le chemin de fer et les marchés organisent ces échanges."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Les principales villes du Bassin",
+            "contenu": [
+              "Plusieurs villes structurent le Bassin arachidier. **Thiès**, à l’ouest, est un grand carrefour : la route nationale et le chemin de fer Dakar–Saint-Louis y passent, et la ville abrite des ateliers ferroviaires et des écoles. **Diourbel** est un chef-lieu de région au centre du Bassin. **Touba**, toute proche, est devenue l’une des villes les plus peuplées du pays grâce à son rôle religieux. **Kaolack** est le grand marché du sud du Bassin et un port sur le fleuve Saloum, d’où partent le sel et l’arachide. **Fatick** est le chef-lieu de la région du Sine-Saloum, et **Kaffrine** un important carrefour de l’est.",
+              "Chaque ville joue un rôle de **place centrale** : elle offre des services (administration, collège et lycée, hôpital, banque) et un grand marché, que les villages voisins utilisent. Plus une ville est grande, plus elle attire de monde sur un vaste rayon."
+            ],
+            "tableau": {
+              "titre": "Les villes principales du Bassin arachidier",
+              "headers": [
+                "Ville",
+                "Région",
+                "Fonction principale"
+              ],
+              "rows": [
+                [
+                  "Thiès",
+                  "Thiès",
+                  "Carrefour de routes et de rail, ateliers, écoles"
+                ],
+                [
+                  "Diourbel",
+                  "Diourbel",
+                  "Chef-lieu, commerce de l’arachide"
+                ],
+                [
+                  "Touba",
+                  "Diourbel",
+                  "Ville sainte des mourides, très forte population"
+                ],
+                [
+                  "Kaolack",
+                  "Kaolack",
+                  "Marché, port sur le Saloum, sel et arachide"
+                ],
+                [
+                  "Fatick",
+                  "Fatick",
+                  "Chef-lieu du Sine-Saloum"
+                ],
+                [
+                  "Kaffrine",
+                  "Kaffrine",
+                  "Carrefour de l’est, bétail et céréales"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Les routes, le rail et les marchés",
+            "contenu": [
+              "Le Bassin arachidier est bien équipé en voies de communication. Des **routes goudronnées** relient Dakar à Thiès, Diourbel, Touba et Kaolack, puis se prolongent vers la Gambie et vers l’est. Des pistes de terre desservent les villages, mais elles deviennent difficiles en hivernage, quand la pluie les détrempe. Le **chemin de fer** transportait autrefois l’arachide vers les ports de Dakar et de Kaolack ; aujourd’hui, le camion a pris une grande partie de ce rôle, mais le rail reste important pour le transport de marchandises sur certains axes.",
+              "Les paysans vendent leurs produits dans des **marchés hebdomadaires**, appelés **loumas**. Un louma se tient un jour précis de la semaine dans un gros village. On y vend des céréales, du bétail, des légumes, des tissus, des outils. Pour les habitants, c’est le moment de rencontrer les commerçants, de se tenir au courant des prix et d’échanger des nouvelles. Ces marchés relient les campagnes aux villes et montrent que les échanges commencent dès le village. Les plus grands, comme ceux de Kaolack ou de Touba, attirent des commerçants venus de tout le pays et même des pays voisins, notamment de Gambie et du Mali.",
+              "Quand une route est mal entretenue ou coupée par les eaux, c’est toute l’économie du village qui ralentit : la récolte ne part pas, les prix baissent et les malades arrivent plus tard à l’hôpital. Améliorer les routes rurales est donc l’une des priorités du développement du Bassin arachidier."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Terroir et finage",
+        "enonce": "Définis les mots terroir et finage, puis cite trois éléments que l’on trouve dans un terroir du Bassin arachidier.",
+        "corrige_etapes": [
+          "Le terroir est l’ensemble des terres qu’un village cultive, fait paître et exploite ; le finage est la limite qui le sépare des villages voisins.",
+          "On y trouve des habitations (concessions), des champs de case, des champs de brousse, des jachères, des pâturages et des puits.",
+          "Ces éléments sont organisés autour du village, du plus proche au plus éloigné."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Champ de case ou champ de brousse",
+        "enonce": "Pour chaque phrase, dis s’il s’agit d’un champ de case ou d’un champ de brousse : a) il reçoit le fumier de la concession ; b) il est à plusieurs kilomètres du village ; c) on y plante surtout l’arachide ; d) les femmes y cultivent des légumes.",
+        "corrige_etapes": [
+          "a) Champ de case : le fumier vient de la concession voisine.",
+          "b) Champ de brousse : il est éloigné du village.",
+          "c) Champ de brousse : l’arachide est cultivée sur les grandes parcelles. d) Champ de case : les légumes sont près des maisons, faciles à arroser et à surveiller."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Villes et fonctions",
+        "enonce": "Associe chaque ville à sa fonction : Thiès, Kaolack, Touba. Fonctions : a) ville sainte des mourides ; b) carrefour de routes et de rail ; c) port sur le Saloum.",
+        "corrige_etapes": [
+          "Thiès : b) carrefour de routes et de rail, avec les ateliers ferroviaires.",
+          "Kaolack : c) port sur le Saloum, d’où partent le sel et l’arachide.",
+          "Touba : a) ville sainte des mourides, l’une des plus peuplées du Sénégal."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Pourquoi laisser une jachère ?",
+        "enonce": "Un paysan laisse la moitié de son champ en jachère. 1) Explique pourquoi. 2) Il possède 8 hectares : combien laisse-t-il en jachère ? 3) Quel est l’inconvénient pour sa famille quand la population augmente ?",
+        "corrige_etapes": [
+          "1) La terre se repose et retrouve ses éléments fertiles ; l’herbe qui pousse protège aussi le sol de l’érosion.",
+          "2) La moitié de 8 hectares : $8 \\div 2 = 4$ hectares en jachère, donc 4 hectares cultivés.",
+          "3) Quand la famille s’agrandit, il faut nourrir plus de monde avec la même terre : on raccourcit les jachères, le sol s’épuise et les rendements baissent."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Le rôle d’un louma",
+        "enonce": "Un village du Bassin accueille un louma chaque mercredi. 1) Cite trois produits que l’on peut y vendre. 2) Explique deux avantages du louma pour les paysans. 3) Combien de loumas ce village accueille-t-il en quatre semaines ?",
+        "corrige_etapes": [
+          "1) Des céréales, du bétail, des légumes, des tissus ou des outils.",
+          "2) Les paysans vendent leur récolte sans aller loin, et ils s’informent sur les prix et sur l’arrivée des commerçants.",
+          "3) Un par semaine : $4 \\times 1 = 4$ loumas en quatre semaines."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : organisation de l’espace d’un village",
+        "enonce": "Sujet : a) Définis le terroir. b) Distingue champs de case et champs de brousse. c) Cite deux villes du Bassin arachidier et le rôle de chacune. d) Explique pourquoi les routes sont importantes pour les villageois.",
+        "corrige_etapes": [
+          "a) Le terroir est l’ensemble des terres qu’un village cultive et exploite, jusqu’à son finage.",
+          "b) Les champs de case sont proches des maisons et fumés chaque année ; les champs de brousse sont plus éloignés et réservés surtout à l’arachide et au mil.",
+          "c) Thiès est un carrefour de routes et de rail ; Kaolack est un grand marché et un port sur le Saloum. d) Les routes permettent de vendre la récolte, d’acheter des produits et d’aller à l’école ou à l’hôpital."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "L’ensemble des terres exploitées par un village s’appelle :",
+        "options": [
+          "le terroir",
+          "le désert",
+          "le littoral",
+          "la dorsale"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il comprend maisons, champs et pâturages."
+      },
+      {
+        "question": "Les champs de case sont :",
+        "options": [
+          "proches des maisons",
+          "à cent kilomètres",
+          "en pleine mer",
+          "sur une montagne"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils reçoivent fumier et eaux ménagères."
+      },
+      {
+        "question": "L’arachide est surtout cultivée dans :",
+        "options": [
+          "les champs de brousse",
+          "les ports",
+          "les gares",
+          "les écoles"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ce sont les grandes parcelles éloignées."
+      },
+      {
+        "question": "Une jachère est :",
+        "options": [
+          "une terre laissée au repos",
+          "un marché",
+          "une route",
+          "un puits"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle permet au sol de se reposer."
+      },
+      {
+        "question": "Le marché rural hebdomadaire s’appelle :",
+        "options": [
+          "un louma",
+          "un port",
+          "une gare",
+          "un barrage"
+        ],
+        "correctIndex": 0,
+        "explanation": "On l’appelle aussi louma."
+      },
+      {
+        "question": "Le grand carrefour de routes et de rail de l’ouest du Bassin est :",
+        "options": [
+          "Thiès",
+          "Matam",
+          "Podor",
+          "Kédougou"
+        ],
+        "correctIndex": 0,
+        "explanation": "La route nationale et le rail y passent."
+      },
+      {
+        "question": "Le grand port sur le Saloum est :",
+        "options": [
+          "Kaolack",
+          "Dakar",
+          "Saint-Louis",
+          "Ziguinchor"
+        ],
+        "correctIndex": 0,
+        "explanation": "On y charge le sel et l’arachide."
+      },
+      {
+        "question": "La limite extérieure du terroir est :",
+        "options": [
+          "le finage",
+          "la jachère",
+          "la lagune",
+          "la mangrove"
+        ],
+        "correctIndex": 0,
+        "explanation": "Au-delà, c’est le terroir du village voisin."
+      },
+      {
+        "question": "Une concession est :",
+        "options": [
+          "un enclos familial avec plusieurs cases",
+          "un port",
+          "une usine",
+          "un lac"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle abrite plusieurs ménages d’une même famille."
+      },
+      {
+        "question": "En hivernage, les pistes de terre sont :",
+        "options": [
+          "difficiles à utiliser",
+          "gelées",
+          "toujours goudronnées",
+          "impossibles à construire"
+        ],
+        "correctIndex": 0,
+        "explanation": "La pluie les détrempe."
+      },
+      {
+        "question": "Une ville qui offre des services aux villages voisins est :",
+        "options": [
+          "une place centrale",
+          "un désert",
+          "une jachère",
+          "une forêt"
+        ],
+        "correctIndex": 0,
+        "explanation": "Administration, hôpital, marché, écoles."
+      }
+    ],
+    "fiche_memo": [
+      "Le terroir est l’espace qu’un village cultive et exploite ; le finage est sa limite.",
+      "Champs de case : proches des maisons, fumés chaque année ; champs de brousse : éloignés, arachide et mil.",
+      "La jachère est une terre laissée au repos pour redevenir fertile.",
+      "Villes du Bassin : Thiès, Diourbel, Touba, Kaolack, Fatick, Kaffrine.",
+      "Kaolack est un port sur le Saloum ; Thiès est un carrefour de routes et de rail.",
+      "Les loumas sont des marchés hebdomadaires qui relient les campagnes aux villes."
+    ],
+    "lexique": [
+      {
+        "terme": "Terroir",
+        "definition": "Ensemble des terres qu’un village cultive et exploite."
+      },
+      {
+        "terme": "Finage",
+        "definition": "Limite extérieure du terroir d’un village."
+      },
+      {
+        "terme": "Concession",
+        "definition": "Enclos familial regroupant plusieurs cases."
+      },
+      {
+        "terme": "Champ de case",
+        "definition": "Champ proche des maisons, fumé chaque année."
+      },
+      {
+        "terme": "Champ de brousse",
+        "definition": "Champ éloigné, surtout pour l’arachide et le mil."
+      },
+      {
+        "terme": "Jachère",
+        "definition": "Terre laissée au repos pendant une ou plusieurs saisons."
+      },
+      {
+        "terme": "Louma",
+        "definition": "Marché rural qui se tient un jour fixe de la semaine."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que le terroir ?",
+        "back": "L’ensemble des terres qu’un village cultive, fait paître et exploite."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un champ de case ?",
+        "back": "Un champ proche des maisons, fumé et cultivé chaque année."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’une jachère ?",
+        "back": "Une terre laissée au repos pour retrouver sa fertilité."
+      },
+      {
+        "tag": "Lieu",
+        "front": "Quel grand carrefour de routes et de rail se trouve à l’ouest du Bassin ?",
+        "back": "Thiès."
+      },
+      {
+        "tag": "Lieu",
+        "front": "Quel est le grand port sur le Saloum ?",
+        "back": "Kaolack."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un louma ?",
+        "back": "Un marché rural hebdomadaire."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Le Bassin arachidier",
+    "resume_court": "Décrire comment les habitants du Bassin arachidier organisent leur terroir autour du village (champs de case, champs de brousse, brousse), citer les principales villes carrefours et expliquer le rôle des routes et du chemin de fer.",
+    "schemas": [
+      {
+        "id": "6g-05-espace",
+        "titre": "Le terroir d’un village du Bassin arachidier",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de l’organisation de l’espace d’un village du Bassin arachidier : concession au centre, champs de case autour, champs de brousse plus loin, puis la brousse, avec la route qui relie le village à la ville\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le terroir d’un village du Bassin arachidier</text>\n  <rect x=\"20\" y=\"40\" width=\"680\" height=\"190\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"60\" y=\"56\" width=\"600\" height=\"158\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <rect x=\"250\" y=\"76\" width=\"220\" height=\"118\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <rect x=\"305\" y=\"110\" width=\"110\" height=\"52\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Concession</text><text x=\"360\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">cases, puits</text>\n  <text x=\"360\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Champs de case</text><text x=\"360\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">mil, légumes, fumier</text>\n  <text x=\"155\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Champs de brousse</text><text x=\"155\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">arachide, mil</text><text x=\"155\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">loin du village</text>\n  <text x=\"565\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Champs de brousse</text><text x=\"565\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">jachère, pâturage</text><text x=\"565\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">chemins du bétail</text>\n  <text x=\"360\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Brousse : arbres, pâturages, bois de chauffe</text>\n  <rect x=\"20\" y=\"262\" width=\"330\" height=\"56\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"185\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Route et chemin de fer</text><text x=\"185\" y=\"304\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">relient les villages aux villes</text>\n  <rect x=\"370\" y=\"262\" width=\"330\" height=\"56\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"535\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Villes carrefours</text><text x=\"535\" y=\"304\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Thiès, Diourbel, Kaolack, Touba</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Au centre, la concession ; autour, les champs de case fumés chaque année."
+          },
+          {
+            "num": 2,
+            "label": "Plus loin, les champs de brousse, les jachères et les pâturages, puis la brousse."
+          },
+          {
+            "num": 3,
+            "label": "Les routes et le chemin de fer relient les villages aux villes carrefours."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-geo-06-bassin-rurales",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 6,
+    "titre_chapitre": "Les activités rurales",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Ordonner les étapes de la culture de l’arachide.",
+      "Citer les outils traditionnels et la culture attelée.",
+      "Montrer le lien entre agriculture et élevage.",
+      "Expliquer comment le paysan vend sa récolte."
+    ],
+    "prerequis": [
+      "Connaître le calendrier agricole du Bassin arachidier.",
+      "Savoir lire un tableau simple."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Le sarclage consiste à :",
+        "options": [
+          "arracher les mauvaises herbes",
+          "récolter les graines",
+          "creuser un puits",
+          "construire une route"
+        ],
+        "correctIndex": 0,
+        "explanation": "On l’effectue entre le semis et la récolte."
+      },
+      {
+        "question": "Les semis se font :",
+        "options": [
+          "après les premières pluies",
+          "en pleine saison sèche",
+          "en plein hiver au Nord",
+          "la nuit seulement"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il faut que la terre soit humide."
+      },
+      {
+        "question": "La principale activité des habitants du Bassin est :",
+        "options": [
+          "l’agriculture",
+          "l’exploitation d’un volcan",
+          "la pêche en haute mer",
+          "la chasse à la baleine"
+        ],
+        "correctIndex": 0,
+        "explanation": "Surtout l’arachide et le mil."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "L’agriculture : du semis à la vente",
+        "introduction": [
+          "L’agriculture occupe la grande majorité des familles du Bassin arachidier. Son rythme est dicté par la pluie : tout le travail de l’année se concentre pendant l’hivernage et les semaines qui le précèdent ou le suivent."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les étapes de la culture de l’arachide",
+            "contenu": [
+              "La culture de l’arachide suit un calendrier précis. En **mai et juin**, on prépare le sol : on enlève les herbes et les souches, on répand le fumier, on laboure ou on gratte le sol avec la houe. Après les premières pluies, en **juin et juillet**, on **sème** : les graines sont enfouies à quelques centimètres de profondeur, en lignes régulières. Il faut semer au bon moment, car des graines mises en terre trop tôt, avant que la pluie soit installée, peuvent sécher et ne pas lever.",
+              "Pendant l’hivernage, le **sarclage** est le travail le plus important : on arrache les mauvaises herbes qui étouffent les plants et volent l’eau. On le fait en général deux fois, en **juillet et août**. À la fin des pluies, en **octobre et novembre**, vient la **récolte** : on arrache les plants avec leurs gousses, on les laisse sécher au soleil, puis on les empile en **meules** pour éviter que la pluie ou l’humidité ne pourrissent les gousses. Enfin, le **battage** détache les graines des gousses, avant la vente."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les outils et la force de travail",
+            "contenu": [
+              "La plupart des cultivateurs travaillent avec des outils simples : la **houe** et la **daba** pour gratter le sol, le **semoir** pour poser les graines, la **faucille** pour couper le mil. Beaucoup de familles possèdent aussi une **charrue** ou un semoir tiré par un cheval, un âne ou un bœuf : c’est la **culture attelée**, qui permet de travailler plus de surface en moins de temps. Quelques grosses exploitations utilisent des tracteurs, mais ils restent rares.",
+              "Le travail est surtout familial : hommes, femmes et enfants participent, chacun selon ses forces. Les hommes labourent et sèment les grandes parcelles d’arachide et de mil. Les femmes cultivent souvent leurs propres parcelles de niébé, de maïs ou de légumes, et participent au sarclage et à la récolte. Pendant les semaines de pointe, des voisins s’entraident, ou l’on embauche des journaliers venus d’autres villages."
+            ],
+            "attention": "Méthode et pièges fréquents : respecte l’ordre des étapes (préparation, semis, sarclage, récolte, séchage, battage). Dans un calcul de revenu, multiplie d’abord pour obtenir la quantité totale, puis par le prix, et n’oublie pas l’unité (kg, FCFA). Un revenu brut n’est pas un bénéfice : il faut retirer les dépenses.",
+            "exemples_resolus": [
+              {
+                "titre": "Calculer une récolte",
+                "enonce": "Un paysan cultive 5 hectares d’arachide et obtient 800 kilogrammes de graines par hectare. Quelle est sa récolte totale ? S’il vend le kilogramme 250 FCFA, quel revenu obtient-il ?",
+                "etapes": [
+                  "Récolte totale : $5 \\times 800 = 4\\,000$ kg.",
+                  "Revenu : $4\\,000 \\times 250 = 1\\,000\\,000$ FCFA."
+                ],
+                "conclusion": "Le paysan récolte 4 000 kg de graines et gagne 1 000 000 FCFA, avant de payer les semences, les engrais et la main-d’œuvre."
+              }
+            ]
+          },
+          {
+            "numero": "1.3",
+            "titre": "Le mil et les autres cultures",
+            "contenu": [
+              "À côté de l’arachide, le **mil** reste la base de l’alimentation. Il est semé à la même période, mais il demande moins d’eau et supporte mieux les années de pluie irrégulière. On le récolte plus tôt, dès septembre, en coupant les épis à la faucille. Après le battage au pilon, les grains sont transformés en farine, puis en couscous, en **lakh** ou en bouillie. Le **niébé** se cultive souvent entre les lignes de mil, ce qui économise la terre ; le **sorgho**, le maïs, le manioc et le bissap complètent les récoltes.",
+              "Cette diversité protège la famille : si l’arachide est mal vendue, le mil nourrit la maison ; si la pluie est faible, le niébé et le sorgho, plus résistants, sauvent une partie de la récolte. Les femmes jouent un rôle central dans ces cultures vivrières, ainsi que dans le petit maraîchage de saison sèche, autour des puits."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6g-06-calendrier"
+        ]
+      },
+      {
+        "titre": "L’élevage et la commercialisation",
+        "introduction": [
+          "L’agriculture ne vit pas seule : elle s’associe à l’élevage, et la récolte doit être vendue pour que la famille en tire un revenu."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "L’élevage et ses liens avec les cultures",
+            "contenu": [
+              "Presque toutes les familles du Bassin élèvent des animaux : bovins, moutons, chèvres, volailles, chevaux et ânes pour le transport et le labour. Ces animaux se nourrissent des herbes de la brousse, des jachères et des **fanes d’arachide**, c’est-à-dire des tiges et des feuilles séchées qui restent après la récolte. Les fanes sont un fourrage précieux pendant la saison sèche, quand l’herbe manque.",
+              "L’élevage rend aussi service aux cultures : le **fumier** enrichit les champs de case, et un troupeau qui passe sur une jachère y laisse ses bouses, ce qui fertilise la terre pour la saison suivante. Les animaux fournissent enfin du lait, de la viande, et sont une épargne : en cas de besoin d’argent, on peut vendre un mouton ou un bœuf. Cette association de l’agriculture et de l’élevage s’appelle la **polyculture-élevage**."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "La vente de la récolte",
+            "contenu": [
+              "Le paysan garde une partie de sa récolte pour sa famille : le mil, le niébé et une partie de l’arachide servent à l’alimentation et aux semences de l’année suivante. Le reste est vendu. L’arachide était autrefois achetée à un prix fixé par l’État ; aujourd’hui, le prix dépend en partie du marché, et les graines sont vendues aux **commerçants**, aux collecteurs ou directement aux **huileries**, qui les transforment.",
+              "Le paysan est donc dépendant de deux incertitudes : la pluie, qui décide de la récolte, et le prix, qui décide du revenu. Une année de bonne pluie mais de prix bas peut rapporter moins qu’une année de pluie moyenne et de prix élevé. C’est pourquoi de nombreuses familles diversifient leurs cultures et cherchent d’autres sources de revenus."
+            ],
+            "tableau": {
+              "titre": "Les cultures du Bassin et leur destination",
+              "headers": [
+                "Culture",
+                "Rôle principal",
+                "Destination"
+              ],
+              "rows": [
+                [
+                  "Arachide",
+                  "Culture de rente",
+                  "Vendue aux commerçants et aux huileries"
+                ],
+                [
+                  "Mil",
+                  "Culture vivrière",
+                  "Consommé par la famille"
+                ],
+                [
+                  "Niébé",
+                  "Culture vivrière",
+                  "Consommé, vendu au marché"
+                ],
+                [
+                  "Fanes d’arachide",
+                  "Fourrage",
+                  "Donné au bétail en saison sèche"
+                ]
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Ranger les étapes",
+        "enonce": "Range dans l’ordre les étapes de la culture de l’arachide : récolte, semis, sarclage, préparation du sol, battage, séchage en meules.",
+        "corrige_etapes": [
+          "1. Préparation du sol (mai–juin). 2. Semis (juin–juillet). 3. Sarclage (juillet–août).",
+          "4. Récolte (octobre–novembre). 5. Séchage en meules. 6. Battage des gousses.",
+          "Chaque étape suit le rythme de la pluie, du début de l’hivernage jusqu’à la saison sèche."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Les outils",
+        "enonce": "Cite deux outils manuels et un moyen de traction animale utilisés dans le Bassin arachidier, puis explique l’intérêt de la culture attelée.",
+        "corrige_etapes": [
+          "Outils manuels : la houe et la daba (ou le semoir manuel, ou la faucille).",
+          "Traction animale : une charrue ou un semoir tiré par un cheval, un âne ou un bœuf.",
+          "La culture attelée permet de cultiver une plus grande surface en moins de temps et avec moins de fatigue."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Le rôle des fanes",
+        "enonce": "Que sont les fanes d’arachide et à quoi servent-elles ?",
+        "corrige_etapes": [
+          "Les fanes sont les tiges et les feuilles de l’arachide, séchées après la récolte.",
+          "Elles servent de fourrage pour le bétail pendant la saison sèche, quand l’herbe de la brousse manque.",
+          "Elles relient donc l’agriculture à l’élevage : le champ nourrit les animaux, qui fertilisent ensuite les champs par leur fumier."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Calculer une récolte",
+        "enonce": "Une famille cultive 6 hectares d’arachide à 700 kg par hectare, puis vend toute sa récolte à 250 FCFA le kilogramme. 1) Calcule la récolte totale. 2) Calcule le revenu. 3) Elle a dépensé 400 000 FCFA pour les semences et les ouvriers : quel est son gain ?",
+        "corrige_etapes": [
+          "1) Récolte : $6 \\times 700 = 4\\,200$ kg.",
+          "2) Revenu : $4\\,200 \\times 250 = 1\\,050\\,000$ FCFA.",
+          "3) Gain : $1\\,050\\,000 - 400\\,000 = 650\\,000$ FCFA."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Pourquoi semer au bon moment ?",
+        "enonce": "Un paysan sème ses graines d’arachide en mai, avant les premières pluies. 1) Quel risque prend-il ? 2) Que doit-il attendre pour semer ? 3) Pourquoi le sarclage est-il nécessaire ensuite ?",
+        "corrige_etapes": [
+          "1) Les graines risquent de sécher au soleil ou d’être mangées avant de lever : il faudra peut-être ressemer.",
+          "2) Il doit attendre que les pluies soient bien installées et que le sol soit humide, vers juin ou juillet.",
+          "3) Les mauvaises herbes prennent l’eau et la lumière aux plants d’arachide ; en les arrachant, on protège la récolte."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : agriculture et élevage dans le Bassin",
+        "enonce": "Sujet : a) Cite trois étapes de la culture de l’arachide dans l’ordre. b) Explique pourquoi les fanes sont utiles à l’élevage. c) Montre le lien entre le fumier et les champs de case. d) Pourquoi le revenu du paysan est-il incertain ?",
+        "corrige_etapes": [
+          "a) La préparation du sol, le semis, puis le sarclage (suivis de la récolte et du battage).",
+          "b) Les fanes nourrissent le bétail en saison sèche, quand l’herbe de la brousse manque.",
+          "c) Le fumier du bétail est épandu sur les champs de case : il enrichit le sol et permet de cultiver chaque année.",
+          "d) Il dépend de la pluie, qui peut être trop faible ou irrégulière, et du prix de vente, qui peut baisser."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "La première étape de la culture de l’arachide est :",
+        "options": [
+          "la préparation du sol",
+          "le battage",
+          "la vente",
+          "le séchage en meules"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle a lieu en mai et juin."
+      },
+      {
+        "question": "On sème après :",
+        "options": [
+          "les premières pluies",
+          "la fin de l’hivernage",
+          "la récolte",
+          "le battage"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il faut que la terre soit humide."
+      },
+      {
+        "question": "Le sarclage consiste à :",
+        "options": [
+          "arracher les mauvaises herbes",
+          "moissonner",
+          "creuser un puits",
+          "vendre les graines"
+        ],
+        "correctIndex": 0,
+        "explanation": "On le fait en juillet et août."
+      },
+      {
+        "question": "La récolte de l’arachide a lieu en :",
+        "options": [
+          "octobre–novembre",
+          "janvier",
+          "mars",
+          "mai"
+        ],
+        "correctIndex": 0,
+        "explanation": "À la fin de l’hivernage."
+      },
+      {
+        "question": "Une meule est :",
+        "options": [
+          "un tas de plants mis à sécher",
+          "un marché",
+          "un puits",
+          "un bateau"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle protège les gousses de l’humidité."
+      },
+      {
+        "question": "La culture attelée utilise :",
+        "options": [
+          "des animaux de trait",
+          "des fusées",
+          "des bateaux",
+          "des téléphériques"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cheval, âne ou bœuf tirent la charrue."
+      },
+      {
+        "question": "Les fanes d’arachide servent à :",
+        "options": [
+          "nourrir le bétail",
+          "fabriquer de l’essence",
+          "construire des routes",
+          "filtrer l’eau"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elles sont données au bétail en saison sèche."
+      },
+      {
+        "question": "Le fumier sert à :",
+        "options": [
+          "fertiliser les champs",
+          "creuser les puits",
+          "faire les routes",
+          "éclairer la nuit"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il enrichit les champs de case."
+      },
+      {
+        "question": "Le mil est surtout une culture :",
+        "options": [
+          "vivrière",
+          "de rente",
+          "minière",
+          "maritime"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il nourrit la famille."
+      },
+      {
+        "question": "L’arachide est surtout vendue :",
+        "options": [
+          "aux commerçants et aux huileries",
+          "aux pêcheurs",
+          "aux marins",
+          "aux mineurs"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les huileries la transforment en huile."
+      },
+      {
+        "question": "Un revenu brut est :",
+        "options": [
+          "la somme gagnée avant les dépenses",
+          "la somme restant après impôts",
+          "une dette",
+          "un impôt"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pour obtenir le gain, il faut retirer les dépenses."
+      }
+    ],
+    "fiche_memo": [
+      "Étapes de l’arachide : préparation du sol, semis, sarclage, récolte, séchage en meules, battage.",
+      "On sème après les premières pluies, en juin et juillet.",
+      "La culture attelée utilise un cheval, un âne ou un bœuf pour tirer la charrue.",
+      "Les fanes d’arachide nourrissent le bétail en saison sèche.",
+      "Le fumier fertilise les champs de case : agriculture et élevage s’associent.",
+      "Le revenu du paysan dépend de la pluie et du prix de vente."
+    ],
+    "lexique": [
+      {
+        "terme": "Sarclage",
+        "definition": "Action d’arracher les mauvaises herbes entre les plants."
+      },
+      {
+        "terme": "Semis",
+        "definition": "Mise en terre des graines."
+      },
+      {
+        "terme": "Meule",
+        "definition": "Tas de plants d’arachide mis à sécher."
+      },
+      {
+        "terme": "Battage",
+        "definition": "Opération qui détache les graines des gousses."
+      },
+      {
+        "terme": "Culture attelée",
+        "definition": "Travail des champs avec des animaux de trait."
+      },
+      {
+        "terme": "Fanes",
+        "definition": "Tiges et feuilles séchées de l’arachide, fourrage pour le bétail."
+      },
+      {
+        "terme": "Houe",
+        "definition": "Outil à main pour gratter et ameublir le sol."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que le sarclage ?",
+        "back": "Arracher les mauvaises herbes qui gênent les plants."
+      },
+      {
+        "tag": "Ordre",
+        "front": "Quelle étape vient juste après le semis ?",
+        "back": "Le sarclage."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’une meule ?",
+        "back": "Un tas de plants d’arachide mis à sécher pour protéger les gousses."
+      },
+      {
+        "tag": "Définition",
+        "front": "Que sont les fanes ?",
+        "back": "Les tiges et feuilles séchées de l’arachide, qui nourrissent le bétail."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que la culture attelée ?",
+        "back": "Le travail des champs avec des animaux de trait."
+      },
+      {
+        "tag": "Calcul",
+        "front": "Comment calcule-t-on le revenu brut d’une récolte ?",
+        "back": "Quantité récoltée × prix de vente."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Le Bassin arachidier",
+    "resume_court": "Décrire les étapes de la culture de l’arachide et du mil, présenter l’élevage associé aux cultures, les outils utilisés, et expliquer comment la récolte est vendue.",
+    "schemas": [
+      {
+        "id": "6g-06-calendrier",
+        "titre": "Les étapes de la culture de l’arachide",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma du calendrier de l’arachide dans le Bassin arachidier : préparation du sol, semis, sarclage, récolte, séchage en meules et battage, avec le moment de l’année de chaque étape\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les étapes de la culture de l’arachide</text>\n  <rect x=\"14\" y=\"44\" width=\"104\" height=\"96\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"66\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"16\" font-weight=\"700\">1</text><text x=\"66\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Préparation</text><text x=\"66\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">du sol</text><text x=\"66\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">mai–juin</text>\n  <line x1=\"118\" y1=\"92\" x2=\"118\" y2=\"92\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"118,84 132,92 118,100\" fill=\"#0F172A\"/>\n  <rect x=\"134\" y=\"44\" width=\"104\" height=\"96\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"186\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"16\" font-weight=\"700\">2</text><text x=\"186\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Semis</text><text x=\"186\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">après les 1res pluies</text><text x=\"186\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">juin–juillet</text>\n  <line x1=\"238\" y1=\"92\" x2=\"238\" y2=\"92\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"238,84 252,92 238,100\" fill=\"#0F172A\"/>\n  <rect x=\"254\" y=\"44\" width=\"104\" height=\"96\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"306\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"16\" font-weight=\"700\">3</text><text x=\"306\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Sarclage</text><text x=\"306\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">arracher les herbes</text><text x=\"306\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">juillet–août</text>\n  <line x1=\"358\" y1=\"92\" x2=\"358\" y2=\"92\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"358,84 372,92 358,100\" fill=\"#0F172A\"/>\n  <rect x=\"374\" y=\"44\" width=\"104\" height=\"96\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"426\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"16\" font-weight=\"700\">4</text><text x=\"426\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Récolte</text><text x=\"426\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">arracher les plants</text><text x=\"426\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">octobre–novembre</text>\n  <line x1=\"478\" y1=\"92\" x2=\"478\" y2=\"92\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"478,84 492,92 478,100\" fill=\"#0F172A\"/>\n  <rect x=\"494\" y=\"44\" width=\"104\" height=\"96\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"546\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"16\" font-weight=\"700\">5</text><text x=\"546\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Séchage</text><text x=\"546\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">en meules</text><text x=\"546\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">novembre</text>\n  <line x1=\"598\" y1=\"92\" x2=\"598\" y2=\"92\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"598,84 612,92 598,100\" fill=\"#0F172A\"/>\n  <rect x=\"614\" y=\"44\" width=\"94\" height=\"96\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"661\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"16\" font-weight=\"700\">6</text><text x=\"661\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Battage</text><text x=\"661\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">et vente</text><text x=\"661\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">nov.–déc.</text>\n  <rect x=\"20\" y=\"164\" width=\"330\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"185\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Élevage associé</text><text x=\"185\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">bovins, ovins, chevaux, ânes</text><text x=\"185\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">fumier pour les champs, fanes pour le bétail</text>\n  <rect x=\"370\" y=\"164\" width=\"330\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"535\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Outils</text><text x=\"535\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">houe, daba, semoir, charrue attelée</text><text x=\"535\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">cheval ou âne pour tirer</text>\n  <rect x=\"20\" y=\"250\" width=\"680\" height=\"56\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Vente : le paysan vend ses graines aux commerçants et aux huileries</text><text x=\"360\" y=\"292\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">le revenu sert à acheter des vivres, des semences et à payer l’école</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "La préparation du sol a lieu avant les pluies, en mai et juin."
+          },
+          {
+            "num": 2,
+            "label": "Le semis suit les premières pluies ; le sarclage dure toute la saison des pluies."
+          },
+          {
+            "num": 3,
+            "label": "La récolte, le séchage en meules et le battage précèdent la vente aux commerçants et aux huileries."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-geo-07-bassin-transformation",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 7,
+    "titre_chapitre": "La transformation des produits",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Définir transformer un produit agricole.",
+      "Distinguer transformation artisanale et industrielle.",
+      "Citer les produits dérivés de l’arachide.",
+      "Citer les principales ressources minières du Bassin."
+    ],
+    "prerequis": [
+      "Savoir décrire la culture de l’arachide.",
+      "Connaître les villes de Kaolack et de Thiès."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "L’huile d’arachide est obtenue en :",
+        "options": [
+          "pressant les graines",
+          "chauffant du sable",
+          "filtrant l’eau de mer",
+          "cuisant des poissons"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les graines sont pressées dans une huilerie."
+      },
+      {
+        "question": "Le tourteau est destiné surtout :",
+        "options": [
+          "au bétail",
+          "aux avions",
+          "aux téléphones",
+          "aux routes"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est un aliment riche en protéines."
+      },
+      {
+        "question": "Le sel marin s’obtient dans :",
+        "options": [
+          "les salines",
+          "les écoles",
+          "les gares",
+          "les stades"
+        ],
+        "correctIndex": 0,
+        "explanation": "On fait évaporer l’eau salée au soleil."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Transformer l’arachide",
+        "introduction": [
+          "Une graine d’arachide peut être mangée telle quelle, mais elle devient bien plus utile quand on la transforme. **Transformer** un produit, c’est lui faire subir des opérations pour obtenir un autre produit, qui a plus de valeur : la graine devient de l’huile, de la pâte ou de l’aliment pour le bétail."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "La transformation artisanale",
+            "contenu": [
+              "Dans les villages et les marchés, les femmes transforment l’arachide à la main ou avec de petites machines. Elles la **décortiquent**, c’est-à-dire qu’elles enlèvent la coque, puis la font griller et la pilent dans un mortier pour obtenir de la **pâte d’arachide**. Elles fabriquent aussi de l’huile à la presse manuelle, des **arachides grillées** vendues en petits sachets, et des sauces pour le **mafé**. D’autres produits viennent du mil et du maïs : le couscous, le **thiakry**, l’**araw** ou la farine de mil pour les bouillies.",
+              "Cette transformation artisanale emploie beaucoup de femmes et de jeunes, avec très peu d’argent investi. Elle donne des produits vendus localement, souvent le jour du marché. Mais elle est lente, fatigante et ne traite que de petites quantités."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "La transformation industrielle",
+            "contenu": [
+              "La plus grande part de la récolte commercialisée est traitée dans des **huileries**, qui sont des usines équipées de grandes machines. Les graines sont triées, décortiquées, broyées et pressées. On obtient d’un côté l’**huile brute**, qui est raffinée avant d’être vendue pour la cuisine, et de l’autre le **tourteau**, la matière solide qui reste après le pressage et qui sert à nourrir le bétail. L’industrie des huileries est installée surtout à **Kaolack**, à **Diourbel**, à Louga et à Ziguinchor, près des zones de production.",
+              "La transformation industrielle traite de très grandes quantités et fabrique des produits réguliers, vendus dans tout le pays et à l’étranger. Mais elle dépend de la qualité des récoltes : quand la pluie manque, les huileries n’ont pas assez de graines et tournent au ralenti. Une partie de l’arachide est aussi exportée sans transformation, ce qui fait perdre au pays une partie de la valeur ajoutée."
+            ],
+            "tableau": {
+              "titre": "Transformation artisanale et transformation industrielle",
+              "headers": [
+                "Critère",
+                "Artisanale",
+                "Industrielle"
+              ],
+              "rows": [
+                [
+                  "Lieu",
+                  "Village, marché, domicile",
+                  "Huilerie, usine en ville"
+                ],
+                [
+                  "Outils",
+                  "Mortier, pilon, presse manuelle",
+                  "Machines, presses, raffinerie"
+                ],
+                [
+                  "Quantité traitée",
+                  "Petite",
+                  "Très grande"
+                ],
+                [
+                  "Produits",
+                  "Pâte, arachide grillée, huile locale",
+                  "Huile raffinée, tourteau"
+                ],
+                [
+                  "Emplois",
+                  "Surtout des femmes, petits revenus",
+                  "Ouvriers et techniciens salariés"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.3",
+            "titre": "Le circuit de la graine jusqu’à l’huilerie",
+            "contenu": [
+              "Le chemin d’une graine d’arachide est long. Après le battage, le paysan vend ses graines dans un **seccos**, un point de collecte installé dans le village ou au bord de la route. Des camions les emmènent ensuite vers l’huilerie la plus proche. Là, elles sont pesées, stockées dans de grands magasins, puis traitées. L’huile part en citernes ou en bidons vers les villes, les boutiques et les marchés ; le tourteau est ensaché et vendu aux éleveurs ou exporté.",
+              "Chaque étape fait travailler des personnes : les collecteurs, les chauffeurs, les manutentionnaires, les ouvriers de l’usine, les grossistes et les détaillants. La transformation de l’arachide forme donc une véritable **filière**, c’est-à-dire une chaîne d’activités qui relie le champ au consommateur. Quand une étape se bloque, par exemple un camion en panne ou un retard de paiement aux paysans, toute la filière en souffre."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6g-07-transformation"
+        ]
+      },
+      {
+        "titre": "Les autres ressources et industries",
+        "introduction": [
+          "Le Bassin arachidier ne vit pas que de l’arachide. Son sol et sa côte donnent d’autres richesses qui sont exploitées à l’échelle industrielle."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Le sel, les phosphates et le ciment",
+            "contenu": [
+              "Autour du Saloum, à **Kaolack**, des **salines** produisent du sel marin : on laisse l’eau salée s’évaporer au soleil dans de grands bassins, et il reste le sel, que l’on récolte, lave et conditionne. Ce sel est utilisé dans la cuisine et pour la conservation du poisson ; il est vendu dans tout le pays.",
+              "À l’ouest, près de Thiès, les gisements de **phosphates** de **Taïba** et de **Lam-Lam** sont exploités depuis longtemps. Le phosphate est une roche riche en phosphore. On la transforme en **engrais** qui fertilisent les champs, y compris ceux du Bassin arachidier, ou on l’exporte. Plus à l’ouest, dans la région de Dakar, des **cimenteries** transforment le calcaire en ciment pour les maisons et les routes. Ces industries emploient des milliers de personnes et font circuler de l’argent dans toute la région."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confonds pas les produits d’une huilerie (huile et tourteau) avec les produits de la transformation artisanale (pâte, arachides grillées). Pour un calcul de répartition, additionne les parts pour vérifier que tu retrouves le total. Enfin, un produit transformé a plus de valeur que la matière première : c’est la valeur ajoutée.",
+            "exemples_resolus": [
+              {
+                "titre": "Calculer la production d’huile",
+                "enonce": "Une huilerie reçoit 10 000 tonnes de graines d’arachide. On suppose qu’elle obtient 4 000 tonnes d’huile et le reste en tourteau. Combien de tonnes de tourteau produit-elle ?",
+                "etapes": [
+                  "On calcule le reste : $10\\,000 - 4\\,000 = 6\\,000$ tonnes.",
+                  "On vérifie : $4\\,000 + 6\\,000 = 10\\,000$ tonnes."
+                ],
+                "conclusion": "L’huilerie produit 6 000 tonnes de tourteau, destinées à nourrir le bétail ; il faut en réalité tenir compte des pertes, mais cet exemple simplifié permet de comprendre le principe."
+              }
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Des industries qui créent des emplois",
+            "contenu": [
+              "Les industries du Bassin créent des emplois dans les usines, mais aussi tout autour : transporteurs qui apportent les graines, commerçants qui vendent l’huile, ouvriers qui réparent les machines. Les villes où elles sont installées, comme Kaolack ou Thiès, grandissent plus vite que les autres.",
+              "Elles sont toutefois fragiles. Une mauvaise récolte, la chute du prix mondial de l’huile ou la concurrence des produits importés peuvent les mettre en difficulté. Beaucoup de Sénégalais souhaitent donc transformer davantage sur place, pour créer des emplois et garder la valeur ajoutée dans le pays. Les écoles de formation, les petites unités de transformation soutenues par des coopératives de femmes et l’amélioration des routes sont des pistes pour y arriver."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Les produits de l’arachide",
+        "enonce": "Cite trois produits obtenus à partir de l’arachide et indique pour chacun s’il est plutôt artisanal ou industriel.",
+        "corrige_etapes": [
+          "L’huile raffinée est un produit industriel, fabriqué dans les huileries.",
+          "Le tourteau est un produit industriel, utilisé pour nourrir le bétail.",
+          "La pâte d’arachide et les arachides grillées sont des produits artisanaux, préparés au village et vendus au marché."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Définir transformer",
+        "enonce": "Définis le mot transformer, puis explique pourquoi un produit transformé a plus de valeur qu’une matière première.",
+        "corrige_etapes": [
+          "Transformer, c’est faire subir à un produit des opérations pour obtenir un autre produit.",
+          "Le produit transformé demande du travail, des machines et de l’énergie, et il est plus facile à utiliser ou à vendre.",
+          "Cette différence de valeur entre le produit brut et le produit transformé s’appelle la valeur ajoutée."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Où transforme-t-on ?",
+        "enonce": "Associe chaque lieu à son activité : a) Kaolack, b) Taïba, c) Diourbel. Activités : 1) phosphates, 2) huilerie, 3) salines et huilerie.",
+        "corrige_etapes": [
+          "a) Kaolack : 3) salines et huilerie.",
+          "b) Taïba : 1) phosphates, utilisés pour fabriquer des engrais.",
+          "c) Diourbel : 2) huilerie, qui presse les graines d’arachide de la région."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Calculer la production",
+        "enonce": "Une huilerie reçoit 12 000 tonnes de graines. Elle obtient 4 800 tonnes d’huile. 1) Calcule la quantité de tourteau. 2) Quelle part de la production représente l’huile, en pourcentage ?",
+        "corrige_etapes": [
+          "1) Tourteau : $12\\,000 - 4\\,800 = 7\\,200$ tonnes.",
+          "2) Part de l’huile : $4\\,800 \\div 12\\,000 = 0{,}4$, soit 40 %.",
+          "Le tourteau représente donc 60 % de la production."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Artisanale ou industrielle",
+        "enonce": "Compare la transformation artisanale et industrielle de l’arachide : cite deux différences et un avantage de chacune.",
+        "corrige_etapes": [
+          "Différences : le lieu (village ou usine), les outils (pilon ou machines), la quantité traitée (petite ou très grande).",
+          "Avantage de l’artisanale : elle emploie beaucoup de femmes et demande peu d’argent.",
+          "Avantage de l’industrielle : elle traite de grandes quantités, fabrique des produits réguliers et crée des emplois salariés."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : transformer l’arachide",
+        "enonce": "Sujet : a) Définis la transformation d’un produit agricole. b) Cite deux produits d’une huilerie. c) Nomme deux villes du Bassin où se trouvent des huileries. d) Pourquoi vaut-il mieux transformer l’arachide sur place que l’exporter brute ?",
+        "corrige_etapes": [
+          "a) Transformer, c’est faire subir des opérations à un produit pour obtenir un autre produit de plus grande valeur.",
+          "b) L’huile et le tourteau.",
+          "c) Kaolack et Diourbel.",
+          "d) La transformation sur place crée des emplois, donne des produits plus chers et garde la valeur ajoutée dans le pays."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Transformer un produit, c’est :",
+        "options": [
+          "lui faire subir des opérations",
+          "le jeter",
+          "le cacher",
+          "le peindre"
+        ],
+        "correctIndex": 0,
+        "explanation": "On obtient un nouveau produit."
+      },
+      {
+        "question": "L’huile d’arachide s’obtient en :",
+        "options": [
+          "pressant les graines",
+          "coupant le mil",
+          "pêchant des poissons",
+          "cuisant du sel"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dans une huilerie ou à la presse manuelle."
+      },
+      {
+        "question": "Le tourteau sert surtout à :",
+        "options": [
+          "nourrir le bétail",
+          "fabriquer des routes",
+          "faire du ciment",
+          "alimenter les trains"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il est riche en protéines."
+      },
+      {
+        "question": "Une huilerie est :",
+        "options": [
+          "une usine qui presse les graines",
+          "un marché de bétail",
+          "un port",
+          "une école"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle produit de l’huile et du tourteau."
+      },
+      {
+        "question": "Le sel marin est produit dans :",
+        "options": [
+          "les salines",
+          "les forêts",
+          "les champs de mil",
+          "les gares"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’eau salée s’évapore au soleil."
+      },
+      {
+        "question": "Les phosphates de Taïba servent à fabriquer :",
+        "options": [
+          "des engrais",
+          "des téléphones",
+          "des bateaux",
+          "du papier"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils fertilisent les champs."
+      },
+      {
+        "question": "Décortiquer l’arachide, c’est :",
+        "options": [
+          "enlever la coque",
+          "la planter",
+          "la vendre",
+          "l’arroser"
+        ],
+        "correctIndex": 0,
+        "explanation": "On sépare la graine de la coque."
+      },
+      {
+        "question": "La pâte d’arachide est un produit :",
+        "options": [
+          "artisanal",
+          "minier",
+          "maritime uniquement",
+          "aérien"
+        ],
+        "correctIndex": 0,
+        "explanation": "Préparé au mortier ou à la machine."
+      },
+      {
+        "question": "Kaolack est connue pour :",
+        "options": [
+          "ses salines et ses huileries",
+          "son volcan",
+          "ses glaciers",
+          "ses mines d’or"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sur les bords du Saloum."
+      },
+      {
+        "question": "La valeur ajoutée est :",
+        "options": [
+          "la valeur gagnée par la transformation",
+          "une taxe",
+          "un puits",
+          "un marché"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un produit transformé vaut plus que la matière brute."
+      },
+      {
+        "question": "Si la récolte est mauvaise, les huileries :",
+        "options": [
+          "manquent de graines",
+          "produisent plus",
+          "ferment à jamais",
+          "se déplacent"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elles tournent au ralenti."
+      }
+    ],
+    "fiche_memo": [
+      "Transformer, c’est obtenir un nouveau produit de plus grande valeur.",
+      "L’arachide donne de l’huile, du tourteau (aliment du bétail), de la pâte et des arachides grillées.",
+      "Artisanale : au village, à la main ; industrielle : en usine, avec des machines.",
+      "Huileries du Bassin : Kaolack, Diourbel (aussi Louga et Ziguinchor).",
+      "Autres richesses : sel de Kaolack, phosphates de Taïba et de Lam-Lam.",
+      "Les phosphates deviennent des engrais ; le tourteau nourrit le bétail."
+    ],
+    "lexique": [
+      {
+        "terme": "Transformation",
+        "definition": "Ensemble des opérations qui changent un produit en un autre."
+      },
+      {
+        "terme": "Huilerie",
+        "definition": "Usine qui presse les graines pour obtenir de l’huile."
+      },
+      {
+        "terme": "Tourteau",
+        "definition": "Résidu solide du pressage, aliment du bétail."
+      },
+      {
+        "terme": "Saline",
+        "definition": "Bassin où l’on fait évaporer l’eau de mer pour récolter le sel."
+      },
+      {
+        "terme": "Phosphate",
+        "definition": "Roche riche en phosphore, utilisée pour les engrais."
+      },
+      {
+        "terme": "Valeur ajoutée",
+        "definition": "Valeur gagnée par un produit grâce à la transformation."
+      },
+      {
+        "terme": "Décortiquer",
+        "definition": "Enlever la coque d’une graine."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’une huilerie ?",
+        "back": "Une usine qui presse les graines pour obtenir de l’huile et du tourteau."
+      },
+      {
+        "tag": "Définition",
+        "front": "À quoi sert le tourteau ?",
+        "back": "À nourrir le bétail."
+      },
+      {
+        "tag": "Lieu",
+        "front": "Où trouve-t-on des salines dans le Bassin ?",
+        "back": "À Kaolack, sur le Saloum."
+      },
+      {
+        "tag": "Lieu",
+        "front": "Où exploite-t-on des phosphates ?",
+        "back": "À Taïba et à Lam-Lam, près de Thiès."
+      },
+      {
+        "tag": "Comparaison",
+        "front": "Que veut dire transformation artisanale ?",
+        "back": "Une transformation faite à la main, au village, en petites quantités."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que la valeur ajoutée ?",
+        "back": "La valeur gagnée par un produit grâce à sa transformation."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Le Bassin arachidier",
+    "resume_court": "Distinguer la transformation artisanale et industrielle de l’arachide, citer les produits obtenus (huile, tourteau, pâte), les huileries du Bassin, et présenter les autres industries liées aux ressources du sol et de la mer (sel, phosphates).",
+    "schemas": [
+      {
+        "id": "6g-07-transformation",
+        "titre": "La transformation de l’arachide et les autres industries du Bassin",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la transformation de l’arachide : la graine donne l’huile, le tourteau et les fanes ; transformation artisanale au village et industrielle dans les huileries de Kaolack et de Diourbel\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Du champ à l’assiette : la transformation de l’arachide</text>\n  <rect x=\"14\" y=\"50\" width=\"150\" height=\"90\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"89\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Arachide</text><text x=\"89\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">gousses</text><text x=\"89\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">récoltées</text><text x=\"89\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">et battues</text>\n  <line x1=\"164\" y1=\"95\" x2=\"186\" y2=\"95\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"186,87 200,95 186,103\" fill=\"#0F172A\"/>\n  <rect x=\"202\" y=\"50\" width=\"160\" height=\"90\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"282\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Transformation</text><text x=\"282\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">artisanale ou</text><text x=\"282\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">industrielle</text><text x=\"282\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">décorticage, pressage</text>\n  <line x1=\"362\" y1=\"95\" x2=\"384\" y2=\"95\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"384,87 398,95 384,103\" fill=\"#0F172A\"/>\n  <rect x=\"400\" y=\"38\" width=\"306\" height=\"36\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"553\" y=\"61\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Huile : cuisine, savon, huilerie</text>\n  <rect x=\"400\" y=\"82\" width=\"306\" height=\"36\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"553\" y=\"105\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Tourteau : aliment du bétail</text>\n  <rect x=\"400\" y=\"126\" width=\"306\" height=\"36\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"553\" y=\"149\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Pâte, arachide grillée, confiseries</text>\n  <rect x=\"20\" y=\"184\" width=\"330\" height=\"62\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"185\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Transformation artisanale</text><text x=\"185\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pilon, mortier, presse manuelle</text>\n  <rect x=\"370\" y=\"184\" width=\"330\" height=\"62\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"535\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Transformation industrielle</text><text x=\"535\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">huileries de Kaolack et de Diourbel</text>\n  <rect x=\"20\" y=\"262\" width=\"680\" height=\"46\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"282\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Autres industries du Bassin : salines de Kaolack, phosphates de Taïba et de Lam-Lam</text><text x=\"360\" y=\"299\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">engrais, ciment, sel marin</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "La graine d’arachide est transformée en huile, en tourteau ou en pâte."
+          },
+          {
+            "num": 2,
+            "label": "La transformation artisanale se fait au village ; la transformation industrielle dans les huileries."
+          },
+          {
+            "num": 3,
+            "label": "Les salines et les phosphates complètent les richesses du Bassin."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-geo-08-bassin-problemes",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 8,
+    "titre_chapitre": "Les problèmes et les perspectives",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Citer les quatre grands problèmes du Bassin arachidier.",
+      "Expliquer le lien entre cause et conséquence.",
+      "Proposer des solutions adaptées.",
+      "Présenter l’importance de la protection des sols et des arbres."
+    ],
+    "prerequis": [
+      "Connaître les cultures et le climat du Bassin.",
+      "Savoir distinguer cause et conséquence."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Un sol épuisé est un sol :",
+        "options": [
+          "qui a perdu ses éléments fertiles",
+          "couvert de neige",
+          "toujours inondé",
+          "transformé en montagne"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les cultures répétées l’appauvrissent."
+      },
+      {
+        "question": "Planter des arbres s’appelle :",
+        "options": [
+          "le reboisement",
+          "le sarclage",
+          "le battage",
+          "l’exode rural"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les arbres protègent le sol du vent et de l’eau."
+      },
+      {
+        "question": "Le compost est :",
+        "options": [
+          "un engrais naturel fait de déchets végétaux",
+          "un carburant",
+          "un tissu",
+          "un outil"
+        ],
+        "correctIndex": 0,
+        "explanation": "On le fabrique avec des feuilles et des déchets de cuisine."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les problèmes du Bassin arachidier",
+        "introduction": [
+          "Le Bassin arachidier a longtemps été le cœur de l’économie sénégalaise. Mais depuis plusieurs décennies, ses habitants rencontrent de graves difficultés : un problème en entraîne souvent un autre, et c’est toute la vie du paysan qui devient plus fragile."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Des sols épuisés",
+            "contenu": [
+              "Pendant des décennies, on a cultivé l’arachide et le mil sur les mêmes champs, année après année, sans laisser le sol se reposer. Le sol perd peu à peu ses éléments nutritifs : on dit qu’il est **épuisé**. Le vent et la pluie emportent la couche fertile de surface, c’est l’**érosion**. Les rendements, c’est-à-dire la quantité récoltée par hectare, baissent : un champ qui donnait autrefois 1 000 kg d’arachide à l’hectare en donne parfois moins de 700.",
+              "Cet épuisement a plusieurs causes. La population augmente, donc les familles raccourcissent les jachères pour cultiver davantage. Les arbres sont coupés pour le bois de chauffe ou pour agrandir les champs, ce qui laisse le sol nu. Enfin, les engrais sont chers, et beaucoup de paysans n’ont pas les moyens d’en acheter assez."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Des pluies irrégulières et un sol qui se salit",
+            "contenu": [
+              "Dans le Bassin, la pluie est capricieuse. Certaines années, les premières pluies arrivent tard ; d’autres, elles s’arrêtent trop tôt, au moment où les plants ont besoin d’eau. Depuis les grandes sécheresses des années 1970, la pluie a globalement diminué et la saison humide s’est raccourcie. Une mauvaise pluie provoque une mauvaise récolte, et il arrive que des familles n’aient pas de quoi manger toute l’année.",
+              "Dans le Sine-Saloum, un autre problème s’ajoute : la **salinisation**. L’eau salée de l’océan remonte dans les bras du Saloum et se mêle à l’eau douce. Quand elle s’évapore, elle laisse du sel dans le sol, et ces terres, appelées **tannes**, deviennent trop salées pour être cultivées. De grandes surfaces autrefois utiles à l’agriculture sont ainsi perdues."
+            ],
+            "attention": "Méthode et pièges fréquents : pour un problème de géographie, distingue toujours la cause (pourquoi cela arrive), la conséquence (ce que cela provoque) et la solution (ce que l’on peut faire). Dans un calcul de baisse, soustrais l’ancienne et la nouvelle valeur, puis divise par l’ancienne valeur pour obtenir un pourcentage.",
+            "exemples_resolus": [
+              {
+                "titre": "Mesurer la baisse des rendements",
+                "enonce": "Un champ de 4 hectares donnait 1 000 kg d’arachide à l’hectare. Aujourd’hui il donne 700 kg à l’hectare. De combien le rendement a-t-il baissé, et quelle récolte totale perd-on ?",
+                "etapes": [
+                  "Baisse du rendement : $1\\,000 - 700 = 300$ kg par hectare.",
+                  "Perte sur le champ : $300 \\times 4 = 1\\,200$ kg.",
+                  "En pourcentage : $300 \\div 1\\,000 = 0{,}3$, soit 30 %."
+                ],
+                "conclusion": "Le rendement a baissé de 300 kg par hectare, soit 30 %, et la famille perd 1 200 kg de graines chaque année sur ce champ."
+              }
+            ]
+          },
+          {
+            "numero": "1.3",
+            "titre": "Un cercle vicieux",
+            "contenu": [
+              "Ces problèmes s’enchaînent et forment un **cercle vicieux**. Un sol épuisé donne peu ; le paysan, pour compenser, cultive plus de terre et raccourcit les jachères, ce qui épuise encore le sol. Un manque de pluie réduit la récolte ; sans argent, la famille ne peut pas acheter d’engrais ni de bonnes semences l’année suivante, et la récolte sera encore plus faible. Pour rompre ce cercle, il faut agir à la fois sur le sol, sur l’eau, sur les arbres et sur les revenus.",
+              "Comprendre ce mécanisme est le premier pas du géographe : on ne se contente pas de décrire un problème, on cherche ses causes et ses liens avec les autres."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6g-08-problemes"
+        ]
+      },
+      {
+        "titre": "Les conséquences et les solutions",
+        "introduction": [
+          "Ces difficultés ne touchent pas seulement les champs : elles modifient la vie des familles. Mais les habitants, l’État et les associations cherchent des solutions."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Des revenus qui baissent",
+            "contenu": [
+              "Quand les rendements baissent et que les prix restent bas, les revenus des paysans diminuent. Les familles s’endettent pour acheter des semences et du matériel, et certaines ne peuvent plus rembourser. Les jeunes, sans perspective au village, partent vers les villes ou vers l’étranger : c’est l’exode rural. Les campagnes perdent leurs bras valides, et les villes, comme Dakar, grandissent trop vite, avec des difficultés de logement et d’emploi.",
+              "Les conséquences sont aussi alimentaires : une mauvaise récolte entraîne des périodes de soudure, ce moment difficile de l’année, avant la récolte suivante, où les greniers sont vides. Les enfants sont alors plus fragiles, et l’école peut être abandonnée faute d’argent."
+            ],
+            "tableau": {
+              "titre": "Problème, cause et conséquence",
+              "headers": [
+                "Problème",
+                "Cause principale",
+                "Conséquence"
+              ],
+              "rows": [
+                [
+                  "Sols épuisés",
+                  "Cultures répétées, jachères trop courtes, déboisement",
+                  "Rendements en baisse"
+                ],
+                [
+                  "Pluies irrégulières",
+                  "Climat sahélien, sécheresses",
+                  "Mauvaises récoltes, soudure difficile"
+                ],
+                [
+                  "Salinisation",
+                  "Remontée d’eau salée dans le Saloum",
+                  "Perte de terres cultivables (tannes)"
+                ],
+                [
+                  "Revenus faibles",
+                  "Faibles récoltes et prix bas",
+                  "Endettement et exode rural"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Des solutions pour l’avenir",
+            "contenu": [
+              "Pour protéger les sols, de nombreux paysans réapprennent à laisser des jachères et à utiliser le **fumier** et le **compost**, un engrais naturel fabriqué avec des feuilles, des fanes et des déchets de cuisine qui pourrissent dans une fosse. Le **reboisement** consiste à planter des arbres, comme le **kad** (ou acacia albida) dont les feuilles tombent en hivernage et enrichissent le sol : on parle de **parcs agroforestiers**. Les arbres protègent aussi les champs du vent et de l’érosion.",
+              "Pour s’adapter à la pluie, on utilise des variétés d’arachide et de mil à **cycle court**, qui mûrissent en moins de temps. Dans le Sine-Saloum, des **digues anti-sel** retiennent l’eau de mer. Enfin, pour garantir des revenus plus réguliers, on **diversifie** : on cultive aussi du niébé, de la pastèque, du sorgho, du maraîchage en saison sèche, on élève des volailles, on transforme sur place et on vend directement aux marchés. Chaque famille ne dépend ainsi plus d’une seule culture.",
+              "Ces efforts sont soutenus par l’État, par des associations et par des écoles d’agriculture : des techniciens conseillent les paysans, distribuent des semences améliorées et organisent des journées de plantation d’arbres. Le Sénégal participe aussi au grand projet africain de la **Grande Muraille Verte**, une bande d’arbres plantée au sud du Sahara pour freiner l’avancée du désert. Mais rien ne remplace l’engagement des habitants eux-mêmes, qui protègent leurs arbres et leurs sols au quotidien."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Cause ou conséquence",
+        "enonce": "Classe chaque phrase en cause ou en conséquence : a) les jachères sont trop courtes ; b) les rendements baissent ; c) les arbres sont coupés ; d) les jeunes partent en ville.",
+        "corrige_etapes": [
+          "a) Cause de l’épuisement des sols.",
+          "b) Conséquence de l’épuisement des sols.",
+          "c) Cause de l’érosion. d) Conséquence des mauvais revenus : les jeunes partent en ville (exode rural)."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Solutions",
+        "enonce": "Associe chaque problème à une solution : a) sol épuisé ; b) érosion par le vent ; c) revenus trop faibles. Solutions : 1) planter des arbres ; 2) diversifier et transformer ; 3) fumier, compost et jachère.",
+        "corrige_etapes": [
+          "a) Sol épuisé : 3) le fumier, le compost et la jachère redonnent de la fertilité.",
+          "b) Érosion par le vent : 1) planter des arbres, qui protègent le sol.",
+          "c) Revenus trop faibles : 2) diversifier les cultures et transformer les récoltes sur place."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Le reboisement",
+        "enonce": "Explique en deux phrases pourquoi planter des arbres aide les paysans du Bassin.",
+        "corrige_etapes": [
+          "Les arbres retiennent le sol avec leurs racines et le protègent du vent et de la pluie.",
+          "Certains, comme le kad, enrichissent la terre avec leurs feuilles et donnent de l’ombre, du bois et du fourrage."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Calculer une perte",
+        "enonce": "Un paysan cultive 3 hectares. Le rendement passe de 900 kg à 600 kg par hectare. 1) Calcule la baisse par hectare. 2) Calcule la perte totale. 3) Avec le kilogramme à 250 FCFA, quelle perte de revenu cela représente-t-il ?",
+        "corrige_etapes": [
+          "1) Baisse par hectare : $900 - 600 = 300$ kg.",
+          "2) Perte totale : $300 \\times 3 = 900$ kg.",
+          "3) Perte de revenu : $900 \\times 250 = 225\\,000$ FCFA."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "La salinisation",
+        "enonce": "Explique ce qu’est la salinisation, où elle se produit dans le Bassin, et propose une solution.",
+        "corrige_etapes": [
+          "La salinisation est l’augmentation de la quantité de sel dans le sol ou dans l’eau.",
+          "Elle se produit surtout dans le Sine-Saloum, où l’eau salée de l’océan remonte dans les bras du Saloum et laisse du sel sur les terres, appelées tannes.",
+          "Une solution consiste à construire des digues anti-sel qui retiennent l’eau de mer, et à replanter des arbres."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : les difficultés du Bassin arachidier",
+        "enonce": "Sujet : a) Cite trois problèmes du Bassin arachidier. b) Explique pourquoi les sols s’épuisent. c) Propose deux solutions. d) Pourquoi dit-on que diversifier les cultures protège les familles ?",
+        "corrige_etapes": [
+          "a) Les sols épuisés, les pluies irrégulières et la baisse des revenus (ou la salinisation).",
+          "b) On cultive les mêmes champs sans jachère, on coupe les arbres, et le vent et la pluie emportent la couche fertile.",
+          "c) Planter des arbres et utiliser le compost ou le fumier ; installer des digues anti-sel ou semer des variétés à cycle court.",
+          "d) Si une culture échoue, les autres permettent à la famille de se nourrir et de garder des revenus."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "L’érosion est :",
+        "options": [
+          "l’enlèvement de la terre fertile par le vent et l’eau",
+          "la pousse des arbres",
+          "la fabrication de l’huile",
+          "l’arrivée de la pluie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle appauvrit les champs."
+      },
+      {
+        "question": "Un sol épuisé donne :",
+        "options": [
+          "de faibles rendements",
+          "de très fortes récoltes",
+          "de l’eau douce",
+          "de la neige"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il a perdu ses éléments nutritifs."
+      },
+      {
+        "question": "Le reboisement consiste à :",
+        "options": [
+          "planter des arbres",
+          "couper des arbres",
+          "creuser des puits",
+          "vendre du bétail"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les arbres protègent le sol."
+      },
+      {
+        "question": "Le kad est :",
+        "options": [
+          "un arbre qui enrichit le sol",
+          "un outil",
+          "un marché",
+          "une usine"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il perd ses feuilles en hivernage et fertilise le champ."
+      },
+      {
+        "question": "Les tannes sont :",
+        "options": [
+          "des terres devenues trop salées",
+          "des forêts",
+          "des fleuves",
+          "des villes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le sel les rend impropres à la culture."
+      },
+      {
+        "question": "Le compost est fabriqué avec :",
+        "options": [
+          "des déchets végétaux",
+          "du sable",
+          "du plastique",
+          "de l’essence"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il pourrit dans une fosse et devient un engrais."
+      },
+      {
+        "question": "Diversifier les cultures permet de :",
+        "options": [
+          "réduire les risques",
+          "tout perdre",
+          "supprimer la pluie",
+          "fermer les marchés"
+        ],
+        "correctIndex": 0,
+        "explanation": "On ne dépend pas d’une seule récolte."
+      },
+      {
+        "question": "La période de soudure est :",
+        "options": [
+          "avant la récolte, quand les greniers sont vides",
+          "après la récolte",
+          "la nuit",
+          "un jour de marché"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est un moment difficile de l’année."
+      },
+      {
+        "question": "Les variétés à cycle court :",
+        "options": [
+          "mûrissent plus vite",
+          "poussent sans eau",
+          "sont toujours salées",
+          "servent de routes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elles s’adaptent mieux aux pluies courtes."
+      },
+      {
+        "question": "La baisse de la pluie date surtout :",
+        "options": [
+          "des grandes sécheresses des années 1970",
+          "des années 1700",
+          "de l’an 2500",
+          "de la préhistoire"
+        ],
+        "correctIndex": 0,
+        "explanation": "La saison humide s’est raccourcie."
+      },
+      {
+        "question": "L’exode rural est aggravé par :",
+        "options": [
+          "la baisse des revenus",
+          "l’abondance de la pluie",
+          "la construction d’écoles seulement",
+          "la fin du commerce"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les jeunes cherchent du travail ailleurs."
+      }
+    ],
+    "fiche_memo": [
+      "Quatre problèmes : sols épuisés, pluies irrégulières, salinisation, revenus qui baissent.",
+      "L’érosion enlève la couche fertile du sol ; les rendements baissent.",
+      "La salinisation touche surtout le Sine-Saloum : les terres salées s’appellent les tannes.",
+      "Solutions : jachère, fumier et compost, reboisement (kad), digues anti-sel.",
+      "Diversifier les cultures, transformer sur place et faire du maraîchage assurent des revenus plus réguliers.",
+      "La soudure est la période difficile avant la récolte suivante."
+    ],
+    "lexique": [
+      {
+        "terme": "Érosion",
+        "definition": "Enlèvement de la terre de surface par le vent ou l’eau."
+      },
+      {
+        "terme": "Rendement",
+        "definition": "Quantité récoltée par hectare."
+      },
+      {
+        "terme": "Salinisation",
+        "definition": "Augmentation de la quantité de sel dans le sol ou l’eau."
+      },
+      {
+        "terme": "Tanne",
+        "definition": "Terre devenue trop salée pour être cultivée."
+      },
+      {
+        "terme": "Reboisement",
+        "definition": "Plantation d’arbres sur un terrain dégarni."
+      },
+      {
+        "terme": "Compost",
+        "definition": "Engrais naturel fabriqué avec des déchets végétaux."
+      },
+      {
+        "terme": "Soudure",
+        "definition": "Période difficile avant la récolte, quand les réserves sont épuisées."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que l’érosion ?",
+        "back": "L’enlèvement de la terre fertile de surface par le vent ou l’eau."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que la salinisation ?",
+        "back": "L’augmentation du sel dans le sol ou l’eau."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un tanne ?",
+        "back": "Une terre devenue trop salée pour être cultivée."
+      },
+      {
+        "tag": "Solution",
+        "front": "Cite une solution à l’épuisement des sols.",
+        "back": "La jachère, le fumier ou le compost."
+      },
+      {
+        "tag": "Solution",
+        "front": "À quoi sert le reboisement ?",
+        "back": "À protéger le sol du vent et de l’érosion."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que diversifier ?",
+        "back": "Cultiver plusieurs produits pour ne pas dépendre d’une seule récolte."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Le Bassin arachidier",
+    "resume_court": "Identifier les principaux problèmes du Bassin arachidier (sols épuisés, pluies irrégulières, salinisation, baisse des revenus), comprendre leurs causes, et présenter des solutions : jachère, compost, reboisement, diversification et maraîchage.",
+    "schemas": [
+      {
+        "id": "6g-08-problemes",
+        "titre": "Problèmes et solutions du Bassin arachidier",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des problèmes du Bassin arachidier et de leurs solutions : sols épuisés, pluies irrégulières, salinisation et baisse des revenus face au reboisement, au compost, à la diversification et au maraîchage\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Problèmes et solutions dans le Bassin arachidier</text>\n  <rect x=\"20\" y=\"40\" width=\"320\" height=\"40\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"180\" y=\"65\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Problème : sols épuisés</text>\n  <line x1=\"340\" y1=\"60\" x2=\"366\" y2=\"60\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"366,52 380,60 366,68\" fill=\"#0F172A\"/>\n  <rect x=\"382\" y=\"40\" width=\"318\" height=\"40\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"541\" y=\"65\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Solution : jachère, compost, fumier</text>\n  <rect x=\"20\" y=\"92\" width=\"320\" height=\"40\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"180\" y=\"117\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Problème : pluies irrégulières</text>\n  <line x1=\"340\" y1=\"112\" x2=\"366\" y2=\"112\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"366,104 380,112 366,120\" fill=\"#0F172A\"/>\n  <rect x=\"382\" y=\"92\" width=\"318\" height=\"40\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"541\" y=\"117\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Solution : variétés à cycle court, mil</text>\n  <rect x=\"20\" y=\"144\" width=\"320\" height=\"40\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"180\" y=\"169\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Problème : sel dans les sols</text>\n  <line x1=\"340\" y1=\"164\" x2=\"366\" y2=\"164\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"366,156 380,164 366,172\" fill=\"#0F172A\"/>\n  <rect x=\"382\" y=\"144\" width=\"318\" height=\"40\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"541\" y=\"169\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Solution : digues anti-sel, reboisement</text>\n  <rect x=\"20\" y=\"196\" width=\"320\" height=\"40\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"180\" y=\"221\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Problème : revenus qui baissent</text>\n  <line x1=\"340\" y1=\"216\" x2=\"366\" y2=\"216\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"366,208 380,216 366,224\" fill=\"#0F172A\"/>\n  <rect x=\"382\" y=\"196\" width=\"318\" height=\"40\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"541\" y=\"221\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Solution : diversifier, transformer</text>\n  <rect x=\"20\" y=\"252\" width=\"680\" height=\"62\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"274\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Un Bassin arachidier plus durable demande :</text><text x=\"360\" y=\"294\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">protéger les sols, économiser l’eau, planter des arbres, former les jeunes</text><text x=\"360\" y=\"308\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">et mieux transformer et vendre les récoltes</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Chaque problème (sols épuisés, pluies irrégulières, sel, revenus) a des solutions adaptées."
+          },
+          {
+            "num": 2,
+            "label": "Les arbres, le compost et la jachère protègent les sols."
+          },
+          {
+            "num": 3,
+            "label": "Diversifier les cultures et transformer sur place assure des revenus plus réguliers."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "6eme-hist-01-intro-histoire",
     "niveau": "6eme",
     "serie": "Tronc Commun",

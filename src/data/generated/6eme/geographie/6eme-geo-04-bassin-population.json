@@ -1,0 +1,458 @@
+{
+  "id": "6eme-geo-04-bassin-population",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 4,
+  "titre_chapitre": "La population",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Citer les principaux groupes humains du Bassin arachidier.",
+    "Calculer et interpréter une densité de population.",
+    "Expliquer l’exode rural et les migrations saisonnières.",
+    "Montrer l’importance des grandes villes religieuses."
+  ],
+  "prerequis": [
+    "Savoir situer les régions du Bassin arachidier.",
+    "Savoir diviser deux nombres."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Le départ des habitants des campagnes vers les villes s’appelle :",
+      "options": [
+        "l’exode rural",
+        "la transhumance",
+        "l’irrigation",
+        "le reboisement"
+      ],
+      "correctIndex": 0,
+      "explanation": "On quitte le village pour la ville."
+    },
+    {
+      "question": "Quelle est la langue la plus parlée au Sénégal ?",
+      "options": [
+        "Le wolof",
+        "Le japonais",
+        "Le russe",
+        "L’anglais"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le wolof sert de langue de contact dans beaucoup de villes."
+    },
+    {
+      "question": "Touba est une ville :",
+      "options": [
+        "religieuse très peuplée",
+        "minière",
+        "située sur le fleuve Sénégal",
+        "située en Casamance"
+      ],
+      "correctIndex": 0,
+      "explanation": "Touba est la ville sainte des mourides."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Les peuples, la densité et les villes",
+      "introduction": [
+        "Le Bassin arachidier est l’une des parties les plus peuplées du Sénégal. Après la région de Dakar, c’est ici que l’on rencontre les densités de population les plus fortes et les plus grandes villes de l’intérieur du pays."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Des peuples variés, une langue commune",
+          "contenu": [
+            "Les habitants du Bassin arachidier appartiennent à plusieurs groupes. Les **Wolofs** sont nombreux dans les régions de Diourbel, de Louga et de Kaolack, autour de Touba et de Mbacké. Les **Sérères** vivent surtout dans la région de Fatick, dans le Sine, et sur la côte de Mbour et de Joal. On y trouve aussi des **Peuls**, souvent éleveurs, des **Toucouleurs**, des Mandingues et d’autres communautés venues d’autres régions du pays.",
+            "Ces groupes vivent ensemble depuis des siècles. Les mariages entre familles, les échanges commerciaux et le travail dans les champs les ont rapprochés. Le **wolof** est la langue la plus utilisée dans les marchés, les gares routières et les villes : même quand on est sérère ou peul, on le parle pour se faire comprendre. Le Bassin arachidier montre ainsi un exemple de vivre-ensemble, que l’on appelle aussi la **teranga** sénégalaise."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "La densité de population",
+          "contenu": [
+            "Pour savoir si une région est très ou peu peuplée, on calcule sa **densité de population**. C’est le nombre moyen d’habitants sur un kilomètre carré. On l’obtient en divisant la population par la superficie : $\\text{densité} = \\dfrac{\\text{habitants}}{\\text{km}^2}$. Elle s’exprime en habitants par km², notés hab./km².",
+            "Dans le Bassin arachidier, de nombreuses zones dépassent 100 habitants par km², alors que la moyenne du Sénégal est bien plus faible : le pays compte de vastes zones très peu habitées, comme le Ferlo ou l’est. Cette forte densité s’explique par des sols faciles à cultiver, par la présence de grandes villes religieuses et commerciales, et par une ancienne tradition de peuplement agricole. Elle est surtout élevée dans la région de Diourbel, où Touba attire beaucoup d’habitants."
+          ],
+          "attention": "Méthode et pièges fréquents : divise toujours la population par la superficie, et pas l’inverse. N’oublie pas l’unité : hab./km². Une densité est une moyenne : elle ne dit pas que les habitants sont répartis régulièrement, car les villes sont bien plus denses que les campagnes.",
+          "exemples_resolus": [
+            {
+              "titre": "Calculer une densité",
+              "enonce": "Une zone du Bassin compte 300 000 habitants sur 3 000 km². Quelle est sa densité ?",
+              "etapes": [
+                "On écrit la formule : densité = habitants ÷ superficie.",
+                "On calcule : $300\\,000 \\div 3\\,000 = 100$."
+              ],
+              "conclusion": "La densité est de 100 habitants par km² : en moyenne, 100 personnes vivent sur chaque kilomètre carré."
+            }
+          ]
+        },
+        {
+          "numero": "1.3",
+          "titre": "Des villes religieuses et commerciales",
+          "contenu": [
+            "Les grandes villes du Bassin sont souvent des centres religieux. **Touba**, ville sainte de la confrérie mouride, accueille chaque année le **Grand Magal**, qui rassemble des millions de fidèles. **Tivaouane**, près de Thiès, est un grand centre de la confrérie tidjane et accueille le **Gamou**. À **Kaolack**, le quartier de Médina Baye est lui aussi un lieu de pèlerinage. Dans le Sine et à Joal-Fadiouth, une partie importante de la population est chrétienne, ce qui montre la diversité religieuse de la région.",
+            "Ces rassemblements ont des conséquences géographiques : routes élargies, forages, marchés et logements sont construits pour accueillir les visiteurs. Ils font aussi circuler des commerçants et des transporteurs de tout le pays.",
+            "Au quotidien, la vie des villages du Bassin suit le rythme des travaux : les familles vivent souvent en concessions où plusieurs générations se côtoient, le chef de famille répartit les champs entre ses fils, et les femmes cultivent leurs propres parcelles de légumes ou d’arachide. Cette organisation explique pourquoi les enfants sont nombreux et pourquoi la pression sur la terre augmente d’une génération à l’autre."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6g-04-population"
+      ]
+    },
+    {
+      "titre": "Les mouvements de population",
+      "introduction": [
+        "La population ne reste pas immobile : beaucoup de personnes quittent leur village pour une période ou pour toujours. On parle de **migrations**."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "L’exode rural et les causes du départ",
+          "contenu": [
+            "L’**exode rural** désigne le départ des habitants des campagnes vers les villes. Dans le Bassin arachidier, il s’explique par plusieurs causes. Les terres s’épuisent et les récoltes sont parfois insuffisantes. La pluie est irrégulière. Les familles sont nombreuses et les champs ne suffisent plus pour tous. Enfin, la ville offre des écoles, des hôpitaux et des emplois plus variés.",
+            "Les jeunes partent d’abord vers les villes proches, comme Thiès, Kaolack ou Touba, puis vers **Dakar**, qui concentre les emplois, les universités et les commerces. Certains continuent jusqu’à l’étranger, en Europe ou en Afrique centrale. Cet exode a des effets contrastés : les villages perdent des bras pour travailler la terre, mais l’argent envoyé par les migrants permet de construire des maisons, d’acheter des vivres ou de financer les études des plus jeunes."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Les migrations saisonnières",
+          "contenu": [
+            "Tous les départs ne sont pas définitifs. Pendant la longue saison sèche, quand il n’y a plus de travail aux champs, de nombreux jeunes partent quelques mois en ville pour travailler comme commerçants, ouvriers ou conducteurs de charrette. Ils reviennent au village au début de l’hivernage pour semer. Ce sont des **migrations saisonnières**. On a aussi appelé **navétanes** les travailleurs qui venaient, autrefois, de régions plus lointaines pour cultiver l’arachide pendant la saison des pluies.",
+            "Ces mouvements créent des liens entre les villages et les villes, et participent à la circulation des idées et de l’argent. Ils expliquent aussi pourquoi, dans certaines familles, le grand-père cultive la terre à Kaffrine pendant que le petit-fils vend des téléphones au marché Sandaga de Dakar."
+          ],
+          "tableau": {
+            "titre": "Exode rural et migration saisonnière",
+            "headers": [
+              "Critère",
+              "Exode rural",
+              "Migration saisonnière"
+            ],
+            "rows": [
+              [
+                "Durée",
+                "Longue, souvent définitive",
+                "Quelques mois, en saison sèche"
+              ],
+              [
+                "Lieu d’arrivée",
+                "Villes, surtout Dakar",
+                "Villes proches ou Dakar"
+              ],
+              [
+                "Retour",
+                "Rare",
+                "Au début de l’hivernage"
+              ],
+              [
+                "Effet sur le village",
+                "Moins de bras pour travailler",
+                "Revenus supplémentaires pour la famille"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Causes de l’exode rural",
+      "enonce": "Cite deux raisons qui poussent les jeunes du Bassin arachidier à partir vers Dakar.",
+      "corrige_etapes": [
+        "Le manque de travail agricole pendant la longue saison sèche, quand les champs sont nus.",
+        "La recherche d’un emploi, d’un revenu, d’une formation ou d’une université qui n’existent pas au village.",
+        "On peut ajouter l’épuisement des sols et l’irrégularité des pluies, qui rendent les récoltes incertaines."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Peuples du Bassin",
+      "enonce": "Cite trois groupes humains présents dans le Bassin arachidier et un lieu où chacun est nombreux.",
+      "corrige_etapes": [
+        "Les Wolofs, nombreux à Diourbel, Touba et Mbacké.",
+        "Les Sérères, nombreux dans la région de Fatick, dans le Sine et à Joal-Fadiouth.",
+        "Les Peuls, souvent éleveurs, présents dans toute la région ; le wolof sert de langue commune."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calculer une densité",
+      "enonce": "Une zone du Bassin compte 240 000 habitants sur 2 000 km². Calcule sa densité de population.",
+      "corrige_etapes": [
+        "On écrit la formule : densité = nombre d’habitants ÷ superficie.",
+        "On calcule : $240\\,000 \\div 2\\,000 = 120$.",
+        "La densité est de 120 habitants par km²."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Comparer deux densités",
+      "enonce": "La zone A compte 500 000 habitants sur 2 500 km² ; la zone B en compte 90 000 sur 3 000 km². 1) Calcule les deux densités. 2) Laquelle est la plus peuplée ? 3) Donne une raison possible de cette différence.",
+      "corrige_etapes": [
+        "1) Zone A : $500\\,000 \\div 2\\,500 = 200$ hab./km². Zone B : $90\\,000 \\div 3\\,000 = 30$ hab./km².",
+        "2) La zone A est bien plus peuplée : sa densité est plus de six fois supérieure.",
+        "3) Elle peut contenir une grande ville ou un lieu de pèlerinage, des terres fertiles et de l’eau, alors que la zone B est plus sèche et plus isolée."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Migration saisonnière",
+      "enonce": "Un jeune de Kaffrine part à Dakar en décembre et revient en juin. 1) Combien de mois passe-t-il à Dakar ? 2) De quel type de migration s’agit-il ? 3) Cite un avantage et un inconvénient pour son village.",
+      "corrige_etapes": [
+        "1) De décembre à juin, il passe 6 mois à Dakar ($6 - 12 + 12 = 6$ mois).",
+        "2) C’est une migration saisonnière : il revient au début de l’hivernage pour semer.",
+        "3) Avantage : il rapporte de l’argent à sa famille. Inconvénient : il n’aide pas aux travaux de la saison sèche, comme la réparation des clôtures et des puits."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet : la population du Bassin",
+      "enonce": "Sujet : a) Pourquoi dit-on que le Bassin arachidier est densément peuplé ? b) Cite deux peuples qui y vivent. c) Définis l’exode rural. d) Cite deux conséquences de l’exode rural sur les villages.",
+      "corrige_etapes": [
+        "a) Beaucoup de zones dépassent 100 habitants par km², bien plus que la moyenne nationale.",
+        "b) Les Wolofs et les Sérères, ainsi que des Peuls.",
+        "c) L’exode rural est le départ des habitants des campagnes vers les villes. d) Les villages perdent des bras jeunes pour les champs, mais reçoivent de l’argent envoyé par les migrants."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "La densité de population se calcule :",
+      "options": [
+        "habitants ÷ superficie",
+        "superficie ÷ habitants",
+        "habitants × superficie",
+        "habitants + superficie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle s’exprime en hab./km²."
+    },
+    {
+      "question": "300 000 hab. sur 3 000 km² donnent :",
+      "options": [
+        "100 hab./km²",
+        "10 hab./km²",
+        "1 000 hab./km²",
+        "900 hab./km²"
+      ],
+      "correctIndex": 0,
+      "explanation": "$300\\,000 \\div 3\\,000 = 100$."
+    },
+    {
+      "question": "Le Grand Magal a lieu à :",
+      "options": [
+        "Touba",
+        "Saint-Louis",
+        "Kédougou",
+        "Ziguinchor"
+      ],
+      "correctIndex": 0,
+      "explanation": "Touba est la ville sainte des mourides."
+    },
+    {
+      "question": "Le Gamou est un grand rassemblement à :",
+      "options": [
+        "Tivaouane",
+        "Matam",
+        "Podor",
+        "Bignona"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tivaouane est un centre de la confrérie tidjane."
+    },
+    {
+      "question": "Les Sérères vivent surtout dans la région de :",
+      "options": [
+        "Fatick",
+        "Matam",
+        "Kédougou",
+        "Saint-Louis"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dans le Sine et à Joal-Fadiouth."
+    },
+    {
+      "question": "L’exode rural est un départ :",
+      "options": [
+        "des campagnes vers les villes",
+        "des villes vers les campagnes",
+        "vers l’océan",
+        "vers la montagne"
+      ],
+      "correctIndex": 0,
+      "explanation": "Souvent vers Dakar."
+    },
+    {
+      "question": "Une migration saisonnière dure :",
+      "options": [
+        "quelques mois",
+        "toute la vie",
+        "un jour",
+        "cent ans"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle suit la saison sèche."
+    },
+    {
+      "question": "Les jeunes quittent le village pour :",
+      "options": [
+        "trouver un travail",
+        "éviter l’école",
+        "chercher des glaciers",
+        "pêcher en montagne"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le travail manque en saison sèche."
+    },
+    {
+      "question": "La langue de contact la plus utilisée est :",
+      "options": [
+        "le wolof",
+        "le grec",
+        "le latin",
+        "l’anglais"
+      ],
+      "correctIndex": 0,
+      "explanation": "On l’entend dans les marchés et les gares routières."
+    },
+    {
+      "question": "La population du Bassin arachidier est surtout :",
+      "options": [
+        "jeune",
+        "très âgée",
+        "inexistante",
+        "nomade uniquement"
+      ],
+      "correctIndex": 0,
+      "explanation": "Beaucoup d’enfants et d’adolescents."
+    },
+    {
+      "question": "Les migrants envoient souvent à leur famille :",
+      "options": [
+        "de l’argent",
+        "de la neige",
+        "du pétrole",
+        "des glaciers"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les transferts permettent de construire et d’acheter des vivres."
+    }
+  ],
+  "fiche_memo": [
+    "Peuples : Wolofs, Sérères, Peuls, Toucouleurs ; le wolof sert de langue de contact.",
+    "Densité = habitants ÷ superficie, en hab./km² ; le Bassin dépasse souvent 100 hab./km².",
+    "Villes religieuses : Touba (Grand Magal), Tivaouane (Gamou), Médina Baye à Kaolack.",
+    "Exode rural : départ des campagnes vers les villes, surtout Dakar.",
+    "Causes : sols épuisés, pluies irrégulières, manque d’emplois en saison sèche.",
+    "Migration saisonnière : départ de quelques mois en saison sèche, retour pour les semis."
+  ],
+  "lexique": [
+    {
+      "terme": "Densité de population",
+      "definition": "Nombre moyen d’habitants par km²."
+    },
+    {
+      "terme": "Exode rural",
+      "definition": "Départ des habitants des campagnes vers les villes."
+    },
+    {
+      "terme": "Migration",
+      "definition": "Déplacement de personnes d’un lieu à un autre."
+    },
+    {
+      "terme": "Navétane",
+      "definition": "Travailleur saisonnier venu cultiver l’arachide."
+    },
+    {
+      "terme": "Magal",
+      "definition": "Grand pèlerinage annuel de Touba."
+    },
+    {
+      "terme": "Peuplement",
+      "definition": "Manière dont un espace est occupé par les hommes."
+    },
+    {
+      "terme": "Urbanisation",
+      "definition": "Croissance des villes et de la population urbaine."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que l’exode rural ?",
+      "back": "Le départ des habitants des campagnes vers les villes."
+    },
+    {
+      "tag": "Formule",
+      "front": "Comment calcule-t-on la densité ?",
+      "back": "Habitants ÷ superficie en km²."
+    },
+    {
+      "tag": "Lieu",
+      "front": "Où a lieu le Grand Magal ?",
+      "back": "À Touba."
+    },
+    {
+      "tag": "Lieu",
+      "front": "Où a lieu le Gamou de la Tidjaniya ?",
+      "back": "À Tivaouane."
+    },
+    {
+      "tag": "Peuple",
+      "front": "Quel peuple est nombreux dans le Sine ?",
+      "back": "Les Sérères."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’une migration saisonnière ?",
+      "back": "Un départ de quelques mois, avec retour pour l’hivernage."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Le Bassin arachidier",
+  "resume_court": "Décrire le peuplement du Bassin arachidier, calculer une densité de population, expliquer l’exode rural et les migrations saisonnières, et présenter les grands rassemblements religieux de Touba et de Tivaouane.",
+  "schemas": [
+    {
+      "id": "6g-04-population",
+      "titre": "Peuples, densité et exode rural du Bassin arachidier",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la population du Bassin arachidier : peuples (Wolofs, Sérères, Peuls), formule de la densité de population, et flèche de l’exode rural des villages vers les villes et vers Dakar\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La population du Bassin arachidier</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"124\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"127\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Wolofs</text><text x=\"127\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Diourbel, Louga, Kaolack</text><text x=\"127\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Touba, Mbacké</text><text x=\"127\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">wolof : langue de contact</text><text x=\"127\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">souvent cultivateurs</text>\n  <rect x=\"253\" y=\"40\" width=\"215\" height=\"124\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Sérères</text><text x=\"360\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Fatick, Thiès, Mbour, Joal</text><text x=\"360\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Sine et Petite Côte</text><text x=\"360\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pêcheurs et cultivateurs</text><text x=\"360\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">aussi Peuls, Toucouleurs</text>\n  <rect x=\"486\" y=\"40\" width=\"214\" height=\"124\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"593\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Une population jeune</text><text x=\"593\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">beaucoup d’enfants</text><text x=\"593\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">et d’adolescents</text><text x=\"593\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">forte densité de population</text><text x=\"593\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">surtout autour de Touba</text>\n  <rect x=\"20\" y=\"182\" width=\"330\" height=\"62\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"185\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Densité = nombre d’habitants ÷ superficie (en km²)</text><text x=\"185\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">exemple : 300 000 hab. ÷ 3 000 km² = 100 hab./km²</text>\n  <rect x=\"370\" y=\"182\" width=\"330\" height=\"62\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"535\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Exode rural</text><text x=\"535\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">villages → villes (Touba, Thiès) → Dakar</text>\n  <rect x=\"20\" y=\"258\" width=\"680\" height=\"58\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Deux grands rassemblements religieux : le Grand Magal de Touba et le Gamou de Tivaouane</text><text x=\"360\" y=\"300\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">ils rassemblent des centaines de milliers de personnes venues de tout le pays</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Wolofs, Sérères, Peuls et autres communautés vivent ensemble, avec le wolof comme langue de contact."
+        },
+        {
+          "num": 2,
+          "label": "La densité se calcule en divisant le nombre d’habitants par la superficie en km²."
+        },
+        {
+          "num": 3,
+          "label": "L’exode rural conduit des villages vers les villes puis vers Dakar."
+        }
+      ]
+    }
+  ]
+}

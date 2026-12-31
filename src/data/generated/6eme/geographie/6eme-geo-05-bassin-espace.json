@@ -1,0 +1,461 @@
+{
+  "id": "6eme-geo-05-bassin-espace",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 5,
+  "titre_chapitre": "L’organisation de l’espace",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Définir un terroir et un finage.",
+    "Distinguer champs de case et champs de brousse.",
+    "Situer les principales villes du Bassin arachidier.",
+    "Expliquer le rôle des routes, du rail et des marchés hebdomadaires."
+  ],
+  "prerequis": [
+    "Savoir situer les régions du Bassin arachidier.",
+    "Savoir lire une légende de carte."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Un champ proche des maisons, cultivé chaque année, est un :",
+      "options": [
+        "champ de case",
+        "champ de brousse",
+        "champ de neige",
+        "port"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il reçoit le fumier et les eaux ménagères."
+    },
+    {
+      "question": "Thiès est avant tout :",
+      "options": [
+        "une ville carrefour",
+        "un village de pêcheurs en Casamance",
+        "une montagne",
+        "un désert"
+      ],
+      "correctIndex": 0,
+      "explanation": "Routes et chemin de fer s’y croisent."
+    },
+    {
+      "question": "Un loumo est :",
+      "options": [
+        "un marché hebdomadaire rural",
+        "une école",
+        "un barrage",
+        "un aéroport"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il se tient un jour fixe de la semaine."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Le village et son terroir",
+      "introduction": [
+        "Dans le Bassin arachidier, la plupart des habitants vivent dans des villages et tirent leur nourriture des champs voisins. Pour comprendre comment ces villages fonctionnent, on regarde comment l’espace autour d’eux est utilisé : où sont les maisons, où sont les cultures, où le bétail va paître. On dit que l’on étudie l’organisation de l’espace."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Le terroir : l’espace du village",
+          "contenu": [
+            "Le **terroir** est l’ensemble des terres qu’un village cultive, fait paître et exploite. Il comprend les habitations, les champs, les jachères, les pâturages et les points d’eau. La limite extérieure du terroir s’appelle le **finage** : au-delà, on entre sur les terres d’un autre village.",
+            "Les habitants du village sont organisés autour d’une chefferie traditionnelle, qui répartit les terres entre les familles et règle les conflits liés aux champs ou au passage du bétail. Un champ appartient souvent à une famille depuis plusieurs générations, et la terre est transmise de père en fils. Un village du Bassin compte en général quelques centaines d’habitants, parfois un millier ou plus, regroupés dans des **concessions**, c’est-à-dire des enclos où vivent plusieurs ménages d’une même famille, avec leurs cases, leur grenier et leur puits."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Champs de case et champs de brousse",
+          "contenu": [
+            "L’espace du village est disposé en cercles successifs autour de la concession. Les **champs de case** sont les plus proches des maisons. On y sème chaque année du mil, du maïs ou des légumes, parce qu’ils reçoivent le fumier du bétail, les cendres et les eaux ménagères. Leur sol reste donc fertile, et les femmes peuvent les surveiller facilement.",
+            "Plus loin se trouvent les **champs de brousse**. On y cultive surtout l’arachide et une partie du mil. Ils sont plus grands, mais plus éloignés : les cultivateurs partent tôt le matin avec leur houe ou leur charrue tirée par un cheval ou un âne. Comme les sols s’y fatiguent, une partie des champs est laissée en **jachère**, c’est-à-dire au repos, pendant une ou plusieurs saisons. Au-delà s’étend la **brousse**, avec ses arbres, ses pâturages et le bois de chauffe."
+          ],
+          "attention": "Méthode et pièges fréquents : pour classer un champ, regarde d’abord sa distance aux maisons, puis la culture qu’on y fait. Ne confonds pas jachère et champ abandonné : la jachère est un repos volontaire, après lequel la terre sera cultivée de nouveau. Ne confonds pas non plus le terroir (tout l’espace utilisé) et la concession (l’enclos familial).",
+          "exemples_resolus": [
+            {
+              "titre": "Classer des parcelles",
+              "enonce": "Un village possède trois parcelles : A, à 100 mètres des cases, cultivée en mil chaque année et fumée avec le fumier de la concession ; B, à 4 kilomètres, plantée en arachide ; C, laissée sans culture depuis deux ans. De quel type est chaque parcelle ?",
+              "etapes": [
+                "A est proche des cases et fumée : c’est un champ de case.",
+                "B est éloignée et plantée en arachide : c’est un champ de brousse.",
+                "C est au repos : c’est une jachère."
+              ],
+              "conclusion": "Le terroir du village associe donc des champs de case, des champs de brousse et des jachères."
+            }
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6g-05-espace"
+      ]
+    },
+    {
+      "titre": "Les villes, les routes et les échanges",
+      "introduction": [
+        "Les villages ne vivent pas isolés. Ils vendent leur récolte, achètent des produits qu’ils ne fabriquent pas et envoient leurs enfants à l’école ou à l’hôpital dans des villes proches. Les routes, le chemin de fer et les marchés organisent ces échanges."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Les principales villes du Bassin",
+          "contenu": [
+            "Plusieurs villes structurent le Bassin arachidier. **Thiès**, à l’ouest, est un grand carrefour : la route nationale et le chemin de fer Dakar–Saint-Louis y passent, et la ville abrite des ateliers ferroviaires et des écoles. **Diourbel** est un chef-lieu de région au centre du Bassin. **Touba**, toute proche, est devenue l’une des villes les plus peuplées du pays grâce à son rôle religieux. **Kaolack** est le grand marché du sud du Bassin et un port sur le fleuve Saloum, d’où partent le sel et l’arachide. **Fatick** est le chef-lieu de la région du Sine-Saloum, et **Kaffrine** un important carrefour de l’est.",
+            "Chaque ville joue un rôle de **place centrale** : elle offre des services (administration, collège et lycée, hôpital, banque) et un grand marché, que les villages voisins utilisent. Plus une ville est grande, plus elle attire de monde sur un vaste rayon."
+          ],
+          "tableau": {
+            "titre": "Les villes principales du Bassin arachidier",
+            "headers": [
+              "Ville",
+              "Région",
+              "Fonction principale"
+            ],
+            "rows": [
+              [
+                "Thiès",
+                "Thiès",
+                "Carrefour de routes et de rail, ateliers, écoles"
+              ],
+              [
+                "Diourbel",
+                "Diourbel",
+                "Chef-lieu, commerce de l’arachide"
+              ],
+              [
+                "Touba",
+                "Diourbel",
+                "Ville sainte des mourides, très forte population"
+              ],
+              [
+                "Kaolack",
+                "Kaolack",
+                "Marché, port sur le Saloum, sel et arachide"
+              ],
+              [
+                "Fatick",
+                "Fatick",
+                "Chef-lieu du Sine-Saloum"
+              ],
+              [
+                "Kaffrine",
+                "Kaffrine",
+                "Carrefour de l’est, bétail et céréales"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Les routes, le rail et les marchés",
+          "contenu": [
+            "Le Bassin arachidier est bien équipé en voies de communication. Des **routes goudronnées** relient Dakar à Thiès, Diourbel, Touba et Kaolack, puis se prolongent vers la Gambie et vers l’est. Des pistes de terre desservent les villages, mais elles deviennent difficiles en hivernage, quand la pluie les détrempe. Le **chemin de fer** transportait autrefois l’arachide vers les ports de Dakar et de Kaolack ; aujourd’hui, le camion a pris une grande partie de ce rôle, mais le rail reste important pour le transport de marchandises sur certains axes.",
+            "Les paysans vendent leurs produits dans des **marchés hebdomadaires**, appelés **loumas**. Un louma se tient un jour précis de la semaine dans un gros village. On y vend des céréales, du bétail, des légumes, des tissus, des outils. Pour les habitants, c’est le moment de rencontrer les commerçants, de se tenir au courant des prix et d’échanger des nouvelles. Ces marchés relient les campagnes aux villes et montrent que les échanges commencent dès le village. Les plus grands, comme ceux de Kaolack ou de Touba, attirent des commerçants venus de tout le pays et même des pays voisins, notamment de Gambie et du Mali.",
+            "Quand une route est mal entretenue ou coupée par les eaux, c’est toute l’économie du village qui ralentit : la récolte ne part pas, les prix baissent et les malades arrivent plus tard à l’hôpital. Améliorer les routes rurales est donc l’une des priorités du développement du Bassin arachidier."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Terroir et finage",
+      "enonce": "Définis les mots terroir et finage, puis cite trois éléments que l’on trouve dans un terroir du Bassin arachidier.",
+      "corrige_etapes": [
+        "Le terroir est l’ensemble des terres qu’un village cultive, fait paître et exploite ; le finage est la limite qui le sépare des villages voisins.",
+        "On y trouve des habitations (concessions), des champs de case, des champs de brousse, des jachères, des pâturages et des puits.",
+        "Ces éléments sont organisés autour du village, du plus proche au plus éloigné."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Champ de case ou champ de brousse",
+      "enonce": "Pour chaque phrase, dis s’il s’agit d’un champ de case ou d’un champ de brousse : a) il reçoit le fumier de la concession ; b) il est à plusieurs kilomètres du village ; c) on y plante surtout l’arachide ; d) les femmes y cultivent des légumes.",
+      "corrige_etapes": [
+        "a) Champ de case : le fumier vient de la concession voisine.",
+        "b) Champ de brousse : il est éloigné du village.",
+        "c) Champ de brousse : l’arachide est cultivée sur les grandes parcelles. d) Champ de case : les légumes sont près des maisons, faciles à arroser et à surveiller."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Villes et fonctions",
+      "enonce": "Associe chaque ville à sa fonction : Thiès, Kaolack, Touba. Fonctions : a) ville sainte des mourides ; b) carrefour de routes et de rail ; c) port sur le Saloum.",
+      "corrige_etapes": [
+        "Thiès : b) carrefour de routes et de rail, avec les ateliers ferroviaires.",
+        "Kaolack : c) port sur le Saloum, d’où partent le sel et l’arachide.",
+        "Touba : a) ville sainte des mourides, l’une des plus peuplées du Sénégal."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Pourquoi laisser une jachère ?",
+      "enonce": "Un paysan laisse la moitié de son champ en jachère. 1) Explique pourquoi. 2) Il possède 8 hectares : combien laisse-t-il en jachère ? 3) Quel est l’inconvénient pour sa famille quand la population augmente ?",
+      "corrige_etapes": [
+        "1) La terre se repose et retrouve ses éléments fertiles ; l’herbe qui pousse protège aussi le sol de l’érosion.",
+        "2) La moitié de 8 hectares : $8 \\div 2 = 4$ hectares en jachère, donc 4 hectares cultivés.",
+        "3) Quand la famille s’agrandit, il faut nourrir plus de monde avec la même terre : on raccourcit les jachères, le sol s’épuise et les rendements baissent."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Le rôle d’un louma",
+      "enonce": "Un village du Bassin accueille un louma chaque mercredi. 1) Cite trois produits que l’on peut y vendre. 2) Explique deux avantages du louma pour les paysans. 3) Combien de loumas ce village accueille-t-il en quatre semaines ?",
+      "corrige_etapes": [
+        "1) Des céréales, du bétail, des légumes, des tissus ou des outils.",
+        "2) Les paysans vendent leur récolte sans aller loin, et ils s’informent sur les prix et sur l’arrivée des commerçants.",
+        "3) Un par semaine : $4 \\times 1 = 4$ loumas en quatre semaines."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet : organisation de l’espace d’un village",
+      "enonce": "Sujet : a) Définis le terroir. b) Distingue champs de case et champs de brousse. c) Cite deux villes du Bassin arachidier et le rôle de chacune. d) Explique pourquoi les routes sont importantes pour les villageois.",
+      "corrige_etapes": [
+        "a) Le terroir est l’ensemble des terres qu’un village cultive et exploite, jusqu’à son finage.",
+        "b) Les champs de case sont proches des maisons et fumés chaque année ; les champs de brousse sont plus éloignés et réservés surtout à l’arachide et au mil.",
+        "c) Thiès est un carrefour de routes et de rail ; Kaolack est un grand marché et un port sur le Saloum. d) Les routes permettent de vendre la récolte, d’acheter des produits et d’aller à l’école ou à l’hôpital."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "L’ensemble des terres exploitées par un village s’appelle :",
+      "options": [
+        "le terroir",
+        "le désert",
+        "le littoral",
+        "la dorsale"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il comprend maisons, champs et pâturages."
+    },
+    {
+      "question": "Les champs de case sont :",
+      "options": [
+        "proches des maisons",
+        "à cent kilomètres",
+        "en pleine mer",
+        "sur une montagne"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils reçoivent fumier et eaux ménagères."
+    },
+    {
+      "question": "L’arachide est surtout cultivée dans :",
+      "options": [
+        "les champs de brousse",
+        "les ports",
+        "les gares",
+        "les écoles"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ce sont les grandes parcelles éloignées."
+    },
+    {
+      "question": "Une jachère est :",
+      "options": [
+        "une terre laissée au repos",
+        "un marché",
+        "une route",
+        "un puits"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle permet au sol de se reposer."
+    },
+    {
+      "question": "Le marché rural hebdomadaire s’appelle :",
+      "options": [
+        "un louma",
+        "un port",
+        "une gare",
+        "un barrage"
+      ],
+      "correctIndex": 0,
+      "explanation": "On l’appelle aussi louma."
+    },
+    {
+      "question": "Le grand carrefour de routes et de rail de l’ouest du Bassin est :",
+      "options": [
+        "Thiès",
+        "Matam",
+        "Podor",
+        "Kédougou"
+      ],
+      "correctIndex": 0,
+      "explanation": "La route nationale et le rail y passent."
+    },
+    {
+      "question": "Le grand port sur le Saloum est :",
+      "options": [
+        "Kaolack",
+        "Dakar",
+        "Saint-Louis",
+        "Ziguinchor"
+      ],
+      "correctIndex": 0,
+      "explanation": "On y charge le sel et l’arachide."
+    },
+    {
+      "question": "La limite extérieure du terroir est :",
+      "options": [
+        "le finage",
+        "la jachère",
+        "la lagune",
+        "la mangrove"
+      ],
+      "correctIndex": 0,
+      "explanation": "Au-delà, c’est le terroir du village voisin."
+    },
+    {
+      "question": "Une concession est :",
+      "options": [
+        "un enclos familial avec plusieurs cases",
+        "un port",
+        "une usine",
+        "un lac"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle abrite plusieurs ménages d’une même famille."
+    },
+    {
+      "question": "En hivernage, les pistes de terre sont :",
+      "options": [
+        "difficiles à utiliser",
+        "gelées",
+        "toujours goudronnées",
+        "impossibles à construire"
+      ],
+      "correctIndex": 0,
+      "explanation": "La pluie les détrempe."
+    },
+    {
+      "question": "Une ville qui offre des services aux villages voisins est :",
+      "options": [
+        "une place centrale",
+        "un désert",
+        "une jachère",
+        "une forêt"
+      ],
+      "correctIndex": 0,
+      "explanation": "Administration, hôpital, marché, écoles."
+    }
+  ],
+  "fiche_memo": [
+    "Le terroir est l’espace qu’un village cultive et exploite ; le finage est sa limite.",
+    "Champs de case : proches des maisons, fumés chaque année ; champs de brousse : éloignés, arachide et mil.",
+    "La jachère est une terre laissée au repos pour redevenir fertile.",
+    "Villes du Bassin : Thiès, Diourbel, Touba, Kaolack, Fatick, Kaffrine.",
+    "Kaolack est un port sur le Saloum ; Thiès est un carrefour de routes et de rail.",
+    "Les loumas sont des marchés hebdomadaires qui relient les campagnes aux villes."
+  ],
+  "lexique": [
+    {
+      "terme": "Terroir",
+      "definition": "Ensemble des terres qu’un village cultive et exploite."
+    },
+    {
+      "terme": "Finage",
+      "definition": "Limite extérieure du terroir d’un village."
+    },
+    {
+      "terme": "Concession",
+      "definition": "Enclos familial regroupant plusieurs cases."
+    },
+    {
+      "terme": "Champ de case",
+      "definition": "Champ proche des maisons, fumé chaque année."
+    },
+    {
+      "terme": "Champ de brousse",
+      "definition": "Champ éloigné, surtout pour l’arachide et le mil."
+    },
+    {
+      "terme": "Jachère",
+      "definition": "Terre laissée au repos pendant une ou plusieurs saisons."
+    },
+    {
+      "terme": "Louma",
+      "definition": "Marché rural qui se tient un jour fixe de la semaine."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que le terroir ?",
+      "back": "L’ensemble des terres qu’un village cultive, fait paître et exploite."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un champ de case ?",
+      "back": "Un champ proche des maisons, fumé et cultivé chaque année."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’une jachère ?",
+      "back": "Une terre laissée au repos pour retrouver sa fertilité."
+    },
+    {
+      "tag": "Lieu",
+      "front": "Quel grand carrefour de routes et de rail se trouve à l’ouest du Bassin ?",
+      "back": "Thiès."
+    },
+    {
+      "tag": "Lieu",
+      "front": "Quel est le grand port sur le Saloum ?",
+      "back": "Kaolack."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un louma ?",
+      "back": "Un marché rural hebdomadaire."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Le Bassin arachidier",
+  "resume_court": "Décrire comment les habitants du Bassin arachidier organisent leur terroir autour du village (champs de case, champs de brousse, brousse), citer les principales villes carrefours et expliquer le rôle des routes et du chemin de fer.",
+  "schemas": [
+    {
+      "id": "6g-05-espace",
+      "titre": "Le terroir d’un village du Bassin arachidier",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de l’organisation de l’espace d’un village du Bassin arachidier : concession au centre, champs de case autour, champs de brousse plus loin, puis la brousse, avec la route qui relie le village à la ville\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le terroir d’un village du Bassin arachidier</text>\n  <rect x=\"20\" y=\"40\" width=\"680\" height=\"190\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"60\" y=\"56\" width=\"600\" height=\"158\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <rect x=\"250\" y=\"76\" width=\"220\" height=\"118\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <rect x=\"305\" y=\"110\" width=\"110\" height=\"52\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Concession</text><text x=\"360\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">cases, puits</text>\n  <text x=\"360\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Champs de case</text><text x=\"360\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">mil, légumes, fumier</text>\n  <text x=\"155\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Champs de brousse</text><text x=\"155\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">arachide, mil</text><text x=\"155\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">loin du village</text>\n  <text x=\"565\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Champs de brousse</text><text x=\"565\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">jachère, pâturage</text><text x=\"565\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">chemins du bétail</text>\n  <text x=\"360\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Brousse : arbres, pâturages, bois de chauffe</text>\n  <rect x=\"20\" y=\"262\" width=\"330\" height=\"56\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"185\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Route et chemin de fer</text><text x=\"185\" y=\"304\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">relient les villages aux villes</text>\n  <rect x=\"370\" y=\"262\" width=\"330\" height=\"56\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"535\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Villes carrefours</text><text x=\"535\" y=\"304\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Thiès, Diourbel, Kaolack, Touba</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Au centre, la concession ; autour, les champs de case fumés chaque année."
+        },
+        {
+          "num": 2,
+          "label": "Plus loin, les champs de brousse, les jachères et les pâturages, puis la brousse."
+        },
+        {
+          "num": 3,
+          "label": "Les routes et le chemin de fer relient les villages aux villes carrefours."
+        }
+      ]
+    }
+  ]
+}
