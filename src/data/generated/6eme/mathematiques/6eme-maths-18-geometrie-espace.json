@@ -1,0 +1,475 @@
+{
+  "id": "6eme-maths-18-geometrie-espace",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "mathematiques",
+  "numero_chapitre": 18,
+  "titre_chapitre": "La géométrie dans l’espace",
+  "duree_heures": 10,
+  "objectifs_pedagogiques": [
+    "Décrire un pavé droit, un cube et un cylindre (faces, arêtes, sommets, bases).",
+    "Reconnaître et réaliser le patron d’un pavé droit, d’un cube ou d’un cylindre.",
+    "Calculer le volume d’un pavé droit, d’un cube et d’un cylindre, et convertir les unités de volume (m³, dm³, litres)."
+  ],
+  "prerequis": [
+    "Aire d’un rectangle et d’un disque (chapitre 17).",
+    "Multiplication des nombres décimaux (chapitre 5)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Combien font $50 \\times 30 \\times 20$ ?",
+      "options": [
+        "$30\\,000$",
+        "$3\\,000$",
+        "$100$",
+        "$300\\,000$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$50 \\times 30 = 1\\,500$ puis $1\\,500 \\times 20 = 30\\,000$."
+    },
+    {
+      "question": "Combien font $3{,}14 \\times 9$ ?",
+      "options": [
+        "$28{,}26$",
+        "$27{,}26$",
+        "$12{,}14$",
+        "$282{,}6$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$3{,}14 \\times 9 = 28{,}26$."
+    },
+    {
+      "question": "L'aire d'un carré de côté $4$ cm est :",
+      "options": [
+        "$16$ cm²",
+        "$8$ cm²",
+        "$12$ cm²",
+        "$4$ cm²"
+      ],
+      "correctIndex": 0,
+      "explanation": "$4 \\times 4 = 16$."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Solides usuels et patrons",
+      "introduction": [
+        "Une boîte de craies, un dé à jouer ou un fût d'eau ne sont pas des figures plates : ce sont des **solides** à trois dimensions, la longueur, la largeur et la hauteur. Contrairement aux figures planes, ils occupent un **volume** dans l'espace."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Le pavé droit, le cube et le cylindre",
+          "contenu": [
+            "Le **pavé droit** a $6$ faces rectangulaires, $12$ arêtes et $8$ sommets. Une **face** est une surface plane qui limite le solide, une **arête** est le segment où se rencontrent deux faces, un **sommet** est un point où se rejoignent plusieurs arêtes. Une boîte de craies, une brique ou une valise ont la forme d'un pavé droit.",
+            "Le **cube** est un pavé droit particulier : ses $6$ faces sont des carrés identiques et ses $12$ arêtes ont toutes la même longueur $a$. Un dé à jouer est un cube. Comme tout pavé droit, il a $6$ faces, $12$ arêtes et $8$ sommets.",
+            "Le **cylindre** de révolution a deux faces circulaires parallèles et identiques, les **bases**, reliées par une surface courbe, la surface latérale. Un seau, une boîte de conserve ou un fût d'eau ont la forme d'un cylindre. Il n'a ni sommet, ni arête rectiligne.",
+            "Dans un pavé droit, les faces opposées sont identiques et parallèles : une pièce de $4$ m sur $3$ m et de $2{,}5$ m de haut possède deux murs de $4 \\times 2{,}5$, deux murs de $3 \\times 2{,}5$, un sol et un plafond de $4 \\times 3$.",
+            "Au marché Sandaga de Dakar, on trouve ces solides partout : la caisse de tomates des Niayes est un pavé droit, le morceau de savon aussi, le bidon d'huile et le fût d'eau sont des cylindres, et le cube de bouillon est un petit cube. Reconnaître le solide permet de choisir la bonne formule de volume."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confonds pas le nombre d'arêtes ($12$) et celui de sommets ($8$) d'un pavé droit. Un cylindre n'a pas de sommet. Avant de calculer un volume, exprime les trois dimensions dans la même unité, sinon le résultat n'a aucun sens.",
+          "tableau": {
+            "titre": "Les solides usuels",
+            "headers": [
+              "Solide",
+              "Description",
+              "Formule de volume"
+            ],
+            "rows": [
+              [
+                "Pavé droit (L, l, h)",
+                "$6$ faces rectangulaires, $12$ arêtes, $8$ sommets",
+                "$V = L \\times l \\times h$"
+              ],
+              [
+                "Cube d’arête a",
+                "$6$ faces carrées identiques, $12$ arêtes, $8$ sommets",
+                "$V = a \\times a \\times a$"
+              ],
+              [
+                "Cylindre (R, h)",
+                "deux bases circulaires et une surface latérale",
+                "$V = \\pi \\times R \\times R \\times h$"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les patrons",
+          "contenu": [
+            "Le **patron** d'un solide est un dessin à plat qui, une fois découpé puis plié le long des arêtes, reconstitue exactement le solide. Pour un cube, le patron compte $6$ carrés identiques accolés : une croix de quatre carrés en ligne avec un carré au-dessus et un en dessous en est un exemple. Pour un pavé droit, il compte $6$ rectangles, identiques deux à deux.",
+            "Le patron d'un cylindre comporte $2$ disques identiques et $1$ rectangle. La longueur de ce rectangle est égale au périmètre du cercle de base, soit $2 \\times \\pi \\times R$, et sa largeur égale la hauteur $h$ du cylindre : la surface latérale se déroule en rectangle.",
+            "Tous les assemblages de $6$ carrés ne sont pas des patrons de cube : on vérifie par pliage mental que deux carrés ne se superposent pas. Avec un cube d'arête $4$ cm, il faut $6$ carrés de $4$ cm de côté, d'aire $4 \\times 4 = 16$ cm² chacun, soit $6 \\times 16 = 96$ cm² de papier."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6e-maths-18-solides"
+      ]
+    },
+    {
+      "titre": "Volumes et unités",
+      "introduction": [
+        "Le volume mesure la place occupée par un solide. Il s'exprime en unités cubiques : le **mètre cube** (m³), le décimètre cube (dm³), le centimètre cube (cm³). Pour les liquides, on parle de capacité, en litres."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Calculer un volume",
+          "contenu": [
+            "Le volume d'un **pavé droit** est $V = L \\times l \\times h$ : on multiplie l'aire de la base par la hauteur. Pour un **cube** d'arête $a$, $V = a \\times a \\times a$. Un cube de $3$ cm d'arête a un volume de $3 \\times 3 \\times 3 = 27$ cm³.",
+            "Le volume d'un **cylindre** est $V = \\pi \\times R \\times R \\times h$ : aire du disque de base fois hauteur. Un seau de rayon $10$ cm et de hauteur $30$ cm a un volume d'environ $3{,}14 \\times 10 \\times 10 \\times 30 = 9\\,420$ cm³. Dans tous les cas, volume $=$ aire de la base $\\times$ hauteur.",
+            "Une caisse de $50$ cm sur $30$ cm sur $20$ cm a pour volume $50 \\times 30 \\times 20 = 30\\,000$ cm³. Pour la comparer à un autre contenant, on convertit dans une même unité : c'est ici qu'interviennent les conversions.",
+            "Un camion citerne à Dakar qui transporte $12$ m³ d'eau livre $12\\,000$ litres, soit $600$ bidons de $20$ litres. Pour passer du volume au nombre de bidons, on convertit d'abord en litres, puis on divise par la capacité d'un bidon : $12\\,000 \\div 20 = 600$. Si chaque bidon est vendu $500$ FCFA, la citerne rapporte $600 \\times 500 = 300\\,000$ FCFA (prix choisis pour l'exemple)."
+          ],
+          "formules": [
+            "V_{\\text{pavé}} = L \\times l \\times h \\qquad V_{\\text{cylindre}} = \\pi \\times R \\times R \\times h"
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Convertir les unités de volume et de capacité",
+          "contenu": [
+            "Dans le tableau des volumes, **chaque unité occupe trois colonnes** : $1$ m³ $= 1\\,000$ dm³ $= 1\\,000\\,000$ cm³. On décale donc la virgule de trois rangs à chaque changement d'unité. Pour les capacités, l'équivalence fondamentale est $1$ dm³ $= 1$ litre, donc $1$ m³ $= 1\\,000$ litres.",
+            "La caisse précédente a un volume de $30\\,000$ cm³ $= 30$ dm³ $= 30$ litres. Le seau de $9\\,420$ cm³ contient $9{,}42$ litres. Un réservoir de $2$ m³ contient $2\\,000$ litres d'eau.",
+            "Dans un village, un réservoir en forme de pavé droit de $3$ m sur $2$ m sur $1{,}5$ m a un volume de $3 \\times 2 \\times 1{,}5 = 9$ m³, soit $9\\,000$ litres. Si le village consomme $1\\,500$ litres par jour, le réservoir plein suffit pendant $9\\,000 \\div 1\\,500 = 6$ jours.",
+            "Pour vérifier un résultat, on contrôle son ordre de grandeur : une bouteille d'eau de $1{,}5$ litre occupe un peu plus d'un dm³, et une pirogue de pêche de Soumbédioune contient plusieurs mètres cubes. Un volume de seau de $9{,}42$ litres est cohérent, alors qu'un résultat de $942$ litres ne le serait pas."
+          ],
+          "tableau": {
+            "titre": "Unités de volume et capacité",
+            "headers": [
+              "Unité",
+              "Équivalence",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "1 m³",
+                "$1\\,000$ dm³ $= 1\\,000$ litres",
+                "une citerne d’eau"
+              ],
+              [
+                "1 dm³",
+                "$1$ litre $= 1\\,000$ cm³",
+                "une bouteille d’eau d’un litre"
+              ],
+              [
+                "1 cm³",
+                "$0{,}001$ dm³ $= 1$ mL",
+                "un petit dé"
+              ]
+            ]
+          },
+          "exemples_resolus": [
+            {
+              "titre": "Réservoir d’eau scolaire",
+              "enonce": "Un château d'eau cylindrique de rayon $R = 1$ m et de hauteur $h = 2{,}5$ m alimente une école. Calculer sa capacité en litres (avec $\\pi \\approx 3{,}14$).",
+              "etapes": [
+                "Volume : $V \\approx 3{,}14 \\times 1 \\times 1 \\times 2{,}5 = 7{,}85$ m³.",
+                "Conversion : $1$ m³ $= 1\\,000$ litres, donc $7{,}85 \\times 1\\,000 = 7\\,850$ litres."
+              ],
+              "conclusion": "Le château d'eau contient environ $7\\,850$ litres."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Une caisse en pavé droit",
+      "enonce": "Une caisse a la forme d'un pavé droit de $50$ cm de long, $30$ cm de large et $20$ cm de haut. Calculer son volume en cm³, puis en litres.",
+      "corrige_etapes": [
+        "Volume : $V = 50 \\times 30 \\times 20 = 30\\,000$ cm³.",
+        "Comme $1\\,000$ cm³ $= 1$ dm³ $= 1$ litre, on a $30\\,000$ cm³ $= 30$ dm³.",
+        "La caisse a donc une capacité de $30$ litres."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Un seau cylindrique",
+      "enonce": "Un seau cylindrique a un rayon de $10$ cm et une hauteur de $30$ cm. Calculer son volume en cm³ (avec $\\pi \\approx 3{,}14$), puis en litres.",
+      "corrige_etapes": [
+        "Volume : $V \\approx 3{,}14 \\times 10 \\times 10 \\times 30 = 3{,}14 \\times 3\\,000 = 9\\,420$ cm³.",
+        "Conversion : $9\\,420$ cm³ $= 9{,}42$ dm³.",
+        "Le seau contient environ $9{,}42$ litres."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Patron d’un cube",
+      "enonce": "Combien de carrés de $4$ cm de côté faut-il pour réaliser le patron d'un cube d'arête $4$ cm ? Quelle est l'aire totale du papier ?",
+      "corrige_etapes": [
+        "Un cube a $6$ faces carrées identiques : il faut $6$ carrés.",
+        "Aire d'une face : $4 \\times 4 = 16$ cm².",
+        "Aire totale du papier : $6 \\times 16 = 96$ cm²."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Compter faces, arêtes et sommets",
+      "enonce": "1) Donner le nombre de faces, d'arêtes et de sommets d'un pavé droit. 2) Une brique mesure $20$ cm, $10$ cm et $5$ cm : calculer son volume. 3) Donner la forme du patron d'un cylindre.",
+      "corrige_etapes": [
+        "1) Un pavé droit a $6$ faces, $12$ arêtes et $8$ sommets.",
+        "2) Volume de la brique : $20 \\times 10 \\times 5 = 1\\,000$ cm³, soit $1$ dm³ ou $1$ litre.",
+        "3) Le patron d'un cylindre comprend $2$ disques identiques et $1$ rectangle de longueur $2 \\times \\pi \\times R$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Convertir des volumes",
+      "enonce": "Convertir : a) $2$ m³ en litres ; b) $4\\,500$ cm³ en litres ; c) $0{,}75$ m³ en dm³.",
+      "corrige_etapes": [
+        "a) $1$ m³ $= 1\\,000$ litres, donc $2$ m³ $= 2\\,000$ litres.",
+        "b) $4\\,500$ cm³ $= 4{,}5$ dm³, soit $4{,}5$ litres.",
+        "c) $0{,}75 \\times 1\\,000 = 750$ dm³."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Un réservoir d’eau de village",
+      "enonce": "Dans un village, un réservoir d'eau a la forme d'un pavé droit de $3$ m de long, $2$ m de large et $1{,}5$ m de haut. 1) Calculer son volume en m³. 2) Le convertir en litres. 3) Le village consomme $1\\,500$ litres par jour : pendant combien de jours le réservoir plein suffit-il ?",
+      "corrige_etapes": [
+        "1) Volume : $3 \\times 2 \\times 1{,}5 = 9$ m³.",
+        "2) $1$ m³ $= 1\\,000$ litres, donc $9 \\times 1\\,000 = 9\\,000$ litres.",
+        "3) $9\\,000 \\div 1\\,500 = 6$ : le réservoir plein suffit pendant $6$ jours."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Un cube possède :",
+      "options": [
+        "6 faces, 12 arêtes, 8 sommets",
+        "6 faces, 8 arêtes, 12 sommets",
+        "4 faces, 8 arêtes, 6 sommets",
+        "8 faces, 12 arêtes, 6 sommets"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un cube a 6 faces, 12 arêtes et 8 sommets."
+    },
+    {
+      "question": "Le volume d'un cube d'arête $3$ cm est :",
+      "options": [
+        "$27$ cm³",
+        "$9$ cm³",
+        "$18$ cm³",
+        "$12$ cm³"
+      ],
+      "correctIndex": 0,
+      "explanation": "$3 \\times 3 \\times 3 = 27$."
+    },
+    {
+      "question": "Un réservoir de $2$ m³ contient :",
+      "options": [
+        "$2\\,000$ litres",
+        "$200$ litres",
+        "$20$ litres",
+        "$20\\,000$ litres"
+      ],
+      "correctIndex": 0,
+      "explanation": "$1$ m³ $= 1\\,000$ litres."
+    },
+    {
+      "question": "La surface latérale d'un cylindre se déroule en :",
+      "options": [
+        "un rectangle",
+        "un triangle",
+        "un losange",
+        "un cercle"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle se déroule en rectangle de longueur 2πR."
+    },
+    {
+      "question": "Combien de dm³ dans $1$ m³ ?",
+      "options": [
+        "$1\\,000$",
+        "$100$",
+        "$10$",
+        "$10\\,000$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Trois colonnes par unité de volume."
+    },
+    {
+      "question": "Combien de litres dans $1$ dm³ ?",
+      "options": [
+        "$1$ litre",
+        "$10$ litres",
+        "$100$ litres",
+        "$0{,}1$ litre"
+      ],
+      "correctIndex": 0,
+      "explanation": "$1$ dm³ $= 1$ litre."
+    },
+    {
+      "question": "Le volume d'un pavé droit de $50$, $30$ et $20$ cm est :",
+      "options": [
+        "$30\\,000$ cm³",
+        "$100$ cm³",
+        "$3\\,000$ cm³",
+        "$300\\,000$ cm³"
+      ],
+      "correctIndex": 0,
+      "explanation": "$50 \\times 30 \\times 20 = 30\\,000$."
+    },
+    {
+      "question": "Le patron d'un cube comporte :",
+      "options": [
+        "6 carrés identiques",
+        "4 carrés identiques",
+        "6 rectangles différents",
+        "8 carrés identiques"
+      ],
+      "correctIndex": 0,
+      "explanation": "Six faces carrées."
+    },
+    {
+      "question": "La formule du volume d'un cylindre est :",
+      "options": [
+        "$\\pi \\times R \\times R \\times h$",
+        "$2 \\times \\pi \\times R$",
+        "$\\pi \\times R \\times R$",
+        "$L \\times l \\times h$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Aire du disque de base fois hauteur."
+    },
+    {
+      "question": "Un cylindre possède :",
+      "options": [
+        "2 bases circulaires",
+        "8 sommets",
+        "12 arêtes",
+        "6 faces"
+      ],
+      "correctIndex": 0,
+      "explanation": "Deux bases circulaires et une surface latérale."
+    },
+    {
+      "question": "Volume du pavé droit de $3$ m, $2$ m et $1{,}5$ m :",
+      "options": [
+        "$9$ m³",
+        "$6{,}5$ m³",
+        "$4{,}5$ m³",
+        "$18$ m³"
+      ],
+      "correctIndex": 0,
+      "explanation": "$3 \\times 2 \\times 1{,}5 = 9$."
+    }
+  ],
+  "fiche_memo": [
+    "Pavé droit et cube : 6 faces, 12 arêtes, 8 sommets.",
+    "Cylindre : 2 bases circulaires, pas de sommet.",
+    "Patron du cube : 6 carrés identiques.",
+    "Pavé droit : V = L × l × h ; cube : V = a × a × a.",
+    "Cylindre : V = π × R × R × h.",
+    "1 dm³ = 1 litre ; 1 m³ = 1 000 litres."
+  ],
+  "lexique": [
+    {
+      "terme": "Solide",
+      "definition": "Objet à trois dimensions qui occupe un volume."
+    },
+    {
+      "terme": "Patron",
+      "definition": "Dessin à plat permettant de fabriquer un solide."
+    },
+    {
+      "terme": "Arête",
+      "definition": "Segment où se rencontrent deux faces."
+    },
+    {
+      "terme": "Sommet",
+      "definition": "Point où se rejoignent plusieurs arêtes."
+    },
+    {
+      "terme": "Volume",
+      "definition": "Mesure de l’espace occupé par un solide."
+    },
+    {
+      "terme": "Capacité",
+      "definition": "Volume de liquide qu’un récipient peut contenir, en litres."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Cube",
+      "front": "Combien de faces, d’arêtes et de sommets a un cube ?",
+      "back": "6 faces, 12 arêtes, 8 sommets."
+    },
+    {
+      "tag": "Pavé",
+      "front": "Quel est le volume d’un pavé droit ?",
+      "back": "Longueur fois largeur fois hauteur."
+    },
+    {
+      "tag": "Cylindre",
+      "front": "Quel est le volume d’un cylindre ?",
+      "back": "π fois R fois R fois h."
+    },
+    {
+      "tag": "Litre",
+      "front": "À combien de dm³ correspond 1 litre ?",
+      "back": "1 dm³."
+    },
+    {
+      "tag": "Mètre cube",
+      "front": "Combien de litres dans 1 m³ ?",
+      "back": "1 000 litres."
+    },
+    {
+      "tag": "Piège",
+      "front": "Que vérifier avant de calculer un volume ?",
+      "back": "Que les trois dimensions sont dans la même unité."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Activités géométriques",
+  "resume_court": "Décrire le pavé droit, le cube et le cylindre, reconnaître leurs patrons, et calculer leurs volumes en convertissant les unités (m³, dm³, litres).",
+  "schemas": [
+    {
+      "id": "6e-maths-18-solides",
+      "titre": "Cube, patron et formules de volume",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Cube en perspective, patron du cube et formules de volume\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Solides, patrons et volumes</text>\n  <rect x=\"30\" y=\"38\" width=\"340\" height=\"242\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <polygon points=\"50,110 74,86 144,86 120,110\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <polygon points=\"120,110 144,86 144,156 120,180\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <rect x=\"50\" y=\"110\" width=\"70\" height=\"70\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2.5\"/>\n  <text x=\"100\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Cube : 6 faces</text>\n  <text x=\"100\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">12 arêtes, 8 sommets</text>\n  <rect x=\"260\" y=\"80\" width=\"30\" height=\"30\" fill=\"#FDE8E3\" stroke=\"#0F172A\" stroke-width=\"1.5\"/><rect x=\"230\" y=\"110\" width=\"30\" height=\"30\" fill=\"#D1FAE5\" stroke=\"#0F172A\" stroke-width=\"1.5\"/><rect x=\"260\" y=\"110\" width=\"30\" height=\"30\" fill=\"#DBEAFE\" stroke=\"#0F172A\" stroke-width=\"1.5\"/><rect x=\"290\" y=\"110\" width=\"30\" height=\"30\" fill=\"#D1FAE5\" stroke=\"#0F172A\" stroke-width=\"1.5\"/><rect x=\"320\" y=\"110\" width=\"30\" height=\"30\" fill=\"#DBEAFE\" stroke=\"#0F172A\" stroke-width=\"1.5\"/><rect x=\"260\" y=\"140\" width=\"30\" height=\"30\" fill=\"#FDE8E3\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n  <text x=\"290\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Patron : 6 carrés</text>\n  <text x=\"290\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">identiques</text>\n  <text x=\"200\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Arête a = 4 cm : aire du patron 6 × 16 = 96 cm²</text>\n  <rect x=\"390\" y=\"44\" width=\"300\" height=\"236\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"540\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Volumes</text>\n  <text x=\"540\" y=\"94\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Pavé droit : V = L × l × h</text>\n  <text x=\"540\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Cube : V = a × a × a</text>\n  <text x=\"540\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Cylindre : V = π × R × R × h</text>\n  <text x=\"540\" y=\"178\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">1 m³ = 1 000 dm³</text>\n  <text x=\"540\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">1 dm³ = 1 litre</text>\n  <text x=\"540\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">1 m³ = 1 000 litres</text>\n  <text x=\"540\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Même unité pour L, l et h</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Un cube a $6$ faces carrées identiques, $12$ arêtes et $8$ sommets."
+        },
+        {
+          "num": 2,
+          "label": "Son patron est formé de $6$ carrés identiques : pour une arête de $4$ cm, il faut $6 \\times 16 = 96$ cm² de papier."
+        },
+        {
+          "num": 3,
+          "label": "Volume $=$ aire de la base $\\times$ hauteur, et $1$ dm³ $= 1$ litre."
+        }
+      ]
+    }
+  ]
+}

@@ -197701,6 +197701,1417 @@ export const GENERATED_CHAPTERS_RAW = [
     ]
   },
   {
+    "id": "6eme-maths-17-les-aires",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "mathematiques",
+    "numero_chapitre": 17,
+    "titre_chapitre": "Les aires",
+    "duree_heures": 4,
+    "objectifs_pedagogiques": [
+      "Distinguer le périmètre (contour) et l’aire (surface intérieure).",
+      "Convertir des unités d’aire, avec deux chiffres par colonne : $1\\ \\text{m}^2 = 100\\ \\text{dm}^2 = 10\\,000\\ \\text{cm}^2$.",
+      "Calculer l’aire d’un carré, d’un rectangle, d’un triangle et d’un disque, puis d’une figure composée."
+    ],
+    "prerequis": [
+      "Multiplication des nombres décimaux (chapitre 5).",
+      "Les polygones et leur périmètre (chapitre 16)."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Combien font $8 \\times 6{,}5$ ?",
+        "options": [
+          "$52$",
+          "$48{,}5$",
+          "$14{,}5$",
+          "$520$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$8 \\times 6{,}5 = 52$."
+      },
+      {
+        "question": "Combien font $12 \\times 5 \\div 2$ ?",
+        "options": [
+          "$30$",
+          "$60$",
+          "$17$",
+          "$10$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$12 \\times 5 = 60$, puis $60 \\div 2 = 30$."
+      },
+      {
+        "question": "Le périmètre d'un carré de côté $5$ cm est :",
+        "options": [
+          "$20$ cm",
+          "$25$ cm",
+          "$10$ cm",
+          "$15$ cm"
+        ],
+        "correctIndex": 0,
+        "explanation": "$4 \\times 5 = 20$."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Notion d’aire et unités",
+        "introduction": [
+          "Quand on carrèle une salle de classe, on achète des carreaux pour couvrir le sol : on mesure une **surface**. Quand on clôture un champ, on mesure un **contour**. Ces deux mesures sont différentes, et il ne faut jamais les confondre."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Aire et périmètre",
+            "contenu": [
+              "L'**aire** d'une figure mesure l'étendue de sa surface intérieure. Le **périmètre** est la longueur de son contour. Un rectangle de $5$ cm sur $3$ cm a pour périmètre $2 \\times (5 + 3) = 16$ cm, et pour aire $5 \\times 3 = 15$ cm². Les deux résultats n'ont ni le même sens, ni la même unité : le périmètre s'écrit en cm, l'aire en cm².",
+              "Pour mesurer une aire, on choisit une unité de surface : le **carré unité**, un carré de $1$ cm de côté vaut $1$ cm². Compter les carreaux d'un quadrillage revient à mesurer l'aire : un rectangle qui contient $5$ colonnes de $3$ carreaux a une aire de $15$ carreaux.",
+              "Deux figures peuvent avoir le même périmètre et des aires différentes. Un rectangle de $6$ m sur $2$ m et un carré de $4$ m de côté ont tous deux un périmètre de $16$ m, mais le rectangle a une aire de $12$ m² et le carré une aire de $16$ m². À périmètre égal, c'est le carré qui entoure la plus grande surface.",
+              "À l'inverse, deux figures peuvent avoir la même aire et des contours différents. Un rectangle de $8$ m sur $3$ m et un rectangle de $6$ m sur $4$ m ont la même aire de $24$ m², mais leurs périmètres valent $22$ m et $20$ m. Pour comparer des surfaces, il faut donc toujours calculer l'aire, jamais se fier au contour."
+            ],
+            "attention": "Méthode et pièges fréquents : l'aire s'exprime en unités carrées (cm², m², ha), le périmètre en unités de longueur (cm, m). Avant de multiplier deux longueurs, vérifie qu'elles sont dans la même unité. Ne confonds pas $A = c \\times c$ (carré) avec $4 \\times c$ (périmètre du carré)."
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les unités d’aire et leurs conversions",
+            "contenu": [
+              "L'unité principale est le **mètre carré** (m²), aire d'un carré de $1$ m de côté. Comme $1$ m $= 10$ dm, un carré de $1$ m de côté contient $10 \\times 10 = 100$ carrés de $1$ dm de côté : on a donc $1$ m² $= 100$ dm² et $1$ m² $= 10\\,000$ cm². Dans le tableau de conversion des aires, **chaque unité occupe deux colonnes**, et on décale la virgule de deux rangs à chaque changement d'unité.",
+              "Pour les terrains, on utilise des unités agraires : l'**are** (a) vaut $100$ m² et l'**hectare** (ha) vaut $10\\,000$ m², soit un carré de $100$ m de côté. Dans la vallée du fleuve Sénégal, les rizières et les périmètres irrigués se mesurent en hectares.",
+              "Pour convertir, on place le nombre dans le tableau puis on lit le résultat. Par exemple $3{,}5$ m² $= 3{,}5 \\times 100 = 350$ dm², et $45\\,000$ m² $= 45\\,000 \\div 10\\,000 = 4{,}5$ ha. Quand on passe à une unité plus petite, on multiplie ; quand on passe à une unité plus grande, on divise."
+            ],
+            "tableau": {
+              "titre": "Unités d’aire",
+              "headers": [
+                "Unité",
+                "Équivalence en m²",
+                "Exemple concret"
+              ],
+              "rows": [
+                [
+                  "1 km²",
+                  "$1\\,000\\,000$ m² (100 ha)",
+                  "un quartier ou une commune"
+                ],
+                [
+                  "1 hm² = 1 ha",
+                  "$10\\,000$ m²",
+                  "un champ de 100 m sur 100 m"
+                ],
+                [
+                  "1 dam² = 1 a",
+                  "$100$ m²",
+                  "une parcelle de 10 m sur 10 m"
+                ],
+                [
+                  "1 m²",
+                  "$100$ dm² $= 10\\,000$ cm²",
+                  "le dessus d’une grande table"
+                ]
+              ]
+            },
+            "exemples_resolus": [
+              {
+                "titre": "Convertir des aires",
+                "enonce": "Convertir $240$ cm² en dm², puis $3{,}5$ m² en dm².",
+                "etapes": [
+                  "On passe de cm² à dm², unité plus grande : on divise par $100$, donc $240 \\div 100 = 2{,}4$ dm².",
+                  "On passe de m² à dm², unité plus petite : on multiplie par $100$, donc $3{,}5 \\times 100 = 350$ dm²."
+                ],
+                "conclusion": "$240$ cm² $= 2{,}4$ dm² et $3{,}5$ m² $= 350$ dm²."
+              }
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6e-maths-17-aires"
+        ]
+      },
+      {
+        "titre": "Aires des figures usuelles",
+        "introduction": [
+          "Pour calculer une aire, on applique une formule adaptée à la figure. Pour une figure complexe, on la découpe en figures simples, rectangles, carrés, triangles, dont on additionne les aires."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Carré, rectangle et triangle",
+            "contenu": [
+              "L'aire d'un **rectangle** de longueur $L$ et de largeur $l$ est $A = L \\times l$. L'aire d'un **carré** de côté $c$ est $A = c \\times c$, notée $c^2$. Une salle de classe de $8$ m sur $6{,}5$ m a donc une aire de $8 \\times 6{,}5 = 52$ m².",
+              "L'aire d'un **triangle** de base $b$ et de hauteur $h$ est $A = (b \\times h) \\div 2$. La **hauteur** est le segment issu d'un sommet et perpendiculaire à la base opposée, ou à son prolongement. Un triangle est la moitié d'un rectangle de même base et de même hauteur : c'est pourquoi on divise par $2$.",
+              "Pour un triangle rectangle, les deux côtés de l'angle droit servent de base et de hauteur : s'ils mesurent $6$ cm et $4$ cm, l'aire vaut $(6 \\times 4) \\div 2 = 12$ cm². Pour un triangle quelconque, on trace d'abord la hauteur avec l'équerre, on la mesure, puis on applique la formule.",
+              "Dans un calcul d'aire, il faut toujours vérifier l'unité du résultat. Un champ de $150$ m sur $80$ m a une aire de $150 \\times 80 = 12\\,000$ m², soit $1{,}2$ ha. Écrire $12\\,000$ m sans le carré serait une erreur."
+            ],
+            "attention": "Méthode et pièges fréquents : la hauteur d'un triangle n'est pas toujours un côté. Dans un triangle quelconque, c'est le segment perpendiculaire à la base, tracé à l'équerre. N'oublie pas de diviser par $2$ : sans la division, tu calcules l'aire du rectangle, pas celle du triangle.",
+            "formules": [
+              "A_{\\text{rectangle}} = L \\times l \\qquad A_{\\text{carré}} = c \\times c \\qquad A_{\\text{triangle}} = \\dfrac{b \\times h}{2}"
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Disque et figures composées",
+            "contenu": [
+              "L'aire d'un **disque** de rayon $R$ est $A = \\pi \\times R \\times R$, avec $\\pi \\approx 3{,}14$. Pour un disque de rayon $2$ m, $A \\approx 3{,}14 \\times 2 \\times 2 = 12{,}56$ m². Si on te donne le diamètre, on le divise d'abord par $2$ pour obtenir le rayon : un disque de diamètre $10$ cm a un rayon de $5$ cm et une aire d'environ $3{,}14 \\times 25 = 78{,}5$ cm².",
+              "Pour une **figure composée**, on la découpe en figures simples, on calcule chaque aire puis on les additionne. On peut aussi soustraire : l'aire d'une cour rectangulaire dont on retire un massif circulaire est l'aire du rectangle moins l'aire du disque.",
+              "Un jardin maraîcher est formé d'un rectangle de $40$ m sur $25$ m prolongé d'un triangle rectangle dont les côtés de l'angle droit mesurent $25$ m et $12$ m. Le rectangle a une aire de $40 \\times 25 = 1\\,000$ m², le triangle de $(25 \\times 12) \\div 2 = 150$ m², soit $1\\,150$ m² au total, ou $11{,}5$ ares."
+            ],
+            "formules": [
+              "A_{\\text{disque}} = \\pi \\times R \\times R \\qquad \\pi \\approx 3{,}14"
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Aire d’une figure composée",
+                "enonce": "Une cour est formée d'un rectangle de $20$ m sur $12$ m prolongé d'un triangle de base $12$ m et de hauteur $5$ m. Calculer l'aire totale.",
+                "etapes": [
+                  "Aire du rectangle : $20 \\times 12 = 240$ m².",
+                  "Aire du triangle : $(12 \\times 5) \\div 2 = 30$ m².",
+                  "On additionne : $240 + 30 = 270$ m²."
+                ],
+                "conclusion": "L'aire totale de la cour est $270$ m²."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Conversions",
+        "enonce": "Convertir : a) $3{,}5$ m² en dm² ; b) $45\\,000$ m² en ha ; c) $240$ cm² en dm².",
+        "corrige_etapes": [
+          "a) On passe à une unité plus petite : $3{,}5 \\times 100 = 350$ dm².",
+          "b) $1$ ha $= 10\\,000$ m², donc $45\\,000 \\div 10\\,000 = 4{,}5$ ha.",
+          "c) On passe à une unité plus grande : $240 \\div 100 = 2{,}4$ dm²."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Une salle de classe",
+        "enonce": "Une salle de classe mesure $8$ m de long et $6{,}5$ m de large. Calculer son aire, puis son périmètre.",
+        "corrige_etapes": [
+          "Aire : $A = 8 \\times 6{,}5 = 52$ m².",
+          "Périmètre : $P = 2 \\times (8 + 6{,}5) = 2 \\times 14{,}5 = 29$ m.",
+          "L'aire s'exprime en m² et le périmètre en m : ce sont deux mesures différentes."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Triangle et disque",
+        "enonce": "Calculer l'aire d'un triangle de base $6$ cm et de hauteur $4$ cm, puis l'aire approchée d'un disque de rayon $3$ cm (avec $\\pi \\approx 3{,}14$).",
+        "corrige_etapes": [
+          "Triangle : $A = (6 \\times 4) \\div 2 = 24 \\div 2 = 12$ cm².",
+          "Disque : $A \\approx 3{,}14 \\times 3 \\times 3 = 3{,}14 \\times 9 = 28{,}26$ cm².",
+          "Les deux résultats s'écrivent en cm², unité d'aire."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Une cour composée",
+        "enonce": "Une cour a la forme d'un rectangle de $20$ m sur $12$ m prolongé d'un triangle de base $12$ m et de hauteur $5$ m. 1) Calculer l'aire du rectangle. 2) Calculer l'aire du triangle. 3) En déduire l'aire totale.",
+        "corrige_etapes": [
+          "1) Rectangle : $20 \\times 12 = 240$ m².",
+          "2) Triangle : $(12 \\times 5) \\div 2 = 30$ m².",
+          "3) Aire totale : $240 + 30 = 270$ m²."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Même périmètre, aires différentes",
+        "enonce": "Un rectangle de $6$ m sur $2$ m et un carré de $4$ m de côté ont-ils le même périmètre ? la même aire ? Conclure.",
+        "corrige_etapes": [
+          "Rectangle : $P = 2 \\times (6 + 2) = 16$ m et $A = 6 \\times 2 = 12$ m².",
+          "Carré : $P = 4 \\times 4 = 16$ m et $A = 4 \\times 4 = 16$ m².",
+          "Ils ont le même périmètre mais des aires différentes : deux figures de même contour peuvent avoir des surfaces différentes."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Un champ dans les Niayes",
+        "enonce": "Un maraîcher des Niayes cultive un champ rectangulaire de $150$ m de long et $80$ m de large. Il réserve un carré de $30$ m de côté à sa pépinière. 1) Calculer l'aire du champ en m², puis en hectares. 2) Calculer l'aire de la pépinière, puis l'aire restante pour les légumes. 3) Il loue ce champ $100\\,000$ FCFA par hectare et par an : quel loyer annuel paie-t-il ?",
+        "corrige_etapes": [
+          "1) Aire du champ : $150 \\times 80 = 12\\,000$ m². Comme $1$ ha $= 10\\,000$ m², cela fait $12\\,000 \\div 10\\,000 = 1{,}2$ ha.",
+          "2) Pépinière : $30 \\times 30 = 900$ m². Aire pour les légumes : $12\\,000 - 900 = 11\\,100$ m².",
+          "3) Loyer : $1{,}2 \\times 100\\,000 = 120\\,000$ FCFA par an."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Combien vaut $1$ m² en cm² ?",
+        "options": [
+          "$10\\,000$ cm²",
+          "$100$ cm²",
+          "$1\\,000$ cm²",
+          "$1\\,000\\,000$ cm²"
+        ],
+        "correctIndex": 0,
+        "explanation": "$100 \\times 100 = 10\\,000$."
+      },
+      {
+        "question": "L'aire d'un triangle rectangle dont les côtés de l'angle droit mesurent $6$ cm et $5$ cm est :",
+        "options": [
+          "$15$ cm²",
+          "$30$ cm²",
+          "$11$ cm²",
+          "$22$ cm²"
+        ],
+        "correctIndex": 0,
+        "explanation": "$(6 \\times 5) \\div 2 = 15$."
+      },
+      {
+        "question": "Un champ carré de $100$ m de côté a pour aire :",
+        "options": [
+          "$10\\,000$ m² soit $1$ ha",
+          "$400$ m²",
+          "$1\\,000$ m²",
+          "$200$ m²"
+        ],
+        "correctIndex": 0,
+        "explanation": "$100 \\times 100 = 10\\,000$ m² $= 1$ ha."
+      },
+      {
+        "question": "L'aire approchée d'un disque de rayon $3$ cm est :",
+        "options": [
+          "$28{,}26$ cm²",
+          "$18{,}84$ cm²",
+          "$9{,}42$ cm²",
+          "$12$ cm²"
+        ],
+        "correctIndex": 0,
+        "explanation": "$3{,}14 \\times 9 = 28{,}26$."
+      },
+      {
+        "question": "Le périmètre mesure :",
+        "options": [
+          "le contour d’une figure",
+          "la surface d’une figure",
+          "le volume d’un solide",
+          "la hauteur d’un triangle"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le périmètre est la longueur du contour."
+      },
+      {
+        "question": "Combien vaut $1$ ha en m² ?",
+        "options": [
+          "$10\\,000$ m²",
+          "$100$ m²",
+          "$1\\,000$ m²",
+          "$1\\,000\\,000$ m²"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un hectare est un carré de 100 m de côté."
+      },
+      {
+        "question": "L'aire d'un rectangle de $8$ m sur $3{,}5$ m est :",
+        "options": [
+          "$28$ m²",
+          "$11{,}5$ m²",
+          "$23$ m²",
+          "$280$ m²"
+        ],
+        "correctIndex": 0,
+        "explanation": "$8 \\times 3{,}5 = 28$."
+      },
+      {
+        "question": "Convertir $240$ cm² en dm² donne :",
+        "options": [
+          "$2{,}4$ dm²",
+          "$24$ dm²",
+          "$24\\,000$ dm²",
+          "$0{,}24$ dm²"
+        ],
+        "correctIndex": 0,
+        "explanation": "$240 \\div 100 = 2{,}4$."
+      },
+      {
+        "question": "Dans la formule de l'aire d'un triangle, on :",
+        "options": [
+          "divise le produit par 2",
+          "additionne base et hauteur",
+          "multiplie par 2",
+          "divise par 4"
+        ],
+        "correctIndex": 0,
+        "explanation": "$A = (b \\times h) \\div 2$."
+      },
+      {
+        "question": "L'aire d'un carré de côté $5$ cm est :",
+        "options": [
+          "$25$ cm²",
+          "$20$ cm²",
+          "$10$ cm²",
+          "$25$ cm"
+        ],
+        "correctIndex": 0,
+        "explanation": "$5 \\times 5 = 25$ cm²."
+      },
+      {
+        "question": "Un disque de diamètre $10$ cm a pour rayon :",
+        "options": [
+          "$5$ cm",
+          "$10$ cm",
+          "$20$ cm",
+          "$2$ cm"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le rayon est la moitié du diamètre."
+      }
+    ],
+    "fiche_memo": [
+      "Aire rectangle = L × l ; aire carré = c × c.",
+      "Aire triangle = (b × h) ÷ 2.",
+      "Aire disque = π × R × R, avec π ≈ 3,14.",
+      "1 m² = 100 dm² = 10 000 cm² ; 1 ha = 10 000 m².",
+      "Même unité pour toutes les longueurs avant de multiplier.",
+      "Figure composée : découper, calculer, additionner."
+    ],
+    "lexique": [
+      {
+        "terme": "Aire",
+        "definition": "Mesure de la surface intérieure d’une figure fermée."
+      },
+      {
+        "terme": "Périmètre",
+        "definition": "Longueur du contour d’une figure."
+      },
+      {
+        "terme": "Hectare (ha)",
+        "definition": "Unité agraire valant 10 000 m²."
+      },
+      {
+        "terme": "Hauteur",
+        "definition": "Segment perpendiculaire à la base issu du sommet opposé."
+      },
+      {
+        "terme": "Rayon",
+        "definition": "Distance du centre d’un disque à un point de son contour."
+      },
+      {
+        "terme": "Figure composée",
+        "definition": "Figure formée de plusieurs figures simples."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Aire",
+        "front": "Quelle est l’aire d’un rectangle ?",
+        "back": "Longueur fois largeur."
+      },
+      {
+        "tag": "Triangle",
+        "front": "Quelle est l’aire d’un triangle ?",
+        "back": "Base fois hauteur, divisé par 2."
+      },
+      {
+        "tag": "Disque",
+        "front": "Quelle est l’aire d’un disque ?",
+        "back": "π fois rayon fois rayon."
+      },
+      {
+        "tag": "Unités",
+        "front": "Combien de dm² dans 1 m² ?",
+        "back": "100 dm²."
+      },
+      {
+        "tag": "Hectare",
+        "front": "Combien de m² dans 1 hectare ?",
+        "back": "10 000 m²."
+      },
+      {
+        "tag": "Piège",
+        "front": "Quelle précaution avant de multiplier deux longueurs ?",
+        "back": "Les exprimer dans la même unité."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Activités géométriques",
+    "resume_court": "Distinguer périmètre et aire, convertir les unités d’aire, et calculer l’aire d’un carré, d’un rectangle, d’un triangle, d’un disque et d’une figure composée.",
+    "schemas": [
+      {
+        "id": "6e-maths-17-aires",
+        "titre": "Aire par carreaux, triangle et formules",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Aire d’un rectangle par carreaux, aire d’un triangle et formules d’aire\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Mesurer une surface</text>\n  <rect x=\"30\" y=\"38\" width=\"340\" height=\"242\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"60\" y=\"76\" width=\"150\" height=\"90\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2.5\"/><line x1=\"60\" y1=\"76\" x2=\"60\" y2=\"166\" stroke=\"#3B82F6\" stroke-width=\"1\"/><line x1=\"90\" y1=\"76\" x2=\"90\" y2=\"166\" stroke=\"#3B82F6\" stroke-width=\"1\"/><line x1=\"120\" y1=\"76\" x2=\"120\" y2=\"166\" stroke=\"#3B82F6\" stroke-width=\"1\"/><line x1=\"150\" y1=\"76\" x2=\"150\" y2=\"166\" stroke=\"#3B82F6\" stroke-width=\"1\"/><line x1=\"180\" y1=\"76\" x2=\"180\" y2=\"166\" stroke=\"#3B82F6\" stroke-width=\"1\"/><line x1=\"210\" y1=\"76\" x2=\"210\" y2=\"166\" stroke=\"#3B82F6\" stroke-width=\"1\"/><line x1=\"60\" y1=\"76\" x2=\"210\" y2=\"76\" stroke=\"#3B82F6\" stroke-width=\"1\"/><line x1=\"60\" y1=\"106\" x2=\"210\" y2=\"106\" stroke=\"#3B82F6\" stroke-width=\"1\"/><line x1=\"60\" y1=\"136\" x2=\"210\" y2=\"136\" stroke=\"#3B82F6\" stroke-width=\"1\"/><line x1=\"60\" y1=\"166\" x2=\"210\" y2=\"166\" stroke=\"#3B82F6\" stroke-width=\"1\"/>\n  <text x=\"135\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">5 colonnes de 3 carreaux</text>\n  <text x=\"135\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#3B82F6\">A = 5 × 3 = 15 carreaux</text>\n  <rect x=\"236\" y=\"76\" width=\"100\" height=\"90\" fill=\"none\" stroke=\"#0F172A\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/>\n  <polygon points=\"236,166 336,166 236,76\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2.5\"/>\n  <text x=\"286\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Triangle rectangle</text>\n  <text x=\"286\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">moitié du rectangle</text>\n  <text x=\"200\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Un carreau = 1 unité d’aire</text>\n  <text x=\"200\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Le périmètre mesure le contour, l’aire la surface</text>\n  <rect x=\"390\" y=\"44\" width=\"300\" height=\"236\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"540\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Formules d’aire</text>\n  <text x=\"540\" y=\"94\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Carré : A = c × c</text>\n  <text x=\"540\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Rectangle : A = L × l</text>\n  <text x=\"540\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Triangle : A = (b × h) ÷ 2</text>\n  <text x=\"540\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Disque : A = π × R × R</text>\n  <text x=\"540\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">1 ha = 10 000 m²</text>\n  <text x=\"540\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">1 m² = 100 dm² = 10 000 cm²</text>\n  <text x=\"540\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Même unité avant de multiplier</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Un rectangle de $5$ colonnes de $3$ carreaux a une aire de $5 \\times 3 = 15$ carreaux."
+          },
+          {
+            "num": 2,
+            "label": "Un triangle rectangle est la moitié du rectangle de même base et de même hauteur."
+          },
+          {
+            "num": 3,
+            "label": "Chaque unité d'aire occupe deux colonnes : $1\\ \\text{m}^2 = 100\\ \\text{dm}^2$ et $1\\ \\text{ha} = 10\\,000\\ \\text{m}^2$."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-maths-18-geometrie-espace",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "mathematiques",
+    "numero_chapitre": 18,
+    "titre_chapitre": "La géométrie dans l’espace",
+    "duree_heures": 10,
+    "objectifs_pedagogiques": [
+      "Décrire un pavé droit, un cube et un cylindre (faces, arêtes, sommets, bases).",
+      "Reconnaître et réaliser le patron d’un pavé droit, d’un cube ou d’un cylindre.",
+      "Calculer le volume d’un pavé droit, d’un cube et d’un cylindre, et convertir les unités de volume (m³, dm³, litres)."
+    ],
+    "prerequis": [
+      "Aire d’un rectangle et d’un disque (chapitre 17).",
+      "Multiplication des nombres décimaux (chapitre 5)."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Combien font $50 \\times 30 \\times 20$ ?",
+        "options": [
+          "$30\\,000$",
+          "$3\\,000$",
+          "$100$",
+          "$300\\,000$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$50 \\times 30 = 1\\,500$ puis $1\\,500 \\times 20 = 30\\,000$."
+      },
+      {
+        "question": "Combien font $3{,}14 \\times 9$ ?",
+        "options": [
+          "$28{,}26$",
+          "$27{,}26$",
+          "$12{,}14$",
+          "$282{,}6$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$3{,}14 \\times 9 = 28{,}26$."
+      },
+      {
+        "question": "L'aire d'un carré de côté $4$ cm est :",
+        "options": [
+          "$16$ cm²",
+          "$8$ cm²",
+          "$12$ cm²",
+          "$4$ cm²"
+        ],
+        "correctIndex": 0,
+        "explanation": "$4 \\times 4 = 16$."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Solides usuels et patrons",
+        "introduction": [
+          "Une boîte de craies, un dé à jouer ou un fût d'eau ne sont pas des figures plates : ce sont des **solides** à trois dimensions, la longueur, la largeur et la hauteur. Contrairement aux figures planes, ils occupent un **volume** dans l'espace."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Le pavé droit, le cube et le cylindre",
+            "contenu": [
+              "Le **pavé droit** a $6$ faces rectangulaires, $12$ arêtes et $8$ sommets. Une **face** est une surface plane qui limite le solide, une **arête** est le segment où se rencontrent deux faces, un **sommet** est un point où se rejoignent plusieurs arêtes. Une boîte de craies, une brique ou une valise ont la forme d'un pavé droit.",
+              "Le **cube** est un pavé droit particulier : ses $6$ faces sont des carrés identiques et ses $12$ arêtes ont toutes la même longueur $a$. Un dé à jouer est un cube. Comme tout pavé droit, il a $6$ faces, $12$ arêtes et $8$ sommets.",
+              "Le **cylindre** de révolution a deux faces circulaires parallèles et identiques, les **bases**, reliées par une surface courbe, la surface latérale. Un seau, une boîte de conserve ou un fût d'eau ont la forme d'un cylindre. Il n'a ni sommet, ni arête rectiligne.",
+              "Dans un pavé droit, les faces opposées sont identiques et parallèles : une pièce de $4$ m sur $3$ m et de $2{,}5$ m de haut possède deux murs de $4 \\times 2{,}5$, deux murs de $3 \\times 2{,}5$, un sol et un plafond de $4 \\times 3$.",
+              "Au marché Sandaga de Dakar, on trouve ces solides partout : la caisse de tomates des Niayes est un pavé droit, le morceau de savon aussi, le bidon d'huile et le fût d'eau sont des cylindres, et le cube de bouillon est un petit cube. Reconnaître le solide permet de choisir la bonne formule de volume."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confonds pas le nombre d'arêtes ($12$) et celui de sommets ($8$) d'un pavé droit. Un cylindre n'a pas de sommet. Avant de calculer un volume, exprime les trois dimensions dans la même unité, sinon le résultat n'a aucun sens.",
+            "tableau": {
+              "titre": "Les solides usuels",
+              "headers": [
+                "Solide",
+                "Description",
+                "Formule de volume"
+              ],
+              "rows": [
+                [
+                  "Pavé droit (L, l, h)",
+                  "$6$ faces rectangulaires, $12$ arêtes, $8$ sommets",
+                  "$V = L \\times l \\times h$"
+                ],
+                [
+                  "Cube d’arête a",
+                  "$6$ faces carrées identiques, $12$ arêtes, $8$ sommets",
+                  "$V = a \\times a \\times a$"
+                ],
+                [
+                  "Cylindre (R, h)",
+                  "deux bases circulaires et une surface latérale",
+                  "$V = \\pi \\times R \\times R \\times h$"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les patrons",
+            "contenu": [
+              "Le **patron** d'un solide est un dessin à plat qui, une fois découpé puis plié le long des arêtes, reconstitue exactement le solide. Pour un cube, le patron compte $6$ carrés identiques accolés : une croix de quatre carrés en ligne avec un carré au-dessus et un en dessous en est un exemple. Pour un pavé droit, il compte $6$ rectangles, identiques deux à deux.",
+              "Le patron d'un cylindre comporte $2$ disques identiques et $1$ rectangle. La longueur de ce rectangle est égale au périmètre du cercle de base, soit $2 \\times \\pi \\times R$, et sa largeur égale la hauteur $h$ du cylindre : la surface latérale se déroule en rectangle.",
+              "Tous les assemblages de $6$ carrés ne sont pas des patrons de cube : on vérifie par pliage mental que deux carrés ne se superposent pas. Avec un cube d'arête $4$ cm, il faut $6$ carrés de $4$ cm de côté, d'aire $4 \\times 4 = 16$ cm² chacun, soit $6 \\times 16 = 96$ cm² de papier."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6e-maths-18-solides"
+        ]
+      },
+      {
+        "titre": "Volumes et unités",
+        "introduction": [
+          "Le volume mesure la place occupée par un solide. Il s'exprime en unités cubiques : le **mètre cube** (m³), le décimètre cube (dm³), le centimètre cube (cm³). Pour les liquides, on parle de capacité, en litres."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Calculer un volume",
+            "contenu": [
+              "Le volume d'un **pavé droit** est $V = L \\times l \\times h$ : on multiplie l'aire de la base par la hauteur. Pour un **cube** d'arête $a$, $V = a \\times a \\times a$. Un cube de $3$ cm d'arête a un volume de $3 \\times 3 \\times 3 = 27$ cm³.",
+              "Le volume d'un **cylindre** est $V = \\pi \\times R \\times R \\times h$ : aire du disque de base fois hauteur. Un seau de rayon $10$ cm et de hauteur $30$ cm a un volume d'environ $3{,}14 \\times 10 \\times 10 \\times 30 = 9\\,420$ cm³. Dans tous les cas, volume $=$ aire de la base $\\times$ hauteur.",
+              "Une caisse de $50$ cm sur $30$ cm sur $20$ cm a pour volume $50 \\times 30 \\times 20 = 30\\,000$ cm³. Pour la comparer à un autre contenant, on convertit dans une même unité : c'est ici qu'interviennent les conversions.",
+              "Un camion citerne à Dakar qui transporte $12$ m³ d'eau livre $12\\,000$ litres, soit $600$ bidons de $20$ litres. Pour passer du volume au nombre de bidons, on convertit d'abord en litres, puis on divise par la capacité d'un bidon : $12\\,000 \\div 20 = 600$. Si chaque bidon est vendu $500$ FCFA, la citerne rapporte $600 \\times 500 = 300\\,000$ FCFA (prix choisis pour l'exemple)."
+            ],
+            "formules": [
+              "V_{\\text{pavé}} = L \\times l \\times h \\qquad V_{\\text{cylindre}} = \\pi \\times R \\times R \\times h"
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Convertir les unités de volume et de capacité",
+            "contenu": [
+              "Dans le tableau des volumes, **chaque unité occupe trois colonnes** : $1$ m³ $= 1\\,000$ dm³ $= 1\\,000\\,000$ cm³. On décale donc la virgule de trois rangs à chaque changement d'unité. Pour les capacités, l'équivalence fondamentale est $1$ dm³ $= 1$ litre, donc $1$ m³ $= 1\\,000$ litres.",
+              "La caisse précédente a un volume de $30\\,000$ cm³ $= 30$ dm³ $= 30$ litres. Le seau de $9\\,420$ cm³ contient $9{,}42$ litres. Un réservoir de $2$ m³ contient $2\\,000$ litres d'eau.",
+              "Dans un village, un réservoir en forme de pavé droit de $3$ m sur $2$ m sur $1{,}5$ m a un volume de $3 \\times 2 \\times 1{,}5 = 9$ m³, soit $9\\,000$ litres. Si le village consomme $1\\,500$ litres par jour, le réservoir plein suffit pendant $9\\,000 \\div 1\\,500 = 6$ jours.",
+              "Pour vérifier un résultat, on contrôle son ordre de grandeur : une bouteille d'eau de $1{,}5$ litre occupe un peu plus d'un dm³, et une pirogue de pêche de Soumbédioune contient plusieurs mètres cubes. Un volume de seau de $9{,}42$ litres est cohérent, alors qu'un résultat de $942$ litres ne le serait pas."
+            ],
+            "tableau": {
+              "titre": "Unités de volume et capacité",
+              "headers": [
+                "Unité",
+                "Équivalence",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "1 m³",
+                  "$1\\,000$ dm³ $= 1\\,000$ litres",
+                  "une citerne d’eau"
+                ],
+                [
+                  "1 dm³",
+                  "$1$ litre $= 1\\,000$ cm³",
+                  "une bouteille d’eau d’un litre"
+                ],
+                [
+                  "1 cm³",
+                  "$0{,}001$ dm³ $= 1$ mL",
+                  "un petit dé"
+                ]
+              ]
+            },
+            "exemples_resolus": [
+              {
+                "titre": "Réservoir d’eau scolaire",
+                "enonce": "Un château d'eau cylindrique de rayon $R = 1$ m et de hauteur $h = 2{,}5$ m alimente une école. Calculer sa capacité en litres (avec $\\pi \\approx 3{,}14$).",
+                "etapes": [
+                  "Volume : $V \\approx 3{,}14 \\times 1 \\times 1 \\times 2{,}5 = 7{,}85$ m³.",
+                  "Conversion : $1$ m³ $= 1\\,000$ litres, donc $7{,}85 \\times 1\\,000 = 7\\,850$ litres."
+                ],
+                "conclusion": "Le château d'eau contient environ $7\\,850$ litres."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Une caisse en pavé droit",
+        "enonce": "Une caisse a la forme d'un pavé droit de $50$ cm de long, $30$ cm de large et $20$ cm de haut. Calculer son volume en cm³, puis en litres.",
+        "corrige_etapes": [
+          "Volume : $V = 50 \\times 30 \\times 20 = 30\\,000$ cm³.",
+          "Comme $1\\,000$ cm³ $= 1$ dm³ $= 1$ litre, on a $30\\,000$ cm³ $= 30$ dm³.",
+          "La caisse a donc une capacité de $30$ litres."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Un seau cylindrique",
+        "enonce": "Un seau cylindrique a un rayon de $10$ cm et une hauteur de $30$ cm. Calculer son volume en cm³ (avec $\\pi \\approx 3{,}14$), puis en litres.",
+        "corrige_etapes": [
+          "Volume : $V \\approx 3{,}14 \\times 10 \\times 10 \\times 30 = 3{,}14 \\times 3\\,000 = 9\\,420$ cm³.",
+          "Conversion : $9\\,420$ cm³ $= 9{,}42$ dm³.",
+          "Le seau contient environ $9{,}42$ litres."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Patron d’un cube",
+        "enonce": "Combien de carrés de $4$ cm de côté faut-il pour réaliser le patron d'un cube d'arête $4$ cm ? Quelle est l'aire totale du papier ?",
+        "corrige_etapes": [
+          "Un cube a $6$ faces carrées identiques : il faut $6$ carrés.",
+          "Aire d'une face : $4 \\times 4 = 16$ cm².",
+          "Aire totale du papier : $6 \\times 16 = 96$ cm²."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Compter faces, arêtes et sommets",
+        "enonce": "1) Donner le nombre de faces, d'arêtes et de sommets d'un pavé droit. 2) Une brique mesure $20$ cm, $10$ cm et $5$ cm : calculer son volume. 3) Donner la forme du patron d'un cylindre.",
+        "corrige_etapes": [
+          "1) Un pavé droit a $6$ faces, $12$ arêtes et $8$ sommets.",
+          "2) Volume de la brique : $20 \\times 10 \\times 5 = 1\\,000$ cm³, soit $1$ dm³ ou $1$ litre.",
+          "3) Le patron d'un cylindre comprend $2$ disques identiques et $1$ rectangle de longueur $2 \\times \\pi \\times R$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Convertir des volumes",
+        "enonce": "Convertir : a) $2$ m³ en litres ; b) $4\\,500$ cm³ en litres ; c) $0{,}75$ m³ en dm³.",
+        "corrige_etapes": [
+          "a) $1$ m³ $= 1\\,000$ litres, donc $2$ m³ $= 2\\,000$ litres.",
+          "b) $4\\,500$ cm³ $= 4{,}5$ dm³, soit $4{,}5$ litres.",
+          "c) $0{,}75 \\times 1\\,000 = 750$ dm³."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Un réservoir d’eau de village",
+        "enonce": "Dans un village, un réservoir d'eau a la forme d'un pavé droit de $3$ m de long, $2$ m de large et $1{,}5$ m de haut. 1) Calculer son volume en m³. 2) Le convertir en litres. 3) Le village consomme $1\\,500$ litres par jour : pendant combien de jours le réservoir plein suffit-il ?",
+        "corrige_etapes": [
+          "1) Volume : $3 \\times 2 \\times 1{,}5 = 9$ m³.",
+          "2) $1$ m³ $= 1\\,000$ litres, donc $9 \\times 1\\,000 = 9\\,000$ litres.",
+          "3) $9\\,000 \\div 1\\,500 = 6$ : le réservoir plein suffit pendant $6$ jours."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Un cube possède :",
+        "options": [
+          "6 faces, 12 arêtes, 8 sommets",
+          "6 faces, 8 arêtes, 12 sommets",
+          "4 faces, 8 arêtes, 6 sommets",
+          "8 faces, 12 arêtes, 6 sommets"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un cube a 6 faces, 12 arêtes et 8 sommets."
+      },
+      {
+        "question": "Le volume d'un cube d'arête $3$ cm est :",
+        "options": [
+          "$27$ cm³",
+          "$9$ cm³",
+          "$18$ cm³",
+          "$12$ cm³"
+        ],
+        "correctIndex": 0,
+        "explanation": "$3 \\times 3 \\times 3 = 27$."
+      },
+      {
+        "question": "Un réservoir de $2$ m³ contient :",
+        "options": [
+          "$2\\,000$ litres",
+          "$200$ litres",
+          "$20$ litres",
+          "$20\\,000$ litres"
+        ],
+        "correctIndex": 0,
+        "explanation": "$1$ m³ $= 1\\,000$ litres."
+      },
+      {
+        "question": "La surface latérale d'un cylindre se déroule en :",
+        "options": [
+          "un rectangle",
+          "un triangle",
+          "un losange",
+          "un cercle"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle se déroule en rectangle de longueur 2πR."
+      },
+      {
+        "question": "Combien de dm³ dans $1$ m³ ?",
+        "options": [
+          "$1\\,000$",
+          "$100$",
+          "$10$",
+          "$10\\,000$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Trois colonnes par unité de volume."
+      },
+      {
+        "question": "Combien de litres dans $1$ dm³ ?",
+        "options": [
+          "$1$ litre",
+          "$10$ litres",
+          "$100$ litres",
+          "$0{,}1$ litre"
+        ],
+        "correctIndex": 0,
+        "explanation": "$1$ dm³ $= 1$ litre."
+      },
+      {
+        "question": "Le volume d'un pavé droit de $50$, $30$ et $20$ cm est :",
+        "options": [
+          "$30\\,000$ cm³",
+          "$100$ cm³",
+          "$3\\,000$ cm³",
+          "$300\\,000$ cm³"
+        ],
+        "correctIndex": 0,
+        "explanation": "$50 \\times 30 \\times 20 = 30\\,000$."
+      },
+      {
+        "question": "Le patron d'un cube comporte :",
+        "options": [
+          "6 carrés identiques",
+          "4 carrés identiques",
+          "6 rectangles différents",
+          "8 carrés identiques"
+        ],
+        "correctIndex": 0,
+        "explanation": "Six faces carrées."
+      },
+      {
+        "question": "La formule du volume d'un cylindre est :",
+        "options": [
+          "$\\pi \\times R \\times R \\times h$",
+          "$2 \\times \\pi \\times R$",
+          "$\\pi \\times R \\times R$",
+          "$L \\times l \\times h$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Aire du disque de base fois hauteur."
+      },
+      {
+        "question": "Un cylindre possède :",
+        "options": [
+          "2 bases circulaires",
+          "8 sommets",
+          "12 arêtes",
+          "6 faces"
+        ],
+        "correctIndex": 0,
+        "explanation": "Deux bases circulaires et une surface latérale."
+      },
+      {
+        "question": "Volume du pavé droit de $3$ m, $2$ m et $1{,}5$ m :",
+        "options": [
+          "$9$ m³",
+          "$6{,}5$ m³",
+          "$4{,}5$ m³",
+          "$18$ m³"
+        ],
+        "correctIndex": 0,
+        "explanation": "$3 \\times 2 \\times 1{,}5 = 9$."
+      }
+    ],
+    "fiche_memo": [
+      "Pavé droit et cube : 6 faces, 12 arêtes, 8 sommets.",
+      "Cylindre : 2 bases circulaires, pas de sommet.",
+      "Patron du cube : 6 carrés identiques.",
+      "Pavé droit : V = L × l × h ; cube : V = a × a × a.",
+      "Cylindre : V = π × R × R × h.",
+      "1 dm³ = 1 litre ; 1 m³ = 1 000 litres."
+    ],
+    "lexique": [
+      {
+        "terme": "Solide",
+        "definition": "Objet à trois dimensions qui occupe un volume."
+      },
+      {
+        "terme": "Patron",
+        "definition": "Dessin à plat permettant de fabriquer un solide."
+      },
+      {
+        "terme": "Arête",
+        "definition": "Segment où se rencontrent deux faces."
+      },
+      {
+        "terme": "Sommet",
+        "definition": "Point où se rejoignent plusieurs arêtes."
+      },
+      {
+        "terme": "Volume",
+        "definition": "Mesure de l’espace occupé par un solide."
+      },
+      {
+        "terme": "Capacité",
+        "definition": "Volume de liquide qu’un récipient peut contenir, en litres."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Cube",
+        "front": "Combien de faces, d’arêtes et de sommets a un cube ?",
+        "back": "6 faces, 12 arêtes, 8 sommets."
+      },
+      {
+        "tag": "Pavé",
+        "front": "Quel est le volume d’un pavé droit ?",
+        "back": "Longueur fois largeur fois hauteur."
+      },
+      {
+        "tag": "Cylindre",
+        "front": "Quel est le volume d’un cylindre ?",
+        "back": "π fois R fois R fois h."
+      },
+      {
+        "tag": "Litre",
+        "front": "À combien de dm³ correspond 1 litre ?",
+        "back": "1 dm³."
+      },
+      {
+        "tag": "Mètre cube",
+        "front": "Combien de litres dans 1 m³ ?",
+        "back": "1 000 litres."
+      },
+      {
+        "tag": "Piège",
+        "front": "Que vérifier avant de calculer un volume ?",
+        "back": "Que les trois dimensions sont dans la même unité."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Activités géométriques",
+    "resume_court": "Décrire le pavé droit, le cube et le cylindre, reconnaître leurs patrons, et calculer leurs volumes en convertissant les unités (m³, dm³, litres).",
+    "schemas": [
+      {
+        "id": "6e-maths-18-solides",
+        "titre": "Cube, patron et formules de volume",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Cube en perspective, patron du cube et formules de volume\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Solides, patrons et volumes</text>\n  <rect x=\"30\" y=\"38\" width=\"340\" height=\"242\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <polygon points=\"50,110 74,86 144,86 120,110\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <polygon points=\"120,110 144,86 144,156 120,180\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <rect x=\"50\" y=\"110\" width=\"70\" height=\"70\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2.5\"/>\n  <text x=\"100\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Cube : 6 faces</text>\n  <text x=\"100\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">12 arêtes, 8 sommets</text>\n  <rect x=\"260\" y=\"80\" width=\"30\" height=\"30\" fill=\"#FDE8E3\" stroke=\"#0F172A\" stroke-width=\"1.5\"/><rect x=\"230\" y=\"110\" width=\"30\" height=\"30\" fill=\"#D1FAE5\" stroke=\"#0F172A\" stroke-width=\"1.5\"/><rect x=\"260\" y=\"110\" width=\"30\" height=\"30\" fill=\"#DBEAFE\" stroke=\"#0F172A\" stroke-width=\"1.5\"/><rect x=\"290\" y=\"110\" width=\"30\" height=\"30\" fill=\"#D1FAE5\" stroke=\"#0F172A\" stroke-width=\"1.5\"/><rect x=\"320\" y=\"110\" width=\"30\" height=\"30\" fill=\"#DBEAFE\" stroke=\"#0F172A\" stroke-width=\"1.5\"/><rect x=\"260\" y=\"140\" width=\"30\" height=\"30\" fill=\"#FDE8E3\" stroke=\"#0F172A\" stroke-width=\"1.5\"/>\n  <text x=\"290\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Patron : 6 carrés</text>\n  <text x=\"290\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">identiques</text>\n  <text x=\"200\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Arête a = 4 cm : aire du patron 6 × 16 = 96 cm²</text>\n  <rect x=\"390\" y=\"44\" width=\"300\" height=\"236\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"540\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Volumes</text>\n  <text x=\"540\" y=\"94\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Pavé droit : V = L × l × h</text>\n  <text x=\"540\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Cube : V = a × a × a</text>\n  <text x=\"540\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Cylindre : V = π × R × R × h</text>\n  <text x=\"540\" y=\"178\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">1 m³ = 1 000 dm³</text>\n  <text x=\"540\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">1 dm³ = 1 litre</text>\n  <text x=\"540\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">1 m³ = 1 000 litres</text>\n  <text x=\"540\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Même unité pour L, l et h</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Un cube a $6$ faces carrées identiques, $12$ arêtes et $8$ sommets."
+          },
+          {
+            "num": 2,
+            "label": "Son patron est formé de $6$ carrés identiques : pour une arête de $4$ cm, il faut $6 \\times 16 = 96$ cm² de papier."
+          },
+          {
+            "num": 3,
+            "label": "Volume $=$ aire de la base $\\times$ hauteur, et $1$ dm³ $= 1$ litre."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-maths-19-reperage-sphere",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "mathematiques",
+    "numero_chapitre": 19,
+    "titre_chapitre": "Repérage sur la sphère",
+    "duree_heures": 4,
+    "objectifs_pedagogiques": [
+      "Distinguer une sphère (surface) d’une boule (solide plein).",
+      "Identifier sur un globe les pôles, l’équateur, les parallèles et les méridiens.",
+      "Lire et situer la latitude (Nord ou Sud) et la longitude (Est ou Ouest) d’un lieu, notamment au Sénégal."
+    ],
+    "prerequis": [
+      "Le cercle et le compas (chapitre 12).",
+      "Les angles (chapitre 15).",
+      "Le repérage dans le plan (chapitre 10)."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel nombre est le plus grand : $16{,}0$ ou $14{,}7$ ?",
+        "options": [
+          "$16{,}0$",
+          "$14{,}7$",
+          "ils sont égaux",
+          "on ne peut pas savoir"
+        ],
+        "correctIndex": 0,
+        "explanation": "$16{,}0 > 14{,}7$."
+      },
+      {
+        "question": "Un cercle de centre $O$ et de rayon $5$ cm est formé des points situés à :",
+        "options": [
+          "$5$ cm de $O$",
+          "$10$ cm de $O$",
+          "moins de $5$ cm de $O$",
+          "plus de $5$ cm de $O$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Tous les points du cercle sont à la même distance du centre."
+      },
+      {
+        "question": "Un angle plat mesure :",
+        "options": [
+          "$180°$",
+          "$90°$",
+          "$360°$",
+          "$45°$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un angle plat mesure 180 degrés."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Sphère, boule et repères du globe",
+        "introduction": [
+          "Un ballon de football, une orange, une bille : ces objets ont une forme ronde dans toutes les directions. En géométrie, on distingue la surface de ces objets, la **sphère**, et le solide plein, la **boule**."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Sphère et boule",
+            "contenu": [
+              "La **sphère** de centre $O$ et de rayon $R$ est l'ensemble des points $M$ de l'espace tels que $OM = R$. C'est uniquement une surface, comme l'enveloppe d'un ballon vide ou une bulle de savon. La **boule** de centre $O$ et de rayon $R$ est l'ensemble des points $M$ tels que $OM \\leqslant R$ : c'est le solide plein, avec tout l'intérieur, comme une bille ou une orange entière.",
+              "Un **diamètre** de la sphère est un segment qui passe par le centre et joint deux points de la sphère : sa longueur vaut $2 \\times R$. Une sphère de rayon $6$ cm a donc un diamètre de $12$ cm. Un plan qui passe par le centre coupe la sphère selon un cercle de même rayon, appelé **grand cercle**.",
+              "Le cercle est une figure plane, la sphère une surface de l'espace. Si on coupe une orange en deux, la section est un disque ; la peau de l'orange représente la sphère et la chair avec la peau, la boule."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confonds pas sphère et boule. La sphère est une surface (distance égale à $R$ du centre), la boule est un solide (distance inférieure ou égale à $R$). Ne confonds pas non plus parallèle et méridien : le parallèle mesure la latitude, le méridien mesure la longitude. On écrit toujours la latitude en premier, puis la longitude."
+          },
+          {
+            "numero": "1.2",
+            "titre": "Pôles, équateur, parallèles et méridiens",
+            "contenu": [
+              "On modélise la Terre par une sphère qui tourne autour de l'axe reliant le **pôle Nord** (N) au **pôle Sud** (S). Le grand cercle situé à égale distance des deux pôles est l'**Équateur** : il partage le globe en deux hémisphères, l'hémisphère Nord et l'hémisphère Sud.",
+              "Les **parallèles** sont des cercles parallèles à l'équateur : plus on s'éloigne de l'équateur, plus ils sont petits, jusqu'aux pôles qui se réduisent à un point. Les **méridiens** sont des demi-cercles qui relient le pôle Nord au pôle Sud. Le méridien d'origine passe par l'observatoire de Greenwich, près de Londres : c'est le méridien de Greenwich.",
+              "Sur un globe, les parallèles ressemblent aux cerceaux d'un tonneau et les méridiens aux quartiers d'une orange. Un lieu se trouve à l'intersection d'un seul parallèle et d'un seul méridien : c'est ce qui permet de le repérer avec deux nombres.",
+              "Le plus grand parallèle est l'Équateur, dont la longueur est d'environ $40\\,000$ km : c'est un grand cercle. Les autres parallèles sont plus petits, et tous les méridiens ont la même longueur. Les marins de Saint-Louis ou de Joal-Fadiouth, comme les pilotes d'avion de l'aéroport de Dakar, utilisent ces repères pour se situer sur la mer ou dans le ciel."
+            ],
+            "tableau": {
+              "titre": "Les repères du globe",
+              "headers": [
+                "Repère",
+                "Origine (0°)",
+                "Mesure"
+              ],
+              "rows": [
+                [
+                  "Latitude (parallèles)",
+                  "l’Équateur",
+                  "Nord (N) ou Sud (S), de $0°$ à $90°$"
+                ],
+                [
+                  "Longitude (méridiens)",
+                  "le méridien de Greenwich",
+                  "Est (E) ou Ouest (O), de $0°$ à $180°$"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "6e-maths-19-globe"
+        ]
+      },
+      {
+        "titre": "Latitude, longitude et Sénégal",
+        "introduction": [
+          "Pour retrouver une ville avec un GPS, on donne deux nombres : sa latitude et sa longitude. Ce sont les **coordonnées géographiques** du lieu."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Lire des coordonnées géographiques",
+            "contenu": [
+              "La **latitude** d'un lieu est l'angle qui sépare son parallèle de l'équateur, de $0°$ à $90°$ vers le Nord ou vers le Sud. La **longitude** est l'angle qui sépare son méridien du méridien de Greenwich, de $0°$ à $180°$ vers l'Est ou vers l'Ouest. On écrit d'abord la latitude, puis la longitude, avec leur direction.",
+              "Le Sénégal se trouve entièrement au nord de l'Équateur, donc dans l'hémisphère Nord, et à l'ouest du méridien de Greenwich. Sa latitude varie d'environ $12^\\circ$ N à $17^\\circ$ N et sa longitude d'environ $11^\\circ$ O à $17{,}5^\\circ$ O. Toutes les villes sénégalaises ont donc des coordonnées de la forme « $\\ldots$ N ; $\\ldots$ O ».",
+              "Dakar, à la pointe de la presqu'île du Cap-Vert, se situe vers $14{,}7^\\circ$ N et $17{,}4^\\circ$ O. Saint-Louis, près de l'embouchure du fleuve Sénégal, est vers $16{,}0^\\circ$ N et $16{,}5^\\circ$ O. Ziguinchor, en Casamance, est vers $12{,}6^\\circ$ N et $16{,}3^\\circ$ O. Ces valeurs sont arrondies."
+            ],
+            "tableau": {
+              "titre": "Trois villes du Sénégal (valeurs arrondies)",
+              "headers": [
+                "Ville",
+                "Latitude",
+                "Longitude"
+              ],
+              "rows": [
+                [
+                  "Saint-Louis",
+                  "$16{,}0^\\circ$ N",
+                  "$16{,}5^\\circ$ O"
+                ],
+                [
+                  "Dakar",
+                  "$14{,}7^\\circ$ N",
+                  "$17{,}4^\\circ$ O"
+                ],
+                [
+                  "Ziguinchor",
+                  "$12{,}6^\\circ$ N",
+                  "$16{,}3^\\circ$ O"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Comparer et situer des lieux",
+            "contenu": [
+              "Dans l'hémisphère Nord, un lieu est situé plus au nord si sa latitude Nord est plus grande. Saint-Louis ($16{,}0^\\circ$ N) est plus au nord que Dakar ($14{,}7^\\circ$ N), car $16{,}0 > 14{,}7$. Ziguinchor ($12{,}6^\\circ$ N) est la plus au sud des trois villes.",
+              "À l'ouest du méridien de Greenwich, un lieu est situé plus à l'ouest si sa longitude Ouest est plus grande. Dakar ($17{,}4^\\circ$ O) est plus à l'ouest que Saint-Louis ($16{,}5^\\circ$ O), car $17{,}4 > 16{,}5$. Dakar est d'ailleurs le point le plus occidental du continent africain.",
+              "Deux lieux qui ont la même latitude sont sur le même parallèle ; deux lieux qui ont la même longitude sont sur le même méridien. Pour situer un lieu sur une carte, on cherche d'abord son parallèle, puis son méridien : leur croisement donne la position.",
+              "Quand on lit des coordonnées, on vérifie d'abord les lettres : N ou S pour la latitude, E ou O pour la longitude. Une ville notée $14{,}7^\\circ$ S serait dans l'hémisphère Sud, donc loin du Sénégal, et $17{,}4^\\circ$ E la placerait à l'est de Greenwich, dans une tout autre région.",
+              "Un GPS ou une application de carte affiche ces deux nombres sous la forme de coordonnées décimales. Pour retrouver un village, on tape sa latitude et sa longitude : une erreur d'un seul degré représente environ $111$ km, ce qui montre l'importance de la précision."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Situer Dakar et Saint-Louis",
+                "enonce": "Dakar est vers $14{,}7^\\circ$ N ; $17{,}4^\\circ$ O et Saint-Louis vers $16{,}0^\\circ$ N ; $16{,}5^\\circ$ O. Quelle ville est la plus au nord ? la plus à l'ouest ?",
+                "etapes": [
+                  "Latitudes : $16{,}0 > 14{,}7$, donc Saint-Louis est plus au nord.",
+                  "Longitudes Ouest : $17{,}4 > 16{,}5$, donc Dakar est plus à l'ouest."
+                ],
+                "conclusion": "Saint-Louis est la plus au nord, Dakar la plus à l'ouest."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Vocabulaire du globe",
+        "enonce": "Associer chaque terme à sa définition : Équateur, méridien de Greenwich, latitude, longitude.",
+        "corrige_etapes": [
+          "L'Équateur est le parallèle d'origine ($0°$), qui partage le globe en hémisphère Nord et hémisphère Sud.",
+          "Le méridien de Greenwich est le méridien d'origine ($0°$) ; la latitude est la position Nord ou Sud par rapport à l'Équateur.",
+          "La longitude est la position Est ou Ouest par rapport au méridien de Greenwich."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Sphère ou boule",
+        "enonce": "Expliquer la différence entre une sphère (bulle de savon, peau d'une orange) et une boule (bille pleine). Donner le diamètre d'une sphère de rayon $6$ cm.",
+        "corrige_etapes": [
+          "La sphère est uniquement la surface extérieure : ses points sont à la distance exacte $R$ du centre.",
+          "La boule est le solide plein, surface et intérieur : ses points sont à une distance inférieure ou égale à $R$ du centre.",
+          "Le diamètre vaut $2 \\times 6 = 12$ cm."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Lire des coordonnées",
+        "enonce": "Dakar est vers $14{,}7^\\circ$ N ; $17{,}4^\\circ$ O. Dans quel hémisphère se trouve-t-elle ? De quel côté du méridien de Greenwich ?",
+        "corrige_etapes": [
+          "La lettre N indique que la latitude est Nord : Dakar est dans l'hémisphère Nord.",
+          "La lettre O indique que la longitude est Ouest : Dakar est à l'ouest du méridien de Greenwich.",
+          "On écrit d'abord la latitude, puis la longitude."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Plus au nord, plus au sud",
+        "enonce": "La ville A est à $16^\\circ$ N ; $16{,}5^\\circ$ O et la ville B à $12{,}6^\\circ$ N ; $16{,}3^\\circ$ O. Laquelle est la plus au nord ? la plus au sud ?",
+        "corrige_etapes": [
+          "Les deux villes sont dans l'hémisphère Nord, on compare donc les latitudes.",
+          "$16 > 12{,}6$ : la ville A (proche de Saint-Louis) est la plus au nord.",
+          "La ville B (proche de Ziguinchor) est la plus au sud."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Comparer les longitudes",
+        "enonce": "Parmi Dakar ($17{,}4^\\circ$ O), Saint-Louis ($16{,}5^\\circ$ O) et Ziguinchor ($16{,}3^\\circ$ O), laquelle est la plus à l'ouest ? Ranger les trois villes de l'ouest vers l'est.",
+        "corrige_etapes": [
+          "À l'ouest de Greenwich, la ville la plus à l'ouest a la plus grande longitude Ouest.",
+          "$17{,}4 > 16{,}5 > 16{,}3$ : Dakar est la plus à l'ouest.",
+          "De l'ouest vers l'est : Dakar, Saint-Louis, Ziguinchor."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Un voyage Dakar, Saint-Louis, Tambacounda",
+        "enonce": "Un car relie Dakar ($14{,}7^\\circ$ N ; $17{,}4^\\circ$ O), Saint-Louis ($16{,}0^\\circ$ N ; $16{,}5^\\circ$ O) et Tambacounda ($13{,}8^\\circ$ N ; $13{,}7^\\circ$ O), valeurs arrondies. 1) Dans quel hémisphère et de quel côté de Greenwich se trouvent ces trois villes ? 2) Ranger les villes du nord au sud. 3) Laquelle est la plus à l'est ? Justifier.",
+        "corrige_etapes": [
+          "1) Les lettres N et O indiquent que les trois villes sont dans l'hémisphère Nord et à l'ouest du méridien de Greenwich.",
+          "2) On compare les latitudes : $16{,}0 > 14{,}7 > 13{,}8$. Du nord au sud : Saint-Louis, Dakar, Tambacounda.",
+          "3) À l'ouest de Greenwich, la plus à l'est est celle dont la longitude Ouest est la plus petite : $13{,}7 < 16{,}5 < 17{,}4$, donc Tambacounda."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quelle ligne correspond à la latitude $0°$ ?",
+        "options": [
+          "l’Équateur",
+          "le méridien de Greenwich",
+          "le pôle Nord",
+          "le tropique"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’Équateur est la ligne de latitude 0°."
+      },
+      {
+        "question": "Le Sénégal se trouve dans l'hémisphère :",
+        "options": [
+          "Nord, à l’ouest de Greenwich",
+          "Sud, à l’est de Greenwich",
+          "Nord, à l’est de Greenwich",
+          "Sud, à l’ouest de Greenwich"
+        ],
+        "correctIndex": 0,
+        "explanation": "Latitude Nord et longitude Ouest."
+      },
+      {
+        "question": "Un méridien permet de mesurer :",
+        "options": [
+          "la longitude",
+          "la latitude",
+          "l’altitude",
+          "le rayon"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les méridiens indiquent la longitude."
+      },
+      {
+        "question": "La latitude du pôle Nord est :",
+        "options": [
+          "$90^\\circ$ N",
+          "$0^\\circ$",
+          "$180^\\circ$ N",
+          "$45^\\circ$ N"
+        ],
+        "correctIndex": 0,
+        "explanation": "La latitude va de 0° à 90°."
+      },
+      {
+        "question": "Un parallèle est :",
+        "options": [
+          "un cercle parallèle à l’Équateur",
+          "un demi-cercle d’un pôle à l’autre",
+          "un diamètre",
+          "un rayon"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il mesure la latitude."
+      },
+      {
+        "question": "La sphère est :",
+        "options": [
+          "uniquement la surface",
+          "le solide plein",
+          "un disque",
+          "un cercle plan"
+        ],
+        "correctIndex": 0,
+        "explanation": "La sphère est la surface, la boule le solide."
+      },
+      {
+        "question": "On écrit d'abord :",
+        "options": [
+          "la latitude",
+          "la longitude",
+          "l’altitude",
+          "peu importe"
+        ],
+        "correctIndex": 0,
+        "explanation": "Latitude puis longitude."
+      },
+      {
+        "question": "Quelle ville est la plus au nord ?",
+        "options": [
+          "Saint-Louis ($16{,}0^\\circ$ N)",
+          "Dakar ($14{,}7^\\circ$ N)",
+          "Ziguinchor ($12{,}6^\\circ$ N)",
+          "on ne peut pas savoir"
+        ],
+        "correctIndex": 0,
+        "explanation": "$16{,}0$ est la plus grande latitude."
+      },
+      {
+        "question": "Le diamètre d'une sphère de rayon $6$ cm est :",
+        "options": [
+          "$12$ cm",
+          "$6$ cm",
+          "$3$ cm",
+          "$36$ cm"
+        ],
+        "correctIndex": 0,
+        "explanation": "$2 \\times 6 = 12$."
+      },
+      {
+        "question": "Un méridien relie :",
+        "options": [
+          "le pôle Nord au pôle Sud",
+          "l’Est à l’Ouest",
+          "deux parallèles",
+          "le centre à un point"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est un demi-cercle d’un pôle à l’autre."
+      },
+      {
+        "question": "La longitude varie de :",
+        "options": [
+          "$0^\\circ$ à $180^\\circ$ Est ou Ouest",
+          "$0^\\circ$ à $90^\\circ$ Nord ou Sud",
+          "$0^\\circ$ à $360^\\circ$ Nord",
+          "$90^\\circ$ à $180^\\circ$ Sud"
+        ],
+        "correctIndex": 0,
+        "explanation": "De 0° à 180° vers l’Est ou l’Ouest."
+      }
+    ],
+    "fiche_memo": [
+      "Sphère = surface ; boule = solide plein.",
+      "Latitude : Nord ou Sud, origine l’Équateur, de 0° à 90°.",
+      "Longitude : Est ou Ouest, origine Greenwich, de 0° à 180°.",
+      "Parallèles pour la latitude, méridiens pour la longitude.",
+      "On écrit la latitude puis la longitude.",
+      "Sénégal : hémisphère Nord et ouest de Greenwich."
+    ],
+    "lexique": [
+      {
+        "terme": "Sphère",
+        "definition": "Surface formée des points situés à la même distance du centre."
+      },
+      {
+        "terme": "Boule",
+        "definition": "Solide plein délimité par une sphère."
+      },
+      {
+        "terme": "Équateur",
+        "definition": "Parallèle d’origine qui partage le globe en deux hémisphères."
+      },
+      {
+        "terme": "Parallèle",
+        "definition": "Cercle parallèle à l’Équateur."
+      },
+      {
+        "terme": "Méridien",
+        "definition": "Demi-cercle reliant les deux pôles."
+      },
+      {
+        "terme": "Coordonnées géographiques",
+        "definition": "Latitude et longitude d’un lieu."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Sphère",
+        "front": "Quelle différence entre sphère et boule ?",
+        "back": "La sphère est la surface, la boule le solide plein."
+      },
+      {
+        "tag": "Latitude",
+        "front": "Que mesure la latitude ?",
+        "back": "La position Nord ou Sud par rapport à l’Équateur."
+      },
+      {
+        "tag": "Longitude",
+        "front": "Que mesure la longitude ?",
+        "back": "La position Est ou Ouest par rapport à Greenwich."
+      },
+      {
+        "tag": "Sénégal",
+        "front": "Où se situe le Sénégal ?",
+        "back": "Hémisphère Nord, à l’ouest de Greenwich."
+      },
+      {
+        "tag": "Ordre",
+        "front": "Quelle coordonnée écrit-on en premier ?",
+        "back": "La latitude."
+      },
+      {
+        "tag": "Piège",
+        "front": "Quel est le piège entre parallèle et méridien ?",
+        "back": "Le parallèle donne la latitude, le méridien la longitude."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Activités géométriques",
+    "resume_court": "Distinguer sphère et boule, connaître l’équateur, les parallèles, les méridiens, et lire la latitude et la longitude d’un lieu, notamment au Sénégal.",
+    "schemas": [
+      {
+        "id": "6e-maths-19-globe",
+        "titre": "Le globe, ses repères et trois villes du Sénégal",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Globe terrestre avec équateur, parallèles, méridiens et coordonnées de villes du Sénégal\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Repérer un lieu sur le globe</text>\n  <rect x=\"30\" y=\"38\" width=\"340\" height=\"242\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <circle cx=\"200\" cy=\"165\" r=\"85\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2.5\"/>\n  <ellipse cx=\"200\" cy=\"165\" rx=\"85\" ry=\"22\" fill=\"none\" stroke=\"#E85D3F\" stroke-width=\"2.5\"/>\n  <ellipse cx=\"200\" cy=\"125\" rx=\"75\" ry=\"17\" fill=\"none\" stroke=\"#0F172A\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/>\n  <ellipse cx=\"200\" cy=\"205\" rx=\"75\" ry=\"17\" fill=\"none\" stroke=\"#0F172A\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/>\n  <ellipse cx=\"200\" cy=\"165\" rx=\"42\" ry=\"85\" fill=\"none\" stroke=\"#0F172A\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"200\" y1=\"80\" x2=\"200\" y2=\"250\" stroke=\"#10B981\" stroke-width=\"2.5\"/>\n  <text x=\"200\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">N</text>\n  <text x=\"200\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">S</text>\n  <text x=\"334\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">Équateur</text>\n  <text x=\"200\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" fill=\"#0F172A\" ></text>\n  <text x=\"98\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Parallèle</text>\n  <text x=\"302\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"10\" font-weight=\"700\" fill=\"#10B981\">Greenwich (vert)</text>\n  <rect x=\"390\" y=\"44\" width=\"300\" height=\"236\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"540\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Coordonnées approchées</text>\n  <text x=\"540\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Dakar : 14,7° N ; 17,4° O</text>\n  <text x=\"540\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Saint-Louis : 16,0° N ; 16,5° O</text>\n  <text x=\"540\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Ziguinchor : 12,6° N ; 16,3° O</text>\n  <text x=\"540\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Latitude : Nord ou Sud, de 0° à 90°</text>\n  <text x=\"540\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Longitude : Est ou Ouest, de 0° à 180°</text>\n  <text x=\"540\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">On écrit la latitude en premier</text>\n  <text x=\"540\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Plus au nord : latitude Nord plus grande</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "L'Équateur est le parallèle d'origine ($0°$) ; les parallèles sont les cercles parallèles à l'Équateur."
+          },
+          {
+            "num": 2,
+            "label": "Le méridien de Greenwich est le méridien d'origine ($0°$) ; les méridiens relient le pôle Nord au pôle Sud."
+          },
+          {
+            "num": 3,
+            "label": "La latitude se donne en premier, puis la longitude : Dakar est vers $14{,}7^\\circ$ N ; $17{,}4^\\circ$ O."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "6eme-svt-01-les-composantes-de-l-environnement",
     "niveau": "6eme",
     "serie": "Tronc Commun",

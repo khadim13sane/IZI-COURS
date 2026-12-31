@@ -1,0 +1,469 @@
+{
+  "id": "6eme-maths-17-les-aires",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "mathematiques",
+  "numero_chapitre": 17,
+  "titre_chapitre": "Les aires",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Distinguer le périmètre (contour) et l’aire (surface intérieure).",
+    "Convertir des unités d’aire, avec deux chiffres par colonne : $1\\ \\text{m}^2 = 100\\ \\text{dm}^2 = 10\\,000\\ \\text{cm}^2$.",
+    "Calculer l’aire d’un carré, d’un rectangle, d’un triangle et d’un disque, puis d’une figure composée."
+  ],
+  "prerequis": [
+    "Multiplication des nombres décimaux (chapitre 5).",
+    "Les polygones et leur périmètre (chapitre 16)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Combien font $8 \\times 6{,}5$ ?",
+      "options": [
+        "$52$",
+        "$48{,}5$",
+        "$14{,}5$",
+        "$520$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$8 \\times 6{,}5 = 52$."
+    },
+    {
+      "question": "Combien font $12 \\times 5 \\div 2$ ?",
+      "options": [
+        "$30$",
+        "$60$",
+        "$17$",
+        "$10$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$12 \\times 5 = 60$, puis $60 \\div 2 = 30$."
+    },
+    {
+      "question": "Le périmètre d'un carré de côté $5$ cm est :",
+      "options": [
+        "$20$ cm",
+        "$25$ cm",
+        "$10$ cm",
+        "$15$ cm"
+      ],
+      "correctIndex": 0,
+      "explanation": "$4 \\times 5 = 20$."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Notion d’aire et unités",
+      "introduction": [
+        "Quand on carrèle une salle de classe, on achète des carreaux pour couvrir le sol : on mesure une **surface**. Quand on clôture un champ, on mesure un **contour**. Ces deux mesures sont différentes, et il ne faut jamais les confondre."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Aire et périmètre",
+          "contenu": [
+            "L'**aire** d'une figure mesure l'étendue de sa surface intérieure. Le **périmètre** est la longueur de son contour. Un rectangle de $5$ cm sur $3$ cm a pour périmètre $2 \\times (5 + 3) = 16$ cm, et pour aire $5 \\times 3 = 15$ cm². Les deux résultats n'ont ni le même sens, ni la même unité : le périmètre s'écrit en cm, l'aire en cm².",
+            "Pour mesurer une aire, on choisit une unité de surface : le **carré unité**, un carré de $1$ cm de côté vaut $1$ cm². Compter les carreaux d'un quadrillage revient à mesurer l'aire : un rectangle qui contient $5$ colonnes de $3$ carreaux a une aire de $15$ carreaux.",
+            "Deux figures peuvent avoir le même périmètre et des aires différentes. Un rectangle de $6$ m sur $2$ m et un carré de $4$ m de côté ont tous deux un périmètre de $16$ m, mais le rectangle a une aire de $12$ m² et le carré une aire de $16$ m². À périmètre égal, c'est le carré qui entoure la plus grande surface.",
+            "À l'inverse, deux figures peuvent avoir la même aire et des contours différents. Un rectangle de $8$ m sur $3$ m et un rectangle de $6$ m sur $4$ m ont la même aire de $24$ m², mais leurs périmètres valent $22$ m et $20$ m. Pour comparer des surfaces, il faut donc toujours calculer l'aire, jamais se fier au contour."
+          ],
+          "attention": "Méthode et pièges fréquents : l'aire s'exprime en unités carrées (cm², m², ha), le périmètre en unités de longueur (cm, m). Avant de multiplier deux longueurs, vérifie qu'elles sont dans la même unité. Ne confonds pas $A = c \\times c$ (carré) avec $4 \\times c$ (périmètre du carré)."
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les unités d’aire et leurs conversions",
+          "contenu": [
+            "L'unité principale est le **mètre carré** (m²), aire d'un carré de $1$ m de côté. Comme $1$ m $= 10$ dm, un carré de $1$ m de côté contient $10 \\times 10 = 100$ carrés de $1$ dm de côté : on a donc $1$ m² $= 100$ dm² et $1$ m² $= 10\\,000$ cm². Dans le tableau de conversion des aires, **chaque unité occupe deux colonnes**, et on décale la virgule de deux rangs à chaque changement d'unité.",
+            "Pour les terrains, on utilise des unités agraires : l'**are** (a) vaut $100$ m² et l'**hectare** (ha) vaut $10\\,000$ m², soit un carré de $100$ m de côté. Dans la vallée du fleuve Sénégal, les rizières et les périmètres irrigués se mesurent en hectares.",
+            "Pour convertir, on place le nombre dans le tableau puis on lit le résultat. Par exemple $3{,}5$ m² $= 3{,}5 \\times 100 = 350$ dm², et $45\\,000$ m² $= 45\\,000 \\div 10\\,000 = 4{,}5$ ha. Quand on passe à une unité plus petite, on multiplie ; quand on passe à une unité plus grande, on divise."
+          ],
+          "tableau": {
+            "titre": "Unités d’aire",
+            "headers": [
+              "Unité",
+              "Équivalence en m²",
+              "Exemple concret"
+            ],
+            "rows": [
+              [
+                "1 km²",
+                "$1\\,000\\,000$ m² (100 ha)",
+                "un quartier ou une commune"
+              ],
+              [
+                "1 hm² = 1 ha",
+                "$10\\,000$ m²",
+                "un champ de 100 m sur 100 m"
+              ],
+              [
+                "1 dam² = 1 a",
+                "$100$ m²",
+                "une parcelle de 10 m sur 10 m"
+              ],
+              [
+                "1 m²",
+                "$100$ dm² $= 10\\,000$ cm²",
+                "le dessus d’une grande table"
+              ]
+            ]
+          },
+          "exemples_resolus": [
+            {
+              "titre": "Convertir des aires",
+              "enonce": "Convertir $240$ cm² en dm², puis $3{,}5$ m² en dm².",
+              "etapes": [
+                "On passe de cm² à dm², unité plus grande : on divise par $100$, donc $240 \\div 100 = 2{,}4$ dm².",
+                "On passe de m² à dm², unité plus petite : on multiplie par $100$, donc $3{,}5 \\times 100 = 350$ dm²."
+              ],
+              "conclusion": "$240$ cm² $= 2{,}4$ dm² et $3{,}5$ m² $= 350$ dm²."
+            }
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6e-maths-17-aires"
+      ]
+    },
+    {
+      "titre": "Aires des figures usuelles",
+      "introduction": [
+        "Pour calculer une aire, on applique une formule adaptée à la figure. Pour une figure complexe, on la découpe en figures simples, rectangles, carrés, triangles, dont on additionne les aires."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Carré, rectangle et triangle",
+          "contenu": [
+            "L'aire d'un **rectangle** de longueur $L$ et de largeur $l$ est $A = L \\times l$. L'aire d'un **carré** de côté $c$ est $A = c \\times c$, notée $c^2$. Une salle de classe de $8$ m sur $6{,}5$ m a donc une aire de $8 \\times 6{,}5 = 52$ m².",
+            "L'aire d'un **triangle** de base $b$ et de hauteur $h$ est $A = (b \\times h) \\div 2$. La **hauteur** est le segment issu d'un sommet et perpendiculaire à la base opposée, ou à son prolongement. Un triangle est la moitié d'un rectangle de même base et de même hauteur : c'est pourquoi on divise par $2$.",
+            "Pour un triangle rectangle, les deux côtés de l'angle droit servent de base et de hauteur : s'ils mesurent $6$ cm et $4$ cm, l'aire vaut $(6 \\times 4) \\div 2 = 12$ cm². Pour un triangle quelconque, on trace d'abord la hauteur avec l'équerre, on la mesure, puis on applique la formule.",
+            "Dans un calcul d'aire, il faut toujours vérifier l'unité du résultat. Un champ de $150$ m sur $80$ m a une aire de $150 \\times 80 = 12\\,000$ m², soit $1{,}2$ ha. Écrire $12\\,000$ m sans le carré serait une erreur."
+          ],
+          "attention": "Méthode et pièges fréquents : la hauteur d'un triangle n'est pas toujours un côté. Dans un triangle quelconque, c'est le segment perpendiculaire à la base, tracé à l'équerre. N'oublie pas de diviser par $2$ : sans la division, tu calcules l'aire du rectangle, pas celle du triangle.",
+          "formules": [
+            "A_{\\text{rectangle}} = L \\times l \\qquad A_{\\text{carré}} = c \\times c \\qquad A_{\\text{triangle}} = \\dfrac{b \\times h}{2}"
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Disque et figures composées",
+          "contenu": [
+            "L'aire d'un **disque** de rayon $R$ est $A = \\pi \\times R \\times R$, avec $\\pi \\approx 3{,}14$. Pour un disque de rayon $2$ m, $A \\approx 3{,}14 \\times 2 \\times 2 = 12{,}56$ m². Si on te donne le diamètre, on le divise d'abord par $2$ pour obtenir le rayon : un disque de diamètre $10$ cm a un rayon de $5$ cm et une aire d'environ $3{,}14 \\times 25 = 78{,}5$ cm².",
+            "Pour une **figure composée**, on la découpe en figures simples, on calcule chaque aire puis on les additionne. On peut aussi soustraire : l'aire d'une cour rectangulaire dont on retire un massif circulaire est l'aire du rectangle moins l'aire du disque.",
+            "Un jardin maraîcher est formé d'un rectangle de $40$ m sur $25$ m prolongé d'un triangle rectangle dont les côtés de l'angle droit mesurent $25$ m et $12$ m. Le rectangle a une aire de $40 \\times 25 = 1\\,000$ m², le triangle de $(25 \\times 12) \\div 2 = 150$ m², soit $1\\,150$ m² au total, ou $11{,}5$ ares."
+          ],
+          "formules": [
+            "A_{\\text{disque}} = \\pi \\times R \\times R \\qquad \\pi \\approx 3{,}14"
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Aire d’une figure composée",
+              "enonce": "Une cour est formée d'un rectangle de $20$ m sur $12$ m prolongé d'un triangle de base $12$ m et de hauteur $5$ m. Calculer l'aire totale.",
+              "etapes": [
+                "Aire du rectangle : $20 \\times 12 = 240$ m².",
+                "Aire du triangle : $(12 \\times 5) \\div 2 = 30$ m².",
+                "On additionne : $240 + 30 = 270$ m²."
+              ],
+              "conclusion": "L'aire totale de la cour est $270$ m²."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Conversions",
+      "enonce": "Convertir : a) $3{,}5$ m² en dm² ; b) $45\\,000$ m² en ha ; c) $240$ cm² en dm².",
+      "corrige_etapes": [
+        "a) On passe à une unité plus petite : $3{,}5 \\times 100 = 350$ dm².",
+        "b) $1$ ha $= 10\\,000$ m², donc $45\\,000 \\div 10\\,000 = 4{,}5$ ha.",
+        "c) On passe à une unité plus grande : $240 \\div 100 = 2{,}4$ dm²."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Une salle de classe",
+      "enonce": "Une salle de classe mesure $8$ m de long et $6{,}5$ m de large. Calculer son aire, puis son périmètre.",
+      "corrige_etapes": [
+        "Aire : $A = 8 \\times 6{,}5 = 52$ m².",
+        "Périmètre : $P = 2 \\times (8 + 6{,}5) = 2 \\times 14{,}5 = 29$ m.",
+        "L'aire s'exprime en m² et le périmètre en m : ce sont deux mesures différentes."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Triangle et disque",
+      "enonce": "Calculer l'aire d'un triangle de base $6$ cm et de hauteur $4$ cm, puis l'aire approchée d'un disque de rayon $3$ cm (avec $\\pi \\approx 3{,}14$).",
+      "corrige_etapes": [
+        "Triangle : $A = (6 \\times 4) \\div 2 = 24 \\div 2 = 12$ cm².",
+        "Disque : $A \\approx 3{,}14 \\times 3 \\times 3 = 3{,}14 \\times 9 = 28{,}26$ cm².",
+        "Les deux résultats s'écrivent en cm², unité d'aire."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Une cour composée",
+      "enonce": "Une cour a la forme d'un rectangle de $20$ m sur $12$ m prolongé d'un triangle de base $12$ m et de hauteur $5$ m. 1) Calculer l'aire du rectangle. 2) Calculer l'aire du triangle. 3) En déduire l'aire totale.",
+      "corrige_etapes": [
+        "1) Rectangle : $20 \\times 12 = 240$ m².",
+        "2) Triangle : $(12 \\times 5) \\div 2 = 30$ m².",
+        "3) Aire totale : $240 + 30 = 270$ m²."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Même périmètre, aires différentes",
+      "enonce": "Un rectangle de $6$ m sur $2$ m et un carré de $4$ m de côté ont-ils le même périmètre ? la même aire ? Conclure.",
+      "corrige_etapes": [
+        "Rectangle : $P = 2 \\times (6 + 2) = 16$ m et $A = 6 \\times 2 = 12$ m².",
+        "Carré : $P = 4 \\times 4 = 16$ m et $A = 4 \\times 4 = 16$ m².",
+        "Ils ont le même périmètre mais des aires différentes : deux figures de même contour peuvent avoir des surfaces différentes."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Un champ dans les Niayes",
+      "enonce": "Un maraîcher des Niayes cultive un champ rectangulaire de $150$ m de long et $80$ m de large. Il réserve un carré de $30$ m de côté à sa pépinière. 1) Calculer l'aire du champ en m², puis en hectares. 2) Calculer l'aire de la pépinière, puis l'aire restante pour les légumes. 3) Il loue ce champ $100\\,000$ FCFA par hectare et par an : quel loyer annuel paie-t-il ?",
+      "corrige_etapes": [
+        "1) Aire du champ : $150 \\times 80 = 12\\,000$ m². Comme $1$ ha $= 10\\,000$ m², cela fait $12\\,000 \\div 10\\,000 = 1{,}2$ ha.",
+        "2) Pépinière : $30 \\times 30 = 900$ m². Aire pour les légumes : $12\\,000 - 900 = 11\\,100$ m².",
+        "3) Loyer : $1{,}2 \\times 100\\,000 = 120\\,000$ FCFA par an."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Combien vaut $1$ m² en cm² ?",
+      "options": [
+        "$10\\,000$ cm²",
+        "$100$ cm²",
+        "$1\\,000$ cm²",
+        "$1\\,000\\,000$ cm²"
+      ],
+      "correctIndex": 0,
+      "explanation": "$100 \\times 100 = 10\\,000$."
+    },
+    {
+      "question": "L'aire d'un triangle rectangle dont les côtés de l'angle droit mesurent $6$ cm et $5$ cm est :",
+      "options": [
+        "$15$ cm²",
+        "$30$ cm²",
+        "$11$ cm²",
+        "$22$ cm²"
+      ],
+      "correctIndex": 0,
+      "explanation": "$(6 \\times 5) \\div 2 = 15$."
+    },
+    {
+      "question": "Un champ carré de $100$ m de côté a pour aire :",
+      "options": [
+        "$10\\,000$ m² soit $1$ ha",
+        "$400$ m²",
+        "$1\\,000$ m²",
+        "$200$ m²"
+      ],
+      "correctIndex": 0,
+      "explanation": "$100 \\times 100 = 10\\,000$ m² $= 1$ ha."
+    },
+    {
+      "question": "L'aire approchée d'un disque de rayon $3$ cm est :",
+      "options": [
+        "$28{,}26$ cm²",
+        "$18{,}84$ cm²",
+        "$9{,}42$ cm²",
+        "$12$ cm²"
+      ],
+      "correctIndex": 0,
+      "explanation": "$3{,}14 \\times 9 = 28{,}26$."
+    },
+    {
+      "question": "Le périmètre mesure :",
+      "options": [
+        "le contour d’une figure",
+        "la surface d’une figure",
+        "le volume d’un solide",
+        "la hauteur d’un triangle"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le périmètre est la longueur du contour."
+    },
+    {
+      "question": "Combien vaut $1$ ha en m² ?",
+      "options": [
+        "$10\\,000$ m²",
+        "$100$ m²",
+        "$1\\,000$ m²",
+        "$1\\,000\\,000$ m²"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un hectare est un carré de 100 m de côté."
+    },
+    {
+      "question": "L'aire d'un rectangle de $8$ m sur $3{,}5$ m est :",
+      "options": [
+        "$28$ m²",
+        "$11{,}5$ m²",
+        "$23$ m²",
+        "$280$ m²"
+      ],
+      "correctIndex": 0,
+      "explanation": "$8 \\times 3{,}5 = 28$."
+    },
+    {
+      "question": "Convertir $240$ cm² en dm² donne :",
+      "options": [
+        "$2{,}4$ dm²",
+        "$24$ dm²",
+        "$24\\,000$ dm²",
+        "$0{,}24$ dm²"
+      ],
+      "correctIndex": 0,
+      "explanation": "$240 \\div 100 = 2{,}4$."
+    },
+    {
+      "question": "Dans la formule de l'aire d'un triangle, on :",
+      "options": [
+        "divise le produit par 2",
+        "additionne base et hauteur",
+        "multiplie par 2",
+        "divise par 4"
+      ],
+      "correctIndex": 0,
+      "explanation": "$A = (b \\times h) \\div 2$."
+    },
+    {
+      "question": "L'aire d'un carré de côté $5$ cm est :",
+      "options": [
+        "$25$ cm²",
+        "$20$ cm²",
+        "$10$ cm²",
+        "$25$ cm"
+      ],
+      "correctIndex": 0,
+      "explanation": "$5 \\times 5 = 25$ cm²."
+    },
+    {
+      "question": "Un disque de diamètre $10$ cm a pour rayon :",
+      "options": [
+        "$5$ cm",
+        "$10$ cm",
+        "$20$ cm",
+        "$2$ cm"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le rayon est la moitié du diamètre."
+    }
+  ],
+  "fiche_memo": [
+    "Aire rectangle = L × l ; aire carré = c × c.",
+    "Aire triangle = (b × h) ÷ 2.",
+    "Aire disque = π × R × R, avec π ≈ 3,14.",
+    "1 m² = 100 dm² = 10 000 cm² ; 1 ha = 10 000 m².",
+    "Même unité pour toutes les longueurs avant de multiplier.",
+    "Figure composée : découper, calculer, additionner."
+  ],
+  "lexique": [
+    {
+      "terme": "Aire",
+      "definition": "Mesure de la surface intérieure d’une figure fermée."
+    },
+    {
+      "terme": "Périmètre",
+      "definition": "Longueur du contour d’une figure."
+    },
+    {
+      "terme": "Hectare (ha)",
+      "definition": "Unité agraire valant 10 000 m²."
+    },
+    {
+      "terme": "Hauteur",
+      "definition": "Segment perpendiculaire à la base issu du sommet opposé."
+    },
+    {
+      "terme": "Rayon",
+      "definition": "Distance du centre d’un disque à un point de son contour."
+    },
+    {
+      "terme": "Figure composée",
+      "definition": "Figure formée de plusieurs figures simples."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Aire",
+      "front": "Quelle est l’aire d’un rectangle ?",
+      "back": "Longueur fois largeur."
+    },
+    {
+      "tag": "Triangle",
+      "front": "Quelle est l’aire d’un triangle ?",
+      "back": "Base fois hauteur, divisé par 2."
+    },
+    {
+      "tag": "Disque",
+      "front": "Quelle est l’aire d’un disque ?",
+      "back": "π fois rayon fois rayon."
+    },
+    {
+      "tag": "Unités",
+      "front": "Combien de dm² dans 1 m² ?",
+      "back": "100 dm²."
+    },
+    {
+      "tag": "Hectare",
+      "front": "Combien de m² dans 1 hectare ?",
+      "back": "10 000 m²."
+    },
+    {
+      "tag": "Piège",
+      "front": "Quelle précaution avant de multiplier deux longueurs ?",
+      "back": "Les exprimer dans la même unité."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Activités géométriques",
+  "resume_court": "Distinguer périmètre et aire, convertir les unités d’aire, et calculer l’aire d’un carré, d’un rectangle, d’un triangle, d’un disque et d’une figure composée.",
+  "schemas": [
+    {
+      "id": "6e-maths-17-aires",
+      "titre": "Aire par carreaux, triangle et formules",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Aire d’un rectangle par carreaux, aire d’un triangle et formules d’aire\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Mesurer une surface</text>\n  <rect x=\"30\" y=\"38\" width=\"340\" height=\"242\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"60\" y=\"76\" width=\"150\" height=\"90\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2.5\"/><line x1=\"60\" y1=\"76\" x2=\"60\" y2=\"166\" stroke=\"#3B82F6\" stroke-width=\"1\"/><line x1=\"90\" y1=\"76\" x2=\"90\" y2=\"166\" stroke=\"#3B82F6\" stroke-width=\"1\"/><line x1=\"120\" y1=\"76\" x2=\"120\" y2=\"166\" stroke=\"#3B82F6\" stroke-width=\"1\"/><line x1=\"150\" y1=\"76\" x2=\"150\" y2=\"166\" stroke=\"#3B82F6\" stroke-width=\"1\"/><line x1=\"180\" y1=\"76\" x2=\"180\" y2=\"166\" stroke=\"#3B82F6\" stroke-width=\"1\"/><line x1=\"210\" y1=\"76\" x2=\"210\" y2=\"166\" stroke=\"#3B82F6\" stroke-width=\"1\"/><line x1=\"60\" y1=\"76\" x2=\"210\" y2=\"76\" stroke=\"#3B82F6\" stroke-width=\"1\"/><line x1=\"60\" y1=\"106\" x2=\"210\" y2=\"106\" stroke=\"#3B82F6\" stroke-width=\"1\"/><line x1=\"60\" y1=\"136\" x2=\"210\" y2=\"136\" stroke=\"#3B82F6\" stroke-width=\"1\"/><line x1=\"60\" y1=\"166\" x2=\"210\" y2=\"166\" stroke=\"#3B82F6\" stroke-width=\"1\"/>\n  <text x=\"135\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">5 colonnes de 3 carreaux</text>\n  <text x=\"135\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#3B82F6\">A = 5 × 3 = 15 carreaux</text>\n  <rect x=\"236\" y=\"76\" width=\"100\" height=\"90\" fill=\"none\" stroke=\"#0F172A\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/>\n  <polygon points=\"236,166 336,166 236,76\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2.5\"/>\n  <text x=\"286\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Triangle rectangle</text>\n  <text x=\"286\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">moitié du rectangle</text>\n  <text x=\"200\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Un carreau = 1 unité d’aire</text>\n  <text x=\"200\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Le périmètre mesure le contour, l’aire la surface</text>\n  <rect x=\"390\" y=\"44\" width=\"300\" height=\"236\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"540\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Formules d’aire</text>\n  <text x=\"540\" y=\"94\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Carré : A = c × c</text>\n  <text x=\"540\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Rectangle : A = L × l</text>\n  <text x=\"540\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Triangle : A = (b × h) ÷ 2</text>\n  <text x=\"540\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Disque : A = π × R × R</text>\n  <text x=\"540\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">1 ha = 10 000 m²</text>\n  <text x=\"540\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">1 m² = 100 dm² = 10 000 cm²</text>\n  <text x=\"540\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Même unité avant de multiplier</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Un rectangle de $5$ colonnes de $3$ carreaux a une aire de $5 \\times 3 = 15$ carreaux."
+        },
+        {
+          "num": 2,
+          "label": "Un triangle rectangle est la moitié du rectangle de même base et de même hauteur."
+        },
+        {
+          "num": 3,
+          "label": "Chaque unité d'aire occupe deux colonnes : $1\\ \\text{m}^2 = 100\\ \\text{dm}^2$ et $1\\ \\text{ha} = 10\\,000\\ \\text{m}^2$."
+        }
+      ]
+    }
+  ]
+}
