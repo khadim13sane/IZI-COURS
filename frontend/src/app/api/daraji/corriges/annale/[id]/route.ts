@@ -27,7 +27,7 @@ export async function GET(
       return NextResponse.json(
         {
           error: 'PASS_REQUIRED',
-          message: 'Les corrigés des annales sont réservés au Pass Daraji.',
+          message: 'Les corrigés des annales sont réservés au Pass Daradji.',
         },
         { status: 403, headers: NO_STORE },
       );

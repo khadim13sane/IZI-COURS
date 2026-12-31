@@ -80,7 +80,7 @@ export async function POST(req: NextRequest): Promise<NextResponse> {
 
     if (!(await canUseAssistant(auth.user.sub))) {
       return NextResponse.json(
-        { error: 'PASS_REQUIRED', message: 'L’assistant Daraji est réservé au Pass Daraji.' },
+        { error: 'PASS_REQUIRED', message: 'L’assistant Daradji est réservé au Pass Daradji.' },
         { status: 403 },
       );
     }
