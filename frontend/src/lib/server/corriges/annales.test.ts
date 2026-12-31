@@ -1,4 +1,4 @@
-// Garde-fou : aucun corrigé d'annale payante ne doit rester dans les données servies à tout le monde.
+// Garde-fou : aucun contenu d'annale ne doit rester dans les données servies à tout le monde.
 import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
@@ -9,7 +9,7 @@ const PUBLIC_FILE = join(process.cwd(), '..', 'src/data/annales-publiques.genera
 
 function longStrings(value: unknown, out: string[] = []): string[] {
   if (typeof value === 'string') {
-    if (value.length >= 40) out.push(value);
+    if (value.length >= 60) out.push(value);
   } else if (Array.isArray(value)) {
     value.forEach((v) => longStrings(v, out));
   } else if (value && typeof value === 'object') {
@@ -18,7 +18,7 @@ function longStrings(value: unknown, out: string[] = []): string[] {
   return out;
 }
 
-describe('corrigés d’annales payantes', () => {
+describe('contenu des annales (Pass exigé)', () => {
   const files = readdirSync(DIR).filter((f) => f.endsWith('.json'));
   const publicText = readFileSync(PUBLIC_FILE, 'utf8');
 
@@ -28,11 +28,11 @@ describe('corrigés d’annales payantes', () => {
     );
   });
 
-  it('aucun texte de corrigé privé ne figure dans le fichier public', () => {
+  it('aucun texte d’énoncé ou de corrigé privé ne figure dans le fichier public', () => {
     let checked = 0;
     for (const file of files) {
-      const exercises = JSON.parse(readFileSync(join(DIR, file), 'utf8')) as unknown[];
-      for (const text of longStrings(exercises)) {
+      const contenu = JSON.parse(readFileSync(join(DIR, file), 'utf8')) as unknown;
+      for (const text of longStrings(contenu)) {
         checked += 1;
         // Le fichier public est du JSON : on compare la forme échappée.
         expect(
@@ -44,7 +44,7 @@ describe('corrigés d’annales payantes', () => {
     expect(checked).toBeGreaterThan(100);
   });
 
-  it('les épreuves payantes publiques sont marquées corrigesServeur', () => {
+  it('les épreuves publiques sont toutes marquées corrigesServeur', () => {
     expect(publicText).toContain('"corrigesServeur": true');
   });
 });

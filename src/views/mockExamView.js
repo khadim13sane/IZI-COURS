@@ -5,6 +5,9 @@ import { showToast } from '../components/toast.js';
 import { escapeHtml, validateImageFile, sanitizeImageDataUrl } from '../utils/dom.js';
 import { formatExerciseContent } from '../utils/mathFormat.js';
 import { saveMockExamResultCloud } from '../lib/cloud.js';
+import { withCorrections, loadAnnaleCorrections } from '../lib/corriges.js';
+import { hasActivePass } from '../lib/passAccess.js';
+import { openPassPaywallModal } from '../components/passPaywallModal.js';
 
 let mockExamTimerId = null;
 
@@ -61,11 +64,11 @@ function getSubjectsForExam(exam) {
 function getPaperForSelection(exam, subjectId, preferredPaperId = '') {
   if (preferredPaperId) {
     const exact = ANNALES_PAPERS.find((p) => p.id === preferredPaperId);
-    if (exact) return exact;
+    if (exact) return withCorrections(exact);
   }
   const papers = getPapersForExam(exam);
   const bySubject = papers.filter((p) => p.subjectId === subjectId);
-  return bySubject[0] || papers[0] || ANNALES_PAPERS[0];
+  return withCorrections(bySubject[0] || papers[0] || ANNALES_PAPERS[0]);
 }
 
 function estimateInitialExerciseScore(ex, response) {
@@ -600,7 +603,22 @@ export function bindMockExamView(container, store, params = {}, rerender = () =>
       });
     });
 
-    container.querySelector('#mock-exam-start-btn')?.addEventListener('click', () => {
+    container.querySelector('#mock-exam-start-btn')?.addEventListener('click', async () => {
+      // Les énoncés d'annales sont servis par izikit (Pass exigé) : chargement avant de démarrer.
+      if ((paper.exercises || []).some((ex) => !ex.questions && !ex.statement && !ex.intro)) {
+        if (!hasActivePass()) {
+          openPassPaywallModal({ feature: 'les annales et l’examen blanc' });
+          return;
+        }
+        const outcome = await loadAnnaleCorrections(paper.id);
+        if (outcome !== 'ok') {
+          showToast('Impossible de charger l’annale pour le moment.');
+          return;
+        }
+        showToast('Annale chargée : appuie de nouveau sur Démarrer.');
+        rerender();
+        return;
+      }
       const durationSec =
         activeSession.format === 'express' ? 20 * 60 : (Number(paper.durationMinutes) || 120) * 60;
       activeSession.step = 'running';

@@ -9,7 +9,7 @@ const STEPS = [
   },
   {
     title: 'Retrouve DaradjiSN, connecté.',
-    text: 'Tu reviens sur la page où tu étais, avec ton compte actif. Les cours, les fiches mémo et un quiz par chapitre sont gratuits. Le Pass n’est nécessaire que pour l’Assistant, les corrigés de TD et les corrigés d’annales.'
+    text: 'Tu reviens sur la page où tu étais, avec ton compte actif. Les cours, les fiches mémo et un quiz par chapitre sont gratuits. Le Pass n’est nécessaire que pour l’Assistant, les corrigés de TD et les annales (sujets et corrigés).'
   }
 ];
 

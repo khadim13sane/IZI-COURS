@@ -515,11 +515,11 @@ for (const e of ['bfem', 'bac']) {
         ['Barème', p.totalPoints ? `${p.totalPoints} points` : '']
       ].filter(([, v]) => v);
       const isPdf = p.format === 'official-pdf';
-      const hasCorr = Boolean(p.correctionPdfUrl);
+      const hasCorr = Boolean(p.hasCorrectionPdf);
       const isTrain = !isPdf && /entraînement/i.test(`${p.sourceNotice || ''} ${p.statusLabel || ''}`);
       const desc = isPdf
-        ? clip(`${eName} ${sLabel} ${p.year}${paperSeries(p) ? `, ${paperSeries(p)}` : ''} : sujet officiel de l’Office du Baccalauréat${hasCorr ? ' avec son corrigé officiel' : ''}, à consulter gratuitement dans l’application.`, 158)
-        : clip(`${eName} ${sLabel} ${p.year}${paperSeries(p) ? `, ${paperSeries(p)}` : ''} : ${isTrain ? 'sujet d’entraînement type, non officiel, rédigé par DaradjiSN, ' : 'sujet d’examen '}en ${(p.exercises || []).length} exercices${p.durationLabel ? `, durée ${p.durationLabel}` : ''}. Corrigé détaillé dans l’application.`, 158);
+        ? clip(`${eName} ${sLabel} ${p.year}${paperSeries(p) ? `, ${paperSeries(p)}` : ''} : sujet officiel de l’Office du Baccalauréat${hasCorr ? ' avec son corrigé officiel' : ''}, à consulter dans l’application avec le Pass.`, 158)
+        : clip(`${eName} ${sLabel} ${p.year}${paperSeries(p) ? `, ${paperSeries(p)}` : ''} : ${isTrain ? 'sujet d’entraînement type, non officiel, rédigé par DaradjiSN, ' : 'sujet d’examen '}en ${(p.exercises || []).length} exercices${p.durationLabel ? `, durée ${p.durationLabel}` : ''}. Sujet et corrigé dans l’application avec le Pass.`, 158);
       await emitTop(
         ANN_OUT,
         [e, sl, p.id],
@@ -547,7 +547,7 @@ for (const e of ['bfem', 'bac']) {
           ],
           body: `<ul class="seo-facts">${facts.map(([k, v]) => `<li><strong>${esc(k)}</strong> : ${esc(v)}</li>`).join('')}</ul>
 ${(p.exercises || []).length ? `<h2>Plan de l’épreuve</h2><ol>${p.exercises.map((x) => `<li>${esc(plain(x.title))}${x.points ? ` <em>(${esc(x.points)} pts)</em>` : ''}</li>`).join('')}</ol>` : ''}
-${isPdf ? `<p>Sujet officiel publié par l’Office du Baccalauréat (UCAD), consultable gratuitement dans l’application. ${hasCorr ? 'Le corrigé officiel est disponible avec le sujet.' : 'Aucun corrigé officiel n’est référencé pour cette épreuve.'}</p>` : `<p>Le sujet complet s’ouvre dans l’application ; le corrigé détaillé est réservé aux détenteurs du Pass ${SITE_NAME}.</p>`}
+${isPdf ? `<p>Sujet officiel publié par l’Office du Baccalauréat (UCAD), consultable dans l’application avec le Pass. ${hasCorr ? 'Le corrigé officiel est disponible avec le sujet.' : 'Aucun corrigé officiel n’est référencé pour cette épreuve.'}</p>` : `<p>Le sujet complet et son corrigé s’ouvrent dans l’application, réservés aux détenteurs du Pass ${SITE_NAME}.</p>`}
 <p><a class="seo-cta" href="${appUrl(`/annales/${p.id}`)}">Ouvrir ce sujet dans l’application</a></p>`
         })
       );

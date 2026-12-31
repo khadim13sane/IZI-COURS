@@ -1,7 +1,7 @@
-// GET /api/daraji/corriges/annale/:id — corrigés d'une annale payante.
-// Les corrigés ne sont plus dans le code servi à tout le monde : ils sont lus ici, après
+// GET /api/daraji/corriges/annale/:id — contenu d'une annale (énoncés, corrigés, liens PDF).
+// Rien de tout cela n'est dans le code servi à tout le monde : c'est lu ici, après
 // vérification serveur du Pass (ou du rôle admin). Réponse jamais mise en cache.
-// Générés par scripts/split-annales-corriges.mjs (un JSON par épreuve, aligné sur ses exercices).
+// Générés par scripts/split-annales-corriges.mjs (un JSON { exercises, meta } par épreuve, exercises aligné sur les exercices publics).
 export const runtime = 'nodejs';
 
 import 'server-only';
@@ -27,7 +27,7 @@ export async function GET(
       return NextResponse.json(
         {
           error: 'PASS_REQUIRED',
-          message: 'Les corrigés des annales sont réservés au Pass Daradji.',
+          message: 'Les annales sont réservées au Pass Daradji.',
         },
         { status: 403, headers: NO_STORE },
       );
@@ -37,8 +37,8 @@ export async function GET(
     if (!ID_SHAPE.test(id) || !Object.hasOwn(ANNALE_CORRIGES_LOADERS, id)) {
       return NextResponse.json({ error: 'NOT_FOUND' }, { status: 404, headers: NO_STORE });
     }
-    const loader = ANNALE_CORRIGES_LOADERS[id] as () => Promise<{ default: unknown[] }>;
+    const loader = ANNALE_CORRIGES_LOADERS[id] as () => Promise<{ default: { exercises: unknown[]; meta: Record<string, unknown> } }>;
     const mod = await loader();
-    return NextResponse.json({ paperId: id, exercises: mod.default }, { headers: NO_STORE });
+    return NextResponse.json({ paperId: id, exercises: mod.default.exercises, meta: mod.default.meta }, { headers: NO_STORE });
   });
 }

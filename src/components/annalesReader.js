@@ -675,7 +675,8 @@ function renderCorrectionExerciseBlock(paper, ex, idx) {
 export function renderAnnalesReader(rawPaperId) {
   clearAnnaleExamTimer();
   const paperId = resolveAnnaleId(rawPaperId);
-  const paper = ANNALES_PAPERS.find((p) => p.id === paperId);
+  const rawPaper = ANNALES_PAPERS.find((p) => p.id === paperId);
+  const paper = rawPaper ? withCorrections(rawPaper) : rawPaper;
   if (!paper) {
     return `
       <div class="container section">
@@ -694,7 +695,7 @@ export function renderAnnalesReader(rawPaperId) {
   const isOffline = isAnnaleOffline(paper.id);
   const adminBypass = isAdminBypassActive();
   const userHasPass = hasActivePass();
-  const canUnlockFreely = adminBypass || Boolean(paper.isFree) || userHasPass;
+  const canUnlockFreely = adminBypass || userHasPass;
   const showCorrection = adminBypass || (canUnlockFreely && isAnnaleUnlocked(paper.id));
 
   const isOfficialPdf = paper.format === 'official-pdf';
@@ -710,6 +711,40 @@ export function renderAnnalesReader(rawPaperId) {
       : 'Sujet d’entraînement type BAC · Corrigé DaradjiSN');
   const annalesBackHref = `#/classe/${encodeURIComponent(classId)}/${encodeURIComponent(subjectSlug === 'histoire-geo' ? 'histoire' : subjectSlug)}/annales`;
   const durationBtnLabel = formatChrono((paper.durationMinutes || 120) * 60).slice(0, 5).replace(':', 'h');
+
+  // Annales réservées au Pass : tant que le contenu n'est pas chargé depuis le serveur, on n'affiche que le catalogue.
+  if (needsServerCorrections(rawPaper) && !getCachedCorrections(rawPaper.id)) {
+    const entitled = hasActivePass();
+    return `
+      <div class="ar-root" id="ar-root" data-paper-id="${escapeHtml(paper.id)}">
+        <div class="container">
+          ${renderBreadcrumb([
+            { label: 'Accueil', href: '#/' },
+            { label: classLabel, href: `#/classe/${encodeURIComponent(classId)}` },
+            { label: 'Annales', href: annalesBackHref },
+            { label: `${paper.exam} ${paper.year}` }
+          ])}
+          <article class="ar-sheet" id="ar-sheet" data-ar-gate="${entitled ? 'load' : 'locked'}">
+            <h1>${escapeHtml(paper.title)}</h1>
+            <p class="muted">${escapeHtml(paper.exam)} ${escapeHtml(String(paper.year))} · ${escapeHtml(paper.subjectLabel)}</p>
+            <div class="ar-locked-card" data-ar-gate-box role="status" aria-live="polite">
+              ${
+                entitled
+                  ? '<p class="muted">Chargement de l’annale…</p>'
+                  : `<div class="ar-locked-overlay">
+                      <span class="ar-lock-icon" aria-hidden="true">${renderIcon('lock', { size: 22 })}</span>
+                      <h3>Annale réservée au Pass Daradji</h3>
+                      <p>Les sujets et leurs corrigés des annales BFEM et Bac sont inclus dans le Pass.</p>
+                      <button type="button" class="btn btn-primary btn-sm" data-ar-gate-pass>Découvrir le Pass</button>
+                    </div>`
+              }
+            </div>
+            <a href="${annalesBackHref}" class="btn btn-outline btn-sm" style="align-self:flex-start;">Retour aux annales</a>
+          </article>
+        </div>
+      </div>
+    `;
+  }
 
   return `
     <div class="ar-root" id="ar-root" data-paper-id="${escapeHtml(paper.id)}" data-duration-sec="${(paper.durationMinutes || 120) * 60}">
@@ -968,6 +1003,38 @@ export function bindAnnalesReader(container, renderApp, paperId) {
   const sheet = container.querySelector('#ar-sheet');
   if (!root || !sheet) return;
   bindReportButtons(container);
+
+  // Annale pas encore chargée : porte d'accès (Pass) ou chargement depuis le serveur.
+  if (sheet.dataset.arGate) {
+    const box = sheet.querySelector('[data-ar-gate-box]');
+    const askPass = () => openPassPaywallModal({ feature: 'les annales BFEM et Bac' });
+    if (sheet.dataset.arGate === 'locked') {
+      box?.querySelector('[data-ar-gate-pass]')?.addEventListener('click', askPass);
+      return;
+    }
+    const run = () => {
+      if (box) box.innerHTML = '<p class="muted">Chargement de l’annale…</p>';
+      loadAnnaleCorrections(paperId).then((outcome) => {
+        if (!sheet.isConnected) return;
+        if (outcome === 'ok') return renderApp();
+        const retry = '<button type="button" class="btn btn-outline btn-sm" data-ar-gate-retry>Réessayer</button>';
+        if (outcome === 'login') {
+          box.innerHTML = '<p><strong>Connecte-toi pour lire cette annale.</strong></p><button type="button" class="btn btn-primary btn-sm" data-ar-gate-login>Se connecter</button>';
+          box.querySelector('[data-ar-gate-login]')?.addEventListener('click', () => openAuthModal());
+        } else if (outcome === 'pass') {
+          box.innerHTML = '<p><strong>Cette annale est réservée au Pass Daradji.</strong></p><button type="button" class="btn btn-primary btn-sm" data-ar-gate-pass>Découvrir le Pass</button>';
+          box.querySelector('[data-ar-gate-pass]')?.addEventListener('click', askPass);
+        } else if (outcome === 'missing') {
+          box.innerHTML = '<p class="muted">Cette annale n’est pas disponible.</p>';
+        } else {
+          box.innerHTML = `<p class="muted">Impossible de charger l’annale (connexion requise).</p>${retry}`;
+          box.querySelector('[data-ar-gate-retry]')?.addEventListener('click', run);
+        }
+      });
+    };
+    run();
+    return;
+  }
 
   const paper = ANNALES_PAPERS.find((p) => p.id === paperId);
   if (paper) {
