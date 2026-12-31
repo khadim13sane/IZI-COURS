@@ -306,7 +306,7 @@ export function renderHomeView(store) {
                   <div class="stack-sm" style="margin-top:0.4rem;">
                     <div class="class-meta-row">
                       <span class="muted">${cls.subjects.length} matières</span>
-                      <span class="muted">${stats.total} ressource${stats.total > 1 ? 's' : ''}</span>
+                      <span class="muted">${stats.total} leçon${stats.total > 1 ? 's' : ''}</span>
                     </div>
                     <a href="#/classe/${encodeURIComponent(cls.id)}" class="btn btn-primary" aria-label="Voir les matières de ${escapeHtml(cls.name)}">
                       Voir les matières

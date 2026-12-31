@@ -238,6 +238,24 @@ class DarajiStore {
   /**
    * Compte les ressources disponibles pour une classe/matière/catégorie.
    */
+  /** Un chapitre = une leçon de la catégorie « cours », hors démonstrations. Source unique des nombres de leçons affichés. */
+  isChapter(lesson) {
+    return (lesson.categoryId || 'cours') === 'cours' && !lesson.isDemo;
+  }
+
+  getChapters(classId, subjectId) {
+    return this.state.lessons.filter(
+      (l) =>
+        this.isChapter(l) &&
+        (!classId || l.classId === classId) &&
+        (!subjectId || l.subjectId === subjectId)
+    );
+  }
+
+  countChapters(classId, subjectId) {
+    return this.getChapters(classId, subjectId).length;
+  }
+
   countResources(classId, subjectId, categoryId) {
     return this.state.lessons.filter(
       (l) =>
@@ -248,9 +266,7 @@ class DarajiStore {
   }
 
   getProgressStats(classId = null) {
-    const scope = classId
-      ? this.state.lessons.filter((l) => l.classId === classId)
-      : this.state.lessons;
+    const scope = this.getChapters(classId);
     const total = scope.length || 1;
     const completed = scope.filter((l) => this.state.completedLessons.includes(l.id)).length;
     return {

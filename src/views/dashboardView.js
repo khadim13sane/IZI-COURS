@@ -129,7 +129,7 @@ export function renderDashboardView(store) {
   });
   const quizAvg = quizPercents.length ? Math.round(quizPercents.reduce((a, b) => a + b, 0) / quizPercents.length) : null;
   const activeDays = new Set(quizEntries.map((q) => (q.updatedAt ? String(q.updatedAt).slice(0, 10) : '')).filter(Boolean)).size;
-  const doneCount = (state.completedLessons || []).length;
+  const doneCount = store.getProgressStats().completed;
   const parentSummary = `Bilan Daradji de ${realFirstName(profile) || firstName || 'l’élève'} (${cls.name}) : ${doneCount} leçon(s) terminée(s), moyenne quiz ${quizAvg != null ? `${quizAvg}%` : 'aucun quiz encore'}, ${activeDays} jour(s) actif(s).`;
   const fullName = realFullName(profile) || firstName || 'Élève';
 
@@ -173,7 +173,7 @@ export function renderDashboardView(store) {
           <section class="dash-card dash-progress">
             <span class="dash-label">Progression</span>
             <div class="dash-ring" style="--p:${stats.percent};"><strong>${stats.percent}%</strong><small>global</small></div>
-            <p class="dash-sub">${stats.completed} chapitre${stats.completed > 1 ? 's' : ''} vu${stats.completed > 1 ? 's' : ''} sur ${stats.total}</p>
+            <p class="dash-sub">${stats.completed} leçon${stats.completed > 1 ? 's' : ''} vue${stats.completed > 1 ? 's' : ''} sur ${stats.total}</p>
           </section>
 
           <section class="dash-card dash-subjects">

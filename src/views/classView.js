@@ -10,7 +10,7 @@ const CLASS_HERO_CONFIG = {
     sticker: '6e',
     titleLight: 'Tout le programme pour bien démarrer ',
     titleBold: 'ta 6ème !',
-    featuredTitle: 'RÉVISE TOUTE TA 6ÈME AVEC DARAJI+',
+    featuredTitle: 'RÉVISE TOUTE TA 6ÈME AVEC DARADJISN',
     featuredMeta: 'Cours, TD verrouillés & Quiz illimités',
     featuredHref: '#/tarifs'
   },
@@ -18,7 +18,7 @@ const CLASS_HERO_CONFIG = {
     sticker: '5e',
     titleLight: 'Tout le programme pour consolider ',
     titleBold: 'ta 5ème !',
-    featuredTitle: 'RÉVISE TOUTE TA 5ÈME AVEC DARAJI+',
+    featuredTitle: 'RÉVISE TOUTE TA 5ÈME AVEC DARADJISN',
     featuredMeta: 'Cours, TD verrouillés & Quiz illimités',
     featuredHref: '#/tarifs'
   },
@@ -26,7 +26,7 @@ const CLASS_HERO_CONFIG = {
     sticker: '4e',
     titleLight: 'Tout le programme pour réussir ',
     titleBold: 'ta 4ème !',
-    featuredTitle: 'RÉVISE TOUTE TA 4ÈME AVEC DARAJI+',
+    featuredTitle: 'RÉVISE TOUTE TA 4ÈME AVEC DARADJISN',
     featuredMeta: 'Cours, TD verrouillés & Quiz illimités',
     featuredHref: '#/tarifs'
   },
@@ -34,7 +34,7 @@ const CLASS_HERO_CONFIG = {
     sticker: '3e',
     titleLight: 'Tout le programme pour réussir ',
     titleBold: 'ta 3ème et ton BFEM !',
-    featuredTitle: 'PRÉPARE TON BFEM AVEC DARAJI+',
+    featuredTitle: 'PRÉPARE TON BFEM AVEC DARADJISN',
     featuredMeta: 'Annales 2020–2025 · Examens blancs',
     featuredHref: '#/classe/3eme/annales'
   },
@@ -42,7 +42,7 @@ const CLASS_HERO_CONFIG = {
     sticker: '2de',
     titleLight: 'Tout le programme pour réussir ',
     titleBold: 'ta Seconde !',
-    featuredTitle: 'RÉVISE TOUTE TA SECONDE AVEC DARAJI+',
+    featuredTitle: 'RÉVISE TOUTE TA SECONDE AVEC DARADJISN',
     featuredMeta: 'Cours Lycée, TD & Méthodo',
     featuredHref: '#/tarifs',
     series: [
@@ -55,7 +55,7 @@ const CLASS_HERO_CONFIG = {
     sticker: '1re',
     titleLight: 'Tout le programme pour réussir ',
     titleBold: 'ta Première !',
-    featuredTitle: 'RÉVISE TOUTE TA PREMIÈRE AVEC DARAJI+',
+    featuredTitle: 'RÉVISE TOUTE TA PREMIÈRE AVEC DARADJISN',
     featuredMeta: 'Cours, TD, Méthodo & Dissertations',
     featuredHref: '#/tarifs',
     series: [
@@ -69,7 +69,7 @@ const CLASS_HERO_CONFIG = {
     sticker: 'Tle',
     titleLight: 'Tout le programme pour réussir ',
     titleBold: 'ta Terminale et ton BAC !',
-    featuredTitle: 'PRÉPARE TON BAC AVEC DARAJI+',
+    featuredTitle: 'PRÉPARE TON BAC AVEC DARADJISN',
     featuredMeta: 'Annales du Bac · Examens blancs',
     featuredHref: '#/classe/terminale/annales',
     series: [
@@ -112,7 +112,7 @@ export function renderClassView(store, classId) {
     sticker: cls.name.slice(0, 3),
     titleLight: 'Tout le programme pour réussir ',
     titleBold: `ta ${cls.name} !`,
-    featuredTitle: `RÉVISE TOUTE TA ${cls.name.toUpperCase()} AVEC DARAJI+`,
+    featuredTitle: `RÉVISE TOUTE TA ${cls.name.toUpperCase()} AVEC DARADJISN`,
     featuredMeta: 'Cours, TD verrouillés & Quiz illimités',
     featuredHref: '#/tarifs'
   };
@@ -141,7 +141,7 @@ export function renderClassView(store, classId) {
               </p>
               <div class="cp-progress-pill" aria-label="Progression dans la classe">
                 <span class="cp-progress-text">
-                  Progression : ${stats.completed} / ${stats.total} ressources · ${stats.percent} %
+                  Progression : ${stats.completed} / ${stats.total} leçons · ${stats.percent} %
                 </span>
                 <div class="cp-progress-bar-wrap">
                   <div class="cp-progress-bar-fill" style="--cp-pct:${stats.percent}%;"></div>
@@ -212,7 +212,7 @@ export function renderClassView(store, classId) {
 
             ${subjects
               .map((subj) => {
-                const count = store.countResources(cls.id, subj.id);
+                const count = store.countChapters(cls.id, subj.id);
                 const iconKey = hasIcon(subj.iconKey) ? subj.iconKey : 'book';
                 const toneKey = [
                   'mathematiques',

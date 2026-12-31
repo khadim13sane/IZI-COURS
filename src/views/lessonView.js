@@ -600,7 +600,7 @@ export function renderLessonView(store, lessonId) {
   const lessonKb = store.estimateLessonKb(lesson);
   const savedScore = state.quizScores[lesson.id];
 
-  const subjectLessons = store.getLessonsByFilter({ classId: lesson.classId, subjectId: lesson.subjectId });
+  const subjectLessons = store.getChapters(lesson.classId, lesson.subjectId);
   const chapterPos = subjectLessons.findIndex((l) => l.id === lesson.id);
   const chapterNum = chapterPos >= 0 ? chapterPos + 1 : 1;
   const totalSubjectChapters = subjectLessons.length || 1;

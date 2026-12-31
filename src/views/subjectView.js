@@ -397,7 +397,7 @@ export function renderSubjectView(store, classId, subjectId) {
 
   const fallbackLessons = store.getLessonsByFilter({ classId: cls.id, subjectId: subj.id });
   const groupedParts = groupLessonsByPart(activePlan, fallbackLessons);
-  const totalLessonCount = activePlan ? activePlan.length : fallbackLessons.length;
+  const totalLessonCount = store.countChapters(cls.id, subj.id);
   const weeklyHours = WEEKLY_HOURS_BY_SUBJECT[subj.id] || '3 h par semaine';
   const skillsList = collectSubjectSkills(store, cls.id, subj.id, subj);
   const methodoMetaForTiles = subj.id === 'francais' ? METHODO_CLASSES.find((m) => m.id === cls.id) : null;

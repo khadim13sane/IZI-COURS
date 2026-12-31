@@ -14,7 +14,7 @@ import { openAuthModal } from '../components/authModal.js';
 
 export function renderAccountView(store) {
   const state = store.getState();
-  const { profile, classes, favorites, offlineIds, completedLessons, quizScores } = state;
+  const { profile, classes, favorites, offlineIds, quizScores } = state;
   const globalStats = store.getProgressStats();
   const classStats = store.getProgressStats(profile.classId);
   const currentClass = store.getClassById(profile.classId);
@@ -41,7 +41,7 @@ export function renderAccountView(store) {
       .map((q) => (q.updatedAt ? String(q.updatedAt).slice(0, 10) : null))
       .filter(Boolean)
   ).size;
-  const parentSummaryText = `Bilan Daradji de ${realFirstName(profile) || 'l’élève'} (${currentClass?.name || profile.classId}) : ${completedLessons.length} leçon(s) terminée(s), moyenne quiz ${quizEntries.length ? `${quizAvgPercent}%` : 'aucun quiz encore'}, ${activeDaysCount} jour(s) actif(s).`;
+  const parentSummaryText = `Bilan Daradji de ${realFirstName(profile) || 'l’élève'} (${currentClass?.name || profile.classId}) : ${globalStats.completed} leçon(s) terminée(s), moyenne quiz ${quizEntries.length ? `${quizAvgPercent}%` : 'aucun quiz encore'}, ${activeDaysCount} jour(s) actif(s).`;
 
   return `
     <div class="container">
@@ -107,7 +107,7 @@ export function renderAccountView(store) {
             <div class="stat-icon" aria-hidden="true">${renderIcon('chart', { size: 22 })}</div>
             <div>
               <div class="stat-value">${globalStats.percent}%</div>
-              <div class="stat-label">${completedLessons.length} leçon${completedLessons.length > 1 ? 's' : ''} terminée${completedLessons.length > 1 ? 's' : ''}</div>
+              <div class="stat-label">${globalStats.completed} leçon${globalStats.completed > 1 ? 's' : ''} terminée${globalStats.completed > 1 ? 's' : ''}</div>
             </div>
           </div>
           <div class="stat-card">
@@ -168,7 +168,7 @@ export function renderAccountView(store) {
             <div class="progress-track" style="margin-block:0.35rem;">
               <div class="progress-fill" style="width:${classStats.percent}%;"></div>
             </div>
-            <p style="font-size:0.92rem;">${classStats.completed} sur ${classStats.total} ressources terminées dans ta classe (${classStats.percent}%).</p>
+            <p style="font-size:0.92rem;">${classStats.completed} sur ${classStats.total} leçons terminées dans ta classe (${classStats.percent}%).</p>
 
             <h3 style="margin-top:0.75rem;">Résultats récents aux quiz</h3>
             ${
@@ -261,7 +261,7 @@ export function renderAccountView(store) {
           <div class="quiz-summary-stats">
             <div class="quiz-stat-pill">
               <span class="muted">Leçons terminées</span>
-              <strong>${completedLessons.length}</strong>
+              <strong>${globalStats.completed}</strong>
             </div>
             <div class="quiz-stat-pill">
               <span class="muted">Moyenne aux quiz</span>
