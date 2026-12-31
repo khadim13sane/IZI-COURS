@@ -1,0 +1,486 @@
+{
+  "id": "5eme-hist-15-empire-jolof",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 15,
+  "titre_chapitre": "L’empire du Jolof",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Raconter la fondation du Jolof d’après la tradition orale.",
+    "Citer les provinces vassales et les titres de leurs souverains.",
+    "Décrire les ordres de la société wolof : geer, nyeenyo, jaam.",
+    "Expliquer les causes et les conséquences de la bataille de Danki en 1549."
+  ],
+  "prerequis": [
+    "La Sénégambie : cadre et peuplement.",
+    "Distinguer tradition orale et source écrite.",
+    "Lire une frise chronologique."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel est le titre du souverain du Jolof ?",
+      "options": [
+        "Le Bourba Jolof",
+        "Le Satigui",
+        "Le Mansa",
+        "L’askia"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bourba est le titre du chef suprême du Jolof."
+    },
+    {
+      "question": "Quel est le titre du roi du Cayor ?",
+      "options": [
+        "Le Damel",
+        "Le Brak",
+        "Le Teigne",
+        "Le Bour Sine"
+      ],
+      "correctIndex": 0,
+      "explanation": "Damel est le titre du souverain du Cayor."
+    },
+    {
+      "question": "Quelle bataille provoque l’éclatement du Jolof ?",
+      "options": [
+        "La bataille de Danki",
+        "La bataille de Poitiers",
+        "La bataille de Kirina",
+        "La bataille de Tondibi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle a lieu en 1549."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "La fondation du Jolof",
+      "introduction": [
+        "L’**empire du Jolof** est le grand ensemble politique du centre-ouest de la Sénégambie. Il naît aux XIIIe et XIVe siècles. Son origine nous est surtout connue par la **tradition orale**, transmise par les griots."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Ndiadiane Ndiaye, un fondateur entre légende et histoire",
+          "contenu": [
+            "Selon la tradition, un jeune homme nommé **Ndiadiane Ndiaye** surgit des eaux du fleuve Sénégal, dans le Walo, au moment où des pêcheurs se querellent. Il apaise leur conflit sans violence, et les gens le reconnaissent comme un souverain légitime. Il fonde alors l’empire du Jolof et prend le titre de **Bourba Jolof**.",
+            "Ce récit est une légende, mais il porte un message : le pouvoir du fondateur repose sur la **justice** et sur l’**arbitrage pacifique**, non sur la force seule. Les historiens ne prennent pas le récit au pied de la lettre : ils y voient la trace de l’union de plusieurs groupes autour d’un chef capable d’arbitrer. Pour dater et préciser les faits, ils croisent la tradition orale avec des récits écrits plus tardifs."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Une tradition orale à manier avec prudence",
+          "contenu": [
+            "Les **griots**, gardiens de la mémoire, transmettent les généalogies des rois et les grands épisodes de l’histoire. Leur récit varie parfois d’une famille à l’autre, parce que chacun met en valeur ses ancêtres. L’historien compare donc plusieurs versions, relève ce qui se répète et cherche des preuves extérieures, comme des textes arabes ou portugais.",
+            "Cette méthode vaut pour tous les empires de ce chapitre : la tradition orale est une source précieuse, mais elle doit être confrontée à d’autres sources. Elle n’est ni plus vraie ni plus fausse que les documents écrits, elle a simplement un autre mode de transmission."
+          ],
+          "attention": "Méthode et pièges fréquents : ne présentez pas Ndiadiane Ndiaye comme un personnage dont chaque détail est prouvé. Écrivez « selon la tradition orale » quand vous racontez la légende du fleuve. Retenez aussi que le Jolof est une confédération, non un pays unique. Enfin, ne confondez pas les titres : Bourba (Jolof), Brak (Walo), Damel (Cayor), Teigne (Baol)."
+        }
+      ],
+      "schema_ids": [
+        "5e-hist-15-jolof"
+      ]
+    },
+    {
+      "titre": "Une confédération de royaumes et une société hiérarchisée",
+      "introduction": [
+        "À son apogée, le Jolof ne gouverne pas directement tout le territoire. Il regroupe des royaumes dirigés par leurs propres souverains, qui reconnaissent son autorité."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Un souverain et des royaumes vassaux",
+          "contenu": [
+            "Le **Bourba Jolof** est le chef suprême. Autour de lui se trouvent des **royaumes vassaux** : le **Walo** (souverain : le **Brak**), le **Cayor** (le **Damel**), le **Baol** (le **Teigne**), le **Sine** (le **Bour Sine**) et le **Saloum** (le **Bour Saloum**). Chacun conserve son territoire, ses chefs et ses coutumes, mais reconnaît l’autorité du Bourba et lui verse un **tribut** chaque année, en grains, en bétail ou en étoffes.",
+            "Cette organisation s’appelle une **confédération** : des États unis par un lien de dépendance, mais qui gardent une grande autonomie. Elle fonctionne tant que le Bourba est assez fort pour se faire respecter, et que le tribut paraît acceptable aux provinces. Quand le centre s’affaiblit, les provinces peuvent se détacher, comme nous le verrons."
+          ],
+          "tableau": {
+            "titre": "Les royaumes du Jolof et leurs souverains",
+            "headers": [
+              "Royaume",
+              "Titre du souverain",
+              "Position"
+            ],
+            "rows": [
+              [
+                "Jolof",
+                "Bourba Jolof",
+                "Centre, chef suprême"
+              ],
+              [
+                "Walo",
+                "Brak",
+                "Nord, vallée du fleuve"
+              ],
+              [
+                "Cayor",
+                "Damel",
+                "Ouest, côte"
+              ],
+              [
+                "Baol",
+                "Teigne",
+                "Centre-ouest"
+              ],
+              [
+                "Sine",
+                "Bour Sine",
+                "Sud, pays sérère"
+              ],
+              [
+                "Saloum",
+                "Bour Saloum",
+                "Sud, pays sérère"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Les ordres de la société wolof",
+          "contenu": [
+            "La société traditionnelle est organisée en **ordres**. Les **geer** sont les hommes libres et les nobles : ils comprennent les familles royales, les chefs de guerre et les paysans libres. Les **nyeenyo**, ou gens de caste, regroupent les artisans : forgerons, griots, tisserands, cordonniers. Les **jaam** sont les captifs, qui travaillent pour leurs maîtres et dont le statut peut se transmettre.",
+            "Chaque ordre a un rôle : les geer gouvernent et cultivent, les forgerons fabriquent les outils et les armes, les griots conservent la mémoire et conseillent les rois, les tisserands habillent la population. Cette division du travail est une manière de répartir les tâches, mais elle crée aussi de fortes inégalités, qui sont discutées aujourd’hui encore."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Classer des métiers",
+              "enonce": "Dans quel ordre classe-t-on un forgeron, un griot et un cultivateur libre ?",
+              "etapes": [
+                "Le forgeron et le griot appartiennent aux nyeenyo, les gens de caste.",
+                "Le cultivateur libre appartient aux geer."
+              ],
+              "conclusion": "Les deux premiers sont des artisans et gardiens de la mémoire ; le troisième est un homme libre."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "L’éclatement après la bataille de Danki (1549)",
+      "introduction": [
+        "Au XVIe siècle, le commerce avec les Européens modifie les équilibres. Le centre perd du pouvoir, tandis que la côte s’enrichit."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Le commerce atlantique et la rivalité des provinces",
+          "contenu": [
+            "À la fin du XVe siècle, les **Portugais** arrivent par la mer et installent des comptoirs sur la côte. Les provinces proches de l’océan, comme le **Cayor**, commercent directement avec eux : elles vendent des produits locaux et reçoivent des armes, des chevaux et des étoffes. Elles deviennent riches et puissantes, alors que le Jolof, situé à l’intérieur, voit passer moins de marchandises par ses routes.",
+            "Peu à peu, les provinces côtières trouvent le tribut trop lourd. Elles se sentent assez fortes pour le refuser. La tension monte entre le centre, qui veut conserver son autorité, et les royaumes de la périphérie, qui veulent profiter de leurs propres richesses."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "La bataille de Danki et ses conséquences",
+          "contenu": [
+            "En **1549**, à la **bataille de Danki**, **Amary Ngoné Sobel Fall**, héritier du Cayor, bat le Bourba **Lélé Fouli Fak**. Cette défaite met fin à la domination du Jolof sur les provinces. Le **Cayor** devient indépendant, suivi du **Baol**, du **Walo**, du **Sine** et du **Saloum**. Le Jolof reste un royaume, mais n’est plus un empire.",
+            "Après 1549, l’espace wolof et sérère est divisé en États séparés, souvent rivaux, qui entretiennent chacun leurs relations avec les marchands européens. Cet éclatement prépare les transformations des siècles suivants, avec la traite atlantique et, plus tard, l’arrivée des Français sur le fleuve Sénégal et à Gorée."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Associer royaume et titre",
+      "enonce": "Associez chaque royaume au titre de son souverain : Walo, Cayor, Baol.",
+      "corrige_etapes": [
+        "Le Walo est gouverné par le Brak.",
+        "Le Cayor est gouverné par le Damel.",
+        "Le Baol est gouverné par le Teigne ; le chef suprême du Jolof est le Bourba."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Classer des ordres",
+      "enonce": "Classez dans les trois ordres wolofs : un noble, un forgeron, un captif.",
+      "corrige_etapes": [
+        "Le noble appartient aux geer, les hommes libres.",
+        "Le forgeron appartient aux nyeenyo, les gens de caste artisans.",
+        "Le captif appartient aux jaam, qui travaillent pour leur maître."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calculer le temps écoulé",
+      "enonce": "La bataille de Danki a lieu en 1549. Combien d’années se sont écoulées jusqu’en 2026 ?",
+      "corrige_etapes": [
+        "On soustrait : $2026 - 1549 = 477$.",
+        "Il s’est écoulé 477 ans depuis cette bataille.",
+        "C’est un événement très ancien, que l’on connaît grâce à la tradition orale et aux récits européens."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Une confédération",
+      "enonce": "Expliquez ce qu’est une confédération et pourquoi elle est fragile.",
+      "corrige_etapes": [
+        "Une confédération est un ensemble d’États qui reconnaissent un chef suprême mais gardent leur autonomie.",
+        "Le Jolof tient grâce au tribut que versent les provinces et à la force du Bourba.",
+        "Si le centre s’affaiblit ou si le tribut devient lourd, les provinces peuvent se détacher."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Les causes de l’éclatement",
+      "enonce": "Pourquoi le Jolof éclate-t-il au XVIe siècle ?",
+      "corrige_etapes": [
+        "Le commerce avec les Portugais enrichit les provinces côtières comme le Cayor, qui deviennent puissantes.",
+        "Le Jolof, situé à l’intérieur, voit passer moins de marchandises et perd de son poids.",
+        "La défaite du Bourba à Danki en 1549 donne le signal de l’indépendance aux provinces."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Le Jolof, de la fondation à l’éclatement",
+      "enonce": "Sujet : présentez l’histoire de l’empire du Jolof, de sa fondation à son éclatement.",
+      "corrige_etapes": [
+        "Introduction : aux XIIIe et XIVe siècles naît l’empire du Jolof au centre-ouest de la Sénégambie.",
+        "Première partie : selon la tradition orale, Ndiadiane Ndiaye, qui apaise un conflit de pêcheurs dans le Walo, fonde l’empire et devient Bourba Jolof.",
+        "Deuxième partie : le Jolof est une confédération de royaumes vassaux (Walo, Cayor, Baol, Sine, Saloum) qui paient un tribut, avec une société divisée en geer, nyeenyo et jaam.",
+        "Troisième partie : le commerce atlantique enrichit la côte, et en 1549, à Danki, le Cayor bat le Bourba, ce qui entraîne l’indépendance des provinces.",
+        "Conclusion : le Jolof cesse d’être un empire, et la Sénégambie se divise en royaumes séparés."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Qui est le fondateur du Jolof selon la tradition ?",
+      "options": [
+        "Ndiadiane Ndiaye",
+        "Koli Tenguella",
+        "Soundjata Keïta",
+        "Askia Mohamed"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il surgit des eaux du fleuve."
+    },
+    {
+      "question": "Quel titre porte le chef suprême du Jolof ?",
+      "options": [
+        "Bourba Jolof",
+        "Satigui",
+        "Mansa",
+        "Oba"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bourba signifie roi."
+    },
+    {
+      "question": "Comment s’appelle le roi du Cayor ?",
+      "options": [
+        "Le Damel",
+        "Le Brak",
+        "Le Teigne",
+        "Le Bour Saloum"
+      ],
+      "correctIndex": 0,
+      "explanation": "Titre du souverain du Cayor."
+    },
+    {
+      "question": "Comment s’appelle le roi du Walo ?",
+      "options": [
+        "Le Brak",
+        "Le Damel",
+        "Le Satigui",
+        "Le Mansa"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Walo borde le fleuve Sénégal."
+    },
+    {
+      "question": "Comment s’appelle le roi du Baol ?",
+      "options": [
+        "Le Teigne",
+        "Le Brak",
+        "Le Bourba",
+        "L’askia"
+      ],
+      "correctIndex": 0,
+      "explanation": "Titre du souverain du Baol."
+    },
+    {
+      "question": "Que verse un royaume vassal au Bourba ?",
+      "options": [
+        "Un tribut",
+        "Un salaire",
+        "Un impôt européen",
+        "Un loyer"
+      ],
+      "correctIndex": 0,
+      "explanation": "Une redevance annuelle."
+    },
+    {
+      "question": "Qui sont les geer ?",
+      "options": [
+        "Les hommes libres et les nobles",
+        "Les captifs",
+        "Les artisans de caste",
+        "Les marins portugais"
+      ],
+      "correctIndex": 0,
+      "explanation": "Premier ordre de la société wolof."
+    },
+    {
+      "question": "Qui sont les nyeenyo ?",
+      "options": [
+        "Les gens de caste : artisans et griots",
+        "Les rois",
+        "Les captifs",
+        "Les soldats portugais"
+      ],
+      "correctIndex": 0,
+      "explanation": "Forgerons, griots, tisserands, cordonniers."
+    },
+    {
+      "question": "Quelle bataille marque l’éclatement du Jolof ?",
+      "options": [
+        "Danki, en 1549",
+        "Kirina, en 1235",
+        "Tondibi, en 1591",
+        "Poitiers, en 732"
+      ],
+      "correctIndex": 0,
+      "explanation": "Amary Ngoné Sobel Fall bat le Bourba."
+    },
+    {
+      "question": "Quelle province bat le Bourba à Danki ?",
+      "options": [
+        "Le Cayor",
+        "Le Gaabu",
+        "Le Tekrour",
+        "Le Mossi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Province côtière enrichie par le commerce."
+    },
+    {
+      "question": "Quels Européens arrivent sur la côte à la fin du XVe siècle ?",
+      "options": [
+        "Les Portugais",
+        "Les Russes",
+        "Les Chinois",
+        "Les Mongols"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils installent des comptoirs."
+    }
+  ],
+  "fiche_memo": [
+    "Le Jolof naît aux XIIIe-XIVe siècles ; son fondateur légendaire est Ndiadiane Ndiaye, premier Bourba Jolof.",
+    "C’est une confédération : Walo (Brak), Cayor (Damel), Baol (Teigne), Sine (Bour Sine), Saloum (Bour Saloum).",
+    "Les provinces versent un tribut annuel au Bourba.",
+    "Société en ordres : geer (libres), nyeenyo (artisans de caste), jaam (captifs).",
+    "Le commerce avec les Portugais enrichit la côte et affaiblit le centre.",
+    "1549 : bataille de Danki, le Cayor bat le Bourba, les provinces deviennent indépendantes."
+  ],
+  "lexique": [
+    {
+      "terme": "Bourba",
+      "definition": "Titre du souverain du Jolof."
+    },
+    {
+      "terme": "Confédération",
+      "definition": "Ensemble d’États unis par un lien de dépendance tout en gardant leur autonomie."
+    },
+    {
+      "terme": "Vassal",
+      "definition": "Souverain qui reconnaît l’autorité d’un plus puissant."
+    },
+    {
+      "terme": "Tribut",
+      "definition": "Redevance versée régulièrement à un souverain."
+    },
+    {
+      "terme": "Geer",
+      "definition": "Hommes libres et nobles de la société wolof."
+    },
+    {
+      "terme": "Nyeenyo",
+      "definition": "Gens de caste : artisans, griots, tisserands."
+    },
+    {
+      "terme": "Jaam",
+      "definition": "Captifs dans la société wolof."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Titre",
+      "front": "Quel est le chef suprême du Jolof ?",
+      "back": "Le Bourba Jolof."
+    },
+    {
+      "tag": "Titre",
+      "front": "Comment appelle-t-on le roi du Cayor ?",
+      "back": "Le Damel."
+    },
+    {
+      "tag": "Fondateur",
+      "front": "Qui fonde le Jolof selon la tradition ?",
+      "back": "Ndiadiane Ndiaye."
+    },
+    {
+      "tag": "Société",
+      "front": "Quels sont les trois ordres wolofs ?",
+      "back": "Les geer, les nyeenyo et les jaam."
+    },
+    {
+      "tag": "Date",
+      "front": "Quand a lieu la bataille de Danki ?",
+      "back": "En 1549."
+    },
+    {
+      "tag": "Conséquence",
+      "front": "Que provoque Danki ?",
+      "back": "L’indépendance des provinces du Jolof."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : La Sénégambie du XIe au XVIe siècle",
+  "resume_court": "Étudier la fondation légendaire de l’empire du Jolof par Ndiadiane Ndiaye, son organisation en confédération de royaumes vassaux et en ordres sociaux, puis son éclatement après la bataille de Danki en 1549.",
+  "schemas": [
+    {
+      "id": "5e-hist-15-jolof",
+      "titre": "Schéma : la confédération du Jolof",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de l’empire du Jolof : au centre le Bourba Jolof, autour de lui les royaumes vassaux Walo (Brak), Cayor (Damel), Baol (Teigne), Sine (Bour Sine) et Saloum (Bour Saloum) qui versent un tribut ; en 1549, la bataille de Danki entraîne l’éclatement\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">L’empire du Jolof</text>\n  <rect x=\"270\" y=\"120\" width=\"180\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">JOLOF</text><text x=\"360\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Bourba Jolof</text>\n  <rect x=\"20\" y=\"45\" width=\"150\" height=\"60\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"95\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">WALO</text><text x=\"95\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Brak</text>\n  <rect x=\"285\" y=\"45\" width=\"150\" height=\"55\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">CAYOR</text><text x=\"360\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Damel</text>\n  <rect x=\"550\" y=\"45\" width=\"150\" height=\"60\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"625\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">BAOL</text><text x=\"625\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Teigne</text>\n  <rect x=\"120\" y=\"215\" width=\"170\" height=\"60\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"205\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">SINE</text><text x=\"205\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Bour Sine</text>\n  <rect x=\"430\" y=\"215\" width=\"170\" height=\"60\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"515\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">SALOUM</text><text x=\"515\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Bour Saloum</text>\n  <text x=\"360\" y=\"298\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">1549 : bataille de Danki, les provinces deviennent indépendantes</text>\n  <line x1=\"170\" y1=\"85\" x2=\"270\" y2=\"140\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"360\" y1=\"100\" x2=\"360\" y2=\"120\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"550\" y1=\"85\" x2=\"450\" y2=\"140\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"250\" y1=\"215\" x2=\"310\" y2=\"190\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"470\" y1=\"215\" x2=\"410\" y2=\"190\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Le Bourba Jolof est au centre de la confédération."
+        },
+        {
+          "num": 2,
+          "label": "Cinq royaumes vassaux (Walo, Cayor, Baol, Sine, Saloum) lui versent un tribut."
+        },
+        {
+          "num": 3,
+          "label": "En 1549, la bataille de Danki provoque l’indépendance des provinces."
+        }
+      ]
+    }
+  ]
+}

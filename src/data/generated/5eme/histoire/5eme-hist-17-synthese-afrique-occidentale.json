@@ -1,0 +1,486 @@
+{
+  "id": "5eme-hist-17-synthese-afrique-occidentale",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 17,
+  "titre_chapitre": "Synthèse : unité et diversité des civilisations de l’Afrique occidentale",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Citer cinq facteurs d’unité des sociétés ouest-africaines.",
+    "Montrer la diversité des milieux, des langues et des arts.",
+    "Expliquer la coexistence entre religions traditionnelles et islam.",
+    "Rédiger une synthèse en deux parties : unité puis diversité."
+  ],
+  "prerequis": [
+    "Les empires du Ghana, du Mali et du Songhaï.",
+    "Le Tekrour et le Fouta, le Jolof et le Gaabu.",
+    "Savoir lire un tableau comparatif."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Qui garde la mémoire orale des rois ?",
+      "options": [
+        "Les griots",
+        "Les marins",
+        "Les douaniers",
+        "Les ingénieurs"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les griots transmettent l’histoire."
+    },
+    {
+      "question": "Quel milieu est propre au golfe de Guinée ?",
+      "options": [
+        "La forêt",
+        "Le désert",
+        "La banquise",
+        "La steppe polaire"
+      ],
+      "correctIndex": 0,
+      "explanation": "Forêt dense et humide."
+    },
+    {
+      "question": "Quelle religion se diffuse au Sahel grâce aux marchands ?",
+      "options": [
+        "L’islam",
+        "Le christianisme orthodoxe",
+        "Le bouddhisme",
+        "Le shintoïsme"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle se diffuse par le commerce."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Les facteurs d’unité",
+      "introduction": [
+        "Malgré l’immensité du territoire et la variété des royaumes, les sociétés d’Afrique de l’Ouest partagent de nombreux traits communs. Ces points communs expliquent que les échanges et les alliances aient été si fréquents."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Des États, des ordres et la famille élargie",
+          "contenu": [
+            "Du Ghana au Gaabu, on retrouve des **États structurés** : des royaumes ou des confédérations avec un souverain, des chefs de province, des guerriers et des conseillers. Le pouvoir est souvent sacré, et le roi arbitre les conflits. Les sociétés sont organisées en **ordres**, ou en classes d’âge, avec des nobles, des gens de métier et des captifs, comme nous l’avons vu chez les Wolofs.",
+            "La **famille élargie** occupe une place centrale : elle regroupe parents, enfants, oncles, cousins et parfois plusieurs générations sous le même toit. C’est elle qui protège ses membres, organise les mariages et répartit le travail. La solidarité familiale reste aujourd’hui un trait fort de la vie au Sénégal, où l’on aide un parent en difficulté ou un cousin qui arrive en ville."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les griots et les mécanismes de paix",
+          "contenu": [
+            "Les **griots** sont les gardiens de la mémoire orale. Ils connaissent les généalogies, les exploits des rois et les grandes dates, et ils conseillent aussi les souverains. Comme l’écriture est rare, leur parole sert de bibliothèque vivante. Les historiens s’appuient sur leurs récits, mais les confrontent à d’autres sources.",
+            "Des institutions de paix limitent les conflits. Le **cousinage à plaisanterie**, appelé **kal** chez les Sérères ou **dendiraagal** chez les Peuls, relie des familles et des peuples qui se taquinent sans se fâcher : on peut se moquer l’un de l’autre, mais on ne peut pas se faire la guerre. Ce mécanisme, encore vivant aujourd’hui, contribue à la cohésion nationale et à la résolution pacifique des tensions."
+          ],
+          "tableau": {
+            "titre": "Comparer les grands ensembles",
+            "headers": [
+              "Ensemble",
+              "Lieu",
+              "Repère"
+            ],
+            "rows": [
+              [
+                "Ghana",
+                "Sahel occidental",
+                "Richesse par l’or et le sel, déclin au XIe siècle"
+              ],
+              [
+                "Mali",
+                "Haut Niger et Sénégal",
+                "XIIIe-XVe siècle, Soundjata Keïta, Kankou Moussa"
+              ],
+              [
+                "Songhaï",
+                "Boucle du Niger",
+                "XVe-XVIe siècle, Gao, Askia Mohamed"
+              ],
+              [
+                "Tekrour et Fouta",
+                "Vallée du fleuve Sénégal",
+                "Premier royaume musulman, Koli Tenguella"
+              ],
+              [
+                "Jolof",
+                "Centre-ouest sénégambien",
+                "Confédération, éclatement en 1549"
+              ],
+              [
+                "Gaabu",
+                "Sud sénégambien",
+                "Né du Mali, capitale Kansala"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "5e-hist-17-synthese"
+      ]
+    },
+    {
+      "titre": "Une riche diversité",
+      "introduction": [
+        "Si les points communs sont nombreux, les sociétés ouest-africaines ne sont pas identiques. Leur diversité vient des milieux naturels, des langues et des formes d’art."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Des milieux et des modes de vie variés",
+          "contenu": [
+            "L’Afrique de l’Ouest rassemble des milieux très différents. Au **Sahel**, on pratique l’élevage et le commerce caravanier. Dans la **savane**, on cultive les céréales comme le mil et le sorgho. Dans la **forêt** du golfe de Guinée, les populations vivent de la culture de l’igname, du palmier à huile et de la chasse. En **Casamance**, on cultive le riz dans les rizières inondées.",
+            "Chaque milieu façonne un mode de vie, un habitat, une cuisine et des fêtes. L’éleveur peul, le cultivateur sérère, le pêcheur de Saint-Louis, le riziculteur diola et le commerçant soninké n’ont pas les mêmes habitudes, mais ils échangent leurs produits au marché."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Des langues, des arts et des traces matérielles",
+          "contenu": [
+            "Les langues sont nombreuses : wolof, pulaar, sérère, mandingue, diola, soninké et d’autres, auxquelles s’ajoutent l’arabe, langue du savoir religieux, puis le français. Les formes d’art varient aussi : les **manuscrits de Tombouctou**, conservés dans des bibliothèques, témoignent d’un savoir écrit en arabe ; les **bronzes d’Ifé**, dans le golfe de Guinée, montrent un art du métal très raffiné ; les **mégalithes du Sine** rappellent des cultes funéraires anciens ; la **kora** du Gaabu accompagne les récits des griots.",
+            "Cette diversité n’est pas un obstacle : elle fait la richesse culturelle de la région. Les voyageurs, les marchands et les lettrés ont toujours circulé d’un royaume à l’autre et ont emprunté des techniques, des mots et des recettes."
+          ],
+          "attention": "Méthode et pièges fréquents : dans une synthèse, ne vous contentez pas de lister des noms. Organisez vos idées en deux parties (unité puis diversité) et appuyez chaque idée sur un exemple précis : un empire, une date, un objet. Évitez les formules comme « tous les Africains » : les sociétés sont différentes, et il faut le montrer par des cas concrets."
+        }
+      ]
+    },
+    {
+      "titre": "Coexistence religieuse et échanges",
+      "introduction": [
+        "Les religions illustrent à la fois l’unité et la diversité de l’Afrique de l’Ouest : on y trouve des croyances anciennes et l’islam, qui vivent ensemble."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Religions traditionnelles et islam",
+          "contenu": [
+            "Les **religions traditionnelles africaines** reposent sur le respect des ancêtres, des esprits de la nature et des cérémonies qui rythment l’année. L’**islam** s’installe d’abord au Tekrour, puis dans les cours du Ghana, du Mali et du Songhaï, grâce aux marchands et aux lettrés. Il se diffuse progressivement, d’abord dans les villes et chez les chefs, puis dans les campagnes.",
+            "Le plus souvent, les deux traditions coexistent. Un roi peut être musulman tout en respectant les rites de ses ancêtres, et les villageois conservent leurs fêtes tout en suivant les prières. Cette coexistence, fondée sur le dialogue, a longtemps caractérisé l’espace ouest-africain et reste une des forces du Sénégal d’aujourd’hui, où musulmans et chrétiens partagent souvent la même famille."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Construire un plan de synthèse",
+              "enonce": "Proposez un plan pour la question : « Unité et diversité en Afrique de l’Ouest. »",
+              "etapes": [
+                "Première partie : les points communs (États, ordres, famille, griots, parenté à plaisanterie).",
+                "Deuxième partie : les différences (milieux, langues, arts, religions)."
+              ],
+              "conclusion": "Une conclusion montre que ces différences n’empêchent pas les échanges et la solidarité."
+            }
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Les échanges, ciment de la région",
+          "contenu": [
+            "Les routes du commerce transsaharien, les fleuves et les pistes de caravanes relient les royaumes et les peuples. Des marchands soninkés, appelés dioulas, circulent d’un marché à l’autre et font passer des produits, des nouvelles et des idées. Les mariages entre familles de royaumes voisins renforcent encore ces liens.",
+            "En Sénégambie comme dans tout l’Ouest africain, ce sont ces échanges qui créent des ponts : un même mot, une même chanson ou un même plat se retrouvent à des centaines de kilomètres. Ils expliquent la cohésion d’un espace pourtant très divers."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Citer des facteurs d’unité",
+      "enonce": "Citez trois traits communs aux sociétés ouest-africaines.",
+      "corrige_etapes": [
+        "On retrouve des États structurés, avec un souverain et des chefs de province.",
+        "La famille élargie et l’organisation en ordres jouent un rôle central.",
+        "Les griots gardent la mémoire orale et la parenté à plaisanterie maintient la paix entre les peuples."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Associer milieu et activité",
+      "enonce": "Associez chaque milieu à une activité : Sahel, savane, Casamance.",
+      "corrige_etapes": [
+        "Au Sahel, on pratique l’élevage et le commerce caravanier.",
+        "Dans la savane, on cultive des céréales comme le mil et le sorgho.",
+        "En Casamance, on cultive le riz dans les rizières inondées."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Compter des empires",
+      "enonce": "Le tableau compare six ensembles : Ghana, Mali, Songhaï, Tekrour et Fouta, Jolof, Gaabu. Combien sont situés en Sénégambie ?",
+      "corrige_etapes": [
+        "Le Tekrour et Fouta, le Jolof et le Gaabu sont en Sénégambie : $3$ ensembles.",
+        "Les trois autres, Ghana, Mali et Songhaï, sont des empires du Soudan occidental.",
+        "On a donc $6 - 3 = 3$ ensembles hors de la Sénégambie."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "La parenté à plaisanterie",
+      "enonce": "Expliquez ce qu’est le cousinage à plaisanterie et à quoi il sert.",
+      "corrige_etapes": [
+        "C’est une relation entre familles ou peuples qui se taquinent sans se fâcher, appelée kal chez les Sérères et dendiraagal chez les Peuls.",
+        "Elle permet de dire des choses piquantes sans offense, ce qui détend les tensions.",
+        "Elle contribue à la paix sociale et à la cohésion entre des groupes différents."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Religions et coexistence",
+      "enonce": "Montrez que les religions traditionnelles et l’islam coexistent en Afrique de l’Ouest.",
+      "corrige_etapes": [
+        "L’islam arrive par les marchands et les lettrés, d’abord au Tekrour puis dans les cours du Ghana, du Mali et du Songhaï.",
+        "Les religions traditionnelles continuent d’honorer les ancêtres et les esprits de la nature.",
+        "Un roi peut être musulman tout en respectant les rites anciens, ce qui montre un dialogue plutôt qu’un conflit."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Unité et diversité",
+      "enonce": "Sujet : à l’aide des empires et royaumes étudiés, montrez l’unité et la diversité des civilisations de l’Afrique occidentale.",
+      "corrige_etapes": [
+        "Introduction : du Ghana au Gaabu, l’Afrique occidentale a vu naître de grands empires et royaumes aux caractères communs et différents.",
+        "Première partie : l’unité apparaît dans les États structurés, la société en ordres, la famille élargie, le rôle des griots et la parenté à plaisanterie.",
+        "Deuxième partie : la diversité vient des milieux (Sahel, savane, forêt, rizières), des langues, des arts comme les manuscrits de Tombouctou, les bronzes d’Ifé, les mégalithes du Sine et la kora.",
+        "Troisième partie : religions traditionnelles et islam coexistent, et les échanges commerciaux relient les peuples.",
+        "Conclusion : l’Afrique occidentale est un espace de sociétés différentes mais solidaires."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Qui garde la mémoire orale des royaumes ?",
+      "options": [
+        "Les griots",
+        "Les pirates",
+        "Les douaniers",
+        "Les juges européens"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils transmettent généalogies et récits."
+    },
+    {
+      "question": "Comment s’appelle le cousinage à plaisanterie chez les Sérères ?",
+      "options": [
+        "Le kal",
+        "Le damel",
+        "Le brak",
+        "Le mansa"
+      ],
+      "correctIndex": 0,
+      "explanation": "Chez les Peuls : dendiraagal."
+    },
+    {
+      "question": "À quoi sert la parenté à plaisanterie ?",
+      "options": [
+        "À maintenir la paix entre groupes",
+        "À déclarer la guerre",
+        "À collecter l’impôt",
+        "À construire des routes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle détend les conflits."
+    },
+    {
+      "question": "Quel milieu domine au nord de l’Afrique de l’Ouest ?",
+      "options": [
+        "Le Sahel",
+        "La banquise",
+        "La toundra",
+        "La taïga"
+      ],
+      "correctIndex": 0,
+      "explanation": "Élevage et commerce."
+    },
+    {
+      "question": "Que cultive-t-on en Casamance ?",
+      "options": [
+        "Le riz",
+        "Le seigle",
+        "La betterave",
+        "Le houblon"
+      ],
+      "correctIndex": 0,
+      "explanation": "Riziculture des bas-fonds."
+    },
+    {
+      "question": "Quelle ville conserve des manuscrits célèbres ?",
+      "options": [
+        "Tombouctou",
+        "Gorée",
+        "Kansala",
+        "Podor"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bibliothèques de manuscrits arabes."
+    },
+    {
+      "question": "Où trouve-t-on les bronzes d’Ifé ?",
+      "options": [
+        "Dans le golfe de Guinée",
+        "Au Sahara central",
+        "Au Fouta-Djalon",
+        "En Sénégambie du Nord"
+      ],
+      "correctIndex": 0,
+      "explanation": "Art du métal très raffiné."
+    },
+    {
+      "question": "Quel instrument accompagne les griots du Gaabu ?",
+      "options": [
+        "La kora",
+        "Le saxophone",
+        "La cornemuse",
+        "L’orgue"
+      ],
+      "correctIndex": 0,
+      "explanation": "Instrument à 21 cordes."
+    },
+    {
+      "question": "Qui sont les dioulas ?",
+      "options": [
+        "Des marchands qui circulent entre marchés",
+        "Des rois",
+        "Des soldats portugais",
+        "Des griots"
+      ],
+      "correctIndex": 0,
+      "explanation": "Marchands soninkés et mandingues."
+    },
+    {
+      "question": "Comment coexistent islam et religions traditionnelles ?",
+      "options": [
+        "Par le dialogue et la tolérance",
+        "Par une guerre permanente",
+        "Par l’interdiction totale",
+        "Par l’isolement"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un roi peut être musulman et respecter les rites."
+    },
+    {
+      "question": "Combien de parties comporte une synthèse sur l’unité et la diversité ?",
+      "options": [
+        "Deux : unité puis diversité",
+        "Une seule",
+        "Dix",
+        "Aucune"
+      ],
+      "correctIndex": 0,
+      "explanation": "Plan simple et clair."
+    }
+  ],
+  "fiche_memo": [
+    "Unité : États structurés, société en ordres, famille élargie, griots, parenté à plaisanterie (kal, dendiraagal).",
+    "Diversité : milieux (Sahel, savane, forêt, rizières), langues, arts, religions.",
+    "Arts : manuscrits de Tombouctou, bronzes d’Ifé, mégalithes du Sine, kora du Gaabu.",
+    "Religions traditionnelles et islam coexistent par le dialogue.",
+    "Les dioulas et les routes commerciales relient les royaumes.",
+    "Une synthèse se rédige en deux parties, avec un exemple précis par idée."
+  ],
+  "lexique": [
+    {
+      "terme": "Unité",
+      "definition": "Ensemble de traits communs qui rapprochent des sociétés."
+    },
+    {
+      "terme": "Diversité",
+      "definition": "Ensemble de différences entre des sociétés."
+    },
+    {
+      "terme": "Famille élargie",
+      "definition": "Famille qui regroupe plusieurs générations et branches."
+    },
+    {
+      "terme": "Kal",
+      "definition": "Cousinage à plaisanterie chez les Sérères."
+    },
+    {
+      "terme": "Dendiraagal",
+      "definition": "Cousinage à plaisanterie chez les Peuls."
+    },
+    {
+      "terme": "Dioula",
+      "definition": "Marchand itinérant d’Afrique de l’Ouest."
+    },
+    {
+      "terme": "Coexistence",
+      "definition": "Fait de vivre ensemble malgré des différences."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Unité",
+      "front": "Qui garde la mémoire orale ?",
+      "back": "Les griots."
+    },
+    {
+      "tag": "Paix",
+      "front": "Comment s’appelle la parenté à plaisanterie sérère ?",
+      "back": "Le kal."
+    },
+    {
+      "tag": "Milieu",
+      "front": "Que cultive-t-on en Casamance ?",
+      "back": "Du riz."
+    },
+    {
+      "tag": "Art",
+      "front": "Où trouve-t-on des manuscrits célèbres ?",
+      "back": "À Tombouctou."
+    },
+    {
+      "tag": "Religion",
+      "front": "Comment coexistent islam et traditions ?",
+      "back": "Par le dialogue."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Quel plan pour la synthèse ?",
+      "back": "Unité, puis diversité."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : La Sénégambie du XIe au XVIe siècle",
+  "resume_court": "Faire la synthèse des empires et royaumes étudiés : repérer ce qui rapproche les sociétés ouest-africaines (États, ordres, famille, griots, parenté à plaisanterie) et ce qui les distingue (milieux, langues, arts, religions).",
+  "schemas": [
+    {
+      "id": "5e-hist-17-synthese",
+      "titre": "Schéma : unité et diversité",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de synthèse : au centre l’Afrique occidentale, à gauche les facteurs d’unité (États, ordres, famille élargie, griots, cousinage à plaisanterie), à droite les facteurs de diversité (milieux, langues, arts, religions)\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Unité et diversité en Afrique occidentale</text>\n  <rect x=\"20\" y=\"45\" width=\"250\" height=\"200\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"145\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">UNITÉ</text>\n  <text x=\"145\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">États : royaumes, empires</text><text x=\"145\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Société en ordres</text><text x=\"145\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Famille élargie</text><text x=\"145\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Griots, mémoire orale</text><text x=\"145\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Parenté à plaisanterie</text><text x=\"145\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">(kal, dendiraagal)</text>\n  <rect x=\"450\" y=\"45\" width=\"250\" height=\"200\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"575\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">DIVERSITÉ</text>\n  <text x=\"575\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Milieux : Sahel, savane, forêt</text><text x=\"575\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Langues et peuples variés</text><text x=\"575\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Arts : manuscrits, bronzes,</text><text x=\"575\" y=\"162\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">mégalithes, kora</text><text x=\"575\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Religions traditionnelles</text><text x=\"575\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">et islam</text>\n  <rect x=\"290\" y=\"105\" width=\"140\" height=\"80\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"135\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">AFRIQUE</text><text x=\"360\" y=\"155\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">OCCIDENTALE</text>\n  <line x1=\"270\" y1=\"145\" x2=\"276\" y2=\"145\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"276,137 290,145 276,153\" fill=\"#0F172A\"/><line x1=\"430\" y1=\"145\" x2=\"436\" y2=\"145\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"436,137 450,145 436,153\" fill=\"#0F172A\"/>\n  <text x=\"360\" y=\"285\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Des sociétés différentes, mais reliées par des échanges et des valeurs communes</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Les facteurs d’unité : États, ordres, famille élargie, griots et parenté à plaisanterie."
+        },
+        {
+          "num": 2,
+          "label": "Les facteurs de diversité : milieux, langues, arts et religions."
+        },
+        {
+          "num": 3,
+          "label": "Les échanges relient des sociétés différentes dans un même espace."
+        }
+      ]
+    }
+  ]
+}

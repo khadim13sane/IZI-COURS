@@ -114534,6 +114534,4817 @@ export const GENERATED_CHAPTERS_RAW = [
     ]
   },
   {
+    "id": "5eme-hist-13-senegambie-presentation",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 13,
+    "titre_chapitre": "La Sénégambie : cadre géographique, peuplement et découpage politique",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Délimiter la Sénégambie à l’aide de ses fleuves et de ses régions voisines.",
+      "Citer les principaux peuples sénégambiens et leurs origines.",
+      "Reconnaître les traces d’un peuplement très ancien (mégalithes, amas coquilliers).",
+      "Nommer les trois pôles politiques : Tekrour et Fouta, Jolof, Gaabu."
+    ],
+    "prerequis": [
+      "Les empires du Ghana, du Mali et du Songhaï.",
+      "Situer les fleuves Sénégal et Gambie sur une carte.",
+      "Distinguer source orale, source écrite et source archéologique."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel fleuve borde la Sénégambie au nord ?",
+        "options": [
+          "Le fleuve Sénégal",
+          "Le Niger",
+          "Le Nil",
+          "Le Congo"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le fleuve Sénégal forme la limite nord."
+      },
+      {
+        "question": "Quel océan borde la Sénégambie à l’ouest ?",
+        "options": [
+          "L’océan Atlantique",
+          "L’océan Indien",
+          "L’océan Pacifique",
+          "La mer Rouge"
+        ],
+        "correctIndex": 0,
+        "explanation": "La façade atlantique ouvre la région au commerce maritime."
+      },
+      {
+        "question": "Quel peuple vit surtout dans le nord du Sénégal actuel ?",
+        "options": [
+          "Les Halpulaar (Toucouleurs et Peuls)",
+          "Les Bassaris",
+          "Les Maures de Mauritanie",
+          "Les Touaregs"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils occupent la vallée du fleuve Sénégal."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Un espace géographique ouvert, traversé par de grands fleuves",
+        "introduction": [
+          "Le mot **Sénégambie** désigne l’espace compris entre le fleuve Sénégal et le fleuve Gambie, élargi aux rivières du Sud. Ce nom est né de l’union des deux fleuves qui servent de repères. Dans ce chapitre, nous situons cette région, puis nous voyons comment elle s’est peuplée."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les limites et les fleuves",
+            "contenu": [
+              "La Sénégambie s’étend du **fleuve Sénégal** au nord jusqu’aux rivières du sud (la **Casamance** et le **Rio Geba**), en passant par le **fleuve Gambie** au centre. Elle est bordée à l’ouest par l’**océan Atlantique** et rejoint à l’est les plateaux du **Fouta-Djalon**, où naissent plusieurs fleuves. Aujourd’hui, cet espace recouvre le Sénégal, la Gambie, une partie de la Mauritanie, de la Guinée et la Guinée-Bissau.",
+              "Les fleuves jouent un rôle essentiel. Ils servent de **routes** pour transporter les marchandises et les personnes, de **réserves d’eau** pour l’élevage et pour les cultures, et de **limites** naturelles entre les royaumes. Dans la vallée du fleuve Sénégal, la crue annuelle dépose du limon et permet de cultiver après le retrait des eaux. Plus au sud, les estuaires de la Gambie et de la Casamance se prêtent à la riziculture et à la pêche."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Un carrefour entre trois mondes",
+            "contenu": [
+              "La Sénégambie est un **espace de contact**. Au nord, elle touche le monde saharien, d’où viennent le sel et les caravanes. À l’est, elle est liée au Soudan occidental, c’est-à-dire aux empires du Ghana et du Mali. Au sud, elle rejoint la forêt guinéenne. Cette position explique que des hommes, des idées et des marchandises s’y soient croisés très tôt.",
+              "Le climat y change du nord au sud : le nord est sec et propice à l’élevage, le centre convient aux céréales comme le mil, et le sud, plus pluvieux, favorise le riz et les forêts. Cette variété de milieux pousse les populations à échanger leurs produits : l’éleveur vend du lait et du bétail, le cultivateur du mil, le pêcheur du poisson séché, le forgeron des outils."
+            ],
+            "tableau": {
+              "titre": "Les grandes parties de la Sénégambie",
+              "headers": [
+                "Espace",
+                "Milieu",
+                "Activités principales"
+              ],
+              "rows": [
+                [
+                  "Nord (vallée du fleuve Sénégal)",
+                  "Fleuve et zones inondables",
+                  "Culture de décrue, élevage, pêche"
+                ],
+                [
+                  "Centre-ouest (entre Sénégal et Gambie)",
+                  "Savane et littoral",
+                  "Mil, arachide plus tard, pêche, artisanat"
+                ],
+                [
+                  "Sud (Gambie, Casamance, Rio Geba)",
+                  "Estuaires, mangroves, forêts",
+                  "Riziculture, pêche, cire et miel"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "5e-hist-13-senegambie"
+        ]
+      },
+      {
+        "titre": "Un peuplement ancien et métissé",
+        "introduction": [
+          "Les hommes vivent en Sénégambie depuis la préhistoire. Entre le XIe et le XVIe siècle, de nouveaux groupes arrivent et se mêlent aux populations déjà installées."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Les traces d’un très ancien peuplement",
+            "contenu": [
+              "Les archéologues ont retrouvé en Sénégambie des **amas coquilliers**, c’est-à-dire d’immenses tas de coquillages laissés par des pêcheurs, notamment dans le delta du Saloum. Ils prouvent que des communautés vivaient de pêche et de ramassage bien avant l’arrivée des grands royaumes. On y trouve aussi des **mégalithes**, grandes pierres dressées ou cercles de pierres, à Sine Ngayène, Wanar au Sénégal et à Wassu en Gambie. Ces sites funéraires, qui datent de plus d’un millier d’années, ont été inscrits au patrimoine mondial de l’UNESCO.",
+              "Ces vestiges montrent que la Sénégambie n’était pas un espace vide : des sociétés organisées, capables de transporter et de dresser de lourdes pierres, y existaient déjà. Comme il n’y a pas d’écriture pour cette époque, les historiens s’appuient sur l’archéologie, sur la tradition orale et sur de rares textes arabes."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Les peuples sénégambiens",
+            "contenu": [
+              "Du XIe au XVIe siècle, des migrations venues du Nil, du Sahara, du Wagadou et du Mandé rencontrent les populations locales. De ces mélanges naissent les grands peuples actuels : les **Halpulaar** (Toucouleurs et Peuls) dans la vallée du fleuve Sénégal, les **Wolofs** au centre-ouest, les **Sérères** autour du Sine et du Saloum, les **Soninkés** à l’est, les **Mandingues** et les **Diolas** au sud, les **Bassaris** et d’autres groupes au sud-est.",
+              "Ces peuples ne vivent pas isolés : ils se marient entre eux, parlent souvent plusieurs langues et partagent des institutions comme la parenté à plaisanterie. Un même nom de famille, par exemple Diop, Fall ou Ndiaye, se retrouve dans plusieurs groupes, signe de ces anciens mélanges."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confondez pas la Sénégambie, espace historique, et le Sénégal actuel, qui est un État créé bien plus tard. Les royaumes du XIVe siècle ne respectent pas les frontières d’aujourd’hui. Évitez aussi de croire que chaque peuple a vécu seul dans son coin : les mélanges et les échanges sont la règle. Pour situer la région, citez toujours deux fleuves et une limite maritime."
+          }
+        ]
+      },
+      {
+        "titre": "Un découpage politique en trois grands pôles",
+        "introduction": [
+          "Du XIe au XVIe siècle, la vie politique de la Sénégambie s’organise autour de trois ensembles principaux. Chacun domine une partie de la région et a son histoire propre."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Le Tekrour et le Fouta, le Jolof et le Gaabu",
+            "contenu": [
+              "Au **nord**, dans la vallée du fleuve Sénégal, se trouve le **Tekrour**, puis le **Fouta Toro**, habité surtout par les Halpulaar. Au **centre-ouest**, l’**empire du Jolof** réunit plusieurs royaumes wolofs et sérères sous l’autorité d’un souverain appelé Bourba. Au **sud**, l’**empire du Gaabu**, né d’une province du Mali, domine la Gambie méridionale, la Casamance et le nord de l’actuelle Guinée-Bissau.",
+              "Ces trois ensembles se partagent la région sans que leurs limites soient toujours précises : les pouvoirs s’exercent sur des populations et sur des routes plus que sur des frontières tracées. Les trois chapitres suivants étudient chacun d’eux."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Placer les trois pôles",
+                "enonce": "Un élève doit situer sur une carte les trois pôles. Où place-t-il chacun ?",
+                "etapes": [
+                  "Le Tekrour et le Fouta se trouvent au nord, le long du fleuve Sénégal.",
+                  "Le Jolof est au centre-ouest, entre le fleuve Sénégal et la Gambie.",
+                  "Le Gaabu se trouve au sud, vers la Casamance et le Rio Geba."
+                ],
+                "conclusion": "Les trois pôles se lisent du nord au sud : Tekrour et Fouta, Jolof, Gaabu."
+              }
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Pourquoi cette région est-elle un lieu d’échanges ?",
+            "contenu": [
+              "Les royaumes sénégambiens tirent profit de leur position. Ils reçoivent du nord le sel et les produits du Maghreb, et ils envoient vers le nord l’or, la cire, les peaux et le mil. Sur la côte, ils entrent en contact avec les navires portugais à partir de la fin du XVe siècle. Les fleuves Sénégal et Gambie permettent de remonter loin dans les terres, de sorte que les marchandises de l’intérieur arrivent jusqu’à l’océan.",
+              "Cette position de carrefour explique aussi les rivalités. Contrôler une rive, un gué ou une escale rapporte des taxes, et chaque royaume cherche à dominer les routes qui l’enrichissent. C’est une des clés pour comprendre la naissance puis l’éclatement des grands ensembles que nous allons étudier."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Délimiter la Sénégambie",
+        "enonce": "Citez deux fleuves et une limite maritime qui permettent de situer la Sénégambie.",
+        "corrige_etapes": [
+          "Le fleuve Sénégal borde la région au nord et le fleuve Gambie la traverse au centre.",
+          "L’océan Atlantique la limite à l’ouest.",
+          "On peut ajouter la Casamance et le Rio Geba au sud, et le Fouta-Djalon au sud-est."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Associer peuple et région",
+        "enonce": "Associez chaque peuple à sa région : Halpulaar, Wolofs, Diolas.",
+        "corrige_etapes": [
+          "Les Halpulaar vivent surtout dans la vallée du fleuve Sénégal, au nord.",
+          "Les Wolofs occupent le centre-ouest, entre le Sénégal et la Gambie.",
+          "Les Diolas vivent au sud, en Casamance, dans une région de riziculture."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calculer une durée",
+        "enonce": "Les mégalithes de Wanar ont plus de mille ans. Si une pierre date de l’an 900, quel âge a-t-elle en 2026 ?",
+        "corrige_etapes": [
+          "On calcule la différence : $2026 - 900 = 1126$ ans.",
+          "La pierre a donc environ mille cent ans.",
+          "Cela montre que la Sénégambie était peuplée bien avant les grands royaumes du Moyen Âge."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Le rôle des fleuves",
+        "enonce": "Expliquez pourquoi les fleuves sont si importants dans l’histoire de la Sénégambie.",
+        "corrige_etapes": [
+          "Ils servent de routes pour transporter les marchandises et les personnes vers l’intérieur et vers l’océan.",
+          "Ils fournissent l’eau et le limon qui permettent de cultiver et d’élever des troupeaux.",
+          "Ils marquent aussi des limites entre royaumes, ce qui en fait des enjeux de pouvoir."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Un peuplement métissé",
+        "enonce": "Montrez que les peuples sénégambiens se sont mélangés au fil des siècles.",
+        "corrige_etapes": [
+          "Des migrations venues du Nil, du Sahara, du Wagadou et du Mandé rencontrent les populations locales entre le XIe et le XVIe siècle.",
+          "Les peuples parlent souvent plusieurs langues et se marient entre eux.",
+          "Des noms de famille comme Diop, Fall ou Ndiaye se retrouvent dans plusieurs groupes, signe de ces mélanges."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Présenter la Sénégambie",
+        "enonce": "Sujet : présentez la Sénégambie du XIe au XVIe siècle (cadre géographique, peuplement, pôles politiques).",
+        "corrige_etapes": [
+          "Introduction : la Sénégambie est l’espace situé entre le fleuve Sénégal, le fleuve Gambie et les rivières du Sud, ouvert sur l’Atlantique.",
+          "Première partie : c’est un carrefour entre le Sahara, le Soudan et la forêt guinéenne, traversé par de grands fleuves qui servent de routes et de réserves d’eau.",
+          "Deuxième partie : elle est peuplée depuis très longtemps, comme le montrent les amas coquilliers et les mégalithes, puis par des migrations qui donnent les Halpulaar, Wolofs, Sérères, Mandingues, Diolas et d’autres.",
+          "Troisième partie : trois pôles la structurent, le Tekrour et le Fouta au nord, le Jolof au centre-ouest et le Gaabu au sud.",
+          "Conclusion : un espace de contacts et d’échanges, dont l’histoire se lit dans la diversité de ses peuples."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quel fleuve borde la Sénégambie au nord ?",
+        "options": [
+          "Le fleuve Sénégal",
+          "Le Niger",
+          "Le Nil",
+          "Le Zambèze"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il forme la limite nord."
+      },
+      {
+        "question": "Quel fleuve traverse le centre de la Sénégambie ?",
+        "options": [
+          "Le fleuve Gambie",
+          "Le Congo",
+          "Le Rhin",
+          "Le Limpopo"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il se jette dans l’Atlantique."
+      },
+      {
+        "question": "Que désigne le mot Sénégambie ?",
+        "options": [
+          "L’espace entre les fleuves Sénégal et Gambie",
+          "Un seul royaume",
+          "Un désert",
+          "Une ville"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est le nom d’un espace géographique."
+      },
+      {
+        "question": "Que sont les amas coquilliers ?",
+        "options": [
+          "Des tas de coquillages laissés par des pêcheurs",
+          "Des mines d’or",
+          "Des tombeaux de rois",
+          "Des remparts"
+        ],
+        "correctIndex": 0,
+        "explanation": "On en trouve dans le delta du Saloum."
+      },
+      {
+        "question": "Que sont les mégalithes de Sine Ngayène et Wassu ?",
+        "options": [
+          "De grandes pierres dressées, sites funéraires",
+          "Des marchés",
+          "Des mosquées",
+          "Des forts portugais"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils sont inscrits au patrimoine mondial de l’UNESCO."
+      },
+      {
+        "question": "Quel peuple occupe surtout la vallée du fleuve Sénégal ?",
+        "options": [
+          "Les Halpulaar",
+          "Les Bassaris",
+          "Les Diolas",
+          "Les Vikings"
+        ],
+        "correctIndex": 0,
+        "explanation": "Toucouleurs et Peuls."
+      },
+      {
+        "question": "Quel ensemble domine le centre-ouest ?",
+        "options": [
+          "L’empire du Jolof",
+          "Le Gaabu",
+          "Le Ghana",
+          "L’empire byzantin"
+        ],
+        "correctIndex": 0,
+        "explanation": "Entre le Sénégal et la Gambie."
+      },
+      {
+        "question": "Où se trouve le Gaabu ?",
+        "options": [
+          "Au sud, vers la Casamance et le Rio Geba",
+          "Au nord du Sahara",
+          "En Égypte",
+          "Au Maroc"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il naît d’une province du Mali."
+      },
+      {
+        "question": "Quel massif donne naissance à plusieurs fleuves au sud-est ?",
+        "options": [
+          "Le Fouta-Djalon",
+          "L’Atlas",
+          "Le Hoggar",
+          "Les Alpes"
+        ],
+        "correctIndex": 0,
+        "explanation": "On l’appelle le château d’eau de l’Afrique de l’Ouest."
+      },
+      {
+        "question": "Comment les historiens étudient-ils ces époques sans écriture ?",
+        "options": [
+          "Par l’archéologie et la tradition orale",
+          "Par la télévision",
+          "Par des journaux",
+          "Par des photos"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils croisent plusieurs sources."
+      },
+      {
+        "question": "Pourquoi la Sénégambie est-elle un carrefour ?",
+        "options": [
+          "Elle touche le Sahara, le Soudan et la forêt",
+          "Elle est une île",
+          "Elle est isolée",
+          "Elle n’a pas de fleuves"
+        ],
+        "correctIndex": 0,
+        "explanation": "Hommes et marchandises s’y croisent."
+      }
+    ],
+    "fiche_memo": [
+      "La Sénégambie est l’espace entre les fleuves Sénégal et Gambie, élargi à la Casamance et au Rio Geba.",
+      "Elle est bordée à l’ouest par l’Atlantique et rejoint le Fouta-Djalon au sud-est.",
+      "Amas coquilliers et mégalithes prouvent un peuplement très ancien.",
+      "Peuples : Halpulaar, Wolofs, Sérères, Soninkés, Mandingues, Diolas, Bassaris.",
+      "Trois pôles : Tekrour et Fouta (nord), Jolof (centre-ouest), Gaabu (sud).",
+      "Ne pas confondre Sénégambie historique et Sénégal actuel."
+    ],
+    "lexique": [
+      {
+        "terme": "Sénégambie",
+        "definition": "Espace situé entre les fleuves Sénégal et Gambie."
+      },
+      {
+        "terme": "Amas coquillier",
+        "definition": "Grand tas de coquillages laissé par d’anciens pêcheurs."
+      },
+      {
+        "terme": "Mégalithe",
+        "definition": "Grande pierre dressée, souvent funéraire."
+      },
+      {
+        "terme": "Halpulaar",
+        "definition": "Ensemble des peuples qui parlent le pulaar : Toucouleurs et Peuls."
+      },
+      {
+        "terme": "Estuaire",
+        "definition": "Embouchure large d’un fleuve dans la mer."
+      },
+      {
+        "terme": "Migration",
+        "definition": "Déplacement d’un groupe humain vers un autre lieu."
+      },
+      {
+        "terme": "Source archéologique",
+        "definition": "Trace matérielle du passé retrouvée dans le sol."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que la Sénégambie ?",
+        "back": "L’espace entre les fleuves Sénégal et Gambie."
+      },
+      {
+        "tag": "Peuple",
+        "front": "Qui vit dans la vallée du fleuve Sénégal ?",
+        "back": "Les Halpulaar."
+      },
+      {
+        "tag": "Site",
+        "front": "Où voit-on des mégalithes ?",
+        "back": "À Sine Ngayène, Wanar et Wassu."
+      },
+      {
+        "tag": "Pôle",
+        "front": "Quel empire domine le centre-ouest ?",
+        "back": "Le Jolof."
+      },
+      {
+        "tag": "Pôle",
+        "front": "Quel empire domine le sud ?",
+        "back": "Le Gaabu."
+      },
+      {
+        "tag": "Piège",
+        "front": "Sénégambie et Sénégal sont-ils identiques ?",
+        "back": "Non, le premier est un espace historique."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 3 : La Sénégambie du XIe au XVIe siècle",
+    "resume_court": "Situer la Sénégambie entre le fleuve Sénégal, le fleuve Gambie et les rivières du Sud, comprendre comment ses peuples se sont installés et reconnaître les trois pôles politiques qui la structurent du XIe au XVIe siècle.",
+    "schemas": [
+      {
+        "id": "5e-hist-13-senegambie",
+        "titre": "Schéma : la Sénégambie et ses trois pôles",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la Sénégambie : le fleuve Sénégal au nord, le fleuve Gambie au centre, la Casamance et le Rio Geba au sud, l’océan Atlantique à l’ouest et le Fouta-Djalon au sud-est, avec trois pôles politiques : Tekrour et Fouta, Jolof, Gaabu\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La Sénégambie du XIe au XVIe siècle</text>\n  <rect x=\"15\" y=\"45\" width=\"110\" height=\"230\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"70\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Océan</text><text x=\"70\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Atlantique</text><text x=\"70\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">à l’ouest</text>\n  <rect x=\"145\" y=\"45\" width=\"420\" height=\"55\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"355\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Fleuve Sénégal (nord)</text><text x=\"355\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Tekrour puis Fouta Toro</text>\n  <rect x=\"145\" y=\"115\" width=\"420\" height=\"55\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"355\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Entre Sénégal et Gambie (centre-ouest)</text><text x=\"355\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Empire du Jolof</text>\n  <rect x=\"145\" y=\"185\" width=\"420\" height=\"90\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"355\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Fleuve Gambie, Casamance, Rio Geba (sud)</text><text x=\"355\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Empire du Gaabu, capitale Kansala</text><text x=\"355\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Rizières et mangroves</text>\n  <rect x=\"585\" y=\"45\" width=\"120\" height=\"230\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"645\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Fouta-Djalon</text><text x=\"645\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">au sud-est</text><text x=\"645\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Source des</text><text x=\"645\" y=\"136\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">fleuves</text>\n  <text x=\"360\" y=\"300\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Un carrefour entre le Sahara, le Soudan et la forêt guinéenne</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Le fleuve Sénégal borde la région au nord, où se trouvent le Tekrour puis le Fouta Toro."
+          },
+          {
+            "num": 2,
+            "label": "Entre le Sénégal et la Gambie s’étend l’empire du Jolof."
+          },
+          {
+            "num": 3,
+            "label": "Au sud, le Gaabu domine la Casamance, la Gambie méridionale et le Rio Geba."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-hist-14-tekrour-fouta",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 14,
+    "titre_chapitre": "Le Tekrour et le Fouta",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Situer le Tekrour dans la moyenne vallée du fleuve Sénégal.",
+      "Expliquer le rôle de War Diaby dans l’adoption de l’islam.",
+      "Présenter Koli Tenguella et la dynastie des Deniankobé.",
+      "Distinguer waalo et jeeri et décrire l’économie de la vallée."
+    ],
+    "prerequis": [
+      "Le cadre géographique de la Sénégambie.",
+      "L’empire du Ghana et le mouvement almoravide.",
+      "Lire une frise chronologique simple."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Dans quelle vallée se situe le Tekrour ?",
+        "options": [
+          "La vallée du fleuve Sénégal",
+          "La vallée du Nil",
+          "La vallée du Niger",
+          "La vallée du Rhône"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le Tekrour occupe la moyenne vallée du fleuve Sénégal."
+      },
+      {
+        "question": "Quelle religion adopte officiellement le roi War Diaby ?",
+        "options": [
+          "L’islam",
+          "Le christianisme",
+          "Le bouddhisme",
+          "Le judaïsme"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le Tekrour est le premier royaume ouest-africain musulman."
+      },
+      {
+        "question": "Comment appelle-t-on la terre inondée par la crue du fleuve ?",
+        "options": [
+          "Le waalo",
+          "Le jeeri",
+          "La banquise",
+          "Le glacier"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le waalo se cultive après la décrue."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Le Tekrour, foyer ancien et premier État musulman",
+        "introduction": [
+          "Dans la moyenne vallée du fleuve Sénégal, l’actuel **Fouta Toro**, un royaume nommé **Tekrour** apparaît dès les IXe et Xe siècles. C’est l’un des plus anciens États de la Sénégambie."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Un royaume né sur le fleuve",
+            "contenu": [
+              "Le Tekrour occupe les rives du fleuve Sénégal, dans une zone où la crue annuelle fertilise les terres. Les habitants, ancêtres des Halpulaar, associent l’agriculture, l’élevage et la pêche. Les chefs contrôlent le passage sur le fleuve et les routes qui relient le Sahara à la région de l’or, ce qui leur permet de prélever des taxes.",
+              "Le nom de **Tekrour** est connu par des auteurs arabes, qui l’emploient pour désigner le pays et ses habitants. Pour les voyageurs du Maghreb, c’est un pays lointain mais bien organisé, doté d’un roi, de marchés et de troupeaux nombreux. Les historiens recoupent ces témoignages avec la tradition orale et l’archéologie pour reconstituer son histoire."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "War Diaby et l’adoption de l’islam",
+            "contenu": [
+              "Sous le règne de **War Diaby**, mort vers **1040**, le Tekrour devient le premier royaume d’Afrique de l’Ouest à adopter officiellement l’**islam**. Cette conversion du roi a une grande importance : elle donne à la religion un appui politique et pousse ses sujets, peu à peu, à la suivre. Le souverain se rapproche aussi des **Almoravides**, un mouvement religieux et guerrier venu du Sahara, dont il devient un allié.",
+              "Grâce à ces liens, le Tekrour devient un centre de rayonnement religieux et commercial. On y échange de l’or, du coton, du mil et du cuir. L’islam y favorise l’écriture arabe, les écoles coraniques et les relations avec le monde du Maghreb, sans faire disparaître pour autant les traditions locales, qui continuent de coexister avec la nouvelle religion."
+            ],
+            "attention": "Méthode et pièges fréquents : ne dites pas que tout le Sénégal est devenu musulman à l’époque de War Diaby. C’est le roi du Tekrour qui se convertit, et l’islam se diffuse ensuite progressivement, sur plusieurs siècles. Ne confondez pas non plus Tekrour (le royaume ancien) et Fouta Toro (le nom pris après le XVIe siècle). Retenez toujours une date approchée : vers 1040.",
+            "tableau": {
+              "titre": "Repères sur le Tekrour",
+              "headers": [
+                "Repère",
+                "Information"
+              ],
+              "rows": [
+                [
+                  "Localisation",
+                  "Moyenne vallée du fleuve Sénégal (Fouta Toro)"
+                ],
+                [
+                  "Période",
+                  "IXe-Xe siècle jusqu’au début du XVIe siècle"
+                ],
+                [
+                  "Roi connu",
+                  "War Diaby, mort vers 1040"
+                ],
+                [
+                  "Religion",
+                  "Premier royaume ouest-africain à adopter officiellement l’islam"
+                ],
+                [
+                  "Produits",
+                  "Or, coton, mil, cuir"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "5e-hist-14-tekrour"
+        ]
+      },
+      {
+        "titre": "Du Tekrour au Fouta denianké",
+        "introduction": [
+          "Après plusieurs siècles, le Tekrour subit l’influence de ses voisins puissants. Au début du XVIe siècle, une nouvelle dynastie réorganise la vallée."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Un royaume sous l’influence de ses voisins",
+            "contenu": [
+              "Au fil du temps, le Tekrour est tour à tour touché par la puissance du **Ghana**, puis du **Mali**, puis du **Jolof**. Ces empires se disputent le contrôle des routes de l’or et du sel, et la vallée du fleuve, riche et bien placée, attire leurs ambitions. Les chefs du Tekrour doivent parfois reconnaître l’autorité d’un souverain plus fort, ou lui verser un tribut, tout en gardant une partie de leur autonomie.",
+              "Cette période est un temps de transformations. Les populations peules, éleveurs mobiles, deviennent plus nombreuses dans la vallée et se mêlent aux agriculteurs et pêcheurs locaux. C’est de cette rencontre que naît, peu à peu, l’ensemble halpulaar, dont les membres parlent la même langue, le pulaar."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Koli Tenguella et le Fouta Toro",
+            "contenu": [
+              "Au début du **XVIe siècle**, le chef peul **Koli Tenguella** réunit la vallée du fleuve. Il fonde la dynastie des **Deniankobé** (ou Deniankés) et donne au pays le nom de **Fouta Toro**. Le souverain porte le titre de **Satigui**. À partir de cette époque, le Fouta n’est plus une simple province placée sous l’influence d’un autre empire : c’est un royaume solide, avec ses chefs, son armée et ses règles.",
+              "Cette date est un tournant. Le Fouta des Deniankobé domine la vallée pendant près de deux siècles, avant que de nouvelles forces religieuses et politiques ne le transforment. L’histoire du Tekrour au Fouta montre qu’un même espace peut changer de nom et de dynastie tout en gardant les mêmes habitants et les mêmes activités."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Lire une frise",
+                "enonce": "Sur une frise, on place la mort de War Diaby vers 1040 et l’arrivée de Koli Tenguella au début du XVIe siècle, vers 1500. Combien d’années les séparent environ ?",
+                "etapes": [
+                  "On soustrait les deux dates : $1500 - 1040 = 460$.",
+                  "Il s’écoule donc environ quatre cent soixante ans."
+                ],
+                "conclusion": "Entre ces deux repères, la vallée connaît près de cinq siècles d’histoire."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "La vie économique : waalo et jeeri",
+        "introduction": [
+          "La prospérité du Fouta repose sur la complémentarité des milieux de la vallée. Elle explique que cette région ait été peuplée très tôt et qu’elle le soit encore."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Le waalo, le jeeri, l’élevage et la pêche",
+            "contenu": [
+              "Le **waalo** désigne les terres basses inondées chaque année par la crue du fleuve. Quand l’eau se retire, on y sème du sorgho, du maïs ou du mil : c’est la culture de **décrue**. Le **jeeri** désigne les terres hautes, qui ne sont pas inondées et que l’on cultive grâce à la pluie, en saison des pluies, avec du mil surtout. L’**élevage** de bovins et de moutons occupe les Peuls, qui déplacent leurs troupeaux selon les saisons, et la **pêche fluviale** fournit du poisson frais ou séché.",
+              "Ces activités se complètent : après la récolte, les troupeaux paissent sur les champs de waalo et fument le sol, tandis que les cultivateurs échangent leurs céréales contre du lait et de la viande. Cette entraide économique assure à la vallée une réserve de nourriture qui aide à traverser les mauvaises années et à nourrir les marchés."
+            ],
+            "tableau": {
+              "titre": "Les milieux de la vallée du fleuve Sénégal",
+              "headers": [
+                "Milieu",
+                "Caractère",
+                "Activité"
+              ],
+              "rows": [
+                [
+                  "Waalo",
+                  "Terres inondées par la crue",
+                  "Culture de décrue (sorgho, maïs)"
+                ],
+                [
+                  "Jeeri",
+                  "Terres hautes, arrosées par la pluie",
+                  "Mil, élevage de saison sèche"
+                ],
+                [
+                  "Le fleuve",
+                  "Eau toute l’année ou presque",
+                  "Pêche, transport, abreuvoir"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "3.2",
+            "titre": "Une région d’échanges",
+            "contenu": [
+              "Le fleuve Sénégal est une route. Des pirogues le remontent et le descendent chargées de mil, de coton, de sel et de bétail. Aux escales, les marchés réunissent éleveurs, cultivateurs, pêcheurs et artisans. Le coton y est filé et tissé en bandes, que l’on utilise aussi comme monnaie d’échange, et les forgerons fabriquent des houes et des armes.",
+              "Aujourd’hui encore, la vallée du fleuve Sénégal, autour de Podor, Matam et Saint-Louis, vit de ces mêmes activités. Les aménagements modernes, comme les barrages de Diama et de Manantali, ont changé la manière de gérer l’eau, mais le rythme de la crue et de la décrue reste au cœur de la vie des villages."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Situer le Tekrour",
+        "enonce": "Où se trouve le Tekrour et quel est son nom actuel ?",
+        "corrige_etapes": [
+          "Le Tekrour se trouve dans la moyenne vallée du fleuve Sénégal.",
+          "Cette région correspond à l’actuel Fouta Toro, au nord du Sénégal.",
+          "Les habitants sont les ancêtres des Halpulaar, qui parlent le pulaar."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Définir waalo et jeeri",
+        "enonce": "Définissez le waalo et le jeeri et citez une culture pour chacun.",
+        "corrige_etapes": [
+          "Le waalo est la terre basse inondée par la crue, où l’on cultive du sorgho ou du maïs après la décrue.",
+          "Le jeeri est la terre haute, non inondée, où l’on cultive surtout du mil grâce à la pluie.",
+          "Les deux milieux se complètent avec l’élevage et la pêche."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calculer un écart",
+        "enonce": "War Diaby meurt vers 1040 et Koli Tenguella fonde le Fouta vers 1500. Combien d’années les séparent ?",
+        "corrige_etapes": [
+          "On soustrait : $1500 - 1040 = 460$.",
+          "Il s’écoule environ 460 ans entre les deux repères.",
+          "Cela représente près de cinq siècles d’histoire de la vallée du fleuve Sénégal."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "L’importance de War Diaby",
+        "enonce": "Expliquez pourquoi la conversion de War Diaby est un événement important.",
+        "corrige_etapes": [
+          "Il fait du Tekrour le premier royaume d’Afrique de l’Ouest à adopter officiellement l’islam.",
+          "La conversion du roi donne un appui politique à la religion, qui se diffuse ensuite chez ses sujets.",
+          "Elle rapproche le Tekrour des Almoravides et du monde du Maghreb, ce qui renforce son commerce."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "La complémentarité des activités",
+        "enonce": "Montrez comment l’agriculture, l’élevage et la pêche se complètent dans la vallée du fleuve.",
+        "corrige_etapes": [
+          "Après la récolte, les troupeaux paissent sur les champs de waalo et fument la terre.",
+          "Les cultivateurs échangent leurs céréales contre le lait et la viande des éleveurs.",
+          "La pêche apporte du poisson frais ou séché, ce qui diversifie l’alimentation et les échanges au marché."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Du Tekrour au Fouta",
+        "enonce": "Sujet : racontez l’évolution de la vallée du fleuve Sénégal du IXe au XVIe siècle et montrez d’où vient sa richesse.",
+        "corrige_etapes": [
+          "Introduction : dans la moyenne vallée du fleuve Sénégal naît dès les IXe et Xe siècles le royaume du Tekrour.",
+          "Première partie : vers 1040, le roi War Diaby adopte l’islam, s’allie aux Almoravides et fait du Tekrour un centre religieux et commercial.",
+          "Deuxième partie : après avoir subi l’influence du Ghana, du Mali et du Jolof, la vallée est unifiée au début du XVIe siècle par Koli Tenguella, qui fonde le Fouta Toro et la dynastie denianké, avec le titre de Satigui.",
+          "Troisième partie : la richesse vient du waalo, du jeeri, de l’élevage et de la pêche, qui se complètent, et du commerce sur le fleuve.",
+          "Conclusion : le nom et la dynastie changent, mais le fleuve reste la source de la prospérité."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Dans quelle vallée se trouve le Tekrour ?",
+        "options": [
+          "La vallée du fleuve Sénégal",
+          "La vallée du Nil",
+          "La vallée du Niger",
+          "La vallée de la Loire"
+        ],
+        "correctIndex": 0,
+        "explanation": "Moyenne vallée du fleuve Sénégal."
+      },
+      {
+        "question": "Qui est War Diaby ?",
+        "options": [
+          "Un roi du Tekrour mort vers 1040",
+          "Un explorateur portugais",
+          "Un empereur du Mali",
+          "Un chef bassari"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il adopte officiellement l’islam."
+      },
+      {
+        "question": "Quel mouvement est allié du Tekrour ?",
+        "options": [
+          "Les Almoravides",
+          "Les Vikings",
+          "Les Romains",
+          "Les Aztèques"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un mouvement religieux venu du Sahara."
+      },
+      {
+        "question": "Que signifie waalo ?",
+        "options": [
+          "Terre basse inondée par la crue",
+          "Terre du désert",
+          "Forêt dense",
+          "Montagne"
+        ],
+        "correctIndex": 0,
+        "explanation": "On y cultive après la décrue."
+      },
+      {
+        "question": "Que signifie jeeri ?",
+        "options": [
+          "Terre haute cultivée grâce à la pluie",
+          "Terre inondée",
+          "Marais salé",
+          "Port de pêche"
+        ],
+        "correctIndex": 0,
+        "explanation": "On y cultive surtout le mil."
+      },
+      {
+        "question": "Qui fonde le Fouta Toro au début du XVIe siècle ?",
+        "options": [
+          "Koli Tenguella",
+          "Ndiadiane Ndiaye",
+          "Soundjata Keïta",
+          "Askia Mohamed"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il fonde la dynastie des Deniankobé."
+      },
+      {
+        "question": "Quel titre porte le roi du Fouta denianké ?",
+        "options": [
+          "Satigui",
+          "Bourba",
+          "Damel",
+          "Mansa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le titre royal des Deniankobé."
+      },
+      {
+        "question": "Quel produit est échangé au Tekrour ?",
+        "options": [
+          "Le coton",
+          "Le pétrole",
+          "Le charbon",
+          "Les machines"
+        ],
+        "correctIndex": 0,
+        "explanation": "Avec l’or, le mil et le cuir."
+      },
+      {
+        "question": "Quel peuple élève des troupeaux dans la vallée ?",
+        "options": [
+          "Les Peuls",
+          "Les Vikings",
+          "Les Romains",
+          "Les Mongols"
+        ],
+        "correctIndex": 0,
+        "explanation": "Éleveurs qui déplacent leurs troupeaux."
+      },
+      {
+        "question": "Quelle culture se pratique après la crue ?",
+        "options": [
+          "La culture de décrue",
+          "La culture sous serre",
+          "La culture sur glace",
+          "La culture hors sol"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle se fait sur le waalo."
+      },
+      {
+        "question": "Quels empires influencent le Tekrour avant le XVIe siècle ?",
+        "options": [
+          "Le Ghana, le Mali et le Jolof",
+          "Rome et Carthage",
+          "Les Aztèques et les Incas",
+          "L’empire ottoman"
+        ],
+        "correctIndex": 0,
+        "explanation": "Voisins puissants de la région."
+      }
+    ],
+    "fiche_memo": [
+      "Le Tekrour naît aux IXe-Xe siècles dans la moyenne vallée du fleuve Sénégal.",
+      "War Diaby, mort vers 1040, adopte l’islam : premier royaume musulman d’Afrique de l’Ouest.",
+      "Le Tekrour est l’allié des Almoravides et échange or, coton, mil et cuir.",
+      "Début du XVIe siècle : Koli Tenguella fonde le Fouta Toro, dynastie des Deniankobé, titre de Satigui.",
+      "Waalo : terres inondées, culture de décrue ; jeeri : terres hautes, culture pluviale.",
+      "Agriculture, élevage et pêche se complètent dans la vallée."
+    ],
+    "lexique": [
+      {
+        "terme": "Tekrour",
+        "definition": "Ancien royaume de la moyenne vallée du fleuve Sénégal."
+      },
+      {
+        "terme": "Fouta Toro",
+        "definition": "Nom pris par la vallée du fleuve Sénégal sous les Deniankobé."
+      },
+      {
+        "terme": "Satigui",
+        "definition": "Titre du souverain du Fouta denianké."
+      },
+      {
+        "terme": "Waalo",
+        "definition": "Terres basses inondées par la crue du fleuve."
+      },
+      {
+        "terme": "Jeeri",
+        "definition": "Terres hautes cultivées grâce à la pluie."
+      },
+      {
+        "terme": "Culture de décrue",
+        "definition": "Culture pratiquée sur les terres après le retrait des eaux."
+      },
+      {
+        "terme": "Almoravides",
+        "definition": "Mouvement religieux et guerrier venu du Sahara au XIe siècle."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Lieu",
+        "front": "Où se trouve le Tekrour ?",
+        "back": "Dans la moyenne vallée du fleuve Sénégal."
+      },
+      {
+        "tag": "Roi",
+        "front": "Qui adopte l’islam vers 1040 ?",
+        "back": "War Diaby."
+      },
+      {
+        "tag": "Fondateur",
+        "front": "Qui fonde le Fouta Toro ?",
+        "back": "Koli Tenguella."
+      },
+      {
+        "tag": "Titre",
+        "front": "Quel est le titre du roi du Fouta denianké ?",
+        "back": "Satigui."
+      },
+      {
+        "tag": "Terre",
+        "front": "Qu’est-ce que le waalo ?",
+        "back": "Une terre basse inondée par la crue."
+      },
+      {
+        "tag": "Terre",
+        "front": "Qu’est-ce que le jeeri ?",
+        "back": "Une terre haute cultivée grâce à la pluie."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 3 : La Sénégambie du XIe au XVIe siècle",
+    "resume_court": "Étudier le Tekrour, premier royaume ouest-africain à adopter officiellement l’islam, puis le Fouta Toro fondé par Koli Tenguella, et comprendre comment la vallée du fleuve Sénégal tire sa richesse de la complémentarité entre waalo, jeeri, élevage et pêche.",
+    "schemas": [
+      {
+        "id": "5e-hist-14-tekrour",
+        "titre": "Schéma : du Tekrour au Fouta Toro",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Frise du Tekrour au Fouta : IXe-Xe siècle naissance du Tekrour, vers 1040 mort de War Diaby, premier royaume musulman, début du XVIe siècle Koli Tenguella fonde le Fouta denianké avec le titre de Satigui\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Du Tekrour au Fouta Toro</text>\n  <line x1=\"40\" y1=\"100\" x2=\"680\" y2=\"100\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <circle cx=\"110\" cy=\"100\" r=\"9\" fill=\"#3B82F6\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <circle cx=\"330\" cy=\"100\" r=\"9\" fill=\"#10B981\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <circle cx=\"590\" cy=\"100\" r=\"9\" fill=\"#E85D3F\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"110\" y=\"75\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">IXe-Xe siècle</text><text x=\"330\" y=\"75\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Vers 1040</text><text x=\"590\" y=\"75\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Début du XVIe siècle</text>\n  <rect x=\"30\" y=\"130\" width=\"160\" height=\"80\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"110\" y=\"155\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Naissance du Tekrour</text><text x=\"110\" y=\"175\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">moyenne vallée</text><text x=\"110\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">du fleuve Sénégal</text>\n  <rect x=\"250\" y=\"130\" width=\"160\" height=\"80\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"330\" y=\"155\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">War Diaby</text><text x=\"330\" y=\"175\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">premier roi musulman</text><text x=\"330\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">allié des Almoravides</text>\n  <rect x=\"510\" y=\"130\" width=\"160\" height=\"80\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"590\" y=\"155\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Koli Tenguella</text><text x=\"590\" y=\"175\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">dynastie denianké</text><text x=\"590\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">titre de Satigui</text>\n  <text x=\"360\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Waalo (terres inondées), jeeri (terres de pluie), élevage et pêche</text>\n  <text x=\"360\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Une vallée riche grâce à la complémentarité de ses milieux</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Le Tekrour naît aux IXe et Xe siècles dans la moyenne vallée du fleuve Sénégal."
+          },
+          {
+            "num": 2,
+            "label": "Vers 1040, War Diaby fait du Tekrour le premier royaume ouest-africain musulman."
+          },
+          {
+            "num": 3,
+            "label": "Au début du XVIe siècle, Koli Tenguella fonde le Fouta Toro et la dynastie denianké."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-hist-15-empire-jolof",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 15,
+    "titre_chapitre": "L’empire du Jolof",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Raconter la fondation du Jolof d’après la tradition orale.",
+      "Citer les provinces vassales et les titres de leurs souverains.",
+      "Décrire les ordres de la société wolof : geer, nyeenyo, jaam.",
+      "Expliquer les causes et les conséquences de la bataille de Danki en 1549."
+    ],
+    "prerequis": [
+      "La Sénégambie : cadre et peuplement.",
+      "Distinguer tradition orale et source écrite.",
+      "Lire une frise chronologique."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel est le titre du souverain du Jolof ?",
+        "options": [
+          "Le Bourba Jolof",
+          "Le Satigui",
+          "Le Mansa",
+          "L’askia"
+        ],
+        "correctIndex": 0,
+        "explanation": "Bourba est le titre du chef suprême du Jolof."
+      },
+      {
+        "question": "Quel est le titre du roi du Cayor ?",
+        "options": [
+          "Le Damel",
+          "Le Brak",
+          "Le Teigne",
+          "Le Bour Sine"
+        ],
+        "correctIndex": 0,
+        "explanation": "Damel est le titre du souverain du Cayor."
+      },
+      {
+        "question": "Quelle bataille provoque l’éclatement du Jolof ?",
+        "options": [
+          "La bataille de Danki",
+          "La bataille de Poitiers",
+          "La bataille de Kirina",
+          "La bataille de Tondibi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle a lieu en 1549."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "La fondation du Jolof",
+        "introduction": [
+          "L’**empire du Jolof** est le grand ensemble politique du centre-ouest de la Sénégambie. Il naît aux XIIIe et XIVe siècles. Son origine nous est surtout connue par la **tradition orale**, transmise par les griots."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Ndiadiane Ndiaye, un fondateur entre légende et histoire",
+            "contenu": [
+              "Selon la tradition, un jeune homme nommé **Ndiadiane Ndiaye** surgit des eaux du fleuve Sénégal, dans le Walo, au moment où des pêcheurs se querellent. Il apaise leur conflit sans violence, et les gens le reconnaissent comme un souverain légitime. Il fonde alors l’empire du Jolof et prend le titre de **Bourba Jolof**.",
+              "Ce récit est une légende, mais il porte un message : le pouvoir du fondateur repose sur la **justice** et sur l’**arbitrage pacifique**, non sur la force seule. Les historiens ne prennent pas le récit au pied de la lettre : ils y voient la trace de l’union de plusieurs groupes autour d’un chef capable d’arbitrer. Pour dater et préciser les faits, ils croisent la tradition orale avec des récits écrits plus tardifs."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Une tradition orale à manier avec prudence",
+            "contenu": [
+              "Les **griots**, gardiens de la mémoire, transmettent les généalogies des rois et les grands épisodes de l’histoire. Leur récit varie parfois d’une famille à l’autre, parce que chacun met en valeur ses ancêtres. L’historien compare donc plusieurs versions, relève ce qui se répète et cherche des preuves extérieures, comme des textes arabes ou portugais.",
+              "Cette méthode vaut pour tous les empires de ce chapitre : la tradition orale est une source précieuse, mais elle doit être confrontée à d’autres sources. Elle n’est ni plus vraie ni plus fausse que les documents écrits, elle a simplement un autre mode de transmission."
+            ],
+            "attention": "Méthode et pièges fréquents : ne présentez pas Ndiadiane Ndiaye comme un personnage dont chaque détail est prouvé. Écrivez « selon la tradition orale » quand vous racontez la légende du fleuve. Retenez aussi que le Jolof est une confédération, non un pays unique. Enfin, ne confondez pas les titres : Bourba (Jolof), Brak (Walo), Damel (Cayor), Teigne (Baol)."
+          }
+        ],
+        "schema_ids": [
+          "5e-hist-15-jolof"
+        ]
+      },
+      {
+        "titre": "Une confédération de royaumes et une société hiérarchisée",
+        "introduction": [
+          "À son apogée, le Jolof ne gouverne pas directement tout le territoire. Il regroupe des royaumes dirigés par leurs propres souverains, qui reconnaissent son autorité."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Un souverain et des royaumes vassaux",
+            "contenu": [
+              "Le **Bourba Jolof** est le chef suprême. Autour de lui se trouvent des **royaumes vassaux** : le **Walo** (souverain : le **Brak**), le **Cayor** (le **Damel**), le **Baol** (le **Teigne**), le **Sine** (le **Bour Sine**) et le **Saloum** (le **Bour Saloum**). Chacun conserve son territoire, ses chefs et ses coutumes, mais reconnaît l’autorité du Bourba et lui verse un **tribut** chaque année, en grains, en bétail ou en étoffes.",
+              "Cette organisation s’appelle une **confédération** : des États unis par un lien de dépendance, mais qui gardent une grande autonomie. Elle fonctionne tant que le Bourba est assez fort pour se faire respecter, et que le tribut paraît acceptable aux provinces. Quand le centre s’affaiblit, les provinces peuvent se détacher, comme nous le verrons."
+            ],
+            "tableau": {
+              "titre": "Les royaumes du Jolof et leurs souverains",
+              "headers": [
+                "Royaume",
+                "Titre du souverain",
+                "Position"
+              ],
+              "rows": [
+                [
+                  "Jolof",
+                  "Bourba Jolof",
+                  "Centre, chef suprême"
+                ],
+                [
+                  "Walo",
+                  "Brak",
+                  "Nord, vallée du fleuve"
+                ],
+                [
+                  "Cayor",
+                  "Damel",
+                  "Ouest, côte"
+                ],
+                [
+                  "Baol",
+                  "Teigne",
+                  "Centre-ouest"
+                ],
+                [
+                  "Sine",
+                  "Bour Sine",
+                  "Sud, pays sérère"
+                ],
+                [
+                  "Saloum",
+                  "Bour Saloum",
+                  "Sud, pays sérère"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Les ordres de la société wolof",
+            "contenu": [
+              "La société traditionnelle est organisée en **ordres**. Les **geer** sont les hommes libres et les nobles : ils comprennent les familles royales, les chefs de guerre et les paysans libres. Les **nyeenyo**, ou gens de caste, regroupent les artisans : forgerons, griots, tisserands, cordonniers. Les **jaam** sont les captifs, qui travaillent pour leurs maîtres et dont le statut peut se transmettre.",
+              "Chaque ordre a un rôle : les geer gouvernent et cultivent, les forgerons fabriquent les outils et les armes, les griots conservent la mémoire et conseillent les rois, les tisserands habillent la population. Cette division du travail est une manière de répartir les tâches, mais elle crée aussi de fortes inégalités, qui sont discutées aujourd’hui encore."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Classer des métiers",
+                "enonce": "Dans quel ordre classe-t-on un forgeron, un griot et un cultivateur libre ?",
+                "etapes": [
+                  "Le forgeron et le griot appartiennent aux nyeenyo, les gens de caste.",
+                  "Le cultivateur libre appartient aux geer."
+                ],
+                "conclusion": "Les deux premiers sont des artisans et gardiens de la mémoire ; le troisième est un homme libre."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "L’éclatement après la bataille de Danki (1549)",
+        "introduction": [
+          "Au XVIe siècle, le commerce avec les Européens modifie les équilibres. Le centre perd du pouvoir, tandis que la côte s’enrichit."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Le commerce atlantique et la rivalité des provinces",
+            "contenu": [
+              "À la fin du XVe siècle, les **Portugais** arrivent par la mer et installent des comptoirs sur la côte. Les provinces proches de l’océan, comme le **Cayor**, commercent directement avec eux : elles vendent des produits locaux et reçoivent des armes, des chevaux et des étoffes. Elles deviennent riches et puissantes, alors que le Jolof, situé à l’intérieur, voit passer moins de marchandises par ses routes.",
+              "Peu à peu, les provinces côtières trouvent le tribut trop lourd. Elles se sentent assez fortes pour le refuser. La tension monte entre le centre, qui veut conserver son autorité, et les royaumes de la périphérie, qui veulent profiter de leurs propres richesses."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "La bataille de Danki et ses conséquences",
+            "contenu": [
+              "En **1549**, à la **bataille de Danki**, **Amary Ngoné Sobel Fall**, héritier du Cayor, bat le Bourba **Lélé Fouli Fak**. Cette défaite met fin à la domination du Jolof sur les provinces. Le **Cayor** devient indépendant, suivi du **Baol**, du **Walo**, du **Sine** et du **Saloum**. Le Jolof reste un royaume, mais n’est plus un empire.",
+              "Après 1549, l’espace wolof et sérère est divisé en États séparés, souvent rivaux, qui entretiennent chacun leurs relations avec les marchands européens. Cet éclatement prépare les transformations des siècles suivants, avec la traite atlantique et, plus tard, l’arrivée des Français sur le fleuve Sénégal et à Gorée."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Associer royaume et titre",
+        "enonce": "Associez chaque royaume au titre de son souverain : Walo, Cayor, Baol.",
+        "corrige_etapes": [
+          "Le Walo est gouverné par le Brak.",
+          "Le Cayor est gouverné par le Damel.",
+          "Le Baol est gouverné par le Teigne ; le chef suprême du Jolof est le Bourba."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Classer des ordres",
+        "enonce": "Classez dans les trois ordres wolofs : un noble, un forgeron, un captif.",
+        "corrige_etapes": [
+          "Le noble appartient aux geer, les hommes libres.",
+          "Le forgeron appartient aux nyeenyo, les gens de caste artisans.",
+          "Le captif appartient aux jaam, qui travaillent pour leur maître."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calculer le temps écoulé",
+        "enonce": "La bataille de Danki a lieu en 1549. Combien d’années se sont écoulées jusqu’en 2026 ?",
+        "corrige_etapes": [
+          "On soustrait : $2026 - 1549 = 477$.",
+          "Il s’est écoulé 477 ans depuis cette bataille.",
+          "C’est un événement très ancien, que l’on connaît grâce à la tradition orale et aux récits européens."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Une confédération",
+        "enonce": "Expliquez ce qu’est une confédération et pourquoi elle est fragile.",
+        "corrige_etapes": [
+          "Une confédération est un ensemble d’États qui reconnaissent un chef suprême mais gardent leur autonomie.",
+          "Le Jolof tient grâce au tribut que versent les provinces et à la force du Bourba.",
+          "Si le centre s’affaiblit ou si le tribut devient lourd, les provinces peuvent se détacher."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Les causes de l’éclatement",
+        "enonce": "Pourquoi le Jolof éclate-t-il au XVIe siècle ?",
+        "corrige_etapes": [
+          "Le commerce avec les Portugais enrichit les provinces côtières comme le Cayor, qui deviennent puissantes.",
+          "Le Jolof, situé à l’intérieur, voit passer moins de marchandises et perd de son poids.",
+          "La défaite du Bourba à Danki en 1549 donne le signal de l’indépendance aux provinces."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Le Jolof, de la fondation à l’éclatement",
+        "enonce": "Sujet : présentez l’histoire de l’empire du Jolof, de sa fondation à son éclatement.",
+        "corrige_etapes": [
+          "Introduction : aux XIIIe et XIVe siècles naît l’empire du Jolof au centre-ouest de la Sénégambie.",
+          "Première partie : selon la tradition orale, Ndiadiane Ndiaye, qui apaise un conflit de pêcheurs dans le Walo, fonde l’empire et devient Bourba Jolof.",
+          "Deuxième partie : le Jolof est une confédération de royaumes vassaux (Walo, Cayor, Baol, Sine, Saloum) qui paient un tribut, avec une société divisée en geer, nyeenyo et jaam.",
+          "Troisième partie : le commerce atlantique enrichit la côte, et en 1549, à Danki, le Cayor bat le Bourba, ce qui entraîne l’indépendance des provinces.",
+          "Conclusion : le Jolof cesse d’être un empire, et la Sénégambie se divise en royaumes séparés."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Qui est le fondateur du Jolof selon la tradition ?",
+        "options": [
+          "Ndiadiane Ndiaye",
+          "Koli Tenguella",
+          "Soundjata Keïta",
+          "Askia Mohamed"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il surgit des eaux du fleuve."
+      },
+      {
+        "question": "Quel titre porte le chef suprême du Jolof ?",
+        "options": [
+          "Bourba Jolof",
+          "Satigui",
+          "Mansa",
+          "Oba"
+        ],
+        "correctIndex": 0,
+        "explanation": "Bourba signifie roi."
+      },
+      {
+        "question": "Comment s’appelle le roi du Cayor ?",
+        "options": [
+          "Le Damel",
+          "Le Brak",
+          "Le Teigne",
+          "Le Bour Saloum"
+        ],
+        "correctIndex": 0,
+        "explanation": "Titre du souverain du Cayor."
+      },
+      {
+        "question": "Comment s’appelle le roi du Walo ?",
+        "options": [
+          "Le Brak",
+          "Le Damel",
+          "Le Satigui",
+          "Le Mansa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le Walo borde le fleuve Sénégal."
+      },
+      {
+        "question": "Comment s’appelle le roi du Baol ?",
+        "options": [
+          "Le Teigne",
+          "Le Brak",
+          "Le Bourba",
+          "L’askia"
+        ],
+        "correctIndex": 0,
+        "explanation": "Titre du souverain du Baol."
+      },
+      {
+        "question": "Que verse un royaume vassal au Bourba ?",
+        "options": [
+          "Un tribut",
+          "Un salaire",
+          "Un impôt européen",
+          "Un loyer"
+        ],
+        "correctIndex": 0,
+        "explanation": "Une redevance annuelle."
+      },
+      {
+        "question": "Qui sont les geer ?",
+        "options": [
+          "Les hommes libres et les nobles",
+          "Les captifs",
+          "Les artisans de caste",
+          "Les marins portugais"
+        ],
+        "correctIndex": 0,
+        "explanation": "Premier ordre de la société wolof."
+      },
+      {
+        "question": "Qui sont les nyeenyo ?",
+        "options": [
+          "Les gens de caste : artisans et griots",
+          "Les rois",
+          "Les captifs",
+          "Les soldats portugais"
+        ],
+        "correctIndex": 0,
+        "explanation": "Forgerons, griots, tisserands, cordonniers."
+      },
+      {
+        "question": "Quelle bataille marque l’éclatement du Jolof ?",
+        "options": [
+          "Danki, en 1549",
+          "Kirina, en 1235",
+          "Tondibi, en 1591",
+          "Poitiers, en 732"
+        ],
+        "correctIndex": 0,
+        "explanation": "Amary Ngoné Sobel Fall bat le Bourba."
+      },
+      {
+        "question": "Quelle province bat le Bourba à Danki ?",
+        "options": [
+          "Le Cayor",
+          "Le Gaabu",
+          "Le Tekrour",
+          "Le Mossi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Province côtière enrichie par le commerce."
+      },
+      {
+        "question": "Quels Européens arrivent sur la côte à la fin du XVe siècle ?",
+        "options": [
+          "Les Portugais",
+          "Les Russes",
+          "Les Chinois",
+          "Les Mongols"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils installent des comptoirs."
+      }
+    ],
+    "fiche_memo": [
+      "Le Jolof naît aux XIIIe-XIVe siècles ; son fondateur légendaire est Ndiadiane Ndiaye, premier Bourba Jolof.",
+      "C’est une confédération : Walo (Brak), Cayor (Damel), Baol (Teigne), Sine (Bour Sine), Saloum (Bour Saloum).",
+      "Les provinces versent un tribut annuel au Bourba.",
+      "Société en ordres : geer (libres), nyeenyo (artisans de caste), jaam (captifs).",
+      "Le commerce avec les Portugais enrichit la côte et affaiblit le centre.",
+      "1549 : bataille de Danki, le Cayor bat le Bourba, les provinces deviennent indépendantes."
+    ],
+    "lexique": [
+      {
+        "terme": "Bourba",
+        "definition": "Titre du souverain du Jolof."
+      },
+      {
+        "terme": "Confédération",
+        "definition": "Ensemble d’États unis par un lien de dépendance tout en gardant leur autonomie."
+      },
+      {
+        "terme": "Vassal",
+        "definition": "Souverain qui reconnaît l’autorité d’un plus puissant."
+      },
+      {
+        "terme": "Tribut",
+        "definition": "Redevance versée régulièrement à un souverain."
+      },
+      {
+        "terme": "Geer",
+        "definition": "Hommes libres et nobles de la société wolof."
+      },
+      {
+        "terme": "Nyeenyo",
+        "definition": "Gens de caste : artisans, griots, tisserands."
+      },
+      {
+        "terme": "Jaam",
+        "definition": "Captifs dans la société wolof."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Titre",
+        "front": "Quel est le chef suprême du Jolof ?",
+        "back": "Le Bourba Jolof."
+      },
+      {
+        "tag": "Titre",
+        "front": "Comment appelle-t-on le roi du Cayor ?",
+        "back": "Le Damel."
+      },
+      {
+        "tag": "Fondateur",
+        "front": "Qui fonde le Jolof selon la tradition ?",
+        "back": "Ndiadiane Ndiaye."
+      },
+      {
+        "tag": "Société",
+        "front": "Quels sont les trois ordres wolofs ?",
+        "back": "Les geer, les nyeenyo et les jaam."
+      },
+      {
+        "tag": "Date",
+        "front": "Quand a lieu la bataille de Danki ?",
+        "back": "En 1549."
+      },
+      {
+        "tag": "Conséquence",
+        "front": "Que provoque Danki ?",
+        "back": "L’indépendance des provinces du Jolof."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 3 : La Sénégambie du XIe au XVIe siècle",
+    "resume_court": "Étudier la fondation légendaire de l’empire du Jolof par Ndiadiane Ndiaye, son organisation en confédération de royaumes vassaux et en ordres sociaux, puis son éclatement après la bataille de Danki en 1549.",
+    "schemas": [
+      {
+        "id": "5e-hist-15-jolof",
+        "titre": "Schéma : la confédération du Jolof",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de l’empire du Jolof : au centre le Bourba Jolof, autour de lui les royaumes vassaux Walo (Brak), Cayor (Damel), Baol (Teigne), Sine (Bour Sine) et Saloum (Bour Saloum) qui versent un tribut ; en 1549, la bataille de Danki entraîne l’éclatement\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">L’empire du Jolof</text>\n  <rect x=\"270\" y=\"120\" width=\"180\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">JOLOF</text><text x=\"360\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Bourba Jolof</text>\n  <rect x=\"20\" y=\"45\" width=\"150\" height=\"60\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"95\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">WALO</text><text x=\"95\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Brak</text>\n  <rect x=\"285\" y=\"45\" width=\"150\" height=\"55\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">CAYOR</text><text x=\"360\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Damel</text>\n  <rect x=\"550\" y=\"45\" width=\"150\" height=\"60\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"625\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">BAOL</text><text x=\"625\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Teigne</text>\n  <rect x=\"120\" y=\"215\" width=\"170\" height=\"60\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"205\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">SINE</text><text x=\"205\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Bour Sine</text>\n  <rect x=\"430\" y=\"215\" width=\"170\" height=\"60\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"515\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">SALOUM</text><text x=\"515\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Bour Saloum</text>\n  <text x=\"360\" y=\"298\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">1549 : bataille de Danki, les provinces deviennent indépendantes</text>\n  <line x1=\"170\" y1=\"85\" x2=\"270\" y2=\"140\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"360\" y1=\"100\" x2=\"360\" y2=\"120\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"550\" y1=\"85\" x2=\"450\" y2=\"140\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"250\" y1=\"215\" x2=\"310\" y2=\"190\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"470\" y1=\"215\" x2=\"410\" y2=\"190\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Le Bourba Jolof est au centre de la confédération."
+          },
+          {
+            "num": 2,
+            "label": "Cinq royaumes vassaux (Walo, Cayor, Baol, Sine, Saloum) lui versent un tribut."
+          },
+          {
+            "num": 3,
+            "label": "En 1549, la bataille de Danki provoque l’indépendance des provinces."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-hist-16-empire-gaabu",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 16,
+    "titre_chapitre": "L’empire du Gaabu",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Expliquer les origines du Gaabu à partir de l’empire du Mali.",
+      "Citer des provinces du Gaabu et sa capitale Kansala.",
+      "Décrire l’économie : riziculture, cire, miel, commerce avec la côte.",
+      "Reconnaître le rôle de la kora et de la tradition mandingue."
+    ],
+    "prerequis": [
+      "L’empire du Mali et Soundjata Keïta.",
+      "La Sénégambie : cadre et peuplement.",
+      "Situer la Casamance et le Rio Geba."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "De quel empire le Gaabu est-il issu ?",
+        "options": [
+          "Du Mali",
+          "Du Ghana",
+          "Du Songhaï",
+          "De Rome"
+        ],
+        "correctIndex": 0,
+        "explanation": "Une province occidentale du Mali."
+      },
+      {
+        "question": "Quelle est la capitale du Gaabu ?",
+        "options": [
+          "Kansala",
+          "Gao",
+          "Niani",
+          "Koumbi Saleh"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ville fortifiée du Gaabu."
+      },
+      {
+        "question": "Quel instrument de musique est associé aux traditions mandingues ?",
+        "options": [
+          "La kora",
+          "Le violon",
+          "Le piano",
+          "La guitare électrique"
+        ],
+        "correctIndex": 0,
+        "explanation": "Luth-harpe à nombreuses cordes."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Des origines liées à l’empire du Mali",
+        "introduction": [
+          "Au sud de la Sénégambie, l’**empire du Gaabu** (ou Kaabu) est le résultat de l’expansion de l’empire du Mali vers l’ouest. Il naît comme province, puis devient un État indépendant."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Tiramakhan Traoré, général de Soundjata",
+            "contenu": [
+              "Au **XIIIe siècle**, **Soundjata Keïta**, fondateur de l’empire du Mali, envoie vers l’ouest un général de confiance, **Tiramakhan Traoré**. Celui-ci conquiert des terres le long de la Gambie et de la Casamance et y fonde une puissante province occidentale du Mali. Les chefs locaux reconnaissent son autorité, et des familles mandingues s’installent dans la région.",
+              "La tradition orale mandingue raconte ces conquêtes à travers des chants de griots. Comme pour le Jolof, elle mêle faits historiques et éléments légendaires, et les historiens la comparent avec d’autres sources. Elle montre que le Gaabu se voit comme un prolongement du Mandé, le pays d’origine de Soundjata."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "De la province à l’empire indépendant",
+            "contenu": [
+              "Aux **XVe et XVIe siècles**, l’empire du Mali s’affaiblit et perd le contrôle de ses provinces éloignées. Le Gaabu, loin du centre, devient alors un **empire indépendant**. Il couvre le sud de la Gambie, la **Casamance**, une partie du Sénégal oriental et la **Guinée-Bissau** actuelle.",
+              "Ce passage de la dépendance à l’indépendance est semblable à celui des provinces du Jolof : quand le pouvoir central faiblit, les régions périphériques prennent leur autonomie. Mais le Gaabu garde longtemps sa culture mandingue, sa langue et ses coutumes, héritées du Mali."
+            ],
+            "tableau": {
+              "titre": "Repères sur le Gaabu",
+              "headers": [
+                "Repère",
+                "Information"
+              ],
+              "rows": [
+                [
+                  "Origine",
+                  "Province occidentale de l’empire du Mali"
+                ],
+                [
+                  "Fondateur de la province",
+                  "Tiramakhan Traoré, général de Soundjata Keïta"
+                ],
+                [
+                  "Capitale",
+                  "Kansala, ville fortifiée"
+                ],
+                [
+                  "Espace",
+                  "Sud de la Gambie, Casamance, Guinée-Bissau"
+                ],
+                [
+                  "Indépendance",
+                  "Après le déclin du Mali, aux XVe et XVIe siècles"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "5e-hist-16-gaabu"
+        ]
+      },
+      {
+        "titre": "Organisation politique : Kansala et les provinces",
+        "introduction": [
+          "Le Gaabu est une confédération. Son pouvoir repose sur des provinces dirigées par des chefs locaux et sur une capitale qui sert de centre militaire."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Une confédération de provinces",
+            "contenu": [
+              "L’empire regroupe des provinces comme **Niani**, **Wouli**, **Kantora**, **Pakao** et **Mana**. Chacune est dirigée par un chef local qui lève des guerriers et administre la justice. Au-dessus d’eux, un **souverain suprême** réside dans la capitale, **Kansala**, une ville fortifiée entourée de remparts. Quand une décision concerne tout l’empire, les chefs de province se réunissent autour du souverain pour en discuter.",
+              "Comme dans le Jolof, la force du centre dépend de la loyauté des provinces. Le souverain s’appuie sur des alliances de familles et sur la fidélité de ses guerriers. Cette organisation permet de gouverner un vaste territoire sans administration très lourde, mais elle exige de savoir négocier avec les chefs locaux."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Les guerriers et le contrôle des routes",
+            "contenu": [
+              "Des dynasties de guerriers, comme celle des **Nianthio**, assurent la défense de l’empire et contrôlent les routes commerciales entre l’intérieur et la côte atlantique. Ils prélèvent des taxes sur les caravanes, protègent les marchés et interviennent contre les voisins quand les routes sont menacées.",
+              "La force militaire du Gaabu repose aussi sur la cavalerie et sur les armes de fer fabriquées par les forgerons. Les guerriers constituent un groupe prestigieux, mais l’empire dépend aussi des paysans qui cultivent la terre, des pêcheurs et des artisans, sans lesquels aucune armée ne pourrait être nourrie ni équipée.",
+              "Les provinces sont aussi des lieux d’échange entre voisins : les mêmes familles se retrouvent des deux côtés des rivières, parlent plusieurs langues et se marient entre groupes. Au Gaabu comme ailleurs en Sénégambie, la frontière entre peuples est donc souple, et l’histoire politique ne se sépare jamais de l’histoire des familles."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confondez pas le Gaabu avec le Mali. Le Gaabu est né d’une province du Mali, mais il est devenu un empire indépendant. Ne confondez pas non plus Kansala (capitale du Gaabu) et Niani (capitale du Mali, mais aussi nom d’une province du Gaabu). Pour situer le Gaabu, pensez au sud : Casamance, Gambie méridionale, Guinée-Bissau."
+          }
+        ]
+      },
+      {
+        "titre": "Économie et rayonnement culturel",
+        "introduction": [
+          "Le Gaabu tire sa richesse d’un pays arrosé, proche de la mer, et il est connu pour la vitalité de ses traditions artistiques."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Riz, cire, miel et commerce",
+            "contenu": [
+              "Le sud de la Sénégambie reçoit plus de pluie que le nord. On y cultive le **riz** dans les bas-fonds et les mangroves, une riziculture ancienne que l’on retrouve encore en Casamance. On y récolte aussi de la **cire** et du **miel**, produits recherchés, et l’on pratique la pêche et l’élevage. Le commerce relie l’intérieur à la côte atlantique, où arrivent plus tard les marchands européens.",
+              "Ces ressources s’échangent contre du sel, des étoffes, du fer et d’autres produits venus de plus loin. Les marchés du Gaabu, où se rencontrent paysans, pêcheurs et marchands, permettent à chaque groupe de vendre son surplus et de se procurer ce qu’il ne produit pas."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "La kora et les traditions mandingues",
+            "contenu": [
+              "Le Gaabu est aussi un berceau de grandes traditions musicales et poétiques **mandingues**. C’est là que se développe l’art de la **kora**, un instrument à cordes de 21 cordes, fait d’une grande calebasse recouverte de peau. Les griots l’utilisent pour accompagner leurs récits, qui chantent les exploits des rois, les généalogies des familles et les leçons de sagesse.",
+              "Grâce aux griots, la mémoire du Gaabu et du Mali s’est transmise de génération en génération. Aujourd’hui encore, des joueurs de kora de Casamance, de Gambie et de Guinée-Bissau continuent cette tradition et font connaître cette musique dans le monde entier."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer le nombre de cordes",
+                "enonce": "Une kora a 21 cordes. Si l’on en répartit onze d’un côté, combien en reste-t-il de l’autre ?",
+                "etapes": [
+                  "On soustrait : $21 - 11 = 10$.",
+                  "Il reste donc dix cordes de l’autre côté."
+                ],
+                "conclusion": "Les cordes se répartissent de part et d’autre du chevalet, ce qui donne à la kora sa sonorité particulière."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Retrouver l’origine du Gaabu",
+        "enonce": "Expliquez en trois phrases comment naît l’empire du Gaabu.",
+        "corrige_etapes": [
+          "Au XIIIe siècle, Soundjata Keïta envoie vers l’ouest son général Tiramakhan Traoré.",
+          "Celui-ci fonde une province occidentale du Mali, dans la région de la Gambie et de la Casamance.",
+          "Après le déclin du Mali aux XVe et XVIe siècles, cette province devient un empire indépendant, le Gaabu."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Situer le Gaabu",
+        "enonce": "Citez trois régions actuelles couvertes par l’empire du Gaabu.",
+        "corrige_etapes": [
+          "Le Gaabu couvre le sud de la Gambie.",
+          "Il comprend la Casamance, au sud du Sénégal.",
+          "Il s’étend aussi sur la Guinée-Bissau actuelle et une partie du Sénégal oriental."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calculer une durée",
+        "enonce": "Soundjata Keïta règne au XIIIe siècle, vers 1235-1255. Combien de siècles séparent cette période de l’an 2026 ?",
+        "corrige_etapes": [
+          "Le XIIIe siècle commence en 1201 et l’on est au XXIe siècle.",
+          "On calcule : $21 - 13 = 8$ siècles environ.",
+          "Cela montre l’ancienneté des traditions mandingues, qui se transmettent depuis environ huit siècles."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Une confédération guerrière",
+        "enonce": "Montrez comment l’organisation du Gaabu permet de gouverner un vaste territoire.",
+        "corrige_etapes": [
+          "Des chefs locaux dirigent les provinces comme Niani, Wouli, Kantora, Pakao et Mana.",
+          "Un souverain suprême, installé à Kansala, réunit les chefs pour les grandes décisions.",
+          "Des dynasties de guerriers comme les Nianthio défendent l’empire et contrôlent les routes commerciales."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Les richesses du Gaabu",
+        "enonce": "Citez les ressources du Gaabu et expliquez pourquoi le commerce est important.",
+        "corrige_etapes": [
+          "Le Gaabu produit du riz, de la cire et du miel, et pratique la pêche et l’élevage.",
+          "Le commerce relie l’intérieur à la côte atlantique, où l’on échange ces produits contre du sel, du fer et des étoffes.",
+          "Il apporte des taxes au souverain et permet à chaque groupe de vendre son surplus."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Le Gaabu, héritier du Mali",
+        "enonce": "Sujet : montrez que le Gaabu est un héritier du Mali tout en devenant un empire indépendant.",
+        "corrige_etapes": [
+          "Introduction : au sud de la Sénégambie, le Gaabu est né de l’expansion de l’empire du Mali.",
+          "Première partie : au XIIIe siècle, Tiramakhan Traoré, général de Soundjata Keïta, fonde une province occidentale qui s’appuie sur des familles mandingues.",
+          "Deuxième partie : après le déclin du Mali, aux XVe et XVIe siècles, le Gaabu devient indépendant, avec une confédération de provinces et une capitale fortifiée, Kansala.",
+          "Troisième partie : il vit de riz, de cire, de miel et de commerce, et conserve les traditions mandingues, comme la kora et l’art des griots.",
+          "Conclusion : le Gaabu est à la fois fidèle à l’héritage du Mali et autonome, ce qui illustre la diversité des États ouest-africains."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Qui envoie Tiramakhan Traoré vers l’ouest ?",
+        "options": [
+          "Soundjata Keïta",
+          "Ndiadiane Ndiaye",
+          "War Diaby",
+          "Askia Mohamed"
+        ],
+        "correctIndex": 0,
+        "explanation": "Fondateur de l’empire du Mali."
+      },
+      {
+        "question": "Quelle est la capitale du Gaabu ?",
+        "options": [
+          "Kansala",
+          "Tombouctou",
+          "Gao",
+          "Djenné"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ville fortifiée."
+      },
+      {
+        "question": "À quel siècle naît la province occidentale du Mali ?",
+        "options": [
+          "XIIIe siècle",
+          "XIXe siècle",
+          "IVe siècle",
+          "XXe siècle"
+        ],
+        "correctIndex": 0,
+        "explanation": "Époque de Soundjata."
+      },
+      {
+        "question": "Quand le Gaabu devient-il indépendant ?",
+        "options": [
+          "Après le déclin du Mali, XVe-XVIe siècles",
+          "En 1960",
+          "Avant le Ghana",
+          "En 1900"
+        ],
+        "correctIndex": 0,
+        "explanation": "Quand le Mali s’affaiblit."
+      },
+      {
+        "question": "Quelle province appartient au Gaabu ?",
+        "options": [
+          "Pakao",
+          "Walo",
+          "Cayor",
+          "Sine"
+        ],
+        "correctIndex": 0,
+        "explanation": "Aussi Niani, Wouli, Kantora, Mana."
+      },
+      {
+        "question": "Quelle dynastie de guerriers défend le Gaabu ?",
+        "options": [
+          "Les Nianthio",
+          "Les Deniankobé",
+          "Les Almoravides",
+          "Les Mossis"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle contrôle les routes commerciales."
+      },
+      {
+        "question": "Quelle céréale cultive-t-on dans les bas-fonds du Sud ?",
+        "options": [
+          "Le riz",
+          "Le blé",
+          "L’avoine",
+          "Le seigle"
+        ],
+        "correctIndex": 0,
+        "explanation": "Riziculture de Casamance."
+      },
+      {
+        "question": "Quels produits naturels sont recherchés au Gaabu ?",
+        "options": [
+          "La cire et le miel",
+          "Le pétrole et le gaz",
+          "Le charbon",
+          "Le lin"
+        ],
+        "correctIndex": 0,
+        "explanation": "Avec le riz."
+      },
+      {
+        "question": "Combien de cordes a la kora ?",
+        "options": [
+          "21",
+          "6",
+          "4",
+          "88"
+        ],
+        "correctIndex": 0,
+        "explanation": "Instrument des griots mandingues."
+      },
+      {
+        "question": "Qui joue de la kora pour raconter l’histoire ?",
+        "options": [
+          "Les griots",
+          "Les marins",
+          "Les soldats portugais",
+          "Les douaniers"
+        ],
+        "correctIndex": 0,
+        "explanation": "Gardiens de la mémoire."
+      },
+      {
+        "question": "Dans quelle région se trouve le Gaabu ?",
+        "options": [
+          "Casamance, Gambie méridionale, Guinée-Bissau",
+          "Sahara central",
+          "Vallée du Nil",
+          "Côte d’Afrique de l’Est"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le sud de la Sénégambie."
+      }
+    ],
+    "fiche_memo": [
+      "Le Gaabu naît d’une province occidentale du Mali, fondée au XIIIe siècle par Tiramakhan Traoré.",
+      "Il devient indépendant après le déclin du Mali, aux XVe et XVIe siècles.",
+      "Il couvre le sud de la Gambie, la Casamance et la Guinée-Bissau.",
+      "Confédération de provinces (Niani, Wouli, Kantora, Pakao, Mana) autour de Kansala.",
+      "Économie : riz, cire, miel, pêche, commerce avec la côte.",
+      "Culture mandingue : griots et kora à 21 cordes."
+    ],
+    "lexique": [
+      {
+        "terme": "Gaabu",
+        "definition": "Empire du sud de la Sénégambie, né d’une province du Mali."
+      },
+      {
+        "terme": "Kansala",
+        "definition": "Capitale fortifiée du Gaabu."
+      },
+      {
+        "terme": "Province",
+        "definition": "Division d’un empire dirigée par un chef local."
+      },
+      {
+        "terme": "Nianthio",
+        "definition": "Dynasties de guerriers du Gaabu."
+      },
+      {
+        "terme": "Kora",
+        "definition": "Instrument à cordes des griots mandingues, à calebasse."
+      },
+      {
+        "terme": "Mandingue",
+        "definition": "Qui se rapporte au Mandé, pays d’origine du Mali."
+      },
+      {
+        "terme": "Griot",
+        "definition": "Gardien de la mémoire orale et musicien."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Origine",
+        "front": "De quel empire naît le Gaabu ?",
+        "back": "De l’empire du Mali."
+      },
+      {
+        "tag": "Fondateur",
+        "front": "Qui fonde la province occidentale ?",
+        "back": "Tiramakhan Traoré."
+      },
+      {
+        "tag": "Capitale",
+        "front": "Quelle est la capitale du Gaabu ?",
+        "back": "Kansala."
+      },
+      {
+        "tag": "Espace",
+        "front": "Où se trouve le Gaabu ?",
+        "back": "Au sud : Casamance, Gambie méridionale, Guinée-Bissau."
+      },
+      {
+        "tag": "Économie",
+        "front": "Que produit le Gaabu ?",
+        "back": "Du riz, de la cire et du miel."
+      },
+      {
+        "tag": "Culture",
+        "front": "Quel instrument est lié aux griots mandingues ?",
+        "back": "La kora."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 3 : La Sénégambie du XIe au XVIe siècle",
+    "resume_court": "Étudier l’empire du Gaabu, né d’une province occidentale du Mali, son organisation autour de la capitale fortifiée Kansala, son économie fondée sur le riz, la cire et le miel, et son rayonnement culturel mandingue.",
+    "schemas": [
+      {
+        "id": "5e-hist-16-gaabu",
+        "titre": "Schéma : du Mali au Gaabu",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de l’empire du Gaabu : province occidentale du Mali fondée par Tiramakhan Traoré, devenue indépendante après le déclin du Mali, avec la capitale fortifiée Kansala et les provinces Niani, Wouli, Kantora, Pakao et Mana\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Du Mali au Gaabu</text>\n  <rect x=\"20\" y=\"50\" width=\"190\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"115\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">EMPIRE DU MALI</text><text x=\"115\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Soundjata Keïta, XIIIe siècle</text>\n  <line x1=\"210\" y1=\"85\" x2=\"286\" y2=\"85\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"286,77 300,85 286,93\" fill=\"#0F172A\"/>\n  <rect x=\"300\" y=\"50\" width=\"190\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"395\" y=\"74\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Tiramakhan Traoré</text><text x=\"395\" y=\"94\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">général envoyé vers l’Ouest</text>\n  <line x1=\"490\" y1=\"85\" x2=\"526\" y2=\"85\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"526,77 540,85 526,93\" fill=\"#0F172A\"/>\n  <rect x=\"540\" y=\"50\" width=\"165\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"622\" y=\"74\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">GAABU</text><text x=\"622\" y=\"94\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">indépendant ensuite</text>\n  <rect x=\"20\" y=\"150\" width=\"680\" height=\"100\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"175\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Confédération de provinces autour de KANSALA, capitale fortifiée</text>\n  <text x=\"360\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Niani - Wouli - Kantora - Pakao - Mana</text><text x=\"360\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Riz, cire, miel, commerce avec la côte atlantique</text><text x=\"360\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Kora et traditions musicales mandingues</text>\n  <text x=\"360\" y=\"285\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Un empire du Sud sénégambien né de l’expansion du Mali</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Soundjata Keïta, fondateur du Mali, envoie vers l’ouest Tiramakhan Traoré."
+          },
+          {
+            "num": 2,
+            "label": "Une province occidentale est fondée, qui devient indépendante après le déclin du Mali."
+          },
+          {
+            "num": 3,
+            "label": "Le Gaabu est une confédération de provinces autour de la capitale fortifiée Kansala."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-hist-17-synthese-afrique-occidentale",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 17,
+    "titre_chapitre": "Synthèse : unité et diversité des civilisations de l’Afrique occidentale",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Citer cinq facteurs d’unité des sociétés ouest-africaines.",
+      "Montrer la diversité des milieux, des langues et des arts.",
+      "Expliquer la coexistence entre religions traditionnelles et islam.",
+      "Rédiger une synthèse en deux parties : unité puis diversité."
+    ],
+    "prerequis": [
+      "Les empires du Ghana, du Mali et du Songhaï.",
+      "Le Tekrour et le Fouta, le Jolof et le Gaabu.",
+      "Savoir lire un tableau comparatif."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Qui garde la mémoire orale des rois ?",
+        "options": [
+          "Les griots",
+          "Les marins",
+          "Les douaniers",
+          "Les ingénieurs"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les griots transmettent l’histoire."
+      },
+      {
+        "question": "Quel milieu est propre au golfe de Guinée ?",
+        "options": [
+          "La forêt",
+          "Le désert",
+          "La banquise",
+          "La steppe polaire"
+        ],
+        "correctIndex": 0,
+        "explanation": "Forêt dense et humide."
+      },
+      {
+        "question": "Quelle religion se diffuse au Sahel grâce aux marchands ?",
+        "options": [
+          "L’islam",
+          "Le christianisme orthodoxe",
+          "Le bouddhisme",
+          "Le shintoïsme"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle se diffuse par le commerce."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les facteurs d’unité",
+        "introduction": [
+          "Malgré l’immensité du territoire et la variété des royaumes, les sociétés d’Afrique de l’Ouest partagent de nombreux traits communs. Ces points communs expliquent que les échanges et les alliances aient été si fréquents."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Des États, des ordres et la famille élargie",
+            "contenu": [
+              "Du Ghana au Gaabu, on retrouve des **États structurés** : des royaumes ou des confédérations avec un souverain, des chefs de province, des guerriers et des conseillers. Le pouvoir est souvent sacré, et le roi arbitre les conflits. Les sociétés sont organisées en **ordres**, ou en classes d’âge, avec des nobles, des gens de métier et des captifs, comme nous l’avons vu chez les Wolofs.",
+              "La **famille élargie** occupe une place centrale : elle regroupe parents, enfants, oncles, cousins et parfois plusieurs générations sous le même toit. C’est elle qui protège ses membres, organise les mariages et répartit le travail. La solidarité familiale reste aujourd’hui un trait fort de la vie au Sénégal, où l’on aide un parent en difficulté ou un cousin qui arrive en ville."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les griots et les mécanismes de paix",
+            "contenu": [
+              "Les **griots** sont les gardiens de la mémoire orale. Ils connaissent les généalogies, les exploits des rois et les grandes dates, et ils conseillent aussi les souverains. Comme l’écriture est rare, leur parole sert de bibliothèque vivante. Les historiens s’appuient sur leurs récits, mais les confrontent à d’autres sources.",
+              "Des institutions de paix limitent les conflits. Le **cousinage à plaisanterie**, appelé **kal** chez les Sérères ou **dendiraagal** chez les Peuls, relie des familles et des peuples qui se taquinent sans se fâcher : on peut se moquer l’un de l’autre, mais on ne peut pas se faire la guerre. Ce mécanisme, encore vivant aujourd’hui, contribue à la cohésion nationale et à la résolution pacifique des tensions."
+            ],
+            "tableau": {
+              "titre": "Comparer les grands ensembles",
+              "headers": [
+                "Ensemble",
+                "Lieu",
+                "Repère"
+              ],
+              "rows": [
+                [
+                  "Ghana",
+                  "Sahel occidental",
+                  "Richesse par l’or et le sel, déclin au XIe siècle"
+                ],
+                [
+                  "Mali",
+                  "Haut Niger et Sénégal",
+                  "XIIIe-XVe siècle, Soundjata Keïta, Kankou Moussa"
+                ],
+                [
+                  "Songhaï",
+                  "Boucle du Niger",
+                  "XVe-XVIe siècle, Gao, Askia Mohamed"
+                ],
+                [
+                  "Tekrour et Fouta",
+                  "Vallée du fleuve Sénégal",
+                  "Premier royaume musulman, Koli Tenguella"
+                ],
+                [
+                  "Jolof",
+                  "Centre-ouest sénégambien",
+                  "Confédération, éclatement en 1549"
+                ],
+                [
+                  "Gaabu",
+                  "Sud sénégambien",
+                  "Né du Mali, capitale Kansala"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "5e-hist-17-synthese"
+        ]
+      },
+      {
+        "titre": "Une riche diversité",
+        "introduction": [
+          "Si les points communs sont nombreux, les sociétés ouest-africaines ne sont pas identiques. Leur diversité vient des milieux naturels, des langues et des formes d’art."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Des milieux et des modes de vie variés",
+            "contenu": [
+              "L’Afrique de l’Ouest rassemble des milieux très différents. Au **Sahel**, on pratique l’élevage et le commerce caravanier. Dans la **savane**, on cultive les céréales comme le mil et le sorgho. Dans la **forêt** du golfe de Guinée, les populations vivent de la culture de l’igname, du palmier à huile et de la chasse. En **Casamance**, on cultive le riz dans les rizières inondées.",
+              "Chaque milieu façonne un mode de vie, un habitat, une cuisine et des fêtes. L’éleveur peul, le cultivateur sérère, le pêcheur de Saint-Louis, le riziculteur diola et le commerçant soninké n’ont pas les mêmes habitudes, mais ils échangent leurs produits au marché."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Des langues, des arts et des traces matérielles",
+            "contenu": [
+              "Les langues sont nombreuses : wolof, pulaar, sérère, mandingue, diola, soninké et d’autres, auxquelles s’ajoutent l’arabe, langue du savoir religieux, puis le français. Les formes d’art varient aussi : les **manuscrits de Tombouctou**, conservés dans des bibliothèques, témoignent d’un savoir écrit en arabe ; les **bronzes d’Ifé**, dans le golfe de Guinée, montrent un art du métal très raffiné ; les **mégalithes du Sine** rappellent des cultes funéraires anciens ; la **kora** du Gaabu accompagne les récits des griots.",
+              "Cette diversité n’est pas un obstacle : elle fait la richesse culturelle de la région. Les voyageurs, les marchands et les lettrés ont toujours circulé d’un royaume à l’autre et ont emprunté des techniques, des mots et des recettes."
+            ],
+            "attention": "Méthode et pièges fréquents : dans une synthèse, ne vous contentez pas de lister des noms. Organisez vos idées en deux parties (unité puis diversité) et appuyez chaque idée sur un exemple précis : un empire, une date, un objet. Évitez les formules comme « tous les Africains » : les sociétés sont différentes, et il faut le montrer par des cas concrets."
+          }
+        ]
+      },
+      {
+        "titre": "Coexistence religieuse et échanges",
+        "introduction": [
+          "Les religions illustrent à la fois l’unité et la diversité de l’Afrique de l’Ouest : on y trouve des croyances anciennes et l’islam, qui vivent ensemble."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Religions traditionnelles et islam",
+            "contenu": [
+              "Les **religions traditionnelles africaines** reposent sur le respect des ancêtres, des esprits de la nature et des cérémonies qui rythment l’année. L’**islam** s’installe d’abord au Tekrour, puis dans les cours du Ghana, du Mali et du Songhaï, grâce aux marchands et aux lettrés. Il se diffuse progressivement, d’abord dans les villes et chez les chefs, puis dans les campagnes.",
+              "Le plus souvent, les deux traditions coexistent. Un roi peut être musulman tout en respectant les rites de ses ancêtres, et les villageois conservent leurs fêtes tout en suivant les prières. Cette coexistence, fondée sur le dialogue, a longtemps caractérisé l’espace ouest-africain et reste une des forces du Sénégal d’aujourd’hui, où musulmans et chrétiens partagent souvent la même famille."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Construire un plan de synthèse",
+                "enonce": "Proposez un plan pour la question : « Unité et diversité en Afrique de l’Ouest. »",
+                "etapes": [
+                  "Première partie : les points communs (États, ordres, famille, griots, parenté à plaisanterie).",
+                  "Deuxième partie : les différences (milieux, langues, arts, religions)."
+                ],
+                "conclusion": "Une conclusion montre que ces différences n’empêchent pas les échanges et la solidarité."
+              }
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Les échanges, ciment de la région",
+            "contenu": [
+              "Les routes du commerce transsaharien, les fleuves et les pistes de caravanes relient les royaumes et les peuples. Des marchands soninkés, appelés dioulas, circulent d’un marché à l’autre et font passer des produits, des nouvelles et des idées. Les mariages entre familles de royaumes voisins renforcent encore ces liens.",
+              "En Sénégambie comme dans tout l’Ouest africain, ce sont ces échanges qui créent des ponts : un même mot, une même chanson ou un même plat se retrouvent à des centaines de kilomètres. Ils expliquent la cohésion d’un espace pourtant très divers."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Citer des facteurs d’unité",
+        "enonce": "Citez trois traits communs aux sociétés ouest-africaines.",
+        "corrige_etapes": [
+          "On retrouve des États structurés, avec un souverain et des chefs de province.",
+          "La famille élargie et l’organisation en ordres jouent un rôle central.",
+          "Les griots gardent la mémoire orale et la parenté à plaisanterie maintient la paix entre les peuples."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Associer milieu et activité",
+        "enonce": "Associez chaque milieu à une activité : Sahel, savane, Casamance.",
+        "corrige_etapes": [
+          "Au Sahel, on pratique l’élevage et le commerce caravanier.",
+          "Dans la savane, on cultive des céréales comme le mil et le sorgho.",
+          "En Casamance, on cultive le riz dans les rizières inondées."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Compter des empires",
+        "enonce": "Le tableau compare six ensembles : Ghana, Mali, Songhaï, Tekrour et Fouta, Jolof, Gaabu. Combien sont situés en Sénégambie ?",
+        "corrige_etapes": [
+          "Le Tekrour et Fouta, le Jolof et le Gaabu sont en Sénégambie : $3$ ensembles.",
+          "Les trois autres, Ghana, Mali et Songhaï, sont des empires du Soudan occidental.",
+          "On a donc $6 - 3 = 3$ ensembles hors de la Sénégambie."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "La parenté à plaisanterie",
+        "enonce": "Expliquez ce qu’est le cousinage à plaisanterie et à quoi il sert.",
+        "corrige_etapes": [
+          "C’est une relation entre familles ou peuples qui se taquinent sans se fâcher, appelée kal chez les Sérères et dendiraagal chez les Peuls.",
+          "Elle permet de dire des choses piquantes sans offense, ce qui détend les tensions.",
+          "Elle contribue à la paix sociale et à la cohésion entre des groupes différents."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Religions et coexistence",
+        "enonce": "Montrez que les religions traditionnelles et l’islam coexistent en Afrique de l’Ouest.",
+        "corrige_etapes": [
+          "L’islam arrive par les marchands et les lettrés, d’abord au Tekrour puis dans les cours du Ghana, du Mali et du Songhaï.",
+          "Les religions traditionnelles continuent d’honorer les ancêtres et les esprits de la nature.",
+          "Un roi peut être musulman tout en respectant les rites anciens, ce qui montre un dialogue plutôt qu’un conflit."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Unité et diversité",
+        "enonce": "Sujet : à l’aide des empires et royaumes étudiés, montrez l’unité et la diversité des civilisations de l’Afrique occidentale.",
+        "corrige_etapes": [
+          "Introduction : du Ghana au Gaabu, l’Afrique occidentale a vu naître de grands empires et royaumes aux caractères communs et différents.",
+          "Première partie : l’unité apparaît dans les États structurés, la société en ordres, la famille élargie, le rôle des griots et la parenté à plaisanterie.",
+          "Deuxième partie : la diversité vient des milieux (Sahel, savane, forêt, rizières), des langues, des arts comme les manuscrits de Tombouctou, les bronzes d’Ifé, les mégalithes du Sine et la kora.",
+          "Troisième partie : religions traditionnelles et islam coexistent, et les échanges commerciaux relient les peuples.",
+          "Conclusion : l’Afrique occidentale est un espace de sociétés différentes mais solidaires."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Qui garde la mémoire orale des royaumes ?",
+        "options": [
+          "Les griots",
+          "Les pirates",
+          "Les douaniers",
+          "Les juges européens"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils transmettent généalogies et récits."
+      },
+      {
+        "question": "Comment s’appelle le cousinage à plaisanterie chez les Sérères ?",
+        "options": [
+          "Le kal",
+          "Le damel",
+          "Le brak",
+          "Le mansa"
+        ],
+        "correctIndex": 0,
+        "explanation": "Chez les Peuls : dendiraagal."
+      },
+      {
+        "question": "À quoi sert la parenté à plaisanterie ?",
+        "options": [
+          "À maintenir la paix entre groupes",
+          "À déclarer la guerre",
+          "À collecter l’impôt",
+          "À construire des routes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle détend les conflits."
+      },
+      {
+        "question": "Quel milieu domine au nord de l’Afrique de l’Ouest ?",
+        "options": [
+          "Le Sahel",
+          "La banquise",
+          "La toundra",
+          "La taïga"
+        ],
+        "correctIndex": 0,
+        "explanation": "Élevage et commerce."
+      },
+      {
+        "question": "Que cultive-t-on en Casamance ?",
+        "options": [
+          "Le riz",
+          "Le seigle",
+          "La betterave",
+          "Le houblon"
+        ],
+        "correctIndex": 0,
+        "explanation": "Riziculture des bas-fonds."
+      },
+      {
+        "question": "Quelle ville conserve des manuscrits célèbres ?",
+        "options": [
+          "Tombouctou",
+          "Gorée",
+          "Kansala",
+          "Podor"
+        ],
+        "correctIndex": 0,
+        "explanation": "Bibliothèques de manuscrits arabes."
+      },
+      {
+        "question": "Où trouve-t-on les bronzes d’Ifé ?",
+        "options": [
+          "Dans le golfe de Guinée",
+          "Au Sahara central",
+          "Au Fouta-Djalon",
+          "En Sénégambie du Nord"
+        ],
+        "correctIndex": 0,
+        "explanation": "Art du métal très raffiné."
+      },
+      {
+        "question": "Quel instrument accompagne les griots du Gaabu ?",
+        "options": [
+          "La kora",
+          "Le saxophone",
+          "La cornemuse",
+          "L’orgue"
+        ],
+        "correctIndex": 0,
+        "explanation": "Instrument à 21 cordes."
+      },
+      {
+        "question": "Qui sont les dioulas ?",
+        "options": [
+          "Des marchands qui circulent entre marchés",
+          "Des rois",
+          "Des soldats portugais",
+          "Des griots"
+        ],
+        "correctIndex": 0,
+        "explanation": "Marchands soninkés et mandingues."
+      },
+      {
+        "question": "Comment coexistent islam et religions traditionnelles ?",
+        "options": [
+          "Par le dialogue et la tolérance",
+          "Par une guerre permanente",
+          "Par l’interdiction totale",
+          "Par l’isolement"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un roi peut être musulman et respecter les rites."
+      },
+      {
+        "question": "Combien de parties comporte une synthèse sur l’unité et la diversité ?",
+        "options": [
+          "Deux : unité puis diversité",
+          "Une seule",
+          "Dix",
+          "Aucune"
+        ],
+        "correctIndex": 0,
+        "explanation": "Plan simple et clair."
+      }
+    ],
+    "fiche_memo": [
+      "Unité : États structurés, société en ordres, famille élargie, griots, parenté à plaisanterie (kal, dendiraagal).",
+      "Diversité : milieux (Sahel, savane, forêt, rizières), langues, arts, religions.",
+      "Arts : manuscrits de Tombouctou, bronzes d’Ifé, mégalithes du Sine, kora du Gaabu.",
+      "Religions traditionnelles et islam coexistent par le dialogue.",
+      "Les dioulas et les routes commerciales relient les royaumes.",
+      "Une synthèse se rédige en deux parties, avec un exemple précis par idée."
+    ],
+    "lexique": [
+      {
+        "terme": "Unité",
+        "definition": "Ensemble de traits communs qui rapprochent des sociétés."
+      },
+      {
+        "terme": "Diversité",
+        "definition": "Ensemble de différences entre des sociétés."
+      },
+      {
+        "terme": "Famille élargie",
+        "definition": "Famille qui regroupe plusieurs générations et branches."
+      },
+      {
+        "terme": "Kal",
+        "definition": "Cousinage à plaisanterie chez les Sérères."
+      },
+      {
+        "terme": "Dendiraagal",
+        "definition": "Cousinage à plaisanterie chez les Peuls."
+      },
+      {
+        "terme": "Dioula",
+        "definition": "Marchand itinérant d’Afrique de l’Ouest."
+      },
+      {
+        "terme": "Coexistence",
+        "definition": "Fait de vivre ensemble malgré des différences."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Unité",
+        "front": "Qui garde la mémoire orale ?",
+        "back": "Les griots."
+      },
+      {
+        "tag": "Paix",
+        "front": "Comment s’appelle la parenté à plaisanterie sérère ?",
+        "back": "Le kal."
+      },
+      {
+        "tag": "Milieu",
+        "front": "Que cultive-t-on en Casamance ?",
+        "back": "Du riz."
+      },
+      {
+        "tag": "Art",
+        "front": "Où trouve-t-on des manuscrits célèbres ?",
+        "back": "À Tombouctou."
+      },
+      {
+        "tag": "Religion",
+        "front": "Comment coexistent islam et traditions ?",
+        "back": "Par le dialogue."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Quel plan pour la synthèse ?",
+        "back": "Unité, puis diversité."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 3 : La Sénégambie du XIe au XVIe siècle",
+    "resume_court": "Faire la synthèse des empires et royaumes étudiés : repérer ce qui rapproche les sociétés ouest-africaines (États, ordres, famille, griots, parenté à plaisanterie) et ce qui les distingue (milieux, langues, arts, religions).",
+    "schemas": [
+      {
+        "id": "5e-hist-17-synthese",
+        "titre": "Schéma : unité et diversité",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de synthèse : au centre l’Afrique occidentale, à gauche les facteurs d’unité (États, ordres, famille élargie, griots, cousinage à plaisanterie), à droite les facteurs de diversité (milieux, langues, arts, religions)\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Unité et diversité en Afrique occidentale</text>\n  <rect x=\"20\" y=\"45\" width=\"250\" height=\"200\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"145\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">UNITÉ</text>\n  <text x=\"145\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">États : royaumes, empires</text><text x=\"145\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Société en ordres</text><text x=\"145\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Famille élargie</text><text x=\"145\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Griots, mémoire orale</text><text x=\"145\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Parenté à plaisanterie</text><text x=\"145\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">(kal, dendiraagal)</text>\n  <rect x=\"450\" y=\"45\" width=\"250\" height=\"200\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"575\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">DIVERSITÉ</text>\n  <text x=\"575\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Milieux : Sahel, savane, forêt</text><text x=\"575\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Langues et peuples variés</text><text x=\"575\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Arts : manuscrits, bronzes,</text><text x=\"575\" y=\"162\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">mégalithes, kora</text><text x=\"575\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Religions traditionnelles</text><text x=\"575\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">et islam</text>\n  <rect x=\"290\" y=\"105\" width=\"140\" height=\"80\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"135\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">AFRIQUE</text><text x=\"360\" y=\"155\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">OCCIDENTALE</text>\n  <line x1=\"270\" y1=\"145\" x2=\"276\" y2=\"145\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"276,137 290,145 276,153\" fill=\"#0F172A\"/><line x1=\"430\" y1=\"145\" x2=\"436\" y2=\"145\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"436,137 450,145 436,153\" fill=\"#0F172A\"/>\n  <text x=\"360\" y=\"285\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Des sociétés différentes, mais reliées par des échanges et des valeurs communes</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Les facteurs d’unité : États, ordres, famille élargie, griots et parenté à plaisanterie."
+          },
+          {
+            "num": 2,
+            "label": "Les facteurs de diversité : milieux, langues, arts et religions."
+          },
+          {
+            "num": 3,
+            "label": "Les échanges relient des sociétés différentes dans un même espace."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-hist-18-systeme-feodal",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 18,
+    "titre_chapitre": "Le système féodal en Europe",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Définir suzerain, vassal, fief et hommage.",
+      "Expliquer la division en trois ordres.",
+      "Décrire la seigneurie : réserve, tenures, redevances, corvées.",
+      "Comparer le système féodal avec le tribut du Jolof ou du Mali."
+    ],
+    "prerequis": [
+      "Savoir situer le Moyen Âge sur une frise.",
+      "Distinguer roi, noble et paysan.",
+      "Les empires d’Afrique de l’Ouest (pour la comparaison)."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Comment appelle-t-on la terre donnée au vassal ?",
+        "options": [
+          "Un fief",
+          "Un comptoir",
+          "Une oasis",
+          "Une caravane"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le seigneur donne un fief en échange de la fidélité."
+      },
+      {
+        "question": "Quel groupe défend la société au Moyen Âge ?",
+        "options": [
+          "La noblesse",
+          "Les marchands",
+          "Les artisans",
+          "Les mendiants"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les nobles combattent."
+      },
+      {
+        "question": "Quel bâtiment protège le seigneur ?",
+        "options": [
+          "Le château fort",
+          "La mosquée",
+          "Le port",
+          "Le marché couvert"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il sert de refuge et de poste de commandement."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "La pyramide féodale : suzerain et vassaux",
+        "introduction": [
+          "Du **Xe au XIIIe siècle**, l’Europe occidentale est un espace d’insécurité : les rois sont faibles, et chaque région se défend elle-même. Pour s’organiser, les puissants nouent des liens de fidélité personnelle."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "L’hommage et le fief",
+            "contenu": [
+              "Lors d’une cérémonie appelée **hommage**, un noble, le **vassal**, jure fidélité et promet son aide militaire à un seigneur plus puissant, le **suzerain**. En échange, le suzerain lui remet une terre, le **fief**, avec les paysans qui y vivent. Le vassal devient à son tour seigneur sur son fief, et il peut lui-même recevoir l’hommage de nobles moins puissants.",
+              "Cette chaîne de dépendances crée une **pyramide** : au sommet, le roi ; en dessous, les grands seigneurs, comme les ducs et les comtes ; plus bas, les chevaliers, qui combattent à cheval, et les petits seigneurs. Chacun doit fidélité à celui qui est au-dessus de lui, et protection à ceux qui sont au-dessous."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Un pouvoir émietté",
+            "contenu": [
+              "Comme chaque seigneur règne sur son fief, le pouvoir du roi est réduit. Il dirige directement ses propres terres, mais il doit compter sur la loyauté de ses grands vassaux pour réunir une armée. Un vassal puissant peut parfois être plus riche que son roi. Les seigneurs rendent la justice, lèvent des taxes et construisent des châteaux forts sur leurs terres.",
+              "On peut comparer ce système avec le **Jolof** ou le **Mali**, où des provinces versent un tribut à un souverain tout en gardant leurs chefs. Dans les deux cas, le pouvoir repose sur des liens personnels et sur la loyauté, et il s’affaiblit quand le centre perd sa force. Mais le fief européen est donné en échange de la fidélité, alors que le tribut africain est une redevance versée à un souverain."
+            ],
+            "tableau": {
+              "titre": "Le vocabulaire de la féodalité",
+              "headers": [
+                "Mot",
+                "Sens"
+              ],
+              "rows": [
+                [
+                  "Suzerain",
+                  "Seigneur plus puissant, qui reçoit l’hommage"
+                ],
+                [
+                  "Vassal",
+                  "Noble qui jure fidélité et aide militaire"
+                ],
+                [
+                  "Fief",
+                  "Terre donnée par le suzerain au vassal"
+                ],
+                [
+                  "Hommage",
+                  "Cérémonie de promesse de fidélité"
+                ],
+                [
+                  "Chevalier",
+                  "Guerrier noble qui combat à cheval"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "5e-hist-18-feodal"
+        ]
+      },
+      {
+        "titre": "Une société divisée en trois ordres",
+        "introduction": [
+          "À cette époque, on pense que la société est voulue par Dieu et divisée en trois groupes, chacun ayant une fonction précise."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Ceux qui prient, ceux qui combattent, ceux qui travaillent",
+            "contenu": [
+              "Le **clergé** regroupe ceux qui prient : prêtres, moines et évêques. Il s’occupe des cérémonies religieuses, de l’enseignement, des soins aux pauvres et de la copie des livres dans les monastères. La **noblesse** regroupe ceux qui combattent : seigneurs et chevaliers. Elle protège la population et rend la justice. Les **paysans** regroupent ceux qui travaillent : ils cultivent la terre et nourrissent tout le monde.",
+              "Les paysans forment l’immense majorité de la population, mais ils sont les moins privilégiés. Certains sont **libres**, d’autres sont des **serfs**, attachés à la terre du seigneur : ils ne peuvent pas la quitter sans autorisation. Entre les ordres, la mobilité est faible : on naît noble ou paysan, et on le reste le plus souvent."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Des obligations différentes selon l’ordre",
+            "contenu": [
+              "Chaque ordre a des droits et des devoirs. Les nobles doivent le service militaire à leur suzerain et la protection à leurs paysans. Le clergé doit la prière et l’aide aux malades, et il reçoit des dons ainsi que la **dîme**, une part de la récolte. Les paysans doivent le travail, des redevances et l’obéissance au seigneur.",
+              "Cette organisation est inégale, mais elle donne à chacun une place. Pour les gens de l’époque, elle est une garantie d’ordre et de sécurité dans un monde dangereux. Elle montre aussi que les sociétés anciennes, en Europe comme en Afrique, sont souvent organisées en groupes aux rôles différents."
+            ],
+            "attention": "Méthode et pièges fréquents : ne dites pas que le roi dirigeait tout. Au temps de la féodalité, son pouvoir direct est limité à ses terres. Ne confondez pas non plus suzerain et vassal : le suzerain est au-dessus et le vassal au-dessous. Pour retenir les trois ordres, associez à chacun un verbe : prier, combattre, travailler. Enfin, ne généralisez pas : tous les paysans ne sont pas des serfs."
+          }
+        ]
+      },
+      {
+        "titre": "La vie dans la seigneurie",
+        "introduction": [
+          "La seigneurie est la cellule de base de la vie rurale au Moyen Âge. Elle organise le travail, les impôts et la protection."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Le château, la réserve et les tenures",
+            "contenu": [
+              "Au centre de la seigneurie se dresse le **château fort**, d’abord en bois puis en pierre, entouré de fossés et de murailles. Il sert de refuge en cas d’attaque et de siège du pouvoir du seigneur. Le territoire se divise en deux parties : la **réserve**, que le seigneur exploite pour lui-même, et les **tenures**, que les paysans cultivent pour leur famille.",
+              "Les paysans vivent dans des villages de maisons simples, souvent en bois et en terre. Ils cultivent des céréales comme le blé et l’orge, élèvent quelques bêtes et dépendent de la récolte. Une mauvaise année peut entraîner la famine, car il n’existe pas de grandes réserves ni de moyens de transport rapides."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Redevances, banalités et corvées",
+            "contenu": [
+              "En échange de leurs tenures, les paysans doivent des **redevances** : le **cens**, une somme d’argent ou une part de récolte, et les **banalités**, des taxes pour utiliser le moulin, le four ou le pressoir du seigneur. Ils doivent aussi des **corvées**, c’est-à-dire des journées de travail gratuit : labourer la réserve, réparer les chemins, transporter des matériaux. À cela s’ajoute la dîme versée à l’Église.",
+              "Ces charges pèsent lourd sur la famille paysanne. En contrepartie, le seigneur lui doit la protection et la justice. L’ensemble forme un système où chacun dépend de l’autre, mais où le poids du travail est porté surtout par les plus nombreux et les plus pauvres.",
+              "On retrouve des obligations comparables en Sénégambie : dans le Cayor ou dans le Fouta, les paysans devaient aussi des redevances, souvent en mil, et du travail aux chefs, en échange de leur protection. Aujourd’hui encore, au Sénégal, la terre cultivée à Kaolack ou dans la vallée du fleuve garde une grande valeur sociale, et l’on parle de « terre du village » plus que de propriété individuelle."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer des corvées",
+                "enonce": "Un paysan doit trois jours de corvée par semaine au seigneur. Combien de jours cela fait-il sur quatre semaines ?",
+                "etapes": [
+                  "On multiplie : $3 \\times 4 = 12$.",
+                  "Il travaille donc douze jours gratuitement en quatre semaines."
+                ],
+                "conclusion": "Ces journées retirées à son propre champ expliquent la pauvreté de beaucoup de familles paysannes."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Définir les mots clés",
+        "enonce": "Définissez suzerain, vassal et fief.",
+        "corrige_etapes": [
+          "Le suzerain est le seigneur puissant qui reçoit l’hommage de ses vassaux.",
+          "Le vassal est le noble qui jure fidélité et aide militaire à son suzerain.",
+          "Le fief est la terre que le suzerain donne au vassal en échange de sa fidélité."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Associer ordre et fonction",
+        "enonce": "Associez chaque ordre à sa fonction : clergé, noblesse, paysans.",
+        "corrige_etapes": [
+          "Le clergé prie, enseigne et soigne.",
+          "La noblesse combat et protège la population.",
+          "Les paysans travaillent la terre et nourrissent toute la société."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calculer des corvées",
+        "enonce": "Un paysan doit deux jours de corvée par semaine. Combien de jours doit-il en 10 semaines ?",
+        "corrige_etapes": [
+          "On multiplie le nombre de jours par le nombre de semaines : $2 \\times 10 = 20$.",
+          "Il doit donc vingt jours de travail gratuit.",
+          "Ces journées sont retirées au travail de son propre champ."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Un pouvoir émietté",
+        "enonce": "Pourquoi le pouvoir du roi est-il faible du Xe au XIIIe siècle ?",
+        "corrige_etapes": [
+          "Chaque seigneur règne sur son fief, y rend la justice et y lève des taxes.",
+          "Le roi dirige directement seulement ses propres terres et doit compter sur la loyauté de ses vassaux pour avoir une armée.",
+          "Un grand vassal peut être aussi riche que le roi, ce qui limite son autorité."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Comparer avec le Jolof",
+        "enonce": "Comparez la pyramide féodale et la confédération du Jolof.",
+        "corrige_etapes": [
+          "Dans les deux cas, le pouvoir repose sur des liens personnels entre un souverain et des chefs.",
+          "En Europe, le vassal reçoit un fief contre sa fidélité, alors qu’au Jolof les royaumes versent un tribut au Bourba.",
+          "Dans les deux systèmes, le pouvoir central s’affaiblit quand les chefs deviennent trop puissants."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Le monde des seigneurs",
+        "enonce": "Sujet : présentez l’organisation de la société féodale en Europe du Xe au XIIIe siècle.",
+        "corrige_etapes": [
+          "Introduction : du Xe au XIIIe siècle, face à l’insécurité et à la faiblesse des rois, le pouvoir s’émiette en Europe occidentale.",
+          "Première partie : des liens de fidélité unissent suzerains et vassaux par l’hommage et le fief, ce qui forme une pyramide.",
+          "Deuxième partie : la société se divise en trois ordres, clergé qui prie, noblesse qui combat, paysans qui travaillent, avec des inégalités fortes.",
+          "Troisième partie : la seigneurie, autour du château fort, comprend la réserve et les tenures, et les paysans paient cens, banalités, dîme et corvées.",
+          "Conclusion : un système de dépendances qui donne une place à chacun mais repose sur le travail des paysans."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Que remet le suzerain à son vassal ?",
+        "options": [
+          "Un fief",
+          "Un navire",
+          "Un manuscrit",
+          "Un comptoir"
+        ],
+        "correctIndex": 0,
+        "explanation": "Terre en échange de fidélité."
+      },
+      {
+        "question": "Comment s’appelle la cérémonie de fidélité ?",
+        "options": [
+          "L’hommage",
+          "Le couronnement",
+          "La corvée",
+          "La dîme"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le vassal jure fidélité."
+      },
+      {
+        "question": "Qui est au sommet de la pyramide féodale ?",
+        "options": [
+          "Le roi",
+          "Le paysan",
+          "Le serf",
+          "Le marchand"
+        ],
+        "correctIndex": 0,
+        "explanation": "Suivi des grands seigneurs."
+      },
+      {
+        "question": "Que fait le clergé ?",
+        "options": [
+          "Il prie",
+          "Il combat",
+          "Il laboure",
+          "Il commerce"
+        ],
+        "correctIndex": 0,
+        "explanation": "Et enseigne, soigne."
+      },
+      {
+        "question": "Que fait la noblesse ?",
+        "options": [
+          "Elle combat",
+          "Elle prie",
+          "Elle laboure",
+          "Elle copie des livres"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle protège la population."
+      },
+      {
+        "question": "Qu’est-ce que la réserve ?",
+        "options": [
+          "La terre exploitée pour le seigneur",
+          "Un fort",
+          "Un marché",
+          "Un impôt"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les tenures sont pour les paysans."
+      },
+      {
+        "question": "Qu’est-ce que le cens ?",
+        "options": [
+          "Une redevance payée au seigneur",
+          "Un arbre",
+          "Une armure",
+          "Une monnaie arabe"
+        ],
+        "correctIndex": 0,
+        "explanation": "Somme ou part de récolte."
+      },
+      {
+        "question": "Que sont les banalités ?",
+        "options": [
+          "Des taxes pour moulin, four, pressoir",
+          "Des fêtes",
+          "Des armes",
+          "Des écoles"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le seigneur en détient l’usage."
+      },
+      {
+        "question": "Que sont les corvées ?",
+        "options": [
+          "Des journées de travail gratuit",
+          "Des repas",
+          "Des voyages",
+          "Des armes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dues au seigneur."
+      },
+      {
+        "question": "Qu’est-ce que la dîme ?",
+        "options": [
+          "Une part de récolte versée à l’Église",
+          "Un fief",
+          "Un château",
+          "Un tournoi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Impôt religieux."
+      },
+      {
+        "question": "Qu’est-ce qu’un serf ?",
+        "options": [
+          "Un paysan attaché à la terre du seigneur",
+          "Un noble",
+          "Un évêque",
+          "Un marchand libre"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il ne peut pas partir sans autorisation."
+      }
+    ],
+    "fiche_memo": [
+      "Du Xe au XIIIe siècle, le pouvoir s’émiette en Europe autour de liens de fidélité.",
+      "Hommage : le vassal jure fidélité au suzerain, qui lui donne un fief.",
+      "Trois ordres : clergé (prie), noblesse (combat), paysans (travaillent).",
+      "Seigneurie : château, réserve du seigneur, tenures des paysans.",
+      "Redevances : cens, banalités, dîme, plus les corvées.",
+      "Les serfs sont attachés à la terre ; tous les paysans ne sont pas serfs."
+    ],
+    "lexique": [
+      {
+        "terme": "Féodalité",
+        "definition": "Organisation fondée sur les liens entre suzerains et vassaux."
+      },
+      {
+        "terme": "Suzerain",
+        "definition": "Seigneur qui reçoit l’hommage."
+      },
+      {
+        "terme": "Vassal",
+        "definition": "Noble lié à un suzerain par la fidélité."
+      },
+      {
+        "terme": "Fief",
+        "definition": "Terre donnée en échange de la fidélité."
+      },
+      {
+        "terme": "Seigneurie",
+        "definition": "Domaine d’un seigneur avec ses paysans."
+      },
+      {
+        "terme": "Corvée",
+        "definition": "Journée de travail gratuit due au seigneur."
+      },
+      {
+        "terme": "Serf",
+        "definition": "Paysan attaché à la terre du seigneur."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un fief ?",
+        "back": "Une terre donnée au vassal par son suzerain."
+      },
+      {
+        "tag": "Cérémonie",
+        "front": "Comment appelle-t-on la promesse de fidélité ?",
+        "back": "L’hommage."
+      },
+      {
+        "tag": "Ordres",
+        "front": "Quels sont les trois ordres ?",
+        "back": "Clergé, noblesse, paysans."
+      },
+      {
+        "tag": "Seigneurie",
+        "front": "Qu’est-ce que la réserve ?",
+        "back": "La terre exploitée pour le seigneur."
+      },
+      {
+        "tag": "Redevance",
+        "front": "Que sont les banalités ?",
+        "back": "Des taxes pour moulin, four et pressoir."
+      },
+      {
+        "tag": "Statut",
+        "front": "Qu’est-ce qu’un serf ?",
+        "back": "Un paysan attaché à la terre."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 4 : L’Europe, l’Amérique et les grandes découvertes",
+    "resume_court": "Comprendre comment, du Xe au XIIIe siècle, le pouvoir s’émiette en Europe autour de liens de fidélité entre seigneurs et vassaux, comment la société se divise en trois ordres et comment fonctionne une seigneurie.",
+    "schemas": [
+      {
+        "id": "5e-hist-18-feodal",
+        "titre": "Schéma : la pyramide féodale et les trois ordres",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Pyramide féodale : le roi au sommet, puis les grands seigneurs, puis les chevaliers, tous liés par l’hommage entre suzerain et vassal ; à gauche la division en trois ordres : ceux qui prient, ceux qui combattent, ceux qui travaillent\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le système féodal (Xe-XIIIe siècle)</text>\n  <polygon points=\"190,50 120,260 260,260\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"170\" y1=\"110\" x2=\"210\" y2=\"110\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"150\" y1=\"170\" x2=\"230\" y2=\"170\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"190\" y=\"95\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Roi</text><text x=\"190\" y=\"145\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Seigneurs</text><text x=\"190\" y=\"215\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Chevaliers</text>\n  <text x=\"190\" y=\"285\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Hommage : fidélité contre fief</text>\n  <rect x=\"340\" y=\"50\" width=\"170\" height=\"60\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"425\" y=\"75\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">CLERGÉ</text><text x=\"425\" y=\"95\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">ceux qui prient</text>\n  <rect x=\"340\" y=\"125\" width=\"170\" height=\"60\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"425\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">NOBLESSE</text><text x=\"425\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">ceux qui combattent</text>\n  <rect x=\"340\" y=\"200\" width=\"170\" height=\"60\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"425\" y=\"225\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">PAYSANS</text><text x=\"425\" y=\"245\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">ceux qui travaillent</text>\n  <rect x=\"535\" y=\"50\" width=\"170\" height=\"210\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"620\" y=\"75\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">SEIGNEURIE</text><text x=\"620\" y=\"105\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Château fort</text><text x=\"620\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Réserve du seigneur</text><text x=\"620\" y=\"155\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Tenures des paysans</text><text x=\"620\" y=\"185\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Cens, banalités</text><text x=\"620\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Corvées</text>\n  <text x=\"360\" y=\"308\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Un pouvoir émietté, une société inégale</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Le roi est au sommet, suivi des grands seigneurs puis des chevaliers, liés par l’hommage."
+          },
+          {
+            "num": 2,
+            "label": "La société se divise en trois ordres : clergé, noblesse, paysans."
+          },
+          {
+            "num": 3,
+            "label": "La seigneurie comprend le château, la réserve, les tenures, les redevances et les corvées."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-hist-19-humanisme-renaissance",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 19,
+    "titre_chapitre": "Humanisme et Renaissance en Europe",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Définir l’humanisme et citer des humanistes.",
+      "Expliquer l’invention et les effets de l’imprimerie vers 1450.",
+      "Décrire la Renaissance artistique en Italie et citer trois artistes.",
+      "Comparer la diffusion du livre en Europe et dans le monde musulman ou ouest-africain."
+    ],
+    "prerequis": [
+      "Le système féodal et la société du Moyen Âge.",
+      "Savoir situer l’Italie sur une carte.",
+      "Lire une frise chronologique."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Qui invente l’imprimerie à caractères mobiles ?",
+        "options": [
+          "Johannes Gutenberg",
+          "Léonard de Vinci",
+          "Christophe Colomb",
+          "Érasme"
+        ],
+        "correctIndex": 0,
+        "explanation": "Vers 1450 en Allemagne."
+      },
+      {
+        "question": "Quel artiste a peint La Joconde ?",
+        "options": [
+          "Léonard de Vinci",
+          "Michel-Ange",
+          "Raphaël",
+          "Rabelais"
+        ],
+        "correctIndex": 0,
+        "explanation": "Peintre et inventeur italien."
+      },
+      {
+        "question": "Que signifie le mot Renaissance ?",
+        "options": [
+          "Une nouvelle naissance des arts et des savoirs",
+          "Une guerre",
+          "Une épidémie",
+          "Une famine"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle redécouvre l’Antiquité."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "L’humanisme : une nouvelle confiance dans l’être humain",
+        "introduction": [
+          "Aux **XVe et XVIe siècles**, l’Europe connaît un grand renouvellement des idées, des arts et des sciences. Ce mouvement se nomme la **Renaissance**. Il s’appuie d’abord sur l’**humanisme**."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Qui sont les humanistes ?",
+            "contenu": [
+              "Les **humanistes** sont des savants et des écrivains comme **Érasme**, **Rabelais** ou **Thomas More**. Ils placent l’**être humain**, sa **raison** et son **éducation** au centre de leur réflexion. Ils pensent que l’homme peut progresser grâce au savoir et qu’il doit apprendre à réfléchir par lui-même, sans accepter tout ce qu’on lui dit.",
+              "Ils redécouvrent les textes de l’**Antiquité** grecque et romaine, qu’ils lisent dans leur langue d’origine : philosophie, médecine, droit, littérature. Ils encouragent l’esprit critique et l’observation scientifique. Pour eux, l’éducation doit former des personnes cultivées, curieuses et capables de juger, ce qui prépare le terrain aux progrès de la science.",
+              "Ce mouvement ne touche d’abord qu’une élite : princes, marchands, lettrés et étudiants des universités. Mais, grâce aux livres, ses idées gagnent peu à peu les villes, les écoles et les familles, et préparent des changements durables dans la religion, la politique et la manière d’enseigner, qui marqueront les siècles suivants."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Une nouvelle manière de savoir",
+            "contenu": [
+              "Avant, on acceptait surtout l’autorité de l’Église et des auteurs anciens. Les humanistes, eux, vérifient, comparent, observent. Des savants étudient l’anatomie en disséquant des corps, d’autres examinent le ciel : en 1543, l’astronome **Copernic** publie l’idée que la Terre tourne autour du Soleil, ce qui bouscule les croyances de l’époque.",
+              "Cette attitude critique est un tournant dans l’histoire des idées. Elle n’est pas propre à l’Europe : dans le monde musulman et en Afrique de l’Ouest, des savants comme ceux de Tombouctou étudient aussi, copient des manuscrits et débattent. Mais en Europe, elle va s’accélérer grâce à l’imprimerie."
+            ],
+            "tableau": {
+              "titre": "Trois humanistes",
+              "headers": [
+                "Nom",
+                "Pays",
+                "Apport"
+              ],
+              "rows": [
+                [
+                  "Érasme",
+                  "Pays-Bas",
+                  "Défend l’éducation et l’esprit critique"
+                ],
+                [
+                  "Rabelais",
+                  "France",
+                  "Écrit des romans comiques et défend l’éducation"
+                ],
+                [
+                  "Thomas More",
+                  "Angleterre",
+                  "Imagine dans Utopie une société idéale"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "5e-hist-19-renaissance"
+        ]
+      },
+      {
+        "titre": "L’imprimerie de Gutenberg (vers 1450)",
+        "introduction": [
+          "Une invention technique change la diffusion du savoir : l’imprimerie. Elle apparaît en Allemagne au milieu du XVe siècle."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Une invention qui change tout",
+            "contenu": [
+              "Vers **1450**, en Allemagne, **Johannes Gutenberg** met au point l’**imprimerie à caractères mobiles en métal**. On compose un texte en assemblant des lettres métalliques, qu’on encre et qu’on presse sur du papier. Avant, les livres étaient **recopiés à la main** sur parchemin par des moines ou des copistes : un seul livre pouvait demander des mois de travail et coûtait très cher.",
+              "Avec l’imprimerie, on peut fabriquer des **centaines d’exemplaires** du même texte, rapidement et à moindre coût. Le premier grand livre imprimé est une Bible, et très vite des ateliers s’ouvrent dans de nombreuses villes d’Europe : Venise, Paris, Lyon, Anvers."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Les conséquences de l’imprimerie",
+            "contenu": [
+              "Les livres, devenus moins chers, circulent davantage. Les idées se diffusent beaucoup plus vite : les découvertes des savants, les textes des humanistes et les débats religieux atteignent un public plus large. Les gens apprennent à lire plus nombreux, et les langues nationales, comme le français ou l’allemand, se renforcent car on imprime aussi dans la langue du peuple.",
+              "On mesure encore aujourd’hui l’importance de cette invention. À Dakar, un élève peut acheter un manuel pour quelques milliers de francs CFA, alors qu’au XVe siècle un seul livre recopié à la main valait une fortune. Le livre imprimé reste un outil majeur de l’éducation, même à l’époque des écrans."
+            ],
+            "attention": "Méthode et pièges fréquents : ne dites pas que Gutenberg a inventé l’écriture ou le livre, mais l’imprimerie à caractères mobiles en métal. Ne confondez pas non plus humanisme (mouvement d’idées) et Renaissance (période et mouvement d’idées, d’arts et de sciences). Retenez la date approximative : vers 1450. Enfin, l’imprimerie est une invention européenne de cette époque, alors que d’autres sociétés avaient déjà des techniques d’impression sur bois."
+          }
+        ]
+      },
+      {
+        "titre": "La Renaissance artistique",
+        "introduction": [
+          "Les arts connaissent un grand renouveau, d’abord en Italie, où des cités riches soutiennent les artistes."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Les cités italiennes et le mécénat",
+            "contenu": [
+              "La Renaissance artistique naît dans les riches cités d’**Italie** : **Florence**, **Rome** et **Venise**. Des banquiers, des marchands et des princes, comme les Médicis à Florence, financent des artistes : c’est le **mécénat**. Ils commandent des tableaux, des statues et des palais pour montrer leur richesse et leur goût, et pour donner de l’éclat à leur cité.",
+              "Les artistes ne sont plus considérés comme de simples artisans. Ils se voient comme des penseurs, qui étudient les mathématiques, l’anatomie et la nature pour mieux représenter le monde. Ils signent leurs œuvres, et certains deviennent célèbres de leur vivant."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Nouvelles techniques et grands artistes",
+            "contenu": [
+              "Les peintres inventent la **perspective**, qui donne l’impression de profondeur sur une surface plate. Ils étudient le **corps humain** pour le représenter avec réalisme. Les architectes s’inspirent des temples antiques, avec leurs colonnes et leurs coupoles. Trois noms dominent : **Léonard de Vinci**, auteur de *La Joconde*, aussi inventeur et ingénieur ; **Michel-Ange**, sculpteur du *David* et peintre de la chapelle Sixtine ; **Raphaël**, peintre de Vierges et de grandes scènes équilibrées.",
+              "Ces œuvres sont conservées dans des musées, comme le Louvre à Paris. Beaucoup de manuels sénégalais en reproduisent des images, ce qui montre que cet héritage est devenu un patrimoine mondial, étudié bien au-delà de l’Europe."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer l’écart entre deux dates",
+                "enonce": "Gutenberg met au point l’imprimerie vers 1450 et Copernic publie sa théorie en 1543. Combien d’années les séparent ?",
+                "etapes": [
+                  "On soustrait : $1543 - 1450 = 93$.",
+                  "Il s’écoule donc environ quatre-vingt-treize ans."
+                ],
+                "conclusion": "En moins d’un siècle, l’imprimerie permet la diffusion d’idées scientifiques nouvelles."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Définir l’humanisme",
+        "enonce": "Définissez l’humanisme et citez deux humanistes.",
+        "corrige_etapes": [
+          "L’humanisme est un mouvement qui place l’être humain, sa raison et son éducation au centre de la réflexion.",
+          "Il redécouvre les textes de l’Antiquité et encourage l’esprit critique.",
+          "Deux humanistes célèbres sont Érasme et Rabelais ; on peut aussi citer Thomas More."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Citer des artistes",
+        "enonce": "Citez trois artistes de la Renaissance italienne et une de leurs œuvres.",
+        "corrige_etapes": [
+          "Léonard de Vinci a peint La Joconde.",
+          "Michel-Ange a sculpté le David et peint la chapelle Sixtine.",
+          "Raphaël est un peintre de Vierges et de grandes scènes équilibrées."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calculer une durée",
+        "enonce": "Gutenberg met au point l’imprimerie vers 1450. Combien d’années se sont écoulées jusqu’en 2026 ?",
+        "corrige_etapes": [
+          "On calcule : $2026 - 1450 = 576$ ans.",
+          "Cette invention a donc plus de cinq siècles et demi.",
+          "On voit qu’elle reste, au XXIe siècle, à la base de l’édition des livres."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Les effets de l’imprimerie",
+        "enonce": "Expliquez comment l’imprimerie change la diffusion des idées.",
+        "corrige_etapes": [
+          "On peut produire des centaines d’exemplaires d’un livre rapidement et à moindre coût, alors qu’un manuscrit demandait des mois.",
+          "Les livres circulent davantage et les savoirs atteignent un public plus large.",
+          "Les langues nationales se renforcent et de plus en plus de gens apprennent à lire."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Le rôle du mécénat",
+        "enonce": "Expliquez le rôle du mécénat dans la Renaissance artistique.",
+        "corrige_etapes": [
+          "Des banquiers, des marchands et des princes comme les Médicis financent les artistes.",
+          "Les commandes de tableaux, de statues et de palais permettent aux artistes de vivre et de créer.",
+          "Ce soutien explique pourquoi la Renaissance naît dans les riches cités d’Italie, comme Florence, Rome et Venise."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "La Renaissance en Europe",
+        "enonce": "Sujet : montrez comment humanisme, imprimerie et art transforment l’Europe aux XVe et XVIe siècles.",
+        "corrige_etapes": [
+          "Introduction : aux XVe et XVIe siècles, l’Europe vit un grand renouvellement des idées, des techniques et des arts, appelé Renaissance.",
+          "Première partie : les humanistes comme Érasme et Rabelais placent l’être humain et la raison au centre et redécouvrent l’Antiquité.",
+          "Deuxième partie : vers 1450, Gutenberg invente l’imprimerie à caractères mobiles, qui permet de fabriquer vite et à bas prix de nombreux livres.",
+          "Troisième partie : en Italie, grâce au mécénat, des artistes comme Léonard de Vinci, Michel-Ange et Raphaël inventent la perspective et étudient le corps humain.",
+          "Conclusion : ces changements accélèrent la circulation des savoirs et préparent les progrès de la science."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Qui invente l’imprimerie vers 1450 ?",
+        "options": [
+          "Gutenberg",
+          "Colomb",
+          "Copernic",
+          "Raphaël"
+        ],
+        "correctIndex": 0,
+        "explanation": "En Allemagne."
+      },
+      {
+        "question": "Comment étaient copiés les livres avant l’imprimerie ?",
+        "options": [
+          "À la main",
+          "À la machine à vapeur",
+          "Par ordinateur",
+          "Par photocopie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Moines et copistes."
+      },
+      {
+        "question": "Que signifie humanisme ?",
+        "options": [
+          "Place de l’être humain et de la raison au centre",
+          "Culte des animaux",
+          "Interdiction des livres",
+          "Guerre sainte"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mouvement d’idées."
+      },
+      {
+        "question": "Quel humaniste est néerlandais ?",
+        "options": [
+          "Érasme",
+          "Rabelais",
+          "Léonard",
+          "Gutenberg"
+        ],
+        "correctIndex": 0,
+        "explanation": "Défend l’éducation et l’esprit critique."
+      },
+      {
+        "question": "Dans quel pays naît la Renaissance artistique ?",
+        "options": [
+          "L’Italie",
+          "Le Mali",
+          "Le Japon",
+          "Le Brésil"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dans ses cités riches."
+      },
+      {
+        "question": "Citez une ville de la Renaissance italienne.",
+        "options": [
+          "Florence",
+          "Tombouctou",
+          "Gao",
+          "Kansala"
+        ],
+        "correctIndex": 0,
+        "explanation": "Avec Rome et Venise."
+      },
+      {
+        "question": "Qu’est-ce que le mécénat ?",
+        "options": [
+          "Le soutien financier aux artistes",
+          "Une guerre",
+          "Un impôt",
+          "Un voyage"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les Médicis en sont un exemple."
+      },
+      {
+        "question": "Qui a peint La Joconde ?",
+        "options": [
+          "Léonard de Vinci",
+          "Michel-Ange",
+          "Raphaël",
+          "Érasme"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il est aussi inventeur."
+      },
+      {
+        "question": "Qui a sculpté le David ?",
+        "options": [
+          "Michel-Ange",
+          "Raphaël",
+          "Gutenberg",
+          "Rabelais"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il a aussi peint la chapelle Sixtine."
+      },
+      {
+        "question": "Que permet la perspective ?",
+        "options": [
+          "Donner l’impression de profondeur",
+          "Imprimer un livre",
+          "Naviguer sur la mer",
+          "Cultiver du riz"
+        ],
+        "correctIndex": 0,
+        "explanation": "Technique des peintres."
+      },
+      {
+        "question": "Que publie Copernic en 1543 ?",
+        "options": [
+          "La Terre tourne autour du Soleil",
+          "Le premier atlas de Dakar",
+          "Une Bible imprimée",
+          "Un roman comique"
+        ],
+        "correctIndex": 0,
+        "explanation": "Idée qui bouscule les croyances."
+      }
+    ],
+    "fiche_memo": [
+      "Renaissance : XVe-XVIe siècles, renouveau des idées, des arts et des sciences.",
+      "Humanisme : l’être humain, la raison et l’éducation au centre ; redécouverte de l’Antiquité.",
+      "Humanistes : Érasme, Rabelais, Thomas More.",
+      "Imprimerie de Gutenberg vers 1450 : livres vite, nombreux et moins chers.",
+      "Renaissance artistique en Italie : Florence, Rome, Venise ; mécénat, perspective, étude du corps humain.",
+      "Artistes : Léonard de Vinci, Michel-Ange, Raphaël."
+    ],
+    "lexique": [
+      {
+        "terme": "Renaissance",
+        "definition": "Période de renouveau des arts et des savoirs en Europe."
+      },
+      {
+        "terme": "Humanisme",
+        "definition": "Mouvement qui place l’être humain et la raison au centre."
+      },
+      {
+        "terme": "Imprimerie",
+        "definition": "Technique pour reproduire des textes en grand nombre."
+      },
+      {
+        "terme": "Mécénat",
+        "definition": "Soutien financier apporté aux artistes."
+      },
+      {
+        "terme": "Perspective",
+        "definition": "Technique qui donne une impression de profondeur."
+      },
+      {
+        "terme": "Antiquité",
+        "definition": "Période de la Grèce et de Rome anciennes."
+      },
+      {
+        "terme": "Esprit critique",
+        "definition": "Capacité à vérifier et à juger par soi-même."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Invention",
+        "front": "Qui invente l’imprimerie vers 1450 ?",
+        "back": "Johannes Gutenberg."
+      },
+      {
+        "tag": "Mouvement",
+        "front": "Qu’est-ce que l’humanisme ?",
+        "back": "Un mouvement qui met l’être humain et la raison au centre."
+      },
+      {
+        "tag": "Ville",
+        "front": "Où naît la Renaissance artistique ?",
+        "back": "Dans les cités d’Italie."
+      },
+      {
+        "tag": "Œuvre",
+        "front": "Qui a peint La Joconde ?",
+        "back": "Léonard de Vinci."
+      },
+      {
+        "tag": "Soutien",
+        "front": "Qu’est-ce que le mécénat ?",
+        "back": "Un soutien financier aux artistes."
+      },
+      {
+        "tag": "Technique",
+        "front": "À quoi sert la perspective ?",
+        "back": "À donner une impression de profondeur."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 4 : L’Europe, l’Amérique et les grandes découvertes",
+    "resume_court": "Comprendre comment, aux XVe et XVIe siècles, les humanistes placent l’être humain et la raison au centre, comment l’imprimerie de Gutenberg diffuse les savoirs et comment les artistes italiens renouvellent la peinture, la sculpture et l’architecture.",
+    "schemas": [
+      {
+        "id": "5e-hist-19-renaissance",
+        "titre": "Schéma : humanisme, imprimerie et art",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la Renaissance : vers 1450 Gutenberg invente l’imprimerie, les humanistes redécouvrent l’Antiquité, la Renaissance artistique naît dans les cités d’Italie avec Léonard de Vinci, Michel-Ange et Raphaël\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Humanisme et Renaissance (XVe-XVIe siècle)</text>\n  <rect x=\"20\" y=\"50\" width=\"210\" height=\"120\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"125\" y=\"75\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">HUMANISME</text><text x=\"125\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Être humain et raison</text><text x=\"125\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Textes de l’Antiquité</text><text x=\"125\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Érasme, Rabelais, More</text><text x=\"125\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Esprit critique</text>\n  <rect x=\"255\" y=\"50\" width=\"210\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"75\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">IMPRIMERIE</text><text x=\"360\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Gutenberg, vers 1450</text><text x=\"360\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Caractères mobiles</text><text x=\"360\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Livres plus nombreux</text><text x=\"360\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">et moins chers</text>\n  <rect x=\"490\" y=\"50\" width=\"210\" height=\"120\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"595\" y=\"75\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">ART</text><text x=\"595\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Florence, Rome, Venise</text><text x=\"595\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Perspective, corps humain</text><text x=\"595\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Léonard, Michel-Ange,</text><text x=\"595\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Raphaël</text>\n  <line x1=\"230\" y1=\"110\" x2=\"241\" y2=\"110\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"241,102 255,110 241,118\" fill=\"#0F172A\"/><line x1=\"465\" y1=\"110\" x2=\"476\" y2=\"110\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"476,102 490,110 476,118\" fill=\"#0F172A\"/>\n  <rect x=\"20\" y=\"200\" width=\"680\" height=\"55\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Résultat : les savoirs circulent plus vite et la science progresse</text><text x=\"360\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Un monde plus ouvert, qui observe, compare et critique</text>\n  <text x=\"360\" y=\"295\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Le livre imprimé transforme la diffusion des idées</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "L’humanisme place l’être humain et la raison au centre."
+          },
+          {
+            "num": 2,
+            "label": "L’imprimerie de Gutenberg, vers 1450, multiplie les livres."
+          },
+          {
+            "num": 3,
+            "label": "La Renaissance artistique naît dans les cités italiennes grâce au mécénat."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-hist-20-amerique-precolombienne",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 20,
+    "titre_chapitre": "L’Amérique : les civilisations précolombiennes",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Situer les Mayas, les Aztèques et les Incas.",
+      "Citer une réalisation de chaque civilisation.",
+      "Énumérer des plantes d’Amérique cultivées dans le monde et au Sénégal.",
+      "Expliquer pourquoi la conquête espagnole a réussi."
+    ],
+    "prerequis": [
+      "Savoir situer l’Amérique du Sud et l’Amérique centrale sur une carte.",
+      "Distinguer empire, cité-État et royaume.",
+      "Les grandes découvertes (annoncées dans le chapitre suivant)."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quelle plante vient d’Amérique ?",
+        "options": [
+          "Le maïs",
+          "Le riz asiatique",
+          "Le blé",
+          "L’orge"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le maïs est domestiqué en Amérique."
+      },
+      {
+        "question": "Quel peuple construit Machu Picchu ?",
+        "options": [
+          "Les Incas",
+          "Les Aztèques",
+          "Les Mayas",
+          "Les Vikings"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dans les Andes."
+      },
+      {
+        "question": "Qui conquiert l’empire aztèque ?",
+        "options": [
+          "Hernán Cortés",
+          "Pizarro",
+          "Colomb",
+          "Magellan"
+        ],
+        "correctIndex": 0,
+        "explanation": "Entre 1519 et 1521."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Des civilisations avancées avant 1492",
+        "introduction": [
+          "Bien avant l’arrivée des Européens en **1492**, de brillantes civilisations prospèrent en Amérique. On les appelle **précolombiennes**, c’est-à-dire antérieures à Christophe Colomb."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les Mayas et les Aztèques",
+            "contenu": [
+              "Les **Mayas** vivent en Amérique centrale, notamment dans la péninsule du Yucatán. Ils forment des **cités-États** indépendantes, dominées par des pyramides et des temples. Ils inventent une écriture à base de signes, un calendrier très précis et des connaissances avancées en **astronomie** et en mathématiques, avec la notion de zéro.",
+              "Les **Aztèques** (ou Mexicas) dominent le centre du Mexique. Leur capitale, **Tenochtitlan**, bâtie sur un lac à l’emplacement de l’actuelle ville de Mexico, compte des dizaines de milliers d’habitants, avec des canaux, des marchés, des temples et des jardins flottants. Un empereur gouverne ; les peuples soumis versent un tribut en maïs, en étoffes, en cacao et en objets précieux."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les Incas dans les Andes",
+            "contenu": [
+              "Les **Incas** bâtissent un vaste empire dans la cordillère des Andes, sur une partie de l’actuel Pérou, de l’Équateur et de la Bolivie. Leur capitale est **Cuzco**. Ils construisent un réseau de **routes** de montagne, des ponts suspendus et des **terrasses de culture** sur les pentes, qui permettent de cultiver en altitude. Le site de **Machu Picchu**, perché dans les montagnes, est l’une de leurs réalisations les plus connues.",
+              "Les Incas ne connaissent pas l’écriture, mais ils comptent et gardent des informations avec le **quipu**, un ensemble de cordelettes nouées. Un empereur, appelé l’Inca, gouverne l’empire avec une administration très organisée, qui répartit le travail et les récoltes entre les villages."
+            ],
+            "tableau": {
+              "titre": "Trois civilisations précolombiennes",
+              "headers": [
+                "Civilisation",
+                "Lieu",
+                "Réalisation marquante"
+              ],
+              "rows": [
+                [
+                  "Mayas",
+                  "Yucatán, Amérique centrale",
+                  "Écriture, calendrier, astronomie, pyramides"
+                ],
+                [
+                  "Aztèques",
+                  "Mexique central",
+                  "Tenochtitlan, ville sur un lac, jardins flottants"
+                ],
+                [
+                  "Incas",
+                  "Andes",
+                  "Routes, terrasses, quipu, Machu Picchu"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "5e-hist-20-amerique"
+        ]
+      },
+      {
+        "titre": "Des apports agricoles à l’échelle du monde",
+        "introduction": [
+          "Les peuples d’Amérique n’ont pas seulement construit des cités : ils ont aussi inventé une agriculture dont le monde entier profite."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Les plantes venues d’Amérique",
+            "contenu": [
+              "Les agriculteurs d’Amérique ont **domestiqué** de nombreuses plantes : le **maïs**, la **pomme de terre**, la **tomate**, le **haricot**, le **cacao**, le **manioc**, mais aussi l’**arachide** et le **piment**. Ces plantes ont ensuite voyagé dans le monde entier après 1492 et sont aujourd’hui cultivées partout, en Europe, en Asie et en Afrique.",
+              "Elles ont profondément changé l’alimentation de la planète. La pomme de terre nourrit l’Europe, le maïs et le manioc deviennent des aliments de base en Afrique, et le cacao donne le chocolat. Sans l’Amérique, la cuisine italienne n’aurait pas de tomate, ni la cuisine suisse de chocolat."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Dans les assiettes et les champs du Sénégal",
+            "contenu": [
+              "Au Sénégal, de nombreuses cultures et plats reposent sur ces plantes américaines. L’**arachide**, longtemps la grande culture d’exportation du pays, notamment dans le bassin arachidier autour de Kaolack et de Diourbel, vient d’Amérique. Le **maïs** est cultivé dans le Sud et le Sud-Est. La **tomate**, le **piment** et le **manioc** entrent dans la préparation du thiéboudienne et d’autres plats de Dakar et de Saint-Louis.",
+              "Ainsi, une civilisation lointaine, détruite au XVIe siècle, continue de nourrir des familles sénégalaises chaque jour. Cet héritage matériel rappelle que les histoires des continents sont liées par des échanges, volontaires ou forcés."
+            ],
+            "attention": "Méthode et pièges fréquents : ne dites pas que les Amérindiens étaient « primitifs ». Ils maîtrisaient l’astronomie, l’agriculture en terrasses et l’urbanisme. Ne confondez pas les trois civilisations : Mayas (cités-États, écriture, calendrier), Aztèques (Tenochtitlan, Mexique), Incas (Andes, Cuzco, quipu). Retenez aussi qu’« Indiens » est un nom donné par erreur par Colomb, qui croyait avoir atteint les Indes."
+          }
+        ]
+      },
+      {
+        "titre": "Le choc de la conquête espagnole",
+        "introduction": [
+          "Au XVIe siècle, des expéditions espagnoles détruisent en quelques décennies les grands empires d’Amérique."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Cortés, Pizarro et la chute des empires",
+            "contenu": [
+              "En **1519-1521**, le conquistador **Hernán Cortés** s’empare de l’empire aztèque et détruit Tenochtitlan. En **1532**, **Francisco Pizarro** capture l’empereur inca Atahualpa et conquiert l’empire des Incas. Dans les deux cas, quelques centaines d’Espagnols viennent à bout d’empires de plusieurs millions d’habitants.",
+              "Les conquistadors cherchent l’or et l’argent, la gloire et de nouvelles terres pour la couronne d’Espagne. Ils fondent des colonies, imposent le christianisme et la langue espagnole, et obligent les populations à travailler dans les mines et les plantations."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Pourquoi les Espagnols l’emportent-ils ?",
+            "contenu": [
+              "Plusieurs causes expliquent cette victoire. Les Espagnols disposent d’**armes à feu**, d’armures et de **chevaux**, que les Amérindiens ne connaissent pas. Ils profitent des **divisions locales** : beaucoup de peuples, soumis par les Aztèques ou les Incas, s’allient aux Espagnols contre leurs anciens maîtres. Mais la cause la plus meurtrière reste les **maladies** apportées d’Europe, comme la variole, qui déciment les populations privées d’immunité.",
+              "Le résultat est une catastrophe humaine : la population amérindienne s’effondre. Pour compenser le manque de main-d’œuvre, les Européens organiseront ensuite la **traite atlantique** et déporteront des millions d’Africains, dont beaucoup viennent des côtes de la Sénégambie. L’histoire de l’Amérique devient ainsi liée à celle de l’Afrique."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer une durée",
+                "enonce": "Cortés conquiert l’empire aztèque de 1519 à 1521. Combien d’années dure la conquête ?",
+                "etapes": [
+                  "On soustrait : $1521 - 1519 = 2$.",
+                  "La conquête de l’empire aztèque dure environ deux ans."
+                ],
+                "conclusion": "Une conquête rapide, rendue possible par les armes, les alliances et les maladies."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Associer civilisation et lieu",
+        "enonce": "Associez chaque civilisation à son lieu : Mayas, Aztèques, Incas.",
+        "corrige_etapes": [
+          "Les Mayas vivent dans le Yucatán et en Amérique centrale.",
+          "Les Aztèques dominent le centre du Mexique, avec Tenochtitlan pour capitale.",
+          "Les Incas bâtissent un empire dans les Andes, avec Cuzco pour capitale."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Plantes d’Amérique",
+        "enonce": "Citez quatre plantes originaires d’Amérique et deux qui sont cultivées au Sénégal.",
+        "corrige_etapes": [
+          "Le maïs, la pomme de terre, la tomate et le cacao viennent d’Amérique.",
+          "Au Sénégal, on cultive l’arachide et le maïs.",
+          "La tomate et le piment entrent aussi dans les plats comme le thiéboudienne."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calculer un écart",
+        "enonce": "L’Amérique est atteinte par Colomb en 1492 et Pizarro conquiert l’empire inca en 1532. Combien d’années les séparent ?",
+        "corrige_etapes": [
+          "On soustrait : $1532 - 1492 = 40$.",
+          "Il s’écoule quarante ans entre les deux événements.",
+          "En moins d’un demi-siècle, les Européens mettent fin aux grands empires amérindiens."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Les causes de la conquête",
+        "enonce": "Expliquez pourquoi quelques centaines d’Espagnols peuvent vaincre de grands empires.",
+        "corrige_etapes": [
+          "Ils disposent d’armes à feu, d’armures et de chevaux inconnus des Amérindiens.",
+          "Ils s’allient avec des peuples soumis par les Aztèques ou les Incas, qui veulent se libérer.",
+          "Les maladies européennes, comme la variole, déciment les populations qui n’y sont pas immunisées."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Un héritage vivant",
+        "enonce": "Montrez que les civilisations précolombiennes ont laissé un héritage au monde entier.",
+        "corrige_etapes": [
+          "Elles ont domestiqué des plantes comme le maïs, la pomme de terre, la tomate et le cacao.",
+          "Ces plantes se sont diffusées partout et ont changé l’alimentation, y compris au Sénégal avec l’arachide et le manioc.",
+          "Elles ont aussi laissé des savoirs en astronomie, en calendrier et en construction, comme Machu Picchu."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Les civilisations d’Amérique",
+        "enonce": "Sujet : présentez les civilisations précolombiennes et expliquez leur destruction au XVIe siècle.",
+        "corrige_etapes": [
+          "Introduction : avant 1492, de brillantes civilisations existent en Amérique : Mayas, Aztèques et Incas.",
+          "Première partie : les Mayas ont des cités-États, une écriture et un calendrier, les Aztèques bâtissent Tenochtitlan et les Incas des routes et des terrasses dans les Andes.",
+          "Deuxième partie : ces peuples ont donné au monde le maïs, la pomme de terre, la tomate, le cacao, le manioc et l’arachide.",
+          "Troisième partie : Cortés (1519-1521) et Pizarro (1532) conquièrent les empires grâce aux armes à feu, aux chevaux, aux alliances et surtout aux maladies.",
+          "Conclusion : la conquête détruit ces sociétés mais leur héritage agricole nourrit encore le monde."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Que veut dire précolombien ?",
+        "options": [
+          "Avant l’arrivée de Colomb",
+          "Après Colomb",
+          "Pendant Colomb",
+          "Sans Colomb"
+        ],
+        "correctIndex": 0,
+        "explanation": "Antérieur à 1492."
+      },
+      {
+        "question": "Quel peuple a un calendrier très précis et une écriture ?",
+        "options": [
+          "Les Mayas",
+          "Les Vikings",
+          "Les Mongols",
+          "Les Romains"
+        ],
+        "correctIndex": 0,
+        "explanation": "Aussi cités-États et pyramides."
+      },
+      {
+        "question": "Quelle est la capitale des Aztèques ?",
+        "options": [
+          "Tenochtitlan",
+          "Cuzco",
+          "Gao",
+          "Kansala"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sur un lac, aujourd’hui Mexico."
+      },
+      {
+        "question": "Quelle est la capitale des Incas ?",
+        "options": [
+          "Cuzco",
+          "Tenochtitlan",
+          "Florence",
+          "Dakar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dans les Andes."
+      },
+      {
+        "question": "Comment les Incas gardent-ils des informations ?",
+        "options": [
+          "Avec le quipu",
+          "Avec des livres imprimés",
+          "Avec un ordinateur",
+          "Avec des parchemins"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cordelettes nouées."
+      },
+      {
+        "question": "Quelle plante vient d’Amérique ?",
+        "options": [
+          "La tomate",
+          "Le riz africain",
+          "Le blé",
+          "Le sorgho"
+        ],
+        "correctIndex": 0,
+        "explanation": "Avec le maïs et le cacao."
+      },
+      {
+        "question": "Quelle culture du bassin arachidier sénégalais vient d’Amérique ?",
+        "options": [
+          "L’arachide",
+          "Le mil",
+          "Le sorgho",
+          "Le fonio"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cultivée autour de Kaolack."
+      },
+      {
+        "question": "Qui conquiert l’empire aztèque en 1519-1521 ?",
+        "options": [
+          "Hernán Cortés",
+          "Pizarro",
+          "Magellan",
+          "Vasco de Gama"
+        ],
+        "correctIndex": 0,
+        "explanation": "Conquistador espagnol."
+      },
+      {
+        "question": "Qui conquiert l’empire inca en 1532 ?",
+        "options": [
+          "Francisco Pizarro",
+          "Cortés",
+          "Colomb",
+          "Cabral"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il capture l’empereur Atahualpa."
+      },
+      {
+        "question": "Quelle cause est la plus meurtrière ?",
+        "options": [
+          "Les maladies d’Europe",
+          "Les tempêtes",
+          "Les tremblements de terre",
+          "Les cyclones"
+        ],
+        "correctIndex": 0,
+        "explanation": "Variole notamment."
+      },
+      {
+        "question": "Quelle conséquence suit la baisse de la population amérindienne ?",
+        "options": [
+          "La traite atlantique d’Africains",
+          "La fin de la monnaie",
+          "Le retour des Vikings",
+          "La construction de Dakar"
+        ],
+        "correctIndex": 0,
+        "explanation": "On manque de main-d’œuvre."
+      }
+    ],
+    "fiche_memo": [
+      "Précolombien : avant l’arrivée de Colomb en 1492.",
+      "Mayas : cités-États, écriture, calendrier, astronomie ; Aztèques : Tenochtitlan ; Incas : Andes, Cuzco, quipu.",
+      "Plantes d’Amérique : maïs, pomme de terre, tomate, haricot, cacao, manioc, arachide.",
+      "Au Sénégal : arachide, maïs, tomate, manioc, piment viennent d’Amérique.",
+      "Cortés 1519-1521 (Aztèques) ; Pizarro 1532 (Incas).",
+      "Causes : armes à feu, chevaux, divisions locales, maladies."
+    ],
+    "lexique": [
+      {
+        "terme": "Précolombien",
+        "definition": "Antérieur à l’arrivée de Christophe Colomb en Amérique."
+      },
+      {
+        "terme": "Conquistador",
+        "definition": "Conquérant espagnol de l’Amérique."
+      },
+      {
+        "terme": "Cité-État",
+        "definition": "Ville indépendante avec son territoire et son chef."
+      },
+      {
+        "terme": "Quipu",
+        "definition": "Système de cordelettes nouées des Incas."
+      },
+      {
+        "terme": "Domestiquer",
+        "definition": "Rendre une plante ou un animal utile à l’homme."
+      },
+      {
+        "terme": "Tribut",
+        "definition": "Redevance versée à un souverain."
+      },
+      {
+        "terme": "Immunité",
+        "definition": "Défense du corps contre une maladie."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Peuple",
+        "front": "Quel peuple a Tenochtitlan pour capitale ?",
+        "back": "Les Aztèques."
+      },
+      {
+        "tag": "Peuple",
+        "front": "Quel peuple vit dans les Andes ?",
+        "back": "Les Incas."
+      },
+      {
+        "tag": "Plante",
+        "front": "Citez une plante d’Amérique cultivée au Sénégal.",
+        "back": "L’arachide, le maïs ou le manioc."
+      },
+      {
+        "tag": "Date",
+        "front": "Quand Cortés conquiert-il les Aztèques ?",
+        "back": "De 1519 à 1521."
+      },
+      {
+        "tag": "Date",
+        "front": "Quand Pizarro conquiert-il les Incas ?",
+        "back": "En 1532."
+      },
+      {
+        "tag": "Cause",
+        "front": "Quelle cause tue le plus d’Amérindiens ?",
+        "back": "Les maladies apportées d’Europe."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 4 : L’Europe, l’Amérique et les grandes découvertes",
+    "resume_court": "Découvrir les civilisations maya, aztèque et inca avant 1492, leurs apports agricoles à l’alimentation mondiale, y compris au Sénégal, et comprendre les causes de leur destruction par la conquête espagnole au XVIe siècle.",
+    "schemas": [
+      {
+        "id": "5e-hist-20-amerique",
+        "titre": "Schéma : Mayas, Aztèques et Incas",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des civilisations précolombiennes : les Mayas au Yucatán et en Amérique centrale, les Aztèques au Mexique avec Tenochtitlan, les Incas dans les Andes avec Cuzco ; plantes données au monde : maïs, pomme de terre, tomate, cacao, manioc, arachide\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les civilisations précolombiennes</text>\n  <rect x=\"20\" y=\"45\" width=\"210\" height=\"120\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"125\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">MAYAS</text><text x=\"125\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Yucatán, Amérique centrale</text><text x=\"125\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Cités-États, pyramides</text><text x=\"125\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Écriture, calendrier</text><text x=\"125\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Astronomie</text>\n  <rect x=\"255\" y=\"45\" width=\"210\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">AZTÈQUES</text><text x=\"360\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Mexique central</text><text x=\"360\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Tenochtitlan sur un lac</text><text x=\"360\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Empereur, tributs</text><text x=\"360\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Jardins flottants</text>\n  <rect x=\"490\" y=\"45\" width=\"210\" height=\"120\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"595\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">INCAS</text><text x=\"595\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Andes, Pérou actuel</text><text x=\"595\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Capitale : Cuzco</text><text x=\"595\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Routes, terrasses</text><text x=\"595\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Quipu (cordelettes)</text>\n  <rect x=\"20\" y=\"190\" width=\"680\" height=\"55\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"213\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Plantes données au monde : maïs, pomme de terre, tomate, haricot, cacao, manioc, arachide</text><text x=\"360\" y=\"233\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">1519-1521 : Cortés chez les Aztèques ; 1532 : Pizarro chez les Incas</text>\n  <text x=\"360\" y=\"285\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Des civilisations brillantes détruites par la conquête espagnole</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Les Mayas, les Aztèques et les Incas ont créé de grandes civilisations avant 1492."
+          },
+          {
+            "num": 2,
+            "label": "Elles ont donné au monde le maïs, la pomme de terre, la tomate, le cacao, le manioc et l’arachide."
+          },
+          {
+            "num": 3,
+            "label": "Cortés (1519-1521) et Pizarro (1532) détruisent les empires aztèque et inca."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-hist-21-grands-voyages",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 21,
+    "titre_chapitre": "Les grands voyages de découvertes",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Citer les motifs et les moyens techniques des grands voyages.",
+      "Associer un navigateur à son exploit et à sa date.",
+      "Situer les premiers contacts portugais avec le Cap-Vert.",
+      "Décrire les conséquences : mondialisation, colonisation, traite atlantique."
+    ],
+    "prerequis": [
+      "Humanisme et Renaissance.",
+      "Les civilisations précolombiennes.",
+      "Savoir lire une frise et une carte maritime."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel navigateur atteint l’Amérique en 1492 ?",
+        "options": [
+          "Christophe Colomb",
+          "Vasco de Gama",
+          "Magellan",
+          "Pizarro"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il croit atteindre les Indes."
+      },
+      {
+        "question": "Quel navire rapide utilisent les Portugais ?",
+        "options": [
+          "La caravelle",
+          "Le paquebot",
+          "La galère à rames",
+          "Le sous-marin"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il est maniable et rapide."
+      },
+      {
+        "question": "Que recherchent les Européens en Asie ?",
+        "options": [
+          "Des épices",
+          "Du pétrole",
+          "Des voitures",
+          "Du charbon"
+        ],
+        "correctIndex": 0,
+        "explanation": "Poivre, cannelle, clou de girofle."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Pourquoi et comment naviguer si loin ?",
+        "introduction": [
+          "Au **XVe siècle**, les Européens ne se contentent plus de naviguer près des côtes. Ils partent en haute mer à la recherche de richesses et de nouvelles routes."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les motifs des voyages",
+            "contenu": [
+              "Les Européens veulent **contourner les intermédiaires orientaux** pour obtenir directement les **épices** d’Asie, comme le poivre ou la cannelle, qui servent à conserver et à parfumer les aliments, et l’**or** de l’Afrique. Depuis la prise de Constantinople par les Ottomans en 1453, les routes vers l’Orient sont plus difficiles et plus chères, ce qui encourage la recherche d’une autre voie par la mer.",
+              "D’autres motifs se mêlent : le désir de **diffuser le christianisme**, l’envie de **gloire** et de découverte, la curiosité des humanistes et les profits promis par les rois, qui financent les expéditions. Les rois du Portugal et d’Espagne, en concurrence, soutiennent des navigateurs et leur donnent des titres et des richesses en cas de succès."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les progrès techniques",
+            "contenu": [
+              "Des inventions rendent possibles ces voyages. La **caravelle**, navire rapide aux voiles carrées et latines, remonte mieux le vent et résiste à l’océan. La **boussole**, venue d’Orient, indique le nord. L’**astrolabe** permet de mesurer la hauteur des astres et de calculer la latitude. Les **portulans**, cartes marines précises des côtes, guident les pilotes.",
+              "Ces outils s’appuient sur des connaissances venues de plusieurs civilisations : la boussole et des savoirs d’astronomie circulent depuis le monde musulman et l’Asie. Les grands voyages sont donc le résultat de rencontres de techniques et de savoirs, bien plus que l’œuvre de quelques héros.",
+              "Les marins eux-mêmes viennent d’horizons variés : des pilotes arabes connaissent la mer d’Oman et l’océan Indien, et Vasco de Gama s’appuie sur l’un d’eux pour traverser vers l’Inde. Les équipages affrontent la faim, le scorbut et les tempêtes : lors d’un long voyage, une grande partie des hommes ne revient jamais."
+            ],
+            "tableau": {
+              "titre": "Les outils des navigateurs",
+              "headers": [
+                "Outil",
+                "Rôle"
+              ],
+              "rows": [
+                [
+                  "Caravelle",
+                  "Navire rapide et maniable pour la haute mer"
+                ],
+                [
+                  "Boussole",
+                  "Indique la direction du nord"
+                ],
+                [
+                  "Astrolabe",
+                  "Mesure la hauteur des astres pour trouver la latitude"
+                ],
+                [
+                  "Portulan",
+                  "Carte marine détaillée des côtes"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "5e-hist-21-voyages"
+        ]
+      },
+      {
+        "titre": "Les grandes expéditions (XVe-XVIe siècle)",
+        "introduction": [
+          "Les Portugais ouvrent la voie en longeant l’Afrique, puis les Espagnols et d’autres partent vers l’ouest. En un siècle, la carte du monde est transformée."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Les Portugais le long des côtes africaines",
+            "contenu": [
+              "Les Portugais explorent peu à peu la côte occidentale de l’Afrique. En **1444**, le navigateur **Dinis Dias** atteint le **cap Vert**, la pointe de la presqu’île où se trouve aujourd’hui Dakar. Ils y découvrent des peuples qui commercent déjà, et installent des comptoirs pour acheter de l’or, de l’ivoire et des captifs. Cette présence marque le début de contacts réguliers entre la Sénégambie et l’Europe.",
+              "En **1488**, **Bartolomeu Dias** contourne le **cap de Bonne-Espérance**, à la pointe sud de l’Afrique. En **1498**, **Vasco de Gama** va plus loin et atteint l’**Inde** en passant par l’Afrique, ce qui ouvre une route maritime directe vers les épices."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Colomb, Magellan et le tour du monde",
+            "contenu": [
+              "En **1492**, le Génois **Christophe Colomb**, au service de l’Espagne, navigue vers l’ouest pour atteindre l’Asie et touche les îles des Caraïbes. Il croit être arrivé aux Indes, d’où le nom d’« Indiens » donné aux habitants. Ses voyages révèlent aux Européens l’existence d’un continent inconnu : l’**Amérique**, qui prendra le nom d’un autre navigateur, Amerigo Vespucci.",
+              "Entre **1519 et 1522**, l’expédition de **Magellan** réalise le **premier tour du monde**. Magellan meurt en route, aux Philippines, mais un de ses équipages revient en Espagne. Ce voyage prouve que la Terre est ronde et que les océans sont reliés. Les distances paraissent désormais franchissables."
+            ],
+            "attention": "Méthode et pièges fréquents : ne dites pas que Colomb a « découvert » un continent vide : l’Amérique était habitée depuis des millénaires. Ne confondez pas non plus les navigateurs : Dias contourne le cap de Bonne-Espérance (1488), Vasco de Gama atteint l’Inde (1498), Colomb atteint l’Amérique (1492), Magellan fait le tour du monde (1519-1522). Pour mémoriser, associez chaque nom à un lieu et à une date."
+          }
+        ]
+      },
+      {
+        "titre": "Des conséquences mondiales majeures",
+        "introduction": [
+          "Les grands voyages relient pour la première fois tous les continents. Cette première mondialisation a des effets très inégaux."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Commerce, colonies et échanges de plantes",
+            "contenu": [
+              "Les Européens fondent des **comptoirs** et des **empires coloniaux** en Amérique, en Afrique et en Asie. Les marchandises circulent d’un continent à l’autre : l’argent et l’or d’Amérique, les épices d’Asie, les produits d’Afrique. Les plantes et les animaux voyagent aussi : l’arachide et le maïs arrivent en Afrique, le cheval en Amérique.",
+              "Le centre du commerce mondial se déplace des routes terrestres, comme le commerce transsaharien, vers les ports de l’Atlantique. Les routes des caravanes perdent peu à peu de leur importance, et les royaumes de l’intérieur s’affaiblissent, comme on l’a vu pour le Jolof."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Un lourd bilan : destructions et traite atlantique",
+            "contenu": [
+              "Ces voyages ont un coût humain énorme. En Amérique, les sociétés amérindiennes sont détruites par la conquête, le travail forcé et les maladies. Pour remplacer cette main-d’œuvre, les Européens organisent la **traite atlantique** : des millions d’Africains sont capturés, vendus et transportés de force vers les plantations. Des comptoirs de la côte sénégambienne, comme l’île de **Gorée**, deviennent plus tard des points de passage de ce commerce.",
+              "Gorée est aujourd’hui un lieu de mémoire inscrit au patrimoine mondial, que visitent les élèves de Dakar et les visiteurs du monde entier. Elle rappelle que les grandes découvertes ont deux faces : l’ouverture du monde et la souffrance de peuples entiers."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer un écart",
+                "enonce": "Colomb atteint l’Amérique en 1492 et Vasco de Gama arrive en Inde en 1498. Combien d’années les séparent ?",
+                "etapes": [
+                  "On soustrait : $1498 - 1492 = 6$.",
+                  "Six années séparent les deux exploits."
+                ],
+                "conclusion": "En six ans, les Européens ouvrent deux routes maritimes vers deux mondes."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Associer navigateur et exploit",
+        "enonce": "Associez chaque navigateur à son exploit : Colomb, Vasco de Gama, Magellan.",
+        "corrige_etapes": [
+          "Christophe Colomb atteint l’Amérique en 1492.",
+          "Vasco de Gama arrive en Inde par la route maritime autour de l’Afrique en 1498.",
+          "Magellan lance l’expédition qui fait le premier tour du monde, de 1519 à 1522."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Citer les outils",
+        "enonce": "Citez trois outils qui rendent possible la navigation en haute mer.",
+        "corrige_etapes": [
+          "La caravelle est un navire rapide et maniable.",
+          "La boussole indique la direction du nord et l’astrolabe mesure la hauteur des astres.",
+          "Les portulans, cartes marines précises, guident les pilotes le long des côtes."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calculer une durée",
+        "enonce": "Le premier tour du monde dure de 1519 à 1522. Combien d’années cela fait-il ?",
+        "corrige_etapes": [
+          "On soustrait : $1522 - 1519 = 3$.",
+          "L’expédition dure donc trois ans environ.",
+          "C’est long, car les navires dépendent des vents et des escales."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Pourquoi partir si loin ?",
+        "enonce": "Expliquez les raisons des grands voyages.",
+        "corrige_etapes": [
+          "Les Européens veulent atteindre directement les épices d’Asie et l’or d’Afrique, sans passer par des intermédiaires.",
+          "Depuis 1453, les routes terrestres vers l’Orient sont plus difficiles et plus chères.",
+          "S’y ajoutent le désir de gloire, la volonté de diffuser le christianisme et le soutien financier des rois."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Les conséquences pour l’Afrique",
+        "enonce": "Montrez les conséquences des grands voyages pour l’Afrique et la Sénégambie.",
+        "corrige_etapes": [
+          "Les Portugais s’installent sur la côte dès 1444, ce qui entraîne des contacts commerciaux réguliers.",
+          "Le commerce se déplace vers les ports de l’Atlantique et les routes des caravanes perdent de l’importance.",
+          "La traite atlantique déporte des millions d’Africains, et Gorée devient plus tard un lieu de mémoire de cette tragédie."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Les grandes découvertes",
+        "enonce": "Sujet : présentez les grands voyages de découvertes aux XVe et XVIe siècles et leurs conséquences.",
+        "corrige_etapes": [
+          "Introduction : aux XVe et XVIe siècles, les Européens partent sur les océans pour trouver de nouvelles routes vers les épices et l’or.",
+          "Première partie : des progrès techniques comme la caravelle, la boussole, l’astrolabe et les portulans rendent ces voyages possibles.",
+          "Deuxième partie : les Portugais longent l’Afrique (Cap-Vert en 1444, cap de Bonne-Espérance en 1488, Inde en 1498), Colomb atteint l’Amérique en 1492 et Magellan fait le tour du monde de 1519 à 1522.",
+          "Troisième partie : les conséquences sont la mondialisation, les empires coloniaux, la destruction des sociétés amérindiennes et la traite atlantique, qui touche la Sénégambie.",
+          "Conclusion : un monde relié, mais au prix de grandes souffrances."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quel navire est utilisé pour les grands voyages ?",
+        "options": [
+          "La caravelle",
+          "La pirogue de rivière",
+          "Le radeau",
+          "Le canoë"
+        ],
+        "correctIndex": 0,
+        "explanation": "Rapide et maniable."
+      },
+      {
+        "question": "À quoi sert l’astrolabe ?",
+        "options": [
+          "À mesurer la hauteur des astres",
+          "À peser les épices",
+          "À tisser",
+          "À écrire"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pour trouver la latitude."
+      },
+      {
+        "question": "Que recherchent les Européens en Asie ?",
+        "options": [
+          "Des épices",
+          "Des machines",
+          "Du pétrole",
+          "Des armes à feu"
+        ],
+        "correctIndex": 0,
+        "explanation": "Poivre, cannelle, clou de girofle."
+      },
+      {
+        "question": "Quel navigateur atteint le cap Vert en 1444 ?",
+        "options": [
+          "Dinis Dias",
+          "Magellan",
+          "Colomb",
+          "Cabral"
+        ],
+        "correctIndex": 0,
+        "explanation": "Près de l’actuelle Dakar."
+      },
+      {
+        "question": "Qui contourne le cap de Bonne-Espérance en 1488 ?",
+        "options": [
+          "Bartolomeu Dias",
+          "Vasco de Gama",
+          "Magellan",
+          "Pizarro"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pointe sud de l’Afrique."
+      },
+      {
+        "question": "Qui atteint l’Inde par mer en 1498 ?",
+        "options": [
+          "Vasco de Gama",
+          "Colomb",
+          "Cortés",
+          "Magellan"
+        ],
+        "correctIndex": 0,
+        "explanation": "Par la route de l’Afrique."
+      },
+      {
+        "question": "Qui atteint l’Amérique en 1492 ?",
+        "options": [
+          "Christophe Colomb",
+          "Vasco de Gama",
+          "Dinis Dias",
+          "Soundjata Keïta"
+        ],
+        "correctIndex": 0,
+        "explanation": "Au service de l’Espagne."
+      },
+      {
+        "question": "Qui lance le premier tour du monde ?",
+        "options": [
+          "Magellan",
+          "Colomb",
+          "Dinis Dias",
+          "Gutenberg"
+        ],
+        "correctIndex": 0,
+        "explanation": "De 1519 à 1522."
+      },
+      {
+        "question": "Pourquoi parle-t-on d’Indiens pour les Amérindiens ?",
+        "options": [
+          "Colomb croyait être arrivé aux Indes",
+          "Ils viennent d’Inde",
+          "Ils parlent hindi",
+          "Ils adorent Vishnou"
+        ],
+        "correctIndex": 0,
+        "explanation": "Une erreur géographique."
+      },
+      {
+        "question": "Quelle île sénégalaise est un lieu de mémoire de la traite ?",
+        "options": [
+          "Gorée",
+          "Ngor",
+          "Saint-Louis du Nord",
+          "Madeleine"
+        ],
+        "correctIndex": 0,
+        "explanation": "Inscrite au patrimoine mondial."
+      },
+      {
+        "question": "Quelle conséquence suit les grandes découvertes ?",
+        "options": [
+          "La traite atlantique",
+          "La fin du commerce",
+          "La disparition des océans",
+          "La création de l’ONU"
+        ],
+        "correctIndex": 0,
+        "explanation": "Des millions d’Africains déportés."
+      }
+    ],
+    "fiche_memo": [
+      "Motifs : épices, or, route directe vers l’Asie, gloire, christianisme.",
+      "Outils : caravelle, boussole, astrolabe, portulans.",
+      "1444 : Dinis Dias atteint le Cap-Vert ; 1488 : Dias passe le cap de Bonne-Espérance.",
+      "1492 : Colomb atteint l’Amérique ; 1498 : Vasco de Gama arrive en Inde.",
+      "1519-1522 : Magellan, premier tour du monde.",
+      "Conséquences : mondialisation, empires coloniaux, destruction amérindienne, traite atlantique."
+    ],
+    "lexique": [
+      {
+        "terme": "Caravelle",
+        "definition": "Navire rapide à voiles utilisé par les Portugais."
+      },
+      {
+        "terme": "Astrolabe",
+        "definition": "Instrument pour mesurer la hauteur des astres."
+      },
+      {
+        "terme": "Portulan",
+        "definition": "Carte marine détaillée des côtes."
+      },
+      {
+        "terme": "Comptoir",
+        "definition": "Établissement commercial installé sur une côte étrangère."
+      },
+      {
+        "terme": "Traite atlantique",
+        "definition": "Commerce d’êtres humains déportés d’Afrique vers l’Amérique."
+      },
+      {
+        "terme": "Mondialisation",
+        "definition": "Mise en relation des différentes parties du monde."
+      },
+      {
+        "terme": "Épice",
+        "definition": "Condiment venu surtout d’Asie, comme le poivre."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Date",
+        "front": "Quand Colomb atteint-il l’Amérique ?",
+        "back": "En 1492."
+      },
+      {
+        "tag": "Date",
+        "front": "Quand Vasco de Gama arrive-t-il en Inde ?",
+        "back": "En 1498."
+      },
+      {
+        "tag": "Navire",
+        "front": "Quel navire rapide utilisent les Portugais ?",
+        "back": "La caravelle."
+      },
+      {
+        "tag": "Lieu",
+        "front": "Que fait Dinis Dias en 1444 ?",
+        "back": "Il atteint le cap Vert."
+      },
+      {
+        "tag": "Exploit",
+        "front": "Que réalise l’expédition de Magellan ?",
+        "back": "Le premier tour du monde."
+      },
+      {
+        "tag": "Mémoire",
+        "front": "Quelle île sénégalaise rappelle la traite ?",
+        "back": "Gorée."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 4 : L’Europe, l’Amérique et les grandes découvertes",
+    "resume_court": "Comprendre pourquoi et comment les Européens se lancent sur les océans aux XVe et XVIe siècles, suivre les grandes expéditions jusqu’au premier tour du monde et mesurer leurs conséquences, dont la traite atlantique, pour l’Afrique et le Sénégal.",
+    "schemas": [
+      {
+        "id": "5e-hist-21-voyages",
+        "titre": "Schéma : la frise des grands voyages",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Frise des grands voyages : 1444 Dinis Dias atteint le Cap-Vert, 1488 Dias passe le cap de Bonne-Espérance, 1492 Colomb atteint l’Amérique, 1498 Vasco de Gama arrive en Inde, 1519-1522 Magellan et le premier tour du monde\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les grands voyages de découvertes</text>\n  <line x1=\"30\" y1=\"95\" x2=\"690\" y2=\"95\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <circle cx=\"70\" cy=\"95\" r=\"9\" fill=\"#10B981\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"70\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1444</text><circle cx=\"210\" cy=\"95\" r=\"9\" fill=\"#3B82F6\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"210\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1488</text><circle cx=\"350\" cy=\"95\" r=\"9\" fill=\"#E85D3F\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"350\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1492</text><circle cx=\"490\" cy=\"95\" r=\"9\" fill=\"#3B82F6\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"490\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1498</text><circle cx=\"630\" cy=\"95\" r=\"9\" fill=\"#10B981\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"630\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1519-22</text>\n  <rect x=\"15\" y=\"125\" width=\"110\" height=\"75\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"70\" y=\"147\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Dinis Dias</text><text x=\"70\" y=\"165\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">atteint le</text><text x=\"70\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Cap-Vert</text>\n  <rect x=\"155\" y=\"125\" width=\"110\" height=\"75\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"210\" y=\"147\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Bartolomeu Dias</text><text x=\"210\" y=\"165\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">cap de</text><text x=\"210\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Bonne-Espérance</text>\n  <rect x=\"295\" y=\"125\" width=\"110\" height=\"75\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"350\" y=\"147\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Colomb</text><text x=\"350\" y=\"165\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">atteint</text><text x=\"350\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">l’Amérique</text>\n  <rect x=\"435\" y=\"125\" width=\"110\" height=\"75\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"490\" y=\"147\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Vasco de Gama</text><text x=\"490\" y=\"165\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">arrive en Inde</text><text x=\"490\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">par l’Afrique</text>\n  <rect x=\"575\" y=\"125\" width=\"110\" height=\"75\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"630\" y=\"147\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Magellan</text><text x=\"630\" y=\"165\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">premier tour</text><text x=\"630\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">du monde</text>\n  <rect x=\"20\" y=\"225\" width=\"680\" height=\"45\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"245\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Outils : caravelle, boussole, astrolabe, cartes marines (portulans)</text><text x=\"360\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Motifs : épices, or, route directe vers l’Asie, gloire</text>\n  <text x=\"360\" y=\"305\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Le monde entier est relié, mais la traite atlantique commence</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Les Portugais explorent les côtes d’Afrique : Dinis Dias atteint le Cap-Vert en 1444."
+          },
+          {
+            "num": 2,
+            "label": "Colomb atteint l’Amérique en 1492 et Vasco de Gama l’Inde en 1498."
+          },
+          {
+            "num": 3,
+            "label": "Magellan réalise le premier tour du monde de 1519 à 1522."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-hist-22-frise-chronologique",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 22,
+    "titre_chapitre": "Construction d’une frise chronologique (activité complémentaire)",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Choisir une échelle adaptée à la durée à représenter.",
+      "Calculer la position d’une date par proportionnalité.",
+      "Placer des événements de l’Afrique de l’Ouest, du monde musulman et de l’Europe sur une même frise.",
+      "Soigner le titre, les couleurs et la légende."
+    ],
+    "prerequis": [
+      "Les chapitres de la partie 2, 3 et 4.",
+      "Savoir calculer une proportion.",
+      "Mesurer en centimètres et en millimètres."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "À quoi sert une frise chronologique ?",
+        "options": [
+          "À voir l’ordre et la durée des événements",
+          "À calculer une aire",
+          "À dessiner une carte",
+          "À écrire une lettre"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle visualise le temps."
+      },
+      {
+        "question": "Combien d’années dans un siècle ?",
+        "options": [
+          "100",
+          "10",
+          "1000",
+          "50"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un siècle, c’est cent ans."
+      },
+      {
+        "question": "Que signifie une échelle de 1 cm pour 100 ans ?",
+        "options": [
+          "1 cm représente 100 ans sur la frise",
+          "100 cm représentent 1 an",
+          "1 cm représente 1 an",
+          "1 cm représente 10 ans"
+        ],
+        "correctIndex": 0,
+        "explanation": "On convertit des années en centimètres."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Choisir l’échelle et tracer l’axe du temps",
+        "introduction": [
+          "Une **frise chronologique** permet de voir d’un seul coup d’œil l’**ordre** et la **durée** des événements. Pour la construire, il faut d’abord décider de ce que l’on veut montrer, puis choisir une échelle."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Fixer les bornes et l’échelle",
+            "contenu": [
+              "On commence par choisir la **période** : ici, de l’an **600** à l’an **1600**, soit **1000 ans**. On choisit ensuite une **échelle**, c’est-à-dire le nombre de centimètres qui représente un certain nombre d’années. Sur un cahier, une échelle pratique est **1 cm pour 100 ans** : l’axe mesure alors 10 cm. Pour une frise plus lisible, on prend **2 cm pour 100 ans** : l’axe mesure 20 cm, c’est-à-dire 200 mm.",
+              "Avec l’échelle de 2 cm pour 100 ans, on a **1 mm pour 5 ans**, puisque $100 \\div 20 = 5$. Cette échelle permet de placer précisément les dates à quelques années près. Une échelle trop petite entasse les événements et les rend illisibles ; une échelle trop grande ne tient pas sur la page."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Tracer et graduer l’axe",
+            "contenu": [
+              "On trace une **flèche orientée de gauche à droite**, puisque le temps avance. On marque le point de départ (l’an 600), puis on gradue régulièrement chaque siècle : 700, 800, 900, et ainsi de suite jusqu’à 1600. Avec l’échelle de 2 cm pour 100 ans, il y a **2 cm** entre deux graduations.",
+              "On écrit chaque date sous l’axe, d’une écriture régulière, avec une règle. Une frise soignée est une frise **graduée régulièrement**, sans trou ni irrégularité : si l’on se trompe sur la distance entre deux siècles, tous les repères seront faux. On vérifie donc la longueur totale avant de continuer."
+            ],
+            "attention": "Méthode et pièges fréquents : ne placez pas les événements « à l’œil ». Chaque date doit être calculée. Ne mélangez pas les unités : un centimètre vaut dix millimètres. Ne confondez pas siècle et date : le XVe siècle va de 1401 à 1500. Pensez enfin à indiquer l’échelle sur la frise, sinon on ne peut pas la lire correctement."
+          }
+        ],
+        "schema_ids": [
+          "5e-hist-22-frise"
+        ]
+      },
+      {
+        "titre": "Calculer les positions et placer les repères",
+        "introduction": [
+          "Une fois l’axe tracé, on place chaque événement à la bonne distance du point de départ. On utilise pour cela la proportionnalité."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "La méthode de calcul",
+            "contenu": [
+              "Pour trouver la position d’une date, on calcule d’abord le **nombre d’années écoulées depuis 600**, puis on le **divise par 5** pour obtenir des **millimètres**. Par exemple, pour la bataille de Kirina, en **1235** : $1235 - 600 = 635$ ans, puis $635 \\div 5 = 127$ mm, soit **12,7 cm** depuis le début de l’axe.",
+              "Pour la découverte de l’Amérique, en **1492** : $1492 - 600 = 892$ ans, puis $892 \\div 5 = 178{,}4$ mm, soit environ **17,8 cm**. On marque un trait à cette distance, on écrit la date et on note le nom de l’événement. Ce calcul est le même pour toutes les dates."
+            ],
+            "tableau": {
+              "titre": "Position de quelques dates (échelle : 1 mm pour 5 ans)",
+              "headers": [
+                "Événement",
+                "Date",
+                "Années depuis 600",
+                "Position"
+              ],
+              "rows": [
+                [
+                  "Hégire",
+                  "622",
+                  "22",
+                  "4,4 mm"
+                ],
+                [
+                  "Bataille de Kirina",
+                  "1235",
+                  "635",
+                  "127 mm"
+                ],
+                [
+                  "Pèlerinage de Kankou Moussa",
+                  "1324",
+                  "724",
+                  "144,8 mm"
+                ],
+                [
+                  "Imprimerie de Gutenberg",
+                  "1450",
+                  "850",
+                  "170 mm"
+                ],
+                [
+                  "Colomb en Amérique",
+                  "1492",
+                  "892",
+                  "178,4 mm"
+                ],
+                [
+                  "Bataille de Danki",
+                  "1549",
+                  "949",
+                  "189,8 mm"
+                ],
+                [
+                  "Bataille de Tondibi",
+                  "1591",
+                  "991",
+                  "198,2 mm"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Placer les repères et vérifier",
+            "contenu": [
+              "On porte les distances calculées avec une règle graduée, toujours à partir du même point de départ. On vérifie que les événements les plus récents sont plus à droite que les plus anciens, et que l’écart entre deux événements correspond bien à leur écart en années. Par exemple, entre Kirina (1235) et Kankou Moussa (1324), il y a $1324 - 1235 = 89$ ans, soit $89 \\div 5 = 17{,}8$ mm sur la frise.",
+              "Quand deux dates sont très proches, on écrit leurs noms à des hauteurs différentes, l’un au-dessus et l’autre en dessous de l’axe, pour éviter que les textes se chevauchent. On peut aussi relier chaque nom à son repère par un trait fin. Ces petites précautions rendent la frise lisible, même quand elle contient plusieurs événements rapprochés.",
+              "Pour contrôler son travail, on peut refaire le calcul à l’envers : si un repère est à 144,8 mm du début, on multiplie par 5 pour retrouver $144{,}8 \\times 5 = 724$ années, donc l’an $600 + 724 = 1324$. Cette vérification rapide évite de laisser passer une erreur de report ou de calcul, et elle montre que la frise est bien une application de la proportionnalité."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Placer la bataille de Danki",
+                "enonce": "Placez la bataille de Danki (1549) sur la frise de 2 cm pour 100 ans.",
+                "etapes": [
+                  "On calcule les années depuis 600 : $1549 - 600 = 949$.",
+                  "On divise par 5 : $949 \\div 5 = 189{,}8$ mm."
+                ],
+                "conclusion": "Danki se place à environ 19 cm du début de l’axe, tout près de la fin de la frise."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Soigner les couleurs, le titre et la légende",
+        "introduction": [
+          "Une bonne frise doit être comprise sans explication orale. Pour cela, on soigne sa présentation."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Un code couleur par espace géographique",
+            "contenu": [
+              "On utilise un **code couleur** pour distinguer les espaces : par exemple une couleur pour le **monde musulman**, une pour l’**Afrique de l’Ouest et la Sénégambie**, une pour l’**Europe et l’Amérique**. On colorie les repères ou les étiquettes de la couleur de leur espace. On peut ainsi voir d’un coup d’œil que, dans la même période, plusieurs régions du monde connaissent des événements importants.",
+              "Ce choix aide à comparer. On constate par exemple que, pendant que l’imprimerie se diffuse en Europe (vers 1450), le commerce transsaharien et les empires de l’Afrique de l’Ouest sont encore actifs. Une frise ne sert pas seulement à classer des dates : elle aide à comprendre des **contemporanéités**."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Le titre, l’échelle et la légende",
+            "contenu": [
+              "On donne un **titre précis**, par exemple « Événements majeurs de 600 à 1600 ». On écrit l’**échelle** en bas ou en haut, et une **légende** qui explique les couleurs. On choisit des mots courts pour les étiquettes (« Kirina », « Gutenberg ») et on écrit en lettres lisibles.",
+              "Une dernière vérification s’impose : toutes les dates sont-elles dans le bon ordre, les distances sont-elles justes, la frise est-elle propre ? Au Sénégal comme ailleurs, une frise soignée affichée dans la classe, à Dakar ou à Ziguinchor, aide toute la classe à mémoriser les grandes périodes de l’histoire."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Longueur de l’axe",
+        "enonce": "Une frise couvre 1000 ans avec l’échelle de 2 cm pour 100 ans. Quelle est la longueur de l’axe ?",
+        "corrige_etapes": [
+          "On compte le nombre de siècles : $1000 \\div 100 = 10$ siècles.",
+          "On multiplie par 2 cm : $10 \\times 2 = 20$ cm.",
+          "L’axe mesure donc 20 cm, soit 200 mm."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Placer la Hégire",
+        "enonce": "Calculez la position de l’Hégire (622) sur la frise (1 mm pour 5 ans à partir de 600).",
+        "corrige_etapes": [
+          "On calcule les années depuis 600 : $622 - 600 = 22$.",
+          "On divise par 5 : $22 \\div 5 = 4{,}4$ mm.",
+          "L’Hégire se place à 4,4 mm du début de l’axe."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Placer Tondibi",
+        "enonce": "Calculez la position de la bataille de Tondibi (1591).",
+        "corrige_etapes": [
+          "On calcule : $1591 - 600 = 991$ ans.",
+          "On divise par 5 : $991 \\div 5 = 198{,}2$ mm.",
+          "Tondibi se place à environ 19,8 cm, presque à la fin de l’axe de 20 cm."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Distance entre deux repères",
+        "enonce": "Quelle distance sépare, sur la frise, Gutenberg (1450) et Colomb (1492) ?",
+        "corrige_etapes": [
+          "On calcule l’écart en années : $1492 - 1450 = 42$.",
+          "On divise par 5 : $42 \\div 5 = 8{,}4$ mm.",
+          "Les deux repères sont séparés de 8,4 mm : on écrit donc leurs noms à des hauteurs différentes."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Pourquoi un code couleur ?",
+        "enonce": "Expliquez l’intérêt d’un code couleur sur une frise.",
+        "corrige_etapes": [
+          "Il distingue les espaces géographiques : monde musulman, Afrique de l’Ouest, Europe et Amérique.",
+          "Il permet de voir quels événements ont lieu en même temps dans des régions différentes.",
+          "Il rend la frise plus lisible et aide à comparer les histoires de plusieurs sociétés."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Construire une frise",
+        "enonce": "Sujet : expliquez comment construire une frise de 600 à 1600 portant sept événements de votre choix.",
+        "corrige_etapes": [
+          "Introduction : une frise chronologique montre l’ordre et la durée des événements ; il faut la construire avec méthode.",
+          "Première étape : choisir l’échelle, par exemple 2 cm pour 100 ans, ce qui donne 1 mm pour 5 ans et un axe de 20 cm.",
+          "Deuxième étape : tracer l’axe orienté de gauche à droite, le graduer chaque siècle, puis calculer la position de chaque date en soustrayant 600 et en divisant par 5 (par exemple, Kirina en 1235 : 127 mm).",
+          "Troisième étape : placer les repères, les colorier selon l’espace (monde musulman, Afrique de l’Ouest, Europe et Amérique) et écrire les noms à des hauteurs différentes quand les dates sont proches.",
+          "Conclusion : donner un titre, indiquer l’échelle et ajouter une légende pour rendre la frise lisible."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "À quoi sert une frise chronologique ?",
+        "options": [
+          "À situer les événements dans le temps",
+          "À mesurer une distance sur une carte",
+          "À calculer une moyenne",
+          "À écrire un récit"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle montre ordre et durée."
+      },
+      {
+        "question": "Combien d’années dans un siècle ?",
+        "options": [
+          "100",
+          "10",
+          "1000",
+          "12"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un siècle égale cent ans."
+      },
+      {
+        "question": "Avec 2 cm pour 100 ans, combien d’années pour 1 mm ?",
+        "options": [
+          "5",
+          "10",
+          "2",
+          "20"
+        ],
+        "correctIndex": 0,
+        "explanation": "100 divisé par 20."
+      },
+      {
+        "question": "Dans quel sens se lit une frise ?",
+        "options": [
+          "De gauche à droite",
+          "De droite à gauche",
+          "De haut en bas uniquement",
+          "En cercle"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le temps avance vers la droite."
+      },
+      {
+        "question": "Comment trouve-t-on la position de 1235 ?",
+        "options": [
+          "(1235 − 600) ÷ 5 en mm",
+          "1235 × 5",
+          "1235 + 600",
+          "1235 ÷ 2"
+        ],
+        "correctIndex": 0,
+        "explanation": "Années écoulées puis division par 5."
+      },
+      {
+        "question": "Quelle est la position de 1235 ?",
+        "options": [
+          "127 mm",
+          "63 mm",
+          "200 mm",
+          "12 mm"
+        ],
+        "correctIndex": 0,
+        "explanation": "635 divisé par 5."
+      },
+      {
+        "question": "Que faire quand deux dates sont très proches ?",
+        "options": [
+          "Écrire leurs noms à des hauteurs différentes",
+          "En supprimer une",
+          "Les écrire au même endroit",
+          "Changer l’échelle sans le dire"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pour éviter le chevauchement."
+      },
+      {
+        "question": "À quoi sert le code couleur ?",
+        "options": [
+          "À distinguer les espaces géographiques",
+          "À décorer sans raison",
+          "À cacher des dates",
+          "À changer l’échelle"
+        ],
+        "correctIndex": 0,
+        "explanation": "On compare mieux."
+      },
+      {
+        "question": "Que doit-on écrire sur la frise ?",
+        "options": [
+          "Un titre, l’échelle et une légende",
+          "Seulement des dessins",
+          "Aucun texte",
+          "Le nom du professeur"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pour la rendre lisible."
+      },
+      {
+        "question": "Combien mesure l’axe de 600 à 1600 à 2 cm par siècle ?",
+        "options": [
+          "20 cm",
+          "10 cm",
+          "5 cm",
+          "100 cm"
+        ],
+        "correctIndex": 0,
+        "explanation": "10 siècles fois 2 cm."
+      },
+      {
+        "question": "Quel siècle va de 1401 à 1500 ?",
+        "options": [
+          "Le XVe siècle",
+          "Le XIVe siècle",
+          "Le XVIe siècle",
+          "Le XIIIe siècle"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le XVe siècle."
+      }
+    ],
+    "fiche_memo": [
+      "Une frise montre l’ordre et la durée des événements.",
+      "Échelle choisie : 2 cm pour 100 ans, soit 1 mm pour 5 ans ; axe de 600 à 1600 : 20 cm.",
+      "Position d’une date : (date − 600) ÷ 5 en millimètres.",
+      "Exemples : Kirina 1235 = 127 mm ; Colomb 1492 = 178,4 mm ; Tondibi 1591 = 198,2 mm.",
+      "Code couleur par espace : monde musulman, Afrique de l’Ouest, Europe et Amérique.",
+      "Toujours un titre, l’échelle et une légende."
+    ],
+    "lexique": [
+      {
+        "terme": "Frise chronologique",
+        "definition": "Axe du temps sur lequel on place des événements."
+      },
+      {
+        "terme": "Échelle",
+        "definition": "Rapport entre une longueur dessinée et une durée réelle."
+      },
+      {
+        "terme": "Graduer",
+        "definition": "Marquer des repères réguliers sur un axe."
+      },
+      {
+        "terme": "Siècle",
+        "definition": "Période de cent ans."
+      },
+      {
+        "terme": "Proportionnalité",
+        "definition": "Relation où deux grandeurs varient dans le même rapport."
+      },
+      {
+        "terme": "Légende",
+        "definition": "Explication des couleurs et des signes d’un schéma."
+      },
+      {
+        "terme": "Contemporain",
+        "definition": "Qui a lieu à la même époque."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’une frise chronologique ?",
+        "back": "Un axe du temps où l’on place des événements."
+      },
+      {
+        "tag": "Échelle",
+        "front": "Que vaut 1 mm avec 2 cm pour 100 ans ?",
+        "back": "5 ans."
+      },
+      {
+        "tag": "Calcul",
+        "front": "Comment calcule-t-on la position d’une date ?",
+        "back": "(date − 600) ÷ 5, en mm."
+      },
+      {
+        "tag": "Longueur",
+        "front": "Combien mesure l’axe de 600 à 1600 ?",
+        "back": "20 cm."
+      },
+      {
+        "tag": "Lecture",
+        "front": "Dans quel sens lit-on une frise ?",
+        "back": "De gauche à droite."
+      },
+      {
+        "tag": "Présentation",
+        "front": "Que doit comporter une frise ?",
+        "back": "Un titre, l’échelle et une légende."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 4 : L’Europe, l’Amérique et les grandes découvertes",
+    "resume_court": "Apprendre à construire une frise chronologique : choisir une échelle, tracer et graduer l’axe du temps, calculer par proportionnalité la position des dates, puis soigner couleurs, titre et légende, à partir des grands événements de 600 à 1600.",
+    "schemas": [
+      {
+        "id": "5e-hist-22-frise",
+        "titre": "Schéma : une frise de 600 à 1600",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Frise chronologique de 600 à 1600 avec l’échelle 2 centimètres pour 100 ans : 622 Hégire, 1235 bataille de Kirina, 1324 pèlerinage de Kankou Moussa, 1450 imprimerie de Gutenberg, 1492 Colomb en Amérique, 1549 bataille de Danki, 1591 bataille de Tondibi\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Frise chronologique de 600 à 1600</text>\n  <line x1=\"30\" y1=\"130\" x2=\"690\" y2=\"130\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <line x1=\"30\" y1=\"124\" x2=\"30\" y2=\"136\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"30\" y=\"152\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">600</text><line x1=\"96\" y1=\"124\" x2=\"96\" y2=\"136\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"96\" y=\"152\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">700</text><line x1=\"162\" y1=\"124\" x2=\"162\" y2=\"136\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"162\" y=\"152\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">800</text><line x1=\"228\" y1=\"124\" x2=\"228\" y2=\"136\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"228\" y=\"152\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">900</text><line x1=\"294\" y1=\"124\" x2=\"294\" y2=\"136\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"294\" y=\"152\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">1000</text><line x1=\"360\" y1=\"124\" x2=\"360\" y2=\"136\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"152\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">1100</text><line x1=\"426\" y1=\"124\" x2=\"426\" y2=\"136\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"426\" y=\"152\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">1200</text><line x1=\"492\" y1=\"124\" x2=\"492\" y2=\"136\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"492\" y=\"152\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">1300</text><line x1=\"558\" y1=\"124\" x2=\"558\" y2=\"136\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"558\" y=\"152\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">1400</text><line x1=\"624\" y1=\"124\" x2=\"624\" y2=\"136\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"624\" y=\"152\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">1500</text><line x1=\"690\" y1=\"124\" x2=\"690\" y2=\"136\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"690\" y=\"152\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">1600</text>\n  <circle cx=\"45\" cy=\"130\" r=\"7\" fill=\"#10B981\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"45\" y1=\"123\" x2=\"45\" y2=\"92\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"45\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">622</text><text x=\"45\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Hégire</text><circle cx=\"449\" cy=\"130\" r=\"7\" fill=\"#E85D3F\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"449\" y1=\"123\" x2=\"449\" y2=\"92\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"449\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1235</text><text x=\"449\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Kirina</text><circle cx=\"508\" cy=\"130\" r=\"7\" fill=\"#E85D3F\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"508\" y1=\"158\" x2=\"508\" y2=\"164\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"508\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1324</text><text x=\"508\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Kankou Moussa</text><circle cx=\"591\" cy=\"130\" r=\"7\" fill=\"#3B82F6\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"591\" y1=\"123\" x2=\"591\" y2=\"92\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"591\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1450</text><text x=\"591\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Gutenberg</text><circle cx=\"619\" cy=\"130\" r=\"7\" fill=\"#3B82F6\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"619\" y1=\"158\" x2=\"619\" y2=\"164\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"619\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1492</text><text x=\"619\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Colomb</text><circle cx=\"656\" cy=\"130\" r=\"7\" fill=\"#E85D3F\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"656\" y1=\"123\" x2=\"656\" y2=\"92\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"656\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1549</text><text x=\"656\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Danki</text><circle cx=\"684\" cy=\"130\" r=\"7\" fill=\"#E85D3F\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"684\" y1=\"158\" x2=\"684\" y2=\"164\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"684\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1591</text><text x=\"684\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Tondibi</text>\n  <rect x=\"20\" y=\"210\" width=\"210\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"125\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Monde musulman</text><text x=\"125\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Hégire, 622</text>\n  <rect x=\"255\" y=\"210\" width=\"210\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Afrique de l’Ouest</text><text x=\"360\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Kirina, Kankou Moussa,</text><text x=\"360\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Danki, Tondibi</text>\n  <rect x=\"490\" y=\"210\" width=\"210\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"595\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Europe et Amérique</text><text x=\"595\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Gutenberg, Colomb</text>\n  <text x=\"360\" y=\"302\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Échelle : 2 cm pour 100 ans, donc 1 mm pour 5 ans</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "L’axe du temps est gradué de siècle en siècle, de 600 à 1600."
+          },
+          {
+            "num": 2,
+            "label": "Chaque événement est placé par calcul, avec une couleur selon son espace."
+          },
+          {
+            "num": 3,
+            "label": "L’échelle est de 2 cm pour 100 ans, soit 1 mm pour 5 ans."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "5eme-maths-01-puissances",
     "niveau": "5eme",
     "serie": "Tronc Commun",

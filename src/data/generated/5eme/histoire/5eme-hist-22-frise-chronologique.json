@@ -1,0 +1,500 @@
+{
+  "id": "5eme-hist-22-frise-chronologique",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 22,
+  "titre_chapitre": "Construction d’une frise chronologique (activité complémentaire)",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Choisir une échelle adaptée à la durée à représenter.",
+    "Calculer la position d’une date par proportionnalité.",
+    "Placer des événements de l’Afrique de l’Ouest, du monde musulman et de l’Europe sur une même frise.",
+    "Soigner le titre, les couleurs et la légende."
+  ],
+  "prerequis": [
+    "Les chapitres de la partie 2, 3 et 4.",
+    "Savoir calculer une proportion.",
+    "Mesurer en centimètres et en millimètres."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "À quoi sert une frise chronologique ?",
+      "options": [
+        "À voir l’ordre et la durée des événements",
+        "À calculer une aire",
+        "À dessiner une carte",
+        "À écrire une lettre"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle visualise le temps."
+    },
+    {
+      "question": "Combien d’années dans un siècle ?",
+      "options": [
+        "100",
+        "10",
+        "1000",
+        "50"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un siècle, c’est cent ans."
+    },
+    {
+      "question": "Que signifie une échelle de 1 cm pour 100 ans ?",
+      "options": [
+        "1 cm représente 100 ans sur la frise",
+        "100 cm représentent 1 an",
+        "1 cm représente 1 an",
+        "1 cm représente 10 ans"
+      ],
+      "correctIndex": 0,
+      "explanation": "On convertit des années en centimètres."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Choisir l’échelle et tracer l’axe du temps",
+      "introduction": [
+        "Une **frise chronologique** permet de voir d’un seul coup d’œil l’**ordre** et la **durée** des événements. Pour la construire, il faut d’abord décider de ce que l’on veut montrer, puis choisir une échelle."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Fixer les bornes et l’échelle",
+          "contenu": [
+            "On commence par choisir la **période** : ici, de l’an **600** à l’an **1600**, soit **1000 ans**. On choisit ensuite une **échelle**, c’est-à-dire le nombre de centimètres qui représente un certain nombre d’années. Sur un cahier, une échelle pratique est **1 cm pour 100 ans** : l’axe mesure alors 10 cm. Pour une frise plus lisible, on prend **2 cm pour 100 ans** : l’axe mesure 20 cm, c’est-à-dire 200 mm.",
+            "Avec l’échelle de 2 cm pour 100 ans, on a **1 mm pour 5 ans**, puisque $100 \\div 20 = 5$. Cette échelle permet de placer précisément les dates à quelques années près. Une échelle trop petite entasse les événements et les rend illisibles ; une échelle trop grande ne tient pas sur la page."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Tracer et graduer l’axe",
+          "contenu": [
+            "On trace une **flèche orientée de gauche à droite**, puisque le temps avance. On marque le point de départ (l’an 600), puis on gradue régulièrement chaque siècle : 700, 800, 900, et ainsi de suite jusqu’à 1600. Avec l’échelle de 2 cm pour 100 ans, il y a **2 cm** entre deux graduations.",
+            "On écrit chaque date sous l’axe, d’une écriture régulière, avec une règle. Une frise soignée est une frise **graduée régulièrement**, sans trou ni irrégularité : si l’on se trompe sur la distance entre deux siècles, tous les repères seront faux. On vérifie donc la longueur totale avant de continuer."
+          ],
+          "attention": "Méthode et pièges fréquents : ne placez pas les événements « à l’œil ». Chaque date doit être calculée. Ne mélangez pas les unités : un centimètre vaut dix millimètres. Ne confondez pas siècle et date : le XVe siècle va de 1401 à 1500. Pensez enfin à indiquer l’échelle sur la frise, sinon on ne peut pas la lire correctement."
+        }
+      ],
+      "schema_ids": [
+        "5e-hist-22-frise"
+      ]
+    },
+    {
+      "titre": "Calculer les positions et placer les repères",
+      "introduction": [
+        "Une fois l’axe tracé, on place chaque événement à la bonne distance du point de départ. On utilise pour cela la proportionnalité."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "La méthode de calcul",
+          "contenu": [
+            "Pour trouver la position d’une date, on calcule d’abord le **nombre d’années écoulées depuis 600**, puis on le **divise par 5** pour obtenir des **millimètres**. Par exemple, pour la bataille de Kirina, en **1235** : $1235 - 600 = 635$ ans, puis $635 \\div 5 = 127$ mm, soit **12,7 cm** depuis le début de l’axe.",
+            "Pour la découverte de l’Amérique, en **1492** : $1492 - 600 = 892$ ans, puis $892 \\div 5 = 178{,}4$ mm, soit environ **17,8 cm**. On marque un trait à cette distance, on écrit la date et on note le nom de l’événement. Ce calcul est le même pour toutes les dates."
+          ],
+          "tableau": {
+            "titre": "Position de quelques dates (échelle : 1 mm pour 5 ans)",
+            "headers": [
+              "Événement",
+              "Date",
+              "Années depuis 600",
+              "Position"
+            ],
+            "rows": [
+              [
+                "Hégire",
+                "622",
+                "22",
+                "4,4 mm"
+              ],
+              [
+                "Bataille de Kirina",
+                "1235",
+                "635",
+                "127 mm"
+              ],
+              [
+                "Pèlerinage de Kankou Moussa",
+                "1324",
+                "724",
+                "144,8 mm"
+              ],
+              [
+                "Imprimerie de Gutenberg",
+                "1450",
+                "850",
+                "170 mm"
+              ],
+              [
+                "Colomb en Amérique",
+                "1492",
+                "892",
+                "178,4 mm"
+              ],
+              [
+                "Bataille de Danki",
+                "1549",
+                "949",
+                "189,8 mm"
+              ],
+              [
+                "Bataille de Tondibi",
+                "1591",
+                "991",
+                "198,2 mm"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Placer les repères et vérifier",
+          "contenu": [
+            "On porte les distances calculées avec une règle graduée, toujours à partir du même point de départ. On vérifie que les événements les plus récents sont plus à droite que les plus anciens, et que l’écart entre deux événements correspond bien à leur écart en années. Par exemple, entre Kirina (1235) et Kankou Moussa (1324), il y a $1324 - 1235 = 89$ ans, soit $89 \\div 5 = 17{,}8$ mm sur la frise.",
+            "Quand deux dates sont très proches, on écrit leurs noms à des hauteurs différentes, l’un au-dessus et l’autre en dessous de l’axe, pour éviter que les textes se chevauchent. On peut aussi relier chaque nom à son repère par un trait fin. Ces petites précautions rendent la frise lisible, même quand elle contient plusieurs événements rapprochés.",
+            "Pour contrôler son travail, on peut refaire le calcul à l’envers : si un repère est à 144,8 mm du début, on multiplie par 5 pour retrouver $144{,}8 \\times 5 = 724$ années, donc l’an $600 + 724 = 1324$. Cette vérification rapide évite de laisser passer une erreur de report ou de calcul, et elle montre que la frise est bien une application de la proportionnalité."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Placer la bataille de Danki",
+              "enonce": "Placez la bataille de Danki (1549) sur la frise de 2 cm pour 100 ans.",
+              "etapes": [
+                "On calcule les années depuis 600 : $1549 - 600 = 949$.",
+                "On divise par 5 : $949 \\div 5 = 189{,}8$ mm."
+              ],
+              "conclusion": "Danki se place à environ 19 cm du début de l’axe, tout près de la fin de la frise."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Soigner les couleurs, le titre et la légende",
+      "introduction": [
+        "Une bonne frise doit être comprise sans explication orale. Pour cela, on soigne sa présentation."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Un code couleur par espace géographique",
+          "contenu": [
+            "On utilise un **code couleur** pour distinguer les espaces : par exemple une couleur pour le **monde musulman**, une pour l’**Afrique de l’Ouest et la Sénégambie**, une pour l’**Europe et l’Amérique**. On colorie les repères ou les étiquettes de la couleur de leur espace. On peut ainsi voir d’un coup d’œil que, dans la même période, plusieurs régions du monde connaissent des événements importants.",
+            "Ce choix aide à comparer. On constate par exemple que, pendant que l’imprimerie se diffuse en Europe (vers 1450), le commerce transsaharien et les empires de l’Afrique de l’Ouest sont encore actifs. Une frise ne sert pas seulement à classer des dates : elle aide à comprendre des **contemporanéités**."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Le titre, l’échelle et la légende",
+          "contenu": [
+            "On donne un **titre précis**, par exemple « Événements majeurs de 600 à 1600 ». On écrit l’**échelle** en bas ou en haut, et une **légende** qui explique les couleurs. On choisit des mots courts pour les étiquettes (« Kirina », « Gutenberg ») et on écrit en lettres lisibles.",
+            "Une dernière vérification s’impose : toutes les dates sont-elles dans le bon ordre, les distances sont-elles justes, la frise est-elle propre ? Au Sénégal comme ailleurs, une frise soignée affichée dans la classe, à Dakar ou à Ziguinchor, aide toute la classe à mémoriser les grandes périodes de l’histoire."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Longueur de l’axe",
+      "enonce": "Une frise couvre 1000 ans avec l’échelle de 2 cm pour 100 ans. Quelle est la longueur de l’axe ?",
+      "corrige_etapes": [
+        "On compte le nombre de siècles : $1000 \\div 100 = 10$ siècles.",
+        "On multiplie par 2 cm : $10 \\times 2 = 20$ cm.",
+        "L’axe mesure donc 20 cm, soit 200 mm."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Placer la Hégire",
+      "enonce": "Calculez la position de l’Hégire (622) sur la frise (1 mm pour 5 ans à partir de 600).",
+      "corrige_etapes": [
+        "On calcule les années depuis 600 : $622 - 600 = 22$.",
+        "On divise par 5 : $22 \\div 5 = 4{,}4$ mm.",
+        "L’Hégire se place à 4,4 mm du début de l’axe."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Placer Tondibi",
+      "enonce": "Calculez la position de la bataille de Tondibi (1591).",
+      "corrige_etapes": [
+        "On calcule : $1591 - 600 = 991$ ans.",
+        "On divise par 5 : $991 \\div 5 = 198{,}2$ mm.",
+        "Tondibi se place à environ 19,8 cm, presque à la fin de l’axe de 20 cm."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Distance entre deux repères",
+      "enonce": "Quelle distance sépare, sur la frise, Gutenberg (1450) et Colomb (1492) ?",
+      "corrige_etapes": [
+        "On calcule l’écart en années : $1492 - 1450 = 42$.",
+        "On divise par 5 : $42 \\div 5 = 8{,}4$ mm.",
+        "Les deux repères sont séparés de 8,4 mm : on écrit donc leurs noms à des hauteurs différentes."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Pourquoi un code couleur ?",
+      "enonce": "Expliquez l’intérêt d’un code couleur sur une frise.",
+      "corrige_etapes": [
+        "Il distingue les espaces géographiques : monde musulman, Afrique de l’Ouest, Europe et Amérique.",
+        "Il permet de voir quels événements ont lieu en même temps dans des régions différentes.",
+        "Il rend la frise plus lisible et aide à comparer les histoires de plusieurs sociétés."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Construire une frise",
+      "enonce": "Sujet : expliquez comment construire une frise de 600 à 1600 portant sept événements de votre choix.",
+      "corrige_etapes": [
+        "Introduction : une frise chronologique montre l’ordre et la durée des événements ; il faut la construire avec méthode.",
+        "Première étape : choisir l’échelle, par exemple 2 cm pour 100 ans, ce qui donne 1 mm pour 5 ans et un axe de 20 cm.",
+        "Deuxième étape : tracer l’axe orienté de gauche à droite, le graduer chaque siècle, puis calculer la position de chaque date en soustrayant 600 et en divisant par 5 (par exemple, Kirina en 1235 : 127 mm).",
+        "Troisième étape : placer les repères, les colorier selon l’espace (monde musulman, Afrique de l’Ouest, Europe et Amérique) et écrire les noms à des hauteurs différentes quand les dates sont proches.",
+        "Conclusion : donner un titre, indiquer l’échelle et ajouter une légende pour rendre la frise lisible."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "À quoi sert une frise chronologique ?",
+      "options": [
+        "À situer les événements dans le temps",
+        "À mesurer une distance sur une carte",
+        "À calculer une moyenne",
+        "À écrire un récit"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle montre ordre et durée."
+    },
+    {
+      "question": "Combien d’années dans un siècle ?",
+      "options": [
+        "100",
+        "10",
+        "1000",
+        "12"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un siècle égale cent ans."
+    },
+    {
+      "question": "Avec 2 cm pour 100 ans, combien d’années pour 1 mm ?",
+      "options": [
+        "5",
+        "10",
+        "2",
+        "20"
+      ],
+      "correctIndex": 0,
+      "explanation": "100 divisé par 20."
+    },
+    {
+      "question": "Dans quel sens se lit une frise ?",
+      "options": [
+        "De gauche à droite",
+        "De droite à gauche",
+        "De haut en bas uniquement",
+        "En cercle"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le temps avance vers la droite."
+    },
+    {
+      "question": "Comment trouve-t-on la position de 1235 ?",
+      "options": [
+        "(1235 − 600) ÷ 5 en mm",
+        "1235 × 5",
+        "1235 + 600",
+        "1235 ÷ 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "Années écoulées puis division par 5."
+    },
+    {
+      "question": "Quelle est la position de 1235 ?",
+      "options": [
+        "127 mm",
+        "63 mm",
+        "200 mm",
+        "12 mm"
+      ],
+      "correctIndex": 0,
+      "explanation": "635 divisé par 5."
+    },
+    {
+      "question": "Que faire quand deux dates sont très proches ?",
+      "options": [
+        "Écrire leurs noms à des hauteurs différentes",
+        "En supprimer une",
+        "Les écrire au même endroit",
+        "Changer l’échelle sans le dire"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pour éviter le chevauchement."
+    },
+    {
+      "question": "À quoi sert le code couleur ?",
+      "options": [
+        "À distinguer les espaces géographiques",
+        "À décorer sans raison",
+        "À cacher des dates",
+        "À changer l’échelle"
+      ],
+      "correctIndex": 0,
+      "explanation": "On compare mieux."
+    },
+    {
+      "question": "Que doit-on écrire sur la frise ?",
+      "options": [
+        "Un titre, l’échelle et une légende",
+        "Seulement des dessins",
+        "Aucun texte",
+        "Le nom du professeur"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pour la rendre lisible."
+    },
+    {
+      "question": "Combien mesure l’axe de 600 à 1600 à 2 cm par siècle ?",
+      "options": [
+        "20 cm",
+        "10 cm",
+        "5 cm",
+        "100 cm"
+      ],
+      "correctIndex": 0,
+      "explanation": "10 siècles fois 2 cm."
+    },
+    {
+      "question": "Quel siècle va de 1401 à 1500 ?",
+      "options": [
+        "Le XVe siècle",
+        "Le XIVe siècle",
+        "Le XVIe siècle",
+        "Le XIIIe siècle"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le XVe siècle."
+    }
+  ],
+  "fiche_memo": [
+    "Une frise montre l’ordre et la durée des événements.",
+    "Échelle choisie : 2 cm pour 100 ans, soit 1 mm pour 5 ans ; axe de 600 à 1600 : 20 cm.",
+    "Position d’une date : (date − 600) ÷ 5 en millimètres.",
+    "Exemples : Kirina 1235 = 127 mm ; Colomb 1492 = 178,4 mm ; Tondibi 1591 = 198,2 mm.",
+    "Code couleur par espace : monde musulman, Afrique de l’Ouest, Europe et Amérique.",
+    "Toujours un titre, l’échelle et une légende."
+  ],
+  "lexique": [
+    {
+      "terme": "Frise chronologique",
+      "definition": "Axe du temps sur lequel on place des événements."
+    },
+    {
+      "terme": "Échelle",
+      "definition": "Rapport entre une longueur dessinée et une durée réelle."
+    },
+    {
+      "terme": "Graduer",
+      "definition": "Marquer des repères réguliers sur un axe."
+    },
+    {
+      "terme": "Siècle",
+      "definition": "Période de cent ans."
+    },
+    {
+      "terme": "Proportionnalité",
+      "definition": "Relation où deux grandeurs varient dans le même rapport."
+    },
+    {
+      "terme": "Légende",
+      "definition": "Explication des couleurs et des signes d’un schéma."
+    },
+    {
+      "terme": "Contemporain",
+      "definition": "Qui a lieu à la même époque."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’une frise chronologique ?",
+      "back": "Un axe du temps où l’on place des événements."
+    },
+    {
+      "tag": "Échelle",
+      "front": "Que vaut 1 mm avec 2 cm pour 100 ans ?",
+      "back": "5 ans."
+    },
+    {
+      "tag": "Calcul",
+      "front": "Comment calcule-t-on la position d’une date ?",
+      "back": "(date − 600) ÷ 5, en mm."
+    },
+    {
+      "tag": "Longueur",
+      "front": "Combien mesure l’axe de 600 à 1600 ?",
+      "back": "20 cm."
+    },
+    {
+      "tag": "Lecture",
+      "front": "Dans quel sens lit-on une frise ?",
+      "back": "De gauche à droite."
+    },
+    {
+      "tag": "Présentation",
+      "front": "Que doit comporter une frise ?",
+      "back": "Un titre, l’échelle et une légende."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 4 : L’Europe, l’Amérique et les grandes découvertes",
+  "resume_court": "Apprendre à construire une frise chronologique : choisir une échelle, tracer et graduer l’axe du temps, calculer par proportionnalité la position des dates, puis soigner couleurs, titre et légende, à partir des grands événements de 600 à 1600.",
+  "schemas": [
+    {
+      "id": "5e-hist-22-frise",
+      "titre": "Schéma : une frise de 600 à 1600",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Frise chronologique de 600 à 1600 avec l’échelle 2 centimètres pour 100 ans : 622 Hégire, 1235 bataille de Kirina, 1324 pèlerinage de Kankou Moussa, 1450 imprimerie de Gutenberg, 1492 Colomb en Amérique, 1549 bataille de Danki, 1591 bataille de Tondibi\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Frise chronologique de 600 à 1600</text>\n  <line x1=\"30\" y1=\"130\" x2=\"690\" y2=\"130\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <line x1=\"30\" y1=\"124\" x2=\"30\" y2=\"136\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"30\" y=\"152\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">600</text><line x1=\"96\" y1=\"124\" x2=\"96\" y2=\"136\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"96\" y=\"152\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">700</text><line x1=\"162\" y1=\"124\" x2=\"162\" y2=\"136\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"162\" y=\"152\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">800</text><line x1=\"228\" y1=\"124\" x2=\"228\" y2=\"136\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"228\" y=\"152\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">900</text><line x1=\"294\" y1=\"124\" x2=\"294\" y2=\"136\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"294\" y=\"152\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">1000</text><line x1=\"360\" y1=\"124\" x2=\"360\" y2=\"136\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"152\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">1100</text><line x1=\"426\" y1=\"124\" x2=\"426\" y2=\"136\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"426\" y=\"152\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">1200</text><line x1=\"492\" y1=\"124\" x2=\"492\" y2=\"136\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"492\" y=\"152\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">1300</text><line x1=\"558\" y1=\"124\" x2=\"558\" y2=\"136\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"558\" y=\"152\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">1400</text><line x1=\"624\" y1=\"124\" x2=\"624\" y2=\"136\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"624\" y=\"152\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">1500</text><line x1=\"690\" y1=\"124\" x2=\"690\" y2=\"136\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"690\" y=\"152\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">1600</text>\n  <circle cx=\"45\" cy=\"130\" r=\"7\" fill=\"#10B981\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"45\" y1=\"123\" x2=\"45\" y2=\"92\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"45\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">622</text><text x=\"45\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Hégire</text><circle cx=\"449\" cy=\"130\" r=\"7\" fill=\"#E85D3F\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"449\" y1=\"123\" x2=\"449\" y2=\"92\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"449\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1235</text><text x=\"449\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Kirina</text><circle cx=\"508\" cy=\"130\" r=\"7\" fill=\"#E85D3F\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"508\" y1=\"158\" x2=\"508\" y2=\"164\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"508\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1324</text><text x=\"508\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Kankou Moussa</text><circle cx=\"591\" cy=\"130\" r=\"7\" fill=\"#3B82F6\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"591\" y1=\"123\" x2=\"591\" y2=\"92\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"591\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1450</text><text x=\"591\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Gutenberg</text><circle cx=\"619\" cy=\"130\" r=\"7\" fill=\"#3B82F6\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"619\" y1=\"158\" x2=\"619\" y2=\"164\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"619\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1492</text><text x=\"619\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Colomb</text><circle cx=\"656\" cy=\"130\" r=\"7\" fill=\"#E85D3F\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"656\" y1=\"123\" x2=\"656\" y2=\"92\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"656\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1549</text><text x=\"656\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Danki</text><circle cx=\"684\" cy=\"130\" r=\"7\" fill=\"#E85D3F\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"684\" y1=\"158\" x2=\"684\" y2=\"164\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"684\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1591</text><text x=\"684\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Tondibi</text>\n  <rect x=\"20\" y=\"210\" width=\"210\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"125\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Monde musulman</text><text x=\"125\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Hégire, 622</text>\n  <rect x=\"255\" y=\"210\" width=\"210\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Afrique de l’Ouest</text><text x=\"360\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Kirina, Kankou Moussa,</text><text x=\"360\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Danki, Tondibi</text>\n  <rect x=\"490\" y=\"210\" width=\"210\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"595\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Europe et Amérique</text><text x=\"595\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Gutenberg, Colomb</text>\n  <text x=\"360\" y=\"302\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Échelle : 2 cm pour 100 ans, donc 1 mm pour 5 ans</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "L’axe du temps est gradué de siècle en siècle, de 600 à 1600."
+        },
+        {
+          "num": 2,
+          "label": "Chaque événement est placé par calcul, avec une couleur selon son espace."
+        },
+        {
+          "num": 3,
+          "label": "L’échelle est de 2 cm pour 100 ans, soit 1 mm pour 5 ans."
+        }
+      ]
+    }
+  ]
+}

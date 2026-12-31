@@ -1,0 +1,476 @@
+{
+  "id": "5eme-hist-16-empire-gaabu",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 16,
+  "titre_chapitre": "L’empire du Gaabu",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Expliquer les origines du Gaabu à partir de l’empire du Mali.",
+    "Citer des provinces du Gaabu et sa capitale Kansala.",
+    "Décrire l’économie : riziculture, cire, miel, commerce avec la côte.",
+    "Reconnaître le rôle de la kora et de la tradition mandingue."
+  ],
+  "prerequis": [
+    "L’empire du Mali et Soundjata Keïta.",
+    "La Sénégambie : cadre et peuplement.",
+    "Situer la Casamance et le Rio Geba."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "De quel empire le Gaabu est-il issu ?",
+      "options": [
+        "Du Mali",
+        "Du Ghana",
+        "Du Songhaï",
+        "De Rome"
+      ],
+      "correctIndex": 0,
+      "explanation": "Une province occidentale du Mali."
+    },
+    {
+      "question": "Quelle est la capitale du Gaabu ?",
+      "options": [
+        "Kansala",
+        "Gao",
+        "Niani",
+        "Koumbi Saleh"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ville fortifiée du Gaabu."
+    },
+    {
+      "question": "Quel instrument de musique est associé aux traditions mandingues ?",
+      "options": [
+        "La kora",
+        "Le violon",
+        "Le piano",
+        "La guitare électrique"
+      ],
+      "correctIndex": 0,
+      "explanation": "Luth-harpe à nombreuses cordes."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Des origines liées à l’empire du Mali",
+      "introduction": [
+        "Au sud de la Sénégambie, l’**empire du Gaabu** (ou Kaabu) est le résultat de l’expansion de l’empire du Mali vers l’ouest. Il naît comme province, puis devient un État indépendant."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Tiramakhan Traoré, général de Soundjata",
+          "contenu": [
+            "Au **XIIIe siècle**, **Soundjata Keïta**, fondateur de l’empire du Mali, envoie vers l’ouest un général de confiance, **Tiramakhan Traoré**. Celui-ci conquiert des terres le long de la Gambie et de la Casamance et y fonde une puissante province occidentale du Mali. Les chefs locaux reconnaissent son autorité, et des familles mandingues s’installent dans la région.",
+            "La tradition orale mandingue raconte ces conquêtes à travers des chants de griots. Comme pour le Jolof, elle mêle faits historiques et éléments légendaires, et les historiens la comparent avec d’autres sources. Elle montre que le Gaabu se voit comme un prolongement du Mandé, le pays d’origine de Soundjata."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "De la province à l’empire indépendant",
+          "contenu": [
+            "Aux **XVe et XVIe siècles**, l’empire du Mali s’affaiblit et perd le contrôle de ses provinces éloignées. Le Gaabu, loin du centre, devient alors un **empire indépendant**. Il couvre le sud de la Gambie, la **Casamance**, une partie du Sénégal oriental et la **Guinée-Bissau** actuelle.",
+            "Ce passage de la dépendance à l’indépendance est semblable à celui des provinces du Jolof : quand le pouvoir central faiblit, les régions périphériques prennent leur autonomie. Mais le Gaabu garde longtemps sa culture mandingue, sa langue et ses coutumes, héritées du Mali."
+          ],
+          "tableau": {
+            "titre": "Repères sur le Gaabu",
+            "headers": [
+              "Repère",
+              "Information"
+            ],
+            "rows": [
+              [
+                "Origine",
+                "Province occidentale de l’empire du Mali"
+              ],
+              [
+                "Fondateur de la province",
+                "Tiramakhan Traoré, général de Soundjata Keïta"
+              ],
+              [
+                "Capitale",
+                "Kansala, ville fortifiée"
+              ],
+              [
+                "Espace",
+                "Sud de la Gambie, Casamance, Guinée-Bissau"
+              ],
+              [
+                "Indépendance",
+                "Après le déclin du Mali, aux XVe et XVIe siècles"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "5e-hist-16-gaabu"
+      ]
+    },
+    {
+      "titre": "Organisation politique : Kansala et les provinces",
+      "introduction": [
+        "Le Gaabu est une confédération. Son pouvoir repose sur des provinces dirigées par des chefs locaux et sur une capitale qui sert de centre militaire."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Une confédération de provinces",
+          "contenu": [
+            "L’empire regroupe des provinces comme **Niani**, **Wouli**, **Kantora**, **Pakao** et **Mana**. Chacune est dirigée par un chef local qui lève des guerriers et administre la justice. Au-dessus d’eux, un **souverain suprême** réside dans la capitale, **Kansala**, une ville fortifiée entourée de remparts. Quand une décision concerne tout l’empire, les chefs de province se réunissent autour du souverain pour en discuter.",
+            "Comme dans le Jolof, la force du centre dépend de la loyauté des provinces. Le souverain s’appuie sur des alliances de familles et sur la fidélité de ses guerriers. Cette organisation permet de gouverner un vaste territoire sans administration très lourde, mais elle exige de savoir négocier avec les chefs locaux."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Les guerriers et le contrôle des routes",
+          "contenu": [
+            "Des dynasties de guerriers, comme celle des **Nianthio**, assurent la défense de l’empire et contrôlent les routes commerciales entre l’intérieur et la côte atlantique. Ils prélèvent des taxes sur les caravanes, protègent les marchés et interviennent contre les voisins quand les routes sont menacées.",
+            "La force militaire du Gaabu repose aussi sur la cavalerie et sur les armes de fer fabriquées par les forgerons. Les guerriers constituent un groupe prestigieux, mais l’empire dépend aussi des paysans qui cultivent la terre, des pêcheurs et des artisans, sans lesquels aucune armée ne pourrait être nourrie ni équipée.",
+            "Les provinces sont aussi des lieux d’échange entre voisins : les mêmes familles se retrouvent des deux côtés des rivières, parlent plusieurs langues et se marient entre groupes. Au Gaabu comme ailleurs en Sénégambie, la frontière entre peuples est donc souple, et l’histoire politique ne se sépare jamais de l’histoire des familles."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas le Gaabu avec le Mali. Le Gaabu est né d’une province du Mali, mais il est devenu un empire indépendant. Ne confondez pas non plus Kansala (capitale du Gaabu) et Niani (capitale du Mali, mais aussi nom d’une province du Gaabu). Pour situer le Gaabu, pensez au sud : Casamance, Gambie méridionale, Guinée-Bissau."
+        }
+      ]
+    },
+    {
+      "titre": "Économie et rayonnement culturel",
+      "introduction": [
+        "Le Gaabu tire sa richesse d’un pays arrosé, proche de la mer, et il est connu pour la vitalité de ses traditions artistiques."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Riz, cire, miel et commerce",
+          "contenu": [
+            "Le sud de la Sénégambie reçoit plus de pluie que le nord. On y cultive le **riz** dans les bas-fonds et les mangroves, une riziculture ancienne que l’on retrouve encore en Casamance. On y récolte aussi de la **cire** et du **miel**, produits recherchés, et l’on pratique la pêche et l’élevage. Le commerce relie l’intérieur à la côte atlantique, où arrivent plus tard les marchands européens.",
+            "Ces ressources s’échangent contre du sel, des étoffes, du fer et d’autres produits venus de plus loin. Les marchés du Gaabu, où se rencontrent paysans, pêcheurs et marchands, permettent à chaque groupe de vendre son surplus et de se procurer ce qu’il ne produit pas."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "La kora et les traditions mandingues",
+          "contenu": [
+            "Le Gaabu est aussi un berceau de grandes traditions musicales et poétiques **mandingues**. C’est là que se développe l’art de la **kora**, un instrument à cordes de 21 cordes, fait d’une grande calebasse recouverte de peau. Les griots l’utilisent pour accompagner leurs récits, qui chantent les exploits des rois, les généalogies des familles et les leçons de sagesse.",
+            "Grâce aux griots, la mémoire du Gaabu et du Mali s’est transmise de génération en génération. Aujourd’hui encore, des joueurs de kora de Casamance, de Gambie et de Guinée-Bissau continuent cette tradition et font connaître cette musique dans le monde entier."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer le nombre de cordes",
+              "enonce": "Une kora a 21 cordes. Si l’on en répartit onze d’un côté, combien en reste-t-il de l’autre ?",
+              "etapes": [
+                "On soustrait : $21 - 11 = 10$.",
+                "Il reste donc dix cordes de l’autre côté."
+              ],
+              "conclusion": "Les cordes se répartissent de part et d’autre du chevalet, ce qui donne à la kora sa sonorité particulière."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Retrouver l’origine du Gaabu",
+      "enonce": "Expliquez en trois phrases comment naît l’empire du Gaabu.",
+      "corrige_etapes": [
+        "Au XIIIe siècle, Soundjata Keïta envoie vers l’ouest son général Tiramakhan Traoré.",
+        "Celui-ci fonde une province occidentale du Mali, dans la région de la Gambie et de la Casamance.",
+        "Après le déclin du Mali aux XVe et XVIe siècles, cette province devient un empire indépendant, le Gaabu."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Situer le Gaabu",
+      "enonce": "Citez trois régions actuelles couvertes par l’empire du Gaabu.",
+      "corrige_etapes": [
+        "Le Gaabu couvre le sud de la Gambie.",
+        "Il comprend la Casamance, au sud du Sénégal.",
+        "Il s’étend aussi sur la Guinée-Bissau actuelle et une partie du Sénégal oriental."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calculer une durée",
+      "enonce": "Soundjata Keïta règne au XIIIe siècle, vers 1235-1255. Combien de siècles séparent cette période de l’an 2026 ?",
+      "corrige_etapes": [
+        "Le XIIIe siècle commence en 1201 et l’on est au XXIe siècle.",
+        "On calcule : $21 - 13 = 8$ siècles environ.",
+        "Cela montre l’ancienneté des traditions mandingues, qui se transmettent depuis environ huit siècles."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Une confédération guerrière",
+      "enonce": "Montrez comment l’organisation du Gaabu permet de gouverner un vaste territoire.",
+      "corrige_etapes": [
+        "Des chefs locaux dirigent les provinces comme Niani, Wouli, Kantora, Pakao et Mana.",
+        "Un souverain suprême, installé à Kansala, réunit les chefs pour les grandes décisions.",
+        "Des dynasties de guerriers comme les Nianthio défendent l’empire et contrôlent les routes commerciales."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Les richesses du Gaabu",
+      "enonce": "Citez les ressources du Gaabu et expliquez pourquoi le commerce est important.",
+      "corrige_etapes": [
+        "Le Gaabu produit du riz, de la cire et du miel, et pratique la pêche et l’élevage.",
+        "Le commerce relie l’intérieur à la côte atlantique, où l’on échange ces produits contre du sel, du fer et des étoffes.",
+        "Il apporte des taxes au souverain et permet à chaque groupe de vendre son surplus."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Le Gaabu, héritier du Mali",
+      "enonce": "Sujet : montrez que le Gaabu est un héritier du Mali tout en devenant un empire indépendant.",
+      "corrige_etapes": [
+        "Introduction : au sud de la Sénégambie, le Gaabu est né de l’expansion de l’empire du Mali.",
+        "Première partie : au XIIIe siècle, Tiramakhan Traoré, général de Soundjata Keïta, fonde une province occidentale qui s’appuie sur des familles mandingues.",
+        "Deuxième partie : après le déclin du Mali, aux XVe et XVIe siècles, le Gaabu devient indépendant, avec une confédération de provinces et une capitale fortifiée, Kansala.",
+        "Troisième partie : il vit de riz, de cire, de miel et de commerce, et conserve les traditions mandingues, comme la kora et l’art des griots.",
+        "Conclusion : le Gaabu est à la fois fidèle à l’héritage du Mali et autonome, ce qui illustre la diversité des États ouest-africains."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Qui envoie Tiramakhan Traoré vers l’ouest ?",
+      "options": [
+        "Soundjata Keïta",
+        "Ndiadiane Ndiaye",
+        "War Diaby",
+        "Askia Mohamed"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fondateur de l’empire du Mali."
+    },
+    {
+      "question": "Quelle est la capitale du Gaabu ?",
+      "options": [
+        "Kansala",
+        "Tombouctou",
+        "Gao",
+        "Djenné"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ville fortifiée."
+    },
+    {
+      "question": "À quel siècle naît la province occidentale du Mali ?",
+      "options": [
+        "XIIIe siècle",
+        "XIXe siècle",
+        "IVe siècle",
+        "XXe siècle"
+      ],
+      "correctIndex": 0,
+      "explanation": "Époque de Soundjata."
+    },
+    {
+      "question": "Quand le Gaabu devient-il indépendant ?",
+      "options": [
+        "Après le déclin du Mali, XVe-XVIe siècles",
+        "En 1960",
+        "Avant le Ghana",
+        "En 1900"
+      ],
+      "correctIndex": 0,
+      "explanation": "Quand le Mali s’affaiblit."
+    },
+    {
+      "question": "Quelle province appartient au Gaabu ?",
+      "options": [
+        "Pakao",
+        "Walo",
+        "Cayor",
+        "Sine"
+      ],
+      "correctIndex": 0,
+      "explanation": "Aussi Niani, Wouli, Kantora, Mana."
+    },
+    {
+      "question": "Quelle dynastie de guerriers défend le Gaabu ?",
+      "options": [
+        "Les Nianthio",
+        "Les Deniankobé",
+        "Les Almoravides",
+        "Les Mossis"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle contrôle les routes commerciales."
+    },
+    {
+      "question": "Quelle céréale cultive-t-on dans les bas-fonds du Sud ?",
+      "options": [
+        "Le riz",
+        "Le blé",
+        "L’avoine",
+        "Le seigle"
+      ],
+      "correctIndex": 0,
+      "explanation": "Riziculture de Casamance."
+    },
+    {
+      "question": "Quels produits naturels sont recherchés au Gaabu ?",
+      "options": [
+        "La cire et le miel",
+        "Le pétrole et le gaz",
+        "Le charbon",
+        "Le lin"
+      ],
+      "correctIndex": 0,
+      "explanation": "Avec le riz."
+    },
+    {
+      "question": "Combien de cordes a la kora ?",
+      "options": [
+        "21",
+        "6",
+        "4",
+        "88"
+      ],
+      "correctIndex": 0,
+      "explanation": "Instrument des griots mandingues."
+    },
+    {
+      "question": "Qui joue de la kora pour raconter l’histoire ?",
+      "options": [
+        "Les griots",
+        "Les marins",
+        "Les soldats portugais",
+        "Les douaniers"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gardiens de la mémoire."
+    },
+    {
+      "question": "Dans quelle région se trouve le Gaabu ?",
+      "options": [
+        "Casamance, Gambie méridionale, Guinée-Bissau",
+        "Sahara central",
+        "Vallée du Nil",
+        "Côte d’Afrique de l’Est"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le sud de la Sénégambie."
+    }
+  ],
+  "fiche_memo": [
+    "Le Gaabu naît d’une province occidentale du Mali, fondée au XIIIe siècle par Tiramakhan Traoré.",
+    "Il devient indépendant après le déclin du Mali, aux XVe et XVIe siècles.",
+    "Il couvre le sud de la Gambie, la Casamance et la Guinée-Bissau.",
+    "Confédération de provinces (Niani, Wouli, Kantora, Pakao, Mana) autour de Kansala.",
+    "Économie : riz, cire, miel, pêche, commerce avec la côte.",
+    "Culture mandingue : griots et kora à 21 cordes."
+  ],
+  "lexique": [
+    {
+      "terme": "Gaabu",
+      "definition": "Empire du sud de la Sénégambie, né d’une province du Mali."
+    },
+    {
+      "terme": "Kansala",
+      "definition": "Capitale fortifiée du Gaabu."
+    },
+    {
+      "terme": "Province",
+      "definition": "Division d’un empire dirigée par un chef local."
+    },
+    {
+      "terme": "Nianthio",
+      "definition": "Dynasties de guerriers du Gaabu."
+    },
+    {
+      "terme": "Kora",
+      "definition": "Instrument à cordes des griots mandingues, à calebasse."
+    },
+    {
+      "terme": "Mandingue",
+      "definition": "Qui se rapporte au Mandé, pays d’origine du Mali."
+    },
+    {
+      "terme": "Griot",
+      "definition": "Gardien de la mémoire orale et musicien."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Origine",
+      "front": "De quel empire naît le Gaabu ?",
+      "back": "De l’empire du Mali."
+    },
+    {
+      "tag": "Fondateur",
+      "front": "Qui fonde la province occidentale ?",
+      "back": "Tiramakhan Traoré."
+    },
+    {
+      "tag": "Capitale",
+      "front": "Quelle est la capitale du Gaabu ?",
+      "back": "Kansala."
+    },
+    {
+      "tag": "Espace",
+      "front": "Où se trouve le Gaabu ?",
+      "back": "Au sud : Casamance, Gambie méridionale, Guinée-Bissau."
+    },
+    {
+      "tag": "Économie",
+      "front": "Que produit le Gaabu ?",
+      "back": "Du riz, de la cire et du miel."
+    },
+    {
+      "tag": "Culture",
+      "front": "Quel instrument est lié aux griots mandingues ?",
+      "back": "La kora."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : La Sénégambie du XIe au XVIe siècle",
+  "resume_court": "Étudier l’empire du Gaabu, né d’une province occidentale du Mali, son organisation autour de la capitale fortifiée Kansala, son économie fondée sur le riz, la cire et le miel, et son rayonnement culturel mandingue.",
+  "schemas": [
+    {
+      "id": "5e-hist-16-gaabu",
+      "titre": "Schéma : du Mali au Gaabu",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de l’empire du Gaabu : province occidentale du Mali fondée par Tiramakhan Traoré, devenue indépendante après le déclin du Mali, avec la capitale fortifiée Kansala et les provinces Niani, Wouli, Kantora, Pakao et Mana\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Du Mali au Gaabu</text>\n  <rect x=\"20\" y=\"50\" width=\"190\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"115\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">EMPIRE DU MALI</text><text x=\"115\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Soundjata Keïta, XIIIe siècle</text>\n  <line x1=\"210\" y1=\"85\" x2=\"286\" y2=\"85\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"286,77 300,85 286,93\" fill=\"#0F172A\"/>\n  <rect x=\"300\" y=\"50\" width=\"190\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"395\" y=\"74\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Tiramakhan Traoré</text><text x=\"395\" y=\"94\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">général envoyé vers l’Ouest</text>\n  <line x1=\"490\" y1=\"85\" x2=\"526\" y2=\"85\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"526,77 540,85 526,93\" fill=\"#0F172A\"/>\n  <rect x=\"540\" y=\"50\" width=\"165\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"622\" y=\"74\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">GAABU</text><text x=\"622\" y=\"94\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">indépendant ensuite</text>\n  <rect x=\"20\" y=\"150\" width=\"680\" height=\"100\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"175\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Confédération de provinces autour de KANSALA, capitale fortifiée</text>\n  <text x=\"360\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Niani - Wouli - Kantora - Pakao - Mana</text><text x=\"360\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Riz, cire, miel, commerce avec la côte atlantique</text><text x=\"360\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Kora et traditions musicales mandingues</text>\n  <text x=\"360\" y=\"285\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Un empire du Sud sénégambien né de l’expansion du Mali</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Soundjata Keïta, fondateur du Mali, envoie vers l’ouest Tiramakhan Traoré."
+        },
+        {
+          "num": 2,
+          "label": "Une province occidentale est fondée, qui devient indépendante après le déclin du Mali."
+        },
+        {
+          "num": 3,
+          "label": "Le Gaabu est une confédération de provinces autour de la capitale fortifiée Kansala."
+        }
+      ]
+    }
+  ]
+}

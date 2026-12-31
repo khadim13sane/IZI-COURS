@@ -1,0 +1,472 @@
+{
+  "id": "5eme-hist-19-humanisme-renaissance",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 19,
+  "titre_chapitre": "Humanisme et Renaissance en Europe",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Définir l’humanisme et citer des humanistes.",
+    "Expliquer l’invention et les effets de l’imprimerie vers 1450.",
+    "Décrire la Renaissance artistique en Italie et citer trois artistes.",
+    "Comparer la diffusion du livre en Europe et dans le monde musulman ou ouest-africain."
+  ],
+  "prerequis": [
+    "Le système féodal et la société du Moyen Âge.",
+    "Savoir situer l’Italie sur une carte.",
+    "Lire une frise chronologique."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Qui invente l’imprimerie à caractères mobiles ?",
+      "options": [
+        "Johannes Gutenberg",
+        "Léonard de Vinci",
+        "Christophe Colomb",
+        "Érasme"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vers 1450 en Allemagne."
+    },
+    {
+      "question": "Quel artiste a peint La Joconde ?",
+      "options": [
+        "Léonard de Vinci",
+        "Michel-Ange",
+        "Raphaël",
+        "Rabelais"
+      ],
+      "correctIndex": 0,
+      "explanation": "Peintre et inventeur italien."
+    },
+    {
+      "question": "Que signifie le mot Renaissance ?",
+      "options": [
+        "Une nouvelle naissance des arts et des savoirs",
+        "Une guerre",
+        "Une épidémie",
+        "Une famine"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle redécouvre l’Antiquité."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "L’humanisme : une nouvelle confiance dans l’être humain",
+      "introduction": [
+        "Aux **XVe et XVIe siècles**, l’Europe connaît un grand renouvellement des idées, des arts et des sciences. Ce mouvement se nomme la **Renaissance**. Il s’appuie d’abord sur l’**humanisme**."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Qui sont les humanistes ?",
+          "contenu": [
+            "Les **humanistes** sont des savants et des écrivains comme **Érasme**, **Rabelais** ou **Thomas More**. Ils placent l’**être humain**, sa **raison** et son **éducation** au centre de leur réflexion. Ils pensent que l’homme peut progresser grâce au savoir et qu’il doit apprendre à réfléchir par lui-même, sans accepter tout ce qu’on lui dit.",
+            "Ils redécouvrent les textes de l’**Antiquité** grecque et romaine, qu’ils lisent dans leur langue d’origine : philosophie, médecine, droit, littérature. Ils encouragent l’esprit critique et l’observation scientifique. Pour eux, l’éducation doit former des personnes cultivées, curieuses et capables de juger, ce qui prépare le terrain aux progrès de la science.",
+            "Ce mouvement ne touche d’abord qu’une élite : princes, marchands, lettrés et étudiants des universités. Mais, grâce aux livres, ses idées gagnent peu à peu les villes, les écoles et les familles, et préparent des changements durables dans la religion, la politique et la manière d’enseigner, qui marqueront les siècles suivants."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Une nouvelle manière de savoir",
+          "contenu": [
+            "Avant, on acceptait surtout l’autorité de l’Église et des auteurs anciens. Les humanistes, eux, vérifient, comparent, observent. Des savants étudient l’anatomie en disséquant des corps, d’autres examinent le ciel : en 1543, l’astronome **Copernic** publie l’idée que la Terre tourne autour du Soleil, ce qui bouscule les croyances de l’époque.",
+            "Cette attitude critique est un tournant dans l’histoire des idées. Elle n’est pas propre à l’Europe : dans le monde musulman et en Afrique de l’Ouest, des savants comme ceux de Tombouctou étudient aussi, copient des manuscrits et débattent. Mais en Europe, elle va s’accélérer grâce à l’imprimerie."
+          ],
+          "tableau": {
+            "titre": "Trois humanistes",
+            "headers": [
+              "Nom",
+              "Pays",
+              "Apport"
+            ],
+            "rows": [
+              [
+                "Érasme",
+                "Pays-Bas",
+                "Défend l’éducation et l’esprit critique"
+              ],
+              [
+                "Rabelais",
+                "France",
+                "Écrit des romans comiques et défend l’éducation"
+              ],
+              [
+                "Thomas More",
+                "Angleterre",
+                "Imagine dans Utopie une société idéale"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "5e-hist-19-renaissance"
+      ]
+    },
+    {
+      "titre": "L’imprimerie de Gutenberg (vers 1450)",
+      "introduction": [
+        "Une invention technique change la diffusion du savoir : l’imprimerie. Elle apparaît en Allemagne au milieu du XVe siècle."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Une invention qui change tout",
+          "contenu": [
+            "Vers **1450**, en Allemagne, **Johannes Gutenberg** met au point l’**imprimerie à caractères mobiles en métal**. On compose un texte en assemblant des lettres métalliques, qu’on encre et qu’on presse sur du papier. Avant, les livres étaient **recopiés à la main** sur parchemin par des moines ou des copistes : un seul livre pouvait demander des mois de travail et coûtait très cher.",
+            "Avec l’imprimerie, on peut fabriquer des **centaines d’exemplaires** du même texte, rapidement et à moindre coût. Le premier grand livre imprimé est une Bible, et très vite des ateliers s’ouvrent dans de nombreuses villes d’Europe : Venise, Paris, Lyon, Anvers."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Les conséquences de l’imprimerie",
+          "contenu": [
+            "Les livres, devenus moins chers, circulent davantage. Les idées se diffusent beaucoup plus vite : les découvertes des savants, les textes des humanistes et les débats religieux atteignent un public plus large. Les gens apprennent à lire plus nombreux, et les langues nationales, comme le français ou l’allemand, se renforcent car on imprime aussi dans la langue du peuple.",
+            "On mesure encore aujourd’hui l’importance de cette invention. À Dakar, un élève peut acheter un manuel pour quelques milliers de francs CFA, alors qu’au XVe siècle un seul livre recopié à la main valait une fortune. Le livre imprimé reste un outil majeur de l’éducation, même à l’époque des écrans."
+          ],
+          "attention": "Méthode et pièges fréquents : ne dites pas que Gutenberg a inventé l’écriture ou le livre, mais l’imprimerie à caractères mobiles en métal. Ne confondez pas non plus humanisme (mouvement d’idées) et Renaissance (période et mouvement d’idées, d’arts et de sciences). Retenez la date approximative : vers 1450. Enfin, l’imprimerie est une invention européenne de cette époque, alors que d’autres sociétés avaient déjà des techniques d’impression sur bois."
+        }
+      ]
+    },
+    {
+      "titre": "La Renaissance artistique",
+      "introduction": [
+        "Les arts connaissent un grand renouveau, d’abord en Italie, où des cités riches soutiennent les artistes."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Les cités italiennes et le mécénat",
+          "contenu": [
+            "La Renaissance artistique naît dans les riches cités d’**Italie** : **Florence**, **Rome** et **Venise**. Des banquiers, des marchands et des princes, comme les Médicis à Florence, financent des artistes : c’est le **mécénat**. Ils commandent des tableaux, des statues et des palais pour montrer leur richesse et leur goût, et pour donner de l’éclat à leur cité.",
+            "Les artistes ne sont plus considérés comme de simples artisans. Ils se voient comme des penseurs, qui étudient les mathématiques, l’anatomie et la nature pour mieux représenter le monde. Ils signent leurs œuvres, et certains deviennent célèbres de leur vivant."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Nouvelles techniques et grands artistes",
+          "contenu": [
+            "Les peintres inventent la **perspective**, qui donne l’impression de profondeur sur une surface plate. Ils étudient le **corps humain** pour le représenter avec réalisme. Les architectes s’inspirent des temples antiques, avec leurs colonnes et leurs coupoles. Trois noms dominent : **Léonard de Vinci**, auteur de *La Joconde*, aussi inventeur et ingénieur ; **Michel-Ange**, sculpteur du *David* et peintre de la chapelle Sixtine ; **Raphaël**, peintre de Vierges et de grandes scènes équilibrées.",
+            "Ces œuvres sont conservées dans des musées, comme le Louvre à Paris. Beaucoup de manuels sénégalais en reproduisent des images, ce qui montre que cet héritage est devenu un patrimoine mondial, étudié bien au-delà de l’Europe."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer l’écart entre deux dates",
+              "enonce": "Gutenberg met au point l’imprimerie vers 1450 et Copernic publie sa théorie en 1543. Combien d’années les séparent ?",
+              "etapes": [
+                "On soustrait : $1543 - 1450 = 93$.",
+                "Il s’écoule donc environ quatre-vingt-treize ans."
+              ],
+              "conclusion": "En moins d’un siècle, l’imprimerie permet la diffusion d’idées scientifiques nouvelles."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Définir l’humanisme",
+      "enonce": "Définissez l’humanisme et citez deux humanistes.",
+      "corrige_etapes": [
+        "L’humanisme est un mouvement qui place l’être humain, sa raison et son éducation au centre de la réflexion.",
+        "Il redécouvre les textes de l’Antiquité et encourage l’esprit critique.",
+        "Deux humanistes célèbres sont Érasme et Rabelais ; on peut aussi citer Thomas More."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Citer des artistes",
+      "enonce": "Citez trois artistes de la Renaissance italienne et une de leurs œuvres.",
+      "corrige_etapes": [
+        "Léonard de Vinci a peint La Joconde.",
+        "Michel-Ange a sculpté le David et peint la chapelle Sixtine.",
+        "Raphaël est un peintre de Vierges et de grandes scènes équilibrées."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calculer une durée",
+      "enonce": "Gutenberg met au point l’imprimerie vers 1450. Combien d’années se sont écoulées jusqu’en 2026 ?",
+      "corrige_etapes": [
+        "On calcule : $2026 - 1450 = 576$ ans.",
+        "Cette invention a donc plus de cinq siècles et demi.",
+        "On voit qu’elle reste, au XXIe siècle, à la base de l’édition des livres."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Les effets de l’imprimerie",
+      "enonce": "Expliquez comment l’imprimerie change la diffusion des idées.",
+      "corrige_etapes": [
+        "On peut produire des centaines d’exemplaires d’un livre rapidement et à moindre coût, alors qu’un manuscrit demandait des mois.",
+        "Les livres circulent davantage et les savoirs atteignent un public plus large.",
+        "Les langues nationales se renforcent et de plus en plus de gens apprennent à lire."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Le rôle du mécénat",
+      "enonce": "Expliquez le rôle du mécénat dans la Renaissance artistique.",
+      "corrige_etapes": [
+        "Des banquiers, des marchands et des princes comme les Médicis financent les artistes.",
+        "Les commandes de tableaux, de statues et de palais permettent aux artistes de vivre et de créer.",
+        "Ce soutien explique pourquoi la Renaissance naît dans les riches cités d’Italie, comme Florence, Rome et Venise."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "La Renaissance en Europe",
+      "enonce": "Sujet : montrez comment humanisme, imprimerie et art transforment l’Europe aux XVe et XVIe siècles.",
+      "corrige_etapes": [
+        "Introduction : aux XVe et XVIe siècles, l’Europe vit un grand renouvellement des idées, des techniques et des arts, appelé Renaissance.",
+        "Première partie : les humanistes comme Érasme et Rabelais placent l’être humain et la raison au centre et redécouvrent l’Antiquité.",
+        "Deuxième partie : vers 1450, Gutenberg invente l’imprimerie à caractères mobiles, qui permet de fabriquer vite et à bas prix de nombreux livres.",
+        "Troisième partie : en Italie, grâce au mécénat, des artistes comme Léonard de Vinci, Michel-Ange et Raphaël inventent la perspective et étudient le corps humain.",
+        "Conclusion : ces changements accélèrent la circulation des savoirs et préparent les progrès de la science."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Qui invente l’imprimerie vers 1450 ?",
+      "options": [
+        "Gutenberg",
+        "Colomb",
+        "Copernic",
+        "Raphaël"
+      ],
+      "correctIndex": 0,
+      "explanation": "En Allemagne."
+    },
+    {
+      "question": "Comment étaient copiés les livres avant l’imprimerie ?",
+      "options": [
+        "À la main",
+        "À la machine à vapeur",
+        "Par ordinateur",
+        "Par photocopie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Moines et copistes."
+    },
+    {
+      "question": "Que signifie humanisme ?",
+      "options": [
+        "Place de l’être humain et de la raison au centre",
+        "Culte des animaux",
+        "Interdiction des livres",
+        "Guerre sainte"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mouvement d’idées."
+    },
+    {
+      "question": "Quel humaniste est néerlandais ?",
+      "options": [
+        "Érasme",
+        "Rabelais",
+        "Léonard",
+        "Gutenberg"
+      ],
+      "correctIndex": 0,
+      "explanation": "Défend l’éducation et l’esprit critique."
+    },
+    {
+      "question": "Dans quel pays naît la Renaissance artistique ?",
+      "options": [
+        "L’Italie",
+        "Le Mali",
+        "Le Japon",
+        "Le Brésil"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dans ses cités riches."
+    },
+    {
+      "question": "Citez une ville de la Renaissance italienne.",
+      "options": [
+        "Florence",
+        "Tombouctou",
+        "Gao",
+        "Kansala"
+      ],
+      "correctIndex": 0,
+      "explanation": "Avec Rome et Venise."
+    },
+    {
+      "question": "Qu’est-ce que le mécénat ?",
+      "options": [
+        "Le soutien financier aux artistes",
+        "Une guerre",
+        "Un impôt",
+        "Un voyage"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les Médicis en sont un exemple."
+    },
+    {
+      "question": "Qui a peint La Joconde ?",
+      "options": [
+        "Léonard de Vinci",
+        "Michel-Ange",
+        "Raphaël",
+        "Érasme"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il est aussi inventeur."
+    },
+    {
+      "question": "Qui a sculpté le David ?",
+      "options": [
+        "Michel-Ange",
+        "Raphaël",
+        "Gutenberg",
+        "Rabelais"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il a aussi peint la chapelle Sixtine."
+    },
+    {
+      "question": "Que permet la perspective ?",
+      "options": [
+        "Donner l’impression de profondeur",
+        "Imprimer un livre",
+        "Naviguer sur la mer",
+        "Cultiver du riz"
+      ],
+      "correctIndex": 0,
+      "explanation": "Technique des peintres."
+    },
+    {
+      "question": "Que publie Copernic en 1543 ?",
+      "options": [
+        "La Terre tourne autour du Soleil",
+        "Le premier atlas de Dakar",
+        "Une Bible imprimée",
+        "Un roman comique"
+      ],
+      "correctIndex": 0,
+      "explanation": "Idée qui bouscule les croyances."
+    }
+  ],
+  "fiche_memo": [
+    "Renaissance : XVe-XVIe siècles, renouveau des idées, des arts et des sciences.",
+    "Humanisme : l’être humain, la raison et l’éducation au centre ; redécouverte de l’Antiquité.",
+    "Humanistes : Érasme, Rabelais, Thomas More.",
+    "Imprimerie de Gutenberg vers 1450 : livres vite, nombreux et moins chers.",
+    "Renaissance artistique en Italie : Florence, Rome, Venise ; mécénat, perspective, étude du corps humain.",
+    "Artistes : Léonard de Vinci, Michel-Ange, Raphaël."
+  ],
+  "lexique": [
+    {
+      "terme": "Renaissance",
+      "definition": "Période de renouveau des arts et des savoirs en Europe."
+    },
+    {
+      "terme": "Humanisme",
+      "definition": "Mouvement qui place l’être humain et la raison au centre."
+    },
+    {
+      "terme": "Imprimerie",
+      "definition": "Technique pour reproduire des textes en grand nombre."
+    },
+    {
+      "terme": "Mécénat",
+      "definition": "Soutien financier apporté aux artistes."
+    },
+    {
+      "terme": "Perspective",
+      "definition": "Technique qui donne une impression de profondeur."
+    },
+    {
+      "terme": "Antiquité",
+      "definition": "Période de la Grèce et de Rome anciennes."
+    },
+    {
+      "terme": "Esprit critique",
+      "definition": "Capacité à vérifier et à juger par soi-même."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Invention",
+      "front": "Qui invente l’imprimerie vers 1450 ?",
+      "back": "Johannes Gutenberg."
+    },
+    {
+      "tag": "Mouvement",
+      "front": "Qu’est-ce que l’humanisme ?",
+      "back": "Un mouvement qui met l’être humain et la raison au centre."
+    },
+    {
+      "tag": "Ville",
+      "front": "Où naît la Renaissance artistique ?",
+      "back": "Dans les cités d’Italie."
+    },
+    {
+      "tag": "Œuvre",
+      "front": "Qui a peint La Joconde ?",
+      "back": "Léonard de Vinci."
+    },
+    {
+      "tag": "Soutien",
+      "front": "Qu’est-ce que le mécénat ?",
+      "back": "Un soutien financier aux artistes."
+    },
+    {
+      "tag": "Technique",
+      "front": "À quoi sert la perspective ?",
+      "back": "À donner une impression de profondeur."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 4 : L’Europe, l’Amérique et les grandes découvertes",
+  "resume_court": "Comprendre comment, aux XVe et XVIe siècles, les humanistes placent l’être humain et la raison au centre, comment l’imprimerie de Gutenberg diffuse les savoirs et comment les artistes italiens renouvellent la peinture, la sculpture et l’architecture.",
+  "schemas": [
+    {
+      "id": "5e-hist-19-renaissance",
+      "titre": "Schéma : humanisme, imprimerie et art",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la Renaissance : vers 1450 Gutenberg invente l’imprimerie, les humanistes redécouvrent l’Antiquité, la Renaissance artistique naît dans les cités d’Italie avec Léonard de Vinci, Michel-Ange et Raphaël\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Humanisme et Renaissance (XVe-XVIe siècle)</text>\n  <rect x=\"20\" y=\"50\" width=\"210\" height=\"120\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"125\" y=\"75\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">HUMANISME</text><text x=\"125\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Être humain et raison</text><text x=\"125\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Textes de l’Antiquité</text><text x=\"125\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Érasme, Rabelais, More</text><text x=\"125\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Esprit critique</text>\n  <rect x=\"255\" y=\"50\" width=\"210\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"75\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">IMPRIMERIE</text><text x=\"360\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Gutenberg, vers 1450</text><text x=\"360\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Caractères mobiles</text><text x=\"360\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Livres plus nombreux</text><text x=\"360\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">et moins chers</text>\n  <rect x=\"490\" y=\"50\" width=\"210\" height=\"120\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"595\" y=\"75\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">ART</text><text x=\"595\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Florence, Rome, Venise</text><text x=\"595\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Perspective, corps humain</text><text x=\"595\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Léonard, Michel-Ange,</text><text x=\"595\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Raphaël</text>\n  <line x1=\"230\" y1=\"110\" x2=\"241\" y2=\"110\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"241,102 255,110 241,118\" fill=\"#0F172A\"/><line x1=\"465\" y1=\"110\" x2=\"476\" y2=\"110\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"476,102 490,110 476,118\" fill=\"#0F172A\"/>\n  <rect x=\"20\" y=\"200\" width=\"680\" height=\"55\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Résultat : les savoirs circulent plus vite et la science progresse</text><text x=\"360\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Un monde plus ouvert, qui observe, compare et critique</text>\n  <text x=\"360\" y=\"295\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Le livre imprimé transforme la diffusion des idées</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "L’humanisme place l’être humain et la raison au centre."
+        },
+        {
+          "num": 2,
+          "label": "L’imprimerie de Gutenberg, vers 1450, multiplie les livres."
+        },
+        {
+          "num": 3,
+          "label": "La Renaissance artistique naît dans les cités italiennes grâce au mécénat."
+        }
+      ]
+    }
+  ]
+}

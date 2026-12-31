@@ -1,0 +1,472 @@
+{
+  "id": "5eme-hist-21-grands-voyages",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 21,
+  "titre_chapitre": "Les grands voyages de découvertes",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Citer les motifs et les moyens techniques des grands voyages.",
+    "Associer un navigateur à son exploit et à sa date.",
+    "Situer les premiers contacts portugais avec le Cap-Vert.",
+    "Décrire les conséquences : mondialisation, colonisation, traite atlantique."
+  ],
+  "prerequis": [
+    "Humanisme et Renaissance.",
+    "Les civilisations précolombiennes.",
+    "Savoir lire une frise et une carte maritime."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel navigateur atteint l’Amérique en 1492 ?",
+      "options": [
+        "Christophe Colomb",
+        "Vasco de Gama",
+        "Magellan",
+        "Pizarro"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il croit atteindre les Indes."
+    },
+    {
+      "question": "Quel navire rapide utilisent les Portugais ?",
+      "options": [
+        "La caravelle",
+        "Le paquebot",
+        "La galère à rames",
+        "Le sous-marin"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il est maniable et rapide."
+    },
+    {
+      "question": "Que recherchent les Européens en Asie ?",
+      "options": [
+        "Des épices",
+        "Du pétrole",
+        "Des voitures",
+        "Du charbon"
+      ],
+      "correctIndex": 0,
+      "explanation": "Poivre, cannelle, clou de girofle."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Pourquoi et comment naviguer si loin ?",
+      "introduction": [
+        "Au **XVe siècle**, les Européens ne se contentent plus de naviguer près des côtes. Ils partent en haute mer à la recherche de richesses et de nouvelles routes."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les motifs des voyages",
+          "contenu": [
+            "Les Européens veulent **contourner les intermédiaires orientaux** pour obtenir directement les **épices** d’Asie, comme le poivre ou la cannelle, qui servent à conserver et à parfumer les aliments, et l’**or** de l’Afrique. Depuis la prise de Constantinople par les Ottomans en 1453, les routes vers l’Orient sont plus difficiles et plus chères, ce qui encourage la recherche d’une autre voie par la mer.",
+            "D’autres motifs se mêlent : le désir de **diffuser le christianisme**, l’envie de **gloire** et de découverte, la curiosité des humanistes et les profits promis par les rois, qui financent les expéditions. Les rois du Portugal et d’Espagne, en concurrence, soutiennent des navigateurs et leur donnent des titres et des richesses en cas de succès."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les progrès techniques",
+          "contenu": [
+            "Des inventions rendent possibles ces voyages. La **caravelle**, navire rapide aux voiles carrées et latines, remonte mieux le vent et résiste à l’océan. La **boussole**, venue d’Orient, indique le nord. L’**astrolabe** permet de mesurer la hauteur des astres et de calculer la latitude. Les **portulans**, cartes marines précises des côtes, guident les pilotes.",
+            "Ces outils s’appuient sur des connaissances venues de plusieurs civilisations : la boussole et des savoirs d’astronomie circulent depuis le monde musulman et l’Asie. Les grands voyages sont donc le résultat de rencontres de techniques et de savoirs, bien plus que l’œuvre de quelques héros.",
+            "Les marins eux-mêmes viennent d’horizons variés : des pilotes arabes connaissent la mer d’Oman et l’océan Indien, et Vasco de Gama s’appuie sur l’un d’eux pour traverser vers l’Inde. Les équipages affrontent la faim, le scorbut et les tempêtes : lors d’un long voyage, une grande partie des hommes ne revient jamais."
+          ],
+          "tableau": {
+            "titre": "Les outils des navigateurs",
+            "headers": [
+              "Outil",
+              "Rôle"
+            ],
+            "rows": [
+              [
+                "Caravelle",
+                "Navire rapide et maniable pour la haute mer"
+              ],
+              [
+                "Boussole",
+                "Indique la direction du nord"
+              ],
+              [
+                "Astrolabe",
+                "Mesure la hauteur des astres pour trouver la latitude"
+              ],
+              [
+                "Portulan",
+                "Carte marine détaillée des côtes"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "5e-hist-21-voyages"
+      ]
+    },
+    {
+      "titre": "Les grandes expéditions (XVe-XVIe siècle)",
+      "introduction": [
+        "Les Portugais ouvrent la voie en longeant l’Afrique, puis les Espagnols et d’autres partent vers l’ouest. En un siècle, la carte du monde est transformée."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Les Portugais le long des côtes africaines",
+          "contenu": [
+            "Les Portugais explorent peu à peu la côte occidentale de l’Afrique. En **1444**, le navigateur **Dinis Dias** atteint le **cap Vert**, la pointe de la presqu’île où se trouve aujourd’hui Dakar. Ils y découvrent des peuples qui commercent déjà, et installent des comptoirs pour acheter de l’or, de l’ivoire et des captifs. Cette présence marque le début de contacts réguliers entre la Sénégambie et l’Europe.",
+            "En **1488**, **Bartolomeu Dias** contourne le **cap de Bonne-Espérance**, à la pointe sud de l’Afrique. En **1498**, **Vasco de Gama** va plus loin et atteint l’**Inde** en passant par l’Afrique, ce qui ouvre une route maritime directe vers les épices."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Colomb, Magellan et le tour du monde",
+          "contenu": [
+            "En **1492**, le Génois **Christophe Colomb**, au service de l’Espagne, navigue vers l’ouest pour atteindre l’Asie et touche les îles des Caraïbes. Il croit être arrivé aux Indes, d’où le nom d’« Indiens » donné aux habitants. Ses voyages révèlent aux Européens l’existence d’un continent inconnu : l’**Amérique**, qui prendra le nom d’un autre navigateur, Amerigo Vespucci.",
+            "Entre **1519 et 1522**, l’expédition de **Magellan** réalise le **premier tour du monde**. Magellan meurt en route, aux Philippines, mais un de ses équipages revient en Espagne. Ce voyage prouve que la Terre est ronde et que les océans sont reliés. Les distances paraissent désormais franchissables."
+          ],
+          "attention": "Méthode et pièges fréquents : ne dites pas que Colomb a « découvert » un continent vide : l’Amérique était habitée depuis des millénaires. Ne confondez pas non plus les navigateurs : Dias contourne le cap de Bonne-Espérance (1488), Vasco de Gama atteint l’Inde (1498), Colomb atteint l’Amérique (1492), Magellan fait le tour du monde (1519-1522). Pour mémoriser, associez chaque nom à un lieu et à une date."
+        }
+      ]
+    },
+    {
+      "titre": "Des conséquences mondiales majeures",
+      "introduction": [
+        "Les grands voyages relient pour la première fois tous les continents. Cette première mondialisation a des effets très inégaux."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Commerce, colonies et échanges de plantes",
+          "contenu": [
+            "Les Européens fondent des **comptoirs** et des **empires coloniaux** en Amérique, en Afrique et en Asie. Les marchandises circulent d’un continent à l’autre : l’argent et l’or d’Amérique, les épices d’Asie, les produits d’Afrique. Les plantes et les animaux voyagent aussi : l’arachide et le maïs arrivent en Afrique, le cheval en Amérique.",
+            "Le centre du commerce mondial se déplace des routes terrestres, comme le commerce transsaharien, vers les ports de l’Atlantique. Les routes des caravanes perdent peu à peu de leur importance, et les royaumes de l’intérieur s’affaiblissent, comme on l’a vu pour le Jolof."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Un lourd bilan : destructions et traite atlantique",
+          "contenu": [
+            "Ces voyages ont un coût humain énorme. En Amérique, les sociétés amérindiennes sont détruites par la conquête, le travail forcé et les maladies. Pour remplacer cette main-d’œuvre, les Européens organisent la **traite atlantique** : des millions d’Africains sont capturés, vendus et transportés de force vers les plantations. Des comptoirs de la côte sénégambienne, comme l’île de **Gorée**, deviennent plus tard des points de passage de ce commerce.",
+            "Gorée est aujourd’hui un lieu de mémoire inscrit au patrimoine mondial, que visitent les élèves de Dakar et les visiteurs du monde entier. Elle rappelle que les grandes découvertes ont deux faces : l’ouverture du monde et la souffrance de peuples entiers."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer un écart",
+              "enonce": "Colomb atteint l’Amérique en 1492 et Vasco de Gama arrive en Inde en 1498. Combien d’années les séparent ?",
+              "etapes": [
+                "On soustrait : $1498 - 1492 = 6$.",
+                "Six années séparent les deux exploits."
+              ],
+              "conclusion": "En six ans, les Européens ouvrent deux routes maritimes vers deux mondes."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Associer navigateur et exploit",
+      "enonce": "Associez chaque navigateur à son exploit : Colomb, Vasco de Gama, Magellan.",
+      "corrige_etapes": [
+        "Christophe Colomb atteint l’Amérique en 1492.",
+        "Vasco de Gama arrive en Inde par la route maritime autour de l’Afrique en 1498.",
+        "Magellan lance l’expédition qui fait le premier tour du monde, de 1519 à 1522."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Citer les outils",
+      "enonce": "Citez trois outils qui rendent possible la navigation en haute mer.",
+      "corrige_etapes": [
+        "La caravelle est un navire rapide et maniable.",
+        "La boussole indique la direction du nord et l’astrolabe mesure la hauteur des astres.",
+        "Les portulans, cartes marines précises, guident les pilotes le long des côtes."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calculer une durée",
+      "enonce": "Le premier tour du monde dure de 1519 à 1522. Combien d’années cela fait-il ?",
+      "corrige_etapes": [
+        "On soustrait : $1522 - 1519 = 3$.",
+        "L’expédition dure donc trois ans environ.",
+        "C’est long, car les navires dépendent des vents et des escales."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Pourquoi partir si loin ?",
+      "enonce": "Expliquez les raisons des grands voyages.",
+      "corrige_etapes": [
+        "Les Européens veulent atteindre directement les épices d’Asie et l’or d’Afrique, sans passer par des intermédiaires.",
+        "Depuis 1453, les routes terrestres vers l’Orient sont plus difficiles et plus chères.",
+        "S’y ajoutent le désir de gloire, la volonté de diffuser le christianisme et le soutien financier des rois."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Les conséquences pour l’Afrique",
+      "enonce": "Montrez les conséquences des grands voyages pour l’Afrique et la Sénégambie.",
+      "corrige_etapes": [
+        "Les Portugais s’installent sur la côte dès 1444, ce qui entraîne des contacts commerciaux réguliers.",
+        "Le commerce se déplace vers les ports de l’Atlantique et les routes des caravanes perdent de l’importance.",
+        "La traite atlantique déporte des millions d’Africains, et Gorée devient plus tard un lieu de mémoire de cette tragédie."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Les grandes découvertes",
+      "enonce": "Sujet : présentez les grands voyages de découvertes aux XVe et XVIe siècles et leurs conséquences.",
+      "corrige_etapes": [
+        "Introduction : aux XVe et XVIe siècles, les Européens partent sur les océans pour trouver de nouvelles routes vers les épices et l’or.",
+        "Première partie : des progrès techniques comme la caravelle, la boussole, l’astrolabe et les portulans rendent ces voyages possibles.",
+        "Deuxième partie : les Portugais longent l’Afrique (Cap-Vert en 1444, cap de Bonne-Espérance en 1488, Inde en 1498), Colomb atteint l’Amérique en 1492 et Magellan fait le tour du monde de 1519 à 1522.",
+        "Troisième partie : les conséquences sont la mondialisation, les empires coloniaux, la destruction des sociétés amérindiennes et la traite atlantique, qui touche la Sénégambie.",
+        "Conclusion : un monde relié, mais au prix de grandes souffrances."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel navire est utilisé pour les grands voyages ?",
+      "options": [
+        "La caravelle",
+        "La pirogue de rivière",
+        "Le radeau",
+        "Le canoë"
+      ],
+      "correctIndex": 0,
+      "explanation": "Rapide et maniable."
+    },
+    {
+      "question": "À quoi sert l’astrolabe ?",
+      "options": [
+        "À mesurer la hauteur des astres",
+        "À peser les épices",
+        "À tisser",
+        "À écrire"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pour trouver la latitude."
+    },
+    {
+      "question": "Que recherchent les Européens en Asie ?",
+      "options": [
+        "Des épices",
+        "Des machines",
+        "Du pétrole",
+        "Des armes à feu"
+      ],
+      "correctIndex": 0,
+      "explanation": "Poivre, cannelle, clou de girofle."
+    },
+    {
+      "question": "Quel navigateur atteint le cap Vert en 1444 ?",
+      "options": [
+        "Dinis Dias",
+        "Magellan",
+        "Colomb",
+        "Cabral"
+      ],
+      "correctIndex": 0,
+      "explanation": "Près de l’actuelle Dakar."
+    },
+    {
+      "question": "Qui contourne le cap de Bonne-Espérance en 1488 ?",
+      "options": [
+        "Bartolomeu Dias",
+        "Vasco de Gama",
+        "Magellan",
+        "Pizarro"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pointe sud de l’Afrique."
+    },
+    {
+      "question": "Qui atteint l’Inde par mer en 1498 ?",
+      "options": [
+        "Vasco de Gama",
+        "Colomb",
+        "Cortés",
+        "Magellan"
+      ],
+      "correctIndex": 0,
+      "explanation": "Par la route de l’Afrique."
+    },
+    {
+      "question": "Qui atteint l’Amérique en 1492 ?",
+      "options": [
+        "Christophe Colomb",
+        "Vasco de Gama",
+        "Dinis Dias",
+        "Soundjata Keïta"
+      ],
+      "correctIndex": 0,
+      "explanation": "Au service de l’Espagne."
+    },
+    {
+      "question": "Qui lance le premier tour du monde ?",
+      "options": [
+        "Magellan",
+        "Colomb",
+        "Dinis Dias",
+        "Gutenberg"
+      ],
+      "correctIndex": 0,
+      "explanation": "De 1519 à 1522."
+    },
+    {
+      "question": "Pourquoi parle-t-on d’Indiens pour les Amérindiens ?",
+      "options": [
+        "Colomb croyait être arrivé aux Indes",
+        "Ils viennent d’Inde",
+        "Ils parlent hindi",
+        "Ils adorent Vishnou"
+      ],
+      "correctIndex": 0,
+      "explanation": "Une erreur géographique."
+    },
+    {
+      "question": "Quelle île sénégalaise est un lieu de mémoire de la traite ?",
+      "options": [
+        "Gorée",
+        "Ngor",
+        "Saint-Louis du Nord",
+        "Madeleine"
+      ],
+      "correctIndex": 0,
+      "explanation": "Inscrite au patrimoine mondial."
+    },
+    {
+      "question": "Quelle conséquence suit les grandes découvertes ?",
+      "options": [
+        "La traite atlantique",
+        "La fin du commerce",
+        "La disparition des océans",
+        "La création de l’ONU"
+      ],
+      "correctIndex": 0,
+      "explanation": "Des millions d’Africains déportés."
+    }
+  ],
+  "fiche_memo": [
+    "Motifs : épices, or, route directe vers l’Asie, gloire, christianisme.",
+    "Outils : caravelle, boussole, astrolabe, portulans.",
+    "1444 : Dinis Dias atteint le Cap-Vert ; 1488 : Dias passe le cap de Bonne-Espérance.",
+    "1492 : Colomb atteint l’Amérique ; 1498 : Vasco de Gama arrive en Inde.",
+    "1519-1522 : Magellan, premier tour du monde.",
+    "Conséquences : mondialisation, empires coloniaux, destruction amérindienne, traite atlantique."
+  ],
+  "lexique": [
+    {
+      "terme": "Caravelle",
+      "definition": "Navire rapide à voiles utilisé par les Portugais."
+    },
+    {
+      "terme": "Astrolabe",
+      "definition": "Instrument pour mesurer la hauteur des astres."
+    },
+    {
+      "terme": "Portulan",
+      "definition": "Carte marine détaillée des côtes."
+    },
+    {
+      "terme": "Comptoir",
+      "definition": "Établissement commercial installé sur une côte étrangère."
+    },
+    {
+      "terme": "Traite atlantique",
+      "definition": "Commerce d’êtres humains déportés d’Afrique vers l’Amérique."
+    },
+    {
+      "terme": "Mondialisation",
+      "definition": "Mise en relation des différentes parties du monde."
+    },
+    {
+      "terme": "Épice",
+      "definition": "Condiment venu surtout d’Asie, comme le poivre."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Date",
+      "front": "Quand Colomb atteint-il l’Amérique ?",
+      "back": "En 1492."
+    },
+    {
+      "tag": "Date",
+      "front": "Quand Vasco de Gama arrive-t-il en Inde ?",
+      "back": "En 1498."
+    },
+    {
+      "tag": "Navire",
+      "front": "Quel navire rapide utilisent les Portugais ?",
+      "back": "La caravelle."
+    },
+    {
+      "tag": "Lieu",
+      "front": "Que fait Dinis Dias en 1444 ?",
+      "back": "Il atteint le cap Vert."
+    },
+    {
+      "tag": "Exploit",
+      "front": "Que réalise l’expédition de Magellan ?",
+      "back": "Le premier tour du monde."
+    },
+    {
+      "tag": "Mémoire",
+      "front": "Quelle île sénégalaise rappelle la traite ?",
+      "back": "Gorée."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 4 : L’Europe, l’Amérique et les grandes découvertes",
+  "resume_court": "Comprendre pourquoi et comment les Européens se lancent sur les océans aux XVe et XVIe siècles, suivre les grandes expéditions jusqu’au premier tour du monde et mesurer leurs conséquences, dont la traite atlantique, pour l’Afrique et le Sénégal.",
+  "schemas": [
+    {
+      "id": "5e-hist-21-voyages",
+      "titre": "Schéma : la frise des grands voyages",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Frise des grands voyages : 1444 Dinis Dias atteint le Cap-Vert, 1488 Dias passe le cap de Bonne-Espérance, 1492 Colomb atteint l’Amérique, 1498 Vasco de Gama arrive en Inde, 1519-1522 Magellan et le premier tour du monde\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les grands voyages de découvertes</text>\n  <line x1=\"30\" y1=\"95\" x2=\"690\" y2=\"95\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <circle cx=\"70\" cy=\"95\" r=\"9\" fill=\"#10B981\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"70\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1444</text><circle cx=\"210\" cy=\"95\" r=\"9\" fill=\"#3B82F6\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"210\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1488</text><circle cx=\"350\" cy=\"95\" r=\"9\" fill=\"#E85D3F\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"350\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1492</text><circle cx=\"490\" cy=\"95\" r=\"9\" fill=\"#3B82F6\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"490\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1498</text><circle cx=\"630\" cy=\"95\" r=\"9\" fill=\"#10B981\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"630\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1519-22</text>\n  <rect x=\"15\" y=\"125\" width=\"110\" height=\"75\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"70\" y=\"147\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Dinis Dias</text><text x=\"70\" y=\"165\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">atteint le</text><text x=\"70\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Cap-Vert</text>\n  <rect x=\"155\" y=\"125\" width=\"110\" height=\"75\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"210\" y=\"147\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Bartolomeu Dias</text><text x=\"210\" y=\"165\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">cap de</text><text x=\"210\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Bonne-Espérance</text>\n  <rect x=\"295\" y=\"125\" width=\"110\" height=\"75\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"350\" y=\"147\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Colomb</text><text x=\"350\" y=\"165\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">atteint</text><text x=\"350\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">l’Amérique</text>\n  <rect x=\"435\" y=\"125\" width=\"110\" height=\"75\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"490\" y=\"147\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Vasco de Gama</text><text x=\"490\" y=\"165\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">arrive en Inde</text><text x=\"490\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">par l’Afrique</text>\n  <rect x=\"575\" y=\"125\" width=\"110\" height=\"75\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"630\" y=\"147\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Magellan</text><text x=\"630\" y=\"165\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">premier tour</text><text x=\"630\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">du monde</text>\n  <rect x=\"20\" y=\"225\" width=\"680\" height=\"45\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"245\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Outils : caravelle, boussole, astrolabe, cartes marines (portulans)</text><text x=\"360\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Motifs : épices, or, route directe vers l’Asie, gloire</text>\n  <text x=\"360\" y=\"305\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Le monde entier est relié, mais la traite atlantique commence</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Les Portugais explorent les côtes d’Afrique : Dinis Dias atteint le Cap-Vert en 1444."
+        },
+        {
+          "num": 2,
+          "label": "Colomb atteint l’Amérique en 1492 et Vasco de Gama l’Inde en 1498."
+        },
+        {
+          "num": 3,
+          "label": "Magellan réalise le premier tour du monde de 1519 à 1522."
+        }
+      ]
+    }
+  ]
+}

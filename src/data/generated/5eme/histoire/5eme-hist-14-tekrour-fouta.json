@@ -1,0 +1,500 @@
+{
+  "id": "5eme-hist-14-tekrour-fouta",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 14,
+  "titre_chapitre": "Le Tekrour et le Fouta",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Situer le Tekrour dans la moyenne vallée du fleuve Sénégal.",
+    "Expliquer le rôle de War Diaby dans l’adoption de l’islam.",
+    "Présenter Koli Tenguella et la dynastie des Deniankobé.",
+    "Distinguer waalo et jeeri et décrire l’économie de la vallée."
+  ],
+  "prerequis": [
+    "Le cadre géographique de la Sénégambie.",
+    "L’empire du Ghana et le mouvement almoravide.",
+    "Lire une frise chronologique simple."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Dans quelle vallée se situe le Tekrour ?",
+      "options": [
+        "La vallée du fleuve Sénégal",
+        "La vallée du Nil",
+        "La vallée du Niger",
+        "La vallée du Rhône"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Tekrour occupe la moyenne vallée du fleuve Sénégal."
+    },
+    {
+      "question": "Quelle religion adopte officiellement le roi War Diaby ?",
+      "options": [
+        "L’islam",
+        "Le christianisme",
+        "Le bouddhisme",
+        "Le judaïsme"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Tekrour est le premier royaume ouest-africain musulman."
+    },
+    {
+      "question": "Comment appelle-t-on la terre inondée par la crue du fleuve ?",
+      "options": [
+        "Le waalo",
+        "Le jeeri",
+        "La banquise",
+        "Le glacier"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le waalo se cultive après la décrue."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Le Tekrour, foyer ancien et premier État musulman",
+      "introduction": [
+        "Dans la moyenne vallée du fleuve Sénégal, l’actuel **Fouta Toro**, un royaume nommé **Tekrour** apparaît dès les IXe et Xe siècles. C’est l’un des plus anciens États de la Sénégambie."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Un royaume né sur le fleuve",
+          "contenu": [
+            "Le Tekrour occupe les rives du fleuve Sénégal, dans une zone où la crue annuelle fertilise les terres. Les habitants, ancêtres des Halpulaar, associent l’agriculture, l’élevage et la pêche. Les chefs contrôlent le passage sur le fleuve et les routes qui relient le Sahara à la région de l’or, ce qui leur permet de prélever des taxes.",
+            "Le nom de **Tekrour** est connu par des auteurs arabes, qui l’emploient pour désigner le pays et ses habitants. Pour les voyageurs du Maghreb, c’est un pays lointain mais bien organisé, doté d’un roi, de marchés et de troupeaux nombreux. Les historiens recoupent ces témoignages avec la tradition orale et l’archéologie pour reconstituer son histoire."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "War Diaby et l’adoption de l’islam",
+          "contenu": [
+            "Sous le règne de **War Diaby**, mort vers **1040**, le Tekrour devient le premier royaume d’Afrique de l’Ouest à adopter officiellement l’**islam**. Cette conversion du roi a une grande importance : elle donne à la religion un appui politique et pousse ses sujets, peu à peu, à la suivre. Le souverain se rapproche aussi des **Almoravides**, un mouvement religieux et guerrier venu du Sahara, dont il devient un allié.",
+            "Grâce à ces liens, le Tekrour devient un centre de rayonnement religieux et commercial. On y échange de l’or, du coton, du mil et du cuir. L’islam y favorise l’écriture arabe, les écoles coraniques et les relations avec le monde du Maghreb, sans faire disparaître pour autant les traditions locales, qui continuent de coexister avec la nouvelle religion."
+          ],
+          "attention": "Méthode et pièges fréquents : ne dites pas que tout le Sénégal est devenu musulman à l’époque de War Diaby. C’est le roi du Tekrour qui se convertit, et l’islam se diffuse ensuite progressivement, sur plusieurs siècles. Ne confondez pas non plus Tekrour (le royaume ancien) et Fouta Toro (le nom pris après le XVIe siècle). Retenez toujours une date approchée : vers 1040.",
+          "tableau": {
+            "titre": "Repères sur le Tekrour",
+            "headers": [
+              "Repère",
+              "Information"
+            ],
+            "rows": [
+              [
+                "Localisation",
+                "Moyenne vallée du fleuve Sénégal (Fouta Toro)"
+              ],
+              [
+                "Période",
+                "IXe-Xe siècle jusqu’au début du XVIe siècle"
+              ],
+              [
+                "Roi connu",
+                "War Diaby, mort vers 1040"
+              ],
+              [
+                "Religion",
+                "Premier royaume ouest-africain à adopter officiellement l’islam"
+              ],
+              [
+                "Produits",
+                "Or, coton, mil, cuir"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "5e-hist-14-tekrour"
+      ]
+    },
+    {
+      "titre": "Du Tekrour au Fouta denianké",
+      "introduction": [
+        "Après plusieurs siècles, le Tekrour subit l’influence de ses voisins puissants. Au début du XVIe siècle, une nouvelle dynastie réorganise la vallée."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Un royaume sous l’influence de ses voisins",
+          "contenu": [
+            "Au fil du temps, le Tekrour est tour à tour touché par la puissance du **Ghana**, puis du **Mali**, puis du **Jolof**. Ces empires se disputent le contrôle des routes de l’or et du sel, et la vallée du fleuve, riche et bien placée, attire leurs ambitions. Les chefs du Tekrour doivent parfois reconnaître l’autorité d’un souverain plus fort, ou lui verser un tribut, tout en gardant une partie de leur autonomie.",
+            "Cette période est un temps de transformations. Les populations peules, éleveurs mobiles, deviennent plus nombreuses dans la vallée et se mêlent aux agriculteurs et pêcheurs locaux. C’est de cette rencontre que naît, peu à peu, l’ensemble halpulaar, dont les membres parlent la même langue, le pulaar."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Koli Tenguella et le Fouta Toro",
+          "contenu": [
+            "Au début du **XVIe siècle**, le chef peul **Koli Tenguella** réunit la vallée du fleuve. Il fonde la dynastie des **Deniankobé** (ou Deniankés) et donne au pays le nom de **Fouta Toro**. Le souverain porte le titre de **Satigui**. À partir de cette époque, le Fouta n’est plus une simple province placée sous l’influence d’un autre empire : c’est un royaume solide, avec ses chefs, son armée et ses règles.",
+            "Cette date est un tournant. Le Fouta des Deniankobé domine la vallée pendant près de deux siècles, avant que de nouvelles forces religieuses et politiques ne le transforment. L’histoire du Tekrour au Fouta montre qu’un même espace peut changer de nom et de dynastie tout en gardant les mêmes habitants et les mêmes activités."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Lire une frise",
+              "enonce": "Sur une frise, on place la mort de War Diaby vers 1040 et l’arrivée de Koli Tenguella au début du XVIe siècle, vers 1500. Combien d’années les séparent environ ?",
+              "etapes": [
+                "On soustrait les deux dates : $1500 - 1040 = 460$.",
+                "Il s’écoule donc environ quatre cent soixante ans."
+              ],
+              "conclusion": "Entre ces deux repères, la vallée connaît près de cinq siècles d’histoire."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "La vie économique : waalo et jeeri",
+      "introduction": [
+        "La prospérité du Fouta repose sur la complémentarité des milieux de la vallée. Elle explique que cette région ait été peuplée très tôt et qu’elle le soit encore."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Le waalo, le jeeri, l’élevage et la pêche",
+          "contenu": [
+            "Le **waalo** désigne les terres basses inondées chaque année par la crue du fleuve. Quand l’eau se retire, on y sème du sorgho, du maïs ou du mil : c’est la culture de **décrue**. Le **jeeri** désigne les terres hautes, qui ne sont pas inondées et que l’on cultive grâce à la pluie, en saison des pluies, avec du mil surtout. L’**élevage** de bovins et de moutons occupe les Peuls, qui déplacent leurs troupeaux selon les saisons, et la **pêche fluviale** fournit du poisson frais ou séché.",
+            "Ces activités se complètent : après la récolte, les troupeaux paissent sur les champs de waalo et fument le sol, tandis que les cultivateurs échangent leurs céréales contre du lait et de la viande. Cette entraide économique assure à la vallée une réserve de nourriture qui aide à traverser les mauvaises années et à nourrir les marchés."
+          ],
+          "tableau": {
+            "titre": "Les milieux de la vallée du fleuve Sénégal",
+            "headers": [
+              "Milieu",
+              "Caractère",
+              "Activité"
+            ],
+            "rows": [
+              [
+                "Waalo",
+                "Terres inondées par la crue",
+                "Culture de décrue (sorgho, maïs)"
+              ],
+              [
+                "Jeeri",
+                "Terres hautes, arrosées par la pluie",
+                "Mil, élevage de saison sèche"
+              ],
+              [
+                "Le fleuve",
+                "Eau toute l’année ou presque",
+                "Pêche, transport, abreuvoir"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "3.2",
+          "titre": "Une région d’échanges",
+          "contenu": [
+            "Le fleuve Sénégal est une route. Des pirogues le remontent et le descendent chargées de mil, de coton, de sel et de bétail. Aux escales, les marchés réunissent éleveurs, cultivateurs, pêcheurs et artisans. Le coton y est filé et tissé en bandes, que l’on utilise aussi comme monnaie d’échange, et les forgerons fabriquent des houes et des armes.",
+            "Aujourd’hui encore, la vallée du fleuve Sénégal, autour de Podor, Matam et Saint-Louis, vit de ces mêmes activités. Les aménagements modernes, comme les barrages de Diama et de Manantali, ont changé la manière de gérer l’eau, mais le rythme de la crue et de la décrue reste au cœur de la vie des villages."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Situer le Tekrour",
+      "enonce": "Où se trouve le Tekrour et quel est son nom actuel ?",
+      "corrige_etapes": [
+        "Le Tekrour se trouve dans la moyenne vallée du fleuve Sénégal.",
+        "Cette région correspond à l’actuel Fouta Toro, au nord du Sénégal.",
+        "Les habitants sont les ancêtres des Halpulaar, qui parlent le pulaar."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Définir waalo et jeeri",
+      "enonce": "Définissez le waalo et le jeeri et citez une culture pour chacun.",
+      "corrige_etapes": [
+        "Le waalo est la terre basse inondée par la crue, où l’on cultive du sorgho ou du maïs après la décrue.",
+        "Le jeeri est la terre haute, non inondée, où l’on cultive surtout du mil grâce à la pluie.",
+        "Les deux milieux se complètent avec l’élevage et la pêche."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calculer un écart",
+      "enonce": "War Diaby meurt vers 1040 et Koli Tenguella fonde le Fouta vers 1500. Combien d’années les séparent ?",
+      "corrige_etapes": [
+        "On soustrait : $1500 - 1040 = 460$.",
+        "Il s’écoule environ 460 ans entre les deux repères.",
+        "Cela représente près de cinq siècles d’histoire de la vallée du fleuve Sénégal."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "L’importance de War Diaby",
+      "enonce": "Expliquez pourquoi la conversion de War Diaby est un événement important.",
+      "corrige_etapes": [
+        "Il fait du Tekrour le premier royaume d’Afrique de l’Ouest à adopter officiellement l’islam.",
+        "La conversion du roi donne un appui politique à la religion, qui se diffuse ensuite chez ses sujets.",
+        "Elle rapproche le Tekrour des Almoravides et du monde du Maghreb, ce qui renforce son commerce."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "La complémentarité des activités",
+      "enonce": "Montrez comment l’agriculture, l’élevage et la pêche se complètent dans la vallée du fleuve.",
+      "corrige_etapes": [
+        "Après la récolte, les troupeaux paissent sur les champs de waalo et fument la terre.",
+        "Les cultivateurs échangent leurs céréales contre le lait et la viande des éleveurs.",
+        "La pêche apporte du poisson frais ou séché, ce qui diversifie l’alimentation et les échanges au marché."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Du Tekrour au Fouta",
+      "enonce": "Sujet : racontez l’évolution de la vallée du fleuve Sénégal du IXe au XVIe siècle et montrez d’où vient sa richesse.",
+      "corrige_etapes": [
+        "Introduction : dans la moyenne vallée du fleuve Sénégal naît dès les IXe et Xe siècles le royaume du Tekrour.",
+        "Première partie : vers 1040, le roi War Diaby adopte l’islam, s’allie aux Almoravides et fait du Tekrour un centre religieux et commercial.",
+        "Deuxième partie : après avoir subi l’influence du Ghana, du Mali et du Jolof, la vallée est unifiée au début du XVIe siècle par Koli Tenguella, qui fonde le Fouta Toro et la dynastie denianké, avec le titre de Satigui.",
+        "Troisième partie : la richesse vient du waalo, du jeeri, de l’élevage et de la pêche, qui se complètent, et du commerce sur le fleuve.",
+        "Conclusion : le nom et la dynastie changent, mais le fleuve reste la source de la prospérité."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Dans quelle vallée se trouve le Tekrour ?",
+      "options": [
+        "La vallée du fleuve Sénégal",
+        "La vallée du Nil",
+        "La vallée du Niger",
+        "La vallée de la Loire"
+      ],
+      "correctIndex": 0,
+      "explanation": "Moyenne vallée du fleuve Sénégal."
+    },
+    {
+      "question": "Qui est War Diaby ?",
+      "options": [
+        "Un roi du Tekrour mort vers 1040",
+        "Un explorateur portugais",
+        "Un empereur du Mali",
+        "Un chef bassari"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il adopte officiellement l’islam."
+    },
+    {
+      "question": "Quel mouvement est allié du Tekrour ?",
+      "options": [
+        "Les Almoravides",
+        "Les Vikings",
+        "Les Romains",
+        "Les Aztèques"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un mouvement religieux venu du Sahara."
+    },
+    {
+      "question": "Que signifie waalo ?",
+      "options": [
+        "Terre basse inondée par la crue",
+        "Terre du désert",
+        "Forêt dense",
+        "Montagne"
+      ],
+      "correctIndex": 0,
+      "explanation": "On y cultive après la décrue."
+    },
+    {
+      "question": "Que signifie jeeri ?",
+      "options": [
+        "Terre haute cultivée grâce à la pluie",
+        "Terre inondée",
+        "Marais salé",
+        "Port de pêche"
+      ],
+      "correctIndex": 0,
+      "explanation": "On y cultive surtout le mil."
+    },
+    {
+      "question": "Qui fonde le Fouta Toro au début du XVIe siècle ?",
+      "options": [
+        "Koli Tenguella",
+        "Ndiadiane Ndiaye",
+        "Soundjata Keïta",
+        "Askia Mohamed"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il fonde la dynastie des Deniankobé."
+    },
+    {
+      "question": "Quel titre porte le roi du Fouta denianké ?",
+      "options": [
+        "Satigui",
+        "Bourba",
+        "Damel",
+        "Mansa"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le titre royal des Deniankobé."
+    },
+    {
+      "question": "Quel produit est échangé au Tekrour ?",
+      "options": [
+        "Le coton",
+        "Le pétrole",
+        "Le charbon",
+        "Les machines"
+      ],
+      "correctIndex": 0,
+      "explanation": "Avec l’or, le mil et le cuir."
+    },
+    {
+      "question": "Quel peuple élève des troupeaux dans la vallée ?",
+      "options": [
+        "Les Peuls",
+        "Les Vikings",
+        "Les Romains",
+        "Les Mongols"
+      ],
+      "correctIndex": 0,
+      "explanation": "Éleveurs qui déplacent leurs troupeaux."
+    },
+    {
+      "question": "Quelle culture se pratique après la crue ?",
+      "options": [
+        "La culture de décrue",
+        "La culture sous serre",
+        "La culture sur glace",
+        "La culture hors sol"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle se fait sur le waalo."
+    },
+    {
+      "question": "Quels empires influencent le Tekrour avant le XVIe siècle ?",
+      "options": [
+        "Le Ghana, le Mali et le Jolof",
+        "Rome et Carthage",
+        "Les Aztèques et les Incas",
+        "L’empire ottoman"
+      ],
+      "correctIndex": 0,
+      "explanation": "Voisins puissants de la région."
+    }
+  ],
+  "fiche_memo": [
+    "Le Tekrour naît aux IXe-Xe siècles dans la moyenne vallée du fleuve Sénégal.",
+    "War Diaby, mort vers 1040, adopte l’islam : premier royaume musulman d’Afrique de l’Ouest.",
+    "Le Tekrour est l’allié des Almoravides et échange or, coton, mil et cuir.",
+    "Début du XVIe siècle : Koli Tenguella fonde le Fouta Toro, dynastie des Deniankobé, titre de Satigui.",
+    "Waalo : terres inondées, culture de décrue ; jeeri : terres hautes, culture pluviale.",
+    "Agriculture, élevage et pêche se complètent dans la vallée."
+  ],
+  "lexique": [
+    {
+      "terme": "Tekrour",
+      "definition": "Ancien royaume de la moyenne vallée du fleuve Sénégal."
+    },
+    {
+      "terme": "Fouta Toro",
+      "definition": "Nom pris par la vallée du fleuve Sénégal sous les Deniankobé."
+    },
+    {
+      "terme": "Satigui",
+      "definition": "Titre du souverain du Fouta denianké."
+    },
+    {
+      "terme": "Waalo",
+      "definition": "Terres basses inondées par la crue du fleuve."
+    },
+    {
+      "terme": "Jeeri",
+      "definition": "Terres hautes cultivées grâce à la pluie."
+    },
+    {
+      "terme": "Culture de décrue",
+      "definition": "Culture pratiquée sur les terres après le retrait des eaux."
+    },
+    {
+      "terme": "Almoravides",
+      "definition": "Mouvement religieux et guerrier venu du Sahara au XIe siècle."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Lieu",
+      "front": "Où se trouve le Tekrour ?",
+      "back": "Dans la moyenne vallée du fleuve Sénégal."
+    },
+    {
+      "tag": "Roi",
+      "front": "Qui adopte l’islam vers 1040 ?",
+      "back": "War Diaby."
+    },
+    {
+      "tag": "Fondateur",
+      "front": "Qui fonde le Fouta Toro ?",
+      "back": "Koli Tenguella."
+    },
+    {
+      "tag": "Titre",
+      "front": "Quel est le titre du roi du Fouta denianké ?",
+      "back": "Satigui."
+    },
+    {
+      "tag": "Terre",
+      "front": "Qu’est-ce que le waalo ?",
+      "back": "Une terre basse inondée par la crue."
+    },
+    {
+      "tag": "Terre",
+      "front": "Qu’est-ce que le jeeri ?",
+      "back": "Une terre haute cultivée grâce à la pluie."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : La Sénégambie du XIe au XVIe siècle",
+  "resume_court": "Étudier le Tekrour, premier royaume ouest-africain à adopter officiellement l’islam, puis le Fouta Toro fondé par Koli Tenguella, et comprendre comment la vallée du fleuve Sénégal tire sa richesse de la complémentarité entre waalo, jeeri, élevage et pêche.",
+  "schemas": [
+    {
+      "id": "5e-hist-14-tekrour",
+      "titre": "Schéma : du Tekrour au Fouta Toro",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Frise du Tekrour au Fouta : IXe-Xe siècle naissance du Tekrour, vers 1040 mort de War Diaby, premier royaume musulman, début du XVIe siècle Koli Tenguella fonde le Fouta denianké avec le titre de Satigui\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Du Tekrour au Fouta Toro</text>\n  <line x1=\"40\" y1=\"100\" x2=\"680\" y2=\"100\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <circle cx=\"110\" cy=\"100\" r=\"9\" fill=\"#3B82F6\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <circle cx=\"330\" cy=\"100\" r=\"9\" fill=\"#10B981\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <circle cx=\"590\" cy=\"100\" r=\"9\" fill=\"#E85D3F\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"110\" y=\"75\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">IXe-Xe siècle</text><text x=\"330\" y=\"75\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Vers 1040</text><text x=\"590\" y=\"75\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Début du XVIe siècle</text>\n  <rect x=\"30\" y=\"130\" width=\"160\" height=\"80\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"110\" y=\"155\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Naissance du Tekrour</text><text x=\"110\" y=\"175\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">moyenne vallée</text><text x=\"110\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">du fleuve Sénégal</text>\n  <rect x=\"250\" y=\"130\" width=\"160\" height=\"80\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"330\" y=\"155\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">War Diaby</text><text x=\"330\" y=\"175\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">premier roi musulman</text><text x=\"330\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">allié des Almoravides</text>\n  <rect x=\"510\" y=\"130\" width=\"160\" height=\"80\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"590\" y=\"155\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Koli Tenguella</text><text x=\"590\" y=\"175\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">dynastie denianké</text><text x=\"590\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">titre de Satigui</text>\n  <text x=\"360\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Waalo (terres inondées), jeeri (terres de pluie), élevage et pêche</text>\n  <text x=\"360\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Une vallée riche grâce à la complémentarité de ses milieux</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Le Tekrour naît aux IXe et Xe siècles dans la moyenne vallée du fleuve Sénégal."
+        },
+        {
+          "num": 2,
+          "label": "Vers 1040, War Diaby fait du Tekrour le premier royaume ouest-africain musulman."
+        },
+        {
+          "num": 3,
+          "label": "Au début du XVIe siècle, Koli Tenguella fonde le Fouta Toro et la dynastie denianké."
+        }
+      ]
+    }
+  ]
+}

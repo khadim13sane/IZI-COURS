@@ -1,0 +1,471 @@
+{
+  "id": "5eme-hist-20-amerique-precolombienne",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 20,
+  "titre_chapitre": "L’Amérique : les civilisations précolombiennes",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Situer les Mayas, les Aztèques et les Incas.",
+    "Citer une réalisation de chaque civilisation.",
+    "Énumérer des plantes d’Amérique cultivées dans le monde et au Sénégal.",
+    "Expliquer pourquoi la conquête espagnole a réussi."
+  ],
+  "prerequis": [
+    "Savoir situer l’Amérique du Sud et l’Amérique centrale sur une carte.",
+    "Distinguer empire, cité-État et royaume.",
+    "Les grandes découvertes (annoncées dans le chapitre suivant)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle plante vient d’Amérique ?",
+      "options": [
+        "Le maïs",
+        "Le riz asiatique",
+        "Le blé",
+        "L’orge"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le maïs est domestiqué en Amérique."
+    },
+    {
+      "question": "Quel peuple construit Machu Picchu ?",
+      "options": [
+        "Les Incas",
+        "Les Aztèques",
+        "Les Mayas",
+        "Les Vikings"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dans les Andes."
+    },
+    {
+      "question": "Qui conquiert l’empire aztèque ?",
+      "options": [
+        "Hernán Cortés",
+        "Pizarro",
+        "Colomb",
+        "Magellan"
+      ],
+      "correctIndex": 0,
+      "explanation": "Entre 1519 et 1521."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Des civilisations avancées avant 1492",
+      "introduction": [
+        "Bien avant l’arrivée des Européens en **1492**, de brillantes civilisations prospèrent en Amérique. On les appelle **précolombiennes**, c’est-à-dire antérieures à Christophe Colomb."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les Mayas et les Aztèques",
+          "contenu": [
+            "Les **Mayas** vivent en Amérique centrale, notamment dans la péninsule du Yucatán. Ils forment des **cités-États** indépendantes, dominées par des pyramides et des temples. Ils inventent une écriture à base de signes, un calendrier très précis et des connaissances avancées en **astronomie** et en mathématiques, avec la notion de zéro.",
+            "Les **Aztèques** (ou Mexicas) dominent le centre du Mexique. Leur capitale, **Tenochtitlan**, bâtie sur un lac à l’emplacement de l’actuelle ville de Mexico, compte des dizaines de milliers d’habitants, avec des canaux, des marchés, des temples et des jardins flottants. Un empereur gouverne ; les peuples soumis versent un tribut en maïs, en étoffes, en cacao et en objets précieux."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les Incas dans les Andes",
+          "contenu": [
+            "Les **Incas** bâtissent un vaste empire dans la cordillère des Andes, sur une partie de l’actuel Pérou, de l’Équateur et de la Bolivie. Leur capitale est **Cuzco**. Ils construisent un réseau de **routes** de montagne, des ponts suspendus et des **terrasses de culture** sur les pentes, qui permettent de cultiver en altitude. Le site de **Machu Picchu**, perché dans les montagnes, est l’une de leurs réalisations les plus connues.",
+            "Les Incas ne connaissent pas l’écriture, mais ils comptent et gardent des informations avec le **quipu**, un ensemble de cordelettes nouées. Un empereur, appelé l’Inca, gouverne l’empire avec une administration très organisée, qui répartit le travail et les récoltes entre les villages."
+          ],
+          "tableau": {
+            "titre": "Trois civilisations précolombiennes",
+            "headers": [
+              "Civilisation",
+              "Lieu",
+              "Réalisation marquante"
+            ],
+            "rows": [
+              [
+                "Mayas",
+                "Yucatán, Amérique centrale",
+                "Écriture, calendrier, astronomie, pyramides"
+              ],
+              [
+                "Aztèques",
+                "Mexique central",
+                "Tenochtitlan, ville sur un lac, jardins flottants"
+              ],
+              [
+                "Incas",
+                "Andes",
+                "Routes, terrasses, quipu, Machu Picchu"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "5e-hist-20-amerique"
+      ]
+    },
+    {
+      "titre": "Des apports agricoles à l’échelle du monde",
+      "introduction": [
+        "Les peuples d’Amérique n’ont pas seulement construit des cités : ils ont aussi inventé une agriculture dont le monde entier profite."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Les plantes venues d’Amérique",
+          "contenu": [
+            "Les agriculteurs d’Amérique ont **domestiqué** de nombreuses plantes : le **maïs**, la **pomme de terre**, la **tomate**, le **haricot**, le **cacao**, le **manioc**, mais aussi l’**arachide** et le **piment**. Ces plantes ont ensuite voyagé dans le monde entier après 1492 et sont aujourd’hui cultivées partout, en Europe, en Asie et en Afrique.",
+            "Elles ont profondément changé l’alimentation de la planète. La pomme de terre nourrit l’Europe, le maïs et le manioc deviennent des aliments de base en Afrique, et le cacao donne le chocolat. Sans l’Amérique, la cuisine italienne n’aurait pas de tomate, ni la cuisine suisse de chocolat."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Dans les assiettes et les champs du Sénégal",
+          "contenu": [
+            "Au Sénégal, de nombreuses cultures et plats reposent sur ces plantes américaines. L’**arachide**, longtemps la grande culture d’exportation du pays, notamment dans le bassin arachidier autour de Kaolack et de Diourbel, vient d’Amérique. Le **maïs** est cultivé dans le Sud et le Sud-Est. La **tomate**, le **piment** et le **manioc** entrent dans la préparation du thiéboudienne et d’autres plats de Dakar et de Saint-Louis.",
+            "Ainsi, une civilisation lointaine, détruite au XVIe siècle, continue de nourrir des familles sénégalaises chaque jour. Cet héritage matériel rappelle que les histoires des continents sont liées par des échanges, volontaires ou forcés."
+          ],
+          "attention": "Méthode et pièges fréquents : ne dites pas que les Amérindiens étaient « primitifs ». Ils maîtrisaient l’astronomie, l’agriculture en terrasses et l’urbanisme. Ne confondez pas les trois civilisations : Mayas (cités-États, écriture, calendrier), Aztèques (Tenochtitlan, Mexique), Incas (Andes, Cuzco, quipu). Retenez aussi qu’« Indiens » est un nom donné par erreur par Colomb, qui croyait avoir atteint les Indes."
+        }
+      ]
+    },
+    {
+      "titre": "Le choc de la conquête espagnole",
+      "introduction": [
+        "Au XVIe siècle, des expéditions espagnoles détruisent en quelques décennies les grands empires d’Amérique."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Cortés, Pizarro et la chute des empires",
+          "contenu": [
+            "En **1519-1521**, le conquistador **Hernán Cortés** s’empare de l’empire aztèque et détruit Tenochtitlan. En **1532**, **Francisco Pizarro** capture l’empereur inca Atahualpa et conquiert l’empire des Incas. Dans les deux cas, quelques centaines d’Espagnols viennent à bout d’empires de plusieurs millions d’habitants.",
+            "Les conquistadors cherchent l’or et l’argent, la gloire et de nouvelles terres pour la couronne d’Espagne. Ils fondent des colonies, imposent le christianisme et la langue espagnole, et obligent les populations à travailler dans les mines et les plantations."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Pourquoi les Espagnols l’emportent-ils ?",
+          "contenu": [
+            "Plusieurs causes expliquent cette victoire. Les Espagnols disposent d’**armes à feu**, d’armures et de **chevaux**, que les Amérindiens ne connaissent pas. Ils profitent des **divisions locales** : beaucoup de peuples, soumis par les Aztèques ou les Incas, s’allient aux Espagnols contre leurs anciens maîtres. Mais la cause la plus meurtrière reste les **maladies** apportées d’Europe, comme la variole, qui déciment les populations privées d’immunité.",
+            "Le résultat est une catastrophe humaine : la population amérindienne s’effondre. Pour compenser le manque de main-d’œuvre, les Européens organiseront ensuite la **traite atlantique** et déporteront des millions d’Africains, dont beaucoup viennent des côtes de la Sénégambie. L’histoire de l’Amérique devient ainsi liée à celle de l’Afrique."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer une durée",
+              "enonce": "Cortés conquiert l’empire aztèque de 1519 à 1521. Combien d’années dure la conquête ?",
+              "etapes": [
+                "On soustrait : $1521 - 1519 = 2$.",
+                "La conquête de l’empire aztèque dure environ deux ans."
+              ],
+              "conclusion": "Une conquête rapide, rendue possible par les armes, les alliances et les maladies."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Associer civilisation et lieu",
+      "enonce": "Associez chaque civilisation à son lieu : Mayas, Aztèques, Incas.",
+      "corrige_etapes": [
+        "Les Mayas vivent dans le Yucatán et en Amérique centrale.",
+        "Les Aztèques dominent le centre du Mexique, avec Tenochtitlan pour capitale.",
+        "Les Incas bâtissent un empire dans les Andes, avec Cuzco pour capitale."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Plantes d’Amérique",
+      "enonce": "Citez quatre plantes originaires d’Amérique et deux qui sont cultivées au Sénégal.",
+      "corrige_etapes": [
+        "Le maïs, la pomme de terre, la tomate et le cacao viennent d’Amérique.",
+        "Au Sénégal, on cultive l’arachide et le maïs.",
+        "La tomate et le piment entrent aussi dans les plats comme le thiéboudienne."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calculer un écart",
+      "enonce": "L’Amérique est atteinte par Colomb en 1492 et Pizarro conquiert l’empire inca en 1532. Combien d’années les séparent ?",
+      "corrige_etapes": [
+        "On soustrait : $1532 - 1492 = 40$.",
+        "Il s’écoule quarante ans entre les deux événements.",
+        "En moins d’un demi-siècle, les Européens mettent fin aux grands empires amérindiens."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Les causes de la conquête",
+      "enonce": "Expliquez pourquoi quelques centaines d’Espagnols peuvent vaincre de grands empires.",
+      "corrige_etapes": [
+        "Ils disposent d’armes à feu, d’armures et de chevaux inconnus des Amérindiens.",
+        "Ils s’allient avec des peuples soumis par les Aztèques ou les Incas, qui veulent se libérer.",
+        "Les maladies européennes, comme la variole, déciment les populations qui n’y sont pas immunisées."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Un héritage vivant",
+      "enonce": "Montrez que les civilisations précolombiennes ont laissé un héritage au monde entier.",
+      "corrige_etapes": [
+        "Elles ont domestiqué des plantes comme le maïs, la pomme de terre, la tomate et le cacao.",
+        "Ces plantes se sont diffusées partout et ont changé l’alimentation, y compris au Sénégal avec l’arachide et le manioc.",
+        "Elles ont aussi laissé des savoirs en astronomie, en calendrier et en construction, comme Machu Picchu."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Les civilisations d’Amérique",
+      "enonce": "Sujet : présentez les civilisations précolombiennes et expliquez leur destruction au XVIe siècle.",
+      "corrige_etapes": [
+        "Introduction : avant 1492, de brillantes civilisations existent en Amérique : Mayas, Aztèques et Incas.",
+        "Première partie : les Mayas ont des cités-États, une écriture et un calendrier, les Aztèques bâtissent Tenochtitlan et les Incas des routes et des terrasses dans les Andes.",
+        "Deuxième partie : ces peuples ont donné au monde le maïs, la pomme de terre, la tomate, le cacao, le manioc et l’arachide.",
+        "Troisième partie : Cortés (1519-1521) et Pizarro (1532) conquièrent les empires grâce aux armes à feu, aux chevaux, aux alliances et surtout aux maladies.",
+        "Conclusion : la conquête détruit ces sociétés mais leur héritage agricole nourrit encore le monde."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Que veut dire précolombien ?",
+      "options": [
+        "Avant l’arrivée de Colomb",
+        "Après Colomb",
+        "Pendant Colomb",
+        "Sans Colomb"
+      ],
+      "correctIndex": 0,
+      "explanation": "Antérieur à 1492."
+    },
+    {
+      "question": "Quel peuple a un calendrier très précis et une écriture ?",
+      "options": [
+        "Les Mayas",
+        "Les Vikings",
+        "Les Mongols",
+        "Les Romains"
+      ],
+      "correctIndex": 0,
+      "explanation": "Aussi cités-États et pyramides."
+    },
+    {
+      "question": "Quelle est la capitale des Aztèques ?",
+      "options": [
+        "Tenochtitlan",
+        "Cuzco",
+        "Gao",
+        "Kansala"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sur un lac, aujourd’hui Mexico."
+    },
+    {
+      "question": "Quelle est la capitale des Incas ?",
+      "options": [
+        "Cuzco",
+        "Tenochtitlan",
+        "Florence",
+        "Dakar"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dans les Andes."
+    },
+    {
+      "question": "Comment les Incas gardent-ils des informations ?",
+      "options": [
+        "Avec le quipu",
+        "Avec des livres imprimés",
+        "Avec un ordinateur",
+        "Avec des parchemins"
+      ],
+      "correctIndex": 0,
+      "explanation": "Cordelettes nouées."
+    },
+    {
+      "question": "Quelle plante vient d’Amérique ?",
+      "options": [
+        "La tomate",
+        "Le riz africain",
+        "Le blé",
+        "Le sorgho"
+      ],
+      "correctIndex": 0,
+      "explanation": "Avec le maïs et le cacao."
+    },
+    {
+      "question": "Quelle culture du bassin arachidier sénégalais vient d’Amérique ?",
+      "options": [
+        "L’arachide",
+        "Le mil",
+        "Le sorgho",
+        "Le fonio"
+      ],
+      "correctIndex": 0,
+      "explanation": "Cultivée autour de Kaolack."
+    },
+    {
+      "question": "Qui conquiert l’empire aztèque en 1519-1521 ?",
+      "options": [
+        "Hernán Cortés",
+        "Pizarro",
+        "Magellan",
+        "Vasco de Gama"
+      ],
+      "correctIndex": 0,
+      "explanation": "Conquistador espagnol."
+    },
+    {
+      "question": "Qui conquiert l’empire inca en 1532 ?",
+      "options": [
+        "Francisco Pizarro",
+        "Cortés",
+        "Colomb",
+        "Cabral"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il capture l’empereur Atahualpa."
+    },
+    {
+      "question": "Quelle cause est la plus meurtrière ?",
+      "options": [
+        "Les maladies d’Europe",
+        "Les tempêtes",
+        "Les tremblements de terre",
+        "Les cyclones"
+      ],
+      "correctIndex": 0,
+      "explanation": "Variole notamment."
+    },
+    {
+      "question": "Quelle conséquence suit la baisse de la population amérindienne ?",
+      "options": [
+        "La traite atlantique d’Africains",
+        "La fin de la monnaie",
+        "Le retour des Vikings",
+        "La construction de Dakar"
+      ],
+      "correctIndex": 0,
+      "explanation": "On manque de main-d’œuvre."
+    }
+  ],
+  "fiche_memo": [
+    "Précolombien : avant l’arrivée de Colomb en 1492.",
+    "Mayas : cités-États, écriture, calendrier, astronomie ; Aztèques : Tenochtitlan ; Incas : Andes, Cuzco, quipu.",
+    "Plantes d’Amérique : maïs, pomme de terre, tomate, haricot, cacao, manioc, arachide.",
+    "Au Sénégal : arachide, maïs, tomate, manioc, piment viennent d’Amérique.",
+    "Cortés 1519-1521 (Aztèques) ; Pizarro 1532 (Incas).",
+    "Causes : armes à feu, chevaux, divisions locales, maladies."
+  ],
+  "lexique": [
+    {
+      "terme": "Précolombien",
+      "definition": "Antérieur à l’arrivée de Christophe Colomb en Amérique."
+    },
+    {
+      "terme": "Conquistador",
+      "definition": "Conquérant espagnol de l’Amérique."
+    },
+    {
+      "terme": "Cité-État",
+      "definition": "Ville indépendante avec son territoire et son chef."
+    },
+    {
+      "terme": "Quipu",
+      "definition": "Système de cordelettes nouées des Incas."
+    },
+    {
+      "terme": "Domestiquer",
+      "definition": "Rendre une plante ou un animal utile à l’homme."
+    },
+    {
+      "terme": "Tribut",
+      "definition": "Redevance versée à un souverain."
+    },
+    {
+      "terme": "Immunité",
+      "definition": "Défense du corps contre une maladie."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Peuple",
+      "front": "Quel peuple a Tenochtitlan pour capitale ?",
+      "back": "Les Aztèques."
+    },
+    {
+      "tag": "Peuple",
+      "front": "Quel peuple vit dans les Andes ?",
+      "back": "Les Incas."
+    },
+    {
+      "tag": "Plante",
+      "front": "Citez une plante d’Amérique cultivée au Sénégal.",
+      "back": "L’arachide, le maïs ou le manioc."
+    },
+    {
+      "tag": "Date",
+      "front": "Quand Cortés conquiert-il les Aztèques ?",
+      "back": "De 1519 à 1521."
+    },
+    {
+      "tag": "Date",
+      "front": "Quand Pizarro conquiert-il les Incas ?",
+      "back": "En 1532."
+    },
+    {
+      "tag": "Cause",
+      "front": "Quelle cause tue le plus d’Amérindiens ?",
+      "back": "Les maladies apportées d’Europe."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 4 : L’Europe, l’Amérique et les grandes découvertes",
+  "resume_court": "Découvrir les civilisations maya, aztèque et inca avant 1492, leurs apports agricoles à l’alimentation mondiale, y compris au Sénégal, et comprendre les causes de leur destruction par la conquête espagnole au XVIe siècle.",
+  "schemas": [
+    {
+      "id": "5e-hist-20-amerique",
+      "titre": "Schéma : Mayas, Aztèques et Incas",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des civilisations précolombiennes : les Mayas au Yucatán et en Amérique centrale, les Aztèques au Mexique avec Tenochtitlan, les Incas dans les Andes avec Cuzco ; plantes données au monde : maïs, pomme de terre, tomate, cacao, manioc, arachide\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les civilisations précolombiennes</text>\n  <rect x=\"20\" y=\"45\" width=\"210\" height=\"120\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"125\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">MAYAS</text><text x=\"125\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Yucatán, Amérique centrale</text><text x=\"125\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Cités-États, pyramides</text><text x=\"125\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Écriture, calendrier</text><text x=\"125\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Astronomie</text>\n  <rect x=\"255\" y=\"45\" width=\"210\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">AZTÈQUES</text><text x=\"360\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Mexique central</text><text x=\"360\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Tenochtitlan sur un lac</text><text x=\"360\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Empereur, tributs</text><text x=\"360\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Jardins flottants</text>\n  <rect x=\"490\" y=\"45\" width=\"210\" height=\"120\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"595\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">INCAS</text><text x=\"595\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Andes, Pérou actuel</text><text x=\"595\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Capitale : Cuzco</text><text x=\"595\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Routes, terrasses</text><text x=\"595\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Quipu (cordelettes)</text>\n  <rect x=\"20\" y=\"190\" width=\"680\" height=\"55\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"213\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Plantes données au monde : maïs, pomme de terre, tomate, haricot, cacao, manioc, arachide</text><text x=\"360\" y=\"233\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">1519-1521 : Cortés chez les Aztèques ; 1532 : Pizarro chez les Incas</text>\n  <text x=\"360\" y=\"285\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Des civilisations brillantes détruites par la conquête espagnole</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Les Mayas, les Aztèques et les Incas ont créé de grandes civilisations avant 1492."
+        },
+        {
+          "num": 2,
+          "label": "Elles ont donné au monde le maïs, la pomme de terre, la tomate, le cacao, le manioc et l’arachide."
+        },
+        {
+          "num": 3,
+          "label": "Cortés (1519-1521) et Pizarro (1532) détruisent les empires aztèque et inca."
+        }
+      ]
+    }
+  ]
+}

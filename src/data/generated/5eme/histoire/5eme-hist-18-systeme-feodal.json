@@ -1,0 +1,476 @@
+{
+  "id": "5eme-hist-18-systeme-feodal",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 18,
+  "titre_chapitre": "Le système féodal en Europe",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Définir suzerain, vassal, fief et hommage.",
+    "Expliquer la division en trois ordres.",
+    "Décrire la seigneurie : réserve, tenures, redevances, corvées.",
+    "Comparer le système féodal avec le tribut du Jolof ou du Mali."
+  ],
+  "prerequis": [
+    "Savoir situer le Moyen Âge sur une frise.",
+    "Distinguer roi, noble et paysan.",
+    "Les empires d’Afrique de l’Ouest (pour la comparaison)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Comment appelle-t-on la terre donnée au vassal ?",
+      "options": [
+        "Un fief",
+        "Un comptoir",
+        "Une oasis",
+        "Une caravane"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le seigneur donne un fief en échange de la fidélité."
+    },
+    {
+      "question": "Quel groupe défend la société au Moyen Âge ?",
+      "options": [
+        "La noblesse",
+        "Les marchands",
+        "Les artisans",
+        "Les mendiants"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les nobles combattent."
+    },
+    {
+      "question": "Quel bâtiment protège le seigneur ?",
+      "options": [
+        "Le château fort",
+        "La mosquée",
+        "Le port",
+        "Le marché couvert"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il sert de refuge et de poste de commandement."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "La pyramide féodale : suzerain et vassaux",
+      "introduction": [
+        "Du **Xe au XIIIe siècle**, l’Europe occidentale est un espace d’insécurité : les rois sont faibles, et chaque région se défend elle-même. Pour s’organiser, les puissants nouent des liens de fidélité personnelle."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "L’hommage et le fief",
+          "contenu": [
+            "Lors d’une cérémonie appelée **hommage**, un noble, le **vassal**, jure fidélité et promet son aide militaire à un seigneur plus puissant, le **suzerain**. En échange, le suzerain lui remet une terre, le **fief**, avec les paysans qui y vivent. Le vassal devient à son tour seigneur sur son fief, et il peut lui-même recevoir l’hommage de nobles moins puissants.",
+            "Cette chaîne de dépendances crée une **pyramide** : au sommet, le roi ; en dessous, les grands seigneurs, comme les ducs et les comtes ; plus bas, les chevaliers, qui combattent à cheval, et les petits seigneurs. Chacun doit fidélité à celui qui est au-dessus de lui, et protection à ceux qui sont au-dessous."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Un pouvoir émietté",
+          "contenu": [
+            "Comme chaque seigneur règne sur son fief, le pouvoir du roi est réduit. Il dirige directement ses propres terres, mais il doit compter sur la loyauté de ses grands vassaux pour réunir une armée. Un vassal puissant peut parfois être plus riche que son roi. Les seigneurs rendent la justice, lèvent des taxes et construisent des châteaux forts sur leurs terres.",
+            "On peut comparer ce système avec le **Jolof** ou le **Mali**, où des provinces versent un tribut à un souverain tout en gardant leurs chefs. Dans les deux cas, le pouvoir repose sur des liens personnels et sur la loyauté, et il s’affaiblit quand le centre perd sa force. Mais le fief européen est donné en échange de la fidélité, alors que le tribut africain est une redevance versée à un souverain."
+          ],
+          "tableau": {
+            "titre": "Le vocabulaire de la féodalité",
+            "headers": [
+              "Mot",
+              "Sens"
+            ],
+            "rows": [
+              [
+                "Suzerain",
+                "Seigneur plus puissant, qui reçoit l’hommage"
+              ],
+              [
+                "Vassal",
+                "Noble qui jure fidélité et aide militaire"
+              ],
+              [
+                "Fief",
+                "Terre donnée par le suzerain au vassal"
+              ],
+              [
+                "Hommage",
+                "Cérémonie de promesse de fidélité"
+              ],
+              [
+                "Chevalier",
+                "Guerrier noble qui combat à cheval"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "5e-hist-18-feodal"
+      ]
+    },
+    {
+      "titre": "Une société divisée en trois ordres",
+      "introduction": [
+        "À cette époque, on pense que la société est voulue par Dieu et divisée en trois groupes, chacun ayant une fonction précise."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Ceux qui prient, ceux qui combattent, ceux qui travaillent",
+          "contenu": [
+            "Le **clergé** regroupe ceux qui prient : prêtres, moines et évêques. Il s’occupe des cérémonies religieuses, de l’enseignement, des soins aux pauvres et de la copie des livres dans les monastères. La **noblesse** regroupe ceux qui combattent : seigneurs et chevaliers. Elle protège la population et rend la justice. Les **paysans** regroupent ceux qui travaillent : ils cultivent la terre et nourrissent tout le monde.",
+            "Les paysans forment l’immense majorité de la population, mais ils sont les moins privilégiés. Certains sont **libres**, d’autres sont des **serfs**, attachés à la terre du seigneur : ils ne peuvent pas la quitter sans autorisation. Entre les ordres, la mobilité est faible : on naît noble ou paysan, et on le reste le plus souvent."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Des obligations différentes selon l’ordre",
+          "contenu": [
+            "Chaque ordre a des droits et des devoirs. Les nobles doivent le service militaire à leur suzerain et la protection à leurs paysans. Le clergé doit la prière et l’aide aux malades, et il reçoit des dons ainsi que la **dîme**, une part de la récolte. Les paysans doivent le travail, des redevances et l’obéissance au seigneur.",
+            "Cette organisation est inégale, mais elle donne à chacun une place. Pour les gens de l’époque, elle est une garantie d’ordre et de sécurité dans un monde dangereux. Elle montre aussi que les sociétés anciennes, en Europe comme en Afrique, sont souvent organisées en groupes aux rôles différents."
+          ],
+          "attention": "Méthode et pièges fréquents : ne dites pas que le roi dirigeait tout. Au temps de la féodalité, son pouvoir direct est limité à ses terres. Ne confondez pas non plus suzerain et vassal : le suzerain est au-dessus et le vassal au-dessous. Pour retenir les trois ordres, associez à chacun un verbe : prier, combattre, travailler. Enfin, ne généralisez pas : tous les paysans ne sont pas des serfs."
+        }
+      ]
+    },
+    {
+      "titre": "La vie dans la seigneurie",
+      "introduction": [
+        "La seigneurie est la cellule de base de la vie rurale au Moyen Âge. Elle organise le travail, les impôts et la protection."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Le château, la réserve et les tenures",
+          "contenu": [
+            "Au centre de la seigneurie se dresse le **château fort**, d’abord en bois puis en pierre, entouré de fossés et de murailles. Il sert de refuge en cas d’attaque et de siège du pouvoir du seigneur. Le territoire se divise en deux parties : la **réserve**, que le seigneur exploite pour lui-même, et les **tenures**, que les paysans cultivent pour leur famille.",
+            "Les paysans vivent dans des villages de maisons simples, souvent en bois et en terre. Ils cultivent des céréales comme le blé et l’orge, élèvent quelques bêtes et dépendent de la récolte. Une mauvaise année peut entraîner la famine, car il n’existe pas de grandes réserves ni de moyens de transport rapides."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Redevances, banalités et corvées",
+          "contenu": [
+            "En échange de leurs tenures, les paysans doivent des **redevances** : le **cens**, une somme d’argent ou une part de récolte, et les **banalités**, des taxes pour utiliser le moulin, le four ou le pressoir du seigneur. Ils doivent aussi des **corvées**, c’est-à-dire des journées de travail gratuit : labourer la réserve, réparer les chemins, transporter des matériaux. À cela s’ajoute la dîme versée à l’Église.",
+            "Ces charges pèsent lourd sur la famille paysanne. En contrepartie, le seigneur lui doit la protection et la justice. L’ensemble forme un système où chacun dépend de l’autre, mais où le poids du travail est porté surtout par les plus nombreux et les plus pauvres.",
+            "On retrouve des obligations comparables en Sénégambie : dans le Cayor ou dans le Fouta, les paysans devaient aussi des redevances, souvent en mil, et du travail aux chefs, en échange de leur protection. Aujourd’hui encore, au Sénégal, la terre cultivée à Kaolack ou dans la vallée du fleuve garde une grande valeur sociale, et l’on parle de « terre du village » plus que de propriété individuelle."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer des corvées",
+              "enonce": "Un paysan doit trois jours de corvée par semaine au seigneur. Combien de jours cela fait-il sur quatre semaines ?",
+              "etapes": [
+                "On multiplie : $3 \\times 4 = 12$.",
+                "Il travaille donc douze jours gratuitement en quatre semaines."
+              ],
+              "conclusion": "Ces journées retirées à son propre champ expliquent la pauvreté de beaucoup de familles paysannes."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Définir les mots clés",
+      "enonce": "Définissez suzerain, vassal et fief.",
+      "corrige_etapes": [
+        "Le suzerain est le seigneur puissant qui reçoit l’hommage de ses vassaux.",
+        "Le vassal est le noble qui jure fidélité et aide militaire à son suzerain.",
+        "Le fief est la terre que le suzerain donne au vassal en échange de sa fidélité."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Associer ordre et fonction",
+      "enonce": "Associez chaque ordre à sa fonction : clergé, noblesse, paysans.",
+      "corrige_etapes": [
+        "Le clergé prie, enseigne et soigne.",
+        "La noblesse combat et protège la population.",
+        "Les paysans travaillent la terre et nourrissent toute la société."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calculer des corvées",
+      "enonce": "Un paysan doit deux jours de corvée par semaine. Combien de jours doit-il en 10 semaines ?",
+      "corrige_etapes": [
+        "On multiplie le nombre de jours par le nombre de semaines : $2 \\times 10 = 20$.",
+        "Il doit donc vingt jours de travail gratuit.",
+        "Ces journées sont retirées au travail de son propre champ."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Un pouvoir émietté",
+      "enonce": "Pourquoi le pouvoir du roi est-il faible du Xe au XIIIe siècle ?",
+      "corrige_etapes": [
+        "Chaque seigneur règne sur son fief, y rend la justice et y lève des taxes.",
+        "Le roi dirige directement seulement ses propres terres et doit compter sur la loyauté de ses vassaux pour avoir une armée.",
+        "Un grand vassal peut être aussi riche que le roi, ce qui limite son autorité."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Comparer avec le Jolof",
+      "enonce": "Comparez la pyramide féodale et la confédération du Jolof.",
+      "corrige_etapes": [
+        "Dans les deux cas, le pouvoir repose sur des liens personnels entre un souverain et des chefs.",
+        "En Europe, le vassal reçoit un fief contre sa fidélité, alors qu’au Jolof les royaumes versent un tribut au Bourba.",
+        "Dans les deux systèmes, le pouvoir central s’affaiblit quand les chefs deviennent trop puissants."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Le monde des seigneurs",
+      "enonce": "Sujet : présentez l’organisation de la société féodale en Europe du Xe au XIIIe siècle.",
+      "corrige_etapes": [
+        "Introduction : du Xe au XIIIe siècle, face à l’insécurité et à la faiblesse des rois, le pouvoir s’émiette en Europe occidentale.",
+        "Première partie : des liens de fidélité unissent suzerains et vassaux par l’hommage et le fief, ce qui forme une pyramide.",
+        "Deuxième partie : la société se divise en trois ordres, clergé qui prie, noblesse qui combat, paysans qui travaillent, avec des inégalités fortes.",
+        "Troisième partie : la seigneurie, autour du château fort, comprend la réserve et les tenures, et les paysans paient cens, banalités, dîme et corvées.",
+        "Conclusion : un système de dépendances qui donne une place à chacun mais repose sur le travail des paysans."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Que remet le suzerain à son vassal ?",
+      "options": [
+        "Un fief",
+        "Un navire",
+        "Un manuscrit",
+        "Un comptoir"
+      ],
+      "correctIndex": 0,
+      "explanation": "Terre en échange de fidélité."
+    },
+    {
+      "question": "Comment s’appelle la cérémonie de fidélité ?",
+      "options": [
+        "L’hommage",
+        "Le couronnement",
+        "La corvée",
+        "La dîme"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le vassal jure fidélité."
+    },
+    {
+      "question": "Qui est au sommet de la pyramide féodale ?",
+      "options": [
+        "Le roi",
+        "Le paysan",
+        "Le serf",
+        "Le marchand"
+      ],
+      "correctIndex": 0,
+      "explanation": "Suivi des grands seigneurs."
+    },
+    {
+      "question": "Que fait le clergé ?",
+      "options": [
+        "Il prie",
+        "Il combat",
+        "Il laboure",
+        "Il commerce"
+      ],
+      "correctIndex": 0,
+      "explanation": "Et enseigne, soigne."
+    },
+    {
+      "question": "Que fait la noblesse ?",
+      "options": [
+        "Elle combat",
+        "Elle prie",
+        "Elle laboure",
+        "Elle copie des livres"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle protège la population."
+    },
+    {
+      "question": "Qu’est-ce que la réserve ?",
+      "options": [
+        "La terre exploitée pour le seigneur",
+        "Un fort",
+        "Un marché",
+        "Un impôt"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les tenures sont pour les paysans."
+    },
+    {
+      "question": "Qu’est-ce que le cens ?",
+      "options": [
+        "Une redevance payée au seigneur",
+        "Un arbre",
+        "Une armure",
+        "Une monnaie arabe"
+      ],
+      "correctIndex": 0,
+      "explanation": "Somme ou part de récolte."
+    },
+    {
+      "question": "Que sont les banalités ?",
+      "options": [
+        "Des taxes pour moulin, four, pressoir",
+        "Des fêtes",
+        "Des armes",
+        "Des écoles"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le seigneur en détient l’usage."
+    },
+    {
+      "question": "Que sont les corvées ?",
+      "options": [
+        "Des journées de travail gratuit",
+        "Des repas",
+        "Des voyages",
+        "Des armes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dues au seigneur."
+    },
+    {
+      "question": "Qu’est-ce que la dîme ?",
+      "options": [
+        "Une part de récolte versée à l’Église",
+        "Un fief",
+        "Un château",
+        "Un tournoi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Impôt religieux."
+    },
+    {
+      "question": "Qu’est-ce qu’un serf ?",
+      "options": [
+        "Un paysan attaché à la terre du seigneur",
+        "Un noble",
+        "Un évêque",
+        "Un marchand libre"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il ne peut pas partir sans autorisation."
+    }
+  ],
+  "fiche_memo": [
+    "Du Xe au XIIIe siècle, le pouvoir s’émiette en Europe autour de liens de fidélité.",
+    "Hommage : le vassal jure fidélité au suzerain, qui lui donne un fief.",
+    "Trois ordres : clergé (prie), noblesse (combat), paysans (travaillent).",
+    "Seigneurie : château, réserve du seigneur, tenures des paysans.",
+    "Redevances : cens, banalités, dîme, plus les corvées.",
+    "Les serfs sont attachés à la terre ; tous les paysans ne sont pas serfs."
+  ],
+  "lexique": [
+    {
+      "terme": "Féodalité",
+      "definition": "Organisation fondée sur les liens entre suzerains et vassaux."
+    },
+    {
+      "terme": "Suzerain",
+      "definition": "Seigneur qui reçoit l’hommage."
+    },
+    {
+      "terme": "Vassal",
+      "definition": "Noble lié à un suzerain par la fidélité."
+    },
+    {
+      "terme": "Fief",
+      "definition": "Terre donnée en échange de la fidélité."
+    },
+    {
+      "terme": "Seigneurie",
+      "definition": "Domaine d’un seigneur avec ses paysans."
+    },
+    {
+      "terme": "Corvée",
+      "definition": "Journée de travail gratuit due au seigneur."
+    },
+    {
+      "terme": "Serf",
+      "definition": "Paysan attaché à la terre du seigneur."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un fief ?",
+      "back": "Une terre donnée au vassal par son suzerain."
+    },
+    {
+      "tag": "Cérémonie",
+      "front": "Comment appelle-t-on la promesse de fidélité ?",
+      "back": "L’hommage."
+    },
+    {
+      "tag": "Ordres",
+      "front": "Quels sont les trois ordres ?",
+      "back": "Clergé, noblesse, paysans."
+    },
+    {
+      "tag": "Seigneurie",
+      "front": "Qu’est-ce que la réserve ?",
+      "back": "La terre exploitée pour le seigneur."
+    },
+    {
+      "tag": "Redevance",
+      "front": "Que sont les banalités ?",
+      "back": "Des taxes pour moulin, four et pressoir."
+    },
+    {
+      "tag": "Statut",
+      "front": "Qu’est-ce qu’un serf ?",
+      "back": "Un paysan attaché à la terre."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 4 : L’Europe, l’Amérique et les grandes découvertes",
+  "resume_court": "Comprendre comment, du Xe au XIIIe siècle, le pouvoir s’émiette en Europe autour de liens de fidélité entre seigneurs et vassaux, comment la société se divise en trois ordres et comment fonctionne une seigneurie.",
+  "schemas": [
+    {
+      "id": "5e-hist-18-feodal",
+      "titre": "Schéma : la pyramide féodale et les trois ordres",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Pyramide féodale : le roi au sommet, puis les grands seigneurs, puis les chevaliers, tous liés par l’hommage entre suzerain et vassal ; à gauche la division en trois ordres : ceux qui prient, ceux qui combattent, ceux qui travaillent\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le système féodal (Xe-XIIIe siècle)</text>\n  <polygon points=\"190,50 120,260 260,260\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"170\" y1=\"110\" x2=\"210\" y2=\"110\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"150\" y1=\"170\" x2=\"230\" y2=\"170\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"190\" y=\"95\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Roi</text><text x=\"190\" y=\"145\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Seigneurs</text><text x=\"190\" y=\"215\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Chevaliers</text>\n  <text x=\"190\" y=\"285\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Hommage : fidélité contre fief</text>\n  <rect x=\"340\" y=\"50\" width=\"170\" height=\"60\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"425\" y=\"75\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">CLERGÉ</text><text x=\"425\" y=\"95\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">ceux qui prient</text>\n  <rect x=\"340\" y=\"125\" width=\"170\" height=\"60\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"425\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">NOBLESSE</text><text x=\"425\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">ceux qui combattent</text>\n  <rect x=\"340\" y=\"200\" width=\"170\" height=\"60\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"425\" y=\"225\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">PAYSANS</text><text x=\"425\" y=\"245\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">ceux qui travaillent</text>\n  <rect x=\"535\" y=\"50\" width=\"170\" height=\"210\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"620\" y=\"75\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">SEIGNEURIE</text><text x=\"620\" y=\"105\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Château fort</text><text x=\"620\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Réserve du seigneur</text><text x=\"620\" y=\"155\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Tenures des paysans</text><text x=\"620\" y=\"185\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Cens, banalités</text><text x=\"620\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Corvées</text>\n  <text x=\"360\" y=\"308\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Un pouvoir émietté, une société inégale</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Le roi est au sommet, suivi des grands seigneurs puis des chevaliers, liés par l’hommage."
+        },
+        {
+          "num": 2,
+          "label": "La société se divise en trois ordres : clergé, noblesse, paysans."
+        },
+        {
+          "num": 3,
+          "label": "La seigneurie comprend le château, la réserve, les tenures, les redevances et les corvées."
+        }
+      ]
+    }
+  ]
+}

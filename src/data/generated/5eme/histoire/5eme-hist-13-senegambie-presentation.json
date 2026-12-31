@@ -1,0 +1,472 @@
+{
+  "id": "5eme-hist-13-senegambie-presentation",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 13,
+  "titre_chapitre": "La Sénégambie : cadre géographique, peuplement et découpage politique",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Délimiter la Sénégambie à l’aide de ses fleuves et de ses régions voisines.",
+    "Citer les principaux peuples sénégambiens et leurs origines.",
+    "Reconnaître les traces d’un peuplement très ancien (mégalithes, amas coquilliers).",
+    "Nommer les trois pôles politiques : Tekrour et Fouta, Jolof, Gaabu."
+  ],
+  "prerequis": [
+    "Les empires du Ghana, du Mali et du Songhaï.",
+    "Situer les fleuves Sénégal et Gambie sur une carte.",
+    "Distinguer source orale, source écrite et source archéologique."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel fleuve borde la Sénégambie au nord ?",
+      "options": [
+        "Le fleuve Sénégal",
+        "Le Niger",
+        "Le Nil",
+        "Le Congo"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le fleuve Sénégal forme la limite nord."
+    },
+    {
+      "question": "Quel océan borde la Sénégambie à l’ouest ?",
+      "options": [
+        "L’océan Atlantique",
+        "L’océan Indien",
+        "L’océan Pacifique",
+        "La mer Rouge"
+      ],
+      "correctIndex": 0,
+      "explanation": "La façade atlantique ouvre la région au commerce maritime."
+    },
+    {
+      "question": "Quel peuple vit surtout dans le nord du Sénégal actuel ?",
+      "options": [
+        "Les Halpulaar (Toucouleurs et Peuls)",
+        "Les Bassaris",
+        "Les Maures de Mauritanie",
+        "Les Touaregs"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils occupent la vallée du fleuve Sénégal."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Un espace géographique ouvert, traversé par de grands fleuves",
+      "introduction": [
+        "Le mot **Sénégambie** désigne l’espace compris entre le fleuve Sénégal et le fleuve Gambie, élargi aux rivières du Sud. Ce nom est né de l’union des deux fleuves qui servent de repères. Dans ce chapitre, nous situons cette région, puis nous voyons comment elle s’est peuplée."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les limites et les fleuves",
+          "contenu": [
+            "La Sénégambie s’étend du **fleuve Sénégal** au nord jusqu’aux rivières du sud (la **Casamance** et le **Rio Geba**), en passant par le **fleuve Gambie** au centre. Elle est bordée à l’ouest par l’**océan Atlantique** et rejoint à l’est les plateaux du **Fouta-Djalon**, où naissent plusieurs fleuves. Aujourd’hui, cet espace recouvre le Sénégal, la Gambie, une partie de la Mauritanie, de la Guinée et la Guinée-Bissau.",
+            "Les fleuves jouent un rôle essentiel. Ils servent de **routes** pour transporter les marchandises et les personnes, de **réserves d’eau** pour l’élevage et pour les cultures, et de **limites** naturelles entre les royaumes. Dans la vallée du fleuve Sénégal, la crue annuelle dépose du limon et permet de cultiver après le retrait des eaux. Plus au sud, les estuaires de la Gambie et de la Casamance se prêtent à la riziculture et à la pêche."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Un carrefour entre trois mondes",
+          "contenu": [
+            "La Sénégambie est un **espace de contact**. Au nord, elle touche le monde saharien, d’où viennent le sel et les caravanes. À l’est, elle est liée au Soudan occidental, c’est-à-dire aux empires du Ghana et du Mali. Au sud, elle rejoint la forêt guinéenne. Cette position explique que des hommes, des idées et des marchandises s’y soient croisés très tôt.",
+            "Le climat y change du nord au sud : le nord est sec et propice à l’élevage, le centre convient aux céréales comme le mil, et le sud, plus pluvieux, favorise le riz et les forêts. Cette variété de milieux pousse les populations à échanger leurs produits : l’éleveur vend du lait et du bétail, le cultivateur du mil, le pêcheur du poisson séché, le forgeron des outils."
+          ],
+          "tableau": {
+            "titre": "Les grandes parties de la Sénégambie",
+            "headers": [
+              "Espace",
+              "Milieu",
+              "Activités principales"
+            ],
+            "rows": [
+              [
+                "Nord (vallée du fleuve Sénégal)",
+                "Fleuve et zones inondables",
+                "Culture de décrue, élevage, pêche"
+              ],
+              [
+                "Centre-ouest (entre Sénégal et Gambie)",
+                "Savane et littoral",
+                "Mil, arachide plus tard, pêche, artisanat"
+              ],
+              [
+                "Sud (Gambie, Casamance, Rio Geba)",
+                "Estuaires, mangroves, forêts",
+                "Riziculture, pêche, cire et miel"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "5e-hist-13-senegambie"
+      ]
+    },
+    {
+      "titre": "Un peuplement ancien et métissé",
+      "introduction": [
+        "Les hommes vivent en Sénégambie depuis la préhistoire. Entre le XIe et le XVIe siècle, de nouveaux groupes arrivent et se mêlent aux populations déjà installées."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Les traces d’un très ancien peuplement",
+          "contenu": [
+            "Les archéologues ont retrouvé en Sénégambie des **amas coquilliers**, c’est-à-dire d’immenses tas de coquillages laissés par des pêcheurs, notamment dans le delta du Saloum. Ils prouvent que des communautés vivaient de pêche et de ramassage bien avant l’arrivée des grands royaumes. On y trouve aussi des **mégalithes**, grandes pierres dressées ou cercles de pierres, à Sine Ngayène, Wanar au Sénégal et à Wassu en Gambie. Ces sites funéraires, qui datent de plus d’un millier d’années, ont été inscrits au patrimoine mondial de l’UNESCO.",
+            "Ces vestiges montrent que la Sénégambie n’était pas un espace vide : des sociétés organisées, capables de transporter et de dresser de lourdes pierres, y existaient déjà. Comme il n’y a pas d’écriture pour cette époque, les historiens s’appuient sur l’archéologie, sur la tradition orale et sur de rares textes arabes."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Les peuples sénégambiens",
+          "contenu": [
+            "Du XIe au XVIe siècle, des migrations venues du Nil, du Sahara, du Wagadou et du Mandé rencontrent les populations locales. De ces mélanges naissent les grands peuples actuels : les **Halpulaar** (Toucouleurs et Peuls) dans la vallée du fleuve Sénégal, les **Wolofs** au centre-ouest, les **Sérères** autour du Sine et du Saloum, les **Soninkés** à l’est, les **Mandingues** et les **Diolas** au sud, les **Bassaris** et d’autres groupes au sud-est.",
+            "Ces peuples ne vivent pas isolés : ils se marient entre eux, parlent souvent plusieurs langues et partagent des institutions comme la parenté à plaisanterie. Un même nom de famille, par exemple Diop, Fall ou Ndiaye, se retrouve dans plusieurs groupes, signe de ces anciens mélanges."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas la Sénégambie, espace historique, et le Sénégal actuel, qui est un État créé bien plus tard. Les royaumes du XIVe siècle ne respectent pas les frontières d’aujourd’hui. Évitez aussi de croire que chaque peuple a vécu seul dans son coin : les mélanges et les échanges sont la règle. Pour situer la région, citez toujours deux fleuves et une limite maritime."
+        }
+      ]
+    },
+    {
+      "titre": "Un découpage politique en trois grands pôles",
+      "introduction": [
+        "Du XIe au XVIe siècle, la vie politique de la Sénégambie s’organise autour de trois ensembles principaux. Chacun domine une partie de la région et a son histoire propre."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Le Tekrour et le Fouta, le Jolof et le Gaabu",
+          "contenu": [
+            "Au **nord**, dans la vallée du fleuve Sénégal, se trouve le **Tekrour**, puis le **Fouta Toro**, habité surtout par les Halpulaar. Au **centre-ouest**, l’**empire du Jolof** réunit plusieurs royaumes wolofs et sérères sous l’autorité d’un souverain appelé Bourba. Au **sud**, l’**empire du Gaabu**, né d’une province du Mali, domine la Gambie méridionale, la Casamance et le nord de l’actuelle Guinée-Bissau.",
+            "Ces trois ensembles se partagent la région sans que leurs limites soient toujours précises : les pouvoirs s’exercent sur des populations et sur des routes plus que sur des frontières tracées. Les trois chapitres suivants étudient chacun d’eux."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Placer les trois pôles",
+              "enonce": "Un élève doit situer sur une carte les trois pôles. Où place-t-il chacun ?",
+              "etapes": [
+                "Le Tekrour et le Fouta se trouvent au nord, le long du fleuve Sénégal.",
+                "Le Jolof est au centre-ouest, entre le fleuve Sénégal et la Gambie.",
+                "Le Gaabu se trouve au sud, vers la Casamance et le Rio Geba."
+              ],
+              "conclusion": "Les trois pôles se lisent du nord au sud : Tekrour et Fouta, Jolof, Gaabu."
+            }
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Pourquoi cette région est-elle un lieu d’échanges ?",
+          "contenu": [
+            "Les royaumes sénégambiens tirent profit de leur position. Ils reçoivent du nord le sel et les produits du Maghreb, et ils envoient vers le nord l’or, la cire, les peaux et le mil. Sur la côte, ils entrent en contact avec les navires portugais à partir de la fin du XVe siècle. Les fleuves Sénégal et Gambie permettent de remonter loin dans les terres, de sorte que les marchandises de l’intérieur arrivent jusqu’à l’océan.",
+            "Cette position de carrefour explique aussi les rivalités. Contrôler une rive, un gué ou une escale rapporte des taxes, et chaque royaume cherche à dominer les routes qui l’enrichissent. C’est une des clés pour comprendre la naissance puis l’éclatement des grands ensembles que nous allons étudier."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Délimiter la Sénégambie",
+      "enonce": "Citez deux fleuves et une limite maritime qui permettent de situer la Sénégambie.",
+      "corrige_etapes": [
+        "Le fleuve Sénégal borde la région au nord et le fleuve Gambie la traverse au centre.",
+        "L’océan Atlantique la limite à l’ouest.",
+        "On peut ajouter la Casamance et le Rio Geba au sud, et le Fouta-Djalon au sud-est."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Associer peuple et région",
+      "enonce": "Associez chaque peuple à sa région : Halpulaar, Wolofs, Diolas.",
+      "corrige_etapes": [
+        "Les Halpulaar vivent surtout dans la vallée du fleuve Sénégal, au nord.",
+        "Les Wolofs occupent le centre-ouest, entre le Sénégal et la Gambie.",
+        "Les Diolas vivent au sud, en Casamance, dans une région de riziculture."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calculer une durée",
+      "enonce": "Les mégalithes de Wanar ont plus de mille ans. Si une pierre date de l’an 900, quel âge a-t-elle en 2026 ?",
+      "corrige_etapes": [
+        "On calcule la différence : $2026 - 900 = 1126$ ans.",
+        "La pierre a donc environ mille cent ans.",
+        "Cela montre que la Sénégambie était peuplée bien avant les grands royaumes du Moyen Âge."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Le rôle des fleuves",
+      "enonce": "Expliquez pourquoi les fleuves sont si importants dans l’histoire de la Sénégambie.",
+      "corrige_etapes": [
+        "Ils servent de routes pour transporter les marchandises et les personnes vers l’intérieur et vers l’océan.",
+        "Ils fournissent l’eau et le limon qui permettent de cultiver et d’élever des troupeaux.",
+        "Ils marquent aussi des limites entre royaumes, ce qui en fait des enjeux de pouvoir."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Un peuplement métissé",
+      "enonce": "Montrez que les peuples sénégambiens se sont mélangés au fil des siècles.",
+      "corrige_etapes": [
+        "Des migrations venues du Nil, du Sahara, du Wagadou et du Mandé rencontrent les populations locales entre le XIe et le XVIe siècle.",
+        "Les peuples parlent souvent plusieurs langues et se marient entre eux.",
+        "Des noms de famille comme Diop, Fall ou Ndiaye se retrouvent dans plusieurs groupes, signe de ces mélanges."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Présenter la Sénégambie",
+      "enonce": "Sujet : présentez la Sénégambie du XIe au XVIe siècle (cadre géographique, peuplement, pôles politiques).",
+      "corrige_etapes": [
+        "Introduction : la Sénégambie est l’espace situé entre le fleuve Sénégal, le fleuve Gambie et les rivières du Sud, ouvert sur l’Atlantique.",
+        "Première partie : c’est un carrefour entre le Sahara, le Soudan et la forêt guinéenne, traversé par de grands fleuves qui servent de routes et de réserves d’eau.",
+        "Deuxième partie : elle est peuplée depuis très longtemps, comme le montrent les amas coquilliers et les mégalithes, puis par des migrations qui donnent les Halpulaar, Wolofs, Sérères, Mandingues, Diolas et d’autres.",
+        "Troisième partie : trois pôles la structurent, le Tekrour et le Fouta au nord, le Jolof au centre-ouest et le Gaabu au sud.",
+        "Conclusion : un espace de contacts et d’échanges, dont l’histoire se lit dans la diversité de ses peuples."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel fleuve borde la Sénégambie au nord ?",
+      "options": [
+        "Le fleuve Sénégal",
+        "Le Niger",
+        "Le Nil",
+        "Le Zambèze"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il forme la limite nord."
+    },
+    {
+      "question": "Quel fleuve traverse le centre de la Sénégambie ?",
+      "options": [
+        "Le fleuve Gambie",
+        "Le Congo",
+        "Le Rhin",
+        "Le Limpopo"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il se jette dans l’Atlantique."
+    },
+    {
+      "question": "Que désigne le mot Sénégambie ?",
+      "options": [
+        "L’espace entre les fleuves Sénégal et Gambie",
+        "Un seul royaume",
+        "Un désert",
+        "Une ville"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est le nom d’un espace géographique."
+    },
+    {
+      "question": "Que sont les amas coquilliers ?",
+      "options": [
+        "Des tas de coquillages laissés par des pêcheurs",
+        "Des mines d’or",
+        "Des tombeaux de rois",
+        "Des remparts"
+      ],
+      "correctIndex": 0,
+      "explanation": "On en trouve dans le delta du Saloum."
+    },
+    {
+      "question": "Que sont les mégalithes de Sine Ngayène et Wassu ?",
+      "options": [
+        "De grandes pierres dressées, sites funéraires",
+        "Des marchés",
+        "Des mosquées",
+        "Des forts portugais"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils sont inscrits au patrimoine mondial de l’UNESCO."
+    },
+    {
+      "question": "Quel peuple occupe surtout la vallée du fleuve Sénégal ?",
+      "options": [
+        "Les Halpulaar",
+        "Les Bassaris",
+        "Les Diolas",
+        "Les Vikings"
+      ],
+      "correctIndex": 0,
+      "explanation": "Toucouleurs et Peuls."
+    },
+    {
+      "question": "Quel ensemble domine le centre-ouest ?",
+      "options": [
+        "L’empire du Jolof",
+        "Le Gaabu",
+        "Le Ghana",
+        "L’empire byzantin"
+      ],
+      "correctIndex": 0,
+      "explanation": "Entre le Sénégal et la Gambie."
+    },
+    {
+      "question": "Où se trouve le Gaabu ?",
+      "options": [
+        "Au sud, vers la Casamance et le Rio Geba",
+        "Au nord du Sahara",
+        "En Égypte",
+        "Au Maroc"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il naît d’une province du Mali."
+    },
+    {
+      "question": "Quel massif donne naissance à plusieurs fleuves au sud-est ?",
+      "options": [
+        "Le Fouta-Djalon",
+        "L’Atlas",
+        "Le Hoggar",
+        "Les Alpes"
+      ],
+      "correctIndex": 0,
+      "explanation": "On l’appelle le château d’eau de l’Afrique de l’Ouest."
+    },
+    {
+      "question": "Comment les historiens étudient-ils ces époques sans écriture ?",
+      "options": [
+        "Par l’archéologie et la tradition orale",
+        "Par la télévision",
+        "Par des journaux",
+        "Par des photos"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils croisent plusieurs sources."
+    },
+    {
+      "question": "Pourquoi la Sénégambie est-elle un carrefour ?",
+      "options": [
+        "Elle touche le Sahara, le Soudan et la forêt",
+        "Elle est une île",
+        "Elle est isolée",
+        "Elle n’a pas de fleuves"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hommes et marchandises s’y croisent."
+    }
+  ],
+  "fiche_memo": [
+    "La Sénégambie est l’espace entre les fleuves Sénégal et Gambie, élargi à la Casamance et au Rio Geba.",
+    "Elle est bordée à l’ouest par l’Atlantique et rejoint le Fouta-Djalon au sud-est.",
+    "Amas coquilliers et mégalithes prouvent un peuplement très ancien.",
+    "Peuples : Halpulaar, Wolofs, Sérères, Soninkés, Mandingues, Diolas, Bassaris.",
+    "Trois pôles : Tekrour et Fouta (nord), Jolof (centre-ouest), Gaabu (sud).",
+    "Ne pas confondre Sénégambie historique et Sénégal actuel."
+  ],
+  "lexique": [
+    {
+      "terme": "Sénégambie",
+      "definition": "Espace situé entre les fleuves Sénégal et Gambie."
+    },
+    {
+      "terme": "Amas coquillier",
+      "definition": "Grand tas de coquillages laissé par d’anciens pêcheurs."
+    },
+    {
+      "terme": "Mégalithe",
+      "definition": "Grande pierre dressée, souvent funéraire."
+    },
+    {
+      "terme": "Halpulaar",
+      "definition": "Ensemble des peuples qui parlent le pulaar : Toucouleurs et Peuls."
+    },
+    {
+      "terme": "Estuaire",
+      "definition": "Embouchure large d’un fleuve dans la mer."
+    },
+    {
+      "terme": "Migration",
+      "definition": "Déplacement d’un groupe humain vers un autre lieu."
+    },
+    {
+      "terme": "Source archéologique",
+      "definition": "Trace matérielle du passé retrouvée dans le sol."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que la Sénégambie ?",
+      "back": "L’espace entre les fleuves Sénégal et Gambie."
+    },
+    {
+      "tag": "Peuple",
+      "front": "Qui vit dans la vallée du fleuve Sénégal ?",
+      "back": "Les Halpulaar."
+    },
+    {
+      "tag": "Site",
+      "front": "Où voit-on des mégalithes ?",
+      "back": "À Sine Ngayène, Wanar et Wassu."
+    },
+    {
+      "tag": "Pôle",
+      "front": "Quel empire domine le centre-ouest ?",
+      "back": "Le Jolof."
+    },
+    {
+      "tag": "Pôle",
+      "front": "Quel empire domine le sud ?",
+      "back": "Le Gaabu."
+    },
+    {
+      "tag": "Piège",
+      "front": "Sénégambie et Sénégal sont-ils identiques ?",
+      "back": "Non, le premier est un espace historique."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : La Sénégambie du XIe au XVIe siècle",
+  "resume_court": "Situer la Sénégambie entre le fleuve Sénégal, le fleuve Gambie et les rivières du Sud, comprendre comment ses peuples se sont installés et reconnaître les trois pôles politiques qui la structurent du XIe au XVIe siècle.",
+  "schemas": [
+    {
+      "id": "5e-hist-13-senegambie",
+      "titre": "Schéma : la Sénégambie et ses trois pôles",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la Sénégambie : le fleuve Sénégal au nord, le fleuve Gambie au centre, la Casamance et le Rio Geba au sud, l’océan Atlantique à l’ouest et le Fouta-Djalon au sud-est, avec trois pôles politiques : Tekrour et Fouta, Jolof, Gaabu\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La Sénégambie du XIe au XVIe siècle</text>\n  <rect x=\"15\" y=\"45\" width=\"110\" height=\"230\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"70\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Océan</text><text x=\"70\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Atlantique</text><text x=\"70\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">à l’ouest</text>\n  <rect x=\"145\" y=\"45\" width=\"420\" height=\"55\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"355\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Fleuve Sénégal (nord)</text><text x=\"355\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Tekrour puis Fouta Toro</text>\n  <rect x=\"145\" y=\"115\" width=\"420\" height=\"55\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"355\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Entre Sénégal et Gambie (centre-ouest)</text><text x=\"355\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Empire du Jolof</text>\n  <rect x=\"145\" y=\"185\" width=\"420\" height=\"90\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"355\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Fleuve Gambie, Casamance, Rio Geba (sud)</text><text x=\"355\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Empire du Gaabu, capitale Kansala</text><text x=\"355\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Rizières et mangroves</text>\n  <rect x=\"585\" y=\"45\" width=\"120\" height=\"230\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"645\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Fouta-Djalon</text><text x=\"645\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">au sud-est</text><text x=\"645\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Source des</text><text x=\"645\" y=\"136\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">fleuves</text>\n  <text x=\"360\" y=\"300\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Un carrefour entre le Sahara, le Soudan et la forêt guinéenne</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Le fleuve Sénégal borde la région au nord, où se trouvent le Tekrour puis le Fouta Toro."
+        },
+        {
+          "num": 2,
+          "label": "Entre le Sénégal et la Gambie s’étend l’empire du Jolof."
+        },
+        {
+          "num": 3,
+          "label": "Au sud, le Gaabu domine la Casamance, la Gambie méridionale et le Rio Geba."
+        }
+      ]
+    }
+  ]
+}
