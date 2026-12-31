@@ -156,6 +156,20 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Laver les légumes et les mains avant de manger",
+      "enonce": "Mariama achète des légumes frais au marché. Sa grand-mère lui dit de les laver soigneusement à l'eau propre, et de se laver les mains avec du savon avant de manger. Elle explique que l'ascaridiase est causée par un ver parasite, l'ascaris, dont les œufs se trouvent dans la terre et sur les mains ou les aliments souillés. Une femelle ascaris peut pondre environ $200\\,000$ œufs par jour (valeur arrondie).\n1) Comment une personne s'infecte-t-elle par l'ascaridiase ?\n2) Calcule le nombre d'œufs pondus par une femelle en $10$ jours.\n3) Pourquoi les œufs se retrouvent-ils dans le sol ?\n4) Cite trois mesures pour éviter cette maladie.",
+      "corrige_etapes": [
+        "1) En avalant des œufs d'ascaris : avec des mains sales, des légumes ou des fruits mal lavés, ou de l'eau souillée.",
+        "2) $200\\,000 \\times 10 = 2\\,000\\,000$ d'œufs en $10$ jours.",
+        "3) Les œufs sont rejetés avec les selles des personnes malades. Si elles font leurs besoins à l'air libre, les œufs contaminent le sol, puis l'eau et les légumes.",
+        "4) Se laver les mains avec du savon avant de manger et après les toilettes ; laver les légumes et les fruits à l'eau propre ; utiliser des latrines ; boire de l'eau saine ; se faire soigner et déparasiter les enfants.",
+        "Conclusion : l'hygiène des mains, des aliments et des toilettes protège contre l'ascaridiase."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

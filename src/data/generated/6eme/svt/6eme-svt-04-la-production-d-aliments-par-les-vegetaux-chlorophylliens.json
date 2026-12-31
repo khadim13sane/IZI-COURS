@@ -130,6 +130,21 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Approfondissement",
+      "titre": "Le test à l'eau iodée sur une feuille de gombo",
+      "enonce": "Dans un jardin de Dakar, une élève recouvre la moitié d'une feuille de gombo, encore sur la plante, avec du papier aluminium, et laisse l'autre moitié au soleil pendant deux jours. Elle détache ensuite la feuille, la plonge dans l'eau chaude, puis dans l'alcool pour la décolorer, et ajoute de l'eau iodée.\nRésultat : la partie restée au soleil devient bleu-noir ; la partie couverte reste jaune-brun.\n1) Quelle substance l'eau iodée colore-t-elle en bleu-noir ?\n2) Que révèle la partie bleu-noir ? Que révèle la partie jaune-brun ?\n3) Quel facteur varie entre les deux parties de la feuille ?\n4) Quelle conclusion peux-tu tirer sur les conditions nécessaires à la fabrication de cette substance ?\n5) Écris le bilan de la photosynthèse en mots.",
+      "corrige_etapes": [
+        "1) L'eau iodée colore l'amidon en bleu-noir.",
+        "2) La partie bleu-noir contient de l'amidon : la feuille en a fabriqué. La partie jaune-brun n'en contient pas.",
+        "3) Seule la lumière varie : une moitié est éclairée, l'autre est à l'obscurité.",
+        "4) La feuille fabrique l'amidon seulement quand elle est éclairée : la lumière est nécessaire à la photosynthèse (avec l'eau, le dioxyde de carbone et la chlorophylle).",
+        "5) Eau + dioxyde de carbone $\\xrightarrow{\\text{lumière, chlorophylle}}$ matière organique (sucres, amidon) + dioxygène.",
+        "Conclusion : les végétaux chlorophylliens fabriquent leurs aliments à la lumière."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

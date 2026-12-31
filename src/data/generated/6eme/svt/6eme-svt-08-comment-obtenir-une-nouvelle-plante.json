@@ -145,6 +145,20 @@
       ],
       "necessite_schema": true,
       "description_schema": "Schema chronologique numerote de 1 a 6 montrant l'evolution d'une graine d'arachide germant jusqu'a la jeune plantule."
+    },
+    {
+      "numero": 5,
+      "type": "Application",
+      "titre": "Le manioc se multiplie par boutures",
+      "enonce": "Dans la région de Kolda, un cultivateur ne sème pas de graines de manioc : il coupe des tiges en morceaux de $20\\text{ cm}$, appelés boutures, qu'il enfonce en terre à l'hivernage. Au bout de quelques semaines, des racines et de nouvelles feuilles apparaissent sur chaque bouture.\n1) Comment appelle-t-on ce mode d'obtention d'une nouvelle plante ? Quelle partie de la plante utilise-t-on ?\n2) Une tige de $1{,}20\\text{ m}$ est coupée en boutures de $20\\text{ cm}$. Combien de boutures obtient-il ? Combien avec $10$ tiges ?\n3) Pour que les boutures reprennent, quelles conditions faut-il réunir (eau, température, terre) ?\n4) Quel avantage a ce procédé par rapport au semis de graines, du point de vue de la ressemblance avec la plante mère ?",
+      "corrige_etapes": [
+        "1) C'est le bouturage, un mode de multiplication végétative : on utilise un morceau de tige.",
+        "2) $1{,}20\\text{ m} = 120\\text{ cm}$ ; $120 \\div 20 = 6$ boutures par tige. Avec $10$ tiges : $6 \\times 10 = 60$ boutures.",
+        "3) Il faut de l'humidité (l'hivernage fournit l'eau), une température chaude et une terre meuble qui laisse passer l'air.",
+        "4) Chaque bouture donne une plante identique à la plante mère (même rendement, mêmes qualités), et la plantation est plus rapide que celle issue de graines.",
+        "Conclusion : on peut obtenir une nouvelle plante sans graine."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

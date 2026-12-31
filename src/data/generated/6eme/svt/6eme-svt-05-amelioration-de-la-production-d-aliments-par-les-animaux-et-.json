@@ -119,6 +119,20 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Approfondissement",
+      "titre": "Deux troupeaux près de Dahra : lait et revenus",
+      "enonce": "À Dahra, dans la région de Louga, deux éleveurs possèdent chacun $10$ vaches. Le premier élève des vaches de race locale, nourries au pâturage, qui donnent en moyenne $3$ litres de lait par jour. Le second a des vaches de race améliorée, mieux nourries et soignées par un vétérinaire, qui donnent $12$ litres par jour. Le lait est vendu $400$ FCFA le litre (valeurs choisies pour l'exercice).\n1) Calcule la quantité de lait produite chaque jour par chaque troupeau.\n2) Calcule la recette journalière de chaque éleveur.\n3) De combien de FCFA la recette du second est-elle supérieure à celle du premier ?\n4) Cite trois façons d'améliorer la production de lait d'un troupeau.",
+      "corrige_etapes": [
+        "1) Premier troupeau : $10 \\times 3 = 30\\text{ L}$. Second troupeau : $10 \\times 12 = 120\\text{ L}$.",
+        "2) Premier : $30 \\times 400 = 12\\,000\\text{ FCFA}$. Second : $120 \\times 400 = 48\\,000\\text{ FCFA}$.",
+        "3) $48\\,000 - 12\\,000 = 36\\,000\\text{ FCFA}$ de plus par jour.",
+        "4) Choisir ou croiser des races plus productives, mieux nourrir les vaches (fourrage, compléments, eau à volonté), les soigner et les vacciner, bien traire et garder le lait propre.",
+        "Conclusion : le choix de la race, l'alimentation et les soins améliorent la production animale."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

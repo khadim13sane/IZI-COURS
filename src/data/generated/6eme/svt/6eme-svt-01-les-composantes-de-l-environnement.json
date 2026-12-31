@@ -132,6 +132,20 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Application",
+      "titre": "Le lac de Guiers : qui vit dans cet environnement ?",
+      "enonce": "Le lac de Guiers, dans le nord du Sénégal, fournit de l'eau à la ville de Dakar. Sur ses rives, on observe : l'eau du lac, le soleil, le sable, des roseaux, des tilapias, des pélicans, des pêcheurs, des vaches qui viennent boire, ainsi que l'air et la chaleur.\n1) Définis le mot « environnement ».\n2) Classe les éléments de la liste en deux colonnes : monde vivant (composantes biotiques) et monde non vivant (composantes abiotiques).\n3) Quelles composantes sont nécessaires à la vie des tilapias ?\n4) Les pêcheurs prélèvent trop de poissons. Quelles peuvent être les conséquences pour les pélicans ?",
+      "corrige_etapes": [
+        "1) L'environnement est l'ensemble des éléments vivants et non vivants qui entourent un être vivant et avec lesquels il est en relation.",
+        "2) - Monde vivant : roseaux, tilapias, pélicans, pêcheurs, vaches.\n- Monde non vivant : eau du lac, soleil, sable, air, chaleur.",
+        "3) Les tilapias ont besoin de l'eau (leur milieu de vie et leur source de dioxygène dissous), d'une température convenable, de lumière pour que les plantes et les algues se développent, et de nourriture (végétaux, petits animaux).",
+        "4) Les pélicans se nourrissent de poissons. S'il y a moins de poissons, ils trouvent moins de nourriture : ils peuvent partir ailleurs ou diminuer en nombre. Les êtres vivants d'un même milieu dépendent les uns des autres.",
+        "Conclusion : dans un environnement, les composantes vivantes et non vivantes sont reliées entre elles."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

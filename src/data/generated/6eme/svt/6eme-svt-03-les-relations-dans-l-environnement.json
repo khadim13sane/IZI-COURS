@@ -129,6 +129,21 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Approfondissement",
+      "titre": "Le Ferlo : zébus, hérons garde-bœufs et tiques",
+      "enonce": "Dans le Ferlo, des troupeaux de zébus pâturent la savane. On observe :\n- des hérons garde-bœufs qui marchent près des zébus et mangent les insectes que les animaux font sortir de l'herbe, ainsi que des tiques posées sur leur peau ;\n- des tiques accrochées à la peau des zébus, qui sucent leur sang ;\n- un lion qui chasse un jeune zébu isolé ;\n- des zébus qui broutent l'herbe.\n1) Pour chaque relation, indique qui mange qui ou qui profite de qui.\n2) Quelle relation est un parasitisme ? Justifie.\n3) Quelle relation est une prédation ? Justifie.\n4) Construis une chaîne alimentaire de quatre maillons avec ces êtres vivants (ajoute un végétal).\n5) Si une sécheresse fait disparaître l'herbe, que se passe-t-il pour les autres maillons ?",
+      "corrige_etapes": [
+        "1) Les hérons mangent les insectes et les tiques ; les tiques se nourrissent du sang des zébus ; le lion mange le zébu ; les zébus mangent l'herbe.",
+        "2) Les tiques sont des parasites : elles vivent sur le zébu et se nourrissent de son sang à ses dépens, sans le tuer tout de suite. Le héron qui mange les tiques rend service au zébu.",
+        "3) Le lion est un prédateur : il tue le zébu (sa proie) pour le manger.",
+        "4) Herbe $\\to$ zébu $\\to$ tique $\\to$ héron garde-bœufs ; ou encore herbe $\\to$ zébu $\\to$ lion. La flèche signifie « est mangé par ».",
+        "5) Sans herbe, les zébus manquent de nourriture et diminuent ; les tiques, les hérons et le lion, qui dépendent d'eux, diminuent aussi. Tout le réseau alimentaire est touché.",
+        "Conclusion : les êtres vivants d'un milieu sont reliés par des relations alimentaires."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

@@ -117,6 +117,20 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Les flaques d'un quartier de Pikine pendant l'hivernage",
+      "enonce": "Pendant l'hivernage, de nombreuses flaques d'eau restent plusieurs jours dans un quartier de Pikine. Les habitants constatent que les cas de paludisme augmentent. On suppose que chaque flaque d'eau stagnante donne naissance à $200$ moustiques adultes (valeur choisie pour l'exercice). Il y a $15$ flaques dans le quartier.\n1) Pourquoi les flaques d'eau stagnante favorisent-elles le paludisme ?\n2) Calcule le nombre de moustiques produits par les $15$ flaques.\n3) Les habitants comblent ou vident $12$ flaques. Calcule le nombre de moustiques produits ensuite et le pourcentage de diminution.\n4) Cite trois gestes de prévention du paludisme à la maison.",
+      "corrige_etapes": [
+        "1) Les femelles du moustique anophèle pondent dans l'eau stagnante : les larves s'y développent. Plus il y a de flaques, plus il y a de moustiques, et donc plus de piqûres qui transmettent le parasite (Plasmodium).",
+        "2) $15 \\times 200 = 3\\,000$ moustiques.",
+        "3) Il reste $15 - 12 = 3$ flaques : $3 \\times 200 = 600$ moustiques. Diminution : $\\dfrac{3\\,000 - 600}{3\\,000} = 0{,}8$, soit $80\\ \\%$.",
+        "4) Dormir sous une moustiquaire imprégnée, vider ou couvrir les récipients d'eau, combler les flaques et nettoyer les canaux, consulter vite un centre de santé en cas de fièvre.",
+        "Conclusion : supprimer les gîtes larvaires fait baisser le nombre de moustiques et les risques de paludisme."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

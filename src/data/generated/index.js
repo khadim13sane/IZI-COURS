@@ -131789,6 +131789,20 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": false,
         "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Application",
+        "titre": "Le lac de Guiers : qui vit dans cet environnement ?",
+        "enonce": "Le lac de Guiers, dans le nord du Sénégal, fournit de l'eau à la ville de Dakar. Sur ses rives, on observe : l'eau du lac, le soleil, le sable, des roseaux, des tilapias, des pélicans, des pêcheurs, des vaches qui viennent boire, ainsi que l'air et la chaleur.\n1) Définis le mot « environnement ».\n2) Classe les éléments de la liste en deux colonnes : monde vivant (composantes biotiques) et monde non vivant (composantes abiotiques).\n3) Quelles composantes sont nécessaires à la vie des tilapias ?\n4) Les pêcheurs prélèvent trop de poissons. Quelles peuvent être les conséquences pour les pélicans ?",
+        "corrige_etapes": [
+          "1) L'environnement est l'ensemble des éléments vivants et non vivants qui entourent un être vivant et avec lesquels il est en relation.",
+          "2) - Monde vivant : roseaux, tilapias, pélicans, pêcheurs, vaches.\n- Monde non vivant : eau du lac, soleil, sable, air, chaleur.",
+          "3) Les tilapias ont besoin de l'eau (leur milieu de vie et leur source de dioxygène dissous), d'une température convenable, de lumière pour que les plantes et les algues se développent, et de nourriture (végétaux, petits animaux).",
+          "4) Les pélicans se nourrissent de poissons. S'il y a moins de poissons, ils trouvent moins de nourriture : ils peuvent partir ailleurs ou diminuer en nombre. Les êtres vivants d'un même milieu dépendent les uns des autres.",
+          "Conclusion : dans un environnement, les composantes vivantes et non vivantes sont reliées entre elles."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -131995,6 +132009,20 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": true,
         "description_schema": "Schéma simplifié d'un étang montrant différents animaux numérotés dans leur milieu naturel."
+      },
+      {
+        "numero": 5,
+        "type": "Application",
+        "titre": "Les animaux du parc national du Niokolo-Koba",
+        "enonce": "Un guide du parc national du Niokolo-Koba (région de Tambacounda) présente à un groupe d'élèves des animaux observés dans le parc : un lion, un pélican, un varan, un tilapia, une grenouille, un criquet et un crabe d'eau douce.\n- Le lion a des poils et ses petits boivent du lait.\n- Le pélican a des plumes et des ailes.\n- Le varan a la peau couverte d'écailles sèches.\n- Le tilapia a des écailles et des nageoires.\n- La grenouille a la peau nue et humide.\n- Le criquet a le corps divisé en segments, trois paires de pattes et pas de squelette interne.\n- Le crabe a une carapace dure, cinq paires de pattes et pas de squelette interne.\n1) Quels animaux sont des vertébrés ? Lesquels sont des invertébrés ? Quel critère utilises-tu ?\n2) Range les vertébrés dans leur groupe : mammifères, oiseaux, reptiles, poissons, amphibiens.\n3) Parmi ces animaux, lesquels vivent surtout dans l'eau ? lesquels sur terre ?\n4) Associe chaque type de recouvrement du corps (poils, plumes, écailles sèches, écailles avec nageoires, peau nue) à son groupe.",
+        "corrige_etapes": [
+          "1) Le critère est la présence d'un squelette interne avec une colonne vertébrale. Vertébrés : lion, pélican, varan, tilapia, grenouille. Invertébrés : criquet et crabe.",
+          "2) Lion : mammifère. Pélican : oiseau. Varan : reptile. Tilapia : poisson. Grenouille : amphibien.",
+          "3) Surtout dans l'eau : tilapia, crabe d'eau douce (et le pélican s'y nourrit). Surtout sur terre : lion, varan, criquet. La grenouille vit dans les deux milieux (amphibien).",
+          "4) Le recouvrement du corps est un critère de classification : poils (mammifères), plumes (oiseaux), écailles sèches (reptiles), écailles et nageoires (poissons), peau nue et humide (amphibiens).",
+          "Conclusion : on classe les animaux avec des critères comme le squelette, le recouvrement du corps et le mode de reproduction."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -132220,6 +132248,21 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": false,
         "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Approfondissement",
+        "titre": "Le Ferlo : zébus, hérons garde-bœufs et tiques",
+        "enonce": "Dans le Ferlo, des troupeaux de zébus pâturent la savane. On observe :\n- des hérons garde-bœufs qui marchent près des zébus et mangent les insectes que les animaux font sortir de l'herbe, ainsi que des tiques posées sur leur peau ;\n- des tiques accrochées à la peau des zébus, qui sucent leur sang ;\n- un lion qui chasse un jeune zébu isolé ;\n- des zébus qui broutent l'herbe.\n1) Pour chaque relation, indique qui mange qui ou qui profite de qui.\n2) Quelle relation est un parasitisme ? Justifie.\n3) Quelle relation est une prédation ? Justifie.\n4) Construis une chaîne alimentaire de quatre maillons avec ces êtres vivants (ajoute un végétal).\n5) Si une sécheresse fait disparaître l'herbe, que se passe-t-il pour les autres maillons ?",
+        "corrige_etapes": [
+          "1) Les hérons mangent les insectes et les tiques ; les tiques se nourrissent du sang des zébus ; le lion mange le zébu ; les zébus mangent l'herbe.",
+          "2) Les tiques sont des parasites : elles vivent sur le zébu et se nourrissent de son sang à ses dépens, sans le tuer tout de suite. Le héron qui mange les tiques rend service au zébu.",
+          "3) Le lion est un prédateur : il tue le zébu (sa proie) pour le manger.",
+          "4) Herbe $\\to$ zébu $\\to$ tique $\\to$ héron garde-bœufs ; ou encore herbe $\\to$ zébu $\\to$ lion. La flèche signifie « est mangé par ».",
+          "5) Sans herbe, les zébus manquent de nourriture et diminuent ; les tiques, les hérons et le lion, qui dépendent d'eux, diminuent aussi. Tout le réseau alimentaire est touché.",
+          "Conclusion : les êtres vivants d'un milieu sont reliés par des relations alimentaires."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -132458,6 +132501,21 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": false,
         "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Approfondissement",
+        "titre": "Le test à l'eau iodée sur une feuille de gombo",
+        "enonce": "Dans un jardin de Dakar, une élève recouvre la moitié d'une feuille de gombo, encore sur la plante, avec du papier aluminium, et laisse l'autre moitié au soleil pendant deux jours. Elle détache ensuite la feuille, la plonge dans l'eau chaude, puis dans l'alcool pour la décolorer, et ajoute de l'eau iodée.\nRésultat : la partie restée au soleil devient bleu-noir ; la partie couverte reste jaune-brun.\n1) Quelle substance l'eau iodée colore-t-elle en bleu-noir ?\n2) Que révèle la partie bleu-noir ? Que révèle la partie jaune-brun ?\n3) Quel facteur varie entre les deux parties de la feuille ?\n4) Quelle conclusion peux-tu tirer sur les conditions nécessaires à la fabrication de cette substance ?\n5) Écris le bilan de la photosynthèse en mots.",
+        "corrige_etapes": [
+          "1) L'eau iodée colore l'amidon en bleu-noir.",
+          "2) La partie bleu-noir contient de l'amidon : la feuille en a fabriqué. La partie jaune-brun n'en contient pas.",
+          "3) Seule la lumière varie : une moitié est éclairée, l'autre est à l'obscurité.",
+          "4) La feuille fabrique l'amidon seulement quand elle est éclairée : la lumière est nécessaire à la photosynthèse (avec l'eau, le dioxyde de carbone et la chlorophylle).",
+          "5) Eau + dioxyde de carbone $\\xrightarrow{\\text{lumière, chlorophylle}}$ matière organique (sucres, amidon) + dioxygène.",
+          "Conclusion : les végétaux chlorophylliens fabriquent leurs aliments à la lumière."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -132662,6 +132720,20 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": false,
         "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Approfondissement",
+        "titre": "Deux troupeaux près de Dahra : lait et revenus",
+        "enonce": "À Dahra, dans la région de Louga, deux éleveurs possèdent chacun $10$ vaches. Le premier élève des vaches de race locale, nourries au pâturage, qui donnent en moyenne $3$ litres de lait par jour. Le second a des vaches de race améliorée, mieux nourries et soignées par un vétérinaire, qui donnent $12$ litres par jour. Le lait est vendu $400$ FCFA le litre (valeurs choisies pour l'exercice).\n1) Calcule la quantité de lait produite chaque jour par chaque troupeau.\n2) Calcule la recette journalière de chaque éleveur.\n3) De combien de FCFA la recette du second est-elle supérieure à celle du premier ?\n4) Cite trois façons d'améliorer la production de lait d'un troupeau.",
+        "corrige_etapes": [
+          "1) Premier troupeau : $10 \\times 3 = 30\\text{ L}$. Second troupeau : $10 \\times 12 = 120\\text{ L}$.",
+          "2) Premier : $30 \\times 400 = 12\\,000\\text{ FCFA}$. Second : $120 \\times 400 = 48\\,000\\text{ FCFA}$.",
+          "3) $48\\,000 - 12\\,000 = 36\\,000\\text{ FCFA}$ de plus par jour.",
+          "4) Choisir ou croiser des races plus productives, mieux nourrir les vaches (fourrage, compléments, eau à volonté), les soigner et les vacciner, bien traire et garder le lait propre.",
+          "Conclusion : le choix de la race, l'alimentation et les soins améliorent la production animale."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -132926,6 +132998,20 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": true,
         "description_schema": "Schéma comparatif d'une patte de canard et d'une patte de grenouille mettant en évidence les membranes interdigitales."
+      },
+      {
+        "numero": 6,
+        "type": "Approfondissement",
+        "titre": "Le thon et le dauphin au large de Saly",
+        "enonce": "Au large de Saly, sur la Petite-Côte, des pêcheurs voient un banc de thons et un dauphin qui nagent très vite. Le thon est un poisson ; le dauphin est un mammifère qui respire par des poumons et vient souvent à la surface. Tous deux ont un corps en forme de fuseau, une peau lisse et des nageoires. La queue du thon est verticale ; celle du dauphin est horizontale.\n1) Compare la forme du corps du thon et du dauphin. À quoi leur sert cette forme ?\n2) Ces deux animaux n'appartiennent pas au même groupe. Comment appelle-t-on ce phénomène de ressemblance entre animaux de groupes différents vivant dans le même milieu ?\n3) Quelle différence observes-tu dans leur manière de respirer ?\n4) Un dauphin nage à $36\\text{ km/h}$. Convertis cette vitesse en mètres par seconde puis calcule la distance parcourue en $30$ secondes.",
+        "corrige_etapes": [
+          "1) Les deux ont un corps fuselé (allongé, arrondi à l'avant, effilé à l'arrière). Cette forme réduit la résistance de l'eau et permet de nager vite avec moins d'effort.",
+          "2) C'est une adaptation convergente : des animaux de groupes différents ont des formes semblables parce qu'ils vivent dans le même milieu.",
+          "3) Le thon respire par des branchies dans l'eau, alors que le dauphin respire l'air avec des poumons et doit remonter à la surface.",
+          "4) $36\\text{ km/h} = \\dfrac{36\\,000}{3\\,600} = 10\\text{ m/s}$. En $30\\text{ s}$ : $10 \\times 30 = 300\\text{ m}$.",
+          "Conclusion : le milieu aquatique impose des adaptations au déplacement."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -133170,6 +133256,20 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": true,
         "description_schema": "Schema illustrant d'une part une levure avec un bourgeon lateral et d'autre part une bacterie coupant son cytoplasme en deux cellules egales."
+      },
+      {
+        "numero": 5,
+        "type": "Application",
+        "titre": "Observer l'oignon du marché au microscope",
+        "enonce": "Au laboratoire d'un collège de Thiès, des élèves observent la pellicule fine qui se trouve à l'intérieur d'une écaille d'oignon acheté au marché. Ils disposent d'un microscope avec un oculaire de grossissement $\\times 10$ et un objectif de grossissement $\\times 40$.\n1) Remets dans l'ordre les étapes de la préparation : (a) observer au microscope ; (b) déposer la pellicule dans une goutte d'eau sur une lame ; (c) détacher une pellicule de l'écaille ; (d) ajouter une goutte d'eau iodée ; (e) poser délicatement une lamelle.\n2) Calcule le grossissement total du microscope.\n3) Sur la photographie obtenue, une cellule mesure $4\\text{ cm}$ de long. Calcule sa longueur réelle en cm puis en mm.\n4) Les élèves observent aussi des cellules de la joue prélevées avec un coton-tige. Nomme deux éléments présents dans les cellules d'oignon et absents des cellules de joue.",
+        "corrige_etapes": [
+          "1) Ordre : (c) détacher la pellicule ; (b) la déposer dans une goutte d'eau sur la lame ; (d) ajouter l'eau iodée ; (e) poser la lamelle ; (a) observer.",
+          "2) Grossissement total $= 10 \\times 40 = 400$ : on observe $\\times 400$.",
+          "3) Longueur réelle $= \\dfrac{4}{400} = 0{,}01\\text{ cm}$, soit $0{,}1\\text{ mm}$.",
+          "4) Les cellules d'oignon (cellules végétales) ont une paroi rigide autour de la cellule et une grande vacuole ; les cellules de joue (cellules animales) n'en ont pas. Toutes deux ont un noyau et un cytoplasme.",
+          "Conclusion : tous les êtres vivants sont constitués de cellules."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -133432,6 +133532,20 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": true,
         "description_schema": "Schema chronologique numerote de 1 a 6 montrant l'evolution d'une graine d'arachide germant jusqu'a la jeune plantule."
+      },
+      {
+        "numero": 5,
+        "type": "Application",
+        "titre": "Le manioc se multiplie par boutures",
+        "enonce": "Dans la région de Kolda, un cultivateur ne sème pas de graines de manioc : il coupe des tiges en morceaux de $20\\text{ cm}$, appelés boutures, qu'il enfonce en terre à l'hivernage. Au bout de quelques semaines, des racines et de nouvelles feuilles apparaissent sur chaque bouture.\n1) Comment appelle-t-on ce mode d'obtention d'une nouvelle plante ? Quelle partie de la plante utilise-t-on ?\n2) Une tige de $1{,}20\\text{ m}$ est coupée en boutures de $20\\text{ cm}$. Combien de boutures obtient-il ? Combien avec $10$ tiges ?\n3) Pour que les boutures reprennent, quelles conditions faut-il réunir (eau, température, terre) ?\n4) Quel avantage a ce procédé par rapport au semis de graines, du point de vue de la ressemblance avec la plante mère ?",
+        "corrige_etapes": [
+          "1) C'est le bouturage, un mode de multiplication végétative : on utilise un morceau de tige.",
+          "2) $1{,}20\\text{ m} = 120\\text{ cm}$ ; $120 \\div 20 = 6$ boutures par tige. Avec $10$ tiges : $6 \\times 10 = 60$ boutures.",
+          "3) Il faut de l'humidité (l'hivernage fournit l'eau), une température chaude et une terre meuble qui laisse passer l'air.",
+          "4) Chaque bouture donne une plante identique à la plante mère (même rendement, mêmes qualités), et la plantation est plus rapide que celle issue de graines.",
+          "Conclusion : on peut obtenir une nouvelle plante sans graine."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -133661,6 +133775,20 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": false,
         "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Les flaques d'un quartier de Pikine pendant l'hivernage",
+        "enonce": "Pendant l'hivernage, de nombreuses flaques d'eau restent plusieurs jours dans un quartier de Pikine. Les habitants constatent que les cas de paludisme augmentent. On suppose que chaque flaque d'eau stagnante donne naissance à $200$ moustiques adultes (valeur choisie pour l'exercice). Il y a $15$ flaques dans le quartier.\n1) Pourquoi les flaques d'eau stagnante favorisent-elles le paludisme ?\n2) Calcule le nombre de moustiques produits par les $15$ flaques.\n3) Les habitants comblent ou vident $12$ flaques. Calcule le nombre de moustiques produits ensuite et le pourcentage de diminution.\n4) Cite trois gestes de prévention du paludisme à la maison.",
+        "corrige_etapes": [
+          "1) Les femelles du moustique anophèle pondent dans l'eau stagnante : les larves s'y développent. Plus il y a de flaques, plus il y a de moustiques, et donc plus de piqûres qui transmettent le parasite (Plasmodium).",
+          "2) $15 \\times 200 = 3\\,000$ moustiques.",
+          "3) Il reste $15 - 12 = 3$ flaques : $3 \\times 200 = 600$ moustiques. Diminution : $\\dfrac{3\\,000 - 600}{3\\,000} = 0{,}8$, soit $80\\ \\%$.",
+          "4) Dormir sous une moustiquaire imprégnée, vider ou couvrir les récipients d'eau, combler les flaques et nettoyer les canaux, consulter vite un centre de santé en cas de fièvre.",
+          "Conclusion : supprimer les gîtes larvaires fait baisser le nombre de moustiques et les risques de paludisme."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -133903,6 +134031,20 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": false,
         "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Laver les légumes et les mains avant de manger",
+        "enonce": "Mariama achète des légumes frais au marché. Sa grand-mère lui dit de les laver soigneusement à l'eau propre, et de se laver les mains avec du savon avant de manger. Elle explique que l'ascaridiase est causée par un ver parasite, l'ascaris, dont les œufs se trouvent dans la terre et sur les mains ou les aliments souillés. Une femelle ascaris peut pondre environ $200\\,000$ œufs par jour (valeur arrondie).\n1) Comment une personne s'infecte-t-elle par l'ascaridiase ?\n2) Calcule le nombre d'œufs pondus par une femelle en $10$ jours.\n3) Pourquoi les œufs se retrouvent-ils dans le sol ?\n4) Cite trois mesures pour éviter cette maladie.",
+        "corrige_etapes": [
+          "1) En avalant des œufs d'ascaris : avec des mains sales, des légumes ou des fruits mal lavés, ou de l'eau souillée.",
+          "2) $200\\,000 \\times 10 = 2\\,000\\,000$ d'œufs en $10$ jours.",
+          "3) Les œufs sont rejetés avec les selles des personnes malades. Si elles font leurs besoins à l'air libre, les œufs contaminent le sol, puis l'eau et les légumes.",
+          "4) Se laver les mains avec du savon avant de manger et après les toilettes ; laver les légumes et les fruits à l'eau propre ; utiliser des latrines ; boire de l'eau saine ; se faire soigner et déparasiter les enfants.",
+          "Conclusion : l'hygiène des mains, des aliments et des toilettes protège contre l'ascaridiase."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [

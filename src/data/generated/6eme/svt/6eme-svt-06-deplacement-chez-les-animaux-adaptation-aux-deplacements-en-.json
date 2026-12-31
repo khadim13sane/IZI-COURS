@@ -151,6 +151,20 @@
       ],
       "necessite_schema": true,
       "description_schema": "Schéma comparatif d'une patte de canard et d'une patte de grenouille mettant en évidence les membranes interdigitales."
+    },
+    {
+      "numero": 6,
+      "type": "Approfondissement",
+      "titre": "Le thon et le dauphin au large de Saly",
+      "enonce": "Au large de Saly, sur la Petite-Côte, des pêcheurs voient un banc de thons et un dauphin qui nagent très vite. Le thon est un poisson ; le dauphin est un mammifère qui respire par des poumons et vient souvent à la surface. Tous deux ont un corps en forme de fuseau, une peau lisse et des nageoires. La queue du thon est verticale ; celle du dauphin est horizontale.\n1) Compare la forme du corps du thon et du dauphin. À quoi leur sert cette forme ?\n2) Ces deux animaux n'appartiennent pas au même groupe. Comment appelle-t-on ce phénomène de ressemblance entre animaux de groupes différents vivant dans le même milieu ?\n3) Quelle différence observes-tu dans leur manière de respirer ?\n4) Un dauphin nage à $36\\text{ km/h}$. Convertis cette vitesse en mètres par seconde puis calcule la distance parcourue en $30$ secondes.",
+      "corrige_etapes": [
+        "1) Les deux ont un corps fuselé (allongé, arrondi à l'avant, effilé à l'arrière). Cette forme réduit la résistance de l'eau et permet de nager vite avec moins d'effort.",
+        "2) C'est une adaptation convergente : des animaux de groupes différents ont des formes semblables parce qu'ils vivent dans le même milieu.",
+        "3) Le thon respire par des branchies dans l'eau, alors que le dauphin respire l'air avec des poumons et doit remonter à la surface.",
+        "4) $36\\text{ km/h} = \\dfrac{36\\,000}{3\\,600} = 10\\text{ m/s}$. En $30\\text{ s}$ : $10 \\times 30 = 300\\text{ m}$.",
+        "Conclusion : le milieu aquatique impose des adaptations au déplacement."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

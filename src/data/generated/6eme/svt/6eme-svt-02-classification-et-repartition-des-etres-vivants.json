@@ -109,6 +109,20 @@
       ],
       "necessite_schema": true,
       "description_schema": "Schéma simplifié d'un étang montrant différents animaux numérotés dans leur milieu naturel."
+    },
+    {
+      "numero": 5,
+      "type": "Application",
+      "titre": "Les animaux du parc national du Niokolo-Koba",
+      "enonce": "Un guide du parc national du Niokolo-Koba (région de Tambacounda) présente à un groupe d'élèves des animaux observés dans le parc : un lion, un pélican, un varan, un tilapia, une grenouille, un criquet et un crabe d'eau douce.\n- Le lion a des poils et ses petits boivent du lait.\n- Le pélican a des plumes et des ailes.\n- Le varan a la peau couverte d'écailles sèches.\n- Le tilapia a des écailles et des nageoires.\n- La grenouille a la peau nue et humide.\n- Le criquet a le corps divisé en segments, trois paires de pattes et pas de squelette interne.\n- Le crabe a une carapace dure, cinq paires de pattes et pas de squelette interne.\n1) Quels animaux sont des vertébrés ? Lesquels sont des invertébrés ? Quel critère utilises-tu ?\n2) Range les vertébrés dans leur groupe : mammifères, oiseaux, reptiles, poissons, amphibiens.\n3) Parmi ces animaux, lesquels vivent surtout dans l'eau ? lesquels sur terre ?\n4) Associe chaque type de recouvrement du corps (poils, plumes, écailles sèches, écailles avec nageoires, peau nue) à son groupe.",
+      "corrige_etapes": [
+        "1) Le critère est la présence d'un squelette interne avec une colonne vertébrale. Vertébrés : lion, pélican, varan, tilapia, grenouille. Invertébrés : criquet et crabe.",
+        "2) Lion : mammifère. Pélican : oiseau. Varan : reptile. Tilapia : poisson. Grenouille : amphibien.",
+        "3) Surtout dans l'eau : tilapia, crabe d'eau douce (et le pélican s'y nourrit). Surtout sur terre : lion, varan, criquet. La grenouille vit dans les deux milieux (amphibien).",
+        "4) Le recouvrement du corps est un critère de classification : poils (mammifères), plumes (oiseaux), écailles sèches (reptiles), écailles et nageoires (poissons), peau nue et humide (amphibiens).",
+        "Conclusion : on classe les animaux avec des critères comme le squelette, le recouvrement du corps et le mode de reproduction."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

@@ -132,6 +132,20 @@
       ],
       "necessite_schema": true,
       "description_schema": "Schema illustrant d'une part une levure avec un bourgeon lateral et d'autre part une bacterie coupant son cytoplasme en deux cellules egales."
+    },
+    {
+      "numero": 5,
+      "type": "Application",
+      "titre": "Observer l'oignon du marché au microscope",
+      "enonce": "Au laboratoire d'un collège de Thiès, des élèves observent la pellicule fine qui se trouve à l'intérieur d'une écaille d'oignon acheté au marché. Ils disposent d'un microscope avec un oculaire de grossissement $\\times 10$ et un objectif de grossissement $\\times 40$.\n1) Remets dans l'ordre les étapes de la préparation : (a) observer au microscope ; (b) déposer la pellicule dans une goutte d'eau sur une lame ; (c) détacher une pellicule de l'écaille ; (d) ajouter une goutte d'eau iodée ; (e) poser délicatement une lamelle.\n2) Calcule le grossissement total du microscope.\n3) Sur la photographie obtenue, une cellule mesure $4\\text{ cm}$ de long. Calcule sa longueur réelle en cm puis en mm.\n4) Les élèves observent aussi des cellules de la joue prélevées avec un coton-tige. Nomme deux éléments présents dans les cellules d'oignon et absents des cellules de joue.",
+      "corrige_etapes": [
+        "1) Ordre : (c) détacher la pellicule ; (b) la déposer dans une goutte d'eau sur la lame ; (d) ajouter l'eau iodée ; (e) poser la lamelle ; (a) observer.",
+        "2) Grossissement total $= 10 \\times 40 = 400$ : on observe $\\times 400$.",
+        "3) Longueur réelle $= \\dfrac{4}{400} = 0{,}01\\text{ cm}$, soit $0{,}1\\text{ mm}$.",
+        "4) Les cellules d'oignon (cellules végétales) ont une paroi rigide autour de la cellule et une grande vacuole ; les cellules de joue (cellules animales) n'en ont pas. Toutes deux ont un noyau et un cytoplasme.",
+        "Conclusion : tous les êtres vivants sont constitués de cellules."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
