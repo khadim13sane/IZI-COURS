@@ -76,18 +76,18 @@ export async function activateMonerizPass(
   return r.count === 1 ? end : null;
 }
 
-/** Notification « Pass Daraji activé ». Un échec n'annule pas l'activation. */
+/** Notification « Pass Daradji activé ». Un échec n'annule pas l'activation. */
 export async function notifyPassActivated(
   prisma: PrismaClient,
   sub: { id: string; userId: string; plan: string; amountFcfa: number },
   end: Date,
 ): Promise<void> {
-  const label = isPlanId(sub.plan) ? PLANS[sub.plan].label : 'Pass Daraji';
+  const label = isPlanId(sub.plan) ? PLANS[sub.plan].label : 'Pass Daradji';
   try {
     await createNotification(prisma, {
       userId: sub.userId,
       type: 'PAYMENT_RECEIVED',
-      title: 'Pass Daraji activé',
+      title: 'Pass Daradji activé',
       body: `Ton ${label} est actif jusqu’au ${end.toLocaleDateString('fr-FR')}.`,
       data: { subscriptionId: sub.id, plan: sub.plan, amountFcfa: sub.amountFcfa },
       dedupeKey: `pass-activated:${sub.id}`,

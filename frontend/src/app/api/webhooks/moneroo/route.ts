@@ -118,11 +118,11 @@ export async function POST(req: NextRequest): Promise<NextResponse> {
         return r.count === 1;
       });
       if (activated) {
-        const label = isPlanId(sub.plan) ? PLANS[sub.plan].label : 'Pass Daraji';
+        const label = isPlanId(sub.plan) ? PLANS[sub.plan].label : 'Pass Daradji';
         await createNotification(prisma, {
           userId: sub.userId,
           type: 'PAYMENT_RECEIVED',
-          title: 'Pass Daraji activé',
+          title: 'Pass Daradji activé',
           body: `Ton ${label} est actif jusqu’au ${end.toLocaleDateString('fr-FR')}.`,
           data: { subscriptionId: subId, plan: sub.plan, amountFcfa: sub.amountFcfa },
           dedupeKey: `pass-activated:${subId}`,
