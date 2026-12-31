@@ -1,0 +1,494 @@
+{
+  "id": "6eme-ang-04-jobs",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 4,
+  "titre_chapitre": "Les métiers : que font-ils ?",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Nommer des métiers.",
+    "Employer a et an devant un métier.",
+    "Conjuguer le présent simple avec he, she, it.",
+    "Poser et répondre aux questions sur le métier."
+  ],
+  "prerequis": [
+    "Connaître to be.",
+    "Savoir se présenter."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "« She is ... nurse. »",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "—"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nurse commence par un son consonne : a."
+    },
+    {
+      "question": "« He ... fish. »",
+      "options": [
+        "catch",
+        "catchs",
+        "catches",
+        "catching"
+      ],
+      "correctIndex": 2,
+      "explanation": "Catch + es avec he."
+    },
+    {
+      "question": "« Farmer » means:",
+      "options": [
+        "pêcheur",
+        "cultivateur",
+        "tailleur",
+        "chauffeur"
+      ],
+      "correctIndex": 1,
+      "explanation": "Farmer : cultivateur."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Le vocabulaire des métiers",
+      "introduction": [
+        "Autour de nous, au Sénégal, chacun a un métier : l’enseignant à l’école, le pêcheur au port de Joal, le cultivateur dans les champs de mil, le chauffeur de car rapide à Dakar. Pour en parler en anglais, il faut connaître le vocabulaire et une règle importante sur l’article."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les métiers et l’article",
+          "contenu": [
+            "Voici les métiers à connaître : **a teacher** (un enseignant), **a doctor** (un médecin), **a nurse** (un infirmier, une infirmière), **a farmer** (un cultivateur), **a fisherman** (un pêcheur), **a tailor** (un tailleur), **a baker** (un boulanger), **a driver** (un chauffeur), **a trader** (un commerçant), **a policeman** (un policier), **an engineer** (un ingénieur), **a student** (un élève, un étudiant).",
+            "En français, on dit « Elle est enseignante » sans article. En anglais, l’**article est obligatoire** devant le nom d’un métier au singulier : « She is **a** teacher. » On emploie **a** devant un son consonne (a doctor, a nurse) et **an** devant un son voyelle (an engineer, an electrician). Au pluriel, on ne met pas d’article : « They are teachers. »",
+            "Pour dire que l’on travaille quelque part, on emploie **work** et la préposition **at** ou **in** : « My mother works **in** a hospital. » « My uncle works **at** the port. » « The teacher works **at** school. » Pour dire ce que l’on fait : « A baker **makes** bread. » « A tailor **makes** clothes. » « A fisherman **catches** fish. »"
+          ],
+          "attention": "Méthode et pièges fréquents : n’oubliez jamais l’article devant un métier au singulier : « She is a nurse », et non « She is nurse ». Choisissez a ou an d’après le son et non la lettre : an engineer, mais a university. Au pluriel, il n’y a pas d’article : « They are farmers ».",
+          "tableau": {
+            "titre": "Métiers et actions",
+            "headers": [
+              "Métier",
+              "Traduction",
+              "Action"
+            ],
+            "rows": [
+              [
+                "a teacher",
+                "un enseignant",
+                "He teaches English."
+              ],
+              [
+                "a nurse",
+                "une infirmière",
+                "She helps patients."
+              ],
+              [
+                "a farmer",
+                "un cultivateur",
+                "He grows millet."
+              ],
+              [
+                "a fisherman",
+                "un pêcheur",
+                "He catches fish."
+              ],
+              [
+                "a tailor",
+                "un tailleur",
+                "She makes dresses."
+              ],
+              [
+                "a driver",
+                "un chauffeur",
+                "He drives a bus."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Où et comment ils travaillent",
+          "contenu": [
+            "Chaque métier a son lieu de travail : **a school** (une école), **a hospital** (un hôpital), **a farm** ou **a field** (une ferme, un champ), **the port** (le port), **a market** (un marché), **a shop** (une boutique), **a garage** (un garage), **a bakery** (une boulangerie). On peut décrire en deux phrases : « My father is a farmer. He works in the fields near Kaolack. » « Mrs Ndiaye is a nurse. She works in a hospital in Dakar. »",
+            "Voici un dialogue entre deux élèves. Awa : « What does your mother do ? » Ibra : « She is a nurse. She works in a hospital in Dakar. » Awa : « Does she work at night ? » Ibra : « Yes, she does. She sometimes works at night, but she doesn’t work on Sunday. And your father ? » Awa : « He is a driver. He drives a bus between Dakar and Saint-Louis. » On remarque les réponses courtes : « Yes, she does » et « No, she doesn’t ».",
+            "On peut aussi dire ce que l’on aime ou non dans un métier avec des adjectifs simples : **easy** (facile), **difficult** (difficile), **interesting** (intéressant), **tiring** (fatigant), **useful** (utile). « A teacher’s job is interesting but tiring. » « A farmer’s job is difficult, but it is very useful for everybody. »"
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6a-04-metiers"
+      ]
+    },
+    {
+      "titre": "Le présent simple à la troisième personne",
+      "introduction": [
+        "Pour dire ce qu’une personne fait **habituellement**, on emploie le **présent simple**. Avec he, she et it, le verbe change."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "La règle du -s et du -es",
+          "contenu": [
+            "Avec **I, you, we, they**, le verbe ne change pas : « I work », « they work ». Avec **he, she, it**, on ajoute **-s** : « He work**s** », « She drive**s** », « It rain**s** ». Quand le verbe se termine par **-ch, -sh, -s, -x ou -o**, on ajoute **-es** : « He teach**es** », « She wash**es** », « He go**es** », « She do**es** ». Quand le verbe se termine par **consonne + y**, on remplace y par **-ies** : « study » devient « She stud**ies** ». Le verbe **have** devient **has**.",
+            "Pour dire **à quelle fréquence** on fait une chose, on emploie des adverbes que l’on place **avant le verbe** (mais après to be) : **always** (toujours), **usually** (d’habitude), **often** (souvent), **sometimes** (parfois), **never** (jamais). « My father **always** gets up at five. » « The nurse **sometimes** works at night. » « He **never** works on Sunday. » Avec never, le verbe est affirmatif : « He never works », et non « He doesn’t never work ».",
+            "Pour la **négation**, on emploie **doesn’t** (does not) avec he, she, it, suivi du verbe **sans -s** : « He **doesn’t work** on Sunday. » Pour la **question**, on emploie **Does** au début : « **Does** she **teach** English ? — Yes, she **does**. / No, she **doesn’t**. » Avec I, you, we, they, on emploie **don’t** et **Do**.",
+            "Pour demander le métier, on dit : « **What does your father do ?** » (Que fait ton père ?), et l’on répond « He **is** a fisherman. » Le premier **do** est un auxiliaire, le second un verbe. Pour demander où il travaille : « **Where does he work ?** — He works at the port. »"
+          ],
+          "attention": "Méthode et pièges fréquents : le -s de la troisième personne disparaît après does et doesn’t : on dit « Does he work ? » et non « Does he works ? ». N’oubliez pas le -es après ch, sh, s, x et o : he teaches, she goes. Enfin, pour la profession, la question est « What does he do ? » mais la réponse emploie to be : « He is a driver ».",
+          "tableau": {
+            "titre": "Présent simple avec he, she, it",
+            "headers": [
+              "Terminaison du verbe",
+              "Règle",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "cas général",
+                "+ s",
+                "work → works"
+              ],
+              [
+                "ch, sh, s, x, o",
+                "+ es",
+                "teach → teaches ; go → goes"
+              ],
+              [
+                "consonne + y",
+                "ies",
+                "study → studies"
+              ],
+              [
+                "have",
+                "has",
+                "She has a shop."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Un portrait de métier",
+          "contenu": [
+            "Voici un petit texte modèle : « My uncle Ibrahima is a fisherman. He lives in Joal. He gets up at five o’clock and he goes to the sea with his boat. He catches fish and he sells it at the market. He doesn’t work on Friday. He likes his job, but he says it is tiring. » Ce texte emploie l’article a, le présent simple, le -s, le -es et la négation en doesn’t. Pour écrire un texte semblable, on présente d’abord le métier, puis le lieu, puis les actions de la journée."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Écrire une phrase sur un métier",
+              "enonce": "Décrivez le métier de Mme Ba, enseignante à Thiès, qui enseigne les mathématiques.",
+              "etapes": [
+                "On dit le métier avec l’article : She is a teacher.",
+                "On dit le lieu : She works at a school in Thiès.",
+                "On dit l’action avec le -es ou -s : She teaches maths."
+              ],
+              "conclusion": "« Mrs Ba is a teacher. She works at a school in Thiès and she teaches maths. »"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "A ou an",
+      "enonce": "Complétez avec a ou an : 1) She is ... doctor. 2) He is ... engineer. 3) My mother is ... teacher. 4) He is ... electrician.",
+      "corrige_etapes": [
+        "1) a doctor : son consonne. 2) an engineer : son voyelle.",
+        "3) a teacher : son consonne. 4) an electrician : son voyelle.",
+        "On choisit a ou an d’après le son qui suit, et l’article est obligatoire devant un métier."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Mettre le verbe à la bonne forme",
+      "enonce": "Complétez : 1) He (work) in a shop. 2) She (teach) maths. 3) My father (go) to the port. 4) She (study) English.",
+      "corrige_etapes": [
+        "1) He works : cas général, + s. 2) She teaches : ch, + es.",
+        "3) My father goes : o, + es. 4) She studies : consonne + y, ies.",
+        "Avec he, she, it, on ajoute -s, -es ou -ies selon la fin du verbe."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Poser les questions",
+      "enonce": "Posez la question et répondez : le père d’Awa est cultivateur et travaille dans les champs de Kaolack.",
+      "corrige_etapes": [
+        "« What does Awa’s father do ? — He is a farmer. »",
+        "« Where does he work ? — He works in the fields near Kaolack. »",
+        "La question emploie does et le verbe sans -s ; la réponse emploie to be pour le métier, puis works avec -s."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Forme négative",
+      "enonce": "Mettez à la forme négative : 1) She works on Sunday. 2) He teaches French. 3) The baker sells fish.",
+      "corrige_etapes": [
+        "1) She doesn’t work on Sunday.",
+        "2) He doesn’t teach French. 3) The baker doesn’t sell fish.",
+        "Doesn’t est suivi du verbe sans -s : le s passe sur l’auxiliaire does."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Corriger les erreurs",
+      "enonce": "Corrigez : 1) She is nurse. 2) He work at the port. 3) Does she works here ?",
+      "corrige_etapes": [
+        "1) She is a nurse : article obligatoire devant le métier.",
+        "2) He works at the port : -s avec he. 3) Does she work here ? : pas de -s après does.",
+        "On vérifie l’article, le -s de la troisième personne et l’auxiliaire does."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Le métier de mon parent",
+      "enonce": "Sujet : écrivez huit phrases sur le métier d’un membre de votre famille ou d’un voisin. Dites son métier, son lieu de travail, deux actions de sa journée (au présent simple, avec -s ou -es), une négation et une phrase sur ce que vous aimez dans ce métier.",
+      "corrige_etapes": [
+        "Modèle : « My aunt Fatou is a trader. She works at the market in Kaolack. She sells vegetables and she goes to the market at six o’clock. She doesn’t work on Sunday. I like her job because it is useful. »",
+        "On vérifie : a devant le métier, -s et -es avec she, doesn’t + verbe de base, un lieu du Sénégal.",
+        "Le texte doit rester simple et suivre l’ordre métier, lieu, actions, avis."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "« She is ... teacher. »",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "one"
+      ],
+      "correctIndex": 0,
+      "explanation": "A teacher."
+    },
+    {
+      "question": "« He is ... engineer. »",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "two"
+      ],
+      "correctIndex": 1,
+      "explanation": "An engineer."
+    },
+    {
+      "question": "« A fisherman » signifie :",
+      "options": [
+        "un cultivateur",
+        "un pêcheur",
+        "un boulanger",
+        "un chauffeur"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pêcheur."
+    },
+    {
+      "question": "« She ... English. »",
+      "options": [
+        "teach",
+        "teachs",
+        "teaches",
+        "teaching"
+      ],
+      "correctIndex": 2,
+      "explanation": "Teaches : -es."
+    },
+    {
+      "question": "« He ... to the port. »",
+      "options": [
+        "go",
+        "goes",
+        "gos",
+        "going"
+      ],
+      "correctIndex": 1,
+      "explanation": "Goes."
+    },
+    {
+      "question": "« She ... English. » (study)",
+      "options": [
+        "studys",
+        "studies",
+        "studyes",
+        "study"
+      ],
+      "correctIndex": 1,
+      "explanation": "Studies."
+    },
+    {
+      "question": "Quelle phrase est correcte ?",
+      "options": [
+        "Does he works ?",
+        "Does he work ?",
+        "Do he work ?",
+        "Does he working ?"
+      ],
+      "correctIndex": 1,
+      "explanation": "Does + base."
+    },
+    {
+      "question": "« What does your father do ? » demande :",
+      "options": [
+        "son âge",
+        "son métier",
+        "son nom",
+        "son pays"
+      ],
+      "correctIndex": 1,
+      "explanation": "Son métier."
+    },
+    {
+      "question": "Négation de « He works » :",
+      "options": [
+        "He doesn’t works.",
+        "He doesn’t work.",
+        "He don’t work.",
+        "He not work."
+      ],
+      "correctIndex": 1,
+      "explanation": "Doesn’t work."
+    },
+    {
+      "question": "« Have » avec she devient :",
+      "options": [
+        "haves",
+        "has",
+        "have",
+        "having"
+      ],
+      "correctIndex": 1,
+      "explanation": "Has."
+    },
+    {
+      "question": "Où met-on le -s de la troisième personne ?",
+      "options": [
+        "Après does",
+        "Sur le verbe sans does",
+        "Sur le pronom",
+        "Nulle part"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sans does."
+    }
+  ],
+  "fiche_memo": [
+    "Article obligatoire devant un métier au singulier : a ou an.",
+    "Présent simple : he, she, it + verbe + s ou es ou ies.",
+    "Does / doesn’t + verbe de base : le s disparaît.",
+    "What does he do ? He is a… (réponse avec to be).",
+    "Where does he work ? He works at / in…",
+    "Au pluriel : They are teachers (sans article)."
+  ],
+  "lexique": [
+    {
+      "terme": "Job",
+      "definition": "Métier, travail."
+    },
+    {
+      "terme": "Work",
+      "definition": "Travailler."
+    },
+    {
+      "terme": "Farmer",
+      "definition": "Cultivateur."
+    },
+    {
+      "terme": "Fisherman",
+      "definition": "Pêcheur."
+    },
+    {
+      "terme": "Tailor",
+      "definition": "Tailleur."
+    },
+    {
+      "terme": "Port",
+      "definition": "Port."
+    },
+    {
+      "terme": "Hospital",
+      "definition": "Hôpital."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Règle",
+      "front": "Article devant un métier ?",
+      "back": "Obligatoire : a ou an."
+    },
+    {
+      "tag": "Règle",
+      "front": "Verbe teach avec she ?",
+      "back": "Teaches."
+    },
+    {
+      "tag": "Règle",
+      "front": "Verbe study avec he ?",
+      "back": "Studies."
+    },
+    {
+      "tag": "Formule",
+      "front": "Comment demander le métier ?",
+      "back": "What does he do ?"
+    },
+    {
+      "tag": "Piège",
+      "front": "Does he work ou works ?",
+      "back": "Does he work."
+    },
+    {
+      "tag": "Mot",
+      "front": "Que signifie a trader ?",
+      "back": "Un commerçant."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Se présenter et vivre à l’école",
+  "resume_court": "Nommer les métiers courants au Sénégal, employer les articles a et an devant un métier, conjuguer le présent simple à la troisième personne avec -s ou -es, et poser les questions What does he do et Where does she work.",
+  "schemas": [
+    {
+      "id": "6a-04-metiers",
+      "titre": "Schéma : les métiers et le présent simple",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des métiers et du présent simple à la troisième personne : l’article a ou an devant le métier, le verbe prend un s avec he, she, it, et la question What does he do\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les métiers et le présent simple</text>\n  <rect x=\"20\" y=\"40\" width=\"330\" height=\"100\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"185\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Article obligatoire</text>\n  <text x=\"185\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-style=\"italic\">She is a teacher.</text><text x=\"185\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-style=\"italic\">He is an engineer.</text><text x=\"185\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">a + consonne · an + voyelle</text>\n  <rect x=\"370\" y=\"40\" width=\"330\" height=\"100\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"535\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">he / she / it + s</text>\n  <text x=\"535\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-style=\"italic\">He works. She drives.</text><text x=\"535\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-style=\"italic\">He teaches. She goes.</text><text x=\"535\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">-es après ch, sh, s, o, x</text>\n  <rect x=\"20\" y=\"160\" width=\"680\" height=\"124\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Parler d’un métier</text>\n  <text x=\"360\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-style=\"italic\">What does your father do ?</text>\n  <text x=\"360\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-style=\"italic\">He is a fisherman. He catches fish.</text>\n  <text x=\"360\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-style=\"italic\">Where does he work ?  →  He works at the port.</text>\n  <text x=\"360\" y=\"274\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" fill=\"#E85D3F\" font-weight=\"700\">après does, le verbe reste sans s</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "L’article a ou an est obligatoire devant un métier au singulier."
+        },
+        {
+          "num": 2,
+          "label": "Avec he, she, it, le verbe prend -s ou -es."
+        },
+        {
+          "num": 3,
+          "label": "Après does, le verbe reste à la forme de base, sans -s."
+        }
+      ]
+    }
+  ]
+}

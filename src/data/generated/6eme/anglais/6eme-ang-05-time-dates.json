@@ -1,0 +1,485 @@
+{
+  "id": "6eme-ang-05-time-dates",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 5,
+  "titre_chapitre": "L’heure, les jours, les mois et les dates",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Dire l’heure en anglais.",
+    "Nommer les jours et les mois.",
+    "Dire et écrire une date.",
+    "Employer at, on et in avec le temps."
+  ],
+  "prerequis": [
+    "Connaître les nombres.",
+    "Connaître to be."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "3:15 is:",
+      "options": [
+        "quarter to three",
+        "quarter past three",
+        "half past three",
+        "three o’clock"
+      ],
+      "correctIndex": 1,
+      "explanation": "Quarter past three."
+    },
+    {
+      "question": "« I have English ... Monday. »",
+      "options": [
+        "at",
+        "on",
+        "in",
+        "to"
+      ],
+      "correctIndex": 1,
+      "explanation": "On devant un jour."
+    },
+    {
+      "question": "Which is correct?",
+      "options": [
+        "monday",
+        "Monday",
+        "MONday",
+        "monDay"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les jours prennent une majuscule."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Dire l’heure",
+      "introduction": [
+        "Un élève doit connaître l’heure pour son emploi du temps : à quelle heure commence le cours d’anglais ? À quelle heure sonne la récréation ? L’anglais dit l’heure d’une manière particulière avec les mots past et to."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "What time is it ?",
+          "contenu": [
+            "Pour demander l’heure, on dit **What time is it ?** ou **What’s the time ?** Pour répondre, on commence par **It is** ou **It’s**. Pour une heure pile, on ajoute **o’clock** : « It’s eight **o’clock**. » (Il est huit heures.) Pour les minutes, on emploie **past** (« et ») jusqu’à la demi-heure, puis **to** (« moins ») ensuite.",
+            "**Quarter** signifie « quart » et **half** « demi ». Donc 8:15 se dit « **quarter past** eight », 8:30 « **half past** eight », 8:45 « **quarter to** nine ». Les autres minutes : 8:10 « ten **past** eight », 8:20 « twenty **past** eight », 8:40 « twenty **to** nine », 8:50 « ten **to** nine ». Avec **to**, on nomme l’heure **suivante** : 8:45 est « quarter to **nine** ».",
+            "On peut aussi dire l’heure de manière numérique : 8:25 « eight twenty-five », 9:05 « nine oh five ». À l’oral, on précise souvent le moment avec **a.m.** (avant midi, ante meridiem) et **p.m.** (après midi, post meridiem) : « 7:30 **a.m.** » est le matin, « 3 **p.m.** » est l’après-midi. Midi se dit **noon** et minuit **midnight**."
+          ],
+          "attention": "Méthode et pièges fréquents : avec past, on garde l’heure actuelle (quarter past eight) ; avec to, on prend l’heure suivante (quarter to nine). On n’écrit pas « quarter to eight » pour 8:45. Enfin, o’clock ne s’emploie que pour une heure pile : on ne dit pas « eight fifteen o’clock ».",
+          "tableau": {
+            "titre": "Dire l’heure",
+            "headers": [
+              "Heure",
+              "En anglais",
+              "Remarque"
+            ],
+            "rows": [
+              [
+                "8:00",
+                "It’s eight o’clock.",
+                "o’clock pour l’heure pile"
+              ],
+              [
+                "8:15",
+                "It’s quarter past eight.",
+                "past : et"
+              ],
+              [
+                "8:30",
+                "It’s half past eight.",
+                "half : demi"
+              ],
+              [
+                "8:45",
+                "It’s quarter to nine.",
+                "to : moins, heure suivante"
+              ],
+              [
+                "12:00",
+                "It’s noon.",
+                "noon : midi"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "L’heure dans la journée de l’élève",
+          "contenu": [
+            "Pour parler de l’emploi du temps, on dit : « School **starts at** half past seven. » « Break time is **at** ten o’clock. » « Lunch is **at** twelve. » « I get up **at** six and I go to bed **at** nine. » On emploie toujours **at** devant une heure. Pour demander à quelle heure : « **What time** does the English class start ? — It starts at nine. »",
+            "Pour parler de la durée, on emploie **from … to** : « School is **from** half past seven **to** one o’clock. » Pour dire combien de temps dure une activité : « The English lesson lasts **one hour**. » (une heure) ; « The break lasts **fifteen minutes**. » On dit aussi **every day** (tous les jours), **every Monday** (tous les lundis) : « We have sport **every Friday** at ten. » Pour l’emploi du temps, on dit **timetable** : « Look at the timetable : we have maths at eight and French at nine. »",
+            "Un petit dialogue : Fatou : « What time is it, Moussa ? » Moussa : « It’s ten to eight. » Fatou : « Oh no ! The class starts at eight. We are late ! » Moussa : « Don’t worry. It’s only quarter to eight on my watch. » On voit ainsi comment l’heure s’emploie dans les conversations réelles. Pour dire en retard : **late** ; en avance : **early** ; à l’heure : **on time**."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6a-05-heure"
+      ]
+    },
+    {
+      "titre": "Les jours, les mois et les dates",
+      "introduction": [
+        "Pour parler du calendrier scolaire, on emploie les jours, les mois et les nombres ordinaux. Les jours et les mois prennent toujours une majuscule en anglais."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Jours et mois",
+          "contenu": [
+            "Les jours de la semaine sont : **Monday** (lundi), **Tuesday** (mardi), **Wednesday** (mercredi), **Thursday** (jeudi), **Friday** (vendredi), **Saturday** (samedi), **Sunday** (dimanche). Au Sénégal, la semaine d’école va du lundi au samedi matin selon les établissements. Les mois sont : **January**, **February**, **March**, **April**, **May**, **June**, **July**, **August**, **September**, **October**, **November**, **December**.",
+            "Les quatre saisons sont **spring** (printemps), **summer** (été), **autumn** (automne) et **winter** (hiver) ; au Sénégal, on parle surtout de **the dry season** (la saison sèche) et **the rainy season** (la saison des pluies). Pour demander le jour : « **What day is it today ?** — It is Wednesday. »"
+          ],
+          "attention": "Méthode et pièges fréquents : les jours et les mois prennent toujours une majuscule : Monday, October. Ne confondez pas les prépositions : at pour l’heure, on pour le jour, in pour le mois. On dit donc « on Monday at eight », mais « in October ».",
+          "tableau": {
+            "titre": "Choisir at, on ou in",
+            "headers": [
+              "Préposition",
+              "Emploi",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "at",
+                "une heure précise",
+                "at 7:30, at noon"
+              ],
+              [
+                "on",
+                "un jour, une date",
+                "on Monday, on April 4th"
+              ],
+              [
+                "in",
+                "un mois, une saison, une année",
+                "in October, in 2026"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Dire la date",
+          "contenu": [
+            "Pour demander la date, on dit **What is the date today ?** On répond avec un **nombre ordinal** : « It is **the fourth of April** » ou « It is **April the fourth** ». À l’écrit, on peut noter « April 4th » ou « 4th April ». Les ordinaux sont : 1st first, 2nd second, 3rd third, 4th fourth, 5th fifth, jusqu’à 31st thirty-first.",
+            "Pour la date de naissance : « I was born **on** the twelfth of June, **in** 2014. » Pour une fête : « Independence Day is **on** the fourth of April. » (la fête de l’Indépendance du Sénégal a lieu le 4 avril). Pour Noël : « Christmas is **on** December the twenty-fifth. » Pour parler d’un événement de l’année scolaire : « The school year starts **in** October. »",
+            "Pour parler d’une fête religieuse ou nationale, on emploie les mêmes prépositions. « Tabaski is **in** the summer this year. » « Independence Day is **on** the fourth of April. » « Labour Day is **on** May the first. » Pour dire « demain » et « hier », on emploie **tomorrow** et **yesterday** : « Yesterday was Sunday ; today is Monday ; tomorrow is Tuesday. » Pour dire la semaine prochaine : **next week** ; la semaine dernière : **last week**. Avec next et last, on n’emploie ni at, ni on, ni in.",
+            "Voici un paragraphe modèle : « Today is Monday, the fifth of May. It is half past seven. School starts at eight. We have English on Monday and Thursday. Our holidays are in July and August. » On voit la combinaison de l’heure, du jour, de la date et des prépositions at, on et in."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Choisir la bonne préposition",
+              "enonce": "Complétez : « The party is ... Saturday ... six o’clock ... June. »",
+              "etapes": [
+                "Saturday est un jour : on.",
+                "Six o’clock est une heure : at.",
+                "June est un mois : in."
+              ],
+              "conclusion": "« The party is on Saturday at six o’clock in June. »"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Dire l’heure",
+      "enonce": "Écrivez l’heure en lettres : 1) 7:00 ; 2) 7:15 ; 3) 7:30 ; 4) 7:45.",
+      "corrige_etapes": [
+        "1) It’s seven o’clock. 2) It’s quarter past seven.",
+        "3) It’s half past seven. 4) It’s quarter to eight.",
+        "Avec to, on nomme l’heure suivante : 7:45 se dit quarter to eight."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "At, on ou in",
+      "enonce": "Complétez : 1) I have maths ... Tuesday. 2) School starts ... eight. 3) My birthday is ... May. 4) It is ... 2026.",
+      "corrige_etapes": [
+        "1) on Tuesday : un jour. 2) at eight : une heure.",
+        "3) in May : un mois. 4) in 2026 : une année.",
+        "At pour l’heure, on pour le jour ou la date, in pour le mois ou l’année."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Les majuscules",
+      "enonce": "Corrigez : 1) we have english on monday. 2) my birthday is in april.",
+      "corrige_etapes": [
+        "1) We have English on Monday : majuscule à la phrase, à English et à Monday.",
+        "2) My birthday is in April : majuscule à My et à April.",
+        "Les jours, les mois, les langues et la première lettre d’une phrase prennent une majuscule."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Écrire une date",
+      "enonce": "Écrivez en toutes lettres : 1) le 4 avril ; 2) le 21 mai ; 3) le 3 mars.",
+      "corrige_etapes": [
+        "1) the fourth of April (April the fourth).",
+        "2) the twenty-first of May. 3) the third of March.",
+        "On emploie les nombres ordinaux et une majuscule au mois."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Mon emploi du temps",
+      "enonce": "Écrivez trois phrases sur votre journée avec des heures : lever, début des cours, repas.",
+      "corrige_etapes": [
+        "Modèle : « I get up at six o’clock. School starts at half past seven. Lunch is at one o’clock. »",
+        "On vérifie la préposition at devant chaque heure et la bonne formule past ou to.",
+        "Chaque phrase doit avoir un sujet et un verbe, au présent simple."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Une journée à l’école",
+      "enonce": "Sujet : décrivez en huit phrases une journée d’école au Sénégal. Donnez le jour, la date, au moins quatre heures différentes (dont quarter past et quarter to) et employez at, on et in.",
+      "corrige_etapes": [
+        "Modèle : « Today is Tuesday, the fifth of May. I get up at six o’clock. School starts at half past seven. We have English at quarter past nine. Break is at ten. Lunch is at quarter to one. In the afternoon, I go home at four. »",
+        "On vérifie : le jour avec une majuscule, la date ordinale, at devant les heures, on devant le jour, past et to correctement employés.",
+        "Le texte doit rester cohérent et suivre l’ordre de la journée."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "« It’s quarter past eight » signifie :",
+      "options": [
+        "8 h 15",
+        "8 h 45",
+        "7 h 45",
+        "8 h 30"
+      ],
+      "correctIndex": 0,
+      "explanation": "Quarter past : et quart."
+    },
+    {
+      "question": "« It’s half past two » signifie :",
+      "options": [
+        "2 h 30",
+        "1 h 30",
+        "3 h 30",
+        "2 h 15"
+      ],
+      "correctIndex": 0,
+      "explanation": "Half past : et demie."
+    },
+    {
+      "question": "« Quarter to nine » :",
+      "options": [
+        "9 h 15",
+        "8 h 45",
+        "8 h 15",
+        "9 h 45"
+      ],
+      "correctIndex": 1,
+      "explanation": "Quarter to nine : 8 h 45."
+    },
+    {
+      "question": "« We have English ... Monday. »",
+      "options": [
+        "at",
+        "on",
+        "in",
+        "to"
+      ],
+      "correctIndex": 1,
+      "explanation": "On devant un jour."
+    },
+    {
+      "question": "« School starts ... eight. »",
+      "options": [
+        "on",
+        "in",
+        "at",
+        "to"
+      ],
+      "correctIndex": 2,
+      "explanation": "At devant une heure."
+    },
+    {
+      "question": "« My birthday is ... May. »",
+      "options": [
+        "on",
+        "at",
+        "in",
+        "to"
+      ],
+      "correctIndex": 2,
+      "explanation": "In devant un mois."
+    },
+    {
+      "question": "Quelle écriture est correcte ?",
+      "options": [
+        "monday",
+        "Monday",
+        "MONday",
+        "monday."
+      ],
+      "correctIndex": 1,
+      "explanation": "Majuscule."
+    },
+    {
+      "question": "« 2nd » se dit :",
+      "options": [
+        "twond",
+        "second",
+        "twoth",
+        "secund"
+      ],
+      "correctIndex": 1,
+      "explanation": "Second."
+    },
+    {
+      "question": "« Noon » signifie :",
+      "options": [
+        "minuit",
+        "midi",
+        "soir",
+        "matin"
+      ],
+      "correctIndex": 1,
+      "explanation": "Noon : midi."
+    },
+    {
+      "question": "« What day is it today ? » demande :",
+      "options": [
+        "l’heure",
+        "le jour",
+        "le mois",
+        "l’année"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le jour."
+    },
+    {
+      "question": "« Late » signifie :",
+      "options": [
+        "en avance",
+        "en retard",
+        "à l’heure",
+        "tôt"
+      ],
+      "correctIndex": 1,
+      "explanation": "Late : en retard."
+    }
+  ],
+  "fiche_memo": [
+    "What time is it ? It’s eight o’clock.",
+    "Past jusqu’à 30 minutes ; to après, avec l’heure suivante.",
+    "Quarter = quart ; half = demi ; noon = midi.",
+    "At + heure ; on + jour, date ; in + mois, année.",
+    "Jours et mois : toujours une majuscule.",
+    "Dates : nombres ordinaux, the fourth of April."
+  ],
+  "lexique": [
+    {
+      "terme": "Clock",
+      "definition": "Horloge."
+    },
+    {
+      "terme": "Watch",
+      "definition": "Montre."
+    },
+    {
+      "terme": "Late",
+      "definition": "En retard."
+    },
+    {
+      "terme": "Early",
+      "definition": "En avance, tôt."
+    },
+    {
+      "terme": "Week",
+      "definition": "Semaine."
+    },
+    {
+      "terme": "Month",
+      "definition": "Mois."
+    },
+    {
+      "terme": "Holiday",
+      "definition": "Vacances, jour férié."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Formule",
+      "front": "Comment demander l’heure ?",
+      "back": "What time is it ?"
+    },
+    {
+      "tag": "Règle",
+      "front": "8:45 en anglais ?",
+      "back": "Quarter to nine."
+    },
+    {
+      "tag": "Règle",
+      "front": "Préposition devant une heure ?",
+      "back": "At."
+    },
+    {
+      "tag": "Règle",
+      "front": "Préposition devant un jour ?",
+      "back": "On."
+    },
+    {
+      "tag": "Règle",
+      "front": "Préposition devant un mois ?",
+      "back": "In."
+    },
+    {
+      "tag": "Règle",
+      "front": "Jours et mois : majuscule ?",
+      "back": "Oui, toujours."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Se présenter et vivre à l’école",
+  "resume_court": "Demander et dire l’heure avec past et to, nommer les jours et les mois avec une majuscule, dire une date avec les nombres ordinaux, et choisir entre les prépositions at, on et in pour situer un événement dans le temps.",
+  "schemas": [
+    {
+      "id": "6a-05-heure",
+      "titre": "Schéma : l’heure, les jours et les prépositions de temps",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma pour dire l’heure en anglais avec past et to, et les prépositions at pour une heure, on pour un jour ou une date, in pour un mois ou une année\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">L’heure, les jours et les dates</text>\n  <rect x=\"20\" y=\"40\" width=\"330\" height=\"118\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"185\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">L’heure : past et to</text>\n  <text x=\"185\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">8:00  eight o’clock</text><text x=\"185\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">8:15  quarter past eight</text><text x=\"185\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">8:30  half past eight</text><text x=\"185\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">8:45  quarter to nine</text>\n  <rect x=\"370\" y=\"40\" width=\"330\" height=\"118\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"535\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les prépositions de temps</text>\n  <text x=\"535\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">at + heure : at 7:30</text><text x=\"535\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">on + jour, date : on Monday</text><text x=\"535\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">in + mois, année : in May</text>\n  <rect x=\"20\" y=\"176\" width=\"680\" height=\"108\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"198\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les jours et les mois commencent par une majuscule</text>\n  <text x=\"360\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Monday  Tuesday  Wednesday  Thursday  Friday  Saturday  Sunday</text>\n  <text x=\"360\" y=\"246\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">January  February  March  April  May  June  July  August</text>\n  <text x=\"360\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-style=\"italic\">What time is it ?   What is the date today ?</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Past pour les minutes jusqu’à la demi-heure, to ensuite avec l’heure suivante."
+        },
+        {
+          "num": 2,
+          "label": "At devant une heure, on devant un jour ou une date, in devant un mois ou une année."
+        },
+        {
+          "num": 3,
+          "label": "Jours et mois commencent par une majuscule."
+        }
+      ]
+    }
+  ]
+}

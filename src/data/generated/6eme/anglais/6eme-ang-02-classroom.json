@@ -1,0 +1,474 @@
+{
+  "id": "6eme-ang-02-classroom",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 2,
+  "titre_chapitre": "À l’école : ma salle de classe",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Nommer les objets de la classe et les couleurs.",
+    "Comprendre les consignes du professeur.",
+    "Employer this, that, these et those.",
+    "Situer un objet avec in, on et under."
+  ],
+  "prerequis": [
+    "Savoir se présenter.",
+    "Connaître to be au présent."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "What is « a ruler » in French?",
+      "options": [
+        "un stylo",
+        "une règle",
+        "un sac",
+        "un livre"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ruler : règle."
+    },
+    {
+      "question": "Which word shows a plural object near you?",
+      "options": [
+        "this",
+        "that",
+        "these",
+        "those"
+      ],
+      "correctIndex": 2,
+      "explanation": "These : pluriel proche."
+    },
+    {
+      "question": "« The pen is ... the bag. »",
+      "options": [
+        "on",
+        "in",
+        "under",
+        "is"
+      ],
+      "correctIndex": 1,
+      "explanation": "In : dans."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Les objets, les couleurs et les consignes",
+      "introduction": [
+        "Dans une classe de 6ème au Sénégal, le professeur d’anglais donne souvent ses consignes dans la langue qu’il enseigne. Pour suivre le cours, il faut connaître les objets de la classe, les couleurs et les verbes d’ordre les plus courants."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Objets et couleurs",
+          "contenu": [
+            "Voici les objets que l’on trouve sur une table d’élève : **a pen** (un stylo), **a pencil** (un crayon), **a ruler** (une règle), **a book** (un livre), **a notebook** (un cahier), **a bag** (un sac), **an eraser** (une gomme). Dans la salle : **a desk** (un bureau, une table), **a chair** (une chaise), **the board** (le tableau), **a door** (une porte), **a window** (une fenêtre).",
+            "Pour dire la couleur, on emploie **to be** et on place l’adjectif de couleur **avant le nom** : « My pen **is blue**. » mais « a **blue** pen ». Les couleurs principales sont : **red** (rouge), **blue** (bleu), **green** (vert), **yellow** (jaune), **black** (noir), **white** (blanc), **orange** (orange), **brown** (marron). En anglais, l’adjectif ne change **jamais** : « a red pen », « two red pens ».",
+            "Pour parler d’un objet pour la première fois, on emploie **a** devant un son consonne (**a** book, **a** desk) et **an** devant un son voyelle (**an** eraser, **an** orange pen). Pour parler d’un objet précis que tout le monde connaît, on emploie **the** : « Look at **the** board. »"
+          ],
+          "attention": "Méthode et pièges fréquents : l’adjectif de couleur se place avant le nom (a blue pen, et non « a pen blue ») et ne prend jamais de -s au pluriel (two blue pens). On dit a devant un son consonne et an devant un son voyelle : an eraser, a ruler.",
+          "tableau": {
+            "titre": "Vocabulaire de la classe",
+            "headers": [
+              "Mot anglais",
+              "Traduction",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "a pen / a pencil",
+                "un stylo / un crayon",
+                "My pen is blue."
+              ],
+              [
+                "a book / a notebook",
+                "un livre / un cahier",
+                "Open your notebook."
+              ],
+              [
+                "a ruler / an eraser",
+                "une règle / une gomme",
+                "I have an eraser."
+              ],
+              [
+                "the board / a desk",
+                "le tableau / un bureau",
+                "Look at the board."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les consignes à l’impératif",
+          "contenu": [
+            "Pour donner un ordre ou une consigne, l’anglais emploie l’**impératif** : on utilise le verbe seul, sans pronom. « **Stand up** ! » (Levez-vous !), « **Sit down** ! » (Asseyez-vous !), « **Open** your books ! » (Ouvrez vos livres !), « **Close** the door ! » (Fermez la porte !), « **Listen** ! » (Écoutez !), « **Look** at the board ! » (Regardez le tableau !), « **Write** your name ! » (Écrivez votre nom !), « **Repeat** ! » (Répétez !).",
+            "Pour dire de **ne pas** faire quelque chose, on ajoute **Don’t** devant le verbe : « **Don’t talk** ! » (Ne parlez pas !), « **Don’t run** ! » (Ne courez pas !), « **Don’t open** the window ! » Pour être poli, on ajoute **please** : « Open your books, **please**. » Pour répondre à un ordre, on dit « **Yes, sir** » ou « **Yes, madam** »."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Donner une consigne",
+              "enonce": "Comment dire à un camarade de ne pas parler et d’écouter le professeur ?",
+              "etapes": [
+                "On emploie l’impératif négatif : Don’t + verbe.",
+                "On emploie l’impératif affirmatif pour l’autre ordre.",
+                "On ajoute please pour être poli."
+              ],
+              "conclusion": "« Don’t talk, please. Listen to the teacher ! »"
+            }
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6a-02-classe"
+      ]
+    },
+    {
+      "titre": "Montrer et situer un objet",
+      "introduction": [
+        "Pour dire de quel objet on parle et où il se trouve, on emploie les démonstratifs et les prépositions de lieu."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "This, that, these, those",
+          "contenu": [
+            "Les démonstratifs changent selon la **distance** et le **nombre**. Pour un objet **proche** de soi, on dit **this** au singulier (**This** pen is blue) et **these** au pluriel (**These** pens are blue). Pour un objet **éloigné**, on dit **that** au singulier (**That** door is green) et **those** au pluriel (**Those** chairs are old).",
+            "Pour parler de ce que l’on a dans son sac, on dit **I have** (j’ai) : « I have a notebook and two pencils in my bag. » On peut aussi demander poliment un objet à un camarade : « **Can I have your ruler, please ?** » (Puis-je avoir ta règle ?) La réponse est « **Yes, here you are** » (oui, tiens) ou « **Sorry, I don’t have a ruler** ». Pour remercier, on dit « Thank you » et l’on répond « You are welcome » (de rien).",
+            "Avant d’entrer en cours, un élève peut dire : « May I come in, sir ? » (Puis-je entrer, monsieur ?). Le professeur répond « Yes, come in » ou « Sit down, please ». À la fin du cours, on range ses affaires : « Close your notebook and put your pen in your bag. » Ces phrases de la vie de classe reviennent chaque jour : il faut les apprendre par cœur. Pour s’entraîner, on peut les répéter à voix haute avec un camarade, l’un donnant la consigne et l’autre l’exécutant, puis on échange les rôles.",
+            "Quand on pose une question, on dit : « **What is this ?** — It is a notebook. » « **What are these ?** — They are pencils. » Au singulier, on répond avec **it** ; au pluriel, avec **they**. Avec les démonstratifs, le verbe to be s’accorde : this **is**, that **is**, these **are**, those **are**."
+          ],
+          "attention": "Méthode et pièges fréquents : this et that sont singuliers, these et those sont pluriels. On dit « These books are new », jamais « These book is new ». Pour distinguer proche et éloigné, pensez au mot « here » (ici) pour this et these, et « there » (là-bas) pour that et those.",
+          "tableau": {
+            "titre": "Les démonstratifs",
+            "headers": [
+              "",
+              "Singulier",
+              "Pluriel"
+            ],
+            "rows": [
+              [
+                "Proche",
+                "this book",
+                "these books"
+              ],
+              [
+                "Éloigné",
+                "that door",
+                "those doors"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "In, on, under",
+          "contenu": [
+            "Les prépositions de lieu indiquent où se trouve un objet. **In** signifie « dans » : « The pen is **in** the bag. » **On** signifie « sur » : « The book is **on** the desk. » **Under** signifie « sous » : « The cat is **under** the chair. » Pour demander où se trouve un objet, on dit : « **Where is** my ruler ? » ou au pluriel « **Where are** my books ? » La réponse commence par It is ou They are : « It is on the desk. »",
+            "Voici une description d’une salle de classe de Kaolack : « This is my classroom. There is a big board on the wall. My desk is near the window. My bag is under my chair and my notebook is on the desk. Those chairs are old, but these desks are new. » Ce paragraphe réunit le vocabulaire, les démonstratifs et les prépositions du chapitre."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Traduire les objets",
+      "enonce": "Traduisez en anglais : 1) un stylo bleu ; 2) une gomme ; 3) deux règles vertes.",
+      "corrige_etapes": [
+        "1) a blue pen : adjectif avant le nom, article a.",
+        "2) an eraser : an devant un son voyelle. 3) two green rulers : l’adjectif ne prend pas de -s.",
+        "L’adjectif est invariable et se place devant le nom."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Compléter avec this, that, these, those",
+      "enonce": "Complétez : 1) (proche, un livre) ... book is mine. 2) (loin, deux portes) ... doors are green. 3) (proche, deux sacs) ... bags are new.",
+      "corrige_etapes": [
+        "1) This book is mine : proche et singulier.",
+        "2) Those doors are green : loin et pluriel. 3) These bags are new : proche et pluriel.",
+        "On regarde la distance puis le nombre."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Situer les objets",
+      "enonce": "Complétez avec in, on ou under : 1) The pen is ... the bag. 2) The book is ... the desk. 3) The cat is ... the chair.",
+      "corrige_etapes": [
+        "1) in : dans le sac. 2) on : sur le bureau.",
+        "3) under : sous la chaise.",
+        "In veut dire dans (the pen is in the bag), on veut dire sur (the book is on the desk) et under veut dire sous (the cat is under the chair)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Donner des consignes",
+      "enonce": "Écrivez trois consignes que le professeur peut donner en classe, dont une négative.",
+      "corrige_etapes": [
+        "Modèles : « Open your books, please. » « Listen to me. » « Don’t talk. »",
+        "Une consigne négative commence par Don’t suivi du verbe de base.",
+        "L’impératif n’a pas de pronom sujet : on utilise le verbe seul, et on peut ajouter please à la fin pour rester poli."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Corriger les erreurs",
+      "enonce": "Corrigez : 1) a pen blue. 2) These book is new. 3) Two reds pens.",
+      "corrige_etapes": [
+        "1) a blue pen : l’adjectif se met avant le nom.",
+        "2) This book is new ou These books are new : accord du démonstratif et du nom. 3) Two red pens : l’adjectif est invariable.",
+        "On vérifie l’ordre adjectif-nom, l’accord et l’absence de -s sur l’adjectif."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Décrire ma classe",
+      "enonce": "Sujet : décrivez votre salle de classe en six phrases. Employez au moins deux couleurs, this ou that, these ou those, et deux prépositions (in, on, under). Citez le nom d’une ville du Sénégal.",
+      "corrige_etapes": [
+        "Modèle : « This is my classroom in Saint-Louis. The board is black. That door is green. My bag is under my chair. These notebooks are on my desk and my blue pen is in my bag. »",
+        "On vérifie : le vocabulaire de la classe, les couleurs placées avant le nom, l’accord this ou that et these ou those, les prépositions.",
+        "Le texte doit contenir des phrases complètes avec le verbe to be."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "« A ruler » signifie :",
+      "options": [
+        "une gomme",
+        "une règle",
+        "un sac",
+        "un cahier"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ruler : règle."
+    },
+    {
+      "question": "Quelle phrase est correcte ?",
+      "options": [
+        "a pen blue",
+        "a blue pen",
+        "a blues pen",
+        "blue a pen"
+      ],
+      "correctIndex": 1,
+      "explanation": "Adjectif avant le nom."
+    },
+    {
+      "question": "« Stand up ! » signifie :",
+      "options": [
+        "Asseyez-vous",
+        "Levez-vous",
+        "Écoutez",
+        "Écrivez"
+      ],
+      "correctIndex": 1,
+      "explanation": "Stand up : levez-vous."
+    },
+    {
+      "question": "« Don’t talk ! » signifie :",
+      "options": [
+        "Parlez",
+        "Ne parlez pas",
+        "Écoutez",
+        "Répétez"
+      ],
+      "correctIndex": 1,
+      "explanation": "Don’t : ne pas."
+    },
+    {
+      "question": "Pour un objet proche au singulier :",
+      "options": [
+        "that",
+        "this",
+        "these",
+        "those"
+      ],
+      "correctIndex": 1,
+      "explanation": "This."
+    },
+    {
+      "question": "Pour des objets éloignés au pluriel :",
+      "options": [
+        "this",
+        "that",
+        "these",
+        "those"
+      ],
+      "correctIndex": 3,
+      "explanation": "Those."
+    },
+    {
+      "question": "« The book is ... the desk. »",
+      "options": [
+        "in",
+        "on",
+        "under",
+        "at"
+      ],
+      "correctIndex": 1,
+      "explanation": "On : sur."
+    },
+    {
+      "question": "« The cat is ... the chair » (sous) :",
+      "options": [
+        "in",
+        "on",
+        "under",
+        "next"
+      ],
+      "correctIndex": 2,
+      "explanation": "Under."
+    },
+    {
+      "question": "Complétez : « ... pens are red. »",
+      "options": [
+        "This",
+        "That",
+        "These",
+        "It"
+      ],
+      "correctIndex": 2,
+      "explanation": "These : pluriel."
+    },
+    {
+      "question": "On dit :",
+      "options": [
+        "an pen",
+        "a eraser",
+        "an eraser",
+        "an ruler"
+      ],
+      "correctIndex": 2,
+      "explanation": "An devant un son voyelle."
+    },
+    {
+      "question": "« Two reds pens » est :",
+      "options": [
+        "correct",
+        "faux : two red pens",
+        "faux : two pens reds",
+        "faux : red two pens"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’adjectif est invariable."
+    }
+  ],
+  "fiche_memo": [
+    "a pen, a ruler ; an eraser : a devant consonne, an devant voyelle.",
+    "La couleur est un adjectif placé avant le nom et invariable.",
+    "Impératif : le verbe seul ; Don’t + verbe pour interdire.",
+    "This / these : proche ; that / those : éloigné.",
+    "This et that au singulier ; these et those au pluriel.",
+    "In (dans), on (sur), under (sous)."
+  ],
+  "lexique": [
+    {
+      "terme": "Desk",
+      "definition": "Bureau, table d’élève."
+    },
+    {
+      "terme": "Board",
+      "definition": "Tableau."
+    },
+    {
+      "terme": "Door",
+      "definition": "Porte."
+    },
+    {
+      "terme": "Window",
+      "definition": "Fenêtre."
+    },
+    {
+      "terme": "Colour",
+      "definition": "Couleur."
+    },
+    {
+      "terme": "Listen",
+      "definition": "Écouter."
+    },
+    {
+      "terme": "Open",
+      "definition": "Ouvrir."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Mot",
+      "front": "Comment dit-on « un sac » ?",
+      "back": "A bag."
+    },
+    {
+      "tag": "Règle",
+      "front": "Où place-t-on la couleur ?",
+      "back": "Avant le nom : a blue pen."
+    },
+    {
+      "tag": "Règle",
+      "front": "Impératif négatif ?",
+      "back": "Don’t + verbe."
+    },
+    {
+      "tag": "Règle",
+      "front": "Objets proches au pluriel ?",
+      "back": "These."
+    },
+    {
+      "tag": "Règle",
+      "front": "Objets éloignés au singulier ?",
+      "back": "That."
+    },
+    {
+      "tag": "Mot",
+      "front": "Que signifie under ?",
+      "back": "Sous."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Se présenter et vivre à l’école",
+  "resume_court": "Nommer les objets et les couleurs de la classe, comprendre et donner des consignes à l’impératif, montrer un objet avec this, that, these et those, et le situer avec in, on et under.",
+  "schemas": [
+    {
+      "id": "6a-02-classe",
+      "titre": "Schéma : this, that, these, those et les prépositions",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la classe : this et these pour ce qui est proche, that et those pour ce qui est éloigné, et les prépositions in, on et under\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Montrer et situer un objet</text>\n  <rect x=\"20\" y=\"40\" width=\"330\" height=\"100\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"185\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Proche : this / these</text>\n  <text x=\"185\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-style=\"italic\">This pen is blue.</text><text x=\"185\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-style=\"italic\">These pens are blue.</text><text x=\"185\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">singulier / pluriel</text>\n  <rect x=\"370\" y=\"40\" width=\"330\" height=\"100\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"535\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Éloigné : that / those</text>\n  <text x=\"535\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-style=\"italic\">That door is green.</text><text x=\"535\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-style=\"italic\">Those chairs are old.</text><text x=\"535\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">singulier / pluriel</text>\n  <rect x=\"20\" y=\"160\" width=\"680\" height=\"124\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les prépositions de lieu</text>\n  <text x=\"130\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">in</text><text x=\"360\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">on</text><text x=\"590\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">under</text>\n  <text x=\"130\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">dans</text><text x=\"360\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">sur</text><text x=\"590\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">sous</text>\n  <text x=\"130\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">The pen is in the bag.</text><text x=\"360\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">The book is on the desk.</text><text x=\"590\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">The cat is under the chair.</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "This et these désignent ce qui est proche ; that et those ce qui est éloigné."
+        },
+        {
+          "num": 2,
+          "label": "This et that sont au singulier ; these et those au pluriel."
+        },
+        {
+          "num": 3,
+          "label": "In veut dire dans, on sur et under sous."
+        }
+      ]
+    }
+  ]
+}

@@ -146253,6 +146253,3917 @@ export const GENERATED_CHAPTERS_RAW = [
     ]
   },
   {
+    "id": "6eme-ang-01-hello-salutations",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "anglais",
+    "numero_chapitre": 1,
+    "titre_chapitre": "Hello ! Salutations, présentations et alphabet",
+    "duree_heures": 4,
+    "objectifs_pedagogiques": [
+      "Saluer avec good morning, good afternoon et good evening.",
+      "Se présenter et demander un nom.",
+      "Épeler un prénom avec l’alphabet anglais.",
+      "Employer to be et les adjectifs possessifs."
+    ],
+    "prerequis": [
+      "Aucun : c’est le premier chapitre d’anglais."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "How do you greet your teacher at eight o’clock in the morning?",
+        "options": [
+          "Good evening",
+          "Good morning",
+          "Good night",
+          "Goodbye"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le matin, on dit Good morning."
+      },
+      {
+        "question": "Which sentence is correct?",
+        "options": [
+          "I Awa.",
+          "Am Awa.",
+          "I am Awa.",
+          "I is Awa."
+        ],
+        "correctIndex": 2,
+        "explanation": "Avec I, le verbe to be est am."
+      },
+      {
+        "question": "What does « What is your name ? » mean?",
+        "options": [
+          "Quel âge as-tu ?",
+          "Comment t’appelles-tu ?",
+          "Où habites-tu ?",
+          "Comment vas-tu ?"
+        ],
+        "correctIndex": 1,
+        "explanation": "Name signifie nom."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Saluer et se présenter",
+        "introduction": [
+          "En classe d’anglais, la première chose que l’on apprend est de dire bonjour et de se présenter. Au Sénégal, on salue longuement en wolof ; en anglais, les salutations sont plus courtes, mais elles changent selon l’heure de la journée."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les salutations",
+            "contenu": [
+              "On dit **Good morning** le matin, jusqu’à midi. On dit **Good afternoon** de midi jusqu’à environ dix-huit heures. On dit **Good evening** le soir, quand on arrive. Pour dire au revoir, on emploie **Goodbye** ou, plus familier, **Bye**. Le soir, avant d’aller dormir, on dit **Good night**. Entre amis, on peut simplement dire **Hello** ou **Hi**.",
+              "Voici un petit dialogue entre deux élèves à Dakar. Moussa : « Good morning ! I am Moussa. What is your name ? » Fatou : « Good morning, Moussa ! My name is Fatou. » Moussa : « Nice to meet you, Fatou. » Fatou : « Nice to meet you too. » L’expression **Nice to meet you** signifie « enchanté ». On répond **Nice to meet you too**, c’est-à-dire « moi aussi ».",
+              "Pour s’adresser à un adulte, on utilise un titre : **Mr** (monsieur) devant un nom d’homme, **Mrs** (madame, femme mariée) ou **Miss** (mademoiselle) devant un nom de femme. On dit « Good morning, Mr Sow » ou « Good afternoon, Mrs Ba ». On n’emploie pas le prénom seul pour saluer un professeur. Entre camarades, un simple « Hi, Awa ! » suffit. À la fin du cours, on dit « Goodbye, Mrs Ba. See you tomorrow ! » (à demain).",
+              "Pour demander comment va quelqu’un, on dit **How are you ?** On répond **I am fine, thank you. And you ?** (je vais bien, merci, et toi ?). Les mots **please** (s’il vous plaît), **thank you** (merci) et **sorry** (désolé) sont très importants : un élève poli les emploie souvent en classe."
+            ],
+            "attention": "Méthode et pièges fréquents : Good evening se dit en arrivant le soir, alors que Good night se dit seulement en quittant quelqu’un pour aller dormir. Ne traduisez pas « bonjour » mot à mot : choisissez toujours morning, afternoon ou evening selon l’heure. Enfin, écrivez toujours « I » avec une majuscule.",
+            "tableau": {
+              "titre": "Les salutations",
+              "headers": [
+                "Expression anglaise",
+                "Signification",
+                "Quand l’employer"
+              ],
+              "rows": [
+                [
+                  "Good morning !",
+                  "Bonjour (le matin)",
+                  "Avant midi"
+                ],
+                [
+                  "Good afternoon !",
+                  "Bonjour (l’après-midi)",
+                  "De midi à 18 h environ"
+                ],
+                [
+                  "Good evening !",
+                  "Bonsoir",
+                  "Le soir, à l’arrivée"
+                ],
+                [
+                  "Goodbye ! / Bye !",
+                  "Au revoir / Salut",
+                  "Pour partir"
+                ],
+                [
+                  "How are you ?",
+                  "Comment vas-tu ?",
+                  "Prendre des nouvelles"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Dire et demander son nom, épeler",
+            "contenu": [
+              "Pour demander le nom, on dit **What is your name ?** Pour répondre, on dit **My name is Awa** ou plus court **I am Awa**. Pour savoir comment s’écrit un nom, on demande **How do you spell your name ?** et l’on répond en disant les lettres une par une : « A, W, A ». Épeler est très utile pour les prénoms sénégalais comme Moussa, Fatou, Ibrahima ou Aminata.",
+              "Voici la prononciation des lettres, qui ne ressemble pas à celle du français : A se lit « é », B « bi », C « si », D « di », E « i », F « èf », G « dji », H « étch », I « aï », J « djé », K « ké », L « èl », M « èm », N « èn », O « o », P « pi », Q « kiou », R « ar », S « ès », T « ti », U « iou », V « vi », W « dabeulyou », X « èks », Y « waï », Z « zèd ».",
+              "Quand on épelle un nom, on dit les lettres lentement. Pour deux lettres identiques de suite, on peut dire **double** : « double S » pour Moussa. Pour écrire son prénom, la première lettre est toujours une majuscule : Awa, Moussa, Fatou."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Épeler un prénom",
+                "enonce": "Comment épelle-t-on « Moussa » en anglais ?",
+                "etapes": [
+                  "On dit les lettres une par une : M, O, U, S, S, A.",
+                  "On peut dire « double S » pour les deux S de suite.",
+                  "On prononce chaque lettre avec le son anglais."
+                ],
+                "conclusion": "« M – O – U – double S – A », avec les sons « èm, o, iou, ès ès, é »."
+              }
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6a-01-salutations"
+        ]
+      },
+      {
+        "titre": "Le verbe to be et les adjectifs possessifs",
+        "introduction": [
+          "Le verbe **to be** (être) est le verbe le plus important de l’anglais. On l’emploie pour se présenter, dire son âge, décrire quelqu’un ou dire où l’on se trouve."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "To be au présent",
+            "contenu": [
+              "Au présent, **to be** a trois formes : **am** (avec I), **is** (avec he, she, it) et **are** (avec you, we, they). On dit donc « I **am** Awa », « He **is** a student », « We **are** friends ». En anglais, on met **toujours** le pronom sujet devant le verbe : on ne peut pas dire « Am Awa » comme on dit « Je suis Awa » sans le « je ».",
+              "À l’oral, on emploie souvent les formes contractées : **I’m** (I am), **you’re** (you are), **he’s** (he is), **she’s** (she is), **we’re** (we are), **they’re** (they are). Pour dire « ne … pas », on ajoute **not** : « I am **not** tired », « He is**n’t** a teacher ». Pour poser une question, on inverse le verbe et le sujet : « **Are you** a student ? » « **Is she** your sister ? »",
+              "Pour répondre à une question avec to be, on fait une réponse courte : « Are you Senegalese ? — Yes, I am. » ou « No, I am not. » On ne répète pas tout le reste de la phrase. Pour **it**, on l’emploie pour une chose ou un animal : « It is a book. »"
+            ],
+            "attention": "Méthode et pièges fréquents : après I, on emploie am, jamais is ou are. Ne dites pas « I is » ni « He are ». N’oubliez pas le pronom sujet devant le verbe. Enfin, dans les réponses courtes, « Yes, I am » ne se contracte pas : on n’écrit pas « Yes, I’m ».",
+            "tableau": {
+              "titre": "To be au présent",
+              "headers": [
+                "Pronom",
+                "Forme",
+                "Forme courte",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "I",
+                  "am",
+                  "I’m",
+                  "I’m Awa."
+                ],
+                [
+                  "you",
+                  "are",
+                  "you’re",
+                  "You’re my friend."
+                ],
+                [
+                  "he / she / it",
+                  "is",
+                  "he’s / she’s / it’s",
+                  "She’s my teacher."
+                ],
+                [
+                  "we / they",
+                  "are",
+                  "we’re / they’re",
+                  "We’re in 6ème."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "My, your, his, her",
+            "contenu": [
+              "Les **adjectifs possessifs** montrent à qui appartient quelque chose : **my** (mon, ma, mes), **your** (ton, ta, tes ; votre, vos), **his** (son, sa, ses, pour un garçon), **her** (son, sa, ses, pour une fille). On les place **avant le nom** : « my book », « your name », « his sister », « her bag ».",
+              "Attention : en anglais, l’adjectif possessif s’accorde avec le **possesseur** et non avec l’objet possédé. Fatou dit « my brother » ; pour parler d’elle, on dit « **her** brother » ; pour parler de Moussa, on dit « **his** brother ». On dit aussi **our** (notre) et **their** (leur).",
+              "Voici un exemple de présentation : « Hello ! I am Fatou. I am twelve. My school is in Thiès. This is my friend Moussa. His school is in Thiès too. Her name is Awa : she is my cousin. » Ce petit texte mélange to be, my, his et her. Pour une bonne présentation, on dit son nom, son âge et son école, puis on présente un ami."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Choisir la salutation",
+        "enonce": "Quelle salutation emploie-t-on : 1) à 9 h du matin ; 2) à 3 h de l’après-midi ; 3) à 8 h du soir en arrivant chez des amis ?",
+        "corrige_etapes": [
+          "1) Good morning : avant midi.",
+          "2) Good afternoon : de midi à 18 h. 3) Good evening : le soir, à l’arrivée.",
+          "On choisit la salutation selon l’heure, jamais mot à mot depuis le français."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Compléter avec am, is ou are",
+        "enonce": "Complétez : 1) I ... Awa. 2) She ... my sister. 3) We ... in 6ème. 4) You ... my friend.",
+        "corrige_etapes": [
+          "1) I am Awa. 2) She is my sister.",
+          "3) We are in 6ème. 4) You are my friend.",
+          "Am avec I, is avec he, she, it, are avec you, we, they."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Épeler les prénoms",
+        "enonce": "Épelez à l’anglais : AWA, FATOU, IBRA.",
+        "corrige_etapes": [
+          "AWA : A, W, A (lues « é, dabeulyou, é »).",
+          "FATOU : F, A, T, O, U (« èf, é, ti, o, iou »). IBRA : I, B, R, A (« aï, bi, ar, é »).",
+          "On dit les lettres une à une, lentement, avec les sons anglais."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Mettre à la forme négative et interrogative",
+        "enonce": "Transformez « She is a student » : 1) en phrase négative ; 2) en question ; 3) donnez la réponse courte positive.",
+        "corrige_etapes": [
+          "1) She is not a student (She isn’t a student).",
+          "2) Is she a student ? 3) Yes, she is.",
+          "Pour la question, on inverse le verbe et le sujet ; la réponse courte ne répète pas le reste."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "His ou her",
+        "enonce": "Complétez avec his ou her : 1) Moussa is ... brother. 2) Awa is in ... classroom. 3) Ibrahima has ... bag. 4) Fatou loves ... mother.",
+        "corrige_etapes": [
+          "1) his : Moussa est un garçon. 2) her : Awa est une fille.",
+          "3) his : Ibrahima est un garçon. 4) her : Fatou est une fille.",
+          "L’adjectif possessif s’accorde avec le possesseur : his pour un garçon, her pour une fille."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Me présenter",
+        "enonce": "Sujet : écrivez un petit texte de six phrases pour vous présenter à un correspondant anglophone. Dites bonjour, donnez votre nom, épelez-le, dites votre âge et le nom de votre ville au Sénégal, et présentez un ami avec his ou her.",
+        "corrige_etapes": [
+          "Modèle : « Good morning ! I am Awa. My name is A-W-A. I am twelve. I live in Thiès. This is my friend Moussa. His school is in Thiès too. »",
+          "On vérifie : la salutation, I am, My name is, l’épellation, l’âge avec to be, his ou her bien choisi, des majuscules.",
+          "Le texte doit rester simple, avec des phrases complètes."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "« Good morning » se dit :",
+        "options": [
+          "le soir",
+          "le matin",
+          "la nuit",
+          "à midi pile"
+        ],
+        "correctIndex": 1,
+        "explanation": "Good morning : le matin."
+      },
+      {
+        "question": "Complétez : « I ... Fatou. »",
+        "options": [
+          "is",
+          "are",
+          "am",
+          "be"
+        ],
+        "correctIndex": 2,
+        "explanation": "I am."
+      },
+      {
+        "question": "Complétez : « She ... my sister. »",
+        "options": [
+          "am",
+          "is",
+          "are",
+          "be"
+        ],
+        "correctIndex": 1,
+        "explanation": "She is."
+      },
+      {
+        "question": "Complétez : « We ... friends. »",
+        "options": [
+          "is",
+          "am",
+          "are",
+          "be"
+        ],
+        "correctIndex": 2,
+        "explanation": "We are."
+      },
+      {
+        "question": "« What is your name ? » signifie :",
+        "options": [
+          "Quel âge as-tu ?",
+          "Comment t’appelles-tu ?",
+          "D’où viens-tu ?",
+          "Où habites-tu ?"
+        ],
+        "correctIndex": 1,
+        "explanation": "Name : nom."
+      },
+      {
+        "question": "Pour un garçon, « sa sœur » se dit :",
+        "options": [
+          "her sister",
+          "his sister",
+          "my sister",
+          "your sister"
+        ],
+        "correctIndex": 1,
+        "explanation": "His : possesseur masculin."
+      },
+      {
+        "question": "Pour une fille, « son frère » se dit :",
+        "options": [
+          "his brother",
+          "her brother",
+          "my brother",
+          "our brother"
+        ],
+        "correctIndex": 1,
+        "explanation": "Her : possesseur féminin."
+      },
+      {
+        "question": "Forme courte de « I am » :",
+        "options": [
+          "I’s",
+          "I’m",
+          "Im",
+          "I’re"
+        ],
+        "correctIndex": 1,
+        "explanation": "I’m."
+      },
+      {
+        "question": "« Nice to meet you » signifie :",
+        "options": [
+          "Au revoir",
+          "Enchanté",
+          "Merci",
+          "Excusez-moi"
+        ],
+        "correctIndex": 1,
+        "explanation": "Enchanté."
+      },
+      {
+        "question": "Quelle phrase est correcte ?",
+        "options": [
+          "I is a student.",
+          "I am a student.",
+          "I are a student.",
+          "Am a student."
+        ],
+        "correctIndex": 1,
+        "explanation": "I am."
+      },
+      {
+        "question": "La lettre W se lit :",
+        "options": [
+          "« double-vé »",
+          "« dabeulyou »",
+          "« vi »",
+          "« waï »"
+        ],
+        "correctIndex": 1,
+        "explanation": "W se lit « dabeulyou »."
+      }
+    ],
+    "fiche_memo": [
+      "Good morning (matin), good afternoon (après-midi), good evening (soir).",
+      "My name is… / I am… pour se présenter.",
+      "To be : I am, you are, he / she / it is, we / you / they are.",
+      "Toujours un pronom sujet devant le verbe.",
+      "My, your, his, her devant le nom ; his pour un garçon, her pour une fille.",
+      "Écrire I, les prénoms, les jours avec une majuscule."
+    ],
+    "lexique": [
+      {
+        "terme": "Hello",
+        "definition": "Bonjour (familier)."
+      },
+      {
+        "terme": "Goodbye",
+        "definition": "Au revoir."
+      },
+      {
+        "terme": "Name",
+        "definition": "Nom."
+      },
+      {
+        "terme": "Friend",
+        "definition": "Ami(e)."
+      },
+      {
+        "terme": "Spell",
+        "definition": "Épeler."
+      },
+      {
+        "terme": "Please",
+        "definition": "S’il vous plaît."
+      },
+      {
+        "terme": "Thank you",
+        "definition": "Merci."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Mot",
+        "front": "Que dit-on le matin ?",
+        "back": "Good morning."
+      },
+      {
+        "tag": "Règle",
+        "front": "To be avec I ?",
+        "back": "I am."
+      },
+      {
+        "tag": "Règle",
+        "front": "To be avec she ?",
+        "back": "She is."
+      },
+      {
+        "tag": "Formule",
+        "front": "Comment demander le nom ?",
+        "back": "What is your name ?"
+      },
+      {
+        "tag": "Règle",
+        "front": "His ou her pour un garçon ?",
+        "back": "His."
+      },
+      {
+        "tag": "Formule",
+        "front": "Comment répondre à Nice to meet you ?",
+        "back": "Nice to meet you too."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Se présenter et vivre à l’école",
+    "resume_court": "Saluer selon le moment de la journée, se présenter et demander le nom de quelqu’un, épeler un prénom avec l’alphabet anglais, et employer le verbe to be au présent avec les adjectifs possessifs my, your, his et her.",
+    "schemas": [
+      {
+        "id": "6a-01-salutations",
+        "titre": "Schéma : les salutations et le verbe to be",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des salutations selon le moment de la journée : Good morning avant midi, Good afternoon de midi à dix-huit heures, Good evening le soir, et la conjugaison de to be : I am, you are, he is, she is\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Saluer selon l’heure, puis to be</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"90\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"127\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Good morning</text><text x=\"127\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">le matin</text><text x=\"127\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">avant 12 h</text>\n  <rect x=\"252\" y=\"40\" width=\"215\" height=\"90\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Good afternoon</text><text x=\"360\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">l’après-midi</text><text x=\"360\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">12 h à 18 h</text>\n  <rect x=\"485\" y=\"40\" width=\"215\" height=\"90\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"592\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Good evening</text><text x=\"592\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">le soir</text><text x=\"592\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">après 18 h</text>\n  <rect x=\"20\" y=\"150\" width=\"680\" height=\"132\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"174\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Le verbe to be au présent</text>\n  <text x=\"130\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">I am</text><text x=\"250\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">you are</text><text x=\"370\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">he is</text><text x=\"480\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">she is</text><text x=\"590\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">we are</text>\n  <text x=\"130\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">je suis</text><text x=\"250\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">tu es</text><text x=\"370\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">il est</text><text x=\"480\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">elle est</text><text x=\"590\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">nous sommes</text>\n  <text x=\"360\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-style=\"italic\">I am Awa. My name is Awa. Nice to meet you !</text>\n  <text x=\"360\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" fill=\"#E85D3F\" font-weight=\"700\">toujours un pronom sujet devant le verbe</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Good morning, good afternoon et good evening dépendent de l’heure."
+          },
+          {
+            "num": 2,
+            "label": "To be donne am avec I, is avec he, she, it et are avec les autres pronoms."
+          },
+          {
+            "num": 3,
+            "label": "On met toujours un pronom sujet devant le verbe."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-ang-02-classroom",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "anglais",
+    "numero_chapitre": 2,
+    "titre_chapitre": "À l’école : ma salle de classe",
+    "duree_heures": 4,
+    "objectifs_pedagogiques": [
+      "Nommer les objets de la classe et les couleurs.",
+      "Comprendre les consignes du professeur.",
+      "Employer this, that, these et those.",
+      "Situer un objet avec in, on et under."
+    ],
+    "prerequis": [
+      "Savoir se présenter.",
+      "Connaître to be au présent."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "What is « a ruler » in French?",
+        "options": [
+          "un stylo",
+          "une règle",
+          "un sac",
+          "un livre"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ruler : règle."
+      },
+      {
+        "question": "Which word shows a plural object near you?",
+        "options": [
+          "this",
+          "that",
+          "these",
+          "those"
+        ],
+        "correctIndex": 2,
+        "explanation": "These : pluriel proche."
+      },
+      {
+        "question": "« The pen is ... the bag. »",
+        "options": [
+          "on",
+          "in",
+          "under",
+          "is"
+        ],
+        "correctIndex": 1,
+        "explanation": "In : dans."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les objets, les couleurs et les consignes",
+        "introduction": [
+          "Dans une classe de 6ème au Sénégal, le professeur d’anglais donne souvent ses consignes dans la langue qu’il enseigne. Pour suivre le cours, il faut connaître les objets de la classe, les couleurs et les verbes d’ordre les plus courants."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Objets et couleurs",
+            "contenu": [
+              "Voici les objets que l’on trouve sur une table d’élève : **a pen** (un stylo), **a pencil** (un crayon), **a ruler** (une règle), **a book** (un livre), **a notebook** (un cahier), **a bag** (un sac), **an eraser** (une gomme). Dans la salle : **a desk** (un bureau, une table), **a chair** (une chaise), **the board** (le tableau), **a door** (une porte), **a window** (une fenêtre).",
+              "Pour dire la couleur, on emploie **to be** et on place l’adjectif de couleur **avant le nom** : « My pen **is blue**. » mais « a **blue** pen ». Les couleurs principales sont : **red** (rouge), **blue** (bleu), **green** (vert), **yellow** (jaune), **black** (noir), **white** (blanc), **orange** (orange), **brown** (marron). En anglais, l’adjectif ne change **jamais** : « a red pen », « two red pens ».",
+              "Pour parler d’un objet pour la première fois, on emploie **a** devant un son consonne (**a** book, **a** desk) et **an** devant un son voyelle (**an** eraser, **an** orange pen). Pour parler d’un objet précis que tout le monde connaît, on emploie **the** : « Look at **the** board. »"
+            ],
+            "attention": "Méthode et pièges fréquents : l’adjectif de couleur se place avant le nom (a blue pen, et non « a pen blue ») et ne prend jamais de -s au pluriel (two blue pens). On dit a devant un son consonne et an devant un son voyelle : an eraser, a ruler.",
+            "tableau": {
+              "titre": "Vocabulaire de la classe",
+              "headers": [
+                "Mot anglais",
+                "Traduction",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "a pen / a pencil",
+                  "un stylo / un crayon",
+                  "My pen is blue."
+                ],
+                [
+                  "a book / a notebook",
+                  "un livre / un cahier",
+                  "Open your notebook."
+                ],
+                [
+                  "a ruler / an eraser",
+                  "une règle / une gomme",
+                  "I have an eraser."
+                ],
+                [
+                  "the board / a desk",
+                  "le tableau / un bureau",
+                  "Look at the board."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les consignes à l’impératif",
+            "contenu": [
+              "Pour donner un ordre ou une consigne, l’anglais emploie l’**impératif** : on utilise le verbe seul, sans pronom. « **Stand up** ! » (Levez-vous !), « **Sit down** ! » (Asseyez-vous !), « **Open** your books ! » (Ouvrez vos livres !), « **Close** the door ! » (Fermez la porte !), « **Listen** ! » (Écoutez !), « **Look** at the board ! » (Regardez le tableau !), « **Write** your name ! » (Écrivez votre nom !), « **Repeat** ! » (Répétez !).",
+              "Pour dire de **ne pas** faire quelque chose, on ajoute **Don’t** devant le verbe : « **Don’t talk** ! » (Ne parlez pas !), « **Don’t run** ! » (Ne courez pas !), « **Don’t open** the window ! » Pour être poli, on ajoute **please** : « Open your books, **please**. » Pour répondre à un ordre, on dit « **Yes, sir** » ou « **Yes, madam** »."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Donner une consigne",
+                "enonce": "Comment dire à un camarade de ne pas parler et d’écouter le professeur ?",
+                "etapes": [
+                  "On emploie l’impératif négatif : Don’t + verbe.",
+                  "On emploie l’impératif affirmatif pour l’autre ordre.",
+                  "On ajoute please pour être poli."
+                ],
+                "conclusion": "« Don’t talk, please. Listen to the teacher ! »"
+              }
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6a-02-classe"
+        ]
+      },
+      {
+        "titre": "Montrer et situer un objet",
+        "introduction": [
+          "Pour dire de quel objet on parle et où il se trouve, on emploie les démonstratifs et les prépositions de lieu."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "This, that, these, those",
+            "contenu": [
+              "Les démonstratifs changent selon la **distance** et le **nombre**. Pour un objet **proche** de soi, on dit **this** au singulier (**This** pen is blue) et **these** au pluriel (**These** pens are blue). Pour un objet **éloigné**, on dit **that** au singulier (**That** door is green) et **those** au pluriel (**Those** chairs are old).",
+              "Pour parler de ce que l’on a dans son sac, on dit **I have** (j’ai) : « I have a notebook and two pencils in my bag. » On peut aussi demander poliment un objet à un camarade : « **Can I have your ruler, please ?** » (Puis-je avoir ta règle ?) La réponse est « **Yes, here you are** » (oui, tiens) ou « **Sorry, I don’t have a ruler** ». Pour remercier, on dit « Thank you » et l’on répond « You are welcome » (de rien).",
+              "Avant d’entrer en cours, un élève peut dire : « May I come in, sir ? » (Puis-je entrer, monsieur ?). Le professeur répond « Yes, come in » ou « Sit down, please ». À la fin du cours, on range ses affaires : « Close your notebook and put your pen in your bag. » Ces phrases de la vie de classe reviennent chaque jour : il faut les apprendre par cœur. Pour s’entraîner, on peut les répéter à voix haute avec un camarade, l’un donnant la consigne et l’autre l’exécutant, puis on échange les rôles.",
+              "Quand on pose une question, on dit : « **What is this ?** — It is a notebook. » « **What are these ?** — They are pencils. » Au singulier, on répond avec **it** ; au pluriel, avec **they**. Avec les démonstratifs, le verbe to be s’accorde : this **is**, that **is**, these **are**, those **are**."
+            ],
+            "attention": "Méthode et pièges fréquents : this et that sont singuliers, these et those sont pluriels. On dit « These books are new », jamais « These book is new ». Pour distinguer proche et éloigné, pensez au mot « here » (ici) pour this et these, et « there » (là-bas) pour that et those.",
+            "tableau": {
+              "titre": "Les démonstratifs",
+              "headers": [
+                "",
+                "Singulier",
+                "Pluriel"
+              ],
+              "rows": [
+                [
+                  "Proche",
+                  "this book",
+                  "these books"
+                ],
+                [
+                  "Éloigné",
+                  "that door",
+                  "those doors"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "In, on, under",
+            "contenu": [
+              "Les prépositions de lieu indiquent où se trouve un objet. **In** signifie « dans » : « The pen is **in** the bag. » **On** signifie « sur » : « The book is **on** the desk. » **Under** signifie « sous » : « The cat is **under** the chair. » Pour demander où se trouve un objet, on dit : « **Where is** my ruler ? » ou au pluriel « **Where are** my books ? » La réponse commence par It is ou They are : « It is on the desk. »",
+              "Voici une description d’une salle de classe de Kaolack : « This is my classroom. There is a big board on the wall. My desk is near the window. My bag is under my chair and my notebook is on the desk. Those chairs are old, but these desks are new. » Ce paragraphe réunit le vocabulaire, les démonstratifs et les prépositions du chapitre."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Traduire les objets",
+        "enonce": "Traduisez en anglais : 1) un stylo bleu ; 2) une gomme ; 3) deux règles vertes.",
+        "corrige_etapes": [
+          "1) a blue pen : adjectif avant le nom, article a.",
+          "2) an eraser : an devant un son voyelle. 3) two green rulers : l’adjectif ne prend pas de -s.",
+          "L’adjectif est invariable et se place devant le nom."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Compléter avec this, that, these, those",
+        "enonce": "Complétez : 1) (proche, un livre) ... book is mine. 2) (loin, deux portes) ... doors are green. 3) (proche, deux sacs) ... bags are new.",
+        "corrige_etapes": [
+          "1) This book is mine : proche et singulier.",
+          "2) Those doors are green : loin et pluriel. 3) These bags are new : proche et pluriel.",
+          "On regarde la distance puis le nombre."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Situer les objets",
+        "enonce": "Complétez avec in, on ou under : 1) The pen is ... the bag. 2) The book is ... the desk. 3) The cat is ... the chair.",
+        "corrige_etapes": [
+          "1) in : dans le sac. 2) on : sur le bureau.",
+          "3) under : sous la chaise.",
+          "In veut dire dans (the pen is in the bag), on veut dire sur (the book is on the desk) et under veut dire sous (the cat is under the chair)."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Donner des consignes",
+        "enonce": "Écrivez trois consignes que le professeur peut donner en classe, dont une négative.",
+        "corrige_etapes": [
+          "Modèles : « Open your books, please. » « Listen to me. » « Don’t talk. »",
+          "Une consigne négative commence par Don’t suivi du verbe de base.",
+          "L’impératif n’a pas de pronom sujet : on utilise le verbe seul, et on peut ajouter please à la fin pour rester poli."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Corriger les erreurs",
+        "enonce": "Corrigez : 1) a pen blue. 2) These book is new. 3) Two reds pens.",
+        "corrige_etapes": [
+          "1) a blue pen : l’adjectif se met avant le nom.",
+          "2) This book is new ou These books are new : accord du démonstratif et du nom. 3) Two red pens : l’adjectif est invariable.",
+          "On vérifie l’ordre adjectif-nom, l’accord et l’absence de -s sur l’adjectif."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Décrire ma classe",
+        "enonce": "Sujet : décrivez votre salle de classe en six phrases. Employez au moins deux couleurs, this ou that, these ou those, et deux prépositions (in, on, under). Citez le nom d’une ville du Sénégal.",
+        "corrige_etapes": [
+          "Modèle : « This is my classroom in Saint-Louis. The board is black. That door is green. My bag is under my chair. These notebooks are on my desk and my blue pen is in my bag. »",
+          "On vérifie : le vocabulaire de la classe, les couleurs placées avant le nom, l’accord this ou that et these ou those, les prépositions.",
+          "Le texte doit contenir des phrases complètes avec le verbe to be."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "« A ruler » signifie :",
+        "options": [
+          "une gomme",
+          "une règle",
+          "un sac",
+          "un cahier"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ruler : règle."
+      },
+      {
+        "question": "Quelle phrase est correcte ?",
+        "options": [
+          "a pen blue",
+          "a blue pen",
+          "a blues pen",
+          "blue a pen"
+        ],
+        "correctIndex": 1,
+        "explanation": "Adjectif avant le nom."
+      },
+      {
+        "question": "« Stand up ! » signifie :",
+        "options": [
+          "Asseyez-vous",
+          "Levez-vous",
+          "Écoutez",
+          "Écrivez"
+        ],
+        "correctIndex": 1,
+        "explanation": "Stand up : levez-vous."
+      },
+      {
+        "question": "« Don’t talk ! » signifie :",
+        "options": [
+          "Parlez",
+          "Ne parlez pas",
+          "Écoutez",
+          "Répétez"
+        ],
+        "correctIndex": 1,
+        "explanation": "Don’t : ne pas."
+      },
+      {
+        "question": "Pour un objet proche au singulier :",
+        "options": [
+          "that",
+          "this",
+          "these",
+          "those"
+        ],
+        "correctIndex": 1,
+        "explanation": "This."
+      },
+      {
+        "question": "Pour des objets éloignés au pluriel :",
+        "options": [
+          "this",
+          "that",
+          "these",
+          "those"
+        ],
+        "correctIndex": 3,
+        "explanation": "Those."
+      },
+      {
+        "question": "« The book is ... the desk. »",
+        "options": [
+          "in",
+          "on",
+          "under",
+          "at"
+        ],
+        "correctIndex": 1,
+        "explanation": "On : sur."
+      },
+      {
+        "question": "« The cat is ... the chair » (sous) :",
+        "options": [
+          "in",
+          "on",
+          "under",
+          "next"
+        ],
+        "correctIndex": 2,
+        "explanation": "Under."
+      },
+      {
+        "question": "Complétez : « ... pens are red. »",
+        "options": [
+          "This",
+          "That",
+          "These",
+          "It"
+        ],
+        "correctIndex": 2,
+        "explanation": "These : pluriel."
+      },
+      {
+        "question": "On dit :",
+        "options": [
+          "an pen",
+          "a eraser",
+          "an eraser",
+          "an ruler"
+        ],
+        "correctIndex": 2,
+        "explanation": "An devant un son voyelle."
+      },
+      {
+        "question": "« Two reds pens » est :",
+        "options": [
+          "correct",
+          "faux : two red pens",
+          "faux : two pens reds",
+          "faux : red two pens"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’adjectif est invariable."
+      }
+    ],
+    "fiche_memo": [
+      "a pen, a ruler ; an eraser : a devant consonne, an devant voyelle.",
+      "La couleur est un adjectif placé avant le nom et invariable.",
+      "Impératif : le verbe seul ; Don’t + verbe pour interdire.",
+      "This / these : proche ; that / those : éloigné.",
+      "This et that au singulier ; these et those au pluriel.",
+      "In (dans), on (sur), under (sous)."
+    ],
+    "lexique": [
+      {
+        "terme": "Desk",
+        "definition": "Bureau, table d’élève."
+      },
+      {
+        "terme": "Board",
+        "definition": "Tableau."
+      },
+      {
+        "terme": "Door",
+        "definition": "Porte."
+      },
+      {
+        "terme": "Window",
+        "definition": "Fenêtre."
+      },
+      {
+        "terme": "Colour",
+        "definition": "Couleur."
+      },
+      {
+        "terme": "Listen",
+        "definition": "Écouter."
+      },
+      {
+        "terme": "Open",
+        "definition": "Ouvrir."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Mot",
+        "front": "Comment dit-on « un sac » ?",
+        "back": "A bag."
+      },
+      {
+        "tag": "Règle",
+        "front": "Où place-t-on la couleur ?",
+        "back": "Avant le nom : a blue pen."
+      },
+      {
+        "tag": "Règle",
+        "front": "Impératif négatif ?",
+        "back": "Don’t + verbe."
+      },
+      {
+        "tag": "Règle",
+        "front": "Objets proches au pluriel ?",
+        "back": "These."
+      },
+      {
+        "tag": "Règle",
+        "front": "Objets éloignés au singulier ?",
+        "back": "That."
+      },
+      {
+        "tag": "Mot",
+        "front": "Que signifie under ?",
+        "back": "Sous."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Se présenter et vivre à l’école",
+    "resume_court": "Nommer les objets et les couleurs de la classe, comprendre et donner des consignes à l’impératif, montrer un objet avec this, that, these et those, et le situer avec in, on et under.",
+    "schemas": [
+      {
+        "id": "6a-02-classe",
+        "titre": "Schéma : this, that, these, those et les prépositions",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la classe : this et these pour ce qui est proche, that et those pour ce qui est éloigné, et les prépositions in, on et under\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Montrer et situer un objet</text>\n  <rect x=\"20\" y=\"40\" width=\"330\" height=\"100\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"185\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Proche : this / these</text>\n  <text x=\"185\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-style=\"italic\">This pen is blue.</text><text x=\"185\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-style=\"italic\">These pens are blue.</text><text x=\"185\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">singulier / pluriel</text>\n  <rect x=\"370\" y=\"40\" width=\"330\" height=\"100\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"535\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Éloigné : that / those</text>\n  <text x=\"535\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-style=\"italic\">That door is green.</text><text x=\"535\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-style=\"italic\">Those chairs are old.</text><text x=\"535\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">singulier / pluriel</text>\n  <rect x=\"20\" y=\"160\" width=\"680\" height=\"124\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les prépositions de lieu</text>\n  <text x=\"130\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">in</text><text x=\"360\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">on</text><text x=\"590\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">under</text>\n  <text x=\"130\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">dans</text><text x=\"360\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">sur</text><text x=\"590\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">sous</text>\n  <text x=\"130\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">The pen is in the bag.</text><text x=\"360\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">The book is on the desk.</text><text x=\"590\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">The cat is under the chair.</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "This et these désignent ce qui est proche ; that et those ce qui est éloigné."
+          },
+          {
+            "num": 2,
+            "label": "This et that sont au singulier ; these et those au pluriel."
+          },
+          {
+            "num": 3,
+            "label": "In veut dire dans, on sur et under sous."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-ang-03-numbers-nationality",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "anglais",
+    "numero_chapitre": 3,
+    "titre_chapitre": "Qui suis-je ? Nombres, adresse, téléphone et nationalité",
+    "duree_heures": 4,
+    "objectifs_pedagogiques": [
+      "Compter jusqu’à 100 et lire un numéro de téléphone.",
+      "Employer les nombres ordinaux.",
+      "Dire son âge avec to be.",
+      "Dire son pays, sa nationalité et sa ville."
+    ],
+    "prerequis": [
+      "Connaître to be au présent.",
+      "Savoir se présenter."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "How do you say « 15 » in English?",
+        "options": [
+          "fifty",
+          "fifteen",
+          "five",
+          "fiveteen"
+        ],
+        "correctIndex": 1,
+        "explanation": "Fifteen."
+      },
+      {
+        "question": "Which sentence is correct?",
+        "options": [
+          "I have twelve years.",
+          "I am twelve years old.",
+          "I has twelve.",
+          "I twelve."
+        ],
+        "correctIndex": 1,
+        "explanation": "L’âge se dit avec to be."
+      },
+      {
+        "question": "« Senegalese » is:",
+        "options": [
+          "un pays",
+          "une nationalité",
+          "une ville",
+          "une langue"
+        ],
+        "correctIndex": 1,
+        "explanation": "Senegalese : sénégalais."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les nombres",
+        "introduction": [
+          "Les nombres servent à donner son âge, son numéro de téléphone, la date ou un prix en francs CFA. En anglais, on les apprend en deux familles : les nombres en **-teen** et les dizaines en **-ty**."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Compter de 0 à 100",
+            "contenu": [
+              "Les premiers nombres sont : 0 **zero**, 1 **one**, 2 **two**, 3 **three**, 4 **four**, 5 **five**, 6 **six**, 7 **seven**, 8 **eight**, 9 **nine**, 10 **ten**, 11 **eleven**, 12 **twelve**. Ensuite, de 13 à 19, on ajoute **-teen** : **thirteen**, **fourteen**, **fifteen**, **sixteen**, **seventeen**, **eighteen**, **nineteen**. Attention à **thirteen** (et non « threeteen ») et **fifteen** (et non « fiveteen »).",
+              "Les dizaines se terminent par **-ty** : 20 **twenty**, 30 **thirty**, 40 **forty** (sans u !), 50 **fifty**, 60 **sixty**, 70 **seventy**, 80 **eighty**, 90 **ninety**, 100 **a hundred**. Pour les nombres composés, on met un **trait d’union** : 21 **twenty-one**, 35 **thirty-five**, 99 **ninety-nine**.",
+              "Attention à la prononciation : dans **thirteen**, l’accent tombe sur la fin (thirTEEN), alors que dans **thirty** il tombe au début (THIRty). Cette différence aide à distinguer 13 et 30, 14 et 40, 15 et 50. Pour les prix, on dit « It is five hundred francs » (500 F) ou « two thousand francs » (2 000 F)."
+            ],
+            "attention": "Méthode et pièges fréquents : on écrit forty sans u (et non « fourty »), alors que fourteen garde le u. Les nombres composés prennent un trait d’union : twenty-one. Enfin, ne confondez pas thirteen (13) et thirty (30) : écoutez bien la syllabe accentuée.",
+            "tableau": {
+              "titre": "Teen et ty",
+              "headers": [
+                "Nombre",
+                "En anglais",
+                "Remarque"
+              ],
+              "rows": [
+                [
+                  "13 / 30",
+                  "thirteen / thirty",
+                  "accent sur teen / sur thir"
+                ],
+                [
+                  "14 / 40",
+                  "fourteen / forty",
+                  "forty n’a pas de u"
+                ],
+                [
+                  "15 / 50",
+                  "fifteen / fifty",
+                  "pas de « five » au début"
+                ],
+                [
+                  "21 / 99",
+                  "twenty-one / ninety-nine",
+                  "trait d’union"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Téléphone et ordinaux",
+            "contenu": [
+              "Pour donner un numéro de téléphone, on lit les chiffres **un par un**. Le zéro se dit **oh** ou **zero**. Le numéro 77 412 30 05 se lit : « seven seven, four one two, three oh, oh five ». Quand le même chiffre se répète, on peut dire **double** : « double seven ». Pour demander le numéro : « What is your phone number ? — It is 77 412 30 05. »",
+              "Les **nombres ordinaux** servent à donner un rang ou une date : 1st **first**, 2nd **second**, 3rd **third**, puis on ajoute **-th** : 4th **fourth**, 5th **fifth**, 6th **sixth**, 7th **seventh**, 8th **eighth**, 9th **ninth**, 10th **tenth**. Pour 20, 30…, on remplace -y par -ieth : 20th **twentieth**. Pour 21, 22…, on garde le chiffre : 21st **twenty-first**.",
+              "Voici comment lire quelques prix au marché de Sandaga, en francs CFA : « The bag is **two thousand five hundred** francs. » (2 500 F) « The mango is **one hundred** francs. » (100 F) « The notebook is **three hundred and fifty** francs. » (350 F). On met **and** entre les centaines et les dizaines en anglais britannique. Pour compter les élèves de sa classe : « There are **forty-five** pupils in my class : twenty-two girls and twenty-three boys. »",
+              "Pour s’entraîner, on peut compter à voix haute de deux en deux (two, four, six, eight, ten), de cinq en cinq (five, ten, fifteen, twenty) et de dix en dix (ten, twenty, thirty…). On peut aussi faire de petits calculs : « Five **plus** four **is** nine » ; « ten **minus** three **is** seven ». Ces calculs permettent de mémoriser les nombres tout en pratiquant le verbe to be.",
+              "On les emploie en classe : « I am in the **first** row » (au premier rang), « Awa is **second** in the class » (deuxième de la classe), « Today is the **fifth** of May » (nous sommes le cinq mai)."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6a-03-nombres"
+        ]
+      },
+      {
+        "titre": "Dire son âge, son pays et son adresse",
+        "introduction": [
+          "Pour se présenter à un correspondant, on dit son âge, d’où l’on vient et où l’on habite. Trois questions simples suffisent."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "L’âge avec to be",
+            "contenu": [
+              "Pour demander l’âge, on dit **How old are you ?** Pour répondre, on emploie le verbe **to be** : « I **am** eleven » ou « I **am** eleven **years old** ». On ne dit jamais « I have eleven years », car en anglais on **est** âgé et on n’**a** pas d’années. Pour parler d’un frère : « He **is** nine years old. »",
+              "Quand on se présente à l’écrit à un correspondant, on peut compléter par une phrase sur la famille et la ville : « I live in Saint-Louis with my parents, my two brothers and my sister. » Pour parler de l’école : « I am in 6ème at the CEM of Guédiawaye. » On peut aussi demander à l’autre : « What about you ? » (Et toi ?) C’est une manière simple et polie de relancer la conversation.",
+              "Pour une date de naissance, on dit : « My birthday **is on** the twelfth of March. » Pour souhaiter un anniversaire : « **Happy birthday** ! » On répond « Thank you ! ». Pour dire l’âge de quelqu’un d’autre : « My mother **is** thirty-eight. » « My grandfather **is** seventy-two. »"
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Pays, nationalité et ville",
+            "contenu": [
+              "Pour demander l’origine, on dit **Where are you from ?** et l’on répond « I am **from** Senegal. I am **Senegalese**. » Voici quelques pays et nationalités : **Senegal** – Senegalese, **Mali** – Malian, **Gambia** – Gambian, **Guinea** – Guinean, **France** – French, **England** – English, **Nigeria** – Nigerian, **Ghana** – Ghanaian. Les pays et les nationalités prennent **toujours une majuscule** en anglais.",
+              "Pour demander la ville, on dit **Where do you live ?** On répond : « I **live in** Dakar. » On emploie **in** devant une ville ou un pays. Voici un dialogue modèle : « Hello ! I am Ibrahima. I am twelve years old. I am Senegalese and I live in Ziguinchor. What about you ? » Un correspondant anglais écrirait : « I am from Manchester. I am English. »"
+            ],
+            "attention": "Méthode et pièges fréquents : on dit « I am twelve », jamais « I have twelve ». Les noms de pays et de nationalités prennent une majuscule (Senegal, Senegalese). Avec he, she, it, le verbe live prend un -s : « She lives in Kaolack ».",
+            "exemples_resolus": [
+              {
+                "titre": "Se présenter complètement",
+                "enonce": "Présentez Awa : douze ans, sénégalaise, habite à Kaolack.",
+                "etapes": [
+                  "On dit l’âge avec to be : She is twelve.",
+                  "On dit la nationalité avec une majuscule : She is Senegalese.",
+                  "On dit la ville avec live in : She lives in Kaolack."
+                ],
+                "conclusion": "« Awa is twelve years old. She is Senegalese and she lives in Kaolack. »"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Écrire les nombres",
+        "enonce": "Écrivez en lettres : 1) 14 ; 2) 40 ; 3) 56 ; 4) 100.",
+        "corrige_etapes": [
+          "1) fourteen. 2) forty : sans u.",
+          "3) fifty-six : avec un trait d’union. 4) a hundred.",
+          "Fourteen garde le u mais forty le perd ; les nombres composés prennent un trait d’union."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Dire son âge",
+        "enonce": "Corrigez : 1) I have thirteen years. 2) She has eleven. 3) My brother is nine.",
+        "corrige_etapes": [
+          "1) I am thirteen (years old) : on emploie to be.",
+          "2) She is eleven (years old). 3) My brother is nine : déjà correct.",
+          "En anglais, on est âgé : on n’emploie pas have pour l’âge, mais le verbe to be (I am, she is), avec ou sans years old."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Pays et nationalités",
+        "enonce": "Complétez : 1) I am from Senegal. I am ... 2) She is from Mali. She is ... 3) He is from France. He is ...",
+        "corrige_etapes": [
+          "1) Senegalese. 2) Malian.",
+          "3) French.",
+          "Chaque nationalité prend une majuscule : Senegalese, Malian, French. Le pays (Senegal, Mali, France) prend aussi une majuscule, et on le fait précéder de from."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Lire un numéro de téléphone",
+        "enonce": "Écrivez en lettres le numéro 77 541 20 08, comme on le dit en anglais.",
+        "corrige_etapes": [
+          "« seven seven, five four one, two oh, oh eight » ou « double seven, five four one, two zero, zero eight ».",
+          "On lit les chiffres un par un ; le zéro se dit oh ou zero.",
+          "Pour deux chiffres identiques de suite, on peut employer double."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Les ordinaux",
+        "enonce": "Écrivez en lettres : 1st, 2nd, 3rd, 5th, 12th.",
+        "corrige_etapes": [
+          "first, second, third, fifth, twelfth.",
+          "Les trois premiers sont irréguliers ; fifth et twelfth changent leur terminaison.",
+          "Pour les autres, on ajoute -th : fourth, sixth, seventh, eighth, ninth, tenth."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Ma carte d’identité",
+        "enonce": "Sujet : écrivez six phrases pour présenter un camarade (Moussa, 13 ans, sénégalais, habite à Thiès, téléphone 77 300 12 45, deuxième de la classe). Employez to be, live in et au moins un nombre ordinal.",
+        "corrige_etapes": [
+          "Modèle : « This is Moussa. He is thirteen years old. He is Senegalese. He lives in Thiès. His phone number is seven seven, three oh oh, one two, four five. He is second in the class. »",
+          "On vérifie : to be pour l’âge, majuscule à Senegalese et Thiès, lives avec -s, le numéro lu chiffre par chiffre, l’ordinal second.",
+          "Le texte doit rester simple et complet."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "« 13 » se dit :",
+        "options": [
+          "thirty",
+          "thirteen",
+          "threeteen",
+          "three"
+        ],
+        "correctIndex": 1,
+        "explanation": "Thirteen."
+      },
+      {
+        "question": "« 40 » s’écrit :",
+        "options": [
+          "fourty",
+          "forty",
+          "fortie",
+          "fouty"
+        ],
+        "correctIndex": 1,
+        "explanation": "Forty, sans u."
+      },
+      {
+        "question": "Pour dire son âge :",
+        "options": [
+          "I have twelve.",
+          "I am twelve.",
+          "I has twelve.",
+          "I make twelve."
+        ],
+        "correctIndex": 1,
+        "explanation": "To be."
+      },
+      {
+        "question": "« Where are you from ? » signifie :",
+        "options": [
+          "Où habites-tu ?",
+          "D’où viens-tu ?",
+          "Quel âge as-tu ?",
+          "Comment vas-tu ?"
+        ],
+        "correctIndex": 1,
+        "explanation": "D’où viens-tu ?"
+      },
+      {
+        "question": "Nationalité du Mali :",
+        "options": [
+          "Mali",
+          "Malian",
+          "Malien",
+          "Malish"
+        ],
+        "correctIndex": 1,
+        "explanation": "Malian."
+      },
+      {
+        "question": "« 3rd » se dit :",
+        "options": [
+          "threeth",
+          "third",
+          "thirdth",
+          "thre"
+        ],
+        "correctIndex": 1,
+        "explanation": "Third."
+      },
+      {
+        "question": "« 5th » se dit :",
+        "options": [
+          "fiveth",
+          "fifth",
+          "fithe",
+          "fivth"
+        ],
+        "correctIndex": 1,
+        "explanation": "Fifth."
+      },
+      {
+        "question": "Pour la ville, on dit :",
+        "options": [
+          "I live on Dakar.",
+          "I live in Dakar.",
+          "I live at Dakar.",
+          "I lives in Dakar."
+        ],
+        "correctIndex": 1,
+        "explanation": "Live in."
+      },
+      {
+        "question": "« She ... in Kaolack. »",
+        "options": [
+          "live",
+          "lives",
+          "living",
+          "is live"
+        ],
+        "correctIndex": 1,
+        "explanation": "Lives avec she."
+      },
+      {
+        "question": "Le zéro d’un numéro de téléphone se dit :",
+        "options": [
+          "oh ou zero",
+          "one",
+          "nothing",
+          "null"
+        ],
+        "correctIndex": 0,
+        "explanation": "Oh ou zero."
+      },
+      {
+        "question": "« Senegalese » s’écrit avec :",
+        "options": [
+          "une minuscule",
+          "une majuscule",
+          "un trait d’union",
+          "un accent"
+        ],
+        "correctIndex": 1,
+        "explanation": "Majuscule."
+      }
+    ],
+    "fiche_memo": [
+      "13 à 19 : teen ; dizaines : ty ; forty sans u.",
+      "Nombres composés avec trait d’union : twenty-one.",
+      "Ordinaux : first, second, third, puis -th.",
+      "L’âge se dit avec to be : I am twelve.",
+      "Where are you from ? I am from Senegal. I am Senegalese.",
+      "Where do you live ? I live in Dakar ; he, she lives."
+    ],
+    "lexique": [
+      {
+        "terme": "Age",
+        "definition": "Âge."
+      },
+      {
+        "terme": "Country",
+        "definition": "Pays."
+      },
+      {
+        "terme": "Nationality",
+        "definition": "Nationalité."
+      },
+      {
+        "terme": "Address",
+        "definition": "Adresse."
+      },
+      {
+        "terme": "Phone number",
+        "definition": "Numéro de téléphone."
+      },
+      {
+        "terme": "Birthday",
+        "definition": "Anniversaire."
+      },
+      {
+        "terme": "Live",
+        "definition": "Habiter."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Règle",
+        "front": "Verbe pour l’âge ?",
+        "back": "To be : I am twelve."
+      },
+      {
+        "tag": "Mot",
+        "front": "Comment écrire 40 ?",
+        "back": "Forty."
+      },
+      {
+        "tag": "Mot",
+        "front": "Nationalité du Sénégal ?",
+        "back": "Senegalese."
+      },
+      {
+        "tag": "Règle",
+        "front": "Premier, deuxième, troisième ?",
+        "back": "First, second, third."
+      },
+      {
+        "tag": "Formule",
+        "front": "Comment demander l’âge ?",
+        "back": "How old are you ?"
+      },
+      {
+        "tag": "Règle",
+        "front": "Verbe live avec she ?",
+        "back": "Lives."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Se présenter et vivre à l’école",
+    "resume_court": "Compter en anglais de 0 à 100, lire un numéro de téléphone, employer les nombres ordinaux, dire son âge avec to be, indiquer son pays, sa nationalité et sa ville avec les questions how old, where from et where do you live.",
+    "schemas": [
+      {
+        "id": "6a-03-nombres",
+        "titre": "Schéma : les nombres, l’âge et la nationalité",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des nombres en anglais : les nombres en teen de treize à dix-neuf, les dizaines en ty, les ordinaux first second third, et les questions pour l’âge, l’origine et l’adresse\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Nombres, âge et nationalité</text>\n  <rect x=\"20\" y=\"40\" width=\"330\" height=\"96\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"185\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">teen : 13 à 19</text>\n  <text x=\"185\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">13 thirteen · 14 fourteen</text><text x=\"185\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">15 fifteen · 18 eighteen</text><text x=\"185\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">accent sur la fin : thirTEEN</text>\n  <rect x=\"370\" y=\"40\" width=\"330\" height=\"96\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"535\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">ty : les dizaines</text>\n  <text x=\"535\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">20 twenty · 30 thirty</text><text x=\"535\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">40 forty · 50 fifty</text><text x=\"535\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">accent au début : TWENty</text>\n  <rect x=\"20\" y=\"154\" width=\"680\" height=\"130\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Trois questions pour se présenter</text>\n  <text x=\"360\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-style=\"italic\">How old are you ?   →   I am twelve (years old).</text>\n  <text x=\"360\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-style=\"italic\">Where are you from ?   →   I am from Senegal. I am Senegalese.</text>\n  <text x=\"360\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-style=\"italic\">Where do you live ?   →   I live in Dakar.</text>\n  <text x=\"360\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" fill=\"#E85D3F\" font-weight=\"700\">âge : to be, jamais have</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "De 13 à 19, les nombres se terminent par -teen, et l’accent est sur la fin."
+          },
+          {
+            "num": 2,
+            "label": "Les dizaines se terminent par -ty, avec l’accent au début."
+          },
+          {
+            "num": 3,
+            "label": "L’âge se dit avec to be ; pays et nationalités prennent une majuscule."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-ang-04-jobs",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "anglais",
+    "numero_chapitre": 4,
+    "titre_chapitre": "Les métiers : que font-ils ?",
+    "duree_heures": 4,
+    "objectifs_pedagogiques": [
+      "Nommer des métiers.",
+      "Employer a et an devant un métier.",
+      "Conjuguer le présent simple avec he, she, it.",
+      "Poser et répondre aux questions sur le métier."
+    ],
+    "prerequis": [
+      "Connaître to be.",
+      "Savoir se présenter."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "« She is ... nurse. »",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "—"
+        ],
+        "correctIndex": 0,
+        "explanation": "Nurse commence par un son consonne : a."
+      },
+      {
+        "question": "« He ... fish. »",
+        "options": [
+          "catch",
+          "catchs",
+          "catches",
+          "catching"
+        ],
+        "correctIndex": 2,
+        "explanation": "Catch + es avec he."
+      },
+      {
+        "question": "« Farmer » means:",
+        "options": [
+          "pêcheur",
+          "cultivateur",
+          "tailleur",
+          "chauffeur"
+        ],
+        "correctIndex": 1,
+        "explanation": "Farmer : cultivateur."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Le vocabulaire des métiers",
+        "introduction": [
+          "Autour de nous, au Sénégal, chacun a un métier : l’enseignant à l’école, le pêcheur au port de Joal, le cultivateur dans les champs de mil, le chauffeur de car rapide à Dakar. Pour en parler en anglais, il faut connaître le vocabulaire et une règle importante sur l’article."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les métiers et l’article",
+            "contenu": [
+              "Voici les métiers à connaître : **a teacher** (un enseignant), **a doctor** (un médecin), **a nurse** (un infirmier, une infirmière), **a farmer** (un cultivateur), **a fisherman** (un pêcheur), **a tailor** (un tailleur), **a baker** (un boulanger), **a driver** (un chauffeur), **a trader** (un commerçant), **a policeman** (un policier), **an engineer** (un ingénieur), **a student** (un élève, un étudiant).",
+              "En français, on dit « Elle est enseignante » sans article. En anglais, l’**article est obligatoire** devant le nom d’un métier au singulier : « She is **a** teacher. » On emploie **a** devant un son consonne (a doctor, a nurse) et **an** devant un son voyelle (an engineer, an electrician). Au pluriel, on ne met pas d’article : « They are teachers. »",
+              "Pour dire que l’on travaille quelque part, on emploie **work** et la préposition **at** ou **in** : « My mother works **in** a hospital. » « My uncle works **at** the port. » « The teacher works **at** school. » Pour dire ce que l’on fait : « A baker **makes** bread. » « A tailor **makes** clothes. » « A fisherman **catches** fish. »"
+            ],
+            "attention": "Méthode et pièges fréquents : n’oubliez jamais l’article devant un métier au singulier : « She is a nurse », et non « She is nurse ». Choisissez a ou an d’après le son et non la lettre : an engineer, mais a university. Au pluriel, il n’y a pas d’article : « They are farmers ».",
+            "tableau": {
+              "titre": "Métiers et actions",
+              "headers": [
+                "Métier",
+                "Traduction",
+                "Action"
+              ],
+              "rows": [
+                [
+                  "a teacher",
+                  "un enseignant",
+                  "He teaches English."
+                ],
+                [
+                  "a nurse",
+                  "une infirmière",
+                  "She helps patients."
+                ],
+                [
+                  "a farmer",
+                  "un cultivateur",
+                  "He grows millet."
+                ],
+                [
+                  "a fisherman",
+                  "un pêcheur",
+                  "He catches fish."
+                ],
+                [
+                  "a tailor",
+                  "un tailleur",
+                  "She makes dresses."
+                ],
+                [
+                  "a driver",
+                  "un chauffeur",
+                  "He drives a bus."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Où et comment ils travaillent",
+            "contenu": [
+              "Chaque métier a son lieu de travail : **a school** (une école), **a hospital** (un hôpital), **a farm** ou **a field** (une ferme, un champ), **the port** (le port), **a market** (un marché), **a shop** (une boutique), **a garage** (un garage), **a bakery** (une boulangerie). On peut décrire en deux phrases : « My father is a farmer. He works in the fields near Kaolack. » « Mrs Ndiaye is a nurse. She works in a hospital in Dakar. »",
+              "Voici un dialogue entre deux élèves. Awa : « What does your mother do ? » Ibra : « She is a nurse. She works in a hospital in Dakar. » Awa : « Does she work at night ? » Ibra : « Yes, she does. She sometimes works at night, but she doesn’t work on Sunday. And your father ? » Awa : « He is a driver. He drives a bus between Dakar and Saint-Louis. » On remarque les réponses courtes : « Yes, she does » et « No, she doesn’t ».",
+              "On peut aussi dire ce que l’on aime ou non dans un métier avec des adjectifs simples : **easy** (facile), **difficult** (difficile), **interesting** (intéressant), **tiring** (fatigant), **useful** (utile). « A teacher’s job is interesting but tiring. » « A farmer’s job is difficult, but it is very useful for everybody. »"
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6a-04-metiers"
+        ]
+      },
+      {
+        "titre": "Le présent simple à la troisième personne",
+        "introduction": [
+          "Pour dire ce qu’une personne fait **habituellement**, on emploie le **présent simple**. Avec he, she et it, le verbe change."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "La règle du -s et du -es",
+            "contenu": [
+              "Avec **I, you, we, they**, le verbe ne change pas : « I work », « they work ». Avec **he, she, it**, on ajoute **-s** : « He work**s** », « She drive**s** », « It rain**s** ». Quand le verbe se termine par **-ch, -sh, -s, -x ou -o**, on ajoute **-es** : « He teach**es** », « She wash**es** », « He go**es** », « She do**es** ». Quand le verbe se termine par **consonne + y**, on remplace y par **-ies** : « study » devient « She stud**ies** ». Le verbe **have** devient **has**.",
+              "Pour dire **à quelle fréquence** on fait une chose, on emploie des adverbes que l’on place **avant le verbe** (mais après to be) : **always** (toujours), **usually** (d’habitude), **often** (souvent), **sometimes** (parfois), **never** (jamais). « My father **always** gets up at five. » « The nurse **sometimes** works at night. » « He **never** works on Sunday. » Avec never, le verbe est affirmatif : « He never works », et non « He doesn’t never work ».",
+              "Pour la **négation**, on emploie **doesn’t** (does not) avec he, she, it, suivi du verbe **sans -s** : « He **doesn’t work** on Sunday. » Pour la **question**, on emploie **Does** au début : « **Does** she **teach** English ? — Yes, she **does**. / No, she **doesn’t**. » Avec I, you, we, they, on emploie **don’t** et **Do**.",
+              "Pour demander le métier, on dit : « **What does your father do ?** » (Que fait ton père ?), et l’on répond « He **is** a fisherman. » Le premier **do** est un auxiliaire, le second un verbe. Pour demander où il travaille : « **Where does he work ?** — He works at the port. »"
+            ],
+            "attention": "Méthode et pièges fréquents : le -s de la troisième personne disparaît après does et doesn’t : on dit « Does he work ? » et non « Does he works ? ». N’oubliez pas le -es après ch, sh, s, x et o : he teaches, she goes. Enfin, pour la profession, la question est « What does he do ? » mais la réponse emploie to be : « He is a driver ».",
+            "tableau": {
+              "titre": "Présent simple avec he, she, it",
+              "headers": [
+                "Terminaison du verbe",
+                "Règle",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "cas général",
+                  "+ s",
+                  "work → works"
+                ],
+                [
+                  "ch, sh, s, x, o",
+                  "+ es",
+                  "teach → teaches ; go → goes"
+                ],
+                [
+                  "consonne + y",
+                  "ies",
+                  "study → studies"
+                ],
+                [
+                  "have",
+                  "has",
+                  "She has a shop."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Un portrait de métier",
+            "contenu": [
+              "Voici un petit texte modèle : « My uncle Ibrahima is a fisherman. He lives in Joal. He gets up at five o’clock and he goes to the sea with his boat. He catches fish and he sells it at the market. He doesn’t work on Friday. He likes his job, but he says it is tiring. » Ce texte emploie l’article a, le présent simple, le -s, le -es et la négation en doesn’t. Pour écrire un texte semblable, on présente d’abord le métier, puis le lieu, puis les actions de la journée."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Écrire une phrase sur un métier",
+                "enonce": "Décrivez le métier de Mme Ba, enseignante à Thiès, qui enseigne les mathématiques.",
+                "etapes": [
+                  "On dit le métier avec l’article : She is a teacher.",
+                  "On dit le lieu : She works at a school in Thiès.",
+                  "On dit l’action avec le -es ou -s : She teaches maths."
+                ],
+                "conclusion": "« Mrs Ba is a teacher. She works at a school in Thiès and she teaches maths. »"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "A ou an",
+        "enonce": "Complétez avec a ou an : 1) She is ... doctor. 2) He is ... engineer. 3) My mother is ... teacher. 4) He is ... electrician.",
+        "corrige_etapes": [
+          "1) a doctor : son consonne. 2) an engineer : son voyelle.",
+          "3) a teacher : son consonne. 4) an electrician : son voyelle.",
+          "On choisit a ou an d’après le son qui suit, et l’article est obligatoire devant un métier."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Mettre le verbe à la bonne forme",
+        "enonce": "Complétez : 1) He (work) in a shop. 2) She (teach) maths. 3) My father (go) to the port. 4) She (study) English.",
+        "corrige_etapes": [
+          "1) He works : cas général, + s. 2) She teaches : ch, + es.",
+          "3) My father goes : o, + es. 4) She studies : consonne + y, ies.",
+          "Avec he, she, it, on ajoute -s, -es ou -ies selon la fin du verbe."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Poser les questions",
+        "enonce": "Posez la question et répondez : le père d’Awa est cultivateur et travaille dans les champs de Kaolack.",
+        "corrige_etapes": [
+          "« What does Awa’s father do ? — He is a farmer. »",
+          "« Where does he work ? — He works in the fields near Kaolack. »",
+          "La question emploie does et le verbe sans -s ; la réponse emploie to be pour le métier, puis works avec -s."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Forme négative",
+        "enonce": "Mettez à la forme négative : 1) She works on Sunday. 2) He teaches French. 3) The baker sells fish.",
+        "corrige_etapes": [
+          "1) She doesn’t work on Sunday.",
+          "2) He doesn’t teach French. 3) The baker doesn’t sell fish.",
+          "Doesn’t est suivi du verbe sans -s : le s passe sur l’auxiliaire does."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Corriger les erreurs",
+        "enonce": "Corrigez : 1) She is nurse. 2) He work at the port. 3) Does she works here ?",
+        "corrige_etapes": [
+          "1) She is a nurse : article obligatoire devant le métier.",
+          "2) He works at the port : -s avec he. 3) Does she work here ? : pas de -s après does.",
+          "On vérifie l’article, le -s de la troisième personne et l’auxiliaire does."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Le métier de mon parent",
+        "enonce": "Sujet : écrivez huit phrases sur le métier d’un membre de votre famille ou d’un voisin. Dites son métier, son lieu de travail, deux actions de sa journée (au présent simple, avec -s ou -es), une négation et une phrase sur ce que vous aimez dans ce métier.",
+        "corrige_etapes": [
+          "Modèle : « My aunt Fatou is a trader. She works at the market in Kaolack. She sells vegetables and she goes to the market at six o’clock. She doesn’t work on Sunday. I like her job because it is useful. »",
+          "On vérifie : a devant le métier, -s et -es avec she, doesn’t + verbe de base, un lieu du Sénégal.",
+          "Le texte doit rester simple et suivre l’ordre métier, lieu, actions, avis."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "« She is ... teacher. »",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "one"
+        ],
+        "correctIndex": 0,
+        "explanation": "A teacher."
+      },
+      {
+        "question": "« He is ... engineer. »",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "two"
+        ],
+        "correctIndex": 1,
+        "explanation": "An engineer."
+      },
+      {
+        "question": "« A fisherman » signifie :",
+        "options": [
+          "un cultivateur",
+          "un pêcheur",
+          "un boulanger",
+          "un chauffeur"
+        ],
+        "correctIndex": 1,
+        "explanation": "Pêcheur."
+      },
+      {
+        "question": "« She ... English. »",
+        "options": [
+          "teach",
+          "teachs",
+          "teaches",
+          "teaching"
+        ],
+        "correctIndex": 2,
+        "explanation": "Teaches : -es."
+      },
+      {
+        "question": "« He ... to the port. »",
+        "options": [
+          "go",
+          "goes",
+          "gos",
+          "going"
+        ],
+        "correctIndex": 1,
+        "explanation": "Goes."
+      },
+      {
+        "question": "« She ... English. » (study)",
+        "options": [
+          "studys",
+          "studies",
+          "studyes",
+          "study"
+        ],
+        "correctIndex": 1,
+        "explanation": "Studies."
+      },
+      {
+        "question": "Quelle phrase est correcte ?",
+        "options": [
+          "Does he works ?",
+          "Does he work ?",
+          "Do he work ?",
+          "Does he working ?"
+        ],
+        "correctIndex": 1,
+        "explanation": "Does + base."
+      },
+      {
+        "question": "« What does your father do ? » demande :",
+        "options": [
+          "son âge",
+          "son métier",
+          "son nom",
+          "son pays"
+        ],
+        "correctIndex": 1,
+        "explanation": "Son métier."
+      },
+      {
+        "question": "Négation de « He works » :",
+        "options": [
+          "He doesn’t works.",
+          "He doesn’t work.",
+          "He don’t work.",
+          "He not work."
+        ],
+        "correctIndex": 1,
+        "explanation": "Doesn’t work."
+      },
+      {
+        "question": "« Have » avec she devient :",
+        "options": [
+          "haves",
+          "has",
+          "have",
+          "having"
+        ],
+        "correctIndex": 1,
+        "explanation": "Has."
+      },
+      {
+        "question": "Où met-on le -s de la troisième personne ?",
+        "options": [
+          "Après does",
+          "Sur le verbe sans does",
+          "Sur le pronom",
+          "Nulle part"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sans does."
+      }
+    ],
+    "fiche_memo": [
+      "Article obligatoire devant un métier au singulier : a ou an.",
+      "Présent simple : he, she, it + verbe + s ou es ou ies.",
+      "Does / doesn’t + verbe de base : le s disparaît.",
+      "What does he do ? He is a… (réponse avec to be).",
+      "Where does he work ? He works at / in…",
+      "Au pluriel : They are teachers (sans article)."
+    ],
+    "lexique": [
+      {
+        "terme": "Job",
+        "definition": "Métier, travail."
+      },
+      {
+        "terme": "Work",
+        "definition": "Travailler."
+      },
+      {
+        "terme": "Farmer",
+        "definition": "Cultivateur."
+      },
+      {
+        "terme": "Fisherman",
+        "definition": "Pêcheur."
+      },
+      {
+        "terme": "Tailor",
+        "definition": "Tailleur."
+      },
+      {
+        "terme": "Port",
+        "definition": "Port."
+      },
+      {
+        "terme": "Hospital",
+        "definition": "Hôpital."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Règle",
+        "front": "Article devant un métier ?",
+        "back": "Obligatoire : a ou an."
+      },
+      {
+        "tag": "Règle",
+        "front": "Verbe teach avec she ?",
+        "back": "Teaches."
+      },
+      {
+        "tag": "Règle",
+        "front": "Verbe study avec he ?",
+        "back": "Studies."
+      },
+      {
+        "tag": "Formule",
+        "front": "Comment demander le métier ?",
+        "back": "What does he do ?"
+      },
+      {
+        "tag": "Piège",
+        "front": "Does he work ou works ?",
+        "back": "Does he work."
+      },
+      {
+        "tag": "Mot",
+        "front": "Que signifie a trader ?",
+        "back": "Un commerçant."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Se présenter et vivre à l’école",
+    "resume_court": "Nommer les métiers courants au Sénégal, employer les articles a et an devant un métier, conjuguer le présent simple à la troisième personne avec -s ou -es, et poser les questions What does he do et Where does she work.",
+    "schemas": [
+      {
+        "id": "6a-04-metiers",
+        "titre": "Schéma : les métiers et le présent simple",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des métiers et du présent simple à la troisième personne : l’article a ou an devant le métier, le verbe prend un s avec he, she, it, et la question What does he do\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les métiers et le présent simple</text>\n  <rect x=\"20\" y=\"40\" width=\"330\" height=\"100\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"185\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Article obligatoire</text>\n  <text x=\"185\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-style=\"italic\">She is a teacher.</text><text x=\"185\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-style=\"italic\">He is an engineer.</text><text x=\"185\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">a + consonne · an + voyelle</text>\n  <rect x=\"370\" y=\"40\" width=\"330\" height=\"100\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"535\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">he / she / it + s</text>\n  <text x=\"535\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-style=\"italic\">He works. She drives.</text><text x=\"535\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-style=\"italic\">He teaches. She goes.</text><text x=\"535\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">-es après ch, sh, s, o, x</text>\n  <rect x=\"20\" y=\"160\" width=\"680\" height=\"124\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Parler d’un métier</text>\n  <text x=\"360\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-style=\"italic\">What does your father do ?</text>\n  <text x=\"360\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-style=\"italic\">He is a fisherman. He catches fish.</text>\n  <text x=\"360\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-style=\"italic\">Where does he work ?  →  He works at the port.</text>\n  <text x=\"360\" y=\"274\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" fill=\"#E85D3F\" font-weight=\"700\">après does, le verbe reste sans s</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "L’article a ou an est obligatoire devant un métier au singulier."
+          },
+          {
+            "num": 2,
+            "label": "Avec he, she, it, le verbe prend -s ou -es."
+          },
+          {
+            "num": 3,
+            "label": "Après does, le verbe reste à la forme de base, sans -s."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-ang-05-time-dates",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "anglais",
+    "numero_chapitre": 5,
+    "titre_chapitre": "L’heure, les jours, les mois et les dates",
+    "duree_heures": 4,
+    "objectifs_pedagogiques": [
+      "Dire l’heure en anglais.",
+      "Nommer les jours et les mois.",
+      "Dire et écrire une date.",
+      "Employer at, on et in avec le temps."
+    ],
+    "prerequis": [
+      "Connaître les nombres.",
+      "Connaître to be."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "3:15 is:",
+        "options": [
+          "quarter to three",
+          "quarter past three",
+          "half past three",
+          "three o’clock"
+        ],
+        "correctIndex": 1,
+        "explanation": "Quarter past three."
+      },
+      {
+        "question": "« I have English ... Monday. »",
+        "options": [
+          "at",
+          "on",
+          "in",
+          "to"
+        ],
+        "correctIndex": 1,
+        "explanation": "On devant un jour."
+      },
+      {
+        "question": "Which is correct?",
+        "options": [
+          "monday",
+          "Monday",
+          "MONday",
+          "monDay"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les jours prennent une majuscule."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Dire l’heure",
+        "introduction": [
+          "Un élève doit connaître l’heure pour son emploi du temps : à quelle heure commence le cours d’anglais ? À quelle heure sonne la récréation ? L’anglais dit l’heure d’une manière particulière avec les mots past et to."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "What time is it ?",
+            "contenu": [
+              "Pour demander l’heure, on dit **What time is it ?** ou **What’s the time ?** Pour répondre, on commence par **It is** ou **It’s**. Pour une heure pile, on ajoute **o’clock** : « It’s eight **o’clock**. » (Il est huit heures.) Pour les minutes, on emploie **past** (« et ») jusqu’à la demi-heure, puis **to** (« moins ») ensuite.",
+              "**Quarter** signifie « quart » et **half** « demi ». Donc 8:15 se dit « **quarter past** eight », 8:30 « **half past** eight », 8:45 « **quarter to** nine ». Les autres minutes : 8:10 « ten **past** eight », 8:20 « twenty **past** eight », 8:40 « twenty **to** nine », 8:50 « ten **to** nine ». Avec **to**, on nomme l’heure **suivante** : 8:45 est « quarter to **nine** ».",
+              "On peut aussi dire l’heure de manière numérique : 8:25 « eight twenty-five », 9:05 « nine oh five ». À l’oral, on précise souvent le moment avec **a.m.** (avant midi, ante meridiem) et **p.m.** (après midi, post meridiem) : « 7:30 **a.m.** » est le matin, « 3 **p.m.** » est l’après-midi. Midi se dit **noon** et minuit **midnight**."
+            ],
+            "attention": "Méthode et pièges fréquents : avec past, on garde l’heure actuelle (quarter past eight) ; avec to, on prend l’heure suivante (quarter to nine). On n’écrit pas « quarter to eight » pour 8:45. Enfin, o’clock ne s’emploie que pour une heure pile : on ne dit pas « eight fifteen o’clock ».",
+            "tableau": {
+              "titre": "Dire l’heure",
+              "headers": [
+                "Heure",
+                "En anglais",
+                "Remarque"
+              ],
+              "rows": [
+                [
+                  "8:00",
+                  "It’s eight o’clock.",
+                  "o’clock pour l’heure pile"
+                ],
+                [
+                  "8:15",
+                  "It’s quarter past eight.",
+                  "past : et"
+                ],
+                [
+                  "8:30",
+                  "It’s half past eight.",
+                  "half : demi"
+                ],
+                [
+                  "8:45",
+                  "It’s quarter to nine.",
+                  "to : moins, heure suivante"
+                ],
+                [
+                  "12:00",
+                  "It’s noon.",
+                  "noon : midi"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "L’heure dans la journée de l’élève",
+            "contenu": [
+              "Pour parler de l’emploi du temps, on dit : « School **starts at** half past seven. » « Break time is **at** ten o’clock. » « Lunch is **at** twelve. » « I get up **at** six and I go to bed **at** nine. » On emploie toujours **at** devant une heure. Pour demander à quelle heure : « **What time** does the English class start ? — It starts at nine. »",
+              "Pour parler de la durée, on emploie **from … to** : « School is **from** half past seven **to** one o’clock. » Pour dire combien de temps dure une activité : « The English lesson lasts **one hour**. » (une heure) ; « The break lasts **fifteen minutes**. » On dit aussi **every day** (tous les jours), **every Monday** (tous les lundis) : « We have sport **every Friday** at ten. » Pour l’emploi du temps, on dit **timetable** : « Look at the timetable : we have maths at eight and French at nine. »",
+              "Un petit dialogue : Fatou : « What time is it, Moussa ? » Moussa : « It’s ten to eight. » Fatou : « Oh no ! The class starts at eight. We are late ! » Moussa : « Don’t worry. It’s only quarter to eight on my watch. » On voit ainsi comment l’heure s’emploie dans les conversations réelles. Pour dire en retard : **late** ; en avance : **early** ; à l’heure : **on time**."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6a-05-heure"
+        ]
+      },
+      {
+        "titre": "Les jours, les mois et les dates",
+        "introduction": [
+          "Pour parler du calendrier scolaire, on emploie les jours, les mois et les nombres ordinaux. Les jours et les mois prennent toujours une majuscule en anglais."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Jours et mois",
+            "contenu": [
+              "Les jours de la semaine sont : **Monday** (lundi), **Tuesday** (mardi), **Wednesday** (mercredi), **Thursday** (jeudi), **Friday** (vendredi), **Saturday** (samedi), **Sunday** (dimanche). Au Sénégal, la semaine d’école va du lundi au samedi matin selon les établissements. Les mois sont : **January**, **February**, **March**, **April**, **May**, **June**, **July**, **August**, **September**, **October**, **November**, **December**.",
+              "Les quatre saisons sont **spring** (printemps), **summer** (été), **autumn** (automne) et **winter** (hiver) ; au Sénégal, on parle surtout de **the dry season** (la saison sèche) et **the rainy season** (la saison des pluies). Pour demander le jour : « **What day is it today ?** — It is Wednesday. »"
+            ],
+            "attention": "Méthode et pièges fréquents : les jours et les mois prennent toujours une majuscule : Monday, October. Ne confondez pas les prépositions : at pour l’heure, on pour le jour, in pour le mois. On dit donc « on Monday at eight », mais « in October ».",
+            "tableau": {
+              "titre": "Choisir at, on ou in",
+              "headers": [
+                "Préposition",
+                "Emploi",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "at",
+                  "une heure précise",
+                  "at 7:30, at noon"
+                ],
+                [
+                  "on",
+                  "un jour, une date",
+                  "on Monday, on April 4th"
+                ],
+                [
+                  "in",
+                  "un mois, une saison, une année",
+                  "in October, in 2026"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Dire la date",
+            "contenu": [
+              "Pour demander la date, on dit **What is the date today ?** On répond avec un **nombre ordinal** : « It is **the fourth of April** » ou « It is **April the fourth** ». À l’écrit, on peut noter « April 4th » ou « 4th April ». Les ordinaux sont : 1st first, 2nd second, 3rd third, 4th fourth, 5th fifth, jusqu’à 31st thirty-first.",
+              "Pour la date de naissance : « I was born **on** the twelfth of June, **in** 2014. » Pour une fête : « Independence Day is **on** the fourth of April. » (la fête de l’Indépendance du Sénégal a lieu le 4 avril). Pour Noël : « Christmas is **on** December the twenty-fifth. » Pour parler d’un événement de l’année scolaire : « The school year starts **in** October. »",
+              "Pour parler d’une fête religieuse ou nationale, on emploie les mêmes prépositions. « Tabaski is **in** the summer this year. » « Independence Day is **on** the fourth of April. » « Labour Day is **on** May the first. » Pour dire « demain » et « hier », on emploie **tomorrow** et **yesterday** : « Yesterday was Sunday ; today is Monday ; tomorrow is Tuesday. » Pour dire la semaine prochaine : **next week** ; la semaine dernière : **last week**. Avec next et last, on n’emploie ni at, ni on, ni in.",
+              "Voici un paragraphe modèle : « Today is Monday, the fifth of May. It is half past seven. School starts at eight. We have English on Monday and Thursday. Our holidays are in July and August. » On voit la combinaison de l’heure, du jour, de la date et des prépositions at, on et in."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Choisir la bonne préposition",
+                "enonce": "Complétez : « The party is ... Saturday ... six o’clock ... June. »",
+                "etapes": [
+                  "Saturday est un jour : on.",
+                  "Six o’clock est une heure : at.",
+                  "June est un mois : in."
+                ],
+                "conclusion": "« The party is on Saturday at six o’clock in June. »"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Dire l’heure",
+        "enonce": "Écrivez l’heure en lettres : 1) 7:00 ; 2) 7:15 ; 3) 7:30 ; 4) 7:45.",
+        "corrige_etapes": [
+          "1) It’s seven o’clock. 2) It’s quarter past seven.",
+          "3) It’s half past seven. 4) It’s quarter to eight.",
+          "Avec to, on nomme l’heure suivante : 7:45 se dit quarter to eight."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "At, on ou in",
+        "enonce": "Complétez : 1) I have maths ... Tuesday. 2) School starts ... eight. 3) My birthday is ... May. 4) It is ... 2026.",
+        "corrige_etapes": [
+          "1) on Tuesday : un jour. 2) at eight : une heure.",
+          "3) in May : un mois. 4) in 2026 : une année.",
+          "At pour l’heure, on pour le jour ou la date, in pour le mois ou l’année."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Les majuscules",
+        "enonce": "Corrigez : 1) we have english on monday. 2) my birthday is in april.",
+        "corrige_etapes": [
+          "1) We have English on Monday : majuscule à la phrase, à English et à Monday.",
+          "2) My birthday is in April : majuscule à My et à April.",
+          "Les jours, les mois, les langues et la première lettre d’une phrase prennent une majuscule."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Écrire une date",
+        "enonce": "Écrivez en toutes lettres : 1) le 4 avril ; 2) le 21 mai ; 3) le 3 mars.",
+        "corrige_etapes": [
+          "1) the fourth of April (April the fourth).",
+          "2) the twenty-first of May. 3) the third of March.",
+          "On emploie les nombres ordinaux et une majuscule au mois."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Mon emploi du temps",
+        "enonce": "Écrivez trois phrases sur votre journée avec des heures : lever, début des cours, repas.",
+        "corrige_etapes": [
+          "Modèle : « I get up at six o’clock. School starts at half past seven. Lunch is at one o’clock. »",
+          "On vérifie la préposition at devant chaque heure et la bonne formule past ou to.",
+          "Chaque phrase doit avoir un sujet et un verbe, au présent simple."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Une journée à l’école",
+        "enonce": "Sujet : décrivez en huit phrases une journée d’école au Sénégal. Donnez le jour, la date, au moins quatre heures différentes (dont quarter past et quarter to) et employez at, on et in.",
+        "corrige_etapes": [
+          "Modèle : « Today is Tuesday, the fifth of May. I get up at six o’clock. School starts at half past seven. We have English at quarter past nine. Break is at ten. Lunch is at quarter to one. In the afternoon, I go home at four. »",
+          "On vérifie : le jour avec une majuscule, la date ordinale, at devant les heures, on devant le jour, past et to correctement employés.",
+          "Le texte doit rester cohérent et suivre l’ordre de la journée."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "« It’s quarter past eight » signifie :",
+        "options": [
+          "8 h 15",
+          "8 h 45",
+          "7 h 45",
+          "8 h 30"
+        ],
+        "correctIndex": 0,
+        "explanation": "Quarter past : et quart."
+      },
+      {
+        "question": "« It’s half past two » signifie :",
+        "options": [
+          "2 h 30",
+          "1 h 30",
+          "3 h 30",
+          "2 h 15"
+        ],
+        "correctIndex": 0,
+        "explanation": "Half past : et demie."
+      },
+      {
+        "question": "« Quarter to nine » :",
+        "options": [
+          "9 h 15",
+          "8 h 45",
+          "8 h 15",
+          "9 h 45"
+        ],
+        "correctIndex": 1,
+        "explanation": "Quarter to nine : 8 h 45."
+      },
+      {
+        "question": "« We have English ... Monday. »",
+        "options": [
+          "at",
+          "on",
+          "in",
+          "to"
+        ],
+        "correctIndex": 1,
+        "explanation": "On devant un jour."
+      },
+      {
+        "question": "« School starts ... eight. »",
+        "options": [
+          "on",
+          "in",
+          "at",
+          "to"
+        ],
+        "correctIndex": 2,
+        "explanation": "At devant une heure."
+      },
+      {
+        "question": "« My birthday is ... May. »",
+        "options": [
+          "on",
+          "at",
+          "in",
+          "to"
+        ],
+        "correctIndex": 2,
+        "explanation": "In devant un mois."
+      },
+      {
+        "question": "Quelle écriture est correcte ?",
+        "options": [
+          "monday",
+          "Monday",
+          "MONday",
+          "monday."
+        ],
+        "correctIndex": 1,
+        "explanation": "Majuscule."
+      },
+      {
+        "question": "« 2nd » se dit :",
+        "options": [
+          "twond",
+          "second",
+          "twoth",
+          "secund"
+        ],
+        "correctIndex": 1,
+        "explanation": "Second."
+      },
+      {
+        "question": "« Noon » signifie :",
+        "options": [
+          "minuit",
+          "midi",
+          "soir",
+          "matin"
+        ],
+        "correctIndex": 1,
+        "explanation": "Noon : midi."
+      },
+      {
+        "question": "« What day is it today ? » demande :",
+        "options": [
+          "l’heure",
+          "le jour",
+          "le mois",
+          "l’année"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le jour."
+      },
+      {
+        "question": "« Late » signifie :",
+        "options": [
+          "en avance",
+          "en retard",
+          "à l’heure",
+          "tôt"
+        ],
+        "correctIndex": 1,
+        "explanation": "Late : en retard."
+      }
+    ],
+    "fiche_memo": [
+      "What time is it ? It’s eight o’clock.",
+      "Past jusqu’à 30 minutes ; to après, avec l’heure suivante.",
+      "Quarter = quart ; half = demi ; noon = midi.",
+      "At + heure ; on + jour, date ; in + mois, année.",
+      "Jours et mois : toujours une majuscule.",
+      "Dates : nombres ordinaux, the fourth of April."
+    ],
+    "lexique": [
+      {
+        "terme": "Clock",
+        "definition": "Horloge."
+      },
+      {
+        "terme": "Watch",
+        "definition": "Montre."
+      },
+      {
+        "terme": "Late",
+        "definition": "En retard."
+      },
+      {
+        "terme": "Early",
+        "definition": "En avance, tôt."
+      },
+      {
+        "terme": "Week",
+        "definition": "Semaine."
+      },
+      {
+        "terme": "Month",
+        "definition": "Mois."
+      },
+      {
+        "terme": "Holiday",
+        "definition": "Vacances, jour férié."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Formule",
+        "front": "Comment demander l’heure ?",
+        "back": "What time is it ?"
+      },
+      {
+        "tag": "Règle",
+        "front": "8:45 en anglais ?",
+        "back": "Quarter to nine."
+      },
+      {
+        "tag": "Règle",
+        "front": "Préposition devant une heure ?",
+        "back": "At."
+      },
+      {
+        "tag": "Règle",
+        "front": "Préposition devant un jour ?",
+        "back": "On."
+      },
+      {
+        "tag": "Règle",
+        "front": "Préposition devant un mois ?",
+        "back": "In."
+      },
+      {
+        "tag": "Règle",
+        "front": "Jours et mois : majuscule ?",
+        "back": "Oui, toujours."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Se présenter et vivre à l’école",
+    "resume_court": "Demander et dire l’heure avec past et to, nommer les jours et les mois avec une majuscule, dire une date avec les nombres ordinaux, et choisir entre les prépositions at, on et in pour situer un événement dans le temps.",
+    "schemas": [
+      {
+        "id": "6a-05-heure",
+        "titre": "Schéma : l’heure, les jours et les prépositions de temps",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma pour dire l’heure en anglais avec past et to, et les prépositions at pour une heure, on pour un jour ou une date, in pour un mois ou une année\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">L’heure, les jours et les dates</text>\n  <rect x=\"20\" y=\"40\" width=\"330\" height=\"118\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"185\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">L’heure : past et to</text>\n  <text x=\"185\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">8:00  eight o’clock</text><text x=\"185\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">8:15  quarter past eight</text><text x=\"185\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">8:30  half past eight</text><text x=\"185\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">8:45  quarter to nine</text>\n  <rect x=\"370\" y=\"40\" width=\"330\" height=\"118\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"535\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les prépositions de temps</text>\n  <text x=\"535\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">at + heure : at 7:30</text><text x=\"535\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">on + jour, date : on Monday</text><text x=\"535\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">in + mois, année : in May</text>\n  <rect x=\"20\" y=\"176\" width=\"680\" height=\"108\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"198\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les jours et les mois commencent par une majuscule</text>\n  <text x=\"360\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Monday  Tuesday  Wednesday  Thursday  Friday  Saturday  Sunday</text>\n  <text x=\"360\" y=\"246\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">January  February  March  April  May  June  July  August</text>\n  <text x=\"360\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-style=\"italic\">What time is it ?   What is the date today ?</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Past pour les minutes jusqu’à la demi-heure, to ensuite avec l’heure suivante."
+          },
+          {
+            "num": 2,
+            "label": "At devant une heure, on devant un jour ou une date, in devant un mois ou une année."
+          },
+          {
+            "num": 3,
+            "label": "Jours et mois commencent par une majuscule."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-ang-06-family",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "anglais",
+    "numero_chapitre": 6,
+    "titre_chapitre": "Ma famille",
+    "duree_heures": 4,
+    "objectifs_pedagogiques": [
+      "Nommer les membres de la famille.",
+      "Employer have got et has got.",
+      "Employer le génitif ’s.",
+      "Présenter sa famille en quelques phrases."
+    ],
+    "prerequis": [
+      "Connaître to be.",
+      "Savoir se présenter."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "« Uncle » means:",
+        "options": [
+          "oncle",
+          "tante",
+          "cousin",
+          "grand-père"
+        ],
+        "correctIndex": 0,
+        "explanation": "Uncle : oncle."
+      },
+      {
+        "question": "Which sentence is correct?",
+        "options": [
+          "She have got a brother.",
+          "She has got a brother.",
+          "She got has a brother.",
+          "She haves a brother."
+        ],
+        "correctIndex": 1,
+        "explanation": "Has got avec she."
+      },
+      {
+        "question": "« Le sac d’Awa » is:",
+        "options": [
+          "the bag of Awa",
+          "Awa bag",
+          "Awa’s bag",
+          "bag Awa’s"
+        ],
+        "correctIndex": 2,
+        "explanation": "Awa’s bag."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Le vocabulaire de la famille",
+        "introduction": [
+          "Au Sénégal, la famille est très étendue : on vit souvent avec les grands-parents, les oncles, les tantes et de nombreux cousins. L’anglais possède un vocabulaire précis pour chacun, que l’on emploie pour présenter sa famille à un correspondant."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les membres de la famille",
+            "contenu": [
+              "Voici les mots à connaître : **father** (père) et **mother** (mère), qui forment les **parents** ; **brother** (frère) et **sister** (sœur) ; **grandfather** (grand-père) et **grandmother** (grand-mère), qui forment les **grandparents** ; **uncle** (oncle) et **aunt** (tante) ; **cousin** (cousin, cousine) ; **son** (fils) et **daughter** (fille). Les formes familières sont **dad** (papa), **mum** (maman), **grandpa** et **granny**.",
+              "Pour présenter sa famille, on dit : « This is my family. This is my **father**, Mr Diop. This is my **mother**, Mrs Diop. I have got two **brothers** and one **sister**. » On désigne une personne proche avec **this** (singulier) et plusieurs personnes avec **these** : « **These are** my cousins. » Pour dire ce que chacun fait : « My father is a driver ; my mother is a teacher. »",
+              "Pour parler d’un membre de la famille, on emploie les adjectifs possessifs : **my** (mon), **your** (ton), **his** (son, d’un garçon), **her** (son, d’une fille), **our** (notre), **their** (leur). « **My** grandmother lives in Thiès. » « **His** uncle is a fisherman. » « **Her** aunt is a nurse. »"
+            ],
+            "attention": "Méthode et pièges fréquents : cousin sert pour le garçon et pour la fille, et il ne change pas. Parents veut dire père et mère, alors que « relatives » désigne l’ensemble de la famille. Enfin, his s’accorde avec le possesseur : pour Moussa, on dit his sister, et pour Awa, her brother.",
+            "tableau": {
+              "titre": "La famille",
+              "headers": [
+                "Mot anglais",
+                "Traduction",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "father / mother",
+                  "père / mère",
+                  "My father is a driver."
+                ],
+                [
+                  "brother / sister",
+                  "frère / sœur",
+                  "I have a sister."
+                ],
+                [
+                  "grandfather / grandmother",
+                  "grand-père / grand-mère",
+                  "My grandmother lives in Thiès."
+                ],
+                [
+                  "uncle / aunt",
+                  "oncle / tante",
+                  "His uncle is a fisherman."
+                ],
+                [
+                  "cousin",
+                  "cousin, cousine",
+                  "These are my cousins."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Parler de l’âge et de l’apparence des proches",
+            "contenu": [
+              "Pour décrire un membre de la famille, on dit son âge avec **to be** : « My brother **is** nine. My sister **is** sixteen. My grandfather **is** seventy. » On peut ajouter un adjectif : **tall** (grand), **short** (petit), **young** (jeune), **old** (âgé), **kind** (gentil), **funny** (drôle). « My grandmother is old but she is very kind. » « My cousin is tall and funny. »",
+              "Pour parler des activités en famille, on emploie le présent simple : « On Sunday, we **visit** my grandmother. » « My mother **cooks** thiéboudienne and my father **reads** the newspaper. » « My brothers **play** football with their cousins. » On peut aussi dire ce que chacun aime : « My sister **likes** music. » « My uncle **loves** fishing. » Pour parler d’un membre de la famille que l’on admire : « My grandfather is the head of the family : everybody listens to him. »",
+              "Pour dire où vit un parent : « My uncle **lives in** Dakar. » Pour dire avec qui l’on vit : « I **live with** my parents and my two brothers. » À l’école, on dit souvent : « I **have** a big family. » ou « I **haven’t got** any sisters ». Ces phrases utilisent les structures du paragraphe suivant."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6a-06-famille"
+        ]
+      },
+      {
+        "titre": "Have got et le génitif",
+        "introduction": [
+          "Pour dire ce que l’on possède, on emploie **have got**. Pour dire à qui appartient quelque chose, on emploie le **génitif**."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Have got et has got",
+            "contenu": [
+              "**Have got** exprime la possession et la famille : « I **have got** two brothers. » Avec **I, you, we, they**, on dit **have got** ; avec **he, she, it**, on dit **has got**. À l’oral, on emploie souvent la forme courte : **I’ve got**, **you’ve got**, **she’s got**, **he’s got**.",
+              "Pour la **négation**, on ajoute **not** : « We **haven’t got** a car. » « He **hasn’t got** any sisters. » Pour la **question**, on inverse : « **Have you got** a brother ? — Yes, I **have**. / No, I **haven’t**. » « **Has she got** an uncle ? — Yes, she **has**. / No, she **hasn’t**. » Dans les réponses courtes, on ne répète pas **got**.",
+              "Pour demander le nombre : « **How many** brothers have you got ? — I have got two. » Après **how many**, le nom est toujours au **pluriel**. On dit aussi **any** dans les phrases négatives et les questions : « I haven’t got **any** sisters. » « Have you got **any** cousins in Dakar ? »"
+            ],
+            "attention": "Méthode et pièges fréquents : avec he, she, it, on dit has got, jamais « have got ». Dans les réponses courtes, on ne répète pas got : « Yes, I have » et non « Yes, I have got ». Après how many, le nom est au pluriel : « How many brothers ? ».",
+            "tableau": {
+              "titre": "Have got",
+              "headers": [
+                "Forme",
+                "I / you / we / they",
+                "he / she / it"
+              ],
+              "rows": [
+                [
+                  "Affirmative",
+                  "I have got a sister.",
+                  "She has got a cousin."
+                ],
+                [
+                  "Négative",
+                  "We haven’t got a dog.",
+                  "He hasn’t got any sisters."
+                ],
+                [
+                  "Question",
+                  "Have you got a brother ?",
+                  "Has she got an uncle ?"
+                ],
+                [
+                  "Réponse courte",
+                  "Yes, I have. / No, I haven’t.",
+                  "Yes, she has. / No, she hasn’t."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Le génitif ’s",
+            "contenu": [
+              "Pour dire « la sœur de Moussa », l’anglais place le **possesseur d’abord**, suivi de **’s**, puis le nom, **sans article** : « **Moussa’s sister** ». De même « **Awa’s bag** » (le sac d’Awa), « **my father’s car** » (la voiture de mon père). On pose la question avec **Whose** : « **Whose** book is this ? — It is **Fatou’s**. »",
+              "Quand le possesseur est un **pluriel** terminé par -s, on ajoute seulement l’apostrophe : « **my parents’** house » (la maison de mes parents). Quand le pluriel est irrégulier (children, men), on ajoute ’s : « the **children’s** room ». On n’emploie pas le génitif pour les objets : « the door **of** the room » et non « the room’s door ».",
+              "Pour poser des questions à un correspondant sur sa famille, on peut dire : « **How many** brothers and sisters have you got ? » « **What is** your mother’s job ? » « **Where** does your grandmother live ? » « **How old** is your sister ? » Chaque question utilise un mot interrogatif qui précède to be, have ou do. En répondant, on utilise des phrases complètes : « I have got three brothers. My mother is a nurse. »",
+              "Voici un texte modèle : « This is my family. My father’s name is Ibrahima and my mother’s name is Aminata. I have got two brothers, Moussa and Alioune, and one sister, Awa. Awa’s best friend is my cousin Fatou. My grandmother’s house is in Thiès. We visit her every holiday. » Ce texte utilise le vocabulaire, have got et le génitif."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Utiliser le génitif",
+                "enonce": "Dites en anglais : « le père de Fatou » et « les livres des élèves ».",
+                "etapes": [
+                  "On met le possesseur en premier : Fatou.",
+                  "On ajoute ’s : Fatou’s father.",
+                  "Pour un pluriel en -s, on met seulement l’apostrophe : the students’ books."
+                ],
+                "conclusion": "« Fatou’s father » et « the students’ books »."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Traduire la parenté",
+        "enonce": "Traduisez : 1) mon oncle ; 2) sa grand-mère (de Fatou) ; 3) mes cousins ; 4) ma tante.",
+        "corrige_etapes": [
+          "1) my uncle. 2) her grandmother : Fatou est une fille.",
+          "3) my cousins. 4) my aunt.",
+          "On emploie l’adjectif possessif qui correspond au possesseur : her pour une fille."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Have got ou has got",
+        "enonce": "Complétez : 1) I ... two brothers. 2) She ... a cousin. 3) We ... a big family. 4) He ... three aunts.",
+        "corrige_etapes": [
+          "1) have got : avec I. 2) has got : avec she.",
+          "3) have got : avec we. 4) has got : avec he.",
+          "Has got avec he, she, it ; have got avec les autres pronoms."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Le génitif",
+        "enonce": "Écrivez avec le génitif : 1) la voiture de mon père ; 2) le sac d’Awa ; 3) la maison de mes parents.",
+        "corrige_etapes": [
+          "1) my father’s car. 2) Awa’s bag.",
+          "3) my parents’ house : pluriel en -s, apostrophe seule.",
+          "Le possesseur vient en premier, puis ’s, puis le nom sans article."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Négation et question",
+        "enonce": "Transformez « She has got a sister » en négation, en question, puis donnez la réponse courte négative.",
+        "corrige_etapes": [
+          "Négation : She hasn’t got a sister.",
+          "Question : Has she got a sister ? Réponse courte : No, she hasn’t.",
+          "Dans la réponse courte, on ne répète pas got."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Corriger les erreurs",
+        "enonce": "Corrigez : 1) He have got a brother. 2) The sister of Moussa is tall. 3) Yes, I have got.",
+        "corrige_etapes": [
+          "1) He has got a brother : has avec he.",
+          "2) Moussa’s sister is tall : génitif. 3) Yes, I have : on ne répète pas got.",
+          "On vérifie l’accord de has, la forme du génitif et la réponse courte."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Présenter ma famille",
+        "enonce": "Sujet : présentez votre famille en huit phrases. Employez have got, au moins deux génitifs, deux adjectifs possessifs, l’âge de deux personnes et le nom d’une ville du Sénégal où habite un parent.",
+        "corrige_etapes": [
+          "Modèle : « I have got a big family. I have got two brothers and one sister. My father’s name is Ibrahima. My mother is a teacher. Awa is my sister : she is fifteen. My grandmother’s house is in Thiès. Her kitchen is big. My uncle has got a shop in Kaolack. »",
+          "On vérifie : have got et has got bien accordés, le génitif, l’âge avec to be, les possessifs, un lieu du Sénégal.",
+          "Le texte reste simple, avec des phrases complètes."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "« Aunt » signifie :",
+        "options": [
+          "oncle",
+          "tante",
+          "cousine",
+          "sœur"
+        ],
+        "correctIndex": 1,
+        "explanation": "Aunt : tante."
+      },
+      {
+        "question": "« Grandparents » désigne :",
+        "options": [
+          "les parents",
+          "les grands-parents",
+          "les cousins",
+          "les oncles"
+        ],
+        "correctIndex": 1,
+        "explanation": "Grands-parents."
+      },
+      {
+        "question": "« She ... a brother. »",
+        "options": [
+          "have got",
+          "has got",
+          "haves got",
+          "is got"
+        ],
+        "correctIndex": 1,
+        "explanation": "Has got."
+      },
+      {
+        "question": "« We ... a dog. » (négation)",
+        "options": [
+          "hasn’t got",
+          "haven’t got",
+          "don’t got",
+          "not got"
+        ],
+        "correctIndex": 1,
+        "explanation": "Haven’t got."
+      },
+      {
+        "question": "Réponse courte à « Have you got a sister ? » :",
+        "options": [
+          "Yes, I have got.",
+          "Yes, I have.",
+          "Yes, I do.",
+          "Yes, I am."
+        ],
+        "correctIndex": 1,
+        "explanation": "Yes, I have."
+      },
+      {
+        "question": "« La sœur de Moussa » :",
+        "options": [
+          "the sister of Moussa",
+          "Moussa’s sister",
+          "Moussa sister’s",
+          "Moussas sister"
+        ],
+        "correctIndex": 1,
+        "explanation": "Moussa’s sister."
+      },
+      {
+        "question": "« La maison de mes parents » :",
+        "options": [
+          "my parents’ house",
+          "my parent’s house",
+          "the house’s parents",
+          "my parents house’"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pluriel en -s : apostrophe seule."
+      },
+      {
+        "question": "« Whose bag is this ? » demande :",
+        "options": [
+          "où est le sac",
+          "à qui est le sac",
+          "de quelle couleur",
+          "combien de sacs"
+        ],
+        "correctIndex": 1,
+        "explanation": "Whose : à qui."
+      },
+      {
+        "question": "Après « How many », le nom est :",
+        "options": [
+          "au singulier",
+          "au pluriel",
+          "sans article jamais",
+          "au génitif"
+        ],
+        "correctIndex": 1,
+        "explanation": "Pluriel."
+      },
+      {
+        "question": "Pour une fille, « sa mère » se dit :",
+        "options": [
+          "his mother",
+          "her mother",
+          "my mother",
+          "their mother"
+        ],
+        "correctIndex": 1,
+        "explanation": "Her."
+      },
+      {
+        "question": "« Cousin » désigne :",
+        "options": [
+          "seulement un garçon",
+          "seulement une fille",
+          "un garçon ou une fille",
+          "un oncle"
+        ],
+        "correctIndex": 2,
+        "explanation": "Cousin : garçon ou fille."
+      }
+    ],
+    "fiche_memo": [
+      "Famille : father, mother, brother, sister, uncle, aunt, cousin, grandparents.",
+      "Have got avec I, you, we, they ; has got avec he, she, it.",
+      "Négation : haven’t / hasn’t got ; question : Have / Has … got ?",
+      "Réponses courtes sans répéter got : Yes, I have.",
+      "Génitif : possesseur + ’s + nom ; pluriel en -s : apostrophe seule.",
+      "His pour un garçon, her pour une fille."
+    ],
+    "lexique": [
+      {
+        "terme": "Family",
+        "definition": "Famille."
+      },
+      {
+        "terme": "Parents",
+        "definition": "Père et mère."
+      },
+      {
+        "terme": "Relatives",
+        "definition": "Membres de la famille."
+      },
+      {
+        "terme": "Twin",
+        "definition": "Jumeau, jumelle."
+      },
+      {
+        "terme": "Kind",
+        "definition": "Gentil."
+      },
+      {
+        "terme": "Funny",
+        "definition": "Drôle."
+      },
+      {
+        "terme": "Whose",
+        "definition": "À qui."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Règle",
+        "front": "Have got ou has got avec she ?",
+        "back": "Has got."
+      },
+      {
+        "tag": "Règle",
+        "front": "Réponse courte à Have you got… ?",
+        "back": "Yes, I have."
+      },
+      {
+        "tag": "Règle",
+        "front": "Génitif : quel ordre ?",
+        "back": "Possesseur + ’s + nom."
+      },
+      {
+        "tag": "Mot",
+        "front": "Que signifie grandmother ?",
+        "back": "Grand-mère."
+      },
+      {
+        "tag": "Formule",
+        "front": "Comment demander à qui est un objet ?",
+        "back": "Whose … is this ?"
+      },
+      {
+        "tag": "Règle",
+        "front": "Pluriel en -s et génitif ?",
+        "back": "Apostrophe seule : my parents’ house."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : La famille, la maison et la vie de tous les jours",
+    "resume_court": "Nommer les membres de la famille, dire ce que l’on possède avec have got et has got à toutes les formes, et exprimer la parenté ou l’appartenance avec le génitif ’s.",
+    "schemas": [
+      {
+        "id": "6a-06-famille",
+        "titre": "Schéma : la famille, have got et le génitif",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la famille : le vocabulaire de parenté, have got et has got, et le génitif avec apostrophe s placé après le possesseur\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La famille : have got et le génitif</text>\n  <rect x=\"20\" y=\"40\" width=\"680\" height=\"84\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les membres de la famille</text>\n  <text x=\"360\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">grandfather · grandmother · father · mother · uncle · aunt</text>\n  <text x=\"360\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">brother · sister · cousin · son · daughter · parents</text>\n  <rect x=\"20\" y=\"140\" width=\"330\" height=\"144\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"185\" y=\"162\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">have got / has got</text>\n  <text x=\"185\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">I have got two brothers.</text><text x=\"185\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">She has got a cousin.</text>\n  <text x=\"185\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">He hasn’t got any sisters.</text><text x=\"185\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Have you got a dog ?</text><text x=\"185\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Yes, I have. / No, I haven’t.</text>\n  <rect x=\"370\" y=\"140\" width=\"330\" height=\"144\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"535\" y=\"162\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Le génitif : ’s</text>\n  <text x=\"535\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-style=\"italic\">Moussa’s sister</text><text x=\"535\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">la sœur de Moussa</text>\n  <text x=\"535\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-style=\"italic\">Awa’s bag</text><text x=\"535\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" fill=\"#E85D3F\" font-weight=\"700\">possesseur + ’s + nom</text><text x=\"535\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">jamais « the sister of »</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Le vocabulaire des membres de la famille."
+          },
+          {
+            "num": 2,
+            "label": "Have got avec I, you, we, they ; has got avec he, she, it."
+          },
+          {
+            "num": 3,
+            "label": "Le génitif place le possesseur d’abord : Moussa’s sister."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-ang-07-house",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "anglais",
+    "numero_chapitre": 7,
+    "titre_chapitre": "Ma maison : pièces et meubles",
+    "duree_heures": 4,
+    "objectifs_pedagogiques": [
+      "Nommer les pièces et les meubles.",
+      "Employer there is et there are.",
+      "Demander un nombre avec how many.",
+      "Situer un objet avec les prépositions de lieu."
+    ],
+    "prerequis": [
+      "Connaître to be.",
+      "Connaître in, on et under."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "« There ... three bedrooms. »",
+        "options": [
+          "is",
+          "are",
+          "am",
+          "be"
+        ],
+        "correctIndex": 1,
+        "explanation": "There are devant un pluriel."
+      },
+      {
+        "question": "« A kitchen » is:",
+        "options": [
+          "une chambre",
+          "une cuisine",
+          "un salon",
+          "un jardin"
+        ],
+        "correctIndex": 1,
+        "explanation": "Kitchen : cuisine."
+      },
+      {
+        "question": "« Behind » means:",
+        "options": [
+          "devant",
+          "derrière",
+          "entre",
+          "sous"
+        ],
+        "correctIndex": 1,
+        "explanation": "Behind : derrière."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les pièces et les meubles",
+        "introduction": [
+          "Au Sénégal, les maisons sont très variées : un appartement à Dakar, une maison avec cour à Kaolack, une case en pays Diola. Pour décrire son logement à un correspondant, il faut connaître les pièces, les meubles et la structure there is, there are."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les pièces et les meubles",
+            "contenu": [
+              "Voici les pièces : **a living room** (un salon), **a bedroom** (une chambre), **a kitchen** (une cuisine), **a bathroom** (une salle de bain), **a toilet** (des toilettes), **a courtyard** (une cour), **a garden** (un jardin), **a garage** (un garage), **a roof** (un toit) et **a terrace** (une terrasse). Au Sénégal, beaucoup de familles ont une **courtyard** autour de laquelle sont les chambres.",
+              "Voici les meubles : **a bed** (un lit), **a table** (une table), **a chair** (une chaise), **a sofa** (un canapé), **a wardrobe** (une armoire), **a fridge** (un réfrigérateur), **a TV** (une télévision), **a fan** (un ventilateur), **a mat** (une natte), **a lamp** (une lampe) et **a mirror** (un miroir). Pour dire où l’on fait quelque chose : « We **cook** in the kitchen. » « We **sleep** in the bedroom. » « We **eat** in the living room or in the courtyard. »",
+              "Pour décrire la maison, on emploie des adjectifs : **big** (grand), **small** (petit), **old** (vieux), **new** (neuf), **modern** (moderne), **comfortable** (confortable), **clean** (propre). « My house is **big** and **old**, but it is **comfortable**. » On place l’adjectif avant le nom : « a small kitchen », « a big courtyard »."
+            ],
+            "attention": "Méthode et pièges fréquents : bedroom désigne la chambre à coucher, alors que « room » est une pièce en général. Un « living room » est le salon, jamais « a salon » (qui désigne un salon de coiffure). Enfin, l’adjectif se met avant le nom : « a big house », non « a house big ».",
+            "tableau": {
+              "titre": "Pièces et activités",
+              "headers": [
+                "Pièce",
+                "Traduction",
+                "Activité"
+              ],
+              "rows": [
+                [
+                  "the kitchen",
+                  "la cuisine",
+                  "We cook there."
+                ],
+                [
+                  "the bedroom",
+                  "la chambre",
+                  "We sleep there."
+                ],
+                [
+                  "the living room",
+                  "le salon",
+                  "We watch TV there."
+                ],
+                [
+                  "the courtyard",
+                  "la cour",
+                  "The children play there."
+                ],
+                [
+                  "the bathroom",
+                  "la salle de bain",
+                  "We wash there."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Décrire sa maison",
+            "contenu": [
+              "Pour décrire sa maison dans l’ordre, on commence par la présentation générale, puis les pièces, puis les meubles : « I live in a big house in Kaolack. It has got a courtyard and five rooms. There is a living room, a kitchen and three bedrooms. » On emploie **has got** pour la possession (voir le chapitre précédent) et **there is** pour ce que contient un lieu.",
+              "Voici un dialogue entre deux amis. Awa : « Where do you live, Moussa ? » Moussa : « I live in Pikine, in a small house with a courtyard. » Awa : « How many bedrooms are there ? » Moussa : « There are three. My parents’ bedroom is next to the living room. My brothers and I sleep in the other two. » Awa : « Is there a kitchen ? » Moussa : « Yes, there is. It is behind the living room, and there is a fridge next to the door. » Ce dialogue combine toutes les structures du chapitre.",
+              "On peut aussi dire à quel étage on habite : « We live on the **first floor**. » (au premier étage) ; « on the **ground floor** » (au rez-de-chaussée). Pour parler de l’électricité et de l’eau : « There is **electricity** and **running water**. » On dit **a village** pour un village, **a town** pour une ville moyenne et **a city** pour une grande ville comme Dakar."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6a-07-maison"
+        ]
+      },
+      {
+        "titre": "There is, there are et la place des meubles",
+        "introduction": [
+          "Pour dire ce qu’il y a dans une pièce, l’anglais emploie la structure **there is** ou **there are**, puis il situe les objets avec des prépositions de lieu."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "There is et there are",
+            "contenu": [
+              "**There is** (il y a) s’emploie devant un nom **singulier** : « **There is** a table in the kitchen. » **There are** s’emploie devant un nom **pluriel** : « **There are** three bedrooms in my house. » La forme courte est **there’s** : « There’s a fridge. » Pour la négation : « There **isn’t** a TV in my bedroom. » « There **aren’t** any chairs. » Pour la question, on inverse : « **Is there** a courtyard ? — Yes, there **is**. / No, there **isn’t**. » « **Are there** two bathrooms ? — Yes, there **are**. »",
+              "Pour demander un nombre : « **How many** bedrooms **are there** in your house ? — There **are** four. » Après **how many**, le nom est toujours **au pluriel**. Pour les noms que l’on ne peut pas compter, on emploie **how much** : « How much water is there ? ». Avec **any**, on pose une question ou on nie : « Are there **any** chairs ? » « There aren’t **any** chairs. »",
+              "Quand on énumère plusieurs objets, **there is** s’accorde avec le **premier** nom : « There **is** a bed and two chairs in the room. » À l’inverse : « There **are** two chairs and a bed. » Ne confondez pas **there are** (il y a) avec **they are** (ils sont). « There are three books » signifie « il y a trois livres » ; « They are books » signifie « ce sont des livres »."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confondez pas There is / There are (il y a) avec They are (ils sont). Après How many, le nom est au pluriel : « How many chairs are there ? ». Dans les réponses courtes, on dit « Yes, there is », sans répéter le nom.",
+            "tableau": {
+              "titre": "There is et there are",
+              "headers": [
+                "Forme",
+                "Singulier",
+                "Pluriel"
+              ],
+              "rows": [
+                [
+                  "Affirmative",
+                  "There is a table.",
+                  "There are three beds."
+                ],
+                [
+                  "Négative",
+                  "There isn’t a TV.",
+                  "There aren’t any chairs."
+                ],
+                [
+                  "Question",
+                  "Is there a courtyard ?",
+                  "How many rooms are there ?"
+                ],
+                [
+                  "Réponse courte",
+                  "Yes, there is.",
+                  "Yes, there are."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Les prépositions de lieu",
+            "contenu": [
+              "En plus de **in** (dans), **on** (sur) et **under** (sous), on emploie : **next to** (à côté de), **between** (entre), **in front of** (devant), **behind** (derrière), **near** (près de) et **opposite** (en face de). « The bed is **next to** the window. » « The wardrobe is **between** the door and the window. » « The desk is **in front of** the bed. » « The mat is **behind** the door. »",
+              "Pour dire ce que l’on aime ou non dans sa maison, on emploie **like** et **don’t like** : « I **like** my bedroom because it is quiet. » « I **don’t like** the kitchen : it is small and hot. » Pour parler de la propreté, on dit : « We **clean** the house on Saturday. » « I **tidy** my room every day. » Pour dire ce que l’on voudrait : « I **would like** a bigger room. » Ces phrases enrichissent la description d’une maison.",
+              "Pour décrire une chambre, on enchaîne les phrases : « This is my bedroom. There is a bed next to the window. There is a small desk in front of the bed. My books are on the desk and my bag is under the chair. There is a mirror behind the door. » Pour la question : « **Where is** the TV ? — It is **in** the living room. »"
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Décrire une chambre",
+                "enonce": "Décrivez une chambre : un lit près de la fenêtre, une armoire entre la porte et le lit, deux chaises devant le bureau.",
+                "etapes": [
+                  "There is + singulier pour le lit et l’armoire.",
+                  "There are + pluriel pour les deux chaises.",
+                  "On choisit la préposition : next to, between, in front of."
+                ],
+                "conclusion": "« There is a bed next to the window. There is a wardrobe between the door and the bed. There are two chairs in front of the desk. »"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "There is ou there are",
+        "enonce": "Complétez : 1) ... a fridge in the kitchen. 2) ... two beds in the room. 3) ... a sofa and three chairs. 4) ... five rooms.",
+        "corrige_etapes": [
+          "1) There is : singulier. 2) There are : pluriel.",
+          "3) There is : s’accorde avec le premier nom. 4) There are : pluriel.",
+          "Il faut regarder le nom qui suit pour choisir is ou are."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Négation et question",
+        "enonce": "Transformez « There is a TV in the room » en négation, en question, puis donnez la réponse courte négative.",
+        "corrige_etapes": [
+          "Négation : There isn’t a TV in the room.",
+          "Question : Is there a TV in the room ? Réponse courte : No, there isn’t.",
+          "Pour la question, on inverse there et is ; la réponse courte ne répète pas le nom."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "How many",
+        "enonce": "Posez la question et répondez : une maison avec quatre chambres et deux salles de bain.",
+        "corrige_etapes": [
+          "« How many bedrooms are there ? — There are four. »",
+          "« How many bathrooms are there ? — There are two. »",
+          "Après how many, le nom est au pluriel ; la réponse emploie there are."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Situer les meubles",
+        "enonce": "Complétez avec next to, between, in front of ou behind : 1) The TV is ... the sofa (à côté du canapé). 2) The wardrobe is ... the door and the window (entre les deux). 3) The mat is ... the door (derrière la porte).",
+        "corrige_etapes": [
+          "1) next to the sofa : à côté du canapé.",
+          "2) between the door and the window : entre les deux. 3) behind the door : derrière la porte.",
+          "On choisit la préposition qui correspond à la position décrite."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Corriger les erreurs",
+        "enonce": "Corrigez : 1) They are a table in the kitchen. 2) How many chair are there ? 3) There is three beds.",
+        "corrige_etapes": [
+          "1) There is a table in the kitchen : there is, non they are.",
+          "2) How many chairs are there ? : pluriel. 3) There are three beds : pluriel.",
+          "On corrige la structure there is ou there are puis le pluriel après how many."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Ma maison",
+        "enonce": "Sujet : décrivez votre maison en huit phrases. Employez there is, there are, au moins deux négations ou questions, trois prépositions de lieu et citez la ville où vous habitez.",
+        "corrige_etapes": [
+          "Modèle : « I live in a big house in Thiès. There is a courtyard and there are four bedrooms. There isn’t a garage. In my bedroom, there is a bed next to the window. There is a desk in front of the bed. My bag is under the chair. Are there any books ? Yes, there are three on the desk. »",
+          "On vérifie : there is et there are bien accordés, la négation isn’t, la question avec Are there, les prépositions, la ville du Sénégal.",
+          "Le texte doit suivre l’ordre maison, pièces, meubles."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "« A courtyard » est :",
+        "options": [
+          "une cour",
+          "un garage",
+          "un toit",
+          "un miroir"
+        ],
+        "correctIndex": 0,
+        "explanation": "Courtyard : cour."
+      },
+      {
+        "question": "« There ... a bed in the room. »",
+        "options": [
+          "is",
+          "are",
+          "am",
+          "be"
+        ],
+        "correctIndex": 0,
+        "explanation": "There is."
+      },
+      {
+        "question": "« There ... two chairs. »",
+        "options": [
+          "is",
+          "are",
+          "am",
+          "has"
+        ],
+        "correctIndex": 1,
+        "explanation": "There are."
+      },
+      {
+        "question": "Négation de « There is a TV » :",
+        "options": [
+          "There not is a TV.",
+          "There isn’t a TV.",
+          "There no a TV.",
+          "There doesn’t a TV."
+        ],
+        "correctIndex": 1,
+        "explanation": "There isn’t."
+      },
+      {
+        "question": "« How many rooms ... there ? »",
+        "options": [
+          "is",
+          "are",
+          "am",
+          "do"
+        ],
+        "correctIndex": 1,
+        "explanation": "Are there."
+      },
+      {
+        "question": "« In front of » signifie :",
+        "options": [
+          "derrière",
+          "devant",
+          "entre",
+          "sous"
+        ],
+        "correctIndex": 1,
+        "explanation": "Devant."
+      },
+      {
+        "question": "« Between » signifie :",
+        "options": [
+          "près de",
+          "entre",
+          "devant",
+          "sur"
+        ],
+        "correctIndex": 1,
+        "explanation": "Entre."
+      },
+      {
+        "question": "« Next to » signifie :",
+        "options": [
+          "à côté de",
+          "derrière",
+          "dans",
+          "sous"
+        ],
+        "correctIndex": 0,
+        "explanation": "À côté de."
+      },
+      {
+        "question": "Après « How many », le nom est :",
+        "options": [
+          "au singulier",
+          "au pluriel",
+          "absent",
+          "au génitif"
+        ],
+        "correctIndex": 1,
+        "explanation": "Pluriel."
+      },
+      {
+        "question": "« There are » signifie :",
+        "options": [
+          "ils sont",
+          "il y a (pluriel)",
+          "ils ont",
+          "ils vont"
+        ],
+        "correctIndex": 1,
+        "explanation": "Il y a."
+      },
+      {
+        "question": "Un salon se dit :",
+        "options": [
+          "a salon",
+          "a living room",
+          "a bedroom",
+          "a hall"
+        ],
+        "correctIndex": 1,
+        "explanation": "Living room."
+      }
+    ],
+    "fiche_memo": [
+      "Pièces : living room, bedroom, kitchen, bathroom, courtyard.",
+      "There is + singulier ; there are + pluriel.",
+      "Négation : isn’t / aren’t any ; question : Is there… ? Are there… ?",
+      "How many + pluriel + are there ?",
+      "Prépositions : next to, between, in front of, behind, near, opposite.",
+      "Ne pas confondre there are (il y a) et they are (ils sont)."
+    ],
+    "lexique": [
+      {
+        "terme": "House",
+        "definition": "Maison."
+      },
+      {
+        "terme": "Room",
+        "definition": "Pièce."
+      },
+      {
+        "terme": "Floor",
+        "definition": "Étage, sol."
+      },
+      {
+        "terme": "Furniture",
+        "definition": "Mobilier."
+      },
+      {
+        "terme": "Fan",
+        "definition": "Ventilateur."
+      },
+      {
+        "terme": "Mat",
+        "definition": "Natte."
+      },
+      {
+        "terme": "Window",
+        "definition": "Fenêtre."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Règle",
+        "front": "Devant un singulier ?",
+        "back": "There is."
+      },
+      {
+        "tag": "Règle",
+        "front": "Devant un pluriel ?",
+        "back": "There are."
+      },
+      {
+        "tag": "Formule",
+        "front": "Comment demander un nombre ?",
+        "back": "How many … are there ?"
+      },
+      {
+        "tag": "Mot",
+        "front": "Que signifie behind ?",
+        "back": "Derrière."
+      },
+      {
+        "tag": "Mot",
+        "front": "Que signifie next to ?",
+        "back": "À côté de."
+      },
+      {
+        "tag": "Piège",
+        "front": "There are ou they are pour il y a ?",
+        "back": "There are."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : La famille, la maison et la vie de tous les jours",
+    "resume_court": "Nommer les pièces et les meubles d’une maison sénégalaise, dire ce qu’il y a avec there is et there are à toutes les formes, demander un nombre avec how many, et situer un meuble avec next to, between, in front of et behind.",
+    "schemas": [
+      {
+        "id": "6a-07-maison",
+        "titre": "Schéma : there is, there are et les prépositions de lieu",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la maison : there is devant un nom singulier, there are devant un pluriel, how many avec un pluriel, et les prépositions next to, between, in front of et behind\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">There is, there are et la place des meubles</text>\n  <rect x=\"20\" y=\"40\" width=\"330\" height=\"100\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"185\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">There is + singulier</text>\n  <text x=\"185\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">There is a table in the kitchen.</text><text x=\"185\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Is there a courtyard ?</text><text x=\"185\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Yes, there is. / No, there isn’t.</text>\n  <rect x=\"370\" y=\"40\" width=\"330\" height=\"100\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"535\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">There are + pluriel</text>\n  <text x=\"535\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">There are three bedrooms.</text><text x=\"535\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">How many rooms are there ?</text><text x=\"535\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Yes, there are. / No, there aren’t.</text>\n  <rect x=\"20\" y=\"158\" width=\"680\" height=\"126\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les prépositions de lieu</text>\n  <text x=\"130\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">next to</text><text x=\"290\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">between</text><text x=\"450\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">in front of</text><text x=\"610\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">behind</text>\n  <text x=\"130\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">à côté de</text><text x=\"290\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">entre</text><text x=\"450\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">devant</text><text x=\"610\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">derrière</text>\n  <text x=\"360\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">The bed is next to the window and the desk is in front of the bed.</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "There is devant un singulier, there are devant un pluriel."
+          },
+          {
+            "num": 2,
+            "label": "How many est suivi d’un nom au pluriel."
+          },
+          {
+            "num": 3,
+            "label": "Next to, between, in front of et behind situent un meuble."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-ang-08-food-likes",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "anglais",
+    "numero_chapitre": 8,
+    "titre_chapitre": "Repas, boissons et goûts : I like…",
+    "duree_heures": 4,
+    "objectifs_pedagogiques": [
+      "Nommer les repas, les aliments et les boissons.",
+      "Dire ce que l’on aime ou non.",
+      "Poser la question Do you like… ?",
+      "Employer some, any et les noms non dénombrables."
+    ],
+    "prerequis": [
+      "Connaître le présent simple.",
+      "Connaître do et does."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "« Fatou ... mangoes. »",
+        "options": [
+          "like",
+          "likes",
+          "liking",
+          "to like"
+        ],
+        "correctIndex": 1,
+        "explanation": "À la 3e personne, on ajoute -s : likes."
+      },
+      {
+        "question": "« Breakfast » est :",
+        "options": [
+          "le dîner",
+          "le petit déjeuner",
+          "le déjeuner",
+          "le goûter"
+        ],
+        "correctIndex": 1,
+        "explanation": "Breakfast : petit déjeuner."
+      },
+      {
+        "question": "« I don’t like milk » signifie :",
+        "options": [
+          "J’aime le lait.",
+          "Je n’aime pas le lait.",
+          "Je bois du lait.",
+          "Je veux du lait."
+        ],
+        "correctIndex": 1,
+        "explanation": "Don’t like : je n’aime pas."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les repas et les aliments",
+        "introduction": [
+          "À Dakar comme à Ziguinchor, les repas rythment la journée. Savoir nommer les repas, les plats et les boissons permet de décrire ses habitudes à un correspondant étranger et de dire ce que l’on aime."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les trois repas et les aliments",
+            "contenu": [
+              "Il y a trois repas principaux : **breakfast** (le petit déjeuner), **lunch** (le déjeuner) et **dinner** (le dîner). On dit « I have breakfast at seven o’clock » et non « I take breakfast ». Avec les repas, on n’emploie pas d’article : « We have lunch at one o’clock. » Le goûter se dit **a snack**. Pour dire que l’on mange, on emploie le verbe **eat** (« We eat rice ») ; pour boire, le verbe **drink** (« We drink bissap »).",
+              "Voici des aliments : **rice** (le riz), **fish** (le poisson), **meat** (la viande), **chicken** (le poulet), **bread** (le pain), **eggs** (des œufs), **beans** (des haricots), **vegetables** (des légumes), **fruit** (des fruits), **mangoes** (des mangues), **bananas** (des bananes), **oranges** (des oranges), **peanuts** (des arachides) et **millet** (le mil). Voici des boissons : **water** (l’eau), **tea** (le thé), **milk** (le lait), **juice** (le jus), **coffee** (le café) et **bissap** (le jus d’hibiscus).",
+              "Au Sénégal, le plat le plus célèbre est le **thiéboudienne**, du riz au poisson, que l’on mange souvent en famille autour d’un grand plat. On mange aussi le **yassa** (du poulet aux oignons), le **mafé** (une sauce à l’arachide), le **couscous** de mil et le **thiakry** au dessert. En anglais, on dit : « We eat **thieboudienne** on Sunday. » Le petit déjeuner est souvent du pain avec du beurre, du café au lait ou du thé."
+            ],
+            "attention": "Méthode et pièges fréquents : on dit « have breakfast », « have lunch », « have dinner », jamais « take breakfast ». On ne met pas d’article devant le nom d’un repas. Enfin, « drink » s’emploie pour les boissons et « eat » pour les aliments ; on ne dit pas « eat water ».",
+            "tableau": {
+              "titre": "Aliments et boissons",
+              "headers": [
+                "Anglais",
+                "Français",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "rice",
+                  "le riz",
+                  "We eat rice at lunch."
+                ],
+                [
+                  "fish",
+                  "le poisson",
+                  "My father likes fish."
+                ],
+                [
+                  "bread",
+                  "le pain",
+                  "I eat bread for breakfast."
+                ],
+                [
+                  "milk",
+                  "le lait",
+                  "She drinks milk."
+                ],
+                [
+                  "bissap",
+                  "le jus d’hibiscus",
+                  "We drink bissap at the party."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Parler de ses repas",
+            "contenu": [
+              "Pour décrire ses repas dans l’ordre, on emploie le présent simple et des mots de temps : « In the morning, I **have** bread and tea. At midday, I **eat** rice and fish with my family. In the evening, we **have** soup and bread. » Pour dire l’heure, on emploie **at** : « We have lunch **at** one o’clock. » Pour dire que l’on mange beaucoup ou peu, on emploie **a lot of** et **a little** : « I eat **a lot of** rice. »",
+              "Voici un dialogue entre deux élèves. Awa : « What do you have for breakfast, Moussa ? » Moussa : « I have bread and coffee. And you ? » Awa : « I have porridge with milk. » Moussa : « Do you have lunch at school ? » Awa : « No, I don’t. I have lunch at home with my mother. We eat thieboudienne. » Ce dialogue emploie la question **What do you have for… ?** (Que prends-tu pour… ?), très utile pour parler de ses repas.",
+              "Pour parler des fêtes, on dit : « At Tabaski, we eat **mutton**. » (le mouton) ; « During Ramadan, we break the fast with dates and milk. » (on rompt le jeûne avec des dattes et du lait). On dit aussi **hungry** (avoir faim) et **thirsty** (avoir soif), avec le verbe **to be** : « I **am** hungry. » « She **is** thirsty. » On ne dit pas « I have hunger »."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6a-08-repas"
+        ]
+      },
+      {
+        "titre": "Dire ce que l’on aime",
+        "introduction": [
+          "Pour exprimer ses goûts, l’anglais emploie le verbe **like** (aimer), conjugué au présent simple. La règle de la troisième personne du chapitre précédent s’applique : on ajoute -s."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Like, love et don’t like",
+            "contenu": [
+              "Pour dire ce que l’on aime, on emploie **like** (aimer), **love** (adorer) et **enjoy** (apprécier). Pour dire ce que l’on n’aime pas, on emploie **don’t like** ou **hate** (détester). « I **like** mangoes. » « I **love** rice and fish. » « I **don’t like** milk. » « I **hate** onions. » Avec **he**, **she** et **it**, on ajoute -s et on emploie **doesn’t** : « Fatou **likes** mangoes, but she **doesn’t like** milk. »",
+              "Pour poser la question, on emploie **do** ou **does** : « **Do** you like fish ? — Yes, I **do**. / No, I **don’t**. » « **Does** Moussa like tea ? — Yes, he **does**. / No, he **doesn’t**. » On ne répète pas le verbe dans la réponse courte. Pour demander ce que l’on préfère : « What **do** you like ? » « What food **does** your sister like ? » Après **like**, on peut mettre un nom (« I like rice ») ou un verbe en -ing (« I like **eating** fish »).",
+              "Pour comparer deux goûts, on emploie **but** (mais) et **and** (et) : « I like tea **but** I don’t like coffee. » « Awa likes mangoes **and** bananas. » Pour dire que l’on aime aussi, on dit **too** ou **also** : « I like fish, and my brother likes fish **too**. » Pour dire que l’on n’aime pas non plus, on emploie **either** : « I don’t like milk, and she doesn’t like milk **either**. »"
+            ],
+            "attention": "Méthode et pièges fréquents : à la 3e personne, on écrit « She likes » mais « She doesn’t like », sans -s après doesn’t. À la question, « Does she like tea ? » garde like sans -s. N’oubliez pas la réponse courte : « Yes, she does », et non « Yes, she likes ».",
+            "tableau": {
+              "titre": "Les goûts au présent simple",
+              "headers": [
+                "Personne",
+                "Affirmation",
+                "Négation"
+              ],
+              "rows": [
+                [
+                  "I, you, we, they",
+                  "I like tea.",
+                  "I don’t like tea."
+                ],
+                [
+                  "he, she, it",
+                  "She likes tea.",
+                  "She doesn’t like tea."
+                ],
+                [
+                  "Question",
+                  "Do you like tea ?",
+                  "Does she like tea ?"
+                ],
+                [
+                  "Réponse courte",
+                  "Yes, I do. / Yes, she does.",
+                  "No, I don’t. / No, she doesn’t."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Some, any et les noms non dénombrables",
+            "contenu": [
+              "Certains noms ne se comptent pas : **water** (l’eau), **rice** (le riz), **milk** (le lait), **bread** (le pain), **sugar** (le sucre), **meat** (la viande), **fish** (le poisson, en général) et **tea** (le thé). On les appelle **non dénombrables** : ils n’ont pas de pluriel et on ne met pas **a** devant. On dit « some water », non « a water » ni « waters ». Pour les compter, on emploie une mesure : « **a glass of** water », « **a cup of** tea », « **a bowl of** rice », « **a piece of** bread ».",
+              "On emploie **some** dans les phrases affirmatives : « I want **some** water. » « There is **some** rice. » On emploie **any** dans les négations et les questions : « I don’t want **any** sugar. » « Is there **any** milk ? » Pour proposer poliment quelque chose, on garde **some** : « Would you like **some** tea ? — Yes, please. / No, thank you. » On dit aussi « Can I have **some** water, please ? » pour demander. Cette règle est une aide, pas une loi absolue.",
+              "Pour les noms que l’on peut compter, on emploie **a** ou **an** au singulier et **-s** au pluriel : « a mango, two mangoes », « an egg, three eggs », « a banana, five bananas ». Attention aux pluriels en -es : **mango, mangoes**. Pour demander une quantité, on emploie **how much** avec un nom non dénombrable (« How much rice ? ») et **how many** avec un nom dénombrable (« How many mangoes ? »). Cette distinction est importante."
+            ],
+            "attention": "Méthode et pièges fréquents : on ne dit pas « a rice », « a water » ni « rices » : ces noms sont non dénombrables. On emploie « some » pour une phrase affirmative et « any » pour une négation ou une question. « How much » va avec un nom non dénombrable, « how many » avec un nom pluriel.",
+            "tableau": {
+              "titre": "Some, any et les mesures",
+              "headers": [
+                "Emploi",
+                "Exemple",
+                "Sens"
+              ],
+              "rows": [
+                [
+                  "some (affirmation)",
+                  "I want some water.",
+                  "un peu de"
+                ],
+                [
+                  "any (négation)",
+                  "I don’t want any sugar.",
+                  "pas de"
+                ],
+                [
+                  "any (question)",
+                  "Is there any milk ?",
+                  "du"
+                ],
+                [
+                  "a glass of",
+                  "a glass of water",
+                  "un verre d’eau"
+                ],
+                [
+                  "a bowl of",
+                  "a bowl of rice",
+                  "un bol de riz"
+                ]
+              ]
+            },
+            "exemples_resolus": [
+              {
+                "titre": "Commander au restaurant",
+                "enonce": "Au restaurant de Saint-Louis, vous voulez du riz et du poisson, un verre d’eau, mais pas de sucre dans votre thé.",
+                "etapes": [
+                  "On emploie some pour demander.",
+                  "On emploie a glass of pour l’eau.",
+                  "On emploie any dans la négation."
+                ],
+                "conclusion": "« I would like some rice and fish and a glass of water, please. I don’t want any sugar in my tea. »"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Les repas",
+        "enonce": "Complétez avec have, eat ou drink : 1) We ... breakfast at seven. 2) I ... bissap. 3) She ... rice and fish.",
+        "corrige_etapes": [
+          "1) have breakfast : on dit have avec un repas, non take.",
+          "2) drink bissap : drink pour une boisson. 3) eats rice and fish : eat pour un aliment, avec -s à la 3e personne.",
+          "On choisit have pour le repas, drink pour la boisson, eat pour l’aliment."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Like à la bonne forme",
+        "enonce": "Complétez : 1) Fatou ... mangoes. 2) I ... milk (négation). 3) ... Moussa like tea ? 4) My brother ... fish (négation).",
+        "corrige_etapes": [
+          "1) likes : on ajoute -s à la 3e personne. 2) don’t like : négation avec I.",
+          "3) Does Moussa like tea ? : question avec does. 4) doesn’t like : négation avec la 3e personne.",
+          "Avec doesn’t et does, le verbe like reste sans -s."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Some ou any",
+        "enonce": "Complétez avec some ou any : 1) I want ... water. 2) There isn’t ... milk. 3) Is there ... bread ? 4) Would you like ... tea ?",
+        "corrige_etapes": [
+          "1) some : phrase affirmative. 2) any : négation.",
+          "3) any : question. 4) some : proposition polie, on garde some.",
+          "On emploie some dans l’affirmation et l’offre, any dans la négation et la question."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Corriger les erreurs",
+        "enonce": "Corrigez : 1) She like fish. 2) I take breakfast at seven. 3) Does he likes tea ? 4) I want a rice.",
+        "corrige_etapes": [
+          "1) She likes fish : -s à la 3e personne. 2) I have breakfast at seven : have et non take.",
+          "3) Does he like tea ? : après does, like sans -s. 4) I want some rice : rice est non dénombrable.",
+          "On corrige la forme du verbe, puis le verbe du repas, puis l’article."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Le menu de Fatou",
+        "enonce": "Fatou aime les mangues et le riz, mais elle n’aime pas le lait ni les oignons. Écrivez quatre phrases sur ses goûts, puis une question avec Does.",
+        "corrige_etapes": [
+          "« Fatou likes mangoes. She likes rice. She doesn’t like milk. She doesn’t like onions. »",
+          "Question : « Does Fatou like fish ? » Réponse courte possible : « Yes, she does. »",
+          "On met -s dans likes, mais pas dans doesn’t like ni après Does."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Mes repas et mes goûts",
+        "enonce": "Sujet : décrivez vos repas de la journée et vos goûts en huit phrases. Employez have, eat, drink, like, don’t like, some ou any, citez un plat du Sénégal et posez une question avec Do you like… ?",
+        "corrige_etapes": [
+          "Modèle : « I have breakfast at seven o’clock : I have bread and tea. I have lunch at one o’clock : I eat thieboudienne with my family. I like fish, but I don’t like milk. I drink some bissap at lunch. My sister likes mangoes. She doesn’t like onions. Do you like rice ? »",
+          "On vérifie : have pour les repas, -s à likes, doesn’t like, some dans l’affirmation, le plat du Sénégal et la question avec Do.",
+          "Le texte suit l’ordre de la journée : matin, midi, soir."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Le dîner se dit :",
+        "options": [
+          "breakfast",
+          "lunch",
+          "dinner",
+          "snack"
+        ],
+        "correctIndex": 2,
+        "explanation": "Dinner : dîner."
+      },
+      {
+        "question": "« I ... breakfast at seven. »",
+        "options": [
+          "take",
+          "have",
+          "make",
+          "put"
+        ],
+        "correctIndex": 1,
+        "explanation": "Have breakfast."
+      },
+      {
+        "question": "« Fatou ... mangoes. »",
+        "options": [
+          "like",
+          "likes",
+          "liking",
+          "do like"
+        ],
+        "correctIndex": 1,
+        "explanation": "Likes."
+      },
+      {
+        "question": "Négation de « She likes tea » :",
+        "options": [
+          "She don’t like tea.",
+          "She doesn’t likes tea.",
+          "She doesn’t like tea.",
+          "She not like tea."
+        ],
+        "correctIndex": 2,
+        "explanation": "Doesn’t like."
+      },
+      {
+        "question": "« ... he like fish ? »",
+        "options": [
+          "Do",
+          "Does",
+          "Is",
+          "Are"
+        ],
+        "correctIndex": 1,
+        "explanation": "Does he like."
+      },
+      {
+        "question": "Réponse courte à « Do you like rice ? » (oui) :",
+        "options": [
+          "Yes, I like.",
+          "Yes, I do.",
+          "Yes, I am.",
+          "Yes, I have."
+        ],
+        "correctIndex": 1,
+        "explanation": "Yes, I do."
+      },
+      {
+        "question": "« Rice » est :",
+        "options": [
+          "dénombrable",
+          "non dénombrable",
+          "un verbe",
+          "un adjectif"
+        ],
+        "correctIndex": 1,
+        "explanation": "Non dénombrable."
+      },
+      {
+        "question": "« I don’t want ... sugar. »",
+        "options": [
+          "some",
+          "any",
+          "a",
+          "an"
+        ],
+        "correctIndex": 1,
+        "explanation": "Any dans la négation."
+      },
+      {
+        "question": "« Would you like ... tea ? »",
+        "options": [
+          "some",
+          "any",
+          "a",
+          "many"
+        ],
+        "correctIndex": 0,
+        "explanation": "Some dans l’offre."
+      },
+      {
+        "question": "Un verre d’eau se dit :",
+        "options": [
+          "a glass of water",
+          "a water glass of",
+          "glass water",
+          "a waters"
+        ],
+        "correctIndex": 0,
+        "explanation": "A glass of water."
+      },
+      {
+        "question": "« How ... rice ? »",
+        "options": [
+          "many",
+          "much",
+          "few",
+          "lot"
+        ],
+        "correctIndex": 1,
+        "explanation": "How much avec un non dénombrable."
+      }
+    ],
+    "fiche_memo": [
+      "Repas : breakfast, lunch, dinner ; on dit have, non take.",
+      "Eat pour un aliment, drink pour une boisson.",
+      "Like, love, don’t like, hate : 3e personne likes, doesn’t like.",
+      "Question : Do you like… ? Does she like… ? Réponse : Yes, I do.",
+      "Non dénombrables : rice, water, milk, bread, sugar ; some (affirmation), any (négation, question).",
+      "How much (non dénombrable), how many (pluriel) ; a glass of, a bowl of."
+    ],
+    "lexique": [
+      {
+        "terme": "Breakfast",
+        "definition": "Petit déjeuner."
+      },
+      {
+        "terme": "Lunch",
+        "definition": "Déjeuner."
+      },
+      {
+        "terme": "Dinner",
+        "definition": "Dîner."
+      },
+      {
+        "terme": "Hungry",
+        "definition": "Qui a faim."
+      },
+      {
+        "terme": "Thirsty",
+        "definition": "Qui a soif."
+      },
+      {
+        "terme": "Mango",
+        "definition": "Mangue."
+      },
+      {
+        "terme": "Bissap",
+        "definition": "Jus d’hibiscus."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Règle",
+        "front": "Verbe avec un repas ?",
+        "back": "Have : have breakfast."
+      },
+      {
+        "tag": "Règle",
+        "front": "Like à la 3e personne ?",
+        "back": "Likes ; négation doesn’t like."
+      },
+      {
+        "tag": "Formule",
+        "front": "Question sur les goûts ?",
+        "back": "Do you like… ? Does she like… ?"
+      },
+      {
+        "tag": "Mot",
+        "front": "Some ou any dans une négation ?",
+        "back": "Any."
+      },
+      {
+        "tag": "Mot",
+        "front": "Comment dire un verre d’eau ?",
+        "back": "A glass of water."
+      },
+      {
+        "tag": "Piège",
+        "front": "A rice ou some rice ?",
+        "back": "Some rice : non dénombrable."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : La famille, la maison et la vie de tous les jours",
+    "resume_court": "Nommer les repas, les aliments et les boissons du Sénégal, dire ce que l’on aime avec like, love et don’t like à toutes les personnes, poser la question Do you like… ?, et employer some et any ainsi que les noms non dénombrables.",
+    "schemas": [
+      {
+        "id": "6a-08-repas",
+        "titre": "Schéma : les repas, les goûts et some / any",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des repas et des goûts : les trois repas, I like et I don’t like, la forme he likes, et some devant les noms non dénombrables\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les repas et les goûts</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"100\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"127\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Breakfast</text><text x=\"127\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">bread, tea, milk</text><text x=\"127\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">le petit déjeuner</text>\n  <rect x=\"252\" y=\"40\" width=\"215\" height=\"100\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Lunch</text><text x=\"360\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">rice and fish</text><text x=\"360\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">le déjeuner</text>\n  <rect x=\"485\" y=\"40\" width=\"215\" height=\"100\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"592\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Dinner</text><text x=\"592\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">couscous, soup</text><text x=\"592\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">le dîner</text>\n  <rect x=\"20\" y=\"158\" width=\"330\" height=\"126\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"185\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les goûts</text>\n  <text x=\"185\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">I like mangoes. / I love rice.</text><text x=\"185\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">She likes tea. / She doesn’t like milk.</text><text x=\"185\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Do you like fish ? Yes, I do.</text>\n  <rect x=\"370\" y=\"158\" width=\"330\" height=\"126\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"535\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Some et any</text>\n  <text x=\"535\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">I want some water.</text><text x=\"535\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">I don’t want any sugar.</text><text x=\"535\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Would you like some tea ?</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Breakfast, lunch et dinner sont les trois repas."
+          },
+          {
+            "num": 2,
+            "label": "Like prend un -s à la 3e personne ; la négation emploie doesn’t."
+          },
+          {
+            "num": 3,
+            "label": "Some s’emploie dans l’affirmation, any dans la négation et la question."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "6eme-svt-01-les-composantes-de-l-environnement",
     "niveau": "6eme",
     "serie": "Tronc Commun",

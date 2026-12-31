@@ -1,0 +1,456 @@
+{
+  "id": "6eme-ang-03-numbers-nationality",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 3,
+  "titre_chapitre": "Qui suis-je ? Nombres, adresse, téléphone et nationalité",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Compter jusqu’à 100 et lire un numéro de téléphone.",
+    "Employer les nombres ordinaux.",
+    "Dire son âge avec to be.",
+    "Dire son pays, sa nationalité et sa ville."
+  ],
+  "prerequis": [
+    "Connaître to be au présent.",
+    "Savoir se présenter."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "How do you say « 15 » in English?",
+      "options": [
+        "fifty",
+        "fifteen",
+        "five",
+        "fiveteen"
+      ],
+      "correctIndex": 1,
+      "explanation": "Fifteen."
+    },
+    {
+      "question": "Which sentence is correct?",
+      "options": [
+        "I have twelve years.",
+        "I am twelve years old.",
+        "I has twelve.",
+        "I twelve."
+      ],
+      "correctIndex": 1,
+      "explanation": "L’âge se dit avec to be."
+    },
+    {
+      "question": "« Senegalese » is:",
+      "options": [
+        "un pays",
+        "une nationalité",
+        "une ville",
+        "une langue"
+      ],
+      "correctIndex": 1,
+      "explanation": "Senegalese : sénégalais."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Les nombres",
+      "introduction": [
+        "Les nombres servent à donner son âge, son numéro de téléphone, la date ou un prix en francs CFA. En anglais, on les apprend en deux familles : les nombres en **-teen** et les dizaines en **-ty**."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Compter de 0 à 100",
+          "contenu": [
+            "Les premiers nombres sont : 0 **zero**, 1 **one**, 2 **two**, 3 **three**, 4 **four**, 5 **five**, 6 **six**, 7 **seven**, 8 **eight**, 9 **nine**, 10 **ten**, 11 **eleven**, 12 **twelve**. Ensuite, de 13 à 19, on ajoute **-teen** : **thirteen**, **fourteen**, **fifteen**, **sixteen**, **seventeen**, **eighteen**, **nineteen**. Attention à **thirteen** (et non « threeteen ») et **fifteen** (et non « fiveteen »).",
+            "Les dizaines se terminent par **-ty** : 20 **twenty**, 30 **thirty**, 40 **forty** (sans u !), 50 **fifty**, 60 **sixty**, 70 **seventy**, 80 **eighty**, 90 **ninety**, 100 **a hundred**. Pour les nombres composés, on met un **trait d’union** : 21 **twenty-one**, 35 **thirty-five**, 99 **ninety-nine**.",
+            "Attention à la prononciation : dans **thirteen**, l’accent tombe sur la fin (thirTEEN), alors que dans **thirty** il tombe au début (THIRty). Cette différence aide à distinguer 13 et 30, 14 et 40, 15 et 50. Pour les prix, on dit « It is five hundred francs » (500 F) ou « two thousand francs » (2 000 F)."
+          ],
+          "attention": "Méthode et pièges fréquents : on écrit forty sans u (et non « fourty »), alors que fourteen garde le u. Les nombres composés prennent un trait d’union : twenty-one. Enfin, ne confondez pas thirteen (13) et thirty (30) : écoutez bien la syllabe accentuée.",
+          "tableau": {
+            "titre": "Teen et ty",
+            "headers": [
+              "Nombre",
+              "En anglais",
+              "Remarque"
+            ],
+            "rows": [
+              [
+                "13 / 30",
+                "thirteen / thirty",
+                "accent sur teen / sur thir"
+              ],
+              [
+                "14 / 40",
+                "fourteen / forty",
+                "forty n’a pas de u"
+              ],
+              [
+                "15 / 50",
+                "fifteen / fifty",
+                "pas de « five » au début"
+              ],
+              [
+                "21 / 99",
+                "twenty-one / ninety-nine",
+                "trait d’union"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Téléphone et ordinaux",
+          "contenu": [
+            "Pour donner un numéro de téléphone, on lit les chiffres **un par un**. Le zéro se dit **oh** ou **zero**. Le numéro 77 412 30 05 se lit : « seven seven, four one two, three oh, oh five ». Quand le même chiffre se répète, on peut dire **double** : « double seven ». Pour demander le numéro : « What is your phone number ? — It is 77 412 30 05. »",
+            "Les **nombres ordinaux** servent à donner un rang ou une date : 1st **first**, 2nd **second**, 3rd **third**, puis on ajoute **-th** : 4th **fourth**, 5th **fifth**, 6th **sixth**, 7th **seventh**, 8th **eighth**, 9th **ninth**, 10th **tenth**. Pour 20, 30…, on remplace -y par -ieth : 20th **twentieth**. Pour 21, 22…, on garde le chiffre : 21st **twenty-first**.",
+            "Voici comment lire quelques prix au marché de Sandaga, en francs CFA : « The bag is **two thousand five hundred** francs. » (2 500 F) « The mango is **one hundred** francs. » (100 F) « The notebook is **three hundred and fifty** francs. » (350 F). On met **and** entre les centaines et les dizaines en anglais britannique. Pour compter les élèves de sa classe : « There are **forty-five** pupils in my class : twenty-two girls and twenty-three boys. »",
+            "Pour s’entraîner, on peut compter à voix haute de deux en deux (two, four, six, eight, ten), de cinq en cinq (five, ten, fifteen, twenty) et de dix en dix (ten, twenty, thirty…). On peut aussi faire de petits calculs : « Five **plus** four **is** nine » ; « ten **minus** three **is** seven ». Ces calculs permettent de mémoriser les nombres tout en pratiquant le verbe to be.",
+            "On les emploie en classe : « I am in the **first** row » (au premier rang), « Awa is **second** in the class » (deuxième de la classe), « Today is the **fifth** of May » (nous sommes le cinq mai)."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6a-03-nombres"
+      ]
+    },
+    {
+      "titre": "Dire son âge, son pays et son adresse",
+      "introduction": [
+        "Pour se présenter à un correspondant, on dit son âge, d’où l’on vient et où l’on habite. Trois questions simples suffisent."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "L’âge avec to be",
+          "contenu": [
+            "Pour demander l’âge, on dit **How old are you ?** Pour répondre, on emploie le verbe **to be** : « I **am** eleven » ou « I **am** eleven **years old** ». On ne dit jamais « I have eleven years », car en anglais on **est** âgé et on n’**a** pas d’années. Pour parler d’un frère : « He **is** nine years old. »",
+            "Quand on se présente à l’écrit à un correspondant, on peut compléter par une phrase sur la famille et la ville : « I live in Saint-Louis with my parents, my two brothers and my sister. » Pour parler de l’école : « I am in 6ème at the CEM of Guédiawaye. » On peut aussi demander à l’autre : « What about you ? » (Et toi ?) C’est une manière simple et polie de relancer la conversation.",
+            "Pour une date de naissance, on dit : « My birthday **is on** the twelfth of March. » Pour souhaiter un anniversaire : « **Happy birthday** ! » On répond « Thank you ! ». Pour dire l’âge de quelqu’un d’autre : « My mother **is** thirty-eight. » « My grandfather **is** seventy-two. »"
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Pays, nationalité et ville",
+          "contenu": [
+            "Pour demander l’origine, on dit **Where are you from ?** et l’on répond « I am **from** Senegal. I am **Senegalese**. » Voici quelques pays et nationalités : **Senegal** – Senegalese, **Mali** – Malian, **Gambia** – Gambian, **Guinea** – Guinean, **France** – French, **England** – English, **Nigeria** – Nigerian, **Ghana** – Ghanaian. Les pays et les nationalités prennent **toujours une majuscule** en anglais.",
+            "Pour demander la ville, on dit **Where do you live ?** On répond : « I **live in** Dakar. » On emploie **in** devant une ville ou un pays. Voici un dialogue modèle : « Hello ! I am Ibrahima. I am twelve years old. I am Senegalese and I live in Ziguinchor. What about you ? » Un correspondant anglais écrirait : « I am from Manchester. I am English. »"
+          ],
+          "attention": "Méthode et pièges fréquents : on dit « I am twelve », jamais « I have twelve ». Les noms de pays et de nationalités prennent une majuscule (Senegal, Senegalese). Avec he, she, it, le verbe live prend un -s : « She lives in Kaolack ».",
+          "exemples_resolus": [
+            {
+              "titre": "Se présenter complètement",
+              "enonce": "Présentez Awa : douze ans, sénégalaise, habite à Kaolack.",
+              "etapes": [
+                "On dit l’âge avec to be : She is twelve.",
+                "On dit la nationalité avec une majuscule : She is Senegalese.",
+                "On dit la ville avec live in : She lives in Kaolack."
+              ],
+              "conclusion": "« Awa is twelve years old. She is Senegalese and she lives in Kaolack. »"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Écrire les nombres",
+      "enonce": "Écrivez en lettres : 1) 14 ; 2) 40 ; 3) 56 ; 4) 100.",
+      "corrige_etapes": [
+        "1) fourteen. 2) forty : sans u.",
+        "3) fifty-six : avec un trait d’union. 4) a hundred.",
+        "Fourteen garde le u mais forty le perd ; les nombres composés prennent un trait d’union."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Dire son âge",
+      "enonce": "Corrigez : 1) I have thirteen years. 2) She has eleven. 3) My brother is nine.",
+      "corrige_etapes": [
+        "1) I am thirteen (years old) : on emploie to be.",
+        "2) She is eleven (years old). 3) My brother is nine : déjà correct.",
+        "En anglais, on est âgé : on n’emploie pas have pour l’âge, mais le verbe to be (I am, she is), avec ou sans years old."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Pays et nationalités",
+      "enonce": "Complétez : 1) I am from Senegal. I am ... 2) She is from Mali. She is ... 3) He is from France. He is ...",
+      "corrige_etapes": [
+        "1) Senegalese. 2) Malian.",
+        "3) French.",
+        "Chaque nationalité prend une majuscule : Senegalese, Malian, French. Le pays (Senegal, Mali, France) prend aussi une majuscule, et on le fait précéder de from."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Lire un numéro de téléphone",
+      "enonce": "Écrivez en lettres le numéro 77 541 20 08, comme on le dit en anglais.",
+      "corrige_etapes": [
+        "« seven seven, five four one, two oh, oh eight » ou « double seven, five four one, two zero, zero eight ».",
+        "On lit les chiffres un par un ; le zéro se dit oh ou zero.",
+        "Pour deux chiffres identiques de suite, on peut employer double."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Les ordinaux",
+      "enonce": "Écrivez en lettres : 1st, 2nd, 3rd, 5th, 12th.",
+      "corrige_etapes": [
+        "first, second, third, fifth, twelfth.",
+        "Les trois premiers sont irréguliers ; fifth et twelfth changent leur terminaison.",
+        "Pour les autres, on ajoute -th : fourth, sixth, seventh, eighth, ninth, tenth."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Ma carte d’identité",
+      "enonce": "Sujet : écrivez six phrases pour présenter un camarade (Moussa, 13 ans, sénégalais, habite à Thiès, téléphone 77 300 12 45, deuxième de la classe). Employez to be, live in et au moins un nombre ordinal.",
+      "corrige_etapes": [
+        "Modèle : « This is Moussa. He is thirteen years old. He is Senegalese. He lives in Thiès. His phone number is seven seven, three oh oh, one two, four five. He is second in the class. »",
+        "On vérifie : to be pour l’âge, majuscule à Senegalese et Thiès, lives avec -s, le numéro lu chiffre par chiffre, l’ordinal second.",
+        "Le texte doit rester simple et complet."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "« 13 » se dit :",
+      "options": [
+        "thirty",
+        "thirteen",
+        "threeteen",
+        "three"
+      ],
+      "correctIndex": 1,
+      "explanation": "Thirteen."
+    },
+    {
+      "question": "« 40 » s’écrit :",
+      "options": [
+        "fourty",
+        "forty",
+        "fortie",
+        "fouty"
+      ],
+      "correctIndex": 1,
+      "explanation": "Forty, sans u."
+    },
+    {
+      "question": "Pour dire son âge :",
+      "options": [
+        "I have twelve.",
+        "I am twelve.",
+        "I has twelve.",
+        "I make twelve."
+      ],
+      "correctIndex": 1,
+      "explanation": "To be."
+    },
+    {
+      "question": "« Where are you from ? » signifie :",
+      "options": [
+        "Où habites-tu ?",
+        "D’où viens-tu ?",
+        "Quel âge as-tu ?",
+        "Comment vas-tu ?"
+      ],
+      "correctIndex": 1,
+      "explanation": "D’où viens-tu ?"
+    },
+    {
+      "question": "Nationalité du Mali :",
+      "options": [
+        "Mali",
+        "Malian",
+        "Malien",
+        "Malish"
+      ],
+      "correctIndex": 1,
+      "explanation": "Malian."
+    },
+    {
+      "question": "« 3rd » se dit :",
+      "options": [
+        "threeth",
+        "third",
+        "thirdth",
+        "thre"
+      ],
+      "correctIndex": 1,
+      "explanation": "Third."
+    },
+    {
+      "question": "« 5th » se dit :",
+      "options": [
+        "fiveth",
+        "fifth",
+        "fithe",
+        "fivth"
+      ],
+      "correctIndex": 1,
+      "explanation": "Fifth."
+    },
+    {
+      "question": "Pour la ville, on dit :",
+      "options": [
+        "I live on Dakar.",
+        "I live in Dakar.",
+        "I live at Dakar.",
+        "I lives in Dakar."
+      ],
+      "correctIndex": 1,
+      "explanation": "Live in."
+    },
+    {
+      "question": "« She ... in Kaolack. »",
+      "options": [
+        "live",
+        "lives",
+        "living",
+        "is live"
+      ],
+      "correctIndex": 1,
+      "explanation": "Lives avec she."
+    },
+    {
+      "question": "Le zéro d’un numéro de téléphone se dit :",
+      "options": [
+        "oh ou zero",
+        "one",
+        "nothing",
+        "null"
+      ],
+      "correctIndex": 0,
+      "explanation": "Oh ou zero."
+    },
+    {
+      "question": "« Senegalese » s’écrit avec :",
+      "options": [
+        "une minuscule",
+        "une majuscule",
+        "un trait d’union",
+        "un accent"
+      ],
+      "correctIndex": 1,
+      "explanation": "Majuscule."
+    }
+  ],
+  "fiche_memo": [
+    "13 à 19 : teen ; dizaines : ty ; forty sans u.",
+    "Nombres composés avec trait d’union : twenty-one.",
+    "Ordinaux : first, second, third, puis -th.",
+    "L’âge se dit avec to be : I am twelve.",
+    "Where are you from ? I am from Senegal. I am Senegalese.",
+    "Where do you live ? I live in Dakar ; he, she lives."
+  ],
+  "lexique": [
+    {
+      "terme": "Age",
+      "definition": "Âge."
+    },
+    {
+      "terme": "Country",
+      "definition": "Pays."
+    },
+    {
+      "terme": "Nationality",
+      "definition": "Nationalité."
+    },
+    {
+      "terme": "Address",
+      "definition": "Adresse."
+    },
+    {
+      "terme": "Phone number",
+      "definition": "Numéro de téléphone."
+    },
+    {
+      "terme": "Birthday",
+      "definition": "Anniversaire."
+    },
+    {
+      "terme": "Live",
+      "definition": "Habiter."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Règle",
+      "front": "Verbe pour l’âge ?",
+      "back": "To be : I am twelve."
+    },
+    {
+      "tag": "Mot",
+      "front": "Comment écrire 40 ?",
+      "back": "Forty."
+    },
+    {
+      "tag": "Mot",
+      "front": "Nationalité du Sénégal ?",
+      "back": "Senegalese."
+    },
+    {
+      "tag": "Règle",
+      "front": "Premier, deuxième, troisième ?",
+      "back": "First, second, third."
+    },
+    {
+      "tag": "Formule",
+      "front": "Comment demander l’âge ?",
+      "back": "How old are you ?"
+    },
+    {
+      "tag": "Règle",
+      "front": "Verbe live avec she ?",
+      "back": "Lives."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Se présenter et vivre à l’école",
+  "resume_court": "Compter en anglais de 0 à 100, lire un numéro de téléphone, employer les nombres ordinaux, dire son âge avec to be, indiquer son pays, sa nationalité et sa ville avec les questions how old, where from et where do you live.",
+  "schemas": [
+    {
+      "id": "6a-03-nombres",
+      "titre": "Schéma : les nombres, l’âge et la nationalité",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des nombres en anglais : les nombres en teen de treize à dix-neuf, les dizaines en ty, les ordinaux first second third, et les questions pour l’âge, l’origine et l’adresse\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Nombres, âge et nationalité</text>\n  <rect x=\"20\" y=\"40\" width=\"330\" height=\"96\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"185\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">teen : 13 à 19</text>\n  <text x=\"185\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">13 thirteen · 14 fourteen</text><text x=\"185\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">15 fifteen · 18 eighteen</text><text x=\"185\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">accent sur la fin : thirTEEN</text>\n  <rect x=\"370\" y=\"40\" width=\"330\" height=\"96\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"535\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">ty : les dizaines</text>\n  <text x=\"535\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">20 twenty · 30 thirty</text><text x=\"535\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">40 forty · 50 fifty</text><text x=\"535\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">accent au début : TWENty</text>\n  <rect x=\"20\" y=\"154\" width=\"680\" height=\"130\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Trois questions pour se présenter</text>\n  <text x=\"360\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-style=\"italic\">How old are you ?   →   I am twelve (years old).</text>\n  <text x=\"360\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-style=\"italic\">Where are you from ?   →   I am from Senegal. I am Senegalese.</text>\n  <text x=\"360\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-style=\"italic\">Where do you live ?   →   I live in Dakar.</text>\n  <text x=\"360\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" fill=\"#E85D3F\" font-weight=\"700\">âge : to be, jamais have</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "De 13 à 19, les nombres se terminent par -teen, et l’accent est sur la fin."
+        },
+        {
+          "num": 2,
+          "label": "Les dizaines se terminent par -ty, avec l’accent au début."
+        },
+        {
+          "num": 3,
+          "label": "L’âge se dit avec to be ; pays et nationalités prennent une majuscule."
+        }
+      ]
+    }
+  ]
+}

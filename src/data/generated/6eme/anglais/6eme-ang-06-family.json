@@ -1,0 +1,491 @@
+{
+  "id": "6eme-ang-06-family",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 6,
+  "titre_chapitre": "Ma famille",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Nommer les membres de la famille.",
+    "Employer have got et has got.",
+    "Employer le génitif ’s.",
+    "Présenter sa famille en quelques phrases."
+  ],
+  "prerequis": [
+    "Connaître to be.",
+    "Savoir se présenter."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "« Uncle » means:",
+      "options": [
+        "oncle",
+        "tante",
+        "cousin",
+        "grand-père"
+      ],
+      "correctIndex": 0,
+      "explanation": "Uncle : oncle."
+    },
+    {
+      "question": "Which sentence is correct?",
+      "options": [
+        "She have got a brother.",
+        "She has got a brother.",
+        "She got has a brother.",
+        "She haves a brother."
+      ],
+      "correctIndex": 1,
+      "explanation": "Has got avec she."
+    },
+    {
+      "question": "« Le sac d’Awa » is:",
+      "options": [
+        "the bag of Awa",
+        "Awa bag",
+        "Awa’s bag",
+        "bag Awa’s"
+      ],
+      "correctIndex": 2,
+      "explanation": "Awa’s bag."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Le vocabulaire de la famille",
+      "introduction": [
+        "Au Sénégal, la famille est très étendue : on vit souvent avec les grands-parents, les oncles, les tantes et de nombreux cousins. L’anglais possède un vocabulaire précis pour chacun, que l’on emploie pour présenter sa famille à un correspondant."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les membres de la famille",
+          "contenu": [
+            "Voici les mots à connaître : **father** (père) et **mother** (mère), qui forment les **parents** ; **brother** (frère) et **sister** (sœur) ; **grandfather** (grand-père) et **grandmother** (grand-mère), qui forment les **grandparents** ; **uncle** (oncle) et **aunt** (tante) ; **cousin** (cousin, cousine) ; **son** (fils) et **daughter** (fille). Les formes familières sont **dad** (papa), **mum** (maman), **grandpa** et **granny**.",
+            "Pour présenter sa famille, on dit : « This is my family. This is my **father**, Mr Diop. This is my **mother**, Mrs Diop. I have got two **brothers** and one **sister**. » On désigne une personne proche avec **this** (singulier) et plusieurs personnes avec **these** : « **These are** my cousins. » Pour dire ce que chacun fait : « My father is a driver ; my mother is a teacher. »",
+            "Pour parler d’un membre de la famille, on emploie les adjectifs possessifs : **my** (mon), **your** (ton), **his** (son, d’un garçon), **her** (son, d’une fille), **our** (notre), **their** (leur). « **My** grandmother lives in Thiès. » « **His** uncle is a fisherman. » « **Her** aunt is a nurse. »"
+          ],
+          "attention": "Méthode et pièges fréquents : cousin sert pour le garçon et pour la fille, et il ne change pas. Parents veut dire père et mère, alors que « relatives » désigne l’ensemble de la famille. Enfin, his s’accorde avec le possesseur : pour Moussa, on dit his sister, et pour Awa, her brother.",
+          "tableau": {
+            "titre": "La famille",
+            "headers": [
+              "Mot anglais",
+              "Traduction",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "father / mother",
+                "père / mère",
+                "My father is a driver."
+              ],
+              [
+                "brother / sister",
+                "frère / sœur",
+                "I have a sister."
+              ],
+              [
+                "grandfather / grandmother",
+                "grand-père / grand-mère",
+                "My grandmother lives in Thiès."
+              ],
+              [
+                "uncle / aunt",
+                "oncle / tante",
+                "His uncle is a fisherman."
+              ],
+              [
+                "cousin",
+                "cousin, cousine",
+                "These are my cousins."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Parler de l’âge et de l’apparence des proches",
+          "contenu": [
+            "Pour décrire un membre de la famille, on dit son âge avec **to be** : « My brother **is** nine. My sister **is** sixteen. My grandfather **is** seventy. » On peut ajouter un adjectif : **tall** (grand), **short** (petit), **young** (jeune), **old** (âgé), **kind** (gentil), **funny** (drôle). « My grandmother is old but she is very kind. » « My cousin is tall and funny. »",
+            "Pour parler des activités en famille, on emploie le présent simple : « On Sunday, we **visit** my grandmother. » « My mother **cooks** thiéboudienne and my father **reads** the newspaper. » « My brothers **play** football with their cousins. » On peut aussi dire ce que chacun aime : « My sister **likes** music. » « My uncle **loves** fishing. » Pour parler d’un membre de la famille que l’on admire : « My grandfather is the head of the family : everybody listens to him. »",
+            "Pour dire où vit un parent : « My uncle **lives in** Dakar. » Pour dire avec qui l’on vit : « I **live with** my parents and my two brothers. » À l’école, on dit souvent : « I **have** a big family. » ou « I **haven’t got** any sisters ». Ces phrases utilisent les structures du paragraphe suivant."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6a-06-famille"
+      ]
+    },
+    {
+      "titre": "Have got et le génitif",
+      "introduction": [
+        "Pour dire ce que l’on possède, on emploie **have got**. Pour dire à qui appartient quelque chose, on emploie le **génitif**."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Have got et has got",
+          "contenu": [
+            "**Have got** exprime la possession et la famille : « I **have got** two brothers. » Avec **I, you, we, they**, on dit **have got** ; avec **he, she, it**, on dit **has got**. À l’oral, on emploie souvent la forme courte : **I’ve got**, **you’ve got**, **she’s got**, **he’s got**.",
+            "Pour la **négation**, on ajoute **not** : « We **haven’t got** a car. » « He **hasn’t got** any sisters. » Pour la **question**, on inverse : « **Have you got** a brother ? — Yes, I **have**. / No, I **haven’t**. » « **Has she got** an uncle ? — Yes, she **has**. / No, she **hasn’t**. » Dans les réponses courtes, on ne répète pas **got**.",
+            "Pour demander le nombre : « **How many** brothers have you got ? — I have got two. » Après **how many**, le nom est toujours au **pluriel**. On dit aussi **any** dans les phrases négatives et les questions : « I haven’t got **any** sisters. » « Have you got **any** cousins in Dakar ? »"
+          ],
+          "attention": "Méthode et pièges fréquents : avec he, she, it, on dit has got, jamais « have got ». Dans les réponses courtes, on ne répète pas got : « Yes, I have » et non « Yes, I have got ». Après how many, le nom est au pluriel : « How many brothers ? ».",
+          "tableau": {
+            "titre": "Have got",
+            "headers": [
+              "Forme",
+              "I / you / we / they",
+              "he / she / it"
+            ],
+            "rows": [
+              [
+                "Affirmative",
+                "I have got a sister.",
+                "She has got a cousin."
+              ],
+              [
+                "Négative",
+                "We haven’t got a dog.",
+                "He hasn’t got any sisters."
+              ],
+              [
+                "Question",
+                "Have you got a brother ?",
+                "Has she got an uncle ?"
+              ],
+              [
+                "Réponse courte",
+                "Yes, I have. / No, I haven’t.",
+                "Yes, she has. / No, she hasn’t."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Le génitif ’s",
+          "contenu": [
+            "Pour dire « la sœur de Moussa », l’anglais place le **possesseur d’abord**, suivi de **’s**, puis le nom, **sans article** : « **Moussa’s sister** ». De même « **Awa’s bag** » (le sac d’Awa), « **my father’s car** » (la voiture de mon père). On pose la question avec **Whose** : « **Whose** book is this ? — It is **Fatou’s**. »",
+            "Quand le possesseur est un **pluriel** terminé par -s, on ajoute seulement l’apostrophe : « **my parents’** house » (la maison de mes parents). Quand le pluriel est irrégulier (children, men), on ajoute ’s : « the **children’s** room ». On n’emploie pas le génitif pour les objets : « the door **of** the room » et non « the room’s door ».",
+            "Pour poser des questions à un correspondant sur sa famille, on peut dire : « **How many** brothers and sisters have you got ? » « **What is** your mother’s job ? » « **Where** does your grandmother live ? » « **How old** is your sister ? » Chaque question utilise un mot interrogatif qui précède to be, have ou do. En répondant, on utilise des phrases complètes : « I have got three brothers. My mother is a nurse. »",
+            "Voici un texte modèle : « This is my family. My father’s name is Ibrahima and my mother’s name is Aminata. I have got two brothers, Moussa and Alioune, and one sister, Awa. Awa’s best friend is my cousin Fatou. My grandmother’s house is in Thiès. We visit her every holiday. » Ce texte utilise le vocabulaire, have got et le génitif."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Utiliser le génitif",
+              "enonce": "Dites en anglais : « le père de Fatou » et « les livres des élèves ».",
+              "etapes": [
+                "On met le possesseur en premier : Fatou.",
+                "On ajoute ’s : Fatou’s father.",
+                "Pour un pluriel en -s, on met seulement l’apostrophe : the students’ books."
+              ],
+              "conclusion": "« Fatou’s father » et « the students’ books »."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Traduire la parenté",
+      "enonce": "Traduisez : 1) mon oncle ; 2) sa grand-mère (de Fatou) ; 3) mes cousins ; 4) ma tante.",
+      "corrige_etapes": [
+        "1) my uncle. 2) her grandmother : Fatou est une fille.",
+        "3) my cousins. 4) my aunt.",
+        "On emploie l’adjectif possessif qui correspond au possesseur : her pour une fille."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Have got ou has got",
+      "enonce": "Complétez : 1) I ... two brothers. 2) She ... a cousin. 3) We ... a big family. 4) He ... three aunts.",
+      "corrige_etapes": [
+        "1) have got : avec I. 2) has got : avec she.",
+        "3) have got : avec we. 4) has got : avec he.",
+        "Has got avec he, she, it ; have got avec les autres pronoms."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Le génitif",
+      "enonce": "Écrivez avec le génitif : 1) la voiture de mon père ; 2) le sac d’Awa ; 3) la maison de mes parents.",
+      "corrige_etapes": [
+        "1) my father’s car. 2) Awa’s bag.",
+        "3) my parents’ house : pluriel en -s, apostrophe seule.",
+        "Le possesseur vient en premier, puis ’s, puis le nom sans article."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Négation et question",
+      "enonce": "Transformez « She has got a sister » en négation, en question, puis donnez la réponse courte négative.",
+      "corrige_etapes": [
+        "Négation : She hasn’t got a sister.",
+        "Question : Has she got a sister ? Réponse courte : No, she hasn’t.",
+        "Dans la réponse courte, on ne répète pas got."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Corriger les erreurs",
+      "enonce": "Corrigez : 1) He have got a brother. 2) The sister of Moussa is tall. 3) Yes, I have got.",
+      "corrige_etapes": [
+        "1) He has got a brother : has avec he.",
+        "2) Moussa’s sister is tall : génitif. 3) Yes, I have : on ne répète pas got.",
+        "On vérifie l’accord de has, la forme du génitif et la réponse courte."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Présenter ma famille",
+      "enonce": "Sujet : présentez votre famille en huit phrases. Employez have got, au moins deux génitifs, deux adjectifs possessifs, l’âge de deux personnes et le nom d’une ville du Sénégal où habite un parent.",
+      "corrige_etapes": [
+        "Modèle : « I have got a big family. I have got two brothers and one sister. My father’s name is Ibrahima. My mother is a teacher. Awa is my sister : she is fifteen. My grandmother’s house is in Thiès. Her kitchen is big. My uncle has got a shop in Kaolack. »",
+        "On vérifie : have got et has got bien accordés, le génitif, l’âge avec to be, les possessifs, un lieu du Sénégal.",
+        "Le texte reste simple, avec des phrases complètes."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "« Aunt » signifie :",
+      "options": [
+        "oncle",
+        "tante",
+        "cousine",
+        "sœur"
+      ],
+      "correctIndex": 1,
+      "explanation": "Aunt : tante."
+    },
+    {
+      "question": "« Grandparents » désigne :",
+      "options": [
+        "les parents",
+        "les grands-parents",
+        "les cousins",
+        "les oncles"
+      ],
+      "correctIndex": 1,
+      "explanation": "Grands-parents."
+    },
+    {
+      "question": "« She ... a brother. »",
+      "options": [
+        "have got",
+        "has got",
+        "haves got",
+        "is got"
+      ],
+      "correctIndex": 1,
+      "explanation": "Has got."
+    },
+    {
+      "question": "« We ... a dog. » (négation)",
+      "options": [
+        "hasn’t got",
+        "haven’t got",
+        "don’t got",
+        "not got"
+      ],
+      "correctIndex": 1,
+      "explanation": "Haven’t got."
+    },
+    {
+      "question": "Réponse courte à « Have you got a sister ? » :",
+      "options": [
+        "Yes, I have got.",
+        "Yes, I have.",
+        "Yes, I do.",
+        "Yes, I am."
+      ],
+      "correctIndex": 1,
+      "explanation": "Yes, I have."
+    },
+    {
+      "question": "« La sœur de Moussa » :",
+      "options": [
+        "the sister of Moussa",
+        "Moussa’s sister",
+        "Moussa sister’s",
+        "Moussas sister"
+      ],
+      "correctIndex": 1,
+      "explanation": "Moussa’s sister."
+    },
+    {
+      "question": "« La maison de mes parents » :",
+      "options": [
+        "my parents’ house",
+        "my parent’s house",
+        "the house’s parents",
+        "my parents house’"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pluriel en -s : apostrophe seule."
+    },
+    {
+      "question": "« Whose bag is this ? » demande :",
+      "options": [
+        "où est le sac",
+        "à qui est le sac",
+        "de quelle couleur",
+        "combien de sacs"
+      ],
+      "correctIndex": 1,
+      "explanation": "Whose : à qui."
+    },
+    {
+      "question": "Après « How many », le nom est :",
+      "options": [
+        "au singulier",
+        "au pluriel",
+        "sans article jamais",
+        "au génitif"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pluriel."
+    },
+    {
+      "question": "Pour une fille, « sa mère » se dit :",
+      "options": [
+        "his mother",
+        "her mother",
+        "my mother",
+        "their mother"
+      ],
+      "correctIndex": 1,
+      "explanation": "Her."
+    },
+    {
+      "question": "« Cousin » désigne :",
+      "options": [
+        "seulement un garçon",
+        "seulement une fille",
+        "un garçon ou une fille",
+        "un oncle"
+      ],
+      "correctIndex": 2,
+      "explanation": "Cousin : garçon ou fille."
+    }
+  ],
+  "fiche_memo": [
+    "Famille : father, mother, brother, sister, uncle, aunt, cousin, grandparents.",
+    "Have got avec I, you, we, they ; has got avec he, she, it.",
+    "Négation : haven’t / hasn’t got ; question : Have / Has … got ?",
+    "Réponses courtes sans répéter got : Yes, I have.",
+    "Génitif : possesseur + ’s + nom ; pluriel en -s : apostrophe seule.",
+    "His pour un garçon, her pour une fille."
+  ],
+  "lexique": [
+    {
+      "terme": "Family",
+      "definition": "Famille."
+    },
+    {
+      "terme": "Parents",
+      "definition": "Père et mère."
+    },
+    {
+      "terme": "Relatives",
+      "definition": "Membres de la famille."
+    },
+    {
+      "terme": "Twin",
+      "definition": "Jumeau, jumelle."
+    },
+    {
+      "terme": "Kind",
+      "definition": "Gentil."
+    },
+    {
+      "terme": "Funny",
+      "definition": "Drôle."
+    },
+    {
+      "terme": "Whose",
+      "definition": "À qui."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Règle",
+      "front": "Have got ou has got avec she ?",
+      "back": "Has got."
+    },
+    {
+      "tag": "Règle",
+      "front": "Réponse courte à Have you got… ?",
+      "back": "Yes, I have."
+    },
+    {
+      "tag": "Règle",
+      "front": "Génitif : quel ordre ?",
+      "back": "Possesseur + ’s + nom."
+    },
+    {
+      "tag": "Mot",
+      "front": "Que signifie grandmother ?",
+      "back": "Grand-mère."
+    },
+    {
+      "tag": "Formule",
+      "front": "Comment demander à qui est un objet ?",
+      "back": "Whose … is this ?"
+    },
+    {
+      "tag": "Règle",
+      "front": "Pluriel en -s et génitif ?",
+      "back": "Apostrophe seule : my parents’ house."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : La famille, la maison et la vie de tous les jours",
+  "resume_court": "Nommer les membres de la famille, dire ce que l’on possède avec have got et has got à toutes les formes, et exprimer la parenté ou l’appartenance avec le génitif ’s.",
+  "schemas": [
+    {
+      "id": "6a-06-famille",
+      "titre": "Schéma : la famille, have got et le génitif",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la famille : le vocabulaire de parenté, have got et has got, et le génitif avec apostrophe s placé après le possesseur\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La famille : have got et le génitif</text>\n  <rect x=\"20\" y=\"40\" width=\"680\" height=\"84\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les membres de la famille</text>\n  <text x=\"360\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">grandfather · grandmother · father · mother · uncle · aunt</text>\n  <text x=\"360\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">brother · sister · cousin · son · daughter · parents</text>\n  <rect x=\"20\" y=\"140\" width=\"330\" height=\"144\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"185\" y=\"162\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">have got / has got</text>\n  <text x=\"185\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">I have got two brothers.</text><text x=\"185\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">She has got a cousin.</text>\n  <text x=\"185\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">He hasn’t got any sisters.</text><text x=\"185\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Have you got a dog ?</text><text x=\"185\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Yes, I have. / No, I haven’t.</text>\n  <rect x=\"370\" y=\"140\" width=\"330\" height=\"144\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"535\" y=\"162\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Le génitif : ’s</text>\n  <text x=\"535\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-style=\"italic\">Moussa’s sister</text><text x=\"535\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">la sœur de Moussa</text>\n  <text x=\"535\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-style=\"italic\">Awa’s bag</text><text x=\"535\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" fill=\"#E85D3F\" font-weight=\"700\">possesseur + ’s + nom</text><text x=\"535\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">jamais « the sister of »</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Le vocabulaire des membres de la famille."
+        },
+        {
+          "num": 2,
+          "label": "Have got avec I, you, we, they ; has got avec he, she, it."
+        },
+        {
+          "num": 3,
+          "label": "Le génitif place le possesseur d’abord : Moussa’s sister."
+        }
+      ]
+    }
+  ]
+}

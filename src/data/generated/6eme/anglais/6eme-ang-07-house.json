@@ -1,0 +1,490 @@
+{
+  "id": "6eme-ang-07-house",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 7,
+  "titre_chapitre": "Ma maison : pièces et meubles",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Nommer les pièces et les meubles.",
+    "Employer there is et there are.",
+    "Demander un nombre avec how many.",
+    "Situer un objet avec les prépositions de lieu."
+  ],
+  "prerequis": [
+    "Connaître to be.",
+    "Connaître in, on et under."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "« There ... three bedrooms. »",
+      "options": [
+        "is",
+        "are",
+        "am",
+        "be"
+      ],
+      "correctIndex": 1,
+      "explanation": "There are devant un pluriel."
+    },
+    {
+      "question": "« A kitchen » is:",
+      "options": [
+        "une chambre",
+        "une cuisine",
+        "un salon",
+        "un jardin"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kitchen : cuisine."
+    },
+    {
+      "question": "« Behind » means:",
+      "options": [
+        "devant",
+        "derrière",
+        "entre",
+        "sous"
+      ],
+      "correctIndex": 1,
+      "explanation": "Behind : derrière."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Les pièces et les meubles",
+      "introduction": [
+        "Au Sénégal, les maisons sont très variées : un appartement à Dakar, une maison avec cour à Kaolack, une case en pays Diola. Pour décrire son logement à un correspondant, il faut connaître les pièces, les meubles et la structure there is, there are."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les pièces et les meubles",
+          "contenu": [
+            "Voici les pièces : **a living room** (un salon), **a bedroom** (une chambre), **a kitchen** (une cuisine), **a bathroom** (une salle de bain), **a toilet** (des toilettes), **a courtyard** (une cour), **a garden** (un jardin), **a garage** (un garage), **a roof** (un toit) et **a terrace** (une terrasse). Au Sénégal, beaucoup de familles ont une **courtyard** autour de laquelle sont les chambres.",
+            "Voici les meubles : **a bed** (un lit), **a table** (une table), **a chair** (une chaise), **a sofa** (un canapé), **a wardrobe** (une armoire), **a fridge** (un réfrigérateur), **a TV** (une télévision), **a fan** (un ventilateur), **a mat** (une natte), **a lamp** (une lampe) et **a mirror** (un miroir). Pour dire où l’on fait quelque chose : « We **cook** in the kitchen. » « We **sleep** in the bedroom. » « We **eat** in the living room or in the courtyard. »",
+            "Pour décrire la maison, on emploie des adjectifs : **big** (grand), **small** (petit), **old** (vieux), **new** (neuf), **modern** (moderne), **comfortable** (confortable), **clean** (propre). « My house is **big** and **old**, but it is **comfortable**. » On place l’adjectif avant le nom : « a small kitchen », « a big courtyard »."
+          ],
+          "attention": "Méthode et pièges fréquents : bedroom désigne la chambre à coucher, alors que « room » est une pièce en général. Un « living room » est le salon, jamais « a salon » (qui désigne un salon de coiffure). Enfin, l’adjectif se met avant le nom : « a big house », non « a house big ».",
+          "tableau": {
+            "titre": "Pièces et activités",
+            "headers": [
+              "Pièce",
+              "Traduction",
+              "Activité"
+            ],
+            "rows": [
+              [
+                "the kitchen",
+                "la cuisine",
+                "We cook there."
+              ],
+              [
+                "the bedroom",
+                "la chambre",
+                "We sleep there."
+              ],
+              [
+                "the living room",
+                "le salon",
+                "We watch TV there."
+              ],
+              [
+                "the courtyard",
+                "la cour",
+                "The children play there."
+              ],
+              [
+                "the bathroom",
+                "la salle de bain",
+                "We wash there."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Décrire sa maison",
+          "contenu": [
+            "Pour décrire sa maison dans l’ordre, on commence par la présentation générale, puis les pièces, puis les meubles : « I live in a big house in Kaolack. It has got a courtyard and five rooms. There is a living room, a kitchen and three bedrooms. » On emploie **has got** pour la possession (voir le chapitre précédent) et **there is** pour ce que contient un lieu.",
+            "Voici un dialogue entre deux amis. Awa : « Where do you live, Moussa ? » Moussa : « I live in Pikine, in a small house with a courtyard. » Awa : « How many bedrooms are there ? » Moussa : « There are three. My parents’ bedroom is next to the living room. My brothers and I sleep in the other two. » Awa : « Is there a kitchen ? » Moussa : « Yes, there is. It is behind the living room, and there is a fridge next to the door. » Ce dialogue combine toutes les structures du chapitre.",
+            "On peut aussi dire à quel étage on habite : « We live on the **first floor**. » (au premier étage) ; « on the **ground floor** » (au rez-de-chaussée). Pour parler de l’électricité et de l’eau : « There is **electricity** and **running water**. » On dit **a village** pour un village, **a town** pour une ville moyenne et **a city** pour une grande ville comme Dakar."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6a-07-maison"
+      ]
+    },
+    {
+      "titre": "There is, there are et la place des meubles",
+      "introduction": [
+        "Pour dire ce qu’il y a dans une pièce, l’anglais emploie la structure **there is** ou **there are**, puis il situe les objets avec des prépositions de lieu."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "There is et there are",
+          "contenu": [
+            "**There is** (il y a) s’emploie devant un nom **singulier** : « **There is** a table in the kitchen. » **There are** s’emploie devant un nom **pluriel** : « **There are** three bedrooms in my house. » La forme courte est **there’s** : « There’s a fridge. » Pour la négation : « There **isn’t** a TV in my bedroom. » « There **aren’t** any chairs. » Pour la question, on inverse : « **Is there** a courtyard ? — Yes, there **is**. / No, there **isn’t**. » « **Are there** two bathrooms ? — Yes, there **are**. »",
+            "Pour demander un nombre : « **How many** bedrooms **are there** in your house ? — There **are** four. » Après **how many**, le nom est toujours **au pluriel**. Pour les noms que l’on ne peut pas compter, on emploie **how much** : « How much water is there ? ». Avec **any**, on pose une question ou on nie : « Are there **any** chairs ? » « There aren’t **any** chairs. »",
+            "Quand on énumère plusieurs objets, **there is** s’accorde avec le **premier** nom : « There **is** a bed and two chairs in the room. » À l’inverse : « There **are** two chairs and a bed. » Ne confondez pas **there are** (il y a) avec **they are** (ils sont). « There are three books » signifie « il y a trois livres » ; « They are books » signifie « ce sont des livres »."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas There is / There are (il y a) avec They are (ils sont). Après How many, le nom est au pluriel : « How many chairs are there ? ». Dans les réponses courtes, on dit « Yes, there is », sans répéter le nom.",
+          "tableau": {
+            "titre": "There is et there are",
+            "headers": [
+              "Forme",
+              "Singulier",
+              "Pluriel"
+            ],
+            "rows": [
+              [
+                "Affirmative",
+                "There is a table.",
+                "There are three beds."
+              ],
+              [
+                "Négative",
+                "There isn’t a TV.",
+                "There aren’t any chairs."
+              ],
+              [
+                "Question",
+                "Is there a courtyard ?",
+                "How many rooms are there ?"
+              ],
+              [
+                "Réponse courte",
+                "Yes, there is.",
+                "Yes, there are."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Les prépositions de lieu",
+          "contenu": [
+            "En plus de **in** (dans), **on** (sur) et **under** (sous), on emploie : **next to** (à côté de), **between** (entre), **in front of** (devant), **behind** (derrière), **near** (près de) et **opposite** (en face de). « The bed is **next to** the window. » « The wardrobe is **between** the door and the window. » « The desk is **in front of** the bed. » « The mat is **behind** the door. »",
+            "Pour dire ce que l’on aime ou non dans sa maison, on emploie **like** et **don’t like** : « I **like** my bedroom because it is quiet. » « I **don’t like** the kitchen : it is small and hot. » Pour parler de la propreté, on dit : « We **clean** the house on Saturday. » « I **tidy** my room every day. » Pour dire ce que l’on voudrait : « I **would like** a bigger room. » Ces phrases enrichissent la description d’une maison.",
+            "Pour décrire une chambre, on enchaîne les phrases : « This is my bedroom. There is a bed next to the window. There is a small desk in front of the bed. My books are on the desk and my bag is under the chair. There is a mirror behind the door. » Pour la question : « **Where is** the TV ? — It is **in** the living room. »"
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Décrire une chambre",
+              "enonce": "Décrivez une chambre : un lit près de la fenêtre, une armoire entre la porte et le lit, deux chaises devant le bureau.",
+              "etapes": [
+                "There is + singulier pour le lit et l’armoire.",
+                "There are + pluriel pour les deux chaises.",
+                "On choisit la préposition : next to, between, in front of."
+              ],
+              "conclusion": "« There is a bed next to the window. There is a wardrobe between the door and the bed. There are two chairs in front of the desk. »"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "There is ou there are",
+      "enonce": "Complétez : 1) ... a fridge in the kitchen. 2) ... two beds in the room. 3) ... a sofa and three chairs. 4) ... five rooms.",
+      "corrige_etapes": [
+        "1) There is : singulier. 2) There are : pluriel.",
+        "3) There is : s’accorde avec le premier nom. 4) There are : pluriel.",
+        "Il faut regarder le nom qui suit pour choisir is ou are."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Négation et question",
+      "enonce": "Transformez « There is a TV in the room » en négation, en question, puis donnez la réponse courte négative.",
+      "corrige_etapes": [
+        "Négation : There isn’t a TV in the room.",
+        "Question : Is there a TV in the room ? Réponse courte : No, there isn’t.",
+        "Pour la question, on inverse there et is ; la réponse courte ne répète pas le nom."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "How many",
+      "enonce": "Posez la question et répondez : une maison avec quatre chambres et deux salles de bain.",
+      "corrige_etapes": [
+        "« How many bedrooms are there ? — There are four. »",
+        "« How many bathrooms are there ? — There are two. »",
+        "Après how many, le nom est au pluriel ; la réponse emploie there are."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Situer les meubles",
+      "enonce": "Complétez avec next to, between, in front of ou behind : 1) The TV is ... the sofa (à côté du canapé). 2) The wardrobe is ... the door and the window (entre les deux). 3) The mat is ... the door (derrière la porte).",
+      "corrige_etapes": [
+        "1) next to the sofa : à côté du canapé.",
+        "2) between the door and the window : entre les deux. 3) behind the door : derrière la porte.",
+        "On choisit la préposition qui correspond à la position décrite."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Corriger les erreurs",
+      "enonce": "Corrigez : 1) They are a table in the kitchen. 2) How many chair are there ? 3) There is three beds.",
+      "corrige_etapes": [
+        "1) There is a table in the kitchen : there is, non they are.",
+        "2) How many chairs are there ? : pluriel. 3) There are three beds : pluriel.",
+        "On corrige la structure there is ou there are puis le pluriel après how many."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Ma maison",
+      "enonce": "Sujet : décrivez votre maison en huit phrases. Employez there is, there are, au moins deux négations ou questions, trois prépositions de lieu et citez la ville où vous habitez.",
+      "corrige_etapes": [
+        "Modèle : « I live in a big house in Thiès. There is a courtyard and there are four bedrooms. There isn’t a garage. In my bedroom, there is a bed next to the window. There is a desk in front of the bed. My bag is under the chair. Are there any books ? Yes, there are three on the desk. »",
+        "On vérifie : there is et there are bien accordés, la négation isn’t, la question avec Are there, les prépositions, la ville du Sénégal.",
+        "Le texte doit suivre l’ordre maison, pièces, meubles."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "« A courtyard » est :",
+      "options": [
+        "une cour",
+        "un garage",
+        "un toit",
+        "un miroir"
+      ],
+      "correctIndex": 0,
+      "explanation": "Courtyard : cour."
+    },
+    {
+      "question": "« There ... a bed in the room. »",
+      "options": [
+        "is",
+        "are",
+        "am",
+        "be"
+      ],
+      "correctIndex": 0,
+      "explanation": "There is."
+    },
+    {
+      "question": "« There ... two chairs. »",
+      "options": [
+        "is",
+        "are",
+        "am",
+        "has"
+      ],
+      "correctIndex": 1,
+      "explanation": "There are."
+    },
+    {
+      "question": "Négation de « There is a TV » :",
+      "options": [
+        "There not is a TV.",
+        "There isn’t a TV.",
+        "There no a TV.",
+        "There doesn’t a TV."
+      ],
+      "correctIndex": 1,
+      "explanation": "There isn’t."
+    },
+    {
+      "question": "« How many rooms ... there ? »",
+      "options": [
+        "is",
+        "are",
+        "am",
+        "do"
+      ],
+      "correctIndex": 1,
+      "explanation": "Are there."
+    },
+    {
+      "question": "« In front of » signifie :",
+      "options": [
+        "derrière",
+        "devant",
+        "entre",
+        "sous"
+      ],
+      "correctIndex": 1,
+      "explanation": "Devant."
+    },
+    {
+      "question": "« Between » signifie :",
+      "options": [
+        "près de",
+        "entre",
+        "devant",
+        "sur"
+      ],
+      "correctIndex": 1,
+      "explanation": "Entre."
+    },
+    {
+      "question": "« Next to » signifie :",
+      "options": [
+        "à côté de",
+        "derrière",
+        "dans",
+        "sous"
+      ],
+      "correctIndex": 0,
+      "explanation": "À côté de."
+    },
+    {
+      "question": "Après « How many », le nom est :",
+      "options": [
+        "au singulier",
+        "au pluriel",
+        "absent",
+        "au génitif"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pluriel."
+    },
+    {
+      "question": "« There are » signifie :",
+      "options": [
+        "ils sont",
+        "il y a (pluriel)",
+        "ils ont",
+        "ils vont"
+      ],
+      "correctIndex": 1,
+      "explanation": "Il y a."
+    },
+    {
+      "question": "Un salon se dit :",
+      "options": [
+        "a salon",
+        "a living room",
+        "a bedroom",
+        "a hall"
+      ],
+      "correctIndex": 1,
+      "explanation": "Living room."
+    }
+  ],
+  "fiche_memo": [
+    "Pièces : living room, bedroom, kitchen, bathroom, courtyard.",
+    "There is + singulier ; there are + pluriel.",
+    "Négation : isn’t / aren’t any ; question : Is there… ? Are there… ?",
+    "How many + pluriel + are there ?",
+    "Prépositions : next to, between, in front of, behind, near, opposite.",
+    "Ne pas confondre there are (il y a) et they are (ils sont)."
+  ],
+  "lexique": [
+    {
+      "terme": "House",
+      "definition": "Maison."
+    },
+    {
+      "terme": "Room",
+      "definition": "Pièce."
+    },
+    {
+      "terme": "Floor",
+      "definition": "Étage, sol."
+    },
+    {
+      "terme": "Furniture",
+      "definition": "Mobilier."
+    },
+    {
+      "terme": "Fan",
+      "definition": "Ventilateur."
+    },
+    {
+      "terme": "Mat",
+      "definition": "Natte."
+    },
+    {
+      "terme": "Window",
+      "definition": "Fenêtre."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Règle",
+      "front": "Devant un singulier ?",
+      "back": "There is."
+    },
+    {
+      "tag": "Règle",
+      "front": "Devant un pluriel ?",
+      "back": "There are."
+    },
+    {
+      "tag": "Formule",
+      "front": "Comment demander un nombre ?",
+      "back": "How many … are there ?"
+    },
+    {
+      "tag": "Mot",
+      "front": "Que signifie behind ?",
+      "back": "Derrière."
+    },
+    {
+      "tag": "Mot",
+      "front": "Que signifie next to ?",
+      "back": "À côté de."
+    },
+    {
+      "tag": "Piège",
+      "front": "There are ou they are pour il y a ?",
+      "back": "There are."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : La famille, la maison et la vie de tous les jours",
+  "resume_court": "Nommer les pièces et les meubles d’une maison sénégalaise, dire ce qu’il y a avec there is et there are à toutes les formes, demander un nombre avec how many, et situer un meuble avec next to, between, in front of et behind.",
+  "schemas": [
+    {
+      "id": "6a-07-maison",
+      "titre": "Schéma : there is, there are et les prépositions de lieu",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la maison : there is devant un nom singulier, there are devant un pluriel, how many avec un pluriel, et les prépositions next to, between, in front of et behind\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">There is, there are et la place des meubles</text>\n  <rect x=\"20\" y=\"40\" width=\"330\" height=\"100\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"185\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">There is + singulier</text>\n  <text x=\"185\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">There is a table in the kitchen.</text><text x=\"185\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Is there a courtyard ?</text><text x=\"185\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Yes, there is. / No, there isn’t.</text>\n  <rect x=\"370\" y=\"40\" width=\"330\" height=\"100\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"535\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">There are + pluriel</text>\n  <text x=\"535\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">There are three bedrooms.</text><text x=\"535\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">How many rooms are there ?</text><text x=\"535\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Yes, there are. / No, there aren’t.</text>\n  <rect x=\"20\" y=\"158\" width=\"680\" height=\"126\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les prépositions de lieu</text>\n  <text x=\"130\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">next to</text><text x=\"290\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">between</text><text x=\"450\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">in front of</text><text x=\"610\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">behind</text>\n  <text x=\"130\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">à côté de</text><text x=\"290\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">entre</text><text x=\"450\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">devant</text><text x=\"610\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">derrière</text>\n  <text x=\"360\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">The bed is next to the window and the desk is in front of the bed.</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "There is devant un singulier, there are devant un pluriel."
+        },
+        {
+          "num": 2,
+          "label": "How many est suivi d’un nom au pluriel."
+        },
+        {
+          "num": 3,
+          "label": "Next to, between, in front of et behind situent un meuble."
+        }
+      ]
+    }
+  ]
+}

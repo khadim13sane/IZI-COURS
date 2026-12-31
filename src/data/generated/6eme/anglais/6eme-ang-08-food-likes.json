@@ -1,0 +1,526 @@
+{
+  "id": "6eme-ang-08-food-likes",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 8,
+  "titre_chapitre": "Repas, boissons et goûts : I like…",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Nommer les repas, les aliments et les boissons.",
+    "Dire ce que l’on aime ou non.",
+    "Poser la question Do you like… ?",
+    "Employer some, any et les noms non dénombrables."
+  ],
+  "prerequis": [
+    "Connaître le présent simple.",
+    "Connaître do et does."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "« Fatou ... mangoes. »",
+      "options": [
+        "like",
+        "likes",
+        "liking",
+        "to like"
+      ],
+      "correctIndex": 1,
+      "explanation": "À la 3e personne, on ajoute -s : likes."
+    },
+    {
+      "question": "« Breakfast » est :",
+      "options": [
+        "le dîner",
+        "le petit déjeuner",
+        "le déjeuner",
+        "le goûter"
+      ],
+      "correctIndex": 1,
+      "explanation": "Breakfast : petit déjeuner."
+    },
+    {
+      "question": "« I don’t like milk » signifie :",
+      "options": [
+        "J’aime le lait.",
+        "Je n’aime pas le lait.",
+        "Je bois du lait.",
+        "Je veux du lait."
+      ],
+      "correctIndex": 1,
+      "explanation": "Don’t like : je n’aime pas."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Les repas et les aliments",
+      "introduction": [
+        "À Dakar comme à Ziguinchor, les repas rythment la journée. Savoir nommer les repas, les plats et les boissons permet de décrire ses habitudes à un correspondant étranger et de dire ce que l’on aime."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les trois repas et les aliments",
+          "contenu": [
+            "Il y a trois repas principaux : **breakfast** (le petit déjeuner), **lunch** (le déjeuner) et **dinner** (le dîner). On dit « I have breakfast at seven o’clock » et non « I take breakfast ». Avec les repas, on n’emploie pas d’article : « We have lunch at one o’clock. » Le goûter se dit **a snack**. Pour dire que l’on mange, on emploie le verbe **eat** (« We eat rice ») ; pour boire, le verbe **drink** (« We drink bissap »).",
+            "Voici des aliments : **rice** (le riz), **fish** (le poisson), **meat** (la viande), **chicken** (le poulet), **bread** (le pain), **eggs** (des œufs), **beans** (des haricots), **vegetables** (des légumes), **fruit** (des fruits), **mangoes** (des mangues), **bananas** (des bananes), **oranges** (des oranges), **peanuts** (des arachides) et **millet** (le mil). Voici des boissons : **water** (l’eau), **tea** (le thé), **milk** (le lait), **juice** (le jus), **coffee** (le café) et **bissap** (le jus d’hibiscus).",
+            "Au Sénégal, le plat le plus célèbre est le **thiéboudienne**, du riz au poisson, que l’on mange souvent en famille autour d’un grand plat. On mange aussi le **yassa** (du poulet aux oignons), le **mafé** (une sauce à l’arachide), le **couscous** de mil et le **thiakry** au dessert. En anglais, on dit : « We eat **thieboudienne** on Sunday. » Le petit déjeuner est souvent du pain avec du beurre, du café au lait ou du thé."
+          ],
+          "attention": "Méthode et pièges fréquents : on dit « have breakfast », « have lunch », « have dinner », jamais « take breakfast ». On ne met pas d’article devant le nom d’un repas. Enfin, « drink » s’emploie pour les boissons et « eat » pour les aliments ; on ne dit pas « eat water ».",
+          "tableau": {
+            "titre": "Aliments et boissons",
+            "headers": [
+              "Anglais",
+              "Français",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "rice",
+                "le riz",
+                "We eat rice at lunch."
+              ],
+              [
+                "fish",
+                "le poisson",
+                "My father likes fish."
+              ],
+              [
+                "bread",
+                "le pain",
+                "I eat bread for breakfast."
+              ],
+              [
+                "milk",
+                "le lait",
+                "She drinks milk."
+              ],
+              [
+                "bissap",
+                "le jus d’hibiscus",
+                "We drink bissap at the party."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Parler de ses repas",
+          "contenu": [
+            "Pour décrire ses repas dans l’ordre, on emploie le présent simple et des mots de temps : « In the morning, I **have** bread and tea. At midday, I **eat** rice and fish with my family. In the evening, we **have** soup and bread. » Pour dire l’heure, on emploie **at** : « We have lunch **at** one o’clock. » Pour dire que l’on mange beaucoup ou peu, on emploie **a lot of** et **a little** : « I eat **a lot of** rice. »",
+            "Voici un dialogue entre deux élèves. Awa : « What do you have for breakfast, Moussa ? » Moussa : « I have bread and coffee. And you ? » Awa : « I have porridge with milk. » Moussa : « Do you have lunch at school ? » Awa : « No, I don’t. I have lunch at home with my mother. We eat thieboudienne. » Ce dialogue emploie la question **What do you have for… ?** (Que prends-tu pour… ?), très utile pour parler de ses repas.",
+            "Pour parler des fêtes, on dit : « At Tabaski, we eat **mutton**. » (le mouton) ; « During Ramadan, we break the fast with dates and milk. » (on rompt le jeûne avec des dattes et du lait). On dit aussi **hungry** (avoir faim) et **thirsty** (avoir soif), avec le verbe **to be** : « I **am** hungry. » « She **is** thirsty. » On ne dit pas « I have hunger »."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6a-08-repas"
+      ]
+    },
+    {
+      "titre": "Dire ce que l’on aime",
+      "introduction": [
+        "Pour exprimer ses goûts, l’anglais emploie le verbe **like** (aimer), conjugué au présent simple. La règle de la troisième personne du chapitre précédent s’applique : on ajoute -s."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Like, love et don’t like",
+          "contenu": [
+            "Pour dire ce que l’on aime, on emploie **like** (aimer), **love** (adorer) et **enjoy** (apprécier). Pour dire ce que l’on n’aime pas, on emploie **don’t like** ou **hate** (détester). « I **like** mangoes. » « I **love** rice and fish. » « I **don’t like** milk. » « I **hate** onions. » Avec **he**, **she** et **it**, on ajoute -s et on emploie **doesn’t** : « Fatou **likes** mangoes, but she **doesn’t like** milk. »",
+            "Pour poser la question, on emploie **do** ou **does** : « **Do** you like fish ? — Yes, I **do**. / No, I **don’t**. » « **Does** Moussa like tea ? — Yes, he **does**. / No, he **doesn’t**. » On ne répète pas le verbe dans la réponse courte. Pour demander ce que l’on préfère : « What **do** you like ? » « What food **does** your sister like ? » Après **like**, on peut mettre un nom (« I like rice ») ou un verbe en -ing (« I like **eating** fish »).",
+            "Pour comparer deux goûts, on emploie **but** (mais) et **and** (et) : « I like tea **but** I don’t like coffee. » « Awa likes mangoes **and** bananas. » Pour dire que l’on aime aussi, on dit **too** ou **also** : « I like fish, and my brother likes fish **too**. » Pour dire que l’on n’aime pas non plus, on emploie **either** : « I don’t like milk, and she doesn’t like milk **either**. »"
+          ],
+          "attention": "Méthode et pièges fréquents : à la 3e personne, on écrit « She likes » mais « She doesn’t like », sans -s après doesn’t. À la question, « Does she like tea ? » garde like sans -s. N’oubliez pas la réponse courte : « Yes, she does », et non « Yes, she likes ».",
+          "tableau": {
+            "titre": "Les goûts au présent simple",
+            "headers": [
+              "Personne",
+              "Affirmation",
+              "Négation"
+            ],
+            "rows": [
+              [
+                "I, you, we, they",
+                "I like tea.",
+                "I don’t like tea."
+              ],
+              [
+                "he, she, it",
+                "She likes tea.",
+                "She doesn’t like tea."
+              ],
+              [
+                "Question",
+                "Do you like tea ?",
+                "Does she like tea ?"
+              ],
+              [
+                "Réponse courte",
+                "Yes, I do. / Yes, she does.",
+                "No, I don’t. / No, she doesn’t."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Some, any et les noms non dénombrables",
+          "contenu": [
+            "Certains noms ne se comptent pas : **water** (l’eau), **rice** (le riz), **milk** (le lait), **bread** (le pain), **sugar** (le sucre), **meat** (la viande), **fish** (le poisson, en général) et **tea** (le thé). On les appelle **non dénombrables** : ils n’ont pas de pluriel et on ne met pas **a** devant. On dit « some water », non « a water » ni « waters ». Pour les compter, on emploie une mesure : « **a glass of** water », « **a cup of** tea », « **a bowl of** rice », « **a piece of** bread ».",
+            "On emploie **some** dans les phrases affirmatives : « I want **some** water. » « There is **some** rice. » On emploie **any** dans les négations et les questions : « I don’t want **any** sugar. » « Is there **any** milk ? » Pour proposer poliment quelque chose, on garde **some** : « Would you like **some** tea ? — Yes, please. / No, thank you. » On dit aussi « Can I have **some** water, please ? » pour demander. Cette règle est une aide, pas une loi absolue.",
+            "Pour les noms que l’on peut compter, on emploie **a** ou **an** au singulier et **-s** au pluriel : « a mango, two mangoes », « an egg, three eggs », « a banana, five bananas ». Attention aux pluriels en -es : **mango, mangoes**. Pour demander une quantité, on emploie **how much** avec un nom non dénombrable (« How much rice ? ») et **how many** avec un nom dénombrable (« How many mangoes ? »). Cette distinction est importante."
+          ],
+          "attention": "Méthode et pièges fréquents : on ne dit pas « a rice », « a water » ni « rices » : ces noms sont non dénombrables. On emploie « some » pour une phrase affirmative et « any » pour une négation ou une question. « How much » va avec un nom non dénombrable, « how many » avec un nom pluriel.",
+          "tableau": {
+            "titre": "Some, any et les mesures",
+            "headers": [
+              "Emploi",
+              "Exemple",
+              "Sens"
+            ],
+            "rows": [
+              [
+                "some (affirmation)",
+                "I want some water.",
+                "un peu de"
+              ],
+              [
+                "any (négation)",
+                "I don’t want any sugar.",
+                "pas de"
+              ],
+              [
+                "any (question)",
+                "Is there any milk ?",
+                "du"
+              ],
+              [
+                "a glass of",
+                "a glass of water",
+                "un verre d’eau"
+              ],
+              [
+                "a bowl of",
+                "a bowl of rice",
+                "un bol de riz"
+              ]
+            ]
+          },
+          "exemples_resolus": [
+            {
+              "titre": "Commander au restaurant",
+              "enonce": "Au restaurant de Saint-Louis, vous voulez du riz et du poisson, un verre d’eau, mais pas de sucre dans votre thé.",
+              "etapes": [
+                "On emploie some pour demander.",
+                "On emploie a glass of pour l’eau.",
+                "On emploie any dans la négation."
+              ],
+              "conclusion": "« I would like some rice and fish and a glass of water, please. I don’t want any sugar in my tea. »"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Les repas",
+      "enonce": "Complétez avec have, eat ou drink : 1) We ... breakfast at seven. 2) I ... bissap. 3) She ... rice and fish.",
+      "corrige_etapes": [
+        "1) have breakfast : on dit have avec un repas, non take.",
+        "2) drink bissap : drink pour une boisson. 3) eats rice and fish : eat pour un aliment, avec -s à la 3e personne.",
+        "On choisit have pour le repas, drink pour la boisson, eat pour l’aliment."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Like à la bonne forme",
+      "enonce": "Complétez : 1) Fatou ... mangoes. 2) I ... milk (négation). 3) ... Moussa like tea ? 4) My brother ... fish (négation).",
+      "corrige_etapes": [
+        "1) likes : on ajoute -s à la 3e personne. 2) don’t like : négation avec I.",
+        "3) Does Moussa like tea ? : question avec does. 4) doesn’t like : négation avec la 3e personne.",
+        "Avec doesn’t et does, le verbe like reste sans -s."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Some ou any",
+      "enonce": "Complétez avec some ou any : 1) I want ... water. 2) There isn’t ... milk. 3) Is there ... bread ? 4) Would you like ... tea ?",
+      "corrige_etapes": [
+        "1) some : phrase affirmative. 2) any : négation.",
+        "3) any : question. 4) some : proposition polie, on garde some.",
+        "On emploie some dans l’affirmation et l’offre, any dans la négation et la question."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Corriger les erreurs",
+      "enonce": "Corrigez : 1) She like fish. 2) I take breakfast at seven. 3) Does he likes tea ? 4) I want a rice.",
+      "corrige_etapes": [
+        "1) She likes fish : -s à la 3e personne. 2) I have breakfast at seven : have et non take.",
+        "3) Does he like tea ? : après does, like sans -s. 4) I want some rice : rice est non dénombrable.",
+        "On corrige la forme du verbe, puis le verbe du repas, puis l’article."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Le menu de Fatou",
+      "enonce": "Fatou aime les mangues et le riz, mais elle n’aime pas le lait ni les oignons. Écrivez quatre phrases sur ses goûts, puis une question avec Does.",
+      "corrige_etapes": [
+        "« Fatou likes mangoes. She likes rice. She doesn’t like milk. She doesn’t like onions. »",
+        "Question : « Does Fatou like fish ? » Réponse courte possible : « Yes, she does. »",
+        "On met -s dans likes, mais pas dans doesn’t like ni après Does."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Mes repas et mes goûts",
+      "enonce": "Sujet : décrivez vos repas de la journée et vos goûts en huit phrases. Employez have, eat, drink, like, don’t like, some ou any, citez un plat du Sénégal et posez une question avec Do you like… ?",
+      "corrige_etapes": [
+        "Modèle : « I have breakfast at seven o’clock : I have bread and tea. I have lunch at one o’clock : I eat thieboudienne with my family. I like fish, but I don’t like milk. I drink some bissap at lunch. My sister likes mangoes. She doesn’t like onions. Do you like rice ? »",
+        "On vérifie : have pour les repas, -s à likes, doesn’t like, some dans l’affirmation, le plat du Sénégal et la question avec Do.",
+        "Le texte suit l’ordre de la journée : matin, midi, soir."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Le dîner se dit :",
+      "options": [
+        "breakfast",
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "correctIndex": 2,
+      "explanation": "Dinner : dîner."
+    },
+    {
+      "question": "« I ... breakfast at seven. »",
+      "options": [
+        "take",
+        "have",
+        "make",
+        "put"
+      ],
+      "correctIndex": 1,
+      "explanation": "Have breakfast."
+    },
+    {
+      "question": "« Fatou ... mangoes. »",
+      "options": [
+        "like",
+        "likes",
+        "liking",
+        "do like"
+      ],
+      "correctIndex": 1,
+      "explanation": "Likes."
+    },
+    {
+      "question": "Négation de « She likes tea » :",
+      "options": [
+        "She don’t like tea.",
+        "She doesn’t likes tea.",
+        "She doesn’t like tea.",
+        "She not like tea."
+      ],
+      "correctIndex": 2,
+      "explanation": "Doesn’t like."
+    },
+    {
+      "question": "« ... he like fish ? »",
+      "options": [
+        "Do",
+        "Does",
+        "Is",
+        "Are"
+      ],
+      "correctIndex": 1,
+      "explanation": "Does he like."
+    },
+    {
+      "question": "Réponse courte à « Do you like rice ? » (oui) :",
+      "options": [
+        "Yes, I like.",
+        "Yes, I do.",
+        "Yes, I am.",
+        "Yes, I have."
+      ],
+      "correctIndex": 1,
+      "explanation": "Yes, I do."
+    },
+    {
+      "question": "« Rice » est :",
+      "options": [
+        "dénombrable",
+        "non dénombrable",
+        "un verbe",
+        "un adjectif"
+      ],
+      "correctIndex": 1,
+      "explanation": "Non dénombrable."
+    },
+    {
+      "question": "« I don’t want ... sugar. »",
+      "options": [
+        "some",
+        "any",
+        "a",
+        "an"
+      ],
+      "correctIndex": 1,
+      "explanation": "Any dans la négation."
+    },
+    {
+      "question": "« Would you like ... tea ? »",
+      "options": [
+        "some",
+        "any",
+        "a",
+        "many"
+      ],
+      "correctIndex": 0,
+      "explanation": "Some dans l’offre."
+    },
+    {
+      "question": "Un verre d’eau se dit :",
+      "options": [
+        "a glass of water",
+        "a water glass of",
+        "glass water",
+        "a waters"
+      ],
+      "correctIndex": 0,
+      "explanation": "A glass of water."
+    },
+    {
+      "question": "« How ... rice ? »",
+      "options": [
+        "many",
+        "much",
+        "few",
+        "lot"
+      ],
+      "correctIndex": 1,
+      "explanation": "How much avec un non dénombrable."
+    }
+  ],
+  "fiche_memo": [
+    "Repas : breakfast, lunch, dinner ; on dit have, non take.",
+    "Eat pour un aliment, drink pour une boisson.",
+    "Like, love, don’t like, hate : 3e personne likes, doesn’t like.",
+    "Question : Do you like… ? Does she like… ? Réponse : Yes, I do.",
+    "Non dénombrables : rice, water, milk, bread, sugar ; some (affirmation), any (négation, question).",
+    "How much (non dénombrable), how many (pluriel) ; a glass of, a bowl of."
+  ],
+  "lexique": [
+    {
+      "terme": "Breakfast",
+      "definition": "Petit déjeuner."
+    },
+    {
+      "terme": "Lunch",
+      "definition": "Déjeuner."
+    },
+    {
+      "terme": "Dinner",
+      "definition": "Dîner."
+    },
+    {
+      "terme": "Hungry",
+      "definition": "Qui a faim."
+    },
+    {
+      "terme": "Thirsty",
+      "definition": "Qui a soif."
+    },
+    {
+      "terme": "Mango",
+      "definition": "Mangue."
+    },
+    {
+      "terme": "Bissap",
+      "definition": "Jus d’hibiscus."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Règle",
+      "front": "Verbe avec un repas ?",
+      "back": "Have : have breakfast."
+    },
+    {
+      "tag": "Règle",
+      "front": "Like à la 3e personne ?",
+      "back": "Likes ; négation doesn’t like."
+    },
+    {
+      "tag": "Formule",
+      "front": "Question sur les goûts ?",
+      "back": "Do you like… ? Does she like… ?"
+    },
+    {
+      "tag": "Mot",
+      "front": "Some ou any dans une négation ?",
+      "back": "Any."
+    },
+    {
+      "tag": "Mot",
+      "front": "Comment dire un verre d’eau ?",
+      "back": "A glass of water."
+    },
+    {
+      "tag": "Piège",
+      "front": "A rice ou some rice ?",
+      "back": "Some rice : non dénombrable."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : La famille, la maison et la vie de tous les jours",
+  "resume_court": "Nommer les repas, les aliments et les boissons du Sénégal, dire ce que l’on aime avec like, love et don’t like à toutes les personnes, poser la question Do you like… ?, et employer some et any ainsi que les noms non dénombrables.",
+  "schemas": [
+    {
+      "id": "6a-08-repas",
+      "titre": "Schéma : les repas, les goûts et some / any",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des repas et des goûts : les trois repas, I like et I don’t like, la forme he likes, et some devant les noms non dénombrables\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les repas et les goûts</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"100\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"127\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Breakfast</text><text x=\"127\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">bread, tea, milk</text><text x=\"127\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">le petit déjeuner</text>\n  <rect x=\"252\" y=\"40\" width=\"215\" height=\"100\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Lunch</text><text x=\"360\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">rice and fish</text><text x=\"360\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">le déjeuner</text>\n  <rect x=\"485\" y=\"40\" width=\"215\" height=\"100\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"592\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Dinner</text><text x=\"592\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">couscous, soup</text><text x=\"592\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">le dîner</text>\n  <rect x=\"20\" y=\"158\" width=\"330\" height=\"126\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"185\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les goûts</text>\n  <text x=\"185\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">I like mangoes. / I love rice.</text><text x=\"185\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">She likes tea. / She doesn’t like milk.</text><text x=\"185\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Do you like fish ? Yes, I do.</text>\n  <rect x=\"370\" y=\"158\" width=\"330\" height=\"126\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"535\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Some et any</text>\n  <text x=\"535\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">I want some water.</text><text x=\"535\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">I don’t want any sugar.</text><text x=\"535\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Would you like some tea ?</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Breakfast, lunch et dinner sont les trois repas."
+        },
+        {
+          "num": 2,
+          "label": "Like prend un -s à la 3e personne ; la négation emploie doesn’t."
+        },
+        {
+          "num": 3,
+          "label": "Some s’emploie dans l’affirmation, any dans la négation et la question."
+        }
+      ]
+    }
+  ]
+}

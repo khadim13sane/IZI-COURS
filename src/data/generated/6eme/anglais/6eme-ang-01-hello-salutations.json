@@ -1,0 +1,495 @@
+{
+  "id": "6eme-ang-01-hello-salutations",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 1,
+  "titre_chapitre": "Hello ! Salutations, présentations et alphabet",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Saluer avec good morning, good afternoon et good evening.",
+    "Se présenter et demander un nom.",
+    "Épeler un prénom avec l’alphabet anglais.",
+    "Employer to be et les adjectifs possessifs."
+  ],
+  "prerequis": [
+    "Aucun : c’est le premier chapitre d’anglais."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "How do you greet your teacher at eight o’clock in the morning?",
+      "options": [
+        "Good evening",
+        "Good morning",
+        "Good night",
+        "Goodbye"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le matin, on dit Good morning."
+    },
+    {
+      "question": "Which sentence is correct?",
+      "options": [
+        "I Awa.",
+        "Am Awa.",
+        "I am Awa.",
+        "I is Awa."
+      ],
+      "correctIndex": 2,
+      "explanation": "Avec I, le verbe to be est am."
+    },
+    {
+      "question": "What does « What is your name ? » mean?",
+      "options": [
+        "Quel âge as-tu ?",
+        "Comment t’appelles-tu ?",
+        "Où habites-tu ?",
+        "Comment vas-tu ?"
+      ],
+      "correctIndex": 1,
+      "explanation": "Name signifie nom."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Saluer et se présenter",
+      "introduction": [
+        "En classe d’anglais, la première chose que l’on apprend est de dire bonjour et de se présenter. Au Sénégal, on salue longuement en wolof ; en anglais, les salutations sont plus courtes, mais elles changent selon l’heure de la journée."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les salutations",
+          "contenu": [
+            "On dit **Good morning** le matin, jusqu’à midi. On dit **Good afternoon** de midi jusqu’à environ dix-huit heures. On dit **Good evening** le soir, quand on arrive. Pour dire au revoir, on emploie **Goodbye** ou, plus familier, **Bye**. Le soir, avant d’aller dormir, on dit **Good night**. Entre amis, on peut simplement dire **Hello** ou **Hi**.",
+            "Voici un petit dialogue entre deux élèves à Dakar. Moussa : « Good morning ! I am Moussa. What is your name ? » Fatou : « Good morning, Moussa ! My name is Fatou. » Moussa : « Nice to meet you, Fatou. » Fatou : « Nice to meet you too. » L’expression **Nice to meet you** signifie « enchanté ». On répond **Nice to meet you too**, c’est-à-dire « moi aussi ».",
+            "Pour s’adresser à un adulte, on utilise un titre : **Mr** (monsieur) devant un nom d’homme, **Mrs** (madame, femme mariée) ou **Miss** (mademoiselle) devant un nom de femme. On dit « Good morning, Mr Sow » ou « Good afternoon, Mrs Ba ». On n’emploie pas le prénom seul pour saluer un professeur. Entre camarades, un simple « Hi, Awa ! » suffit. À la fin du cours, on dit « Goodbye, Mrs Ba. See you tomorrow ! » (à demain).",
+            "Pour demander comment va quelqu’un, on dit **How are you ?** On répond **I am fine, thank you. And you ?** (je vais bien, merci, et toi ?). Les mots **please** (s’il vous plaît), **thank you** (merci) et **sorry** (désolé) sont très importants : un élève poli les emploie souvent en classe."
+          ],
+          "attention": "Méthode et pièges fréquents : Good evening se dit en arrivant le soir, alors que Good night se dit seulement en quittant quelqu’un pour aller dormir. Ne traduisez pas « bonjour » mot à mot : choisissez toujours morning, afternoon ou evening selon l’heure. Enfin, écrivez toujours « I » avec une majuscule.",
+          "tableau": {
+            "titre": "Les salutations",
+            "headers": [
+              "Expression anglaise",
+              "Signification",
+              "Quand l’employer"
+            ],
+            "rows": [
+              [
+                "Good morning !",
+                "Bonjour (le matin)",
+                "Avant midi"
+              ],
+              [
+                "Good afternoon !",
+                "Bonjour (l’après-midi)",
+                "De midi à 18 h environ"
+              ],
+              [
+                "Good evening !",
+                "Bonsoir",
+                "Le soir, à l’arrivée"
+              ],
+              [
+                "Goodbye ! / Bye !",
+                "Au revoir / Salut",
+                "Pour partir"
+              ],
+              [
+                "How are you ?",
+                "Comment vas-tu ?",
+                "Prendre des nouvelles"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Dire et demander son nom, épeler",
+          "contenu": [
+            "Pour demander le nom, on dit **What is your name ?** Pour répondre, on dit **My name is Awa** ou plus court **I am Awa**. Pour savoir comment s’écrit un nom, on demande **How do you spell your name ?** et l’on répond en disant les lettres une par une : « A, W, A ». Épeler est très utile pour les prénoms sénégalais comme Moussa, Fatou, Ibrahima ou Aminata.",
+            "Voici la prononciation des lettres, qui ne ressemble pas à celle du français : A se lit « é », B « bi », C « si », D « di », E « i », F « èf », G « dji », H « étch », I « aï », J « djé », K « ké », L « èl », M « èm », N « èn », O « o », P « pi », Q « kiou », R « ar », S « ès », T « ti », U « iou », V « vi », W « dabeulyou », X « èks », Y « waï », Z « zèd ».",
+            "Quand on épelle un nom, on dit les lettres lentement. Pour deux lettres identiques de suite, on peut dire **double** : « double S » pour Moussa. Pour écrire son prénom, la première lettre est toujours une majuscule : Awa, Moussa, Fatou."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Épeler un prénom",
+              "enonce": "Comment épelle-t-on « Moussa » en anglais ?",
+              "etapes": [
+                "On dit les lettres une par une : M, O, U, S, S, A.",
+                "On peut dire « double S » pour les deux S de suite.",
+                "On prononce chaque lettre avec le son anglais."
+              ],
+              "conclusion": "« M – O – U – double S – A », avec les sons « èm, o, iou, ès ès, é »."
+            }
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6a-01-salutations"
+      ]
+    },
+    {
+      "titre": "Le verbe to be et les adjectifs possessifs",
+      "introduction": [
+        "Le verbe **to be** (être) est le verbe le plus important de l’anglais. On l’emploie pour se présenter, dire son âge, décrire quelqu’un ou dire où l’on se trouve."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "To be au présent",
+          "contenu": [
+            "Au présent, **to be** a trois formes : **am** (avec I), **is** (avec he, she, it) et **are** (avec you, we, they). On dit donc « I **am** Awa », « He **is** a student », « We **are** friends ». En anglais, on met **toujours** le pronom sujet devant le verbe : on ne peut pas dire « Am Awa » comme on dit « Je suis Awa » sans le « je ».",
+            "À l’oral, on emploie souvent les formes contractées : **I’m** (I am), **you’re** (you are), **he’s** (he is), **she’s** (she is), **we’re** (we are), **they’re** (they are). Pour dire « ne … pas », on ajoute **not** : « I am **not** tired », « He is**n’t** a teacher ». Pour poser une question, on inverse le verbe et le sujet : « **Are you** a student ? » « **Is she** your sister ? »",
+            "Pour répondre à une question avec to be, on fait une réponse courte : « Are you Senegalese ? — Yes, I am. » ou « No, I am not. » On ne répète pas tout le reste de la phrase. Pour **it**, on l’emploie pour une chose ou un animal : « It is a book. »"
+          ],
+          "attention": "Méthode et pièges fréquents : après I, on emploie am, jamais is ou are. Ne dites pas « I is » ni « He are ». N’oubliez pas le pronom sujet devant le verbe. Enfin, dans les réponses courtes, « Yes, I am » ne se contracte pas : on n’écrit pas « Yes, I’m ».",
+          "tableau": {
+            "titre": "To be au présent",
+            "headers": [
+              "Pronom",
+              "Forme",
+              "Forme courte",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "I",
+                "am",
+                "I’m",
+                "I’m Awa."
+              ],
+              [
+                "you",
+                "are",
+                "you’re",
+                "You’re my friend."
+              ],
+              [
+                "he / she / it",
+                "is",
+                "he’s / she’s / it’s",
+                "She’s my teacher."
+              ],
+              [
+                "we / they",
+                "are",
+                "we’re / they’re",
+                "We’re in 6ème."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "My, your, his, her",
+          "contenu": [
+            "Les **adjectifs possessifs** montrent à qui appartient quelque chose : **my** (mon, ma, mes), **your** (ton, ta, tes ; votre, vos), **his** (son, sa, ses, pour un garçon), **her** (son, sa, ses, pour une fille). On les place **avant le nom** : « my book », « your name », « his sister », « her bag ».",
+            "Attention : en anglais, l’adjectif possessif s’accorde avec le **possesseur** et non avec l’objet possédé. Fatou dit « my brother » ; pour parler d’elle, on dit « **her** brother » ; pour parler de Moussa, on dit « **his** brother ». On dit aussi **our** (notre) et **their** (leur).",
+            "Voici un exemple de présentation : « Hello ! I am Fatou. I am twelve. My school is in Thiès. This is my friend Moussa. His school is in Thiès too. Her name is Awa : she is my cousin. » Ce petit texte mélange to be, my, his et her. Pour une bonne présentation, on dit son nom, son âge et son école, puis on présente un ami."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Choisir la salutation",
+      "enonce": "Quelle salutation emploie-t-on : 1) à 9 h du matin ; 2) à 3 h de l’après-midi ; 3) à 8 h du soir en arrivant chez des amis ?",
+      "corrige_etapes": [
+        "1) Good morning : avant midi.",
+        "2) Good afternoon : de midi à 18 h. 3) Good evening : le soir, à l’arrivée.",
+        "On choisit la salutation selon l’heure, jamais mot à mot depuis le français."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Compléter avec am, is ou are",
+      "enonce": "Complétez : 1) I ... Awa. 2) She ... my sister. 3) We ... in 6ème. 4) You ... my friend.",
+      "corrige_etapes": [
+        "1) I am Awa. 2) She is my sister.",
+        "3) We are in 6ème. 4) You are my friend.",
+        "Am avec I, is avec he, she, it, are avec you, we, they."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Épeler les prénoms",
+      "enonce": "Épelez à l’anglais : AWA, FATOU, IBRA.",
+      "corrige_etapes": [
+        "AWA : A, W, A (lues « é, dabeulyou, é »).",
+        "FATOU : F, A, T, O, U (« èf, é, ti, o, iou »). IBRA : I, B, R, A (« aï, bi, ar, é »).",
+        "On dit les lettres une à une, lentement, avec les sons anglais."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Mettre à la forme négative et interrogative",
+      "enonce": "Transformez « She is a student » : 1) en phrase négative ; 2) en question ; 3) donnez la réponse courte positive.",
+      "corrige_etapes": [
+        "1) She is not a student (She isn’t a student).",
+        "2) Is she a student ? 3) Yes, she is.",
+        "Pour la question, on inverse le verbe et le sujet ; la réponse courte ne répète pas le reste."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "His ou her",
+      "enonce": "Complétez avec his ou her : 1) Moussa is ... brother. 2) Awa is in ... classroom. 3) Ibrahima has ... bag. 4) Fatou loves ... mother.",
+      "corrige_etapes": [
+        "1) his : Moussa est un garçon. 2) her : Awa est une fille.",
+        "3) his : Ibrahima est un garçon. 4) her : Fatou est une fille.",
+        "L’adjectif possessif s’accorde avec le possesseur : his pour un garçon, her pour une fille."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Me présenter",
+      "enonce": "Sujet : écrivez un petit texte de six phrases pour vous présenter à un correspondant anglophone. Dites bonjour, donnez votre nom, épelez-le, dites votre âge et le nom de votre ville au Sénégal, et présentez un ami avec his ou her.",
+      "corrige_etapes": [
+        "Modèle : « Good morning ! I am Awa. My name is A-W-A. I am twelve. I live in Thiès. This is my friend Moussa. His school is in Thiès too. »",
+        "On vérifie : la salutation, I am, My name is, l’épellation, l’âge avec to be, his ou her bien choisi, des majuscules.",
+        "Le texte doit rester simple, avec des phrases complètes."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "« Good morning » se dit :",
+      "options": [
+        "le soir",
+        "le matin",
+        "la nuit",
+        "à midi pile"
+      ],
+      "correctIndex": 1,
+      "explanation": "Good morning : le matin."
+    },
+    {
+      "question": "Complétez : « I ... Fatou. »",
+      "options": [
+        "is",
+        "are",
+        "am",
+        "be"
+      ],
+      "correctIndex": 2,
+      "explanation": "I am."
+    },
+    {
+      "question": "Complétez : « She ... my sister. »",
+      "options": [
+        "am",
+        "is",
+        "are",
+        "be"
+      ],
+      "correctIndex": 1,
+      "explanation": "She is."
+    },
+    {
+      "question": "Complétez : « We ... friends. »",
+      "options": [
+        "is",
+        "am",
+        "are",
+        "be"
+      ],
+      "correctIndex": 2,
+      "explanation": "We are."
+    },
+    {
+      "question": "« What is your name ? » signifie :",
+      "options": [
+        "Quel âge as-tu ?",
+        "Comment t’appelles-tu ?",
+        "D’où viens-tu ?",
+        "Où habites-tu ?"
+      ],
+      "correctIndex": 1,
+      "explanation": "Name : nom."
+    },
+    {
+      "question": "Pour un garçon, « sa sœur » se dit :",
+      "options": [
+        "her sister",
+        "his sister",
+        "my sister",
+        "your sister"
+      ],
+      "correctIndex": 1,
+      "explanation": "His : possesseur masculin."
+    },
+    {
+      "question": "Pour une fille, « son frère » se dit :",
+      "options": [
+        "his brother",
+        "her brother",
+        "my brother",
+        "our brother"
+      ],
+      "correctIndex": 1,
+      "explanation": "Her : possesseur féminin."
+    },
+    {
+      "question": "Forme courte de « I am » :",
+      "options": [
+        "I’s",
+        "I’m",
+        "Im",
+        "I’re"
+      ],
+      "correctIndex": 1,
+      "explanation": "I’m."
+    },
+    {
+      "question": "« Nice to meet you » signifie :",
+      "options": [
+        "Au revoir",
+        "Enchanté",
+        "Merci",
+        "Excusez-moi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Enchanté."
+    },
+    {
+      "question": "Quelle phrase est correcte ?",
+      "options": [
+        "I is a student.",
+        "I am a student.",
+        "I are a student.",
+        "Am a student."
+      ],
+      "correctIndex": 1,
+      "explanation": "I am."
+    },
+    {
+      "question": "La lettre W se lit :",
+      "options": [
+        "« double-vé »",
+        "« dabeulyou »",
+        "« vi »",
+        "« waï »"
+      ],
+      "correctIndex": 1,
+      "explanation": "W se lit « dabeulyou »."
+    }
+  ],
+  "fiche_memo": [
+    "Good morning (matin), good afternoon (après-midi), good evening (soir).",
+    "My name is… / I am… pour se présenter.",
+    "To be : I am, you are, he / she / it is, we / you / they are.",
+    "Toujours un pronom sujet devant le verbe.",
+    "My, your, his, her devant le nom ; his pour un garçon, her pour une fille.",
+    "Écrire I, les prénoms, les jours avec une majuscule."
+  ],
+  "lexique": [
+    {
+      "terme": "Hello",
+      "definition": "Bonjour (familier)."
+    },
+    {
+      "terme": "Goodbye",
+      "definition": "Au revoir."
+    },
+    {
+      "terme": "Name",
+      "definition": "Nom."
+    },
+    {
+      "terme": "Friend",
+      "definition": "Ami(e)."
+    },
+    {
+      "terme": "Spell",
+      "definition": "Épeler."
+    },
+    {
+      "terme": "Please",
+      "definition": "S’il vous plaît."
+    },
+    {
+      "terme": "Thank you",
+      "definition": "Merci."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Mot",
+      "front": "Que dit-on le matin ?",
+      "back": "Good morning."
+    },
+    {
+      "tag": "Règle",
+      "front": "To be avec I ?",
+      "back": "I am."
+    },
+    {
+      "tag": "Règle",
+      "front": "To be avec she ?",
+      "back": "She is."
+    },
+    {
+      "tag": "Formule",
+      "front": "Comment demander le nom ?",
+      "back": "What is your name ?"
+    },
+    {
+      "tag": "Règle",
+      "front": "His ou her pour un garçon ?",
+      "back": "His."
+    },
+    {
+      "tag": "Formule",
+      "front": "Comment répondre à Nice to meet you ?",
+      "back": "Nice to meet you too."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Se présenter et vivre à l’école",
+  "resume_court": "Saluer selon le moment de la journée, se présenter et demander le nom de quelqu’un, épeler un prénom avec l’alphabet anglais, et employer le verbe to be au présent avec les adjectifs possessifs my, your, his et her.",
+  "schemas": [
+    {
+      "id": "6a-01-salutations",
+      "titre": "Schéma : les salutations et le verbe to be",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des salutations selon le moment de la journée : Good morning avant midi, Good afternoon de midi à dix-huit heures, Good evening le soir, et la conjugaison de to be : I am, you are, he is, she is\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Saluer selon l’heure, puis to be</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"90\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"127\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Good morning</text><text x=\"127\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">le matin</text><text x=\"127\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">avant 12 h</text>\n  <rect x=\"252\" y=\"40\" width=\"215\" height=\"90\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Good afternoon</text><text x=\"360\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">l’après-midi</text><text x=\"360\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">12 h à 18 h</text>\n  <rect x=\"485\" y=\"40\" width=\"215\" height=\"90\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"592\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Good evening</text><text x=\"592\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">le soir</text><text x=\"592\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">après 18 h</text>\n  <rect x=\"20\" y=\"150\" width=\"680\" height=\"132\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"174\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Le verbe to be au présent</text>\n  <text x=\"130\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">I am</text><text x=\"250\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">you are</text><text x=\"370\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">he is</text><text x=\"480\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">she is</text><text x=\"590\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">we are</text>\n  <text x=\"130\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">je suis</text><text x=\"250\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">tu es</text><text x=\"370\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">il est</text><text x=\"480\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">elle est</text><text x=\"590\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">nous sommes</text>\n  <text x=\"360\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-style=\"italic\">I am Awa. My name is Awa. Nice to meet you !</text>\n  <text x=\"360\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" fill=\"#E85D3F\" font-weight=\"700\">toujours un pronom sujet devant le verbe</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Good morning, good afternoon et good evening dépendent de l’heure."
+        },
+        {
+          "num": 2,
+          "label": "To be donne am avec I, is avec he, she, it et are avec les autres pronoms."
+        },
+        {
+          "num": 3,
+          "label": "On met toujours un pronom sujet devant le verbe."
+        }
+      ]
+    }
+  ]
+}
