@@ -4,6 +4,7 @@ import { renderIcon } from './icons.js';
 import { getCurrentUser, signOutCloud } from '../lib/cloud.js';
 import { openAuthModal } from './authModal.js';
 import { renderBrandLogo } from './brandLogo.js';
+import { hasActivePass } from '../lib/passAccess.js';
 
 const THEME_STORAGE_KEY = 'daraji:theme:v2';
 
@@ -75,7 +76,7 @@ export function renderHeader(store, currentRoute, isOnline) {
           <a href="${activeClassHref}" class="header-nav-link ${currentRoute.startsWith('/classe') ? 'is-active' : ''}">Ma classe</a>
           <a href="#/annales" class="header-nav-link ${currentRoute.startsWith('/annales') ? 'is-active' : ''}">Annales</a>
           <a href="#/recherche" class="header-nav-link ${currentRoute.startsWith('/recherche') ? 'is-active' : ''}">Ressources</a>
-          <a href="#/tarifs" class="header-nav-link ${currentRoute.startsWith('/tarifs') || currentRoute.includes('bloc-tarifs') ? 'is-active' : ''}">Tarifs</a>
+          ${hasActivePass() ? '' : `<a href="#/tarifs" class="header-nav-link ${currentRoute.startsWith('/tarifs') || currentRoute.includes('bloc-tarifs') ? 'is-active' : ''}">Tarifs</a>`}
         </nav>
 
         <form class="header-search" id="global-search-form" role="search" aria-label="Rechercher sur DaradjiSN">
