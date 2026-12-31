@@ -24,6 +24,7 @@ import {
   fetchAdminSubscriptions,
   fetchAdminPricing,
   updateAdminPricing,
+  updateAdminSeason,
   updateAdminSubscription,
   reconcileAdminSubscription,
   fetchAdminEmailQueue,
@@ -1013,7 +1014,27 @@ function renderPassesTable(items) {
     <tbody>${rows}</tbody></table></div>`;
 }
 
-const PRICING_NAMES = { MONTHLY: 'Mensuel', QUARTERLY: 'Trimestriel', ANNUAL: 'Annuel' };
+const PRICING_NAMES = { MONTHLY: 'Mensuel', QUARTERLY: 'Trimestriel', ANNUAL: 'Année scolaire' };
+
+/** Dates de l’offre « Année scolaire » : rentrée et fin d’accès (super-administrateur). */
+function renderSeasonBlock(season, canEdit) {
+  const dis = canEdit ? '' : ' disabled';
+  const state = season?.annualOpen
+    ? '<span class="badge badge-success">Offre en vente</span>'
+    : '<span class="badge badge-coral">Offre masquée</span>';
+  const missing = !season?.seasonStart || !season?.accessEnd;
+  return `<section class="card" style="margin:1rem 0;padding:1rem;" aria-labelledby="season-title">
+    <h3 id="season-title" style="margin-top:0;">Offre Année scolaire ${state}</h3>
+    <p class="muted">L’offre est visible de la date de rentrée jusqu’à fin février, puis masquée. Tous les Pass vendus s’arrêtent le soir de la fin d’accès. Le serveur vérifie les dates à chaque paiement ; les Pass déjà payés ne changent pas.${
+      missing ? ' <strong>Renseigne les deux dates pour ouvrir la vente.</strong>' : ''
+    }</p>
+    <div class="cluster" style="gap:1rem;align-items:flex-end;flex-wrap:wrap;">
+      <label>Date de rentrée<br /><input class="input" type="date" id="season-start" value="${escapeHtml(season?.seasonStart || '')}"${dis} /></label>
+      <label>Fin d’accès<br /><input class="input" type="date" id="season-end" value="${escapeHtml(season?.accessEnd || '')}"${dis} /></label>
+      ${canEdit ? '<button type="button" class="btn btn-primary btn-sm" data-season-save>Enregistrer les dates</button>' : ''}
+    </div>
+  </section>`;
+}
 
 /** Tarifs du Pass : lecture pour un admin, modification pour un super-admin. */
 function renderPricingPanel(data) {
@@ -1047,7 +1068,7 @@ function renderPricingPanel(data) {
            )
            .join('')}</tbody></table></div>`
     : '';
-  return `<p class="muted">Le prix et la durée valent pour les paiements créés après l’enregistrement. Les Pass déjà payés ne changent pas.${
+  return `${renderSeasonBlock(data?.season, canEdit)}<p class="muted">Le prix et la durée valent pour les paiements créés après l’enregistrement. Les Pass déjà payés ne changent pas.${
     canEdit ? '' : ' Seul un super-administrateur peut modifier les tarifs.'
   }</p>
     <div class="table-wrap"><table class="data-table">
@@ -1403,6 +1424,21 @@ function bindRemoteAdminPanel(container) {
       statusBtn.disabled = true;
       const res = await setAdminUserStatus(statusBtn.dataset.userId, next);
       showToast(res.ok ? (next === 'SUSPENDED' ? 'Compte suspendu.' : 'Compte réactivé.') : adminErrorMessage(res));
+      loadRemotePanel(container);
+      return;
+    }
+    const seasonBtn = target.closest('[data-season-save]');
+    if (seasonBtn) {
+      const seasonStart = container.querySelector('#season-start')?.value || '';
+      const accessEnd = container.querySelector('#season-end')?.value || '';
+      if (!seasonStart || !accessEnd) {
+        showToast('Renseigne la date de rentrée et la fin d’accès.');
+        return;
+      }
+      if (!window.confirm(`Enregistrer ces dates ?\nRentrée : ${seasonStart}\nFin d’accès : ${accessEnd}\nElles valent pour les prochains paiements ; les Pass déjà payés ne changent pas.`)) return;
+      seasonBtn.disabled = true;
+      const res = await updateAdminSeason(seasonStart, accessEnd);
+      showToast(res.ok ? 'Dates enregistrées (journalisé).' : adminErrorMessage(res));
       loadRemotePanel(container);
       return;
     }

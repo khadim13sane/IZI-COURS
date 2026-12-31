@@ -18,6 +18,7 @@ export async function GET(): Promise<NextResponse> {
         days: p.days,
         badge: p.badge,
         benefits: p.benefits,
+        ...(p.accessEndsAt ? { accessEndsAt: p.accessEndsAt.toISOString().slice(0, 10) } : {}),
       })),
     },
     { headers: { 'Cache-Control': 'no-store' } },

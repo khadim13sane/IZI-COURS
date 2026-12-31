@@ -27,7 +27,13 @@ export const PLANS: Record<PlanId, Plan> = {
     days: 90,
     periodLabel: '/3 mois',
   },
-  ANNUAL: { id: 'ANNUAL', label: 'Pass annuel', amountFcfa: 15000, days: 365, periodLabel: '/an' },
+  ANNUAL: {
+    id: 'ANNUAL',
+    label: 'Année scolaire',
+    amountFcfa: 14000,
+    days: 365,
+    periodLabel: '/an',
+  },
 };
 
 /** Ce que débloque le Pass, quelle que soit la formule. */

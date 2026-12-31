@@ -70,4 +70,49 @@ describe('activateMonerizPass', () => {
     };
     expect(data.currentPeriodEnd.getTime() - data.currentPeriodStart.getTime()).toBe(30 * DAY_MS);
   });
+
+  it('Année scolaire : la fin d’accès fixe figée au paiement l’emporte sur la durée en jours', async () => {
+    const accessEndsAt = new Date(Date.now() + 200 * DAY_MS);
+    prismaMock.subscription.findUnique.mockResolvedValue({
+      durationDays: 365,
+      accessEndsAt,
+    } as never);
+    const end = await activateMonerizPass(
+      prismaMock as never,
+      { ...SUB, plan: 'ANNUAL' },
+      'pay_1',
+      'cs_1',
+    );
+    const data = prismaMock.subscription.updateMany.mock.calls[0]![0]!.data as {
+      currentPeriodEnd: Date;
+    };
+    expect(data.currentPeriodEnd).toEqual(accessEndsAt);
+    expect(end).toEqual(accessEndsAt);
+  });
+
+  it('Année scolaire déjà dépassée à l’activation : retombe sur la durée figée', async () => {
+    prismaMock.subscription.findUnique.mockResolvedValue({
+      durationDays: 365,
+      accessEndsAt: new Date(Date.now() - DAY_MS),
+    } as never);
+    await activateMonerizPass(prismaMock as never, { ...SUB, plan: 'ANNUAL' }, 'pay_1', 'cs_1');
+    const data = prismaMock.subscription.updateMany.mock.calls[0]![0]!.data as {
+      currentPeriodStart: Date;
+      currentPeriodEnd: Date;
+    };
+    expect(data.currentPeriodEnd.getTime() - data.currentPeriodStart.getTime()).toBe(365 * DAY_MS);
+  });
+
+  it('un ancien Pass sans accessEndsAt garde son calcul (début + durée figée)', async () => {
+    prismaMock.subscription.findUnique.mockResolvedValue({
+      durationDays: 365,
+      accessEndsAt: null,
+    } as never);
+    await activateMonerizPass(prismaMock as never, { ...SUB, plan: 'ANNUAL' }, 'pay_1', 'cs_1');
+    const data = prismaMock.subscription.updateMany.mock.calls[0]![0]!.data as {
+      currentPeriodStart: Date;
+      currentPeriodEnd: Date;
+    };
+    expect(data.currentPeriodEnd.getTime() - data.currentPeriodStart.getTime()).toBe(365 * DAY_MS);
+  });
 });

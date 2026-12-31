@@ -1,5 +1,5 @@
 // GET /api/daraji/pricing — prix publics du Pass.
-import { describe, expect, it } from 'vitest';
+import { afterEach, describe, expect, it, vi } from 'vitest';
 import { prismaMock } from '@/test-utils/prisma-mock';
 import { GET } from './route';
 
@@ -44,6 +44,42 @@ describe('GET /api/daraji/pricing', () => {
           benefits: [],
         },
       ],
+    });
+  });
+
+  describe('Année scolaire', () => {
+    afterEach(() => vi.useRealTimers());
+    const annual = {
+      id: 'p3',
+      code: 'ANNUAL',
+      name: 'Année scolaire',
+      priceFcfa: 14000,
+      durationDays: 365,
+      badge: null,
+      benefits: [],
+      active: true,
+      version: 1,
+    };
+    const season = [
+      { key: 'pass.seasonStart', value: '2026-10-01' },
+      { key: 'pass.accessEnd', value: '2027-10-31' },
+    ];
+
+    it('liste l’offre avec sa date de fin pendant la vente', async () => {
+      vi.useFakeTimers({ toFake: ['Date'], now: new Date('2026-12-31T10:00:00Z') });
+      prismaMock.pricingPlan.findMany.mockResolvedValue([annual] as never);
+      prismaMock.appSetting.findMany.mockResolvedValue(season as never);
+      const body = await (await GET()).json();
+      expect(body.plans).toEqual([
+        expect.objectContaining({ id: 'ANNUAL', priceFcfa: 14000, accessEndsAt: '2027-10-31' }),
+      ]);
+    });
+
+    it('la retire de la liste après fin février', async () => {
+      vi.useFakeTimers({ toFake: ['Date'], now: new Date('2027-03-05T10:00:00Z') });
+      prismaMock.pricingPlan.findMany.mockResolvedValue([annual] as never);
+      prismaMock.appSetting.findMany.mockResolvedValue(season as never);
+      expect((await (await GET()).json()).plans).toEqual([]);
     });
   });
 });
