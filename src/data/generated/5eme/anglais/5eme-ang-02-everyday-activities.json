@@ -1,0 +1,509 @@
+{
+  "id": "5eme-ang-02-everyday-activities",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 2,
+  "titre_chapitre": "Everyday activities : présent simple ou présent continu ?",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Former le présent simple (affirmation, négation, question) avec la règle du -s.",
+    "Placer correctement les adverbes de fréquence.",
+    "Former le présent continu et son orthographe en -ing.",
+    "Choisir entre présent simple et présent continu selon le contexte."
+  ],
+  "prerequis": [
+    "Conjuguer be et have got.",
+    "Connaître les heures et les jours de la semaine."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Which sentence describes a habit?",
+      "options": [
+        "She is studying now.",
+        "She studies every day.",
+        "Look! She is reading.",
+        "Listen! She is singing."
+      ],
+      "correctIndex": 1,
+      "explanation": "Every day annonce une habitude : présent simple."
+    },
+    {
+      "question": "Choose the correct sentence.",
+      "options": [
+        "He go to school by bus.",
+        "He goes to school by bus.",
+        "He going to school by bus.",
+        "He gos to school by bus."
+      ],
+      "correctIndex": 1,
+      "explanation": "Après go, on ajoute es à la troisième personne : he goes."
+    },
+    {
+      "question": "Complete: « Look! The students ... the schoolyard. »",
+      "options": [
+        "clean",
+        "cleans",
+        "are cleaning",
+        "is clean"
+      ],
+      "correctIndex": 2,
+      "explanation": "Look! annonce une action en cours : be + -ing."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Le présent simple : habitudes et routine",
+      "introduction": [
+        "Pour parler de ce que l’on fait **régulièrement**, on emploie le **présent simple** (present simple). Il sert à décrire une routine quotidienne, des habitudes et des faits permanents : « I get up at six every morning. » « The sun rises in the east. »"
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Former le présent simple",
+          "contenu": [
+            "À l’affirmative, le verbe garde sa forme de base avec I, you, we et they : « I walk to school. » À la troisième personne du singulier (he, she, it), il prend un **-s** : « She walks to school. » Après les verbes terminés en -o, -ch, -sh, -ss ou -x, on ajoute **-es** : go → goes, teach → teaches, wash → washes, pass → passes, fix → fixes. Quand le verbe finit par une consonne suivie de y, le y devient **-ies** : study → studies, carry → carries. Après une voyelle, le y reste : play → plays.",
+            "Pour la négation et la question, on emploie l’auxiliaire **do** (does à la troisième personne). « I don’t like fish. » « She doesn’t take the bus. » « Does Awa walk to school? — No, she doesn’t. » Dès qu’on utilise does ou doesn’t, le verbe principal revient à la forme de base : on ne met plus de -s. Avec le verbe be, on n’emploie pas do : « He isn’t late. » « Is he late? »"
+          ],
+          "tableau": {
+            "titre": "Le présent simple : affirmation, négation, question",
+            "headers": [
+              "Forme",
+              "Avec I / you / we / they",
+              "Avec he / she / it"
+            ],
+            "rows": [
+              [
+                "Affirmative",
+                "I play football.",
+                "He plays football."
+              ],
+              [
+                "Négative",
+                "I don’t play football.",
+                "He doesn’t play football."
+              ],
+              [
+                "Question",
+                "Do you play football?",
+                "Does he play football?"
+              ],
+              [
+                "Réponse courte",
+                "Yes, I do. / No, I don’t.",
+                "Yes, he does. / No, he doesn’t."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les adverbes de fréquence",
+          "contenu": [
+            "Les adverbes de fréquence disent **combien de fois** on fait une action : **always** (toujours), **usually** (d’habitude), **often** (souvent), **sometimes** (parfois), **rarely** (rarement), **never** (jamais). Ils se placent **avant le verbe ordinaire** : « I always brush my teeth. » « She often takes a car rapide. » Mais ils se placent **après le verbe be** : « He is never late. » « We are usually tired on Fridays. »",
+            "Never est déjà négatif : on ne dit pas « I don’t never eat fish » mais « I never eat fish ». Des expressions comme **every day**, **twice a week** ou **on Mondays** se placent plutôt à la fin de la phrase : « We have English on Mondays and Thursdays. »"
+          ]
+        },
+        {
+          "numero": "1.3",
+          "titre": "Décrire une journée à Dakar",
+          "contenu": [
+            "Voici une routine type : « Moussa lives in Pikine. He gets up at six o’clock and he has breakfast with his family. He usually takes a car rapide to CEM Médina. Lessons start at eight and finish at four. After school, he often plays football with his friends and he does his homework at seven. He never goes to bed after ten. » On y trouve le -s (lives, gets, takes), le -es (goes, does) et trois adverbes de fréquence bien placés."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Mettre une phrase à la troisième personne",
+              "enonce": "Transformez avec « she » : « I study English and I watch TV on Sundays. »",
+              "etapes": [
+                "On change le sujet : I → she. Les deux verbes passent à la troisième personne.",
+                "Study finit par consonne + y : studies. Watch finit par -ch : watches."
+              ],
+              "conclusion": "She studies English and she watches TV on Sundays."
+            }
+          ]
+        }
+      ],
+      "schema_ids": [
+        "5a-02-simple-continu"
+      ]
+    },
+    {
+      "titre": "Le présent continu : l’action en cours",
+      "introduction": [
+        "Pour parler de ce qui se passe **au moment où l’on parle**, on emploie le **présent continu** (present continuous) : « Look! The students are cleaning the schoolyard right now. »"
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Former le présent continu",
+          "contenu": [
+            "Le présent continu se forme avec le verbe **be** au présent (am, is, are) suivi du verbe en **-ing** : « I am reading. » « She is studying. » « They are playing. » La négation place not après be : « He isn’t sleeping. » La question inverse be et le sujet : « Are you listening? — Yes, I am. »",
+            "L’orthographe du -ing demande trois règles. Le **e** final disparaît : make → making, write → writing. Une voyelle courte entre deux consonnes double la consonne : run → running, sit → sitting, swim → swimming. Pour le reste, on ajoute simplement -ing : play → playing, eat → eating. Les verbes en -ie font -ying : lie → lying."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Les marqueurs de temps et les verbes d’état",
+          "contenu": [
+            "Le présent continu s’accompagne de mots comme **now**, **right now**, **at the moment**, **today**, **this week**, ainsi que d’interjections comme **Look!** et **Listen!** : « Listen! Our teacher is singing. » On l’emploie aussi pour une situation temporaire : « This week, my cousin is staying with us in Thiès. »",
+            "Certains verbes décrivent un état, un sentiment ou une opinion et ne s’emploient **presque jamais** au présent continu : **like, love, hate, want, know, understand, need, have** (au sens de posséder). On dit « I know the answer » et non « I am knowing the answer », « She wants some water » et non « She is wanting some water »."
+          ],
+          "attention": "Méthode et pièges fréquents : pour choisir le temps, cherchez d’abord le marqueur. Every day, always, usually, on Mondays annoncent le présent simple ; now, right now, at the moment, Look! et Listen! annoncent le présent continu. Après does, le verbe ne prend jamais de -s. Never ne s’emploie pas avec une négation. Et les verbes comme know, like ou want restent au présent simple, même quand l’action a lieu maintenant."
+        }
+      ]
+    },
+    {
+      "titre": "Comparer les deux temps",
+      "introduction": [
+        "La difficulté vient du fait que le français emploie le même temps, le présent, pour les deux situations. En anglais, il faut choisir."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Habitude ou action en cours ?",
+          "contenu": [
+            "Comparez : « Awa **studies** English every day » (c’est son habitude) et « Awa **is studying** English now » (elle est en train d’étudier). La première phrase est vraie même si Awa dort en ce moment ; la seconde n’est vraie qu’à cet instant précis. C’est cette différence de sens qui commande le choix du temps.",
+            "Pour traduire « Que fait ton père ? », on se demande si l’on parle du métier (« What does your father do? — He is a teacher. ») ou de l’action du moment (« What is your father doing? — He is reading the newspaper. »). La première question s’emploie au présent simple, la seconde au présent continu, et les deux réponses sont différentes."
+          ],
+          "tableau": {
+            "titre": "Présent simple et présent continu",
+            "headers": [
+              "Critère",
+              "Present simple",
+              "Present continuous"
+            ],
+            "rows": [
+              [
+                "Emploi",
+                "Routine, habitude, vérité générale",
+                "Action en cours maintenant"
+              ],
+              [
+                "Forme",
+                "verbe (+ s à la 3e personne)",
+                "be + verbe en -ing"
+              ],
+              [
+                "Mots-clés",
+                "every day, always, usually, on Mondays",
+                "now, at the moment, today, Look!"
+              ],
+              [
+                "Exemple",
+                "She studies English every day.",
+                "She is studying English now."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "3.2",
+          "titre": "Un dialogue au téléphone",
+          "contenu": [
+            "Au téléphone, on mélange naturellement les deux temps : « Hello Awa! What are you doing? — I’m helping my mother in the kitchen. We are cooking thieboudienne for lunch. — Oh nice! Do you often cook on Saturdays? — Yes, I usually cook with her, but today my sister is helping too. » On y voit le présent continu pour l’action du moment (are you doing, are cooking) et le présent simple pour la habitude (do you cook, I usually cook)."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Conjuguer au présent simple",
+      "enonce": "Mettez les verbes au présent simple : 1) Awa (go) to school by bus. 2) My brother (study) every evening. 3) They (not play) football on Sundays. 4) (she / like) mangoes ?",
+      "corrige_etapes": [
+        "1) Awa goes to school by bus : go prend -es à la troisième personne.",
+        "2) My brother studies every evening : consonne + y devient -ies. 3) They don’t play football on Sundays.",
+        "4) Does she like mangoes ? Après does, le verbe reste à la forme de base."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Placer l’adverbe",
+      "enonce": "Réécrivez en plaçant l’adverbe entre parenthèses : 1) I eat breakfast at seven (always). 2) He is late (never). 3) We play basketball after school (sometimes). 4) She takes the bus (usually).",
+      "corrige_etapes": [
+        "1) I always eat breakfast at seven : l’adverbe se place avant le verbe ordinaire.",
+        "2) He is never late : après le verbe be.",
+        "3) We sometimes play basketball after school. 4) She usually takes the bus."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Écrire le verbe en -ing",
+      "enonce": "Écrivez la forme en -ing : make, run, play, write, sit, swim.",
+      "corrige_etapes": [
+        "make → making et write → writing : le e final disparaît.",
+        "run → running, sit → sitting, swim → swimming : on double la consonne après une voyelle courte.",
+        "play → playing : après une voyelle, on ajoute simplement -ing."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Choisir le bon temps",
+      "enonce": "Choisissez le temps : 1) Look! The students (clean) the yard. 2) My father (work) in Dakar every day. 3) Listen! Mariama (sing). 4) I (know) the answer.",
+      "corrige_etapes": [
+        "1) are cleaning : Look! annonce une action en cours. 2) works : every day annonce une habitude.",
+        "3) is singing : Listen! annonce une action en cours.",
+        "4) know : verbe d’état, qui reste au présent simple même si l’on parle maintenant."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Poser les questions",
+      "enonce": "Écrivez la question : a) pour savoir le métier de votre oncle ; b) pour savoir ce que fait votre oncle en ce moment ; c) pour savoir si votre sœur marche à l’école.",
+      "corrige_etapes": [
+        "a) What does your uncle do? Présent simple pour le métier.",
+        "b) What is your uncle doing? Présent continu pour l’action du moment.",
+        "c) Does your sister walk to school? Avec does, walk reste à la forme de base."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Décrire sa journée et la photo du moment",
+      "enonce": "Sujet : écrivez à un correspondant. Décrivez en quatre phrases votre routine du matin avec deux adverbes de fréquence, puis en deux phrases ce que vous et votre famille faites en ce moment.",
+      "corrige_etapes": [
+        "Modèle : « I always get up at six and I usually walk to school with my friends. Lessons start at eight. I never eat in class. »",
+        "Puis : « Right now, I am writing to you. My mother is cooking and my little brother is watching TV. »",
+        "On vérifie : -s à la troisième personne, adverbes avant le verbe, présent continu avec now et be + -ing, orthographe de writing, cooking, watching."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle phrase exprime une habitude ?",
+      "options": [
+        "She is reading now.",
+        "She reads every evening.",
+        "Look! She is reading.",
+        "She was reading."
+      ],
+      "correctIndex": 1,
+      "explanation": "Every evening : présent simple."
+    },
+    {
+      "question": "Quelle est la forme correcte ?",
+      "options": [
+        "He teachs English.",
+        "He teaches English.",
+        "He teach English.",
+        "He teaching English."
+      ],
+      "correctIndex": 1,
+      "explanation": "Teach finit par -ch : teaches."
+    },
+    {
+      "question": "Complétez : « Listen! The birds ... . »",
+      "options": [
+        "sing",
+        "sings",
+        "are singing",
+        "singing"
+      ],
+      "correctIndex": 2,
+      "explanation": "Listen! : présent continu."
+    },
+    {
+      "question": "Où place-t-on « usually » dans « She takes the bus » ?",
+      "options": [
+        "She takes usually the bus.",
+        "She usually takes the bus.",
+        "Usually she the bus takes.",
+        "She takes the usually bus."
+      ],
+      "correctIndex": 1,
+      "explanation": "Avant le verbe ordinaire."
+    },
+    {
+      "question": "Quelle phrase est correcte ?",
+      "options": [
+        "He is never late.",
+        "He never is late.",
+        "He is late never.",
+        "He don’t never late."
+      ],
+      "correctIndex": 0,
+      "explanation": "Après be."
+    },
+    {
+      "question": "Quelle est la forme en -ing de « run » ?",
+      "options": [
+        "runing",
+        "running",
+        "runeing",
+        "runming"
+      ],
+      "correctIndex": 1,
+      "explanation": "On double le n."
+    },
+    {
+      "question": "Quelle phrase est correcte ?",
+      "options": [
+        "Does she likes tea?",
+        "Does she like tea?",
+        "Do she like tea?",
+        "Is she like tea?"
+      ],
+      "correctIndex": 1,
+      "explanation": "Après does, verbe de base."
+    },
+    {
+      "question": "Quelle phrase est incorrecte ?",
+      "options": [
+        "I know the answer.",
+        "I am knowing the answer.",
+        "She wants water.",
+        "We like music."
+      ],
+      "correctIndex": 1,
+      "explanation": "Know ne s’emploie pas au présent continu."
+    },
+    {
+      "question": "« What does your father do? » demande :",
+      "options": [
+        "son action du moment",
+        "son métier",
+        "son âge",
+        "son nom"
+      ],
+      "correctIndex": 1,
+      "explanation": "Présent simple : le métier."
+    },
+    {
+      "question": "Quel marqueur annonce le présent continu ?",
+      "options": [
+        "every day",
+        "always",
+        "at the moment",
+        "on Mondays"
+      ],
+      "correctIndex": 2,
+      "explanation": "At the moment = en ce moment."
+    },
+    {
+      "question": "Comment écrit-on « study » à la troisième personne ?",
+      "options": [
+        "studys",
+        "studies",
+        "studyes",
+        "studdies"
+      ],
+      "correctIndex": 1,
+      "explanation": "Consonne + y devient -ies."
+    }
+  ],
+  "fiche_memo": [
+    "Présent simple : habitudes ; -s à he / she / it ; -es après -o, -ch, -sh, -ss, -x ; -ies après consonne + y.",
+    "Négation et question au présent simple : do / does + verbe de base.",
+    "Adverbes de fréquence : avant le verbe, après be (always, usually, often, sometimes, never).",
+    "Présent continu : be + verbe en -ing ; now, at the moment, Look!, Listen!",
+    "Orthographe du -ing : make → making ; run → running ; play → playing.",
+    "Verbes d’état (like, know, want, need) : jamais au présent continu."
+  ],
+  "lexique": [
+    {
+      "terme": "Routine",
+      "definition": "Habitudes de tous les jours."
+    },
+    {
+      "terme": "Always",
+      "definition": "Toujours."
+    },
+    {
+      "terme": "Usually",
+      "definition": "D’habitude."
+    },
+    {
+      "terme": "Sometimes",
+      "definition": "Parfois."
+    },
+    {
+      "terme": "Never",
+      "definition": "Jamais."
+    },
+    {
+      "terme": "Right now",
+      "definition": "En ce moment même."
+    },
+    {
+      "terme": "Schoolyard",
+      "definition": "Cour de l’école."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Règle",
+      "front": "Quand emploie-t-on le présent simple ?",
+      "back": "Pour une habitude, une routine ou un fait permanent."
+    },
+    {
+      "tag": "Règle",
+      "front": "Quand emploie-t-on le présent continu ?",
+      "back": "Pour une action en cours au moment où l’on parle."
+    },
+    {
+      "tag": "Forme",
+      "front": "Comment forme-t-on le présent continu ?",
+      "back": "be (am, is, are) + verbe en -ing."
+    },
+    {
+      "tag": "Place",
+      "front": "Où place-t-on always ?",
+      "back": "Avant le verbe, mais après be."
+    },
+    {
+      "tag": "Forme",
+      "front": "Que devient « go » avec she ?",
+      "back": "Goes."
+    },
+    {
+      "tag": "Piège",
+      "front": "Peut-on dire « I am knowing » ?",
+      "back": "Non : know reste au présent simple."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Se présenter et parler du quotidien",
+  "resume_court": "Décrire sa routine avec le présent simple et les adverbes de fréquence (always, usually, sometimes, never), décrire une action en cours avec le présent continu be + V-ing, puis choisir entre les deux temps grâce aux marqueurs de temps.",
+  "schemas": [
+    {
+      "id": "5a-02-simple-continu",
+      "titre": "Schéma : présent simple ou présent continu",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma comparant le présent simple, qui exprime une habitude répétée avec des marqueurs comme every day, always, usually, et le présent continu be + verbe en -ing, qui exprime une action en cours avec now, right now, at the moment\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Present simple ou present continuous ?</text>\n  <rect x=\"20\" y=\"40\" width=\"325\" height=\"200\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"182\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Present simple</text><text x=\"182\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">habitude, routine, vérité</text>\n  <text x=\"182\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-style=\"italic\">She studies English every day.</text>\n  <text x=\"182\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Marqueurs :</text><text x=\"182\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">every day, always, usually,</text><text x=\"182\" y=\"174\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">often, sometimes, never,</text><text x=\"182\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">on Mondays</text>\n  <text x=\"182\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">sujet + verbe (+ s à he / she / it)</text>\n  <rect x=\"375\" y=\"40\" width=\"325\" height=\"200\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"537\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Present continuous</text><text x=\"537\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">action en cours maintenant</text>\n  <text x=\"537\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-style=\"italic\">She is studying English now.</text>\n  <text x=\"537\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Marqueurs :</text><text x=\"537\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">now, right now,</text><text x=\"537\" y=\"174\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">at the moment, today,</text><text x=\"537\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Look! Listen!</text>\n  <text x=\"537\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">be (am / is / are) + verbe en -ing</text>\n  <rect x=\"110\" y=\"262\" width=\"500\" height=\"50\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"284\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Adverbes de fréquence : avant le verbe, mais après be</text><text x=\"360\" y=\"302\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">I always walk to school.  /  He is never late.</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Le présent simple exprime les habitudes, avec every day, always, usually."
+        },
+        {
+          "num": 2,
+          "label": "Le présent continu exprime l’action en cours, avec now, at the moment, Look!"
+        },
+        {
+          "num": 3,
+          "label": "Les adverbes de fréquence se placent avant le verbe, mais après be."
+        }
+      ]
+    }
+  ]
+}

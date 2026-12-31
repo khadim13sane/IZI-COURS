@@ -1,0 +1,498 @@
+{
+  "id": "5eme-ang-01-back-to-school",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 1,
+  "titre_chapitre": "Back to school : se présenter et poser des questions",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Se présenter et présenter un camarade : nom, âge, classe, ville, goûts.",
+    "Conjuguer be et have got aux formes affirmative, négative et interrogative.",
+    "Poser des questions avec Who, What, Where, When, Why et How old en respectant l’ordre des mots.",
+    "Répondre par une réponse courte (Yes, I am. No, he hasn’t.)."
+  ],
+  "prerequis": [
+    "Connaître les pronoms personnels sujets (I, you, he, she, we, they).",
+    "Savoir saluer et compter en anglais (sixième)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Which sentence is correct?",
+      "options": [
+        "I have twelve years.",
+        "I am twelve years old.",
+        "I has twelve.",
+        "I do twelve years."
+      ],
+      "correctIndex": 1,
+      "explanation": "L’âge se dit avec be : I am twelve (years old)."
+    },
+    {
+      "question": "Complete: « ... does she live? — In Thiès. »",
+      "options": [
+        "Who",
+        "When",
+        "Where",
+        "Why"
+      ],
+      "correctIndex": 2,
+      "explanation": "La réponse donne un lieu, donc on demande Where."
+    },
+    {
+      "question": "Complete: « Moussa ... two sisters. »",
+      "options": [
+        "have got",
+        "has got",
+        "is got",
+        "are got"
+      ],
+      "correctIndex": 1,
+      "explanation": "Moussa = he, donc has got."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Se présenter et présenter un camarade",
+      "introduction": [
+        "À la rentrée (**back to school**), tout le monde fait connaissance : on retrouve des amis, on découvre un nouveau professeur et de nouveaux camarades. En anglais, on se présente avec quelques phrases simples construites autour de deux verbes très fréquents : **be** (être) et **have got** (avoir)."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Se présenter en quelques phrases",
+          "contenu": [
+            "Pour dire son nom, on emploie « My name is… » ou « I am… » : « Hello! My name is Astou. » Pour dire sa classe et son école : « I am in 5ème B at CEM Pikine. » En Grande-Bretagne, un élève de cet âge est en « Year 8 », mais en Afrique francophone on garde souvent le nom français de la classe. Pour la ville : « I live in Thiès » ou « I come from Kaolack » (je viens de Kaolack).",
+            "Pour parler de sa famille et de ses affaires, on emploie **have got** : « I have got two brothers and a new English textbook. » Pour donner ses goûts, on ajoute « I like… » : « I like football and I love music. » Une bonne présentation enchaîne l’identité, la classe, la ville, la famille et un goût, avec « and » pour relier les informations."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Présenter un camarade",
+          "contenu": [
+            "Pour présenter un ami, on dit « This is my friend Moussa. » puis on passe à la troisième personne : « He is thirteen. He comes from Kaolack and he likes football. » À la troisième personne du singulier (he, she, it), les verbes ordinaires prennent un **-s** : he likes, she lives, it comes. Le verbe **be** devient **is** et **have got** devient **has got** : « She has got a younger sister. »",
+            "Pour présenter deux personnes ou plus, on emploie « These are my classmates » puis « They are in 5ème B. » Le verbe be s’accorde avec le sujet : I **am**, he / she / it **is**, you / we / they **are**. Un nom propre comme « Astou » remplace « she » : « Astou is my neighbour » mais on dira « She is my neighbour » ensuite pour éviter les répétitions."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Présenter une camarade",
+              "enonce": "Écrivez trois phrases pour présenter Fatou : 12 ans, habite à Ziguinchor, a une sœur, aime le basket.",
+              "etapes": [
+                "On passe à la troisième personne : « Fatou is twelve. She lives in Ziguinchor. »",
+                "On ajoute la famille avec has got : « She has got one sister. » Puis le goût : « She likes basketball. »"
+              ],
+              "conclusion": "Fatou is twelve. She lives in Ziguinchor. She has got one sister and she likes basketball."
+            }
+          ]
+        },
+        {
+          "numero": "1.3",
+          "titre": "Be et have got : toutes les formes",
+          "contenu": [
+            "Les deux verbes se conjuguent au présent avec des formes contractées très utilisées à l’oral : I’m, you’re, he’s, she’s, we’re, they’re pour be ; I’ve got, he’s got, they’ve got pour have got. La négation se fait avec **not** : I am not (I’m not), he is not (isn’t), they are not (aren’t) ; I have not got (haven’t got), she has not got (hasn’t got).",
+            "Pour la question, on **inverse** le sujet et le verbe : « Are you ready? » « Is she in 5ème A? » « Have you got a pen? » « Has he got a bicycle? » La réponse courte reprend le même verbe, sans répéter tout le reste : « Yes, I am. » « No, she isn’t. » « Yes, I have. » « No, he hasn’t. »"
+          ],
+          "tableau": {
+            "titre": "Be et have got au présent",
+            "headers": [
+              "Sujet",
+              "Be (être)",
+              "Have got (avoir)"
+            ],
+            "rows": [
+              [
+                "I",
+                "am / I’m not",
+                "have got / haven’t got"
+              ],
+              [
+                "You",
+                "are / aren’t",
+                "have got / haven’t got"
+              ],
+              [
+                "He / She / It",
+                "is / isn’t",
+                "has got / hasn’t got"
+              ],
+              [
+                "We / You / They",
+                "are / aren’t",
+                "have got / haven’t got"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "5a-01-wh-questions"
+      ]
+    },
+    {
+      "titre": "Poser des questions : Yes/No et mots interrogatifs",
+      "introduction": [
+        "Poser des questions est la clé pour faire connaissance. L’anglais distingue les **questions fermées**, qui appellent la réponse Yes ou No, et les **questions ouvertes**, qui commencent par un mot interrogatif et demandent une information précise."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Les questions fermées (Yes/No)",
+          "contenu": [
+            "Avec be et have got, on inverse le sujet et le verbe : « Are you in 5ème B? — Yes, I am. » Avec les autres verbes, on utilise l’auxiliaire **do** ou **does** au début de la phrase : « Do you like football? — Yes, I do. » « Does Awa walk to school? — No, she doesn’t. » Après do / does, le verbe principal reste à la forme de base, sans -s : on dit « Does she live in Dakar? » et jamais « Does she lives in Dakar? ».",
+            "La réponse courte répète l’auxiliaire de la question : à « Are you ready? » on répond « Yes, I am » (et non « Yes, I do »), à « Do you speak Wolof? » on répond « Yes, I do ». C’est une règle simple mais qui fait gagner des points : on choisit toujours le même auxiliaire que dans la question."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Les mots interrogatifs (Wh- words)",
+          "contenu": [
+            "Les questions ouvertes se construisent avec un mot interrogatif placé tout au début : **Who** (qui), **What** (que, quel), **Where** (où), **When** (quand), **Why** (pourquoi), **How** (comment), **How old** (quel âge), **How many** (combien, pour ce qu’on peut compter). L’ordre est toujours le même : mot interrogatif + auxiliaire + sujet + verbe : « Where do you live? » « When does school start? » « Why are you late? »",
+            "Avec le verbe be, il n’y a pas de do / does : « Where is your classroom? » « Who is your English teacher? » Pour répondre à une question avec Because, on donne la raison : « Why are you happy? — Because it is the first day of school! » Le mot « because » répond à « why » et il ne se confond pas avec « by »."
+          ],
+          "methode": {
+            "titre": "Construire une question ouverte",
+            "etapes": [
+              "Repérer l’information cherchée (personne, lieu, moment, raison, âge) et choisir le mot interrogatif correspondant.",
+              "Placer ce mot interrogatif en premier dans la phrase.",
+              "Ajouter l’auxiliaire : am / is / are avec be, do / does avec les autres verbes au présent.",
+              "Écrire le sujet, puis le verbe à la forme de base, et terminer par un point d’interrogation."
+            ]
+          }
+        },
+        {
+          "numero": "2.3",
+          "titre": "Demander l’âge et la quantité",
+          "contenu": [
+            "Pour demander l’âge, on dit « How old are you? » et on répond « I am twelve » ou « I am twelve years old ». L’âge s’exprime **toujours avec be**, jamais avec have, qui est la tournure du français : on n’écrit pas « I have twelve years ». Pour demander une quantité, « How many brothers have you got? » s’emploie avec un nom pluriel que l’on peut compter, et la réponse est « I have got two brothers ».",
+            "Pour s’informer sur la santé ou le moral, on dit « How are you? — I’m fine, thank you. And you? » C’est une formule de politesse, qu’il ne faut pas confondre avec « How old are you? ». Les deux commencent par « How » mais ne demandent pas la même chose, et la réponse change complètement."
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Dialogues de rentrée et pièges à éviter",
+      "introduction": [
+        "Pour bien retenir ces structures, il faut les entendre dans un dialogue et connaître les erreurs les plus fréquentes."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Un dialogue pour la rentrée",
+          "contenu": [
+            "Lamine : « Hi! Where do you live? » Mariama : « I live in Thiès, near the train station. Who is our English teacher this year? » Lamine : « It’s Mr Diallo. He is very kind and he has got a lot of funny stories. How old is he? » Mariama : « I don’t know, but I think he is about forty. »",
+            "Dans ce dialogue, on repère deux questions ouvertes avec do (Where do you live?), deux questions avec be (Who is…? How old is…?), des phrases affirmatives avec be (He is very kind) et have got (He has got…), et une négation avec do (I don’t know). Chaque structure de la leçon apparaît une fois."
+          ],
+          "attention": "Méthode et pièges fréquents : l’âge se dit avec be (I am twelve), jamais avec have. À la troisième personne, n’oubliez pas le -s au présent (he likes, she lives) et dites has got (et non have got) après he, she, it. Après do ou does, le verbe reste à la forme de base : Does she live? et non Does she lives? Enfin, la réponse courte reprend l’auxiliaire de la question : Are you ready? — Yes, I am."
+        },
+        {
+          "numero": "3.2",
+          "titre": "Écrire une courte présentation",
+          "contenu": [
+            "Une présentation écrite suit un plan simple : le nom, l’âge, la classe et la ville, puis la famille, enfin un goût ou un projet. Chaque idée tient en une ou deux phrases. Les noms propres (Astou, Dakar, Senegal) et les nationalités (Senegalese) prennent une majuscule, ainsi que le pronom « I » où qu’il se trouve dans la phrase.",
+            "Modèle : « Hello! My name is Ibrahima. I am twelve years old and I am in 5ème A at CEM Médina. I live in Ziguinchor with my parents. I have got one brother and two sisters. I like playing football with my friends. » Pour relire son texte, on vérifie quatre points : be pour l’âge, le -s de la troisième personne, la majuscule des noms propres et la ponctuation."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Choisir le mot interrogatif",
+      "enonce": "Complétez avec Who, What, Where, When ou Why : 1) ... is your name? 2) ... do you come from? 3) ... does school start? — At eight o’clock. 4) ... is that girl? — She is my cousin.",
+      "corrige_etapes": [
+        "1) What is your name? On demande une chose (le nom).",
+        "2) Where do you come from? La question porte sur le lieu. 3) When does school start? La réponse est une heure.",
+        "4) Who is that girl? La réponse donne une personne (my cousin)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Be ou have got ?",
+      "enonce": "Complétez avec la bonne forme : 1) Astou ... twelve. 2) Moussa ... two sisters. 3) We ... in 5ème B. 4) They ... a new textbook.",
+      "corrige_etapes": [
+        "1) Astou is twelve : l’âge se dit avec be, et Astou = she donc is.",
+        "2) Moussa has got two sisters : have got pour la famille, has got avec he.",
+        "3) We are in 5ème B (be pour la classe). 4) They have got a new textbook (have got pour un objet)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Mettre à la forme négative",
+      "enonce": "Mettez à la forme négative : 1) I am in 6ème A. 2) Fatou has got a bicycle. 3) They are late. 4) He likes maths.",
+      "corrige_etapes": [
+        "1) I am not (I’m not) in 6ème A. 2) Fatou has not got (hasn’t got) a bicycle.",
+        "3) They are not (aren’t) late : on place not après be.",
+        "4) He doesn’t like maths : avec un verbe ordinaire, on emploie doesn’t et le verbe revient à la forme de base (like, sans -s)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Poser les bonnes questions",
+      "enonce": "Écrivez la question qui correspond à chaque réponse : a) « I am thirteen. » b) « She lives in Louga. » c) « Because I am happy. » d) « Yes, I have. »",
+      "corrige_etapes": [
+        "a) How old are you? L’âge est demandé avec how old et be.",
+        "b) Where does she live? Présent simple, troisième personne : does + verbe de base. c) Why are you happy? Because répond à Why.",
+        "d) Have you got a pen? (ou Have you got a brother?) : la réponse courte reprend have."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Corriger les erreurs",
+      "enonce": "Corrigez les erreurs : a) « I have twelve years. » b) « Does she lives in Dakar? » c) « He have got a bike. » d) « Are you ready? — Yes, I do. »",
+      "corrige_etapes": [
+        "a) I am twelve (years old). L’âge se dit avec be, jamais have.",
+        "b) Does she live in Dakar? Après does, le verbe reste à la forme de base, sans -s.",
+        "c) He has got a bike : has got avec he. d) Yes, I am : la réponse courte reprend l’auxiliaire be de la question."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Écrire à un correspondant",
+      "enonce": "Sujet : vous écrivez à un correspondant anglais. Rédigez une présentation de cinq à six phrases : votre nom, votre âge, votre classe, votre ville, votre famille (have got) et un goût. Posez-lui ensuite deux questions avec un mot interrogatif.",
+      "corrige_etapes": [
+        "Modèle : « Hello Tom! My name is Awa. I am twelve and I am in 5ème C at CEM Pikine. I live in Dakar with my parents. I have got two brothers and one sister. I love reading and I like playing basketball. »",
+        "Questions : « Where do you live? » « How old are you? » On vérifie : be pour l’âge, have got pour la famille, majuscules (Awa, Dakar), do dans la question.",
+        "Tout texte cohérent qui respecte ces points est accepté ; on contrôle l’orthographe, le -s de la troisième personne et la ponctuation."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Comment demande-t-on « Quel âge as-tu ? » ?",
+      "options": [
+        "How many years have you?",
+        "How old are you?",
+        "What age have you got?",
+        "Who old are you?"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’âge s’exprime avec be : How old are you?"
+    },
+    {
+      "question": "Complétez : « ... does your friend live? — In Saint-Louis. »",
+      "options": [
+        "When",
+        "Who",
+        "Where",
+        "Why"
+      ],
+      "correctIndex": 2,
+      "explanation": "La réponse est un lieu : Where."
+    },
+    {
+      "question": "Choisissez la bonne forme : « Fatou ... two sisters. »",
+      "options": [
+        "have got",
+        "has got",
+        "is got",
+        "are got"
+      ],
+      "correctIndex": 1,
+      "explanation": "Fatou = she : has got."
+    },
+    {
+      "question": "Quelle réponse courte convient à « Are you ready? » ?",
+      "options": [
+        "Yes, I have.",
+        "Yes, I do.",
+        "Yes, I am.",
+        "Yes, I is."
+      ],
+      "correctIndex": 2,
+      "explanation": "On reprend l’auxiliaire be."
+    },
+    {
+      "question": "Quelle phrase est correcte ?",
+      "options": [
+        "Does she lives here?",
+        "Does she live here?",
+        "Do she live here?",
+        "Is she live here?"
+      ],
+      "correctIndex": 1,
+      "explanation": "Après does, verbe à la forme de base."
+    },
+    {
+      "question": "Que signifie « Why » ?",
+      "options": [
+        "Où",
+        "Quand",
+        "Pourquoi",
+        "Comment"
+      ],
+      "correctIndex": 2,
+      "explanation": "Why = pourquoi ; on répond avec Because."
+    },
+    {
+      "question": "Quelle est la forme négative de « He has got a bike » ?",
+      "options": [
+        "He hasn’t got a bike.",
+        "He haven’t got a bike.",
+        "He doesn’t got a bike.",
+        "He not has a bike."
+      ],
+      "correctIndex": 0,
+      "explanation": "Has got devient hasn’t got."
+    },
+    {
+      "question": "Complétez : « We ... in 5ème B. »",
+      "options": [
+        "is",
+        "am",
+        "are",
+        "has"
+      ],
+      "correctIndex": 2,
+      "explanation": "We = are."
+    },
+    {
+      "question": "Quel mot interrogatif demande une personne ?",
+      "options": [
+        "Who",
+        "When",
+        "Where",
+        "What"
+      ],
+      "correctIndex": 0,
+      "explanation": "Who = qui."
+    },
+    {
+      "question": "Comment s’écrit la contraction de « she is not » ?",
+      "options": [
+        "she isn’t",
+        "she aren’t",
+        "she don’t",
+        "she amn’t"
+      ],
+      "correctIndex": 0,
+      "explanation": "is + not = isn’t."
+    },
+    {
+      "question": "Dans « Where do you live? », que suit do ?",
+      "options": [
+        "Le verbe seul",
+        "Le sujet puis le verbe de base",
+        "Le verbe avec -s",
+        "Un adjectif"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mot interrogatif + do + sujet + verbe de base."
+    }
+  ],
+  "fiche_memo": [
+    "Be : I am, you are, he / she / it is, we / you / they are ; l’âge se dit avec be.",
+    "Have got : have got avec I, you, we, they ; has got avec he, she, it.",
+    "Question fermée avec be et have got : inversion (Are you…? Have you got…?).",
+    "Question avec les autres verbes : do / does + sujet + verbe de base.",
+    "Mots interrogatifs : Who, What, Where, When, Why, How, How old, How many.",
+    "Réponse courte : on reprend l’auxiliaire (Yes, I am. No, she doesn’t.)."
+  ],
+  "lexique": [
+    {
+      "terme": "Back to school",
+      "definition": "La rentrée des classes."
+    },
+    {
+      "terme": "Classmate",
+      "definition": "Camarade de classe."
+    },
+    {
+      "terme": "Textbook",
+      "definition": "Manuel scolaire."
+    },
+    {
+      "terme": "Neighbour",
+      "definition": "Voisin, voisine."
+    },
+    {
+      "terme": "Because",
+      "definition": "Parce que : répond à Why."
+    },
+    {
+      "terme": "Short answer",
+      "definition": "Réponse courte (Yes, I am.)."
+    },
+    {
+      "terme": "Wh- word",
+      "definition": "Mot interrogatif (Who, What, Where…)."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Règle",
+      "front": "Comment dit-on son âge en anglais ?",
+      "back": "Avec be : I am twelve (years old)."
+    },
+    {
+      "tag": "Forme",
+      "front": "Quel est le verbe have got avec she ?",
+      "back": "She has got."
+    },
+    {
+      "tag": "Ordre",
+      "front": "Quel est l’ordre d’une question ouverte ?",
+      "back": "Mot interrogatif + auxiliaire + sujet + verbe."
+    },
+    {
+      "tag": "Mot",
+      "front": "Que signifie When ?",
+      "back": "Quand (un moment)."
+    },
+    {
+      "tag": "Réponse",
+      "front": "Que répond-on à « Do you like football? » ?",
+      "back": "Yes, I do. / No, I don’t."
+    },
+    {
+      "tag": "Piège",
+      "front": "Quelle faute évite-t-on après does ?",
+      "back": "Ajouter -s au verbe : Does she live (et non lives)."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Se présenter et parler du quotidien",
+  "resume_court": "Se présenter et présenter un camarade à la rentrée, réviser les verbes be et have got (formes affirmative, négative, interrogative et réponses courtes), puis poser des questions ouvertes avec les mots interrogatifs Who, What, Where, When, Why, How old et How many.",
+  "schemas": [
+    {
+      "id": "5a-01-wh-questions",
+      "titre": "Schéma : les mots interrogatifs",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des mots interrogatifs anglais et de ce qu’ils demandent : Who pour une personne, What pour une chose, Where pour un lieu, When pour un moment, Why pour une raison, How old pour l’âge, avec une phrase exemple pour chacun\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Wh- questions : le mot interrogatif au début</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"72\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"127\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Who ...?</text><text x=\"127\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">une personne</text><text x=\"127\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Who is your teacher?</text>\n  <rect x=\"252\" y=\"40\" width=\"215\" height=\"72\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">What ...?</text><text x=\"360\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">une chose</text><text x=\"360\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">What is your name?</text>\n  <rect x=\"485\" y=\"40\" width=\"215\" height=\"72\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"592\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Where ...?</text><text x=\"592\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">un lieu</text><text x=\"592\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Where do you live?</text>\n  <rect x=\"20\" y=\"135\" width=\"215\" height=\"72\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"127\" y=\"159\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">When ...?</text><text x=\"127\" y=\"177\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">un moment</text><text x=\"127\" y=\"195\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">When does school start?</text>\n  <rect x=\"252\" y=\"135\" width=\"215\" height=\"72\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"159\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Why ...?</text><text x=\"360\" y=\"177\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">une raison</text><text x=\"360\" y=\"195\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Why are you late?</text>\n  <rect x=\"485\" y=\"135\" width=\"215\" height=\"72\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"592\" y=\"159\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">How old ...?</text><text x=\"592\" y=\"177\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">l’âge</text><text x=\"592\" y=\"195\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">How old are you?</text>\n  <rect x=\"110\" y=\"232\" width=\"500\" height=\"62\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Ordre : mot interrogatif + auxiliaire + sujet + verbe</text><text x=\"360\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" fill=\"#E85D3F\" font-weight=\"700\">Where  +  do  +  you  +  live ?</text>\n  <text x=\"360\" y=\"318\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">L’âge se dit avec be : jamais « I have 12 years »</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Who, What et Where demandent une personne, une chose et un lieu."
+        },
+        {
+          "num": 2,
+          "label": "When, Why et How old demandent un moment, une raison et l’âge."
+        },
+        {
+          "num": 3,
+          "label": "Ordre de la question : mot interrogatif, auxiliaire, sujet, verbe."
+        }
+      ]
+    }
+  ]
+}

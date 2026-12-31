@@ -1,0 +1,494 @@
+{
+  "id": "5eme-ang-04-school-rules",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 4,
+  "titre_chapitre": "School rules : must, mustn’t and have to",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Employer must et have to pour une obligation.",
+    "Employer mustn’t pour une interdiction.",
+    "Employer don’t have to pour l’absence d’obligation.",
+    "Décrire le règlement de son établissement."
+  ],
+  "prerequis": [
+    "Connaître le présent simple.",
+    "Savoir former des phrases négatives et des questions avec do / does."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Which sentence means « C’est interdit » ?",
+      "options": [
+        "You don’t have to run.",
+        "You mustn’t run.",
+        "You must run.",
+        "You have to run."
+      ],
+      "correctIndex": 1,
+      "explanation": "Mustn’t exprime l’interdiction."
+    },
+    {
+      "question": "Which form is correct?",
+      "options": [
+        "She musts come.",
+        "She must comes.",
+        "She must come.",
+        "She must to come."
+      ],
+      "correctIndex": 2,
+      "explanation": "Must est suivi de l’infinitif sans to et ne prend pas de -s."
+    },
+    {
+      "question": "« You don’t have to wear a tie » means:",
+      "options": [
+        "Il est interdit de porter une cravate.",
+        "Vous n’êtes pas obligé de porter une cravate.",
+        "Il faut porter une cravate.",
+        "Vous portez une cravate."
+      ],
+      "correctIndex": 1,
+      "explanation": "Don’t have to : pas d’obligation."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Dire ce qui est obligatoire",
+      "introduction": [
+        "Chaque établissement a un règlement : porter la tenue, arriver à l’heure, respecter les professeurs. Pour l’exprimer en anglais, on utilise **must** et **have to**. Ces deux verbes disent « il faut », mais ils ne se construisent pas de la même façon."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Must : une règle imposée",
+          "contenu": [
+            "**Must** est un verbe modal. Il garde la même forme à toutes les personnes (jamais de -s à la troisième personne) et il est suivi de l’**infinitif sans to** : « You **must** wear the school uniform. » « She **must** arrive before eight. » Pour la question, on inverse : « **Must** I bring my exercise book? » ; la forme négative est « must **not** » ou « **mustn’t** ».",
+            "On emploie must quand celui qui parle impose la règle ou en est convaincu : le directeur, un professeur, un panneau. « Students **must** be quiet in the library. » Il n’a pas de passé : pour le passé, on emploie had to (voir plus bas)."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Have to : une obligation extérieure",
+          "contenu": [
+            "**Have to** exprime aussi l’obligation, mais elle vient d’une règle extérieure, d’un horaire ou d’une situation. Il se conjugue comme un verbe ordinaire : « I **have to** get up at six. » « He **has to** take the bus. » La négation et la question demandent do / does : « Do you **have to** wear a uniform? — Yes, I do. » « She **doesn’t have to** come today. »",
+            "Au passé, on emploie **had to** pour toutes les personnes : « Yesterday, we **had to** clean the classroom. » Au futur, on emploie **will have to** : « Next year, you will have to pass the BFEM. » Dans la conversation courante, have to est plus fréquent que must."
+          ],
+          "tableau": {
+            "titre": "Must et have to",
+            "headers": [
+              "Forme",
+              "Affirmatif",
+              "Négatif",
+              "Question"
+            ],
+            "rows": [
+              [
+                "must",
+                "You must listen.",
+                "You mustn’t talk.",
+                "Must I stay?"
+              ],
+              [
+                "have to (présent)",
+                "He has to study.",
+                "He doesn’t have to study.",
+                "Does he have to study?"
+              ],
+              [
+                "have to (passé)",
+                "We had to wait.",
+                "We didn’t have to wait.",
+                "Did you have to wait?"
+              ],
+              [
+                "have to (futur)",
+                "I will have to leave.",
+                "I won’t have to leave.",
+                "Will I have to leave?"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.3",
+          "titre": "Le règlement d’un établissement",
+          "contenu": [
+            "Voici un règlement typique de CEM : « Students **must** wear the school uniform. They **must** arrive on time. They **have to** raise their hand before speaking. They **have to** keep the classroom clean. » Ces phrases décrivent ce qui est obligatoire. On peut les enchaîner avec **first**, **then**, **also** pour organiser un petit texte.",
+            "Au CEM de Pikine comme au CEM de Médina, les élèves **must** respecter les horaires du matin et **have to** présenter leur carnet à l’entrée. Cette réalité donne des exemples naturels pour s’exercer : on décrit son établissement avec ses propres règles."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "5a-04-obligation"
+      ]
+    },
+    {
+      "titre": "Interdire et dispenser : mustn’t et don’t have to",
+      "introduction": [
+        "C’est la partie la plus délicate de la leçon. En français, on ne distingue pas toujours « il ne faut pas » (interdit) et « il n’est pas obligé » (facultatif). En anglais, les deux sens utilisent des formes différentes."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Mustn’t : l’interdiction",
+          "contenu": [
+            "**Mustn’t** (must not) exprime une **interdiction** : on n’a pas le droit de faire l’action. « You **mustn’t** use your phone in class. » « Students **mustn’t** run in the corridor. » « We **mustn’t** cheat during the test. » La phrase qui suit mustn’t décrit toujours quelque chose qu’il ne faut pas faire.",
+            "Pour interdire poliment, on peut aussi employer « Don’t + verbe » (l’impératif négatif) : « Don’t talk! » Les panneaux emploient souvent « No + nom » ou « No + verbe en -ing » : « No smoking », « No phones », « No parking »."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Don’t have to : l’absence d’obligation",
+          "contenu": [
+            "**Don’t have to** (ou **doesn’t have to** à la troisième personne) signifie « ce n’est pas nécessaire », mais l’action reste **permise**. « You **don’t have to** wear a tie. » (vous pouvez en porter une, mais ce n’est pas obligatoire). « She **doesn’t have to** come on Saturday. » La même idée existe avec **needn’t**, plus rare.",
+            "Comparez : « You **mustn’t** come on Sunday » (c’est interdit) et « You **don’t have to** come on Sunday » (vous pouvez venir, mais rien ne vous y oblige). Cette différence de sens est très souvent testée à l’examen."
+          ],
+          "attention": "Méthode et pièges fréquents : mustn’t signifie « interdit » et don’t have to signifie « pas obligé » : ne les confondez jamais. Après must, on met l’infinitif sans to (must go, jamais must to go) et on n’ajoute pas de -s à la troisième personne (she must, jamais she musts). Pour la négation de have to, on emploie do / does + not + have to, car have to est un verbe ordinaire. Et pour le passé, must n’existe pas : on emploie had to."
+        },
+        {
+          "numero": "2.3",
+          "titre": "Distinguer les trois sens en pratique",
+          "contenu": [
+            "Pour choisir la bonne forme, posez-vous la question : « Est-ce obligatoire, interdit ou facultatif ? » Obligatoire : must ou have to. Interdit : mustn’t. Facultatif : don’t have to. Le mot « jamais » du français correspond à mustn’t dans « Tu ne dois jamais tricher » (You mustn’t cheat), tandis que « Tu n’as pas besoin de » correspond à don’t have to."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Choisir la bonne forme",
+              "enonce": "Complétez avec must, mustn’t ou don’t have to : « In our school, we ... wear the uniform. We ... use phones in class. We ... bring lunch because there is a canteen. »",
+              "etapes": [
+                "Le port de la tenue est obligatoire : we must wear the uniform.",
+                "Les téléphones sont interdits en classe : we mustn’t use phones.",
+                "Apporter un repas est facultatif, car il y a une cantine : we don’t have to bring lunch."
+              ],
+              "conclusion": "« We must wear the uniform. We mustn’t use phones in class. We don’t have to bring lunch. »"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Écrire et dire le règlement",
+      "introduction": [
+        "Une fois les trois formes comprises, on peut rédiger un règlement ou donner des conseils à un nouvel élève. C’est aussi un sujet d’expression écrite fréquent."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Présenter les règles à un nouvel élève",
+          "contenu": [
+            "Imaginez que vous accueillez un nouvel élève au CEM de Thiès : « Welcome to our school! You **must** be here at 7:45. You **have to** wear the uniform. You **mustn’t** be late and you **mustn’t** use your phone in class. You **don’t have to** buy a new exercise book now: the teacher will give you one. »",
+            "Pour que le texte soit clair, on regroupe les obligations d’abord, puis les interdictions, puis ce qui est facultatif. On peut aussi ajouter une consigne positive avec **should** (voir le chapitre sur la santé) : « You should ask questions when you don’t understand. »"
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Poser des questions sur le règlement",
+          "contenu": [
+            "Pour interroger sur une règle, on emploie « Do you have to… ? » ou « Must I… ? ». « Do you have to wear a uniform? — Yes, we do. » « Do we have to bring our own books? — No, we don’t. » La réponse courte reprend do / don’t, jamais have to.",
+            "Pour demander la permission, on emploie plutôt **can** ou **may** : « Can I go out, please? » « May I come in? » Ces formules sont très utilisées en classe et ne se confondent pas avec l’obligation."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Must ou mustn’t",
+      "enonce": "Complétez avec must ou mustn’t : 1) You ... run in the corridor. 2) You ... do your homework. 3) Students ... cheat in the test. 4) You ... be on time.",
+      "corrige_etapes": [
+        "1) mustn’t : courir est interdit. 2) must : les devoirs sont obligatoires.",
+        "3) mustn’t : tricher est interdit. 4) must : être à l’heure est obligatoire.",
+        "Après must et mustn’t, le verbe reste à l’infinitif sans to."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Mettre à la forme négative",
+      "enonce": "Écrivez à la forme négative (pas obligé) : 1) She has to wear a tie. 2) We have to come on Saturday. 3) He has to bring a calculator.",
+      "corrige_etapes": [
+        "1) She doesn’t have to wear a tie. 2) We don’t have to come on Saturday.",
+        "3) He doesn’t have to bring a calculator.",
+        "On emploie do / does + not + have to ; has devient have après doesn’t."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Poser les questions",
+      "enonce": "Écrivez la question avec have to : 1) you / wear a uniform. 2) she / get up early. 3) they / bring lunch.",
+      "corrige_etapes": [
+        "1) Do you have to wear a uniform? 2) Does she have to get up early?",
+        "3) Do they have to bring lunch?",
+        "On place do / does en tête et on garde have to à l’infinitif."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Interdit ou pas obligé ?",
+      "enonce": "Expliquez la différence entre « You mustn’t come on Sunday » et « You don’t have to come on Sunday ».",
+      "corrige_etapes": [
+        "« You mustn’t come on Sunday » : la venue est interdite.",
+        "« You don’t have to come on Sunday » : vous pouvez venir si vous le voulez, mais ce n’est pas nécessaire.",
+        "Mustn’t exprime une interdiction ; don’t have to exprime l’absence d’obligation."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Passé et futur de have to",
+      "enonce": "Traduisez : 1) Hier, nous avons dû nettoyer la classe. 2) L’an prochain, tu devras passer le BFEM. 3) Elle n’a pas eu à attendre.",
+      "corrige_etapes": [
+        "1) Yesterday, we had to clean the classroom.",
+        "2) Next year, you will have to pass the BFEM.",
+        "3) She didn’t have to wait. Au passé négatif, on emploie didn’t have to."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Le règlement de mon CEM",
+      "enonce": "Sujet : rédigez un règlement de six phrases pour votre CEM. Utilisez au moins une fois must, have to, mustn’t et don’t have to, et illustrez avec le CEM de Pikine ou celui de Kaolack.",
+      "corrige_etapes": [
+        "Modèle : « At our school, students must wear the uniform. They have to arrive at 7:30. They mustn’t use their phones in class. They mustn’t run in the corridor. They don’t have to bring lunch because there is a canteen. They have to respect their teachers. »",
+        "On vérifie : infinitif sans to après must et mustn’t ; do / does pour la négation de have to ; sens correct entre interdit et facultatif.",
+        "Tout règlement cohérent qui emploie les quatre formes est accepté."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle phrase exprime une interdiction ?",
+      "options": [
+        "You must run.",
+        "You mustn’t run.",
+        "You don’t have to run.",
+        "You have to run."
+      ],
+      "correctIndex": 1,
+      "explanation": "Mustn’t : interdiction."
+    },
+    {
+      "question": "Quelle phrase est correcte ?",
+      "options": [
+        "He musts go.",
+        "He must goes.",
+        "He must go.",
+        "He must to go."
+      ],
+      "correctIndex": 2,
+      "explanation": "Must + infinitif sans to, sans -s."
+    },
+    {
+      "question": "« You don’t have to come » signifie :",
+      "options": [
+        "Il est interdit de venir.",
+        "Vous n’êtes pas obligé de venir.",
+        "Vous devez venir.",
+        "Vous ne venez pas."
+      ],
+      "correctIndex": 1,
+      "explanation": "Don’t have to : pas obligé."
+    },
+    {
+      "question": "Complétez : « She ... get up early. » (obligation, présent)",
+      "options": [
+        "have to",
+        "has to",
+        "musts",
+        "mustn’t"
+      ],
+      "correctIndex": 1,
+      "explanation": "Troisième personne : has to."
+    },
+    {
+      "question": "Complétez : « We ... cheat in the test. » (interdit)",
+      "options": [
+        "don’t have to",
+        "mustn’t",
+        "must",
+        "have to"
+      ],
+      "correctIndex": 1,
+      "explanation": "Interdiction : mustn’t."
+    },
+    {
+      "question": "Quelle est la forme négative correcte de « He has to wait » ?",
+      "options": [
+        "He hasn’t to wait.",
+        "He doesn’t has to wait.",
+        "He doesn’t have to wait.",
+        "He not have to wait."
+      ],
+      "correctIndex": 2,
+      "explanation": "Does + not + have to."
+    },
+    {
+      "question": "Quelle est la question correcte ?",
+      "options": [
+        "Have you to wear a uniform?",
+        "Do you have to wear a uniform?",
+        "Must you to wear a uniform?",
+        "Do you must wear a uniform?"
+      ],
+      "correctIndex": 1,
+      "explanation": "Do + sujet + have to."
+    },
+    {
+      "question": "Quel est le passé de « I have to leave » ?",
+      "options": [
+        "I must left.",
+        "I had to leave.",
+        "I have had leave.",
+        "I musted leave."
+      ],
+      "correctIndex": 1,
+      "explanation": "Had to pour le passé."
+    },
+    {
+      "question": "Quel est le futur de « You have to study » ?",
+      "options": [
+        "You will have to study.",
+        "You will must study.",
+        "You have will study.",
+        "You are going must study."
+      ],
+      "correctIndex": 0,
+      "explanation": "Will have to."
+    },
+    {
+      "question": "Quel panneau signifie « Interdit de fumer » ?",
+      "options": [
+        "Smoking is a must.",
+        "No smoking",
+        "Smoke here",
+        "You have to smoke"
+      ],
+      "correctIndex": 1,
+      "explanation": "No + verbe en -ing."
+    },
+    {
+      "question": "Pour demander la permission en classe, on dit :",
+      "options": [
+        "Must I go out?",
+        "Can I go out, please?",
+        "I mustn’t go out.",
+        "Do I have go out?"
+      ],
+      "correctIndex": 1,
+      "explanation": "Can I… ? demande la permission."
+    }
+  ],
+  "fiche_memo": [
+    "Must + infinitif sans to ; pas de -s ; négation mustn’t (interdit).",
+    "Have to se conjugue : has to, doesn’t have to, did you have to, will have to.",
+    "Mustn’t = interdit ; don’t have to = pas obligé.",
+    "Passé de must / have to : had to ; futur : will have to.",
+    "Pour une règle d’école : must, have to ; pour un panneau : No + nom.",
+    "Pour demander la permission : Can I… ? May I… ?"
+  ],
+  "lexique": [
+    {
+      "terme": "Rule",
+      "definition": "Règle."
+    },
+    {
+      "terme": "Uniform",
+      "definition": "Tenue scolaire."
+    },
+    {
+      "terme": "Late",
+      "definition": "En retard."
+    },
+    {
+      "terme": "Cheat",
+      "definition": "Tricher."
+    },
+    {
+      "terme": "Canteen",
+      "definition": "Cantine."
+    },
+    {
+      "terme": "Corridor",
+      "definition": "Couloir."
+    },
+    {
+      "terme": "Raise your hand",
+      "definition": "Lever la main."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Règle",
+      "front": "Que signifie mustn’t ?",
+      "back": "Il est interdit de faire l’action."
+    },
+    {
+      "tag": "Règle",
+      "front": "Que signifie don’t have to ?",
+      "back": "Pas obligé : l’action reste permise."
+    },
+    {
+      "tag": "Règle",
+      "front": "Quelle forme après must ?",
+      "back": "L’infinitif sans to."
+    },
+    {
+      "tag": "Piège",
+      "front": "Dit-on « she musts » ?",
+      "back": "Non : she must."
+    },
+    {
+      "tag": "Règle",
+      "front": "Passé de have to ?",
+      "back": "Had to."
+    },
+    {
+      "tag": "Formule",
+      "front": "Comment demander la permission ?",
+      "back": "Can I… ? May I… ?"
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Règles, avenir et santé",
+  "resume_court": "Exprimer l’obligation avec must et have to, l’interdiction avec mustn’t et l’absence d’obligation avec don’t have to, présenter le règlement d’un établissement et distinguer les trois emplois sans les confondre.",
+  "schemas": [
+    {
+      "id": "5a-04-obligation",
+      "titre": "Schéma : obligation, interdiction, absence d’obligation",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des verbes d’obligation : must et have to expriment l’obligation, mustn’t l’interdiction, don’t have to l’absence d’obligation\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Obligation, interdiction, absence d’obligation</text>\n  <rect x=\"20\" y=\"40\" width=\"325\" height=\"110\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"182\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">must / have to</text>\n  <text x=\"182\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">obligation : il faut</text>\n  <text x=\"182\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">You must wear the uniform.</text>\n  <text x=\"182\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">She has to arrive at 7:30.</text>\n  <rect x=\"375\" y=\"40\" width=\"325\" height=\"110\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"537\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">mustn’t</text>\n  <text x=\"537\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">interdiction : il ne faut pas</text>\n  <text x=\"537\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">You mustn’t use your phone.</text>\n  <text x=\"537\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">They mustn’t run in class.</text>\n  <rect x=\"20\" y=\"175\" width=\"325\" height=\"110\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"182\" y=\"199\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">don’t have to / doesn’t have to</text>\n  <text x=\"182\" y=\"221\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">pas obligé : c’est facultatif</text>\n  <text x=\"182\" y=\"245\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">You don’t have to come on Sunday.</text>\n  <text x=\"182\" y=\"265\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">He doesn’t have to wear a tie.</text>\n  <rect x=\"375\" y=\"175\" width=\"325\" height=\"110\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"537\" y=\"199\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#E85D3F\">Piège</text>\n  <text x=\"537\" y=\"221\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">mustn’t n’est pas don’t have to</text>\n  <text x=\"537\" y=\"245\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">interdit  ≠  pas obligé</text>\n  <text x=\"537\" y=\"265\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">jamais « must to » ni « musts »</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Must et have to expriment l’obligation."
+        },
+        {
+          "num": 2,
+          "label": "Mustn’t exprime l’interdiction."
+        },
+        {
+          "num": 3,
+          "label": "Don’t have to exprime l’absence d’obligation : l’action reste permise."
+        }
+      ]
+    }
+  ]
+}

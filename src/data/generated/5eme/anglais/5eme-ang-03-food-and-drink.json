@@ -1,0 +1,481 @@
+{
+  "id": "5eme-ang-03-food-and-drink",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 3,
+  "titre_chapitre": "Food and drink : how much, how many ?",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Distinguer les noms dénombrables et indénombrables.",
+    "Poser des questions avec How many et How much.",
+    "Employer some, any, a lot of, a few et a little.",
+    "Acheter et vendre au marché avec les contenants et les prix."
+  ],
+  "prerequis": [
+    "Connaître les nombres et les articles a / an / the.",
+    "Savoir former le pluriel des noms."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Which noun is uncountable?",
+      "options": [
+        "mango",
+        "egg",
+        "rice",
+        "orange"
+      ],
+      "correctIndex": 2,
+      "explanation": "Rice est une matière en masse que l’on ne compte pas."
+    },
+    {
+      "question": "Complete: « How ... sugar do you need? »",
+      "options": [
+        "many",
+        "much",
+        "any",
+        "few"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sugar est indénombrable : how much."
+    },
+    {
+      "question": "Which sentence is correct?",
+      "options": [
+        "There aren’t some eggs.",
+        "There aren’t any eggs.",
+        "There isn’t some eggs.",
+        "There not any eggs."
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans une négation, on emploie any."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Noms dénombrables et indénombrables",
+      "introduction": [
+        "Au marché de Sandaga ou de Kermel, on achète des mangues à la pièce et du riz au kilo. L’anglais fait la même différence : certains noms se **comptent** (countable nouns) et d’autres non (uncountable nouns). Cette distinction commande l’article, l’accord du verbe et la question de quantité."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les noms dénombrables",
+          "contenu": [
+            "Un nom **dénombrable** désigne une chose que l’on peut compter une par une : one mango, three mangoes, two onions, five eggs, a banana. Il a un singulier et un pluriel, et il peut être précédé de **a / an** au singulier. On forme le pluriel avec -s (banana → bananas) ou -es après -o, -s, -ch, -sh, -x (mango → mangoes, tomato → tomatoes, sandwich → sandwiches).",
+            "Quelques pluriels sont irréguliers et très utiles à table : one **man**, two **men** ; one **child**, two **children**. Au marché, on emploie surtout des fruits et légumes : « There are twelve oranges, three onions and a lot of tomatoes in the basket. » Le verbe s’accorde avec le pluriel : there **are**."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les noms indénombrables",
+          "contenu": [
+            "Un nom **indénombrable** désigne une matière, un liquide ou une substance en masse : rice, water, oil, milk, sugar, salt, bread, meat, fish, money. Il reste **toujours au singulier**, n’a pas de forme plurielle et ne s’emploie pas avec a / an : on dit « some rice », jamais « a rice » ni « rices ». Le verbe se met au singulier : « The rice **is** ready. »",
+            "Pour compter un indénombrable, on le place dans une **unité de mesure** ou un contenant : a bottle of water, a kilo of rice, a cup of tea, a glass of bissap, a loaf of bread, a bag of sugar, a piece of cake. On compte le contenant, pas la matière : « two bottles of water », « three kilos of rice »."
+          ],
+          "tableau": {
+            "titre": "Dénombrable ou indénombrable",
+            "headers": [
+              "Type de nom",
+              "Question de quantité",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Dénombrable (pluriel)",
+                "How many…?",
+                "How many oranges are there in the basket?"
+              ],
+              [
+                "Indénombrable (singulier)",
+                "How much…?",
+                "How much rice do we need for lunch?"
+              ],
+              [
+                "Les deux",
+                "a lot of, lots of",
+                "a lot of mangoes ; a lot of water"
+              ],
+              [
+                "Contenant",
+                "a bottle of, a kilo of",
+                "two kilos of onions"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.3",
+          "titre": "Les aliments et les repas",
+          "contenu": [
+            "Les trois repas de la journée sont **breakfast** (petit-déjeuner), **lunch** (déjeuner) et **dinner** ou **supper** (dîner). On dit « have breakfast », « have lunch » sans article. Un petit-déjeuner sénégalais peut comprendre du pain, du beurre, du café au lait ou de la bouillie de mil, et un déjeuner du **riz au poisson** (thieboudienne), du **mafé** (peanut stew) ou du **yassa** (chicken with onions).",
+            "Parmi les boissons, on trouve le **bissap** (hibiscus juice), le **bouye** (baobab juice), le gingembre (ginger juice) et l’eau (water). Parmi les fruits, la mangue (mango), l’orange, la banane et la pastèque (watermelon). Ce vocabulaire se retrouve dans toutes les situations d’achat et de repas."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "5a-03-countable"
+      ]
+    },
+    {
+      "titre": "Some, any, a lot of et les quantités",
+      "introduction": [
+        "Pour exprimer une quantité vague, l’anglais dispose de plusieurs petits mots. Leur choix dépend de la forme de la phrase et du type de nom."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Some et any",
+          "contenu": [
+            "On emploie **some** dans les phrases **affirmatives** : « There is some rice and there are some mangoes. » On l’emploie aussi dans les **offres** et les demandes polies, où l’on attend « oui » : « Would you like some bissap? » « Can I have some water, please? » Some s’emploie avec un pluriel dénombrable (some eggs) comme avec un indénombrable (some milk).",
+            "On emploie **any** dans les phrases **négatives** et les **questions** : « There isn’t any sugar left. » « Are there any oranges? — Yes, there are some. » La réponse affirmative revient à some. Les composés suivent la même règle : something, someone dans les phrases affirmatives ; anything, anyone dans les négations et les questions."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "How much, how many et les quantités",
+          "contenu": [
+            "Pour interroger sur une quantité, on emploie **How many** + nom pluriel dénombrable (« How many eggs do you need? ») et **How much** + nom indénombrable (« How much milk is there? »). How much sert aussi à demander un prix : « How much is a kilo of mangoes? — It’s 600 francs. » Dans cet emploi, il s’emploie avec le verbe be.",
+            "Pour répondre, on choisit parmi : **a lot of** (beaucoup, pour les deux types de noms), **many** (beaucoup, dénombrables, surtout en négation et en question), **much** (beaucoup, indénombrables, surtout en négation et en question), **a few** (quelques, dénombrables) et **a little** (un peu, indénombrables). On dit « a few mangoes » mais « a little rice »."
+          ],
+          "attention": "Méthode et pièges fréquents : money, bread, water et rice sont indénombrables : on dit « How much money have you got? » et « some bread », jamais « moneys » ni « breads ». Avec un indénombrable, le verbe est au singulier (The rice is ready). Dans une phrase négative ou une question, remplacez some par any. Et ne confondez pas How many (on compte des objets) et How much (on mesure une matière ou on demande un prix)."
+        }
+      ]
+    },
+    {
+      "titre": "Au marché : acheter et vendre",
+      "introduction": [
+        "Un dialogue d’achat est un classique de l’examen. Il combine les questions de quantité, les contenants et les prix."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Un dialogue au marché",
+          "contenu": [
+            "Customer : « Good morning! How much is a kilo of mangoes? » Seller : « It’s 600 francs. » Customer : « That’s expensive! Have you got any cheaper ones? » Seller : « These are 500 francs a kilo. How many kilos would you like? » Customer : « Two kilos, please. And I’d like some onions. » Seller : « How much do you want? » Customer : « Half a kilo, please. How much is that? » Seller : « That’s 1 350 francs altogether. »",
+            "Le dialogue contient les formules essentielles : « How much is…? » pour le prix, « Would you like…? » et « I’d like… » pour demander poliment, « Have you got any…? » pour vérifier la disponibilité, « Please » et « Thank you » pour la politesse. Pour demander le total : « How much is that altogether? »"
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer le prix total",
+              "enonce": "Au marché, 2 kilos de mangues coûtent 500 francs le kilo et un demi-kilo d’oignons coûte 350 francs. Quel est le total à payer ?",
+              "etapes": [
+                "Les mangues : 2 × 500 = 1 000 francs.",
+                "On ajoute les oignons : 1 000 + 350 = 1 350 francs."
+              ],
+              "conclusion": "Le client doit payer 1 350 francs CFA : « That’s 1 350 francs altogether. »"
+            }
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Parler de ses goûts et de ses repas",
+          "contenu": [
+            "Pour parler de ce que l’on mange, on emploie « I like… », « I don’t like… », « My favourite food is… ». On décrit un repas typique en utilisant les quantités : « For lunch, we eat a lot of rice with some fish and a few vegetables. We don’t eat much meat on weekdays. » On peut aussi comparer deux plats ou donner ses habitudes de boisson : « I drink a lot of water and a little bissap. »",
+            "Pour rédiger sur la nourriture, on utilise donc des quantités variées, on emploie some dans les affirmations, any dans les questions, et on vérifie l’accord du verbe avec le nom (rice **is**, mangoes **are**)."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Classer les noms",
+      "enonce": "Classez en dénombrables et indénombrables : mango, rice, egg, water, onion, sugar, orange, bread.",
+      "corrige_etapes": [
+        "Dénombrables : mango, egg, onion, orange (on peut les compter : two mangoes, three eggs).",
+        "Indénombrables : rice, water, sugar, bread (on les mesure avec un contenant : a kilo of rice, a loaf of bread).",
+        "Les indénombrables restent au singulier et ne s’emploient pas avec a / an."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "How much ou how many ?",
+      "enonce": "Complétez : 1) ... eggs do we need? 2) ... milk is there? 3) ... is this bag of rice? 4) ... brothers have you got?",
+      "corrige_etapes": [
+        "1) How many eggs : egg est dénombrable. 2) How much milk : milk est indénombrable.",
+        "3) How much is this bag of rice? How much sert aussi à demander le prix.",
+        "4) How many brothers : brothers est un pluriel dénombrable."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Some ou any ?",
+      "enonce": "Complétez avec some ou any : 1) There is ... rice. 2) Is there ... sugar? 3) There aren’t ... oranges. 4) Would you like ... bissap?",
+      "corrige_etapes": [
+        "1) some : phrase affirmative. 2) any : question.",
+        "3) any : phrase négative.",
+        "4) some : offre polie, où l’on attend une réponse positive."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Compter avec des contenants",
+      "enonce": "Complétez avec le bon contenant (bottle, kilo, loaf, cup, glass, bag) : a ... of water ; two ... of rice ; a ... of bread ; a ... of tea.",
+      "corrige_etapes": [
+        "a bottle of water ; two kilos of rice ; a loaf of bread ; a cup of tea.",
+        "On compte le contenant (bottle, kilo, loaf, cup) et on garde le nom de la matière au singulier.",
+        "Un glass of bissap et a bag of sugar sont d’autres exemples possibles."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Acheter au marché",
+      "enonce": "Vous achetez 3 kilos de riz à 450 francs le kilo et une bouteille d’huile à 1 200 francs. Écrivez la question sur le prix du riz, puis calculez le total.",
+      "corrige_etapes": [
+        "Question : « How much is a kilo of rice? — It’s 450 francs. »",
+        "Calcul : 3 × 450 = 1 350 francs pour le riz ; 1 350 + 1 200 = 2 550 francs.",
+        "Réponse : « That’s 2 550 francs altogether. »"
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Un repas à la maison",
+      "enonce": "Sujet : rédigez un petit dialogue de six répliques entre un client et un vendeur au marché de Thiès. Le client demande des prix, achète des fruits et des légumes avec des quantités, et utilise some, any, How much et How many.",
+      "corrige_etapes": [
+        "Modèle : « Good morning. How much are the oranges? — 400 francs a kilo. — I’d like two kilos, please. — Anything else? — Have you got any onions? — Yes, how many do you want? — A few, please. »",
+        "On vérifie : How much pour le prix, How many pour un nombre d’objets, any dans la question, some ou a few dans la réponse.",
+        "Tout dialogue cohérent qui utilise ces structures est accepté ; on contrôle la politesse (please, thank you) et l’orthographe."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel nom est indénombrable ?",
+      "options": [
+        "mango",
+        "bread",
+        "egg",
+        "orange"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bread ne se compte pas directement."
+    },
+    {
+      "question": "Complétez : « How ... rice do you need? »",
+      "options": [
+        "many",
+        "much",
+        "few",
+        "any"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rice est indénombrable : how much."
+    },
+    {
+      "question": "Complétez : « There are ... mangoes. »",
+      "options": [
+        "some",
+        "a rice",
+        "much",
+        "a little"
+      ],
+      "correctIndex": 0,
+      "explanation": "Some convient dans une affirmation."
+    },
+    {
+      "question": "Quelle phrase est correcte ?",
+      "options": [
+        "I have got some moneys.",
+        "I have got some money.",
+        "I have got a money.",
+        "I have got many money."
+      ],
+      "correctIndex": 1,
+      "explanation": "Money est indénombrable."
+    },
+    {
+      "question": "Dans une question, on emploie plutôt :",
+      "options": [
+        "some",
+        "any",
+        "a",
+        "an"
+      ],
+      "correctIndex": 1,
+      "explanation": "Any dans les questions et les négations."
+    },
+    {
+      "question": "« A bottle of water » est :",
+      "options": [
+        "un contenant pour un indénombrable",
+        "un pluriel",
+        "une question",
+        "un verbe"
+      ],
+      "correctIndex": 0,
+      "explanation": "On compte le contenant."
+    },
+    {
+      "question": "« How much is a kilo of mangoes? » demande :",
+      "options": [
+        "une quantité de kilos",
+        "un prix",
+        "un nombre de mangues",
+        "un poids"
+      ],
+      "correctIndex": 1,
+      "explanation": "How much is… demande le prix."
+    },
+    {
+      "question": "Choisissez la bonne phrase :",
+      "options": [
+        "Would you like any tea?",
+        "Would you like some tea?",
+        "Would you like a tea some?",
+        "Would you like tea any?"
+      ],
+      "correctIndex": 1,
+      "explanation": "Some dans une offre."
+    },
+    {
+      "question": "Complétez : « I have got ... friends. » (quelques)",
+      "options": [
+        "a little",
+        "a few",
+        "much",
+        "a bread"
+      ],
+      "correctIndex": 1,
+      "explanation": "A few avec un dénombrable."
+    },
+    {
+      "question": "Quel est le pluriel de « tomato » ?",
+      "options": [
+        "tomatos",
+        "tomatoes",
+        "tomatoies",
+        "tomates"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mot en -o : -es."
+    },
+    {
+      "question": "Quelle phrase est correcte ?",
+      "options": [
+        "The rice are ready.",
+        "The rice is ready.",
+        "The rices is ready.",
+        "The rice be ready."
+      ],
+      "correctIndex": 1,
+      "explanation": "Indénombrable : verbe au singulier."
+    }
+  ],
+  "fiche_memo": [
+    "Dénombrable : on compte (one mango, two mangoes) ; How many ; pluriel avec -s ou -es.",
+    "Indénombrable : rice, water, milk, sugar, bread, money ; How much ; toujours au singulier.",
+    "Some : affirmations et offres. Any : négations et questions.",
+    "A few (dénombrables) ; a little (indénombrables) ; a lot of (les deux).",
+    "Contenants : a bottle of water, a kilo of rice, a loaf of bread, a cup of tea.",
+    "How much is… ? demande un prix ; I’d like… sert à demander poliment."
+  ],
+  "lexique": [
+    {
+      "terme": "Countable noun",
+      "definition": "Nom que l’on peut compter."
+    },
+    {
+      "terme": "Uncountable noun",
+      "definition": "Nom que l’on ne compte pas directement."
+    },
+    {
+      "terme": "A loaf of bread",
+      "definition": "Un pain."
+    },
+    {
+      "terme": "Kilo",
+      "definition": "Kilogramme."
+    },
+    {
+      "terme": "Expensive",
+      "definition": "Cher."
+    },
+    {
+      "terme": "Cheap",
+      "definition": "Bon marché."
+    },
+    {
+      "terme": "Altogether",
+      "definition": "Au total."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Règle",
+      "front": "Quand emploie-t-on How many ?",
+      "back": "Avec un nom pluriel dénombrable."
+    },
+    {
+      "tag": "Règle",
+      "front": "Quand emploie-t-on How much ?",
+      "back": "Avec un indénombrable ou pour un prix."
+    },
+    {
+      "tag": "Règle",
+      "front": "Some ou any dans une négation ?",
+      "back": "Any : There isn’t any sugar."
+    },
+    {
+      "tag": "Piège",
+      "front": "Peut-on dire « moneys » ?",
+      "back": "Non : money est indénombrable."
+    },
+    {
+      "tag": "Mot",
+      "front": "Comment dit-on « un pain » ?",
+      "back": "A loaf of bread."
+    },
+    {
+      "tag": "Formule",
+      "front": "Comment demande-t-on poliment ?",
+      "back": "I’d like… / Would you like…?"
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Se présenter et parler du quotidien",
+  "resume_court": "Distinguer les noms dénombrables et indénombrables, poser des questions de quantité avec How many et How much, employer some, any, a lot of, a few et a little, nommer les aliments et les repas, et mener un dialogue d’achat au marché en francs CFA.",
+  "schemas": [
+    {
+      "id": "5a-03-countable",
+      "titre": "Schéma : dénombrable, indénombrable, some et any",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des noms dénombrables et indénombrables : mangoes, eggs, oranges avec How many et a few, rice, water, milk avec How much et a little ; some dans les phrases affirmatives, any dans les négations et questions\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Countable ou uncountable ?</text>\n  <rect x=\"20\" y=\"40\" width=\"325\" height=\"130\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"182\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Dénombrables (countable)</text>\n  <text x=\"182\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">one mango, two mangoes, eggs, oranges</text>\n  <text x=\"182\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#E85D3F\">How many mangoes ?</text>\n  <text x=\"182\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">a few, many, a lot of</text><text x=\"182\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">pluriel avec s</text>\n  <rect x=\"375\" y=\"40\" width=\"325\" height=\"130\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"537\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Indénombrables (uncountable)</text>\n  <text x=\"537\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">rice, water, milk, sugar, oil, bread, money</text>\n  <text x=\"537\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#3B82F6\">How much rice ?</text>\n  <text x=\"537\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">a little, much, a lot of</text><text x=\"537\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">toujours au singulier</text>\n  <rect x=\"20\" y=\"195\" width=\"325\" height=\"60\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"182\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">some : phrases affirmatives et offres</text><text x=\"182\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Would you like some bissap ?</text>\n  <rect x=\"375\" y=\"195\" width=\"325\" height=\"60\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"537\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">any : négations et questions</text><text x=\"537\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">There isn’t any sugar. Is there any ?</text>\n  <text x=\"360\" y=\"290\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Contenants : a bottle of water, a kilo of rice, a loaf of bread</text>\n  <text x=\"360\" y=\"312\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Money et bread sont indénombrables : jamais moneys, breads</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Les noms dénombrables se comptent et s’interrogent avec How many."
+        },
+        {
+          "num": 2,
+          "label": "Les noms indénombrables restent au singulier et s’interrogent avec How much."
+        },
+        {
+          "num": 3,
+          "label": "Some s’emploie dans les affirmations et les offres, any dans les négations et les questions."
+        }
+      ]
+    }
+  ]
+}

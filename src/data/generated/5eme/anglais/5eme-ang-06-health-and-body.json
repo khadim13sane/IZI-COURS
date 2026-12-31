@@ -1,0 +1,486 @@
+{
+  "id": "5eme-ang-06-health-and-body",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 6,
+  "titre_chapitre": "Health and the body : should, shouldn’t and advice",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Nommer les parties du corps et les maux courants.",
+    "Donner un conseil avec should et shouldn’t.",
+    "Employer l’impératif affirmatif et négatif.",
+    "Jouer un dialogue chez le médecin."
+  ],
+  "prerequis": [
+    "Connaître have got.",
+    "Savoir former la négation avec do / does."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Which sentence gives advice?",
+      "options": [
+        "You must pay.",
+        "You should rest.",
+        "You are rest.",
+        "You rest should."
+      ],
+      "correctIndex": 1,
+      "explanation": "Should exprime un conseil."
+    },
+    {
+      "question": "What is the French for « headache » ?",
+      "options": [
+        "mal de ventre",
+        "mal de tête",
+        "mal de dos",
+        "mal de gorge"
+      ],
+      "correctIndex": 1,
+      "explanation": "Head : tête ; ache : douleur."
+    },
+    {
+      "question": "Which is the negative imperative?",
+      "options": [
+        "Don’t run!",
+        "Not run!",
+        "No run!",
+        "Run not!"
+      ],
+      "correctIndex": 0,
+      "explanation": "Don’t + verbe."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Le corps et les maux courants",
+      "introduction": [
+        "Pour consulter un médecin ou une infirmière au poste de santé, il faut nommer la partie qui fait mal et dire quel est le problème. Ce vocabulaire est très utile et revient souvent dans les dialogues d’examen."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les parties du corps",
+          "contenu": [
+            "Voici les parties principales : **head** (tête), **eye** (œil, pluriel eyes), **ear** (oreille), **nose** (nez), **mouth** (bouche), **teeth** (dents, pluriel irrégulier de tooth), **neck** (cou), **shoulder** (épaule), **arm** (bras), **hand** (main), **finger** (doigt), **chest** (poitrine), **stomach** (ventre), **back** (dos), **leg** (jambe), **knee** (genou), **foot** (pied, pluriel **feet**).",
+            "Le pluriel de plusieurs mots est irrégulier : one tooth, two **teeth** ; one foot, two **feet**. Pour les yeux, les mains, les jambes, on emploie un pluriel régulier avec -s : two eyes, two hands. Pour demander le nom d’une partie : « What is this? — It’s my knee. »"
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Dire où l’on a mal",
+          "contenu": [
+            "On exprime la douleur de plusieurs façons. Avec **have got** + nom du mal : « I **have got** a headache. » « She **has got** a stomach ache. » « He **has got** a sore throat. » (mal de gorge), « a cold » (un rhume), « a fever » (de la fièvre), « a cough » (une toux), « toothache » (mal aux dents), « backache » (mal au dos).",
+            "On peut aussi employer le verbe **hurt** (faire mal), qui ne change pas au passé : « My head **hurts**. » « My legs **hurt**. » « My back hurt yesterday. » Pour dire « je suis malade » : « I **feel** ill » ou « I **am** sick ». Attention : en anglais, on dit « I have a headache », non « I have mal à la tête »."
+          ],
+          "tableau": {
+            "titre": "Les maux courants",
+            "headers": [
+              "Mal",
+              "Anglais",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Mal de tête",
+                "headache",
+                "I have got a headache."
+              ],
+              [
+                "Mal de ventre",
+                "stomach ache",
+                "He has got a stomach ache."
+              ],
+              [
+                "Mal de gorge",
+                "sore throat",
+                "She has got a sore throat."
+              ],
+              [
+                "Rhume, toux, fièvre",
+                "a cold, a cough, a fever",
+                "I have got a cold and a cough."
+              ],
+              [
+                "Mal de dents",
+                "toothache",
+                "My brother has got toothache."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.3",
+          "titre": "Au poste de santé",
+          "contenu": [
+            "Au Sénégal, on consulte souvent à un **poste de santé** ou à un **dispensaire** avant l’hôpital. Un dialogue typique : « Doctor: What’s the matter? — Patient: I’ve got a fever and a headache. — Doctor: How long have you been ill? — Patient: Since yesterday. — Doctor: You should drink a lot of water and rest. »",
+            "Parmi les maladies courantes dans la région, on cite le **paludisme** (malaria) et la **toux**. Pour prévenir le paludisme, on conseille de dormir sous une **moustiquaire** (mosquito net). Ce vocabulaire se retrouve dans les textes sur la santé publique."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "5a-06-sante"
+      ]
+    },
+    {
+      "titre": "Donner un conseil : should et shouldn’t",
+      "introduction": [
+        "Après la consultation, le médecin ou un ami donne un conseil. En anglais, on emploie le verbe modal **should** pour dire « il faudrait » et **shouldn’t** pour « il ne faudrait pas »."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Former should et shouldn’t",
+          "contenu": [
+            "**Should** est un modal : même forme à toutes les personnes, **infinitif sans to** derrière, pas de -s à la troisième personne. « You **should** see a doctor. » « She **should** rest. » La négation est **should not** ou **shouldn’t** : « You **shouldn’t** eat too much sugar. » La question inverse : « **Should** I take this medicine? — Yes, you should. »",
+            "Should est moins fort que must : il donne un **conseil**, pas un ordre. « You **must** wear a helmet » est une obligation ; « You **should** wear a helmet » est une recommandation. Pour demander un conseil : « What **should** I do? » « Should I go to the hospital? »"
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Des conseils de santé",
+          "contenu": [
+            "Pour prévenir la maladie, on peut conseiller : « You **should** drink clean water. You **should** wash your hands before meals. You **should** sleep under a mosquito net. You **shouldn’t** drink dirty water. You **shouldn’t** stay in the sun at noon. » Les conseils portent sur l’hygiène, l’alimentation et le repos.",
+            "Pour introduire un conseil, on peut aussi dire : « If I were you, I would… » ou « Why don’t you… ? » Ces tournures sont plus avancées, mais « Why don’t you rest? » est déjà courant et facile à retenir."
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "L’impératif et les consignes",
+      "introduction": [
+        "L’impératif sert à donner un ordre, une consigne ou un conseil direct. Il est très employé par un professeur, un médecin ou une notice de médicament."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Former l’impératif",
+          "contenu": [
+            "L’**impératif affirmatif** se forme avec l’**infinitif sans to**, sans sujet : « **Open** your book. » « **Take** this medicine twice a day. » « **Rest** and **drink** water. » L’**impératif négatif** se forme avec **Don’t** + infinitif : « **Don’t** run! » « **Don’t** eat before sleeping. » Pour être poli, on ajoute **please** : « Please sit down. »",
+            "Pour inclure celui qui parle (« faisons »), on emploie **Let’s** + infinitif : « **Let’s** go to the clinic. » « **Let’s not** be late. » Pour proposer une activité, on dit « Let’s play football! », qui est très utile aussi dans le chapitre sur les loisirs."
+          ],
+          "attention": "Méthode et pièges fréquents : après should et shouldn’t, on emploie l’infinitif sans to (should go, jamais should to go) et on n’ajoute pas de -s (she should, jamais she shoulds). En anglais, on dit « I have got a headache » : on ne dit pas « I have mal à la tête » ni « I am headache ». Pour un conseil, should est plus doux que must ; réservez must à une obligation. Et l’impératif n’a pas de sujet : on écrit « Rest! », non « You rest! »."
+        },
+        {
+          "numero": "3.2",
+          "titre": "Écrire un dialogue chez le médecin",
+          "contenu": [
+            "Pour rédiger un dialogue, on suit les étapes : saluer, demander le motif, décrire le mal, recevoir le conseil, remercier. « Good morning, doctor. — Good morning. What’s the matter? — I’ve got a sore throat and a cough. — How long have you had it? — For two days. — You should drink warm water and you shouldn’t shout. Take this syrup three times a day. — Thank you, doctor. »"
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Donner un conseil adapté",
+              "enonce": "Votre ami a mal aux dents et mange trop de bonbons. Donnez-lui trois conseils avec should et shouldn’t.",
+              "etapes": [
+                "Le problème vient du sucre : You shouldn’t eat too many sweets.",
+                "Il faut soigner ses dents : You should brush your teeth twice a day.",
+                "Le mal persiste : You should see a dentist."
+              ],
+              "conclusion": "« You shouldn’t eat too many sweets. You should brush your teeth twice a day and you should see a dentist. »"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Les parties du corps",
+      "enonce": "Donnez le pluriel : 1) tooth 2) foot 3) hand 4) eye.",
+      "corrige_etapes": [
+        "1) teeth (pluriel irrégulier). 2) feet (pluriel irrégulier).",
+        "3) hands. 4) eyes. Ces deux derniers prennent un -s régulier.",
+        "Le mot « tooth » devient « teeth », et « foot » devient « feet »."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Dire où l’on a mal",
+      "enonce": "Traduisez : 1) J’ai mal à la tête. 2) Elle a mal à la gorge. 3) Mes jambes me font mal.",
+      "corrige_etapes": [
+        "1) I have got a headache.",
+        "2) She has got a sore throat.",
+        "3) My legs hurt. Le verbe hurt s’accorde ici avec le pluriel : legs hurt."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Should ou shouldn’t",
+      "enonce": "Complétez avec should ou shouldn’t : 1) You ... drink dirty water. 2) You ... wash your hands. 3) He ... eat too much sugar.",
+      "corrige_etapes": [
+        "1) shouldn’t : boire de l’eau sale est déconseillé.",
+        "2) should : se laver les mains est recommandé.",
+        "3) shouldn’t : trop de sucre est déconseillé."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Mettre à l’impératif",
+      "enonce": "Transformez en impératif : 1) You open your book. 2) You do not run. 3) We go to the clinic.",
+      "corrige_etapes": [
+        "1) Open your book. 2) Don’t run.",
+        "3) Let’s go to the clinic.",
+        "L’impératif n’a pas de sujet ; Let’s inclut celui qui parle."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Conseils contre le paludisme",
+      "enonce": "Écrivez trois conseils avec should ou shouldn’t pour éviter le paludisme (malaria).",
+      "corrige_etapes": [
+        "Modèle : « You should sleep under a mosquito net. You should empty the dirty water around the house. You shouldn’t stay outside at night without protection. »",
+        "On vérifie : should / shouldn’t + infinitif sans to, sans -s.",
+        "Tout conseil cohérent est accepté."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Un dialogue chez le médecin",
+      "enonce": "Sujet : rédigez un dialogue de huit répliques au poste de santé de Kaolack. Le patient a de la fièvre et mal à la tête ; le médecin pose des questions et donne trois conseils avec should, shouldn’t et l’impératif.",
+      "corrige_etapes": [
+        "Modèle : « Doctor: What’s the matter? — I’ve got a fever and a headache. — How long have you been ill? — Since Monday. — You should rest and you should drink a lot of water. Take this medicine twice a day. You shouldn’t go to school for two days. — Thank you, doctor. »",
+        "On vérifie : have got + mal ; should + infinitif sans to ; impératif sans sujet ; Don’t + verbe pour la négation.",
+        "Tout dialogue cohérent qui emploie ces structures est accepté."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle phrase donne un conseil ?",
+      "options": [
+        "You must pay.",
+        "You should rest.",
+        "You rest should.",
+        "You are rest."
+      ],
+      "correctIndex": 1,
+      "explanation": "Should : conseil."
+    },
+    {
+      "question": "Quel est le pluriel de « tooth » ?",
+      "options": [
+        "tooths",
+        "teeth",
+        "teeths",
+        "tooths’"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pluriel irrégulier : teeth."
+    },
+    {
+      "question": "« I have got a headache » signifie :",
+      "options": [
+        "J’ai mal à la tête.",
+        "J’ai mal au ventre.",
+        "J’ai mal au dos.",
+        "J’ai de la fièvre."
+      ],
+      "correctIndex": 0,
+      "explanation": "Head : tête."
+    },
+    {
+      "question": "Quelle phrase est correcte ?",
+      "options": [
+        "She shoulds go.",
+        "She should goes.",
+        "She should go.",
+        "She should to go."
+      ],
+      "correctIndex": 2,
+      "explanation": "Should + infinitif sans to."
+    },
+    {
+      "question": "Quel est l’impératif négatif correct ?",
+      "options": [
+        "Not run!",
+        "Don’t run!",
+        "No run!",
+        "You don’t run!"
+      ],
+      "correctIndex": 1,
+      "explanation": "Don’t + verbe."
+    },
+    {
+      "question": "« Let’s go to the clinic » signifie :",
+      "options": [
+        "Laissez-moi partir.",
+        "Allons à la clinique.",
+        "Il part à la clinique.",
+        "Il est parti."
+      ],
+      "correctIndex": 1,
+      "explanation": "Let’s : proposition à plusieurs."
+    },
+    {
+      "question": "Quelle phrase est un conseil de santé ?",
+      "options": [
+        "You should wash your hands.",
+        "You are washing.",
+        "You wash.",
+        "You washed."
+      ],
+      "correctIndex": 0,
+      "explanation": "Should : conseil."
+    },
+    {
+      "question": "Quel verbe fait mal ?",
+      "options": [
+        "hurt",
+        "heal",
+        "help",
+        "hold"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hurt : faire mal."
+    },
+    {
+      "question": "« Sore throat » signifie :",
+      "options": [
+        "mal de ventre",
+        "mal de gorge",
+        "mal de dents",
+        "mal de dos"
+      ],
+      "correctIndex": 1,
+      "explanation": "Throat : gorge."
+    },
+    {
+      "question": "Quelle phrase est correcte ?",
+      "options": [
+        "I am a headache.",
+        "I have a mal.",
+        "I have got a headache.",
+        "I get headache a."
+      ],
+      "correctIndex": 2,
+      "explanation": "Have got + nom du mal."
+    },
+    {
+      "question": "Pour le passé de « hurt », on écrit :",
+      "options": [
+        "hurted",
+        "hurt",
+        "hurtn",
+        "hurting"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hurt est invariable."
+    }
+  ],
+  "fiche_memo": [
+    "Parties du corps : head, eye, arm, hand, leg, foot (feet), tooth (teeth).",
+    "Mal : I have got a headache ; My back hurts.",
+    "Should + infinitif sans to : conseil ; shouldn’t : déconseillé.",
+    "Impératif : verbe sans sujet ; négation Don’t + verbe.",
+    "Let’s + verbe : proposition à plusieurs.",
+    "Dialogue : What’s the matter ? — I’ve got… — You should…"
+  ],
+  "lexique": [
+    {
+      "terme": "Headache",
+      "definition": "Mal de tête."
+    },
+    {
+      "terme": "Sore throat",
+      "definition": "Mal de gorge."
+    },
+    {
+      "terme": "Fever",
+      "definition": "Fièvre."
+    },
+    {
+      "terme": "Medicine",
+      "definition": "Médicament."
+    },
+    {
+      "terme": "Mosquito net",
+      "definition": "Moustiquaire."
+    },
+    {
+      "terme": "Advice",
+      "definition": "Conseil (indénombrable)."
+    },
+    {
+      "terme": "Hurt",
+      "definition": "Faire mal."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Règle",
+      "front": "Que donne should ?",
+      "back": "Un conseil, suivi de l’infinitif sans to."
+    },
+    {
+      "tag": "Règle",
+      "front": "Impératif négatif ?",
+      "back": "Don’t + verbe."
+    },
+    {
+      "tag": "Mot",
+      "front": "Pluriel de tooth ?",
+      "back": "Teeth."
+    },
+    {
+      "tag": "Mot",
+      "front": "Pluriel de foot ?",
+      "back": "Feet."
+    },
+    {
+      "tag": "Formule",
+      "front": "Comment dit-on « J’ai mal à la tête » ?",
+      "back": "I have got a headache."
+    },
+    {
+      "tag": "Formule",
+      "front": "Comment proposer à plusieurs ?",
+      "back": "Let’s + verbe."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Règles, avenir et santé",
+  "resume_court": "Nommer les parties du corps, dire où l’on a mal avec have got et hurt, donner un conseil avec should et shouldn’t, formuler des consignes à l’impératif, et rédiger un dialogue chez le médecin ou au poste de santé.",
+  "schemas": [
+    {
+      "id": "5a-06-sante",
+      "titre": "Schéma : conseils, impératif et maux courants",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des conseils et de la santé : should et shouldn’t pour conseiller, impératif pour donner un ordre, et I have got a headache pour dire où l’on a mal\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Parler de santé et donner un conseil</text>\n  <rect x=\"20\" y=\"40\" width=\"325\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"182\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">should / shouldn’t</text>\n  <text x=\"182\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">conseil : il faudrait / il ne faudrait pas</text>\n  <text x=\"182\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">You should drink water.</text>\n  <text x=\"182\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">You shouldn’t eat too much sugar.</text>\n  <rect x=\"375\" y=\"40\" width=\"325\" height=\"120\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"537\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Impératif</text>\n  <text x=\"537\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">ordre ou consigne : verbe seul</text>\n  <text x=\"537\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Rest and take your medicine.</text>\n  <text x=\"537\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Don’t go out in the rain.</text>\n  <rect x=\"20\" y=\"185\" width=\"325\" height=\"125\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"182\" y=\"209\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Dire où l’on a mal</text>\n  <text x=\"182\" y=\"233\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">I have got a headache.</text>\n  <text x=\"182\" y=\"253\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">My stomach hurts.</text>\n  <text x=\"182\" y=\"273\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">She has got a sore throat.</text>\n  <text x=\"182\" y=\"295\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">head, arm, hand, leg, foot, eye</text>\n  <rect x=\"375\" y=\"185\" width=\"325\" height=\"125\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"537\" y=\"209\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#E85D3F\">Piège</text>\n  <text x=\"537\" y=\"233\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">should + infinitif sans to</text>\n  <text x=\"537\" y=\"253\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">jamais « should to » ni « shoulds »</text>\n  <text x=\"537\" y=\"275\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">mal à la tête : headache,</text><text x=\"537\" y=\"293\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">pas « I have a mal »</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Should et shouldn’t donnent un conseil, suivis de l’infinitif sans to."
+        },
+        {
+          "num": 2,
+          "label": "L’impératif donne une consigne ; sa forme négative commence par Don’t."
+        },
+        {
+          "num": 3,
+          "label": "Pour dire où l’on a mal, on emploie have got + le nom du mal, ou le verbe hurt."
+        }
+      ]
+    }
+  ]
+}

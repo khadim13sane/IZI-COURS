@@ -1,0 +1,477 @@
+{
+  "id": "5eme-ang-08-ownership",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 8,
+  "titre_chapitre": "Ownership : Whose, ’s and possessives",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Poser la question avec Whose.",
+    "Employer le génitif ’s et s’.",
+    "Distinguer adjectifs et pronoms possessifs.",
+    "Accorder his et her avec le possesseur."
+  ],
+  "prerequis": [
+    "Connaître les pronoms personnels sujets.",
+    "Savoir former le pluriel des noms."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Complete: « This is ... book. » (it belongs to me)",
+      "options": [
+        "mine",
+        "my",
+        "me",
+        "I"
+      ],
+      "correctIndex": 1,
+      "explanation": "Devant un nom, on emploie l’adjectif possessif my."
+    },
+    {
+      "question": "Which one is correct?",
+      "options": [
+        "That bag is my.",
+        "That bag is mine.",
+        "That bag is me.",
+        "That bag mine is."
+      ],
+      "correctIndex": 1,
+      "explanation": "Sans nom, on emploie le pronom mine."
+    },
+    {
+      "question": "« Awa’s brother » means:",
+      "options": [
+        "le frère d’Awa",
+        "les frères d’Awa",
+        "Awa est un frère",
+        "Awa a des frères"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le génitif ’s indique le possesseur."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Demander à qui, et le génitif",
+      "introduction": [
+        "Dans une salle de classe de Pikine, un cahier traîne sur une table : « À qui est ce cahier ? » L’anglais utilise un mot précis pour cette question, **Whose**, et un petit signe d’apostrophe pour dire « le cahier d’Awa ». Ces deux outils sont à maîtriser avant les possessifs."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Whose : poser la question",
+          "contenu": [
+            "**Whose** signifie « à qui ? ». Il se place devant le nom de l’objet : « **Whose** book is this? » « **Whose** shoes are these? » On répond avec le nom du possesseur et ’s : « It’s **Awa’s** book. » ou simplement « It’s **Awa’s**. » Pour un objet proche, on emploie **this / these** ; pour un objet éloigné, **that / those**.",
+            "Ne confondez pas **Whose** (à qui) et **Who’s** (who is ou who has). « **Who’s** that girl? » signifie « Qui est cette fille ? ». Les deux se prononcent de la même façon, mais seule la forme sans apostrophe devant un nom pose la question de la possession."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Le génitif : ’s et s’",
+          "contenu": [
+            "Pour dire qu’un objet ou une personne appartient à quelqu’un, on ajoute **’s** au nom du possesseur et on place le possesseur **avant** ce qu’il possède : « Moussa**’s** bike » (le vélo de Moussa), « my mother**’s** shop » (la boutique de ma mère), « the teacher**’s** pen » (le stylo du professeur). L’ordre est donc l’inverse du français.",
+            "Si le possesseur est **pluriel** et se termine par -s, on ajoute seulement l’apostrophe : « the students**’** classroom » (la salle des élèves), « my parents**’** house ». Si le pluriel est irrégulier, on ajoute ’s : « the children**’s** toys ». Pour un objet inanimé, on préfère souvent « of » : « the door of the classroom »."
+          ],
+          "tableau": {
+            "titre": "Le génitif",
+            "headers": [
+              "Cas",
+              "Règle",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Un possesseur",
+                "nom + ’s",
+                "Awa’s brother"
+              ],
+              [
+                "Plusieurs possesseurs en -s",
+                "nom + ’",
+                "the teachers’ room"
+              ],
+              [
+                "Pluriel irrégulier",
+                "nom + ’s",
+                "the children’s toys"
+              ],
+              [
+                "Objet inanimé",
+                "the … of the …",
+                "the door of the classroom"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "5a-08-possession"
+      ]
+    },
+    {
+      "titre": "Adjectifs et pronoms possessifs",
+      "introduction": [
+        "Pour éviter de répéter le nom du possesseur, on emploie des mots à sa place. L’anglais en a deux séries, selon que le nom de l’objet suit ou non."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Les adjectifs possessifs",
+          "contenu": [
+            "Les **adjectifs possessifs** se placent **devant un nom** : **my** (mon, ma, mes), **your** (ton, ta, tes ; votre, vos), **his** (son, sa, ses : un homme), **her** (son, sa, ses : une femme), **its** (son, sa : un objet ou un animal), **our** (notre, nos), **their** (leur, leurs). Ils ne changent pas avec le nom : « my book », « my books ».",
+            "L’accord se fait avec le **possesseur**, non avec l’objet possédé. « Moussa loves **his** mother » (la mère de Moussa) ; « Awa loves **her** mother » (la mère d’Awa). En français, « sa mère » ne distingue pas le possesseur ; en anglais, il faut choisir entre his et her selon que le possesseur est un garçon ou une fille."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Les pronoms possessifs",
+          "contenu": [
+            "Les **pronoms possessifs** s’emploient **seuls**, sans nom derrière, pour remplacer « adjectif + nom » : **mine** (le mien), **yours** (le tien, le vôtre), **his** (le sien, à lui), **hers** (le sien, à elle), **ours** (le nôtre), **theirs** (le leur). « This pen is **mine**. » « Is that bag **yours**? — No, it’s **hers**. »",
+            "Le pronom **his** a la même forme que l’adjectif : « This is his bag » et « This bag is his ». Les autres pronoms se forment en général en ajoutant -s à l’adjectif : your → yours, her → hers, our → ours, their → theirs. Seul **mine** fait exception et ne se termine pas par -s. Les pronoms possessifs ne prennent **jamais d’apostrophe** : on écrit « yours », jamais « your’s ».",
+            "On emploie souvent un pronom pour éviter une répétition : « My bag is red and yours is green » plutôt que « My bag is red and your bag is green ». On l’emploie aussi dans la construction « a friend of mine » (un de mes amis) : « Awa is a friend of mine. »"
+          ],
+          "attention": "Méthode et pièges fréquents : avec un nom derrière, on emploie l’adjectif (my book) ; sans nom, on emploie le pronom (the book is mine). L’adjectif s’accorde avec le possesseur : his pour un garçon, her pour une fille, même si l’objet est féminin en français. Ne confondez pas its (adjectif possessif, sans apostrophe) et it’s (it is). Les pronoms possessifs n’ont pas d’apostrophe : yours, hers, ours, theirs."
+        }
+      ]
+    },
+    {
+      "titre": "Dire à qui appartient un objet",
+      "introduction": [
+        "Il reste à mettre ces outils ensemble dans de petits dialogues et de courts textes, comme on le fait en classe et à l’examen."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Un dialogue sur des objets perdus",
+          "contenu": [
+            "Un dialogue typique au CEM : « Whose bag is this? — I think it’s Fatou’s. — No, it’s not hers. Hers is blue. — Is it yours, Ibrahima? — Yes, it’s mine! Thank you. » Le dialogue emploie Whose, le génitif et les pronoms possessifs. On y retrouve la logique des adjectifs et des pronoms.",
+            "Pour décrire sa famille, on emploie les adjectifs possessifs : « My father is a teacher. His school is in Dakar. My mother sells vegetables. Her stall is at the market. Our house is in Médina. » Dans ces phrases, his et her se rapportent au père et à la mère."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Choisir adjectif ou pronom",
+              "enonce": "Complétez avec my, mine, her ou hers : 1) This is ... pen. 2) This pen is ... 3) Awa lost ... bag. 4) That bag is ...",
+              "etapes": [
+                "1) Un nom suit (pen) : adjectif, donc my.",
+                "2) Aucun nom ne suit : pronom, donc mine.",
+                "3) Le possesseur est Awa, une fille, et un nom suit : her bag.",
+                "4) Aucun nom ne suit et le possesseur est une fille : hers."
+              ],
+              "conclusion": "« This is my pen. This pen is mine. Awa lost her bag. That bag is hers. »"
+            }
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Parler de sa famille et de ses affaires",
+          "contenu": [
+            "Pour présenter ses affaires, on emploie « I have got » et les possessifs : « I have got a dictionary. It’s mine. My sister has got a calculator. It’s hers. » Pour comparer : « Your bag is bigger than mine. »",
+            "Pour rédiger, on vérifie à chaque possessif : le possesseur est-il un garçon, une fille, un objet, plusieurs personnes ? Et un nom suit-il, oui ou non ? Ces deux questions suffisent à choisir la bonne forme.",
+            "Au marché de Kaolack ou de Thiès, on entend ces phrases tous les jours : « Whose basket is this? — It’s my aunt’s. » « Is this stall yours? — No, it’s my uncle’s. His stall is next to ours. » Pour s’entraîner, on décrit les objets de la salle de classe en précisant à chaque fois à qui ils appartiennent : « The chalk is the teacher’s. The dictionaries are the students’. This exercise book is mine. »"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Le génitif",
+      "enonce": "Écrivez avec ’s ou s’ : 1) le livre de Moussa. 2) la salle des professeurs. 3) les jouets des enfants.",
+      "corrige_etapes": [
+        "1) Moussa’s book : un possesseur, on ajoute ’s.",
+        "2) the teachers’ room : pluriel en -s, on ajoute seulement l’apostrophe.",
+        "3) the children’s toys : pluriel irrégulier, on ajoute ’s."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Adjectifs possessifs",
+      "enonce": "Complétez avec my, your, his, her, our ou their : 1) Moussa loves ... sister. 2) Awa loves ... brother. 3) We love ... school. 4) They love ... teacher.",
+      "corrige_etapes": [
+        "1) his sister : le possesseur est Moussa, un garçon. 2) her brother : Awa est une fille.",
+        "3) our school : nous. 4) their teacher : ils.",
+        "L’adjectif s’accorde avec le possesseur, non avec l’objet."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Pronoms possessifs",
+      "enonce": "Remplacez adjectif + nom par un pronom possessif : 1) This is my book : This book is ... 2) That is her bag : That bag is ... 3) These are our pens : These pens are ...",
+      "corrige_etapes": [
+        "1) This book is mine. 2) That bag is hers.",
+        "3) These pens are ours.",
+        "Le pronom remplace adjectif + nom et s’emploie sans nom derrière."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Its ou it’s ?",
+      "enonce": "Complétez avec its ou it’s : 1) The dog wagged ... tail. 2) ... a sunny day. 3) The school has ... own library.",
+      "corrige_etapes": [
+        "1) its tail : adjectif possessif, sans apostrophe.",
+        "2) It’s a sunny day : it is.",
+        "3) its own library : adjectif possessif."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Questions avec Whose",
+      "enonce": "Écrivez la question et la réponse : le cahier appartient à Fatou.",
+      "corrige_etapes": [
+        "Question : Whose exercise book is this?",
+        "Réponse : It’s Fatou’s exercise book, ou simplement It’s Fatou’s.",
+        "Whose se place devant le nom ; la réponse emploie ’s."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Ma famille et mes affaires",
+      "enonce": "Sujet : rédigez un texte de huit phrases sur votre famille et vos affaires de classe. Employez au moins un génitif, un adjectif possessif, un pronom possessif et une phrase avec Whose, en citant un lieu du Sénégal.",
+      "corrige_etapes": [
+        "Modèle : « My father’s shop is in Médina. His customers are friendly. My mother sells fish at the market in Kaolack and her stall is big. This bag is mine and that bag is my sister’s. Whose pen is this? It’s Awa’s. Our school is in Pikine and its library is new. »",
+        "On vérifie : ’s pour le possesseur ; his et her accordés avec le possesseur ; pronom possessif sans nom ; its sans apostrophe.",
+        "Tout texte cohérent qui emploie ces structures est accepté."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "« Whose book is this? » demande :",
+      "options": [
+        "Qui est ce livre ?",
+        "À qui est ce livre ?",
+        "Où est ce livre ?",
+        "Quel livre ?"
+      ],
+      "correctIndex": 1,
+      "explanation": "Whose : à qui."
+    },
+    {
+      "question": "Quel est le génitif correct ?",
+      "options": [
+        "the book of Awa",
+        "Awa’s book",
+        "Awas’ book",
+        "Awa book’s"
+      ],
+      "correctIndex": 1,
+      "explanation": "Possesseur + ’s + objet."
+    },
+    {
+      "question": "« The teachers’ room » désigne :",
+      "options": [
+        "la salle d’un professeur",
+        "la salle des professeurs",
+        "la classe",
+        "le professeur"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pluriel : apostrophe seule."
+    },
+    {
+      "question": "Complétez : « This is ... book. » (le mien)",
+      "options": [
+        "mine",
+        "me",
+        "my",
+        "I"
+      ],
+      "correctIndex": 2,
+      "explanation": "Un nom suit : adjectif my."
+    },
+    {
+      "question": "Complétez : « This book is ... » (le mien)",
+      "options": [
+        "my",
+        "mine",
+        "me",
+        "I"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pas de nom : pronom mine."
+    },
+    {
+      "question": "Complétez : « Awa loves ... mother. »",
+      "options": [
+        "his",
+        "her",
+        "their",
+        "its"
+      ],
+      "correctIndex": 1,
+      "explanation": "Possesseur féminin : her."
+    },
+    {
+      "question": "Quelle forme est correcte ?",
+      "options": [
+        "your’s",
+        "yours",
+        "yours’",
+        "your is"
+      ],
+      "correctIndex": 1,
+      "explanation": "Jamais d’apostrophe au pronom."
+    },
+    {
+      "question": "Complétez : « The dog wagged ... tail. »",
+      "options": [
+        "it’s",
+        "its",
+        "it",
+        "itself"
+      ],
+      "correctIndex": 1,
+      "explanation": "Its : adjectif possessif."
+    },
+    {
+      "question": "« It’s » signifie :",
+      "options": [
+        "son, sa",
+        "it is",
+        "à lui",
+        "sien"
+      ],
+      "correctIndex": 1,
+      "explanation": "It’s est la contraction de it is."
+    },
+    {
+      "question": "« The children’s toys » signifie :",
+      "options": [
+        "les jouets de l’enfant",
+        "les jouets des enfants",
+        "les enfants jouent",
+        "l’enfant du jouet"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pluriel irrégulier : ’s."
+    },
+    {
+      "question": "Quelle réponse convient à « Whose is this? » ?",
+      "options": [
+        "It’s Moussa’s.",
+        "It’s Moussa.",
+        "It Moussa’s.",
+        "Moussas it."
+      ],
+      "correctIndex": 0,
+      "explanation": "Possesseur + ’s."
+    }
+  ],
+  "fiche_memo": [
+    "Whose + nom ? : à qui. Réponse : possesseur + ’s.",
+    "Génitif : Awa’s book ; the teachers’ room ; the children’s toys.",
+    "Adjectifs : my, your, his, her, its, our, their ; devant un nom.",
+    "Pronoms : mine, yours, his, hers, ours, theirs ; seuls, sans apostrophe.",
+    "His pour un garçon, her pour une fille : on accorde avec le possesseur.",
+    "Its (possessif) ≠ it’s (it is)."
+  ],
+  "lexique": [
+    {
+      "terme": "Whose",
+      "definition": "À qui."
+    },
+    {
+      "terme": "Own",
+      "definition": "Propre ; posséder."
+    },
+    {
+      "terme": "Belong to",
+      "definition": "Appartenir à."
+    },
+    {
+      "terme": "Lost",
+      "definition": "Perdu."
+    },
+    {
+      "terme": "Bag",
+      "definition": "Sac."
+    },
+    {
+      "terme": "Pen",
+      "definition": "Stylo."
+    },
+    {
+      "terme": "Exercise book",
+      "definition": "Cahier."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Mot",
+      "front": "Que signifie Whose ?",
+      "back": "À qui."
+    },
+    {
+      "tag": "Règle",
+      "front": "Génitif d’un possesseur ?",
+      "back": "Nom + ’s : Awa’s book."
+    },
+    {
+      "tag": "Règle",
+      "front": "Génitif d’un pluriel en -s ?",
+      "back": "Apostrophe seule : the teachers’ room."
+    },
+    {
+      "tag": "Règle",
+      "front": "Adjectif ou pronom ?",
+      "back": "Adjectif devant un nom, pronom seul."
+    },
+    {
+      "tag": "Piège",
+      "front": "Her ou his ?",
+      "back": "Selon le possesseur, pas l’objet."
+    },
+    {
+      "tag": "Piège",
+      "front": "Its ou it’s ?",
+      "back": "Its : possessif ; it’s : it is."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : Loisirs, objets et métiers",
+  "resume_court": "Dire à qui appartient un objet avec Whose, le génitif ’s et s’, les adjectifs possessifs devant un nom et les pronoms possessifs employés seuls, sans confondre his et her, ni its et it’s.",
+  "schemas": [
+    {
+      "id": "5a-08-possession",
+      "titre": "Schéma : Whose, génitif, adjectifs et pronoms possessifs",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la possession : Whose pour demander à qui, le génitif ’s et s’ pour le possesseur, les adjectifs possessifs devant un nom et les pronoms possessifs seuls\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Dire à qui appartient un objet</text>\n  <rect x=\"20\" y=\"40\" width=\"325\" height=\"95\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"182\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Whose + nom ?</text>\n  <text x=\"182\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Whose bag is this ?</text>\n  <text x=\"182\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">It’s Awa’s bag. / It’s Awa’s.</text>\n  <rect x=\"375\" y=\"40\" width=\"325\" height=\"95\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"537\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Génitif : ’s ou s’</text>\n  <text x=\"537\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Moussa’s book (un possesseur)</text>\n  <text x=\"537\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">the teachers’ room (plusieurs)</text>\n  <rect x=\"20\" y=\"160\" width=\"325\" height=\"150\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"182\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Adjectif : devant un nom</text>\n  <text x=\"182\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">my  your  his  her  its</text><text x=\"182\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">our  your  their</text>\n  <text x=\"182\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">This is my pen.</text><text x=\"182\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Her brother is tall.</text>\n  <rect x=\"375\" y=\"160\" width=\"325\" height=\"150\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"537\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Pronom : seul, sans nom</text>\n  <text x=\"537\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">mine  yours  his  hers</text><text x=\"537\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">ours  yours  theirs</text>\n  <text x=\"537\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">This pen is mine.</text><text x=\"537\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">That bag is hers.</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Whose pose la question de la possession ; le génitif ’s répond."
+        },
+        {
+          "num": 2,
+          "label": "L’adjectif possessif se place devant un nom ; il s’accorde avec le possesseur."
+        },
+        {
+          "num": 3,
+          "label": "Le pronom possessif s’emploie seul, sans nom et sans apostrophe."
+        }
+      ]
+    }
+  ]
+}

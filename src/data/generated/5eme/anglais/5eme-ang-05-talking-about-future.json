@@ -1,0 +1,477 @@
+{
+  "id": "5eme-ang-05-talking-about-future",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 5,
+  "titre_chapitre": "Talking about the future : will, going to and plans",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Former et employer will et won’t.",
+    "Former et employer be going to.",
+    "Employer le présent continu pour un projet arrangé.",
+    "Choisir la bonne forme selon le contexte."
+  ],
+  "prerequis": [
+    "Connaître le présent continu.",
+    "Savoir conjuguer be à toutes les personnes."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Which form is correct?",
+      "options": [
+        "She will goes.",
+        "She will go.",
+        "She wills go.",
+        "She will to go."
+      ],
+      "correctIndex": 1,
+      "explanation": "Will est suivi de l’infinitif sans to."
+    },
+    {
+      "question": "« Look at those clouds! It ... rain. »",
+      "options": [
+        "will",
+        "is going to",
+        "goes to",
+        "rains"
+      ],
+      "correctIndex": 1,
+      "explanation": "Une preuve visible : be going to."
+    },
+    {
+      "question": "What is the negative of « I will help »?",
+      "options": [
+        "I don’t will help.",
+        "I willn’t help.",
+        "I won’t help.",
+        "I not will help."
+      ],
+      "correctIndex": 2,
+      "explanation": "La négation de will est won’t."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Will : décisions, prévisions et promesses",
+      "introduction": [
+        "L’anglais n’a pas un futur unique : il dispose de plusieurs formes, qui expriment des nuances différentes. Choisir la bonne forme est une compétence essentielle de l’expression écrite. Commençons par **will**, la forme la plus simple."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Former le futur avec will",
+          "contenu": [
+            "Le futur avec **will** se forme avec **will + infinitif sans to**, à toutes les personnes : « I **will** study. » « She **will** come. » « They **will** win. » On emploie souvent la forme contractée : I**’ll**, you**’ll**, he**’ll**, she**’ll**, we**’ll**, they**’ll**. La négation est **will not** ou **won’t** : « He **won’t** be late. »",
+            "Pour la question, on met will devant le sujet : « **Will** you help me? — Yes, I will. / No, I won’t. » La réponse courte reprend will ou won’t. Attention : on n’écrit jamais « she wills » ni « will to go »."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Quand employer will",
+          "contenu": [
+            "On emploie **will** dans trois cas. D’abord pour une **décision prise sur le moment** : « The phone is ringing. I’ll answer it! » Ensuite pour une **prévision** fondée sur une opinion : « I think it will be hot tomorrow in Kaolack. » Enfin pour une **promesse** ou une offre : « I’ll help you with your homework. »",
+            "Les verbes d’opinion et les adverbes comme **probably**, **perhaps**, **I think**, **I’m sure** accompagnent souvent will : « I think he will pass the exam. » « We will probably go to Saint-Louis next month. » Ces repères signalent une prévision, pas un projet déjà arrangé."
+          ],
+          "tableau": {
+            "titre": "Les trois formes du futur",
+            "headers": [
+              "Forme",
+              "Emploi",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "will + verbe",
+                "Décision sur le moment, prévision, promesse",
+                "I’ll open the window. It will be sunny."
+              ],
+              [
+                "be going to + verbe",
+                "Intention déjà décidée, preuve visible",
+                "I’m going to visit my aunt. It’s going to rain."
+              ],
+              [
+                "présent continu",
+                "Rendez-vous arrangé avec heure ou lieu",
+                "I’m meeting Awa at five."
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "5a-05-futur"
+      ]
+    },
+    {
+      "titre": "Be going to et le présent continu",
+      "introduction": [
+        "Les deux autres formes du futur parlent de projets : l’un est une intention, l’autre est un arrangement précis. Elles se construisent à partir de verbes que vous connaissez déjà."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Be going to : intentions et preuves",
+          "contenu": [
+            "On forme **be going to** avec **be conjugué + going to + infinitif** : « I **am going to** study. » « She **is going to** travel. » « They **are going to** play. » La négation place not après be : « He **isn’t going to** come. » La question inverse be et le sujet : « **Are** you **going to** buy a phone? »",
+            "On emploie be going to pour une **intention décidée à l’avance** : « I’m going to buy a new bag next week. » On l’emploie aussi pour une **prévision fondée sur une preuve visible** : « Look at the sky! It’s going to rain. » « Be careful! You’re going to fall. » Dans ces phrases, la cause est déjà là, au moment où l’on parle."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Le présent continu pour un arrangement",
+          "contenu": [
+            "Pour un **rendez-vous arrangé**, avec une heure, un lieu ou une personne précise, on emploie le **présent continu** avec un repère de futur : « I’m meeting my cousin at five o’clock. » « We’re playing football on Sunday. » « She’s travelling to Ziguinchor tomorrow. » Ici, le présent continu a une valeur de futur, car la personne a déjà organisé la chose.",
+            "Comparez : « I’m going to visit my uncle » (j’en ai l’intention) et « I’m visiting my uncle on Saturday » (c’est arrangé pour samedi). Dans la pratique, la différence est mince et les deux formes sont souvent possibles ; mais le présent continu exige un arrangement concret, ce qui n’est pas le cas de will."
+          ],
+          "attention": "Méthode et pièges fréquents : après will, on emploie l’infinitif sans to (will go, jamais will to go) et le verbe ne prend pas de -s. Pour une décision sur le moment, choisissez will ; pour une preuve visible, choisissez be going to ; pour un rendez-vous précis, choisissez le présent continu. Dans une subordonnée de temps ou de condition (when, if, as soon as), on n’emploie pas will mais le présent : « When it rains, we stay at home. » Et n’oubliez pas be dans be going to : « I going to » est incorrect, on écrit « I’m going to »."
+        },
+        {
+          "numero": "2.3",
+          "titre": "Les repères de temps du futur",
+          "contenu": [
+            "Pour situer l’action dans l’avenir, on emploie des repères : **tomorrow** (demain), **tonight** (ce soir), **next week** (la semaine prochaine), **next month**, **next year**, **in two days** (dans deux jours), **soon** (bientôt), **later** (plus tard), **this weekend**. « Next year, I will be in 4ème. » « We are going to travel in August. »",
+            "Ces repères se placent soit au début, soit à la fin de la phrase. Avec **in**, on indique le délai : « The match will start in ten minutes. » Avec **next**, on désigne la période suivante : « next Saturday », jamais « the next Saturday »."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Choisir la forme du futur",
+              "enonce": "Choisissez will, be going to ou le présent continu : 1) « Look! The bus is coming and he is running. He ... (miss) it. » 2) « I ... (see) the dentist on Friday at nine; I have an appointment. » 3) « Oh, there is no sugar. I ... (buy) some. »",
+              "etapes": [
+                "1) Preuve visible : he is going to miss it.",
+                "2) Rendez-vous arrangé avec heure : I’m seeing the dentist on Friday at nine.",
+                "3) Décision sur le moment : I’ll buy some."
+              ],
+              "conclusion": "Preuve visible : be going to ; rendez-vous arrangé : présent continu ; décision spontanée : will."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Parler de ses projets",
+      "introduction": [
+        "On met maintenant les trois formes en situation : parler de ses vacances, de ses études, de ses projets, ce qui est très fréquent en expression écrite."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Mes projets de vacances",
+          "contenu": [
+            "Un petit texte de projets pourrait être : « Next month, I’m going to visit my grandparents in Ziguinchor. We’re travelling by bus on Friday at six in the morning. I think the journey will be long but I’ll sleep a lot. I’m going to help my grandmother on the farm and I’ll bring some mangoes back to Dakar. » Ce texte utilise les trois formes dans leur emploi propre.",
+            "Pour poser des questions sur les projets de quelqu’un : « What are you going to do this weekend? » « Are you travelling next week? » « Will you come to the party? » Les réponses courtes reprennent le même auxiliaire : « Yes, I am. » « No, I’m not. » « Yes, I will. »"
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Les prévisions et les promesses",
+          "contenu": [
+            "Pour les prévisions, on emploie will avec **I think** et **probably** : « I think Senegal will win the match. » On l’emploie aussi pour des faits qui arrivent mécaniquement : « Tomorrow will be Saturday. » Pour les promesses : « I promise I will study hard. » « I won’t forget. »",
+            "Pour le texte d’examen, on veille à varier les formes et à ne pas mettre will partout. Un bon texte mêle will pour les prévisions, be going to pour les intentions et le présent continu pour les rendez-vous."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Former le futur avec will",
+      "enonce": "Mettez au futur avec will : 1) She helps her mother. 2) We do not play today. 3) They win the match.",
+      "corrige_etapes": [
+        "1) She will help her mother. 2) We won’t play today.",
+        "3) They will win the match.",
+        "Will est suivi de l’infinitif sans to, sans -s à la troisième personne."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Be going to",
+      "enonce": "Écrivez avec be going to : 1) I / buy a bike. 2) she / not travel. 3) you / study tonight ? (question)",
+      "corrige_etapes": [
+        "1) I am going to buy a bike. 2) She isn’t going to travel.",
+        "3) Are you going to study tonight?",
+        "On conjugue be : am, is, are, puis going to et l’infinitif."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Les repères de temps",
+      "enonce": "Complétez avec tomorrow, next week, in two days ou tonight : 1) The exam is ... (le lendemain). 2) We travel ... (dans la semaine suivante). 3) The match starts ... (dans deux jours).",
+      "corrige_etapes": [
+        "1) The exam is tomorrow. 2) We travel next week.",
+        "3) The match starts in two days.",
+        "In indique un délai ; next désigne la période suivante."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Choisir la forme",
+      "enonce": "Choisissez will, be going to ou le présent continu : 1) « Look at that car! It ... crash. » 2) « I ... my cousin at 5 p.m. tomorrow. » 3) « It’s cold. I ... close the window. »",
+      "corrige_etapes": [
+        "1) It is going to crash : preuve visible.",
+        "2) I’m meeting my cousin at 5 p.m. tomorrow : rendez-vous arrangé.",
+        "3) I’ll close the window : décision sur le moment."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Corriger les erreurs",
+      "enonce": "Corrigez : 1) I will to go. 2) She wills come. 3) I going to study. 4) He doesn’t will help.",
+      "corrige_etapes": [
+        "1) I will go : pas de to après will. 2) She will come : will ne prend pas de -s.",
+        "3) I’m going to study : il faut be devant going to.",
+        "4) He won’t help : la négation de will est won’t."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Mes projets pour l’an prochain",
+      "enonce": "Sujet : rédigez un texte de huit phrases sur vos projets pour l’an prochain en 4ème. Employez au moins une fois will, be going to et le présent continu, avec des repères de temps, et citez un lieu du Sénégal.",
+      "corrige_etapes": [
+        "Modèle : « Next year, I will be in 4ème. I think the lessons will be harder. I’m going to study every evening. I’m going to join the football club. Next month, I’m visiting my uncle in Thiès. I’ll help him on his farm. I’ll bring some mangoes to Dakar. »",
+        "On vérifie : will + infinitif sans to ; be conjugué devant going to ; présent continu avec un repère précis.",
+        "Tout texte cohérent qui emploie les trois formes dans leur sens est accepté."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle phrase est correcte ?",
+      "options": [
+        "I will to go.",
+        "I will go.",
+        "I wills go.",
+        "I go will."
+      ],
+      "correctIndex": 1,
+      "explanation": "Will + infinitif sans to."
+    },
+    {
+      "question": "« Look at the clouds! It ... rain. »",
+      "options": [
+        "will",
+        "is going to",
+        "rains",
+        "go to"
+      ],
+      "correctIndex": 1,
+      "explanation": "Preuve visible : be going to."
+    },
+    {
+      "question": "« I ... my friend at six. » (rendez-vous arrangé)",
+      "options": [
+        "will meet",
+        "am meeting",
+        "meet",
+        "meeting"
+      ],
+      "correctIndex": 1,
+      "explanation": "Présent continu pour un arrangement."
+    },
+    {
+      "question": "Quelle est la forme négative de « I will go » ?",
+      "options": [
+        "I don’t will go.",
+        "I won’t go.",
+        "I willn’t go.",
+        "I not will go."
+      ],
+      "correctIndex": 1,
+      "explanation": "Won’t."
+    },
+    {
+      "question": "Quelle phrase est correcte ?",
+      "options": [
+        "She going to travel.",
+        "She is going to travel.",
+        "She are going to travel.",
+        "She is go to travel."
+      ],
+      "correctIndex": 1,
+      "explanation": "Be conjugué + going to."
+    },
+    {
+      "question": "Une décision prise sur le moment s’exprime avec :",
+      "options": [
+        "be going to",
+        "will",
+        "le présent simple",
+        "le passé"
+      ],
+      "correctIndex": 1,
+      "explanation": "Will pour une décision spontanée."
+    },
+    {
+      "question": "« Next year » signifie :",
+      "options": [
+        "l’année dernière",
+        "l’année prochaine",
+        "chaque année",
+        "cette année"
+      ],
+      "correctIndex": 1,
+      "explanation": "Next year : l’année prochaine."
+    },
+    {
+      "question": "« In two days » signifie :",
+      "options": [
+        "il y a deux jours",
+        "dans deux jours",
+        "pendant deux jours",
+        "tous les deux jours"
+      ],
+      "correctIndex": 1,
+      "explanation": "In + durée : dans."
+    },
+    {
+      "question": "Quelle est la question correcte ?",
+      "options": [
+        "Do you going to study?",
+        "Are you going to study?",
+        "Will you to study?",
+        "You are going study?"
+      ],
+      "correctIndex": 1,
+      "explanation": "Are + sujet + going to."
+    },
+    {
+      "question": "Après « when » dans une phrase au futur, on emploie :",
+      "options": [
+        "will",
+        "le présent",
+        "would",
+        "be going"
+      ],
+      "correctIndex": 1,
+      "explanation": "On n’emploie pas will après when : « When it rains, … »."
+    },
+    {
+      "question": "Quelle réponse courte convient à « Will you come ? » ?",
+      "options": [
+        "Yes, I come.",
+        "Yes, I will.",
+        "Yes, I do.",
+        "Yes, I am."
+      ],
+      "correctIndex": 1,
+      "explanation": "On reprend will."
+    }
+  ],
+  "fiche_memo": [
+    "Will + infinitif sans to ; négation won’t ; décision, prévision, promesse.",
+    "Be going to : be + going to + verbe ; intention décidée ou preuve visible.",
+    "Présent continu : rendez-vous arrangé avec heure ou lieu.",
+    "Repères : tomorrow, tonight, next week, next year, in two days, soon.",
+    "Après when, if, as soon as : le présent, pas will.",
+    "Question : Will you…? Are you going to…? Are you meeting…?"
+  ],
+  "lexique": [
+    {
+      "terme": "Tomorrow",
+      "definition": "Demain."
+    },
+    {
+      "terme": "Tonight",
+      "definition": "Ce soir."
+    },
+    {
+      "terme": "Next week",
+      "definition": "La semaine prochaine."
+    },
+    {
+      "terme": "Soon",
+      "definition": "Bientôt."
+    },
+    {
+      "terme": "Appointment",
+      "definition": "Rendez-vous."
+    },
+    {
+      "terme": "Plan",
+      "definition": "Projet."
+    },
+    {
+      "terme": "Promise",
+      "definition": "Promettre ; promesse."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Règle",
+      "front": "Quand emploie-t-on will ?",
+      "back": "Décision spontanée, prévision, promesse."
+    },
+    {
+      "tag": "Règle",
+      "front": "Quand emploie-t-on be going to ?",
+      "back": "Intention décidée ou preuve visible."
+    },
+    {
+      "tag": "Règle",
+      "front": "Que dit le présent continu au futur ?",
+      "back": "Un rendez-vous déjà arrangé."
+    },
+    {
+      "tag": "Forme",
+      "front": "Négation de will ?",
+      "back": "Won’t."
+    },
+    {
+      "tag": "Piège",
+      "front": "Dit-on « will to go » ?",
+      "back": "Non : will go."
+    },
+    {
+      "tag": "Règle",
+      "front": "Après when et if ?",
+      "back": "Le présent, pas will."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Règles, avenir et santé",
+  "resume_court": "Parler de l’avenir avec will pour les décisions et les prévisions, be going to pour les intentions et les preuves visibles, et le présent continu pour les rendez-vous arrangés, en utilisant les repères de temps appropriés.",
+  "schemas": [
+    {
+      "id": "5a-05-futur",
+      "titre": "Schéma : will, be going to et présent continu",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des trois façons d’exprimer le futur : will pour une décision ou une prévision, be going to pour une intention ou une preuve, présent continu pour un rendez-vous arrangé\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Trois façons de parler du futur</text>\n  <rect x=\"15\" y=\"40\" width=\"220\" height=\"170\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"125\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">will + verbe</text>\n  <text x=\"125\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">décision sur le moment</text><text x=\"125\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">prévision, promesse</text>\n  <text x=\"125\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">I’ll call you later.</text><text x=\"125\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">It will rain tomorrow.</text>\n  <text x=\"125\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">négation : won’t</text>\n  <rect x=\"250\" y=\"40\" width=\"220\" height=\"170\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">be going to + verbe</text>\n  <text x=\"360\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">intention déjà décidée</text><text x=\"360\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">preuve visible</text>\n  <text x=\"360\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">I’m going to buy a book.</text><text x=\"360\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Look at the clouds!</text><text x=\"360\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">It’s going to rain.</text>\n  <rect x=\"485\" y=\"40\" width=\"220\" height=\"170\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"595\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">présent continu</text>\n  <text x=\"595\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">rendez-vous arrangé</text><text x=\"595\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">avec une heure ou un lieu</text>\n  <text x=\"595\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">I’m meeting Awa at 5.</text><text x=\"595\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">We’re playing on Sunday.</text>\n  <rect x=\"15\" y=\"232\" width=\"690\" height=\"70\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Repères de temps : tomorrow, next week, next year, tonight, soon, in two days</text>\n  <text x=\"360\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Après if et when, jamais will : on emploie le présent</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Will exprime une décision spontanée, une prévision ou une promesse."
+        },
+        {
+          "num": 2,
+          "label": "Be going to exprime une intention décidée ou une prévision fondée sur une preuve visible."
+        },
+        {
+          "num": 3,
+          "label": "Le présent continu exprime un rendez-vous déjà arrangé."
+        }
+      ]
+    }
+  ]
+}

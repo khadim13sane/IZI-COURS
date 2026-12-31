@@ -1,0 +1,478 @@
+{
+  "id": "5eme-ang-07-sports-leisure",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 7,
+  "titre_chapitre": "Sports and leisure : likes, play, go, do and can",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Exprimer ses goûts avec like, love, enjoy, hate + V-ing.",
+    "Choisir entre play, go et do.",
+    "Exprimer la capacité avec can et can’t.",
+    "Présenter ses loisirs en quelques phrases."
+  ],
+  "prerequis": [
+    "Connaître le présent simple.",
+    "Savoir former le participe en -ing."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Which sentence is correct?",
+      "options": [
+        "I like swim.",
+        "I like swimming.",
+        "I like to swimming.",
+        "I like swims."
+      ],
+      "correctIndex": 1,
+      "explanation": "Like est suivi de la forme en -ing."
+    },
+    {
+      "question": "Which verb goes with « football » ?",
+      "options": [
+        "do",
+        "go",
+        "play",
+        "make"
+      ],
+      "correctIndex": 2,
+      "explanation": "On dit play football."
+    },
+    {
+      "question": "What is the negative of « He can swim » ?",
+      "options": [
+        "He doesn’t can swim.",
+        "He can’t swim.",
+        "He not can swim.",
+        "He cans’t swim."
+      ],
+      "correctIndex": 1,
+      "explanation": "La négation de can est can’t ou cannot."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Exprimer ses goûts",
+      "introduction": [
+        "Les loisirs occupent une grande place dans la vie des collégiens : football dans la rue, lutte les week-ends, tournois navétanes en été. Pour en parler en anglais, il faut savoir dire ce que l’on aime, ce que l’on déteste, et à quel sport on joue."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Like, love, enjoy, hate + verbe en -ing",
+          "contenu": [
+            "Pour exprimer ses goûts, on emploie **like** (aimer), **love** (adorer), **enjoy** (prendre plaisir à), **don’t like** et **hate** (détester). Quand ces verbes sont suivis d’une action, celle-ci prend la forme en **-ing** : « I **like** play**ing** football. » « She **loves** danc**ing**. » « We **enjoy** swimm**ing** in the sea. » « He **hates** get**ting** up early. »",
+            "On peut aussi dire « I like to play », surtout après like et love, mais la forme en -ing est la plus courante et la plus sûre à l’examen. Avec **enjoy**, seule la forme en -ing est possible : « I enjoy reading » (jamais « I enjoy to read »). Pour la troisième personne du singulier, on ajoute -s au verbe d’opinion : « She **likes** reading. »"
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Poser des questions sur les goûts",
+          "contenu": [
+            "Pour demander ce que quelqu’un aime : « **Do you like** football? — Yes, I do. / No, I don’t. » « **What do you like doing** in your free time? — I like reading and listening to music. » « **What’s** your favourite sport? — My favourite sport is football. » Pour la troisième personne : « **Does** she **like** swimming? — Yes, she does. »",
+            "Pour nuancer, on emploie **quite**, **really**, **very much** : « I really like basketball. » « I don’t like boxing very much. » On peut aussi comparer : « I prefer football to basketball » (je préfère le football au basket-ball)."
+          ],
+          "attention": "Méthode et pièges fréquents : après like, love, enjoy et hate, le verbe prend -ing (I enjoy reading, jamais I enjoy read). Pour un sport de balle ou un jeu, on dit play (play football) ; pour une activité en -ing, on dit go (go swimming) ; pour les arts martiaux, la gymnastique et la lutte, on dit do (do wrestling). Après can et can’t, on emploie l’infinitif sans to et on n’ajoute pas de -s (she can swim, jamais she cans)."
+        }
+      ],
+      "schema_ids": [
+        "5a-07-loisirs"
+      ]
+    },
+    {
+      "titre": "Play, go et do",
+      "introduction": [
+        "En français, on dit « faire du football », « faire de la natation » et « faire de la lutte » : un seul verbe. En anglais, le verbe change selon le type d’activité. Il faut donc apprendre ces associations par groupes."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Play : les jeux et les sports d’équipe",
+          "contenu": [
+            "On emploie **play** pour les **jeux** et les **sports de balle ou d’équipe**, sans article : **play football**, **play basketball**, **play volleyball**, **play tennis**, **play cards**, **play draughts** (jeu de dames). Pour un instrument de musique, on met l’article **the** : **play the guitar**, **play the drums**, **play the piano**.",
+            "Une conversation typique : « Do you play football? — Yes, I play every Saturday with my friends in Pikine. » On peut ajouter le lieu (at the stadium, in the street), le moment (on Sundays, after school) et la fréquence (twice a week)."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Go : les activités en -ing",
+          "contenu": [
+            "On emploie **go** + verbe en **-ing** pour les activités que l’on pratique en se déplaçant ou en extérieur : **go swimming** (nager), **go fishing** (pêcher), **go running** (courir), **go cycling** (faire du vélo), **go shopping** (faire des courses), **go dancing**. « On Sundays, we go swimming at Ngor beach. » « He goes fishing with his father in Joal. »",
+            "Au présent simple, go devient **goes** à la troisième personne : « She goes shopping every week. » Pour une question : « Do you go swimming in summer? »"
+          ]
+        },
+        {
+          "numero": "2.3",
+          "titre": "Do : les arts martiaux et la lutte",
+          "contenu": [
+            "On emploie **do** pour les activités individuelles sans balle, surtout les **arts martiaux** et la **gymnastique** : **do judo**, **do karate**, **do gymnastics**, **do yoga**, et pour la lutte sénégalaise : **do wrestling**. « My brother does wrestling at the arena in Pikine. » Le mot « laamb » (la lutte traditionnelle) peut être expliqué en anglais comme « traditional Senegalese wrestling ».",
+            "Le verbe do devient **does** à la troisième personne : « She does gymnastics. » Pour les questions et les négations, il joue le rôle d’auxiliaire : « Does he do judo? — No, he doesn’t. »"
+          ],
+          "tableau": {
+            "titre": "Play, go ou do ?",
+            "headers": [
+              "Verbe",
+              "Type d’activité",
+              "Exemples"
+            ],
+            "rows": [
+              [
+                "play",
+                "Jeux, sports de balle, instruments",
+                "play football, play cards, play the guitar"
+              ],
+              [
+                "go + -ing",
+                "Activités de déplacement ou de plein air",
+                "go swimming, go fishing, go running"
+              ],
+              [
+                "do",
+                "Arts martiaux, gymnastique, lutte",
+                "do wrestling, do judo, do gymnastics"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Can et can’t : la capacité",
+      "introduction": [
+        "Pour dire ce que l’on sait faire, ce que l’on peut faire ou ce qui est permis, on emploie le verbe modal **can**. Il suit les mêmes règles que must et should : pas de -s et infinitif sans to."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Former can et can’t",
+          "contenu": [
+            "**Can** + infinitif sans to : « I **can** swim. » « She **can** play the guitar. » La négation est **can’t** (ou cannot, jamais « can not » séparé à l’écrit courant) : « He **can’t** dance. » La question inverse le modal : « **Can** you ride a bike? — Yes, I can. / No, I can’t. » Au passé, on emploie **could** : « When I was six, I could swim. »",
+            "Can sert à trois choses : exprimer une **capacité** (I can swim), une **possibilité** (We can go to the beach on Sunday) et demander ou donner une **permission** (Can I borrow your pen? — Yes, you can). Pour être plus poli, on emploie **could** ou **may** : « Could I use your phone, please? »"
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Présenter ses loisirs",
+          "contenu": [
+            "Un petit texte sur ses loisirs pourrait être : « My name is Moussa. I love playing football and I play every Saturday in my neighbourhood. I also enjoy going swimming at Ngor beach on Sundays. My brother does wrestling and I like watching the matches with him. I can’t dance but I can play the drums. »",
+            "Ce texte utilise like et love + -ing, play, go, do et can. Pour qu’il soit complet, on y ajoute des repères de temps (every Saturday, on Sundays) et des opinions (I really like…)."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Choisir play, go ou do",
+              "enonce": "Complétez avec play, go ou do : 1) I ... football. 2) She ... swimming. 3) He ... judo. 4) They ... cards.",
+              "etapes": [
+                "Football est un sport de balle : play football.",
+                "Swimming est une activité en -ing : go swimming.",
+                "Le judo est un art martial : do judo.",
+                "Les cartes sont un jeu : play cards."
+              ],
+              "conclusion": "« I play football. She goes swimming. He does judo. They play cards. »"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Forme en -ing",
+      "enonce": "Complétez avec la forme correcte : 1) I like (swim) ... 2) She enjoys (read) ... 3) We hate (get up) ... early.",
+      "corrige_etapes": [
+        "1) I like swimming (on double le m). 2) She enjoys reading.",
+        "3) We hate getting up early (on double le t).",
+        "Après like, enjoy et hate, le verbe prend -ing."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Play, go ou do",
+      "enonce": "Complétez : 1) He ... wrestling. 2) We ... basketball. 3) She ... fishing. 4) I ... the guitar.",
+      "corrige_etapes": [
+        "1) does wrestling : la lutte est une activité sans balle, avec do.",
+        "2) play basketball : sport de balle. 3) goes fishing : activité en -ing.",
+        "4) play the guitar : instrument, avec l’article the."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Can et can’t",
+      "enonce": "Écrivez les phrases : 1) I / swim (affirmatif). 2) he / dance (négatif). 3) you / ride a bike ? (question)",
+      "corrige_etapes": [
+        "1) I can swim. 2) He can’t dance.",
+        "3) Can you ride a bike?",
+        "Can ne prend pas de -s et se place devant le sujet dans la question."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Poser des questions",
+      "enonce": "Écrivez la question pour chaque réponse : 1) « Yes, I do. » (like football) 2) « No, she doesn’t. » (like swimming) 3) « Yes, he can. » (play the drums)",
+      "corrige_etapes": [
+        "1) Do you like football? On reprend do dans la réponse courte « Yes, I do ».",
+        "2) Does she like swimming? À la troisième personne, on emploie does, et like perd son -s.",
+        "3) Can he play the drums? Can se place devant le sujet, et la réponse courte reprend can."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Corriger les erreurs",
+      "enonce": "Corrigez : 1) I enjoy to read. 2) She cans swim. 3) He plays wrestling. 4) We go to swim.",
+      "corrige_etapes": [
+        "1) I enjoy reading : après enjoy, on emploie -ing.",
+        "2) She can swim : can ne prend pas de -s. 3) He does wrestling : la lutte prend do.",
+        "4) We go swimming : go + verbe en -ing."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Mes loisirs",
+      "enonce": "Sujet : rédigez un texte de huit phrases sur vos loisirs. Employez like et love + -ing, play, go, do et can, et citez un lieu du Sénégal (une plage, un stade, une arène).",
+      "corrige_etapes": [
+        "Modèle : « I love playing football. I play every Saturday at the stadium in Thiès. I also like going swimming at Saly beach. My cousin does wrestling and I enjoy watching him. I can’t dance, but I can play the guitar. »",
+        "On vérifie : -ing après like, love, enjoy ; play, go, do bien choisis ; can + infinitif sans to.",
+        "Tout texte cohérent qui emploie ces structures est accepté."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle phrase est correcte ?",
+      "options": [
+        "I enjoy to read.",
+        "I enjoy reading.",
+        "I enjoy read.",
+        "I enjoy reads."
+      ],
+      "correctIndex": 1,
+      "explanation": "Enjoy + -ing."
+    },
+    {
+      "question": "« Football » se construit avec :",
+      "options": [
+        "do",
+        "go",
+        "play",
+        "make"
+      ],
+      "correctIndex": 2,
+      "explanation": "Play football."
+    },
+    {
+      "question": "« Swimming » se construit avec :",
+      "options": [
+        "play",
+        "go",
+        "do",
+        "make"
+      ],
+      "correctIndex": 1,
+      "explanation": "Go swimming."
+    },
+    {
+      "question": "« Wrestling » se construit avec :",
+      "options": [
+        "play",
+        "go",
+        "do",
+        "have"
+      ],
+      "correctIndex": 2,
+      "explanation": "Do wrestling."
+    },
+    {
+      "question": "Quelle phrase est correcte ?",
+      "options": [
+        "She cans swim.",
+        "She can swims.",
+        "She can swim.",
+        "She can to swim."
+      ],
+      "correctIndex": 2,
+      "explanation": "Can + infinitif sans to."
+    },
+    {
+      "question": "Quelle est la négation de « I can dance » ?",
+      "options": [
+        "I don’t can dance.",
+        "I can’t dance.",
+        "I not can dance.",
+        "I cans’t dance."
+      ],
+      "correctIndex": 1,
+      "explanation": "Can’t."
+    },
+    {
+      "question": "Pour un instrument, on dit :",
+      "options": [
+        "play guitar",
+        "play the guitar",
+        "do the guitar",
+        "go the guitar"
+      ],
+      "correctIndex": 1,
+      "explanation": "Play the + instrument."
+    },
+    {
+      "question": "Quelle question est correcte ?",
+      "options": [
+        "Do you can swim?",
+        "Can you swim?",
+        "You can swim?",
+        "Does you can swim?"
+      ],
+      "correctIndex": 1,
+      "explanation": "Can en tête."
+    },
+    {
+      "question": "Le passé de « can » est :",
+      "options": [
+        "canned",
+        "could",
+        "cans",
+        "canned to"
+      ],
+      "correctIndex": 1,
+      "explanation": "Could."
+    },
+    {
+      "question": "Quelle phrase est correcte ?",
+      "options": [
+        "He do judo.",
+        "He does judo.",
+        "He doing judo.",
+        "He dos judo."
+      ],
+      "correctIndex": 1,
+      "explanation": "Troisième personne : does."
+    },
+    {
+      "question": "« I prefer football to basketball » signifie :",
+      "options": [
+        "Je préfère le football au basket-ball.",
+        "Je déteste le football.",
+        "Je joue au basket-ball.",
+        "Je regarde le football."
+      ],
+      "correctIndex": 0,
+      "explanation": "Prefer … to… : préférer à."
+    }
+  ],
+  "fiche_memo": [
+    "Like, love, enjoy, hate + verbe en -ing.",
+    "Play : jeux, sports de balle (play football) ; play the + instrument.",
+    "Go + -ing : go swimming, go fishing, go shopping.",
+    "Do : arts martiaux, gymnastique, lutte (do wrestling, do judo).",
+    "Can / can’t + infinitif sans to ; passé could.",
+    "Question : Do you like…? Can you…? What’s your favourite sport ?"
+  ],
+  "lexique": [
+    {
+      "terme": "Hobby",
+      "definition": "Loisir."
+    },
+    {
+      "terme": "Wrestling",
+      "definition": "Lutte."
+    },
+    {
+      "terme": "Match",
+      "definition": "Match, rencontre."
+    },
+    {
+      "terme": "Beach",
+      "definition": "Plage."
+    },
+    {
+      "terme": "Team",
+      "definition": "Équipe."
+    },
+    {
+      "terme": "Free time",
+      "definition": "Temps libre."
+    },
+    {
+      "terme": "Favourite",
+      "definition": "Préféré."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Règle",
+      "front": "Quelle forme après enjoy ?",
+      "back": "Le verbe en -ing."
+    },
+    {
+      "tag": "Règle",
+      "front": "Quel verbe avec football ?",
+      "back": "Play."
+    },
+    {
+      "tag": "Règle",
+      "front": "Quel verbe avec swimming ?",
+      "back": "Go."
+    },
+    {
+      "tag": "Règle",
+      "front": "Quel verbe avec wrestling ?",
+      "back": "Do."
+    },
+    {
+      "tag": "Piège",
+      "front": "Dit-on « she cans » ?",
+      "back": "Non : she can."
+    },
+    {
+      "tag": "Formule",
+      "front": "Comment demander « Que préfères-tu ? »",
+      "back": "What’s your favourite sport ?"
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : Loisirs, objets et métiers",
+  "resume_court": "Parler de ses goûts avec like, love, enjoy et hate suivis d’un verbe en -ing, choisir entre play, go et do selon l’activité, exprimer la capacité avec can et can’t, et présenter ses loisirs et sa passion pour un sport.",
+  "schemas": [
+    {
+      "id": "5a-07-loisirs",
+      "titre": "Schéma : goûts, play, go, do et can",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des loisirs : like, love, enjoy et hate suivis d’un verbe en -ing, play pour les jeux de balle, go pour les activités en -ing, do pour les arts martiaux et la lutte, can et can’t pour la capacité\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Parler de ses loisirs</text>\n  <rect x=\"20\" y=\"40\" width=\"325\" height=\"105\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"182\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">like / love / enjoy / hate + V-ing</text>\n  <text x=\"182\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">I love swimming.</text>\n  <text x=\"182\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">She hates getting up early.</text>\n  <text x=\"182\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">We enjoy playing football.</text>\n  <rect x=\"375\" y=\"40\" width=\"325\" height=\"105\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"537\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">can / can’t + verbe</text>\n  <text x=\"537\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">capacité ou permission</text>\n  <text x=\"537\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">I can swim.  He can’t dance.</text>\n  <text x=\"537\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Can you play the guitar ?</text>\n  <rect x=\"20\" y=\"170\" width=\"215\" height=\"140\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"127\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">play + jeu</text>\n  <text x=\"127\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">play football</text><text x=\"127\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">play basketball</text><text x=\"127\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">play cards</text><text x=\"127\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">play the guitar</text>\n  <rect x=\"252\" y=\"170\" width=\"215\" height=\"140\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">go + V-ing</text>\n  <text x=\"360\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">go swimming</text><text x=\"360\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">go fishing</text><text x=\"360\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">go running</text><text x=\"360\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">go shopping</text>\n  <rect x=\"485\" y=\"170\" width=\"215\" height=\"140\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"592\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">do + activité</text>\n  <text x=\"592\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">do wrestling</text><text x=\"592\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">do judo</text><text x=\"592\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">do gymnastics</text><text x=\"592\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">do yoga</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Like, love, enjoy et hate sont suivis d’un verbe en -ing."
+        },
+        {
+          "num": 2,
+          "label": "Play pour les jeux et les sports de balle, go pour les activités en -ing, do pour les arts martiaux et la lutte."
+        },
+        {
+          "num": 3,
+          "label": "Can et can’t expriment la capacité, suivis de l’infinitif sans to."
+        }
+      ]
+    }
+  ]
+}
