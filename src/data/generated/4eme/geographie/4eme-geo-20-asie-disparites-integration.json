@@ -249,6 +249,20 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Le riz du thiéboudiène : un produit venu d'Asie",
+      "enonce": "Au Sénégal, une grande partie du riz consommé est importée d'Asie (Inde, Thaïlande, Pakistan, Vietnam...). On suppose que le pays importe $1\\,200\\,000$ tonnes de riz par an au prix moyen de $250\\,000$ FCFA la tonne (valeurs choisies pour l'exercice).\n1) Calcule la valeur des importations de riz en FCFA, puis en milliards de FCFA.\n2) Pourquoi l'Asie est-elle la grande région productrice et exportatrice de riz ?\n3) Le Sénégal est membre de l'UEMOA, qui a une monnaie commune, le franc CFA. L'ASEAN, en Asie du Sud-Est, est surtout une organisation de coopération économique, sans monnaie commune. Quelle différence vois-tu dans leur niveau d'intégration ?\n4) Propose deux moyens de réduire la dépendance du Sénégal au riz importé.",
+      "corrige_etapes": [
+        "1) $1\\,200\\,000 \\times 250\\,000 = 300\\,000\\,000\\,000\\text{ FCFA}$, soit $300$ milliards de FCFA par an.",
+        "2) Les plaines et deltas d'Asie (Gange, Mékong, fleuve Jaune...) reçoivent la mousson et se prêtent à la riziculture inondée ; la main-d'œuvre est nombreuse et la tradition de culture du riz est ancienne.",
+        "3) L'UEMOA est plus intégrée : monnaie commune, union douanière, politiques économiques communes. L'ASEAN favorise le commerce et la coopération, mais ses membres gardent leur propre monnaie et leur indépendance : l'intégration y est plus limitée.",
+        "4) Produire plus de riz local (vallée du fleuve Sénégal, Casamance) en améliorant les aménagements et les semences ; encourager la consommation de céréales locales comme le mil, le sorgho et le maïs.",
+        "Conclusion : l'Asie fournit de nombreux produits aux pays africains, ce qui crée à la fois des échanges et une dépendance."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

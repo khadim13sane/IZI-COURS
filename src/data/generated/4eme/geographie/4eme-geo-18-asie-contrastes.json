@@ -254,6 +254,21 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "La mousson en Inde et l'hivernage au Sénégal",
+      "enonce": "Voici des données arrondies, choisies pour l'exercice, sur les pluies annuelles de deux villes :\n- Mumbai (Inde) : $2\\,400\\text{ mm}$ par an, dont $2\\,160\\text{ mm}$ de juin à septembre.\n- Dakar (Sénégal) : $500\\text{ mm}$ par an, dont $450\\text{ mm}$ de juillet à octobre.\n1) Calcule, pour chaque ville, le pourcentage de la pluie annuelle qui tombe pendant la saison des pluies.\n2) Calcule combien de fois Mumbai reçoit plus de pluie que Dakar.\n3) Explique en deux phrases ce qu'est la mousson en Asie du Sud.\n4) Quel point commun et quelle différence vois-tu entre la mousson indienne et l'hivernage sénégalais ?\n5) Pourquoi la mousson est-elle à la fois une bénédiction et un risque pour les paysans d'Asie ?",
+      "corrige_etapes": [
+        "1) Mumbai : $\\dfrac{2\\,160}{2\\,400} = 0{,}90$, soit $90\\ \\%$. Dakar : $\\dfrac{450}{500} = 0{,}90$, soit $90\\ \\%$.",
+        "2) $2\\,400 \\div 500 = 4{,}8$ : Mumbai reçoit près de $5$ fois plus de pluie que Dakar.",
+        "3) La mousson est un vent saisonnier : en été, il souffle de l'océan Indien vers le continent et apporte de très fortes pluies ; en hiver, il s'inverse et le temps est sec.",
+        "4) Point commun : dans les deux cas, presque toute la pluie tombe en une seule saison, pendant l'été, avec un vent humide venu de l'océan. Différence : la mousson indienne apporte beaucoup plus d'eau que l'hivernage sénégalais, et la saison sèche dure plus longtemps à Dakar.",
+        "5) Elle apporte l'eau nécessaire aux cultures, en particulier au riz, mais si elle est trop forte elle provoque des inondations, et si elle est en retard ou trop faible elle provoque la sécheresse et de mauvaises récoltes.",
+        "Conclusion : le climat de l'Asie est commandé par la mousson, qui rythme les récoltes de centaines de millions de personnes."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

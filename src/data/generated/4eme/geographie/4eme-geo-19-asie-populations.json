@@ -266,6 +266,20 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Densités : Inde, Mongolie et Sénégal",
+      "enonce": "Voici des données arrondies, choisies pour l'exercice :\n- Inde : $1\\,400$ millions d'habitants pour $3{,}3$ millions de $\\text{km}^2$\n- Mongolie : $3{,}4$ millions d'habitants pour $1{,}6$ million de $\\text{km}^2$\n- Sénégal : $18$ millions d'habitants pour environ $0{,}2$ million de $\\text{km}^2$\n1) Rappelle la formule de la densité de population.\n2) Calcule la densité de chaque pays, arrondie à l'unité.\n3) Classe ces pays de la densité la plus forte à la plus faible. Comment expliques-tu la forte densité de l'Inde et la très faible densité de la Mongolie ?\n4) Au Sénégal, la région de Dakar dépasse $5\\,000$ habitants par $\\text{km}^2$ alors que la région de Tambacounda a moins de $25$ habitants par $\\text{km}^2$. Que montre cette différence sur la répartition de la population ?",
+      "corrige_etapes": [
+        "1) Densité $= \\dfrac{\\text{nombre d'habitants}}{\\text{superficie en } \\text{km}^2}$.",
+        "2) Inde : $\\dfrac{1\\,400}{3{,}3} \\approx 424\\text{ hab./km}^2$. Mongolie : $\\dfrac{3{,}4}{1{,}6} \\approx 2\\text{ hab./km}^2$. Sénégal : $\\dfrac{18}{0{,}2} = 90\\text{ hab./km}^2$.",
+        "3) Inde ($424$) > Sénégal ($90$) > Mongolie ($2$). L'Inde a de vastes plaines fertiles arrosées par la mousson et les grands fleuves, où l'on cultive le riz : elle nourrit une population très nombreuse. La Mongolie est un pays de steppes, de désert et de montagnes, au climat froid et sec, très peu peuplé.",
+        "4) La population est très inégalement répartie : elle se concentre autour de la capitale, des villes et du littoral, où se trouvent les emplois, les services et les ports, alors que l'est du pays est peu peuplé. On retrouve cette inégalité dans les pays d'Asie.",
+        "Conclusion : la densité moyenne cache de fortes différences à l'intérieur d'un même pays."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

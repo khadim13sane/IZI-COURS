@@ -68391,6 +68391,20 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": false,
         "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "De Dakar à New York : des écarts de richesse en Amérique et ailleurs",
+        "enonce": "Un élève compare le PIB par habitant de quatre pays (ordres de grandeur arrondis, choisis pour l'exercice) :\n- États-Unis : $80\\,000$ dollars par an\n- Brésil : $9\\,000$ dollars par an\n- Haïti : $1\\,800$ dollars par an\n- Sénégal : $1\\,700$ dollars par an\n1) Classe ces pays du plus riche au plus pauvre.\n2) Calcule combien de fois le PIB par habitant des États-Unis est plus élevé que celui du Brésil, puis que celui d'Haïti.\n3) Haïti est en Amérique, pourtant son niveau de richesse est proche de celui du Sénégal. Que montre cette comparaison sur l'Amérique ?\n4) Des Sénégalais vivent à New York, notamment dans le quartier de Harlem. Donne deux raisons pour lesquelles des migrants quittent leur pays pour un pays plus riche.",
+        "corrige_etapes": [
+          "1) États-Unis ($80\\,000$) > Brésil ($9\\,000$) > Haïti ($1\\,800$) > Sénégal ($1\\,700$).",
+          "2) États-Unis / Brésil : $80\\,000 \\div 9\\,000 \\approx 8{,}9$, soit près de $9$ fois. États-Unis / Haïti : $80\\,000 \\div 1\\,800 \\approx 44$ fois.",
+          "3) L'Amérique est un continent de très fortes disparités : l'Amérique du Nord (États-Unis) est très riche, alors que certains pays d'Amérique latine et des Caraïbes comme Haïti sont aussi pauvres que des pays africains. Appartenir au même continent ne donne pas le même niveau de développement.",
+          "4) Les migrants partent pour trouver du travail et un meilleur revenu, pour aider leur famille restée au pays en envoyant de l'argent, pour poursuivre des études ou fuir l'insécurité. Les écarts de richesse entre pays attirent les migrants.",
+          "Conclusion : le PIB par habitant permet de comparer les niveaux de développement, et les disparités expliquent en partie les migrations."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -69849,6 +69863,21 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": false,
         "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "La mousson en Inde et l'hivernage au Sénégal",
+        "enonce": "Voici des données arrondies, choisies pour l'exercice, sur les pluies annuelles de deux villes :\n- Mumbai (Inde) : $2\\,400\\text{ mm}$ par an, dont $2\\,160\\text{ mm}$ de juin à septembre.\n- Dakar (Sénégal) : $500\\text{ mm}$ par an, dont $450\\text{ mm}$ de juillet à octobre.\n1) Calcule, pour chaque ville, le pourcentage de la pluie annuelle qui tombe pendant la saison des pluies.\n2) Calcule combien de fois Mumbai reçoit plus de pluie que Dakar.\n3) Explique en deux phrases ce qu'est la mousson en Asie du Sud.\n4) Quel point commun et quelle différence vois-tu entre la mousson indienne et l'hivernage sénégalais ?\n5) Pourquoi la mousson est-elle à la fois une bénédiction et un risque pour les paysans d'Asie ?",
+        "corrige_etapes": [
+          "1) Mumbai : $\\dfrac{2\\,160}{2\\,400} = 0{,}90$, soit $90\\ \\%$. Dakar : $\\dfrac{450}{500} = 0{,}90$, soit $90\\ \\%$.",
+          "2) $2\\,400 \\div 500 = 4{,}8$ : Mumbai reçoit près de $5$ fois plus de pluie que Dakar.",
+          "3) La mousson est un vent saisonnier : en été, il souffle de l'océan Indien vers le continent et apporte de très fortes pluies ; en hiver, il s'inverse et le temps est sec.",
+          "4) Point commun : dans les deux cas, presque toute la pluie tombe en une seule saison, pendant l'été, avec un vent humide venu de l'océan. Différence : la mousson indienne apporte beaucoup plus d'eau que l'hivernage sénégalais, et la saison sèche dure plus longtemps à Dakar.",
+          "5) Elle apporte l'eau nécessaire aux cultures, en particulier au riz, mais si elle est trop forte elle provoque des inondations, et si elle est en retard ou trop faible elle provoque la sécheresse et de mauvaises récoltes.",
+          "Conclusion : le climat de l'Asie est commandé par la mousson, qui rythme les récoltes de centaines de millions de personnes."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -70340,6 +70369,20 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": false,
         "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Densités : Inde, Mongolie et Sénégal",
+        "enonce": "Voici des données arrondies, choisies pour l'exercice :\n- Inde : $1\\,400$ millions d'habitants pour $3{,}3$ millions de $\\text{km}^2$\n- Mongolie : $3{,}4$ millions d'habitants pour $1{,}6$ million de $\\text{km}^2$\n- Sénégal : $18$ millions d'habitants pour environ $0{,}2$ million de $\\text{km}^2$\n1) Rappelle la formule de la densité de population.\n2) Calcule la densité de chaque pays, arrondie à l'unité.\n3) Classe ces pays de la densité la plus forte à la plus faible. Comment expliques-tu la forte densité de l'Inde et la très faible densité de la Mongolie ?\n4) Au Sénégal, la région de Dakar dépasse $5\\,000$ habitants par $\\text{km}^2$ alors que la région de Tambacounda a moins de $25$ habitants par $\\text{km}^2$. Que montre cette différence sur la répartition de la population ?",
+        "corrige_etapes": [
+          "1) Densité $= \\dfrac{\\text{nombre d'habitants}}{\\text{superficie en } \\text{km}^2}$.",
+          "2) Inde : $\\dfrac{1\\,400}{3{,}3} \\approx 424\\text{ hab./km}^2$. Mongolie : $\\dfrac{3{,}4}{1{,}6} \\approx 2\\text{ hab./km}^2$. Sénégal : $\\dfrac{18}{0{,}2} = 90\\text{ hab./km}^2$.",
+          "3) Inde ($424$) > Sénégal ($90$) > Mongolie ($2$). L'Inde a de vastes plaines fertiles arrosées par la mousson et les grands fleuves, où l'on cultive le riz : elle nourrit une population très nombreuse. La Mongolie est un pays de steppes, de désert et de montagnes, au climat froid et sec, très peu peuplé.",
+          "4) La population est très inégalement répartie : elle se concentre autour de la capitale, des villes et du littoral, où se trouvent les emplois, les services et les ports, alors que l'est du pays est peu peuplé. On retrouve cette inégalité dans les pays d'Asie.",
+          "Conclusion : la densité moyenne cache de fortes différences à l'intérieur d'un même pays."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -70814,6 +70857,20 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": false,
         "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Le riz du thiéboudiène : un produit venu d'Asie",
+        "enonce": "Au Sénégal, une grande partie du riz consommé est importée d'Asie (Inde, Thaïlande, Pakistan, Vietnam...). On suppose que le pays importe $1\\,200\\,000$ tonnes de riz par an au prix moyen de $250\\,000$ FCFA la tonne (valeurs choisies pour l'exercice).\n1) Calcule la valeur des importations de riz en FCFA, puis en milliards de FCFA.\n2) Pourquoi l'Asie est-elle la grande région productrice et exportatrice de riz ?\n3) Le Sénégal est membre de l'UEMOA, qui a une monnaie commune, le franc CFA. L'ASEAN, en Asie du Sud-Est, est surtout une organisation de coopération économique, sans monnaie commune. Quelle différence vois-tu dans leur niveau d'intégration ?\n4) Propose deux moyens de réduire la dépendance du Sénégal au riz importé.",
+        "corrige_etapes": [
+          "1) $1\\,200\\,000 \\times 250\\,000 = 300\\,000\\,000\\,000\\text{ FCFA}$, soit $300$ milliards de FCFA par an.",
+          "2) Les plaines et deltas d'Asie (Gange, Mékong, fleuve Jaune...) reçoivent la mousson et se prêtent à la riziculture inondée ; la main-d'œuvre est nombreuse et la tradition de culture du riz est ancienne.",
+          "3) L'UEMOA est plus intégrée : monnaie commune, union douanière, politiques économiques communes. L'ASEAN favorise le commerce et la coopération, mais ses membres gardent leur propre monnaie et leur indépendance : l'intégration y est plus limitée.",
+          "4) Produire plus de riz local (vallée du fleuve Sénégal, Casamance) en améliorant les aménagements et les semences ; encourager la consommation de céréales locales comme le mil, le sorgho et le maïs.",
+          "Conclusion : l'Asie fournit de nombreux produits aux pays africains, ce qui crée à la fois des échanges et une dépendance."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -71776,6 +71833,21 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": false,
         "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Atolls du Pacifique et Langue de Barbarie : la mer qui monte",
+        "enonce": "Un atoll du Pacifique est une île basse et étroite dont l'altitude maximale est d'environ $2\\text{ m}$. Au Sénégal, la Langue de Barbarie, qui protège Saint-Louis de l'océan, est une bande de sable étroite, elle aussi menacée par la mer. On suppose que le niveau de la mer monte de $3\\text{ mm}$ par an (valeur choisie pour l'exercice).\n1) De combien le niveau de la mer monte-t-il en $50$ ans, en mm puis en cm ?\n2) En combien d'années la mer atteindrait-elle $2\\text{ m}$ à ce rythme ?\n3) Malgré ce chiffre, pourquoi les atolls sont-ils déjà menacés aujourd'hui ?\n4) Quelle ressemblance vois-tu entre les atolls d'Océanie et la Langue de Barbarie ?\n5) Cite une mesure pour protéger ces territoires.",
+        "corrige_etapes": [
+          "1) $3 \\times 50 = 150\\text{ mm}$, soit $15\\text{ cm}$.",
+          "2) $2\\text{ m} = 2\\,000\\text{ mm}$ ; $2\\,000 \\div 3 \\approx 667$ ans.",
+          "3) Ils sont déjà menacés par les tempêtes et les vagues, qui sont plus fortes quand la mer est plus haute, par l'érosion des plages et par la salinisation de l'eau douce et des sols qui détruit les cultures : le danger ne vient pas seulement de la submersion totale.",
+          "4) Ce sont des terres très basses et étroites, entourées d'eau, où vivent des populations (pêcheurs, habitants) exposées à l'érosion et à la montée des eaux.",
+          "5) Protéger ou replanter la mangrove et la végétation côtière, construire des digues, déplacer les habitants menacés, réduire les émissions de gaz à effet de serre au niveau mondial.",
+          "Conclusion : le réchauffement climatique menace les petites îles d'Océanie comme certaines côtes sénégalaises."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [

@@ -260,6 +260,20 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "De Dakar à New York : des écarts de richesse en Amérique et ailleurs",
+      "enonce": "Un élève compare le PIB par habitant de quatre pays (ordres de grandeur arrondis, choisis pour l'exercice) :\n- États-Unis : $80\\,000$ dollars par an\n- Brésil : $9\\,000$ dollars par an\n- Haïti : $1\\,800$ dollars par an\n- Sénégal : $1\\,700$ dollars par an\n1) Classe ces pays du plus riche au plus pauvre.\n2) Calcule combien de fois le PIB par habitant des États-Unis est plus élevé que celui du Brésil, puis que celui d'Haïti.\n3) Haïti est en Amérique, pourtant son niveau de richesse est proche de celui du Sénégal. Que montre cette comparaison sur l'Amérique ?\n4) Des Sénégalais vivent à New York, notamment dans le quartier de Harlem. Donne deux raisons pour lesquelles des migrants quittent leur pays pour un pays plus riche.",
+      "corrige_etapes": [
+        "1) États-Unis ($80\\,000$) > Brésil ($9\\,000$) > Haïti ($1\\,800$) > Sénégal ($1\\,700$).",
+        "2) États-Unis / Brésil : $80\\,000 \\div 9\\,000 \\approx 8{,}9$, soit près de $9$ fois. États-Unis / Haïti : $80\\,000 \\div 1\\,800 \\approx 44$ fois.",
+        "3) L'Amérique est un continent de très fortes disparités : l'Amérique du Nord (États-Unis) est très riche, alors que certains pays d'Amérique latine et des Caraïbes comme Haïti sont aussi pauvres que des pays africains. Appartenir au même continent ne donne pas le même niveau de développement.",
+        "4) Les migrants partent pour trouver du travail et un meilleur revenu, pour aider leur famille restée au pays en envoyant de l'argent, pour poursuivre des études ou fuir l'insécurité. Les écarts de richesse entre pays attirent les migrants.",
+        "Conclusion : le PIB par habitant permet de comparer les niveaux de développement, et les disparités expliquent en partie les migrations."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

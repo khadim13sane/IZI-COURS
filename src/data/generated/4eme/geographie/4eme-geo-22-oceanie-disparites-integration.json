@@ -248,6 +248,21 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Atolls du Pacifique et Langue de Barbarie : la mer qui monte",
+      "enonce": "Un atoll du Pacifique est une île basse et étroite dont l'altitude maximale est d'environ $2\\text{ m}$. Au Sénégal, la Langue de Barbarie, qui protège Saint-Louis de l'océan, est une bande de sable étroite, elle aussi menacée par la mer. On suppose que le niveau de la mer monte de $3\\text{ mm}$ par an (valeur choisie pour l'exercice).\n1) De combien le niveau de la mer monte-t-il en $50$ ans, en mm puis en cm ?\n2) En combien d'années la mer atteindrait-elle $2\\text{ m}$ à ce rythme ?\n3) Malgré ce chiffre, pourquoi les atolls sont-ils déjà menacés aujourd'hui ?\n4) Quelle ressemblance vois-tu entre les atolls d'Océanie et la Langue de Barbarie ?\n5) Cite une mesure pour protéger ces territoires.",
+      "corrige_etapes": [
+        "1) $3 \\times 50 = 150\\text{ mm}$, soit $15\\text{ cm}$.",
+        "2) $2\\text{ m} = 2\\,000\\text{ mm}$ ; $2\\,000 \\div 3 \\approx 667$ ans.",
+        "3) Ils sont déjà menacés par les tempêtes et les vagues, qui sont plus fortes quand la mer est plus haute, par l'érosion des plages et par la salinisation de l'eau douce et des sols qui détruit les cultures : le danger ne vient pas seulement de la submersion totale.",
+        "4) Ce sont des terres très basses et étroites, entourées d'eau, où vivent des populations (pêcheurs, habitants) exposées à l'érosion et à la montée des eaux.",
+        "5) Protéger ou replanter la mangrove et la végétation côtière, construire des digues, déplacer les habitants menacés, réduire les émissions de gaz à effet de serre au niveau mondial.",
+        "Conclusion : le réchauffement climatique menace les petites îles d'Océanie comme certaines côtes sénégalaises."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
