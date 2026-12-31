@@ -431,7 +431,7 @@ export const BAC_G_ECO_2025 = {
   subjectSlug: 'economie',
   subjectLabel: 'Économie & Gestion',
   typeEpreuve: 'sciences',
-  series: 'Terminale G',
+  series: 'Terminale STEG',
   seriesCodes: ['G'],
   year: 2025,
   sessionLabel: 'Session normale · 1er groupe',
@@ -444,7 +444,7 @@ export const BAC_G_ECO_2025 = {
   isFree: false,
   sourceNotice: 'Sujet d’entraînement type BAC · Corrigé DaradjiSN',
   description:
-    'Épreuve complète BAC Série G (4h · Coeff 5) : Exercice 1 (Comptabilité analytique — coût de revient et seuil de rentabilité en FCFA) et Exercice 2 (Économie générale — balance commerciale).',
+    'Épreuve complète BAC Série STEG (4h · Coeff 5) : Exercice 1 (Comptabilité analytique — coût de revient et seuil de rentabilité en FCFA) et Exercice 2 (Économie générale — balance commerciale).',
   exercises: [
     {
       id: 'bac-g-eco25-ex1',

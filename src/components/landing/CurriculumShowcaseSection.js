@@ -34,7 +34,7 @@ export function renderCurriculumShowcaseSection() {
                 Couverture complète des <strong>programmes</strong> et des matières
               </h2>
               <p class="ld-showcase-sub">
-                Collège (6ème → 3ème) | Lycée (2nde → Terminale S, L, G)
+                Collège (6ème → 3ème) | Lycée (2nde → Terminale S, L, STEG)
               </p>
 
               <div class="ld-subject-tiles" aria-label="Aperçu des matières disponibles">

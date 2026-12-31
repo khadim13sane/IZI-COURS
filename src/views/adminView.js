@@ -760,12 +760,12 @@ function renderSettingsPanel(data) {
   const ro = data.canEdit ? '' : 'disabled';
   return `<form id="admin-settings-form" class="stack-sm" novalidate ${data.maintenance ? 'data-was-maintenance="1"' : ''}>
     <label class="cluster" style="align-items:center;"><input type="checkbox" name="maintenance" ${data.maintenance ? 'checked' : ''} ${ro}> <strong>Mode maintenance</strong></label>
-    <p class="muted" style="margin:0;font-size:0.85rem;">Quand il est activé, les élèves voient un écran d’attente sur Daraji. Les administrateurs gardent l’accès. Il masque l’interface, il ne coupe pas le serveur.</p>
+    <p class="muted" style="margin:0;font-size:0.85rem;">Quand il est activé, les élèves voient un écran d’attente sur DaradjiSN. Les administrateurs gardent l’accès. Il masque l’interface, il ne coupe pas le serveur.</p>
     <label>Email de support<input class="input" type="email" name="supportEmail" maxlength="120" value="${escapeHtml(data.supportEmail || '')}" ${ro}></label>
     <label>Lien des conditions d’utilisation (#/… ou https://…)<input class="input" name="cguUrl" maxlength="300" value="${escapeHtml(data.cguUrl || '')}" ${ro}></label>
     <label>Lien de la politique de confidentialité (#/… ou https://…)<input class="input" name="privacyUrl" maxlength="300" value="${escapeHtml(data.privacyUrl || '')}" ${ro}></label>
     ${data.canEdit ? '<div class="cluster"><button type="submit" class="btn btn-primary btn-sm">Enregistrer</button></div>' : '<p class="muted" style="font-size:0.85rem;">Seul un super-administrateur peut modifier les paramètres.</p>'}
-    <p class="muted" style="font-size:0.85rem;">Un champ laissé vide n’affiche rien sur Daraji. Chaque modification est enregistrée dans l’onglet Audit.</p>
+    <p class="muted" style="font-size:0.85rem;">Un champ laissé vide n’affiche rien sur DaradjiSN. Chaque modification est enregistrée dans l’onglet Audit.</p>
   </form>`;
 }
 
@@ -939,7 +939,7 @@ function renderAnnouncementsPanel(items) {
   const table = items.length
     ? `<div class="table-wrap"><table class="data-table"><thead><tr><th>Annonce</th><th>Public</th><th>État</th><th>Période</th><th>Actions</th></tr></thead><tbody>${rows}</tbody></table></div>`
     : '<p class="muted">Aucune annonce.</p>';
-  return `${form}${table}<p class="muted" style="font-size:0.85rem;">Le bandeau s’affiche sur l’accueil de Daraji (3 annonces au plus). L’élève peut le fermer. Les annonces ne sont pas supprimées : désactive-les.</p>`;
+  return `${form}${table}<p class="muted" style="font-size:0.85rem;">Le bandeau s’affiche sur l’accueil de DaradjiSN (3 annonces au plus). L’élève peut le fermer. Les annonces ne sont pas supprimées : désactive-les.</p>`;
 }
 
 const AI_PROVIDER_LABELS = { gemini: 'Gemini', openai: 'OpenAI' };

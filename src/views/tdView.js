@@ -503,7 +503,7 @@ export function bindTdView(container, store, tdId, rerender = () => {}) {
         container.querySelectorAll('[data-td-sol-login]').forEach((b) => b.addEventListener('click', () => openAuthModal()));
       } else if (outcome === 'pass') {
         showAll(
-          '<p><strong>Ce corrigé est réservé au Pass Daraji.</strong></p><button type="button" class="btn btn-primary btn-sm" data-td-sol-pass>Découvrir le Pass</button>'
+          '<p><strong>Ce corrigé est réservé au Pass Daradji.</strong></p><button type="button" class="btn btn-primary btn-sm" data-td-sol-pass>Découvrir le Pass</button>'
         );
         container.querySelectorAll('[data-td-sol-pass]').forEach((b) =>
           b.addEventListener('click', () => openPassPaywallModal({ feature: 'les corrigés détaillés de tous les TD' }))

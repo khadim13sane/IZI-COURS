@@ -4,9 +4,7 @@ import { getCurrentUser } from '../../lib/cloud.js';
 import { openAuthModal } from '../authModal.js';
 
 const NAV_LINKS = [
-  { href: '#probleme', label: 'Pourquoi DaradjiSN' },
   { href: '#fonctionnalites', label: 'Fonctionnalités' },
-  { href: '#methode', label: 'Méthode' },
   { href: '#tarifs', label: 'Tarifs FCFA' }
 ];
 
@@ -74,12 +72,6 @@ export function renderLandingHeader(store) {
                     })
                   : ''
               }
-              ${renderLandingButton({
-                label: 'Voir un aperçu de cours',
-                variant: 'secondary',
-                fullWidth: true,
-                attrs: 'data-open-preview'
-              })}
             </div>
             ${NAV_LINKS.map(
               (l) => `<a href="${l.href}" class="ld-mobile-link" data-ld-scroll="${l.href.slice(1)}">${l.label}</a>`

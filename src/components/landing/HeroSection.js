@@ -117,7 +117,7 @@ export function renderHeroSection(store) {
             </select>
           </label>
           <button type="submit" class="ld-hx-cta" id="ld-hero-cta-primary">
-            <span>Commencer</span>${renderLandingIcon('arrowRight', 18, 'ld-hx-cta-arrow')}
+            <span>Commencer gratuitement</span>${renderLandingIcon('arrowRight', 18, 'ld-hx-cta-arrow')}
           </button>
         </form>
       </div>

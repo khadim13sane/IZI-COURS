@@ -1129,7 +1129,7 @@ export function bindAnnalesReader(container, renderApp, paperId) {
           corrLoading.querySelector('[data-ar-corr-login]')?.addEventListener('click', () => openAuthModal());
         } else if (outcome === 'pass') {
           showMessage(
-            '<p><strong>Ce corrigé est réservé au Pass Daraji.</strong></p><button type="button" class="btn btn-primary btn-sm" data-ar-corr-pass>Découvrir le Pass</button>'
+            '<p><strong>Ce corrigé est réservé au Pass Daradji.</strong></p><button type="button" class="btn btn-primary btn-sm" data-ar-corr-pass>Découvrir le Pass</button>'
           );
           corrLoading.querySelector('[data-ar-corr-pass]')?.addEventListener('click', () =>
             openPassPaywallModal({ feature: 'les corrigés détaillés des annales qui en ont un' })
@@ -1166,14 +1166,14 @@ export function bindAnnalesReader(container, renderApp, paperId) {
         btn.disabled = false;
         if (outcome === 'ok') renderApp();
         else if (outcome === 'login') { msg.textContent = 'Connecte-toi pour voir le corrigé.'; openAuthModal(); }
-        else if (outcome === 'pass') { msg.textContent = 'Ce corrigé est réservé au Pass Daraji.'; openPassPaywallModal({ feature: 'les corrigés détaillés des annales qui en ont un' }); }
+        else if (outcome === 'pass') { msg.textContent = 'Ce corrigé est réservé au Pass Daradji.'; openPassPaywallModal({ feature: 'les corrigés détaillés des annales qui en ont un' }); }
         else if (outcome === 'missing') msg.textContent = 'Le corrigé de cette épreuve n’est pas disponible.';
         else msg.textContent = 'Impossible de charger le corrigé (connexion requise).';
       });
     });
   }
 
-  // Déblocage du corrigé (gratuit/Pass Daraji)
+  // Déblocage du corrigé (gratuit/Pass Daradji)
   const unlockBtn = root.querySelector('#ar-unlock-btn');
   unlockBtn?.addEventListener('click', () => {
     if (unlockBtn.dataset.canUnlock === '1') {
@@ -1185,7 +1185,7 @@ export function bindAnnalesReader(container, renderApp, paperId) {
     }
   });
 
-  // Assistant Daradji sur un exercice corrigé (soumis au Pass Daraji / Mode Admin)
+  // Assistant Daradji sur un exercice corrigé (soumis au Pass Daradji / Mode Admin)
   root.querySelectorAll('[data-ar-ask-ai]').forEach((lnk) => {
     lnk.addEventListener('click', (e) => {
       if (!hasActivePass()) {

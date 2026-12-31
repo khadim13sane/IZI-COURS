@@ -1,5 +1,5 @@
 /**
- * Annales complètes BAC Terminale Série G — Économie, Comptabilité-Gestion & Maths financières (Sessions 2024, 2023, 2022 · Sénégal)
+ * Annales complètes BAC Terminale Série STEG — Économie, Comptabilité-Gestion & Maths financières (Sessions 2024, 2023, 2022 · Sénégal)
  * Complète BAC_G_ECO_2025 dans bac/index.js pour couvrir 2025–2022.
  * Format : sciences | Durée : 4 h 00 | Coef : 8 (Gestion) / 5 (Économie)
  * Corrigés 100 % originaux et calculs SYSCOHADA / FCFA vérifiés pour DaradjiSN.
@@ -13,7 +13,7 @@ const makeGEco = (year, description, exercises) => ({
   subjectSlug: 'economie',
   subjectLabel: 'Économie & Gestion',
   typeEpreuve: 'sciences',
-  series: 'Terminale G',
+  series: 'Terminale STEG',
   seriesCodes: ['G'],
   sessionLabel: 'Session normale · 1er groupe',
   year,
@@ -32,7 +32,7 @@ const makeGEco = (year, description, exercises) => ({
 export const BAC_G_ECO_GESTION_2024_2022 = [
   makeGEco(
     2024,
-    'Épreuve complète BAC Série G 2024 (4h) : Exercice 1 (Comptabilité SYSCOHADA — Amortissement linéaire & cession), Exercice 2 (Maths financières — Intérêts composés), Exercice 3 (Économie — Inflation et politique monétaire BCEAO).',
+    'Épreuve complète BAC Série STEG 2024 (4h) : Exercice 1 (Comptabilité SYSCOHADA — Amortissement linéaire & cession), Exercice 2 (Maths financières — Intérêts composés), Exercice 3 (Économie — Inflation et politique monétaire BCEAO).',
     [
       {
         id: 'bac-g-24-ex1',
@@ -91,7 +91,7 @@ export const BAC_G_ECO_GESTION_2024_2022 = [
 
   makeGEco(
     2023,
-    'Épreuve complète BAC Série G 2023 (4h) : Exercice 1 (Comptabilité analytique — Coût d’achat, coût de production et résultat analytique), Exercice 2 (Maths financières — Emprunt indivis à amortissements constants), Exercice 3 (Économie — Croissance du PIB et IDH).',
+    'Épreuve complète BAC Série STEG 2023 (4h) : Exercice 1 (Comptabilité analytique — Coût d’achat, coût de production et résultat analytique), Exercice 2 (Maths financières — Emprunt indivis à amortissements constants), Exercice 3 (Économie — Croissance du PIB et IDH).',
     [
       {
         id: 'bac-g-23-ex1',
@@ -152,7 +152,7 @@ export const BAC_G_ECO_GESTION_2024_2022 = [
 
   makeGEco(
     2022,
-    'Épreuve complète BAC Série G 2022 (4h) : Exercice 1 (Analyse financière — Bilan fonctionnel, FRNG, BFR, Trésorerie nette), Exercice 2 (Maths financières — Annuités constantes de placement), Exercice 3 (Économie — Financement des PME et secteur informel au Sénégal).',
+    'Épreuve complète BAC Série STEG 2022 (4h) : Exercice 1 (Analyse financière — Bilan fonctionnel, FRNG, BFR, Trésorerie nette), Exercice 2 (Maths financières — Annuités constantes de placement), Exercice 3 (Économie — Financement des PME et secteur informel au Sénégal).',
     [
       {
         id: 'bac-g-22-ex1',

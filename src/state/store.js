@@ -41,7 +41,7 @@ function createDefaultState() {
     assistantHistory: [
       {
         role: 'bot',
-        text: 'Bonjour ! Je suis l’assistant d’étude Daraji. Pose-moi une question sur une leçon, un théorème, une méthode de dissertation ou un exercice de révision.'
+        text: 'Bonjour ! Je suis l’Assistant Daradji. Pose-moi une question sur une leçon, un théorème, une méthode de dissertation ou un exercice de révision.'
       }
     ]
   };

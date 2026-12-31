@@ -930,7 +930,7 @@ export async function fetchCloudAdminStats() {
 }
 
 /* -------------------------------------------------------------------------- */
-/* Paiement du Pass Daraji (Moneriz ou Moneroo, via izikit)                  */
+/* Paiement du Pass Daradji (Moneriz ou Moneroo, via izikit)                  */
 /* -------------------------------------------------------------------------- */
 
 const PASS_PLANS = new Set(['MONTHLY', 'QUARTERLY', 'ANNUAL']);
