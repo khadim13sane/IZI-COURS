@@ -1,0 +1,526 @@
+{
+  "id": "6eme-ang-13-weather-seasons",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 13,
+  "titre_chapitre": "Le temps qu’il fait et les saisons",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Décrire le temps qu’il fait.",
+    "Nommer les saisons et les mois.",
+    "Exprimer les sensations avec to be.",
+    "Parler de la saison des pluies."
+  ],
+  "prerequis": [
+    "Connaître to be.",
+    "Connaître les mois."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "« It is ... » (soleil)",
+      "options": [
+        "sunny",
+        "rainy",
+        "snowy",
+        "foggy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sunny : ensoleillé."
+    },
+    {
+      "question": "« I am thirsty » signifie :",
+      "options": [
+        "J’ai faim",
+        "J’ai soif",
+        "J’ai chaud",
+        "J’ai froid"
+      ],
+      "correctIndex": 1,
+      "explanation": "Thirsty : avoir soif."
+    },
+    {
+      "question": "La saison des pluies se dit :",
+      "options": [
+        "dry season",
+        "rainy season",
+        "winter",
+        "summer"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rainy season."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Le temps qu’il fait et les saisons",
+      "introduction": [
+        "Le Sénégal connaît deux saisons principales : une saison sèche et une saison des pluies, appelée hivernage. Pour parler du temps avec un correspondant, il faut connaître les mots de la météo, des mois et des saisons."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les expressions météo",
+          "contenu": [
+            "Pour demander le temps qu’il fait, on dit **What’s the weather like today ?** (Quel temps fait-il aujourd’hui ?). On répond avec **It’s** et un adjectif : **sunny** (ensoleillé), **hot** (chaud), **warm** (doux, chaud), **cold** (froid), **cloudy** (nuageux), **windy** (venteux), **rainy** (pluvieux), **foggy** (brumeux) et **dry** (sec). « It’s sunny and hot. » « It’s cloudy today. » Pour la pluie, on emploie aussi le verbe : « **It’s raining.** » (Il pleut en ce moment.)",
+            "Le sujet **it** est obligatoire en anglais, même s’il ne désigne rien : on dit « **It** is hot », non « Is hot ». Pour la question sur la température : « **How hot** is it ? » Pour dire que le temps est beau ou mauvais : « It’s a **nice** day. » (C’est une belle journée.) « It’s **bad** weather. » (Il fait mauvais.) Le mot **weather** (le temps qu’il fait) est non dénombrable : on dit « **the weather** is hot », non « the weathers ».",
+            "Voici des mots utiles : **sun** (le soleil), **rain** (la pluie), **wind** (le vent), **cloud** (le nuage), **storm** (l’orage) et **temperature** (la température). On dit « There is **a storm** in Dakar. » On dit aussi « **The sun is shining.** » (Le soleil brille.) et « **The wind is blowing.** » (Le vent souffle.) Pour dire que la chaleur est forte : « It’s **very hot** in Podor in May. » La ville de Podor, dans le nord, est l’une des plus chaudes du pays."
+          ],
+          "attention": "Méthode et pièges fréquents : le sujet it est obligatoire : « It is hot », non « Is hot ». On ne dit pas « It makes hot » : on emploie to be. Le mot « weather » est non dénombrable : « the weather is nice », jamais « the weathers ».",
+          "tableau": {
+            "titre": "Les expressions météo",
+            "headers": [
+              "Anglais",
+              "Français",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "sunny",
+                "ensoleillé",
+                "It’s sunny in Dakar."
+              ],
+              [
+                "cloudy",
+                "nuageux",
+                "It’s cloudy today."
+              ],
+              [
+                "windy",
+                "venteux",
+                "It’s windy at the beach."
+              ],
+              [
+                "It’s raining.",
+                "Il pleut.",
+                "It’s raining in Ziguinchor."
+              ],
+              [
+                "hot / cold",
+                "chaud / froid",
+                "It’s very hot in May."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les saisons et les mois",
+          "contenu": [
+            "Au Sénégal, l’année compte deux saisons : **the dry season** (la saison sèche), de novembre à mai, souvent chaude et ensoleillée, et **the rainy season** (la saison des pluies, l’hivernage), de juin à octobre. En Europe, on parle de quatre saisons : **spring** (le printemps), **summer** (l’été), **autumn** (l’automne) et **winter** (l’hiver). On dit « **in** the dry season », « **in** summer », « **in** winter » avec la préposition **in**.",
+            "Voici les mois : **January**, **February**, **March**, **April**, **May**, **June**, **July**, **August**, **September**, **October**, **November**, **December**. Ils prennent toujours une **majuscule**. On dit « **in** July » (en juillet) et « **in** August » (en août). « The rainy season starts **in** June. » « The dry season starts **in** November. » Les jours aussi prennent une majuscule : « on Monday ». On dit « **It rains a lot in** August. » (Il pleut beaucoup en août.)",
+            "Pour comparer les saisons, on emploie le comparatif : « It is **hotter** in May **than** in January. » « It is **wetter** in August **than** in December. » Pour dire sa saison préférée : « My **favourite** season is the rainy season **because** the trees are green. » Pour parler de l’hivernage : « The farmers **plant** millet and peanuts in the rainy season. » (Les paysans sèment le mil et l’arachide pendant l’hivernage.)"
+          ],
+          "attention": "Méthode et pièges fréquents : les mois et les jours prennent une majuscule en anglais (July, Monday). On dit « in July », « in the dry season » et « in summer ». Ne confondez pas « winter » (l’hiver européen) et « hivernage » : au Sénégal, l’hivernage est la saison des pluies, « the rainy season ».",
+          "tableau": {
+            "titre": "Les saisons",
+            "headers": [
+              "Saison",
+              "Traduction",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "the dry season",
+                "la saison sèche",
+                "It is dry from November to May."
+              ],
+              [
+                "the rainy season",
+                "la saison des pluies",
+                "It rains in the rainy season."
+              ],
+              [
+                "spring / summer",
+                "printemps / été",
+                "It is hot in summer."
+              ],
+              [
+                "autumn / winter",
+                "automne / hiver",
+                "It is cold in winter."
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "6a-13-saisons"
+      ]
+    },
+    {
+      "titre": "Les sensations et le conseil",
+      "introduction": [
+        "Pour dire que l’on a faim, soif, chaud ou froid, l’anglais emploie le verbe to be et non le verbe avoir. C’est une grande différence avec le français."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Les sensations avec to be",
+          "contenu": [
+            "En français, on dit « j’ai faim », « j’ai soif », « j’ai chaud ». En anglais, on emploie **to be** : « I **am** hungry. » (J’ai faim.) « I **am** thirsty. » (J’ai soif.) « I **am** hot. » (J’ai chaud.) « I **am** cold. » (J’ai froid.) « I **am** tired. » (Je suis fatigué.) « I **am** afraid. » (J’ai peur.) « I **am** right. » (J’ai raison.) Ne dites jamais « I have hunger » ni « I have cold ».",
+            "On conjugue **to be** à toutes les personnes : « She **is** hungry. » « They **are** thirsty. » « We **are** cold. » À la question : « **Are you** hungry ? — Yes, I **am**. / No, I’m **not**. » À la négation : « I **am not** tired. » « He **isn’t** cold. » On emploie souvent **very** (très) et **a bit** (un peu) : « I’m **very** thirsty. » « She’s **a bit** tired. » Pour parler de l’âge, on emploie aussi to be : « I **am** twelve. »",
+            "Quand il fait chaud à Dakar en mai, on dit : « It’s hot. I’m thirsty. I want some cold water. » Quand on a faim après l’école : « I’m hungry. Can I have some bread, please ? » Pour proposer à boire : « **Are you thirsty** ? Would you like some bissap ? » Les mots **hungry** et **thirsty** sont des adjectifs, donc ils ne prennent pas de -s : « We are hungry », non « We are hungries »."
+          ],
+          "attention": "Méthode et pièges fréquents : l’anglais dit « I am hungry », jamais « I have hunger ». Même règle pour thirsty, hot, cold et afraid : on emploie to be. Ne confondez pas « It is hot » (le temps) et « I am hot » (la sensation).",
+          "tableau": {
+            "titre": "Les sensations avec to be",
+            "headers": [
+              "Anglais",
+              "Français",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "I am hungry",
+                "j’ai faim",
+                "I am hungry after school."
+              ],
+              [
+                "I am thirsty",
+                "j’ai soif",
+                "She is thirsty."
+              ],
+              [
+                "I am hot / cold",
+                "j’ai chaud / froid",
+                "We are hot in May."
+              ],
+              [
+                "I am tired",
+                "je suis fatigué",
+                "He is tired."
+              ],
+              [
+                "I am afraid",
+                "j’ai peur",
+                "They are afraid of the storm."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Conseiller selon le temps",
+          "contenu": [
+            "Pour donner un conseil selon le temps, on emploie **should** (devoir, conseil) ou l’impératif : « It’s raining : take an umbrella. » « It’s hot : drink a lot of water. » « It’s cold : put on a sweater. » On dit **put on** (mettre un vêtement) et **take off** (enlever). « **Wear** a cap when it’s sunny. » Pour dire que l’on s’habille selon la saison : « In the rainy season, I wear **a raincoat** (un imperméable) and **boots** (des bottes). »",
+            "Voici un petit texte : « In Dakar, the weather is hot and dry from November to May. In June, the rainy season starts. It is cloudy and it rains a lot in August and September. The roads are wet and the children play in the rain. In October, the rain stops and the weather is warm again. I like the rainy season **because** everything is green. » Ce texte combine les saisons, les mois, les expressions météo et **because**.",
+            "Pour parler de la météo avec un correspondant, on pose : « **What is the weather like in your town ?** » On répond : « It is cold in winter. » Pour comparer deux villes : « It is **hotter** in Tambacounda **than** in Dakar. » « Saint-Louis is **windier** than Kaolack. » Pour dire la température : « It is **thirty-five degrees**. » (Il fait trente-cinq degrés.) On prononce « degrees » avec un -s au pluriel."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Décrire la saison des pluies",
+              "enonce": "Décrivez en trois phrases la saison des pluies à Ziguinchor : les mois, le temps, ce que vous portez, et dites que vous aimez cette saison.",
+              "etapes": [
+                "On emploie in et les mois avec une majuscule.",
+                "On décrit le temps avec it is et it’s raining.",
+                "On donne la raison avec because."
+              ],
+              "conclusion": "« The rainy season starts in June and finishes in October. It’s cloudy and it rains a lot. I like it because everything is green. »"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Le temps qu’il fait",
+      "enonce": "Complétez : 1) It’s ... in Dakar. (soleil) 2) It’s ... . (il pleut) 3) What’s the ... like today ?",
+      "corrige_etapes": [
+        "1) sunny : ensoleillé. 2) raining : il pleut en ce moment.",
+        "3) weather : la question What’s the weather like today ?",
+        "On emploie it is avec un adjectif, ou le verbe rain au présent continu."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Avoir faim, avoir soif",
+      "enonce": "Traduisez : 1) J’ai faim. 2) Elle a soif. 3) Nous avons froid. 4) Ils ont chaud.",
+      "corrige_etapes": [
+        "1) I am hungry. 2) She is thirsty.",
+        "3) We are cold. 4) They are hot.",
+        "On emploie to be conjugué, jamais have, pour les sensations."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Les mois et les saisons",
+      "enonce": "Complétez avec in ou on : 1) ... July 2) ... Monday 3) ... the dry season 4) ... summer.",
+      "corrige_etapes": [
+        "1) in July : mois avec in. 2) on Monday : jour avec on.",
+        "3) in the dry season : saison avec in. 4) in summer : saison avec in.",
+        "On emploie in avec les mois et les saisons, on avec les jours."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Corriger les erreurs",
+      "enonce": "Corrigez : 1) Is hot today. 2) I have hunger. 3) The weathers is nice. 4) I like july.",
+      "corrige_etapes": [
+        "1) It is hot today : le sujet it est obligatoire. 2) I am hungry : to be et non have.",
+        "3) The weather is nice : weather est non dénombrable. 4) I like July : le mois prend une majuscule.",
+        "On corrige le sujet, le verbe, le nom puis la majuscule."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Conseils",
+      "enonce": "Donnez un conseil pour chaque temps : 1) Il pleut. 2) Il fait très chaud. 3) Il fait froid.",
+      "corrige_etapes": [
+        "1) It’s raining : take an umbrella. 2) It’s very hot : drink a lot of water.",
+        "3) It’s cold : put on a sweater.",
+        "On emploie l’impératif après la description du temps."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Le temps dans ma ville",
+      "enonce": "Sujet : décrivez en huit phrases le temps et les saisons dans votre ville. Employez it is, deux mois, in, un comparatif, une sensation avec to be et because.",
+      "corrige_etapes": [
+        "Modèle : « I live in Thiès. The dry season starts in November and finishes in May. It is hot and sunny. In June, the rainy season starts. It is cloudy and it rains a lot in August. It is hotter in May than in January. In May, I am often thirsty. My favourite season is the rainy season because everything is green. »",
+        "On vérifie : it is, les mois avec majuscule et in, hotter than, I am thirsty, because.",
+        "Le texte suit l’ordre des saisons."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "« Cloudy » signifie :",
+      "options": [
+        "ensoleillé",
+        "nuageux",
+        "venteux",
+        "froid"
+      ],
+      "correctIndex": 1,
+      "explanation": "Nuageux."
+    },
+    {
+      "question": "« It’s raining » signifie :",
+      "options": [
+        "Il neige.",
+        "Il pleut.",
+        "Il fait chaud.",
+        "Il y a du vent."
+      ],
+      "correctIndex": 1,
+      "explanation": "Il pleut."
+    },
+    {
+      "question": "« I ... hungry. »",
+      "options": [
+        "have",
+        "am",
+        "do",
+        "has"
+      ],
+      "correctIndex": 1,
+      "explanation": "I am hungry."
+    },
+    {
+      "question": "« Thirsty » signifie :",
+      "options": [
+        "avoir faim",
+        "avoir soif",
+        "avoir froid",
+        "avoir peur"
+      ],
+      "correctIndex": 1,
+      "explanation": "Avoir soif."
+    },
+    {
+      "question": "Saison des pluies :",
+      "options": [
+        "dry season",
+        "rainy season",
+        "spring",
+        "summer"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rainy season."
+    },
+    {
+      "question": "« ... June » (préposition) :",
+      "options": [
+        "on",
+        "in",
+        "at",
+        "to"
+      ],
+      "correctIndex": 1,
+      "explanation": "In June."
+    },
+    {
+      "question": "Orthographe correcte :",
+      "options": [
+        "july",
+        "July",
+        "JULy",
+        "jUly"
+      ],
+      "correctIndex": 1,
+      "explanation": "Majuscule."
+    },
+    {
+      "question": "« It ... hot today. »",
+      "options": [
+        "is",
+        "has",
+        "does",
+        "makes"
+      ],
+      "correctIndex": 0,
+      "explanation": "It is hot."
+    },
+    {
+      "question": "Comparatif de « hot » :",
+      "options": [
+        "hoter",
+        "hotter",
+        "more hot",
+        "hottest"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hotter."
+    },
+    {
+      "question": "« Weather » est :",
+      "options": [
+        "dénombrable",
+        "non dénombrable",
+        "un verbe",
+        "un adverbe"
+      ],
+      "correctIndex": 1,
+      "explanation": "Non dénombrable."
+    },
+    {
+      "question": "« Put on » signifie :",
+      "options": [
+        "enlever",
+        "mettre un vêtement",
+        "acheter",
+        "laver"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mettre."
+    }
+  ],
+  "fiche_memo": [
+    "Météo : What’s the weather like ? It’s sunny, hot, cloudy, windy, raining.",
+    "Le sujet it est obligatoire : It is hot.",
+    "Saisons : dry season, rainy season ; spring, summer, autumn, winter ; in + saison, in + mois.",
+    "Mois et jours : majuscule.",
+    "Sensations : I am hungry, thirsty, hot, cold, tired, afraid (to be).",
+    "Conseil : impératif et put on, take off ; comparatif hotter than."
+  ],
+  "lexique": [
+    {
+      "terme": "Weather",
+      "definition": "Temps qu’il fait."
+    },
+    {
+      "terme": "Season",
+      "definition": "Saison."
+    },
+    {
+      "terme": "Rain",
+      "definition": "Pluie."
+    },
+    {
+      "terme": "Wind",
+      "definition": "Vent."
+    },
+    {
+      "terme": "Hungry",
+      "definition": "Qui a faim."
+    },
+    {
+      "terme": "Tired",
+      "definition": "Fatigué."
+    },
+    {
+      "terme": "Umbrella",
+      "definition": "Parapluie."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Formule",
+      "front": "Comment demander le temps ?",
+      "back": "What’s the weather like today ?"
+    },
+    {
+      "tag": "Règle",
+      "front": "J’ai faim en anglais ?",
+      "back": "I am hungry."
+    },
+    {
+      "tag": "Règle",
+      "front": "Préposition avec un mois ?",
+      "back": "In : in July."
+    },
+    {
+      "tag": "Mot",
+      "front": "Hivernage se dit ?",
+      "back": "The rainy season."
+    },
+    {
+      "tag": "Règle",
+      "front": "Sujet de It is hot ?",
+      "back": "It est obligatoire."
+    },
+    {
+      "tag": "Piège",
+      "front": "I have cold ?",
+      "back": "Faux : I am cold."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : Parler de ce qui se passe, du temps et de la santé",
+  "resume_court": "Parler de la météo avec it is, nommer les deux saisons du Sénégal et les quatre saisons européennes, dire les mois et les saisons avec in, exprimer les sensations avec to be (hungry, thirsty, hot, cold, tired) et conseiller un vêtement selon le temps.",
+  "schemas": [
+    {
+      "id": "6a-13-saisons",
+      "titre": "Schéma : le temps, les saisons et les sensations",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma du temps et des saisons : les deux saisons du Sénégal, les expressions météo avec it is, et les sensations avec to be\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le temps, les saisons et les sensations</text>\n  <rect x=\"20\" y=\"40\" width=\"330\" height=\"104\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"185\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">The dry season</text>\n  <text x=\"185\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">November to May</text><text x=\"185\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">sunny, hot, windy</text><text x=\"185\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">la saison sèche</text>\n  <rect x=\"370\" y=\"40\" width=\"330\" height=\"104\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"535\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">The rainy season</text>\n  <text x=\"535\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">June to October</text><text x=\"535\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">cloudy, wet, it is raining</text><text x=\"535\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">l’hivernage</text>\n  <rect x=\"20\" y=\"160\" width=\"330\" height=\"124\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"185\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Le temps qu’il fait</text>\n  <text x=\"185\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">What’s the weather like today ?</text><text x=\"185\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">It’s sunny. It’s hot. It’s windy.</text><text x=\"185\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">It’s raining. It’s cloudy.</text>\n  <rect x=\"370\" y=\"160\" width=\"330\" height=\"124\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"535\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les sensations : to be</text>\n  <text x=\"535\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">I am hungry. I am thirsty.</text><text x=\"535\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">She is cold. He is tired.</text><text x=\"535\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">jamais I have hunger</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Le Sénégal a une saison sèche et une saison des pluies."
+        },
+        {
+          "num": 2,
+          "label": "Le temps se dit avec It is et un adjectif."
+        },
+        {
+          "num": 3,
+          "label": "Les sensations se disent avec to be, jamais avec have."
+        }
+      ]
+    }
+  ]
+}

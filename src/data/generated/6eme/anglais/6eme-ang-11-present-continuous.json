@@ -1,0 +1,516 @@
+{
+  "id": "6eme-ang-11-present-continuous",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 11,
+  "titre_chapitre": "Que fais-tu ? Le présent continu",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Former le présent continu.",
+    "Écrire correctement le -ing.",
+    "Poser la question et nier.",
+    "Choisir entre présent simple et présent continu."
+  ],
+  "prerequis": [
+    "Connaître to be.",
+    "Connaître le présent simple."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "« They ... football now. »",
+      "options": [
+        "play",
+        "plays",
+        "are playing",
+        "is playing"
+      ],
+      "correctIndex": 2,
+      "explanation": "Are playing avec they."
+    },
+    {
+      "question": "« Look ! » appelle plutôt :",
+      "options": [
+        "le présent simple",
+        "le présent continu",
+        "le futur",
+        "le passé"
+      ],
+      "correctIndex": 1,
+      "explanation": "Look ! indique une action en cours."
+    },
+    {
+      "question": "« Writing » vient de :",
+      "options": [
+        "write",
+        "writ",
+        "wrie",
+        "writte"
+      ],
+      "correctIndex": 0,
+      "explanation": "On supprime le e final de write."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Former le présent continu",
+      "introduction": [
+        "Regardez par la fenêtre de la classe : des élèves jouent au football, une marchande vend des mangues, un car rapide passe. Pour décrire ce qui se passe au moment où l’on parle, l’anglais emploie le présent continu."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "La formule et la négation",
+          "contenu": [
+            "Le présent continu se forme avec **to be** au présent (**am**, **is**, **are**) et le **verbe en -ing** : « I **am** play**ing**. » « She **is** read**ing**. » « They **are** eat**ing**. » On l’emploie pour une action **en cours** au moment où l’on parle : « Look ! The pupils **are playing** football right now. » Il correspond au français « être en train de » : « Je suis en train de lire. »",
+            "Pour la **négation**, on met **not** après to be : « I **am not** sleeping. » « He **isn’t** working. » « We **aren’t** watching TV. » Pour la **question**, on place to be devant le sujet : « **Are** you reading ? — Yes, I **am**. / No, I’m not. » « **Is** she cooking ? — Yes, she **is**. / No, she **isn’t**. » « **What** are you **doing** ? — I **’m** writing a letter. » La question **What are you doing ?** est la plus utile du chapitre.",
+            "On emploie souvent le présent continu avec des mots de temps : **now** (maintenant), **right now** (en ce moment même), **at the moment** (en ce moment), **today** (aujourd’hui) et **Look !** ou **Listen !** (Regarde ! Écoute !). « Listen ! The teacher **is talking**. » « Today, my mother **is cooking** thieboudienne. » Les formes courtes sont **I’m**, **he’s**, **she’s**, **it’s**, **we’re**, **they’re** : « She’s running. » « We’re waiting for the bus. »"
+          ],
+          "attention": "Méthode et pièges fréquents : n’oubliez jamais to be : « She reading » est faux, on dit « She is reading ». À la négation, on ne répète pas l’auxiliaire do : on dit « He isn’t working », non « He doesn’t working ». La réponse courte ne reprend pas le verbe : « Yes, I am ».",
+          "tableau": {
+            "titre": "Le présent continu",
+            "headers": [
+              "Forme",
+              "Exemple",
+              "Traduction"
+            ],
+            "rows": [
+              [
+                "affirmation",
+                "She is reading.",
+                "Elle est en train de lire."
+              ],
+              [
+                "négation",
+                "He isn’t working.",
+                "Il n’est pas en train de travailler."
+              ],
+              [
+                "question",
+                "Are you eating ?",
+                "Es-tu en train de manger ?"
+              ],
+              [
+                "réponse courte",
+                "Yes, I am. / No, I’m not.",
+                "Oui. / Non."
+              ],
+              [
+                "avec What",
+                "What are you doing ?",
+                "Que fais-tu ?"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "L’orthographe du -ing",
+          "contenu": [
+            "Dans la plupart des cas, on ajoute simplement **-ing** à la base du verbe : **play → playing**, **eat → eating**, **read → reading**, **work → working**, **sleep → sleeping**, **cook → cooking**. Voici les cas particuliers qu’il faut connaître : trois règles suffisent pour écrire correctement presque tous les verbes de 6ème.",
+            "**Règle 1** : on **supprime le -e final muet** : **write → writing**, **come → coming**, **make → making**, **dance → dancing**, **have → having**. « He is **writing** a letter. » « She is **coming** home. » **Règle 2** : pour un verbe court qui finit par consonne, voyelle, consonne, on **double la consonne finale** : **run → running**, **sit → sitting**, **swim → swimming**, **get → getting**. « The boys are **running**. » **Règle 3** : le verbe **lie** devient **lying**, et **die** devient **dying**. Cette règle est rare.",
+            "Certains verbes ne se mettent pas au présent continu : ce sont les verbes d’état ou de sentiment, comme **like**, **love**, **know**, **want**, **have** (au sens de posséder) et **understand**. On dit « I **like** rice » et non « I am liking rice ». On dit « I **want** some water » et non « I am wanting water ». Pour ces verbes, on emploie toujours le présent simple, même quand on parle d’un moment précis."
+          ],
+          "attention": "Méthode et pièges fréquents : on supprime le e de write (writing) mais on ne double pas la consonne de play (playing, car la fin est une voyelle y). Les verbes like, love, want et know ne se mettent pas au présent continu : « I like it », non « I am liking it ».",
+          "tableau": {
+            "titre": "Orthographe du -ing",
+            "headers": [
+              "Règle",
+              "Verbe",
+              "Forme en -ing"
+            ],
+            "rows": [
+              [
+                "cas général",
+                "play, eat, read",
+                "playing, eating, reading"
+              ],
+              [
+                "e final supprimé",
+                "write, come, make",
+                "writing, coming, making"
+              ],
+              [
+                "consonne doublée",
+                "run, sit, swim",
+                "running, sitting, swimming"
+              ],
+              [
+                "verbe d’état",
+                "like, want, know",
+                "présent simple seulement"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "6a-11-continu"
+      ]
+    },
+    {
+      "titre": "Présent simple ou présent continu ?",
+      "introduction": [
+        "Le présent simple et le présent continu se traduisent tous les deux par le présent en français, mais ils n’ont pas le même sens en anglais. Il faut apprendre à choisir."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "L’habitude ou le moment présent",
+          "contenu": [
+            "On emploie le **présent simple** pour une **habitude**, un fait vrai en général : « Every day, Awa **walks** to school. » « My father **works** at the port. » Les mots qui l’accompagnent sont **every day**, **always**, **often**, **never**. On emploie le **présent continu** pour ce qui se passe **en ce moment** : « Today, Awa **is walking** to school because the bus is late. » Les mots qui l’accompagnent sont **now**, **today**, **at the moment**, **Look !**.",
+            "Comparez : « My mother **cooks** thieboudienne on Sundays. » (habitude) et « My mother **is cooking** thieboudienne now. » (en ce moment). « I **play** football on Saturdays. » (habitude) et « I **am playing** football with my friends now. » (en ce moment). Pour poser la question sur l’habitude : « What do you **do** ? » signifie « Quel est ton métier ? » ; pour l’action en cours : « What are you **doing** ? » signifie « Que fais-tu en ce moment ? »",
+            "Voici un petit dialogue au téléphone. Moussa : « Hello, Awa ! What are you doing ? » Awa : « I’m helping my mother in the kitchen. She’s cooking and I’m washing the rice. What about you ? » Moussa : « I’m watching a football match with my brother. We’re eating peanuts. » Dans ce dialogue, tous les verbes sont au présent continu, car les deux amis parlent de ce qu’ils font à l’instant."
+          ],
+          "attention": "Méthode et pièges fréquents : every day, always et never appellent le présent simple ; now, at the moment et Look ! appellent le présent continu. « What do you do ? » demande le métier, « What are you doing ? » demande l’action en cours. Ne traduisez pas toujours le présent français par le présent simple.",
+          "tableau": {
+            "titre": "Simple ou continu",
+            "headers": [
+              "Présent simple",
+              "Présent continu"
+            ],
+            "rows": [
+              [
+                "Every day, Awa walks to school.",
+                "Today, Awa is walking to school."
+              ],
+              [
+                "I play football on Saturdays.",
+                "I am playing football now."
+              ],
+              [
+                "He never watches TV.",
+                "Look ! He is watching TV."
+              ],
+              [
+                "What do you do ? (métier)",
+                "What are you doing ? (maintenant)"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Décrire une scène",
+          "contenu": [
+            "Pour décrire une image ou une scène, on emploie le présent continu : « In this picture, there **is** a market. A woman **is selling** mangoes. Two children **are buying** oranges. A man **is carrying** a big bag. The sun **is shining** and everybody **is smiling**. » On commence souvent par **there is** ou **there are** pour planter le décor, puis on décrit ce que font les personnages avec le présent continu.",
+            "On emploie aussi le présent continu pour un projet proche déjà décidé, avec un mot de temps : « We **are visiting** my grandmother tomorrow. » Mais ce sens est plus avancé : en 6ème, on retient surtout l’action en cours. On emploie encore le présent continu avec **always** pour une plainte : « You **are always talking** in class ! » Ces deux emplois sont rares : on les rencontre surtout en lecture.",
+            "Pour parler de la météo en cours : « It **is raining** now. » « The sun **is shining**. » « The wind **is blowing**. » Pour dire ce que fait la classe : « The pupils **are writing**. The teacher **is explaining** the lesson. » « The girls **are singing** and the boys **are clapping**. » Pour demander à quelqu’un d’attendre : « Wait ! I **am coming**. » (J’arrive.)"
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Décrire une photo du marché",
+              "enonce": "Sur la photo : une femme vend des mangues, deux enfants achètent des oranges, un homme porte un sac. Décrivez la scène.",
+              "etapes": [
+                "On commence par there is pour poser le lieu.",
+                "Pour chaque personnage, on emploie is ou are et le verbe en -ing.",
+                "On vérifie le -ing : sell → selling, buy → buying, carry → carrying."
+              ],
+              "conclusion": "« There is a market. A woman is selling mangoes. Two children are buying oranges. A man is carrying a bag. »"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Former le -ing",
+      "enonce": "Écrivez la forme en -ing : 1) write 2) run 3) play 4) make 5) sit.",
+      "corrige_etapes": [
+        "1) writing : e final supprimé. 2) running : consonne doublée.",
+        "3) playing : cas général. 4) making : e final supprimé.",
+        "5) sitting : consonne doublée. On applique les trois règles d’orthographe."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Compléter au présent continu",
+      "enonce": "Complétez : 1) Awa (read) a book. 2) The boys (run). 3) I (not sleep). 4) What you (do) ?",
+      "corrige_etapes": [
+        "1) is reading : is et -ing. 2) are running : consonne doublée.",
+        "3) am not sleeping : négation avec not. 4) are you doing : question avec are.",
+        "Il faut employer la bonne forme de to be, puis le -ing."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Simple ou continu",
+      "enonce": "Choisissez : 1) Every day, I (walk / am walking) to school. 2) Look ! The bus (comes / is coming). 3) He (plays / is playing) football on Sundays.",
+      "corrige_etapes": [
+        "1) walk : every day indique l’habitude.",
+        "2) is coming : Look ! indique une action en cours. 3) plays : on Sundays indique l’habitude.",
+        "Every day et on Sundays appellent le simple ; Look ! appelle le continu."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Corriger les erreurs",
+      "enonce": "Corrigez : 1) She reading a book. 2) He doesn’t working. 3) I am liking rice. 4) Are you coming ? Yes, I coming.",
+      "corrige_etapes": [
+        "1) She is reading : on ajoute is. 2) He isn’t working : on emploie isn’t, non doesn’t.",
+        "3) I like rice : like n’a pas de forme continue. 4) Yes, I am : on reprend l’auxiliaire seul.",
+        "On corrige l’auxiliaire, la négation, le verbe d’état puis la réponse courte."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Que font-ils ?",
+      "enonce": "Sur une photo de classe : le professeur explique, les élèves écrivent, une fille chante. Écrivez trois phrases au présent continu et une question.",
+      "corrige_etapes": [
+        "« The teacher is explaining. The pupils are writing. A girl is singing. »",
+        "Question : « What are the pupils doing ? » Réponse : « They are writing. »",
+        "Le verbe write perd son e muet : writing."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Un coup de téléphone",
+      "enonce": "Sujet : vous téléphonez à un ami. Écrivez un dialogue de huit phrases où chacun dit ce qu’il fait en ce moment. Employez le présent continu, une négation, une question avec What et un verbe qui double sa consonne.",
+      "corrige_etapes": [
+        "Modèle : « Hello, Moussa ! What are you doing ? — I’m watching a football match. And you ? — I’m helping my mother. She’s cooking. I’m not watching TV. — Are you cooking too ? — No, I’m washing the rice. We’re running late ! »",
+        "On vérifie : am, is, are suivis de -ing, la négation I’m not, la question What are you doing, un verbe comme run ou sit avec consonne doublée.",
+        "Chaque phrase reste dans le présent continu."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Formule du présent continu :",
+      "options": [
+        "verbe + s",
+        "to be + verbe-ing",
+        "did + verbe",
+        "will + verbe"
+      ],
+      "correctIndex": 1,
+      "explanation": "To be + -ing."
+    },
+    {
+      "question": "« She ... a letter. » (write)",
+      "options": [
+        "is write",
+        "is writing",
+        "writing",
+        "writes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Is writing."
+    },
+    {
+      "question": "-ing de « run » :",
+      "options": [
+        "runing",
+        "running",
+        "runeing",
+        "runn"
+      ],
+      "correctIndex": 1,
+      "explanation": "Consonne doublée."
+    },
+    {
+      "question": "-ing de « make » :",
+      "options": [
+        "makeing",
+        "making",
+        "makking",
+        "maken"
+      ],
+      "correctIndex": 1,
+      "explanation": "On supprime le e."
+    },
+    {
+      "question": "Négation : « He ... working. »",
+      "options": [
+        "don’t",
+        "doesn’t",
+        "isn’t",
+        "hasn’t"
+      ],
+      "correctIndex": 2,
+      "explanation": "Isn’t working."
+    },
+    {
+      "question": "« ... you eating ? »",
+      "options": [
+        "Do",
+        "Does",
+        "Are",
+        "Is"
+      ],
+      "correctIndex": 2,
+      "explanation": "Are you eating."
+    },
+    {
+      "question": "« Look ! » appelle :",
+      "options": [
+        "le présent simple",
+        "le présent continu",
+        "le passé",
+        "le futur"
+      ],
+      "correctIndex": 1,
+      "explanation": "Action en cours."
+    },
+    {
+      "question": "« Every day » appelle :",
+      "options": [
+        "le présent simple",
+        "le présent continu",
+        "le passé",
+        "le futur"
+      ],
+      "correctIndex": 0,
+      "explanation": "Habitude."
+    },
+    {
+      "question": "« What are you doing ? » demande :",
+      "options": [
+        "le métier",
+        "l’action en cours",
+        "l’âge",
+        "le lieu"
+      ],
+      "correctIndex": 1,
+      "explanation": "Action en cours."
+    },
+    {
+      "question": "Un verbe sans forme continue :",
+      "options": [
+        "play",
+        "like",
+        "read",
+        "run"
+      ],
+      "correctIndex": 1,
+      "explanation": "Like est un verbe d’état."
+    },
+    {
+      "question": "Réponse courte correcte à « Are you reading ? » :",
+      "options": [
+        "Yes, I reading.",
+        "Yes, I am.",
+        "Yes, I do.",
+        "Yes, I read."
+      ],
+      "correctIndex": 1,
+      "explanation": "Yes, I am."
+    }
+  ],
+  "fiche_memo": [
+    "Présent continu : am, is, are + verbe-ing ; action en cours.",
+    "Négation : am not, isn’t, aren’t + -ing ; question : Are you… ? What are you doing ?",
+    "-ing : on supprime le e (writing) ; on double la consonne (running).",
+    "Mots de temps : now, at the moment, today, Look !, Listen !",
+    "Présent simple pour l’habitude, présent continu pour le moment.",
+    "Like, love, want, know : jamais au présent continu."
+  ],
+  "lexique": [
+    {
+      "terme": "Now",
+      "definition": "Maintenant."
+    },
+    {
+      "terme": "At the moment",
+      "definition": "En ce moment."
+    },
+    {
+      "terme": "Look",
+      "definition": "Regarde."
+    },
+    {
+      "terme": "Listen",
+      "definition": "Écoute."
+    },
+    {
+      "terme": "Cook",
+      "definition": "Cuisiner."
+    },
+    {
+      "terme": "Run",
+      "definition": "Courir."
+    },
+    {
+      "terme": "Carry",
+      "definition": "Porter."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Formule",
+      "front": "Comment former le présent continu ?",
+      "back": "Am, is, are + verbe-ing."
+    },
+    {
+      "tag": "Règle",
+      "front": "-ing de write ?",
+      "back": "Writing : on supprime le e."
+    },
+    {
+      "tag": "Règle",
+      "front": "-ing de run ?",
+      "back": "Running : consonne doublée."
+    },
+    {
+      "tag": "Formule",
+      "front": "Comment demander ce que fait quelqu’un ?",
+      "back": "What are you doing ?"
+    },
+    {
+      "tag": "Mot",
+      "front": "Quel mot appelle le présent continu ?",
+      "back": "Now, Look !"
+    },
+    {
+      "tag": "Piège",
+      "front": "I am liking ?",
+      "back": "Faux : I like."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : Parler de ce qui se passe, du temps et de la santé",
+  "resume_court": "Décrire une action en train de se dérouler avec le présent continu (am, is, are et le verbe en -ing), écrire correctement le -ing, former la négation et la question, et choisir entre le présent simple pour l’habitude et le présent continu pour le moment présent.",
+  "schemas": [
+    {
+      "id": "6a-11-continu",
+      "titre": "Schéma : le présent continu",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma du présent continu : la formule am, is ou are plus le verbe en -ing, l’orthographe du -ing, et la différence avec le présent simple\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le présent continu : ce qui se passe maintenant</text>\n  <rect x=\"20\" y=\"40\" width=\"680\" height=\"78\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Sujet + am / is / are + verbe-ing</text><text x=\"360\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">I am playing · She is reading · They are eating</text><text x=\"360\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Négation : I am not · isn’t · aren’t + verbe-ing</text>\n  <rect x=\"20\" y=\"134\" width=\"215\" height=\"150\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"127\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Orthographe</text><text x=\"127\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">write → writing</text><text x=\"127\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">run → running</text><text x=\"127\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">play → playing</text><text x=\"127\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">e muet supprimé</text><text x=\"127\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">consonne doublée</text>\n  <rect x=\"252\" y=\"134\" width=\"215\" height=\"150\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Présent simple</text><text x=\"360\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Awa walks to school.</text><text x=\"360\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">every day, always</text><text x=\"360\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">habitude</text>\n  <rect x=\"485\" y=\"134\" width=\"215\" height=\"150\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"592\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Présent continu</text><text x=\"592\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Awa is walking now.</text><text x=\"592\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">now, look !</text><text x=\"592\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">en ce moment</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Le présent continu se forme avec am, is ou are et le verbe en -ing."
+        },
+        {
+          "num": 2,
+          "label": "On supprime le e muet et on double la consonne des verbes courts."
+        },
+        {
+          "num": 3,
+          "label": "Le présent simple dit l’habitude, le présent continu dit le moment présent."
+        }
+      ]
+    }
+  ]
+}

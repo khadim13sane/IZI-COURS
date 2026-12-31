@@ -150266,6 +150266,4178 @@ export const GENERATED_CHAPTERS_RAW = [
     ]
   },
   {
+    "id": "6eme-ang-09-daily-routine",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "anglais",
+    "numero_chapitre": 9,
+    "titre_chapitre": "Ma journée : les habitudes",
+    "duree_heures": 4,
+    "objectifs_pedagogiques": [
+      "Raconter sa journée au présent simple.",
+      "Placer les adverbes de fréquence.",
+      "Poser des questions avec do et does.",
+      "Relier les phrases avec and, but et then."
+    ],
+    "prerequis": [
+      "Connaître l’heure.",
+      "Connaître le présent simple."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "« She ... up at six. »",
+        "options": [
+          "get",
+          "gets",
+          "getting",
+          "is get"
+        ],
+        "correctIndex": 1,
+        "explanation": "À la 3e personne, on ajoute -s : gets."
+      },
+      {
+        "question": "« Never » signifie :",
+        "options": [
+          "toujours",
+          "parfois",
+          "jamais",
+          "souvent"
+        ],
+        "correctIndex": 2,
+        "explanation": "Never : jamais."
+      },
+      {
+        "question": "« ... you go to school by bus ? »",
+        "options": [
+          "Do",
+          "Does",
+          "Are",
+          "Is"
+        ],
+        "correctIndex": 0,
+        "explanation": "Do avec you."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Raconter sa journée",
+        "introduction": [
+          "Un élève de Dakar, de Thiès ou de Kolda a une journée bien réglée : lever, toilette, petit déjeuner, école, devoirs, coucher. Pour la raconter à un correspondant, l’anglais emploie le présent simple, qui décrit ce que l’on fait régulièrement."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les actions de la journée",
+            "contenu": [
+              "Voici les verbes de la journée : **get up** (se lever), **wash** (se laver), **get dressed** (s’habiller), **have breakfast** (prendre le petit déjeuner), **go to school** (aller à l’école), **study** (étudier), **have lunch** (déjeuner), **come back home** (rentrer à la maison), **do my homework** (faire mes devoirs), **help my mother** (aider ma mère), **watch TV** (regarder la télévision) et **go to bed** (aller se coucher). On dit « I **do** my homework » et non « I make my homework ».",
+              "On précise le moment avec **at** et l’heure : « I get up **at** six thirty. » « We have lunch **at** one o’clock. » On précise la partie de la journée avec **in** : « **in** the morning » (le matin), « **in** the afternoon » (l’après-midi), « **in** the evening » (le soir), mais « **at** night » (la nuit). On emploie **on** pour les jours : « **on** Monday », « **on** Sundays ».",
+              "Voici un exemple complet : « My name is Awa. I live in Dakar. I **get up** at six thirty. I **wash** and I **have breakfast** with my brother. I **go to school** at seven thirty. Classes **start** at eight. I **have lunch** at home at one o’clock. In the evening, I **do** my homework and I **help** my mother. I **go to bed** at nine thirty. » Avec **I**, le verbe garde sa forme de base, sans -s."
+            ],
+            "attention": "Méthode et pièges fréquents : on dit « in the morning » mais « at night », et « at six o’clock » avec l’heure. On dit « do my homework », non « make my homework ». Avec he, she et it, le verbe prend -s : « She gets up », « He goes to school », « It starts at eight ».",
+            "tableau": {
+              "titre": "Les moments de la journée",
+              "headers": [
+                "Expression",
+                "Traduction",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "in the morning",
+                  "le matin",
+                  "I study in the morning."
+                ],
+                [
+                  "in the afternoon",
+                  "l’après-midi",
+                  "We play football in the afternoon."
+                ],
+                [
+                  "in the evening",
+                  "le soir",
+                  "I do my homework in the evening."
+                ],
+                [
+                  "at night",
+                  "la nuit",
+                  "I sleep at night."
+                ],
+                [
+                  "at six thirty",
+                  "à six heures trente",
+                  "She gets up at six thirty."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Le verbe à la 3e personne et les questions",
+            "contenu": [
+              "Rappel de la règle : avec **he**, **she** et **it**, on ajoute **-s** au verbe : « She **wakes** up. » On ajoute **-es** après **-ch**, **-sh**, **-s**, **-x** et **-o** : « He **watches** TV. » « She **goes** to school. » « He **washes** his face. » Quand le verbe se termine par consonne + **y**, **y** devient **ies** : « study → She **studies** English. » Le verbe **have** devient **has** : « He **has** breakfast at seven. »",
+              "Pour poser une question, on emploie **do** avec I, you, we et they, et **does** avec he, she et it. « **Do** you get up at six ? — Yes, I **do**. / No, I **don’t**. » « **Does** Moussa go to school by bus ? — Yes, he **does**. / No, he **doesn’t**. » Après **does** et **doesn’t**, le verbe **perd son -s** : « Does she **study** ? » On pose aussi des questions avec un mot interrogatif : « **What time** do you get up ? » « **Where** does he have lunch ? » « **When** do they play football ? »",
+              "Voici un dialogue. Moussa : « What time do you get up, Awa ? » Awa : « I get up at six thirty. And you ? » Moussa : « I get up at six. I walk to school with my friends. » Awa : « Does your sister go to school too ? » Moussa : « Yes, she does. She goes by bus. » Ce dialogue reprend la question avec **What time**, la réponse courte avec **does** et la 3e personne avec -s."
+            ],
+            "attention": "Méthode et pièges fréquents : après does et doesn’t, on n’ajoute pas de -s : « Does she study ? », non « Does she studies ? ». L’auxiliaire porte la marque de la 3e personne, pas le verbe. Dans la réponse courte, on reprend l’auxiliaire : « Yes, she does ».",
+            "tableau": {
+              "titre": "Questions et négations",
+              "headers": [
+                "Personne",
+                "Question",
+                "Négation"
+              ],
+              "rows": [
+                [
+                  "I, you, we, they",
+                  "Do you get up early ?",
+                  "I don’t get up early."
+                ],
+                [
+                  "he, she, it",
+                  "Does she get up early ?",
+                  "She doesn’t get up early."
+                ],
+                [
+                  "avec What time",
+                  "What time do you get up ?",
+                  "I get up at six."
+                ],
+                [
+                  "réponse courte",
+                  "Yes, I do. / No, I don’t.",
+                  "Yes, she does. / No, she doesn’t."
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "6a-09-journee"
+        ]
+      },
+      {
+        "titre": "Dire la fréquence et relier ses phrases",
+        "introduction": [
+          "Pour dire avec quelle régularité on fait une action, on emploie les adverbes de fréquence ; pour que le récit soit fluide, on relie ses phrases avec des mots simples."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Les adverbes de fréquence",
+            "contenu": [
+              "Du plus fréquent au moins fréquent : **always** (toujours, 100 %), **usually** (d’habitude), **often** (souvent), **sometimes** (parfois) et **never** (jamais, 0 %). « I **always** do my homework. » « We **often** play football after school. » « Sometimes, I walk to school. » « He **never** eats sweets. » Ces adverbes répondent à la question **How often** ... ? (À quelle fréquence ... ?) : « How often do you watch TV ? — Sometimes. »",
+              "**Place de l’adverbe** : il se met **avant le verbe principal** : « She **always** wakes up early. » Mais il se met **après le verbe to be** : « She **is always** on time. » « They **are never** late. » Avec **sometimes**, on peut aussi le mettre au début de la phrase : « **Sometimes**, I walk to school. » **Never** a déjà un sens négatif : on ne dit pas « I don’t never go ». On dit « I **never** go to school by car. »",
+              "On précise aussi la fréquence avec des expressions : **every day** (tous les jours), **every morning** (tous les matins), **once a week** (une fois par semaine), **twice a week** (deux fois par semaine), **on Sundays** (le dimanche). « We have thieboudienne **once a week**. » « I play football **twice a week**. » « The market is open **every day**. » Ces expressions se placent à la fin de la phrase."
+            ],
+            "attention": "Méthode et pièges fréquents : l’adverbe se place avant le verbe (« I always do »), mais après to be (« She is always late »). N’employez jamais « don’t » avec never : never est déjà négatif. Gardez le -s à la 3e personne : « He never eats », non « He never eat ».",
+            "tableau": {
+              "titre": "Les adverbes de fréquence",
+              "headers": [
+                "Adverbe",
+                "Sens",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "always",
+                  "toujours",
+                  "She always wakes up at 6:30."
+                ],
+                [
+                  "usually / often",
+                  "d’habitude / souvent",
+                  "We often play football."
+                ],
+                [
+                  "sometimes",
+                  "parfois",
+                  "Sometimes, I walk to school."
+                ],
+                [
+                  "never",
+                  "jamais",
+                  "He never eats sweets."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Relier ses phrases : and, but, then",
+            "contenu": [
+              "Pour rendre un récit fluide, on emploie des mots de liaison : **and** (et), **but** (mais), **then** (puis, ensuite), **after that** (après cela), **first** (d’abord), **finally** (enfin) et **because** (parce que). « I get up at six **and** I wash. **Then** I have breakfast. **After that**, I go to school. » « I like football **but** I don’t like basketball. » « I go to bed early **because** I get up at six. »",
+              "Pour parler d’un jour particulier, on précise le jour : « **On Saturday**, I don’t go to school. I help my mother and I play with my friends. » « **On Sunday**, we visit my grandmother in Thiès. » On compare aussi deux journées : « Awa **gets up** at six, **but** her brother **gets up** at seven. » Attention à la 3e personne dans les deux parties de la phrase.",
+              "Pour parler d’un travail à la maison, on dit : « I **help** my mother with the housework. » (J’aide ma mère aux travaux ménagers.) « I **clean** my room. » « I **go to the market** with my aunt. » Pour dire l’heure de fin des cours : « School **finishes** at five. » On emploie le présent simple parce qu’il s’agit d’un emploi du temps régulier."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Raconter une journée en phrases liées",
+                "enonce": "Racontez la journée de Fatou : lever à six heures, petit déjeuner, école à sept heures trente, devoirs le soir. Elle n’aime pas se coucher tard.",
+                "etapes": [
+                  "On emploie le présent simple avec -s à la 3e personne : gets up, has, goes, does.",
+                  "On relie avec then, after that, and.",
+                  "On précise l’heure avec at et la fréquence avec never."
+                ],
+                "conclusion": "« Fatou gets up at six. Then she has breakfast and she goes to school at seven thirty. In the evening, she does her homework. She never goes to bed late. »"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "La bonne forme du verbe",
+        "enonce": "Complétez : 1) Awa (get up) at six. 2) He (watch) TV at night. 3) She (study) English. 4) Moussa (have) lunch at one.",
+        "corrige_etapes": [
+          "1) gets up : -s à la 3e personne. 2) watches : -es après -ch.",
+          "3) studies : y devient ies après une consonne. 4) has : have devient has.",
+          "On applique la règle de la 3e personne du présent simple."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Do ou does",
+        "enonce": "Complétez et répondez : 1) ... you get up at six ? (oui) 2) ... Fatou go to school by bus ? (non) 3) What time ... they have lunch ?",
+        "corrige_etapes": [
+          "1) Do you get up at six ? — Yes, I do. 2) Does Fatou go to school by bus ? — No, she doesn’t.",
+          "3) What time do they have lunch ? : do avec they.",
+          "On emploie do avec I, you, we, they et does avec he, she, it."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Placer l’adverbe",
+        "enonce": "Placez l’adverbe : 1) I do my homework (always). 2) She is late (never). 3) We play football on Sundays (often).",
+        "corrige_etapes": [
+          "1) I always do my homework : avant le verbe principal.",
+          "2) She is never late : après le verbe to be. 3) We often play football on Sundays : avant le verbe.",
+          "La place change avec to be : l’adverbe vient après."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Corriger les erreurs",
+        "enonce": "Corrigez : 1) She don’t get up early. 2) Does he goes to school ? 3) I make my homework. 4) I don’t never watch TV.",
+        "corrige_etapes": [
+          "1) She doesn’t get up early : doesn’t avec she. 2) Does he go to school ? : sans -s après does.",
+          "3) I do my homework : do, non make. 4) I never watch TV : never est déjà négatif.",
+          "On corrige l’auxiliaire, puis le -s, puis le verbe, puis la double négation."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Poser les questions",
+        "enonce": "Écrivez trois questions pour interroger un correspondant sur sa journée : l’heure du lever, le lieu du déjeuner, la fréquence de la télévision.",
+        "corrige_etapes": [
+          "« What time do you get up ? » « Where do you have lunch ? » « How often do you watch TV ? »",
+          "On emploie do avec you et le verbe sans -s ; chaque question commence par un mot interrogatif.",
+          "Réponse possible : « I get up at six. I have lunch at home. I sometimes watch TV. »"
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Ma journée",
+        "enonce": "Sujet : racontez votre journée ordinaire en huit phrases. Employez le présent simple, deux heures avec at, deux adverbes de fréquence, then ou after that, et une phrase sur un membre de votre famille à la 3e personne.",
+        "corrige_etapes": [
+          "Modèle : « I get up at six thirty. I wash and I have breakfast. Then I go to school at seven thirty. I always do my homework in the evening. I sometimes help my mother. My brother gets up at seven. He never watches TV in the morning. I go to bed at nine. »",
+          "On vérifie : at avec l’heure, always et sometimes bien placés, then, la 3e personne avec -s (gets, watches).",
+          "Le récit suit l’ordre de la journée."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "« I ... up at six. »",
+        "options": [
+          "get",
+          "gets",
+          "getting",
+          "am get"
+        ],
+        "correctIndex": 0,
+        "explanation": "Get avec I."
+      },
+      {
+        "question": "« He ... TV at night. »",
+        "options": [
+          "watch",
+          "watchs",
+          "watches",
+          "watching"
+        ],
+        "correctIndex": 2,
+        "explanation": "Watches : -es après -ch."
+      },
+      {
+        "question": "« She ... English. » (to study)",
+        "options": [
+          "studys",
+          "studies",
+          "studyes",
+          "study"
+        ],
+        "correctIndex": 1,
+        "explanation": "Studies."
+      },
+      {
+        "question": "« ... Moussa go to school by bus ? »",
+        "options": [
+          "Do",
+          "Does",
+          "Is",
+          "Are"
+        ],
+        "correctIndex": 1,
+        "explanation": "Does avec Moussa."
+      },
+      {
+        "question": "Après « does », le verbe :",
+        "options": [
+          "prend -s",
+          "reste sans -s",
+          "prend -ing",
+          "prend -ed"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sans -s."
+      },
+      {
+        "question": "« Always » signifie :",
+        "options": [
+          "jamais",
+          "toujours",
+          "parfois",
+          "souvent"
+        ],
+        "correctIndex": 1,
+        "explanation": "Toujours."
+      },
+      {
+        "question": "Place de l’adverbe avec to be :",
+        "options": [
+          "avant be",
+          "après be",
+          "à la fin",
+          "jamais"
+        ],
+        "correctIndex": 1,
+        "explanation": "She is always late."
+      },
+      {
+        "question": "« I ... homework. » :",
+        "options": [
+          "make my",
+          "do my",
+          "put my",
+          "take my"
+        ],
+        "correctIndex": 1,
+        "explanation": "Do my homework."
+      },
+      {
+        "question": "« The morning » avec la préposition :",
+        "options": [
+          "at the morning",
+          "in the morning",
+          "on the morning",
+          "to the morning"
+        ],
+        "correctIndex": 1,
+        "explanation": "In the morning."
+      },
+      {
+        "question": "« At » s’emploie avec :",
+        "options": [
+          "un jour",
+          "une heure",
+          "un mois",
+          "une saison"
+        ],
+        "correctIndex": 1,
+        "explanation": "At six o’clock."
+      },
+      {
+        "question": "Phrase correcte :",
+        "options": [
+          "I don’t never go.",
+          "I never go.",
+          "I never don’t go.",
+          "I no never go."
+        ],
+        "correctIndex": 1,
+        "explanation": "Never est déjà négatif."
+      }
+    ],
+    "fiche_memo": [
+      "Présent simple : -s à la 3e personne ; -es après ch, sh, s, x, o ; y devient ies ; have devient has.",
+      "Question : Do… ? (I, you, we, they) Does… ? (he, she, it) ; après does, pas de -s.",
+      "Adverbes : always, usually, often, sometimes, never.",
+      "Place : avant le verbe, mais après to be.",
+      "At six o’clock, in the morning, at night, on Sundays.",
+      "Liaison : and, but, then, after that, because."
+    ],
+    "lexique": [
+      {
+        "terme": "Get up",
+        "definition": "Se lever."
+      },
+      {
+        "terme": "Homework",
+        "definition": "Devoirs."
+      },
+      {
+        "terme": "Always",
+        "definition": "Toujours."
+      },
+      {
+        "terme": "Never",
+        "definition": "Jamais."
+      },
+      {
+        "terme": "Sometimes",
+        "definition": "Parfois."
+      },
+      {
+        "terme": "Every day",
+        "definition": "Tous les jours."
+      },
+      {
+        "terme": "Then",
+        "definition": "Puis."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Règle",
+        "front": "Verbe à la 3e personne ?",
+        "back": "On ajoute -s ou -es."
+      },
+      {
+        "tag": "Règle",
+        "front": "Après does, le verbe ?",
+        "back": "Reste sans -s."
+      },
+      {
+        "tag": "Mot",
+        "front": "Que signifie never ?",
+        "back": "Jamais."
+      },
+      {
+        "tag": "Règle",
+        "front": "Place de always avec to be ?",
+        "back": "Après be : She is always late."
+      },
+      {
+        "tag": "Formule",
+        "front": "Comment demander l’heure du lever ?",
+        "back": "What time do you get up ?"
+      },
+      {
+        "tag": "Piège",
+        "front": "I don’t never ?",
+        "back": "Non : I never go."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : La famille, la maison et la vie de tous les jours",
+    "resume_court": "Raconter sa journée d’élève au présent simple, dire l’heure des actions avec at, employer les adverbes de fréquence always, usually, often, sometimes et never à la bonne place, poser des questions avec do et does, et relier ses phrases avec and, but et then.",
+    "schemas": [
+      {
+        "id": "6a-09-journee",
+        "titre": "Schéma : ma journée et les adverbes de fréquence",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la journée : les actions habituelles dans l’ordre, les adverbes de fréquence de always à never, et la place de l’adverbe avant le verbe\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Ma journée : le présent simple et la fréquence</text>\n  <rect x=\"20\" y=\"40\" width=\"160\" height=\"90\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"100\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Le matin</text><text x=\"100\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">I get up at 6:30.</text><text x=\"100\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">I have breakfast.</text>\n  <line x1=\"184\" y1=\"85\" x2=\"200\" y2=\"85\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"200,77 214,85 200,93\" fill=\"#0F172A\"/>\n  <rect x=\"218\" y=\"40\" width=\"160\" height=\"90\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"298\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">À l’école</text><text x=\"298\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">I go to school.</text><text x=\"298\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">I study maths.</text>\n  <line x1=\"382\" y1=\"85\" x2=\"398\" y2=\"85\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"398,77 412,85 398,93\" fill=\"#0F172A\"/>\n  <rect x=\"416\" y=\"40\" width=\"160\" height=\"90\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"496\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Le soir</text><text x=\"496\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">I do my homework.</text><text x=\"496\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">I go to bed at 9.</text>\n  <rect x=\"20\" y=\"150\" width=\"680\" height=\"134\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les adverbes de fréquence</text>\n  <text x=\"110\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">always</text><text x=\"250\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">usually</text><text x=\"390\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">sometimes</text><text x=\"530\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">never</text>\n  <text x=\"110\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">toujours</text><text x=\"250\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">d’habitude</text><text x=\"390\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">parfois</text><text x=\"530\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">jamais</text>\n  <text x=\"360\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">L’adverbe se place avant le verbe : I always do my homework.</text><text x=\"360\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Mais après to be : She is always late.</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Le présent simple décrit les actions de la journée dans l’ordre."
+          },
+          {
+            "num": 2,
+            "label": "Always, usually, sometimes et never indiquent la fréquence."
+          },
+          {
+            "num": 3,
+            "label": "L’adverbe se place avant le verbe, mais après to be."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-ang-10-people-clothes",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "anglais",
+    "numero_chapitre": 10,
+    "titre_chapitre": "Décrire les gens : le corps et les vêtements",
+    "duree_heures": 4,
+    "objectifs_pedagogiques": [
+      "Nommer le corps et les vêtements.",
+      "Décrire une personne.",
+      "Placer l’adjectif avant le nom.",
+      "Former le comparatif."
+    ],
+    "prerequis": [
+      "Connaître to be et have got.",
+      "Connaître les couleurs."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "« She has got ... eyes. »",
+        "options": [
+          "blacks",
+          "black",
+          "blackes",
+          "a black"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’adjectif ne prend pas de -s."
+      },
+      {
+        "question": "« Tall » signifie :",
+        "options": [
+          "petit",
+          "grand",
+          "gros",
+          "mince"
+        ],
+        "correctIndex": 1,
+        "explanation": "Tall : grand."
+      },
+      {
+        "question": "« Moussa is ... than Ali. »",
+        "options": [
+          "tall",
+          "taller",
+          "more tall",
+          "tallest"
+        ],
+        "correctIndex": 1,
+        "explanation": "Taller than."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Décrire une personne et ses vêtements",
+        "introduction": [
+          "Au marché de Sandaga, devant l’école ou à une fête de famille, on décrit souvent les gens : leur taille, leurs cheveux, leurs vêtements. Pour cela, l’anglais combine le verbe to be, le verbe have got et des adjectifs placés avant le nom."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Le corps et les vêtements",
+            "contenu": [
+              "Voici les parties du corps : **head** (la tête), **hair** (les cheveux), **eyes** (les yeux), **nose** (le nez), **mouth** (la bouche), **ears** (les oreilles), **arm** (le bras), **hand** (la main), **leg** (la jambe), **foot** (le pied, pluriel **feet**) et **face** (le visage). Attention : **hair** est non dénombrable en anglais : on dit « her hair **is** black » et « He has got short hair ».",
+              "Voici les vêtements : **a shirt** (une chemise), **a T-shirt** (un tee-shirt), **a dress** (une robe), **a skirt** (une jupe), **trousers** (un pantalon), **shorts** (un short), **shoes** (des chaussures), **sandals** (des sandales), **a cap** (une casquette), **a boubou** (un boubou), **a scarf** (un foulard) et **a school uniform** (un uniforme scolaire). **Trousers**, **shorts** et **shoes** sont toujours au pluriel : « My trousers **are** new. »",
+              "Pour parler de ce que l’on porte, on emploie **wear** (porter) ou le présent continu : « Awa **wears** a blue dress. » On dit aussi « She is **wearing** a white scarf. » Pour décrire l’âge et l’aspect : « He is **young** », « She is **old** », « He is **tall** », « She is **short** », « He is **thin** » (mince), « She is **strong** » (forte). On dit aussi « She is **beautiful** » (belle), « He is **handsome** » (beau, pour un homme)."
+            ],
+            "attention": "Méthode et pièges fréquents : « trousers », « shorts » et « shoes » sont toujours au pluriel et se conjuguent avec are. On dit « a pair of trousers » pour un seul pantalon. « Hair » est non dénombrable : « her hair is long », non « her hairs are long ».",
+            "tableau": {
+              "titre": "Le corps et les vêtements",
+              "headers": [
+                "Anglais",
+                "Français",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "hair",
+                  "les cheveux",
+                  "She has got long hair."
+                ],
+                [
+                  "eyes",
+                  "les yeux",
+                  "He has got brown eyes."
+                ],
+                [
+                  "trousers",
+                  "un pantalon",
+                  "His trousers are blue."
+                ],
+                [
+                  "a boubou",
+                  "un boubou",
+                  "My father wears a white boubou."
+                ],
+                [
+                  "shoes",
+                  "des chaussures",
+                  "I wear black shoes at school."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "To be, have got et la place de l’adjectif",
+            "contenu": [
+              "Pour décrire une personne, on emploie **to be** pour la taille, l’âge, l’aspect et l’état : « He **is** tall. » « She **is** twelve. » « They **are** thin. » On emploie **have got** pour les traits physiques : « She **has got** black eyes. » « He **has got** short hair. » On peut aussi dire « He has a big nose ». Ne dites pas « He has tall » ni « He is short hair ».",
+              "**Place de l’adjectif** : en anglais, l’adjectif se met **avant le nom** et **ne prend jamais de -s** au pluriel : « **white** shoes » (des chaussures blanches), « a **long** boubou », « **two big** brothers ». Quand il y a plusieurs adjectifs, on les accumule sans virgule ni « et » : « a **long white** boubou ». Après le verbe **to be**, l’adjectif se place après : « The boubou **is** long. »",
+              "Pour demander une description, on dit : « **What does** he **look like** ? » (À quoi ressemble-t-il ?). On répond : « He **is** tall and thin. He **has got** short black hair and brown eyes. » On dit aussi « **What colour** is your shirt ? — It is blue. » Pour la question sur la taille : « **How tall** are you ? — I am one metre sixty. » Pour décrire quelqu’un de la famille : « My grandmother **is** old, but she **is** very strong. »"
+            ],
+            "attention": "Méthode et pièges fréquents : l’adjectif se place avant le nom et reste invariable : « white shoes », jamais « whites shoes » ni « shoes white ». Pour la taille on emploie to be (« He is tall »), pour les traits have got (« He has got short hair »).",
+            "tableau": {
+              "titre": "To be ou have got",
+              "headers": [
+                "Verbe",
+                "Sert à décrire",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "to be",
+                  "taille, âge, aspect",
+                  "She is tall and young."
+                ],
+                [
+                  "have got",
+                  "cheveux, yeux, nez",
+                  "She has got black eyes."
+                ],
+                [
+                  "wear",
+                  "les vêtements",
+                  "He wears a white boubou."
+                ],
+                [
+                  "look like",
+                  "l’apparence",
+                  "What does he look like ?"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "6a-10-description"
+        ]
+      },
+      {
+        "titre": "Comparer deux personnes ou deux objets",
+        "introduction": [
+          "Pour dire qu’une personne est plus grande qu’une autre, ou qu’un vêtement coûte plus cher, on emploie le comparatif. L’anglais en possède deux formes, selon la longueur de l’adjectif."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Le comparatif de supériorité",
+            "contenu": [
+              "Si l’adjectif est **court** (une syllabe), on ajoute **-er** et on emploie **than** (que) : « tall → **taller than** », « short → **shorter than** », « old → **older than** » « fast → **faster than** ». « Moussa is **taller than** Ali. » « My brother is **older than** me. » Si l’adjectif se termine par une consonne après une voyelle courte, on double la consonne : « big → **bigger** », « hot → **hotter** », « thin → **thinner** ».",
+              "Si l’adjectif est **long** (deux syllabes ou plus), on met **more** avant l’adjectif et **than** après : « expensive → **more expensive than** », « beautiful → **more beautiful than** », « comfortable → **more comfortable than** ». « This dress is **more expensive than** that shirt. » Pour les adjectifs en **-y**, **y** devient **ier** : « happy → **happier** », « easy → **easier** », « heavy → **heavier** ».",
+              "Quelques comparatifs sont **irréguliers** : **good → better** (meilleur) et **bad → worse** (pire). « This rice is **better than** that rice. » « The weather is **worse** today. » Pour dire qu’ils sont pareils, on emploie **as … as** : « Awa is **as tall as** Fatou. » Pour dire qu’une chose est moins que l’autre : « **not as … as** » : « Ali is **not as tall as** Moussa. » Ces tournures sont fréquentes dans les descriptions."
+            ],
+            "attention": "Méthode et pièges fréquents : on ne combine pas les deux formes : « more taller » est faux, on dit « taller ». Après le comparatif, on emploie than et non « that » ni « as ». Pensez aux irréguliers : « better » et non « more good ».",
+            "tableau": {
+              "titre": "Former le comparatif",
+              "headers": [
+                "Type d’adjectif",
+                "Règle",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "court",
+                  "+ er than",
+                  "tall → taller than"
+                ],
+                [
+                  "court avec doublement",
+                  "consonne doublée + er",
+                  "big → bigger than"
+                ],
+                [
+                  "en -y",
+                  "y devient ier",
+                  "happy → happier than"
+                ],
+                [
+                  "long",
+                  "more + adjectif + than",
+                  "more expensive than"
+                ],
+                [
+                  "irrégulier",
+                  "forme spéciale",
+                  "good → better ; bad → worse"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Décrire et comparer dans un texte",
+            "contenu": [
+              "Voici un texte complet : « Awa and Fatou are sisters. Awa **is taller than** Fatou. Fatou **has got** longer hair, **but** Awa **has got** bigger eyes. Awa **wears** a blue dress and white shoes. Fatou **wears** a yellow skirt. Awa’s dress is **more expensive than** Fatou’s skirt. Both of them are **very beautiful**. » Ce texte emploie **to be**, **have got**, **wear** et le comparatif.",
+              "Pour dire que l’on préfère quelque chose : « I **prefer** the red dress. » « I **like** the blue shirt **better**. » Pour demander le prix d’un vêtement au marché : « **How much** is this boubou ? » « **How much** are these shoes ? » Pour dire que c’est trop cher : « It is **too expensive**. » Pour dire que cela convient : « It is **nice**. » Ces phrases préparent le chapitre sur le marché.",
+              "Pour parler d’un uniforme d’école : « At my school, we **wear** a blue uniform. The girls **wear** a skirt and the boys **wear** trousers. » « We **must** wear it every day. » (Voir le chapitre sur les modaux.) On dit aussi **fashion** (la mode) et **tailor** (le tailleur), un métier très présent au Sénégal : « The tailor makes boubous and dresses. » L’adjectif **traditional** (traditionnel) décrit un vêtement comme le boubou."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Comparer deux personnes",
+                "enonce": "Moussa mesure 1,60 m et Ali 1,50 m. Ali a les cheveux courts, Moussa les cheveux longs. Comparez-les en deux phrases.",
+                "etapes": [
+                  "Adjectif court : tall devient taller than.",
+                  "Pour les cheveux, on emploie have got avec un adjectif avant le nom.",
+                  "On relie les deux phrases avec but."
+                ],
+                "conclusion": "« Moussa is taller than Ali. Moussa has got long hair, but Ali has got short hair. »"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "To be ou have got",
+        "enonce": "Complétez avec is ou has got : 1) She ... tall. 2) He ... black eyes. 3) My sister ... long hair. 4) They ... young.",
+        "corrige_etapes": [
+          "1) is : la taille se dit avec to be. 2) has got : traits du visage.",
+          "3) has got : les cheveux avec have got. 4) are : âge avec to be (they are).",
+          "Pour la taille et l’âge on emploie to be ; pour les cheveux et les yeux, have got."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Mettre en ordre",
+        "enonce": "Mettez les mots dans l’ordre : 1) shoes / white / has / Awa. 2) boubou / long / a / wears / he.",
+        "corrige_etapes": [
+          "1) Awa has white shoes : l’adjectif white avant le nom shoes.",
+          "2) He wears a long boubou : long avant boubou.",
+          "L’adjectif se place avant le nom et reste invariable."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Former le comparatif",
+        "enonce": "Écrivez le comparatif : 1) tall 2) big 3) happy 4) expensive 5) good.",
+        "corrige_etapes": [
+          "1) taller than : adjectif court. 2) bigger than : consonne doublée.",
+          "3) happier than : y devient ier. 4) more expensive than : adjectif long.",
+          "5) better than : comparatif irrégulier de good."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Corriger les erreurs",
+        "enonce": "Corrigez : 1) She has got blacks eyes. 2) Moussa is more tall than Ali. 3) He is short hair. 4) My trousers is new.",
+        "corrige_etapes": [
+          "1) black eyes : l’adjectif ne prend pas de -s. 2) taller than : adjectif court.",
+          "3) He has got short hair : have got pour les cheveux. 4) My trousers are new : trousers est pluriel.",
+          "On corrige l’accord, le comparatif, le verbe puis le pluriel."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Comparer",
+        "enonce": "Fatou a 12 ans et Awa 14 ans. Le boubou coûte 15 000 FCFA et la robe 10 000 FCFA. Écrivez deux phrases de comparaison.",
+        "corrige_etapes": [
+          "« Awa is older than Fatou. »",
+          "« The boubou is more expensive than the dress. »",
+          "Old est court donc older than ; expensive est long donc more expensive than."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Portrait",
+        "enonce": "Sujet : décrivez un camarade et comparez-le à vous en huit phrases. Employez to be, have got, wear, deux adjectifs avant un nom et deux comparatifs.",
+        "corrige_etapes": [
+          "Modèle : « My friend Ali is twelve. He is tall and thin. He has got short black hair and brown eyes. He wears a white shirt and blue trousers. He has got big black shoes. He is taller than me. I am older than him. His shirt is more expensive than my T-shirt. »",
+          "On vérifie : to be pour la taille, has got pour les traits, adjectifs avant le nom sans -s, taller than et more expensive than, older than.",
+          "Le portrait va du général (âge, taille) au détail (vêtements)."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "« Hair » signifie :",
+        "options": [
+          "les yeux",
+          "les cheveux",
+          "la main",
+          "le nez"
+        ],
+        "correctIndex": 1,
+        "explanation": "Hair : cheveux."
+      },
+      {
+        "question": "« He ... got brown eyes. »",
+        "options": [
+          "is",
+          "has",
+          "have",
+          "does"
+        ],
+        "correctIndex": 1,
+        "explanation": "Has got."
+      },
+      {
+        "question": "« She ... tall. »",
+        "options": [
+          "is",
+          "has got",
+          "have",
+          "does"
+        ],
+        "correctIndex": 0,
+        "explanation": "Taille avec to be."
+      },
+      {
+        "question": "« White shoes » : l’adjectif se place :",
+        "options": [
+          "après le nom",
+          "avant le nom",
+          "à la fin",
+          "avec un -s"
+        ],
+        "correctIndex": 1,
+        "explanation": "Avant le nom."
+      },
+      {
+        "question": "« My trousers ... new. »",
+        "options": [
+          "is",
+          "are",
+          "am",
+          "has"
+        ],
+        "correctIndex": 1,
+        "explanation": "Trousers est pluriel."
+      },
+      {
+        "question": "Comparatif de « tall » :",
+        "options": [
+          "more tall",
+          "taller",
+          "tallest",
+          "tallier"
+        ],
+        "correctIndex": 1,
+        "explanation": "Taller."
+      },
+      {
+        "question": "Comparatif de « big » :",
+        "options": [
+          "biger",
+          "bigger",
+          "more big",
+          "biggest"
+        ],
+        "correctIndex": 1,
+        "explanation": "Doublement du g."
+      },
+      {
+        "question": "Comparatif de « expensive » :",
+        "options": [
+          "expensiver",
+          "more expensive",
+          "most expensive",
+          "expensively"
+        ],
+        "correctIndex": 1,
+        "explanation": "More expensive."
+      },
+      {
+        "question": "Comparatif de « good » :",
+        "options": [
+          "gooder",
+          "more good",
+          "better",
+          "best"
+        ],
+        "correctIndex": 2,
+        "explanation": "Better."
+      },
+      {
+        "question": "« Ali is ... than Moussa. » (old)",
+        "options": [
+          "old",
+          "older",
+          "more old",
+          "oldest"
+        ],
+        "correctIndex": 1,
+        "explanation": "Older than."
+      },
+      {
+        "question": "« A boubou » est :",
+        "options": [
+          "une chaussure",
+          "un vêtement traditionnel",
+          "un bijou",
+          "une coiffure"
+        ],
+        "correctIndex": 1,
+        "explanation": "Vêtement traditionnel."
+      }
+    ],
+    "fiche_memo": [
+      "To be : taille, âge ; have got : cheveux, yeux ; wear : vêtements.",
+      "L’adjectif se place avant le nom et ne prend pas de -s.",
+      "Trousers, shorts, shoes : toujours au pluriel.",
+      "Comparatif court : -er than (tall, taller) ; doublement : big, bigger.",
+      "Comparatif long : more … than (more expensive than).",
+      "Irréguliers : good, better ; bad, worse. Égalité : as … as."
+    ],
+    "lexique": [
+      {
+        "terme": "Hair",
+        "definition": "Cheveux."
+      },
+      {
+        "terme": "Eyes",
+        "definition": "Yeux."
+      },
+      {
+        "terme": "Shoes",
+        "definition": "Chaussures."
+      },
+      {
+        "terme": "Tall",
+        "definition": "Grand."
+      },
+      {
+        "terme": "Short",
+        "definition": "Petit ou court."
+      },
+      {
+        "terme": "Wear",
+        "definition": "Porter."
+      },
+      {
+        "terme": "Than",
+        "definition": "Que (comparaison)."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Règle",
+        "front": "Où place-t-on l’adjectif ?",
+        "back": "Avant le nom, sans -s."
+      },
+      {
+        "tag": "Règle",
+        "front": "Verbe pour les cheveux et les yeux ?",
+        "back": "Have got."
+      },
+      {
+        "tag": "Règle",
+        "front": "Comparatif d’un adjectif court ?",
+        "back": "-er than : taller than."
+      },
+      {
+        "tag": "Règle",
+        "front": "Comparatif d’un adjectif long ?",
+        "back": "more … than."
+      },
+      {
+        "tag": "Mot",
+        "front": "Comparatif de good ?",
+        "back": "Better."
+      },
+      {
+        "tag": "Piège",
+        "front": "More taller ?",
+        "back": "Faux : taller."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : La famille, la maison et la vie de tous les jours",
+    "resume_court": "Nommer les parties du corps et les vêtements, décrire une personne avec to be et have got, placer l’adjectif avant le nom sans -s, et comparer deux personnes ou deux objets avec les comparatifs en -er than et more … than.",
+    "schemas": [
+      {
+        "id": "6a-10-description",
+        "titre": "Schéma : décrire et comparer",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la description : to be pour la taille, have got pour les traits, l’adjectif avant le nom, et les comparatifs en -er than et more than\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Décrire et comparer</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"104\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"127\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">To be</text><text x=\"127\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">He is tall.</text><text x=\"127\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">She is young.</text><text x=\"127\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">taille, âge, aspect</text>\n  <rect x=\"252\" y=\"40\" width=\"215\" height=\"104\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Have got</text><text x=\"360\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">She has got black eyes.</text><text x=\"360\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">He has got short hair.</text><text x=\"360\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">traits du visage</text>\n  <rect x=\"485\" y=\"40\" width=\"215\" height=\"104\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"592\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Adjectif</text><text x=\"592\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">white shoes</text><text x=\"592\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">a long boubou</text><text x=\"592\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">avant le nom, sans -s</text>\n  <rect x=\"20\" y=\"160\" width=\"330\" height=\"124\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"185\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Adjectif court : -er than</text>\n  <text x=\"185\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">tall → taller than</text><text x=\"185\" y=\"234\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">big → bigger than</text><text x=\"185\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Moussa is taller than Ali.</text>\n  <rect x=\"370\" y=\"160\" width=\"330\" height=\"124\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"535\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Adjectif long : more … than</text>\n  <text x=\"535\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">expensive → more expensive</text><text x=\"535\" y=\"234\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">good → better than</text><text x=\"535\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">The dress is more expensive.</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "To be décrit la taille et l’âge ; have got décrit les traits."
+          },
+          {
+            "num": 2,
+            "label": "L’adjectif se place avant le nom et ne prend pas de -s."
+          },
+          {
+            "num": 3,
+            "label": "Adjectif court : -er than ; adjectif long : more … than."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-ang-11-present-continuous",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "anglais",
+    "numero_chapitre": 11,
+    "titre_chapitre": "Que fais-tu ? Le présent continu",
+    "duree_heures": 4,
+    "objectifs_pedagogiques": [
+      "Former le présent continu.",
+      "Écrire correctement le -ing.",
+      "Poser la question et nier.",
+      "Choisir entre présent simple et présent continu."
+    ],
+    "prerequis": [
+      "Connaître to be.",
+      "Connaître le présent simple."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "« They ... football now. »",
+        "options": [
+          "play",
+          "plays",
+          "are playing",
+          "is playing"
+        ],
+        "correctIndex": 2,
+        "explanation": "Are playing avec they."
+      },
+      {
+        "question": "« Look ! » appelle plutôt :",
+        "options": [
+          "le présent simple",
+          "le présent continu",
+          "le futur",
+          "le passé"
+        ],
+        "correctIndex": 1,
+        "explanation": "Look ! indique une action en cours."
+      },
+      {
+        "question": "« Writing » vient de :",
+        "options": [
+          "write",
+          "writ",
+          "wrie",
+          "writte"
+        ],
+        "correctIndex": 0,
+        "explanation": "On supprime le e final de write."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Former le présent continu",
+        "introduction": [
+          "Regardez par la fenêtre de la classe : des élèves jouent au football, une marchande vend des mangues, un car rapide passe. Pour décrire ce qui se passe au moment où l’on parle, l’anglais emploie le présent continu."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "La formule et la négation",
+            "contenu": [
+              "Le présent continu se forme avec **to be** au présent (**am**, **is**, **are**) et le **verbe en -ing** : « I **am** play**ing**. » « She **is** read**ing**. » « They **are** eat**ing**. » On l’emploie pour une action **en cours** au moment où l’on parle : « Look ! The pupils **are playing** football right now. » Il correspond au français « être en train de » : « Je suis en train de lire. »",
+              "Pour la **négation**, on met **not** après to be : « I **am not** sleeping. » « He **isn’t** working. » « We **aren’t** watching TV. » Pour la **question**, on place to be devant le sujet : « **Are** you reading ? — Yes, I **am**. / No, I’m not. » « **Is** she cooking ? — Yes, she **is**. / No, she **isn’t**. » « **What** are you **doing** ? — I **’m** writing a letter. » La question **What are you doing ?** est la plus utile du chapitre.",
+              "On emploie souvent le présent continu avec des mots de temps : **now** (maintenant), **right now** (en ce moment même), **at the moment** (en ce moment), **today** (aujourd’hui) et **Look !** ou **Listen !** (Regarde ! Écoute !). « Listen ! The teacher **is talking**. » « Today, my mother **is cooking** thieboudienne. » Les formes courtes sont **I’m**, **he’s**, **she’s**, **it’s**, **we’re**, **they’re** : « She’s running. » « We’re waiting for the bus. »"
+            ],
+            "attention": "Méthode et pièges fréquents : n’oubliez jamais to be : « She reading » est faux, on dit « She is reading ». À la négation, on ne répète pas l’auxiliaire do : on dit « He isn’t working », non « He doesn’t working ». La réponse courte ne reprend pas le verbe : « Yes, I am ».",
+            "tableau": {
+              "titre": "Le présent continu",
+              "headers": [
+                "Forme",
+                "Exemple",
+                "Traduction"
+              ],
+              "rows": [
+                [
+                  "affirmation",
+                  "She is reading.",
+                  "Elle est en train de lire."
+                ],
+                [
+                  "négation",
+                  "He isn’t working.",
+                  "Il n’est pas en train de travailler."
+                ],
+                [
+                  "question",
+                  "Are you eating ?",
+                  "Es-tu en train de manger ?"
+                ],
+                [
+                  "réponse courte",
+                  "Yes, I am. / No, I’m not.",
+                  "Oui. / Non."
+                ],
+                [
+                  "avec What",
+                  "What are you doing ?",
+                  "Que fais-tu ?"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "L’orthographe du -ing",
+            "contenu": [
+              "Dans la plupart des cas, on ajoute simplement **-ing** à la base du verbe : **play → playing**, **eat → eating**, **read → reading**, **work → working**, **sleep → sleeping**, **cook → cooking**. Voici les cas particuliers qu’il faut connaître : trois règles suffisent pour écrire correctement presque tous les verbes de 6ème.",
+              "**Règle 1** : on **supprime le -e final muet** : **write → writing**, **come → coming**, **make → making**, **dance → dancing**, **have → having**. « He is **writing** a letter. » « She is **coming** home. » **Règle 2** : pour un verbe court qui finit par consonne, voyelle, consonne, on **double la consonne finale** : **run → running**, **sit → sitting**, **swim → swimming**, **get → getting**. « The boys are **running**. » **Règle 3** : le verbe **lie** devient **lying**, et **die** devient **dying**. Cette règle est rare.",
+              "Certains verbes ne se mettent pas au présent continu : ce sont les verbes d’état ou de sentiment, comme **like**, **love**, **know**, **want**, **have** (au sens de posséder) et **understand**. On dit « I **like** rice » et non « I am liking rice ». On dit « I **want** some water » et non « I am wanting water ». Pour ces verbes, on emploie toujours le présent simple, même quand on parle d’un moment précis."
+            ],
+            "attention": "Méthode et pièges fréquents : on supprime le e de write (writing) mais on ne double pas la consonne de play (playing, car la fin est une voyelle y). Les verbes like, love, want et know ne se mettent pas au présent continu : « I like it », non « I am liking it ».",
+            "tableau": {
+              "titre": "Orthographe du -ing",
+              "headers": [
+                "Règle",
+                "Verbe",
+                "Forme en -ing"
+              ],
+              "rows": [
+                [
+                  "cas général",
+                  "play, eat, read",
+                  "playing, eating, reading"
+                ],
+                [
+                  "e final supprimé",
+                  "write, come, make",
+                  "writing, coming, making"
+                ],
+                [
+                  "consonne doublée",
+                  "run, sit, swim",
+                  "running, sitting, swimming"
+                ],
+                [
+                  "verbe d’état",
+                  "like, want, know",
+                  "présent simple seulement"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "6a-11-continu"
+        ]
+      },
+      {
+        "titre": "Présent simple ou présent continu ?",
+        "introduction": [
+          "Le présent simple et le présent continu se traduisent tous les deux par le présent en français, mais ils n’ont pas le même sens en anglais. Il faut apprendre à choisir."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "L’habitude ou le moment présent",
+            "contenu": [
+              "On emploie le **présent simple** pour une **habitude**, un fait vrai en général : « Every day, Awa **walks** to school. » « My father **works** at the port. » Les mots qui l’accompagnent sont **every day**, **always**, **often**, **never**. On emploie le **présent continu** pour ce qui se passe **en ce moment** : « Today, Awa **is walking** to school because the bus is late. » Les mots qui l’accompagnent sont **now**, **today**, **at the moment**, **Look !**.",
+              "Comparez : « My mother **cooks** thieboudienne on Sundays. » (habitude) et « My mother **is cooking** thieboudienne now. » (en ce moment). « I **play** football on Saturdays. » (habitude) et « I **am playing** football with my friends now. » (en ce moment). Pour poser la question sur l’habitude : « What do you **do** ? » signifie « Quel est ton métier ? » ; pour l’action en cours : « What are you **doing** ? » signifie « Que fais-tu en ce moment ? »",
+              "Voici un petit dialogue au téléphone. Moussa : « Hello, Awa ! What are you doing ? » Awa : « I’m helping my mother in the kitchen. She’s cooking and I’m washing the rice. What about you ? » Moussa : « I’m watching a football match with my brother. We’re eating peanuts. » Dans ce dialogue, tous les verbes sont au présent continu, car les deux amis parlent de ce qu’ils font à l’instant."
+            ],
+            "attention": "Méthode et pièges fréquents : every day, always et never appellent le présent simple ; now, at the moment et Look ! appellent le présent continu. « What do you do ? » demande le métier, « What are you doing ? » demande l’action en cours. Ne traduisez pas toujours le présent français par le présent simple.",
+            "tableau": {
+              "titre": "Simple ou continu",
+              "headers": [
+                "Présent simple",
+                "Présent continu"
+              ],
+              "rows": [
+                [
+                  "Every day, Awa walks to school.",
+                  "Today, Awa is walking to school."
+                ],
+                [
+                  "I play football on Saturdays.",
+                  "I am playing football now."
+                ],
+                [
+                  "He never watches TV.",
+                  "Look ! He is watching TV."
+                ],
+                [
+                  "What do you do ? (métier)",
+                  "What are you doing ? (maintenant)"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Décrire une scène",
+            "contenu": [
+              "Pour décrire une image ou une scène, on emploie le présent continu : « In this picture, there **is** a market. A woman **is selling** mangoes. Two children **are buying** oranges. A man **is carrying** a big bag. The sun **is shining** and everybody **is smiling**. » On commence souvent par **there is** ou **there are** pour planter le décor, puis on décrit ce que font les personnages avec le présent continu.",
+              "On emploie aussi le présent continu pour un projet proche déjà décidé, avec un mot de temps : « We **are visiting** my grandmother tomorrow. » Mais ce sens est plus avancé : en 6ème, on retient surtout l’action en cours. On emploie encore le présent continu avec **always** pour une plainte : « You **are always talking** in class ! » Ces deux emplois sont rares : on les rencontre surtout en lecture.",
+              "Pour parler de la météo en cours : « It **is raining** now. » « The sun **is shining**. » « The wind **is blowing**. » Pour dire ce que fait la classe : « The pupils **are writing**. The teacher **is explaining** the lesson. » « The girls **are singing** and the boys **are clapping**. » Pour demander à quelqu’un d’attendre : « Wait ! I **am coming**. » (J’arrive.)"
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Décrire une photo du marché",
+                "enonce": "Sur la photo : une femme vend des mangues, deux enfants achètent des oranges, un homme porte un sac. Décrivez la scène.",
+                "etapes": [
+                  "On commence par there is pour poser le lieu.",
+                  "Pour chaque personnage, on emploie is ou are et le verbe en -ing.",
+                  "On vérifie le -ing : sell → selling, buy → buying, carry → carrying."
+                ],
+                "conclusion": "« There is a market. A woman is selling mangoes. Two children are buying oranges. A man is carrying a bag. »"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Former le -ing",
+        "enonce": "Écrivez la forme en -ing : 1) write 2) run 3) play 4) make 5) sit.",
+        "corrige_etapes": [
+          "1) writing : e final supprimé. 2) running : consonne doublée.",
+          "3) playing : cas général. 4) making : e final supprimé.",
+          "5) sitting : consonne doublée. On applique les trois règles d’orthographe."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Compléter au présent continu",
+        "enonce": "Complétez : 1) Awa (read) a book. 2) The boys (run). 3) I (not sleep). 4) What you (do) ?",
+        "corrige_etapes": [
+          "1) is reading : is et -ing. 2) are running : consonne doublée.",
+          "3) am not sleeping : négation avec not. 4) are you doing : question avec are.",
+          "Il faut employer la bonne forme de to be, puis le -ing."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Simple ou continu",
+        "enonce": "Choisissez : 1) Every day, I (walk / am walking) to school. 2) Look ! The bus (comes / is coming). 3) He (plays / is playing) football on Sundays.",
+        "corrige_etapes": [
+          "1) walk : every day indique l’habitude.",
+          "2) is coming : Look ! indique une action en cours. 3) plays : on Sundays indique l’habitude.",
+          "Every day et on Sundays appellent le simple ; Look ! appelle le continu."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Corriger les erreurs",
+        "enonce": "Corrigez : 1) She reading a book. 2) He doesn’t working. 3) I am liking rice. 4) Are you coming ? Yes, I coming.",
+        "corrige_etapes": [
+          "1) She is reading : on ajoute is. 2) He isn’t working : on emploie isn’t, non doesn’t.",
+          "3) I like rice : like n’a pas de forme continue. 4) Yes, I am : on reprend l’auxiliaire seul.",
+          "On corrige l’auxiliaire, la négation, le verbe d’état puis la réponse courte."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Que font-ils ?",
+        "enonce": "Sur une photo de classe : le professeur explique, les élèves écrivent, une fille chante. Écrivez trois phrases au présent continu et une question.",
+        "corrige_etapes": [
+          "« The teacher is explaining. The pupils are writing. A girl is singing. »",
+          "Question : « What are the pupils doing ? » Réponse : « They are writing. »",
+          "Le verbe write perd son e muet : writing."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Un coup de téléphone",
+        "enonce": "Sujet : vous téléphonez à un ami. Écrivez un dialogue de huit phrases où chacun dit ce qu’il fait en ce moment. Employez le présent continu, une négation, une question avec What et un verbe qui double sa consonne.",
+        "corrige_etapes": [
+          "Modèle : « Hello, Moussa ! What are you doing ? — I’m watching a football match. And you ? — I’m helping my mother. She’s cooking. I’m not watching TV. — Are you cooking too ? — No, I’m washing the rice. We’re running late ! »",
+          "On vérifie : am, is, are suivis de -ing, la négation I’m not, la question What are you doing, un verbe comme run ou sit avec consonne doublée.",
+          "Chaque phrase reste dans le présent continu."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Formule du présent continu :",
+        "options": [
+          "verbe + s",
+          "to be + verbe-ing",
+          "did + verbe",
+          "will + verbe"
+        ],
+        "correctIndex": 1,
+        "explanation": "To be + -ing."
+      },
+      {
+        "question": "« She ... a letter. » (write)",
+        "options": [
+          "is write",
+          "is writing",
+          "writing",
+          "writes"
+        ],
+        "correctIndex": 1,
+        "explanation": "Is writing."
+      },
+      {
+        "question": "-ing de « run » :",
+        "options": [
+          "runing",
+          "running",
+          "runeing",
+          "runn"
+        ],
+        "correctIndex": 1,
+        "explanation": "Consonne doublée."
+      },
+      {
+        "question": "-ing de « make » :",
+        "options": [
+          "makeing",
+          "making",
+          "makking",
+          "maken"
+        ],
+        "correctIndex": 1,
+        "explanation": "On supprime le e."
+      },
+      {
+        "question": "Négation : « He ... working. »",
+        "options": [
+          "don’t",
+          "doesn’t",
+          "isn’t",
+          "hasn’t"
+        ],
+        "correctIndex": 2,
+        "explanation": "Isn’t working."
+      },
+      {
+        "question": "« ... you eating ? »",
+        "options": [
+          "Do",
+          "Does",
+          "Are",
+          "Is"
+        ],
+        "correctIndex": 2,
+        "explanation": "Are you eating."
+      },
+      {
+        "question": "« Look ! » appelle :",
+        "options": [
+          "le présent simple",
+          "le présent continu",
+          "le passé",
+          "le futur"
+        ],
+        "correctIndex": 1,
+        "explanation": "Action en cours."
+      },
+      {
+        "question": "« Every day » appelle :",
+        "options": [
+          "le présent simple",
+          "le présent continu",
+          "le passé",
+          "le futur"
+        ],
+        "correctIndex": 0,
+        "explanation": "Habitude."
+      },
+      {
+        "question": "« What are you doing ? » demande :",
+        "options": [
+          "le métier",
+          "l’action en cours",
+          "l’âge",
+          "le lieu"
+        ],
+        "correctIndex": 1,
+        "explanation": "Action en cours."
+      },
+      {
+        "question": "Un verbe sans forme continue :",
+        "options": [
+          "play",
+          "like",
+          "read",
+          "run"
+        ],
+        "correctIndex": 1,
+        "explanation": "Like est un verbe d’état."
+      },
+      {
+        "question": "Réponse courte correcte à « Are you reading ? » :",
+        "options": [
+          "Yes, I reading.",
+          "Yes, I am.",
+          "Yes, I do.",
+          "Yes, I read."
+        ],
+        "correctIndex": 1,
+        "explanation": "Yes, I am."
+      }
+    ],
+    "fiche_memo": [
+      "Présent continu : am, is, are + verbe-ing ; action en cours.",
+      "Négation : am not, isn’t, aren’t + -ing ; question : Are you… ? What are you doing ?",
+      "-ing : on supprime le e (writing) ; on double la consonne (running).",
+      "Mots de temps : now, at the moment, today, Look !, Listen !",
+      "Présent simple pour l’habitude, présent continu pour le moment.",
+      "Like, love, want, know : jamais au présent continu."
+    ],
+    "lexique": [
+      {
+        "terme": "Now",
+        "definition": "Maintenant."
+      },
+      {
+        "terme": "At the moment",
+        "definition": "En ce moment."
+      },
+      {
+        "terme": "Look",
+        "definition": "Regarde."
+      },
+      {
+        "terme": "Listen",
+        "definition": "Écoute."
+      },
+      {
+        "terme": "Cook",
+        "definition": "Cuisiner."
+      },
+      {
+        "terme": "Run",
+        "definition": "Courir."
+      },
+      {
+        "terme": "Carry",
+        "definition": "Porter."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Formule",
+        "front": "Comment former le présent continu ?",
+        "back": "Am, is, are + verbe-ing."
+      },
+      {
+        "tag": "Règle",
+        "front": "-ing de write ?",
+        "back": "Writing : on supprime le e."
+      },
+      {
+        "tag": "Règle",
+        "front": "-ing de run ?",
+        "back": "Running : consonne doublée."
+      },
+      {
+        "tag": "Formule",
+        "front": "Comment demander ce que fait quelqu’un ?",
+        "back": "What are you doing ?"
+      },
+      {
+        "tag": "Mot",
+        "front": "Quel mot appelle le présent continu ?",
+        "back": "Now, Look !"
+      },
+      {
+        "tag": "Piège",
+        "front": "I am liking ?",
+        "back": "Faux : I like."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 3 : Parler de ce qui se passe, du temps et de la santé",
+    "resume_court": "Décrire une action en train de se dérouler avec le présent continu (am, is, are et le verbe en -ing), écrire correctement le -ing, former la négation et la question, et choisir entre le présent simple pour l’habitude et le présent continu pour le moment présent.",
+    "schemas": [
+      {
+        "id": "6a-11-continu",
+        "titre": "Schéma : le présent continu",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma du présent continu : la formule am, is ou are plus le verbe en -ing, l’orthographe du -ing, et la différence avec le présent simple\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le présent continu : ce qui se passe maintenant</text>\n  <rect x=\"20\" y=\"40\" width=\"680\" height=\"78\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Sujet + am / is / are + verbe-ing</text><text x=\"360\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">I am playing · She is reading · They are eating</text><text x=\"360\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Négation : I am not · isn’t · aren’t + verbe-ing</text>\n  <rect x=\"20\" y=\"134\" width=\"215\" height=\"150\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"127\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Orthographe</text><text x=\"127\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">write → writing</text><text x=\"127\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">run → running</text><text x=\"127\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">play → playing</text><text x=\"127\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">e muet supprimé</text><text x=\"127\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">consonne doublée</text>\n  <rect x=\"252\" y=\"134\" width=\"215\" height=\"150\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Présent simple</text><text x=\"360\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Awa walks to school.</text><text x=\"360\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">every day, always</text><text x=\"360\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">habitude</text>\n  <rect x=\"485\" y=\"134\" width=\"215\" height=\"150\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"592\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Présent continu</text><text x=\"592\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Awa is walking now.</text><text x=\"592\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">now, look !</text><text x=\"592\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">en ce moment</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Le présent continu se forme avec am, is ou are et le verbe en -ing."
+          },
+          {
+            "num": 2,
+            "label": "On supprime le e muet et on double la consonne des verbes courts."
+          },
+          {
+            "num": 3,
+            "label": "Le présent simple dit l’habitude, le présent continu dit le moment présent."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-ang-12-market",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "anglais",
+    "numero_chapitre": 12,
+    "titre_chapitre": "Faire des achats au marché",
+    "duree_heures": 4,
+    "objectifs_pedagogiques": [
+      "Demander poliment un article.",
+      "Demander et dire un prix.",
+      "Distinguer how much et how many.",
+      "Jouer un dialogue d’achat."
+    ],
+    "prerequis": [
+      "Connaître les nombres.",
+      "Connaître some et any."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "« How ... is it ? » (prix)",
+        "options": [
+          "many",
+          "much",
+          "long",
+          "old"
+        ],
+        "correctIndex": 1,
+        "explanation": "How much pour le prix."
+      },
+      {
+        "question": "« I’d like » signifie :",
+        "options": [
+          "J’aime",
+          "Je voudrais",
+          "J’ai",
+          "Je dois"
+        ],
+        "correctIndex": 1,
+        "explanation": "I’d like : je voudrais."
+      },
+      {
+        "question": "« How many ... ? »",
+        "options": [
+          "rice",
+          "water",
+          "oranges",
+          "milk"
+        ],
+        "correctIndex": 2,
+        "explanation": "How many + pluriel."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Acheter et demander le prix",
+        "introduction": [
+          "Au marché de Sandaga à Dakar, au marché Kermel ou au marché de Kaolack, on achète des fruits, du riz, des vêtements. En anglais, on emploie des formules polies et des questions précises sur le prix et sur la quantité."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Demander un article poliment",
+            "contenu": [
+              "Pour demander un article, on dit **Can I have…, please ?** (Puis-je avoir… ?) ou **I’d like…, please.** (Je voudrais…). **I’d like** est la forme courte de **I would like** : elle est plus polie que **I want** (je veux), qui paraît sec. Le vendeur répond : « **Can I help you ?** » (Puis-je vous aider ?) ou « **What would you like ?** » (Que voudriez-vous ?). On remercie avec **Thank you** et on répond avec **You’re welcome** (de rien).",
+              "Pour donner de l’argent, on dit **Here you are** (Voici). Pour dire que l’on prend l’article : « I’ll take it. » (Je le prends.) Pour refuser poliment : « No, thank you. » Pour dire que c’est trop cher : « It’s **too expensive**. » (C’est trop cher.) Pour demander une réduction : « **Can you make it cheaper ?** » (Pouvez-vous baisser le prix ?). Au Sénégal, on **bargain** (marchande) souvent : le client propose un prix plus bas et le vendeur répond.",
+              "Voici un dialogue au marché de Sandaga. Le vendeur : « Good morning ! Can I help you ? » Fatou : « Yes, please. I’d like two kilos of mangoes. How much are they ? » Le vendeur : « They are 1,500 CFA francs. » Fatou : « That’s a bit expensive. Can you make it cheaper ? » Le vendeur : « OK, 1,200 CFA francs. » Fatou : « Here you are. Thank you ! » Le vendeur : « You’re welcome ! » Ce dialogue emploie toutes les formules du chapitre."
+            ],
+            "attention": "Méthode et pièges fréquents : pour demander, dites « I’d like » ou « Can I have », plus polis que « I want ». N’oubliez pas « please » et « thank you ». On dit « Can I have a kilo of rice », avec of, et non « a kilo rice ».",
+            "tableau": {
+              "titre": "Les formules du marché",
+              "headers": [
+                "Situation",
+                "Formule",
+                "Traduction"
+              ],
+              "rows": [
+                [
+                  "demander",
+                  "Can I have a kilo of rice, please ?",
+                  "Puis-je avoir un kilo de riz ?"
+                ],
+                [
+                  "souhaiter",
+                  "I’d like two oranges, please.",
+                  "Je voudrais deux oranges."
+                ],
+                [
+                  "payer",
+                  "Here you are.",
+                  "Voici."
+                ],
+                [
+                  "remercier",
+                  "Thank you. / You’re welcome.",
+                  "Merci. / De rien."
+                ],
+                [
+                  "trouver cher",
+                  "It’s too expensive.",
+                  "C’est trop cher."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Le prix, l’argent et les mesures",
+            "contenu": [
+              "Pour demander le prix, on dit **How much is it ?** pour un article au singulier : « How much **is** this boubou ? » On dit **How much are they ?** pour un pluriel : « How much **are** these shoes ? » On répond avec **It is** ou **They are** et la somme : « It **is** 5,000 CFA francs. » « They **are** 2,500 CFA francs. » On dit aussi « **How much does it cost ?** » (Combien cela coûte-t-il ?) et « It **costs** 500 francs. »",
+              "Au Sénégal, la monnaie est le **franc CFA** (**CFA franc**), souvent abrégé en **FCFA**. On dit « five hundred CFA francs » pour 500 FCFA et « one thousand CFA francs » pour 1 000 FCFA. On lit les nombres comme dans le chapitre sur les nombres : 1,500 se dit « one thousand five hundred ». On écrit la virgule des milliers à l’anglaise : 1,500 et non 1.500. Les sommes d’argent s’emploient avec un verbe singulier ou pluriel selon le sens : « 500 francs **is** not much. »",
+              "Pour acheter des produits qui ne se comptent pas, on emploie des **mesures** suivies de **of** : **a kilo of** mangoes (un kilo de mangues), **a bag of** rice (un sac de riz), **a bottle of** water (une bouteille d’eau), **a packet of** biscuits (un paquet de biscuits), **a piece of** bread (un morceau de pain), **a bunch of** bananas (un régime de bananes) et **a litre of** milk (un litre de lait). Au pluriel, on ajoute -s à la mesure : « **two kilos of** mangoes », « **three bottles of** water »."
+            ],
+            "attention": "Méthode et pièges fréquents : après une mesure, on met toujours of : « a bag of rice », non « a bag rice ». On met la mesure au pluriel, pas le nom non dénombrable : « two bags of rice », non « two bag of rices ». « How much is it ? » au singulier, « How much are they ? » au pluriel.",
+            "tableau": {
+              "titre": "Mesures et prix",
+              "headers": [
+                "Anglais",
+                "Français",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "a kilo of",
+                  "un kilo de",
+                  "a kilo of mangoes"
+                ],
+                [
+                  "a bag of",
+                  "un sac de",
+                  "a bag of rice"
+                ],
+                [
+                  "a bottle of",
+                  "une bouteille de",
+                  "two bottles of water"
+                ],
+                [
+                  "How much is it ?",
+                  "Combien est-ce ?",
+                  "It is 500 CFA francs."
+                ],
+                [
+                  "How much are they ?",
+                  "Combien sont-ils ?",
+                  "They are 1,200 CFA francs."
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "6a-12-marche"
+        ]
+      },
+      {
+        "titre": "How much ou how many ?",
+        "introduction": [
+          "Pour poser une question sur la quantité, l’anglais distingue ce que l’on peut compter de ce que l’on ne peut pas compter. Cette distinction est la clé du chapitre."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Dénombrable ou non dénombrable",
+            "contenu": [
+              "On emploie **How many** devant un nom **pluriel** que l’on peut compter : « **How many** oranges do you want ? » « **How many** pens have you got ? » On emploie **How much** devant un nom **non dénombrable** : « **How much** rice do you want ? » « **How much** water is there ? » On emploie aussi **How much** pour demander le **prix** : « **How much** is it ? ». La réponse emploie un nombre pour les noms comptables (« Three, please ») et une mesure pour les autres (« Two kilos, please »).",
+              "Voici les noms non dénombrables du chapitre : **water**, **rice**, **milk**, **sugar**, **bread**, **money**, **meat**, **fish**, **oil** et **salt**. Ils n’ont pas de pluriel et ne se mettent pas avec **a**. Voici des noms dénombrables : **orange**, **mango**, **pen**, **notebook**, **egg**, **banana**, **bottle**. « How many eggs ? — Six. » « How much milk ? — A litre. » « How much money have you got ? — 2,000 CFA francs. » Avec **some** et **any**, la règle est la même que dans le chapitre sur les repas.",
+              "Pour dire que l’on a **assez** ou **trop**, on emploie **enough** (assez) et **too much** ou **too many** : « I have **enough** money. » « There is **too much** sugar. » « There are **too many** people in the market. » On emploie **a lot of** (beaucoup de) devant les deux types de noms : « We buy **a lot of** rice and **a lot of** mangoes. » On emploie **a little** (un peu de) pour le non dénombrable et **a few** (quelques) pour le pluriel : « a little sugar », « a few eggs »."
+            ],
+            "attention": "Méthode et pièges fréquents : « How many rice ? » est faux, on dit « How much rice ? ». « How much oranges ? » est faux, on dit « How many oranges ? ». Retenez : much avec ce qu’on ne compte pas, many avec ce qu’on compte au pluriel.",
+            "tableau": {
+              "titre": "How much et how many",
+              "headers": [
+                "Mot",
+                "Avec",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "How much",
+                  "non dénombrable ou prix",
+                  "How much rice ? How much is it ?"
+                ],
+                [
+                  "How many",
+                  "pluriel dénombrable",
+                  "How many oranges ?"
+                ],
+                [
+                  "a little",
+                  "non dénombrable",
+                  "a little sugar"
+                ],
+                [
+                  "a few",
+                  "pluriel",
+                  "a few eggs"
+                ],
+                [
+                  "a lot of",
+                  "les deux",
+                  "a lot of rice, a lot of eggs"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Faire ses courses",
+            "contenu": [
+              "Pour dresser une liste de courses, on écrit : « I need **a kilo of** rice, **two bottles of** oil, **six** eggs and **some** onions. » Le verbe **need** (avoir besoin de) est un verbe ordinaire : « I **need** a bag of rice. » « She **needs** two kilos of fish. » On demande « **Do you need** anything else ? » (Avez-vous besoin d’autre chose ?). On répond « **That’s all, thank you.** » (C’est tout, merci.).",
+              "Pour comparer deux prix, on emploie le comparatif du chapitre précédent : « The mangoes are **cheaper than** the oranges. » « The rice is **more expensive than** the millet. » On dit **cheap** (bon marché) et **expensive** (cher). Pour dire le total : « That’s **3,500 CFA francs** altogether. » (Cela fait 3 500 francs en tout.) Pour rendre la monnaie : « Here is your **change**. » (Voici votre monnaie.)",
+              "Au Sénégal, on trouve des marchés spécialisés : le **fish market** (le marché aux poissons) de Soumbédioune, le **vegetable market** (le marché aux légumes) et le **cloth market** (le marché aux tissus). On y vend des **fabrics** (des tissus), des **spices** (des épices) et des **fruits**. On peut dire « I go to the market with my mother on Saturday. We buy fish and vegetables. » C’est une phrase au présent simple qui décrit une habitude."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Acheter au marché de Kaolack",
+                "enonce": "Vous voulez un kilo de riz, quatre oranges et une bouteille d’eau. Demandez poliment, puis demandez le prix total.",
+                "etapes": [
+                  "On emploie I’d like ou Can I have, avec of après la mesure.",
+                  "Les oranges se comptent : four oranges ; le riz et l’eau se mesurent.",
+                  "On demande le prix avec How much."
+                ],
+                "conclusion": "« I’d like a kilo of rice, four oranges and a bottle of water, please. How much is it altogether ? »"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "How much ou how many",
+        "enonce": "Complétez : 1) ... rice do you want ? 2) ... oranges do you want ? 3) ... is this boubou ? 4) ... water is there ?",
+        "corrige_etapes": [
+          "1) How much : rice est non dénombrable. 2) How many : oranges est un pluriel.",
+          "3) How much : on demande le prix. 4) How much : water est non dénombrable.",
+          "Much va avec le non dénombrable ou le prix, many avec le pluriel."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Les mesures",
+        "enonce": "Complétez avec of : 1) a kilo ... mangoes. 2) two bottles ... water. 3) a bag ... rice. Puis écrivez « deux sacs de riz ».",
+        "corrige_etapes": [
+          "1) a kilo of mangoes. 2) two bottles of water. 3) a bag of rice.",
+          "Deux sacs de riz : two bags of rice. La mesure prend le -s, pas rice.",
+          "Après une mesure, on met toujours of."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Demander poliment",
+        "enonce": "Transformez « I want a kilo of fish » en phrase polie de deux façons, puis ajoutez le remerciement.",
+        "corrige_etapes": [
+          "« I’d like a kilo of fish, please. » et « Can I have a kilo of fish, please ? »",
+          "Remerciement : « Thank you ! » ; réponse du vendeur : « You’re welcome ! »",
+          "I’d like et Can I have sont plus polis que I want."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Corriger les erreurs",
+        "enonce": "Corrigez : 1) How many rice do you want ? 2) I’d like a bag rice. 3) How much are this shoes ? 4) Two bag of rices.",
+        "corrige_etapes": [
+          "1) How much rice : rice est non dénombrable. 2) a bag of rice : il manque of.",
+          "3) How much are these shoes ? : pluriel avec are et these. 4) Two bags of rice : la mesure prend le -s.",
+          "On corrige much et many, puis of, puis l’accord, puis le pluriel de la mesure."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "La liste de courses",
+        "enonce": "Votre mère vous envoie au marché : un kilo de poisson, trois bouteilles d’huile, six œufs et du sel. Écrivez la liste avec need, puis deux questions pour le vendeur.",
+        "corrige_etapes": [
+          "« I need a kilo of fish, three bottles of oil, six eggs and some salt. »",
+          "Questions : « How much is the fish ? » « How many eggs are there in a box ? »",
+          "Les mesures sont suivies de of ; les œufs se comptent ; le sel est non dénombrable."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Un dialogue au marché",
+        "enonce": "Sujet : écrivez un dialogue de huit répliques entre un vendeur et un client au marché de Sandaga. Employez I’d like, How much, How many, une mesure avec of, Here you are, et une phrase sur le prix trop élevé.",
+        "corrige_etapes": [
+          "Modèle : « Good morning ! Can I help you ? — Yes, please. I’d like three kilos of oranges. How much are they ? — They are 1,500 CFA francs. — That’s too expensive. Can you make it cheaper ? — OK, 1,200 CFA francs. How many bottles of water do you want ? — Two, please. Here you are. — Thank you ! — You’re welcome ! »",
+          "On vérifie : I’d like, how much, how many, la mesure avec of, here you are, too expensive.",
+          "Les prix sont donnés en CFA francs."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "« I’d like » signifie :",
+        "options": [
+          "je veux",
+          "je voudrais",
+          "j’aime",
+          "je dois"
+        ],
+        "correctIndex": 1,
+        "explanation": "Je voudrais."
+      },
+      {
+        "question": "Prix d’un seul article :",
+        "options": [
+          "How much are they ?",
+          "How much is it ?",
+          "How many is it ?",
+          "How much do it ?"
+        ],
+        "correctIndex": 1,
+        "explanation": "How much is it."
+      },
+      {
+        "question": "« How ... eggs ? »",
+        "options": [
+          "much",
+          "many",
+          "long",
+          "old"
+        ],
+        "correctIndex": 1,
+        "explanation": "Many avec un pluriel."
+      },
+      {
+        "question": "« How ... water ? »",
+        "options": [
+          "much",
+          "many",
+          "few",
+          "lot"
+        ],
+        "correctIndex": 0,
+        "explanation": "Much avec water."
+      },
+      {
+        "question": "« A bag ... rice. »",
+        "options": [
+          "of",
+          "to",
+          "for",
+          "with"
+        ],
+        "correctIndex": 0,
+        "explanation": "A bag of rice."
+      },
+      {
+        "question": "Deux bouteilles d’eau :",
+        "options": [
+          "two bottle of water",
+          "two bottles of water",
+          "two bottles of waters",
+          "two bottle waters"
+        ],
+        "correctIndex": 1,
+        "explanation": "Two bottles of water."
+      },
+      {
+        "question": "« You’re welcome » répond à :",
+        "options": [
+          "Sorry",
+          "Thank you",
+          "Hello",
+          "Goodbye"
+        ],
+        "correctIndex": 1,
+        "explanation": "Réponse à thank you."
+      },
+      {
+        "question": "« Too expensive » signifie :",
+        "options": [
+          "pas cher",
+          "trop cher",
+          "très bon",
+          "gratuit"
+        ],
+        "correctIndex": 1,
+        "explanation": "Trop cher."
+      },
+      {
+        "question": "« Here you are » se dit en :",
+        "options": [
+          "payant ou donnant",
+          "partant",
+          "refusant",
+          "demandant"
+        ],
+        "correctIndex": 0,
+        "explanation": "Voici."
+      },
+      {
+        "question": "« A few » s’emploie avec :",
+        "options": [
+          "un non dénombrable",
+          "un pluriel",
+          "un verbe",
+          "un adjectif"
+        ],
+        "correctIndex": 1,
+        "explanation": "A few eggs."
+      },
+      {
+        "question": "« Cheap » est :",
+        "options": [
+          "cher",
+          "bon marché",
+          "grand",
+          "petit"
+        ],
+        "correctIndex": 1,
+        "explanation": "Bon marché."
+      }
+    ],
+    "fiche_memo": [
+      "Demander : Can I have… ? I’d like… ; remercier : Thank you / You’re welcome.",
+      "Prix : How much is it ? How much are they ?",
+      "How much + non dénombrable ; how many + pluriel.",
+      "Mesures : a kilo of, a bag of, a bottle of ; toujours of.",
+      "Pluriel de la mesure : two kilos of mangoes.",
+      "Cheap, expensive, too expensive ; a little, a few, a lot of."
+    ],
+    "lexique": [
+      {
+        "terme": "Market",
+        "definition": "Marché."
+      },
+      {
+        "terme": "Price",
+        "definition": "Prix."
+      },
+      {
+        "terme": "Cheap",
+        "definition": "Bon marché."
+      },
+      {
+        "terme": "Expensive",
+        "definition": "Cher."
+      },
+      {
+        "terme": "Change",
+        "definition": "Monnaie."
+      },
+      {
+        "terme": "Kilo",
+        "definition": "Kilo."
+      },
+      {
+        "terme": "Bag",
+        "definition": "Sac."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Formule",
+        "front": "Comment demander poliment ?",
+        "back": "I’d like… / Can I have… ?"
+      },
+      {
+        "tag": "Formule",
+        "front": "Comment demander un prix ?",
+        "back": "How much is it ?"
+      },
+      {
+        "tag": "Règle",
+        "front": "How much ou how many pour rice ?",
+        "back": "How much rice."
+      },
+      {
+        "tag": "Règle",
+        "front": "Mot après une mesure ?",
+        "back": "Of : a bag of rice."
+      },
+      {
+        "tag": "Mot",
+        "front": "Que signifie too expensive ?",
+        "back": "Trop cher."
+      },
+      {
+        "tag": "Piège",
+        "front": "Deux sacs de riz ?",
+        "back": "Two bags of rice."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 3 : Parler de ce qui se passe, du temps et de la santé",
+    "resume_court": "Acheter au marché avec les formules polies Can I have et I’d like, demander et donner un prix avec how much, compter avec how many, employer les mesures a kilo of, a bag of et a bottle of, et jouer un dialogue complet entre un vendeur et un client.",
+    "schemas": [
+      {
+        "id": "6a-12-marche",
+        "titre": "Schéma : au marché",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma du marché : les formules pour acheter, how much pour le prix, how many pour le nombre, et les mesures a kilo of, a bag of\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Au marché : demander, payer, compter</text>\n  <rect x=\"20\" y=\"40\" width=\"330\" height=\"104\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"185\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Demander poliment</text>\n  <text x=\"185\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Can I have two kilos of mangoes ?</text><text x=\"185\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">I’d like some rice, please.</text><text x=\"185\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Here you are. / Thank you.</text>\n  <rect x=\"370\" y=\"40\" width=\"330\" height=\"104\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"535\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Le prix</text>\n  <text x=\"535\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">How much is it ?</text><text x=\"535\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">How much are they ?</text><text x=\"535\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">It is 500 CFA francs.</text>\n  <rect x=\"20\" y=\"160\" width=\"330\" height=\"124\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"185\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">How much ou how many ?</text>\n  <text x=\"185\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">How much + non dénombrable</text><text x=\"185\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">How much rice ? How much water ?</text><text x=\"185\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">How many + pluriel</text><text x=\"185\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">How many oranges ?</text>\n  <rect x=\"370\" y=\"160\" width=\"330\" height=\"124\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"535\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les mesures</text>\n  <text x=\"535\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">a kilo of mangoes</text><text x=\"535\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">a bag of rice</text><text x=\"535\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">a bottle of water</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Can I have et I’d like servent à demander poliment."
+          },
+          {
+            "num": 2,
+            "label": "How much demande le prix ou une quantité non dénombrable."
+          },
+          {
+            "num": 3,
+            "label": "How many se place devant un pluriel ; la mesure est suivie de of."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-ang-13-weather-seasons",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "anglais",
+    "numero_chapitre": 13,
+    "titre_chapitre": "Le temps qu’il fait et les saisons",
+    "duree_heures": 4,
+    "objectifs_pedagogiques": [
+      "Décrire le temps qu’il fait.",
+      "Nommer les saisons et les mois.",
+      "Exprimer les sensations avec to be.",
+      "Parler de la saison des pluies."
+    ],
+    "prerequis": [
+      "Connaître to be.",
+      "Connaître les mois."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "« It is ... » (soleil)",
+        "options": [
+          "sunny",
+          "rainy",
+          "snowy",
+          "foggy"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sunny : ensoleillé."
+      },
+      {
+        "question": "« I am thirsty » signifie :",
+        "options": [
+          "J’ai faim",
+          "J’ai soif",
+          "J’ai chaud",
+          "J’ai froid"
+        ],
+        "correctIndex": 1,
+        "explanation": "Thirsty : avoir soif."
+      },
+      {
+        "question": "La saison des pluies se dit :",
+        "options": [
+          "dry season",
+          "rainy season",
+          "winter",
+          "summer"
+        ],
+        "correctIndex": 1,
+        "explanation": "Rainy season."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Le temps qu’il fait et les saisons",
+        "introduction": [
+          "Le Sénégal connaît deux saisons principales : une saison sèche et une saison des pluies, appelée hivernage. Pour parler du temps avec un correspondant, il faut connaître les mots de la météo, des mois et des saisons."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les expressions météo",
+            "contenu": [
+              "Pour demander le temps qu’il fait, on dit **What’s the weather like today ?** (Quel temps fait-il aujourd’hui ?). On répond avec **It’s** et un adjectif : **sunny** (ensoleillé), **hot** (chaud), **warm** (doux, chaud), **cold** (froid), **cloudy** (nuageux), **windy** (venteux), **rainy** (pluvieux), **foggy** (brumeux) et **dry** (sec). « It’s sunny and hot. » « It’s cloudy today. » Pour la pluie, on emploie aussi le verbe : « **It’s raining.** » (Il pleut en ce moment.)",
+              "Le sujet **it** est obligatoire en anglais, même s’il ne désigne rien : on dit « **It** is hot », non « Is hot ». Pour la question sur la température : « **How hot** is it ? » Pour dire que le temps est beau ou mauvais : « It’s a **nice** day. » (C’est une belle journée.) « It’s **bad** weather. » (Il fait mauvais.) Le mot **weather** (le temps qu’il fait) est non dénombrable : on dit « **the weather** is hot », non « the weathers ».",
+              "Voici des mots utiles : **sun** (le soleil), **rain** (la pluie), **wind** (le vent), **cloud** (le nuage), **storm** (l’orage) et **temperature** (la température). On dit « There is **a storm** in Dakar. » On dit aussi « **The sun is shining.** » (Le soleil brille.) et « **The wind is blowing.** » (Le vent souffle.) Pour dire que la chaleur est forte : « It’s **very hot** in Podor in May. » La ville de Podor, dans le nord, est l’une des plus chaudes du pays."
+            ],
+            "attention": "Méthode et pièges fréquents : le sujet it est obligatoire : « It is hot », non « Is hot ». On ne dit pas « It makes hot » : on emploie to be. Le mot « weather » est non dénombrable : « the weather is nice », jamais « the weathers ».",
+            "tableau": {
+              "titre": "Les expressions météo",
+              "headers": [
+                "Anglais",
+                "Français",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "sunny",
+                  "ensoleillé",
+                  "It’s sunny in Dakar."
+                ],
+                [
+                  "cloudy",
+                  "nuageux",
+                  "It’s cloudy today."
+                ],
+                [
+                  "windy",
+                  "venteux",
+                  "It’s windy at the beach."
+                ],
+                [
+                  "It’s raining.",
+                  "Il pleut.",
+                  "It’s raining in Ziguinchor."
+                ],
+                [
+                  "hot / cold",
+                  "chaud / froid",
+                  "It’s very hot in May."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les saisons et les mois",
+            "contenu": [
+              "Au Sénégal, l’année compte deux saisons : **the dry season** (la saison sèche), de novembre à mai, souvent chaude et ensoleillée, et **the rainy season** (la saison des pluies, l’hivernage), de juin à octobre. En Europe, on parle de quatre saisons : **spring** (le printemps), **summer** (l’été), **autumn** (l’automne) et **winter** (l’hiver). On dit « **in** the dry season », « **in** summer », « **in** winter » avec la préposition **in**.",
+              "Voici les mois : **January**, **February**, **March**, **April**, **May**, **June**, **July**, **August**, **September**, **October**, **November**, **December**. Ils prennent toujours une **majuscule**. On dit « **in** July » (en juillet) et « **in** August » (en août). « The rainy season starts **in** June. » « The dry season starts **in** November. » Les jours aussi prennent une majuscule : « on Monday ». On dit « **It rains a lot in** August. » (Il pleut beaucoup en août.)",
+              "Pour comparer les saisons, on emploie le comparatif : « It is **hotter** in May **than** in January. » « It is **wetter** in August **than** in December. » Pour dire sa saison préférée : « My **favourite** season is the rainy season **because** the trees are green. » Pour parler de l’hivernage : « The farmers **plant** millet and peanuts in the rainy season. » (Les paysans sèment le mil et l’arachide pendant l’hivernage.)"
+            ],
+            "attention": "Méthode et pièges fréquents : les mois et les jours prennent une majuscule en anglais (July, Monday). On dit « in July », « in the dry season » et « in summer ». Ne confondez pas « winter » (l’hiver européen) et « hivernage » : au Sénégal, l’hivernage est la saison des pluies, « the rainy season ».",
+            "tableau": {
+              "titre": "Les saisons",
+              "headers": [
+                "Saison",
+                "Traduction",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "the dry season",
+                  "la saison sèche",
+                  "It is dry from November to May."
+                ],
+                [
+                  "the rainy season",
+                  "la saison des pluies",
+                  "It rains in the rainy season."
+                ],
+                [
+                  "spring / summer",
+                  "printemps / été",
+                  "It is hot in summer."
+                ],
+                [
+                  "autumn / winter",
+                  "automne / hiver",
+                  "It is cold in winter."
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "6a-13-saisons"
+        ]
+      },
+      {
+        "titre": "Les sensations et le conseil",
+        "introduction": [
+          "Pour dire que l’on a faim, soif, chaud ou froid, l’anglais emploie le verbe to be et non le verbe avoir. C’est une grande différence avec le français."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Les sensations avec to be",
+            "contenu": [
+              "En français, on dit « j’ai faim », « j’ai soif », « j’ai chaud ». En anglais, on emploie **to be** : « I **am** hungry. » (J’ai faim.) « I **am** thirsty. » (J’ai soif.) « I **am** hot. » (J’ai chaud.) « I **am** cold. » (J’ai froid.) « I **am** tired. » (Je suis fatigué.) « I **am** afraid. » (J’ai peur.) « I **am** right. » (J’ai raison.) Ne dites jamais « I have hunger » ni « I have cold ».",
+              "On conjugue **to be** à toutes les personnes : « She **is** hungry. » « They **are** thirsty. » « We **are** cold. » À la question : « **Are you** hungry ? — Yes, I **am**. / No, I’m **not**. » À la négation : « I **am not** tired. » « He **isn’t** cold. » On emploie souvent **very** (très) et **a bit** (un peu) : « I’m **very** thirsty. » « She’s **a bit** tired. » Pour parler de l’âge, on emploie aussi to be : « I **am** twelve. »",
+              "Quand il fait chaud à Dakar en mai, on dit : « It’s hot. I’m thirsty. I want some cold water. » Quand on a faim après l’école : « I’m hungry. Can I have some bread, please ? » Pour proposer à boire : « **Are you thirsty** ? Would you like some bissap ? » Les mots **hungry** et **thirsty** sont des adjectifs, donc ils ne prennent pas de -s : « We are hungry », non « We are hungries »."
+            ],
+            "attention": "Méthode et pièges fréquents : l’anglais dit « I am hungry », jamais « I have hunger ». Même règle pour thirsty, hot, cold et afraid : on emploie to be. Ne confondez pas « It is hot » (le temps) et « I am hot » (la sensation).",
+            "tableau": {
+              "titre": "Les sensations avec to be",
+              "headers": [
+                "Anglais",
+                "Français",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "I am hungry",
+                  "j’ai faim",
+                  "I am hungry after school."
+                ],
+                [
+                  "I am thirsty",
+                  "j’ai soif",
+                  "She is thirsty."
+                ],
+                [
+                  "I am hot / cold",
+                  "j’ai chaud / froid",
+                  "We are hot in May."
+                ],
+                [
+                  "I am tired",
+                  "je suis fatigué",
+                  "He is tired."
+                ],
+                [
+                  "I am afraid",
+                  "j’ai peur",
+                  "They are afraid of the storm."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Conseiller selon le temps",
+            "contenu": [
+              "Pour donner un conseil selon le temps, on emploie **should** (devoir, conseil) ou l’impératif : « It’s raining : take an umbrella. » « It’s hot : drink a lot of water. » « It’s cold : put on a sweater. » On dit **put on** (mettre un vêtement) et **take off** (enlever). « **Wear** a cap when it’s sunny. » Pour dire que l’on s’habille selon la saison : « In the rainy season, I wear **a raincoat** (un imperméable) and **boots** (des bottes). »",
+              "Voici un petit texte : « In Dakar, the weather is hot and dry from November to May. In June, the rainy season starts. It is cloudy and it rains a lot in August and September. The roads are wet and the children play in the rain. In October, the rain stops and the weather is warm again. I like the rainy season **because** everything is green. » Ce texte combine les saisons, les mois, les expressions météo et **because**.",
+              "Pour parler de la météo avec un correspondant, on pose : « **What is the weather like in your town ?** » On répond : « It is cold in winter. » Pour comparer deux villes : « It is **hotter** in Tambacounda **than** in Dakar. » « Saint-Louis is **windier** than Kaolack. » Pour dire la température : « It is **thirty-five degrees**. » (Il fait trente-cinq degrés.) On prononce « degrees » avec un -s au pluriel."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Décrire la saison des pluies",
+                "enonce": "Décrivez en trois phrases la saison des pluies à Ziguinchor : les mois, le temps, ce que vous portez, et dites que vous aimez cette saison.",
+                "etapes": [
+                  "On emploie in et les mois avec une majuscule.",
+                  "On décrit le temps avec it is et it’s raining.",
+                  "On donne la raison avec because."
+                ],
+                "conclusion": "« The rainy season starts in June and finishes in October. It’s cloudy and it rains a lot. I like it because everything is green. »"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Le temps qu’il fait",
+        "enonce": "Complétez : 1) It’s ... in Dakar. (soleil) 2) It’s ... . (il pleut) 3) What’s the ... like today ?",
+        "corrige_etapes": [
+          "1) sunny : ensoleillé. 2) raining : il pleut en ce moment.",
+          "3) weather : la question What’s the weather like today ?",
+          "On emploie it is avec un adjectif, ou le verbe rain au présent continu."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Avoir faim, avoir soif",
+        "enonce": "Traduisez : 1) J’ai faim. 2) Elle a soif. 3) Nous avons froid. 4) Ils ont chaud.",
+        "corrige_etapes": [
+          "1) I am hungry. 2) She is thirsty.",
+          "3) We are cold. 4) They are hot.",
+          "On emploie to be conjugué, jamais have, pour les sensations."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Les mois et les saisons",
+        "enonce": "Complétez avec in ou on : 1) ... July 2) ... Monday 3) ... the dry season 4) ... summer.",
+        "corrige_etapes": [
+          "1) in July : mois avec in. 2) on Monday : jour avec on.",
+          "3) in the dry season : saison avec in. 4) in summer : saison avec in.",
+          "On emploie in avec les mois et les saisons, on avec les jours."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Corriger les erreurs",
+        "enonce": "Corrigez : 1) Is hot today. 2) I have hunger. 3) The weathers is nice. 4) I like july.",
+        "corrige_etapes": [
+          "1) It is hot today : le sujet it est obligatoire. 2) I am hungry : to be et non have.",
+          "3) The weather is nice : weather est non dénombrable. 4) I like July : le mois prend une majuscule.",
+          "On corrige le sujet, le verbe, le nom puis la majuscule."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Conseils",
+        "enonce": "Donnez un conseil pour chaque temps : 1) Il pleut. 2) Il fait très chaud. 3) Il fait froid.",
+        "corrige_etapes": [
+          "1) It’s raining : take an umbrella. 2) It’s very hot : drink a lot of water.",
+          "3) It’s cold : put on a sweater.",
+          "On emploie l’impératif après la description du temps."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Le temps dans ma ville",
+        "enonce": "Sujet : décrivez en huit phrases le temps et les saisons dans votre ville. Employez it is, deux mois, in, un comparatif, une sensation avec to be et because.",
+        "corrige_etapes": [
+          "Modèle : « I live in Thiès. The dry season starts in November and finishes in May. It is hot and sunny. In June, the rainy season starts. It is cloudy and it rains a lot in August. It is hotter in May than in January. In May, I am often thirsty. My favourite season is the rainy season because everything is green. »",
+          "On vérifie : it is, les mois avec majuscule et in, hotter than, I am thirsty, because.",
+          "Le texte suit l’ordre des saisons."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "« Cloudy » signifie :",
+        "options": [
+          "ensoleillé",
+          "nuageux",
+          "venteux",
+          "froid"
+        ],
+        "correctIndex": 1,
+        "explanation": "Nuageux."
+      },
+      {
+        "question": "« It’s raining » signifie :",
+        "options": [
+          "Il neige.",
+          "Il pleut.",
+          "Il fait chaud.",
+          "Il y a du vent."
+        ],
+        "correctIndex": 1,
+        "explanation": "Il pleut."
+      },
+      {
+        "question": "« I ... hungry. »",
+        "options": [
+          "have",
+          "am",
+          "do",
+          "has"
+        ],
+        "correctIndex": 1,
+        "explanation": "I am hungry."
+      },
+      {
+        "question": "« Thirsty » signifie :",
+        "options": [
+          "avoir faim",
+          "avoir soif",
+          "avoir froid",
+          "avoir peur"
+        ],
+        "correctIndex": 1,
+        "explanation": "Avoir soif."
+      },
+      {
+        "question": "Saison des pluies :",
+        "options": [
+          "dry season",
+          "rainy season",
+          "spring",
+          "summer"
+        ],
+        "correctIndex": 1,
+        "explanation": "Rainy season."
+      },
+      {
+        "question": "« ... June » (préposition) :",
+        "options": [
+          "on",
+          "in",
+          "at",
+          "to"
+        ],
+        "correctIndex": 1,
+        "explanation": "In June."
+      },
+      {
+        "question": "Orthographe correcte :",
+        "options": [
+          "july",
+          "July",
+          "JULy",
+          "jUly"
+        ],
+        "correctIndex": 1,
+        "explanation": "Majuscule."
+      },
+      {
+        "question": "« It ... hot today. »",
+        "options": [
+          "is",
+          "has",
+          "does",
+          "makes"
+        ],
+        "correctIndex": 0,
+        "explanation": "It is hot."
+      },
+      {
+        "question": "Comparatif de « hot » :",
+        "options": [
+          "hoter",
+          "hotter",
+          "more hot",
+          "hottest"
+        ],
+        "correctIndex": 1,
+        "explanation": "Hotter."
+      },
+      {
+        "question": "« Weather » est :",
+        "options": [
+          "dénombrable",
+          "non dénombrable",
+          "un verbe",
+          "un adverbe"
+        ],
+        "correctIndex": 1,
+        "explanation": "Non dénombrable."
+      },
+      {
+        "question": "« Put on » signifie :",
+        "options": [
+          "enlever",
+          "mettre un vêtement",
+          "acheter",
+          "laver"
+        ],
+        "correctIndex": 1,
+        "explanation": "Mettre."
+      }
+    ],
+    "fiche_memo": [
+      "Météo : What’s the weather like ? It’s sunny, hot, cloudy, windy, raining.",
+      "Le sujet it est obligatoire : It is hot.",
+      "Saisons : dry season, rainy season ; spring, summer, autumn, winter ; in + saison, in + mois.",
+      "Mois et jours : majuscule.",
+      "Sensations : I am hungry, thirsty, hot, cold, tired, afraid (to be).",
+      "Conseil : impératif et put on, take off ; comparatif hotter than."
+    ],
+    "lexique": [
+      {
+        "terme": "Weather",
+        "definition": "Temps qu’il fait."
+      },
+      {
+        "terme": "Season",
+        "definition": "Saison."
+      },
+      {
+        "terme": "Rain",
+        "definition": "Pluie."
+      },
+      {
+        "terme": "Wind",
+        "definition": "Vent."
+      },
+      {
+        "terme": "Hungry",
+        "definition": "Qui a faim."
+      },
+      {
+        "terme": "Tired",
+        "definition": "Fatigué."
+      },
+      {
+        "terme": "Umbrella",
+        "definition": "Parapluie."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Formule",
+        "front": "Comment demander le temps ?",
+        "back": "What’s the weather like today ?"
+      },
+      {
+        "tag": "Règle",
+        "front": "J’ai faim en anglais ?",
+        "back": "I am hungry."
+      },
+      {
+        "tag": "Règle",
+        "front": "Préposition avec un mois ?",
+        "back": "In : in July."
+      },
+      {
+        "tag": "Mot",
+        "front": "Hivernage se dit ?",
+        "back": "The rainy season."
+      },
+      {
+        "tag": "Règle",
+        "front": "Sujet de It is hot ?",
+        "back": "It est obligatoire."
+      },
+      {
+        "tag": "Piège",
+        "front": "I have cold ?",
+        "back": "Faux : I am cold."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 3 : Parler de ce qui se passe, du temps et de la santé",
+    "resume_court": "Parler de la météo avec it is, nommer les deux saisons du Sénégal et les quatre saisons européennes, dire les mois et les saisons avec in, exprimer les sensations avec to be (hungry, thirsty, hot, cold, tired) et conseiller un vêtement selon le temps.",
+    "schemas": [
+      {
+        "id": "6a-13-saisons",
+        "titre": "Schéma : le temps, les saisons et les sensations",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma du temps et des saisons : les deux saisons du Sénégal, les expressions météo avec it is, et les sensations avec to be\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le temps, les saisons et les sensations</text>\n  <rect x=\"20\" y=\"40\" width=\"330\" height=\"104\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"185\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">The dry season</text>\n  <text x=\"185\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">November to May</text><text x=\"185\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">sunny, hot, windy</text><text x=\"185\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">la saison sèche</text>\n  <rect x=\"370\" y=\"40\" width=\"330\" height=\"104\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"535\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">The rainy season</text>\n  <text x=\"535\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">June to October</text><text x=\"535\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">cloudy, wet, it is raining</text><text x=\"535\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">l’hivernage</text>\n  <rect x=\"20\" y=\"160\" width=\"330\" height=\"124\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"185\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Le temps qu’il fait</text>\n  <text x=\"185\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">What’s the weather like today ?</text><text x=\"185\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">It’s sunny. It’s hot. It’s windy.</text><text x=\"185\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">It’s raining. It’s cloudy.</text>\n  <rect x=\"370\" y=\"160\" width=\"330\" height=\"124\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"535\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les sensations : to be</text>\n  <text x=\"535\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">I am hungry. I am thirsty.</text><text x=\"535\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">She is cold. He is tired.</text><text x=\"535\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">jamais I have hunger</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Le Sénégal a une saison sèche et une saison des pluies."
+          },
+          {
+            "num": 2,
+            "label": "Le temps se dit avec It is et un adjectif."
+          },
+          {
+            "num": 3,
+            "label": "Les sensations se disent avec to be, jamais avec have."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-ang-14-health-modals",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "anglais",
+    "numero_chapitre": 14,
+    "titre_chapitre": "La santé : can, must et may",
+    "duree_heures": 4,
+    "objectifs_pedagogiques": [
+      "Dire où l’on a mal.",
+      "Employer can, may et must.",
+      "Former la négation et la question avec un modal.",
+      "Donner des conseils de santé."
+    ],
+    "prerequis": [
+      "Connaître le corps humain.",
+      "Connaître l’impératif."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "« I have a ... » (mal de tête)",
+        "options": [
+          "headache",
+          "stomachache",
+          "cough",
+          "fever"
+        ],
+        "correctIndex": 0,
+        "explanation": "Headache : mal de tête."
+      },
+      {
+        "question": "« She can ... » :",
+        "options": [
+          "swims",
+          "to swim",
+          "swim",
+          "swimming"
+        ],
+        "correctIndex": 2,
+        "explanation": "Après can, verbe sans -s ni to."
+      },
+      {
+        "question": "« You mustn’t » exprime :",
+        "options": [
+          "une capacité",
+          "une interdiction",
+          "un souhait",
+          "un conseil léger"
+        ],
+        "correctIndex": 1,
+        "explanation": "Interdiction."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "La santé et les douleurs",
+        "introduction": [
+          "À l’infirmerie de l’école, au poste de santé d’un village ou chez le médecin à Dakar, on doit pouvoir dire où l’on a mal. En anglais, plusieurs tournures permettent de décrire une douleur ou une maladie courante."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Dire où l’on a mal",
+            "contenu": [
+              "Pour dire que l’on a mal, on emploie **I have a** suivi du nom de la douleur : **a headache** (un mal de tête), **a stomachache** (un mal de ventre), **a toothache** (un mal de dents), **a backache** (un mal de dos), **a sore throat** (un mal de gorge), **a cough** (une toux), **a cold** (un rhume) et **a fever** (de la fièvre). « I **have a** headache. » « She **has a** fever. » « He **has a** cough. » On peut aussi dire : « **My head hurts.** » (J’ai mal à la tête.) « **My leg hurts.** » (J’ai mal à la jambe.)",
+              "Pour demander ce qui ne va pas, on dit : « **What’s the matter ?** » (Qu’y a-t-il ?) ou « **What’s wrong ?** » On répond : « I **have** a stomachache. » On demande aussi : « **How do you feel ?** » (Comment te sens-tu ?) et on répond « I **feel** sick » (je me sens malade), « I **feel** better » (je me sens mieux) ou « I **feel** tired » (je me sens fatigué). Le mot **ill** et le mot **sick** signifient tous les deux « malade ».",
+              "Voici un dialogue au poste de santé. L’infirmier : « Good morning. What’s the matter ? » Fatou : « I have a headache and a fever. » L’infirmier : « Do you have a cough ? » Fatou : « No, I don’t. But I feel very tired. » L’infirmier : « You must drink a lot of water and you must rest. You mustn’t go to school today. » Fatou : « Thank you. » Ce dialogue emploie le vocabulaire de la santé et les modaux du chapitre."
+            ],
+            "attention": "Méthode et pièges fréquents : on dit « I have a headache » avec l’article a, et non « I have headache ». On ne dit pas « I have pain at my head ». Avec he, she, it, on emploie has : « She has a fever ». Dites « I feel sick » et non « I am feeling pain ».",
+            "tableau": {
+              "titre": "Les douleurs",
+              "headers": [
+                "Anglais",
+                "Français",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "a headache",
+                  "un mal de tête",
+                  "I have a headache."
+                ],
+                [
+                  "a stomachache",
+                  "un mal de ventre",
+                  "He has a stomachache."
+                ],
+                [
+                  "a fever",
+                  "de la fièvre",
+                  "She has a fever."
+                ],
+                [
+                  "a cough",
+                  "une toux",
+                  "I have a cough."
+                ],
+                [
+                  "My leg hurts.",
+                  "J’ai mal à la jambe.",
+                  "My head hurts."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Chez le médecin et l’hygiène",
+            "contenu": [
+              "Au Sénégal, on consulte à **the health post** (le poste de santé), **the clinic** (la clinique) ou **the hospital** (l’hôpital). Le médecin se dit **doctor**, l’infirmier **nurse**, le pharmacien **chemist** ou **pharmacist**. On achète des médicaments à **the pharmacy** (la pharmacie) : **medicine** (des médicaments), **a tablet** (un comprimé), **a syrup** (un sirop). On dit « I take **a tablet** twice a day. » (Je prends un comprimé deux fois par jour.)",
+              "Pour parler de prévention, on dit : « **Wash your hands** before eating. » (Lavez-vous les mains avant de manger.) « **Drink clean water.** » « **Sleep** eight hours. » « **Eat** fruit and vegetables. » « **Brush** your teeth twice a day. » On dit aussi **mosquito net** (moustiquaire), qui protège du paludisme (**malaria**) : « **Sleep under a mosquito net.** » Au Sénégal, la moustiquaire est un moyen important de prévention contre le paludisme.",
+              "Pour dire ce que le médecin conseille : « The doctor says : **drink** water and **rest**. » On emploie l’impératif pour un conseil direct, ou un modal pour une obligation : « You **must** stay at home. » On dit aussi **rest** (se reposer), **stay in bed** (rester au lit), **take medicine** (prendre un médicament) et **see a doctor** (voir un médecin) : « You must **see a doctor**. » Ces expressions sont très utiles à l’oral comme à l’écrit."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6a-14-sante"
+        ]
+      },
+      {
+        "titre": "Can, may et must",
+        "introduction": [
+          "Can, may et must sont des auxiliaires modaux. Ils expriment la capacité, la permission et l’obligation. Ils fonctionnent tous de la même façon et se distinguent des verbes ordinaires."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Les règles des modaux",
+            "contenu": [
+              "Les modaux ont **trois règles** simples. **Règle 1** : ils sont **invariables**, c’est-à-dire qu’ils ne prennent jamais de -s à la 3e personne : « She **can** swim », non « She cans swim ». **Règle 2** : ils sont suivis du **verbe à l’infinitif sans to** : « I can **swim** », non « I can to swim ». **Règle 3** : ils n’emploient pas **do** à la négation ni à la question : « He **can’t** swim. » « **Can** he swim ? » La négation se forme avec **not** : can**not**, may **not**, must **not**.",
+              "**Can** exprime la **capacité** : « I **can** swim. » (Je sais nager.) et la **permission courante** : « **Can** I open the window ? » La forme négative est **can’t** (cannot) : « I **can’t** run fast. » **May** exprime la **permission polie**, surtout en classe : « **May** I come in, please ? » « **May** I go out ? » **Must** exprime l’**obligation** : « You **must** wash your hands. » (Vous devez vous laver les mains.) La forme négative **mustn’t** exprime l’**interdiction** : « You **mustn’t** drink dirty water. » (Il est interdit de boire de l’eau sale.)",
+              "Pour la question, on inverse le modal et le sujet : « **Can** you run fast ? — Yes, I **can**. / No, I **can’t**. » « **May** I borrow your pen ? — Yes, of course. » « **Must** I wear a uniform ? — Yes, you **must**. / No, you **needn’t**. » Pour la réponse courte, on reprend le modal. À l’école, on dit « You **must** be on time » et « You **mustn’t** use your phone in class »."
+            ],
+            "attention": "Méthode et pièges fréquents : après un modal, le verbe est à l’infinitif sans to et sans -s : « She can swim », non « She can swims » ni « She can to swim ». Ne confondez pas « mustn’t » (interdit) et « don’t have to » (pas obligé). Pas de do avec un modal : « Can you swim ? », non « Do you can swim ? ».",
+            "tableau": {
+              "titre": "Les modaux",
+              "headers": [
+                "Modal",
+                "Sens",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "can / can’t",
+                  "capacité ou permission courante",
+                  "I can swim. / Can I open the window ?"
+                ],
+                [
+                  "may",
+                  "permission polie",
+                  "May I go out, please ?"
+                ],
+                [
+                  "must",
+                  "obligation",
+                  "You must wash your hands."
+                ],
+                [
+                  "mustn’t",
+                  "interdiction",
+                  "You mustn’t drink dirty water."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Donner des conseils et des règles",
+            "contenu": [
+              "Pour donner un conseil plus doux que **must**, on emploie **should** : « You **should** drink more water. » « You **should** see a doctor. » **Should** est aussi un modal : même règle, pas de -s, pas de to. On dit « You **shouldn’t** eat too many sweets. » Le conseil devient une règle avec **must** : « Pupils **must** respect the teacher. » Les règles de l’école sont souvent affichées avec **must** et **mustn’t**.",
+              "Voici les règles d’un collège : « You **must** wear your uniform. You **must** arrive at seven thirty. You **must** raise your hand before speaking. You **mustn’t** run in the corridor. You **mustn’t** eat in class. You **can** play football in the yard at break. » Ce texte montre l’usage complet de **must**, **mustn’t** et **can**. Pour demander poliment à un professeur : « **May I** go to the toilet, please ? » « **May I** open the window ? »",
+              "On emploie aussi **can** pour demander de l’aide ou la permission à un camarade : « **Can** you help me, please ? » « **Can** I borrow your pen ? » Pour proposer : « **Can** I help you ? » La réponse polie : « Yes, of course. » ou « Sorry, I can’t. » Pour parler du passé, on emploie **could** (pouvait), mais cette forme n’est pas au programme de 6ème : on retient surtout **can** au présent."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Écrire les règles et conseils de santé",
+                "enonce": "Un camarade a de la fièvre. Donnez-lui trois consignes : se reposer, boire de l’eau, ne pas aller à l’école. Utilisez must, mustn’t et should.",
+                "etapes": [
+                  "Le repos et l’eau sont des obligations : must.",
+                  "L’interdiction d’aller à l’école : mustn’t.",
+                  "Le conseil doux : should."
+                ],
+                "conclusion": "« You must rest and you must drink a lot of water. You mustn’t go to school today. You should see a doctor. »"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Où as-tu mal ?",
+        "enonce": "Traduisez : 1) J’ai mal à la tête. 2) Elle a de la fièvre. 3) Il a mal au ventre. 4) J’ai une toux.",
+        "corrige_etapes": [
+          "1) I have a headache. 2) She has a fever.",
+          "3) He has a stomachache. 4) I have a cough.",
+          "On emploie have a et le nom de la douleur ; has à la 3e personne."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Choisir le modal",
+        "enonce": "Complétez avec can, may ou must : 1) ... I come in, please ? 2) You ... wash your hands. 3) She ... swim very well.",
+        "corrige_etapes": [
+          "1) May I come in, please ? : permission polie.",
+          "2) must wash : obligation. 3) can swim : capacité.",
+          "May pour demander poliment, must pour obliger, can pour la capacité."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Négation et question",
+        "enonce": "Transformez « He can swim » en négation puis en question, et « You must go » en interdiction.",
+        "corrige_etapes": [
+          "Négation : He can’t swim. Question : Can he swim ?",
+          "Interdiction : You mustn’t go.",
+          "Les modaux n’emploient pas do et ne prennent pas de -s."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Corriger les erreurs",
+        "enonce": "Corrigez : 1) She cans swim. 2) He can to run. 3) Do you can swim ? 4) I have headache.",
+        "corrige_etapes": [
+          "1) She can swim : can est invariable. 2) He can run : pas de to après can.",
+          "3) Can you swim ? : pas de do avec un modal. 4) I have a headache : il manque a.",
+          "On corrige l’invariabilité, le to, le do puis l’article."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Règles de l’école",
+        "enonce": "Écrivez quatre règles pour votre collège avec must et mustn’t, puis une phrase avec can pour ce qui est permis.",
+        "corrige_etapes": [
+          "« You must wear your uniform. You must be on time. You mustn’t run in the corridor. You mustn’t eat in class. »",
+          "Phrase avec can : « You can play football in the yard at break. »",
+          "Must pour l’obligation, mustn’t pour l’interdiction, can pour ce qui est permis."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Chez l’infirmier",
+        "enonce": "Sujet : écrivez un dialogue de huit répliques entre un élève malade et l’infirmier. Employez What’s the matter, I have a, trois modaux (must, mustn’t, may ou can) et un conseil avec should.",
+        "corrige_etapes": [
+          "Modèle : « Good morning. What’s the matter ? — I have a stomachache and a fever. — May I examine you ? — Yes, of course. — You must rest and you must drink a lot of water. You mustn’t eat sweets today. You should see a doctor. — Can I go home ? — Yes, you can. »",
+          "On vérifie : have a, must, mustn’t, May et can, should, tous suivis du verbe sans to ni -s.",
+          "Le dialogue va du problème au conseil."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "« A fever » signifie :",
+        "options": [
+          "un rhume",
+          "de la fièvre",
+          "une toux",
+          "un mal de dos"
+        ],
+        "correctIndex": 1,
+        "explanation": "Fièvre."
+      },
+      {
+        "question": "« She ... a headache. »",
+        "options": [
+          "have",
+          "has",
+          "is",
+          "do"
+        ],
+        "correctIndex": 1,
+        "explanation": "Has a headache."
+      },
+      {
+        "question": "« I ... swim. » (capacité)",
+        "options": [
+          "can",
+          "cans",
+          "can to",
+          "am can"
+        ],
+        "correctIndex": 0,
+        "explanation": "I can swim."
+      },
+      {
+        "question": "Permission polie en classe :",
+        "options": [
+          "Can I come in ?",
+          "May I come in, please ?",
+          "I come in ?",
+          "Must I come in ?"
+        ],
+        "correctIndex": 1,
+        "explanation": "May I… ?"
+      },
+      {
+        "question": "« You mustn’t run » signifie :",
+        "options": [
+          "Vous pouvez courir.",
+          "Il est interdit de courir.",
+          "Vous devez courir.",
+          "Vous courez."
+        ],
+        "correctIndex": 1,
+        "explanation": "Interdiction."
+      },
+      {
+        "question": "« You must wash your hands » exprime :",
+        "options": [
+          "une interdiction",
+          "une obligation",
+          "une capacité",
+          "un souhait"
+        ],
+        "correctIndex": 1,
+        "explanation": "Obligation."
+      },
+      {
+        "question": "Après un modal, le verbe est :",
+        "options": [
+          "avec to",
+          "sans to et sans -s",
+          "avec -ing",
+          "avec -ed"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sans to, sans -s."
+      },
+      {
+        "question": "Question correcte :",
+        "options": [
+          "Do you can swim ?",
+          "Can you swim ?",
+          "You can swim ?",
+          "Can you to swim ?"
+        ],
+        "correctIndex": 1,
+        "explanation": "Can you swim ?"
+      },
+      {
+        "question": "Négation de « can » :",
+        "options": [
+          "don’t can",
+          "can’t",
+          "not can",
+          "doesn’t can"
+        ],
+        "correctIndex": 1,
+        "explanation": "Can’t."
+      },
+      {
+        "question": "Conseil doux :",
+        "options": [
+          "must",
+          "should",
+          "mustn’t",
+          "cannot"
+        ],
+        "correctIndex": 1,
+        "explanation": "Should."
+      },
+      {
+        "question": "« A mosquito net » est :",
+        "options": [
+          "une moustiquaire",
+          "un médicament",
+          "un docteur",
+          "une clinique"
+        ],
+        "correctIndex": 0,
+        "explanation": "Moustiquaire."
+      }
+    ],
+    "fiche_memo": [
+      "Douleur : I have a headache, a fever, a cough, a stomachache ; My head hurts.",
+      "What’s the matter ? How do you feel ? I feel sick.",
+      "Modaux invariables : pas de -s, pas de to, pas de do.",
+      "Can : capacité, permission ; may : permission polie.",
+      "Must : obligation ; mustn’t : interdiction ; should : conseil.",
+      "Hygiène : wash your hands, drink clean water, sleep under a mosquito net."
+    ],
+    "lexique": [
+      {
+        "terme": "Headache",
+        "definition": "Mal de tête."
+      },
+      {
+        "terme": "Fever",
+        "definition": "Fièvre."
+      },
+      {
+        "terme": "Doctor",
+        "definition": "Médecin."
+      },
+      {
+        "terme": "Nurse",
+        "definition": "Infirmier."
+      },
+      {
+        "terme": "Medicine",
+        "definition": "Médicament."
+      },
+      {
+        "terme": "Rest",
+        "definition": "Se reposer."
+      },
+      {
+        "terme": "Mosquito net",
+        "definition": "Moustiquaire."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Formule",
+        "front": "J’ai mal à la tête ?",
+        "back": "I have a headache."
+      },
+      {
+        "tag": "Règle",
+        "front": "Can à la 3e personne ?",
+        "back": "She can : pas de -s."
+      },
+      {
+        "tag": "Formule",
+        "front": "Permission polie ?",
+        "back": "May I… , please ?"
+      },
+      {
+        "tag": "Règle",
+        "front": "Mustn’t signifie ?",
+        "back": "Interdiction."
+      },
+      {
+        "tag": "Règle",
+        "front": "Verbe après un modal ?",
+        "back": "Infinitif sans to."
+      },
+      {
+        "tag": "Piège",
+        "front": "Do you can ?",
+        "back": "Faux : Can you… ?"
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 3 : Parler de ce qui se passe, du temps et de la santé",
+    "resume_court": "Dire où l’on a mal et consulter un infirmier ou un médecin, employer les auxiliaires modaux can, may et must (capacité, permission, obligation, interdiction), les mettre à la forme négative et interrogative, et donner des conseils d’hygiène et de santé.",
+    "schemas": [
+      {
+        "id": "6a-14-sante",
+        "titre": "Schéma : la santé et les modaux",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la santé et des modaux : I have a plus la douleur, can pour la capacité, may pour la permission polie, must et mustn’t pour l’obligation et l’interdiction\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La santé et les modaux can, may, must</text>\n  <rect x=\"20\" y=\"40\" width=\"680\" height=\"78\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Où as-tu mal ? I have a + douleur</text><text x=\"360\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">a headache · a stomachache · a fever · a cough · a toothache</text><text x=\"360\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Mais aussi : My head hurts. / My leg hurts.</text>\n  <rect x=\"20\" y=\"134\" width=\"215\" height=\"150\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"127\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">can / can’t</text><text x=\"127\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">I can swim.</text><text x=\"127\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Can I open the window ?</text><text x=\"127\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">capacité · permission</text>\n  <rect x=\"252\" y=\"134\" width=\"215\" height=\"150\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">may</text><text x=\"360\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">May I come in, please ?</text><text x=\"360\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">May I go out ?</text><text x=\"360\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">permission polie</text>\n  <rect x=\"485\" y=\"134\" width=\"215\" height=\"150\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"592\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">must / mustn’t</text><text x=\"592\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">You must wash your hands.</text><text x=\"592\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">You mustn’t drink dirty water.</text><text x=\"592\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">obligation · interdiction</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "I have a suivi de la douleur dit où l’on a mal."
+          },
+          {
+            "num": 2,
+            "label": "Can exprime la capacité, may la permission polie."
+          },
+          {
+            "num": 3,
+            "label": "Must exprime l’obligation, mustn’t l’interdiction."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-ang-15-past-simple",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "anglais",
+    "numero_chapitre": 15,
+    "titre_chapitre": "Le week-end dernier : le prétérit simple",
+    "duree_heures": 4,
+    "objectifs_pedagogiques": [
+      "Employer was et were.",
+      "Former le prétérit régulier et irrégulier.",
+      "Nier et interroger avec did.",
+      "Raconter son week-end."
+    ],
+    "prerequis": [
+      "Connaître le présent simple.",
+      "Connaître to be."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "« I ... at home yesterday. »",
+        "options": [
+          "am",
+          "was",
+          "were",
+          "is"
+        ],
+        "correctIndex": 1,
+        "explanation": "Was avec I."
+      },
+      {
+        "question": "Prétérit de « go » :",
+        "options": [
+          "goed",
+          "went",
+          "gone",
+          "going"
+        ],
+        "correctIndex": 1,
+        "explanation": "Went."
+      },
+      {
+        "question": "« Did you ... ? »",
+        "options": [
+          "went",
+          "go",
+          "goes",
+          "going"
+        ],
+        "correctIndex": 1,
+        "explanation": "Après did, base verbale."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Raconter un événement passé",
+        "introduction": [
+          "Qu’avez-vous fait le week-end dernier ? On a visité sa grand-mère à Thiès, joué au football, regardé un match. Pour raconter le passé, l’anglais emploie le prétérit simple, qui désigne une action terminée à un moment précis du passé."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Was, were et les verbes réguliers",
+            "contenu": [
+              "Le verbe **to be** a deux formes au passé : **was** (I, he, she, it) et **were** (you, we, they). « I **was** at home yesterday. » « She **was** at school. » « We **were** in Dakar. » « They **were** happy. » La négation est **wasn’t** et **weren’t** : « He **wasn’t** at school. » La question inverse le sujet : « **Were** you tired ? — Yes, I **was**. / No, I **wasn’t**. » « **Was** it hot ? — Yes, it **was**. »",
+              "Les verbes **réguliers** forment leur prétérit en ajoutant **-ed** à la base : **play → played**, **visit → visited**, **watch → watched**, **cook → cooked**, **help → helped**, **walk → walked**, **work → worked**. Le prétérit est **identique à toutes les personnes** : « I played », « she played », « they played ». Il n’y a pas de -s à la 3e personne : c’est une grande simplification par rapport au présent.",
+              "Quelques règles d’orthographe : si le verbe se termine par **-e**, on ajoute seulement **-d** : **live → lived**, **dance → danced**. Si le verbe se termine par consonne + **y**, **y** devient **ied** : **study → studied**, **try → tried**. Si le verbe est court et finit par consonne-voyelle-consonne, on double la consonne : **stop → stopped**. Mais **play → played** garde le y, car il est précédé d’une voyelle. « Yesterday, I **studied** English and I **played** football. »"
+            ],
+            "attention": "Méthode et pièges fréquents : au prétérit, le verbe ne prend jamais de -s : « She played », non « She playeds ». Pensez à was avec I, he, she, it et were avec you, we, they. L’orthographe change avec les verbes en -y : « studied », non « studyed ».",
+            "tableau": {
+              "titre": "Le prétérit régulier",
+              "headers": [
+                "Règle",
+                "Base",
+                "Prétérit"
+              ],
+              "rows": [
+                [
+                  "cas général : + ed",
+                  "play, visit, watch",
+                  "played, visited, watched"
+                ],
+                [
+                  "verbe en -e : + d",
+                  "live, dance",
+                  "lived, danced"
+                ],
+                [
+                  "consonne + y : ied",
+                  "study, try",
+                  "studied, tried"
+                ],
+                [
+                  "consonne doublée",
+                  "stop, plan",
+                  "stopped, planned"
+                ],
+                [
+                  "to be",
+                  "am, is / are",
+                  "was / were"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les verbes irréguliers",
+            "contenu": [
+              "Les verbes **irréguliers** n’ajoutent pas -ed : ils ont une forme propre qu’il faut mémoriser. Voici les plus utiles : **go → went**, **have → had**, **see → saw**, **do → did**, **eat → ate**, **drink → drank**, **come → came**, **buy → bought**, **make → made**, **take → took**, **get → got**, **give → gave**, **write → wrote**, **read → read** (prononcé « red »), **sleep → slept**, **run → ran**, **swim → swam**, **say → said**, **meet → met**, **know → knew**.",
+              "Voici un exemple : « Last weekend, I **went** to Thiès with my family. We **had** lunch at my grandmother’s house. We **ate** thieboudienne and we **drank** bissap. In the afternoon, I **saw** my cousins and we **played** football. In the evening, we **came** back to Dakar. » Les verbes réguliers et irréguliers se mélangent dans un même récit. Il faut donc connaître la liste des verbes irréguliers par cœur.",
+              "On emploie le prétérit avec des **marqueurs de temps** : **yesterday** (hier), **yesterday morning** (hier matin), **last night** (la nuit dernière), **last week** (la semaine dernière), **last weekend** (le week-end dernier), **last year** (l’année dernière), et **ago** (il y a) : « two days **ago** » (il y a deux jours). « I visited my aunt **two weeks ago**. » « He bought a book **yesterday**. » Ces mots signalent que l’action est terminée."
+            ],
+            "attention": "Méthode et pièges fréquents : on ne dit pas « goed », « haved » ni « eated » : ces verbes sont irréguliers. On dit « went », « had » et « ate ». Apprenez les verbes irréguliers par groupes de cinq et révisez-les chaque semaine.",
+            "tableau": {
+              "titre": "Verbes irréguliers",
+              "headers": [
+                "Base",
+                "Prétérit",
+                "Traduction"
+              ],
+              "rows": [
+                [
+                  "go",
+                  "went",
+                  "aller"
+                ],
+                [
+                  "have",
+                  "had",
+                  "avoir, prendre (un repas)"
+                ],
+                [
+                  "see",
+                  "saw",
+                  "voir"
+                ],
+                [
+                  "eat",
+                  "ate",
+                  "manger"
+                ],
+                [
+                  "buy",
+                  "bought",
+                  "acheter"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "6a-15-preterit"
+        ]
+      },
+      {
+        "titre": "Nier et interroger au passé",
+        "introduction": [
+          "Pour la négation et la question, le prétérit de tous les verbes, sauf to be, emploie l’auxiliaire did. Ce mécanisme ressemble à celui de do et does au présent."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Did et didn’t",
+            "contenu": [
+              "Pour la **négation**, on emploie **didn’t** (did not) suivi de la **base verbale** : « I **didn’t go** to school yesterday. » « She **didn’t watch** TV. » « We **didn’t see** the match. » Pour la **question**, on place **did** devant le sujet, suivi de la base verbale : « **Did** you **go** to the market ? — Yes, I **did**. / No, I **didn’t**. » « **Did** Moussa **play** football ? — Yes, he **did**. »",
+              "Après **did** et **didn’t**, le verbe **revient à la base**, même s’il est irrégulier : « I **went** to Thiès » (affirmation), mais « I didn’t **go** to Thiès » (négation) et « Did you **go** to Thiès ? » (question). C’est l’auxiliaire qui porte la marque du passé, pas le verbe. On pose aussi des questions avec un mot interrogatif : « **What did** you **do** last weekend ? » « **Where did** you **go** ? » « **When did** she **come** ? » « **Who did** you **see** ? »",
+              "Avec le verbe **to be**, on n’emploie pas did : « I **wasn’t** at home. » « **Were** you at school ? » Avec les modaux non plus. Voici un dialogue. Awa : « What did you do last weekend, Moussa ? » Moussa : « I went to Saint-Louis with my family. » Awa : « Did you like it ? » Moussa : « Yes, I did. We visited the old town and we ate fish. And you ? » Awa : « I stayed at home. I helped my mother and I watched TV. »"
+            ],
+            "attention": "Méthode et pièges fréquents : après did et didn’t, on remet le verbe à la base : « Did you go ? », non « Did you went ? ». « She didn’t play », non « She didn’t played ». Avec to be, on n’utilise pas did : « Was he tired ? », non « Did he be tired ? ».",
+            "tableau": {
+              "titre": "Négation et question au prétérit",
+              "headers": [
+                "Forme",
+                "Exemple",
+                "Remarque"
+              ],
+              "rows": [
+                [
+                  "affirmation",
+                  "I went to Thiès.",
+                  "forme du prétérit"
+                ],
+                [
+                  "négation",
+                  "I didn’t go to Thiès.",
+                  "didn’t + base"
+                ],
+                [
+                  "question",
+                  "Did you go to Thiès ?",
+                  "did + sujet + base"
+                ],
+                [
+                  "avec What",
+                  "What did you do ?",
+                  "did + base"
+                ],
+                [
+                  "to be",
+                  "I wasn’t at home. Were you ?",
+                  "sans did"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Raconter son week-end",
+            "contenu": [
+              "Pour raconter un week-end, on emploie des mots de liaison : **first** (d’abord), **then** (ensuite), **after that** (après cela), **later** (plus tard), **finally** (enfin) et **at last** (enfin). « On Saturday morning, I **helped** my mother. **Then** I **went** to the market. **After that**, I **played** football with my friends. **Finally**, I **watched** a film. » On précise le moment avec **on Saturday morning**, **in the afternoon**, **in the evening**, **at night**.",
+              "On exprime ses sentiments avec **was** et **were** et un adjectif : « The match **was** great ! » « The film **was** boring. » « We **were** very happy. » « The weather **was** hot. » On emploie **there was** et **there were** pour dire « il y avait » : « There **was** a big party. » « There **were** a lot of people. » Pour dire que l’on a aimé : « I **enjoyed** the party. » « I **loved** the food. » On dit « It **was** fun » pour « c’était amusant ».",
+              "On peut aussi raconter un voyage : « Last year, we **travelled** to Ziguinchor by bus. The journey **was** long, but the people **were** very kind. We **stayed** with my uncle and we **ate** oysters. We **came** back after a week. » Pour demander : « **How was** your weekend ? — It **was** great, thank you. » Ces expressions permettent de raconter à l’oral comme à l’écrit."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Raconter une sortie",
+                "enonce": "Le week-end dernier, vous êtes allé à Joal avec votre famille, vous avez mangé du poisson et vous n’avez pas vu vos amis. Racontez en trois phrases.",
+                "etapes": [
+                  "Go devient went et eat devient ate.",
+                  "La négation emploie didn’t et la base see.",
+                  "On donne le lieu et le moment."
+                ],
+                "conclusion": "« Last weekend, I went to Joal with my family. We ate fish. I didn’t see my friends. »"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Was ou were",
+        "enonce": "Complétez : 1) I ... at school. 2) They ... tired. 3) She ... happy. 4) We ... in Dakar.",
+        "corrige_etapes": [
+          "1) was : was avec I. 2) were : were avec they.",
+          "3) was : was avec she. 4) were : were avec we.",
+          "Was va avec I, he, she, it ; were avec you, we, they."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Mettre au prétérit",
+        "enonce": "Mettez au prétérit : 1) I play football. 2) She goes to Thiès. 3) We eat rice. 4) He studies English.",
+        "corrige_etapes": [
+          "1) I played football : verbe régulier. 2) She went to Thiès : go est irrégulier.",
+          "3) We ate rice : eat devient ate. 4) He studied English : y devient ied.",
+          "Le prétérit ne prend pas de -s à la 3e personne."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Négation et question",
+        "enonce": "Transformez « He watched TV » en négation, puis en question, puis donnez la réponse courte négative.",
+        "corrige_etapes": [
+          "Négation : He didn’t watch TV.",
+          "Question : Did he watch TV ? Réponse courte : No, he didn’t.",
+          "Après did et didn’t, le verbe watch reste à la base, sans -ed."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Corriger les erreurs",
+        "enonce": "Corrigez : 1) I goed to school. 2) Did you went to Thiès ? 3) She didn’t played. 4) He studyed.",
+        "corrige_etapes": [
+          "1) I went to school : go est irrégulier. 2) Did you go to Thiès ? : base après did.",
+          "3) She didn’t play : base après didn’t. 4) He studied : y devient ied.",
+          "On corrige l’irrégulier, la base après did et l’orthographe."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Poser les questions",
+        "enonce": "À partir de « Moussa went to Saint-Louis last weekend », posez trois questions : le lieu, le moment, la personne.",
+        "corrige_etapes": [
+          "« Where did Moussa go ? » « When did Moussa go to Saint-Louis ? »",
+          "« Who did Moussa go with ? »",
+          "Chaque question contient did et la base verbale go."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Mon week-end dernier",
+        "enonce": "Sujet : racontez votre week-end dernier en huit phrases. Employez was ou were, trois verbes réguliers, trois verbes irréguliers, une négation avec didn’t, last weekend ou yesterday, et un mot de liaison.",
+        "corrige_etapes": [
+          "Modèle : « Last weekend, I went to Thiès with my family. We had lunch at my grandmother’s house. We ate thieboudienne. After that, I played football with my cousins. I didn’t watch TV. It was a great weekend. In the evening, we came back to Dakar. We were tired but happy. »",
+          "On vérifie : went, had, ate, came (irréguliers), played (régulier), didn’t watch, was et were, after that, last weekend.",
+          "Le récit suit l’ordre chronologique."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "« They ... at home. »",
+        "options": [
+          "was",
+          "were",
+          "is",
+          "am"
+        ],
+        "correctIndex": 1,
+        "explanation": "Were avec they."
+      },
+      {
+        "question": "Prétérit de « play » :",
+        "options": [
+          "plaid",
+          "played",
+          "playd",
+          "plays"
+        ],
+        "correctIndex": 1,
+        "explanation": "Played."
+      },
+      {
+        "question": "Prétérit de « study » :",
+        "options": [
+          "studyed",
+          "studied",
+          "studdied",
+          "studys"
+        ],
+        "correctIndex": 1,
+        "explanation": "Studied."
+      },
+      {
+        "question": "Prétérit de « go » :",
+        "options": [
+          "goed",
+          "went",
+          "gone",
+          "goes"
+        ],
+        "correctIndex": 1,
+        "explanation": "Went."
+      },
+      {
+        "question": "Prétérit de « eat » :",
+        "options": [
+          "eated",
+          "ate",
+          "eaten",
+          "ets"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ate."
+      },
+      {
+        "question": "Négation : « I ... go. »",
+        "options": [
+          "didn’t",
+          "don’t",
+          "wasn’t",
+          "not"
+        ],
+        "correctIndex": 0,
+        "explanation": "Didn’t go."
+      },
+      {
+        "question": "« Did you ... ? »",
+        "options": [
+          "went",
+          "go",
+          "goes",
+          "going"
+        ],
+        "correctIndex": 1,
+        "explanation": "Base après did."
+      },
+      {
+        "question": "« Yesterday » signifie :",
+        "options": [
+          "demain",
+          "hier",
+          "aujourd’hui",
+          "bientôt"
+        ],
+        "correctIndex": 1,
+        "explanation": "Hier."
+      },
+      {
+        "question": "« Two days ago » signifie :",
+        "options": [
+          "dans deux jours",
+          "il y a deux jours",
+          "deux jours plus tard",
+          "pendant deux jours"
+        ],
+        "correctIndex": 1,
+        "explanation": "Il y a."
+      },
+      {
+        "question": "Prétérit de « buy » :",
+        "options": [
+          "buyed",
+          "bought",
+          "boughten",
+          "buys"
+        ],
+        "correctIndex": 1,
+        "explanation": "Bought."
+      },
+      {
+        "question": "« Was he tired ? » : l’auxiliaire est :",
+        "options": [
+          "did",
+          "was",
+          "does",
+          "is"
+        ],
+        "correctIndex": 1,
+        "explanation": "To be sans did."
+      }
+    ],
+    "fiche_memo": [
+      "To be : was (I, he, she, it) ; were (you, we, they).",
+      "Réguliers : -ed ; -d après e ; ied après consonne + y ; consonne doublée.",
+      "Irréguliers : go-went, have-had, see-saw, eat-ate, buy-bought, do-did.",
+      "Négation : didn’t + base ; question : did + sujet + base.",
+      "Marqueurs : yesterday, last week, last weekend, two days ago.",
+      "Pas de -s au prétérit ; to be sans did."
+    ],
+    "lexique": [
+      {
+        "terme": "Yesterday",
+        "definition": "Hier."
+      },
+      {
+        "terme": "Last week",
+        "definition": "La semaine dernière."
+      },
+      {
+        "terme": "Ago",
+        "definition": "Il y a."
+      },
+      {
+        "terme": "Weekend",
+        "definition": "Fin de semaine."
+      },
+      {
+        "terme": "Visit",
+        "definition": "Rendre visite."
+      },
+      {
+        "terme": "Enjoy",
+        "definition": "Apprécier."
+      },
+      {
+        "terme": "Finally",
+        "definition": "Enfin."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Règle",
+        "front": "Prétérit de to be ?",
+        "back": "Was / were."
+      },
+      {
+        "tag": "Règle",
+        "front": "Prétérit régulier ?",
+        "back": "Base + ed."
+      },
+      {
+        "tag": "Mot",
+        "front": "Prétérit de go ?",
+        "back": "Went."
+      },
+      {
+        "tag": "Règle",
+        "front": "Négation au prétérit ?",
+        "back": "Didn’t + base."
+      },
+      {
+        "tag": "Règle",
+        "front": "Question au prétérit ?",
+        "back": "Did + sujet + base."
+      },
+      {
+        "tag": "Piège",
+        "front": "Did you went ?",
+        "back": "Faux : Did you go ?"
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 4 : Raconter le passé et parler de l’avenir",
+    "resume_court": "Raconter un événement passé avec le prétérit simple : was et were pour to be, les verbes réguliers en -ed et leur orthographe, une trentaine de verbes irréguliers courants, la négation et la question avec did, et les marqueurs de temps yesterday, last week et ago.",
+    "schemas": [
+      {
+        "id": "6a-15-preterit",
+        "titre": "Schéma : le prétérit simple",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma du prétérit : was et were pour to be, verbes réguliers en -ed, verbes irréguliers à connaître, did et didn’t pour la négation et la question\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le prétérit simple : raconter le passé</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"104\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"127\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">To be</text><text x=\"127\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">I was · he was</text><text x=\"127\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">you were · they were</text><text x=\"127\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">wasn’t · weren’t</text>\n  <rect x=\"252\" y=\"40\" width=\"215\" height=\"104\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Réguliers : -ed</text><text x=\"360\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">play → played</text><text x=\"360\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">visit → visited</text><text x=\"360\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">study → studied</text>\n  <rect x=\"485\" y=\"40\" width=\"215\" height=\"104\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"592\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Irréguliers</text><text x=\"592\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">go → went</text><text x=\"592\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">have → had</text><text x=\"592\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">see → saw</text>\n  <rect x=\"20\" y=\"160\" width=\"680\" height=\"124\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Négation et question avec did</text>\n  <text x=\"360\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">I didn’t go to the market. → Did you go to the market ?</text><text x=\"360\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Yes, I did. / No, I didn’t.</text><text x=\"360\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">Après did et didn’t, le verbe revient à la base : go, pas went</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Was avec I, he, she, it ; were avec you, we, they."
+          },
+          {
+            "num": 2,
+            "label": "Les verbes réguliers prennent -ed ; les irréguliers ont une forme propre."
+          },
+          {
+            "num": 3,
+            "label": "Did et didn’t sont suivis de la base verbale."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-ang-16-future-projects",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "anglais",
+    "numero_chapitre": 16,
+    "titre_chapitre": "Projets et fêtes : going to et mots de liaison",
+    "duree_heures": 4,
+    "objectifs_pedagogiques": [
+      "Former be going to.",
+      "Parler des fêtes et des vacances.",
+      "Organiser un texte avec les mots de liaison.",
+      "Inviter et offrir poliment."
+    ],
+    "prerequis": [
+      "Connaître to be.",
+      "Connaître le présent simple et le prétérit."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "« We ... going to visit Dakar. »",
+        "options": [
+          "is",
+          "are",
+          "am",
+          "do"
+        ],
+        "correctIndex": 1,
+        "explanation": "Are avec we."
+      },
+      {
+        "question": "« Because » signifie :",
+        "options": [
+          "mais",
+          "donc",
+          "parce que",
+          "puis"
+        ],
+        "correctIndex": 2,
+        "explanation": "Because : parce que."
+      },
+      {
+        "question": "« Tomorrow » est :",
+        "options": [
+          "hier",
+          "demain",
+          "aujourd’hui",
+          "jamais"
+        ],
+        "correctIndex": 1,
+        "explanation": "Tomorrow : demain."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Parler de ses projets avec be going to",
+        "introduction": [
+          "Que ferez-vous pendant les prochaines vacances ? Pour parler de ce que l’on a décidé de faire dans un avenir proche, l’anglais emploie la structure be going to. On l’emploie pour un projet ou une intention."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "La structure be going to",
+            "contenu": [
+              "La structure se forme avec **to be** conjugué (**am**, **is**, **are**), puis **going to** et la **base verbale** : « I **am going to** visit my grandmother. » « She **is going to** travel to Saint-Louis. » « We **are going to** play football. » On l’emploie pour un **projet décidé** : « Next month, our class **is going to** visit Gorée Island. » Elle correspond au français « aller + infinitif » : « Je vais visiter… ».",
+              "Pour la **négation**, on met **not** après to be : « I **am not going to** stay at home. » « He **isn’t going to** come. » « We **aren’t going to** travel. » Pour la **question**, on place to be devant le sujet : « **Are you going to** travel to Saint-Louis ? — Yes, I **am**. / No, I’m **not**. » « **Is** she **going to** cook ? — Yes, she **is**. » Avec un mot interrogatif : « **What are** you **going to** do ? » « **Where is** he **going to** stay ? »",
+              "On l’emploie avec des **marqueurs de temps** : **tomorrow** (demain), **tomorrow morning**, **tonight** (ce soir), **this weekend** (ce week-end), **next week** (la semaine prochaine), **next month** (le mois prochain), **next year** (l’année prochaine), **in two days** (dans deux jours) et **during the holidays** (pendant les vacances). « **Tomorrow**, we are going to visit the market. » « **Next year**, I’m going to study in Dakar. » On emploie aussi **soon** (bientôt) : « The party is going to start soon. »"
+            ],
+            "attention": "Méthode et pièges fréquents : après going to, le verbe est à la base, sans -s ni -ing : « She is going to cook », non « She is going to cooks ». N’oubliez pas to be : « I going to » est faux, on dit « I am going to ». Ne confondez pas « I’m going to school » (je vais à l’école) et « I’m going to study » (je vais étudier).",
+            "tableau": {
+              "titre": "Be going to",
+              "headers": [
+                "Forme",
+                "Exemple",
+                "Traduction"
+              ],
+              "rows": [
+                [
+                  "affirmation",
+                  "I am going to visit Gorée.",
+                  "Je vais visiter Gorée."
+                ],
+                [
+                  "négation",
+                  "She isn’t going to come.",
+                  "Elle ne va pas venir."
+                ],
+                [
+                  "question",
+                  "Are you going to travel ?",
+                  "Vas-tu voyager ?"
+                ],
+                [
+                  "réponse courte",
+                  "Yes, I am. / No, I’m not.",
+                  "Oui. / Non."
+                ],
+                [
+                  "avec What",
+                  "What are you going to do ?",
+                  "Que vas-tu faire ?"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les fêtes et les vacances",
+            "contenu": [
+              "Au Sénégal, on célèbre de nombreuses fêtes : **Tabaski** (la fête du mouton), **Korité** (la fin du Ramadan), **Christmas** (Noël), **Easter** (Pâques), **the Magal of Touba** (le grand pèlerinage mouride), **the Gamou** (la célébration de la naissance du Prophète), **Independence Day** (la fête de l’Indépendance, le 4 avril) et **New Year’s Day** (le Nouvel An). « At Tabaski, we are going to eat mutton. » « At Christmas, my friends are going to sing. » Les fêtes prennent une majuscule.",
+              "Voici des mots pour les vacances : **the holidays** (les vacances), **a trip** (un voyage court), **a journey** (un voyage long), **a visit** (une visite), **a beach** (une plage), **an island** (une île), **a gift** (un cadeau), **a party** (une fête), **relatives** (la famille éloignée). « During the holidays, I’m going to visit my relatives in Ziguinchor. » « Our class is going to have **a trip** to Gorée Island. » Pour dire qu’on aime les vacances : « I love the holidays because I can play and rest. »",
+              "Voici un texte : « Next weekend, my family **is going to** celebrate Tabaski. My father **is going to** buy a sheep. My mother **is going to** cook a big meal. My sisters and I **are going to** wear new clothes. We **aren’t going to** go to school. In the evening, our neighbours **are going to** visit us. I **am** very **happy** because I love this holiday. » Ce texte emploie **be going to** à toutes les personnes."
+            ],
+            "attention": "Méthode et pièges fréquents : les noms de fêtes prennent une majuscule (Tabaski, Christmas). On dit « during the holidays » (pendant les vacances) et « on holiday » (en vacances). Ne confondez pas « a trip » (un déplacement) et « a travel », qui n’existe pas au sens de voyage.",
+            "tableau": {
+              "titre": "Fêtes et vacances",
+              "headers": [
+                "Anglais",
+                "Français",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Tabaski",
+                  "la fête du mouton",
+                  "We are going to eat mutton."
+                ],
+                [
+                  "Korité",
+                  "la fin du Ramadan",
+                  "We are going to wear new clothes."
+                ],
+                [
+                  "Independence Day",
+                  "la fête de l’Indépendance",
+                  "It is on 4 April."
+                ],
+                [
+                  "the holidays",
+                  "les vacances",
+                  "I am going to visit my aunt."
+                ],
+                [
+                  "a trip",
+                  "un voyage court",
+                  "We are going to have a trip."
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "6a-16-projets"
+        ]
+      },
+      {
+        "titre": "Organiser son texte et inviter",
+        "introduction": [
+          "Pour raconter un projet de façon claire, on organise ses phrases avec des mots de liaison. Pour inviter un ami, on emploie des formules de politesse."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Les mots de liaison",
+            "contenu": [
+              "Pour **ordonner** les actions dans le temps, on emploie : **first** (d’abord), **next** (ensuite), **then** (puis), **after that** (après cela), **later** (plus tard) et **finally** (enfin). « **First**, we are going to clean the room. **Next**, we are going to decorate it. **Then**, we are going to cook. **Finally**, we are going to eat together. » Ces mots se placent au début de la phrase, suivis d’une virgule.",
+              "Pour **relier** les idées, on emploie : **and** (et), **but** (mais), **so** (donc, alors), **because** (parce que) et **or** (ou). « I am happy **because** we are going to have a party. » « It is raining, **so** we are going to stay at home. » « I like rice, **but** I don’t like fish. » **Because** donne la raison, **so** donne la conséquence : « I’m tired **because** I played football » (la raison) et « I played football, **so** I’m tired » (la conséquence).",
+              "Pour **écrire un paragraphe**, on suit ce plan : une phrase d’introduction, trois ou quatre phrases ordonnées avec **first**, **next**, **then**, **finally**, et une conclusion. « Next Saturday, we are going to organise a party at school. **First**, we are going to clean the classroom. **Next**, we are going to decorate it with flags. **Then**, we are going to bring food and drinks. **Finally**, we are going to dance and sing. I am sure it is going to be great ! » Ce modèle sert pour tous les sujets de rédaction."
+            ],
+            "attention": "Méthode et pièges fréquents : « because » donne la raison, « so » donne la conséquence : ne les confondez pas. On met une virgule après first, next, then et finally en début de phrase. On n’écrit pas « because of » devant un verbe conjugué : « because we are going to… ».",
+            "tableau": {
+              "titre": "Mots de liaison",
+              "headers": [
+                "Rôle",
+                "Mots",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "ordonner",
+                  "first, next, then, finally",
+                  "First, we clean. Finally, we eat."
+                ],
+                [
+                  "ajouter",
+                  "and, also",
+                  "I like tea and coffee."
+                ],
+                [
+                  "opposer",
+                  "but",
+                  "I like rice but not fish."
+                ],
+                [
+                  "conséquence",
+                  "so",
+                  "It rains, so we stay at home."
+                ],
+                [
+                  "cause",
+                  "because",
+                  "I am happy because it is a party."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Inviter, offrir et accepter",
+            "contenu": [
+              "Pour **proposer** quelque chose poliment, on emploie **Would you like… ?** (Voudriez-vous… ?) : « **Would you like** some tea ? » « **Would you like** to come to my party ? » On répond : « **Yes, please.** » (Oui, volontiers.) ou « **No, thank you.** » (Non, merci.). Pour inviter : « **Would you like to** visit Gorée with us ? — Yes, I’d love to ! » On dit « **I’d love to** » (j’adorerais) pour accepter avec enthousiasme.",
+              "Pour **proposer une activité**, on dit : « **Let’s** play football ! » (Jouons au football !) ; « **Shall we** go to the beach ? » (Si on allait à la plage ?) ; « **Why don’t we** visit the market ? » (Et si on visitait le marché ?). Pour accepter : « **Good idea !** » ou « **OK, let’s go !** ». Pour refuser poliment : « **I’m sorry, I can’t.** I’m going to help my mother. » On donne une raison avec **because** ou avec be going to.",
+              "Voici un dialogue. Awa : « Are you going to visit Gorée Island with the class ? » Moussa : « Yes, I am. We are going to leave at eight o’clock. Would you like to come with us ? » Awa : « I’d love to ! What are we going to do there ? » Moussa : « First, we are going to visit the museum. Then we are going to have lunch on the beach. Finally, we are going to take a boat back to Dakar. » Awa : « That’s a great plan ! Thank you ! » Ce dialogue emploie tout le chapitre."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Organiser un projet de classe",
+                "enonce": "Votre classe va visiter l’île de Gorée : d’abord le musée, ensuite le déjeuner, enfin le retour en bateau. Vous êtes content. Écrivez le plan en quatre phrases.",
+                "etapes": [
+                  "On emploie be going to pour chaque projet.",
+                  "On ordonne avec first, then, finally.",
+                  "On donne la raison avec because."
+                ],
+                "conclusion": "« First, we are going to visit the museum. Then we are going to have lunch. Finally, we are going to take the boat back. I am happy because I love Gorée. »"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Be going to",
+        "enonce": "Complétez : 1) I ... going to visit Dakar. 2) She ... going to cook. 3) They ... going to travel. 4) We ... going to play.",
+        "corrige_etapes": [
+          "1) am : am avec I. 2) is : is avec she.",
+          "3) are : are avec they. 4) are : are avec we.",
+          "On conjugue to be, puis going to et la base verbale."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Négation et question",
+        "enonce": "Transformez « She is going to cook » en négation, en question, puis donnez la réponse courte affirmative.",
+        "corrige_etapes": [
+          "Négation : She isn’t going to cook.",
+          "Question : Is she going to cook ? Réponse courte : Yes, she is.",
+          "On place to be devant le sujet pour la question et not après to be pour la négation."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Because ou so",
+        "enonce": "Complétez avec because ou so : 1) It is raining, ... we stay at home. 2) I am happy ... it is a party. 3) I am tired, ... I am going to sleep.",
+        "corrige_etapes": [
+          "1) so : conséquence. 2) because : cause.",
+          "3) so : conséquence.",
+          "Because introduit la raison de l’action, alors que so introduit le résultat ou la conséquence qui en découle."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Corriger les erreurs",
+        "enonce": "Corrigez : 1) I going to visit Thiès. 2) She is going to cooks. 3) Are you going to went ? 4) We are going visit the market.",
+        "corrige_etapes": [
+          "1) I am going to visit Thiès : il manque am. 2) She is going to cook : base verbale.",
+          "3) Are you going to go ? : base après going to. 4) We are going to visit the market : il manque to.",
+          "On corrige to be, la base verbale puis le to."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Inviter un ami",
+        "enonce": "Invitez un ami à votre fête, puis écrivez sa réponse positive et sa réponse négative polie avec une raison.",
+        "corrige_etapes": [
+          "« Would you like to come to my party on Saturday ? »",
+          "Oui : « Yes, I’d love to ! » Non : « I’m sorry, I can’t. I’m going to visit my grandmother. »",
+          "La réponse négative donne une raison avec be going to."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Mes projets de vacances",
+        "enonce": "Sujet : écrivez huit phrases sur vos projets pour les vacances. Employez be going to à deux personnes, une négation, first, next ou then, finally, because ou so, et une invitation avec Would you like.",
+        "corrige_etapes": [
+          "Modèle : « During the holidays, I am going to visit my grandmother in Ziguinchor. First, we are going to take the bus. Next, we are going to visit the market. Then my cousins are going to come. Finally, we are going to eat oysters. I am not going to stay in Dakar because it is very hot. Would you like to come with us ? »",
+          "On vérifie : am going to et are going to, la négation am not going to, first, next, then, finally, because, Would you like.",
+          "Le texte est organisé et chaque verbe après going to est à la base."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "« She ... going to cook. »",
+        "options": [
+          "am",
+          "is",
+          "are",
+          "do"
+        ],
+        "correctIndex": 1,
+        "explanation": "Is avec she."
+      },
+      {
+        "question": "« I am going to ... . »",
+        "options": [
+          "visited",
+          "visits",
+          "visit",
+          "visiting"
+        ],
+        "correctIndex": 2,
+        "explanation": "Base verbale."
+      },
+      {
+        "question": "Négation : « He ... going to come. »",
+        "options": [
+          "don’t",
+          "isn’t",
+          "hasn’t",
+          "doesn’t"
+        ],
+        "correctIndex": 1,
+        "explanation": "Isn’t going to."
+      },
+      {
+        "question": "« Are you going to travel ? » : réponse courte oui :",
+        "options": [
+          "Yes, I do.",
+          "Yes, I am.",
+          "Yes, I go.",
+          "Yes, I will."
+        ],
+        "correctIndex": 1,
+        "explanation": "Yes, I am."
+      },
+      {
+        "question": "« Tomorrow » signifie :",
+        "options": [
+          "hier",
+          "demain",
+          "ce matin",
+          "toujours"
+        ],
+        "correctIndex": 1,
+        "explanation": "Demain."
+      },
+      {
+        "question": "« Next week » signifie :",
+        "options": [
+          "la semaine dernière",
+          "la semaine prochaine",
+          "cette semaine",
+          "chaque semaine"
+        ],
+        "correctIndex": 1,
+        "explanation": "La semaine prochaine."
+      },
+      {
+        "question": "« Finally » signifie :",
+        "options": [
+          "d’abord",
+          "ensuite",
+          "enfin",
+          "pourtant"
+        ],
+        "correctIndex": 2,
+        "explanation": "Enfin."
+      },
+      {
+        "question": "Cause :",
+        "options": [
+          "so",
+          "because",
+          "but",
+          "then"
+        ],
+        "correctIndex": 1,
+        "explanation": "Because."
+      },
+      {
+        "question": "Conséquence :",
+        "options": [
+          "so",
+          "because",
+          "but",
+          "or"
+        ],
+        "correctIndex": 0,
+        "explanation": "So."
+      },
+      {
+        "question": "Invitation polie :",
+        "options": [
+          "You come !",
+          "Would you like to come ?",
+          "Come you ?",
+          "You like come ?"
+        ],
+        "correctIndex": 1,
+        "explanation": "Would you like to… ?"
+      },
+      {
+        "question": "« Tabaski » est :",
+        "options": [
+          "la fête du mouton",
+          "un repas",
+          "un vêtement",
+          "une ville"
+        ],
+        "correctIndex": 0,
+        "explanation": "Fête du mouton."
+      }
+    ],
+    "fiche_memo": [
+      "Be going to : am, is, are + going to + base verbale ; projet proche.",
+      "Négation : isn’t going to ; question : Are you going to… ?",
+      "Marqueurs : tomorrow, tonight, this weekend, next week, next year, soon.",
+      "Ordonner : first, next, then, finally.",
+      "Relier : and, but, so (conséquence), because (cause).",
+      "Inviter : Would you like… ? Let’s… I’d love to. I’m sorry, I can’t."
+    ],
+    "lexique": [
+      {
+        "terme": "Tomorrow",
+        "definition": "Demain."
+      },
+      {
+        "terme": "Next week",
+        "definition": "La semaine prochaine."
+      },
+      {
+        "terme": "Holiday",
+        "definition": "Vacances, fête."
+      },
+      {
+        "terme": "Trip",
+        "definition": "Voyage court."
+      },
+      {
+        "terme": "Party",
+        "definition": "Fête."
+      },
+      {
+        "terme": "Because",
+        "definition": "Parce que."
+      },
+      {
+        "terme": "Finally",
+        "definition": "Enfin."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Formule",
+        "front": "Comment former be going to ?",
+        "back": "Am, is, are + going to + base."
+      },
+      {
+        "tag": "Formule",
+        "front": "Comment demander un projet ?",
+        "back": "What are you going to do ?"
+      },
+      {
+        "tag": "Mot",
+        "front": "Because ou so pour la cause ?",
+        "back": "Because."
+      },
+      {
+        "tag": "Mot",
+        "front": "Quel mot pour enfin ?",
+        "back": "Finally."
+      },
+      {
+        "tag": "Formule",
+        "front": "Comment inviter poliment ?",
+        "back": "Would you like to… ?"
+      },
+      {
+        "tag": "Piège",
+        "front": "I going to ?",
+        "back": "Faux : I am going to."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 4 : Raconter le passé et parler de l’avenir",
+    "resume_court": "Parler de ses projets avec be going to, poser la question Are you going to… ?, nommer les fêtes du Sénégal, organiser un texte avec first, next, then et finally, relier ses idées avec and, but, so et because, et proposer ou inviter poliment avec Would you like… ?",
+    "schemas": [
+      {
+        "id": "6a-16-projets",
+        "titre": "Schéma : be going to et les mots de liaison",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des projets : be going to pour l’avenir proche, les mots de liaison first next then finally, les connecteurs and but so because, et les formules d’offre Would you like\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Parler de l’avenir et organiser ses idées</text>\n  <rect x=\"20\" y=\"40\" width=\"680\" height=\"78\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Sujet + am / is / are + going to + base verbale</text><text x=\"360\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">We are going to visit Gorée Island.</text><text x=\"360\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Are you going to travel ? · I’m not going to stay.</text>\n  <rect x=\"20\" y=\"134\" width=\"330\" height=\"150\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"185\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Ordonner : first, next, then, finally</text><text x=\"185\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">First, we clean the room.</text><text x=\"185\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Next, we decorate it.</text><text x=\"185\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Then, we cook. Finally, we eat.</text>\n  <rect x=\"370\" y=\"134\" width=\"330\" height=\"150\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"535\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Relier : and, but, so, because</text><text x=\"535\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">I am happy because it is a party.</text><text x=\"535\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">It rains, so we stay at home.</text><text x=\"535\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Would you like some tea ?</text><text x=\"535\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Yes, please. / No, thank you.</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Be going to + base verbale exprime un projet proche."
+          },
+          {
+            "num": 2,
+            "label": "First, next, then et finally ordonnent les actions."
+          },
+          {
+            "num": 3,
+            "label": "Because donne la cause, so donne la conséquence."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "6eme-svt-01-les-composantes-de-l-environnement",
     "niveau": "6eme",
     "serie": "Tronc Commun",

@@ -1,0 +1,526 @@
+{
+  "id": "6eme-ang-10-people-clothes",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 10,
+  "titre_chapitre": "Décrire les gens : le corps et les vêtements",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Nommer le corps et les vêtements.",
+    "Décrire une personne.",
+    "Placer l’adjectif avant le nom.",
+    "Former le comparatif."
+  ],
+  "prerequis": [
+    "Connaître to be et have got.",
+    "Connaître les couleurs."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "« She has got ... eyes. »",
+      "options": [
+        "blacks",
+        "black",
+        "blackes",
+        "a black"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’adjectif ne prend pas de -s."
+    },
+    {
+      "question": "« Tall » signifie :",
+      "options": [
+        "petit",
+        "grand",
+        "gros",
+        "mince"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tall : grand."
+    },
+    {
+      "question": "« Moussa is ... than Ali. »",
+      "options": [
+        "tall",
+        "taller",
+        "more tall",
+        "tallest"
+      ],
+      "correctIndex": 1,
+      "explanation": "Taller than."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Décrire une personne et ses vêtements",
+      "introduction": [
+        "Au marché de Sandaga, devant l’école ou à une fête de famille, on décrit souvent les gens : leur taille, leurs cheveux, leurs vêtements. Pour cela, l’anglais combine le verbe to be, le verbe have got et des adjectifs placés avant le nom."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Le corps et les vêtements",
+          "contenu": [
+            "Voici les parties du corps : **head** (la tête), **hair** (les cheveux), **eyes** (les yeux), **nose** (le nez), **mouth** (la bouche), **ears** (les oreilles), **arm** (le bras), **hand** (la main), **leg** (la jambe), **foot** (le pied, pluriel **feet**) et **face** (le visage). Attention : **hair** est non dénombrable en anglais : on dit « her hair **is** black » et « He has got short hair ».",
+            "Voici les vêtements : **a shirt** (une chemise), **a T-shirt** (un tee-shirt), **a dress** (une robe), **a skirt** (une jupe), **trousers** (un pantalon), **shorts** (un short), **shoes** (des chaussures), **sandals** (des sandales), **a cap** (une casquette), **a boubou** (un boubou), **a scarf** (un foulard) et **a school uniform** (un uniforme scolaire). **Trousers**, **shorts** et **shoes** sont toujours au pluriel : « My trousers **are** new. »",
+            "Pour parler de ce que l’on porte, on emploie **wear** (porter) ou le présent continu : « Awa **wears** a blue dress. » On dit aussi « She is **wearing** a white scarf. » Pour décrire l’âge et l’aspect : « He is **young** », « She is **old** », « He is **tall** », « She is **short** », « He is **thin** » (mince), « She is **strong** » (forte). On dit aussi « She is **beautiful** » (belle), « He is **handsome** » (beau, pour un homme)."
+          ],
+          "attention": "Méthode et pièges fréquents : « trousers », « shorts » et « shoes » sont toujours au pluriel et se conjuguent avec are. On dit « a pair of trousers » pour un seul pantalon. « Hair » est non dénombrable : « her hair is long », non « her hairs are long ».",
+          "tableau": {
+            "titre": "Le corps et les vêtements",
+            "headers": [
+              "Anglais",
+              "Français",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "hair",
+                "les cheveux",
+                "She has got long hair."
+              ],
+              [
+                "eyes",
+                "les yeux",
+                "He has got brown eyes."
+              ],
+              [
+                "trousers",
+                "un pantalon",
+                "His trousers are blue."
+              ],
+              [
+                "a boubou",
+                "un boubou",
+                "My father wears a white boubou."
+              ],
+              [
+                "shoes",
+                "des chaussures",
+                "I wear black shoes at school."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "To be, have got et la place de l’adjectif",
+          "contenu": [
+            "Pour décrire une personne, on emploie **to be** pour la taille, l’âge, l’aspect et l’état : « He **is** tall. » « She **is** twelve. » « They **are** thin. » On emploie **have got** pour les traits physiques : « She **has got** black eyes. » « He **has got** short hair. » On peut aussi dire « He has a big nose ». Ne dites pas « He has tall » ni « He is short hair ».",
+            "**Place de l’adjectif** : en anglais, l’adjectif se met **avant le nom** et **ne prend jamais de -s** au pluriel : « **white** shoes » (des chaussures blanches), « a **long** boubou », « **two big** brothers ». Quand il y a plusieurs adjectifs, on les accumule sans virgule ni « et » : « a **long white** boubou ». Après le verbe **to be**, l’adjectif se place après : « The boubou **is** long. »",
+            "Pour demander une description, on dit : « **What does** he **look like** ? » (À quoi ressemble-t-il ?). On répond : « He **is** tall and thin. He **has got** short black hair and brown eyes. » On dit aussi « **What colour** is your shirt ? — It is blue. » Pour la question sur la taille : « **How tall** are you ? — I am one metre sixty. » Pour décrire quelqu’un de la famille : « My grandmother **is** old, but she **is** very strong. »"
+          ],
+          "attention": "Méthode et pièges fréquents : l’adjectif se place avant le nom et reste invariable : « white shoes », jamais « whites shoes » ni « shoes white ». Pour la taille on emploie to be (« He is tall »), pour les traits have got (« He has got short hair »).",
+          "tableau": {
+            "titre": "To be ou have got",
+            "headers": [
+              "Verbe",
+              "Sert à décrire",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "to be",
+                "taille, âge, aspect",
+                "She is tall and young."
+              ],
+              [
+                "have got",
+                "cheveux, yeux, nez",
+                "She has got black eyes."
+              ],
+              [
+                "wear",
+                "les vêtements",
+                "He wears a white boubou."
+              ],
+              [
+                "look like",
+                "l’apparence",
+                "What does he look like ?"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "6a-10-description"
+      ]
+    },
+    {
+      "titre": "Comparer deux personnes ou deux objets",
+      "introduction": [
+        "Pour dire qu’une personne est plus grande qu’une autre, ou qu’un vêtement coûte plus cher, on emploie le comparatif. L’anglais en possède deux formes, selon la longueur de l’adjectif."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Le comparatif de supériorité",
+          "contenu": [
+            "Si l’adjectif est **court** (une syllabe), on ajoute **-er** et on emploie **than** (que) : « tall → **taller than** », « short → **shorter than** », « old → **older than** » « fast → **faster than** ». « Moussa is **taller than** Ali. » « My brother is **older than** me. » Si l’adjectif se termine par une consonne après une voyelle courte, on double la consonne : « big → **bigger** », « hot → **hotter** », « thin → **thinner** ».",
+            "Si l’adjectif est **long** (deux syllabes ou plus), on met **more** avant l’adjectif et **than** après : « expensive → **more expensive than** », « beautiful → **more beautiful than** », « comfortable → **more comfortable than** ». « This dress is **more expensive than** that shirt. » Pour les adjectifs en **-y**, **y** devient **ier** : « happy → **happier** », « easy → **easier** », « heavy → **heavier** ».",
+            "Quelques comparatifs sont **irréguliers** : **good → better** (meilleur) et **bad → worse** (pire). « This rice is **better than** that rice. » « The weather is **worse** today. » Pour dire qu’ils sont pareils, on emploie **as … as** : « Awa is **as tall as** Fatou. » Pour dire qu’une chose est moins que l’autre : « **not as … as** » : « Ali is **not as tall as** Moussa. » Ces tournures sont fréquentes dans les descriptions."
+          ],
+          "attention": "Méthode et pièges fréquents : on ne combine pas les deux formes : « more taller » est faux, on dit « taller ». Après le comparatif, on emploie than et non « that » ni « as ». Pensez aux irréguliers : « better » et non « more good ».",
+          "tableau": {
+            "titre": "Former le comparatif",
+            "headers": [
+              "Type d’adjectif",
+              "Règle",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "court",
+                "+ er than",
+                "tall → taller than"
+              ],
+              [
+                "court avec doublement",
+                "consonne doublée + er",
+                "big → bigger than"
+              ],
+              [
+                "en -y",
+                "y devient ier",
+                "happy → happier than"
+              ],
+              [
+                "long",
+                "more + adjectif + than",
+                "more expensive than"
+              ],
+              [
+                "irrégulier",
+                "forme spéciale",
+                "good → better ; bad → worse"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Décrire et comparer dans un texte",
+          "contenu": [
+            "Voici un texte complet : « Awa and Fatou are sisters. Awa **is taller than** Fatou. Fatou **has got** longer hair, **but** Awa **has got** bigger eyes. Awa **wears** a blue dress and white shoes. Fatou **wears** a yellow skirt. Awa’s dress is **more expensive than** Fatou’s skirt. Both of them are **very beautiful**. » Ce texte emploie **to be**, **have got**, **wear** et le comparatif.",
+            "Pour dire que l’on préfère quelque chose : « I **prefer** the red dress. » « I **like** the blue shirt **better**. » Pour demander le prix d’un vêtement au marché : « **How much** is this boubou ? » « **How much** are these shoes ? » Pour dire que c’est trop cher : « It is **too expensive**. » Pour dire que cela convient : « It is **nice**. » Ces phrases préparent le chapitre sur le marché.",
+            "Pour parler d’un uniforme d’école : « At my school, we **wear** a blue uniform. The girls **wear** a skirt and the boys **wear** trousers. » « We **must** wear it every day. » (Voir le chapitre sur les modaux.) On dit aussi **fashion** (la mode) et **tailor** (le tailleur), un métier très présent au Sénégal : « The tailor makes boubous and dresses. » L’adjectif **traditional** (traditionnel) décrit un vêtement comme le boubou."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Comparer deux personnes",
+              "enonce": "Moussa mesure 1,60 m et Ali 1,50 m. Ali a les cheveux courts, Moussa les cheveux longs. Comparez-les en deux phrases.",
+              "etapes": [
+                "Adjectif court : tall devient taller than.",
+                "Pour les cheveux, on emploie have got avec un adjectif avant le nom.",
+                "On relie les deux phrases avec but."
+              ],
+              "conclusion": "« Moussa is taller than Ali. Moussa has got long hair, but Ali has got short hair. »"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "To be ou have got",
+      "enonce": "Complétez avec is ou has got : 1) She ... tall. 2) He ... black eyes. 3) My sister ... long hair. 4) They ... young.",
+      "corrige_etapes": [
+        "1) is : la taille se dit avec to be. 2) has got : traits du visage.",
+        "3) has got : les cheveux avec have got. 4) are : âge avec to be (they are).",
+        "Pour la taille et l’âge on emploie to be ; pour les cheveux et les yeux, have got."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Mettre en ordre",
+      "enonce": "Mettez les mots dans l’ordre : 1) shoes / white / has / Awa. 2) boubou / long / a / wears / he.",
+      "corrige_etapes": [
+        "1) Awa has white shoes : l’adjectif white avant le nom shoes.",
+        "2) He wears a long boubou : long avant boubou.",
+        "L’adjectif se place avant le nom et reste invariable."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Former le comparatif",
+      "enonce": "Écrivez le comparatif : 1) tall 2) big 3) happy 4) expensive 5) good.",
+      "corrige_etapes": [
+        "1) taller than : adjectif court. 2) bigger than : consonne doublée.",
+        "3) happier than : y devient ier. 4) more expensive than : adjectif long.",
+        "5) better than : comparatif irrégulier de good."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Corriger les erreurs",
+      "enonce": "Corrigez : 1) She has got blacks eyes. 2) Moussa is more tall than Ali. 3) He is short hair. 4) My trousers is new.",
+      "corrige_etapes": [
+        "1) black eyes : l’adjectif ne prend pas de -s. 2) taller than : adjectif court.",
+        "3) He has got short hair : have got pour les cheveux. 4) My trousers are new : trousers est pluriel.",
+        "On corrige l’accord, le comparatif, le verbe puis le pluriel."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Comparer",
+      "enonce": "Fatou a 12 ans et Awa 14 ans. Le boubou coûte 15 000 FCFA et la robe 10 000 FCFA. Écrivez deux phrases de comparaison.",
+      "corrige_etapes": [
+        "« Awa is older than Fatou. »",
+        "« The boubou is more expensive than the dress. »",
+        "Old est court donc older than ; expensive est long donc more expensive than."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Portrait",
+      "enonce": "Sujet : décrivez un camarade et comparez-le à vous en huit phrases. Employez to be, have got, wear, deux adjectifs avant un nom et deux comparatifs.",
+      "corrige_etapes": [
+        "Modèle : « My friend Ali is twelve. He is tall and thin. He has got short black hair and brown eyes. He wears a white shirt and blue trousers. He has got big black shoes. He is taller than me. I am older than him. His shirt is more expensive than my T-shirt. »",
+        "On vérifie : to be pour la taille, has got pour les traits, adjectifs avant le nom sans -s, taller than et more expensive than, older than.",
+        "Le portrait va du général (âge, taille) au détail (vêtements)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "« Hair » signifie :",
+      "options": [
+        "les yeux",
+        "les cheveux",
+        "la main",
+        "le nez"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hair : cheveux."
+    },
+    {
+      "question": "« He ... got brown eyes. »",
+      "options": [
+        "is",
+        "has",
+        "have",
+        "does"
+      ],
+      "correctIndex": 1,
+      "explanation": "Has got."
+    },
+    {
+      "question": "« She ... tall. »",
+      "options": [
+        "is",
+        "has got",
+        "have",
+        "does"
+      ],
+      "correctIndex": 0,
+      "explanation": "Taille avec to be."
+    },
+    {
+      "question": "« White shoes » : l’adjectif se place :",
+      "options": [
+        "après le nom",
+        "avant le nom",
+        "à la fin",
+        "avec un -s"
+      ],
+      "correctIndex": 1,
+      "explanation": "Avant le nom."
+    },
+    {
+      "question": "« My trousers ... new. »",
+      "options": [
+        "is",
+        "are",
+        "am",
+        "has"
+      ],
+      "correctIndex": 1,
+      "explanation": "Trousers est pluriel."
+    },
+    {
+      "question": "Comparatif de « tall » :",
+      "options": [
+        "more tall",
+        "taller",
+        "tallest",
+        "tallier"
+      ],
+      "correctIndex": 1,
+      "explanation": "Taller."
+    },
+    {
+      "question": "Comparatif de « big » :",
+      "options": [
+        "biger",
+        "bigger",
+        "more big",
+        "biggest"
+      ],
+      "correctIndex": 1,
+      "explanation": "Doublement du g."
+    },
+    {
+      "question": "Comparatif de « expensive » :",
+      "options": [
+        "expensiver",
+        "more expensive",
+        "most expensive",
+        "expensively"
+      ],
+      "correctIndex": 1,
+      "explanation": "More expensive."
+    },
+    {
+      "question": "Comparatif de « good » :",
+      "options": [
+        "gooder",
+        "more good",
+        "better",
+        "best"
+      ],
+      "correctIndex": 2,
+      "explanation": "Better."
+    },
+    {
+      "question": "« Ali is ... than Moussa. » (old)",
+      "options": [
+        "old",
+        "older",
+        "more old",
+        "oldest"
+      ],
+      "correctIndex": 1,
+      "explanation": "Older than."
+    },
+    {
+      "question": "« A boubou » est :",
+      "options": [
+        "une chaussure",
+        "un vêtement traditionnel",
+        "un bijou",
+        "une coiffure"
+      ],
+      "correctIndex": 1,
+      "explanation": "Vêtement traditionnel."
+    }
+  ],
+  "fiche_memo": [
+    "To be : taille, âge ; have got : cheveux, yeux ; wear : vêtements.",
+    "L’adjectif se place avant le nom et ne prend pas de -s.",
+    "Trousers, shorts, shoes : toujours au pluriel.",
+    "Comparatif court : -er than (tall, taller) ; doublement : big, bigger.",
+    "Comparatif long : more … than (more expensive than).",
+    "Irréguliers : good, better ; bad, worse. Égalité : as … as."
+  ],
+  "lexique": [
+    {
+      "terme": "Hair",
+      "definition": "Cheveux."
+    },
+    {
+      "terme": "Eyes",
+      "definition": "Yeux."
+    },
+    {
+      "terme": "Shoes",
+      "definition": "Chaussures."
+    },
+    {
+      "terme": "Tall",
+      "definition": "Grand."
+    },
+    {
+      "terme": "Short",
+      "definition": "Petit ou court."
+    },
+    {
+      "terme": "Wear",
+      "definition": "Porter."
+    },
+    {
+      "terme": "Than",
+      "definition": "Que (comparaison)."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Règle",
+      "front": "Où place-t-on l’adjectif ?",
+      "back": "Avant le nom, sans -s."
+    },
+    {
+      "tag": "Règle",
+      "front": "Verbe pour les cheveux et les yeux ?",
+      "back": "Have got."
+    },
+    {
+      "tag": "Règle",
+      "front": "Comparatif d’un adjectif court ?",
+      "back": "-er than : taller than."
+    },
+    {
+      "tag": "Règle",
+      "front": "Comparatif d’un adjectif long ?",
+      "back": "more … than."
+    },
+    {
+      "tag": "Mot",
+      "front": "Comparatif de good ?",
+      "back": "Better."
+    },
+    {
+      "tag": "Piège",
+      "front": "More taller ?",
+      "back": "Faux : taller."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : La famille, la maison et la vie de tous les jours",
+  "resume_court": "Nommer les parties du corps et les vêtements, décrire une personne avec to be et have got, placer l’adjectif avant le nom sans -s, et comparer deux personnes ou deux objets avec les comparatifs en -er than et more … than.",
+  "schemas": [
+    {
+      "id": "6a-10-description",
+      "titre": "Schéma : décrire et comparer",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la description : to be pour la taille, have got pour les traits, l’adjectif avant le nom, et les comparatifs en -er than et more than\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Décrire et comparer</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"104\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"127\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">To be</text><text x=\"127\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">He is tall.</text><text x=\"127\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">She is young.</text><text x=\"127\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">taille, âge, aspect</text>\n  <rect x=\"252\" y=\"40\" width=\"215\" height=\"104\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Have got</text><text x=\"360\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">She has got black eyes.</text><text x=\"360\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">He has got short hair.</text><text x=\"360\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">traits du visage</text>\n  <rect x=\"485\" y=\"40\" width=\"215\" height=\"104\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"592\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Adjectif</text><text x=\"592\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">white shoes</text><text x=\"592\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">a long boubou</text><text x=\"592\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">avant le nom, sans -s</text>\n  <rect x=\"20\" y=\"160\" width=\"330\" height=\"124\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"185\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Adjectif court : -er than</text>\n  <text x=\"185\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">tall → taller than</text><text x=\"185\" y=\"234\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">big → bigger than</text><text x=\"185\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Moussa is taller than Ali.</text>\n  <rect x=\"370\" y=\"160\" width=\"330\" height=\"124\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"535\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Adjectif long : more … than</text>\n  <text x=\"535\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">expensive → more expensive</text><text x=\"535\" y=\"234\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">good → better than</text><text x=\"535\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">The dress is more expensive.</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "To be décrit la taille et l’âge ; have got décrit les traits."
+        },
+        {
+          "num": 2,
+          "label": "L’adjectif se place avant le nom et ne prend pas de -s."
+        },
+        {
+          "num": 3,
+          "label": "Adjectif court : -er than ; adjectif long : more … than."
+        }
+      ]
+    }
+  ]
+}

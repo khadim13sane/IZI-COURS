@@ -1,0 +1,490 @@
+{
+  "id": "6eme-ang-14-health-modals",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 14,
+  "titre_chapitre": "La santé : can, must et may",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Dire où l’on a mal.",
+    "Employer can, may et must.",
+    "Former la négation et la question avec un modal.",
+    "Donner des conseils de santé."
+  ],
+  "prerequis": [
+    "Connaître le corps humain.",
+    "Connaître l’impératif."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "« I have a ... » (mal de tête)",
+      "options": [
+        "headache",
+        "stomachache",
+        "cough",
+        "fever"
+      ],
+      "correctIndex": 0,
+      "explanation": "Headache : mal de tête."
+    },
+    {
+      "question": "« She can ... » :",
+      "options": [
+        "swims",
+        "to swim",
+        "swim",
+        "swimming"
+      ],
+      "correctIndex": 2,
+      "explanation": "Après can, verbe sans -s ni to."
+    },
+    {
+      "question": "« You mustn’t » exprime :",
+      "options": [
+        "une capacité",
+        "une interdiction",
+        "un souhait",
+        "un conseil léger"
+      ],
+      "correctIndex": 1,
+      "explanation": "Interdiction."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "La santé et les douleurs",
+      "introduction": [
+        "À l’infirmerie de l’école, au poste de santé d’un village ou chez le médecin à Dakar, on doit pouvoir dire où l’on a mal. En anglais, plusieurs tournures permettent de décrire une douleur ou une maladie courante."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Dire où l’on a mal",
+          "contenu": [
+            "Pour dire que l’on a mal, on emploie **I have a** suivi du nom de la douleur : **a headache** (un mal de tête), **a stomachache** (un mal de ventre), **a toothache** (un mal de dents), **a backache** (un mal de dos), **a sore throat** (un mal de gorge), **a cough** (une toux), **a cold** (un rhume) et **a fever** (de la fièvre). « I **have a** headache. » « She **has a** fever. » « He **has a** cough. » On peut aussi dire : « **My head hurts.** » (J’ai mal à la tête.) « **My leg hurts.** » (J’ai mal à la jambe.)",
+            "Pour demander ce qui ne va pas, on dit : « **What’s the matter ?** » (Qu’y a-t-il ?) ou « **What’s wrong ?** » On répond : « I **have** a stomachache. » On demande aussi : « **How do you feel ?** » (Comment te sens-tu ?) et on répond « I **feel** sick » (je me sens malade), « I **feel** better » (je me sens mieux) ou « I **feel** tired » (je me sens fatigué). Le mot **ill** et le mot **sick** signifient tous les deux « malade ».",
+            "Voici un dialogue au poste de santé. L’infirmier : « Good morning. What’s the matter ? » Fatou : « I have a headache and a fever. » L’infirmier : « Do you have a cough ? » Fatou : « No, I don’t. But I feel very tired. » L’infirmier : « You must drink a lot of water and you must rest. You mustn’t go to school today. » Fatou : « Thank you. » Ce dialogue emploie le vocabulaire de la santé et les modaux du chapitre."
+          ],
+          "attention": "Méthode et pièges fréquents : on dit « I have a headache » avec l’article a, et non « I have headache ». On ne dit pas « I have pain at my head ». Avec he, she, it, on emploie has : « She has a fever ». Dites « I feel sick » et non « I am feeling pain ».",
+          "tableau": {
+            "titre": "Les douleurs",
+            "headers": [
+              "Anglais",
+              "Français",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "a headache",
+                "un mal de tête",
+                "I have a headache."
+              ],
+              [
+                "a stomachache",
+                "un mal de ventre",
+                "He has a stomachache."
+              ],
+              [
+                "a fever",
+                "de la fièvre",
+                "She has a fever."
+              ],
+              [
+                "a cough",
+                "une toux",
+                "I have a cough."
+              ],
+              [
+                "My leg hurts.",
+                "J’ai mal à la jambe.",
+                "My head hurts."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Chez le médecin et l’hygiène",
+          "contenu": [
+            "Au Sénégal, on consulte à **the health post** (le poste de santé), **the clinic** (la clinique) ou **the hospital** (l’hôpital). Le médecin se dit **doctor**, l’infirmier **nurse**, le pharmacien **chemist** ou **pharmacist**. On achète des médicaments à **the pharmacy** (la pharmacie) : **medicine** (des médicaments), **a tablet** (un comprimé), **a syrup** (un sirop). On dit « I take **a tablet** twice a day. » (Je prends un comprimé deux fois par jour.)",
+            "Pour parler de prévention, on dit : « **Wash your hands** before eating. » (Lavez-vous les mains avant de manger.) « **Drink clean water.** » « **Sleep** eight hours. » « **Eat** fruit and vegetables. » « **Brush** your teeth twice a day. » On dit aussi **mosquito net** (moustiquaire), qui protège du paludisme (**malaria**) : « **Sleep under a mosquito net.** » Au Sénégal, la moustiquaire est un moyen important de prévention contre le paludisme.",
+            "Pour dire ce que le médecin conseille : « The doctor says : **drink** water and **rest**. » On emploie l’impératif pour un conseil direct, ou un modal pour une obligation : « You **must** stay at home. » On dit aussi **rest** (se reposer), **stay in bed** (rester au lit), **take medicine** (prendre un médicament) et **see a doctor** (voir un médecin) : « You must **see a doctor**. » Ces expressions sont très utiles à l’oral comme à l’écrit."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6a-14-sante"
+      ]
+    },
+    {
+      "titre": "Can, may et must",
+      "introduction": [
+        "Can, may et must sont des auxiliaires modaux. Ils expriment la capacité, la permission et l’obligation. Ils fonctionnent tous de la même façon et se distinguent des verbes ordinaires."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Les règles des modaux",
+          "contenu": [
+            "Les modaux ont **trois règles** simples. **Règle 1** : ils sont **invariables**, c’est-à-dire qu’ils ne prennent jamais de -s à la 3e personne : « She **can** swim », non « She cans swim ». **Règle 2** : ils sont suivis du **verbe à l’infinitif sans to** : « I can **swim** », non « I can to swim ». **Règle 3** : ils n’emploient pas **do** à la négation ni à la question : « He **can’t** swim. » « **Can** he swim ? » La négation se forme avec **not** : can**not**, may **not**, must **not**.",
+            "**Can** exprime la **capacité** : « I **can** swim. » (Je sais nager.) et la **permission courante** : « **Can** I open the window ? » La forme négative est **can’t** (cannot) : « I **can’t** run fast. » **May** exprime la **permission polie**, surtout en classe : « **May** I come in, please ? » « **May** I go out ? » **Must** exprime l’**obligation** : « You **must** wash your hands. » (Vous devez vous laver les mains.) La forme négative **mustn’t** exprime l’**interdiction** : « You **mustn’t** drink dirty water. » (Il est interdit de boire de l’eau sale.)",
+            "Pour la question, on inverse le modal et le sujet : « **Can** you run fast ? — Yes, I **can**. / No, I **can’t**. » « **May** I borrow your pen ? — Yes, of course. » « **Must** I wear a uniform ? — Yes, you **must**. / No, you **needn’t**. » Pour la réponse courte, on reprend le modal. À l’école, on dit « You **must** be on time » et « You **mustn’t** use your phone in class »."
+          ],
+          "attention": "Méthode et pièges fréquents : après un modal, le verbe est à l’infinitif sans to et sans -s : « She can swim », non « She can swims » ni « She can to swim ». Ne confondez pas « mustn’t » (interdit) et « don’t have to » (pas obligé). Pas de do avec un modal : « Can you swim ? », non « Do you can swim ? ».",
+          "tableau": {
+            "titre": "Les modaux",
+            "headers": [
+              "Modal",
+              "Sens",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "can / can’t",
+                "capacité ou permission courante",
+                "I can swim. / Can I open the window ?"
+              ],
+              [
+                "may",
+                "permission polie",
+                "May I go out, please ?"
+              ],
+              [
+                "must",
+                "obligation",
+                "You must wash your hands."
+              ],
+              [
+                "mustn’t",
+                "interdiction",
+                "You mustn’t drink dirty water."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Donner des conseils et des règles",
+          "contenu": [
+            "Pour donner un conseil plus doux que **must**, on emploie **should** : « You **should** drink more water. » « You **should** see a doctor. » **Should** est aussi un modal : même règle, pas de -s, pas de to. On dit « You **shouldn’t** eat too many sweets. » Le conseil devient une règle avec **must** : « Pupils **must** respect the teacher. » Les règles de l’école sont souvent affichées avec **must** et **mustn’t**.",
+            "Voici les règles d’un collège : « You **must** wear your uniform. You **must** arrive at seven thirty. You **must** raise your hand before speaking. You **mustn’t** run in the corridor. You **mustn’t** eat in class. You **can** play football in the yard at break. » Ce texte montre l’usage complet de **must**, **mustn’t** et **can**. Pour demander poliment à un professeur : « **May I** go to the toilet, please ? » « **May I** open the window ? »",
+            "On emploie aussi **can** pour demander de l’aide ou la permission à un camarade : « **Can** you help me, please ? » « **Can** I borrow your pen ? » Pour proposer : « **Can** I help you ? » La réponse polie : « Yes, of course. » ou « Sorry, I can’t. » Pour parler du passé, on emploie **could** (pouvait), mais cette forme n’est pas au programme de 6ème : on retient surtout **can** au présent."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Écrire les règles et conseils de santé",
+              "enonce": "Un camarade a de la fièvre. Donnez-lui trois consignes : se reposer, boire de l’eau, ne pas aller à l’école. Utilisez must, mustn’t et should.",
+              "etapes": [
+                "Le repos et l’eau sont des obligations : must.",
+                "L’interdiction d’aller à l’école : mustn’t.",
+                "Le conseil doux : should."
+              ],
+              "conclusion": "« You must rest and you must drink a lot of water. You mustn’t go to school today. You should see a doctor. »"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Où as-tu mal ?",
+      "enonce": "Traduisez : 1) J’ai mal à la tête. 2) Elle a de la fièvre. 3) Il a mal au ventre. 4) J’ai une toux.",
+      "corrige_etapes": [
+        "1) I have a headache. 2) She has a fever.",
+        "3) He has a stomachache. 4) I have a cough.",
+        "On emploie have a et le nom de la douleur ; has à la 3e personne."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Choisir le modal",
+      "enonce": "Complétez avec can, may ou must : 1) ... I come in, please ? 2) You ... wash your hands. 3) She ... swim very well.",
+      "corrige_etapes": [
+        "1) May I come in, please ? : permission polie.",
+        "2) must wash : obligation. 3) can swim : capacité.",
+        "May pour demander poliment, must pour obliger, can pour la capacité."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Négation et question",
+      "enonce": "Transformez « He can swim » en négation puis en question, et « You must go » en interdiction.",
+      "corrige_etapes": [
+        "Négation : He can’t swim. Question : Can he swim ?",
+        "Interdiction : You mustn’t go.",
+        "Les modaux n’emploient pas do et ne prennent pas de -s."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Corriger les erreurs",
+      "enonce": "Corrigez : 1) She cans swim. 2) He can to run. 3) Do you can swim ? 4) I have headache.",
+      "corrige_etapes": [
+        "1) She can swim : can est invariable. 2) He can run : pas de to après can.",
+        "3) Can you swim ? : pas de do avec un modal. 4) I have a headache : il manque a.",
+        "On corrige l’invariabilité, le to, le do puis l’article."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Règles de l’école",
+      "enonce": "Écrivez quatre règles pour votre collège avec must et mustn’t, puis une phrase avec can pour ce qui est permis.",
+      "corrige_etapes": [
+        "« You must wear your uniform. You must be on time. You mustn’t run in the corridor. You mustn’t eat in class. »",
+        "Phrase avec can : « You can play football in the yard at break. »",
+        "Must pour l’obligation, mustn’t pour l’interdiction, can pour ce qui est permis."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Chez l’infirmier",
+      "enonce": "Sujet : écrivez un dialogue de huit répliques entre un élève malade et l’infirmier. Employez What’s the matter, I have a, trois modaux (must, mustn’t, may ou can) et un conseil avec should.",
+      "corrige_etapes": [
+        "Modèle : « Good morning. What’s the matter ? — I have a stomachache and a fever. — May I examine you ? — Yes, of course. — You must rest and you must drink a lot of water. You mustn’t eat sweets today. You should see a doctor. — Can I go home ? — Yes, you can. »",
+        "On vérifie : have a, must, mustn’t, May et can, should, tous suivis du verbe sans to ni -s.",
+        "Le dialogue va du problème au conseil."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "« A fever » signifie :",
+      "options": [
+        "un rhume",
+        "de la fièvre",
+        "une toux",
+        "un mal de dos"
+      ],
+      "correctIndex": 1,
+      "explanation": "Fièvre."
+    },
+    {
+      "question": "« She ... a headache. »",
+      "options": [
+        "have",
+        "has",
+        "is",
+        "do"
+      ],
+      "correctIndex": 1,
+      "explanation": "Has a headache."
+    },
+    {
+      "question": "« I ... swim. » (capacité)",
+      "options": [
+        "can",
+        "cans",
+        "can to",
+        "am can"
+      ],
+      "correctIndex": 0,
+      "explanation": "I can swim."
+    },
+    {
+      "question": "Permission polie en classe :",
+      "options": [
+        "Can I come in ?",
+        "May I come in, please ?",
+        "I come in ?",
+        "Must I come in ?"
+      ],
+      "correctIndex": 1,
+      "explanation": "May I… ?"
+    },
+    {
+      "question": "« You mustn’t run » signifie :",
+      "options": [
+        "Vous pouvez courir.",
+        "Il est interdit de courir.",
+        "Vous devez courir.",
+        "Vous courez."
+      ],
+      "correctIndex": 1,
+      "explanation": "Interdiction."
+    },
+    {
+      "question": "« You must wash your hands » exprime :",
+      "options": [
+        "une interdiction",
+        "une obligation",
+        "une capacité",
+        "un souhait"
+      ],
+      "correctIndex": 1,
+      "explanation": "Obligation."
+    },
+    {
+      "question": "Après un modal, le verbe est :",
+      "options": [
+        "avec to",
+        "sans to et sans -s",
+        "avec -ing",
+        "avec -ed"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sans to, sans -s."
+    },
+    {
+      "question": "Question correcte :",
+      "options": [
+        "Do you can swim ?",
+        "Can you swim ?",
+        "You can swim ?",
+        "Can you to swim ?"
+      ],
+      "correctIndex": 1,
+      "explanation": "Can you swim ?"
+    },
+    {
+      "question": "Négation de « can » :",
+      "options": [
+        "don’t can",
+        "can’t",
+        "not can",
+        "doesn’t can"
+      ],
+      "correctIndex": 1,
+      "explanation": "Can’t."
+    },
+    {
+      "question": "Conseil doux :",
+      "options": [
+        "must",
+        "should",
+        "mustn’t",
+        "cannot"
+      ],
+      "correctIndex": 1,
+      "explanation": "Should."
+    },
+    {
+      "question": "« A mosquito net » est :",
+      "options": [
+        "une moustiquaire",
+        "un médicament",
+        "un docteur",
+        "une clinique"
+      ],
+      "correctIndex": 0,
+      "explanation": "Moustiquaire."
+    }
+  ],
+  "fiche_memo": [
+    "Douleur : I have a headache, a fever, a cough, a stomachache ; My head hurts.",
+    "What’s the matter ? How do you feel ? I feel sick.",
+    "Modaux invariables : pas de -s, pas de to, pas de do.",
+    "Can : capacité, permission ; may : permission polie.",
+    "Must : obligation ; mustn’t : interdiction ; should : conseil.",
+    "Hygiène : wash your hands, drink clean water, sleep under a mosquito net."
+  ],
+  "lexique": [
+    {
+      "terme": "Headache",
+      "definition": "Mal de tête."
+    },
+    {
+      "terme": "Fever",
+      "definition": "Fièvre."
+    },
+    {
+      "terme": "Doctor",
+      "definition": "Médecin."
+    },
+    {
+      "terme": "Nurse",
+      "definition": "Infirmier."
+    },
+    {
+      "terme": "Medicine",
+      "definition": "Médicament."
+    },
+    {
+      "terme": "Rest",
+      "definition": "Se reposer."
+    },
+    {
+      "terme": "Mosquito net",
+      "definition": "Moustiquaire."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Formule",
+      "front": "J’ai mal à la tête ?",
+      "back": "I have a headache."
+    },
+    {
+      "tag": "Règle",
+      "front": "Can à la 3e personne ?",
+      "back": "She can : pas de -s."
+    },
+    {
+      "tag": "Formule",
+      "front": "Permission polie ?",
+      "back": "May I… , please ?"
+    },
+    {
+      "tag": "Règle",
+      "front": "Mustn’t signifie ?",
+      "back": "Interdiction."
+    },
+    {
+      "tag": "Règle",
+      "front": "Verbe après un modal ?",
+      "back": "Infinitif sans to."
+    },
+    {
+      "tag": "Piège",
+      "front": "Do you can ?",
+      "back": "Faux : Can you… ?"
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : Parler de ce qui se passe, du temps et de la santé",
+  "resume_court": "Dire où l’on a mal et consulter un infirmier ou un médecin, employer les auxiliaires modaux can, may et must (capacité, permission, obligation, interdiction), les mettre à la forme négative et interrogative, et donner des conseils d’hygiène et de santé.",
+  "schemas": [
+    {
+      "id": "6a-14-sante",
+      "titre": "Schéma : la santé et les modaux",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la santé et des modaux : I have a plus la douleur, can pour la capacité, may pour la permission polie, must et mustn’t pour l’obligation et l’interdiction\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La santé et les modaux can, may, must</text>\n  <rect x=\"20\" y=\"40\" width=\"680\" height=\"78\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Où as-tu mal ? I have a + douleur</text><text x=\"360\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">a headache · a stomachache · a fever · a cough · a toothache</text><text x=\"360\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Mais aussi : My head hurts. / My leg hurts.</text>\n  <rect x=\"20\" y=\"134\" width=\"215\" height=\"150\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"127\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">can / can’t</text><text x=\"127\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">I can swim.</text><text x=\"127\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Can I open the window ?</text><text x=\"127\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">capacité · permission</text>\n  <rect x=\"252\" y=\"134\" width=\"215\" height=\"150\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">may</text><text x=\"360\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">May I come in, please ?</text><text x=\"360\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">May I go out ?</text><text x=\"360\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">permission polie</text>\n  <rect x=\"485\" y=\"134\" width=\"215\" height=\"150\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"592\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">must / mustn’t</text><text x=\"592\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">You must wash your hands.</text><text x=\"592\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">You mustn’t drink dirty water.</text><text x=\"592\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">obligation · interdiction</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "I have a suivi de la douleur dit où l’on a mal."
+        },
+        {
+          "num": 2,
+          "label": "Can exprime la capacité, may la permission polie."
+        },
+        {
+          "num": 3,
+          "label": "Must exprime l’obligation, mustn’t l’interdiction."
+        }
+      ]
+    }
+  ]
+}

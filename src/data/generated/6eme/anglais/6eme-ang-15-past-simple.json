@@ -1,0 +1,531 @@
+{
+  "id": "6eme-ang-15-past-simple",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 15,
+  "titre_chapitre": "Le week-end dernier : le prétérit simple",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Employer was et were.",
+    "Former le prétérit régulier et irrégulier.",
+    "Nier et interroger avec did.",
+    "Raconter son week-end."
+  ],
+  "prerequis": [
+    "Connaître le présent simple.",
+    "Connaître to be."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "« I ... at home yesterday. »",
+      "options": [
+        "am",
+        "was",
+        "were",
+        "is"
+      ],
+      "correctIndex": 1,
+      "explanation": "Was avec I."
+    },
+    {
+      "question": "Prétérit de « go » :",
+      "options": [
+        "goed",
+        "went",
+        "gone",
+        "going"
+      ],
+      "correctIndex": 1,
+      "explanation": "Went."
+    },
+    {
+      "question": "« Did you ... ? »",
+      "options": [
+        "went",
+        "go",
+        "goes",
+        "going"
+      ],
+      "correctIndex": 1,
+      "explanation": "Après did, base verbale."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Raconter un événement passé",
+      "introduction": [
+        "Qu’avez-vous fait le week-end dernier ? On a visité sa grand-mère à Thiès, joué au football, regardé un match. Pour raconter le passé, l’anglais emploie le prétérit simple, qui désigne une action terminée à un moment précis du passé."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Was, were et les verbes réguliers",
+          "contenu": [
+            "Le verbe **to be** a deux formes au passé : **was** (I, he, she, it) et **were** (you, we, they). « I **was** at home yesterday. » « She **was** at school. » « We **were** in Dakar. » « They **were** happy. » La négation est **wasn’t** et **weren’t** : « He **wasn’t** at school. » La question inverse le sujet : « **Were** you tired ? — Yes, I **was**. / No, I **wasn’t**. » « **Was** it hot ? — Yes, it **was**. »",
+            "Les verbes **réguliers** forment leur prétérit en ajoutant **-ed** à la base : **play → played**, **visit → visited**, **watch → watched**, **cook → cooked**, **help → helped**, **walk → walked**, **work → worked**. Le prétérit est **identique à toutes les personnes** : « I played », « she played », « they played ». Il n’y a pas de -s à la 3e personne : c’est une grande simplification par rapport au présent.",
+            "Quelques règles d’orthographe : si le verbe se termine par **-e**, on ajoute seulement **-d** : **live → lived**, **dance → danced**. Si le verbe se termine par consonne + **y**, **y** devient **ied** : **study → studied**, **try → tried**. Si le verbe est court et finit par consonne-voyelle-consonne, on double la consonne : **stop → stopped**. Mais **play → played** garde le y, car il est précédé d’une voyelle. « Yesterday, I **studied** English and I **played** football. »"
+          ],
+          "attention": "Méthode et pièges fréquents : au prétérit, le verbe ne prend jamais de -s : « She played », non « She playeds ». Pensez à was avec I, he, she, it et were avec you, we, they. L’orthographe change avec les verbes en -y : « studied », non « studyed ».",
+          "tableau": {
+            "titre": "Le prétérit régulier",
+            "headers": [
+              "Règle",
+              "Base",
+              "Prétérit"
+            ],
+            "rows": [
+              [
+                "cas général : + ed",
+                "play, visit, watch",
+                "played, visited, watched"
+              ],
+              [
+                "verbe en -e : + d",
+                "live, dance",
+                "lived, danced"
+              ],
+              [
+                "consonne + y : ied",
+                "study, try",
+                "studied, tried"
+              ],
+              [
+                "consonne doublée",
+                "stop, plan",
+                "stopped, planned"
+              ],
+              [
+                "to be",
+                "am, is / are",
+                "was / were"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les verbes irréguliers",
+          "contenu": [
+            "Les verbes **irréguliers** n’ajoutent pas -ed : ils ont une forme propre qu’il faut mémoriser. Voici les plus utiles : **go → went**, **have → had**, **see → saw**, **do → did**, **eat → ate**, **drink → drank**, **come → came**, **buy → bought**, **make → made**, **take → took**, **get → got**, **give → gave**, **write → wrote**, **read → read** (prononcé « red »), **sleep → slept**, **run → ran**, **swim → swam**, **say → said**, **meet → met**, **know → knew**.",
+            "Voici un exemple : « Last weekend, I **went** to Thiès with my family. We **had** lunch at my grandmother’s house. We **ate** thieboudienne and we **drank** bissap. In the afternoon, I **saw** my cousins and we **played** football. In the evening, we **came** back to Dakar. » Les verbes réguliers et irréguliers se mélangent dans un même récit. Il faut donc connaître la liste des verbes irréguliers par cœur.",
+            "On emploie le prétérit avec des **marqueurs de temps** : **yesterday** (hier), **yesterday morning** (hier matin), **last night** (la nuit dernière), **last week** (la semaine dernière), **last weekend** (le week-end dernier), **last year** (l’année dernière), et **ago** (il y a) : « two days **ago** » (il y a deux jours). « I visited my aunt **two weeks ago**. » « He bought a book **yesterday**. » Ces mots signalent que l’action est terminée."
+          ],
+          "attention": "Méthode et pièges fréquents : on ne dit pas « goed », « haved » ni « eated » : ces verbes sont irréguliers. On dit « went », « had » et « ate ». Apprenez les verbes irréguliers par groupes de cinq et révisez-les chaque semaine.",
+          "tableau": {
+            "titre": "Verbes irréguliers",
+            "headers": [
+              "Base",
+              "Prétérit",
+              "Traduction"
+            ],
+            "rows": [
+              [
+                "go",
+                "went",
+                "aller"
+              ],
+              [
+                "have",
+                "had",
+                "avoir, prendre (un repas)"
+              ],
+              [
+                "see",
+                "saw",
+                "voir"
+              ],
+              [
+                "eat",
+                "ate",
+                "manger"
+              ],
+              [
+                "buy",
+                "bought",
+                "acheter"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "6a-15-preterit"
+      ]
+    },
+    {
+      "titre": "Nier et interroger au passé",
+      "introduction": [
+        "Pour la négation et la question, le prétérit de tous les verbes, sauf to be, emploie l’auxiliaire did. Ce mécanisme ressemble à celui de do et does au présent."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Did et didn’t",
+          "contenu": [
+            "Pour la **négation**, on emploie **didn’t** (did not) suivi de la **base verbale** : « I **didn’t go** to school yesterday. » « She **didn’t watch** TV. » « We **didn’t see** the match. » Pour la **question**, on place **did** devant le sujet, suivi de la base verbale : « **Did** you **go** to the market ? — Yes, I **did**. / No, I **didn’t**. » « **Did** Moussa **play** football ? — Yes, he **did**. »",
+            "Après **did** et **didn’t**, le verbe **revient à la base**, même s’il est irrégulier : « I **went** to Thiès » (affirmation), mais « I didn’t **go** to Thiès » (négation) et « Did you **go** to Thiès ? » (question). C’est l’auxiliaire qui porte la marque du passé, pas le verbe. On pose aussi des questions avec un mot interrogatif : « **What did** you **do** last weekend ? » « **Where did** you **go** ? » « **When did** she **come** ? » « **Who did** you **see** ? »",
+            "Avec le verbe **to be**, on n’emploie pas did : « I **wasn’t** at home. » « **Were** you at school ? » Avec les modaux non plus. Voici un dialogue. Awa : « What did you do last weekend, Moussa ? » Moussa : « I went to Saint-Louis with my family. » Awa : « Did you like it ? » Moussa : « Yes, I did. We visited the old town and we ate fish. And you ? » Awa : « I stayed at home. I helped my mother and I watched TV. »"
+          ],
+          "attention": "Méthode et pièges fréquents : après did et didn’t, on remet le verbe à la base : « Did you go ? », non « Did you went ? ». « She didn’t play », non « She didn’t played ». Avec to be, on n’utilise pas did : « Was he tired ? », non « Did he be tired ? ».",
+          "tableau": {
+            "titre": "Négation et question au prétérit",
+            "headers": [
+              "Forme",
+              "Exemple",
+              "Remarque"
+            ],
+            "rows": [
+              [
+                "affirmation",
+                "I went to Thiès.",
+                "forme du prétérit"
+              ],
+              [
+                "négation",
+                "I didn’t go to Thiès.",
+                "didn’t + base"
+              ],
+              [
+                "question",
+                "Did you go to Thiès ?",
+                "did + sujet + base"
+              ],
+              [
+                "avec What",
+                "What did you do ?",
+                "did + base"
+              ],
+              [
+                "to be",
+                "I wasn’t at home. Were you ?",
+                "sans did"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Raconter son week-end",
+          "contenu": [
+            "Pour raconter un week-end, on emploie des mots de liaison : **first** (d’abord), **then** (ensuite), **after that** (après cela), **later** (plus tard), **finally** (enfin) et **at last** (enfin). « On Saturday morning, I **helped** my mother. **Then** I **went** to the market. **After that**, I **played** football with my friends. **Finally**, I **watched** a film. » On précise le moment avec **on Saturday morning**, **in the afternoon**, **in the evening**, **at night**.",
+            "On exprime ses sentiments avec **was** et **were** et un adjectif : « The match **was** great ! » « The film **was** boring. » « We **were** very happy. » « The weather **was** hot. » On emploie **there was** et **there were** pour dire « il y avait » : « There **was** a big party. » « There **were** a lot of people. » Pour dire que l’on a aimé : « I **enjoyed** the party. » « I **loved** the food. » On dit « It **was** fun » pour « c’était amusant ».",
+            "On peut aussi raconter un voyage : « Last year, we **travelled** to Ziguinchor by bus. The journey **was** long, but the people **were** very kind. We **stayed** with my uncle and we **ate** oysters. We **came** back after a week. » Pour demander : « **How was** your weekend ? — It **was** great, thank you. » Ces expressions permettent de raconter à l’oral comme à l’écrit."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Raconter une sortie",
+              "enonce": "Le week-end dernier, vous êtes allé à Joal avec votre famille, vous avez mangé du poisson et vous n’avez pas vu vos amis. Racontez en trois phrases.",
+              "etapes": [
+                "Go devient went et eat devient ate.",
+                "La négation emploie didn’t et la base see.",
+                "On donne le lieu et le moment."
+              ],
+              "conclusion": "« Last weekend, I went to Joal with my family. We ate fish. I didn’t see my friends. »"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Was ou were",
+      "enonce": "Complétez : 1) I ... at school. 2) They ... tired. 3) She ... happy. 4) We ... in Dakar.",
+      "corrige_etapes": [
+        "1) was : was avec I. 2) were : were avec they.",
+        "3) was : was avec she. 4) were : were avec we.",
+        "Was va avec I, he, she, it ; were avec you, we, they."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Mettre au prétérit",
+      "enonce": "Mettez au prétérit : 1) I play football. 2) She goes to Thiès. 3) We eat rice. 4) He studies English.",
+      "corrige_etapes": [
+        "1) I played football : verbe régulier. 2) She went to Thiès : go est irrégulier.",
+        "3) We ate rice : eat devient ate. 4) He studied English : y devient ied.",
+        "Le prétérit ne prend pas de -s à la 3e personne."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Négation et question",
+      "enonce": "Transformez « He watched TV » en négation, puis en question, puis donnez la réponse courte négative.",
+      "corrige_etapes": [
+        "Négation : He didn’t watch TV.",
+        "Question : Did he watch TV ? Réponse courte : No, he didn’t.",
+        "Après did et didn’t, le verbe watch reste à la base, sans -ed."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Corriger les erreurs",
+      "enonce": "Corrigez : 1) I goed to school. 2) Did you went to Thiès ? 3) She didn’t played. 4) He studyed.",
+      "corrige_etapes": [
+        "1) I went to school : go est irrégulier. 2) Did you go to Thiès ? : base après did.",
+        "3) She didn’t play : base après didn’t. 4) He studied : y devient ied.",
+        "On corrige l’irrégulier, la base après did et l’orthographe."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Poser les questions",
+      "enonce": "À partir de « Moussa went to Saint-Louis last weekend », posez trois questions : le lieu, le moment, la personne.",
+      "corrige_etapes": [
+        "« Where did Moussa go ? » « When did Moussa go to Saint-Louis ? »",
+        "« Who did Moussa go with ? »",
+        "Chaque question contient did et la base verbale go."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Mon week-end dernier",
+      "enonce": "Sujet : racontez votre week-end dernier en huit phrases. Employez was ou were, trois verbes réguliers, trois verbes irréguliers, une négation avec didn’t, last weekend ou yesterday, et un mot de liaison.",
+      "corrige_etapes": [
+        "Modèle : « Last weekend, I went to Thiès with my family. We had lunch at my grandmother’s house. We ate thieboudienne. After that, I played football with my cousins. I didn’t watch TV. It was a great weekend. In the evening, we came back to Dakar. We were tired but happy. »",
+        "On vérifie : went, had, ate, came (irréguliers), played (régulier), didn’t watch, was et were, after that, last weekend.",
+        "Le récit suit l’ordre chronologique."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "« They ... at home. »",
+      "options": [
+        "was",
+        "were",
+        "is",
+        "am"
+      ],
+      "correctIndex": 1,
+      "explanation": "Were avec they."
+    },
+    {
+      "question": "Prétérit de « play » :",
+      "options": [
+        "plaid",
+        "played",
+        "playd",
+        "plays"
+      ],
+      "correctIndex": 1,
+      "explanation": "Played."
+    },
+    {
+      "question": "Prétérit de « study » :",
+      "options": [
+        "studyed",
+        "studied",
+        "studdied",
+        "studys"
+      ],
+      "correctIndex": 1,
+      "explanation": "Studied."
+    },
+    {
+      "question": "Prétérit de « go » :",
+      "options": [
+        "goed",
+        "went",
+        "gone",
+        "goes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Went."
+    },
+    {
+      "question": "Prétérit de « eat » :",
+      "options": [
+        "eated",
+        "ate",
+        "eaten",
+        "ets"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ate."
+    },
+    {
+      "question": "Négation : « I ... go. »",
+      "options": [
+        "didn’t",
+        "don’t",
+        "wasn’t",
+        "not"
+      ],
+      "correctIndex": 0,
+      "explanation": "Didn’t go."
+    },
+    {
+      "question": "« Did you ... ? »",
+      "options": [
+        "went",
+        "go",
+        "goes",
+        "going"
+      ],
+      "correctIndex": 1,
+      "explanation": "Base après did."
+    },
+    {
+      "question": "« Yesterday » signifie :",
+      "options": [
+        "demain",
+        "hier",
+        "aujourd’hui",
+        "bientôt"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hier."
+    },
+    {
+      "question": "« Two days ago » signifie :",
+      "options": [
+        "dans deux jours",
+        "il y a deux jours",
+        "deux jours plus tard",
+        "pendant deux jours"
+      ],
+      "correctIndex": 1,
+      "explanation": "Il y a."
+    },
+    {
+      "question": "Prétérit de « buy » :",
+      "options": [
+        "buyed",
+        "bought",
+        "boughten",
+        "buys"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bought."
+    },
+    {
+      "question": "« Was he tired ? » : l’auxiliaire est :",
+      "options": [
+        "did",
+        "was",
+        "does",
+        "is"
+      ],
+      "correctIndex": 1,
+      "explanation": "To be sans did."
+    }
+  ],
+  "fiche_memo": [
+    "To be : was (I, he, she, it) ; were (you, we, they).",
+    "Réguliers : -ed ; -d après e ; ied après consonne + y ; consonne doublée.",
+    "Irréguliers : go-went, have-had, see-saw, eat-ate, buy-bought, do-did.",
+    "Négation : didn’t + base ; question : did + sujet + base.",
+    "Marqueurs : yesterday, last week, last weekend, two days ago.",
+    "Pas de -s au prétérit ; to be sans did."
+  ],
+  "lexique": [
+    {
+      "terme": "Yesterday",
+      "definition": "Hier."
+    },
+    {
+      "terme": "Last week",
+      "definition": "La semaine dernière."
+    },
+    {
+      "terme": "Ago",
+      "definition": "Il y a."
+    },
+    {
+      "terme": "Weekend",
+      "definition": "Fin de semaine."
+    },
+    {
+      "terme": "Visit",
+      "definition": "Rendre visite."
+    },
+    {
+      "terme": "Enjoy",
+      "definition": "Apprécier."
+    },
+    {
+      "terme": "Finally",
+      "definition": "Enfin."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Règle",
+      "front": "Prétérit de to be ?",
+      "back": "Was / were."
+    },
+    {
+      "tag": "Règle",
+      "front": "Prétérit régulier ?",
+      "back": "Base + ed."
+    },
+    {
+      "tag": "Mot",
+      "front": "Prétérit de go ?",
+      "back": "Went."
+    },
+    {
+      "tag": "Règle",
+      "front": "Négation au prétérit ?",
+      "back": "Didn’t + base."
+    },
+    {
+      "tag": "Règle",
+      "front": "Question au prétérit ?",
+      "back": "Did + sujet + base."
+    },
+    {
+      "tag": "Piège",
+      "front": "Did you went ?",
+      "back": "Faux : Did you go ?"
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 4 : Raconter le passé et parler de l’avenir",
+  "resume_court": "Raconter un événement passé avec le prétérit simple : was et were pour to be, les verbes réguliers en -ed et leur orthographe, une trentaine de verbes irréguliers courants, la négation et la question avec did, et les marqueurs de temps yesterday, last week et ago.",
+  "schemas": [
+    {
+      "id": "6a-15-preterit",
+      "titre": "Schéma : le prétérit simple",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma du prétérit : was et were pour to be, verbes réguliers en -ed, verbes irréguliers à connaître, did et didn’t pour la négation et la question\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le prétérit simple : raconter le passé</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"104\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"127\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">To be</text><text x=\"127\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">I was · he was</text><text x=\"127\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">you were · they were</text><text x=\"127\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">wasn’t · weren’t</text>\n  <rect x=\"252\" y=\"40\" width=\"215\" height=\"104\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Réguliers : -ed</text><text x=\"360\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">play → played</text><text x=\"360\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">visit → visited</text><text x=\"360\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">study → studied</text>\n  <rect x=\"485\" y=\"40\" width=\"215\" height=\"104\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"592\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Irréguliers</text><text x=\"592\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">go → went</text><text x=\"592\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">have → had</text><text x=\"592\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">see → saw</text>\n  <rect x=\"20\" y=\"160\" width=\"680\" height=\"124\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Négation et question avec did</text>\n  <text x=\"360\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">I didn’t go to the market. → Did you go to the market ?</text><text x=\"360\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Yes, I did. / No, I didn’t.</text><text x=\"360\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">Après did et didn’t, le verbe revient à la base : go, pas went</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Was avec I, he, she, it ; were avec you, we, they."
+        },
+        {
+          "num": 2,
+          "label": "Les verbes réguliers prennent -ed ; les irréguliers ont une forme propre."
+        },
+        {
+          "num": 3,
+          "label": "Did et didn’t sont suivis de la base verbale."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,531 @@
+{
+  "id": "6eme-ang-12-market",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 12,
+  "titre_chapitre": "Faire des achats au marché",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Demander poliment un article.",
+    "Demander et dire un prix.",
+    "Distinguer how much et how many.",
+    "Jouer un dialogue d’achat."
+  ],
+  "prerequis": [
+    "Connaître les nombres.",
+    "Connaître some et any."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "« How ... is it ? » (prix)",
+      "options": [
+        "many",
+        "much",
+        "long",
+        "old"
+      ],
+      "correctIndex": 1,
+      "explanation": "How much pour le prix."
+    },
+    {
+      "question": "« I’d like » signifie :",
+      "options": [
+        "J’aime",
+        "Je voudrais",
+        "J’ai",
+        "Je dois"
+      ],
+      "correctIndex": 1,
+      "explanation": "I’d like : je voudrais."
+    },
+    {
+      "question": "« How many ... ? »",
+      "options": [
+        "rice",
+        "water",
+        "oranges",
+        "milk"
+      ],
+      "correctIndex": 2,
+      "explanation": "How many + pluriel."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Acheter et demander le prix",
+      "introduction": [
+        "Au marché de Sandaga à Dakar, au marché Kermel ou au marché de Kaolack, on achète des fruits, du riz, des vêtements. En anglais, on emploie des formules polies et des questions précises sur le prix et sur la quantité."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Demander un article poliment",
+          "contenu": [
+            "Pour demander un article, on dit **Can I have…, please ?** (Puis-je avoir… ?) ou **I’d like…, please.** (Je voudrais…). **I’d like** est la forme courte de **I would like** : elle est plus polie que **I want** (je veux), qui paraît sec. Le vendeur répond : « **Can I help you ?** » (Puis-je vous aider ?) ou « **What would you like ?** » (Que voudriez-vous ?). On remercie avec **Thank you** et on répond avec **You’re welcome** (de rien).",
+            "Pour donner de l’argent, on dit **Here you are** (Voici). Pour dire que l’on prend l’article : « I’ll take it. » (Je le prends.) Pour refuser poliment : « No, thank you. » Pour dire que c’est trop cher : « It’s **too expensive**. » (C’est trop cher.) Pour demander une réduction : « **Can you make it cheaper ?** » (Pouvez-vous baisser le prix ?). Au Sénégal, on **bargain** (marchande) souvent : le client propose un prix plus bas et le vendeur répond.",
+            "Voici un dialogue au marché de Sandaga. Le vendeur : « Good morning ! Can I help you ? » Fatou : « Yes, please. I’d like two kilos of mangoes. How much are they ? » Le vendeur : « They are 1,500 CFA francs. » Fatou : « That’s a bit expensive. Can you make it cheaper ? » Le vendeur : « OK, 1,200 CFA francs. » Fatou : « Here you are. Thank you ! » Le vendeur : « You’re welcome ! » Ce dialogue emploie toutes les formules du chapitre."
+          ],
+          "attention": "Méthode et pièges fréquents : pour demander, dites « I’d like » ou « Can I have », plus polis que « I want ». N’oubliez pas « please » et « thank you ». On dit « Can I have a kilo of rice », avec of, et non « a kilo rice ».",
+          "tableau": {
+            "titre": "Les formules du marché",
+            "headers": [
+              "Situation",
+              "Formule",
+              "Traduction"
+            ],
+            "rows": [
+              [
+                "demander",
+                "Can I have a kilo of rice, please ?",
+                "Puis-je avoir un kilo de riz ?"
+              ],
+              [
+                "souhaiter",
+                "I’d like two oranges, please.",
+                "Je voudrais deux oranges."
+              ],
+              [
+                "payer",
+                "Here you are.",
+                "Voici."
+              ],
+              [
+                "remercier",
+                "Thank you. / You’re welcome.",
+                "Merci. / De rien."
+              ],
+              [
+                "trouver cher",
+                "It’s too expensive.",
+                "C’est trop cher."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Le prix, l’argent et les mesures",
+          "contenu": [
+            "Pour demander le prix, on dit **How much is it ?** pour un article au singulier : « How much **is** this boubou ? » On dit **How much are they ?** pour un pluriel : « How much **are** these shoes ? » On répond avec **It is** ou **They are** et la somme : « It **is** 5,000 CFA francs. » « They **are** 2,500 CFA francs. » On dit aussi « **How much does it cost ?** » (Combien cela coûte-t-il ?) et « It **costs** 500 francs. »",
+            "Au Sénégal, la monnaie est le **franc CFA** (**CFA franc**), souvent abrégé en **FCFA**. On dit « five hundred CFA francs » pour 500 FCFA et « one thousand CFA francs » pour 1 000 FCFA. On lit les nombres comme dans le chapitre sur les nombres : 1,500 se dit « one thousand five hundred ». On écrit la virgule des milliers à l’anglaise : 1,500 et non 1.500. Les sommes d’argent s’emploient avec un verbe singulier ou pluriel selon le sens : « 500 francs **is** not much. »",
+            "Pour acheter des produits qui ne se comptent pas, on emploie des **mesures** suivies de **of** : **a kilo of** mangoes (un kilo de mangues), **a bag of** rice (un sac de riz), **a bottle of** water (une bouteille d’eau), **a packet of** biscuits (un paquet de biscuits), **a piece of** bread (un morceau de pain), **a bunch of** bananas (un régime de bananes) et **a litre of** milk (un litre de lait). Au pluriel, on ajoute -s à la mesure : « **two kilos of** mangoes », « **three bottles of** water »."
+          ],
+          "attention": "Méthode et pièges fréquents : après une mesure, on met toujours of : « a bag of rice », non « a bag rice ». On met la mesure au pluriel, pas le nom non dénombrable : « two bags of rice », non « two bag of rices ». « How much is it ? » au singulier, « How much are they ? » au pluriel.",
+          "tableau": {
+            "titre": "Mesures et prix",
+            "headers": [
+              "Anglais",
+              "Français",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "a kilo of",
+                "un kilo de",
+                "a kilo of mangoes"
+              ],
+              [
+                "a bag of",
+                "un sac de",
+                "a bag of rice"
+              ],
+              [
+                "a bottle of",
+                "une bouteille de",
+                "two bottles of water"
+              ],
+              [
+                "How much is it ?",
+                "Combien est-ce ?",
+                "It is 500 CFA francs."
+              ],
+              [
+                "How much are they ?",
+                "Combien sont-ils ?",
+                "They are 1,200 CFA francs."
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "6a-12-marche"
+      ]
+    },
+    {
+      "titre": "How much ou how many ?",
+      "introduction": [
+        "Pour poser une question sur la quantité, l’anglais distingue ce que l’on peut compter de ce que l’on ne peut pas compter. Cette distinction est la clé du chapitre."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Dénombrable ou non dénombrable",
+          "contenu": [
+            "On emploie **How many** devant un nom **pluriel** que l’on peut compter : « **How many** oranges do you want ? » « **How many** pens have you got ? » On emploie **How much** devant un nom **non dénombrable** : « **How much** rice do you want ? » « **How much** water is there ? » On emploie aussi **How much** pour demander le **prix** : « **How much** is it ? ». La réponse emploie un nombre pour les noms comptables (« Three, please ») et une mesure pour les autres (« Two kilos, please »).",
+            "Voici les noms non dénombrables du chapitre : **water**, **rice**, **milk**, **sugar**, **bread**, **money**, **meat**, **fish**, **oil** et **salt**. Ils n’ont pas de pluriel et ne se mettent pas avec **a**. Voici des noms dénombrables : **orange**, **mango**, **pen**, **notebook**, **egg**, **banana**, **bottle**. « How many eggs ? — Six. » « How much milk ? — A litre. » « How much money have you got ? — 2,000 CFA francs. » Avec **some** et **any**, la règle est la même que dans le chapitre sur les repas.",
+            "Pour dire que l’on a **assez** ou **trop**, on emploie **enough** (assez) et **too much** ou **too many** : « I have **enough** money. » « There is **too much** sugar. » « There are **too many** people in the market. » On emploie **a lot of** (beaucoup de) devant les deux types de noms : « We buy **a lot of** rice and **a lot of** mangoes. » On emploie **a little** (un peu de) pour le non dénombrable et **a few** (quelques) pour le pluriel : « a little sugar », « a few eggs »."
+          ],
+          "attention": "Méthode et pièges fréquents : « How many rice ? » est faux, on dit « How much rice ? ». « How much oranges ? » est faux, on dit « How many oranges ? ». Retenez : much avec ce qu’on ne compte pas, many avec ce qu’on compte au pluriel.",
+          "tableau": {
+            "titre": "How much et how many",
+            "headers": [
+              "Mot",
+              "Avec",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "How much",
+                "non dénombrable ou prix",
+                "How much rice ? How much is it ?"
+              ],
+              [
+                "How many",
+                "pluriel dénombrable",
+                "How many oranges ?"
+              ],
+              [
+                "a little",
+                "non dénombrable",
+                "a little sugar"
+              ],
+              [
+                "a few",
+                "pluriel",
+                "a few eggs"
+              ],
+              [
+                "a lot of",
+                "les deux",
+                "a lot of rice, a lot of eggs"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Faire ses courses",
+          "contenu": [
+            "Pour dresser une liste de courses, on écrit : « I need **a kilo of** rice, **two bottles of** oil, **six** eggs and **some** onions. » Le verbe **need** (avoir besoin de) est un verbe ordinaire : « I **need** a bag of rice. » « She **needs** two kilos of fish. » On demande « **Do you need** anything else ? » (Avez-vous besoin d’autre chose ?). On répond « **That’s all, thank you.** » (C’est tout, merci.).",
+            "Pour comparer deux prix, on emploie le comparatif du chapitre précédent : « The mangoes are **cheaper than** the oranges. » « The rice is **more expensive than** the millet. » On dit **cheap** (bon marché) et **expensive** (cher). Pour dire le total : « That’s **3,500 CFA francs** altogether. » (Cela fait 3 500 francs en tout.) Pour rendre la monnaie : « Here is your **change**. » (Voici votre monnaie.)",
+            "Au Sénégal, on trouve des marchés spécialisés : le **fish market** (le marché aux poissons) de Soumbédioune, le **vegetable market** (le marché aux légumes) et le **cloth market** (le marché aux tissus). On y vend des **fabrics** (des tissus), des **spices** (des épices) et des **fruits**. On peut dire « I go to the market with my mother on Saturday. We buy fish and vegetables. » C’est une phrase au présent simple qui décrit une habitude."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Acheter au marché de Kaolack",
+              "enonce": "Vous voulez un kilo de riz, quatre oranges et une bouteille d’eau. Demandez poliment, puis demandez le prix total.",
+              "etapes": [
+                "On emploie I’d like ou Can I have, avec of après la mesure.",
+                "Les oranges se comptent : four oranges ; le riz et l’eau se mesurent.",
+                "On demande le prix avec How much."
+              ],
+              "conclusion": "« I’d like a kilo of rice, four oranges and a bottle of water, please. How much is it altogether ? »"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "How much ou how many",
+      "enonce": "Complétez : 1) ... rice do you want ? 2) ... oranges do you want ? 3) ... is this boubou ? 4) ... water is there ?",
+      "corrige_etapes": [
+        "1) How much : rice est non dénombrable. 2) How many : oranges est un pluriel.",
+        "3) How much : on demande le prix. 4) How much : water est non dénombrable.",
+        "Much va avec le non dénombrable ou le prix, many avec le pluriel."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Les mesures",
+      "enonce": "Complétez avec of : 1) a kilo ... mangoes. 2) two bottles ... water. 3) a bag ... rice. Puis écrivez « deux sacs de riz ».",
+      "corrige_etapes": [
+        "1) a kilo of mangoes. 2) two bottles of water. 3) a bag of rice.",
+        "Deux sacs de riz : two bags of rice. La mesure prend le -s, pas rice.",
+        "Après une mesure, on met toujours of."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Demander poliment",
+      "enonce": "Transformez « I want a kilo of fish » en phrase polie de deux façons, puis ajoutez le remerciement.",
+      "corrige_etapes": [
+        "« I’d like a kilo of fish, please. » et « Can I have a kilo of fish, please ? »",
+        "Remerciement : « Thank you ! » ; réponse du vendeur : « You’re welcome ! »",
+        "I’d like et Can I have sont plus polis que I want."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Corriger les erreurs",
+      "enonce": "Corrigez : 1) How many rice do you want ? 2) I’d like a bag rice. 3) How much are this shoes ? 4) Two bag of rices.",
+      "corrige_etapes": [
+        "1) How much rice : rice est non dénombrable. 2) a bag of rice : il manque of.",
+        "3) How much are these shoes ? : pluriel avec are et these. 4) Two bags of rice : la mesure prend le -s.",
+        "On corrige much et many, puis of, puis l’accord, puis le pluriel de la mesure."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "La liste de courses",
+      "enonce": "Votre mère vous envoie au marché : un kilo de poisson, trois bouteilles d’huile, six œufs et du sel. Écrivez la liste avec need, puis deux questions pour le vendeur.",
+      "corrige_etapes": [
+        "« I need a kilo of fish, three bottles of oil, six eggs and some salt. »",
+        "Questions : « How much is the fish ? » « How many eggs are there in a box ? »",
+        "Les mesures sont suivies de of ; les œufs se comptent ; le sel est non dénombrable."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Un dialogue au marché",
+      "enonce": "Sujet : écrivez un dialogue de huit répliques entre un vendeur et un client au marché de Sandaga. Employez I’d like, How much, How many, une mesure avec of, Here you are, et une phrase sur le prix trop élevé.",
+      "corrige_etapes": [
+        "Modèle : « Good morning ! Can I help you ? — Yes, please. I’d like three kilos of oranges. How much are they ? — They are 1,500 CFA francs. — That’s too expensive. Can you make it cheaper ? — OK, 1,200 CFA francs. How many bottles of water do you want ? — Two, please. Here you are. — Thank you ! — You’re welcome ! »",
+        "On vérifie : I’d like, how much, how many, la mesure avec of, here you are, too expensive.",
+        "Les prix sont donnés en CFA francs."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "« I’d like » signifie :",
+      "options": [
+        "je veux",
+        "je voudrais",
+        "j’aime",
+        "je dois"
+      ],
+      "correctIndex": 1,
+      "explanation": "Je voudrais."
+    },
+    {
+      "question": "Prix d’un seul article :",
+      "options": [
+        "How much are they ?",
+        "How much is it ?",
+        "How many is it ?",
+        "How much do it ?"
+      ],
+      "correctIndex": 1,
+      "explanation": "How much is it."
+    },
+    {
+      "question": "« How ... eggs ? »",
+      "options": [
+        "much",
+        "many",
+        "long",
+        "old"
+      ],
+      "correctIndex": 1,
+      "explanation": "Many avec un pluriel."
+    },
+    {
+      "question": "« How ... water ? »",
+      "options": [
+        "much",
+        "many",
+        "few",
+        "lot"
+      ],
+      "correctIndex": 0,
+      "explanation": "Much avec water."
+    },
+    {
+      "question": "« A bag ... rice. »",
+      "options": [
+        "of",
+        "to",
+        "for",
+        "with"
+      ],
+      "correctIndex": 0,
+      "explanation": "A bag of rice."
+    },
+    {
+      "question": "Deux bouteilles d’eau :",
+      "options": [
+        "two bottle of water",
+        "two bottles of water",
+        "two bottles of waters",
+        "two bottle waters"
+      ],
+      "correctIndex": 1,
+      "explanation": "Two bottles of water."
+    },
+    {
+      "question": "« You’re welcome » répond à :",
+      "options": [
+        "Sorry",
+        "Thank you",
+        "Hello",
+        "Goodbye"
+      ],
+      "correctIndex": 1,
+      "explanation": "Réponse à thank you."
+    },
+    {
+      "question": "« Too expensive » signifie :",
+      "options": [
+        "pas cher",
+        "trop cher",
+        "très bon",
+        "gratuit"
+      ],
+      "correctIndex": 1,
+      "explanation": "Trop cher."
+    },
+    {
+      "question": "« Here you are » se dit en :",
+      "options": [
+        "payant ou donnant",
+        "partant",
+        "refusant",
+        "demandant"
+      ],
+      "correctIndex": 0,
+      "explanation": "Voici."
+    },
+    {
+      "question": "« A few » s’emploie avec :",
+      "options": [
+        "un non dénombrable",
+        "un pluriel",
+        "un verbe",
+        "un adjectif"
+      ],
+      "correctIndex": 1,
+      "explanation": "A few eggs."
+    },
+    {
+      "question": "« Cheap » est :",
+      "options": [
+        "cher",
+        "bon marché",
+        "grand",
+        "petit"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bon marché."
+    }
+  ],
+  "fiche_memo": [
+    "Demander : Can I have… ? I’d like… ; remercier : Thank you / You’re welcome.",
+    "Prix : How much is it ? How much are they ?",
+    "How much + non dénombrable ; how many + pluriel.",
+    "Mesures : a kilo of, a bag of, a bottle of ; toujours of.",
+    "Pluriel de la mesure : two kilos of mangoes.",
+    "Cheap, expensive, too expensive ; a little, a few, a lot of."
+  ],
+  "lexique": [
+    {
+      "terme": "Market",
+      "definition": "Marché."
+    },
+    {
+      "terme": "Price",
+      "definition": "Prix."
+    },
+    {
+      "terme": "Cheap",
+      "definition": "Bon marché."
+    },
+    {
+      "terme": "Expensive",
+      "definition": "Cher."
+    },
+    {
+      "terme": "Change",
+      "definition": "Monnaie."
+    },
+    {
+      "terme": "Kilo",
+      "definition": "Kilo."
+    },
+    {
+      "terme": "Bag",
+      "definition": "Sac."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Formule",
+      "front": "Comment demander poliment ?",
+      "back": "I’d like… / Can I have… ?"
+    },
+    {
+      "tag": "Formule",
+      "front": "Comment demander un prix ?",
+      "back": "How much is it ?"
+    },
+    {
+      "tag": "Règle",
+      "front": "How much ou how many pour rice ?",
+      "back": "How much rice."
+    },
+    {
+      "tag": "Règle",
+      "front": "Mot après une mesure ?",
+      "back": "Of : a bag of rice."
+    },
+    {
+      "tag": "Mot",
+      "front": "Que signifie too expensive ?",
+      "back": "Trop cher."
+    },
+    {
+      "tag": "Piège",
+      "front": "Deux sacs de riz ?",
+      "back": "Two bags of rice."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : Parler de ce qui se passe, du temps et de la santé",
+  "resume_court": "Acheter au marché avec les formules polies Can I have et I’d like, demander et donner un prix avec how much, compter avec how many, employer les mesures a kilo of, a bag of et a bottle of, et jouer un dialogue complet entre un vendeur et un client.",
+  "schemas": [
+    {
+      "id": "6a-12-marche",
+      "titre": "Schéma : au marché",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma du marché : les formules pour acheter, how much pour le prix, how many pour le nombre, et les mesures a kilo of, a bag of\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Au marché : demander, payer, compter</text>\n  <rect x=\"20\" y=\"40\" width=\"330\" height=\"104\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"185\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Demander poliment</text>\n  <text x=\"185\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Can I have two kilos of mangoes ?</text><text x=\"185\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">I’d like some rice, please.</text><text x=\"185\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Here you are. / Thank you.</text>\n  <rect x=\"370\" y=\"40\" width=\"330\" height=\"104\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"535\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Le prix</text>\n  <text x=\"535\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">How much is it ?</text><text x=\"535\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">How much are they ?</text><text x=\"535\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">It is 500 CFA francs.</text>\n  <rect x=\"20\" y=\"160\" width=\"330\" height=\"124\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"185\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">How much ou how many ?</text>\n  <text x=\"185\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">How much + non dénombrable</text><text x=\"185\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">How much rice ? How much water ?</text><text x=\"185\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">How many + pluriel</text><text x=\"185\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">How many oranges ?</text>\n  <rect x=\"370\" y=\"160\" width=\"330\" height=\"124\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"535\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les mesures</text>\n  <text x=\"535\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">a kilo of mangoes</text><text x=\"535\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">a bag of rice</text><text x=\"535\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">a bottle of water</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Can I have et I’d like servent à demander poliment."
+        },
+        {
+          "num": 2,
+          "label": "How much demande le prix ou une quantité non dénombrable."
+        },
+        {
+          "num": 3,
+          "label": "How many se place devant un pluriel ; la mesure est suivie de of."
+        }
+      ]
+    }
+  ]
+}

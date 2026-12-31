@@ -1,0 +1,531 @@
+{
+  "id": "6eme-ang-16-future-projects",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 16,
+  "titre_chapitre": "Projets et fêtes : going to et mots de liaison",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Former be going to.",
+    "Parler des fêtes et des vacances.",
+    "Organiser un texte avec les mots de liaison.",
+    "Inviter et offrir poliment."
+  ],
+  "prerequis": [
+    "Connaître to be.",
+    "Connaître le présent simple et le prétérit."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "« We ... going to visit Dakar. »",
+      "options": [
+        "is",
+        "are",
+        "am",
+        "do"
+      ],
+      "correctIndex": 1,
+      "explanation": "Are avec we."
+    },
+    {
+      "question": "« Because » signifie :",
+      "options": [
+        "mais",
+        "donc",
+        "parce que",
+        "puis"
+      ],
+      "correctIndex": 2,
+      "explanation": "Because : parce que."
+    },
+    {
+      "question": "« Tomorrow » est :",
+      "options": [
+        "hier",
+        "demain",
+        "aujourd’hui",
+        "jamais"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tomorrow : demain."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Parler de ses projets avec be going to",
+      "introduction": [
+        "Que ferez-vous pendant les prochaines vacances ? Pour parler de ce que l’on a décidé de faire dans un avenir proche, l’anglais emploie la structure be going to. On l’emploie pour un projet ou une intention."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "La structure be going to",
+          "contenu": [
+            "La structure se forme avec **to be** conjugué (**am**, **is**, **are**), puis **going to** et la **base verbale** : « I **am going to** visit my grandmother. » « She **is going to** travel to Saint-Louis. » « We **are going to** play football. » On l’emploie pour un **projet décidé** : « Next month, our class **is going to** visit Gorée Island. » Elle correspond au français « aller + infinitif » : « Je vais visiter… ».",
+            "Pour la **négation**, on met **not** après to be : « I **am not going to** stay at home. » « He **isn’t going to** come. » « We **aren’t going to** travel. » Pour la **question**, on place to be devant le sujet : « **Are you going to** travel to Saint-Louis ? — Yes, I **am**. / No, I’m **not**. » « **Is** she **going to** cook ? — Yes, she **is**. » Avec un mot interrogatif : « **What are** you **going to** do ? » « **Where is** he **going to** stay ? »",
+            "On l’emploie avec des **marqueurs de temps** : **tomorrow** (demain), **tomorrow morning**, **tonight** (ce soir), **this weekend** (ce week-end), **next week** (la semaine prochaine), **next month** (le mois prochain), **next year** (l’année prochaine), **in two days** (dans deux jours) et **during the holidays** (pendant les vacances). « **Tomorrow**, we are going to visit the market. » « **Next year**, I’m going to study in Dakar. » On emploie aussi **soon** (bientôt) : « The party is going to start soon. »"
+          ],
+          "attention": "Méthode et pièges fréquents : après going to, le verbe est à la base, sans -s ni -ing : « She is going to cook », non « She is going to cooks ». N’oubliez pas to be : « I going to » est faux, on dit « I am going to ». Ne confondez pas « I’m going to school » (je vais à l’école) et « I’m going to study » (je vais étudier).",
+          "tableau": {
+            "titre": "Be going to",
+            "headers": [
+              "Forme",
+              "Exemple",
+              "Traduction"
+            ],
+            "rows": [
+              [
+                "affirmation",
+                "I am going to visit Gorée.",
+                "Je vais visiter Gorée."
+              ],
+              [
+                "négation",
+                "She isn’t going to come.",
+                "Elle ne va pas venir."
+              ],
+              [
+                "question",
+                "Are you going to travel ?",
+                "Vas-tu voyager ?"
+              ],
+              [
+                "réponse courte",
+                "Yes, I am. / No, I’m not.",
+                "Oui. / Non."
+              ],
+              [
+                "avec What",
+                "What are you going to do ?",
+                "Que vas-tu faire ?"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les fêtes et les vacances",
+          "contenu": [
+            "Au Sénégal, on célèbre de nombreuses fêtes : **Tabaski** (la fête du mouton), **Korité** (la fin du Ramadan), **Christmas** (Noël), **Easter** (Pâques), **the Magal of Touba** (le grand pèlerinage mouride), **the Gamou** (la célébration de la naissance du Prophète), **Independence Day** (la fête de l’Indépendance, le 4 avril) et **New Year’s Day** (le Nouvel An). « At Tabaski, we are going to eat mutton. » « At Christmas, my friends are going to sing. » Les fêtes prennent une majuscule.",
+            "Voici des mots pour les vacances : **the holidays** (les vacances), **a trip** (un voyage court), **a journey** (un voyage long), **a visit** (une visite), **a beach** (une plage), **an island** (une île), **a gift** (un cadeau), **a party** (une fête), **relatives** (la famille éloignée). « During the holidays, I’m going to visit my relatives in Ziguinchor. » « Our class is going to have **a trip** to Gorée Island. » Pour dire qu’on aime les vacances : « I love the holidays because I can play and rest. »",
+            "Voici un texte : « Next weekend, my family **is going to** celebrate Tabaski. My father **is going to** buy a sheep. My mother **is going to** cook a big meal. My sisters and I **are going to** wear new clothes. We **aren’t going to** go to school. In the evening, our neighbours **are going to** visit us. I **am** very **happy** because I love this holiday. » Ce texte emploie **be going to** à toutes les personnes."
+          ],
+          "attention": "Méthode et pièges fréquents : les noms de fêtes prennent une majuscule (Tabaski, Christmas). On dit « during the holidays » (pendant les vacances) et « on holiday » (en vacances). Ne confondez pas « a trip » (un déplacement) et « a travel », qui n’existe pas au sens de voyage.",
+          "tableau": {
+            "titre": "Fêtes et vacances",
+            "headers": [
+              "Anglais",
+              "Français",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Tabaski",
+                "la fête du mouton",
+                "We are going to eat mutton."
+              ],
+              [
+                "Korité",
+                "la fin du Ramadan",
+                "We are going to wear new clothes."
+              ],
+              [
+                "Independence Day",
+                "la fête de l’Indépendance",
+                "It is on 4 April."
+              ],
+              [
+                "the holidays",
+                "les vacances",
+                "I am going to visit my aunt."
+              ],
+              [
+                "a trip",
+                "un voyage court",
+                "We are going to have a trip."
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "6a-16-projets"
+      ]
+    },
+    {
+      "titre": "Organiser son texte et inviter",
+      "introduction": [
+        "Pour raconter un projet de façon claire, on organise ses phrases avec des mots de liaison. Pour inviter un ami, on emploie des formules de politesse."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Les mots de liaison",
+          "contenu": [
+            "Pour **ordonner** les actions dans le temps, on emploie : **first** (d’abord), **next** (ensuite), **then** (puis), **after that** (après cela), **later** (plus tard) et **finally** (enfin). « **First**, we are going to clean the room. **Next**, we are going to decorate it. **Then**, we are going to cook. **Finally**, we are going to eat together. » Ces mots se placent au début de la phrase, suivis d’une virgule.",
+            "Pour **relier** les idées, on emploie : **and** (et), **but** (mais), **so** (donc, alors), **because** (parce que) et **or** (ou). « I am happy **because** we are going to have a party. » « It is raining, **so** we are going to stay at home. » « I like rice, **but** I don’t like fish. » **Because** donne la raison, **so** donne la conséquence : « I’m tired **because** I played football » (la raison) et « I played football, **so** I’m tired » (la conséquence).",
+            "Pour **écrire un paragraphe**, on suit ce plan : une phrase d’introduction, trois ou quatre phrases ordonnées avec **first**, **next**, **then**, **finally**, et une conclusion. « Next Saturday, we are going to organise a party at school. **First**, we are going to clean the classroom. **Next**, we are going to decorate it with flags. **Then**, we are going to bring food and drinks. **Finally**, we are going to dance and sing. I am sure it is going to be great ! » Ce modèle sert pour tous les sujets de rédaction."
+          ],
+          "attention": "Méthode et pièges fréquents : « because » donne la raison, « so » donne la conséquence : ne les confondez pas. On met une virgule après first, next, then et finally en début de phrase. On n’écrit pas « because of » devant un verbe conjugué : « because we are going to… ».",
+          "tableau": {
+            "titre": "Mots de liaison",
+            "headers": [
+              "Rôle",
+              "Mots",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "ordonner",
+                "first, next, then, finally",
+                "First, we clean. Finally, we eat."
+              ],
+              [
+                "ajouter",
+                "and, also",
+                "I like tea and coffee."
+              ],
+              [
+                "opposer",
+                "but",
+                "I like rice but not fish."
+              ],
+              [
+                "conséquence",
+                "so",
+                "It rains, so we stay at home."
+              ],
+              [
+                "cause",
+                "because",
+                "I am happy because it is a party."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Inviter, offrir et accepter",
+          "contenu": [
+            "Pour **proposer** quelque chose poliment, on emploie **Would you like… ?** (Voudriez-vous… ?) : « **Would you like** some tea ? » « **Would you like** to come to my party ? » On répond : « **Yes, please.** » (Oui, volontiers.) ou « **No, thank you.** » (Non, merci.). Pour inviter : « **Would you like to** visit Gorée with us ? — Yes, I’d love to ! » On dit « **I’d love to** » (j’adorerais) pour accepter avec enthousiasme.",
+            "Pour **proposer une activité**, on dit : « **Let’s** play football ! » (Jouons au football !) ; « **Shall we** go to the beach ? » (Si on allait à la plage ?) ; « **Why don’t we** visit the market ? » (Et si on visitait le marché ?). Pour accepter : « **Good idea !** » ou « **OK, let’s go !** ». Pour refuser poliment : « **I’m sorry, I can’t.** I’m going to help my mother. » On donne une raison avec **because** ou avec be going to.",
+            "Voici un dialogue. Awa : « Are you going to visit Gorée Island with the class ? » Moussa : « Yes, I am. We are going to leave at eight o’clock. Would you like to come with us ? » Awa : « I’d love to ! What are we going to do there ? » Moussa : « First, we are going to visit the museum. Then we are going to have lunch on the beach. Finally, we are going to take a boat back to Dakar. » Awa : « That’s a great plan ! Thank you ! » Ce dialogue emploie tout le chapitre."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Organiser un projet de classe",
+              "enonce": "Votre classe va visiter l’île de Gorée : d’abord le musée, ensuite le déjeuner, enfin le retour en bateau. Vous êtes content. Écrivez le plan en quatre phrases.",
+              "etapes": [
+                "On emploie be going to pour chaque projet.",
+                "On ordonne avec first, then, finally.",
+                "On donne la raison avec because."
+              ],
+              "conclusion": "« First, we are going to visit the museum. Then we are going to have lunch. Finally, we are going to take the boat back. I am happy because I love Gorée. »"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Be going to",
+      "enonce": "Complétez : 1) I ... going to visit Dakar. 2) She ... going to cook. 3) They ... going to travel. 4) We ... going to play.",
+      "corrige_etapes": [
+        "1) am : am avec I. 2) is : is avec she.",
+        "3) are : are avec they. 4) are : are avec we.",
+        "On conjugue to be, puis going to et la base verbale."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Négation et question",
+      "enonce": "Transformez « She is going to cook » en négation, en question, puis donnez la réponse courte affirmative.",
+      "corrige_etapes": [
+        "Négation : She isn’t going to cook.",
+        "Question : Is she going to cook ? Réponse courte : Yes, she is.",
+        "On place to be devant le sujet pour la question et not après to be pour la négation."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Because ou so",
+      "enonce": "Complétez avec because ou so : 1) It is raining, ... we stay at home. 2) I am happy ... it is a party. 3) I am tired, ... I am going to sleep.",
+      "corrige_etapes": [
+        "1) so : conséquence. 2) because : cause.",
+        "3) so : conséquence.",
+        "Because introduit la raison de l’action, alors que so introduit le résultat ou la conséquence qui en découle."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Corriger les erreurs",
+      "enonce": "Corrigez : 1) I going to visit Thiès. 2) She is going to cooks. 3) Are you going to went ? 4) We are going visit the market.",
+      "corrige_etapes": [
+        "1) I am going to visit Thiès : il manque am. 2) She is going to cook : base verbale.",
+        "3) Are you going to go ? : base après going to. 4) We are going to visit the market : il manque to.",
+        "On corrige to be, la base verbale puis le to."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Inviter un ami",
+      "enonce": "Invitez un ami à votre fête, puis écrivez sa réponse positive et sa réponse négative polie avec une raison.",
+      "corrige_etapes": [
+        "« Would you like to come to my party on Saturday ? »",
+        "Oui : « Yes, I’d love to ! » Non : « I’m sorry, I can’t. I’m going to visit my grandmother. »",
+        "La réponse négative donne une raison avec be going to."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Mes projets de vacances",
+      "enonce": "Sujet : écrivez huit phrases sur vos projets pour les vacances. Employez be going to à deux personnes, une négation, first, next ou then, finally, because ou so, et une invitation avec Would you like.",
+      "corrige_etapes": [
+        "Modèle : « During the holidays, I am going to visit my grandmother in Ziguinchor. First, we are going to take the bus. Next, we are going to visit the market. Then my cousins are going to come. Finally, we are going to eat oysters. I am not going to stay in Dakar because it is very hot. Would you like to come with us ? »",
+        "On vérifie : am going to et are going to, la négation am not going to, first, next, then, finally, because, Would you like.",
+        "Le texte est organisé et chaque verbe après going to est à la base."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "« She ... going to cook. »",
+      "options": [
+        "am",
+        "is",
+        "are",
+        "do"
+      ],
+      "correctIndex": 1,
+      "explanation": "Is avec she."
+    },
+    {
+      "question": "« I am going to ... . »",
+      "options": [
+        "visited",
+        "visits",
+        "visit",
+        "visiting"
+      ],
+      "correctIndex": 2,
+      "explanation": "Base verbale."
+    },
+    {
+      "question": "Négation : « He ... going to come. »",
+      "options": [
+        "don’t",
+        "isn’t",
+        "hasn’t",
+        "doesn’t"
+      ],
+      "correctIndex": 1,
+      "explanation": "Isn’t going to."
+    },
+    {
+      "question": "« Are you going to travel ? » : réponse courte oui :",
+      "options": [
+        "Yes, I do.",
+        "Yes, I am.",
+        "Yes, I go.",
+        "Yes, I will."
+      ],
+      "correctIndex": 1,
+      "explanation": "Yes, I am."
+    },
+    {
+      "question": "« Tomorrow » signifie :",
+      "options": [
+        "hier",
+        "demain",
+        "ce matin",
+        "toujours"
+      ],
+      "correctIndex": 1,
+      "explanation": "Demain."
+    },
+    {
+      "question": "« Next week » signifie :",
+      "options": [
+        "la semaine dernière",
+        "la semaine prochaine",
+        "cette semaine",
+        "chaque semaine"
+      ],
+      "correctIndex": 1,
+      "explanation": "La semaine prochaine."
+    },
+    {
+      "question": "« Finally » signifie :",
+      "options": [
+        "d’abord",
+        "ensuite",
+        "enfin",
+        "pourtant"
+      ],
+      "correctIndex": 2,
+      "explanation": "Enfin."
+    },
+    {
+      "question": "Cause :",
+      "options": [
+        "so",
+        "because",
+        "but",
+        "then"
+      ],
+      "correctIndex": 1,
+      "explanation": "Because."
+    },
+    {
+      "question": "Conséquence :",
+      "options": [
+        "so",
+        "because",
+        "but",
+        "or"
+      ],
+      "correctIndex": 0,
+      "explanation": "So."
+    },
+    {
+      "question": "Invitation polie :",
+      "options": [
+        "You come !",
+        "Would you like to come ?",
+        "Come you ?",
+        "You like come ?"
+      ],
+      "correctIndex": 1,
+      "explanation": "Would you like to… ?"
+    },
+    {
+      "question": "« Tabaski » est :",
+      "options": [
+        "la fête du mouton",
+        "un repas",
+        "un vêtement",
+        "une ville"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fête du mouton."
+    }
+  ],
+  "fiche_memo": [
+    "Be going to : am, is, are + going to + base verbale ; projet proche.",
+    "Négation : isn’t going to ; question : Are you going to… ?",
+    "Marqueurs : tomorrow, tonight, this weekend, next week, next year, soon.",
+    "Ordonner : first, next, then, finally.",
+    "Relier : and, but, so (conséquence), because (cause).",
+    "Inviter : Would you like… ? Let’s… I’d love to. I’m sorry, I can’t."
+  ],
+  "lexique": [
+    {
+      "terme": "Tomorrow",
+      "definition": "Demain."
+    },
+    {
+      "terme": "Next week",
+      "definition": "La semaine prochaine."
+    },
+    {
+      "terme": "Holiday",
+      "definition": "Vacances, fête."
+    },
+    {
+      "terme": "Trip",
+      "definition": "Voyage court."
+    },
+    {
+      "terme": "Party",
+      "definition": "Fête."
+    },
+    {
+      "terme": "Because",
+      "definition": "Parce que."
+    },
+    {
+      "terme": "Finally",
+      "definition": "Enfin."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Formule",
+      "front": "Comment former be going to ?",
+      "back": "Am, is, are + going to + base."
+    },
+    {
+      "tag": "Formule",
+      "front": "Comment demander un projet ?",
+      "back": "What are you going to do ?"
+    },
+    {
+      "tag": "Mot",
+      "front": "Because ou so pour la cause ?",
+      "back": "Because."
+    },
+    {
+      "tag": "Mot",
+      "front": "Quel mot pour enfin ?",
+      "back": "Finally."
+    },
+    {
+      "tag": "Formule",
+      "front": "Comment inviter poliment ?",
+      "back": "Would you like to… ?"
+    },
+    {
+      "tag": "Piège",
+      "front": "I going to ?",
+      "back": "Faux : I am going to."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 4 : Raconter le passé et parler de l’avenir",
+  "resume_court": "Parler de ses projets avec be going to, poser la question Are you going to… ?, nommer les fêtes du Sénégal, organiser un texte avec first, next, then et finally, relier ses idées avec and, but, so et because, et proposer ou inviter poliment avec Would you like… ?",
+  "schemas": [
+    {
+      "id": "6a-16-projets",
+      "titre": "Schéma : be going to et les mots de liaison",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des projets : be going to pour l’avenir proche, les mots de liaison first next then finally, les connecteurs and but so because, et les formules d’offre Would you like\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Parler de l’avenir et organiser ses idées</text>\n  <rect x=\"20\" y=\"40\" width=\"680\" height=\"78\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Sujet + am / is / are + going to + base verbale</text><text x=\"360\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">We are going to visit Gorée Island.</text><text x=\"360\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Are you going to travel ? · I’m not going to stay.</text>\n  <rect x=\"20\" y=\"134\" width=\"330\" height=\"150\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"185\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Ordonner : first, next, then, finally</text><text x=\"185\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">First, we clean the room.</text><text x=\"185\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Next, we decorate it.</text><text x=\"185\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Then, we cook. Finally, we eat.</text>\n  <rect x=\"370\" y=\"134\" width=\"330\" height=\"150\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"535\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Relier : and, but, so, because</text><text x=\"535\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">I am happy because it is a party.</text><text x=\"535\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">It rains, so we stay at home.</text><text x=\"535\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Would you like some tea ?</text><text x=\"535\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Yes, please. / No, thank you.</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Be going to + base verbale exprime un projet proche."
+        },
+        {
+          "num": 2,
+          "label": "First, next, then et finally ordonnent les actions."
+        },
+        {
+          "num": 3,
+          "label": "Because donne la cause, so donne la conséquence."
+        }
+      ]
+    }
+  ]
+}

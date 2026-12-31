@@ -1,0 +1,521 @@
+{
+  "id": "6eme-ang-09-daily-routine",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 9,
+  "titre_chapitre": "Ma journée : les habitudes",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Raconter sa journée au présent simple.",
+    "Placer les adverbes de fréquence.",
+    "Poser des questions avec do et does.",
+    "Relier les phrases avec and, but et then."
+  ],
+  "prerequis": [
+    "Connaître l’heure.",
+    "Connaître le présent simple."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "« She ... up at six. »",
+      "options": [
+        "get",
+        "gets",
+        "getting",
+        "is get"
+      ],
+      "correctIndex": 1,
+      "explanation": "À la 3e personne, on ajoute -s : gets."
+    },
+    {
+      "question": "« Never » signifie :",
+      "options": [
+        "toujours",
+        "parfois",
+        "jamais",
+        "souvent"
+      ],
+      "correctIndex": 2,
+      "explanation": "Never : jamais."
+    },
+    {
+      "question": "« ... you go to school by bus ? »",
+      "options": [
+        "Do",
+        "Does",
+        "Are",
+        "Is"
+      ],
+      "correctIndex": 0,
+      "explanation": "Do avec you."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Raconter sa journée",
+      "introduction": [
+        "Un élève de Dakar, de Thiès ou de Kolda a une journée bien réglée : lever, toilette, petit déjeuner, école, devoirs, coucher. Pour la raconter à un correspondant, l’anglais emploie le présent simple, qui décrit ce que l’on fait régulièrement."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les actions de la journée",
+          "contenu": [
+            "Voici les verbes de la journée : **get up** (se lever), **wash** (se laver), **get dressed** (s’habiller), **have breakfast** (prendre le petit déjeuner), **go to school** (aller à l’école), **study** (étudier), **have lunch** (déjeuner), **come back home** (rentrer à la maison), **do my homework** (faire mes devoirs), **help my mother** (aider ma mère), **watch TV** (regarder la télévision) et **go to bed** (aller se coucher). On dit « I **do** my homework » et non « I make my homework ».",
+            "On précise le moment avec **at** et l’heure : « I get up **at** six thirty. » « We have lunch **at** one o’clock. » On précise la partie de la journée avec **in** : « **in** the morning » (le matin), « **in** the afternoon » (l’après-midi), « **in** the evening » (le soir), mais « **at** night » (la nuit). On emploie **on** pour les jours : « **on** Monday », « **on** Sundays ».",
+            "Voici un exemple complet : « My name is Awa. I live in Dakar. I **get up** at six thirty. I **wash** and I **have breakfast** with my brother. I **go to school** at seven thirty. Classes **start** at eight. I **have lunch** at home at one o’clock. In the evening, I **do** my homework and I **help** my mother. I **go to bed** at nine thirty. » Avec **I**, le verbe garde sa forme de base, sans -s."
+          ],
+          "attention": "Méthode et pièges fréquents : on dit « in the morning » mais « at night », et « at six o’clock » avec l’heure. On dit « do my homework », non « make my homework ». Avec he, she et it, le verbe prend -s : « She gets up », « He goes to school », « It starts at eight ».",
+          "tableau": {
+            "titre": "Les moments de la journée",
+            "headers": [
+              "Expression",
+              "Traduction",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "in the morning",
+                "le matin",
+                "I study in the morning."
+              ],
+              [
+                "in the afternoon",
+                "l’après-midi",
+                "We play football in the afternoon."
+              ],
+              [
+                "in the evening",
+                "le soir",
+                "I do my homework in the evening."
+              ],
+              [
+                "at night",
+                "la nuit",
+                "I sleep at night."
+              ],
+              [
+                "at six thirty",
+                "à six heures trente",
+                "She gets up at six thirty."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Le verbe à la 3e personne et les questions",
+          "contenu": [
+            "Rappel de la règle : avec **he**, **she** et **it**, on ajoute **-s** au verbe : « She **wakes** up. » On ajoute **-es** après **-ch**, **-sh**, **-s**, **-x** et **-o** : « He **watches** TV. » « She **goes** to school. » « He **washes** his face. » Quand le verbe se termine par consonne + **y**, **y** devient **ies** : « study → She **studies** English. » Le verbe **have** devient **has** : « He **has** breakfast at seven. »",
+            "Pour poser une question, on emploie **do** avec I, you, we et they, et **does** avec he, she et it. « **Do** you get up at six ? — Yes, I **do**. / No, I **don’t**. » « **Does** Moussa go to school by bus ? — Yes, he **does**. / No, he **doesn’t**. » Après **does** et **doesn’t**, le verbe **perd son -s** : « Does she **study** ? » On pose aussi des questions avec un mot interrogatif : « **What time** do you get up ? » « **Where** does he have lunch ? » « **When** do they play football ? »",
+            "Voici un dialogue. Moussa : « What time do you get up, Awa ? » Awa : « I get up at six thirty. And you ? » Moussa : « I get up at six. I walk to school with my friends. » Awa : « Does your sister go to school too ? » Moussa : « Yes, she does. She goes by bus. » Ce dialogue reprend la question avec **What time**, la réponse courte avec **does** et la 3e personne avec -s."
+          ],
+          "attention": "Méthode et pièges fréquents : après does et doesn’t, on n’ajoute pas de -s : « Does she study ? », non « Does she studies ? ». L’auxiliaire porte la marque de la 3e personne, pas le verbe. Dans la réponse courte, on reprend l’auxiliaire : « Yes, she does ».",
+          "tableau": {
+            "titre": "Questions et négations",
+            "headers": [
+              "Personne",
+              "Question",
+              "Négation"
+            ],
+            "rows": [
+              [
+                "I, you, we, they",
+                "Do you get up early ?",
+                "I don’t get up early."
+              ],
+              [
+                "he, she, it",
+                "Does she get up early ?",
+                "She doesn’t get up early."
+              ],
+              [
+                "avec What time",
+                "What time do you get up ?",
+                "I get up at six."
+              ],
+              [
+                "réponse courte",
+                "Yes, I do. / No, I don’t.",
+                "Yes, she does. / No, she doesn’t."
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "6a-09-journee"
+      ]
+    },
+    {
+      "titre": "Dire la fréquence et relier ses phrases",
+      "introduction": [
+        "Pour dire avec quelle régularité on fait une action, on emploie les adverbes de fréquence ; pour que le récit soit fluide, on relie ses phrases avec des mots simples."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Les adverbes de fréquence",
+          "contenu": [
+            "Du plus fréquent au moins fréquent : **always** (toujours, 100 %), **usually** (d’habitude), **often** (souvent), **sometimes** (parfois) et **never** (jamais, 0 %). « I **always** do my homework. » « We **often** play football after school. » « Sometimes, I walk to school. » « He **never** eats sweets. » Ces adverbes répondent à la question **How often** ... ? (À quelle fréquence ... ?) : « How often do you watch TV ? — Sometimes. »",
+            "**Place de l’adverbe** : il se met **avant le verbe principal** : « She **always** wakes up early. » Mais il se met **après le verbe to be** : « She **is always** on time. » « They **are never** late. » Avec **sometimes**, on peut aussi le mettre au début de la phrase : « **Sometimes**, I walk to school. » **Never** a déjà un sens négatif : on ne dit pas « I don’t never go ». On dit « I **never** go to school by car. »",
+            "On précise aussi la fréquence avec des expressions : **every day** (tous les jours), **every morning** (tous les matins), **once a week** (une fois par semaine), **twice a week** (deux fois par semaine), **on Sundays** (le dimanche). « We have thieboudienne **once a week**. » « I play football **twice a week**. » « The market is open **every day**. » Ces expressions se placent à la fin de la phrase."
+          ],
+          "attention": "Méthode et pièges fréquents : l’adverbe se place avant le verbe (« I always do »), mais après to be (« She is always late »). N’employez jamais « don’t » avec never : never est déjà négatif. Gardez le -s à la 3e personne : « He never eats », non « He never eat ».",
+          "tableau": {
+            "titre": "Les adverbes de fréquence",
+            "headers": [
+              "Adverbe",
+              "Sens",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "always",
+                "toujours",
+                "She always wakes up at 6:30."
+              ],
+              [
+                "usually / often",
+                "d’habitude / souvent",
+                "We often play football."
+              ],
+              [
+                "sometimes",
+                "parfois",
+                "Sometimes, I walk to school."
+              ],
+              [
+                "never",
+                "jamais",
+                "He never eats sweets."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Relier ses phrases : and, but, then",
+          "contenu": [
+            "Pour rendre un récit fluide, on emploie des mots de liaison : **and** (et), **but** (mais), **then** (puis, ensuite), **after that** (après cela), **first** (d’abord), **finally** (enfin) et **because** (parce que). « I get up at six **and** I wash. **Then** I have breakfast. **After that**, I go to school. » « I like football **but** I don’t like basketball. » « I go to bed early **because** I get up at six. »",
+            "Pour parler d’un jour particulier, on précise le jour : « **On Saturday**, I don’t go to school. I help my mother and I play with my friends. » « **On Sunday**, we visit my grandmother in Thiès. » On compare aussi deux journées : « Awa **gets up** at six, **but** her brother **gets up** at seven. » Attention à la 3e personne dans les deux parties de la phrase.",
+            "Pour parler d’un travail à la maison, on dit : « I **help** my mother with the housework. » (J’aide ma mère aux travaux ménagers.) « I **clean** my room. » « I **go to the market** with my aunt. » Pour dire l’heure de fin des cours : « School **finishes** at five. » On emploie le présent simple parce qu’il s’agit d’un emploi du temps régulier."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Raconter une journée en phrases liées",
+              "enonce": "Racontez la journée de Fatou : lever à six heures, petit déjeuner, école à sept heures trente, devoirs le soir. Elle n’aime pas se coucher tard.",
+              "etapes": [
+                "On emploie le présent simple avec -s à la 3e personne : gets up, has, goes, does.",
+                "On relie avec then, after that, and.",
+                "On précise l’heure avec at et la fréquence avec never."
+              ],
+              "conclusion": "« Fatou gets up at six. Then she has breakfast and she goes to school at seven thirty. In the evening, she does her homework. She never goes to bed late. »"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "La bonne forme du verbe",
+      "enonce": "Complétez : 1) Awa (get up) at six. 2) He (watch) TV at night. 3) She (study) English. 4) Moussa (have) lunch at one.",
+      "corrige_etapes": [
+        "1) gets up : -s à la 3e personne. 2) watches : -es après -ch.",
+        "3) studies : y devient ies après une consonne. 4) has : have devient has.",
+        "On applique la règle de la 3e personne du présent simple."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Do ou does",
+      "enonce": "Complétez et répondez : 1) ... you get up at six ? (oui) 2) ... Fatou go to school by bus ? (non) 3) What time ... they have lunch ?",
+      "corrige_etapes": [
+        "1) Do you get up at six ? — Yes, I do. 2) Does Fatou go to school by bus ? — No, she doesn’t.",
+        "3) What time do they have lunch ? : do avec they.",
+        "On emploie do avec I, you, we, they et does avec he, she, it."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Placer l’adverbe",
+      "enonce": "Placez l’adverbe : 1) I do my homework (always). 2) She is late (never). 3) We play football on Sundays (often).",
+      "corrige_etapes": [
+        "1) I always do my homework : avant le verbe principal.",
+        "2) She is never late : après le verbe to be. 3) We often play football on Sundays : avant le verbe.",
+        "La place change avec to be : l’adverbe vient après."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Corriger les erreurs",
+      "enonce": "Corrigez : 1) She don’t get up early. 2) Does he goes to school ? 3) I make my homework. 4) I don’t never watch TV.",
+      "corrige_etapes": [
+        "1) She doesn’t get up early : doesn’t avec she. 2) Does he go to school ? : sans -s après does.",
+        "3) I do my homework : do, non make. 4) I never watch TV : never est déjà négatif.",
+        "On corrige l’auxiliaire, puis le -s, puis le verbe, puis la double négation."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Poser les questions",
+      "enonce": "Écrivez trois questions pour interroger un correspondant sur sa journée : l’heure du lever, le lieu du déjeuner, la fréquence de la télévision.",
+      "corrige_etapes": [
+        "« What time do you get up ? » « Where do you have lunch ? » « How often do you watch TV ? »",
+        "On emploie do avec you et le verbe sans -s ; chaque question commence par un mot interrogatif.",
+        "Réponse possible : « I get up at six. I have lunch at home. I sometimes watch TV. »"
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Ma journée",
+      "enonce": "Sujet : racontez votre journée ordinaire en huit phrases. Employez le présent simple, deux heures avec at, deux adverbes de fréquence, then ou after that, et une phrase sur un membre de votre famille à la 3e personne.",
+      "corrige_etapes": [
+        "Modèle : « I get up at six thirty. I wash and I have breakfast. Then I go to school at seven thirty. I always do my homework in the evening. I sometimes help my mother. My brother gets up at seven. He never watches TV in the morning. I go to bed at nine. »",
+        "On vérifie : at avec l’heure, always et sometimes bien placés, then, la 3e personne avec -s (gets, watches).",
+        "Le récit suit l’ordre de la journée."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "« I ... up at six. »",
+      "options": [
+        "get",
+        "gets",
+        "getting",
+        "am get"
+      ],
+      "correctIndex": 0,
+      "explanation": "Get avec I."
+    },
+    {
+      "question": "« He ... TV at night. »",
+      "options": [
+        "watch",
+        "watchs",
+        "watches",
+        "watching"
+      ],
+      "correctIndex": 2,
+      "explanation": "Watches : -es après -ch."
+    },
+    {
+      "question": "« She ... English. » (to study)",
+      "options": [
+        "studys",
+        "studies",
+        "studyes",
+        "study"
+      ],
+      "correctIndex": 1,
+      "explanation": "Studies."
+    },
+    {
+      "question": "« ... Moussa go to school by bus ? »",
+      "options": [
+        "Do",
+        "Does",
+        "Is",
+        "Are"
+      ],
+      "correctIndex": 1,
+      "explanation": "Does avec Moussa."
+    },
+    {
+      "question": "Après « does », le verbe :",
+      "options": [
+        "prend -s",
+        "reste sans -s",
+        "prend -ing",
+        "prend -ed"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sans -s."
+    },
+    {
+      "question": "« Always » signifie :",
+      "options": [
+        "jamais",
+        "toujours",
+        "parfois",
+        "souvent"
+      ],
+      "correctIndex": 1,
+      "explanation": "Toujours."
+    },
+    {
+      "question": "Place de l’adverbe avec to be :",
+      "options": [
+        "avant be",
+        "après be",
+        "à la fin",
+        "jamais"
+      ],
+      "correctIndex": 1,
+      "explanation": "She is always late."
+    },
+    {
+      "question": "« I ... homework. » :",
+      "options": [
+        "make my",
+        "do my",
+        "put my",
+        "take my"
+      ],
+      "correctIndex": 1,
+      "explanation": "Do my homework."
+    },
+    {
+      "question": "« The morning » avec la préposition :",
+      "options": [
+        "at the morning",
+        "in the morning",
+        "on the morning",
+        "to the morning"
+      ],
+      "correctIndex": 1,
+      "explanation": "In the morning."
+    },
+    {
+      "question": "« At » s’emploie avec :",
+      "options": [
+        "un jour",
+        "une heure",
+        "un mois",
+        "une saison"
+      ],
+      "correctIndex": 1,
+      "explanation": "At six o’clock."
+    },
+    {
+      "question": "Phrase correcte :",
+      "options": [
+        "I don’t never go.",
+        "I never go.",
+        "I never don’t go.",
+        "I no never go."
+      ],
+      "correctIndex": 1,
+      "explanation": "Never est déjà négatif."
+    }
+  ],
+  "fiche_memo": [
+    "Présent simple : -s à la 3e personne ; -es après ch, sh, s, x, o ; y devient ies ; have devient has.",
+    "Question : Do… ? (I, you, we, they) Does… ? (he, she, it) ; après does, pas de -s.",
+    "Adverbes : always, usually, often, sometimes, never.",
+    "Place : avant le verbe, mais après to be.",
+    "At six o’clock, in the morning, at night, on Sundays.",
+    "Liaison : and, but, then, after that, because."
+  ],
+  "lexique": [
+    {
+      "terme": "Get up",
+      "definition": "Se lever."
+    },
+    {
+      "terme": "Homework",
+      "definition": "Devoirs."
+    },
+    {
+      "terme": "Always",
+      "definition": "Toujours."
+    },
+    {
+      "terme": "Never",
+      "definition": "Jamais."
+    },
+    {
+      "terme": "Sometimes",
+      "definition": "Parfois."
+    },
+    {
+      "terme": "Every day",
+      "definition": "Tous les jours."
+    },
+    {
+      "terme": "Then",
+      "definition": "Puis."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Règle",
+      "front": "Verbe à la 3e personne ?",
+      "back": "On ajoute -s ou -es."
+    },
+    {
+      "tag": "Règle",
+      "front": "Après does, le verbe ?",
+      "back": "Reste sans -s."
+    },
+    {
+      "tag": "Mot",
+      "front": "Que signifie never ?",
+      "back": "Jamais."
+    },
+    {
+      "tag": "Règle",
+      "front": "Place de always avec to be ?",
+      "back": "Après be : She is always late."
+    },
+    {
+      "tag": "Formule",
+      "front": "Comment demander l’heure du lever ?",
+      "back": "What time do you get up ?"
+    },
+    {
+      "tag": "Piège",
+      "front": "I don’t never ?",
+      "back": "Non : I never go."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : La famille, la maison et la vie de tous les jours",
+  "resume_court": "Raconter sa journée d’élève au présent simple, dire l’heure des actions avec at, employer les adverbes de fréquence always, usually, often, sometimes et never à la bonne place, poser des questions avec do et does, et relier ses phrases avec and, but et then.",
+  "schemas": [
+    {
+      "id": "6a-09-journee",
+      "titre": "Schéma : ma journée et les adverbes de fréquence",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la journée : les actions habituelles dans l’ordre, les adverbes de fréquence de always à never, et la place de l’adverbe avant le verbe\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Ma journée : le présent simple et la fréquence</text>\n  <rect x=\"20\" y=\"40\" width=\"160\" height=\"90\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"100\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Le matin</text><text x=\"100\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">I get up at 6:30.</text><text x=\"100\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">I have breakfast.</text>\n  <line x1=\"184\" y1=\"85\" x2=\"200\" y2=\"85\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"200,77 214,85 200,93\" fill=\"#0F172A\"/>\n  <rect x=\"218\" y=\"40\" width=\"160\" height=\"90\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"298\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">À l’école</text><text x=\"298\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">I go to school.</text><text x=\"298\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">I study maths.</text>\n  <line x1=\"382\" y1=\"85\" x2=\"398\" y2=\"85\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"398,77 412,85 398,93\" fill=\"#0F172A\"/>\n  <rect x=\"416\" y=\"40\" width=\"160\" height=\"90\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"496\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Le soir</text><text x=\"496\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">I do my homework.</text><text x=\"496\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">I go to bed at 9.</text>\n  <rect x=\"20\" y=\"150\" width=\"680\" height=\"134\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les adverbes de fréquence</text>\n  <text x=\"110\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">always</text><text x=\"250\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">usually</text><text x=\"390\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">sometimes</text><text x=\"530\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">never</text>\n  <text x=\"110\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">toujours</text><text x=\"250\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">d’habitude</text><text x=\"390\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">parfois</text><text x=\"530\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">jamais</text>\n  <text x=\"360\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">L’adverbe se place avant le verbe : I always do my homework.</text><text x=\"360\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Mais après to be : She is always late.</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Le présent simple décrit les actions de la journée dans l’ordre."
+        },
+        {
+          "num": 2,
+          "label": "Always, usually, sometimes et never indiquent la fréquence."
+        },
+        {
+          "num": 3,
+          "label": "L’adverbe se place avant le verbe, mais après to be."
+        }
+      ]
+    }
+  ]
+}
