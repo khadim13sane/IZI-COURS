@@ -297,6 +297,20 @@
         "Conclusion : la nature du sol (sable, argile, humus) détermine sa capacité à retenir l'eau et les cultures possibles."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Approfondissement",
+      "titre": "Un sol de champ de mil près de Diourbel",
+      "enonce": "Un élève prélève $300$ g de terre dans un champ de mil près de Diourbel. Après décantation dans un bocal d'eau, il sépare et pèse : $240$ g de sable, $45$ g d'argile et de limon, $15$ g d'humus (valeurs choisies pour l'exercice). 1) Vérifie que la somme est égale à $300$ g. 2) Calcule le pourcentage de chaque constituant. 3) De quel type de sol s'agit-il et comment l'eau y circule-t-elle ? 4) Donne deux moyens de l'améliorer.",
+      "corrige_etapes": [
+        "1) $240 + 45 + 15 = 300$ g : la somme est bien $300$ g.",
+        "2) Sable : $\\frac{240}{300} \\times 100 = 80\\,\\%$. Argile et limon : $\\frac{45}{300} \\times 100 = 15\\,\\%$. Humus : $\\frac{15}{300} \\times 100 = 5\\,\\%$.",
+        "3) C'est un sol sableux, pauvre en humus : l'eau s'infiltre très vite et le sol retient mal l'eau et les éléments nutritifs.",
+        "4) On peut apporter du fumier ou du compost pour augmenter l'humus, laisser le sol en jachère ou planter des arbres comme le kad, dont les feuilles fertilisent le sol."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

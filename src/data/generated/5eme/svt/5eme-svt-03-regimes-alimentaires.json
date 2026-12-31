@@ -299,6 +299,20 @@
         "Conclusion : la dentition renseigne sur le régime alimentaire d'un animal."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Application",
+      "titre": "Les oiseaux du Djoudj et leur bec",
+      "enonce": "Dans le parc national des oiseaux du Djoudj, près de Saint-Louis, on observe : le pélican blanc, qui a un bec à poche pour pêcher ; le canard, qui a un bec plat qui filtre l'eau et la vase ; l'aigle pêcheur, qui a un bec crochu. 1) Associe chaque oiseau à son régime (piscivore, zoophage ou mangeur de petits animaux et de graines de l'eau) en t'appuyant sur la forme du bec. 2) Un pélican mange environ $1{,}5$ kg de poisson par jour (valeur choisie pour l'exercice). Combien de poisson mangent $2\\,000$ pélicans en un jour ? Donne la réponse en kg puis en tonnes. 3) Même question pour une période de $30$ jours. 4) Un pélican est-il phytophage, zoophage ou omnivore ? Justifie.",
+      "corrige_etapes": [
+        "1) Le pélican, avec son bec à poche, attrape des poissons : il est piscivore. L'aigle pêcheur, avec son bec crochu, déchire ses proies : c'est un zoophage. Le canard, avec son bec plat qui filtre, se nourrit de petits animaux et de graines trouvés dans l'eau et la vase.",
+        "2) $2\\,000 \\times 1{,}5 = 3\\,000$ kg, soit $3$ tonnes de poisson par jour.",
+        "3) $3 \\times 30 = 90$ tonnes de poisson en $30$ jours.",
+        "4) Le pélican est zoophage : il ne mange que des animaux (des poissons), donc un piscivore est un zoophage."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [
