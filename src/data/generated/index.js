@@ -52666,6 +52666,21 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": false,
         "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "The price of onions at the market",
+        "enonce": "Voici l'évolution du prix d'un kilo d'oignons sur un marché de Dakar (valeurs choisies pour l'exercice) :\n- Janvier : $400$ FCFA\n- Février : $300$ FCFA\n- Mars : $300$ FCFA\n- Avril : $450$ FCFA\n1) Complétez avec rose, fell ou remained stable : a) Between January and February, the price ... . b) Between February and March, the price ... . c) Between March and April, the price ... .\n2) Calculez la variation en FCFA puis en pourcentage : a) de janvier à février ; b) de mars à avril.\n3) Rédigez en anglais un petit texte de trois phrases qui décrit le tableau, avec from ... to ... et au moins deux verbes d'évolution.\n4) Proposez en français une raison possible pour laquelle le prix a baissé en février.",
+        "corrige_etapes": [
+          "1) a) fell (de $400$ à $300$) ; b) remained stable ($300$ puis $300$) ; c) rose (de $300$ à $450$).",
+          "2) a) $300 - 400 = -100$ FCFA, soit $-\\dfrac{100}{400} = -0{,}25$, donc une baisse de $25\\ \\%$. b) $450 - 300 = +150$ FCFA, soit $\\dfrac{150}{300} = 0{,}50$, donc une hausse de $50\\ \\%$.",
+          "3) Proposition : « In January, a kilo of onions cost 400 CFA francs. The price fell from 400 to 300 CFA francs in February and remained stable in March. In April, it rose to 450 CFA francs. »",
+          "Contrôle : verbes d'évolution au prétérit (fell, remained, rose), from ... to ..., chiffres exacts.",
+          "4) Une raison possible : l'arrivée de la récolte d'oignons des Niayes sur le marché augmente l'offre, donc les prix baissent ; l'offre est plus faible plus tard dans la saison, donc les prix remontent.",
+          "Tout texte exact qui emploie ces structures est accepté."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -54703,6 +54718,21 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": false,
         "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "At the health post in Kolda",
+        "enonce": "Lisez ce dialogue entre une infirmière (Nurse) et une jeune fille, Awa, dans un poste de santé de Kolda.\nNurse: Good morning. What's the matter?\nAwa: I have had a high fever and chills for two days, and I feel very tired.\nNurse: Do you sleep under a mosquito net?\nAwa: No, we don't have one at home.\nNurse: I think you may have malaria. I will do a quick test. You should drink plenty of water and rest. You must take the treatment for three days, and you mustn't stop when you feel better.\nAwa: Thank you. How can I protect my family?\nNurse: You should sleep under a treated net every night, and you must empty the stagnant water around your house.\n1) Relevez les symptômes d'Awa.\n2) Complétez avec should, must ou mustn't : a) You ... sleep under a treated net every night. b) You ... stop the treatment before the end. c) You ... take the medicine for three days.\n3) Pourquoi l'infirmière dit-elle « I have had ... for two days » et non « I had » ? Nommez le temps utilisé et la règle.\n4) Rédigez en anglais deux conseils que vous donneriez à un voisin dont l'enfant a de la fièvre.",
+        "corrige_etapes": [
+          "1) Les symptômes d'Awa sont : a high fever, chills et tiredness (elle se sent très fatiguée).",
+          "2) a) should (conseil) ; b) mustn't (interdiction : il ne faut pas arrêter le traitement) ; c) must (obligation : il faut prendre le médicament).",
+          "3) C'est le present perfect (have/has + participe passé) avec for + durée : l'action a commencé dans le passé et continue jusqu'à maintenant. On emploie for avec une durée (for two days) et since avec un point de départ (since Monday).",
+          "4) Proposition : « You should take her to the health post as soon as possible. She must drink plenty of water, and you mustn't wait for the fever to go away. »",
+          "Contrôle : should ou must suivi de la base verbale (sans to), mustn't pour l'interdiction, phrases correctes et sans fausse information médicale.",
+          "Tout conseil cohérent qui respecte ces structures est accepté."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
