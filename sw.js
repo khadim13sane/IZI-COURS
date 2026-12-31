@@ -21,6 +21,7 @@ const ASSETS = [
   './styles/admin.css',
   './src/views/dashboardView.js',
   './styles/mobile.css',
+  './styles/buttons.css',
   './src/styles/landing/tokens.css',
   './src/styles/landing/landing.css',
   './src/styles/landing/animations.css',
