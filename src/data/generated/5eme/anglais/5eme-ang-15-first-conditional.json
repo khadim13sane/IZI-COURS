@@ -1,0 +1,486 @@
+{
+  "id": "5eme-ang-15-first-conditional",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 15,
+  "titre_chapitre": "If it rains… : the first conditional and polite requests",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Former une phrase avec if + présent simple, will + verbe.",
+    "Ne jamais employer will après if.",
+    "Poser une demande polie avec can, could et would you mind.",
+    "Répondre poliment à une demande."
+  ],
+  "prerequis": [
+    "Connaître le présent simple.",
+    "Connaître will pour le futur."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Which sentence is correct?",
+      "options": [
+        "If it will rain, we stay.",
+        "If it rains, we will stay.",
+        "If it rained, we will stay.",
+        "If it rains, we stay will."
+      ],
+      "correctIndex": 1,
+      "explanation": "If + présent simple, will + verbe."
+    },
+    {
+      "question": "Which request is the most polite?",
+      "options": [
+        "Open the door.",
+        "Can you open the door?",
+        "Could you open the door, please?",
+        "You open the door."
+      ],
+      "correctIndex": 2,
+      "explanation": "Could you … please est plus poli."
+    },
+    {
+      "question": "« If I ... money, I will buy a book. »",
+      "options": [
+        "will have",
+        "have",
+        "had",
+        "having"
+      ],
+      "correctIndex": 1,
+      "explanation": "Après if : présent simple."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "La condition possible : if + présent simple",
+      "introduction": [
+        "Au Sénégal, l’hivernage décide de beaucoup de choses : si la pluie tombe, les rues de Pikine s’inondent et le match est reporté. L’anglais exprime ce genre de condition possible avec le premier conditionnel : **if** + présent simple dans la proposition de condition, **will** + verbe de base dans la proposition de résultat."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "La structure",
+          "contenu": [
+            "Le **premier conditionnel** parle d’une situation **possible**, dans le présent ou le futur : « **If** it rains tomorrow, we **will** stay at home. » (S’il pleut demain, nous resterons à la maison.) La proposition avec if donne la condition ; la proposition avec will donne le résultat.",
+            "On peut inverser l’ordre des deux propositions. Quand if vient au début, on met une virgule : « If you study, you will pass the exam. » Quand if vient au milieu, on n’en met pas : « You will pass the exam **if** you study. » Le sens ne change pas.",
+            "Le point le plus important est le temps du verbe : après **if**, on emploie le **présent simple**, même si l’on parle de demain. On dit « If it rains tomorrow » et jamais « If it will rain tomorrow ». En français, on a la même logique : « S’il pleut demain » et non « s’il pleuvra »."
+          ],
+          "attention": "Méthode et pièges fréquents : on n’emploie jamais will dans la proposition avec if : « If I will go » est faux, on écrit « If I go ». Après will, on met le verbe sans to : « I will go », non « I will to go ». Enfin, la virgule n’est utile que lorsque la phrase commence par if.",
+          "tableau": {
+            "titre": "Condition et résultat",
+            "headers": [
+              "Proposition",
+              "Temps",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Condition (if)",
+                "présent simple",
+                "If Awa studies hard,"
+              ],
+              [
+                "Résultat",
+                "will + verbe de base",
+                "she will pass the BFEM."
+              ],
+              [
+                "Négation du résultat",
+                "will not (won’t) + verbe",
+                "If it rains, we won’t play."
+              ],
+              [
+                "Question",
+                "Will + sujet + verbe ?",
+                "Will you come if I invite you ?"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Des exemples de la vie quotidienne",
+          "contenu": [
+            "Voici des phrases utiles : « If I finish my homework, I will watch the match on TV. » « If we take a car rapide, we will arrive in Dakar before noon. » « If you drink bissap, you will feel better. » « If my sister gets a good mark, my mother will be happy. »",
+            "Pour une négation, on place la négation dans la bonne proposition : « If you don’t hurry, you will miss the bus. » (si tu ne te dépêches pas) ou « If you hurry, you won’t miss the bus. » Pour poser une question : « What will you do if you fail the exam ? » (Que feras-tu si tu échoues ?) Le verbe après if reste au présent simple : « if you fail ».",
+            "Dans la proposition de résultat, on peut aussi employer un impératif ou **can** : « If you are hungry, eat some rice. » « If you have time, you can visit Gorée. » Il faut distinguer **if** (une possibilité, on ne sait pas si cela arrivera) et **when** (une certitude) : « When I get home, I will call you » (je rentrerai sûrement) et « If I get home early, I will call you » (peut-être).",
+            "On peut remplacer **if … not** par **unless** (à moins que) : « Unless you hurry, you will miss the bus. » signifie « If you don’t hurry, you will miss the bus. » Après unless, on met un verbe affirmatif au présent simple. Il ne faut pas employer deux négations : « Unless you don’t hurry » est faux."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Former une phrase",
+              "enonce": "Reliez par if : « Moussa works hard. He passes the exam. »",
+              "etapes": [
+                "La condition est « Moussa works hard » : présent simple après if.",
+                "Le résultat est « he passes the exam » : will + verbe de base.",
+                "On met une virgule entre les deux propositions."
+              ],
+              "conclusion": "« If Moussa works hard, he will pass the exam. »"
+            }
+          ]
+        }
+      ],
+      "schema_ids": [
+        "5a-15-conditionnel"
+      ]
+    },
+    {
+      "titre": "Les demandes polies",
+      "introduction": [
+        "En classe, au marché ou à la maison, demander un service avec politesse est essentiel. L’anglais emploie les verbes modaux **can**, **could** et la formule **would you mind**."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Can you, Could you, Would you mind",
+          "contenu": [
+            "**Can you … ?** est la forme simple et courante, surtout entre amis ou en famille : « Can you pass me the water, please ? » **Could you … ?** est plus poli : « Could you open the window, please ? » On l’emploie avec un adulte, un professeur ou un inconnu.",
+            "**Would you mind + verbe en -ing ?** est la formule la plus polie : « Would you mind opening the window ? » (Cela vous dérangerait-il d’ouvrir la fenêtre ?). Après mind, le verbe se termine en **-ing**. Pour accepter, on répond « No, not at all. » ou « Of course not. » : on dit **non** parce que la question est « cela vous dérange-t-il ? ». Pour refuser, on dit « I’m sorry, but … ».",
+            "D’autres formules polies sont utiles : « **May I** come in, please ? » (pour demander l’autorisation à un professeur), « **I would like** a glass of water, please » (je voudrais), « **Excuse me**, where is the post office ? » pour attirer l’attention. Un ordre sec comme « Give me the book ! » paraît impoli en anglais ; on le transforme toujours en question : « Could you give me the book, please ? »",
+            "Le mot **please** rend la demande plus aimable ; on le place à la fin ou après le sujet : « Could you please help me ? » Pour demander la permission pour soi-même, on utilise **Can I … ?** ou **Could I … ?** : « Could I borrow your pen, please ? »"
+          ],
+          "attention": "Méthode et pièges fréquents : après Can you et Could you, on met le verbe sans to : « Could you help me ? ». Après Would you mind, on met le verbe en -ing : « Would you mind helping me ? ». Et pour accepter une demande avec Would you mind, on répond « No, not at all », car « yes » voudrait dire que cela dérange.",
+          "tableau": {
+            "titre": "Les niveaux de politesse",
+            "headers": [
+              "Formule",
+              "Niveau",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Can you … ?",
+                "simple, amical",
+                "Can you help me ?"
+              ],
+              [
+                "Could you … ?",
+                "poli",
+                "Could you repeat, please ?"
+              ],
+              [
+                "Would you mind + V-ing ?",
+                "très poli",
+                "Would you mind waiting ?"
+              ],
+              [
+                "Could I … ?",
+                "permission",
+                "Could I use your phone ?"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Un dialogue modèle",
+          "contenu": [
+            "Voici un dialogue au marché de Sandaga. Le client : « Excuse me, could you tell me the price of these mangoes ? » La vendeuse : « Of course. They are five hundred francs a kilo. » Le client : « Would you mind giving me two kilos, please ? » La vendeuse : « No, not at all. Here you are. » Le client : « Thank you very much. If I come tomorrow, will you have papayas ? » La vendeuse : « Yes, if the truck arrives early ! »",
+            "Ce dialogue combine les deux notions du chapitre : des demandes polies et un premier conditionnel. Pour la rédaction, retenez qu’une bonne demande contient une formule polie, **please** et un remerciement à la fin : « Thank you » ou « Thanks a lot »."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Compléter avec le bon temps",
+      "enonce": "Complétez : 1) If it (rain) tomorrow, we (stay) at home. 2) If you (study), you (pass) the exam. 3) If Awa (be) late, the teacher (be) angry.",
+      "corrige_etapes": [
+        "1) If it rains tomorrow, we will stay at home.",
+        "2) If you study, you will pass the exam. 3) If Awa is late, the teacher will be angry.",
+        "Après if : présent simple ; dans le résultat : will + verbe de base."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Corriger les erreurs",
+      "enonce": "Corrigez : 1) If it will rain, I will take an umbrella. 2) If I will see him, I will tell him. 3) If you will hurry, you won’t be late.",
+      "corrige_etapes": [
+        "1) If it rains, I will take an umbrella.",
+        "2) If I see him, I will tell him. 3) If you hurry, you won’t be late.",
+        "On supprime will dans la proposition avec if et on garde le présent simple."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Rendre la demande polie",
+      "enonce": "Transformez en demande polie avec could you ou would you mind : 1) Open the window. 2) Help me with my homework. 3) Wait for me.",
+      "corrige_etapes": [
+        "1) Could you open the window, please ?",
+        "2) Would you mind helping me with my homework ? 3) Could you wait for me, please ?",
+        "Could you + verbe de base ; Would you mind + verbe en -ing."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Compléter des phrases libres",
+      "enonce": "Terminez chaque phrase avec une idée logique : 1) If I get a good mark, … 2) If it rains on Saturday, … 3) I will be happy if …",
+      "corrige_etapes": [
+        "Modèles : 1) If I get a good mark, my father will buy me a book. 2) If it rains on Saturday, we will stay at home.",
+        "3) I will be happy if we win the match.",
+        "On vérifie que chaque condition est au présent simple et chaque résultat avec will."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Répondre à une demande",
+      "enonce": "Répondez en acceptant puis en refusant poliment : « Would you mind opening the door ? »",
+      "corrige_etapes": [
+        "Pour accepter : « No, not at all. » ou « Of course not. »",
+        "Pour refuser : « I’m sorry, but I’m busy right now. » ou « I’m afraid I can’t. »",
+        "Avec Would you mind, on dit non pour accepter, car la question est « cela vous dérange-t-il ? »."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Dialogue et conditions",
+      "enonce": "Sujet : écrivez un dialogue de huit lignes entre un élève et un professeur. L’élève demande poliment un service (Could you…, Would you mind…) et le professeur répond avec au moins deux phrases au premier conditionnel. Citez un lieu du Sénégal.",
+      "corrige_etapes": [
+        "Modèle : « Excuse me, sir. Could you explain this exercise again ? » « Of course. If you listen carefully, you will understand. » « Would you mind speaking a little slowly ? » « No, not at all. »",
+        "« Thank you. If I finish my homework tonight, will you check it tomorrow ? » « Yes, if you bring it to the CEM of Thiès before eight o’clock. »",
+        "On vérifie : if + présent simple, will + verbe de base, Could you et Would you mind + -ing, please et thank you, un lieu du Sénégal."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "« If it rains, we ... at home. »",
+      "options": [
+        "stay",
+        "will stay",
+        "stayed",
+        "staying"
+      ],
+      "correctIndex": 1,
+      "explanation": "Résultat : will + verbe."
+    },
+    {
+      "question": "Quelle phrase est correcte ?",
+      "options": [
+        "If I will go, I will call you.",
+        "If I go, I will call you.",
+        "If I going, I call you.",
+        "If I go, I calling you."
+      ],
+      "correctIndex": 1,
+      "explanation": "Pas de will après if."
+    },
+    {
+      "question": "« If you study, you ... the exam. »",
+      "options": [
+        "pass",
+        "will pass",
+        "passed",
+        "passing"
+      ],
+      "correctIndex": 1,
+      "explanation": "Will pass."
+    },
+    {
+      "question": "Quelle demande est la plus polie ?",
+      "options": [
+        "Open the door.",
+        "Can you open the door ?",
+        "Would you mind opening the door ?",
+        "You open the door."
+      ],
+      "correctIndex": 2,
+      "explanation": "Would you mind est très poli."
+    },
+    {
+      "question": "« Would you mind helping me ? » Pour accepter, on répond :",
+      "options": [
+        "Yes, I mind.",
+        "No, not at all.",
+        "Yes, of course.",
+        "I mind not."
+      ],
+      "correctIndex": 1,
+      "explanation": "No, not at all."
+    },
+    {
+      "question": "Après « Would you mind », le verbe est :",
+      "options": [
+        "à l’infinitif avec to",
+        "en -ing",
+        "au passé",
+        "au futur"
+      ],
+      "correctIndex": 1,
+      "explanation": "Would you mind + V-ing."
+    },
+    {
+      "question": "« Unless you hurry » signifie :",
+      "options": [
+        "si tu te dépêches",
+        "si tu ne te dépêches pas",
+        "parce que tu te dépêches",
+        "quand tu te dépêches"
+      ],
+      "correctIndex": 1,
+      "explanation": "Unless = if … not."
+    },
+    {
+      "question": "Quelle phrase est correcte ?",
+      "options": [
+        "If I will see him, I tell him.",
+        "If I see him, I will tell him.",
+        "If I saw him, I will tell him.",
+        "If I see him, I will to tell him."
+      ],
+      "correctIndex": 1,
+      "explanation": "If + présent, will + base."
+    },
+    {
+      "question": "« Could you repeat, please ? » est :",
+      "options": [
+        "une règle de grammaire",
+        "une demande polie",
+        "un ordre",
+        "une question de temps"
+      ],
+      "correctIndex": 1,
+      "explanation": "Could you : demande polie."
+    },
+    {
+      "question": "Où met-on la virgule ?",
+      "options": [
+        "Si if est au début",
+        "Si if est au milieu",
+        "Jamais",
+        "Toujours"
+      ],
+      "correctIndex": 0,
+      "explanation": "Virgule quand la phrase commence par if."
+    },
+    {
+      "question": "« If it ... tomorrow, we won’t play. »",
+      "options": [
+        "will rain",
+        "rains",
+        "rained",
+        "raining"
+      ],
+      "correctIndex": 1,
+      "explanation": "Présent simple après if."
+    }
+  ],
+  "fiche_memo": [
+    "If + présent simple, will + verbe de base.",
+    "Jamais will juste après if.",
+    "If peut être au début (virgule) ou au milieu (pas de virgule).",
+    "Unless = if … not, suivi d’un verbe affirmatif.",
+    "Can you : simple ; Could you : poli ; Would you mind + V-ing : très poli.",
+    "Pour accepter Would you mind : No, not at all."
+  ],
+  "lexique": [
+    {
+      "terme": "Condition",
+      "definition": "Condition, hypothèse."
+    },
+    {
+      "terme": "Unless",
+      "definition": "À moins que, sauf si."
+    },
+    {
+      "terme": "Mind",
+      "definition": "Gêner, déranger."
+    },
+    {
+      "terme": "Borrow",
+      "definition": "Emprunter."
+    },
+    {
+      "terme": "Request",
+      "definition": "Demande."
+    },
+    {
+      "terme": "Polite",
+      "definition": "Poli."
+    },
+    {
+      "terme": "Refuse",
+      "definition": "Refuser."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Règle",
+      "front": "Quel temps après if ?",
+      "back": "Le présent simple."
+    },
+    {
+      "tag": "Règle",
+      "front": "Quelle forme pour le résultat ?",
+      "back": "Will + verbe de base."
+    },
+    {
+      "tag": "Piège",
+      "front": "Peut-on dire If I will go ?",
+      "back": "Non : If I go."
+    },
+    {
+      "tag": "Mot",
+      "front": "Que signifie unless ?",
+      "back": "À moins que, if … not."
+    },
+    {
+      "tag": "Règle",
+      "front": "Verbe après Would you mind ?",
+      "back": "Un verbe en -ing."
+    },
+    {
+      "tag": "Formule",
+      "front": "Comment accepter Would you mind ?",
+      "back": "No, not at all."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 5 : Se déplacer, décrire et rapporter",
+  "resume_court": "Exprimer une condition possible avec if + présent simple, will + verbe de base, puis formuler des demandes polies avec Can you, Could you et Would you mind, en s’appuyant sur des situations de la vie quotidienne au Sénégal.",
+  "schemas": [
+    {
+      "id": "5a-15-conditionnel",
+      "titre": "Schéma : le premier conditionnel et les demandes polies",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la condition réelle : la proposition if au présent simple suivie de will et du verbe, et trois formules de demande polie Can you, Could you et Would you mind\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">If + présent simple, will + verbe</text>\n  <rect x=\"20\" y=\"40\" width=\"300\" height=\"100\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"170\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Condition : IF</text><text x=\"170\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">If + présent simple</text>\n  <text x=\"170\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">If it rains tomorrow,</text>\n  <line x1=\"326\" y1=\"90\" x2=\"380\" y2=\"90\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"380,82 394,90 380,98\" fill=\"#0F172A\"/>\n  <rect x=\"400\" y=\"40\" width=\"300\" height=\"100\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"550\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Résultat : WILL</text><text x=\"550\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">will + verbe de base</text>\n  <text x=\"550\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">we will stay at home.</text>\n  <text x=\"360\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" fill=\"#E85D3F\" font-weight=\"700\">jamais « will » après if : If I will go est faux</text>\n  <rect x=\"20\" y=\"182\" width=\"680\" height=\"104\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Demandes polies</text>\n  <text x=\"130\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Can you … ?</text><text x=\"360\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Could you … ?</text><text x=\"590\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Would you mind + V-ing ?</text>\n  <text x=\"130\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">simple, entre amis</text><text x=\"360\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">plus poli</text><text x=\"590\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">très poli</text>\n  <text x=\"360\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Could you open the window, please ?</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "If est suivi du présent simple ; le résultat se construit avec will + verbe de base."
+        },
+        {
+          "num": 2,
+          "label": "On n’emploie jamais will juste après if."
+        },
+        {
+          "num": 3,
+          "label": "Can you est simple, Could you est poli et Would you mind + V-ing est très poli."
+        }
+      ]
+    }
+  ]
+}

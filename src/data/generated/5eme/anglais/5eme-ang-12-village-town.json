@@ -1,0 +1,480 @@
+{
+  "id": "5eme-ang-12-village-town",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 12,
+  "titre_chapitre": "Village and town : comparing",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Décrire la ville et le village avec le bon vocabulaire.",
+    "Former le comparatif de supériorité et d’égalité.",
+    "Former le superlatif et les irréguliers good / bad.",
+    "Rédiger un paragraphe qui compare."
+  ],
+  "prerequis": [
+    "Connaître les adjectifs courants.",
+    "Connaître be et le présent simple."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Which form is correct?",
+      "options": [
+        "more big than",
+        "bigger than",
+        "more bigger than",
+        "biger than"
+      ],
+      "correctIndex": 1,
+      "explanation": "Adjectif court : -er than."
+    },
+    {
+      "question": "What is the superlative of « good » ?",
+      "options": [
+        "goodest",
+        "the most good",
+        "the best",
+        "the better"
+      ],
+      "correctIndex": 2,
+      "explanation": "Good est irrégulier : better, the best."
+    },
+    {
+      "question": "« Thiès is not as big as Dakar » means:",
+      "options": [
+        "Thiès est plus grande.",
+        "Thiès est moins grande.",
+        "Thiès est aussi grande.",
+        "Dakar n’existe pas."
+      ],
+      "correctIndex": 1,
+      "explanation": "Not as … as : infériorité."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "La ville et le village",
+      "introduction": [
+        "Beaucoup de familles sénégalaises vivent entre deux mondes : la capitale, où l’on étudie ou travaille, et le village, où l’on passe les vacances. Comparer les deux est un sujet de rédaction classique et le cadre idéal pour apprendre les comparatifs."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Le vocabulaire",
+          "contenu": [
+            "En **ville** (town ou city), on trouve de grands immeubles (**tall buildings**), des hôpitaux, des universités, des magasins, des restaurants, et beaucoup de circulation : **traffic jams** (embouteillages). La ville est souvent **noisy** (bruyante), **crowded** (bondée) et **polluted** (polluée), mais elle offre beaucoup d’emplois (**jobs**) et d’écoles.",
+            "Au **village** (village ou countryside), l’air est pur, la vie est **quiet** (calme), **peaceful** (paisible) et **clean** (propre). On y cultive la terre (**farming**), on élève des animaux et tout le monde se connaît (**everybody knows everybody**). Mais il y a moins de services : **fewer hospitals**, **fewer shops**, et parfois peu d’électricité."
+          ],
+          "tableau": {
+            "titre": "Ville et village",
+            "headers": [
+              "Thème",
+              "En ville",
+              "Au village"
+            ],
+            "rows": [
+              [
+                "Bruit",
+                "noisy, busy",
+                "quiet, peaceful"
+              ],
+              [
+                "Population",
+                "crowded",
+                "small, friendly"
+              ],
+              [
+                "Air",
+                "polluted",
+                "clean, fresh"
+              ],
+              [
+                "Services",
+                "hospitals, universities, shops",
+                "few services"
+              ],
+              [
+                "Travail",
+                "offices, factories, markets",
+                "farming, fishing"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "5a-12-comparer"
+      ]
+    },
+    {
+      "titre": "Comparatif et superlatif",
+      "introduction": [
+        "Pour comparer deux lieux, on emploie le comparatif ; pour en distinguer un parmi plusieurs, le superlatif. Les règles dépendent de la longueur de l’adjectif."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Le comparatif de supériorité",
+          "contenu": [
+            "Pour les adjectifs **courts** (une syllabe), on ajoute **-er** et on emploie **than** : « big → **bigger than** », « quiet → **quieter than** », « old → **older than** ». Si l’adjectif se termine par **-y**, le y devient -ier : « noisy → **noisier than** », « busy → **busier than** ». Si l’adjectif se termine par voyelle courte + consonne, on double la consonne : big → bigger, hot → hotter.",
+            "Pour les adjectifs **longs** (deux syllabes ou plus), on place **more** devant : « peaceful → **more peaceful than** », « modern → **more modern than** », « expensive → **more expensive than** ». Exemple : « Dakar is **more crowded than** a village. »",
+            "Les adjectifs de **deux syllabes en -y** suivent la règle des courts (noisy, busy, happy, easy), tandis que les autres adjectifs de deux syllabes prennent more (modern, famous, careful). Certains admettent les deux formes (quiet : quieter ou more quiet). En cas de doute à l’examen, on choisit more pour un adjectif de trois syllabes ou plus et -er pour une syllabe."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Le superlatif et les irréguliers",
+          "contenu": [
+            "Le **superlatif** distingue un élément parmi plusieurs. Pour un adjectif court, on ajoute **-est** : « the **biggest** city », « the **quietest** village ». Pour un adjectif long, on emploie **the most** : « the **most peaceful** place », « the **most expensive** market ». On place toujours **the** devant le superlatif.",
+            "Deux adjectifs sont **irréguliers** : **good → better → the best** et **bad → worse → the worst**. Aussi : far → farther (ou further) → the farthest. « Dakar has **better** hospitals than my village. » « This is **the worst** traffic jam of the year. » Après un superlatif, on emploie souvent **in** : « the biggest city **in** Senegal ».",
+            "On peut renforcer un comparatif avec **much** ou **a lot** : « Dakar is **much bigger** than Thiès. » « The village is **a lot quieter**. » On peut aussi l’atténuer avec **a bit** ou **slightly** : « Kaolack is **a bit smaller** than Thiès. » Enfin, la construction **the + comparatif, the + comparatif** exprime une progression : « **The bigger** the city, **the noisier** it is. »"
+          ]
+        },
+        {
+          "numero": "2.3",
+          "titre": "Égalité et infériorité",
+          "contenu": [
+            "Pour dire « aussi… que », on emploie **as + adjectif + as** : « Thiès is **as old as** Kaolack. » Pour l’infériorité, on emploie **not as + adjectif + as** : « Thiès is **not as big as** Dakar. » On peut aussi dire **less + adjectif long + than** : « The village is **less crowded than** the city. » Dans ces constructions, l’adjectif reste à sa forme de base."
+          ],
+          "attention": "Méthode et pièges fréquents : on ne mélange jamais more et -er (bigger than, jamais more bigger than). N’oubliez pas the devant un superlatif (the biggest, the most peaceful). Pour comparer, on emploie than, et non « that » ni « as ». Les irréguliers good et bad ne suivent pas la règle : better et worse, jamais « gooder » ni « more bad ». Et pour l’égalité, l’adjectif reste à la forme de base : as big as, jamais as bigger as."
+        }
+      ]
+    },
+    {
+      "titre": "Rédiger un paragraphe comparatif",
+      "introduction": [
+        "Un paragraphe comparatif oppose les avantages et les inconvénients de deux lieux. Il combine le vocabulaire de la première partie et les structures de la deuxième."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Comparer Dakar et un village",
+          "contenu": [
+            "Voici un modèle : « Dakar is **noisier** and **more crowded than** a village, but it has **better** schools and **bigger** hospitals. On the other hand, my grandfather’s village near Kaolack is **cleaner**, **quieter** and **the most peaceful** place to spend the holidays. Life is **not as expensive as** in Dakar, but there are **fewer** jobs. »",
+            "Pour organiser un texte, on emploie des connecteurs : **but** et **however** (mais, cependant), **on the other hand** (d’autre part), **while** (alors que), **both** (les deux), **also** (aussi). « Both places are friendly, but the village is calmer. » On emploie aussi **whereas** (alors que) pour opposer deux faits : « Dakar is crowded, **whereas** the village is empty in the evening. »"
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Former un comparatif",
+              "enonce": "Comparez Dakar et Thiès avec les adjectifs big, crowded et good (pour les écoles de Dakar).",
+              "etapes": [
+                "Big est court : Dakar is bigger than Thiès.",
+                "Crowded est long : Dakar is more crowded than Thiès.",
+                "Good est irrégulier : Dakar has better schools than Thiès."
+              ],
+              "conclusion": "« Dakar is bigger and more crowded than Thiès, and it has better schools. »"
+            }
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Donner son opinion",
+          "contenu": [
+            "Pour conclure, on donne son avis : « I prefer living in the village because it is quieter. » « In my opinion, the city is more exciting than the countryside. » « I think the best place to live is a small town because it has the advantages of both. » On justifie avec **because**.",
+            "Pour l’examen, on prévoit une phrase d’introduction, deux ou trois comparaisons et une conclusion personnelle. On vérifie les formes comparatives, la présence de than et de the, et l’orthographe des adjectifs."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Former le comparatif",
+      "enonce": "Donnez le comparatif : 1) big 2) noisy 3) peaceful 4) good.",
+      "corrige_etapes": [
+        "1) bigger than (on double le g). 2) noisier than (y devient -ier).",
+        "3) more peaceful than (adjectif long). 4) better than (irrégulier).",
+        "Les adjectifs courts prennent -er, les longs prennent more."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Former le superlatif",
+      "enonce": "Donnez le superlatif : 1) quiet 2) crowded 3) bad 4) old.",
+      "corrige_etapes": [
+        "1) the quietest. 2) the most crowded.",
+        "3) the worst (irrégulier). 4) the oldest.",
+        "On n’oublie pas the devant le superlatif."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Égalité et infériorité",
+      "enonce": "Complétez avec as … as ou not as … as : 1) Thiès / old / Kaolack (égalité). 2) Thiès / big / Dakar (infériorité).",
+      "corrige_etapes": [
+        "1) Thiès is as old as Kaolack.",
+        "2) Thiès is not as big as Dakar.",
+        "L’adjectif reste à sa forme de base dans ces constructions."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Corriger les erreurs",
+      "enonce": "Corrigez : 1) more bigger than 2) the most big city 3) gooder than 4) as bigger as.",
+      "corrige_etapes": [
+        "1) bigger than : on ne mélange pas more et -er.",
+        "2) the biggest city : adjectif court, on ajoute -est.",
+        "3) better than : good est irrégulier. 4) as big as : forme de base."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Comparer deux lieux",
+      "enonce": "Écrivez trois phrases comparant Dakar et un village de votre choix avec un comparatif, un superlatif et as … as.",
+      "corrige_etapes": [
+        "Modèle : « Dakar is more crowded than my village. The village is the quietest place I know. My village is not as big as Dakar. »",
+        "On vérifie : more pour l’adjectif long ; the devant le superlatif ; as … as avec la forme de base.",
+        "Toute comparaison cohérente est acceptée."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Ville ou village ?",
+      "enonce": "Sujet : rédigez un paragraphe de huit phrases pour comparer la vie à Dakar et la vie dans un village du Sénégal. Employez des comparatifs, un superlatif, as … as, un connecteur (but, on the other hand) et donnez votre opinion.",
+      "corrige_etapes": [
+        "Modèle : « Dakar is bigger and noisier than a village. It has better hospitals, but it is more polluted. On the other hand, the village is quieter and cleaner. Life is not as expensive as in the city. I think the village is the most peaceful place, but I prefer Dakar because it has more jobs. »",
+        "On vérifie : -er et more selon l’adjectif ; the devant le superlatif ; than ; connecteurs ; opinion justifiée.",
+        "Tout paragraphe cohérent est accepté."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Comparatif de « big » :",
+      "options": [
+        "more big",
+        "bigger",
+        "biger",
+        "more bigger"
+      ],
+      "correctIndex": 1,
+      "explanation": "Court : -er, avec doublement."
+    },
+    {
+      "question": "Comparatif de « peaceful » :",
+      "options": [
+        "peacefuller",
+        "more peaceful",
+        "most peaceful",
+        "peaceful-er"
+      ],
+      "correctIndex": 1,
+      "explanation": "Long : more."
+    },
+    {
+      "question": "Superlatif de « good » :",
+      "options": [
+        "goodest",
+        "the most good",
+        "the best",
+        "the better"
+      ],
+      "correctIndex": 2,
+      "explanation": "Good → better → the best."
+    },
+    {
+      "question": "Superlatif de « bad » :",
+      "options": [
+        "the baddest",
+        "the worst",
+        "the worse",
+        "the most bad"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bad → worse → the worst."
+    },
+    {
+      "question": "« Noisy » au comparatif :",
+      "options": [
+        "noisyer",
+        "noisier",
+        "more noisy",
+        "noisiest"
+      ],
+      "correctIndex": 1,
+      "explanation": "Y devient -ier."
+    },
+    {
+      "question": "« Thiès is not as big as Dakar » signifie :",
+      "options": [
+        "Thiès est plus grande que Dakar.",
+        "Thiès est moins grande que Dakar.",
+        "Thiès est aussi grande que Dakar.",
+        "Dakar est petite."
+      ],
+      "correctIndex": 1,
+      "explanation": "Not as … as."
+    },
+    {
+      "question": "Complétez : « Dakar is ... than Thiès. » (crowded)",
+      "options": [
+        "crowdeder",
+        "more crowded",
+        "most crowded",
+        "crowded"
+      ],
+      "correctIndex": 1,
+      "explanation": "Long : more … than."
+    },
+    {
+      "question": "Devant un superlatif, on met :",
+      "options": [
+        "a",
+        "the",
+        "more",
+        "than"
+      ],
+      "correctIndex": 1,
+      "explanation": "The devant le superlatif."
+    },
+    {
+      "question": "Pour comparer, on emploie :",
+      "options": [
+        "that",
+        "than",
+        "then",
+        "as"
+      ],
+      "correctIndex": 1,
+      "explanation": "Than."
+    },
+    {
+      "question": "« Crowded » signifie :",
+      "options": [
+        "calme",
+        "bondé",
+        "propre",
+        "vide"
+      ],
+      "correctIndex": 1,
+      "explanation": "Crowded : bondé."
+    },
+    {
+      "question": "« On the other hand » signifie :",
+      "options": [
+        "d’autre part",
+        "enfin",
+        "donc",
+        "jamais"
+      ],
+      "correctIndex": 0,
+      "explanation": "Connecteur d’opposition."
+    }
+  ],
+  "fiche_memo": [
+    "Court : -er than, the -est ; long : more … than, the most.",
+    "Y devient -ier / -iest : noisy, noisier, the noisiest.",
+    "Irréguliers : good, better, the best ; bad, worse, the worst.",
+    "Égalité : as … as ; infériorité : not as … as.",
+    "Devant un superlatif : the ; après : in (the biggest city in Senegal).",
+    "Connecteurs : but, however, on the other hand, while, both."
+  ],
+  "lexique": [
+    {
+      "terme": "Crowded",
+      "definition": "Bondé, très peuplé."
+    },
+    {
+      "terme": "Peaceful",
+      "definition": "Paisible, calme."
+    },
+    {
+      "terme": "Noisy",
+      "definition": "Bruyant."
+    },
+    {
+      "terme": "Polluted",
+      "definition": "Pollué."
+    },
+    {
+      "terme": "Traffic jam",
+      "definition": "Embouteillage."
+    },
+    {
+      "terme": "Countryside",
+      "definition": "Campagne."
+    },
+    {
+      "terme": "Advantage",
+      "definition": "Avantage."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Règle",
+      "front": "Comparatif d’un adjectif court ?",
+      "back": "Adjectif + -er + than."
+    },
+    {
+      "tag": "Règle",
+      "front": "Comparatif d’un adjectif long ?",
+      "back": "More + adjectif + than."
+    },
+    {
+      "tag": "Mot",
+      "front": "Comparatif de good ?",
+      "back": "Better."
+    },
+    {
+      "tag": "Mot",
+      "front": "Superlatif de bad ?",
+      "back": "The worst."
+    },
+    {
+      "tag": "Piège",
+      "front": "Dit-on « more bigger » ?",
+      "back": "Non : bigger."
+    },
+    {
+      "tag": "Règle",
+      "front": "Comment dire « aussi grand que » ?",
+      "back": "As big as."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 4 : Raconter et comparer",
+  "resume_court": "Décrire la vie en ville et au village avec un vocabulaire précis, former le comparatif de supériorité, d’égalité et le superlatif des adjectifs courts, longs et irréguliers, et rédiger un paragraphe comparatif.",
+  "schemas": [
+    {
+      "id": "5a-12-comparer",
+      "titre": "Schéma : comparatifs, superlatifs et égalité",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des comparatifs et superlatifs : adjectifs courts avec er et est, adjectifs longs avec more et most, irréguliers good better best et bad worse worst, comparatif d’égalité as adjectif as\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Comparer : -er / more, -est / most</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"110\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"127\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Court (1 syllabe)</text>\n  <text x=\"127\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">big → bigger than</text><text x=\"127\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">the biggest</text>\n  <text x=\"127\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">noisy → noisier / noisiest</text>\n  <rect x=\"252\" y=\"40\" width=\"215\" height=\"110\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Long (2+ syllabes)</text>\n  <text x=\"360\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">peaceful → more peaceful than</text><text x=\"360\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">the most peaceful</text>\n  <text x=\"360\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">jamais « more bigger »</text>\n  <rect x=\"485\" y=\"40\" width=\"215\" height=\"110\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"592\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Irréguliers</text>\n  <text x=\"592\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">good → better → the best</text><text x=\"592\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">bad → worse → the worst</text>\n  <text x=\"592\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">far → farther → the farthest</text>\n  <rect x=\"20\" y=\"175\" width=\"325\" height=\"70\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"182\" y=\"199\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Égalité : as + adjectif + as</text><text x=\"182\" y=\"223\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Thiès is as old as Kaolack.</text>\n  <rect x=\"375\" y=\"175\" width=\"325\" height=\"70\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"537\" y=\"199\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Infériorité : not as … as</text><text x=\"537\" y=\"223\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Thiès is not as big as Dakar.</text>\n  <text x=\"360\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#E85D3F\">Superlatif : toujours the devant le mot</text><text x=\"360\" y=\"304\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">the biggest city, the most peaceful place</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Adjectifs courts : -er than et the -est ; adjectifs longs : more … than et the most."
+        },
+        {
+          "num": 2,
+          "label": "Good et bad sont irréguliers : better, the best et worse, the worst."
+        },
+        {
+          "num": 3,
+          "label": "As … as exprime l’égalité, not as … as l’infériorité."
+        }
+      ]
+    }
+  ]
+}

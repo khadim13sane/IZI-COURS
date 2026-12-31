@@ -1,0 +1,476 @@
+{
+  "id": "5eme-ang-10-present-perfect",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 10,
+  "titre_chapitre": "Have you ever… ? The present perfect",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Former le present perfect aux trois formes.",
+    "Poser des questions avec Have you ever… ?",
+    "Employer never, just, already et yet.",
+    "Connaître des participes passés irréguliers."
+  ],
+  "prerequis": [
+    "Connaître have / has.",
+    "Connaître le simple past."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Which form is correct?",
+      "options": [
+        "She have visited Gorée.",
+        "She has visited Gorée.",
+        "She has visit Gorée.",
+        "She is visited Gorée."
+      ],
+      "correctIndex": 1,
+      "explanation": "Has + participe passé à la troisième personne."
+    },
+    {
+      "question": "What is the past participle of « see » ?",
+      "options": [
+        "saw",
+        "seen",
+        "seed",
+        "seeing"
+      ],
+      "correctIndex": 1,
+      "explanation": "See → saw → seen."
+    },
+    {
+      "question": "Which sentence is correct?",
+      "options": [
+        "I haven’t never been to Paris.",
+        "I have never been to Paris.",
+        "I never have been to Paris not.",
+        "I am never been to Paris."
+      ],
+      "correctIndex": 1,
+      "explanation": "Never suffit : pas de not en plus."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Former le present perfect",
+      "introduction": [
+        "Avez-vous déjà visité l’île de Gorée, déjà mangé du thiéboudienne, déjà pris un bateau ? Pour parler de ses expériences, l’anglais emploie un temps qui relie le passé au présent : le **present perfect**. Il ne dit pas quand l’action a eu lieu ; il dit qu’elle a un résultat ou une valeur aujourd’hui."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Have / has + participe passé",
+          "contenu": [
+            "Le present perfect se forme avec **have / has + participe passé**. Au singulier de la troisième personne on emploie **has** : « She **has visited** Gorée. » Pour les autres personnes, on emploie **have** : « I **have visited** Gorée. » « They **have finished**. » La forme contractée est courante : I’ve, you’ve, she’s, we’ve, they’ve.",
+            "Pour les verbes **réguliers**, le participe passé se termine par **-ed** (visited, played, finished). Pour les **irréguliers**, il faut l’apprendre : see → saw → **seen** ; eat → ate → **eaten** ; write → wrote → **written** ; go → went → **been** ou **gone** ; do → did → **done** ; take → took → **taken** ; speak → spoke → **spoken**.",
+            "Quelques participes passés sont **identiques au prétérit** : have → had → **had** ; make → made → **made** ; buy → bought → **bought** ; find → found → **found**. D’autres changent de voyelle : drink → drank → **drunk** ; begin → began → **begun**. Pour réussir à l’examen, on apprend la liste par séries de trois et on se teste régulièrement, en écrivant chaque ligne sans regarder.",
+            "La forme négative et la forme interrogative suivent une logique simple : l’auxiliaire have ou has porte la négation (haven’t, hasn’t) ou passe devant le sujet (Have you…? Has she…?). Le participe passé, lui, ne bouge jamais : « Has she **eaten**? — No, she **hasn’t eaten** yet. »"
+          ],
+          "tableau": {
+            "titre": "Les trois formes",
+            "headers": [
+              "Forme",
+              "Structure",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Affirmative",
+                "Sujet + have / has + participe passé",
+                "She has visited Gorée Island."
+              ],
+              [
+                "Négative",
+                "Sujet + haven’t / hasn’t + participe passé",
+                "We haven’t finished yet."
+              ],
+              [
+                "Interrogative",
+                "Have / Has + sujet + participe passé ?",
+                "Have you ever seen a lion ?"
+              ],
+              [
+                "Réponse courte",
+                "Yes, I have. / No, I haven’t.",
+                "Has she called ? — Yes, she has."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Been ou gone ?",
+          "contenu": [
+            "Le verbe go a deux participes passés. **Been** indique que la personne est allée quelque part et **en est revenue** : « I have **been** to Saint-Louis. » (j’y suis allé et je suis de retour). **Gone** indique qu’elle est partie et **n’est pas revenue** : « Moussa has **gone** to Saint-Louis. » (il y est encore). Pour parler de ses expériences de voyage, on emploie donc been."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "5a-10-perfect"
+      ]
+    },
+    {
+      "titre": "Les expériences : ever et never",
+      "introduction": [
+        "Le present perfect sert d’abord à parler de ce que l’on a déjà fait au cours de sa vie, sans préciser quand. Deux petits mots l’accompagnent : ever dans les questions, never dans les réponses négatives."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Poser et répondre avec ever",
+          "contenu": [
+            "**Ever** signifie « déjà, un jour dans sa vie » et s’emploie dans les **questions** : « **Have** you **ever** travelled by boat? — Yes, I **have**. / No, I **have never** travelled by boat. » On place ever entre have et le participe passé. La réponse courte reprend have ou haven’t : « Have you ever seen a lion? — Yes, I have. »",
+            "Pour enchaîner, on passe souvent au passé simple dès que l’on donne une précision : « Have you ever been to Ziguinchor? — Yes, I have. I **went** there last year. » Le present perfect ouvre le sujet, le simple past donne les détails.",
+            "Pour interroger sur le nombre d’expériences, on emploie **How many times** : « How many times have you been to Dakar? — I have been there three times. » On peut aussi demander depuis quand avec **for** et **since**, que l’on verra plus tard : « I have lived in Pikine for ten years. » Ces constructions prolongent le present perfect et montrent qu’il relie vraiment le passé au présent."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Never et le sens négatif",
+          "contenu": [
+            "**Never** signifie « jamais » et se place entre have et le participe passé : « I have **never** eaten mangoes from Casamance. » Il est déjà négatif : on n’ajoute pas not. On écrit donc « I have never been to Paris » et jamais « I haven’t never… ».",
+            "Pour comparer des expériences, on peut dire : « It’s the first time I have travelled by plane. » ou « This is the best match I have ever seen. » Cette seconde construction, avec un superlatif et ever, est très fréquente."
+          ],
+          "attention": "Méthode et pièges fréquents : never est déjà négatif, on ne le combine jamais avec not (I have never been, jamais I haven’t never been). Après has, on emploie le participe passé, non l’infinitif (She has seen, jamais She has see). Ne mélangez pas le present perfect et une date précise : avec yesterday, last year, in 2020, on emploie le simple past (I went there last year). Enfin, distinguez been (allé et revenu) de gone (parti et pas revenu)."
+        }
+      ]
+    },
+    {
+      "titre": "Just, already et yet",
+      "introduction": [
+        "Le present perfect parle aussi d’actions récentes dont le résultat se voit maintenant. Trois adverbes en précisent le sens, et chacun a sa place dans la phrase."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Just, already, yet : sens et place",
+          "contenu": [
+            "**Just** signifie « venir de » et se place entre have et le participe passé : « I have **just** arrived. » (je viens d’arriver). **Already** signifie « déjà » dans une phrase **affirmative** : « She has **already** done her homework. » **Yet** signifie « encore » ou « déjà » et se place en **fin de phrase**, dans les négations et les questions : « We haven’t finished **yet**. » « Have you eaten **yet**? »",
+            "Dans une question, already peut aussi marquer la surprise : « Have you finished already? » Pour répondre : « Not yet. » (pas encore) ou « Yes, I’ve just finished. »",
+            "Voici un petit échange complet : « Have you done your homework yet? — Not yet. I have only finished the maths exercise. — Have you eaten? — Yes, I have already eaten, and I have just washed the dishes. » On y retrouve yet en fin de question, not yet comme réponse brève, already et just placés entre have et le participe passé."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Present perfect ou simple past ?",
+          "contenu": [
+            "Le choix dépend de la précision du temps. Si l’on donne **un moment précis** (yesterday, last week, in 2023, two days ago), on emploie le **simple past** : « I visited Gorée last year. » Si l’on **ne précise pas** le moment, ou si l’action a un résultat présent, on emploie le **present perfect** : « I have visited Gorée. » « I have lost my pen. » (je ne l’ai plus)."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Choisir le bon temps",
+              "enonce": "Complétez avec le present perfect ou le simple past : 1) I ... (visit) Gorée in 2023. 2) I ... never ... (see) a lion. 3) She ... just ... (leave).",
+              "etapes": [
+                "1) La date précise (in 2023) impose le simple past : visited.",
+                "2) Never indique une expérience de vie : have never seen.",
+                "3) Just indique une action récente : has just left."
+              ],
+              "conclusion": "« I visited Gorée in 2023. I have never seen a lion. She has just left. »"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Participes passés",
+      "enonce": "Donnez le participe passé de : see, eat, write, go, do, play.",
+      "corrige_etapes": [
+        "see → seen ; eat → eaten ; write → written.",
+        "go → been ou gone ; do → done ; play → played (régulier).",
+        "Les trois premiers et do sont irréguliers : il faut les apprendre."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Compléter au present perfect",
+      "enonce": "Complétez : 1) She ... (visit) Gorée. 2) We ... (not finish) yet. 3) ... you ever ... (see) a lion ?",
+      "corrige_etapes": [
+        "1) She has visited Gorée. 2) We haven’t finished yet.",
+        "3) Have you ever seen a lion ?",
+        "Has s’emploie à la troisième personne du singulier, have à toutes les autres personnes."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Just, already, yet",
+      "enonce": "Complétez avec just, already ou yet : 1) I have ... arrived. 2) She has ... done it. 3) Have you eaten ... ?",
+      "corrige_etapes": [
+        "1) just : venir de. 2) already : déjà dans une affirmation.",
+        "3) yet : en fin de question.",
+        "Just et already se placent entre have et le participe passé ; yet se place en fin de phrase."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Present perfect ou simple past",
+      "enonce": "Choisissez le bon temps : 1) I (go) to Saint-Louis last summer. 2) I (never / be) to Paris. 3) We (see) that film yesterday.",
+      "corrige_etapes": [
+        "1) I went to Saint-Louis last summer : date précise.",
+        "2) I have never been to Paris : expérience de vie.",
+        "3) We saw that film yesterday : yesterday impose le simple past."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Corriger les erreurs",
+      "enonce": "Corrigez : 1) She have seen it. 2) I haven’t never been there. 3) He has went home.",
+      "corrige_etapes": [
+        "1) She has seen it : has à la troisième personne.",
+        "2) I have never been there : never est déjà négatif.",
+        "3) He has gone home : le participe passé de go est gone, pas went."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Mes expériences",
+      "enonce": "Sujet : écrivez un dialogue de huit répliques où deux élèves se demandent s’ils ont déjà voyagé, mangé ou vu certaines choses (Gorée, le lac Rose, un match de lutte). Employez Have you ever… ?, never, just, already et yet.",
+      "corrige_etapes": [
+        "Modèle : « Have you ever been to Gorée? — Yes, I have. I went there last year. — Have you ever seen a wrestling match? — No, I have never seen one. — Have you eaten yet? — Yes, I have already eaten. »",
+        "On vérifie : have / has + participe passé ; ever en question ; never sans not ; yet en fin de phrase ; simple past si la date est précisée.",
+        "Tout dialogue cohérent est accepté."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle phrase est correcte ?",
+      "options": [
+        "He have gone.",
+        "He has gone.",
+        "He has go.",
+        "He is gone has."
+      ],
+      "correctIndex": 1,
+      "explanation": "Has + participe passé."
+    },
+    {
+      "question": "Participe passé de « write » :",
+      "options": [
+        "wrote",
+        "written",
+        "writed",
+        "writing"
+      ],
+      "correctIndex": 1,
+      "explanation": "Write → wrote → written."
+    },
+    {
+      "question": "Quelle phrase est correcte ?",
+      "options": [
+        "I haven’t never eaten it.",
+        "I have never eaten it.",
+        "I never haven’t eaten it.",
+        "I not never eaten it."
+      ],
+      "correctIndex": 1,
+      "explanation": "Never suffit."
+    },
+    {
+      "question": "« I have just arrived » signifie :",
+      "options": [
+        "Je suis arrivé hier.",
+        "Je viens d’arriver.",
+        "Je vais arriver.",
+        "J’arrive toujours."
+      ],
+      "correctIndex": 1,
+      "explanation": "Just : venir de."
+    },
+    {
+      "question": "« Have you eaten ... ? »",
+      "options": [
+        "already",
+        "yet",
+        "just",
+        "never"
+      ],
+      "correctIndex": 1,
+      "explanation": "Yet en fin de question."
+    },
+    {
+      "question": "« Moussa has gone to Dakar » signifie :",
+      "options": [
+        "Il est allé à Dakar et en est revenu.",
+        "Il est parti à Dakar et n’est pas revenu.",
+        "Il ne va jamais à Dakar.",
+        "Il va à Dakar demain."
+      ],
+      "correctIndex": 1,
+      "explanation": "Gone : parti."
+    },
+    {
+      "question": "Avec « yesterday », on emploie :",
+      "options": [
+        "present perfect",
+        "simple past",
+        "futur",
+        "impératif"
+      ],
+      "correctIndex": 1,
+      "explanation": "Date précise : simple past."
+    },
+    {
+      "question": "Quelle est la bonne question ?",
+      "options": [
+        "Did you ever seen a lion?",
+        "Have you ever seen a lion?",
+        "Do you ever seen a lion?",
+        "Are you ever seen a lion?"
+      ],
+      "correctIndex": 1,
+      "explanation": "Have + sujet + ever + participe passé."
+    },
+    {
+      "question": "Quelle réponse courte convient à « Has she called ? » ?",
+      "options": [
+        "Yes, she has.",
+        "Yes, she does.",
+        "Yes, she is.",
+        "Yes, she did called."
+      ],
+      "correctIndex": 0,
+      "explanation": "On reprend has."
+    },
+    {
+      "question": "« She has already left » signifie :",
+      "options": [
+        "Elle est déjà partie.",
+        "Elle part demain.",
+        "Elle ne part pas.",
+        "Elle partait."
+      ],
+      "correctIndex": 0,
+      "explanation": "Already : déjà."
+    },
+    {
+      "question": "Participe passé de « do » :",
+      "options": [
+        "did",
+        "done",
+        "doed",
+        "doing"
+      ],
+      "correctIndex": 1,
+      "explanation": "Do → did → done."
+    }
+  ],
+  "fiche_memo": [
+    "Present perfect : have / has + participe passé.",
+    "Ever dans les questions ; never (sans not) dans les réponses négatives.",
+    "Just : venir de ; already : déjà (affirmatif) ; yet : fin de négation ou de question.",
+    "Been : allé et revenu ; gone : parti, pas revenu.",
+    "Date précise : simple past ; sans date : present perfect.",
+    "Irréguliers : seen, eaten, written, done, taken, spoken, been."
+  ],
+  "lexique": [
+    {
+      "terme": "Ever",
+      "definition": "Déjà, un jour (dans une question)."
+    },
+    {
+      "terme": "Never",
+      "definition": "Jamais."
+    },
+    {
+      "terme": "Already",
+      "definition": "Déjà (dans une affirmation)."
+    },
+    {
+      "terme": "Yet",
+      "definition": "Encore, déjà (fin de phrase)."
+    },
+    {
+      "terme": "Just",
+      "definition": "Venir de."
+    },
+    {
+      "terme": "Experience",
+      "definition": "Expérience."
+    },
+    {
+      "terme": "Travel",
+      "definition": "Voyager."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Règle",
+      "front": "Comment forme-t-on le present perfect ?",
+      "back": "Have / has + participe passé."
+    },
+    {
+      "tag": "Règle",
+      "front": "Place de yet ?",
+      "back": "En fin de phrase négative ou de question."
+    },
+    {
+      "tag": "Piège",
+      "front": "Dit-on « haven’t never » ?",
+      "back": "Non : have never."
+    },
+    {
+      "tag": "Mot",
+      "front": "Been ou gone pour « allé et revenu » ?",
+      "back": "Been."
+    },
+    {
+      "tag": "Règle",
+      "front": "Present perfect avec « last year » ?",
+      "back": "Non : simple past."
+    },
+    {
+      "tag": "Mot",
+      "front": "Que signifie just ?",
+      "back": "Venir de."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 4 : Raconter et comparer",
+  "resume_court": "Former le present perfect (have / has + participe passé), parler de ses expériences de vie avec ever et never, et de ses actions récentes avec just, already et yet, sans le confondre avec le prétérit.",
+  "schemas": [
+    {
+      "id": "5a-10-perfect",
+      "titre": "Schéma : le present perfect et ses adverbes",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma du present perfect : have ou has plus le participe passé, ever et never pour les expériences, just, already et yet pour les actions récentes\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le present perfect : have / has + participe passé</text>\n  <rect x=\"20\" y=\"40\" width=\"680\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"15\" font-weight=\"700\">Sujet + have / has + participe passé</text>\n  <text x=\"360\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-style=\"italic\">She has visited Gorée.   They have finished.</text>\n  <rect x=\"20\" y=\"130\" width=\"325\" height=\"80\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"182\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Expérience de vie</text>\n  <text x=\"182\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Have you ever seen a lion ?</text><text x=\"182\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">I have never been to Paris.</text>\n  <rect x=\"375\" y=\"130\" width=\"325\" height=\"80\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"537\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Action récente</text>\n  <text x=\"537\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">I have just arrived. (venir de)</text><text x=\"537\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">She has already left. (déjà)</text>\n  <rect x=\"20\" y=\"230\" width=\"680\" height=\"70\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Yet : fin de phrase négative ou question</text>\n  <text x=\"360\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">We haven’t finished yet.   Have you eaten yet ?   Jamais « haven’t never »</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Le present perfect se forme avec have / has + participe passé."
+        },
+        {
+          "num": 2,
+          "label": "Ever et never servent aux expériences de vie ; just, already et yet aux actions récentes."
+        },
+        {
+          "num": 3,
+          "label": "Never est déjà négatif ; yet se place en fin de phrase."
+        }
+      ]
+    }
+  ]
+}

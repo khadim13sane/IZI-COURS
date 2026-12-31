@@ -1,0 +1,475 @@
+{
+  "id": "5eme-ang-11-telling-a-story",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 11,
+  "titre_chapitre": "Telling a story : simple past and past continuous",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Conjuguer le simple past régulier et irrégulier.",
+    "Former le past continuous avec was / were + V-ing.",
+    "Combiner les deux temps avec when et while.",
+    "Raconter un événement avec des connecteurs."
+  ],
+  "prerequis": [
+    "Connaître be et le présent continu.",
+    "Connaître did / didn’t."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "What is the simple past of « go » ?",
+      "options": [
+        "goed",
+        "went",
+        "gone",
+        "going"
+      ],
+      "correctIndex": 1,
+      "explanation": "Go est irrégulier : went."
+    },
+    {
+      "question": "Which sentence is correct?",
+      "options": [
+        "I was walk to school.",
+        "I was walking to school.",
+        "I walking was to school.",
+        "I did walking to school."
+      ],
+      "correctIndex": 1,
+      "explanation": "Was / were + V-ing."
+    },
+    {
+      "question": "« Did you ... the film? »",
+      "options": [
+        "saw",
+        "see",
+        "seen",
+        "seeing"
+      ],
+      "correctIndex": 1,
+      "explanation": "Après did, le verbe est à l’infinitif."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Le simple past",
+      "introduction": [
+        "Raconter, c’est parler du passé. En anglais, deux temps se partagent le récit : le **simple past** pour ce qui s’est passé, le **past continuous** pour le décor et ce qui était en train de se dérouler. Commençons par le simple past, le temps des événements terminés et datés."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Verbes réguliers et irréguliers",
+          "contenu": [
+            "Le simple past s’emploie pour des actions passées et **datées** : yesterday, last week, in 2020, two days ago, on Monday. Pour les verbes **réguliers**, on ajoute **-ed** : play → played, visit → visited, walk → walked. Si le verbe finit en -e, on ajoute -d : live → lived. S’il finit par consonne + y, le y devient -ied : study → studied. S’il finit par une voyelle courte + consonne, on double la consonne : stop → stopped.",
+            "Pour les **irréguliers**, la forme est à apprendre : go → **went**, see → **saw**, eat → **ate**, take → **took**, have → **had**, buy → **bought**, come → **came**, make → **made**, meet → **met**, say → **said**, write → **wrote**. Le verbe **be** fait **was** (I, he, she, it) et **were** (you, we, they). La forme du simple past est la même à toutes les personnes : on écrit « he went » comme « I went », sans -s.",
+            "Quelques repères de temps accompagnent le simple past : **yesterday** (hier), **last night** (hier soir), **last week**, **last year**, **two days ago** (il y a deux jours), **in 2020**, **on Monday**, **when I was ten**. « I visited my grandmother **two days ago**. » Le mot **ago** se place après la durée, jamais avant."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Négation et question avec did",
+          "contenu": [
+            "Pour la **négation**, on emploie **didn’t + infinitif** : « I **didn’t go** to school yesterday. » Pour la **question**, on emploie **Did + sujet + infinitif** : « **Did** you **see** the match? — Yes, I **did**. / No, I **didn’t**. » Le verbe principal reste à l’infinitif sans -ed : on écrit « Did you play? », jamais « Did you played? ». Pour be, il n’y a pas de did : « Were you at home? — No, I wasn’t. »",
+            "Les questions avec un mot interrogatif suivent le même schéma : « **Where did** you **go**? » « **What did** she **buy**? » « **When did** they **arrive**? » Pour répondre, on reprend le verbe au simple past : « I went to the market. »",
+            "Attention à la question sur le sujet : quand on demande « Qui a fait ? », on n’emploie pas did : « **Who** broke the window? » et non « Who did break ». De même, « What happened? » se construit sans did. Ces deux cas sont fréquents dans les récits où l’on cherche à savoir qui a fait quoi."
+          ],
+          "tableau": {
+            "titre": "Le simple past",
+            "headers": [
+              "Forme",
+              "Structure",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Affirmative",
+                "Sujet + verbe au passé",
+                "We visited Thiès last week."
+              ],
+              [
+                "Négative",
+                "Sujet + didn’t + infinitif",
+                "We didn’t visit Kaolack."
+              ],
+              [
+                "Question",
+                "Did + sujet + infinitif ?",
+                "Did you visit Thiès ?"
+              ],
+              [
+                "Avec be",
+                "was / were, wasn’t / weren’t",
+                "He was tired. They weren’t late."
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "5a-11-recit"
+      ]
+    },
+    {
+      "titre": "Le past continuous",
+      "introduction": [
+        "Le simple past avance l’histoire. Pour la décrire, on installe d’abord le décor : ce qui se passait, ce que faisaient les personnages. C’est le rôle du past continuous."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Was / were + V-ing",
+          "contenu": [
+            "Le **past continuous** se forme avec **was / were + verbe en -ing** : « I **was playing** football. » « They **were studying**. » La négation est **wasn’t / weren’t** : « She **wasn’t sleeping**. » La question inverse : « **Were** you **watching** TV? — Yes, I was. » Il décrit une action qui **était en train de se dérouler** à un moment du passé : « Yesterday at five o’clock, we **were playing** football in the street. »",
+            "Il sert aussi à planter le décor d’un récit : « It was raining and the street was empty. A man was selling mangoes. » Ces phrases ne font pas avancer l’histoire ; elles l’illustrent. Le simple past, lui, enchaîne les événements : « Suddenly, a car stopped and a boy got out. »"
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Simple past ou past continuous ?",
+          "contenu": [
+            "On choisit selon le rôle de l’action. Une action **brève et terminée** va au simple past (the phone **rang**). Une action **longue, en cours ou répétée** va au past continuous (she **was cooking**). Comparez : « I **watched** a film yesterday » (j’ai regardé le film en entier) et « I **was watching** a film at eight o’clock » (j’étais en train de le regarder à huit heures)."
+          ],
+          "attention": "Méthode et pièges fréquents : après did et didn’t, le verbe est à l’infinitif (Did you go ? jamais Did you went ?). Le past continuous demande was ou were : on n’écrit pas « I walking » mais « I was walking ». Les verbes d’état (know, like, want) ne s’emploient pas au continu. Avec while, on met le past continuous ; avec when, on met en général le simple past. Et n’oubliez pas le doublement de la consonne : stop → stopped, plan → planned."
+        }
+      ]
+    },
+    {
+      "titre": "Combiner les deux temps",
+      "introduction": [
+        "Un bon récit mêle une action en cours et un événement qui la coupe. Les mots **when** et **while** font le lien entre les deux temps."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "When et while",
+          "contenu": [
+            "Quand une action longue est interrompue par un événement soudain, on écrit : **past continuous + when + simple past**. « I **was walking** to school **when** I **met** my cousin. » On peut aussi commencer par while : « **While** she **was cooking**, the phone **rang**. » **While** (pendant que) introduit en général l’action longue ; **when** (quand) introduit l’événement soudain.",
+            "On peut aussi décrire deux actions simultanées avec **while** : « While my mother was cooking, my brother was doing his homework. » Pour une suite d’événements, on emploie then, after that, suddenly, at last : « Suddenly, the lights went out. Then everybody stood up. »"
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Écrire une phrase de récit",
+              "enonce": "Combinez : « I / walk to the market » et « I / see an old friend ».",
+              "etapes": [
+                "L’action longue (walk) va au past continuous : I was walking to the market.",
+                "L’action brève (see) va au simple past : I saw an old friend.",
+                "On relie avec when : when I saw an old friend."
+              ],
+              "conclusion": "« I was walking to the market when I saw an old friend. »"
+            }
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Raconter un souvenir",
+          "contenu": [
+            "Voici un court récit : « Last Saturday, I was going to Sandaga market with my mother. It was hot and the street was crowded. Suddenly, a boy ran in front of us and dropped his basket. The mangoes rolled everywhere! We helped him and he thanked us. Then we went on to the market. » Le récit ouvre sur le décor (past continuous), puis les événements s’enchaînent (simple past).",
+            "Pour un sujet de rédaction, on structure ainsi : le cadre (when, where, who), l’événement (suddenly), la suite (then, after that) et la fin (finally, in the end). On relit en vérifiant les formes irrégulières et les accords de was / were."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Simple past",
+      "enonce": "Mettez au simple past : 1) I go to the market. 2) She buys bread. 3) We play football. 4) They see a film.",
+      "corrige_etapes": [
+        "1) I went to the market. 2) She bought bread.",
+        "3) We played football. 4) They saw a film.",
+        "Go, buy et see sont irréguliers ; play est régulier (-ed)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Négation et question",
+      "enonce": "Mettez à la forme négative puis interrogative : « She visited Thiès. »",
+      "corrige_etapes": [
+        "Négative : She didn’t visit Thiès.",
+        "Interrogative : Did she visit Thiès ?",
+        "Après didn’t et did, le verbe reste à l’infinitif sans -ed, car c’est l’auxiliaire did qui porte la marque du passé."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Past continuous",
+      "enonce": "Complétez avec was ou were et le verbe en -ing : 1) I ... (play). 2) They ... (study). 3) She ... (cook).",
+      "corrige_etapes": [
+        "1) I was playing. 2) They were studying.",
+        "3) She was cooking.",
+        "Was s’emploie avec I, he, she, it ; were s’emploie avec you, we, they. Le verbe garde -ing à toutes les personnes."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "When ou while",
+      "enonce": "Complétez avec when ou while : 1) I was walking ... I met Awa. 2) ... she was cooking, the phone rang. 3) We were sleeping ... the storm began.",
+      "corrige_etapes": [
+        "1) when : introduit l’événement soudain (I met Awa).",
+        "2) While : introduit l’action longue (she was cooking).",
+        "3) when : the storm began est l’événement soudain."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Corriger les erreurs",
+      "enonce": "Corrigez : 1) Did you went there ? 2) I walking to school. 3) She didn’t came yesterday.",
+      "corrige_etapes": [
+        "1) Did you go there ? : infinitif après did.",
+        "2) I was walking to school : il manque was.",
+        "3) She didn’t come yesterday : infinitif après didn’t."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Un souvenir de voyage",
+      "enonce": "Sujet : racontez en huit phrases un souvenir (un voyage à Saint-Louis, un match navétane, un jour de marché à Kaolack). Employez le simple past, le past continuous, when et while, et des connecteurs (suddenly, then, finally).",
+      "corrige_etapes": [
+        "Modèle : « Last summer, I was travelling to Saint-Louis by bus. It was hot. While we were crossing the bridge, the bus stopped. Suddenly, everybody got out. Then the driver repaired the engine. Finally, we arrived in the evening. »",
+        "On vérifie : past continuous pour le décor ; simple past pour les événements ; irréguliers corrects ; connecteurs.",
+        "Tout récit cohérent est accepté."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel est le simple past de « buy » ?",
+      "options": [
+        "buyed",
+        "bought",
+        "buys",
+        "buying"
+      ],
+      "correctIndex": 1,
+      "explanation": "Buy → bought."
+    },
+    {
+      "question": "Quelle phrase est correcte ?",
+      "options": [
+        "Did you went?",
+        "Did you go?",
+        "Do you went?",
+        "You did went?"
+      ],
+      "correctIndex": 1,
+      "explanation": "Did + infinitif."
+    },
+    {
+      "question": "Quelle forme est le past continuous ?",
+      "options": [
+        "I played",
+        "I was playing",
+        "I have played",
+        "I play"
+      ],
+      "correctIndex": 1,
+      "explanation": "Was + V-ing."
+    },
+    {
+      "question": "Complétez : « I was walking ... I met Awa. »",
+      "options": [
+        "while",
+        "when",
+        "during",
+        "because"
+      ],
+      "correctIndex": 1,
+      "explanation": "When : événement soudain."
+    },
+    {
+      "question": "Complétez : « ... she was cooking, the phone rang. »",
+      "options": [
+        "When",
+        "While",
+        "Then",
+        "If"
+      ],
+      "correctIndex": 1,
+      "explanation": "While : action longue."
+    },
+    {
+      "question": "Quel est le passé de « stop » ?",
+      "options": [
+        "stoped",
+        "stopped",
+        "stopt",
+        "stopping"
+      ],
+      "correctIndex": 1,
+      "explanation": "On double la consonne."
+    },
+    {
+      "question": "Quel est le passé de « study » ?",
+      "options": [
+        "studyed",
+        "studied",
+        "studdied",
+        "studys"
+      ],
+      "correctIndex": 1,
+      "explanation": "Y devient -ied."
+    },
+    {
+      "question": "Quelle phrase est la négation de « He came » ?",
+      "options": [
+        "He didn’t came.",
+        "He didn’t come.",
+        "He not came.",
+        "He doesn’t come."
+      ],
+      "correctIndex": 1,
+      "explanation": "Didn’t + infinitif."
+    },
+    {
+      "question": "« We ... at home at five. » (past continuous de be)",
+      "options": [
+        "was",
+        "were",
+        "are",
+        "be"
+      ],
+      "correctIndex": 1,
+      "explanation": "We : were."
+    },
+    {
+      "question": "« Suddenly » signifie :",
+      "options": [
+        "lentement",
+        "tout à coup",
+        "toujours",
+        "jamais"
+      ],
+      "correctIndex": 1,
+      "explanation": "Suddenly : tout à coup."
+    },
+    {
+      "question": "Une action brève et terminée se met :",
+      "options": [
+        "au past continuous",
+        "au simple past",
+        "au futur",
+        "à l’impératif"
+      ],
+      "correctIndex": 1,
+      "explanation": "Simple past."
+    }
+  ],
+  "fiche_memo": [
+    "Simple past : -ed ou forme irrégulière ; négation didn’t + infinitif ; question Did + sujet + infinitif.",
+    "Be au passé : was (I, he, she, it) ; were (you, we, they).",
+    "Past continuous : was / were + V-ing ; décor ou action en cours.",
+    "When : événement soudain (simple past) ; while : action longue (past continuous).",
+    "Irréguliers : went, saw, ate, took, bought, came, made, met, said, wrote.",
+    "Connecteurs : suddenly, then, after that, finally, in the end."
+  ],
+  "lexique": [
+    {
+      "terme": "Suddenly",
+      "definition": "Tout à coup, soudainement."
+    },
+    {
+      "terme": "While",
+      "definition": "Pendant que."
+    },
+    {
+      "terme": "When",
+      "definition": "Quand."
+    },
+    {
+      "terme": "Then",
+      "definition": "Puis."
+    },
+    {
+      "terme": "Finally",
+      "definition": "Enfin."
+    },
+    {
+      "terme": "Ago",
+      "definition": "Il y a (two days ago)."
+    },
+    {
+      "terme": "Story",
+      "definition": "Histoire, récit."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Règle",
+      "front": "Négation du simple past ?",
+      "back": "Didn’t + infinitif."
+    },
+    {
+      "tag": "Règle",
+      "front": "Comment forme-t-on le past continuous ?",
+      "back": "Was / were + V-ing."
+    },
+    {
+      "tag": "Règle",
+      "front": "While ou when pour l’action longue ?",
+      "back": "While."
+    },
+    {
+      "tag": "Mot",
+      "front": "Passé de go ?",
+      "back": "Went."
+    },
+    {
+      "tag": "Mot",
+      "front": "Passé de buy ?",
+      "back": "Bought."
+    },
+    {
+      "tag": "Piège",
+      "front": "Dit-on « Did you went » ?",
+      "back": "Non : Did you go ?"
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 4 : Raconter et comparer",
+  "resume_court": "Raconter une histoire au passé en employant le simple past pour les événements achevés et datés, le past continuous pour l’action en cours, et en les combinant avec when et while.",
+  "schemas": [
+    {
+      "id": "5a-11-recit",
+      "titre": "Schéma : action en cours, événement bref, when et while",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma du récit au passé : le past continuous pour l’action longue en cours, le simple past pour l’événement bref qui l’interrompt, avec while et when\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Raconter : action longue et événement soudain</text>\n  <line x1=\"40\" y1=\"110\" x2=\"680\" y2=\"110\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"60\" y=\"88\" width=\"420\" height=\"44\" rx=\"10\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"270\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">was / were + V-ing</text><text x=\"270\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">I was walking to school</text>\n  <line x1=\"400\" y1=\"60\" x2=\"400\" y2=\"140\" stroke=\"#E85D3F\" stroke-width=\"3\"/>\n  <text x=\"400\" y=\"52\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">événement bref</text><text x=\"480\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">I met my cousin (simple past)</text>\n  <rect x=\"20\" y=\"190\" width=\"325\" height=\"90\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"182\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">while + past continuous</text><text x=\"182\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">While she was cooking,</text><text x=\"182\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">the phone rang.</text>\n  <rect x=\"375\" y=\"190\" width=\"325\" height=\"90\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"537\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">when + simple past</text><text x=\"537\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">I was walking when</text><text x=\"537\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">I met my cousin.</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Le past continuous décrit l’action longue en cours."
+        },
+        {
+          "num": 2,
+          "label": "Le simple past exprime l’événement bref qui l’interrompt."
+        },
+        {
+          "num": 3,
+          "label": "While introduit l’action longue, when l’événement soudain."
+        }
+      ]
+    }
+  ]
+}

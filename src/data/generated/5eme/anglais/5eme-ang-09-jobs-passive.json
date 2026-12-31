@@ -1,0 +1,480 @@
+{
+  "id": "5eme-ang-09-jobs-passive",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 9,
+  "titre_chapitre": "Jobs and how things are made : the passive",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Nommer des métiers et décrire leur rôle.",
+    "Former la voix passive au présent simple.",
+    "Employer by pour indiquer l’auteur de l’action.",
+    "Employer made of et made in."
+  ],
+  "prerequis": [
+    "Connaître le présent simple.",
+    "Connaître quelques participes passés irréguliers."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Which sentence is passive?",
+      "options": [
+        "Farmers grow rice.",
+        "Rice is grown here.",
+        "Rice grows here.",
+        "We grow rice."
+      ],
+      "correctIndex": 1,
+      "explanation": "Le passif se forme avec is / are + participe passé."
+    },
+    {
+      "question": "This table is ... wood.",
+      "options": [
+        "made in",
+        "made of",
+        "made by",
+        "made at"
+      ],
+      "correctIndex": 1,
+      "explanation": "Made of indique la matière."
+    },
+    {
+      "question": "What is the past participle of « make » ?",
+      "options": [
+        "maked",
+        "made",
+        "making",
+        "makes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Make est irrégulier : made."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Les métiers",
+      "introduction": [
+        "À Dakar, à Kaolack ou à Ziguinchor, chacun connaît un menuisier, une couturière ou un pêcheur. Savoir nommer ces métiers et expliquer ce que font ceux qui les exercent est la première étape de ce chapitre. La seconde est d’apprendre à parler de ce qu’ils fabriquent, sans citer la personne : c’est le rôle de la voix passive."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Nommer et décrire un métier",
+          "contenu": [
+            "Pour demander le métier de quelqu’un : « **What does** your father **do**? » ou « **What is** his **job**? — He is a **carpenter**. He makes furniture from wood. » On répond avec **be + a / an + nom de métier** : « She is a nurse. » « My uncle is a fisherman. » Attention à l’article : on dit **an** devant une voyelle (an engineer, an electrician).",
+            "Voici des métiers utiles : **farmer** (agriculteur), **fisherman** (pêcheur), **tailor** (tailleur), **nurse** (infirmier, infirmière), **mechanic** (mécanicien), **baker** (boulanger), **teacher** (enseignant), **driver** (chauffeur), **doctor** (médecin), **builder** (maçon), **seller** ou **trader** (commerçant), **dressmaker** (couturière). Pour décrire ce que fait le professionnel, on emploie un verbe d’action au présent simple : « A baker **makes** bread. A tailor **sews** clothes. A nurse **looks after** patients. »"
+          ],
+          "tableau": {
+            "titre": "Des métiers et leur rôle",
+            "headers": [
+              "Métier",
+              "Ce qu’il fait",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "farmer",
+                "grows crops",
+                "A farmer grows peanuts in Kaolack."
+              ],
+              [
+                "fisherman",
+                "catches fish",
+                "A fisherman catches fish in Joal."
+              ],
+              [
+                "tailor",
+                "makes clothes",
+                "A tailor makes boubous."
+              ],
+              [
+                "mechanic",
+                "repairs cars",
+                "A mechanic repairs cars in the garage."
+              ],
+              [
+                "nurse",
+                "looks after patients",
+                "A nurse works at the health post."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Parler de son futur métier",
+          "contenu": [
+            "Pour dire ce que l’on voudrait faire plus tard : « I **want to be** a doctor. » « My sister **would like to be** a teacher. » On donne ensuite une raison avec **because** : « I want to be a nurse because I like helping people. » On peut aussi demander : « What do you want to be? — I want to be an engineer. »",
+            "Pour parler du lieu de travail, on emploie **at** ou **in** : « She works **at** a hospital. » « He works **in** a garage. » « My mother works **at** the market in Thiès. » Pour parler de l’outil, on emploie **with** : « A tailor works **with** a sewing machine. » Ces précisions rendent la description d’un métier plus complète."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "5a-09-passif"
+      ]
+    },
+    {
+      "titre": "La voix passive au présent",
+      "introduction": [
+        "Quand on s’intéresse davantage à l’objet ou au produit qu’à la personne qui le fabrique, l’anglais emploie la **voix passive**. On la rencontre sur les étiquettes (« Made in Senegal »), dans les textes sur l’économie et dans les descriptions de fabrication."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Former le passif",
+          "contenu": [
+            "Au présent simple, le passif se forme avec **sujet + is / are + participe passé**. Le complément de la phrase active devient le sujet de la phrase passive : « Farmers grow rice » devient « Rice **is grown** in the valley. » Si le sujet est pluriel, on emploie are : « Colourful boubous **are made** by tailors. » Le participe passé des verbes réguliers se termine par **-ed** (cleaned, baked) ; celui des verbes irréguliers est à apprendre : make → made, grow → grown, sell → sold, write → written, build → built.",
+            "Pour la négation, on ajoute not après be : « Rice **isn’t grown** in the desert. » Pour la question, on inverse be et le sujet : « **Is** bread **baked** every morning? — Yes, it is. » Le sujet actif disparaît souvent, car on ne le connaît pas ou il n’est pas important."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Quand employer le passif, et by",
+          "contenu": [
+            "On emploie le passif quand **l’action ou le résultat** compte plus que celui qui agit : « Peanuts **are grown** in Kaolack. » « Bread **is baked** every morning. » Si l’on veut tout de même préciser l’auteur, on l’introduit avec **by** : « The boubous are made **by** tailors in Médina. » Mais on omet **by** quand l’auteur est évident, inconnu ou sans intérêt.",
+            "Pour décrire un procédé, on enchaîne les verbes au passif avec des mots de liaison : **first**, **then**, **after that**, **finally**. « First, the peanuts are picked. Then they are dried. After that, they are sent to the factory. Finally, the oil is sold in the market. »"
+          ],
+          "attention": "Méthode et pièges fréquents : au passif, on a toujours be + participe passé : on n’oublie jamais be (« Rice grown here » est faux). Be s’accorde avec le nouveau sujet : is au singulier, are au pluriel. Il faut connaître le participe passé des verbes irréguliers (make → made, grow → grown), et ne pas écrire « maked » ni « growed ». Enfin, by introduit l’auteur ; pour la matière, on emploie of, pour le lieu, in.",
+          "exemples_resolus": [
+            {
+              "titre": "Passer de l’actif au passif",
+              "enonce": "Mettez au passif : « Fishermen catch fish in Joal. »",
+              "etapes": [
+                "Le complément de l’actif (fish) devient le sujet : Fish.",
+                "On ajoute is / are selon le sujet : fish est ici un pluriel collectif, donc are.",
+                "On met le verbe au participe passé : caught (catch est irrégulier).",
+                "L’auteur peut être gardé avec by : by fishermen."
+              ],
+              "conclusion": "« Fish are caught in Joal (by fishermen). »"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Made of et made in",
+      "introduction": [
+        "Deux expressions très fréquentes utilisent le passif : l’une indique la matière, l’autre le lieu de fabrication. On les lit sur toutes les étiquettes et on les emploie pour décrire un objet."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Matière et origine",
+          "contenu": [
+            "**Made of** donne la matière dont est fait l’objet : « This table is **made of** wood. » « The bag is **made of** leather. » « The bowl is **made of** plastic. » **Made in** donne le lieu de fabrication : « These shoes are **made in** Senegal. » « This phone is made in China. » Pour dire de qui il vient, on emploie **made by** : « This boubou was made by my aunt. »",
+            "Pour décrire un objet, on combine ces trois indications : « This djembe is made of wood and goat skin. It is made in Senegal by a craftsman in Thiès. » Les mots **wood** (bois), **leather** (cuir), **cotton** (coton), **gold** (or), **metal** (métal) et **glass** (verre) sont indispensables."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Décrire la fabrication d’un produit",
+          "contenu": [
+            "Voici un court texte sur l’huile d’arachide : « Peanuts are grown in the Peanut Basin near Kaolack. They are picked in October and they are dried in the sun. Then the oil is made in a factory. Finally, it is sold in bottles in shops and markets. » Ce texte emploie le passif pour décrire le procédé de bout en bout, sans citer les travailleurs.",
+            "On peut ensuite poser des questions sur le procédé : « Where are peanuts grown? — They are grown near Kaolack. » « How is the oil made? — It is made in a factory. » « When are the peanuts picked? — They are picked in October. » Pour répondre, on reprend be et le participe passé, ce qui donne une réponse complète."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Métiers et verbes",
+      "enonce": "Associez chaque métier à son action : farmer, tailor, nurse, baker. Actions : makes bread, grows crops, makes clothes, looks after patients.",
+      "corrige_etapes": [
+        "farmer : grows crops. tailor : makes clothes.",
+        "nurse : looks after patients. baker : makes bread.",
+        "Au présent simple, le verbe prend -s à la troisième personne."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Mettre au passif",
+      "enonce": "Mettez au passif : 1) Farmers grow peanuts. 2) Tailors make boubous. 3) Bakers bake bread every morning.",
+      "corrige_etapes": [
+        "1) Peanuts are grown (by farmers). 2) Boubous are made (by tailors).",
+        "3) Bread is baked every morning (by bakers).",
+        "Le complément devient le sujet ; is / are s’accorde avec lui."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Made of ou made in",
+      "enonce": "Complétez avec of ou in : 1) This chair is made ... wood. 2) These sandals are made ... Senegal. 3) The ring is made ... gold.",
+      "corrige_etapes": [
+        "1) made of wood : la matière. 2) made in Senegal : le lieu.",
+        "3) made of gold : la matière.",
+        "Of pour la matière, in pour le lieu, by pour l’auteur."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Corriger les erreurs",
+      "enonce": "Corrigez : 1) Rice grown in the valley. 2) Boubous is made by tailors. 3) The table is maked of wood.",
+      "corrige_etapes": [
+        "1) Rice is grown in the valley : il manque be.",
+        "2) Boubous are made by tailors : le sujet est pluriel.",
+        "3) The table is made of wood : le participe passé de make est made."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Le chemin de l’huile",
+      "enonce": "Décrivez en quatre phrases au passif comment on fabrique l’huile d’arachide, avec first, then, after that, finally.",
+      "corrige_etapes": [
+        "Modèle : « First, peanuts are grown near Kaolack. Then they are picked and dried. After that, they are pressed in a factory. Finally, the oil is sold in bottles. »",
+        "On vérifie : is / are + participe passé à chaque phrase ; accord de be avec le sujet.",
+        "Tout procédé cohérent est accepté."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Un objet de chez nous",
+      "enonce": "Sujet : décrivez en six phrases un objet fabriqué au Sénégal (un boubou, un djembe, un bateau de pêche…). Dites de quoi, où et par qui il est fabriqué, avec le passif, made of et made in, et citez un lieu du Sénégal.",
+      "corrige_etapes": [
+        "Modèle : « The djembe is a drum. It is made of wood and goat skin. It is made in Senegal, often in Thiès. First, the wood is cut. Then the skin is fixed on the top. It is played at weddings and festivals. »",
+        "On vérifie : is / are + participe passé ; made of pour la matière ; made in pour le lieu ; orthographe.",
+        "Tout objet et toute description cohérents sont acceptés."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle phrase est au passif ?",
+      "options": [
+        "Tailors make boubous.",
+        "Boubous are made by tailors.",
+        "Tailors are making boubous.",
+        "Tailors made boubous."
+      ],
+      "correctIndex": 1,
+      "explanation": "Be + participe passé."
+    },
+    {
+      "question": "Complétez : « Rice ... in the valley. »",
+      "options": [
+        "is grow",
+        "is grown",
+        "grown",
+        "are grow"
+      ],
+      "correctIndex": 1,
+      "explanation": "Is + participe passé de grow."
+    },
+    {
+      "question": "Complétez : « Boubous ... by tailors. »",
+      "options": [
+        "is made",
+        "are made",
+        "are make",
+        "is make"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sujet pluriel : are made."
+    },
+    {
+      "question": "« Made of » indique :",
+      "options": [
+        "le lieu",
+        "la matière",
+        "l’auteur",
+        "le temps"
+      ],
+      "correctIndex": 1,
+      "explanation": "Of : la matière."
+    },
+    {
+      "question": "« Made in » indique :",
+      "options": [
+        "le lieu de fabrication",
+        "la matière",
+        "l’auteur",
+        "la couleur"
+      ],
+      "correctIndex": 0,
+      "explanation": "In : le lieu."
+    },
+    {
+      "question": "Quel est le participe passé de « sell » ?",
+      "options": [
+        "selled",
+        "sold",
+        "selling",
+        "sells"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sell est irrégulier : sold."
+    },
+    {
+      "question": "Quelle est la question passive correcte ?",
+      "options": [
+        "Is bread baked every day?",
+        "Does bread baked every day?",
+        "Bread is baked every day?",
+        "Is bread bake every day?"
+      ],
+      "correctIndex": 0,
+      "explanation": "Is + sujet + participe passé."
+    },
+    {
+      "question": "« What does your father do? » demande :",
+      "options": [
+        "son âge",
+        "son métier",
+        "son nom",
+        "sa taille"
+      ],
+      "correctIndex": 1,
+      "explanation": "What do you do ? : métier."
+    },
+    {
+      "question": "Quel article convient : « She is ... engineer. » ?",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "one"
+      ],
+      "correctIndex": 1,
+      "explanation": "An devant une voyelle."
+    },
+    {
+      "question": "Quel mot introduit l’auteur de l’action au passif ?",
+      "options": [
+        "of",
+        "in",
+        "by",
+        "at"
+      ],
+      "correctIndex": 2,
+      "explanation": "By + agent."
+    },
+    {
+      "question": "Quelle phrase est correcte ?",
+      "options": [
+        "The bag is made of leather.",
+        "The bag is make of leather.",
+        "The bag made of leather is.",
+        "The bag is maked of leather."
+      ],
+      "correctIndex": 0,
+      "explanation": "Is made of."
+    }
+  ],
+  "fiche_memo": [
+    "Métiers : be + a / an + métier ; What does he do ?",
+    "Passif présent : sujet + is / are + participe passé.",
+    "By + auteur, seulement si l’on veut le préciser.",
+    "Participes passés : make → made, grow → grown, sell → sold, build → built.",
+    "Made of : matière ; made in : lieu ; made by : auteur.",
+    "Procédé : first, then, after that, finally."
+  ],
+  "lexique": [
+    {
+      "terme": "Carpenter",
+      "definition": "Menuisier."
+    },
+    {
+      "terme": "Tailor",
+      "definition": "Tailleur."
+    },
+    {
+      "terme": "Leather",
+      "definition": "Cuir."
+    },
+    {
+      "terme": "Grown",
+      "definition": "Cultivé (participe passé de grow)."
+    },
+    {
+      "terme": "Factory",
+      "definition": "Usine."
+    },
+    {
+      "terme": "Craftsman",
+      "definition": "Artisan."
+    },
+    {
+      "terme": "Wood",
+      "definition": "Bois."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Règle",
+      "front": "Comment forme-t-on le passif au présent ?",
+      "back": "Is / are + participe passé."
+    },
+    {
+      "tag": "Règle",
+      "front": "Que devient le complément actif ?",
+      "back": "Le sujet de la phrase passive."
+    },
+    {
+      "tag": "Mot",
+      "front": "Made of ou made in pour la matière ?",
+      "back": "Made of."
+    },
+    {
+      "tag": "Mot",
+      "front": "Participe passé de grow ?",
+      "back": "Grown."
+    },
+    {
+      "tag": "Piège",
+      "front": "Peut-on omettre be ?",
+      "back": "Non : Rice is grown, jamais Rice grown."
+    },
+    {
+      "tag": "Formule",
+      "front": "Comment demander un métier ?",
+      "back": "What does he do ? / What is his job ?"
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : Loisirs, objets et métiers",
+  "resume_court": "Nommer des métiers courants et décrire ce que fait chaque professionnel, découvrir la voix passive au présent simple (is / are + participe passé), et dire de quoi et où un objet est fabriqué avec made of et made in.",
+  "schemas": [
+    {
+      "id": "5a-09-passif",
+      "titre": "Schéma : de l’actif au passif, made of et made in",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la voix passive au présent : le complément de la phrase active devient le sujet, le verbe devient is ou are suivi du participe passé, et le sujet actif devient le complément introduit par by\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">De la phrase active à la phrase passive</text>\n  <rect x=\"20\" y=\"40\" width=\"680\" height=\"80\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">ACTIF</text>\n  <text x=\"360\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"15\">Farmers  grow  rice  in the valley.</text>\n  <text x=\"130\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">sujet</text><text x=\"300\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">verbe</text><text x=\"440\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">complément</text>\n  <text x=\"360\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"22\" font-weight=\"700\">↓</text>\n  <rect x=\"20\" y=\"160\" width=\"680\" height=\"80\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#3B82F6\">PASSIF</text>\n  <text x=\"360\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"15\">Rice  is grown  in the valley  (by farmers).</text>\n  <text x=\"130\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">nouveau sujet</text><text x=\"290\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">is / are + participe passé</text><text x=\"560\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">agent facultatif</text>\n  <rect x=\"20\" y=\"258\" width=\"330\" height=\"50\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"185\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">made of : la matière</text><text x=\"185\" y=\"296\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">This table is made of wood.</text>\n  <rect x=\"370\" y=\"258\" width=\"330\" height=\"50\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"535\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">made in : le lieu</text><text x=\"535\" y=\"296\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">These shoes are made in Senegal.</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Dans la phrase active, le sujet fait l’action (Farmers grow rice)."
+        },
+        {
+          "num": 2,
+          "label": "Dans la phrase passive, le complément devient le sujet : is / are + participe passé, et by + agent si l’on veut le citer."
+        },
+        {
+          "num": 3,
+          "label": "Made of indique la matière, made in indique le lieu de fabrication."
+        }
+      ]
+    }
+  ]
+}

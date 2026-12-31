@@ -1,0 +1,508 @@
+{
+  "id": "5eme-ang-13-getting-around",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 13,
+  "titre_chapitre": "Getting around : times, timetables and directions",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Dire l’heure avec past et to.",
+    "Lire un horaire de transport.",
+    "Demander son chemin poliment.",
+    "Donner un itinéraire avec les prépositions de lieu."
+  ],
+  "prerequis": [
+    "Connaître les nombres.",
+    "Connaître l’impératif."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "How do you say 8:45?",
+      "options": [
+        "a quarter past eight",
+        "half past eight",
+        "a quarter to nine",
+        "eight forty"
+      ],
+      "correctIndex": 2,
+      "explanation": "8:45 : a quarter to nine."
+    },
+    {
+      "question": "« Turn left » means:",
+      "options": [
+        "Tournez à gauche.",
+        "Tournez à droite.",
+        "Allez tout droit.",
+        "Traversez."
+      ],
+      "correctIndex": 0,
+      "explanation": "Left : gauche."
+    },
+    {
+      "question": "« Opposite » means:",
+      "options": [
+        "à côté de",
+        "en face de",
+        "entre",
+        "derrière"
+      ],
+      "correctIndex": 1,
+      "explanation": "Opposite : en face de."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Dire et lire l’heure",
+      "introduction": [
+        "Prendre le car rapide, le bus ou le TER à Dakar suppose de savoir lire un horaire et de demander l’heure. L’anglais a ses propres règles pour dire l’heure, différentes du français : on commence par les minutes, puis on dit past ou to."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Past et to",
+          "contenu": [
+            "Pour les minutes de **1 à 30**, on emploie **past** (après) : 8:10 = **ten past eight**. Pour les minutes de **31 à 59**, on emploie **to** (avant) et on compte vers l’heure suivante : 8:50 = **ten to nine**. Les repères principaux sont : 8:00 = **eight o’clock** ; 8:15 = **a quarter past eight** ; 8:30 = **half past eight** ; 8:45 = **a quarter to nine**.",
+            "Pour demander l’heure : « **What time is it?** » ou « **What’s the time?** » Pour demander à quelle heure commence une action : « **What time does** the lesson **start**? — It starts **at** seven thirty. » On emploie **at** devant l’heure, **in the morning / afternoon / evening** pour la période, et **at night** pour la nuit. Les abréviations **a.m.** (avant midi) et **p.m.** (après midi) précisent le moment."
+          ],
+          "tableau": {
+            "titre": "Dire l’heure",
+            "headers": [
+              "Heure",
+              "Forme courante",
+              "Forme numérique"
+            ],
+            "rows": [
+              [
+                "7:00",
+                "seven o’clock",
+                "seven"
+              ],
+              [
+                "7:15",
+                "a quarter past seven",
+                "seven fifteen"
+              ],
+              [
+                "7:30",
+                "half past seven",
+                "seven thirty"
+              ],
+              [
+                "7:45",
+                "a quarter to eight",
+                "seven forty-five"
+              ],
+              [
+                "7:55",
+                "five to eight",
+                "seven fifty-five"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Lire un horaire",
+          "contenu": [
+            "Dans les gares, les aéroports et sur les panneaux de bus, on lit surtout la forme **numérique** : « The train to Diamniadio **leaves at** 09:20 (nine twenty) and **arrives at** 09:55 (nine fifty-five). » Les verbes utiles sont **leave** (partir), **arrive** (arriver), **start** (commencer), **finish** (finir), **depart** (partir, en gare) et **be late** (être en retard).",
+            "Un horaire se présente en tableau : une colonne pour la destination (destination), une pour l’heure de départ (departure), une pour l’arrivée (arrival), et parfois le quai (platform). On répond à des questions comme : « What time does the bus to Thiès leave? — It leaves at ten past eight. » « How long does the journey take? — It takes about an hour. »"
+          ]
+        }
+      ],
+      "schema_ids": [
+        "5a-13-chemin"
+      ]
+    },
+    {
+      "titre": "Demander et donner son chemin",
+      "introduction": [
+        "Dans une ville que l’on ne connaît pas, il faut savoir demander son chemin avec politesse, comprendre la réponse et expliquer à son tour un itinéraire."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Demander poliment",
+          "contenu": [
+            "Pour demander son chemin, on commence par **Excuse me** : « **Excuse me**, where is the post office? » « **Excuse me**, how can I get to the market, please? » « **Excuse me**, is there a pharmacy near here? » On peut préciser : « Is it far from here? — No, it’s about five minutes on foot. » Et on termine toujours par **Thank you** ou **Thanks a lot**.",
+            "Quelques formules utiles pour le trajet : **on foot** (à pied), **by bus**, **by taxi**, **by car rapide**, **by boat**. « How do I get to Gorée Island? — You take the ferry from Dakar. » La durée se dit avec **It takes + durée** : « It takes twenty minutes by bus. »"
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Donner un itinéraire",
+          "contenu": [
+            "Pour indiquer le chemin, on emploie l’**impératif** : **Go straight on** (allez tout droit), **Turn left** (tournez à gauche), **Turn right** (tournez à droite), **Cross the street** (traversez la rue), **Take the first / second street on the left** (prenez la première / deuxième rue à gauche), **Go past the bank** (passez devant la banque). On donne les repères avec **at the traffic lights**, **at the roundabout** (au rond-point), **on the corner**.",
+            "Pour situer le lieu d’arrivée, on emploie les prépositions : **next to** (à côté de), **opposite** (en face de), **between** (entre), **behind** (derrière), **in front of** (devant), **near** (près de). « The bank is **opposite** the school. » « The pharmacy is **between** the baker’s and the post office. »"
+          ],
+          "attention": "Méthode et pièges fréquents : pour l’heure, past s’emploie de 1 à 30 minutes et to de 31 à 59 (8:40 = twenty to nine, non « twenty past eight »). Pour demander son chemin, on commence toujours par Excuse me et on termine par Thank you. Les indications se donnent à l’impératif, sans sujet (Turn left, non « You turn left » en début de consigne). Ne confondez pas opposite (en face de) et next to (à côté de), ni left (gauche) et right (droite).",
+          "tableau": {
+            "titre": "Les expressions de direction",
+            "headers": [
+              "Expression",
+              "Signification"
+            ],
+            "rows": [
+              [
+                "Go straight on / ahead",
+                "Aller tout droit"
+              ],
+              [
+                "Turn left / Turn right",
+                "Tourner à gauche / à droite"
+              ],
+              [
+                "Cross the street / the bridge",
+                "Traverser la rue / le pont"
+              ],
+              [
+                "It’s next to / opposite / between…",
+                "C’est à côté de / en face de / entre…"
+              ],
+              [
+                "at the roundabout",
+                "au rond-point"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Mises en situation",
+      "introduction": [
+        "On rassemble maintenant l’heure et l’itinéraire dans des dialogues réalistes, comme ceux que l’on rencontre à l’examen."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Un dialogue d’orientation",
+          "contenu": [
+            "Touriste : « Excuse me, how do I get to Independence Square? » Passante : « Go straight on for two hundred metres, turn right at the bank, and it’s opposite the big hotel. » Touriste : « Is it far? » Passante : « No, it’s about five minutes on foot. » Touriste : « Thank you very much! » Passante : « You’re welcome. »",
+            "Ce dialogue emploie la politesse, l’impératif et les prépositions. Pour le rédiger soi-même, on choisit un point de départ, un point d’arrivée et deux ou trois repères sur le trajet, puis on écrit les consignes dans l’ordre."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Dire l’heure et situer un lieu",
+              "enonce": "Écrivez en anglais : « Le car pour Thiès part à 8 h 45. La gare routière est en face de la banque. »",
+              "etapes": [
+                "8:45 : on compte vers l’heure suivante, a quarter to nine.",
+                "Le verbe partir devient leaves, car le car est un sujet à la troisième personne.",
+                "En face de se dit opposite."
+              ],
+              "conclusion": "« The bus to Thiès leaves at a quarter to nine. The bus station is opposite the bank. »"
+            }
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Parler de sa journée et de ses trajets",
+          "contenu": [
+            "Pour décrire son emploi du temps : « I get up at six fifteen. I leave home at seven and I take the bus to school. Lessons start at half past seven and finish at one o’clock. I go home at a quarter past one. » On emploie le présent simple avec des heures et on utilise les connecteurs **then**, **after that**.",
+            "Pour décrire un trajet quotidien : « My school is ten minutes from my house. I walk there with my friends. It takes me about fifteen minutes because we talk a lot! » On peut aussi comparer plusieurs moyens de transport : « The car rapide is cheaper than the taxi, but it is slower. »"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Dire l’heure",
+      "enonce": "Écrivez en toutes lettres : 1) 6:15 2) 6:30 3) 6:45 4) 6:10 5) 6:50.",
+      "corrige_etapes": [
+        "1) a quarter past six. 2) half past six. 3) a quarter to seven.",
+        "4) ten past six. 5) ten to seven.",
+        "Past de 1 à 30 minutes, to de 31 à 59 avec l’heure suivante."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Les directions",
+      "enonce": "Traduisez : 1) Allez tout droit. 2) Tournez à gauche. 3) Traversez la rue. 4) C’est en face de la banque.",
+      "corrige_etapes": [
+        "1) Go straight on. 2) Turn left.",
+        "3) Cross the street. 4) It’s opposite the bank.",
+        "Les consignes se donnent à l’impératif, sans sujet."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Lire un horaire",
+      "enonce": "Le bus pour Kaolack part à 07:40 et arrive à 10:10. Écrivez deux phrases pour donner l’heure de départ et d’arrivée en toutes lettres.",
+      "corrige_etapes": [
+        "« The bus to Kaolack leaves at twenty to eight. It arrives at ten past ten. »",
+        "7:40 se dit twenty to eight ; 10:10 se dit ten past ten.",
+        "On peut aussi écrire seven forty et ten ten en forme numérique."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Situer un lieu",
+      "enonce": "La pharmacie est entre la boulangerie et la poste. L’école est en face de la mosquée. Écrivez deux phrases en anglais.",
+      "corrige_etapes": [
+        "« The pharmacy is between the baker’s and the post office. »",
+        "« The school is opposite the mosque. »",
+        "Between se construit avec and ; opposite n’a pas de préposition après lui."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Corriger les erreurs",
+      "enonce": "Corrigez : 1) It’s twenty past nine (9:40). 2) Turn to left. 3) The bank is in front the school.",
+      "corrige_etapes": [
+        "1) It’s twenty to ten : de 31 à 59, on emploie to avec l’heure suivante.",
+        "2) Turn left : pas de to après turn.",
+        "3) The bank is in front of the school : il manque of."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Un itinéraire dans ma ville",
+      "enonce": "Sujet : un touriste est à la gare de Dakar et veut aller à la place de l’Indépendance. Écrivez un dialogue de huit répliques où il demande son chemin et où vous lui donnez un itinéraire avec l’heure du prochain bus.",
+      "corrige_etapes": [
+        "Modèle : « Excuse me, how can I get to Independence Square? — Go straight on, turn left at the traffic lights and cross the street. It’s opposite the bank. — Is it far? — No, it’s ten minutes on foot. The next bus leaves at a quarter past nine. — Thank you very much! »",
+        "On vérifie : Excuse me ; impératif ; prépositions de lieu ; heure avec past et to ; politesse.",
+        "Tout dialogue cohérent est accepté."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "8:15 se dit :",
+      "options": [
+        "a quarter to eight",
+        "a quarter past eight",
+        "half past eight",
+        "eight fifty"
+      ],
+      "correctIndex": 1,
+      "explanation": "Quarter past."
+    },
+    {
+      "question": "8:30 se dit :",
+      "options": [
+        "half past eight",
+        "half to nine",
+        "eight o’clock",
+        "thirty to eight"
+      ],
+      "correctIndex": 0,
+      "explanation": "Half past."
+    },
+    {
+      "question": "8:45 se dit :",
+      "options": [
+        "a quarter past eight",
+        "a quarter to nine",
+        "eight forty-five past",
+        "half to nine"
+      ],
+      "correctIndex": 1,
+      "explanation": "Quarter to nine."
+    },
+    {
+      "question": "« Turn right » signifie :",
+      "options": [
+        "Tournez à gauche.",
+        "Tournez à droite.",
+        "Allez tout droit.",
+        "Revenez."
+      ],
+      "correctIndex": 1,
+      "explanation": "Right : droite."
+    },
+    {
+      "question": "« Next to » signifie :",
+      "options": [
+        "en face de",
+        "à côté de",
+        "entre",
+        "derrière"
+      ],
+      "correctIndex": 1,
+      "explanation": "Next to : à côté de."
+    },
+    {
+      "question": "Pour demander son chemin, on commence par :",
+      "options": [
+        "Hey you",
+        "Excuse me",
+        "Go away",
+        "Stop"
+      ],
+      "correctIndex": 1,
+      "explanation": "Excuse me."
+    },
+    {
+      "question": "« Leave » signifie :",
+      "options": [
+        "arriver",
+        "partir",
+        "attendre",
+        "tourner"
+      ],
+      "correctIndex": 1,
+      "explanation": "Leave : partir."
+    },
+    {
+      "question": "Quelle phrase est correcte ?",
+      "options": [
+        "It takes twenty minutes by bus.",
+        "It take twenty minutes by bus.",
+        "It takes twenty minute by bus.",
+        "It taking twenty minutes."
+      ],
+      "correctIndex": 0,
+      "explanation": "It takes + durée."
+    },
+    {
+      "question": "« The bank is in front ... the school. »",
+      "options": [
+        "to",
+        "of",
+        "at",
+        "in"
+      ],
+      "correctIndex": 1,
+      "explanation": "In front of."
+    },
+    {
+      "question": "Quelle phrase est un itinéraire ?",
+      "options": [
+        "Go straight on and turn left.",
+        "I am going straight.",
+        "He went left.",
+        "We were turning."
+      ],
+      "correctIndex": 0,
+      "explanation": "Impératif."
+    },
+    {
+      "question": "« At the roundabout » signifie :",
+      "options": [
+        "au rond-point",
+        "au carrefour à feux",
+        "à la gare",
+        "au pont"
+      ],
+      "correctIndex": 0,
+      "explanation": "Roundabout : rond-point."
+    }
+  ],
+  "fiche_memo": [
+    "Past : minutes 1 à 30 ; to : minutes 31 à 59 avec l’heure suivante.",
+    "A quarter past / to ; half past ; o’clock.",
+    "Excuse me … Thank you : politesse pour demander son chemin.",
+    "Go straight on ; turn left / right ; cross the street.",
+    "Next to, opposite, between, behind, in front of, near.",
+    "It takes + durée ; by bus, on foot, by taxi."
+  ],
+  "lexique": [
+    {
+      "terme": "Timetable",
+      "definition": "Horaire (de train, bus) ou emploi du temps."
+    },
+    {
+      "terme": "Roundabout",
+      "definition": "Rond-point."
+    },
+    {
+      "terme": "Traffic lights",
+      "definition": "Feux de circulation."
+    },
+    {
+      "terme": "On foot",
+      "definition": "À pied."
+    },
+    {
+      "terme": "Platform",
+      "definition": "Quai."
+    },
+    {
+      "terme": "Journey",
+      "definition": "Trajet, voyage."
+    },
+    {
+      "terme": "Far",
+      "definition": "Loin."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Règle",
+      "front": "Quand emploie-t-on past ?",
+      "back": "Pour les minutes de 1 à 30."
+    },
+    {
+      "tag": "Règle",
+      "front": "Quand emploie-t-on to ?",
+      "back": "Pour les minutes de 31 à 59."
+    },
+    {
+      "tag": "Mot",
+      "front": "Opposite signifie ?",
+      "back": "En face de."
+    },
+    {
+      "tag": "Formule",
+      "front": "Comment aborder un inconnu ?",
+      "back": "Excuse me…"
+    },
+    {
+      "tag": "Mot",
+      "front": "Que signifie roundabout ?",
+      "back": "Rond-point."
+    },
+    {
+      "tag": "Formule",
+      "front": "Comment dire la durée du trajet ?",
+      "back": "It takes + durée."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 5 : Se déplacer, décrire et rapporter",
+  "resume_court": "Dire et lire l’heure avec past et to, consulter un horaire de bus ou de train, demander son chemin poliment et donner un itinéraire avec les verbes d’orientation et les prépositions de lieu.",
+  "schemas": [
+    {
+      "id": "5a-13-chemin",
+      "titre": "Schéma : l’heure, le chemin et les directions",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de l’heure et de l’orientation : past pour les minutes de 1 à 30, to pour les minutes de 31 à 59, et les expressions go straight on, turn left, turn right, opposite, next to\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">L’heure et le chemin</text>\n  <rect x=\"20\" y=\"40\" width=\"325\" height=\"130\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"182\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Dire l’heure</text>\n  <text x=\"182\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">8:00  eight o’clock</text><text x=\"182\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">8:15  a quarter past eight</text>\n  <text x=\"182\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">8:30  half past eight</text><text x=\"182\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">8:45  a quarter to nine</text>\n  <text x=\"182\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">past : 1 à 30  /  to : 31 à 59</text>\n  <rect x=\"375\" y=\"40\" width=\"325\" height=\"130\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"537\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Demander son chemin</text>\n  <text x=\"537\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Excuse me, where is the post office ?</text>\n  <text x=\"537\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">How can I get to the market, please ?</text>\n  <text x=\"537\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Is it far from here ?</text>\n  <text x=\"537\" y=\"152\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Thank you very much.</text>\n  <rect x=\"20\" y=\"195\" width=\"680\" height=\"115\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"217\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les directions</text>\n  <text x=\"190\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">go straight on</text><text x=\"360\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">turn left / turn right</text><text x=\"550\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">cross the street</text>\n  <text x=\"190\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">next to  (à côté de)</text><text x=\"360\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">opposite  (en face de)</text><text x=\"550\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">between  (entre)</text>\n  <text x=\"360\" y=\"294\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">at the roundabout, at the traffic lights, on the corner</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Past pour les minutes de 1 à 30, to pour les minutes de 31 à 59."
+        },
+        {
+          "num": 2,
+          "label": "Pour demander son chemin, on dit Excuse me, puis on remercie."
+        },
+        {
+          "num": 3,
+          "label": "Les directions se donnent à l’impératif, avec les prépositions de lieu."
+        }
+      ]
+    }
+  ]
+}

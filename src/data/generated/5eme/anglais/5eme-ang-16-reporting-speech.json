@@ -1,0 +1,518 @@
+{
+  "id": "5eme-ang-16-reporting-speech",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 16,
+  "titre_chapitre": "He said that… : reported speech and orders",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Distinguer say et tell.",
+    "Adapter les pronoms et les temps.",
+    "Rapporter un ordre avec tell ou ask + to.",
+    "Rédiger un court compte rendu de conversation."
+  ],
+  "prerequis": [
+    "Connaître le présent simple et le prétérit.",
+    "Connaître les pronoms personnels."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Which verb is followed by a person (told me)?",
+      "options": [
+        "say",
+        "tell",
+        "speak",
+        "talk"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tell est suivi d’une personne."
+    },
+    {
+      "question": "« I am tired », reported with said:",
+      "options": [
+        "She said she is tired.",
+        "She said she was tired.",
+        "She said I was tired.",
+        "She said she will tired."
+      ],
+      "correctIndex": 1,
+      "explanation": "Le temps recule : am devient was."
+    },
+    {
+      "question": "« Open the door ! » is reported:",
+      "options": [
+        "He told me open the door.",
+        "He told me to open the door.",
+        "He said me to open the door.",
+        "He told me opening the door."
+      ],
+      "correctIndex": 1,
+      "explanation": "Tell + personne + to + verbe."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Say et tell : rapporter ce que l’on dit",
+      "introduction": [
+        "À l’école, à la maison ou au marché, on raconte sans cesse ce que quelqu’un a dit : « Maman a dit qu’elle arriverait tard. » En anglais, il existe deux manières : le **discours direct**, qui répète les mots exacts entre guillemets, et le **discours rapporté** (reported speech), qui les transmet sans les guillemets."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Say et tell",
+          "contenu": [
+            "On emploie **say** quand on ne nomme pas la personne à qui l’on parle : « Awa **said** that she was tired. » On emploie **tell** quand on nomme ou désigne cette personne : « Awa **told** me that she was tired. » Tell est donc toujours suivi d’un **complément de personne** (me, him, us, the teacher). Avec say, on peut ajouter « to » : « Awa said **to me** that she was tired », mais cette tournure est moins courante.",
+            "Le mot **that** est facultatif : « Awa said she was tired » est aussi correct. On l’emploie surtout à l’écrit. Avec **tell**, on garde le complément : « The teacher told us that the exam was easy. » On n’écrit pas « told that » sans personne : « The teacher told that… » est faux.",
+            "Le **discours direct** s’écrit avec des guillemets et une virgule : Ibrahima says, « I like football. » Dans le discours rapporté, on supprime les guillemets et on adapte les mots : Ibrahima says (that) he likes football."
+          ],
+          "attention": "Méthode et pièges fréquents : on ne dit pas « He said me » : après said, on met une phrase ou « to me ». Après told, il faut toujours une personne : « He told me ». Et dans le discours rapporté, on supprime les guillemets, on change les pronoms (I devient he ou she) et on fait reculer le verbe quand le verbe introducteur est au passé.",
+          "tableau": {
+            "titre": "Say ou tell",
+            "headers": [
+              "Verbe",
+              "Construction",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "say",
+                "say (that) + phrase",
+                "She said that she was tired."
+              ],
+              [
+                "say",
+                "say to + personne",
+                "He said to me that he was late."
+              ],
+              [
+                "tell",
+                "tell + personne + (that)",
+                "He told me that he was late."
+              ],
+              [
+                "tell",
+                "tell + personne + to + verbe",
+                "He told me to wait."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les pronoms changent",
+          "contenu": [
+            "Quand on rapporte, il faut adapter les pronoms au point de vue de celui qui raconte. Awa dit : « **I** am tired. » Je rapporte : « Awa says **she** is tired. » Moussa dit à Fatou : « **I** will help **you**. » Fatou rapporte : « Moussa said **he** would help **me**. » On se demande : qui parle, et à qui ?",
+            "Les adjectifs possessifs changent aussi : Awa dit : « **My** brother lives in Thiès. » devient « Awa says that **her** brother lives in Thiès. » Si c’est vous qui rapportez vos propres paroles, les pronoms restent les mêmes : « I said that I was tired. »"
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Rapporter une phrase",
+              "enonce": "Rapportez avec says : Moussa says, « I like my school. »",
+              "etapes": [
+                "Le verbe introducteur est au présent : le temps du verbe ne change pas.",
+                "Le pronom I devient he ; my devient his.",
+                "On supprime les guillemets et on peut ajouter that."
+              ],
+              "conclusion": "« Moussa says (that) he likes his school. »"
+            }
+          ]
+        }
+      ],
+      "schema_ids": [
+        "5a-16-rapporte"
+      ]
+    },
+    {
+      "titre": "Le recul des temps",
+      "introduction": [
+        "Lorsque le verbe introducteur est au passé (said, told), le verbe de la phrase rapportée recule d’un temps. C’est la règle de la **concordance des temps**."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Verbe introducteur au présent ou au passé",
+          "contenu": [
+            "Si le verbe introducteur est au **présent** (says, tells), le temps ne change pas : « Awa says : ‹ I am happy › » devient « Awa says she is happy. » Si le verbe introducteur est au **passé**, le temps recule : « Awa said : ‹ I am happy › » devient « Awa said she **was** happy. »",
+            "Voici les principaux changements : le présent simple devient le prétérit (« I like » → « he liked »), le présent continu devient le past continuous (« I am working » → « she was working »), **will** devient **would** (« I will come » → « he would come ») et **can** devient **could** (« I can swim » → « she could swim »). Le prétérit devient le past perfect, que vous verrez plus tard.",
+            "Certaines expressions de temps changent aussi : **today** devient **that day**, **tomorrow** devient **the next day**, **yesterday** devient **the day before**, **now** devient **then**, **here** devient **there**. Exemple : Moussa said : « I will come **tomorrow**. » devient « Moussa said that he would come **the next day**. »"
+          ],
+          "attention": "Méthode et pièges fréquents : le temps ne recule que si le verbe introducteur est au passé. « She says she is tired » garde is, mais « She said she was tired » prend was. N’oubliez pas non plus d’adapter les marqueurs de temps : tomorrow devient the next day.",
+          "tableau": {
+            "titre": "Le recul des temps",
+            "headers": [
+              "Discours direct",
+              "Discours rapporté",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "am / is / are",
+                "was / were",
+                "I am ill → she said she was ill."
+              ],
+              [
+                "présent simple",
+                "prétérit",
+                "I like → he said he liked."
+              ],
+              [
+                "will",
+                "would",
+                "I will come → he said he would come."
+              ],
+              [
+                "can",
+                "could",
+                "I can help → she said she could help."
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Les questions rapportées",
+          "contenu": [
+            "Pour rapporter une question, on emploie **asked** et on retire le point d’interrogation ; l’ordre redevient celui d’une phrase affirmative, sans do ni did : « Where do you live ? » devient « He asked me **where I lived**. » On n’écrit pas « where did I live ». Pour une question sans mot interrogatif, on emploie **if** ou **whether** : « Do you like rice ? » devient « She asked me **if** I liked rice. »"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Rapporter des ordres et des demandes",
+      "introduction": [
+        "Pour rapporter un ordre ou un conseil, on emploie **tell** ou **ask** suivi d’une personne et d’un infinitif avec **to**."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Tell et ask + personne + to",
+          "contenu": [
+            "La structure est : **tell / ask + personne + to + verbe**. « Open the door ! » devient « He **told me to open** the door. » « Please help me. » devient « She **asked me to help** her. » Tell est utilisé pour un ordre, ask pour une demande polie.",
+            "Pour un ordre négatif, on place **not** avant to : « Don’t talk ! » devient « The teacher told us **not to talk**. » « Don’t be late ! » devient « My mother told me **not to be** late. » On ne dit jamais « told us to don’t talk ».",
+            "Voici un exemple complet à l’école : « Mr. Sow said to the class : ‹ Open your books and don’t talk. › » devient « Mr. Sow told the class **to open** their books and **not to talk**. » Remarquez que your devient their, car on parle de la classe."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Rapporter un ordre",
+              "enonce": "Rapportez : « Close the window, please ! » said the teacher to Awa.",
+              "etapes": [
+                "Le verbe introducteur est tell (un ordre) ou ask (une demande polie).",
+                "On met la personne : Awa.",
+                "On ajoute to + verbe : to close the window."
+              ],
+              "conclusion": "« The teacher asked Awa to close the window. »"
+            }
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Un petit compte rendu",
+          "contenu": [
+            "Pour écrire un compte rendu de conversation, on varie les verbes : said, told, asked, answered, explained. Exemple après une visite à Saint-Louis : « The guide told us that the bridge was very old. He asked us to stay together and told us not to touch the walls. Then Awa asked him if the museum was open. He said it opened at nine o’clock. » Chaque verbe suit les règles du chapitre."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Say ou tell",
+      "enonce": "Complétez avec said ou told : 1) Awa ... me that she was tired. 2) The teacher ... that the exam was easy. 3) My father ... us a story.",
+      "corrige_etapes": [
+        "1) told : suivi de la personne me.",
+        "2) said : aucune personne. 3) told : suivi de us.",
+        "Tell est toujours suivi d’une personne ; say ne l’est pas."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Rapporter avec un verbe au passé",
+      "enonce": "Rapportez avec said : 1) « I am hungry », says Moussa. 2) « I will help you », says Fatou. 3) « I can swim », says Ibrahima.",
+      "corrige_etapes": [
+        "1) Moussa said he was hungry.",
+        "2) Fatou said she would help me. 3) Ibrahima said he could swim.",
+        "Le verbe recule : am devient was, will devient would, can devient could."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Rapporter des ordres",
+      "enonce": "Rapportez : 1) « Sit down ! » (the teacher to us) 2) « Don’t run ! » (my mother to me) 3) « Please help me. » (Awa to Moussa)",
+      "corrige_etapes": [
+        "1) The teacher told us to sit down.",
+        "2) My mother told me not to run. 3) Awa asked Moussa to help her.",
+        "Tell ou ask + personne + (not) to + verbe ; me devient her selon le point de vue."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Marqueurs de temps",
+      "enonce": "Rapportez avec said : 1) « I will visit Gorée tomorrow », said Awa. 2) « We are here now », said the boys.",
+      "corrige_etapes": [
+        "1) Awa said that she would visit Gorée the next day.",
+        "2) The boys said that they were there then.",
+        "Tomorrow devient the next day ; here devient there ; now devient then ; will devient would."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Corriger les erreurs",
+      "enonce": "Corrigez : 1) He said me that he was late. 2) She told that she was ill. 3) The teacher told us don’t talk.",
+      "corrige_etapes": [
+        "1) He told me that he was late : tell + personne. 2) She said that she was ill : say sans personne.",
+        "3) The teacher told us not to talk : not to + verbe.",
+        "On corrige say et tell selon la personne, puis la structure de l’ordre négatif."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Rapporter une conversation",
+      "enonce": "Sujet : rapportez en huit phrases la conversation suivante entre Awa et sa mère à Kaolack. Awa : « I am going to school. » La mère : « Take your lunch and don’t be late. » Awa : « I will come back at five. » Employez said, told, asked et un marqueur de temps.",
+      "corrige_etapes": [
+        "Modèle : « Awa said that she was going to school. Her mother told her to take her lunch and not to be late. Awa said that she would come back at five. Her mother asked her if she had her notebook. »",
+        "On vérifie : verbes au passé, pronoms adaptés (I devient she, your devient her), tell + personne + to, not to, will devient would.",
+        "Le lieu du Sénégal (Kaolack) et les marqueurs de temps sont aussi vérifiés."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Complétez : « He ... me that he was late. »",
+      "options": [
+        "said",
+        "told",
+        "spoke",
+        "talked"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tell + personne."
+    },
+    {
+      "question": "« I am tired », said Awa. Rapporté :",
+      "options": [
+        "Awa said she is tired.",
+        "Awa said she was tired.",
+        "Awa said I was tired.",
+        "Awa said she will tired."
+      ],
+      "correctIndex": 1,
+      "explanation": "Am devient was."
+    },
+    {
+      "question": "« I will come », said Moussa. Rapporté :",
+      "options": [
+        "Moussa said he will come.",
+        "Moussa said he would come.",
+        "Moussa said he come.",
+        "Moussa said he coming."
+      ],
+      "correctIndex": 1,
+      "explanation": "Will devient would."
+    },
+    {
+      "question": "« Open the door ! » Rapporté :",
+      "options": [
+        "He told me open the door.",
+        "He told me to open the door.",
+        "He said me to open the door.",
+        "He told me opening the door."
+      ],
+      "correctIndex": 1,
+      "explanation": "Tell + personne + to."
+    },
+    {
+      "question": "« Don’t talk ! » Rapporté :",
+      "options": [
+        "She told us don’t talk.",
+        "She told us not to talk.",
+        "She told us to not don’t talk.",
+        "She said us not talk."
+      ],
+      "correctIndex": 1,
+      "explanation": "Not to + verbe."
+    },
+    {
+      "question": "« Tomorrow » devient :",
+      "options": [
+        "today",
+        "the next day",
+        "the day before",
+        "now"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tomorrow : the next day."
+    },
+    {
+      "question": "Avec « says » (présent), le temps du verbe :",
+      "options": [
+        "recule",
+        "ne change pas",
+        "devient futur",
+        "devient passé composé"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pas de recul au présent."
+    },
+    {
+      "question": "Quelle phrase est correcte ?",
+      "options": [
+        "He said me that he left.",
+        "He told me that he left.",
+        "He told that he left.",
+        "He said to that he left."
+      ],
+      "correctIndex": 1,
+      "explanation": "Told me."
+    },
+    {
+      "question": "« Can » devient dans le discours rapporté :",
+      "options": [
+        "could",
+        "would",
+        "should",
+        "must"
+      ],
+      "correctIndex": 0,
+      "explanation": "Can : could."
+    },
+    {
+      "question": "« Where do you live ? » Rapporté :",
+      "options": [
+        "He asked me where did I live.",
+        "He asked me where I lived.",
+        "He asked me where do I live.",
+        "He asked me that I lived."
+      ],
+      "correctIndex": 1,
+      "explanation": "Ordre affirmatif."
+    },
+    {
+      "question": "« Here » devient :",
+      "options": [
+        "there",
+        "now",
+        "then",
+        "today"
+      ],
+      "correctIndex": 0,
+      "explanation": "Here : there."
+    }
+  ],
+  "fiche_memo": [
+    "Say sans personne ; tell avec une personne.",
+    "Pas de guillemets ; les pronoms s’adaptent (I devient he ou she).",
+    "Verbe introducteur au passé : le verbe recule (am → was, will → would, can → could).",
+    "Tomorrow → the next day ; yesterday → the day before ; here → there.",
+    "Ordre : tell + personne + to + verbe ; négatif : not to + verbe.",
+    "Question rapportée : ordre affirmatif, if ou whether."
+  ],
+  "lexique": [
+    {
+      "terme": "Reported speech",
+      "definition": "Discours rapporté."
+    },
+    {
+      "terme": "Order",
+      "definition": "Ordre."
+    },
+    {
+      "terme": "Ask",
+      "definition": "Demander."
+    },
+    {
+      "terme": "Answer",
+      "definition": "Répondre."
+    },
+    {
+      "terme": "Explain",
+      "definition": "Expliquer."
+    },
+    {
+      "terme": "Quote",
+      "definition": "Citation."
+    },
+    {
+      "terme": "Whether",
+      "definition": "Si (question indirecte)."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Règle",
+      "front": "Say ou tell avec une personne ?",
+      "back": "Tell : told me."
+    },
+    {
+      "tag": "Règle",
+      "front": "Que devient will au passé rapporté ?",
+      "back": "Would."
+    },
+    {
+      "tag": "Règle",
+      "front": "Que devient tomorrow ?",
+      "back": "The next day."
+    },
+    {
+      "tag": "Règle",
+      "front": "Comment rapporter un ordre ?",
+      "back": "Tell + personne + to + verbe."
+    },
+    {
+      "tag": "Piège",
+      "front": "Comment rapporter un ordre négatif ?",
+      "back": "Not to + verbe."
+    },
+    {
+      "tag": "Règle",
+      "front": "Le temps recule quand ?",
+      "back": "Quand le verbe introducteur est au passé."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 5 : Se déplacer, décrire et rapporter",
+  "resume_court": "Rapporter les paroles de quelqu’un avec say et tell, adapter les pronoms et les temps lorsque le verbe introducteur est au présent ou au passé, et rapporter des ordres avec tell ou ask + personne + (not) to + verbe.",
+  "schemas": [
+    {
+      "id": "5a-16-rapporte",
+      "titre": "Schéma : le discours rapporté",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma du discours rapporté : une phrase directe entre guillemets devient une phrase indirecte avec say ou tell, les pronoms changent et le verbe recule d’un temps ; les ordres se rapportent avec tell ou ask + personne + to\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Du discours direct au discours rapporté</text>\n  <rect x=\"20\" y=\"40\" width=\"320\" height=\"80\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"180\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Discours direct</text>\n  <text x=\"180\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-style=\"italic\">Awa says : « I am tired. »</text>\n  <text x=\"180\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">les paroles exactes</text>\n  <line x1=\"346\" y1=\"80\" x2=\"380\" y2=\"80\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"380,72 394,80 380,88\" fill=\"#0F172A\"/>\n  <rect x=\"400\" y=\"40\" width=\"300\" height=\"80\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"550\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Discours rapporté</text>\n  <text x=\"550\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-style=\"italic\">Awa says (that) she is tired.</text>\n  <text x=\"550\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pronom : I devient she</text>\n  <rect x=\"20\" y=\"138\" width=\"680\" height=\"78\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Verbe introducteur au passé : le temps recule</text>\n  <text x=\"360\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-style=\"italic\">Awa said : « I am tired. »  →  Awa said (that) she was tired.</text>\n  <text x=\"360\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">am/is → was    do/does → did    will → would    can → could</text>\n  <rect x=\"20\" y=\"232\" width=\"680\" height=\"72\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les ordres : tell / ask + personne + (not) to + verbe</text>\n  <text x=\"360\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-style=\"italic\">« Open the door ! »  →  He told me to open the door.</text>\n  <text x=\"360\" y=\"294\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-style=\"italic\">« Don’t talk ! »  →  She told us not to talk.</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "On supprime les guillemets et on adapte les pronoms."
+        },
+        {
+          "num": 2,
+          "label": "Avec un verbe introducteur au passé, le verbe recule d’un temps."
+        },
+        {
+          "num": 3,
+          "label": "Les ordres se rapportent avec tell ou ask + personne + (not) to + verbe."
+        }
+      ]
+    }
+  ]
+}

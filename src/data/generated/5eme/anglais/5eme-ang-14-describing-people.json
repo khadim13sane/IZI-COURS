@@ -1,0 +1,475 @@
+{
+  "id": "5eme-ang-14-describing-people",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "anglais",
+  "numero_chapitre": 14,
+  "titre_chapitre": "Describing people and places : who, which and the senses",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Décrire l’apparence et le caractère.",
+    "Employer who, which et that.",
+    "Employer look, sound, smell, taste et feel + adjectif.",
+    "Rédiger un portrait complet."
+  ],
+  "prerequis": [
+    "Connaître be et have got.",
+    "Connaître quelques adjectifs."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Which pronoun is used for a person?",
+      "options": [
+        "which",
+        "who",
+        "what",
+        "where"
+      ],
+      "correctIndex": 1,
+      "explanation": "Who : pour une personne."
+    },
+    {
+      "question": "Which sentence is correct?",
+      "options": [
+        "It smells well.",
+        "It smells good.",
+        "It smells goodly.",
+        "It smells wellness."
+      ],
+      "correctIndex": 1,
+      "explanation": "Après smell, on met un adjectif."
+    },
+    {
+      "question": "« Tall » means:",
+      "options": [
+        "petit",
+        "grand",
+        "gros",
+        "mince"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tall : grand."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Décrire une personne",
+      "introduction": [
+        "Décrire un professeur, un parent ou un ami, c’est dire à quoi il ressemble et comment il est. L’anglais sépare l’apparence physique (**appearance**) et le caractère (**personality**). Il faut maîtriser le vocabulaire des deux."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "L’apparence physique",
+          "contenu": [
+            "Pour décrire l’apparence, on emploie **be** avec la taille et la corpulence : « He **is** tall. » « She **is** short and thin. » Et **have got** avec les cheveux et les yeux : « She **has got** long black hair and brown eyes. » Pour les vêtements : « He **is wearing** a white boubou and a cap. » On demande : « **What does** she **look like**? — She is tall and she has got short hair. »",
+            "Pour donner l’âge, on utilise **be** et non have : « My uncle **is** forty years old. » « Awa **is** thirteen. » On ne dit jamais « has thirteen years ». Pour les vêtements, on emploie **be wearing** (porter en ce moment) : « Fatou **is wearing** a blue boubou and yellow sandals. » Pour parler d’une habitude, on emploie le présent simple : « Our teacher **wears** glasses. » Quand on ne connaît pas bien une personne, on peut aussi dire **look like** : « She **looks like** her mother » (elle ressemble à sa mère), et **seem** : « He **seems** tired » (il semble fatigué).",
+            "Voici une courte description modèle, comme on peut en écrire dans une lettre à un correspondant : « My best friend is called Ibrahim. He is twelve years old and he lives in Kaolack. He is tall and slim. He has got short black hair and brown eyes. Today he is wearing a white shirt and grey trousers. He is kind and funny, but sometimes he is a little shy. » Ce texte suit toujours le même ordre : le nom et l’âge, l’apparence, les vêtements, puis le caractère.",
+            "Voici du vocabulaire : **tall** (grand), **short** (petit), **thin** (mince), **fat** ou **plump** (gros, rond), **young** (jeune), **old** (âgé), **handsome** (beau, pour un homme), **pretty** (jolie), **curly / straight hair** (cheveux frisés / raides), **a beard** (une barbe), **glasses** (lunettes). On emploie l’adjectif **avant** le nom : « a tall man », « a pretty girl »."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Le caractère",
+          "contenu": [
+            "Pour décrire le caractère, on emploie be avec un adjectif : « Mr. Sow **is** patient and kind. » Adjectifs utiles : **kind** (gentil), **friendly** (aimable), **funny** (drôle), **shy** (timide), **serious** (sérieux), **lazy** (paresseux), **hard-working** (travailleur), **cheerful** (joyeux), **generous** (généreux), **polite** (poli), **brave** (courageux), **clever** (intelligent).",
+            "On peut justifier un trait par un exemple : « She is generous because she always shares her lunch. » « He is shy, so he doesn’t speak much in class. » Ces phrases emploient because et so, qui relient la cause à la conséquence."
+          ],
+          "tableau": {
+            "titre": "Apparence et caractère",
+            "headers": [
+              "Catégorie",
+              "Verbe",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Taille, corpulence",
+                "be",
+                "He is tall and thin."
+              ],
+              [
+                "Cheveux, yeux",
+                "have got",
+                "She has got curly hair."
+              ],
+              [
+                "Vêtements",
+                "be wearing",
+                "She is wearing a blue dress."
+              ],
+              [
+                "Caractère",
+                "be",
+                "My teacher is kind and patient."
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "5a-14-relatifs"
+      ]
+    },
+    {
+      "titre": "Les pronoms relatifs who, which, that",
+      "introduction": [
+        "Les pronoms relatifs relient deux phrases en ajoutant une précision sur une personne ou une chose, sans couper le discours."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Choisir who, which ou that",
+          "contenu": [
+            "On emploie **who** pour une **personne** : « The girl **who** is wearing a green scarf is my sister. » On emploie **which** pour une **chose**, un **animal** ou un **lieu** : « This is the market **which** sells fresh mangoes. » On peut remplacer who et which par **that** dans la langue courante : « The man **that** lives next door is a doctor. » « The book **that** I read was interesting. »",
+            "Le pronom relatif remplace le sujet de la seconde phrase : « I know a boy. He plays the drums. » devient « I know a boy **who** plays the drums. » On ne répète donc pas he. La proposition relative se place **juste après** le nom qu’elle précise."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Relier deux phrases",
+          "contenu": [
+            "Pour relier deux phrases, on repère le nom commun, on supprime le pronom de la seconde phrase et on met who ou which à sa place. « I have a friend. She lives in Thiès. » → « I have a friend **who** lives in Thiès. » « We visited a village. It is near Kaolack. » → « We visited a village **which** is near Kaolack. »"
+          ],
+          "attention": "Méthode et pièges fréquents : on n’emploie pas who pour une chose ni which pour une personne : the girl who…, the market which…. Après look, sound, smell, taste et feel, on met toujours un adjectif et non un adverbe : It smells good, jamais It smells well. On n’ajoute pas de pronom en plus du relatif : « The girl who she is tall » est faux, on écrit « The girl who is tall ». Et on place l’adjectif avant le nom : a tall man, non « a man tall ».",
+          "exemples_resolus": [
+            {
+              "titre": "Joindre deux phrases",
+              "enonce": "Reliez : « This is the teacher. She teaches English. »",
+              "etapes": [
+                "Le nom commun est the teacher, une personne.",
+                "On supprime she et on emploie who.",
+                "On place la relative juste après le nom."
+              ],
+              "conclusion": "« This is the teacher who teaches English. »"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Les cinq sens et le portrait complet",
+      "introduction": [
+        "Pour rendre une description vivante, on ajoute ce que l’on voit, entend, sent, goûte et touche. Les verbes des sens sont suivis d’un adjectif."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Look, sound, smell, taste, feel",
+          "contenu": [
+            "Les cinq verbes des sens sont : **look** (avoir l’air), **sound** (sembler, à l’écoute), **smell** (sentir), **taste** (avoir un goût) et **feel** (sembler au toucher, se sentir). Ils sont suivis d’un **adjectif** : « You **look** happy today! » « That music **sounds** wonderful. » « The thiéboudienne **smells** delicious! » « This bissap **tastes** sweet. » « This cotton fabric **feels** soft. »",
+            "Pour comparer, on peut employer **like** + nom : « It looks like a mango. » « He sounds like his father. » Avec like, on met un nom, non un adjectif. Pour une impression générale : « It seems interesting. » « She seems tired. »"
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Un portrait complet",
+          "contenu": [
+            "Pour faire un portrait vivant, on combine l’apparence, le caractère, une relative et une impression sensorielle : « Mr. Sow is a tall man **who** always wears glasses. He is very patient and his English classes **sound** interesting. At break time, the mango juice from the school canteen **tastes** fresh and sweet! »",
+            "Pour un lieu, on suit la même méthode : « The market **which** is near my house is crowded and noisy. It **smells** of fish and spices. The mangoes **look** fresh and the sellers **are** friendly. » Ce type de texte est très demandé en expression écrite."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Who ou which",
+      "enonce": "Complétez : 1) The boy ... plays football is my cousin. 2) This is the school ... is near the market. 3) I have a friend ... lives in Thiès.",
+      "corrige_etapes": [
+        "1) who : une personne. 2) which : un lieu.",
+        "3) who : une personne.",
+        "Who pour les personnes, which pour les choses et les lieux ; that convient aux deux."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Relier deux phrases",
+      "enonce": "Reliez : 1) I know a girl. She sings well. 2) We visited a market. It sells fresh fish.",
+      "corrige_etapes": [
+        "1) I know a girl who sings well.",
+        "2) We visited a market which sells fresh fish.",
+        "On supprime le pronom de la seconde phrase et on le remplace par who ou which."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Verbes des sens",
+      "enonce": "Complétez avec le verbe et l’adjectif : 1) The thiéboudienne (smell / delicious). 2) This fabric (feel / soft). 3) You (look / tired).",
+      "corrige_etapes": [
+        "1) The thiéboudienne smells delicious. 2) This fabric feels soft.",
+        "3) You look tired.",
+        "Le verbe est suivi d’un adjectif et non d’un adverbe."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Décrire une personne",
+      "enonce": "Décrivez en trois phrases un professeur : sa taille, ses cheveux ou ses lunettes, et son caractère.",
+      "corrige_etapes": [
+        "Modèle : « Mrs. Ba is tall and thin. She has got short hair and she wears glasses. She is patient and funny. »",
+        "On vérifie : be pour la taille et le caractère ; have got pour les cheveux ; adjectifs avant les noms.",
+        "Toute description cohérente est acceptée."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Corriger les erreurs",
+      "enonce": "Corrigez : 1) It smells well. 2) The girl which is tall is my sister. 3) He is a man tall.",
+      "corrige_etapes": [
+        "1) It smells good : adjectif après smell.",
+        "2) The girl who is tall is my sister : who pour une personne.",
+        "3) He is a tall man : l’adjectif se place avant le nom."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Le portrait d’un lieu et d’une personne",
+      "enonce": "Sujet : rédigez un portrait de huit phrases d’une personne qui vous est chère (un parent, un enseignant) et du marché de votre quartier. Employez au moins un who, un which, trois verbes des sens et citez un lieu du Sénégal.",
+      "corrige_etapes": [
+        "Modèle : « My aunt is a woman who sells fish at the market in Kaolack. She is short and cheerful. The market, which is near my house, is crowded and noisy. It smells of fish and spices. The mangoes look fresh and taste sweet. »",
+        "On vérifie : who pour la personne ; which pour le lieu ; adjectifs après les verbes des sens ; orthographe.",
+        "Tout portrait cohérent est accepté."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "« The girl ... is tall is my sister. »",
+      "options": [
+        "which",
+        "who",
+        "what",
+        "where"
+      ],
+      "correctIndex": 1,
+      "explanation": "Who : personne."
+    },
+    {
+      "question": "« The market ... sells fish is big. »",
+      "options": [
+        "who",
+        "which",
+        "whom",
+        "whose"
+      ],
+      "correctIndex": 1,
+      "explanation": "Which : lieu."
+    },
+    {
+      "question": "Quelle phrase est correcte ?",
+      "options": [
+        "It smells well.",
+        "It smells good.",
+        "It smells goodly.",
+        "It smells like well."
+      ],
+      "correctIndex": 1,
+      "explanation": "Adjectif après smell."
+    },
+    {
+      "question": "« This juice tastes sweet » signifie :",
+      "options": [
+        "Ce jus a un goût sucré.",
+        "Ce jus est sucré par moi.",
+        "Ce jus sent bon.",
+        "Ce jus est chaud."
+      ],
+      "correctIndex": 0,
+      "explanation": "Taste : avoir un goût."
+    },
+    {
+      "question": "« Tall » signifie :",
+      "options": [
+        "petit",
+        "grand",
+        "gros",
+        "jeune"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tall : grand."
+    },
+    {
+      "question": "Quelle phrase est correcte ?",
+      "options": [
+        "She is got long hair.",
+        "She has got long hair.",
+        "She have long hair got.",
+        "She hasn’t got long."
+      ],
+      "correctIndex": 1,
+      "explanation": "Has got."
+    },
+    {
+      "question": "Quelle phrase est correcte ?",
+      "options": [
+        "He is a man tall.",
+        "He is a tall man.",
+        "He is tall a man.",
+        "He tall is man."
+      ],
+      "correctIndex": 1,
+      "explanation": "Adjectif avant le nom."
+    },
+    {
+      "question": "« Kind » signifie :",
+      "options": [
+        "méchant",
+        "gentil",
+        "timide",
+        "paresseux"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kind : gentil."
+    },
+    {
+      "question": "Avec « that », on peut remplacer :",
+      "options": [
+        "who seulement",
+        "which seulement",
+        "who et which",
+        "what"
+      ],
+      "correctIndex": 2,
+      "explanation": "That convient aux deux."
+    },
+    {
+      "question": "« You look happy » signifie :",
+      "options": [
+        "Tu as l’air heureux.",
+        "Tu regardes le bonheur.",
+        "Tu es heureux hier.",
+        "Tu veux être heureux."
+      ],
+      "correctIndex": 0,
+      "explanation": "Look : avoir l’air."
+    },
+    {
+      "question": "Pour décrire les cheveux, on emploie :",
+      "options": [
+        "be",
+        "have got",
+        "do",
+        "make"
+      ],
+      "correctIndex": 1,
+      "explanation": "Have got."
+    }
+  ],
+  "fiche_memo": [
+    "Apparence : be + taille ; have got + cheveux, yeux ; be wearing + vêtement.",
+    "Caractère : be + adjectif (kind, shy, funny, hard-working).",
+    "Who : personne ; which : chose, lieu ; that : les deux.",
+    "Relative juste après le nom ; on supprime le pronom de la seconde phrase.",
+    "Look, sound, smell, taste, feel + adjectif.",
+    "Adjectif avant le nom : a tall man."
+  ],
+  "lexique": [
+    {
+      "terme": "Fabric",
+      "definition": "Tissu."
+    },
+    {
+      "terme": "Cheerful",
+      "definition": "Gai, joyeux."
+    },
+    {
+      "terme": "Shy",
+      "definition": "Timide."
+    },
+    {
+      "terme": "Hard-working",
+      "definition": "Travailleur."
+    },
+    {
+      "terme": "Beard",
+      "definition": "Barbe."
+    },
+    {
+      "terme": "Curly",
+      "definition": "Frisé."
+    },
+    {
+      "terme": "Delicious",
+      "definition": "Délicieux."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Règle",
+      "front": "Quel pronom pour une personne ?",
+      "back": "Who."
+    },
+    {
+      "tag": "Règle",
+      "front": "Quel pronom pour un lieu ?",
+      "back": "Which."
+    },
+    {
+      "tag": "Piège",
+      "front": "Adjectif ou adverbe après smell ?",
+      "back": "Un adjectif : It smells good."
+    },
+    {
+      "tag": "Règle",
+      "front": "Où place-t-on l’adjectif ?",
+      "back": "Avant le nom : a tall man."
+    },
+    {
+      "tag": "Mot",
+      "front": "Que signifie look ?",
+      "back": "Avoir l’air (vue)."
+    },
+    {
+      "tag": "Formule",
+      "front": "Comment demander l’apparence ?",
+      "back": "What does she look like ?"
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 5 : Se déplacer, décrire et rapporter",
+  "resume_court": "Décrire une personne ou un lieu avec l’apparence et le caractère, relier deux phrases avec les pronoms relatifs who, which et that, et employer les verbes des cinq sens look, sound, smell, taste et feel suivis d’un adjectif.",
+  "schemas": [
+    {
+      "id": "5a-14-relatifs",
+      "titre": "Schéma : who, which, that et les cinq sens",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des pronoms relatifs et des verbes des sens : who pour les personnes, which pour les choses et les lieux, that pour les deux, et look, sound, smell, taste, feel suivis d’un adjectif\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Décrire : relatifs et cinq sens</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"110\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"127\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"15\" font-weight=\"700\">who</text><text x=\"127\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">pour une personne</text>\n  <text x=\"127\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">The girl who is wearing</text><text x=\"127\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">a green scarf is my sister.</text>\n  <rect x=\"252\" y=\"40\" width=\"215\" height=\"110\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"15\" font-weight=\"700\">which</text><text x=\"360\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">pour une chose ou un lieu</text>\n  <text x=\"360\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">This is the market which</text><text x=\"360\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">sells fresh mangoes.</text>\n  <rect x=\"485\" y=\"40\" width=\"215\" height=\"110\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"592\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"15\" font-weight=\"700\">that</text><text x=\"592\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">personne ou chose</text>\n  <text x=\"592\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">The book that I read</text><text x=\"592\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">was interesting.</text>\n  <rect x=\"20\" y=\"172\" width=\"680\" height=\"130\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Verbe de sens + adjectif</text>\n  <text x=\"120\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">look</text><text x=\"240\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">sound</text><text x=\"360\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">smell</text><text x=\"480\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">taste</text><text x=\"600\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">feel</text>\n  <text x=\"120\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">vue</text><text x=\"240\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">ouïe</text><text x=\"360\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">odorat</text><text x=\"480\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">goût</text><text x=\"600\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">toucher</text>\n  <text x=\"360\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-style=\"italic\">It smells good !   jamais « It smells well »</text>\n  <text x=\"360\" y=\"292\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" fill=\"#E85D3F\" font-weight=\"700\">adjectif après le verbe, pas d’adverbe</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Who pour une personne, which pour une chose ou un lieu, that pour les deux."
+        },
+        {
+          "num": 2,
+          "label": "Look, sound, smell, taste et feel correspondent aux cinq sens."
+        },
+        {
+          "num": 3,
+          "label": "Ces verbes sont suivis d’un adjectif, jamais d’un adverbe."
+        }
+      ]
+    }
+  ]
+}

@@ -100922,6 +100922,3904 @@ export const GENERATED_CHAPTERS_RAW = [
     ]
   },
   {
+    "id": "5eme-ang-09-jobs-passive",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "anglais",
+    "numero_chapitre": 9,
+    "titre_chapitre": "Jobs and how things are made : the passive",
+    "duree_heures": 4,
+    "objectifs_pedagogiques": [
+      "Nommer des métiers et décrire leur rôle.",
+      "Former la voix passive au présent simple.",
+      "Employer by pour indiquer l’auteur de l’action.",
+      "Employer made of et made in."
+    ],
+    "prerequis": [
+      "Connaître le présent simple.",
+      "Connaître quelques participes passés irréguliers."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Which sentence is passive?",
+        "options": [
+          "Farmers grow rice.",
+          "Rice is grown here.",
+          "Rice grows here.",
+          "We grow rice."
+        ],
+        "correctIndex": 1,
+        "explanation": "Le passif se forme avec is / are + participe passé."
+      },
+      {
+        "question": "This table is ... wood.",
+        "options": [
+          "made in",
+          "made of",
+          "made by",
+          "made at"
+        ],
+        "correctIndex": 1,
+        "explanation": "Made of indique la matière."
+      },
+      {
+        "question": "What is the past participle of « make » ?",
+        "options": [
+          "maked",
+          "made",
+          "making",
+          "makes"
+        ],
+        "correctIndex": 1,
+        "explanation": "Make est irrégulier : made."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les métiers",
+        "introduction": [
+          "À Dakar, à Kaolack ou à Ziguinchor, chacun connaît un menuisier, une couturière ou un pêcheur. Savoir nommer ces métiers et expliquer ce que font ceux qui les exercent est la première étape de ce chapitre. La seconde est d’apprendre à parler de ce qu’ils fabriquent, sans citer la personne : c’est le rôle de la voix passive."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Nommer et décrire un métier",
+            "contenu": [
+              "Pour demander le métier de quelqu’un : « **What does** your father **do**? » ou « **What is** his **job**? — He is a **carpenter**. He makes furniture from wood. » On répond avec **be + a / an + nom de métier** : « She is a nurse. » « My uncle is a fisherman. » Attention à l’article : on dit **an** devant une voyelle (an engineer, an electrician).",
+              "Voici des métiers utiles : **farmer** (agriculteur), **fisherman** (pêcheur), **tailor** (tailleur), **nurse** (infirmier, infirmière), **mechanic** (mécanicien), **baker** (boulanger), **teacher** (enseignant), **driver** (chauffeur), **doctor** (médecin), **builder** (maçon), **seller** ou **trader** (commerçant), **dressmaker** (couturière). Pour décrire ce que fait le professionnel, on emploie un verbe d’action au présent simple : « A baker **makes** bread. A tailor **sews** clothes. A nurse **looks after** patients. »"
+            ],
+            "tableau": {
+              "titre": "Des métiers et leur rôle",
+              "headers": [
+                "Métier",
+                "Ce qu’il fait",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "farmer",
+                  "grows crops",
+                  "A farmer grows peanuts in Kaolack."
+                ],
+                [
+                  "fisherman",
+                  "catches fish",
+                  "A fisherman catches fish in Joal."
+                ],
+                [
+                  "tailor",
+                  "makes clothes",
+                  "A tailor makes boubous."
+                ],
+                [
+                  "mechanic",
+                  "repairs cars",
+                  "A mechanic repairs cars in the garage."
+                ],
+                [
+                  "nurse",
+                  "looks after patients",
+                  "A nurse works at the health post."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Parler de son futur métier",
+            "contenu": [
+              "Pour dire ce que l’on voudrait faire plus tard : « I **want to be** a doctor. » « My sister **would like to be** a teacher. » On donne ensuite une raison avec **because** : « I want to be a nurse because I like helping people. » On peut aussi demander : « What do you want to be? — I want to be an engineer. »",
+              "Pour parler du lieu de travail, on emploie **at** ou **in** : « She works **at** a hospital. » « He works **in** a garage. » « My mother works **at** the market in Thiès. » Pour parler de l’outil, on emploie **with** : « A tailor works **with** a sewing machine. » Ces précisions rendent la description d’un métier plus complète."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "5a-09-passif"
+        ]
+      },
+      {
+        "titre": "La voix passive au présent",
+        "introduction": [
+          "Quand on s’intéresse davantage à l’objet ou au produit qu’à la personne qui le fabrique, l’anglais emploie la **voix passive**. On la rencontre sur les étiquettes (« Made in Senegal »), dans les textes sur l’économie et dans les descriptions de fabrication."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Former le passif",
+            "contenu": [
+              "Au présent simple, le passif se forme avec **sujet + is / are + participe passé**. Le complément de la phrase active devient le sujet de la phrase passive : « Farmers grow rice » devient « Rice **is grown** in the valley. » Si le sujet est pluriel, on emploie are : « Colourful boubous **are made** by tailors. » Le participe passé des verbes réguliers se termine par **-ed** (cleaned, baked) ; celui des verbes irréguliers est à apprendre : make → made, grow → grown, sell → sold, write → written, build → built.",
+              "Pour la négation, on ajoute not après be : « Rice **isn’t grown** in the desert. » Pour la question, on inverse be et le sujet : « **Is** bread **baked** every morning? — Yes, it is. » Le sujet actif disparaît souvent, car on ne le connaît pas ou il n’est pas important."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Quand employer le passif, et by",
+            "contenu": [
+              "On emploie le passif quand **l’action ou le résultat** compte plus que celui qui agit : « Peanuts **are grown** in Kaolack. » « Bread **is baked** every morning. » Si l’on veut tout de même préciser l’auteur, on l’introduit avec **by** : « The boubous are made **by** tailors in Médina. » Mais on omet **by** quand l’auteur est évident, inconnu ou sans intérêt.",
+              "Pour décrire un procédé, on enchaîne les verbes au passif avec des mots de liaison : **first**, **then**, **after that**, **finally**. « First, the peanuts are picked. Then they are dried. After that, they are sent to the factory. Finally, the oil is sold in the market. »"
+            ],
+            "attention": "Méthode et pièges fréquents : au passif, on a toujours be + participe passé : on n’oublie jamais be (« Rice grown here » est faux). Be s’accorde avec le nouveau sujet : is au singulier, are au pluriel. Il faut connaître le participe passé des verbes irréguliers (make → made, grow → grown), et ne pas écrire « maked » ni « growed ». Enfin, by introduit l’auteur ; pour la matière, on emploie of, pour le lieu, in.",
+            "exemples_resolus": [
+              {
+                "titre": "Passer de l’actif au passif",
+                "enonce": "Mettez au passif : « Fishermen catch fish in Joal. »",
+                "etapes": [
+                  "Le complément de l’actif (fish) devient le sujet : Fish.",
+                  "On ajoute is / are selon le sujet : fish est ici un pluriel collectif, donc are.",
+                  "On met le verbe au participe passé : caught (catch est irrégulier).",
+                  "L’auteur peut être gardé avec by : by fishermen."
+                ],
+                "conclusion": "« Fish are caught in Joal (by fishermen). »"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Made of et made in",
+        "introduction": [
+          "Deux expressions très fréquentes utilisent le passif : l’une indique la matière, l’autre le lieu de fabrication. On les lit sur toutes les étiquettes et on les emploie pour décrire un objet."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Matière et origine",
+            "contenu": [
+              "**Made of** donne la matière dont est fait l’objet : « This table is **made of** wood. » « The bag is **made of** leather. » « The bowl is **made of** plastic. » **Made in** donne le lieu de fabrication : « These shoes are **made in** Senegal. » « This phone is made in China. » Pour dire de qui il vient, on emploie **made by** : « This boubou was made by my aunt. »",
+              "Pour décrire un objet, on combine ces trois indications : « This djembe is made of wood and goat skin. It is made in Senegal by a craftsman in Thiès. » Les mots **wood** (bois), **leather** (cuir), **cotton** (coton), **gold** (or), **metal** (métal) et **glass** (verre) sont indispensables."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Décrire la fabrication d’un produit",
+            "contenu": [
+              "Voici un court texte sur l’huile d’arachide : « Peanuts are grown in the Peanut Basin near Kaolack. They are picked in October and they are dried in the sun. Then the oil is made in a factory. Finally, it is sold in bottles in shops and markets. » Ce texte emploie le passif pour décrire le procédé de bout en bout, sans citer les travailleurs.",
+              "On peut ensuite poser des questions sur le procédé : « Where are peanuts grown? — They are grown near Kaolack. » « How is the oil made? — It is made in a factory. » « When are the peanuts picked? — They are picked in October. » Pour répondre, on reprend be et le participe passé, ce qui donne une réponse complète."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Métiers et verbes",
+        "enonce": "Associez chaque métier à son action : farmer, tailor, nurse, baker. Actions : makes bread, grows crops, makes clothes, looks after patients.",
+        "corrige_etapes": [
+          "farmer : grows crops. tailor : makes clothes.",
+          "nurse : looks after patients. baker : makes bread.",
+          "Au présent simple, le verbe prend -s à la troisième personne."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Mettre au passif",
+        "enonce": "Mettez au passif : 1) Farmers grow peanuts. 2) Tailors make boubous. 3) Bakers bake bread every morning.",
+        "corrige_etapes": [
+          "1) Peanuts are grown (by farmers). 2) Boubous are made (by tailors).",
+          "3) Bread is baked every morning (by bakers).",
+          "Le complément devient le sujet ; is / are s’accorde avec lui."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Made of ou made in",
+        "enonce": "Complétez avec of ou in : 1) This chair is made ... wood. 2) These sandals are made ... Senegal. 3) The ring is made ... gold.",
+        "corrige_etapes": [
+          "1) made of wood : la matière. 2) made in Senegal : le lieu.",
+          "3) made of gold : la matière.",
+          "Of pour la matière, in pour le lieu, by pour l’auteur."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Corriger les erreurs",
+        "enonce": "Corrigez : 1) Rice grown in the valley. 2) Boubous is made by tailors. 3) The table is maked of wood.",
+        "corrige_etapes": [
+          "1) Rice is grown in the valley : il manque be.",
+          "2) Boubous are made by tailors : le sujet est pluriel.",
+          "3) The table is made of wood : le participe passé de make est made."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Le chemin de l’huile",
+        "enonce": "Décrivez en quatre phrases au passif comment on fabrique l’huile d’arachide, avec first, then, after that, finally.",
+        "corrige_etapes": [
+          "Modèle : « First, peanuts are grown near Kaolack. Then they are picked and dried. After that, they are pressed in a factory. Finally, the oil is sold in bottles. »",
+          "On vérifie : is / are + participe passé à chaque phrase ; accord de be avec le sujet.",
+          "Tout procédé cohérent est accepté."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Un objet de chez nous",
+        "enonce": "Sujet : décrivez en six phrases un objet fabriqué au Sénégal (un boubou, un djembe, un bateau de pêche…). Dites de quoi, où et par qui il est fabriqué, avec le passif, made of et made in, et citez un lieu du Sénégal.",
+        "corrige_etapes": [
+          "Modèle : « The djembe is a drum. It is made of wood and goat skin. It is made in Senegal, often in Thiès. First, the wood is cut. Then the skin is fixed on the top. It is played at weddings and festivals. »",
+          "On vérifie : is / are + participe passé ; made of pour la matière ; made in pour le lieu ; orthographe.",
+          "Tout objet et toute description cohérents sont acceptés."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quelle phrase est au passif ?",
+        "options": [
+          "Tailors make boubous.",
+          "Boubous are made by tailors.",
+          "Tailors are making boubous.",
+          "Tailors made boubous."
+        ],
+        "correctIndex": 1,
+        "explanation": "Be + participe passé."
+      },
+      {
+        "question": "Complétez : « Rice ... in the valley. »",
+        "options": [
+          "is grow",
+          "is grown",
+          "grown",
+          "are grow"
+        ],
+        "correctIndex": 1,
+        "explanation": "Is + participe passé de grow."
+      },
+      {
+        "question": "Complétez : « Boubous ... by tailors. »",
+        "options": [
+          "is made",
+          "are made",
+          "are make",
+          "is make"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sujet pluriel : are made."
+      },
+      {
+        "question": "« Made of » indique :",
+        "options": [
+          "le lieu",
+          "la matière",
+          "l’auteur",
+          "le temps"
+        ],
+        "correctIndex": 1,
+        "explanation": "Of : la matière."
+      },
+      {
+        "question": "« Made in » indique :",
+        "options": [
+          "le lieu de fabrication",
+          "la matière",
+          "l’auteur",
+          "la couleur"
+        ],
+        "correctIndex": 0,
+        "explanation": "In : le lieu."
+      },
+      {
+        "question": "Quel est le participe passé de « sell » ?",
+        "options": [
+          "selled",
+          "sold",
+          "selling",
+          "sells"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sell est irrégulier : sold."
+      },
+      {
+        "question": "Quelle est la question passive correcte ?",
+        "options": [
+          "Is bread baked every day?",
+          "Does bread baked every day?",
+          "Bread is baked every day?",
+          "Is bread bake every day?"
+        ],
+        "correctIndex": 0,
+        "explanation": "Is + sujet + participe passé."
+      },
+      {
+        "question": "« What does your father do? » demande :",
+        "options": [
+          "son âge",
+          "son métier",
+          "son nom",
+          "sa taille"
+        ],
+        "correctIndex": 1,
+        "explanation": "What do you do ? : métier."
+      },
+      {
+        "question": "Quel article convient : « She is ... engineer. » ?",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "one"
+        ],
+        "correctIndex": 1,
+        "explanation": "An devant une voyelle."
+      },
+      {
+        "question": "Quel mot introduit l’auteur de l’action au passif ?",
+        "options": [
+          "of",
+          "in",
+          "by",
+          "at"
+        ],
+        "correctIndex": 2,
+        "explanation": "By + agent."
+      },
+      {
+        "question": "Quelle phrase est correcte ?",
+        "options": [
+          "The bag is made of leather.",
+          "The bag is make of leather.",
+          "The bag made of leather is.",
+          "The bag is maked of leather."
+        ],
+        "correctIndex": 0,
+        "explanation": "Is made of."
+      }
+    ],
+    "fiche_memo": [
+      "Métiers : be + a / an + métier ; What does he do ?",
+      "Passif présent : sujet + is / are + participe passé.",
+      "By + auteur, seulement si l’on veut le préciser.",
+      "Participes passés : make → made, grow → grown, sell → sold, build → built.",
+      "Made of : matière ; made in : lieu ; made by : auteur.",
+      "Procédé : first, then, after that, finally."
+    ],
+    "lexique": [
+      {
+        "terme": "Carpenter",
+        "definition": "Menuisier."
+      },
+      {
+        "terme": "Tailor",
+        "definition": "Tailleur."
+      },
+      {
+        "terme": "Leather",
+        "definition": "Cuir."
+      },
+      {
+        "terme": "Grown",
+        "definition": "Cultivé (participe passé de grow)."
+      },
+      {
+        "terme": "Factory",
+        "definition": "Usine."
+      },
+      {
+        "terme": "Craftsman",
+        "definition": "Artisan."
+      },
+      {
+        "terme": "Wood",
+        "definition": "Bois."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Règle",
+        "front": "Comment forme-t-on le passif au présent ?",
+        "back": "Is / are + participe passé."
+      },
+      {
+        "tag": "Règle",
+        "front": "Que devient le complément actif ?",
+        "back": "Le sujet de la phrase passive."
+      },
+      {
+        "tag": "Mot",
+        "front": "Made of ou made in pour la matière ?",
+        "back": "Made of."
+      },
+      {
+        "tag": "Mot",
+        "front": "Participe passé de grow ?",
+        "back": "Grown."
+      },
+      {
+        "tag": "Piège",
+        "front": "Peut-on omettre be ?",
+        "back": "Non : Rice is grown, jamais Rice grown."
+      },
+      {
+        "tag": "Formule",
+        "front": "Comment demander un métier ?",
+        "back": "What does he do ? / What is his job ?"
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 3 : Loisirs, objets et métiers",
+    "resume_court": "Nommer des métiers courants et décrire ce que fait chaque professionnel, découvrir la voix passive au présent simple (is / are + participe passé), et dire de quoi et où un objet est fabriqué avec made of et made in.",
+    "schemas": [
+      {
+        "id": "5a-09-passif",
+        "titre": "Schéma : de l’actif au passif, made of et made in",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la voix passive au présent : le complément de la phrase active devient le sujet, le verbe devient is ou are suivi du participe passé, et le sujet actif devient le complément introduit par by\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">De la phrase active à la phrase passive</text>\n  <rect x=\"20\" y=\"40\" width=\"680\" height=\"80\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">ACTIF</text>\n  <text x=\"360\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"15\">Farmers  grow  rice  in the valley.</text>\n  <text x=\"130\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">sujet</text><text x=\"300\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">verbe</text><text x=\"440\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">complément</text>\n  <text x=\"360\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"22\" font-weight=\"700\">↓</text>\n  <rect x=\"20\" y=\"160\" width=\"680\" height=\"80\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#3B82F6\">PASSIF</text>\n  <text x=\"360\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"15\">Rice  is grown  in the valley  (by farmers).</text>\n  <text x=\"130\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">nouveau sujet</text><text x=\"290\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">is / are + participe passé</text><text x=\"560\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">agent facultatif</text>\n  <rect x=\"20\" y=\"258\" width=\"330\" height=\"50\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"185\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">made of : la matière</text><text x=\"185\" y=\"296\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">This table is made of wood.</text>\n  <rect x=\"370\" y=\"258\" width=\"330\" height=\"50\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"535\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">made in : le lieu</text><text x=\"535\" y=\"296\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">These shoes are made in Senegal.</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Dans la phrase active, le sujet fait l’action (Farmers grow rice)."
+          },
+          {
+            "num": 2,
+            "label": "Dans la phrase passive, le complément devient le sujet : is / are + participe passé, et by + agent si l’on veut le citer."
+          },
+          {
+            "num": 3,
+            "label": "Made of indique la matière, made in indique le lieu de fabrication."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-ang-10-present-perfect",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "anglais",
+    "numero_chapitre": 10,
+    "titre_chapitre": "Have you ever… ? The present perfect",
+    "duree_heures": 4,
+    "objectifs_pedagogiques": [
+      "Former le present perfect aux trois formes.",
+      "Poser des questions avec Have you ever… ?",
+      "Employer never, just, already et yet.",
+      "Connaître des participes passés irréguliers."
+    ],
+    "prerequis": [
+      "Connaître have / has.",
+      "Connaître le simple past."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Which form is correct?",
+        "options": [
+          "She have visited Gorée.",
+          "She has visited Gorée.",
+          "She has visit Gorée.",
+          "She is visited Gorée."
+        ],
+        "correctIndex": 1,
+        "explanation": "Has + participe passé à la troisième personne."
+      },
+      {
+        "question": "What is the past participle of « see » ?",
+        "options": [
+          "saw",
+          "seen",
+          "seed",
+          "seeing"
+        ],
+        "correctIndex": 1,
+        "explanation": "See → saw → seen."
+      },
+      {
+        "question": "Which sentence is correct?",
+        "options": [
+          "I haven’t never been to Paris.",
+          "I have never been to Paris.",
+          "I never have been to Paris not.",
+          "I am never been to Paris."
+        ],
+        "correctIndex": 1,
+        "explanation": "Never suffit : pas de not en plus."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Former le present perfect",
+        "introduction": [
+          "Avez-vous déjà visité l’île de Gorée, déjà mangé du thiéboudienne, déjà pris un bateau ? Pour parler de ses expériences, l’anglais emploie un temps qui relie le passé au présent : le **present perfect**. Il ne dit pas quand l’action a eu lieu ; il dit qu’elle a un résultat ou une valeur aujourd’hui."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Have / has + participe passé",
+            "contenu": [
+              "Le present perfect se forme avec **have / has + participe passé**. Au singulier de la troisième personne on emploie **has** : « She **has visited** Gorée. » Pour les autres personnes, on emploie **have** : « I **have visited** Gorée. » « They **have finished**. » La forme contractée est courante : I’ve, you’ve, she’s, we’ve, they’ve.",
+              "Pour les verbes **réguliers**, le participe passé se termine par **-ed** (visited, played, finished). Pour les **irréguliers**, il faut l’apprendre : see → saw → **seen** ; eat → ate → **eaten** ; write → wrote → **written** ; go → went → **been** ou **gone** ; do → did → **done** ; take → took → **taken** ; speak → spoke → **spoken**.",
+              "Quelques participes passés sont **identiques au prétérit** : have → had → **had** ; make → made → **made** ; buy → bought → **bought** ; find → found → **found**. D’autres changent de voyelle : drink → drank → **drunk** ; begin → began → **begun**. Pour réussir à l’examen, on apprend la liste par séries de trois et on se teste régulièrement, en écrivant chaque ligne sans regarder.",
+              "La forme négative et la forme interrogative suivent une logique simple : l’auxiliaire have ou has porte la négation (haven’t, hasn’t) ou passe devant le sujet (Have you…? Has she…?). Le participe passé, lui, ne bouge jamais : « Has she **eaten**? — No, she **hasn’t eaten** yet. »"
+            ],
+            "tableau": {
+              "titre": "Les trois formes",
+              "headers": [
+                "Forme",
+                "Structure",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Affirmative",
+                  "Sujet + have / has + participe passé",
+                  "She has visited Gorée Island."
+                ],
+                [
+                  "Négative",
+                  "Sujet + haven’t / hasn’t + participe passé",
+                  "We haven’t finished yet."
+                ],
+                [
+                  "Interrogative",
+                  "Have / Has + sujet + participe passé ?",
+                  "Have you ever seen a lion ?"
+                ],
+                [
+                  "Réponse courte",
+                  "Yes, I have. / No, I haven’t.",
+                  "Has she called ? — Yes, she has."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Been ou gone ?",
+            "contenu": [
+              "Le verbe go a deux participes passés. **Been** indique que la personne est allée quelque part et **en est revenue** : « I have **been** to Saint-Louis. » (j’y suis allé et je suis de retour). **Gone** indique qu’elle est partie et **n’est pas revenue** : « Moussa has **gone** to Saint-Louis. » (il y est encore). Pour parler de ses expériences de voyage, on emploie donc been."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "5a-10-perfect"
+        ]
+      },
+      {
+        "titre": "Les expériences : ever et never",
+        "introduction": [
+          "Le present perfect sert d’abord à parler de ce que l’on a déjà fait au cours de sa vie, sans préciser quand. Deux petits mots l’accompagnent : ever dans les questions, never dans les réponses négatives."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Poser et répondre avec ever",
+            "contenu": [
+              "**Ever** signifie « déjà, un jour dans sa vie » et s’emploie dans les **questions** : « **Have** you **ever** travelled by boat? — Yes, I **have**. / No, I **have never** travelled by boat. » On place ever entre have et le participe passé. La réponse courte reprend have ou haven’t : « Have you ever seen a lion? — Yes, I have. »",
+              "Pour enchaîner, on passe souvent au passé simple dès que l’on donne une précision : « Have you ever been to Ziguinchor? — Yes, I have. I **went** there last year. » Le present perfect ouvre le sujet, le simple past donne les détails.",
+              "Pour interroger sur le nombre d’expériences, on emploie **How many times** : « How many times have you been to Dakar? — I have been there three times. » On peut aussi demander depuis quand avec **for** et **since**, que l’on verra plus tard : « I have lived in Pikine for ten years. » Ces constructions prolongent le present perfect et montrent qu’il relie vraiment le passé au présent."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Never et le sens négatif",
+            "contenu": [
+              "**Never** signifie « jamais » et se place entre have et le participe passé : « I have **never** eaten mangoes from Casamance. » Il est déjà négatif : on n’ajoute pas not. On écrit donc « I have never been to Paris » et jamais « I haven’t never… ».",
+              "Pour comparer des expériences, on peut dire : « It’s the first time I have travelled by plane. » ou « This is the best match I have ever seen. » Cette seconde construction, avec un superlatif et ever, est très fréquente."
+            ],
+            "attention": "Méthode et pièges fréquents : never est déjà négatif, on ne le combine jamais avec not (I have never been, jamais I haven’t never been). Après has, on emploie le participe passé, non l’infinitif (She has seen, jamais She has see). Ne mélangez pas le present perfect et une date précise : avec yesterday, last year, in 2020, on emploie le simple past (I went there last year). Enfin, distinguez been (allé et revenu) de gone (parti et pas revenu)."
+          }
+        ]
+      },
+      {
+        "titre": "Just, already et yet",
+        "introduction": [
+          "Le present perfect parle aussi d’actions récentes dont le résultat se voit maintenant. Trois adverbes en précisent le sens, et chacun a sa place dans la phrase."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Just, already, yet : sens et place",
+            "contenu": [
+              "**Just** signifie « venir de » et se place entre have et le participe passé : « I have **just** arrived. » (je viens d’arriver). **Already** signifie « déjà » dans une phrase **affirmative** : « She has **already** done her homework. » **Yet** signifie « encore » ou « déjà » et se place en **fin de phrase**, dans les négations et les questions : « We haven’t finished **yet**. » « Have you eaten **yet**? »",
+              "Dans une question, already peut aussi marquer la surprise : « Have you finished already? » Pour répondre : « Not yet. » (pas encore) ou « Yes, I’ve just finished. »",
+              "Voici un petit échange complet : « Have you done your homework yet? — Not yet. I have only finished the maths exercise. — Have you eaten? — Yes, I have already eaten, and I have just washed the dishes. » On y retrouve yet en fin de question, not yet comme réponse brève, already et just placés entre have et le participe passé."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Present perfect ou simple past ?",
+            "contenu": [
+              "Le choix dépend de la précision du temps. Si l’on donne **un moment précis** (yesterday, last week, in 2023, two days ago), on emploie le **simple past** : « I visited Gorée last year. » Si l’on **ne précise pas** le moment, ou si l’action a un résultat présent, on emploie le **present perfect** : « I have visited Gorée. » « I have lost my pen. » (je ne l’ai plus)."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Choisir le bon temps",
+                "enonce": "Complétez avec le present perfect ou le simple past : 1) I ... (visit) Gorée in 2023. 2) I ... never ... (see) a lion. 3) She ... just ... (leave).",
+                "etapes": [
+                  "1) La date précise (in 2023) impose le simple past : visited.",
+                  "2) Never indique une expérience de vie : have never seen.",
+                  "3) Just indique une action récente : has just left."
+                ],
+                "conclusion": "« I visited Gorée in 2023. I have never seen a lion. She has just left. »"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Participes passés",
+        "enonce": "Donnez le participe passé de : see, eat, write, go, do, play.",
+        "corrige_etapes": [
+          "see → seen ; eat → eaten ; write → written.",
+          "go → been ou gone ; do → done ; play → played (régulier).",
+          "Les trois premiers et do sont irréguliers : il faut les apprendre."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Compléter au present perfect",
+        "enonce": "Complétez : 1) She ... (visit) Gorée. 2) We ... (not finish) yet. 3) ... you ever ... (see) a lion ?",
+        "corrige_etapes": [
+          "1) She has visited Gorée. 2) We haven’t finished yet.",
+          "3) Have you ever seen a lion ?",
+          "Has s’emploie à la troisième personne du singulier, have à toutes les autres personnes."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Just, already, yet",
+        "enonce": "Complétez avec just, already ou yet : 1) I have ... arrived. 2) She has ... done it. 3) Have you eaten ... ?",
+        "corrige_etapes": [
+          "1) just : venir de. 2) already : déjà dans une affirmation.",
+          "3) yet : en fin de question.",
+          "Just et already se placent entre have et le participe passé ; yet se place en fin de phrase."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Present perfect ou simple past",
+        "enonce": "Choisissez le bon temps : 1) I (go) to Saint-Louis last summer. 2) I (never / be) to Paris. 3) We (see) that film yesterday.",
+        "corrige_etapes": [
+          "1) I went to Saint-Louis last summer : date précise.",
+          "2) I have never been to Paris : expérience de vie.",
+          "3) We saw that film yesterday : yesterday impose le simple past."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Corriger les erreurs",
+        "enonce": "Corrigez : 1) She have seen it. 2) I haven’t never been there. 3) He has went home.",
+        "corrige_etapes": [
+          "1) She has seen it : has à la troisième personne.",
+          "2) I have never been there : never est déjà négatif.",
+          "3) He has gone home : le participe passé de go est gone, pas went."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Mes expériences",
+        "enonce": "Sujet : écrivez un dialogue de huit répliques où deux élèves se demandent s’ils ont déjà voyagé, mangé ou vu certaines choses (Gorée, le lac Rose, un match de lutte). Employez Have you ever… ?, never, just, already et yet.",
+        "corrige_etapes": [
+          "Modèle : « Have you ever been to Gorée? — Yes, I have. I went there last year. — Have you ever seen a wrestling match? — No, I have never seen one. — Have you eaten yet? — Yes, I have already eaten. »",
+          "On vérifie : have / has + participe passé ; ever en question ; never sans not ; yet en fin de phrase ; simple past si la date est précisée.",
+          "Tout dialogue cohérent est accepté."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quelle phrase est correcte ?",
+        "options": [
+          "He have gone.",
+          "He has gone.",
+          "He has go.",
+          "He is gone has."
+        ],
+        "correctIndex": 1,
+        "explanation": "Has + participe passé."
+      },
+      {
+        "question": "Participe passé de « write » :",
+        "options": [
+          "wrote",
+          "written",
+          "writed",
+          "writing"
+        ],
+        "correctIndex": 1,
+        "explanation": "Write → wrote → written."
+      },
+      {
+        "question": "Quelle phrase est correcte ?",
+        "options": [
+          "I haven’t never eaten it.",
+          "I have never eaten it.",
+          "I never haven’t eaten it.",
+          "I not never eaten it."
+        ],
+        "correctIndex": 1,
+        "explanation": "Never suffit."
+      },
+      {
+        "question": "« I have just arrived » signifie :",
+        "options": [
+          "Je suis arrivé hier.",
+          "Je viens d’arriver.",
+          "Je vais arriver.",
+          "J’arrive toujours."
+        ],
+        "correctIndex": 1,
+        "explanation": "Just : venir de."
+      },
+      {
+        "question": "« Have you eaten ... ? »",
+        "options": [
+          "already",
+          "yet",
+          "just",
+          "never"
+        ],
+        "correctIndex": 1,
+        "explanation": "Yet en fin de question."
+      },
+      {
+        "question": "« Moussa has gone to Dakar » signifie :",
+        "options": [
+          "Il est allé à Dakar et en est revenu.",
+          "Il est parti à Dakar et n’est pas revenu.",
+          "Il ne va jamais à Dakar.",
+          "Il va à Dakar demain."
+        ],
+        "correctIndex": 1,
+        "explanation": "Gone : parti."
+      },
+      {
+        "question": "Avec « yesterday », on emploie :",
+        "options": [
+          "present perfect",
+          "simple past",
+          "futur",
+          "impératif"
+        ],
+        "correctIndex": 1,
+        "explanation": "Date précise : simple past."
+      },
+      {
+        "question": "Quelle est la bonne question ?",
+        "options": [
+          "Did you ever seen a lion?",
+          "Have you ever seen a lion?",
+          "Do you ever seen a lion?",
+          "Are you ever seen a lion?"
+        ],
+        "correctIndex": 1,
+        "explanation": "Have + sujet + ever + participe passé."
+      },
+      {
+        "question": "Quelle réponse courte convient à « Has she called ? » ?",
+        "options": [
+          "Yes, she has.",
+          "Yes, she does.",
+          "Yes, she is.",
+          "Yes, she did called."
+        ],
+        "correctIndex": 0,
+        "explanation": "On reprend has."
+      },
+      {
+        "question": "« She has already left » signifie :",
+        "options": [
+          "Elle est déjà partie.",
+          "Elle part demain.",
+          "Elle ne part pas.",
+          "Elle partait."
+        ],
+        "correctIndex": 0,
+        "explanation": "Already : déjà."
+      },
+      {
+        "question": "Participe passé de « do » :",
+        "options": [
+          "did",
+          "done",
+          "doed",
+          "doing"
+        ],
+        "correctIndex": 1,
+        "explanation": "Do → did → done."
+      }
+    ],
+    "fiche_memo": [
+      "Present perfect : have / has + participe passé.",
+      "Ever dans les questions ; never (sans not) dans les réponses négatives.",
+      "Just : venir de ; already : déjà (affirmatif) ; yet : fin de négation ou de question.",
+      "Been : allé et revenu ; gone : parti, pas revenu.",
+      "Date précise : simple past ; sans date : present perfect.",
+      "Irréguliers : seen, eaten, written, done, taken, spoken, been."
+    ],
+    "lexique": [
+      {
+        "terme": "Ever",
+        "definition": "Déjà, un jour (dans une question)."
+      },
+      {
+        "terme": "Never",
+        "definition": "Jamais."
+      },
+      {
+        "terme": "Already",
+        "definition": "Déjà (dans une affirmation)."
+      },
+      {
+        "terme": "Yet",
+        "definition": "Encore, déjà (fin de phrase)."
+      },
+      {
+        "terme": "Just",
+        "definition": "Venir de."
+      },
+      {
+        "terme": "Experience",
+        "definition": "Expérience."
+      },
+      {
+        "terme": "Travel",
+        "definition": "Voyager."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Règle",
+        "front": "Comment forme-t-on le present perfect ?",
+        "back": "Have / has + participe passé."
+      },
+      {
+        "tag": "Règle",
+        "front": "Place de yet ?",
+        "back": "En fin de phrase négative ou de question."
+      },
+      {
+        "tag": "Piège",
+        "front": "Dit-on « haven’t never » ?",
+        "back": "Non : have never."
+      },
+      {
+        "tag": "Mot",
+        "front": "Been ou gone pour « allé et revenu » ?",
+        "back": "Been."
+      },
+      {
+        "tag": "Règle",
+        "front": "Present perfect avec « last year » ?",
+        "back": "Non : simple past."
+      },
+      {
+        "tag": "Mot",
+        "front": "Que signifie just ?",
+        "back": "Venir de."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 4 : Raconter et comparer",
+    "resume_court": "Former le present perfect (have / has + participe passé), parler de ses expériences de vie avec ever et never, et de ses actions récentes avec just, already et yet, sans le confondre avec le prétérit.",
+    "schemas": [
+      {
+        "id": "5a-10-perfect",
+        "titre": "Schéma : le present perfect et ses adverbes",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma du present perfect : have ou has plus le participe passé, ever et never pour les expériences, just, already et yet pour les actions récentes\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le present perfect : have / has + participe passé</text>\n  <rect x=\"20\" y=\"40\" width=\"680\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"15\" font-weight=\"700\">Sujet + have / has + participe passé</text>\n  <text x=\"360\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-style=\"italic\">She has visited Gorée.   They have finished.</text>\n  <rect x=\"20\" y=\"130\" width=\"325\" height=\"80\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"182\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Expérience de vie</text>\n  <text x=\"182\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Have you ever seen a lion ?</text><text x=\"182\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">I have never been to Paris.</text>\n  <rect x=\"375\" y=\"130\" width=\"325\" height=\"80\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"537\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Action récente</text>\n  <text x=\"537\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">I have just arrived. (venir de)</text><text x=\"537\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">She has already left. (déjà)</text>\n  <rect x=\"20\" y=\"230\" width=\"680\" height=\"70\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Yet : fin de phrase négative ou question</text>\n  <text x=\"360\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">We haven’t finished yet.   Have you eaten yet ?   Jamais « haven’t never »</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Le present perfect se forme avec have / has + participe passé."
+          },
+          {
+            "num": 2,
+            "label": "Ever et never servent aux expériences de vie ; just, already et yet aux actions récentes."
+          },
+          {
+            "num": 3,
+            "label": "Never est déjà négatif ; yet se place en fin de phrase."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-ang-11-telling-a-story",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "anglais",
+    "numero_chapitre": 11,
+    "titre_chapitre": "Telling a story : simple past and past continuous",
+    "duree_heures": 4,
+    "objectifs_pedagogiques": [
+      "Conjuguer le simple past régulier et irrégulier.",
+      "Former le past continuous avec was / were + V-ing.",
+      "Combiner les deux temps avec when et while.",
+      "Raconter un événement avec des connecteurs."
+    ],
+    "prerequis": [
+      "Connaître be et le présent continu.",
+      "Connaître did / didn’t."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "What is the simple past of « go » ?",
+        "options": [
+          "goed",
+          "went",
+          "gone",
+          "going"
+        ],
+        "correctIndex": 1,
+        "explanation": "Go est irrégulier : went."
+      },
+      {
+        "question": "Which sentence is correct?",
+        "options": [
+          "I was walk to school.",
+          "I was walking to school.",
+          "I walking was to school.",
+          "I did walking to school."
+        ],
+        "correctIndex": 1,
+        "explanation": "Was / were + V-ing."
+      },
+      {
+        "question": "« Did you ... the film? »",
+        "options": [
+          "saw",
+          "see",
+          "seen",
+          "seeing"
+        ],
+        "correctIndex": 1,
+        "explanation": "Après did, le verbe est à l’infinitif."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Le simple past",
+        "introduction": [
+          "Raconter, c’est parler du passé. En anglais, deux temps se partagent le récit : le **simple past** pour ce qui s’est passé, le **past continuous** pour le décor et ce qui était en train de se dérouler. Commençons par le simple past, le temps des événements terminés et datés."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Verbes réguliers et irréguliers",
+            "contenu": [
+              "Le simple past s’emploie pour des actions passées et **datées** : yesterday, last week, in 2020, two days ago, on Monday. Pour les verbes **réguliers**, on ajoute **-ed** : play → played, visit → visited, walk → walked. Si le verbe finit en -e, on ajoute -d : live → lived. S’il finit par consonne + y, le y devient -ied : study → studied. S’il finit par une voyelle courte + consonne, on double la consonne : stop → stopped.",
+              "Pour les **irréguliers**, la forme est à apprendre : go → **went**, see → **saw**, eat → **ate**, take → **took**, have → **had**, buy → **bought**, come → **came**, make → **made**, meet → **met**, say → **said**, write → **wrote**. Le verbe **be** fait **was** (I, he, she, it) et **were** (you, we, they). La forme du simple past est la même à toutes les personnes : on écrit « he went » comme « I went », sans -s.",
+              "Quelques repères de temps accompagnent le simple past : **yesterday** (hier), **last night** (hier soir), **last week**, **last year**, **two days ago** (il y a deux jours), **in 2020**, **on Monday**, **when I was ten**. « I visited my grandmother **two days ago**. » Le mot **ago** se place après la durée, jamais avant."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Négation et question avec did",
+            "contenu": [
+              "Pour la **négation**, on emploie **didn’t + infinitif** : « I **didn’t go** to school yesterday. » Pour la **question**, on emploie **Did + sujet + infinitif** : « **Did** you **see** the match? — Yes, I **did**. / No, I **didn’t**. » Le verbe principal reste à l’infinitif sans -ed : on écrit « Did you play? », jamais « Did you played? ». Pour be, il n’y a pas de did : « Were you at home? — No, I wasn’t. »",
+              "Les questions avec un mot interrogatif suivent le même schéma : « **Where did** you **go**? » « **What did** she **buy**? » « **When did** they **arrive**? » Pour répondre, on reprend le verbe au simple past : « I went to the market. »",
+              "Attention à la question sur le sujet : quand on demande « Qui a fait ? », on n’emploie pas did : « **Who** broke the window? » et non « Who did break ». De même, « What happened? » se construit sans did. Ces deux cas sont fréquents dans les récits où l’on cherche à savoir qui a fait quoi."
+            ],
+            "tableau": {
+              "titre": "Le simple past",
+              "headers": [
+                "Forme",
+                "Structure",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Affirmative",
+                  "Sujet + verbe au passé",
+                  "We visited Thiès last week."
+                ],
+                [
+                  "Négative",
+                  "Sujet + didn’t + infinitif",
+                  "We didn’t visit Kaolack."
+                ],
+                [
+                  "Question",
+                  "Did + sujet + infinitif ?",
+                  "Did you visit Thiès ?"
+                ],
+                [
+                  "Avec be",
+                  "was / were, wasn’t / weren’t",
+                  "He was tired. They weren’t late."
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "5a-11-recit"
+        ]
+      },
+      {
+        "titre": "Le past continuous",
+        "introduction": [
+          "Le simple past avance l’histoire. Pour la décrire, on installe d’abord le décor : ce qui se passait, ce que faisaient les personnages. C’est le rôle du past continuous."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Was / were + V-ing",
+            "contenu": [
+              "Le **past continuous** se forme avec **was / were + verbe en -ing** : « I **was playing** football. » « They **were studying**. » La négation est **wasn’t / weren’t** : « She **wasn’t sleeping**. » La question inverse : « **Were** you **watching** TV? — Yes, I was. » Il décrit une action qui **était en train de se dérouler** à un moment du passé : « Yesterday at five o’clock, we **were playing** football in the street. »",
+              "Il sert aussi à planter le décor d’un récit : « It was raining and the street was empty. A man was selling mangoes. » Ces phrases ne font pas avancer l’histoire ; elles l’illustrent. Le simple past, lui, enchaîne les événements : « Suddenly, a car stopped and a boy got out. »"
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Simple past ou past continuous ?",
+            "contenu": [
+              "On choisit selon le rôle de l’action. Une action **brève et terminée** va au simple past (the phone **rang**). Une action **longue, en cours ou répétée** va au past continuous (she **was cooking**). Comparez : « I **watched** a film yesterday » (j’ai regardé le film en entier) et « I **was watching** a film at eight o’clock » (j’étais en train de le regarder à huit heures)."
+            ],
+            "attention": "Méthode et pièges fréquents : après did et didn’t, le verbe est à l’infinitif (Did you go ? jamais Did you went ?). Le past continuous demande was ou were : on n’écrit pas « I walking » mais « I was walking ». Les verbes d’état (know, like, want) ne s’emploient pas au continu. Avec while, on met le past continuous ; avec when, on met en général le simple past. Et n’oubliez pas le doublement de la consonne : stop → stopped, plan → planned."
+          }
+        ]
+      },
+      {
+        "titre": "Combiner les deux temps",
+        "introduction": [
+          "Un bon récit mêle une action en cours et un événement qui la coupe. Les mots **when** et **while** font le lien entre les deux temps."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "When et while",
+            "contenu": [
+              "Quand une action longue est interrompue par un événement soudain, on écrit : **past continuous + when + simple past**. « I **was walking** to school **when** I **met** my cousin. » On peut aussi commencer par while : « **While** she **was cooking**, the phone **rang**. » **While** (pendant que) introduit en général l’action longue ; **when** (quand) introduit l’événement soudain.",
+              "On peut aussi décrire deux actions simultanées avec **while** : « While my mother was cooking, my brother was doing his homework. » Pour une suite d’événements, on emploie then, after that, suddenly, at last : « Suddenly, the lights went out. Then everybody stood up. »"
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Écrire une phrase de récit",
+                "enonce": "Combinez : « I / walk to the market » et « I / see an old friend ».",
+                "etapes": [
+                  "L’action longue (walk) va au past continuous : I was walking to the market.",
+                  "L’action brève (see) va au simple past : I saw an old friend.",
+                  "On relie avec when : when I saw an old friend."
+                ],
+                "conclusion": "« I was walking to the market when I saw an old friend. »"
+              }
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Raconter un souvenir",
+            "contenu": [
+              "Voici un court récit : « Last Saturday, I was going to Sandaga market with my mother. It was hot and the street was crowded. Suddenly, a boy ran in front of us and dropped his basket. The mangoes rolled everywhere! We helped him and he thanked us. Then we went on to the market. » Le récit ouvre sur le décor (past continuous), puis les événements s’enchaînent (simple past).",
+              "Pour un sujet de rédaction, on structure ainsi : le cadre (when, where, who), l’événement (suddenly), la suite (then, after that) et la fin (finally, in the end). On relit en vérifiant les formes irrégulières et les accords de was / were."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Simple past",
+        "enonce": "Mettez au simple past : 1) I go to the market. 2) She buys bread. 3) We play football. 4) They see a film.",
+        "corrige_etapes": [
+          "1) I went to the market. 2) She bought bread.",
+          "3) We played football. 4) They saw a film.",
+          "Go, buy et see sont irréguliers ; play est régulier (-ed)."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Négation et question",
+        "enonce": "Mettez à la forme négative puis interrogative : « She visited Thiès. »",
+        "corrige_etapes": [
+          "Négative : She didn’t visit Thiès.",
+          "Interrogative : Did she visit Thiès ?",
+          "Après didn’t et did, le verbe reste à l’infinitif sans -ed, car c’est l’auxiliaire did qui porte la marque du passé."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Past continuous",
+        "enonce": "Complétez avec was ou were et le verbe en -ing : 1) I ... (play). 2) They ... (study). 3) She ... (cook).",
+        "corrige_etapes": [
+          "1) I was playing. 2) They were studying.",
+          "3) She was cooking.",
+          "Was s’emploie avec I, he, she, it ; were s’emploie avec you, we, they. Le verbe garde -ing à toutes les personnes."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "When ou while",
+        "enonce": "Complétez avec when ou while : 1) I was walking ... I met Awa. 2) ... she was cooking, the phone rang. 3) We were sleeping ... the storm began.",
+        "corrige_etapes": [
+          "1) when : introduit l’événement soudain (I met Awa).",
+          "2) While : introduit l’action longue (she was cooking).",
+          "3) when : the storm began est l’événement soudain."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Corriger les erreurs",
+        "enonce": "Corrigez : 1) Did you went there ? 2) I walking to school. 3) She didn’t came yesterday.",
+        "corrige_etapes": [
+          "1) Did you go there ? : infinitif après did.",
+          "2) I was walking to school : il manque was.",
+          "3) She didn’t come yesterday : infinitif après didn’t."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Un souvenir de voyage",
+        "enonce": "Sujet : racontez en huit phrases un souvenir (un voyage à Saint-Louis, un match navétane, un jour de marché à Kaolack). Employez le simple past, le past continuous, when et while, et des connecteurs (suddenly, then, finally).",
+        "corrige_etapes": [
+          "Modèle : « Last summer, I was travelling to Saint-Louis by bus. It was hot. While we were crossing the bridge, the bus stopped. Suddenly, everybody got out. Then the driver repaired the engine. Finally, we arrived in the evening. »",
+          "On vérifie : past continuous pour le décor ; simple past pour les événements ; irréguliers corrects ; connecteurs.",
+          "Tout récit cohérent est accepté."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quel est le simple past de « buy » ?",
+        "options": [
+          "buyed",
+          "bought",
+          "buys",
+          "buying"
+        ],
+        "correctIndex": 1,
+        "explanation": "Buy → bought."
+      },
+      {
+        "question": "Quelle phrase est correcte ?",
+        "options": [
+          "Did you went?",
+          "Did you go?",
+          "Do you went?",
+          "You did went?"
+        ],
+        "correctIndex": 1,
+        "explanation": "Did + infinitif."
+      },
+      {
+        "question": "Quelle forme est le past continuous ?",
+        "options": [
+          "I played",
+          "I was playing",
+          "I have played",
+          "I play"
+        ],
+        "correctIndex": 1,
+        "explanation": "Was + V-ing."
+      },
+      {
+        "question": "Complétez : « I was walking ... I met Awa. »",
+        "options": [
+          "while",
+          "when",
+          "during",
+          "because"
+        ],
+        "correctIndex": 1,
+        "explanation": "When : événement soudain."
+      },
+      {
+        "question": "Complétez : « ... she was cooking, the phone rang. »",
+        "options": [
+          "When",
+          "While",
+          "Then",
+          "If"
+        ],
+        "correctIndex": 1,
+        "explanation": "While : action longue."
+      },
+      {
+        "question": "Quel est le passé de « stop » ?",
+        "options": [
+          "stoped",
+          "stopped",
+          "stopt",
+          "stopping"
+        ],
+        "correctIndex": 1,
+        "explanation": "On double la consonne."
+      },
+      {
+        "question": "Quel est le passé de « study » ?",
+        "options": [
+          "studyed",
+          "studied",
+          "studdied",
+          "studys"
+        ],
+        "correctIndex": 1,
+        "explanation": "Y devient -ied."
+      },
+      {
+        "question": "Quelle phrase est la négation de « He came » ?",
+        "options": [
+          "He didn’t came.",
+          "He didn’t come.",
+          "He not came.",
+          "He doesn’t come."
+        ],
+        "correctIndex": 1,
+        "explanation": "Didn’t + infinitif."
+      },
+      {
+        "question": "« We ... at home at five. » (past continuous de be)",
+        "options": [
+          "was",
+          "were",
+          "are",
+          "be"
+        ],
+        "correctIndex": 1,
+        "explanation": "We : were."
+      },
+      {
+        "question": "« Suddenly » signifie :",
+        "options": [
+          "lentement",
+          "tout à coup",
+          "toujours",
+          "jamais"
+        ],
+        "correctIndex": 1,
+        "explanation": "Suddenly : tout à coup."
+      },
+      {
+        "question": "Une action brève et terminée se met :",
+        "options": [
+          "au past continuous",
+          "au simple past",
+          "au futur",
+          "à l’impératif"
+        ],
+        "correctIndex": 1,
+        "explanation": "Simple past."
+      }
+    ],
+    "fiche_memo": [
+      "Simple past : -ed ou forme irrégulière ; négation didn’t + infinitif ; question Did + sujet + infinitif.",
+      "Be au passé : was (I, he, she, it) ; were (you, we, they).",
+      "Past continuous : was / were + V-ing ; décor ou action en cours.",
+      "When : événement soudain (simple past) ; while : action longue (past continuous).",
+      "Irréguliers : went, saw, ate, took, bought, came, made, met, said, wrote.",
+      "Connecteurs : suddenly, then, after that, finally, in the end."
+    ],
+    "lexique": [
+      {
+        "terme": "Suddenly",
+        "definition": "Tout à coup, soudainement."
+      },
+      {
+        "terme": "While",
+        "definition": "Pendant que."
+      },
+      {
+        "terme": "When",
+        "definition": "Quand."
+      },
+      {
+        "terme": "Then",
+        "definition": "Puis."
+      },
+      {
+        "terme": "Finally",
+        "definition": "Enfin."
+      },
+      {
+        "terme": "Ago",
+        "definition": "Il y a (two days ago)."
+      },
+      {
+        "terme": "Story",
+        "definition": "Histoire, récit."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Règle",
+        "front": "Négation du simple past ?",
+        "back": "Didn’t + infinitif."
+      },
+      {
+        "tag": "Règle",
+        "front": "Comment forme-t-on le past continuous ?",
+        "back": "Was / were + V-ing."
+      },
+      {
+        "tag": "Règle",
+        "front": "While ou when pour l’action longue ?",
+        "back": "While."
+      },
+      {
+        "tag": "Mot",
+        "front": "Passé de go ?",
+        "back": "Went."
+      },
+      {
+        "tag": "Mot",
+        "front": "Passé de buy ?",
+        "back": "Bought."
+      },
+      {
+        "tag": "Piège",
+        "front": "Dit-on « Did you went » ?",
+        "back": "Non : Did you go ?"
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 4 : Raconter et comparer",
+    "resume_court": "Raconter une histoire au passé en employant le simple past pour les événements achevés et datés, le past continuous pour l’action en cours, et en les combinant avec when et while.",
+    "schemas": [
+      {
+        "id": "5a-11-recit",
+        "titre": "Schéma : action en cours, événement bref, when et while",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma du récit au passé : le past continuous pour l’action longue en cours, le simple past pour l’événement bref qui l’interrompt, avec while et when\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Raconter : action longue et événement soudain</text>\n  <line x1=\"40\" y1=\"110\" x2=\"680\" y2=\"110\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"60\" y=\"88\" width=\"420\" height=\"44\" rx=\"10\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"270\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">was / were + V-ing</text><text x=\"270\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">I was walking to school</text>\n  <line x1=\"400\" y1=\"60\" x2=\"400\" y2=\"140\" stroke=\"#E85D3F\" stroke-width=\"3\"/>\n  <text x=\"400\" y=\"52\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">événement bref</text><text x=\"480\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">I met my cousin (simple past)</text>\n  <rect x=\"20\" y=\"190\" width=\"325\" height=\"90\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"182\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">while + past continuous</text><text x=\"182\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">While she was cooking,</text><text x=\"182\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">the phone rang.</text>\n  <rect x=\"375\" y=\"190\" width=\"325\" height=\"90\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"537\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">when + simple past</text><text x=\"537\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">I was walking when</text><text x=\"537\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">I met my cousin.</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Le past continuous décrit l’action longue en cours."
+          },
+          {
+            "num": 2,
+            "label": "Le simple past exprime l’événement bref qui l’interrompt."
+          },
+          {
+            "num": 3,
+            "label": "While introduit l’action longue, when l’événement soudain."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-ang-12-village-town",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "anglais",
+    "numero_chapitre": 12,
+    "titre_chapitre": "Village and town : comparing",
+    "duree_heures": 4,
+    "objectifs_pedagogiques": [
+      "Décrire la ville et le village avec le bon vocabulaire.",
+      "Former le comparatif de supériorité et d’égalité.",
+      "Former le superlatif et les irréguliers good / bad.",
+      "Rédiger un paragraphe qui compare."
+    ],
+    "prerequis": [
+      "Connaître les adjectifs courants.",
+      "Connaître be et le présent simple."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Which form is correct?",
+        "options": [
+          "more big than",
+          "bigger than",
+          "more bigger than",
+          "biger than"
+        ],
+        "correctIndex": 1,
+        "explanation": "Adjectif court : -er than."
+      },
+      {
+        "question": "What is the superlative of « good » ?",
+        "options": [
+          "goodest",
+          "the most good",
+          "the best",
+          "the better"
+        ],
+        "correctIndex": 2,
+        "explanation": "Good est irrégulier : better, the best."
+      },
+      {
+        "question": "« Thiès is not as big as Dakar » means:",
+        "options": [
+          "Thiès est plus grande.",
+          "Thiès est moins grande.",
+          "Thiès est aussi grande.",
+          "Dakar n’existe pas."
+        ],
+        "correctIndex": 1,
+        "explanation": "Not as … as : infériorité."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "La ville et le village",
+        "introduction": [
+          "Beaucoup de familles sénégalaises vivent entre deux mondes : la capitale, où l’on étudie ou travaille, et le village, où l’on passe les vacances. Comparer les deux est un sujet de rédaction classique et le cadre idéal pour apprendre les comparatifs."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Le vocabulaire",
+            "contenu": [
+              "En **ville** (town ou city), on trouve de grands immeubles (**tall buildings**), des hôpitaux, des universités, des magasins, des restaurants, et beaucoup de circulation : **traffic jams** (embouteillages). La ville est souvent **noisy** (bruyante), **crowded** (bondée) et **polluted** (polluée), mais elle offre beaucoup d’emplois (**jobs**) et d’écoles.",
+              "Au **village** (village ou countryside), l’air est pur, la vie est **quiet** (calme), **peaceful** (paisible) et **clean** (propre). On y cultive la terre (**farming**), on élève des animaux et tout le monde se connaît (**everybody knows everybody**). Mais il y a moins de services : **fewer hospitals**, **fewer shops**, et parfois peu d’électricité."
+            ],
+            "tableau": {
+              "titre": "Ville et village",
+              "headers": [
+                "Thème",
+                "En ville",
+                "Au village"
+              ],
+              "rows": [
+                [
+                  "Bruit",
+                  "noisy, busy",
+                  "quiet, peaceful"
+                ],
+                [
+                  "Population",
+                  "crowded",
+                  "small, friendly"
+                ],
+                [
+                  "Air",
+                  "polluted",
+                  "clean, fresh"
+                ],
+                [
+                  "Services",
+                  "hospitals, universities, shops",
+                  "few services"
+                ],
+                [
+                  "Travail",
+                  "offices, factories, markets",
+                  "farming, fishing"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "5a-12-comparer"
+        ]
+      },
+      {
+        "titre": "Comparatif et superlatif",
+        "introduction": [
+          "Pour comparer deux lieux, on emploie le comparatif ; pour en distinguer un parmi plusieurs, le superlatif. Les règles dépendent de la longueur de l’adjectif."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Le comparatif de supériorité",
+            "contenu": [
+              "Pour les adjectifs **courts** (une syllabe), on ajoute **-er** et on emploie **than** : « big → **bigger than** », « quiet → **quieter than** », « old → **older than** ». Si l’adjectif se termine par **-y**, le y devient -ier : « noisy → **noisier than** », « busy → **busier than** ». Si l’adjectif se termine par voyelle courte + consonne, on double la consonne : big → bigger, hot → hotter.",
+              "Pour les adjectifs **longs** (deux syllabes ou plus), on place **more** devant : « peaceful → **more peaceful than** », « modern → **more modern than** », « expensive → **more expensive than** ». Exemple : « Dakar is **more crowded than** a village. »",
+              "Les adjectifs de **deux syllabes en -y** suivent la règle des courts (noisy, busy, happy, easy), tandis que les autres adjectifs de deux syllabes prennent more (modern, famous, careful). Certains admettent les deux formes (quiet : quieter ou more quiet). En cas de doute à l’examen, on choisit more pour un adjectif de trois syllabes ou plus et -er pour une syllabe."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Le superlatif et les irréguliers",
+            "contenu": [
+              "Le **superlatif** distingue un élément parmi plusieurs. Pour un adjectif court, on ajoute **-est** : « the **biggest** city », « the **quietest** village ». Pour un adjectif long, on emploie **the most** : « the **most peaceful** place », « the **most expensive** market ». On place toujours **the** devant le superlatif.",
+              "Deux adjectifs sont **irréguliers** : **good → better → the best** et **bad → worse → the worst**. Aussi : far → farther (ou further) → the farthest. « Dakar has **better** hospitals than my village. » « This is **the worst** traffic jam of the year. » Après un superlatif, on emploie souvent **in** : « the biggest city **in** Senegal ».",
+              "On peut renforcer un comparatif avec **much** ou **a lot** : « Dakar is **much bigger** than Thiès. » « The village is **a lot quieter**. » On peut aussi l’atténuer avec **a bit** ou **slightly** : « Kaolack is **a bit smaller** than Thiès. » Enfin, la construction **the + comparatif, the + comparatif** exprime une progression : « **The bigger** the city, **the noisier** it is. »"
+            ]
+          },
+          {
+            "numero": "2.3",
+            "titre": "Égalité et infériorité",
+            "contenu": [
+              "Pour dire « aussi… que », on emploie **as + adjectif + as** : « Thiès is **as old as** Kaolack. » Pour l’infériorité, on emploie **not as + adjectif + as** : « Thiès is **not as big as** Dakar. » On peut aussi dire **less + adjectif long + than** : « The village is **less crowded than** the city. » Dans ces constructions, l’adjectif reste à sa forme de base."
+            ],
+            "attention": "Méthode et pièges fréquents : on ne mélange jamais more et -er (bigger than, jamais more bigger than). N’oubliez pas the devant un superlatif (the biggest, the most peaceful). Pour comparer, on emploie than, et non « that » ni « as ». Les irréguliers good et bad ne suivent pas la règle : better et worse, jamais « gooder » ni « more bad ». Et pour l’égalité, l’adjectif reste à la forme de base : as big as, jamais as bigger as."
+          }
+        ]
+      },
+      {
+        "titre": "Rédiger un paragraphe comparatif",
+        "introduction": [
+          "Un paragraphe comparatif oppose les avantages et les inconvénients de deux lieux. Il combine le vocabulaire de la première partie et les structures de la deuxième."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Comparer Dakar et un village",
+            "contenu": [
+              "Voici un modèle : « Dakar is **noisier** and **more crowded than** a village, but it has **better** schools and **bigger** hospitals. On the other hand, my grandfather’s village near Kaolack is **cleaner**, **quieter** and **the most peaceful** place to spend the holidays. Life is **not as expensive as** in Dakar, but there are **fewer** jobs. »",
+              "Pour organiser un texte, on emploie des connecteurs : **but** et **however** (mais, cependant), **on the other hand** (d’autre part), **while** (alors que), **both** (les deux), **also** (aussi). « Both places are friendly, but the village is calmer. » On emploie aussi **whereas** (alors que) pour opposer deux faits : « Dakar is crowded, **whereas** the village is empty in the evening. »"
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Former un comparatif",
+                "enonce": "Comparez Dakar et Thiès avec les adjectifs big, crowded et good (pour les écoles de Dakar).",
+                "etapes": [
+                  "Big est court : Dakar is bigger than Thiès.",
+                  "Crowded est long : Dakar is more crowded than Thiès.",
+                  "Good est irrégulier : Dakar has better schools than Thiès."
+                ],
+                "conclusion": "« Dakar is bigger and more crowded than Thiès, and it has better schools. »"
+              }
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Donner son opinion",
+            "contenu": [
+              "Pour conclure, on donne son avis : « I prefer living in the village because it is quieter. » « In my opinion, the city is more exciting than the countryside. » « I think the best place to live is a small town because it has the advantages of both. » On justifie avec **because**.",
+              "Pour l’examen, on prévoit une phrase d’introduction, deux ou trois comparaisons et une conclusion personnelle. On vérifie les formes comparatives, la présence de than et de the, et l’orthographe des adjectifs."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Former le comparatif",
+        "enonce": "Donnez le comparatif : 1) big 2) noisy 3) peaceful 4) good.",
+        "corrige_etapes": [
+          "1) bigger than (on double le g). 2) noisier than (y devient -ier).",
+          "3) more peaceful than (adjectif long). 4) better than (irrégulier).",
+          "Les adjectifs courts prennent -er, les longs prennent more."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Former le superlatif",
+        "enonce": "Donnez le superlatif : 1) quiet 2) crowded 3) bad 4) old.",
+        "corrige_etapes": [
+          "1) the quietest. 2) the most crowded.",
+          "3) the worst (irrégulier). 4) the oldest.",
+          "On n’oublie pas the devant le superlatif."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Égalité et infériorité",
+        "enonce": "Complétez avec as … as ou not as … as : 1) Thiès / old / Kaolack (égalité). 2) Thiès / big / Dakar (infériorité).",
+        "corrige_etapes": [
+          "1) Thiès is as old as Kaolack.",
+          "2) Thiès is not as big as Dakar.",
+          "L’adjectif reste à sa forme de base dans ces constructions."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Corriger les erreurs",
+        "enonce": "Corrigez : 1) more bigger than 2) the most big city 3) gooder than 4) as bigger as.",
+        "corrige_etapes": [
+          "1) bigger than : on ne mélange pas more et -er.",
+          "2) the biggest city : adjectif court, on ajoute -est.",
+          "3) better than : good est irrégulier. 4) as big as : forme de base."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Comparer deux lieux",
+        "enonce": "Écrivez trois phrases comparant Dakar et un village de votre choix avec un comparatif, un superlatif et as … as.",
+        "corrige_etapes": [
+          "Modèle : « Dakar is more crowded than my village. The village is the quietest place I know. My village is not as big as Dakar. »",
+          "On vérifie : more pour l’adjectif long ; the devant le superlatif ; as … as avec la forme de base.",
+          "Toute comparaison cohérente est acceptée."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Ville ou village ?",
+        "enonce": "Sujet : rédigez un paragraphe de huit phrases pour comparer la vie à Dakar et la vie dans un village du Sénégal. Employez des comparatifs, un superlatif, as … as, un connecteur (but, on the other hand) et donnez votre opinion.",
+        "corrige_etapes": [
+          "Modèle : « Dakar is bigger and noisier than a village. It has better hospitals, but it is more polluted. On the other hand, the village is quieter and cleaner. Life is not as expensive as in the city. I think the village is the most peaceful place, but I prefer Dakar because it has more jobs. »",
+          "On vérifie : -er et more selon l’adjectif ; the devant le superlatif ; than ; connecteurs ; opinion justifiée.",
+          "Tout paragraphe cohérent est accepté."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Comparatif de « big » :",
+        "options": [
+          "more big",
+          "bigger",
+          "biger",
+          "more bigger"
+        ],
+        "correctIndex": 1,
+        "explanation": "Court : -er, avec doublement."
+      },
+      {
+        "question": "Comparatif de « peaceful » :",
+        "options": [
+          "peacefuller",
+          "more peaceful",
+          "most peaceful",
+          "peaceful-er"
+        ],
+        "correctIndex": 1,
+        "explanation": "Long : more."
+      },
+      {
+        "question": "Superlatif de « good » :",
+        "options": [
+          "goodest",
+          "the most good",
+          "the best",
+          "the better"
+        ],
+        "correctIndex": 2,
+        "explanation": "Good → better → the best."
+      },
+      {
+        "question": "Superlatif de « bad » :",
+        "options": [
+          "the baddest",
+          "the worst",
+          "the worse",
+          "the most bad"
+        ],
+        "correctIndex": 1,
+        "explanation": "Bad → worse → the worst."
+      },
+      {
+        "question": "« Noisy » au comparatif :",
+        "options": [
+          "noisyer",
+          "noisier",
+          "more noisy",
+          "noisiest"
+        ],
+        "correctIndex": 1,
+        "explanation": "Y devient -ier."
+      },
+      {
+        "question": "« Thiès is not as big as Dakar » signifie :",
+        "options": [
+          "Thiès est plus grande que Dakar.",
+          "Thiès est moins grande que Dakar.",
+          "Thiès est aussi grande que Dakar.",
+          "Dakar est petite."
+        ],
+        "correctIndex": 1,
+        "explanation": "Not as … as."
+      },
+      {
+        "question": "Complétez : « Dakar is ... than Thiès. » (crowded)",
+        "options": [
+          "crowdeder",
+          "more crowded",
+          "most crowded",
+          "crowded"
+        ],
+        "correctIndex": 1,
+        "explanation": "Long : more … than."
+      },
+      {
+        "question": "Devant un superlatif, on met :",
+        "options": [
+          "a",
+          "the",
+          "more",
+          "than"
+        ],
+        "correctIndex": 1,
+        "explanation": "The devant le superlatif."
+      },
+      {
+        "question": "Pour comparer, on emploie :",
+        "options": [
+          "that",
+          "than",
+          "then",
+          "as"
+        ],
+        "correctIndex": 1,
+        "explanation": "Than."
+      },
+      {
+        "question": "« Crowded » signifie :",
+        "options": [
+          "calme",
+          "bondé",
+          "propre",
+          "vide"
+        ],
+        "correctIndex": 1,
+        "explanation": "Crowded : bondé."
+      },
+      {
+        "question": "« On the other hand » signifie :",
+        "options": [
+          "d’autre part",
+          "enfin",
+          "donc",
+          "jamais"
+        ],
+        "correctIndex": 0,
+        "explanation": "Connecteur d’opposition."
+      }
+    ],
+    "fiche_memo": [
+      "Court : -er than, the -est ; long : more … than, the most.",
+      "Y devient -ier / -iest : noisy, noisier, the noisiest.",
+      "Irréguliers : good, better, the best ; bad, worse, the worst.",
+      "Égalité : as … as ; infériorité : not as … as.",
+      "Devant un superlatif : the ; après : in (the biggest city in Senegal).",
+      "Connecteurs : but, however, on the other hand, while, both."
+    ],
+    "lexique": [
+      {
+        "terme": "Crowded",
+        "definition": "Bondé, très peuplé."
+      },
+      {
+        "terme": "Peaceful",
+        "definition": "Paisible, calme."
+      },
+      {
+        "terme": "Noisy",
+        "definition": "Bruyant."
+      },
+      {
+        "terme": "Polluted",
+        "definition": "Pollué."
+      },
+      {
+        "terme": "Traffic jam",
+        "definition": "Embouteillage."
+      },
+      {
+        "terme": "Countryside",
+        "definition": "Campagne."
+      },
+      {
+        "terme": "Advantage",
+        "definition": "Avantage."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Règle",
+        "front": "Comparatif d’un adjectif court ?",
+        "back": "Adjectif + -er + than."
+      },
+      {
+        "tag": "Règle",
+        "front": "Comparatif d’un adjectif long ?",
+        "back": "More + adjectif + than."
+      },
+      {
+        "tag": "Mot",
+        "front": "Comparatif de good ?",
+        "back": "Better."
+      },
+      {
+        "tag": "Mot",
+        "front": "Superlatif de bad ?",
+        "back": "The worst."
+      },
+      {
+        "tag": "Piège",
+        "front": "Dit-on « more bigger » ?",
+        "back": "Non : bigger."
+      },
+      {
+        "tag": "Règle",
+        "front": "Comment dire « aussi grand que » ?",
+        "back": "As big as."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 4 : Raconter et comparer",
+    "resume_court": "Décrire la vie en ville et au village avec un vocabulaire précis, former le comparatif de supériorité, d’égalité et le superlatif des adjectifs courts, longs et irréguliers, et rédiger un paragraphe comparatif.",
+    "schemas": [
+      {
+        "id": "5a-12-comparer",
+        "titre": "Schéma : comparatifs, superlatifs et égalité",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des comparatifs et superlatifs : adjectifs courts avec er et est, adjectifs longs avec more et most, irréguliers good better best et bad worse worst, comparatif d’égalité as adjectif as\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Comparer : -er / more, -est / most</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"110\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"127\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Court (1 syllabe)</text>\n  <text x=\"127\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">big → bigger than</text><text x=\"127\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">the biggest</text>\n  <text x=\"127\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">noisy → noisier / noisiest</text>\n  <rect x=\"252\" y=\"40\" width=\"215\" height=\"110\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Long (2+ syllabes)</text>\n  <text x=\"360\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">peaceful → more peaceful than</text><text x=\"360\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">the most peaceful</text>\n  <text x=\"360\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">jamais « more bigger »</text>\n  <rect x=\"485\" y=\"40\" width=\"215\" height=\"110\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"592\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Irréguliers</text>\n  <text x=\"592\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">good → better → the best</text><text x=\"592\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">bad → worse → the worst</text>\n  <text x=\"592\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">far → farther → the farthest</text>\n  <rect x=\"20\" y=\"175\" width=\"325\" height=\"70\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"182\" y=\"199\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Égalité : as + adjectif + as</text><text x=\"182\" y=\"223\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Thiès is as old as Kaolack.</text>\n  <rect x=\"375\" y=\"175\" width=\"325\" height=\"70\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"537\" y=\"199\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Infériorité : not as … as</text><text x=\"537\" y=\"223\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Thiès is not as big as Dakar.</text>\n  <text x=\"360\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#E85D3F\">Superlatif : toujours the devant le mot</text><text x=\"360\" y=\"304\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">the biggest city, the most peaceful place</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Adjectifs courts : -er than et the -est ; adjectifs longs : more … than et the most."
+          },
+          {
+            "num": 2,
+            "label": "Good et bad sont irréguliers : better, the best et worse, the worst."
+          },
+          {
+            "num": 3,
+            "label": "As … as exprime l’égalité, not as … as l’infériorité."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-ang-13-getting-around",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "anglais",
+    "numero_chapitre": 13,
+    "titre_chapitre": "Getting around : times, timetables and directions",
+    "duree_heures": 4,
+    "objectifs_pedagogiques": [
+      "Dire l’heure avec past et to.",
+      "Lire un horaire de transport.",
+      "Demander son chemin poliment.",
+      "Donner un itinéraire avec les prépositions de lieu."
+    ],
+    "prerequis": [
+      "Connaître les nombres.",
+      "Connaître l’impératif."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "How do you say 8:45?",
+        "options": [
+          "a quarter past eight",
+          "half past eight",
+          "a quarter to nine",
+          "eight forty"
+        ],
+        "correctIndex": 2,
+        "explanation": "8:45 : a quarter to nine."
+      },
+      {
+        "question": "« Turn left » means:",
+        "options": [
+          "Tournez à gauche.",
+          "Tournez à droite.",
+          "Allez tout droit.",
+          "Traversez."
+        ],
+        "correctIndex": 0,
+        "explanation": "Left : gauche."
+      },
+      {
+        "question": "« Opposite » means:",
+        "options": [
+          "à côté de",
+          "en face de",
+          "entre",
+          "derrière"
+        ],
+        "correctIndex": 1,
+        "explanation": "Opposite : en face de."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Dire et lire l’heure",
+        "introduction": [
+          "Prendre le car rapide, le bus ou le TER à Dakar suppose de savoir lire un horaire et de demander l’heure. L’anglais a ses propres règles pour dire l’heure, différentes du français : on commence par les minutes, puis on dit past ou to."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Past et to",
+            "contenu": [
+              "Pour les minutes de **1 à 30**, on emploie **past** (après) : 8:10 = **ten past eight**. Pour les minutes de **31 à 59**, on emploie **to** (avant) et on compte vers l’heure suivante : 8:50 = **ten to nine**. Les repères principaux sont : 8:00 = **eight o’clock** ; 8:15 = **a quarter past eight** ; 8:30 = **half past eight** ; 8:45 = **a quarter to nine**.",
+              "Pour demander l’heure : « **What time is it?** » ou « **What’s the time?** » Pour demander à quelle heure commence une action : « **What time does** the lesson **start**? — It starts **at** seven thirty. » On emploie **at** devant l’heure, **in the morning / afternoon / evening** pour la période, et **at night** pour la nuit. Les abréviations **a.m.** (avant midi) et **p.m.** (après midi) précisent le moment."
+            ],
+            "tableau": {
+              "titre": "Dire l’heure",
+              "headers": [
+                "Heure",
+                "Forme courante",
+                "Forme numérique"
+              ],
+              "rows": [
+                [
+                  "7:00",
+                  "seven o’clock",
+                  "seven"
+                ],
+                [
+                  "7:15",
+                  "a quarter past seven",
+                  "seven fifteen"
+                ],
+                [
+                  "7:30",
+                  "half past seven",
+                  "seven thirty"
+                ],
+                [
+                  "7:45",
+                  "a quarter to eight",
+                  "seven forty-five"
+                ],
+                [
+                  "7:55",
+                  "five to eight",
+                  "seven fifty-five"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Lire un horaire",
+            "contenu": [
+              "Dans les gares, les aéroports et sur les panneaux de bus, on lit surtout la forme **numérique** : « The train to Diamniadio **leaves at** 09:20 (nine twenty) and **arrives at** 09:55 (nine fifty-five). » Les verbes utiles sont **leave** (partir), **arrive** (arriver), **start** (commencer), **finish** (finir), **depart** (partir, en gare) et **be late** (être en retard).",
+              "Un horaire se présente en tableau : une colonne pour la destination (destination), une pour l’heure de départ (departure), une pour l’arrivée (arrival), et parfois le quai (platform). On répond à des questions comme : « What time does the bus to Thiès leave? — It leaves at ten past eight. » « How long does the journey take? — It takes about an hour. »"
+            ]
+          }
+        ],
+        "schema_ids": [
+          "5a-13-chemin"
+        ]
+      },
+      {
+        "titre": "Demander et donner son chemin",
+        "introduction": [
+          "Dans une ville que l’on ne connaît pas, il faut savoir demander son chemin avec politesse, comprendre la réponse et expliquer à son tour un itinéraire."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Demander poliment",
+            "contenu": [
+              "Pour demander son chemin, on commence par **Excuse me** : « **Excuse me**, where is the post office? » « **Excuse me**, how can I get to the market, please? » « **Excuse me**, is there a pharmacy near here? » On peut préciser : « Is it far from here? — No, it’s about five minutes on foot. » Et on termine toujours par **Thank you** ou **Thanks a lot**.",
+              "Quelques formules utiles pour le trajet : **on foot** (à pied), **by bus**, **by taxi**, **by car rapide**, **by boat**. « How do I get to Gorée Island? — You take the ferry from Dakar. » La durée se dit avec **It takes + durée** : « It takes twenty minutes by bus. »"
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Donner un itinéraire",
+            "contenu": [
+              "Pour indiquer le chemin, on emploie l’**impératif** : **Go straight on** (allez tout droit), **Turn left** (tournez à gauche), **Turn right** (tournez à droite), **Cross the street** (traversez la rue), **Take the first / second street on the left** (prenez la première / deuxième rue à gauche), **Go past the bank** (passez devant la banque). On donne les repères avec **at the traffic lights**, **at the roundabout** (au rond-point), **on the corner**.",
+              "Pour situer le lieu d’arrivée, on emploie les prépositions : **next to** (à côté de), **opposite** (en face de), **between** (entre), **behind** (derrière), **in front of** (devant), **near** (près de). « The bank is **opposite** the school. » « The pharmacy is **between** the baker’s and the post office. »"
+            ],
+            "attention": "Méthode et pièges fréquents : pour l’heure, past s’emploie de 1 à 30 minutes et to de 31 à 59 (8:40 = twenty to nine, non « twenty past eight »). Pour demander son chemin, on commence toujours par Excuse me et on termine par Thank you. Les indications se donnent à l’impératif, sans sujet (Turn left, non « You turn left » en début de consigne). Ne confondez pas opposite (en face de) et next to (à côté de), ni left (gauche) et right (droite).",
+            "tableau": {
+              "titre": "Les expressions de direction",
+              "headers": [
+                "Expression",
+                "Signification"
+              ],
+              "rows": [
+                [
+                  "Go straight on / ahead",
+                  "Aller tout droit"
+                ],
+                [
+                  "Turn left / Turn right",
+                  "Tourner à gauche / à droite"
+                ],
+                [
+                  "Cross the street / the bridge",
+                  "Traverser la rue / le pont"
+                ],
+                [
+                  "It’s next to / opposite / between…",
+                  "C’est à côté de / en face de / entre…"
+                ],
+                [
+                  "at the roundabout",
+                  "au rond-point"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Mises en situation",
+        "introduction": [
+          "On rassemble maintenant l’heure et l’itinéraire dans des dialogues réalistes, comme ceux que l’on rencontre à l’examen."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Un dialogue d’orientation",
+            "contenu": [
+              "Touriste : « Excuse me, how do I get to Independence Square? » Passante : « Go straight on for two hundred metres, turn right at the bank, and it’s opposite the big hotel. » Touriste : « Is it far? » Passante : « No, it’s about five minutes on foot. » Touriste : « Thank you very much! » Passante : « You’re welcome. »",
+              "Ce dialogue emploie la politesse, l’impératif et les prépositions. Pour le rédiger soi-même, on choisit un point de départ, un point d’arrivée et deux ou trois repères sur le trajet, puis on écrit les consignes dans l’ordre."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Dire l’heure et situer un lieu",
+                "enonce": "Écrivez en anglais : « Le car pour Thiès part à 8 h 45. La gare routière est en face de la banque. »",
+                "etapes": [
+                  "8:45 : on compte vers l’heure suivante, a quarter to nine.",
+                  "Le verbe partir devient leaves, car le car est un sujet à la troisième personne.",
+                  "En face de se dit opposite."
+                ],
+                "conclusion": "« The bus to Thiès leaves at a quarter to nine. The bus station is opposite the bank. »"
+              }
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Parler de sa journée et de ses trajets",
+            "contenu": [
+              "Pour décrire son emploi du temps : « I get up at six fifteen. I leave home at seven and I take the bus to school. Lessons start at half past seven and finish at one o’clock. I go home at a quarter past one. » On emploie le présent simple avec des heures et on utilise les connecteurs **then**, **after that**.",
+              "Pour décrire un trajet quotidien : « My school is ten minutes from my house. I walk there with my friends. It takes me about fifteen minutes because we talk a lot! » On peut aussi comparer plusieurs moyens de transport : « The car rapide is cheaper than the taxi, but it is slower. »"
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Dire l’heure",
+        "enonce": "Écrivez en toutes lettres : 1) 6:15 2) 6:30 3) 6:45 4) 6:10 5) 6:50.",
+        "corrige_etapes": [
+          "1) a quarter past six. 2) half past six. 3) a quarter to seven.",
+          "4) ten past six. 5) ten to seven.",
+          "Past de 1 à 30 minutes, to de 31 à 59 avec l’heure suivante."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Les directions",
+        "enonce": "Traduisez : 1) Allez tout droit. 2) Tournez à gauche. 3) Traversez la rue. 4) C’est en face de la banque.",
+        "corrige_etapes": [
+          "1) Go straight on. 2) Turn left.",
+          "3) Cross the street. 4) It’s opposite the bank.",
+          "Les consignes se donnent à l’impératif, sans sujet."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Lire un horaire",
+        "enonce": "Le bus pour Kaolack part à 07:40 et arrive à 10:10. Écrivez deux phrases pour donner l’heure de départ et d’arrivée en toutes lettres.",
+        "corrige_etapes": [
+          "« The bus to Kaolack leaves at twenty to eight. It arrives at ten past ten. »",
+          "7:40 se dit twenty to eight ; 10:10 se dit ten past ten.",
+          "On peut aussi écrire seven forty et ten ten en forme numérique."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Situer un lieu",
+        "enonce": "La pharmacie est entre la boulangerie et la poste. L’école est en face de la mosquée. Écrivez deux phrases en anglais.",
+        "corrige_etapes": [
+          "« The pharmacy is between the baker’s and the post office. »",
+          "« The school is opposite the mosque. »",
+          "Between se construit avec and ; opposite n’a pas de préposition après lui."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Corriger les erreurs",
+        "enonce": "Corrigez : 1) It’s twenty past nine (9:40). 2) Turn to left. 3) The bank is in front the school.",
+        "corrige_etapes": [
+          "1) It’s twenty to ten : de 31 à 59, on emploie to avec l’heure suivante.",
+          "2) Turn left : pas de to après turn.",
+          "3) The bank is in front of the school : il manque of."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Un itinéraire dans ma ville",
+        "enonce": "Sujet : un touriste est à la gare de Dakar et veut aller à la place de l’Indépendance. Écrivez un dialogue de huit répliques où il demande son chemin et où vous lui donnez un itinéraire avec l’heure du prochain bus.",
+        "corrige_etapes": [
+          "Modèle : « Excuse me, how can I get to Independence Square? — Go straight on, turn left at the traffic lights and cross the street. It’s opposite the bank. — Is it far? — No, it’s ten minutes on foot. The next bus leaves at a quarter past nine. — Thank you very much! »",
+          "On vérifie : Excuse me ; impératif ; prépositions de lieu ; heure avec past et to ; politesse.",
+          "Tout dialogue cohérent est accepté."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "8:15 se dit :",
+        "options": [
+          "a quarter to eight",
+          "a quarter past eight",
+          "half past eight",
+          "eight fifty"
+        ],
+        "correctIndex": 1,
+        "explanation": "Quarter past."
+      },
+      {
+        "question": "8:30 se dit :",
+        "options": [
+          "half past eight",
+          "half to nine",
+          "eight o’clock",
+          "thirty to eight"
+        ],
+        "correctIndex": 0,
+        "explanation": "Half past."
+      },
+      {
+        "question": "8:45 se dit :",
+        "options": [
+          "a quarter past eight",
+          "a quarter to nine",
+          "eight forty-five past",
+          "half to nine"
+        ],
+        "correctIndex": 1,
+        "explanation": "Quarter to nine."
+      },
+      {
+        "question": "« Turn right » signifie :",
+        "options": [
+          "Tournez à gauche.",
+          "Tournez à droite.",
+          "Allez tout droit.",
+          "Revenez."
+        ],
+        "correctIndex": 1,
+        "explanation": "Right : droite."
+      },
+      {
+        "question": "« Next to » signifie :",
+        "options": [
+          "en face de",
+          "à côté de",
+          "entre",
+          "derrière"
+        ],
+        "correctIndex": 1,
+        "explanation": "Next to : à côté de."
+      },
+      {
+        "question": "Pour demander son chemin, on commence par :",
+        "options": [
+          "Hey you",
+          "Excuse me",
+          "Go away",
+          "Stop"
+        ],
+        "correctIndex": 1,
+        "explanation": "Excuse me."
+      },
+      {
+        "question": "« Leave » signifie :",
+        "options": [
+          "arriver",
+          "partir",
+          "attendre",
+          "tourner"
+        ],
+        "correctIndex": 1,
+        "explanation": "Leave : partir."
+      },
+      {
+        "question": "Quelle phrase est correcte ?",
+        "options": [
+          "It takes twenty minutes by bus.",
+          "It take twenty minutes by bus.",
+          "It takes twenty minute by bus.",
+          "It taking twenty minutes."
+        ],
+        "correctIndex": 0,
+        "explanation": "It takes + durée."
+      },
+      {
+        "question": "« The bank is in front ... the school. »",
+        "options": [
+          "to",
+          "of",
+          "at",
+          "in"
+        ],
+        "correctIndex": 1,
+        "explanation": "In front of."
+      },
+      {
+        "question": "Quelle phrase est un itinéraire ?",
+        "options": [
+          "Go straight on and turn left.",
+          "I am going straight.",
+          "He went left.",
+          "We were turning."
+        ],
+        "correctIndex": 0,
+        "explanation": "Impératif."
+      },
+      {
+        "question": "« At the roundabout » signifie :",
+        "options": [
+          "au rond-point",
+          "au carrefour à feux",
+          "à la gare",
+          "au pont"
+        ],
+        "correctIndex": 0,
+        "explanation": "Roundabout : rond-point."
+      }
+    ],
+    "fiche_memo": [
+      "Past : minutes 1 à 30 ; to : minutes 31 à 59 avec l’heure suivante.",
+      "A quarter past / to ; half past ; o’clock.",
+      "Excuse me … Thank you : politesse pour demander son chemin.",
+      "Go straight on ; turn left / right ; cross the street.",
+      "Next to, opposite, between, behind, in front of, near.",
+      "It takes + durée ; by bus, on foot, by taxi."
+    ],
+    "lexique": [
+      {
+        "terme": "Timetable",
+        "definition": "Horaire (de train, bus) ou emploi du temps."
+      },
+      {
+        "terme": "Roundabout",
+        "definition": "Rond-point."
+      },
+      {
+        "terme": "Traffic lights",
+        "definition": "Feux de circulation."
+      },
+      {
+        "terme": "On foot",
+        "definition": "À pied."
+      },
+      {
+        "terme": "Platform",
+        "definition": "Quai."
+      },
+      {
+        "terme": "Journey",
+        "definition": "Trajet, voyage."
+      },
+      {
+        "terme": "Far",
+        "definition": "Loin."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Règle",
+        "front": "Quand emploie-t-on past ?",
+        "back": "Pour les minutes de 1 à 30."
+      },
+      {
+        "tag": "Règle",
+        "front": "Quand emploie-t-on to ?",
+        "back": "Pour les minutes de 31 à 59."
+      },
+      {
+        "tag": "Mot",
+        "front": "Opposite signifie ?",
+        "back": "En face de."
+      },
+      {
+        "tag": "Formule",
+        "front": "Comment aborder un inconnu ?",
+        "back": "Excuse me…"
+      },
+      {
+        "tag": "Mot",
+        "front": "Que signifie roundabout ?",
+        "back": "Rond-point."
+      },
+      {
+        "tag": "Formule",
+        "front": "Comment dire la durée du trajet ?",
+        "back": "It takes + durée."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 5 : Se déplacer, décrire et rapporter",
+    "resume_court": "Dire et lire l’heure avec past et to, consulter un horaire de bus ou de train, demander son chemin poliment et donner un itinéraire avec les verbes d’orientation et les prépositions de lieu.",
+    "schemas": [
+      {
+        "id": "5a-13-chemin",
+        "titre": "Schéma : l’heure, le chemin et les directions",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de l’heure et de l’orientation : past pour les minutes de 1 à 30, to pour les minutes de 31 à 59, et les expressions go straight on, turn left, turn right, opposite, next to\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">L’heure et le chemin</text>\n  <rect x=\"20\" y=\"40\" width=\"325\" height=\"130\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"182\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Dire l’heure</text>\n  <text x=\"182\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">8:00  eight o’clock</text><text x=\"182\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">8:15  a quarter past eight</text>\n  <text x=\"182\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">8:30  half past eight</text><text x=\"182\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">8:45  a quarter to nine</text>\n  <text x=\"182\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">past : 1 à 30  /  to : 31 à 59</text>\n  <rect x=\"375\" y=\"40\" width=\"325\" height=\"130\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"537\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Demander son chemin</text>\n  <text x=\"537\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Excuse me, where is the post office ?</text>\n  <text x=\"537\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">How can I get to the market, please ?</text>\n  <text x=\"537\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Is it far from here ?</text>\n  <text x=\"537\" y=\"152\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Thank you very much.</text>\n  <rect x=\"20\" y=\"195\" width=\"680\" height=\"115\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"217\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les directions</text>\n  <text x=\"190\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">go straight on</text><text x=\"360\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">turn left / turn right</text><text x=\"550\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">cross the street</text>\n  <text x=\"190\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">next to  (à côté de)</text><text x=\"360\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">opposite  (en face de)</text><text x=\"550\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">between  (entre)</text>\n  <text x=\"360\" y=\"294\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">at the roundabout, at the traffic lights, on the corner</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Past pour les minutes de 1 à 30, to pour les minutes de 31 à 59."
+          },
+          {
+            "num": 2,
+            "label": "Pour demander son chemin, on dit Excuse me, puis on remercie."
+          },
+          {
+            "num": 3,
+            "label": "Les directions se donnent à l’impératif, avec les prépositions de lieu."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-ang-14-describing-people",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "anglais",
+    "numero_chapitre": 14,
+    "titre_chapitre": "Describing people and places : who, which and the senses",
+    "duree_heures": 4,
+    "objectifs_pedagogiques": [
+      "Décrire l’apparence et le caractère.",
+      "Employer who, which et that.",
+      "Employer look, sound, smell, taste et feel + adjectif.",
+      "Rédiger un portrait complet."
+    ],
+    "prerequis": [
+      "Connaître be et have got.",
+      "Connaître quelques adjectifs."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Which pronoun is used for a person?",
+        "options": [
+          "which",
+          "who",
+          "what",
+          "where"
+        ],
+        "correctIndex": 1,
+        "explanation": "Who : pour une personne."
+      },
+      {
+        "question": "Which sentence is correct?",
+        "options": [
+          "It smells well.",
+          "It smells good.",
+          "It smells goodly.",
+          "It smells wellness."
+        ],
+        "correctIndex": 1,
+        "explanation": "Après smell, on met un adjectif."
+      },
+      {
+        "question": "« Tall » means:",
+        "options": [
+          "petit",
+          "grand",
+          "gros",
+          "mince"
+        ],
+        "correctIndex": 1,
+        "explanation": "Tall : grand."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Décrire une personne",
+        "introduction": [
+          "Décrire un professeur, un parent ou un ami, c’est dire à quoi il ressemble et comment il est. L’anglais sépare l’apparence physique (**appearance**) et le caractère (**personality**). Il faut maîtriser le vocabulaire des deux."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "L’apparence physique",
+            "contenu": [
+              "Pour décrire l’apparence, on emploie **be** avec la taille et la corpulence : « He **is** tall. » « She **is** short and thin. » Et **have got** avec les cheveux et les yeux : « She **has got** long black hair and brown eyes. » Pour les vêtements : « He **is wearing** a white boubou and a cap. » On demande : « **What does** she **look like**? — She is tall and she has got short hair. »",
+              "Pour donner l’âge, on utilise **be** et non have : « My uncle **is** forty years old. » « Awa **is** thirteen. » On ne dit jamais « has thirteen years ». Pour les vêtements, on emploie **be wearing** (porter en ce moment) : « Fatou **is wearing** a blue boubou and yellow sandals. » Pour parler d’une habitude, on emploie le présent simple : « Our teacher **wears** glasses. » Quand on ne connaît pas bien une personne, on peut aussi dire **look like** : « She **looks like** her mother » (elle ressemble à sa mère), et **seem** : « He **seems** tired » (il semble fatigué).",
+              "Voici une courte description modèle, comme on peut en écrire dans une lettre à un correspondant : « My best friend is called Ibrahim. He is twelve years old and he lives in Kaolack. He is tall and slim. He has got short black hair and brown eyes. Today he is wearing a white shirt and grey trousers. He is kind and funny, but sometimes he is a little shy. » Ce texte suit toujours le même ordre : le nom et l’âge, l’apparence, les vêtements, puis le caractère.",
+              "Voici du vocabulaire : **tall** (grand), **short** (petit), **thin** (mince), **fat** ou **plump** (gros, rond), **young** (jeune), **old** (âgé), **handsome** (beau, pour un homme), **pretty** (jolie), **curly / straight hair** (cheveux frisés / raides), **a beard** (une barbe), **glasses** (lunettes). On emploie l’adjectif **avant** le nom : « a tall man », « a pretty girl »."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Le caractère",
+            "contenu": [
+              "Pour décrire le caractère, on emploie be avec un adjectif : « Mr. Sow **is** patient and kind. » Adjectifs utiles : **kind** (gentil), **friendly** (aimable), **funny** (drôle), **shy** (timide), **serious** (sérieux), **lazy** (paresseux), **hard-working** (travailleur), **cheerful** (joyeux), **generous** (généreux), **polite** (poli), **brave** (courageux), **clever** (intelligent).",
+              "On peut justifier un trait par un exemple : « She is generous because she always shares her lunch. » « He is shy, so he doesn’t speak much in class. » Ces phrases emploient because et so, qui relient la cause à la conséquence."
+            ],
+            "tableau": {
+              "titre": "Apparence et caractère",
+              "headers": [
+                "Catégorie",
+                "Verbe",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Taille, corpulence",
+                  "be",
+                  "He is tall and thin."
+                ],
+                [
+                  "Cheveux, yeux",
+                  "have got",
+                  "She has got curly hair."
+                ],
+                [
+                  "Vêtements",
+                  "be wearing",
+                  "She is wearing a blue dress."
+                ],
+                [
+                  "Caractère",
+                  "be",
+                  "My teacher is kind and patient."
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "5a-14-relatifs"
+        ]
+      },
+      {
+        "titre": "Les pronoms relatifs who, which, that",
+        "introduction": [
+          "Les pronoms relatifs relient deux phrases en ajoutant une précision sur une personne ou une chose, sans couper le discours."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Choisir who, which ou that",
+            "contenu": [
+              "On emploie **who** pour une **personne** : « The girl **who** is wearing a green scarf is my sister. » On emploie **which** pour une **chose**, un **animal** ou un **lieu** : « This is the market **which** sells fresh mangoes. » On peut remplacer who et which par **that** dans la langue courante : « The man **that** lives next door is a doctor. » « The book **that** I read was interesting. »",
+              "Le pronom relatif remplace le sujet de la seconde phrase : « I know a boy. He plays the drums. » devient « I know a boy **who** plays the drums. » On ne répète donc pas he. La proposition relative se place **juste après** le nom qu’elle précise."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Relier deux phrases",
+            "contenu": [
+              "Pour relier deux phrases, on repère le nom commun, on supprime le pronom de la seconde phrase et on met who ou which à sa place. « I have a friend. She lives in Thiès. » → « I have a friend **who** lives in Thiès. » « We visited a village. It is near Kaolack. » → « We visited a village **which** is near Kaolack. »"
+            ],
+            "attention": "Méthode et pièges fréquents : on n’emploie pas who pour une chose ni which pour une personne : the girl who…, the market which…. Après look, sound, smell, taste et feel, on met toujours un adjectif et non un adverbe : It smells good, jamais It smells well. On n’ajoute pas de pronom en plus du relatif : « The girl who she is tall » est faux, on écrit « The girl who is tall ». Et on place l’adjectif avant le nom : a tall man, non « a man tall ».",
+            "exemples_resolus": [
+              {
+                "titre": "Joindre deux phrases",
+                "enonce": "Reliez : « This is the teacher. She teaches English. »",
+                "etapes": [
+                  "Le nom commun est the teacher, une personne.",
+                  "On supprime she et on emploie who.",
+                  "On place la relative juste après le nom."
+                ],
+                "conclusion": "« This is the teacher who teaches English. »"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Les cinq sens et le portrait complet",
+        "introduction": [
+          "Pour rendre une description vivante, on ajoute ce que l’on voit, entend, sent, goûte et touche. Les verbes des sens sont suivis d’un adjectif."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Look, sound, smell, taste, feel",
+            "contenu": [
+              "Les cinq verbes des sens sont : **look** (avoir l’air), **sound** (sembler, à l’écoute), **smell** (sentir), **taste** (avoir un goût) et **feel** (sembler au toucher, se sentir). Ils sont suivis d’un **adjectif** : « You **look** happy today! » « That music **sounds** wonderful. » « The thiéboudienne **smells** delicious! » « This bissap **tastes** sweet. » « This cotton fabric **feels** soft. »",
+              "Pour comparer, on peut employer **like** + nom : « It looks like a mango. » « He sounds like his father. » Avec like, on met un nom, non un adjectif. Pour une impression générale : « It seems interesting. » « She seems tired. »"
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Un portrait complet",
+            "contenu": [
+              "Pour faire un portrait vivant, on combine l’apparence, le caractère, une relative et une impression sensorielle : « Mr. Sow is a tall man **who** always wears glasses. He is very patient and his English classes **sound** interesting. At break time, the mango juice from the school canteen **tastes** fresh and sweet! »",
+              "Pour un lieu, on suit la même méthode : « The market **which** is near my house is crowded and noisy. It **smells** of fish and spices. The mangoes **look** fresh and the sellers **are** friendly. » Ce type de texte est très demandé en expression écrite."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Who ou which",
+        "enonce": "Complétez : 1) The boy ... plays football is my cousin. 2) This is the school ... is near the market. 3) I have a friend ... lives in Thiès.",
+        "corrige_etapes": [
+          "1) who : une personne. 2) which : un lieu.",
+          "3) who : une personne.",
+          "Who pour les personnes, which pour les choses et les lieux ; that convient aux deux."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Relier deux phrases",
+        "enonce": "Reliez : 1) I know a girl. She sings well. 2) We visited a market. It sells fresh fish.",
+        "corrige_etapes": [
+          "1) I know a girl who sings well.",
+          "2) We visited a market which sells fresh fish.",
+          "On supprime le pronom de la seconde phrase et on le remplace par who ou which."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Verbes des sens",
+        "enonce": "Complétez avec le verbe et l’adjectif : 1) The thiéboudienne (smell / delicious). 2) This fabric (feel / soft). 3) You (look / tired).",
+        "corrige_etapes": [
+          "1) The thiéboudienne smells delicious. 2) This fabric feels soft.",
+          "3) You look tired.",
+          "Le verbe est suivi d’un adjectif et non d’un adverbe."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Décrire une personne",
+        "enonce": "Décrivez en trois phrases un professeur : sa taille, ses cheveux ou ses lunettes, et son caractère.",
+        "corrige_etapes": [
+          "Modèle : « Mrs. Ba is tall and thin. She has got short hair and she wears glasses. She is patient and funny. »",
+          "On vérifie : be pour la taille et le caractère ; have got pour les cheveux ; adjectifs avant les noms.",
+          "Toute description cohérente est acceptée."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Corriger les erreurs",
+        "enonce": "Corrigez : 1) It smells well. 2) The girl which is tall is my sister. 3) He is a man tall.",
+        "corrige_etapes": [
+          "1) It smells good : adjectif après smell.",
+          "2) The girl who is tall is my sister : who pour une personne.",
+          "3) He is a tall man : l’adjectif se place avant le nom."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Le portrait d’un lieu et d’une personne",
+        "enonce": "Sujet : rédigez un portrait de huit phrases d’une personne qui vous est chère (un parent, un enseignant) et du marché de votre quartier. Employez au moins un who, un which, trois verbes des sens et citez un lieu du Sénégal.",
+        "corrige_etapes": [
+          "Modèle : « My aunt is a woman who sells fish at the market in Kaolack. She is short and cheerful. The market, which is near my house, is crowded and noisy. It smells of fish and spices. The mangoes look fresh and taste sweet. »",
+          "On vérifie : who pour la personne ; which pour le lieu ; adjectifs après les verbes des sens ; orthographe.",
+          "Tout portrait cohérent est accepté."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "« The girl ... is tall is my sister. »",
+        "options": [
+          "which",
+          "who",
+          "what",
+          "where"
+        ],
+        "correctIndex": 1,
+        "explanation": "Who : personne."
+      },
+      {
+        "question": "« The market ... sells fish is big. »",
+        "options": [
+          "who",
+          "which",
+          "whom",
+          "whose"
+        ],
+        "correctIndex": 1,
+        "explanation": "Which : lieu."
+      },
+      {
+        "question": "Quelle phrase est correcte ?",
+        "options": [
+          "It smells well.",
+          "It smells good.",
+          "It smells goodly.",
+          "It smells like well."
+        ],
+        "correctIndex": 1,
+        "explanation": "Adjectif après smell."
+      },
+      {
+        "question": "« This juice tastes sweet » signifie :",
+        "options": [
+          "Ce jus a un goût sucré.",
+          "Ce jus est sucré par moi.",
+          "Ce jus sent bon.",
+          "Ce jus est chaud."
+        ],
+        "correctIndex": 0,
+        "explanation": "Taste : avoir un goût."
+      },
+      {
+        "question": "« Tall » signifie :",
+        "options": [
+          "petit",
+          "grand",
+          "gros",
+          "jeune"
+        ],
+        "correctIndex": 1,
+        "explanation": "Tall : grand."
+      },
+      {
+        "question": "Quelle phrase est correcte ?",
+        "options": [
+          "She is got long hair.",
+          "She has got long hair.",
+          "She have long hair got.",
+          "She hasn’t got long."
+        ],
+        "correctIndex": 1,
+        "explanation": "Has got."
+      },
+      {
+        "question": "Quelle phrase est correcte ?",
+        "options": [
+          "He is a man tall.",
+          "He is a tall man.",
+          "He is tall a man.",
+          "He tall is man."
+        ],
+        "correctIndex": 1,
+        "explanation": "Adjectif avant le nom."
+      },
+      {
+        "question": "« Kind » signifie :",
+        "options": [
+          "méchant",
+          "gentil",
+          "timide",
+          "paresseux"
+        ],
+        "correctIndex": 1,
+        "explanation": "Kind : gentil."
+      },
+      {
+        "question": "Avec « that », on peut remplacer :",
+        "options": [
+          "who seulement",
+          "which seulement",
+          "who et which",
+          "what"
+        ],
+        "correctIndex": 2,
+        "explanation": "That convient aux deux."
+      },
+      {
+        "question": "« You look happy » signifie :",
+        "options": [
+          "Tu as l’air heureux.",
+          "Tu regardes le bonheur.",
+          "Tu es heureux hier.",
+          "Tu veux être heureux."
+        ],
+        "correctIndex": 0,
+        "explanation": "Look : avoir l’air."
+      },
+      {
+        "question": "Pour décrire les cheveux, on emploie :",
+        "options": [
+          "be",
+          "have got",
+          "do",
+          "make"
+        ],
+        "correctIndex": 1,
+        "explanation": "Have got."
+      }
+    ],
+    "fiche_memo": [
+      "Apparence : be + taille ; have got + cheveux, yeux ; be wearing + vêtement.",
+      "Caractère : be + adjectif (kind, shy, funny, hard-working).",
+      "Who : personne ; which : chose, lieu ; that : les deux.",
+      "Relative juste après le nom ; on supprime le pronom de la seconde phrase.",
+      "Look, sound, smell, taste, feel + adjectif.",
+      "Adjectif avant le nom : a tall man."
+    ],
+    "lexique": [
+      {
+        "terme": "Fabric",
+        "definition": "Tissu."
+      },
+      {
+        "terme": "Cheerful",
+        "definition": "Gai, joyeux."
+      },
+      {
+        "terme": "Shy",
+        "definition": "Timide."
+      },
+      {
+        "terme": "Hard-working",
+        "definition": "Travailleur."
+      },
+      {
+        "terme": "Beard",
+        "definition": "Barbe."
+      },
+      {
+        "terme": "Curly",
+        "definition": "Frisé."
+      },
+      {
+        "terme": "Delicious",
+        "definition": "Délicieux."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Règle",
+        "front": "Quel pronom pour une personne ?",
+        "back": "Who."
+      },
+      {
+        "tag": "Règle",
+        "front": "Quel pronom pour un lieu ?",
+        "back": "Which."
+      },
+      {
+        "tag": "Piège",
+        "front": "Adjectif ou adverbe après smell ?",
+        "back": "Un adjectif : It smells good."
+      },
+      {
+        "tag": "Règle",
+        "front": "Où place-t-on l’adjectif ?",
+        "back": "Avant le nom : a tall man."
+      },
+      {
+        "tag": "Mot",
+        "front": "Que signifie look ?",
+        "back": "Avoir l’air (vue)."
+      },
+      {
+        "tag": "Formule",
+        "front": "Comment demander l’apparence ?",
+        "back": "What does she look like ?"
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 5 : Se déplacer, décrire et rapporter",
+    "resume_court": "Décrire une personne ou un lieu avec l’apparence et le caractère, relier deux phrases avec les pronoms relatifs who, which et that, et employer les verbes des cinq sens look, sound, smell, taste et feel suivis d’un adjectif.",
+    "schemas": [
+      {
+        "id": "5a-14-relatifs",
+        "titre": "Schéma : who, which, that et les cinq sens",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des pronoms relatifs et des verbes des sens : who pour les personnes, which pour les choses et les lieux, that pour les deux, et look, sound, smell, taste, feel suivis d’un adjectif\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Décrire : relatifs et cinq sens</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"110\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"127\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"15\" font-weight=\"700\">who</text><text x=\"127\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">pour une personne</text>\n  <text x=\"127\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">The girl who is wearing</text><text x=\"127\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">a green scarf is my sister.</text>\n  <rect x=\"252\" y=\"40\" width=\"215\" height=\"110\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"15\" font-weight=\"700\">which</text><text x=\"360\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">pour une chose ou un lieu</text>\n  <text x=\"360\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">This is the market which</text><text x=\"360\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">sells fresh mangoes.</text>\n  <rect x=\"485\" y=\"40\" width=\"215\" height=\"110\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"592\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"15\" font-weight=\"700\">that</text><text x=\"592\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">personne ou chose</text>\n  <text x=\"592\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">The book that I read</text><text x=\"592\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">was interesting.</text>\n  <rect x=\"20\" y=\"172\" width=\"680\" height=\"130\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Verbe de sens + adjectif</text>\n  <text x=\"120\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">look</text><text x=\"240\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">sound</text><text x=\"360\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">smell</text><text x=\"480\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">taste</text><text x=\"600\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">feel</text>\n  <text x=\"120\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">vue</text><text x=\"240\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">ouïe</text><text x=\"360\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">odorat</text><text x=\"480\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">goût</text><text x=\"600\" y=\"242\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">toucher</text>\n  <text x=\"360\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-style=\"italic\">It smells good !   jamais « It smells well »</text>\n  <text x=\"360\" y=\"292\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" fill=\"#E85D3F\" font-weight=\"700\">adjectif après le verbe, pas d’adverbe</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Who pour une personne, which pour une chose ou un lieu, that pour les deux."
+          },
+          {
+            "num": 2,
+            "label": "Look, sound, smell, taste et feel correspondent aux cinq sens."
+          },
+          {
+            "num": 3,
+            "label": "Ces verbes sont suivis d’un adjectif, jamais d’un adverbe."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-ang-15-first-conditional",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "anglais",
+    "numero_chapitre": 15,
+    "titre_chapitre": "If it rains… : the first conditional and polite requests",
+    "duree_heures": 4,
+    "objectifs_pedagogiques": [
+      "Former une phrase avec if + présent simple, will + verbe.",
+      "Ne jamais employer will après if.",
+      "Poser une demande polie avec can, could et would you mind.",
+      "Répondre poliment à une demande."
+    ],
+    "prerequis": [
+      "Connaître le présent simple.",
+      "Connaître will pour le futur."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Which sentence is correct?",
+        "options": [
+          "If it will rain, we stay.",
+          "If it rains, we will stay.",
+          "If it rained, we will stay.",
+          "If it rains, we stay will."
+        ],
+        "correctIndex": 1,
+        "explanation": "If + présent simple, will + verbe."
+      },
+      {
+        "question": "Which request is the most polite?",
+        "options": [
+          "Open the door.",
+          "Can you open the door?",
+          "Could you open the door, please?",
+          "You open the door."
+        ],
+        "correctIndex": 2,
+        "explanation": "Could you … please est plus poli."
+      },
+      {
+        "question": "« If I ... money, I will buy a book. »",
+        "options": [
+          "will have",
+          "have",
+          "had",
+          "having"
+        ],
+        "correctIndex": 1,
+        "explanation": "Après if : présent simple."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "La condition possible : if + présent simple",
+        "introduction": [
+          "Au Sénégal, l’hivernage décide de beaucoup de choses : si la pluie tombe, les rues de Pikine s’inondent et le match est reporté. L’anglais exprime ce genre de condition possible avec le premier conditionnel : **if** + présent simple dans la proposition de condition, **will** + verbe de base dans la proposition de résultat."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "La structure",
+            "contenu": [
+              "Le **premier conditionnel** parle d’une situation **possible**, dans le présent ou le futur : « **If** it rains tomorrow, we **will** stay at home. » (S’il pleut demain, nous resterons à la maison.) La proposition avec if donne la condition ; la proposition avec will donne le résultat.",
+              "On peut inverser l’ordre des deux propositions. Quand if vient au début, on met une virgule : « If you study, you will pass the exam. » Quand if vient au milieu, on n’en met pas : « You will pass the exam **if** you study. » Le sens ne change pas.",
+              "Le point le plus important est le temps du verbe : après **if**, on emploie le **présent simple**, même si l’on parle de demain. On dit « If it rains tomorrow » et jamais « If it will rain tomorrow ». En français, on a la même logique : « S’il pleut demain » et non « s’il pleuvra »."
+            ],
+            "attention": "Méthode et pièges fréquents : on n’emploie jamais will dans la proposition avec if : « If I will go » est faux, on écrit « If I go ». Après will, on met le verbe sans to : « I will go », non « I will to go ». Enfin, la virgule n’est utile que lorsque la phrase commence par if.",
+            "tableau": {
+              "titre": "Condition et résultat",
+              "headers": [
+                "Proposition",
+                "Temps",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Condition (if)",
+                  "présent simple",
+                  "If Awa studies hard,"
+                ],
+                [
+                  "Résultat",
+                  "will + verbe de base",
+                  "she will pass the BFEM."
+                ],
+                [
+                  "Négation du résultat",
+                  "will not (won’t) + verbe",
+                  "If it rains, we won’t play."
+                ],
+                [
+                  "Question",
+                  "Will + sujet + verbe ?",
+                  "Will you come if I invite you ?"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Des exemples de la vie quotidienne",
+            "contenu": [
+              "Voici des phrases utiles : « If I finish my homework, I will watch the match on TV. » « If we take a car rapide, we will arrive in Dakar before noon. » « If you drink bissap, you will feel better. » « If my sister gets a good mark, my mother will be happy. »",
+              "Pour une négation, on place la négation dans la bonne proposition : « If you don’t hurry, you will miss the bus. » (si tu ne te dépêches pas) ou « If you hurry, you won’t miss the bus. » Pour poser une question : « What will you do if you fail the exam ? » (Que feras-tu si tu échoues ?) Le verbe après if reste au présent simple : « if you fail ».",
+              "Dans la proposition de résultat, on peut aussi employer un impératif ou **can** : « If you are hungry, eat some rice. » « If you have time, you can visit Gorée. » Il faut distinguer **if** (une possibilité, on ne sait pas si cela arrivera) et **when** (une certitude) : « When I get home, I will call you » (je rentrerai sûrement) et « If I get home early, I will call you » (peut-être).",
+              "On peut remplacer **if … not** par **unless** (à moins que) : « Unless you hurry, you will miss the bus. » signifie « If you don’t hurry, you will miss the bus. » Après unless, on met un verbe affirmatif au présent simple. Il ne faut pas employer deux négations : « Unless you don’t hurry » est faux."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Former une phrase",
+                "enonce": "Reliez par if : « Moussa works hard. He passes the exam. »",
+                "etapes": [
+                  "La condition est « Moussa works hard » : présent simple après if.",
+                  "Le résultat est « he passes the exam » : will + verbe de base.",
+                  "On met une virgule entre les deux propositions."
+                ],
+                "conclusion": "« If Moussa works hard, he will pass the exam. »"
+              }
+            ]
+          }
+        ],
+        "schema_ids": [
+          "5a-15-conditionnel"
+        ]
+      },
+      {
+        "titre": "Les demandes polies",
+        "introduction": [
+          "En classe, au marché ou à la maison, demander un service avec politesse est essentiel. L’anglais emploie les verbes modaux **can**, **could** et la formule **would you mind**."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Can you, Could you, Would you mind",
+            "contenu": [
+              "**Can you … ?** est la forme simple et courante, surtout entre amis ou en famille : « Can you pass me the water, please ? » **Could you … ?** est plus poli : « Could you open the window, please ? » On l’emploie avec un adulte, un professeur ou un inconnu.",
+              "**Would you mind + verbe en -ing ?** est la formule la plus polie : « Would you mind opening the window ? » (Cela vous dérangerait-il d’ouvrir la fenêtre ?). Après mind, le verbe se termine en **-ing**. Pour accepter, on répond « No, not at all. » ou « Of course not. » : on dit **non** parce que la question est « cela vous dérange-t-il ? ». Pour refuser, on dit « I’m sorry, but … ».",
+              "D’autres formules polies sont utiles : « **May I** come in, please ? » (pour demander l’autorisation à un professeur), « **I would like** a glass of water, please » (je voudrais), « **Excuse me**, where is the post office ? » pour attirer l’attention. Un ordre sec comme « Give me the book ! » paraît impoli en anglais ; on le transforme toujours en question : « Could you give me the book, please ? »",
+              "Le mot **please** rend la demande plus aimable ; on le place à la fin ou après le sujet : « Could you please help me ? » Pour demander la permission pour soi-même, on utilise **Can I … ?** ou **Could I … ?** : « Could I borrow your pen, please ? »"
+            ],
+            "attention": "Méthode et pièges fréquents : après Can you et Could you, on met le verbe sans to : « Could you help me ? ». Après Would you mind, on met le verbe en -ing : « Would you mind helping me ? ». Et pour accepter une demande avec Would you mind, on répond « No, not at all », car « yes » voudrait dire que cela dérange.",
+            "tableau": {
+              "titre": "Les niveaux de politesse",
+              "headers": [
+                "Formule",
+                "Niveau",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Can you … ?",
+                  "simple, amical",
+                  "Can you help me ?"
+                ],
+                [
+                  "Could you … ?",
+                  "poli",
+                  "Could you repeat, please ?"
+                ],
+                [
+                  "Would you mind + V-ing ?",
+                  "très poli",
+                  "Would you mind waiting ?"
+                ],
+                [
+                  "Could I … ?",
+                  "permission",
+                  "Could I use your phone ?"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Un dialogue modèle",
+            "contenu": [
+              "Voici un dialogue au marché de Sandaga. Le client : « Excuse me, could you tell me the price of these mangoes ? » La vendeuse : « Of course. They are five hundred francs a kilo. » Le client : « Would you mind giving me two kilos, please ? » La vendeuse : « No, not at all. Here you are. » Le client : « Thank you very much. If I come tomorrow, will you have papayas ? » La vendeuse : « Yes, if the truck arrives early ! »",
+              "Ce dialogue combine les deux notions du chapitre : des demandes polies et un premier conditionnel. Pour la rédaction, retenez qu’une bonne demande contient une formule polie, **please** et un remerciement à la fin : « Thank you » ou « Thanks a lot »."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Compléter avec le bon temps",
+        "enonce": "Complétez : 1) If it (rain) tomorrow, we (stay) at home. 2) If you (study), you (pass) the exam. 3) If Awa (be) late, the teacher (be) angry.",
+        "corrige_etapes": [
+          "1) If it rains tomorrow, we will stay at home.",
+          "2) If you study, you will pass the exam. 3) If Awa is late, the teacher will be angry.",
+          "Après if : présent simple ; dans le résultat : will + verbe de base."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Corriger les erreurs",
+        "enonce": "Corrigez : 1) If it will rain, I will take an umbrella. 2) If I will see him, I will tell him. 3) If you will hurry, you won’t be late.",
+        "corrige_etapes": [
+          "1) If it rains, I will take an umbrella.",
+          "2) If I see him, I will tell him. 3) If you hurry, you won’t be late.",
+          "On supprime will dans la proposition avec if et on garde le présent simple."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Rendre la demande polie",
+        "enonce": "Transformez en demande polie avec could you ou would you mind : 1) Open the window. 2) Help me with my homework. 3) Wait for me.",
+        "corrige_etapes": [
+          "1) Could you open the window, please ?",
+          "2) Would you mind helping me with my homework ? 3) Could you wait for me, please ?",
+          "Could you + verbe de base ; Would you mind + verbe en -ing."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Compléter des phrases libres",
+        "enonce": "Terminez chaque phrase avec une idée logique : 1) If I get a good mark, … 2) If it rains on Saturday, … 3) I will be happy if …",
+        "corrige_etapes": [
+          "Modèles : 1) If I get a good mark, my father will buy me a book. 2) If it rains on Saturday, we will stay at home.",
+          "3) I will be happy if we win the match.",
+          "On vérifie que chaque condition est au présent simple et chaque résultat avec will."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Répondre à une demande",
+        "enonce": "Répondez en acceptant puis en refusant poliment : « Would you mind opening the door ? »",
+        "corrige_etapes": [
+          "Pour accepter : « No, not at all. » ou « Of course not. »",
+          "Pour refuser : « I’m sorry, but I’m busy right now. » ou « I’m afraid I can’t. »",
+          "Avec Would you mind, on dit non pour accepter, car la question est « cela vous dérange-t-il ? »."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Dialogue et conditions",
+        "enonce": "Sujet : écrivez un dialogue de huit lignes entre un élève et un professeur. L’élève demande poliment un service (Could you…, Would you mind…) et le professeur répond avec au moins deux phrases au premier conditionnel. Citez un lieu du Sénégal.",
+        "corrige_etapes": [
+          "Modèle : « Excuse me, sir. Could you explain this exercise again ? » « Of course. If you listen carefully, you will understand. » « Would you mind speaking a little slowly ? » « No, not at all. »",
+          "« Thank you. If I finish my homework tonight, will you check it tomorrow ? » « Yes, if you bring it to the CEM of Thiès before eight o’clock. »",
+          "On vérifie : if + présent simple, will + verbe de base, Could you et Would you mind + -ing, please et thank you, un lieu du Sénégal."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "« If it rains, we ... at home. »",
+        "options": [
+          "stay",
+          "will stay",
+          "stayed",
+          "staying"
+        ],
+        "correctIndex": 1,
+        "explanation": "Résultat : will + verbe."
+      },
+      {
+        "question": "Quelle phrase est correcte ?",
+        "options": [
+          "If I will go, I will call you.",
+          "If I go, I will call you.",
+          "If I going, I call you.",
+          "If I go, I calling you."
+        ],
+        "correctIndex": 1,
+        "explanation": "Pas de will après if."
+      },
+      {
+        "question": "« If you study, you ... the exam. »",
+        "options": [
+          "pass",
+          "will pass",
+          "passed",
+          "passing"
+        ],
+        "correctIndex": 1,
+        "explanation": "Will pass."
+      },
+      {
+        "question": "Quelle demande est la plus polie ?",
+        "options": [
+          "Open the door.",
+          "Can you open the door ?",
+          "Would you mind opening the door ?",
+          "You open the door."
+        ],
+        "correctIndex": 2,
+        "explanation": "Would you mind est très poli."
+      },
+      {
+        "question": "« Would you mind helping me ? » Pour accepter, on répond :",
+        "options": [
+          "Yes, I mind.",
+          "No, not at all.",
+          "Yes, of course.",
+          "I mind not."
+        ],
+        "correctIndex": 1,
+        "explanation": "No, not at all."
+      },
+      {
+        "question": "Après « Would you mind », le verbe est :",
+        "options": [
+          "à l’infinitif avec to",
+          "en -ing",
+          "au passé",
+          "au futur"
+        ],
+        "correctIndex": 1,
+        "explanation": "Would you mind + V-ing."
+      },
+      {
+        "question": "« Unless you hurry » signifie :",
+        "options": [
+          "si tu te dépêches",
+          "si tu ne te dépêches pas",
+          "parce que tu te dépêches",
+          "quand tu te dépêches"
+        ],
+        "correctIndex": 1,
+        "explanation": "Unless = if … not."
+      },
+      {
+        "question": "Quelle phrase est correcte ?",
+        "options": [
+          "If I will see him, I tell him.",
+          "If I see him, I will tell him.",
+          "If I saw him, I will tell him.",
+          "If I see him, I will to tell him."
+        ],
+        "correctIndex": 1,
+        "explanation": "If + présent, will + base."
+      },
+      {
+        "question": "« Could you repeat, please ? » est :",
+        "options": [
+          "une règle de grammaire",
+          "une demande polie",
+          "un ordre",
+          "une question de temps"
+        ],
+        "correctIndex": 1,
+        "explanation": "Could you : demande polie."
+      },
+      {
+        "question": "Où met-on la virgule ?",
+        "options": [
+          "Si if est au début",
+          "Si if est au milieu",
+          "Jamais",
+          "Toujours"
+        ],
+        "correctIndex": 0,
+        "explanation": "Virgule quand la phrase commence par if."
+      },
+      {
+        "question": "« If it ... tomorrow, we won’t play. »",
+        "options": [
+          "will rain",
+          "rains",
+          "rained",
+          "raining"
+        ],
+        "correctIndex": 1,
+        "explanation": "Présent simple après if."
+      }
+    ],
+    "fiche_memo": [
+      "If + présent simple, will + verbe de base.",
+      "Jamais will juste après if.",
+      "If peut être au début (virgule) ou au milieu (pas de virgule).",
+      "Unless = if … not, suivi d’un verbe affirmatif.",
+      "Can you : simple ; Could you : poli ; Would you mind + V-ing : très poli.",
+      "Pour accepter Would you mind : No, not at all."
+    ],
+    "lexique": [
+      {
+        "terme": "Condition",
+        "definition": "Condition, hypothèse."
+      },
+      {
+        "terme": "Unless",
+        "definition": "À moins que, sauf si."
+      },
+      {
+        "terme": "Mind",
+        "definition": "Gêner, déranger."
+      },
+      {
+        "terme": "Borrow",
+        "definition": "Emprunter."
+      },
+      {
+        "terme": "Request",
+        "definition": "Demande."
+      },
+      {
+        "terme": "Polite",
+        "definition": "Poli."
+      },
+      {
+        "terme": "Refuse",
+        "definition": "Refuser."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Règle",
+        "front": "Quel temps après if ?",
+        "back": "Le présent simple."
+      },
+      {
+        "tag": "Règle",
+        "front": "Quelle forme pour le résultat ?",
+        "back": "Will + verbe de base."
+      },
+      {
+        "tag": "Piège",
+        "front": "Peut-on dire If I will go ?",
+        "back": "Non : If I go."
+      },
+      {
+        "tag": "Mot",
+        "front": "Que signifie unless ?",
+        "back": "À moins que, if … not."
+      },
+      {
+        "tag": "Règle",
+        "front": "Verbe après Would you mind ?",
+        "back": "Un verbe en -ing."
+      },
+      {
+        "tag": "Formule",
+        "front": "Comment accepter Would you mind ?",
+        "back": "No, not at all."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 5 : Se déplacer, décrire et rapporter",
+    "resume_court": "Exprimer une condition possible avec if + présent simple, will + verbe de base, puis formuler des demandes polies avec Can you, Could you et Would you mind, en s’appuyant sur des situations de la vie quotidienne au Sénégal.",
+    "schemas": [
+      {
+        "id": "5a-15-conditionnel",
+        "titre": "Schéma : le premier conditionnel et les demandes polies",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la condition réelle : la proposition if au présent simple suivie de will et du verbe, et trois formules de demande polie Can you, Could you et Would you mind\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">If + présent simple, will + verbe</text>\n  <rect x=\"20\" y=\"40\" width=\"300\" height=\"100\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"170\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Condition : IF</text><text x=\"170\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">If + présent simple</text>\n  <text x=\"170\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">If it rains tomorrow,</text>\n  <line x1=\"326\" y1=\"90\" x2=\"380\" y2=\"90\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"380,82 394,90 380,98\" fill=\"#0F172A\"/>\n  <rect x=\"400\" y=\"40\" width=\"300\" height=\"100\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"550\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Résultat : WILL</text><text x=\"550\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">will + verbe de base</text>\n  <text x=\"550\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">we will stay at home.</text>\n  <text x=\"360\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" fill=\"#E85D3F\" font-weight=\"700\">jamais « will » après if : If I will go est faux</text>\n  <rect x=\"20\" y=\"182\" width=\"680\" height=\"104\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Demandes polies</text>\n  <text x=\"130\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Can you … ?</text><text x=\"360\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Could you … ?</text><text x=\"590\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Would you mind + V-ing ?</text>\n  <text x=\"130\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">simple, entre amis</text><text x=\"360\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">plus poli</text><text x=\"590\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">très poli</text>\n  <text x=\"360\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Could you open the window, please ?</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "If est suivi du présent simple ; le résultat se construit avec will + verbe de base."
+          },
+          {
+            "num": 2,
+            "label": "On n’emploie jamais will juste après if."
+          },
+          {
+            "num": 3,
+            "label": "Can you est simple, Could you est poli et Would you mind + V-ing est très poli."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-ang-16-reporting-speech",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "anglais",
+    "numero_chapitre": 16,
+    "titre_chapitre": "He said that… : reported speech and orders",
+    "duree_heures": 4,
+    "objectifs_pedagogiques": [
+      "Distinguer say et tell.",
+      "Adapter les pronoms et les temps.",
+      "Rapporter un ordre avec tell ou ask + to.",
+      "Rédiger un court compte rendu de conversation."
+    ],
+    "prerequis": [
+      "Connaître le présent simple et le prétérit.",
+      "Connaître les pronoms personnels."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Which verb is followed by a person (told me)?",
+        "options": [
+          "say",
+          "tell",
+          "speak",
+          "talk"
+        ],
+        "correctIndex": 1,
+        "explanation": "Tell est suivi d’une personne."
+      },
+      {
+        "question": "« I am tired », reported with said:",
+        "options": [
+          "She said she is tired.",
+          "She said she was tired.",
+          "She said I was tired.",
+          "She said she will tired."
+        ],
+        "correctIndex": 1,
+        "explanation": "Le temps recule : am devient was."
+      },
+      {
+        "question": "« Open the door ! » is reported:",
+        "options": [
+          "He told me open the door.",
+          "He told me to open the door.",
+          "He said me to open the door.",
+          "He told me opening the door."
+        ],
+        "correctIndex": 1,
+        "explanation": "Tell + personne + to + verbe."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Say et tell : rapporter ce que l’on dit",
+        "introduction": [
+          "À l’école, à la maison ou au marché, on raconte sans cesse ce que quelqu’un a dit : « Maman a dit qu’elle arriverait tard. » En anglais, il existe deux manières : le **discours direct**, qui répète les mots exacts entre guillemets, et le **discours rapporté** (reported speech), qui les transmet sans les guillemets."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Say et tell",
+            "contenu": [
+              "On emploie **say** quand on ne nomme pas la personne à qui l’on parle : « Awa **said** that she was tired. » On emploie **tell** quand on nomme ou désigne cette personne : « Awa **told** me that she was tired. » Tell est donc toujours suivi d’un **complément de personne** (me, him, us, the teacher). Avec say, on peut ajouter « to » : « Awa said **to me** that she was tired », mais cette tournure est moins courante.",
+              "Le mot **that** est facultatif : « Awa said she was tired » est aussi correct. On l’emploie surtout à l’écrit. Avec **tell**, on garde le complément : « The teacher told us that the exam was easy. » On n’écrit pas « told that » sans personne : « The teacher told that… » est faux.",
+              "Le **discours direct** s’écrit avec des guillemets et une virgule : Ibrahima says, « I like football. » Dans le discours rapporté, on supprime les guillemets et on adapte les mots : Ibrahima says (that) he likes football."
+            ],
+            "attention": "Méthode et pièges fréquents : on ne dit pas « He said me » : après said, on met une phrase ou « to me ». Après told, il faut toujours une personne : « He told me ». Et dans le discours rapporté, on supprime les guillemets, on change les pronoms (I devient he ou she) et on fait reculer le verbe quand le verbe introducteur est au passé.",
+            "tableau": {
+              "titre": "Say ou tell",
+              "headers": [
+                "Verbe",
+                "Construction",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "say",
+                  "say (that) + phrase",
+                  "She said that she was tired."
+                ],
+                [
+                  "say",
+                  "say to + personne",
+                  "He said to me that he was late."
+                ],
+                [
+                  "tell",
+                  "tell + personne + (that)",
+                  "He told me that he was late."
+                ],
+                [
+                  "tell",
+                  "tell + personne + to + verbe",
+                  "He told me to wait."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les pronoms changent",
+            "contenu": [
+              "Quand on rapporte, il faut adapter les pronoms au point de vue de celui qui raconte. Awa dit : « **I** am tired. » Je rapporte : « Awa says **she** is tired. » Moussa dit à Fatou : « **I** will help **you**. » Fatou rapporte : « Moussa said **he** would help **me**. » On se demande : qui parle, et à qui ?",
+              "Les adjectifs possessifs changent aussi : Awa dit : « **My** brother lives in Thiès. » devient « Awa says that **her** brother lives in Thiès. » Si c’est vous qui rapportez vos propres paroles, les pronoms restent les mêmes : « I said that I was tired. »"
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Rapporter une phrase",
+                "enonce": "Rapportez avec says : Moussa says, « I like my school. »",
+                "etapes": [
+                  "Le verbe introducteur est au présent : le temps du verbe ne change pas.",
+                  "Le pronom I devient he ; my devient his.",
+                  "On supprime les guillemets et on peut ajouter that."
+                ],
+                "conclusion": "« Moussa says (that) he likes his school. »"
+              }
+            ]
+          }
+        ],
+        "schema_ids": [
+          "5a-16-rapporte"
+        ]
+      },
+      {
+        "titre": "Le recul des temps",
+        "introduction": [
+          "Lorsque le verbe introducteur est au passé (said, told), le verbe de la phrase rapportée recule d’un temps. C’est la règle de la **concordance des temps**."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Verbe introducteur au présent ou au passé",
+            "contenu": [
+              "Si le verbe introducteur est au **présent** (says, tells), le temps ne change pas : « Awa says : ‹ I am happy › » devient « Awa says she is happy. » Si le verbe introducteur est au **passé**, le temps recule : « Awa said : ‹ I am happy › » devient « Awa said she **was** happy. »",
+              "Voici les principaux changements : le présent simple devient le prétérit (« I like » → « he liked »), le présent continu devient le past continuous (« I am working » → « she was working »), **will** devient **would** (« I will come » → « he would come ») et **can** devient **could** (« I can swim » → « she could swim »). Le prétérit devient le past perfect, que vous verrez plus tard.",
+              "Certaines expressions de temps changent aussi : **today** devient **that day**, **tomorrow** devient **the next day**, **yesterday** devient **the day before**, **now** devient **then**, **here** devient **there**. Exemple : Moussa said : « I will come **tomorrow**. » devient « Moussa said that he would come **the next day**. »"
+            ],
+            "attention": "Méthode et pièges fréquents : le temps ne recule que si le verbe introducteur est au passé. « She says she is tired » garde is, mais « She said she was tired » prend was. N’oubliez pas non plus d’adapter les marqueurs de temps : tomorrow devient the next day.",
+            "tableau": {
+              "titre": "Le recul des temps",
+              "headers": [
+                "Discours direct",
+                "Discours rapporté",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "am / is / are",
+                  "was / were",
+                  "I am ill → she said she was ill."
+                ],
+                [
+                  "présent simple",
+                  "prétérit",
+                  "I like → he said he liked."
+                ],
+                [
+                  "will",
+                  "would",
+                  "I will come → he said he would come."
+                ],
+                [
+                  "can",
+                  "could",
+                  "I can help → she said she could help."
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Les questions rapportées",
+            "contenu": [
+              "Pour rapporter une question, on emploie **asked** et on retire le point d’interrogation ; l’ordre redevient celui d’une phrase affirmative, sans do ni did : « Where do you live ? » devient « He asked me **where I lived**. » On n’écrit pas « where did I live ». Pour une question sans mot interrogatif, on emploie **if** ou **whether** : « Do you like rice ? » devient « She asked me **if** I liked rice. »"
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Rapporter des ordres et des demandes",
+        "introduction": [
+          "Pour rapporter un ordre ou un conseil, on emploie **tell** ou **ask** suivi d’une personne et d’un infinitif avec **to**."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Tell et ask + personne + to",
+            "contenu": [
+              "La structure est : **tell / ask + personne + to + verbe**. « Open the door ! » devient « He **told me to open** the door. » « Please help me. » devient « She **asked me to help** her. » Tell est utilisé pour un ordre, ask pour une demande polie.",
+              "Pour un ordre négatif, on place **not** avant to : « Don’t talk ! » devient « The teacher told us **not to talk**. » « Don’t be late ! » devient « My mother told me **not to be** late. » On ne dit jamais « told us to don’t talk ».",
+              "Voici un exemple complet à l’école : « Mr. Sow said to the class : ‹ Open your books and don’t talk. › » devient « Mr. Sow told the class **to open** their books and **not to talk**. » Remarquez que your devient their, car on parle de la classe."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Rapporter un ordre",
+                "enonce": "Rapportez : « Close the window, please ! » said the teacher to Awa.",
+                "etapes": [
+                  "Le verbe introducteur est tell (un ordre) ou ask (une demande polie).",
+                  "On met la personne : Awa.",
+                  "On ajoute to + verbe : to close the window."
+                ],
+                "conclusion": "« The teacher asked Awa to close the window. »"
+              }
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Un petit compte rendu",
+            "contenu": [
+              "Pour écrire un compte rendu de conversation, on varie les verbes : said, told, asked, answered, explained. Exemple après une visite à Saint-Louis : « The guide told us that the bridge was very old. He asked us to stay together and told us not to touch the walls. Then Awa asked him if the museum was open. He said it opened at nine o’clock. » Chaque verbe suit les règles du chapitre."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Say ou tell",
+        "enonce": "Complétez avec said ou told : 1) Awa ... me that she was tired. 2) The teacher ... that the exam was easy. 3) My father ... us a story.",
+        "corrige_etapes": [
+          "1) told : suivi de la personne me.",
+          "2) said : aucune personne. 3) told : suivi de us.",
+          "Tell est toujours suivi d’une personne ; say ne l’est pas."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Rapporter avec un verbe au passé",
+        "enonce": "Rapportez avec said : 1) « I am hungry », says Moussa. 2) « I will help you », says Fatou. 3) « I can swim », says Ibrahima.",
+        "corrige_etapes": [
+          "1) Moussa said he was hungry.",
+          "2) Fatou said she would help me. 3) Ibrahima said he could swim.",
+          "Le verbe recule : am devient was, will devient would, can devient could."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Rapporter des ordres",
+        "enonce": "Rapportez : 1) « Sit down ! » (the teacher to us) 2) « Don’t run ! » (my mother to me) 3) « Please help me. » (Awa to Moussa)",
+        "corrige_etapes": [
+          "1) The teacher told us to sit down.",
+          "2) My mother told me not to run. 3) Awa asked Moussa to help her.",
+          "Tell ou ask + personne + (not) to + verbe ; me devient her selon le point de vue."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Marqueurs de temps",
+        "enonce": "Rapportez avec said : 1) « I will visit Gorée tomorrow », said Awa. 2) « We are here now », said the boys.",
+        "corrige_etapes": [
+          "1) Awa said that she would visit Gorée the next day.",
+          "2) The boys said that they were there then.",
+          "Tomorrow devient the next day ; here devient there ; now devient then ; will devient would."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Corriger les erreurs",
+        "enonce": "Corrigez : 1) He said me that he was late. 2) She told that she was ill. 3) The teacher told us don’t talk.",
+        "corrige_etapes": [
+          "1) He told me that he was late : tell + personne. 2) She said that she was ill : say sans personne.",
+          "3) The teacher told us not to talk : not to + verbe.",
+          "On corrige say et tell selon la personne, puis la structure de l’ordre négatif."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Rapporter une conversation",
+        "enonce": "Sujet : rapportez en huit phrases la conversation suivante entre Awa et sa mère à Kaolack. Awa : « I am going to school. » La mère : « Take your lunch and don’t be late. » Awa : « I will come back at five. » Employez said, told, asked et un marqueur de temps.",
+        "corrige_etapes": [
+          "Modèle : « Awa said that she was going to school. Her mother told her to take her lunch and not to be late. Awa said that she would come back at five. Her mother asked her if she had her notebook. »",
+          "On vérifie : verbes au passé, pronoms adaptés (I devient she, your devient her), tell + personne + to, not to, will devient would.",
+          "Le lieu du Sénégal (Kaolack) et les marqueurs de temps sont aussi vérifiés."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Complétez : « He ... me that he was late. »",
+        "options": [
+          "said",
+          "told",
+          "spoke",
+          "talked"
+        ],
+        "correctIndex": 1,
+        "explanation": "Tell + personne."
+      },
+      {
+        "question": "« I am tired », said Awa. Rapporté :",
+        "options": [
+          "Awa said she is tired.",
+          "Awa said she was tired.",
+          "Awa said I was tired.",
+          "Awa said she will tired."
+        ],
+        "correctIndex": 1,
+        "explanation": "Am devient was."
+      },
+      {
+        "question": "« I will come », said Moussa. Rapporté :",
+        "options": [
+          "Moussa said he will come.",
+          "Moussa said he would come.",
+          "Moussa said he come.",
+          "Moussa said he coming."
+        ],
+        "correctIndex": 1,
+        "explanation": "Will devient would."
+      },
+      {
+        "question": "« Open the door ! » Rapporté :",
+        "options": [
+          "He told me open the door.",
+          "He told me to open the door.",
+          "He said me to open the door.",
+          "He told me opening the door."
+        ],
+        "correctIndex": 1,
+        "explanation": "Tell + personne + to."
+      },
+      {
+        "question": "« Don’t talk ! » Rapporté :",
+        "options": [
+          "She told us don’t talk.",
+          "She told us not to talk.",
+          "She told us to not don’t talk.",
+          "She said us not talk."
+        ],
+        "correctIndex": 1,
+        "explanation": "Not to + verbe."
+      },
+      {
+        "question": "« Tomorrow » devient :",
+        "options": [
+          "today",
+          "the next day",
+          "the day before",
+          "now"
+        ],
+        "correctIndex": 1,
+        "explanation": "Tomorrow : the next day."
+      },
+      {
+        "question": "Avec « says » (présent), le temps du verbe :",
+        "options": [
+          "recule",
+          "ne change pas",
+          "devient futur",
+          "devient passé composé"
+        ],
+        "correctIndex": 1,
+        "explanation": "Pas de recul au présent."
+      },
+      {
+        "question": "Quelle phrase est correcte ?",
+        "options": [
+          "He said me that he left.",
+          "He told me that he left.",
+          "He told that he left.",
+          "He said to that he left."
+        ],
+        "correctIndex": 1,
+        "explanation": "Told me."
+      },
+      {
+        "question": "« Can » devient dans le discours rapporté :",
+        "options": [
+          "could",
+          "would",
+          "should",
+          "must"
+        ],
+        "correctIndex": 0,
+        "explanation": "Can : could."
+      },
+      {
+        "question": "« Where do you live ? » Rapporté :",
+        "options": [
+          "He asked me where did I live.",
+          "He asked me where I lived.",
+          "He asked me where do I live.",
+          "He asked me that I lived."
+        ],
+        "correctIndex": 1,
+        "explanation": "Ordre affirmatif."
+      },
+      {
+        "question": "« Here » devient :",
+        "options": [
+          "there",
+          "now",
+          "then",
+          "today"
+        ],
+        "correctIndex": 0,
+        "explanation": "Here : there."
+      }
+    ],
+    "fiche_memo": [
+      "Say sans personne ; tell avec une personne.",
+      "Pas de guillemets ; les pronoms s’adaptent (I devient he ou she).",
+      "Verbe introducteur au passé : le verbe recule (am → was, will → would, can → could).",
+      "Tomorrow → the next day ; yesterday → the day before ; here → there.",
+      "Ordre : tell + personne + to + verbe ; négatif : not to + verbe.",
+      "Question rapportée : ordre affirmatif, if ou whether."
+    ],
+    "lexique": [
+      {
+        "terme": "Reported speech",
+        "definition": "Discours rapporté."
+      },
+      {
+        "terme": "Order",
+        "definition": "Ordre."
+      },
+      {
+        "terme": "Ask",
+        "definition": "Demander."
+      },
+      {
+        "terme": "Answer",
+        "definition": "Répondre."
+      },
+      {
+        "terme": "Explain",
+        "definition": "Expliquer."
+      },
+      {
+        "terme": "Quote",
+        "definition": "Citation."
+      },
+      {
+        "terme": "Whether",
+        "definition": "Si (question indirecte)."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Règle",
+        "front": "Say ou tell avec une personne ?",
+        "back": "Tell : told me."
+      },
+      {
+        "tag": "Règle",
+        "front": "Que devient will au passé rapporté ?",
+        "back": "Would."
+      },
+      {
+        "tag": "Règle",
+        "front": "Que devient tomorrow ?",
+        "back": "The next day."
+      },
+      {
+        "tag": "Règle",
+        "front": "Comment rapporter un ordre ?",
+        "back": "Tell + personne + to + verbe."
+      },
+      {
+        "tag": "Piège",
+        "front": "Comment rapporter un ordre négatif ?",
+        "back": "Not to + verbe."
+      },
+      {
+        "tag": "Règle",
+        "front": "Le temps recule quand ?",
+        "back": "Quand le verbe introducteur est au passé."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 5 : Se déplacer, décrire et rapporter",
+    "resume_court": "Rapporter les paroles de quelqu’un avec say et tell, adapter les pronoms et les temps lorsque le verbe introducteur est au présent ou au passé, et rapporter des ordres avec tell ou ask + personne + (not) to + verbe.",
+    "schemas": [
+      {
+        "id": "5a-16-rapporte",
+        "titre": "Schéma : le discours rapporté",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma du discours rapporté : une phrase directe entre guillemets devient une phrase indirecte avec say ou tell, les pronoms changent et le verbe recule d’un temps ; les ordres se rapportent avec tell ou ask + personne + to\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Du discours direct au discours rapporté</text>\n  <rect x=\"20\" y=\"40\" width=\"320\" height=\"80\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"180\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Discours direct</text>\n  <text x=\"180\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-style=\"italic\">Awa says : « I am tired. »</text>\n  <text x=\"180\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">les paroles exactes</text>\n  <line x1=\"346\" y1=\"80\" x2=\"380\" y2=\"80\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"380,72 394,80 380,88\" fill=\"#0F172A\"/>\n  <rect x=\"400\" y=\"40\" width=\"300\" height=\"80\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"550\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Discours rapporté</text>\n  <text x=\"550\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-style=\"italic\">Awa says (that) she is tired.</text>\n  <text x=\"550\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pronom : I devient she</text>\n  <rect x=\"20\" y=\"138\" width=\"680\" height=\"78\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Verbe introducteur au passé : le temps recule</text>\n  <text x=\"360\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-style=\"italic\">Awa said : « I am tired. »  →  Awa said (that) she was tired.</text>\n  <text x=\"360\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">am/is → was    do/does → did    will → would    can → could</text>\n  <rect x=\"20\" y=\"232\" width=\"680\" height=\"72\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les ordres : tell / ask + personne + (not) to + verbe</text>\n  <text x=\"360\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-style=\"italic\">« Open the door ! »  →  He told me to open the door.</text>\n  <text x=\"360\" y=\"294\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-style=\"italic\">« Don’t talk ! »  →  She told us not to talk.</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "On supprime les guillemets et on adapte les pronoms."
+          },
+          {
+            "num": 2,
+            "label": "Avec un verbe introducteur au passé, le verbe recule d’un temps."
+          },
+          {
+            "num": 3,
+            "label": "Les ordres se rapportent avec tell ou ask + personne + (not) to + verbe."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "5eme-fr-01-theatre-comedie",
     "niveau": "5eme",
     "serie": "Tronc Commun",
