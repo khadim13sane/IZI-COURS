@@ -315,7 +315,7 @@ export const BFEM_OFFICIEL_MATHS_2021 = {
             {
               ref: '3)',
               bareme: '1,5 pt',
-              body: 'La hauteur du petit cône retiré est $h’ = SO - 4\\sqrt{3} = 6\\sqrt{3} - 4\\sqrt{3} = 2\\sqrt{3}\\text{ dm}$, d’où le rapport de réduction $k = \\frac{2\\sqrt{3}}{6\\sqrt{3}} = \\frac{1}{3}$.\nVolume du tronc de cône : $V_{TC} = V(1 - k^3) = 72\\pi\\sqrt{3}\\left(1 - \\frac{1}{27}\\right) = 72\\pi\\sqrt{3} \\times \\frac{26}{27} = \\frac{208\\pi\\sqrt{3}}{3} \\approx 377,27\\text{ dm}^3$.\nUn sachet occupe $30\\text{ cL} = 0,3\\text{ L} = 0,3\\text{ dm}^3$.\nNombre maximal de sachets : $n = \\frac{377,27}{0,3} \\approx 1\\,257,5$, soit **$1\\,257$ sachets**.'
+              body: 'La hauteur du petit cône retiré est $h’ = SO - 4\\sqrt{3} = 6\\sqrt{3} - 4\\sqrt{3} = 2\\sqrt{3}\\text{ dm}$, d’où le rapport de réduction $k = \\frac{2\\sqrt{3}}{6\\sqrt{3}} = \\frac{1}{3}$.\nVolume du tronc de cône : $V_{TC} = V(1 - k^3) = 72\\pi\\sqrt{3}\\left(1 - \\frac{1}{27}\\right) = 72\\pi\\sqrt{3} \\times \\frac{26}{27} = \\frac{208\\pi\\sqrt{3}}{3} \\approx 377,27\\text{ dm}^3$.\nUn sachet occupe $30\\text{ cL} = 0,3\\text{ L} = 0,3\\text{ dm}^3$.\nNombre maximal de sachets : $n = \\frac{377,27}{0,3} \\approx 1\\,257,6$, soit **$1\\,257$ sachets**.'
             }
           ]
         }
