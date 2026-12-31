@@ -121277,6 +121277,21 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": false,
         "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Le camion de légumes des Niayes",
+        "enonce": "Chaque matin, un camion quitte les Niayes avec $120$ caisses de légumes de $25$ kg chacune pour le marché de Dakar (valeurs choisies pour l'exercice). 1) Quelle masse de légumes transporte-t-il, en kg puis en tonnes ? 2) Les légumes sont vendus $400$ FCFA le kg (prix choisi pour l'exercice) : quelle somme rapporte la cargaison ? 3) Au retour, le chauffeur rapporte au village des engrais et des semences pour $180\\,000$ FCFA. Quelle somme reste aux maraîchers après cet achat ? 4) Un jeune du village, employé à Dakar, envoie $30\\,000$ FCFA chaque mois à sa famille : quelle somme reçoit-elle en un an ? 5) Dites dans quel sens circulent les légumes, les engrais et l'argent entre la campagne et la ville.",
+        "corrige_etapes": [
+          "1) $120 \\times 25 = 3\\,000$ kg, soit $3$ tonnes de légumes.",
+          "2) $3\\,000 \\times 400 = 1\\,200\\,000$ FCFA.",
+          "3) $1\\,200\\,000 - 180\\,000 = 1\\,020\\,000$ FCFA restent aux maraîchers.",
+          "4) $30\\,000 \\times 12 = 360\\,000$ FCFA en un an.",
+          "5) Les légumes vont de la campagne vers la ville ; les engrais et les semences vont de la ville vers la campagne ; l'argent circule vers la campagne, par le paiement des légumes et par les transferts du jeune employé à Dakar. Villes et campagnes échangent donc dans les deux sens."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
