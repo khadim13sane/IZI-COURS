@@ -123,6 +123,20 @@
         "4) Les spermatozoïdes sont produits dans les testicules ; les ovules sont produits par les ovaires, à partir de la puberté."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Application",
+      "titre": "La croissance de Cheikh à Kaolack",
+      "enonce": "Cheikh vit à Kaolack. Sa mère note sa taille chaque année : 11 ans : 1,38 m ; 12 ans : 1,43 m ; 13 ans : 1,50 m ; 14 ans : 1,59 m ; 15 ans : 1,67 m ; 16 ans : 1,72 m (valeurs choisies pour l’exercice). 1) Calculez la croissance de Cheikh en centimètres entre deux anniversaires successifs. 2) À quel âge la croissance est-elle la plus rapide ? 3) Quels autres changements apparaissent chez un garçon à la puberté ? 4) Quel organe produit les hormones responsables de ces changements chez le garçon ?",
+      "corrige_etapes": [
+        "1) Gains : $143 - 138 = 5$ cm ; $150 - 143 = 7$ cm ; $159 - 150 = 9$ cm ; $167 - 159 = 8$ cm ; $172 - 167 = 5$ cm.",
+        "2) La croissance est la plus rapide entre 13 et 14 ans (9 cm en un an) : c’est le pic de croissance pubertaire, puis elle ralentit.",
+        "3) Apparition des poils (pubis, aisselles, visage), mue de la voix, développement des muscles, élargissement des épaules, début de la production de spermatozoïdes.",
+        "4) Les testicules produisent la testostérone, hormone qui déclenche ces transformations."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

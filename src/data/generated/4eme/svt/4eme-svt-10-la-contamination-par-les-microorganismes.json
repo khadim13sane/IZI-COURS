@@ -127,6 +127,19 @@
         "4) Le paludisme est causé par un parasite, le Plasmodium, transmis par la piqûre d'un moustique, l'anophèle femelle. Protection : dormir sous moustiquaire imprégnée, supprimer les eaux stagnantes où le moustique pond, utiliser les traitements recommandés."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Application",
+      "titre": "L’eau d’un puits de Pikine",
+      "enonce": "Dans un quartier de Pikine, l’eau d’un puits non couvert contient 5 bactéries par goutte à 8 h. Dans de bonnes conditions, chaque bactérie se divise en deux toutes les 20 minutes (valeurs choisies pour l’exercice). 1) Combien y a-t-il de bactéries par goutte à 10 h ? 2) Et à 12 h ? 3) Citez trois gestes d’hygiène pour éviter une maladie liée à cette eau.",
+      "corrige_etapes": [
+        "1) De 8 h à 10 h, il y a $120 \\div 20 = 6$ divisions : $5 \\times 2^{6} = 5 \\times 64 = 320$ bactéries par goutte.",
+        "2) De 8 h à 12 h, il y a $240 \\div 20 = 12$ divisions : $5 \\times 2^{12} = 5 \\times 4\\,096 = 20\\,480$ bactéries par goutte.",
+        "3) Couvrir le puits, filtrer ou faire bouillir l’eau (ou la traiter à l’eau de Javel), se laver les mains au savon avant de manger ou de préparer les repas."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

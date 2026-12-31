@@ -124,6 +124,19 @@
         "4) Le basalte et le granite servent de granulats pour les routes et le béton, de pierres de construction et de décoration ; le granite se polit pour faire des plans de travail."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Application",
+      "titre": "Basalte de la côte ou granite de Kédougou",
+      "enonce": "À Dakar, on observe sur la côte des roches noires à grain très fin : du basalte. À Kédougou, on trouve du granite, roche claire dont on distingue à l’œil nu de gros cristaux (quartz, feldspath, mica). 1) Laquelle de ces roches s’est formée par refroidissement rapide de la lave à la surface ? Laquelle par refroidissement lent du magma en profondeur ? Justifiez par la taille des cristaux. 2) Classez les deux roches : volcanique ou plutonique. 3) Pourquoi le granite arrive-t-il parfois à la surface ?",
+      "corrige_etapes": [
+        "1) Le basalte a refroidi rapidement : les cristaux n’ont pas eu le temps de grossir, ils sont minuscules. Le granite a refroidi lentement en profondeur : les cristaux sont gros et visibles.",
+        "2) Le basalte est une roche volcanique ; le granite est une roche plutonique.",
+        "3) Le granite affleure quand les roches qui le recouvrent sont détruites par l’érosion pendant des millions d’années."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

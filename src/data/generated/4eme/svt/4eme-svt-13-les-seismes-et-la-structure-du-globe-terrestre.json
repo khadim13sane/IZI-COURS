@@ -136,6 +136,20 @@
         "4) Les ondes sismiques changent de vitesse et de direction selon les matériaux qu'elles traversent : leur enregistrement par les stations du monde entier permet de déduire la nature et l'épaisseur des couches du globe, que l'on ne peut pas observer directement."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Application",
+      "titre": "Un séisme ressenti à Thiès",
+      "enonce": "Un séisme lointain est enregistré par une station située à 120 km de son foyer. Les ondes P (les plus rapides) se propagent à 6 km/s et les ondes S à 3,5 km/s (valeurs choisies pour l’exercice). 1) Calculez le temps d’arrivée des ondes P. 2) Calculez celui des ondes S. 3) Quel est le décalage entre les deux ? 4) Le Sénégal est peu exposé aux séismes : pourquoi, à votre avis, apprend-on pourtant à s’en protéger ?",
+      "corrige_etapes": [
+        "1) $t_P = 120 \\div 6 = 20$ s.",
+        "2) $t_S = 120 \\div 3{,}5 \\approx 34{,}3$ s.",
+        "3) Décalage : $34{,}3 - 20 \\approx 14{,}3$ s. Plus la station est loin, plus ce décalage est grand : il sert à estimer la distance du foyer.",
+        "4) Les séismes peuvent frapper d’autres régions du monde où vivent des Sénégalais, et connaître les bons gestes (s’abriter sous une table, s’éloigner des murs) sauve des vies."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

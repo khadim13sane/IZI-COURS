@@ -94504,6 +94504,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "4) L'intestin grêle est très long (environ $6\\text{ m}$), et sa paroi est plissée et couverte de villosités : cela forme une très grande surface d'échange, riche en vaisseaux sanguins, ce qui permet d'absorber beaucoup de nutriments."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Application",
+        "titre": "Pourquoi le couscous de mil devient sucré en bouche",
+        "enonce": "À Dakar, Mamadou mâche longtemps une bouchée de couscous de mil. Au bout d’une minute, il trouve que le goût devient légèrement sucré. Au laboratoire, son professeur mélange de l’empois d’amidon (préparé avec du mil) et de la salive, place le tube à 37 °C, puis teste le contenu avec de l’eau iodée à intervalles réguliers : au début, la couleur est bleu-noir ; après 15 minutes, elle n’apparaît plus. 1) Quel aliment contient surtout de l’amidon dans ce repas ? 2) Que signifie la disparition de la couleur bleu-noir avec l’eau iodée ? 3) Quelle substance de la salive agit et quel est le produit formé qui explique le goût sucré ? 4) Pourquoi le tube est-il placé à 37 °C ?",
+        "corrige_etapes": [
+          "1) Le mil (donc le couscous) contient surtout de l’amidon, un glucide complexe.",
+          "2) L’eau iodée colore l’amidon en bleu-noir. Quand cette couleur disparaît, c’est que l’amidon a été transformé : il n’en reste plus dans le tube.",
+          "3) La salive contient une enzyme, l’amylase salivaire, qui découpe l’amidon en sucres plus simples comme le maltose. C’est ce sucre simple qui donne le goût légèrement sucré.",
+          "4) 37 °C est la température du corps humain : c’est la température à laquelle l’enzyme agit le mieux. Trop froid, elle agit lentement ; trop chaud, elle est détruite."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -95237,6 +95251,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "4) Réduire le sel et les bouillons cubes, manger plus de fruits et de légumes, faire de l'exercice régulièrement (marche), éviter le tabac et surveiller son poids, et faire contrôler sa tension régulièrement."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Application",
+        "titre": "La tension d’Aminata à Pikine",
+        "enonce": "Aminata, 52 ans, vend des beignets au marché de Pikine. À la case de santé du quartier, l’infirmier mesure sa pression artérielle : 17/10 (en cmHg). Il lui explique qu’une pression normale d’un adulte au repos est inférieure à 14/9, et que l’hypertension est reconnue à partir de 14/9 de façon répétée. Aminata mange très salé, bouge peu pendant la journée et dort mal. 1) Que représentent les deux nombres 17 et 10 ? 2) Convertissez cette mesure en mmHg (1 cmHg = 10 mmHg). 3) De combien de cmHg la pression maximale d’Aminata dépasse-t-elle 14 ? 4) Citez trois facteurs de risque visibles chez Aminata et un conseil pour chacun.",
+        "corrige_etapes": [
+          "1) Le nombre 17 est la pression maximale (systolique), quand le cœur se contracte ; le nombre 10 est la pression minimale (diastolique), quand le cœur se relâche.",
+          "2) $17 \\times 10 = 170$ mmHg et $10 \\times 10 = 100$ mmHg : la mesure est 170/100 mmHg.",
+          "3) $17 - 14 = 3$ cmHg, soit 30 mmHg au-dessus de la limite. Aminata est hypertendue, ce qui doit être confirmé par des mesures répétées.",
+          "4) Alimentation trop salée : réduire le sel et les cubes de bouillon. Manque d’activité physique : marcher environ 30 minutes par jour. Mauvais sommeil et stress : se reposer davantage et se faire suivre régulièrement à la case de santé."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -95477,6 +95505,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "4) Les spermatozoïdes sont produits dans les testicules ; les ovules sont produits par les ovaires, à partir de la puberté."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Application",
+        "titre": "La croissance de Cheikh à Kaolack",
+        "enonce": "Cheikh vit à Kaolack. Sa mère note sa taille chaque année : 11 ans : 1,38 m ; 12 ans : 1,43 m ; 13 ans : 1,50 m ; 14 ans : 1,59 m ; 15 ans : 1,67 m ; 16 ans : 1,72 m (valeurs choisies pour l’exercice). 1) Calculez la croissance de Cheikh en centimètres entre deux anniversaires successifs. 2) À quel âge la croissance est-elle la plus rapide ? 3) Quels autres changements apparaissent chez un garçon à la puberté ? 4) Quel organe produit les hormones responsables de ces changements chez le garçon ?",
+        "corrige_etapes": [
+          "1) Gains : $143 - 138 = 5$ cm ; $150 - 143 = 7$ cm ; $159 - 150 = 9$ cm ; $167 - 159 = 8$ cm ; $172 - 167 = 5$ cm.",
+          "2) La croissance est la plus rapide entre 13 et 14 ans (9 cm en un an) : c’est le pic de croissance pubertaire, puis elle ralentit.",
+          "3) Apparition des poils (pubis, aisselles, visage), mue de la voix, développement des muscles, élargissement des épaules, début de la production de spermatozoïdes.",
+          "4) Les testicules produisent la testostérone, hormone qui déclenche ces transformations."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -95703,6 +95745,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "4) Alimentation variée et riche en fer et en protéines (poisson, viande, niébé, légumes verts), moustiquaire imprégnée, éviter l'alcool, le tabac et les médicaments sans avis médical, et accoucher dans une structure de santé avec une sage-femme."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Application",
+        "titre": "La date d’accouchement de Fatou",
+        "enonce": "Fatou, suivie à la maternité de Thiès, a eu ses dernières règles le 12 mars 2026. La sage-femme lui explique qu’une grossesse dure environ 280 jours à compter du premier jour des dernières règles. 1) Calculez la date approximative de l’accouchement. 2) Pendant la grossesse, le bébé reçoit de la mère du dioxygène et des nutriments. Par quel organe passent-ils et que rejette le bébé en retour ? 3) Pourquoi la sage-femme conseille-t-elle à Fatou de ne ni fumer ni boire d’alcool et d’éviter les médicaments non prescrits ?",
+        "corrige_etapes": [
+          "1) Du 12 mars au 12 décembre, il y a 275 jours (31 + 30 + 31 + 30 + 31 + 31 + 30 + 31 + 30). Il reste $280 - 275 = 5$ jours : l’accouchement est prévu vers le 17 décembre 2026. La date réelle varie de quelques jours.",
+          "2) Les échanges se font par le placenta et le cordon ombilical. Le bébé rejette en retour du dioxyde de carbone et des déchets, que le sang de la mère évacue.",
+          "3) Beaucoup de substances traversent le placenta et passent dans le sang du bébé : tabac, alcool et certains médicaments peuvent perturber son développement."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -95949,6 +96004,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "4) Lui conseiller de parler à un adulte de confiance (parent, enseignant, sage-femme), d'aller se renseigner au centre de santé, de ne pas céder à la pression et d'attendre d'être prête, car l'abstinence est le seul moyen sûr à $100\\text{ \\%}$."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Une causerie à Louga sur la contraception",
+        "enonce": "Lors d’une causerie au centre de santé de Louga, une infirmière présente quatre moyens : le préservatif, la pilule, le spermicide (produit qui détruit les spermatozoïdes) et l’abstinence. 1) Classez chaque moyen dans une catégorie : mécanique, chimique, hormonale ou naturelle. 2) Un élève demande quel moyen protège aussi contre le VIH et les autres infections sexuellement transmissibles (IST). Que répond l’infirmière ? 3) Pourquoi dit-on qu’aucun moyen n’est sûr à 100 % si on l’utilise mal ?",
+        "corrige_etapes": [
+          "1) Le préservatif est un moyen mécanique (il bloque les spermatozoïdes) ; le spermicide est chimique ; la pilule est hormonale (elle empêche l’ovulation) ; l’abstinence est un moyen naturel (aucun rapport).",
+          "2) Le préservatif est le seul moyen, avec l’abstinence, qui protège à la fois contre la grossesse et contre les IST dont le VIH.",
+          "3) Une mauvaise utilisation réduit l’efficacité : préservatif mal posé ou déchiré, pilule oubliée, spermicide mal placé. Un moyen n’est fiable que s’il est utilisé correctement, d’où l’importance des conseils d’un personnel de santé."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -96203,6 +96271,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "4) Si le spermatozoïde porte X, l'œuf est XX (fille) ; s'il porte Y, l'œuf est XY (garçon). Les deux cas ont autant de chances : $1$ chance sur $2$, soit $50\\text{ \\%}$ pour une fille et $50\\text{ \\%}$ pour un garçon. Le sexe est déterminé par le spermatozoïde, jamais par la mère."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Application",
+        "titre": "Les chromosomes du mouton Ladoum",
+        "enonce": "Le mouton Ladoum, très apprécié au Sénégal, possède 54 chromosomes dans ses cellules ordinaires, contre 46 chez l’être humain (valeurs à retenir pour l’exercice). 1) Combien de paires de chromosomes ont l’être humain et le mouton ? 2) Combien de chromosomes contient une cellule reproductrice (spermatozoïde ou ovule) dans chaque espèce ? 3) Combien de chromosomes aura le jeune issu de la fécondation chez le mouton ? 4) Si on clonait un bélier en utilisant le noyau d’une de ses cellules ordinaires, combien de chromosomes aurait l’agneau cloné ? Que peut-on dire de son patrimoine héréditaire ?",
+        "corrige_etapes": [
+          "1) Humain : $46 \\div 2 = 23$ paires. Mouton : $54 \\div 2 = 27$ paires.",
+          "2) Les cellules reproductrices ont la moitié des chromosomes : 23 chez l’humain, 27 chez le mouton.",
+          "3) À la fécondation : $27 + 27 = 54$ chromosomes, comme chez ses parents.",
+          "4) L’agneau cloné aurait 54 chromosomes. Son patrimoine héréditaire est identique à celui du bélier dont provient le noyau."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -96438,6 +96520,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "4) Le paludisme est causé par un parasite, le Plasmodium, transmis par la piqûre d'un moustique, l'anophèle femelle. Protection : dormir sous moustiquaire imprégnée, supprimer les eaux stagnantes où le moustique pond, utiliser les traitements recommandés."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Application",
+        "titre": "L’eau d’un puits de Pikine",
+        "enonce": "Dans un quartier de Pikine, l’eau d’un puits non couvert contient 5 bactéries par goutte à 8 h. Dans de bonnes conditions, chaque bactérie se divise en deux toutes les 20 minutes (valeurs choisies pour l’exercice). 1) Combien y a-t-il de bactéries par goutte à 10 h ? 2) Et à 12 h ? 3) Citez trois gestes d’hygiène pour éviter une maladie liée à cette eau.",
+        "corrige_etapes": [
+          "1) De 8 h à 10 h, il y a $120 \\div 20 = 6$ divisions : $5 \\times 2^{6} = 5 \\times 64 = 320$ bactéries par goutte.",
+          "2) De 8 h à 12 h, il y a $240 \\div 20 = 12$ divisions : $5 \\times 2^{12} = 5 \\times 4\\,096 = 20\\,480$ bactéries par goutte.",
+          "3) Couvrir le puits, filtrer ou faire bouillir l’eau (ou la traiter à l’eau de Javel), se laver les mains au savon avant de manger ou de préparer les repas."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -96665,6 +96760,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "4) Les Mamelles sont des volcans éteints depuis très longtemps : il n'y a plus de risque d'éruption ; il ne reste que des roches volcaniques (basalte) que l'on peut observer."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Application",
+        "titre": "Les Mamelles de Dakar, d’anciens volcans",
+        "enonce": "À la pointe de la presqu’île du Cap-Vert, les collines des Mamelles et les falaises noires de la côte sont les restes d’anciens volcans éteints. Les roches, noires, sont du basalte, qui provient d’une lave très fluide. Ce type de lave s’écoule facilement et libère ses gaz sans explosion violente. En 1985, le volcan Nevado del Ruiz (Colombie) a eu au contraire une éruption explosive, avec une lave visqueuse. 1) Un volcan est-il encore dangereux après des millions d’années d’inactivité ? Justifiez. 2) Quel type d’éruption associe-t-on à une lave fluide ? à une lave visqueuse ? 3) Citez deux risques d’une éruption explosive pour les habitants.",
+        "corrige_etapes": [
+          "1) Non : un volcan éteint n’a plus de magma qui remonte, les Mamelles ne présentent aucun danger d’éruption. Seul un volcan actif ou en sommeil reste dangereux.",
+          "2) Lave fluide : éruption effusive (coulées calmes). Lave visqueuse : éruption explosive (projections violentes, nuées ardentes).",
+          "3) Projections de cendres et de blocs, nuées ardentes, ou fonte de glaciers provoquant des coulées de boue : destruction d’habitations, victimes, pollution de l’air et de l’eau."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -96859,6 +96967,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "4) Le basalte et le granite servent de granulats pour les routes et le béton, de pierres de construction et de décoration ; le granite se polit pour faire des plans de travail."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Application",
+        "titre": "Basalte de la côte ou granite de Kédougou",
+        "enonce": "À Dakar, on observe sur la côte des roches noires à grain très fin : du basalte. À Kédougou, on trouve du granite, roche claire dont on distingue à l’œil nu de gros cristaux (quartz, feldspath, mica). 1) Laquelle de ces roches s’est formée par refroidissement rapide de la lave à la surface ? Laquelle par refroidissement lent du magma en profondeur ? Justifiez par la taille des cristaux. 2) Classez les deux roches : volcanique ou plutonique. 3) Pourquoi le granite arrive-t-il parfois à la surface ?",
+        "corrige_etapes": [
+          "1) Le basalte a refroidi rapidement : les cristaux n’ont pas eu le temps de grossir, ils sont minuscules. Le granite a refroidi lentement en profondeur : les cristaux sont gros et visibles.",
+          "2) Le basalte est une roche volcanique ; le granite est une roche plutonique.",
+          "3) Le granite affleure quand les roches qui le recouvrent sont détruites par l’érosion pendant des millions d’années."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -97070,6 +97191,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "4) Les ondes sismiques changent de vitesse et de direction selon les matériaux qu'elles traversent : leur enregistrement par les stations du monde entier permet de déduire la nature et l'épaisseur des couches du globe, que l'on ne peut pas observer directement."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Application",
+        "titre": "Un séisme ressenti à Thiès",
+        "enonce": "Un séisme lointain est enregistré par une station située à 120 km de son foyer. Les ondes P (les plus rapides) se propagent à 6 km/s et les ondes S à 3,5 km/s (valeurs choisies pour l’exercice). 1) Calculez le temps d’arrivée des ondes P. 2) Calculez celui des ondes S. 3) Quel est le décalage entre les deux ? 4) Le Sénégal est peu exposé aux séismes : pourquoi, à votre avis, apprend-on pourtant à s’en protéger ?",
+        "corrige_etapes": [
+          "1) $t_P = 120 \\div 6 = 20$ s.",
+          "2) $t_S = 120 \\div 3{,}5 \\approx 34{,}3$ s.",
+          "3) Décalage : $34{,}3 - 20 \\approx 14{,}3$ s. Plus la station est loin, plus ce décalage est grand : il sert à estimer la distance du foyer.",
+          "4) Les séismes peuvent frapper d’autres régions du monde où vivent des Sénégalais, et connaître les bons gestes (s’abriter sous une table, s’éloigner des murs) sauve des vies."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [

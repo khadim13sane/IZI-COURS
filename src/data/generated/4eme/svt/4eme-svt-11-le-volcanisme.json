@@ -138,6 +138,19 @@
         "4) Les Mamelles sont des volcans éteints depuis très longtemps : il n'y a plus de risque d'éruption ; il ne reste que des roches volcaniques (basalte) que l'on peut observer."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Application",
+      "titre": "Les Mamelles de Dakar, d’anciens volcans",
+      "enonce": "À la pointe de la presqu’île du Cap-Vert, les collines des Mamelles et les falaises noires de la côte sont les restes d’anciens volcans éteints. Les roches, noires, sont du basalte, qui provient d’une lave très fluide. Ce type de lave s’écoule facilement et libère ses gaz sans explosion violente. En 1985, le volcan Nevado del Ruiz (Colombie) a eu au contraire une éruption explosive, avec une lave visqueuse. 1) Un volcan est-il encore dangereux après des millions d’années d’inactivité ? Justifiez. 2) Quel type d’éruption associe-t-on à une lave fluide ? à une lave visqueuse ? 3) Citez deux risques d’une éruption explosive pour les habitants.",
+      "corrige_etapes": [
+        "1) Non : un volcan éteint n’a plus de magma qui remonte, les Mamelles ne présentent aucun danger d’éruption. Seul un volcan actif ou en sommeil reste dangereux.",
+        "2) Lave fluide : éruption effusive (coulées calmes). Lave visqueuse : éruption explosive (projections violentes, nuées ardentes).",
+        "3) Projections de cendres et de blocs, nuées ardentes, ou fonte de glaciers provoquant des coulées de boue : destruction d’habitations, victimes, pollution de l’air et de l’eau."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

@@ -141,6 +141,20 @@
         "4) Si le spermatozoïde porte X, l'œuf est XX (fille) ; s'il porte Y, l'œuf est XY (garçon). Les deux cas ont autant de chances : $1$ chance sur $2$, soit $50\\text{ \\%}$ pour une fille et $50\\text{ \\%}$ pour un garçon. Le sexe est déterminé par le spermatozoïde, jamais par la mère."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Application",
+      "titre": "Les chromosomes du mouton Ladoum",
+      "enonce": "Le mouton Ladoum, très apprécié au Sénégal, possède 54 chromosomes dans ses cellules ordinaires, contre 46 chez l’être humain (valeurs à retenir pour l’exercice). 1) Combien de paires de chromosomes ont l’être humain et le mouton ? 2) Combien de chromosomes contient une cellule reproductrice (spermatozoïde ou ovule) dans chaque espèce ? 3) Combien de chromosomes aura le jeune issu de la fécondation chez le mouton ? 4) Si on clonait un bélier en utilisant le noyau d’une de ses cellules ordinaires, combien de chromosomes aurait l’agneau cloné ? Que peut-on dire de son patrimoine héréditaire ?",
+      "corrige_etapes": [
+        "1) Humain : $46 \\div 2 = 23$ paires. Mouton : $54 \\div 2 = 27$ paires.",
+        "2) Les cellules reproductrices ont la moitié des chromosomes : 23 chez l’humain, 27 chez le mouton.",
+        "3) À la fécondation : $27 + 27 = 54$ chromosomes, comme chez ses parents.",
+        "4) L’agneau cloné aurait 54 chromosomes. Son patrimoine héréditaire est identique à celui du bélier dont provient le noyau."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

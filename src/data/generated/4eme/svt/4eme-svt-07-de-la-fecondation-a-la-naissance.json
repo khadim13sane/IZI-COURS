@@ -140,6 +140,19 @@
         "4) Alimentation variée et riche en fer et en protéines (poisson, viande, niébé, légumes verts), moustiquaire imprégnée, éviter l'alcool, le tabac et les médicaments sans avis médical, et accoucher dans une structure de santé avec une sage-femme."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Application",
+      "titre": "La date d’accouchement de Fatou",
+      "enonce": "Fatou, suivie à la maternité de Thiès, a eu ses dernières règles le 12 mars 2026. La sage-femme lui explique qu’une grossesse dure environ 280 jours à compter du premier jour des dernières règles. 1) Calculez la date approximative de l’accouchement. 2) Pendant la grossesse, le bébé reçoit de la mère du dioxygène et des nutriments. Par quel organe passent-ils et que rejette le bébé en retour ? 3) Pourquoi la sage-femme conseille-t-elle à Fatou de ne ni fumer ni boire d’alcool et d’éviter les médicaments non prescrits ?",
+      "corrige_etapes": [
+        "1) Du 12 mars au 12 décembre, il y a 275 jours (31 + 30 + 31 + 30 + 31 + 31 + 30 + 31 + 30). Il reste $280 - 275 = 5$ jours : l’accouchement est prévu vers le 17 décembre 2026. La date réelle varie de quelques jours.",
+        "2) Les échanges se font par le placenta et le cordon ombilical. Le bébé rejette en retour du dioxyde de carbone et des déchets, que le sang de la mère évacue.",
+        "3) Beaucoup de substances traversent le placenta et passent dans le sang du bébé : tabac, alcool et certains médicaments peuvent perturber son développement."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [
