@@ -189806,6 +189806,2979 @@ export const GENERATED_CHAPTERS_RAW = [
     ]
   },
   {
+    "id": "6eme-maths-01-nombres-decimaux",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "mathematiques",
+    "numero_chapitre": 1,
+    "titre_chapitre": "Nombres décimaux arithmétiques",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Distinguer un entier naturel d’un nombre décimal arithmétique.",
+      "Identifier la partie entière, la partie décimale et le rang de chaque chiffre.",
+      "Repérer les zéros inutiles dans une écriture décimale sans changer la valeur du nombre.",
+      "Passer d’une écriture à virgule à une décomposition en dixièmes, centièmes et millièmes."
+    ],
+    "prerequis": [
+      "Lire et écrire les nombres entiers jusqu’aux millions.",
+      "Connaître la valeur d’un chiffre selon sa position : unités, dizaines, centaines."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Dans $4\\,305$, quel est le chiffre des centaines ?",
+        "options": [
+          "$4$",
+          "$3$",
+          "$0$",
+          "$5$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$4\\,305$ : $4$ milliers, $3$ centaines, $0$ dizaine, $5$ unités."
+      },
+      {
+        "question": "Combien de dixièmes y a-t-il dans une unité ?",
+        "options": [
+          "$10$",
+          "$100$",
+          "$2$",
+          "$1,000$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Une unité contient $10$ dixièmes."
+      },
+      {
+        "question": "Quel nombre est le plus grand ?",
+        "options": [
+          "$9$",
+          "$12$",
+          "$7$",
+          "$10$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$12$ est supérieur à $9$, $7$ et $10$."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Pourquoi des nombres à virgule ?",
+        "introduction": [
+          "Au marché de Kaolack, Awa achète un tissu de $2{,}5$ m pour coudre sa tenue scolaire, et son frère lit $14{,}75$ kg sur la balance en pesant un sac d'arachides. Les entiers $0, 1, 2, 3, \\dots$ ne suffisent plus quand on partage une unité en dix, en cent ou en mille parts égales. On utilise alors des nombres à virgule."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Entier naturel et nombre décimal",
+            "contenu": [
+              "Les nombres $0, 1, 2, 3, 4, \\dots$ sont les **entiers naturels**. Leur ensemble se note $\\mathbb{N}$. Ils servent à compter des objets entiers : $25$ élèves, $3$ cahiers, $1\\,500$ FCFA.",
+              "Un **nombre décimal arithmétique** est un nombre qui s'écrit avec une partie entière et un nombre fini de chiffres après la virgule : $2{,}5$ ; $14{,}75$ ; $0{,}008$. Leur ensemble se note $\\mathbb{D}$. Tout entier naturel est aussi un décimal, car on peut l'écrire avec une virgule : $15 = 15{,}0$. On dit que $\\mathbb{N}$ est contenu dans $\\mathbb{D}$.",
+              "Les nombres décimaux servent à mesurer : une longueur ($2{,}5$ m), une masse ($14{,}75$ kg), une durée ($12{,}4$ s à une course de Saint-Louis), un prix ($1\\,250{,}5$ FCFA au change). Dès qu'une mesure n'est pas un nombre entier d'unités, la virgule devient indispensable."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les fractions décimales",
+            "contenu": [
+              "Une **fraction décimale** est une fraction dont le dénominateur est $10$, $100$, $1\\,000$, etc. Ainsi $\\dfrac{3}{10} = 0{,}3$ (trois dixièmes), $\\dfrac{27}{100} = 0{,}27$ (vingt-sept centièmes) et $\\dfrac{9}{1\\,000} = 0{,}009$ (neuf millièmes).",
+              "Pour passer d'une fraction décimale à l'écriture à virgule, on regarde le nombre de zéros du dénominateur : il donne le nombre de chiffres après la virgule. Pour $\\dfrac{27}{100}$, il y a deux zéros donc deux chiffres après la virgule : $0{,}27$. Si le numérateur a moins de chiffres, on complète avec des zéros : $\\dfrac{5}{100} = 0{,}05$ car il faut deux chiffres après la virgule."
+            ],
+            "formules": [
+              "\\dfrac{a}{10} = a \\text{ dixièmes}, \\quad \\dfrac{a}{100} = a \\text{ centièmes}, \\quad \\dfrac{a}{1\\,000} = a \\text{ millièmes}"
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Partie entière, partie décimale et rang des chiffres",
+        "introduction": [
+          "Dans un nombre à virgule, chaque chiffre a une valeur qui dépend de sa place. La virgule est le repère : elle sépare les unités des dixièmes."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Lire un nombre décimal",
+            "contenu": [
+              "Dans $348{,}257$, la **partie entière** est $348$ (ce qui est avant la virgule) et la **partie décimale** est $0{,}257$ (ce qui est après). On lit « trois cent quarante-huit unités et deux cent cinquante-sept millièmes », ou plus simplement « trois cent quarante-huit virgule deux cent cinquante-sept ».",
+              "Après la virgule, les rangs se suivent de gauche à droite : le premier chiffre est celui des **dixièmes**, le deuxième celui des **centièmes**, le troisième celui des **millièmes**. Dans $348{,}257$, le chiffre des dixièmes est $2$, celui des centièmes est $5$ et celui des millièmes est $7$.",
+              "Le mot « dizaine » ne doit pas être confondu avec « dixième ». La dizaine est à gauche de la virgule (valeur $10$), le dixième est à droite (valeur $0{,}1$). Dans $26{,}4$, le chiffre des dizaines est $2$ et le chiffre des dixièmes est $4$."
+            ],
+            "attention": "Méthode et pièges fréquents : pour lire le rang d'un chiffre, repère d'abord la virgule, puis compte vers la droite pour les rangs décimaux. Ne confonds pas « dizaine » et « dixième », ni « centaine » et « centième ». Dans $5{,}302$, le chiffre $3$ est celui des dixièmes et le chiffre $2$ celui des millièmes. Écrire $0{,}75$ comme « ,75 » est incorrect : le zéro des unités s'écrit.",
+            "tableau": {
+              "titre": "Tableau des rangs",
+              "headers": [
+                "Nombre",
+                "Centaines",
+                "Dizaines",
+                "Unités",
+                "Dixièmes",
+                "Centièmes",
+                "Millièmes"
+              ],
+              "rows": [
+                [
+                  "$348{,}257$",
+                  "$3$",
+                  "$4$",
+                  "$8$",
+                  "$2$",
+                  "$5$",
+                  "$7$"
+                ],
+                [
+                  "$25{,}04$",
+                  "",
+                  "$2$",
+                  "$5$",
+                  "$0$",
+                  "$4$",
+                  ""
+                ],
+                [
+                  "$7{,}006$",
+                  "",
+                  "",
+                  "$7$",
+                  "$0$",
+                  "$0$",
+                  "$6$"
+                ],
+                [
+                  "$0{,}9$",
+                  "",
+                  "",
+                  "$0$",
+                  "$9$",
+                  "",
+                  ""
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Décomposer un nombre décimal",
+            "contenu": [
+              "On peut écrire un décimal comme une somme de ses parties : $348{,}257 = 300 + 40 + 8 + \\dfrac{2}{10} + \\dfrac{5}{100} + \\dfrac{7}{1\\,000}$. Chaque chiffre est multiplié par la valeur de son rang. C'est utile pour comprendre un nombre ou le comparer à un autre.",
+              "Dans l'autre sens, on retrouve l'écriture à virgule en plaçant chaque chiffre à son rang et en mettant un zéro quand un rang est vide. Par exemple $25 + \\dfrac{4}{10} + \\dfrac{7}{1\\,000}$ s'écrit $25{,}407$ : il y a $4$ dixièmes, $0$ centième et $7$ millièmes. Le zéro aux centièmes est indispensable."
+            ],
+            "formules": [
+              "348{,}257 = 3 \\times 100 + 4 \\times 10 + 8 + \\dfrac{2}{10} + \\dfrac{5}{100} + \\dfrac{7}{1\\,000}"
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Décomposer et recomposer",
+                "enonce": "1) Décomposer $60{,}305$. 2) Écrire en notation à virgule $9 + \\dfrac{3}{100} + \\dfrac{8}{1\\,000}$.",
+                "etapes": [
+                  "1) $60{,}305$ : $6$ dizaines, $0$ unité, $3$ dixièmes, $0$ centième, $5$ millièmes. Donc $60{,}305 = 60 + \\dfrac{3}{10} + \\dfrac{5}{1\\,000}$.",
+                  "2) $9$ unités, $0$ dixième, $3$ centièmes, $8$ millièmes : on écrit $9{,}038$."
+                ],
+                "conclusion": "$60{,}305 = 60 + \\dfrac{3}{10} + \\dfrac{5}{1\\,000}$ et $9 + \\dfrac{3}{100} + \\dfrac{8}{1\\,000} = 9{,}038$."
+              }
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6e-maths-01-rangs"
+        ]
+      },
+      {
+        "titre": "Zéros utiles et zéros inutiles",
+        "introduction": [
+          "Certains zéros peuvent être supprimés sans changer la valeur du nombre. D'autres sont indispensables, car ils maintiennent chaque chiffre à son rang."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "La règle des zéros inutiles",
+            "contenu": [
+              "On peut ajouter ou supprimer des zéros **tout à gauche de la partie entière** et **tout à droite de la partie décimale**, sans changer la valeur du nombre. Ainsi $0045{,}3 = 45{,}3$ et $12{,}400 = 12{,}4$. Ces zéros n'occupent aucun rang qui compte : ajouter « $0$ centième » ou « $0$ millième » ne change rien.",
+              "En revanche, un zéro placé **à l'intérieur** du nombre, entre deux chiffres, est utile. Dans $3{,}04$, le zéro dit qu'il y a $0$ dixième. Si on le supprime, on obtient $3{,}4$ qui est un autre nombre, plus grand. De même $20{,}5$ n'est pas égal à $2{,}5$ : le zéro des unités tient la place.",
+              "À la course de $100$ m d'un tournoi scolaire à Saint-Louis, Moussa réalise $12{,}4$ s, Fatou $12{,}40$ s et Ibrahima $12{,}04$ s. Moussa et Fatou ont exactement le même temps, car $12{,}40 = 12{,}4$. Ibrahima est plus rapide, car $12{,}04$ s est inférieur à $12{,}4$ s."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Supprimer les zéros inutiles",
+                "enonce": "Simplifier $0072{,}3500$ puis dire quel est le chiffre des centièmes de $504{,}082$.",
+                "etapes": [
+                  "On enlève les deux zéros tout à gauche : $72{,}3500$.",
+                  "On enlève les deux zéros tout à droite de la partie décimale : $72{,}35$.",
+                  "Dans $504{,}082$ : dixièmes $0$, centièmes $8$, millièmes $2$. Le chiffre des centièmes est $8$."
+                ],
+                "conclusion": "$0072{,}3500 = 72{,}35$ ; le chiffre des centièmes de $504{,}082$ est $8$."
+              }
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Écrire un nombre avec le même nombre de décimales",
+            "contenu": [
+              "Pour comparer ou additionner des décimaux, on les écrit souvent avec le même nombre de chiffres après la virgule, en ajoutant des zéros à droite. Par exemple $2{,}5$ et $2{,}475$ deviennent $2{,}500$ et $2{,}475$. On voit alors tout de suite que $2{,}500$ est plus grand que $2{,}475$ : $500$ millièmes contre $475$ millièmes.",
+              "Cette technique est la base du calcul posé, du rangement et de la comparaison des chapitres suivants. Elle évite l'erreur classique qui consiste à croire que $2{,}475$ est plus grand que $2{,}5$ parce qu'il a « plus de chiffres ». Un décimal n'est pas plus grand parce qu'il est plus long."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Rangs et lecture",
+        "enonce": "On donne le nombre $1\\,207{,}493$. 1) Quelle est sa partie entière ? 2) Quel est le chiffre des dizaines ? des dixièmes ? 3) Combien de millièmes contient sa partie décimale ?",
+        "corrige_etapes": [
+          "1) La partie entière est $1\\,207$ (ce qui est avant la virgule).",
+          "2) Le chiffre des dizaines est $0$ ; le chiffre des dixièmes (premier chiffre après la virgule) est $4$.",
+          "3) La partie décimale $0{,}493$ correspond à $493$ millièmes."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Zéros inutiles",
+        "enonce": "1) Réécrire en supprimant uniquement les zéros inutiles : $008{,}40$ ; $0{,}050$ ; $400{,}00$ ; $30{,}06$. 2) Les nombres $5{,}2$ et $5{,}20$ sont-ils égaux ? Et $5{,}2$ et $5{,}02$ ?",
+        "corrige_etapes": [
+          "1) $008{,}40 = 8{,}4$ ; $0{,}050 = 0{,}05$ ; $400{,}00 = 400$ ; $30{,}06$ ne change pas, car ses zéros sont à l'intérieur.",
+          "2) $5{,}2 = 5{,}20$ : le zéro à droite de la partie décimale est inutile.",
+          "En revanche $5{,}2 \\neq 5{,}02$ : dans $5{,}02$ le zéro occupe le rang des dixièmes, on a $2$ centièmes et non $2$ dixièmes."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Fractions décimales",
+        "enonce": "Écrire en notation à virgule : $A = \\dfrac{7}{10}$ ; $B = \\dfrac{43}{100}$ ; $C = \\dfrac{6}{100}$ ; $D = \\dfrac{125}{1\\,000}$ ; $E = 25 + \\dfrac{4}{10} + \\dfrac{7}{1\\,000}$.",
+        "corrige_etapes": [
+          "$A = 0{,}7$ (sept dixièmes) ; $B = 0{,}43$ (deux chiffres après la virgule).",
+          "$C = 0{,}06$ : il faut deux chiffres après la virgule, donc on ajoute un zéro devant $6$.",
+          "$D = 0{,}125$ ; $E = 25{,}407$ car il y a $0$ centième entre le $4$ et le $7$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Décomposer des nombres",
+        "enonce": "1) Décomposer $60{,}305$ en une somme d'un entier et de fractions décimales. 2) Quel nombre a pour décomposition $8 + \\dfrac{9}{100} + \\dfrac{2}{1\\,000}$ ? 3) Dans $75{,}829$, quelle est la valeur du chiffre $2$ ? du chiffre $8$ ?",
+        "corrige_etapes": [
+          "1) $60{,}305 = 60 + \\dfrac{3}{10} + \\dfrac{5}{1\\,000}$, car le chiffre des centièmes est $0$.",
+          "2) $8$ unités, $0$ dixième, $9$ centièmes, $2$ millièmes : le nombre est $8{,}092$.",
+          "3) Dans $75{,}829$, le chiffre $8$ est aux dixièmes : sa valeur est $\\dfrac{8}{10} = 0{,}8$ ; le chiffre $2$ est aux centièmes : sa valeur est $\\dfrac{2}{100} = 0{,}02$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Les temps de la course",
+        "enonce": "Lors d'une course de $100$ m à Saint-Louis, trois coureurs réalisent : Moussa $12{,}4$ s ; Fatou $12{,}40$ s ; Ibrahima $12{,}04$ s. 1) Deux coureurs ont-ils exactement le même temps ? Justifier. 2) Écrire le temps d'Ibrahima sous la forme d'un entier plus une fraction décimale. 3) Quel coureur a mis le moins de temps ?",
+        "corrige_etapes": [
+          "1) Oui : Moussa et Fatou, car $12{,}40 = 12{,}4$ : le zéro final de la partie décimale est inutile.",
+          "2) $12{,}04 = 12 + \\dfrac{4}{100}$ : il y a $0$ dixième et $4$ centièmes.",
+          "3) $12{,}04 < 12{,}4$ : Ibrahima est le plus rapide, car $4$ centièmes sont moins que $4$ dixièmes."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Le marché de Kaolack",
+        "enonce": "Au marché de Kaolack, une commerçante vend du tissu en mètres. Awa achète $2{,}50$ m, Binta $2{,}05$ m et Coumba $2{,}5$ m. 1) Supprimer les zéros inutiles dans chaque mesure. 2) Deux clientes ont-elles acheté la même longueur ? 3) Écrire $2{,}05$ comme la somme d'un entier et de fractions décimales. 4) Quel est le chiffre des centièmes de $2{,}05$ ? 5) Le mètre de tissu coûte $1\\,500$ FCFA : Awa a-t-elle payé plus de $3\\,000$ FCFA ?",
+        "corrige_etapes": [
+          "1) $2{,}50 = 2{,}5$ ; $2{,}05$ reste $2{,}05$ car le zéro est entre deux chiffres ; $2{,}5$ reste $2{,}5$.",
+          "2) Oui : Awa et Coumba ont acheté la même longueur, $2{,}5$ m. Binta a acheté moins.",
+          "3) $2{,}05 = 2 + \\dfrac{0}{10} + \\dfrac{5}{100}$, soit $2 + \\dfrac{5}{100}$. 4) Le chiffre des centièmes est $5$.",
+          "5) $2{,}5 \\times 1\\,500 = 3\\,750$ FCFA, ce qui est plus de $3\\,000$ FCFA : oui, Awa a payé plus de $3\\,000$ FCFA."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Dans $45{,}819$, quel est le chiffre des centièmes ?",
+        "options": [
+          "$8$",
+          "$1$",
+          "$9$",
+          "$4$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Après la virgule : 8 dixièmes, 1 centième, 9 millièmes."
+      },
+      {
+        "question": "Quelle écriture est égale à $030{,}450$ ?",
+        "options": [
+          "$3{,}45$",
+          "$30{,}45$",
+          "$30{,}405$",
+          "$300{,}45$"
+        ],
+        "correctIndex": 1,
+        "explanation": "On supprime le zéro tout à gauche et le zéro tout à droite, pas ceux du milieu."
+      },
+      {
+        "question": "Comment s'écrit $7 + \\dfrac{5}{100}$ ?",
+        "options": [
+          "$7{,}5$",
+          "$7{,}05$",
+          "$7{,}005$",
+          "$75$"
+        ],
+        "correctIndex": 1,
+        "explanation": "0 dixième et 5 centièmes : 7,05."
+      },
+      {
+        "question": "Quelle proposition est vraie ?",
+        "options": [
+          "Tout entier naturel est un décimal",
+          "Aucun entier n’est décimal",
+          "$2{,}05 = 2{,}5$",
+          "$3{,}04 = 3{,}4$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$15 = 15{,}0$ : $\\mathbb{N}$ est contenu dans $\\mathbb{D}$."
+      },
+      {
+        "question": "Quel est le chiffre des dizaines de $1\\,207{,}493$ ?",
+        "options": [
+          "$2$",
+          "$0$",
+          "$4$",
+          "$7$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le chiffre des dizaines est 0 : 1 207 = 1 millier, 2 centaines, 0 dizaine, 7 unités."
+      },
+      {
+        "question": "$\\dfrac{27}{100}$ s'écrit :",
+        "options": [
+          "$2{,}7$",
+          "$0{,}027$",
+          "$0{,}27$",
+          "$27{,}0$"
+        ],
+        "correctIndex": 2,
+        "explanation": "Deux zéros au dénominateur, deux chiffres après la virgule."
+      },
+      {
+        "question": "$12{,}40$ est égal à :",
+        "options": [
+          "$12{,}04$",
+          "$12{,}4$",
+          "$1{,}24$",
+          "$124$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le zéro final de la partie décimale est inutile."
+      },
+      {
+        "question": "La partie décimale de $348{,}257$ est :",
+        "options": [
+          "$348$",
+          "$0{,}257$",
+          "$257$",
+          "$0{,}348$"
+        ],
+        "correctIndex": 1,
+        "explanation": "C’est ce qui est après la virgule : 0,257."
+      },
+      {
+        "question": "$\\dfrac{9}{1\\,000}$ s'écrit :",
+        "options": [
+          "$0{,}9$",
+          "$0{,}09$",
+          "$0{,}009$",
+          "$9,000$"
+        ],
+        "correctIndex": 2,
+        "explanation": "Trois zéros : trois chiffres après la virgule."
+      },
+      {
+        "question": "Dans $26{,}4$, le chiffre $4$ est celui :",
+        "options": [
+          "des dizaines",
+          "des dixièmes",
+          "des centièmes",
+          "des unités"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le premier chiffre après la virgule est celui des dixièmes."
+      },
+      {
+        "question": "Quel zéro ne peut pas être supprimé ?",
+        "options": [
+          "$0045{,}3$ : les zéros de gauche",
+          "$12{,}400$ : les zéros de droite",
+          "$3{,}04$ : le zéro du milieu",
+          "$007$ : les zéros de gauche"
+        ],
+        "correctIndex": 2,
+        "explanation": "Un zéro à l’intérieur du nombre tient un rang et ne peut pas être supprimé."
+      }
+    ],
+    "fiche_memo": [
+      "La virgule sépare la partie entière (à gauche) de la partie décimale (à droite).",
+      "Après la virgule : dixièmes, centièmes, millièmes, de gauche à droite.",
+      "Les zéros tout à gauche de la partie entière et tout à droite de la partie décimale sont inutiles.",
+      "Un zéro à l'intérieur d'un nombre est utile : $3{,}04 \\neq 3{,}4$.",
+      "Tout entier naturel est un décimal : $15 = 15{,}0$.",
+      "Une fraction décimale a pour dénominateur $10$, $100$, $1\\,000$ : $\\dfrac{27}{100} = 0{,}27$."
+    ],
+    "lexique": [
+      {
+        "terme": "Entier naturel",
+        "definition": "Nombre servant à compter : $0, 1, 2, 3, \\dots$ ; ensemble $\\mathbb{N}$."
+      },
+      {
+        "terme": "Nombre décimal",
+        "definition": "Nombre qui s'écrit avec un nombre fini de chiffres après la virgule ; ensemble $\\mathbb{D}$."
+      },
+      {
+        "terme": "Partie entière",
+        "definition": "Ce qui est écrit avant la virgule."
+      },
+      {
+        "terme": "Partie décimale",
+        "definition": "Ce qui est écrit après la virgule."
+      },
+      {
+        "terme": "Dixième",
+        "definition": "Une part sur dix d'une unité : $0{,}1$."
+      },
+      {
+        "terme": "Centième",
+        "definition": "Une part sur cent d'une unité : $0{,}01$."
+      },
+      {
+        "terme": "Fraction décimale",
+        "definition": "Fraction dont le dénominateur est $10$, $100$, $1\\,000$, etc."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Vocabulaire",
+        "front": "Comment appelle-t-on ce qui est avant la virgule ?",
+        "back": "La partie entière."
+      },
+      {
+        "tag": "Rangs",
+        "front": "Quel est le nom du deuxième chiffre après la virgule ?",
+        "back": "Le chiffre des centièmes."
+      },
+      {
+        "tag": "Zéros",
+        "front": "Quels zéros peut-on supprimer ?",
+        "back": "Ceux tout à gauche de la partie entière et tout à droite de la partie décimale."
+      },
+      {
+        "tag": "Piège",
+        "front": "$3{,}04$ est-il égal à $3{,}4$ ?",
+        "back": "Non : le zéro du milieu est utile ; $3{,}04 < 3{,}4$."
+      },
+      {
+        "tag": "Fraction",
+        "front": "Comment écrire $\\dfrac{27}{100}$ avec une virgule ?",
+        "back": "$0{,}27$ : deux zéros, deux chiffres après la virgule."
+      },
+      {
+        "tag": "Ensemble",
+        "front": "Un entier naturel est-il un décimal ?",
+        "back": "Oui : $15 = 15{,}0$, donc $\\mathbb{N}$ est contenu dans $\\mathbb{D}$."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Activités numériques",
+    "resume_court": "Distinguer un entier naturel d’un nombre décimal, repérer la partie entière, la partie décimale et le rang de chaque chiffre, supprimer les zéros inutiles et décomposer un décimal en fractions décimales.",
+    "schemas": [
+      {
+        "id": "6e-maths-01-rangs",
+        "titre": "Les rangs d’un nombre décimal",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Tableau des rangs du nombre 348,257 : centaines, dizaines, unités, virgule, dixièmes, centièmes, millièmes\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les rangs du nombre 348,257</text>\n  <rect x=\"20\" y=\"44\" width=\"90\" height=\"70\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"65\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Centaines</text><text x=\"65\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"26\" font-weight=\"700\">3</text>\n  <rect x=\"115\" y=\"44\" width=\"90\" height=\"70\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"160\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Dizaines</text><text x=\"160\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"26\" font-weight=\"700\">4</text>\n  <rect x=\"210\" y=\"44\" width=\"90\" height=\"70\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"255\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Unités</text><text x=\"255\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"26\" font-weight=\"700\">8</text>\n  <text x=\"322\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"34\" font-weight=\"700\" fill=\"#E85D3F\">,</text>\n  <rect x=\"345\" y=\"44\" width=\"105\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"397\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Dixièmes</text><text x=\"397\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"26\" font-weight=\"700\">2</text>\n  <rect x=\"455\" y=\"44\" width=\"105\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"507\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Centièmes</text><text x=\"507\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"26\" font-weight=\"700\">5</text>\n  <rect x=\"565\" y=\"44\" width=\"105\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"617\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Millièmes</text><text x=\"617\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"26\" font-weight=\"700\">7</text>\n  <text x=\"160\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#0F172A\">partie entière : 348</text>\n  <text x=\"507\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#E85D3F\">partie décimale : 0,257</text>\n  <rect x=\"20\" y=\"165\" width=\"680\" height=\"115\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Décomposition</text>\n  <text x=\"360\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\">348,257 = 300 + 40 + 8 + 2/10 + 5/100 + 7/1000</text>\n  <text x=\"360\" y=\"246\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" fill=\"#10B981\" font-weight=\"700\">Zéros inutiles : 0348,2570 = 348,257</text>\n  <text x=\"360\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Le zéro entre deux chiffres est utile : 3,04 est différent de 3,4</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Avant la virgule : centaines, dizaines, unités. Dans $348{,}257$, la partie entière est $348$."
+          },
+          {
+            "num": 2,
+            "label": "Après la virgule : dixièmes, centièmes, millièmes. La partie décimale est $0{,}257$."
+          },
+          {
+            "num": 3,
+            "label": "Les zéros tout à gauche et tout à droite sont inutiles ; ceux du milieu sont utiles."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-maths-02-addition-decimaux",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "mathematiques",
+    "numero_chapitre": 2,
+    "titre_chapitre": "Addition de deux nombres décimaux",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Poser et effectuer l’addition de deux ou plusieurs décimaux en alignant les virgules.",
+      "Contrôler un résultat par un ordre de grandeur.",
+      "Utiliser la commutativité et l’associativité pour regrouper les termes.",
+      "Résoudre un problème concret conduisant à une addition de décimaux."
+    ],
+    "prerequis": [
+      "Écriture décimale, rangs des chiffres et zéros inutiles.",
+      "Addition posée des entiers avec retenues."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Combien font $478 + 256$ ?",
+        "options": [
+          "$724$",
+          "$734$",
+          "$634$",
+          "$744$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$478 + 256 = 734$ avec deux retenues."
+      },
+      {
+        "question": "Quel nombre est égal à $3{,}5$ ?",
+        "options": [
+          "$3{,}05$",
+          "$3{,}50$",
+          "$35{,}0$",
+          "$0{,}35$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Un zéro à droite de la partie décimale est inutile."
+      },
+      {
+        "question": "Combien font $9 + 6 + 1$ ?",
+        "options": [
+          "$15$",
+          "$16$",
+          "$17$",
+          "$14$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$9 + 6 + 1 = 16$."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Additionner des décimaux : la technique posée",
+        "introduction": [
+          "Au marché de Kaolack, Fatou achète des oignons à $1\\,250{,}5$ FCFA le lot et du poisson à $985{,}75$ FCFA, et veut connaître la dépense totale. Pour additionner des nombres à virgule, on utilise la même technique que pour les entiers, avec une précaution essentielle : l'alignement des virgules."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Aligner les virgules, ajouter des zéros",
+            "contenu": [
+              "Pour poser une addition de décimaux, on écrit les nombres l'un sous l'autre de façon que **les virgules soient dans la même colonne**. Ainsi les unités sont sous les unités, les dixièmes sous les dixièmes, les centièmes sous les centièmes. C'est cet alignement qui garantit qu'on additionne des chiffres de même rang.",
+              "Quand les deux nombres n'ont pas le même nombre de décimales, on complète le plus court avec des zéros inutiles à droite : $47{,}5$ devient $47{,}50$. Cela ne change pas sa valeur, mais cela rend la colonne des centièmes complète. On additionne ensuite comme des entiers, de la droite vers la gauche, avec les retenues, et on place la virgule dans le résultat sous celles des termes.",
+              "Exemple : $47{,}5 + 8{,}25$. On écrit $47{,}50$ au-dessus de $8{,}25$. Centièmes : $0 + 5 = 5$. Dixièmes : $5 + 2 = 7$. Unités : $7 + 8 = 15$, on pose $5$ et on retient $1$. Dizaines : $4 + 1 = 5$. Résultat : $55{,}75$."
+            ],
+            "attention": "Méthode et pièges fréquents : l'erreur la plus courante consiste à aligner les chiffres à droite comme des entiers. Pour $47{,}5 + 8{,}25$, cela revient à additionner $5$ dixièmes avec $5$ centièmes, ce qui est faux. Aligne toujours les virgules, ajoute les zéros qui manquent, puis vérifie avec un ordre de grandeur : $48 + 8 = 56$ est proche de $55{,}75$. Écris aussi un entier avec une virgule : $12 = 12{,}00$.",
+            "formules": [
+              "a + b = \\text{somme des deux nombres}, \\quad \\text{termes : } a \\text{ et } b"
+            ],
+            "tableau": {
+              "titre": "Les termes et la somme",
+              "headers": [
+                "Opération",
+                "Termes",
+                "Somme"
+              ],
+              "rows": [
+                [
+                  "$47{,}5 + 8{,}25$",
+                  "$47{,}5$ et $8{,}25$",
+                  "$55{,}75$"
+                ],
+                [
+                  "$0{,}6 + 0{,}7$",
+                  "$0{,}6$ et $0{,}7$",
+                  "$1{,}3$"
+                ],
+                [
+                  "$12 + 3{,}04$",
+                  "$12$ et $3{,}04$",
+                  "$15{,}04$"
+                ],
+                [
+                  "$9{,}99 + 0{,}01$",
+                  "$9{,}99$ et $0{,}01$",
+                  "$10$"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Contrôler par un ordre de grandeur",
+            "contenu": [
+              "Un **ordre de grandeur** est un calcul rapide fait avec des nombres arrondis, qui donne une idée du résultat. Pour $47{,}5 + 8{,}25$, on arrondit à l'unité : $48 + 8 = 56$. Le résultat posé $55{,}75$ est proche de $56$ : il est plausible. Si on avait trouvé $5{,}575$ ou $135{,}75$, l'ordre de grandeur aurait signalé l'erreur de virgule.",
+              "On peut aussi arrondir à la dizaine pour aller plus vite : $47{,}5 \\approx 50$ et $8{,}25 \\approx 10$, donc la somme est proche de $60$. Plus on arrondit, plus l'estimation est grossière, mais elle suffit à repérer une virgule mal placée ou une retenue oubliée."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6e-maths-02-addition"
+        ]
+      },
+      {
+        "titre": "Propriétés de l’addition et calcul mental",
+        "introduction": [
+          "Certaines propriétés de l'addition permettent de calculer plus vite, sans poser l'opération. Elles sont valables pour tous les décimaux."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Commutativité et associativité",
+            "contenu": [
+              "L'addition est **commutative** : on peut changer l'ordre des termes sans changer la somme, $a + b = b + a$. Ainsi $3{,}2 + 5{,}8 = 5{,}8 + 3{,}2 = 9$. Elle est aussi **associative** : pour trois termes, on peut regrouper comme on veut, $(a + b) + c = a + (b + c)$.",
+              "On utilise ces propriétés pour regrouper les nombres qui s'ajoutent facilement. Pour $2{,}7 + 4{,}3 + 1{,}6$, on regroupe $2{,}7 + 4{,}3 = 7$ puis $7 + 1{,}6 = 8{,}6$. Pour $0{,}25 + 3{,}4 + 0{,}75$, on regroupe $0{,}25 + 0{,}75 = 1$ puis $1 + 3{,}4 = 4{,}4$. Ces regroupements s'appellent des compléments : deux nombres dont la somme est un entier simple.",
+              "Le nombre $0$ est **neutre** pour l'addition : $a + 0 = a$. Ajouter $0{,}0$ ou $0{,}00$ ne change donc rien, et on retrouve la règle des zéros inutiles."
+            ],
+            "formules": [
+              "a + b = b + a",
+              "(a + b) + c = a + (b + c)"
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer en regroupant",
+                "enonce": "Calculer astucieusement $A = 2{,}7 + 4{,}3 + 1{,}6$ et $B = 0{,}25 + 3{,}4 + 0{,}75$.",
+                "etapes": [
+                  "$A$ : on regroupe les nombres dont la somme est entière, $2{,}7 + 4{,}3 = 7$, puis $7 + 1{,}6 = 8{,}6$.",
+                  "$B$ : on regroupe $0{,}25 + 0{,}75 = 1$, puis $1 + 3{,}4 = 4{,}4$."
+                ],
+                "conclusion": "$A = 8{,}6$ et $B = 4{,}4$."
+              }
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Compléments à l’entier supérieur",
+            "contenu": [
+              "Pour calculer de tête une somme comme $6{,}8 + 2{,}5$, on peut passer par l'entier : $6{,}8 + 0{,}2 = 7$, il reste $2{,}3$ à ajouter, soit $7 + 2{,}3 = 9{,}3$. On a décomposé $2{,}5 = 0{,}2 + 2{,}3$ pour atteindre un entier.",
+              "Les compléments à $1$ sont à connaître : $0{,}1 + 0{,}9$ ; $0{,}2 + 0{,}8$ ; $0{,}25 + 0{,}75$ ; $0{,}3 + 0{,}7$ valent tous $1$. Les compléments à $10$ aussi : $6{,}4 + 3{,}6 = 10$. Ils servent pour rendre la monnaie, vérifier une facture ou calculer une longueur totale."
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Problèmes d’addition",
+        "introduction": [
+          "Dans la vie courante, additionner des décimaux revient à cumuler des longueurs, des masses, des durées ou des prix. Pour un problème, on repère les quantités à cumuler, on pose l'addition et on rédige la réponse avec l'unité."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Résoudre un problème avec une addition",
+            "contenu": [
+              "À Dakar, un tailleur achète trois coupons de tissu de $2{,}35$ m, $1{,}8$ m et $0{,}95$ m. Pour connaître la longueur totale, il additionne : $2{,}35 + 1{,}80 + 0{,}95$. Les centièmes donnent $5 + 0 + 5 = 10$, on pose $0$ et on retient $1$. Les dixièmes : $3 + 8 + 9 + 1 = 21$, on pose $1$ et on retient $2$. Les unités : $2 + 1 + 0 + 2 = 5$. Résultat : $5{,}10 = 5{,}1$ m.",
+              "Pour vérifier, on arrondit : $2{,}35 \\approx 2$, $1{,}8 \\approx 2$, $0{,}95 \\approx 1$, soit $5$. Le résultat $5{,}1$ m est cohérent. On conclut par une phrase : « Le tailleur a acheté $5{,}1$ m de tissu au total. » La réponse doit toujours rappeler l'unité."
+            ],
+            "methode": {
+              "titre": "Résoudre un problème d’addition",
+              "etapes": [
+                "Repérer les quantités à cumuler et l’unité commune.",
+                "Poser l’opération en alignant les virgules et en complétant avec des zéros.",
+                "Calculer en respectant les retenues, puis placer la virgule.",
+                "Contrôler par un ordre de grandeur et rédiger la phrase réponse avec l’unité."
+              ]
+            }
+          },
+          {
+            "numero": "3.2",
+            "titre": "Additionner des mesures dans la même unité",
+            "contenu": [
+              "On ne peut additionner que des mesures exprimées dans la **même unité**. Pour additionner $1{,}5$ m et $25$ cm, on convertit d'abord : $25$ cm $= 0{,}25$ m, puis $1{,}5 + 0{,}25 = 1{,}75$ m. De même pour les durées : $1{,}5$ h n'est pas $1$ h $5$ min.",
+              "Un commerçant de Thiès vend un sac de riz de $24{,}5$ kg et un sac de mil de $12{,}75$ kg. La masse totale est $24{,}50 + 12{,}75 = 37{,}25$ kg. Si le camion ne peut porter que $40$ kg, il reste $40 - 37{,}25 = 2{,}75$ kg de place : ce type de question conduit à une soustraction, étudiée au chapitre suivant."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Poser des additions",
+        "enonce": "Poser et calculer : $A = 12{,}4 + 3{,}75$ ; $B = 0{,}68 + 0{,}7$ ; $C = 25 + 4{,}305$ ; $D = 9{,}99 + 0{,}01$.",
+        "corrige_etapes": [
+          "$A = 12{,}40 + 3{,}75 = 16{,}15$ : on ajoute un zéro à $12{,}4$ puis on aligne les virgules.",
+          "$B = 0{,}68 + 0{,}70 = 1{,}38$.",
+          "$C = 25{,}000 + 4{,}305 = 29{,}305$ ; $D = 10$ car $9{,}99 + 0{,}01 = 10{,}00$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Ordre de grandeur",
+        "enonce": "1) Donner un ordre de grandeur de $48{,}7 + 9{,}2$. 2) Calculer la somme exacte. 3) Un élève trouve $5{,}79$ : peut-il avoir raison ?",
+        "corrige_etapes": [
+          "1) On arrondit à l'unité : $49 + 9 = 58$, donc la somme est proche de $58$.",
+          "2) $48{,}7 + 9{,}2 = 57{,}9$.",
+          "3) Non : $5{,}79$ est dix fois trop petit ; l'ordre de grandeur $58$ montre que la virgule est mal placée."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calculer astucieusement",
+        "enonce": "Calculer en regroupant : $A = 2{,}7 + 4{,}3 + 1{,}6$ ; $B = 0{,}25 + 3{,}4 + 0{,}75$ ; $C = 1{,}9 + 5{,}6 + 0{,}1 + 4{,}4$.",
+        "corrige_etapes": [
+          "$A = (2{,}7 + 4{,}3) + 1{,}6 = 7 + 1{,}6 = 8{,}6$.",
+          "$B = (0{,}25 + 0{,}75) + 3{,}4 = 1 + 3{,}4 = 4{,}4$.",
+          "$C = (1{,}9 + 0{,}1) + (5{,}6 + 4{,}4) = 2 + 10 = 12$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Cases à compléter",
+        "enonce": "Trouver le nombre qui manque : $3{,}6 + \\square = 10$ ; $\\square + 0{,}85 = 1$ ; $7{,}25 + \\square = 9$. Expliquer la méthode.",
+        "corrige_etapes": [
+          "$3{,}6 + 6{,}4 = 10$ : le complément à $10$ de $3{,}6$ est $6{,}4$.",
+          "$0{,}15 + 0{,}85 = 1$ : on cherche ce qui manque à $0{,}85$ pour atteindre $1$.",
+          "$7{,}25 + 1{,}75 = 9$ : on passe à l'entier $8$ avec $0{,}75$, puis il reste $1$, soit $1{,}75$ en tout."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Le tailleur de Dakar",
+        "enonce": "Un tailleur de Dakar achète trois coupons de tissu de $2{,}35$ m, $1{,}8$ m et $0{,}95$ m. 1) Calculer la longueur totale. 2) Vérifier avec un ordre de grandeur. 3) Le patron demande $6$ m : le tissu suffit-il ?",
+        "corrige_etapes": [
+          "1) $2{,}35 + 1{,}80 + 0{,}95 = 5{,}10$, soit $5{,}1$ m.",
+          "2) $2 + 2 + 1 = 5$ : le résultat $5{,}1$ est cohérent.",
+          "3) $5{,}1 < 6$ : le tissu ne suffit pas, il manque $0{,}9$ m."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Les achats de Fatou",
+        "enonce": "Au marché de Kaolack, Fatou achète des oignons à $1\\,250{,}5$ FCFA, du poisson à $985{,}75$ FCFA et des tomates à $432{,}25$ FCFA. 1) Calculer la dépense totale. 2) Donner un ordre de grandeur pour la vérifier. 3) Elle paie avec $3\\,000$ FCFA : cela suffit-il ? 4) Calculer $0{,}6 + 0{,}7 + 0{,}4$ en regroupant.",
+        "corrige_etapes": [
+          "1) $1\\,250{,}50 + 985{,}75 + 432{,}25 = 2\\,668{,}50$ FCFA.",
+          "2) $1\\,250 + 990 + 430 = 2\\,670$ : proche de $2\\,668{,}5$, le résultat est plausible.",
+          "3) $2\\,668{,}5 < 3\\,000$ : oui, cela suffit, et il reste $331{,}5$ FCFA.",
+          "4) $0{,}6 + 0{,}4 = 1$ puis $1 + 0{,}7 = 1{,}7$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Pour poser $12{,}4 + 3{,}75$, que doit-on aligner ?",
+        "options": [
+          "Les chiffres à droite",
+          "Les virgules",
+          "Les chiffres à gauche",
+          "Rien"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les virgules sont dans la même colonne."
+      },
+      {
+        "question": "Combien vaut $12{,}4 + 3{,}75$ ?",
+        "options": [
+          "$16{,}15$",
+          "$15{,}79$",
+          "$16{,}79$",
+          "$4{,}99$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$12{,}40 + 3{,}75 = 16{,}15$."
+      },
+      {
+        "question": "Combien vaut $0{,}6 + 0{,}7$ ?",
+        "options": [
+          "$0{,}13$",
+          "$1{,}3$",
+          "$1{,}13$",
+          "$13$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$6 + 7 = 13$ dixièmes, soit $1{,}3$."
+      },
+      {
+        "question": "Combien vaut $9{,}99 + 0{,}01$ ?",
+        "options": [
+          "$9{,}100$",
+          "$10$",
+          "$9{,}1$",
+          "$1{,}0$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$99 + 1 = 100$ centièmes, soit $10$."
+      },
+      {
+        "question": "Un ordre de grandeur de $48{,}7 + 9{,}2$ est :",
+        "options": [
+          "$40$",
+          "$58$",
+          "$570$",
+          "$5{,}8$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$49 + 9 = 58$."
+      },
+      {
+        "question": "L'addition est commutative signifie :",
+        "options": [
+          "$a + b = b + a$",
+          "$a + b = a \\times b$",
+          "$a + 0 = 0$",
+          "$a + b < a$"
+        ],
+        "correctIndex": 0,
+        "explanation": "On peut échanger les termes."
+      },
+      {
+        "question": "Quel est le complément à $1$ de $0{,}35$ ?",
+        "options": [
+          "$0{,}75$",
+          "$0{,}65$",
+          "$0{,}55$",
+          "$0{,}7$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$0{,}35 + 0{,}65 = 1$."
+      },
+      {
+        "question": "$2{,}7 + 4{,}3 + 1{,}6$ vaut :",
+        "options": [
+          "$8{,}6$",
+          "$7{,}6$",
+          "$8{,}5$",
+          "$9{,}6$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$2{,}7 + 4{,}3 = 7$ puis $7 + 1{,}6 = 8{,}6$."
+      },
+      {
+        "question": "Le nombre neutre de l'addition est :",
+        "options": [
+          "$1$",
+          "$0$",
+          "$10$",
+          "$-1$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$a + 0 = a$."
+      },
+      {
+        "question": "Pour additionner $1{,}5$ m et $25$ cm, il faut d'abord :",
+        "options": [
+          "Additionner directement",
+          "Convertir en mètres",
+          "Arrondir",
+          "Retirer la virgule"
+        ],
+        "correctIndex": 1,
+        "explanation": "$25$ cm $= 0{,}25$ m."
+      },
+      {
+        "question": "Un entier comme $12$ s'écrit aussi :",
+        "options": [
+          "$1{,}2$",
+          "$12{,}00$",
+          "$0{,}12$",
+          "$120$"
+        ],
+        "correctIndex": 1,
+        "explanation": "On peut ajouter des zéros après la virgule."
+      }
+    ],
+    "fiche_memo": [
+      "On pose l’addition en alignant les virgules, en complétant par des zéros.",
+      "On additionne de la droite vers la gauche avec les retenues, puis on place la virgule.",
+      "On contrôle avec un ordre de grandeur (nombres arrondis).",
+      "Commutativité : $a + b = b + a$ ; associativité : $(a + b) + c = a + (b + c)$.",
+      "On regroupe les compléments : 0,25 + 0,75 = 1 ; 6,4 + 3,6 = 10.",
+      "On n’additionne que des mesures dans la même unité."
+    ],
+    "lexique": [
+      {
+        "terme": "Somme",
+        "definition": "Résultat d’une addition."
+      },
+      {
+        "terme": "Terme",
+        "definition": "Chacun des nombres que l’on additionne."
+      },
+      {
+        "terme": "Commutativité",
+        "definition": "Propriété $a + b = b + a$."
+      },
+      {
+        "terme": "Associativité",
+        "definition": "Propriété $(a + b) + c = a + (b + c)$."
+      },
+      {
+        "terme": "Ordre de grandeur",
+        "definition": "Valeur approchée obtenue avec des nombres arrondis."
+      },
+      {
+        "terme": "Élément neutre",
+        "definition": "Nombre $0$ : $a + 0 = a$."
+      },
+      {
+        "terme": "Complément",
+        "definition": "Nombre à ajouter pour atteindre un entier donné."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Méthode",
+        "front": "Que doit-on aligner dans une addition de décimaux ?",
+        "back": "Les virgules, dans la même colonne."
+      },
+      {
+        "tag": "Zéros",
+        "front": "Comment poser $12{,}4 + 3{,}75$ ?",
+        "back": "On écrit $12{,}40$ puis on aligne les virgules."
+      },
+      {
+        "tag": "Contrôle",
+        "front": "À quoi sert un ordre de grandeur ?",
+        "back": "À vérifier le résultat avec des nombres arrondis."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Que dit la commutativité ?",
+        "back": "$a + b = b + a$ : on peut changer l'ordre."
+      },
+      {
+        "tag": "Astuce",
+        "front": "Comment calculer $0{,}25 + 3{,}4 + 0{,}75$ ?",
+        "back": "$0{,}25 + 0{,}75 = 1$ puis $1 + 3{,}4 = 4{,}4$."
+      },
+      {
+        "tag": "Unités",
+        "front": "Peut-on additionner 1,5 m et 25 cm directement ?",
+        "back": "Non : on convertit d'abord, $25$ cm $= 0{,}25$ m."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Activités numériques",
+    "resume_court": "Poser une addition de décimaux en alignant les virgules, contrôler le résultat par un ordre de grandeur, utiliser la commutativité et l’associativité pour calculer plus vite, et résoudre des problèmes.",
+    "schemas": [
+      {
+        "id": "6e-maths-02-addition",
+        "titre": "Addition posée de décimaux",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Addition posée de 47,5 et 8,25 avec les virgules alignées dans une même colonne\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Additionner deux décimaux : aligner les virgules</text>\n  <rect x=\"40\" y=\"44\" width=\"300\" height=\"230\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"190\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Opération posée</text>\n  <text x=\"150\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"26\" font-weight=\"700\" fill=\"#0F172A\">4 7 , 5 0</text>\n  <text x=\"100\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"26\" font-weight=\"700\" fill=\"#E85D3F\">+</text>\n  <text x=\"150\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"26\" font-weight=\"700\" fill=\"#0F172A\">  8 , 2 5</text>\n  <line x1=\"95\" y1=\"164\" x2=\"300\" y2=\"164\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <text x=\"150\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"26\" font-weight=\"700\" fill=\"#10B981\">5 5 , 7 5</text>\n  <text x=\"190\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">les virgules sont dans la même colonne</text>\n  <rect x=\"370\" y=\"44\" width=\"310\" height=\"105\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"525\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Ordre de grandeur</text>\n  <text x=\"525\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\">47,5 ≈ 48 et 8,25 ≈ 8</text>\n  <text x=\"525\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#E85D3F\">48 + 8 = 56, donc le résultat ≈ 56</text>\n  <rect x=\"370\" y=\"165\" width=\"310\" height=\"109\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"525\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Propriétés</text>\n  <text x=\"525\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">a + b = b + a  (commutativité)</text>\n  <text x=\"525\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">(a + b) + c = a + (b + c)</text>\n  <text x=\"525\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">0,3 + 0,7 = 1  (compléments)</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Les virgules sont alignées dans la même colonne : $47{,}50 + 8{,}25 = 55{,}75$."
+          },
+          {
+            "num": 2,
+            "label": "On contrôle avec un ordre de grandeur : $48 + 8 = 56$."
+          },
+          {
+            "num": 3,
+            "label": "L'addition est commutative et associative ; on regroupe les compléments à un entier."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-maths-03-soustraction-decimaux",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "mathematiques",
+    "numero_chapitre": 3,
+    "titre_chapitre": "Soustraction de deux nombres décimaux",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Poser et effectuer la soustraction de deux décimaux en alignant les virgules.",
+      "Vérifier une différence par l’addition correspondante.",
+      "Calculer un reste, un écart ou une monnaie à rendre.",
+      "Distinguer a − b et b − a et connaître la condition a ≥ b."
+    ],
+    "prerequis": [
+      "Addition de deux décimaux.",
+      "Soustraction posée des entiers avec retenue.",
+      "Zéros inutiles."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Combien font $52 - 17$ ?",
+        "options": [
+          "$45$",
+          "$35$",
+          "$36$",
+          "$34$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$52 - 17 = 35$."
+      },
+      {
+        "question": "Combien font $0{,}5 + 0{,}5$ ?",
+        "options": [
+          "$0{,}10$",
+          "$1$",
+          "$0{,}25$",
+          "$10$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$5$ dixièmes $+ 5$ dixièmes $= 10$ dixièmes $= 1$."
+      },
+      {
+        "question": "$8$ est égal à :",
+        "options": [
+          "$8{,}8$",
+          "$8{,}00$",
+          "$0{,}8$",
+          "$80$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Un entier peut s’écrire avec une virgule suivie de zéros."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Reste, écart et différence",
+        "introduction": [
+          "Sur un marché de Dakar, un client donne un billet de $5\\,000$ FCFA pour un achat de $3\\,750{,}5$ FCFA. Combien le commerçant doit-il lui rendre ? Cette question conduit à une soustraction : on cherche le reste, ou l'écart entre deux nombres."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Le sens de la soustraction",
+            "contenu": [
+              "La soustraction $a - b$ se lit « $a$ moins $b$ ». Son résultat s'appelle la **différence**. Elle sert dans trois situations : calculer **ce qui reste** quand on retire une quantité, calculer **l'écart** entre deux nombres, et chercher **ce qui manque** pour passer d'un nombre à un autre.",
+              "Pour $a - b$ dans les décimaux arithmétiques, on a besoin de $a \\geq b$. On ne peut pas retirer $9$ kg de sucre d'un sac qui en contient $6$. De plus $a - b$ n'est pas égal à $b - a$ : $10 - 4 = 6$ mais $4 - 10$ n'existe pas parmi les nombres que l'on connaît en 6ème. La soustraction n'est ni commutative ni associative.",
+              "Soustraire, c'est le contraire d'additionner. Si $a - b = c$, alors $c + b = a$. C'est cette relation qui permet de **vérifier** une soustraction : on ajoute la différence au petit nombre et on doit retrouver le grand."
+            ],
+            "formules": [
+              "a - b = c \\iff c + b = a \\quad (a \\geq b)"
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Reste, écart, monnaie à rendre",
+            "contenu": [
+              "Pour un **reste**, on retire. Une corde de $12{,}5$ m dont on coupe $4{,}75$ m laisse $12{,}5 - 4{,}75 = 7{,}75$ m. Pour un **écart**, on compare deux nombres : entre $12{,}4$ s et $12{,}04$ s, l'écart est $12{,}4 - 12{,}04 = 0{,}36$ s. Pour une **monnaie**, on cherche ce qui manque pour atteindre la somme donnée : un billet de $5\\,000$ FCFA pour $3\\,750{,}5$ FCFA fait $5\\,000 - 3\\,750{,}5 = 1\\,249{,}5$ FCFA à rendre.",
+              "Dans chaque cas, c'est la même opération, mais le contexte change la phrase de réponse : « il reste », « l'écart est de » ou « on doit rendre ». Une bonne phrase de réponse reprend les mots de la question et ajoute l'unité."
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "La technique posée et la vérification",
+        "introduction": [
+          "Comme pour l'addition, on aligne les virgules. La différence est qu'on doit savoir retirer un chiffre plus grand d'un chiffre plus petit, ce qui demande de faire une retenue."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Poser et effectuer une soustraction",
+            "contenu": [
+              "Pour calculer $40 - 17{,}35$, on écrit $40$ sous la forme $40{,}00$ pour avoir le même nombre de décimales, puis on aligne les virgules : $40{,}00$ au-dessus de $17{,}35$. On soustrait de la droite vers la gauche. Centièmes : $0 - 5$ est impossible, on emprunte, et on calcule $10 - 5 = 5$. Dixièmes : $0 - 3 - 1$ (retenue) est impossible, on emprunte à nouveau et on calcule $10 - 4 = 6$. Unités : $0 - 7 - 1$, on emprunte et on calcule $10 - 8 = 2$. Dizaines : $4 - 1 - 1 = 2$. Résultat : $22{,}65$.",
+              "On place la virgule du résultat dans la colonne des virgules. Les retenues sont les mêmes que pour les entiers : si l'on augmente le chiffre du haut de $10$, on augmente aussi le chiffre du bas, à gauche, de $1$. On peut aussi utiliser la méthode de la compensation, qui consiste à ajouter la même quantité aux deux nombres sans changer l'écart.",
+              "On commence toujours par comparer les deux nombres : le plus grand va en haut. Si on s'aperçoit qu'on devrait faire $17{,}35 - 40$, c'est qu'on s'est trompé de sens, ou que le problème n'a pas de solution parmi les décimaux arithmétiques."
+            ],
+            "attention": "Méthode et pièges fréquents : quand le chiffre du haut est plus petit que celui du bas, ne retourne pas la soustraction en écrivant $0 - 5 = 5$ : il faut emprunter une dizaine. Pour $5 - 0{,}08$, écris $5{,}00$ et aligne les virgules, sinon tu retires $8$ unités au lieu de $8$ centièmes. Vérifie toujours en ajoutant : $4{,}92 + 0{,}08 = 5$.",
+            "tableau": {
+              "titre": "Quelques soustractions posées",
+              "headers": [
+                "Opération",
+                "Pose",
+                "Résultat"
+              ],
+              "rows": [
+                [
+                  "$40 - 17{,}35$",
+                  "$40{,}00 - 17{,}35$",
+                  "$22{,}65$"
+                ],
+                [
+                  "$12{,}5 - 4{,}75$",
+                  "$12{,}50 - 4{,}75$",
+                  "$7{,}75$"
+                ],
+                [
+                  "$5 - 0{,}08$",
+                  "$5{,}00 - 0{,}08$",
+                  "$4{,}92$"
+                ],
+                [
+                  "$10{,}2 - 9{,}99$",
+                  "$10{,}20 - 9{,}99$",
+                  "$0{,}21$"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Vérifier une soustraction",
+            "contenu": [
+              "Deux contrôles existent. Le premier est l'**ordre de grandeur** : $40 - 17{,}35 \\approx 40 - 17 = 23$, proche de $22{,}65$. Le second est la **preuve par l'addition** : on ajoute la différence au nombre retiré, $22{,}65 + 17{,}35 = 40{,}00$, et on retrouve le nombre de départ. Si le résultat n'est pas retrouvé, on s'est trompé quelque part.",
+              "Cette preuve est très utile en situation de monnaie : un commerçant qui rend $1\\,249{,}5$ FCFA sur un billet de $5\\,000$ FCFA vérifie que $3\\,750{,}5 + 1\\,249{,}5 = 5\\,000$. Il compte ainsi en partant du prix pour arriver au billet, en additionnant la monnaie rendue."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer et vérifier",
+                "enonce": "Calculer $12{,}5 - 4{,}75$ puis vérifier le résultat par l'addition.",
+                "etapes": [
+                  "On écrit $12{,}50 - 4{,}75$ et on aligne les virgules.",
+                  "Centièmes : $0 - 5$, on emprunte : $10 - 5 = 5$. Dixièmes : $5 - 1 - 7$, on emprunte : $15 - 8 = 7$. Unités : $2 - 1 - 4$, on emprunte : $12 - 5 = 7$. Dizaines : $1 - 1 = 0$. Résultat : $7{,}75$.",
+                  "Preuve : $7{,}75 + 4{,}75 = 12{,}50$, ce qui est bien $12{,}5$."
+                ],
+                "conclusion": "$12{,}5 - 4{,}75 = 7{,}75$."
+              }
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6e-maths-03-soustraction"
+        ]
+      },
+      {
+        "titre": "Calcul mental et problèmes",
+        "introduction": [
+          "Savoir soustraire de tête fait gagner beaucoup de temps. On s'appuie sur la relation entre addition et soustraction, et sur le passage par les entiers."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Soustraire de tête",
+            "contenu": [
+              "Pour $10 - 3{,}6$, on cherche ce qu'il faut ajouter à $3{,}6$ pour atteindre $10$ : $3{,}6 + 6{,}4 = 10$, donc $10 - 3{,}6 = 6{,}4$. Pour $7{,}2 - 2{,}9$, on peut retirer $3$ puis rajouter $0{,}1$ : $7{,}2 - 3 = 4{,}2$ puis $4{,}2 + 0{,}1 = 4{,}3$. On retire un nombre un peu trop grand, puis on corrige.",
+              "On peut aussi compter en avançant : de $2{,}9$ à $3$, il y a $0{,}1$, et de $3$ à $7{,}2$, il y a $4{,}2$. L'écart total est $0{,}1 + 4{,}2 = 4{,}3$. Cette méthode, qu'utilisent les commerçants pour rendre la monnaie, est efficace quand les deux nombres sont proches."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Résoudre un problème avec une soustraction",
+            "contenu": [
+              "À Dakar, un client paie $3\\,750{,}5$ FCFA avec un billet de $5\\,000$ FCFA. La monnaie rendue est $5\\,000{,}0 - 3\\,750{,}5 = 1\\,249{,}5$ FCFA. Un autre exemple : un réservoir de $120{,}5$ L perd $18{,}75$ L par fuite ; il reste $120{,}50 - 18{,}75 = 101{,}75$ L.",
+              "Pour un problème d'écart, on soustrait le petit du grand : un puits de Kaolack a une profondeur de $27{,}4$ m et un autre de $19{,}85$ m, l'écart de profondeur est $27{,}40 - 19{,}85 = 7{,}55$ m. On termine toujours par une phrase réponse avec l'unité, et on vérifie avec une addition."
+            ],
+            "methode": {
+              "titre": "Résoudre un problème de soustraction",
+              "etapes": [
+                "Repérer le grand nombre, le petit nombre et ce que l’on cherche : reste, écart ou monnaie.",
+                "Poser l’opération en alignant les virgules et en complétant avec des zéros.",
+                "Effectuer en faisant les retenues, puis vérifier par l’addition.",
+                "Rédiger la phrase réponse avec l’unité."
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Poser des soustractions",
+        "enonce": "Poser et calculer : $A = 12{,}5 - 4{,}75$ ; $B = 40 - 17{,}35$ ; $C = 5 - 0{,}08$ ; $D = 10{,}2 - 9{,}99$.",
+        "corrige_etapes": [
+          "$A = 12{,}50 - 4{,}75 = 7{,}75$ ; $B = 40{,}00 - 17{,}35 = 22{,}65$.",
+          "$C = 5{,}00 - 0{,}08 = 4{,}92$ : on aligne les virgules, $8$ centièmes et non $8$ unités.",
+          "$D = 10{,}20 - 9{,}99 = 0{,}21$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Vérifier par l’addition",
+        "enonce": "Un élève trouve $63{,}4 - 28{,}75 = 34{,}65$. 1) Vérifier son résultat avec l'addition. 2) Donner un ordre de grandeur.",
+        "corrige_etapes": [
+          "1) $34{,}65 + 28{,}75 = 63{,}40$ : on retrouve $63{,}4$, donc le résultat est exact.",
+          "2) $63 - 29 = 34$ : proche de $34{,}65$, ce qui confirme le calcul."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Cases à compléter",
+        "enonce": "Trouver le nombre qui manque : $10 - \\square = 3{,}6$ ; $\\square - 2{,}5 = 4{,}75$ ; $7{,}2 - \\square = 4{,}3$.",
+        "corrige_etapes": [
+          "$10 - 6{,}4 = 3{,}6$ : le manquant est $10 - 3{,}6 = 6{,}4$.",
+          "$7{,}25 - 2{,}5 = 4{,}75$ : on additionne $4{,}75 + 2{,}5 = 7{,}25$.",
+          "$7{,}2 - 2{,}9 = 4{,}3$ : on calcule $7{,}2 - 4{,}3 = 2{,}9$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "La monnaie à rendre",
+        "enonce": "Un client de Dakar paie un achat de $3\\,750{,}5$ FCFA avec un billet de $5\\,000$ FCFA. 1) Quelle monnaie doit-on lui rendre ? 2) Vérifier par l'addition. 3) S'il achète aussi un objet à $1\\,300$ FCFA, la monnaie suffit-elle à le payer ?",
+        "corrige_etapes": [
+          "1) $5\\,000 - 3\\,750{,}5 = 1\\,249{,}5$ FCFA.",
+          "2) $3\\,750{,}5 + 1\\,249{,}5 = 5\\,000$ : le calcul est exact.",
+          "3) $1\\,249{,}5 < 1\\,300$ : la monnaie ne suffit pas, il manque $50{,}5$ FCFA."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Les deux puits",
+        "enonce": "À Kaolack, un puits a une profondeur de $27{,}4$ m et un autre de $19{,}85$ m. 1) Calculer l'écart de profondeur. 2) On bouche $3{,}5$ m du premier puits : quelle est sa nouvelle profondeur ? 3) Quel est alors le plus profond des deux ?",
+        "corrige_etapes": [
+          "1) $27{,}40 - 19{,}85 = 7{,}55$ m.",
+          "2) $27{,}4 - 3{,}5 = 23{,}9$ m.",
+          "3) $23{,}9 > 19{,}85$ : le premier puits reste le plus profond, avec $4{,}05$ m de plus."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Le réservoir qui fuit",
+        "enonce": "Un réservoir contient $120{,}5$ L d'eau. Il perd $18{,}75$ L par une fuite, puis on y verse $30{,}25$ L. 1) Quelle quantité reste-t-il après la fuite ? 2) Quelle quantité contient-il après l'ajout ? 3) Sa capacité est de $150$ L : combien de litres peut-on encore verser ? 4) Calculer $10 - 3{,}6$ de tête et expliquer.",
+        "corrige_etapes": [
+          "1) $120{,}50 - 18{,}75 = 101{,}75$ L restent après la fuite.",
+          "2) $101{,}75 + 30{,}25 = 132$ L après l'ajout.",
+          "3) $150 - 132 = 18$ L peuvent encore être versés.",
+          "4) $3{,}6 + 6{,}4 = 10$ donc $10 - 3{,}6 = 6{,}4$ : on cherche le complément à $10$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Le résultat d'une soustraction s'appelle :",
+        "options": [
+          "la somme",
+          "la différence",
+          "le produit",
+          "le quotient"
+        ],
+        "correctIndex": 1,
+        "explanation": "a − b est la différence."
+      },
+      {
+        "question": "Combien vaut $12{,}5 - 4{,}75$ ?",
+        "options": [
+          "$8{,}25$",
+          "$7{,}75$",
+          "$7{,}25$",
+          "$8{,}75$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$12{,}50 - 4{,}75 = 7{,}75$."
+      },
+      {
+        "question": "Combien vaut $5 - 0{,}08$ ?",
+        "options": [
+          "$4{,}92$",
+          "$4{,}2$",
+          "$5{,}08$",
+          "$4{,}98$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$5{,}00 - 0{,}08 = 4{,}92$."
+      },
+      {
+        "question": "Si $a - b = c$, alors :",
+        "options": [
+          "$c + b = a$",
+          "$c - b = a$",
+          "$c \\times b = a$",
+          "$a + b = c$"
+        ],
+        "correctIndex": 0,
+        "explanation": "On vérifie une soustraction par l’addition."
+      },
+      {
+        "question": "$10 - 3{,}6$ vaut :",
+        "options": [
+          "$7{,}4$",
+          "$6{,}4$",
+          "$6{,}6$",
+          "$7{,}6$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$3{,}6 + 6{,}4 = 10$."
+      },
+      {
+        "question": "La soustraction est-elle commutative ?",
+        "options": [
+          "Oui toujours",
+          "Non",
+          "Seulement pour les décimaux",
+          "Seulement pour 0"
+        ],
+        "correctIndex": 1,
+        "explanation": "$10 - 4 \\neq 4 - 10$."
+      },
+      {
+        "question": "Pour $40 - 17{,}35$, on écrit $40$ sous la forme :",
+        "options": [
+          "$40{,}0$",
+          "$40{,}00$",
+          "$4{,}00$",
+          "$400$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Il faut deux décimales pour aligner avec 17,35."
+      },
+      {
+        "question": "Un billet de $5\\,000$ FCFA pour $3\\,750{,}5$ FCFA : monnaie rendue ?",
+        "options": [
+          "$1\\,249{,}5$",
+          "$1\\,250{,}5$",
+          "$2\\,249{,}5$",
+          "$1\\,350{,}5$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$5\\,000 - 3\\,750{,}5 = 1\\,249{,}5$."
+      },
+      {
+        "question": "Un ordre de grandeur de $63{,}4 - 28{,}75$ est :",
+        "options": [
+          "$90$",
+          "$35$",
+          "$20$",
+          "$350$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$63 - 29 = 34$, proche de $35$."
+      },
+      {
+        "question": "L'écart entre $12{,}4$ et $12{,}04$ est :",
+        "options": [
+          "$0{,}36$",
+          "$0{,}4$",
+          "$0{,}04$",
+          "$24{,}44$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$12{,}40 - 12{,}04 = 0{,}36$."
+      },
+      {
+        "question": "Dans $a - b$ avec les décimaux de 6ème, il faut :",
+        "options": [
+          "$a \\geq b$",
+          "$a \\leq b$",
+          "$a = b$",
+          "rien"
+        ],
+        "correctIndex": 0,
+        "explanation": "On ne retire pas un nombre plus grand que celui de départ."
+      }
+    ],
+    "fiche_memo": [
+      "La différence a − b est le résultat de la soustraction ; il faut a ≥ b.",
+      "On pose en alignant les virgules et en complétant avec des zéros.",
+      "On soustrait de la droite vers la gauche, en empruntant quand le chiffre du haut est plus petit.",
+      "Preuve par l'addition : si $a - b = c$ alors $c + b = a$.",
+      "La soustraction n’est ni commutative ni associative.",
+      "Reste, écart, monnaie : même opération, phrases de réponse différentes."
+    ],
+    "lexique": [
+      {
+        "terme": "Différence",
+        "definition": "Résultat d’une soustraction."
+      },
+      {
+        "terme": "Reste",
+        "definition": "Ce qui demeure après avoir retiré une quantité."
+      },
+      {
+        "terme": "Écart",
+        "definition": "Distance entre deux nombres ; on soustrait le petit du grand."
+      },
+      {
+        "terme": "Emprunt",
+        "definition": "Retenue faite quand le chiffre du haut est plus petit que celui du bas."
+      },
+      {
+        "terme": "Preuve",
+        "definition": "Vérification d’un calcul par l’opération inverse."
+      },
+      {
+        "terme": "Complément",
+        "definition": "Ce qu’il faut ajouter pour atteindre un nombre donné."
+      },
+      {
+        "terme": "Monnaie",
+        "definition": "Somme rendue après un paiement."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Comment s’appelle le résultat d’une soustraction ?",
+        "back": "La différence."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Que fait-on avant de poser 40 − 17,35 ?",
+        "back": "On écrit $40{,}00$ pour aligner les virgules."
+      },
+      {
+        "tag": "Preuve",
+        "front": "Comment vérifier a − b = c ?",
+        "back": "En calculant $c + b$ : on doit retrouver $a$."
+      },
+      {
+        "tag": "Propriété",
+        "front": "a − b est-il égal à b − a ?",
+        "back": "Non, la soustraction n’est pas commutative."
+      },
+      {
+        "tag": "Astuce",
+        "front": "Comment calculer $10 - 3{,}6$ de tête ?",
+        "back": "On cherche le complément : $3{,}6 + 6{,}4 = 10$, donc $6{,}4$."
+      },
+      {
+        "tag": "Contexte",
+        "front": "Que cherche-t-on en rendant la monnaie ?",
+        "back": "Ce qu’il manque au prix pour atteindre le billet donné."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Activités numériques",
+    "resume_court": "Poser une soustraction de décimaux en alignant les virgules, effectuer les retenues, vérifier par l’addition et résoudre des problèmes de reste, d’écart et de monnaie.",
+    "schemas": [
+      {
+        "id": "6e-maths-03-soustraction",
+        "titre": "Soustraction posée de décimaux",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Soustraction posée de 40 moins 17,35 avec les virgules alignées et la vérification par l’addition\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Soustraire deux décimaux : aligner, emprunter, vérifier</text>\n  <rect x=\"40\" y=\"44\" width=\"300\" height=\"230\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"190\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Opération posée</text>\n  <text x=\"150\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"26\" font-weight=\"700\">4 0 , 0 0</text>\n  <text x=\"100\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"26\" font-weight=\"700\" fill=\"#E85D3F\">−</text>\n  <text x=\"150\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"26\" font-weight=\"700\">1 7 , 3 5</text>\n  <line x1=\"95\" y1=\"164\" x2=\"300\" y2=\"164\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <text x=\"150\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"26\" font-weight=\"700\" fill=\"#10B981\">2 2 , 6 5</text>\n  <text x=\"190\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">on complète 40 par ,00 pour aligner</text>\n  <rect x=\"370\" y=\"44\" width=\"310\" height=\"105\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"525\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Vérification par l’addition</text>\n  <text x=\"525\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"14\" font-weight=\"700\" fill=\"#10B981\">22,65 + 17,35 = 40,00</text>\n  <text x=\"525\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">différence + petit nombre = grand nombre</text>\n  <rect x=\"370\" y=\"165\" width=\"310\" height=\"109\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"525\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Écart et reste</text>\n  <text x=\"525\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">a − b : on retire b de a (a ≥ b)</text>\n  <text x=\"525\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">a − b ≠ b − a</text>\n  <text x=\"525\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">40 − 17,35 : reste ou écart</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "On écrit $40$ sous la forme $40{,}00$ et on aligne les virgules : $40{,}00 - 17{,}35 = 22{,}65$."
+          },
+          {
+            "num": 2,
+            "label": "Preuve par l'addition : $22{,}65 + 17{,}35 = 40{,}00$."
+          },
+          {
+            "num": 3,
+            "label": "$a - b \\neq b - a$ ; on soustrait toujours le plus petit du plus grand."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-maths-04-rangement-decimaux",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "mathematiques",
+    "numero_chapitre": 4,
+    "titre_chapitre": "Rangement des nombres décimaux arithmétiques",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Comparer deux nombres décimaux avec les symboles <, > et =.",
+      "Ranger plusieurs décimaux dans l’ordre croissant ou décroissant.",
+      "Placer des décimaux sur une droite graduée.",
+      "Encadrer un décimal à l’unité, au dixième, au centième et intercaler un nombre entre deux décimaux."
+    ],
+    "prerequis": [
+      "Écriture décimale et rangs des chiffres.",
+      "Zéros inutiles.",
+      "Comparaison des nombres entiers."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel est le plus grand : $387$ ou $93$ ?",
+        "options": [
+          "$93$",
+          "$387$",
+          "égaux",
+          "on ne sait pas"
+        ],
+        "correctIndex": 1,
+        "explanation": "Plus de chiffres signifie plus grand pour les entiers."
+      },
+      {
+        "question": "$2{,}50$ est égal à :",
+        "options": [
+          "$2{,}05$",
+          "$2{,}5$",
+          "$25$",
+          "$0{,}25$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le zéro final est inutile."
+      },
+      {
+        "question": "Dans $7{,}38$, quel est le chiffre des dixièmes ?",
+        "options": [
+          "$7$",
+          "$3$",
+          "$8$",
+          "$0$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Premier chiffre après la virgule."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Comparer deux nombres décimaux",
+        "introduction": [
+          "À la course de $100$ m d'un tournoi à Saint-Louis, trois élèves terminent en $12{,}4$ s, $12{,}04$ s et $12{,}39$ s. Qui a gagné ? Pour répondre, il faut savoir comparer des décimaux. Attention : un nombre n'est pas plus grand parce qu'il a plus de chiffres après la virgule."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les symboles de comparaison",
+            "contenu": [
+              "Pour comparer deux nombres, on utilise trois symboles. Le symbole $=$ signifie « est égal à ». Le symbole $<$ signifie « est strictement inférieur à » : $2{,}4 < 2{,}7$. Le symbole $>$ signifie « est strictement supérieur à » : $2{,}7 > 2{,}4$. La pointe du symbole est toujours tournée vers le plus petit nombre.",
+              "Ranger des nombres dans l'**ordre croissant**, c'est les écrire du plus petit au plus grand. Les ranger dans l'**ordre décroissant**, c'est les écrire du plus grand au plus petit. Pour un classement de course, le meilleur est celui qui a le **plus petit** temps."
+            ],
+            "formules": [
+              "a < b \\iff b > a"
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "La méthode de comparaison",
+            "contenu": [
+              "Pour comparer deux décimaux, on suit quatre étapes. On compare d'abord les **parties entières** : le nombre dont la partie entière est la plus grande est le plus grand. Si elles sont égales, on compare les **dixièmes**. S'ils sont égaux, on compare les **centièmes**, puis les **millièmes**, et ainsi de suite jusqu'à trouver un rang où les chiffres diffèrent.",
+              "Pour appliquer la méthode sans erreur, on écrit les deux nombres avec le **même nombre de décimales** en ajoutant des zéros inutiles : $12{,}4$ devient $12{,}40$. On compare alors $12{,}40$ et $12{,}04$ et $12{,}39$ comme des entiers qui ont chacun deux chiffres après la virgule : $1\\,240$, $1\\,204$ et $1\\,239$. L'ordre croissant est $12{,}04 < 12{,}39 < 12{,}40$.",
+              "Le gagnant de la course est donc celui qui a mis $12{,}04$ s, puis vient $12{,}39$ s et enfin $12{,}4$ s. La longueur de l'écriture n'a aucune importance : $12{,}4$ est le plus grand des trois alors qu'il est le plus court à écrire."
+            ],
+            "attention": "Méthode et pièges fréquents : ne dis jamais que $3{,}69$ est plus grand que $3{,}7$ parce que $69 > 7$. Les chiffres après la virgule ne forment pas un entier : on compare rang par rang. Écris les deux nombres avec le même nombre de décimales ($3{,}69$ et $3{,}70$) puis compare. Retiens aussi que $0{,}09 < 0{,}1$ : $9$ centièmes sont moins que $1$ dixième.",
+            "tableau": {
+              "titre": "Comparer deux décimaux",
+              "headers": [
+                "Nombres",
+                "Rang qui décide",
+                "Conclusion"
+              ],
+              "rows": [
+                [
+                  "$12{,}4$ et $12{,}04$",
+                  "dixièmes : 4 et 0",
+                  "$12{,}4 > 12{,}04$"
+                ],
+                [
+                  "$3{,}7$ et $3{,}69$",
+                  "dixièmes : 7 et 6",
+                  "$3{,}7 > 3{,}69$"
+                ],
+                [
+                  "$5{,}20$ et $5{,}2$",
+                  "aucun, égaux",
+                  "$5{,}20 = 5{,}2$"
+                ],
+                [
+                  "$0{,}09$ et $0{,}1$",
+                  "dixièmes : 0 et 1",
+                  "$0{,}09 < 0{,}1$"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Ranger plusieurs nombres et les placer sur une droite",
+        "introduction": [
+          "Quand on a plus de deux nombres, on les écrit tous avec le même nombre de décimales, on les compare, puis on les range. La droite graduée donne une image : le plus grand est le plus à droite."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Ranger dans l’ordre croissant ou décroissant",
+            "contenu": [
+              "Pour ranger $3{,}5$ ; $3{,}05$ ; $3{,}55$ ; $0{,}9$ ; $3{,}5$ dans l'ordre croissant, on écrit les nombres avec deux décimales : $3{,}50$ ; $3{,}05$ ; $3{,}55$ ; $0{,}90$ ; $3{,}50$. Le plus petit est $0{,}90$. Ensuite viennent $3{,}05$ puis $3{,}50$ (deux fois) et enfin $3{,}55$. Ordre croissant : $0{,}9 < 3{,}05 < 3{,}5 = 3{,}5 < 3{,}55$.",
+              "Dans l'ordre décroissant, on renverse la liste : $3{,}55 > 3{,}5 > 3{,}05 > 0{,}9$. Pour un tableau de prix au marché de Kaolack, on range souvent du moins cher au plus cher : c'est l'ordre croissant des prix."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Ranger des temps de course",
+                "enonce": "Ranger du plus rapide au moins rapide les temps $12{,}4$ ; $12{,}04$ ; $12{,}39$ ; $12{,}40$ ; $11{,}9$ (en secondes).",
+                "etapes": [
+                  "On écrit avec deux décimales : $12{,}40$ ; $12{,}04$ ; $12{,}39$ ; $12{,}40$ ; $11{,}90$.",
+                  "On compare d'abord les parties entières : $11{,}90$ est le plus petit, car $11 < 12$.",
+                  "Puis $12{,}04 < 12{,}39 < 12{,}40$, avec deux temps égaux à $12{,}40$."
+                ],
+                "conclusion": "Du plus rapide au moins rapide : $11{,}9 < 12{,}04 < 12{,}39 < 12{,}4 = 12{,}40$."
+              }
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "La droite graduée",
+            "contenu": [
+              "Sur une droite graduée, chaque nombre correspond à un point. Plus un nombre est grand, plus son point est à droite. Pour placer des décimaux, on choisit une unité de longueur, par exemple $10$ divisions entre $2$ et $3$ : chaque division vaut un dixième, $0{,}1$. Le point d'abscisse $2{,}4$ est à la quatrième division après $2$.",
+              "Pour placer $2{,}55$, on partage l'intervalle entre $2{,}5$ et $2{,}6$ en dix parties, chacune valant un centième : $2{,}55$ est au milieu. On lit un nombre en regardant combien de divisions sépare le point d'un repère entier connu. Sur le schéma, les points $2{,}4$, $2{,}55$ et $2{,}7$ sont dans l'ordre croissant de gauche à droite."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6e-maths-04-rangement"
+        ]
+      },
+      {
+        "titre": "Encadrer et intercaler",
+        "introduction": [
+          "Encadrer un nombre, c'est trouver deux nombres, un plus petit et un plus grand, entre lesquels il se trouve. Intercaler, c'est trouver un nombre situé entre deux autres."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Encadrer un décimal",
+            "contenu": [
+              "Encadrer $7{,}382$ **à l'unité**, c'est donner les deux entiers consécutifs qui l'entourent : $7 < 7{,}382 < 8$. L'encadrer **au dixième**, c'est donner deux multiples de $0{,}1$ consécutifs : $7{,}3 < 7{,}382 < 7{,}4$. L'encadrer **au centième** : $7{,}38 < 7{,}382 < 7{,}39$.",
+              "L'amplitude de l'encadrement est la différence entre ses deux bornes : $1$ à l'unité, $0{,}1$ au dixième, $0{,}01$ au centième. Plus on encadre finement, plus on connaît précisément le nombre. Pour un trajet de $70{,}43$ km relevé au compteur d'un car entre Dakar et Thiès, on peut dire qu'il est entre $70$ et $71$ km, ou entre $70{,}4$ et $70{,}5$ km."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Intercaler un nombre",
+            "contenu": [
+              "Entre deux décimaux différents, on peut toujours en intercaler un autre. Entre $2{,}4$ et $2{,}5$, on peut placer $2{,}45$ : en effet $2{,}40 < 2{,}45 < 2{,}50$. Pour en trouver, on ajoute une décimale à chaque nombre : $2{,}400$ et $2{,}500$, et on prend un nombre entre les deux, comme $2{,}437$ ou $2{,}491$.",
+              "Il n'y a donc **pas de nombre décimal « suivant »** : entre deux décimaux, il y en a une infinité, alors qu'un entier a toujours un suivant, l'entier qui vient juste après. Cette différence est importante : $2{,}4$ n'est pas « juste avant » $2{,}5$, ni $2{,}49$ « juste avant » $2{,}5$."
+            ],
+            "methode": {
+              "titre": "Ranger, encadrer ou intercaler un décimal",
+              "etapes": [
+                "Écrire tous les nombres avec le même nombre de décimales en ajoutant des zéros inutiles.",
+                "Comparer rang par rang, en partant de la partie entière puis des dixièmes.",
+                "Placer le signe < ou > et ranger la liste.",
+                "Pour encadrer, garder le nombre de décimales demandé et ajouter une unité de ce rang à la borne inférieure."
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Comparer",
+        "enonce": "Comparer avec $<$, $>$ ou $=$ : $12{,}4 \\; \\square \\; 12{,}04$ ; $3{,}7 \\; \\square \\; 3{,}69$ ; $5{,}20 \\; \\square \\; 5{,}2$ ; $0{,}09 \\; \\square \\; 0{,}1$.",
+        "corrige_etapes": [
+          "$12{,}4 > 12{,}04$ : aux dixièmes, $4 > 0$.",
+          "$3{,}7 > 3{,}69$ : on écrit $3{,}70$ et $3{,}69$ ; $70 > 69$ centièmes.",
+          "$5{,}20 = 5{,}2$ car le zéro final est inutile ; $0{,}09 < 0{,}1$ car $9$ centièmes sont moins que $10$ centièmes."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Ranger",
+        "enonce": "Ranger dans l'ordre croissant : $3{,}5$ ; $3{,}05$ ; $3{,}55$ ; $0{,}9$ ; $3{,}5$. Puis dans l'ordre décroissant : $4{,}1$ ; $4{,}01$ ; $4{,}11$ ; $4{,}0$.",
+        "corrige_etapes": [
+          "Avec deux décimales : $3{,}50$ ; $3{,}05$ ; $3{,}55$ ; $0{,}90$ ; $3{,}50$. Croissant : $0{,}9 < 3{,}05 < 3{,}5 = 3{,}5 < 3{,}55$.",
+          "Avec deux décimales : $4{,}10$ ; $4{,}01$ ; $4{,}11$ ; $4{,}00$.",
+          "Décroissant : $4{,}11 > 4{,}1 > 4{,}01 > 4{,}0$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Encadrer",
+        "enonce": "Encadrer $7{,}382$ à l'unité, au dixième et au centième. Donner l'amplitude de chaque encadrement.",
+        "corrige_etapes": [
+          "À l'unité : $7 < 7{,}382 < 8$, amplitude $1$.",
+          "Au dixième : $7{,}3 < 7{,}382 < 7{,}4$, amplitude $0{,}1$.",
+          "Au centième : $7{,}38 < 7{,}382 < 7{,}39$, amplitude $0{,}01$ ; plus l'encadrement est fin, plus il est précis."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Intercaler",
+        "enonce": "1) Donner un nombre entre $2{,}4$ et $2{,}5$. 2) Donner trois nombres entre $0{,}7$ et $0{,}71$. 3) Existe-t-il un décimal juste après $2{,}4$ ? Justifier.",
+        "corrige_etapes": [
+          "1) $2{,}45$ convient : $2{,}40 < 2{,}45 < 2{,}50$.",
+          "2) On écrit $0{,}700$ et $0{,}710$ : $0{,}703$, $0{,}705$ et $0{,}709$ conviennent.",
+          "3) Non : entre deux décimaux différents on peut toujours en intercaler un autre ; il n'existe pas de décimal « suivant »."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "La course de Saint-Louis",
+        "enonce": "Cinq élèves réalisent au $100$ m : Moussa $12{,}4$ s ; Fatou $12{,}04$ s ; Ibrahima $12{,}39$ s ; Awa $11{,}9$ s ; Binta $12{,}40$ s. 1) Écrire tous les temps avec deux décimales. 2) Établir le classement du premier au dernier. 3) Quels élèves ont le même temps ?",
+        "corrige_etapes": [
+          "1) $12{,}40$ ; $12{,}04$ ; $12{,}39$ ; $11{,}90$ ; $12{,}40$.",
+          "2) Le plus petit temps gagne : Awa ($11{,}9$), Fatou ($12{,}04$), Ibrahima ($12{,}39$), puis Moussa et Binta.",
+          "3) Moussa et Binta ont le même temps, $12{,}4$ s, car $12{,}40 = 12{,}4$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Les prix du marché de Kaolack",
+        "enonce": "Au marché de Kaolack, le kilogramme de tomates coûte $850{,}5$ FCFA, celui d'oignons $795{,}25$ FCFA, de poisson $2\\,150$ FCFA et de piment $850{,}05$ FCFA. 1) Ranger ces prix du moins cher au plus cher. 2) Encadrer le prix du piment à l'unité et au dixième. 3) Intercaler un prix entre le piment et les tomates. 4) Quel produit est le plus cher ? le moins cher ?",
+        "corrige_etapes": [
+          "1) Avec deux décimales : $850{,}50$ ; $795{,}25$ ; $2\\,150{,}00$ ; $850{,}05$. Ordre croissant : $795{,}25 < 850{,}05 < 850{,}5 < 2\\,150$.",
+          "2) À l'unité : $850 < 850{,}05 < 851$ ; au dixième : $850 < 850{,}05 < 850{,}1$, car $850{,}05$ est entre $850{,}0$ et $850{,}1$.",
+          "3) Entre $850{,}05$ et $850{,}50$, par exemple $850{,}3$ convient.",
+          "4) Le plus cher est le poisson ($2\\,150$ FCFA) ; le moins cher est l'oignon ($795{,}25$ FCFA)."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quel nombre est le plus grand ?",
+        "options": [
+          "$3{,}69$",
+          "$3{,}7$",
+          "$3{,}6$",
+          "$3{,}09$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$3{,}70 > 3{,}69$."
+      },
+      {
+        "question": "$12{,}4$ comparé à $12{,}04$ :",
+        "options": [
+          "$12{,}4 < 12{,}04$",
+          "$12{,}4 > 12{,}04$",
+          "$12{,}4 = 12{,}04$",
+          "on ne peut pas dire"
+        ],
+        "correctIndex": 1,
+        "explanation": "Aux dixièmes : 4 > 0."
+      },
+      {
+        "question": "Quelle égalité est vraie ?",
+        "options": [
+          "$5{,}2 = 5{,}20$",
+          "$5{,}2 = 5{,}02$",
+          "$5{,}02 = 5{,}2$",
+          "$5{,}2 = 52$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le zéro final est inutile."
+      },
+      {
+        "question": "Dans quel ordre est : $0{,}9 < 3{,}05 < 3{,}5$ ?",
+        "options": [
+          "Croissant",
+          "Décroissant",
+          "Aucun",
+          "Égal"
+        ],
+        "correctIndex": 0,
+        "explanation": "Du plus petit au plus grand."
+      },
+      {
+        "question": "Encadrement de $7{,}382$ à l'unité :",
+        "options": [
+          "$7 < 7{,}382 < 8$",
+          "$7{,}3 < 7{,}382 < 7{,}4$",
+          "$8 < 7{,}382 < 9$",
+          "$6 < 7{,}382 < 7$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Deux entiers consécutifs."
+      },
+      {
+        "question": "Encadrement de $7{,}382$ au dixième :",
+        "options": [
+          "$7{,}3 < 7{,}382 < 7{,}4$",
+          "$7{,}38 < 7{,}382 < 7{,}39$",
+          "$7 < 7{,}382 < 8$",
+          "$7{,}4 < 7{,}382 < 7{,}5$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Deux dixièmes consécutifs."
+      },
+      {
+        "question": "Un nombre entre $2{,}4$ et $2{,}5$ :",
+        "options": [
+          "$2{,}45$",
+          "$2{,}6$",
+          "$2{,}35$",
+          "$2{,}5$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$2{,}40 < 2{,}45 < 2{,}50$."
+      },
+      {
+        "question": "Quelle comparaison est fausse ?",
+        "options": [
+          "$0{,}09 < 0{,}1$",
+          "$3{,}7 > 3{,}69$",
+          "$0{,}5 > 0{,}49$",
+          "$2{,}3 < 2{,}25$"
+        ],
+        "correctIndex": 3,
+        "explanation": "$2{,}30 > 2{,}25$ : la dernière est fausse."
+      },
+      {
+        "question": "Y a-t-il un décimal juste après $2{,}4$ ?",
+        "options": [
+          "Oui, $2{,}41$",
+          "Oui, $2{,}401$",
+          "Non, il y en a une infinité",
+          "Oui, $2{,}5$"
+        ],
+        "correctIndex": 2,
+        "explanation": "Entre deux décimaux, on peut toujours en intercaler un autre."
+      },
+      {
+        "question": "À la course, le gagnant a :",
+        "options": [
+          "le plus grand temps",
+          "le plus petit temps",
+          "le temps le plus long à écrire",
+          "un temps entier"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le plus petit temps correspond au plus rapide."
+      },
+      {
+        "question": "Le symbole $<$ signifie :",
+        "options": [
+          "plus grand que",
+          "plus petit que",
+          "égal à",
+          "différent de"
+        ],
+        "correctIndex": 1,
+        "explanation": "La pointe est tournée vers le plus petit nombre."
+      }
+    ],
+    "fiche_memo": [
+      "On compare d’abord les parties entières, puis les dixièmes, les centièmes, les millièmes.",
+      "On écrit les nombres avec le même nombre de décimales avant de comparer.",
+      "Un nombre n’est pas plus grand parce qu’il a plus de chiffres après la virgule.",
+      "Ordre croissant : du plus petit au plus grand ; décroissant : l'inverse.",
+      "Sur une droite graduée, le plus grand nombre est le plus à droite.",
+      "Entre deux décimaux différents, on peut toujours en intercaler un autre."
+    ],
+    "lexique": [
+      {
+        "terme": "Ordre croissant",
+        "definition": "Du plus petit au plus grand."
+      },
+      {
+        "terme": "Ordre décroissant",
+        "definition": "Du plus grand au plus petit."
+      },
+      {
+        "terme": "Encadrement",
+        "definition": "Deux bornes entre lesquelles se trouve le nombre."
+      },
+      {
+        "terme": "Amplitude",
+        "definition": "Différence entre les deux bornes d’un encadrement."
+      },
+      {
+        "terme": "Intercaler",
+        "definition": "Placer un nombre entre deux autres."
+      },
+      {
+        "terme": "Droite graduée",
+        "definition": "Droite sur laquelle chaque point correspond à un nombre."
+      },
+      {
+        "terme": "Comparer",
+        "definition": "Dire lequel de deux nombres est le plus grand ou s’ils sont égaux."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Méthode",
+        "front": "Par quoi commence-t-on pour comparer deux décimaux ?",
+        "back": "Par les parties entières, puis dixièmes, centièmes, millièmes."
+      },
+      {
+        "tag": "Piège",
+        "front": "$3{,}69$ est-il plus grand que $3{,}7$ ?",
+        "back": "Non : $3{,}69 < 3{,}70$."
+      },
+      {
+        "tag": "Astuce",
+        "front": "Que fait-on avant de comparer ?",
+        "back": "On écrit les nombres avec le même nombre de décimales."
+      },
+      {
+        "tag": "Droite",
+        "front": "Où se place le plus grand nombre sur une droite graduée ?",
+        "back": "Le plus à droite."
+      },
+      {
+        "tag": "Encadrer",
+        "front": "Encadrement de $7{,}382$ au dixième ?",
+        "back": "$7{,}3 < 7{,}382 < 7{,}4$."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Existe-t-il un décimal juste après un autre ?",
+        "back": "Non, il y en a une infinité entre deux décimaux."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Activités numériques",
+    "resume_court": "Comparer deux décimaux en partant de la partie entière puis des rangs décimaux, utiliser les symboles <, > et =, ranger plusieurs nombres, les placer sur une droite graduée, encadrer et intercaler un décimal.",
+    "schemas": [
+      {
+        "id": "6e-maths-04-rangement",
+        "titre": "Droite graduée et rangement de décimaux",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Droite graduée avec les nombres 2,4 ; 2,45 ; 2,5 et 2,6 rangés du plus petit au plus grand\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Ranger des décimaux sur une droite graduée</text>\n  <line x1=\"50\" y1=\"110\" x2=\"670\" y2=\"110\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <polygon points=\"670,102 686,110 670,118\" fill=\"#0F172A\"/>\n  <line x1=\"70\" y1=\"98\" x2=\"70\" y2=\"122\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"125\" y1=\"102\" x2=\"125\" y2=\"118\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"180\" y1=\"102\" x2=\"180\" y2=\"118\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"235\" y1=\"102\" x2=\"235\" y2=\"118\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"290\" y1=\"102\" x2=\"290\" y2=\"118\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"345\" y1=\"98\" x2=\"345\" y2=\"122\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"400\" y1=\"102\" x2=\"400\" y2=\"118\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"455\" y1=\"102\" x2=\"455\" y2=\"118\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"510\" y1=\"102\" x2=\"510\" y2=\"118\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"565\" y1=\"102\" x2=\"565\" y2=\"118\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"620\" y1=\"98\" x2=\"620\" y2=\"122\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"70\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">2</text><text x=\"345\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">2,5</text><text x=\"620\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">3</text>\n  <circle cx=\"290\" cy=\"110\" r=\"8\" fill=\"#E85D3F\"/><text x=\"290\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#E85D3F\">2,4</text>\n  <circle cx=\"372\" cy=\"110\" r=\"8\" fill=\"#3B82F6\"/><text x=\"372\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#3B82F6\">2,55</text>\n  <circle cx=\"455\" cy=\"110\" r=\"8\" fill=\"#10B981\"/><text x=\"455\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#10B981\">2,7</text>\n  <rect x=\"40\" y=\"175\" width=\"640\" height=\"100\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Plus on va vers la droite, plus le nombre est grand</text>\n  <text x=\"360\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"16\" font-weight=\"700\" fill=\"#E85D3F\">2,4 &lt; 2,55 &lt; 2,7</text>\n  <text x=\"360\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">On compare d’abord les parties entières, puis dixième, centième, millième</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Sur la droite graduée, plus un nombre est grand, plus son point est à droite : $2{,}4 < 2{,}55 < 2{,}7$."
+          },
+          {
+            "num": 2,
+            "label": "Entre deux repères entiers, on place dix divisions : chacune vaut un dixième."
+          },
+          {
+            "num": 3,
+            "label": "On compare dans l’ordre : partie entière, dixième, centième, millième."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-maths-05-multiplication-decimaux",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "mathematiques",
+    "numero_chapitre": 5,
+    "titre_chapitre": "Multiplication des nombres décimaux arithmétiques",
+    "duree_heures": 4,
+    "objectifs_pedagogiques": [
+      "Effectuer la multiplication de deux décimaux en comptant les décimales.",
+      "Multiplier un décimal par 10, 100, 1 000 et par 0,1 ; 0,01 ; 0,001.",
+      "Utiliser la commutativité, l’associativité et la distributivité pour calculer plus vite.",
+      "Résoudre un problème de prix, de longueur ou d’aire par une multiplication."
+    ],
+    "prerequis": [
+      "Multiplication posée des entiers.",
+      "Addition et soustraction des décimaux.",
+      "Rangs des chiffres."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Combien font $34 \\times 25$ ?",
+        "options": [
+          "$750$",
+          "$850$",
+          "$800$",
+          "$950$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$34 \\times 25 = 850$."
+      },
+      {
+        "question": "Combien font $4 \\times 0{,}5$ ?",
+        "options": [
+          "$20$",
+          "$2$",
+          "$0{,}2$",
+          "$0{,}02$"
+        ],
+        "correctIndex": 1,
+        "explanation": "La moitié de 4 est 2."
+      },
+      {
+        "question": "Combien font $7 \\times 10$ ?",
+        "options": [
+          "$17$",
+          "$70$",
+          "$700$",
+          "$7{,}10$"
+        ],
+        "correctIndex": 1,
+        "explanation": "On ajoute un zéro."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Multiplier deux nombres décimaux",
+        "introduction": [
+          "Au marché de Kaolack, une commerçante vend du tissu à $3\\,400$ FCFA le mètre. Mariama en achète $2{,}5$ m. Combien paie-t-elle ? Il faut multiplier $3\\,400$ par $2{,}5$. Pour multiplier deux nombres à virgule, on oublie les virgules, on multiplie comme des entiers, puis on replace la virgule à la fin."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "La technique : on compte les décimales",
+            "contenu": [
+              "Pour calculer $3{,}4 \\times 2{,}5$, on effectue d'abord la multiplication des entiers $34 \\times 25 = 850$. Puis on compte le nombre total de chiffres après la virgule dans les deux facteurs : $3{,}4$ en a un et $2{,}5$ en a un, soit **deux** en tout. Le résultat doit donc avoir deux décimales : $8{,}50$, soit $8{,}5$.",
+              "Cette règle vient de la nature des nombres : $3{,}4 = \\dfrac{34}{10}$ et $2{,}5 = \\dfrac{25}{10}$, donc $3{,}4 \\times 2{,}5 = \\dfrac{34 \\times 25}{10 \\times 10} = \\dfrac{850}{100} = 8{,}50$. Diviser par $100$ place la virgule deux rangs vers la gauche.",
+              "Quand le produit des entiers a moins de chiffres que le nombre de décimales demandé, on complète avec des zéros à gauche. Par exemple $0{,}3 \\times 0{,}04$ : $3 \\times 4 = 12$, il faut trois décimales ($1 + 2$), donc $0{,}012$. Le zéro après la virgule est indispensable."
+            ],
+            "attention": "Méthode et pièges fréquents : dans une multiplication, on n'aligne pas les virgules, c'est le contraire de l'addition. On compte les décimales de chaque facteur et on les additionne. Pour $0{,}3 \\times 0{,}04$, n'écris pas $0{,}12$ : il faut trois décimales, soit $0{,}012$. Vérifie avec un ordre de grandeur : $0{,}3 \\times 0{,}04$ est très petit, bien plus petit que $0{,}1$. Ne confonds pas non plus produit et somme : $0{,}3 + 0{,}04 = 0{,}34$.",
+            "formules": [
+              "\\text{décimales du produit} = \\text{décimales du 1er facteur} + \\text{décimales du 2e facteur}"
+            ],
+            "tableau": {
+              "titre": "Compter les décimales",
+              "headers": [
+                "Calcul",
+                "Produit des entiers",
+                "Décimales",
+                "Résultat"
+              ],
+              "rows": [
+                [
+                  "$3{,}4 \\times 2{,}5$",
+                  "$34 \\times 25 = 850$",
+                  "$1 + 1 = 2$",
+                  "$8{,}50 = 8{,}5$"
+                ],
+                [
+                  "$0{,}3 \\times 0{,}04$",
+                  "$3 \\times 4 = 12$",
+                  "$1 + 2 = 3$",
+                  "$0{,}012$"
+                ],
+                [
+                  "$12 \\times 0{,}25$",
+                  "$12 \\times 25 = 300$",
+                  "$0 + 2 = 2$",
+                  "$3{,}00 = 3$"
+                ],
+                [
+                  "$1{,}5 \\times 1{,}5$",
+                  "$15 \\times 15 = 225$",
+                  "$1 + 1 = 2$",
+                  "$2{,}25$"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Poser la multiplication",
+            "contenu": [
+              "Pour poser $5{,}4 \\times 3{,}2$, on écrit $54$ au-dessus de $32$ sans virgule. On multiplie $54 \\times 2 = 108$, puis $54 \\times 30 = 1\\,620$ en décalant d'un rang. La somme est $108 + 1\\,620 = 1\\,728$. Il y a deux décimales en tout, donc le résultat est $17{,}28$.",
+              "On contrôle par un ordre de grandeur : $5 \\times 3 = 15$, proche de $17{,}28$. Si on trouvait $172{,}8$ ou $1{,}728$, l'ordre de grandeur nous ferait voir l'erreur de virgule. Le nombre de chiffres du résultat est toujours cohérent avec l'ordre de grandeur."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer un produit de décimaux",
+                "enonce": "Calculer $5{,}4 \\times 3{,}2$ et $0{,}3 \\times 0{,}04$.",
+                "etapes": [
+                  "$54 \\times 32 = 1\\,728$. Les facteurs ont $1 + 1 = 2$ décimales : $5{,}4 \\times 3{,}2 = 17{,}28$.",
+                  "$3 \\times 4 = 12$. Les facteurs ont $1 + 2 = 3$ décimales : on écrit $0{,}012$."
+                ],
+                "conclusion": "$5{,}4 \\times 3{,}2 = 17{,}28$ et $0{,}3 \\times 0{,}04 = 0{,}012$."
+              }
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6e-maths-05-multiplication"
+        ]
+      },
+      {
+        "titre": "Multiplier par 10, 100, 1 000 et par 0,1 ; 0,01 ; 0,001",
+        "introduction": [
+          "Multiplier par une puissance de dix est le calcul le plus rapide : on déplace la virgule. C'est très utile pour convertir des unités de longueur, de masse ou de capacité."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Multiplier par 10, 100, 1 000",
+            "contenu": [
+              "Multiplier un décimal par $10$, $100$ ou $1\\,000$, c'est décaler la virgule de $1$, $2$ ou $3$ rangs **vers la droite**, en ajoutant des zéros si nécessaire. Ainsi $4{,}56 \\times 10 = 45{,}6$ ; $4{,}56 \\times 100 = 456$ ; $4{,}56 \\times 1\\,000 = 4\\,560$. Chaque chiffre prend une valeur dix fois, cent fois ou mille fois plus grande.",
+              "En pratique, cela donne les conversions : $2{,}35$ m $\\times 100 = 235$ cm ; $1{,}2$ kg $\\times 1\\,000 = 1\\,200$ g ; $0{,}75$ L $\\times 1\\,000 = 750$ mL. Un sac de mil de $12{,}5$ kg contient $12{,}5 \\times 1\\,000 = 12\\,500$ g."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Multiplier par 0,1 ; 0,01 ; 0,001",
+            "contenu": [
+              "Multiplier par $0{,}1$, c'est prendre un dixième du nombre, donc le **diviser par $10$** : la virgule se décale d'un rang **vers la gauche**. Ainsi $45 \\times 0{,}1 = 4{,}5$ ; $45 \\times 0{,}01 = 0{,}45$ ; $45 \\times 0{,}001 = 0{,}045$. On complète avec des zéros devant le nombre si nécessaire.",
+              "Cette règle sert à calculer un pourcentage simple ou à convertir dans l'autre sens : $250$ cm $\\times 0{,}01 = 2{,}5$ m ; $3\\,400$ g $\\times 0{,}001 = 3{,}4$ kg. Pour une taxe de $10$ %, on multiplie le prix par $0{,}1$ : $2\\,500$ FCFA $\\times 0{,}1 = 250$ FCFA."
+            ],
+            "methode": {
+              "titre": "Déplacer la virgule",
+              "etapes": [
+                "Multiplier par 10, 100, 1 000 : virgule décalée de 1, 2, 3 rangs vers la droite.",
+                "Multiplier par 0,1 ; 0,01 ; 0,001 : virgule décalée de 1, 2, 3 rangs vers la gauche.",
+                "Ajouter des zéros si le nombre n’a pas assez de chiffres.",
+                "Vérifier : multiplier par un nombre plus grand que 1 agrandit, par un nombre plus petit que 1 réduit."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Propriétés et problèmes",
+        "introduction": [
+          "La multiplication a des propriétés qui facilitent le calcul mental et l'organisation des calculs : elle est commutative, associative et distributive sur l'addition."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Commutativité, associativité, distributivité",
+            "contenu": [
+              "La multiplication est **commutative** : $a \\times b = b \\times a$ ; et **associative** : $(a \\times b) \\times c = a \\times (b \\times c)$. On peut donc changer l'ordre des facteurs pour calculer plus vite. Ainsi $2{,}5 \\times 7 \\times 4 = (2{,}5 \\times 4) \\times 7 = 10 \\times 7 = 70$.",
+              "La multiplication est **distributive** sur l'addition : $a \\times (b + c) = a \\times b + a \\times c$. Elle permet de calculer $12 \\times 2{,}5 = 12 \\times 2 + 12 \\times 0{,}5 = 24 + 6 = 30$. Elle sert aussi à factoriser : $3{,}5 \\times 4 + 3{,}5 \\times 6 = 3{,}5 \\times (4 + 6) = 35$.",
+              "Multiplier par $0$ donne toujours $0$ et multiplier par $1$ ne change pas le nombre. Plus subtil : multiplier par un nombre **supérieur à $1$** agrandit le résultat, tandis que multiplier par un nombre **inférieur à $1$** le rétrécit. $8 \\times 1{,}5 = 12$ est plus grand que $8$ ; $8 \\times 0{,}5 = 4$ est plus petit que $8$."
+            ],
+            "formules": [
+              "a \\times b = b \\times a",
+              "a \\times (b + c) = a \\times b + a \\times c"
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Résoudre un problème de prix ou d’aire",
+            "contenu": [
+              "À Kaolack, Mariama achète $2{,}5$ m de tissu à $3\\,400$ FCFA le mètre. Elle paie $3\\,400 \\times 2{,}5 = 8\\,500$ FCFA. Pour vérifier : $3\\,400 \\times 2 = 6\\,800$ et $3\\,400 \\times 0{,}5 = 1\\,700$, soit $6\\,800 + 1\\,700 = 8\\,500$ FCFA. La distributivité donne le même résultat.",
+              "L'aire d'un rectangle de longueur $5{,}4$ m et de largeur $3{,}2$ m est $5{,}4 \\times 3{,}2 = 17{,}28$ m². Si on veut carreler cette pièce avec des carreaux à $2\\,500$ FCFA le m², le coût est $17{,}28 \\times 2\\,500 = 43\\,200$ FCFA. On termine par une phrase réponse avec l'unité de mesure."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Compter les décimales",
+        "enonce": "Calculer : $A = 3{,}4 \\times 2{,}5$ ; $B = 0{,}3 \\times 0{,}04$ ; $C = 12 \\times 0{,}25$ ; $D = 1{,}5 \\times 1{,}5$.",
+        "corrige_etapes": [
+          "$A$ : $34 \\times 25 = 850$, deux décimales : $8{,}50 = 8{,}5$.",
+          "$B$ : $3 \\times 4 = 12$, trois décimales : $0{,}012$.",
+          "$C$ : $12 \\times 25 = 300$, deux décimales : $3$ ; $D$ : $15 \\times 15 = 225$, deux décimales : $2{,}25$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Déplacer la virgule",
+        "enonce": "Calculer : $4{,}56 \\times 10$ ; $4{,}56 \\times 1\\,000$ ; $45 \\times 0{,}1$ ; $45 \\times 0{,}001$ ; $2{,}35 \\text{ m} \\times 100$.",
+        "corrige_etapes": [
+          "$4{,}56 \\times 10 = 45{,}6$ ; $4{,}56 \\times 1\\,000 = 4\\,560$.",
+          "$45 \\times 0{,}1 = 4{,}5$ ; $45 \\times 0{,}001 = 0{,}045$.",
+          "$2{,}35$ m $\\times 100 = 235$ cm : on décale la virgule de deux rangs vers la droite."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calculer astucieusement",
+        "enonce": "Calculer en choisissant l'ordre : $A = 2{,}5 \\times 7 \\times 4$ ; $B = 0{,}25 \\times 8 \\times 3$ ; $C = 12 \\times 2{,}5$ avec la distributivité.",
+        "corrige_etapes": [
+          "$A = (2{,}5 \\times 4) \\times 7 = 10 \\times 7 = 70$.",
+          "$B = (0{,}25 \\times 8) \\times 3 = 2 \\times 3 = 6$.",
+          "$C = 12 \\times (2 + 0{,}5) = 24 + 6 = 30$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Agrandir ou rétrécir",
+        "enonce": "1) Classer sans calculer : $8 \\times 1{,}5$ ; $8 \\times 0{,}5$ ; $8 \\times 1$ par rapport à $8$. 2) Calculer chaque produit. 3) Que remarques-tu ?",
+        "corrige_etapes": [
+          "1) Multiplier par un nombre plus grand que $1$ agrandit, plus petit que $1$ rétrécit, égal à $1$ ne change rien.",
+          "2) $8 \\times 1{,}5 = 12$ ; $8 \\times 0{,}5 = 4$ ; $8 \\times 1 = 8$.",
+          "3) $4 < 8 = 8 < 12$ : on a un résultat plus grand que $8$ quand le facteur dépasse $1$, plus petit quand il est inférieur à $1$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Le tissu de Mariama",
+        "enonce": "À Kaolack, le mètre de tissu coûte $3\\,400$ FCFA. Mariama en achète $2{,}5$ m. 1) Calculer le prix. 2) Vérifier avec la distributivité. 3) Elle paie avec $10\\,000$ FCFA : quelle monnaie lui rend-on ?",
+        "corrige_etapes": [
+          "1) $3\\,400 \\times 2{,}5 = 8\\,500$ FCFA.",
+          "2) $3\\,400 \\times 2 + 3\\,400 \\times 0{,}5 = 6\\,800 + 1\\,700 = 8\\,500$ FCFA.",
+          "3) $10\\,000 - 8\\,500 = 1\\,500$ FCFA de monnaie."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Carreler une pièce",
+        "enonce": "Une pièce rectangulaire de Dakar mesure $5{,}4$ m sur $3{,}2$ m. 1) Calculer son aire en m². 2) Le carrelage coûte $2\\,500$ FCFA le m² : quel est le coût total ? 3) Un carton de carrelage couvre $1{,}5$ m² : combien de cartons faut-il au minimum ? 4) Calculer $6{,}8 \\times 100$ et $6{,}8 \\times 0{,}01$.",
+        "corrige_etapes": [
+          "1) $A = 5{,}4 \\times 3{,}2 = 17{,}28$ m².",
+          "2) $17{,}28 \\times 2\\,500 = 43\\,200$ FCFA.",
+          "3) $17{,}28 \\div 1{,}5 = 11{,}52$ : il faut $12$ cartons au minimum, car $11$ cartons ne couvrent que $16{,}5$ m².",
+          "4) $6{,}8 \\times 100 = 680$ et $6{,}8 \\times 0{,}01 = 0{,}068$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "$3{,}4 \\times 2{,}5$ vaut :",
+        "options": [
+          "$85$",
+          "$8{,}5$",
+          "$0{,}85$",
+          "$850$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$34 \\times 25 = 850$ avec deux décimales : $8{,}50$."
+      },
+      {
+        "question": "$0{,}3 \\times 0{,}04$ vaut :",
+        "options": [
+          "$0{,}12$",
+          "$0{,}012$",
+          "$0{,}0012$",
+          "$1{,}2$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$3 \\times 4 = 12$ avec trois décimales."
+      },
+      {
+        "question": "$4{,}56 \\times 10$ vaut :",
+        "options": [
+          "$456$",
+          "$45{,}6$",
+          "$4{,}560$",
+          "$0{,}456$"
+        ],
+        "correctIndex": 1,
+        "explanation": "La virgule recule d’un rang vers la droite."
+      },
+      {
+        "question": "$45 \\times 0{,}01$ vaut :",
+        "options": [
+          "$4{,}5$",
+          "$0{,}45$",
+          "$450$",
+          "$0{,}045$"
+        ],
+        "correctIndex": 1,
+        "explanation": "La virgule avance de deux rangs vers la gauche."
+      },
+      {
+        "question": "Dans une multiplication de décimaux, que fait-on des décimales ?",
+        "options": [
+          "On les aligne",
+          "On les additionne",
+          "On les soustrait",
+          "On les ignore"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le produit a autant de décimales que les deux facteurs réunis."
+      },
+      {
+        "question": "$8 \\times 0{,}5$ est :",
+        "options": [
+          "plus grand que $8$",
+          "plus petit que $8$",
+          "égal à $8$",
+          "égal à $0$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Multiplier par un nombre inférieur à $1$ rétrécit : $4$."
+      },
+      {
+        "question": "$2{,}5 \\times 7 \\times 4$ vaut :",
+        "options": [
+          "$70$",
+          "$60$",
+          "$700$",
+          "$7$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$(2{,}5 \\times 4) \\times 7 = 10 \\times 7$."
+      },
+      {
+        "question": "$12 \\times 2{,}5$ avec la distributivité :",
+        "options": [
+          "$12 \\times 2 + 12 \\times 0{,}5$",
+          "$12 + 2{,}5$",
+          "$12 \\times 2 \\times 0{,}5$",
+          "$12 \\times 25$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$a \\times (b + c) = a \\times b + a \\times c$."
+      },
+      {
+        "question": "$250$ cm $\\times 0{,}01$ donne :",
+        "options": [
+          "$2{,}5$ m",
+          "$25$ m",
+          "$25,000$ m",
+          "$0{,}25$ m"
+        ],
+        "correctIndex": 0,
+        "explanation": "$250 \\times 0{,}01 = 2{,}5$ m."
+      },
+      {
+        "question": "L'aire d'un rectangle de $5{,}4$ m sur $3{,}2$ m est :",
+        "options": [
+          "$17{,}28$ m²",
+          "$8{,}6$ m²",
+          "$172{,}8$ m²",
+          "$1{,}728$ m²"
+        ],
+        "correctIndex": 0,
+        "explanation": "$54 \\times 32 = 1\\,728$, deux décimales."
+      },
+      {
+        "question": "Multiplier par $0$ donne :",
+        "options": [
+          "le nombre",
+          "$0$",
+          "$1$",
+          "$10$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Tout nombre multiplié par 0 donne 0."
+      }
+    ],
+    "fiche_memo": [
+      "Produit de décimaux : on multiplie les entiers puis on additionne les décimales des deux facteurs.",
+      "Multiplier par 10, 100, 1 000 : la virgule recule vers la droite de 1, 2, 3 rangs.",
+      "Multiplier par 0,1 ; 0,01 ; 0,001 : la virgule avance vers la gauche.",
+      "Commutativité $a \\times b = b \\times a$ ; distributivité $a(b + c) = ab + ac$.",
+      "Multiplier par un nombre > 1 agrandit ; par un nombre < 1 rétrécit.",
+      "Ordre de grandeur pour contrôler la place de la virgule."
+    ],
+    "lexique": [
+      {
+        "terme": "Produit",
+        "definition": "Résultat d’une multiplication."
+      },
+      {
+        "terme": "Facteur",
+        "definition": "Chacun des nombres que l’on multiplie."
+      },
+      {
+        "terme": "Distributivité",
+        "definition": "Propriété $a \\times (b + c) = a \\times b + a \\times c$."
+      },
+      {
+        "terme": "Commutativité",
+        "definition": "Propriété $a \\times b = b \\times a$."
+      },
+      {
+        "terme": "Aire",
+        "definition": "Mesure d’une surface, exprimée en m², cm², etc."
+      },
+      {
+        "terme": "Décimale",
+        "definition": "Chiffre situé après la virgule."
+      },
+      {
+        "terme": "Ordre de grandeur",
+        "definition": "Valeur approchée pour contrôler un calcul."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Méthode",
+        "front": "Comment multiplier 3,4 par 2,5 ?",
+        "back": "On calcule $34 \\times 25 = 850$ puis on place deux décimales : $8{,}5$."
+      },
+      {
+        "tag": "Règle",
+        "front": "Que devient la virgule en multipliant par 100 ?",
+        "back": "Elle recule de deux rangs vers la droite."
+      },
+      {
+        "tag": "Règle",
+        "front": "Que devient la virgule en multipliant par 0,01 ?",
+        "back": "Elle avance de deux rangs vers la gauche."
+      },
+      {
+        "tag": "Piège",
+        "front": "$0{,}3 \\times 0{,}04$ ?",
+        "back": "$0{,}012$ : trois décimales, pas $0{,}12$."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Que dit la distributivité ?",
+        "back": "$a \\times (b + c) = a \\times b + a \\times c$."
+      },
+      {
+        "tag": "Idée",
+        "front": "Multiplier par 0,5 donne un résultat ...",
+        "back": "plus petit : c’est prendre la moitié."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Activités numériques",
+    "resume_court": "Multiplier deux décimaux en posant le calcul sans virgule puis en comptant les décimales, multiplier par 10, 100, 1 000 et par 0,1 ; 0,01 ; 0,001, utiliser la distributivité et résoudre des problèmes de prix et d’aire.",
+    "schemas": [
+      {
+        "id": "6e-maths-05-multiplication",
+        "titre": "Multiplication de décimaux",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Multiplication posée de 3,4 par 2,5 avec comptage des décimales, et multiplication par 10, 100 et 1000\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Multiplier deux décimaux</text>\n  <rect x=\"30\" y=\"44\" width=\"330\" height=\"230\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"195\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">3,4 × 2,5</text>\n  <text x=\"195\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"16\" font-weight=\"700\">34 × 25 = 850</text>\n  <text x=\"195\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">1 décimale + 1 décimale</text>\n  <text x=\"195\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">= 2 décimales dans le résultat</text>\n  <text x=\"195\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"16\" font-weight=\"700\" fill=\"#10B981\">3,4 × 2,5 = 8,50 = 8,5</text>\n  <text x=\"195\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Ordre de grandeur : 3 × 3 = 9</text>\n  <text x=\"195\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">On ne place la virgule qu’à la fin</text>\n  <rect x=\"380\" y=\"44\" width=\"310\" height=\"105\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"535\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">× 10, × 100, × 1000</text>\n  <text x=\"535\" y=\"94\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">4,56 × 10 = 45,6</text>\n  <text x=\"535\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">4,56 × 100 = 456</text>\n  <text x=\"535\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">la virgule recule vers la droite</text>\n  <rect x=\"380\" y=\"165\" width=\"310\" height=\"109\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"535\" y=\"189\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">× 0,1 ; × 0,01 ; × 0,001</text>\n  <text x=\"535\" y=\"215\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">45 × 0,1 = 4,5</text>\n  <text x=\"535\" y=\"235\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">45 × 0,01 = 0,45</text>\n  <text x=\"535\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">la virgule avance vers la gauche</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "On multiplie les entiers puis on place la virgule après avoir additionné les décimales : $3{,}4 \\times 2{,}5 = 8{,}5$."
+          },
+          {
+            "num": 2,
+            "label": "Multiplier par $10$, $100$, $1\\,000$ : la virgule recule vers la droite."
+          },
+          {
+            "num": 3,
+            "label": "Multiplier par $0{,}1$, $0{,}01$, $0{,}001$ : la virgule avance vers la gauche."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-maths-06-division-decimaux",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "mathematiques",
+    "numero_chapitre": 6,
+    "titre_chapitre": "Division des nombres décimaux arithmétiques",
+    "duree_heures": 4,
+    "objectifs_pedagogiques": [
+      "Effectuer la division d’un décimal par un entier.",
+      "Diviser par un décimal en se ramenant à une division par un entier.",
+      "Diviser par 10, 100, 1 000 et connaître l’effet sur la virgule.",
+      "Donner un quotient exact ou une valeur approchée et résoudre des problèmes de partage et de prix unitaire."
+    ],
+    "prerequis": [
+      "Division euclidienne des entiers.",
+      "Multiplication des décimaux.",
+      "Multiplication par 10, 100, 1 000."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Combien font $84 \\div 4$ ?",
+        "options": [
+          "$20$",
+          "$21$",
+          "$22$",
+          "$24$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$4 \\times 21 = 84$."
+      },
+      {
+        "question": "Combien font $45 \\times 10$ ?",
+        "options": [
+          "$55$",
+          "$450$",
+          "$4{,}5$",
+          "$405$"
+        ],
+        "correctIndex": 1,
+        "explanation": "On ajoute un zéro."
+      },
+      {
+        "question": "Combien de fois $4$ dans $25$ ?",
+        "options": [
+          "$5$",
+          "$6$ fois, reste $1$",
+          "$7$",
+          "$4$"
+        ],
+        "correctIndex": 1,
+        "explanation": "$4 \\times 6 = 24$ et il reste $1$."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Diviser un décimal par un entier",
+        "introduction": [
+          "À Saint-Louis, quatre amis se partagent équitablement une facture de $8\\,500$ FCFA, et un couturier coupe un ruban de $8{,}5$ m en $4$ morceaux égaux. Dans les deux cas, on divise, et le quotient n'est pas un entier : il faut savoir continuer la division après la virgule."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Poser la division avec virgule",
+            "contenu": [
+              "Pour diviser $8{,}5$ par $4$, on divise d'abord la partie entière : $8 \\div 4 = 2$, reste $0$. Quand on **abaisse le premier chiffre décimal**, on place la virgule au quotient : $2{,}\\dots$ Puis $5$ dixièmes : $5 \\div 4 = 1$, reste $1$, soit $1$ dixième. On abaisse un zéro (zéro inutile ajouté à droite) : $10 \\div 4 = 2$ reste $2$. Encore un zéro : $20 \\div 4 = 5$, reste $0$. Le quotient est $2{,}125$.",
+              "Règle essentielle : **on met la virgule au quotient dès qu'on abaisse le premier chiffre après la virgule du dividende**. Ensuite, on peut abaisser autant de zéros que nécessaire pour continuer la division, car ajouter des zéros à droite de la partie décimale ne change pas le nombre.",
+              "La division s'arrête quand le reste est nul. On obtient alors un **quotient exact** : $8{,}5 \\div 4 = 2{,}125$. On le vérifie par la multiplication : $2{,}125 \\times 4 = 8{,}500 = 8{,}5$. La division est l'opération inverse de la multiplication : si $a \\div b = c$, alors $c \\times b = a$."
+            ],
+            "attention": "Méthode et pièges fréquents : n'oublie pas la virgule au quotient dès que tu abaisses le premier chiffre décimal, sinon tu trouves $2125$ au lieu de $2{,}125$. Si le dividende est plus petit que le diviseur, le quotient commence par $0{,}$ comme pour $3 \\div 8 = 0{,}375$. Vérifie toujours avec la multiplication. Et ne divise jamais par $0$ : la division par zéro n'a pas de sens.",
+            "formules": [
+              "a \\div b = c \\iff c \\times b = a \\quad (b \\neq 0)"
+            ],
+            "tableau": {
+              "titre": "Divisions exactes",
+              "headers": [
+                "Division",
+                "Quotient",
+                "Preuve"
+              ],
+              "rows": [
+                [
+                  "$8{,}5 \\div 4$",
+                  "$2{,}125$",
+                  "$2{,}125 \\times 4 = 8{,}5$"
+                ],
+                [
+                  "$7 \\div 2$",
+                  "$3{,}5$",
+                  "$3{,}5 \\times 2 = 7$"
+                ],
+                [
+                  "$12{,}6 \\div 6$",
+                  "$2{,}1$",
+                  "$2{,}1 \\times 6 = 12{,}6$"
+                ],
+                [
+                  "$3 \\div 8$",
+                  "$0{,}375$",
+                  "$0{,}375 \\times 8 = 3$"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Quotient exact et valeur approchée",
+            "contenu": [
+              "Parfois, la division ne s'arrête jamais. Par exemple $10 \\div 3 = 3{,}3333\\dots$ : on retrouve toujours le même reste $1$. On ne peut alors donner qu'une **valeur approchée**, à une précision choisie. À $0{,}1$ près, $10 \\div 3 \\approx 3{,}3$ ; à $0{,}01$ près, $10 \\div 3 \\approx 3{,}33$.",
+              "Pour une valeur approchée **par défaut**, on garde les chiffres jusqu'au rang voulu et on coupe : $3{,}33$. Pour une valeur **par excès**, on ajoute une unité de ce rang : $3{,}34$. Une valeur approchée **arrondie** est la plus proche : $10 \\div 3$ arrondi au centième vaut $3{,}33$, car $3{,}3333$ est plus près de $3{,}33$ que de $3{,}34$. Les calculs d'argent s'arrondissent souvent au franc : $10\\,000 \\div 3 \\approx 3\\,333$ FCFA par personne."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6e-maths-06-division"
+        ]
+      },
+      {
+        "titre": "Diviser par un décimal et par 10, 100, 1 000",
+        "introduction": [
+          "Diviser par un nombre à virgule est difficile à poser. On se ramène à une division par un entier grâce à une propriété simple : on peut multiplier le dividende et le diviseur par le même nombre sans changer le quotient."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Diviser par un nombre décimal",
+            "contenu": [
+              "**Propriété** : le quotient ne change pas quand on multiplie le dividende et le diviseur par un même nombre non nul. Ainsi $7{,}2 \\div 0{,}4 = 72 \\div 4 = 18$ : on a multiplié les deux nombres par $10$ pour que le diviseur devienne entier. De même $3{,}6 \\div 0{,}12 = 360 \\div 12 = 30$ en multipliant par $100$.",
+              "On choisit le facteur ($10$, $100$, $1\\,000$) de façon à rendre le **diviseur entier**. Puis on divise comme dans la partie précédente. Par exemple, un commerçant de Thiès veut savoir combien de sachets de $0{,}25$ kg on remplit avec $12{,}5$ kg de mil : $12{,}5 \\div 0{,}25 = 1\\,250 \\div 25 = 50$ sachets.",
+              "Le sens de l'opération se vérifie par la multiplication : $50 \\times 0{,}25 = 12{,}5$. Quand on divise par un nombre **inférieur à $1$**, le quotient est **plus grand** que le dividende : $12{,}5 \\div 0{,}25 = 50 > 12{,}5$. Diviser par $0{,}25$ revient à multiplier par $4$."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Diviser par un décimal",
+                "enonce": "Calculer $7{,}2 \\div 0{,}4$ puis $12{,}5 \\div 0{,}25$.",
+                "etapes": [
+                  "On multiplie les deux nombres par $10$ pour rendre le diviseur entier : $7{,}2 \\div 0{,}4 = 72 \\div 4 = 18$.",
+                  "On multiplie par $100$ : $12{,}5 \\div 0{,}25 = 1\\,250 \\div 25 = 50$.",
+                  "Vérifications : $18 \\times 0{,}4 = 7{,}2$ et $50 \\times 0{,}25 = 12{,}5$."
+                ],
+                "conclusion": "$7{,}2 \\div 0{,}4 = 18$ et $12{,}5 \\div 0{,}25 = 50$."
+              }
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Diviser par 10, 100, 1 000",
+            "contenu": [
+              "Diviser un décimal par $10$, $100$ ou $1\\,000$, c'est décaler la virgule de $1$, $2$ ou $3$ rangs **vers la gauche**. Ainsi $45{,}6 \\div 10 = 4{,}56$ ; $456 \\div 100 = 4{,}56$ ; $7 \\div 1\\,000 = 0{,}007$. On ajoute des zéros devant si nécessaire.",
+              "Cette règle sert pour convertir : $2\\,350$ m $\\div 1\\,000 = 2{,}35$ km ; $750$ g $\\div 1\\,000 = 0{,}75$ kg ; $4\\,500$ FCFA répartis entre $100$ personnes donnent $45$ FCFA chacune. Diviser par $10$ revient à multiplier par $0{,}1$, et la division par $100$ à multiplier par $0{,}01$ : ce sont deux écritures du même calcul."
+            ],
+            "methode": {
+              "titre": "Diviser avec des décimaux",
+              "etapes": [
+                "Si le diviseur est décimal, multiplier le dividende et le diviseur par 10, 100 ou 1 000 pour le rendre entier.",
+                "Poser la division : mettre la virgule au quotient en abaissant le premier chiffre décimal.",
+                "Ajouter des zéros inutiles au dividende pour continuer jusqu’à un reste nul ou à la précision demandée.",
+                "Vérifier avec la multiplication quotient × diviseur et donner la phrase réponse avec l’unité."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Problèmes de partage et de prix unitaire",
+        "introduction": [
+          "La division sert à partager équitablement, à calculer un prix unitaire ou à chercher combien de fois une quantité est contenue dans une autre."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Partager et calculer un prix unitaire",
+            "contenu": [
+              "Quatre amis partagent à égalité une facture de $8\\,500$ FCFA : chacun paie $8\\,500 \\div 4 = 2\\,125$ FCFA. Un lot de $6$ cahiers coûte $1\\,800$ FCFA : le **prix unitaire** d'un cahier est $1\\,800 \\div 6 = 300$ FCFA. Pour comparer deux offres, on calcule leur prix unitaire : $12{,}5$ kg de riz à $6\\,250$ FCFA coûtent $6\\,250 \\div 12{,}5 = 500$ FCFA le kilogramme.",
+              "Un ruban de $8{,}5$ m coupé en $4$ morceaux égaux donne des morceaux de $2{,}125$ m. En pratique, on arrondit : $2{,}13$ m au centimètre près. On précise toujours si la valeur est exacte ou approchée, par exemple avec la formule « à $0{,}01$ près »."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Combien de fois dans ?",
+            "contenu": [
+              "Pour savoir combien de bouteilles de $1{,}5$ L on remplit avec $45$ L, on calcule $45 \\div 1{,}5 = 450 \\div 15 = 30$ bouteilles. Le quotient indique combien de fois $1{,}5$ est contenu dans $45$. On vérifie : $30 \\times 1{,}5 = 45$.",
+              "Quand le quotient n'est pas entier et qu'on cherche un nombre d'objets, on arrondit **par défaut** : avec $50$ L et des bouteilles de $1{,}5$ L, $50 \\div 1{,}5 \\approx 33{,}33$ : on remplit $33$ bouteilles entières et il reste $0{,}5$ L. La bonne réponse dépend toujours du contexte."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Diviser par un entier",
+        "enonce": "Calculer : $A = 8{,}5 \\div 4$ ; $B = 7 \\div 2$ ; $C = 12{,}6 \\div 6$ ; $D = 3 \\div 8$.",
+        "corrige_etapes": [
+          "$A = 2{,}125$ car $2{,}125 \\times 4 = 8{,}5$ ; $B = 3{,}5$ car $3{,}5 \\times 2 = 7$.",
+          "$C = 2{,}1$ car $2{,}1 \\times 6 = 12{,}6$.",
+          "$D = 0{,}375$ : le dividende est plus petit que le diviseur, le quotient commence par $0{,}$ ; preuve $0{,}375 \\times 8 = 3$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Diviser par un décimal",
+        "enonce": "Calculer : $A = 7{,}2 \\div 0{,}4$ ; $B = 3{,}6 \\div 0{,}12$ ; $C = 12{,}5 \\div 0{,}25$. Vérifier chaque résultat.",
+        "corrige_etapes": [
+          "$A = 72 \\div 4 = 18$ ; preuve $18 \\times 0{,}4 = 7{,}2$.",
+          "$B = 360 \\div 12 = 30$ ; preuve $30 \\times 0{,}12 = 3{,}6$.",
+          "$C = 1\\,250 \\div 25 = 50$ ; preuve $50 \\times 0{,}25 = 12{,}5$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Diviser par 10, 100, 1 000",
+        "enonce": "Calculer : $45{,}6 \\div 10$ ; $456 \\div 100$ ; $7 \\div 1\\,000$ ; $2\\,350 \\text{ m} \\div 1\\,000$.",
+        "corrige_etapes": [
+          "$45{,}6 \\div 10 = 4{,}56$ ; $456 \\div 100 = 4{,}56$.",
+          "$7 \\div 1\\,000 = 0{,}007$ : on ajoute des zéros devant.",
+          "$2\\,350$ m $\\div 1\\,000 = 2{,}35$ km."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Valeurs approchées",
+        "enonce": "1) Calculer $10 \\div 3$ avec quatre décimales. 2) Donner une valeur approchée par défaut et par excès à $0{,}01$ près. 3) Arrondir au centième.",
+        "corrige_etapes": [
+          "1) $10 \\div 3 = 3{,}3333\\dots$ : le reste $1$ revient toujours, la division ne s'arrête pas.",
+          "2) Par défaut $3{,}33$ ; par excès $3{,}34$.",
+          "3) $3{,}3333$ est plus proche de $3{,}33$ que de $3{,}34$ : l'arrondi au centième est $3{,}33$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Le mil de Thiès",
+        "enonce": "Un commerçant de Thiès dispose de $12{,}5$ kg de mil qu'il met en sachets de $0{,}25$ kg. 1) Combien de sachets remplit-il ? 2) Vérifier. 3) Il vend chaque sachet $350$ FCFA : quelle est la recette ?",
+        "corrige_etapes": [
+          "1) $12{,}5 \\div 0{,}25 = 1\\,250 \\div 25 = 50$ sachets.",
+          "2) $50 \\times 0{,}25 = 12{,}5$ kg : le résultat est exact.",
+          "3) $50 \\times 350 = 17\\,500$ FCFA."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Les prix unitaires",
+        "enonce": "À Saint-Louis, quatre amis se partagent une facture de $8\\,500$ FCFA. Par ailleurs, un sac de $12{,}5$ kg de riz coûte $6\\,250$ FCFA et un sac de $25$ kg coûte $11\\,500$ FCFA. 1) Combien paie chaque ami ? 2) Calculer le prix du kilogramme dans chaque sac. 3) Quel sac est le plus avantageux ? 4) Combien de bouteilles de $1{,}5$ L peut-on remplir entièrement avec $50$ L, et combien reste-t-il ?",
+        "corrige_etapes": [
+          "1) $8\\,500 \\div 4 = 2\\,125$ FCFA par ami.",
+          "2) Petit sac : $6\\,250 \\div 12{,}5 = 500$ FCFA/kg ; grand sac : $11\\,500 \\div 25 = 460$ FCFA/kg.",
+          "3) Le grand sac est plus avantageux : $460 < 500$ FCFA le kilogramme.",
+          "4) $50 \\div 1{,}5 \\approx 33{,}33$ : $33$ bouteilles pleines utilisent $49{,}5$ L ; il reste $0{,}5$ L."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "$8{,}5 \\div 4$ vaut :",
+        "options": [
+          "$2{,}125$",
+          "$2{,}25$",
+          "$2{,}5$",
+          "$21{,}25$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$2{,}125 \\times 4 = 8{,}5$."
+      },
+      {
+        "question": "Quand met-on la virgule au quotient ?",
+        "options": [
+          "À la fin",
+          "En abaissant le premier chiffre décimal",
+          "Jamais",
+          "Au début"
+        ],
+        "correctIndex": 1,
+        "explanation": "Dès qu’on abaisse le premier chiffre après la virgule."
+      },
+      {
+        "question": "$7{,}2 \\div 0{,}4$ vaut :",
+        "options": [
+          "$18$",
+          "$1{,}8$",
+          "$180$",
+          "$28{,}8$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$72 \\div 4 = 18$."
+      },
+      {
+        "question": "Pour diviser par $0{,}25$, on peut :",
+        "options": [
+          "multiplier par $4$",
+          "multiplier par $0{,}25$",
+          "diviser par $4$",
+          "ajouter $0{,}25$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Diviser par $0{,}25$ revient à multiplier par $4$."
+      },
+      {
+        "question": "$45{,}6 \\div 10$ vaut :",
+        "options": [
+          "$456$",
+          "$4{,}56$",
+          "$0{,}456$",
+          "$45{,}06$"
+        ],
+        "correctIndex": 1,
+        "explanation": "La virgule avance d’un rang vers la gauche."
+      },
+      {
+        "question": "$3 \\div 8$ vaut :",
+        "options": [
+          "$0{,}375$",
+          "$2{,}67$",
+          "$0{,}38$",
+          "$3{,}8$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$0{,}375 \\times 8 = 3$."
+      },
+      {
+        "question": "$10 \\div 3$ est :",
+        "options": [
+          "un quotient exact",
+          "un quotient qui ne s’arrête pas",
+          "égal à $3$",
+          "égal à $3{,}5$"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le reste 1 revient indéfiniment."
+      },
+      {
+        "question": "Une valeur approchée par excès de $10 \\div 3$ à $0{,}01$ près :",
+        "options": [
+          "$3{,}33$",
+          "$3{,}34$",
+          "$3{,}3$",
+          "$3{,}4$"
+        ],
+        "correctIndex": 1,
+        "explanation": "On ajoute un centième à la valeur par défaut."
+      },
+      {
+        "question": "Diviser par un nombre inférieur à $1$ donne un quotient :",
+        "options": [
+          "plus petit",
+          "plus grand",
+          "égal",
+          "nul"
+        ],
+        "correctIndex": 1,
+        "explanation": "$12{,}5 \\div 0{,}25 = 50$."
+      },
+      {
+        "question": "$a \\div b = c$ équivaut à :",
+        "options": [
+          "$c \\times b = a$",
+          "$c + b = a$",
+          "$c - b = a$",
+          "$a \\times b = c$"
+        ],
+        "correctIndex": 0,
+        "explanation": "La division est l’opération inverse de la multiplication."
+      },
+      {
+        "question": "Peut-on diviser par $0$ ?",
+        "options": [
+          "Oui",
+          "Non, c’est impossible",
+          "Oui si le dividende est $0$",
+          "Oui dans les décimaux"
+        ],
+        "correctIndex": 1,
+        "explanation": "La division par zéro n’a pas de sens."
+      }
+    ],
+    "fiche_memo": [
+      "On met la virgule au quotient dès qu’on abaisse le premier chiffre décimal.",
+      "On peut ajouter des zéros au dividende pour continuer la division.",
+      "Le quotient ne change pas si l'on multiplie dividende et diviseur par le même nombre.",
+      "Pour diviser par un décimal, on rend le diviseur entier avec 10, 100, 1 000.",
+      "Diviser par 10, 100, 1 000 : la virgule avance vers la gauche.",
+      "Quotient exact ou valeur approchée (par défaut, par excès, arrondie)."
+    ],
+    "lexique": [
+      {
+        "terme": "Dividende",
+        "definition": "Nombre que l’on divise."
+      },
+      {
+        "terme": "Diviseur",
+        "definition": "Nombre par lequel on divise."
+      },
+      {
+        "terme": "Quotient",
+        "definition": "Résultat d’une division."
+      },
+      {
+        "terme": "Valeur approchée",
+        "definition": "Nombre proche du quotient avec une précision donnée."
+      },
+      {
+        "terme": "Prix unitaire",
+        "definition": "Prix d’une seule unité (un kilogramme, un cahier)."
+      },
+      {
+        "terme": "Arrondi",
+        "definition": "Valeur approchée la plus proche d’un rang donné."
+      },
+      {
+        "terme": "Division exacte",
+        "definition": "Division dont le reste est nul."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Méthode",
+        "front": "Où place-t-on la virgule au quotient ?",
+        "back": "Dès qu’on abaisse le premier chiffre décimal du dividende."
+      },
+      {
+        "tag": "Astuce",
+        "front": "Comment calculer $7{,}2 \\div 0{,}4$ ?",
+        "back": "On multiplie par $10$ : $72 \\div 4 = 18$."
+      },
+      {
+        "tag": "Règle",
+        "front": "Que devient la virgule en divisant par 100 ?",
+        "back": "Elle avance de deux rangs vers la gauche."
+      },
+      {
+        "tag": "Preuve",
+        "front": "Comment vérifier une division ?",
+        "back": "En multipliant le quotient par le diviseur."
+      },
+      {
+        "tag": "Précision",
+        "front": "Que signifie valeur approchée par défaut ?",
+        "back": "Valeur coupée au rang voulu, plus petite que le quotient."
+      },
+      {
+        "tag": "Interdit",
+        "front": "Que ne peut-on jamais faire ?",
+        "back": "Diviser par 0."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 1 : Activités numériques",
+    "resume_court": "Diviser un décimal par un entier en plaçant la virgule au quotient, diviser par un décimal en multipliant les deux nombres par une même puissance de 10, diviser par 10, 100, 1 000 et donner une valeur approchée d’un quotient.",
+    "schemas": [
+      {
+        "id": "6e-maths-06-division",
+        "titre": "Division de décimaux",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Division de 8,5 par 4 avec la virgule du quotient, et division par un décimal en déplaçant les virgules\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Diviser avec des décimaux</text>\n  <rect x=\"30\" y=\"44\" width=\"330\" height=\"230\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"195\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Diviser un décimal par un entier</text>\n  <text x=\"195\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"18\" font-weight=\"700\">8,5 ÷ 4</text>\n  <text x=\"195\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">8 ÷ 4 = 2, reste 0</text>\n  <text x=\"195\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">on abaisse 5 : on met la virgule au quotient</text>\n  <text x=\"195\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">5 dixièmes : 5 ÷ 4 = 1, reste 1</text>\n  <text x=\"195\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">on ajoute un zéro : 10 ÷ 4 = 2, reste 2</text>\n  <text x=\"195\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">encore un zéro : 20 ÷ 4 = 5, reste 0</text>\n  <text x=\"195\" y=\"234\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"18\" font-weight=\"700\" fill=\"#10B981\">8,5 ÷ 4 = 2,125</text>\n  <text x=\"195\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Vérification : 2,125 × 4 = 8,5</text>\n  <rect x=\"380\" y=\"44\" width=\"310\" height=\"105\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"535\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Diviser par un décimal</text>\n  <text x=\"535\" y=\"94\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#E85D3F\">7,2 ÷ 0,4 = 72 ÷ 4 = 18</text>\n  <text x=\"535\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">on multiplie les deux nombres par 10</text>\n  <text x=\"535\" y=\"136\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">le quotient ne change pas</text>\n  <rect x=\"380\" y=\"165\" width=\"310\" height=\"109\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"535\" y=\"189\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">÷ 10, ÷ 100, ÷ 1000</text>\n  <text x=\"535\" y=\"215\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">45,6 ÷ 10 = 4,56</text>\n  <text x=\"535\" y=\"235\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">456 ÷ 100 = 4,56</text>\n  <text x=\"535\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">la virgule avance vers la gauche</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "On met la virgule au quotient dès qu'on abaisse le premier chiffre décimal : $8{,}5 \\div 4 = 2{,}125$."
+          },
+          {
+            "num": 2,
+            "label": "Pour diviser par un décimal, on multiplie les deux nombres par $10$ ou $100$ : $7{,}2 \\div 0{,}4 = 72 \\div 4$."
+          },
+          {
+            "num": 3,
+            "label": "Diviser par $10$, $100$, $1\\,000$ : la virgule avance vers la gauche."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "6eme-svt-01-les-composantes-de-l-environnement",
     "niveau": "6eme",
     "serie": "Tronc Commun",

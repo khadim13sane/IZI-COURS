@@ -1,0 +1,489 @@
+{
+  "id": "6eme-maths-04-rangement-decimaux",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "mathematiques",
+  "numero_chapitre": 4,
+  "titre_chapitre": "Rangement des nombres décimaux arithmétiques",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Comparer deux nombres décimaux avec les symboles <, > et =.",
+    "Ranger plusieurs décimaux dans l’ordre croissant ou décroissant.",
+    "Placer des décimaux sur une droite graduée.",
+    "Encadrer un décimal à l’unité, au dixième, au centième et intercaler un nombre entre deux décimaux."
+  ],
+  "prerequis": [
+    "Écriture décimale et rangs des chiffres.",
+    "Zéros inutiles.",
+    "Comparaison des nombres entiers."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel est le plus grand : $387$ ou $93$ ?",
+      "options": [
+        "$93$",
+        "$387$",
+        "égaux",
+        "on ne sait pas"
+      ],
+      "correctIndex": 1,
+      "explanation": "Plus de chiffres signifie plus grand pour les entiers."
+    },
+    {
+      "question": "$2{,}50$ est égal à :",
+      "options": [
+        "$2{,}05$",
+        "$2{,}5$",
+        "$25$",
+        "$0{,}25$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le zéro final est inutile."
+    },
+    {
+      "question": "Dans $7{,}38$, quel est le chiffre des dixièmes ?",
+      "options": [
+        "$7$",
+        "$3$",
+        "$8$",
+        "$0$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Premier chiffre après la virgule."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Comparer deux nombres décimaux",
+      "introduction": [
+        "À la course de $100$ m d'un tournoi à Saint-Louis, trois élèves terminent en $12{,}4$ s, $12{,}04$ s et $12{,}39$ s. Qui a gagné ? Pour répondre, il faut savoir comparer des décimaux. Attention : un nombre n'est pas plus grand parce qu'il a plus de chiffres après la virgule."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les symboles de comparaison",
+          "contenu": [
+            "Pour comparer deux nombres, on utilise trois symboles. Le symbole $=$ signifie « est égal à ». Le symbole $<$ signifie « est strictement inférieur à » : $2{,}4 < 2{,}7$. Le symbole $>$ signifie « est strictement supérieur à » : $2{,}7 > 2{,}4$. La pointe du symbole est toujours tournée vers le plus petit nombre.",
+            "Ranger des nombres dans l'**ordre croissant**, c'est les écrire du plus petit au plus grand. Les ranger dans l'**ordre décroissant**, c'est les écrire du plus grand au plus petit. Pour un classement de course, le meilleur est celui qui a le **plus petit** temps."
+          ],
+          "formules": [
+            "a < b \\iff b > a"
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "La méthode de comparaison",
+          "contenu": [
+            "Pour comparer deux décimaux, on suit quatre étapes. On compare d'abord les **parties entières** : le nombre dont la partie entière est la plus grande est le plus grand. Si elles sont égales, on compare les **dixièmes**. S'ils sont égaux, on compare les **centièmes**, puis les **millièmes**, et ainsi de suite jusqu'à trouver un rang où les chiffres diffèrent.",
+            "Pour appliquer la méthode sans erreur, on écrit les deux nombres avec le **même nombre de décimales** en ajoutant des zéros inutiles : $12{,}4$ devient $12{,}40$. On compare alors $12{,}40$ et $12{,}04$ et $12{,}39$ comme des entiers qui ont chacun deux chiffres après la virgule : $1\\,240$, $1\\,204$ et $1\\,239$. L'ordre croissant est $12{,}04 < 12{,}39 < 12{,}40$.",
+            "Le gagnant de la course est donc celui qui a mis $12{,}04$ s, puis vient $12{,}39$ s et enfin $12{,}4$ s. La longueur de l'écriture n'a aucune importance : $12{,}4$ est le plus grand des trois alors qu'il est le plus court à écrire."
+          ],
+          "attention": "Méthode et pièges fréquents : ne dis jamais que $3{,}69$ est plus grand que $3{,}7$ parce que $69 > 7$. Les chiffres après la virgule ne forment pas un entier : on compare rang par rang. Écris les deux nombres avec le même nombre de décimales ($3{,}69$ et $3{,}70$) puis compare. Retiens aussi que $0{,}09 < 0{,}1$ : $9$ centièmes sont moins que $1$ dixième.",
+          "tableau": {
+            "titre": "Comparer deux décimaux",
+            "headers": [
+              "Nombres",
+              "Rang qui décide",
+              "Conclusion"
+            ],
+            "rows": [
+              [
+                "$12{,}4$ et $12{,}04$",
+                "dixièmes : 4 et 0",
+                "$12{,}4 > 12{,}04$"
+              ],
+              [
+                "$3{,}7$ et $3{,}69$",
+                "dixièmes : 7 et 6",
+                "$3{,}7 > 3{,}69$"
+              ],
+              [
+                "$5{,}20$ et $5{,}2$",
+                "aucun, égaux",
+                "$5{,}20 = 5{,}2$"
+              ],
+              [
+                "$0{,}09$ et $0{,}1$",
+                "dixièmes : 0 et 1",
+                "$0{,}09 < 0{,}1$"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Ranger plusieurs nombres et les placer sur une droite",
+      "introduction": [
+        "Quand on a plus de deux nombres, on les écrit tous avec le même nombre de décimales, on les compare, puis on les range. La droite graduée donne une image : le plus grand est le plus à droite."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Ranger dans l’ordre croissant ou décroissant",
+          "contenu": [
+            "Pour ranger $3{,}5$ ; $3{,}05$ ; $3{,}55$ ; $0{,}9$ ; $3{,}5$ dans l'ordre croissant, on écrit les nombres avec deux décimales : $3{,}50$ ; $3{,}05$ ; $3{,}55$ ; $0{,}90$ ; $3{,}50$. Le plus petit est $0{,}90$. Ensuite viennent $3{,}05$ puis $3{,}50$ (deux fois) et enfin $3{,}55$. Ordre croissant : $0{,}9 < 3{,}05 < 3{,}5 = 3{,}5 < 3{,}55$.",
+            "Dans l'ordre décroissant, on renverse la liste : $3{,}55 > 3{,}5 > 3{,}05 > 0{,}9$. Pour un tableau de prix au marché de Kaolack, on range souvent du moins cher au plus cher : c'est l'ordre croissant des prix."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Ranger des temps de course",
+              "enonce": "Ranger du plus rapide au moins rapide les temps $12{,}4$ ; $12{,}04$ ; $12{,}39$ ; $12{,}40$ ; $11{,}9$ (en secondes).",
+              "etapes": [
+                "On écrit avec deux décimales : $12{,}40$ ; $12{,}04$ ; $12{,}39$ ; $12{,}40$ ; $11{,}90$.",
+                "On compare d'abord les parties entières : $11{,}90$ est le plus petit, car $11 < 12$.",
+                "Puis $12{,}04 < 12{,}39 < 12{,}40$, avec deux temps égaux à $12{,}40$."
+              ],
+              "conclusion": "Du plus rapide au moins rapide : $11{,}9 < 12{,}04 < 12{,}39 < 12{,}4 = 12{,}40$."
+            }
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "La droite graduée",
+          "contenu": [
+            "Sur une droite graduée, chaque nombre correspond à un point. Plus un nombre est grand, plus son point est à droite. Pour placer des décimaux, on choisit une unité de longueur, par exemple $10$ divisions entre $2$ et $3$ : chaque division vaut un dixième, $0{,}1$. Le point d'abscisse $2{,}4$ est à la quatrième division après $2$.",
+            "Pour placer $2{,}55$, on partage l'intervalle entre $2{,}5$ et $2{,}6$ en dix parties, chacune valant un centième : $2{,}55$ est au milieu. On lit un nombre en regardant combien de divisions sépare le point d'un repère entier connu. Sur le schéma, les points $2{,}4$, $2{,}55$ et $2{,}7$ sont dans l'ordre croissant de gauche à droite."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6e-maths-04-rangement"
+      ]
+    },
+    {
+      "titre": "Encadrer et intercaler",
+      "introduction": [
+        "Encadrer un nombre, c'est trouver deux nombres, un plus petit et un plus grand, entre lesquels il se trouve. Intercaler, c'est trouver un nombre situé entre deux autres."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Encadrer un décimal",
+          "contenu": [
+            "Encadrer $7{,}382$ **à l'unité**, c'est donner les deux entiers consécutifs qui l'entourent : $7 < 7{,}382 < 8$. L'encadrer **au dixième**, c'est donner deux multiples de $0{,}1$ consécutifs : $7{,}3 < 7{,}382 < 7{,}4$. L'encadrer **au centième** : $7{,}38 < 7{,}382 < 7{,}39$.",
+            "L'amplitude de l'encadrement est la différence entre ses deux bornes : $1$ à l'unité, $0{,}1$ au dixième, $0{,}01$ au centième. Plus on encadre finement, plus on connaît précisément le nombre. Pour un trajet de $70{,}43$ km relevé au compteur d'un car entre Dakar et Thiès, on peut dire qu'il est entre $70$ et $71$ km, ou entre $70{,}4$ et $70{,}5$ km."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Intercaler un nombre",
+          "contenu": [
+            "Entre deux décimaux différents, on peut toujours en intercaler un autre. Entre $2{,}4$ et $2{,}5$, on peut placer $2{,}45$ : en effet $2{,}40 < 2{,}45 < 2{,}50$. Pour en trouver, on ajoute une décimale à chaque nombre : $2{,}400$ et $2{,}500$, et on prend un nombre entre les deux, comme $2{,}437$ ou $2{,}491$.",
+            "Il n'y a donc **pas de nombre décimal « suivant »** : entre deux décimaux, il y en a une infinité, alors qu'un entier a toujours un suivant, l'entier qui vient juste après. Cette différence est importante : $2{,}4$ n'est pas « juste avant » $2{,}5$, ni $2{,}49$ « juste avant » $2{,}5$."
+          ],
+          "methode": {
+            "titre": "Ranger, encadrer ou intercaler un décimal",
+            "etapes": [
+              "Écrire tous les nombres avec le même nombre de décimales en ajoutant des zéros inutiles.",
+              "Comparer rang par rang, en partant de la partie entière puis des dixièmes.",
+              "Placer le signe < ou > et ranger la liste.",
+              "Pour encadrer, garder le nombre de décimales demandé et ajouter une unité de ce rang à la borne inférieure."
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Comparer",
+      "enonce": "Comparer avec $<$, $>$ ou $=$ : $12{,}4 \\; \\square \\; 12{,}04$ ; $3{,}7 \\; \\square \\; 3{,}69$ ; $5{,}20 \\; \\square \\; 5{,}2$ ; $0{,}09 \\; \\square \\; 0{,}1$.",
+      "corrige_etapes": [
+        "$12{,}4 > 12{,}04$ : aux dixièmes, $4 > 0$.",
+        "$3{,}7 > 3{,}69$ : on écrit $3{,}70$ et $3{,}69$ ; $70 > 69$ centièmes.",
+        "$5{,}20 = 5{,}2$ car le zéro final est inutile ; $0{,}09 < 0{,}1$ car $9$ centièmes sont moins que $10$ centièmes."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Ranger",
+      "enonce": "Ranger dans l'ordre croissant : $3{,}5$ ; $3{,}05$ ; $3{,}55$ ; $0{,}9$ ; $3{,}5$. Puis dans l'ordre décroissant : $4{,}1$ ; $4{,}01$ ; $4{,}11$ ; $4{,}0$.",
+      "corrige_etapes": [
+        "Avec deux décimales : $3{,}50$ ; $3{,}05$ ; $3{,}55$ ; $0{,}90$ ; $3{,}50$. Croissant : $0{,}9 < 3{,}05 < 3{,}5 = 3{,}5 < 3{,}55$.",
+        "Avec deux décimales : $4{,}10$ ; $4{,}01$ ; $4{,}11$ ; $4{,}00$.",
+        "Décroissant : $4{,}11 > 4{,}1 > 4{,}01 > 4{,}0$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Encadrer",
+      "enonce": "Encadrer $7{,}382$ à l'unité, au dixième et au centième. Donner l'amplitude de chaque encadrement.",
+      "corrige_etapes": [
+        "À l'unité : $7 < 7{,}382 < 8$, amplitude $1$.",
+        "Au dixième : $7{,}3 < 7{,}382 < 7{,}4$, amplitude $0{,}1$.",
+        "Au centième : $7{,}38 < 7{,}382 < 7{,}39$, amplitude $0{,}01$ ; plus l'encadrement est fin, plus il est précis."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Intercaler",
+      "enonce": "1) Donner un nombre entre $2{,}4$ et $2{,}5$. 2) Donner trois nombres entre $0{,}7$ et $0{,}71$. 3) Existe-t-il un décimal juste après $2{,}4$ ? Justifier.",
+      "corrige_etapes": [
+        "1) $2{,}45$ convient : $2{,}40 < 2{,}45 < 2{,}50$.",
+        "2) On écrit $0{,}700$ et $0{,}710$ : $0{,}703$, $0{,}705$ et $0{,}709$ conviennent.",
+        "3) Non : entre deux décimaux différents on peut toujours en intercaler un autre ; il n'existe pas de décimal « suivant »."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "La course de Saint-Louis",
+      "enonce": "Cinq élèves réalisent au $100$ m : Moussa $12{,}4$ s ; Fatou $12{,}04$ s ; Ibrahima $12{,}39$ s ; Awa $11{,}9$ s ; Binta $12{,}40$ s. 1) Écrire tous les temps avec deux décimales. 2) Établir le classement du premier au dernier. 3) Quels élèves ont le même temps ?",
+      "corrige_etapes": [
+        "1) $12{,}40$ ; $12{,}04$ ; $12{,}39$ ; $11{,}90$ ; $12{,}40$.",
+        "2) Le plus petit temps gagne : Awa ($11{,}9$), Fatou ($12{,}04$), Ibrahima ($12{,}39$), puis Moussa et Binta.",
+        "3) Moussa et Binta ont le même temps, $12{,}4$ s, car $12{,}40 = 12{,}4$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Les prix du marché de Kaolack",
+      "enonce": "Au marché de Kaolack, le kilogramme de tomates coûte $850{,}5$ FCFA, celui d'oignons $795{,}25$ FCFA, de poisson $2\\,150$ FCFA et de piment $850{,}05$ FCFA. 1) Ranger ces prix du moins cher au plus cher. 2) Encadrer le prix du piment à l'unité et au dixième. 3) Intercaler un prix entre le piment et les tomates. 4) Quel produit est le plus cher ? le moins cher ?",
+      "corrige_etapes": [
+        "1) Avec deux décimales : $850{,}50$ ; $795{,}25$ ; $2\\,150{,}00$ ; $850{,}05$. Ordre croissant : $795{,}25 < 850{,}05 < 850{,}5 < 2\\,150$.",
+        "2) À l'unité : $850 < 850{,}05 < 851$ ; au dixième : $850 < 850{,}05 < 850{,}1$, car $850{,}05$ est entre $850{,}0$ et $850{,}1$.",
+        "3) Entre $850{,}05$ et $850{,}50$, par exemple $850{,}3$ convient.",
+        "4) Le plus cher est le poisson ($2\\,150$ FCFA) ; le moins cher est l'oignon ($795{,}25$ FCFA)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel nombre est le plus grand ?",
+      "options": [
+        "$3{,}69$",
+        "$3{,}7$",
+        "$3{,}6$",
+        "$3{,}09$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$3{,}70 > 3{,}69$."
+    },
+    {
+      "question": "$12{,}4$ comparé à $12{,}04$ :",
+      "options": [
+        "$12{,}4 < 12{,}04$",
+        "$12{,}4 > 12{,}04$",
+        "$12{,}4 = 12{,}04$",
+        "on ne peut pas dire"
+      ],
+      "correctIndex": 1,
+      "explanation": "Aux dixièmes : 4 > 0."
+    },
+    {
+      "question": "Quelle égalité est vraie ?",
+      "options": [
+        "$5{,}2 = 5{,}20$",
+        "$5{,}2 = 5{,}02$",
+        "$5{,}02 = 5{,}2$",
+        "$5{,}2 = 52$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le zéro final est inutile."
+    },
+    {
+      "question": "Dans quel ordre est : $0{,}9 < 3{,}05 < 3{,}5$ ?",
+      "options": [
+        "Croissant",
+        "Décroissant",
+        "Aucun",
+        "Égal"
+      ],
+      "correctIndex": 0,
+      "explanation": "Du plus petit au plus grand."
+    },
+    {
+      "question": "Encadrement de $7{,}382$ à l'unité :",
+      "options": [
+        "$7 < 7{,}382 < 8$",
+        "$7{,}3 < 7{,}382 < 7{,}4$",
+        "$8 < 7{,}382 < 9$",
+        "$6 < 7{,}382 < 7$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Deux entiers consécutifs."
+    },
+    {
+      "question": "Encadrement de $7{,}382$ au dixième :",
+      "options": [
+        "$7{,}3 < 7{,}382 < 7{,}4$",
+        "$7{,}38 < 7{,}382 < 7{,}39$",
+        "$7 < 7{,}382 < 8$",
+        "$7{,}4 < 7{,}382 < 7{,}5$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Deux dixièmes consécutifs."
+    },
+    {
+      "question": "Un nombre entre $2{,}4$ et $2{,}5$ :",
+      "options": [
+        "$2{,}45$",
+        "$2{,}6$",
+        "$2{,}35$",
+        "$2{,}5$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$2{,}40 < 2{,}45 < 2{,}50$."
+    },
+    {
+      "question": "Quelle comparaison est fausse ?",
+      "options": [
+        "$0{,}09 < 0{,}1$",
+        "$3{,}7 > 3{,}69$",
+        "$0{,}5 > 0{,}49$",
+        "$2{,}3 < 2{,}25$"
+      ],
+      "correctIndex": 3,
+      "explanation": "$2{,}30 > 2{,}25$ : la dernière est fausse."
+    },
+    {
+      "question": "Y a-t-il un décimal juste après $2{,}4$ ?",
+      "options": [
+        "Oui, $2{,}41$",
+        "Oui, $2{,}401$",
+        "Non, il y en a une infinité",
+        "Oui, $2{,}5$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Entre deux décimaux, on peut toujours en intercaler un autre."
+    },
+    {
+      "question": "À la course, le gagnant a :",
+      "options": [
+        "le plus grand temps",
+        "le plus petit temps",
+        "le temps le plus long à écrire",
+        "un temps entier"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le plus petit temps correspond au plus rapide."
+    },
+    {
+      "question": "Le symbole $<$ signifie :",
+      "options": [
+        "plus grand que",
+        "plus petit que",
+        "égal à",
+        "différent de"
+      ],
+      "correctIndex": 1,
+      "explanation": "La pointe est tournée vers le plus petit nombre."
+    }
+  ],
+  "fiche_memo": [
+    "On compare d’abord les parties entières, puis les dixièmes, les centièmes, les millièmes.",
+    "On écrit les nombres avec le même nombre de décimales avant de comparer.",
+    "Un nombre n’est pas plus grand parce qu’il a plus de chiffres après la virgule.",
+    "Ordre croissant : du plus petit au plus grand ; décroissant : l'inverse.",
+    "Sur une droite graduée, le plus grand nombre est le plus à droite.",
+    "Entre deux décimaux différents, on peut toujours en intercaler un autre."
+  ],
+  "lexique": [
+    {
+      "terme": "Ordre croissant",
+      "definition": "Du plus petit au plus grand."
+    },
+    {
+      "terme": "Ordre décroissant",
+      "definition": "Du plus grand au plus petit."
+    },
+    {
+      "terme": "Encadrement",
+      "definition": "Deux bornes entre lesquelles se trouve le nombre."
+    },
+    {
+      "terme": "Amplitude",
+      "definition": "Différence entre les deux bornes d’un encadrement."
+    },
+    {
+      "terme": "Intercaler",
+      "definition": "Placer un nombre entre deux autres."
+    },
+    {
+      "terme": "Droite graduée",
+      "definition": "Droite sur laquelle chaque point correspond à un nombre."
+    },
+    {
+      "terme": "Comparer",
+      "definition": "Dire lequel de deux nombres est le plus grand ou s’ils sont égaux."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Méthode",
+      "front": "Par quoi commence-t-on pour comparer deux décimaux ?",
+      "back": "Par les parties entières, puis dixièmes, centièmes, millièmes."
+    },
+    {
+      "tag": "Piège",
+      "front": "$3{,}69$ est-il plus grand que $3{,}7$ ?",
+      "back": "Non : $3{,}69 < 3{,}70$."
+    },
+    {
+      "tag": "Astuce",
+      "front": "Que fait-on avant de comparer ?",
+      "back": "On écrit les nombres avec le même nombre de décimales."
+    },
+    {
+      "tag": "Droite",
+      "front": "Où se place le plus grand nombre sur une droite graduée ?",
+      "back": "Le plus à droite."
+    },
+    {
+      "tag": "Encadrer",
+      "front": "Encadrement de $7{,}382$ au dixième ?",
+      "back": "$7{,}3 < 7{,}382 < 7{,}4$."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Existe-t-il un décimal juste après un autre ?",
+      "back": "Non, il y en a une infinité entre deux décimaux."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Activités numériques",
+  "resume_court": "Comparer deux décimaux en partant de la partie entière puis des rangs décimaux, utiliser les symboles <, > et =, ranger plusieurs nombres, les placer sur une droite graduée, encadrer et intercaler un décimal.",
+  "schemas": [
+    {
+      "id": "6e-maths-04-rangement",
+      "titre": "Droite graduée et rangement de décimaux",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Droite graduée avec les nombres 2,4 ; 2,45 ; 2,5 et 2,6 rangés du plus petit au plus grand\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Ranger des décimaux sur une droite graduée</text>\n  <line x1=\"50\" y1=\"110\" x2=\"670\" y2=\"110\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <polygon points=\"670,102 686,110 670,118\" fill=\"#0F172A\"/>\n  <line x1=\"70\" y1=\"98\" x2=\"70\" y2=\"122\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"125\" y1=\"102\" x2=\"125\" y2=\"118\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"180\" y1=\"102\" x2=\"180\" y2=\"118\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"235\" y1=\"102\" x2=\"235\" y2=\"118\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"290\" y1=\"102\" x2=\"290\" y2=\"118\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"345\" y1=\"98\" x2=\"345\" y2=\"122\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"400\" y1=\"102\" x2=\"400\" y2=\"118\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"455\" y1=\"102\" x2=\"455\" y2=\"118\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"510\" y1=\"102\" x2=\"510\" y2=\"118\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"565\" y1=\"102\" x2=\"565\" y2=\"118\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"620\" y1=\"98\" x2=\"620\" y2=\"122\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"70\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">2</text><text x=\"345\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">2,5</text><text x=\"620\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">3</text>\n  <circle cx=\"290\" cy=\"110\" r=\"8\" fill=\"#E85D3F\"/><text x=\"290\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#E85D3F\">2,4</text>\n  <circle cx=\"372\" cy=\"110\" r=\"8\" fill=\"#3B82F6\"/><text x=\"372\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#3B82F6\">2,55</text>\n  <circle cx=\"455\" cy=\"110\" r=\"8\" fill=\"#10B981\"/><text x=\"455\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#10B981\">2,7</text>\n  <rect x=\"40\" y=\"175\" width=\"640\" height=\"100\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Plus on va vers la droite, plus le nombre est grand</text>\n  <text x=\"360\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"16\" font-weight=\"700\" fill=\"#E85D3F\">2,4 &lt; 2,55 &lt; 2,7</text>\n  <text x=\"360\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">On compare d’abord les parties entières, puis dixième, centième, millième</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Sur la droite graduée, plus un nombre est grand, plus son point est à droite : $2{,}4 < 2{,}55 < 2{,}7$."
+        },
+        {
+          "num": 2,
+          "label": "Entre deux repères entiers, on place dix divisions : chacune vaut un dixième."
+        },
+        {
+          "num": 3,
+          "label": "On compare dans l’ordre : partie entière, dixième, centième, millième."
+        }
+      ]
+    }
+  ]
+}

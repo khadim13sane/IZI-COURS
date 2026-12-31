@@ -1,0 +1,492 @@
+{
+  "id": "6eme-maths-02-addition-decimaux",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "mathematiques",
+  "numero_chapitre": 2,
+  "titre_chapitre": "Addition de deux nombres décimaux",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Poser et effectuer l’addition de deux ou plusieurs décimaux en alignant les virgules.",
+    "Contrôler un résultat par un ordre de grandeur.",
+    "Utiliser la commutativité et l’associativité pour regrouper les termes.",
+    "Résoudre un problème concret conduisant à une addition de décimaux."
+  ],
+  "prerequis": [
+    "Écriture décimale, rangs des chiffres et zéros inutiles.",
+    "Addition posée des entiers avec retenues."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Combien font $478 + 256$ ?",
+      "options": [
+        "$724$",
+        "$734$",
+        "$634$",
+        "$744$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$478 + 256 = 734$ avec deux retenues."
+    },
+    {
+      "question": "Quel nombre est égal à $3{,}5$ ?",
+      "options": [
+        "$3{,}05$",
+        "$3{,}50$",
+        "$35{,}0$",
+        "$0{,}35$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un zéro à droite de la partie décimale est inutile."
+    },
+    {
+      "question": "Combien font $9 + 6 + 1$ ?",
+      "options": [
+        "$15$",
+        "$16$",
+        "$17$",
+        "$14$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$9 + 6 + 1 = 16$."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Additionner des décimaux : la technique posée",
+      "introduction": [
+        "Au marché de Kaolack, Fatou achète des oignons à $1\\,250{,}5$ FCFA le lot et du poisson à $985{,}75$ FCFA, et veut connaître la dépense totale. Pour additionner des nombres à virgule, on utilise la même technique que pour les entiers, avec une précaution essentielle : l'alignement des virgules."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Aligner les virgules, ajouter des zéros",
+          "contenu": [
+            "Pour poser une addition de décimaux, on écrit les nombres l'un sous l'autre de façon que **les virgules soient dans la même colonne**. Ainsi les unités sont sous les unités, les dixièmes sous les dixièmes, les centièmes sous les centièmes. C'est cet alignement qui garantit qu'on additionne des chiffres de même rang.",
+            "Quand les deux nombres n'ont pas le même nombre de décimales, on complète le plus court avec des zéros inutiles à droite : $47{,}5$ devient $47{,}50$. Cela ne change pas sa valeur, mais cela rend la colonne des centièmes complète. On additionne ensuite comme des entiers, de la droite vers la gauche, avec les retenues, et on place la virgule dans le résultat sous celles des termes.",
+            "Exemple : $47{,}5 + 8{,}25$. On écrit $47{,}50$ au-dessus de $8{,}25$. Centièmes : $0 + 5 = 5$. Dixièmes : $5 + 2 = 7$. Unités : $7 + 8 = 15$, on pose $5$ et on retient $1$. Dizaines : $4 + 1 = 5$. Résultat : $55{,}75$."
+          ],
+          "attention": "Méthode et pièges fréquents : l'erreur la plus courante consiste à aligner les chiffres à droite comme des entiers. Pour $47{,}5 + 8{,}25$, cela revient à additionner $5$ dixièmes avec $5$ centièmes, ce qui est faux. Aligne toujours les virgules, ajoute les zéros qui manquent, puis vérifie avec un ordre de grandeur : $48 + 8 = 56$ est proche de $55{,}75$. Écris aussi un entier avec une virgule : $12 = 12{,}00$.",
+          "formules": [
+            "a + b = \\text{somme des deux nombres}, \\quad \\text{termes : } a \\text{ et } b"
+          ],
+          "tableau": {
+            "titre": "Les termes et la somme",
+            "headers": [
+              "Opération",
+              "Termes",
+              "Somme"
+            ],
+            "rows": [
+              [
+                "$47{,}5 + 8{,}25$",
+                "$47{,}5$ et $8{,}25$",
+                "$55{,}75$"
+              ],
+              [
+                "$0{,}6 + 0{,}7$",
+                "$0{,}6$ et $0{,}7$",
+                "$1{,}3$"
+              ],
+              [
+                "$12 + 3{,}04$",
+                "$12$ et $3{,}04$",
+                "$15{,}04$"
+              ],
+              [
+                "$9{,}99 + 0{,}01$",
+                "$9{,}99$ et $0{,}01$",
+                "$10$"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Contrôler par un ordre de grandeur",
+          "contenu": [
+            "Un **ordre de grandeur** est un calcul rapide fait avec des nombres arrondis, qui donne une idée du résultat. Pour $47{,}5 + 8{,}25$, on arrondit à l'unité : $48 + 8 = 56$. Le résultat posé $55{,}75$ est proche de $56$ : il est plausible. Si on avait trouvé $5{,}575$ ou $135{,}75$, l'ordre de grandeur aurait signalé l'erreur de virgule.",
+            "On peut aussi arrondir à la dizaine pour aller plus vite : $47{,}5 \\approx 50$ et $8{,}25 \\approx 10$, donc la somme est proche de $60$. Plus on arrondit, plus l'estimation est grossière, mais elle suffit à repérer une virgule mal placée ou une retenue oubliée."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6e-maths-02-addition"
+      ]
+    },
+    {
+      "titre": "Propriétés de l’addition et calcul mental",
+      "introduction": [
+        "Certaines propriétés de l'addition permettent de calculer plus vite, sans poser l'opération. Elles sont valables pour tous les décimaux."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Commutativité et associativité",
+          "contenu": [
+            "L'addition est **commutative** : on peut changer l'ordre des termes sans changer la somme, $a + b = b + a$. Ainsi $3{,}2 + 5{,}8 = 5{,}8 + 3{,}2 = 9$. Elle est aussi **associative** : pour trois termes, on peut regrouper comme on veut, $(a + b) + c = a + (b + c)$.",
+            "On utilise ces propriétés pour regrouper les nombres qui s'ajoutent facilement. Pour $2{,}7 + 4{,}3 + 1{,}6$, on regroupe $2{,}7 + 4{,}3 = 7$ puis $7 + 1{,}6 = 8{,}6$. Pour $0{,}25 + 3{,}4 + 0{,}75$, on regroupe $0{,}25 + 0{,}75 = 1$ puis $1 + 3{,}4 = 4{,}4$. Ces regroupements s'appellent des compléments : deux nombres dont la somme est un entier simple.",
+            "Le nombre $0$ est **neutre** pour l'addition : $a + 0 = a$. Ajouter $0{,}0$ ou $0{,}00$ ne change donc rien, et on retrouve la règle des zéros inutiles."
+          ],
+          "formules": [
+            "a + b = b + a",
+            "(a + b) + c = a + (b + c)"
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer en regroupant",
+              "enonce": "Calculer astucieusement $A = 2{,}7 + 4{,}3 + 1{,}6$ et $B = 0{,}25 + 3{,}4 + 0{,}75$.",
+              "etapes": [
+                "$A$ : on regroupe les nombres dont la somme est entière, $2{,}7 + 4{,}3 = 7$, puis $7 + 1{,}6 = 8{,}6$.",
+                "$B$ : on regroupe $0{,}25 + 0{,}75 = 1$, puis $1 + 3{,}4 = 4{,}4$."
+              ],
+              "conclusion": "$A = 8{,}6$ et $B = 4{,}4$."
+            }
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Compléments à l’entier supérieur",
+          "contenu": [
+            "Pour calculer de tête une somme comme $6{,}8 + 2{,}5$, on peut passer par l'entier : $6{,}8 + 0{,}2 = 7$, il reste $2{,}3$ à ajouter, soit $7 + 2{,}3 = 9{,}3$. On a décomposé $2{,}5 = 0{,}2 + 2{,}3$ pour atteindre un entier.",
+            "Les compléments à $1$ sont à connaître : $0{,}1 + 0{,}9$ ; $0{,}2 + 0{,}8$ ; $0{,}25 + 0{,}75$ ; $0{,}3 + 0{,}7$ valent tous $1$. Les compléments à $10$ aussi : $6{,}4 + 3{,}6 = 10$. Ils servent pour rendre la monnaie, vérifier une facture ou calculer une longueur totale."
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Problèmes d’addition",
+      "introduction": [
+        "Dans la vie courante, additionner des décimaux revient à cumuler des longueurs, des masses, des durées ou des prix. Pour un problème, on repère les quantités à cumuler, on pose l'addition et on rédige la réponse avec l'unité."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Résoudre un problème avec une addition",
+          "contenu": [
+            "À Dakar, un tailleur achète trois coupons de tissu de $2{,}35$ m, $1{,}8$ m et $0{,}95$ m. Pour connaître la longueur totale, il additionne : $2{,}35 + 1{,}80 + 0{,}95$. Les centièmes donnent $5 + 0 + 5 = 10$, on pose $0$ et on retient $1$. Les dixièmes : $3 + 8 + 9 + 1 = 21$, on pose $1$ et on retient $2$. Les unités : $2 + 1 + 0 + 2 = 5$. Résultat : $5{,}10 = 5{,}1$ m.",
+            "Pour vérifier, on arrondit : $2{,}35 \\approx 2$, $1{,}8 \\approx 2$, $0{,}95 \\approx 1$, soit $5$. Le résultat $5{,}1$ m est cohérent. On conclut par une phrase : « Le tailleur a acheté $5{,}1$ m de tissu au total. » La réponse doit toujours rappeler l'unité."
+          ],
+          "methode": {
+            "titre": "Résoudre un problème d’addition",
+            "etapes": [
+              "Repérer les quantités à cumuler et l’unité commune.",
+              "Poser l’opération en alignant les virgules et en complétant avec des zéros.",
+              "Calculer en respectant les retenues, puis placer la virgule.",
+              "Contrôler par un ordre de grandeur et rédiger la phrase réponse avec l’unité."
+            ]
+          }
+        },
+        {
+          "numero": "3.2",
+          "titre": "Additionner des mesures dans la même unité",
+          "contenu": [
+            "On ne peut additionner que des mesures exprimées dans la **même unité**. Pour additionner $1{,}5$ m et $25$ cm, on convertit d'abord : $25$ cm $= 0{,}25$ m, puis $1{,}5 + 0{,}25 = 1{,}75$ m. De même pour les durées : $1{,}5$ h n'est pas $1$ h $5$ min.",
+            "Un commerçant de Thiès vend un sac de riz de $24{,}5$ kg et un sac de mil de $12{,}75$ kg. La masse totale est $24{,}50 + 12{,}75 = 37{,}25$ kg. Si le camion ne peut porter que $40$ kg, il reste $40 - 37{,}25 = 2{,}75$ kg de place : ce type de question conduit à une soustraction, étudiée au chapitre suivant."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Poser des additions",
+      "enonce": "Poser et calculer : $A = 12{,}4 + 3{,}75$ ; $B = 0{,}68 + 0{,}7$ ; $C = 25 + 4{,}305$ ; $D = 9{,}99 + 0{,}01$.",
+      "corrige_etapes": [
+        "$A = 12{,}40 + 3{,}75 = 16{,}15$ : on ajoute un zéro à $12{,}4$ puis on aligne les virgules.",
+        "$B = 0{,}68 + 0{,}70 = 1{,}38$.",
+        "$C = 25{,}000 + 4{,}305 = 29{,}305$ ; $D = 10$ car $9{,}99 + 0{,}01 = 10{,}00$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Ordre de grandeur",
+      "enonce": "1) Donner un ordre de grandeur de $48{,}7 + 9{,}2$. 2) Calculer la somme exacte. 3) Un élève trouve $5{,}79$ : peut-il avoir raison ?",
+      "corrige_etapes": [
+        "1) On arrondit à l'unité : $49 + 9 = 58$, donc la somme est proche de $58$.",
+        "2) $48{,}7 + 9{,}2 = 57{,}9$.",
+        "3) Non : $5{,}79$ est dix fois trop petit ; l'ordre de grandeur $58$ montre que la virgule est mal placée."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calculer astucieusement",
+      "enonce": "Calculer en regroupant : $A = 2{,}7 + 4{,}3 + 1{,}6$ ; $B = 0{,}25 + 3{,}4 + 0{,}75$ ; $C = 1{,}9 + 5{,}6 + 0{,}1 + 4{,}4$.",
+      "corrige_etapes": [
+        "$A = (2{,}7 + 4{,}3) + 1{,}6 = 7 + 1{,}6 = 8{,}6$.",
+        "$B = (0{,}25 + 0{,}75) + 3{,}4 = 1 + 3{,}4 = 4{,}4$.",
+        "$C = (1{,}9 + 0{,}1) + (5{,}6 + 4{,}4) = 2 + 10 = 12$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Cases à compléter",
+      "enonce": "Trouver le nombre qui manque : $3{,}6 + \\square = 10$ ; $\\square + 0{,}85 = 1$ ; $7{,}25 + \\square = 9$. Expliquer la méthode.",
+      "corrige_etapes": [
+        "$3{,}6 + 6{,}4 = 10$ : le complément à $10$ de $3{,}6$ est $6{,}4$.",
+        "$0{,}15 + 0{,}85 = 1$ : on cherche ce qui manque à $0{,}85$ pour atteindre $1$.",
+        "$7{,}25 + 1{,}75 = 9$ : on passe à l'entier $8$ avec $0{,}75$, puis il reste $1$, soit $1{,}75$ en tout."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Le tailleur de Dakar",
+      "enonce": "Un tailleur de Dakar achète trois coupons de tissu de $2{,}35$ m, $1{,}8$ m et $0{,}95$ m. 1) Calculer la longueur totale. 2) Vérifier avec un ordre de grandeur. 3) Le patron demande $6$ m : le tissu suffit-il ?",
+      "corrige_etapes": [
+        "1) $2{,}35 + 1{,}80 + 0{,}95 = 5{,}10$, soit $5{,}1$ m.",
+        "2) $2 + 2 + 1 = 5$ : le résultat $5{,}1$ est cohérent.",
+        "3) $5{,}1 < 6$ : le tissu ne suffit pas, il manque $0{,}9$ m."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Les achats de Fatou",
+      "enonce": "Au marché de Kaolack, Fatou achète des oignons à $1\\,250{,}5$ FCFA, du poisson à $985{,}75$ FCFA et des tomates à $432{,}25$ FCFA. 1) Calculer la dépense totale. 2) Donner un ordre de grandeur pour la vérifier. 3) Elle paie avec $3\\,000$ FCFA : cela suffit-il ? 4) Calculer $0{,}6 + 0{,}7 + 0{,}4$ en regroupant.",
+      "corrige_etapes": [
+        "1) $1\\,250{,}50 + 985{,}75 + 432{,}25 = 2\\,668{,}50$ FCFA.",
+        "2) $1\\,250 + 990 + 430 = 2\\,670$ : proche de $2\\,668{,}5$, le résultat est plausible.",
+        "3) $2\\,668{,}5 < 3\\,000$ : oui, cela suffit, et il reste $331{,}5$ FCFA.",
+        "4) $0{,}6 + 0{,}4 = 1$ puis $1 + 0{,}7 = 1{,}7$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Pour poser $12{,}4 + 3{,}75$, que doit-on aligner ?",
+      "options": [
+        "Les chiffres à droite",
+        "Les virgules",
+        "Les chiffres à gauche",
+        "Rien"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les virgules sont dans la même colonne."
+    },
+    {
+      "question": "Combien vaut $12{,}4 + 3{,}75$ ?",
+      "options": [
+        "$16{,}15$",
+        "$15{,}79$",
+        "$16{,}79$",
+        "$4{,}99$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$12{,}40 + 3{,}75 = 16{,}15$."
+    },
+    {
+      "question": "Combien vaut $0{,}6 + 0{,}7$ ?",
+      "options": [
+        "$0{,}13$",
+        "$1{,}3$",
+        "$1{,}13$",
+        "$13$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$6 + 7 = 13$ dixièmes, soit $1{,}3$."
+    },
+    {
+      "question": "Combien vaut $9{,}99 + 0{,}01$ ?",
+      "options": [
+        "$9{,}100$",
+        "$10$",
+        "$9{,}1$",
+        "$1{,}0$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$99 + 1 = 100$ centièmes, soit $10$."
+    },
+    {
+      "question": "Un ordre de grandeur de $48{,}7 + 9{,}2$ est :",
+      "options": [
+        "$40$",
+        "$58$",
+        "$570$",
+        "$5{,}8$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$49 + 9 = 58$."
+    },
+    {
+      "question": "L'addition est commutative signifie :",
+      "options": [
+        "$a + b = b + a$",
+        "$a + b = a \\times b$",
+        "$a + 0 = 0$",
+        "$a + b < a$"
+      ],
+      "correctIndex": 0,
+      "explanation": "On peut échanger les termes."
+    },
+    {
+      "question": "Quel est le complément à $1$ de $0{,}35$ ?",
+      "options": [
+        "$0{,}75$",
+        "$0{,}65$",
+        "$0{,}55$",
+        "$0{,}7$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$0{,}35 + 0{,}65 = 1$."
+    },
+    {
+      "question": "$2{,}7 + 4{,}3 + 1{,}6$ vaut :",
+      "options": [
+        "$8{,}6$",
+        "$7{,}6$",
+        "$8{,}5$",
+        "$9{,}6$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$2{,}7 + 4{,}3 = 7$ puis $7 + 1{,}6 = 8{,}6$."
+    },
+    {
+      "question": "Le nombre neutre de l'addition est :",
+      "options": [
+        "$1$",
+        "$0$",
+        "$10$",
+        "$-1$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$a + 0 = a$."
+    },
+    {
+      "question": "Pour additionner $1{,}5$ m et $25$ cm, il faut d'abord :",
+      "options": [
+        "Additionner directement",
+        "Convertir en mètres",
+        "Arrondir",
+        "Retirer la virgule"
+      ],
+      "correctIndex": 1,
+      "explanation": "$25$ cm $= 0{,}25$ m."
+    },
+    {
+      "question": "Un entier comme $12$ s'écrit aussi :",
+      "options": [
+        "$1{,}2$",
+        "$12{,}00$",
+        "$0{,}12$",
+        "$120$"
+      ],
+      "correctIndex": 1,
+      "explanation": "On peut ajouter des zéros après la virgule."
+    }
+  ],
+  "fiche_memo": [
+    "On pose l’addition en alignant les virgules, en complétant par des zéros.",
+    "On additionne de la droite vers la gauche avec les retenues, puis on place la virgule.",
+    "On contrôle avec un ordre de grandeur (nombres arrondis).",
+    "Commutativité : $a + b = b + a$ ; associativité : $(a + b) + c = a + (b + c)$.",
+    "On regroupe les compléments : 0,25 + 0,75 = 1 ; 6,4 + 3,6 = 10.",
+    "On n’additionne que des mesures dans la même unité."
+  ],
+  "lexique": [
+    {
+      "terme": "Somme",
+      "definition": "Résultat d’une addition."
+    },
+    {
+      "terme": "Terme",
+      "definition": "Chacun des nombres que l’on additionne."
+    },
+    {
+      "terme": "Commutativité",
+      "definition": "Propriété $a + b = b + a$."
+    },
+    {
+      "terme": "Associativité",
+      "definition": "Propriété $(a + b) + c = a + (b + c)$."
+    },
+    {
+      "terme": "Ordre de grandeur",
+      "definition": "Valeur approchée obtenue avec des nombres arrondis."
+    },
+    {
+      "terme": "Élément neutre",
+      "definition": "Nombre $0$ : $a + 0 = a$."
+    },
+    {
+      "terme": "Complément",
+      "definition": "Nombre à ajouter pour atteindre un entier donné."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Méthode",
+      "front": "Que doit-on aligner dans une addition de décimaux ?",
+      "back": "Les virgules, dans la même colonne."
+    },
+    {
+      "tag": "Zéros",
+      "front": "Comment poser $12{,}4 + 3{,}75$ ?",
+      "back": "On écrit $12{,}40$ puis on aligne les virgules."
+    },
+    {
+      "tag": "Contrôle",
+      "front": "À quoi sert un ordre de grandeur ?",
+      "back": "À vérifier le résultat avec des nombres arrondis."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Que dit la commutativité ?",
+      "back": "$a + b = b + a$ : on peut changer l'ordre."
+    },
+    {
+      "tag": "Astuce",
+      "front": "Comment calculer $0{,}25 + 3{,}4 + 0{,}75$ ?",
+      "back": "$0{,}25 + 0{,}75 = 1$ puis $1 + 3{,}4 = 4{,}4$."
+    },
+    {
+      "tag": "Unités",
+      "front": "Peut-on additionner 1,5 m et 25 cm directement ?",
+      "back": "Non : on convertit d'abord, $25$ cm $= 0{,}25$ m."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Activités numériques",
+  "resume_court": "Poser une addition de décimaux en alignant les virgules, contrôler le résultat par un ordre de grandeur, utiliser la commutativité et l’associativité pour calculer plus vite, et résoudre des problèmes.",
+  "schemas": [
+    {
+      "id": "6e-maths-02-addition",
+      "titre": "Addition posée de décimaux",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Addition posée de 47,5 et 8,25 avec les virgules alignées dans une même colonne\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Additionner deux décimaux : aligner les virgules</text>\n  <rect x=\"40\" y=\"44\" width=\"300\" height=\"230\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"190\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Opération posée</text>\n  <text x=\"150\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"26\" font-weight=\"700\" fill=\"#0F172A\">4 7 , 5 0</text>\n  <text x=\"100\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"26\" font-weight=\"700\" fill=\"#E85D3F\">+</text>\n  <text x=\"150\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"26\" font-weight=\"700\" fill=\"#0F172A\">  8 , 2 5</text>\n  <line x1=\"95\" y1=\"164\" x2=\"300\" y2=\"164\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <text x=\"150\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"26\" font-weight=\"700\" fill=\"#10B981\">5 5 , 7 5</text>\n  <text x=\"190\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">les virgules sont dans la même colonne</text>\n  <rect x=\"370\" y=\"44\" width=\"310\" height=\"105\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"525\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Ordre de grandeur</text>\n  <text x=\"525\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\">47,5 ≈ 48 et 8,25 ≈ 8</text>\n  <text x=\"525\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#E85D3F\">48 + 8 = 56, donc le résultat ≈ 56</text>\n  <rect x=\"370\" y=\"165\" width=\"310\" height=\"109\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <text x=\"525\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Propriétés</text>\n  <text x=\"525\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">a + b = b + a  (commutativité)</text>\n  <text x=\"525\" y=\"238\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">(a + b) + c = a + (b + c)</text>\n  <text x=\"525\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">0,3 + 0,7 = 1  (compléments)</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Les virgules sont alignées dans la même colonne : $47{,}50 + 8{,}25 = 55{,}75$."
+        },
+        {
+          "num": 2,
+          "label": "On contrôle avec un ordre de grandeur : $48 + 8 = 56$."
+        },
+        {
+          "num": 3,
+          "label": "L'addition est commutative et associative ; on regroupe les compléments à un entier."
+        }
+      ]
+    }
+  ]
+}

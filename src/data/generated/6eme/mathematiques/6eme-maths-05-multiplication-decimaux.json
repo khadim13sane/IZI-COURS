@@ -1,0 +1,498 @@
+{
+  "id": "6eme-maths-05-multiplication-decimaux",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "mathematiques",
+  "numero_chapitre": 5,
+  "titre_chapitre": "Multiplication des nombres décimaux arithmétiques",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Effectuer la multiplication de deux décimaux en comptant les décimales.",
+    "Multiplier un décimal par 10, 100, 1 000 et par 0,1 ; 0,01 ; 0,001.",
+    "Utiliser la commutativité, l’associativité et la distributivité pour calculer plus vite.",
+    "Résoudre un problème de prix, de longueur ou d’aire par une multiplication."
+  ],
+  "prerequis": [
+    "Multiplication posée des entiers.",
+    "Addition et soustraction des décimaux.",
+    "Rangs des chiffres."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Combien font $34 \\times 25$ ?",
+      "options": [
+        "$750$",
+        "$850$",
+        "$800$",
+        "$950$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$34 \\times 25 = 850$."
+    },
+    {
+      "question": "Combien font $4 \\times 0{,}5$ ?",
+      "options": [
+        "$20$",
+        "$2$",
+        "$0{,}2$",
+        "$0{,}02$"
+      ],
+      "correctIndex": 1,
+      "explanation": "La moitié de 4 est 2."
+    },
+    {
+      "question": "Combien font $7 \\times 10$ ?",
+      "options": [
+        "$17$",
+        "$70$",
+        "$700$",
+        "$7{,}10$"
+      ],
+      "correctIndex": 1,
+      "explanation": "On ajoute un zéro."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Multiplier deux nombres décimaux",
+      "introduction": [
+        "Au marché de Kaolack, une commerçante vend du tissu à $3\\,400$ FCFA le mètre. Mariama en achète $2{,}5$ m. Combien paie-t-elle ? Il faut multiplier $3\\,400$ par $2{,}5$. Pour multiplier deux nombres à virgule, on oublie les virgules, on multiplie comme des entiers, puis on replace la virgule à la fin."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "La technique : on compte les décimales",
+          "contenu": [
+            "Pour calculer $3{,}4 \\times 2{,}5$, on effectue d'abord la multiplication des entiers $34 \\times 25 = 850$. Puis on compte le nombre total de chiffres après la virgule dans les deux facteurs : $3{,}4$ en a un et $2{,}5$ en a un, soit **deux** en tout. Le résultat doit donc avoir deux décimales : $8{,}50$, soit $8{,}5$.",
+            "Cette règle vient de la nature des nombres : $3{,}4 = \\dfrac{34}{10}$ et $2{,}5 = \\dfrac{25}{10}$, donc $3{,}4 \\times 2{,}5 = \\dfrac{34 \\times 25}{10 \\times 10} = \\dfrac{850}{100} = 8{,}50$. Diviser par $100$ place la virgule deux rangs vers la gauche.",
+            "Quand le produit des entiers a moins de chiffres que le nombre de décimales demandé, on complète avec des zéros à gauche. Par exemple $0{,}3 \\times 0{,}04$ : $3 \\times 4 = 12$, il faut trois décimales ($1 + 2$), donc $0{,}012$. Le zéro après la virgule est indispensable."
+          ],
+          "attention": "Méthode et pièges fréquents : dans une multiplication, on n'aligne pas les virgules, c'est le contraire de l'addition. On compte les décimales de chaque facteur et on les additionne. Pour $0{,}3 \\times 0{,}04$, n'écris pas $0{,}12$ : il faut trois décimales, soit $0{,}012$. Vérifie avec un ordre de grandeur : $0{,}3 \\times 0{,}04$ est très petit, bien plus petit que $0{,}1$. Ne confonds pas non plus produit et somme : $0{,}3 + 0{,}04 = 0{,}34$.",
+          "formules": [
+            "\\text{décimales du produit} = \\text{décimales du 1er facteur} + \\text{décimales du 2e facteur}"
+          ],
+          "tableau": {
+            "titre": "Compter les décimales",
+            "headers": [
+              "Calcul",
+              "Produit des entiers",
+              "Décimales",
+              "Résultat"
+            ],
+            "rows": [
+              [
+                "$3{,}4 \\times 2{,}5$",
+                "$34 \\times 25 = 850$",
+                "$1 + 1 = 2$",
+                "$8{,}50 = 8{,}5$"
+              ],
+              [
+                "$0{,}3 \\times 0{,}04$",
+                "$3 \\times 4 = 12$",
+                "$1 + 2 = 3$",
+                "$0{,}012$"
+              ],
+              [
+                "$12 \\times 0{,}25$",
+                "$12 \\times 25 = 300$",
+                "$0 + 2 = 2$",
+                "$3{,}00 = 3$"
+              ],
+              [
+                "$1{,}5 \\times 1{,}5$",
+                "$15 \\times 15 = 225$",
+                "$1 + 1 = 2$",
+                "$2{,}25$"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Poser la multiplication",
+          "contenu": [
+            "Pour poser $5{,}4 \\times 3{,}2$, on écrit $54$ au-dessus de $32$ sans virgule. On multiplie $54 \\times 2 = 108$, puis $54 \\times 30 = 1\\,620$ en décalant d'un rang. La somme est $108 + 1\\,620 = 1\\,728$. Il y a deux décimales en tout, donc le résultat est $17{,}28$.",
+            "On contrôle par un ordre de grandeur : $5 \\times 3 = 15$, proche de $17{,}28$. Si on trouvait $172{,}8$ ou $1{,}728$, l'ordre de grandeur nous ferait voir l'erreur de virgule. Le nombre de chiffres du résultat est toujours cohérent avec l'ordre de grandeur."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer un produit de décimaux",
+              "enonce": "Calculer $5{,}4 \\times 3{,}2$ et $0{,}3 \\times 0{,}04$.",
+              "etapes": [
+                "$54 \\times 32 = 1\\,728$. Les facteurs ont $1 + 1 = 2$ décimales : $5{,}4 \\times 3{,}2 = 17{,}28$.",
+                "$3 \\times 4 = 12$. Les facteurs ont $1 + 2 = 3$ décimales : on écrit $0{,}012$."
+              ],
+              "conclusion": "$5{,}4 \\times 3{,}2 = 17{,}28$ et $0{,}3 \\times 0{,}04 = 0{,}012$."
+            }
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6e-maths-05-multiplication"
+      ]
+    },
+    {
+      "titre": "Multiplier par 10, 100, 1 000 et par 0,1 ; 0,01 ; 0,001",
+      "introduction": [
+        "Multiplier par une puissance de dix est le calcul le plus rapide : on déplace la virgule. C'est très utile pour convertir des unités de longueur, de masse ou de capacité."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Multiplier par 10, 100, 1 000",
+          "contenu": [
+            "Multiplier un décimal par $10$, $100$ ou $1\\,000$, c'est décaler la virgule de $1$, $2$ ou $3$ rangs **vers la droite**, en ajoutant des zéros si nécessaire. Ainsi $4{,}56 \\times 10 = 45{,}6$ ; $4{,}56 \\times 100 = 456$ ; $4{,}56 \\times 1\\,000 = 4\\,560$. Chaque chiffre prend une valeur dix fois, cent fois ou mille fois plus grande.",
+            "En pratique, cela donne les conversions : $2{,}35$ m $\\times 100 = 235$ cm ; $1{,}2$ kg $\\times 1\\,000 = 1\\,200$ g ; $0{,}75$ L $\\times 1\\,000 = 750$ mL. Un sac de mil de $12{,}5$ kg contient $12{,}5 \\times 1\\,000 = 12\\,500$ g."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Multiplier par 0,1 ; 0,01 ; 0,001",
+          "contenu": [
+            "Multiplier par $0{,}1$, c'est prendre un dixième du nombre, donc le **diviser par $10$** : la virgule se décale d'un rang **vers la gauche**. Ainsi $45 \\times 0{,}1 = 4{,}5$ ; $45 \\times 0{,}01 = 0{,}45$ ; $45 \\times 0{,}001 = 0{,}045$. On complète avec des zéros devant le nombre si nécessaire.",
+            "Cette règle sert à calculer un pourcentage simple ou à convertir dans l'autre sens : $250$ cm $\\times 0{,}01 = 2{,}5$ m ; $3\\,400$ g $\\times 0{,}001 = 3{,}4$ kg. Pour une taxe de $10$ %, on multiplie le prix par $0{,}1$ : $2\\,500$ FCFA $\\times 0{,}1 = 250$ FCFA."
+          ],
+          "methode": {
+            "titre": "Déplacer la virgule",
+            "etapes": [
+              "Multiplier par 10, 100, 1 000 : virgule décalée de 1, 2, 3 rangs vers la droite.",
+              "Multiplier par 0,1 ; 0,01 ; 0,001 : virgule décalée de 1, 2, 3 rangs vers la gauche.",
+              "Ajouter des zéros si le nombre n’a pas assez de chiffres.",
+              "Vérifier : multiplier par un nombre plus grand que 1 agrandit, par un nombre plus petit que 1 réduit."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Propriétés et problèmes",
+      "introduction": [
+        "La multiplication a des propriétés qui facilitent le calcul mental et l'organisation des calculs : elle est commutative, associative et distributive sur l'addition."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Commutativité, associativité, distributivité",
+          "contenu": [
+            "La multiplication est **commutative** : $a \\times b = b \\times a$ ; et **associative** : $(a \\times b) \\times c = a \\times (b \\times c)$. On peut donc changer l'ordre des facteurs pour calculer plus vite. Ainsi $2{,}5 \\times 7 \\times 4 = (2{,}5 \\times 4) \\times 7 = 10 \\times 7 = 70$.",
+            "La multiplication est **distributive** sur l'addition : $a \\times (b + c) = a \\times b + a \\times c$. Elle permet de calculer $12 \\times 2{,}5 = 12 \\times 2 + 12 \\times 0{,}5 = 24 + 6 = 30$. Elle sert aussi à factoriser : $3{,}5 \\times 4 + 3{,}5 \\times 6 = 3{,}5 \\times (4 + 6) = 35$.",
+            "Multiplier par $0$ donne toujours $0$ et multiplier par $1$ ne change pas le nombre. Plus subtil : multiplier par un nombre **supérieur à $1$** agrandit le résultat, tandis que multiplier par un nombre **inférieur à $1$** le rétrécit. $8 \\times 1{,}5 = 12$ est plus grand que $8$ ; $8 \\times 0{,}5 = 4$ est plus petit que $8$."
+          ],
+          "formules": [
+            "a \\times b = b \\times a",
+            "a \\times (b + c) = a \\times b + a \\times c"
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Résoudre un problème de prix ou d’aire",
+          "contenu": [
+            "À Kaolack, Mariama achète $2{,}5$ m de tissu à $3\\,400$ FCFA le mètre. Elle paie $3\\,400 \\times 2{,}5 = 8\\,500$ FCFA. Pour vérifier : $3\\,400 \\times 2 = 6\\,800$ et $3\\,400 \\times 0{,}5 = 1\\,700$, soit $6\\,800 + 1\\,700 = 8\\,500$ FCFA. La distributivité donne le même résultat.",
+            "L'aire d'un rectangle de longueur $5{,}4$ m et de largeur $3{,}2$ m est $5{,}4 \\times 3{,}2 = 17{,}28$ m². Si on veut carreler cette pièce avec des carreaux à $2\\,500$ FCFA le m², le coût est $17{,}28 \\times 2\\,500 = 43\\,200$ FCFA. On termine par une phrase réponse avec l'unité de mesure."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Compter les décimales",
+      "enonce": "Calculer : $A = 3{,}4 \\times 2{,}5$ ; $B = 0{,}3 \\times 0{,}04$ ; $C = 12 \\times 0{,}25$ ; $D = 1{,}5 \\times 1{,}5$.",
+      "corrige_etapes": [
+        "$A$ : $34 \\times 25 = 850$, deux décimales : $8{,}50 = 8{,}5$.",
+        "$B$ : $3 \\times 4 = 12$, trois décimales : $0{,}012$.",
+        "$C$ : $12 \\times 25 = 300$, deux décimales : $3$ ; $D$ : $15 \\times 15 = 225$, deux décimales : $2{,}25$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Déplacer la virgule",
+      "enonce": "Calculer : $4{,}56 \\times 10$ ; $4{,}56 \\times 1\\,000$ ; $45 \\times 0{,}1$ ; $45 \\times 0{,}001$ ; $2{,}35 \\text{ m} \\times 100$.",
+      "corrige_etapes": [
+        "$4{,}56 \\times 10 = 45{,}6$ ; $4{,}56 \\times 1\\,000 = 4\\,560$.",
+        "$45 \\times 0{,}1 = 4{,}5$ ; $45 \\times 0{,}001 = 0{,}045$.",
+        "$2{,}35$ m $\\times 100 = 235$ cm : on décale la virgule de deux rangs vers la droite."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calculer astucieusement",
+      "enonce": "Calculer en choisissant l'ordre : $A = 2{,}5 \\times 7 \\times 4$ ; $B = 0{,}25 \\times 8 \\times 3$ ; $C = 12 \\times 2{,}5$ avec la distributivité.",
+      "corrige_etapes": [
+        "$A = (2{,}5 \\times 4) \\times 7 = 10 \\times 7 = 70$.",
+        "$B = (0{,}25 \\times 8) \\times 3 = 2 \\times 3 = 6$.",
+        "$C = 12 \\times (2 + 0{,}5) = 24 + 6 = 30$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Agrandir ou rétrécir",
+      "enonce": "1) Classer sans calculer : $8 \\times 1{,}5$ ; $8 \\times 0{,}5$ ; $8 \\times 1$ par rapport à $8$. 2) Calculer chaque produit. 3) Que remarques-tu ?",
+      "corrige_etapes": [
+        "1) Multiplier par un nombre plus grand que $1$ agrandit, plus petit que $1$ rétrécit, égal à $1$ ne change rien.",
+        "2) $8 \\times 1{,}5 = 12$ ; $8 \\times 0{,}5 = 4$ ; $8 \\times 1 = 8$.",
+        "3) $4 < 8 = 8 < 12$ : on a un résultat plus grand que $8$ quand le facteur dépasse $1$, plus petit quand il est inférieur à $1$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Le tissu de Mariama",
+      "enonce": "À Kaolack, le mètre de tissu coûte $3\\,400$ FCFA. Mariama en achète $2{,}5$ m. 1) Calculer le prix. 2) Vérifier avec la distributivité. 3) Elle paie avec $10\\,000$ FCFA : quelle monnaie lui rend-on ?",
+      "corrige_etapes": [
+        "1) $3\\,400 \\times 2{,}5 = 8\\,500$ FCFA.",
+        "2) $3\\,400 \\times 2 + 3\\,400 \\times 0{,}5 = 6\\,800 + 1\\,700 = 8\\,500$ FCFA.",
+        "3) $10\\,000 - 8\\,500 = 1\\,500$ FCFA de monnaie."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Carreler une pièce",
+      "enonce": "Une pièce rectangulaire de Dakar mesure $5{,}4$ m sur $3{,}2$ m. 1) Calculer son aire en m². 2) Le carrelage coûte $2\\,500$ FCFA le m² : quel est le coût total ? 3) Un carton de carrelage couvre $1{,}5$ m² : combien de cartons faut-il au minimum ? 4) Calculer $6{,}8 \\times 100$ et $6{,}8 \\times 0{,}01$.",
+      "corrige_etapes": [
+        "1) $A = 5{,}4 \\times 3{,}2 = 17{,}28$ m².",
+        "2) $17{,}28 \\times 2\\,500 = 43\\,200$ FCFA.",
+        "3) $17{,}28 \\div 1{,}5 = 11{,}52$ : il faut $12$ cartons au minimum, car $11$ cartons ne couvrent que $16{,}5$ m².",
+        "4) $6{,}8 \\times 100 = 680$ et $6{,}8 \\times 0{,}01 = 0{,}068$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "$3{,}4 \\times 2{,}5$ vaut :",
+      "options": [
+        "$85$",
+        "$8{,}5$",
+        "$0{,}85$",
+        "$850$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$34 \\times 25 = 850$ avec deux décimales : $8{,}50$."
+    },
+    {
+      "question": "$0{,}3 \\times 0{,}04$ vaut :",
+      "options": [
+        "$0{,}12$",
+        "$0{,}012$",
+        "$0{,}0012$",
+        "$1{,}2$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$3 \\times 4 = 12$ avec trois décimales."
+    },
+    {
+      "question": "$4{,}56 \\times 10$ vaut :",
+      "options": [
+        "$456$",
+        "$45{,}6$",
+        "$4{,}560$",
+        "$0{,}456$"
+      ],
+      "correctIndex": 1,
+      "explanation": "La virgule recule d’un rang vers la droite."
+    },
+    {
+      "question": "$45 \\times 0{,}01$ vaut :",
+      "options": [
+        "$4{,}5$",
+        "$0{,}45$",
+        "$450$",
+        "$0{,}045$"
+      ],
+      "correctIndex": 1,
+      "explanation": "La virgule avance de deux rangs vers la gauche."
+    },
+    {
+      "question": "Dans une multiplication de décimaux, que fait-on des décimales ?",
+      "options": [
+        "On les aligne",
+        "On les additionne",
+        "On les soustrait",
+        "On les ignore"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le produit a autant de décimales que les deux facteurs réunis."
+    },
+    {
+      "question": "$8 \\times 0{,}5$ est :",
+      "options": [
+        "plus grand que $8$",
+        "plus petit que $8$",
+        "égal à $8$",
+        "égal à $0$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Multiplier par un nombre inférieur à $1$ rétrécit : $4$."
+    },
+    {
+      "question": "$2{,}5 \\times 7 \\times 4$ vaut :",
+      "options": [
+        "$70$",
+        "$60$",
+        "$700$",
+        "$7$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$(2{,}5 \\times 4) \\times 7 = 10 \\times 7$."
+    },
+    {
+      "question": "$12 \\times 2{,}5$ avec la distributivité :",
+      "options": [
+        "$12 \\times 2 + 12 \\times 0{,}5$",
+        "$12 + 2{,}5$",
+        "$12 \\times 2 \\times 0{,}5$",
+        "$12 \\times 25$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$a \\times (b + c) = a \\times b + a \\times c$."
+    },
+    {
+      "question": "$250$ cm $\\times 0{,}01$ donne :",
+      "options": [
+        "$2{,}5$ m",
+        "$25$ m",
+        "$25,000$ m",
+        "$0{,}25$ m"
+      ],
+      "correctIndex": 0,
+      "explanation": "$250 \\times 0{,}01 = 2{,}5$ m."
+    },
+    {
+      "question": "L'aire d'un rectangle de $5{,}4$ m sur $3{,}2$ m est :",
+      "options": [
+        "$17{,}28$ m²",
+        "$8{,}6$ m²",
+        "$172{,}8$ m²",
+        "$1{,}728$ m²"
+      ],
+      "correctIndex": 0,
+      "explanation": "$54 \\times 32 = 1\\,728$, deux décimales."
+    },
+    {
+      "question": "Multiplier par $0$ donne :",
+      "options": [
+        "le nombre",
+        "$0$",
+        "$1$",
+        "$10$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tout nombre multiplié par 0 donne 0."
+    }
+  ],
+  "fiche_memo": [
+    "Produit de décimaux : on multiplie les entiers puis on additionne les décimales des deux facteurs.",
+    "Multiplier par 10, 100, 1 000 : la virgule recule vers la droite de 1, 2, 3 rangs.",
+    "Multiplier par 0,1 ; 0,01 ; 0,001 : la virgule avance vers la gauche.",
+    "Commutativité $a \\times b = b \\times a$ ; distributivité $a(b + c) = ab + ac$.",
+    "Multiplier par un nombre > 1 agrandit ; par un nombre < 1 rétrécit.",
+    "Ordre de grandeur pour contrôler la place de la virgule."
+  ],
+  "lexique": [
+    {
+      "terme": "Produit",
+      "definition": "Résultat d’une multiplication."
+    },
+    {
+      "terme": "Facteur",
+      "definition": "Chacun des nombres que l’on multiplie."
+    },
+    {
+      "terme": "Distributivité",
+      "definition": "Propriété $a \\times (b + c) = a \\times b + a \\times c$."
+    },
+    {
+      "terme": "Commutativité",
+      "definition": "Propriété $a \\times b = b \\times a$."
+    },
+    {
+      "terme": "Aire",
+      "definition": "Mesure d’une surface, exprimée en m², cm², etc."
+    },
+    {
+      "terme": "Décimale",
+      "definition": "Chiffre situé après la virgule."
+    },
+    {
+      "terme": "Ordre de grandeur",
+      "definition": "Valeur approchée pour contrôler un calcul."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Méthode",
+      "front": "Comment multiplier 3,4 par 2,5 ?",
+      "back": "On calcule $34 \\times 25 = 850$ puis on place deux décimales : $8{,}5$."
+    },
+    {
+      "tag": "Règle",
+      "front": "Que devient la virgule en multipliant par 100 ?",
+      "back": "Elle recule de deux rangs vers la droite."
+    },
+    {
+      "tag": "Règle",
+      "front": "Que devient la virgule en multipliant par 0,01 ?",
+      "back": "Elle avance de deux rangs vers la gauche."
+    },
+    {
+      "tag": "Piège",
+      "front": "$0{,}3 \\times 0{,}04$ ?",
+      "back": "$0{,}012$ : trois décimales, pas $0{,}12$."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Que dit la distributivité ?",
+      "back": "$a \\times (b + c) = a \\times b + a \\times c$."
+    },
+    {
+      "tag": "Idée",
+      "front": "Multiplier par 0,5 donne un résultat ...",
+      "back": "plus petit : c’est prendre la moitié."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Activités numériques",
+  "resume_court": "Multiplier deux décimaux en posant le calcul sans virgule puis en comptant les décimales, multiplier par 10, 100, 1 000 et par 0,1 ; 0,01 ; 0,001, utiliser la distributivité et résoudre des problèmes de prix et d’aire.",
+  "schemas": [
+    {
+      "id": "6e-maths-05-multiplication",
+      "titre": "Multiplication de décimaux",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Multiplication posée de 3,4 par 2,5 avec comptage des décimales, et multiplication par 10, 100 et 1000\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Multiplier deux décimaux</text>\n  <rect x=\"30\" y=\"44\" width=\"330\" height=\"230\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"195\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">3,4 × 2,5</text>\n  <text x=\"195\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"16\" font-weight=\"700\">34 × 25 = 850</text>\n  <text x=\"195\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">1 décimale + 1 décimale</text>\n  <text x=\"195\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">= 2 décimales dans le résultat</text>\n  <text x=\"195\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"16\" font-weight=\"700\" fill=\"#10B981\">3,4 × 2,5 = 8,50 = 8,5</text>\n  <text x=\"195\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Ordre de grandeur : 3 × 3 = 9</text>\n  <text x=\"195\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">On ne place la virgule qu’à la fin</text>\n  <rect x=\"380\" y=\"44\" width=\"310\" height=\"105\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"535\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">× 10, × 100, × 1000</text>\n  <text x=\"535\" y=\"94\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">4,56 × 10 = 45,6</text>\n  <text x=\"535\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">4,56 × 100 = 456</text>\n  <text x=\"535\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">la virgule recule vers la droite</text>\n  <rect x=\"380\" y=\"165\" width=\"310\" height=\"109\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"535\" y=\"189\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">× 0,1 ; × 0,01 ; × 0,001</text>\n  <text x=\"535\" y=\"215\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">45 × 0,1 = 4,5</text>\n  <text x=\"535\" y=\"235\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">45 × 0,01 = 0,45</text>\n  <text x=\"535\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">la virgule avance vers la gauche</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "On multiplie les entiers puis on place la virgule après avoir additionné les décimales : $3{,}4 \\times 2{,}5 = 8{,}5$."
+        },
+        {
+          "num": 2,
+          "label": "Multiplier par $10$, $100$, $1\\,000$ : la virgule recule vers la droite."
+        },
+        {
+          "num": 3,
+          "label": "Multiplier par $0{,}1$, $0{,}01$, $0{,}001$ : la virgule avance vers la gauche."
+        }
+      ]
+    }
+  ]
+}

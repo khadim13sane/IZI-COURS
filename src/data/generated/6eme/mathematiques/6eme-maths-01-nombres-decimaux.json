@@ -1,0 +1,515 @@
+{
+  "id": "6eme-maths-01-nombres-decimaux",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "mathematiques",
+  "numero_chapitre": 1,
+  "titre_chapitre": "Nombres décimaux arithmétiques",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Distinguer un entier naturel d’un nombre décimal arithmétique.",
+    "Identifier la partie entière, la partie décimale et le rang de chaque chiffre.",
+    "Repérer les zéros inutiles dans une écriture décimale sans changer la valeur du nombre.",
+    "Passer d’une écriture à virgule à une décomposition en dixièmes, centièmes et millièmes."
+  ],
+  "prerequis": [
+    "Lire et écrire les nombres entiers jusqu’aux millions.",
+    "Connaître la valeur d’un chiffre selon sa position : unités, dizaines, centaines."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Dans $4\\,305$, quel est le chiffre des centaines ?",
+      "options": [
+        "$4$",
+        "$3$",
+        "$0$",
+        "$5$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$4\\,305$ : $4$ milliers, $3$ centaines, $0$ dizaine, $5$ unités."
+    },
+    {
+      "question": "Combien de dixièmes y a-t-il dans une unité ?",
+      "options": [
+        "$10$",
+        "$100$",
+        "$2$",
+        "$1,000$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Une unité contient $10$ dixièmes."
+    },
+    {
+      "question": "Quel nombre est le plus grand ?",
+      "options": [
+        "$9$",
+        "$12$",
+        "$7$",
+        "$10$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$12$ est supérieur à $9$, $7$ et $10$."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Pourquoi des nombres à virgule ?",
+      "introduction": [
+        "Au marché de Kaolack, Awa achète un tissu de $2{,}5$ m pour coudre sa tenue scolaire, et son frère lit $14{,}75$ kg sur la balance en pesant un sac d'arachides. Les entiers $0, 1, 2, 3, \\dots$ ne suffisent plus quand on partage une unité en dix, en cent ou en mille parts égales. On utilise alors des nombres à virgule."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Entier naturel et nombre décimal",
+          "contenu": [
+            "Les nombres $0, 1, 2, 3, 4, \\dots$ sont les **entiers naturels**. Leur ensemble se note $\\mathbb{N}$. Ils servent à compter des objets entiers : $25$ élèves, $3$ cahiers, $1\\,500$ FCFA.",
+            "Un **nombre décimal arithmétique** est un nombre qui s'écrit avec une partie entière et un nombre fini de chiffres après la virgule : $2{,}5$ ; $14{,}75$ ; $0{,}008$. Leur ensemble se note $\\mathbb{D}$. Tout entier naturel est aussi un décimal, car on peut l'écrire avec une virgule : $15 = 15{,}0$. On dit que $\\mathbb{N}$ est contenu dans $\\mathbb{D}$.",
+            "Les nombres décimaux servent à mesurer : une longueur ($2{,}5$ m), une masse ($14{,}75$ kg), une durée ($12{,}4$ s à une course de Saint-Louis), un prix ($1\\,250{,}5$ FCFA au change). Dès qu'une mesure n'est pas un nombre entier d'unités, la virgule devient indispensable."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les fractions décimales",
+          "contenu": [
+            "Une **fraction décimale** est une fraction dont le dénominateur est $10$, $100$, $1\\,000$, etc. Ainsi $\\dfrac{3}{10} = 0{,}3$ (trois dixièmes), $\\dfrac{27}{100} = 0{,}27$ (vingt-sept centièmes) et $\\dfrac{9}{1\\,000} = 0{,}009$ (neuf millièmes).",
+            "Pour passer d'une fraction décimale à l'écriture à virgule, on regarde le nombre de zéros du dénominateur : il donne le nombre de chiffres après la virgule. Pour $\\dfrac{27}{100}$, il y a deux zéros donc deux chiffres après la virgule : $0{,}27$. Si le numérateur a moins de chiffres, on complète avec des zéros : $\\dfrac{5}{100} = 0{,}05$ car il faut deux chiffres après la virgule."
+          ],
+          "formules": [
+            "\\dfrac{a}{10} = a \\text{ dixièmes}, \\quad \\dfrac{a}{100} = a \\text{ centièmes}, \\quad \\dfrac{a}{1\\,000} = a \\text{ millièmes}"
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Partie entière, partie décimale et rang des chiffres",
+      "introduction": [
+        "Dans un nombre à virgule, chaque chiffre a une valeur qui dépend de sa place. La virgule est le repère : elle sépare les unités des dixièmes."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Lire un nombre décimal",
+          "contenu": [
+            "Dans $348{,}257$, la **partie entière** est $348$ (ce qui est avant la virgule) et la **partie décimale** est $0{,}257$ (ce qui est après). On lit « trois cent quarante-huit unités et deux cent cinquante-sept millièmes », ou plus simplement « trois cent quarante-huit virgule deux cent cinquante-sept ».",
+            "Après la virgule, les rangs se suivent de gauche à droite : le premier chiffre est celui des **dixièmes**, le deuxième celui des **centièmes**, le troisième celui des **millièmes**. Dans $348{,}257$, le chiffre des dixièmes est $2$, celui des centièmes est $5$ et celui des millièmes est $7$.",
+            "Le mot « dizaine » ne doit pas être confondu avec « dixième ». La dizaine est à gauche de la virgule (valeur $10$), le dixième est à droite (valeur $0{,}1$). Dans $26{,}4$, le chiffre des dizaines est $2$ et le chiffre des dixièmes est $4$."
+          ],
+          "attention": "Méthode et pièges fréquents : pour lire le rang d'un chiffre, repère d'abord la virgule, puis compte vers la droite pour les rangs décimaux. Ne confonds pas « dizaine » et « dixième », ni « centaine » et « centième ». Dans $5{,}302$, le chiffre $3$ est celui des dixièmes et le chiffre $2$ celui des millièmes. Écrire $0{,}75$ comme « ,75 » est incorrect : le zéro des unités s'écrit.",
+          "tableau": {
+            "titre": "Tableau des rangs",
+            "headers": [
+              "Nombre",
+              "Centaines",
+              "Dizaines",
+              "Unités",
+              "Dixièmes",
+              "Centièmes",
+              "Millièmes"
+            ],
+            "rows": [
+              [
+                "$348{,}257$",
+                "$3$",
+                "$4$",
+                "$8$",
+                "$2$",
+                "$5$",
+                "$7$"
+              ],
+              [
+                "$25{,}04$",
+                "",
+                "$2$",
+                "$5$",
+                "$0$",
+                "$4$",
+                ""
+              ],
+              [
+                "$7{,}006$",
+                "",
+                "",
+                "$7$",
+                "$0$",
+                "$0$",
+                "$6$"
+              ],
+              [
+                "$0{,}9$",
+                "",
+                "",
+                "$0$",
+                "$9$",
+                "",
+                ""
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Décomposer un nombre décimal",
+          "contenu": [
+            "On peut écrire un décimal comme une somme de ses parties : $348{,}257 = 300 + 40 + 8 + \\dfrac{2}{10} + \\dfrac{5}{100} + \\dfrac{7}{1\\,000}$. Chaque chiffre est multiplié par la valeur de son rang. C'est utile pour comprendre un nombre ou le comparer à un autre.",
+            "Dans l'autre sens, on retrouve l'écriture à virgule en plaçant chaque chiffre à son rang et en mettant un zéro quand un rang est vide. Par exemple $25 + \\dfrac{4}{10} + \\dfrac{7}{1\\,000}$ s'écrit $25{,}407$ : il y a $4$ dixièmes, $0$ centième et $7$ millièmes. Le zéro aux centièmes est indispensable."
+          ],
+          "formules": [
+            "348{,}257 = 3 \\times 100 + 4 \\times 10 + 8 + \\dfrac{2}{10} + \\dfrac{5}{100} + \\dfrac{7}{1\\,000}"
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Décomposer et recomposer",
+              "enonce": "1) Décomposer $60{,}305$. 2) Écrire en notation à virgule $9 + \\dfrac{3}{100} + \\dfrac{8}{1\\,000}$.",
+              "etapes": [
+                "1) $60{,}305$ : $6$ dizaines, $0$ unité, $3$ dixièmes, $0$ centième, $5$ millièmes. Donc $60{,}305 = 60 + \\dfrac{3}{10} + \\dfrac{5}{1\\,000}$.",
+                "2) $9$ unités, $0$ dixième, $3$ centièmes, $8$ millièmes : on écrit $9{,}038$."
+              ],
+              "conclusion": "$60{,}305 = 60 + \\dfrac{3}{10} + \\dfrac{5}{1\\,000}$ et $9 + \\dfrac{3}{100} + \\dfrac{8}{1\\,000} = 9{,}038$."
+            }
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6e-maths-01-rangs"
+      ]
+    },
+    {
+      "titre": "Zéros utiles et zéros inutiles",
+      "introduction": [
+        "Certains zéros peuvent être supprimés sans changer la valeur du nombre. D'autres sont indispensables, car ils maintiennent chaque chiffre à son rang."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "La règle des zéros inutiles",
+          "contenu": [
+            "On peut ajouter ou supprimer des zéros **tout à gauche de la partie entière** et **tout à droite de la partie décimale**, sans changer la valeur du nombre. Ainsi $0045{,}3 = 45{,}3$ et $12{,}400 = 12{,}4$. Ces zéros n'occupent aucun rang qui compte : ajouter « $0$ centième » ou « $0$ millième » ne change rien.",
+            "En revanche, un zéro placé **à l'intérieur** du nombre, entre deux chiffres, est utile. Dans $3{,}04$, le zéro dit qu'il y a $0$ dixième. Si on le supprime, on obtient $3{,}4$ qui est un autre nombre, plus grand. De même $20{,}5$ n'est pas égal à $2{,}5$ : le zéro des unités tient la place.",
+            "À la course de $100$ m d'un tournoi scolaire à Saint-Louis, Moussa réalise $12{,}4$ s, Fatou $12{,}40$ s et Ibrahima $12{,}04$ s. Moussa et Fatou ont exactement le même temps, car $12{,}40 = 12{,}4$. Ibrahima est plus rapide, car $12{,}04$ s est inférieur à $12{,}4$ s."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Supprimer les zéros inutiles",
+              "enonce": "Simplifier $0072{,}3500$ puis dire quel est le chiffre des centièmes de $504{,}082$.",
+              "etapes": [
+                "On enlève les deux zéros tout à gauche : $72{,}3500$.",
+                "On enlève les deux zéros tout à droite de la partie décimale : $72{,}35$.",
+                "Dans $504{,}082$ : dixièmes $0$, centièmes $8$, millièmes $2$. Le chiffre des centièmes est $8$."
+              ],
+              "conclusion": "$0072{,}3500 = 72{,}35$ ; le chiffre des centièmes de $504{,}082$ est $8$."
+            }
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Écrire un nombre avec le même nombre de décimales",
+          "contenu": [
+            "Pour comparer ou additionner des décimaux, on les écrit souvent avec le même nombre de chiffres après la virgule, en ajoutant des zéros à droite. Par exemple $2{,}5$ et $2{,}475$ deviennent $2{,}500$ et $2{,}475$. On voit alors tout de suite que $2{,}500$ est plus grand que $2{,}475$ : $500$ millièmes contre $475$ millièmes.",
+            "Cette technique est la base du calcul posé, du rangement et de la comparaison des chapitres suivants. Elle évite l'erreur classique qui consiste à croire que $2{,}475$ est plus grand que $2{,}5$ parce qu'il a « plus de chiffres ». Un décimal n'est pas plus grand parce qu'il est plus long."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Rangs et lecture",
+      "enonce": "On donne le nombre $1\\,207{,}493$. 1) Quelle est sa partie entière ? 2) Quel est le chiffre des dizaines ? des dixièmes ? 3) Combien de millièmes contient sa partie décimale ?",
+      "corrige_etapes": [
+        "1) La partie entière est $1\\,207$ (ce qui est avant la virgule).",
+        "2) Le chiffre des dizaines est $0$ ; le chiffre des dixièmes (premier chiffre après la virgule) est $4$.",
+        "3) La partie décimale $0{,}493$ correspond à $493$ millièmes."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Zéros inutiles",
+      "enonce": "1) Réécrire en supprimant uniquement les zéros inutiles : $008{,}40$ ; $0{,}050$ ; $400{,}00$ ; $30{,}06$. 2) Les nombres $5{,}2$ et $5{,}20$ sont-ils égaux ? Et $5{,}2$ et $5{,}02$ ?",
+      "corrige_etapes": [
+        "1) $008{,}40 = 8{,}4$ ; $0{,}050 = 0{,}05$ ; $400{,}00 = 400$ ; $30{,}06$ ne change pas, car ses zéros sont à l'intérieur.",
+        "2) $5{,}2 = 5{,}20$ : le zéro à droite de la partie décimale est inutile.",
+        "En revanche $5{,}2 \\neq 5{,}02$ : dans $5{,}02$ le zéro occupe le rang des dixièmes, on a $2$ centièmes et non $2$ dixièmes."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Fractions décimales",
+      "enonce": "Écrire en notation à virgule : $A = \\dfrac{7}{10}$ ; $B = \\dfrac{43}{100}$ ; $C = \\dfrac{6}{100}$ ; $D = \\dfrac{125}{1\\,000}$ ; $E = 25 + \\dfrac{4}{10} + \\dfrac{7}{1\\,000}$.",
+      "corrige_etapes": [
+        "$A = 0{,}7$ (sept dixièmes) ; $B = 0{,}43$ (deux chiffres après la virgule).",
+        "$C = 0{,}06$ : il faut deux chiffres après la virgule, donc on ajoute un zéro devant $6$.",
+        "$D = 0{,}125$ ; $E = 25{,}407$ car il y a $0$ centième entre le $4$ et le $7$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Décomposer des nombres",
+      "enonce": "1) Décomposer $60{,}305$ en une somme d'un entier et de fractions décimales. 2) Quel nombre a pour décomposition $8 + \\dfrac{9}{100} + \\dfrac{2}{1\\,000}$ ? 3) Dans $75{,}829$, quelle est la valeur du chiffre $2$ ? du chiffre $8$ ?",
+      "corrige_etapes": [
+        "1) $60{,}305 = 60 + \\dfrac{3}{10} + \\dfrac{5}{1\\,000}$, car le chiffre des centièmes est $0$.",
+        "2) $8$ unités, $0$ dixième, $9$ centièmes, $2$ millièmes : le nombre est $8{,}092$.",
+        "3) Dans $75{,}829$, le chiffre $8$ est aux dixièmes : sa valeur est $\\dfrac{8}{10} = 0{,}8$ ; le chiffre $2$ est aux centièmes : sa valeur est $\\dfrac{2}{100} = 0{,}02$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Les temps de la course",
+      "enonce": "Lors d'une course de $100$ m à Saint-Louis, trois coureurs réalisent : Moussa $12{,}4$ s ; Fatou $12{,}40$ s ; Ibrahima $12{,}04$ s. 1) Deux coureurs ont-ils exactement le même temps ? Justifier. 2) Écrire le temps d'Ibrahima sous la forme d'un entier plus une fraction décimale. 3) Quel coureur a mis le moins de temps ?",
+      "corrige_etapes": [
+        "1) Oui : Moussa et Fatou, car $12{,}40 = 12{,}4$ : le zéro final de la partie décimale est inutile.",
+        "2) $12{,}04 = 12 + \\dfrac{4}{100}$ : il y a $0$ dixième et $4$ centièmes.",
+        "3) $12{,}04 < 12{,}4$ : Ibrahima est le plus rapide, car $4$ centièmes sont moins que $4$ dixièmes."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Le marché de Kaolack",
+      "enonce": "Au marché de Kaolack, une commerçante vend du tissu en mètres. Awa achète $2{,}50$ m, Binta $2{,}05$ m et Coumba $2{,}5$ m. 1) Supprimer les zéros inutiles dans chaque mesure. 2) Deux clientes ont-elles acheté la même longueur ? 3) Écrire $2{,}05$ comme la somme d'un entier et de fractions décimales. 4) Quel est le chiffre des centièmes de $2{,}05$ ? 5) Le mètre de tissu coûte $1\\,500$ FCFA : Awa a-t-elle payé plus de $3\\,000$ FCFA ?",
+      "corrige_etapes": [
+        "1) $2{,}50 = 2{,}5$ ; $2{,}05$ reste $2{,}05$ car le zéro est entre deux chiffres ; $2{,}5$ reste $2{,}5$.",
+        "2) Oui : Awa et Coumba ont acheté la même longueur, $2{,}5$ m. Binta a acheté moins.",
+        "3) $2{,}05 = 2 + \\dfrac{0}{10} + \\dfrac{5}{100}$, soit $2 + \\dfrac{5}{100}$. 4) Le chiffre des centièmes est $5$.",
+        "5) $2{,}5 \\times 1\\,500 = 3\\,750$ FCFA, ce qui est plus de $3\\,000$ FCFA : oui, Awa a payé plus de $3\\,000$ FCFA."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Dans $45{,}819$, quel est le chiffre des centièmes ?",
+      "options": [
+        "$8$",
+        "$1$",
+        "$9$",
+        "$4$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Après la virgule : 8 dixièmes, 1 centième, 9 millièmes."
+    },
+    {
+      "question": "Quelle écriture est égale à $030{,}450$ ?",
+      "options": [
+        "$3{,}45$",
+        "$30{,}45$",
+        "$30{,}405$",
+        "$300{,}45$"
+      ],
+      "correctIndex": 1,
+      "explanation": "On supprime le zéro tout à gauche et le zéro tout à droite, pas ceux du milieu."
+    },
+    {
+      "question": "Comment s'écrit $7 + \\dfrac{5}{100}$ ?",
+      "options": [
+        "$7{,}5$",
+        "$7{,}05$",
+        "$7{,}005$",
+        "$75$"
+      ],
+      "correctIndex": 1,
+      "explanation": "0 dixième et 5 centièmes : 7,05."
+    },
+    {
+      "question": "Quelle proposition est vraie ?",
+      "options": [
+        "Tout entier naturel est un décimal",
+        "Aucun entier n’est décimal",
+        "$2{,}05 = 2{,}5$",
+        "$3{,}04 = 3{,}4$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$15 = 15{,}0$ : $\\mathbb{N}$ est contenu dans $\\mathbb{D}$."
+    },
+    {
+      "question": "Quel est le chiffre des dizaines de $1\\,207{,}493$ ?",
+      "options": [
+        "$2$",
+        "$0$",
+        "$4$",
+        "$7$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le chiffre des dizaines est 0 : 1 207 = 1 millier, 2 centaines, 0 dizaine, 7 unités."
+    },
+    {
+      "question": "$\\dfrac{27}{100}$ s'écrit :",
+      "options": [
+        "$2{,}7$",
+        "$0{,}027$",
+        "$0{,}27$",
+        "$27{,}0$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Deux zéros au dénominateur, deux chiffres après la virgule."
+    },
+    {
+      "question": "$12{,}40$ est égal à :",
+      "options": [
+        "$12{,}04$",
+        "$12{,}4$",
+        "$1{,}24$",
+        "$124$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le zéro final de la partie décimale est inutile."
+    },
+    {
+      "question": "La partie décimale de $348{,}257$ est :",
+      "options": [
+        "$348$",
+        "$0{,}257$",
+        "$257$",
+        "$0{,}348$"
+      ],
+      "correctIndex": 1,
+      "explanation": "C’est ce qui est après la virgule : 0,257."
+    },
+    {
+      "question": "$\\dfrac{9}{1\\,000}$ s'écrit :",
+      "options": [
+        "$0{,}9$",
+        "$0{,}09$",
+        "$0{,}009$",
+        "$9,000$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Trois zéros : trois chiffres après la virgule."
+    },
+    {
+      "question": "Dans $26{,}4$, le chiffre $4$ est celui :",
+      "options": [
+        "des dizaines",
+        "des dixièmes",
+        "des centièmes",
+        "des unités"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le premier chiffre après la virgule est celui des dixièmes."
+    },
+    {
+      "question": "Quel zéro ne peut pas être supprimé ?",
+      "options": [
+        "$0045{,}3$ : les zéros de gauche",
+        "$12{,}400$ : les zéros de droite",
+        "$3{,}04$ : le zéro du milieu",
+        "$007$ : les zéros de gauche"
+      ],
+      "correctIndex": 2,
+      "explanation": "Un zéro à l’intérieur du nombre tient un rang et ne peut pas être supprimé."
+    }
+  ],
+  "fiche_memo": [
+    "La virgule sépare la partie entière (à gauche) de la partie décimale (à droite).",
+    "Après la virgule : dixièmes, centièmes, millièmes, de gauche à droite.",
+    "Les zéros tout à gauche de la partie entière et tout à droite de la partie décimale sont inutiles.",
+    "Un zéro à l'intérieur d'un nombre est utile : $3{,}04 \\neq 3{,}4$.",
+    "Tout entier naturel est un décimal : $15 = 15{,}0$.",
+    "Une fraction décimale a pour dénominateur $10$, $100$, $1\\,000$ : $\\dfrac{27}{100} = 0{,}27$."
+  ],
+  "lexique": [
+    {
+      "terme": "Entier naturel",
+      "definition": "Nombre servant à compter : $0, 1, 2, 3, \\dots$ ; ensemble $\\mathbb{N}$."
+    },
+    {
+      "terme": "Nombre décimal",
+      "definition": "Nombre qui s'écrit avec un nombre fini de chiffres après la virgule ; ensemble $\\mathbb{D}$."
+    },
+    {
+      "terme": "Partie entière",
+      "definition": "Ce qui est écrit avant la virgule."
+    },
+    {
+      "terme": "Partie décimale",
+      "definition": "Ce qui est écrit après la virgule."
+    },
+    {
+      "terme": "Dixième",
+      "definition": "Une part sur dix d'une unité : $0{,}1$."
+    },
+    {
+      "terme": "Centième",
+      "definition": "Une part sur cent d'une unité : $0{,}01$."
+    },
+    {
+      "terme": "Fraction décimale",
+      "definition": "Fraction dont le dénominateur est $10$, $100$, $1\\,000$, etc."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Vocabulaire",
+      "front": "Comment appelle-t-on ce qui est avant la virgule ?",
+      "back": "La partie entière."
+    },
+    {
+      "tag": "Rangs",
+      "front": "Quel est le nom du deuxième chiffre après la virgule ?",
+      "back": "Le chiffre des centièmes."
+    },
+    {
+      "tag": "Zéros",
+      "front": "Quels zéros peut-on supprimer ?",
+      "back": "Ceux tout à gauche de la partie entière et tout à droite de la partie décimale."
+    },
+    {
+      "tag": "Piège",
+      "front": "$3{,}04$ est-il égal à $3{,}4$ ?",
+      "back": "Non : le zéro du milieu est utile ; $3{,}04 < 3{,}4$."
+    },
+    {
+      "tag": "Fraction",
+      "front": "Comment écrire $\\dfrac{27}{100}$ avec une virgule ?",
+      "back": "$0{,}27$ : deux zéros, deux chiffres après la virgule."
+    },
+    {
+      "tag": "Ensemble",
+      "front": "Un entier naturel est-il un décimal ?",
+      "back": "Oui : $15 = 15{,}0$, donc $\\mathbb{N}$ est contenu dans $\\mathbb{D}$."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 1 : Activités numériques",
+  "resume_court": "Distinguer un entier naturel d’un nombre décimal, repérer la partie entière, la partie décimale et le rang de chaque chiffre, supprimer les zéros inutiles et décomposer un décimal en fractions décimales.",
+  "schemas": [
+    {
+      "id": "6e-maths-01-rangs",
+      "titre": "Les rangs d’un nombre décimal",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Tableau des rangs du nombre 348,257 : centaines, dizaines, unités, virgule, dixièmes, centièmes, millièmes\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les rangs du nombre 348,257</text>\n  <rect x=\"20\" y=\"44\" width=\"90\" height=\"70\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"65\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Centaines</text><text x=\"65\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"26\" font-weight=\"700\">3</text>\n  <rect x=\"115\" y=\"44\" width=\"90\" height=\"70\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"160\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Dizaines</text><text x=\"160\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"26\" font-weight=\"700\">4</text>\n  <rect x=\"210\" y=\"44\" width=\"90\" height=\"70\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"255\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Unités</text><text x=\"255\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"26\" font-weight=\"700\">8</text>\n  <text x=\"322\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"34\" font-weight=\"700\" fill=\"#E85D3F\">,</text>\n  <rect x=\"345\" y=\"44\" width=\"105\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"397\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Dixièmes</text><text x=\"397\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"26\" font-weight=\"700\">2</text>\n  <rect x=\"455\" y=\"44\" width=\"105\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"507\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Centièmes</text><text x=\"507\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"26\" font-weight=\"700\">5</text>\n  <rect x=\"565\" y=\"44\" width=\"105\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"617\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Millièmes</text><text x=\"617\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"26\" font-weight=\"700\">7</text>\n  <text x=\"160\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#0F172A\">partie entière : 348</text>\n  <text x=\"507\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" font-weight=\"700\" fill=\"#E85D3F\">partie décimale : 0,257</text>\n  <rect x=\"20\" y=\"165\" width=\"680\" height=\"115\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Décomposition</text>\n  <text x=\"360\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\">348,257 = 300 + 40 + 8 + 2/10 + 5/100 + 7/1000</text>\n  <text x=\"360\" y=\"246\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"13\" fill=\"#10B981\" font-weight=\"700\">Zéros inutiles : 0348,2570 = 348,257</text>\n  <text x=\"360\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Le zéro entre deux chiffres est utile : 3,04 est différent de 3,4</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Avant la virgule : centaines, dizaines, unités. Dans $348{,}257$, la partie entière est $348$."
+        },
+        {
+          "num": 2,
+          "label": "Après la virgule : dixièmes, centièmes, millièmes. La partie décimale est $0{,}257$."
+        },
+        {
+          "num": 3,
+          "label": "Les zéros tout à gauche et tout à droite sont inutiles ; ceux du milieu sont utiles."
+        }
+      ]
+    }
+  ]
+}
