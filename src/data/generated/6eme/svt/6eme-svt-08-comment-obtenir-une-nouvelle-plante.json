@@ -5,280 +5,518 @@
   "matiere": "svt",
   "numero_chapitre": 8,
   "titre_chapitre": "Comment obtenir une nouvelle plante ?",
-  "duree_heures": 4,
+  "duree_heures": 8,
   "objectifs_pedagogiques": [
-    "Formuler des hypotheses en vue de determiner les conditions indispensables a la germination",
-    "Proposer un protocole experimental pour tester les hypotheses",
-    "Realiser des experiences pour tester les hypotheses",
-    "Decrire, a partir d'une observation, les differentes parties de la graine",
-    "Realiser un dessin d'observation de la graine",
-    "Decrire, a partir d'une observation, les etapes successives de la germination",
-    "Formuler des hypotheses sur le role des differentes parties de la graine",
-    "Concevoir un protocole experimental pour tester les hypotheses"
+    "Décrire la structure d’une graine et le rôle de ses parties.",
+    "Déterminer les conditions de la germination par une expérience avec témoin.",
+    "Ordonner les étapes de la germination et du développement d’une plantule.",
+    "Expliquer le bouturage et le marcottage."
   ],
   "prerequis": [
-    "Observation de l'environnement vegetal immediat",
-    "Notion de vivant et de non-vivant",
-    "Utilisation d'instruments simples d'observation comme la loupe"
+    "Savoir faire un dessin d’observation.",
+    "Connaître le rôle des feuilles dans la photosynthèse."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Dans une graine, quelle partie donnera la future racine ?",
+      "options": [
+        "la radicule",
+        "le tégument",
+        "le cotylédon",
+        "la fleur"
+      ],
+      "correctIndex": 0,
+      "explanation": "La radicule est la racine de l’embryon."
+    },
+    {
+      "question": "Que faut-il pour qu’une graine germe ?",
+      "options": [
+        "de l’eau, de l’air et une bonne température",
+        "seulement de la lumière",
+        "seulement de l’engrais",
+        "du sel"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ce sont les trois conditions de la germination."
+    },
+    {
+      "question": "Comment obtient-on un nouveau pied de manioc ?",
+      "options": [
+        "en plantant un morceau de tige",
+        "en semant des graines de sable",
+        "en arrosant les feuilles",
+        "en coupant les racines"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le manioc se multiplie par boutures."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Structure et observation de la graine",
-      "explication_complete": [
-        "La graine est l'organe de dissemination et de reproduction des plantes a fleurs, appelees angiospermes. Elle renferme en son sein une future plante miniature ainsi que des reserves nutritives indispensables a son reveil et a ses premiers developpements avant qu'elle ne soit capable de realiser la photosynthese. L'etude anatomique d'une graine, telle que celle du haricot ou de l'arachide, revele plusieurs elements fondamentaux.",
-        "A l'exterieur, la graine est enveloppee par une structure protectrice resistente nommee le tegument. Le tegument protege l'interieur des agressions mecaniques et des micro-organismes presents dans le sol. En soulevant delicatement le tegument apres un trempage prealable dans l'eau, on decouvre l'amande composee des cotyledons et de l'embryon. Les cotyledons constituent la masse nourriciere de la graine. L'embryon, quant a lui, est la jeune plante miniature composee de la radicule qui donnera la future racine, et de la gemmule qui donnera la tige et les premieres feuilles."
+      "titre": "La graine, une plante en réserve",
+      "introduction": [
+        "Au Sénégal, le cultivateur sème l’arachide, le mil ou le niébé à l’arrivée des premières pluies. Dans chaque **graine** se cache une future plante, prête à se réveiller quand les conditions sont favorables. Voyons comment elle est faite."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Composition fondamentale de la graine",
-          "contenu": "Toute graine angiosperme possede generalement un tegument protecteur, un ou deux cotyledons riches en reserves nutritives, et un embryon constitue d'une radicule et d'une gemmule."
+          "numero": "1.1",
+          "titre": "Structure d’une graine",
+          "contenu": [
+            "La graine est l’organe qui permet aux **plantes à fleurs** de se reproduire et de se disperser. Prenons une graine de haricot ou d’arachide, que l’on a fait tremper dans l’eau pour l’observer. Elle est entourée d’une enveloppe dure qui la protège : le **tégument**. Sous le tégument, on trouve deux parties épaisses, les **cotylédons** (les deux moitiés de la graine d’arachide), qui contiennent des **réserves nutritives**.",
+            "Entre les cotylédons se trouve une minuscule plante, l’**embryon**. Il comprend la **radicule**, qui deviendra la **racine**, et la **gemmule**, qui donnera la **tige** et les **premières feuilles**. Le nombre de cotylédons varie selon les espèces : deux chez l’arachide et le haricot, un seul chez le mil et le maïs.",
+            "Pour représenter une graine, on réalise un **dessin d’observation** : crayon bien taillé, traits nets, titre souligné, légendes horizontales tracées à la règle, et grossissement indiqué si nécessaire."
+          ],
+          "tableau": {
+            "titre": "Les parties d’une graine",
+            "headers": [
+              "Partie",
+              "Rôle"
+            ],
+            "rows": [
+              [
+                "Tégument",
+                "protège l’intérieur de la graine"
+              ],
+              [
+                "Cotylédons",
+                "contiennent les réserves qui nourrissent l’embryon"
+              ],
+              [
+                "Radicule",
+                "deviendra la racine"
+              ],
+              [
+                "Gemmule",
+                "donnera la tige et les premières feuilles"
+              ]
+            ]
+          }
         },
         {
-          "type": "METHODE",
-          "titre": "Realiser un dessin d'observation scientifique",
-          "contenu": "Pour representer une graine ou l'une de ses parties, il faut utiliser un crayon graphite bien taille, tracer des traits nets sans les hacher, ajouter un titre souligne, indiquer les legendes avec des traits horizontaux tires a la regle et sans croisement, et preciser le grandissement eventuel."
+          "numero": "1.2",
+          "titre": "Le rôle de la graine",
+          "contenu": [
+            "La graine a deux rôles. Elle **protège** et **nourrit** l’embryon : tant que la jeune plante n’a pas de feuilles vertes capables de faire la photosynthèse, elle vit grâce aux **réserves des cotylédons**. Elle permet aussi la **dispersion** de l’espèce : le vent, l’eau et les animaux transportent les graines loin de la plante mère. L’homme profite de ces réserves : l’huile d’arachide, la farine de mil ou les haricots de niébé sont des réserves de graines."
+          ]
         }
       ],
-      "formules": []
+      "schema_ids": [
+        "6s-08-germination"
+      ]
     },
     {
-      "titre": "2. Les conditions de la germination et le reveil de la graine",
-      "explication_complete": [
-        "La germination designe le passage de la graine a la jeune plante. Ce phenomene biologique necessite la reunion de plusieurs facteurs environnementaux precis. Parmi ces facteurs, l'eau joue un role primordial en amollissant le tegument, en permettant l'hydratation des tissus et en activant les enzymes digestives qui solubilisent les reserves des cotyledons.",
-        "Outre l'eau, la temperature joue un role catalytique determinant. Une temperature trop basse, telle que celle regnant a l'interieur d'un refrigerateur, bloque les reactions metaboliques et empeche la germination, tandis qu'une temperature douce et ambiante l'favorise. Enfin, la presence d'oxygene provenant de l'air est indispensable pour assurer la respiration cellulaire du germe en plein developpement. L'absence d'un seul de ces facteurs entraine l'arret ou l'absence totale de germination."
+      "titre": "La germination",
+      "introduction": [
+        "La **germination** est le passage de la graine à la jeune plante. Une graine sèche peut rester vivante pendant des mois sans germer : il faut donc que certaines conditions soient réunies."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "ATTENTION",
-          "titre": "Piege classique sur l'exces d'eau",
-          "contenu": "Un arrosage excessif noyant completement les graines empeche l'oxygene de circuler dans le sol. Par consequent, les graines pourrissent au lieu de germer."
+          "numero": "2.1",
+          "titre": "Les conditions de la germination",
+          "contenu": [
+            "Pour trouver ces conditions, on réalise une **expérience avec témoin**. On place des graines de niébé dans plusieurs boîtes identiques et on ne change **qu’un seul facteur** à la fois. La boîte **témoin** contient toutes les conditions favorables : coton humide, air, température ambiante. Dans les autres boîtes, on supprime un facteur : coton sec (pas d’eau), graines noyées sous l’eau (peu d’air), boîte placée au réfrigérateur (température trop basse).",
+            "On constate que seules les graines du témoin germent. La germination demande donc de l’**eau**, qui ramollit le tégument et hydrate l’embryon, de l’**air**, car la graine **respire** et a besoin de dioxygène, et une **température convenable** (ni trop froide ni trop chaude). La plupart des graines n’ont **pas besoin de lumière** pour germer. Si une graine est mise au froid, puis ramenée à température ambiante, elle peut germer : le froid a seulement bloqué la germination.",
+            "Dans les régions sahéliennes comme le Sine ou le Ferlo, le cultivateur attend les **premières pluies de l’hivernage** avant de semer le mil : sans eau, les graines ne germent pas, et si les pluies s’arrêtent trop tôt, les jeunes plantes sèchent."
+          ],
+          "attention": "Méthode et pièges fréquents : dans une expérience, on ne change qu’un seul facteur à la fois, sinon on ne sait pas lequel explique le résultat. Ne pense pas qu’« plus d’eau, c’est mieux » : une graine noyée pourrit faute d’air. Et ne dis pas que la lumière est indispensable à la germination : c’est une condition du développement de la jeune plante, pas de la germination.",
+          "tableau": {
+            "titre": "Expérience avec témoin sur le niébé",
+            "headers": [
+              "Boîte",
+              "Condition",
+              "Résultat",
+              "Conclusion"
+            ],
+            "rows": [
+              [
+                "A (témoin)",
+                "eau, air, température ambiante",
+                "germination",
+                "conditions favorables"
+              ],
+              [
+                "B",
+                "coton sec",
+                "pas de germination",
+                "l’eau est nécessaire"
+              ],
+              [
+                "C",
+                "graines noyées sous l’eau",
+                "pourrissent",
+                "l’air est nécessaire"
+              ],
+              [
+                "D",
+                "réfrigérateur",
+                "pas de germination",
+                "température convenable nécessaire"
+              ]
+            ]
+          }
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Analyse d'une experience de germination",
-          "contenu": "Des graines de niebe placees dans un refrigerateur a quatre degres celsius ne germent pas, meme si le coton est humide. En les ramenant a la temperature ambiante, elles finissent par germer. Cela prouve que la temperature est un facteur cle de la germination."
+          "numero": "2.2",
+          "titre": "Les étapes du développement",
+          "contenu": [
+            "La germination se déroule toujours dans le même ordre. **Étape 1 :** la graine **absorbe l’eau** (imbibition), gonfle et son tégument se rompt. **Étape 2 :** la **radicule** sort la première et s’enfonce dans le sol : elle fixe la plante et absorbe l’eau et les sels minéraux. **Étape 3 :** la **tige** s’allonge et sort du sol. **Étape 4 :** la **gemmule** s’ouvre en **premières feuilles vertes**.",
+            "Pendant ces étapes, la jeune plante, ou **plantule**, se nourrit grâce aux **réserves des cotylédons**, qui se vident et se flétrissent peu à peu. Dès que les premières feuilles vertes sont déployées, la plantule fabrique elle-même sa matière organique par photosynthèse : elle devient **autonome**. On peut mesurer la croissance en notant chaque jour la longueur de la tige."
+          ]
         }
-      ],
-      "formules": []
+      ]
     },
     {
-      "titre": "3. Les etapes successives de la germination et developpement de la jeune plante",
-      "explication_complete": [
-        "Le processus de germination se deroule selon une chronologie rigoureuse observable a l'oeil nu et mesurable au fil des jours. La premiere manifestation visible est l'imbibition de la graine qui gonfle et rompt son tegument protecteur sous la pression interne.",
-        "Ensuite survient l'apparition de la radicule qui s'enfonce verticalement dans le sol pour assurer l'ancrage et l'absorption de l'eau minerale. Vient ensuite l'elongation de la tige hypocotyle qui entraine l'elevation des cotyledons hors du sol dans le cas des epigees. Enfin, la gemmule se deploie pour donner les premieres veritables feuilles chlorophylliennes capables de realiser la photosynthese, marquant ainsi l'autonomie nutritionnelle de la jeune plantule."
+      "titre": "Obtenir une plante sans graine",
+      "introduction": [
+        "Une plante peut aussi être obtenue **sans graine**, à partir d’un morceau d’une autre plante. On parle de **multiplication végétative**."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Chronologie de la germination",
-          "contenu": "1. Gonflement et rupture du tegument - 2. Sortie de la radicule - 3. Croissance de la tige - 4. Deploiement des premieres feuilles et fletrissement des cotyledons."
+          "numero": "3.1",
+          "titre": "Le bouturage et le marcottage",
+          "contenu": [
+            "Le **bouturage** consiste à couper un morceau de plante (une tige, parfois une feuille ou une racine), appelé **bouture**, et à le planter dans un sol humide. Des **racines** et de nouvelles feuilles apparaissent. En Casamance et à Kolda, on plante des **boutures de tige de manioc** d’une vingtaine de centimètres au début de l’hivernage. On bouture aussi la patate douce et la canne à sucre. Pour réussir une bouture, on choisit une tige saine de dix à quinze centimètres, on retire les feuilles du bas pour limiter l’évaporation, on la plante dans un mélange de sable et de terreau humide, à l’ombre lumineuse.",
+            "Le **marcottage** consiste à courber une tige encore reliée à la plante mère et à en enterrer une partie : des racines se forment sur la partie enterrée, et on sépare ensuite la nouvelle plante. Dans les deux cas, la nouvelle plante est **identique à la plante mère**, puisqu’elle provient d’un morceau de celle-ci et non de la rencontre de cellules reproductrices."
+          ],
+          "tableau": {
+            "titre": "Graine ou multiplication végétative",
+            "headers": [
+              "Critère",
+              "Semis de graines",
+              "Bouturage"
+            ],
+            "rows": [
+              [
+                "Départ",
+                "une graine",
+                "un morceau de tige"
+              ],
+              [
+                "Nouvelle plante",
+                "peut différer de la plante mère",
+                "identique à la plante mère"
+              ],
+              [
+                "Exemple",
+                "arachide, mil, niébé",
+                "manioc, patate douce, canne à sucre"
+              ]
+            ]
+          },
+          "exemples_resolus": [
+            {
+              "titre": "Boutures de manioc",
+              "enonce": "Un cultivateur de Kolda coupe une tige de manioc de $1{,}20\\text{ m}$ en boutures de $20\\text{ cm}$. Combien de boutures obtient-il ?",
+              "etapes": [
+                "On convertit : $1{,}20\\text{ m} = 120\\text{ cm}$.",
+                "Nombre de boutures : $120 \\div 20 = 6$."
+              ],
+              "conclusion": "Une tige donne $6$ boutures, donc $10$ tiges donnent $60$ boutures."
+            }
+          ]
         }
-      ],
-      "formules": []
-    },
-    {
-      "titre": "4. La multiplication vegetative : autres modes d'obtention des plantes",
-      "explication_complete": [
-        "La reproduction des vegetaux ne passe pas exclusivement par la graine. Il existe des methodes de multiplication vegetative naturelle ou artificielle qui permettent d'obtenir de nouvelles plantes identiques au pied mere sans intervention de la fecondation.",
-        "Le bouturage consiste a prelever un morceau de plante, generalement une tige ou une feuille, et a le planter dans un substrat humide pour qu'il emette des racinements propres. Le marcottage, quant a lui, consiste a enterrer partiellement une tige encore attachee a la plante mere afin de provoquer le developpement de racines avant de la sectionner."
-      ],
-      "encadres": [
-        {
-          "type": "METHODE",
-          "titre": "Reussir une bouture",
-          "contenu": "Selectionner une tige saine de dix a quinze centimetres, couper les feuilles inferieures pour limiter l'evaporation, planter dans un melange de sable et de terreau humide, et placer a l'ombre lumineuse."
-        }
-      ],
-      "formules": []
+      ]
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Association de termes biologiques",
-      "enonce": "Associe chaque numero de la colonne A a la lettre correspondante de la colonne B. 1. Germination | 2. Bouture | 3. Cotyledon | 4. Marcottage | 5. Germe. Colonnes B : a- multiplication d'un vegetal par une tige enteree, b- petite plante contenue dans la graine, c- passage de la graine a la jeune plante, d- morceau de plante coupe et replante, e- masse contenant des reserves nutritives.",
+      "titre": "Légender une graine",
+      "enonce": "Nomme les parties d’une graine d’arachide : A l’enveloppe dure, B les deux grosses parties qui contiennent les réserves, C la partie qui donnera la racine, D la partie qui donnera la tige et les feuilles.",
       "corrige_etapes": [
-        "Analyser la definition de chaque terme biologique.",
-        "Associer 1 a c car la germination est le passage de la graine a la jeune plante.",
-        "Associer 2 a d pour la definition de la bouture.",
-        "Associer 3 a e pour le cotyledon et ses reserves.",
-        "Associer 4 a a pour le marcottage.",
-        "Associer 5 a b pour le germe."
+        "A est le tégument : il protège la graine des chocs et des microbes du sol.",
+        "B désigne les cotylédons, qui contiennent les réserves nutritives ; C est la radicule, future racine ; D est la gemmule, qui donnera la tige et les premières feuilles.",
+        "La radicule et la gemmule forment l’embryon, la future plante."
       ],
-      "necessite_schema": false
+      "necessite_schema": false,
+      "description_schema": ""
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Vrai ou Faux et correction",
-      "enonce": "Indique si les affirmations suivantes sont justes ou fausses et corrige les fausses : a. Les graines arrosees avec un exces d'eau germent. b. Lors de la germination, le germe se nourrit a partir des reserves des cotyledons.",
+      "titre": "Les trois conditions",
+      "enonce": "Cite les trois conditions de la germination et explique pourquoi une graine de niébé placée dans un réfrigérateur ne germe pas.",
       "corrige_etapes": [
-        "Analyser l'affirmation a : un exces d'eau prive les graines d'oxygene et provoque leur pourrissement. Affirmation fausse. Correction : Les graines arrosees avec un exces d'eau ne germent pas.",
-        "Analyser l'affirmation b : les cotyledons contiennent les reserves energetiques mobilisees par l'embryon. Affirmation juste."
+        "Les trois conditions sont l’eau, l’air (dioxygène) et une température convenable.",
+        "Au réfrigérateur, la température est trop basse : les réactions dans la graine sont ralenties et la germination est bloquée.",
+        "Si on remet les graines à température ambiante avec de l’eau, elles peuvent germer."
       ],
-      "necessite_schema": false
+      "necessite_schema": false,
+      "description_schema": ""
     },
     {
       "numero": 3,
-      "type": "Approfondissement",
-      "titre": "Interpretation d'une experience thermique",
-      "enonce": "Deux groupes de graines de niebe sur coton humide sont places l'un dans un refrigerateur, l'autre a l'temperature ambiante. Une semaine apres, seul le second groupe a germe. Propose une hypothese et analyse le resultat lorsqu'on sort les premieres du froid.",
+      "type": "Application",
+      "titre": "Ordonner la germination",
+      "enonce": "Remets dans l’ordre : (a) la tige s’allonge ; (b) la radicule sort ; (c) les premières feuilles se déploient ; (d) la graine gonfle et son tégument se rompt.",
       "corrige_etapes": [
-        "Formuler l'hypothese : La temperature basse du refrigerateur inhibe le processus de germination des graines.",
-        "Observer le resultat : Apres retour a temperature ambiante, les graines germent.",
-        "Conclure : Le resultat confirme l'hypothese en prouvant que la temperature douce est un facteur indispensable."
+        "L’ordre est : (d) la graine gonfle et son tégument se rompt, (b) la radicule sort, (a) la tige s’allonge, (c) les premières feuilles se déploient.",
+        "La radicule sort la première pour fixer la plantule et absorber l’eau.",
+        "Après les premières feuilles vertes, la plantule devient autonome par la photosynthèse."
       ],
-      "necessite_schema": false
+      "necessite_schema": false,
+      "description_schema": ""
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Chronologie du developpement d'une plantule d'arachide",
-      "enonce": "A partir d'une serie de six photographies de graines d'arachide en developpement de l'etat sec jusqu'au jeune plant, classe ces etapes dans l'ordre chronologique et decris brievement l'evolution.",
+      "type": "Approfondissement",
+      "titre": "Les boîtes d’Awa",
+      "enonce": "Pour comprendre pourquoi le cultivateur du Sine sème son mil après les premières pluies, Awa prépare trois boîtes de $40$ graines de mil à la même température : A avec du coton sec, B avec du coton humide, C avec des graines entièrement recouvertes d’eau. Après une semaine, $0$ graine a germé dans A, $36$ dans B et $0$ dans C. a) Que conclut-elle de la boîte A ? b) Pourquoi les graines de C ne germent-elles pas ? c) Quel pourcentage de graines de B a germé ?",
       "corrige_etapes": [
-        "Identifier la graine seche fermee comme etape initiale.",
-        "Observer le gonflement et l'emergence de la radicule vers le bas.",
-        "Noter le redressement de l'hypocotyle et l'ouverture des cotyledons.",
-        "Conclure par le developpement des premieres feuilles vertes."
+        "a) Sans eau, les graines ne germent pas : l’eau est une condition nécessaire.",
+        "b) Les graines de C sont noyées : l’air n’arrive plus jusqu’à elles, elles ne peuvent pas respirer et elles pourrissent.",
+        "c) $\\dfrac{36}{40} = 0{,}9$, soit $90\\ \\%$ des graines (valeurs choisies pour l’exercice). Le cultivateur sème donc après les pluies, quand le sol est humide."
       ],
-      "necessite_schema": true,
-      "description_schema": "Schema chronologique numerote de 1 a 6 montrant l'evolution d'une graine d'arachide germant jusqu'a la jeune plantule."
+      "necessite_schema": false,
+      "description_schema": ""
     },
     {
       "numero": 5,
-      "type": "Application",
-      "titre": "Le manioc se multiplie par boutures",
-      "enonce": "Dans la région de Kolda, un cultivateur ne sème pas de graines de manioc : il coupe des tiges en morceaux de $20\\text{ cm}$, appelés boutures, qu'il enfonce en terre à l'hivernage. Au bout de quelques semaines, des racines et de nouvelles feuilles apparaissent sur chaque bouture.\n1) Comment appelle-t-on ce mode d'obtention d'une nouvelle plante ? Quelle partie de la plante utilise-t-on ?\n2) Une tige de $1{,}20\\text{ m}$ est coupée en boutures de $20\\text{ cm}$. Combien de boutures obtient-il ? Combien avec $10$ tiges ?\n3) Pour que les boutures reprennent, quelles conditions faut-il réunir (eau, température, terre) ?\n4) Quel avantage a ce procédé par rapport au semis de graines, du point de vue de la ressemblance avec la plante mère ?",
+      "type": "Approfondissement",
+      "titre": "Graine ou bouture",
+      "enonce": "Un cultivateur de Kolda plante des boutures de manioc de $20\\text{ cm}$ au lieu de semer des graines. a) Comment appelle-t-on ce mode d’obtention d’une plante ? b) Une tige de $1{,}20\\text{ m}$ donne combien de boutures ? c) Quel avantage a ce procédé du point de vue de la ressemblance avec la plante mère ?",
       "corrige_etapes": [
-        "1) C'est le bouturage, un mode de multiplication végétative : on utilise un morceau de tige.",
-        "2) $1{,}20\\text{ m} = 120\\text{ cm}$ ; $120 \\div 20 = 6$ boutures par tige. Avec $10$ tiges : $6 \\times 10 = 60$ boutures.",
-        "3) Il faut de l'humidité (l'hivernage fournit l'eau), une température chaude et une terre meuble qui laisse passer l'air.",
-        "4) Chaque bouture donne une plante identique à la plante mère (même rendement, mêmes qualités), et la plantation est plus rapide que celle issue de graines.",
-        "Conclusion : on peut obtenir une nouvelle plante sans graine."
+        "a) C’est le bouturage, une forme de multiplication végétative : on utilise un morceau de tige.",
+        "b) $120\\text{ cm} \\div 20\\text{ cm} = 6$ boutures par tige.",
+        "c) Chaque nouvelle plante est identique à la plante mère : le cultivateur conserve les qualités de la variété choisie (bon rendement, bon goût)."
       ],
-      "necessite_schema": false
+      "necessite_schema": false,
+      "description_schema": ""
     },
     {
       "numero": 6,
-      "type": "Application",
-      "titre": "Pourquoi semer le mil après les premières pluies ?",
-      "enonce": "Dans le Sine, un cultivateur attend les premières pluies de l'hivernage avant de semer son mil. Awa veut vérifier pourquoi. Elle prépare trois boîtes avec $40$ graines de mil chacune, à la même température (valeurs choisies pour l'exercice) : la boîte A contient du coton sec, la boîte B du coton humide, la boîte C des graines entièrement recouvertes d'eau. Après une semaine, $0$ graine a germé dans A, $36$ dans B et $0$ dans C.\n1) Quelle hypothèse Awa teste-t-elle dans la boîte A ? Que conclut-elle ?\n2) Pourquoi les graines de la boîte C ne germent-elles pas alors qu'elles ont de l'eau ?\n3) Quelle fraction des graines de la boîte B a germé ? Donne-la en pourcentage.\n4) Pourquoi le cultivateur attend-il les premières pluies pour semer ?",
+      "type": "Sujet_Examen",
+      "titre": "Les graines d’arachide",
+      "enonce": "Sujet : un élève de Kaolack prépare trois groupes de graines d’arachide. Le groupe 1 est placé sur du coton humide à $28\\ ^\\circ\\text{C}$, le groupe 2 sur du coton humide au réfrigérateur et le groupe 3 sur du coton sec à $28\\ ^\\circ\\text{C}$. a) Quel est le groupe témoin ? b) Prévois le résultat de chaque groupe et conclus. c) Décris les trois premières étapes du développement d’une graine qui germe. d) Pourquoi la plantule utilise-t-elle les cotylédons au début ?",
       "corrige_etapes": [
-        "1) Elle teste l'hypothèse que l'eau est nécessaire à la germination. Aucune graine ne germe sans eau : l'eau est une condition indispensable à la germination.",
-        "2) Les graines noyées manquent d'air (de dioxygène). La germination demande de l'eau, mais aussi de l'air : trop d'eau empêche la graine de respirer.",
-        "3) $\\frac{36}{40} = \\frac{9}{10}$, soit $90\\ \\%$ des graines.",
-        "4) Après les premières pluies, le sol est humide : les graines trouvent l'eau et l'air nécessaires et la chaleur de la saison pour germer, puis la jeune plante peut se développer."
+        "a) Le groupe 1 est le témoin : il réunit l’eau, l’air et une température convenable.",
+        "b) Seul le groupe 1 germe : le groupe 2 manque de chaleur et le groupe 3 manque d’eau. L’eau et la température sont donc nécessaires à la germination.",
+        "c) La graine gonfle et son tégument se rompt, puis la radicule sort et s’enfonce, puis la tige s’allonge.",
+        "d) Au début, la plantule n’a pas de feuilles vertes pour faire la photosynthèse : elle se nourrit des réserves des cotylédons."
       ],
-      "necessite_schema": false
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [
     {
-      "question": "Quel element protege la graine a l'exterieur ?",
+      "question": "L’enveloppe protectrice de la graine est :",
       "options": [
-        "La radicule",
-        "Le tegument",
-        "Le cotyledon",
-        "La gemmule"
-      ],
-      "correctIndex": 1,
-      "explanation": "Le tegument est l'enveloppe protectrice externe de la graine."
-    },
-    {
-      "question": "Quel facteur empeche une graine de germer si il est en exces ?",
-      "options": [
-        "L'oxygene",
-        "La lumiere",
-        "L'eau",
-        "La chaleur"
-      ],
-      "correctIndex": 2,
-      "explanation": "Un exces d'eau noie la graine, bloque l'arrivee d'oxygene et provoque son pourrissement."
-    },
-    {
-      "question": "Que devient la radicule lors de la germination ?",
-      "options": [
-        "La future tige",
-        "Les premieres feuilles",
-        "La future racine",
-        "Le fruit"
-      ],
-      "correctIndex": 2,
-      "explanation": "La radicule de l'embryon se developpe pour donner la racine principale de la plante."
-    },
-    {
-      "question": "Qu'appelle-t-on multiplication vegetative ?",
-      "options": [
-        "La germination d'une graine",
-        "L'obtention d'une nouvelle plante sans graine a partir d'un organe vegetatif",
-        "La fecondation d'une fleur",
-        "La chute des feuilles"
-      ],
-      "correctIndex": 1,
-      "explanation": "La multiplication vegetative permet de creer un nouveau vegetal a partir d'une partie de la plante mere comme la tige ou la racine."
-    },
-    {
-      "question": "Quel est le role principal des cotyledons dans la graine de haricot ?",
-      "options": [
-        "Proteger contre les insectes",
-        "Fournir les reserves nutritives necessaires au germe",
-        "Capter la lumiere solaire",
-        "Absorber l'eau du sol"
-      ],
-      "correctIndex": 1,
-      "explanation": "Les cotyledons stockent les substances nutritives indispensables a la croissance initiale de l'embryon."
-    },
-    {
-      "question": "Parmi ces techniques, laquelle est artificielle ?",
-      "options": [
-        "Le bouturage",
-        "La dissemination par le vent",
-        "La germination naturelle",
-        "La pollinisation"
+        "le tégument",
+        "le cotylédon",
+        "la gemmule",
+        "la radicule"
       ],
       "correctIndex": 0,
-      "explanation": "Le bouturage est une technique pratiquee par l'homme pour multiplier les vegetaux."
+      "explanation": "Il protège l’intérieur de la graine."
+    },
+    {
+      "question": "Les cotylédons contiennent :",
+      "options": [
+        "des réserves nutritives",
+        "la fleur",
+        "des racines",
+        "de la chlorophylle uniquement"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils nourrissent l’embryon."
+    },
+    {
+      "question": "La radicule donnera :",
+      "options": [
+        "la racine",
+        "la tige",
+        "la fleur",
+        "le fruit"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est la racine de l’embryon."
+    },
+    {
+      "question": "La gemmule donnera :",
+      "options": [
+        "la tige et les premières feuilles",
+        "la racine",
+        "la graine",
+        "le tégument"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est la partie aérienne de l’embryon."
+    },
+    {
+      "question": "Les trois conditions de la germination sont :",
+      "options": [
+        "eau, air et température convenable",
+        "lumière, sel et engrais",
+        "vent, soleil et pluie seulement",
+        "eau, sable et cailloux"
+      ],
+      "correctIndex": 0,
+      "explanation": "La lumière n’est pas indispensable."
+    },
+    {
+      "question": "Une graine noyée sous l’eau ne germe pas car elle manque :",
+      "options": [
+        "d’air",
+        "de lumière",
+        "de sel",
+        "de cotylédons"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sans dioxygène elle ne respire pas."
+    },
+    {
+      "question": "La première partie qui sort lors de la germination est :",
+      "options": [
+        "la radicule",
+        "la feuille",
+        "la fleur",
+        "le fruit"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle s’enfonce dans le sol."
+    },
+    {
+      "question": "Dans une expérience avec témoin, on change :",
+      "options": [
+        "un seul facteur à la fois",
+        "tous les facteurs",
+        "aucun facteur",
+        "seulement le matériel"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sinon on ne peut pas conclure."
+    },
+    {
+      "question": "Le bouturage utilise :",
+      "options": [
+        "un morceau de plante",
+        "une graine",
+        "un fruit mûr",
+        "de l’engrais"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exemple : une tige de manioc."
+    },
+    {
+      "question": "Une plante obtenue par bouture est :",
+      "options": [
+        "identique à la plante mère",
+        "toujours différente",
+        "sans racines",
+        "sans feuilles"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle vient d’un morceau de la plante mère."
+    },
+    {
+      "question": "La plantule devient autonome quand :",
+      "options": [
+        "ses premières feuilles vertes font la photosynthèse",
+        "ses cotylédons gonflent",
+        "le tégument est dur",
+        "la graine sèche"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle fabrique alors sa propre matière organique."
     }
   ],
   "fiche_memo": [
-    "La graine est formee d'un tegument protecteur, de cotyledons nourriciers et d'un embryon (radicule et gemmule).",
-    "La germination necessite de l'eau, une temperature adequate et de l'oxygene.",
-    "Un exces d'eau provoque le pourrissement des graines en bloquant l'oxygene.",
-    "La premiere etape visible de la germination est la sortie de la radicule.",
-    "Le bouturage et le marcottage sont des methodes de multiplication vegetative sans graine.",
-    "L'embryon utilise les reserves des cotyledons pour grandir avant d'etre autonome."
+    "Graine : tégument, cotylédons (réserves), embryon (radicule + gemmule).",
+    "Germination : passage de la graine à la jeune plante.",
+    "Conditions : eau, air (dioxygène), température convenable.",
+    "Étapes : gonflement, sortie de la radicule, croissance de la tige, premières feuilles.",
+    "Une graine noyée pourrit ; une graine sèche ne germe pas ; une graine au froid reste en attente.",
+    "Multiplication végétative : bouturage, marcottage ; la nouvelle plante est identique à la plante mère."
   ],
   "lexique": [
     {
       "terme": "Graine",
-      "definition": "Organe de reproduction des plantes a fleurs contenant un embryon et des reserves."
+      "definition": "Organe des plantes à fleurs qui contient un embryon et des réserves."
+    },
+    {
+      "terme": "Cotylédon",
+      "definition": "Partie de la graine qui contient les réserves nutritives."
+    },
+    {
+      "terme": "Radicule",
+      "definition": "Partie de l’embryon qui donne la racine."
+    },
+    {
+      "terme": "Gemmule",
+      "definition": "Partie de l’embryon qui donne la tige et les premières feuilles."
     },
     {
       "terme": "Germination",
-      "definition": "Ensemble des phenomenes par lesquels la graine se transforme en jeune plant."
+      "definition": "Passage de la graine à la jeune plante."
     },
     {
-      "terme": "Embryon",
-      "definition": "Future plante miniature logee dans la graine, composee d'une radicule et d'une gemmule."
-    },
-    {
-      "terme": "Cotyledon",
-      "definition": "Partie de la graine contenant les reserves nutritives de l'embryon."
-    },
-    {
-      "terme": "Bouturage",
-      "definition": "Technique de multiplication consistant a faire enraciner un fragment de plante."
+      "terme": "Bouture",
+      "definition": "Morceau de plante qui, replanté, donne une nouvelle plante."
     },
     {
       "terme": "Marcottage",
-      "definition": "Methode consistant a faire emettre des racines a une tige encore attachee au pied mere."
+      "definition": "Enracinement d’une tige encore reliée à la plante mère."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Liste",
+      "front": "Parties d’une graine ?",
+      "back": "Tégument, cotylédons, embryon (radicule et gemmule)."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que la germination ?",
+      "back": "Le passage de la graine à la jeune plante."
+    },
+    {
+      "tag": "Liste",
+      "front": "Conditions de la germination ?",
+      "back": "Eau, air et température convenable."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Pourquoi un témoin dans une expérience ?",
+      "back": "Pour comparer et ne changer qu’un facteur à la fois."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’une bouture ?",
+      "back": "Un morceau de plante replanté pour donner une nouvelle plante."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Que fait la plantule avant ses feuilles vertes ?",
+      "back": "Elle utilise les réserves des cotylédons."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
   },
-  "partie": "SCIENCES DE LA VIE",
-  "resume_court": "Etude de la structure de la graine, des conditions indispensables a sa germination et des methodes d'obtention de nouvelles plantes par voie sexuee ou vegetative."
+  "partie": "Partie 4 : Thème 4, La reproduction : produire de nouvelles plantes",
+  "resume_court": "Décrire la structure d’une graine, déterminer expérimentalement les conditions de la germination, ordonner les étapes du développement d’une jeune plante, puis présenter la multiplication végétative (bouturage, marcottage).",
+  "schemas": [
+    {
+      "id": "6s-08-germination",
+      "titre": "Schéma : germination et multiplication végétative",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 340\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la germination : la graine sèche s’imbibe d’eau et gonfle, la radicule sort, la tige et les premières feuilles apparaissent ; la germination demande de l’eau, de l’air et une température convenable ; la multiplication végétative donne une nouvelle plante par bouture ou marcottage\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"340\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Obtenir une nouvelle plante</text>\n  <rect x=\"20\" y=\"40\" width=\"150\" height=\"78\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"95\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1. Graine sèche</text><text x=\"95\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">tégument, cotylédons</text><text x=\"95\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">embryon endormi</text>\n  <line x1=\"172\" y1=\"79\" x2=\"186\" y2=\"79\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"186,71 200,79 186,87\" fill=\"#0F172A\"/>\n  <rect x=\"202\" y=\"40\" width=\"150\" height=\"78\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"277\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">2. Imbibition</text><text x=\"277\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">la graine gonfle</text><text x=\"277\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">le tégument se rompt</text>\n  <line x1=\"354\" y1=\"79\" x2=\"368\" y2=\"79\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"368,71 382,79 368,87\" fill=\"#0F172A\"/>\n  <rect x=\"384\" y=\"40\" width=\"150\" height=\"78\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"459\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">3. Radicule</text><text x=\"459\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">sort et s’enfonce</text><text x=\"459\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">future racine</text>\n  <line x1=\"536\" y1=\"79\" x2=\"550\" y2=\"79\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"550,71 564,79 550,87\" fill=\"#0F172A\"/>\n  <rect x=\"566\" y=\"40\" width=\"140\" height=\"78\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"636\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">4. Tige et feuilles</text><text x=\"636\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">gemmule déployée</text><text x=\"636\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">photosynthèse</text>\n  <text x=\"360\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Trois conditions de la germination</text>\n  <rect x=\"20\" y=\"160\" width=\"215\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"127\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Eau</text><text x=\"127\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">ramollit le tégument</text><text x=\"127\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">ni trop, ni trop peu</text>\n  <rect x=\"252\" y=\"160\" width=\"215\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Air (dioxygène)</text><text x=\"360\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pour respirer</text><text x=\"360\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">une graine noyée pourrit</text>\n  <rect x=\"484\" y=\"160\" width=\"216\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"592\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Température convenable</text><text x=\"592\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">ni trop froid, ni trop chaud</text><text x=\"592\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">pas de germination au frigo</text>\n  <text x=\"360\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Sans graine : multiplication végétative</text>\n  <rect x=\"20\" y=\"268\" width=\"335\" height=\"56\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"187\" y=\"292\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Bouturage : un morceau de tige enterré</text><text x=\"187\" y=\"311\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">donne des racines (manioc, patate douce)</text>\n  <rect x=\"385\" y=\"268\" width=\"315\" height=\"56\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"542\" y=\"292\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Marcottage : une tige enterrée</text><text x=\"542\" y=\"311\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">reste reliée à la plante mère</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "La graine s’imbibe, la radicule sort, puis la tige et les premières feuilles apparaissent."
+        },
+        {
+          "num": 2,
+          "label": "La germination demande de l’eau, de l’air et une température convenable."
+        },
+        {
+          "num": 3,
+          "label": "Le bouturage et le marcottage donnent une nouvelle plante sans graine."
+        }
+      ]
+    }
+  ]
 }

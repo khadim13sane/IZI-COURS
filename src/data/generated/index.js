@@ -163771,275 +163771,530 @@ export const GENERATED_CHAPTERS_RAW = [
     "serie": "Tronc Commun",
     "matiere": "svt",
     "numero_chapitre": 7,
-    "titre_chapitre": "Introduction aux notions de cellules et division cellulaire",
-    "duree_heures": 4,
+    "titre_chapitre": "Introduction aux notions de cellule et de division cellulaire",
+    "duree_heures": 8,
     "objectifs_pedagogiques": [
-      "Realiser une preparation microscopique d'epiderme de bulbe d'oignon et d'infusoires",
-      "Observer ces preparations au microscope optique ou des photographies pour decouvrir la notion de cellule",
-      "Definir la notion de cellule",
-      "Realiser un dessin d'observation des cellules",
-      "Decouvrir puis definir les notions de division cellulaire, division binaire ou scissiparite, bourgeonnement"
+      "Utiliser un microscope et calculer un grossissement.",
+      "Décrire la structure d’une cellule et comparer cellule végétale et cellule animale.",
+      "Distinguer les êtres unicellulaires et pluricellulaires.",
+      "Expliquer la division cellulaire, la scissiparité et le bourgeonnement."
     ],
     "prerequis": [
-      "Manipulation elementaire d'un microscope optique",
-      "Observation macroscopique du vivant",
-      "Reconnaissance du materiel de laboratoire de base"
+      "Savoir que tous les êtres vivants grandissent et se reproduisent.",
+      "Savoir faire un dessin d’observation légendé."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Que faut-il utiliser pour voir une cellule ?",
+        "options": [
+          "un microscope",
+          "une loupe de poche seulement",
+          "un mètre ruban",
+          "une balance"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les cellules sont trop petites pour l’œil nu."
+      },
+      {
+        "question": "Quel est l’élément de la cellule qui contient l’information héréditaire ?",
+        "options": [
+          "le noyau",
+          "la paroi",
+          "la lamelle",
+          "le bourgeon"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le noyau commande la cellule."
+      },
+      {
+        "question": "Combien de cellules possède une bactérie ?",
+        "options": [
+          "une seule",
+          "dix",
+          "des millions",
+          "aucune"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est un être unicellulaire."
+      }
     ],
     "sections": [
       {
-        "titre": "1. La decouverte de la cellule et observation microscopique",
-        "explication_complete": [
-          "Tous les etres vivants, qu'ils soient vegetaux ou animaux, sont constitues d'unites de base invisibles a l'oeil nu appelees cellules. Pour mettre en evidence ces structures fondamentales, le naturaliste ou l'eleve utilise le microscope optique, un instrument d'optique dote de lentilles convergentes qui amplifie l'image des objets observes.",
-          "La preparation microscopique d'une écaille de bulbe d'oignon constitue une manipulation classique en classe de sixieme. Elle consiste a prelever delicatement une pellicule transparente (l'epiderme) situee sur la face interne d'une tunica d'oignon, a la deposer dans une goutte d'eau sur une lame de verre, puis a recouvrir l'ensemble d'une lamelle en evitant la formation de bulles d'air.",
-          "Observee au microscope, cette preparation revele un assemblage de compartiments contigus juxtaposés, pareils a des briques formant un mur. Chaque compartiment represente une cellule vegetale caracterisee par une paroi squelettique rigide, un cytoplasme et un noyau central bien visible."
+        "titre": "Observer les cellules au microscope",
+        "introduction": [
+          "Tous les êtres vivants, du baobab à la fourmi, sont formés de très petites unités appelées **cellules**. Elles sont **invisibles à l’œil nu** : pour les voir, il faut un **microscope**. Au laboratoire d’un collège de Thiès ou de Dakar, les élèves observent une cellule en quelques minutes avec une simple pellicule d’oignon."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "METHODE",
-            "titre": "Protocole d'une preparation microscopique d'epiderme d'oignon",
-            "contenu": "1. Deposer une goutte d'eau au centre d'une lame propre. 2. Prelever a l'aide d'une pince fine un fragment d'environ $2\\text{ mm}^2$ de la pellicule interne d'une écaille d'oignon. 3. Placer ce fragment sur la goutte d'eau, face externe vers le haut. 4. Poser la lamelle en position oblique contre la lame et la relacher doucement pour chasser l'air."
+            "numero": "1.1",
+            "titre": "Le microscope et le grossissement",
+            "contenu": [
+              "Le **microscope optique** est un instrument qui **grossit** les objets minuscules. On pose l’objet sur la **platine**, entre une **lame** de verre et une **lamelle** très fine. Une **source de lumière** éclaire l’objet par dessous. Les **objectifs** (près de l’objet) et l’**oculaire** (près de l’œil) sont des lentilles qui agrandissent l’image. On commence toujours par le plus **petit** objectif, puis on passe à un objectif plus fort en réglant la netteté avec la **vis de mise au point**.",
+              "Le **grossissement total** est le produit du grossissement de l’oculaire par celui de l’objectif : $G = G_{\\text{oculaire}} \\times G_{\\text{objectif}}$. Avec un oculaire $\\times 10$ et un objectif $\\times 40$, on obtient $G = 10 \\times 40 = 400$ : l’image est $400$ fois plus grande que l’objet réel. Pour retrouver la **taille réelle** d’un objet à partir de sa taille sur l’image, on divise : $\\text{taille réelle} = \\dfrac{\\text{taille sur l’image}}{G}$.",
+              "Une cellule qui mesure $4\\text{ cm}$ sur une photographie prise avec $G = 400$ mesure en réalité $\\dfrac{4}{400} = 0{,}01\\text{ cm}$, soit $0{,}1\\text{ mm}$. C’est pourquoi on ne peut pas la voir sans microscope."
+            ],
+            "tableau": {
+              "titre": "Les parties du microscope",
+              "headers": [
+                "Partie",
+                "Rôle"
+              ],
+              "rows": [
+                [
+                  "Oculaire",
+                  "lentille près de l’œil, grossit l’image"
+                ],
+                [
+                  "Objectif",
+                  "lentille près de l’objet, grossit plusieurs fois"
+                ],
+                [
+                  "Platine",
+                  "plateau qui porte la lame"
+                ],
+                [
+                  "Source de lumière",
+                  "éclaire l’objet par dessous"
+                ],
+                [
+                  "Vis de mise au point",
+                  "règle la netteté de l’image"
+                ]
+              ]
+            }
           },
           {
-            "type": "ATTENTION",
-            "titre": "PiEge des bulles d'air",
-            "contenu": "La presence de bulles d'air sous la lamelle perturbe l'observation au microscope en creant des cercles sombres et epais qui masquent les cellules."
+            "numero": "1.2",
+            "titre": "Préparer et observer un épiderme d’oignon",
+            "contenu": [
+              "Pour observer des cellules végétales, on utilise la fine pellicule transparente située à l’intérieur d’une écaille d’oignon, appelée **épiderme**. Voici les étapes dans l’ordre : **1)** déposer une goutte d’eau au centre d’une lame propre ; **2)** détacher avec une pince un petit morceau d’épiderme de l’écaille ; **3)** le placer à plat dans la goutte d’eau ; **4)** poser la lamelle obliquement puis la lâcher doucement pour chasser les bulles d’air ; **5)** observer au microscope, d’abord au faible grossissement.",
+              "Au microscope, l’épiderme apparaît comme un **assemblage de petites cases collées** les unes aux autres, comme les briques d’un mur : ce sont les cellules. Chaque case est entourée d’un contour épais et contient un **noyau**. Une goutte d’**eau iodée** colore le noyau en jaune-brun et le rend plus facile à repérer. On réalise ensuite un **dessin d’observation** : titre souligné, traits nets au crayon, légendes tracées à la règle sans croisement, et grossissement indiqué."
+            ],
+            "attention": "Méthode et pièges fréquents : les bulles d’air sous la lamelle forment des cercles noirs à contour épais, qu’il ne faut pas confondre avec des cellules. Pour les éviter, on pose la lamelle en biais. Ne touche jamais la lame avec l’objectif, et ne commence jamais l’observation par le plus fort grossissement."
           }
         ],
-        "formules": []
+        "schema_ids": [
+          "6s-07-cellule"
+        ]
       },
       {
-        "titre": "2. Structure generale de la cellule et diversite",
-        "explication_complete": [
-          "Qu'elle provienne d'un organisme vegetal comme l'oignon ou d'un organisme animal comme la grenouille, la cellule presente une organisation fondamentale commune composee de trois elements principaux : la membrane plasmique qui delimite la cellule, le cytoplasme qui constitue la substance interne semi-fluide, et le noyau qui renferme l'information hereditaire.",
-          "Cependant, il existe des differences notables entre les types cellulaires. La cellule vegetale possede une membrane externe rigide et epaisse appelee paroi squelettique ou paroi cellulaire, qui lui confere sa forme geometrique reguliere et sa solidite. En revanche, la cellule animale possede une membrane plasmique fine et souple, ce qui explique la souplesse des tissus animaux.",
-          "Certains organismes vivants microscopiques, appeles unicellulaires, sont formes d'une seule et unique cellule capable d'assurer toutes les fonctions vitales (nutrition, respiration, reproduction). D'autres, dits pluricellulaires, comptent des millions de cellules specialisees."
+        "titre": "La structure de la cellule",
+        "introduction": [
+          "Une cellule d’oignon, une cellule de joue de l’être humain et une bactérie ont des formes différentes, mais elles suivent la même organisation de base. Comparons-les pour comprendre ce qu’elles ont en commun et ce qui les distingue."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Les trois constituants de base",
-            "contenu": "Toute cellule vivante possede imperativement une membrane plasmique, un cytoplasme et un noyau."
+            "numero": "2.1",
+            "titre": "Cellule végétale et cellule animale",
+            "contenu": [
+              "Toute cellule possède trois éléments principaux. La **membrane plasmique** est une enveloppe très fine qui délimite la cellule. Le **cytoplasme** est la substance semi-liquide qui remplit la cellule. Le **noyau** est une petite structure arrondie qui commande la cellule et contient l’**information héréditaire**.",
+              "La **cellule végétale** (l’oignon, la feuille du manguier) est entourée en plus d’une **paroi** épaisse et rigide. Cette paroi lui donne une forme régulière, souvent rectangulaire, et protège la plante. La **cellule animale** (une cellule de la joue, observée en grattant doucement l’intérieur de la bouche avec un coton-tige) n’a **pas de paroi** : sa membrane est fine et souple, et sa forme est plus arrondie. C’est pourquoi le corps des animaux est plus souple que le tronc d’un arbre."
+            ],
+            "attention": "Méthode et pièges fréquents : pour comparer deux cellules, cherche d’abord ce qu’elles ont en commun (membrane, cytoplasme, noyau), puis la différence : la paroi. Ne confonds pas la paroi, rigide et épaisse, avec la membrane plasmique, fine et présente dans toutes les cellules. Une cellule de joue ne contient pas de paroi.",
+            "tableau": {
+              "titre": "Cellule végétale et cellule animale",
+              "headers": [
+                "Élément",
+                "Cellule végétale",
+                "Cellule animale"
+              ],
+              "rows": [
+                [
+                  "Membrane plasmique",
+                  "oui",
+                  "oui"
+                ],
+                [
+                  "Cytoplasme",
+                  "oui",
+                  "oui"
+                ],
+                [
+                  "Noyau",
+                  "oui",
+                  "oui"
+                ],
+                [
+                  "Paroi rigide",
+                  "oui",
+                  "non"
+                ],
+                [
+                  "Forme",
+                  "régulière, anguleuse",
+                  "arrondie, variable"
+                ]
+              ]
+            }
           },
           {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Comparaison cellule animale et vegetale",
-            "contenu": "La cellule de peau de grenouille (animale) presente une membrane fine et souple. La cellule d'epiderme d'oignon (vegetale) presente une paroi epaisse et rigide."
+            "numero": "2.2",
+            "titre": "Êtres unicellulaires et pluricellulaires",
+            "contenu": [
+              "Certains êtres vivants ne sont formés que d’**une seule cellule** : ils sont **unicellulaires**. Les **bactéries** et la **levure** (utilisée par le boulanger pour faire lever la pâte à pain) en font partie. Cette cellule unique assure à elle seule toutes les fonctions : se nourrir, respirer, se reproduire.",
+              "D’autres êtres vivants sont **pluricellulaires** : ils sont formés de milliers ou de millions de cellules, comme l’oignon, le baobab, la grenouille ou l’être humain. Leurs cellules sont **spécialisées** : une cellule musculaire se contracte, une cellule nerveuse transmet des messages, un globule rouge transporte le dioxygène. Des cellules semblables forment un **tissu**, plusieurs tissus forment un **organe**."
+            ]
           }
-        ],
-        "formules": []
+        ]
       },
       {
-        "titre": "3. La multiplication et la division cellulaire",
-        "explication_complete": [
-          "Pour qu'un organisme grandisse ou se repare, ses cellules doivent se multiplier. La division cellulaire est le processus par lequel une cellule initiale, appelee cellule mere, se divise pour donner naissance a deux nouvelles cellules appelees cellules filles.",
-          "Chez les organismes unicellulaires ou dans certains types de reproduction, on observe differentes modalites de division. La scissiparite ou division binaire consiste en un partage equitable de la cellule mere en deux cellules filles identiques, comme chez les bacteries. Le bourgeonnement, observe chez la levure de biere, se caracterise par l'emission d'une petite excroissance (le bourgeon) sur la cellule mere qui finit par s'en detacher."
+        "titre": "La multiplication des cellules",
+        "introduction": [
+          "Un enfant de Kaolack grandit de plusieurs centimètres par an, et une plaie à la main finit par cicatriser. Ces phénomènes sont possibles parce que les cellules **se multiplient**."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Definissez la division cellulaire",
-            "contenu": "Processus fondamental par lequel une cellule mere donne naissance a deux cellules filles."
+            "numero": "3.1",
+            "titre": "La division cellulaire",
+            "contenu": [
+              "La **division cellulaire** est le phénomène par lequel une cellule, appelée **cellule mère**, donne naissance à **deux cellules filles** semblables à elle. Le noyau se partage d’abord en deux, puis le cytoplasme se sépare. Les cellules filles grandissent, puis peuvent se diviser à leur tour.",
+              "Chez les êtres pluricellulaires, la division cellulaire permet la **croissance** (le nombre de cellules augmente), la **réparation** des tissus abîmés (cicatrisation d’une plaie) et le remplacement des cellules usées. Chez les êtres unicellulaires, elle est un mode de **reproduction** : une cellule donne deux êtres vivants.",
+              "Quand le nombre de cellules double à chaque division, il est égal à $2^n$ après $n$ divisions. Après $3$ divisions, une cellule donne $2^3 = 8$ cellules, après $5$ divisions $2^5 = 32$ cellules. La multiplication est très rapide."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Scissiparité et bourgeonnement",
+            "contenu": [
+              "Chez les êtres unicellulaires, on distingue deux modes de division. Dans la **scissiparité** (ou division binaire), la cellule mère se **coupe en deux** cellules filles identiques et de même taille : c’est le cas des **bactéries**. Dans le **bourgeonnement**, la cellule mère forme une petite excroissance, le **bourgeon**, qui grossit puis se **détache** pour devenir une cellule fille plus petite : c’est le cas de la **levure**.",
+              "Ces phénomènes nous concernent au quotidien. Quand un boulanger de Dakar mélange de la levure à la pâte, les levures se multiplient par bourgeonnement et libèrent un gaz qui fait **gonfler la pâte**. Le **lait caillé** s’obtient grâce à des bactéries qui se multiplient dans le lait et le transforment. Mais d’autres bactéries se multiplient dans nos aliments mal conservés ou dans une eau polluée et provoquent des maladies : c’est pourquoi l’hygiène est importante."
+            ],
+            "tableau": {
+              "titre": "Deux modes de division",
+              "headers": [
+                "Mode",
+                "Principe",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Scissiparité",
+                  "la cellule se coupe en deux cellules égales",
+                  "bactérie"
+                ],
+                [
+                  "Bourgeonnement",
+                  "un bourgeon grossit puis se détache",
+                  "levure de boulanger"
+                ]
+              ]
+            },
+            "exemples_resolus": [
+              {
+                "titre": "Une bactérie du lait",
+                "enonce": "Une bactérie se divise toutes les 30 minutes. Combien y a-t-il de bactéries après 2 heures ?",
+                "etapes": [
+                  "En 2 heures, il y a $4$ périodes de $30\\text{ min}$, donc $4$ divisions.",
+                  "Le nombre de bactéries est $2^4 = 16$."
+                ],
+                "conclusion": "Une seule bactérie donne $16$ bactéries en $2$ heures."
+              }
+            ]
           }
-        ],
-        "formules": []
+        ]
       }
     ],
     "exercices": [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Ordre chronologique de la preparation microscopique",
-        "enonce": "Les lettres A, B, C, D, E et F representent les etapes d'une preparation d'epiderme d'oignon dans le desordre : A. Deposer la lamelle oblique. B. Lacher doucement la lamelle. C. Prelever l'epiderme. D. Placer l'epiderme sur la goutte. E. Deposer une goutte d'eau. F. Approcher la lamelle. Retrouvez l'ordre chronologique.",
+        "titre": "Calculer un grossissement",
+        "enonce": "Un élève observe de l’épiderme d’oignon avec un oculaire $\\times 10$ et un objectif $\\times 40$. a) Calcule le grossissement total. b) Sur la photographie, une cellule mesure $2\\text{ cm}$ de long : calcule sa longueur réelle en cm puis en mm.",
         "corrige_etapes": [
-          "Etape 1 : Deposer une goutte d'eau au centre (E).",
-          "Etape 2 : Prelever le fragment d'epiderme (C).",
-          "Etape 3 : Placer le fragment sur la goutte (D).",
-          "Etape 4 : Approcher la lamelle en position oblique (F).",
-          "Etape 5 : Deposer la lamelle contre la lame (A).",
-          "Etape 6 : Lacher doucement la lamelle pour eviter les bulles (B).",
-          "Ordre final : E - C - D - F - A - B"
+          "a) $G = 10 \\times 40 = 400$ : l’image est $400$ fois plus grande que l’objet.",
+          "b) Taille réelle $= \\dfrac{2}{400} = 0{,}005\\text{ cm}$.",
+          "En millimètres : $0{,}005\\text{ cm} = 0{,}05\\text{ mm}$, ce qui est invisible à l’œil nu."
         ],
-        "necessite_schema": false
+        "necessite_schema": false,
+        "description_schema": ""
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Association de termes biologiques",
-        "enonce": "Associe chaque element de la colonne A a sa definition de la colonne B. 1. Bourgeonnement, 2. Scissiparite, 3. Division cellulaire, 4. Cellule. Definitions : A. assure la reproduction, B. plus petite partie d'un etre vivant, C. une cellule donne deux cellules en se coupant en deux, D. la cellule mere emet un bourgeon.",
+        "titre": "Légender une cellule",
+        "enonce": "Nomme les éléments d’une cellule d’oignon : A la paroi épaisse, B la substance qui remplit la cellule, C la petite structure arrondie qui commande la cellule. Indique lequel est absent d’une cellule de joue.",
         "corrige_etapes": [
-          "1 s'associe a D : Le bourgeonnement correspond a l'emission d'un bourgeon par la cellule mere.",
-          "2 s'associe a C : La scissiparite est une division en deux parties egales.",
-          "3 s'associe a A : La division cellulaire assure la multiplication et la reproduction des cellules.",
-          "4 s'associe a B : La cellule est la plus petite unite constitutive d'un etre vivant."
+          "A est la paroi squelettique, B est le cytoplasme et C est le noyau.",
+          "La membrane plasmique, très fine, entoure le cytoplasme dans les deux types de cellules.",
+          "L’élément absent d’une cellule de joue est la paroi (A), car la cellule animale a seulement une membrane fine et souple."
         ],
-        "necessite_schema": false
+        "necessite_schema": false,
+        "description_schema": ""
       },
       {
         "numero": 3,
-        "type": "Approfondissement",
-        "titre": "Comparaison des cellules animales et vegetales",
-        "enonce": "A partir de l'observation d'un fragment de peau de grenouille et d'un epiderme d'oignon, comparez leurs structures et precisez l'element distinctif.",
+        "type": "Application",
+        "titre": "Unicellulaire ou pluricellulaire ?",
+        "enonce": "Classe ces êtres vivants en unicellulaires ou pluricellulaires : levure de boulanger, grenouille, bactérie du lait caillé, baobab, être humain.",
         "corrige_etapes": [
-          "Etape 1 : Observer le schema 1 (peau de grenouille) : presence d'un noyau, d'un cytoplasme et d'une membrane fine et souple.",
-          "Etape 2 : Observer le schema 2 (epiderme d'oignon) : presence d'un noyau, d'un cytoplasme et d'une membrane epaisse et rigide.",
-          "Etape 3 : Conclure que l'element determinant est la paroi squelettique (ou membrane rigide), presente uniquement chez les vegetaux."
+          "Unicellulaires : la levure de boulanger et la bactérie du lait caillé, car chacune est formée d’une seule cellule.",
+          "Pluricellulaires : la grenouille, le baobab et l’être humain, formés de millions de cellules spécialisées.",
+          "Un être unicellulaire assure seul toutes les fonctions, alors que chez un pluricellulaire les cellules se partagent les tâches."
         ],
-        "necessite_schema": true,
-        "description_schema": "Deux schemas comparatifs montrant d'un cote des cellules animales aux contours souples et de l'autre des cellules vegetales aux parois rigides et geometriques."
+        "necessite_schema": false,
+        "description_schema": ""
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Analyse de la multiplication cellulaire",
-        "enonce": "Analysez les documents representant la multiplication d'une cellule de levure de biere et d'une bacterie. Decrivez les differences entre bourgeonnement et scissiparite.",
+        "type": "Approfondissement",
+        "titre": "Ordre de la préparation",
+        "enonce": "Remets dans l’ordre les étapes de la préparation d’un épiderme d’oignon : (a) observer au microscope ; (b) déposer la pellicule dans une goutte d’eau sur la lame ; (c) détacher une pellicule de l’écaille ; (d) poser délicatement la lamelle ; (e) ajouter une goutte d’eau iodée. Justifie la position de l’étape (d).",
         "corrige_etapes": [
-          "Etape 1 : Pour la levure de biere (Document 1), la cellule mere forme une petite excroissance appelee bourgeon qui grandit avant de se detacher.",
-          "Etape 2 : Pour la bacterie (Document 2), la cellule mere s'allonge et se strangule en son milieu pour donner deux cellules filles rigoureusement identiques (scissiparite).",
-          "Etape 3 : La difference principale reside dans le mode de division : inegal avec formation d'une excroissance pour le bourgeonnement, et partage binaire direct pour la scissiparite."
+          "Ordre : (c) détacher la pellicule, (b) la déposer dans une goutte d’eau, (e) ajouter l’eau iodée, (d) poser la lamelle, (a) observer au microscope.",
+          "La lamelle se pose en dernier avant l’observation : elle protège la préparation et l’aplatit, et on la pose en biais pour chasser les bulles d’air.",
+          "L’eau iodée colore le noyau et facilite son repérage au microscope."
         ],
-        "necessite_schema": true,
-        "description_schema": "Schema illustrant d'une part une levure avec un bourgeon lateral et d'autre part une bacterie coupant son cytoplasme en deux cellules egales."
+        "necessite_schema": false,
+        "description_schema": ""
       },
       {
         "numero": 5,
-        "type": "Application",
-        "titre": "Observer l'oignon du marché au microscope",
-        "enonce": "Au laboratoire d'un collège de Thiès, des élèves observent la pellicule fine qui se trouve à l'intérieur d'une écaille d'oignon acheté au marché. Ils disposent d'un microscope avec un oculaire de grossissement $\\times 10$ et un objectif de grossissement $\\times 40$.\n1) Remets dans l'ordre les étapes de la préparation : (a) observer au microscope ; (b) déposer la pellicule dans une goutte d'eau sur une lame ; (c) détacher une pellicule de l'écaille ; (d) ajouter une goutte d'eau iodée ; (e) poser délicatement une lamelle.\n2) Calcule le grossissement total du microscope.\n3) Sur la photographie obtenue, une cellule mesure $4\\text{ cm}$ de long. Calcule sa longueur réelle en cm puis en mm.\n4) Les élèves observent aussi des cellules de la joue prélevées avec un coton-tige. Nomme deux éléments présents dans les cellules d'oignon et absents des cellules de joue.",
+        "type": "Approfondissement",
+        "titre": "Levure et bactéries",
+        "enonce": "Dans une boulangerie de Dakar, la levure se multiplie par bourgeonnement. Pour le calcul, on admet que le nombre de levures double toutes les $2\\text{ h}$. a) Combien de levures obtient-on à partir d’une levure après $6\\text{ h}$ ? b) Quelle différence y a-t-il entre bourgeonnement et scissiparité ?",
         "corrige_etapes": [
-          "1) Ordre : (c) détacher la pellicule ; (b) la déposer dans une goutte d'eau sur la lame ; (d) ajouter l'eau iodée ; (e) poser la lamelle ; (a) observer.",
-          "2) Grossissement total $= 10 \\times 40 = 400$ : on observe $\\times 400$.",
-          "3) Longueur réelle $= \\dfrac{4}{400} = 0{,}01\\text{ cm}$, soit $0{,}1\\text{ mm}$.",
-          "4) Les cellules d'oignon (cellules végétales) ont une paroi rigide autour de la cellule et une grande vacuole ; les cellules de joue (cellules animales) n'en ont pas. Toutes deux ont un noyau et un cytoplasme.",
-          "Conclusion : tous les êtres vivants sont constitués de cellules."
+          "a) En $6\\text{ h}$ il y a $3$ doublements : $2^3 = 8$ levures (valeurs choisies pour l’exercice).",
+          "b) Dans le bourgeonnement, la cellule mère forme un bourgeon qui grossit puis se détache : la cellule fille est plus petite.",
+          "Dans la scissiparité, la cellule mère se coupe en deux cellules filles égales, comme chez les bactéries."
         ],
-        "necessite_schema": false
+        "necessite_schema": false,
+        "description_schema": ""
       },
       {
         "numero": 6,
-        "type": "Application",
-        "titre": "Levure du pain et bactéries du lait caillé",
-        "enonce": "Un boulanger de Dakar prépare sa pâte à pain avec de la levure : les cellules de levure se multiplient par bourgeonnement et la pâte gonfle. À la maison, du lait caillé est obtenu grâce à des bactéries qui se multiplient dans le lait. Pour les calculs, on admet (valeurs choisies pour l'exercice) que le nombre de levures double toutes les $2\\text{ h}$ et que le nombre de bactéries double toutes les $30\\text{ min}$.\n1) Comment appelle-t-on le mode de multiplication de la levure ? Celui des bactéries ?\n2) On part d'une seule levure. Combien de levures y a-t-il après $6\\text{ h}$ ?\n3) On part d'une seule bactérie. Combien de bactéries y a-t-il après $2\\text{ h}$ ?\n4) Ces êtres sont-ils pluricellulaires ou unicellulaires ? Justifie.",
+        "type": "Sujet_Examen",
+        "titre": "Cellule d’oignon et cellule de joue",
+        "enonce": "Sujet : des élèves de Thiès observent au microscope un épiderme d’oignon et des cellules prélevées à l’intérieur de la joue. a) Cite trois éléments présents dans les deux types de cellules. b) Quelle différence permet de les distinguer ? c) Pourquoi la division cellulaire est-elle indispensable à la croissance d’un enfant ? d) Une cellule se divise 4 fois de suite : combien de cellules obtient-on ?",
         "corrige_etapes": [
-          "1) La levure se multiplie par bourgeonnement ; les bactéries se multiplient par scissiparité (division en deux cellules identiques).",
-          "2) En $6\\text{ h}$, le nombre de levures double $6 \\div 2 = 3$ fois : $1 \\to 2 \\to 4 \\to 8$. Il y a $8$ levures.",
-          "3) En $2\\text{ h} = 120\\text{ min}$, le nombre de bactéries double $120 \\div 30 = 4$ fois : $1 \\to 2 \\to 4 \\to 8 \\to 16$. Il y a $16$ bactéries.",
-          "4) Ce sont des êtres unicellulaires, car chacun est formé d'une seule cellule, qui assure toutes ses fonctions."
+          "a) La membrane plasmique, le cytoplasme et le noyau sont présents dans les deux types de cellules.",
+          "b) La cellule d’oignon, végétale, possède une paroi rigide qui lui donne une forme régulière ; la cellule de joue, animale, n’en possède pas et est plus arrondie.",
+          "c) L’enfant grandit parce que ses cellules se divisent : le nombre de cellules augmente et elles remplacent aussi les cellules usées.",
+          "d) $2^4 = 16$ cellules."
         ],
-        "necessite_schema": false
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
       {
-        "question": "Quelle est l'unite de base structurale de tous les etres vivants ?",
+        "question": "Pour observer une cellule, on utilise :",
         "options": [
-          "L'organe",
-          "La cellule",
-          "Le tissu",
-          "Le noyau"
+          "un microscope",
+          "un mètre ruban",
+          "une balance",
+          "un thermomètre"
         ],
-        "correctIndex": 1,
-        "explanation": "La cellule est la plus petite unite vivante constitutive de tous les etres vivants."
+        "correctIndex": 0,
+        "explanation": "Elle est invisible à l’œil nu."
       },
       {
-        "question": "Quel element caracterise specifiquement la cellule vegetale par rapport a la cellule animale ?",
+        "question": "Avec un oculaire $\\times 10$ et un objectif $\\times 40$, le grossissement total est :",
         "options": [
-          "Le noyau",
-          "Le cytoplasme",
-          "La paroi squelettique rigide",
-          "La membrane plasmique"
+          "$400$",
+          "$50$",
+          "$40$",
+          "$4\\,000$"
         ],
-        "correctIndex": 2,
-        "explanation": "La cellule vegetale possede une paroi cellulaire rigide et epaisse absente chez l'animal."
+        "correctIndex": 0,
+        "explanation": "$10 \\times 40 = 400$."
       },
       {
-        "question": "Comment appelle-t-on le mode de multiplication de la levure de biere ?",
+        "question": "Les trois éléments communs à toute cellule sont :",
         "options": [
-          "La scissiparite",
-          "Le bourgeonnement",
-          "La mitose complexe",
-          "La fusion"
+          "la membrane, le cytoplasme et le noyau",
+          "la paroi, la lamelle et le noyau",
+          "le bourgeon, la lame et la paroi",
+          "la lumière, la lame et le noyau"
         ],
-        "correctIndex": 1,
-        "explanation": "La levure de biere se multiplie par bourgeonnement en emettant une excroissance."
+        "correctIndex": 0,
+        "explanation": "La paroi n’existe que chez les végétaux."
       },
       {
-        "question": "Que signifie le terme 'unicellulaire' ?",
+        "question": "La paroi rigide est présente dans :",
         "options": [
-          "Un organisme depourvu de cellules",
-          "Un organisme forme d'une seule cellule",
-          "Un organisme forme de plusieurs milliards de cellules",
-          "Une cellule sans noyau"
+          "la cellule végétale",
+          "la cellule animale",
+          "toutes les cellules",
+          "aucune cellule"
         ],
-        "correctIndex": 1,
-        "explanation": "Un etre vivant unicellulaire est compose d'une seule cellule."
+        "correctIndex": 0,
+        "explanation": "Elle donne sa forme à la cellule végétale."
       },
       {
-        "question": "Quel colorant utilise-t-on generalement pour observer les noyaux cellulaires au microscope ?",
+        "question": "Quelle est la fonction du noyau ?",
         "options": [
-          "L'eau salee",
-          "L'eau de Javel",
-          "Le bleu de methylene",
-          "L'huile de palme"
+          "commander la cellule et contenir l’information héréditaire",
+          "protéger la cellule",
+          "colorer la lame",
+          "grossir l’image"
         ],
-        "correctIndex": 2,
-        "explanation": "Le bleu de methylene colore specifiquement le noyau et rend les structures cellulaires plus visibles."
+        "correctIndex": 0,
+        "explanation": "C’est le centre de commande."
       },
       {
-        "question": "Qu'est-ce qu'une cellule mere lors d'une division cellulaire ?",
+        "question": "Un être unicellulaire est formé de :",
         "options": [
-          "Une cellule morte",
-          "La cellule initiale qui se divise pour donner deux cellules filles",
-          "Une cellule geante unique",
-          "Une cellule sterile"
+          "une seule cellule",
+          "deux cellules",
+          "des milliers de cellules",
+          "aucune cellule"
         ],
-        "correctIndex": 1,
-        "explanation": "La cellule mere est celle qui subit la division pour engendrer les cellules filles."
+        "correctIndex": 0,
+        "explanation": "Exemple : la bactérie."
+      },
+      {
+        "question": "Lequel est unicellulaire ?",
+        "options": [
+          "la levure",
+          "la grenouille",
+          "le baobab",
+          "l’être humain"
+        ],
+        "correctIndex": 0,
+        "explanation": "La levure est formée d’une cellule."
+      },
+      {
+        "question": "La cellule mère donne :",
+        "options": [
+          "deux cellules filles",
+          "une seule cellule",
+          "dix cellules d’un coup",
+          "un noyau seulement"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est la division cellulaire."
+      },
+      {
+        "question": "Le bourgeonnement est observé chez :",
+        "options": [
+          "la levure",
+          "la bactérie",
+          "la grenouille",
+          "l’oignon"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le bourgeon se détache de la cellule mère."
+      },
+      {
+        "question": "La scissiparité consiste à :",
+        "options": [
+          "couper la cellule en deux cellules égales",
+          "former un bourgeon",
+          "fabriquer une paroi",
+          "grossir sans se diviser"
+        ],
+        "correctIndex": 0,
+        "explanation": "Exemple : la bactérie."
+      },
+      {
+        "question": "Après $3$ divisions successives, une cellule donne :",
+        "options": [
+          "$8$ cellules",
+          "$6$ cellules",
+          "$3$ cellules",
+          "$9$ cellules"
+        ],
+        "correctIndex": 0,
+        "explanation": "$2^3 = 8$."
       }
     ],
     "fiche_memo": [
-      "La cellule est l'unite structurale et fonctionnelle de tout etre vivant.",
-      "Toute cellule possede une membrane plasmique, un cytoplasme et un noyau.",
-      "La cellule vegetale se distingue par une paroi squelettique rigide.",
-      "La cellule animale possede une membrane plasmique fine et souple.",
-      "La division cellulaire permet la multiplication des cellules et la croissance de l'organisme.",
-      "Le bourgeonnement est caracterise par la formation d'une excroissance (ex : levure).",
-      "La scissiparite est une division directe en deux cellules egales (ex : bacterie)."
+      "La cellule est l’unité de base de tout être vivant ; on la voit au microscope.",
+      "Grossissement total = grossissement de l’oculaire × grossissement de l’objectif.",
+      "Toute cellule : membrane plasmique, cytoplasme, noyau ; la cellule végétale a en plus une paroi rigide.",
+      "Être unicellulaire : une seule cellule (levure, bactérie) ; pluricellulaire : des millions de cellules spécialisées.",
+      "Division cellulaire : une cellule mère donne deux cellules filles ; elle permet croissance et réparation.",
+      "Scissiparité (bactérie) : division en deux cellules égales ; bourgeonnement (levure) : bourgeon qui se détache."
     ],
     "lexique": [
       {
         "terme": "Cellule",
-        "definition": "Plus petite unite vivante constituant les etres vivants."
-      },
-      {
-        "terme": "Membrane plasmique",
-        "definition": "Enveloppe qui delimite la cellule et protege son contenu."
-      },
-      {
-        "terme": "Cytoplasme",
-        "definition": "Substance gelatinuse contenue a l'interieur de la cellule."
+        "definition": "Plus petite unité vivante d’un être vivant."
       },
       {
         "terme": "Noyau",
-        "definition": "Organite central qui renferme l'information hereditaire."
+        "definition": "Partie de la cellule qui la commande et contient l’information héréditaire."
       },
       {
-        "terme": "Scissiparite",
-        "definition": "Mode de division cellulaire ou une cellule se coupe en deux parties egales."
+        "terme": "Cytoplasme",
+        "definition": "Substance qui remplit la cellule."
+      },
+      {
+        "terme": "Paroi",
+        "definition": "Enveloppe rigide qui entoure la cellule végétale."
+      },
+      {
+        "terme": "Grossissement",
+        "definition": "Nombre de fois que l’image est plus grande que l’objet."
+      },
+      {
+        "terme": "Scissiparité",
+        "definition": "Division d’une cellule en deux cellules filles égales."
       },
       {
         "terme": "Bourgeonnement",
-        "definition": "Mode de multiplication caracterise par l'emission d'un bourgeon sur la cellule mere."
+        "definition": "Division par formation d’un bourgeon qui se détache."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’une cellule ?",
+        "back": "La plus petite unité vivante qui forme un être vivant."
       },
       {
-        "terme": "Unicellulaire",
-        "definition": "Qualifie un organisme vivant compose d'une seule cellule."
+        "tag": "Méthode",
+        "front": "Comment calcule-t-on le grossissement total ?",
+        "back": "On multiplie celui de l’oculaire par celui de l’objectif."
+      },
+      {
+        "tag": "Liste",
+        "front": "Trois éléments de toute cellule ?",
+        "back": "Membrane plasmique, cytoplasme, noyau."
+      },
+      {
+        "tag": "Définition",
+        "front": "Que sont des êtres unicellulaires ?",
+        "back": "Des êtres formés d’une seule cellule, comme la bactérie."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que la division cellulaire ?",
+        "back": "Une cellule mère donne deux cellules filles."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Différence entre bourgeonnement et scissiparité ?",
+        "back": "Bourgeon qui se détache, ou cellule coupée en deux cellules égales."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
     },
-    "partie": "SCIENCES DE LA VIE",
-    "resume_court": "Etude de la structure cellulaire chez les vegetaux et les animaux, et decouverte des modes de division cellulaire."
+    "partie": "Partie 4 : Thème 4, La reproduction : produire de nouvelles plantes",
+    "resume_court": "Observer des cellules au microscope, calculer un grossissement, décrire la structure d’une cellule végétale et d’une cellule animale, distinguer êtres unicellulaires et pluricellulaires, puis expliquer la division cellulaire (scissiparité et bourgeonnement).",
+    "schemas": [
+      {
+        "id": "6s-07-cellule",
+        "titre": "Schéma : cellule végétale, cellule animale et division cellulaire",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la cellule : la cellule végétale a une paroi rigide, une membrane, un cytoplasme et un noyau ; la cellule animale n’a pas de paroi ; une cellule mère se divise en deux cellules filles par scissiparité\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La cellule : unité de base du vivant</text>\n  <text x=\"130\" y=\"48\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Cellule végétale (oignon)</text>\n  <rect x=\"30\" y=\"60\" width=\"200\" height=\"130\" rx=\"6\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"7\"/><rect x=\"40\" y=\"70\" width=\"180\" height=\"110\" rx=\"4\" fill=\"#ECFDF5\" stroke=\"#0F172A\" stroke-width=\"1.5\"/><ellipse cx=\"130\" cy=\"125\" rx=\"24\" ry=\"20\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"130\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">noyau</text>\n  <text x=\"130\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">cytoplasme</text>\n  <text x=\"130\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">paroi épaisse (en vert) : forme fixe</text>\n  <text x=\"360\" y=\"48\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Cellule animale (joue)</text>\n  <ellipse cx=\"360\" cy=\"125\" rx=\"95\" ry=\"65\" fill=\"#ECFDF5\" stroke=\"#0F172A\" stroke-width=\"2\"/><ellipse cx=\"360\" cy=\"125\" rx=\"24\" ry=\"20\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">noyau</text>\n  <text x=\"360\" y=\"175\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">cytoplasme</text>\n  <text x=\"360\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">membrane fine, pas de paroi</text>\n  <text x=\"600\" y=\"48\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Division en deux</text>\n  <ellipse cx=\"560\" cy=\"100\" rx=\"36\" ry=\"26\" fill=\"#ECFDF5\" stroke=\"#0F172A\" stroke-width=\"2\"/><ellipse cx=\"560\" cy=\"100\" rx=\"9\" ry=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <line x1=\"560\" y1=\"130\" x2=\"560\" y2=\"148\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"552,146 568,146 560,160\" fill=\"#0F172A\"/>\n  <ellipse cx=\"530\" cy=\"185\" rx=\"26\" ry=\"20\" fill=\"#ECFDF5\" stroke=\"#0F172A\" stroke-width=\"2\"/><ellipse cx=\"530\" cy=\"185\" rx=\"7\" ry=\"6\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <ellipse cx=\"592\" cy=\"185\" rx=\"26\" ry=\"20\" fill=\"#ECFDF5\" stroke=\"#0F172A\" stroke-width=\"2\"/><ellipse cx=\"592\" cy=\"185\" rx=\"7\" ry=\"6\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"662\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">cellule mère</text><text x=\"662\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">2 cellules filles</text>\n  <rect x=\"30\" y=\"235\" width=\"200\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"130\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Unicellulaire</text><text x=\"130\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">levure, bactérie : 1 seule cellule</text><text x=\"130\" y=\"296\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">fait tout : nutrition, reproduction</text>\n  <rect x=\"260\" y=\"235\" width=\"200\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Pluricellulaire</text><text x=\"360\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">oignon, grenouille, être humain</text><text x=\"360\" y=\"296\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">millions de cellules spécialisées</text>\n  <rect x=\"490\" y=\"235\" width=\"200\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"590\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Division cellulaire</text><text x=\"590\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">croissance et réparation</text><text x=\"590\" y=\"296\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">scissiparité, bourgeonnement</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "La cellule végétale a une paroi rigide ; la cellule animale n’en a pas."
+          },
+          {
+            "num": 2,
+            "label": "Toute cellule possède une membrane, un cytoplasme et un noyau."
+          },
+          {
+            "num": 3,
+            "label": "Une cellule mère se divise en deux cellules filles."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "6eme-svt-08-comment-obtenir-une-nouvelle-plante",
@@ -164048,282 +164303,520 @@ export const GENERATED_CHAPTERS_RAW = [
     "matiere": "svt",
     "numero_chapitre": 8,
     "titre_chapitre": "Comment obtenir une nouvelle plante ?",
-    "duree_heures": 4,
+    "duree_heures": 8,
     "objectifs_pedagogiques": [
-      "Formuler des hypotheses en vue de determiner les conditions indispensables a la germination",
-      "Proposer un protocole experimental pour tester les hypotheses",
-      "Realiser des experiences pour tester les hypotheses",
-      "Decrire, a partir d'une observation, les differentes parties de la graine",
-      "Realiser un dessin d'observation de la graine",
-      "Decrire, a partir d'une observation, les etapes successives de la germination",
-      "Formuler des hypotheses sur le role des differentes parties de la graine",
-      "Concevoir un protocole experimental pour tester les hypotheses"
+      "Décrire la structure d’une graine et le rôle de ses parties.",
+      "Déterminer les conditions de la germination par une expérience avec témoin.",
+      "Ordonner les étapes de la germination et du développement d’une plantule.",
+      "Expliquer le bouturage et le marcottage."
     ],
     "prerequis": [
-      "Observation de l'environnement vegetal immediat",
-      "Notion de vivant et de non-vivant",
-      "Utilisation d'instruments simples d'observation comme la loupe"
+      "Savoir faire un dessin d’observation.",
+      "Connaître le rôle des feuilles dans la photosynthèse."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Dans une graine, quelle partie donnera la future racine ?",
+        "options": [
+          "la radicule",
+          "le tégument",
+          "le cotylédon",
+          "la fleur"
+        ],
+        "correctIndex": 0,
+        "explanation": "La radicule est la racine de l’embryon."
+      },
+      {
+        "question": "Que faut-il pour qu’une graine germe ?",
+        "options": [
+          "de l’eau, de l’air et une bonne température",
+          "seulement de la lumière",
+          "seulement de l’engrais",
+          "du sel"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ce sont les trois conditions de la germination."
+      },
+      {
+        "question": "Comment obtient-on un nouveau pied de manioc ?",
+        "options": [
+          "en plantant un morceau de tige",
+          "en semant des graines de sable",
+          "en arrosant les feuilles",
+          "en coupant les racines"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le manioc se multiplie par boutures."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Structure et observation de la graine",
-        "explication_complete": [
-          "La graine est l'organe de dissemination et de reproduction des plantes a fleurs, appelees angiospermes. Elle renferme en son sein une future plante miniature ainsi que des reserves nutritives indispensables a son reveil et a ses premiers developpements avant qu'elle ne soit capable de realiser la photosynthese. L'etude anatomique d'une graine, telle que celle du haricot ou de l'arachide, revele plusieurs elements fondamentaux.",
-          "A l'exterieur, la graine est enveloppee par une structure protectrice resistente nommee le tegument. Le tegument protege l'interieur des agressions mecaniques et des micro-organismes presents dans le sol. En soulevant delicatement le tegument apres un trempage prealable dans l'eau, on decouvre l'amande composee des cotyledons et de l'embryon. Les cotyledons constituent la masse nourriciere de la graine. L'embryon, quant a lui, est la jeune plante miniature composee de la radicule qui donnera la future racine, et de la gemmule qui donnera la tige et les premieres feuilles."
+        "titre": "La graine, une plante en réserve",
+        "introduction": [
+          "Au Sénégal, le cultivateur sème l’arachide, le mil ou le niébé à l’arrivée des premières pluies. Dans chaque **graine** se cache une future plante, prête à se réveiller quand les conditions sont favorables. Voyons comment elle est faite."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Composition fondamentale de la graine",
-            "contenu": "Toute graine angiosperme possede generalement un tegument protecteur, un ou deux cotyledons riches en reserves nutritives, et un embryon constitue d'une radicule et d'une gemmule."
+            "numero": "1.1",
+            "titre": "Structure d’une graine",
+            "contenu": [
+              "La graine est l’organe qui permet aux **plantes à fleurs** de se reproduire et de se disperser. Prenons une graine de haricot ou d’arachide, que l’on a fait tremper dans l’eau pour l’observer. Elle est entourée d’une enveloppe dure qui la protège : le **tégument**. Sous le tégument, on trouve deux parties épaisses, les **cotylédons** (les deux moitiés de la graine d’arachide), qui contiennent des **réserves nutritives**.",
+              "Entre les cotylédons se trouve une minuscule plante, l’**embryon**. Il comprend la **radicule**, qui deviendra la **racine**, et la **gemmule**, qui donnera la **tige** et les **premières feuilles**. Le nombre de cotylédons varie selon les espèces : deux chez l’arachide et le haricot, un seul chez le mil et le maïs.",
+              "Pour représenter une graine, on réalise un **dessin d’observation** : crayon bien taillé, traits nets, titre souligné, légendes horizontales tracées à la règle, et grossissement indiqué si nécessaire."
+            ],
+            "tableau": {
+              "titre": "Les parties d’une graine",
+              "headers": [
+                "Partie",
+                "Rôle"
+              ],
+              "rows": [
+                [
+                  "Tégument",
+                  "protège l’intérieur de la graine"
+                ],
+                [
+                  "Cotylédons",
+                  "contiennent les réserves qui nourrissent l’embryon"
+                ],
+                [
+                  "Radicule",
+                  "deviendra la racine"
+                ],
+                [
+                  "Gemmule",
+                  "donnera la tige et les premières feuilles"
+                ]
+              ]
+            }
           },
           {
-            "type": "METHODE",
-            "titre": "Realiser un dessin d'observation scientifique",
-            "contenu": "Pour representer une graine ou l'une de ses parties, il faut utiliser un crayon graphite bien taille, tracer des traits nets sans les hacher, ajouter un titre souligne, indiquer les legendes avec des traits horizontaux tires a la regle et sans croisement, et preciser le grandissement eventuel."
+            "numero": "1.2",
+            "titre": "Le rôle de la graine",
+            "contenu": [
+              "La graine a deux rôles. Elle **protège** et **nourrit** l’embryon : tant que la jeune plante n’a pas de feuilles vertes capables de faire la photosynthèse, elle vit grâce aux **réserves des cotylédons**. Elle permet aussi la **dispersion** de l’espèce : le vent, l’eau et les animaux transportent les graines loin de la plante mère. L’homme profite de ces réserves : l’huile d’arachide, la farine de mil ou les haricots de niébé sont des réserves de graines."
+            ]
           }
         ],
-        "formules": []
+        "schema_ids": [
+          "6s-08-germination"
+        ]
       },
       {
-        "titre": "2. Les conditions de la germination et le reveil de la graine",
-        "explication_complete": [
-          "La germination designe le passage de la graine a la jeune plante. Ce phenomene biologique necessite la reunion de plusieurs facteurs environnementaux precis. Parmi ces facteurs, l'eau joue un role primordial en amollissant le tegument, en permettant l'hydratation des tissus et en activant les enzymes digestives qui solubilisent les reserves des cotyledons.",
-          "Outre l'eau, la temperature joue un role catalytique determinant. Une temperature trop basse, telle que celle regnant a l'interieur d'un refrigerateur, bloque les reactions metaboliques et empeche la germination, tandis qu'une temperature douce et ambiante l'favorise. Enfin, la presence d'oxygene provenant de l'air est indispensable pour assurer la respiration cellulaire du germe en plein developpement. L'absence d'un seul de ces facteurs entraine l'arret ou l'absence totale de germination."
+        "titre": "La germination",
+        "introduction": [
+          "La **germination** est le passage de la graine à la jeune plante. Une graine sèche peut rester vivante pendant des mois sans germer : il faut donc que certaines conditions soient réunies."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "ATTENTION",
-            "titre": "Piege classique sur l'exces d'eau",
-            "contenu": "Un arrosage excessif noyant completement les graines empeche l'oxygene de circuler dans le sol. Par consequent, les graines pourrissent au lieu de germer."
+            "numero": "2.1",
+            "titre": "Les conditions de la germination",
+            "contenu": [
+              "Pour trouver ces conditions, on réalise une **expérience avec témoin**. On place des graines de niébé dans plusieurs boîtes identiques et on ne change **qu’un seul facteur** à la fois. La boîte **témoin** contient toutes les conditions favorables : coton humide, air, température ambiante. Dans les autres boîtes, on supprime un facteur : coton sec (pas d’eau), graines noyées sous l’eau (peu d’air), boîte placée au réfrigérateur (température trop basse).",
+              "On constate que seules les graines du témoin germent. La germination demande donc de l’**eau**, qui ramollit le tégument et hydrate l’embryon, de l’**air**, car la graine **respire** et a besoin de dioxygène, et une **température convenable** (ni trop froide ni trop chaude). La plupart des graines n’ont **pas besoin de lumière** pour germer. Si une graine est mise au froid, puis ramenée à température ambiante, elle peut germer : le froid a seulement bloqué la germination.",
+              "Dans les régions sahéliennes comme le Sine ou le Ferlo, le cultivateur attend les **premières pluies de l’hivernage** avant de semer le mil : sans eau, les graines ne germent pas, et si les pluies s’arrêtent trop tôt, les jeunes plantes sèchent."
+            ],
+            "attention": "Méthode et pièges fréquents : dans une expérience, on ne change qu’un seul facteur à la fois, sinon on ne sait pas lequel explique le résultat. Ne pense pas qu’« plus d’eau, c’est mieux » : une graine noyée pourrit faute d’air. Et ne dis pas que la lumière est indispensable à la germination : c’est une condition du développement de la jeune plante, pas de la germination.",
+            "tableau": {
+              "titre": "Expérience avec témoin sur le niébé",
+              "headers": [
+                "Boîte",
+                "Condition",
+                "Résultat",
+                "Conclusion"
+              ],
+              "rows": [
+                [
+                  "A (témoin)",
+                  "eau, air, température ambiante",
+                  "germination",
+                  "conditions favorables"
+                ],
+                [
+                  "B",
+                  "coton sec",
+                  "pas de germination",
+                  "l’eau est nécessaire"
+                ],
+                [
+                  "C",
+                  "graines noyées sous l’eau",
+                  "pourrissent",
+                  "l’air est nécessaire"
+                ],
+                [
+                  "D",
+                  "réfrigérateur",
+                  "pas de germination",
+                  "température convenable nécessaire"
+                ]
+              ]
+            }
           },
           {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Analyse d'une experience de germination",
-            "contenu": "Des graines de niebe placees dans un refrigerateur a quatre degres celsius ne germent pas, meme si le coton est humide. En les ramenant a la temperature ambiante, elles finissent par germer. Cela prouve que la temperature est un facteur cle de la germination."
+            "numero": "2.2",
+            "titre": "Les étapes du développement",
+            "contenu": [
+              "La germination se déroule toujours dans le même ordre. **Étape 1 :** la graine **absorbe l’eau** (imbibition), gonfle et son tégument se rompt. **Étape 2 :** la **radicule** sort la première et s’enfonce dans le sol : elle fixe la plante et absorbe l’eau et les sels minéraux. **Étape 3 :** la **tige** s’allonge et sort du sol. **Étape 4 :** la **gemmule** s’ouvre en **premières feuilles vertes**.",
+              "Pendant ces étapes, la jeune plante, ou **plantule**, se nourrit grâce aux **réserves des cotylédons**, qui se vident et se flétrissent peu à peu. Dès que les premières feuilles vertes sont déployées, la plantule fabrique elle-même sa matière organique par photosynthèse : elle devient **autonome**. On peut mesurer la croissance en notant chaque jour la longueur de la tige."
+            ]
           }
-        ],
-        "formules": []
+        ]
       },
       {
-        "titre": "3. Les etapes successives de la germination et developpement de la jeune plante",
-        "explication_complete": [
-          "Le processus de germination se deroule selon une chronologie rigoureuse observable a l'oeil nu et mesurable au fil des jours. La premiere manifestation visible est l'imbibition de la graine qui gonfle et rompt son tegument protecteur sous la pression interne.",
-          "Ensuite survient l'apparition de la radicule qui s'enfonce verticalement dans le sol pour assurer l'ancrage et l'absorption de l'eau minerale. Vient ensuite l'elongation de la tige hypocotyle qui entraine l'elevation des cotyledons hors du sol dans le cas des epigees. Enfin, la gemmule se deploie pour donner les premieres veritables feuilles chlorophylliennes capables de realiser la photosynthese, marquant ainsi l'autonomie nutritionnelle de la jeune plantule."
+        "titre": "Obtenir une plante sans graine",
+        "introduction": [
+          "Une plante peut aussi être obtenue **sans graine**, à partir d’un morceau d’une autre plante. On parle de **multiplication végétative**."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Chronologie de la germination",
-            "contenu": "1. Gonflement et rupture du tegument - 2. Sortie de la radicule - 3. Croissance de la tige - 4. Deploiement des premieres feuilles et fletrissement des cotyledons."
+            "numero": "3.1",
+            "titre": "Le bouturage et le marcottage",
+            "contenu": [
+              "Le **bouturage** consiste à couper un morceau de plante (une tige, parfois une feuille ou une racine), appelé **bouture**, et à le planter dans un sol humide. Des **racines** et de nouvelles feuilles apparaissent. En Casamance et à Kolda, on plante des **boutures de tige de manioc** d’une vingtaine de centimètres au début de l’hivernage. On bouture aussi la patate douce et la canne à sucre. Pour réussir une bouture, on choisit une tige saine de dix à quinze centimètres, on retire les feuilles du bas pour limiter l’évaporation, on la plante dans un mélange de sable et de terreau humide, à l’ombre lumineuse.",
+              "Le **marcottage** consiste à courber une tige encore reliée à la plante mère et à en enterrer une partie : des racines se forment sur la partie enterrée, et on sépare ensuite la nouvelle plante. Dans les deux cas, la nouvelle plante est **identique à la plante mère**, puisqu’elle provient d’un morceau de celle-ci et non de la rencontre de cellules reproductrices."
+            ],
+            "tableau": {
+              "titre": "Graine ou multiplication végétative",
+              "headers": [
+                "Critère",
+                "Semis de graines",
+                "Bouturage"
+              ],
+              "rows": [
+                [
+                  "Départ",
+                  "une graine",
+                  "un morceau de tige"
+                ],
+                [
+                  "Nouvelle plante",
+                  "peut différer de la plante mère",
+                  "identique à la plante mère"
+                ],
+                [
+                  "Exemple",
+                  "arachide, mil, niébé",
+                  "manioc, patate douce, canne à sucre"
+                ]
+              ]
+            },
+            "exemples_resolus": [
+              {
+                "titre": "Boutures de manioc",
+                "enonce": "Un cultivateur de Kolda coupe une tige de manioc de $1{,}20\\text{ m}$ en boutures de $20\\text{ cm}$. Combien de boutures obtient-il ?",
+                "etapes": [
+                  "On convertit : $1{,}20\\text{ m} = 120\\text{ cm}$.",
+                  "Nombre de boutures : $120 \\div 20 = 6$."
+                ],
+                "conclusion": "Une tige donne $6$ boutures, donc $10$ tiges donnent $60$ boutures."
+              }
+            ]
           }
-        ],
-        "formules": []
-      },
-      {
-        "titre": "4. La multiplication vegetative : autres modes d'obtention des plantes",
-        "explication_complete": [
-          "La reproduction des vegetaux ne passe pas exclusivement par la graine. Il existe des methodes de multiplication vegetative naturelle ou artificielle qui permettent d'obtenir de nouvelles plantes identiques au pied mere sans intervention de la fecondation.",
-          "Le bouturage consiste a prelever un morceau de plante, generalement une tige ou une feuille, et a le planter dans un substrat humide pour qu'il emette des racinements propres. Le marcottage, quant a lui, consiste a enterrer partiellement une tige encore attachee a la plante mere afin de provoquer le developpement de racines avant de la sectionner."
-        ],
-        "encadres": [
-          {
-            "type": "METHODE",
-            "titre": "Reussir une bouture",
-            "contenu": "Selectionner une tige saine de dix a quinze centimetres, couper les feuilles inferieures pour limiter l'evaporation, planter dans un melange de sable et de terreau humide, et placer a l'ombre lumineuse."
-          }
-        ],
-        "formules": []
+        ]
       }
     ],
     "exercices": [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Association de termes biologiques",
-        "enonce": "Associe chaque numero de la colonne A a la lettre correspondante de la colonne B. 1. Germination | 2. Bouture | 3. Cotyledon | 4. Marcottage | 5. Germe. Colonnes B : a- multiplication d'un vegetal par une tige enteree, b- petite plante contenue dans la graine, c- passage de la graine a la jeune plante, d- morceau de plante coupe et replante, e- masse contenant des reserves nutritives.",
+        "titre": "Légender une graine",
+        "enonce": "Nomme les parties d’une graine d’arachide : A l’enveloppe dure, B les deux grosses parties qui contiennent les réserves, C la partie qui donnera la racine, D la partie qui donnera la tige et les feuilles.",
         "corrige_etapes": [
-          "Analyser la definition de chaque terme biologique.",
-          "Associer 1 a c car la germination est le passage de la graine a la jeune plante.",
-          "Associer 2 a d pour la definition de la bouture.",
-          "Associer 3 a e pour le cotyledon et ses reserves.",
-          "Associer 4 a a pour le marcottage.",
-          "Associer 5 a b pour le germe."
+          "A est le tégument : il protège la graine des chocs et des microbes du sol.",
+          "B désigne les cotylédons, qui contiennent les réserves nutritives ; C est la radicule, future racine ; D est la gemmule, qui donnera la tige et les premières feuilles.",
+          "La radicule et la gemmule forment l’embryon, la future plante."
         ],
-        "necessite_schema": false
+        "necessite_schema": false,
+        "description_schema": ""
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Vrai ou Faux et correction",
-        "enonce": "Indique si les affirmations suivantes sont justes ou fausses et corrige les fausses : a. Les graines arrosees avec un exces d'eau germent. b. Lors de la germination, le germe se nourrit a partir des reserves des cotyledons.",
+        "titre": "Les trois conditions",
+        "enonce": "Cite les trois conditions de la germination et explique pourquoi une graine de niébé placée dans un réfrigérateur ne germe pas.",
         "corrige_etapes": [
-          "Analyser l'affirmation a : un exces d'eau prive les graines d'oxygene et provoque leur pourrissement. Affirmation fausse. Correction : Les graines arrosees avec un exces d'eau ne germent pas.",
-          "Analyser l'affirmation b : les cotyledons contiennent les reserves energetiques mobilisees par l'embryon. Affirmation juste."
+          "Les trois conditions sont l’eau, l’air (dioxygène) et une température convenable.",
+          "Au réfrigérateur, la température est trop basse : les réactions dans la graine sont ralenties et la germination est bloquée.",
+          "Si on remet les graines à température ambiante avec de l’eau, elles peuvent germer."
         ],
-        "necessite_schema": false
+        "necessite_schema": false,
+        "description_schema": ""
       },
       {
         "numero": 3,
-        "type": "Approfondissement",
-        "titre": "Interpretation d'une experience thermique",
-        "enonce": "Deux groupes de graines de niebe sur coton humide sont places l'un dans un refrigerateur, l'autre a l'temperature ambiante. Une semaine apres, seul le second groupe a germe. Propose une hypothese et analyse le resultat lorsqu'on sort les premieres du froid.",
+        "type": "Application",
+        "titre": "Ordonner la germination",
+        "enonce": "Remets dans l’ordre : (a) la tige s’allonge ; (b) la radicule sort ; (c) les premières feuilles se déploient ; (d) la graine gonfle et son tégument se rompt.",
         "corrige_etapes": [
-          "Formuler l'hypothese : La temperature basse du refrigerateur inhibe le processus de germination des graines.",
-          "Observer le resultat : Apres retour a temperature ambiante, les graines germent.",
-          "Conclure : Le resultat confirme l'hypothese en prouvant que la temperature douce est un facteur indispensable."
+          "L’ordre est : (d) la graine gonfle et son tégument se rompt, (b) la radicule sort, (a) la tige s’allonge, (c) les premières feuilles se déploient.",
+          "La radicule sort la première pour fixer la plantule et absorber l’eau.",
+          "Après les premières feuilles vertes, la plantule devient autonome par la photosynthèse."
         ],
-        "necessite_schema": false
+        "necessite_schema": false,
+        "description_schema": ""
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Chronologie du developpement d'une plantule d'arachide",
-        "enonce": "A partir d'une serie de six photographies de graines d'arachide en developpement de l'etat sec jusqu'au jeune plant, classe ces etapes dans l'ordre chronologique et decris brievement l'evolution.",
+        "type": "Approfondissement",
+        "titre": "Les boîtes d’Awa",
+        "enonce": "Pour comprendre pourquoi le cultivateur du Sine sème son mil après les premières pluies, Awa prépare trois boîtes de $40$ graines de mil à la même température : A avec du coton sec, B avec du coton humide, C avec des graines entièrement recouvertes d’eau. Après une semaine, $0$ graine a germé dans A, $36$ dans B et $0$ dans C. a) Que conclut-elle de la boîte A ? b) Pourquoi les graines de C ne germent-elles pas ? c) Quel pourcentage de graines de B a germé ?",
         "corrige_etapes": [
-          "Identifier la graine seche fermee comme etape initiale.",
-          "Observer le gonflement et l'emergence de la radicule vers le bas.",
-          "Noter le redressement de l'hypocotyle et l'ouverture des cotyledons.",
-          "Conclure par le developpement des premieres feuilles vertes."
+          "a) Sans eau, les graines ne germent pas : l’eau est une condition nécessaire.",
+          "b) Les graines de C sont noyées : l’air n’arrive plus jusqu’à elles, elles ne peuvent pas respirer et elles pourrissent.",
+          "c) $\\dfrac{36}{40} = 0{,}9$, soit $90\\ \\%$ des graines (valeurs choisies pour l’exercice). Le cultivateur sème donc après les pluies, quand le sol est humide."
         ],
-        "necessite_schema": true,
-        "description_schema": "Schema chronologique numerote de 1 a 6 montrant l'evolution d'une graine d'arachide germant jusqu'a la jeune plantule."
+        "necessite_schema": false,
+        "description_schema": ""
       },
       {
         "numero": 5,
-        "type": "Application",
-        "titre": "Le manioc se multiplie par boutures",
-        "enonce": "Dans la région de Kolda, un cultivateur ne sème pas de graines de manioc : il coupe des tiges en morceaux de $20\\text{ cm}$, appelés boutures, qu'il enfonce en terre à l'hivernage. Au bout de quelques semaines, des racines et de nouvelles feuilles apparaissent sur chaque bouture.\n1) Comment appelle-t-on ce mode d'obtention d'une nouvelle plante ? Quelle partie de la plante utilise-t-on ?\n2) Une tige de $1{,}20\\text{ m}$ est coupée en boutures de $20\\text{ cm}$. Combien de boutures obtient-il ? Combien avec $10$ tiges ?\n3) Pour que les boutures reprennent, quelles conditions faut-il réunir (eau, température, terre) ?\n4) Quel avantage a ce procédé par rapport au semis de graines, du point de vue de la ressemblance avec la plante mère ?",
+        "type": "Approfondissement",
+        "titre": "Graine ou bouture",
+        "enonce": "Un cultivateur de Kolda plante des boutures de manioc de $20\\text{ cm}$ au lieu de semer des graines. a) Comment appelle-t-on ce mode d’obtention d’une plante ? b) Une tige de $1{,}20\\text{ m}$ donne combien de boutures ? c) Quel avantage a ce procédé du point de vue de la ressemblance avec la plante mère ?",
         "corrige_etapes": [
-          "1) C'est le bouturage, un mode de multiplication végétative : on utilise un morceau de tige.",
-          "2) $1{,}20\\text{ m} = 120\\text{ cm}$ ; $120 \\div 20 = 6$ boutures par tige. Avec $10$ tiges : $6 \\times 10 = 60$ boutures.",
-          "3) Il faut de l'humidité (l'hivernage fournit l'eau), une température chaude et une terre meuble qui laisse passer l'air.",
-          "4) Chaque bouture donne une plante identique à la plante mère (même rendement, mêmes qualités), et la plantation est plus rapide que celle issue de graines.",
-          "Conclusion : on peut obtenir une nouvelle plante sans graine."
+          "a) C’est le bouturage, une forme de multiplication végétative : on utilise un morceau de tige.",
+          "b) $120\\text{ cm} \\div 20\\text{ cm} = 6$ boutures par tige.",
+          "c) Chaque nouvelle plante est identique à la plante mère : le cultivateur conserve les qualités de la variété choisie (bon rendement, bon goût)."
         ],
-        "necessite_schema": false
+        "necessite_schema": false,
+        "description_schema": ""
       },
       {
         "numero": 6,
-        "type": "Application",
-        "titre": "Pourquoi semer le mil après les premières pluies ?",
-        "enonce": "Dans le Sine, un cultivateur attend les premières pluies de l'hivernage avant de semer son mil. Awa veut vérifier pourquoi. Elle prépare trois boîtes avec $40$ graines de mil chacune, à la même température (valeurs choisies pour l'exercice) : la boîte A contient du coton sec, la boîte B du coton humide, la boîte C des graines entièrement recouvertes d'eau. Après une semaine, $0$ graine a germé dans A, $36$ dans B et $0$ dans C.\n1) Quelle hypothèse Awa teste-t-elle dans la boîte A ? Que conclut-elle ?\n2) Pourquoi les graines de la boîte C ne germent-elles pas alors qu'elles ont de l'eau ?\n3) Quelle fraction des graines de la boîte B a germé ? Donne-la en pourcentage.\n4) Pourquoi le cultivateur attend-il les premières pluies pour semer ?",
+        "type": "Sujet_Examen",
+        "titre": "Les graines d’arachide",
+        "enonce": "Sujet : un élève de Kaolack prépare trois groupes de graines d’arachide. Le groupe 1 est placé sur du coton humide à $28\\ ^\\circ\\text{C}$, le groupe 2 sur du coton humide au réfrigérateur et le groupe 3 sur du coton sec à $28\\ ^\\circ\\text{C}$. a) Quel est le groupe témoin ? b) Prévois le résultat de chaque groupe et conclus. c) Décris les trois premières étapes du développement d’une graine qui germe. d) Pourquoi la plantule utilise-t-elle les cotylédons au début ?",
         "corrige_etapes": [
-          "1) Elle teste l'hypothèse que l'eau est nécessaire à la germination. Aucune graine ne germe sans eau : l'eau est une condition indispensable à la germination.",
-          "2) Les graines noyées manquent d'air (de dioxygène). La germination demande de l'eau, mais aussi de l'air : trop d'eau empêche la graine de respirer.",
-          "3) $\\frac{36}{40} = \\frac{9}{10}$, soit $90\\ \\%$ des graines.",
-          "4) Après les premières pluies, le sol est humide : les graines trouvent l'eau et l'air nécessaires et la chaleur de la saison pour germer, puis la jeune plante peut se développer."
+          "a) Le groupe 1 est le témoin : il réunit l’eau, l’air et une température convenable.",
+          "b) Seul le groupe 1 germe : le groupe 2 manque de chaleur et le groupe 3 manque d’eau. L’eau et la température sont donc nécessaires à la germination.",
+          "c) La graine gonfle et son tégument se rompt, puis la radicule sort et s’enfonce, puis la tige s’allonge.",
+          "d) Au début, la plantule n’a pas de feuilles vertes pour faire la photosynthèse : elle se nourrit des réserves des cotylédons."
         ],
-        "necessite_schema": false
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
       {
-        "question": "Quel element protege la graine a l'exterieur ?",
+        "question": "L’enveloppe protectrice de la graine est :",
         "options": [
-          "La radicule",
-          "Le tegument",
-          "Le cotyledon",
-          "La gemmule"
-        ],
-        "correctIndex": 1,
-        "explanation": "Le tegument est l'enveloppe protectrice externe de la graine."
-      },
-      {
-        "question": "Quel facteur empeche une graine de germer si il est en exces ?",
-        "options": [
-          "L'oxygene",
-          "La lumiere",
-          "L'eau",
-          "La chaleur"
-        ],
-        "correctIndex": 2,
-        "explanation": "Un exces d'eau noie la graine, bloque l'arrivee d'oxygene et provoque son pourrissement."
-      },
-      {
-        "question": "Que devient la radicule lors de la germination ?",
-        "options": [
-          "La future tige",
-          "Les premieres feuilles",
-          "La future racine",
-          "Le fruit"
-        ],
-        "correctIndex": 2,
-        "explanation": "La radicule de l'embryon se developpe pour donner la racine principale de la plante."
-      },
-      {
-        "question": "Qu'appelle-t-on multiplication vegetative ?",
-        "options": [
-          "La germination d'une graine",
-          "L'obtention d'une nouvelle plante sans graine a partir d'un organe vegetatif",
-          "La fecondation d'une fleur",
-          "La chute des feuilles"
-        ],
-        "correctIndex": 1,
-        "explanation": "La multiplication vegetative permet de creer un nouveau vegetal a partir d'une partie de la plante mere comme la tige ou la racine."
-      },
-      {
-        "question": "Quel est le role principal des cotyledons dans la graine de haricot ?",
-        "options": [
-          "Proteger contre les insectes",
-          "Fournir les reserves nutritives necessaires au germe",
-          "Capter la lumiere solaire",
-          "Absorber l'eau du sol"
-        ],
-        "correctIndex": 1,
-        "explanation": "Les cotyledons stockent les substances nutritives indispensables a la croissance initiale de l'embryon."
-      },
-      {
-        "question": "Parmi ces techniques, laquelle est artificielle ?",
-        "options": [
-          "Le bouturage",
-          "La dissemination par le vent",
-          "La germination naturelle",
-          "La pollinisation"
+          "le tégument",
+          "le cotylédon",
+          "la gemmule",
+          "la radicule"
         ],
         "correctIndex": 0,
-        "explanation": "Le bouturage est une technique pratiquee par l'homme pour multiplier les vegetaux."
+        "explanation": "Il protège l’intérieur de la graine."
+      },
+      {
+        "question": "Les cotylédons contiennent :",
+        "options": [
+          "des réserves nutritives",
+          "la fleur",
+          "des racines",
+          "de la chlorophylle uniquement"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils nourrissent l’embryon."
+      },
+      {
+        "question": "La radicule donnera :",
+        "options": [
+          "la racine",
+          "la tige",
+          "la fleur",
+          "le fruit"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est la racine de l’embryon."
+      },
+      {
+        "question": "La gemmule donnera :",
+        "options": [
+          "la tige et les premières feuilles",
+          "la racine",
+          "la graine",
+          "le tégument"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est la partie aérienne de l’embryon."
+      },
+      {
+        "question": "Les trois conditions de la germination sont :",
+        "options": [
+          "eau, air et température convenable",
+          "lumière, sel et engrais",
+          "vent, soleil et pluie seulement",
+          "eau, sable et cailloux"
+        ],
+        "correctIndex": 0,
+        "explanation": "La lumière n’est pas indispensable."
+      },
+      {
+        "question": "Une graine noyée sous l’eau ne germe pas car elle manque :",
+        "options": [
+          "d’air",
+          "de lumière",
+          "de sel",
+          "de cotylédons"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sans dioxygène elle ne respire pas."
+      },
+      {
+        "question": "La première partie qui sort lors de la germination est :",
+        "options": [
+          "la radicule",
+          "la feuille",
+          "la fleur",
+          "le fruit"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle s’enfonce dans le sol."
+      },
+      {
+        "question": "Dans une expérience avec témoin, on change :",
+        "options": [
+          "un seul facteur à la fois",
+          "tous les facteurs",
+          "aucun facteur",
+          "seulement le matériel"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sinon on ne peut pas conclure."
+      },
+      {
+        "question": "Le bouturage utilise :",
+        "options": [
+          "un morceau de plante",
+          "une graine",
+          "un fruit mûr",
+          "de l’engrais"
+        ],
+        "correctIndex": 0,
+        "explanation": "Exemple : une tige de manioc."
+      },
+      {
+        "question": "Une plante obtenue par bouture est :",
+        "options": [
+          "identique à la plante mère",
+          "toujours différente",
+          "sans racines",
+          "sans feuilles"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle vient d’un morceau de la plante mère."
+      },
+      {
+        "question": "La plantule devient autonome quand :",
+        "options": [
+          "ses premières feuilles vertes font la photosynthèse",
+          "ses cotylédons gonflent",
+          "le tégument est dur",
+          "la graine sèche"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle fabrique alors sa propre matière organique."
       }
     ],
     "fiche_memo": [
-      "La graine est formee d'un tegument protecteur, de cotyledons nourriciers et d'un embryon (radicule et gemmule).",
-      "La germination necessite de l'eau, une temperature adequate et de l'oxygene.",
-      "Un exces d'eau provoque le pourrissement des graines en bloquant l'oxygene.",
-      "La premiere etape visible de la germination est la sortie de la radicule.",
-      "Le bouturage et le marcottage sont des methodes de multiplication vegetative sans graine.",
-      "L'embryon utilise les reserves des cotyledons pour grandir avant d'etre autonome."
+      "Graine : tégument, cotylédons (réserves), embryon (radicule + gemmule).",
+      "Germination : passage de la graine à la jeune plante.",
+      "Conditions : eau, air (dioxygène), température convenable.",
+      "Étapes : gonflement, sortie de la radicule, croissance de la tige, premières feuilles.",
+      "Une graine noyée pourrit ; une graine sèche ne germe pas ; une graine au froid reste en attente.",
+      "Multiplication végétative : bouturage, marcottage ; la nouvelle plante est identique à la plante mère."
     ],
     "lexique": [
       {
         "terme": "Graine",
-        "definition": "Organe de reproduction des plantes a fleurs contenant un embryon et des reserves."
+        "definition": "Organe des plantes à fleurs qui contient un embryon et des réserves."
+      },
+      {
+        "terme": "Cotylédon",
+        "definition": "Partie de la graine qui contient les réserves nutritives."
+      },
+      {
+        "terme": "Radicule",
+        "definition": "Partie de l’embryon qui donne la racine."
+      },
+      {
+        "terme": "Gemmule",
+        "definition": "Partie de l’embryon qui donne la tige et les premières feuilles."
       },
       {
         "terme": "Germination",
-        "definition": "Ensemble des phenomenes par lesquels la graine se transforme en jeune plant."
+        "definition": "Passage de la graine à la jeune plante."
       },
       {
-        "terme": "Embryon",
-        "definition": "Future plante miniature logee dans la graine, composee d'une radicule et d'une gemmule."
-      },
-      {
-        "terme": "Cotyledon",
-        "definition": "Partie de la graine contenant les reserves nutritives de l'embryon."
-      },
-      {
-        "terme": "Bouturage",
-        "definition": "Technique de multiplication consistant a faire enraciner un fragment de plante."
+        "terme": "Bouture",
+        "definition": "Morceau de plante qui, replanté, donne une nouvelle plante."
       },
       {
         "terme": "Marcottage",
-        "definition": "Methode consistant a faire emettre des racines a une tige encore attachee au pied mere."
+        "definition": "Enracinement d’une tige encore reliée à la plante mère."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Liste",
+        "front": "Parties d’une graine ?",
+        "back": "Tégument, cotylédons, embryon (radicule et gemmule)."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que la germination ?",
+        "back": "Le passage de la graine à la jeune plante."
+      },
+      {
+        "tag": "Liste",
+        "front": "Conditions de la germination ?",
+        "back": "Eau, air et température convenable."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Pourquoi un témoin dans une expérience ?",
+        "back": "Pour comparer et ne changer qu’un facteur à la fois."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’une bouture ?",
+        "back": "Un morceau de plante replanté pour donner une nouvelle plante."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Que fait la plantule avant ses feuilles vertes ?",
+        "back": "Elle utilise les réserves des cotylédons."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
     },
-    "partie": "SCIENCES DE LA VIE",
-    "resume_court": "Etude de la structure de la graine, des conditions indispensables a sa germination et des methodes d'obtention de nouvelles plantes par voie sexuee ou vegetative."
+    "partie": "Partie 4 : Thème 4, La reproduction : produire de nouvelles plantes",
+    "resume_court": "Décrire la structure d’une graine, déterminer expérimentalement les conditions de la germination, ordonner les étapes du développement d’une jeune plante, puis présenter la multiplication végétative (bouturage, marcottage).",
+    "schemas": [
+      {
+        "id": "6s-08-germination",
+        "titre": "Schéma : germination et multiplication végétative",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 340\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la germination : la graine sèche s’imbibe d’eau et gonfle, la radicule sort, la tige et les premières feuilles apparaissent ; la germination demande de l’eau, de l’air et une température convenable ; la multiplication végétative donne une nouvelle plante par bouture ou marcottage\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"340\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Obtenir une nouvelle plante</text>\n  <rect x=\"20\" y=\"40\" width=\"150\" height=\"78\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"95\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1. Graine sèche</text><text x=\"95\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">tégument, cotylédons</text><text x=\"95\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">embryon endormi</text>\n  <line x1=\"172\" y1=\"79\" x2=\"186\" y2=\"79\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"186,71 200,79 186,87\" fill=\"#0F172A\"/>\n  <rect x=\"202\" y=\"40\" width=\"150\" height=\"78\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"277\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">2. Imbibition</text><text x=\"277\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">la graine gonfle</text><text x=\"277\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">le tégument se rompt</text>\n  <line x1=\"354\" y1=\"79\" x2=\"368\" y2=\"79\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"368,71 382,79 368,87\" fill=\"#0F172A\"/>\n  <rect x=\"384\" y=\"40\" width=\"150\" height=\"78\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"459\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">3. Radicule</text><text x=\"459\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">sort et s’enfonce</text><text x=\"459\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">future racine</text>\n  <line x1=\"536\" y1=\"79\" x2=\"550\" y2=\"79\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"550,71 564,79 550,87\" fill=\"#0F172A\"/>\n  <rect x=\"566\" y=\"40\" width=\"140\" height=\"78\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"636\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">4. Tige et feuilles</text><text x=\"636\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">gemmule déployée</text><text x=\"636\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">photosynthèse</text>\n  <text x=\"360\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Trois conditions de la germination</text>\n  <rect x=\"20\" y=\"160\" width=\"215\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"127\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Eau</text><text x=\"127\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">ramollit le tégument</text><text x=\"127\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">ni trop, ni trop peu</text>\n  <rect x=\"252\" y=\"160\" width=\"215\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Air (dioxygène)</text><text x=\"360\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pour respirer</text><text x=\"360\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">une graine noyée pourrit</text>\n  <rect x=\"484\" y=\"160\" width=\"216\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"592\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Température convenable</text><text x=\"592\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">ni trop froid, ni trop chaud</text><text x=\"592\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">pas de germination au frigo</text>\n  <text x=\"360\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Sans graine : multiplication végétative</text>\n  <rect x=\"20\" y=\"268\" width=\"335\" height=\"56\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"187\" y=\"292\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Bouturage : un morceau de tige enterré</text><text x=\"187\" y=\"311\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">donne des racines (manioc, patate douce)</text>\n  <rect x=\"385\" y=\"268\" width=\"315\" height=\"56\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"542\" y=\"292\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Marcottage : une tige enterrée</text><text x=\"542\" y=\"311\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">reste reliée à la plante mère</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "La graine s’imbibe, la radicule sort, puis la tige et les premières feuilles apparaissent."
+          },
+          {
+            "num": 2,
+            "label": "La germination demande de l’eau, de l’air et une température convenable."
+          },
+          {
+            "num": 3,
+            "label": "Le bouturage et le marcottage donnent une nouvelle plante sans graine."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "6eme-svt-09-le-paludisme",
@@ -164332,115 +164825,231 @@ export const GENERATED_CHAPTERS_RAW = [
     "matiere": "svt",
     "numero_chapitre": 9,
     "titre_chapitre": "Le paludisme",
-    "duree_heures": 4,
+    "duree_heures": 8,
     "objectifs_pedagogiques": [
-      "Recenser les manifestations du paludisme à partir de situations cliniques.",
-      "Identifier l'agent pathogène responsable de la maladie.",
-      "Découvrir le mode de transmission de l'agent pathogène par le moustique vecteur.",
-      "Schématiser et analyser le cycle de développement de l'anophèle.",
-      "Proposer des moyens de prévention et de lutte efficaces contre le paludisme."
+      "Reconnaître les manifestations du paludisme.",
+      "Distinguer l’agent pathogène et le vecteur.",
+      "Décrire le cycle de développement de l’anophèle.",
+      "Proposer des moyens de prévention individuels et collectifs."
     ],
     "prerequis": [
-      "Notions de base sur les micro-organismes et la santé.",
-      "Observation de l'environnement immédiat et des gîtes larvaires."
+      "Savoir ce qu’est un être unicellulaire.",
+      "Connaître la notion de milieu de vie."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Qui transmet le paludisme ?",
+        "options": [
+          "l’anophèle femelle",
+          "la mouche",
+          "le ver de terre",
+          "le criquet"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’anophèle femelle est le vecteur."
+      },
+      {
+        "question": "Quel signe est fréquent dans le paludisme ?",
+        "options": [
+          "la fièvre avec frissons",
+          "la chute des cheveux",
+          "les dents qui tombent",
+          "la toux sèche seule"
+        ],
+        "correctIndex": 0,
+        "explanation": "Fièvre, frissons et maux de tête sont typiques."
+      },
+      {
+        "question": "Où vivent les larves de moustique ?",
+        "options": [
+          "dans l’eau stagnante",
+          "dans le sable sec",
+          "dans les arbres",
+          "sur les feuilles"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les larves sont aquatiques."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Les manifestations cliniques du paludisme",
-        "explication_complete": [
-          "Le paludisme, communément appelé malaria, est une affection parasitaire majeure sous nos climats tropicaux, particulièrement au Sénégal pendant la saison des pluies. L'analyse des symptômes chez un patient permet d'identifier rapidement la maladie.",
-          "Les manifestations cliniques se traduisent par une succession de signes caractéristiques : des maux de tête intenses (céphalées), des douleurs musculaires et articulaires, des courbatures, une fatigue générale, ainsi qu'une fièvre brusque et élevée accompagnée de frissons et de sueurs intenses. Des nausées ou des vomissements peuvent également survenir chez certains sujets."
+        "titre": "Reconnaître le paludisme",
+        "introduction": [
+          "Le **paludisme**, aussi appelé **malaria**, est une des maladies les plus répandues en Afrique. Au Sénégal, il est plus fréquent pendant et après l’**hivernage**, dans des régions comme Kédougou, la Casamance ou les banlieues de Dakar. Il peut être grave, surtout chez les jeunes enfants et les femmes enceintes."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Symptômes principaux du paludisme",
-            "contenu": "Les manifestations typiques comprennent la triade : fièvre élevée, frissons et maux de tête, souvent associés à une fatigue générale et des vomissements."
+            "numero": "1.1",
+            "titre": "Les manifestations de la maladie",
+            "contenu": [
+              "Une personne atteinte de paludisme présente des **symptômes**, c’est-à-dire des signes de la maladie : une **fièvre** brusque et élevée, des **frissons** suivis de sueurs abondantes, des **maux de tête** intenses, des douleurs dans les muscles et les articulations, une grande fatigue, parfois des nausées et des vomissements. Ces signes reviennent souvent par accès.",
+              "Ces symptômes ne suffisent pas pour être sûr du diagnostic, car d’autres maladies donnent de la fièvre. Dans un centre de santé, l’infirmier ou le médecin fait un **test de diagnostic** sur une goutte de sang, qui permet de rechercher le parasite. Si le test est positif, il prescrit un **traitement** adapté. Il ne faut jamais prendre de médicaments au hasard : on consulte toujours un agent de santé dès l’apparition d’une fièvre. Un paludisme non soigné peut devenir grave, surtout chez l’enfant.",
+              "Le paludisme pèse lourd sur la vie des familles : un enfant malade manque l’école, un parent malade ne peut pas travailler aux champs ou au marché, et les soins coûtent de l’argent. C’est pourquoi les centres de santé du Sénégal, jusque dans les villages, proposent le dépistage et le traitement, et pourquoi la prévention est préférable à la guérison. Les personnes les plus exposées sont les jeunes enfants, les femmes enceintes et les personnes affaiblies."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "L’agent pathogène et le vecteur",
+            "contenu": [
+              "Le paludisme n’est causé ni par un virus ni par une bactérie, mais par un **parasite** microscopique formé d’une seule cellule, le **Plasmodium**. C’est l’**agent pathogène**, c’est-à-dire l’être vivant responsable de la maladie. Ce parasite vit dans le **foie** puis dans les **globules rouges** du sang de l’être humain, où il se multiplie et les détruit.",
+              "Le paludisme ne se transmet **pas par simple contact** entre deux personnes. Il faut un **vecteur** : l’**anophèle femelle**, un moustique. Le moustique devient infecté en piquant une personne malade et en aspirant des globules rouges contenant le parasite ; il le transmet ensuite en piquant une personne saine. Seule la **femelle** pique, car elle a besoin du sang pour faire mûrir ses œufs ; le mâle se nourrit de jus sucrés de plantes. L’anophèle pique surtout **la nuit**."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confonds pas l’agent pathogène (le Plasmodium, microscopique) et le vecteur (l’anophèle, visible à l’œil nu). Le moustique ne « fabrique » pas la maladie : il transporte le parasite. Et on n’attrape pas le paludisme en touchant une personne malade, ni en buvant de l’eau sale.",
+            "tableau": {
+              "titre": "Les acteurs du paludisme",
+              "headers": [
+                "Terme",
+                "Définition",
+                "Dans le paludisme"
+              ],
+              "rows": [
+                [
+                  "Agent pathogène",
+                  "être vivant qui cause la maladie",
+                  "Plasmodium (parasite)"
+                ],
+                [
+                  "Vecteur",
+                  "animal qui transporte et transmet l’agent",
+                  "anophèle femelle"
+                ],
+                [
+                  "Hôte",
+                  "être vivant qui héberge le parasite",
+                  "l’être humain"
+                ],
+                [
+                  "Symptôme",
+                  "signe visible de la maladie",
+                  "fièvre, frissons, maux de tête"
+                ]
+              ]
+            }
           }
         ],
-        "formules": []
+        "schema_ids": [
+          "6s-09-paludisme"
+        ]
       },
       {
-        "titre": "2. Agent pathogène et mode de transmission",
-        "explication_complete": [
-          "Le paludisme n'est pas provoqué par une simple bactérie ou un virus, mais par un parasite unicellulaire microscopique appartenant au genre Plasmodium. Ce parasite envahit les globules rouges du sang humain pour s'y multiplier.",
-          "La transmission de l'agent pathogène ne se fait pas directement d'une personne malade à une personne saine par simple contact. Elle nécessite l'intervention d'un agent vecteur : la moustique femelle du genre Anophèle (l'anophèle femelle). C'est lors d'un repas de sang que le moustique infecté transmet le plasmodium à l'homme."
+        "titre": "Le cycle de l’anophèle et la prévention",
+        "introduction": [
+          "Pour lutter contre une maladie transmise par un vecteur, il faut bien connaître la vie de ce vecteur et agir à ses points faibles."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "ATTENTION",
-            "titre": "Rôle de l'anophèle",
-            "contenu": "Seule la femelle de l'anophèle pique l'homme pour se nourrir de sang, nécessaire à la maturation de ses œufs, et transmet par la même occasion le parasite du paludisme."
-          }
-        ],
-        "formules": []
-      },
-      {
-        "titre": "3. Cycle de développement de l'anophèle et prévention",
-        "explication_complete": [
-          "Le moustique anophèle passe par quatre grands stades de développement au cours de sa vie : l'œuf, la larve, la nymphe et l'adulte (moustique ailé). Les trois premiers stades aquatiques se déroulent obligatoirement dans l'eau stagnante.",
-          "La lutte contre le paludisme repose en grande partie sur l'interruption de ce cycle biologique. En éliminant les gîtes larvaires (eau stagnante autour des habitations, flaques, caniveaux bouchés) et en utilisant des moyens de protection individuelle comme les moustiquaires imprégnées d'insecticide à longue durée d'action, il est possible de réduire considérablement la propagation de la maladie."
-        ],
-        "encadres": [
+            "numero": "2.1",
+            "titre": "Le cycle de développement de l’anophèle",
+            "contenu": [
+              "L’anophèle passe par **quatre stades**. La femelle pond ses **œufs** à la surface d’une eau calme. Les œufs donnent des **larves**, puis les larves se transforment en **nymphes**. Ces trois premiers stades sont **aquatiques** : ils ne peuvent pas se développer sans **eau stagnante**. Enfin, la nymphe donne un **adulte ailé** qui s’envole. Le cycle dure environ une à deux semaines, selon la chaleur.",
+              "Pendant l’hivernage, les pluies laissent partout des **gîtes larvaires** : flaques, caniveaux bouchés, vieux pneus, boîtes de conserve, récipients découverts autour des maisons. Dans les quartiers de Pikine ou de Guédiawaye inondés, les moustiques se multiplient très vite, et les cas de paludisme augmentent."
+            ],
+            "tableau": {
+              "titre": "Le cycle de l’anophèle",
+              "headers": [
+                "Stade",
+                "Milieu",
+                "Remarque"
+              ],
+              "rows": [
+                [
+                  "Œuf",
+                  "eau stagnante",
+                  "pondu à la surface"
+                ],
+                [
+                  "Larve",
+                  "eau stagnante",
+                  "respire à la surface"
+                ],
+                [
+                  "Nymphe",
+                  "eau stagnante",
+                  "se transforme en adulte"
+                ],
+                [
+                  "Adulte",
+                  "air",
+                  "la femelle pique pour se nourrir de sang"
+                ]
+              ]
+            },
+            "exemples_resolus": [
+              {
+                "titre": "Flaques et moustiques",
+                "enonce": "Dans un quartier, chaque flaque stagnante produit $200$ moustiques adultes. Il y a $15$ flaques. Les habitants en comblent $12$. De quel pourcentage la production diminue-t-elle ?",
+                "etapes": [
+                  "Avant : $15 \\times 200 = 3\\,000$ moustiques.",
+                  "Après : il reste $3$ flaques, soit $3 \\times 200 = 600$ moustiques.",
+                  "Baisse : $\\dfrac{3\\,000 - 600}{3\\,000} = 0{,}8$, soit $80\\ \\%$."
+                ],
+                "conclusion": "Combler $12$ flaques sur $15$ réduit la production de moustiques de $80\\ \\%$ (valeurs choisies pour l’exemple)."
+              }
+            ]
+          },
           {
-            "type": "METHODE",
-            "titre": "Prévention efficace",
-            "contenu": "Pour lutter contre le paludisme, il faut agir à la source en détruisant les gîtes larvaires et en se protégeant des piqûres de moustiques grâce aux moustiquaires imprégnées."
+            "numero": "2.2",
+            "titre": "Se protéger et protéger son quartier",
+            "contenu": [
+              "La prévention agit à deux niveaux. **À titre individuel** : dormir chaque nuit sous une **moustiquaire imprégnée d’insecticide**, bien bordée sous le matelas ; porter des vêtements longs le soir ; consulter un centre de santé dès qu’une fièvre apparaît. **À titre collectif** : supprimer les **gîtes larvaires** en vidant ou en comblant les flaques, en curant les caniveaux, en couvrant les réservoirs d’eau et en jetant les récipients inutiles ; faire pulvériser les zones infestées par les services d’hygiène.",
+              "Une famille de six personnes de Kédougou qui dort sans moustiquaire, avec une flaque d’eau derrière la maison pendant toute la saison des pluies, s’expose beaucoup plus qu’une famille qui dort sous moustiquaire et qui vide ses récipients. La lutte contre le paludisme est l’affaire de tous : élèves, familles, quartiers et autorités.",
+              "Les élèves peuvent agir à leur niveau. Lors d’une journée de nettoyage de quartier, comme les opérations « Set Setal » organisées dans plusieurs villes du Sénégal, ils évacuent les ordures, vident les récipients et rebouchent les creux où l’eau stagne. On peut aussi réaliser une petite observation : laisser un seau d’eau découvert pendant une semaine d’hivernage, puis noter la présence de larves qui se tortillent près de la surface. Cette expérience montre à quelle vitesse un gîte larvaire apparaît, et pourquoi il faut vider les récipients toutes les semaines."
+            ],
+            "attention": "Méthode et pièges fréquents : pour proposer des moyens de prévention, cible toujours un point du cycle ou de la transmission : empêcher la piqûre (moustiquaire, vêtements longs) ou supprimer les stades aquatiques (assécher les gîtes larvaires). Ne propose pas de « tuer les moustiques adultes » comme seule solution : ils se renouvellent tant qu’il reste de l’eau stagnante."
           }
-        ],
-        "formules": []
+        ]
       }
     ],
     "exercices": [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Définitions et choix de termes",
-        "enonce": "A. Définis les termes suivants : agent vecteur, agent pathogène, larve, parasite, symptôme.\nB. Recopie la bonne réponse : L'agent vecteur du paludisme est le plasmodium, le vibrion, l'anophèle femelle ou les microbes.",
+        "titre": "Définitions",
+        "enonce": "Définis : agent pathogène, vecteur, parasite, symptôme. Puis choisis le bon vecteur du paludisme : le Plasmodium, le vibrion, l’anophèle femelle ou la mouche.",
         "corrige_etapes": [
-          "Définition agent vecteur : organisme vivant qui transmet un agent pathogène d'un hôte à un autre.",
-          "Définition agent pathogène : micro-organisme ou parasite capable de provoquer une maladie.",
-          "Définition larve : premier stade de développement après l'éclosion de l'œuf chez certains animaux comme les moustiques.",
-          "Définition parasite : organisme qui vit aux dépens d'un autre organisme hôte.",
-          "Définition symptôme : manifestation apparente ou ressentie d'une maladie.",
-          "Réponse correcte pour l'agent vecteur : l'anophèle femelle."
+          "L’agent pathogène est l’être vivant qui cause la maladie ; le vecteur est l’animal qui transporte et transmet l’agent pathogène.",
+          "Un parasite vit aux dépens d’un autre être vivant ; un symptôme est un signe de la maladie.",
+          "Le vecteur du paludisme est l’anophèle femelle ; le Plasmodium est l’agent pathogène."
         ],
-        "necessite_schema": false
+        "necessite_schema": false,
+        "description_schema": ""
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Analyse d'une situation clinique",
-        "enonce": "Un matin, Sougou éprouvait des douleurs aux reins et à la tête, suivies d'une fièvre brusque et intense, de frissons et de vomissements. Le médecin confirme qu'il a le paludisme. Relève dans le texte les manifestations du paludisme.",
+        "titre": "Relever les symptômes",
+        "enonce": "Un matin, Sougou ressent des douleurs à la tête et aux reins, puis une fièvre brusque et intense, des frissons et des vomissements. Le médecin diagnostique un paludisme. Relève les manifestations de la maladie et dis ce que Sougou doit faire.",
         "corrige_etapes": [
-          "Analyser le texte à la recherche des signes cliniques présentés par Sougou.",
-          "Relever les expressions : 'douleurs au niveau des reins et de la tête', 'fièvre brusque et intense', 'vomissement accompagné de frissons'."
+          "Les manifestations relevées sont les douleurs à la tête et aux reins, la fièvre brusque et intense, les frissons et les vomissements.",
+          "Ce sont des symptômes du paludisme, mais seule une analyse de sang peut confirmer la maladie.",
+          "Sougou doit suivre le traitement prescrit par le médecin, se reposer, et dormir sous une moustiquaire imprégnée pour ne pas infecter d’autres moustiques."
         ],
-        "necessite_schema": false
+        "necessite_schema": false,
+        "description_schema": ""
       },
       {
         "numero": 3,
-        "type": "Approfondissement",
-        "titre": "Le cycle de développement de l'anophèle",
-        "enonce": "Le cycle comporte les étapes suivantes dans le désordre : A (Larve), B (Adulte), C (Éclosion de l'adulte/nouveau moustique), D (Nymphe), E (Œufs). Classe ces étapes dans l'ordre chronologique, indique le milieu de l'étape A et propose deux moyens pour éviter le développement de l'anophèle.",
+        "type": "Application",
+        "titre": "Ordre des stades",
+        "enonce": "Range dans l’ordre chronologique les stades de l’anophèle : A larve, B adulte, C œufs, D nymphe. Indique le milieu de vie des trois premiers stades et propose deux moyens d’empêcher leur développement.",
         "corrige_etapes": [
-          "Ordre chronologique normal : E (Œufs) -> A (Larve) -> D (Nymphe) -> C (Émergence/Sortie de l'adulte) -> B (Adulte).",
-          "L'étape A (larve) se déroule dans l'eau stagnante.",
-          "Moyens de lutte : vider les récipients d'eau stagnante et traiter les gîtes larvaires avec des produits adaptés."
+          "L’ordre est : C œufs, A larve, D nymphe, B adulte.",
+          "Les œufs, la larve et la nymphe vivent dans l’eau stagnante, alors que l’adulte vit dans l’air.",
+          "On empêche leur développement en vidant ou en comblant les flaques et en curant les caniveaux, ou en couvrant les réservoirs d’eau."
         ],
-        "necessite_schema": true,
-        "description_schema": "Schéma chronologique illustrant les 5 étapes du cycle de développement de l'anophèle (œufs, larve, nymphe, émergence, adulte) avec des flèches directionnelles."
+        "necessite_schema": false,
+        "description_schema": ""
       },
       {
         "numero": 4,
         "type": "Approfondissement",
-        "titre": "Une moustiquaire pour une famille de Kédougou",
-        "enonce": "Dans un quartier de Kédougou, une famille de six personnes dort sans moustiquaire. Mariama, 9 ans, a de la fièvre, des frissons et des maux de tête. Le centre de santé le plus proche diagnostique un paludisme. Derrière la maison, une flaque d'eau stagnante reste présente toute la saison des pluies.\n1) Quel est l'agent pathogène du paludisme ? Quel est son vecteur ?\n2) Pourquoi dormir sous une moustiquaire imprégnée protège-t-il du paludisme ?\n3) Pourquoi faut-il supprimer la flaque d'eau stagnante derrière la maison ?\n4) Que doit faire la famille quand un enfant a de la fièvre ?",
+        "titre": "Une famille de Kédougou",
+        "enonce": "Mariama, 9 ans, a de la fièvre, des frissons et des maux de tête. Sa famille de six personnes dort sans moustiquaire, et une flaque d’eau stagne derrière la maison toute la saison des pluies. a) Quel est l’agent pathogène du paludisme et quel est son vecteur ? b) Pourquoi la moustiquaire protège-t-elle ? c) Pourquoi faut-il supprimer la flaque ? d) Que doit faire la famille ?",
         "corrige_etapes": [
-          "1) L'agent pathogène est un parasite, le Plasmodium. Son vecteur est l'anophèle femelle, un moustique.",
-          "2) L'anophèle pique surtout la nuit. La moustiquaire imprégnée empêche le moustique de piquer la personne qui dort et de lui transmettre le parasite.",
-          "3) L'eau stagnante est un gîte larvaire : les larves de moustique s'y développent. La supprimer (la vider, la combler) réduit le nombre de moustiques.",
-          "4) Il faut consulter rapidement un centre de santé pour un test et un traitement, sans attendre ni se soigner seul."
+          "a) L’agent pathogène est le Plasmodium ; le vecteur est l’anophèle femelle.",
+          "b) La moustiquaire imprégnée empêche le moustique de piquer pendant la nuit, quand il est le plus actif, donc elle bloque la transmission.",
+          "c) La flaque est un gîte larvaire : sans elle, les œufs, les larves et les nymphes ne peuvent pas se développer.",
+          "d) La famille doit conduire Mariama au centre de santé pour un test et un traitement, puis dormir sous moustiquaire et assécher la flaque."
         ],
         "necessite_schema": false,
         "description_schema": ""
@@ -164448,99 +165057,251 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "numero": 5,
         "type": "Approfondissement",
-        "titre": "Les flaques d'un quartier de Pikine pendant l'hivernage",
-        "enonce": "Pendant l'hivernage, de nombreuses flaques d'eau restent plusieurs jours dans un quartier de Pikine. Les habitants constatent que les cas de paludisme augmentent. On suppose que chaque flaque d'eau stagnante donne naissance à $200$ moustiques adultes (valeur choisie pour l'exercice). Il y a $15$ flaques dans le quartier.\n1) Pourquoi les flaques d'eau stagnante favorisent-elles le paludisme ?\n2) Calcule le nombre de moustiques produits par les $15$ flaques.\n3) Les habitants comblent ou vident $12$ flaques. Calcule le nombre de moustiques produits ensuite et le pourcentage de diminution.\n4) Cite trois gestes de prévention du paludisme à la maison.",
+        "titre": "Pikine pendant l’hivernage",
+        "enonce": "Pendant l’hivernage, $15$ flaques restent plusieurs jours dans un quartier de Pikine. On admet que chaque flaque produit $200$ moustiques adultes. a) Calcule le nombre de moustiques produits. b) Les habitants comblent $12$ flaques : calcule le nombre de moustiques produits ensuite et le pourcentage de diminution. c) Cite trois gestes de prévention à la maison.",
         "corrige_etapes": [
-          "1) Les femelles du moustique anophèle pondent dans l'eau stagnante : les larves s'y développent. Plus il y a de flaques, plus il y a de moustiques, et donc plus de piqûres qui transmettent le parasite (Plasmodium).",
-          "2) $15 \\times 200 = 3\\,000$ moustiques.",
-          "3) Il reste $15 - 12 = 3$ flaques : $3 \\times 200 = 600$ moustiques. Diminution : $\\dfrac{3\\,000 - 600}{3\\,000} = 0{,}8$, soit $80\\ \\%$.",
-          "4) Dormir sous une moustiquaire imprégnée, vider ou couvrir les récipients d'eau, combler les flaques et nettoyer les canaux, consulter vite un centre de santé en cas de fièvre.",
-          "Conclusion : supprimer les gîtes larvaires fait baisser le nombre de moustiques et les risques de paludisme."
+          "a) $15 \\times 200 = 3\\,000$ moustiques (valeur choisie pour l’exercice).",
+          "b) Il reste $3$ flaques, soit $3 \\times 200 = 600$ moustiques ; la baisse est $\\dfrac{3\\,000 - 600}{3\\,000} = 0{,}8$, soit $80\\ \\%$.",
+          "c) Dormir sous moustiquaire imprégnée, vider les récipients d’eau et couvrir les réservoirs, consulter dès la fièvre."
         ],
-        "necessite_schema": false
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Cycle et transmission",
+        "enonce": "Sujet : lors d’une causerie dans un collège de Ziguinchor, un infirmier explique le paludisme. a) Quelle est la cause de la maladie et comment se transmet-elle ? b) Pourquoi dit-on que seule la femelle de l’anophèle est dangereuse ? c) Dessine ou décris le cycle de l’anophèle en précisant les stades aquatiques. d) Propose une campagne de prévention en trois mesures.",
+        "corrige_etapes": [
+          "a) La maladie est causée par un parasite, le Plasmodium, transmis à l’être humain par la piqûre de l’anophèle femelle infectée.",
+          "b) Seule la femelle pique, car elle a besoin de sang pour faire mûrir ses œufs ; elle peut donc transmettre le parasite.",
+          "c) Le cycle est : œuf, larve, nymphe (trois stades aquatiques dans l’eau stagnante), puis adulte ailé qui vole.",
+          "d) Utiliser des moustiquaires imprégnées, éliminer les eaux stagnantes autour des maisons, et consulter vite en cas de fièvre."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
       {
-        "question": "Quel est l'agent pathogène responsable du paludisme ?",
+        "question": "Le paludisme est causé par :",
         "options": [
-          "Le vibrion cholérique",
-          "Le plasmodium",
-          "Le virus de la grippe",
-          "La bactérie du tétanos"
+          "un parasite, le Plasmodium",
+          "une bactérie, le vibrion",
+          "un ver, l’ascaris",
+          "un champignon"
         ],
-        "correctIndex": 1,
-        "explanation": "Le plasmodium est le parasite unicellulaire responsable de la maladie."
+        "correctIndex": 0,
+        "explanation": "Le Plasmodium vit dans les globules rouges."
       },
       {
-        "question": "Quel insecte transmet le paludisme à l'homme ?",
+        "question": "Le vecteur du paludisme est :",
         "options": [
-          "La mouche tsé-tsé",
-          "Le moustique tigre mâle",
-          "L'anophèle femelle",
-          "Le puceron"
+          "l’anophèle femelle",
+          "la mouche",
+          "le criquet",
+          "le mâle de l’anophèle"
         ],
-        "correctIndex": 2,
-        "explanation": "Seule la femelle du moustique anophèle transmet le plasmodium lors de la piqûre."
+        "correctIndex": 0,
+        "explanation": "Seule la femelle pique."
       },
       {
-        "question": "Où se déroulent les premiers stades de développement (œufs, larves) de l'anophèle ?",
+        "question": "Le Plasmodium est :",
         "options": [
-          "Dans l'air sec",
-          "Dans le sol aride",
-          "Dans l'eau stagnante",
-          "Dans le sang humain"
+          "l’agent pathogène",
+          "le vecteur",
+          "un symptôme",
+          "un médicament"
         ],
-        "correctIndex": 2,
-        "explanation": "Les œufs, les larves et les nymphes de l'anophèle vivent et se développent en milieu aquatique stagnant."
+        "correctIndex": 0,
+        "explanation": "C’est l’être vivant responsable de la maladie."
       },
       {
-        "question": "Lequel de ces signes n'est pas un symptôme classique du paludisme ?",
+        "question": "Le paludisme se transmet :",
         "options": [
-          "La fièvre élevée",
-          "Les frissons",
-          "Les maux de tête",
-          "La fracture osseuse"
+          "par la piqûre d’un moustique infecté",
+          "en serrant la main d’un malade",
+          "en buvant de l’eau sale",
+          "par le vent"
         ],
-        "correctIndex": 3,
-        "explanation": "Une fracture osseuse est un traumatisme mécanique et non un symptôme infectieux du paludisme."
+        "correctIndex": 0,
+        "explanation": "Il faut un vecteur."
+      },
+      {
+        "question": "Un symptôme du paludisme est :",
+        "options": [
+          "la fièvre avec frissons",
+          "la chute des dents",
+          "une fracture",
+          "la myopie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Avec maux de tête et fatigue."
+      },
+      {
+        "question": "Les larves d’anophèle vivent :",
+        "options": [
+          "dans l’eau stagnante",
+          "dans le sable sec",
+          "dans les arbres",
+          "dans l’air"
+        ],
+        "correctIndex": 0,
+        "explanation": "Œuf, larve et nymphe sont aquatiques."
+      },
+      {
+        "question": "L’ordre exact du cycle est :",
+        "options": [
+          "œuf, larve, nymphe, adulte",
+          "larve, œuf, adulte, nymphe",
+          "adulte, œuf, nymphe, larve",
+          "nymphe, larve, œuf, adulte"
+        ],
+        "correctIndex": 0,
+        "explanation": "Quatre stades successifs."
+      },
+      {
+        "question": "Un gîte larvaire est :",
+        "options": [
+          "une eau stagnante où se développent les larves",
+          "un nid d’oiseau",
+          "un abri de pêcheurs",
+          "une maison"
+        ],
+        "correctIndex": 0,
+        "explanation": "Flaque, pneu, caniveau bouché…"
+      },
+      {
+        "question": "La moustiquaire imprégnée sert à :",
+        "options": [
+          "empêcher les piqûres pendant la nuit",
+          "tuer le Plasmodium dans le sang",
+          "assécher les flaques",
+          "guérir la fièvre"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle protège du vecteur."
+      },
+      {
+        "question": "En cas de fièvre, il faut :",
+        "options": [
+          "consulter un centre de santé",
+          "prendre n’importe quel médicament",
+          "attendre sans rien faire",
+          "boire de l’eau salée"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un test confirme le diagnostic."
+      },
+      {
+        "question": "Pourquoi le paludisme augmente-t-il pendant l’hivernage ?",
+        "options": [
+          "les flaques favorisent les moustiques",
+          "les moustiques disparaissent",
+          "il fait trop froid",
+          "le sol est sec"
+        ],
+        "correctIndex": 0,
+        "explanation": "Plus d’eau stagnante, plus de moustiques."
       }
     ],
     "fiche_memo": [
-      "Le paludisme est une maladie parasitaire due au plasmodium.",
-      "L'agent vecteur qui transmet le parasite est l'anophèle femelle.",
-      "Les principaux symptômes sont la fièvre, les frissons, les maux de tête et les vomissements.",
-      "Le cycle de l'anophèle comprend quatre stades : œufs, larve, nymphe et adulte.",
-      "Les stades aquatiques se déroulent dans l'eau stagnante.",
-      "La prévention repose sur l'utilisation de moustiquaires imprégnées et la suppression des gîtes larvaires."
+      "Paludisme : maladie parasitaire due au Plasmodium, qui vit dans les globules rouges.",
+      "Vecteur : l’anophèle femelle, qui pique surtout la nuit ; le mâle ne pique pas.",
+      "Symptômes : fièvre brusque, frissons, maux de tête, fatigue, vomissements.",
+      "Cycle de l’anophèle : œuf, larve, nymphe (dans l’eau), adulte (dans l’air).",
+      "Gîtes larvaires : flaques, caniveaux, pneus, récipients découverts.",
+      "Prévention : moustiquaire imprégnée, suppression des eaux stagnantes, consultation rapide."
     ],
     "lexique": [
       {
-        "terme": "Agent pathogène",
-        "definition": "Organisme capable de provoquer une maladie."
+        "terme": "Paludisme",
+        "definition": "Maladie parasitaire transmise par l’anophèle, appelée aussi malaria."
       },
       {
-        "terme": "Agent vecteur",
-        "definition": "Organisme vivant assurant la transmission d'un agent pathogène d'un hôte à un autre."
+        "terme": "Agent pathogène",
+        "definition": "Être vivant qui provoque une maladie."
+      },
+      {
+        "terme": "Vecteur",
+        "definition": "Animal qui transporte et transmet un agent pathogène."
       },
       {
         "terme": "Parasite",
-        "definition": "Organisme vivant aux dépens d'un autre organisme hôte."
+        "definition": "Être vivant qui vit aux dépens d’un autre."
       },
       {
         "terme": "Symptôme",
-        "definition": "Manifestation clinique d'une affection ou d'une maladie."
+        "definition": "Signe d’une maladie ressenti ou observé."
+      },
+      {
+        "terme": "Larve",
+        "definition": "Stade jeune de l’insecte, qui vit dans l’eau chez l’anophèle."
       },
       {
         "terme": "Gîte larvaire",
-        "definition": "Lieu de ponte et de développement aquatique des larves de moustiques."
+        "definition": "Eau stagnante où se développent les larves de moustique."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Quel est l’agent pathogène du paludisme ?",
+        "back": "Un parasite microscopique, le Plasmodium."
+      },
+      {
+        "tag": "Définition",
+        "front": "Quel est le vecteur du paludisme ?",
+        "back": "L’anophèle femelle."
+      },
+      {
+        "tag": "Liste",
+        "front": "Symptômes du paludisme ?",
+        "back": "Fièvre, frissons, maux de tête, fatigue, vomissements."
+      },
+      {
+        "tag": "Liste",
+        "front": "Stades de l’anophèle ?",
+        "back": "Œuf, larve, nymphe, adulte."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment supprimer les gîtes larvaires ?",
+        "back": "Vider, combler ou couvrir les eaux stagnantes."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment éviter les piqûres ?",
+        "back": "Moustiquaire imprégnée et vêtements longs le soir."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
     },
-    "partie": "SCIENCES DE LA VIE",
-    "resume_court": "Étude des manifestations, de l'agent pathogène, du mode de transmission et des moyens de prévention du paludisme."
+    "partie": "Partie 5 : Thème 5, Les agressions contre l’Homme",
+    "resume_court": "Reconnaître les symptômes du paludisme, identifier l’agent pathogène (Plasmodium) et le vecteur (anophèle femelle), décrire le cycle de développement de l’anophèle et proposer des mesures de prévention.",
+    "schemas": [
+      {
+        "id": "6s-09-paludisme",
+        "titre": "Schéma : cycle de l’anophèle, transmission et prévention du paludisme",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 350\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma du paludisme : le cycle de l’anophèle (œuf, larve, nymphe dans l’eau stagnante, puis adulte ailé), la transmission du parasite Plasmodium par la piqûre de l’anophèle femelle, et les moyens de prévention\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"350\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le paludisme : cause, transmission, prévention</text>\n  <text x=\"360\" y=\"46\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Cycle de l’anophèle</text>\n  <rect x=\"20\" y=\"56\" width=\"140\" height=\"62\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"90\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1. Œufs</text><text x=\"90\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pondus sur l’eau</text>\n  <line x1=\"162\" y1=\"87\" x2=\"176\" y2=\"87\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"176,79 190,87 176,95\" fill=\"#0F172A\"/>\n  <rect x=\"192\" y=\"56\" width=\"140\" height=\"62\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"262\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">2. Larve</text><text x=\"262\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">vit dans l’eau</text>\n  <line x1=\"334\" y1=\"87\" x2=\"348\" y2=\"87\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"348,79 362,87 348,95\" fill=\"#0F172A\"/>\n  <rect x=\"364\" y=\"56\" width=\"140\" height=\"62\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"434\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">3. Nymphe</text><text x=\"434\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">vit dans l’eau</text>\n  <line x1=\"506\" y1=\"87\" x2=\"520\" y2=\"87\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"520,79 534,87 520,95\" fill=\"#0F172A\"/>\n  <rect x=\"536\" y=\"56\" width=\"164\" height=\"62\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"618\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">4. Adulte ailé</text><text x=\"618\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">vole, la femelle pique</text>\n  <text x=\"262\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">stades aquatiques : eau stagnante (gîte larvaire)</text>\n  <text x=\"360\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Transmission du parasite</text>\n  <rect x=\"20\" y=\"180\" width=\"190\" height=\"66\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"115\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Anophèle femelle</text><text x=\"115\" y=\"223\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">vecteur, porte le parasite</text>\n  <line x1=\"212\" y1=\"213\" x2=\"244\" y2=\"213\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"244,205 258,213 244,221\" fill=\"#0F172A\"/>\n  <text x=\"235\" y=\"203\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">piqûre</text>\n  <rect x=\"260\" y=\"180\" width=\"190\" height=\"66\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"355\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Être humain</text><text x=\"355\" y=\"223\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Plasmodium dans le sang</text>\n  <line x1=\"452\" y1=\"213\" x2=\"484\" y2=\"213\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"484,205 498,213 484,221\" fill=\"#0F172A\"/>\n  <rect x=\"500\" y=\"180\" width=\"200\" height=\"66\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"600\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Symptômes</text><text x=\"600\" y=\"223\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">fièvre, frissons, maux de tête</text>\n  <text x=\"360\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Prévention</text>\n  <rect x=\"20\" y=\"286\" width=\"215\" height=\"50\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"127\" y=\"308\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Moustiquaire imprégnée</text><text x=\"127\" y=\"325\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">chaque nuit</text>\n  <rect x=\"252\" y=\"286\" width=\"215\" height=\"50\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"308\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Supprimer l’eau stagnante</text><text x=\"360\" y=\"325\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">flaques, pneus, caniveaux</text>\n  <rect x=\"484\" y=\"286\" width=\"216\" height=\"50\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"592\" y=\"308\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Consulter dès la fièvre</text><text x=\"592\" y=\"325\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">centre de santé</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "L’anophèle passe par quatre stades : œuf, larve, nymphe (dans l’eau), adulte."
+          },
+          {
+            "num": 2,
+            "label": "L’anophèle femelle transmet le Plasmodium par sa piqûre."
+          },
+          {
+            "num": 3,
+            "label": "La prévention vise la piqûre et les gîtes larvaires."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "6eme-svt-10-l-ascaridiase",
@@ -164549,74 +165310,190 @@ export const GENERATED_CHAPTERS_RAW = [
     "matiere": "svt",
     "numero_chapitre": 10,
     "titre_chapitre": "L’ascaridiase",
-    "duree_heures": 4,
+    "duree_heures": 8,
     "objectifs_pedagogiques": [
-      "Recenser les manifestations de l'ascaridiase à partir de discussions et de situations cliniques.",
-      "Faire une synthèse rigoureuse des manifestations cliniques de l'ascaridiase.",
-      "Identifier l'ascaris à partir de descriptions réelles ou de documents photographiques.",
-      "Identifier les œufs d'ascaris par l'observation microscopique de lames minces.",
-      "Découvrir et expliquer le mode de transmission de l'agent pathogène à partir de textes documentaires.",
-      "Schématiser le cycle de développement de l'ascaris à partir de stades présentés dans le désordre.",
-      "Proposer des mesures de prévention efficaces contre l'ascaridiase en se basant sur la connaissance du cycle parasitaire."
+      "Reconnaître l’ascaris et les symptômes de l’ascaridiase.",
+      "Expliquer la transmission par le péril fécal.",
+      "Décrire le cycle de développement de l’ascaris.",
+      "Proposer des mesures de prévention."
     ],
     "prerequis": [
-      "Notion d'hygiène corporelle et alimentaire.",
-      "Connaissance générale des microbes et des parasites de l'environnement.",
-      "Observation d'éléments biologiques à l'aide d'instruments simples ou de schémas."
+      "Savoir ce qu’est un parasite.",
+      "Connaître les organes du tube digestif."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "L’ascaris est :",
+        "options": [
+          "un ver parasite de l’intestin",
+          "un insecte",
+          "une bactérie",
+          "un champignon"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est un ver rond parasite de l’homme."
+      },
+      {
+        "question": "Comment peut-on avaler des œufs d’ascaris ?",
+        "options": [
+          "avec des mains ou des légumes sales",
+          "en respirant l’air",
+          "en nageant dans la mer",
+          "en regardant le soleil"
+        ],
+        "correctIndex": 0,
+        "explanation": "La transmission est digestive."
+      },
+      {
+        "question": "Quel geste protège de beaucoup de maladies digestives ?",
+        "options": [
+          "se laver les mains au savon",
+          "dormir tard",
+          "courir",
+          "boire du soda"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est le geste d’hygiène le plus simple."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Manifestations cliniques et identification de l'ascaris",
-        "explication_complete": [
-          "L'ascaridiase est une parasitose intestinale très répandue chez l'enfant en milieu tropical, notamment au Sénégal où les conditions climatiques et environnementales peuvent favoriser sa propagation. L'agent responsable de cette affection est l'ascaris, scientifiquement connu sous le nom d'Ascaris lumbricoides. Il s'agit d'un ver rond, parasite spécifique de l'espèce humaine, qui vit dans l'intestin grêle.",
-          "Les manifestations cliniques de l'ascaridiase, communément appelées symptômes, sont variées et traduisent la présence et la migration du parasite dans l'organisme. Au tout début de l'infestation, lors du passage des larves par les poumons, le patient peut présenter des accès de toux persistants, rappelant parfois une affection respiratoire. On observe également des signes généraux tels qu'un affaiblissement physique, un amaigrissement progressif, ainsi qu'une perte d'appétit marquée.",
-          "Au niveau digestif, les signes cliniques se manifestent par des nausées, des vomissements, des ballonnements abdominaux, des douleurs abdominales récurrentes et des épisodes de diarrhée. Chez l'enfant, ces troubles retentissent négativement sur la croissance et la vitalité. L'examen parasitologique des selles, prescrit par le médecin ou l'infirmier après consultation dans une structure de santé, permet de confirmer le diagnostic en révélant la présence caractéristique d'œufs d'ascaris au microscope."
+        "titre": "Reconnaître l’ascaridiase",
+        "introduction": [
+          "À l’école de Tambacounda ou de Matam, il arrive que plusieurs enfants se plaignent de maux de ventre et soient fatigués. L’infirmier de l’école découvre parfois la cause : un **ver intestinal**, l’**ascaris**, qui provoque une maladie appelée **ascaridiase**."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Définition de l'ascaris et de l'ascaridiase",
-            "contenu": "L'ascaris est un ver cylindrique (nématode) blanc ou rosé, mesurant plusieurs dizaines de centimètres à l'état adulte. L'ascaridiase est la maladie parasitaire causée par la présence et le développement de l'ascaris dans le tube digestif de l'homme."
+            "numero": "1.1",
+            "titre": "L’ascaris et ses symptômes",
+            "contenu": [
+              "L’**ascaris** est un **ver rond**, blanc ou rosé, de la taille d’un crayon : une femelle adulte peut mesurer **vingt à trente centimètres**. C’est un **parasite** de l’être humain : il vit dans l’**intestin grêle**, où il se nourrit des aliments digérés par son hôte. La maladie qu’il provoque s’appelle l’**ascaridiase**. Elle est très répandue chez les enfants des régions chaudes, surtout là où l’hygiène est difficile.",
+              "Les **symptômes** sont variés. Quand les larves traversent les poumons, la personne peut avoir une **toux** persistante. Ensuite apparaissent une **fatigue**, une **perte d’appétit**, un **amaigrissement**, des **nausées**, des **vomissements**, des **ballonnements**, des **douleurs au ventre** et parfois de la diarrhée. Chez un enfant, cela freine la croissance et diminue l’attention en classe.",
+              "Seul un **examen des selles** au microscope, fait au centre de santé, confirme le diagnostic : il montre les **œufs d’ascaris**. On donne alors un **médicament antiparasitaire** prescrit par un agent de santé. On ne se soigne jamais seul.",
+              "Les enfants sont les plus touchés pour plusieurs raisons : ils jouent souvent à même le sol, portent facilement leurs mains à la bouche, et ne pensent pas toujours à se laver les mains. Quand de nombreux vers vivent dans l’intestin d’un enfant, ils consomment une partie de ses aliments : il maigrit, a moins d’énergie et progresse plus difficilement à l’école. Dans les cas graves, une grosse masse de vers peut même boucher l’intestin et nécessiter une opération."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confonds pas l’ascaris avec le ver de terre. Les deux sont des vers, mais le ver de terre est utile au sol, alors que l’ascaris est un parasite qui ne vit que dans l’intestin humain. Ne confonds pas non plus le symptôme (la toux, la douleur) et la cause (le ver) : le diagnostic se fait par l’examen des selles.",
+            "tableau": {
+              "titre": "Ascaris et ver de terre",
+              "headers": [
+                "Caractère",
+                "Ascaris",
+                "Ver de terre"
+              ],
+              "rows": [
+                [
+                  "Milieu de vie",
+                  "intestin de l’être humain",
+                  "sol humide"
+                ],
+                [
+                  "Mode de vie",
+                  "parasite strict",
+                  "vit librement"
+                ],
+                [
+                  "Rôle",
+                  "cause une maladie",
+                  "aère et enrichit le sol"
+                ],
+                [
+                  "Ressemblance",
+                  "corps allongé, mou, rond",
+                  "corps allongé, mou, annelé"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "6s-10-ascaris"
+        ]
+      },
+      {
+        "titre": "La transmission et le cycle de l’ascaris",
+        "introduction": [
+          "Pour combattre un parasite, il faut comprendre comment il passe d’une personne à une autre. L’ascaris se transmet par le **péril fécal**."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Le péril fécal",
+            "contenu": [
+              "On appelle **péril fécal** l’ensemble des maladies transmises par les **excréments** (matières fécales), les vomissements ou les urines contaminés : l’ascaridiase, mais aussi le choléra, la typhoïde ou les diarrhées. Une femelle d’ascaris pond environ **deux cent mille œufs par jour**, qui sont rejetés avec les selles de la personne malade.",
+              "Si la personne fait ses besoins **à l’air libre**, les œufs se retrouvent dans le sol. La pluie, le ruissellement ou les eaux usées les dispersent. Ils sont alors présents dans la terre, sur les mains des enfants qui jouent dans le sable, sur les **légumes** arrosés avec des eaux usées et dans l’eau mal protégée. La contamination se fait par **voie orale** : on avale les œufs en mangeant des légumes crus mal lavés ou en portant à la bouche des **mains sales**."
+            ]
           },
           {
-            "type": "ATTENTION",
-            "titre": "Confusion fréquente avec le ver de terre",
-            "contenu": "Bien que l'ascaris soit un ver rond et mouvant comme le ver de terre, il ne faut jamais les confondre. L'ascaris est un parasite strict de l'organisme humain, tandis que le ver de terre vit librement dans le sol humide et participe à l'enrichissement de la terre."
+            "numero": "2.2",
+            "titre": "Le cycle de développement",
+            "contenu": [
+              "Une fois avalés, les œufs arrivent dans l’**intestin grêle**, où les **larves** éclosent. Elles traversent la paroi de l’intestin, passent dans le **sang**, arrivent aux **poumons** au bout de quelques jours, ce qui provoque la **toux**. Elles remontent ensuite par la trachée jusqu’à la gorge et sont **avalées** de nouveau. Elles retournent dans l’**intestin grêle**, où elles deviennent des **vers adultes** capables de pondre. Le cycle recommence quand les œufs sont rejetés avec les selles.",
+              "Pour **schématiser** un cycle, on respecte l’ordre chronologique et on utilise des flèches : ingestion des œufs, éclosion, migration par le sang et les poumons, retour à l’intestin, ver adulte, ponte, rejet des œufs."
+            ],
+            "tableau": {
+              "titre": "Le cycle de l’ascaris",
+              "headers": [
+                "Étape",
+                "Lieu",
+                "Signe"
+              ],
+              "rows": [
+                [
+                  "Ingestion des œufs",
+                  "bouche, estomac",
+                  "aucun signe"
+                ],
+                [
+                  "Éclosion des larves",
+                  "intestin grêle",
+                  "troubles digestifs légers"
+                ],
+                [
+                  "Migration",
+                  "sang puis poumons",
+                  "toux"
+                ],
+                [
+                  "Retour et ver adulte",
+                  "intestin grêle",
+                  "douleurs, amaigrissement"
+                ],
+                [
+                  "Ponte des œufs",
+                  "rejet dans les selles",
+                  "œufs visibles à l’examen"
+                ]
+              ]
+            },
+            "exemples_resolus": [
+              {
+                "titre": "Les œufs pondus en dix jours",
+                "enonce": "Une femelle d’ascaris pond environ $200\\,000$ œufs par jour. Combien d’œufs pond-elle en $10$ jours ?",
+                "etapes": [
+                  "On multiplie : $200\\,000 \\times 10 = 2\\,000\\,000$."
+                ],
+                "conclusion": "Une seule femelle peut pondre environ deux millions d’œufs en dix jours (valeur arrondie), ce qui explique la forte contamination du sol."
+              }
+            ]
           }
         ]
       },
       {
-        "titre": "2. Mode de transmission et cycle de développement de l'ascaris",
-        "explication_complete": [
-          "La transmission de l'ascaridiase est intimement liée au péril fécal, un ensemble de maladies transmises par les excréments, les vomissements ou les urines contaminés. La femelle d'ascaris, une fois fécondée dans l'intestin de l'hôte, pond des milliers d'œufs microscopiques qui sont rejetés à l'extérieur avec les selles.",
-          "Ces œufs se retrouvent disséminés à la surface du sol par les eaux de pluie, les eaux d'égout ou le ruissellement. La contamination de l'homme se fait par voie orale, le plus souvent par l'ingestion d'aliments souillés (légumes mal lavés arrosés avec des eaux usées ou de fosses septiques) ou par la manipulation d'objets et de sols souillés suivie du port des mains sales à la bouche, particulièrement chez les enfants qui jouent dans le sable.",
-          "Une fois ingéré, l'œuf parvient dans l'intestin grêle de l'homme où la larve éclot. Cette larve entame alors une migration extraordinaire dans l'organisme : elle traverse la paroi intestinale, gagne les vaisseaux sanguins, passe par les capillaires pulmonaires au bout de trois jours, puis remonte par les bronchioles et la trachée-artère. Déglutie à nouveau, elle redescend dans le tube digestif pour s'établir définitivement dans l'intestin grêle, où elle subit une dernière mue pour devenir un ver adulte capable à son tour de pondre."
+        "titre": "Prévenir l’ascaridiase",
+        "introduction": [
+          "Comme la contamination se fait par la bouche, la prévention repose sur l’**hygiène**. Chaque geste coupe le cycle à un endroit différent."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "METHODE",
-            "titre": "Compréhension du cycle parasitaire",
-            "contenu": "Pour restituer ou schématiser le cycle de l'ascaris, il faut respecter l'ordre chronologique : ingestion de l'œuf contaminant -> éclosion dans l'intestin -> migration sanguine et pulmonaire (toux) -> retour au tube digestif -> ver adulte dans l'intestin grêle -> ponte et rejet des œufs par les selles."
-          },
-          {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Analyse d'une situation de contamination familiale",
-            "contenu": "Dans une famille consommant des légumes arrosés par des eaux de fosses septiques, plusieurs membres développent l'ascaridiase. Explication : les eaux des fosses contiennent des œufs d'ascaris éliminés par un malade. En arrosant les cultures maraîchères, ces œufs se déposent sur les aliments crus qui, consommés sans lavage rigoureux, introduisent le parasite dans l'organisme."
-          }
-        ]
-      },
-      {
-        "titre": "3. Prophylaxie et moyens de prévention contre l'ascaridiase",
-        "explication_complete": [
-          "La lutte contre l'ascaridiase repose sur des mesures d'hygiène rigoureuses individuelles et collectives visant à interrompre le cycle de développement du parasite. Étant donné que la contamination se fait par voie digestive à partir de matières fécales contaminées, la prévention exige une prise de conscience communautaire.",
-          "Parmi les actions de prévention indispensables, citons le lavage systématique et soigneux des mains au savon avant chaque repas et après chaque passage aux toilettes. Il est également impératif de laver abondamment à l'eau propre, et éventuellement de cuire, les légumes consommés crus, en évitant formellement l'arrosage des cultures maraîchères avec des eaux usées non traitées.",
-          "Sur le plan de l'hygiène du cadre de vie, la construction et l'utilisation correcte de latrines hygiéniques, l'élimination adéquate des excréments, ainsi que la protection des aliments contre les poussières, le vent et les insectes vecteurs (comme les mouches) constituent les piliers fondamentaux pour éradiquer l'ascaridiase dans les foyers et les écoles."
-        ],
-        "encadres": [
-          {
-            "type": "REGLE",
-            "titre": "Règles d'or de la prévention",
-            "contenu": "1. Se laver les mains au savon.\n2. Laver soigneusement les fruits et légumes crus.\n3. Utiliser des latrines et éviter de déféquer à l'air libre.\n4. Protéger les aliments contre les mouches et la poussière."
+            "numero": "3.1",
+            "titre": "Les règles d’hygiène",
+            "contenu": [
+              "**À titre individuel** : se laver les mains à l’**eau et au savon** avant de manger et après être allé aux toilettes ; couper les ongles courts ; **laver soigneusement** les légumes et les fruits à l’eau propre, ou les faire cuire ; protéger les aliments des mouches et de la poussière ; ne pas jouer pieds nus dans un sol souillé par des excréments.",
+              "**À titre collectif** : construire et utiliser des **latrines propres**, ne pas faire ses besoins à l’air libre, ne pas arroser les légumes avec des eaux usées non traitées, protéger les puits. Dans plusieurs écoles du Sénégal, des campagnes de **déparasitage** sont organisées par les agents de santé, mais elles ne remplacent pas l’hygiène : sans propreté, les enfants se réinfestent. Un enfant déparasité qui continue à manger des légumes mal lavés peut avoir de nouveaux vers quelques mois plus tard.",
+              "La prévention a aussi un coût très faible comparé à celui des soins : un morceau de savon, un seau d’eau propre et quelques minutes de lavage des mains protègent toute une famille. C’est pourquoi l’éducation à l’hygiène est une priorité à l’école comme à la maison.",
+              "Un élève de Dakar peut agir autour de lui : installer un point de lavage des mains avec du savon à l’entrée du réfectoire, expliquer à ses camarades pourquoi il faut se laver les mains, et signaler les latrines endommagées."
+            ],
+            "attention": "Méthode et pièges fréquents : pour proposer une mesure de prévention, vise toujours une étape du cycle (le sol souillé, l’ingestion des œufs). Ne dis pas « il faut tuer les vers avec des produits » : le médicament est réservé au traitement et se prend sur prescription. Et ne confonds pas un moyen de prévention (le savon, les latrines) avec un traitement (le médicament)."
           }
         ]
       }
@@ -164625,203 +165502,303 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Définitions des termes clés",
-        "enonce": "Définis les mots ou groupes de mots suivants : Ascaris, infestation, cycle de développement, parasite, symptôme.",
+        "titre": "Vrai ou faux",
+        "enonce": "Écris V ou F et corrige les phrases fausses : 1) L’ascaris est un ver de terre. 2) Les œufs d’ascaris éclosent dans l’intestin de l’homme. 3) L’ascaridiase est une maladie du péril fécal. 4) On soigne l’ascaridiase en prenant n’importe quel médicament.",
         "corrige_etapes": [
-          "Ascaris : Ver rond parasite de l'intestin grêle de l'homme.",
-          "Infestation : Pénétration et développement de parasites à l'intérieur d'un organisme vivant.",
-          "Cycle de développement : Ensemble des étapes successives par lesquelles passe un organisme depuis l'œuf jusqu'à l'adulte capable de se reproduire.",
-          "Parasite : Organisme vivant qui vit aux dépens d'un autre organisme appelé hôte.",
-          "Symptôme : Manifestation clinique ou signe apparent (toux, douleur, nausée) traduisant l'existence d'une maladie."
-        ],
-        "necessite_schema": false
-      },
-      {
-        "numero": 2,
-        "type": "Application",
-        "titre": "Vrai ou Faux",
-        "enonce": "Recopie le numéro de chacune de ces affirmations puis écris V si elle est juste ou F si elle est fausse : 1- L'ascaris est un ver de terre. 2- Les œufs d'ascaris éclosent dans l'intestin de l'homme. 3- L'ascaridiose est une maladie du péril fécal. 4- Le péril fécal est un groupe de maladies transmises par les excréments, les vomissements ou par les urines.",
-        "corrige_etapes": [
-          "1- F (L'ascaris est un ver parasite intestinal, non un ver de terre).",
-          "2- V (Les œufs ingérés éclosent effectivement dans l'intestin grêle de l'homme).",
-          "3- V (L'ascaridiose se transmet par l'intermédiaire de matières fécales contaminées).",
-          "4- V (Définition exacte du péril fécal)."
-        ],
-        "necessite_schema": false
-      },
-      {
-        "numero": 3,
-        "type": "Application",
-        "titre": "Association de termes et de définitions",
-        "enonce": "Associe chaque chiffre de la colonne A à la lettre correspondante de la colonne B. Colonne A : 1. Infestation, 2. Ascaris, 3. Hôte intermédiaire, 4. Embryons, 5. Ascaridiose. Colonne B : a. Infestation par les ascaris, b. Ver intestinal rond spécifique à l'homme, c. Pénétration dans l'organisme de parasites, d. Animal par qui passe nécessairement le parasite avant d'infester l'homme, e. Œuf au début de son développement.",
-        "corrige_etapes": [
-          "1 - c (Infestation : Pénétration dans l'organisme de parasites)",
-          "2 - b (Ascaris : Ver intestinal rond spécifique à l'homme)",
-          "3 - d (Hôte intermédiaire : Animal par qui passe nécessairement le parasite avant d'infester l'homme)",
-          "4 - e (Embryons : Œuf au début de son développement)",
-          "5 - a (Ascaridiose : Infestation par les ascaris)"
-        ],
-        "necessite_schema": false
-      },
-      {
-        "numero": 4,
-        "type": "Approfondissement",
-        "titre": "Analyse de texte et relevé des symptômes",
-        "enonce": "Un enfant présente des accès de toux, de l'affaiblissement, un amaigrissement, des nausées, des vomissements, des ballonnements, des douleurs abdominales, des diarrhées et un manque d'appétit. L'examen des selles révèle des œufs d'ascaris. Relève dans ce texte les mots ou expressions correspondant aux symptômes de l'ascaridiose.",
-        "corrige_etapes": [
-          "Identifier les manifestations cliniques décrites dans le texte.",
-          "Relever : accès de toux, affaiblissement, amaigrissement, nausées, vomissements, ballonnements, douleurs abdominales, diarrhées, manque d'appétit."
-        ],
-        "necessite_schema": false
-      },
-      {
-        "numero": 5,
-        "type": "Sujet_Examen",
-        "titre": "Schématisation du cycle de développement de l'ascaridiose",
-        "enonce": "À partir des informations du cours sur l'ascaridiase (pontes des œufs, dissémination par le sol, ingestion par l'homme, éclosion et migration larvaire dans l'intestin, les poumons et retour dans l'intestin grêle sous forme de ver adulte), réalise un schéma légendé illustrant le cycle de développement du parasite.",
-        "corrige_etapes": [
-          "1. Dessiner l'homme hébergeant l'ascaris adulte dans l'intestin grêle.",
-          "2. Indiquer le rejet des œufs par les selles dans l'environnement (sol, eaux).",
-          "3. Représenter la contamination par ingestion d'aliments souillés ou de mains sales.",
-          "4. Illustrer l'éclosion dans l'intestin et la migration vers les poumons (toux) puis le retour dans l'intestin grêle pour devenir adulte."
-        ],
-        "necessite_schema": true,
-        "description_schema": "Schéma circulaire ou en étapes montrant l'ascaris adulte dans l'intestin humain, le rejet des œufs par les selles sur le sol, la contamination par l'eau ou les aliments souillés, et la migration interne (intestin-poumons-intestin)."
-      },
-      {
-        "numero": 6,
-        "type": "Approfondissement",
-        "titre": "Les vers d'une école de Tambacounda",
-        "enonce": "Dans une école de Tambacounda, plusieurs enfants se plaignent de maux de ventre et sont fatigués. Un infirmier découvre chez eux des ascaris dans les selles. Il remarque que les enfants jouent à terre, mangent sans se laver les mains et que les légumes du jardin scolaire sont arrosés avec de l'eau qui a été souillée par des excréments.\n1) De quelle maladie souffrent ces enfants ? Quel est le parasite responsable ?\n2) Explique comment les œufs d'ascaris peuvent arriver dans l'intestin d'un enfant.\n3) Propose trois mesures de prévention pour l'école.",
-        "corrige_etapes": [
-          "1) Ils souffrent d'ascaridiase, maladie causée par l'ascaris, un ver rond parasite de l'intestin grêle.",
-          "2) Les œufs, rejetés avec les selles d'une personne infestée, souillent le sol, l'eau et les légumes. L'enfant les avale avec des mains sales ou des aliments mal lavés : c'est le péril fécal.",
-          "3) Se laver les mains avant de manger et après les toilettes ; laver soigneusement les légumes ; utiliser des latrines propres et éviter de souiller le sol et l'eau d'arrosage. Un traitement contre les vers peut aussi être proposé par le centre de santé."
+          "1) Faux : l’ascaris est un ver parasite de l’intestin humain, pas un ver de terre qui vit dans le sol.",
+          "2) Vrai : les œufs avalés éclosent dans l’intestin grêle. 3) Vrai : la maladie se transmet par des œufs présents dans les excréments.",
+          "4) Faux : on prend un antiparasitaire prescrit par un agent de santé après un examen des selles."
         ],
         "necessite_schema": false,
         "description_schema": ""
       },
       {
-        "numero": 7,
-        "type": "Approfondissement",
-        "titre": "Laver les légumes et les mains avant de manger",
-        "enonce": "Mariama achète des légumes frais au marché. Sa grand-mère lui dit de les laver soigneusement à l'eau propre, et de se laver les mains avec du savon avant de manger. Elle explique que l'ascaridiase est causée par un ver parasite, l'ascaris, dont les œufs se trouvent dans la terre et sur les mains ou les aliments souillés. Une femelle ascaris peut pondre environ $200\\,000$ œufs par jour (valeur arrondie).\n1) Comment une personne s'infecte-t-elle par l'ascaridiase ?\n2) Calcule le nombre d'œufs pondus par une femelle en $10$ jours.\n3) Pourquoi les œufs se retrouvent-ils dans le sol ?\n4) Cite trois mesures pour éviter cette maladie.",
+        "numero": 2,
+        "type": "Application",
+        "titre": "Relever les symptômes",
+        "enonce": "Un enfant présente des accès de toux, un amaigrissement, des nausées, des vomissements, des ballonnements, des douleurs au ventre et un manque d’appétit. L’examen des selles montre des œufs d’ascaris. Relève les symptômes et indique ce qui prouve la maladie.",
         "corrige_etapes": [
-          "1) En avalant des œufs d'ascaris : avec des mains sales, des légumes ou des fruits mal lavés, ou de l'eau souillée.",
-          "2) $200\\,000 \\times 10 = 2\\,000\\,000$ d'œufs en $10$ jours.",
-          "3) Les œufs sont rejetés avec les selles des personnes malades. Si elles font leurs besoins à l'air libre, les œufs contaminent le sol, puis l'eau et les légumes.",
-          "4) Se laver les mains avec du savon avant de manger et après les toilettes ; laver les légumes et les fruits à l'eau propre ; utiliser des latrines ; boire de l'eau saine ; se faire soigner et déparasiter les enfants.",
-          "Conclusion : l'hygiène des mains, des aliments et des toilettes protège contre l'ascaridiase."
+          "Les symptômes sont la toux, l’amaigrissement, les nausées, les vomissements, les ballonnements, les douleurs abdominales et le manque d’appétit.",
+          "Ce qui prouve la maladie est l’examen des selles, qui révèle les œufs d’ascaris.",
+          "Les symptômes seuls ne suffisent pas, car d’autres maladies donnent des signes semblables."
         ],
-        "necessite_schema": false
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Association",
+        "enonce": "Associe chaque terme à sa définition : 1) infestation, 2) ascaris, 3) péril fécal, 4) hôte. a) ver rond parasite de l’intestin ; b) être vivant qui héberge un parasite ; c) maladies transmises par les excréments ; d) pénétration d’un parasite dans l’organisme.",
+        "corrige_etapes": [
+          "1) infestation : d, la pénétration d’un parasite dans l’organisme.",
+          "2) ascaris : a, le ver rond parasite de l’intestin ; 3) péril fécal : c, les maladies transmises par les excréments.",
+          "4) hôte : b, l’être vivant qui héberge le parasite, ici l’être humain."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Une école de Tambacounda",
+        "enonce": "Dans une école de Tambacounda, plusieurs enfants ont mal au ventre et sont fatigués. L’infirmier trouve des ascaris dans leurs selles. Il remarque que les enfants jouent par terre, mangent sans se laver les mains et que les légumes du jardin scolaire sont arrosés avec de l’eau souillée par des excréments. a) De quelle maladie s’agit-il ? b) Explique comment les œufs arrivent dans l’intestin. c) Propose trois mesures de prévention.",
+        "corrige_etapes": [
+          "a) Il s’agit de l’ascaridiase, causée par un ver parasite, l’ascaris.",
+          "b) Les œufs, présents dans le sol et sur les légumes arrosés avec de l’eau souillée, sont avalés par les enfants avec leurs mains sales ou leurs aliments.",
+          "c) Installer un point de lavage des mains avec du savon, laver les légumes à l’eau propre et ne plus utiliser d’eau souillée pour l’arrosage, utiliser des latrines propres."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Les œufs d’une femelle",
+        "enonce": "Mariama achète des légumes au marché de Rufisque. Sa grand-mère lui dit de les laver à l’eau propre et de se laver les mains au savon avant de manger. Une femelle ascaris pond environ $200\\,000$ œufs par jour (valeur arrondie). a) Calcule le nombre d’œufs pondus en $10$ jours. b) Pourquoi les œufs se retrouvent-ils dans le sol ? c) Quel lien y a-t-il avec les conseils de la grand-mère ?",
+        "corrige_etapes": [
+          "a) $200\\,000 \\times 10 = 2\\,000\\,000$ œufs en dix jours.",
+          "b) Les œufs sont rejetés avec les selles ; si on fait ses besoins à l’air libre, ils tombent dans le sol, puis les pluies les dispersent.",
+          "c) Laver les légumes et les mains élimine les œufs avant qu’ils soient avalés : on coupe ainsi le cycle."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Le cycle de l’ascaris",
+        "enonce": "Sujet : lors d’une séance de sensibilisation, une infirmière de Louga présente l’ascaridiase. a) Décris le trajet d’un œuf d’ascaris avalé jusqu’au ver adulte. b) À quelle étape la toux apparaît-elle ? c) Pourquoi dit-on que l’ascaridiase est une maladie du péril fécal ? d) Propose quatre mesures de prévention.",
+        "corrige_etapes": [
+          "a) L’œuf avalé éclot dans l’intestin grêle ; la larve passe dans le sang, gagne les poumons, remonte par la trachée, est avalée et revient dans l’intestin où elle devient un ver adulte.",
+          "b) La toux apparaît quand les larves traversent les poumons.",
+          "c) Les œufs sont rejetés avec les excréments et contaminent le sol, l’eau et les aliments : la maladie vient de matières fécales.",
+          "d) Se laver les mains au savon, laver ou cuire les légumes, utiliser des latrines, protéger les aliments des mouches."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
       {
-        "question": "Quel est l'agent responsable de l'ascaridiase ?",
+        "question": "L’ascaridiase est causée par :",
         "options": [
-          "Le plasmodium",
-          "L'ascaris",
-          "Le ténia",
-          "L'amibe"
+          "un ver parasite, l’ascaris",
+          "un virus",
+          "un moustique",
+          "une bactérie"
         ],
-        "correctIndex": 1,
-        "explanation": "L'ascaridiose est causée par l'ascaris (Ascaris lumbricoides), un ver rond parasite."
+        "correctIndex": 0,
+        "explanation": "L’ascaris vit dans l’intestin grêle."
       },
       {
-        "question": "Où se développent principalement les vers adultes d'ascaris chez l'homme ?",
+        "question": "L’ascaris vit dans :",
         "options": [
-          "Dans l'estomac",
-          "Dans l'intestin grêle",
-          "Dans le foie",
-          "Dans les poumons"
+          "l’intestin grêle de l’homme",
+          "le sol humide",
+          "l’eau de mer",
+          "les feuilles"
         ],
-        "correctIndex": 1,
-        "explanation": "L'ascaris adulte vit et se reproduit dans l'intestin grêle de l'homme."
+        "correctIndex": 0,
+        "explanation": "C’est un parasite strict de l’être humain."
       },
       {
-        "question": "Quel organe les larves d'ascaris traversent-elles lors de leur migration dans le corps humain ?",
+        "question": "Un symptôme de l’ascaridiase est :",
         "options": [
-          "Le cœur uniquement",
-          "Les poumons",
-          "Les reins",
-          "Le cerveau"
+          "les douleurs au ventre",
+          "la fièvre jaune",
+          "la perte de cheveux",
+          "les boutons sur la peau seulement"
         ],
-        "correctIndex": 1,
-        "explanation": "Après l'éclosion dans l'intestin, les larves migrent par les vaisseaux sanguins et passent par les poumons (capillaires pulmonaires et bronchioles)."
+        "correctIndex": 0,
+        "explanation": "Avec nausées et amaigrissement."
       },
       {
-        "question": "À quel groupe de maladies appartient l'ascaridiase ?",
+        "question": "L’examen qui confirme la maladie est :",
         "options": [
-          "Les maladies vectorielles",
-          "Les maladies du péril fécal",
-          "Les maladies respiratoires",
-          "Les maladies génétiques"
+          "l’examen des selles",
+          "une radiographie du pied",
+          "une prise de poids",
+          "un test de vue"
         ],
-        "correctIndex": 1,
-        "explanation": "L'ascaridiase est transmise par l'intermédiaire des excréments, ce qui en fait une maladie du péril fécal."
+        "correctIndex": 0,
+        "explanation": "On y voit les œufs d’ascaris."
       },
       {
-        "question": "Quelle mesure préventive est efficace contre l'ascaridiase ?",
+        "question": "Le péril fécal désigne :",
         "options": [
-          "Dormir sous une moustiquaire",
-          "Se laver les mains au savon et laver les légumes crus",
-          "Vacciner tous les animaux domestiques",
-          "Éviter les piqûres d'insectes"
+          "les maladies transmises par les excréments",
+          "le danger des moustiques",
+          "les maladies du poumon",
+          "les maladies de la peau"
         ],
-        "correctIndex": 1,
-        "explanation": "Le lavage des mains au savon et le lavage soigneux des aliments crus empêchent l'ingestion des œufs d'ascaris."
+        "correctIndex": 0,
+        "explanation": "Ex. ascaridiase, choléra."
       },
       {
-        "question": "Comment confirme-t-on la présence d'ascaris chez un patient lors d'une consultation ?",
+        "question": "On s’infeste surtout :",
         "options": [
-          "Par une radiographie des os",
-          "Par un examen parasitologique des selles",
-          "Par une prise de tension artérielle",
-          "Par un examen de la vue"
+          "en avalant des œufs",
+          "en respirant des larves",
+          "par une piqûre",
+          "en nageant dans la mer"
         ],
-        "correctIndex": 1,
-        "explanation": "L'examen des selles révèle la présence d'œufs d'ascaris pondus par les femelles."
+        "correctIndex": 0,
+        "explanation": "La contamination est orale."
+      },
+      {
+        "question": "Où la toux apparaît-elle dans le cycle ?",
+        "options": [
+          "au passage des larves dans les poumons",
+          "à la ponte des œufs",
+          "au rejet des selles",
+          "à l’ingestion de l’eau"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les larves traversent les poumons."
+      },
+      {
+        "question": "Une femelle d’ascaris pond environ :",
+        "options": [
+          "$200\\,000$ œufs par jour",
+          "$2$ œufs par jour",
+          "$20$ œufs par an",
+          "aucun œuf"
+        ],
+        "correctIndex": 0,
+        "explanation": "D’où la forte contamination du sol."
+      },
+      {
+        "question": "Pour prévenir la maladie, on :",
+        "options": [
+          "se lave les mains au savon",
+          "marche pieds nus partout",
+          "boit l’eau des flaques",
+          "mange sans laver les légumes"
+        ],
+        "correctIndex": 0,
+        "explanation": "On coupe le cycle à l’ingestion."
+      },
+      {
+        "question": "Les latrines servent à :",
+        "options": [
+          "éviter de répandre les œufs dans le sol",
+          "chauffer l’eau",
+          "cultiver des légumes",
+          "attirer les mouches"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les excréments sont isolés."
+      },
+      {
+        "question": "Le déparasitage doit être :",
+        "options": [
+          "prescrit par un agent de santé",
+          "pris au hasard",
+          "remplacé par du sucre",
+          "évité"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il complète l’hygiène sans la remplacer."
       }
     ],
     "fiche_memo": [
-      "L'ascaridiase est une parasitose intestinale due à l'ascaris (ver rond).",
-      "Les symptômes incluent des toux (lors du passage pulmonaire), des troubles digestifs (nausées, vomissements, douleurs) et un affaiblissement général.",
-      "La transmission est liée au péril fécal par l'ingestion d'œufs présents sur des aliments souillés ou par des mains sales.",
-      "Le cycle comprend une phase d'ingestion, une éclosion intestinale, une migration par les poumons puis un retour dans l'intestin grêle.",
-      "La prévention repose sur l'hygiène corporelle (lavage des mains au savon), le lavage des aliments crus et l'utilisation correcte de latrines."
+      "Ascaridiase : maladie due à l’ascaris, ver rond parasite de l’intestin grêle.",
+      "Symptômes : toux, fatigue, amaigrissement, nausées, douleurs abdominales, manque d’appétit.",
+      "Diagnostic : examen des selles qui révèle les œufs.",
+      "Transmission : péril fécal ; on avale des œufs avec des mains sales ou des légumes souillés.",
+      "Cycle : ingestion, éclosion, migration par le sang et les poumons, retour à l’intestin, ver adulte, ponte.",
+      "Prévention : lavage des mains au savon, légumes lavés ou cuits, latrines, protection des aliments."
     ],
     "lexique": [
       {
         "terme": "Ascaris",
-        "definition": "Ver rond parasite de l'intestin grêle de l'homme."
+        "definition": "Ver rond parasite de l’intestin grêle de l’être humain."
       },
       {
-        "terme": "Ascaridiase",
-        "definition": "Maladie parasitaire provoquée par la présence d'ascaris dans l'organisme."
+        "terme": "Parasite",
+        "definition": "Être vivant qui vit aux dépens d’un autre."
       },
       {
-        "terme": "Infestation",
-        "definition": "Pénétration et développement de parasites dans l'organisme."
+        "terme": "Hôte",
+        "definition": "Être vivant qui héberge un parasite."
       },
       {
         "terme": "Péril fécal",
-        "definition": "Ensemble de maladies transmises par l'intermédiaire des excréments, des vomissements ou des urines."
+        "definition": "Ensemble des maladies transmises par les excréments."
       },
       {
-        "terme": "Symptôme",
-        "definition": "Signe clinique apparent d'une maladie."
+        "terme": "Infestation",
+        "definition": "Pénétration d’un parasite dans l’organisme."
+      },
+      {
+        "terme": "Cycle de développement",
+        "definition": "Suite des étapes de la vie d’un être vivant."
       },
       {
         "terme": "Prophylaxie",
-        "definition": "Ensemble des mesures destinées à prévenir l'apparition ou la propagation d'une maladie."
+        "definition": "Ensemble des mesures qui préviennent une maladie."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que l’ascaris ?",
+        "back": "Un ver rond parasite de l’intestin grêle de l’homme."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que le péril fécal ?",
+        "back": "Les maladies transmises par les excréments."
+      },
+      {
+        "tag": "Liste",
+        "front": "Symptômes de l’ascaridiase ?",
+        "back": "Toux, fatigue, nausées, douleurs au ventre, amaigrissement."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment confirme-t-on la maladie ?",
+        "back": "Par l’examen des selles qui montre les œufs."
+      },
+      {
+        "tag": "Liste",
+        "front": "Étapes du cycle chez l’homme ?",
+        "back": "Éclosion, migration par le sang et les poumons, retour à l’intestin, ver adulte."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment prévenir l’ascaridiase ?",
+        "back": "Hygiène des mains, légumes lavés, latrines."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
     },
-    "partie": "SCIENCES DE LA VIE",
-    "resume_court": "Etude de l'ascaridiase, maladie parasitaire due à l'ascaris : manifestations cliniques, mode de transmission par le péril fécal, cycle de développement et mesures de prévention."
+    "partie": "Partie 5 : Thème 5, Les agressions contre l’Homme",
+    "resume_court": "Reconnaître les symptômes de l’ascaridiase, identifier l’ascaris, décrire son mode de transmission et son cycle de développement dans l’organisme, puis proposer des mesures de prévention liées à l’hygiène et au péril fécal.",
+    "schemas": [
+      {
+        "id": "6s-10-ascaris",
+        "titre": "Schéma : cycle de l’ascaris et prévention",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 350\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de l’ascaridiase : cycle de l’ascaris (ver adulte dans l’intestin, ponte, œufs rejetés avec les selles, sol souillé, ingestion par les mains ou les aliments, éclosion, migration par le sang et les poumons, retour dans l’intestin) et mesures de prévention\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"350\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">L’ascaridiase : le cycle de l’ascaris</text>\n  <rect x=\"20\" y=\"40\" width=\"150\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"95\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1. Ver adulte</text><text x=\"95\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">intestin grêle</text><text x=\"95\" y=\"99\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">pond des œufs</text>\n  <line x1=\"172\" y1=\"75\" x2=\"188\" y2=\"75\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"188,67 202,75 188,83\" fill=\"#0F172A\"/>\n  <rect x=\"204\" y=\"40\" width=\"150\" height=\"70\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"279\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">2. Œufs rejetés</text><text x=\"279\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">avec les selles</text><text x=\"279\" y=\"99\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">dans la nature</text>\n  <line x1=\"356\" y1=\"75\" x2=\"372\" y2=\"75\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"372,67 386,75 372,83\" fill=\"#0F172A\"/>\n  <rect x=\"388\" y=\"40\" width=\"150\" height=\"70\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"463\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">3. Sol et eau</text><text x=\"463\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">souillés par les œufs</text><text x=\"463\" y=\"99\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">péril fécal</text>\n  <line x1=\"540\" y1=\"75\" x2=\"552\" y2=\"75\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"552,67 566,75 552,83\" fill=\"#0F172A\"/>\n  <rect x=\"568\" y=\"40\" width=\"132\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"634\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">4. Ingestion</text><text x=\"634\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">mains sales, légumes</text><text x=\"634\" y=\"99\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">crus non lavés</text>\n  <text x=\"360\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">suite du cycle dans l’organisme</text>\n  <rect x=\"20\" y=\"150\" width=\"215\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"127\" y=\"174\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">5. Éclosion</text><text x=\"127\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">la larve sort de l’œuf</text><text x=\"127\" y=\"209\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">dans l’intestin</text>\n  <line x1=\"237\" y1=\"185\" x2=\"248\" y2=\"185\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"248,177 262,185 248,193\" fill=\"#0F172A\"/>\n  <rect x=\"264\" y=\"150\" width=\"215\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"371\" y=\"174\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">6. Migration</text><text x=\"371\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">sang puis poumons</text><text x=\"371\" y=\"209\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">toux, fatigue</text>\n  <line x1=\"481\" y1=\"185\" x2=\"492\" y2=\"185\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"492,177 506,185 492,193\" fill=\"#0F172A\"/>\n  <rect x=\"508\" y=\"150\" width=\"192\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"604\" y=\"174\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">7. Retour à l’intestin</text><text x=\"604\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">devient ver adulte</text><text x=\"604\" y=\"209\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">nausées, douleurs</text>\n  <text x=\"360\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Prévention : couper le cycle</text>\n  <rect x=\"20\" y=\"262\" width=\"160\" height=\"62\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"100\" y=\"286\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Mains lavées</text><text x=\"100\" y=\"305\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">eau et savon</text>\n  <rect x=\"196\" y=\"262\" width=\"160\" height=\"62\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"276\" y=\"286\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Légumes lavés</text><text x=\"276\" y=\"305\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">ou cuits</text>\n  <rect x=\"372\" y=\"262\" width=\"160\" height=\"62\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"452\" y=\"286\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Latrines</text><text x=\"452\" y=\"305\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pas de selles à l’air libre</text>\n  <rect x=\"548\" y=\"262\" width=\"152\" height=\"62\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"624\" y=\"286\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Déparasitage</text><text x=\"624\" y=\"305\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">prescrit par un agent de santé</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Le ver adulte pond des œufs qui sont rejetés avec les selles."
+          },
+          {
+            "num": 2,
+            "label": "Les œufs souillent le sol ; on les avale avec des mains sales ou des légumes mal lavés."
+          },
+          {
+            "num": 3,
+            "label": "La larve migre par le sang et les poumons avant de revenir dans l’intestin."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "6eme-svt-11-le-cholera",
@@ -164830,131 +165807,262 @@ export const GENERATED_CHAPTERS_RAW = [
     "matiere": "svt",
     "numero_chapitre": 11,
     "titre_chapitre": "Le choléra",
-    "duree_heures": 4,
+    "duree_heures": 8,
     "objectifs_pedagogiques": [
-      "Recenser les manifestations du choléra à partir de discussions et de situations cliniques",
-      "Faire une synthèse rigoureuse des manifestations cliniques de la maladie",
-      "Identifier l'agent pathogène responsable du choléra à partir de documents iconographiques et historiques",
-      "Découvrir le mode de transmission de l'agent pathogène dans l'environnement",
-      "Proposer des moyens de prévention efficaces et adaptés contre le choléra",
-      "Concevoir et présenter des outils de sensibilisation communautaire"
+      "Reconnaître les symptômes du choléra et son agent pathogène.",
+      "Expliquer la transmission et les facteurs de propagation.",
+      "Lire et interpréter un diagramme de cas par mois.",
+      "Proposer des mesures de prévention et connaître les premiers gestes."
     ],
     "prerequis": [
-      "Notion de microbe et de contamination microbienne",
-      "Règles d'hygiène de base (lavage des mains, salubrité de l'eau)",
-      "Observation d'un tableau de données et construction de graphiques simples"
+      "Savoir ce qu’est une bactérie.",
+      "Connaître le péril fécal."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Par quoi le choléra est-il causé ?",
+        "options": [
+          "une bactérie en forme de virgule",
+          "un moustique",
+          "un ver",
+          "un champignon"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est le vibrion cholérique."
+      },
+      {
+        "question": "Quel est le danger principal du choléra ?",
+        "options": [
+          "la déshydratation",
+          "la fracture",
+          "la vue",
+          "l’oreille"
+        ],
+        "correctIndex": 0,
+        "explanation": "La diarrhée fait perdre beaucoup d’eau."
+      },
+      {
+        "question": "Quel geste évite le choléra ?",
+        "options": [
+          "boire de l’eau potable ou bouillie",
+          "boire l’eau de la flaque",
+          "manger avec les mains sales",
+          "marcher pieds nus"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’eau est le principal vecteur."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Manifestations cliniques et agent pathogène du choléra",
-        "explication_complete": [
-          "Le choléra est une affection diarrhéique épidémique redoutable qui sévit particulièrement dans les zones où l'accès à l'eau potable et à l'assainissement fait défaut, comme cela est souvent observé lors des périodes d'hivernage ou après des inondations dans les banlieues urbaines de Dakar et d'autres régions du Sénégal. Cliniquement, la maladie se manifeste brutalement par des vomissements répétés et des diarrhées liquides abondantes, souvent comparées à de l'eau de riz. Ces symptômes s'accompagnent rapidement de crampes musculaires douloureuses, de maux de ventre intenses et d'une déshydratation aiguë qui, en l'absence de prise en charge médicale rapide, peut mener fatale à la mort.",
-          "L'agent causal de cette affection est une bactérie microscopique en forme de virgule, appelée scientifiquement *Vibrio cholerae* ou plus communément le vibrion cholérique ou bacille cholérique. Découvert notamment par l'anatomiste Filippo Pacini en 1854, ce micro-organisme pathogène se multiplie activement dans le tube digestif humain lorsqu'il est ingéré, sécrétant une toxine responsable des pertes hydro-électrolytiques massives caractéristiques de la pathologie."
+        "titre": "Reconnaître le choléra",
+        "introduction": [
+          "Après de fortes pluies, des quartiers de Pikine ou de la banlieue de Dakar sont parfois inondés. Les puits sont souillés et certains habitants tombent malades en quelques heures : diarrhée violente, vomissements, grande faiblesse. Les agents de santé craignent alors une épidémie de **choléra**."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Définition du choléra",
-            "contenu": "Le choléra est une toxi-infection intestinale aiguë hautement contagieuse, provoquée par une bactérie en forme de virgule nommée vibrion cholérique (*Vibrio cholerae*). Elle se manifeste par des vomissements et une diarrhée aqueuse massive entraînant une déshydratation rapide."
+            "numero": "1.1",
+            "titre": "Les symptômes et l’agent pathogène",
+            "contenu": [
+              "Le **choléra** est une maladie de l’intestin qui se déclare **brutalement**. Le malade a des **vomissements** répétés et des **diarrhées liquides** très abondantes, souvent comparées à de l’**eau de riz**. Il souffre de **crampes** musculaires et de maux de ventre. Comme il perd énormément d’eau et de sels minéraux, il se **déshydrate** : bouche sèche, yeux enfoncés, grande faiblesse. Sans soins rapides, la déshydratation peut entraîner la **mort**, surtout chez l’enfant.",
+              "La maladie est causée par une **bactérie** minuscule en forme de **virgule**, le **vibrion cholérique**. Elle se multiplie dans l’intestin et libère une substance toxique qui provoque la diarrhée. Une bactérie est un être unicellulaire : elle se multiplie par **scissiparité**, et très vite lorsque les conditions lui conviennent. Le choléra est **très contagieux** : il peut toucher beaucoup de personnes en peu de temps et devenir une **épidémie**. Le vibrion a été observé pour la première fois par l’anatomiste italien Filippo Pacini en 1854, puis décrit en détail par Robert Koch en 1883."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confonds pas le choléra, maladie bactérienne due à une eau ou des aliments souillés, avec le paludisme, maladie parasitaire transmise par un moustique. Dans un exercice, retiens trois indices : l’agent pathogène (bactérie, parasite, ver), le mode de transmission, et le signe dominant (diarrhée liquide pour le choléra, fièvre pour le paludisme).",
+            "tableau": {
+              "titre": "Trois maladies à ne pas confondre",
+              "headers": [
+                "Maladie",
+                "Agent pathogène",
+                "Transmission",
+                "Signe marquant"
+              ],
+              "rows": [
+                [
+                  "Paludisme",
+                  "parasite (Plasmodium)",
+                  "piqûre d’anophèle",
+                  "fièvre, frissons"
+                ],
+                [
+                  "Ascaridiase",
+                  "ver (ascaris)",
+                  "œufs avalés, péril fécal",
+                  "douleurs, toux, amaigrissement"
+                ],
+                [
+                  "Choléra",
+                  "bactérie (vibrion)",
+                  "eau et aliments souillés",
+                  "diarrhée liquide, déshydratation"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "6s-11-cholera"
+        ]
+      },
+      {
+        "titre": "Comment le choléra se propage",
+        "introduction": [
+          "Une épidémie ne naît pas par hasard : elle suit les chemins de l’eau, des mains et des aliments. Comprendre ces chemins permet de les couper."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Eau, mains et aliments souillés",
+            "contenu": [
+              "Le vibrion quitte le corps d’un malade avec ses **selles** et ses **vomissements**. S’ils contaminent une **source d’eau**, un puits, un marigot ou un seau, toute personne qui boit cette eau peut tomber malade. Les **mouches** transportent aussi les germes des excréments vers les aliments non couverts. Le lavage du linge d’un malade dans un réservoir d’eau potable, ou le fait de préparer à manger sans se laver les mains, propagent la maladie. C’est une maladie du **péril fécal**.",
+              "Certaines situations favorisent la propagation : les **inondations**, qui mélangent les eaux usées et l’eau des puits ; les **pannes de forage**, qui obligent les villageois à boire l’eau des marigots ; la saison des **pluies**, qui contamine les points d’eau ; le manque de **latrines** et les grands rassemblements sans eau potable. En 2005, une épidémie a touché des quartiers de la banlieue de Dakar.",
+              "Pendant une épidémie, les agents de santé **isolent** les malades dans un centre de traitement, **désinfectent** les objets et les sols souillés, surveillent l’eau des quartiers touchés et recherchent les personnes qui ont été en contact avec les malades. Les familles doivent, de leur côté, signaler très vite tout cas de diarrhée aiguë au poste de santé le plus proche."
+            ]
           },
           {
-            "type": "ATTENTION",
-            "titre": "Piège fréquent en évaluation",
-            "contenu": "Ne pas confondre le choléra, qui est une infection bactérienne hydrique provoquant une déshydratation fulminante par diarrhée liquide, avec le paludisme, qui est une maladie parasitaire transmise par les moustiques anophèles."
+            "numero": "2.2",
+            "titre": "Lire une courbe de cas",
+            "contenu": [
+              "Pour suivre une épidémie, les services de santé comptent les **malades chaque mois** et tracent un diagramme. Le diagramme du schéma indique le nombre de cas dans un centre de santé de la banlieue de Dakar : $0$ en janvier et février, $2$ en mars, $6$ en mai, $12$ en juillet, puis le maximum de $30$ cas en août et en septembre, avant la baisse jusqu’à $3$ cas en décembre. Le nombre total de cas dans l’année est $0+0+2+3+6+8+12+30+30+15+6+3 = 115$.",
+              "Pour lire un diagramme, on repère d’abord le **maximum** (août et septembre), puis on **explique** : ces mois correspondent à l’**hivernage**, avec des pluies, des inondations et des eaux contaminées. Après le pic, le nombre de cas diminue quand la saison sèche revient et que les mesures de prévention sont appliquées."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Part des mois de pic",
+                "enonce": "D’après le diagramme, quelle part des $115$ cas a été enregistrée en août et septembre ?",
+                "etapes": [
+                  "En août et septembre, il y a $30 + 30 = 60$ cas.",
+                  "La part est $\\dfrac{60}{115} \\approx 0{,}52$, soit environ $52\\ \\%$."
+                ],
+                "conclusion": "Plus de la moitié des cas se concentrent sur deux mois de la saison des pluies."
+              }
+            ]
           }
-        ],
-        "formules": []
+        ]
       },
       {
-        "titre": "2. Mode de transmission et facteurs de propagation",
-        "explication_complete": [
-          "La contamination par le vibrion cholérique se fait par voie digestive, le plus souvent par l'ingestion d'eau de boisson ou d'aliments souillés par les matières fécales ou les vomissements de personnes malades. Les inondations, les pannes de forages hydrauliques contraignant les populations à consommer l'eau stagnante des marigots, ainsi que le manque d'hygiène corporelle et vestimentaire (comme le lavage du linge de malades dans des réservoirs d'eau potable) constituent des facteurs majeurs de propagation des épidémies.",
-          "Les vecteurs mécaniques tels que les insectes (mouches) peuvent également transporter les germes pathogènes des dejections vers les aliments non protégés. L'analyse épidémiologique montre que la courbe des cas de contamination augmente fortement pendant la saison des pluies en raison de la contamination des nappes phréatiques et des points d'eau de surface."
+        "titre": "Se protéger et soigner",
+        "introduction": [
+          "La lutte contre le choléra associe une **prévention** rigoureuse et des **soins rapides**."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "METHODE",
-            "titre": "Analyse d'une contamination hydrique",
-            "contenu": "Pour identifier l'origine d'une épidémie de choléra dans un village ou un quartier, il faut analyser la source d'approvisionnement en eau (forage en panne, marigot contaminé), repérer les pratiques d'hygiène défectueuses et suivre l'évolution chronologique du nombre de malades dans le temps à l'aide de graphiques statistiques."
+            "numero": "3.1",
+            "titre": "Prévention et premiers gestes",
+            "contenu": [
+              "La prévention vise à couper la transmission. **Boire uniquement de l’eau potable** : eau du robinet ou de forage protégé, ou eau **bouillie** ou **traitée** à l’eau de Javel selon les consignes des agents de santé. **Se laver les mains** au savon avant de préparer les repas, avant de manger et après être allé aux latrines. **Cuire** les aliments, les manger chauds et **protéger** les aliments des mouches. **Utiliser des latrines** et assainir l’environnement en évacuant les eaux stagnantes et les ordures.",
+              "Si une personne a la diarrhée et vomit, on lui donne à boire des **sels de réhydratation orale (SRO)** dissous dans de l’eau propre, puis on la conduit **sans attendre** au centre de santé. Les SRO remplacent l’eau et les sels perdus et sauvent des vies. Les services de santé peuvent aussi proposer un **vaccin** dans les zones à risque, mais il ne remplace pas l’hygiène.",
+              "La **sensibilisation** est essentielle : exposés à l’école, causeries dans les quartiers, sketchs de théâtre, messages à la radio. Un élève peut expliquer à sa famille comment laver les mains, bouillir l’eau et protéger les aliments."
+            ],
+            "attention": "Méthode et pièges fréquents : les SRO sont un premier geste, pas un remède complet : on doit toujours conduire le malade au centre de santé. Ne donne jamais de médicaments au hasard. Et pour proposer des mesures, relie chaque geste à une étape de la transmission : eau, mains, aliments, selles.",
+            "tableau": {
+              "titre": "Gestes de prévention",
+              "headers": [
+                "Geste",
+                "Ce qu’il empêche"
+              ],
+              "rows": [
+                [
+                  "Eau bouillie ou traitée",
+                  "avaler le vibrion avec l’eau"
+                ],
+                [
+                  "Mains lavées au savon",
+                  "porter les germes à la bouche"
+                ],
+                [
+                  "Aliments cuits et protégés",
+                  "contamination par les mouches"
+                ],
+                [
+                  "Latrines utilisées",
+                  "souillure du sol et de l’eau"
+                ],
+                [
+                  "SRO et consultation",
+                  "mort par déshydratation"
+                ]
+              ]
+            }
           }
-        ],
-        "formules": []
-      },
-      {
-        "titre": "3. Mesures de prévention et de lutte contre le choléra",
-        "explication_complete": [
-          "La lutte contre le choléra repose sur des mesures préventives rigoureuses destinées à couper la chaîne de transmission du germe. Il est impératif de veiller à la potabilité de l'eau de consommation en la faisant bouillir ou en la chlorant, de se laver systématiquement les mains au savon avant les repas et après l'utilisation des latrines, et de protéger les aliments contre les mouches et les poussières.",
-          "En cas de survenue de la maladie, l'administration de Sels de Réhydratation Orale (SRO) constitue le premier geste vital pour compenser les pertes d'eau et de sels minéraux, en attendant l'évacuation sanitaire dans un centre de santé. La vaccination anticolérique peut également conférer une immunité temporaire, tandis que la sensibilisation communautaire à travers des exposés et des représentations théâtrales (sketchs) joue un rôle fondamental pour induire un changement de comportement durable au sein de la population."
-        ],
-        "encadres": [
-          {
-            "type": "REGLE",
-            "titre": "Règles d'or de prévention",
-            "contenu": "1. Boire uniquement de l'eau potable ou bouillie.\n2. Se laver les mains au savon régulièrement.\n3. Bien cuire les aliments et les consommer chauds.\n4. Assainir l'environnement et éliminer les eaux stagner."
-          }
-        ],
-        "formules": []
+        ]
       }
     ],
     "exercices": [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Mots croisés du choléra",
-        "enonce": "Recopie et complète la grille à l'aide des définitions suivantes :\n1 - Insectes pouvant transmettre le choléra.\n2 - On peut l'utiliser comme moyen préventif contre le choléra.\n3 - Liquides qui peuvent transmettre le choléra en cas de pollution.\n4 - Microbes responsables du choléra.",
+        "titre": "Texte à trous",
+        "enonce": "Complète avec : choléra, diarrhée, vomissements, vibrion, bacille cholérique. Le ... est une maladie qui se manifeste par de la ... et des ... . Elle est causée par un ... en forme de virgule, d’où son nom de ... .",
         "corrige_etapes": [
-          "Étape 1 : Identifier chaque terme à partir des définitions. 1 = Mouches ; 2 = Eau de javel (ou Vaccin) ; 3 = Eau ; 4 = Vibrions.",
-          "Étape 2 : Reporter les lettres dans les cases correspondantes de la grille en respectant le croisement des mots."
+          "Le choléra est une maladie qui se manifeste par de la diarrhée et des vomissements.",
+          "Elle est causée par un vibrion en forme de virgule, d’où son nom de bacille cholérique.",
+          "Le vibrion est une bactérie, et c’est la diarrhée liquide qui entraîne la déshydratation."
         ],
-        "necessite_schema": true,
-        "description_schema": "Schéma d'une grille de mots croisés comportant des cases horizontales et verticales numérotées de 1 à 4."
+        "necessite_schema": false,
+        "description_schema": ""
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Texte à trous",
-        "enonce": "Recopie et complète le texte avec les mots suivants : choléra ; diarrhée, vomissements, vibrion ; bacille cholérique.\nLe................................ est une maladie qui se manifeste par de la........................ et des........................ C'est une maladie causée par un........................ en forme de virgule, d'où son nom de........................",
+        "titre": "Mots et définitions",
+        "enonce": "Trouve les mots : 1) insectes qui peuvent transporter les germes vers les aliments ; 2) liquide que l’on peut boire s’il est bouilli ou traité ; 3) microbe responsable du choléra ; 4) geste d’hygiène à faire avant de manger.",
         "corrige_etapes": [
-          "Étape 1 : Analyser le contexte médical du texte.",
-          "Étape 2 : Placer les mots dans l'ordre logique : Le choléra est une maladie qui se manifeste par de la diarrhée et des vomissements. C'est une maladie causée par un vibrion en forme de virgule, d'où son nom de bacille cholérique."
+          "1) Les mouches transportent les germes des excréments vers les aliments non couverts.",
+          "2) L’eau, qu’il faut faire bouillir ou traiter pour la rendre potable ; 3) le vibrion cholérique, une bactérie en virgule.",
+          "4) Se laver les mains au savon avant de manger."
         ],
-        "necessite_schema": false
+        "necessite_schema": false,
+        "description_schema": ""
       },
       {
         "numero": 3,
-        "type": "Approfondissement",
-        "titre": "Étude épidémiologique mensuelle",
-        "enonce": "Le recensement de personnes atteintes de choléra dans un centre de santé de la banlieue de Dakar en 2005 a donné les résultats suivants :\n- Janvier : 0 | Février : 0 | Mars : 2 | Avril : 3 | Mai : 6 | Juin : 8 | Juillet : 12 | Août : 30 | Septembre : 30 | Octobre : 15 | Novembre : 6 | Décembre : 3.\n1. Trace la courbe représentant le nombre de personnes atteintes en fonction du temps (Échelle : 1 cm pour 1 mois ; 1 cm pour 3 personnes).\n2. Trouve le nombre de personnes atteintes en mai et en août.\n3. Explique l'augmentation du nombre de cas observés en août.",
+        "type": "Application",
+        "titre": "Premiers gestes",
+        "enonce": "Un enfant vomit et a des diarrhées liquides abondantes. Cite deux gestes à faire immédiatement et un geste à éviter.",
         "corrige_etapes": [
-          "Étape 1 : Tracer les axes du graphique en respectant scrupuleusement l'échelle demandée (abscisses : mois, ordonnées : nombre de cas).",
-          "Étape 2 : Placer les points correspondant à chaque mois et relier les points pour obtenir la courbe.",
-          "Étape 3 : Lire graphiquement ou dans le tableau : Mai = 6 personnes, Août = 30 personnes.",
-          "Étape 4 : Expliquer l'augmentation en août par la forte pluviométrie de l'hivernage favorisant la stagnation des eaux et la contamination des sources d'approvisionnement."
+          "Il faut lui donner à boire des sels de réhydratation orale dissous dans de l’eau propre.",
+          "Il faut le conduire sans attendre au centre de santé, car la déshydratation peut être mortelle.",
+          "Il faut éviter de lui donner des médicaments au hasard ou de l’eau non potable."
         ],
-        "necessite_schema": true,
-        "description_schema": "Graphique cartésien représentant une courbe épidémiologique avec en abscisse les mois de l'année et en ordonnée le nombre de malades."
+        "necessite_schema": false,
+        "description_schema": ""
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Analyse d'une situation de crise villageoise",
-        "enonce": "À cause d'un dérèglement du système de distribution d'eau suite à la panne de l'unique forage d'un village, les habitants boivent l'eau des marigots. Quelques jours après, des villageois vomissent, ont des diarrhées liquides abondantes, des crampes musculaires et une déshydratation.\n1. À partir des signes, indique la maladie dont souffrent les villageois.\n2. Quelle démarche proposes-tu à l'infirmier pour vérifier l'origine de cette maladie ?\n3. Des bactéries en forme de virgule ont été trouvées dans les selles des malades. Tire une conclusion.",
+        "type": "Approfondissement",
+        "titre": "Le forage du village en panne",
+        "enonce": "À cause de la panne du seul forage d’un village, les habitants boivent l’eau des marigots. Quelques jours plus tard, des villageois vomissent, ont des diarrhées liquides abondantes, des crampes et une déshydratation. a) De quelle maladie s’agit-il ? b) Quelle démarche l’infirmier peut-il proposer pour vérifier l’origine de la maladie ? c) Des bactéries en forme de virgule sont trouvées dans les selles : que conclure ?",
         "corrige_etapes": [
-          "Étape 1 : Identifier la maladie : il s'agit du choléra en raison des symptômes caractéristiques (diarrhée liquide abondante, vomissements, déshydratation).",
-          "Étape 2 : Proposer la démarche de l'infirmier : enquêter sur l'eau consommée (eau de marigot non potable), analyser l'eau et prélever des échantillons biologiques pour analyse.",
-          "Étape 3 : Tirer la conclusion : la présence de bactéries en forme de virgule (*Vibrio cholerae*) dans les selles confirme de manière certaine qu'il s'agit d'une épidémie de choléra d'origine hydrique."
+          "a) Les signes sont ceux du choléra : vomissements, diarrhée liquide abondante, crampes et déshydratation.",
+          "b) L’infirmier doit faire analyser les selles des malades et l’eau du marigot, puis comparer avec l’eau d’une source protégée.",
+          "c) Les bactéries en virgule sont des vibrions cholériques : la maladie est bien le choléra, et l’eau du marigot est probablement la source de contamination."
         ],
-        "necessite_schema": false
+        "necessite_schema": false,
+        "description_schema": ""
       },
       {
         "numero": 5,
         "type": "Approfondissement",
-        "titre": "Les inondations de Pikine et le choléra",
-        "enonce": "Après de fortes pluies, des quartiers de Pikine sont inondés. L'eau des puits est souillée et des habitants présentent des diarrhées violentes et une déshydratation. Un centre de santé suspecte une épidémie de choléra.\n1) Quel est l'agent pathogène du choléra ? Comment se transmet-il ?\n2) Pourquoi une diarrhée violente est-elle dangereuse, surtout chez un enfant ?\n3) Propose trois mesures pour limiter la propagation de la maladie dans le quartier.",
+        "titre": "Étudier le diagramme",
+        "enonce": "Le nombre de cas dans un centre de santé de la banlieue de Dakar est : janvier $0$, février $0$, mars $2$, avril $3$, mai $6$, juin $8$, juillet $12$, août $30$, septembre $30$, octobre $15$, novembre $6$, décembre $3$. a) Calcule le nombre total de cas. b) Quels sont les mois du maximum ? c) Explique l’augmentation en août.",
         "corrige_etapes": [
-          "1) L'agent pathogène est une bactérie, le vibrion cholérique. Il se transmet par l'eau ou les aliments souillés par des excréments de personnes malades, ou par les mains sales.",
-          "2) Elle fait perdre beaucoup d'eau et de sels minéraux à l'organisme : c'est la déshydratation, qui peut être mortelle si elle n'est pas traitée rapidement. On donne alors des sels de réhydratation orale (SRO) en attendant les soins.",
-          "3) Traiter l'eau avant de la boire (eau de Javel, ébullition) ; se laver les mains avec du savon ; éviter de déféquer à l'air libre et utiliser des latrines ; amener rapidement un malade au centre de santé."
+          "a) $0+0+2+3+6+8+12+30+30+15+6+3 = 115$ cas dans l’année.",
+          "b) Le maximum est de $30$ cas, en août et en septembre.",
+          "c) Août est en pleine saison des pluies : les inondations mélangent les eaux usées et l’eau des puits, ce qui favorise la contamination."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Les inondations de Pikine",
+        "enonce": "Sujet : après de fortes pluies, des quartiers de Pikine sont inondés ; l’eau des puits est souillée et des habitants présentent des diarrhées violentes et une déshydratation. Un centre de santé suspecte le choléra. a) Quel est l’agent pathogène et comment se transmet-il ? b) Pourquoi une diarrhée violente est-elle dangereuse chez un enfant ? c) Propose trois mesures pour limiter la propagation dans le quartier. d) En quoi la comparaison avec le paludisme montre-t-elle que les mesures sont différentes ?",
+        "corrige_etapes": [
+          "a) L’agent pathogène est le vibrion cholérique, une bactérie ; il se transmet par l’eau et les aliments souillés par les selles et les vomissements.",
+          "b) L’enfant perd beaucoup d’eau et de sels minéraux et se déshydrate vite ; sans soins, il peut mourir.",
+          "c) Traiter ou faire bouillir l’eau avant de la boire, se laver les mains au savon et utiliser les latrines, conduire vite les malades au centre de santé avec des SRO.",
+          "d) Le paludisme se combat par la moustiquaire et la suppression des gîtes larvaires, car il se transmet par un moustique ; le choléra se combat par l’hygiène de l’eau et des mains."
         ],
         "necessite_schema": false,
         "description_schema": ""
@@ -164962,111 +166070,224 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "quiz": [
       {
-        "question": "Quel est l'agent pathogène responsable du choléra ?",
+        "question": "L’agent du choléra est :",
         "options": [
-          "Un virus respiratoire",
-          "Un moustique anophèle",
-          "Une bactérie en forme de virgule",
-          "Un champignon microscopique"
-        ],
-        "correctIndex": 2,
-        "explanation": "Le choléra est causé par une bactérie en forme de virgule appelée vibrion cholérique (Vibrio cholerae)."
-      },
-      {
-        "question": "Quel est le principal mode de transmission du choléra ?",
-        "options": [
-          "Par piqûre d'insecte",
-          "Par voie cutanée lors de la baignade",
-          "Par l'ingestion d'eau ou d'aliments souillés",
-          "Par voie aérienne en respirant près d'un malade"
-        ],
-        "correctIndex": 2,
-        "explanation": "Le choléra est une maladie à transmission hydrique et féco-orale, contractée en ingérant de l'eau ou des aliments contaminés."
-      },
-      {
-        "question": "Quels sont les symptômes majeurs du choléra ?",
-        "options": [
-          "Toux et fièvre jaune",
-          "Diarrhée liquide abondante et vomissements",
-          "Paralysie des membres inférieurs",
-          "Eruptions cutanées et boutons"
-        ],
-        "correctIndex": 1,
-        "explanation": "Le choléra se manifeste brutalement par des vomissements et des diarrhées aqueuses massives entraînant une déshydratation."
-      },
-      {
-        "question": "Quel geste d'urgence faut-il réaliser en premier face à un malade du choléra ?",
-        "options": [
-          "Administrer des Sels de Réhydratation Orale (SRO)",
-          "Isoler le malade dans le noir sans boire",
-          "Lui donner des antibiotiques sans avis médical",
-          "Attendre la fin de l'épidémie"
+          "une bactérie, le vibrion cholérique",
+          "un parasite, le Plasmodium",
+          "un ver, l’ascaris",
+          "un virus de la grippe"
         ],
         "correctIndex": 0,
-        "explanation": "La réhydratation par voie orale avec des SRO est vitale pour compenser immédiatement les pertes massives d'eau."
+        "explanation": "Bactérie en forme de virgule."
       },
       {
-        "question": "Pourquoi observe-t-on souvent une recrudescence du choléra pendant l'hivernage ?",
+        "question": "Un symptôme du choléra est :",
         "options": [
-          "Parce que les moustiques se multiplient",
-          "À cause de la baisse des températures",
-          "En raison de la contamination des points d'eau par les eaux de ruissellement et d'inondation",
-          "Parce que les gens mangent plus de fruits"
+          "la diarrhée liquide abondante",
+          "la perte de la vue",
+          "une fracture",
+          "les boutons de varicelle"
         ],
-        "correctIndex": 2,
-        "explanation": "Les inondations et les eaux de pluie polluent les sources d'eau potable et favorisent la propagation des germes."
+        "correctIndex": 0,
+        "explanation": "Avec vomissements et crampes."
       },
       {
-        "question": "Quelle mesure préventive n'est PAS efficace contre le choléra ?",
+        "question": "Le danger principal est :",
         "options": [
-          "Boire de l'eau bouillie ou chlorée",
-          "Se laver les mains soigneusement au savon",
-          "Laver le linge dans les réservoirs d'eau potable",
-          "Protéger les aliments contre les mouches"
+          "la déshydratation",
+          "la myopie",
+          "le rhume",
+          "l’anémie seule"
         ],
-        "correctIndex": 2,
-        "explanation": "Laver le linge dans un réservoir d'eau potable contamine l'eau et favorise la transmission de la maladie."
+        "correctIndex": 0,
+        "explanation": "Le corps perd trop d’eau."
+      },
+      {
+        "question": "Le choléra se transmet surtout par :",
+        "options": [
+          "l’eau et les aliments souillés",
+          "les piqûres de moustiques",
+          "le vent",
+          "la lumière"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est une maladie du péril fécal."
+      },
+      {
+        "question": "Quel facteur favorise une épidémie ?",
+        "options": [
+          "les inondations et les pannes de forage",
+          "la saison sèche seulement",
+          "le lavage des mains",
+          "l’eau bouillie"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’eau potable devient rare ou souillée."
+      },
+      {
+        "question": "Les mouches peuvent :",
+        "options": [
+          "transporter les germes vers les aliments",
+          "tuer le vibrion",
+          "purifier l’eau",
+          "guérir le malade"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il faut couvrir les aliments."
+      },
+      {
+        "question": "Pour rendre l’eau plus sûre, on peut :",
+        "options": [
+          "la faire bouillir",
+          "y ajouter du sable",
+          "la laisser au soleil sans couvercle",
+          "la mélanger à l’eau du marigot"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’ébullition détruit les germes."
+      },
+      {
+        "question": "Les SRO servent à :",
+        "options": [
+          "remplacer l’eau et les sels perdus",
+          "guérir le choléra seul",
+          "tuer les mouches",
+          "purifier l’eau"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un premier geste avant le centre de santé."
+      },
+      {
+        "question": "Le pic de cas arrive souvent :",
+        "options": [
+          "pendant la saison des pluies",
+          "en pleine saison sèche",
+          "seulement en décembre",
+          "jamais"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les pluies contaminent les points d’eau."
+      },
+      {
+        "question": "Pour lire un diagramme, on repère d’abord :",
+        "options": [
+          "le maximum",
+          "la couleur",
+          "le titre du livre",
+          "la date de naissance"
+        ],
+        "correctIndex": 0,
+        "explanation": "Puis on explique le phénomène."
+      },
+      {
+        "question": "Un bon geste d’hygiène est :",
+        "options": [
+          "se laver les mains au savon",
+          "boire l’eau du puits souillé",
+          "manger sans laver les fruits",
+          "laver le linge du malade dans l’eau potable"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il coupe la transmission."
       }
     ],
     "fiche_memo": [
-      "Le choléra est une toxi-infection intestinale aiguë provoquée par une bactérie en forme de virgule : le vibrion cholérique.",
-      "Les symptômes cliniques principaux sont les vomissements, les diarrhées aqueuses abondantes et la déshydratation rapide.",
-      "La transmission est essentiellement hydrique et alimentaire par ingestion de germes d'origine fécale.",
-      "Les épidémies se développent fréquemment en période d'hivernage ou suite à des inondations et des pannes de forage.",
-      "La prévention repose sur l'hygiène rigoureuse : lavage des mains au savon, consommation d'eau potable et bouillie, protection des aliments.",
-      "En cas d'atteinte, l'administration de Sels de Réhydratation Orale (SRO) est le premier geste d'urgence vital avant le transport à l'hôpital."
+      "Choléra : maladie de l’intestin due au vibrion cholérique, bactérie en forme de virgule.",
+      "Symptômes : vomissements, diarrhée liquide abondante (eau de riz), crampes, déshydratation.",
+      "Transmission : eau et aliments souillés par les selles, mains sales, mouches (péril fécal).",
+      "Facteurs : inondations, pannes de forage, saison des pluies, manque de latrines.",
+      "Premiers gestes : SRO puis centre de santé sans attendre.",
+      "Prévention : eau potable ou bouillie, mains lavées au savon, aliments cuits et protégés, latrines."
     ],
     "lexique": [
       {
         "terme": "Choléra",
-        "definition": "Maladie infectieuse contagieuse due à une bactérie, caractérisée par des diarrhées violentes et une déshydratation rapide."
+        "definition": "Maladie intestinale grave causée par le vibrion cholérique."
       },
       {
-        "terme": "Vibrion cholérique",
-        "definition": "Bactérie en forme de virgule responsable du choléra (Vibrio cholerae)."
-      },
-      {
-        "terme": "Déshydratation",
-        "definition": "Perte excessive d'eau et de sels minéraux par l'organisme, particulièrement dangereuse lors des diarrhées."
-      },
-      {
-        "terme": "Contamination hydrique",
-        "definition": "Transmission d'agents pathogènes par l'intermédiaire de l'eau de boisson ou d'usage domestique."
-      },
-      {
-        "terme": "Sels de Réhydratation Orale (SRO)",
-        "definition": "Mélange de sels minéraux et de sucre dissous dans l'eau potable pour traiter la déshydratation."
+        "terme": "Vibrion",
+        "definition": "Bactérie en forme de virgule."
       },
       {
         "terme": "Épidémie",
-        "definition": "Apparition et propagation rapide d'une maladie infectieuse touchant un grand nombre de personnes dans une région donnée."
+        "definition": "Maladie qui touche beaucoup de personnes en même temps dans une région."
+      },
+      {
+        "terme": "Déshydratation",
+        "definition": "Perte excessive d’eau et de sels minéraux par le corps."
+      },
+      {
+        "terme": "SRO",
+        "definition": "Sels de réhydratation orale, à dissoudre dans l’eau propre."
+      },
+      {
+        "terme": "Eau potable",
+        "definition": "Eau que l’on peut boire sans risque."
+      },
+      {
+        "terme": "Sensibilisation",
+        "definition": "Action d’information pour changer les comportements."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Quel est l’agent du choléra ?",
+        "back": "Le vibrion cholérique, une bactérie en virgule."
+      },
+      {
+        "tag": "Liste",
+        "front": "Symptômes du choléra ?",
+        "back": "Vomissements, diarrhée liquide, crampes, déshydratation."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment se transmet-il ?",
+        "back": "Par l’eau et les aliments souillés par les selles."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que les SRO ?",
+        "back": "Des sels qui remplacent l’eau et les sels perdus."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Pourquoi un pic en août ?",
+        "back": "Les pluies et inondations contaminent les points d’eau."
+      },
+      {
+        "tag": "Liste",
+        "front": "Gestes de prévention ?",
+        "back": "Eau potable, mains lavées, aliments cuits, latrines."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
     },
-    "partie": "SCIENCES DE LA VIE",
-    "resume_court": "Étude des manifestations, du mode de transmission et des mesures de prévention du choléra, affection diarrhéique épidémique liée au vibrion cholérique."
+    "partie": "Partie 5 : Thème 5, Les agressions contre l’Homme",
+    "resume_court": "Reconnaître les symptômes du choléra, identifier le vibrion cholérique, expliquer la transmission par l’eau et les aliments souillés, analyser une courbe de cas et proposer des mesures de prévention et de premiers soins.",
+    "schemas": [
+      {
+        "id": "6s-11-cholera",
+        "titre": "Schéma : transmission du choléra et nombre de cas par mois",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 350\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma du choléra : chaîne de transmission (selles du malade, eau et aliments souillés, ingestion du vibrion, diarrhée et déshydratation) et diagramme en barres du nombre de cas par mois dans une banlieue de Dakar, avec un maximum en août et septembre\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"350\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le choléra : transmission et saison des pluies</text>\n  <rect x=\"20\" y=\"36\" width=\"150\" height=\"66\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"95\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Malade</text><text x=\"95\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">selles et vomissements</text><text x=\"95\" y=\"94\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">pleins de vibrions</text>\n  <line x1=\"172\" y1=\"69\" x2=\"188\" y2=\"69\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"188,61 202,69 188,77\" fill=\"#0F172A\"/>\n  <rect x=\"204\" y=\"36\" width=\"150\" height=\"66\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"279\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Eau et aliments</text><text x=\"279\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">souillés par les selles</text><text x=\"279\" y=\"94\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">mouches, mains sales</text>\n  <line x1=\"356\" y1=\"69\" x2=\"372\" y2=\"69\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"372,61 386,69 372,77\" fill=\"#0F172A\"/>\n  <rect x=\"388\" y=\"36\" width=\"150\" height=\"66\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"463\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Ingestion</text><text x=\"463\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">du vibrion cholérique</text><text x=\"463\" y=\"94\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">bactérie en virgule</text>\n  <line x1=\"540\" y1=\"69\" x2=\"556\" y2=\"69\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"556,61 570,69 556,77\" fill=\"#0F172A\"/>\n  <rect x=\"572\" y=\"36\" width=\"128\" height=\"66\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"636\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Nouveau malade</text><text x=\"636\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">diarrhée, déshydratation</text>\n  <text x=\"360\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Nombre de cas par mois (banlieue de Dakar, données du cours)</text>\n  <line x1=\"80\" y1=\"150\" x2=\"80\" y2=\"300\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"80\" y1=\"300\" x2=\"666\" y2=\"300\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"90\" y=\"300\" width=\"30\" height=\"0\" fill=\"#3B82F6\"/><text x=\"105\" y=\"295\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">0</text><text x=\"105\" y=\"315\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">J</text><rect x=\"138\" y=\"300\" width=\"30\" height=\"0\" fill=\"#3B82F6\"/><text x=\"153\" y=\"295\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">0</text><text x=\"153\" y=\"315\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">F</text><rect x=\"186\" y=\"293.6\" width=\"30\" height=\"6.4\" fill=\"#3B82F6\"/><text x=\"201\" y=\"288.6\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">2</text><text x=\"201\" y=\"315\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">M</text><rect x=\"234\" y=\"290.4\" width=\"30\" height=\"9.600000000000001\" fill=\"#3B82F6\"/><text x=\"249\" y=\"285.4\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">3</text><text x=\"249\" y=\"315\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">A</text><rect x=\"282\" y=\"280.8\" width=\"30\" height=\"19.200000000000003\" fill=\"#3B82F6\"/><text x=\"297\" y=\"275.8\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">6</text><text x=\"297\" y=\"315\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">M</text><rect x=\"330\" y=\"274.4\" width=\"30\" height=\"25.6\" fill=\"#3B82F6\"/><text x=\"345\" y=\"269.4\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">8</text><text x=\"345\" y=\"315\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">J</text><rect x=\"378\" y=\"261.6\" width=\"30\" height=\"38.400000000000006\" fill=\"#3B82F6\"/><text x=\"393\" y=\"256.6\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">12</text><text x=\"393\" y=\"315\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">J</text><rect x=\"426\" y=\"204\" width=\"30\" height=\"96\" fill=\"#E85D3F\"/><text x=\"441\" y=\"199\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">30</text><text x=\"441\" y=\"315\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">A</text><rect x=\"474\" y=\"204\" width=\"30\" height=\"96\" fill=\"#E85D3F\"/><text x=\"489\" y=\"199\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">30</text><text x=\"489\" y=\"315\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">S</text><rect x=\"522\" y=\"252\" width=\"30\" height=\"48\" fill=\"#3B82F6\"/><text x=\"537\" y=\"247\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">15</text><text x=\"537\" y=\"315\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">O</text><rect x=\"570\" y=\"280.8\" width=\"30\" height=\"19.200000000000003\" fill=\"#3B82F6\"/><text x=\"585\" y=\"275.8\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">6</text><text x=\"585\" y=\"315\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">N</text><rect x=\"618\" y=\"290.4\" width=\"30\" height=\"9.600000000000001\" fill=\"#3B82F6\"/><text x=\"633\" y=\"285.4\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">3</text><text x=\"633\" y=\"315\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">D</text>\n  <text x=\"360\" y=\"333\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-style=\"italic\" fill=\"#E85D3F\" font-weight=\"700\">Prévention : eau potable, mains lavées au savon, latrines, aliments protégés</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Les selles du malade souillent l’eau et les aliments ; le vibrion est avalé par une personne saine."
+          },
+          {
+            "num": 2,
+            "label": "Le nombre de cas est maximal en août et septembre, en pleine saison des pluies."
+          },
+          {
+            "num": 3,
+            "label": "Eau potable, mains lavées, latrines et aliments protégés coupent la transmission."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "6eme-svt-12-les-elements-du-paysage-et-la-diversite-des-paysages",
@@ -165075,57 +166296,187 @@ export const GENERATED_CHAPTERS_RAW = [
     "matiere": "svt",
     "numero_chapitre": 12,
     "titre_chapitre": "Les éléments du paysage et la diversité des paysages",
-    "duree_heures": 4,
+    "duree_heures": 8,
     "objectifs_pedagogiques": [
-      "Identifier les éléments d'un paysage local",
-      "Réaliser le croquis d'un paysage et rédiger un compte rendu",
-      "Découvrir la diversité des paysages à partir d'observation de photos ou de films",
-      "Expliquer l'aspect des paysages à partir des propriétés des roches et de l'action des agents d'érosion",
-      "Repérer les transformations subies par un paysage au cours du temps pour découvrir la notion d'évolution"
+      "Distinguer les éléments biotiques et abiotiques d’un paysage.",
+      "Expliquer la diversité des paysages du Sénégal.",
+      "Décrire l’action des agents d’érosion et le rôle de la végétation.",
+      "Réaliser un croquis de paysage légendé."
     ],
     "prerequis": [
-      "Observation de l'environnement immédiat",
-      "Notion d'êtres vivants et d'éléments non vivants",
-      "Vocabulaire de base de l'espace géographique"
+      "Connaître les composantes d’un environnement.",
+      "Savoir lire un schéma légendé."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Un paysage contient :",
+        "options": [
+          "des éléments vivants et non vivants",
+          "seulement des plantes",
+          "seulement des roches",
+          "seulement des bâtiments"
+        ],
+        "correctIndex": 0,
+        "explanation": "Éléments biotiques et abiotiques."
+      },
+      {
+        "question": "Quel agent modifie le relief en ruisselant sur une pente ?",
+        "options": [
+          "l’eau de pluie",
+          "la lumière de la lune",
+          "le son",
+          "le magnétisme"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le ruissellement emporte les particules du sol."
+      },
+      {
+        "question": "Qu’est-ce qui protège le sol contre l’érosion ?",
+        "options": [
+          "la végétation",
+          "les ordures",
+          "le sol nu",
+          "les routes goudronnées partout"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les racines retiennent la terre."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Les éléments caractéristiques d'un paysage",
-        "explication_complete": [
-          "Un paysage est tout ce que l'œil peut observer autour de nous lorsque nous regardons une portion de la surface de la Terre. Qu'il s'agisse d'un environnement urbain à Dakar, d'une mangrove en Casamance, ou d'une savane sahélienne dans le Ferlo, le paysage se compose d'éléments divers et complémentaires que l'on peut regrouper en deux grandes catégories.",
-          "D'une part, les éléments non vivants ou abiotiques constituent le cadre physique et minéral du paysage : le relief (montagnes, vallées, dunes de sable), les cours d'eau (fleuves comme le fleuve Sénégal, marigots, océan Atlantique), les roches affleurantes et les constructions humaines (routes, habitations, ponts).",
-          "D'autre part, les éléments vivants ou biotiques rassemblent l'ensemble de la couverture végétale (forêts classées, baobabs, filaos, champs de mil) ainsi que la faune sauvage ou domestique (troupeaux de zébus, oiseaux, insectes)."
+        "titre": "Les éléments d’un paysage",
+        "introduction": [
+          "Depuis une colline de Thiès, depuis la corniche de Dakar ou au bord du fleuve Sénégal, on regarde l’espace autour de soi : c’est un **paysage**. Un paysage est la portion de la surface de la Terre que l’œil peut embrasser en un coup d’œil. Chaque paysage est un assemblage d’éléments que l’on peut décrire et classer."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Composition d'un paysage",
-            "contenu": "Tout paysage observable est une association d'éléments biotiques (êtres vivants) et d'éléments abiotiques (roches, eau, relief, constructions humaines)."
-          },
+            "numero": "1.1",
+            "titre": "Éléments abiotiques et éléments biotiques",
+            "contenu": [
+              "Les éléments **abiotiques** sont les éléments **non vivants** : le **relief** (plaine, plateau, colline, dune), les **cours d’eau** et la mer (le fleuve Sénégal, un marigot, l’océan Atlantique), les **roches** et le sol, et les **constructions** humaines (routes, maisons, ponts). Les éléments **biotiques** sont les **êtres vivants** : la **végétation** (forêt, savane, baobabs, filaos, champs de mil) et les **animaux** (troupeaux de zébus, oiseaux, insectes).",
+              "Pour **décrire** un paysage, on procède par étapes. On indique d’abord **où** on se trouve et **dans quelle direction** on regarde. On distingue ensuite les **plans** : le **premier plan** (ce qui est près), le **plan intermédiaire**, l’**arrière-plan** (ce qui est loin). Enfin, on nomme les éléments de chaque plan, en séparant le naturel de ce qui est construit par l’homme.",
+              "On peut ensuite réaliser un **croquis** : on trace d’abord la ligne d’horizon, on délimite les grandes zones horizontales, on simplifie les formes au crayon, on colore avec des couleurs conventionnelles (vert pour la végétation, bleu pour l’eau, marron pour le sol), puis on ajoute un **titre** et une **légende** claire."
+            ],
+            "attention": "Méthode et pièges fréquents : le vent et la pluie agissent sur le paysage mais ne sont pas des éléments permanents que l’on dessine : ce sont des agents de modification, pas des éléments du paysage. Un champ cultivé est un élément biotique modifié par l’homme. Dans un croquis, respecte les proportions entre les plans : ce qui est loin est plus petit.",
+            "tableau": {
+              "titre": "Les éléments d’un paysage",
+              "headers": [
+                "Type",
+                "Éléments",
+                "Exemples au Sénégal"
+              ],
+              "rows": [
+                [
+                  "Abiotiques naturels",
+                  "relief, cours d’eau, roches, sol",
+                  "dunes des Niayes, fleuve Sénégal, falaises de Dakar"
+                ],
+                [
+                  "Abiotiques humains",
+                  "routes, maisons, ponts",
+                  "pont Faidherbe à Saint-Louis, routes de Dakar"
+                ],
+                [
+                  "Biotiques végétaux",
+                  "forêt, savane, champs",
+                  "mangrove de Casamance, baobabs, champs de mil"
+                ],
+                [
+                  "Biotiques animaux",
+                  "animaux sauvages ou élevés",
+                  "zébus du Ferlo, oiseaux du Djoudj"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "6s-12-paysage"
+        ]
+      },
+      {
+        "titre": "La diversité des paysages",
+        "introduction": [
+          "Le Sénégal offre une grande variété de paysages sur un territoire relativement petit : un voyageur qui va de Dakar à Kédougou traverse plusieurs paysages très différents."
+        ],
+        "sous_sections": [
           {
-            "type": "ATTENTION",
-            "titre": "Piège fréquent en évaluation",
-            "contenu": "Le vent, bien qu'il agisse sur le paysage en tant qu'agent climatique, n'est pas un élément visible et permanent que l'on qualifie d'élément constitutif direct du paysage. Il ne faut pas le confondre avec le relief ou la végétation."
+            "numero": "2.1",
+            "titre": "Des paysages variés",
+            "contenu": [
+              "Sur la côte nord, la **Grande Côte**, de longues dunes de sable bordent l’océan et les **Niayes**, des dépressions humides où l’on cultive des légumes. Autour de **Dakar**, la côte est rocheuse, avec des falaises et des collines basses comme les Mamelles. Dans le **delta du Saloum** et en **Casamance**, la **mangrove**, forêt de palétuviers qui pousse dans l’eau salée, borde les bras de mer. Au centre et au nord, la **savane sahélienne** du **Ferlo** est une vaste plaine d’herbes sèches et d’arbres épineux. Dans la vallée du **fleuve Sénégal**, des terres inondées l’hivernage sont cultivées en riz. Au sud-est, vers **Kédougou**, le relief est plus accidenté, avec des collines et une végétation plus dense.",
+              "Cette diversité s’explique par plusieurs facteurs : la **nature des roches** (sable, roches dures, argile), le **relief**, le **climat** (quantité de pluie, température), l’**eau** (cours d’eau, mer, nappe) et la **végétation** qui en dépend. L’**activité humaine** (agriculture, villes, routes, mines) ajoute ses marques."
+            ],
+            "tableau": {
+              "titre": "Quelques paysages du Sénégal",
+              "headers": [
+                "Paysage",
+                "Région",
+                "Éléments dominants"
+              ],
+              "rows": [
+                [
+                  "Dunes littorales et Niayes",
+                  "Grande Côte",
+                  "sable, filaos, cultures maraîchères"
+                ],
+                [
+                  "Côte rocheuse",
+                  "Dakar",
+                  "falaises, constructions, océan"
+                ],
+                [
+                  "Mangrove",
+                  "Saloum, Casamance",
+                  "palétuviers, eau salée, bras de mer"
+                ],
+                [
+                  "Savane sahélienne",
+                  "Ferlo",
+                  "herbes sèches, arbres épineux, troupeaux"
+                ],
+                [
+                  "Collines",
+                  "Kédougou",
+                  "relief, forêt claire, ruisseaux"
+                ]
+              ]
+            }
           }
         ]
       },
       {
-        "titre": "2. La diversité des paysages et l'action des agents d'érosion",
-        "explication_complete": [
-          "Les paysages terrestres présentent une immense variété à travers le Sénégal et le monde. Cette diversité s'explique par la nature des roches sous-jacentes et par l'action permanente des agents d'érosion tels que l'eau de pluie, le vent, les variations de température et l'activité des êtres vivants.",
-          "L'eau de pluie provoque le ruissellement sur les pentes, entraînant les particules de sol et modifiant progressivement le relief par le phénomène de lessivage et d'érosion hydrique. Les roches tendres s'usent plus rapidement que les roches dures, ce qui donne naissance à des modelés variés (falaises côtières, collines, glacis d'accumulation).",
-          "L'action de l'Homme joue également un rôle déterminant dans l'évolution et la modification des paysages. L'agriculture, la déforestation, l'urbanisation et l'exploitation des carrières transforment profondément l'environnement, nécessitant des mesures de protection et de gestion durable."
+        "titre": "L’évolution des paysages",
+        "introduction": [
+          "Un paysage n’est pas figé : il change au fil des saisons, des années et des siècles. Ces changements sont dus à l’**érosion** et à l’activité des êtres vivants."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "METHODE",
-            "titre": "Réalisation d'un croquis de paysage",
-            "contenu": "Pour réaliser un croquis de paysage, il faut délimiter les grandes zones horizontales (premier plan, arrière-plan), simplifier les tracés au crayon, utiliser des figuratifs géométriques ou des couleurs normalisées, et ajouter un titre ainsi qu'une légende claire."
+            "numero": "3.1",
+            "titre": "L’érosion et ses agents",
+            "contenu": [
+              "L’**érosion** est l’ensemble des phénomènes qui **usent et transforment** les roches et les sols à la surface de la Terre. Ses **agents** sont l’**eau de pluie**, qui ruisselle sur les pentes, creuse des rigoles et emporte les particules de sol ; le **vent**, qui déplace le sable et construit des dunes ; les **variations de température**, qui font éclater les roches par alternance de chaleur et de froid ; et les **êtres vivants**, dont les racines élargissent les fissures.",
+              "Les roches **tendres** s’usent plus vite que les roches **dures**. Ainsi, une falaise de roche dure résiste aux vagues, tandis qu’une berge sableuse recule. Les modifications sont souvent lentes, mais certaines sont rapides, comme le ravinement après une forte pluie sur un sol nu."
+            ]
           },
           {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Impact de la végétation sur l'érosion",
-            "contenu": "Dans une zone en pente, la présence de racines d'arbres et d'un couvert végétal dense retient le sol et freine le ruissellement de l'eau, protégeant ainsi le terrain contre les glissements de terrain et l'érosion."
+            "numero": "3.2",
+            "titre": "La végétation protège, l’Homme transforme",
+            "contenu": [
+              "Observons deux parcelles voisines sur une pente après une forte pluie. La parcelle couverte d’herbe et d’arbres garde son sol : l’eau s’infiltre doucement et les **racines** retiennent la terre. La parcelle de **sol nu** est creusée de rigoles et sa terre est emportée vers le bas : c’est le **ruissellement**. On peut le vérifier avec deux bacs inclinés, l’un avec de l’herbe, l’autre avec de la terre nue, sur lesquels on verse la même quantité d’eau : on recueille bien plus de terre au bas du bac nu.",
+              "L’**Homme** peut **aggraver** l’érosion par la **déforestation**, les feux de brousse, le surpâturage et certaines pratiques agricoles. Il peut aussi la **limiter** en **plantant des arbres** : les filaos qui fixent les dunes des Niayes, les palétuviers replantés dans la mangrove, la Grande Muraille Verte, ou en construisant des cordons de pierres sur les pentes cultivées. Protéger les paysages, c’est préserver les sols qui nourrissent les populations."
+            ],
+            "attention": "Méthode et pièges fréquents : pour expliquer un changement de paysage, nomme toujours l’agent (eau, vent, température, êtres vivants, Homme) et son action (ruissellement, transport, éclatement). Ne dis pas que « les paysages ne changent jamais » : ils évoluent, lentement ou rapidement. Et ne conclus pas que l’érosion est toujours une catastrophe : c’est aussi elle qui façonne les paysages.",
+            "exemples_resolus": [
+              {
+                "titre": "Deux bacs inclinés",
+                "enonce": "On verse $2\\text{ L}$ d’eau sur chaque bac. On recueille $1{,}5\\text{ g}$ de terre en bas du bac couvert d’herbe et $30\\text{ g}$ en bas du bac de sol nu. Combien de fois la perte est-elle plus grande sur sol nu ?",
+                "etapes": [
+                  "On compare : $\\dfrac{30}{1{,}5} = 20$."
+                ],
+                "conclusion": "La perte de terre est $20$ fois plus grande sur le sol nu : la végétation protège contre l’érosion (valeurs choisies pour l’exemple)."
+              }
+            ]
           }
         ]
       }
@@ -165134,62 +166485,78 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Vrai ou Faux",
-        "enonce": "Parmi les affirmations suivantes, écris la lettre correspondante et indique V pour vrai ou F pour faux : a) Les propriétés des roches déterminent en partie l'aspect d'un paysage. b) L'aspect des paysages ne change pas au cours du temps. c) La circulation de l'eau de pluie contribue à la modification des paysages. d) Les paysages sont tous identiques.",
+        "titre": "Vrai ou faux",
+        "enonce": "Écris V ou F et corrige les phrases fausses : a) La nature des roches influence l’aspect d’un paysage. b) Les paysages ne changent jamais. c) L’eau de pluie contribue à modifier les paysages. d) Tous les paysages sont identiques.",
         "corrige_etapes": [
-          "a) Vrai : Les roches dures résistent mieux à l'érosion que les roches tendres.",
-          "b) Faux : Les paysages évoluent constamment sous l'effet de l'érosion et des activités humaines.",
-          "c) Vrai : Le ruissellement de l'eau modifie le relief et transporte les sédiments.",
-          "d) Faux : La diversité des climats et des roches crée une grande variété de paysages."
+          "a) Vrai : les roches dures et tendres s’usent différemment, ce qui donne des reliefs variés.",
+          "b) Faux : les paysages évoluent sous l’action de l’eau, du vent, de la température, des êtres vivants et de l’Homme.",
+          "c) Vrai : la pluie ruisselle et emporte des particules. d) Faux : les paysages sont très variés, comme la mangrove, la savane et les dunes du Sénégal."
         ],
-        "necessite_schema": false
+        "necessite_schema": false,
+        "description_schema": ""
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Compléter le texte sur l'érosion",
-        "enonce": "Recopie et complète le texte avec les mots suivants : racines, sol, ruissellement, végétation, pentus, roches, modelé. Le phénomène d'érosion est plus important lorsque le couvert végétal est faible. En effet, les ......... des arbres s'ancrent profondément dans le ......... et empêchent sa dégradation par le ......... des eaux.",
+        "titre": "Classer les éléments",
+        "enonce": "Classe en éléments biotiques ou abiotiques : baobab, fleuve Sénégal, zébu, dune, route, filao, falaise.",
         "corrige_etapes": [
-          "1. Identifier les termes adaptés au contexte de l'érosion des sols.",
-          "2. Insérer 'racines' pour l'ancrage des arbres.",
-          "3. Insérer 'sol' pour la couche superficielle de la terre.",
-          "4. Insérer 'ruissellement' pour l'action mécanique de l'eau."
+          "Éléments biotiques : le baobab, le zébu et le filao, car ce sont des êtres vivants.",
+          "Éléments abiotiques : le fleuve Sénégal, la dune, la route et la falaise, car ils ne sont pas vivants.",
+          "La route est un élément abiotique construit par l’Homme, la dune est un élément abiotique naturel."
         ],
-        "necessite_schema": false
+        "necessite_schema": false,
+        "description_schema": ""
       },
       {
         "numero": 3,
-        "type": "Approfondissement",
-        "titre": "Identification des intrus et agents de modification",
-        "enonce": "Parmi les éléments suivants : vent, cours d'eau, relief, végétaux. 1- Identifie l'intrus non caractéristique du paysage. 2- Cite trois éléments pouvant entraîner la modification du paysage.",
+        "type": "Application",
+        "titre": "Trouver l’intrus",
+        "enonce": "Parmi vent, cours d’eau, relief, végétaux : 1) lequel n’est pas un élément permanent et visible du paysage ? 2) Cite trois facteurs qui peuvent le modifier.",
         "corrige_etapes": [
-          "1. L'intrus est le vent, car il s'agit d'un phénomène météorologique invisible de manière permanente contrairement au relief ou aux végétaux.",
-          "2. Les trois éléments modifiant le paysage sont : l'eau de pluie (ruissellement), la végétation (action des racines et couverture du sol) et l'action de l'Homme (constructions, agriculture)."
+          "1) Le vent n’est pas un élément visible et permanent : c’est un agent de modification du paysage.",
+          "2) Trois facteurs de modification : l’eau de pluie par le ruissellement, les variations de température qui fissurent les roches, et l’Homme par la déforestation ou les constructions.",
+          "Le relief, le cours d’eau et les végétaux sont des éléments du paysage."
         ],
-        "necessite_schema": false
+        "necessite_schema": false,
+        "description_schema": ""
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Analyse comparative de paysages côtiers",
-        "enonce": "À partir de l'observation d'un paysage côtier en Casamance et d'un paysage côtier rocheux à Dakar : 1. Identifie les éléments caractéristiques de ces paysages. 2. Explique deux facteurs responsables de leur évolution au cours du temps.",
+        "type": "Approfondissement",
+        "titre": "Deux parcelles à Kaffrine",
+        "enonce": "Après de fortes pluies, des élèves de Kaffrine comparent deux parcelles voisines sur une pente. La parcelle A est couverte d’herbe et d’arbres. La parcelle B est un sol nu. Sur B, ils observent des rigoles et de la terre entraînée vers le bas ; sur A, l’eau s’infiltre et le sol reste en place. a) Quel agent d’érosion agit sur B ? b) Pourquoi A est-elle protégée ? c) Cite une action de l’homme qui accentue l’érosion et une qui la limite.",
         "corrige_etapes": [
-          "1. Relevé des éléments : mer, sable, rochers volcaniques, vagues, végétation littorale.",
-          "2. Premier facteur : l'action mécanique des vagues (marée, houle) qui érode la roche ou déplace le sable.",
-          "3. Second facteur : l'action humaine (aménagements côtiers, urbanisation, extraction de sable)."
+          "a) L’eau de pluie, qui ruisselle sur la pente de la parcelle B et emporte les particules de sol.",
+          "b) Sur A, les racines retiennent la terre et les feuilles ralentissent la pluie ; l’eau s’infiltre au lieu de ruisseler.",
+          "c) La déforestation accentue l’érosion ; la plantation d’arbres ou de haies, ou les cordons de pierres sur la pente, la limitent."
         ],
-        "necessite_schema": true,
-        "description_schema": "Schéma comparatif montrant d'une part une plage de sable en pente douce avec une mangrove et d'autre part une falaise rocheuse battue par les vagues."
+        "necessite_schema": false,
+        "description_schema": ""
       },
       {
         "numero": 5,
         "type": "Approfondissement",
-        "titre": "Le ruissellement sur un sol nu à Kaffrine",
-        "enonce": "Après de fortes pluies, des élèves de Kaffrine comparent deux parcelles voisines sur une pente. La parcelle A est couverte d'herbe et d'arbres. La parcelle B est un sol nu, sans végétation. Sur la parcelle B, ils observent des rigoles et de la terre entraînée vers le bas de la pente ; sur la parcelle A, l'eau s'infiltre et le sol reste en place.\n1) Quel agent d'érosion agit sur la parcelle B ?\n2) Explique pourquoi la parcelle A est protégée.\n3) Cite une action de l'homme qui peut accentuer l'érosion et une action qui peut la limiter.",
+        "titre": "Deux paysages côtiers",
+        "enonce": "Compare un paysage côtier de Casamance (mangrove) et un paysage côtier rocheux de Dakar. a) Identifie les éléments caractéristiques de chacun. b) Explique deux facteurs qui expliquent leurs différences et leur évolution.",
         "corrige_etapes": [
-          "1) L'eau de pluie qui ruisselle : c'est un agent d'érosion qui détache et transporte la terre.",
-          "2) Sur la parcelle A, les racines retiennent le sol et les feuilles ralentissent la pluie ; l'eau s'infiltre au lieu de ruisseler.",
-          "3) Couper les arbres et laisser le sol nu accentue l'érosion ; planter des arbres ou de l'herbe, ou cultiver en suivant les courbes de la pente, la limite."
+          "a) En Casamance : palétuviers, eau salée, bras de mer, vase ; à Dakar : falaises, roches dures, océan, constructions.",
+          "b) La nature du sol et des roches (vase contre roches dures) et le climat, qui est plus humide en Casamance, expliquent la différence.",
+          "Les vagues et le ruissellement usent la côte rocheuse, alors que la mangrove est modifiée par les marées et par l’exploitation du bois."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Croquis et protection du paysage",
+        "enonce": "Sujet : depuis le plateau de Thiès, un élève observe une plaine traversée par une route, avec un village au premier plan, des champs de mil au plan intermédiaire et une forêt claire à l’arrière-plan. a) Fais la liste des éléments biotiques et abiotiques. b) Décris les trois plans du croquis. c) Explique pourquoi les champs sans arbres risquent plus l’érosion. d) Propose trois mesures pour protéger ce paysage.",
+        "corrige_etapes": [
+          "a) Biotiques : les champs de mil et la forêt ; abiotiques : la route, les maisons du village, le relief et le sol.",
+          "b) Premier plan : le village ; plan intermédiaire : les champs de mil ; arrière-plan : la forêt claire ; on ajoute un titre et une légende.",
+          "c) Sans arbres, le sol nu est exposé : l’eau de pluie ruisselle, creuse des rigoles et emporte la terre, car aucune racine ne la retient.",
+          "d) Planter des arbres et des haies, éviter les feux de brousse, construire des cordons de pierres sur les pentes."
         ],
         "necessite_schema": false,
         "description_schema": ""
@@ -165197,111 +166564,224 @@ export const GENERATED_CHAPTERS_RAW = [
     ],
     "quiz": [
       {
-        "question": "Qu'appelle-t-on élément biotique dans un paysage ?",
+        "question": "Un élément biotique est :",
         "options": [
-          "Une roche",
-          "Un être vivant",
-          "Une route",
-          "De l'eau"
+          "un être vivant",
+          "une roche",
+          "une route",
+          "un fleuve"
         ],
-        "correctIndex": 1,
-        "explanation": "Les éléments biotiques correspondent aux êtres vivants (animaux, végétaux, micro-organismes)."
+        "correctIndex": 0,
+        "explanation": "Le baobab est biotique."
       },
       {
-        "question": "Quel agent est principalement responsable du modelé des paysages par lessivage des sols ?",
+        "question": "Un élément abiotique est :",
         "options": [
-          "Le vent uniquement",
-          "L'eau de pluie et le ruissellement",
-          "Les rayonnements solaires",
-          "La température atmosphérique"
+          "non vivant",
+          "vivant",
+          "un animal",
+          "un champ de mil seulement"
         ],
-        "correctIndex": 1,
-        "explanation": "L'eau de pluie et le ruissellement provoquent l'érosion hydrique et le transport des particules du sol."
+        "correctIndex": 0,
+        "explanation": "Relief, eau, roches, constructions."
       },
       {
-        "question": "Parmi ces éléments, lequel est un élément abiotique ?",
+        "question": "Le premier plan d’un paysage est :",
         "options": [
-          "Un baobab",
-          "Un zébu",
-          "Une colline rocheuse",
-          "Un oiseau"
+          "ce qui est le plus proche de l’observateur",
+          "ce qui est le plus loin",
+          "le ciel",
+          "la légende"
         ],
-        "correctIndex": 2,
-        "explanation": "Une colline rocheuse fait partie du relief et des roches, qui sont des éléments non vivants (abiotiques)."
+        "correctIndex": 0,
+        "explanation": "Puis le plan intermédiaire et l’arrière-plan."
       },
       {
-        "question": "Quel est l'effet de la végétation sur l'érosion des sols en pente ?",
+        "question": "La mangrove est un paysage de :",
         "options": [
-          "Elle accélère le départ de la terre",
-          "Elle n'a aucun effet",
-          "Elle retient le sol grâce aux racines et réduit l'érosion",
-          "Elle détruit la roche mère"
+          "Casamance et du Saloum",
+          "Kédougou seulement",
+          "Dakar seulement",
+          "Tambacounda seulement"
         ],
-        "correctIndex": 2,
-        "explanation": "Les racines des plantes s'ancrent dans le sol et forment un barrage naturel contre le ruissellement et l'érosion."
+        "correctIndex": 0,
+        "explanation": "Forêt de palétuviers dans l’eau salée."
       },
       {
-        "question": "Comment appelle-t-on le dessin simplifié d'un paysage observé sur le terrain ?",
+        "question": "Le Ferlo est surtout :",
         "options": [
-          "Une carte topographique",
-          "Un croquis de paysage",
-          "Un schéma fonctionnel",
-          "Un profil en travers"
+          "une savane sahélienne",
+          "une mangrove",
+          "une côte rocheuse",
+          "un lac"
         ],
-        "correctIndex": 1,
-        "explanation": "Le croquis est la représentation graphique simplifiée d'un paysage mettant en valeur ses traits essentiels."
+        "correctIndex": 0,
+        "explanation": "Herbes sèches et arbres épineux."
       },
       {
-        "question": "L'Homme modifie-t-il les paysages ?",
+        "question": "L’érosion est :",
         "options": [
-          "Non, jamais",
-          "Oui, par ses activités (agriculture, construction, carrières)",
-          "Uniquement par la parole",
-          "Seulement en zone désertique"
+          "l’usure et la transformation des roches et des sols",
+          "la croissance des plantes",
+          "la formation des nuages",
+          "la naissance d’un fleuve"
         ],
-        "correctIndex": 1,
-        "explanation": "Les activités anthropiques transforment profondément l'aspect des paysages au fil du temps."
+        "correctIndex": 0,
+        "explanation": "Ses agents sont l’eau, le vent, la température…"
+      },
+      {
+        "question": "Les roches tendres s’usent :",
+        "options": [
+          "plus vite que les roches dures",
+          "moins vite que les roches dures",
+          "jamais",
+          "à la même vitesse"
+        ],
+        "correctIndex": 0,
+        "explanation": "La dureté influence l’érosion."
+      },
+      {
+        "question": "Le ruissellement est :",
+        "options": [
+          "l’écoulement de l’eau sur une pente",
+          "le vent du désert",
+          "la fonte de la neige",
+          "une roche"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il emporte les particules de sol."
+      },
+      {
+        "question": "Les racines des plantes :",
+        "options": [
+          "retiennent le sol",
+          "creusent les rigoles",
+          "accélèrent l’érosion",
+          "dessèchent l’eau"
+        ],
+        "correctIndex": 0,
+        "explanation": "La végétation protège contre l’érosion."
+      },
+      {
+        "question": "Quelle action de l’homme limite l’érosion ?",
+        "options": [
+          "planter des arbres",
+          "couper toute la forêt",
+          "brûler les herbes",
+          "laisser le sol nu"
+        ],
+        "correctIndex": 0,
+        "explanation": "Reboisement, haies, cordons pierreux."
+      },
+      {
+        "question": "Un croquis de paysage comporte :",
+        "options": [
+          "un titre et une légende",
+          "seulement des couleurs",
+          "aucun plan",
+          "une photographie"
+        ],
+        "correctIndex": 0,
+        "explanation": "On le réalise avec des plans et des conventions."
       }
     ],
     "fiche_memo": [
-      "Un paysage se compose d'éléments biotiques (êtres vivants) et abiotiques (relief, eau, roches, constructions).",
-      "L'érosion est le processus d'usure et de transformation des roches et des sols par les agents naturels.",
-      "L'eau de pluie et le vent sont les principaux agents climatiques modifiant la surface de la Terre.",
-      "La couverture végétale protège efficacement les sols contre l'érosion hydrique et les glissements de terrain.",
-      "Le croquis de paysage comporte des plans distincts (premier plan, arrière-plan) et une légende explicative.",
-      "L'Homme participe activement à l'évolution des paysages à travers l'urbanisation, l'agriculture et l'exploitation minière."
+      "Paysage : portion de la surface de la Terre que l’on observe ; éléments abiotiques (relief, eau, roches, constructions) et biotiques (végétation, animaux).",
+      "Pour décrire : repérer les plans (premier plan, plan intermédiaire, arrière-plan).",
+      "Diversité : nature des roches, relief, climat, eau, végétation, activité humaine.",
+      "Paysages du Sénégal : dunes et Niayes, côte rocheuse, mangrove, savane du Ferlo, vallée du fleuve, collines de Kédougou.",
+      "Érosion : usure des roches et des sols par l’eau, le vent, la température, les êtres vivants et l’Homme.",
+      "La végétation protège le sol ; la déforestation aggrave l’érosion, le reboisement la limite."
     ],
     "lexique": [
       {
         "terme": "Paysage",
-        "definition": "Ensemble des éléments visibles d'une portion de la surface terrestre."
+        "definition": "Portion de la surface de la Terre que l’on peut observer d’un lieu."
       },
       {
-        "terme": "Éléments biotiques",
-        "definition": "Composants vivants d'un écosystème ou d'un paysage (faune, flore)."
+        "terme": "Abiotique",
+        "definition": "Qui ne concerne pas les êtres vivants."
       },
       {
-        "terme": "Éléments abiotiques",
-        "definition": "Composants non vivants d'un paysage (roches, eau, relief, climat)."
+        "terme": "Biotique",
+        "definition": "Qui concerne les êtres vivants."
+      },
+      {
+        "terme": "Relief",
+        "definition": "Forme de la surface de la Terre : plaine, colline, dune."
       },
       {
         "terme": "Érosion",
-        "definition": "Processus d'usure, de désagrégation et de transport des roches et des sols par des agents externes."
+        "definition": "Usure et transformation des roches et des sols."
       },
       {
         "terme": "Ruissellement",
-        "definition": "Écoulement des eaux de pluie à la surface du sol sans s'infiltrer."
+        "definition": "Écoulement de l’eau de pluie sur une pente."
       },
       {
         "terme": "Croquis",
-        "definition": "Dessin d'observation schématique et synthétique d'un paysage."
+        "definition": "Dessin simplifié d’un paysage avec titre et légende."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un paysage ?",
+        "back": "Une portion de la surface de la Terre que l’on observe."
+      },
+      {
+        "tag": "Liste",
+        "front": "Éléments abiotiques ?",
+        "back": "Relief, cours d’eau, roches, constructions."
+      },
+      {
+        "tag": "Liste",
+        "front": "Éléments biotiques ?",
+        "back": "Végétation, animaux, champs cultivés."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que l’érosion ?",
+        "back": "L’usure et la transformation des roches et des sols."
+      },
+      {
+        "tag": "Liste",
+        "front": "Agents de l’érosion ?",
+        "back": "Eau, vent, température, êtres vivants, Homme."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment protéger un sol ?",
+        "back": "Par la végétation, les arbres, les haies et les cordons de pierres."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
     },
-    "partie": "SCIENCES DE LA TERRE",
-    "resume_court": "Étude des composantes des paysages sénégalais, des agents d'érosion naturelle et de l'impact des activités humaines sur leur évolution."
+    "partie": "Partie 6 : Thème 6, Les paysages (sciences de la Terre)",
+    "resume_court": "Décrire un paysage en distinguant ses éléments abiotiques et biotiques, expliquer la diversité des paysages (roches, climat, végétation, Homme), identifier les agents de l’érosion et réaliser un croquis de paysage.",
+    "schemas": [
+      {
+        "id": "6s-12-paysage",
+        "titre": "Schéma : éléments du paysage et rôle de la végétation contre l’érosion",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 360\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma du paysage : éléments abiotiques et biotiques ; agents qui modifient le paysage (pluie, vent, température, êtres vivants, Homme) ; comparaison d’une pente sans végétation, où l’eau ruisselle et emporte la terre, et d’une pente couverte de végétation, où l’eau s’infiltre\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"360\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Un paysage : éléments et évolution</text>\n  <rect x=\"20\" y=\"36\" width=\"215\" height=\"64\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"127\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Éléments abiotiques</text><text x=\"127\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">relief, cours d’eau, roches</text><text x=\"127\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">routes, maisons</text>\n  <rect x=\"252\" y=\"36\" width=\"215\" height=\"64\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Éléments biotiques</text><text x=\"360\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">végétation, animaux</text><text x=\"360\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">champs cultivés</text>\n  <rect x=\"484\" y=\"36\" width=\"216\" height=\"64\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"592\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Agents de modification</text><text x=\"592\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pluie, vent, température</text><text x=\"592\" y=\"91\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">êtres vivants, Homme</text>\n  <text x=\"360\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Même pluie, deux pentes différentes</text>\n  <line x1=\"60\" y1=\"128\" x2=\"52\" y2=\"150\" stroke=\"#3B82F6\" stroke-width=\"2\"/><line x1=\"90\" y1=\"132\" x2=\"82\" y2=\"154\" stroke=\"#3B82F6\" stroke-width=\"2\"/><line x1=\"120\" y1=\"128\" x2=\"112\" y2=\"150\" stroke=\"#3B82F6\" stroke-width=\"2\"/><line x1=\"130\" y1=\"128\" x2=\"122\" y2=\"150\" stroke=\"#3B82F6\" stroke-width=\"2\"/><line x1=\"160\" y1=\"132\" x2=\"152\" y2=\"154\" stroke=\"#3B82F6\" stroke-width=\"2\"/><line x1=\"190\" y1=\"128\" x2=\"182\" y2=\"150\" stroke=\"#3B82F6\" stroke-width=\"2\"/><line x1=\"200\" y1=\"128\" x2=\"192\" y2=\"150\" stroke=\"#3B82F6\" stroke-width=\"2\"/><line x1=\"230\" y1=\"132\" x2=\"222\" y2=\"154\" stroke=\"#3B82F6\" stroke-width=\"2\"/><line x1=\"260\" y1=\"128\" x2=\"252\" y2=\"150\" stroke=\"#3B82F6\" stroke-width=\"2\"/><line x1=\"400\" y1=\"128\" x2=\"392\" y2=\"150\" stroke=\"#3B82F6\" stroke-width=\"2\"/><line x1=\"430\" y1=\"132\" x2=\"422\" y2=\"154\" stroke=\"#3B82F6\" stroke-width=\"2\"/><line x1=\"460\" y1=\"128\" x2=\"452\" y2=\"150\" stroke=\"#3B82F6\" stroke-width=\"2\"/><line x1=\"470\" y1=\"128\" x2=\"462\" y2=\"150\" stroke=\"#3B82F6\" stroke-width=\"2\"/><line x1=\"500\" y1=\"132\" x2=\"492\" y2=\"154\" stroke=\"#3B82F6\" stroke-width=\"2\"/><line x1=\"530\" y1=\"128\" x2=\"522\" y2=\"150\" stroke=\"#3B82F6\" stroke-width=\"2\"/><line x1=\"540\" y1=\"128\" x2=\"532\" y2=\"150\" stroke=\"#3B82F6\" stroke-width=\"2\"/><line x1=\"570\" y1=\"132\" x2=\"562\" y2=\"154\" stroke=\"#3B82F6\" stroke-width=\"2\"/><line x1=\"600\" y1=\"128\" x2=\"592\" y2=\"150\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <polygon points=\"30,330 30,205 340,277 340,330\" fill=\"#F5E6C8\" stroke=\"#92400E\" stroke-width=\"2\"/>\n  <polygon points=\"370,330 370,205 680,277 680,330\" fill=\"#F5E6C8\" stroke=\"#92400E\" stroke-width=\"2\"/>\n  <path d=\"M70 218 q10 6 4 16 M150 236 q10 6 4 16 M230 254 q10 6 4 16\" stroke=\"#E85D3F\" stroke-width=\"3\" fill=\"none\"/>\n  <circle cx=\"400\" cy=\"203.99\" r=\"7\" fill=\"#10B981\" stroke=\"#047857\" stroke-width=\"1.5\"/><line x1=\"400\" y1=\"209.99\" x2=\"400\" y2=\"229.99\" stroke=\"#047857\" stroke-width=\"2\"/><circle cx=\"450\" cy=\"215.64\" r=\"7\" fill=\"#10B981\" stroke=\"#047857\" stroke-width=\"1.5\"/><line x1=\"450\" y1=\"221.64\" x2=\"450\" y2=\"241.64\" stroke=\"#047857\" stroke-width=\"2\"/><circle cx=\"500\" cy=\"227.29\" r=\"7\" fill=\"#10B981\" stroke=\"#047857\" stroke-width=\"1.5\"/><line x1=\"500\" y1=\"233.29\" x2=\"500\" y2=\"253.29\" stroke=\"#047857\" stroke-width=\"2\"/><circle cx=\"550\" cy=\"238.94\" r=\"7\" fill=\"#10B981\" stroke=\"#047857\" stroke-width=\"1.5\"/><line x1=\"550\" y1=\"244.94\" x2=\"550\" y2=\"264.94\" stroke=\"#047857\" stroke-width=\"2\"/><circle cx=\"600\" cy=\"250.59000000000003\" r=\"7\" fill=\"#10B981\" stroke=\"#047857\" stroke-width=\"1.5\"/><line x1=\"600\" y1=\"256.59000000000003\" x2=\"600\" y2=\"276.59000000000003\" stroke=\"#047857\" stroke-width=\"2\"/><circle cx=\"650\" cy=\"262.24\" r=\"7\" fill=\"#10B981\" stroke=\"#047857\" stroke-width=\"1.5\"/><line x1=\"650\" y1=\"268.24\" x2=\"650\" y2=\"288.24\" stroke=\"#047857\" stroke-width=\"2\"/>\n  <text x=\"185\" y=\"312\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">Sol nu : rigoles, terre emportée</text>\n  <text x=\"525\" y=\"312\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#047857\">Sol couvert : l’eau s’infiltre</text>\n  <text x=\"360\" y=\"350\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Les racines retiennent le sol : la végétation protège contre l’érosion</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Un paysage associe des éléments abiotiques (non vivants) et biotiques (vivants)."
+          },
+          {
+            "num": 2,
+            "label": "L’eau, le vent, la température, les êtres vivants et l’Homme modifient le paysage."
+          },
+          {
+            "num": 3,
+            "label": "La végétation retient le sol : sur un sol nu, le ruissellement creuse des rigoles."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "term-philo-conscience",

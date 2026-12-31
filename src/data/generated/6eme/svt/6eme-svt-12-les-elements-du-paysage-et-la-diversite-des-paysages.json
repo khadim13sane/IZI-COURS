@@ -5,57 +5,187 @@
   "matiere": "svt",
   "numero_chapitre": 12,
   "titre_chapitre": "Les éléments du paysage et la diversité des paysages",
-  "duree_heures": 4,
+  "duree_heures": 8,
   "objectifs_pedagogiques": [
-    "Identifier les éléments d'un paysage local",
-    "Réaliser le croquis d'un paysage et rédiger un compte rendu",
-    "Découvrir la diversité des paysages à partir d'observation de photos ou de films",
-    "Expliquer l'aspect des paysages à partir des propriétés des roches et de l'action des agents d'érosion",
-    "Repérer les transformations subies par un paysage au cours du temps pour découvrir la notion d'évolution"
+    "Distinguer les éléments biotiques et abiotiques d’un paysage.",
+    "Expliquer la diversité des paysages du Sénégal.",
+    "Décrire l’action des agents d’érosion et le rôle de la végétation.",
+    "Réaliser un croquis de paysage légendé."
   ],
   "prerequis": [
-    "Observation de l'environnement immédiat",
-    "Notion d'êtres vivants et d'éléments non vivants",
-    "Vocabulaire de base de l'espace géographique"
+    "Connaître les composantes d’un environnement.",
+    "Savoir lire un schéma légendé."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Un paysage contient :",
+      "options": [
+        "des éléments vivants et non vivants",
+        "seulement des plantes",
+        "seulement des roches",
+        "seulement des bâtiments"
+      ],
+      "correctIndex": 0,
+      "explanation": "Éléments biotiques et abiotiques."
+    },
+    {
+      "question": "Quel agent modifie le relief en ruisselant sur une pente ?",
+      "options": [
+        "l’eau de pluie",
+        "la lumière de la lune",
+        "le son",
+        "le magnétisme"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le ruissellement emporte les particules du sol."
+    },
+    {
+      "question": "Qu’est-ce qui protège le sol contre l’érosion ?",
+      "options": [
+        "la végétation",
+        "les ordures",
+        "le sol nu",
+        "les routes goudronnées partout"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les racines retiennent la terre."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Les éléments caractéristiques d'un paysage",
-      "explication_complete": [
-        "Un paysage est tout ce que l'œil peut observer autour de nous lorsque nous regardons une portion de la surface de la Terre. Qu'il s'agisse d'un environnement urbain à Dakar, d'une mangrove en Casamance, ou d'une savane sahélienne dans le Ferlo, le paysage se compose d'éléments divers et complémentaires que l'on peut regrouper en deux grandes catégories.",
-        "D'une part, les éléments non vivants ou abiotiques constituent le cadre physique et minéral du paysage : le relief (montagnes, vallées, dunes de sable), les cours d'eau (fleuves comme le fleuve Sénégal, marigots, océan Atlantique), les roches affleurantes et les constructions humaines (routes, habitations, ponts).",
-        "D'autre part, les éléments vivants ou biotiques rassemblent l'ensemble de la couverture végétale (forêts classées, baobabs, filaos, champs de mil) ainsi que la faune sauvage ou domestique (troupeaux de zébus, oiseaux, insectes)."
+      "titre": "Les éléments d’un paysage",
+      "introduction": [
+        "Depuis une colline de Thiès, depuis la corniche de Dakar ou au bord du fleuve Sénégal, on regarde l’espace autour de soi : c’est un **paysage**. Un paysage est la portion de la surface de la Terre que l’œil peut embrasser en un coup d’œil. Chaque paysage est un assemblage d’éléments que l’on peut décrire et classer."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Composition d'un paysage",
-          "contenu": "Tout paysage observable est une association d'éléments biotiques (êtres vivants) et d'éléments abiotiques (roches, eau, relief, constructions humaines)."
-        },
+          "numero": "1.1",
+          "titre": "Éléments abiotiques et éléments biotiques",
+          "contenu": [
+            "Les éléments **abiotiques** sont les éléments **non vivants** : le **relief** (plaine, plateau, colline, dune), les **cours d’eau** et la mer (le fleuve Sénégal, un marigot, l’océan Atlantique), les **roches** et le sol, et les **constructions** humaines (routes, maisons, ponts). Les éléments **biotiques** sont les **êtres vivants** : la **végétation** (forêt, savane, baobabs, filaos, champs de mil) et les **animaux** (troupeaux de zébus, oiseaux, insectes).",
+            "Pour **décrire** un paysage, on procède par étapes. On indique d’abord **où** on se trouve et **dans quelle direction** on regarde. On distingue ensuite les **plans** : le **premier plan** (ce qui est près), le **plan intermédiaire**, l’**arrière-plan** (ce qui est loin). Enfin, on nomme les éléments de chaque plan, en séparant le naturel de ce qui est construit par l’homme.",
+            "On peut ensuite réaliser un **croquis** : on trace d’abord la ligne d’horizon, on délimite les grandes zones horizontales, on simplifie les formes au crayon, on colore avec des couleurs conventionnelles (vert pour la végétation, bleu pour l’eau, marron pour le sol), puis on ajoute un **titre** et une **légende** claire."
+          ],
+          "attention": "Méthode et pièges fréquents : le vent et la pluie agissent sur le paysage mais ne sont pas des éléments permanents que l’on dessine : ce sont des agents de modification, pas des éléments du paysage. Un champ cultivé est un élément biotique modifié par l’homme. Dans un croquis, respecte les proportions entre les plans : ce qui est loin est plus petit.",
+          "tableau": {
+            "titre": "Les éléments d’un paysage",
+            "headers": [
+              "Type",
+              "Éléments",
+              "Exemples au Sénégal"
+            ],
+            "rows": [
+              [
+                "Abiotiques naturels",
+                "relief, cours d’eau, roches, sol",
+                "dunes des Niayes, fleuve Sénégal, falaises de Dakar"
+              ],
+              [
+                "Abiotiques humains",
+                "routes, maisons, ponts",
+                "pont Faidherbe à Saint-Louis, routes de Dakar"
+              ],
+              [
+                "Biotiques végétaux",
+                "forêt, savane, champs",
+                "mangrove de Casamance, baobabs, champs de mil"
+              ],
+              [
+                "Biotiques animaux",
+                "animaux sauvages ou élevés",
+                "zébus du Ferlo, oiseaux du Djoudj"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "6s-12-paysage"
+      ]
+    },
+    {
+      "titre": "La diversité des paysages",
+      "introduction": [
+        "Le Sénégal offre une grande variété de paysages sur un territoire relativement petit : un voyageur qui va de Dakar à Kédougou traverse plusieurs paysages très différents."
+      ],
+      "sous_sections": [
         {
-          "type": "ATTENTION",
-          "titre": "Piège fréquent en évaluation",
-          "contenu": "Le vent, bien qu'il agisse sur le paysage en tant qu'agent climatique, n'est pas un élément visible et permanent que l'on qualifie d'élément constitutif direct du paysage. Il ne faut pas le confondre avec le relief ou la végétation."
+          "numero": "2.1",
+          "titre": "Des paysages variés",
+          "contenu": [
+            "Sur la côte nord, la **Grande Côte**, de longues dunes de sable bordent l’océan et les **Niayes**, des dépressions humides où l’on cultive des légumes. Autour de **Dakar**, la côte est rocheuse, avec des falaises et des collines basses comme les Mamelles. Dans le **delta du Saloum** et en **Casamance**, la **mangrove**, forêt de palétuviers qui pousse dans l’eau salée, borde les bras de mer. Au centre et au nord, la **savane sahélienne** du **Ferlo** est une vaste plaine d’herbes sèches et d’arbres épineux. Dans la vallée du **fleuve Sénégal**, des terres inondées l’hivernage sont cultivées en riz. Au sud-est, vers **Kédougou**, le relief est plus accidenté, avec des collines et une végétation plus dense.",
+            "Cette diversité s’explique par plusieurs facteurs : la **nature des roches** (sable, roches dures, argile), le **relief**, le **climat** (quantité de pluie, température), l’**eau** (cours d’eau, mer, nappe) et la **végétation** qui en dépend. L’**activité humaine** (agriculture, villes, routes, mines) ajoute ses marques."
+          ],
+          "tableau": {
+            "titre": "Quelques paysages du Sénégal",
+            "headers": [
+              "Paysage",
+              "Région",
+              "Éléments dominants"
+            ],
+            "rows": [
+              [
+                "Dunes littorales et Niayes",
+                "Grande Côte",
+                "sable, filaos, cultures maraîchères"
+              ],
+              [
+                "Côte rocheuse",
+                "Dakar",
+                "falaises, constructions, océan"
+              ],
+              [
+                "Mangrove",
+                "Saloum, Casamance",
+                "palétuviers, eau salée, bras de mer"
+              ],
+              [
+                "Savane sahélienne",
+                "Ferlo",
+                "herbes sèches, arbres épineux, troupeaux"
+              ],
+              [
+                "Collines",
+                "Kédougou",
+                "relief, forêt claire, ruisseaux"
+              ]
+            ]
+          }
         }
       ]
     },
     {
-      "titre": "2. La diversité des paysages et l'action des agents d'érosion",
-      "explication_complete": [
-        "Les paysages terrestres présentent une immense variété à travers le Sénégal et le monde. Cette diversité s'explique par la nature des roches sous-jacentes et par l'action permanente des agents d'érosion tels que l'eau de pluie, le vent, les variations de température et l'activité des êtres vivants.",
-        "L'eau de pluie provoque le ruissellement sur les pentes, entraînant les particules de sol et modifiant progressivement le relief par le phénomène de lessivage et d'érosion hydrique. Les roches tendres s'usent plus rapidement que les roches dures, ce qui donne naissance à des modelés variés (falaises côtières, collines, glacis d'accumulation).",
-        "L'action de l'Homme joue également un rôle déterminant dans l'évolution et la modification des paysages. L'agriculture, la déforestation, l'urbanisation et l'exploitation des carrières transforment profondément l'environnement, nécessitant des mesures de protection et de gestion durable."
+      "titre": "L’évolution des paysages",
+      "introduction": [
+        "Un paysage n’est pas figé : il change au fil des saisons, des années et des siècles. Ces changements sont dus à l’**érosion** et à l’activité des êtres vivants."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "METHODE",
-          "titre": "Réalisation d'un croquis de paysage",
-          "contenu": "Pour réaliser un croquis de paysage, il faut délimiter les grandes zones horizontales (premier plan, arrière-plan), simplifier les tracés au crayon, utiliser des figuratifs géométriques ou des couleurs normalisées, et ajouter un titre ainsi qu'une légende claire."
+          "numero": "3.1",
+          "titre": "L’érosion et ses agents",
+          "contenu": [
+            "L’**érosion** est l’ensemble des phénomènes qui **usent et transforment** les roches et les sols à la surface de la Terre. Ses **agents** sont l’**eau de pluie**, qui ruisselle sur les pentes, creuse des rigoles et emporte les particules de sol ; le **vent**, qui déplace le sable et construit des dunes ; les **variations de température**, qui font éclater les roches par alternance de chaleur et de froid ; et les **êtres vivants**, dont les racines élargissent les fissures.",
+            "Les roches **tendres** s’usent plus vite que les roches **dures**. Ainsi, une falaise de roche dure résiste aux vagues, tandis qu’une berge sableuse recule. Les modifications sont souvent lentes, mais certaines sont rapides, comme le ravinement après une forte pluie sur un sol nu."
+          ]
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Impact de la végétation sur l'érosion",
-          "contenu": "Dans une zone en pente, la présence de racines d'arbres et d'un couvert végétal dense retient le sol et freine le ruissellement de l'eau, protégeant ainsi le terrain contre les glissements de terrain et l'érosion."
+          "numero": "3.2",
+          "titre": "La végétation protège, l’Homme transforme",
+          "contenu": [
+            "Observons deux parcelles voisines sur une pente après une forte pluie. La parcelle couverte d’herbe et d’arbres garde son sol : l’eau s’infiltre doucement et les **racines** retiennent la terre. La parcelle de **sol nu** est creusée de rigoles et sa terre est emportée vers le bas : c’est le **ruissellement**. On peut le vérifier avec deux bacs inclinés, l’un avec de l’herbe, l’autre avec de la terre nue, sur lesquels on verse la même quantité d’eau : on recueille bien plus de terre au bas du bac nu.",
+            "L’**Homme** peut **aggraver** l’érosion par la **déforestation**, les feux de brousse, le surpâturage et certaines pratiques agricoles. Il peut aussi la **limiter** en **plantant des arbres** : les filaos qui fixent les dunes des Niayes, les palétuviers replantés dans la mangrove, la Grande Muraille Verte, ou en construisant des cordons de pierres sur les pentes cultivées. Protéger les paysages, c’est préserver les sols qui nourrissent les populations."
+          ],
+          "attention": "Méthode et pièges fréquents : pour expliquer un changement de paysage, nomme toujours l’agent (eau, vent, température, êtres vivants, Homme) et son action (ruissellement, transport, éclatement). Ne dis pas que « les paysages ne changent jamais » : ils évoluent, lentement ou rapidement. Et ne conclus pas que l’érosion est toujours une catastrophe : c’est aussi elle qui façonne les paysages.",
+          "exemples_resolus": [
+            {
+              "titre": "Deux bacs inclinés",
+              "enonce": "On verse $2\\text{ L}$ d’eau sur chaque bac. On recueille $1{,}5\\text{ g}$ de terre en bas du bac couvert d’herbe et $30\\text{ g}$ en bas du bac de sol nu. Combien de fois la perte est-elle plus grande sur sol nu ?",
+              "etapes": [
+                "On compare : $\\dfrac{30}{1{,}5} = 20$."
+              ],
+              "conclusion": "La perte de terre est $20$ fois plus grande sur le sol nu : la végétation protège contre l’érosion (valeurs choisies pour l’exemple)."
+            }
+          ]
         }
       ]
     }
@@ -64,62 +194,78 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Vrai ou Faux",
-      "enonce": "Parmi les affirmations suivantes, écris la lettre correspondante et indique V pour vrai ou F pour faux : a) Les propriétés des roches déterminent en partie l'aspect d'un paysage. b) L'aspect des paysages ne change pas au cours du temps. c) La circulation de l'eau de pluie contribue à la modification des paysages. d) Les paysages sont tous identiques.",
+      "titre": "Vrai ou faux",
+      "enonce": "Écris V ou F et corrige les phrases fausses : a) La nature des roches influence l’aspect d’un paysage. b) Les paysages ne changent jamais. c) L’eau de pluie contribue à modifier les paysages. d) Tous les paysages sont identiques.",
       "corrige_etapes": [
-        "a) Vrai : Les roches dures résistent mieux à l'érosion que les roches tendres.",
-        "b) Faux : Les paysages évoluent constamment sous l'effet de l'érosion et des activités humaines.",
-        "c) Vrai : Le ruissellement de l'eau modifie le relief et transporte les sédiments.",
-        "d) Faux : La diversité des climats et des roches crée une grande variété de paysages."
+        "a) Vrai : les roches dures et tendres s’usent différemment, ce qui donne des reliefs variés.",
+        "b) Faux : les paysages évoluent sous l’action de l’eau, du vent, de la température, des êtres vivants et de l’Homme.",
+        "c) Vrai : la pluie ruisselle et emporte des particules. d) Faux : les paysages sont très variés, comme la mangrove, la savane et les dunes du Sénégal."
       ],
-      "necessite_schema": false
+      "necessite_schema": false,
+      "description_schema": ""
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Compléter le texte sur l'érosion",
-      "enonce": "Recopie et complète le texte avec les mots suivants : racines, sol, ruissellement, végétation, pentus, roches, modelé. Le phénomène d'érosion est plus important lorsque le couvert végétal est faible. En effet, les ......... des arbres s'ancrent profondément dans le ......... et empêchent sa dégradation par le ......... des eaux.",
+      "titre": "Classer les éléments",
+      "enonce": "Classe en éléments biotiques ou abiotiques : baobab, fleuve Sénégal, zébu, dune, route, filao, falaise.",
       "corrige_etapes": [
-        "1. Identifier les termes adaptés au contexte de l'érosion des sols.",
-        "2. Insérer 'racines' pour l'ancrage des arbres.",
-        "3. Insérer 'sol' pour la couche superficielle de la terre.",
-        "4. Insérer 'ruissellement' pour l'action mécanique de l'eau."
+        "Éléments biotiques : le baobab, le zébu et le filao, car ce sont des êtres vivants.",
+        "Éléments abiotiques : le fleuve Sénégal, la dune, la route et la falaise, car ils ne sont pas vivants.",
+        "La route est un élément abiotique construit par l’Homme, la dune est un élément abiotique naturel."
       ],
-      "necessite_schema": false
+      "necessite_schema": false,
+      "description_schema": ""
     },
     {
       "numero": 3,
-      "type": "Approfondissement",
-      "titre": "Identification des intrus et agents de modification",
-      "enonce": "Parmi les éléments suivants : vent, cours d'eau, relief, végétaux. 1- Identifie l'intrus non caractéristique du paysage. 2- Cite trois éléments pouvant entraîner la modification du paysage.",
+      "type": "Application",
+      "titre": "Trouver l’intrus",
+      "enonce": "Parmi vent, cours d’eau, relief, végétaux : 1) lequel n’est pas un élément permanent et visible du paysage ? 2) Cite trois facteurs qui peuvent le modifier.",
       "corrige_etapes": [
-        "1. L'intrus est le vent, car il s'agit d'un phénomène météorologique invisible de manière permanente contrairement au relief ou aux végétaux.",
-        "2. Les trois éléments modifiant le paysage sont : l'eau de pluie (ruissellement), la végétation (action des racines et couverture du sol) et l'action de l'Homme (constructions, agriculture)."
+        "1) Le vent n’est pas un élément visible et permanent : c’est un agent de modification du paysage.",
+        "2) Trois facteurs de modification : l’eau de pluie par le ruissellement, les variations de température qui fissurent les roches, et l’Homme par la déforestation ou les constructions.",
+        "Le relief, le cours d’eau et les végétaux sont des éléments du paysage."
       ],
-      "necessite_schema": false
+      "necessite_schema": false,
+      "description_schema": ""
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Analyse comparative de paysages côtiers",
-      "enonce": "À partir de l'observation d'un paysage côtier en Casamance et d'un paysage côtier rocheux à Dakar : 1. Identifie les éléments caractéristiques de ces paysages. 2. Explique deux facteurs responsables de leur évolution au cours du temps.",
+      "type": "Approfondissement",
+      "titre": "Deux parcelles à Kaffrine",
+      "enonce": "Après de fortes pluies, des élèves de Kaffrine comparent deux parcelles voisines sur une pente. La parcelle A est couverte d’herbe et d’arbres. La parcelle B est un sol nu. Sur B, ils observent des rigoles et de la terre entraînée vers le bas ; sur A, l’eau s’infiltre et le sol reste en place. a) Quel agent d’érosion agit sur B ? b) Pourquoi A est-elle protégée ? c) Cite une action de l’homme qui accentue l’érosion et une qui la limite.",
       "corrige_etapes": [
-        "1. Relevé des éléments : mer, sable, rochers volcaniques, vagues, végétation littorale.",
-        "2. Premier facteur : l'action mécanique des vagues (marée, houle) qui érode la roche ou déplace le sable.",
-        "3. Second facteur : l'action humaine (aménagements côtiers, urbanisation, extraction de sable)."
+        "a) L’eau de pluie, qui ruisselle sur la pente de la parcelle B et emporte les particules de sol.",
+        "b) Sur A, les racines retiennent la terre et les feuilles ralentissent la pluie ; l’eau s’infiltre au lieu de ruisseler.",
+        "c) La déforestation accentue l’érosion ; la plantation d’arbres ou de haies, ou les cordons de pierres sur la pente, la limitent."
       ],
-      "necessite_schema": true,
-      "description_schema": "Schéma comparatif montrant d'une part une plage de sable en pente douce avec une mangrove et d'autre part une falaise rocheuse battue par les vagues."
+      "necessite_schema": false,
+      "description_schema": ""
     },
     {
       "numero": 5,
       "type": "Approfondissement",
-      "titre": "Le ruissellement sur un sol nu à Kaffrine",
-      "enonce": "Après de fortes pluies, des élèves de Kaffrine comparent deux parcelles voisines sur une pente. La parcelle A est couverte d'herbe et d'arbres. La parcelle B est un sol nu, sans végétation. Sur la parcelle B, ils observent des rigoles et de la terre entraînée vers le bas de la pente ; sur la parcelle A, l'eau s'infiltre et le sol reste en place.\n1) Quel agent d'érosion agit sur la parcelle B ?\n2) Explique pourquoi la parcelle A est protégée.\n3) Cite une action de l'homme qui peut accentuer l'érosion et une action qui peut la limiter.",
+      "titre": "Deux paysages côtiers",
+      "enonce": "Compare un paysage côtier de Casamance (mangrove) et un paysage côtier rocheux de Dakar. a) Identifie les éléments caractéristiques de chacun. b) Explique deux facteurs qui expliquent leurs différences et leur évolution.",
       "corrige_etapes": [
-        "1) L'eau de pluie qui ruisselle : c'est un agent d'érosion qui détache et transporte la terre.",
-        "2) Sur la parcelle A, les racines retiennent le sol et les feuilles ralentissent la pluie ; l'eau s'infiltre au lieu de ruisseler.",
-        "3) Couper les arbres et laisser le sol nu accentue l'érosion ; planter des arbres ou de l'herbe, ou cultiver en suivant les courbes de la pente, la limite."
+        "a) En Casamance : palétuviers, eau salée, bras de mer, vase ; à Dakar : falaises, roches dures, océan, constructions.",
+        "b) La nature du sol et des roches (vase contre roches dures) et le climat, qui est plus humide en Casamance, expliquent la différence.",
+        "Les vagues et le ruissellement usent la côte rocheuse, alors que la mangrove est modifiée par les marées et par l’exploitation du bois."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Croquis et protection du paysage",
+      "enonce": "Sujet : depuis le plateau de Thiès, un élève observe une plaine traversée par une route, avec un village au premier plan, des champs de mil au plan intermédiaire et une forêt claire à l’arrière-plan. a) Fais la liste des éléments biotiques et abiotiques. b) Décris les trois plans du croquis. c) Explique pourquoi les champs sans arbres risquent plus l’érosion. d) Propose trois mesures pour protéger ce paysage.",
+      "corrige_etapes": [
+        "a) Biotiques : les champs de mil et la forêt ; abiotiques : la route, les maisons du village, le relief et le sol.",
+        "b) Premier plan : le village ; plan intermédiaire : les champs de mil ; arrière-plan : la forêt claire ; on ajoute un titre et une légende.",
+        "c) Sans arbres, le sol nu est exposé : l’eau de pluie ruisselle, creuse des rigoles et emporte la terre, car aucune racine ne la retient.",
+        "d) Planter des arbres et des haies, éviter les feux de brousse, construire des cordons de pierres sur les pentes."
       ],
       "necessite_schema": false,
       "description_schema": ""
@@ -127,109 +273,222 @@
   ],
   "quiz": [
     {
-      "question": "Qu'appelle-t-on élément biotique dans un paysage ?",
+      "question": "Un élément biotique est :",
       "options": [
-        "Une roche",
-        "Un être vivant",
-        "Une route",
-        "De l'eau"
+        "un être vivant",
+        "une roche",
+        "une route",
+        "un fleuve"
       ],
-      "correctIndex": 1,
-      "explanation": "Les éléments biotiques correspondent aux êtres vivants (animaux, végétaux, micro-organismes)."
+      "correctIndex": 0,
+      "explanation": "Le baobab est biotique."
     },
     {
-      "question": "Quel agent est principalement responsable du modelé des paysages par lessivage des sols ?",
+      "question": "Un élément abiotique est :",
       "options": [
-        "Le vent uniquement",
-        "L'eau de pluie et le ruissellement",
-        "Les rayonnements solaires",
-        "La température atmosphérique"
+        "non vivant",
+        "vivant",
+        "un animal",
+        "un champ de mil seulement"
       ],
-      "correctIndex": 1,
-      "explanation": "L'eau de pluie et le ruissellement provoquent l'érosion hydrique et le transport des particules du sol."
+      "correctIndex": 0,
+      "explanation": "Relief, eau, roches, constructions."
     },
     {
-      "question": "Parmi ces éléments, lequel est un élément abiotique ?",
+      "question": "Le premier plan d’un paysage est :",
       "options": [
-        "Un baobab",
-        "Un zébu",
-        "Une colline rocheuse",
-        "Un oiseau"
+        "ce qui est le plus proche de l’observateur",
+        "ce qui est le plus loin",
+        "le ciel",
+        "la légende"
       ],
-      "correctIndex": 2,
-      "explanation": "Une colline rocheuse fait partie du relief et des roches, qui sont des éléments non vivants (abiotiques)."
+      "correctIndex": 0,
+      "explanation": "Puis le plan intermédiaire et l’arrière-plan."
     },
     {
-      "question": "Quel est l'effet de la végétation sur l'érosion des sols en pente ?",
+      "question": "La mangrove est un paysage de :",
       "options": [
-        "Elle accélère le départ de la terre",
-        "Elle n'a aucun effet",
-        "Elle retient le sol grâce aux racines et réduit l'érosion",
-        "Elle détruit la roche mère"
+        "Casamance et du Saloum",
+        "Kédougou seulement",
+        "Dakar seulement",
+        "Tambacounda seulement"
       ],
-      "correctIndex": 2,
-      "explanation": "Les racines des plantes s'ancrent dans le sol et forment un barrage naturel contre le ruissellement et l'érosion."
+      "correctIndex": 0,
+      "explanation": "Forêt de palétuviers dans l’eau salée."
     },
     {
-      "question": "Comment appelle-t-on le dessin simplifié d'un paysage observé sur le terrain ?",
+      "question": "Le Ferlo est surtout :",
       "options": [
-        "Une carte topographique",
-        "Un croquis de paysage",
-        "Un schéma fonctionnel",
-        "Un profil en travers"
+        "une savane sahélienne",
+        "une mangrove",
+        "une côte rocheuse",
+        "un lac"
       ],
-      "correctIndex": 1,
-      "explanation": "Le croquis est la représentation graphique simplifiée d'un paysage mettant en valeur ses traits essentiels."
+      "correctIndex": 0,
+      "explanation": "Herbes sèches et arbres épineux."
     },
     {
-      "question": "L'Homme modifie-t-il les paysages ?",
+      "question": "L’érosion est :",
       "options": [
-        "Non, jamais",
-        "Oui, par ses activités (agriculture, construction, carrières)",
-        "Uniquement par la parole",
-        "Seulement en zone désertique"
+        "l’usure et la transformation des roches et des sols",
+        "la croissance des plantes",
+        "la formation des nuages",
+        "la naissance d’un fleuve"
       ],
-      "correctIndex": 1,
-      "explanation": "Les activités anthropiques transforment profondément l'aspect des paysages au fil du temps."
+      "correctIndex": 0,
+      "explanation": "Ses agents sont l’eau, le vent, la température…"
+    },
+    {
+      "question": "Les roches tendres s’usent :",
+      "options": [
+        "plus vite que les roches dures",
+        "moins vite que les roches dures",
+        "jamais",
+        "à la même vitesse"
+      ],
+      "correctIndex": 0,
+      "explanation": "La dureté influence l’érosion."
+    },
+    {
+      "question": "Le ruissellement est :",
+      "options": [
+        "l’écoulement de l’eau sur une pente",
+        "le vent du désert",
+        "la fonte de la neige",
+        "une roche"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il emporte les particules de sol."
+    },
+    {
+      "question": "Les racines des plantes :",
+      "options": [
+        "retiennent le sol",
+        "creusent les rigoles",
+        "accélèrent l’érosion",
+        "dessèchent l’eau"
+      ],
+      "correctIndex": 0,
+      "explanation": "La végétation protège contre l’érosion."
+    },
+    {
+      "question": "Quelle action de l’homme limite l’érosion ?",
+      "options": [
+        "planter des arbres",
+        "couper toute la forêt",
+        "brûler les herbes",
+        "laisser le sol nu"
+      ],
+      "correctIndex": 0,
+      "explanation": "Reboisement, haies, cordons pierreux."
+    },
+    {
+      "question": "Un croquis de paysage comporte :",
+      "options": [
+        "un titre et une légende",
+        "seulement des couleurs",
+        "aucun plan",
+        "une photographie"
+      ],
+      "correctIndex": 0,
+      "explanation": "On le réalise avec des plans et des conventions."
     }
   ],
   "fiche_memo": [
-    "Un paysage se compose d'éléments biotiques (êtres vivants) et abiotiques (relief, eau, roches, constructions).",
-    "L'érosion est le processus d'usure et de transformation des roches et des sols par les agents naturels.",
-    "L'eau de pluie et le vent sont les principaux agents climatiques modifiant la surface de la Terre.",
-    "La couverture végétale protège efficacement les sols contre l'érosion hydrique et les glissements de terrain.",
-    "Le croquis de paysage comporte des plans distincts (premier plan, arrière-plan) et une légende explicative.",
-    "L'Homme participe activement à l'évolution des paysages à travers l'urbanisation, l'agriculture et l'exploitation minière."
+    "Paysage : portion de la surface de la Terre que l’on observe ; éléments abiotiques (relief, eau, roches, constructions) et biotiques (végétation, animaux).",
+    "Pour décrire : repérer les plans (premier plan, plan intermédiaire, arrière-plan).",
+    "Diversité : nature des roches, relief, climat, eau, végétation, activité humaine.",
+    "Paysages du Sénégal : dunes et Niayes, côte rocheuse, mangrove, savane du Ferlo, vallée du fleuve, collines de Kédougou.",
+    "Érosion : usure des roches et des sols par l’eau, le vent, la température, les êtres vivants et l’Homme.",
+    "La végétation protège le sol ; la déforestation aggrave l’érosion, le reboisement la limite."
   ],
   "lexique": [
     {
       "terme": "Paysage",
-      "definition": "Ensemble des éléments visibles d'une portion de la surface terrestre."
+      "definition": "Portion de la surface de la Terre que l’on peut observer d’un lieu."
     },
     {
-      "terme": "Éléments biotiques",
-      "definition": "Composants vivants d'un écosystème ou d'un paysage (faune, flore)."
+      "terme": "Abiotique",
+      "definition": "Qui ne concerne pas les êtres vivants."
     },
     {
-      "terme": "Éléments abiotiques",
-      "definition": "Composants non vivants d'un paysage (roches, eau, relief, climat)."
+      "terme": "Biotique",
+      "definition": "Qui concerne les êtres vivants."
+    },
+    {
+      "terme": "Relief",
+      "definition": "Forme de la surface de la Terre : plaine, colline, dune."
     },
     {
       "terme": "Érosion",
-      "definition": "Processus d'usure, de désagrégation et de transport des roches et des sols par des agents externes."
+      "definition": "Usure et transformation des roches et des sols."
     },
     {
       "terme": "Ruissellement",
-      "definition": "Écoulement des eaux de pluie à la surface du sol sans s'infiltrer."
+      "definition": "Écoulement de l’eau de pluie sur une pente."
     },
     {
       "terme": "Croquis",
-      "definition": "Dessin d'observation schématique et synthétique d'un paysage."
+      "definition": "Dessin simplifié d’un paysage avec titre et légende."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un paysage ?",
+      "back": "Une portion de la surface de la Terre que l’on observe."
+    },
+    {
+      "tag": "Liste",
+      "front": "Éléments abiotiques ?",
+      "back": "Relief, cours d’eau, roches, constructions."
+    },
+    {
+      "tag": "Liste",
+      "front": "Éléments biotiques ?",
+      "back": "Végétation, animaux, champs cultivés."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que l’érosion ?",
+      "back": "L’usure et la transformation des roches et des sols."
+    },
+    {
+      "tag": "Liste",
+      "front": "Agents de l’érosion ?",
+      "back": "Eau, vent, température, êtres vivants, Homme."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment protéger un sol ?",
+      "back": "Par la végétation, les arbres, les haies et les cordons de pierres."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
   },
-  "partie": "SCIENCES DE LA TERRE",
-  "resume_court": "Étude des composantes des paysages sénégalais, des agents d'érosion naturelle et de l'impact des activités humaines sur leur évolution."
+  "partie": "Partie 6 : Thème 6, Les paysages (sciences de la Terre)",
+  "resume_court": "Décrire un paysage en distinguant ses éléments abiotiques et biotiques, expliquer la diversité des paysages (roches, climat, végétation, Homme), identifier les agents de l’érosion et réaliser un croquis de paysage.",
+  "schemas": [
+    {
+      "id": "6s-12-paysage",
+      "titre": "Schéma : éléments du paysage et rôle de la végétation contre l’érosion",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 360\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma du paysage : éléments abiotiques et biotiques ; agents qui modifient le paysage (pluie, vent, température, êtres vivants, Homme) ; comparaison d’une pente sans végétation, où l’eau ruisselle et emporte la terre, et d’une pente couverte de végétation, où l’eau s’infiltre\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"360\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Un paysage : éléments et évolution</text>\n  <rect x=\"20\" y=\"36\" width=\"215\" height=\"64\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"127\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Éléments abiotiques</text><text x=\"127\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">relief, cours d’eau, roches</text><text x=\"127\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">routes, maisons</text>\n  <rect x=\"252\" y=\"36\" width=\"215\" height=\"64\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Éléments biotiques</text><text x=\"360\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">végétation, animaux</text><text x=\"360\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">champs cultivés</text>\n  <rect x=\"484\" y=\"36\" width=\"216\" height=\"64\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"592\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Agents de modification</text><text x=\"592\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pluie, vent, température</text><text x=\"592\" y=\"91\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">êtres vivants, Homme</text>\n  <text x=\"360\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Même pluie, deux pentes différentes</text>\n  <line x1=\"60\" y1=\"128\" x2=\"52\" y2=\"150\" stroke=\"#3B82F6\" stroke-width=\"2\"/><line x1=\"90\" y1=\"132\" x2=\"82\" y2=\"154\" stroke=\"#3B82F6\" stroke-width=\"2\"/><line x1=\"120\" y1=\"128\" x2=\"112\" y2=\"150\" stroke=\"#3B82F6\" stroke-width=\"2\"/><line x1=\"130\" y1=\"128\" x2=\"122\" y2=\"150\" stroke=\"#3B82F6\" stroke-width=\"2\"/><line x1=\"160\" y1=\"132\" x2=\"152\" y2=\"154\" stroke=\"#3B82F6\" stroke-width=\"2\"/><line x1=\"190\" y1=\"128\" x2=\"182\" y2=\"150\" stroke=\"#3B82F6\" stroke-width=\"2\"/><line x1=\"200\" y1=\"128\" x2=\"192\" y2=\"150\" stroke=\"#3B82F6\" stroke-width=\"2\"/><line x1=\"230\" y1=\"132\" x2=\"222\" y2=\"154\" stroke=\"#3B82F6\" stroke-width=\"2\"/><line x1=\"260\" y1=\"128\" x2=\"252\" y2=\"150\" stroke=\"#3B82F6\" stroke-width=\"2\"/><line x1=\"400\" y1=\"128\" x2=\"392\" y2=\"150\" stroke=\"#3B82F6\" stroke-width=\"2\"/><line x1=\"430\" y1=\"132\" x2=\"422\" y2=\"154\" stroke=\"#3B82F6\" stroke-width=\"2\"/><line x1=\"460\" y1=\"128\" x2=\"452\" y2=\"150\" stroke=\"#3B82F6\" stroke-width=\"2\"/><line x1=\"470\" y1=\"128\" x2=\"462\" y2=\"150\" stroke=\"#3B82F6\" stroke-width=\"2\"/><line x1=\"500\" y1=\"132\" x2=\"492\" y2=\"154\" stroke=\"#3B82F6\" stroke-width=\"2\"/><line x1=\"530\" y1=\"128\" x2=\"522\" y2=\"150\" stroke=\"#3B82F6\" stroke-width=\"2\"/><line x1=\"540\" y1=\"128\" x2=\"532\" y2=\"150\" stroke=\"#3B82F6\" stroke-width=\"2\"/><line x1=\"570\" y1=\"132\" x2=\"562\" y2=\"154\" stroke=\"#3B82F6\" stroke-width=\"2\"/><line x1=\"600\" y1=\"128\" x2=\"592\" y2=\"150\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <polygon points=\"30,330 30,205 340,277 340,330\" fill=\"#F5E6C8\" stroke=\"#92400E\" stroke-width=\"2\"/>\n  <polygon points=\"370,330 370,205 680,277 680,330\" fill=\"#F5E6C8\" stroke=\"#92400E\" stroke-width=\"2\"/>\n  <path d=\"M70 218 q10 6 4 16 M150 236 q10 6 4 16 M230 254 q10 6 4 16\" stroke=\"#E85D3F\" stroke-width=\"3\" fill=\"none\"/>\n  <circle cx=\"400\" cy=\"203.99\" r=\"7\" fill=\"#10B981\" stroke=\"#047857\" stroke-width=\"1.5\"/><line x1=\"400\" y1=\"209.99\" x2=\"400\" y2=\"229.99\" stroke=\"#047857\" stroke-width=\"2\"/><circle cx=\"450\" cy=\"215.64\" r=\"7\" fill=\"#10B981\" stroke=\"#047857\" stroke-width=\"1.5\"/><line x1=\"450\" y1=\"221.64\" x2=\"450\" y2=\"241.64\" stroke=\"#047857\" stroke-width=\"2\"/><circle cx=\"500\" cy=\"227.29\" r=\"7\" fill=\"#10B981\" stroke=\"#047857\" stroke-width=\"1.5\"/><line x1=\"500\" y1=\"233.29\" x2=\"500\" y2=\"253.29\" stroke=\"#047857\" stroke-width=\"2\"/><circle cx=\"550\" cy=\"238.94\" r=\"7\" fill=\"#10B981\" stroke=\"#047857\" stroke-width=\"1.5\"/><line x1=\"550\" y1=\"244.94\" x2=\"550\" y2=\"264.94\" stroke=\"#047857\" stroke-width=\"2\"/><circle cx=\"600\" cy=\"250.59000000000003\" r=\"7\" fill=\"#10B981\" stroke=\"#047857\" stroke-width=\"1.5\"/><line x1=\"600\" y1=\"256.59000000000003\" x2=\"600\" y2=\"276.59000000000003\" stroke=\"#047857\" stroke-width=\"2\"/><circle cx=\"650\" cy=\"262.24\" r=\"7\" fill=\"#10B981\" stroke=\"#047857\" stroke-width=\"1.5\"/><line x1=\"650\" y1=\"268.24\" x2=\"650\" y2=\"288.24\" stroke=\"#047857\" stroke-width=\"2\"/>\n  <text x=\"185\" y=\"312\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">Sol nu : rigoles, terre emportée</text>\n  <text x=\"525\" y=\"312\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#047857\">Sol couvert : l’eau s’infiltre</text>\n  <text x=\"360\" y=\"350\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Les racines retiennent le sol : la végétation protège contre l’érosion</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Un paysage associe des éléments abiotiques (non vivants) et biotiques (vivants)."
+        },
+        {
+          "num": 2,
+          "label": "L’eau, le vent, la température, les êtres vivants et l’Homme modifient le paysage."
+        },
+        {
+          "num": 3,
+          "label": "La végétation retient le sol : sur un sol nu, le ruissellement creuse des rigoles."
+        }
+      ]
+    }
+  ]
 }

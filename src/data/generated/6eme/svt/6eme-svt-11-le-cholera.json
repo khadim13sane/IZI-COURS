@@ -5,131 +5,262 @@
   "matiere": "svt",
   "numero_chapitre": 11,
   "titre_chapitre": "Le choléra",
-  "duree_heures": 4,
+  "duree_heures": 8,
   "objectifs_pedagogiques": [
-    "Recenser les manifestations du choléra à partir de discussions et de situations cliniques",
-    "Faire une synthèse rigoureuse des manifestations cliniques de la maladie",
-    "Identifier l'agent pathogène responsable du choléra à partir de documents iconographiques et historiques",
-    "Découvrir le mode de transmission de l'agent pathogène dans l'environnement",
-    "Proposer des moyens de prévention efficaces et adaptés contre le choléra",
-    "Concevoir et présenter des outils de sensibilisation communautaire"
+    "Reconnaître les symptômes du choléra et son agent pathogène.",
+    "Expliquer la transmission et les facteurs de propagation.",
+    "Lire et interpréter un diagramme de cas par mois.",
+    "Proposer des mesures de prévention et connaître les premiers gestes."
   ],
   "prerequis": [
-    "Notion de microbe et de contamination microbienne",
-    "Règles d'hygiène de base (lavage des mains, salubrité de l'eau)",
-    "Observation d'un tableau de données et construction de graphiques simples"
+    "Savoir ce qu’est une bactérie.",
+    "Connaître le péril fécal."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Par quoi le choléra est-il causé ?",
+      "options": [
+        "une bactérie en forme de virgule",
+        "un moustique",
+        "un ver",
+        "un champignon"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est le vibrion cholérique."
+    },
+    {
+      "question": "Quel est le danger principal du choléra ?",
+      "options": [
+        "la déshydratation",
+        "la fracture",
+        "la vue",
+        "l’oreille"
+      ],
+      "correctIndex": 0,
+      "explanation": "La diarrhée fait perdre beaucoup d’eau."
+    },
+    {
+      "question": "Quel geste évite le choléra ?",
+      "options": [
+        "boire de l’eau potable ou bouillie",
+        "boire l’eau de la flaque",
+        "manger avec les mains sales",
+        "marcher pieds nus"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’eau est le principal vecteur."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Manifestations cliniques et agent pathogène du choléra",
-      "explication_complete": [
-        "Le choléra est une affection diarrhéique épidémique redoutable qui sévit particulièrement dans les zones où l'accès à l'eau potable et à l'assainissement fait défaut, comme cela est souvent observé lors des périodes d'hivernage ou après des inondations dans les banlieues urbaines de Dakar et d'autres régions du Sénégal. Cliniquement, la maladie se manifeste brutalement par des vomissements répétés et des diarrhées liquides abondantes, souvent comparées à de l'eau de riz. Ces symptômes s'accompagnent rapidement de crampes musculaires douloureuses, de maux de ventre intenses et d'une déshydratation aiguë qui, en l'absence de prise en charge médicale rapide, peut mener fatale à la mort.",
-        "L'agent causal de cette affection est une bactérie microscopique en forme de virgule, appelée scientifiquement *Vibrio cholerae* ou plus communément le vibrion cholérique ou bacille cholérique. Découvert notamment par l'anatomiste Filippo Pacini en 1854, ce micro-organisme pathogène se multiplie activement dans le tube digestif humain lorsqu'il est ingéré, sécrétant une toxine responsable des pertes hydro-électrolytiques massives caractéristiques de la pathologie."
+      "titre": "Reconnaître le choléra",
+      "introduction": [
+        "Après de fortes pluies, des quartiers de Pikine ou de la banlieue de Dakar sont parfois inondés. Les puits sont souillés et certains habitants tombent malades en quelques heures : diarrhée violente, vomissements, grande faiblesse. Les agents de santé craignent alors une épidémie de **choléra**."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Définition du choléra",
-          "contenu": "Le choléra est une toxi-infection intestinale aiguë hautement contagieuse, provoquée par une bactérie en forme de virgule nommée vibrion cholérique (*Vibrio cholerae*). Elle se manifeste par des vomissements et une diarrhée aqueuse massive entraînant une déshydratation rapide."
+          "numero": "1.1",
+          "titre": "Les symptômes et l’agent pathogène",
+          "contenu": [
+            "Le **choléra** est une maladie de l’intestin qui se déclare **brutalement**. Le malade a des **vomissements** répétés et des **diarrhées liquides** très abondantes, souvent comparées à de l’**eau de riz**. Il souffre de **crampes** musculaires et de maux de ventre. Comme il perd énormément d’eau et de sels minéraux, il se **déshydrate** : bouche sèche, yeux enfoncés, grande faiblesse. Sans soins rapides, la déshydratation peut entraîner la **mort**, surtout chez l’enfant.",
+            "La maladie est causée par une **bactérie** minuscule en forme de **virgule**, le **vibrion cholérique**. Elle se multiplie dans l’intestin et libère une substance toxique qui provoque la diarrhée. Une bactérie est un être unicellulaire : elle se multiplie par **scissiparité**, et très vite lorsque les conditions lui conviennent. Le choléra est **très contagieux** : il peut toucher beaucoup de personnes en peu de temps et devenir une **épidémie**. Le vibrion a été observé pour la première fois par l’anatomiste italien Filippo Pacini en 1854, puis décrit en détail par Robert Koch en 1883."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confonds pas le choléra, maladie bactérienne due à une eau ou des aliments souillés, avec le paludisme, maladie parasitaire transmise par un moustique. Dans un exercice, retiens trois indices : l’agent pathogène (bactérie, parasite, ver), le mode de transmission, et le signe dominant (diarrhée liquide pour le choléra, fièvre pour le paludisme).",
+          "tableau": {
+            "titre": "Trois maladies à ne pas confondre",
+            "headers": [
+              "Maladie",
+              "Agent pathogène",
+              "Transmission",
+              "Signe marquant"
+            ],
+            "rows": [
+              [
+                "Paludisme",
+                "parasite (Plasmodium)",
+                "piqûre d’anophèle",
+                "fièvre, frissons"
+              ],
+              [
+                "Ascaridiase",
+                "ver (ascaris)",
+                "œufs avalés, péril fécal",
+                "douleurs, toux, amaigrissement"
+              ],
+              [
+                "Choléra",
+                "bactérie (vibrion)",
+                "eau et aliments souillés",
+                "diarrhée liquide, déshydratation"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "6s-11-cholera"
+      ]
+    },
+    {
+      "titre": "Comment le choléra se propage",
+      "introduction": [
+        "Une épidémie ne naît pas par hasard : elle suit les chemins de l’eau, des mains et des aliments. Comprendre ces chemins permet de les couper."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Eau, mains et aliments souillés",
+          "contenu": [
+            "Le vibrion quitte le corps d’un malade avec ses **selles** et ses **vomissements**. S’ils contaminent une **source d’eau**, un puits, un marigot ou un seau, toute personne qui boit cette eau peut tomber malade. Les **mouches** transportent aussi les germes des excréments vers les aliments non couverts. Le lavage du linge d’un malade dans un réservoir d’eau potable, ou le fait de préparer à manger sans se laver les mains, propagent la maladie. C’est une maladie du **péril fécal**.",
+            "Certaines situations favorisent la propagation : les **inondations**, qui mélangent les eaux usées et l’eau des puits ; les **pannes de forage**, qui obligent les villageois à boire l’eau des marigots ; la saison des **pluies**, qui contamine les points d’eau ; le manque de **latrines** et les grands rassemblements sans eau potable. En 2005, une épidémie a touché des quartiers de la banlieue de Dakar.",
+            "Pendant une épidémie, les agents de santé **isolent** les malades dans un centre de traitement, **désinfectent** les objets et les sols souillés, surveillent l’eau des quartiers touchés et recherchent les personnes qui ont été en contact avec les malades. Les familles doivent, de leur côté, signaler très vite tout cas de diarrhée aiguë au poste de santé le plus proche."
+          ]
         },
         {
-          "type": "ATTENTION",
-          "titre": "Piège fréquent en évaluation",
-          "contenu": "Ne pas confondre le choléra, qui est une infection bactérienne hydrique provoquant une déshydratation fulminante par diarrhée liquide, avec le paludisme, qui est une maladie parasitaire transmise par les moustiques anophèles."
+          "numero": "2.2",
+          "titre": "Lire une courbe de cas",
+          "contenu": [
+            "Pour suivre une épidémie, les services de santé comptent les **malades chaque mois** et tracent un diagramme. Le diagramme du schéma indique le nombre de cas dans un centre de santé de la banlieue de Dakar : $0$ en janvier et février, $2$ en mars, $6$ en mai, $12$ en juillet, puis le maximum de $30$ cas en août et en septembre, avant la baisse jusqu’à $3$ cas en décembre. Le nombre total de cas dans l’année est $0+0+2+3+6+8+12+30+30+15+6+3 = 115$.",
+            "Pour lire un diagramme, on repère d’abord le **maximum** (août et septembre), puis on **explique** : ces mois correspondent à l’**hivernage**, avec des pluies, des inondations et des eaux contaminées. Après le pic, le nombre de cas diminue quand la saison sèche revient et que les mesures de prévention sont appliquées."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Part des mois de pic",
+              "enonce": "D’après le diagramme, quelle part des $115$ cas a été enregistrée en août et septembre ?",
+              "etapes": [
+                "En août et septembre, il y a $30 + 30 = 60$ cas.",
+                "La part est $\\dfrac{60}{115} \\approx 0{,}52$, soit environ $52\\ \\%$."
+              ],
+              "conclusion": "Plus de la moitié des cas se concentrent sur deux mois de la saison des pluies."
+            }
+          ]
         }
-      ],
-      "formules": []
+      ]
     },
     {
-      "titre": "2. Mode de transmission et facteurs de propagation",
-      "explication_complete": [
-        "La contamination par le vibrion cholérique se fait par voie digestive, le plus souvent par l'ingestion d'eau de boisson ou d'aliments souillés par les matières fécales ou les vomissements de personnes malades. Les inondations, les pannes de forages hydrauliques contraignant les populations à consommer l'eau stagnante des marigots, ainsi que le manque d'hygiène corporelle et vestimentaire (comme le lavage du linge de malades dans des réservoirs d'eau potable) constituent des facteurs majeurs de propagation des épidémies.",
-        "Les vecteurs mécaniques tels que les insectes (mouches) peuvent également transporter les germes pathogènes des dejections vers les aliments non protégés. L'analyse épidémiologique montre que la courbe des cas de contamination augmente fortement pendant la saison des pluies en raison de la contamination des nappes phréatiques et des points d'eau de surface."
+      "titre": "Se protéger et soigner",
+      "introduction": [
+        "La lutte contre le choléra associe une **prévention** rigoureuse et des **soins rapides**."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "METHODE",
-          "titre": "Analyse d'une contamination hydrique",
-          "contenu": "Pour identifier l'origine d'une épidémie de choléra dans un village ou un quartier, il faut analyser la source d'approvisionnement en eau (forage en panne, marigot contaminé), repérer les pratiques d'hygiène défectueuses et suivre l'évolution chronologique du nombre de malades dans le temps à l'aide de graphiques statistiques."
+          "numero": "3.1",
+          "titre": "Prévention et premiers gestes",
+          "contenu": [
+            "La prévention vise à couper la transmission. **Boire uniquement de l’eau potable** : eau du robinet ou de forage protégé, ou eau **bouillie** ou **traitée** à l’eau de Javel selon les consignes des agents de santé. **Se laver les mains** au savon avant de préparer les repas, avant de manger et après être allé aux latrines. **Cuire** les aliments, les manger chauds et **protéger** les aliments des mouches. **Utiliser des latrines** et assainir l’environnement en évacuant les eaux stagnantes et les ordures.",
+            "Si une personne a la diarrhée et vomit, on lui donne à boire des **sels de réhydratation orale (SRO)** dissous dans de l’eau propre, puis on la conduit **sans attendre** au centre de santé. Les SRO remplacent l’eau et les sels perdus et sauvent des vies. Les services de santé peuvent aussi proposer un **vaccin** dans les zones à risque, mais il ne remplace pas l’hygiène.",
+            "La **sensibilisation** est essentielle : exposés à l’école, causeries dans les quartiers, sketchs de théâtre, messages à la radio. Un élève peut expliquer à sa famille comment laver les mains, bouillir l’eau et protéger les aliments."
+          ],
+          "attention": "Méthode et pièges fréquents : les SRO sont un premier geste, pas un remède complet : on doit toujours conduire le malade au centre de santé. Ne donne jamais de médicaments au hasard. Et pour proposer des mesures, relie chaque geste à une étape de la transmission : eau, mains, aliments, selles.",
+          "tableau": {
+            "titre": "Gestes de prévention",
+            "headers": [
+              "Geste",
+              "Ce qu’il empêche"
+            ],
+            "rows": [
+              [
+                "Eau bouillie ou traitée",
+                "avaler le vibrion avec l’eau"
+              ],
+              [
+                "Mains lavées au savon",
+                "porter les germes à la bouche"
+              ],
+              [
+                "Aliments cuits et protégés",
+                "contamination par les mouches"
+              ],
+              [
+                "Latrines utilisées",
+                "souillure du sol et de l’eau"
+              ],
+              [
+                "SRO et consultation",
+                "mort par déshydratation"
+              ]
+            ]
+          }
         }
-      ],
-      "formules": []
-    },
-    {
-      "titre": "3. Mesures de prévention et de lutte contre le choléra",
-      "explication_complete": [
-        "La lutte contre le choléra repose sur des mesures préventives rigoureuses destinées à couper la chaîne de transmission du germe. Il est impératif de veiller à la potabilité de l'eau de consommation en la faisant bouillir ou en la chlorant, de se laver systématiquement les mains au savon avant les repas et après l'utilisation des latrines, et de protéger les aliments contre les mouches et les poussières.",
-        "En cas de survenue de la maladie, l'administration de Sels de Réhydratation Orale (SRO) constitue le premier geste vital pour compenser les pertes d'eau et de sels minéraux, en attendant l'évacuation sanitaire dans un centre de santé. La vaccination anticolérique peut également conférer une immunité temporaire, tandis que la sensibilisation communautaire à travers des exposés et des représentations théâtrales (sketchs) joue un rôle fondamental pour induire un changement de comportement durable au sein de la population."
-      ],
-      "encadres": [
-        {
-          "type": "REGLE",
-          "titre": "Règles d'or de prévention",
-          "contenu": "1. Boire uniquement de l'eau potable ou bouillie.\n2. Se laver les mains au savon régulièrement.\n3. Bien cuire les aliments et les consommer chauds.\n4. Assainir l'environnement et éliminer les eaux stagner."
-        }
-      ],
-      "formules": []
+      ]
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Mots croisés du choléra",
-      "enonce": "Recopie et complète la grille à l'aide des définitions suivantes :\n1 - Insectes pouvant transmettre le choléra.\n2 - On peut l'utiliser comme moyen préventif contre le choléra.\n3 - Liquides qui peuvent transmettre le choléra en cas de pollution.\n4 - Microbes responsables du choléra.",
+      "titre": "Texte à trous",
+      "enonce": "Complète avec : choléra, diarrhée, vomissements, vibrion, bacille cholérique. Le ... est une maladie qui se manifeste par de la ... et des ... . Elle est causée par un ... en forme de virgule, d’où son nom de ... .",
       "corrige_etapes": [
-        "Étape 1 : Identifier chaque terme à partir des définitions. 1 = Mouches ; 2 = Eau de javel (ou Vaccin) ; 3 = Eau ; 4 = Vibrions.",
-        "Étape 2 : Reporter les lettres dans les cases correspondantes de la grille en respectant le croisement des mots."
+        "Le choléra est une maladie qui se manifeste par de la diarrhée et des vomissements.",
+        "Elle est causée par un vibrion en forme de virgule, d’où son nom de bacille cholérique.",
+        "Le vibrion est une bactérie, et c’est la diarrhée liquide qui entraîne la déshydratation."
       ],
-      "necessite_schema": true,
-      "description_schema": "Schéma d'une grille de mots croisés comportant des cases horizontales et verticales numérotées de 1 à 4."
+      "necessite_schema": false,
+      "description_schema": ""
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Texte à trous",
-      "enonce": "Recopie et complète le texte avec les mots suivants : choléra ; diarrhée, vomissements, vibrion ; bacille cholérique.\nLe................................ est une maladie qui se manifeste par de la........................ et des........................ C'est une maladie causée par un........................ en forme de virgule, d'où son nom de........................",
+      "titre": "Mots et définitions",
+      "enonce": "Trouve les mots : 1) insectes qui peuvent transporter les germes vers les aliments ; 2) liquide que l’on peut boire s’il est bouilli ou traité ; 3) microbe responsable du choléra ; 4) geste d’hygiène à faire avant de manger.",
       "corrige_etapes": [
-        "Étape 1 : Analyser le contexte médical du texte.",
-        "Étape 2 : Placer les mots dans l'ordre logique : Le choléra est une maladie qui se manifeste par de la diarrhée et des vomissements. C'est une maladie causée par un vibrion en forme de virgule, d'où son nom de bacille cholérique."
+        "1) Les mouches transportent les germes des excréments vers les aliments non couverts.",
+        "2) L’eau, qu’il faut faire bouillir ou traiter pour la rendre potable ; 3) le vibrion cholérique, une bactérie en virgule.",
+        "4) Se laver les mains au savon avant de manger."
       ],
-      "necessite_schema": false
+      "necessite_schema": false,
+      "description_schema": ""
     },
     {
       "numero": 3,
-      "type": "Approfondissement",
-      "titre": "Étude épidémiologique mensuelle",
-      "enonce": "Le recensement de personnes atteintes de choléra dans un centre de santé de la banlieue de Dakar en 2005 a donné les résultats suivants :\n- Janvier : 0 | Février : 0 | Mars : 2 | Avril : 3 | Mai : 6 | Juin : 8 | Juillet : 12 | Août : 30 | Septembre : 30 | Octobre : 15 | Novembre : 6 | Décembre : 3.\n1. Trace la courbe représentant le nombre de personnes atteintes en fonction du temps (Échelle : 1 cm pour 1 mois ; 1 cm pour 3 personnes).\n2. Trouve le nombre de personnes atteintes en mai et en août.\n3. Explique l'augmentation du nombre de cas observés en août.",
+      "type": "Application",
+      "titre": "Premiers gestes",
+      "enonce": "Un enfant vomit et a des diarrhées liquides abondantes. Cite deux gestes à faire immédiatement et un geste à éviter.",
       "corrige_etapes": [
-        "Étape 1 : Tracer les axes du graphique en respectant scrupuleusement l'échelle demandée (abscisses : mois, ordonnées : nombre de cas).",
-        "Étape 2 : Placer les points correspondant à chaque mois et relier les points pour obtenir la courbe.",
-        "Étape 3 : Lire graphiquement ou dans le tableau : Mai = 6 personnes, Août = 30 personnes.",
-        "Étape 4 : Expliquer l'augmentation en août par la forte pluviométrie de l'hivernage favorisant la stagnation des eaux et la contamination des sources d'approvisionnement."
+        "Il faut lui donner à boire des sels de réhydratation orale dissous dans de l’eau propre.",
+        "Il faut le conduire sans attendre au centre de santé, car la déshydratation peut être mortelle.",
+        "Il faut éviter de lui donner des médicaments au hasard ou de l’eau non potable."
       ],
-      "necessite_schema": true,
-      "description_schema": "Graphique cartésien représentant une courbe épidémiologique avec en abscisse les mois de l'année et en ordonnée le nombre de malades."
+      "necessite_schema": false,
+      "description_schema": ""
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Analyse d'une situation de crise villageoise",
-      "enonce": "À cause d'un dérèglement du système de distribution d'eau suite à la panne de l'unique forage d'un village, les habitants boivent l'eau des marigots. Quelques jours après, des villageois vomissent, ont des diarrhées liquides abondantes, des crampes musculaires et une déshydratation.\n1. À partir des signes, indique la maladie dont souffrent les villageois.\n2. Quelle démarche proposes-tu à l'infirmier pour vérifier l'origine de cette maladie ?\n3. Des bactéries en forme de virgule ont été trouvées dans les selles des malades. Tire une conclusion.",
+      "type": "Approfondissement",
+      "titre": "Le forage du village en panne",
+      "enonce": "À cause de la panne du seul forage d’un village, les habitants boivent l’eau des marigots. Quelques jours plus tard, des villageois vomissent, ont des diarrhées liquides abondantes, des crampes et une déshydratation. a) De quelle maladie s’agit-il ? b) Quelle démarche l’infirmier peut-il proposer pour vérifier l’origine de la maladie ? c) Des bactéries en forme de virgule sont trouvées dans les selles : que conclure ?",
       "corrige_etapes": [
-        "Étape 1 : Identifier la maladie : il s'agit du choléra en raison des symptômes caractéristiques (diarrhée liquide abondante, vomissements, déshydratation).",
-        "Étape 2 : Proposer la démarche de l'infirmier : enquêter sur l'eau consommée (eau de marigot non potable), analyser l'eau et prélever des échantillons biologiques pour analyse.",
-        "Étape 3 : Tirer la conclusion : la présence de bactéries en forme de virgule (*Vibrio cholerae*) dans les selles confirme de manière certaine qu'il s'agit d'une épidémie de choléra d'origine hydrique."
+        "a) Les signes sont ceux du choléra : vomissements, diarrhée liquide abondante, crampes et déshydratation.",
+        "b) L’infirmier doit faire analyser les selles des malades et l’eau du marigot, puis comparer avec l’eau d’une source protégée.",
+        "c) Les bactéries en virgule sont des vibrions cholériques : la maladie est bien le choléra, et l’eau du marigot est probablement la source de contamination."
       ],
-      "necessite_schema": false
+      "necessite_schema": false,
+      "description_schema": ""
     },
     {
       "numero": 5,
       "type": "Approfondissement",
-      "titre": "Les inondations de Pikine et le choléra",
-      "enonce": "Après de fortes pluies, des quartiers de Pikine sont inondés. L'eau des puits est souillée et des habitants présentent des diarrhées violentes et une déshydratation. Un centre de santé suspecte une épidémie de choléra.\n1) Quel est l'agent pathogène du choléra ? Comment se transmet-il ?\n2) Pourquoi une diarrhée violente est-elle dangereuse, surtout chez un enfant ?\n3) Propose trois mesures pour limiter la propagation de la maladie dans le quartier.",
+      "titre": "Étudier le diagramme",
+      "enonce": "Le nombre de cas dans un centre de santé de la banlieue de Dakar est : janvier $0$, février $0$, mars $2$, avril $3$, mai $6$, juin $8$, juillet $12$, août $30$, septembre $30$, octobre $15$, novembre $6$, décembre $3$. a) Calcule le nombre total de cas. b) Quels sont les mois du maximum ? c) Explique l’augmentation en août.",
       "corrige_etapes": [
-        "1) L'agent pathogène est une bactérie, le vibrion cholérique. Il se transmet par l'eau ou les aliments souillés par des excréments de personnes malades, ou par les mains sales.",
-        "2) Elle fait perdre beaucoup d'eau et de sels minéraux à l'organisme : c'est la déshydratation, qui peut être mortelle si elle n'est pas traitée rapidement. On donne alors des sels de réhydratation orale (SRO) en attendant les soins.",
-        "3) Traiter l'eau avant de la boire (eau de Javel, ébullition) ; se laver les mains avec du savon ; éviter de déféquer à l'air libre et utiliser des latrines ; amener rapidement un malade au centre de santé."
+        "a) $0+0+2+3+6+8+12+30+30+15+6+3 = 115$ cas dans l’année.",
+        "b) Le maximum est de $30$ cas, en août et en septembre.",
+        "c) Août est en pleine saison des pluies : les inondations mélangent les eaux usées et l’eau des puits, ce qui favorise la contamination."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Les inondations de Pikine",
+      "enonce": "Sujet : après de fortes pluies, des quartiers de Pikine sont inondés ; l’eau des puits est souillée et des habitants présentent des diarrhées violentes et une déshydratation. Un centre de santé suspecte le choléra. a) Quel est l’agent pathogène et comment se transmet-il ? b) Pourquoi une diarrhée violente est-elle dangereuse chez un enfant ? c) Propose trois mesures pour limiter la propagation dans le quartier. d) En quoi la comparaison avec le paludisme montre-t-elle que les mesures sont différentes ?",
+      "corrige_etapes": [
+        "a) L’agent pathogène est le vibrion cholérique, une bactérie ; il se transmet par l’eau et les aliments souillés par les selles et les vomissements.",
+        "b) L’enfant perd beaucoup d’eau et de sels minéraux et se déshydrate vite ; sans soins, il peut mourir.",
+        "c) Traiter ou faire bouillir l’eau avant de la boire, se laver les mains au savon et utiliser les latrines, conduire vite les malades au centre de santé avec des SRO.",
+        "d) Le paludisme se combat par la moustiquaire et la suppression des gîtes larvaires, car il se transmet par un moustique ; le choléra se combat par l’hygiène de l’eau et des mains."
       ],
       "necessite_schema": false,
       "description_schema": ""
@@ -137,109 +268,222 @@
   ],
   "quiz": [
     {
-      "question": "Quel est l'agent pathogène responsable du choléra ?",
+      "question": "L’agent du choléra est :",
       "options": [
-        "Un virus respiratoire",
-        "Un moustique anophèle",
-        "Une bactérie en forme de virgule",
-        "Un champignon microscopique"
-      ],
-      "correctIndex": 2,
-      "explanation": "Le choléra est causé par une bactérie en forme de virgule appelée vibrion cholérique (Vibrio cholerae)."
-    },
-    {
-      "question": "Quel est le principal mode de transmission du choléra ?",
-      "options": [
-        "Par piqûre d'insecte",
-        "Par voie cutanée lors de la baignade",
-        "Par l'ingestion d'eau ou d'aliments souillés",
-        "Par voie aérienne en respirant près d'un malade"
-      ],
-      "correctIndex": 2,
-      "explanation": "Le choléra est une maladie à transmission hydrique et féco-orale, contractée en ingérant de l'eau ou des aliments contaminés."
-    },
-    {
-      "question": "Quels sont les symptômes majeurs du choléra ?",
-      "options": [
-        "Toux et fièvre jaune",
-        "Diarrhée liquide abondante et vomissements",
-        "Paralysie des membres inférieurs",
-        "Eruptions cutanées et boutons"
-      ],
-      "correctIndex": 1,
-      "explanation": "Le choléra se manifeste brutalement par des vomissements et des diarrhées aqueuses massives entraînant une déshydratation."
-    },
-    {
-      "question": "Quel geste d'urgence faut-il réaliser en premier face à un malade du choléra ?",
-      "options": [
-        "Administrer des Sels de Réhydratation Orale (SRO)",
-        "Isoler le malade dans le noir sans boire",
-        "Lui donner des antibiotiques sans avis médical",
-        "Attendre la fin de l'épidémie"
+        "une bactérie, le vibrion cholérique",
+        "un parasite, le Plasmodium",
+        "un ver, l’ascaris",
+        "un virus de la grippe"
       ],
       "correctIndex": 0,
-      "explanation": "La réhydratation par voie orale avec des SRO est vitale pour compenser immédiatement les pertes massives d'eau."
+      "explanation": "Bactérie en forme de virgule."
     },
     {
-      "question": "Pourquoi observe-t-on souvent une recrudescence du choléra pendant l'hivernage ?",
+      "question": "Un symptôme du choléra est :",
       "options": [
-        "Parce que les moustiques se multiplient",
-        "À cause de la baisse des températures",
-        "En raison de la contamination des points d'eau par les eaux de ruissellement et d'inondation",
-        "Parce que les gens mangent plus de fruits"
+        "la diarrhée liquide abondante",
+        "la perte de la vue",
+        "une fracture",
+        "les boutons de varicelle"
       ],
-      "correctIndex": 2,
-      "explanation": "Les inondations et les eaux de pluie polluent les sources d'eau potable et favorisent la propagation des germes."
+      "correctIndex": 0,
+      "explanation": "Avec vomissements et crampes."
     },
     {
-      "question": "Quelle mesure préventive n'est PAS efficace contre le choléra ?",
+      "question": "Le danger principal est :",
       "options": [
-        "Boire de l'eau bouillie ou chlorée",
-        "Se laver les mains soigneusement au savon",
-        "Laver le linge dans les réservoirs d'eau potable",
-        "Protéger les aliments contre les mouches"
+        "la déshydratation",
+        "la myopie",
+        "le rhume",
+        "l’anémie seule"
       ],
-      "correctIndex": 2,
-      "explanation": "Laver le linge dans un réservoir d'eau potable contamine l'eau et favorise la transmission de la maladie."
+      "correctIndex": 0,
+      "explanation": "Le corps perd trop d’eau."
+    },
+    {
+      "question": "Le choléra se transmet surtout par :",
+      "options": [
+        "l’eau et les aliments souillés",
+        "les piqûres de moustiques",
+        "le vent",
+        "la lumière"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est une maladie du péril fécal."
+    },
+    {
+      "question": "Quel facteur favorise une épidémie ?",
+      "options": [
+        "les inondations et les pannes de forage",
+        "la saison sèche seulement",
+        "le lavage des mains",
+        "l’eau bouillie"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’eau potable devient rare ou souillée."
+    },
+    {
+      "question": "Les mouches peuvent :",
+      "options": [
+        "transporter les germes vers les aliments",
+        "tuer le vibrion",
+        "purifier l’eau",
+        "guérir le malade"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il faut couvrir les aliments."
+    },
+    {
+      "question": "Pour rendre l’eau plus sûre, on peut :",
+      "options": [
+        "la faire bouillir",
+        "y ajouter du sable",
+        "la laisser au soleil sans couvercle",
+        "la mélanger à l’eau du marigot"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’ébullition détruit les germes."
+    },
+    {
+      "question": "Les SRO servent à :",
+      "options": [
+        "remplacer l’eau et les sels perdus",
+        "guérir le choléra seul",
+        "tuer les mouches",
+        "purifier l’eau"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un premier geste avant le centre de santé."
+    },
+    {
+      "question": "Le pic de cas arrive souvent :",
+      "options": [
+        "pendant la saison des pluies",
+        "en pleine saison sèche",
+        "seulement en décembre",
+        "jamais"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les pluies contaminent les points d’eau."
+    },
+    {
+      "question": "Pour lire un diagramme, on repère d’abord :",
+      "options": [
+        "le maximum",
+        "la couleur",
+        "le titre du livre",
+        "la date de naissance"
+      ],
+      "correctIndex": 0,
+      "explanation": "Puis on explique le phénomène."
+    },
+    {
+      "question": "Un bon geste d’hygiène est :",
+      "options": [
+        "se laver les mains au savon",
+        "boire l’eau du puits souillé",
+        "manger sans laver les fruits",
+        "laver le linge du malade dans l’eau potable"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il coupe la transmission."
     }
   ],
   "fiche_memo": [
-    "Le choléra est une toxi-infection intestinale aiguë provoquée par une bactérie en forme de virgule : le vibrion cholérique.",
-    "Les symptômes cliniques principaux sont les vomissements, les diarrhées aqueuses abondantes et la déshydratation rapide.",
-    "La transmission est essentiellement hydrique et alimentaire par ingestion de germes d'origine fécale.",
-    "Les épidémies se développent fréquemment en période d'hivernage ou suite à des inondations et des pannes de forage.",
-    "La prévention repose sur l'hygiène rigoureuse : lavage des mains au savon, consommation d'eau potable et bouillie, protection des aliments.",
-    "En cas d'atteinte, l'administration de Sels de Réhydratation Orale (SRO) est le premier geste d'urgence vital avant le transport à l'hôpital."
+    "Choléra : maladie de l’intestin due au vibrion cholérique, bactérie en forme de virgule.",
+    "Symptômes : vomissements, diarrhée liquide abondante (eau de riz), crampes, déshydratation.",
+    "Transmission : eau et aliments souillés par les selles, mains sales, mouches (péril fécal).",
+    "Facteurs : inondations, pannes de forage, saison des pluies, manque de latrines.",
+    "Premiers gestes : SRO puis centre de santé sans attendre.",
+    "Prévention : eau potable ou bouillie, mains lavées au savon, aliments cuits et protégés, latrines."
   ],
   "lexique": [
     {
       "terme": "Choléra",
-      "definition": "Maladie infectieuse contagieuse due à une bactérie, caractérisée par des diarrhées violentes et une déshydratation rapide."
+      "definition": "Maladie intestinale grave causée par le vibrion cholérique."
     },
     {
-      "terme": "Vibrion cholérique",
-      "definition": "Bactérie en forme de virgule responsable du choléra (Vibrio cholerae)."
-    },
-    {
-      "terme": "Déshydratation",
-      "definition": "Perte excessive d'eau et de sels minéraux par l'organisme, particulièrement dangereuse lors des diarrhées."
-    },
-    {
-      "terme": "Contamination hydrique",
-      "definition": "Transmission d'agents pathogènes par l'intermédiaire de l'eau de boisson ou d'usage domestique."
-    },
-    {
-      "terme": "Sels de Réhydratation Orale (SRO)",
-      "definition": "Mélange de sels minéraux et de sucre dissous dans l'eau potable pour traiter la déshydratation."
+      "terme": "Vibrion",
+      "definition": "Bactérie en forme de virgule."
     },
     {
       "terme": "Épidémie",
-      "definition": "Apparition et propagation rapide d'une maladie infectieuse touchant un grand nombre de personnes dans une région donnée."
+      "definition": "Maladie qui touche beaucoup de personnes en même temps dans une région."
+    },
+    {
+      "terme": "Déshydratation",
+      "definition": "Perte excessive d’eau et de sels minéraux par le corps."
+    },
+    {
+      "terme": "SRO",
+      "definition": "Sels de réhydratation orale, à dissoudre dans l’eau propre."
+    },
+    {
+      "terme": "Eau potable",
+      "definition": "Eau que l’on peut boire sans risque."
+    },
+    {
+      "terme": "Sensibilisation",
+      "definition": "Action d’information pour changer les comportements."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Quel est l’agent du choléra ?",
+      "back": "Le vibrion cholérique, une bactérie en virgule."
+    },
+    {
+      "tag": "Liste",
+      "front": "Symptômes du choléra ?",
+      "back": "Vomissements, diarrhée liquide, crampes, déshydratation."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment se transmet-il ?",
+      "back": "Par l’eau et les aliments souillés par les selles."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que les SRO ?",
+      "back": "Des sels qui remplacent l’eau et les sels perdus."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Pourquoi un pic en août ?",
+      "back": "Les pluies et inondations contaminent les points d’eau."
+    },
+    {
+      "tag": "Liste",
+      "front": "Gestes de prévention ?",
+      "back": "Eau potable, mains lavées, aliments cuits, latrines."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
   },
-  "partie": "SCIENCES DE LA VIE",
-  "resume_court": "Étude des manifestations, du mode de transmission et des mesures de prévention du choléra, affection diarrhéique épidémique liée au vibrion cholérique."
+  "partie": "Partie 5 : Thème 5, Les agressions contre l’Homme",
+  "resume_court": "Reconnaître les symptômes du choléra, identifier le vibrion cholérique, expliquer la transmission par l’eau et les aliments souillés, analyser une courbe de cas et proposer des mesures de prévention et de premiers soins.",
+  "schemas": [
+    {
+      "id": "6s-11-cholera",
+      "titre": "Schéma : transmission du choléra et nombre de cas par mois",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 350\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma du choléra : chaîne de transmission (selles du malade, eau et aliments souillés, ingestion du vibrion, diarrhée et déshydratation) et diagramme en barres du nombre de cas par mois dans une banlieue de Dakar, avec un maximum en août et septembre\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"350\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le choléra : transmission et saison des pluies</text>\n  <rect x=\"20\" y=\"36\" width=\"150\" height=\"66\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"95\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Malade</text><text x=\"95\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">selles et vomissements</text><text x=\"95\" y=\"94\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">pleins de vibrions</text>\n  <line x1=\"172\" y1=\"69\" x2=\"188\" y2=\"69\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"188,61 202,69 188,77\" fill=\"#0F172A\"/>\n  <rect x=\"204\" y=\"36\" width=\"150\" height=\"66\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"279\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Eau et aliments</text><text x=\"279\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">souillés par les selles</text><text x=\"279\" y=\"94\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">mouches, mains sales</text>\n  <line x1=\"356\" y1=\"69\" x2=\"372\" y2=\"69\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"372,61 386,69 372,77\" fill=\"#0F172A\"/>\n  <rect x=\"388\" y=\"36\" width=\"150\" height=\"66\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"463\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Ingestion</text><text x=\"463\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">du vibrion cholérique</text><text x=\"463\" y=\"94\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">bactérie en virgule</text>\n  <line x1=\"540\" y1=\"69\" x2=\"556\" y2=\"69\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"556,61 570,69 556,77\" fill=\"#0F172A\"/>\n  <rect x=\"572\" y=\"36\" width=\"128\" height=\"66\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"636\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Nouveau malade</text><text x=\"636\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">diarrhée, déshydratation</text>\n  <text x=\"360\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Nombre de cas par mois (banlieue de Dakar, données du cours)</text>\n  <line x1=\"80\" y1=\"150\" x2=\"80\" y2=\"300\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"80\" y1=\"300\" x2=\"666\" y2=\"300\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"90\" y=\"300\" width=\"30\" height=\"0\" fill=\"#3B82F6\"/><text x=\"105\" y=\"295\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">0</text><text x=\"105\" y=\"315\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">J</text><rect x=\"138\" y=\"300\" width=\"30\" height=\"0\" fill=\"#3B82F6\"/><text x=\"153\" y=\"295\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">0</text><text x=\"153\" y=\"315\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">F</text><rect x=\"186\" y=\"293.6\" width=\"30\" height=\"6.4\" fill=\"#3B82F6\"/><text x=\"201\" y=\"288.6\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">2</text><text x=\"201\" y=\"315\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">M</text><rect x=\"234\" y=\"290.4\" width=\"30\" height=\"9.600000000000001\" fill=\"#3B82F6\"/><text x=\"249\" y=\"285.4\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">3</text><text x=\"249\" y=\"315\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">A</text><rect x=\"282\" y=\"280.8\" width=\"30\" height=\"19.200000000000003\" fill=\"#3B82F6\"/><text x=\"297\" y=\"275.8\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">6</text><text x=\"297\" y=\"315\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">M</text><rect x=\"330\" y=\"274.4\" width=\"30\" height=\"25.6\" fill=\"#3B82F6\"/><text x=\"345\" y=\"269.4\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">8</text><text x=\"345\" y=\"315\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">J</text><rect x=\"378\" y=\"261.6\" width=\"30\" height=\"38.400000000000006\" fill=\"#3B82F6\"/><text x=\"393\" y=\"256.6\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">12</text><text x=\"393\" y=\"315\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">J</text><rect x=\"426\" y=\"204\" width=\"30\" height=\"96\" fill=\"#E85D3F\"/><text x=\"441\" y=\"199\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">30</text><text x=\"441\" y=\"315\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">A</text><rect x=\"474\" y=\"204\" width=\"30\" height=\"96\" fill=\"#E85D3F\"/><text x=\"489\" y=\"199\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">30</text><text x=\"489\" y=\"315\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">S</text><rect x=\"522\" y=\"252\" width=\"30\" height=\"48\" fill=\"#3B82F6\"/><text x=\"537\" y=\"247\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">15</text><text x=\"537\" y=\"315\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">O</text><rect x=\"570\" y=\"280.8\" width=\"30\" height=\"19.200000000000003\" fill=\"#3B82F6\"/><text x=\"585\" y=\"275.8\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">6</text><text x=\"585\" y=\"315\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">N</text><rect x=\"618\" y=\"290.4\" width=\"30\" height=\"9.600000000000001\" fill=\"#3B82F6\"/><text x=\"633\" y=\"285.4\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">3</text><text x=\"633\" y=\"315\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">D</text>\n  <text x=\"360\" y=\"333\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-style=\"italic\" fill=\"#E85D3F\" font-weight=\"700\">Prévention : eau potable, mains lavées au savon, latrines, aliments protégés</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Les selles du malade souillent l’eau et les aliments ; le vibrion est avalé par une personne saine."
+        },
+        {
+          "num": 2,
+          "label": "Le nombre de cas est maximal en août et septembre, en pleine saison des pluies."
+        },
+        {
+          "num": 3,
+          "label": "Eau potable, mains lavées, latrines et aliments protégés coupent la transmission."
+        }
+      ]
+    }
+  ]
 }

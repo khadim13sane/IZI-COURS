@@ -5,115 +5,231 @@
   "matiere": "svt",
   "numero_chapitre": 9,
   "titre_chapitre": "Le paludisme",
-  "duree_heures": 4,
+  "duree_heures": 8,
   "objectifs_pedagogiques": [
-    "Recenser les manifestations du paludisme à partir de situations cliniques.",
-    "Identifier l'agent pathogène responsable de la maladie.",
-    "Découvrir le mode de transmission de l'agent pathogène par le moustique vecteur.",
-    "Schématiser et analyser le cycle de développement de l'anophèle.",
-    "Proposer des moyens de prévention et de lutte efficaces contre le paludisme."
+    "Reconnaître les manifestations du paludisme.",
+    "Distinguer l’agent pathogène et le vecteur.",
+    "Décrire le cycle de développement de l’anophèle.",
+    "Proposer des moyens de prévention individuels et collectifs."
   ],
   "prerequis": [
-    "Notions de base sur les micro-organismes et la santé.",
-    "Observation de l'environnement immédiat et des gîtes larvaires."
+    "Savoir ce qu’est un être unicellulaire.",
+    "Connaître la notion de milieu de vie."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Qui transmet le paludisme ?",
+      "options": [
+        "l’anophèle femelle",
+        "la mouche",
+        "le ver de terre",
+        "le criquet"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’anophèle femelle est le vecteur."
+    },
+    {
+      "question": "Quel signe est fréquent dans le paludisme ?",
+      "options": [
+        "la fièvre avec frissons",
+        "la chute des cheveux",
+        "les dents qui tombent",
+        "la toux sèche seule"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fièvre, frissons et maux de tête sont typiques."
+    },
+    {
+      "question": "Où vivent les larves de moustique ?",
+      "options": [
+        "dans l’eau stagnante",
+        "dans le sable sec",
+        "dans les arbres",
+        "sur les feuilles"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les larves sont aquatiques."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Les manifestations cliniques du paludisme",
-      "explication_complete": [
-        "Le paludisme, communément appelé malaria, est une affection parasitaire majeure sous nos climats tropicaux, particulièrement au Sénégal pendant la saison des pluies. L'analyse des symptômes chez un patient permet d'identifier rapidement la maladie.",
-        "Les manifestations cliniques se traduisent par une succession de signes caractéristiques : des maux de tête intenses (céphalées), des douleurs musculaires et articulaires, des courbatures, une fatigue générale, ainsi qu'une fièvre brusque et élevée accompagnée de frissons et de sueurs intenses. Des nausées ou des vomissements peuvent également survenir chez certains sujets."
+      "titre": "Reconnaître le paludisme",
+      "introduction": [
+        "Le **paludisme**, aussi appelé **malaria**, est une des maladies les plus répandues en Afrique. Au Sénégal, il est plus fréquent pendant et après l’**hivernage**, dans des régions comme Kédougou, la Casamance ou les banlieues de Dakar. Il peut être grave, surtout chez les jeunes enfants et les femmes enceintes."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Symptômes principaux du paludisme",
-          "contenu": "Les manifestations typiques comprennent la triade : fièvre élevée, frissons et maux de tête, souvent associés à une fatigue générale et des vomissements."
+          "numero": "1.1",
+          "titre": "Les manifestations de la maladie",
+          "contenu": [
+            "Une personne atteinte de paludisme présente des **symptômes**, c’est-à-dire des signes de la maladie : une **fièvre** brusque et élevée, des **frissons** suivis de sueurs abondantes, des **maux de tête** intenses, des douleurs dans les muscles et les articulations, une grande fatigue, parfois des nausées et des vomissements. Ces signes reviennent souvent par accès.",
+            "Ces symptômes ne suffisent pas pour être sûr du diagnostic, car d’autres maladies donnent de la fièvre. Dans un centre de santé, l’infirmier ou le médecin fait un **test de diagnostic** sur une goutte de sang, qui permet de rechercher le parasite. Si le test est positif, il prescrit un **traitement** adapté. Il ne faut jamais prendre de médicaments au hasard : on consulte toujours un agent de santé dès l’apparition d’une fièvre. Un paludisme non soigné peut devenir grave, surtout chez l’enfant.",
+            "Le paludisme pèse lourd sur la vie des familles : un enfant malade manque l’école, un parent malade ne peut pas travailler aux champs ou au marché, et les soins coûtent de l’argent. C’est pourquoi les centres de santé du Sénégal, jusque dans les villages, proposent le dépistage et le traitement, et pourquoi la prévention est préférable à la guérison. Les personnes les plus exposées sont les jeunes enfants, les femmes enceintes et les personnes affaiblies."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "L’agent pathogène et le vecteur",
+          "contenu": [
+            "Le paludisme n’est causé ni par un virus ni par une bactérie, mais par un **parasite** microscopique formé d’une seule cellule, le **Plasmodium**. C’est l’**agent pathogène**, c’est-à-dire l’être vivant responsable de la maladie. Ce parasite vit dans le **foie** puis dans les **globules rouges** du sang de l’être humain, où il se multiplie et les détruit.",
+            "Le paludisme ne se transmet **pas par simple contact** entre deux personnes. Il faut un **vecteur** : l’**anophèle femelle**, un moustique. Le moustique devient infecté en piquant une personne malade et en aspirant des globules rouges contenant le parasite ; il le transmet ensuite en piquant une personne saine. Seule la **femelle** pique, car elle a besoin du sang pour faire mûrir ses œufs ; le mâle se nourrit de jus sucrés de plantes. L’anophèle pique surtout **la nuit**."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confonds pas l’agent pathogène (le Plasmodium, microscopique) et le vecteur (l’anophèle, visible à l’œil nu). Le moustique ne « fabrique » pas la maladie : il transporte le parasite. Et on n’attrape pas le paludisme en touchant une personne malade, ni en buvant de l’eau sale.",
+          "tableau": {
+            "titre": "Les acteurs du paludisme",
+            "headers": [
+              "Terme",
+              "Définition",
+              "Dans le paludisme"
+            ],
+            "rows": [
+              [
+                "Agent pathogène",
+                "être vivant qui cause la maladie",
+                "Plasmodium (parasite)"
+              ],
+              [
+                "Vecteur",
+                "animal qui transporte et transmet l’agent",
+                "anophèle femelle"
+              ],
+              [
+                "Hôte",
+                "être vivant qui héberge le parasite",
+                "l’être humain"
+              ],
+              [
+                "Symptôme",
+                "signe visible de la maladie",
+                "fièvre, frissons, maux de tête"
+              ]
+            ]
+          }
         }
       ],
-      "formules": []
+      "schema_ids": [
+        "6s-09-paludisme"
+      ]
     },
     {
-      "titre": "2. Agent pathogène et mode de transmission",
-      "explication_complete": [
-        "Le paludisme n'est pas provoqué par une simple bactérie ou un virus, mais par un parasite unicellulaire microscopique appartenant au genre Plasmodium. Ce parasite envahit les globules rouges du sang humain pour s'y multiplier.",
-        "La transmission de l'agent pathogène ne se fait pas directement d'une personne malade à une personne saine par simple contact. Elle nécessite l'intervention d'un agent vecteur : la moustique femelle du genre Anophèle (l'anophèle femelle). C'est lors d'un repas de sang que le moustique infecté transmet le plasmodium à l'homme."
+      "titre": "Le cycle de l’anophèle et la prévention",
+      "introduction": [
+        "Pour lutter contre une maladie transmise par un vecteur, il faut bien connaître la vie de ce vecteur et agir à ses points faibles."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "ATTENTION",
-          "titre": "Rôle de l'anophèle",
-          "contenu": "Seule la femelle de l'anophèle pique l'homme pour se nourrir de sang, nécessaire à la maturation de ses œufs, et transmet par la même occasion le parasite du paludisme."
-        }
-      ],
-      "formules": []
-    },
-    {
-      "titre": "3. Cycle de développement de l'anophèle et prévention",
-      "explication_complete": [
-        "Le moustique anophèle passe par quatre grands stades de développement au cours de sa vie : l'œuf, la larve, la nymphe et l'adulte (moustique ailé). Les trois premiers stades aquatiques se déroulent obligatoirement dans l'eau stagnante.",
-        "La lutte contre le paludisme repose en grande partie sur l'interruption de ce cycle biologique. En éliminant les gîtes larvaires (eau stagnante autour des habitations, flaques, caniveaux bouchés) et en utilisant des moyens de protection individuelle comme les moustiquaires imprégnées d'insecticide à longue durée d'action, il est possible de réduire considérablement la propagation de la maladie."
-      ],
-      "encadres": [
+          "numero": "2.1",
+          "titre": "Le cycle de développement de l’anophèle",
+          "contenu": [
+            "L’anophèle passe par **quatre stades**. La femelle pond ses **œufs** à la surface d’une eau calme. Les œufs donnent des **larves**, puis les larves se transforment en **nymphes**. Ces trois premiers stades sont **aquatiques** : ils ne peuvent pas se développer sans **eau stagnante**. Enfin, la nymphe donne un **adulte ailé** qui s’envole. Le cycle dure environ une à deux semaines, selon la chaleur.",
+            "Pendant l’hivernage, les pluies laissent partout des **gîtes larvaires** : flaques, caniveaux bouchés, vieux pneus, boîtes de conserve, récipients découverts autour des maisons. Dans les quartiers de Pikine ou de Guédiawaye inondés, les moustiques se multiplient très vite, et les cas de paludisme augmentent."
+          ],
+          "tableau": {
+            "titre": "Le cycle de l’anophèle",
+            "headers": [
+              "Stade",
+              "Milieu",
+              "Remarque"
+            ],
+            "rows": [
+              [
+                "Œuf",
+                "eau stagnante",
+                "pondu à la surface"
+              ],
+              [
+                "Larve",
+                "eau stagnante",
+                "respire à la surface"
+              ],
+              [
+                "Nymphe",
+                "eau stagnante",
+                "se transforme en adulte"
+              ],
+              [
+                "Adulte",
+                "air",
+                "la femelle pique pour se nourrir de sang"
+              ]
+            ]
+          },
+          "exemples_resolus": [
+            {
+              "titre": "Flaques et moustiques",
+              "enonce": "Dans un quartier, chaque flaque stagnante produit $200$ moustiques adultes. Il y a $15$ flaques. Les habitants en comblent $12$. De quel pourcentage la production diminue-t-elle ?",
+              "etapes": [
+                "Avant : $15 \\times 200 = 3\\,000$ moustiques.",
+                "Après : il reste $3$ flaques, soit $3 \\times 200 = 600$ moustiques.",
+                "Baisse : $\\dfrac{3\\,000 - 600}{3\\,000} = 0{,}8$, soit $80\\ \\%$."
+              ],
+              "conclusion": "Combler $12$ flaques sur $15$ réduit la production de moustiques de $80\\ \\%$ (valeurs choisies pour l’exemple)."
+            }
+          ]
+        },
         {
-          "type": "METHODE",
-          "titre": "Prévention efficace",
-          "contenu": "Pour lutter contre le paludisme, il faut agir à la source en détruisant les gîtes larvaires et en se protégeant des piqûres de moustiques grâce aux moustiquaires imprégnées."
+          "numero": "2.2",
+          "titre": "Se protéger et protéger son quartier",
+          "contenu": [
+            "La prévention agit à deux niveaux. **À titre individuel** : dormir chaque nuit sous une **moustiquaire imprégnée d’insecticide**, bien bordée sous le matelas ; porter des vêtements longs le soir ; consulter un centre de santé dès qu’une fièvre apparaît. **À titre collectif** : supprimer les **gîtes larvaires** en vidant ou en comblant les flaques, en curant les caniveaux, en couvrant les réservoirs d’eau et en jetant les récipients inutiles ; faire pulvériser les zones infestées par les services d’hygiène.",
+            "Une famille de six personnes de Kédougou qui dort sans moustiquaire, avec une flaque d’eau derrière la maison pendant toute la saison des pluies, s’expose beaucoup plus qu’une famille qui dort sous moustiquaire et qui vide ses récipients. La lutte contre le paludisme est l’affaire de tous : élèves, familles, quartiers et autorités.",
+            "Les élèves peuvent agir à leur niveau. Lors d’une journée de nettoyage de quartier, comme les opérations « Set Setal » organisées dans plusieurs villes du Sénégal, ils évacuent les ordures, vident les récipients et rebouchent les creux où l’eau stagne. On peut aussi réaliser une petite observation : laisser un seau d’eau découvert pendant une semaine d’hivernage, puis noter la présence de larves qui se tortillent près de la surface. Cette expérience montre à quelle vitesse un gîte larvaire apparaît, et pourquoi il faut vider les récipients toutes les semaines."
+          ],
+          "attention": "Méthode et pièges fréquents : pour proposer des moyens de prévention, cible toujours un point du cycle ou de la transmission : empêcher la piqûre (moustiquaire, vêtements longs) ou supprimer les stades aquatiques (assécher les gîtes larvaires). Ne propose pas de « tuer les moustiques adultes » comme seule solution : ils se renouvellent tant qu’il reste de l’eau stagnante."
         }
-      ],
-      "formules": []
+      ]
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Définitions et choix de termes",
-      "enonce": "A. Définis les termes suivants : agent vecteur, agent pathogène, larve, parasite, symptôme.\nB. Recopie la bonne réponse : L'agent vecteur du paludisme est le plasmodium, le vibrion, l'anophèle femelle ou les microbes.",
+      "titre": "Définitions",
+      "enonce": "Définis : agent pathogène, vecteur, parasite, symptôme. Puis choisis le bon vecteur du paludisme : le Plasmodium, le vibrion, l’anophèle femelle ou la mouche.",
       "corrige_etapes": [
-        "Définition agent vecteur : organisme vivant qui transmet un agent pathogène d'un hôte à un autre.",
-        "Définition agent pathogène : micro-organisme ou parasite capable de provoquer une maladie.",
-        "Définition larve : premier stade de développement après l'éclosion de l'œuf chez certains animaux comme les moustiques.",
-        "Définition parasite : organisme qui vit aux dépens d'un autre organisme hôte.",
-        "Définition symptôme : manifestation apparente ou ressentie d'une maladie.",
-        "Réponse correcte pour l'agent vecteur : l'anophèle femelle."
+        "L’agent pathogène est l’être vivant qui cause la maladie ; le vecteur est l’animal qui transporte et transmet l’agent pathogène.",
+        "Un parasite vit aux dépens d’un autre être vivant ; un symptôme est un signe de la maladie.",
+        "Le vecteur du paludisme est l’anophèle femelle ; le Plasmodium est l’agent pathogène."
       ],
-      "necessite_schema": false
+      "necessite_schema": false,
+      "description_schema": ""
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Analyse d'une situation clinique",
-      "enonce": "Un matin, Sougou éprouvait des douleurs aux reins et à la tête, suivies d'une fièvre brusque et intense, de frissons et de vomissements. Le médecin confirme qu'il a le paludisme. Relève dans le texte les manifestations du paludisme.",
+      "titre": "Relever les symptômes",
+      "enonce": "Un matin, Sougou ressent des douleurs à la tête et aux reins, puis une fièvre brusque et intense, des frissons et des vomissements. Le médecin diagnostique un paludisme. Relève les manifestations de la maladie et dis ce que Sougou doit faire.",
       "corrige_etapes": [
-        "Analyser le texte à la recherche des signes cliniques présentés par Sougou.",
-        "Relever les expressions : 'douleurs au niveau des reins et de la tête', 'fièvre brusque et intense', 'vomissement accompagné de frissons'."
+        "Les manifestations relevées sont les douleurs à la tête et aux reins, la fièvre brusque et intense, les frissons et les vomissements.",
+        "Ce sont des symptômes du paludisme, mais seule une analyse de sang peut confirmer la maladie.",
+        "Sougou doit suivre le traitement prescrit par le médecin, se reposer, et dormir sous une moustiquaire imprégnée pour ne pas infecter d’autres moustiques."
       ],
-      "necessite_schema": false
+      "necessite_schema": false,
+      "description_schema": ""
     },
     {
       "numero": 3,
-      "type": "Approfondissement",
-      "titre": "Le cycle de développement de l'anophèle",
-      "enonce": "Le cycle comporte les étapes suivantes dans le désordre : A (Larve), B (Adulte), C (Éclosion de l'adulte/nouveau moustique), D (Nymphe), E (Œufs). Classe ces étapes dans l'ordre chronologique, indique le milieu de l'étape A et propose deux moyens pour éviter le développement de l'anophèle.",
+      "type": "Application",
+      "titre": "Ordre des stades",
+      "enonce": "Range dans l’ordre chronologique les stades de l’anophèle : A larve, B adulte, C œufs, D nymphe. Indique le milieu de vie des trois premiers stades et propose deux moyens d’empêcher leur développement.",
       "corrige_etapes": [
-        "Ordre chronologique normal : E (Œufs) -> A (Larve) -> D (Nymphe) -> C (Émergence/Sortie de l'adulte) -> B (Adulte).",
-        "L'étape A (larve) se déroule dans l'eau stagnante.",
-        "Moyens de lutte : vider les récipients d'eau stagnante et traiter les gîtes larvaires avec des produits adaptés."
+        "L’ordre est : C œufs, A larve, D nymphe, B adulte.",
+        "Les œufs, la larve et la nymphe vivent dans l’eau stagnante, alors que l’adulte vit dans l’air.",
+        "On empêche leur développement en vidant ou en comblant les flaques et en curant les caniveaux, ou en couvrant les réservoirs d’eau."
       ],
-      "necessite_schema": true,
-      "description_schema": "Schéma chronologique illustrant les 5 étapes du cycle de développement de l'anophèle (œufs, larve, nymphe, émergence, adulte) avec des flèches directionnelles."
+      "necessite_schema": false,
+      "description_schema": ""
     },
     {
       "numero": 4,
       "type": "Approfondissement",
-      "titre": "Une moustiquaire pour une famille de Kédougou",
-      "enonce": "Dans un quartier de Kédougou, une famille de six personnes dort sans moustiquaire. Mariama, 9 ans, a de la fièvre, des frissons et des maux de tête. Le centre de santé le plus proche diagnostique un paludisme. Derrière la maison, une flaque d'eau stagnante reste présente toute la saison des pluies.\n1) Quel est l'agent pathogène du paludisme ? Quel est son vecteur ?\n2) Pourquoi dormir sous une moustiquaire imprégnée protège-t-il du paludisme ?\n3) Pourquoi faut-il supprimer la flaque d'eau stagnante derrière la maison ?\n4) Que doit faire la famille quand un enfant a de la fièvre ?",
+      "titre": "Une famille de Kédougou",
+      "enonce": "Mariama, 9 ans, a de la fièvre, des frissons et des maux de tête. Sa famille de six personnes dort sans moustiquaire, et une flaque d’eau stagne derrière la maison toute la saison des pluies. a) Quel est l’agent pathogène du paludisme et quel est son vecteur ? b) Pourquoi la moustiquaire protège-t-elle ? c) Pourquoi faut-il supprimer la flaque ? d) Que doit faire la famille ?",
       "corrige_etapes": [
-        "1) L'agent pathogène est un parasite, le Plasmodium. Son vecteur est l'anophèle femelle, un moustique.",
-        "2) L'anophèle pique surtout la nuit. La moustiquaire imprégnée empêche le moustique de piquer la personne qui dort et de lui transmettre le parasite.",
-        "3) L'eau stagnante est un gîte larvaire : les larves de moustique s'y développent. La supprimer (la vider, la combler) réduit le nombre de moustiques.",
-        "4) Il faut consulter rapidement un centre de santé pour un test et un traitement, sans attendre ni se soigner seul."
+        "a) L’agent pathogène est le Plasmodium ; le vecteur est l’anophèle femelle.",
+        "b) La moustiquaire imprégnée empêche le moustique de piquer pendant la nuit, quand il est le plus actif, donc elle bloque la transmission.",
+        "c) La flaque est un gîte larvaire : sans elle, les œufs, les larves et les nymphes ne peuvent pas se développer.",
+        "d) La famille doit conduire Mariama au centre de santé pour un test et un traitement, puis dormir sous moustiquaire et assécher la flaque."
       ],
       "necessite_schema": false,
       "description_schema": ""
@@ -121,97 +237,249 @@
     {
       "numero": 5,
       "type": "Approfondissement",
-      "titre": "Les flaques d'un quartier de Pikine pendant l'hivernage",
-      "enonce": "Pendant l'hivernage, de nombreuses flaques d'eau restent plusieurs jours dans un quartier de Pikine. Les habitants constatent que les cas de paludisme augmentent. On suppose que chaque flaque d'eau stagnante donne naissance à $200$ moustiques adultes (valeur choisie pour l'exercice). Il y a $15$ flaques dans le quartier.\n1) Pourquoi les flaques d'eau stagnante favorisent-elles le paludisme ?\n2) Calcule le nombre de moustiques produits par les $15$ flaques.\n3) Les habitants comblent ou vident $12$ flaques. Calcule le nombre de moustiques produits ensuite et le pourcentage de diminution.\n4) Cite trois gestes de prévention du paludisme à la maison.",
+      "titre": "Pikine pendant l’hivernage",
+      "enonce": "Pendant l’hivernage, $15$ flaques restent plusieurs jours dans un quartier de Pikine. On admet que chaque flaque produit $200$ moustiques adultes. a) Calcule le nombre de moustiques produits. b) Les habitants comblent $12$ flaques : calcule le nombre de moustiques produits ensuite et le pourcentage de diminution. c) Cite trois gestes de prévention à la maison.",
       "corrige_etapes": [
-        "1) Les femelles du moustique anophèle pondent dans l'eau stagnante : les larves s'y développent. Plus il y a de flaques, plus il y a de moustiques, et donc plus de piqûres qui transmettent le parasite (Plasmodium).",
-        "2) $15 \\times 200 = 3\\,000$ moustiques.",
-        "3) Il reste $15 - 12 = 3$ flaques : $3 \\times 200 = 600$ moustiques. Diminution : $\\dfrac{3\\,000 - 600}{3\\,000} = 0{,}8$, soit $80\\ \\%$.",
-        "4) Dormir sous une moustiquaire imprégnée, vider ou couvrir les récipients d'eau, combler les flaques et nettoyer les canaux, consulter vite un centre de santé en cas de fièvre.",
-        "Conclusion : supprimer les gîtes larvaires fait baisser le nombre de moustiques et les risques de paludisme."
+        "a) $15 \\times 200 = 3\\,000$ moustiques (valeur choisie pour l’exercice).",
+        "b) Il reste $3$ flaques, soit $3 \\times 200 = 600$ moustiques ; la baisse est $\\dfrac{3\\,000 - 600}{3\\,000} = 0{,}8$, soit $80\\ \\%$.",
+        "c) Dormir sous moustiquaire imprégnée, vider les récipients d’eau et couvrir les réservoirs, consulter dès la fièvre."
       ],
-      "necessite_schema": false
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Cycle et transmission",
+      "enonce": "Sujet : lors d’une causerie dans un collège de Ziguinchor, un infirmier explique le paludisme. a) Quelle est la cause de la maladie et comment se transmet-elle ? b) Pourquoi dit-on que seule la femelle de l’anophèle est dangereuse ? c) Dessine ou décris le cycle de l’anophèle en précisant les stades aquatiques. d) Propose une campagne de prévention en trois mesures.",
+      "corrige_etapes": [
+        "a) La maladie est causée par un parasite, le Plasmodium, transmis à l’être humain par la piqûre de l’anophèle femelle infectée.",
+        "b) Seule la femelle pique, car elle a besoin de sang pour faire mûrir ses œufs ; elle peut donc transmettre le parasite.",
+        "c) Le cycle est : œuf, larve, nymphe (trois stades aquatiques dans l’eau stagnante), puis adulte ailé qui vole.",
+        "d) Utiliser des moustiquaires imprégnées, éliminer les eaux stagnantes autour des maisons, et consulter vite en cas de fièvre."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [
     {
-      "question": "Quel est l'agent pathogène responsable du paludisme ?",
+      "question": "Le paludisme est causé par :",
       "options": [
-        "Le vibrion cholérique",
-        "Le plasmodium",
-        "Le virus de la grippe",
-        "La bactérie du tétanos"
+        "un parasite, le Plasmodium",
+        "une bactérie, le vibrion",
+        "un ver, l’ascaris",
+        "un champignon"
       ],
-      "correctIndex": 1,
-      "explanation": "Le plasmodium est le parasite unicellulaire responsable de la maladie."
+      "correctIndex": 0,
+      "explanation": "Le Plasmodium vit dans les globules rouges."
     },
     {
-      "question": "Quel insecte transmet le paludisme à l'homme ?",
+      "question": "Le vecteur du paludisme est :",
       "options": [
-        "La mouche tsé-tsé",
-        "Le moustique tigre mâle",
-        "L'anophèle femelle",
-        "Le puceron"
+        "l’anophèle femelle",
+        "la mouche",
+        "le criquet",
+        "le mâle de l’anophèle"
       ],
-      "correctIndex": 2,
-      "explanation": "Seule la femelle du moustique anophèle transmet le plasmodium lors de la piqûre."
+      "correctIndex": 0,
+      "explanation": "Seule la femelle pique."
     },
     {
-      "question": "Où se déroulent les premiers stades de développement (œufs, larves) de l'anophèle ?",
+      "question": "Le Plasmodium est :",
       "options": [
-        "Dans l'air sec",
-        "Dans le sol aride",
-        "Dans l'eau stagnante",
-        "Dans le sang humain"
+        "l’agent pathogène",
+        "le vecteur",
+        "un symptôme",
+        "un médicament"
       ],
-      "correctIndex": 2,
-      "explanation": "Les œufs, les larves et les nymphes de l'anophèle vivent et se développent en milieu aquatique stagnant."
+      "correctIndex": 0,
+      "explanation": "C’est l’être vivant responsable de la maladie."
     },
     {
-      "question": "Lequel de ces signes n'est pas un symptôme classique du paludisme ?",
+      "question": "Le paludisme se transmet :",
       "options": [
-        "La fièvre élevée",
-        "Les frissons",
-        "Les maux de tête",
-        "La fracture osseuse"
+        "par la piqûre d’un moustique infecté",
+        "en serrant la main d’un malade",
+        "en buvant de l’eau sale",
+        "par le vent"
       ],
-      "correctIndex": 3,
-      "explanation": "Une fracture osseuse est un traumatisme mécanique et non un symptôme infectieux du paludisme."
+      "correctIndex": 0,
+      "explanation": "Il faut un vecteur."
+    },
+    {
+      "question": "Un symptôme du paludisme est :",
+      "options": [
+        "la fièvre avec frissons",
+        "la chute des dents",
+        "une fracture",
+        "la myopie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Avec maux de tête et fatigue."
+    },
+    {
+      "question": "Les larves d’anophèle vivent :",
+      "options": [
+        "dans l’eau stagnante",
+        "dans le sable sec",
+        "dans les arbres",
+        "dans l’air"
+      ],
+      "correctIndex": 0,
+      "explanation": "Œuf, larve et nymphe sont aquatiques."
+    },
+    {
+      "question": "L’ordre exact du cycle est :",
+      "options": [
+        "œuf, larve, nymphe, adulte",
+        "larve, œuf, adulte, nymphe",
+        "adulte, œuf, nymphe, larve",
+        "nymphe, larve, œuf, adulte"
+      ],
+      "correctIndex": 0,
+      "explanation": "Quatre stades successifs."
+    },
+    {
+      "question": "Un gîte larvaire est :",
+      "options": [
+        "une eau stagnante où se développent les larves",
+        "un nid d’oiseau",
+        "un abri de pêcheurs",
+        "une maison"
+      ],
+      "correctIndex": 0,
+      "explanation": "Flaque, pneu, caniveau bouché…"
+    },
+    {
+      "question": "La moustiquaire imprégnée sert à :",
+      "options": [
+        "empêcher les piqûres pendant la nuit",
+        "tuer le Plasmodium dans le sang",
+        "assécher les flaques",
+        "guérir la fièvre"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle protège du vecteur."
+    },
+    {
+      "question": "En cas de fièvre, il faut :",
+      "options": [
+        "consulter un centre de santé",
+        "prendre n’importe quel médicament",
+        "attendre sans rien faire",
+        "boire de l’eau salée"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un test confirme le diagnostic."
+    },
+    {
+      "question": "Pourquoi le paludisme augmente-t-il pendant l’hivernage ?",
+      "options": [
+        "les flaques favorisent les moustiques",
+        "les moustiques disparaissent",
+        "il fait trop froid",
+        "le sol est sec"
+      ],
+      "correctIndex": 0,
+      "explanation": "Plus d’eau stagnante, plus de moustiques."
     }
   ],
   "fiche_memo": [
-    "Le paludisme est une maladie parasitaire due au plasmodium.",
-    "L'agent vecteur qui transmet le parasite est l'anophèle femelle.",
-    "Les principaux symptômes sont la fièvre, les frissons, les maux de tête et les vomissements.",
-    "Le cycle de l'anophèle comprend quatre stades : œufs, larve, nymphe et adulte.",
-    "Les stades aquatiques se déroulent dans l'eau stagnante.",
-    "La prévention repose sur l'utilisation de moustiquaires imprégnées et la suppression des gîtes larvaires."
+    "Paludisme : maladie parasitaire due au Plasmodium, qui vit dans les globules rouges.",
+    "Vecteur : l’anophèle femelle, qui pique surtout la nuit ; le mâle ne pique pas.",
+    "Symptômes : fièvre brusque, frissons, maux de tête, fatigue, vomissements.",
+    "Cycle de l’anophèle : œuf, larve, nymphe (dans l’eau), adulte (dans l’air).",
+    "Gîtes larvaires : flaques, caniveaux, pneus, récipients découverts.",
+    "Prévention : moustiquaire imprégnée, suppression des eaux stagnantes, consultation rapide."
   ],
   "lexique": [
     {
-      "terme": "Agent pathogène",
-      "definition": "Organisme capable de provoquer une maladie."
+      "terme": "Paludisme",
+      "definition": "Maladie parasitaire transmise par l’anophèle, appelée aussi malaria."
     },
     {
-      "terme": "Agent vecteur",
-      "definition": "Organisme vivant assurant la transmission d'un agent pathogène d'un hôte à un autre."
+      "terme": "Agent pathogène",
+      "definition": "Être vivant qui provoque une maladie."
+    },
+    {
+      "terme": "Vecteur",
+      "definition": "Animal qui transporte et transmet un agent pathogène."
     },
     {
       "terme": "Parasite",
-      "definition": "Organisme vivant aux dépens d'un autre organisme hôte."
+      "definition": "Être vivant qui vit aux dépens d’un autre."
     },
     {
       "terme": "Symptôme",
-      "definition": "Manifestation clinique d'une affection ou d'une maladie."
+      "definition": "Signe d’une maladie ressenti ou observé."
+    },
+    {
+      "terme": "Larve",
+      "definition": "Stade jeune de l’insecte, qui vit dans l’eau chez l’anophèle."
     },
     {
       "terme": "Gîte larvaire",
-      "definition": "Lieu de ponte et de développement aquatique des larves de moustiques."
+      "definition": "Eau stagnante où se développent les larves de moustique."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Quel est l’agent pathogène du paludisme ?",
+      "back": "Un parasite microscopique, le Plasmodium."
+    },
+    {
+      "tag": "Définition",
+      "front": "Quel est le vecteur du paludisme ?",
+      "back": "L’anophèle femelle."
+    },
+    {
+      "tag": "Liste",
+      "front": "Symptômes du paludisme ?",
+      "back": "Fièvre, frissons, maux de tête, fatigue, vomissements."
+    },
+    {
+      "tag": "Liste",
+      "front": "Stades de l’anophèle ?",
+      "back": "Œuf, larve, nymphe, adulte."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment supprimer les gîtes larvaires ?",
+      "back": "Vider, combler ou couvrir les eaux stagnantes."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment éviter les piqûres ?",
+      "back": "Moustiquaire imprégnée et vêtements longs le soir."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
   },
-  "partie": "SCIENCES DE LA VIE",
-  "resume_court": "Étude des manifestations, de l'agent pathogène, du mode de transmission et des moyens de prévention du paludisme."
+  "partie": "Partie 5 : Thème 5, Les agressions contre l’Homme",
+  "resume_court": "Reconnaître les symptômes du paludisme, identifier l’agent pathogène (Plasmodium) et le vecteur (anophèle femelle), décrire le cycle de développement de l’anophèle et proposer des mesures de prévention.",
+  "schemas": [
+    {
+      "id": "6s-09-paludisme",
+      "titre": "Schéma : cycle de l’anophèle, transmission et prévention du paludisme",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 350\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma du paludisme : le cycle de l’anophèle (œuf, larve, nymphe dans l’eau stagnante, puis adulte ailé), la transmission du parasite Plasmodium par la piqûre de l’anophèle femelle, et les moyens de prévention\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"350\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le paludisme : cause, transmission, prévention</text>\n  <text x=\"360\" y=\"46\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Cycle de l’anophèle</text>\n  <rect x=\"20\" y=\"56\" width=\"140\" height=\"62\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"90\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1. Œufs</text><text x=\"90\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pondus sur l’eau</text>\n  <line x1=\"162\" y1=\"87\" x2=\"176\" y2=\"87\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"176,79 190,87 176,95\" fill=\"#0F172A\"/>\n  <rect x=\"192\" y=\"56\" width=\"140\" height=\"62\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"262\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">2. Larve</text><text x=\"262\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">vit dans l’eau</text>\n  <line x1=\"334\" y1=\"87\" x2=\"348\" y2=\"87\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"348,79 362,87 348,95\" fill=\"#0F172A\"/>\n  <rect x=\"364\" y=\"56\" width=\"140\" height=\"62\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"434\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">3. Nymphe</text><text x=\"434\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">vit dans l’eau</text>\n  <line x1=\"506\" y1=\"87\" x2=\"520\" y2=\"87\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"520,79 534,87 520,95\" fill=\"#0F172A\"/>\n  <rect x=\"536\" y=\"56\" width=\"164\" height=\"62\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"618\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">4. Adulte ailé</text><text x=\"618\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">vole, la femelle pique</text>\n  <text x=\"262\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">stades aquatiques : eau stagnante (gîte larvaire)</text>\n  <text x=\"360\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Transmission du parasite</text>\n  <rect x=\"20\" y=\"180\" width=\"190\" height=\"66\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"115\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Anophèle femelle</text><text x=\"115\" y=\"223\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">vecteur, porte le parasite</text>\n  <line x1=\"212\" y1=\"213\" x2=\"244\" y2=\"213\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"244,205 258,213 244,221\" fill=\"#0F172A\"/>\n  <text x=\"235\" y=\"203\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">piqûre</text>\n  <rect x=\"260\" y=\"180\" width=\"190\" height=\"66\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"355\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Être humain</text><text x=\"355\" y=\"223\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Plasmodium dans le sang</text>\n  <line x1=\"452\" y1=\"213\" x2=\"484\" y2=\"213\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"484,205 498,213 484,221\" fill=\"#0F172A\"/>\n  <rect x=\"500\" y=\"180\" width=\"200\" height=\"66\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"600\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Symptômes</text><text x=\"600\" y=\"223\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">fièvre, frissons, maux de tête</text>\n  <text x=\"360\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Prévention</text>\n  <rect x=\"20\" y=\"286\" width=\"215\" height=\"50\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"127\" y=\"308\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Moustiquaire imprégnée</text><text x=\"127\" y=\"325\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">chaque nuit</text>\n  <rect x=\"252\" y=\"286\" width=\"215\" height=\"50\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"308\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Supprimer l’eau stagnante</text><text x=\"360\" y=\"325\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">flaques, pneus, caniveaux</text>\n  <rect x=\"484\" y=\"286\" width=\"216\" height=\"50\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"592\" y=\"308\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Consulter dès la fièvre</text><text x=\"592\" y=\"325\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">centre de santé</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "L’anophèle passe par quatre stades : œuf, larve, nymphe (dans l’eau), adulte."
+        },
+        {
+          "num": 2,
+          "label": "L’anophèle femelle transmet le Plasmodium par sa piqûre."
+        },
+        {
+          "num": 3,
+          "label": "La prévention vise la piqûre et les gîtes larvaires."
+        }
+      ]
+    }
+  ]
 }

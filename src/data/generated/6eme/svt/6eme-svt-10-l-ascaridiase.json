@@ -5,74 +5,190 @@
   "matiere": "svt",
   "numero_chapitre": 10,
   "titre_chapitre": "L’ascaridiase",
-  "duree_heures": 4,
+  "duree_heures": 8,
   "objectifs_pedagogiques": [
-    "Recenser les manifestations de l'ascaridiase à partir de discussions et de situations cliniques.",
-    "Faire une synthèse rigoureuse des manifestations cliniques de l'ascaridiase.",
-    "Identifier l'ascaris à partir de descriptions réelles ou de documents photographiques.",
-    "Identifier les œufs d'ascaris par l'observation microscopique de lames minces.",
-    "Découvrir et expliquer le mode de transmission de l'agent pathogène à partir de textes documentaires.",
-    "Schématiser le cycle de développement de l'ascaris à partir de stades présentés dans le désordre.",
-    "Proposer des mesures de prévention efficaces contre l'ascaridiase en se basant sur la connaissance du cycle parasitaire."
+    "Reconnaître l’ascaris et les symptômes de l’ascaridiase.",
+    "Expliquer la transmission par le péril fécal.",
+    "Décrire le cycle de développement de l’ascaris.",
+    "Proposer des mesures de prévention."
   ],
   "prerequis": [
-    "Notion d'hygiène corporelle et alimentaire.",
-    "Connaissance générale des microbes et des parasites de l'environnement.",
-    "Observation d'éléments biologiques à l'aide d'instruments simples ou de schémas."
+    "Savoir ce qu’est un parasite.",
+    "Connaître les organes du tube digestif."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "L’ascaris est :",
+      "options": [
+        "un ver parasite de l’intestin",
+        "un insecte",
+        "une bactérie",
+        "un champignon"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est un ver rond parasite de l’homme."
+    },
+    {
+      "question": "Comment peut-on avaler des œufs d’ascaris ?",
+      "options": [
+        "avec des mains ou des légumes sales",
+        "en respirant l’air",
+        "en nageant dans la mer",
+        "en regardant le soleil"
+      ],
+      "correctIndex": 0,
+      "explanation": "La transmission est digestive."
+    },
+    {
+      "question": "Quel geste protège de beaucoup de maladies digestives ?",
+      "options": [
+        "se laver les mains au savon",
+        "dormir tard",
+        "courir",
+        "boire du soda"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est le geste d’hygiène le plus simple."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Manifestations cliniques et identification de l'ascaris",
-      "explication_complete": [
-        "L'ascaridiase est une parasitose intestinale très répandue chez l'enfant en milieu tropical, notamment au Sénégal où les conditions climatiques et environnementales peuvent favoriser sa propagation. L'agent responsable de cette affection est l'ascaris, scientifiquement connu sous le nom d'Ascaris lumbricoides. Il s'agit d'un ver rond, parasite spécifique de l'espèce humaine, qui vit dans l'intestin grêle.",
-        "Les manifestations cliniques de l'ascaridiase, communément appelées symptômes, sont variées et traduisent la présence et la migration du parasite dans l'organisme. Au tout début de l'infestation, lors du passage des larves par les poumons, le patient peut présenter des accès de toux persistants, rappelant parfois une affection respiratoire. On observe également des signes généraux tels qu'un affaiblissement physique, un amaigrissement progressif, ainsi qu'une perte d'appétit marquée.",
-        "Au niveau digestif, les signes cliniques se manifestent par des nausées, des vomissements, des ballonnements abdominaux, des douleurs abdominales récurrentes et des épisodes de diarrhée. Chez l'enfant, ces troubles retentissent négativement sur la croissance et la vitalité. L'examen parasitologique des selles, prescrit par le médecin ou l'infirmier après consultation dans une structure de santé, permet de confirmer le diagnostic en révélant la présence caractéristique d'œufs d'ascaris au microscope."
+      "titre": "Reconnaître l’ascaridiase",
+      "introduction": [
+        "À l’école de Tambacounda ou de Matam, il arrive que plusieurs enfants se plaignent de maux de ventre et soient fatigués. L’infirmier de l’école découvre parfois la cause : un **ver intestinal**, l’**ascaris**, qui provoque une maladie appelée **ascaridiase**."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Définition de l'ascaris et de l'ascaridiase",
-          "contenu": "L'ascaris est un ver cylindrique (nématode) blanc ou rosé, mesurant plusieurs dizaines de centimètres à l'état adulte. L'ascaridiase est la maladie parasitaire causée par la présence et le développement de l'ascaris dans le tube digestif de l'homme."
+          "numero": "1.1",
+          "titre": "L’ascaris et ses symptômes",
+          "contenu": [
+            "L’**ascaris** est un **ver rond**, blanc ou rosé, de la taille d’un crayon : une femelle adulte peut mesurer **vingt à trente centimètres**. C’est un **parasite** de l’être humain : il vit dans l’**intestin grêle**, où il se nourrit des aliments digérés par son hôte. La maladie qu’il provoque s’appelle l’**ascaridiase**. Elle est très répandue chez les enfants des régions chaudes, surtout là où l’hygiène est difficile.",
+            "Les **symptômes** sont variés. Quand les larves traversent les poumons, la personne peut avoir une **toux** persistante. Ensuite apparaissent une **fatigue**, une **perte d’appétit**, un **amaigrissement**, des **nausées**, des **vomissements**, des **ballonnements**, des **douleurs au ventre** et parfois de la diarrhée. Chez un enfant, cela freine la croissance et diminue l’attention en classe.",
+            "Seul un **examen des selles** au microscope, fait au centre de santé, confirme le diagnostic : il montre les **œufs d’ascaris**. On donne alors un **médicament antiparasitaire** prescrit par un agent de santé. On ne se soigne jamais seul.",
+            "Les enfants sont les plus touchés pour plusieurs raisons : ils jouent souvent à même le sol, portent facilement leurs mains à la bouche, et ne pensent pas toujours à se laver les mains. Quand de nombreux vers vivent dans l’intestin d’un enfant, ils consomment une partie de ses aliments : il maigrit, a moins d’énergie et progresse plus difficilement à l’école. Dans les cas graves, une grosse masse de vers peut même boucher l’intestin et nécessiter une opération."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confonds pas l’ascaris avec le ver de terre. Les deux sont des vers, mais le ver de terre est utile au sol, alors que l’ascaris est un parasite qui ne vit que dans l’intestin humain. Ne confonds pas non plus le symptôme (la toux, la douleur) et la cause (le ver) : le diagnostic se fait par l’examen des selles.",
+          "tableau": {
+            "titre": "Ascaris et ver de terre",
+            "headers": [
+              "Caractère",
+              "Ascaris",
+              "Ver de terre"
+            ],
+            "rows": [
+              [
+                "Milieu de vie",
+                "intestin de l’être humain",
+                "sol humide"
+              ],
+              [
+                "Mode de vie",
+                "parasite strict",
+                "vit librement"
+              ],
+              [
+                "Rôle",
+                "cause une maladie",
+                "aère et enrichit le sol"
+              ],
+              [
+                "Ressemblance",
+                "corps allongé, mou, rond",
+                "corps allongé, mou, annelé"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "6s-10-ascaris"
+      ]
+    },
+    {
+      "titre": "La transmission et le cycle de l’ascaris",
+      "introduction": [
+        "Pour combattre un parasite, il faut comprendre comment il passe d’une personne à une autre. L’ascaris se transmet par le **péril fécal**."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Le péril fécal",
+          "contenu": [
+            "On appelle **péril fécal** l’ensemble des maladies transmises par les **excréments** (matières fécales), les vomissements ou les urines contaminés : l’ascaridiase, mais aussi le choléra, la typhoïde ou les diarrhées. Une femelle d’ascaris pond environ **deux cent mille œufs par jour**, qui sont rejetés avec les selles de la personne malade.",
+            "Si la personne fait ses besoins **à l’air libre**, les œufs se retrouvent dans le sol. La pluie, le ruissellement ou les eaux usées les dispersent. Ils sont alors présents dans la terre, sur les mains des enfants qui jouent dans le sable, sur les **légumes** arrosés avec des eaux usées et dans l’eau mal protégée. La contamination se fait par **voie orale** : on avale les œufs en mangeant des légumes crus mal lavés ou en portant à la bouche des **mains sales**."
+          ]
         },
         {
-          "type": "ATTENTION",
-          "titre": "Confusion fréquente avec le ver de terre",
-          "contenu": "Bien que l'ascaris soit un ver rond et mouvant comme le ver de terre, il ne faut jamais les confondre. L'ascaris est un parasite strict de l'organisme humain, tandis que le ver de terre vit librement dans le sol humide et participe à l'enrichissement de la terre."
+          "numero": "2.2",
+          "titre": "Le cycle de développement",
+          "contenu": [
+            "Une fois avalés, les œufs arrivent dans l’**intestin grêle**, où les **larves** éclosent. Elles traversent la paroi de l’intestin, passent dans le **sang**, arrivent aux **poumons** au bout de quelques jours, ce qui provoque la **toux**. Elles remontent ensuite par la trachée jusqu’à la gorge et sont **avalées** de nouveau. Elles retournent dans l’**intestin grêle**, où elles deviennent des **vers adultes** capables de pondre. Le cycle recommence quand les œufs sont rejetés avec les selles.",
+            "Pour **schématiser** un cycle, on respecte l’ordre chronologique et on utilise des flèches : ingestion des œufs, éclosion, migration par le sang et les poumons, retour à l’intestin, ver adulte, ponte, rejet des œufs."
+          ],
+          "tableau": {
+            "titre": "Le cycle de l’ascaris",
+            "headers": [
+              "Étape",
+              "Lieu",
+              "Signe"
+            ],
+            "rows": [
+              [
+                "Ingestion des œufs",
+                "bouche, estomac",
+                "aucun signe"
+              ],
+              [
+                "Éclosion des larves",
+                "intestin grêle",
+                "troubles digestifs légers"
+              ],
+              [
+                "Migration",
+                "sang puis poumons",
+                "toux"
+              ],
+              [
+                "Retour et ver adulte",
+                "intestin grêle",
+                "douleurs, amaigrissement"
+              ],
+              [
+                "Ponte des œufs",
+                "rejet dans les selles",
+                "œufs visibles à l’examen"
+              ]
+            ]
+          },
+          "exemples_resolus": [
+            {
+              "titre": "Les œufs pondus en dix jours",
+              "enonce": "Une femelle d’ascaris pond environ $200\\,000$ œufs par jour. Combien d’œufs pond-elle en $10$ jours ?",
+              "etapes": [
+                "On multiplie : $200\\,000 \\times 10 = 2\\,000\\,000$."
+              ],
+              "conclusion": "Une seule femelle peut pondre environ deux millions d’œufs en dix jours (valeur arrondie), ce qui explique la forte contamination du sol."
+            }
+          ]
         }
       ]
     },
     {
-      "titre": "2. Mode de transmission et cycle de développement de l'ascaris",
-      "explication_complete": [
-        "La transmission de l'ascaridiase est intimement liée au péril fécal, un ensemble de maladies transmises par les excréments, les vomissements ou les urines contaminés. La femelle d'ascaris, une fois fécondée dans l'intestin de l'hôte, pond des milliers d'œufs microscopiques qui sont rejetés à l'extérieur avec les selles.",
-        "Ces œufs se retrouvent disséminés à la surface du sol par les eaux de pluie, les eaux d'égout ou le ruissellement. La contamination de l'homme se fait par voie orale, le plus souvent par l'ingestion d'aliments souillés (légumes mal lavés arrosés avec des eaux usées ou de fosses septiques) ou par la manipulation d'objets et de sols souillés suivie du port des mains sales à la bouche, particulièrement chez les enfants qui jouent dans le sable.",
-        "Une fois ingéré, l'œuf parvient dans l'intestin grêle de l'homme où la larve éclot. Cette larve entame alors une migration extraordinaire dans l'organisme : elle traverse la paroi intestinale, gagne les vaisseaux sanguins, passe par les capillaires pulmonaires au bout de trois jours, puis remonte par les bronchioles et la trachée-artère. Déglutie à nouveau, elle redescend dans le tube digestif pour s'établir définitivement dans l'intestin grêle, où elle subit une dernière mue pour devenir un ver adulte capable à son tour de pondre."
+      "titre": "Prévenir l’ascaridiase",
+      "introduction": [
+        "Comme la contamination se fait par la bouche, la prévention repose sur l’**hygiène**. Chaque geste coupe le cycle à un endroit différent."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "METHODE",
-          "titre": "Compréhension du cycle parasitaire",
-          "contenu": "Pour restituer ou schématiser le cycle de l'ascaris, il faut respecter l'ordre chronologique : ingestion de l'œuf contaminant -> éclosion dans l'intestin -> migration sanguine et pulmonaire (toux) -> retour au tube digestif -> ver adulte dans l'intestin grêle -> ponte et rejet des œufs par les selles."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Analyse d'une situation de contamination familiale",
-          "contenu": "Dans une famille consommant des légumes arrosés par des eaux de fosses septiques, plusieurs membres développent l'ascaridiase. Explication : les eaux des fosses contiennent des œufs d'ascaris éliminés par un malade. En arrosant les cultures maraîchères, ces œufs se déposent sur les aliments crus qui, consommés sans lavage rigoureux, introduisent le parasite dans l'organisme."
-        }
-      ]
-    },
-    {
-      "titre": "3. Prophylaxie et moyens de prévention contre l'ascaridiase",
-      "explication_complete": [
-        "La lutte contre l'ascaridiase repose sur des mesures d'hygiène rigoureuses individuelles et collectives visant à interrompre le cycle de développement du parasite. Étant donné que la contamination se fait par voie digestive à partir de matières fécales contaminées, la prévention exige une prise de conscience communautaire.",
-        "Parmi les actions de prévention indispensables, citons le lavage systématique et soigneux des mains au savon avant chaque repas et après chaque passage aux toilettes. Il est également impératif de laver abondamment à l'eau propre, et éventuellement de cuire, les légumes consommés crus, en évitant formellement l'arrosage des cultures maraîchères avec des eaux usées non traitées.",
-        "Sur le plan de l'hygiène du cadre de vie, la construction et l'utilisation correcte de latrines hygiéniques, l'élimination adéquate des excréments, ainsi que la protection des aliments contre les poussières, le vent et les insectes vecteurs (comme les mouches) constituent les piliers fondamentaux pour éradiquer l'ascaridiase dans les foyers et les écoles."
-      ],
-      "encadres": [
-        {
-          "type": "REGLE",
-          "titre": "Règles d'or de la prévention",
-          "contenu": "1. Se laver les mains au savon.\n2. Laver soigneusement les fruits et légumes crus.\n3. Utiliser des latrines et éviter de déféquer à l'air libre.\n4. Protéger les aliments contre les mouches et la poussière."
+          "numero": "3.1",
+          "titre": "Les règles d’hygiène",
+          "contenu": [
+            "**À titre individuel** : se laver les mains à l’**eau et au savon** avant de manger et après être allé aux toilettes ; couper les ongles courts ; **laver soigneusement** les légumes et les fruits à l’eau propre, ou les faire cuire ; protéger les aliments des mouches et de la poussière ; ne pas jouer pieds nus dans un sol souillé par des excréments.",
+            "**À titre collectif** : construire et utiliser des **latrines propres**, ne pas faire ses besoins à l’air libre, ne pas arroser les légumes avec des eaux usées non traitées, protéger les puits. Dans plusieurs écoles du Sénégal, des campagnes de **déparasitage** sont organisées par les agents de santé, mais elles ne remplacent pas l’hygiène : sans propreté, les enfants se réinfestent. Un enfant déparasité qui continue à manger des légumes mal lavés peut avoir de nouveaux vers quelques mois plus tard.",
+            "La prévention a aussi un coût très faible comparé à celui des soins : un morceau de savon, un seau d’eau propre et quelques minutes de lavage des mains protègent toute une famille. C’est pourquoi l’éducation à l’hygiène est une priorité à l’école comme à la maison.",
+            "Un élève de Dakar peut agir autour de lui : installer un point de lavage des mains avec du savon à l’entrée du réfectoire, expliquer à ses camarades pourquoi il faut se laver les mains, et signaler les latrines endommagées."
+          ],
+          "attention": "Méthode et pièges fréquents : pour proposer une mesure de prévention, vise toujours une étape du cycle (le sol souillé, l’ingestion des œufs). Ne dis pas « il faut tuer les vers avec des produits » : le médicament est réservé au traitement et se prend sur prescription. Et ne confonds pas un moyen de prévention (le savon, les latrines) avec un traitement (le médicament)."
         }
       ]
     }
@@ -81,201 +197,301 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Définitions des termes clés",
-      "enonce": "Définis les mots ou groupes de mots suivants : Ascaris, infestation, cycle de développement, parasite, symptôme.",
+      "titre": "Vrai ou faux",
+      "enonce": "Écris V ou F et corrige les phrases fausses : 1) L’ascaris est un ver de terre. 2) Les œufs d’ascaris éclosent dans l’intestin de l’homme. 3) L’ascaridiase est une maladie du péril fécal. 4) On soigne l’ascaridiase en prenant n’importe quel médicament.",
       "corrige_etapes": [
-        "Ascaris : Ver rond parasite de l'intestin grêle de l'homme.",
-        "Infestation : Pénétration et développement de parasites à l'intérieur d'un organisme vivant.",
-        "Cycle de développement : Ensemble des étapes successives par lesquelles passe un organisme depuis l'œuf jusqu'à l'adulte capable de se reproduire.",
-        "Parasite : Organisme vivant qui vit aux dépens d'un autre organisme appelé hôte.",
-        "Symptôme : Manifestation clinique ou signe apparent (toux, douleur, nausée) traduisant l'existence d'une maladie."
-      ],
-      "necessite_schema": false
-    },
-    {
-      "numero": 2,
-      "type": "Application",
-      "titre": "Vrai ou Faux",
-      "enonce": "Recopie le numéro de chacune de ces affirmations puis écris V si elle est juste ou F si elle est fausse : 1- L'ascaris est un ver de terre. 2- Les œufs d'ascaris éclosent dans l'intestin de l'homme. 3- L'ascaridiose est une maladie du péril fécal. 4- Le péril fécal est un groupe de maladies transmises par les excréments, les vomissements ou par les urines.",
-      "corrige_etapes": [
-        "1- F (L'ascaris est un ver parasite intestinal, non un ver de terre).",
-        "2- V (Les œufs ingérés éclosent effectivement dans l'intestin grêle de l'homme).",
-        "3- V (L'ascaridiose se transmet par l'intermédiaire de matières fécales contaminées).",
-        "4- V (Définition exacte du péril fécal)."
-      ],
-      "necessite_schema": false
-    },
-    {
-      "numero": 3,
-      "type": "Application",
-      "titre": "Association de termes et de définitions",
-      "enonce": "Associe chaque chiffre de la colonne A à la lettre correspondante de la colonne B. Colonne A : 1. Infestation, 2. Ascaris, 3. Hôte intermédiaire, 4. Embryons, 5. Ascaridiose. Colonne B : a. Infestation par les ascaris, b. Ver intestinal rond spécifique à l'homme, c. Pénétration dans l'organisme de parasites, d. Animal par qui passe nécessairement le parasite avant d'infester l'homme, e. Œuf au début de son développement.",
-      "corrige_etapes": [
-        "1 - c (Infestation : Pénétration dans l'organisme de parasites)",
-        "2 - b (Ascaris : Ver intestinal rond spécifique à l'homme)",
-        "3 - d (Hôte intermédiaire : Animal par qui passe nécessairement le parasite avant d'infester l'homme)",
-        "4 - e (Embryons : Œuf au début de son développement)",
-        "5 - a (Ascaridiose : Infestation par les ascaris)"
-      ],
-      "necessite_schema": false
-    },
-    {
-      "numero": 4,
-      "type": "Approfondissement",
-      "titre": "Analyse de texte et relevé des symptômes",
-      "enonce": "Un enfant présente des accès de toux, de l'affaiblissement, un amaigrissement, des nausées, des vomissements, des ballonnements, des douleurs abdominales, des diarrhées et un manque d'appétit. L'examen des selles révèle des œufs d'ascaris. Relève dans ce texte les mots ou expressions correspondant aux symptômes de l'ascaridiose.",
-      "corrige_etapes": [
-        "Identifier les manifestations cliniques décrites dans le texte.",
-        "Relever : accès de toux, affaiblissement, amaigrissement, nausées, vomissements, ballonnements, douleurs abdominales, diarrhées, manque d'appétit."
-      ],
-      "necessite_schema": false
-    },
-    {
-      "numero": 5,
-      "type": "Sujet_Examen",
-      "titre": "Schématisation du cycle de développement de l'ascaridiose",
-      "enonce": "À partir des informations du cours sur l'ascaridiase (pontes des œufs, dissémination par le sol, ingestion par l'homme, éclosion et migration larvaire dans l'intestin, les poumons et retour dans l'intestin grêle sous forme de ver adulte), réalise un schéma légendé illustrant le cycle de développement du parasite.",
-      "corrige_etapes": [
-        "1. Dessiner l'homme hébergeant l'ascaris adulte dans l'intestin grêle.",
-        "2. Indiquer le rejet des œufs par les selles dans l'environnement (sol, eaux).",
-        "3. Représenter la contamination par ingestion d'aliments souillés ou de mains sales.",
-        "4. Illustrer l'éclosion dans l'intestin et la migration vers les poumons (toux) puis le retour dans l'intestin grêle pour devenir adulte."
-      ],
-      "necessite_schema": true,
-      "description_schema": "Schéma circulaire ou en étapes montrant l'ascaris adulte dans l'intestin humain, le rejet des œufs par les selles sur le sol, la contamination par l'eau ou les aliments souillés, et la migration interne (intestin-poumons-intestin)."
-    },
-    {
-      "numero": 6,
-      "type": "Approfondissement",
-      "titre": "Les vers d'une école de Tambacounda",
-      "enonce": "Dans une école de Tambacounda, plusieurs enfants se plaignent de maux de ventre et sont fatigués. Un infirmier découvre chez eux des ascaris dans les selles. Il remarque que les enfants jouent à terre, mangent sans se laver les mains et que les légumes du jardin scolaire sont arrosés avec de l'eau qui a été souillée par des excréments.\n1) De quelle maladie souffrent ces enfants ? Quel est le parasite responsable ?\n2) Explique comment les œufs d'ascaris peuvent arriver dans l'intestin d'un enfant.\n3) Propose trois mesures de prévention pour l'école.",
-      "corrige_etapes": [
-        "1) Ils souffrent d'ascaridiase, maladie causée par l'ascaris, un ver rond parasite de l'intestin grêle.",
-        "2) Les œufs, rejetés avec les selles d'une personne infestée, souillent le sol, l'eau et les légumes. L'enfant les avale avec des mains sales ou des aliments mal lavés : c'est le péril fécal.",
-        "3) Se laver les mains avant de manger et après les toilettes ; laver soigneusement les légumes ; utiliser des latrines propres et éviter de souiller le sol et l'eau d'arrosage. Un traitement contre les vers peut aussi être proposé par le centre de santé."
+        "1) Faux : l’ascaris est un ver parasite de l’intestin humain, pas un ver de terre qui vit dans le sol.",
+        "2) Vrai : les œufs avalés éclosent dans l’intestin grêle. 3) Vrai : la maladie se transmet par des œufs présents dans les excréments.",
+        "4) Faux : on prend un antiparasitaire prescrit par un agent de santé après un examen des selles."
       ],
       "necessite_schema": false,
       "description_schema": ""
     },
     {
-      "numero": 7,
-      "type": "Approfondissement",
-      "titre": "Laver les légumes et les mains avant de manger",
-      "enonce": "Mariama achète des légumes frais au marché. Sa grand-mère lui dit de les laver soigneusement à l'eau propre, et de se laver les mains avec du savon avant de manger. Elle explique que l'ascaridiase est causée par un ver parasite, l'ascaris, dont les œufs se trouvent dans la terre et sur les mains ou les aliments souillés. Une femelle ascaris peut pondre environ $200\\,000$ œufs par jour (valeur arrondie).\n1) Comment une personne s'infecte-t-elle par l'ascaridiase ?\n2) Calcule le nombre d'œufs pondus par une femelle en $10$ jours.\n3) Pourquoi les œufs se retrouvent-ils dans le sol ?\n4) Cite trois mesures pour éviter cette maladie.",
+      "numero": 2,
+      "type": "Application",
+      "titre": "Relever les symptômes",
+      "enonce": "Un enfant présente des accès de toux, un amaigrissement, des nausées, des vomissements, des ballonnements, des douleurs au ventre et un manque d’appétit. L’examen des selles montre des œufs d’ascaris. Relève les symptômes et indique ce qui prouve la maladie.",
       "corrige_etapes": [
-        "1) En avalant des œufs d'ascaris : avec des mains sales, des légumes ou des fruits mal lavés, ou de l'eau souillée.",
-        "2) $200\\,000 \\times 10 = 2\\,000\\,000$ d'œufs en $10$ jours.",
-        "3) Les œufs sont rejetés avec les selles des personnes malades. Si elles font leurs besoins à l'air libre, les œufs contaminent le sol, puis l'eau et les légumes.",
-        "4) Se laver les mains avec du savon avant de manger et après les toilettes ; laver les légumes et les fruits à l'eau propre ; utiliser des latrines ; boire de l'eau saine ; se faire soigner et déparasiter les enfants.",
-        "Conclusion : l'hygiène des mains, des aliments et des toilettes protège contre l'ascaridiase."
+        "Les symptômes sont la toux, l’amaigrissement, les nausées, les vomissements, les ballonnements, les douleurs abdominales et le manque d’appétit.",
+        "Ce qui prouve la maladie est l’examen des selles, qui révèle les œufs d’ascaris.",
+        "Les symptômes seuls ne suffisent pas, car d’autres maladies donnent des signes semblables."
       ],
-      "necessite_schema": false
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Association",
+      "enonce": "Associe chaque terme à sa définition : 1) infestation, 2) ascaris, 3) péril fécal, 4) hôte. a) ver rond parasite de l’intestin ; b) être vivant qui héberge un parasite ; c) maladies transmises par les excréments ; d) pénétration d’un parasite dans l’organisme.",
+      "corrige_etapes": [
+        "1) infestation : d, la pénétration d’un parasite dans l’organisme.",
+        "2) ascaris : a, le ver rond parasite de l’intestin ; 3) péril fécal : c, les maladies transmises par les excréments.",
+        "4) hôte : b, l’être vivant qui héberge le parasite, ici l’être humain."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Une école de Tambacounda",
+      "enonce": "Dans une école de Tambacounda, plusieurs enfants ont mal au ventre et sont fatigués. L’infirmier trouve des ascaris dans leurs selles. Il remarque que les enfants jouent par terre, mangent sans se laver les mains et que les légumes du jardin scolaire sont arrosés avec de l’eau souillée par des excréments. a) De quelle maladie s’agit-il ? b) Explique comment les œufs arrivent dans l’intestin. c) Propose trois mesures de prévention.",
+      "corrige_etapes": [
+        "a) Il s’agit de l’ascaridiase, causée par un ver parasite, l’ascaris.",
+        "b) Les œufs, présents dans le sol et sur les légumes arrosés avec de l’eau souillée, sont avalés par les enfants avec leurs mains sales ou leurs aliments.",
+        "c) Installer un point de lavage des mains avec du savon, laver les légumes à l’eau propre et ne plus utiliser d’eau souillée pour l’arrosage, utiliser des latrines propres."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Les œufs d’une femelle",
+      "enonce": "Mariama achète des légumes au marché de Rufisque. Sa grand-mère lui dit de les laver à l’eau propre et de se laver les mains au savon avant de manger. Une femelle ascaris pond environ $200\\,000$ œufs par jour (valeur arrondie). a) Calcule le nombre d’œufs pondus en $10$ jours. b) Pourquoi les œufs se retrouvent-ils dans le sol ? c) Quel lien y a-t-il avec les conseils de la grand-mère ?",
+      "corrige_etapes": [
+        "a) $200\\,000 \\times 10 = 2\\,000\\,000$ œufs en dix jours.",
+        "b) Les œufs sont rejetés avec les selles ; si on fait ses besoins à l’air libre, ils tombent dans le sol, puis les pluies les dispersent.",
+        "c) Laver les légumes et les mains élimine les œufs avant qu’ils soient avalés : on coupe ainsi le cycle."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Le cycle de l’ascaris",
+      "enonce": "Sujet : lors d’une séance de sensibilisation, une infirmière de Louga présente l’ascaridiase. a) Décris le trajet d’un œuf d’ascaris avalé jusqu’au ver adulte. b) À quelle étape la toux apparaît-elle ? c) Pourquoi dit-on que l’ascaridiase est une maladie du péril fécal ? d) Propose quatre mesures de prévention.",
+      "corrige_etapes": [
+        "a) L’œuf avalé éclot dans l’intestin grêle ; la larve passe dans le sang, gagne les poumons, remonte par la trachée, est avalée et revient dans l’intestin où elle devient un ver adulte.",
+        "b) La toux apparaît quand les larves traversent les poumons.",
+        "c) Les œufs sont rejetés avec les excréments et contaminent le sol, l’eau et les aliments : la maladie vient de matières fécales.",
+        "d) Se laver les mains au savon, laver ou cuire les légumes, utiliser des latrines, protéger les aliments des mouches."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [
     {
-      "question": "Quel est l'agent responsable de l'ascaridiase ?",
+      "question": "L’ascaridiase est causée par :",
       "options": [
-        "Le plasmodium",
-        "L'ascaris",
-        "Le ténia",
-        "L'amibe"
+        "un ver parasite, l’ascaris",
+        "un virus",
+        "un moustique",
+        "une bactérie"
       ],
-      "correctIndex": 1,
-      "explanation": "L'ascaridiose est causée par l'ascaris (Ascaris lumbricoides), un ver rond parasite."
+      "correctIndex": 0,
+      "explanation": "L’ascaris vit dans l’intestin grêle."
     },
     {
-      "question": "Où se développent principalement les vers adultes d'ascaris chez l'homme ?",
+      "question": "L’ascaris vit dans :",
       "options": [
-        "Dans l'estomac",
-        "Dans l'intestin grêle",
-        "Dans le foie",
-        "Dans les poumons"
+        "l’intestin grêle de l’homme",
+        "le sol humide",
+        "l’eau de mer",
+        "les feuilles"
       ],
-      "correctIndex": 1,
-      "explanation": "L'ascaris adulte vit et se reproduit dans l'intestin grêle de l'homme."
+      "correctIndex": 0,
+      "explanation": "C’est un parasite strict de l’être humain."
     },
     {
-      "question": "Quel organe les larves d'ascaris traversent-elles lors de leur migration dans le corps humain ?",
+      "question": "Un symptôme de l’ascaridiase est :",
       "options": [
-        "Le cœur uniquement",
-        "Les poumons",
-        "Les reins",
-        "Le cerveau"
+        "les douleurs au ventre",
+        "la fièvre jaune",
+        "la perte de cheveux",
+        "les boutons sur la peau seulement"
       ],
-      "correctIndex": 1,
-      "explanation": "Après l'éclosion dans l'intestin, les larves migrent par les vaisseaux sanguins et passent par les poumons (capillaires pulmonaires et bronchioles)."
+      "correctIndex": 0,
+      "explanation": "Avec nausées et amaigrissement."
     },
     {
-      "question": "À quel groupe de maladies appartient l'ascaridiase ?",
+      "question": "L’examen qui confirme la maladie est :",
       "options": [
-        "Les maladies vectorielles",
-        "Les maladies du péril fécal",
-        "Les maladies respiratoires",
-        "Les maladies génétiques"
+        "l’examen des selles",
+        "une radiographie du pied",
+        "une prise de poids",
+        "un test de vue"
       ],
-      "correctIndex": 1,
-      "explanation": "L'ascaridiase est transmise par l'intermédiaire des excréments, ce qui en fait une maladie du péril fécal."
+      "correctIndex": 0,
+      "explanation": "On y voit les œufs d’ascaris."
     },
     {
-      "question": "Quelle mesure préventive est efficace contre l'ascaridiase ?",
+      "question": "Le péril fécal désigne :",
       "options": [
-        "Dormir sous une moustiquaire",
-        "Se laver les mains au savon et laver les légumes crus",
-        "Vacciner tous les animaux domestiques",
-        "Éviter les piqûres d'insectes"
+        "les maladies transmises par les excréments",
+        "le danger des moustiques",
+        "les maladies du poumon",
+        "les maladies de la peau"
       ],
-      "correctIndex": 1,
-      "explanation": "Le lavage des mains au savon et le lavage soigneux des aliments crus empêchent l'ingestion des œufs d'ascaris."
+      "correctIndex": 0,
+      "explanation": "Ex. ascaridiase, choléra."
     },
     {
-      "question": "Comment confirme-t-on la présence d'ascaris chez un patient lors d'une consultation ?",
+      "question": "On s’infeste surtout :",
       "options": [
-        "Par une radiographie des os",
-        "Par un examen parasitologique des selles",
-        "Par une prise de tension artérielle",
-        "Par un examen de la vue"
+        "en avalant des œufs",
+        "en respirant des larves",
+        "par une piqûre",
+        "en nageant dans la mer"
       ],
-      "correctIndex": 1,
-      "explanation": "L'examen des selles révèle la présence d'œufs d'ascaris pondus par les femelles."
+      "correctIndex": 0,
+      "explanation": "La contamination est orale."
+    },
+    {
+      "question": "Où la toux apparaît-elle dans le cycle ?",
+      "options": [
+        "au passage des larves dans les poumons",
+        "à la ponte des œufs",
+        "au rejet des selles",
+        "à l’ingestion de l’eau"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les larves traversent les poumons."
+    },
+    {
+      "question": "Une femelle d’ascaris pond environ :",
+      "options": [
+        "$200\\,000$ œufs par jour",
+        "$2$ œufs par jour",
+        "$20$ œufs par an",
+        "aucun œuf"
+      ],
+      "correctIndex": 0,
+      "explanation": "D’où la forte contamination du sol."
+    },
+    {
+      "question": "Pour prévenir la maladie, on :",
+      "options": [
+        "se lave les mains au savon",
+        "marche pieds nus partout",
+        "boit l’eau des flaques",
+        "mange sans laver les légumes"
+      ],
+      "correctIndex": 0,
+      "explanation": "On coupe le cycle à l’ingestion."
+    },
+    {
+      "question": "Les latrines servent à :",
+      "options": [
+        "éviter de répandre les œufs dans le sol",
+        "chauffer l’eau",
+        "cultiver des légumes",
+        "attirer les mouches"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les excréments sont isolés."
+    },
+    {
+      "question": "Le déparasitage doit être :",
+      "options": [
+        "prescrit par un agent de santé",
+        "pris au hasard",
+        "remplacé par du sucre",
+        "évité"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il complète l’hygiène sans la remplacer."
     }
   ],
   "fiche_memo": [
-    "L'ascaridiase est une parasitose intestinale due à l'ascaris (ver rond).",
-    "Les symptômes incluent des toux (lors du passage pulmonaire), des troubles digestifs (nausées, vomissements, douleurs) et un affaiblissement général.",
-    "La transmission est liée au péril fécal par l'ingestion d'œufs présents sur des aliments souillés ou par des mains sales.",
-    "Le cycle comprend une phase d'ingestion, une éclosion intestinale, une migration par les poumons puis un retour dans l'intestin grêle.",
-    "La prévention repose sur l'hygiène corporelle (lavage des mains au savon), le lavage des aliments crus et l'utilisation correcte de latrines."
+    "Ascaridiase : maladie due à l’ascaris, ver rond parasite de l’intestin grêle.",
+    "Symptômes : toux, fatigue, amaigrissement, nausées, douleurs abdominales, manque d’appétit.",
+    "Diagnostic : examen des selles qui révèle les œufs.",
+    "Transmission : péril fécal ; on avale des œufs avec des mains sales ou des légumes souillés.",
+    "Cycle : ingestion, éclosion, migration par le sang et les poumons, retour à l’intestin, ver adulte, ponte.",
+    "Prévention : lavage des mains au savon, légumes lavés ou cuits, latrines, protection des aliments."
   ],
   "lexique": [
     {
       "terme": "Ascaris",
-      "definition": "Ver rond parasite de l'intestin grêle de l'homme."
+      "definition": "Ver rond parasite de l’intestin grêle de l’être humain."
     },
     {
-      "terme": "Ascaridiase",
-      "definition": "Maladie parasitaire provoquée par la présence d'ascaris dans l'organisme."
+      "terme": "Parasite",
+      "definition": "Être vivant qui vit aux dépens d’un autre."
     },
     {
-      "terme": "Infestation",
-      "definition": "Pénétration et développement de parasites dans l'organisme."
+      "terme": "Hôte",
+      "definition": "Être vivant qui héberge un parasite."
     },
     {
       "terme": "Péril fécal",
-      "definition": "Ensemble de maladies transmises par l'intermédiaire des excréments, des vomissements ou des urines."
+      "definition": "Ensemble des maladies transmises par les excréments."
     },
     {
-      "terme": "Symptôme",
-      "definition": "Signe clinique apparent d'une maladie."
+      "terme": "Infestation",
+      "definition": "Pénétration d’un parasite dans l’organisme."
+    },
+    {
+      "terme": "Cycle de développement",
+      "definition": "Suite des étapes de la vie d’un être vivant."
     },
     {
       "terme": "Prophylaxie",
-      "definition": "Ensemble des mesures destinées à prévenir l'apparition ou la propagation d'une maladie."
+      "definition": "Ensemble des mesures qui préviennent une maladie."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que l’ascaris ?",
+      "back": "Un ver rond parasite de l’intestin grêle de l’homme."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que le péril fécal ?",
+      "back": "Les maladies transmises par les excréments."
+    },
+    {
+      "tag": "Liste",
+      "front": "Symptômes de l’ascaridiase ?",
+      "back": "Toux, fatigue, nausées, douleurs au ventre, amaigrissement."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment confirme-t-on la maladie ?",
+      "back": "Par l’examen des selles qui montre les œufs."
+    },
+    {
+      "tag": "Liste",
+      "front": "Étapes du cycle chez l’homme ?",
+      "back": "Éclosion, migration par le sang et les poumons, retour à l’intestin, ver adulte."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment prévenir l’ascaridiase ?",
+      "back": "Hygiène des mains, légumes lavés, latrines."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
   },
-  "partie": "SCIENCES DE LA VIE",
-  "resume_court": "Etude de l'ascaridiase, maladie parasitaire due à l'ascaris : manifestations cliniques, mode de transmission par le péril fécal, cycle de développement et mesures de prévention."
+  "partie": "Partie 5 : Thème 5, Les agressions contre l’Homme",
+  "resume_court": "Reconnaître les symptômes de l’ascaridiase, identifier l’ascaris, décrire son mode de transmission et son cycle de développement dans l’organisme, puis proposer des mesures de prévention liées à l’hygiène et au péril fécal.",
+  "schemas": [
+    {
+      "id": "6s-10-ascaris",
+      "titre": "Schéma : cycle de l’ascaris et prévention",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 350\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de l’ascaridiase : cycle de l’ascaris (ver adulte dans l’intestin, ponte, œufs rejetés avec les selles, sol souillé, ingestion par les mains ou les aliments, éclosion, migration par le sang et les poumons, retour dans l’intestin) et mesures de prévention\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"350\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">L’ascaridiase : le cycle de l’ascaris</text>\n  <rect x=\"20\" y=\"40\" width=\"150\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"95\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1. Ver adulte</text><text x=\"95\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">intestin grêle</text><text x=\"95\" y=\"99\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">pond des œufs</text>\n  <line x1=\"172\" y1=\"75\" x2=\"188\" y2=\"75\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"188,67 202,75 188,83\" fill=\"#0F172A\"/>\n  <rect x=\"204\" y=\"40\" width=\"150\" height=\"70\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"279\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">2. Œufs rejetés</text><text x=\"279\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">avec les selles</text><text x=\"279\" y=\"99\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">dans la nature</text>\n  <line x1=\"356\" y1=\"75\" x2=\"372\" y2=\"75\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"372,67 386,75 372,83\" fill=\"#0F172A\"/>\n  <rect x=\"388\" y=\"40\" width=\"150\" height=\"70\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"463\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">3. Sol et eau</text><text x=\"463\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">souillés par les œufs</text><text x=\"463\" y=\"99\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">péril fécal</text>\n  <line x1=\"540\" y1=\"75\" x2=\"552\" y2=\"75\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"552,67 566,75 552,83\" fill=\"#0F172A\"/>\n  <rect x=\"568\" y=\"40\" width=\"132\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"634\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">4. Ingestion</text><text x=\"634\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">mains sales, légumes</text><text x=\"634\" y=\"99\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">crus non lavés</text>\n  <text x=\"360\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">suite du cycle dans l’organisme</text>\n  <rect x=\"20\" y=\"150\" width=\"215\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"127\" y=\"174\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">5. Éclosion</text><text x=\"127\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">la larve sort de l’œuf</text><text x=\"127\" y=\"209\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">dans l’intestin</text>\n  <line x1=\"237\" y1=\"185\" x2=\"248\" y2=\"185\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"248,177 262,185 248,193\" fill=\"#0F172A\"/>\n  <rect x=\"264\" y=\"150\" width=\"215\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"371\" y=\"174\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">6. Migration</text><text x=\"371\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">sang puis poumons</text><text x=\"371\" y=\"209\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">toux, fatigue</text>\n  <line x1=\"481\" y1=\"185\" x2=\"492\" y2=\"185\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"492,177 506,185 492,193\" fill=\"#0F172A\"/>\n  <rect x=\"508\" y=\"150\" width=\"192\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"604\" y=\"174\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">7. Retour à l’intestin</text><text x=\"604\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">devient ver adulte</text><text x=\"604\" y=\"209\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">nausées, douleurs</text>\n  <text x=\"360\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Prévention : couper le cycle</text>\n  <rect x=\"20\" y=\"262\" width=\"160\" height=\"62\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"100\" y=\"286\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Mains lavées</text><text x=\"100\" y=\"305\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">eau et savon</text>\n  <rect x=\"196\" y=\"262\" width=\"160\" height=\"62\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"276\" y=\"286\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Légumes lavés</text><text x=\"276\" y=\"305\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">ou cuits</text>\n  <rect x=\"372\" y=\"262\" width=\"160\" height=\"62\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"452\" y=\"286\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Latrines</text><text x=\"452\" y=\"305\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pas de selles à l’air libre</text>\n  <rect x=\"548\" y=\"262\" width=\"152\" height=\"62\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"624\" y=\"286\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Déparasitage</text><text x=\"624\" y=\"305\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">prescrit par un agent de santé</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Le ver adulte pond des œufs qui sont rejetés avec les selles."
+        },
+        {
+          "num": 2,
+          "label": "Les œufs souillent le sol ; on les avale avec des mains sales ou des légumes mal lavés."
+        },
+        {
+          "num": 3,
+          "label": "La larve migre par le sang et les poumons avant de revenir dans l’intestin."
+        }
+      ]
+    }
+  ]
 }

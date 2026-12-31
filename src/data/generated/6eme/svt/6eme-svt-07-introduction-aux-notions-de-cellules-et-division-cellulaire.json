@@ -4,273 +4,528 @@
   "serie": "Tronc Commun",
   "matiere": "svt",
   "numero_chapitre": 7,
-  "titre_chapitre": "Introduction aux notions de cellules et division cellulaire",
-  "duree_heures": 4,
+  "titre_chapitre": "Introduction aux notions de cellule et de division cellulaire",
+  "duree_heures": 8,
   "objectifs_pedagogiques": [
-    "Realiser une preparation microscopique d'epiderme de bulbe d'oignon et d'infusoires",
-    "Observer ces preparations au microscope optique ou des photographies pour decouvrir la notion de cellule",
-    "Definir la notion de cellule",
-    "Realiser un dessin d'observation des cellules",
-    "Decouvrir puis definir les notions de division cellulaire, division binaire ou scissiparite, bourgeonnement"
+    "Utiliser un microscope et calculer un grossissement.",
+    "Décrire la structure d’une cellule et comparer cellule végétale et cellule animale.",
+    "Distinguer les êtres unicellulaires et pluricellulaires.",
+    "Expliquer la division cellulaire, la scissiparité et le bourgeonnement."
   ],
   "prerequis": [
-    "Manipulation elementaire d'un microscope optique",
-    "Observation macroscopique du vivant",
-    "Reconnaissance du materiel de laboratoire de base"
+    "Savoir que tous les êtres vivants grandissent et se reproduisent.",
+    "Savoir faire un dessin d’observation légendé."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Que faut-il utiliser pour voir une cellule ?",
+      "options": [
+        "un microscope",
+        "une loupe de poche seulement",
+        "un mètre ruban",
+        "une balance"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les cellules sont trop petites pour l’œil nu."
+    },
+    {
+      "question": "Quel est l’élément de la cellule qui contient l’information héréditaire ?",
+      "options": [
+        "le noyau",
+        "la paroi",
+        "la lamelle",
+        "le bourgeon"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le noyau commande la cellule."
+    },
+    {
+      "question": "Combien de cellules possède une bactérie ?",
+      "options": [
+        "une seule",
+        "dix",
+        "des millions",
+        "aucune"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est un être unicellulaire."
+    }
   ],
   "sections": [
     {
-      "titre": "1. La decouverte de la cellule et observation microscopique",
-      "explication_complete": [
-        "Tous les etres vivants, qu'ils soient vegetaux ou animaux, sont constitues d'unites de base invisibles a l'oeil nu appelees cellules. Pour mettre en evidence ces structures fondamentales, le naturaliste ou l'eleve utilise le microscope optique, un instrument d'optique dote de lentilles convergentes qui amplifie l'image des objets observes.",
-        "La preparation microscopique d'une écaille de bulbe d'oignon constitue une manipulation classique en classe de sixieme. Elle consiste a prelever delicatement une pellicule transparente (l'epiderme) situee sur la face interne d'une tunica d'oignon, a la deposer dans une goutte d'eau sur une lame de verre, puis a recouvrir l'ensemble d'une lamelle en evitant la formation de bulles d'air.",
-        "Observee au microscope, cette preparation revele un assemblage de compartiments contigus juxtaposés, pareils a des briques formant un mur. Chaque compartiment represente une cellule vegetale caracterisee par une paroi squelettique rigide, un cytoplasme et un noyau central bien visible."
+      "titre": "Observer les cellules au microscope",
+      "introduction": [
+        "Tous les êtres vivants, du baobab à la fourmi, sont formés de très petites unités appelées **cellules**. Elles sont **invisibles à l’œil nu** : pour les voir, il faut un **microscope**. Au laboratoire d’un collège de Thiès ou de Dakar, les élèves observent une cellule en quelques minutes avec une simple pellicule d’oignon."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "METHODE",
-          "titre": "Protocole d'une preparation microscopique d'epiderme d'oignon",
-          "contenu": "1. Deposer une goutte d'eau au centre d'une lame propre. 2. Prelever a l'aide d'une pince fine un fragment d'environ $2\\text{ mm}^2$ de la pellicule interne d'une écaille d'oignon. 3. Placer ce fragment sur la goutte d'eau, face externe vers le haut. 4. Poser la lamelle en position oblique contre la lame et la relacher doucement pour chasser l'air."
+          "numero": "1.1",
+          "titre": "Le microscope et le grossissement",
+          "contenu": [
+            "Le **microscope optique** est un instrument qui **grossit** les objets minuscules. On pose l’objet sur la **platine**, entre une **lame** de verre et une **lamelle** très fine. Une **source de lumière** éclaire l’objet par dessous. Les **objectifs** (près de l’objet) et l’**oculaire** (près de l’œil) sont des lentilles qui agrandissent l’image. On commence toujours par le plus **petit** objectif, puis on passe à un objectif plus fort en réglant la netteté avec la **vis de mise au point**.",
+            "Le **grossissement total** est le produit du grossissement de l’oculaire par celui de l’objectif : $G = G_{\\text{oculaire}} \\times G_{\\text{objectif}}$. Avec un oculaire $\\times 10$ et un objectif $\\times 40$, on obtient $G = 10 \\times 40 = 400$ : l’image est $400$ fois plus grande que l’objet réel. Pour retrouver la **taille réelle** d’un objet à partir de sa taille sur l’image, on divise : $\\text{taille réelle} = \\dfrac{\\text{taille sur l’image}}{G}$.",
+            "Une cellule qui mesure $4\\text{ cm}$ sur une photographie prise avec $G = 400$ mesure en réalité $\\dfrac{4}{400} = 0{,}01\\text{ cm}$, soit $0{,}1\\text{ mm}$. C’est pourquoi on ne peut pas la voir sans microscope."
+          ],
+          "tableau": {
+            "titre": "Les parties du microscope",
+            "headers": [
+              "Partie",
+              "Rôle"
+            ],
+            "rows": [
+              [
+                "Oculaire",
+                "lentille près de l’œil, grossit l’image"
+              ],
+              [
+                "Objectif",
+                "lentille près de l’objet, grossit plusieurs fois"
+              ],
+              [
+                "Platine",
+                "plateau qui porte la lame"
+              ],
+              [
+                "Source de lumière",
+                "éclaire l’objet par dessous"
+              ],
+              [
+                "Vis de mise au point",
+                "règle la netteté de l’image"
+              ]
+            ]
+          }
         },
         {
-          "type": "ATTENTION",
-          "titre": "PiEge des bulles d'air",
-          "contenu": "La presence de bulles d'air sous la lamelle perturbe l'observation au microscope en creant des cercles sombres et epais qui masquent les cellules."
+          "numero": "1.2",
+          "titre": "Préparer et observer un épiderme d’oignon",
+          "contenu": [
+            "Pour observer des cellules végétales, on utilise la fine pellicule transparente située à l’intérieur d’une écaille d’oignon, appelée **épiderme**. Voici les étapes dans l’ordre : **1)** déposer une goutte d’eau au centre d’une lame propre ; **2)** détacher avec une pince un petit morceau d’épiderme de l’écaille ; **3)** le placer à plat dans la goutte d’eau ; **4)** poser la lamelle obliquement puis la lâcher doucement pour chasser les bulles d’air ; **5)** observer au microscope, d’abord au faible grossissement.",
+            "Au microscope, l’épiderme apparaît comme un **assemblage de petites cases collées** les unes aux autres, comme les briques d’un mur : ce sont les cellules. Chaque case est entourée d’un contour épais et contient un **noyau**. Une goutte d’**eau iodée** colore le noyau en jaune-brun et le rend plus facile à repérer. On réalise ensuite un **dessin d’observation** : titre souligné, traits nets au crayon, légendes tracées à la règle sans croisement, et grossissement indiqué."
+          ],
+          "attention": "Méthode et pièges fréquents : les bulles d’air sous la lamelle forment des cercles noirs à contour épais, qu’il ne faut pas confondre avec des cellules. Pour les éviter, on pose la lamelle en biais. Ne touche jamais la lame avec l’objectif, et ne commence jamais l’observation par le plus fort grossissement."
         }
       ],
-      "formules": []
+      "schema_ids": [
+        "6s-07-cellule"
+      ]
     },
     {
-      "titre": "2. Structure generale de la cellule et diversite",
-      "explication_complete": [
-        "Qu'elle provienne d'un organisme vegetal comme l'oignon ou d'un organisme animal comme la grenouille, la cellule presente une organisation fondamentale commune composee de trois elements principaux : la membrane plasmique qui delimite la cellule, le cytoplasme qui constitue la substance interne semi-fluide, et le noyau qui renferme l'information hereditaire.",
-        "Cependant, il existe des differences notables entre les types cellulaires. La cellule vegetale possede une membrane externe rigide et epaisse appelee paroi squelettique ou paroi cellulaire, qui lui confere sa forme geometrique reguliere et sa solidite. En revanche, la cellule animale possede une membrane plasmique fine et souple, ce qui explique la souplesse des tissus animaux.",
-        "Certains organismes vivants microscopiques, appeles unicellulaires, sont formes d'une seule et unique cellule capable d'assurer toutes les fonctions vitales (nutrition, respiration, reproduction). D'autres, dits pluricellulaires, comptent des millions de cellules specialisees."
+      "titre": "La structure de la cellule",
+      "introduction": [
+        "Une cellule d’oignon, une cellule de joue de l’être humain et une bactérie ont des formes différentes, mais elles suivent la même organisation de base. Comparons-les pour comprendre ce qu’elles ont en commun et ce qui les distingue."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Les trois constituants de base",
-          "contenu": "Toute cellule vivante possede imperativement une membrane plasmique, un cytoplasme et un noyau."
+          "numero": "2.1",
+          "titre": "Cellule végétale et cellule animale",
+          "contenu": [
+            "Toute cellule possède trois éléments principaux. La **membrane plasmique** est une enveloppe très fine qui délimite la cellule. Le **cytoplasme** est la substance semi-liquide qui remplit la cellule. Le **noyau** est une petite structure arrondie qui commande la cellule et contient l’**information héréditaire**.",
+            "La **cellule végétale** (l’oignon, la feuille du manguier) est entourée en plus d’une **paroi** épaisse et rigide. Cette paroi lui donne une forme régulière, souvent rectangulaire, et protège la plante. La **cellule animale** (une cellule de la joue, observée en grattant doucement l’intérieur de la bouche avec un coton-tige) n’a **pas de paroi** : sa membrane est fine et souple, et sa forme est plus arrondie. C’est pourquoi le corps des animaux est plus souple que le tronc d’un arbre."
+          ],
+          "attention": "Méthode et pièges fréquents : pour comparer deux cellules, cherche d’abord ce qu’elles ont en commun (membrane, cytoplasme, noyau), puis la différence : la paroi. Ne confonds pas la paroi, rigide et épaisse, avec la membrane plasmique, fine et présente dans toutes les cellules. Une cellule de joue ne contient pas de paroi.",
+          "tableau": {
+            "titre": "Cellule végétale et cellule animale",
+            "headers": [
+              "Élément",
+              "Cellule végétale",
+              "Cellule animale"
+            ],
+            "rows": [
+              [
+                "Membrane plasmique",
+                "oui",
+                "oui"
+              ],
+              [
+                "Cytoplasme",
+                "oui",
+                "oui"
+              ],
+              [
+                "Noyau",
+                "oui",
+                "oui"
+              ],
+              [
+                "Paroi rigide",
+                "oui",
+                "non"
+              ],
+              [
+                "Forme",
+                "régulière, anguleuse",
+                "arrondie, variable"
+              ]
+            ]
+          }
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Comparaison cellule animale et vegetale",
-          "contenu": "La cellule de peau de grenouille (animale) presente une membrane fine et souple. La cellule d'epiderme d'oignon (vegetale) presente une paroi epaisse et rigide."
+          "numero": "2.2",
+          "titre": "Êtres unicellulaires et pluricellulaires",
+          "contenu": [
+            "Certains êtres vivants ne sont formés que d’**une seule cellule** : ils sont **unicellulaires**. Les **bactéries** et la **levure** (utilisée par le boulanger pour faire lever la pâte à pain) en font partie. Cette cellule unique assure à elle seule toutes les fonctions : se nourrir, respirer, se reproduire.",
+            "D’autres êtres vivants sont **pluricellulaires** : ils sont formés de milliers ou de millions de cellules, comme l’oignon, le baobab, la grenouille ou l’être humain. Leurs cellules sont **spécialisées** : une cellule musculaire se contracte, une cellule nerveuse transmet des messages, un globule rouge transporte le dioxygène. Des cellules semblables forment un **tissu**, plusieurs tissus forment un **organe**."
+          ]
         }
-      ],
-      "formules": []
+      ]
     },
     {
-      "titre": "3. La multiplication et la division cellulaire",
-      "explication_complete": [
-        "Pour qu'un organisme grandisse ou se repare, ses cellules doivent se multiplier. La division cellulaire est le processus par lequel une cellule initiale, appelee cellule mere, se divise pour donner naissance a deux nouvelles cellules appelees cellules filles.",
-        "Chez les organismes unicellulaires ou dans certains types de reproduction, on observe differentes modalites de division. La scissiparite ou division binaire consiste en un partage equitable de la cellule mere en deux cellules filles identiques, comme chez les bacteries. Le bourgeonnement, observe chez la levure de biere, se caracterise par l'emission d'une petite excroissance (le bourgeon) sur la cellule mere qui finit par s'en detacher."
+      "titre": "La multiplication des cellules",
+      "introduction": [
+        "Un enfant de Kaolack grandit de plusieurs centimètres par an, et une plaie à la main finit par cicatriser. Ces phénomènes sont possibles parce que les cellules **se multiplient**."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Definissez la division cellulaire",
-          "contenu": "Processus fondamental par lequel une cellule mere donne naissance a deux cellules filles."
+          "numero": "3.1",
+          "titre": "La division cellulaire",
+          "contenu": [
+            "La **division cellulaire** est le phénomène par lequel une cellule, appelée **cellule mère**, donne naissance à **deux cellules filles** semblables à elle. Le noyau se partage d’abord en deux, puis le cytoplasme se sépare. Les cellules filles grandissent, puis peuvent se diviser à leur tour.",
+            "Chez les êtres pluricellulaires, la division cellulaire permet la **croissance** (le nombre de cellules augmente), la **réparation** des tissus abîmés (cicatrisation d’une plaie) et le remplacement des cellules usées. Chez les êtres unicellulaires, elle est un mode de **reproduction** : une cellule donne deux êtres vivants.",
+            "Quand le nombre de cellules double à chaque division, il est égal à $2^n$ après $n$ divisions. Après $3$ divisions, une cellule donne $2^3 = 8$ cellules, après $5$ divisions $2^5 = 32$ cellules. La multiplication est très rapide."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Scissiparité et bourgeonnement",
+          "contenu": [
+            "Chez les êtres unicellulaires, on distingue deux modes de division. Dans la **scissiparité** (ou division binaire), la cellule mère se **coupe en deux** cellules filles identiques et de même taille : c’est le cas des **bactéries**. Dans le **bourgeonnement**, la cellule mère forme une petite excroissance, le **bourgeon**, qui grossit puis se **détache** pour devenir une cellule fille plus petite : c’est le cas de la **levure**.",
+            "Ces phénomènes nous concernent au quotidien. Quand un boulanger de Dakar mélange de la levure à la pâte, les levures se multiplient par bourgeonnement et libèrent un gaz qui fait **gonfler la pâte**. Le **lait caillé** s’obtient grâce à des bactéries qui se multiplient dans le lait et le transforment. Mais d’autres bactéries se multiplient dans nos aliments mal conservés ou dans une eau polluée et provoquent des maladies : c’est pourquoi l’hygiène est importante."
+          ],
+          "tableau": {
+            "titre": "Deux modes de division",
+            "headers": [
+              "Mode",
+              "Principe",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Scissiparité",
+                "la cellule se coupe en deux cellules égales",
+                "bactérie"
+              ],
+              [
+                "Bourgeonnement",
+                "un bourgeon grossit puis se détache",
+                "levure de boulanger"
+              ]
+            ]
+          },
+          "exemples_resolus": [
+            {
+              "titre": "Une bactérie du lait",
+              "enonce": "Une bactérie se divise toutes les 30 minutes. Combien y a-t-il de bactéries après 2 heures ?",
+              "etapes": [
+                "En 2 heures, il y a $4$ périodes de $30\\text{ min}$, donc $4$ divisions.",
+                "Le nombre de bactéries est $2^4 = 16$."
+              ],
+              "conclusion": "Une seule bactérie donne $16$ bactéries en $2$ heures."
+            }
+          ]
         }
-      ],
-      "formules": []
+      ]
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Ordre chronologique de la preparation microscopique",
-      "enonce": "Les lettres A, B, C, D, E et F representent les etapes d'une preparation d'epiderme d'oignon dans le desordre : A. Deposer la lamelle oblique. B. Lacher doucement la lamelle. C. Prelever l'epiderme. D. Placer l'epiderme sur la goutte. E. Deposer une goutte d'eau. F. Approcher la lamelle. Retrouvez l'ordre chronologique.",
+      "titre": "Calculer un grossissement",
+      "enonce": "Un élève observe de l’épiderme d’oignon avec un oculaire $\\times 10$ et un objectif $\\times 40$. a) Calcule le grossissement total. b) Sur la photographie, une cellule mesure $2\\text{ cm}$ de long : calcule sa longueur réelle en cm puis en mm.",
       "corrige_etapes": [
-        "Etape 1 : Deposer une goutte d'eau au centre (E).",
-        "Etape 2 : Prelever le fragment d'epiderme (C).",
-        "Etape 3 : Placer le fragment sur la goutte (D).",
-        "Etape 4 : Approcher la lamelle en position oblique (F).",
-        "Etape 5 : Deposer la lamelle contre la lame (A).",
-        "Etape 6 : Lacher doucement la lamelle pour eviter les bulles (B).",
-        "Ordre final : E - C - D - F - A - B"
+        "a) $G = 10 \\times 40 = 400$ : l’image est $400$ fois plus grande que l’objet.",
+        "b) Taille réelle $= \\dfrac{2}{400} = 0{,}005\\text{ cm}$.",
+        "En millimètres : $0{,}005\\text{ cm} = 0{,}05\\text{ mm}$, ce qui est invisible à l’œil nu."
       ],
-      "necessite_schema": false
+      "necessite_schema": false,
+      "description_schema": ""
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Association de termes biologiques",
-      "enonce": "Associe chaque element de la colonne A a sa definition de la colonne B. 1. Bourgeonnement, 2. Scissiparite, 3. Division cellulaire, 4. Cellule. Definitions : A. assure la reproduction, B. plus petite partie d'un etre vivant, C. une cellule donne deux cellules en se coupant en deux, D. la cellule mere emet un bourgeon.",
+      "titre": "Légender une cellule",
+      "enonce": "Nomme les éléments d’une cellule d’oignon : A la paroi épaisse, B la substance qui remplit la cellule, C la petite structure arrondie qui commande la cellule. Indique lequel est absent d’une cellule de joue.",
       "corrige_etapes": [
-        "1 s'associe a D : Le bourgeonnement correspond a l'emission d'un bourgeon par la cellule mere.",
-        "2 s'associe a C : La scissiparite est une division en deux parties egales.",
-        "3 s'associe a A : La division cellulaire assure la multiplication et la reproduction des cellules.",
-        "4 s'associe a B : La cellule est la plus petite unite constitutive d'un etre vivant."
+        "A est la paroi squelettique, B est le cytoplasme et C est le noyau.",
+        "La membrane plasmique, très fine, entoure le cytoplasme dans les deux types de cellules.",
+        "L’élément absent d’une cellule de joue est la paroi (A), car la cellule animale a seulement une membrane fine et souple."
       ],
-      "necessite_schema": false
+      "necessite_schema": false,
+      "description_schema": ""
     },
     {
       "numero": 3,
-      "type": "Approfondissement",
-      "titre": "Comparaison des cellules animales et vegetales",
-      "enonce": "A partir de l'observation d'un fragment de peau de grenouille et d'un epiderme d'oignon, comparez leurs structures et precisez l'element distinctif.",
+      "type": "Application",
+      "titre": "Unicellulaire ou pluricellulaire ?",
+      "enonce": "Classe ces êtres vivants en unicellulaires ou pluricellulaires : levure de boulanger, grenouille, bactérie du lait caillé, baobab, être humain.",
       "corrige_etapes": [
-        "Etape 1 : Observer le schema 1 (peau de grenouille) : presence d'un noyau, d'un cytoplasme et d'une membrane fine et souple.",
-        "Etape 2 : Observer le schema 2 (epiderme d'oignon) : presence d'un noyau, d'un cytoplasme et d'une membrane epaisse et rigide.",
-        "Etape 3 : Conclure que l'element determinant est la paroi squelettique (ou membrane rigide), presente uniquement chez les vegetaux."
+        "Unicellulaires : la levure de boulanger et la bactérie du lait caillé, car chacune est formée d’une seule cellule.",
+        "Pluricellulaires : la grenouille, le baobab et l’être humain, formés de millions de cellules spécialisées.",
+        "Un être unicellulaire assure seul toutes les fonctions, alors que chez un pluricellulaire les cellules se partagent les tâches."
       ],
-      "necessite_schema": true,
-      "description_schema": "Deux schemas comparatifs montrant d'un cote des cellules animales aux contours souples et de l'autre des cellules vegetales aux parois rigides et geometriques."
+      "necessite_schema": false,
+      "description_schema": ""
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Analyse de la multiplication cellulaire",
-      "enonce": "Analysez les documents representant la multiplication d'une cellule de levure de biere et d'une bacterie. Decrivez les differences entre bourgeonnement et scissiparite.",
+      "type": "Approfondissement",
+      "titre": "Ordre de la préparation",
+      "enonce": "Remets dans l’ordre les étapes de la préparation d’un épiderme d’oignon : (a) observer au microscope ; (b) déposer la pellicule dans une goutte d’eau sur la lame ; (c) détacher une pellicule de l’écaille ; (d) poser délicatement la lamelle ; (e) ajouter une goutte d’eau iodée. Justifie la position de l’étape (d).",
       "corrige_etapes": [
-        "Etape 1 : Pour la levure de biere (Document 1), la cellule mere forme une petite excroissance appelee bourgeon qui grandit avant de se detacher.",
-        "Etape 2 : Pour la bacterie (Document 2), la cellule mere s'allonge et se strangule en son milieu pour donner deux cellules filles rigoureusement identiques (scissiparite).",
-        "Etape 3 : La difference principale reside dans le mode de division : inegal avec formation d'une excroissance pour le bourgeonnement, et partage binaire direct pour la scissiparite."
+        "Ordre : (c) détacher la pellicule, (b) la déposer dans une goutte d’eau, (e) ajouter l’eau iodée, (d) poser la lamelle, (a) observer au microscope.",
+        "La lamelle se pose en dernier avant l’observation : elle protège la préparation et l’aplatit, et on la pose en biais pour chasser les bulles d’air.",
+        "L’eau iodée colore le noyau et facilite son repérage au microscope."
       ],
-      "necessite_schema": true,
-      "description_schema": "Schema illustrant d'une part une levure avec un bourgeon lateral et d'autre part une bacterie coupant son cytoplasme en deux cellules egales."
+      "necessite_schema": false,
+      "description_schema": ""
     },
     {
       "numero": 5,
-      "type": "Application",
-      "titre": "Observer l'oignon du marché au microscope",
-      "enonce": "Au laboratoire d'un collège de Thiès, des élèves observent la pellicule fine qui se trouve à l'intérieur d'une écaille d'oignon acheté au marché. Ils disposent d'un microscope avec un oculaire de grossissement $\\times 10$ et un objectif de grossissement $\\times 40$.\n1) Remets dans l'ordre les étapes de la préparation : (a) observer au microscope ; (b) déposer la pellicule dans une goutte d'eau sur une lame ; (c) détacher une pellicule de l'écaille ; (d) ajouter une goutte d'eau iodée ; (e) poser délicatement une lamelle.\n2) Calcule le grossissement total du microscope.\n3) Sur la photographie obtenue, une cellule mesure $4\\text{ cm}$ de long. Calcule sa longueur réelle en cm puis en mm.\n4) Les élèves observent aussi des cellules de la joue prélevées avec un coton-tige. Nomme deux éléments présents dans les cellules d'oignon et absents des cellules de joue.",
+      "type": "Approfondissement",
+      "titre": "Levure et bactéries",
+      "enonce": "Dans une boulangerie de Dakar, la levure se multiplie par bourgeonnement. Pour le calcul, on admet que le nombre de levures double toutes les $2\\text{ h}$. a) Combien de levures obtient-on à partir d’une levure après $6\\text{ h}$ ? b) Quelle différence y a-t-il entre bourgeonnement et scissiparité ?",
       "corrige_etapes": [
-        "1) Ordre : (c) détacher la pellicule ; (b) la déposer dans une goutte d'eau sur la lame ; (d) ajouter l'eau iodée ; (e) poser la lamelle ; (a) observer.",
-        "2) Grossissement total $= 10 \\times 40 = 400$ : on observe $\\times 400$.",
-        "3) Longueur réelle $= \\dfrac{4}{400} = 0{,}01\\text{ cm}$, soit $0{,}1\\text{ mm}$.",
-        "4) Les cellules d'oignon (cellules végétales) ont une paroi rigide autour de la cellule et une grande vacuole ; les cellules de joue (cellules animales) n'en ont pas. Toutes deux ont un noyau et un cytoplasme.",
-        "Conclusion : tous les êtres vivants sont constitués de cellules."
+        "a) En $6\\text{ h}$ il y a $3$ doublements : $2^3 = 8$ levures (valeurs choisies pour l’exercice).",
+        "b) Dans le bourgeonnement, la cellule mère forme un bourgeon qui grossit puis se détache : la cellule fille est plus petite.",
+        "Dans la scissiparité, la cellule mère se coupe en deux cellules filles égales, comme chez les bactéries."
       ],
-      "necessite_schema": false
+      "necessite_schema": false,
+      "description_schema": ""
     },
     {
       "numero": 6,
-      "type": "Application",
-      "titre": "Levure du pain et bactéries du lait caillé",
-      "enonce": "Un boulanger de Dakar prépare sa pâte à pain avec de la levure : les cellules de levure se multiplient par bourgeonnement et la pâte gonfle. À la maison, du lait caillé est obtenu grâce à des bactéries qui se multiplient dans le lait. Pour les calculs, on admet (valeurs choisies pour l'exercice) que le nombre de levures double toutes les $2\\text{ h}$ et que le nombre de bactéries double toutes les $30\\text{ min}$.\n1) Comment appelle-t-on le mode de multiplication de la levure ? Celui des bactéries ?\n2) On part d'une seule levure. Combien de levures y a-t-il après $6\\text{ h}$ ?\n3) On part d'une seule bactérie. Combien de bactéries y a-t-il après $2\\text{ h}$ ?\n4) Ces êtres sont-ils pluricellulaires ou unicellulaires ? Justifie.",
+      "type": "Sujet_Examen",
+      "titre": "Cellule d’oignon et cellule de joue",
+      "enonce": "Sujet : des élèves de Thiès observent au microscope un épiderme d’oignon et des cellules prélevées à l’intérieur de la joue. a) Cite trois éléments présents dans les deux types de cellules. b) Quelle différence permet de les distinguer ? c) Pourquoi la division cellulaire est-elle indispensable à la croissance d’un enfant ? d) Une cellule se divise 4 fois de suite : combien de cellules obtient-on ?",
       "corrige_etapes": [
-        "1) La levure se multiplie par bourgeonnement ; les bactéries se multiplient par scissiparité (division en deux cellules identiques).",
-        "2) En $6\\text{ h}$, le nombre de levures double $6 \\div 2 = 3$ fois : $1 \\to 2 \\to 4 \\to 8$. Il y a $8$ levures.",
-        "3) En $2\\text{ h} = 120\\text{ min}$, le nombre de bactéries double $120 \\div 30 = 4$ fois : $1 \\to 2 \\to 4 \\to 8 \\to 16$. Il y a $16$ bactéries.",
-        "4) Ce sont des êtres unicellulaires, car chacun est formé d'une seule cellule, qui assure toutes ses fonctions."
+        "a) La membrane plasmique, le cytoplasme et le noyau sont présents dans les deux types de cellules.",
+        "b) La cellule d’oignon, végétale, possède une paroi rigide qui lui donne une forme régulière ; la cellule de joue, animale, n’en possède pas et est plus arrondie.",
+        "c) L’enfant grandit parce que ses cellules se divisent : le nombre de cellules augmente et elles remplacent aussi les cellules usées.",
+        "d) $2^4 = 16$ cellules."
       ],
-      "necessite_schema": false
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [
     {
-      "question": "Quelle est l'unite de base structurale de tous les etres vivants ?",
+      "question": "Pour observer une cellule, on utilise :",
       "options": [
-        "L'organe",
-        "La cellule",
-        "Le tissu",
-        "Le noyau"
+        "un microscope",
+        "un mètre ruban",
+        "une balance",
+        "un thermomètre"
       ],
-      "correctIndex": 1,
-      "explanation": "La cellule est la plus petite unite vivante constitutive de tous les etres vivants."
+      "correctIndex": 0,
+      "explanation": "Elle est invisible à l’œil nu."
     },
     {
-      "question": "Quel element caracterise specifiquement la cellule vegetale par rapport a la cellule animale ?",
+      "question": "Avec un oculaire $\\times 10$ et un objectif $\\times 40$, le grossissement total est :",
       "options": [
-        "Le noyau",
-        "Le cytoplasme",
-        "La paroi squelettique rigide",
-        "La membrane plasmique"
+        "$400$",
+        "$50$",
+        "$40$",
+        "$4\\,000$"
       ],
-      "correctIndex": 2,
-      "explanation": "La cellule vegetale possede une paroi cellulaire rigide et epaisse absente chez l'animal."
+      "correctIndex": 0,
+      "explanation": "$10 \\times 40 = 400$."
     },
     {
-      "question": "Comment appelle-t-on le mode de multiplication de la levure de biere ?",
+      "question": "Les trois éléments communs à toute cellule sont :",
       "options": [
-        "La scissiparite",
-        "Le bourgeonnement",
-        "La mitose complexe",
-        "La fusion"
+        "la membrane, le cytoplasme et le noyau",
+        "la paroi, la lamelle et le noyau",
+        "le bourgeon, la lame et la paroi",
+        "la lumière, la lame et le noyau"
       ],
-      "correctIndex": 1,
-      "explanation": "La levure de biere se multiplie par bourgeonnement en emettant une excroissance."
+      "correctIndex": 0,
+      "explanation": "La paroi n’existe que chez les végétaux."
     },
     {
-      "question": "Que signifie le terme 'unicellulaire' ?",
+      "question": "La paroi rigide est présente dans :",
       "options": [
-        "Un organisme depourvu de cellules",
-        "Un organisme forme d'une seule cellule",
-        "Un organisme forme de plusieurs milliards de cellules",
-        "Une cellule sans noyau"
+        "la cellule végétale",
+        "la cellule animale",
+        "toutes les cellules",
+        "aucune cellule"
       ],
-      "correctIndex": 1,
-      "explanation": "Un etre vivant unicellulaire est compose d'une seule cellule."
+      "correctIndex": 0,
+      "explanation": "Elle donne sa forme à la cellule végétale."
     },
     {
-      "question": "Quel colorant utilise-t-on generalement pour observer les noyaux cellulaires au microscope ?",
+      "question": "Quelle est la fonction du noyau ?",
       "options": [
-        "L'eau salee",
-        "L'eau de Javel",
-        "Le bleu de methylene",
-        "L'huile de palme"
+        "commander la cellule et contenir l’information héréditaire",
+        "protéger la cellule",
+        "colorer la lame",
+        "grossir l’image"
       ],
-      "correctIndex": 2,
-      "explanation": "Le bleu de methylene colore specifiquement le noyau et rend les structures cellulaires plus visibles."
+      "correctIndex": 0,
+      "explanation": "C’est le centre de commande."
     },
     {
-      "question": "Qu'est-ce qu'une cellule mere lors d'une division cellulaire ?",
+      "question": "Un être unicellulaire est formé de :",
       "options": [
-        "Une cellule morte",
-        "La cellule initiale qui se divise pour donner deux cellules filles",
-        "Une cellule geante unique",
-        "Une cellule sterile"
+        "une seule cellule",
+        "deux cellules",
+        "des milliers de cellules",
+        "aucune cellule"
       ],
-      "correctIndex": 1,
-      "explanation": "La cellule mere est celle qui subit la division pour engendrer les cellules filles."
+      "correctIndex": 0,
+      "explanation": "Exemple : la bactérie."
+    },
+    {
+      "question": "Lequel est unicellulaire ?",
+      "options": [
+        "la levure",
+        "la grenouille",
+        "le baobab",
+        "l’être humain"
+      ],
+      "correctIndex": 0,
+      "explanation": "La levure est formée d’une cellule."
+    },
+    {
+      "question": "La cellule mère donne :",
+      "options": [
+        "deux cellules filles",
+        "une seule cellule",
+        "dix cellules d’un coup",
+        "un noyau seulement"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est la division cellulaire."
+    },
+    {
+      "question": "Le bourgeonnement est observé chez :",
+      "options": [
+        "la levure",
+        "la bactérie",
+        "la grenouille",
+        "l’oignon"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le bourgeon se détache de la cellule mère."
+    },
+    {
+      "question": "La scissiparité consiste à :",
+      "options": [
+        "couper la cellule en deux cellules égales",
+        "former un bourgeon",
+        "fabriquer une paroi",
+        "grossir sans se diviser"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exemple : la bactérie."
+    },
+    {
+      "question": "Après $3$ divisions successives, une cellule donne :",
+      "options": [
+        "$8$ cellules",
+        "$6$ cellules",
+        "$3$ cellules",
+        "$9$ cellules"
+      ],
+      "correctIndex": 0,
+      "explanation": "$2^3 = 8$."
     }
   ],
   "fiche_memo": [
-    "La cellule est l'unite structurale et fonctionnelle de tout etre vivant.",
-    "Toute cellule possede une membrane plasmique, un cytoplasme et un noyau.",
-    "La cellule vegetale se distingue par une paroi squelettique rigide.",
-    "La cellule animale possede une membrane plasmique fine et souple.",
-    "La division cellulaire permet la multiplication des cellules et la croissance de l'organisme.",
-    "Le bourgeonnement est caracterise par la formation d'une excroissance (ex : levure).",
-    "La scissiparite est une division directe en deux cellules egales (ex : bacterie)."
+    "La cellule est l’unité de base de tout être vivant ; on la voit au microscope.",
+    "Grossissement total = grossissement de l’oculaire × grossissement de l’objectif.",
+    "Toute cellule : membrane plasmique, cytoplasme, noyau ; la cellule végétale a en plus une paroi rigide.",
+    "Être unicellulaire : une seule cellule (levure, bactérie) ; pluricellulaire : des millions de cellules spécialisées.",
+    "Division cellulaire : une cellule mère donne deux cellules filles ; elle permet croissance et réparation.",
+    "Scissiparité (bactérie) : division en deux cellules égales ; bourgeonnement (levure) : bourgeon qui se détache."
   ],
   "lexique": [
     {
       "terme": "Cellule",
-      "definition": "Plus petite unite vivante constituant les etres vivants."
-    },
-    {
-      "terme": "Membrane plasmique",
-      "definition": "Enveloppe qui delimite la cellule et protege son contenu."
-    },
-    {
-      "terme": "Cytoplasme",
-      "definition": "Substance gelatinuse contenue a l'interieur de la cellule."
+      "definition": "Plus petite unité vivante d’un être vivant."
     },
     {
       "terme": "Noyau",
-      "definition": "Organite central qui renferme l'information hereditaire."
+      "definition": "Partie de la cellule qui la commande et contient l’information héréditaire."
     },
     {
-      "terme": "Scissiparite",
-      "definition": "Mode de division cellulaire ou une cellule se coupe en deux parties egales."
+      "terme": "Cytoplasme",
+      "definition": "Substance qui remplit la cellule."
+    },
+    {
+      "terme": "Paroi",
+      "definition": "Enveloppe rigide qui entoure la cellule végétale."
+    },
+    {
+      "terme": "Grossissement",
+      "definition": "Nombre de fois que l’image est plus grande que l’objet."
+    },
+    {
+      "terme": "Scissiparité",
+      "definition": "Division d’une cellule en deux cellules filles égales."
     },
     {
       "terme": "Bourgeonnement",
-      "definition": "Mode de multiplication caracterise par l'emission d'un bourgeon sur la cellule mere."
+      "definition": "Division par formation d’un bourgeon qui se détache."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’une cellule ?",
+      "back": "La plus petite unité vivante qui forme un être vivant."
     },
     {
-      "terme": "Unicellulaire",
-      "definition": "Qualifie un organisme vivant compose d'une seule cellule."
+      "tag": "Méthode",
+      "front": "Comment calcule-t-on le grossissement total ?",
+      "back": "On multiplie celui de l’oculaire par celui de l’objectif."
+    },
+    {
+      "tag": "Liste",
+      "front": "Trois éléments de toute cellule ?",
+      "back": "Membrane plasmique, cytoplasme, noyau."
+    },
+    {
+      "tag": "Définition",
+      "front": "Que sont des êtres unicellulaires ?",
+      "back": "Des êtres formés d’une seule cellule, comme la bactérie."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que la division cellulaire ?",
+      "back": "Une cellule mère donne deux cellules filles."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Différence entre bourgeonnement et scissiparité ?",
+      "back": "Bourgeon qui se détache, ou cellule coupée en deux cellules égales."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
   },
-  "partie": "SCIENCES DE LA VIE",
-  "resume_court": "Etude de la structure cellulaire chez les vegetaux et les animaux, et decouverte des modes de division cellulaire."
+  "partie": "Partie 4 : Thème 4, La reproduction : produire de nouvelles plantes",
+  "resume_court": "Observer des cellules au microscope, calculer un grossissement, décrire la structure d’une cellule végétale et d’une cellule animale, distinguer êtres unicellulaires et pluricellulaires, puis expliquer la division cellulaire (scissiparité et bourgeonnement).",
+  "schemas": [
+    {
+      "id": "6s-07-cellule",
+      "titre": "Schéma : cellule végétale, cellule animale et division cellulaire",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la cellule : la cellule végétale a une paroi rigide, une membrane, un cytoplasme et un noyau ; la cellule animale n’a pas de paroi ; une cellule mère se divise en deux cellules filles par scissiparité\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La cellule : unité de base du vivant</text>\n  <text x=\"130\" y=\"48\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Cellule végétale (oignon)</text>\n  <rect x=\"30\" y=\"60\" width=\"200\" height=\"130\" rx=\"6\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"7\"/><rect x=\"40\" y=\"70\" width=\"180\" height=\"110\" rx=\"4\" fill=\"#ECFDF5\" stroke=\"#0F172A\" stroke-width=\"1.5\"/><ellipse cx=\"130\" cy=\"125\" rx=\"24\" ry=\"20\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"130\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">noyau</text>\n  <text x=\"130\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">cytoplasme</text>\n  <text x=\"130\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">paroi épaisse (en vert) : forme fixe</text>\n  <text x=\"360\" y=\"48\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Cellule animale (joue)</text>\n  <ellipse cx=\"360\" cy=\"125\" rx=\"95\" ry=\"65\" fill=\"#ECFDF5\" stroke=\"#0F172A\" stroke-width=\"2\"/><ellipse cx=\"360\" cy=\"125\" rx=\"24\" ry=\"20\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">noyau</text>\n  <text x=\"360\" y=\"175\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">cytoplasme</text>\n  <text x=\"360\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">membrane fine, pas de paroi</text>\n  <text x=\"600\" y=\"48\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Division en deux</text>\n  <ellipse cx=\"560\" cy=\"100\" rx=\"36\" ry=\"26\" fill=\"#ECFDF5\" stroke=\"#0F172A\" stroke-width=\"2\"/><ellipse cx=\"560\" cy=\"100\" rx=\"9\" ry=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <line x1=\"560\" y1=\"130\" x2=\"560\" y2=\"148\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"552,146 568,146 560,160\" fill=\"#0F172A\"/>\n  <ellipse cx=\"530\" cy=\"185\" rx=\"26\" ry=\"20\" fill=\"#ECFDF5\" stroke=\"#0F172A\" stroke-width=\"2\"/><ellipse cx=\"530\" cy=\"185\" rx=\"7\" ry=\"6\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <ellipse cx=\"592\" cy=\"185\" rx=\"26\" ry=\"20\" fill=\"#ECFDF5\" stroke=\"#0F172A\" stroke-width=\"2\"/><ellipse cx=\"592\" cy=\"185\" rx=\"7\" ry=\"6\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"662\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">cellule mère</text><text x=\"662\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">2 cellules filles</text>\n  <rect x=\"30\" y=\"235\" width=\"200\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"130\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Unicellulaire</text><text x=\"130\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">levure, bactérie : 1 seule cellule</text><text x=\"130\" y=\"296\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">fait tout : nutrition, reproduction</text>\n  <rect x=\"260\" y=\"235\" width=\"200\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Pluricellulaire</text><text x=\"360\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">oignon, grenouille, être humain</text><text x=\"360\" y=\"296\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">millions de cellules spécialisées</text>\n  <rect x=\"490\" y=\"235\" width=\"200\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"590\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Division cellulaire</text><text x=\"590\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">croissance et réparation</text><text x=\"590\" y=\"296\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">scissiparité, bourgeonnement</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "La cellule végétale a une paroi rigide ; la cellule animale n’en a pas."
+        },
+        {
+          "num": 2,
+          "label": "Toute cellule possède une membrane, un cytoplasme et un noyau."
+        },
+        {
+          "num": 3,
+          "label": "Une cellule mère se divise en deux cellules filles."
+        }
+      ]
+    }
+  ]
 }
