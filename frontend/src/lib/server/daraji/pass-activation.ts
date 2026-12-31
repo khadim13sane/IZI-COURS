@@ -40,10 +40,15 @@ export async function passPeriod(
   });
   const start = current ? current.currentPeriodEnd : now;
   // Durée figée à la création du paiement (null pour une ancienne ligne : durée de la formule).
+  // Année scolaire : la date de fin fixe figée au paiement l'emporte, sauf si elle est déjà passée
+  // (paiement confirmé très tard) : l'élève a payé, il reçoit alors la durée figée plutôt qu'un Pass vide.
   const frozen = await tx.subscription.findUnique({
     where: { id: sub.id },
-    select: { durationDays: true },
+    select: { durationDays: true, accessEndsAt: true },
   });
+  if (frozen?.accessEndsAt && frozen.accessEndsAt.getTime() > start.getTime()) {
+    return { start, end: frozen.accessEndsAt };
+  }
   return {
     start,
     end: new Date(start.getTime() + frozenDays(frozen?.durationDays, sub.plan) * DAY_MS),

@@ -187,6 +187,7 @@ export async function POST(req: NextRequest): Promise<NextResponse> {
         provider: 'moneroo',
         amountFcfa: plan.amountFcfa,
         durationDays: plan.days,
+        ...(plan.accessEndsAt ? { accessEndsAt: plan.accessEndsAt } : {}),
         ...(promo ? { promoCodeId: promo.id, discountFcfa: promo.discountFcfa } : {}),
         currentPeriodStart: now,
         currentPeriodEnd: now,

@@ -484,3 +484,77 @@
   .pay-return-actions { grid-template-columns: 1fr; }
   .pay-return-waitcard { padding: 2rem 1.25rem 1.5rem; }
 }
+
+/* Page « Choisis ton Pass » : trois offres en lignes, Gratuit à gauche (ordinateur) ou sous le Pass (téléphone) */
+.pass-grid--choose { max-width: 1000px; }
+.pass-grid--choose .pass-card--pro { order: -1; }
+.pass-grid--choose .pass-card--free { order: 0; }
+@media (min-width: 820px) {
+  .pass-grid--choose { grid-template-columns: 1fr 1.2fr; }
+  .pass-grid--choose .pass-card--free { order: 1; }
+  .pass-grid--choose .pass-card--pro { order: 2; }
+}
+.pass-hero--choose h1 { font-size: clamp(2rem, 7vw, 3rem); letter-spacing: -0.02em; }
+.pass-cta--push { margin-top: auto; }
+
+.pass-offers {
+  display: grid;
+  gap: 0.7rem;
+}
+
+.pass-offer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  width: 100%;
+  min-height: 3.75rem;
+  padding: 0.85rem 1.2rem;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  border-radius: 1.1rem;
+  background: rgba(255, 255, 255, 0.04);
+  color: #fff;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+.pass-offer[hidden] { display: none; }
+.pass-offer:hover { background: rgba(255, 255, 255, 0.1); }
+.pass-offer:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+.pass-offer.is-active {
+  border-color: #E9994F;
+  background: rgba(255, 255, 255, 0.12);
+}
+.pass-offer-main { display: grid; gap: 0.15rem; min-width: 0; }
+.pass-offer-label { font-size: 1.15rem; font-weight: 800; }
+.pass-offer-sub,
+.pass-offer-end { font-size: 0.9rem; opacity: 0.8; }
+.pass-offer-end[hidden] { display: none; }
+.pass-offer-tag { margin-left: 0.3rem; font-size: 0.85rem; font-weight: 800; color: var(--pass-ok); }
+.pass-offer-tag[hidden] { display: none; }
+.pass-offer-price { flex: 0 0 auto; font-size: 1.5rem; font-weight: 800; white-space: nowrap; }
+
+/* Code promo : replié par défaut, il ne gêne pas le choix de l'offre */
+.pass-promo-toggle summary {
+  cursor: pointer;
+  width: fit-content;
+  font-size: 0.92rem;
+  font-weight: 700;
+  opacity: 0.85;
+  text-decoration: underline;
+}
+.pass-promo-toggle summary:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+.pass-promo { margin: 0.6rem 0 0; display: grid; gap: 0.35rem; font-size: 0.9rem; }
+.pass-promo-row { display: flex; gap: 0.5rem; }
+.pass-promo-row .input { flex: 1; min-width: 0; min-height: 44px; }
+.pass-promo-row .btn { min-height: 44px; background: #fff; }
+#pass-promo-msg { margin: 0.2rem 0 0; }
+#pass-promo-msg[data-state="ok"] { color: var(--pass-ok); }
+#pass-promo-msg[data-state="error"] { color: #FFB4A8; }
+
+@media (max-width: 640px) {
+  .pass-offer { padding: 0.8rem 1rem; }
+  .pass-offer-price { font-size: 1.35rem; }
+}
+.pass-card[hidden] { display: none; }

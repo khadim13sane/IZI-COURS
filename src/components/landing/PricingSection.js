@@ -1,5 +1,6 @@
 import { renderOrangeMoneyBadgeSvg, renderSectionHeader, renderWaveBadgeSvg } from './ui.js';
-import { HOME_FREE_BENEFITS, HOME_PASS_BENEFITS, PASS_PLANS, renderChecks } from '../../views/passView.js';
+import { HOME_FREE_BENEFITS, HOME_PASS_BENEFITS, PASS_PLANS, renderChecks, formatAccessEnd } from '../../views/passView.js';
+import { fetchPassPlans } from '../../lib/cloud.js';
 
 export function renderPricingSection(store) {
   const activeClassId = store.getState().profile?.classId || '3eme';
@@ -47,14 +48,13 @@ export function renderPricingSection(store) {
             <p class="pass-note">Soit 1 667 F par mois · Sans abonnement automatique</p>
           </article>
 
-          <article class="pass-card pass-card--pro" aria-labelledby="ld-annual-title">
-            <span class="pass-badge pass-badge--save">Économise 37 %</span>
-            <h3 id="ld-annual-title" class="pass-card-name">Pass Daradji · Annuel</h3>
-            <p class="pass-card-desc">Toute l’année scolaire en une seule fois.</p>
-            <p class="pass-price"><span class="pass-price-amount">${annual.price} F</span><span class="pass-price-unit">/ ${annual.unit}</span></p>
+          <article class="pass-card pass-card--pro" aria-labelledby="ld-annual-title" data-annual-offer hidden>
+            <h3 id="ld-annual-title" class="pass-card-name">Pass Daradji · Année scolaire</h3>
+            <p class="pass-card-desc">Toute l’année scolaire en un seul paiement.</p>
+            <p class="pass-price"><span class="pass-price-amount" data-annual-price>${annual.price} F</span></p>
             ${renderChecks(HOME_PASS_BENEFITS)}
-            <a href="#/tarifs" class="pass-cta">Choisir le Pass annuel</a>
-            <p class="pass-note">Soit 1 250 F par mois · Sans abonnement automatique</p>
+            <a href="#/tarifs" class="pass-cta">Choisir l’Année scolaire</a>
+            <p class="pass-note" data-annual-end>Un seul paiement · Sans abonnement automatique</p>
           </article>
         </div>
 
@@ -68,4 +68,25 @@ export function renderPricingSection(store) {
       </div>
     </section>
   `;
+}
+
+/**
+ * L'offre Année scolaire n'apparaît que si le serveur la propose (de la rentrée à fin février) ;
+ * le prix et la date de fin affichés sont ceux du serveur.
+ */
+export function bindPricingSection(container) {
+  const card = container.querySelector('[data-annual-offer]');
+  if (!card) return;
+  fetchPassPlans()
+    .then((plans) => {
+      const live = (plans || []).find((p) => String(p.id).toLowerCase() === 'annual');
+      if (!live || !card.isConnected) return;
+      const price = card.querySelector('[data-annual-price]');
+      if (price) price.textContent = `${Number(live.priceFcfa).toLocaleString('fr-FR').replace(/[\u202f\u00a0]/g, ' ')} F`;
+      const date = formatAccessEnd(live.accessEndsAt);
+      const note = card.querySelector('[data-annual-end]');
+      if (note && date) note.textContent = `Un seul paiement · Accès jusqu’au ${date}`;
+      card.hidden = false;
+    })
+    .catch(() => null);
 }

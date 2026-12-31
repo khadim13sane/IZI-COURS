@@ -153,6 +153,32 @@ describe('POST /api/daraji/payments/checkout (Moneriz)', () => {
     expect((data.checkoutRequest as { amount: number }).amount).toBe(4500);
   });
 
+  it('Année scolaire : fige la fin d’accès lue en base et facture 14 000 F', async () => {
+    vi.useFakeTimers({ toFake: ['Date'], now: new Date('2027-01-15T10:00:00Z') });
+    try {
+      prismaMock.pricingPlan.findUnique.mockResolvedValue({
+        code: 'ANNUAL',
+        name: 'Année scolaire',
+        priceFcfa: 14000,
+        durationDays: 365,
+        badge: null,
+        benefits: [],
+        active: true,
+      } as never);
+      prismaMock.appSetting.findMany.mockResolvedValue([
+        { key: 'pass.seasonStart', value: '2026-10-01' },
+        { key: 'pass.accessEnd', value: '2027-10-31' },
+      ] as never);
+      stubFindFirst(null, null);
+      await post({ plan: 'ANNUAL', amountFcfa: 1 });
+      const data = createdData();
+      expect(data).toMatchObject({ amountFcfa: 14000 });
+      expect(data.accessEndsAt).toEqual(new Date('2027-10-31T23:59:59.999Z'));
+    } finally {
+      vi.useRealTimers();
+    }
+  });
+
   it('refuse une formule désactivée sans rien enregistrer ni appeler Moneriz', async () => {
     prismaMock.pricingPlan.findUnique.mockResolvedValue({
       code: 'MONTHLY',

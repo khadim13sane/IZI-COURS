@@ -112,7 +112,10 @@ describe('GET /api/daraji/payments/return', () => {
     prismaMock.subscription.findFirst.mockResolvedValue({ ...SUB, status: 'PENDING' } as never);
     mockReconcile.mockResolvedValue('throttled');
     await get('');
-    const where = prismaMock.subscription.findFirst.mock.calls[0]![0]!.where as Record<string, unknown>;
+    const where = prismaMock.subscription.findFirst.mock.calls[0]![0]!.where as Record<
+      string,
+      unknown
+    >;
     expect(where.userId).toBe('u1');
     expect(where.id).toBeUndefined();
   });

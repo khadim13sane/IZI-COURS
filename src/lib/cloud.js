@@ -708,6 +708,17 @@ export async function updateAdminPricing(id, version, changes) {
 }
 
 /**
+ * Dates de l'offre « Année scolaire » (réservé super-administrateur) : rentrée et fin d'accès,
+ * au format AAAA-MM-JJ. Le serveur les valide et les fige sur chaque paiement créé ensuite.
+ */
+export async function updateAdminSeason(seasonStart, accessEnd) {
+  if (!seasonStart || !accessEnd) return { ok: false, error: 'REQUEST_FAILED' };
+  return adminResult(
+    await apiFetch('/api/admin/pricing/season', { method: 'PUT', body: { seasonStart, accessEnd } })
+  );
+}
+
+/**
  * Formules du Pass affichées à l'élève (prix lus en base). Renvoie null si le serveur ne
  * répond pas : la page garde alors ses prix par défaut.
  * @returns {Promise<Array<{id:string,label:string,priceFcfa:number,days:number,badge:string|null}>|null>}

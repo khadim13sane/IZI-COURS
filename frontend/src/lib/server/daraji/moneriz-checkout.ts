@@ -137,7 +137,7 @@ function reusable(
 export async function startMonerizCheckout(input: {
   userId: string;
   user: { email: string; firstName: string | null; lastName: string | null; name: string | null };
-  plan: Plan;
+  plan: Plan & { accessEndsAt?: Date };
   mode: MonerizMode;
   secret: string;
   /** URL de retour Daraji sans paramètre paiement (déjà filtrée par origine). */
@@ -219,6 +219,7 @@ export async function startMonerizCheckout(input: {
           provider: 'moneriz',
           amountFcfa: plan.amountFcfa,
           durationDays: plan.days,
+          ...(plan.accessEndsAt ? { accessEndsAt: plan.accessEndsAt } : {}),
           ...(input.promo
             ? { promoCodeId: input.promo.id, discountFcfa: input.promo.discountFcfa }
             : {}),

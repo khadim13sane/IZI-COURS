@@ -19,6 +19,7 @@ beforeEach(() => {
     { id: 'p1', code: 'MONTHLY', active: false, version: 2 },
   ] as never);
   prismaMock.pricingHistory.findMany.mockResolvedValue([]);
+  prismaMock.appSetting.findMany.mockResolvedValue([]);
 });
 
 describe('GET /api/admin/pricing', () => {
@@ -37,6 +38,14 @@ describe('GET /api/admin/pricing', () => {
     });
     const res = await call();
     expect(requireAdmin).toHaveBeenCalledWith('ADMIN');
-    expect((await res.json()).plans[0]).toMatchObject({ active: false, version: 2 });
+    const body = await res.json();
+    expect(body.plans[0]).toMatchObject({ active: false, version: 2 });
+    // Dates non renseignées : l'offre annuelle est fermée, un ADMIN ne peut pas les modifier.
+    expect(body.season).toEqual({
+      seasonStart: null,
+      accessEnd: null,
+      annualOpen: false,
+      canEdit: false,
+    });
   });
 });

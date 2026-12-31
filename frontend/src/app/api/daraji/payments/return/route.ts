@@ -20,7 +20,7 @@ const LEGACY_WINDOW_MS = 24 * 60 * 60 * 1000;
 const PLAN_NAMES: Record<string, string> = {
   MONTHLY: 'Mensuel',
   QUARTERLY: 'Trimestriel',
-  ANNUAL: 'Annuel',
+  ANNUAL: 'Année scolaire',
 };
 
 function formulaLabel(plan: string): string {
@@ -71,10 +71,11 @@ export async function GET(req: NextRequest): Promise<NextResponse> {
       if (mode) {
         const outcome = await reconcilePendingThrottled(sub, key, mode);
         if (outcome === 'activated' || outcome === 'closed') {
-          sub = (await prisma.subscription.findFirst({
-            where: { id: sub.id, userId },
-            select: SELECT,
-          })) ?? sub;
+          sub =
+            (await prisma.subscription.findFirst({
+              where: { id: sub.id, userId },
+              select: SELECT,
+            })) ?? sub;
         }
       }
     }

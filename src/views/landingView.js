@@ -7,7 +7,7 @@ import { renderFeaturesSection } from '../components/landing/FeaturesSection.js'
 import { renderHowItWorksSection } from '../components/landing/HowItWorksSection.js';
 import { renderTestimonialsSection } from '../components/landing/TestimonialsSection.js';
 import { renderPassBannerSection } from '../components/landing/PassBannerSection.js';
-import { renderPricingSection } from '../components/landing/PricingSection.js';
+import { renderPricingSection, bindPricingSection } from '../components/landing/PricingSection.js';
 import { renderFinalCtaSection } from '../components/landing/FinalCtaSection.js';
 import { renderLandingFooter } from '../components/landing/LandingFooter.js';
 import { renderCoursePreviewModal, bindCoursePreviewModal } from '../components/landing/CoursePreviewModal.js';
@@ -50,6 +50,7 @@ export function renderLandingView(store) {
 
 export function bindLandingView(container) {
   bindLandingHeader(container);
+  bindPricingSection(container);
   bindHeroSection(container);
   bindStatsPwaSection(container);
   bindCoursePreviewModal(container);

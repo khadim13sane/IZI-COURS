@@ -6,6 +6,7 @@ import 'server-only';
 import { NextResponse, type NextRequest } from 'next/server';
 import { requireAdmin } from '@/lib/server/middleware';
 import { prisma } from '@/lib/server/prisma';
+import { annualOffer, readPassSeason } from '@/lib/server/daraji/pass-season';
 import { enforceAdminRateLimit } from '@/lib/server/middleware/rate-limit-by-userid';
 import { makeRequestContext, withRequestContext } from '@/lib/server/observability/request-context';
 
@@ -31,8 +32,15 @@ export async function GET(req: NextRequest): Promise<NextResponse> {
         createdAt: true,
       },
     });
+    // Saison de l'offre « Année scolaire » : dates saisies + état de la vente à cet instant.
+    const season = await readPassSeason();
+    const offer = annualOffer(season);
     return NextResponse.json(
-      { plans, history },
+      {
+        plans,
+        history,
+        season: { ...season, annualOpen: offer.open, canEdit: auth.admin.role === 'SUPERADMIN' },
+      },
       { headers: { 'x-request-id': ctx.requestId, 'Cache-Control': 'no-store' } },
     );
   });

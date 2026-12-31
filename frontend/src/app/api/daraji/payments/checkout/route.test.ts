@@ -171,14 +171,18 @@ describe('POST /api/daraji/payments/checkout', () => {
   });
 
   it('keeps an allowed returnUrl but drops its #fragment', async () => {
-    await post({ plan: 'ANNUAL', returnUrl: 'http://localhost:8090/#/compte' });
-    expect(mockInit.mock.calls[0]![0]).toMatchObject({ amountFcfa: 15000 });
-    expect(mockInit.mock.calls[0]![0].returnUrl).toBe('http://localhost:8090/?paiement=moneroo&commande=sub_1');
+    await post({ plan: 'QUARTERLY', returnUrl: 'http://localhost:8090/#/compte' });
+    expect(mockInit.mock.calls[0]![0]).toMatchObject({ amountFcfa: 5000 });
+    expect(mockInit.mock.calls[0]![0].returnUrl).toBe(
+      'http://localhost:8090/?paiement=moneroo&commande=sub_1',
+    );
   });
 
   it('ignores a returnUrl on a foreign origin', async () => {
     await post({ plan: 'QUARTERLY', returnUrl: 'https://evil.example/' });
-    expect(mockInit.mock.calls[0]![0].returnUrl).toBe('http://localhost:8090/?paiement=moneroo&commande=sub_1');
+    expect(mockInit.mock.calls[0]![0].returnUrl).toBe(
+      'http://localhost:8090/?paiement=moneroo&commande=sub_1',
+    );
   });
 
   it('marks the subscription FAILED and returns 502 when Moneroo refuses', async () => {
@@ -189,6 +193,52 @@ describe('POST /api/daraji/payments/checkout', () => {
     expect(prismaMock.subscription.update).toHaveBeenCalledWith({
       where: { id: 'sub_1' },
       data: { status: 'FAILED' },
+    });
+  });
+
+  describe('Année scolaire (ANNUAL)', () => {
+    const season = (seasonStart: string, accessEnd: string) =>
+      prismaMock.appSetting.findMany.mockResolvedValue([
+        { key: 'pass.seasonStart', value: seasonStart },
+        { key: 'pass.accessEnd', value: accessEnd },
+      ] as never);
+
+    afterEach(() => vi.useRealTimers());
+
+    it('dans la fenêtre : facture 14 000 F et fige la fin d’accès lue en base', async () => {
+      vi.useFakeTimers({ toFake: ['Date'], now: new Date('2027-01-15T10:00:00Z') });
+      season('2026-10-01', '2027-10-31');
+      await post({ plan: 'ANNUAL', amountFcfa: 1, accessEndsAt: '2030-01-01' });
+      const data = prismaMock.subscription.create.mock.calls[0]![0].data;
+      expect(data).toMatchObject({ plan: 'ANNUAL', amountFcfa: 14000 });
+      expect(data.accessEndsAt).toEqual(new Date('2027-10-31T23:59:59.999Z'));
+    });
+
+    it('après fin février : refuse avec 409 PLAN_UNAVAILABLE, sans créer de paiement', async () => {
+      vi.useFakeTimers({ toFake: ['Date'], now: new Date('2027-03-02T10:00:00Z') });
+      season('2026-10-01', '2027-10-31');
+      const res = await post({ plan: 'ANNUAL' });
+      expect(res.status).toBe(409);
+      expect((await res.json()).error).toBe('PLAN_UNAVAILABLE');
+      expect(prismaMock.subscription.create).not.toHaveBeenCalled();
+      expect(mockInit).not.toHaveBeenCalled();
+    });
+
+    it('avant la rentrée ou sans dates saisies : refuse', async () => {
+      vi.useFakeTimers({ toFake: ['Date'], now: new Date('2026-09-20T10:00:00Z') });
+      season('2026-10-01', '2027-10-31');
+      expect((await post({ plan: 'ANNUAL' })).status).toBe(409);
+      prismaMock.appSetting.findMany.mockResolvedValue([]);
+      expect((await post({ plan: 'ANNUAL' })).status).toBe(409);
+    });
+
+    it('le mensuel et le trimestriel ne dépendent pas de la saison', async () => {
+      vi.useFakeTimers({ toFake: ['Date'], now: new Date('2027-06-15T10:00:00Z') });
+      const res = await post({ plan: 'MONTHLY' });
+      expect(res.status).toBe(200);
+      expect(prismaMock.subscription.create.mock.calls[0]![0].data).not.toHaveProperty(
+        'accessEndsAt',
+      );
     });
   });
 });
