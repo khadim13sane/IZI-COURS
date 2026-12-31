@@ -52,7 +52,7 @@ const ASSETS = [
   './src/components/landing/HowItWorksSection.js',
   './src/components/landing/TestimonialsSection.js',
   './src/components/landing/PassBannerSection.js',
-  './src/components/landing/PricingSection.js',
+  './src/components/passBanner.js',
   './src/components/landing/FinalCtaSection.js',
   './src/components/landing/LandingFooter.js',
   './src/components/landing/CoursePreviewModal.js',
