@@ -3002,3 +3002,105 @@
   .ld-pill-nav { gap: 20px; padding: 6px 18px; }
   .ld-pill-link { font-size: 18px; }
 }
+
+/* ── Page FAQ (#/faq) : titre sombre, recherche, filtres, questions et aide ── */
+.fq-page { background: var(--bg-lavender); }
+.fq-hero { background: var(--surface-ink); color: #fff; padding: 2.25rem 0 2.5rem; text-align: center; }
+.fq-hero h1 { margin: 0 0 0.6rem; font-size: clamp(1.9rem, 6vw, 2.6rem); line-height: 1.15; color: #fff; }
+.fq-accent { color: var(--gold-500); }
+.fq-hero p { margin: 0 auto 1.4rem; max-width: 34rem; color: rgba(255, 255, 255, 0.85); }
+.fq-search { max-width: 34rem; margin: 0 auto; }
+.fq-search-input {
+  width: 100%;
+  padding: 1rem 1.4rem;
+  border: 0;
+  border-radius: 999px;
+  background: #fff;
+  color: #1E1B4B;
+  font: inherit;
+  font-size: 1rem;
+}
+.fq-search-input:focus-visible { outline: 3px solid var(--gold-500); outline-offset: 2px; }
+.fq-body { padding: 1.5rem 0 2.5rem; }
+.fq-filters { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-bottom: 1.25rem; }
+.fq-chip {
+  padding: 0.6rem 1.1rem;
+  border: 1px solid var(--indigo-200);
+  border-radius: 999px;
+  background: var(--bg-surface, #fff);
+  color: var(--indigo-900);
+  font: inherit;
+  font-weight: 600;
+  font-size: 0.92rem;
+  cursor: pointer;
+}
+.fq-chip.is-active { background: var(--surface-ink); border-color: var(--surface-ink); color: #fff; }
+.fq-chip:focus-visible, .fq-item summary:focus-visible { outline: 3px solid var(--violet-600); outline-offset: 2px; }
+.fq-layout { display: grid; gap: 1.25rem; }
+@media (min-width: 900px) {
+  .fq-layout { grid-template-columns: minmax(0, 1fr) 280px; align-items: start; }
+}
+.fq-list { display: grid; gap: 0.75rem; }
+.fq-item {
+  background: var(--bg-surface, #fff);
+  border: 1px solid var(--indigo-100);
+  border-radius: 14px;
+  padding: 0 1.1rem;
+}
+.fq-item[hidden] { display: none; }
+.fq-item[open] { border-color: var(--coral-600); }
+.fq-item summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  min-height: 56px;
+  padding: 0.9rem 0;
+  list-style: none;
+  cursor: pointer;
+  font-weight: 700;
+  color: var(--indigo-900);
+}
+.fq-item summary::-webkit-details-marker { display: none; }
+.fq-item summary::after {
+  content: '+';
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--violet-100);
+  color: var(--indigo-900);
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+.fq-item[open] summary::after { content: '−'; background: #c4492a; color: #fff; }
+.fq-answer { padding-bottom: 1rem; }
+.fq-answer p { margin: 0; color: var(--text-muted); line-height: 1.6; font-size: 0.94rem; }
+.fq-answer a, .fq-empty a { color: var(--coral-700); text-decoration: underline; }
+.fq-empty { margin: 0; padding: 1rem 0; color: var(--text-muted); }
+.fq-aside { display: grid; gap: 1rem; }
+.fq-card { border-radius: 20px; padding: 1.25rem; }
+.fq-card h2 { margin: 0 0 0.5rem; font-size: 1.15rem; }
+.fq-card p { margin: 0 0 1rem; font-size: 0.9rem; line-height: 1.5; }
+.fq-card--contact { background: var(--surface-ink); color: #fff; }
+.fq-card--contact h2 { color: #fff; }
+.fq-card--contact p { color: rgba(255, 255, 255, 0.85); }
+.fq-mail-btn {
+  display: block;
+  padding: 0.8rem 1rem;
+  border-radius: 12px;
+  background: #c4492a;
+  color: #fff;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+}
+.fq-mail-btn:hover { background: #d4532f; }
+.fq-mail-btn:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+.fq-mail-addr { display: block; margin-top: 0.8rem; font-size: 0.85rem; text-align: center; color: rgba(255, 255, 255, 0.85); word-break: break-all; }
+.fq-card--prices { background: var(--violet-50); color: var(--indigo-900); }
+.fq-card--prices p { color: var(--text-muted); }
+.fq-link { color: var(--coral-700); font-weight: 700; }

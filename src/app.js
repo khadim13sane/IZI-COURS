@@ -19,7 +19,7 @@ import { renderHomeView, bindHomeEvents } from './views/homeView.js';
 import { renderLandingView, bindLandingView } from './views/landingView.js';
 import { renderDashboardView, bindDashboardView } from './views/dashboardView.js';
 import { renderPassView, bindPassView } from './views/passView.js';
-import { renderFaqView } from './views/faqView.js';
+import { renderFaqView, bindFaqView } from './views/faqView.js';
 import { renderPublicFooter } from './components/publicFooter.js';
 import { CONTACT_EMAIL } from './lib/siteContact.js';
 import { mountPaiementRetour } from './views/paiementRetourView.js';
@@ -267,6 +267,7 @@ function renderApp() {
 
   if (segments[0] === 'faq') {
     mainHtml = renderFaqView();
+    bindMain = (c) => bindFaqView(c);
   } else if (segments[0] === 'tarifs' || segments[0] === 'pass') {
     mainHtml = renderPassView();
     bindMain = (c) => bindPassView(c);
