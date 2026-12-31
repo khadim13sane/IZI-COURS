@@ -155,6 +155,20 @@
         "4) Réduire le sel et les bouillons cubes, manger plus de fruits et de légumes, faire de l'exercice régulièrement (marche), éviter le tabac et surveiller son poids, et faire contrôler sa tension régulièrement."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Application",
+      "titre": "La tension d’Aminata à Pikine",
+      "enonce": "Aminata, 52 ans, vend des beignets au marché de Pikine. À la case de santé du quartier, l’infirmier mesure sa pression artérielle : 17/10 (en cmHg). Il lui explique qu’une pression normale d’un adulte au repos est inférieure à 14/9, et que l’hypertension est reconnue à partir de 14/9 de façon répétée. Aminata mange très salé, bouge peu pendant la journée et dort mal. 1) Que représentent les deux nombres 17 et 10 ? 2) Convertissez cette mesure en mmHg (1 cmHg = 10 mmHg). 3) De combien de cmHg la pression maximale d’Aminata dépasse-t-elle 14 ? 4) Citez trois facteurs de risque visibles chez Aminata et un conseil pour chacun.",
+      "corrige_etapes": [
+        "1) Le nombre 17 est la pression maximale (systolique), quand le cœur se contracte ; le nombre 10 est la pression minimale (diastolique), quand le cœur se relâche.",
+        "2) $17 \\times 10 = 170$ mmHg et $10 \\times 10 = 100$ mmHg : la mesure est 170/100 mmHg.",
+        "3) $17 - 14 = 3$ cmHg, soit 30 mmHg au-dessus de la limite. Aminata est hypertendue, ce qui doit être confirmé par des mesures répétées.",
+        "4) Alimentation trop salée : réduire le sel et les cubes de bouillon. Manque d’activité physique : marcher environ 30 minutes par jour. Mauvais sommeil et stress : se reposer davantage et se faire suivre régulièrement à la case de santé."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

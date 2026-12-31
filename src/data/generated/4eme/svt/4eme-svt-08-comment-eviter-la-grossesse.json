@@ -161,6 +161,19 @@
         "4) Lui conseiller de parler à un adulte de confiance (parent, enseignant, sage-femme), d'aller se renseigner au centre de santé, de ne pas céder à la pression et d'attendre d'être prête, car l'abstinence est le seul moyen sûr à $100\\text{ \\%}$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Une causerie à Louga sur la contraception",
+      "enonce": "Lors d’une causerie au centre de santé de Louga, une infirmière présente quatre moyens : le préservatif, la pilule, le spermicide (produit qui détruit les spermatozoïdes) et l’abstinence. 1) Classez chaque moyen dans une catégorie : mécanique, chimique, hormonale ou naturelle. 2) Un élève demande quel moyen protège aussi contre le VIH et les autres infections sexuellement transmissibles (IST). Que répond l’infirmière ? 3) Pourquoi dit-on qu’aucun moyen n’est sûr à 100 % si on l’utilise mal ?",
+      "corrige_etapes": [
+        "1) Le préservatif est un moyen mécanique (il bloque les spermatozoïdes) ; le spermicide est chimique ; la pilule est hormonale (elle empêche l’ovulation) ; l’abstinence est un moyen naturel (aucun rapport).",
+        "2) Le préservatif est le seul moyen, avec l’abstinence, qui protège à la fois contre la grossesse et contre les IST dont le VIH.",
+        "3) Une mauvaise utilisation réduit l’efficacité : préservatif mal posé ou déchiré, pilule oubliée, spermicide mal placé. Un moyen n’est fiable que s’il est utilisé correctement, d’où l’importance des conseils d’un personnel de santé."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [
