@@ -1,0 +1,464 @@
+{
+  "id": "6eme-geo-19-ferlo-pastorale",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 19,
+  "titre_chapitre": "L’activité pastorale",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Définir l’élevage extensif et citer les principaux animaux.",
+    "Décrire le calendrier de la transhumance.",
+    "Citer les produits de l’élevage et leurs usages.",
+    "Expliquer comment le bétail est vendu et transformé."
+  ],
+  "prerequis": [
+    "Connaître l’organisation de l’espace du Ferlo.",
+    "Savoir faire des multiplications."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "L’élevage extensif est un élevage :",
+      "options": [
+        "en liberté sur de grands espaces",
+        "en bergerie fermée",
+        "dans des cages",
+        "en ville"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les animaux se nourrissent en brousse."
+    },
+    {
+      "question": "Le zébu gobra est :",
+      "options": [
+        "une race de bovins du Sénégal",
+        "un poisson",
+        "un oiseau",
+        "une plante"
+      ],
+      "correctIndex": 0,
+      "explanation": "On l’élève dans le Ferlo."
+    },
+    {
+      "question": "La transhumance est :",
+      "options": [
+        "un déplacement saisonnier des troupeaux",
+        "une fête",
+        "une maladie",
+        "un instrument"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle suit l’herbe et l’eau."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "L’élevage extensif",
+      "introduction": [
+        "L’élevage est l’activité économique principale du Ferlo, au point qu’on parle de « zone sylvo-pastorale ». Il fait vivre la plupart des familles et fournit une grande part de la viande et du lait consommés au Sénégal."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Des troupeaux en liberté",
+          "contenu": [
+            "L’élevage du Ferlo est dit **extensif** : les animaux se nourrissent en liberté sur de très grands espaces, sans bâtiments ni aliments achetés. Chaque famille possède un troupeau, qui peut compter des dizaines de têtes. On y élève surtout des **zébus gobra**, des bovins à bosse résistants à la chaleur et à la soif, des **moutons** (dont de belles races comme le peul-peul et le touabire), des **chèvres**, ainsi que des **ânes** pour le transport, des **chevaux** et des **chameaux**.",
+            "Le Ferlo est l’un des principaux réservoirs de bétail du Sénégal. Les animaux ne sont pas élevés d’abord pour leur viande, mais comme une **richesse** : un troupeau nombreux est une épargne et un signe de prestige. On vend des bêtes quand on a besoin d’argent, mais on les garde longtemps. Cet élevage s’oppose à l’élevage **intensif**, où les animaux sont nourris et soignés en bergerie pour produire beaucoup de lait ou de viande sur peu d’espace."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "La transhumance : suivre l’herbe et l’eau",
+          "contenu": [
+            "Pendant l’**hivernage**, de juillet à octobre, l’herbe est verte et les mares sont pleines : les troupeaux restent dans le Ferlo et s’éloignent des forages, ce qui laisse reposer les pâturages proches. À la fin de la saison des pluies, l’herbe sèche et les mares se vident. En **saison sèche**, de novembre à juin, les troupeaux se concentrent autour des forages, ou bien partent en **transhumance**.",
+            "La transhumance est un déplacement saisonnier du bétail, qui suit des itinéraires précis. Les éleveurs conduisent leurs bêtes vers le **sud**, dans le Bassin arachidier et le Sine-Saloum, où les champs récoltés offrent des fanes et des chaumes, ou vers la **vallée du fleuve Sénégal**, où l’eau est disponible. Ils reviennent au début de l’hivernage. Les voyages durent plusieurs semaines et demandent une grande connaissance du terrain. Cette pratique ancienne permet d’utiliser au mieux l’herbe de régions très différentes."
+          ],
+          "attention": "Méthode et pièges fréquents : distingue bien élevage extensif (en liberté) et intensif (en bergerie), nomade (toujours en mouvement) et transhumant (aller-retour entre des lieux fixes). Dans un calcul de revenu, calcule chaque catégorie d’animaux séparément, puis additionne. Ne confonds pas le revenu (ce que l’on gagne) avec le bénéfice (revenu moins les dépenses).",
+          "exemples_resolus": [
+            {
+              "titre": "Calculer le revenu d’une vente de bétail",
+              "enonce": "Un éleveur vend 6 zébus à 250 000 FCFA l’un et 20 moutons à 80 000 FCFA l’un. Quel est son revenu total ?",
+              "etapes": [
+                "Zébus : $6 \\times 250\\,000 = 1\\,500\\,000$ FCFA.",
+                "Moutons : $20 \\times 80\\,000 = 1\\,600\\,000$ FCFA.",
+                "Total : $1\\,500\\,000 + 1\\,600\\,000 = 3\\,100\\,000$ FCFA."
+              ],
+              "conclusion": "Le revenu total de la vente est de 3 100 000 FCFA, qui doit faire vivre la famille pendant plusieurs mois et servir à acheter du fourrage et des médicaments."
+            }
+          ]
+        },
+        {
+          "numero": "1.3",
+          "titre": "Le savoir-faire des éleveurs",
+          "contenu": [
+            "Conduire un troupeau en brousse demande beaucoup de connaissances. Le berger sait reconnaître chaque animal de loin, repérer les herbes qui nourrissent le mieux, deviner où il a plu et prévoir les dangers : lions et hyènes autrefois, vols de bétail, feux de brousse. Il connaît les puits, les mares et les chefs de village sur son chemin, et il transmet ce savoir à ses fils.",
+            "Beaucoup de bêtes sont marquées au fer ou à l’oreille pour que chaque famille reconnaisse les siennes. Les éleveurs s’organisent aussi en **groupements** et en associations pour défendre leurs intérêts, acheter du fourrage à meilleur prix ou négocier avec les commerçants. Ces savoirs et ces organisations sont une richesse du Ferlo, au même titre que son bétail."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6g-19-pastorale"
+      ]
+    },
+    {
+      "titre": "Les produits et leur commercialisation",
+      "introduction": [
+        "Un troupeau ne donne pas seulement de la viande. Il fournit de nombreux produits, qui font vivre toute une chaîne d’activités, des éleveurs aux commerçants et aux transformateurs."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Viande, lait, cuirs et gomme",
+          "contenu": [
+            "La **viande** est le produit principal : les bovins et les moutons sont vendus vivants aux marchés, puis abattus dans les villes. Le **lait** est utilisé par la famille et vendu : les femmes en font du beurre et du lait caillé, et des **laiteries** de Dahra ou de Richard-Toll collectent le lait frais pour en faire du lait pasteurisé, du yaourt ou du fromage. Les **cuirs et peaux** servent à fabriquer des chaussures, des sacs et des tambours. Le **fumier** fertilise les champs, et la **gomme arabique**, récoltée sur les acacias, est exportée.",
+            "Les produits de l’élevage rapportent des revenus à plusieurs groupes : éleveurs, bergers, femmes, collecteurs de lait, bouchers, tanneurs. Mais le paysan reçoit souvent la plus petite part du prix final, car des intermédiaires achètent les animaux au marché et les revendent plus cher à la ville."
+          ],
+          "tableau": {
+            "titre": "Les produits de l’élevage",
+            "headers": [
+              "Produit",
+              "Usage",
+              "Qui s’en occupe ?"
+            ],
+            "rows": [
+              [
+                "Viande",
+                "Consommation, vente aux marchés et abattoirs",
+                "Éleveurs, intermédiaires, bouchers"
+              ],
+              [
+                "Lait",
+                "Beurre, lait caillé, laiterie",
+                "Femmes, laiteries"
+              ],
+              [
+                "Cuirs et peaux",
+                "Chaussures, sacs, tambours",
+                "Tanneurs, artisans"
+              ],
+              [
+                "Fumier",
+                "Fertilisation des champs",
+                "Agriculteurs voisins"
+              ],
+              [
+                "Gomme arabique",
+                "Exportation, industrie",
+                "Collecteurs, négociants"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Les soins, les marchés et les évolutions",
+          "contenu": [
+            "Pour que le troupeau reste en bonne santé, les éleveurs ont besoin de **vaccins**, de médicaments et de compléments alimentaires, surtout en saison sèche. Des agents vétérinaires organisent des campagnes de vaccination, mais les distances sont grandes. Beaucoup d’éleveurs apprennent à reconnaître les maladies et à utiliser des plantes médicinales.",
+            "L’élevage change peu à peu. Certains éleveurs améliorent la race de leurs bêtes, produisent du **fourrage**, installent de petites **fermes laitières** et vendent le lait directement aux laiteries. Le téléphone portable permet de connaître les prix des marchés et de contacter les acheteurs. Ces évolutions devraient augmenter les revenus et réduire la pression sur les pâturages, comme nous le verrons dans le dernier chapitre."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Extensif ou intensif",
+      "enonce": "Pour chaque phrase, dis s’il s’agit d’un élevage extensif ou intensif : a) des zébus broutent en brousse toute la journée ; b) des vaches sont nourries en étable avec des aliments achetés ; c) un berger conduit des moutons sur 15 km autour du forage.",
+      "corrige_etapes": [
+        "a) Extensif : les bêtes se nourrissent en liberté sur un grand espace.",
+        "b) Intensif : les animaux sont nourris en étable pour produire plus de lait sur peu d’espace.",
+        "c) Extensif : les moutons parcourent la brousse sous la garde d’un berger."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Produits de l’élevage",
+      "enonce": "Cite quatre produits de l’élevage du Ferlo et un usage pour chacun.",
+      "corrige_etapes": [
+        "La viande est vendue aux marchés et consommée dans les villes.",
+        "Le lait sert au beurre, au lait caillé et à la laiterie.",
+        "Les cuirs et peaux servent à fabriquer des chaussures et des sacs ; le fumier fertilise les champs."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "La transhumance",
+      "enonce": "Complète : en hivernage, les troupeaux … ; en saison sèche, ils se … autour des forages ou partent en … vers le sud ou la vallée.",
+      "corrige_etapes": [
+        "En hivernage, les troupeaux restent dans le Ferlo, car l’herbe est verte et les mares pleines.",
+        "En saison sèche, ils se concentrent autour des forages.",
+        "Ou bien ils partent en transhumance vers le Bassin arachidier ou la vallée du fleuve Sénégal."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Revenu d’un éleveur",
+      "enonce": "Un éleveur vend 4 zébus à 300 000 FCFA l’un et 15 chèvres à 40 000 FCFA l’une. 1) Calcule son revenu. 2) Il dépense 400 000 FCFA en vaccins, fourrage et transport : quel est son gain ? 3) Que conclus-tu ?",
+      "corrige_etapes": [
+        "1) Zébus : $4 \\times 300\\,000 = 1\\,200\\,000$ FCFA ; chèvres : $15 \\times 40\\,000 = 600\\,000$ FCFA ; total $1\\,800\\,000$ FCFA.",
+        "2) Gain : $1\\,800\\,000 - 400\\,000 = 1\\,400\\,000$ FCFA.",
+        "3) Le revenu dépend du nombre de bêtes vendues ; les dépenses de santé et d’alimentation sont importantes."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Production de lait",
+      "enonce": "Une famille possède 8 vaches laitières qui donnent chacune 3 litres de lait par jour. 1) Combien de litres par jour ? 2) Combien en 30 jours ? 3) Si le litre est vendu 400 FCFA, quel revenu mensuel ?",
+      "corrige_etapes": [
+        "1) $8 \\times 3 = 24$ litres par jour.",
+        "2) $24 \\times 30 = 720$ litres par mois.",
+        "3) $720 \\times 400 = 288\\,000$ FCFA par mois."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet : l’activité pastorale du Ferlo",
+      "enonce": "Sujet : a) Définis l’élevage extensif. b) Cite trois animaux élevés dans le Ferlo. c) Explique la transhumance. d) Cite deux produits de l’élevage et deux acheteurs possibles.",
+      "corrige_etapes": [
+        "a) L’élevage extensif est un élevage où les animaux se nourrissent en liberté sur de grands espaces, sans bâtiments ni aliments achetés.",
+        "b) Le zébu gobra, le mouton et la chèvre (ou l’âne, le cheval, le chameau).",
+        "c) La transhumance est le déplacement saisonnier des troupeaux vers des pâturages et des points d’eau, par exemple vers le Bassin arachidier ou la vallée du fleuve Sénégal.",
+        "d) La viande et le lait ; les acheteurs sont des commerçants des grandes villes, des bouchers et des laiteries."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Dans l’élevage extensif, les animaux :",
+      "options": [
+        "paissent en liberté",
+        "vivent en cage",
+        "restent en bergerie",
+        "volent"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils broutent en brousse."
+    },
+    {
+      "question": "Le zébu gobra est :",
+      "options": [
+        "un bovin à bosse",
+        "un poisson",
+        "un oiseau",
+        "un insecte"
+      ],
+      "correctIndex": 0,
+      "explanation": "Résistant à la chaleur."
+    },
+    {
+      "question": "L’hivernage dure :",
+      "options": [
+        "de juillet à octobre",
+        "de décembre à mars",
+        "toute l’année",
+        "un jour"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’herbe est verte."
+    },
+    {
+      "question": "En saison sèche, les troupeaux :",
+      "options": [
+        "se concentrent autour des forages ou partent",
+        "dorment",
+        "migrent vers le Pôle Nord",
+        "se transforment en poissons"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’herbe est rare."
+    },
+    {
+      "question": "La transhumance est un déplacement :",
+      "options": [
+        "saisonnier",
+        "définitif",
+        "quotidien en ville",
+        "impossible"
+      ],
+      "correctIndex": 0,
+      "explanation": "Aller et retour."
+    },
+    {
+      "question": "Les troupeaux transhumants vont vers :",
+      "options": [
+        "le sud ou la vallée du fleuve",
+        "l’océan Pacifique",
+        "les glaciers",
+        "Paris"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bassin arachidier, Sine-Saloum."
+    },
+    {
+      "question": "Le lait est collecté par :",
+      "options": [
+        "des laiteries",
+        "des mines",
+        "des aéroports",
+        "des ports"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dahra, Richard-Toll."
+    },
+    {
+      "question": "Les cuirs et peaux servent à fabriquer :",
+      "options": [
+        "chaussures et sacs",
+        "moteurs",
+        "ordinateurs",
+        "routes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Aussi des tambours."
+    },
+    {
+      "question": "La gomme arabique vient :",
+      "options": [
+        "de certains acacias",
+        "du coton",
+        "de l’arachide",
+        "de la mer"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle est exportée."
+    },
+    {
+      "question": "Le pic de demande de moutons est :",
+      "options": [
+        "la Tabaski",
+        "la saison des semis",
+        "le mois de février",
+        "le Nouvel An"
+      ],
+      "correctIndex": 0,
+      "explanation": "On sacrifie un mouton."
+    },
+    {
+      "question": "Un troupeau est aussi :",
+      "options": [
+        "une épargne",
+        "un impôt",
+        "une maladie",
+        "un fleuve"
+      ],
+      "correctIndex": 0,
+      "explanation": "On le vend en cas de besoin."
+    }
+  ],
+  "fiche_memo": [
+    "Élevage extensif : animaux en liberté sur de grands espaces ; zébus gobra, moutons, chèvres.",
+    "Hivernage (juillet–octobre) : herbe verte, mares pleines ; on reste dans le Ferlo.",
+    "Saison sèche : troupeaux près des forages ou transhumance vers le sud et la vallée.",
+    "Produits : viande, lait, cuirs et peaux, fumier, gomme arabique.",
+    "Commercialisation : marchés de Dahra et Linguère, camions vers Dakar, laiteries.",
+    "Évolutions : vaccination, fourrage, fermes laitières, téléphone portable."
+  ],
+  "lexique": [
+    {
+      "terme": "Élevage extensif",
+      "definition": "Élevage en liberté sur de grands espaces."
+    },
+    {
+      "terme": "Élevage intensif",
+      "definition": "Élevage en bergerie avec alimentation fournie."
+    },
+    {
+      "terme": "Transhumance",
+      "definition": "Déplacement saisonnier des troupeaux."
+    },
+    {
+      "terme": "Zébu gobra",
+      "definition": "Race de bovins à bosse du Sénégal."
+    },
+    {
+      "terme": "Laiterie",
+      "definition": "Usine qui collecte et transforme le lait."
+    },
+    {
+      "terme": "Cheptel",
+      "definition": "Ensemble des animaux d’élevage d’une région."
+    },
+    {
+      "terme": "Fourrage",
+      "definition": "Plantes données en nourriture aux animaux."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que l’élevage extensif ?",
+      "back": "Un élevage où les animaux paissent en liberté sur de grands espaces."
+    },
+    {
+      "tag": "Animal",
+      "front": "Quelle est la race de bovin du Ferlo ?",
+      "back": "Le zébu gobra."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que la transhumance ?",
+      "back": "Le déplacement saisonnier des troupeaux suivant l’herbe et l’eau."
+    },
+    {
+      "tag": "Produit",
+      "front": "Que produit-on à partir du lait ?",
+      "back": "Du beurre, du lait caillé, du yaourt."
+    },
+    {
+      "tag": "Fête",
+      "front": "Quelle fête augmente la demande de moutons ?",
+      "back": "La Tabaski."
+    },
+    {
+      "tag": "Calcul",
+      "front": "Comment calcule-t-on un revenu de vente ?",
+      "back": "Nombre de bêtes × prix, pour chaque catégorie, puis total."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : Le Ferlo",
+  "resume_court": "Décrire l’élevage extensif du Ferlo (zébus gobra, moutons, chèvres), expliquer la transhumance au fil des saisons, présenter les produits de l’élevage et leur commercialisation, et calculer des revenus et des quantités de lait.",
+  "schemas": [
+    {
+      "id": "6g-19-pastorale",
+      "titre": "L’élevage extensif et la transhumance dans le Ferlo",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de l’activité pastorale du Ferlo : élevage extensif de zébus gobra, moutons et chèvres, calendrier de la transhumance entre hivernage et saison sèche, produits (viande, lait, cuirs, gomme arabique) et circuits de vente\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">L’élevage extensif du Ferlo</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"120\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"127\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les animaux</text><text x=\"127\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">zébus gobra</text><text x=\"127\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">moutons, chèvres</text><text x=\"127\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">ânes, chevaux, chameaux</text><text x=\"127\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">laissés en liberté en brousse</text>\n  <rect x=\"253\" y=\"40\" width=\"215\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les produits</text><text x=\"360\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">viande, lait, beurre</text><text x=\"360\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">cuirs et peaux</text><text x=\"360\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">fumier, gomme arabique</text><text x=\"360\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">bétail vendu vivant</text>\n  <rect x=\"486\" y=\"40\" width=\"214\" height=\"120\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"593\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">La vente</text><text x=\"593\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">marchés de Dahra, Linguère</text><text x=\"593\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">camions vers Dakar, Touba</text><text x=\"593\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">laiteries (Dahra, Richard-Toll)</text><text x=\"593\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">pic de demande : Tabaski</text>\n  <rect x=\"20\" y=\"178\" width=\"330\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"185\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Hivernage (juillet–octobre)</text><text x=\"185\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">herbe verte et mares : on reste dans le Ferlo</text><text x=\"185\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">les troupeaux s’éloignent des forages</text>\n  <rect x=\"370\" y=\"178\" width=\"330\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"535\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Saison sèche (novembre–juin)</text><text x=\"535\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">herbe rare : près des forages</text><text x=\"535\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">ou transhumance vers le sud et la vallée</text>\n  <rect x=\"20\" y=\"264\" width=\"680\" height=\"52\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"286\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Élevage extensif = peu de travail par bête, beaucoup d’espace, peu de soins</text><text x=\"360\" y=\"304\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">il s’oppose à l’élevage intensif, où les animaux sont nourris et logés en bergerie</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Des zébus, des moutons et des chèvres laissés en liberté sur de grands espaces."
+        },
+        {
+          "num": 2,
+          "label": "En hivernage, les troupeaux restent ; en saison sèche, ils se concentrent autour des forages ou partent en transhumance."
+        },
+        {
+          "num": 3,
+          "label": "Viande, lait, cuirs et gomme sont vendus aux marchés, aux laiteries et aux commerçants."
+        }
+      ]
+    }
+  ]
+}

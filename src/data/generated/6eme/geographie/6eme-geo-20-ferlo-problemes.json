@@ -1,0 +1,512 @@
+{
+  "id": "6eme-geo-20-ferlo-problemes",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 20,
+  "titre_chapitre": "Problèmes et perspectives",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Citer et expliquer les problèmes de l’élevage dans le Ferlo.",
+    "Relier chaque problème à sa cause et à sa conséquence.",
+    "Présenter des solutions concrètes pour protéger le milieu et les éleveurs.",
+    "Faire un calcul simple de charge d’un pâturage et de coût de carburant."
+  ],
+  "prerequis": [
+    "Connaître l’activité pastorale du Ferlo.",
+    "Savoir faire des calculs avec des nombres décimaux et des pourcentages simples."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Le surpâturage, c’est :",
+      "options": [
+        "trop d’animaux sur trop peu d’herbe",
+        "trop de pluie",
+        "trop d’arbres",
+        "un jeu"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’herbe est mangée plus vite qu’elle ne repousse."
+    },
+    {
+      "question": "Un feu de brousse détruit surtout :",
+      "options": [
+        "l’herbe sèche et les arbustes",
+        "l’océan",
+        "les routes goudronnées",
+        "les nuages"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il se propage vite en saison sèche."
+    },
+    {
+      "question": "La Grande Muraille Verte est :",
+      "options": [
+        "une bande d’arbres plantés au Sahel",
+        "un mur de pierre",
+        "un fleuve",
+        "un marché"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle lutte contre l’avancée du désert."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Les problèmes du Ferlo",
+      "introduction": [
+        "Le Ferlo est un grand espace d’élevage, mais c’est aussi un milieu fragile. Avec peu de pluie, un sol léger et des forages qui attirent les troupeaux, les familles d’éleveurs font face à plusieurs difficultés qui se renforcent entre elles. Les comprendre est la première étape pour trouver des solutions."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Le surpâturage et la dégradation des sols",
+          "contenu": [
+            "Autour de chaque forage, les troupeaux viennent boire chaque jour et broutent l’herbe aux alentours. Quand il y a trop d’animaux pour la quantité d’herbe disponible, on parle de **surpâturage** : l’herbe est mangée plus vite qu’elle ne repousse, les racines meurent et le sol reste nu. Le vent et les pluies violentes emportent alors la couche fertile : c’est l’**érosion**. Peu à peu, le sol se dégrade et devient incapable de nourrir les troupeaux.",
+            "Le nombre d’animaux a beaucoup augmenté depuis la création des forages, alors que la surface des pâturages n’a pas augmenté. Les cercles de sol nu autour des forages s’agrandissent, et les éleveurs doivent aller de plus en plus loin pour trouver de l’herbe. Les arbres souffrent aussi : on coupe des branches d’acacia pour nourrir les chèvres et le bois sert de combustible. Le désert avance : on parle de **désertification**."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les feux de brousse et les pannes de forage",
+          "contenu": [
+            "En saison sèche, l’herbe est haute, sèche et se couche sur le sol : une simple étincelle suffit à déclencher un **feu de brousse**. Il peut venir d’une cigarette, d’un feu de cuisine mal éteint ou d’un feu allumé pour chasser ou nettoyer un champ. Le vent pousse les flammes sur des dizaines de kilomètres et détruit en quelques heures le fourrage qui devait nourrir les troupeaux jusqu’aux pluies. Les arbres jeunes brûlent aussi, et la terre est durablement appauvrie.",
+            "Le deuxième danger est la **panne de forage**. Un forage dépend d’un moteur, d’une pompe, de carburant et de techniciens. Quand il tombe en panne, des centaines de familles se retrouvent sans eau : les bêtes boivent dans des mares sales, tombent malades, ou doivent marcher plusieurs jours vers un autre point d’eau. Les frais de gasoil et de réparation pèsent lourd sur les comités de gestion des forages."
+          ]
+        },
+        {
+          "numero": "1.3",
+          "titre": "Sécheresses, conflits et exode",
+          "contenu": [
+            "Dans le Sahel, la pluie varie beaucoup d’une année à l’autre. Les grandes **sécheresses** des années 1970 et 1980 ont tué une grande partie du bétail et ruiné de nombreuses familles. Aujourd’hui, des saisons des pluies courtes ou irrégulières font encore craindre la même situation : si l’herbe ne repousse pas, les bêtes maigrissent, donnent peu de lait et se vendent mal.",
+            "Quand les pâturages se raréfient, des **conflits** apparaissent : des troupeaux entrent dans des champs d’agriculteurs qui n’ont pas encore récolté, ou des cultures s’installent sur des couloirs de passage. Ces disputes peuvent finir devant le chef de village ou la justice. Enfin, beaucoup de jeunes quittent le Ferlo pour chercher du travail à Dakar, à Touba ou à l’étranger : c’est l’**exode rural**. Les villages perdent des bras, et les anciens se retrouvent seuls pour conduire les troupeaux."
+          ],
+          "tableau": {
+            "titre": "Problème, cause, conséquence",
+            "headers": [
+              "Problème",
+              "Cause principale",
+              "Conséquence"
+            ],
+            "rows": [
+              [
+                "Surpâturage",
+                "Trop de bêtes autour des forages",
+                "Sol nu, érosion, désertification"
+              ],
+              [
+                "Feux de brousse",
+                "Herbe sèche, étincelle, vent",
+                "Fourrage détruit, arbres brûlés"
+              ],
+              [
+                "Panne de forage",
+                "Moteur, pompe ou carburant",
+                "Manque d’eau, bétail malade"
+              ],
+              [
+                "Sécheresse",
+                "Pluies faibles ou irrégulières",
+                "Herbe rare, mortalité du bétail"
+              ],
+              [
+                "Conflits",
+                "Manque de terres et de pâturages",
+                "Disputes avec les agriculteurs"
+              ],
+              [
+                "Exode",
+                "Manque d’emplois et de services",
+                "Villages vidés de leurs jeunes"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "6g-20-problemes"
+      ]
+    },
+    {
+      "titre": "Les solutions et les perspectives",
+      "introduction": [
+        "Face à ces difficultés, l’État, les communes, les associations d’éleveurs et les partenaires étrangers agissent. Les solutions les plus efficaces combinent la protection du milieu, une meilleure gestion de l’eau et une modernisation de l’élevage."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Protéger les sols et les arbres",
+          "contenu": [
+            "La **Grande Muraille Verte** est un projet de plusieurs pays africains, dont le Sénégal, qui consiste à planter une longue bande d’arbres adaptés à la sécheresse (acacias, jujubiers, balanites) à travers le Sahel. Ces arbres retiennent le sol, apportent de l’ombre et du fourrage, et ralentissent l’avancée du désert. Dans le Ferlo, des villages gardent des parcelles protégées où le bétail n’entre pas pendant plusieurs mois, pour laisser l’herbe repousser.",
+            "Contre les feux de brousse, on ouvre des **pare-feux** : des bandes de terre nue, larges de plusieurs mètres, qui arrêtent les flammes. Des comités de villageois surveillent la brousse, donnent l’alerte et éteignent les feux avec des branches. Pour réduire le surpâturage, on conseille aussi de garder moins de bêtes mais en meilleure santé, plutôt que beaucoup de bêtes maigres."
+          ],
+          "tableau": {
+            "titre": "Quelle solution pour quel problème ?",
+            "headers": [
+              "Problème",
+              "Solution",
+              "Qui agit ?"
+            ],
+            "rows": [
+              [
+                "Surpâturage",
+                "Parcelles protégées, troupeaux moins nombreux, rotation des pâturages",
+                "Éleveurs, communes"
+              ],
+              [
+                "Désertification",
+                "Grande Muraille Verte, plantation d’acacias",
+                "État, villages, partenaires"
+              ],
+              [
+                "Feux de brousse",
+                "Pare-feux, comités de surveillance",
+                "Villageois, services des eaux et forêts"
+              ],
+              [
+                "Panne de forage",
+                "Forage solaire, comité de gestion, caisse d’entretien",
+                "Éleveurs, État"
+              ],
+              [
+                "Conflits",
+                "Couloirs de passage balisés, dialogue entre éleveurs et agriculteurs",
+                "Chefs de village, communes"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Moderniser l’élevage et les services",
+          "contenu": [
+            "L’eau peut venir du soleil : de plus en plus de forages sont équipés de **panneaux solaires**. Ils n’ont plus besoin de gasoil, tombent moins souvent en panne et coûtent moins cher à faire fonctionner. Pour nourrir les bêtes en saison sèche, les éleveurs cultivent du **fourrage** (niébé, maïs, herbes sélectionnées), fabriquent du foin et gardent des réserves. Les agents vétérinaires organisent des campagnes de vaccination, et des **assurances bétail** commencent à protéger les familles en cas de sécheresse.",
+            "La **transformation** du lait ajoute de la valeur : à Dahra et à Richard-Toll, des laiteries achètent le lait des éleveurs toute l’année et le transforment en lait pasteurisé, en yaourt ou en fromage. Des **fermes laitières** produisent du lait sur place avec des vaches mieux nourries. Enfin, les **écoles mobiles**, les cases de santé et les téléphones portables rapprochent les services de ceux qui se déplacent. Un élevage plus moderne donne aux jeunes une raison de rester dans le Ferlo."
+          ],
+          "attention": "Méthode et pièges fréquents : pour chaque problème, donne toujours la cause, la conséquence et au moins une solution, dans cet ordre. Ne confonds pas désertification (le sol devient sec et nu) et sécheresse (une période sans pluie), ni pare-feu (une bande nue qui arrête les flammes) et Grande Muraille Verte (une bande d’arbres). Dans un calcul, écris l’unité à chaque ligne (litres, FCFA, mois).",
+          "exemples_resolus": [
+            {
+              "titre": "Comparer le coût d’un forage au gasoil et d’un forage solaire",
+              "enonce": "Un forage au gasoil consomme 15 litres par jour. Le litre coûte 800 FCFA. Le forage solaire n’a pas besoin de carburant. Quelle économie mensuelle (30 jours) fait-on avec le solaire ?",
+              "etapes": [
+                "Coût par jour : $15 \\times 800 = 12\\,000$ FCFA.",
+                "Coût par mois : $12\\,000 \\times 30 = 360\\,000$ FCFA.",
+                "Avec le solaire, ce carburant n’est plus à payer : l’économie est de 360 000 FCFA par mois."
+              ],
+              "conclusion": "L’économie est de 360 000 FCFA par mois, soit 4 320 000 FCFA par an : le panneau solaire se rembourse vite et le comité de gestion peut garder cet argent pour l’entretien."
+            }
+          ]
+        },
+        {
+          "numero": "2.3",
+          "titre": "Quel avenir pour le Ferlo ?",
+          "contenu": [
+            "Le Ferlo a des atouts : un grand espace, un bétail nombreux, des éleveurs qui connaissent bien leur milieu, et une demande croissante en viande et en lait dans les villes comme Dakar. Pour que cet élevage dure, il doit devenir plus **durable** : produire davantage sans détruire les sols, l’eau et les arbres que les générations futures utiliseront.",
+            "Chacun peut y contribuer : l’éleveur en soignant ses bêtes et en respectant les couloirs de passage, le village en surveillant la brousse, la commune en entretenant les forages, l’État en construisant des routes et des services. Étudier le Ferlo, c’est aussi apprendre à protéger un milieu fragile pour que les familles qui y vivent puissent continuer à y rester."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Problème, cause, conséquence",
+      "enonce": "Associe chaque problème à sa cause : a) surpâturage ; b) feu de brousse ; c) panne de forage. Causes : 1) herbe sèche et étincelle ; 2) moteur ou pompe défaillants ; 3) trop de bêtes autour du point d’eau.",
+      "corrige_etapes": [
+        "a) Le surpâturage correspond à la cause 3 : trop de bêtes autour du point d’eau.",
+        "b) Le feu de brousse correspond à la cause 1 : une étincelle sur de l’herbe sèche.",
+        "c) La panne de forage correspond à la cause 2 : le moteur ou la pompe ne fonctionnent plus."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Cite des solutions",
+      "enonce": "Cite trois solutions pour protéger le Ferlo et dis à quel problème chacune répond.",
+      "corrige_etapes": [
+        "Les pare-feux répondent aux feux de brousse : une bande de terre nue arrête les flammes.",
+        "La Grande Muraille Verte répond à la désertification : les arbres retiennent le sol.",
+        "Les forages solaires répondent aux pannes et aux frais de carburant : plus besoin de gasoil."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Vrai ou faux",
+      "enonce": "Dis si chaque phrase est vraie ou fausse et corrige si besoin : a) Le surpâturage protège les sols. b) Un forage solaire n’utilise pas de gasoil. c) L’exode rural, c’est le départ des jeunes vers les villes.",
+      "corrige_etapes": [
+        "a) Faux : le surpâturage laisse le sol nu et favorise l’érosion.",
+        "b) Vrai : l’énergie vient des panneaux solaires, sans carburant.",
+        "c) Vrai : beaucoup de jeunes partent chercher du travail à Dakar ou ailleurs."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Charge d’un pâturage",
+      "enonce": "Un pâturage peut nourrir 200 bovins pendant la saison sèche. Cette année, 350 bovins y paissent. 1) Combien de bovins sont en trop ? 2) De quel pourcentage la charge dépasse-t-elle ce que le pâturage peut supporter ? 3) Quelles solutions proposes-tu ?",
+      "corrige_etapes": [
+        "1) $350 - 200 = 150$ bovins en trop.",
+        "2) $\\dfrac{150}{200} = 0{,}75$, soit 75 % de plus que la capacité du pâturage.",
+        "3) On peut vendre une partie des bêtes, envoyer des troupeaux en transhumance, produire du fourrage ou protéger une parcelle pour la laisser repousser."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Économie d’un forage solaire",
+      "enonce": "Un forage au gasoil consomme 20 litres par jour, à 800 FCFA le litre. 1) Calcule le coût du carburant par jour, puis par mois de 30 jours. 2) Le forage est équipé d’un système solaire. Quelle économie réalise-t-on en un an (12 mois) ? 3) Que peut faire le comité de gestion avec cet argent ?",
+      "corrige_etapes": [
+        "1) Par jour : $20 \\times 800 = 16\\,000$ FCFA ; par mois : $16\\,000 \\times 30 = 480\\,000$ FCFA.",
+        "2) Par an : $480\\,000 \\times 12 = 5\\,760\\,000$ FCFA d’économie de carburant.",
+        "3) Il peut payer l’entretien, réparer les pannes, creuser des abreuvoirs ou acheter des vaccins pour le bétail du village."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet : les problèmes du Ferlo",
+      "enonce": "Sujet : a) Définis le surpâturage et explique une de ses conséquences. b) Cite deux autres problèmes du Ferlo. c) Présente deux solutions pour améliorer la vie des éleveurs. d) Explique en quelques phrases pourquoi un élevage plus moderne peut retenir les jeunes dans le Ferlo.",
+      "corrige_etapes": [
+        "a) Le surpâturage est la présence de trop d’animaux pour la quantité d’herbe disponible. Conséquence : le sol reste nu, le vent l’érode et le désert avance.",
+        "b) Les feux de brousse en saison sèche et les pannes de forage qui privent les troupeaux d’eau (ou les sécheresses, les conflits avec les agriculteurs, l’exode).",
+        "c) Les forages solaires réduisent les frais de gasoil et les pannes ; les laiteries de Dahra et de Richard-Toll achètent le lait et augmentent le revenu.",
+        "d) Un élevage moderne donne de meilleurs revenus, des services (école, santé, téléphone) et des métiers (laiterie, fourrage) : les jeunes ont moins de raisons de partir vers les villes."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Le surpâturage est :",
+      "options": [
+        "trop d’animaux pour l’herbe disponible",
+        "trop de pluie",
+        "trop d’arbres",
+        "un jeu de société"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’herbe ne repousse plus."
+    },
+    {
+      "question": "Un feu de brousse se propage surtout :",
+      "options": [
+        "en saison sèche",
+        "en pleine saison des pluies",
+        "sous l’eau",
+        "dans les villes"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’herbe sèche brûle vite."
+    },
+    {
+      "question": "Une panne de forage prive les familles :",
+      "options": [
+        "d’eau pour les troupeaux",
+        "de télévision",
+        "de routes",
+        "de bateaux"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les bêtes ne peuvent plus boire."
+    },
+    {
+      "question": "La désertification est :",
+      "options": [
+        "l’avancée du désert sur un sol dégradé",
+        "une fête",
+        "un fleuve",
+        "un marché"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le sol devient nu et sec."
+    },
+    {
+      "question": "Les grandes sécheresses ont frappé le Sahel surtout :",
+      "options": [
+        "dans les années 1970 et 1980",
+        "en 1500",
+        "en 2500",
+        "jamais"
+      ],
+      "correctIndex": 0,
+      "explanation": "Une grande partie du bétail est morte."
+    },
+    {
+      "question": "L’exode rural désigne :",
+      "options": [
+        "le départ des habitants vers les villes",
+        "l’arrivée de touristes",
+        "une récolte",
+        "une danse"
+      ],
+      "correctIndex": 0,
+      "explanation": "Beaucoup de jeunes partent."
+    },
+    {
+      "question": "Un pare-feu est :",
+      "options": [
+        "une bande de terre nue qui arrête les flammes",
+        "une maison",
+        "un animal",
+        "un fleuve"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il protège les pâturages."
+    },
+    {
+      "question": "La Grande Muraille Verte consiste à :",
+      "options": [
+        "planter une bande d’arbres à travers le Sahel",
+        "construire un mur de briques",
+        "creuser un canal",
+        "ouvrir un marché"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle ralentit le désert."
+    },
+    {
+      "question": "Un forage solaire fonctionne :",
+      "options": [
+        "sans gasoil",
+        "uniquement la nuit",
+        "avec du charbon",
+        "avec des bateaux"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’énergie vient des panneaux solaires."
+    },
+    {
+      "question": "Les laiteries de Dahra et de Richard-Toll :",
+      "options": [
+        "collectent et transforment le lait",
+        "construisent des routes",
+        "élèvent des poissons",
+        "vendent du sable"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elles fabriquent du lait pasteurisé et du yaourt."
+    },
+    {
+      "question": "Pour réduire les conflits entre éleveurs et agriculteurs, on peut :",
+      "options": [
+        "baliser des couloirs de passage",
+        "brûler les champs",
+        "supprimer les marchés",
+        "fermer les écoles"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le dialogue et les couloirs aident."
+    }
+  ],
+  "fiche_memo": [
+    "Problèmes : surpâturage, feux de brousse, pannes de forage, sécheresses, conflits, exode.",
+    "Surpâturage : trop de bêtes autour des forages, sol nu, érosion, désertification.",
+    "Feux de brousse : herbe sèche et étincelle ; pare-feux et surveillance villageoise.",
+    "Grande Muraille Verte : bande d’acacias, jujubiers et balanites plantée à travers le Sahel.",
+    "Forages solaires : plus de gasoil, moins de pannes, argent économisé pour l’entretien.",
+    "Perspectives : fourrage, laiteries (Dahra, Richard-Toll), santé animale, écoles mobiles, élevage durable."
+  ],
+  "lexique": [
+    {
+      "terme": "Surpâturage",
+      "definition": "Trop d’animaux pour l’herbe disponible."
+    },
+    {
+      "terme": "Désertification",
+      "definition": "Avancée du désert sur un sol dégradé."
+    },
+    {
+      "terme": "Érosion",
+      "definition": "Perte de la couche fertile du sol emportée par le vent ou l’eau."
+    },
+    {
+      "terme": "Feu de brousse",
+      "definition": "Incendie de l’herbe sèche et des arbustes."
+    },
+    {
+      "terme": "Pare-feu",
+      "definition": "Bande de terre nue qui arrête les flammes."
+    },
+    {
+      "terme": "Exode rural",
+      "definition": "Départ des habitants des campagnes vers les villes."
+    },
+    {
+      "terme": "Grande Muraille Verte",
+      "definition": "Bande d’arbres plantée à travers le Sahel pour freiner le désert."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que le surpâturage ?",
+      "back": "Trop d’animaux pour l’herbe disponible, ce qui laisse le sol nu."
+    },
+    {
+      "tag": "Problème",
+      "front": "Cite deux dangers de la saison sèche dans le Ferlo.",
+      "back": "Les feux de brousse et le manque d’eau (pannes de forage)."
+    },
+    {
+      "tag": "Solution",
+      "front": "À quoi sert un pare-feu ?",
+      "back": "À arrêter la propagation des feux de brousse."
+    },
+    {
+      "tag": "Projet",
+      "front": "Qu’est-ce que la Grande Muraille Verte ?",
+      "back": "Une bande d’arbres plantée à travers le Sahel pour freiner le désert."
+    },
+    {
+      "tag": "Énergie",
+      "front": "Pourquoi installer un forage solaire ?",
+      "back": "Pour ne plus payer de gasoil et réduire les pannes."
+    },
+    {
+      "tag": "Calcul",
+      "front": "Comment calcule-t-on la charge d’un pâturage ?",
+      "back": "Nombre de bêtes présentes moins nombre que le pâturage peut nourrir, puis on compare."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : Le Ferlo",
+  "resume_court": "Identifier les principaux problèmes du Ferlo (surpâturage, feux de brousse, pannes de forage, sécheresses, conflits, exode), en comprendre les causes et les conséquences, et présenter les solutions possibles : Grande Muraille Verte, pare-feux, forages solaires, fourrage, laiteries et services aux éleveurs.",
+  "schemas": [
+    {
+      "id": "6g-20-problemes",
+      "titre": "Les problèmes du Ferlo et leurs solutions",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des problèmes du Ferlo (surpâturage, feux de brousse, pannes de forage, sécheresses, conflits, exode) et des solutions (Grande Muraille Verte, pare-feux, forages solaires, fermes laitières, fourrage, santé animale)\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les problèmes du Ferlo et les solutions</text>\n  <rect x=\"20\" y=\"40\" width=\"325\" height=\"200\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"182\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les problèmes</text><text x=\"182\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">surpâturage autour des forages</text><text x=\"182\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">feux de brousse en saison sèche</text><text x=\"182\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pannes de forage, manque d’eau</text><text x=\"182\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">sécheresses de plus en plus fréquentes</text><text x=\"182\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">conflits entre éleveurs et agriculteurs</text><text x=\"182\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">exode des jeunes vers les villes</text><text x=\"182\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">sols nus, herbe rare, bétail affaibli</text>\n  <line x1=\"350\" y1=\"140\" x2=\"366\" y2=\"140\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"366,132 380,140 366,148\" fill=\"#0F172A\"/>\n  <rect x=\"385\" y=\"40\" width=\"315\" height=\"200\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"542\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les solutions</text><text x=\"542\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Grande Muraille Verte (acacias)</text><text x=\"542\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pare-feux et surveillance</text><text x=\"542\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">forages solaires entretenus</text><text x=\"542\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">fourrage et réserves de foin</text><text x=\"542\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">couloirs de passage et dialogue</text><text x=\"542\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">laiteries, écoles et santé animale</text><text x=\"542\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">sols protégés, troupeaux en bonne santé</text>\n  <rect x=\"20\" y=\"258\" width=\"680\" height=\"58\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Idée clé : produire plus de lait et de viande avec moins de bêtes et moins de pression sur la terre</text><text x=\"360\" y=\"300\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">protéger l’herbe et l’eau, c’est protéger le revenu des familles du Ferlo</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Surpâturage, feux de brousse, pannes de forage, sécheresses, conflits et exode fragilisent le Ferlo."
+        },
+        {
+          "num": 2,
+          "label": "Grande Muraille Verte, pare-feux, forages solaires, fourrage et services protègent le milieu et les éleveurs."
+        },
+        {
+          "num": 3,
+          "label": "L’objectif est de produire plus avec moins de pression sur la terre."
+        }
+      ]
+    }
+  ]
+}

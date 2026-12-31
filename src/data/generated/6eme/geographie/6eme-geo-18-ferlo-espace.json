@@ -1,0 +1,453 @@
+{
+  "id": "6eme-geo-18-ferlo-espace",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 18,
+  "titre_chapitre": "L’organisation de l’espace",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Expliquer pourquoi les forages structurent l’espace.",
+    "Décrire un village de forage et son terroir pastoral.",
+    "Citer les marchés à bétail et leur rôle.",
+    "Comprendre le rôle des pistes et des couloirs de transhumance."
+  ],
+  "prerequis": [
+    "Connaître le milieu physique et la population du Ferlo.",
+    "Savoir lire un schéma d’espace."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Les villages du Ferlo se regroupent surtout autour :",
+      "options": [
+        "des forages",
+        "des ports",
+        "des mines",
+        "des volcans"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’eau commande l’organisation."
+    },
+    {
+      "question": "Dahra est connue pour son :",
+      "options": [
+        "marché à bétail",
+        "port de pêche",
+        "aéroport international",
+        "barrage"
+      ],
+      "correctIndex": 0,
+      "explanation": "On y vend des moutons, des bœufs et des chèvres."
+    },
+    {
+      "question": "Un couloir de transhumance est :",
+      "options": [
+        "une piste suivie par les troupeaux",
+        "un fleuve",
+        "une autoroute",
+        "un tunnel"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il relie le Ferlo aux espaces voisins."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Le forage, centre de la vie",
+      "introduction": [
+        "Dans le Bassin arachidier, l’espace s’organise autour du village et des champs ; à Dakar, autour du centre-ville et des transports. Dans le Ferlo, c’est autour de l’eau que tout s’organise : où il y a un forage, il y a des hommes et des troupeaux ; là où il n’y en a pas, il reste la brousse."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Le forage et le village qui l’entoure",
+          "contenu": [
+            "Dès les années 1950, l’État a creusé des **forages** dans le Ferlo pour que les éleveurs puissent boire et abreuver leurs animaux toute l’année. Un forage est un puits profond, équipé d’une pompe, qui puise l’eau de la nappe souterraine et la déverse dans des abreuvoirs et des réservoirs. Autour de chaque forage s’est formé un **village de forage**, avec des maisons, une mosquée, parfois une école, une boutique et un petit marché.",
+            "Le forage fonctionne comme un aimant. Les familles s’installent à proximité, et les troupeaux viennent boire chaque jour ou tous les deux jours. Un forage est géré par un **comité de gestion** d’éleveurs, qui collecte une petite somme pour payer le carburant ou l’entretien de la pompe et règle l’accès à l’eau. L’eau n’est donc plus gratuite, mais elle est disponible toute l’année, ce qui a changé la vie de milliers de familles, surtout celle des femmes, qui n’ont plus à parcourir de longues distances pour aller chercher l’eau."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les pâturages autour du forage",
+          "contenu": [
+            "Autour du village de forage s’étend la **zone de pâturage** : une aire circulaire d’environ une quinzaine de kilomètres de rayon, dans laquelle les bêtes viennent brouter pendant la journée, avant de revenir boire. Au-delà, l’herbe est hors de portée du forage : les troupeaux ne peuvent pas aller si loin et revenir dans la même journée.",
+            "Cette organisation a un effet important sur l’espace. Près du forage, l’herbe est broutée en permanence et le sol est piétiné : le sol s’appauvrit. Loin du forage, les pâturages restent intacts. Pour éviter la concentration des animaux, on a divisé le Ferlo en **unités pastorales**, des territoires organisés autour d’un forage et gérés par ses usagers."
+          ],
+          "attention": "Méthode et pièges fréquents : dans un calcul de consommation, multiplie le nombre d’animaux par la quantité d’eau par animal, puis par le nombre de jours ; indique toujours l’unité (litres ou m³). Ne confonds pas un forage (puits profond avec pompe) avec une mare (eau de pluie temporaire) ni avec un puits traditionnel.",
+          "exemples_resolus": [
+            {
+              "titre": "Calculer la consommation d’eau d’un troupeau",
+              "enonce": "Un zébu boit environ 30 litres d’eau par jour. Un troupeau compte 400 zébus. Quelle quantité d’eau faut-il par jour ? Et par semaine ?",
+              "etapes": [
+                "Par jour : $400 \\times 30 = 12\\,000$ litres.",
+                "Par semaine : $12\\,000 \\times 7 = 84\\,000$ litres."
+              ],
+              "conclusion": "Ce troupeau consomme 12 000 litres par jour et 84 000 litres par semaine, soit 84 m³ : on comprend pourquoi un forage puissant est nécessaire."
+            }
+          ]
+        },
+        {
+          "numero": "1.3",
+          "titre": "Les autres éléments de l’espace pastoral",
+          "contenu": [
+            "À côté des forages, d’autres éléments structurent l’espace. Les **mares** temporaires attirent les troupeaux pendant l’hivernage et permettent de laisser reposer les pâturages proches des forages. Des **puits traditionnels**, creusés à la main, complètent parfois le réseau, mais ils sont peu profonds et tarissent en saison sèche. Des **parcs à bétail**, enclos d’épines ou de bois, protègent les animaux la nuit.",
+            "Pour protéger la brousse, l’État a aménagé des **pare-feux**, larges bandes dégagées de toute herbe, qui empêchent les feux de brousse de se propager d’une zone à l’autre. Il existe aussi des **réserves sylvo-pastorales**, où l’exploitation est limitée afin de protéger les arbres et la faune. Ces aménagements montrent que l’organisation de l’espace ne se résume pas à placer des points d’eau : il faut aussi gérer les pâturages, les arbres et les risques."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6g-18-espace"
+      ]
+    },
+    {
+      "titre": "Marchés, routes et couloirs",
+      "introduction": [
+        "Même dans un espace aussi vaste, les lieux sont reliés. Le bétail doit être vendu, les familles ont besoin d’approvisionnement, et les troupeaux se déplacent. Les marchés, les routes et les couloirs de transhumance tissent ce réseau."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Les marchés à bétail",
+          "contenu": [
+            "Les **marchés hebdomadaires**, ou loumas, sont les principaux lieux d’échange du Ferlo. Les plus célèbres sont ceux de **Dahra Djoloff**, de **Linguère** et de **Barkédji**, spécialisés dans le **commerce du bétail**. Chaque semaine, des centaines de bêtes y sont vendues : zébus, moutons, chèvres. Des éleveurs, des intermédiaires et des acheteurs venus de Dakar, de Touba et d’autres villes s’y retrouvent.",
+            "Les périodes de grandes fêtes, comme la **Tabaski**, voient la demande de moutons exploser. Des camions chargés d’animaux partent alors chaque jour vers Dakar et les grandes villes. Les marchés apportent aux éleveurs un revenu, mais aussi des produits nécessaires : mil, riz, sucre, thé, tissus, outils, médicaments."
+          ],
+          "tableau": {
+            "titre": "Les marchés à bétail du Ferlo",
+            "headers": [
+              "Marché",
+              "Situation",
+              "Spécialité"
+            ],
+            "rows": [
+              [
+                "Dahra Djoloff",
+                "Ouest du Ferlo",
+                "Grand marché de bétail, moutons et zébus"
+              ],
+              [
+                "Linguère",
+                "Centre du Ferlo",
+                "Marché du chef-lieu, carrefour de pistes"
+              ],
+              [
+                "Barkédji",
+                "Près de la grande mare",
+                "Marché des éleveurs et des collecteurs de lait"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Les voies de communication",
+          "contenu": [
+            "Le Ferlo est desservi par un réseau routier modeste. Quelques **routes goudronnées** relient Linguère à Dahra, à Louga et à Matam. La plupart des liaisons se font par des **pistes** de sable, difficiles en hivernage, quand la pluie les détrempe, et en saison sèche, quand le sable les rend impraticables aux véhicules ordinaires. Beaucoup d’éleveurs utilisent des charrettes à âne, des motos ou des camions-brousse.",
+            "Aux voies des hommes s’ajoutent les **couloirs de transhumance**, des pistes traditionnelles suivies par les troupeaux, qui mènent aux zones de pâturage du sud et aux points d’eau. Elles sont reconnues par les autorités et doivent rester libres, car les fermer prive les éleveurs de leurs déplacements. Quand un champ est installé sur un couloir, des conflits éclatent entre cultivateurs et éleveurs : l’aménagement du territoire doit en tenir compte."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Le rôle du forage",
+      "enonce": "Explique en trois phrases pourquoi les villages se sont installés autour des forages.",
+      "corrige_etapes": [
+        "Dans le Ferlo, l’eau de surface manque presque toute l’année, et seules les mares donnent de l’eau pendant l’hivernage.",
+        "Les forages fournissent de l’eau toute l’année pour les hommes et les troupeaux, donc les familles s’y installent.",
+        "Autour d’eux se développent des villages avec une école, une mosquée, des boutiques et un marché."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Marchés à bétail",
+      "enonce": "Cite deux marchés à bétail du Ferlo et trois produits que les éleveurs y achètent.",
+      "corrige_etapes": [
+        "Dahra Djoloff, Linguère ou Barkédji.",
+        "Les éleveurs y achètent du mil, du riz et du sucre ; on y trouve aussi du thé, des tissus et des outils.",
+        "Ils y vendent leurs zébus, moutons et chèvres à des acheteurs venus des grandes villes."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Pistes et routes",
+      "enonce": "Pourquoi les pistes sont-elles difficiles à utiliser en hivernage ? Quel moyen de transport les éleveurs utilisent-ils souvent ?",
+      "corrige_etapes": [
+        "La pluie rend le sol boueux ou crée des mares sur les pistes, et les véhicules s’enlisent.",
+        "Les éleveurs utilisent souvent des charrettes à âne, des motos et des camions-brousse.",
+        "Les routes goudronnées sont rares et ne desservent que quelques axes."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Consommation d’un troupeau",
+      "enonce": "Un troupeau de 500 zébus boit chacun 30 litres par jour. 1) Quelle quantité d’eau en un jour ? 2) Un forage donne 20 000 litres par jour : suffit-il ? 3) Quelle solution si ce n’est pas le cas ?",
+      "corrige_etapes": [
+        "1) $500 \\times 30 = 15\\,000$ litres par jour.",
+        "2) Oui, car 15 000 litres sont moins que 20 000 litres ; il reste 5 000 litres pour les hommes et les autres animaux.",
+        "3) Si le troupeau augmente, il faudra plusieurs forages, réduire le nombre d’animaux ou organiser les tours de passage."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Les couloirs de transhumance",
+      "enonce": "Un cultivateur installe un champ sur un couloir de transhumance. 1) Quel risque ? 2) Qui peut intervenir ? 3) Quelle solution pour que chacun puisse travailler ?",
+      "corrige_etapes": [
+        "1) Les troupeaux passent dans le champ et détruisent les cultures ; des conflits éclatent entre cultivateurs et éleveurs.",
+        "2) Les chefs de village, les autorités locales et les services de l’élevage et de l’agriculture.",
+        "3) Délimiter clairement les couloirs, installer des bornes et déplacer les champs, pour que les troupeaux et les cultures cohabitent."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet : l’organisation de l’espace du Ferlo",
+      "enonce": "Sujet : a) Pourquoi l’eau organise-t-elle l’espace du Ferlo ? b) Décris un village de forage. c) Cite deux marchés à bétail. d) À quoi servent les couloirs de transhumance ?",
+      "corrige_etapes": [
+        "a) L’eau est rare ; les familles et les troupeaux doivent rester à proximité des forages et des mares.",
+        "b) Un village de forage rassemble des maisons, une mosquée, parfois une école et un marché autour d’un puits profond équipé d’une pompe.",
+        "c) Dahra Djoloff et Linguère (ou Barkédji).",
+        "d) Ils permettent aux troupeaux de se déplacer vers les pâturages et les points d’eau d’autres régions selon les saisons."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Les villages du Ferlo se regroupent autour :",
+      "options": [
+        "des forages",
+        "des mines",
+        "des ports",
+        "des aéroports"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’eau est le facteur clé."
+    },
+    {
+      "question": "Un forage est géré par :",
+      "options": [
+        "un comité d’éleveurs",
+        "un ministre seul",
+        "un pêcheur",
+        "un touriste"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le comité collecte une petite somme."
+    },
+    {
+      "question": "Une unité pastorale est :",
+      "options": [
+        "un territoire organisé autour d’un forage",
+        "un type de bateau",
+        "une usine",
+        "une école"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle est gérée par ses usagers."
+    },
+    {
+      "question": "Dahra Djoloff est célèbre pour :",
+      "options": [
+        "son marché à bétail",
+        "son volcan",
+        "son port",
+        "son aéroport"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un des plus grands marchés de bétail."
+    },
+    {
+      "question": "La Tabaski fait augmenter la demande de :",
+      "options": [
+        "moutons",
+        "poissons",
+        "diamants",
+        "tracteurs"
+      ],
+      "correctIndex": 0,
+      "explanation": "On sacrifie des moutons."
+    },
+    {
+      "question": "Les pistes sont difficiles en hivernage à cause :",
+      "options": [
+        "de la boue",
+        "de la neige",
+        "du verglas",
+        "des dunes de glace"
+      ],
+      "correctIndex": 0,
+      "explanation": "La pluie les détrempe."
+    },
+    {
+      "question": "Un couloir de transhumance est :",
+      "options": [
+        "une piste suivie par les troupeaux",
+        "une autoroute",
+        "un fleuve",
+        "un tunnel"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les autorités doivent le protéger."
+    },
+    {
+      "question": "Un zébu boit environ par jour :",
+      "options": [
+        "30 litres",
+        "3 millilitres",
+        "3 000 litres",
+        "1 goutte"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un troupeau a besoin de beaucoup d’eau."
+    },
+    {
+      "question": "Autour d’un forage, le sol est souvent :",
+      "options": [
+        "piétiné et appauvri",
+        "très riche",
+        "recouvert de glace",
+        "inondé en permanence"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les troupeaux y reviennent chaque jour."
+    },
+    {
+      "question": "Les marchés sont aussi un lieu :",
+      "options": [
+        "d’achat de mil, riz et sucre",
+        "de pêche",
+        "d’extraction de pétrole",
+        "de ski"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les éleveurs s’y approvisionnent."
+    },
+    {
+      "question": "Les routes goudronnées du Ferlo sont :",
+      "options": [
+        "rares",
+        "innombrables",
+        "inexistantes partout",
+        "des autoroutes à péage"
+      ],
+      "correctIndex": 0,
+      "explanation": "Quelques axes seulement."
+    }
+  ],
+  "fiche_memo": [
+    "Le forage structure l’espace : village, campements et pâturages s’organisent autour de lui.",
+    "Une zone de pâturage s’étend sur une quinzaine de kilomètres autour d’un forage.",
+    "Les unités pastorales sont des territoires gérés autour d’un forage par un comité d’éleveurs.",
+    "Marchés à bétail : Dahra Djoloff, Linguère, Barkédji ; ventes vers Dakar, Touba.",
+    "Routes rares, pistes difficiles en hivernage ; charrettes, motos, camions-brousse.",
+    "Les couloirs de transhumance doivent rester libres pour les troupeaux."
+  ],
+  "lexique": [
+    {
+      "terme": "Forage",
+      "definition": "Puits profond équipé d’une pompe."
+    },
+    {
+      "terme": "Village de forage",
+      "definition": "Village né autour d’un point d’eau aménagé."
+    },
+    {
+      "terme": "Unité pastorale",
+      "definition": "Territoire d’élevage organisé autour d’un forage."
+    },
+    {
+      "terme": "Louma",
+      "definition": "Marché hebdomadaire rural."
+    },
+    {
+      "terme": "Couloir de transhumance",
+      "definition": "Piste réservée au passage des troupeaux."
+    },
+    {
+      "terme": "Abreuvoir",
+      "definition": "Bassin où boivent les animaux."
+    },
+    {
+      "terme": "Tabaski",
+      "definition": "Fête musulmane du sacrifice du mouton."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Cause",
+      "front": "Pourquoi les villages sont-ils autour des forages ?",
+      "back": "Parce que l’eau est rare et indispensable aux hommes et aux troupeaux."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’une unité pastorale ?",
+      "back": "Un territoire d’élevage organisé autour d’un forage."
+    },
+    {
+      "tag": "Lieu",
+      "front": "Quel marché de bétail est célèbre dans l’ouest du Ferlo ?",
+      "back": "Dahra Djoloff."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un couloir de transhumance ?",
+      "back": "Une piste suivie par les troupeaux entre pâturages et points d’eau."
+    },
+    {
+      "tag": "Fête",
+      "front": "Quelle fête fait monter la demande de moutons ?",
+      "back": "La Tabaski."
+    },
+    {
+      "tag": "Calcul",
+      "front": "Comment calcule-t-on la consommation d’eau d’un troupeau ?",
+      "back": "Nombre d’animaux × litres par animal × nombre de jours."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : Le Ferlo",
+  "resume_court": "Expliquer comment les forages organisent l’espace du Ferlo (villages, campements, pâturages), citer les marchés à bétail et les voies de communication, et comprendre le rôle des couloirs de transhumance.",
+  "schemas": [
+    {
+      "id": "6g-18-espace",
+      "titre": "L’espace du Ferlo autour d’un forage",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de l’organisation de l’espace du Ferlo autour d’un forage : village de forage au centre, zone de pâturage tout autour avec des campements, parc à bétail, couloirs de passage des troupeaux, marché hebdomadaire et route vers la ville\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">L’eau commande l’organisation de l’espace</text>\n  <rect x=\"20\" y=\"40\" width=\"400\" height=\"200\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"50\" y=\"56\" width=\"340\" height=\"168\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <rect x=\"130\" y=\"80\" width=\"180\" height=\"122\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <rect x=\"190\" y=\"110\" width=\"60\" height=\"52\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"220\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Forage</text><text x=\"220\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">et pompe</text>\n  <text x=\"220\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Village de forage</text><text x=\"220\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">école, mosquée, marché</text>\n  <text x=\"90\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Campements</text><text x=\"90\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">(wouro)</text>\n  <text x=\"350\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Zone de</text><text x=\"350\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">pâturage</text><text x=\"350\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">rayon de</text><text x=\"350\" y=\"178\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">quelques km</text>\n  <text x=\"220\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">Parcs à bétail</text>\n  <text x=\"220\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">Brousse : hors de portée du forage</text>\n  <rect x=\"440\" y=\"40\" width=\"260\" height=\"94\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"570\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Marchés à bétail</text><text x=\"570\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Dahra, Linguère, Barkédji</text><text x=\"570\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">un jour fixe par semaine</text><text x=\"570\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">vente vers Dakar et Touba</text>\n  <rect x=\"440\" y=\"146\" width=\"260\" height=\"94\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"570\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Routes et pistes</text><text x=\"570\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">relient forages et marchés</text><text x=\"570\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">couloirs de transhumance</text><text x=\"570\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">vers le Bassin et la vallée</text>\n  <rect x=\"20\" y=\"256\" width=\"680\" height=\"60\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Un forage rend vivable un rayon de quelques kilomètres autour de lui</text><text x=\"360\" y=\"298\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">plus il y a de forages, plus l’espace est occupé, mais plus les pâturages proches s’épuisent</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Au centre, le forage et le village ; autour, les campements et les pâturages."
+        },
+        {
+          "num": 2,
+          "label": "Les marchés à bétail (Dahra, Linguère, Barkédji) relient le Ferlo aux grandes villes."
+        },
+        {
+          "num": 3,
+          "label": "Les pistes et les couloirs de transhumance relient les forages et les espaces voisins."
+        }
+      ]
+    }
+  ]
+}

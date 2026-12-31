@@ -1,0 +1,457 @@
+{
+  "id": "6eme-geo-15-ferlo-situation",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 15,
+  "titre_chapitre": "La situation du Ferlo",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Situer le Ferlo sur une carte du Sénégal.",
+    "Citer ses limites et ses principales localités.",
+    "Définir le Sahel et la zone sylvo-pastorale.",
+    "Calculer une distance à partir de l’échelle."
+  ],
+  "prerequis": [
+    "Savoir lire une carte et son échelle.",
+    "Connaître la vallée du fleuve Sénégal et le Bassin arachidier."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Le Ferlo est situé :",
+      "options": [
+        "au centre-nord du Sénégal",
+        "à l’extrême sud",
+        "au bord de l’océan",
+        "en Casamance"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il est entre la vallée et le Bassin arachidier."
+    },
+    {
+      "question": "Linguère est :",
+      "options": [
+        "la principale ville du Ferlo",
+        "un village de Casamance",
+        "un port",
+        "une île"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle est située dans la région de Louga."
+    },
+    {
+      "question": "Sur une carte à 1 cm = 20 km, 4 cm représentent :",
+      "options": [
+        "80 km",
+        "24 km",
+        "5 km",
+        "16 km"
+      ],
+      "correctIndex": 0,
+      "explanation": "$4 \\times 20 = 80$ km."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Localiser le Ferlo",
+      "introduction": [
+        "Après le Bassin arachidier et Dakar, nous partons vers un espace très différent : le Ferlo. Ici, il y a peu de villages, peu de champs, mais d’immenses étendues de brousse où paissent des troupeaux. Pour le comprendre, il faut d’abord le situer."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Un grand espace au centre-nord du pays",
+          "contenu": [
+            "Le **Ferlo** est une vaste région naturelle située au **centre-nord du Sénégal**. Il s’étend sur environ **70 000 km²**, c’est-à-dire plus du tiers du pays. Au nord, il est limité par la **vallée du fleuve Sénégal**, où se trouvent Podor et Richard-Toll. Au sud-ouest, il touche le **Bassin arachidier**, vers Kaffrine et Fatick. À l’ouest se trouve la région de Louga, et à l’est celle de Matam, puis le Sénégal oriental.",
+            "Le Ferlo ne correspond pas à une région administrative unique : il recouvre une grande partie des régions de **Louga** et de **Matam**, et déborde un peu sur celle de **Tambacounda**. On l’appelle aussi la **zone sylvo-pastorale** : « sylvo » vient du latin silva, la forêt, et « pastorale » désigne l’élevage. Cela veut dire que cet espace sert surtout à l’élevage et à l’exploitation des arbres, comme les acacias qui donnent la gomme arabique."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Le Sahel et les villes du Ferlo",
+          "contenu": [
+            "Le Ferlo fait partie du **Sahel**, la bande de terre qui borde le sud du désert du Sahara, depuis l’océan Atlantique jusqu’à la mer Rouge. Le mot vient de l’arabe sahil, qui signifie le « rivage » : le Sahel est la rive sud de l’« océan » de sable qu’est le Sahara. C’est un espace de transition entre le désert, au nord, et la savane, au sud. Il y pleut peu et de façon irrégulière.",
+            "Les localités du Ferlo sont peu nombreuses et petites. **Linguère**, chef-lieu du département du même nom, est la principale ville. **Dahra**, plus à l’ouest, est célèbre pour son grand marché de bétail. **Barkédji**, au bord d’une grande mare, et **Ranérou**, à l’est, sont des centres de passage pour les éleveurs. Ces localités sont reliées par des pistes et par quelques routes goudronnées."
+          ],
+          "attention": "Méthode et pièges fréquents : pour situer un lieu, donne d’abord sa position générale (centre-nord du Sénégal), puis ses limites (nord, sud, est, ouest) et enfin une ville repère. Ne confonds pas le Ferlo (région naturelle) avec les régions administratives (Louga, Matam), qui ne le recouvrent pas exactement, ni le Sahel (une grande bande de l’Afrique) avec le Ferlo (une partie du Sahel sénégalais).",
+          "exemples_resolus": [
+            {
+              "titre": "Calculer une distance entre deux villes",
+              "enonce": "Sur une carte à l’échelle 1 cm pour 20 km, la distance entre Dahra et Linguère mesure 3 cm. Quelle est la distance réelle ?",
+              "etapes": [
+                "On lit l’échelle : 1 cm sur la carte correspond à 20 km sur le terrain.",
+                "On multiplie : $3 \\times 20 = 60$."
+              ],
+              "conclusion": "Dahra est à environ 60 km de Linguère à vol d’oiseau. La route est un peu plus longue."
+            }
+          ]
+        },
+        {
+          "numero": "1.3",
+          "titre": "Repérer le Ferlo sur une carte",
+          "contenu": [
+            "Pour repérer le Ferlo sur une carte du Sénégal, on peut suivre une démarche simple. On commence par trouver le fleuve Sénégal, qui dessine la frontière avec la Mauritanie au nord. On descend ensuite vers le sud, jusqu’à une grande zone peu marquée par les villes et les routes : c’est le Ferlo. Sur une carte de la végétation, il apparaît dans la couleur de la steppe, entre la couleur du désert et celle de la savane.",
+            "Les coordonnées de **Linguère**, sa ville principale, sont d’environ 15° de latitude nord et 15° de longitude ouest. Elles placent le Ferlo plus au nord que le Bassin arachidier et plus à l’intérieur des terres que Dakar : il est donc plus éloigné de l’océan, ce qui explique en partie son climat plus sec et plus chaud. Plus on s’éloigne de la côte, plus l’influence de la mer s’affaiblit."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6g-15-situation"
+      ]
+    },
+    {
+      "titre": "Un espace de transition et de passage",
+      "introduction": [
+        "Le Ferlo n’est pas isolé : il est traversé par des routes, des pistes de troupeaux et des échanges avec ses voisins."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Les liens avec les espaces voisins",
+          "contenu": [
+            "Le Ferlo est en relation constante avec les régions qui l’entourent. Au nord, la **vallée du fleuve Sénégal** offre de l’eau en saison sèche, des cultures irriguées et des marchés. Au sud, le **Bassin arachidier** accueille les troupeaux après la récolte, quand les champs libérés offrent des fanes et des chaumes. À l’ouest, les grandes villes comme Louga et Dakar achètent la viande et le lait ; à l’est, les routes mènent vers Matam et Tambacounda.",
+            "Les éleveurs se déplacent donc d’un espace à l’autre au fil des saisons. Ces déplacements, appelés **transhumance**, suivent des itinéraires très anciens, que les troupeaux connaissent. Des bergers, souvent très jeunes, guident les bêtes pendant des semaines, dorment en brousse et se renseignent auprès des autres éleveurs sur l’état des pâturages et des points d’eau. Ils montrent que le Ferlo vit en relation étroite avec les autres parties du Sénégal."
+          ],
+          "tableau": {
+            "titre": "Le Ferlo et ses voisins",
+            "headers": [
+              "Direction",
+              "Espace voisin",
+              "Lien avec le Ferlo"
+            ],
+            "rows": [
+              [
+                "Nord",
+                "Vallée du fleuve Sénégal",
+                "Eau, cultures irriguées, marchés"
+              ],
+              [
+                "Sud-ouest",
+                "Bassin arachidier",
+                "Pâturages après les récoltes, marchés"
+              ],
+              [
+                "Ouest",
+                "Louga, Dakar",
+                "Vente du bétail et du lait"
+              ],
+              [
+                "Est",
+                "Matam, Sénégal oriental",
+                "Routes, échanges, transhumance"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Un espace faiblement équipé",
+          "contenu": [
+            "Le Ferlo est un espace vaste mais peu équipé. Les routes goudronnées y sont rares, les villages sont éloignés les uns des autres, et l’électricité, les écoles et les dispensaires sont moins nombreux qu’au Bassin arachidier ou à Dakar. Pour se rendre au marché ou à l’hôpital, il faut parfois parcourir plusieurs dizaines de kilomètres, en charrette, en moto ou en voiture-brousse.",
+            "Cet éloignement est un handicap, mais il explique aussi pourquoi le mode de vie pastoral a pu se maintenir. Les autorités s’efforcent aujourd’hui de rapprocher les services des habitants en construisant des écoles, des postes de santé, des forages et des pistes, afin de désenclaver le Ferlo. Des routes revêtues relient désormais Linguère à Dahra, à Louga et à Matam, ce qui a réduit les temps de trajet et facilité la vente du bétail et du lait vers les grandes villes."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Situer le Ferlo",
+      "enonce": "Complète : le Ferlo est situé au … du Sénégal ; il est limité au nord par la vallée du … et au sud-ouest par le … arachidier.",
+      "corrige_etapes": [
+        "Le Ferlo est situé au centre-nord du Sénégal.",
+        "Il est limité au nord par la vallée du fleuve Sénégal.",
+        "Il est limité au sud-ouest par le Bassin arachidier, vers Kaffrine et Fatick."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Calculer une distance",
+      "enonce": "Sur une carte à l’échelle 1 cm = 20 km, la distance entre Linguère et Ranérou mesure 7 cm. Quelle est la distance réelle ?",
+      "corrige_etapes": [
+        "On lit l’échelle : 1 cm sur la carte représente 20 km.",
+        "On calcule : $7 \\times 20 = 140$.",
+        "La distance réelle entre Linguère et Ranérou est d’environ 140 km à vol d’oiseau."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Définitions",
+      "enonce": "Définis les mots Sahel et zone sylvo-pastorale.",
+      "corrige_etapes": [
+        "Le Sahel est la bande de terre qui borde le sud du Sahara : un espace de transition entre le désert et la savane, où les pluies sont rares.",
+        "Une zone sylvo-pastorale est un espace consacré à l’élevage (pastoral) et aux arbres ou à la brousse (sylvo), comme le Ferlo."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Part du territoire",
+      "enonce": "Le Ferlo couvre environ 70 000 km² et le Sénégal environ 197 000 km². 1) Calcule le rapport en pourcentage (arrondi à l’unité). 2) Compare avec la région de Dakar (550 km²).",
+      "corrige_etapes": [
+        "1) $70\\,000 \\div 197\\,000 \\approx 0{,}36$, soit environ 36 % du territoire national.",
+        "2) Dakar représente moins de 0,3 % : le Ferlo est environ 127 fois plus étendu ($70\\,000 \\div 550 \\approx 127$).",
+        "Le Ferlo est donc immense, mais très peu peuplé, alors que Dakar est minuscule et très peuplée."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Un voyage dans le Ferlo",
+      "enonce": "Un éleveur part de Dahra pour Linguère (60 km) puis de Linguère à Barkédji (environ 90 km). 1) Quelle distance totale parcourt-il ? 2) À 6 km/h à pied avec son troupeau, combien de temps faut-il ? 3) Pourquoi les éleveurs préfèrent-ils souvent se déplacer par étapes ?",
+      "corrige_etapes": [
+        "1) Distance totale : $60 + 90 = 150$ km.",
+        "2) À 6 km/h : $150 \\div 6 = 25$ heures de marche, soit plusieurs jours en comptant les pauses.",
+        "3) Un troupeau avance lentement ; il doit s’arrêter aux forages et aux mares pour boire et brouter, donc les étapes sont courtes."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet : situer le Ferlo",
+      "enonce": "Sujet : a) Situe le Ferlo dans le Sénégal. b) Cite ses limites. c) Nomme deux localités du Ferlo. d) Que signifie le mot Sahel ?",
+      "corrige_etapes": [
+        "a) Le Ferlo est une grande région naturelle du centre-nord du Sénégal, d’environ 70 000 km².",
+        "b) Au nord, la vallée du fleuve Sénégal ; au sud-ouest, le Bassin arachidier ; à l’ouest, Louga ; à l’est, Matam et le Sénégal oriental.",
+        "c) Linguère, Dahra, Barkédji ou Ranérou.",
+        "d) Sahel vient d’un mot arabe qui veut dire rivage : c’est la bande qui borde le Sahara au sud."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Le Ferlo est situé :",
+      "options": [
+        "au centre-nord du Sénégal",
+        "en Casamance",
+        "sur la côte",
+        "au sud-est"
+      ],
+      "correctIndex": 0,
+      "explanation": "Entre la vallée et le Bassin arachidier."
+    },
+    {
+      "question": "La principale ville du Ferlo est :",
+      "options": [
+        "Linguère",
+        "Ziguinchor",
+        "Kédougou",
+        "Joal"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle se trouve dans la région de Louga."
+    },
+    {
+      "question": "Le Ferlo est limité au nord par :",
+      "options": [
+        "la vallée du fleuve Sénégal",
+        "l’océan",
+        "la Gambie",
+        "la Guinée"
+      ],
+      "correctIndex": 0,
+      "explanation": "Podor et Richard-Toll y sont proches."
+    },
+    {
+      "question": "Le Sahel est :",
+      "options": [
+        "une bande au sud du Sahara",
+        "un océan",
+        "une montagne",
+        "un fleuve"
+      ],
+      "correctIndex": 0,
+      "explanation": "Entre le désert et la savane."
+    },
+    {
+      "question": "« Sylvo-pastorale » signifie :",
+      "options": [
+        "forêt et élevage",
+        "mer et pêche",
+        "mine et or",
+        "ville et port"
+      ],
+      "correctIndex": 0,
+      "explanation": "On y élève des troupeaux."
+    },
+    {
+      "question": "Dahra est célèbre pour :",
+      "options": [
+        "son marché de bétail",
+        "son port",
+        "ses mines",
+        "son volcan"
+      ],
+      "correctIndex": 0,
+      "explanation": "Éleveurs et acheteurs s’y retrouvent."
+    },
+    {
+      "question": "Sur une carte à 1 cm = 20 km, 5 cm représentent :",
+      "options": [
+        "100 km",
+        "25 km",
+        "4 km",
+        "15 km"
+      ],
+      "correctIndex": 0,
+      "explanation": "$5 \\times 20 = 100$."
+    },
+    {
+      "question": "La transhumance est :",
+      "options": [
+        "le déplacement saisonnier des troupeaux",
+        "une danse",
+        "un marché",
+        "une usine"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle suit les pâturages et l’eau."
+    },
+    {
+      "question": "Le Ferlo représente environ :",
+      "options": [
+        "le tiers du territoire",
+        "1 % du territoire",
+        "la moitié du pays",
+        "une île"
+      ],
+      "correctIndex": 0,
+      "explanation": "Environ 70 000 km²."
+    },
+    {
+      "question": "Le Ferlo est :",
+      "options": [
+        "très peu peuplé",
+        "plus peuplé que Dakar",
+        "recouvert de forêt dense",
+        "un désert de glace"
+      ],
+      "correctIndex": 0,
+      "explanation": "Moins de 15 hab./km²."
+    },
+    {
+      "question": "Au sud-ouest, le Ferlo touche :",
+      "options": [
+        "le Bassin arachidier",
+        "la Casamance",
+        "le Sénégal oriental",
+        "l’océan"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vers Kaffrine."
+    }
+  ],
+  "fiche_memo": [
+    "Le Ferlo est une vaste région naturelle du centre-nord du Sénégal, d’environ 70 000 km².",
+    "Limites : vallée du fleuve Sénégal au nord, Bassin arachidier au sud-ouest, Louga à l’ouest, Matam et Sénégal oriental à l’est.",
+    "Localités : Linguère (principale ville), Dahra, Barkédji, Ranérou.",
+    "Le Sahel est la bande au sud du Sahara ; le Ferlo est une zone sylvo-pastorale.",
+    "Distance réelle = mesure sur la carte × échelle.",
+    "La transhumance relie le Ferlo aux espaces voisins."
+  ],
+  "lexique": [
+    {
+      "terme": "Ferlo",
+      "definition": "Vaste région sahélienne du centre-nord du Sénégal."
+    },
+    {
+      "terme": "Sahel",
+      "definition": "Bande de transition entre le Sahara et la savane."
+    },
+    {
+      "terme": "Zone sylvo-pastorale",
+      "definition": "Espace consacré à l’élevage et à la brousse arborée."
+    },
+    {
+      "terme": "Transhumance",
+      "definition": "Déplacement saisonnier des troupeaux."
+    },
+    {
+      "terme": "Échelle",
+      "definition": "Rapport entre une distance sur la carte et sur le terrain."
+    },
+    {
+      "terme": "Désenclaver",
+      "definition": "Rendre un lieu isolé plus facile d’accès."
+    },
+    {
+      "terme": "Steppe",
+      "definition": "Végétation d’herbes et d’arbustes d’un climat sec."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Lieu",
+      "front": "Où se situe le Ferlo ?",
+      "back": "Au centre-nord du Sénégal."
+    },
+    {
+      "tag": "Lieu",
+      "front": "Quelle est la principale ville du Ferlo ?",
+      "back": "Linguère."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que le Sahel ?",
+      "back": "La bande de terre au sud du Sahara, entre désert et savane."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’une zone sylvo-pastorale ?",
+      "back": "Un espace consacré à l’élevage et à la brousse arborée."
+    },
+    {
+      "tag": "Calcul",
+      "front": "Comment calcule-t-on une distance réelle ?",
+      "back": "Mesure sur la carte × échelle."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que la transhumance ?",
+      "back": "Le déplacement saisonnier des troupeaux."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : Le Ferlo",
+  "resume_court": "Situer le Ferlo dans le centre-nord du Sénégal, citer ses limites et ses principales localités, comprendre ce qu’est le Sahel, et utiliser l’échelle d’une carte pour calculer des distances.",
+  "schemas": [
+    {
+      "id": "6g-15-situation",
+      "titre": "La situation du Ferlo",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de situation du Ferlo : vaste zone sahélienne du centre-nord du Sénégal, entre la vallée du fleuve Sénégal au nord, le Bassin arachidier au sud-ouest, la région de Matam et le Sénégal oriental à l’est, avec Linguère, Dahra et Barkédji\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le Ferlo : le cœur du Sahel sénégalais</text>\n  <rect x=\"150\" y=\"40\" width=\"420\" height=\"46\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"61\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Nord : vallée du fleuve Sénégal</text><text x=\"360\" y=\"77\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Podor, Matam, Richard-Toll</text>\n  <rect x=\"20\" y=\"98\" width=\"120\" height=\"130\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"80\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Ouest</text><text x=\"80\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">région de Louga</text><text x=\"80\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">et Bassin</text><text x=\"80\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">arachidier</text>\n  <rect x=\"150\" y=\"98\" width=\"420\" height=\"130\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"16\" font-weight=\"700\">FERLO</text><text x=\"360\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Linguère : principale ville</text><text x=\"360\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Dahra, Barkédji, Ranérou</text><text x=\"360\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">environ 70 000 km²</text><text x=\"360\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">très peu peuplé : zone sylvo-pastorale</text>\n  <rect x=\"580\" y=\"98\" width=\"120\" height=\"130\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"640\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Est</text><text x=\"640\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">région de Matam</text><text x=\"640\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">et Sénégal</text><text x=\"640\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">oriental</text>\n  <rect x=\"150\" y=\"240\" width=\"420\" height=\"40\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Sud : Bassin arachidier (Kaffrine, Fatick)</text><text x=\"360\" y=\"273\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">zone de transhumance en saison sèche</text>\n  <rect x=\"20\" y=\"290\" width=\"680\" height=\"28\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"309\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Le mot Sahel vient de l’arabe : « rivage » du désert. Le Ferlo est une steppe entre désert et savane.</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Le Ferlo occupe le centre-nord du Sénégal, avec Linguère comme principale ville."
+        },
+        {
+          "num": 2,
+          "label": "Il est limité au nord par la vallée du fleuve Sénégal et au sud-ouest par le Bassin arachidier."
+        },
+        {
+          "num": 3,
+          "label": "C’est une steppe sahélienne entre le désert et la savane : une zone sylvo-pastorale."
+        }
+      ]
+    }
+  ]
+}

@@ -167531,6 +167531,2802 @@ export const GENERATED_CHAPTERS_RAW = [
     ]
   },
   {
+    "id": "6eme-geo-15-ferlo-situation",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 15,
+    "titre_chapitre": "La situation du Ferlo",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Situer le Ferlo sur une carte du Sénégal.",
+      "Citer ses limites et ses principales localités.",
+      "Définir le Sahel et la zone sylvo-pastorale.",
+      "Calculer une distance à partir de l’échelle."
+    ],
+    "prerequis": [
+      "Savoir lire une carte et son échelle.",
+      "Connaître la vallée du fleuve Sénégal et le Bassin arachidier."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Le Ferlo est situé :",
+        "options": [
+          "au centre-nord du Sénégal",
+          "à l’extrême sud",
+          "au bord de l’océan",
+          "en Casamance"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il est entre la vallée et le Bassin arachidier."
+      },
+      {
+        "question": "Linguère est :",
+        "options": [
+          "la principale ville du Ferlo",
+          "un village de Casamance",
+          "un port",
+          "une île"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle est située dans la région de Louga."
+      },
+      {
+        "question": "Sur une carte à 1 cm = 20 km, 4 cm représentent :",
+        "options": [
+          "80 km",
+          "24 km",
+          "5 km",
+          "16 km"
+        ],
+        "correctIndex": 0,
+        "explanation": "$4 \\times 20 = 80$ km."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Localiser le Ferlo",
+        "introduction": [
+          "Après le Bassin arachidier et Dakar, nous partons vers un espace très différent : le Ferlo. Ici, il y a peu de villages, peu de champs, mais d’immenses étendues de brousse où paissent des troupeaux. Pour le comprendre, il faut d’abord le situer."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Un grand espace au centre-nord du pays",
+            "contenu": [
+              "Le **Ferlo** est une vaste région naturelle située au **centre-nord du Sénégal**. Il s’étend sur environ **70 000 km²**, c’est-à-dire plus du tiers du pays. Au nord, il est limité par la **vallée du fleuve Sénégal**, où se trouvent Podor et Richard-Toll. Au sud-ouest, il touche le **Bassin arachidier**, vers Kaffrine et Fatick. À l’ouest se trouve la région de Louga, et à l’est celle de Matam, puis le Sénégal oriental.",
+              "Le Ferlo ne correspond pas à une région administrative unique : il recouvre une grande partie des régions de **Louga** et de **Matam**, et déborde un peu sur celle de **Tambacounda**. On l’appelle aussi la **zone sylvo-pastorale** : « sylvo » vient du latin silva, la forêt, et « pastorale » désigne l’élevage. Cela veut dire que cet espace sert surtout à l’élevage et à l’exploitation des arbres, comme les acacias qui donnent la gomme arabique."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Le Sahel et les villes du Ferlo",
+            "contenu": [
+              "Le Ferlo fait partie du **Sahel**, la bande de terre qui borde le sud du désert du Sahara, depuis l’océan Atlantique jusqu’à la mer Rouge. Le mot vient de l’arabe sahil, qui signifie le « rivage » : le Sahel est la rive sud de l’« océan » de sable qu’est le Sahara. C’est un espace de transition entre le désert, au nord, et la savane, au sud. Il y pleut peu et de façon irrégulière.",
+              "Les localités du Ferlo sont peu nombreuses et petites. **Linguère**, chef-lieu du département du même nom, est la principale ville. **Dahra**, plus à l’ouest, est célèbre pour son grand marché de bétail. **Barkédji**, au bord d’une grande mare, et **Ranérou**, à l’est, sont des centres de passage pour les éleveurs. Ces localités sont reliées par des pistes et par quelques routes goudronnées."
+            ],
+            "attention": "Méthode et pièges fréquents : pour situer un lieu, donne d’abord sa position générale (centre-nord du Sénégal), puis ses limites (nord, sud, est, ouest) et enfin une ville repère. Ne confonds pas le Ferlo (région naturelle) avec les régions administratives (Louga, Matam), qui ne le recouvrent pas exactement, ni le Sahel (une grande bande de l’Afrique) avec le Ferlo (une partie du Sahel sénégalais).",
+            "exemples_resolus": [
+              {
+                "titre": "Calculer une distance entre deux villes",
+                "enonce": "Sur une carte à l’échelle 1 cm pour 20 km, la distance entre Dahra et Linguère mesure 3 cm. Quelle est la distance réelle ?",
+                "etapes": [
+                  "On lit l’échelle : 1 cm sur la carte correspond à 20 km sur le terrain.",
+                  "On multiplie : $3 \\times 20 = 60$."
+                ],
+                "conclusion": "Dahra est à environ 60 km de Linguère à vol d’oiseau. La route est un peu plus longue."
+              }
+            ]
+          },
+          {
+            "numero": "1.3",
+            "titre": "Repérer le Ferlo sur une carte",
+            "contenu": [
+              "Pour repérer le Ferlo sur une carte du Sénégal, on peut suivre une démarche simple. On commence par trouver le fleuve Sénégal, qui dessine la frontière avec la Mauritanie au nord. On descend ensuite vers le sud, jusqu’à une grande zone peu marquée par les villes et les routes : c’est le Ferlo. Sur une carte de la végétation, il apparaît dans la couleur de la steppe, entre la couleur du désert et celle de la savane.",
+              "Les coordonnées de **Linguère**, sa ville principale, sont d’environ 15° de latitude nord et 15° de longitude ouest. Elles placent le Ferlo plus au nord que le Bassin arachidier et plus à l’intérieur des terres que Dakar : il est donc plus éloigné de l’océan, ce qui explique en partie son climat plus sec et plus chaud. Plus on s’éloigne de la côte, plus l’influence de la mer s’affaiblit."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6g-15-situation"
+        ]
+      },
+      {
+        "titre": "Un espace de transition et de passage",
+        "introduction": [
+          "Le Ferlo n’est pas isolé : il est traversé par des routes, des pistes de troupeaux et des échanges avec ses voisins."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Les liens avec les espaces voisins",
+            "contenu": [
+              "Le Ferlo est en relation constante avec les régions qui l’entourent. Au nord, la **vallée du fleuve Sénégal** offre de l’eau en saison sèche, des cultures irriguées et des marchés. Au sud, le **Bassin arachidier** accueille les troupeaux après la récolte, quand les champs libérés offrent des fanes et des chaumes. À l’ouest, les grandes villes comme Louga et Dakar achètent la viande et le lait ; à l’est, les routes mènent vers Matam et Tambacounda.",
+              "Les éleveurs se déplacent donc d’un espace à l’autre au fil des saisons. Ces déplacements, appelés **transhumance**, suivent des itinéraires très anciens, que les troupeaux connaissent. Des bergers, souvent très jeunes, guident les bêtes pendant des semaines, dorment en brousse et se renseignent auprès des autres éleveurs sur l’état des pâturages et des points d’eau. Ils montrent que le Ferlo vit en relation étroite avec les autres parties du Sénégal."
+            ],
+            "tableau": {
+              "titre": "Le Ferlo et ses voisins",
+              "headers": [
+                "Direction",
+                "Espace voisin",
+                "Lien avec le Ferlo"
+              ],
+              "rows": [
+                [
+                  "Nord",
+                  "Vallée du fleuve Sénégal",
+                  "Eau, cultures irriguées, marchés"
+                ],
+                [
+                  "Sud-ouest",
+                  "Bassin arachidier",
+                  "Pâturages après les récoltes, marchés"
+                ],
+                [
+                  "Ouest",
+                  "Louga, Dakar",
+                  "Vente du bétail et du lait"
+                ],
+                [
+                  "Est",
+                  "Matam, Sénégal oriental",
+                  "Routes, échanges, transhumance"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Un espace faiblement équipé",
+            "contenu": [
+              "Le Ferlo est un espace vaste mais peu équipé. Les routes goudronnées y sont rares, les villages sont éloignés les uns des autres, et l’électricité, les écoles et les dispensaires sont moins nombreux qu’au Bassin arachidier ou à Dakar. Pour se rendre au marché ou à l’hôpital, il faut parfois parcourir plusieurs dizaines de kilomètres, en charrette, en moto ou en voiture-brousse.",
+              "Cet éloignement est un handicap, mais il explique aussi pourquoi le mode de vie pastoral a pu se maintenir. Les autorités s’efforcent aujourd’hui de rapprocher les services des habitants en construisant des écoles, des postes de santé, des forages et des pistes, afin de désenclaver le Ferlo. Des routes revêtues relient désormais Linguère à Dahra, à Louga et à Matam, ce qui a réduit les temps de trajet et facilité la vente du bétail et du lait vers les grandes villes."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Situer le Ferlo",
+        "enonce": "Complète : le Ferlo est situé au … du Sénégal ; il est limité au nord par la vallée du … et au sud-ouest par le … arachidier.",
+        "corrige_etapes": [
+          "Le Ferlo est situé au centre-nord du Sénégal.",
+          "Il est limité au nord par la vallée du fleuve Sénégal.",
+          "Il est limité au sud-ouest par le Bassin arachidier, vers Kaffrine et Fatick."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Calculer une distance",
+        "enonce": "Sur une carte à l’échelle 1 cm = 20 km, la distance entre Linguère et Ranérou mesure 7 cm. Quelle est la distance réelle ?",
+        "corrige_etapes": [
+          "On lit l’échelle : 1 cm sur la carte représente 20 km.",
+          "On calcule : $7 \\times 20 = 140$.",
+          "La distance réelle entre Linguère et Ranérou est d’environ 140 km à vol d’oiseau."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Définitions",
+        "enonce": "Définis les mots Sahel et zone sylvo-pastorale.",
+        "corrige_etapes": [
+          "Le Sahel est la bande de terre qui borde le sud du Sahara : un espace de transition entre le désert et la savane, où les pluies sont rares.",
+          "Une zone sylvo-pastorale est un espace consacré à l’élevage (pastoral) et aux arbres ou à la brousse (sylvo), comme le Ferlo."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Part du territoire",
+        "enonce": "Le Ferlo couvre environ 70 000 km² et le Sénégal environ 197 000 km². 1) Calcule le rapport en pourcentage (arrondi à l’unité). 2) Compare avec la région de Dakar (550 km²).",
+        "corrige_etapes": [
+          "1) $70\\,000 \\div 197\\,000 \\approx 0{,}36$, soit environ 36 % du territoire national.",
+          "2) Dakar représente moins de 0,3 % : le Ferlo est environ 127 fois plus étendu ($70\\,000 \\div 550 \\approx 127$).",
+          "Le Ferlo est donc immense, mais très peu peuplé, alors que Dakar est minuscule et très peuplée."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Un voyage dans le Ferlo",
+        "enonce": "Un éleveur part de Dahra pour Linguère (60 km) puis de Linguère à Barkédji (environ 90 km). 1) Quelle distance totale parcourt-il ? 2) À 6 km/h à pied avec son troupeau, combien de temps faut-il ? 3) Pourquoi les éleveurs préfèrent-ils souvent se déplacer par étapes ?",
+        "corrige_etapes": [
+          "1) Distance totale : $60 + 90 = 150$ km.",
+          "2) À 6 km/h : $150 \\div 6 = 25$ heures de marche, soit plusieurs jours en comptant les pauses.",
+          "3) Un troupeau avance lentement ; il doit s’arrêter aux forages et aux mares pour boire et brouter, donc les étapes sont courtes."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : situer le Ferlo",
+        "enonce": "Sujet : a) Situe le Ferlo dans le Sénégal. b) Cite ses limites. c) Nomme deux localités du Ferlo. d) Que signifie le mot Sahel ?",
+        "corrige_etapes": [
+          "a) Le Ferlo est une grande région naturelle du centre-nord du Sénégal, d’environ 70 000 km².",
+          "b) Au nord, la vallée du fleuve Sénégal ; au sud-ouest, le Bassin arachidier ; à l’ouest, Louga ; à l’est, Matam et le Sénégal oriental.",
+          "c) Linguère, Dahra, Barkédji ou Ranérou.",
+          "d) Sahel vient d’un mot arabe qui veut dire rivage : c’est la bande qui borde le Sahara au sud."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Le Ferlo est situé :",
+        "options": [
+          "au centre-nord du Sénégal",
+          "en Casamance",
+          "sur la côte",
+          "au sud-est"
+        ],
+        "correctIndex": 0,
+        "explanation": "Entre la vallée et le Bassin arachidier."
+      },
+      {
+        "question": "La principale ville du Ferlo est :",
+        "options": [
+          "Linguère",
+          "Ziguinchor",
+          "Kédougou",
+          "Joal"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle se trouve dans la région de Louga."
+      },
+      {
+        "question": "Le Ferlo est limité au nord par :",
+        "options": [
+          "la vallée du fleuve Sénégal",
+          "l’océan",
+          "la Gambie",
+          "la Guinée"
+        ],
+        "correctIndex": 0,
+        "explanation": "Podor et Richard-Toll y sont proches."
+      },
+      {
+        "question": "Le Sahel est :",
+        "options": [
+          "une bande au sud du Sahara",
+          "un océan",
+          "une montagne",
+          "un fleuve"
+        ],
+        "correctIndex": 0,
+        "explanation": "Entre le désert et la savane."
+      },
+      {
+        "question": "« Sylvo-pastorale » signifie :",
+        "options": [
+          "forêt et élevage",
+          "mer et pêche",
+          "mine et or",
+          "ville et port"
+        ],
+        "correctIndex": 0,
+        "explanation": "On y élève des troupeaux."
+      },
+      {
+        "question": "Dahra est célèbre pour :",
+        "options": [
+          "son marché de bétail",
+          "son port",
+          "ses mines",
+          "son volcan"
+        ],
+        "correctIndex": 0,
+        "explanation": "Éleveurs et acheteurs s’y retrouvent."
+      },
+      {
+        "question": "Sur une carte à 1 cm = 20 km, 5 cm représentent :",
+        "options": [
+          "100 km",
+          "25 km",
+          "4 km",
+          "15 km"
+        ],
+        "correctIndex": 0,
+        "explanation": "$5 \\times 20 = 100$."
+      },
+      {
+        "question": "La transhumance est :",
+        "options": [
+          "le déplacement saisonnier des troupeaux",
+          "une danse",
+          "un marché",
+          "une usine"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle suit les pâturages et l’eau."
+      },
+      {
+        "question": "Le Ferlo représente environ :",
+        "options": [
+          "le tiers du territoire",
+          "1 % du territoire",
+          "la moitié du pays",
+          "une île"
+        ],
+        "correctIndex": 0,
+        "explanation": "Environ 70 000 km²."
+      },
+      {
+        "question": "Le Ferlo est :",
+        "options": [
+          "très peu peuplé",
+          "plus peuplé que Dakar",
+          "recouvert de forêt dense",
+          "un désert de glace"
+        ],
+        "correctIndex": 0,
+        "explanation": "Moins de 15 hab./km²."
+      },
+      {
+        "question": "Au sud-ouest, le Ferlo touche :",
+        "options": [
+          "le Bassin arachidier",
+          "la Casamance",
+          "le Sénégal oriental",
+          "l’océan"
+        ],
+        "correctIndex": 0,
+        "explanation": "Vers Kaffrine."
+      }
+    ],
+    "fiche_memo": [
+      "Le Ferlo est une vaste région naturelle du centre-nord du Sénégal, d’environ 70 000 km².",
+      "Limites : vallée du fleuve Sénégal au nord, Bassin arachidier au sud-ouest, Louga à l’ouest, Matam et Sénégal oriental à l’est.",
+      "Localités : Linguère (principale ville), Dahra, Barkédji, Ranérou.",
+      "Le Sahel est la bande au sud du Sahara ; le Ferlo est une zone sylvo-pastorale.",
+      "Distance réelle = mesure sur la carte × échelle.",
+      "La transhumance relie le Ferlo aux espaces voisins."
+    ],
+    "lexique": [
+      {
+        "terme": "Ferlo",
+        "definition": "Vaste région sahélienne du centre-nord du Sénégal."
+      },
+      {
+        "terme": "Sahel",
+        "definition": "Bande de transition entre le Sahara et la savane."
+      },
+      {
+        "terme": "Zone sylvo-pastorale",
+        "definition": "Espace consacré à l’élevage et à la brousse arborée."
+      },
+      {
+        "terme": "Transhumance",
+        "definition": "Déplacement saisonnier des troupeaux."
+      },
+      {
+        "terme": "Échelle",
+        "definition": "Rapport entre une distance sur la carte et sur le terrain."
+      },
+      {
+        "terme": "Désenclaver",
+        "definition": "Rendre un lieu isolé plus facile d’accès."
+      },
+      {
+        "terme": "Steppe",
+        "definition": "Végétation d’herbes et d’arbustes d’un climat sec."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Lieu",
+        "front": "Où se situe le Ferlo ?",
+        "back": "Au centre-nord du Sénégal."
+      },
+      {
+        "tag": "Lieu",
+        "front": "Quelle est la principale ville du Ferlo ?",
+        "back": "Linguère."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que le Sahel ?",
+        "back": "La bande de terre au sud du Sahara, entre désert et savane."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’une zone sylvo-pastorale ?",
+        "back": "Un espace consacré à l’élevage et à la brousse arborée."
+      },
+      {
+        "tag": "Calcul",
+        "front": "Comment calcule-t-on une distance réelle ?",
+        "back": "Mesure sur la carte × échelle."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que la transhumance ?",
+        "back": "Le déplacement saisonnier des troupeaux."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 3 : Le Ferlo",
+    "resume_court": "Situer le Ferlo dans le centre-nord du Sénégal, citer ses limites et ses principales localités, comprendre ce qu’est le Sahel, et utiliser l’échelle d’une carte pour calculer des distances.",
+    "schemas": [
+      {
+        "id": "6g-15-situation",
+        "titre": "La situation du Ferlo",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de situation du Ferlo : vaste zone sahélienne du centre-nord du Sénégal, entre la vallée du fleuve Sénégal au nord, le Bassin arachidier au sud-ouest, la région de Matam et le Sénégal oriental à l’est, avec Linguère, Dahra et Barkédji\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le Ferlo : le cœur du Sahel sénégalais</text>\n  <rect x=\"150\" y=\"40\" width=\"420\" height=\"46\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"61\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Nord : vallée du fleuve Sénégal</text><text x=\"360\" y=\"77\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Podor, Matam, Richard-Toll</text>\n  <rect x=\"20\" y=\"98\" width=\"120\" height=\"130\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"80\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Ouest</text><text x=\"80\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">région de Louga</text><text x=\"80\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">et Bassin</text><text x=\"80\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">arachidier</text>\n  <rect x=\"150\" y=\"98\" width=\"420\" height=\"130\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"16\" font-weight=\"700\">FERLO</text><text x=\"360\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Linguère : principale ville</text><text x=\"360\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Dahra, Barkédji, Ranérou</text><text x=\"360\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">environ 70 000 km²</text><text x=\"360\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">très peu peuplé : zone sylvo-pastorale</text>\n  <rect x=\"580\" y=\"98\" width=\"120\" height=\"130\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"640\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Est</text><text x=\"640\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">région de Matam</text><text x=\"640\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">et Sénégal</text><text x=\"640\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">oriental</text>\n  <rect x=\"150\" y=\"240\" width=\"420\" height=\"40\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Sud : Bassin arachidier (Kaffrine, Fatick)</text><text x=\"360\" y=\"273\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">zone de transhumance en saison sèche</text>\n  <rect x=\"20\" y=\"290\" width=\"680\" height=\"28\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"309\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Le mot Sahel vient de l’arabe : « rivage » du désert. Le Ferlo est une steppe entre désert et savane.</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Le Ferlo occupe le centre-nord du Sénégal, avec Linguère comme principale ville."
+          },
+          {
+            "num": 2,
+            "label": "Il est limité au nord par la vallée du fleuve Sénégal et au sud-ouest par le Bassin arachidier."
+          },
+          {
+            "num": 3,
+            "label": "C’est une steppe sahélienne entre le désert et la savane : une zone sylvo-pastorale."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-geo-16-ferlo-physique",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 16,
+    "titre_chapitre": "Les conditions physiques",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Décrire le relief et les vallées fossiles du Ferlo.",
+      "Caractériser le climat sahélien et ses saisons.",
+      "Citer la végétation et ses adaptations à la sécheresse.",
+      "Expliquer le rôle des mares et des forages."
+    ],
+    "prerequis": [
+      "Connaître la situation du Ferlo.",
+      "Savoir lire un tableau de pluies."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Le climat du Ferlo est :",
+        "options": [
+          "sahélien, chaud et sec",
+          "équatorial",
+          "polaire",
+          "montagnard"
+        ],
+        "correctIndex": 0,
+        "explanation": "Peu de pluie et beaucoup de chaleur."
+      },
+      {
+        "question": "La végétation du Ferlo est surtout :",
+        "options": [
+          "une steppe d’arbustes épineux",
+          "une forêt dense",
+          "une mangrove",
+          "un glacier"
+        ],
+        "correctIndex": 0,
+        "explanation": "Acacias, jujubiers, herbes."
+      },
+      {
+        "question": "Une vallée fossile est :",
+        "options": [
+          "une ancienne vallée à sec presque toute l’année",
+          "un fleuve géant",
+          "une montagne",
+          "une plage"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle ne coule que brièvement."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Un relief plat et un climat très sec",
+        "introduction": [
+          "Le milieu naturel du Ferlo explique presque tout de la vie de ses habitants. Peu de pluie, beaucoup de soleil, un sol sableux et très peu d’eau en surface : pour vivre ici, il faut s’adapter. Les animaux, les arbres et les hommes ont trouvé des solutions."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Une plaine sableuse très plate",
+            "contenu": [
+              "Le relief du Ferlo est une **plaine** sableuse, presque sans reliefs, dont l’altitude reste le plus souvent inférieure à 50 mètres. Le regard porte très loin, jusqu’à l’horizon. Les sols sont **sableux et pauvres** : ils laissent passer l’eau de pluie, qui s’infiltre vite en profondeur, et retiennent mal les éléments nutritifs. Pour cette raison, les cultures y sont difficiles.",
+              "La plaine est entaillée par d’anciennes vallées, les **vallées fossiles**, comme celles du Ferlo et du Bounoum. Ce sont d’anciens lits de rivières, qui coulaient à une époque plus humide, il y a des milliers d’années. Aujourd’hui, elles sont presque toujours à sec : l’eau n’y coule que très brièvement, après de fortes pluies, ou se rassemble dans des cuvettes où se forment les mares."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Un climat sahélien",
+            "contenu": [
+              "Le climat du Ferlo est **sahélien** : il fait chaud toute l’année et il pleut peu. La saison des pluies, ou **hivernage**, ne dure que **deux à trois mois**, de juillet à septembre. Elle apporte seulement **200 à 400 mm** d’eau par an, contre plus de 1 000 mm en Casamance. Ces pluies sont irrégulières : une année peut être pluvieuse, la suivante très sèche, et une pluie peut tomber à un endroit et pas à quelques kilomètres de là.",
+              "Le reste de l’année est la **saison sèche**, qui dure neuf à dix mois. Les températures sont très élevées, surtout en avril et en mai, où elles dépassent souvent 40 degrés. L’**harmattan**, un vent chaud, sec et chargé de poussière venu du désert, souffle de novembre à mai : il dessèche les plantes, abîme la peau et réduit la visibilité. L’évaporation est si forte que les mares se vident rapidement."
+            ],
+            "attention": "Méthode et pièges fréquents : pour décrire un climat, donne toujours la quantité de pluie en mm, la durée de la saison des pluies et les températures. Ne confonds pas l’hivernage (la saison des pluies, en été) avec l’hiver du pays froid. Ne confonds pas non plus le Sahel, qui est sec, avec la savane, qui reçoit davantage de pluie.",
+            "exemples_resolus": [
+              {
+                "titre": "Comparer des pluies",
+                "enonce": "Une année, Linguère reçoit 320 mm de pluie. Ziguinchor, en Casamance, en reçoit 1 300 mm. Combien de fois la Casamance est-elle plus arrosée ?",
+                "etapes": [
+                  "On divise la plus grande valeur par la plus petite : $1\\,300 \\div 320 \\approx 4{,}06$.",
+                  "On arrondit : environ 4."
+                ],
+                "conclusion": "Ziguinchor reçoit environ quatre fois plus de pluie que Linguère, ce qui explique la différence de paysage et d’activités."
+              }
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6g-16-physique"
+        ]
+      },
+      {
+        "titre": "La végétation et l’eau",
+        "introduction": [
+          "Dans un milieu aussi sec, les plantes et les animaux ont développé des moyens de résister, et les hommes ont appris à trouver de l’eau."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Une steppe d’épineux",
+            "contenu": [
+              "La végétation du Ferlo est une **steppe arbustive** : un tapis d’herbes annuelles, parsemé d’arbres et d’arbustes **épineux** et espacés, comme les **acacias**, le **gommier**, le **jujubier**, le **balanites** et le **baobab**. Pendant l’hivernage, l’herbe pousse très vite et le paysage devient vert en quelques semaines. Elle sèche dès la fin de la saison des pluies, et il ne reste plus que de la paille jaune.",
+              "Ces plantes sont adaptées à la sécheresse. Les arbres ont des racines très longues, qui vont chercher l’eau en profondeur. Leurs feuilles sont petites ou remplacées par des épines, ce qui limite l’évaporation. Le gommier donne la **gomme arabique**, une résine que l’on récolte sur son tronc et qui sert à fabriquer des bonbons, des boissons et des médicaments. Le fourrage de ces arbres nourrit les chèvres et les chameaux."
+            ],
+            "tableau": {
+              "titre": "Le Ferlo et la Casamance : deux milieux opposés",
+              "headers": [
+                "Critère",
+                "Ferlo",
+                "Casamance"
+              ],
+              "rows": [
+                [
+                  "Pluies",
+                  "200 à 400 mm",
+                  "Plus de 1 000 mm"
+                ],
+                [
+                  "Saison des pluies",
+                  "2 à 3 mois",
+                  "5 à 6 mois"
+                ],
+                [
+                  "Végétation",
+                  "Steppe d’épineux",
+                  "Forêt dense et mangrove"
+                ],
+                [
+                  "Activité principale",
+                  "Élevage",
+                  "Riziculture, pêche"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "L’eau : mares et forages",
+            "contenu": [
+              "L’eau est le bien le plus précieux du Ferlo. Pendant l’hivernage, la pluie remplit des **mares** temporaires, où s’abreuvent les troupeaux et où poussent des herbes vertes. Elles s’assèchent dès les premiers mois de la saison sèche. Il n’y a pas de cours d’eau permanent dans le Ferlo : pour boire toute l’année, il faut aller chercher l’eau dans le sous-sol. Les mares les plus connues, comme celle de Barkédji, attirent chaque année des milliers d’animaux et d’oiseaux migrateurs, et les éleveurs s’y retrouvent pour abreuver leurs troupeaux et échanger des nouvelles.",
+              "Sous le sable se trouve une **nappe souterraine** profonde, parfois à plus de cent mètres. Depuis les années 1950, l’État a creusé des **forages**, de grands puits profonds équipés de pompes, qui apportent l’eau aux hommes et aux animaux. Les forages ont rendu possible la vie permanente dans le Ferlo, mais ils ont aussi des effets : les troupeaux se concentrent autour d’eux et abîment la végétation. Ce sera l’un des grands thèmes des prochains chapitres."
+            ]
+          },
+          {
+            "numero": "2.3",
+            "titre": "Un milieu pour l’élevage plus que pour les cultures",
+            "contenu": [
+              "Compte tenu de la faiblesse des pluies, de la pauvreté des sols et de l’absence d’eau de surface, l’agriculture pluviale est très risquée dans le Ferlo : une année sur deux, les récoltes de mil seraient faibles. En revanche, l’herbe qui pousse en hivernage et les feuilles des arbustes nourrissent les animaux. Les populations ont donc choisi l’**élevage** : les troupeaux transforment une végétation inutilisable par l’homme en lait et en viande.",
+              "Ce choix est un bon exemple d’adaptation à un milieu : on ne combat pas la nature, on utilise ce qu’elle offre. Mais il demande de se déplacer, d’être flexible et de bien connaître son territoire, des savoirs que les éleveurs peuls se transmettent depuis des générations."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Décrire le relief",
+        "enonce": "Décris en deux phrases le relief du Ferlo et explique ce qu’est une vallée fossile.",
+        "corrige_etapes": [
+          "Le Ferlo est une plaine sableuse presque plate, de moins de 50 mètres d’altitude, aux sols pauvres.",
+          "Une vallée fossile est une ancienne vallée de rivière, aujourd’hui à sec presque toute l’année : l’eau n’y coule que très brièvement après de fortes pluies."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Le climat",
+        "enonce": "Complète : le climat du Ferlo est … ; l’hivernage dure … mois ; il tombe … mm de pluie par an ; le vent chaud et sec est l’… .",
+        "corrige_etapes": [
+          "Le climat du Ferlo est sahélien, chaud et sec.",
+          "L’hivernage dure deux à trois mois, de juillet à septembre.",
+          "Il tombe 200 à 400 mm de pluie par an ; le vent chaud et sec est l’harmattan, qui souffle de novembre à mai."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "La végétation",
+        "enonce": "Cite trois arbres ou arbustes du Ferlo et explique une adaptation à la sécheresse.",
+        "corrige_etapes": [
+          "On rencontre des acacias, le gommier, le jujubier, le balanites ou le baobab.",
+          "Une adaptation : leurs racines très longues vont chercher l’eau en profondeur.",
+          "Une autre : de petites feuilles ou des épines qui limitent l’évaporation."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Lire un tableau de pluies",
+        "enonce": "Pluies à Linguère (en mm) : juin 20 ; juillet 90 ; août 130 ; septembre 70 ; octobre 10 ; les autres mois 0. 1) Calcule le total annuel. 2) Quel est le mois le plus pluvieux ? 3) Combien de mois sans pluie ?",
+        "corrige_etapes": [
+          "1) $20 + 90 + 130 + 70 + 10 = 320$ mm par an.",
+          "2) Août est le mois le plus pluvieux, avec 130 mm.",
+          "3) Sept mois n’ont aucune pluie ($12 - 5 = 7$) : la saison sèche domine toute l’année."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Pourquoi l’élevage ?",
+        "enonce": "Explique pourquoi les habitants du Ferlo pratiquent surtout l’élevage et non l’agriculture. Donne trois arguments.",
+        "corrige_etapes": [
+          "Les pluies sont faibles et irrégulières : les récoltes de mil seraient souvent mauvaises.",
+          "Les sols sableux sont pauvres et retiennent mal l’eau.",
+          "L’herbe et les feuilles des arbustes poussent naturellement et nourrissent les animaux ; les éleveurs transforment cette ressource en lait et en viande."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : le milieu naturel du Ferlo",
+        "enonce": "Sujet : a) Décris le relief et le climat du Ferlo. b) Donne deux caractéristiques de la végétation. c) Comment les habitants trouvent-ils de l’eau ? d) Pourquoi l’élevage est-il mieux adapté que l’agriculture ?",
+        "corrige_etapes": [
+          "a) Le relief est une plaine sableuse très plate ; le climat est sahélien, avec 200 à 400 mm de pluie en deux à trois mois et une longue saison sèche chaude.",
+          "b) C’est une steppe arbustive d’épineux (acacias, gommier, jujubier), avec un tapis d’herbes en hivernage.",
+          "c) Ils utilisent les mares en hivernage et, toute l’année, l’eau de la nappe profonde grâce aux forages.",
+          "d) La pluie est trop rare pour les cultures, alors que l’herbe et les arbustes nourrissent les troupeaux."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Le relief du Ferlo est :",
+        "options": [
+          "une plaine sableuse très plate",
+          "une chaîne de montagnes",
+          "un volcan",
+          "un glacier"
+        ],
+        "correctIndex": 0,
+        "explanation": "Moins de 50 m d’altitude."
+      },
+      {
+        "question": "La saison des pluies dure :",
+        "options": [
+          "deux à trois mois",
+          "neuf mois",
+          "toute l’année",
+          "une semaine"
+        ],
+        "correctIndex": 0,
+        "explanation": "De juillet à septembre."
+      },
+      {
+        "question": "Il pleut au Ferlo environ :",
+        "options": [
+          "200 à 400 mm",
+          "2 000 mm",
+          "5 000 mm",
+          "0 mm"
+        ],
+        "correctIndex": 0,
+        "explanation": "Beaucoup moins qu’en Casamance."
+      },
+      {
+        "question": "L’harmattan est un vent :",
+        "options": [
+          "chaud et sec",
+          "froid et humide",
+          "glacial",
+          "sans effet"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il vient du désert."
+      },
+      {
+        "question": "Le gommier donne :",
+        "options": [
+          "la gomme arabique",
+          "du sel",
+          "de l’huile",
+          "du coton"
+        ],
+        "correctIndex": 0,
+        "explanation": "On la récolte sur le tronc."
+      },
+      {
+        "question": "Une mare temporaire est :",
+        "options": [
+          "une étendue d’eau qui sèche en saison sèche",
+          "un océan",
+          "un fleuve permanent",
+          "un glacier"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle se remplit en hivernage."
+      },
+      {
+        "question": "Un forage est :",
+        "options": [
+          "un puits profond équipé d’une pompe",
+          "un marché",
+          "un bateau",
+          "un champ"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il capte la nappe souterraine."
+      },
+      {
+        "question": "La végétation du Ferlo est une :",
+        "options": [
+          "steppe d’arbustes épineux",
+          "forêt tropicale",
+          "mangrove",
+          "prairie alpine"
+        ],
+        "correctIndex": 0,
+        "explanation": "Acacias, jujubiers, baobabs."
+      },
+      {
+        "question": "Les sols du Ferlo sont :",
+        "options": [
+          "sableux et pauvres",
+          "noirs et très riches",
+          "toujours inondés",
+          "salés"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils retiennent mal l’eau."
+      },
+      {
+        "question": "Pourquoi le Ferlo est-il un pays d’élevage ?",
+        "options": [
+          "il pleut peu mais l’herbe nourrit les troupeaux",
+          "il y a des mines",
+          "il y a un port",
+          "il y a des glaciers"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les cultures y sont trop risquées."
+      },
+      {
+        "question": "Le mois le plus chaud est souvent :",
+        "options": [
+          "avril–mai",
+          "janvier",
+          "août",
+          "décembre"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les températures dépassent 40 °C."
+      }
+    ],
+    "fiche_memo": [
+      "Relief : plaine sableuse très plate (moins de 50 m) avec des vallées fossiles à sec.",
+      "Climat sahélien : 200 à 400 mm de pluie en 2 à 3 mois, saison sèche de 9 à 10 mois.",
+      "Harmattan : vent chaud, sec et poussiéreux de novembre à mai.",
+      "Végétation : steppe d’épineux (acacias, gommier, jujubier), tapis d’herbes en hivernage.",
+      "Eau : mares temporaires et nappe profonde captée par des forages.",
+      "Milieu adapté à l’élevage plus qu’à l’agriculture."
+    ],
+    "lexique": [
+      {
+        "terme": "Steppe",
+        "definition": "Végétation d’herbes et d’arbustes en climat sec."
+      },
+      {
+        "terme": "Vallée fossile",
+        "definition": "Ancienne vallée de rivière, aujourd’hui à sec."
+      },
+      {
+        "terme": "Mare",
+        "definition": "Étendue d’eau temporaire formée par la pluie."
+      },
+      {
+        "terme": "Forage",
+        "definition": "Puits profond qui capte l’eau d’une nappe souterraine."
+      },
+      {
+        "terme": "Gomme arabique",
+        "definition": "Résine récoltée sur certains acacias."
+      },
+      {
+        "terme": "Épineux",
+        "definition": "Arbre ou arbuste armé d’épines."
+      },
+      {
+        "terme": "Évaporation",
+        "definition": "Passage de l’eau liquide à l’état de vapeur sous l’effet de la chaleur."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Chiffre",
+        "front": "Combien de pluie tombe au Ferlo par an ?",
+        "back": "200 à 400 mm, en deux à trois mois."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’une vallée fossile ?",
+        "back": "Une ancienne vallée de rivière, à sec presque toute l’année."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un forage ?",
+        "back": "Un puits profond équipé d’une pompe qui capte la nappe."
+      },
+      {
+        "tag": "Arbre",
+        "front": "Quel arbre donne la gomme arabique ?",
+        "back": "Le gommier, un acacia."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que l’harmattan ?",
+        "back": "Un vent chaud et sec venu du désert."
+      },
+      {
+        "tag": "Cause",
+        "front": "Pourquoi l’élevage domine-t-il ?",
+        "back": "Les pluies sont trop faibles pour les cultures, mais l’herbe nourrit les troupeaux."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 3 : Le Ferlo",
+    "resume_court": "Décrire le relief, le climat sahélien, la végétation de steppe et les ressources en eau du Ferlo, comprendre pourquoi l’agriculture y est difficile alors que l’élevage y est possible, et lire des données de pluie.",
+    "schemas": [
+      {
+        "id": "6g-16-physique",
+        "titre": "Le milieu physique du Ferlo",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma du milieu physique du Ferlo : plaine sableuse très plate, vallées fossiles, climat sahélien avec 200 à 400 mm de pluie en deux à trois mois, chaleur forte, harmattan, steppe d’acacias et de jujubiers, mares temporaires et nappe profonde captée par les forages\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le milieu physique du Ferlo</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"128\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"127\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Relief</text><text x=\"127\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">plaine sableuse très plate</text><text x=\"127\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">altitude moyenne : moins de 50 m</text><text x=\"127\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">vallées fossiles à sec</text><text x=\"127\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Ferlo, Bounoum</text><text x=\"127\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">coulent seulement en hivernage</text>\n  <rect x=\"253\" y=\"40\" width=\"215\" height=\"128\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Climat sahélien</text><text x=\"360\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pluies : 200 à 400 mm par an</text><text x=\"360\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">seulement 2 à 3 mois (juillet–sept.)</text><text x=\"360\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">chaleur forte, jusqu’à 40 °C et plus</text><text x=\"360\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">harmattan : vent chaud et sec</text><text x=\"360\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">saison sèche de 9 à 10 mois</text>\n  <rect x=\"486\" y=\"40\" width=\"214\" height=\"128\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"593\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Végétation</text><text x=\"593\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">steppe arbustive d’épineux</text><text x=\"593\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">acacias, gommier, jujubier</text><text x=\"593\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">tapis d’herbes en hivernage</text><text x=\"593\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">baobabs isolés</text><text x=\"593\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">sols sableux pauvres</text>\n  <rect x=\"20\" y=\"186\" width=\"330\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"185\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">L’eau : un bien rare</text><text x=\"185\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">mares temporaires en hivernage</text><text x=\"185\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">nappe profonde captée par des forages</text>\n  <rect x=\"370\" y=\"186\" width=\"330\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"535\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Hivernage et saison sèche</text><text x=\"535\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">juillet–septembre : herbe verte</text><text x=\"535\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">octobre–juin : herbe sèche, mares vides</text>\n  <rect x=\"20\" y=\"270\" width=\"680\" height=\"46\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"291\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">La faiblesse des pluies et la pauvreté des sols rendent l’agriculture presque impossible</text><text x=\"360\" y=\"307\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">mais la steppe nourrit de grands troupeaux : c’est un milieu d’élevage</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Une plaine sableuse très plate, avec des vallées fossiles presque toujours à sec."
+          },
+          {
+            "num": 2,
+            "label": "Un climat sahélien : 200 à 400 mm de pluie en deux à trois mois, et une saison sèche très longue."
+          },
+          {
+            "num": 3,
+            "label": "Une steppe d’épineux et peu d’eau : la nappe profonde est captée par des forages."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-geo-17-ferlo-population",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 17,
+    "titre_chapitre": "La population",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Expliquer la faible densité de population du Ferlo.",
+      "Citer les peuples du Ferlo et leur langue.",
+      "Décrire l’habitat en campements (wouro) et les villages de forage.",
+      "Présenter la vie familiale et la mobilité des éleveurs."
+    ],
+    "prerequis": [
+      "Savoir calculer une densité de population.",
+      "Connaître la transhumance."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Le Ferlo a une densité de population :",
+        "options": [
+          "très faible",
+          "très forte",
+          "égale à celle de Dakar",
+          "infinie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Moins de 15 habitants par km²."
+      },
+      {
+        "question": "Le peuple majoritaire du Ferlo est :",
+        "options": [
+          "les Peuls",
+          "les Sérères",
+          "les Diolas",
+          "les Lébous"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ce sont des éleveurs."
+      },
+      {
+        "question": "Un wouro est :",
+        "options": [
+          "un campement familial",
+          "une ville",
+          "un port",
+          "une usine"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il rassemble une famille et son troupeau."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Un espace presque vide",
+        "introduction": [
+          "Si l’on observait le Ferlo depuis le ciel, on verrait de très grandes étendues de brousse, quelques points d’eau et de rares villages. Les hommes sont peu nombreux dans cet immense espace. Comment les compter, qui sont-ils et comment vivent-ils ?"
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Une très faible densité de population",
+            "contenu": [
+              "Le Ferlo est l’une des régions les moins peuplées du Sénégal : on y compte souvent **moins de 15 habitants par km²**, et dans certaines zones moins de 5. À titre de comparaison, la moyenne du pays est d’environ 90 habitants par km², et la région de Dakar dépasse 7 000. Le Ferlo représente plus du tiers du territoire, mais il n’abrite qu’une toute petite part de la population du pays.",
+              "Cette faible densité s’explique par le milieu naturel. Les pluies sont rares et les sols pauvres, donc les cultures sont difficiles ; l’eau de surface manque ; et les services (écoles, hôpitaux, routes) sont peu nombreux. Un territoire aussi sec ne peut nourrir qu’un petit nombre de personnes par km². La densité de population est donc un bon indice des conditions naturelles et des activités d’un espace."
+            ],
+            "attention": "Méthode et pièges fréquents : une densité est une moyenne : elle ne dit pas où vivent les habitants. Dans le Ferlo, les gens sont regroupés autour des forages et des marchés, et de grands espaces entre eux sont vides. Vérifie toujours les unités : habitants et km², et ne confonds pas le nombre d’habitants avec la densité.",
+            "exemples_resolus": [
+              {
+                "titre": "Calculer une densité",
+                "enonce": "Une zone du Ferlo de 10 000 km² compte 120 000 habitants. Quelle est sa densité ?",
+                "etapes": [
+                  "On écrit la formule : densité = habitants ÷ superficie.",
+                  "On calcule : $120\\,000 \\div 10\\,000 = 12$."
+                ],
+                "conclusion": "La densité est de 12 habitants par km², bien inférieure à celle du Bassin arachidier (plus de 100) et à celle de Dakar."
+              }
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les peuples du Ferlo",
+            "contenu": [
+              "La population du Ferlo est majoritairement **peule**. Les **Peuls** (ou Foulbé) sont des éleveurs de zébus, de moutons et de chèvres, installés depuis des siècles dans le Sahel. Ils parlent le **pulaar** et partagent des valeurs communes, que l’on appelle le **pulaaku** : la dignité, la réserve, le courage, le respect des anciens et l’attachement au troupeau.",
+              "D’autres groupes vivent aussi dans le Ferlo. Des **Wolofs**, agriculteurs et commerçants, occupent le sud-ouest, près du Bassin arachidier. Des **Maures** ou **Bidanes**, éleveurs et commerçants, vivent plus au nord, en lien avec la Mauritanie. Des **Toucouleurs** habitent près du fleuve. Ces peuples échangent leurs produits : le lait et la viande contre les céréales, le sel, les tissus et les outils."
+            ]
+          },
+          {
+            "numero": "1.3",
+            "titre": "Un habitat dispersé : le wouro",
+            "contenu": [
+              "Les éleveurs du Ferlo vivent traditionnellement dans des campements familiaux appelés **wouro**, installés près des mares ou des forages. Un wouro rassemble une famille élargie : parents, enfants, grands-parents, parfois des cousins. Les abris sont faits de branchages, de paille ou de bâches faciles à démonter. À proximité se trouvent les parcs où les animaux passent la nuit, enclos d’épines protégeant le troupeau des prédateurs.",
+              "Cet habitat est **dispersé** : les campements sont éloignés de plusieurs kilomètres les uns des autres, car chaque famille a besoin d’un grand espace de pâturage. Depuis les forages, une partie des familles s’est fixée dans des **villages** permanents, avec des maisons en dur, une mosquée, une école et un marché, comme Dahra ou Barkédji. Mais même ces familles gardent souvent un lien avec la brousse : une partie du troupeau et de la famille continue la transhumance."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6g-17-population"
+        ]
+      },
+      {
+        "titre": "Mode de vie et mobilité",
+        "introduction": [
+          "La vie dans le Ferlo est rythmée par le troupeau. Ses besoins déterminent les déplacements, l’organisation de la famille et même les relations entre les générations."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Le rôle de la famille et du troupeau",
+            "contenu": [
+              "Dans une famille d’éleveurs, le travail est partagé. Les **hommes** conduisent les troupeaux, soignent les bêtes, creusent les puits et négocient la vente du bétail. Les **femmes** traient les vaches, transforment le lait en beurre ou en lait caillé, vendent ces produits au marché et gèrent la maison. Les **enfants** gardent les petits animaux et apprennent très tôt le métier d’éleveur. Les **anciens** conseillent les jeunes et règlent les conflits. Quand un jeune éleveur veut se marier ou acheter des bêtes, c’est le plus souvent avec l’accord et l’aide de sa famille, ce qui renforce la solidarité entre les générations.",
+              "Le troupeau est plus qu’une source de revenus : c’est une **épargne** qui se vend en cas de besoin, un signe de prestige, un cadeau pour les mariages et les baptêmes. Beaucoup d’éleveurs répugnent à vendre leurs bêtes, même quand elles sont trop nombreuses pour les pâturages disponibles, ce qui contribue au surpâturage dont nous parlerons plus tard."
+            ],
+            "tableau": {
+              "titre": "Le partage des tâches dans une famille d’éleveurs",
+              "headers": [
+                "Membre",
+                "Tâches principales"
+              ],
+              "rows": [
+                [
+                  "Hommes",
+                  "Conduite du troupeau, soins, puits, vente du bétail"
+                ],
+                [
+                  "Femmes",
+                  "Traite, lait, beurre, vente au marché, maison"
+                ],
+                [
+                  "Enfants",
+                  "Garde des petits animaux, apprentissage"
+                ],
+                [
+                  "Anciens",
+                  "Conseils, règlement des conflits, transmission des savoirs"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Mobilité, exode et défis",
+            "contenu": [
+              "Le mode de vie pastoral est **mobile**. En hivernage, les familles se rapprochent des mares et des pâturages. En saison sèche, elles se concentrent autour des forages ou partent en **transhumance** vers le sud et vers la vallée. Cette mobilité demande de l’organisation : on connaît les routes, les puits, les chefs de village chez qui l’on est accueilli.",
+              "Pourtant, la vie des éleveurs change. Les sécheresses ont décimé des troupeaux, et beaucoup de jeunes quittent le Ferlo pour chercher du travail à Dakar, à Touba ou à l’étranger : c’est l’**exode rural**. Les écoles sont éloignées, les enfants des campements ont du mal à les fréquenter régulièrement, et les services de santé sont rares. Des **écoles mobiles**, des **postes de santé** et des téléphones portables améliorent peu à peu la situation."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Les peuples du Ferlo",
+        "enonce": "Cite le peuple majoritaire du Ferlo, sa langue, son activité principale, et deux autres groupes présents.",
+        "corrige_etapes": [
+          "Le peuple majoritaire est celui des Peuls, qui parlent le pulaar et sont avant tout des éleveurs.",
+          "On trouve aussi des Wolofs au sud-ouest, des Maures au nord et des Toucouleurs près du fleuve.",
+          "Ces groupes échangent le lait, la viande et les céréales."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Calculer une densité",
+        "enonce": "Une zone du Ferlo de 8 000 km² compte 64 000 habitants. Calcule sa densité.",
+        "corrige_etapes": [
+          "On écrit la formule : densité = nombre d’habitants ÷ superficie.",
+          "On calcule : $64\\,000 \\div 8\\,000 = 8$.",
+          "La densité est de 8 habitants par km², ce qui est très faible."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Le wouro",
+        "enonce": "Qu’est-ce qu’un wouro ? Décris-le en trois phrases : qui y vit, de quoi est-il fait, où est-il installé ?",
+        "corrige_etapes": [
+          "Un wouro est un campement familial d’éleveurs, qui rassemble une famille élargie et son troupeau.",
+          "Il est fait de cases de branchages, de paille ou de bâches faciles à démonter, avec des parcs à bétail.",
+          "Il est installé près d’une mare ou d’un forage, car la famille a besoin d’eau pour elle et pour ses bêtes."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Comparer trois densités",
+        "enonce": "Ferlo : 12 hab./km². Bassin arachidier : 120 hab./km². Dakar : 7 000 hab./km². 1) Combien de fois le Bassin est-il plus dense que le Ferlo ? 2) Et Dakar par rapport au Bassin ? 3) Quelle explication donnes-tu ?",
+        "corrige_etapes": [
+          "1) $120 \\div 12 = 10$ : le Bassin est dix fois plus dense que le Ferlo.",
+          "2) $7\\,000 \\div 120 \\approx 58$ : Dakar est près de 58 fois plus dense que le Bassin.",
+          "3) La densité dépend de l’eau, des terres cultivables, des emplois et des services : très faible au Ferlo (aride), moyenne au Bassin (agricole), très forte à Dakar (capitale et port)."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Un défi pour les familles",
+        "enonce": "Pourquoi la vie est-elle difficile pour les familles d’éleveurs du Ferlo ? Cite deux difficultés et propose une solution pour chacune.",
+        "corrige_etapes": [
+          "Les écoles sont éloignées des campements : solution, développer des écoles mobiles ou rapprocher des internats.",
+          "Les services de santé sont rares : solution, installer des postes de santé et des équipes mobiles de vaccination.",
+          "Les sécheresses fragilisent les troupeaux : solution, construire des forages, stocker du fourrage et assurer le bétail."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : la population du Ferlo",
+        "enonce": "Sujet : a) Pourquoi le Ferlo est-il très peu peuplé ? b) Quel est le peuple majoritaire ? c) Décris l’habitat des éleveurs. d) Que signifie « population mobile » ?",
+        "corrige_etapes": [
+          "a) Le climat est sec, les sols pauvres, l’eau rare et les services peu nombreux : l’espace ne peut nourrir que peu de personnes.",
+          "b) Les Peuls, éleveurs de zébus, parlant le pulaar.",
+          "c) Un habitat dispersé en campements familiaux, les wouro, près des mares et des forages, avec des cases légères et des parcs à bétail.",
+          "d) Cela veut dire que les familles se déplacent selon les saisons pour trouver de l’herbe et de l’eau pour leurs troupeaux."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "La densité du Ferlo est :",
+        "options": [
+          "inférieure à 15 hab./km²",
+          "supérieure à 7 000 hab./km²",
+          "de 1 000 hab./km²",
+          "nulle"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est un espace presque vide."
+      },
+      {
+        "question": "Le peuple majoritaire du Ferlo est :",
+        "options": [
+          "les Peuls",
+          "les Diolas",
+          "les Bassaris",
+          "les Lébous"
+        ],
+        "correctIndex": 0,
+        "explanation": "Éleveurs de zébus."
+      },
+      {
+        "question": "La langue des Peuls est :",
+        "options": [
+          "le pulaar",
+          "le français",
+          "le sérère",
+          "le diola"
+        ],
+        "correctIndex": 0,
+        "explanation": "On l’appelle aussi fulfulde."
+      },
+      {
+        "question": "Un wouro est :",
+        "options": [
+          "un campement familial",
+          "une ville",
+          "un puits",
+          "un fleuve"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il est installé près d’une mare ou d’un forage."
+      },
+      {
+        "question": "L’habitat du Ferlo est :",
+        "options": [
+          "dispersé",
+          "très concentré",
+          "en gratte-ciel",
+          "sous terre"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les campements sont éloignés."
+      },
+      {
+        "question": "120 000 hab. sur 10 000 km² donnent :",
+        "options": [
+          "12 hab./km²",
+          "120 hab./km²",
+          "1 200 hab./km²",
+          "1,2 hab./km²"
+        ],
+        "correctIndex": 0,
+        "explanation": "$120\\,000 \\div 10\\,000 = 12$."
+      },
+      {
+        "question": "Les femmes éleveuses s’occupent surtout :",
+        "options": [
+          "du lait et de la vente au marché",
+          "de la pêche",
+          "de la mine",
+          "du port"
+        ],
+        "correctIndex": 0,
+        "explanation": "Beurre, lait caillé."
+      },
+      {
+        "question": "Le troupeau est aussi :",
+        "options": [
+          "une épargne",
+          "un impôt",
+          "un danger",
+          "une rivière"
+        ],
+        "correctIndex": 0,
+        "explanation": "On le vend en cas de besoin."
+      },
+      {
+        "question": "Beaucoup de jeunes quittent le Ferlo pour :",
+        "options": [
+          "trouver du travail en ville",
+          "devenir mineurs",
+          "cultiver du riz",
+          "pêcher en mer"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est l’exode rural."
+      },
+      {
+        "question": "Une école mobile est :",
+        "options": [
+          "une école qui suit les familles d’éleveurs",
+          "un bateau",
+          "un avion",
+          "un camion de riz"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle s’adapte à la mobilité."
+      },
+      {
+        "question": "Les Maures du Ferlo vivent surtout :",
+        "options": [
+          "au nord",
+          "au sud-est",
+          "sur la côte",
+          "en Casamance"
+        ],
+        "correctIndex": 0,
+        "explanation": "Près de la Mauritanie."
+      }
+    ],
+    "fiche_memo": [
+      "Densité du Ferlo : moins de 15 hab./km² (Sénégal : environ 90 ; Dakar : plus de 7 000).",
+      "Peuple majoritaire : les Peuls, éleveurs, langue pulaar ; aussi Wolofs, Maures, Toucouleurs.",
+      "Habitat dispersé : le wouro, campement familial près des mares et des forages.",
+      "Les villages permanents se développent autour des forages.",
+      "Hommes, femmes, enfants et anciens se partagent les tâches autour du troupeau.",
+      "Mobilité : transhumance, puis exode des jeunes vers les villes."
+    ],
+    "lexique": [
+      {
+        "terme": "Densité",
+        "definition": "Nombre moyen d’habitants par km²."
+      },
+      {
+        "terme": "Peul",
+        "definition": "Peuple d’éleveurs du Sahel, qui parle le pulaar."
+      },
+      {
+        "terme": "Wouro",
+        "definition": "Campement familial d’éleveurs."
+      },
+      {
+        "terme": "Pulaaku",
+        "definition": "Ensemble des valeurs peules : dignité, réserve, courage."
+      },
+      {
+        "terme": "Habitat dispersé",
+        "definition": "Maisons éloignées les unes des autres."
+      },
+      {
+        "terme": "Sédentarisation",
+        "definition": "Installation durable d’une population mobile."
+      },
+      {
+        "terme": "Exode rural",
+        "definition": "Départ des campagnes vers les villes."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Chiffre",
+        "front": "Quelle est la densité du Ferlo ?",
+        "back": "Moins de 15 habitants par km²."
+      },
+      {
+        "tag": "Peuple",
+        "front": "Quel peuple est majoritaire au Ferlo ?",
+        "back": "Les Peuls, éleveurs qui parlent le pulaar."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un wouro ?",
+        "back": "Un campement familial d’éleveurs."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que l’habitat dispersé ?",
+        "back": "Des habitations éloignées les unes des autres."
+      },
+      {
+        "tag": "Rôle",
+        "front": "Que font les femmes dans une famille d’éleveurs ?",
+        "back": "Elles traient, transforment et vendent le lait."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que la sédentarisation ?",
+        "back": "L’installation durable d’une population autrefois mobile."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 3 : Le Ferlo",
+    "resume_court": "Expliquer pourquoi le Ferlo est très peu peuplé, calculer et comparer des densités, présenter les peuples éleveurs et leur habitat dispersé en campements, et décrire la mobilité des familles avec les troupeaux.",
+    "schemas": [
+      {
+        "id": "6g-17-population",
+        "titre": "La population du Ferlo",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la population du Ferlo : faible densité inférieure à 15 habitants par km², peuple peul d’éleveurs, Wolofs et Maures, habitat dispersé en campements familiaux appelés wouro, mobilité des familles avec les troupeaux, exode des jeunes vers les villes\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La population du Ferlo</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"130\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"127\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Très peu d’habitants</text><text x=\"127\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">moins de 15 hab./km²</text><text x=\"127\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Dakar : plus de 7 000</text><text x=\"127\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Sénégal : environ 90</text><text x=\"127\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">un espace presque vide</text>\n  <rect x=\"253\" y=\"40\" width=\"215\" height=\"130\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Un peuple d’éleveurs</text><text x=\"360\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Peuls : majorité (pulaar)</text><text x=\"360\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Wolofs au sud-ouest</text><text x=\"360\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Maures au nord</text><text x=\"360\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Toucouleurs sur le fleuve</text><text x=\"360\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">langue pulaar</text>\n  <rect x=\"486\" y=\"40\" width=\"214\" height=\"130\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"593\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Un habitat dispersé</text><text x=\"593\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">wouro : campement familial</text><text x=\"593\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">cases de paille ou de bâche</text><text x=\"593\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">parcs à bétail</text><text x=\"593\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">près des mares et des forages</text><text x=\"593\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">villages permanents plus rares</text>\n  <rect x=\"20\" y=\"186\" width=\"330\" height=\"62\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"185\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Densité = habitants ÷ superficie</text><text x=\"185\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">120 000 hab. ÷ 10 000 km² = 12 hab./km²</text>\n  <rect x=\"370\" y=\"186\" width=\"330\" height=\"62\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"535\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Mobilité</text><text x=\"535\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">transhumance, puis exode des jeunes vers les villes</text>\n  <rect x=\"20\" y=\"264\" width=\"680\" height=\"52\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"286\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Valeurs peules : réserve, courage, respect des anciens, attachement au troupeau</text><text x=\"360\" y=\"304\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">le troupeau est une richesse, un signe de prestige et une épargne</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Le Ferlo est très peu peuplé : moins de 15 habitants par km²."
+          },
+          {
+            "num": 2,
+            "label": "La population est surtout peule, avec des Wolofs, des Maures et des Toucouleurs."
+          },
+          {
+            "num": 3,
+            "label": "L’habitat est dispersé en campements familiaux (wouro), près des mares et des forages."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-geo-18-ferlo-espace",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 18,
+    "titre_chapitre": "L’organisation de l’espace",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Expliquer pourquoi les forages structurent l’espace.",
+      "Décrire un village de forage et son terroir pastoral.",
+      "Citer les marchés à bétail et leur rôle.",
+      "Comprendre le rôle des pistes et des couloirs de transhumance."
+    ],
+    "prerequis": [
+      "Connaître le milieu physique et la population du Ferlo.",
+      "Savoir lire un schéma d’espace."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Les villages du Ferlo se regroupent surtout autour :",
+        "options": [
+          "des forages",
+          "des ports",
+          "des mines",
+          "des volcans"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’eau commande l’organisation."
+      },
+      {
+        "question": "Dahra est connue pour son :",
+        "options": [
+          "marché à bétail",
+          "port de pêche",
+          "aéroport international",
+          "barrage"
+        ],
+        "correctIndex": 0,
+        "explanation": "On y vend des moutons, des bœufs et des chèvres."
+      },
+      {
+        "question": "Un couloir de transhumance est :",
+        "options": [
+          "une piste suivie par les troupeaux",
+          "un fleuve",
+          "une autoroute",
+          "un tunnel"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il relie le Ferlo aux espaces voisins."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Le forage, centre de la vie",
+        "introduction": [
+          "Dans le Bassin arachidier, l’espace s’organise autour du village et des champs ; à Dakar, autour du centre-ville et des transports. Dans le Ferlo, c’est autour de l’eau que tout s’organise : où il y a un forage, il y a des hommes et des troupeaux ; là où il n’y en a pas, il reste la brousse."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Le forage et le village qui l’entoure",
+            "contenu": [
+              "Dès les années 1950, l’État a creusé des **forages** dans le Ferlo pour que les éleveurs puissent boire et abreuver leurs animaux toute l’année. Un forage est un puits profond, équipé d’une pompe, qui puise l’eau de la nappe souterraine et la déverse dans des abreuvoirs et des réservoirs. Autour de chaque forage s’est formé un **village de forage**, avec des maisons, une mosquée, parfois une école, une boutique et un petit marché.",
+              "Le forage fonctionne comme un aimant. Les familles s’installent à proximité, et les troupeaux viennent boire chaque jour ou tous les deux jours. Un forage est géré par un **comité de gestion** d’éleveurs, qui collecte une petite somme pour payer le carburant ou l’entretien de la pompe et règle l’accès à l’eau. L’eau n’est donc plus gratuite, mais elle est disponible toute l’année, ce qui a changé la vie de milliers de familles, surtout celle des femmes, qui n’ont plus à parcourir de longues distances pour aller chercher l’eau."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les pâturages autour du forage",
+            "contenu": [
+              "Autour du village de forage s’étend la **zone de pâturage** : une aire circulaire d’environ une quinzaine de kilomètres de rayon, dans laquelle les bêtes viennent brouter pendant la journée, avant de revenir boire. Au-delà, l’herbe est hors de portée du forage : les troupeaux ne peuvent pas aller si loin et revenir dans la même journée.",
+              "Cette organisation a un effet important sur l’espace. Près du forage, l’herbe est broutée en permanence et le sol est piétiné : le sol s’appauvrit. Loin du forage, les pâturages restent intacts. Pour éviter la concentration des animaux, on a divisé le Ferlo en **unités pastorales**, des territoires organisés autour d’un forage et gérés par ses usagers."
+            ],
+            "attention": "Méthode et pièges fréquents : dans un calcul de consommation, multiplie le nombre d’animaux par la quantité d’eau par animal, puis par le nombre de jours ; indique toujours l’unité (litres ou m³). Ne confonds pas un forage (puits profond avec pompe) avec une mare (eau de pluie temporaire) ni avec un puits traditionnel.",
+            "exemples_resolus": [
+              {
+                "titre": "Calculer la consommation d’eau d’un troupeau",
+                "enonce": "Un zébu boit environ 30 litres d’eau par jour. Un troupeau compte 400 zébus. Quelle quantité d’eau faut-il par jour ? Et par semaine ?",
+                "etapes": [
+                  "Par jour : $400 \\times 30 = 12\\,000$ litres.",
+                  "Par semaine : $12\\,000 \\times 7 = 84\\,000$ litres."
+                ],
+                "conclusion": "Ce troupeau consomme 12 000 litres par jour et 84 000 litres par semaine, soit 84 m³ : on comprend pourquoi un forage puissant est nécessaire."
+              }
+            ]
+          },
+          {
+            "numero": "1.3",
+            "titre": "Les autres éléments de l’espace pastoral",
+            "contenu": [
+              "À côté des forages, d’autres éléments structurent l’espace. Les **mares** temporaires attirent les troupeaux pendant l’hivernage et permettent de laisser reposer les pâturages proches des forages. Des **puits traditionnels**, creusés à la main, complètent parfois le réseau, mais ils sont peu profonds et tarissent en saison sèche. Des **parcs à bétail**, enclos d’épines ou de bois, protègent les animaux la nuit.",
+              "Pour protéger la brousse, l’État a aménagé des **pare-feux**, larges bandes dégagées de toute herbe, qui empêchent les feux de brousse de se propager d’une zone à l’autre. Il existe aussi des **réserves sylvo-pastorales**, où l’exploitation est limitée afin de protéger les arbres et la faune. Ces aménagements montrent que l’organisation de l’espace ne se résume pas à placer des points d’eau : il faut aussi gérer les pâturages, les arbres et les risques."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6g-18-espace"
+        ]
+      },
+      {
+        "titre": "Marchés, routes et couloirs",
+        "introduction": [
+          "Même dans un espace aussi vaste, les lieux sont reliés. Le bétail doit être vendu, les familles ont besoin d’approvisionnement, et les troupeaux se déplacent. Les marchés, les routes et les couloirs de transhumance tissent ce réseau."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Les marchés à bétail",
+            "contenu": [
+              "Les **marchés hebdomadaires**, ou loumas, sont les principaux lieux d’échange du Ferlo. Les plus célèbres sont ceux de **Dahra Djoloff**, de **Linguère** et de **Barkédji**, spécialisés dans le **commerce du bétail**. Chaque semaine, des centaines de bêtes y sont vendues : zébus, moutons, chèvres. Des éleveurs, des intermédiaires et des acheteurs venus de Dakar, de Touba et d’autres villes s’y retrouvent.",
+              "Les périodes de grandes fêtes, comme la **Tabaski**, voient la demande de moutons exploser. Des camions chargés d’animaux partent alors chaque jour vers Dakar et les grandes villes. Les marchés apportent aux éleveurs un revenu, mais aussi des produits nécessaires : mil, riz, sucre, thé, tissus, outils, médicaments."
+            ],
+            "tableau": {
+              "titre": "Les marchés à bétail du Ferlo",
+              "headers": [
+                "Marché",
+                "Situation",
+                "Spécialité"
+              ],
+              "rows": [
+                [
+                  "Dahra Djoloff",
+                  "Ouest du Ferlo",
+                  "Grand marché de bétail, moutons et zébus"
+                ],
+                [
+                  "Linguère",
+                  "Centre du Ferlo",
+                  "Marché du chef-lieu, carrefour de pistes"
+                ],
+                [
+                  "Barkédji",
+                  "Près de la grande mare",
+                  "Marché des éleveurs et des collecteurs de lait"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Les voies de communication",
+            "contenu": [
+              "Le Ferlo est desservi par un réseau routier modeste. Quelques **routes goudronnées** relient Linguère à Dahra, à Louga et à Matam. La plupart des liaisons se font par des **pistes** de sable, difficiles en hivernage, quand la pluie les détrempe, et en saison sèche, quand le sable les rend impraticables aux véhicules ordinaires. Beaucoup d’éleveurs utilisent des charrettes à âne, des motos ou des camions-brousse.",
+              "Aux voies des hommes s’ajoutent les **couloirs de transhumance**, des pistes traditionnelles suivies par les troupeaux, qui mènent aux zones de pâturage du sud et aux points d’eau. Elles sont reconnues par les autorités et doivent rester libres, car les fermer prive les éleveurs de leurs déplacements. Quand un champ est installé sur un couloir, des conflits éclatent entre cultivateurs et éleveurs : l’aménagement du territoire doit en tenir compte."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Le rôle du forage",
+        "enonce": "Explique en trois phrases pourquoi les villages se sont installés autour des forages.",
+        "corrige_etapes": [
+          "Dans le Ferlo, l’eau de surface manque presque toute l’année, et seules les mares donnent de l’eau pendant l’hivernage.",
+          "Les forages fournissent de l’eau toute l’année pour les hommes et les troupeaux, donc les familles s’y installent.",
+          "Autour d’eux se développent des villages avec une école, une mosquée, des boutiques et un marché."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Marchés à bétail",
+        "enonce": "Cite deux marchés à bétail du Ferlo et trois produits que les éleveurs y achètent.",
+        "corrige_etapes": [
+          "Dahra Djoloff, Linguère ou Barkédji.",
+          "Les éleveurs y achètent du mil, du riz et du sucre ; on y trouve aussi du thé, des tissus et des outils.",
+          "Ils y vendent leurs zébus, moutons et chèvres à des acheteurs venus des grandes villes."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Pistes et routes",
+        "enonce": "Pourquoi les pistes sont-elles difficiles à utiliser en hivernage ? Quel moyen de transport les éleveurs utilisent-ils souvent ?",
+        "corrige_etapes": [
+          "La pluie rend le sol boueux ou crée des mares sur les pistes, et les véhicules s’enlisent.",
+          "Les éleveurs utilisent souvent des charrettes à âne, des motos et des camions-brousse.",
+          "Les routes goudronnées sont rares et ne desservent que quelques axes."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Consommation d’un troupeau",
+        "enonce": "Un troupeau de 500 zébus boit chacun 30 litres par jour. 1) Quelle quantité d’eau en un jour ? 2) Un forage donne 20 000 litres par jour : suffit-il ? 3) Quelle solution si ce n’est pas le cas ?",
+        "corrige_etapes": [
+          "1) $500 \\times 30 = 15\\,000$ litres par jour.",
+          "2) Oui, car 15 000 litres sont moins que 20 000 litres ; il reste 5 000 litres pour les hommes et les autres animaux.",
+          "3) Si le troupeau augmente, il faudra plusieurs forages, réduire le nombre d’animaux ou organiser les tours de passage."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Les couloirs de transhumance",
+        "enonce": "Un cultivateur installe un champ sur un couloir de transhumance. 1) Quel risque ? 2) Qui peut intervenir ? 3) Quelle solution pour que chacun puisse travailler ?",
+        "corrige_etapes": [
+          "1) Les troupeaux passent dans le champ et détruisent les cultures ; des conflits éclatent entre cultivateurs et éleveurs.",
+          "2) Les chefs de village, les autorités locales et les services de l’élevage et de l’agriculture.",
+          "3) Délimiter clairement les couloirs, installer des bornes et déplacer les champs, pour que les troupeaux et les cultures cohabitent."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : l’organisation de l’espace du Ferlo",
+        "enonce": "Sujet : a) Pourquoi l’eau organise-t-elle l’espace du Ferlo ? b) Décris un village de forage. c) Cite deux marchés à bétail. d) À quoi servent les couloirs de transhumance ?",
+        "corrige_etapes": [
+          "a) L’eau est rare ; les familles et les troupeaux doivent rester à proximité des forages et des mares.",
+          "b) Un village de forage rassemble des maisons, une mosquée, parfois une école et un marché autour d’un puits profond équipé d’une pompe.",
+          "c) Dahra Djoloff et Linguère (ou Barkédji).",
+          "d) Ils permettent aux troupeaux de se déplacer vers les pâturages et les points d’eau d’autres régions selon les saisons."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Les villages du Ferlo se regroupent autour :",
+        "options": [
+          "des forages",
+          "des mines",
+          "des ports",
+          "des aéroports"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’eau est le facteur clé."
+      },
+      {
+        "question": "Un forage est géré par :",
+        "options": [
+          "un comité d’éleveurs",
+          "un ministre seul",
+          "un pêcheur",
+          "un touriste"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le comité collecte une petite somme."
+      },
+      {
+        "question": "Une unité pastorale est :",
+        "options": [
+          "un territoire organisé autour d’un forage",
+          "un type de bateau",
+          "une usine",
+          "une école"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle est gérée par ses usagers."
+      },
+      {
+        "question": "Dahra Djoloff est célèbre pour :",
+        "options": [
+          "son marché à bétail",
+          "son volcan",
+          "son port",
+          "son aéroport"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un des plus grands marchés de bétail."
+      },
+      {
+        "question": "La Tabaski fait augmenter la demande de :",
+        "options": [
+          "moutons",
+          "poissons",
+          "diamants",
+          "tracteurs"
+        ],
+        "correctIndex": 0,
+        "explanation": "On sacrifie des moutons."
+      },
+      {
+        "question": "Les pistes sont difficiles en hivernage à cause :",
+        "options": [
+          "de la boue",
+          "de la neige",
+          "du verglas",
+          "des dunes de glace"
+        ],
+        "correctIndex": 0,
+        "explanation": "La pluie les détrempe."
+      },
+      {
+        "question": "Un couloir de transhumance est :",
+        "options": [
+          "une piste suivie par les troupeaux",
+          "une autoroute",
+          "un fleuve",
+          "un tunnel"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les autorités doivent le protéger."
+      },
+      {
+        "question": "Un zébu boit environ par jour :",
+        "options": [
+          "30 litres",
+          "3 millilitres",
+          "3 000 litres",
+          "1 goutte"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un troupeau a besoin de beaucoup d’eau."
+      },
+      {
+        "question": "Autour d’un forage, le sol est souvent :",
+        "options": [
+          "piétiné et appauvri",
+          "très riche",
+          "recouvert de glace",
+          "inondé en permanence"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les troupeaux y reviennent chaque jour."
+      },
+      {
+        "question": "Les marchés sont aussi un lieu :",
+        "options": [
+          "d’achat de mil, riz et sucre",
+          "de pêche",
+          "d’extraction de pétrole",
+          "de ski"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les éleveurs s’y approvisionnent."
+      },
+      {
+        "question": "Les routes goudronnées du Ferlo sont :",
+        "options": [
+          "rares",
+          "innombrables",
+          "inexistantes partout",
+          "des autoroutes à péage"
+        ],
+        "correctIndex": 0,
+        "explanation": "Quelques axes seulement."
+      }
+    ],
+    "fiche_memo": [
+      "Le forage structure l’espace : village, campements et pâturages s’organisent autour de lui.",
+      "Une zone de pâturage s’étend sur une quinzaine de kilomètres autour d’un forage.",
+      "Les unités pastorales sont des territoires gérés autour d’un forage par un comité d’éleveurs.",
+      "Marchés à bétail : Dahra Djoloff, Linguère, Barkédji ; ventes vers Dakar, Touba.",
+      "Routes rares, pistes difficiles en hivernage ; charrettes, motos, camions-brousse.",
+      "Les couloirs de transhumance doivent rester libres pour les troupeaux."
+    ],
+    "lexique": [
+      {
+        "terme": "Forage",
+        "definition": "Puits profond équipé d’une pompe."
+      },
+      {
+        "terme": "Village de forage",
+        "definition": "Village né autour d’un point d’eau aménagé."
+      },
+      {
+        "terme": "Unité pastorale",
+        "definition": "Territoire d’élevage organisé autour d’un forage."
+      },
+      {
+        "terme": "Louma",
+        "definition": "Marché hebdomadaire rural."
+      },
+      {
+        "terme": "Couloir de transhumance",
+        "definition": "Piste réservée au passage des troupeaux."
+      },
+      {
+        "terme": "Abreuvoir",
+        "definition": "Bassin où boivent les animaux."
+      },
+      {
+        "terme": "Tabaski",
+        "definition": "Fête musulmane du sacrifice du mouton."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Cause",
+        "front": "Pourquoi les villages sont-ils autour des forages ?",
+        "back": "Parce que l’eau est rare et indispensable aux hommes et aux troupeaux."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’une unité pastorale ?",
+        "back": "Un territoire d’élevage organisé autour d’un forage."
+      },
+      {
+        "tag": "Lieu",
+        "front": "Quel marché de bétail est célèbre dans l’ouest du Ferlo ?",
+        "back": "Dahra Djoloff."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un couloir de transhumance ?",
+        "back": "Une piste suivie par les troupeaux entre pâturages et points d’eau."
+      },
+      {
+        "tag": "Fête",
+        "front": "Quelle fête fait monter la demande de moutons ?",
+        "back": "La Tabaski."
+      },
+      {
+        "tag": "Calcul",
+        "front": "Comment calcule-t-on la consommation d’eau d’un troupeau ?",
+        "back": "Nombre d’animaux × litres par animal × nombre de jours."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 3 : Le Ferlo",
+    "resume_court": "Expliquer comment les forages organisent l’espace du Ferlo (villages, campements, pâturages), citer les marchés à bétail et les voies de communication, et comprendre le rôle des couloirs de transhumance.",
+    "schemas": [
+      {
+        "id": "6g-18-espace",
+        "titre": "L’espace du Ferlo autour d’un forage",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de l’organisation de l’espace du Ferlo autour d’un forage : village de forage au centre, zone de pâturage tout autour avec des campements, parc à bétail, couloirs de passage des troupeaux, marché hebdomadaire et route vers la ville\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">L’eau commande l’organisation de l’espace</text>\n  <rect x=\"20\" y=\"40\" width=\"400\" height=\"200\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"50\" y=\"56\" width=\"340\" height=\"168\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/>\n  <rect x=\"130\" y=\"80\" width=\"180\" height=\"122\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <rect x=\"190\" y=\"110\" width=\"60\" height=\"52\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"220\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Forage</text><text x=\"220\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">et pompe</text>\n  <text x=\"220\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Village de forage</text><text x=\"220\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">école, mosquée, marché</text>\n  <text x=\"90\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Campements</text><text x=\"90\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">(wouro)</text>\n  <text x=\"350\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Zone de</text><text x=\"350\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">pâturage</text><text x=\"350\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">rayon de</text><text x=\"350\" y=\"178\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">quelques km</text>\n  <text x=\"220\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">Parcs à bétail</text>\n  <text x=\"220\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">Brousse : hors de portée du forage</text>\n  <rect x=\"440\" y=\"40\" width=\"260\" height=\"94\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"570\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Marchés à bétail</text><text x=\"570\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Dahra, Linguère, Barkédji</text><text x=\"570\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">un jour fixe par semaine</text><text x=\"570\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">vente vers Dakar et Touba</text>\n  <rect x=\"440\" y=\"146\" width=\"260\" height=\"94\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"570\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Routes et pistes</text><text x=\"570\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">relient forages et marchés</text><text x=\"570\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">couloirs de transhumance</text><text x=\"570\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">vers le Bassin et la vallée</text>\n  <rect x=\"20\" y=\"256\" width=\"680\" height=\"60\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Un forage rend vivable un rayon de quelques kilomètres autour de lui</text><text x=\"360\" y=\"298\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">plus il y a de forages, plus l’espace est occupé, mais plus les pâturages proches s’épuisent</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Au centre, le forage et le village ; autour, les campements et les pâturages."
+          },
+          {
+            "num": 2,
+            "label": "Les marchés à bétail (Dahra, Linguère, Barkédji) relient le Ferlo aux grandes villes."
+          },
+          {
+            "num": 3,
+            "label": "Les pistes et les couloirs de transhumance relient les forages et les espaces voisins."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-geo-19-ferlo-pastorale",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 19,
+    "titre_chapitre": "L’activité pastorale",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Définir l’élevage extensif et citer les principaux animaux.",
+      "Décrire le calendrier de la transhumance.",
+      "Citer les produits de l’élevage et leurs usages.",
+      "Expliquer comment le bétail est vendu et transformé."
+    ],
+    "prerequis": [
+      "Connaître l’organisation de l’espace du Ferlo.",
+      "Savoir faire des multiplications."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "L’élevage extensif est un élevage :",
+        "options": [
+          "en liberté sur de grands espaces",
+          "en bergerie fermée",
+          "dans des cages",
+          "en ville"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les animaux se nourrissent en brousse."
+      },
+      {
+        "question": "Le zébu gobra est :",
+        "options": [
+          "une race de bovins du Sénégal",
+          "un poisson",
+          "un oiseau",
+          "une plante"
+        ],
+        "correctIndex": 0,
+        "explanation": "On l’élève dans le Ferlo."
+      },
+      {
+        "question": "La transhumance est :",
+        "options": [
+          "un déplacement saisonnier des troupeaux",
+          "une fête",
+          "une maladie",
+          "un instrument"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle suit l’herbe et l’eau."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "L’élevage extensif",
+        "introduction": [
+          "L’élevage est l’activité économique principale du Ferlo, au point qu’on parle de « zone sylvo-pastorale ». Il fait vivre la plupart des familles et fournit une grande part de la viande et du lait consommés au Sénégal."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Des troupeaux en liberté",
+            "contenu": [
+              "L’élevage du Ferlo est dit **extensif** : les animaux se nourrissent en liberté sur de très grands espaces, sans bâtiments ni aliments achetés. Chaque famille possède un troupeau, qui peut compter des dizaines de têtes. On y élève surtout des **zébus gobra**, des bovins à bosse résistants à la chaleur et à la soif, des **moutons** (dont de belles races comme le peul-peul et le touabire), des **chèvres**, ainsi que des **ânes** pour le transport, des **chevaux** et des **chameaux**.",
+              "Le Ferlo est l’un des principaux réservoirs de bétail du Sénégal. Les animaux ne sont pas élevés d’abord pour leur viande, mais comme une **richesse** : un troupeau nombreux est une épargne et un signe de prestige. On vend des bêtes quand on a besoin d’argent, mais on les garde longtemps. Cet élevage s’oppose à l’élevage **intensif**, où les animaux sont nourris et soignés en bergerie pour produire beaucoup de lait ou de viande sur peu d’espace."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "La transhumance : suivre l’herbe et l’eau",
+            "contenu": [
+              "Pendant l’**hivernage**, de juillet à octobre, l’herbe est verte et les mares sont pleines : les troupeaux restent dans le Ferlo et s’éloignent des forages, ce qui laisse reposer les pâturages proches. À la fin de la saison des pluies, l’herbe sèche et les mares se vident. En **saison sèche**, de novembre à juin, les troupeaux se concentrent autour des forages, ou bien partent en **transhumance**.",
+              "La transhumance est un déplacement saisonnier du bétail, qui suit des itinéraires précis. Les éleveurs conduisent leurs bêtes vers le **sud**, dans le Bassin arachidier et le Sine-Saloum, où les champs récoltés offrent des fanes et des chaumes, ou vers la **vallée du fleuve Sénégal**, où l’eau est disponible. Ils reviennent au début de l’hivernage. Les voyages durent plusieurs semaines et demandent une grande connaissance du terrain. Cette pratique ancienne permet d’utiliser au mieux l’herbe de régions très différentes."
+            ],
+            "attention": "Méthode et pièges fréquents : distingue bien élevage extensif (en liberté) et intensif (en bergerie), nomade (toujours en mouvement) et transhumant (aller-retour entre des lieux fixes). Dans un calcul de revenu, calcule chaque catégorie d’animaux séparément, puis additionne. Ne confonds pas le revenu (ce que l’on gagne) avec le bénéfice (revenu moins les dépenses).",
+            "exemples_resolus": [
+              {
+                "titre": "Calculer le revenu d’une vente de bétail",
+                "enonce": "Un éleveur vend 6 zébus à 250 000 FCFA l’un et 20 moutons à 80 000 FCFA l’un. Quel est son revenu total ?",
+                "etapes": [
+                  "Zébus : $6 \\times 250\\,000 = 1\\,500\\,000$ FCFA.",
+                  "Moutons : $20 \\times 80\\,000 = 1\\,600\\,000$ FCFA.",
+                  "Total : $1\\,500\\,000 + 1\\,600\\,000 = 3\\,100\\,000$ FCFA."
+                ],
+                "conclusion": "Le revenu total de la vente est de 3 100 000 FCFA, qui doit faire vivre la famille pendant plusieurs mois et servir à acheter du fourrage et des médicaments."
+              }
+            ]
+          },
+          {
+            "numero": "1.3",
+            "titre": "Le savoir-faire des éleveurs",
+            "contenu": [
+              "Conduire un troupeau en brousse demande beaucoup de connaissances. Le berger sait reconnaître chaque animal de loin, repérer les herbes qui nourrissent le mieux, deviner où il a plu et prévoir les dangers : lions et hyènes autrefois, vols de bétail, feux de brousse. Il connaît les puits, les mares et les chefs de village sur son chemin, et il transmet ce savoir à ses fils.",
+              "Beaucoup de bêtes sont marquées au fer ou à l’oreille pour que chaque famille reconnaisse les siennes. Les éleveurs s’organisent aussi en **groupements** et en associations pour défendre leurs intérêts, acheter du fourrage à meilleur prix ou négocier avec les commerçants. Ces savoirs et ces organisations sont une richesse du Ferlo, au même titre que son bétail."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6g-19-pastorale"
+        ]
+      },
+      {
+        "titre": "Les produits et leur commercialisation",
+        "introduction": [
+          "Un troupeau ne donne pas seulement de la viande. Il fournit de nombreux produits, qui font vivre toute une chaîne d’activités, des éleveurs aux commerçants et aux transformateurs."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Viande, lait, cuirs et gomme",
+            "contenu": [
+              "La **viande** est le produit principal : les bovins et les moutons sont vendus vivants aux marchés, puis abattus dans les villes. Le **lait** est utilisé par la famille et vendu : les femmes en font du beurre et du lait caillé, et des **laiteries** de Dahra ou de Richard-Toll collectent le lait frais pour en faire du lait pasteurisé, du yaourt ou du fromage. Les **cuirs et peaux** servent à fabriquer des chaussures, des sacs et des tambours. Le **fumier** fertilise les champs, et la **gomme arabique**, récoltée sur les acacias, est exportée.",
+              "Les produits de l’élevage rapportent des revenus à plusieurs groupes : éleveurs, bergers, femmes, collecteurs de lait, bouchers, tanneurs. Mais le paysan reçoit souvent la plus petite part du prix final, car des intermédiaires achètent les animaux au marché et les revendent plus cher à la ville."
+            ],
+            "tableau": {
+              "titre": "Les produits de l’élevage",
+              "headers": [
+                "Produit",
+                "Usage",
+                "Qui s’en occupe ?"
+              ],
+              "rows": [
+                [
+                  "Viande",
+                  "Consommation, vente aux marchés et abattoirs",
+                  "Éleveurs, intermédiaires, bouchers"
+                ],
+                [
+                  "Lait",
+                  "Beurre, lait caillé, laiterie",
+                  "Femmes, laiteries"
+                ],
+                [
+                  "Cuirs et peaux",
+                  "Chaussures, sacs, tambours",
+                  "Tanneurs, artisans"
+                ],
+                [
+                  "Fumier",
+                  "Fertilisation des champs",
+                  "Agriculteurs voisins"
+                ],
+                [
+                  "Gomme arabique",
+                  "Exportation, industrie",
+                  "Collecteurs, négociants"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Les soins, les marchés et les évolutions",
+            "contenu": [
+              "Pour que le troupeau reste en bonne santé, les éleveurs ont besoin de **vaccins**, de médicaments et de compléments alimentaires, surtout en saison sèche. Des agents vétérinaires organisent des campagnes de vaccination, mais les distances sont grandes. Beaucoup d’éleveurs apprennent à reconnaître les maladies et à utiliser des plantes médicinales.",
+              "L’élevage change peu à peu. Certains éleveurs améliorent la race de leurs bêtes, produisent du **fourrage**, installent de petites **fermes laitières** et vendent le lait directement aux laiteries. Le téléphone portable permet de connaître les prix des marchés et de contacter les acheteurs. Ces évolutions devraient augmenter les revenus et réduire la pression sur les pâturages, comme nous le verrons dans le dernier chapitre."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Extensif ou intensif",
+        "enonce": "Pour chaque phrase, dis s’il s’agit d’un élevage extensif ou intensif : a) des zébus broutent en brousse toute la journée ; b) des vaches sont nourries en étable avec des aliments achetés ; c) un berger conduit des moutons sur 15 km autour du forage.",
+        "corrige_etapes": [
+          "a) Extensif : les bêtes se nourrissent en liberté sur un grand espace.",
+          "b) Intensif : les animaux sont nourris en étable pour produire plus de lait sur peu d’espace.",
+          "c) Extensif : les moutons parcourent la brousse sous la garde d’un berger."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Produits de l’élevage",
+        "enonce": "Cite quatre produits de l’élevage du Ferlo et un usage pour chacun.",
+        "corrige_etapes": [
+          "La viande est vendue aux marchés et consommée dans les villes.",
+          "Le lait sert au beurre, au lait caillé et à la laiterie.",
+          "Les cuirs et peaux servent à fabriquer des chaussures et des sacs ; le fumier fertilise les champs."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "La transhumance",
+        "enonce": "Complète : en hivernage, les troupeaux … ; en saison sèche, ils se … autour des forages ou partent en … vers le sud ou la vallée.",
+        "corrige_etapes": [
+          "En hivernage, les troupeaux restent dans le Ferlo, car l’herbe est verte et les mares pleines.",
+          "En saison sèche, ils se concentrent autour des forages.",
+          "Ou bien ils partent en transhumance vers le Bassin arachidier ou la vallée du fleuve Sénégal."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Revenu d’un éleveur",
+        "enonce": "Un éleveur vend 4 zébus à 300 000 FCFA l’un et 15 chèvres à 40 000 FCFA l’une. 1) Calcule son revenu. 2) Il dépense 400 000 FCFA en vaccins, fourrage et transport : quel est son gain ? 3) Que conclus-tu ?",
+        "corrige_etapes": [
+          "1) Zébus : $4 \\times 300\\,000 = 1\\,200\\,000$ FCFA ; chèvres : $15 \\times 40\\,000 = 600\\,000$ FCFA ; total $1\\,800\\,000$ FCFA.",
+          "2) Gain : $1\\,800\\,000 - 400\\,000 = 1\\,400\\,000$ FCFA.",
+          "3) Le revenu dépend du nombre de bêtes vendues ; les dépenses de santé et d’alimentation sont importantes."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Production de lait",
+        "enonce": "Une famille possède 8 vaches laitières qui donnent chacune 3 litres de lait par jour. 1) Combien de litres par jour ? 2) Combien en 30 jours ? 3) Si le litre est vendu 400 FCFA, quel revenu mensuel ?",
+        "corrige_etapes": [
+          "1) $8 \\times 3 = 24$ litres par jour.",
+          "2) $24 \\times 30 = 720$ litres par mois.",
+          "3) $720 \\times 400 = 288\\,000$ FCFA par mois."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : l’activité pastorale du Ferlo",
+        "enonce": "Sujet : a) Définis l’élevage extensif. b) Cite trois animaux élevés dans le Ferlo. c) Explique la transhumance. d) Cite deux produits de l’élevage et deux acheteurs possibles.",
+        "corrige_etapes": [
+          "a) L’élevage extensif est un élevage où les animaux se nourrissent en liberté sur de grands espaces, sans bâtiments ni aliments achetés.",
+          "b) Le zébu gobra, le mouton et la chèvre (ou l’âne, le cheval, le chameau).",
+          "c) La transhumance est le déplacement saisonnier des troupeaux vers des pâturages et des points d’eau, par exemple vers le Bassin arachidier ou la vallée du fleuve Sénégal.",
+          "d) La viande et le lait ; les acheteurs sont des commerçants des grandes villes, des bouchers et des laiteries."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Dans l’élevage extensif, les animaux :",
+        "options": [
+          "paissent en liberté",
+          "vivent en cage",
+          "restent en bergerie",
+          "volent"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils broutent en brousse."
+      },
+      {
+        "question": "Le zébu gobra est :",
+        "options": [
+          "un bovin à bosse",
+          "un poisson",
+          "un oiseau",
+          "un insecte"
+        ],
+        "correctIndex": 0,
+        "explanation": "Résistant à la chaleur."
+      },
+      {
+        "question": "L’hivernage dure :",
+        "options": [
+          "de juillet à octobre",
+          "de décembre à mars",
+          "toute l’année",
+          "un jour"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’herbe est verte."
+      },
+      {
+        "question": "En saison sèche, les troupeaux :",
+        "options": [
+          "se concentrent autour des forages ou partent",
+          "dorment",
+          "migrent vers le Pôle Nord",
+          "se transforment en poissons"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’herbe est rare."
+      },
+      {
+        "question": "La transhumance est un déplacement :",
+        "options": [
+          "saisonnier",
+          "définitif",
+          "quotidien en ville",
+          "impossible"
+        ],
+        "correctIndex": 0,
+        "explanation": "Aller et retour."
+      },
+      {
+        "question": "Les troupeaux transhumants vont vers :",
+        "options": [
+          "le sud ou la vallée du fleuve",
+          "l’océan Pacifique",
+          "les glaciers",
+          "Paris"
+        ],
+        "correctIndex": 0,
+        "explanation": "Bassin arachidier, Sine-Saloum."
+      },
+      {
+        "question": "Le lait est collecté par :",
+        "options": [
+          "des laiteries",
+          "des mines",
+          "des aéroports",
+          "des ports"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dahra, Richard-Toll."
+      },
+      {
+        "question": "Les cuirs et peaux servent à fabriquer :",
+        "options": [
+          "chaussures et sacs",
+          "moteurs",
+          "ordinateurs",
+          "routes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Aussi des tambours."
+      },
+      {
+        "question": "La gomme arabique vient :",
+        "options": [
+          "de certains acacias",
+          "du coton",
+          "de l’arachide",
+          "de la mer"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle est exportée."
+      },
+      {
+        "question": "Le pic de demande de moutons est :",
+        "options": [
+          "la Tabaski",
+          "la saison des semis",
+          "le mois de février",
+          "le Nouvel An"
+        ],
+        "correctIndex": 0,
+        "explanation": "On sacrifie un mouton."
+      },
+      {
+        "question": "Un troupeau est aussi :",
+        "options": [
+          "une épargne",
+          "un impôt",
+          "une maladie",
+          "un fleuve"
+        ],
+        "correctIndex": 0,
+        "explanation": "On le vend en cas de besoin."
+      }
+    ],
+    "fiche_memo": [
+      "Élevage extensif : animaux en liberté sur de grands espaces ; zébus gobra, moutons, chèvres.",
+      "Hivernage (juillet–octobre) : herbe verte, mares pleines ; on reste dans le Ferlo.",
+      "Saison sèche : troupeaux près des forages ou transhumance vers le sud et la vallée.",
+      "Produits : viande, lait, cuirs et peaux, fumier, gomme arabique.",
+      "Commercialisation : marchés de Dahra et Linguère, camions vers Dakar, laiteries.",
+      "Évolutions : vaccination, fourrage, fermes laitières, téléphone portable."
+    ],
+    "lexique": [
+      {
+        "terme": "Élevage extensif",
+        "definition": "Élevage en liberté sur de grands espaces."
+      },
+      {
+        "terme": "Élevage intensif",
+        "definition": "Élevage en bergerie avec alimentation fournie."
+      },
+      {
+        "terme": "Transhumance",
+        "definition": "Déplacement saisonnier des troupeaux."
+      },
+      {
+        "terme": "Zébu gobra",
+        "definition": "Race de bovins à bosse du Sénégal."
+      },
+      {
+        "terme": "Laiterie",
+        "definition": "Usine qui collecte et transforme le lait."
+      },
+      {
+        "terme": "Cheptel",
+        "definition": "Ensemble des animaux d’élevage d’une région."
+      },
+      {
+        "terme": "Fourrage",
+        "definition": "Plantes données en nourriture aux animaux."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que l’élevage extensif ?",
+        "back": "Un élevage où les animaux paissent en liberté sur de grands espaces."
+      },
+      {
+        "tag": "Animal",
+        "front": "Quelle est la race de bovin du Ferlo ?",
+        "back": "Le zébu gobra."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que la transhumance ?",
+        "back": "Le déplacement saisonnier des troupeaux suivant l’herbe et l’eau."
+      },
+      {
+        "tag": "Produit",
+        "front": "Que produit-on à partir du lait ?",
+        "back": "Du beurre, du lait caillé, du yaourt."
+      },
+      {
+        "tag": "Fête",
+        "front": "Quelle fête augmente la demande de moutons ?",
+        "back": "La Tabaski."
+      },
+      {
+        "tag": "Calcul",
+        "front": "Comment calcule-t-on un revenu de vente ?",
+        "back": "Nombre de bêtes × prix, pour chaque catégorie, puis total."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 3 : Le Ferlo",
+    "resume_court": "Décrire l’élevage extensif du Ferlo (zébus gobra, moutons, chèvres), expliquer la transhumance au fil des saisons, présenter les produits de l’élevage et leur commercialisation, et calculer des revenus et des quantités de lait.",
+    "schemas": [
+      {
+        "id": "6g-19-pastorale",
+        "titre": "L’élevage extensif et la transhumance dans le Ferlo",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de l’activité pastorale du Ferlo : élevage extensif de zébus gobra, moutons et chèvres, calendrier de la transhumance entre hivernage et saison sèche, produits (viande, lait, cuirs, gomme arabique) et circuits de vente\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">L’élevage extensif du Ferlo</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"120\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"127\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les animaux</text><text x=\"127\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">zébus gobra</text><text x=\"127\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">moutons, chèvres</text><text x=\"127\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">ânes, chevaux, chameaux</text><text x=\"127\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">laissés en liberté en brousse</text>\n  <rect x=\"253\" y=\"40\" width=\"215\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les produits</text><text x=\"360\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">viande, lait, beurre</text><text x=\"360\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">cuirs et peaux</text><text x=\"360\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">fumier, gomme arabique</text><text x=\"360\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">bétail vendu vivant</text>\n  <rect x=\"486\" y=\"40\" width=\"214\" height=\"120\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"593\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">La vente</text><text x=\"593\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">marchés de Dahra, Linguère</text><text x=\"593\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">camions vers Dakar, Touba</text><text x=\"593\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">laiteries (Dahra, Richard-Toll)</text><text x=\"593\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">pic de demande : Tabaski</text>\n  <rect x=\"20\" y=\"178\" width=\"330\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"185\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Hivernage (juillet–octobre)</text><text x=\"185\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">herbe verte et mares : on reste dans le Ferlo</text><text x=\"185\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">les troupeaux s’éloignent des forages</text>\n  <rect x=\"370\" y=\"178\" width=\"330\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"535\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Saison sèche (novembre–juin)</text><text x=\"535\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">herbe rare : près des forages</text><text x=\"535\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">ou transhumance vers le sud et la vallée</text>\n  <rect x=\"20\" y=\"264\" width=\"680\" height=\"52\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"286\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Élevage extensif = peu de travail par bête, beaucoup d’espace, peu de soins</text><text x=\"360\" y=\"304\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">il s’oppose à l’élevage intensif, où les animaux sont nourris et logés en bergerie</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Des zébus, des moutons et des chèvres laissés en liberté sur de grands espaces."
+          },
+          {
+            "num": 2,
+            "label": "En hivernage, les troupeaux restent ; en saison sèche, ils se concentrent autour des forages ou partent en transhumance."
+          },
+          {
+            "num": 3,
+            "label": "Viande, lait, cuirs et gomme sont vendus aux marchés, aux laiteries et aux commerçants."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-geo-20-ferlo-problemes",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 20,
+    "titre_chapitre": "Problèmes et perspectives",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Citer et expliquer les problèmes de l’élevage dans le Ferlo.",
+      "Relier chaque problème à sa cause et à sa conséquence.",
+      "Présenter des solutions concrètes pour protéger le milieu et les éleveurs.",
+      "Faire un calcul simple de charge d’un pâturage et de coût de carburant."
+    ],
+    "prerequis": [
+      "Connaître l’activité pastorale du Ferlo.",
+      "Savoir faire des calculs avec des nombres décimaux et des pourcentages simples."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Le surpâturage, c’est :",
+        "options": [
+          "trop d’animaux sur trop peu d’herbe",
+          "trop de pluie",
+          "trop d’arbres",
+          "un jeu"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’herbe est mangée plus vite qu’elle ne repousse."
+      },
+      {
+        "question": "Un feu de brousse détruit surtout :",
+        "options": [
+          "l’herbe sèche et les arbustes",
+          "l’océan",
+          "les routes goudronnées",
+          "les nuages"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il se propage vite en saison sèche."
+      },
+      {
+        "question": "La Grande Muraille Verte est :",
+        "options": [
+          "une bande d’arbres plantés au Sahel",
+          "un mur de pierre",
+          "un fleuve",
+          "un marché"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle lutte contre l’avancée du désert."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les problèmes du Ferlo",
+        "introduction": [
+          "Le Ferlo est un grand espace d’élevage, mais c’est aussi un milieu fragile. Avec peu de pluie, un sol léger et des forages qui attirent les troupeaux, les familles d’éleveurs font face à plusieurs difficultés qui se renforcent entre elles. Les comprendre est la première étape pour trouver des solutions."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Le surpâturage et la dégradation des sols",
+            "contenu": [
+              "Autour de chaque forage, les troupeaux viennent boire chaque jour et broutent l’herbe aux alentours. Quand il y a trop d’animaux pour la quantité d’herbe disponible, on parle de **surpâturage** : l’herbe est mangée plus vite qu’elle ne repousse, les racines meurent et le sol reste nu. Le vent et les pluies violentes emportent alors la couche fertile : c’est l’**érosion**. Peu à peu, le sol se dégrade et devient incapable de nourrir les troupeaux.",
+              "Le nombre d’animaux a beaucoup augmenté depuis la création des forages, alors que la surface des pâturages n’a pas augmenté. Les cercles de sol nu autour des forages s’agrandissent, et les éleveurs doivent aller de plus en plus loin pour trouver de l’herbe. Les arbres souffrent aussi : on coupe des branches d’acacia pour nourrir les chèvres et le bois sert de combustible. Le désert avance : on parle de **désertification**."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les feux de brousse et les pannes de forage",
+            "contenu": [
+              "En saison sèche, l’herbe est haute, sèche et se couche sur le sol : une simple étincelle suffit à déclencher un **feu de brousse**. Il peut venir d’une cigarette, d’un feu de cuisine mal éteint ou d’un feu allumé pour chasser ou nettoyer un champ. Le vent pousse les flammes sur des dizaines de kilomètres et détruit en quelques heures le fourrage qui devait nourrir les troupeaux jusqu’aux pluies. Les arbres jeunes brûlent aussi, et la terre est durablement appauvrie.",
+              "Le deuxième danger est la **panne de forage**. Un forage dépend d’un moteur, d’une pompe, de carburant et de techniciens. Quand il tombe en panne, des centaines de familles se retrouvent sans eau : les bêtes boivent dans des mares sales, tombent malades, ou doivent marcher plusieurs jours vers un autre point d’eau. Les frais de gasoil et de réparation pèsent lourd sur les comités de gestion des forages."
+            ]
+          },
+          {
+            "numero": "1.3",
+            "titre": "Sécheresses, conflits et exode",
+            "contenu": [
+              "Dans le Sahel, la pluie varie beaucoup d’une année à l’autre. Les grandes **sécheresses** des années 1970 et 1980 ont tué une grande partie du bétail et ruiné de nombreuses familles. Aujourd’hui, des saisons des pluies courtes ou irrégulières font encore craindre la même situation : si l’herbe ne repousse pas, les bêtes maigrissent, donnent peu de lait et se vendent mal.",
+              "Quand les pâturages se raréfient, des **conflits** apparaissent : des troupeaux entrent dans des champs d’agriculteurs qui n’ont pas encore récolté, ou des cultures s’installent sur des couloirs de passage. Ces disputes peuvent finir devant le chef de village ou la justice. Enfin, beaucoup de jeunes quittent le Ferlo pour chercher du travail à Dakar, à Touba ou à l’étranger : c’est l’**exode rural**. Les villages perdent des bras, et les anciens se retrouvent seuls pour conduire les troupeaux."
+            ],
+            "tableau": {
+              "titre": "Problème, cause, conséquence",
+              "headers": [
+                "Problème",
+                "Cause principale",
+                "Conséquence"
+              ],
+              "rows": [
+                [
+                  "Surpâturage",
+                  "Trop de bêtes autour des forages",
+                  "Sol nu, érosion, désertification"
+                ],
+                [
+                  "Feux de brousse",
+                  "Herbe sèche, étincelle, vent",
+                  "Fourrage détruit, arbres brûlés"
+                ],
+                [
+                  "Panne de forage",
+                  "Moteur, pompe ou carburant",
+                  "Manque d’eau, bétail malade"
+                ],
+                [
+                  "Sécheresse",
+                  "Pluies faibles ou irrégulières",
+                  "Herbe rare, mortalité du bétail"
+                ],
+                [
+                  "Conflits",
+                  "Manque de terres et de pâturages",
+                  "Disputes avec les agriculteurs"
+                ],
+                [
+                  "Exode",
+                  "Manque d’emplois et de services",
+                  "Villages vidés de leurs jeunes"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "6g-20-problemes"
+        ]
+      },
+      {
+        "titre": "Les solutions et les perspectives",
+        "introduction": [
+          "Face à ces difficultés, l’État, les communes, les associations d’éleveurs et les partenaires étrangers agissent. Les solutions les plus efficaces combinent la protection du milieu, une meilleure gestion de l’eau et une modernisation de l’élevage."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Protéger les sols et les arbres",
+            "contenu": [
+              "La **Grande Muraille Verte** est un projet de plusieurs pays africains, dont le Sénégal, qui consiste à planter une longue bande d’arbres adaptés à la sécheresse (acacias, jujubiers, balanites) à travers le Sahel. Ces arbres retiennent le sol, apportent de l’ombre et du fourrage, et ralentissent l’avancée du désert. Dans le Ferlo, des villages gardent des parcelles protégées où le bétail n’entre pas pendant plusieurs mois, pour laisser l’herbe repousser.",
+              "Contre les feux de brousse, on ouvre des **pare-feux** : des bandes de terre nue, larges de plusieurs mètres, qui arrêtent les flammes. Des comités de villageois surveillent la brousse, donnent l’alerte et éteignent les feux avec des branches. Pour réduire le surpâturage, on conseille aussi de garder moins de bêtes mais en meilleure santé, plutôt que beaucoup de bêtes maigres."
+            ],
+            "tableau": {
+              "titre": "Quelle solution pour quel problème ?",
+              "headers": [
+                "Problème",
+                "Solution",
+                "Qui agit ?"
+              ],
+              "rows": [
+                [
+                  "Surpâturage",
+                  "Parcelles protégées, troupeaux moins nombreux, rotation des pâturages",
+                  "Éleveurs, communes"
+                ],
+                [
+                  "Désertification",
+                  "Grande Muraille Verte, plantation d’acacias",
+                  "État, villages, partenaires"
+                ],
+                [
+                  "Feux de brousse",
+                  "Pare-feux, comités de surveillance",
+                  "Villageois, services des eaux et forêts"
+                ],
+                [
+                  "Panne de forage",
+                  "Forage solaire, comité de gestion, caisse d’entretien",
+                  "Éleveurs, État"
+                ],
+                [
+                  "Conflits",
+                  "Couloirs de passage balisés, dialogue entre éleveurs et agriculteurs",
+                  "Chefs de village, communes"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Moderniser l’élevage et les services",
+            "contenu": [
+              "L’eau peut venir du soleil : de plus en plus de forages sont équipés de **panneaux solaires**. Ils n’ont plus besoin de gasoil, tombent moins souvent en panne et coûtent moins cher à faire fonctionner. Pour nourrir les bêtes en saison sèche, les éleveurs cultivent du **fourrage** (niébé, maïs, herbes sélectionnées), fabriquent du foin et gardent des réserves. Les agents vétérinaires organisent des campagnes de vaccination, et des **assurances bétail** commencent à protéger les familles en cas de sécheresse.",
+              "La **transformation** du lait ajoute de la valeur : à Dahra et à Richard-Toll, des laiteries achètent le lait des éleveurs toute l’année et le transforment en lait pasteurisé, en yaourt ou en fromage. Des **fermes laitières** produisent du lait sur place avec des vaches mieux nourries. Enfin, les **écoles mobiles**, les cases de santé et les téléphones portables rapprochent les services de ceux qui se déplacent. Un élevage plus moderne donne aux jeunes une raison de rester dans le Ferlo."
+            ],
+            "attention": "Méthode et pièges fréquents : pour chaque problème, donne toujours la cause, la conséquence et au moins une solution, dans cet ordre. Ne confonds pas désertification (le sol devient sec et nu) et sécheresse (une période sans pluie), ni pare-feu (une bande nue qui arrête les flammes) et Grande Muraille Verte (une bande d’arbres). Dans un calcul, écris l’unité à chaque ligne (litres, FCFA, mois).",
+            "exemples_resolus": [
+              {
+                "titre": "Comparer le coût d’un forage au gasoil et d’un forage solaire",
+                "enonce": "Un forage au gasoil consomme 15 litres par jour. Le litre coûte 800 FCFA. Le forage solaire n’a pas besoin de carburant. Quelle économie mensuelle (30 jours) fait-on avec le solaire ?",
+                "etapes": [
+                  "Coût par jour : $15 \\times 800 = 12\\,000$ FCFA.",
+                  "Coût par mois : $12\\,000 \\times 30 = 360\\,000$ FCFA.",
+                  "Avec le solaire, ce carburant n’est plus à payer : l’économie est de 360 000 FCFA par mois."
+                ],
+                "conclusion": "L’économie est de 360 000 FCFA par mois, soit 4 320 000 FCFA par an : le panneau solaire se rembourse vite et le comité de gestion peut garder cet argent pour l’entretien."
+              }
+            ]
+          },
+          {
+            "numero": "2.3",
+            "titre": "Quel avenir pour le Ferlo ?",
+            "contenu": [
+              "Le Ferlo a des atouts : un grand espace, un bétail nombreux, des éleveurs qui connaissent bien leur milieu, et une demande croissante en viande et en lait dans les villes comme Dakar. Pour que cet élevage dure, il doit devenir plus **durable** : produire davantage sans détruire les sols, l’eau et les arbres que les générations futures utiliseront.",
+              "Chacun peut y contribuer : l’éleveur en soignant ses bêtes et en respectant les couloirs de passage, le village en surveillant la brousse, la commune en entretenant les forages, l’État en construisant des routes et des services. Étudier le Ferlo, c’est aussi apprendre à protéger un milieu fragile pour que les familles qui y vivent puissent continuer à y rester."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Problème, cause, conséquence",
+        "enonce": "Associe chaque problème à sa cause : a) surpâturage ; b) feu de brousse ; c) panne de forage. Causes : 1) herbe sèche et étincelle ; 2) moteur ou pompe défaillants ; 3) trop de bêtes autour du point d’eau.",
+        "corrige_etapes": [
+          "a) Le surpâturage correspond à la cause 3 : trop de bêtes autour du point d’eau.",
+          "b) Le feu de brousse correspond à la cause 1 : une étincelle sur de l’herbe sèche.",
+          "c) La panne de forage correspond à la cause 2 : le moteur ou la pompe ne fonctionnent plus."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Cite des solutions",
+        "enonce": "Cite trois solutions pour protéger le Ferlo et dis à quel problème chacune répond.",
+        "corrige_etapes": [
+          "Les pare-feux répondent aux feux de brousse : une bande de terre nue arrête les flammes.",
+          "La Grande Muraille Verte répond à la désertification : les arbres retiennent le sol.",
+          "Les forages solaires répondent aux pannes et aux frais de carburant : plus besoin de gasoil."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Vrai ou faux",
+        "enonce": "Dis si chaque phrase est vraie ou fausse et corrige si besoin : a) Le surpâturage protège les sols. b) Un forage solaire n’utilise pas de gasoil. c) L’exode rural, c’est le départ des jeunes vers les villes.",
+        "corrige_etapes": [
+          "a) Faux : le surpâturage laisse le sol nu et favorise l’érosion.",
+          "b) Vrai : l’énergie vient des panneaux solaires, sans carburant.",
+          "c) Vrai : beaucoup de jeunes partent chercher du travail à Dakar ou ailleurs."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Charge d’un pâturage",
+        "enonce": "Un pâturage peut nourrir 200 bovins pendant la saison sèche. Cette année, 350 bovins y paissent. 1) Combien de bovins sont en trop ? 2) De quel pourcentage la charge dépasse-t-elle ce que le pâturage peut supporter ? 3) Quelles solutions proposes-tu ?",
+        "corrige_etapes": [
+          "1) $350 - 200 = 150$ bovins en trop.",
+          "2) $\\dfrac{150}{200} = 0{,}75$, soit 75 % de plus que la capacité du pâturage.",
+          "3) On peut vendre une partie des bêtes, envoyer des troupeaux en transhumance, produire du fourrage ou protéger une parcelle pour la laisser repousser."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Économie d’un forage solaire",
+        "enonce": "Un forage au gasoil consomme 20 litres par jour, à 800 FCFA le litre. 1) Calcule le coût du carburant par jour, puis par mois de 30 jours. 2) Le forage est équipé d’un système solaire. Quelle économie réalise-t-on en un an (12 mois) ? 3) Que peut faire le comité de gestion avec cet argent ?",
+        "corrige_etapes": [
+          "1) Par jour : $20 \\times 800 = 16\\,000$ FCFA ; par mois : $16\\,000 \\times 30 = 480\\,000$ FCFA.",
+          "2) Par an : $480\\,000 \\times 12 = 5\\,760\\,000$ FCFA d’économie de carburant.",
+          "3) Il peut payer l’entretien, réparer les pannes, creuser des abreuvoirs ou acheter des vaccins pour le bétail du village."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : les problèmes du Ferlo",
+        "enonce": "Sujet : a) Définis le surpâturage et explique une de ses conséquences. b) Cite deux autres problèmes du Ferlo. c) Présente deux solutions pour améliorer la vie des éleveurs. d) Explique en quelques phrases pourquoi un élevage plus moderne peut retenir les jeunes dans le Ferlo.",
+        "corrige_etapes": [
+          "a) Le surpâturage est la présence de trop d’animaux pour la quantité d’herbe disponible. Conséquence : le sol reste nu, le vent l’érode et le désert avance.",
+          "b) Les feux de brousse en saison sèche et les pannes de forage qui privent les troupeaux d’eau (ou les sécheresses, les conflits avec les agriculteurs, l’exode).",
+          "c) Les forages solaires réduisent les frais de gasoil et les pannes ; les laiteries de Dahra et de Richard-Toll achètent le lait et augmentent le revenu.",
+          "d) Un élevage moderne donne de meilleurs revenus, des services (école, santé, téléphone) et des métiers (laiterie, fourrage) : les jeunes ont moins de raisons de partir vers les villes."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Le surpâturage est :",
+        "options": [
+          "trop d’animaux pour l’herbe disponible",
+          "trop de pluie",
+          "trop d’arbres",
+          "un jeu de société"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’herbe ne repousse plus."
+      },
+      {
+        "question": "Un feu de brousse se propage surtout :",
+        "options": [
+          "en saison sèche",
+          "en pleine saison des pluies",
+          "sous l’eau",
+          "dans les villes"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’herbe sèche brûle vite."
+      },
+      {
+        "question": "Une panne de forage prive les familles :",
+        "options": [
+          "d’eau pour les troupeaux",
+          "de télévision",
+          "de routes",
+          "de bateaux"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les bêtes ne peuvent plus boire."
+      },
+      {
+        "question": "La désertification est :",
+        "options": [
+          "l’avancée du désert sur un sol dégradé",
+          "une fête",
+          "un fleuve",
+          "un marché"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le sol devient nu et sec."
+      },
+      {
+        "question": "Les grandes sécheresses ont frappé le Sahel surtout :",
+        "options": [
+          "dans les années 1970 et 1980",
+          "en 1500",
+          "en 2500",
+          "jamais"
+        ],
+        "correctIndex": 0,
+        "explanation": "Une grande partie du bétail est morte."
+      },
+      {
+        "question": "L’exode rural désigne :",
+        "options": [
+          "le départ des habitants vers les villes",
+          "l’arrivée de touristes",
+          "une récolte",
+          "une danse"
+        ],
+        "correctIndex": 0,
+        "explanation": "Beaucoup de jeunes partent."
+      },
+      {
+        "question": "Un pare-feu est :",
+        "options": [
+          "une bande de terre nue qui arrête les flammes",
+          "une maison",
+          "un animal",
+          "un fleuve"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il protège les pâturages."
+      },
+      {
+        "question": "La Grande Muraille Verte consiste à :",
+        "options": [
+          "planter une bande d’arbres à travers le Sahel",
+          "construire un mur de briques",
+          "creuser un canal",
+          "ouvrir un marché"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle ralentit le désert."
+      },
+      {
+        "question": "Un forage solaire fonctionne :",
+        "options": [
+          "sans gasoil",
+          "uniquement la nuit",
+          "avec du charbon",
+          "avec des bateaux"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’énergie vient des panneaux solaires."
+      },
+      {
+        "question": "Les laiteries de Dahra et de Richard-Toll :",
+        "options": [
+          "collectent et transforment le lait",
+          "construisent des routes",
+          "élèvent des poissons",
+          "vendent du sable"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elles fabriquent du lait pasteurisé et du yaourt."
+      },
+      {
+        "question": "Pour réduire les conflits entre éleveurs et agriculteurs, on peut :",
+        "options": [
+          "baliser des couloirs de passage",
+          "brûler les champs",
+          "supprimer les marchés",
+          "fermer les écoles"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le dialogue et les couloirs aident."
+      }
+    ],
+    "fiche_memo": [
+      "Problèmes : surpâturage, feux de brousse, pannes de forage, sécheresses, conflits, exode.",
+      "Surpâturage : trop de bêtes autour des forages, sol nu, érosion, désertification.",
+      "Feux de brousse : herbe sèche et étincelle ; pare-feux et surveillance villageoise.",
+      "Grande Muraille Verte : bande d’acacias, jujubiers et balanites plantée à travers le Sahel.",
+      "Forages solaires : plus de gasoil, moins de pannes, argent économisé pour l’entretien.",
+      "Perspectives : fourrage, laiteries (Dahra, Richard-Toll), santé animale, écoles mobiles, élevage durable."
+    ],
+    "lexique": [
+      {
+        "terme": "Surpâturage",
+        "definition": "Trop d’animaux pour l’herbe disponible."
+      },
+      {
+        "terme": "Désertification",
+        "definition": "Avancée du désert sur un sol dégradé."
+      },
+      {
+        "terme": "Érosion",
+        "definition": "Perte de la couche fertile du sol emportée par le vent ou l’eau."
+      },
+      {
+        "terme": "Feu de brousse",
+        "definition": "Incendie de l’herbe sèche et des arbustes."
+      },
+      {
+        "terme": "Pare-feu",
+        "definition": "Bande de terre nue qui arrête les flammes."
+      },
+      {
+        "terme": "Exode rural",
+        "definition": "Départ des habitants des campagnes vers les villes."
+      },
+      {
+        "terme": "Grande Muraille Verte",
+        "definition": "Bande d’arbres plantée à travers le Sahel pour freiner le désert."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que le surpâturage ?",
+        "back": "Trop d’animaux pour l’herbe disponible, ce qui laisse le sol nu."
+      },
+      {
+        "tag": "Problème",
+        "front": "Cite deux dangers de la saison sèche dans le Ferlo.",
+        "back": "Les feux de brousse et le manque d’eau (pannes de forage)."
+      },
+      {
+        "tag": "Solution",
+        "front": "À quoi sert un pare-feu ?",
+        "back": "À arrêter la propagation des feux de brousse."
+      },
+      {
+        "tag": "Projet",
+        "front": "Qu’est-ce que la Grande Muraille Verte ?",
+        "back": "Une bande d’arbres plantée à travers le Sahel pour freiner le désert."
+      },
+      {
+        "tag": "Énergie",
+        "front": "Pourquoi installer un forage solaire ?",
+        "back": "Pour ne plus payer de gasoil et réduire les pannes."
+      },
+      {
+        "tag": "Calcul",
+        "front": "Comment calcule-t-on la charge d’un pâturage ?",
+        "back": "Nombre de bêtes présentes moins nombre que le pâturage peut nourrir, puis on compare."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 3 : Le Ferlo",
+    "resume_court": "Identifier les principaux problèmes du Ferlo (surpâturage, feux de brousse, pannes de forage, sécheresses, conflits, exode), en comprendre les causes et les conséquences, et présenter les solutions possibles : Grande Muraille Verte, pare-feux, forages solaires, fourrage, laiteries et services aux éleveurs.",
+    "schemas": [
+      {
+        "id": "6g-20-problemes",
+        "titre": "Les problèmes du Ferlo et leurs solutions",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des problèmes du Ferlo (surpâturage, feux de brousse, pannes de forage, sécheresses, conflits, exode) et des solutions (Grande Muraille Verte, pare-feux, forages solaires, fermes laitières, fourrage, santé animale)\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les problèmes du Ferlo et les solutions</text>\n  <rect x=\"20\" y=\"40\" width=\"325\" height=\"200\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"182\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les problèmes</text><text x=\"182\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">surpâturage autour des forages</text><text x=\"182\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">feux de brousse en saison sèche</text><text x=\"182\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pannes de forage, manque d’eau</text><text x=\"182\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">sécheresses de plus en plus fréquentes</text><text x=\"182\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">conflits entre éleveurs et agriculteurs</text><text x=\"182\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">exode des jeunes vers les villes</text><text x=\"182\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">sols nus, herbe rare, bétail affaibli</text>\n  <line x1=\"350\" y1=\"140\" x2=\"366\" y2=\"140\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"366,132 380,140 366,148\" fill=\"#0F172A\"/>\n  <rect x=\"385\" y=\"40\" width=\"315\" height=\"200\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"542\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Les solutions</text><text x=\"542\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Grande Muraille Verte (acacias)</text><text x=\"542\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pare-feux et surveillance</text><text x=\"542\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">forages solaires entretenus</text><text x=\"542\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">fourrage et réserves de foin</text><text x=\"542\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">couloirs de passage et dialogue</text><text x=\"542\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">laiteries, écoles et santé animale</text><text x=\"542\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">sols protégés, troupeaux en bonne santé</text>\n  <rect x=\"20\" y=\"258\" width=\"680\" height=\"58\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Idée clé : produire plus de lait et de viande avec moins de bêtes et moins de pression sur la terre</text><text x=\"360\" y=\"300\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">protéger l’herbe et l’eau, c’est protéger le revenu des familles du Ferlo</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Surpâturage, feux de brousse, pannes de forage, sécheresses, conflits et exode fragilisent le Ferlo."
+          },
+          {
+            "num": 2,
+            "label": "Grande Muraille Verte, pare-feux, forages solaires, fourrage et services protègent le milieu et les éleveurs."
+          },
+          {
+            "num": 3,
+            "label": "L’objectif est de produire plus avec moins de pression sur la terre."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "6eme-hist-01-intro-histoire",
     "niveau": "6eme",
     "serie": "Tronc Commun",

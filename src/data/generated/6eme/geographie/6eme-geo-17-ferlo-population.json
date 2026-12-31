@@ -1,0 +1,453 @@
+{
+  "id": "6eme-geo-17-ferlo-population",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 17,
+  "titre_chapitre": "La population",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Expliquer la faible densité de population du Ferlo.",
+    "Citer les peuples du Ferlo et leur langue.",
+    "Décrire l’habitat en campements (wouro) et les villages de forage.",
+    "Présenter la vie familiale et la mobilité des éleveurs."
+  ],
+  "prerequis": [
+    "Savoir calculer une densité de population.",
+    "Connaître la transhumance."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Le Ferlo a une densité de population :",
+      "options": [
+        "très faible",
+        "très forte",
+        "égale à celle de Dakar",
+        "infinie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Moins de 15 habitants par km²."
+    },
+    {
+      "question": "Le peuple majoritaire du Ferlo est :",
+      "options": [
+        "les Peuls",
+        "les Sérères",
+        "les Diolas",
+        "les Lébous"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ce sont des éleveurs."
+    },
+    {
+      "question": "Un wouro est :",
+      "options": [
+        "un campement familial",
+        "une ville",
+        "un port",
+        "une usine"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il rassemble une famille et son troupeau."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Un espace presque vide",
+      "introduction": [
+        "Si l’on observait le Ferlo depuis le ciel, on verrait de très grandes étendues de brousse, quelques points d’eau et de rares villages. Les hommes sont peu nombreux dans cet immense espace. Comment les compter, qui sont-ils et comment vivent-ils ?"
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Une très faible densité de population",
+          "contenu": [
+            "Le Ferlo est l’une des régions les moins peuplées du Sénégal : on y compte souvent **moins de 15 habitants par km²**, et dans certaines zones moins de 5. À titre de comparaison, la moyenne du pays est d’environ 90 habitants par km², et la région de Dakar dépasse 7 000. Le Ferlo représente plus du tiers du territoire, mais il n’abrite qu’une toute petite part de la population du pays.",
+            "Cette faible densité s’explique par le milieu naturel. Les pluies sont rares et les sols pauvres, donc les cultures sont difficiles ; l’eau de surface manque ; et les services (écoles, hôpitaux, routes) sont peu nombreux. Un territoire aussi sec ne peut nourrir qu’un petit nombre de personnes par km². La densité de population est donc un bon indice des conditions naturelles et des activités d’un espace."
+          ],
+          "attention": "Méthode et pièges fréquents : une densité est une moyenne : elle ne dit pas où vivent les habitants. Dans le Ferlo, les gens sont regroupés autour des forages et des marchés, et de grands espaces entre eux sont vides. Vérifie toujours les unités : habitants et km², et ne confonds pas le nombre d’habitants avec la densité.",
+          "exemples_resolus": [
+            {
+              "titre": "Calculer une densité",
+              "enonce": "Une zone du Ferlo de 10 000 km² compte 120 000 habitants. Quelle est sa densité ?",
+              "etapes": [
+                "On écrit la formule : densité = habitants ÷ superficie.",
+                "On calcule : $120\\,000 \\div 10\\,000 = 12$."
+              ],
+              "conclusion": "La densité est de 12 habitants par km², bien inférieure à celle du Bassin arachidier (plus de 100) et à celle de Dakar."
+            }
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les peuples du Ferlo",
+          "contenu": [
+            "La population du Ferlo est majoritairement **peule**. Les **Peuls** (ou Foulbé) sont des éleveurs de zébus, de moutons et de chèvres, installés depuis des siècles dans le Sahel. Ils parlent le **pulaar** et partagent des valeurs communes, que l’on appelle le **pulaaku** : la dignité, la réserve, le courage, le respect des anciens et l’attachement au troupeau.",
+            "D’autres groupes vivent aussi dans le Ferlo. Des **Wolofs**, agriculteurs et commerçants, occupent le sud-ouest, près du Bassin arachidier. Des **Maures** ou **Bidanes**, éleveurs et commerçants, vivent plus au nord, en lien avec la Mauritanie. Des **Toucouleurs** habitent près du fleuve. Ces peuples échangent leurs produits : le lait et la viande contre les céréales, le sel, les tissus et les outils."
+          ]
+        },
+        {
+          "numero": "1.3",
+          "titre": "Un habitat dispersé : le wouro",
+          "contenu": [
+            "Les éleveurs du Ferlo vivent traditionnellement dans des campements familiaux appelés **wouro**, installés près des mares ou des forages. Un wouro rassemble une famille élargie : parents, enfants, grands-parents, parfois des cousins. Les abris sont faits de branchages, de paille ou de bâches faciles à démonter. À proximité se trouvent les parcs où les animaux passent la nuit, enclos d’épines protégeant le troupeau des prédateurs.",
+            "Cet habitat est **dispersé** : les campements sont éloignés de plusieurs kilomètres les uns des autres, car chaque famille a besoin d’un grand espace de pâturage. Depuis les forages, une partie des familles s’est fixée dans des **villages** permanents, avec des maisons en dur, une mosquée, une école et un marché, comme Dahra ou Barkédji. Mais même ces familles gardent souvent un lien avec la brousse : une partie du troupeau et de la famille continue la transhumance."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6g-17-population"
+      ]
+    },
+    {
+      "titre": "Mode de vie et mobilité",
+      "introduction": [
+        "La vie dans le Ferlo est rythmée par le troupeau. Ses besoins déterminent les déplacements, l’organisation de la famille et même les relations entre les générations."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Le rôle de la famille et du troupeau",
+          "contenu": [
+            "Dans une famille d’éleveurs, le travail est partagé. Les **hommes** conduisent les troupeaux, soignent les bêtes, creusent les puits et négocient la vente du bétail. Les **femmes** traient les vaches, transforment le lait en beurre ou en lait caillé, vendent ces produits au marché et gèrent la maison. Les **enfants** gardent les petits animaux et apprennent très tôt le métier d’éleveur. Les **anciens** conseillent les jeunes et règlent les conflits. Quand un jeune éleveur veut se marier ou acheter des bêtes, c’est le plus souvent avec l’accord et l’aide de sa famille, ce qui renforce la solidarité entre les générations.",
+            "Le troupeau est plus qu’une source de revenus : c’est une **épargne** qui se vend en cas de besoin, un signe de prestige, un cadeau pour les mariages et les baptêmes. Beaucoup d’éleveurs répugnent à vendre leurs bêtes, même quand elles sont trop nombreuses pour les pâturages disponibles, ce qui contribue au surpâturage dont nous parlerons plus tard."
+          ],
+          "tableau": {
+            "titre": "Le partage des tâches dans une famille d’éleveurs",
+            "headers": [
+              "Membre",
+              "Tâches principales"
+            ],
+            "rows": [
+              [
+                "Hommes",
+                "Conduite du troupeau, soins, puits, vente du bétail"
+              ],
+              [
+                "Femmes",
+                "Traite, lait, beurre, vente au marché, maison"
+              ],
+              [
+                "Enfants",
+                "Garde des petits animaux, apprentissage"
+              ],
+              [
+                "Anciens",
+                "Conseils, règlement des conflits, transmission des savoirs"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Mobilité, exode et défis",
+          "contenu": [
+            "Le mode de vie pastoral est **mobile**. En hivernage, les familles se rapprochent des mares et des pâturages. En saison sèche, elles se concentrent autour des forages ou partent en **transhumance** vers le sud et vers la vallée. Cette mobilité demande de l’organisation : on connaît les routes, les puits, les chefs de village chez qui l’on est accueilli.",
+            "Pourtant, la vie des éleveurs change. Les sécheresses ont décimé des troupeaux, et beaucoup de jeunes quittent le Ferlo pour chercher du travail à Dakar, à Touba ou à l’étranger : c’est l’**exode rural**. Les écoles sont éloignées, les enfants des campements ont du mal à les fréquenter régulièrement, et les services de santé sont rares. Des **écoles mobiles**, des **postes de santé** et des téléphones portables améliorent peu à peu la situation."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Les peuples du Ferlo",
+      "enonce": "Cite le peuple majoritaire du Ferlo, sa langue, son activité principale, et deux autres groupes présents.",
+      "corrige_etapes": [
+        "Le peuple majoritaire est celui des Peuls, qui parlent le pulaar et sont avant tout des éleveurs.",
+        "On trouve aussi des Wolofs au sud-ouest, des Maures au nord et des Toucouleurs près du fleuve.",
+        "Ces groupes échangent le lait, la viande et les céréales."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Calculer une densité",
+      "enonce": "Une zone du Ferlo de 8 000 km² compte 64 000 habitants. Calcule sa densité.",
+      "corrige_etapes": [
+        "On écrit la formule : densité = nombre d’habitants ÷ superficie.",
+        "On calcule : $64\\,000 \\div 8\\,000 = 8$.",
+        "La densité est de 8 habitants par km², ce qui est très faible."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Le wouro",
+      "enonce": "Qu’est-ce qu’un wouro ? Décris-le en trois phrases : qui y vit, de quoi est-il fait, où est-il installé ?",
+      "corrige_etapes": [
+        "Un wouro est un campement familial d’éleveurs, qui rassemble une famille élargie et son troupeau.",
+        "Il est fait de cases de branchages, de paille ou de bâches faciles à démonter, avec des parcs à bétail.",
+        "Il est installé près d’une mare ou d’un forage, car la famille a besoin d’eau pour elle et pour ses bêtes."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Comparer trois densités",
+      "enonce": "Ferlo : 12 hab./km². Bassin arachidier : 120 hab./km². Dakar : 7 000 hab./km². 1) Combien de fois le Bassin est-il plus dense que le Ferlo ? 2) Et Dakar par rapport au Bassin ? 3) Quelle explication donnes-tu ?",
+      "corrige_etapes": [
+        "1) $120 \\div 12 = 10$ : le Bassin est dix fois plus dense que le Ferlo.",
+        "2) $7\\,000 \\div 120 \\approx 58$ : Dakar est près de 58 fois plus dense que le Bassin.",
+        "3) La densité dépend de l’eau, des terres cultivables, des emplois et des services : très faible au Ferlo (aride), moyenne au Bassin (agricole), très forte à Dakar (capitale et port)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Un défi pour les familles",
+      "enonce": "Pourquoi la vie est-elle difficile pour les familles d’éleveurs du Ferlo ? Cite deux difficultés et propose une solution pour chacune.",
+      "corrige_etapes": [
+        "Les écoles sont éloignées des campements : solution, développer des écoles mobiles ou rapprocher des internats.",
+        "Les services de santé sont rares : solution, installer des postes de santé et des équipes mobiles de vaccination.",
+        "Les sécheresses fragilisent les troupeaux : solution, construire des forages, stocker du fourrage et assurer le bétail."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet : la population du Ferlo",
+      "enonce": "Sujet : a) Pourquoi le Ferlo est-il très peu peuplé ? b) Quel est le peuple majoritaire ? c) Décris l’habitat des éleveurs. d) Que signifie « population mobile » ?",
+      "corrige_etapes": [
+        "a) Le climat est sec, les sols pauvres, l’eau rare et les services peu nombreux : l’espace ne peut nourrir que peu de personnes.",
+        "b) Les Peuls, éleveurs de zébus, parlant le pulaar.",
+        "c) Un habitat dispersé en campements familiaux, les wouro, près des mares et des forages, avec des cases légères et des parcs à bétail.",
+        "d) Cela veut dire que les familles se déplacent selon les saisons pour trouver de l’herbe et de l’eau pour leurs troupeaux."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "La densité du Ferlo est :",
+      "options": [
+        "inférieure à 15 hab./km²",
+        "supérieure à 7 000 hab./km²",
+        "de 1 000 hab./km²",
+        "nulle"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est un espace presque vide."
+    },
+    {
+      "question": "Le peuple majoritaire du Ferlo est :",
+      "options": [
+        "les Peuls",
+        "les Diolas",
+        "les Bassaris",
+        "les Lébous"
+      ],
+      "correctIndex": 0,
+      "explanation": "Éleveurs de zébus."
+    },
+    {
+      "question": "La langue des Peuls est :",
+      "options": [
+        "le pulaar",
+        "le français",
+        "le sérère",
+        "le diola"
+      ],
+      "correctIndex": 0,
+      "explanation": "On l’appelle aussi fulfulde."
+    },
+    {
+      "question": "Un wouro est :",
+      "options": [
+        "un campement familial",
+        "une ville",
+        "un puits",
+        "un fleuve"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il est installé près d’une mare ou d’un forage."
+    },
+    {
+      "question": "L’habitat du Ferlo est :",
+      "options": [
+        "dispersé",
+        "très concentré",
+        "en gratte-ciel",
+        "sous terre"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les campements sont éloignés."
+    },
+    {
+      "question": "120 000 hab. sur 10 000 km² donnent :",
+      "options": [
+        "12 hab./km²",
+        "120 hab./km²",
+        "1 200 hab./km²",
+        "1,2 hab./km²"
+      ],
+      "correctIndex": 0,
+      "explanation": "$120\\,000 \\div 10\\,000 = 12$."
+    },
+    {
+      "question": "Les femmes éleveuses s’occupent surtout :",
+      "options": [
+        "du lait et de la vente au marché",
+        "de la pêche",
+        "de la mine",
+        "du port"
+      ],
+      "correctIndex": 0,
+      "explanation": "Beurre, lait caillé."
+    },
+    {
+      "question": "Le troupeau est aussi :",
+      "options": [
+        "une épargne",
+        "un impôt",
+        "un danger",
+        "une rivière"
+      ],
+      "correctIndex": 0,
+      "explanation": "On le vend en cas de besoin."
+    },
+    {
+      "question": "Beaucoup de jeunes quittent le Ferlo pour :",
+      "options": [
+        "trouver du travail en ville",
+        "devenir mineurs",
+        "cultiver du riz",
+        "pêcher en mer"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est l’exode rural."
+    },
+    {
+      "question": "Une école mobile est :",
+      "options": [
+        "une école qui suit les familles d’éleveurs",
+        "un bateau",
+        "un avion",
+        "un camion de riz"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle s’adapte à la mobilité."
+    },
+    {
+      "question": "Les Maures du Ferlo vivent surtout :",
+      "options": [
+        "au nord",
+        "au sud-est",
+        "sur la côte",
+        "en Casamance"
+      ],
+      "correctIndex": 0,
+      "explanation": "Près de la Mauritanie."
+    }
+  ],
+  "fiche_memo": [
+    "Densité du Ferlo : moins de 15 hab./km² (Sénégal : environ 90 ; Dakar : plus de 7 000).",
+    "Peuple majoritaire : les Peuls, éleveurs, langue pulaar ; aussi Wolofs, Maures, Toucouleurs.",
+    "Habitat dispersé : le wouro, campement familial près des mares et des forages.",
+    "Les villages permanents se développent autour des forages.",
+    "Hommes, femmes, enfants et anciens se partagent les tâches autour du troupeau.",
+    "Mobilité : transhumance, puis exode des jeunes vers les villes."
+  ],
+  "lexique": [
+    {
+      "terme": "Densité",
+      "definition": "Nombre moyen d’habitants par km²."
+    },
+    {
+      "terme": "Peul",
+      "definition": "Peuple d’éleveurs du Sahel, qui parle le pulaar."
+    },
+    {
+      "terme": "Wouro",
+      "definition": "Campement familial d’éleveurs."
+    },
+    {
+      "terme": "Pulaaku",
+      "definition": "Ensemble des valeurs peules : dignité, réserve, courage."
+    },
+    {
+      "terme": "Habitat dispersé",
+      "definition": "Maisons éloignées les unes des autres."
+    },
+    {
+      "terme": "Sédentarisation",
+      "definition": "Installation durable d’une population mobile."
+    },
+    {
+      "terme": "Exode rural",
+      "definition": "Départ des campagnes vers les villes."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Chiffre",
+      "front": "Quelle est la densité du Ferlo ?",
+      "back": "Moins de 15 habitants par km²."
+    },
+    {
+      "tag": "Peuple",
+      "front": "Quel peuple est majoritaire au Ferlo ?",
+      "back": "Les Peuls, éleveurs qui parlent le pulaar."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un wouro ?",
+      "back": "Un campement familial d’éleveurs."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que l’habitat dispersé ?",
+      "back": "Des habitations éloignées les unes des autres."
+    },
+    {
+      "tag": "Rôle",
+      "front": "Que font les femmes dans une famille d’éleveurs ?",
+      "back": "Elles traient, transforment et vendent le lait."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que la sédentarisation ?",
+      "back": "L’installation durable d’une population autrefois mobile."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : Le Ferlo",
+  "resume_court": "Expliquer pourquoi le Ferlo est très peu peuplé, calculer et comparer des densités, présenter les peuples éleveurs et leur habitat dispersé en campements, et décrire la mobilité des familles avec les troupeaux.",
+  "schemas": [
+    {
+      "id": "6g-17-population",
+      "titre": "La population du Ferlo",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la population du Ferlo : faible densité inférieure à 15 habitants par km², peuple peul d’éleveurs, Wolofs et Maures, habitat dispersé en campements familiaux appelés wouro, mobilité des familles avec les troupeaux, exode des jeunes vers les villes\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La population du Ferlo</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"130\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"127\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Très peu d’habitants</text><text x=\"127\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">moins de 15 hab./km²</text><text x=\"127\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Dakar : plus de 7 000</text><text x=\"127\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Sénégal : environ 90</text><text x=\"127\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">un espace presque vide</text>\n  <rect x=\"253\" y=\"40\" width=\"215\" height=\"130\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Un peuple d’éleveurs</text><text x=\"360\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Peuls : majorité (pulaar)</text><text x=\"360\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Wolofs au sud-ouest</text><text x=\"360\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Maures au nord</text><text x=\"360\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Toucouleurs sur le fleuve</text><text x=\"360\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">langue pulaar</text>\n  <rect x=\"486\" y=\"40\" width=\"214\" height=\"130\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"593\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Un habitat dispersé</text><text x=\"593\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">wouro : campement familial</text><text x=\"593\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">cases de paille ou de bâche</text><text x=\"593\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">parcs à bétail</text><text x=\"593\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">près des mares et des forages</text><text x=\"593\" y=\"158\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">villages permanents plus rares</text>\n  <rect x=\"20\" y=\"186\" width=\"330\" height=\"62\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"185\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Densité = habitants ÷ superficie</text><text x=\"185\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">120 000 hab. ÷ 10 000 km² = 12 hab./km²</text>\n  <rect x=\"370\" y=\"186\" width=\"330\" height=\"62\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"535\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Mobilité</text><text x=\"535\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">transhumance, puis exode des jeunes vers les villes</text>\n  <rect x=\"20\" y=\"264\" width=\"680\" height=\"52\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"286\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Valeurs peules : réserve, courage, respect des anciens, attachement au troupeau</text><text x=\"360\" y=\"304\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">le troupeau est une richesse, un signe de prestige et une épargne</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Le Ferlo est très peu peuplé : moins de 15 habitants par km²."
+        },
+        {
+          "num": 2,
+          "label": "La population est surtout peule, avec des Wolofs, des Maures et des Toucouleurs."
+        },
+        {
+          "num": 3,
+          "label": "L’habitat est dispersé en campements familiaux (wouro), près des mares et des forages."
+        }
+      ]
+    }
+  ]
+}
