@@ -40,7 +40,8 @@ export function buildTdFromLesson(store, lesson) {
       difficulty: defaultDiff,
       context: parsed.context,
       questions: parsed.questions,
-      solution: ex.solution || 'Corrigé disponible dans la fiche de cours.'
+      // Leçon publique : le corrigé est chez le serveur (corrigesServeur), pas un texte d'attente.
+      solution: ex.solution || (lesson.corrigesServeur ? undefined : 'Corrigé disponible dans la fiche de cours.')
     };
   };
 
