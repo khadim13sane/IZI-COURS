@@ -1,0 +1,491 @@
+{
+  "id": "6eme-maths-14-symetrie-orthogonale",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "mathematiques",
+  "numero_chapitre": 14,
+  "titre_chapitre": "Symétrie orthogonale par rapport à une droite",
+  "duree_heures": 8,
+  "objectifs_pedagogiques": [
+    "Construire le symétrique d’un point et d’une figure simple par rapport à une droite (d).",
+    "Utiliser les propriétés de conservation (longueurs, alignement, angles, aires).",
+    "Reconnaître et tracer les axes de symétrie d’une figure usuelle."
+  ],
+  "prerequis": [
+    "Tracer une perpendiculaire à l’équerre (chapitre 13).",
+    "Reporter une longueur au compas.",
+    "Médiatrice d’un segment."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle droite est perpendiculaire à $(d)$ et passe par le milieu de $[AB]$ ?",
+      "options": [
+        "la médiatrice de [AB]",
+        "la bissectrice",
+        "un rayon",
+        "une corde"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est la définition de la médiatrice."
+    },
+    {
+      "question": "Si $AH = 3{,}5$ cm, quelle longueur reporte-t-on de l'autre côté pour obtenir $HA'$ ?",
+      "options": [
+        "$3{,}5$ cm",
+        "$7$ cm",
+        "$1{,}75$ cm",
+        "$0$ cm"
+      ],
+      "correctIndex": 0,
+      "explanation": "On reporte la même longueur : HA’ = HA."
+    },
+    {
+      "question": "Combien d'angles droits a un rectangle ?",
+      "options": [
+        "$4$",
+        "$2$",
+        "$3$",
+        "$1$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un rectangle a quatre angles droits."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Symétrique d’un point et d’une figure",
+      "introduction": [
+        "Plie une feuille le long d'une droite $(d)$ après avoir tracé un motif d'un seul côté : en la dépliant, tu obtiens le motif symétrique de l'autre côté. Les ailes d'un papillon, les motifs d'un pagne tissé ou le reflet d'une pirogue dans l'eau calme de la lagune illustrent cette idée."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Le symétrique d’un point",
+          "contenu": [
+            "Soit $(d)$ une droite et $A$ un point qui n'est pas sur $(d)$. Le **symétrique** de $A$ par rapport à $(d)$ est le point $A'$ tel que $(d)$ soit la **médiatrice** du segment $[AA']$. Autrement dit, $(AA')$ est perpendiculaire à $(d)$ et $(d)$ passe par le milieu de $[AA']$. Si $A$ est sur $(d)$, son symétrique est $A$ lui-même : c'est un **point invariant**.",
+            "Pour construire $A'$ à l'équerre et au compas, on trace la perpendiculaire à $(d)$ passant par $A$ ; elle coupe $(d)$ en $H$. On prend l'écartement $HA$ au compas et on le reporte de l'autre côté de $(d)$ sur la même perpendiculaire : on obtient $A'$ avec $HA' = HA$. On code l'angle droit en $H$ et les deux longueurs égales.",
+            "Si l'axe est penché, on ne décale jamais le point horizontalement : le segment $[AA']$ doit toujours être perpendiculaire à $(d)$. Sur du papier quadrillé, on compte les carreaux perpendiculairement à l'axe pour reporter la distance.",
+            "Un point $A$ situé à $2{,}8$ cm de l'axe a son symétrique $A'$ de l'autre côté, lui aussi à $2{,}8$ cm de l'axe : la distance $AA'$ vaut donc $2 \\times 2{,}8 = 5{,}6$ cm. Plus un point est proche de l'axe, plus son symétrique est proche de lui. Pour contrôler une construction, on plie la feuille le long de $(d)$ en la tenant à contre-jour : $A$ et $A'$ doivent se recouvrir."
+          ],
+          "attention": "Méthode et pièges fréquents : le segment $[AA']$ est toujours perpendiculaire à l'axe, même quand l'axe est oblique. Ne décale pas le point « en ligne droite » par rapport à la feuille. Vérifie ensuite que $H$ est bien le milieu de $[AA']$ en mesurant $AH$ et $HA'$. N'oublie pas qu'un point de l'axe est son propre symétrique.",
+          "formules": [
+            "A' \\text{ symétrique de } A \\iff (d) \\text{ médiatrice de } [AA']"
+          ],
+          "methode": {
+            "titre": "Construire le symétrique de A par rapport à (d)",
+            "etapes": [
+              "Tracer à l’équerre la perpendiculaire à (d) passant par A ; elle coupe (d) en H.",
+              "Prendre au compas l’écartement HA.",
+              "Reporter cet écartement de l’autre côté de (d) à partir de H.",
+              "Nommer A’ et coder l’angle droit et les longueurs égales."
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Symétrique d’un segment, d’un triangle, d’un cercle",
+          "contenu": [
+            "Pour construire le symétrique d'une figure, on construit le symétrique de ses points clés et on les relie dans le même ordre. Pour un segment $[AB]$, on construit $A'$ et $B'$ puis on trace $[A'B']$. Pour un triangle $ABC$, on construit $A'$, $B'$, $C'$ puis on trace le triangle $A'B'C'$. On nomme toujours les points symétriques avec la même lettre suivie d'une apostrophe, et dans le même ordre, afin de ne pas mélanger les sommets.",
+            "Pour un cercle $\\mathcal{C}(O\\ ;\\ 3\\text{ cm})$, il suffit de construire le symétrique $O'$ du centre : le symétrique est le cercle de centre $O'$ et de même rayon $3$ cm. La symétrie conserve les longueurs, donc le rayon ne change pas.",
+            "Une droite a pour symétrique une droite : on construit le symétrique de deux de ses points, ou on la prolonge jusqu'à l'axe, car son point d'intersection avec l'axe est invariant.",
+            "Quand une figure touche l'axe, ses points situés sur l'axe ne bougent pas : le symétrique « se recolle » à la figure de départ. Sur une grille, on repère chaque sommet par ses carreaux de distance à l'axe, puis on reporte les mêmes nombres de carreaux de l'autre côté, ce qui évite d'utiliser le compas. Le tracé final se contrôle en vérifiant que $AB = A'B'$ et que chaque segment $[AA']$ est coupé en son milieu par l'axe."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Symétrique d’un cercle",
+              "enonce": "Le cercle $\\mathcal{C}$ a pour centre $O$ et pour rayon $3$ cm, et $(d)$ ne passe pas par $O$. Comment tracer son symétrique $\\mathcal{C}'$ ?",
+              "etapes": [
+                "On construit le symétrique $O'$ de $O$ par rapport à $(d)$.",
+                "La symétrie conserve les longueurs : le rayon reste $3$ cm.",
+                "On trace le cercle de centre $O'$ et de rayon $3$ cm."
+              ],
+              "conclusion": "$\\mathcal{C}'$ est le cercle de centre $O'$ et de rayon $3$ cm."
+            }
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6e-maths-14-symetrie"
+      ]
+    },
+    {
+      "titre": "Conservation et axes de symétrie",
+      "introduction": [
+        "La symétrie orthogonale se comporte comme un pliage : elle déplace les figures sans les déformer, ce qui permet de déduire beaucoup de mesures sans les refaire."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Ce que la symétrie conserve",
+          "contenu": [
+            "La symétrie orthogonale **conserve** les longueurs, l'alignement des points, le milieu d'un segment, la mesure des angles, le parallélisme, les périmètres et les aires. Si $A'B'$ est le symétrique de $AB$ avec $AB = 5{,}2$ cm, alors $A'B' = 5{,}2$ cm.",
+            "En revanche, elle **change le sens** de parcours : un triangle $ABC$ lu dans le sens des aiguilles d'une montre devient un triangle $A'B'C'$ lu dans le sens inverse. Une figure et son symétrique se superposent par pliage, mais pas en glissant sur la feuille. C'est comme ta main droite et ta main gauche : elles ont les mêmes dimensions, mais on ne peut pas faire coïncider l'une avec l'autre sans la retourner.",
+            "Si un triangle a une aire de $12\\ \\text{cm}^2$, son symétrique a aussi une aire de $12\\ \\text{cm}^2$. Un angle de $65°$ a pour symétrique un angle de $65°$. Cette conservation permet de répondre à une question sans rien mesurer : si $ABC$ est rectangle en $C$ et si $A'B'C'$ est son symétrique, alors $A'B'C'$ est rectangle en $C'$. Si $M$ est le milieu de $[AB]$, son symétrique $M'$ est le milieu de $[A'B']$."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Axes de symétrie d’une figure",
+          "contenu": [
+            "Une droite est un **axe de symétrie** d'une figure si le symétrique de la figure par rapport à cette droite est la figure elle-même : en pliant le long de l'axe, les deux moitiés se superposent exactement. On peut chercher les axes par pliage d'un modèle découpé dans du papier. Une figure peut avoir plusieurs axes, un seul ou aucun : un parallélogramme quelconque, par exemple, n'en a aucun.",
+            "Les lettres majuscules d'imprimerie fournissent de bons exemples : la lettre A a un axe vertical, la lettre H en a deux (vertical et horizontal), la lettre R n'en a aucun."
+          ],
+          "tableau": {
+            "titre": "Axes de symétrie des figures usuelles",
+            "headers": [
+              "Figure",
+              "Nombre d’axes",
+              "Axes"
+            ],
+            "rows": [
+              [
+                "Segment [AB]",
+                "2",
+                "sa médiatrice et la droite $(AB)$"
+              ],
+              [
+                "Triangle isocèle",
+                "1",
+                "la médiatrice de la base"
+              ],
+              [
+                "Triangle équilatéral",
+                "3",
+                "les trois médiatrices des côtés"
+              ],
+              [
+                "Rectangle non carré",
+                "2",
+                "les médiatrices des côtés"
+              ],
+              [
+                "Losange non carré",
+                "2",
+                "les deux diagonales"
+              ],
+              [
+                "Carré",
+                "4",
+                "deux médiatrices et deux diagonales"
+              ],
+              [
+                "Cercle",
+                "une infinité",
+                "toute droite passant par $O$"
+              ]
+            ]
+          },
+          "exemples_resolus": [
+            {
+              "titre": "Compter des axes",
+              "enonce": "Combien d'axes de symétrie ont un triangle équilatéral, un rectangle de $6$ cm sur $4$ cm et un losange non carré ?",
+              "etapes": [
+                "Le triangle équilatéral a $3$ axes : les médiatrices de ses trois côtés.",
+                "Le rectangle non carré a $2$ axes : les médiatrices de ses côtés ; ses diagonales n'en sont pas.",
+                "Le losange non carré a $2$ axes : ses deux diagonales."
+              ],
+              "conclusion": "On trouve $3$, $2$ et $2$ axes."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Symétrique d’un segment",
+      "enonce": "On trace une droite $(d)$ et un segment $[AB]$ de longueur $4$ cm qui ne coupe pas $(d)$. 1) Comment construit-on le symétrique $[A'B']$ ? 2) Que vaut $A'B'$ ? 3) Que devient un point situé sur $(d)$ ?",
+      "corrige_etapes": [
+        "1) On construit le symétrique $A'$ de $A$ puis le symétrique $B'$ de $B$ (perpendiculaires à $(d)$ et report de la distance), puis on trace $[A'B']$.",
+        "2) La symétrie conserve les longueurs : $A'B' = AB = 4$ cm.",
+        "3) Un point de l'axe $(d)$ est son propre symétrique : c'est un point invariant."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Distances à l’axe",
+      "enonce": "$A'$ est le symétrique de $A$ par rapport à $(d)$. La perpendiculaire à $(d)$ passant par $A$ coupe $(d)$ en $H$ et $AH = 2{,}8$ cm. 1) Que vaut $HA'$ ? 2) Que vaut $AA'$ ? 3) Quel est le rôle de $(d)$ pour $[AA']$ ?",
+      "corrige_etapes": [
+        "1) $HA' = HA = 2{,}8$ cm.",
+        "2) $AA' = 2 \\times 2{,}8 = 5{,}6$ cm.",
+        "3) $(d)$ est la médiatrice de $[AA']$ : elle passe par son milieu $H$ et lui est perpendiculaire."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Compter les axes",
+      "enonce": "Indiquer le nombre d'axes de symétrie d'un segment, d'un triangle isocèle non équilatéral, d'un triangle équilatéral et d'un losange non carré.",
+      "corrige_etapes": [
+        "Segment : $2$ axes, sa médiatrice et la droite qui le porte.",
+        "Triangle isocèle non équilatéral : $1$ axe, la médiatrice de la base.",
+        "Triangle équilatéral : $3$ axes ; losange non carré : $2$ axes, ses deux diagonales."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Cercle et symétrie",
+      "enonce": "Un cercle $\\mathcal{C}$ de centre $O$ et de rayon $3$ cm est symétrisé par rapport à une droite $(d)$ située à $5$ cm de $O$. 1) Où se trouve le centre $O'$ du cercle symétrique ? 2) Quel est son rayon ? 3) Quelle est la distance $OO'$ ?",
+      "corrige_etapes": [
+        "1) $O'$ est le symétrique de $O$ : il est de l'autre côté de $(d)$, à $5$ cm de $(d)$, sur la perpendiculaire à $(d)$ passant par $O$.",
+        "2) La symétrie conserve les longueurs : le rayon est $3$ cm.",
+        "3) $OO' = 5 + 5 = 10$ cm, car $(d)$ passe par le milieu de $[OO']$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Les lettres de DAKAR et de THIES",
+      "enonce": "On écrit des mots en lettres majuscules d'imprimerie simples. 1) Donner le nombre d'axes de symétrie de chaque lettre de DAKAR. 2) Même question pour THIES. 3) Comparer les deux mots.",
+      "corrige_etapes": [
+        "1) D : $1$ axe horizontal ; A : $1$ axe vertical ; K : $1$ axe horizontal ; A : $1$ axe vertical ; R : aucun axe. Total : $4$ axes.",
+        "2) T : $1$ ; H : $2$ ; I : $2$ ; E : $1$ ; S : aucun. Total : $6$ axes.",
+        "3) Dans les deux mots, $4$ lettres sur $5$ ont au moins un axe, mais THIES a plus d'axes en tout ($6$ contre $4$)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Le motif d’un pagne",
+      "enonce": "Un tisserand dessine un triangle $ABC$ avec $AB = 5$ cm, $BC = 4$ cm et $AC = 3$ cm sur un pagne, puis son symétrique $A'B'C'$ par rapport à un axe $(d)$. 1) Que valent $A'B'$, $B'C'$ et $A'C'$ ? 2) Calculer le périmètre de $A'B'C'$. 3) $A$ est sur l'axe $(d)$ : quelle est la position de $A'$ ? 4) On vérifie à l'équerre que $ABC$ est rectangle en $C$ : que dire de $A'B'C'$ ?",
+      "corrige_etapes": [
+        "1) La symétrie conserve les longueurs : $A'B' = 5$ cm, $B'C' = 4$ cm et $A'C' = 3$ cm.",
+        "2) Périmètre : $5 + 4 + 3 = 12$ cm, le même que celui de $ABC$.",
+        "3) $A$ est sur l'axe : il est invariant, donc $A' = A$.",
+        "4) Si l'équerre montre que $ABC$ est rectangle en $C$, alors la symétrie conservant les angles, $A'B'C'$ est rectangle en $C'$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "$A'$ est le symétrique de $A$ par rapport à $(d)$. Alors $(d)$ est :",
+      "options": [
+        "la médiatrice de [AA’]",
+        "parallèle à [AA’]",
+        "un rayon",
+        "la bissectrice"
+      ],
+      "correctIndex": 0,
+      "explanation": "Par définition de la symétrie orthogonale."
+    },
+    {
+      "question": "Le symétrique d'un point de l'axe $(d)$ est :",
+      "options": [
+        "le point lui-même",
+        "un point hors de (d)",
+        "le milieu de (d)",
+        "il n’existe pas"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un point de l’axe est invariant."
+    },
+    {
+      "question": "Si $AB = 5{,}2$ cm, alors $A'B'$ mesure :",
+      "options": [
+        "$5{,}2$ cm",
+        "$2{,}6$ cm",
+        "$10{,}4$ cm",
+        "$0$ cm"
+      ],
+      "correctIndex": 0,
+      "explanation": "La symétrie conserve les longueurs."
+    },
+    {
+      "question": "Un rectangle non carré possède :",
+      "options": [
+        "2 axes de symétrie",
+        "1 axe",
+        "4 axes",
+        "aucun axe"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les médiatrices de ses côtés."
+    },
+    {
+      "question": "Un carré possède :",
+      "options": [
+        "4 axes de symétrie",
+        "2 axes",
+        "1 axe",
+        "8 axes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Deux médiatrices et deux diagonales."
+    },
+    {
+      "question": "Un triangle équilatéral possède :",
+      "options": [
+        "3 axes de symétrie",
+        "1 axe",
+        "2 axes",
+        "6 axes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les médiatrices de ses trois côtés."
+    },
+    {
+      "question": "Le symétrique d'un cercle de centre $O$ et de rayon $R$ est :",
+      "options": [
+        "un cercle de centre $O'$ et de rayon $R$",
+        "un cercle de centre $O$ et de rayon $2R$",
+        "un segment",
+        "une droite"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le centre est symétrisé, le rayon est conservé."
+    },
+    {
+      "question": "La symétrie orthogonale conserve :",
+      "options": [
+        "les longueurs et les angles",
+        "seulement les angles",
+        "rien",
+        "seulement les aires"
+      ],
+      "correctIndex": 0,
+      "explanation": "Longueurs, angles, alignement, aires."
+    },
+    {
+      "question": "Les diagonales d'un rectangle non carré sont-elles des axes de symétrie ?",
+      "options": [
+        "non",
+        "oui",
+        "toujours",
+        "seulement une"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les coins ne coïncident pas après pliage."
+    },
+    {
+      "question": "Pour construire $A'$, le segment $[AA']$ doit être :",
+      "options": [
+        "perpendiculaire à $(d)$",
+        "parallèle à $(d)$",
+        "horizontal",
+        "égal à $(d)$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Même si l’axe est oblique."
+    },
+    {
+      "question": "Un cercle possède :",
+      "options": [
+        "une infinité d’axes de symétrie",
+        "un axe",
+        "quatre axes",
+        "aucun axe"
+      ],
+      "correctIndex": 0,
+      "explanation": "Toute droite passant par son centre."
+    }
+  ],
+  "fiche_memo": [
+    "A’ symétrique de A par rapport à (d) : (d) est la médiatrice de [AA’].",
+    "Un point de l’axe est son propre symétrique.",
+    "La symétrie conserve longueurs, angles, alignement, périmètres et aires.",
+    "Le symétrique d’un cercle est un cercle de même rayon.",
+    "Carré : 4 axes ; rectangle : 2 ; losange : 2 ; triangle équilatéral : 3 ; triangle isocèle : 1.",
+    "[AA’] est toujours perpendiculaire à l’axe, même oblique."
+  ],
+  "lexique": [
+    {
+      "terme": "Axe de symétrie",
+      "definition": "Droite le long de laquelle on plie une figure pour superposer ses deux moitiés."
+    },
+    {
+      "terme": "Symétrique",
+      "definition": "Image d’un point ou d’une figure par la symétrie."
+    },
+    {
+      "terme": "Point invariant",
+      "definition": "Point qui est son propre symétrique."
+    },
+    {
+      "terme": "Médiatrice",
+      "definition": "Droite perpendiculaire à un segment en son milieu."
+    },
+    {
+      "terme": "Conservation",
+      "definition": "Propriété d’une transformation qui ne change pas une mesure."
+    },
+    {
+      "terme": "Superposable",
+      "definition": "Qui peut recouvrir exactement une autre figure."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Quand A’ est-il le symétrique de A par rapport à (d) ?",
+      "back": "Quand (d) est la médiatrice de [AA’]."
+    },
+    {
+      "tag": "Point invariant",
+      "front": "Quel est le symétrique d’un point de l’axe ?",
+      "back": "Le point lui-même."
+    },
+    {
+      "tag": "Conservation",
+      "front": "Que conserve la symétrie orthogonale ?",
+      "back": "Longueurs, angles, alignement, aires."
+    },
+    {
+      "tag": "Cercle",
+      "front": "Quel est le symétrique d’un cercle ?",
+      "back": "Un cercle de même rayon, de centre O’."
+    },
+    {
+      "tag": "Carré",
+      "front": "Combien d’axes de symétrie a un carré ?",
+      "back": "4 axes."
+    },
+    {
+      "tag": "Piège",
+      "front": "L’axe est oblique : comment reporter le point ?",
+      "back": "Perpendiculairement à l’axe."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Activités géométriques",
+  "resume_court": "Construire le symétrique d’un point, d’un segment, d’un triangle ou d’un cercle par rapport à une droite, utiliser la conservation des longueurs, des angles et des aires, et déterminer les axes de symétrie d’une figure.",
+  "schemas": [
+    {
+      "id": "6e-maths-14-symetrie",
+      "titre": "Symétrie orthogonale et axes de symétrie",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Symétrie orthogonale par rapport à une droite : un triangle et son symétrique, et le nombre d’axes de symétrie de quelques figures\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Symétrie orthogonale d’axe (d)</text>\n  <rect x=\"30\" y=\"38\" width=\"340\" height=\"242\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"200\" y1=\"50\" x2=\"200\" y2=\"248\" stroke=\"#E85D3F\" stroke-width=\"2.5\"/>\n  <text x=\"216\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">(d)</text>\n  <polygon points=\"110,92 160,214 66,176\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2.5\"/>\n  <polygon points=\"290,92 240,214 334,176\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2.5\"/>\n  <line x1=\"110\" y1=\"92\" x2=\"290\" y2=\"92\" stroke=\"#0F172A\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><line x1=\"160\" y1=\"214\" x2=\"240\" y2=\"214\" stroke=\"#0F172A\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><line x1=\"66\" y1=\"176\" x2=\"334\" y2=\"176\" stroke=\"#0F172A\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/>\n  <path d=\"M 190 92 L 190 82 L 200 82\" fill=\"none\" stroke=\"#E85D3F\" stroke-width=\"1.8\"/>\n  <circle cx=\"110\" cy=\"92\" r=\"4\" fill=\"#0F172A\"/><text x=\"100\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">A</text><circle cx=\"160\" cy=\"214\" r=\"4\" fill=\"#0F172A\"/><text x=\"156\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">B</text><circle cx=\"66\" cy=\"176\" r=\"4\" fill=\"#0F172A\"/><text x=\"54\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">C</text>\n  <circle cx=\"290\" cy=\"92\" r=\"4\" fill=\"#0F172A\"/><text x=\"302\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">A’</text><circle cx=\"240\" cy=\"214\" r=\"4\" fill=\"#0F172A\"/><text x=\"244\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">B’</text><circle cx=\"334\" cy=\"176\" r=\"4\" fill=\"#0F172A\"/><text x=\"348\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">C’</text>\n  <text x=\"200\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">(d) est la médiatrice de [AA’], de [BB’] et de [CC’]</text>\n  <rect x=\"390\" y=\"44\" width=\"300\" height=\"236\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"540\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Axes de symétrie</text>\n  <text x=\"540\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Segment : 2 axes</text>\n  <text x=\"540\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Triangle isocèle : 1 axe</text>\n  <text x=\"540\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Triangle équilatéral : 3 axes</text>\n  <text x=\"540\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Rectangle (non carré) : 2 axes</text>\n  <text x=\"540\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Losange (non carré) : 2 axes</text>\n  <text x=\"540\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Carré : 4 axes</text>\n  <text x=\"540\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Cercle : une infinité d’axes</text>\n  <text x=\"540\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">La symétrie conserve les longueurs</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "$A'$ est le symétrique de $A$ : $(d)$ est la médiatrice de $[AA']$."
+        },
+        {
+          "num": 2,
+          "label": "Le triangle $A'B'C'$ est superposable à $ABC$ : longueurs, angles et aire sont conservés."
+        },
+        {
+          "num": 3,
+          "label": "Nombre d'axes : segment $2$, rectangle $2$, losange $2$, triangle équilatéral $3$, carré $4$."
+        }
+      ]
+    }
+  ]
+}

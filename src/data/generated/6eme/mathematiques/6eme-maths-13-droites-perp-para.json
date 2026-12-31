@@ -1,0 +1,490 @@
+{
+  "id": "6eme-maths-13-droites-perp-para",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "mathematiques",
+  "numero_chapitre": 13,
+  "titre_chapitre": "Droites perpendiculaires et droites parallèles",
+  "duree_heures": 8,
+  "objectifs_pedagogiques": [
+    "Reconnaître et tracer deux droites perpendiculaires ou parallèles à la règle et à l’équerre.",
+    "Construire la médiatrice d’un segment à l’équerre ou au compas et utiliser son équidistance.",
+    "Utiliser les trois propriétés reliant parallélisme et perpendicularité dans un raisonnement."
+  ],
+  "prerequis": [
+    "Notation d’une droite, d’un segment et du milieu (chapitre 11).",
+    "Usage de la règle et de l’équerre."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle est la mesure d'un angle droit ?",
+      "options": [
+        "$90°$",
+        "$45°$",
+        "$180°$",
+        "$60°$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un angle droit mesure 90 degrés."
+    },
+    {
+      "question": "Si $I$ est le milieu de $[AB]$ avec $AB = 8$ cm, alors $AI$ vaut :",
+      "options": [
+        "$4$ cm",
+        "$8$ cm",
+        "$16$ cm",
+        "$2$ cm"
+      ],
+      "correctIndex": 0,
+      "explanation": "$8 \\div 2 = 4$."
+    },
+    {
+      "question": "Quel instrument sert à vérifier un angle droit ?",
+      "options": [
+        "l’équerre",
+        "le compas",
+        "la règle seule",
+        "le rapporteur gradué en cm"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’équerre possède un angle droit."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Perpendiculaires et parallèles",
+      "introduction": [
+        "Sur les rails du TER entre Dakar et Diamniadio, les deux rails gardent toujours le même écartement : ils sont **parallèles**. Une traverse posée en travers des rails forme avec chacun d'eux un angle droit : elle est **perpendiculaire** aux deux. Ces deux situations structurent toute la géométrie plane."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Définitions et notations",
+          "contenu": [
+            "Deux droites sont **perpendiculaires** quand elles se coupent en formant un angle droit ($90°$). On note $(d_1) \\perp (d_2)$. Le point où elles se coupent est le pied de la perpendiculaire. Sur un dessin, on code l'angle droit par un petit carré.",
+            "Deux droites sont **parallèles** quand elles n'ont aucun point commun, ou quand elles sont confondues. On note $(d_1) \\parallel (d_2)$. Deux droites parallèles gardent partout le même écartement, comme les lignes d'un cahier ou les bords d'une route goudronnée.",
+            "Par un point $A$ donné, il passe **une seule** droite perpendiculaire à une droite $(d)$ donnée et **une seule** droite parallèle à $(d)$. Si $A$ est sur $(d)$, la parallèle est $(d)$ elle-même.",
+            "On rencontre ces droites partout : les bords d'une feuille ou d'un tableau sont perpendiculaires deux à deux, les rayures d'un pagne ou les lignes d'un cahier sont parallèles. Dans un plan de ville comme celui de Dakar-Plateau, de nombreuses rues se coupent à angle droit, et celles qui ne se rencontrent jamais sont parallèles."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confonds pas les symboles $\\perp$ (perpendiculaire) et $\\parallel$ (parallèle). Deux droites qui ont l'air de ne pas se couper sur la feuille ne sont pas forcément parallèles : on ne décide jamais « à l'œil », on vérifie à l'équerre ou on utilise une propriété du cours. N'oublie pas de coder l'angle droit sur le dessin.",
+          "formules": [
+            "(d_1) \\perp (d_2) \\qquad (d_1) \\parallel (d_2)"
+          ],
+          "tableau": {
+            "titre": "Perpendiculaires et parallèles",
+            "headers": [
+              "Notion",
+              "Notation",
+              "Ce qu’on observe"
+            ],
+            "rows": [
+              [
+                "Droites perpendiculaires",
+                "$(d_1) \\perp (d_2)$",
+                "Elles se coupent en formant un angle droit"
+              ],
+              [
+                "Droites parallèles",
+                "$(d_1) \\parallel (d_2)$",
+                "Elles ne se coupent jamais"
+              ],
+              [
+                "Droites sécantes",
+                "sans notation",
+                "Elles ont un seul point commun"
+              ],
+              [
+                "Médiatrice",
+                "$(\\Delta)$",
+                "Perpendiculaire au segment en son milieu"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Tracer à l’équerre et à la règle",
+          "contenu": [
+            "Pour tracer la perpendiculaire à $(d)$ passant par $A$, on pose un côté de l'angle droit de l'équerre le long de $(d)$, on la fait glisser jusqu'à ce que l'autre côté de l'angle droit passe par $A$, puis on trace le long de ce côté. On code ensuite l'angle droit.",
+            "Pour tracer la parallèle à $(d)$ passant par $A$, on cale l'équerre contre $(d)$ et on appuie une règle contre un autre côté de l'équerre. La règle devient un rail fixe. On fait glisser l'équerre le long de la règle jusqu'à ce que le bord passe par $A$, puis on trace. Autre méthode : on trace la perpendiculaire $(p)$ à $(d)$ passant par $A$, puis la perpendiculaire à $(p)$ passant par $A$ : c'est la parallèle cherchée.",
+            "Pendant un glissement, la règle ne doit pas bouger, sinon la parallèle obtenue est fausse. Dans un cahier à carreaux, les lignes du quadrillage fournissent déjà des droites parallèles et perpendiculaires, ce qui permet de vérifier son tracé."
+          ],
+          "methode": {
+            "titre": "Tracer la parallèle à (d) passant par A",
+            "etapes": [
+              "Poser l’équerre contre (d) et appuyer une règle contre un autre côté.",
+              "Maintenir la règle fixe, comme un rail.",
+              "Faire glisser l’équerre jusqu’à ce que son bord passe par A.",
+              "Tracer le long du bord, puis nommer la droite obtenue."
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "6e-maths-13-perp-para"
+      ]
+    },
+    {
+      "titre": "La médiatrice d’un segment",
+      "introduction": [
+        "Pour partager équitablement un terrain entre deux voisins, on cherche la ligne qui est à égale distance de leurs deux maisons. En géométrie, cette ligne est la **médiatrice** du segment qui joint les deux maisons."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Définition et construction",
+          "contenu": [
+            "La **médiatrice** d'un segment $[AB]$ est la droite perpendiculaire à $(AB)$ qui passe par le milieu $I$ de $[AB]$. Tout point $M$ de la médiatrice est à égale distance des extrémités : $MA = MB$. Réciproquement, un point tel que $MA = MB$ est sur la médiatrice.",
+            "Pour construire la médiatrice de $[AB]$ avec $AB = 6$ cm à l'équerre, on place le milieu $I$ avec $AI = 3$ cm, puis on trace la perpendiculaire à $(AB)$ passant par $I$. Au compas, on choisit un écartement supérieur à la moitié de $AB$, on trace deux arcs de centre $A$ puis de centre $B$ avec ce même écartement. Ils se coupent en deux points $P$ et $Q$, et la droite $(PQ)$ est la médiatrice de $[AB]$.",
+            "La médiatrice sert aussi à trouver le milieu sans règle graduée : le point où $(PQ)$ coupe $[AB]$ est le milieu $I$. Elle permet enfin de placer des points à égale distance de deux repères, par exemple l'emplacement d'un puits équidistant de deux villages."
+          ],
+          "formules": [
+            "M \\in (\\Delta) \\iff MA = MB"
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Utiliser la médiatrice",
+              "enonce": "Le segment $[EF]$ mesure $6$ cm. Sa médiatrice $(\\Delta)$ le coupe en $I$. Un point $M$ de $(\\Delta)$ vérifie $MF = 5$ cm. Que valent $EI$ et $ME$ ?",
+              "etapes": [
+                "$I$ est le milieu de $[EF]$ : $EI = 6 \\div 2 = 3$ cm.",
+                "$M$ est sur la médiatrice de $[EF]$ : il est à égale distance de $E$ et de $F$.",
+                "Donc $ME = MF = 5$ cm."
+              ],
+              "conclusion": "$EI = 3$ cm et $ME = 5$ cm, sans aucune mesure sur la figure."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Les trois propriétés pour démontrer",
+      "introduction": [
+        "En 6ème, on ne justifie jamais une réponse par « ça se voit sur la figure ». On part des données de l'énoncé et on applique une propriété du cours."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Parallélisme et perpendicularité",
+          "contenu": [
+            "**Propriété 1.** Si deux droites sont perpendiculaires à une même troisième, alors elles sont parallèles entre elles. **Propriété 2.** Si deux droites sont parallèles à une même troisième, alors elles sont parallèles entre elles. **Propriété 3.** Si deux droites sont parallèles, toute droite perpendiculaire à l'une est aussi perpendiculaire à l'autre.",
+            "Pour rédiger, on suit trois lignes : « Je sais que… », « Or… » (on cite la propriété), « Donc… » (on conclut avec le symbole). Exemple : on sait que $(a) \\perp (b)$ et $(c) \\perp (b)$. Or deux droites perpendiculaires à une même droite sont parallèles. Donc $(a) \\parallel (c)$.",
+            "Chaque propriété s'applique à une configuration précise : avant de conclure, on repère les deux droites données et la troisième qui les relie. Si on confond les trois propriétés, on écrit une conclusion fausse, par exemple « perpendiculaires » à la place de « parallèles ». Un schéma à main levée aide à choisir.",
+            "Dans un quartier dont les rues $(a)$ et $(c)$ sont perpendiculaires à la même avenue $(b)$, les rues $(a)$ et $(c)$ sont parallèles. Si une quatrième rue $(d)$ est parallèle à $(a)$, elle est aussi perpendiculaire à l'avenue $(b)$. On enchaîne ainsi plusieurs propriétés."
+          ],
+          "formules": [
+            "\\perp + \\perp \\Rightarrow \\parallel \\qquad \\parallel + \\parallel \\Rightarrow \\parallel \\qquad \\parallel + \\perp \\Rightarrow \\perp"
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Rédiger une justification",
+              "enonce": "Les rues $(a)$ et $(c)$ sont perpendiculaires à la rue $(b)$, et la rue $(d)$ est parallèle à $(a)$. Que dire de $(d)$ et $(b)$ ?",
+              "etapes": [
+                "Je sais que $(d) \\parallel (a)$ et que $(a) \\perp (b)$.",
+                "Or si deux droites sont parallèles, toute perpendiculaire à l'une est perpendiculaire à l'autre.",
+                "Donc $(d) \\perp (b)$."
+              ],
+              "conclusion": "La rue $(d)$ est perpendiculaire à la rue $(b)$."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Les symboles",
+      "enonce": "Écrire avec les symboles $\\perp$ et $\\parallel$ : 1) $(d_1)$ et $(d_2)$ se coupent en formant un angle droit. 2) $(d_3)$ et $(d_4)$ n'ont aucun point commun. 3) Que doit-on coder sur un dessin pour montrer un angle droit ?",
+      "corrige_etapes": [
+        "1) $(d_1) \\perp (d_2)$ : elles sont perpendiculaires.",
+        "2) $(d_3) \\parallel (d_4)$ : elles sont parallèles, sans point commun.",
+        "3) On code l'angle droit par un petit carré placé dans l'angle, au point d'intersection des deux droites."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Trois propriétés",
+      "enonce": "Compléter par $\\parallel$ ou $\\perp$ : 1) $(a) \\perp (b)$ et $(c) \\perp (b)$, donc $(a)\\ ...\\ (c)$. 2) $(a) \\parallel (b)$ et $(b) \\parallel (c)$, donc $(a)\\ ...\\ (c)$. 3) $(a) \\parallel (b)$ et $(e) \\perp (a)$, donc $(e)\\ ...\\ (b)$.",
+      "corrige_etapes": [
+        "1) $(a) \\parallel (c)$, car deux perpendiculaires à une même droite sont parallèles entre elles.",
+        "2) $(a) \\parallel (c)$, car deux parallèles à une même droite sont parallèles entre elles.",
+        "3) $(e) \\perp (b)$, car une perpendiculaire à l'une de deux parallèles est perpendiculaire à l'autre."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Médiatrice de [EF]",
+      "enonce": "Le segment $[EF]$ mesure $6$ cm et sa médiatrice $(\\Delta)$ le coupe en $I$. 1) Calculer $EI$. 2) Un point $M$ de $(\\Delta)$ vérifie $MF = 5$ cm : que vaut $ME$ ? 3) Quelle est la position de $(\\Delta)$ par rapport à $(EF)$ ?",
+      "corrige_etapes": [
+        "1) $I$ est le milieu de $[EF]$ : $EI = 6 \\div 2 = 3$ cm.",
+        "2) $M$ est sur la médiatrice : $ME = MF = 5$ cm.",
+        "3) La médiatrice est perpendiculaire à $(EF)$ au point $I$ : $(\\Delta) \\perp (EF)$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Les rues d’un quartier de Pikine",
+      "enonce": "Dans un quartier de Pikine, les rues $(a)$ et $(c)$ sont perpendiculaires à la rue $(b)$, et la rue $(d)$ est parallèle à la rue $(a)$. 1) Que dire de $(a)$ et $(c)$ ? Justifier. 2) Que dire de $(d)$ et $(b)$ ? Justifier. 3) Combien de droites passant par un point $H$ sont parallèles à $(b)$ ?",
+      "corrige_etapes": [
+        "1) $(a) \\perp (b)$ et $(c) \\perp (b)$ : deux perpendiculaires à une même droite sont parallèles, donc $(a) \\parallel (c)$.",
+        "2) $(d) \\parallel (a)$ et $(a) \\perp (b)$ : une perpendiculaire à l'une de deux parallèles l'est aussi à l'autre, donc $(d) \\perp (b)$.",
+        "3) Il n'y en a qu'une seule : on trace la perpendiculaire $(p)$ à $(b)$ passant par $H$, puis la perpendiculaire à $(p)$ passant par $H$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Le puits des deux villages",
+      "enonce": "Deux villages $A$ et $B$ sont distants de $12$ km. On veut creuser un puits $P$ à égale distance des deux villages. 1) Sur quelle ligne se trouve $P$ ? 2) Le puits est à $7$ km du village $A$ : à quelle distance est-il de $B$ ? 3) Où est le milieu du segment $[AB]$ ?",
+      "corrige_etapes": [
+        "1) $P$ est sur la médiatrice de $[AB]$, la droite perpendiculaire à $(AB)$ passant par le milieu de $[AB]$.",
+        "2) $P$ est équidistant de $A$ et de $B$ : $PB = PA = 7$ km.",
+        "3) Le milieu $I$ de $[AB]$ est à $12 \\div 2 = 6$ km de chaque village, sur la médiatrice."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Construction et justification",
+      "enonce": "Tracer une droite $(d)$ et un point $A$ qui n'est pas sur $(d)$. 1) Construire la perpendiculaire $(d_1)$ à $(d)$ passant par $A$. 2) Construire la perpendiculaire $(d_2)$ à $(d_1)$ passant par $A$. 3) Que dire de $(d_2)$ et de $(d)$ ? Justifier. 4) Combien de droites passant par $A$ sont parallèles à $(d)$ ?",
+      "corrige_etapes": [
+        "1) On pose l'équerre le long de $(d)$, on la glisse jusqu'à $A$ et on trace $(d_1)$, puis on code l'angle droit.",
+        "2) On pose l'équerre le long de $(d_1)$, on la fait glisser jusqu'à $A$ et on trace $(d_2)$.",
+        "3) $(d_1) \\perp (d)$ et $(d_1) \\perp (d_2)$ : deux perpendiculaires à une même droite sont parallèles, donc $(d_2) \\parallel (d)$.",
+        "4) Il n'y en a qu'une seule : $(d_2)$, par unicité de la parallèle passant par un point donné."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel symbole signifie « est perpendiculaire à » ?",
+      "options": [
+        "$\\perp$",
+        "$\\parallel$",
+        "$\\in$",
+        "$\\neq$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le symbole ⊥ signifie perpendiculaire."
+    },
+    {
+      "question": "Si $(d_1) \\perp (\\Delta)$ et $(d_2) \\perp (\\Delta)$, alors :",
+      "options": [
+        "$(d_1) \\parallel (d_2)$",
+        "$(d_1) \\perp (d_2)$",
+        "on ne peut rien dire",
+        "$(d_1) = (d_2)$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Deux perpendiculaires à une même droite sont parallèles."
+    },
+    {
+      "question": "Si $(d_1) \\parallel (d_2)$ et $(d_3) \\perp (d_1)$, alors :",
+      "options": [
+        "$(d_3) \\perp (d_2)$",
+        "$(d_3) \\parallel (d_2)$",
+        "$(d_3) = (d_2)$",
+        "on ne peut rien dire"
+      ],
+      "correctIndex": 0,
+      "explanation": "Une perpendiculaire à l’une est perpendiculaire à l’autre."
+    },
+    {
+      "question": "Tout point $M$ de la médiatrice de $[AB]$ vérifie :",
+      "options": [
+        "$MA = MB$",
+        "$MA = AB$",
+        "$MB = 2 \\times MA$",
+        "$MA + MB = 0$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il est équidistant des extrémités."
+    },
+    {
+      "question": "La médiatrice de $[AB]$ passe par :",
+      "options": [
+        "le milieu de [AB]",
+        "le point A",
+        "le point B",
+        "aucun point de [AB]"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle coupe le segment en son milieu."
+    },
+    {
+      "question": "Par un point donné, combien de droites parallèles à $(d)$ peut-on tracer ?",
+      "options": [
+        "une seule",
+        "deux",
+        "une infinité",
+        "aucune"
+      ],
+      "correctIndex": 0,
+      "explanation": "La parallèle passant par un point est unique."
+    },
+    {
+      "question": "Deux droites parallèles ont :",
+      "options": [
+        "aucun point commun",
+        "un seul point commun",
+        "deux points communs",
+        "un angle droit"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elles ne se coupent jamais (ou sont confondues)."
+    },
+    {
+      "question": "Que doit-on coder pour montrer que deux droites sont perpendiculaires ?",
+      "options": [
+        "l’angle droit",
+        "la longueur",
+        "le milieu",
+        "le rayon"
+      ],
+      "correctIndex": 0,
+      "explanation": "On place un petit carré dans l’angle droit."
+    },
+    {
+      "question": "Si $AB = 10$ cm et $I$ est le milieu de $[AB]$, alors $AI$ vaut :",
+      "options": [
+        "$5$ cm",
+        "$10$ cm",
+        "$20$ cm",
+        "$2$ cm"
+      ],
+      "correctIndex": 0,
+      "explanation": "$10 \\div 2 = 5$."
+    },
+    {
+      "question": "Pour tracer une parallèle avec l'équerre, la règle sert de :",
+      "options": [
+        "rail fixe",
+        "compas",
+        "rapporteur",
+        "axe de symétrie"
+      ],
+      "correctIndex": 0,
+      "explanation": "On fait glisser l’équerre contre la règle immobile."
+    },
+    {
+      "question": "$(a) \\parallel (b)$ et $(b) \\parallel (c)$ donnent :",
+      "options": [
+        "$(a) \\parallel (c)$",
+        "$(a) \\perp (c)$",
+        "$(a) = (b)$",
+        "aucune conclusion"
+      ],
+      "correctIndex": 0,
+      "explanation": "Deux parallèles à une même droite sont parallèles."
+    }
+  ],
+  "fiche_memo": [
+    "⊥ + ⊥ donne // ; // + // donne // ; // + ⊥ donne ⊥.",
+    "Par un point : une seule perpendiculaire et une seule parallèle à une droite donnée.",
+    "Médiatrice de [AB] : perpendiculaire à (AB) au milieu de [AB].",
+    "M sur la médiatrice de [AB] : MA = MB.",
+    "Rédiger : Je sais que… Or… Donc…",
+    "Toujours coder l’angle droit sur la figure."
+  ],
+  "lexique": [
+    {
+      "terme": "Perpendiculaires",
+      "definition": "Droites qui se coupent en formant un angle droit."
+    },
+    {
+      "terme": "Parallèles",
+      "definition": "Droites sans point commun ou confondues."
+    },
+    {
+      "terme": "Médiatrice",
+      "definition": "Droite perpendiculaire à un segment en son milieu."
+    },
+    {
+      "terme": "Équidistant",
+      "definition": "À la même distance de deux points."
+    },
+    {
+      "terme": "Sécantes",
+      "definition": "Droites qui se coupent en un point."
+    },
+    {
+      "terme": "Pied de la perpendiculaire",
+      "definition": "Point où deux droites perpendiculaires se coupent."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Notation",
+      "front": "Quel symbole pour perpendiculaire ?",
+      "back": "$\\perp$."
+    },
+    {
+      "tag": "Notation",
+      "front": "Quel symbole pour parallèle ?",
+      "back": "$\\parallel$."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Que donnent deux perpendiculaires à une même droite ?",
+      "back": "Deux droites parallèles."
+    },
+    {
+      "tag": "Propriété",
+      "front": "Que donne une perpendiculaire à l’une de deux parallèles ?",
+      "back": "Elle est perpendiculaire à l’autre."
+    },
+    {
+      "tag": "Médiatrice",
+      "front": "Quelle propriété a un point de la médiatrice de [AB] ?",
+      "back": "$MA = MB$."
+    },
+    {
+      "tag": "Piège",
+      "front": "Peut-on décider « à l’œil » que deux droites sont parallèles ?",
+      "back": "Non, on vérifie ou on utilise une propriété."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Activités géométriques",
+  "resume_court": "Reconnaître, noter et tracer des droites perpendiculaires et parallèles à la règle, à l’équerre et au compas, construire la médiatrice d’un segment et rédiger un raisonnement avec les trois propriétés de cours.",
+  "schemas": [
+    {
+      "id": "6e-maths-13-perp-para",
+      "titre": "Perpendiculaires, parallèles et médiatrice",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Droites perpendiculaires, droites parallèles et médiatrice d’un segment\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Perpendiculaires, parallèles et médiatrice</text>\n  <rect x=\"30\" y=\"38\" width=\"340\" height=\"242\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"50\" y1=\"200\" x2=\"350\" y2=\"200\" stroke=\"#0F172A\" stroke-width=\"2.5\"/>\n  <line x1=\"50\" y1=\"120\" x2=\"350\" y2=\"120\" stroke=\"#3B82F6\" stroke-width=\"2.5\"/>\n  <line x1=\"150\" y1=\"70\" x2=\"150\" y2=\"260\" stroke=\"#E85D3F\" stroke-width=\"2.5\"/>\n  <path d=\"M 150 188 L 162 188 L 162 200\" fill=\"none\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <path d=\"M 150 108 L 162 108 L 162 120\" fill=\"none\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <circle cx=\"150\" cy=\"120\" r=\"4\" fill=\"#0F172A\"/>\n  <text x=\"338\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">(d)</text>\n  <text x=\"338\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#3B82F6\">(d1)</text>\n  <text x=\"171\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">(p)</text>\n  <text x=\"130\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">A</text>\n  <text x=\"270\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">(p) ⊥ (d) et (d1) // (d)</text>\n  <text x=\"270\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">(p) ⊥ (d1) aussi</text>\n  <rect x=\"390\" y=\"44\" width=\"300\" height=\"236\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"540\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Médiatrice d’un segment</text>\n  <line x1=\"430\" y1=\"190\" x2=\"650\" y2=\"190\" stroke=\"#0F172A\" stroke-width=\"2.5\"/>\n  <line x1=\"540\" y1=\"82\" x2=\"540\" y2=\"262\" stroke=\"#E85D3F\" stroke-width=\"2.5\"/>\n  <path d=\"M 540 178 L 552 178 L 552 190\" fill=\"none\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <line x1=\"540\" y1=\"108\" x2=\"430\" y2=\"190\" stroke=\"#10B981\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/>\n  <line x1=\"540\" y1=\"108\" x2=\"650\" y2=\"190\" stroke=\"#10B981\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/>\n  <circle cx=\"430\" cy=\"190\" r=\"4\" fill=\"#0F172A\"/><circle cx=\"650\" cy=\"190\" r=\"4\" fill=\"#0F172A\"/>\n  <circle cx=\"540\" cy=\"190\" r=\"4\" fill=\"#0F172A\"/><circle cx=\"540\" cy=\"108\" r=\"4\" fill=\"#0F172A\"/>\n  <text x=\"424\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">A</text><text x=\"656\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">B</text>\n  <text x=\"526\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">I</text><text x=\"556\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">M</text>\n  <text x=\"582\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">médiatrice (Δ)</text>\n  <text x=\"606\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">AI = IB</text><text x=\"606\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">MA = MB</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "$(p) \\perp (d)$ et $(d_1) \\parallel (d)$ : la perpendiculaire à l'une est perpendiculaire à l'autre."
+        },
+        {
+          "num": 2,
+          "label": "La médiatrice $(\\Delta)$ de $[AB]$ passe par le milieu $I$ et est perpendiculaire à $(AB)$."
+        },
+        {
+          "num": 3,
+          "label": "Un point $M$ de la médiatrice vérifie $MA = MB$."
+        }
+      ]
+    }
+  ]
+}

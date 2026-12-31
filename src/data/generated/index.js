@@ -195751,6 +195751,1956 @@ export const GENERATED_CHAPTERS_RAW = [
     ]
   },
   {
+    "id": "6eme-maths-13-droites-perp-para",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "mathematiques",
+    "numero_chapitre": 13,
+    "titre_chapitre": "Droites perpendiculaires et droites parallèles",
+    "duree_heures": 8,
+    "objectifs_pedagogiques": [
+      "Reconnaître et tracer deux droites perpendiculaires ou parallèles à la règle et à l’équerre.",
+      "Construire la médiatrice d’un segment à l’équerre ou au compas et utiliser son équidistance.",
+      "Utiliser les trois propriétés reliant parallélisme et perpendicularité dans un raisonnement."
+    ],
+    "prerequis": [
+      "Notation d’une droite, d’un segment et du milieu (chapitre 11).",
+      "Usage de la règle et de l’équerre."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quelle est la mesure d'un angle droit ?",
+        "options": [
+          "$90°$",
+          "$45°$",
+          "$180°$",
+          "$60°$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un angle droit mesure 90 degrés."
+      },
+      {
+        "question": "Si $I$ est le milieu de $[AB]$ avec $AB = 8$ cm, alors $AI$ vaut :",
+        "options": [
+          "$4$ cm",
+          "$8$ cm",
+          "$16$ cm",
+          "$2$ cm"
+        ],
+        "correctIndex": 0,
+        "explanation": "$8 \\div 2 = 4$."
+      },
+      {
+        "question": "Quel instrument sert à vérifier un angle droit ?",
+        "options": [
+          "l’équerre",
+          "le compas",
+          "la règle seule",
+          "le rapporteur gradué en cm"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’équerre possède un angle droit."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Perpendiculaires et parallèles",
+        "introduction": [
+          "Sur les rails du TER entre Dakar et Diamniadio, les deux rails gardent toujours le même écartement : ils sont **parallèles**. Une traverse posée en travers des rails forme avec chacun d'eux un angle droit : elle est **perpendiculaire** aux deux. Ces deux situations structurent toute la géométrie plane."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Définitions et notations",
+            "contenu": [
+              "Deux droites sont **perpendiculaires** quand elles se coupent en formant un angle droit ($90°$). On note $(d_1) \\perp (d_2)$. Le point où elles se coupent est le pied de la perpendiculaire. Sur un dessin, on code l'angle droit par un petit carré.",
+              "Deux droites sont **parallèles** quand elles n'ont aucun point commun, ou quand elles sont confondues. On note $(d_1) \\parallel (d_2)$. Deux droites parallèles gardent partout le même écartement, comme les lignes d'un cahier ou les bords d'une route goudronnée.",
+              "Par un point $A$ donné, il passe **une seule** droite perpendiculaire à une droite $(d)$ donnée et **une seule** droite parallèle à $(d)$. Si $A$ est sur $(d)$, la parallèle est $(d)$ elle-même.",
+              "On rencontre ces droites partout : les bords d'une feuille ou d'un tableau sont perpendiculaires deux à deux, les rayures d'un pagne ou les lignes d'un cahier sont parallèles. Dans un plan de ville comme celui de Dakar-Plateau, de nombreuses rues se coupent à angle droit, et celles qui ne se rencontrent jamais sont parallèles."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confonds pas les symboles $\\perp$ (perpendiculaire) et $\\parallel$ (parallèle). Deux droites qui ont l'air de ne pas se couper sur la feuille ne sont pas forcément parallèles : on ne décide jamais « à l'œil », on vérifie à l'équerre ou on utilise une propriété du cours. N'oublie pas de coder l'angle droit sur le dessin.",
+            "formules": [
+              "(d_1) \\perp (d_2) \\qquad (d_1) \\parallel (d_2)"
+            ],
+            "tableau": {
+              "titre": "Perpendiculaires et parallèles",
+              "headers": [
+                "Notion",
+                "Notation",
+                "Ce qu’on observe"
+              ],
+              "rows": [
+                [
+                  "Droites perpendiculaires",
+                  "$(d_1) \\perp (d_2)$",
+                  "Elles se coupent en formant un angle droit"
+                ],
+                [
+                  "Droites parallèles",
+                  "$(d_1) \\parallel (d_2)$",
+                  "Elles ne se coupent jamais"
+                ],
+                [
+                  "Droites sécantes",
+                  "sans notation",
+                  "Elles ont un seul point commun"
+                ],
+                [
+                  "Médiatrice",
+                  "$(\\Delta)$",
+                  "Perpendiculaire au segment en son milieu"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Tracer à l’équerre et à la règle",
+            "contenu": [
+              "Pour tracer la perpendiculaire à $(d)$ passant par $A$, on pose un côté de l'angle droit de l'équerre le long de $(d)$, on la fait glisser jusqu'à ce que l'autre côté de l'angle droit passe par $A$, puis on trace le long de ce côté. On code ensuite l'angle droit.",
+              "Pour tracer la parallèle à $(d)$ passant par $A$, on cale l'équerre contre $(d)$ et on appuie une règle contre un autre côté de l'équerre. La règle devient un rail fixe. On fait glisser l'équerre le long de la règle jusqu'à ce que le bord passe par $A$, puis on trace. Autre méthode : on trace la perpendiculaire $(p)$ à $(d)$ passant par $A$, puis la perpendiculaire à $(p)$ passant par $A$ : c'est la parallèle cherchée.",
+              "Pendant un glissement, la règle ne doit pas bouger, sinon la parallèle obtenue est fausse. Dans un cahier à carreaux, les lignes du quadrillage fournissent déjà des droites parallèles et perpendiculaires, ce qui permet de vérifier son tracé."
+            ],
+            "methode": {
+              "titre": "Tracer la parallèle à (d) passant par A",
+              "etapes": [
+                "Poser l’équerre contre (d) et appuyer une règle contre un autre côté.",
+                "Maintenir la règle fixe, comme un rail.",
+                "Faire glisser l’équerre jusqu’à ce que son bord passe par A.",
+                "Tracer le long du bord, puis nommer la droite obtenue."
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "6e-maths-13-perp-para"
+        ]
+      },
+      {
+        "titre": "La médiatrice d’un segment",
+        "introduction": [
+          "Pour partager équitablement un terrain entre deux voisins, on cherche la ligne qui est à égale distance de leurs deux maisons. En géométrie, cette ligne est la **médiatrice** du segment qui joint les deux maisons."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Définition et construction",
+            "contenu": [
+              "La **médiatrice** d'un segment $[AB]$ est la droite perpendiculaire à $(AB)$ qui passe par le milieu $I$ de $[AB]$. Tout point $M$ de la médiatrice est à égale distance des extrémités : $MA = MB$. Réciproquement, un point tel que $MA = MB$ est sur la médiatrice.",
+              "Pour construire la médiatrice de $[AB]$ avec $AB = 6$ cm à l'équerre, on place le milieu $I$ avec $AI = 3$ cm, puis on trace la perpendiculaire à $(AB)$ passant par $I$. Au compas, on choisit un écartement supérieur à la moitié de $AB$, on trace deux arcs de centre $A$ puis de centre $B$ avec ce même écartement. Ils se coupent en deux points $P$ et $Q$, et la droite $(PQ)$ est la médiatrice de $[AB]$.",
+              "La médiatrice sert aussi à trouver le milieu sans règle graduée : le point où $(PQ)$ coupe $[AB]$ est le milieu $I$. Elle permet enfin de placer des points à égale distance de deux repères, par exemple l'emplacement d'un puits équidistant de deux villages."
+            ],
+            "formules": [
+              "M \\in (\\Delta) \\iff MA = MB"
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Utiliser la médiatrice",
+                "enonce": "Le segment $[EF]$ mesure $6$ cm. Sa médiatrice $(\\Delta)$ le coupe en $I$. Un point $M$ de $(\\Delta)$ vérifie $MF = 5$ cm. Que valent $EI$ et $ME$ ?",
+                "etapes": [
+                  "$I$ est le milieu de $[EF]$ : $EI = 6 \\div 2 = 3$ cm.",
+                  "$M$ est sur la médiatrice de $[EF]$ : il est à égale distance de $E$ et de $F$.",
+                  "Donc $ME = MF = 5$ cm."
+                ],
+                "conclusion": "$EI = 3$ cm et $ME = 5$ cm, sans aucune mesure sur la figure."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Les trois propriétés pour démontrer",
+        "introduction": [
+          "En 6ème, on ne justifie jamais une réponse par « ça se voit sur la figure ». On part des données de l'énoncé et on applique une propriété du cours."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Parallélisme et perpendicularité",
+            "contenu": [
+              "**Propriété 1.** Si deux droites sont perpendiculaires à une même troisième, alors elles sont parallèles entre elles. **Propriété 2.** Si deux droites sont parallèles à une même troisième, alors elles sont parallèles entre elles. **Propriété 3.** Si deux droites sont parallèles, toute droite perpendiculaire à l'une est aussi perpendiculaire à l'autre.",
+              "Pour rédiger, on suit trois lignes : « Je sais que… », « Or… » (on cite la propriété), « Donc… » (on conclut avec le symbole). Exemple : on sait que $(a) \\perp (b)$ et $(c) \\perp (b)$. Or deux droites perpendiculaires à une même droite sont parallèles. Donc $(a) \\parallel (c)$.",
+              "Chaque propriété s'applique à une configuration précise : avant de conclure, on repère les deux droites données et la troisième qui les relie. Si on confond les trois propriétés, on écrit une conclusion fausse, par exemple « perpendiculaires » à la place de « parallèles ». Un schéma à main levée aide à choisir.",
+              "Dans un quartier dont les rues $(a)$ et $(c)$ sont perpendiculaires à la même avenue $(b)$, les rues $(a)$ et $(c)$ sont parallèles. Si une quatrième rue $(d)$ est parallèle à $(a)$, elle est aussi perpendiculaire à l'avenue $(b)$. On enchaîne ainsi plusieurs propriétés."
+            ],
+            "formules": [
+              "\\perp + \\perp \\Rightarrow \\parallel \\qquad \\parallel + \\parallel \\Rightarrow \\parallel \\qquad \\parallel + \\perp \\Rightarrow \\perp"
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Rédiger une justification",
+                "enonce": "Les rues $(a)$ et $(c)$ sont perpendiculaires à la rue $(b)$, et la rue $(d)$ est parallèle à $(a)$. Que dire de $(d)$ et $(b)$ ?",
+                "etapes": [
+                  "Je sais que $(d) \\parallel (a)$ et que $(a) \\perp (b)$.",
+                  "Or si deux droites sont parallèles, toute perpendiculaire à l'une est perpendiculaire à l'autre.",
+                  "Donc $(d) \\perp (b)$."
+                ],
+                "conclusion": "La rue $(d)$ est perpendiculaire à la rue $(b)$."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Les symboles",
+        "enonce": "Écrire avec les symboles $\\perp$ et $\\parallel$ : 1) $(d_1)$ et $(d_2)$ se coupent en formant un angle droit. 2) $(d_3)$ et $(d_4)$ n'ont aucun point commun. 3) Que doit-on coder sur un dessin pour montrer un angle droit ?",
+        "corrige_etapes": [
+          "1) $(d_1) \\perp (d_2)$ : elles sont perpendiculaires.",
+          "2) $(d_3) \\parallel (d_4)$ : elles sont parallèles, sans point commun.",
+          "3) On code l'angle droit par un petit carré placé dans l'angle, au point d'intersection des deux droites."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Trois propriétés",
+        "enonce": "Compléter par $\\parallel$ ou $\\perp$ : 1) $(a) \\perp (b)$ et $(c) \\perp (b)$, donc $(a)\\ ...\\ (c)$. 2) $(a) \\parallel (b)$ et $(b) \\parallel (c)$, donc $(a)\\ ...\\ (c)$. 3) $(a) \\parallel (b)$ et $(e) \\perp (a)$, donc $(e)\\ ...\\ (b)$.",
+        "corrige_etapes": [
+          "1) $(a) \\parallel (c)$, car deux perpendiculaires à une même droite sont parallèles entre elles.",
+          "2) $(a) \\parallel (c)$, car deux parallèles à une même droite sont parallèles entre elles.",
+          "3) $(e) \\perp (b)$, car une perpendiculaire à l'une de deux parallèles est perpendiculaire à l'autre."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Médiatrice de [EF]",
+        "enonce": "Le segment $[EF]$ mesure $6$ cm et sa médiatrice $(\\Delta)$ le coupe en $I$. 1) Calculer $EI$. 2) Un point $M$ de $(\\Delta)$ vérifie $MF = 5$ cm : que vaut $ME$ ? 3) Quelle est la position de $(\\Delta)$ par rapport à $(EF)$ ?",
+        "corrige_etapes": [
+          "1) $I$ est le milieu de $[EF]$ : $EI = 6 \\div 2 = 3$ cm.",
+          "2) $M$ est sur la médiatrice : $ME = MF = 5$ cm.",
+          "3) La médiatrice est perpendiculaire à $(EF)$ au point $I$ : $(\\Delta) \\perp (EF)$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Les rues d’un quartier de Pikine",
+        "enonce": "Dans un quartier de Pikine, les rues $(a)$ et $(c)$ sont perpendiculaires à la rue $(b)$, et la rue $(d)$ est parallèle à la rue $(a)$. 1) Que dire de $(a)$ et $(c)$ ? Justifier. 2) Que dire de $(d)$ et $(b)$ ? Justifier. 3) Combien de droites passant par un point $H$ sont parallèles à $(b)$ ?",
+        "corrige_etapes": [
+          "1) $(a) \\perp (b)$ et $(c) \\perp (b)$ : deux perpendiculaires à une même droite sont parallèles, donc $(a) \\parallel (c)$.",
+          "2) $(d) \\parallel (a)$ et $(a) \\perp (b)$ : une perpendiculaire à l'une de deux parallèles l'est aussi à l'autre, donc $(d) \\perp (b)$.",
+          "3) Il n'y en a qu'une seule : on trace la perpendiculaire $(p)$ à $(b)$ passant par $H$, puis la perpendiculaire à $(p)$ passant par $H$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Le puits des deux villages",
+        "enonce": "Deux villages $A$ et $B$ sont distants de $12$ km. On veut creuser un puits $P$ à égale distance des deux villages. 1) Sur quelle ligne se trouve $P$ ? 2) Le puits est à $7$ km du village $A$ : à quelle distance est-il de $B$ ? 3) Où est le milieu du segment $[AB]$ ?",
+        "corrige_etapes": [
+          "1) $P$ est sur la médiatrice de $[AB]$, la droite perpendiculaire à $(AB)$ passant par le milieu de $[AB]$.",
+          "2) $P$ est équidistant de $A$ et de $B$ : $PB = PA = 7$ km.",
+          "3) Le milieu $I$ de $[AB]$ est à $12 \\div 2 = 6$ km de chaque village, sur la médiatrice."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Construction et justification",
+        "enonce": "Tracer une droite $(d)$ et un point $A$ qui n'est pas sur $(d)$. 1) Construire la perpendiculaire $(d_1)$ à $(d)$ passant par $A$. 2) Construire la perpendiculaire $(d_2)$ à $(d_1)$ passant par $A$. 3) Que dire de $(d_2)$ et de $(d)$ ? Justifier. 4) Combien de droites passant par $A$ sont parallèles à $(d)$ ?",
+        "corrige_etapes": [
+          "1) On pose l'équerre le long de $(d)$, on la glisse jusqu'à $A$ et on trace $(d_1)$, puis on code l'angle droit.",
+          "2) On pose l'équerre le long de $(d_1)$, on la fait glisser jusqu'à $A$ et on trace $(d_2)$.",
+          "3) $(d_1) \\perp (d)$ et $(d_1) \\perp (d_2)$ : deux perpendiculaires à une même droite sont parallèles, donc $(d_2) \\parallel (d)$.",
+          "4) Il n'y en a qu'une seule : $(d_2)$, par unicité de la parallèle passant par un point donné."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quel symbole signifie « est perpendiculaire à » ?",
+        "options": [
+          "$\\perp$",
+          "$\\parallel$",
+          "$\\in$",
+          "$\\neq$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le symbole ⊥ signifie perpendiculaire."
+      },
+      {
+        "question": "Si $(d_1) \\perp (\\Delta)$ et $(d_2) \\perp (\\Delta)$, alors :",
+        "options": [
+          "$(d_1) \\parallel (d_2)$",
+          "$(d_1) \\perp (d_2)$",
+          "on ne peut rien dire",
+          "$(d_1) = (d_2)$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Deux perpendiculaires à une même droite sont parallèles."
+      },
+      {
+        "question": "Si $(d_1) \\parallel (d_2)$ et $(d_3) \\perp (d_1)$, alors :",
+        "options": [
+          "$(d_3) \\perp (d_2)$",
+          "$(d_3) \\parallel (d_2)$",
+          "$(d_3) = (d_2)$",
+          "on ne peut rien dire"
+        ],
+        "correctIndex": 0,
+        "explanation": "Une perpendiculaire à l’une est perpendiculaire à l’autre."
+      },
+      {
+        "question": "Tout point $M$ de la médiatrice de $[AB]$ vérifie :",
+        "options": [
+          "$MA = MB$",
+          "$MA = AB$",
+          "$MB = 2 \\times MA$",
+          "$MA + MB = 0$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il est équidistant des extrémités."
+      },
+      {
+        "question": "La médiatrice de $[AB]$ passe par :",
+        "options": [
+          "le milieu de [AB]",
+          "le point A",
+          "le point B",
+          "aucun point de [AB]"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle coupe le segment en son milieu."
+      },
+      {
+        "question": "Par un point donné, combien de droites parallèles à $(d)$ peut-on tracer ?",
+        "options": [
+          "une seule",
+          "deux",
+          "une infinité",
+          "aucune"
+        ],
+        "correctIndex": 0,
+        "explanation": "La parallèle passant par un point est unique."
+      },
+      {
+        "question": "Deux droites parallèles ont :",
+        "options": [
+          "aucun point commun",
+          "un seul point commun",
+          "deux points communs",
+          "un angle droit"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elles ne se coupent jamais (ou sont confondues)."
+      },
+      {
+        "question": "Que doit-on coder pour montrer que deux droites sont perpendiculaires ?",
+        "options": [
+          "l’angle droit",
+          "la longueur",
+          "le milieu",
+          "le rayon"
+        ],
+        "correctIndex": 0,
+        "explanation": "On place un petit carré dans l’angle droit."
+      },
+      {
+        "question": "Si $AB = 10$ cm et $I$ est le milieu de $[AB]$, alors $AI$ vaut :",
+        "options": [
+          "$5$ cm",
+          "$10$ cm",
+          "$20$ cm",
+          "$2$ cm"
+        ],
+        "correctIndex": 0,
+        "explanation": "$10 \\div 2 = 5$."
+      },
+      {
+        "question": "Pour tracer une parallèle avec l'équerre, la règle sert de :",
+        "options": [
+          "rail fixe",
+          "compas",
+          "rapporteur",
+          "axe de symétrie"
+        ],
+        "correctIndex": 0,
+        "explanation": "On fait glisser l’équerre contre la règle immobile."
+      },
+      {
+        "question": "$(a) \\parallel (b)$ et $(b) \\parallel (c)$ donnent :",
+        "options": [
+          "$(a) \\parallel (c)$",
+          "$(a) \\perp (c)$",
+          "$(a) = (b)$",
+          "aucune conclusion"
+        ],
+        "correctIndex": 0,
+        "explanation": "Deux parallèles à une même droite sont parallèles."
+      }
+    ],
+    "fiche_memo": [
+      "⊥ + ⊥ donne // ; // + // donne // ; // + ⊥ donne ⊥.",
+      "Par un point : une seule perpendiculaire et une seule parallèle à une droite donnée.",
+      "Médiatrice de [AB] : perpendiculaire à (AB) au milieu de [AB].",
+      "M sur la médiatrice de [AB] : MA = MB.",
+      "Rédiger : Je sais que… Or… Donc…",
+      "Toujours coder l’angle droit sur la figure."
+    ],
+    "lexique": [
+      {
+        "terme": "Perpendiculaires",
+        "definition": "Droites qui se coupent en formant un angle droit."
+      },
+      {
+        "terme": "Parallèles",
+        "definition": "Droites sans point commun ou confondues."
+      },
+      {
+        "terme": "Médiatrice",
+        "definition": "Droite perpendiculaire à un segment en son milieu."
+      },
+      {
+        "terme": "Équidistant",
+        "definition": "À la même distance de deux points."
+      },
+      {
+        "terme": "Sécantes",
+        "definition": "Droites qui se coupent en un point."
+      },
+      {
+        "terme": "Pied de la perpendiculaire",
+        "definition": "Point où deux droites perpendiculaires se coupent."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Notation",
+        "front": "Quel symbole pour perpendiculaire ?",
+        "back": "$\\perp$."
+      },
+      {
+        "tag": "Notation",
+        "front": "Quel symbole pour parallèle ?",
+        "back": "$\\parallel$."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Que donnent deux perpendiculaires à une même droite ?",
+        "back": "Deux droites parallèles."
+      },
+      {
+        "tag": "Propriété",
+        "front": "Que donne une perpendiculaire à l’une de deux parallèles ?",
+        "back": "Elle est perpendiculaire à l’autre."
+      },
+      {
+        "tag": "Médiatrice",
+        "front": "Quelle propriété a un point de la médiatrice de [AB] ?",
+        "back": "$MA = MB$."
+      },
+      {
+        "tag": "Piège",
+        "front": "Peut-on décider « à l’œil » que deux droites sont parallèles ?",
+        "back": "Non, on vérifie ou on utilise une propriété."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Activités géométriques",
+    "resume_court": "Reconnaître, noter et tracer des droites perpendiculaires et parallèles à la règle, à l’équerre et au compas, construire la médiatrice d’un segment et rédiger un raisonnement avec les trois propriétés de cours.",
+    "schemas": [
+      {
+        "id": "6e-maths-13-perp-para",
+        "titre": "Perpendiculaires, parallèles et médiatrice",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Droites perpendiculaires, droites parallèles et médiatrice d’un segment\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Perpendiculaires, parallèles et médiatrice</text>\n  <rect x=\"30\" y=\"38\" width=\"340\" height=\"242\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"50\" y1=\"200\" x2=\"350\" y2=\"200\" stroke=\"#0F172A\" stroke-width=\"2.5\"/>\n  <line x1=\"50\" y1=\"120\" x2=\"350\" y2=\"120\" stroke=\"#3B82F6\" stroke-width=\"2.5\"/>\n  <line x1=\"150\" y1=\"70\" x2=\"150\" y2=\"260\" stroke=\"#E85D3F\" stroke-width=\"2.5\"/>\n  <path d=\"M 150 188 L 162 188 L 162 200\" fill=\"none\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <path d=\"M 150 108 L 162 108 L 162 120\" fill=\"none\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <circle cx=\"150\" cy=\"120\" r=\"4\" fill=\"#0F172A\"/>\n  <text x=\"338\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">(d)</text>\n  <text x=\"338\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#3B82F6\">(d1)</text>\n  <text x=\"171\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">(p)</text>\n  <text x=\"130\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">A</text>\n  <text x=\"270\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">(p) ⊥ (d) et (d1) // (d)</text>\n  <text x=\"270\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">(p) ⊥ (d1) aussi</text>\n  <rect x=\"390\" y=\"44\" width=\"300\" height=\"236\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"540\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Médiatrice d’un segment</text>\n  <line x1=\"430\" y1=\"190\" x2=\"650\" y2=\"190\" stroke=\"#0F172A\" stroke-width=\"2.5\"/>\n  <line x1=\"540\" y1=\"82\" x2=\"540\" y2=\"262\" stroke=\"#E85D3F\" stroke-width=\"2.5\"/>\n  <path d=\"M 540 178 L 552 178 L 552 190\" fill=\"none\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <line x1=\"540\" y1=\"108\" x2=\"430\" y2=\"190\" stroke=\"#10B981\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/>\n  <line x1=\"540\" y1=\"108\" x2=\"650\" y2=\"190\" stroke=\"#10B981\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/>\n  <circle cx=\"430\" cy=\"190\" r=\"4\" fill=\"#0F172A\"/><circle cx=\"650\" cy=\"190\" r=\"4\" fill=\"#0F172A\"/>\n  <circle cx=\"540\" cy=\"190\" r=\"4\" fill=\"#0F172A\"/><circle cx=\"540\" cy=\"108\" r=\"4\" fill=\"#0F172A\"/>\n  <text x=\"424\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">A</text><text x=\"656\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">B</text>\n  <text x=\"526\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">I</text><text x=\"556\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">M</text>\n  <text x=\"582\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">médiatrice (Δ)</text>\n  <text x=\"606\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">AI = IB</text><text x=\"606\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">MA = MB</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "$(p) \\perp (d)$ et $(d_1) \\parallel (d)$ : la perpendiculaire à l'une est perpendiculaire à l'autre."
+          },
+          {
+            "num": 2,
+            "label": "La médiatrice $(\\Delta)$ de $[AB]$ passe par le milieu $I$ et est perpendiculaire à $(AB)$."
+          },
+          {
+            "num": 3,
+            "label": "Un point $M$ de la médiatrice vérifie $MA = MB$."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-maths-14-symetrie-orthogonale",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "mathematiques",
+    "numero_chapitre": 14,
+    "titre_chapitre": "Symétrie orthogonale par rapport à une droite",
+    "duree_heures": 8,
+    "objectifs_pedagogiques": [
+      "Construire le symétrique d’un point et d’une figure simple par rapport à une droite (d).",
+      "Utiliser les propriétés de conservation (longueurs, alignement, angles, aires).",
+      "Reconnaître et tracer les axes de symétrie d’une figure usuelle."
+    ],
+    "prerequis": [
+      "Tracer une perpendiculaire à l’équerre (chapitre 13).",
+      "Reporter une longueur au compas.",
+      "Médiatrice d’un segment."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quelle droite est perpendiculaire à $(d)$ et passe par le milieu de $[AB]$ ?",
+        "options": [
+          "la médiatrice de [AB]",
+          "la bissectrice",
+          "un rayon",
+          "une corde"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est la définition de la médiatrice."
+      },
+      {
+        "question": "Si $AH = 3{,}5$ cm, quelle longueur reporte-t-on de l'autre côté pour obtenir $HA'$ ?",
+        "options": [
+          "$3{,}5$ cm",
+          "$7$ cm",
+          "$1{,}75$ cm",
+          "$0$ cm"
+        ],
+        "correctIndex": 0,
+        "explanation": "On reporte la même longueur : HA’ = HA."
+      },
+      {
+        "question": "Combien d'angles droits a un rectangle ?",
+        "options": [
+          "$4$",
+          "$2$",
+          "$3$",
+          "$1$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un rectangle a quatre angles droits."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Symétrique d’un point et d’une figure",
+        "introduction": [
+          "Plie une feuille le long d'une droite $(d)$ après avoir tracé un motif d'un seul côté : en la dépliant, tu obtiens le motif symétrique de l'autre côté. Les ailes d'un papillon, les motifs d'un pagne tissé ou le reflet d'une pirogue dans l'eau calme de la lagune illustrent cette idée."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Le symétrique d’un point",
+            "contenu": [
+              "Soit $(d)$ une droite et $A$ un point qui n'est pas sur $(d)$. Le **symétrique** de $A$ par rapport à $(d)$ est le point $A'$ tel que $(d)$ soit la **médiatrice** du segment $[AA']$. Autrement dit, $(AA')$ est perpendiculaire à $(d)$ et $(d)$ passe par le milieu de $[AA']$. Si $A$ est sur $(d)$, son symétrique est $A$ lui-même : c'est un **point invariant**.",
+              "Pour construire $A'$ à l'équerre et au compas, on trace la perpendiculaire à $(d)$ passant par $A$ ; elle coupe $(d)$ en $H$. On prend l'écartement $HA$ au compas et on le reporte de l'autre côté de $(d)$ sur la même perpendiculaire : on obtient $A'$ avec $HA' = HA$. On code l'angle droit en $H$ et les deux longueurs égales.",
+              "Si l'axe est penché, on ne décale jamais le point horizontalement : le segment $[AA']$ doit toujours être perpendiculaire à $(d)$. Sur du papier quadrillé, on compte les carreaux perpendiculairement à l'axe pour reporter la distance.",
+              "Un point $A$ situé à $2{,}8$ cm de l'axe a son symétrique $A'$ de l'autre côté, lui aussi à $2{,}8$ cm de l'axe : la distance $AA'$ vaut donc $2 \\times 2{,}8 = 5{,}6$ cm. Plus un point est proche de l'axe, plus son symétrique est proche de lui. Pour contrôler une construction, on plie la feuille le long de $(d)$ en la tenant à contre-jour : $A$ et $A'$ doivent se recouvrir."
+            ],
+            "attention": "Méthode et pièges fréquents : le segment $[AA']$ est toujours perpendiculaire à l'axe, même quand l'axe est oblique. Ne décale pas le point « en ligne droite » par rapport à la feuille. Vérifie ensuite que $H$ est bien le milieu de $[AA']$ en mesurant $AH$ et $HA'$. N'oublie pas qu'un point de l'axe est son propre symétrique.",
+            "formules": [
+              "A' \\text{ symétrique de } A \\iff (d) \\text{ médiatrice de } [AA']"
+            ],
+            "methode": {
+              "titre": "Construire le symétrique de A par rapport à (d)",
+              "etapes": [
+                "Tracer à l’équerre la perpendiculaire à (d) passant par A ; elle coupe (d) en H.",
+                "Prendre au compas l’écartement HA.",
+                "Reporter cet écartement de l’autre côté de (d) à partir de H.",
+                "Nommer A’ et coder l’angle droit et les longueurs égales."
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Symétrique d’un segment, d’un triangle, d’un cercle",
+            "contenu": [
+              "Pour construire le symétrique d'une figure, on construit le symétrique de ses points clés et on les relie dans le même ordre. Pour un segment $[AB]$, on construit $A'$ et $B'$ puis on trace $[A'B']$. Pour un triangle $ABC$, on construit $A'$, $B'$, $C'$ puis on trace le triangle $A'B'C'$. On nomme toujours les points symétriques avec la même lettre suivie d'une apostrophe, et dans le même ordre, afin de ne pas mélanger les sommets.",
+              "Pour un cercle $\\mathcal{C}(O\\ ;\\ 3\\text{ cm})$, il suffit de construire le symétrique $O'$ du centre : le symétrique est le cercle de centre $O'$ et de même rayon $3$ cm. La symétrie conserve les longueurs, donc le rayon ne change pas.",
+              "Une droite a pour symétrique une droite : on construit le symétrique de deux de ses points, ou on la prolonge jusqu'à l'axe, car son point d'intersection avec l'axe est invariant.",
+              "Quand une figure touche l'axe, ses points situés sur l'axe ne bougent pas : le symétrique « se recolle » à la figure de départ. Sur une grille, on repère chaque sommet par ses carreaux de distance à l'axe, puis on reporte les mêmes nombres de carreaux de l'autre côté, ce qui évite d'utiliser le compas. Le tracé final se contrôle en vérifiant que $AB = A'B'$ et que chaque segment $[AA']$ est coupé en son milieu par l'axe."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Symétrique d’un cercle",
+                "enonce": "Le cercle $\\mathcal{C}$ a pour centre $O$ et pour rayon $3$ cm, et $(d)$ ne passe pas par $O$. Comment tracer son symétrique $\\mathcal{C}'$ ?",
+                "etapes": [
+                  "On construit le symétrique $O'$ de $O$ par rapport à $(d)$.",
+                  "La symétrie conserve les longueurs : le rayon reste $3$ cm.",
+                  "On trace le cercle de centre $O'$ et de rayon $3$ cm."
+                ],
+                "conclusion": "$\\mathcal{C}'$ est le cercle de centre $O'$ et de rayon $3$ cm."
+              }
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6e-maths-14-symetrie"
+        ]
+      },
+      {
+        "titre": "Conservation et axes de symétrie",
+        "introduction": [
+          "La symétrie orthogonale se comporte comme un pliage : elle déplace les figures sans les déformer, ce qui permet de déduire beaucoup de mesures sans les refaire."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Ce que la symétrie conserve",
+            "contenu": [
+              "La symétrie orthogonale **conserve** les longueurs, l'alignement des points, le milieu d'un segment, la mesure des angles, le parallélisme, les périmètres et les aires. Si $A'B'$ est le symétrique de $AB$ avec $AB = 5{,}2$ cm, alors $A'B' = 5{,}2$ cm.",
+              "En revanche, elle **change le sens** de parcours : un triangle $ABC$ lu dans le sens des aiguilles d'une montre devient un triangle $A'B'C'$ lu dans le sens inverse. Une figure et son symétrique se superposent par pliage, mais pas en glissant sur la feuille. C'est comme ta main droite et ta main gauche : elles ont les mêmes dimensions, mais on ne peut pas faire coïncider l'une avec l'autre sans la retourner.",
+              "Si un triangle a une aire de $12\\ \\text{cm}^2$, son symétrique a aussi une aire de $12\\ \\text{cm}^2$. Un angle de $65°$ a pour symétrique un angle de $65°$. Cette conservation permet de répondre à une question sans rien mesurer : si $ABC$ est rectangle en $C$ et si $A'B'C'$ est son symétrique, alors $A'B'C'$ est rectangle en $C'$. Si $M$ est le milieu de $[AB]$, son symétrique $M'$ est le milieu de $[A'B']$."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Axes de symétrie d’une figure",
+            "contenu": [
+              "Une droite est un **axe de symétrie** d'une figure si le symétrique de la figure par rapport à cette droite est la figure elle-même : en pliant le long de l'axe, les deux moitiés se superposent exactement. On peut chercher les axes par pliage d'un modèle découpé dans du papier. Une figure peut avoir plusieurs axes, un seul ou aucun : un parallélogramme quelconque, par exemple, n'en a aucun.",
+              "Les lettres majuscules d'imprimerie fournissent de bons exemples : la lettre A a un axe vertical, la lettre H en a deux (vertical et horizontal), la lettre R n'en a aucun."
+            ],
+            "tableau": {
+              "titre": "Axes de symétrie des figures usuelles",
+              "headers": [
+                "Figure",
+                "Nombre d’axes",
+                "Axes"
+              ],
+              "rows": [
+                [
+                  "Segment [AB]",
+                  "2",
+                  "sa médiatrice et la droite $(AB)$"
+                ],
+                [
+                  "Triangle isocèle",
+                  "1",
+                  "la médiatrice de la base"
+                ],
+                [
+                  "Triangle équilatéral",
+                  "3",
+                  "les trois médiatrices des côtés"
+                ],
+                [
+                  "Rectangle non carré",
+                  "2",
+                  "les médiatrices des côtés"
+                ],
+                [
+                  "Losange non carré",
+                  "2",
+                  "les deux diagonales"
+                ],
+                [
+                  "Carré",
+                  "4",
+                  "deux médiatrices et deux diagonales"
+                ],
+                [
+                  "Cercle",
+                  "une infinité",
+                  "toute droite passant par $O$"
+                ]
+              ]
+            },
+            "exemples_resolus": [
+              {
+                "titre": "Compter des axes",
+                "enonce": "Combien d'axes de symétrie ont un triangle équilatéral, un rectangle de $6$ cm sur $4$ cm et un losange non carré ?",
+                "etapes": [
+                  "Le triangle équilatéral a $3$ axes : les médiatrices de ses trois côtés.",
+                  "Le rectangle non carré a $2$ axes : les médiatrices de ses côtés ; ses diagonales n'en sont pas.",
+                  "Le losange non carré a $2$ axes : ses deux diagonales."
+                ],
+                "conclusion": "On trouve $3$, $2$ et $2$ axes."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Symétrique d’un segment",
+        "enonce": "On trace une droite $(d)$ et un segment $[AB]$ de longueur $4$ cm qui ne coupe pas $(d)$. 1) Comment construit-on le symétrique $[A'B']$ ? 2) Que vaut $A'B'$ ? 3) Que devient un point situé sur $(d)$ ?",
+        "corrige_etapes": [
+          "1) On construit le symétrique $A'$ de $A$ puis le symétrique $B'$ de $B$ (perpendiculaires à $(d)$ et report de la distance), puis on trace $[A'B']$.",
+          "2) La symétrie conserve les longueurs : $A'B' = AB = 4$ cm.",
+          "3) Un point de l'axe $(d)$ est son propre symétrique : c'est un point invariant."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Distances à l’axe",
+        "enonce": "$A'$ est le symétrique de $A$ par rapport à $(d)$. La perpendiculaire à $(d)$ passant par $A$ coupe $(d)$ en $H$ et $AH = 2{,}8$ cm. 1) Que vaut $HA'$ ? 2) Que vaut $AA'$ ? 3) Quel est le rôle de $(d)$ pour $[AA']$ ?",
+        "corrige_etapes": [
+          "1) $HA' = HA = 2{,}8$ cm.",
+          "2) $AA' = 2 \\times 2{,}8 = 5{,}6$ cm.",
+          "3) $(d)$ est la médiatrice de $[AA']$ : elle passe par son milieu $H$ et lui est perpendiculaire."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Compter les axes",
+        "enonce": "Indiquer le nombre d'axes de symétrie d'un segment, d'un triangle isocèle non équilatéral, d'un triangle équilatéral et d'un losange non carré.",
+        "corrige_etapes": [
+          "Segment : $2$ axes, sa médiatrice et la droite qui le porte.",
+          "Triangle isocèle non équilatéral : $1$ axe, la médiatrice de la base.",
+          "Triangle équilatéral : $3$ axes ; losange non carré : $2$ axes, ses deux diagonales."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Cercle et symétrie",
+        "enonce": "Un cercle $\\mathcal{C}$ de centre $O$ et de rayon $3$ cm est symétrisé par rapport à une droite $(d)$ située à $5$ cm de $O$. 1) Où se trouve le centre $O'$ du cercle symétrique ? 2) Quel est son rayon ? 3) Quelle est la distance $OO'$ ?",
+        "corrige_etapes": [
+          "1) $O'$ est le symétrique de $O$ : il est de l'autre côté de $(d)$, à $5$ cm de $(d)$, sur la perpendiculaire à $(d)$ passant par $O$.",
+          "2) La symétrie conserve les longueurs : le rayon est $3$ cm.",
+          "3) $OO' = 5 + 5 = 10$ cm, car $(d)$ passe par le milieu de $[OO']$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Les lettres de DAKAR et de THIES",
+        "enonce": "On écrit des mots en lettres majuscules d'imprimerie simples. 1) Donner le nombre d'axes de symétrie de chaque lettre de DAKAR. 2) Même question pour THIES. 3) Comparer les deux mots.",
+        "corrige_etapes": [
+          "1) D : $1$ axe horizontal ; A : $1$ axe vertical ; K : $1$ axe horizontal ; A : $1$ axe vertical ; R : aucun axe. Total : $4$ axes.",
+          "2) T : $1$ ; H : $2$ ; I : $2$ ; E : $1$ ; S : aucun. Total : $6$ axes.",
+          "3) Dans les deux mots, $4$ lettres sur $5$ ont au moins un axe, mais THIES a plus d'axes en tout ($6$ contre $4$)."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Le motif d’un pagne",
+        "enonce": "Un tisserand dessine un triangle $ABC$ avec $AB = 5$ cm, $BC = 4$ cm et $AC = 3$ cm sur un pagne, puis son symétrique $A'B'C'$ par rapport à un axe $(d)$. 1) Que valent $A'B'$, $B'C'$ et $A'C'$ ? 2) Calculer le périmètre de $A'B'C'$. 3) $A$ est sur l'axe $(d)$ : quelle est la position de $A'$ ? 4) On vérifie à l'équerre que $ABC$ est rectangle en $C$ : que dire de $A'B'C'$ ?",
+        "corrige_etapes": [
+          "1) La symétrie conserve les longueurs : $A'B' = 5$ cm, $B'C' = 4$ cm et $A'C' = 3$ cm.",
+          "2) Périmètre : $5 + 4 + 3 = 12$ cm, le même que celui de $ABC$.",
+          "3) $A$ est sur l'axe : il est invariant, donc $A' = A$.",
+          "4) Si l'équerre montre que $ABC$ est rectangle en $C$, alors la symétrie conservant les angles, $A'B'C'$ est rectangle en $C'$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "$A'$ est le symétrique de $A$ par rapport à $(d)$. Alors $(d)$ est :",
+        "options": [
+          "la médiatrice de [AA’]",
+          "parallèle à [AA’]",
+          "un rayon",
+          "la bissectrice"
+        ],
+        "correctIndex": 0,
+        "explanation": "Par définition de la symétrie orthogonale."
+      },
+      {
+        "question": "Le symétrique d'un point de l'axe $(d)$ est :",
+        "options": [
+          "le point lui-même",
+          "un point hors de (d)",
+          "le milieu de (d)",
+          "il n’existe pas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un point de l’axe est invariant."
+      },
+      {
+        "question": "Si $AB = 5{,}2$ cm, alors $A'B'$ mesure :",
+        "options": [
+          "$5{,}2$ cm",
+          "$2{,}6$ cm",
+          "$10{,}4$ cm",
+          "$0$ cm"
+        ],
+        "correctIndex": 0,
+        "explanation": "La symétrie conserve les longueurs."
+      },
+      {
+        "question": "Un rectangle non carré possède :",
+        "options": [
+          "2 axes de symétrie",
+          "1 axe",
+          "4 axes",
+          "aucun axe"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les médiatrices de ses côtés."
+      },
+      {
+        "question": "Un carré possède :",
+        "options": [
+          "4 axes de symétrie",
+          "2 axes",
+          "1 axe",
+          "8 axes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Deux médiatrices et deux diagonales."
+      },
+      {
+        "question": "Un triangle équilatéral possède :",
+        "options": [
+          "3 axes de symétrie",
+          "1 axe",
+          "2 axes",
+          "6 axes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les médiatrices de ses trois côtés."
+      },
+      {
+        "question": "Le symétrique d'un cercle de centre $O$ et de rayon $R$ est :",
+        "options": [
+          "un cercle de centre $O'$ et de rayon $R$",
+          "un cercle de centre $O$ et de rayon $2R$",
+          "un segment",
+          "une droite"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le centre est symétrisé, le rayon est conservé."
+      },
+      {
+        "question": "La symétrie orthogonale conserve :",
+        "options": [
+          "les longueurs et les angles",
+          "seulement les angles",
+          "rien",
+          "seulement les aires"
+        ],
+        "correctIndex": 0,
+        "explanation": "Longueurs, angles, alignement, aires."
+      },
+      {
+        "question": "Les diagonales d'un rectangle non carré sont-elles des axes de symétrie ?",
+        "options": [
+          "non",
+          "oui",
+          "toujours",
+          "seulement une"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les coins ne coïncident pas après pliage."
+      },
+      {
+        "question": "Pour construire $A'$, le segment $[AA']$ doit être :",
+        "options": [
+          "perpendiculaire à $(d)$",
+          "parallèle à $(d)$",
+          "horizontal",
+          "égal à $(d)$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Même si l’axe est oblique."
+      },
+      {
+        "question": "Un cercle possède :",
+        "options": [
+          "une infinité d’axes de symétrie",
+          "un axe",
+          "quatre axes",
+          "aucun axe"
+        ],
+        "correctIndex": 0,
+        "explanation": "Toute droite passant par son centre."
+      }
+    ],
+    "fiche_memo": [
+      "A’ symétrique de A par rapport à (d) : (d) est la médiatrice de [AA’].",
+      "Un point de l’axe est son propre symétrique.",
+      "La symétrie conserve longueurs, angles, alignement, périmètres et aires.",
+      "Le symétrique d’un cercle est un cercle de même rayon.",
+      "Carré : 4 axes ; rectangle : 2 ; losange : 2 ; triangle équilatéral : 3 ; triangle isocèle : 1.",
+      "[AA’] est toujours perpendiculaire à l’axe, même oblique."
+    ],
+    "lexique": [
+      {
+        "terme": "Axe de symétrie",
+        "definition": "Droite le long de laquelle on plie une figure pour superposer ses deux moitiés."
+      },
+      {
+        "terme": "Symétrique",
+        "definition": "Image d’un point ou d’une figure par la symétrie."
+      },
+      {
+        "terme": "Point invariant",
+        "definition": "Point qui est son propre symétrique."
+      },
+      {
+        "terme": "Médiatrice",
+        "definition": "Droite perpendiculaire à un segment en son milieu."
+      },
+      {
+        "terme": "Conservation",
+        "definition": "Propriété d’une transformation qui ne change pas une mesure."
+      },
+      {
+        "terme": "Superposable",
+        "definition": "Qui peut recouvrir exactement une autre figure."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Quand A’ est-il le symétrique de A par rapport à (d) ?",
+        "back": "Quand (d) est la médiatrice de [AA’]."
+      },
+      {
+        "tag": "Point invariant",
+        "front": "Quel est le symétrique d’un point de l’axe ?",
+        "back": "Le point lui-même."
+      },
+      {
+        "tag": "Conservation",
+        "front": "Que conserve la symétrie orthogonale ?",
+        "back": "Longueurs, angles, alignement, aires."
+      },
+      {
+        "tag": "Cercle",
+        "front": "Quel est le symétrique d’un cercle ?",
+        "back": "Un cercle de même rayon, de centre O’."
+      },
+      {
+        "tag": "Carré",
+        "front": "Combien d’axes de symétrie a un carré ?",
+        "back": "4 axes."
+      },
+      {
+        "tag": "Piège",
+        "front": "L’axe est oblique : comment reporter le point ?",
+        "back": "Perpendiculairement à l’axe."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Activités géométriques",
+    "resume_court": "Construire le symétrique d’un point, d’un segment, d’un triangle ou d’un cercle par rapport à une droite, utiliser la conservation des longueurs, des angles et des aires, et déterminer les axes de symétrie d’une figure.",
+    "schemas": [
+      {
+        "id": "6e-maths-14-symetrie",
+        "titre": "Symétrie orthogonale et axes de symétrie",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Symétrie orthogonale par rapport à une droite : un triangle et son symétrique, et le nombre d’axes de symétrie de quelques figures\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Symétrie orthogonale d’axe (d)</text>\n  <rect x=\"30\" y=\"38\" width=\"340\" height=\"242\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"200\" y1=\"50\" x2=\"200\" y2=\"248\" stroke=\"#E85D3F\" stroke-width=\"2.5\"/>\n  <text x=\"216\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">(d)</text>\n  <polygon points=\"110,92 160,214 66,176\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2.5\"/>\n  <polygon points=\"290,92 240,214 334,176\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2.5\"/>\n  <line x1=\"110\" y1=\"92\" x2=\"290\" y2=\"92\" stroke=\"#0F172A\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><line x1=\"160\" y1=\"214\" x2=\"240\" y2=\"214\" stroke=\"#0F172A\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><line x1=\"66\" y1=\"176\" x2=\"334\" y2=\"176\" stroke=\"#0F172A\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/>\n  <path d=\"M 190 92 L 190 82 L 200 82\" fill=\"none\" stroke=\"#E85D3F\" stroke-width=\"1.8\"/>\n  <circle cx=\"110\" cy=\"92\" r=\"4\" fill=\"#0F172A\"/><text x=\"100\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">A</text><circle cx=\"160\" cy=\"214\" r=\"4\" fill=\"#0F172A\"/><text x=\"156\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">B</text><circle cx=\"66\" cy=\"176\" r=\"4\" fill=\"#0F172A\"/><text x=\"54\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">C</text>\n  <circle cx=\"290\" cy=\"92\" r=\"4\" fill=\"#0F172A\"/><text x=\"302\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">A’</text><circle cx=\"240\" cy=\"214\" r=\"4\" fill=\"#0F172A\"/><text x=\"244\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">B’</text><circle cx=\"334\" cy=\"176\" r=\"4\" fill=\"#0F172A\"/><text x=\"348\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">C’</text>\n  <text x=\"200\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">(d) est la médiatrice de [AA’], de [BB’] et de [CC’]</text>\n  <rect x=\"390\" y=\"44\" width=\"300\" height=\"236\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"540\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Axes de symétrie</text>\n  <text x=\"540\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Segment : 2 axes</text>\n  <text x=\"540\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Triangle isocèle : 1 axe</text>\n  <text x=\"540\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Triangle équilatéral : 3 axes</text>\n  <text x=\"540\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Rectangle (non carré) : 2 axes</text>\n  <text x=\"540\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Losange (non carré) : 2 axes</text>\n  <text x=\"540\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Carré : 4 axes</text>\n  <text x=\"540\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Cercle : une infinité d’axes</text>\n  <text x=\"540\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">La symétrie conserve les longueurs</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "$A'$ est le symétrique de $A$ : $(d)$ est la médiatrice de $[AA']$."
+          },
+          {
+            "num": 2,
+            "label": "Le triangle $A'B'C'$ est superposable à $ABC$ : longueurs, angles et aire sont conservés."
+          },
+          {
+            "num": 3,
+            "label": "Nombre d'axes : segment $2$, rectangle $2$, losange $2$, triangle équilatéral $3$, carré $4$."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-maths-15-les-angles",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "mathematiques",
+    "numero_chapitre": 15,
+    "titre_chapitre": "Les angles",
+    "duree_heures": 8,
+    "objectifs_pedagogiques": [
+      "Nommer un angle avec son sommet et ses côtés et déterminer sa nature.",
+      "Mesurer et construire un angle au rapporteur en degrés.",
+      "Tracer la bissectrice d’un angle et calculer avec des angles adjacents."
+    ],
+    "prerequis": [
+      "Demi-droite et notation [OA) (chapitre 11).",
+      "Perpendiculaires et angle droit (chapitre 13).",
+      "Division par 2."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Combien font $124 \\div 2$ ?",
+        "options": [
+          "$62$",
+          "$64$",
+          "$52$",
+          "$72$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$124 \\div 2 = 62$."
+      },
+      {
+        "question": "Combien font $90 - 38$ ?",
+        "options": [
+          "$52$",
+          "$62$",
+          "$48$",
+          "$128$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$90 - 38 = 52$."
+      },
+      {
+        "question": "Un angle droit mesure :",
+        "options": [
+          "$90°$",
+          "$180°$",
+          "$45°$",
+          "$100°$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un angle droit mesure 90 degrés."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Vocabulaire et nature des angles",
+        "introduction": [
+          "Quand tu ouvres une paire de ciseaux ou la porte d'une salle de classe, les deux lames ou les deux bords forment un **angle** dont le sommet est la vis ou la charnière. Plus on ouvre, plus l'angle est grand, quelle que soit la longueur des lames ou de la porte."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Définition et notation",
+            "contenu": [
+              "Un **angle** est formé par deux demi-droites $[OA)$ et $[OB)$ de même origine $O$. Le point $O$ est le **sommet** et les deux demi-droites sont les **côtés**. On note l'angle $\\widehat{AOB}$ ou $\\widehat{BOA}$ : la lettre du milieu désigne toujours le sommet. L'angle $\\widehat{ABC}$ a donc pour sommet $B$, et non $A$.",
+              "L'unité de mesure d'un angle est le **degré**, noté $°$. Un angle droit mesure $90°$, un angle plat $180°$. La mesure d'un angle ne dépend pas de la longueur des côtés dessinés : si on prolonge les demi-droites, l'angle reste le même.",
+              "Pour dire que deux angles ont la même mesure, on code les arcs de la même manière sur le dessin, avec un même nombre de petits traits. L'angle droit se code par un petit carré.",
+              "Pour estimer un angle sans rapporteur, on compare avec des repères familiers : le coin d'une feuille est un angle droit, les aiguilles d'une horloge à $3$ h forment un angle droit, et à $6$ h elles forment un angle plat. Une estimation à l'œil permet de repérer une erreur de lecture sur le rapporteur."
+            ],
+            "attention": "Méthode et pièges fréquents : dans $\\widehat{EFG}$, le sommet est $F$, la lettre du milieu. Ne lis pas la mauvaise graduation du rapporteur : un angle aigu a une mesure inférieure à $90°$, donc si tu lis $130°$ pour un angle qui paraît petit, change d'échelle et lis $50°$. Contrôle toujours ta mesure avec la nature de l'angle.",
+            "formules": [
+              "\\widehat{AOB} = \\widehat{BOA} \\qquad 1\\ \\text{angle droit} = 90° \\qquad 1\\ \\text{angle plat} = 180°"
+            ],
+            "tableau": {
+              "titre": "Nature d’un angle",
+              "headers": [
+                "Nature",
+                "Mesure",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Angle nul",
+                  "$0°$",
+                  "les deux côtés sont confondus"
+                ],
+                [
+                  "Angle aigu",
+                  "entre $0°$ et $90°$",
+                  "$35°$ ; $60°$ ; $89°$"
+                ],
+                [
+                  "Angle droit",
+                  "$90°$",
+                  "le coin d’une équerre"
+                ],
+                [
+                  "Angle obtus",
+                  "entre $90°$ et $180°$",
+                  "$110°$ ; $135°$"
+                ],
+                [
+                  "Angle plat",
+                  "$180°$",
+                  "les deux côtés forment une droite"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Mesurer et construire au rapporteur",
+            "contenu": [
+              "Pour **mesurer** $\\widehat{AOB}$, on place le centre du rapporteur exactement sur $O$ et on aligne le $0°$ d'une graduation sur le côté $[OA)$. On suit **cette même graduation** jusqu'au côté $[OB)$ et on lit la mesure. On contrôle avec la nature de l'angle : une mesure supérieure à $90°$ pour un angle aigu est une erreur de graduation.",
+              "Pour **construire** un angle de $80°$, on trace d'abord la demi-droite $[Ox)$, on place le centre du rapporteur en $O$ avec le $0°$ sur $[Ox)$, on marque un point à $80°$ sur la bonne graduation, et on trace $[Oy)$ en passant par ce point. On note ensuite la mesure sur un petit arc.",
+              "Pour mesurer un angle obtus comme $\\widehat{AOB} = 125°$, on lit sur la graduation qui part de $0°$ sur $[OA)$, et on trouve une valeur supérieure à $90°$. Si on lit l'autre graduation, on obtient $180° - 125° = 55°$, valeur trompeuse : c'est pourquoi on contrôle toujours la nature de l'angle.",
+              "Quand on dessine un angle sur un cahier, les côtés doivent être assez longs pour que le rapporteur puisse les atteindre : on peut toujours les prolonger sans changer la mesure."
+            ],
+            "methode": {
+              "titre": "Mesurer un angle au rapporteur",
+              "etapes": [
+                "Placer le centre du rapporteur sur le sommet O.",
+                "Aligner le 0° d’une graduation sur le premier côté.",
+                "Suivre cette même graduation jusqu’au second côté et lire la mesure.",
+                "Contrôler : aigu moins de 90°, obtus plus de 90°."
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "6e-maths-15-angles"
+        ]
+      },
+      {
+        "titre": "Angles adjacents et bissectrice",
+        "introduction": [
+          "Pour partager un angle en deux parts égales, par exemple pour couper en deux le coin d'une table ou d'un terrain, on utilise sa bissectrice. Pour additionner des angles, on utilise des angles adjacents."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Angles adjacents",
+            "contenu": [
+              "Deux angles sont **adjacents** s'ils ont le même sommet, un côté commun et sont de part et d'autre de ce côté commun. Dans ce cas, la mesure de l'angle total est la somme des mesures. Si $\\widehat{AOB} = 38°$ et $\\widehat{BOC} = 52°$ sont adjacents, alors $\\widehat{AOC} = 38° + 52° = 90°$.",
+              "On en déduit une mesure inconnue par soustraction : si $\\widehat{AOC} = 90°$ et $\\widehat{AOB} = 38°$, alors $\\widehat{BOC} = 90° - 38° = 52°$. Deux angles adjacents dont la somme est $90°$ sont dits complémentaires, et ceux dont la somme est $180°$ sont dits supplémentaires.",
+              "Pour un pêcheur de Soumbédioune qui tourne sa pirogue de $35°$ puis encore de $60°$ vers l'est, les deux rotations s'additionnent : $35° + 60° = 95°$ à partir de la direction de départ.",
+              "Quand deux angles sont adjacents et forment ensemble un angle droit, on les dit **complémentaires** : leurs mesures ont pour somme $90°$. S'ils forment ensemble un angle plat, on les dit **supplémentaires** : leur somme est $180°$. Par exemple, le complémentaire de $65°$ est $90° - 65° = 25°$ et son supplémentaire est $180° - 65° = 115°$."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "La bissectrice",
+            "contenu": [
+              "La **bissectrice** d'un angle est la demi-droite issue du sommet qui le partage en deux angles adjacents de même mesure. Pour $\\widehat{MON} = 124°$ et sa bissectrice $[OP)$, on a $\\widehat{MOP} = 124° \\div 2 = 62°$ : c'est un angle aigu.",
+              "Au rapporteur, on trace la bissectrice en marquant la moitié de la mesure. Au compas, on pique en $O$ et on trace un arc qui coupe les deux côtés en $A$ et $B$. On pique ensuite en $A$ puis en $B$ avec le même écartement pour tracer deux arcs qui se coupent en $I$ à l'intérieur de l'angle. La demi-droite $[OI)$ est la bissectrice.",
+              "La bissectrice d'un angle droit le partage en deux angles de $45°$, et celle d'un angle plat en deux angles droits de $90°$.",
+              "Pour vérifier une bissectrice tracée au compas, on mesure au rapporteur les deux angles obtenus : ils doivent être égaux, à un ou deux degrés près à cause de la précision du tracé. On code alors les deux angles égaux avec le même signe sur la figure."
+            ],
+            "formules": [
+              "\\widehat{xOz} = \\widehat{zOy} = \\dfrac{\\widehat{xOy}}{2}"
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer avec une bissectrice",
+                "enonce": "Soit $\\widehat{MON} = 124°$ et $[OP)$ sa bissectrice. Calculer $\\widehat{MOP}$ et donner sa nature.",
+                "etapes": [
+                  "$[OP)$ partage l'angle en deux angles égaux : $\\widehat{MOP} = 124° \\div 2$.",
+                  "$124 \\div 2 = 62$, donc $\\widehat{MOP} = 62°$.",
+                  "$62° < 90°$ : l'angle $\\widehat{MOP}$ est aigu."
+                ],
+                "conclusion": "$\\widehat{MOP} = 62°$, c'est un angle aigu."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Nature des angles",
+        "enonce": "Classer en aigus, droits, obtus ou plats : $42°$ ; $90°$ ; $158°$ ; $180°$ ; $15°$ ; $91°$.",
+        "corrige_etapes": [
+          "Angles aigus : $42°$ et $15°$, car ils sont inférieurs à $90°$.",
+          "Angle droit : $90°$ ; angle plat : $180°$.",
+          "Angles obtus : $158°$ et $91°$, car ils sont compris entre $90°$ et $180°$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Sommet et mesure",
+        "enonce": "1) Quel est le sommet de l'angle $\\widehat{EFG}$ ? 2) Si $\\widehat{AOB} = 125°$, quelle est la nature de l'angle ? 3) Quelle est la mesure de la bissectrice d'un angle droit avec chaque côté ?",
+        "corrige_etapes": [
+          "1) Le sommet est $F$, la lettre du milieu.",
+          "2) $125°$ est compris entre $90°$ et $180°$ : l'angle est obtus.",
+          "3) La bissectrice d'un angle droit le partage en deux angles de $90° \\div 2 = 45°$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Construire une bissectrice",
+        "enonce": "1) Construire au rapporteur un angle $\\widehat{xOy}$ de $80°$. 2) Construire sa bissectrice $[Oz)$. 3) Que mesure $\\widehat{xOz}$ ?",
+        "corrige_etapes": [
+          "1) On trace $[Ox)$, on place le rapporteur en $O$ avec le $0°$ sur $[Ox)$, on marque $80°$ et on trace $[Oy)$.",
+          "2) On marque $80 \\div 2 = 40°$ et on trace $[Oz)$ passant par ce point.",
+          "3) $\\widehat{xOz} = \\widehat{zOy} = 40°$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Angles adjacents",
+        "enonce": "Les angles $\\widehat{AOB}$ et $\\widehat{BOC}$ sont adjacents, avec $\\widehat{AOB} = 38°$ et $\\widehat{AOC} = 90°$. 1) Calculer $\\widehat{BOC}$. 2) Quelle est sa nature ? 3) Si $\\widehat{BOC}$ valait $142°$, que vaudrait $\\widehat{AOC}$ ?",
+        "corrige_etapes": [
+          "1) $\\widehat{BOC} = 90° - 38° = 52°$.",
+          "2) $52° < 90°$ : $\\widehat{BOC}$ est un angle aigu.",
+          "3) $\\widehat{AOC} = 38° + 142° = 180°$ : l'angle serait plat."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Bissectrice d’un angle obtus",
+        "enonce": "$\\widehat{MON} = 124°$ et $[OP)$ est sa bissectrice. 1) Calculer $\\widehat{MOP}$. 2) Donner sa nature. 3) Calculer $\\widehat{PON}$ et vérifier la somme.",
+        "corrige_etapes": [
+          "1) $\\widehat{MOP} = 124° \\div 2 = 62°$.",
+          "2) $62° < 90°$ : $\\widehat{MOP}$ est un angle aigu.",
+          "3) $\\widehat{PON} = 62°$ aussi, et $62° + 62° = 124° = \\widehat{MON}$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Le cap d’une pirogue",
+        "enonce": "Une pirogue quitte la plage de Soumbédioune, à Dakar, vers le nord. Le pêcheur tourne de $35°$ vers l'est, le nord et l'est formant un angle droit. 1) Quel angle sa direction fait-elle avec l'est ? 2) Il tourne encore de $60°$ vers l'est : quel angle fait-il avec le nord, et quelle est sa nature ? 3) Comment construire cet angle au rapporteur ?",
+        "corrige_etapes": [
+          "1) $90° - 35° = 55°$ : la direction fait un angle de $55°$ avec l'est.",
+          "2) $35° + 60° = 95°$ : cet angle est supérieur à $90°$ et inférieur à $180°$, il est obtus.",
+          "3) On trace $[Ox)$ vers le nord, on place le rapporteur en $O$ avec le $0°$ sur $[Ox)$, on marque $95°$ et on trace la demi-droite $[Oy)$ passant par ce point."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Dans l'angle $\\widehat{EFG}$, le sommet est :",
+        "options": [
+          "F",
+          "E",
+          "G",
+          "on ne sait pas"
+        ],
+        "correctIndex": 0,
+        "explanation": "La lettre du milieu désigne le sommet."
+      },
+      {
+        "question": "Un angle de $125°$ est :",
+        "options": [
+          "obtus",
+          "aigu",
+          "droit",
+          "plat"
+        ],
+        "correctIndex": 0,
+        "explanation": "125° est compris entre 90° et 180°."
+      },
+      {
+        "question": "La bissectrice d'un angle droit le partage en deux angles de :",
+        "options": [
+          "$45°$",
+          "$90°$",
+          "$30°$",
+          "$180°$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$90 \\div 2 = 45$."
+      },
+      {
+        "question": "Un angle plat mesure :",
+        "options": [
+          "$180°$",
+          "$90°$",
+          "$360°$",
+          "$0°$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les côtés forment une droite."
+      },
+      {
+        "question": "Un angle aigu mesure :",
+        "options": [
+          "moins de 90°",
+          "exactement 90°",
+          "plus de 90°",
+          "exactement 180°"
+        ],
+        "correctIndex": 0,
+        "explanation": "Entre 0° et 90°."
+      },
+      {
+        "question": "Si $\\widehat{AOB} = 38°$ et $\\widehat{BOC} = 52°$ sont adjacents, $\\widehat{AOC}$ vaut :",
+        "options": [
+          "$90°$",
+          "$14°$",
+          "$38°$",
+          "$180°$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$38 + 52 = 90$."
+      },
+      {
+        "question": "La bissectrice d'un angle de $80°$ donne deux angles de :",
+        "options": [
+          "$40°$",
+          "$80°$",
+          "$160°$",
+          "$20°$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$80 \\div 2 = 40$."
+      },
+      {
+        "question": "Pour mesurer un angle, le centre du rapporteur se place :",
+        "options": [
+          "sur le sommet",
+          "sur un côté",
+          "à l’extérieur",
+          "au milieu d’un côté"
+        ],
+        "correctIndex": 0,
+        "explanation": "Centre du rapporteur sur le sommet."
+      },
+      {
+        "question": "Un angle de $90°$ se code avec :",
+        "options": [
+          "un petit carré",
+          "un double trait",
+          "un cercle",
+          "une flèche"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le carré code l’angle droit."
+      },
+      {
+        "question": "Un angle de $91°$ est :",
+        "options": [
+          "obtus",
+          "aigu",
+          "droit",
+          "plat"
+        ],
+        "correctIndex": 0,
+        "explanation": "Supérieur à 90° et inférieur à 180°."
+      },
+      {
+        "question": "Deux angles adjacents ont :",
+        "options": [
+          "un sommet et un côté communs",
+          "deux côtés communs",
+          "aucun point commun",
+          "la même mesure"
+        ],
+        "correctIndex": 0,
+        "explanation": "Même sommet, un côté commun, de part et d’autre."
+      }
+    ],
+    "fiche_memo": [
+      "Angle AÔB : le sommet est la lettre O du milieu.",
+      "Aigu : moins de 90° ; droit : 90° ; obtus : entre 90° et 180° ; plat : 180°.",
+      "Rapporteur : centre sur le sommet, 0° sur un côté, même graduation.",
+      "Angles adjacents : les mesures s’additionnent.",
+      "Bissectrice : moitié de l’angle.",
+      "Contrôler la mesure avec la nature de l’angle."
+    ],
+    "lexique": [
+      {
+        "terme": "Angle",
+        "definition": "Figure formée par deux demi-droites de même origine."
+      },
+      {
+        "terme": "Sommet",
+        "definition": "Origine commune des deux demi-droites."
+      },
+      {
+        "terme": "Degré",
+        "definition": "Unité de mesure d’un angle."
+      },
+      {
+        "terme": "Rapporteur",
+        "definition": "Instrument gradué pour mesurer un angle."
+      },
+      {
+        "terme": "Bissectrice",
+        "definition": "Demi-droite qui partage un angle en deux angles égaux."
+      },
+      {
+        "terme": "Angles adjacents",
+        "definition": "Angles de même sommet avec un côté commun, de part et d’autre."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Notation",
+        "front": "Dans l’angle EFG, quel est le sommet ?",
+        "back": "F, la lettre du milieu."
+      },
+      {
+        "tag": "Nature",
+        "front": "Quand un angle est-il obtus ?",
+        "back": "Entre $90°$ et $180°$."
+      },
+      {
+        "tag": "Rapporteur",
+        "front": "Où place-t-on le centre du rapporteur ?",
+        "back": "Sur le sommet de l’angle."
+      },
+      {
+        "tag": "Adjacents",
+        "front": "Que fait-on avec deux angles adjacents ?",
+        "back": "On additionne leurs mesures."
+      },
+      {
+        "tag": "Bissectrice",
+        "front": "Que fait la bissectrice ?",
+        "back": "Elle partage l’angle en deux angles égaux."
+      },
+      {
+        "tag": "Piège",
+        "front": "Comment éviter l’erreur de graduation ?",
+        "back": "Comparer la mesure à la nature de l’angle."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Activités géométriques",
+    "resume_court": "Nommer un angle, le classer (nul, aigu, droit, obtus, plat), le mesurer et le construire au rapporteur, calculer avec des angles adjacents et tracer une bissectrice.",
+    "schemas": [
+      {
+        "id": "6e-maths-15-angles",
+        "titre": "Mesure d’un angle et bissectrice",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Un angle de 80 degrés, sa bissectrice et la classification des angles\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Mesurer un angle et tracer sa bissectrice</text>\n  <rect x=\"30\" y=\"38\" width=\"340\" height=\"242\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"90\" y1=\"236\" x2=\"280\" y2=\"236\" stroke=\"#0F172A\" stroke-width=\"2.5\"/>\n  <line x1=\"90\" y1=\"236\" x2=\"123.0\" y2=\"48.9\" stroke=\"#0F172A\" stroke-width=\"2.5\"/>\n  <line x1=\"90\" y1=\"236\" x2=\"235.5\" y2=\"113.9\" stroke=\"#E85D3F\" stroke-width=\"2.5\" stroke-dasharray=\"7 4\"/>\n  <path d=\"M 202.0 236.0 A 112 112 0 0 0 109.4 125.7\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"2.5\"/>\n  <path d=\"M 150.0 236.0 A 60 60 0 0 0 136.0 197.4\" fill=\"none\" stroke=\"#10B981\" stroke-width=\"2.5\"/>\n  <circle cx=\"90\" cy=\"236\" r=\"4\" fill=\"#0F172A\"/>\n  <text x=\"78\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">O</text>\n  <text x=\"270\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">x</text>\n  <text x=\"134.99315375671677\" y=\"50.88652692768048\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">y</text>\n  <text x=\"249.5484441926058\" y=\"115.87035415955754\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">z</text>\n  <text x=\"172\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#10B981\">40°</text>\n  <text x=\"136\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#10B981\">40°</text>\n  <text x=\"180\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">xOy = 80° = 40° + 40°</text>\n  <text x=\"250\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">[Oz) est la bissectrice de l’angle xOy</text>\n  <rect x=\"390\" y=\"44\" width=\"300\" height=\"236\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"540\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Nature des angles</text>\n  <text x=\"540\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Angle nul : 0°</text>\n  <text x=\"540\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Angle aigu : entre 0° et 90°</text>\n  <text x=\"540\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Angle droit : exactement 90°</text>\n  <text x=\"540\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Angle obtus : entre 90° et 180°</text>\n  <text x=\"540\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Angle plat : exactement 180°</text>\n  <text x=\"540\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Bissectrice : moitié de l’angle</text>\n  <text x=\"540\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">AÔB : le sommet est la lettre O</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "L'angle $\\widehat{xOy}$ a pour sommet $O$ et mesure $80°$."
+          },
+          {
+            "num": 2,
+            "label": "La bissectrice $[Oz)$ le partage en deux angles de $40°$."
+          },
+          {
+            "num": 3,
+            "label": "Nature : aigu entre $0°$ et $90°$, droit $90°$, obtus entre $90°$ et $180°$, plat $180°$."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-maths-16-polygones",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "mathematiques",
+    "numero_chapitre": 16,
+    "titre_chapitre": "Les polygones",
+    "duree_heures": 12,
+    "objectifs_pedagogiques": [
+      "Reconnaître et construire un triangle rectangle, isocèle ou équilatéral.",
+      "Connaître les propriétés des côtés, des angles et des diagonales du parallélogramme, du rectangle, du losange et du carré.",
+      "Calculer le périmètre d’un polygone et retrouver une dimension à partir du périmètre."
+    ],
+    "prerequis": [
+      "Droites perpendiculaires et parallèles (chapitre 13).",
+      "Angles et rapporteur (chapitre 15).",
+      "Cercle et compas (chapitre 12)."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Combien font $2 \\times (25 + 15)$ ?",
+        "options": [
+          "$80$",
+          "$40$",
+          "$65$",
+          "$375$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$2 \\times 40 = 80$."
+      },
+      {
+        "question": "Combien font $48 \\div 4$ ?",
+        "options": [
+          "$12$",
+          "$14$",
+          "$10$",
+          "$192$"
+        ],
+        "correctIndex": 0,
+        "explanation": "$48 \\div 4 = 12$."
+      },
+      {
+        "question": "Un angle droit mesure :",
+        "options": [
+          "$90°$",
+          "$60°$",
+          "$180°$",
+          "$45°$"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un angle droit mesure 90 degrés."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les triangles",
+        "introduction": [
+          "Dans les charpentes des maisons ou sur les ponts métalliques, on retrouve des triangles : c'est la forme la plus solide, car un triangle ne se déforme pas. Un **polygone** est une figure plane fermée dont le contour est formé de segments, les **côtés**, qui se rejoignent aux **sommets**."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Polygones et triangles particuliers",
+            "contenu": [
+              "Un polygone à $3$ côtés est un **triangle**, à $4$ côtés un **quadrilatère**, à $5$ côtés un **pentagone**, à $6$ côtés un **hexagone**. Pour nommer un polygone, on cite ses sommets à la suite en tournant toujours dans le même sens : on écrit $ABCD$, jamais $ACBD$ si $C$ et $B$ ne se suivent pas. Une **diagonale** est un segment qui joint deux sommets non consécutifs.",
+              "Trois triangles sont particuliers. Le triangle **rectangle** a un angle droit, et le côté opposé à l'angle droit s'appelle l'**hypoténuse**. Le triangle **isocèle** a deux côtés de même longueur, et ses deux angles à la base sont égaux. Le triangle **équilatéral** a trois côtés de même longueur et ses trois angles mesurent $60°$.",
+              "On code les côtés de même longueur par le même petit trait sur la figure. Un triangle équilatéral est un cas particulier de triangle isocèle, puisqu'il a au moins deux côtés égaux.",
+              "Pour reconnaître un triangle sur un dessin, on ne se fie pas à l'apparence : on mesure les côtés à la règle et on vérifie l'angle droit à l'équerre. Un triangle de côtés $5$, $5$ et $8$ cm est isocèle, et un triangle de côtés $6$, $6$ et $6$ cm est équilatéral, donc isocèle aussi."
+            ],
+            "attention": "Méthode et pièges fréquents : pour nommer un polygone, suis le contour dans un seul sens. Ne confonds pas losange et carré : un losange a quatre côtés égaux, mais pas forcément des angles droits. Pour retrouver la largeur d'un rectangle à partir de son périmètre, divise d'abord le périmètre par $2$ avant de soustraire la longueur.",
+            "tableau": {
+              "titre": "Triangles particuliers",
+              "headers": [
+                "Triangle",
+                "Propriété",
+                "Remarque"
+              ],
+              "rows": [
+                [
+                  "Rectangle",
+                  "un angle droit ($90°$)",
+                  "le côté opposé est l’hypoténuse"
+                ],
+                [
+                  "Isocèle",
+                  "deux côtés de même longueur",
+                  "deux angles à la base égaux"
+                ],
+                [
+                  "Équilatéral",
+                  "trois côtés de même longueur",
+                  "trois angles de $60°$"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Construire un triangle",
+            "contenu": [
+              "Pour construire un triangle $ABC$ avec $AB = 6$ cm, $AC = 4$ cm et $BC = 5$ cm, on trace d'abord $[AB]$ de $6$ cm. On prend un écartement de $4$ cm au compas et on trace un arc de centre $A$. On prend un écartement de $5$ cm et on trace un arc de centre $B$. Le sommet $C$ est à l'intersection des deux arcs.",
+              "Pour construire un triangle équilatéral de côté $5$ cm, on trace $[EF]$ de $5$ cm puis deux arcs de rayon $5$ cm centrés en $E$ et en $F$ : leur intersection est le sommet $G$. On trace enfin $[EG]$ et $[FG]$ et on code les trois côtés égaux.",
+              "Un triangle n'existe que si le plus grand côté est plus petit que la somme des deux autres (inégalité triangulaire). Avec trois côtés de $2$, $3$ et $7$ cm, les arcs ne se coupent pas et le triangle n'existe pas."
+            ],
+            "methode": {
+              "titre": "Construire un triangle connaissant ses trois côtés",
+              "etapes": [
+                "Tracer le plus long côté avec la règle graduée.",
+                "Tracer un arc de cercle centré à une extrémité, avec la longueur d’un autre côté.",
+                "Tracer un arc centré à l’autre extrémité, avec la longueur du troisième côté.",
+                "Joindre l’intersection des arcs aux extrémités et coder les longueurs."
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "6e-maths-16-polygones"
+        ]
+      },
+      {
+        "titre": "Les quadrilatères usuels",
+        "introduction": [
+          "Un quadrilatère est un polygone à quatre côtés. Pour distinguer le parallélogramme, le rectangle, le losange et le carré, on observe leurs côtés, leurs angles et leurs diagonales."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Propriétés des quadrilatères",
+            "contenu": [
+              "Le **parallélogramme** a ses côtés opposés parallèles et de même longueur, et ses diagonales se coupent en leur milieu. Le **rectangle** est un parallélogramme qui a quatre angles droits ; ses diagonales ont la même longueur. Le **losange** est un parallélogramme qui a quatre côtés égaux ; ses diagonales sont perpendiculaires. Le **carré** réunit toutes ces propriétés : il est à la fois rectangle et losange.",
+              "Pour reconnaître un quadrilatère à partir de ses diagonales : si elles se coupent en leur milieu, c'est un parallélogramme ; si elles ont en plus la même longueur, c'est un rectangle ; si elles sont en plus perpendiculaires, c'est un carré. Un quadrilatère dont les diagonales se coupent en leur milieu, ont la même longueur et sont perpendiculaires est donc un carré.",
+              "Un terrain de football est un rectangle, une tuile de carrelage un carré, un cerf-volant un losange ou presque, et une vitre inclinée un parallélogramme.",
+              "On peut classer ces quadrilatères comme des poupées russes : tout carré est un rectangle et un losange, tout rectangle et tout losange est un parallélogramme. Une propriété vraie pour les parallélogrammes l'est donc aussi pour les rectangles, les losanges et les carrés, par exemple le fait que les diagonales se coupent en leur milieu."
+            ],
+            "tableau": {
+              "titre": "Propriétés des quadrilatères",
+              "headers": [
+                "Quadrilatère",
+                "Côtés",
+                "Angles",
+                "Diagonales"
+              ],
+              "rows": [
+                [
+                  "Parallélogramme",
+                  "opposés parallèles et égaux",
+                  "opposés égaux",
+                  "se coupent en leur milieu"
+                ],
+                [
+                  "Rectangle",
+                  "opposés égaux",
+                  "quatre angles droits",
+                  "même longueur"
+                ],
+                [
+                  "Losange",
+                  "quatre côtés égaux",
+                  "opposés égaux",
+                  "perpendiculaires"
+                ],
+                [
+                  "Carré",
+                  "quatre côtés égaux",
+                  "quatre angles droits",
+                  "même longueur, perpendiculaires"
+                ]
+              ]
+            },
+            "exemples_resolus": [
+              {
+                "titre": "Reconnaître un quadrilatère",
+                "enonce": "$ABCD$ a des diagonales $[AC]$ et $[BD]$ qui se coupent en leur milieu, avec $AC = BD = 6$ cm, et qui sont perpendiculaires. Quelle est sa nature ?",
+                "etapes": [
+                  "Diagonales qui se coupent en leur milieu et de même longueur : $ABCD$ est un rectangle.",
+                  "Diagonales aussi perpendiculaires : $ABCD$ est un losange.",
+                  "Il est à la fois rectangle et losange."
+                ],
+                "conclusion": "$ABCD$ est un carré."
+              }
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Périmètres",
+            "contenu": [
+              "Le **périmètre** d'un polygone est la somme des longueurs de tous ses côtés, exprimée avec une unité de longueur. Pour un rectangle de longueur $L$ et de largeur $l$, on a $P = 2 \\times (L + l)$. Pour un carré de côté $c$, $P = 4 \\times c$. Pour un triangle équilatéral de côté $c$, $P = 3 \\times c$.",
+              "Un terrain rectangulaire de $25$ m sur $15$ m a pour périmètre $2 \\times (25 + 15) = 80$ m. Une cour d'école rectangulaire de périmètre $90$ m et de longueur $28$ m a une largeur $l$ telle que $L + l = 90 \\div 2 = 45$ m, donc $l = 45 - 28 = 17$ m. On vérifie : $2 \\times (28 + 17) = 90$ m.",
+              "Un jardin carré de périmètre $48$ m a pour côté $48 \\div 4 = 12$ m. Pour clôturer un champ, on achète le grillage en rouleaux entiers : si $130$ m sont nécessaires et si un rouleau mesure $25$ m, il faut $130 \\div 25 = 5{,}2$, donc $6$ rouleaux, car on arrondit toujours au rouleau supérieur.",
+              "Pour un polygone quelconque, on additionne simplement les longueurs de tous les côtés, en les convertissant dans la même unité. Un pentagone de côtés $3$, $4$, $5$, $4$ et $6$ cm a un périmètre de $3 + 4 + 5 + 4 + 6 = 22$ cm."
+            ],
+            "formules": [
+              "P_{\\text{rectangle}} = 2 \\times (L + l) \\qquad P_{\\text{carré}} = 4 \\times c"
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Construire un triangle équilatéral",
+        "enonce": "Construire un triangle équilatéral $EFG$ de côté $5$ cm, puis calculer son périmètre.",
+        "corrige_etapes": [
+          "On trace $[EF]$ de $5$ cm, puis deux arcs de rayon $5$ cm centrés en $E$ et en $F$ : ils se coupent en $G$.",
+          "On trace $[EG]$ et $[FG]$ et on code les trois côtés égaux.",
+          "Périmètre : $3 \\times 5 = 15$ cm."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Périmètre d’un terrain",
+        "enonce": "Calculer le périmètre d'un terrain rectangulaire de $25$ m sur $15$ m, puis celui d'un carré de $12$ m de côté.",
+        "corrige_etapes": [
+          "Rectangle : $P = 2 \\times (25 + 15) = 2 \\times 40 = 80$ m.",
+          "Carré : $P = 4 \\times 12 = 48$ m.",
+          "On donne chaque résultat avec l'unité de longueur, le mètre."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Un jardin carré",
+        "enonce": "Un jardin carré a un périmètre de $48$ m. Quelle est la longueur d'un côté ? Quel est le périmètre d'un triangle équilatéral de côté $4{,}5$ cm ?",
+        "corrige_etapes": [
+          "Les quatre côtés sont égaux : $48 \\div 4 = 12$ m.",
+          "Le côté du jardin mesure donc $12$ m.",
+          "Triangle équilatéral : $P = 3 \\times 4{,}5 = 13{,}5$ cm."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Reconnaître un quadrilatère",
+        "enonce": "Un quadrilatère $ABCD$ a ses diagonales qui se coupent en leur milieu $O$, avec $AC = BD = 6$ cm, et elles sont perpendiculaires. 1) Quelle propriété donne « diagonales de même longueur qui se coupent en leur milieu » ? 2) Quelle propriété donne « diagonales perpendiculaires » ? 3) Quelle est la nature de $ABCD$ ?",
+        "corrige_etapes": [
+          "1) Des diagonales de même longueur qui se coupent en leur milieu caractérisent un rectangle.",
+          "2) Des diagonales perpendiculaires caractérisent un losange.",
+          "3) $ABCD$ est à la fois un rectangle et un losange : c'est un carré."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "La cour de l’école",
+        "enonce": "Une cour d'école rectangulaire a un périmètre de $90$ m et une longueur de $28$ m. 1) Calculer le demi-périmètre. 2) En déduire la largeur. 3) Vérifier le résultat.",
+        "corrige_etapes": [
+          "1) Le demi-périmètre vaut $L + l = 90 \\div 2 = 45$ m.",
+          "2) La largeur est $l = 45 - 28 = 17$ m.",
+          "3) Vérification : $2 \\times (28 + 17) = 2 \\times 45 = 90$ m, ce qui est le périmètre donné."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Clôturer un champ du fleuve Sénégal",
+        "enonce": "Un cultivateur de la vallée du fleuve Sénégal veut clôturer un champ $ABCD$ à quatre angles droits, avec $AB = 40$ m et $BC = 25$ m. 1) Quelle est la nature de $ABCD$ ? Donner $CD$ et $DA$. 2) Calculer le périmètre. 3) Le grillage est vendu en rouleaux de $25$ m à $18\\,500$ FCFA le rouleau : combien de rouleaux faut-il et quel est le coût total ?",
+        "corrige_etapes": [
+          "1) Un quadrilatère à quatre angles droits est un rectangle. Ses côtés opposés sont égaux : $CD = AB = 40$ m et $DA = BC = 25$ m.",
+          "2) Périmètre : $2 \\times (40 + 25) = 2 \\times 65 = 130$ m.",
+          "3) $130 \\div 25 = 5{,}2$ : avec $5$ rouleaux on n'a que $125$ m, il en faut $6$. Coût : $6 \\times 18\\,500 = 111\\,000$ FCFA."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quel quadrilatère a quatre côtés égaux et des diagonales perpendiculaires ?",
+        "options": [
+          "le losange",
+          "le rectangle",
+          "le trapèze",
+          "le triangle"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le losange a quatre côtés égaux."
+      },
+      {
+        "question": "Le périmètre d'un terrain rectangulaire de $25$ m sur $15$ m est :",
+        "options": [
+          "$80$ m",
+          "$40$ m",
+          "$375$ m",
+          "$65$ m"
+        ],
+        "correctIndex": 0,
+        "explanation": "$2 \\times (25 + 15) = 80$."
+      },
+      {
+        "question": "Le périmètre d'un triangle équilatéral de côté $4{,}5$ cm est :",
+        "options": [
+          "$13{,}5$ cm",
+          "$9$ cm",
+          "$18$ cm",
+          "$4{,}5$ cm"
+        ],
+        "correctIndex": 0,
+        "explanation": "$3 \\times 4{,}5 = 13{,}5$."
+      },
+      {
+        "question": "Tout carré est aussi :",
+        "options": [
+          "un rectangle et un losange",
+          "un triangle",
+          "un cercle",
+          "un trapèze"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il réunit leurs propriétés."
+      },
+      {
+        "question": "Un triangle isocèle a :",
+        "options": [
+          "deux côtés de même longueur",
+          "trois côtés égaux",
+          "un angle droit",
+          "aucun côté égal"
+        ],
+        "correctIndex": 0,
+        "explanation": "Deux côtés de même longueur."
+      },
+      {
+        "question": "Les trois angles d'un triangle équilatéral mesurent :",
+        "options": [
+          "$60°$ chacun",
+          "$90°$ chacun",
+          "$45°$ chacun",
+          "$30°$ chacun"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un triangle équilatéral a trois angles de 60°."
+      },
+      {
+        "question": "Un polygone à $5$ côtés est :",
+        "options": [
+          "un pentagone",
+          "un hexagone",
+          "un quadrilatère",
+          "un triangle"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cinq côtés : pentagone."
+      },
+      {
+        "question": "Dans un triangle rectangle, l'hypoténuse est :",
+        "options": [
+          "le côté opposé à l’angle droit",
+          "le plus petit côté",
+          "un côté de l’angle droit",
+          "la médiatrice"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle est opposée à l’angle droit."
+      },
+      {
+        "question": "Un rectangle a :",
+        "options": [
+          "quatre angles droits",
+          "quatre côtés égaux",
+          "des diagonales perpendiculaires",
+          "un seul angle droit"
+        ],
+        "correctIndex": 0,
+        "explanation": "Quatre angles droits."
+      },
+      {
+        "question": "Le périmètre d'un carré de côté $12$ m est :",
+        "options": [
+          "$48$ m",
+          "$24$ m",
+          "$144$ m",
+          "$36$ m"
+        ],
+        "correctIndex": 0,
+        "explanation": "$4 \\times 12 = 48$."
+      },
+      {
+        "question": "Une diagonale joint :",
+        "options": [
+          "deux sommets non consécutifs",
+          "deux sommets consécutifs",
+          "deux côtés",
+          "un sommet et un côté"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle relie deux sommets non consécutifs."
+      }
+    ],
+    "fiche_memo": [
+      "Carré = rectangle + losange.",
+      "Parallélogramme : diagonales qui se coupent en leur milieu.",
+      "Rectangle : quatre angles droits, diagonales égales.",
+      "Losange : quatre côtés égaux, diagonales perpendiculaires.",
+      "P(rectangle) = 2 × (L + l) ; P(carré) = 4 × c.",
+      "Retrouver une largeur : demi-périmètre moins la longueur."
+    ],
+    "lexique": [
+      {
+        "terme": "Polygone",
+        "definition": "Figure plane fermée limitée par des segments."
+      },
+      {
+        "terme": "Diagonale",
+        "definition": "Segment joignant deux sommets non consécutifs."
+      },
+      {
+        "terme": "Hypoténuse",
+        "definition": "Côté opposé à l’angle droit dans un triangle rectangle."
+      },
+      {
+        "terme": "Quadrilatère",
+        "definition": "Polygone à quatre côtés."
+      },
+      {
+        "terme": "Périmètre",
+        "definition": "Somme des longueurs des côtés."
+      },
+      {
+        "terme": "Parallélogramme",
+        "definition": "Quadrilatère aux côtés opposés parallèles."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Triangle",
+        "front": "Qu’est-ce qu’un triangle isocèle ?",
+        "back": "Un triangle qui a deux côtés de même longueur."
+      },
+      {
+        "tag": "Carré",
+        "front": "Que réunit le carré ?",
+        "back": "Les propriétés du rectangle et du losange."
+      },
+      {
+        "tag": "Losange",
+        "front": "Que savez-vous des diagonales d’un losange ?",
+        "back": "Elles sont perpendiculaires."
+      },
+      {
+        "tag": "Rectangle",
+        "front": "Que savez-vous des diagonales d’un rectangle ?",
+        "back": "Elles ont la même longueur."
+      },
+      {
+        "tag": "Périmètre",
+        "front": "Quel est le périmètre d’un rectangle ?",
+        "back": "$2 \\times (L + l)$."
+      },
+      {
+        "tag": "Piège",
+        "front": "Comment trouver une largeur depuis le périmètre ?",
+        "back": "Diviser le périmètre par 2, puis soustraire la longueur."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Activités géométriques",
+    "resume_court": "Reconnaître et construire les triangles particuliers, connaître les propriétés des côtés, des angles et des diagonales des quadrilatères usuels, et calculer le périmètre d’un polygone.",
+    "schemas": [
+      {
+        "id": "6e-maths-16-polygones",
+        "titre": "Quadrilatères usuels et périmètres",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Quadrilatères usuels avec leurs diagonales et formules de périmètre\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les quadrilatères usuels</text>\n  <rect x=\"30\" y=\"38\" width=\"340\" height=\"242\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <polygon points=\"50,70 150,70 150,120 50,120\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2.5\"/><line x1=\"50\" y1=\"70\" x2=\"150\" y2=\"120\" stroke=\"#0F172A\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><line x1=\"150\" y1=\"70\" x2=\"50\" y2=\"120\" stroke=\"#0F172A\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/>\n  <polygon points=\"270,66 316,96 270,126 224,96\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2.5\"/><line x1=\"270\" y1=\"66\" x2=\"270\" y2=\"126\" stroke=\"#0F172A\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><line x1=\"316\" y1=\"96\" x2=\"224\" y2=\"96\" stroke=\"#0F172A\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/>\n  <polygon points=\"70,158 125,158 125,213 70,213\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2.5\"/><line x1=\"70\" y1=\"158\" x2=\"125\" y2=\"213\" stroke=\"#0F172A\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><line x1=\"125\" y1=\"158\" x2=\"70\" y2=\"213\" stroke=\"#0F172A\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/>\n  <polygon points=\"232,160 322,160 344,212 254,212\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2.5\"/><line x1=\"232\" y1=\"160\" x2=\"344\" y2=\"212\" stroke=\"#0F172A\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><line x1=\"322\" y1=\"160\" x2=\"254\" y2=\"212\" stroke=\"#0F172A\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/>\n  <text x=\"100\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Rectangle</text>\n  <text x=\"270\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Losange</text>\n  <text x=\"97\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Carré</text>\n  <text x=\"288\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Parallélogramme</text>\n  <text x=\"200\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Les diagonales se coupent en leur milieu</text>\n  <rect x=\"390\" y=\"44\" width=\"300\" height=\"236\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"540\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Périmètres</text>\n  <text x=\"540\" y=\"94\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Rectangle : P = 2 × (L + l)</text>\n  <text x=\"540\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Carré : P = 4 × c</text>\n  <text x=\"540\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Triangle équilatéral : P = 3 × c</text>\n  <text x=\"540\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Terrain de 25 m sur 15 m</text>\n  <text x=\"540\" y=\"198\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">P = 2 × (25 + 15) = 80 m</text>\n  <text x=\"540\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Carré = rectangle + losange</text>\n  <text x=\"540\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">quatre angles droits, quatre côtés égaux</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Dans un parallélogramme, un rectangle, un losange ou un carré, les diagonales se coupent en leur milieu."
+          },
+          {
+            "num": 2,
+            "label": "Le carré est à la fois un rectangle (quatre angles droits) et un losange (quatre côtés égaux)."
+          },
+          {
+            "num": 3,
+            "label": "Périmètres : $P = 2 \\times (L + l)$ pour le rectangle, $P = 4 \\times c$ pour le carré."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "6eme-svt-01-les-composantes-de-l-environnement",
     "niveau": "6eme",
     "serie": "Tronc Commun",

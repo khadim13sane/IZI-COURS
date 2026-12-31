@@ -1,0 +1,474 @@
+{
+  "id": "6eme-maths-15-les-angles",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "mathematiques",
+  "numero_chapitre": 15,
+  "titre_chapitre": "Les angles",
+  "duree_heures": 8,
+  "objectifs_pedagogiques": [
+    "Nommer un angle avec son sommet et ses côtés et déterminer sa nature.",
+    "Mesurer et construire un angle au rapporteur en degrés.",
+    "Tracer la bissectrice d’un angle et calculer avec des angles adjacents."
+  ],
+  "prerequis": [
+    "Demi-droite et notation [OA) (chapitre 11).",
+    "Perpendiculaires et angle droit (chapitre 13).",
+    "Division par 2."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Combien font $124 \\div 2$ ?",
+      "options": [
+        "$62$",
+        "$64$",
+        "$52$",
+        "$72$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$124 \\div 2 = 62$."
+    },
+    {
+      "question": "Combien font $90 - 38$ ?",
+      "options": [
+        "$52$",
+        "$62$",
+        "$48$",
+        "$128$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$90 - 38 = 52$."
+    },
+    {
+      "question": "Un angle droit mesure :",
+      "options": [
+        "$90°$",
+        "$180°$",
+        "$45°$",
+        "$100°$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un angle droit mesure 90 degrés."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Vocabulaire et nature des angles",
+      "introduction": [
+        "Quand tu ouvres une paire de ciseaux ou la porte d'une salle de classe, les deux lames ou les deux bords forment un **angle** dont le sommet est la vis ou la charnière. Plus on ouvre, plus l'angle est grand, quelle que soit la longueur des lames ou de la porte."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Définition et notation",
+          "contenu": [
+            "Un **angle** est formé par deux demi-droites $[OA)$ et $[OB)$ de même origine $O$. Le point $O$ est le **sommet** et les deux demi-droites sont les **côtés**. On note l'angle $\\widehat{AOB}$ ou $\\widehat{BOA}$ : la lettre du milieu désigne toujours le sommet. L'angle $\\widehat{ABC}$ a donc pour sommet $B$, et non $A$.",
+            "L'unité de mesure d'un angle est le **degré**, noté $°$. Un angle droit mesure $90°$, un angle plat $180°$. La mesure d'un angle ne dépend pas de la longueur des côtés dessinés : si on prolonge les demi-droites, l'angle reste le même.",
+            "Pour dire que deux angles ont la même mesure, on code les arcs de la même manière sur le dessin, avec un même nombre de petits traits. L'angle droit se code par un petit carré.",
+            "Pour estimer un angle sans rapporteur, on compare avec des repères familiers : le coin d'une feuille est un angle droit, les aiguilles d'une horloge à $3$ h forment un angle droit, et à $6$ h elles forment un angle plat. Une estimation à l'œil permet de repérer une erreur de lecture sur le rapporteur."
+          ],
+          "attention": "Méthode et pièges fréquents : dans $\\widehat{EFG}$, le sommet est $F$, la lettre du milieu. Ne lis pas la mauvaise graduation du rapporteur : un angle aigu a une mesure inférieure à $90°$, donc si tu lis $130°$ pour un angle qui paraît petit, change d'échelle et lis $50°$. Contrôle toujours ta mesure avec la nature de l'angle.",
+          "formules": [
+            "\\widehat{AOB} = \\widehat{BOA} \\qquad 1\\ \\text{angle droit} = 90° \\qquad 1\\ \\text{angle plat} = 180°"
+          ],
+          "tableau": {
+            "titre": "Nature d’un angle",
+            "headers": [
+              "Nature",
+              "Mesure",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Angle nul",
+                "$0°$",
+                "les deux côtés sont confondus"
+              ],
+              [
+                "Angle aigu",
+                "entre $0°$ et $90°$",
+                "$35°$ ; $60°$ ; $89°$"
+              ],
+              [
+                "Angle droit",
+                "$90°$",
+                "le coin d’une équerre"
+              ],
+              [
+                "Angle obtus",
+                "entre $90°$ et $180°$",
+                "$110°$ ; $135°$"
+              ],
+              [
+                "Angle plat",
+                "$180°$",
+                "les deux côtés forment une droite"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Mesurer et construire au rapporteur",
+          "contenu": [
+            "Pour **mesurer** $\\widehat{AOB}$, on place le centre du rapporteur exactement sur $O$ et on aligne le $0°$ d'une graduation sur le côté $[OA)$. On suit **cette même graduation** jusqu'au côté $[OB)$ et on lit la mesure. On contrôle avec la nature de l'angle : une mesure supérieure à $90°$ pour un angle aigu est une erreur de graduation.",
+            "Pour **construire** un angle de $80°$, on trace d'abord la demi-droite $[Ox)$, on place le centre du rapporteur en $O$ avec le $0°$ sur $[Ox)$, on marque un point à $80°$ sur la bonne graduation, et on trace $[Oy)$ en passant par ce point. On note ensuite la mesure sur un petit arc.",
+            "Pour mesurer un angle obtus comme $\\widehat{AOB} = 125°$, on lit sur la graduation qui part de $0°$ sur $[OA)$, et on trouve une valeur supérieure à $90°$. Si on lit l'autre graduation, on obtient $180° - 125° = 55°$, valeur trompeuse : c'est pourquoi on contrôle toujours la nature de l'angle.",
+            "Quand on dessine un angle sur un cahier, les côtés doivent être assez longs pour que le rapporteur puisse les atteindre : on peut toujours les prolonger sans changer la mesure."
+          ],
+          "methode": {
+            "titre": "Mesurer un angle au rapporteur",
+            "etapes": [
+              "Placer le centre du rapporteur sur le sommet O.",
+              "Aligner le 0° d’une graduation sur le premier côté.",
+              "Suivre cette même graduation jusqu’au second côté et lire la mesure.",
+              "Contrôler : aigu moins de 90°, obtus plus de 90°."
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "6e-maths-15-angles"
+      ]
+    },
+    {
+      "titre": "Angles adjacents et bissectrice",
+      "introduction": [
+        "Pour partager un angle en deux parts égales, par exemple pour couper en deux le coin d'une table ou d'un terrain, on utilise sa bissectrice. Pour additionner des angles, on utilise des angles adjacents."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Angles adjacents",
+          "contenu": [
+            "Deux angles sont **adjacents** s'ils ont le même sommet, un côté commun et sont de part et d'autre de ce côté commun. Dans ce cas, la mesure de l'angle total est la somme des mesures. Si $\\widehat{AOB} = 38°$ et $\\widehat{BOC} = 52°$ sont adjacents, alors $\\widehat{AOC} = 38° + 52° = 90°$.",
+            "On en déduit une mesure inconnue par soustraction : si $\\widehat{AOC} = 90°$ et $\\widehat{AOB} = 38°$, alors $\\widehat{BOC} = 90° - 38° = 52°$. Deux angles adjacents dont la somme est $90°$ sont dits complémentaires, et ceux dont la somme est $180°$ sont dits supplémentaires.",
+            "Pour un pêcheur de Soumbédioune qui tourne sa pirogue de $35°$ puis encore de $60°$ vers l'est, les deux rotations s'additionnent : $35° + 60° = 95°$ à partir de la direction de départ.",
+            "Quand deux angles sont adjacents et forment ensemble un angle droit, on les dit **complémentaires** : leurs mesures ont pour somme $90°$. S'ils forment ensemble un angle plat, on les dit **supplémentaires** : leur somme est $180°$. Par exemple, le complémentaire de $65°$ est $90° - 65° = 25°$ et son supplémentaire est $180° - 65° = 115°$."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "La bissectrice",
+          "contenu": [
+            "La **bissectrice** d'un angle est la demi-droite issue du sommet qui le partage en deux angles adjacents de même mesure. Pour $\\widehat{MON} = 124°$ et sa bissectrice $[OP)$, on a $\\widehat{MOP} = 124° \\div 2 = 62°$ : c'est un angle aigu.",
+            "Au rapporteur, on trace la bissectrice en marquant la moitié de la mesure. Au compas, on pique en $O$ et on trace un arc qui coupe les deux côtés en $A$ et $B$. On pique ensuite en $A$ puis en $B$ avec le même écartement pour tracer deux arcs qui se coupent en $I$ à l'intérieur de l'angle. La demi-droite $[OI)$ est la bissectrice.",
+            "La bissectrice d'un angle droit le partage en deux angles de $45°$, et celle d'un angle plat en deux angles droits de $90°$.",
+            "Pour vérifier une bissectrice tracée au compas, on mesure au rapporteur les deux angles obtenus : ils doivent être égaux, à un ou deux degrés près à cause de la précision du tracé. On code alors les deux angles égaux avec le même signe sur la figure."
+          ],
+          "formules": [
+            "\\widehat{xOz} = \\widehat{zOy} = \\dfrac{\\widehat{xOy}}{2}"
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer avec une bissectrice",
+              "enonce": "Soit $\\widehat{MON} = 124°$ et $[OP)$ sa bissectrice. Calculer $\\widehat{MOP}$ et donner sa nature.",
+              "etapes": [
+                "$[OP)$ partage l'angle en deux angles égaux : $\\widehat{MOP} = 124° \\div 2$.",
+                "$124 \\div 2 = 62$, donc $\\widehat{MOP} = 62°$.",
+                "$62° < 90°$ : l'angle $\\widehat{MOP}$ est aigu."
+              ],
+              "conclusion": "$\\widehat{MOP} = 62°$, c'est un angle aigu."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Nature des angles",
+      "enonce": "Classer en aigus, droits, obtus ou plats : $42°$ ; $90°$ ; $158°$ ; $180°$ ; $15°$ ; $91°$.",
+      "corrige_etapes": [
+        "Angles aigus : $42°$ et $15°$, car ils sont inférieurs à $90°$.",
+        "Angle droit : $90°$ ; angle plat : $180°$.",
+        "Angles obtus : $158°$ et $91°$, car ils sont compris entre $90°$ et $180°$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Sommet et mesure",
+      "enonce": "1) Quel est le sommet de l'angle $\\widehat{EFG}$ ? 2) Si $\\widehat{AOB} = 125°$, quelle est la nature de l'angle ? 3) Quelle est la mesure de la bissectrice d'un angle droit avec chaque côté ?",
+      "corrige_etapes": [
+        "1) Le sommet est $F$, la lettre du milieu.",
+        "2) $125°$ est compris entre $90°$ et $180°$ : l'angle est obtus.",
+        "3) La bissectrice d'un angle droit le partage en deux angles de $90° \\div 2 = 45°$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Construire une bissectrice",
+      "enonce": "1) Construire au rapporteur un angle $\\widehat{xOy}$ de $80°$. 2) Construire sa bissectrice $[Oz)$. 3) Que mesure $\\widehat{xOz}$ ?",
+      "corrige_etapes": [
+        "1) On trace $[Ox)$, on place le rapporteur en $O$ avec le $0°$ sur $[Ox)$, on marque $80°$ et on trace $[Oy)$.",
+        "2) On marque $80 \\div 2 = 40°$ et on trace $[Oz)$ passant par ce point.",
+        "3) $\\widehat{xOz} = \\widehat{zOy} = 40°$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Angles adjacents",
+      "enonce": "Les angles $\\widehat{AOB}$ et $\\widehat{BOC}$ sont adjacents, avec $\\widehat{AOB} = 38°$ et $\\widehat{AOC} = 90°$. 1) Calculer $\\widehat{BOC}$. 2) Quelle est sa nature ? 3) Si $\\widehat{BOC}$ valait $142°$, que vaudrait $\\widehat{AOC}$ ?",
+      "corrige_etapes": [
+        "1) $\\widehat{BOC} = 90° - 38° = 52°$.",
+        "2) $52° < 90°$ : $\\widehat{BOC}$ est un angle aigu.",
+        "3) $\\widehat{AOC} = 38° + 142° = 180°$ : l'angle serait plat."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Bissectrice d’un angle obtus",
+      "enonce": "$\\widehat{MON} = 124°$ et $[OP)$ est sa bissectrice. 1) Calculer $\\widehat{MOP}$. 2) Donner sa nature. 3) Calculer $\\widehat{PON}$ et vérifier la somme.",
+      "corrige_etapes": [
+        "1) $\\widehat{MOP} = 124° \\div 2 = 62°$.",
+        "2) $62° < 90°$ : $\\widehat{MOP}$ est un angle aigu.",
+        "3) $\\widehat{PON} = 62°$ aussi, et $62° + 62° = 124° = \\widehat{MON}$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Le cap d’une pirogue",
+      "enonce": "Une pirogue quitte la plage de Soumbédioune, à Dakar, vers le nord. Le pêcheur tourne de $35°$ vers l'est, le nord et l'est formant un angle droit. 1) Quel angle sa direction fait-elle avec l'est ? 2) Il tourne encore de $60°$ vers l'est : quel angle fait-il avec le nord, et quelle est sa nature ? 3) Comment construire cet angle au rapporteur ?",
+      "corrige_etapes": [
+        "1) $90° - 35° = 55°$ : la direction fait un angle de $55°$ avec l'est.",
+        "2) $35° + 60° = 95°$ : cet angle est supérieur à $90°$ et inférieur à $180°$, il est obtus.",
+        "3) On trace $[Ox)$ vers le nord, on place le rapporteur en $O$ avec le $0°$ sur $[Ox)$, on marque $95°$ et on trace la demi-droite $[Oy)$ passant par ce point."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Dans l'angle $\\widehat{EFG}$, le sommet est :",
+      "options": [
+        "F",
+        "E",
+        "G",
+        "on ne sait pas"
+      ],
+      "correctIndex": 0,
+      "explanation": "La lettre du milieu désigne le sommet."
+    },
+    {
+      "question": "Un angle de $125°$ est :",
+      "options": [
+        "obtus",
+        "aigu",
+        "droit",
+        "plat"
+      ],
+      "correctIndex": 0,
+      "explanation": "125° est compris entre 90° et 180°."
+    },
+    {
+      "question": "La bissectrice d'un angle droit le partage en deux angles de :",
+      "options": [
+        "$45°$",
+        "$90°$",
+        "$30°$",
+        "$180°$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$90 \\div 2 = 45$."
+    },
+    {
+      "question": "Un angle plat mesure :",
+      "options": [
+        "$180°$",
+        "$90°$",
+        "$360°$",
+        "$0°$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les côtés forment une droite."
+    },
+    {
+      "question": "Un angle aigu mesure :",
+      "options": [
+        "moins de 90°",
+        "exactement 90°",
+        "plus de 90°",
+        "exactement 180°"
+      ],
+      "correctIndex": 0,
+      "explanation": "Entre 0° et 90°."
+    },
+    {
+      "question": "Si $\\widehat{AOB} = 38°$ et $\\widehat{BOC} = 52°$ sont adjacents, $\\widehat{AOC}$ vaut :",
+      "options": [
+        "$90°$",
+        "$14°$",
+        "$38°$",
+        "$180°$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$38 + 52 = 90$."
+    },
+    {
+      "question": "La bissectrice d'un angle de $80°$ donne deux angles de :",
+      "options": [
+        "$40°$",
+        "$80°$",
+        "$160°$",
+        "$20°$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$80 \\div 2 = 40$."
+    },
+    {
+      "question": "Pour mesurer un angle, le centre du rapporteur se place :",
+      "options": [
+        "sur le sommet",
+        "sur un côté",
+        "à l’extérieur",
+        "au milieu d’un côté"
+      ],
+      "correctIndex": 0,
+      "explanation": "Centre du rapporteur sur le sommet."
+    },
+    {
+      "question": "Un angle de $90°$ se code avec :",
+      "options": [
+        "un petit carré",
+        "un double trait",
+        "un cercle",
+        "une flèche"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le carré code l’angle droit."
+    },
+    {
+      "question": "Un angle de $91°$ est :",
+      "options": [
+        "obtus",
+        "aigu",
+        "droit",
+        "plat"
+      ],
+      "correctIndex": 0,
+      "explanation": "Supérieur à 90° et inférieur à 180°."
+    },
+    {
+      "question": "Deux angles adjacents ont :",
+      "options": [
+        "un sommet et un côté communs",
+        "deux côtés communs",
+        "aucun point commun",
+        "la même mesure"
+      ],
+      "correctIndex": 0,
+      "explanation": "Même sommet, un côté commun, de part et d’autre."
+    }
+  ],
+  "fiche_memo": [
+    "Angle AÔB : le sommet est la lettre O du milieu.",
+    "Aigu : moins de 90° ; droit : 90° ; obtus : entre 90° et 180° ; plat : 180°.",
+    "Rapporteur : centre sur le sommet, 0° sur un côté, même graduation.",
+    "Angles adjacents : les mesures s’additionnent.",
+    "Bissectrice : moitié de l’angle.",
+    "Contrôler la mesure avec la nature de l’angle."
+  ],
+  "lexique": [
+    {
+      "terme": "Angle",
+      "definition": "Figure formée par deux demi-droites de même origine."
+    },
+    {
+      "terme": "Sommet",
+      "definition": "Origine commune des deux demi-droites."
+    },
+    {
+      "terme": "Degré",
+      "definition": "Unité de mesure d’un angle."
+    },
+    {
+      "terme": "Rapporteur",
+      "definition": "Instrument gradué pour mesurer un angle."
+    },
+    {
+      "terme": "Bissectrice",
+      "definition": "Demi-droite qui partage un angle en deux angles égaux."
+    },
+    {
+      "terme": "Angles adjacents",
+      "definition": "Angles de même sommet avec un côté commun, de part et d’autre."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Notation",
+      "front": "Dans l’angle EFG, quel est le sommet ?",
+      "back": "F, la lettre du milieu."
+    },
+    {
+      "tag": "Nature",
+      "front": "Quand un angle est-il obtus ?",
+      "back": "Entre $90°$ et $180°$."
+    },
+    {
+      "tag": "Rapporteur",
+      "front": "Où place-t-on le centre du rapporteur ?",
+      "back": "Sur le sommet de l’angle."
+    },
+    {
+      "tag": "Adjacents",
+      "front": "Que fait-on avec deux angles adjacents ?",
+      "back": "On additionne leurs mesures."
+    },
+    {
+      "tag": "Bissectrice",
+      "front": "Que fait la bissectrice ?",
+      "back": "Elle partage l’angle en deux angles égaux."
+    },
+    {
+      "tag": "Piège",
+      "front": "Comment éviter l’erreur de graduation ?",
+      "back": "Comparer la mesure à la nature de l’angle."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Activités géométriques",
+  "resume_court": "Nommer un angle, le classer (nul, aigu, droit, obtus, plat), le mesurer et le construire au rapporteur, calculer avec des angles adjacents et tracer une bissectrice.",
+  "schemas": [
+    {
+      "id": "6e-maths-15-angles",
+      "titre": "Mesure d’un angle et bissectrice",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Un angle de 80 degrés, sa bissectrice et la classification des angles\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Mesurer un angle et tracer sa bissectrice</text>\n  <rect x=\"30\" y=\"38\" width=\"340\" height=\"242\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <line x1=\"90\" y1=\"236\" x2=\"280\" y2=\"236\" stroke=\"#0F172A\" stroke-width=\"2.5\"/>\n  <line x1=\"90\" y1=\"236\" x2=\"123.0\" y2=\"48.9\" stroke=\"#0F172A\" stroke-width=\"2.5\"/>\n  <line x1=\"90\" y1=\"236\" x2=\"235.5\" y2=\"113.9\" stroke=\"#E85D3F\" stroke-width=\"2.5\" stroke-dasharray=\"7 4\"/>\n  <path d=\"M 202.0 236.0 A 112 112 0 0 0 109.4 125.7\" fill=\"none\" stroke=\"#3B82F6\" stroke-width=\"2.5\"/>\n  <path d=\"M 150.0 236.0 A 60 60 0 0 0 136.0 197.4\" fill=\"none\" stroke=\"#10B981\" stroke-width=\"2.5\"/>\n  <circle cx=\"90\" cy=\"236\" r=\"4\" fill=\"#0F172A\"/>\n  <text x=\"78\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">O</text>\n  <text x=\"270\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">x</text>\n  <text x=\"134.99315375671677\" y=\"50.88652692768048\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">y</text>\n  <text x=\"249.5484441926058\" y=\"115.87035415955754\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">z</text>\n  <text x=\"172\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#10B981\">40°</text>\n  <text x=\"136\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#10B981\">40°</text>\n  <text x=\"180\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#3B82F6\">xOy = 80° = 40° + 40°</text>\n  <text x=\"250\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">[Oz) est la bissectrice de l’angle xOy</text>\n  <rect x=\"390\" y=\"44\" width=\"300\" height=\"236\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"540\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Nature des angles</text>\n  <text x=\"540\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Angle nul : 0°</text>\n  <text x=\"540\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Angle aigu : entre 0° et 90°</text>\n  <text x=\"540\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Angle droit : exactement 90°</text>\n  <text x=\"540\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Angle obtus : entre 90° et 180°</text>\n  <text x=\"540\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Angle plat : exactement 180°</text>\n  <text x=\"540\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Bissectrice : moitié de l’angle</text>\n  <text x=\"540\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">AÔB : le sommet est la lettre O</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "L'angle $\\widehat{xOy}$ a pour sommet $O$ et mesure $80°$."
+        },
+        {
+          "num": 2,
+          "label": "La bissectrice $[Oz)$ le partage en deux angles de $40°$."
+        },
+        {
+          "num": 3,
+          "label": "Nature : aigu entre $0°$ et $90°$, droit $90°$, obtus entre $90°$ et $180°$, plat $180°$."
+        }
+      ]
+    }
+  ]
+}

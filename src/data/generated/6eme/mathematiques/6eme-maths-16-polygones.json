@@ -1,0 +1,495 @@
+{
+  "id": "6eme-maths-16-polygones",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "mathematiques",
+  "numero_chapitre": 16,
+  "titre_chapitre": "Les polygones",
+  "duree_heures": 12,
+  "objectifs_pedagogiques": [
+    "Reconnaître et construire un triangle rectangle, isocèle ou équilatéral.",
+    "Connaître les propriétés des côtés, des angles et des diagonales du parallélogramme, du rectangle, du losange et du carré.",
+    "Calculer le périmètre d’un polygone et retrouver une dimension à partir du périmètre."
+  ],
+  "prerequis": [
+    "Droites perpendiculaires et parallèles (chapitre 13).",
+    "Angles et rapporteur (chapitre 15).",
+    "Cercle et compas (chapitre 12)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Combien font $2 \\times (25 + 15)$ ?",
+      "options": [
+        "$80$",
+        "$40$",
+        "$65$",
+        "$375$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$2 \\times 40 = 80$."
+    },
+    {
+      "question": "Combien font $48 \\div 4$ ?",
+      "options": [
+        "$12$",
+        "$14$",
+        "$10$",
+        "$192$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$48 \\div 4 = 12$."
+    },
+    {
+      "question": "Un angle droit mesure :",
+      "options": [
+        "$90°$",
+        "$60°$",
+        "$180°$",
+        "$45°$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un angle droit mesure 90 degrés."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Les triangles",
+      "introduction": [
+        "Dans les charpentes des maisons ou sur les ponts métalliques, on retrouve des triangles : c'est la forme la plus solide, car un triangle ne se déforme pas. Un **polygone** est une figure plane fermée dont le contour est formé de segments, les **côtés**, qui se rejoignent aux **sommets**."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Polygones et triangles particuliers",
+          "contenu": [
+            "Un polygone à $3$ côtés est un **triangle**, à $4$ côtés un **quadrilatère**, à $5$ côtés un **pentagone**, à $6$ côtés un **hexagone**. Pour nommer un polygone, on cite ses sommets à la suite en tournant toujours dans le même sens : on écrit $ABCD$, jamais $ACBD$ si $C$ et $B$ ne se suivent pas. Une **diagonale** est un segment qui joint deux sommets non consécutifs.",
+            "Trois triangles sont particuliers. Le triangle **rectangle** a un angle droit, et le côté opposé à l'angle droit s'appelle l'**hypoténuse**. Le triangle **isocèle** a deux côtés de même longueur, et ses deux angles à la base sont égaux. Le triangle **équilatéral** a trois côtés de même longueur et ses trois angles mesurent $60°$.",
+            "On code les côtés de même longueur par le même petit trait sur la figure. Un triangle équilatéral est un cas particulier de triangle isocèle, puisqu'il a au moins deux côtés égaux.",
+            "Pour reconnaître un triangle sur un dessin, on ne se fie pas à l'apparence : on mesure les côtés à la règle et on vérifie l'angle droit à l'équerre. Un triangle de côtés $5$, $5$ et $8$ cm est isocèle, et un triangle de côtés $6$, $6$ et $6$ cm est équilatéral, donc isocèle aussi."
+          ],
+          "attention": "Méthode et pièges fréquents : pour nommer un polygone, suis le contour dans un seul sens. Ne confonds pas losange et carré : un losange a quatre côtés égaux, mais pas forcément des angles droits. Pour retrouver la largeur d'un rectangle à partir de son périmètre, divise d'abord le périmètre par $2$ avant de soustraire la longueur.",
+          "tableau": {
+            "titre": "Triangles particuliers",
+            "headers": [
+              "Triangle",
+              "Propriété",
+              "Remarque"
+            ],
+            "rows": [
+              [
+                "Rectangle",
+                "un angle droit ($90°$)",
+                "le côté opposé est l’hypoténuse"
+              ],
+              [
+                "Isocèle",
+                "deux côtés de même longueur",
+                "deux angles à la base égaux"
+              ],
+              [
+                "Équilatéral",
+                "trois côtés de même longueur",
+                "trois angles de $60°$"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Construire un triangle",
+          "contenu": [
+            "Pour construire un triangle $ABC$ avec $AB = 6$ cm, $AC = 4$ cm et $BC = 5$ cm, on trace d'abord $[AB]$ de $6$ cm. On prend un écartement de $4$ cm au compas et on trace un arc de centre $A$. On prend un écartement de $5$ cm et on trace un arc de centre $B$. Le sommet $C$ est à l'intersection des deux arcs.",
+            "Pour construire un triangle équilatéral de côté $5$ cm, on trace $[EF]$ de $5$ cm puis deux arcs de rayon $5$ cm centrés en $E$ et en $F$ : leur intersection est le sommet $G$. On trace enfin $[EG]$ et $[FG]$ et on code les trois côtés égaux.",
+            "Un triangle n'existe que si le plus grand côté est plus petit que la somme des deux autres (inégalité triangulaire). Avec trois côtés de $2$, $3$ et $7$ cm, les arcs ne se coupent pas et le triangle n'existe pas."
+          ],
+          "methode": {
+            "titre": "Construire un triangle connaissant ses trois côtés",
+            "etapes": [
+              "Tracer le plus long côté avec la règle graduée.",
+              "Tracer un arc de cercle centré à une extrémité, avec la longueur d’un autre côté.",
+              "Tracer un arc centré à l’autre extrémité, avec la longueur du troisième côté.",
+              "Joindre l’intersection des arcs aux extrémités et coder les longueurs."
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "6e-maths-16-polygones"
+      ]
+    },
+    {
+      "titre": "Les quadrilatères usuels",
+      "introduction": [
+        "Un quadrilatère est un polygone à quatre côtés. Pour distinguer le parallélogramme, le rectangle, le losange et le carré, on observe leurs côtés, leurs angles et leurs diagonales."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Propriétés des quadrilatères",
+          "contenu": [
+            "Le **parallélogramme** a ses côtés opposés parallèles et de même longueur, et ses diagonales se coupent en leur milieu. Le **rectangle** est un parallélogramme qui a quatre angles droits ; ses diagonales ont la même longueur. Le **losange** est un parallélogramme qui a quatre côtés égaux ; ses diagonales sont perpendiculaires. Le **carré** réunit toutes ces propriétés : il est à la fois rectangle et losange.",
+            "Pour reconnaître un quadrilatère à partir de ses diagonales : si elles se coupent en leur milieu, c'est un parallélogramme ; si elles ont en plus la même longueur, c'est un rectangle ; si elles sont en plus perpendiculaires, c'est un carré. Un quadrilatère dont les diagonales se coupent en leur milieu, ont la même longueur et sont perpendiculaires est donc un carré.",
+            "Un terrain de football est un rectangle, une tuile de carrelage un carré, un cerf-volant un losange ou presque, et une vitre inclinée un parallélogramme.",
+            "On peut classer ces quadrilatères comme des poupées russes : tout carré est un rectangle et un losange, tout rectangle et tout losange est un parallélogramme. Une propriété vraie pour les parallélogrammes l'est donc aussi pour les rectangles, les losanges et les carrés, par exemple le fait que les diagonales se coupent en leur milieu."
+          ],
+          "tableau": {
+            "titre": "Propriétés des quadrilatères",
+            "headers": [
+              "Quadrilatère",
+              "Côtés",
+              "Angles",
+              "Diagonales"
+            ],
+            "rows": [
+              [
+                "Parallélogramme",
+                "opposés parallèles et égaux",
+                "opposés égaux",
+                "se coupent en leur milieu"
+              ],
+              [
+                "Rectangle",
+                "opposés égaux",
+                "quatre angles droits",
+                "même longueur"
+              ],
+              [
+                "Losange",
+                "quatre côtés égaux",
+                "opposés égaux",
+                "perpendiculaires"
+              ],
+              [
+                "Carré",
+                "quatre côtés égaux",
+                "quatre angles droits",
+                "même longueur, perpendiculaires"
+              ]
+            ]
+          },
+          "exemples_resolus": [
+            {
+              "titre": "Reconnaître un quadrilatère",
+              "enonce": "$ABCD$ a des diagonales $[AC]$ et $[BD]$ qui se coupent en leur milieu, avec $AC = BD = 6$ cm, et qui sont perpendiculaires. Quelle est sa nature ?",
+              "etapes": [
+                "Diagonales qui se coupent en leur milieu et de même longueur : $ABCD$ est un rectangle.",
+                "Diagonales aussi perpendiculaires : $ABCD$ est un losange.",
+                "Il est à la fois rectangle et losange."
+              ],
+              "conclusion": "$ABCD$ est un carré."
+            }
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Périmètres",
+          "contenu": [
+            "Le **périmètre** d'un polygone est la somme des longueurs de tous ses côtés, exprimée avec une unité de longueur. Pour un rectangle de longueur $L$ et de largeur $l$, on a $P = 2 \\times (L + l)$. Pour un carré de côté $c$, $P = 4 \\times c$. Pour un triangle équilatéral de côté $c$, $P = 3 \\times c$.",
+            "Un terrain rectangulaire de $25$ m sur $15$ m a pour périmètre $2 \\times (25 + 15) = 80$ m. Une cour d'école rectangulaire de périmètre $90$ m et de longueur $28$ m a une largeur $l$ telle que $L + l = 90 \\div 2 = 45$ m, donc $l = 45 - 28 = 17$ m. On vérifie : $2 \\times (28 + 17) = 90$ m.",
+            "Un jardin carré de périmètre $48$ m a pour côté $48 \\div 4 = 12$ m. Pour clôturer un champ, on achète le grillage en rouleaux entiers : si $130$ m sont nécessaires et si un rouleau mesure $25$ m, il faut $130 \\div 25 = 5{,}2$, donc $6$ rouleaux, car on arrondit toujours au rouleau supérieur.",
+            "Pour un polygone quelconque, on additionne simplement les longueurs de tous les côtés, en les convertissant dans la même unité. Un pentagone de côtés $3$, $4$, $5$, $4$ et $6$ cm a un périmètre de $3 + 4 + 5 + 4 + 6 = 22$ cm."
+          ],
+          "formules": [
+            "P_{\\text{rectangle}} = 2 \\times (L + l) \\qquad P_{\\text{carré}} = 4 \\times c"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Construire un triangle équilatéral",
+      "enonce": "Construire un triangle équilatéral $EFG$ de côté $5$ cm, puis calculer son périmètre.",
+      "corrige_etapes": [
+        "On trace $[EF]$ de $5$ cm, puis deux arcs de rayon $5$ cm centrés en $E$ et en $F$ : ils se coupent en $G$.",
+        "On trace $[EG]$ et $[FG]$ et on code les trois côtés égaux.",
+        "Périmètre : $3 \\times 5 = 15$ cm."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Périmètre d’un terrain",
+      "enonce": "Calculer le périmètre d'un terrain rectangulaire de $25$ m sur $15$ m, puis celui d'un carré de $12$ m de côté.",
+      "corrige_etapes": [
+        "Rectangle : $P = 2 \\times (25 + 15) = 2 \\times 40 = 80$ m.",
+        "Carré : $P = 4 \\times 12 = 48$ m.",
+        "On donne chaque résultat avec l'unité de longueur, le mètre."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Un jardin carré",
+      "enonce": "Un jardin carré a un périmètre de $48$ m. Quelle est la longueur d'un côté ? Quel est le périmètre d'un triangle équilatéral de côté $4{,}5$ cm ?",
+      "corrige_etapes": [
+        "Les quatre côtés sont égaux : $48 \\div 4 = 12$ m.",
+        "Le côté du jardin mesure donc $12$ m.",
+        "Triangle équilatéral : $P = 3 \\times 4{,}5 = 13{,}5$ cm."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Reconnaître un quadrilatère",
+      "enonce": "Un quadrilatère $ABCD$ a ses diagonales qui se coupent en leur milieu $O$, avec $AC = BD = 6$ cm, et elles sont perpendiculaires. 1) Quelle propriété donne « diagonales de même longueur qui se coupent en leur milieu » ? 2) Quelle propriété donne « diagonales perpendiculaires » ? 3) Quelle est la nature de $ABCD$ ?",
+      "corrige_etapes": [
+        "1) Des diagonales de même longueur qui se coupent en leur milieu caractérisent un rectangle.",
+        "2) Des diagonales perpendiculaires caractérisent un losange.",
+        "3) $ABCD$ est à la fois un rectangle et un losange : c'est un carré."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "La cour de l’école",
+      "enonce": "Une cour d'école rectangulaire a un périmètre de $90$ m et une longueur de $28$ m. 1) Calculer le demi-périmètre. 2) En déduire la largeur. 3) Vérifier le résultat.",
+      "corrige_etapes": [
+        "1) Le demi-périmètre vaut $L + l = 90 \\div 2 = 45$ m.",
+        "2) La largeur est $l = 45 - 28 = 17$ m.",
+        "3) Vérification : $2 \\times (28 + 17) = 2 \\times 45 = 90$ m, ce qui est le périmètre donné."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Clôturer un champ du fleuve Sénégal",
+      "enonce": "Un cultivateur de la vallée du fleuve Sénégal veut clôturer un champ $ABCD$ à quatre angles droits, avec $AB = 40$ m et $BC = 25$ m. 1) Quelle est la nature de $ABCD$ ? Donner $CD$ et $DA$. 2) Calculer le périmètre. 3) Le grillage est vendu en rouleaux de $25$ m à $18\\,500$ FCFA le rouleau : combien de rouleaux faut-il et quel est le coût total ?",
+      "corrige_etapes": [
+        "1) Un quadrilatère à quatre angles droits est un rectangle. Ses côtés opposés sont égaux : $CD = AB = 40$ m et $DA = BC = 25$ m.",
+        "2) Périmètre : $2 \\times (40 + 25) = 2 \\times 65 = 130$ m.",
+        "3) $130 \\div 25 = 5{,}2$ : avec $5$ rouleaux on n'a que $125$ m, il en faut $6$. Coût : $6 \\times 18\\,500 = 111\\,000$ FCFA."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel quadrilatère a quatre côtés égaux et des diagonales perpendiculaires ?",
+      "options": [
+        "le losange",
+        "le rectangle",
+        "le trapèze",
+        "le triangle"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le losange a quatre côtés égaux."
+    },
+    {
+      "question": "Le périmètre d'un terrain rectangulaire de $25$ m sur $15$ m est :",
+      "options": [
+        "$80$ m",
+        "$40$ m",
+        "$375$ m",
+        "$65$ m"
+      ],
+      "correctIndex": 0,
+      "explanation": "$2 \\times (25 + 15) = 80$."
+    },
+    {
+      "question": "Le périmètre d'un triangle équilatéral de côté $4{,}5$ cm est :",
+      "options": [
+        "$13{,}5$ cm",
+        "$9$ cm",
+        "$18$ cm",
+        "$4{,}5$ cm"
+      ],
+      "correctIndex": 0,
+      "explanation": "$3 \\times 4{,}5 = 13{,}5$."
+    },
+    {
+      "question": "Tout carré est aussi :",
+      "options": [
+        "un rectangle et un losange",
+        "un triangle",
+        "un cercle",
+        "un trapèze"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il réunit leurs propriétés."
+    },
+    {
+      "question": "Un triangle isocèle a :",
+      "options": [
+        "deux côtés de même longueur",
+        "trois côtés égaux",
+        "un angle droit",
+        "aucun côté égal"
+      ],
+      "correctIndex": 0,
+      "explanation": "Deux côtés de même longueur."
+    },
+    {
+      "question": "Les trois angles d'un triangle équilatéral mesurent :",
+      "options": [
+        "$60°$ chacun",
+        "$90°$ chacun",
+        "$45°$ chacun",
+        "$30°$ chacun"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un triangle équilatéral a trois angles de 60°."
+    },
+    {
+      "question": "Un polygone à $5$ côtés est :",
+      "options": [
+        "un pentagone",
+        "un hexagone",
+        "un quadrilatère",
+        "un triangle"
+      ],
+      "correctIndex": 0,
+      "explanation": "Cinq côtés : pentagone."
+    },
+    {
+      "question": "Dans un triangle rectangle, l'hypoténuse est :",
+      "options": [
+        "le côté opposé à l’angle droit",
+        "le plus petit côté",
+        "un côté de l’angle droit",
+        "la médiatrice"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle est opposée à l’angle droit."
+    },
+    {
+      "question": "Un rectangle a :",
+      "options": [
+        "quatre angles droits",
+        "quatre côtés égaux",
+        "des diagonales perpendiculaires",
+        "un seul angle droit"
+      ],
+      "correctIndex": 0,
+      "explanation": "Quatre angles droits."
+    },
+    {
+      "question": "Le périmètre d'un carré de côté $12$ m est :",
+      "options": [
+        "$48$ m",
+        "$24$ m",
+        "$144$ m",
+        "$36$ m"
+      ],
+      "correctIndex": 0,
+      "explanation": "$4 \\times 12 = 48$."
+    },
+    {
+      "question": "Une diagonale joint :",
+      "options": [
+        "deux sommets non consécutifs",
+        "deux sommets consécutifs",
+        "deux côtés",
+        "un sommet et un côté"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle relie deux sommets non consécutifs."
+    }
+  ],
+  "fiche_memo": [
+    "Carré = rectangle + losange.",
+    "Parallélogramme : diagonales qui se coupent en leur milieu.",
+    "Rectangle : quatre angles droits, diagonales égales.",
+    "Losange : quatre côtés égaux, diagonales perpendiculaires.",
+    "P(rectangle) = 2 × (L + l) ; P(carré) = 4 × c.",
+    "Retrouver une largeur : demi-périmètre moins la longueur."
+  ],
+  "lexique": [
+    {
+      "terme": "Polygone",
+      "definition": "Figure plane fermée limitée par des segments."
+    },
+    {
+      "terme": "Diagonale",
+      "definition": "Segment joignant deux sommets non consécutifs."
+    },
+    {
+      "terme": "Hypoténuse",
+      "definition": "Côté opposé à l’angle droit dans un triangle rectangle."
+    },
+    {
+      "terme": "Quadrilatère",
+      "definition": "Polygone à quatre côtés."
+    },
+    {
+      "terme": "Périmètre",
+      "definition": "Somme des longueurs des côtés."
+    },
+    {
+      "terme": "Parallélogramme",
+      "definition": "Quadrilatère aux côtés opposés parallèles."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Triangle",
+      "front": "Qu’est-ce qu’un triangle isocèle ?",
+      "back": "Un triangle qui a deux côtés de même longueur."
+    },
+    {
+      "tag": "Carré",
+      "front": "Que réunit le carré ?",
+      "back": "Les propriétés du rectangle et du losange."
+    },
+    {
+      "tag": "Losange",
+      "front": "Que savez-vous des diagonales d’un losange ?",
+      "back": "Elles sont perpendiculaires."
+    },
+    {
+      "tag": "Rectangle",
+      "front": "Que savez-vous des diagonales d’un rectangle ?",
+      "back": "Elles ont la même longueur."
+    },
+    {
+      "tag": "Périmètre",
+      "front": "Quel est le périmètre d’un rectangle ?",
+      "back": "$2 \\times (L + l)$."
+    },
+    {
+      "tag": "Piège",
+      "front": "Comment trouver une largeur depuis le périmètre ?",
+      "back": "Diviser le périmètre par 2, puis soustraire la longueur."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Activités géométriques",
+  "resume_court": "Reconnaître et construire les triangles particuliers, connaître les propriétés des côtés, des angles et des diagonales des quadrilatères usuels, et calculer le périmètre d’un polygone.",
+  "schemas": [
+    {
+      "id": "6e-maths-16-polygones",
+      "titre": "Quadrilatères usuels et périmètres",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Quadrilatères usuels avec leurs diagonales et formules de périmètre\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les quadrilatères usuels</text>\n  <rect x=\"30\" y=\"38\" width=\"340\" height=\"242\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <polygon points=\"50,70 150,70 150,120 50,120\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2.5\"/><line x1=\"50\" y1=\"70\" x2=\"150\" y2=\"120\" stroke=\"#0F172A\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><line x1=\"150\" y1=\"70\" x2=\"50\" y2=\"120\" stroke=\"#0F172A\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/>\n  <polygon points=\"270,66 316,96 270,126 224,96\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2.5\"/><line x1=\"270\" y1=\"66\" x2=\"270\" y2=\"126\" stroke=\"#0F172A\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><line x1=\"316\" y1=\"96\" x2=\"224\" y2=\"96\" stroke=\"#0F172A\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/>\n  <polygon points=\"70,158 125,158 125,213 70,213\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2.5\"/><line x1=\"70\" y1=\"158\" x2=\"125\" y2=\"213\" stroke=\"#0F172A\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><line x1=\"125\" y1=\"158\" x2=\"70\" y2=\"213\" stroke=\"#0F172A\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/>\n  <polygon points=\"232,160 322,160 344,212 254,212\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2.5\"/><line x1=\"232\" y1=\"160\" x2=\"344\" y2=\"212\" stroke=\"#0F172A\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><line x1=\"322\" y1=\"160\" x2=\"254\" y2=\"212\" stroke=\"#0F172A\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/>\n  <text x=\"100\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Rectangle</text>\n  <text x=\"270\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Losange</text>\n  <text x=\"97\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Carré</text>\n  <text x=\"288\" y=\"236\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Parallélogramme</text>\n  <text x=\"200\" y=\"264\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Les diagonales se coupent en leur milieu</text>\n  <rect x=\"390\" y=\"44\" width=\"300\" height=\"236\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/>\n  <text x=\"540\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Périmètres</text>\n  <text x=\"540\" y=\"94\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Rectangle : P = 2 × (L + l)</text>\n  <text x=\"540\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Carré : P = 4 × c</text>\n  <text x=\"540\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Triangle équilatéral : P = 3 × c</text>\n  <text x=\"540\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Terrain de 25 m sur 15 m</text>\n  <text x=\"540\" y=\"198\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">P = 2 × (25 + 15) = 80 m</text>\n  <text x=\"540\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Carré = rectangle + losange</text>\n  <text x=\"540\" y=\"256\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">quatre angles droits, quatre côtés égaux</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Dans un parallélogramme, un rectangle, un losange ou un carré, les diagonales se coupent en leur milieu."
+        },
+        {
+          "num": 2,
+          "label": "Le carré est à la fois un rectangle (quatre angles droits) et un losange (quatre côtés égaux)."
+        },
+        {
+          "num": 3,
+          "label": "Périmètres : $P = 2 \\times (L + l)$ pour le rectangle, $P = 4 \\times c$ pour le carré."
+        }
+      ]
+    }
+  ]
+}
