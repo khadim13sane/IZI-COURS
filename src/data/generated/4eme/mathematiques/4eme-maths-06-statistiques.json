@@ -289,6 +289,20 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Les ventes de mangues d’une marchande de Thiès",
+      "enonce": "Une marchande de Thiès note le nombre de cageots de mangues vendus chaque jour pendant 10 jours : 8 ; 10 ; 10 ; 12 ; 12 ; 12 ; 14 ; 14 ; 16 ; 18 (valeurs choisies pour l’exercice). 1) Dressez le tableau des effectifs. 2) Calculez la moyenne. 3) Déterminez la médiane, le mode et l’étendue. 4) Un cageot rapporte 3 000 FCFA : quelle recette moyenne par jour cela représente-t-il ?",
+      "corrige_etapes": [
+        "1) Valeurs : 8 (1 jour), 10 (2 jours), 12 (3 jours), 14 (2 jours), 16 (1 jour), 18 (1 jour). Effectif total : 10.",
+        "2) Somme : $8 + 2 \\times 10 + 3 \\times 12 + 2 \\times 14 + 16 + 18 = 8 + 20 + 36 + 28 + 16 + 18 = 126$. Moyenne : $\\dfrac{126}{10} = 12{,}6$ cageots par jour.",
+        "3) Les valeurs étant rangées, la médiane est la moyenne de la 5e et de la 6e valeur : $\\dfrac{12 + 12}{2} = 12$. Le mode est 12 (le plus fréquent). L’étendue est $18 - 8 = 10$.",
+        "4) $12{,}6 \\times 3\\,000 = 37\\,800$ FCFA par jour en moyenne."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

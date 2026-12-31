@@ -300,6 +300,20 @@
         "3) Pour $x = 20$ : $(20+3)^2 = 23^2 = 529$ m². Avec la forme développée : $400 + 120 + 9 = 529$ m². L'aire du carré de côté $20$ m est $400$ m² : l'augmentation est $529 - 400 = 129$ m², ce qui correspond à $6x + 9 = 120 + 9 = 129$ m²."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Application",
+      "titre": "Le prix d’un terrain à Dakar",
+      "enonce": "Un terrain rectangulaire à Dakar a pour longueur $(x + 5)$ mètres et pour largeur $(x - 2)$ mètres, où $x$ est un nombre supérieur à 2. 1) Développez et réduisez l’expression de son aire $A$. 2) Calculez l’aire pour $x = 15$ de deux façons : avec l’expression développée et avec les dimensions. 3) Le mètre carré est vendu 25 000 FCFA (prix choisi pour l’exercice) : quel est le prix du terrain pour $x = 15$ ? 4) Donnez l’expression du périmètre et calculez-le pour $x = 15$.",
+      "corrige_etapes": [
+        "1) $A = (x + 5)(x - 2) = x^2 - 2x + 5x - 10 = x^2 + 3x - 10$.",
+        "2) Avec l’expression développée : $15^2 + 3 \\times 15 - 10 = 225 + 45 - 10 = 260$ m$^2$. Avec les dimensions : $(15 + 5)(15 - 2) = 20 \\times 13 = 260$ m$^2$. Les deux résultats concordent.",
+        "3) Prix : $260 \\times 25\\,000 = 6\\,500\\,000$ FCFA.",
+        "4) $P = 2[(x + 5) + (x - 2)] = 2(2x + 3) = 4x + 6$. Pour $x = 15$ : $P = 4 \\times 15 + 6 = 66$ m, ce qui correspond à $2 \\times (20 + 13) = 66$ m."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

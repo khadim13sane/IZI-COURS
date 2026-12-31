@@ -275,6 +275,19 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Le budget de Moussa à Sandaga",
+      "enonce": "Moussa a 5 000 FCFA au marché Sandaga. Il achète d’abord un cahier à 1 200 FCFA, puis veut acheter des beignets à 150 FCFA l’un avec l’argent qui reste (prix choisis pour l’exercice). Soit $x$ le nombre de beignets. 1) Écrivez l’inéquation traduisant que Moussa ne dépasse pas son budget. 2) Résolvez-la. 3) Combien de beignets peut-il acheter au maximum ? Quelle somme lui reste-t-il alors ?",
+      "corrige_etapes": [
+        "1) La dépense totale est $1\\,200 + 150x$, qui doit rester inférieure ou égale à 5 000 : $1\\,200 + 150x \\leq 5\\,000$.",
+        "2) $150x \\leq 3\\,800$, donc $x \\leq \\dfrac{3\\,800}{150} \\approx 25{,}3$.",
+        "3) Comme $x$ est un nombre entier, il peut acheter au maximum 25 beignets. Dépense : $1\\,200 + 25 \\times 150 = 4\\,950$ FCFA, il lui reste 50 FCFA. Avec 26 beignets, la dépense serait de 5 100 FCFA, ce qui dépasse son budget."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

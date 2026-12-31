@@ -269,6 +269,20 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Raccorder deux villages à la route nationale",
+      "enonce": "Deux villages $A$ et $B$ sont situés du même côté d’une route droite $(d)$. On note $A'$ et $B'$ leurs projetés orthogonaux sur $(d)$ : $AA' = 3$ km, $BB' = 9$ km et $A'B' = 8$ km (valeurs choisies pour l’exercice). Un marché est construit au milieu $I$ de $[AB]$ et $I'$ est son projeté orthogonal sur $(d)$. 1) Que représentent $A'$ et $B'$ sur la route ? 2) Calculez $A'I'$. 3) Calculez la distance $AB$ entre les deux villages (on pourra tracer par $A$ la parallèle à $(d)$ qui coupe $(BB')$ en $H$). 4) Comparez $AB$ et $A'B'$ : est-ce normal ?",
+      "corrige_etapes": [
+        "1) $A'$ et $B'$ sont les points de la route les plus proches de $A$ et de $B$ (pieds des perpendiculaires à $(d)$).",
+        "2) La projection orthogonale conserve les milieux : $I'$ est le milieu de $[A'B']$, donc $A'I' = \\dfrac{8}{2} = 4$ km.",
+        "3) $AH = A'B' = 8$ km et $BH = BB' - AA' = 9 - 3 = 6$ km. Le triangle $ABH$ est rectangle en $H$ : $AB^2 = 8^2 + 6^2 = 64 + 36 = 100$, donc $AB = 10$ km.",
+        "4) $A'B' = 8$ km est inférieur à $AB = 10$ km : c’est normal, car la longueur d’un projeté orthogonal est toujours inférieure ou égale à celle du segment."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

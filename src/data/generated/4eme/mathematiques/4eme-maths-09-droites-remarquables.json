@@ -288,6 +288,20 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Un forage à égale distance de trois villages",
+      "enonce": "Trois villages $A$, $B$ et $C$ du Sénégal ne sont pas alignés. Une ONG veut construire un forage à égale distance des trois villages. 1) Quelle droite remarquable du triangle $ABC$ faut-il tracer pour trouver tous les points à égale distance de $A$ et de $B$ ? 2) Où se trouve le point $O$ qui convient pour les trois villages ? Comment l’appelle-t-on ? 3) Si $OA = 5$ km, que valent $OB$ et $OC$ ? 4) Combien de kilomètres de tuyaux faut-il pour relier le forage aux trois villages ?",
+      "corrige_etapes": [
+        "1) Les points équidistants de $A$ et $B$ sont sur la médiatrice de $[AB]$.",
+        "2) Les trois médiatrices du triangle $ABC$ sont concourantes : leur point d’intersection $O$ est équidistant de $A$, $B$ et $C$. C’est le centre du cercle circonscrit au triangle.",
+        "3) $OB = OC = OA = 5$ km : le rayon du cercle circonscrit est 5 km.",
+        "4) $3 \\times 5 = 15$ km de tuyaux."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [
