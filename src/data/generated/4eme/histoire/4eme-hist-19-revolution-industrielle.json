@@ -269,6 +269,20 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "L’arachide du Sénégal et les huileries d’Europe",
+      "enonce": "Données fictives. Les exportations d’arachide du Sénégal passent de $5\\,000$ tonnes à $60\\,000$ tonnes entre deux dates séparées de cinquante ans. L’arachide est transformée en huile et en savon dans les usines de Marseille et de Bordeaux ; le chemin de fer Dakar–Saint-Louis est ouvert en $1885$.\n1) Calculez le coefficient multiplicateur et le pourcentage d’augmentation.\n2) Pourquoi l’industrie européenne a-t-elle besoin de l’arachide ?\n3) Quelles conséquences cette culture a-t-elle pour les paysans sénégalais ?",
+      "corrige_etapes": [
+        "1) $\\frac{60\\,000}{5\\,000} = 12$ : les exportations sont multipliées par douze. Augmentation : $\\frac{60\\,000 - 5\\,000}{5\\,000} \\times 100 = 1\\,100\\text{ \\%}$.",
+        "2) L’industrie et les villes d’Europe consomment beaucoup d’huile et de savon : les huileries ont besoin d’arachide en grande quantité et à bas prix, que l’Afrique de l’Ouest peut fournir.",
+        "3) Les paysans cultivent de plus en plus d’arachide pour payer l’impôt et acheter des produits importés, au détriment des cultures vivrières comme le mil. Leur revenu dépend des prix fixés sur les marchés européens, et le pays devient dépendant d’une seule culture d’exportation. Le chemin de fer (1885) réduit le coût du transport vers le port de Dakar.",
+        "4) Conclusion : la révolution industrielle européenne a transformé l’économie du Sénégal en l’orientant vers les besoins des usines d’Europe."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

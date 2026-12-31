@@ -257,6 +257,20 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Du Gaabu au Fouladou : repères et cartes",
+      "enonce": "Repères : le Gaabu s’effondre avec la chute de Kansala en $1867$ ; le Fouladou, fondé par Alfa Molo, naît sur ses terres ; en $1889$, la France et le Royaume-Uni se partagent la région par une convention. Aujourd’hui, la région de Kolda correspond en partie à l’ancien Fouladou.\n1) Calculez le temps écoulé entre la chute de Kansala et la convention de 1889.\n2) Dans quelle partie du Sénégal actuel se trouvent le Fouladou et la Casamance ?\n3) Pourquoi le morcellement politique de cette région a-t-il facilité l’intervention européenne ?",
+      "corrige_etapes": [
+        "1) $1889 - 1867 = 22$ ans.",
+        "2) Dans le sud du Sénégal : la Casamance est au sud de la Gambie, avec les régions actuelles de Ziguinchor, Sédhiou et Kolda ; le Fouladou occupait la partie orientale, autour de Kolda. La Gambie, bande étroite le long du fleuve, est enclavée dans le territoire sénégalais.",
+        "3) Après le Gaabu, la région est divisée en petits États rivaux qui n’ont plus de pouvoir central assez fort. La France (présente en Casamance depuis 1836) et le Royaume-Uni (installé en Gambie) peuvent négocier ou combattre ces États un par un, puis se partager la région.",
+        "4) Conclusion : la chute du Gaabu laisse un vide politique que les puissances européennes ont utilisé pour fixer leurs frontières."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

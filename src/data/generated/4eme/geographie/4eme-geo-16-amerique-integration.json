@@ -262,6 +262,20 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Mercosur et UEMOA : deux unions douanières",
+      "enonce": "Le Mercosur est créé en 1991 par le traité d’Asunción entre quatre pays d’Amérique du Sud : l’Argentine, le Brésil, le Paraguay et l’Uruguay. L’UEMOA est créée en 1994 par le traité de Dakar entre huit pays d’Afrique de l’Ouest. Les deux organisations ont un tarif extérieur commun.\n1) Calculez l’écart entre les dates de création et le rapport entre les nombres de membres.\n2) Définissez « union douanière ».\n3) Donnez un obstacle à l’intégration qui existe dans les deux régions.",
+      "corrige_etapes": [
+        "1) $1994 - 1991 = 3$ ans d’écart. L’UEMOA compte $\\frac{8}{4} = 2$ fois plus de membres que le Mercosur à sa création.",
+        "2) Une union douanière supprime les droits de douane entre ses membres et applique un tarif extérieur commun aux produits venant de pays tiers.",
+        "3) Un obstacle commun est la faiblesse des échanges entre voisins : les pays exportent surtout des matières premières vers le reste du monde et se vendent peu de produits entre eux. S’y ajoutent les inégalités de poids économique (le Brésil au Mercosur, la Côte d’Ivoire et le Sénégal en UEMOA) et le manque d’infrastructures de transport.",
+        "4) Conclusion : le Mercosur et l’UEMOA montrent que l’intégration progresse par étapes et dépend de la volonté politique des États."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

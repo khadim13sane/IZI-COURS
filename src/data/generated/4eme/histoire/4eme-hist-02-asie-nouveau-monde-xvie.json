@@ -250,6 +250,20 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Goa et Gorée : deux comptoirs, deux situations",
+      "enonce": "Repères : les Portugais s’emparent de Goa, en Inde, en $1510$ ; Gorée est acquise par les Hollandais, qui l’achètent au Damel du Cayor, en $1617$. Un comptoir est un établissement de commerce fortifié, installé sur une côte étrangère.\n1) Calculez le temps qui sépare ces deux événements.\n2) Comparez la façon dont les Européens obtiennent Goa et Gorée.\n3) Pourquoi les Européens ne conquièrent-ils pas l’intérieur de l’Afrique avant le XIXe siècle ?",
+      "corrige_etapes": [
+        "1) $1617 - 1510 = 107$ ans.",
+        "2) Goa est prise par la force par une flotte portugaise et devient la capitale de l’empire portugais en Asie. Gorée, à l’inverse, est une petite île achetée à un souverain africain, qui reste maître de la terre ferme : la présence européenne dépend de la bonne entente avec les royaumes voisins.",
+        "3) Les États africains de l’intérieur sont forts et organisés, les maladies tropicales (paludisme) tuent beaucoup d’Européens, et le commerce de la côte rapporte déjà assez. Les Européens se contentent donc de comptoirs jusqu’aux progrès de la médecine et des armes au XIXe siècle.",
+        "4) Conclusion : en Asie comme en Afrique, les comptoirs servent le commerce, mais le rapport de forces avec les pouvoirs locaux n’est pas le même."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

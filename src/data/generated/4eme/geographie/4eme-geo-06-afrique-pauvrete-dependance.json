@@ -270,6 +270,21 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Le riz importé : une dépendance qui coûte cher",
+      "enonce": "Données fictives, choisies pour l’exercice. Le Sénégal consomme chaque année $2\\,000\\,000$ de tonnes de riz et en produit $700\\,000$ tonnes, surtout dans le delta et la vallée du fleuve (Richard-Toll, Podor). Le reste est importé à $300\\,000\\text{ FCFA}$ la tonne. Un jour, le prix mondial augmente de $20\\text{ \\%}$.\n1) Calculez la part de la consommation couverte par la production locale et la quantité importée.\n2) Calculez le surcoût de l’année pour le pays après la hausse de $20\\text{ \\%}$.\n3) Pourquoi cette situation illustre-t-elle la dépendance alimentaire ? Proposez deux solutions.",
+      "corrige_etapes": [
+        "1) Part locale : $\\frac{700\\,000}{2\\,000\\,000} = 0{,}35$, soit $35\\text{ \\%}$. Quantité importée : $2\\,000\\,000 - 700\\,000 = 1\\,300\\,000$ tonnes.",
+        "2) Nouveau prix : $300\\,000 \\times 1{,}20 = 360\\,000\\text{ FCFA}$ la tonne, soit $60\\,000\\text{ FCFA}$ de plus. Surcoût : $1\\,300\\,000 \\times 60\\,000 = 78\\,000\\,000\\,000\\text{ FCFA}$, soit $78$ milliards de FCFA.",
+        "3) Le pays dépend du marché mondial pour se nourrir : une hausse du prix, décidée ailleurs, fait monter le prix du riz pour les familles et pèse sur les finances de l’État. C’est une dépendance alimentaire.",
+        "4) Solutions : développer la riziculture irriguée de la vallée du fleuve avec des aménagements et des semences adaptées, et encourager la consommation de céréales locales comme le mil et le fonio ; moderniser le stockage et la transformation pour limiter les pertes.",
+        "5) Conclusion : réduire la dépendance, c’est produire et transformer davantage sur place."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

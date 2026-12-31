@@ -258,6 +258,20 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Le waalo, le jeeri et la côte : trois milieux, une économie commune",
+      "enonce": "Document : en Sénégambie, on distingue le waalo, terres inondables de la vallée du fleuve, cultivées après la décrue ; le jeeri, terres sèches cultivées sous la pluie ; et la côte, où l’on pêche. Les pluies tombent de juillet à octobre ; la décrue commence à la fin de la saison des pluies.\n1) Calculez la durée de la saison des pluies en mois.\n2) Associez à chaque milieu une activité principale.\n3) Comment les agriculteurs, les éleveurs et les pêcheurs échangent-ils leurs produits ? En quoi cela montre-t-il l’unité de la Sénégambie ?",
+      "corrige_etapes": [
+        "1) De juillet à octobre inclus : $4$ mois de pluies.",
+        "2) Waalo : cultures de décrue (sorgho, mil, maïs) après le retrait de l’eau ; jeeri : mil cultivé pendant la saison des pluies, avec l’élevage des Peuls qui y font paître leurs troupeaux ; côte : pêche et saliculture, avec commerce du poisson séché vers l’intérieur.",
+        "3) Les produits circulent sur les marchés et par les commerçants : les agriculteurs vendent leurs céréales, les éleveurs le lait et les animaux, les pêcheurs le poisson. Ces échanges créent des liens entre peuples différents (wolof, peul, sérère, lébou), des mariages et des alliances.",
+        "4) Conclusion : malgré des institutions politiques variées, la Sénégambie forme un ensemble économique où les milieux se complètent."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

@@ -255,6 +255,20 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Payer des frais d’inscription en euros depuis Dakar",
+      "enonce": "Le franc CFA de l’UEMOA est lié à l’euro par une parité fixe : $1\\text{ euro} = 655{,}957\\text{ FCFA}$. Un étudiant de Dakar doit payer $1\\,200$ euros de frais d’inscription à une université en France.\n1) Calculez cette somme en FCFA.\n2) Pourquoi une parité fixe avec l’euro facilite-t-elle les échanges entre l’UEMOA et la zone euro ?\n3) Comparez la libre circulation des personnes dans l’espace Schengen et dans la CEDEAO.",
+      "corrige_etapes": [
+        "1) $1\\,200 \\times 655{,}957 = 787\\,148{,}4$, soit environ $787\\,148\\text{ FCFA}$.",
+        "2) Le taux de change ne varie pas : les entreprises et les familles savent à l’avance combien coûtera un achat ou un paiement en euros, ce qui rassure les échanges commerciaux avec l’Europe. En contrepartie, l’UEMOA ne peut pas modifier librement son taux de change et dépend de l’économie européenne.",
+        "3) Schengen supprime les contrôles aux frontières entre ses membres européens. La CEDEAO, créée en 1975, permet aux citoyens des États membres de circuler sans visa et de séjourner un temps limité dans les autres pays. Dans les deux cas, l’objectif est de faciliter les échanges, mais la mise en œuvre est plus complète en Europe qu’en Afrique de l’Ouest, où les contrôles et les barrages freinent encore les voyageurs.",
+        "4) Conclusion : euro et FCFA montrent deux formes d’intégration monétaire, l’une entre pays égaux, l’autre arrimée à une monnaie étrangère."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

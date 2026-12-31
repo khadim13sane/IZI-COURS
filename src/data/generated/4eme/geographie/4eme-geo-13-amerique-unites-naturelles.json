@@ -255,6 +255,20 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Les Andes et les collines du Sénégal",
+      "enonce": "Valeurs arrondies : le point culminant des Andes, l’Aconcagua (Argentine), s’élève à environ $6\\,960\\text{ m}$ ; le point le plus haut du Sénégal, dans la région de Kédougou, est d’environ $650\\text{ m}$. Le fleuve Sénégal naît dans le massif du Fouta-Djalon, en Guinée.\n1) Calculez le rapport entre ces deux altitudes.\n2) Pourquoi y a-t-il de nombreux séismes et volcans dans les Andes et très peu au Sénégal ?\n3) Citez deux risques naturels qui touchent le Sénégal.",
+      "corrige_etapes": [
+        "1) $\\frac{6\\,960}{650} \\approx 10{,}7$ : l’Aconcagua est environ onze fois plus haut que le point culminant du Sénégal.",
+        "2) Les Andes se forment là où la plaque de Nazca s’enfonce sous la plaque sud-américaine, ce qui provoque séismes et volcanisme. Le Sénégal est loin d’une limite de plaques et son relief est surtout fait de plaines et de plateaux, avec quelques collines au sud-est.",
+        "3) Le Sénégal connaît surtout des risques liés au climat : sécheresse dans le nord, inondations en saison des pluies dans les quartiers bas de la banlieue de Dakar, érosion de la côte (la Langue de Barbarie, à Saint-Louis).",
+        "4) Conclusion : le relief et la position par rapport aux plaques expliquent des risques différents d’un continent à l’autre."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

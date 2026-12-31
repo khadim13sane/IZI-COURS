@@ -65809,6 +65809,20 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": false,
         "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Situer Dakar entre l’équateur et le tropique du Cancer",
+        "enonce": "Valeurs arrondies : Dakar se trouve vers $14{,}7^\\circ$ de latitude nord ; l’équateur est à $0^\\circ$ et le tropique du Cancer à $23{,}4^\\circ$ nord. On compte environ $111\\text{ km}$ pour $1^\\circ$ de latitude. La Pointe des Almadies, à Dakar, est le point le plus occidental de l’Afrique continentale.\n1) Calculez la distance qui sépare Dakar de l’équateur, puis du tropique du Cancer.\n2) Dans quelle zone du globe se trouve le Sénégal ? Pourquoi son climat est-il chaud ?\n3) Pourquoi la position de Dakar sur l’Atlantique est-elle un atout pour le commerce ?",
+        "corrige_etapes": [
+          "1) Distance à l’équateur : $14{,}7 \\times 111 \\approx 1\\,630\\text{ km}$. Distance au tropique du Cancer : $(23{,}4 - 14{,}7) \\times 111 = 8{,}7 \\times 111 \\approx 970\\text{ km}$. Dakar est donc nettement plus proche du tropique du Cancer que de l’équateur.",
+          "2) Le Sénégal est entre l’équateur et le tropique du Cancer, c’est-à-dire dans la zone intertropicale de l’hémisphère nord. Le Soleil y passe près de la verticale à la mi-journée une grande partie de l’année et les rayons sont peu inclinés : la chaleur est forte, comme sur l’ensemble de l’Afrique, traversée par l’équateur et les deux tropiques.",
+          "3) Dakar est à l’extrémité ouest du continent, face à l’Atlantique, sur les routes maritimes qui relient l’Europe, l’Amérique et l’Afrique du Sud. Son port en eau profonde sert aussi de débouché aux pays enclavés comme le Mali.",
+          "4) Conclusion : la latitude explique la chaleur du Sénégal et la longitude, la façade atlantique qui fait de Dakar un carrefour maritime."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -66296,6 +66310,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "Climats : symétriques de part et d’autre de l’équateur, de l’équatorial au méditerranéen en passant par le tropical et le désertique.",
           "Population : plus de 1,4 milliard d’habitants, très jeune, plus de 2 000 langues, trois grandes religions.",
           "Contrôle : trois chiffres, symétrie des climats, un exemple de diversité culturelle."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Le Sénégal : peu d’espace, beaucoup de langues",
+        "enonce": "Valeurs arrondies : le Sénégal compte environ $18\\,000\\,000$ d’habitants pour une superficie d’environ $197\\,000\\text{ km}^2$ ; l’Afrique compte environ $1{,}4$ milliard d’habitants pour environ $30$ millions de $\\text{km}^2$. Les langues nationales du Sénégal sont le wolof, le pulaar, le sérère, le diola, le mandingue et le soninké ; le français est la langue officielle.\n1) Calculez la densité du Sénégal et celle de l’Afrique, puis comparez-les.\n2) Pourquoi dit-on que le Sénégal est un pays multilingue ?\n3) Comment une langue commune comme le wolof, parlée dans les marchés de Dakar à Ziguinchor, aide-t-elle à vivre ensemble malgré cette diversité ?",
+        "corrige_etapes": [
+          "1) Densité du Sénégal : $\\frac{18\\,000\\,000}{197\\,000} \\approx 91$ hab./$\\text{km}^2$. Densité de l’Afrique : $\\frac{1\\,400\\,000\\,000}{30\\,000\\,000} \\approx 47$ hab./$\\text{km}^2$. Le Sénégal est environ deux fois plus densément peuplé que la moyenne africaine, avec des contrastes : très forte densité à Dakar, très faible dans l’est du pays.",
+          "2) Plusieurs langues nationales y sont parlées chaque jour, à côté du français, langue de l’administration et de l’école. Chaque région a sa langue dominante : pulaar dans la vallée du fleuve, sérère dans le Sine, diola en Basse-Casamance.",
+          "3) Le wolof sert de langue de communication entre personnes de langues différentes, au marché, dans les transports et dans les médias. Cela facilite les échanges, mais il faut aussi protéger et enseigner les autres langues pour que la diversité reste une richesse.",
+          "4) Conclusion : à l’échelle du Sénégal comme de l’Afrique, la diversité des peuples et des langues est une réalité qu’il faut comprendre pour construire l’unité nationale."
         ],
         "necessite_schema": false,
         "description_schema": ""
@@ -66791,6 +66819,21 @@ export const GENERATED_CHAPTERS_RAW = [
           "Manifestations : un IDH faible dans beaucoup de pays, un accès insuffisant à l’eau, aux soins et à l’école, le chômage des jeunes et le secteur informel.",
           "Solutions : transformer sur place les matières premières et développer le commerce entre pays africains grâce à la ZLECAf ; investir dans l’éducation, la santé et la bonne gouvernance.",
           "Contrôle : deux causes, deux manifestations, deux solutions, un indicateur (PIB par habitant ou IDH) et du vocabulaire (économie extravertie, valeur ajoutée)."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Le riz importé : une dépendance qui coûte cher",
+        "enonce": "Données fictives, choisies pour l’exercice. Le Sénégal consomme chaque année $2\\,000\\,000$ de tonnes de riz et en produit $700\\,000$ tonnes, surtout dans le delta et la vallée du fleuve (Richard-Toll, Podor). Le reste est importé à $300\\,000\\text{ FCFA}$ la tonne. Un jour, le prix mondial augmente de $20\\text{ \\%}$.\n1) Calculez la part de la consommation couverte par la production locale et la quantité importée.\n2) Calculez le surcoût de l’année pour le pays après la hausse de $20\\text{ \\%}$.\n3) Pourquoi cette situation illustre-t-elle la dépendance alimentaire ? Proposez deux solutions.",
+        "corrige_etapes": [
+          "1) Part locale : $\\frac{700\\,000}{2\\,000\\,000} = 0{,}35$, soit $35\\text{ \\%}$. Quantité importée : $2\\,000\\,000 - 700\\,000 = 1\\,300\\,000$ tonnes.",
+          "2) Nouveau prix : $300\\,000 \\times 1{,}20 = 360\\,000\\text{ FCFA}$ la tonne, soit $60\\,000\\text{ FCFA}$ de plus. Surcoût : $1\\,300\\,000 \\times 60\\,000 = 78\\,000\\,000\\,000\\text{ FCFA}$, soit $78$ milliards de FCFA.",
+          "3) Le pays dépend du marché mondial pour se nourrir : une hausse du prix, décidée ailleurs, fait monter le prix du riz pour les familles et pèse sur les finances de l’État. C’est une dépendance alimentaire.",
+          "4) Solutions : développer la riziculture irriguée de la vallée du fleuve avec des aménagements et des semences adaptées, et encourager la consommation de céréales locales comme le mil et le fonio ; moderniser le stockage et la transformation pour limiter les pertes.",
+          "5) Conclusion : réduire la dépendance, c’est produire et transformer davantage sur place."
         ],
         "necessite_schema": false,
         "description_schema": ""
@@ -68730,6 +68773,20 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": false,
         "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Louga, l’Italie et l’argent envoyé à la famille",
+        "enonce": "Données fictives. Un jeune de Louga travaille en Italie et envoie $75\\,000\\text{ FCFA}$ par mois à sa famille. Elle les dépense ainsi : $45\\text{ \\%}$ pour la nourriture, $25\\text{ \\%}$ pour la scolarité des enfants, $15\\text{ \\%}$ pour la santé, le reste est épargné. Les migrants sénégalais vont aussi en France et en Espagne, des pays où la population vieillit.\n1) Calculez la somme envoyée en un an, puis la part épargnée chaque mois.\n2) Pourquoi des jeunes quittent-ils le Sénégal alors que l’Europe a besoin de main-d’œuvre ?\n3) Quels sont les effets de ces départs sur la région d’origine ?",
+        "corrige_etapes": [
+          "1) Par an : $75\\,000 \\times 12 = 900\\,000\\text{ FCFA}$. Part épargnée : $100 - (45 + 25 + 15) = 15\\text{ \\%}$, soit $75\\,000 \\times 0{,}15 = 11\\,250\\text{ FCFA}$ par mois. Nourriture : $33\\,750$ ; scolarité : $18\\,750$ ; santé : $11\\,250$.",
+          "2) Au Sénégal, la population est très jeune et les emplois formels manquent pour tous les jeunes ; en Europe, la population vieillit, la natalité est faible et certains secteurs (agriculture, bâtiment, services) manquent de bras. Les deux situations s’opposent et expliquent une partie de la migration.",
+          "3) Effets positifs : les transferts d’argent améliorent le niveau de vie de la famille et financent l’école et la santé. Effets négatifs : départ de jeunes actifs, risques du voyage, familles séparées, dépendance de certaines familles envers l’argent reçu.",
+          "4) Conclusion : la migration relie deux situations démographiques opposées, mais elle ne remplace pas la création d’emplois dans le pays de départ."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -69207,6 +69264,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "L’intégration est toutefois plus avancée en Europe, avec des institutions plus fortes et des économies plus riches et complémentaires.",
           "L’Afrique de l’Ouest progresse, avec par exemple la ZLECAf lancée en 2019, mais doit encore améliorer ses infrastructures et ses échanges internes.",
           "Contrôle : dates, institutions, une réalisation commune, une comparaison, une limite."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Payer des frais d’inscription en euros depuis Dakar",
+        "enonce": "Le franc CFA de l’UEMOA est lié à l’euro par une parité fixe : $1\\text{ euro} = 655{,}957\\text{ FCFA}$. Un étudiant de Dakar doit payer $1\\,200$ euros de frais d’inscription à une université en France.\n1) Calculez cette somme en FCFA.\n2) Pourquoi une parité fixe avec l’euro facilite-t-elle les échanges entre l’UEMOA et la zone euro ?\n3) Comparez la libre circulation des personnes dans l’espace Schengen et dans la CEDEAO.",
+        "corrige_etapes": [
+          "1) $1\\,200 \\times 655{,}957 = 787\\,148{,}4$, soit environ $787\\,148\\text{ FCFA}$.",
+          "2) Le taux de change ne varie pas : les entreprises et les familles savent à l’avance combien coûtera un achat ou un paiement en euros, ce qui rassure les échanges commerciaux avec l’Europe. En contrepartie, l’UEMOA ne peut pas modifier librement son taux de change et dépend de l’économie européenne.",
+          "3) Schengen supprime les contrôles aux frontières entre ses membres européens. La CEDEAO, créée en 1975, permet aux citoyens des États membres de circuler sans visa et de séjourner un temps limité dans les autres pays. Dans les deux cas, l’objectif est de faciliter les échanges, mais la mise en œuvre est plus complète en Europe qu’en Afrique de l’Ouest, où les contrôles et les barrages freinent encore les voyageurs.",
+          "4) Conclusion : euro et FCFA montrent deux formes d’intégration monétaire, l’une entre pays égaux, l’autre arrimée à une monnaie étrangère."
         ],
         "necessite_schema": false,
         "description_schema": ""
@@ -70182,6 +70253,20 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": false,
         "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Les Andes et les collines du Sénégal",
+        "enonce": "Valeurs arrondies : le point culminant des Andes, l’Aconcagua (Argentine), s’élève à environ $6\\,960\\text{ m}$ ; le point le plus haut du Sénégal, dans la région de Kédougou, est d’environ $650\\text{ m}$. Le fleuve Sénégal naît dans le massif du Fouta-Djalon, en Guinée.\n1) Calculez le rapport entre ces deux altitudes.\n2) Pourquoi y a-t-il de nombreux séismes et volcans dans les Andes et très peu au Sénégal ?\n3) Citez deux risques naturels qui touchent le Sénégal.",
+        "corrige_etapes": [
+          "1) $\\frac{6\\,960}{650} \\approx 10{,}7$ : l’Aconcagua est environ onze fois plus haut que le point culminant du Sénégal.",
+          "2) Les Andes se forment là où la plaque de Nazca s’enfonce sous la plaque sud-américaine, ce qui provoque séismes et volcanisme. Le Sénégal est loin d’une limite de plaques et son relief est surtout fait de plaines et de plateaux, avec quelques collines au sud-est.",
+          "3) Le Sénégal connaît surtout des risques liés au climat : sécheresse dans le nord, inondations en saison des pluies dans les quartiers bas de la banlieue de Dakar, érosion de la côte (la Langue de Barbarie, à Saint-Louis).",
+          "4) Conclusion : le relief et la position par rapport aux plaques expliquent des risques différents d’un continent à l’autre."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -70660,6 +70745,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "Des migrants d’Europe et d’Asie sont venus ensuite.",
           "Le mélange a donné des métis, des langues multiples, des religions variées et des cultures comme le jazz et la samba.",
           "Contrôle : Amérindiens, colonisation, traite, migrations, métissage."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Des Sénégambiens en Louisiane",
+        "enonce": "Données fictives, arrondies pour l’exercice. Au XVIIIe siècle, un convoi de $6\\,000$ captifs africains est envoyé en Louisiane française ; $3\\,000$ d’entre eux ont été embarqués à Saint-Louis ou à Gorée.\n1) Calculez la part des captifs originaires de Sénégambie.\n2) Pourquoi la France a-t-elle envoyé en Louisiane des captifs partis de ses comptoirs du Sénégal ?\n3) Que gardent les populations des Amériques de cet héritage africain ?",
+        "corrige_etapes": [
+          "1) $\\frac{3\\,000}{6\\,000} = 0{,}5$, soit $50\\text{ \\%}$ des captifs.",
+          "2) La Louisiane était une colonie française et la France contrôlait les comptoirs de Saint-Louis et de Gorée : ses compagnies de commerce y achetaient des captifs pour les envoyer vers ses propres colonies d’Amérique, où l’on manquait de main-d’œuvre pour les plantations.",
+          "3) Les captifs ont apporté des savoir-faire agricoles, comme la culture du riz, des musiques, des récits et des habitudes alimentaires que l’on retrouve dans les sociétés américaines. Ce métissage fait partie de la diversité des peuples de l’Amérique.",
+          "4) Conclusion : la traite relie la Sénégambie aux Amériques et explique en partie le peuplement de la Louisiane."
         ],
         "necessite_schema": false,
         "description_schema": ""
@@ -71646,6 +71745,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "L’intégration reste limitée à cause des inégalités, de la domination des États-Unis, de la dépendance aux matières premières, des infrastructures insuffisantes et des rivalités.",
           "L’Europe, avec l’euro et des institutions fortes, est bien plus intégrée.",
           "Contrôle : trois blocs, dates, trois obstacles, comparaison."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Mercosur et UEMOA : deux unions douanières",
+        "enonce": "Le Mercosur est créé en 1991 par le traité d’Asunción entre quatre pays d’Amérique du Sud : l’Argentine, le Brésil, le Paraguay et l’Uruguay. L’UEMOA est créée en 1994 par le traité de Dakar entre huit pays d’Afrique de l’Ouest. Les deux organisations ont un tarif extérieur commun.\n1) Calculez l’écart entre les dates de création et le rapport entre les nombres de membres.\n2) Définissez « union douanière ».\n3) Donnez un obstacle à l’intégration qui existe dans les deux régions.",
+        "corrige_etapes": [
+          "1) $1994 - 1991 = 3$ ans d’écart. L’UEMOA compte $\\frac{8}{4} = 2$ fois plus de membres que le Mercosur à sa création.",
+          "2) Une union douanière supprime les droits de douane entre ses membres et applique un tarif extérieur commun aux produits venant de pays tiers.",
+          "3) Un obstacle commun est la faiblesse des échanges entre voisins : les pays exportent surtout des matières premières vers le reste du monde et se vendent peu de produits entre eux. S’y ajoutent les inégalités de poids économique (le Brésil au Mercosur, la Côte d’Ivoire et le Sénégal en UEMOA) et le manque d’infrastructures de transport.",
+          "4) Conclusion : le Mercosur et l’UEMOA montrent que l’intégration progresse par étapes et dépend de la volonté politique des États."
         ],
         "necessite_schema": false,
         "description_schema": ""
@@ -75091,6 +75204,20 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": false,
         "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Les Européens en Sénégambie : de 1444 à 1659",
+        "enonce": "Repères : en $1444$, des navigateurs portugais atteignent le Cap-Vert, près de l’actuelle Dakar ; en $1549$, à Danki, le Damel du Cayor bat le Bourba Jolof ; en $1617$, les Hollandais font acheter Gorée au Damel ; en $1659$, les Français fondent Saint-Louis.\n1) Rangez ces événements dans l’ordre chronologique et calculez les durées qui les séparent.\n2) Pourquoi les Européens s’installent-ils sur des îles et sur la côte ?\n3) Quel avantage la dislocation du Jolof donne-t-elle aux royaumes de la côte ?",
+        "corrige_etapes": [
+          "1) Ordre : 1444, 1549, 1617, 1659. Durées : $1549 - 1444 = 105$ ans ; $1617 - 1549 = 68$ ans ; $1659 - 1617 = 42$ ans ; de l’arrivée des Portugais à la fondation de Saint-Louis : $1659 - 1444 = 215$ ans.",
+          "2) Les îles comme Gorée et Saint-Louis sont faciles à défendre, abritent les navires et permettent de commercer avec la côte (cuirs, gomme, ivoire, captifs) sans entrer dans les terres, où les États africains sont puissants et où les maladies tuent beaucoup d’Européens.",
+          "3) Après Danki (1549), le Cayor, le Baol, le Walo, le Sine et le Saloum deviennent indépendants et traitent directement avec les Européens installés sur la côte : le Damel du Cayor, par exemple, peut vendre Gorée. Ils profitent de ce commerce, mais deviennent plus dépendants de lui.",
+          "4) Conclusion : au XVIe et XVIIe siècle, le centre de gravité du commerce passe du Sahara à l’Atlantique, et la Sénégambie en est l’un des points d’entrée."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -75563,6 +75690,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "En Amérique : conquêtes de Cortés (1521) et Pizarro (1532), vice-royautés, encomienda, mines de Potosí, plantations du Brésil, effondrement démographique amérindien.",
           "En Asie : comptoirs portugais (Goa, Malacca, Macao) puis hollandais, commerce des épices, empires Ming et moghol non conquis.",
           "Conclusion : la conquête dépend du rapport de force ; le manque de main-d’œuvre américaine prépare la traite négrière."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "Goa et Gorée : deux comptoirs, deux situations",
+        "enonce": "Repères : les Portugais s’emparent de Goa, en Inde, en $1510$ ; Gorée est acquise par les Hollandais, qui l’achètent au Damel du Cayor, en $1617$. Un comptoir est un établissement de commerce fortifié, installé sur une côte étrangère.\n1) Calculez le temps qui sépare ces deux événements.\n2) Comparez la façon dont les Européens obtiennent Goa et Gorée.\n3) Pourquoi les Européens ne conquièrent-ils pas l’intérieur de l’Afrique avant le XIXe siècle ?",
+        "corrige_etapes": [
+          "1) $1617 - 1510 = 107$ ans.",
+          "2) Goa est prise par la force par une flotte portugaise et devient la capitale de l’empire portugais en Asie. Gorée, à l’inverse, est une petite île achetée à un souverain africain, qui reste maître de la terre ferme : la présence européenne dépend de la bonne entente avec les royaumes voisins.",
+          "3) Les États africains de l’intérieur sont forts et organisés, les maladies tropicales (paludisme) tuent beaucoup d’Européens, et le commerce de la côte rapporte déjà assez. Les Européens se contentent donc de comptoirs jusqu’aux progrès de la médecine et des armes au XIXe siècle.",
+          "4) Conclusion : en Asie comme en Afrique, les comptoirs servent le commerce, mais le rapport de forces avec les pouvoirs locaux n’est pas le même."
         ],
         "necessite_schema": false,
         "description_schema": ""
@@ -77515,6 +77656,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "En Europe : enrichissement des ports (Nantes, Liverpool), raffineries, banques, capitaux pour l’industrie, puissance maritime renforcée.",
           "En Amérique : plus de dix millions d’Africains, sociétés de plantation, racisme et ségrégation durables, mais aussi culture afro-américaine (jazz, samba, reggae) ; en Asie et dans l’océan Indien : compagnies financées, plantations des Mascareignes.",
           "Conclusion : un bilan inégal, qui enrichit l’Europe et les planteurs, mais dévaste l’Afrique et marque durablement les sociétés américaines."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "La gomme du Sénégal et les négociants de Bordeaux",
+        "enonce": "Saint-Louis exporte de la gomme arabique, récoltée dans le Sahel, qui sert à apprêter et à imprimer les tissus de coton. Données fictives : une cargaison de gomme achetée $20\\,000$ livres à Saint-Louis est revendue $60\\,000$ livres à Bordeaux. La Compagnie du Sénégal est fondée en $1673$.\n1) Calculez le gain et le rapport entre prix de vente et prix d’achat.\n2) Expliquez le lien entre cette gomme et l’industrie textile européenne.\n3) Qui s’enrichit de ce commerce ? Que perd la Sénégambie ?",
+        "corrige_etapes": [
+          "1) Gain : $60\\,000 - 20\\,000 = 40\\,000$ livres. Rapport : $\\frac{60\\,000}{20\\,000} = 3$ : le prix est multiplié par trois, soit un bénéfice de $200\\text{ \\%}$ sur le prix d’achat.",
+          "2) La gomme sert à fixer les couleurs et à donner de la tenue aux tissus de coton imprimés. Les manufactures européennes de textile en ont donc besoin pour produire en grande quantité, ce qui prépare l’industrialisation.",
+          "3) Les négociants, les armateurs et les compagnies de commerce de Bordeaux et d’autres ports s’enrichissent. La Sénégambie vend des matières premières et reçoit des produits manufacturés, parfois des armes ; une partie de son commerce se tourne aussi vers la traite des captifs, ce qui la fragilise.",
+          "4) Conclusion : la traite et les échanges atlantiques enrichissent les ports d’Europe en reliant les ressources de l’Afrique aux industries naissantes."
         ],
         "necessite_schema": false,
         "description_schema": ""
@@ -80437,6 +80592,20 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": false,
         "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Du Gaabu au Fouladou : repères et cartes",
+        "enonce": "Repères : le Gaabu s’effondre avec la chute de Kansala en $1867$ ; le Fouladou, fondé par Alfa Molo, naît sur ses terres ; en $1889$, la France et le Royaume-Uni se partagent la région par une convention. Aujourd’hui, la région de Kolda correspond en partie à l’ancien Fouladou.\n1) Calculez le temps écoulé entre la chute de Kansala et la convention de 1889.\n2) Dans quelle partie du Sénégal actuel se trouvent le Fouladou et la Casamance ?\n3) Pourquoi le morcellement politique de cette région a-t-il facilité l’intervention européenne ?",
+        "corrige_etapes": [
+          "1) $1889 - 1867 = 22$ ans.",
+          "2) Dans le sud du Sénégal : la Casamance est au sud de la Gambie, avec les régions actuelles de Ziguinchor, Sédhiou et Kolda ; le Fouladou occupait la partie orientale, autour de Kolda. La Gambie, bande étroite le long du fleuve, est enclavée dans le territoire sénégalais.",
+          "3) Après le Gaabu, la région est divisée en petits États rivaux qui n’ont plus de pouvoir central assez fort. La France (présente en Casamance depuis 1836) et le Royaume-Uni (installé en Gambie) peuvent négocier ou combattre ces États un par un, puis se partager la région.",
+          "4) Conclusion : la chute du Gaabu laisse un vide politique que les puissances européennes ont utilisé pour fixer leurs frontières."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -80917,6 +81086,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "I. Une diversité politique : Damel, Teigne, Brak, Bour Sine, conseils de notables ; Almamy du Fouta Toro et du Bundu ; Diolas et Lébous sans roi.",
           "II. Une unité sociale et économique : groupes hiérarchisés, griots, plaisanterie à parenté ; mil, riz, élevage, pêche, échanges de sel et de poisson.",
           "Conclusion : la Sénégambie est riche de ses institutions, que la colonisation viendra bouleverser."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Le waalo, le jeeri et la côte : trois milieux, une économie commune",
+        "enonce": "Document : en Sénégambie, on distingue le waalo, terres inondables de la vallée du fleuve, cultivées après la décrue ; le jeeri, terres sèches cultivées sous la pluie ; et la côte, où l’on pêche. Les pluies tombent de juillet à octobre ; la décrue commence à la fin de la saison des pluies.\n1) Calculez la durée de la saison des pluies en mois.\n2) Associez à chaque milieu une activité principale.\n3) Comment les agriculteurs, les éleveurs et les pêcheurs échangent-ils leurs produits ? En quoi cela montre-t-il l’unité de la Sénégambie ?",
+        "corrige_etapes": [
+          "1) De juillet à octobre inclus : $4$ mois de pluies.",
+          "2) Waalo : cultures de décrue (sorgho, mil, maïs) après le retrait de l’eau ; jeeri : mil cultivé pendant la saison des pluies, avec l’élevage des Peuls qui y font paître leurs troupeaux ; côte : pêche et saliculture, avec commerce du poisson séché vers l’intérieur.",
+          "3) Les produits circulent sur les marchés et par les commerçants : les agriculteurs vendent leurs céréales, les éleveurs le lait et les animaux, les pêcheurs le poisson. Ces échanges créent des liens entre peuples différents (wolof, peul, sérère, lébou), des mariages et des alliances.",
+          "4) Conclusion : malgré des institutions politiques variées, la Sénégambie forme un ensemble économique où les milieux se complètent."
         ],
         "necessite_schema": false,
         "description_schema": ""
@@ -81888,6 +82071,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "Savant : formation, pèlerinage de 1828-1838, khalife de la Tidjaniyya, auteur du Kitab al-Rimah.",
           "Chef de guerre : jihad de 1852, conquêtes du Kaarta, de Ségou et du Macina, choc avec Faidherbe à Médine en 1857.",
           "Conclusion : l’empire s’effondre après 1864 puis face à Archinard en 1890, mais la Tidjaniyya et la mémoire d’Omar durent."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Reconstituer le parcours d’El Hadji Omar",
+        "enonce": "Repères : Omar Tall naît vers $1797$ à Halwar, près de Podor ; il part en voyage de formation vers $1820$ ; il fait le pèlerinage de La Mecque entre $1828$ et $1838$ ; il s’installe à Dinguiraye vers $1849$ ; il proclame le jihad en $1852$ ; il prend Ségou en $1861$.\n1) Calculez son âge au départ en voyage, la durée du pèlerinage, puis le temps entre Dinguiraye et le jihad, et entre le jihad et la prise de Ségou.\n2) Pourquoi le pèlerinage donne-t-il à Omar Tall un grand prestige ?\n3) Pourquoi dit-on qu’il est d’abord un savant avant d’être un chef de guerre ?",
+        "corrige_etapes": [
+          "1) Âge au départ : $1820 - 1797 = 23$ ans. Durée du pèlerinage : $1838 - 1828 = 10$ ans. Dinguiraye au jihad : $1852 - 1849 = 3$ ans. Jihad à Ségou : $1861 - 1852 = 9$ ans.",
+          "2) Le pèlerinage à La Mecque donne le titre d’El Hadji et la réputation d’un homme pieux et instruit. Pendant ce voyage, Omar rencontre des savants, reçoit la Tidjaniyya et devient khalife de cette confrérie en Afrique de l’Ouest, ce qui lui assure de nombreux disciples.",
+          "3) Il a passé plus de dix ans à étudier, à voyager et à enseigner avant de lancer le jihad en 1852. Son autorité vient d’abord de son savoir religieux et de ses disciples ; il fonde Dinguiraye comme une communauté fortifiée avant de faire la guerre.",
+          "4) Conclusion : le parcours d’Omar Tall relie le Fouta Toro, l’Afrique du Nord-Est et l’Afrique de l’Ouest, et explique la naissance de son empire."
         ],
         "necessite_schema": false,
         "description_schema": ""
@@ -83861,6 +84058,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "Première partie : innovations (vapeur de Watt, charbon, fer, métier mécanique, locomotive), usines, banques et capitalisme industriel.",
           "Deuxième partie : bourgeoisie enrichie, prolétariat exploité, villes surpeuplées ; réponses : syndicats, lois sociales, socialisme de Marx et Engels (1848).",
           "Conclusion : l’industrie cherche des matières premières et des marchés dans les colonies, ce qui prépare la conquête de l’Afrique."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Approfondissement",
+        "titre": "L’arachide du Sénégal et les huileries d’Europe",
+        "enonce": "Données fictives. Les exportations d’arachide du Sénégal passent de $5\\,000$ tonnes à $60\\,000$ tonnes entre deux dates séparées de cinquante ans. L’arachide est transformée en huile et en savon dans les usines de Marseille et de Bordeaux ; le chemin de fer Dakar–Saint-Louis est ouvert en $1885$.\n1) Calculez le coefficient multiplicateur et le pourcentage d’augmentation.\n2) Pourquoi l’industrie européenne a-t-elle besoin de l’arachide ?\n3) Quelles conséquences cette culture a-t-elle pour les paysans sénégalais ?",
+        "corrige_etapes": [
+          "1) $\\frac{60\\,000}{5\\,000} = 12$ : les exportations sont multipliées par douze. Augmentation : $\\frac{60\\,000 - 5\\,000}{5\\,000} \\times 100 = 1\\,100\\text{ \\%}$.",
+          "2) L’industrie et les villes d’Europe consomment beaucoup d’huile et de savon : les huileries ont besoin d’arachide en grande quantité et à bas prix, que l’Afrique de l’Ouest peut fournir.",
+          "3) Les paysans cultivent de plus en plus d’arachide pour payer l’impôt et acheter des produits importés, au détriment des cultures vivrières comme le mil. Leur revenu dépend des prix fixés sur les marchés européens, et le pays devient dépendant d’une seule culture d’exportation. Le chemin de fer (1885) réduit le coût du transport vers le port de Dakar.",
+          "4) Conclusion : la révolution industrielle européenne a transformé l’économie du Sénégal en l’orientant vers les besoins des usines d’Europe."
         ],
         "necessite_schema": false,
         "description_schema": ""

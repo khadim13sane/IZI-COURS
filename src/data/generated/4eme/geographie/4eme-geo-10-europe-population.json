@@ -257,6 +257,20 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Louga, l’Italie et l’argent envoyé à la famille",
+      "enonce": "Données fictives. Un jeune de Louga travaille en Italie et envoie $75\\,000\\text{ FCFA}$ par mois à sa famille. Elle les dépense ainsi : $45\\text{ \\%}$ pour la nourriture, $25\\text{ \\%}$ pour la scolarité des enfants, $15\\text{ \\%}$ pour la santé, le reste est épargné. Les migrants sénégalais vont aussi en France et en Espagne, des pays où la population vieillit.\n1) Calculez la somme envoyée en un an, puis la part épargnée chaque mois.\n2) Pourquoi des jeunes quittent-ils le Sénégal alors que l’Europe a besoin de main-d’œuvre ?\n3) Quels sont les effets de ces départs sur la région d’origine ?",
+      "corrige_etapes": [
+        "1) Par an : $75\\,000 \\times 12 = 900\\,000\\text{ FCFA}$. Part épargnée : $100 - (45 + 25 + 15) = 15\\text{ \\%}$, soit $75\\,000 \\times 0{,}15 = 11\\,250\\text{ FCFA}$ par mois. Nourriture : $33\\,750$ ; scolarité : $18\\,750$ ; santé : $11\\,250$.",
+        "2) Au Sénégal, la population est très jeune et les emplois formels manquent pour tous les jeunes ; en Europe, la population vieillit, la natalité est faible et certains secteurs (agriculture, bâtiment, services) manquent de bras. Les deux situations s’opposent et expliquent une partie de la migration.",
+        "3) Effets positifs : les transferts d’argent améliorent le niveau de vie de la famille et financent l’école et la santé. Effets négatifs : départ de jeunes actifs, risques du voyage, familles séparées, dépendance de certaines familles envers l’argent reçu.",
+        "4) Conclusion : la migration relie deux situations démographiques opposées, mais elle ne remplace pas la création d’emplois dans le pays de départ."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

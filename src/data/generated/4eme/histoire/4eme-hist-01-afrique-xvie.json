@@ -261,6 +261,20 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Les Européens en Sénégambie : de 1444 à 1659",
+      "enonce": "Repères : en $1444$, des navigateurs portugais atteignent le Cap-Vert, près de l’actuelle Dakar ; en $1549$, à Danki, le Damel du Cayor bat le Bourba Jolof ; en $1617$, les Hollandais font acheter Gorée au Damel ; en $1659$, les Français fondent Saint-Louis.\n1) Rangez ces événements dans l’ordre chronologique et calculez les durées qui les séparent.\n2) Pourquoi les Européens s’installent-ils sur des îles et sur la côte ?\n3) Quel avantage la dislocation du Jolof donne-t-elle aux royaumes de la côte ?",
+      "corrige_etapes": [
+        "1) Ordre : 1444, 1549, 1617, 1659. Durées : $1549 - 1444 = 105$ ans ; $1617 - 1549 = 68$ ans ; $1659 - 1617 = 42$ ans ; de l’arrivée des Portugais à la fondation de Saint-Louis : $1659 - 1444 = 215$ ans.",
+        "2) Les îles comme Gorée et Saint-Louis sont faciles à défendre, abritent les navires et permettent de commercer avec la côte (cuirs, gomme, ivoire, captifs) sans entrer dans les terres, où les États africains sont puissants et où les maladies tuent beaucoup d’Européens.",
+        "3) Après Danki (1549), le Cayor, le Baol, le Walo, le Sine et le Saloum deviennent indépendants et traitent directement avec les Européens installés sur la côte : le Damel du Cayor, par exemple, peut vendre Gorée. Ils profitent de ce commerce, mais deviennent plus dépendants de lui.",
+        "4) Conclusion : au XVIe et XVIIe siècle, le centre de gravité du commerce passe du Sahara à l’Atlantique, et la Sénégambie en est l’un des points d’entrée."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

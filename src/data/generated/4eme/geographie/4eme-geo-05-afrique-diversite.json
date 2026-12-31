@@ -265,6 +265,20 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Le Sénégal : peu d’espace, beaucoup de langues",
+      "enonce": "Valeurs arrondies : le Sénégal compte environ $18\\,000\\,000$ d’habitants pour une superficie d’environ $197\\,000\\text{ km}^2$ ; l’Afrique compte environ $1{,}4$ milliard d’habitants pour environ $30$ millions de $\\text{km}^2$. Les langues nationales du Sénégal sont le wolof, le pulaar, le sérère, le diola, le mandingue et le soninké ; le français est la langue officielle.\n1) Calculez la densité du Sénégal et celle de l’Afrique, puis comparez-les.\n2) Pourquoi dit-on que le Sénégal est un pays multilingue ?\n3) Comment une langue commune comme le wolof, parlée dans les marchés de Dakar à Ziguinchor, aide-t-elle à vivre ensemble malgré cette diversité ?",
+      "corrige_etapes": [
+        "1) Densité du Sénégal : $\\frac{18\\,000\\,000}{197\\,000} \\approx 91$ hab./$\\text{km}^2$. Densité de l’Afrique : $\\frac{1\\,400\\,000\\,000}{30\\,000\\,000} \\approx 47$ hab./$\\text{km}^2$. Le Sénégal est environ deux fois plus densément peuplé que la moyenne africaine, avec des contrastes : très forte densité à Dakar, très faible dans l’est du pays.",
+        "2) Plusieurs langues nationales y sont parlées chaque jour, à côté du français, langue de l’administration et de l’école. Chaque région a sa langue dominante : pulaar dans la vallée du fleuve, sérère dans le Sine, diola en Basse-Casamance.",
+        "3) Le wolof sert de langue de communication entre personnes de langues différentes, au marché, dans les transports et dans les médias. Cela facilite les échanges, mais il faut aussi protéger et enseigner les autres langues pour que la diversité reste une richesse.",
+        "4) Conclusion : à l’échelle du Sénégal comme de l’Afrique, la diversité des peuples et des langues est une réalité qu’il faut comprendre pour construire l’unité nationale."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

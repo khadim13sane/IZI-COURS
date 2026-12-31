@@ -258,6 +258,20 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "La gomme du Sénégal et les négociants de Bordeaux",
+      "enonce": "Saint-Louis exporte de la gomme arabique, récoltée dans le Sahel, qui sert à apprêter et à imprimer les tissus de coton. Données fictives : une cargaison de gomme achetée $20\\,000$ livres à Saint-Louis est revendue $60\\,000$ livres à Bordeaux. La Compagnie du Sénégal est fondée en $1673$.\n1) Calculez le gain et le rapport entre prix de vente et prix d’achat.\n2) Expliquez le lien entre cette gomme et l’industrie textile européenne.\n3) Qui s’enrichit de ce commerce ? Que perd la Sénégambie ?",
+      "corrige_etapes": [
+        "1) Gain : $60\\,000 - 20\\,000 = 40\\,000$ livres. Rapport : $\\frac{60\\,000}{20\\,000} = 3$ : le prix est multiplié par trois, soit un bénéfice de $200\\text{ \\%}$ sur le prix d’achat.",
+        "2) La gomme sert à fixer les couleurs et à donner de la tenue aux tissus de coton imprimés. Les manufactures européennes de textile en ont donc besoin pour produire en grande quantité, ce qui prépare l’industrialisation.",
+        "3) Les négociants, les armateurs et les compagnies de commerce de Bordeaux et d’autres ports s’enrichissent. La Sénégambie vend des matières premières et reçoit des produits manufacturés, parfois des armes ; une partie de son commerce se tourne aussi vers la traite des captifs, ce qui la fragilise.",
+        "4) Conclusion : la traite et les échanges atlantiques enrichissent les ports d’Europe en reliant les ressources de l’Afrique aux industries naissantes."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

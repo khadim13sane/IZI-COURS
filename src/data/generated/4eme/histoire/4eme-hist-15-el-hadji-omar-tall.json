@@ -258,6 +258,20 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Reconstituer le parcours d’El Hadji Omar",
+      "enonce": "Repères : Omar Tall naît vers $1797$ à Halwar, près de Podor ; il part en voyage de formation vers $1820$ ; il fait le pèlerinage de La Mecque entre $1828$ et $1838$ ; il s’installe à Dinguiraye vers $1849$ ; il proclame le jihad en $1852$ ; il prend Ségou en $1861$.\n1) Calculez son âge au départ en voyage, la durée du pèlerinage, puis le temps entre Dinguiraye et le jihad, et entre le jihad et la prise de Ségou.\n2) Pourquoi le pèlerinage donne-t-il à Omar Tall un grand prestige ?\n3) Pourquoi dit-on qu’il est d’abord un savant avant d’être un chef de guerre ?",
+      "corrige_etapes": [
+        "1) Âge au départ : $1820 - 1797 = 23$ ans. Durée du pèlerinage : $1838 - 1828 = 10$ ans. Dinguiraye au jihad : $1852 - 1849 = 3$ ans. Jihad à Ségou : $1861 - 1852 = 9$ ans.",
+        "2) Le pèlerinage à La Mecque donne le titre d’El Hadji et la réputation d’un homme pieux et instruit. Pendant ce voyage, Omar rencontre des savants, reçoit la Tidjaniyya et devient khalife de cette confrérie en Afrique de l’Ouest, ce qui lui assure de nombreux disciples.",
+        "3) Il a passé plus de dix ans à étudier, à voyager et à enseigner avant de lancer le jihad en 1852. Son autorité vient d’abord de son savoir religieux et de ses disciples ; il fonde Dinguiraye comme une communauté fortifiée avant de faire la guerre.",
+        "4) Conclusion : le parcours d’Omar Tall relie le Fouta Toro, l’Afrique du Nord-Est et l’Afrique de l’Ouest, et explique la naissance de son empire."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

@@ -256,6 +256,20 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Situer Dakar entre l’équateur et le tropique du Cancer",
+      "enonce": "Valeurs arrondies : Dakar se trouve vers $14{,}7^\\circ$ de latitude nord ; l’équateur est à $0^\\circ$ et le tropique du Cancer à $23{,}4^\\circ$ nord. On compte environ $111\\text{ km}$ pour $1^\\circ$ de latitude. La Pointe des Almadies, à Dakar, est le point le plus occidental de l’Afrique continentale.\n1) Calculez la distance qui sépare Dakar de l’équateur, puis du tropique du Cancer.\n2) Dans quelle zone du globe se trouve le Sénégal ? Pourquoi son climat est-il chaud ?\n3) Pourquoi la position de Dakar sur l’Atlantique est-elle un atout pour le commerce ?",
+      "corrige_etapes": [
+        "1) Distance à l’équateur : $14{,}7 \\times 111 \\approx 1\\,630\\text{ km}$. Distance au tropique du Cancer : $(23{,}4 - 14{,}7) \\times 111 = 8{,}7 \\times 111 \\approx 970\\text{ km}$. Dakar est donc nettement plus proche du tropique du Cancer que de l’équateur.",
+        "2) Le Sénégal est entre l’équateur et le tropique du Cancer, c’est-à-dire dans la zone intertropicale de l’hémisphère nord. Le Soleil y passe près de la verticale à la mi-journée une grande partie de l’année et les rayons sont peu inclinés : la chaleur est forte, comme sur l’ensemble de l’Afrique, traversée par l’équateur et les deux tropiques.",
+        "3) Dakar est à l’extrémité ouest du continent, face à l’Atlantique, sur les routes maritimes qui relient l’Europe, l’Amérique et l’Afrique du Sud. Son port en eau profonde sert aussi de débouché aux pays enclavés comme le Mali.",
+        "4) Conclusion : la latitude explique la chaleur du Sénégal et la longitude, la façade atlantique qui fait de Dakar un carrefour maritime."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

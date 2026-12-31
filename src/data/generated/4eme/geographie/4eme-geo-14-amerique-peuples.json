@@ -256,6 +256,20 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Approfondissement",
+      "titre": "Des Sénégambiens en Louisiane",
+      "enonce": "Données fictives, arrondies pour l’exercice. Au XVIIIe siècle, un convoi de $6\\,000$ captifs africains est envoyé en Louisiane française ; $3\\,000$ d’entre eux ont été embarqués à Saint-Louis ou à Gorée.\n1) Calculez la part des captifs originaires de Sénégambie.\n2) Pourquoi la France a-t-elle envoyé en Louisiane des captifs partis de ses comptoirs du Sénégal ?\n3) Que gardent les populations des Amériques de cet héritage africain ?",
+      "corrige_etapes": [
+        "1) $\\frac{3\\,000}{6\\,000} = 0{,}5$, soit $50\\text{ \\%}$ des captifs.",
+        "2) La Louisiane était une colonie française et la France contrôlait les comptoirs de Saint-Louis et de Gorée : ses compagnies de commerce y achetaient des captifs pour les envoyer vers ses propres colonies d’Amérique, où l’on manquait de main-d’œuvre pour les plantations.",
+        "3) Les captifs ont apporté des savoir-faire agricoles, comme la culture du riz, des musiques, des récits et des habitudes alimentaires que l’on retrouve dans les sociétés américaines. Ce métissage fait partie de la diversité des peuples de l’Amérique.",
+        "4) Conclusion : la traite relie la Sénégambie aux Amériques et explique en partie le peuplement de la Louisiane."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [
