@@ -150,6 +150,20 @@
         "4) Point d'application : le centre de gravité du sac ; direction : verticale ; sens : vers le bas ; valeur : $500\\text{ N}$, soit une flèche de $\\frac{500}{250} = 2\\text{ cm}$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Approfondissement",
+      "titre": "L'étalonnage d'un dynamomètre au laboratoire d'un lycée de Ziguinchor",
+      "enonce": "Au laboratoire d'un lycée de Ziguinchor, des élèves accrochent des masses marquées à un dynamomètre et notent la valeur lue. Ils obtiennent :\n\n$m = 0,1\\text{ kg}$ : $P = 0,98\\text{ N}$ ; $m = 0,2\\text{ kg}$ : $P = 1,96\\text{ N}$ ; $m = 0,3\\text{ kg}$ : $P = 2,94\\text{ N}$ ; $m = 0,5\\text{ kg}$ : $P = 4,9\\text{ N}$.\n\n1) Calcule le quotient $\\frac{P}{m}$ pour chaque mesure. Que constates-tu ?\n2) En déduis la relation entre $P$ et $m$, puis la valeur de l'intensité de la pesanteur $g$ au laboratoire, avec son unité.\n3) Un objet inconnu accroché au dynamomètre donne $3,43\\text{ N}$. Calcule sa masse.\n4) Les élèves tracent le graphique $P = f(m)$. Quelle est l'allure de la courbe ? Que représente son coefficient directeur ?\n5) Avec le même objet, le dynamomètre indiquerait-il la même valeur sur la Lune ($g_L = 1,6\\text{ N/kg}$) ? Calcule sa nouvelle indication et dis ce qui change et ce qui ne change pas.",
+      "corrige_etapes": [
+        "1) $\\frac{0,98}{0,1}=9,8$ ; $\\frac{1,96}{0,2}=9,8$ ; $\\frac{2,94}{0,3}=9,8$ ; $\\frac{4,9}{0,5}=9,8$. Le quotient est constant (en $\\text{N/kg}$) : le poids est proportionnel à la masse.",
+        "2) La relation est $P = m \\times g$ avec $g = 9,8\\text{ N/kg}$ (le coefficient de proportionnalité est l'intensité de la pesanteur).",
+        "3) $m = \\frac{P}{g} = \\frac{3,43}{9,8} = 0,35\\text{ kg}$, soit $350\\text{ g}$.",
+        "4) La courbe est une droite passant par l'origine, car $P$ est proportionnel à $m$. Son coefficient directeur est $g = 9,8\\text{ N/kg}$.",
+        "5) Sur la Lune : $P_L = m \\times g_L = 0,35 \\times 1,6 = 0,56\\text{ N}$. L'indication du dynamomètre change, car le poids dépend du lieu. La masse de l'objet reste $0,35\\text{ kg}$, car elle mesure la quantité de matière."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
