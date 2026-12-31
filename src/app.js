@@ -19,6 +19,9 @@ import { renderHomeView, bindHomeEvents } from './views/homeView.js';
 import { renderLandingView, bindLandingView } from './views/landingView.js';
 import { renderDashboardView, bindDashboardView } from './views/dashboardView.js';
 import { renderPassView, bindPassView } from './views/passView.js';
+import { renderFaqView } from './views/faqView.js';
+import { renderPublicFooter } from './components/publicFooter.js';
+import { CONTACT_EMAIL } from './lib/siteContact.js';
 import { mountPaiementRetour } from './views/paiementRetourView.js';
 import { clearLandingHeroTimer } from './components/landing/HeroSection.js';
 import { renderClassView, bindClassView } from './views/classView.js';
@@ -105,6 +108,9 @@ function renderAdminBar() {
   `;
 }
 
+/** Pages publiques : même bas de page que l'accueil. Les autres gardent le pied de page de l'application. */
+const PUBLIC_FOOTER_ROUTES = new Set(['faq', 'tarifs', 'pass', 'classe', 'lecon', 'annales']);
+
 function renderFooter() {
   return `
     <footer class="site-footer">
@@ -145,16 +151,15 @@ function renderFooter() {
             <h3 class="footer-title">Réseaux &amp; Informations</h3>
             <ul class="footer-links">
               <li><a href="#/recherche?tag=actualite">Actualités expliquées</a></li>
-              <li><a href="#/" data-social="YouTube">YouTube Daraji (démo)</a></li>
-              <li><a href="#/" data-social="Instagram">Instagram @daraji.sn (démo)</a></li>
-              <li><a href="#/" data-legal="mentions">Mentions légales &amp; confidentialité</a></li>
+              <li><a href="#/faq">Questions fréquentes (FAQ)</a></li>
+              <li><a href="mailto:${CONTACT_EMAIL}">Contact</a></li>
               ${renderSiteSettingsLinks()}
             </ul>
           </div>
         </div>
 
         <div class="footer-bottom">
-          <span>© 2026 Daraji — Plateforme éducative · Sénégal.</span>
+          <span>© ${new Date().getFullYear()} DaradjiSN — Plateforme éducative · Sénégal.</span>
           <span class="cluster" style="gap:0.75rem;">
             <span>Accessibilité · Lecture hors connexion · Données stockées localement</span>
           </span>
@@ -254,7 +259,9 @@ function renderApp() {
   let bindMain = () => {};
   let sidebarContext = null;
 
-  if (segments[0] === 'tarifs' || segments[0] === 'pass') {
+  if (segments[0] === 'faq') {
+    mainHtml = renderFaqView();
+  } else if (segments[0] === 'tarifs' || segments[0] === 'pass') {
     mainHtml = renderPassView();
     bindMain = (c) => bindPassView(c);
   } else if (segments.length === 0 || segments[0] === 'app') {
@@ -415,7 +422,7 @@ function renderApp() {
     <main id="main-content" class="site-main" tabindex="-1">
       ${mainHtml}
     </main>
-    ${renderFooter()}
+    ${PUBLIC_FOOTER_ROUTES.has(segments[0]) ? renderPublicFooter({ ctaHref: `#/classe/${store.getState().profile?.classId || '3eme'}` }) : renderFooter()}
     ${renderBottomNav(store, window.location.hash || '#/')}
     ${renderBackToTop()}
     ${renderOnboardingModal(store)}
@@ -454,17 +461,6 @@ function renderApp() {
   bindAuthModal(root, store, renderApp);
   bindPassPaywallModal(root);
   renderAllMath(root);
-
-  root.querySelectorAll('[data-social], [data-legal]').forEach((el) => {
-    el.addEventListener('click', (e) => {
-      e.preventDefault();
-      if (el.dataset.social) {
-        showToast(`Lien ${el.dataset.social} illustratif (version démo Daraji).`);
-      } else {
-        showToast('Daraji Démo : aucune donnée personnelle n’est envoyée à un serveur externe.');
-      }
-    });
-  });
 
   renderMaintenanceOverlay();
   window.scrollTo({ top: 0, behavior: 'instant' });
@@ -534,7 +530,7 @@ async function confirmPassAfterPayment(returnStatus) {
   for (let attempt = 0; attempt < 8; attempt += 1) {
     await refreshActiveSubscription().catch(() => null);
     if (isCloudPassActive()) {
-      showToast('Pass Daraji activé. Merci !');
+      showToast('Pass Daradji activé. Merci !');
       renderApp();
       return;
     }

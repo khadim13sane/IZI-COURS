@@ -26016,7 +26016,7 @@ export const ANNALES_PAPERS = [
   "subjectSlug": "economie",
   "subjectLabel": "Économie & Gestion",
   "typeEpreuve": "sciences",
-  "series": "Terminale G",
+  "series": "Terminale STEG",
   "seriesCodes": [
    "G"
   ],
@@ -26030,7 +26030,7 @@ export const ANNALES_PAPERS = [
   "statusLabel": "Sujet + Corrigé détaillé",
   "title": "Sujet d’entraînement type BAC G — Économie, Comptabilité-Gestion & Maths financières · 2024",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
-  "description": "Épreuve complète BAC Série G 2024 (4h) : Exercice 1 (Comptabilité SYSCOHADA — Amortissement linéaire & cession), Exercice 2 (Maths financières — Intérêts composés), Exercice 3 (Économie — Inflation et politique monétaire BCEAO).",
+  "description": "Épreuve complète BAC Série STEG 2024 (4h) : Exercice 1 (Comptabilité SYSCOHADA — Amortissement linéaire & cession), Exercice 2 (Maths financières — Intérêts composés), Exercice 3 (Économie — Inflation et politique monétaire BCEAO).",
   "exercises": [
    {
     "id": "bac-g-24-ex1",
@@ -26102,7 +26102,7 @@ export const ANNALES_PAPERS = [
   "subjectSlug": "economie",
   "subjectLabel": "Économie & Gestion",
   "typeEpreuve": "sciences",
-  "series": "Terminale G",
+  "series": "Terminale STEG",
   "seriesCodes": [
    "G"
   ],
@@ -26116,7 +26116,7 @@ export const ANNALES_PAPERS = [
   "statusLabel": "Sujet + Corrigé détaillé",
   "title": "Sujet d’entraînement type BAC G — Économie, Comptabilité-Gestion & Maths financières · 2022",
   "sourceNotice": "Sujet d’entraînement type BAC · Corrigé DaradjiSN",
-  "description": "Épreuve complète BAC Série G 2022 (4h) : Exercice 1 (Analyse financière — Bilan fonctionnel, FRNG, BFR, Trésorerie nette), Exercice 2 (Maths financières — Annuités constantes de placement), Exercice 3 (Économie — Financement des PME et secteur informel au Sénégal).",
+  "description": "Épreuve complète BAC Série STEG 2022 (4h) : Exercice 1 (Analyse financière — Bilan fonctionnel, FRNG, BFR, Trésorerie nette), Exercice 2 (Maths financières — Annuités constantes de placement), Exercice 3 (Économie — Financement des PME et secteur informel au Sénégal).",
   "exercises": [
    {
     "id": "bac-g-22-ex1",

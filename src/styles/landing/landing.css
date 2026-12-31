@@ -1883,7 +1883,7 @@
 }
 
 /* ==========================================================================
-   Bannière « Daraji+ · Pass Daraji » (Carte bleu nuit découpée façon dossier)
+   Bannière « Daraji+ · Pass Daradji » (Carte bleu nuit découpée façon dossier)
    ========================================================================== */
 .ld-pass-banner-section {
   padding-top: 64px;
@@ -2927,3 +2927,54 @@
   min-height: 44px;
   padding: 8px 12px;
 }
+
+/* ── Accueil simplifié : trois bénéfices, bas de page public, défilement des avis ── */
+.ld-benefits {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+@media (min-width: 768px) {
+  .ld-benefits { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+}
+.ld-benefit {
+  background: var(--ld-white, #fff);
+  border: 1px solid var(--ld-border-subtle);
+  border-radius: 20px;
+  padding: 22px 24px;
+  box-shadow: 0 4px 14px rgba(13, 36, 77, 0.06);
+}
+.ld-benefit-title { margin: 0 0 6px; font-family: var(--ld-font-display); font-size: 1.1rem; color: var(--ld-navy); }
+.ld-benefit-text { margin: 0; color: #4a5578; line-height: 1.5; }
+
+.public-footer {
+  background: var(--ld-navy-deep, #0B1B3B);
+  color: var(--ld-navy-inverse, #D8D2EE);
+  padding: 40px 20px 32px;
+  margin-top: 40px;
+}
+.public-footer-inner { max-width: 640px; margin: 0 auto; text-align: center; display: grid; gap: 18px; justify-items: center; }
+.public-footer-cta {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 48px; padding: 0 28px; border-radius: 12px;
+  background: #c4492a; color: #fff; font-weight: 700; text-decoration: none;
+}
+.public-footer-cta:hover { background: #d4532f; }
+.public-footer-links { display: flex; gap: 22px; flex-wrap: wrap; justify-content: center; }
+.public-footer-links a, .public-footer-mail a { color: var(--ld-navy-inverse, #D8D2EE); text-decoration: none; }
+.public-footer-links a:hover, .public-footer-mail a:hover { text-decoration: underline; }
+.public-footer-mail, .public-footer-copy { margin: 0; font-size: 0.9rem; }
+
+/* Avis : pause au toucher, lecture complète sur téléphone */
+.ld-marquee.is-paused .ld-marquee-track { animation-play-state: paused; }
+.ld-marquee:active .ld-marquee-track { animation-play-state: paused; }
+.ld-marquee-item { height: auto; }
+.ld-marquee-item > * { height: 100%; }
+
+/* « Mathématiques » ne doit plus être coupé sur les petites largeurs */
+.ld-subject-tile { min-width: 0; padding-inline: 6px; }
+.ld-subject-tile-label { max-width: 100%; overflow-wrap: anywhere; hyphens: auto; font-size: clamp(10.5px, 3.1vw, 12px); }
+
+/* Aperçu téléphone : icône au-dessus du libellé pour que « Mathématiques » tienne en entier */
+.ld-phone-mini-tile { flex-direction: column; justify-content: center; text-align: center; gap: 4px; min-width: 0; padding: 8px 4px; font-size: 0.68rem; line-height: 1.2; }
+.ld-phone-mini-tile > span:last-child { max-width: 100%; overflow-wrap: anywhere; hyphens: auto; }

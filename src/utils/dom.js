@@ -39,8 +39,8 @@ export function sanitizeImageDataUrl(url) {
 
 export async function shareCurrentPage({ title, text, url, onSuccess }) {
   const shareUrl = url || window.location.href;
-  const shareTitle = title || 'Daraji — Ressource scolaire';
-  const shareText = text || 'Découvre cette ressource de révision sur Daraji :';
+  const shareTitle = title || 'DaradjiSN — Ressource scolaire';
+  const shareText = text || 'Découvre cette ressource de révision sur DaradjiSN :';
 
   if (navigator.share) {
     try {
