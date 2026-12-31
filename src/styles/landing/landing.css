@@ -2978,3 +2978,21 @@
 /* Aperçu téléphone : icône au-dessus du libellé pour que « Mathématiques » tienne en entier */
 .ld-phone-mini-tile { flex-direction: column; justify-content: center; text-align: center; gap: 4px; min-width: 0; padding: 8px 4px; font-size: 0.68rem; line-height: 1.2; }
 .ld-phone-mini-tile > span:last-child { max-width: 100%; overflow-wrap: anywhere; hyphens: auto; }
+
+/* ── Section « Comment s’inscrire » : trois étapes numérotées ── */
+.ld-signup-title { margin: 0 0 8px; font-family: var(--ld-font-display); font-size: clamp(1.5rem, 4vw, 2rem); color: var(--ld-navy); }
+.ld-signup-steps { list-style: none; margin: 0; padding: 0; }
+.ld-signup-step { position: relative; }
+.ld-signup-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  margin-bottom: 10px;
+  border-radius: 50%;
+  background: var(--ld-navy);
+  color: #fff;
+  font-weight: 700;
+}
+#comment-sinscrire, #tarifs { scroll-margin-top: 84px; }

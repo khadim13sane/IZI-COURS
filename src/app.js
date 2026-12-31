@@ -252,6 +252,12 @@ function renderApp() {
     bindAuthModal(root, store, renderApp);
     bindPassPaywallModal(root);
     window.scrollTo({ top: 0, behavior: 'instant' });
+    // Arrivée depuis une autre page : #/?aller=comment-sinscrire ou #/?aller=tarifs
+    if (params.aller && /^[a-z-]+$/.test(params.aller)) {
+      window.setTimeout(() => {
+        document.getElementById(params.aller)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }, 80);
+    }
     return;
   }
 

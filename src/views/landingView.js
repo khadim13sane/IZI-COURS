@@ -2,6 +2,7 @@ import { renderLandingHeader, bindLandingHeader } from '../components/landing/La
 import { renderHeroSection, bindHeroSection } from '../components/landing/HeroSection.js';
 import { renderCurriculumShowcaseSection } from '../components/landing/CurriculumShowcaseSection.js';
 import { renderBenefitsSection } from '../components/landing/BenefitsSection.js';
+import { renderHowToSignupSection } from '../components/landing/HowToSignupSection.js';
 import { renderPublicFooter } from '../components/publicFooter.js';
 import { renderTestimonialsSection } from '../components/landing/TestimonialsSection.js';
 import { renderPassBanner, bindPassBanner } from '../components/passBanner.js';
@@ -17,6 +18,7 @@ export function renderLandingView(store) {
         ${renderHeroSection(store)}
         ${renderCurriculumShowcaseSection(store)}
         ${renderBenefitsSection()}
+        ${renderHowToSignupSection()}
         ${renderTestimonialsSection()}
         ${renderPassBanner({ id: 'tarifs', freeHref: `#/classe/${store.getState().profile?.classId || '3eme'}` })}
       </main>

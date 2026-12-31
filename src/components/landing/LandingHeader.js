@@ -4,9 +4,12 @@ import { getCurrentUser } from '../../lib/cloud.js';
 import { openAuthModal } from '../authModal.js';
 
 const NAV_LINKS = [
-  { href: '#fonctionnalites', label: 'Fonctionnalités' },
-  { href: '#tarifs', label: 'Tarifs FCFA' }
+  { href: '#comment-sinscrire', label: 'Comment s’inscrire', scroll: true },
+  { href: '#tarifs', label: 'Tarifs', scroll: true },
+  { href: '#/faq', label: 'FAQ', scroll: false }
 ];
+
+const scrollAttr = (l) => (l.scroll ? ` data-ld-scroll="${l.href.slice(1)}"` : '');
 
 export function renderLandingHeader(store) {
   const activeClassId = store.getState().profile?.classId || '3eme';
@@ -22,7 +25,7 @@ export function renderLandingHeader(store) {
 
         <nav class="ld-pill-nav" aria-label="Navigation principale">
           ${NAV_LINKS.map(
-            (l) => `<a href="${l.href}" class="ld-pill-link" data-ld-scroll="${l.href.slice(1)}">${l.label}</a>`
+            (l) => `<a href="${l.href}" class="ld-pill-link"${scrollAttr(l)}>${l.label}</a>`
           ).join('')}
         </nav>
 
@@ -74,7 +77,7 @@ export function renderLandingHeader(store) {
               }
             </div>
             ${NAV_LINKS.map(
-              (l) => `<a href="${l.href}" class="ld-mobile-link" data-ld-scroll="${l.href.slice(1)}">${l.label}</a>`
+              (l) => `<a href="${l.href}" class="ld-mobile-link"${scrollAttr(l)}>${l.label}</a>`
             ).join('')}
         </div>
       </div>

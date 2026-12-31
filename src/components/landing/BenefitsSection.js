@@ -4,7 +4,7 @@ const BENEFITS = [
   { title: 'Assistant Daradji', text: 'Une explication étape par étape quand tu bloques.' }
 ];
 
-/** Les trois bénéfices (cible du lien « Fonctionnalités »). */
+/** Les trois bénéfices (aperçu des atouts). */
 export function renderBenefitsSection() {
   return `
     <section id="fonctionnalites" class="ld-section">

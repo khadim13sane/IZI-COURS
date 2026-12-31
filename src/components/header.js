@@ -76,7 +76,6 @@ export function renderHeader(store, currentRoute, isOnline) {
           <a href="#/annales" class="header-nav-link ${currentRoute.startsWith('/annales') ? 'is-active' : ''}">Annales</a>
           <a href="#/recherche" class="header-nav-link ${currentRoute.startsWith('/recherche') ? 'is-active' : ''}">Ressources</a>
           <a href="#/tarifs" class="header-nav-link ${currentRoute.startsWith('/tarifs') || currentRoute.includes('bloc-tarifs') ? 'is-active' : ''}">Tarifs</a>
-          <a href="#/faq" class="header-nav-link ${currentRoute.startsWith('/faq') ? 'is-active' : ''}">FAQ</a>
         </nav>
 
         <form class="header-search" id="global-search-form" role="search" aria-label="Rechercher sur DaradjiSN">
