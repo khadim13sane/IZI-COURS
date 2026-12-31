@@ -1,0 +1,452 @@
+{
+  "id": "6eme-hist-11-carthage",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 11,
+  "titre_chapitre": "La civilisation carthaginoise",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Situer Carthage et expliquer son origine phénicienne.",
+    "Décrire son organisation politique et sa puissance maritime.",
+    "Résumer les trois guerres puniques et le rôle d’Hannibal.",
+    "Expliquer ce qui devient Carthage après 146 avant J.-C."
+  ],
+  "prerequis": [
+    "Connaître les grandes périodes de l’Antiquité.",
+    "Savoir calculer une durée avant J.-C."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Dans quel pays actuel se trouve Carthage ?",
+      "options": [
+        "la Tunisie",
+        "le Sénégal",
+        "la Chine",
+        "le Brésil"
+      ],
+      "correctIndex": 0,
+      "explanation": "Près de la ville de Tunis."
+    },
+    {
+      "question": "Qui est Hannibal ?",
+      "options": [
+        "un général carthaginois",
+        "un empereur romain",
+        "un pharaon",
+        "un dieu"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il attaque Rome en passant par les Alpes."
+    },
+    {
+      "question": "Quelle ville détruit Carthage en 146 avant J.-C. ?",
+      "options": [
+        "Rome",
+        "Athènes",
+        "Axoum",
+        "Memphis"
+      ],
+      "correctIndex": 0,
+      "explanation": "À l’issue des guerres puniques."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Carthage, puissance de la Méditerranée",
+      "introduction": [
+        "Au nord de l’Afrique, sur le golfe de Tunis, une cité commerçante devient pendant six siècles l’une des plus puissantes de la Méditerranée. **Carthage** est africaine par sa position, phénicienne par ses origines et rivale de Rome par son destin."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Une fondation phénicienne",
+          "contenu": [
+            "Les **Phéniciens** sont des navigateurs et des marchands venus de la côte du Liban actuel, de villes comme Tyr et Sidon. Dès le IXe siècle avant J.-C., ils fondent des **comptoirs**, c’est-à-dire des ports d’escale, tout autour de la Méditerranée. Selon la tradition, c’est vers **814 avant J.-C.** que la princesse **Élissa**, appelée **Didon** par les Romains, quitte Tyr avec ses fidèles et fonde une ville nouvelle sur la côte de l’actuelle **Tunisie**. Son nom, **Qart Hadasht**, signifie « la ville nouvelle » ; les Romains en feront « Carthage ».",
+            "La légende raconte que Didon obtint de la terre « autant qu’une peau de bœuf pouvait en couvrir » : elle découpa la peau en fines lanières et encercla une colline, la **Byrsa**. Même si ce récit est une légende, l’archéologie confirme la présence de colons phéniciens sur ce site dès la fin du IXe siècle avant J.-C."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Une république marchande et maritime",
+          "contenu": [
+            "Carthage est une **république**, c’est-à-dire une ville sans roi. Elle est dirigée par deux magistrats élus pour un an, les **suffètes**, et par un **Sénat** formé de riches armateurs et négociants. Le peuple vote aussi sur certaines décisions. Pour se défendre, la cité paie surtout des **mercenaires**, des soldats étrangers engagés, car ses citoyens préfèrent le commerce. Elle domine la mer grâce à sa **flotte** et possède deux ports : un **port militaire** de forme ronde, pouvant abriter plus de 200 navires, et un **port de commerce** rectangulaire.",
+            "Les marchands carthaginois vendent du **blé**, de l’**huile d’olive**, du **vin**, de la **pourpre** (une teinture rouge très chère), des poteries et des objets en métal. Ils achètent l’étain, l’argent d’Espagne, l’or d’Afrique et l’ivoire. Leur réseau de **comptoirs** s’étend de la Libye à l’Espagne, en passant par la Sicile, la Sardaigne et la côte atlantique du Maroc.",
+            "Vers 500 avant J.-C., le navigateur **Hannon** quitte Carthage avec une soixantaine de bateaux pour explorer la côte atlantique de l’Afrique et y fonder des comptoirs. Son récit, le **périple d’Hannon**, a été conservé en grec. Les historiens discutent jusqu’où il est allé : certains pensent qu’il a atteint les côtes de l’actuel **Sénégal**, vers le Cap-Vert, près de Dakar, d’autres le font s’arrêter plus au nord, au Maroc, ou plus au sud, en Guinée ou au Cameroun. L’incertitude vient du récit lui-même, qui est court et imprécis."
+          ],
+          "attention": "Méthode et pièges fréquents : « punique » vient du latin « Poeni », qui désigne les Phéniciens ; les guerres puniques sont donc les guerres contre Carthage. Ne confonds pas Carthage (Tunisie) avec Alexandrie (Égypte) ou Axoum (Éthiopie), et n’oublie pas que le périple d’Hannon est un récit dont l’itinéraire exact reste discuté.",
+          "tableau": {
+            "titre": "L’organisation de Carthage",
+            "headers": [
+              "Élément",
+              "Description",
+              "Rôle"
+            ],
+            "rows": [
+              [
+                "Suffètes",
+                "deux magistrats élus pour un an",
+                "dirigent la cité et rendent la justice"
+              ],
+              [
+                "Sénat",
+                "riches armateurs et négociants",
+                "prend les grandes décisions"
+              ],
+              [
+                "Armée",
+                "mercenaires payés",
+                "défend la ville et ses comptoirs"
+              ],
+              [
+                "Flotte et ports",
+                "port militaire rond, port de commerce",
+                "assure la puissance maritime"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "6h-11-carthage"
+      ]
+    },
+    {
+      "titre": "Les guerres puniques et la fin de Carthage",
+      "introduction": [
+        "Au IIIe siècle avant J.-C., Rome et Carthage se disputent le contrôle de la Méditerranée occidentale. Leur rivalité dure plus d’un siècle."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Trois guerres entre Rome et Carthage",
+          "contenu": [
+            "La **première guerre punique** (264-241 avant J.-C.) a pour enjeu la **Sicile**. Rome, qui n’avait pas de flotte, en construit une et finit par vaincre : Carthage perd la Sicile et doit payer une lourde indemnité. La **deuxième guerre punique** (218-201) est la plus célèbre : le général carthaginois **Hannibal** traverse l’Espagne, les Pyrénées et les **Alpes** avec une armée et des éléphants, et bat les Romains à **Cannes** en 216. Mais il ne parvient pas à prendre Rome. Le général romain **Scipion** porte la guerre en Afrique et bat Hannibal à **Zama** en 202.",
+            "La **troisième guerre punique** (149-146) est une guerre d’anéantissement. À Rome, le sénateur **Caton** terminait chacun de ses discours par la phrase « Il faut détruire Carthage ». Les Romains assiègent la ville pendant trois ans. En **146 avant J.-C.**, elle est incendiée et rasée, et ses habitants sont vendus comme esclaves."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "L’Africa romaine et l’héritage de Carthage",
+          "contenu": [
+            "Rome transforme le territoire de Carthage en **province d’Afrique** (« Africa »). C’est la naissance du mot qui désigne notre continent. La région devient l’un des principaux **greniers à blé** et à **huile d’olive** de l’Empire. Un siècle plus tard, Carthage est reconstruite par les Romains et redevient une grande ville. Elle sera plus tard un centre important du christianisme, avec des penseurs comme saint Augustin.",
+            "Le souvenir de Carthage reste vivant en Afrique du Nord : le site archéologique, classé au patrimoine mondial de l’UNESCO, se visite aujourd’hui à quelques kilomètres de Tunis, et les élèves sénégalais y retrouvent les traces d’un monde africain qui commerçait déjà avec toute la Méditerranée.",
+            "L’héritage carthaginois est durable : la navigation, l’agriculture savante (le traité de Magon sur l’agriculture fut traduit par les Romains), l’architecture des ports et la mémoire d’Hannibal, souvent cité comme l’un des plus grands généraux de l’histoire."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer la durée de vie de Carthage",
+              "enonce": "Carthage est fondée vers 814 avant J.-C. et détruite en 146 avant J.-C. Combien de temps a-t-elle existé ?",
+              "etapes": [
+                "Les deux dates sont avant J.-C. : on soustrait la plus petite à la plus grande.",
+                "$814 - 146 = 668$."
+              ],
+              "conclusion": "Carthage a existé environ 668 ans, soit plus de six siècles."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Durée de Carthage",
+      "enonce": "Combien d’années séparent la fondation de Carthage (814 av. J.-C.) de sa destruction (146 av. J.-C.) ?",
+      "corrige_etapes": [
+        "Les deux dates sont avant J.-C. : on soustrait la plus petite à la plus grande.",
+        "$814 - 146 = 668$ ans.",
+        "La ville a donc existé plus de six siècles, de la fondation par Élissa-Didon à la destruction par Rome."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "L’expédition atlantique",
+      "enonce": "Comment s’appelle l’expédition carthaginoise qui longea les côtes atlantiques de l’Afrique ? Qui la dirige et vers quelle date ?",
+      "corrige_etapes": [
+        "C’est le périple d’Hannon, du nom du navigateur carthaginois qui la dirige.",
+        "Elle a lieu vers 500 avant J.-C., avec une soixantaine de bateaux.",
+        "Son but est d’explorer la côte et d’y fonder des comptoirs pour le commerce."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Les causes de la guerre",
+      "enonce": "Pourquoi Carthage et Rome se sont-elles affrontées lors des guerres puniques ?",
+      "corrige_etapes": [
+        "Les deux cités voulaient contrôler la Méditerranée occidentale, ses routes commerciales et ses îles, d’abord la Sicile.",
+        "Carthage était riche grâce au commerce, et Rome craignait cette concurrence.",
+        "Chaque victoire de l’une rendait l’autre plus menacée, ce qui a conduit à trois guerres successives."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Où est allé Hannon ?",
+      "enonce": "Le périple d’Hannon est un récit. Les historiens discutent jusqu’où il est allé vers le sud, peut-être jusqu’aux côtes de l’actuel Sénégal. 1) Pourquoi les historiens ne sont-ils pas certains de l’endroit atteint ? 2) Cite deux raisons pour lesquelles Carthage veut naviguer le long des côtes africaines. 3) Un historien peut-il affirmer qu’Hannon a vu le Cap-Vert ?",
+      "corrige_etapes": [
+        "1) Le récit est court, imprécis et les noms de lieux ont changé ; on ne retrouve aucune trace matérielle sûre de son passage.",
+        "2) Carthage cherche des produits comme l’or, l’ivoire et les peaux, et veut fonder des comptoirs pour étendre son commerce.",
+        "3) Non, c’est une hypothèse : il faudrait de nouvelles preuves, comme des objets carthaginois retrouvés sur place."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Les trois guerres puniques",
+      "enonce": "Complète un tableau avec les dates et le résultat de chaque guerre punique : enjeu, événement principal, issue.",
+      "corrige_etapes": [
+        "1re guerre (264-241) : enjeu la Sicile ; Rome construit une flotte et gagne, Carthage perd la Sicile.",
+        "2e guerre (218-201) : Hannibal traverse les Alpes et gagne à Cannes, mais est battu à Zama en 202 par Scipion.",
+        "3e guerre (149-146) : siège de Carthage, qui est détruite en 146 avant J.-C."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet : Carthage",
+      "enonce": "Sujet : a) Qui fonde Carthage, quand et où ? b) Comment la cité est-elle gouvernée ? c) Pourquoi dit-on qu’elle est une puissance maritime ? d) Que devient son territoire après 146 avant J.-C. ?",
+      "corrige_etapes": [
+        "a) Des Phéniciens menés par Élissa (Didon) fondent Carthage vers 814 avant J.-C. sur la côte de l’actuelle Tunisie.",
+        "b) Par deux suffètes élus pour un an et par un Sénat de riches armateurs et négociants.",
+        "c) Elle possède une grande flotte, un port militaire et un port de commerce, et des comptoirs dans toute la Méditerranée.",
+        "d) Rome le transforme en province d’Africa, un grand grenier à blé et à huile d’olive."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Carthage est fondée par :",
+      "options": [
+        "des Phéniciens",
+        "des Romains",
+        "des Grecs",
+        "des Égyptiens"
+      ],
+      "correctIndex": 0,
+      "explanation": "Venus de Tyr."
+    },
+    {
+      "question": "Didon s’appelle aussi :",
+      "options": [
+        "Élissa",
+        "Cléopâtre",
+        "Candace",
+        "Hatchepsout"
+      ],
+      "correctIndex": 0,
+      "explanation": "Princesse de Tyr."
+    },
+    {
+      "question": "Les suffètes sont :",
+      "options": [
+        "deux magistrats élus",
+        "des rois",
+        "des prêtres",
+        "des esclaves"
+      ],
+      "correctIndex": 0,
+      "explanation": "Élus pour un an."
+    },
+    {
+      "question": "Hannibal traverse :",
+      "options": [
+        "les Alpes avec des éléphants",
+        "le Sahara",
+        "la mer Rouge",
+        "le Nil"
+      ],
+      "correctIndex": 0,
+      "explanation": "En 218 avant J.-C."
+    },
+    {
+      "question": "La bataille de Zama a lieu en :",
+      "options": [
+        "202 av. J.-C.",
+        "476",
+        "1960",
+        "814 av. J.-C."
+      ],
+      "correctIndex": 0,
+      "explanation": "Scipion bat Hannibal."
+    },
+    {
+      "question": "Carthage est détruite en :",
+      "options": [
+        "146 av. J.-C.",
+        "218 av. J.-C.",
+        "30 av. J.-C.",
+        "332 av. J.-C."
+      ],
+      "correctIndex": 0,
+      "explanation": "À la fin de la 3e guerre punique."
+    },
+    {
+      "question": "Que signifie « punique » ?",
+      "options": [
+        "phénicien",
+        "grec",
+        "égyptien",
+        "nubien"
+      ],
+      "correctIndex": 0,
+      "explanation": "Du latin Poeni."
+    },
+    {
+      "question": "Le territoire de Carthage devient :",
+      "options": [
+        "la province d’Africa",
+        "un royaume indépendant",
+        "une province grecque",
+        "un désert"
+      ],
+      "correctIndex": 0,
+      "explanation": "Une province romaine."
+    },
+    {
+      "question": "Le périple d’Hannon explore :",
+      "options": [
+        "la côte atlantique de l’Afrique",
+        "la mer Rouge",
+        "la Baltique",
+        "le Nil"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vers 500 av. J.-C."
+    },
+    {
+      "question": "Les soldats de Carthage sont surtout :",
+      "options": [
+        "des mercenaires",
+        "des moines",
+        "des scribes",
+        "des esclaves"
+      ],
+      "correctIndex": 0,
+      "explanation": "Étrangers payés."
+    },
+    {
+      "question": "Hannon a peut-être atteint :",
+      "options": [
+        "les côtes du Sénégal",
+        "les Alpes",
+        "la Chine",
+        "l’Amérique"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les historiens en discutent."
+    }
+  ],
+  "fiche_memo": [
+    "Carthage : fondée vers 814 av. J.-C. par des Phéniciens (Élissa-Didon), en Tunisie.",
+    "République marchande : deux suffètes, un Sénat, des mercenaires, deux ports.",
+    "Périple d’Hannon vers 500 av. J.-C. le long de la côte atlantique.",
+    "Trois guerres puniques : 264-241, 218-201 (Hannibal, Zama 202), 149-146.",
+    "146 av. J.-C. : Carthage détruite par Rome.",
+    "Son territoire devient la province d’Africa, grenier à blé de Rome."
+  ],
+  "lexique": [
+    {
+      "terme": "Phénicien",
+      "definition": "Navigateur et marchand originaire de la côte du Liban."
+    },
+    {
+      "terme": "Comptoir",
+      "definition": "Port d’escale fondé pour commercer."
+    },
+    {
+      "terme": "Suffète",
+      "definition": "Magistrat élu de Carthage."
+    },
+    {
+      "terme": "Mercenaire",
+      "definition": "Soldat étranger payé pour combattre."
+    },
+    {
+      "terme": "Guerre punique",
+      "definition": "Guerre entre Rome et Carthage."
+    },
+    {
+      "terme": "Pourpre",
+      "definition": "Teinture rouge très précieuse."
+    },
+    {
+      "terme": "Province",
+      "definition": "Territoire gouverné par Rome."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Date",
+      "front": "Quand Carthage est-elle fondée ?",
+      "back": "Vers 814 av. J.-C., par Élissa (Didon)."
+    },
+    {
+      "tag": "Date",
+      "front": "Quand est-elle détruite ?",
+      "back": "En 146 av. J.-C. par Rome."
+    },
+    {
+      "tag": "Liste",
+      "front": "Qui dirige Carthage ?",
+      "back": "Deux suffètes et un Sénat."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qui est Hannibal ?",
+      "back": "Général carthaginois qui franchit les Alpes."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que le périple d’Hannon ?",
+      "back": "Une expédition le long de la côte atlantique de l’Afrique."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Que devient Carthage après 146 ?",
+      "back": "La province romaine d’Africa."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Les civilisations antiques africaines",
+  "resume_court": "Découvrir Carthage, cité fondée par des Phéniciens sur la côte de l’actuelle Tunisie : sa puissance maritime et marchande, son organisation politique, les voyages d’Hannon, les trois guerres puniques contre Rome et sa destruction en 146 avant J.-C.",
+  "schemas": [
+    {
+      "id": "6h-11-carthage",
+      "titre": "Frise et organisation de Carthage",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 310\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Frise de Carthage : fondation vers 814 avant J.-C., périple d’Hannon vers 500, première guerre punique de 264 à 241, deuxième de 218 à 201 avec Hannibal, troisième de 149 à 146 et destruction en 146 avant J.-C. ; en dessous, organisation de la cité : suffètes, Sénat, ports\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"310\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Carthage : de la fondation à la destruction (814 – 146 av. J.-C.)</text>\n  <line x1=\"40\" y1=\"90\" x2=\"680\" y2=\"90\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <line x1=\"40\" y1=\"82\" x2=\"40\" y2=\"98\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"40\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">814</text><text x=\"40\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">fondation</text><text x=\"40\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">(Élissa-Didon)</text>\n  <line x1=\"250\" y1=\"82\" x2=\"250\" y2=\"98\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"250\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">vers 500</text><text x=\"250\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">périple d’Hannon</text>\n  <line x1=\"400\" y1=\"82\" x2=\"400\" y2=\"98\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"400\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">264 – 241</text><text x=\"400\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">1re guerre punique</text><text x=\"400\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">(Sicile)</text>\n  <line x1=\"530\" y1=\"82\" x2=\"530\" y2=\"98\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"530\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">218 – 201</text><text x=\"530\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">2e guerre : Hannibal</text><text x=\"530\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">(Alpes, Zama)</text>\n  <line x1=\"655\" y1=\"82\" x2=\"655\" y2=\"98\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"655\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">149 – 146</text><text x=\"655\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">3e guerre : destruction</text>\n  <rect x=\"20\" y=\"160\" width=\"210\" height=\"130\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"125\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Pouvoir politique</text><text x=\"125\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">deux suffètes élus</text><text x=\"125\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pour un an</text><text x=\"125\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">un Sénat de riches</text><text x=\"125\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">armateurs et négociants</text><text x=\"125\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">une armée de mercenaires</text>\n  <rect x=\"255\" y=\"160\" width=\"210\" height=\"130\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Puissance maritime</text><text x=\"360\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">port militaire rond</text><text x=\"360\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">port de commerce</text><text x=\"360\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">flotte de guerre</text><text x=\"360\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">comptoirs en Afrique,</text><text x=\"360\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Sicile, Espagne</text>\n  <rect x=\"490\" y=\"160\" width=\"210\" height=\"130\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"595\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Après 146 av. J.-C.</text><text x=\"595\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Carthage est détruite</text><text x=\"595\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">province romaine d’Africa</text><text x=\"595\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">grenier à blé</text><text x=\"595\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">et à huile de Rome</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Carthage est fondée vers 814 et détruite en 146 avant J.-C."
+        },
+        {
+          "num": 2,
+          "label": "C’est une république marchande dirigée par deux suffètes et un Sénat."
+        },
+        {
+          "num": 3,
+          "label": "Après 146, son territoire devient la province romaine d’Africa."
+        }
+      ]
+    }
+  ]
+}

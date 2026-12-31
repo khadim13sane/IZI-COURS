@@ -1,0 +1,447 @@
+{
+  "id": "6eme-hist-08-nubie",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 8,
+  "titre_chapitre": "La Nubie antique",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Situer la Nubie sur la carte et nommer ses trois capitales.",
+    "Expliquer les relations entre la Nubie et l’Égypte.",
+    "Montrer l’originalité de la civilisation de Méroé.",
+    "Expliquer pourquoi la maîtrise du fer est un atout."
+  ],
+  "prerequis": [
+    "Connaître l’Égypte pharaonique.",
+    "Savoir lire une frise chronologique."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Où se trouve la Nubie ?",
+      "options": [
+        "au sud de l’Égypte",
+        "au nord de l’Égypte",
+        "en Europe",
+        "en Amérique"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dans l’actuel Soudan, en amont du Nil."
+    },
+    {
+      "question": "Quel métal est travaillé à Méroé ?",
+      "options": [
+        "le fer",
+        "le plastique",
+        "l’aluminium",
+        "le verre"
+      ],
+      "correctIndex": 0,
+      "explanation": "Méroé est un grand centre de sidérurgie."
+    },
+    {
+      "question": "Comment s’appelle la reine mère nubienne ?",
+      "options": [
+        "Candace",
+        "Cléopâtre",
+        "Hatchepsout",
+        "Didon"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les Candaces ont un rôle politique important."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Le royaume de Koush, voisin et rival de l’Égypte",
+      "introduction": [
+        "Au sud de l’Égypte, le long du Nil, s’étend la **Nubie**, que les Égyptiens appelaient **Koush**. Elle correspond à l’actuel nord du Soudan et au sud de l’Égypte. Pendant près de trois mille ans, ce royaume africain commerce, se bat et finit même par dominer son grand voisin."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Une région riche entre les cataractes",
+          "contenu": [
+            "La Nubie s’étend entre la première et la sixième **cataracte** du Nil, c’est-à-dire des zones de rapides qui gênent la navigation. Le fleuve y est plus étroit que dans le delta, mais les terres qui le bordent sont fertiles. Les habitants pratiquent l’agriculture et surtout l’**élevage**, car les troupeaux de bovins sont la grande richesse du pays.",
+            "Cet élevage rappelle celui des Peuls du Ferlo, au Sénégal, qui mesurent encore aujourd’hui la richesse d’une famille au nombre de ses bêtes. Dans les deux cas, le troupeau est à la fois une nourriture, une réserve de valeur et un signe de prestige.",
+            "Le sous-sol et les savanes offrent aussi des produits précieux : l’**or** des mines, l’**ivoire** des éléphants, l’**ébène**, un bois noir très dur, des peaux et de l’encens. Les Égyptiens en ont besoin pour leurs temples et leurs bijoux. Ils organisent donc des expéditions et des échanges avec la Nubie, mais ils tentent aussi de la contrôler par la force. Le mot « Nubie » vient peut-être de « nub », qui signifie « or » en égyptien.",
+            "Les relations entre les deux pays ne sont pas seulement guerrières. Des Nubiens servent comme **archers** et comme policiers dans l’armée égyptienne, et les **marchands** remontent et descendent le Nil avec des bateaux chargés de marchandises. Des princes nubiens étudient même à la cour du pharaon, et des familles s’unissent par mariage. Ces contacts expliquent que les deux civilisations partagent des dieux, des modes de construction et des objets, tout en gardant chacune leur personnalité."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "De Kerma à Napata : les « pharaons noirs »",
+          "contenu": [
+            "Le premier grand royaume est celui de **Kerma**, vers 2500-1500 avant J.-C. Ses habitants élèvent de grands bâtiments en briques, les « deffufa », et enterrent leurs rois dans de vastes tombes entourées de sacrifices. Le Nouvel Empire égyptien finit par conquérir la Nubie vers 1500 avant J.-C. et l’occupe pendant plusieurs siècles.",
+            "Quand l’Égypte s’affaiblit, la situation s’inverse. Au VIIIe siècle avant J.-C., les rois nubiens de **Napata**, au pied du mont Barkal, deviennent puissants. Le roi **Piânkhy** envahit l’Égypte vers 730 avant J.-C. et fonde la **XXVe dynastie**, souvent appelée celle des « **pharaons noirs** ». Son successeur **Taharqa** règne sur un empire qui va du Soudan au delta du Nil. Ces rois se présentent comme les protecteurs de la religion égyptienne, notamment du dieu **Amon**, et font construire des temples et des pyramides. Leur domination s’arrête vers 656 avant J.-C., quand les Assyriens envahissent l’Égypte."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confonds pas Nubie et Égypte, même si leurs rois portent des titres semblables. Retiens l’ordre des capitales : Kerma, puis Napata, puis Méroé. L’expression « pharaons noirs » désigne les rois nubiens de la XXVe dynastie, pas tous les pharaons.",
+          "tableau": {
+            "titre": "Les trois étapes de la civilisation nubienne",
+            "headers": [
+              "Capitale",
+              "Dates approximatives",
+              "Caractéristiques"
+            ],
+            "rows": [
+              [
+                "Kerma",
+                "2500 – 1500 av. J.-C.",
+                "élevage, bâtiments de briques, grandes tombes royales"
+              ],
+              [
+                "Napata",
+                "VIIIe – VIe siècle av. J.-C.",
+                "conquête de l’Égypte, XXVe dynastie, culte d’Amon"
+              ],
+              [
+                "Méroé",
+                "vers 590 av. J.-C. – IVe siècle ap. J.-C.",
+                "fer, écriture méroïtique, reines Candaces, dieu Apédémak"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "6h-08-nubie"
+      ]
+    },
+    {
+      "titre": "Méroé : une civilisation originale",
+      "introduction": [
+        "Après le départ des Assyriens, les rois de Napata se replient vers le sud. Leur nouvelle capitale, **Méroé**, située entre le Nil et ses affluents, devient pendant près de mille ans un grand royaume africain."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Le fer, les reines et les dieux de Méroé",
+          "contenu": [
+            "Méroé est célèbre pour sa **métallurgie du fer**. Les archéologues ont retrouvé autour de la ville des collines de **scories**, des déchets de fonte, et de nombreux **hauts-fourneaux**. Le fer sert à fabriquer des houes pour cultiver, des haches pour défricher, des lances et des flèches pour la guerre. Un peuple qui maîtrise le fer produit davantage et se défend mieux : c’est un atout économique et militaire.",
+            "Le royaume affirme aussi son identité. Il invente une écriture, l’**écriture méroïtique**, qu’on sait lire mais qu’on comprend encore mal. Il vénère le dieu à tête de lion **Apédémak** et confie un rôle politique exceptionnel aux **Candaces**, des reines ou reines mères qui gouvernent ou conseillent le roi. L’une d’elles est restée célèbre pour avoir tenu tête à l’armée romaine vers 25 avant J.-C. Les pyramides de Méroé, plus étroites et plus pointues que celles de Gizeh, sont plus de deux cents."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Un héritage africain et des parallèles avec l’Afrique de l’Ouest",
+          "contenu": [
+            "Vers le IVe siècle après J.-C., Méroé décline, attaquée par le royaume d’Axoum et affaiblie par le manque de bois pour alimenter ses forges. Mais son héritage reste important : l’idée d’un royaume africain puissant, riche et indépendant, et le savoir-faire du fer qui s’est probablement diffusé vers l’Afrique centrale et occidentale.",
+            "On retrouve en effet le travail du fer dans l’Afrique de l’Ouest ancienne. Au Sénégal, les sites de la protohistoire, comme les cercles de pierres de Sine Ngayène et de Wanar dans la région de Kaolack, ont livré des outils en fer. Les forgerons y gardent encore aujourd’hui un statut particulier dans la société wolof et sérère, ce qui montre que le fer est un savoir ancien et respecté."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer la durée d’un royaume",
+              "enonce": "Le royaume de Méroé commence vers 590 avant J.-C. et s’achève vers 350 après J.-C. Combien de temps dure-t-il ?",
+              "etapes": [
+                "La date de début est avant J.-C. et la date de fin est après J.-C. : on additionne.",
+                "$590 + 350 = 940$."
+              ],
+              "conclusion": "Le royaume de Méroé dure environ 940 ans, presque dix siècles."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Les trois capitales",
+      "enonce": "Cite dans l’ordre les trois grandes capitales de la Nubie antique et donne un trait de chacune.",
+      "corrige_etapes": [
+        "Kerma (vers 2500-1500 avant J.-C.) : royaume d’éleveurs, bâtiments de briques et grandes tombes.",
+        "Napata (VIIIe siècle avant J.-C.) : ses rois conquièrent l’Égypte et forment la XXVe dynastie.",
+        "Méroé (à partir de 590 avant J.-C.) : grand centre de fabrication du fer, avec une écriture propre et des reines Candaces."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Les richesses de la Nubie",
+      "enonce": "Quelles richesses faisaient de la Nubie un partenaire commercial majeur de l’Égypte ?",
+      "corrige_etapes": [
+        "La Nubie fournit de l’or, de l’ivoire, de l’ébène, des peaux, de l’encens et du bétail.",
+        "Ces produits manquent à l’Égypte, qui en a besoin pour ses temples, ses bijoux et ses mobiliers.",
+        "Les échanges passent surtout par le Nil, qui relie directement les deux pays."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Un héritage commun",
+      "enonce": "Cite deux éléments culturels que l’on retrouve à la fois en Égypte et en Nubie.",
+      "corrige_etapes": [
+        "Le culte du dieu Amon, adopté par les rois de Napata.",
+        "Les pyramides funéraires : les rois nubiens construisent des pyramides, plus étroites et plus pointues.",
+        "Les Nubiens empruntent aussi des hiéroglyphes avant d’inventer leur écriture méroïtique."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Le fer, un avantage",
+      "enonce": "Méroé est un grand centre de fabrication du fer. Au Sénégal, des sites de la protohistoire, avec leurs cercles mégalithiques et leurs tombes, ont livré des outils en fer. 1) Cite deux objets utiles que l’on peut fabriquer en fer. 2) Pourquoi la maîtrise du fer donne-t-elle un avantage à un peuple ? 3) Que montre la présence du fer à la fois en Nubie et en Afrique de l’Ouest ?",
+      "corrige_etapes": [
+        "1) Des houes pour cultiver la terre et des haches pour défricher ; on peut aussi citer les lances et les couteaux.",
+        "2) Le fer est plus dur que la pierre : on produit plus de récoltes, on construit mieux et on dispose d’armes plus efficaces.",
+        "3) Cela montre que des techniques circulent entre régions d’Afrique, ou qu’elles se développent dans plusieurs endroits, ce que les archéologues cherchent à prouver."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Les pharaons noirs",
+      "enonce": "Explique pourquoi la XXVe dynastie est dite celle des « pharaons noirs ». Qui sont Piânkhy et Taharqa ? Jusqu’à quand règnent-ils sur l’Égypte ?",
+      "corrige_etapes": [
+        "C’est une dynastie de rois venus de Nubie, donc d’Afrique noire, qui règnent sur l’Égypte au VIIIe et VIIe siècle avant J.-C.",
+        "Piânkhy est le roi de Napata qui envahit l’Égypte vers 730 avant J.-C. ; Taharqa est son successeur, qui gouverne un grand empire.",
+        "Leur pouvoir prend fin vers 656 avant J.-C., quand les Assyriens envahissent l’Égypte."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet : la civilisation de Méroé",
+      "enonce": "Sujet : a) Où se trouve Méroé et à quelle période a-t-elle été la capitale de la Nubie ? b) Cite deux originalités de la civilisation méroïtique. c) Pourquoi retrouve-t-on beaucoup de scories autour de Méroé ? d) Calcule la durée du royaume de Méroé, de 590 avant J.-C. à 350 après J.-C.",
+      "corrige_etapes": [
+        "a) Méroé se trouve sur le Nil, dans l’actuel Soudan ; elle est capitale à partir de 590 avant J.-C. jusqu’au IVe siècle après J.-C.",
+        "b) Le fer et ses hauts-fourneaux, l’écriture méroïtique, le dieu lion Apédémak et les reines Candaces.",
+        "c) Les scories sont les déchets de la fonte du fer : elles prouvent qu’on y travaillait beaucoup le métal.",
+        "d) $590 + 350 = 940$ ans, car les deux dates sont de part et d’autre de l’an 1."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "La Nubie est aussi appelée :",
+      "options": [
+        "Koush",
+        "Carthage",
+        "Axoum",
+        "Sumer"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nom égyptien du royaume."
+    },
+    {
+      "question": "La première capitale de la Nubie est :",
+      "options": [
+        "Kerma",
+        "Méroé",
+        "Napata",
+        "Axoum"
+      ],
+      "correctIndex": 0,
+      "explanation": "Avant Napata et Méroé."
+    },
+    {
+      "question": "Piânkhy est un roi de :",
+      "options": [
+        "Napata",
+        "Rome",
+        "Athènes",
+        "Carthage"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il conquiert l’Égypte."
+    },
+    {
+      "question": "La XXVe dynastie est celle des :",
+      "options": [
+        "pharaons noirs",
+        "pharaons blancs",
+        "Ptolémées",
+        "Hyksôs"
+      ],
+      "correctIndex": 0,
+      "explanation": "Rois nubiens d’Égypte."
+    },
+    {
+      "question": "Méroé est célèbre pour :",
+      "options": [
+        "le fer",
+        "le pétrole",
+        "le coton",
+        "le verre"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hauts-fourneaux et scories."
+    },
+    {
+      "question": "Une Candace est :",
+      "options": [
+        "une reine nubienne",
+        "un dieu",
+        "un scribe",
+        "un soldat"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle a un rôle politique."
+    },
+    {
+      "question": "Le dieu lion de Méroé est :",
+      "options": [
+        "Apédémak",
+        "Rê",
+        "Osiris",
+        "Anubis"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dieu propre à la Nubie."
+    },
+    {
+      "question": "Les cataractes du Nil sont :",
+      "options": [
+        "des zones de rapides",
+        "des déserts",
+        "des villes",
+        "des montagnes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elles gênent la navigation."
+    },
+    {
+      "question": "L’écriture de Méroé s’appelle :",
+      "options": [
+        "méroïtique",
+        "hiéroglyphique",
+        "latine",
+        "grecque"
+      ],
+      "correctIndex": 0,
+      "explanation": "On sait la lire mais pas la comprendre."
+    },
+    {
+      "question": "Un haut-fourneau sert à :",
+      "options": [
+        "fondre le minerai de fer",
+        "cuire du pain",
+        "tisser",
+        "sécher le poisson"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il produit le fer."
+    },
+    {
+      "question": "Au Sénégal, des outils en fer ont été trouvés à :",
+      "options": [
+        "Sine Ngayène et Wanar",
+        "Gorée",
+        "Podor",
+        "Saint-Louis"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sites de protohistoire."
+    }
+  ],
+  "fiche_memo": [
+    "Nubie (Koush) : au sud de l’Égypte, entre la 1re et la 6e cataracte du Nil.",
+    "Trois capitales : Kerma, Napata, Méroé.",
+    "Napata : Piânkhy et Taharqa forment la XXVe dynastie, les pharaons noirs.",
+    "Richesses : or, ivoire, ébène, bétail.",
+    "Méroé : fer, écriture méroïtique, Candaces, dieu Apédémak.",
+    "Le fer est un atout pour l’agriculture, l’artisanat et la guerre."
+  ],
+  "lexique": [
+    {
+      "terme": "Nubie",
+      "definition": "Région au sud de l’Égypte, dans l’actuel Soudan."
+    },
+    {
+      "terme": "Koush",
+      "definition": "Nom égyptien du royaume de Nubie."
+    },
+    {
+      "terme": "Cataracte",
+      "definition": "Zone de rapides sur un fleuve."
+    },
+    {
+      "terme": "Candace",
+      "definition": "Titre des reines ou reines mères de Méroé."
+    },
+    {
+      "terme": "Sidérurgie",
+      "definition": "Travail du fer."
+    },
+    {
+      "terme": "Scorie",
+      "definition": "Déchet de la fonte du métal."
+    },
+    {
+      "terme": "Dynastie",
+      "definition": "Suite de rois d’une même famille."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que la Nubie ?",
+      "back": "Le royaume de Koush, au sud de l’Égypte."
+    },
+    {
+      "tag": "Liste",
+      "front": "Les trois capitales ?",
+      "back": "Kerma, Napata, Méroé."
+    },
+    {
+      "tag": "Définition",
+      "front": "Que sont les pharaons noirs ?",
+      "back": "Les rois nubiens de la XXVe dynastie."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’une Candace ?",
+      "back": "Une reine ou reine mère de Méroé."
+    },
+    {
+      "tag": "Liste",
+      "front": "Richesses de la Nubie ?",
+      "back": "Or, ivoire, ébène, bétail."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Pourquoi le fer est-il un atout ?",
+      "back": "Il améliore les outils et les armes."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Les civilisations antiques africaines",
+  "resume_court": "Découvrir la Nubie, le royaume de Koush au sud de l’Égypte : de Kerma à Napata puis Méroé, la conquête de l’Égypte par les « pharaons noirs », la maîtrise du fer et le rôle des reines Candaces.",
+  "schemas": [
+    {
+      "id": "6h-08-nubie",
+      "titre": "Frise de la Nubie : Kerma, Napata, Méroé",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Frise de la Nubie antique : royaume de Kerma vers 2500 à 1500 avant J.-C., royaume de Napata avec la conquête de l’Égypte par Piânkhy au VIIIe siècle, puis Méroé jusqu’au IVe siècle après J.-C. ; en dessous les richesses de la Nubie et l’originalité de Méroé\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"290\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La Nubie (royaume de Koush) : trois capitales</text>\n  <line x1=\"30\" y1=\"100\" x2=\"690\" y2=\"100\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <rect x=\"30\" y=\"42\" width=\"200\" height=\"42\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"130\" y=\"61\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Kerma</text><text x=\"130\" y=\"77\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">vers 2500 – 1500 av. J.-C.</text>\n  <rect x=\"260\" y=\"42\" width=\"200\" height=\"42\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"61\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Napata</text><text x=\"360\" y=\"77\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">XXVe dynastie, VIIIe siècle</text>\n  <rect x=\"490\" y=\"42\" width=\"200\" height=\"42\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"590\" y=\"61\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Méroé</text><text x=\"590\" y=\"77\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">vers 590 av. J.-C. – IVe siècle</text>\n  <line x1=\"130\" y1=\"94\" x2=\"130\" y2=\"106\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"360\" y1=\"94\" x2=\"360\" y2=\"106\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"590\" y1=\"94\" x2=\"590\" y2=\"106\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"130\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">bétail, forts de briques</text><text x=\"360\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">rois Piânkhy et Taharqa</text><text x=\"590\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">fer, Candaces, Apédémak</text>\n  <rect x=\"30\" y=\"150\" width=\"320\" height=\"112\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"190\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Richesses de la Nubie</text><text x=\"190\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">or, ivoire, ébène</text><text x=\"190\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">bétail, peaux, encens</text><text x=\"190\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">échangés avec l’Égypte</text><text x=\"190\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">par le Nil</text>\n  <rect x=\"370\" y=\"150\" width=\"320\" height=\"112\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"530\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Originalité de Méroé</text><text x=\"530\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">fer : hauts-fourneaux</text><text x=\"530\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">écriture méroïtique</text><text x=\"530\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">reines mères : les Candaces</text><text x=\"530\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">dieu lion Apédémak</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Trois capitales se succèdent : Kerma, Napata puis Méroé."
+        },
+        {
+          "num": 2,
+          "label": "La Nubie est riche en or, ivoire et ébène et commerce avec l’Égypte."
+        },
+        {
+          "num": 3,
+          "label": "Méroé se distingue par le fer, son écriture et ses reines Candaces."
+        }
+      ]
+    }
+  ]
+}

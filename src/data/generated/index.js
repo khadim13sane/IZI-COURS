@@ -163629,6 +163629,2700 @@ export const GENERATED_CHAPTERS_RAW = [
     ]
   },
   {
+    "id": "6eme-hist-07-civilisation-egyptienne",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 7,
+    "titre_chapitre": "La civilisation égyptienne",
+    "duree_heures": 4,
+    "objectifs_pedagogiques": [
+      "Décrire la pyramide sociale de l’Égypte ancienne.",
+      "Expliquer le rôle du scribe et de l’écriture hiéroglyphique.",
+      "Présenter les croyances : dieux, momification et jugement de l’âme.",
+      "Citer des savoirs égyptiens utiles encore aujourd’hui."
+    ],
+    "prerequis": [
+      "Connaître le Nil et les grandes périodes de l’Égypte.",
+      "Savoir ce qu’est une source historique."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Qui trouve-t-on au sommet de la société égyptienne ?",
+        "options": [
+          "le pharaon",
+          "le paysan",
+          "le scribe",
+          "l’artisan"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le pharaon est roi et dieu vivant."
+      },
+      {
+        "question": "Sur quoi les scribes écrivaient-ils ?",
+        "options": [
+          "sur du papyrus",
+          "sur du papier",
+          "sur du plastique",
+          "sur des écrans"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le papyrus est une plante du Nil."
+      },
+      {
+        "question": "Pourquoi les Égyptiens momifiaient-ils les corps ?",
+        "options": [
+          "pour les conserver pour la vie après la mort",
+          "pour les vendre",
+          "pour décorer les maisons",
+          "pour faire des remèdes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils croyaient à une vie éternelle."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Une société hiérarchisée et savante",
+        "introduction": [
+          "La civilisation égyptienne dure plus de trois mille ans. Elle repose sur une société très organisée, dirigée par le **pharaon**, et sur des savoirs qui ont permis de gérer le fleuve, de bâtir des monuments immenses et de conserver la mémoire par l’écriture."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "La pyramide sociale",
+            "contenu": [
+              "Au sommet règne le **pharaon**, roi et dieu vivant, propriétaire de toutes les terres. Il est aidé par le **vizir**, sorte de Premier ministre, par les **prêtres**, qui s’occupent des temples, et par les **hauts fonctionnaires**, qui lèvent les impôts. Viennent ensuite les **scribes**, les **artisans** (tailleurs de pierre, potiers, orfèvres), les commerçants et les soldats. En bas, les **paysans** forment l’immense majorité de la population : ils cultivent la terre et, pendant la crue, quand les champs sont sous l’eau, ils travaillent aux grands chantiers du roi.",
+              "Cette société est très **inégalitaire**, mais elle n’est pas figée : un enfant doué peut devenir scribe, puis fonctionnaire. C’est pourquoi on dit parfois que l’école des scribes était la meilleure voie pour réussir. Un texte célèbre, la « Satire des métiers », conseille d’ailleurs aux garçons d’apprendre à écrire plutôt que de devenir paysan ou forgeron."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Le scribe, l’écriture et le papyrus",
+            "contenu": [
+              "Les Égyptiens inventent vers 3200 avant J.-C. l’**écriture hiéroglyphique**, faite de dessins qui représentent des objets ou des sons. On la grave sur la pierre des temples. Pour les usages courants, on utilise une écriture plus rapide, le **hiératique**, puis le **démotique**. On écrit à l’encre sur du **papyrus**, une feuille fabriquée avec les tiges d’une plante qui pousse au bord du Nil. Le **scribe**, assis en tailleur, un rouleau sur les genoux, note les récoltes, les impôts, les lois et les prières.",
+              "Longtemps, personne n’a su lire les hiéroglyphes. C’est le Français **Champollion** qui les déchiffre en 1822, grâce à la **pierre de Rosette**, un texte gravé en trois écritures. Cette découverte permet de lire des milliers de documents et de mieux connaître l’Égypte. Le scribe ressemble au **griot** de nos régions : tous deux conservent la mémoire d’une société, l’un par l’écrit, l’autre par la parole. Au Sénégal, les griots wolof racontent depuis des siècles les généalogies et les exploits des anciens rois."
+            ],
+            "attention": "Méthode et pièges fréquents : ne dis pas qu’une source orale est « moins vraie » qu’une source écrite. Les deux sont des sources, mais il faut les comparer et les vérifier. Ne confonds pas le pharaon, qui est le roi, avec la pyramide, qui est son tombeau.",
+            "tableau": {
+              "titre": "Scribe égyptien et griot sénégalais",
+              "headers": [
+                "Critère",
+                "Scribe égyptien",
+                "Griot sénégalais"
+              ],
+              "rows": [
+                [
+                  "Moyen",
+                  "écriture hiéroglyphique sur papyrus",
+                  "parole, chant, instrument (kora, xalam)"
+                ],
+                [
+                  "Source",
+                  "source écrite",
+                  "source orale"
+                ],
+                [
+                  "Rôle",
+                  "note impôts, lois, prières",
+                  "transmet généalogies et récits"
+                ],
+                [
+                  "Formation",
+                  "longues années à l’école des scribes",
+                  "apprentissage dans la famille de griots"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "6h-07-societe"
+        ]
+      },
+      {
+        "titre": "Croyances et savoirs",
+        "introduction": [
+          "Pour les Égyptiens, la vie sur terre n’est qu’une étape. Leurs croyances expliquent la momification, les tombeaux et en grande partie les monuments qui nous sont parvenus."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Les dieux, la momification et le jugement de l’âme",
+            "contenu": [
+              "Les Égyptiens sont **polythéistes** : ils adorent de nombreux dieux. **Rê** est le dieu soleil, **Osiris** le dieu des morts, **Isis** son épouse, **Horus** leur fils à tête de faucon, **Anubis** le dieu à tête de chacal qui guide les défunts. Beaucoup de dieux ont une tête d’animal. Le pharaon est le lien entre les dieux et les hommes : il doit faire régner **Maât**, déesse de la vérité, de la justice et de l’ordre du monde.",
+              "Ils croient que l’âme survit après la mort si le corps est conservé. On pratique donc la **momification** : les spécialistes retirent les organes, conservent les poumons, le foie, l’estomac et les intestins dans des **vases canopes**, dessèchent le corps avec du natron (un sel) puis l’enveloppent de bandelettes. Le travail dure environ 70 jours. Dans l’au-delà, le défunt est jugé : son **cœur** est pesé contre la **plume de Maât**. S’il est plus léger, il a mené une vie juste et gagne la vie éternelle ; sinon, il est dévoré par un monstre.",
+              "Les morts sont déposés dans un **tombeau** : le **mastaba** (banc de pierre), la **pyramide** pour les rois de l’Ancien Empire, ou l’**hypogée** creusé dans la roche, comme dans la **Vallée des Rois** au Nouvel Empire. Ces tombes sont remplies d’objets, de nourriture et de peintures qui servent au mort dans l’autre monde. Elles sont aujourd’hui des sources précieuses pour les historiens."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Des savoirs utiles encore aujourd’hui",
+            "contenu": [
+              "Chaque année, la crue efface les limites des champs. Pour les retrouver, les **arpenteurs** mesurent les terrains avec des cordes : c’est l’origine de la **géométrie**, mot grec qui signifie « mesure de la terre ». Les Égyptiens savent calculer l’aire d’un rectangle ou d’un triangle et le volume d’une pyramide. Ils observent aussi le ciel : le retour de l’étoile Sirius annonce la crue, et ils fixent une année de **365 jours**, divisée en 12 mois de 30 jours plus 5 jours supplémentaires.",
+              "Les médecins égyptiens soignent les fractures, connaissent le pouls, utilisent le miel et les plantes pour guérir les plaies. Le papyrus Ebers, écrit vers 1550 avant J.-C., décrit plus de 700 remèdes. Le savant sénégalais **Cheikh Anta Diop**, dont l’université de Dakar porte le nom, a montré l’importance de l’Égypte dans l’histoire de l’Afrique et de ses savoirs."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer l’aire d’un champ égyptien",
+                "enonce": "Après la crue, un arpenteur retrouve un champ rectangulaire de 40 coudées de long et 25 coudées de large. Quelle est son aire ?",
+                "etapes": [
+                  "L’aire d’un rectangle est $\\text{longueur} \\times \\text{largeur}$.",
+                  "On calcule $40 \\times 25 = 1\\,000$."
+                ],
+                "conclusion": "Le champ mesure 1 000 coudées carrées."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Classer les groupes sociaux",
+        "enonce": "Classe du plus puissant au plus humble : paysans, pharaon, scribes, prêtres.",
+        "corrige_etapes": [
+          "Du plus puissant au plus humble : le pharaon, les prêtres, les scribes, puis les paysans.",
+          "Le pharaon est roi et dieu vivant ; les prêtres servent les dieux dans les temples.",
+          "Les scribes savent écrire et assistent l’État ; les paysans sont les plus nombreux mais travaillent la terre."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Origine de la géométrie",
+        "enonce": "Pourquoi les Égyptiens ont-ils développé la géométrie (l’arpentage) ?",
+        "corrige_etapes": [
+          "Chaque année, la crue du Nil effaçait les limites des champs et recouvrait les terres de limon.",
+          "Il fallait donc mesurer de nouveau les terrains pour que chaque paysan retrouve sa parcelle et paie le bon impôt.",
+          "Les arpenteurs ont ainsi inventé des règles pour calculer des longueurs et des aires."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Le support de l’écriture",
+        "enonce": "Sur quelle plante poussant au bord du Nil écrivait-on en Égypte ? Comment fabriquait-on la feuille ?",
+        "corrige_etapes": [
+          "On écrivait sur le papyrus, une plante qui pousse dans les marais du Nil.",
+          "On découpait la tige en fines lamelles, qu’on croisait en deux couches avant de les presser et de les faire sécher.",
+          "On obtenait une feuille souple qu’on roulait pour la ranger."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Scribe et griot",
+        "enonce": "En Égypte, les scribes écrivent en hiéroglyphes sur du papyrus. Au Sénégal, les griots transmettent la mémoire par la parole. 1) Pourquoi le scribe est-il important dans la société égyptienne ? 2) Donne une ressemblance et une différence entre un scribe et un griot. 3) Un papyrus et le récit d’un griot sont-ils des sources du même type ?",
+        "corrige_etapes": [
+          "1) Le scribe sait écrire : il note les impôts, les lois et les prières, donc l’État ne peut pas fonctionner sans lui.",
+          "2) Ressemblance : tous deux conservent la mémoire d’une société. Différence : le scribe utilise l’écrit, le griot la parole.",
+          "3) Non : le papyrus est une source écrite, le récit d’un griot est une source orale. Il faut vérifier les deux en les comparant à d’autres sources."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Le jugement de l’âme",
+        "enonce": "Raconte en quatre phrases comment un Égyptien est jugé après sa mort et explique le lien avec la momification.",
+        "corrige_etapes": [
+          "Après la mort, le défunt arrive devant Osiris dans la salle du jugement.",
+          "Son cœur est pesé dans une balance contre la plume de Maât, déesse de la vérité et de la justice.",
+          "S’il est aussi léger que la plume, il gagne la vie éternelle ; sinon un monstre le dévore.",
+          "Comme l’âme doit retrouver son corps, on le conserve par la momification et on le protège dans un tombeau."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : l’Égypte ancienne",
+        "enonce": "Sujet : a) Cite quatre groupes sociaux égyptiens, du plus élevé au plus bas. b) Explique ce qu’est la momification et pourquoi on la pratiquait. c) Cite deux savoirs inventés ou perfectionnés par les Égyptiens. d) Qui a déchiffré les hiéroglyphes et grâce à quel document ?",
+        "corrige_etapes": [
+          "a) Pharaon, prêtres et hauts fonctionnaires, scribes, paysans (ou artisans avant les paysans).",
+          "b) La momification conserve le corps par retrait des organes, séchage au natron et bandelettes ; on la pratiquait parce qu’on croyait à la survie de l’âme.",
+          "c) La géométrie (arpentage), le calendrier de 365 jours, l’écriture et la médecine.",
+          "d) Champollion, en 1822, grâce à la pierre de Rosette qui présente le même texte en trois écritures."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Le dieu soleil égyptien s’appelle :",
+        "options": [
+          "Rê",
+          "Osiris",
+          "Horus",
+          "Anubis"
+        ],
+        "correctIndex": 0,
+        "explanation": "Rê éclaire le monde."
+      },
+      {
+        "question": "La déesse de la vérité et de la justice est :",
+        "options": [
+          "Maât",
+          "Isis",
+          "Nout",
+          "Bastet"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sa plume sert à peser le cœur."
+      },
+      {
+        "question": "La momification dure environ :",
+        "options": [
+          "70 jours",
+          "7 jours",
+          "3 ans",
+          "1 heure"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un travail long et précis."
+      },
+      {
+        "question": "Un scribe est :",
+        "options": [
+          "un homme qui sait écrire",
+          "un guerrier",
+          "un paysan",
+          "un prêtre"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il note impôts et lois."
+      },
+      {
+        "question": "Les hiéroglyphes ont été déchiffrés par :",
+        "options": [
+          "Champollion",
+          "Hérodote",
+          "Narmer",
+          "Alexandre"
+        ],
+        "correctIndex": 0,
+        "explanation": "En 1822."
+      },
+      {
+        "question": "Le papyrus est :",
+        "options": [
+          "une plante du Nil",
+          "une pierre",
+          "un métal",
+          "un animal"
+        ],
+        "correctIndex": 0,
+        "explanation": "On en fait une feuille."
+      },
+      {
+        "question": "Le tombeau des rois de l’Ancien Empire est :",
+        "options": [
+          "la pyramide",
+          "la mosquée",
+          "la cathédrale",
+          "le puits"
+        ],
+        "correctIndex": 0,
+        "explanation": "Comme celles de Gizeh."
+      },
+      {
+        "question": "L’année égyptienne compte :",
+        "options": [
+          "365 jours",
+          "300 jours",
+          "400 jours",
+          "12 jours"
+        ],
+        "correctIndex": 0,
+        "explanation": "12 mois de 30 jours et 5 jours en plus."
+      },
+      {
+        "question": "Les Égyptiens sont :",
+        "options": [
+          "polythéistes",
+          "monothéistes",
+          "athées",
+          "bouddhistes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils adorent plusieurs dieux."
+      },
+      {
+        "question": "Les vases canopes contiennent :",
+        "options": [
+          "les organes du défunt",
+          "de l’eau",
+          "des bijoux",
+          "du blé"
+        ],
+        "correctIndex": 0,
+        "explanation": "Poumons, foie, estomac et intestins."
+      },
+      {
+        "question": "Un griot transmet la mémoire par :",
+        "options": [
+          "la parole",
+          "l’écriture sur papyrus",
+          "la peinture",
+          "le dessin"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est une source orale."
+      }
+    ],
+    "fiche_memo": [
+      "Société en pyramide : pharaon, prêtres et fonctionnaires, scribes, artisans, paysans.",
+      "Écriture hiéroglyphique sur papyrus, déchiffrée par Champollion en 1822.",
+      "Polythéisme : Rê, Osiris, Isis, Horus, Anubis ; Maât, déesse de la justice.",
+      "Momification environ 70 jours ; jugement par la pesée du cœur contre la plume de Maât.",
+      "Tombeaux : mastaba, pyramide, hypogée de la Vallée des Rois.",
+      "Savoirs : géométrie, calendrier de 365 jours, médecine."
+    ],
+    "lexique": [
+      {
+        "terme": "Pharaon",
+        "definition": "Roi d’Égypte, dieu vivant."
+      },
+      {
+        "terme": "Scribe",
+        "definition": "Homme qui sait lire et écrire, au service de l’État."
+      },
+      {
+        "terme": "Hiéroglyphe",
+        "definition": "Signe dessiné de l’écriture égyptienne."
+      },
+      {
+        "terme": "Momie",
+        "definition": "Corps conservé par embaumement."
+      },
+      {
+        "terme": "Polythéisme",
+        "definition": "Croyance en plusieurs dieux."
+      },
+      {
+        "terme": "Hypogée",
+        "definition": "Tombe creusée dans la roche."
+      },
+      {
+        "terme": "Arpentage",
+        "definition": "Mesure des terrains."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un scribe ?",
+        "back": "Un homme qui sait écrire et travaille pour l’État."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que le polythéisme ?",
+        "back": "Croire en plusieurs dieux."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment est jugée l’âme ?",
+        "back": "Le cœur est pesé contre la plume de Maât."
+      },
+      {
+        "tag": "Date",
+        "front": "Quand Champollion déchiffre-t-il les hiéroglyphes ?",
+        "back": "En 1822, grâce à la pierre de Rosette."
+      },
+      {
+        "tag": "Liste",
+        "front": "Trois savoirs égyptiens ?",
+        "back": "Géométrie, calendrier de 365 jours, médecine."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que la momification ?",
+        "back": "La conservation du corps pour la vie après la mort."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Les civilisations antiques africaines",
+    "resume_court": "Comprendre comment était organisée la société égyptienne, quelles étaient ses croyances (dieux, momification, jugement de l’âme) et quels savoirs les Égyptiens ont inventés : écriture, mathématiques, calendrier, médecine.",
+    "schemas": [
+      {
+        "id": "6h-07-societe",
+        "titre": "Pyramide sociale et jugement de l’âme",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Pyramide sociale de l’Égypte ancienne : pharaon, prêtres et hauts fonctionnaires, scribes, artisans, paysans ; à droite, les étapes du jugement de l’âme devant Osiris avec la pesée du cœur contre la plume de Maât\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"190\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La société égyptienne</text>\n  <rect x=\"150\" y=\"36\" width=\"80\" height=\"38\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"190\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Pharaon</text>\n  <rect x=\"110\" y=\"78\" width=\"160\" height=\"38\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"190\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Prêtres, hauts fonctionnaires</text>\n  <rect x=\"70\" y=\"120\" width=\"240\" height=\"38\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"190\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Scribes</text>\n  <rect x=\"40\" y=\"162\" width=\"300\" height=\"38\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"190\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Artisans, commerçants, soldats</text>\n  <rect x=\"10\" y=\"204\" width=\"360\" height=\"44\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"190\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Paysans (grande majorité)</text>\n  <text x=\"190\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">plus on monte, moins il y a de personnes</text>\n  <text x=\"555\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Après la mort : le jugement</text>\n  <rect x=\"400\" y=\"40\" width=\"300\" height=\"50\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"550\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1. Le corps est momifié</text><text x=\"550\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">environ 70 jours, puis tombeau</text>\n  <rect x=\"400\" y=\"106\" width=\"300\" height=\"50\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"550\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">2. Pesée du cœur</text><text x=\"550\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">cœur contre la plume de Maât</text>\n  <rect x=\"400\" y=\"172\" width=\"300\" height=\"50\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"550\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">3. Verdict d’Osiris</text><text x=\"550\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">juste : vie éternelle</text>\n  <text x=\"550\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Savoirs : hiéroglyphes, papyrus, géométrie, calendrier de 365 jours</text>\n  <text x=\"550\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">médecine et astronomie</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "La société égyptienne forme une pyramide : peu de personnes en haut, beaucoup en bas."
+          },
+          {
+            "num": 2,
+            "label": "Le jugement de l’âme explique la momification et les tombeaux."
+          },
+          {
+            "num": 3,
+            "label": "Les Égyptiens ont aussi inventé la géométrie, un calendrier et une médecine."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-hist-08-nubie",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 8,
+    "titre_chapitre": "La Nubie antique",
+    "duree_heures": 4,
+    "objectifs_pedagogiques": [
+      "Situer la Nubie sur la carte et nommer ses trois capitales.",
+      "Expliquer les relations entre la Nubie et l’Égypte.",
+      "Montrer l’originalité de la civilisation de Méroé.",
+      "Expliquer pourquoi la maîtrise du fer est un atout."
+    ],
+    "prerequis": [
+      "Connaître l’Égypte pharaonique.",
+      "Savoir lire une frise chronologique."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Où se trouve la Nubie ?",
+        "options": [
+          "au sud de l’Égypte",
+          "au nord de l’Égypte",
+          "en Europe",
+          "en Amérique"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dans l’actuel Soudan, en amont du Nil."
+      },
+      {
+        "question": "Quel métal est travaillé à Méroé ?",
+        "options": [
+          "le fer",
+          "le plastique",
+          "l’aluminium",
+          "le verre"
+        ],
+        "correctIndex": 0,
+        "explanation": "Méroé est un grand centre de sidérurgie."
+      },
+      {
+        "question": "Comment s’appelle la reine mère nubienne ?",
+        "options": [
+          "Candace",
+          "Cléopâtre",
+          "Hatchepsout",
+          "Didon"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les Candaces ont un rôle politique important."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Le royaume de Koush, voisin et rival de l’Égypte",
+        "introduction": [
+          "Au sud de l’Égypte, le long du Nil, s’étend la **Nubie**, que les Égyptiens appelaient **Koush**. Elle correspond à l’actuel nord du Soudan et au sud de l’Égypte. Pendant près de trois mille ans, ce royaume africain commerce, se bat et finit même par dominer son grand voisin."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Une région riche entre les cataractes",
+            "contenu": [
+              "La Nubie s’étend entre la première et la sixième **cataracte** du Nil, c’est-à-dire des zones de rapides qui gênent la navigation. Le fleuve y est plus étroit que dans le delta, mais les terres qui le bordent sont fertiles. Les habitants pratiquent l’agriculture et surtout l’**élevage**, car les troupeaux de bovins sont la grande richesse du pays.",
+              "Cet élevage rappelle celui des Peuls du Ferlo, au Sénégal, qui mesurent encore aujourd’hui la richesse d’une famille au nombre de ses bêtes. Dans les deux cas, le troupeau est à la fois une nourriture, une réserve de valeur et un signe de prestige.",
+              "Le sous-sol et les savanes offrent aussi des produits précieux : l’**or** des mines, l’**ivoire** des éléphants, l’**ébène**, un bois noir très dur, des peaux et de l’encens. Les Égyptiens en ont besoin pour leurs temples et leurs bijoux. Ils organisent donc des expéditions et des échanges avec la Nubie, mais ils tentent aussi de la contrôler par la force. Le mot « Nubie » vient peut-être de « nub », qui signifie « or » en égyptien.",
+              "Les relations entre les deux pays ne sont pas seulement guerrières. Des Nubiens servent comme **archers** et comme policiers dans l’armée égyptienne, et les **marchands** remontent et descendent le Nil avec des bateaux chargés de marchandises. Des princes nubiens étudient même à la cour du pharaon, et des familles s’unissent par mariage. Ces contacts expliquent que les deux civilisations partagent des dieux, des modes de construction et des objets, tout en gardant chacune leur personnalité."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "De Kerma à Napata : les « pharaons noirs »",
+            "contenu": [
+              "Le premier grand royaume est celui de **Kerma**, vers 2500-1500 avant J.-C. Ses habitants élèvent de grands bâtiments en briques, les « deffufa », et enterrent leurs rois dans de vastes tombes entourées de sacrifices. Le Nouvel Empire égyptien finit par conquérir la Nubie vers 1500 avant J.-C. et l’occupe pendant plusieurs siècles.",
+              "Quand l’Égypte s’affaiblit, la situation s’inverse. Au VIIIe siècle avant J.-C., les rois nubiens de **Napata**, au pied du mont Barkal, deviennent puissants. Le roi **Piânkhy** envahit l’Égypte vers 730 avant J.-C. et fonde la **XXVe dynastie**, souvent appelée celle des « **pharaons noirs** ». Son successeur **Taharqa** règne sur un empire qui va du Soudan au delta du Nil. Ces rois se présentent comme les protecteurs de la religion égyptienne, notamment du dieu **Amon**, et font construire des temples et des pyramides. Leur domination s’arrête vers 656 avant J.-C., quand les Assyriens envahissent l’Égypte."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confonds pas Nubie et Égypte, même si leurs rois portent des titres semblables. Retiens l’ordre des capitales : Kerma, puis Napata, puis Méroé. L’expression « pharaons noirs » désigne les rois nubiens de la XXVe dynastie, pas tous les pharaons.",
+            "tableau": {
+              "titre": "Les trois étapes de la civilisation nubienne",
+              "headers": [
+                "Capitale",
+                "Dates approximatives",
+                "Caractéristiques"
+              ],
+              "rows": [
+                [
+                  "Kerma",
+                  "2500 – 1500 av. J.-C.",
+                  "élevage, bâtiments de briques, grandes tombes royales"
+                ],
+                [
+                  "Napata",
+                  "VIIIe – VIe siècle av. J.-C.",
+                  "conquête de l’Égypte, XXVe dynastie, culte d’Amon"
+                ],
+                [
+                  "Méroé",
+                  "vers 590 av. J.-C. – IVe siècle ap. J.-C.",
+                  "fer, écriture méroïtique, reines Candaces, dieu Apédémak"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "6h-08-nubie"
+        ]
+      },
+      {
+        "titre": "Méroé : une civilisation originale",
+        "introduction": [
+          "Après le départ des Assyriens, les rois de Napata se replient vers le sud. Leur nouvelle capitale, **Méroé**, située entre le Nil et ses affluents, devient pendant près de mille ans un grand royaume africain."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Le fer, les reines et les dieux de Méroé",
+            "contenu": [
+              "Méroé est célèbre pour sa **métallurgie du fer**. Les archéologues ont retrouvé autour de la ville des collines de **scories**, des déchets de fonte, et de nombreux **hauts-fourneaux**. Le fer sert à fabriquer des houes pour cultiver, des haches pour défricher, des lances et des flèches pour la guerre. Un peuple qui maîtrise le fer produit davantage et se défend mieux : c’est un atout économique et militaire.",
+              "Le royaume affirme aussi son identité. Il invente une écriture, l’**écriture méroïtique**, qu’on sait lire mais qu’on comprend encore mal. Il vénère le dieu à tête de lion **Apédémak** et confie un rôle politique exceptionnel aux **Candaces**, des reines ou reines mères qui gouvernent ou conseillent le roi. L’une d’elles est restée célèbre pour avoir tenu tête à l’armée romaine vers 25 avant J.-C. Les pyramides de Méroé, plus étroites et plus pointues que celles de Gizeh, sont plus de deux cents."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Un héritage africain et des parallèles avec l’Afrique de l’Ouest",
+            "contenu": [
+              "Vers le IVe siècle après J.-C., Méroé décline, attaquée par le royaume d’Axoum et affaiblie par le manque de bois pour alimenter ses forges. Mais son héritage reste important : l’idée d’un royaume africain puissant, riche et indépendant, et le savoir-faire du fer qui s’est probablement diffusé vers l’Afrique centrale et occidentale.",
+              "On retrouve en effet le travail du fer dans l’Afrique de l’Ouest ancienne. Au Sénégal, les sites de la protohistoire, comme les cercles de pierres de Sine Ngayène et de Wanar dans la région de Kaolack, ont livré des outils en fer. Les forgerons y gardent encore aujourd’hui un statut particulier dans la société wolof et sérère, ce qui montre que le fer est un savoir ancien et respecté."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer la durée d’un royaume",
+                "enonce": "Le royaume de Méroé commence vers 590 avant J.-C. et s’achève vers 350 après J.-C. Combien de temps dure-t-il ?",
+                "etapes": [
+                  "La date de début est avant J.-C. et la date de fin est après J.-C. : on additionne.",
+                  "$590 + 350 = 940$."
+                ],
+                "conclusion": "Le royaume de Méroé dure environ 940 ans, presque dix siècles."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Les trois capitales",
+        "enonce": "Cite dans l’ordre les trois grandes capitales de la Nubie antique et donne un trait de chacune.",
+        "corrige_etapes": [
+          "Kerma (vers 2500-1500 avant J.-C.) : royaume d’éleveurs, bâtiments de briques et grandes tombes.",
+          "Napata (VIIIe siècle avant J.-C.) : ses rois conquièrent l’Égypte et forment la XXVe dynastie.",
+          "Méroé (à partir de 590 avant J.-C.) : grand centre de fabrication du fer, avec une écriture propre et des reines Candaces."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Les richesses de la Nubie",
+        "enonce": "Quelles richesses faisaient de la Nubie un partenaire commercial majeur de l’Égypte ?",
+        "corrige_etapes": [
+          "La Nubie fournit de l’or, de l’ivoire, de l’ébène, des peaux, de l’encens et du bétail.",
+          "Ces produits manquent à l’Égypte, qui en a besoin pour ses temples, ses bijoux et ses mobiliers.",
+          "Les échanges passent surtout par le Nil, qui relie directement les deux pays."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Un héritage commun",
+        "enonce": "Cite deux éléments culturels que l’on retrouve à la fois en Égypte et en Nubie.",
+        "corrige_etapes": [
+          "Le culte du dieu Amon, adopté par les rois de Napata.",
+          "Les pyramides funéraires : les rois nubiens construisent des pyramides, plus étroites et plus pointues.",
+          "Les Nubiens empruntent aussi des hiéroglyphes avant d’inventer leur écriture méroïtique."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Le fer, un avantage",
+        "enonce": "Méroé est un grand centre de fabrication du fer. Au Sénégal, des sites de la protohistoire, avec leurs cercles mégalithiques et leurs tombes, ont livré des outils en fer. 1) Cite deux objets utiles que l’on peut fabriquer en fer. 2) Pourquoi la maîtrise du fer donne-t-elle un avantage à un peuple ? 3) Que montre la présence du fer à la fois en Nubie et en Afrique de l’Ouest ?",
+        "corrige_etapes": [
+          "1) Des houes pour cultiver la terre et des haches pour défricher ; on peut aussi citer les lances et les couteaux.",
+          "2) Le fer est plus dur que la pierre : on produit plus de récoltes, on construit mieux et on dispose d’armes plus efficaces.",
+          "3) Cela montre que des techniques circulent entre régions d’Afrique, ou qu’elles se développent dans plusieurs endroits, ce que les archéologues cherchent à prouver."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Les pharaons noirs",
+        "enonce": "Explique pourquoi la XXVe dynastie est dite celle des « pharaons noirs ». Qui sont Piânkhy et Taharqa ? Jusqu’à quand règnent-ils sur l’Égypte ?",
+        "corrige_etapes": [
+          "C’est une dynastie de rois venus de Nubie, donc d’Afrique noire, qui règnent sur l’Égypte au VIIIe et VIIe siècle avant J.-C.",
+          "Piânkhy est le roi de Napata qui envahit l’Égypte vers 730 avant J.-C. ; Taharqa est son successeur, qui gouverne un grand empire.",
+          "Leur pouvoir prend fin vers 656 avant J.-C., quand les Assyriens envahissent l’Égypte."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : la civilisation de Méroé",
+        "enonce": "Sujet : a) Où se trouve Méroé et à quelle période a-t-elle été la capitale de la Nubie ? b) Cite deux originalités de la civilisation méroïtique. c) Pourquoi retrouve-t-on beaucoup de scories autour de Méroé ? d) Calcule la durée du royaume de Méroé, de 590 avant J.-C. à 350 après J.-C.",
+        "corrige_etapes": [
+          "a) Méroé se trouve sur le Nil, dans l’actuel Soudan ; elle est capitale à partir de 590 avant J.-C. jusqu’au IVe siècle après J.-C.",
+          "b) Le fer et ses hauts-fourneaux, l’écriture méroïtique, le dieu lion Apédémak et les reines Candaces.",
+          "c) Les scories sont les déchets de la fonte du fer : elles prouvent qu’on y travaillait beaucoup le métal.",
+          "d) $590 + 350 = 940$ ans, car les deux dates sont de part et d’autre de l’an 1."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "La Nubie est aussi appelée :",
+        "options": [
+          "Koush",
+          "Carthage",
+          "Axoum",
+          "Sumer"
+        ],
+        "correctIndex": 0,
+        "explanation": "Nom égyptien du royaume."
+      },
+      {
+        "question": "La première capitale de la Nubie est :",
+        "options": [
+          "Kerma",
+          "Méroé",
+          "Napata",
+          "Axoum"
+        ],
+        "correctIndex": 0,
+        "explanation": "Avant Napata et Méroé."
+      },
+      {
+        "question": "Piânkhy est un roi de :",
+        "options": [
+          "Napata",
+          "Rome",
+          "Athènes",
+          "Carthage"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il conquiert l’Égypte."
+      },
+      {
+        "question": "La XXVe dynastie est celle des :",
+        "options": [
+          "pharaons noirs",
+          "pharaons blancs",
+          "Ptolémées",
+          "Hyksôs"
+        ],
+        "correctIndex": 0,
+        "explanation": "Rois nubiens d’Égypte."
+      },
+      {
+        "question": "Méroé est célèbre pour :",
+        "options": [
+          "le fer",
+          "le pétrole",
+          "le coton",
+          "le verre"
+        ],
+        "correctIndex": 0,
+        "explanation": "Hauts-fourneaux et scories."
+      },
+      {
+        "question": "Une Candace est :",
+        "options": [
+          "une reine nubienne",
+          "un dieu",
+          "un scribe",
+          "un soldat"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle a un rôle politique."
+      },
+      {
+        "question": "Le dieu lion de Méroé est :",
+        "options": [
+          "Apédémak",
+          "Rê",
+          "Osiris",
+          "Anubis"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dieu propre à la Nubie."
+      },
+      {
+        "question": "Les cataractes du Nil sont :",
+        "options": [
+          "des zones de rapides",
+          "des déserts",
+          "des villes",
+          "des montagnes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elles gênent la navigation."
+      },
+      {
+        "question": "L’écriture de Méroé s’appelle :",
+        "options": [
+          "méroïtique",
+          "hiéroglyphique",
+          "latine",
+          "grecque"
+        ],
+        "correctIndex": 0,
+        "explanation": "On sait la lire mais pas la comprendre."
+      },
+      {
+        "question": "Un haut-fourneau sert à :",
+        "options": [
+          "fondre le minerai de fer",
+          "cuire du pain",
+          "tisser",
+          "sécher le poisson"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il produit le fer."
+      },
+      {
+        "question": "Au Sénégal, des outils en fer ont été trouvés à :",
+        "options": [
+          "Sine Ngayène et Wanar",
+          "Gorée",
+          "Podor",
+          "Saint-Louis"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sites de protohistoire."
+      }
+    ],
+    "fiche_memo": [
+      "Nubie (Koush) : au sud de l’Égypte, entre la 1re et la 6e cataracte du Nil.",
+      "Trois capitales : Kerma, Napata, Méroé.",
+      "Napata : Piânkhy et Taharqa forment la XXVe dynastie, les pharaons noirs.",
+      "Richesses : or, ivoire, ébène, bétail.",
+      "Méroé : fer, écriture méroïtique, Candaces, dieu Apédémak.",
+      "Le fer est un atout pour l’agriculture, l’artisanat et la guerre."
+    ],
+    "lexique": [
+      {
+        "terme": "Nubie",
+        "definition": "Région au sud de l’Égypte, dans l’actuel Soudan."
+      },
+      {
+        "terme": "Koush",
+        "definition": "Nom égyptien du royaume de Nubie."
+      },
+      {
+        "terme": "Cataracte",
+        "definition": "Zone de rapides sur un fleuve."
+      },
+      {
+        "terme": "Candace",
+        "definition": "Titre des reines ou reines mères de Méroé."
+      },
+      {
+        "terme": "Sidérurgie",
+        "definition": "Travail du fer."
+      },
+      {
+        "terme": "Scorie",
+        "definition": "Déchet de la fonte du métal."
+      },
+      {
+        "terme": "Dynastie",
+        "definition": "Suite de rois d’une même famille."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que la Nubie ?",
+        "back": "Le royaume de Koush, au sud de l’Égypte."
+      },
+      {
+        "tag": "Liste",
+        "front": "Les trois capitales ?",
+        "back": "Kerma, Napata, Méroé."
+      },
+      {
+        "tag": "Définition",
+        "front": "Que sont les pharaons noirs ?",
+        "back": "Les rois nubiens de la XXVe dynastie."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’une Candace ?",
+        "back": "Une reine ou reine mère de Méroé."
+      },
+      {
+        "tag": "Liste",
+        "front": "Richesses de la Nubie ?",
+        "back": "Or, ivoire, ébène, bétail."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Pourquoi le fer est-il un atout ?",
+        "back": "Il améliore les outils et les armes."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Les civilisations antiques africaines",
+    "resume_court": "Découvrir la Nubie, le royaume de Koush au sud de l’Égypte : de Kerma à Napata puis Méroé, la conquête de l’Égypte par les « pharaons noirs », la maîtrise du fer et le rôle des reines Candaces.",
+    "schemas": [
+      {
+        "id": "6h-08-nubie",
+        "titre": "Frise de la Nubie : Kerma, Napata, Méroé",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Frise de la Nubie antique : royaume de Kerma vers 2500 à 1500 avant J.-C., royaume de Napata avec la conquête de l’Égypte par Piânkhy au VIIIe siècle, puis Méroé jusqu’au IVe siècle après J.-C. ; en dessous les richesses de la Nubie et l’originalité de Méroé\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"290\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La Nubie (royaume de Koush) : trois capitales</text>\n  <line x1=\"30\" y1=\"100\" x2=\"690\" y2=\"100\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <rect x=\"30\" y=\"42\" width=\"200\" height=\"42\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"130\" y=\"61\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Kerma</text><text x=\"130\" y=\"77\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">vers 2500 – 1500 av. J.-C.</text>\n  <rect x=\"260\" y=\"42\" width=\"200\" height=\"42\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"61\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Napata</text><text x=\"360\" y=\"77\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">XXVe dynastie, VIIIe siècle</text>\n  <rect x=\"490\" y=\"42\" width=\"200\" height=\"42\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"590\" y=\"61\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Méroé</text><text x=\"590\" y=\"77\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">vers 590 av. J.-C. – IVe siècle</text>\n  <line x1=\"130\" y1=\"94\" x2=\"130\" y2=\"106\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"360\" y1=\"94\" x2=\"360\" y2=\"106\" stroke=\"#0F172A\" stroke-width=\"2\"/><line x1=\"590\" y1=\"94\" x2=\"590\" y2=\"106\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"130\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">bétail, forts de briques</text><text x=\"360\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">rois Piânkhy et Taharqa</text><text x=\"590\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">fer, Candaces, Apédémak</text>\n  <rect x=\"30\" y=\"150\" width=\"320\" height=\"112\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"190\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Richesses de la Nubie</text><text x=\"190\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">or, ivoire, ébène</text><text x=\"190\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">bétail, peaux, encens</text><text x=\"190\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">échangés avec l’Égypte</text><text x=\"190\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">par le Nil</text>\n  <rect x=\"370\" y=\"150\" width=\"320\" height=\"112\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"530\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Originalité de Méroé</text><text x=\"530\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">fer : hauts-fourneaux</text><text x=\"530\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">écriture méroïtique</text><text x=\"530\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">reines mères : les Candaces</text><text x=\"530\" y=\"248\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">dieu lion Apédémak</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Trois capitales se succèdent : Kerma, Napata puis Méroé."
+          },
+          {
+            "num": 2,
+            "label": "La Nubie est riche en or, ivoire et ébène et commerce avec l’Égypte."
+          },
+          {
+            "num": 3,
+            "label": "Méroé se distingue par le fer, son écriture et ses reines Candaces."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-hist-09-ethiopie",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 9,
+    "titre_chapitre": "L’Éthiopie antique",
+    "duree_heures": 4,
+    "objectifs_pedagogiques": [
+      "Situer le royaume d’Axoum et son port d’Adoulis.",
+      "Expliquer pourquoi Axoum était une puissance commerçante.",
+      "Citer des preuves de sa puissance : monnaie, stèles, écriture.",
+      "Expliquer le changement religieux du IVe siècle."
+    ],
+    "prerequis": [
+      "Connaître la Nubie et ses relations avec l’Égypte.",
+      "Savoir situer la mer Rouge."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Où se trouve le royaume d’Axoum ?",
+        "options": [
+          "dans la Corne de l’Afrique",
+          "en Amérique du Sud",
+          "en Europe du Nord",
+          "en Australie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sur les hauts plateaux d’Éthiopie."
+      },
+      {
+        "question": "Quel port permet à Axoum de commercer ?",
+        "options": [
+          "Adoulis",
+          "Dakar",
+          "Carthage",
+          "Alexandrie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Adoulis donne sur la mer Rouge."
+      },
+      {
+        "question": "Que frappe Axoum pour faciliter les échanges ?",
+        "options": [
+          "sa propre monnaie",
+          "des timbres",
+          "des cartes postales",
+          "des billets de banque"
+        ],
+        "correctIndex": 0,
+        "explanation": "Monnaie en or, argent et bronze."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Axoum, un royaume commerçant",
+        "introduction": [
+          "Du **Ier au VIIe siècle** après J.-C., le royaume d’**Axoum** domine les hauts plateaux de la Corne de l’Afrique, dans l’actuel nord de l’Éthiopie et de l’Érythrée. Ouvert sur la mer Rouge, il est l’un des États les plus riches et les plus puissants de son temps, comparé par certains textes à Rome, à la Perse et à la Chine."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Le port d’Adoulis et les routes du commerce",
+            "contenu": [
+              "Axoum est bâtie sur un plateau, à plus de 2 000 mètres d’altitude, où les pluies sont régulières et les récoltes abondantes (blé, orge, teff). Mais sa vraie richesse vient du commerce. Le port d’**Adoulis**, situé sur la **mer Rouge**, met le royaume en relation avec l’**Égypte**, le monde **méditerranéen**, l’**Arabie** et l’**Inde**. Les caravanes y apportent des produits de l’intérieur ; les navires les chargent et rapportent d’autres marchandises.",
+              "Axoum vend de l’**ivoire**, de l’**or**, des peaux, de la corne de rhinocéros, de l’ébène et de l’**encens**. Elle achète des tissus, du verre, du vin, de l’huile, des épices, des perles et de la soie. L’or lui-même vient de régions plus à l’intérieur, que les Axoumites obtiennent par un troc silencieux ou par des intermédiaires : ils déposent des produits au bord d’une rivière et les peuples de l’intérieur laissent de la poudre d’or en échange. Les marchands étrangers, grecs, arabes, indiens, y séjournent, ce qui fait du royaume un lieu de rencontre de civilisations. Un texte grec du Ier siècle, le « Périple de la mer Érythrée », décrit déjà Adoulis comme un grand marché d’ivoire.",
+              "On peut comparer Adoulis au **port de Dakar**, qui ouvre aujourd’hui le Sénégal et l’Afrique de l’Ouest sur l’océan Atlantique : un port donne à un pays les moyens d’exporter ses produits, d’importer ce qui lui manque et de s’enrichir par les taxes qu’il prélève."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les preuves de la puissance d’Axoum",
+            "contenu": [
+              "Plusieurs traces montrent qu’Axoum est un État puissant et organisé. Le roi frappe sa propre **monnaie**, en or, en argent et en bronze, avec son portrait et des inscriptions : c’est un signe d’indépendance et un moyen de faciliter les échanges, comme le franc CFA aujourd’hui en Afrique de l’Ouest. Les rois dressent aussi de grandes **stèles** de pierre, des obélisques monolithes dont la plus haute dépasse 30 mètres, pour marquer les tombes des souverains.",
+              "Le royaume possède enfin sa propre **écriture**, le **guèze**, qui s’écrit de gauche à droite et que l’on utilise encore dans l’Église éthiopienne. Les inscriptions royales sont gravées en guèze, en sabéen (langue d’Arabie) et en grec, ce qui montre l’ouverture du royaume sur le monde.",
+              "Le pouvoir est entre les mains du **roi des rois**, le **négus**, qui s’appuie sur des gouverneurs chargés de lever des impôts et de commander des armées. Axoum conquiert des régions voisines, étend son influence jusqu’au Yémen, de l’autre côté de la mer Rouge, et contrôle les routes qui descendent vers le Nil. Les fouilles montrent des palais à plusieurs étages, des tombes monumentales et des quartiers d’artisans, signes d’une ville importante pour son époque."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confonds pas Axoum, royaume ancien (Ier-VIIe siècle), avec l’Éthiopie moderne, qui s’en revendique l’héritière. Retiens aussi qu’Axoum est un royaume africain ouvert sur la mer, pas un pays isolé dans les montagnes.",
+            "tableau": {
+              "titre": "Preuves de la puissance d’Axoum",
+              "headers": [
+                "Indice",
+                "Ce qu’il montre"
+              ],
+              "rows": [
+                [
+                  "Monnaie en or, argent et bronze",
+                  "un pouvoir fort et indépendant, un commerce actif"
+                ],
+                [
+                  "Grandes stèles de pierre",
+                  "une organisation capable de grands travaux"
+                ],
+                [
+                  "Écriture guèze et inscriptions en trois langues",
+                  "une administration et des relations internationales"
+                ],
+                [
+                  "Port d’Adoulis",
+                  "une ouverture sur la mer Rouge et l’océan Indien"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "6h-09-axoum"
+        ]
+      },
+      {
+        "titre": "Le christianisme et le rayonnement d’Axoum",
+        "introduction": [
+          "Au IVe siècle, un événement transforme durablement le royaume : son roi change de religion."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Ezana et la conversion au christianisme",
+            "contenu": [
+              "Vers 330-340, le roi **Ezana** se convertit au **christianisme**, sous l’influence d’un jeune chrétien venu de Syrie, **Frumence**. Ezana en fait la religion officielle du royaume. Il le fait savoir sur sa monnaie : les pièces portent désormais une croix au lieu du disque et du croissant d’avant. Axoum devient ainsi l’un des premiers royaumes chrétiens du monde, avant la plupart des pays d’Europe.",
+              "Cette religion s’enracine durablement. Les moines traduisent la Bible en guèze, on construit des églises, et l’**Église éthiopienne** existe encore aujourd’hui. À Lalibela, bien plus tard, au XIIe siècle, des églises seront même taillées dans le roc, héritage de cette tradition chrétienne vieille de plus de mille ans. Les inscriptions d’Ezana et ses monuments sont des **sources** précieuses pour les historiens : on y lit son règne, ses victoires et ses croyances."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Le déclin d’Axoum",
+            "contenu": [
+              "À partir du VIIe siècle, la situation change. Les Arabes, qui se convertissent à l’islam, prennent le contrôle de la mer Rouge, et le commerce d’Axoum décline. Le climat devient plus sec, les sols s’épuisent et les rois déplacent la capitale vers le sud. Le royaume perd peu à peu sa puissance, mais son héritage reste vivant : la tradition chrétienne, l’écriture guèze et la mémoire d’un grand royaume africain.",
+              "Pour l’élève d’aujourd’hui, Axoum rappelle que l’Afrique a connu très tôt des États organisés, des villes, des monnaies et des écritures. Comme les royaumes du Sénégal étudiés plus tard, par exemple le Tékrour ou le Jolof, Axoum a fondé sa puissance sur le contrôle des routes commerciales et sur un souverain respecté."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer la durée d’un royaume",
+                "enonce": "Axoum existe du Ier au VIIe siècle après J.-C. Combien de siècles et environ combien d’années cela fait-il ?",
+                "etapes": [
+                  "Du Ier au VIIe siècle, il y a sept siècles : $7 - 1 + 1 = 7$.",
+                  "Sept siècles font environ $7 \\times 100 = 700$ ans, ou environ 600 ans si l’on compte de l’an 100 à l’an 700."
+                ],
+                "conclusion": "Le royaume d’Axoum dure plusieurs siècles, de l’ordre de 600 à 700 ans."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Les partenaires d’Axoum",
+        "enonce": "Avec quelles régions commerçait le royaume d’Axoum grâce au port d’Adoulis ?",
+        "corrige_etapes": [
+          "Avec l’Égypte et le monde méditerranéen, par la mer Rouge et le Nil.",
+          "Avec l’Arabie, d’où venaient l’encens et les épices, et avec l’Inde, d’où venaient la soie et les perles.",
+          "Axoum y vendait surtout de l’ivoire, de l’or et des peaux."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Preuves de puissance",
+        "enonce": "Cite trois éléments qui prouvent qu’Axoum était un État puissant et organisé.",
+        "corrige_etapes": [
+          "Il frappait sa propre monnaie en or, en argent et en bronze, ce qui suppose un pouvoir fort.",
+          "Il élevait de grandes stèles sculptées, ce qui demande une organisation et beaucoup de main-d’œuvre.",
+          "Il utilisait sa propre écriture, le guèze, pour ses inscriptions royales et son administration."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Le changement religieux",
+        "enonce": "Quel changement religieux majeur a lieu au IVe siècle sous Ezana ?",
+        "corrige_etapes": [
+          "Le roi Ezana se convertit au christianisme vers 330-340, sous l’influence de Frumence.",
+          "Il en fait la religion officielle du royaume et fait changer les symboles de sa monnaie.",
+          "Cette religion s’enracine et donne naissance à l’Église éthiopienne, qui existe encore aujourd’hui."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Durée et importance d’un port",
+        "enonce": "Le royaume d’Axoum (Ier-VIIe siècle) commerce par le port d’Adoulis et frappe sa propre monnaie. 1) Calcule la durée de ce royaume en siècles, puis en années. 2) Pourquoi un port est-il important pour un royaume commerçant ? 3) Aujourd’hui, le Sénégal utilise le franc CFA, monnaie commune de plusieurs pays d’Afrique de l’Ouest. Donne un avantage d’avoir une monnaie reconnue pour commercer.",
+        "corrige_etapes": [
+          "1) Du Ier au VIIe siècle, cela fait 7 siècles, soit environ 700 ans (environ 600 ans si l’on compte de l’an 100 à l’an 700).",
+          "2) Un port permet d’exporter les produits, d’importer ceux qui manquent, et de prélever des taxes qui enrichissent le royaume.",
+          "3) Une monnaie reconnue évite de changer ou de troquer à chaque échange, ce qui simplifie les paiements entre pays et inspire confiance aux marchands."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Comparer deux ports",
+        "enonce": "Compare le port d’Adoulis, au temps d’Axoum, et le port de Dakar aujourd’hui : donne deux ressemblances et une différence.",
+        "corrige_etapes": [
+          "Première ressemblance : les deux sont des portes ouvertes sur l’extérieur, qui permettent d’exporter et d’importer des marchandises.",
+          "Deuxième ressemblance : les deux enrichissent leur pays grâce aux échanges et aux taxes.",
+          "Différence : Adoulis ouvre sur la mer Rouge et l’océan Indien, Dakar sur l’océan Atlantique ; Adoulis transportait de l’ivoire et de l’encens, Dakar des conteneurs, des produits agricoles et du pétrole."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : le royaume d’Axoum",
+        "enonce": "Sujet : a) Situe le royaume d’Axoum et donne ses dates. b) Quel port lui permet de commercer et avec qui ? c) Cite deux preuves de sa puissance. d) Que se passe-t-il au IVe siècle sous le roi Ezana ? e) Pourquoi Axoum décline-t-il à partir du VIIe siècle ?",
+        "corrige_etapes": [
+          "a) Axoum se trouve dans la Corne de l’Afrique, sur les hauts plateaux d’Éthiopie, du Ier au VIIe siècle.",
+          "b) Le port d’Adoulis, sur la mer Rouge, l’ouvre à l’Égypte, à l’Arabie, à l’Inde et à la Méditerranée.",
+          "c) Sa monnaie en or, en argent et en bronze, ses grandes stèles, son écriture guèze.",
+          "d) Ezana adopte le christianisme comme religion officielle.",
+          "e) Les Arabes dominent la mer Rouge, le commerce diminue et le climat devient plus sec."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Axoum existe du :",
+        "options": [
+          "Ier au VIIe siècle ap. J.-C.",
+          "Xe au XIVe siècle",
+          "Ier au VIIe siècle av. J.-C.",
+          "XVe au XVIIIe siècle"
+        ],
+        "correctIndex": 0,
+        "explanation": "Royaume de l’Antiquité tardive."
+      },
+      {
+        "question": "Adoulis est :",
+        "options": [
+          "un port de la mer Rouge",
+          "une montagne",
+          "un désert",
+          "un roi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Porte d’Axoum sur le commerce."
+      },
+      {
+        "question": "Le guèze est :",
+        "options": [
+          "l’écriture d’Axoum",
+          "un dieu",
+          "une monnaie",
+          "un fleuve"
+        ],
+        "correctIndex": 0,
+        "explanation": "Encore utilisée dans l’Église éthiopienne."
+      },
+      {
+        "question": "Ezana adopte :",
+        "options": [
+          "le christianisme",
+          "l’islam",
+          "le bouddhisme",
+          "le judaïsme"
+        ],
+        "correctIndex": 0,
+        "explanation": "Au IVe siècle."
+      },
+      {
+        "question": "Axoum vend surtout :",
+        "options": [
+          "de l’ivoire et de l’or",
+          "du pétrole",
+          "des voitures",
+          "du coton uniquement"
+        ],
+        "correctIndex": 0,
+        "explanation": "Produits d’Afrique intérieure."
+      },
+      {
+        "question": "Une stèle est :",
+        "options": [
+          "un grand monument de pierre dressé",
+          "un bateau",
+          "une pièce",
+          "un texte"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle marque les tombes royales."
+      },
+      {
+        "question": "La monnaie d’Axoum est en :",
+        "options": [
+          "or, argent et bronze",
+          "papier",
+          "plastique",
+          "verre"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle est frappée au nom du roi."
+      },
+      {
+        "question": "Axoum est située :",
+        "options": [
+          "dans la Corne de l’Afrique",
+          "en Afrique de l’Ouest",
+          "en Asie centrale",
+          "en Amérique"
+        ],
+        "correctIndex": 0,
+        "explanation": "Actuelle Éthiopie."
+      },
+      {
+        "question": "Les inscriptions d’Axoum sont gravées en :",
+        "options": [
+          "guèze, sabéen et grec",
+          "latin seulement",
+          "wolof",
+          "français"
+        ],
+        "correctIndex": 0,
+        "explanation": "Trois langues."
+      },
+      {
+        "question": "Le déclin d’Axoum commence au :",
+        "options": [
+          "VIIe siècle",
+          "IIe siècle",
+          "XIXe siècle",
+          "Ier siècle"
+        ],
+        "correctIndex": 0,
+        "explanation": "Avec la perte de la mer Rouge."
+      },
+      {
+        "question": "Au Sénégal, une monnaie commune est :",
+        "options": [
+          "le franc CFA",
+          "le dollar",
+          "l’euro seulement",
+          "le dinar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle est partagée par plusieurs pays."
+      }
+    ],
+    "fiche_memo": [
+      "Axoum : royaume de la Corne de l’Afrique, du Ier au VIIe siècle.",
+      "Port d’Adoulis : commerce avec l’Égypte, l’Arabie, l’Inde et la Méditerranée.",
+      "Produits : ivoire, or, encens, peaux contre tissus, verre, épices.",
+      "Preuves de puissance : monnaie, stèles, écriture guèze.",
+      "IVe siècle : Ezana adopte le christianisme.",
+      "Déclin dès le VIIe siècle avec la perte de la mer Rouge."
+    ],
+    "lexique": [
+      {
+        "terme": "Axoum",
+        "definition": "Royaume antique de la Corne de l’Afrique."
+      },
+      {
+        "terme": "Adoulis",
+        "definition": "Port d’Axoum sur la mer Rouge."
+      },
+      {
+        "terme": "Stèle",
+        "definition": "Grand bloc de pierre dressé."
+      },
+      {
+        "terme": "Guèze",
+        "definition": "Langue et écriture d’Axoum."
+      },
+      {
+        "terme": "Monnaie",
+        "definition": "Pièce frappée par un État pour les échanges."
+      },
+      {
+        "terme": "Conversion",
+        "definition": "Changement de religion."
+      },
+      {
+        "terme": "Encens",
+        "definition": "Résine parfumée que l’on brûle."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Date",
+        "front": "Quand existe le royaume d’Axoum ?",
+        "back": "Du Ier au VIIe siècle ap. J.-C."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’Adoulis ?",
+        "back": "Le port d’Axoum sur la mer Rouge."
+      },
+      {
+        "tag": "Liste",
+        "front": "Trois preuves de puissance ?",
+        "back": "Monnaie, stèles, écriture guèze."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que le guèze ?",
+        "back": "L’écriture et la langue d’Axoum."
+      },
+      {
+        "tag": "Date",
+        "front": "Que fait Ezana au IVe siècle ?",
+        "back": "Il adopte le christianisme."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Pourquoi un port est-il utile ?",
+        "back": "Pour exporter, importer et prélever des taxes."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Les civilisations antiques africaines",
+    "resume_court": "Découvrir le royaume d’Axoum, grande puissance commerçante de la mer Rouge entre le Ier et le VIIe siècle : le port d’Adoulis, la monnaie, les stèles, l’écriture guèze et la conversion du roi Ezana au christianisme.",
+    "schemas": [
+      {
+        "id": "6h-09-axoum",
+        "titre": "Axoum et les routes de la mer Rouge",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Le royaume d’Axoum : routes commerciales du port d’Adoulis vers l’Égypte, l’Arabie, l’Inde et la Méditerranée ; exportations (ivoire, or, encens) et importations ; puissance d’Axoum (monnaie, stèles, écriture guèze) et conversion du roi Ezana au christianisme au IVe siècle\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Axoum : une puissance de la mer Rouge (Ier – VIIe siècle)</text>\n  <rect x=\"290\" y=\"90\" width=\"140\" height=\"54\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Axoum</text><text x=\"360\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">capitale, hauts plateaux</text>\n  <rect x=\"290\" y=\"190\" width=\"140\" height=\"44\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Adoulis</text><text x=\"360\" y=\"225\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">port sur la mer Rouge</text>\n  <line x1=\"360\" y1=\"144\" x2=\"360\" y2=\"190\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <rect x=\"20\" y=\"60\" width=\"170\" height=\"50\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"105\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Égypte et Méditerranée</text><text x=\"105\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">verre, vin, tissus</text>\n  <rect x=\"20\" y=\"190\" width=\"170\" height=\"50\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"105\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Arabie</text><text x=\"105\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">encens, épices</text>\n  <rect x=\"530\" y=\"60\" width=\"170\" height=\"50\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"615\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Inde</text><text x=\"615\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">soie, perles, coton</text>\n  <rect x=\"530\" y=\"190\" width=\"170\" height=\"50\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"615\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Vend : ivoire, or</text><text x=\"615\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">peaux, ébène</text>\n  <line x1=\"190\" y1=\"85\" x2=\"290\" y2=\"115\" stroke=\"#0F172A\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/>\n  <line x1=\"190\" y1=\"215\" x2=\"290\" y2=\"212\" stroke=\"#0F172A\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/>\n  <line x1=\"430\" y1=\"115\" x2=\"530\" y2=\"85\" stroke=\"#0F172A\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/>\n  <line x1=\"430\" y1=\"212\" x2=\"530\" y2=\"215\" stroke=\"#0F172A\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/>\n  <text x=\"360\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Preuves de puissance : monnaie en or, argent et bronze ; stèles ; écriture guèze</text>\n  <text x=\"360\" y=\"286\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">IVe siècle : le roi Ezana adopte le christianisme</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Le port d’Adoulis relie Axoum à l’Égypte, à l’Arabie et à l’Inde."
+          },
+          {
+            "num": 2,
+            "label": "Axoum exporte ivoire, or et encens, et importe tissus, verre et épices."
+          },
+          {
+            "num": 3,
+            "label": "Monnaie, stèles et écriture guèze montrent la puissance du royaume."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-hist-10-relations-afrique",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 10,
+    "titre_chapitre": "Relations entre l’Afrique du Nord-Est et l’Afrique intérieure",
+    "duree_heures": 4,
+    "objectifs_pedagogiques": [
+      "Montrer que le Sahara n’est pas une barrière totale.",
+      "Citer des produits et des techniques qui circulent.",
+      "Expliquer le rôle du dromadaire dans les échanges.",
+      "Distinguer les faits prouvés des hypothèses."
+    ],
+    "prerequis": [
+      "Connaître l’Égypte, la Nubie et Axoum.",
+      "Savoir calculer avec des multiplications."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel animal permet de traverser le Sahara ?",
+        "options": [
+          "le dromadaire",
+          "le cheval seulement",
+          "le cochon",
+          "la poule"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il supporte la chaleur et la soif."
+      },
+      {
+        "question": "Que transporte une caravane ?",
+        "options": [
+          "du sel, de l’or, des tissus",
+          "des voitures",
+          "des machines",
+          "du pétrole"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ce sont des marchandises précieuses."
+      },
+      {
+        "question": "Un fait prouvé par l’archéologie est :",
+        "options": [
+          "une certitude appuyée par des objets",
+          "une rumeur",
+          "une légende",
+          "une opinion"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il se fonde sur des traces matérielles."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Des routes entre le Nil, le Sahara et l’Afrique de l’Ouest",
+        "introduction": [
+          "On imagine parfois le Sahara comme un mur de sable qui aurait séparé l’Afrique du Nord et l’Afrique noire. Les historiens et les archéologues montrent le contraire : malgré la **désertification** progressive, des routes ont toujours relié l’Égypte, la Nubie et l’Éthiopie au reste du continent."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Un désert traversé par des routes",
+            "contenu": [
+              "Nous avons vu que le Sahara était vert il y a 9 000 ans, puis qu’il s’est asséché. Les populations ont alors migré vers le sud, vers le Sahel, le Nil, le Niger et le fleuve Sénégal. Mais les contacts n’ont pas disparu. Le désert est jalonné d’**oasis**, des points d’eau où l’on peut s’arrêter, et de **pistes** suivies par des éleveurs, des chasseurs et des marchands. La **vallée du Nil** constitue une autre grande route, du delta jusqu’au cœur de l’Afrique.",
+              "Ces voies permettent la circulation de trois choses : les **hommes** (éleveurs qui cherchent des pâturages, marchands, artisans), les **marchandises** et les **techniques**. Des peintures rupestres du Sahara montrent déjà des scènes de bétail et de chars, et des poteries très proches ont été trouvées à des milliers de kilomètres les unes des autres.",
+              "Dans la partie occidentale, le **fleuve Sénégal** joue le même rôle que le Nil à l’est : il offre de l’eau, des terres fertiles et une voie de circulation entre le Sahara et la côte. Saint-Louis, Podor, Matam et Bakel sont aujourd’hui encore des villes de bord de fleuve, héritières de routes très anciennes. Ces axes mettent en contact des éleveurs du désert, des cultivateurs de la vallée et des pêcheurs de l’océan."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Le dromadaire et les caravanes",
+            "contenu": [
+              "Pendant longtemps, les hommes traversent le Sahara à pied ou avec des ânes et des chevaux, ce qui limite beaucoup les charges. Le **dromadaire**, importé d’Asie, apparaît dans le Sahara vers le début de notre ère et s’y répand surtout entre le IIe et le IVe siècle. Il supporte la chaleur, peut rester plusieurs jours sans boire et porte jusqu’à 150 kg. Avec lui naissent les grandes **caravanes**, qui relient l’Afrique du Nord, la vallée du Nil et l’Afrique de l’Ouest.",
+              "On y échange le **sel** du Sahara, indispensable à la conservation des aliments, contre l’**or** de l’Afrique de l’Ouest, notamment celui des mines du Bambouk et de la Falémé, dans l’actuel Sénégal oriental. Les caravanes transportent aussi de l’ivoire, des tissus, des objets de cuivre, des perles, des peaux et des noix de kola. Les villes d’escale, comme les oasis, s’enrichissent grâce à ce commerce. Ce commerce ne s’arrête pas à la fin de l’Antiquité : il se poursuit et s’amplifie au Moyen Âge, quand naissent les grands royaumes du Sahel."
+            ],
+            "attention": "Méthode et pièges fréquents : ne dis pas que le Sahara « coupe » l’Afrique en deux. Il ralentit les échanges, mais ne les arrête jamais. Ne confonds pas le dromadaire, une seule bosse, adapté au désert, avec le chameau de Bactriane à deux bosses, d’Asie centrale.",
+            "tableau": {
+              "titre": "Ce qui circule entre le Nord-Est et l’intérieur",
+              "headers": [
+                "Type",
+                "Exemples",
+                "Moyens"
+              ],
+              "rows": [
+                [
+                  "Marchandises",
+                  "or, ivoire, sel, tissus, cuivre, perles",
+                  "caravanes de dromadaires, bateaux sur le Nil"
+                ],
+                [
+                  "Hommes",
+                  "éleveurs, marchands, artisans, groupes qui migrent",
+                  "pistes, oasis, vallée du Nil"
+                ],
+                [
+                  "Techniques",
+                  "travail du fer, agriculture, poterie",
+                  "contacts entre artisans et commerçants"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "6h-10-echanges"
+        ]
+      },
+      {
+        "titre": "Techniques, parentés et prudence historique",
+        "introduction": [
+          "Les échanges ne transportent pas seulement des marchandises : ils transmettent des idées et des savoir-faire. Mais les historiens doivent toujours distinguer ce qui est prouvé de ce qui reste discuté."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "La diffusion de la métallurgie du fer",
+            "contenu": [
+              "Le fer est travaillé très tôt à **Méroé**, au Soudan, et dans la culture de **Nok**, au Nigeria, qui produit des statues de terre cuite et des outils de fer entre 500 avant J.-C. et 200 après J.-C. Les spécialistes discutent encore pour savoir si cette technique s’est diffusée à partir d’un seul centre ou si plusieurs peuples l’ont découverte séparément. Ce qui est certain, c’est que le fer se répand en Afrique centrale, orientale et occidentale, et qu’il change la vie des paysans : avec des haches de fer, on défriche la forêt ; avec des houes de fer, on cultive des sols plus durs.",
+              "Au Sénégal, des sites de la protohistoire ont livré des outils de fer et des traces de fonte. Des forgerons, détenteurs d’un savoir ancien, y occupent encore aujourd’hui une place particulière dans la société. L’arrivée du fer accompagne l’augmentation de la population et l’apparition de chefferies et de royaumes."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Faits attestés et hypothèses discutées",
+            "contenu": [
+              "Certains chercheurs, comme Cheikh Anta Diop, ont soutenu que de nombreux peuples d’Afrique de l’Ouest viennent de la vallée du Nil et ont gardé des traditions communes (royauté sacrée, totems, techniques agricoles). D’autres historiens jugent ces liens encore difficiles à démontrer. Le travail de l’historien consiste à séparer ce qui est **attesté** par des sources, comme des objets, des textes ou des fouilles, de ce qui reste une **hypothèse**.",
+              "Un **fait attesté** est, par exemple, la présence de poteries semblables dans plusieurs régions, ou la découverte de hauts-fourneaux à Méroé. Une **hypothèse** est une explication proposée, comme l’idée qu’un peuple en a transmis la technique à un autre. Pour la confirmer, il faut de nouvelles découvertes, des datations et des comparaisons.",
+              "Cette prudence est une règle de la méthode historique. Elle s’applique aussi à nos propres traditions : un récit de griot peut contenir des faits réels, mais il faut le confronter à des fouilles, à des textes écrits par des voyageurs ou à d’autres traditions orales. C’est ce croisement des sources qui permet de se rapprocher de la vérité."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer la charge et la distance d’une caravane",
+                "enonce": "Une caravane compte 30 dromadaires qui portent chacun 120 kg de sel. Elle parcourt 25 km par jour pendant 40 jours (valeurs choisies pour l’exercice). Quelle masse de sel transporte-t-elle et quelle distance parcourt-elle ?",
+                "etapes": [
+                  "Masse totale : $30 \\times 120 = 3\\,600$ kg.",
+                  "Distance : $25 \\times 40 = 1\\,000$ km."
+                ],
+                "conclusion": "La caravane transporte 3 600 kg de sel sur 1 000 km, soit 3,6 tonnes."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Produits échangés",
+        "enonce": "Cite trois produits qui circulaient entre l’Afrique intérieure et le Nord-Est africain.",
+        "corrige_etapes": [
+          "L’or, qui vient surtout des mines d’Afrique de l’Ouest, comme celles du Bambouk et de la Falémé.",
+          "L’ivoire, les peaux et les perles, produits de l’Afrique intérieure.",
+          "Le sel du Sahara et les tissus, qui circulent dans l’autre sens."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Utilité du fer",
+        "enonce": "Pourquoi l’arrivée des outils en fer (haches, houes) a-t-elle aidé les populations africaines ?",
+        "corrige_etapes": [
+          "Le fer est plus dur et plus résistant que la pierre ou le bois.",
+          "Les haches de fer permettent de défricher plus vite et les houes de fer de cultiver des sols plus durs, donc de produire davantage de nourriture.",
+          "Mieux nourries, les populations augmentent, et le fer fournit aussi des armes plus efficaces."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Le Sahara, pas une barrière",
+        "enonce": "Explique en deux phrases pourquoi le Sahara n’a jamais été une barrière totale.",
+        "corrige_etapes": [
+          "Le désert comporte des oasis et des pistes que les hommes empruntent depuis la préhistoire, et la vallée du Nil offre une autre route.",
+          "Avec le dromadaire, les caravanes transportent de lourdes charges sur de très longues distances, ce qui relie l’Afrique du Nord à l’Afrique de l’Ouest."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Une caravane du sel",
+        "enonce": "Une caravane transporte du sel du Sahara vers l’Afrique de l’Ouest, où elle l’échange contre de l’or. Elle compte 30 dromadaires, chacun portant 120 kg de sel, et parcourt 25 km par jour pendant 40 jours (valeurs choisies pour l’exercice). 1) Calcule la masse totale de sel transportée. 2) Calcule la distance parcourue. 3) Pourquoi le dromadaire a-t-il accéléré les échanges ?",
+        "corrige_etapes": [
+          "1) Masse totale : $30 \\times 120 = 3\\,600$ kg, soit 3,6 tonnes.",
+          "2) Distance : $25 \\times 40 = 1\\,000$ km.",
+          "3) Le dromadaire résiste à la chaleur et à la soif et porte de lourdes charges : les caravanes peuvent être plus grandes et plus régulières."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Fait ou hypothèse ?",
+        "enonce": "Classe chaque phrase en « fait attesté » ou « hypothèse » : a) Des hauts-fourneaux ont été retrouvés à Méroé. b) Le fer aurait été transmis de Méroé à toute l’Afrique de l’Ouest. c) Le dromadaire est utilisé dans le Sahara dès le IVe siècle. d) Les peuples d’Afrique de l’Ouest viennent tous de la vallée du Nil.",
+        "corrige_etapes": [
+          "a) Fait attesté : on a retrouvé les hauts-fourneaux eux-mêmes.",
+          "b) Hypothèse : on ne sait pas si le fer a été transmis ou découvert séparément.",
+          "c) Fait attesté : des os, des gravures et des textes le montrent.",
+          "d) Hypothèse : elle est discutée et demande d’autres preuves."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : le Sahara, un trait d’union",
+        "enonce": "Sujet : a) Explique pourquoi on dit que le Sahara relie l’Afrique au lieu de la séparer. b) Quels rôles jouent la vallée du Nil et les oasis ? c) Cite deux techniques qui se diffusent. d) Une caravane compte 20 dromadaires portant 150 kg chacun : quelle charge totale transporte-t-elle ?",
+        "corrige_etapes": [
+          "a) Des routes, des oasis et la vallée du Nil permettent des échanges d’hommes, de marchandises et de techniques entre le Nord-Est et l’Afrique de l’Ouest.",
+          "b) Le Nil est une route navigable ; les oasis offrent de l’eau et des escales aux caravanes.",
+          "c) La métallurgie du fer et certaines pratiques agricoles et artistiques.",
+          "d) $20 \\times 150 = 3\\,000$ kg, soit 3 tonnes."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Une oasis est :",
+        "options": [
+          "un point d’eau dans le désert",
+          "une montagne",
+          "une ville du nord",
+          "un animal"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle sert d’escale."
+      },
+      {
+        "question": "Le dromadaire apparaît dans le Sahara :",
+        "options": [
+          "vers le début de notre ère",
+          "il y a 100 000 ans",
+          "au XXe siècle",
+          "avant la préhistoire"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il se répand ensuite."
+      },
+      {
+        "question": "Le sel est échangé contre :",
+        "options": [
+          "de l’or",
+          "du pétrole",
+          "des téléphones",
+          "des voitures"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le sel est précieux au Sahel."
+      },
+      {
+        "question": "La culture de Nok se trouve :",
+        "options": [
+          "au Nigeria",
+          "en Égypte",
+          "en Tunisie",
+          "en Éthiopie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle travaille le fer."
+      },
+      {
+        "question": "Méroé est célèbre pour :",
+        "options": [
+          "le fer",
+          "l’or du Bambouk",
+          "le pétrole",
+          "la soie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Hauts-fourneaux au Soudan."
+      },
+      {
+        "question": "Un fait attesté repose sur :",
+        "options": [
+          "des sources et des objets",
+          "une rumeur",
+          "une opinion",
+          "un rêve"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il peut être vérifié."
+      },
+      {
+        "question": "Une hypothèse est :",
+        "options": [
+          "une explication à vérifier",
+          "une certitude absolue",
+          "une date",
+          "une carte"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle reste discutée."
+      },
+      {
+        "question": "L’or du Sénégal oriental vient de :",
+        "options": [
+          "la Falémé et du Bambouk",
+          "du Saloum",
+          "de Gorée",
+          "du Cap-Vert"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mines anciennes."
+      },
+      {
+        "question": "Une caravane est :",
+        "options": [
+          "un groupe de marchands avec leurs animaux",
+          "un navire",
+          "un avion",
+          "un village"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle traverse le désert."
+      },
+      {
+        "question": "La vallée du Nil est :",
+        "options": [
+          "une grande route naturelle",
+          "un obstacle infranchissable",
+          "un désert sans eau",
+          "une montagne"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle relie le delta à l’intérieur."
+      },
+      {
+        "question": "Le fer sert à fabriquer :",
+        "options": [
+          "des houes et des haches",
+          "du papier",
+          "du verre",
+          "des tissus"
+        ],
+        "correctIndex": 0,
+        "explanation": "Outils agricoles et armes."
+      }
+    ],
+    "fiche_memo": [
+      "Le Sahara a toujours été traversé : oasis, pistes, vallée du Nil.",
+      "Trois flux : hommes, marchandises, techniques.",
+      "Dromadaire et caravanes : sel contre or, ivoire, tissus.",
+      "Métallurgie du fer : Méroé et Nok ; elle change l’agriculture et la guerre.",
+      "Les mines d’or du Bambouk et de la Falémé sont au Sénégal oriental.",
+      "Toujours distinguer faits attestés et hypothèses."
+    ],
+    "lexique": [
+      {
+        "terme": "Oasis",
+        "definition": "Point d’eau avec végétation dans le désert."
+      },
+      {
+        "terme": "Caravane",
+        "definition": "Groupe de marchands voyageant avec des animaux."
+      },
+      {
+        "terme": "Désertification",
+        "definition": "Extension progressive du désert."
+      },
+      {
+        "terme": "Sahel",
+        "definition": "Bande de terres entre le Sahara et la savane."
+      },
+      {
+        "terme": "Hypothèse",
+        "definition": "Explication proposée mais pas encore prouvée."
+      },
+      {
+        "terme": "Fait attesté",
+        "definition": "Fait confirmé par des sources."
+      },
+      {
+        "terme": "Dromadaire",
+        "definition": "Animal à une bosse adapté au désert."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’une oasis ?",
+        "back": "Un point d’eau dans le désert."
+      },
+      {
+        "tag": "Liste",
+        "front": "Trois choses qui circulent ?",
+        "back": "Hommes, marchandises, techniques."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Pourquoi le dromadaire est-il utile ?",
+        "back": "Il porte de lourdes charges sur de longues distances."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’une hypothèse ?",
+        "back": "Une explication à vérifier."
+      },
+      {
+        "tag": "Liste",
+        "front": "Deux centres du fer ?",
+        "back": "Méroé et Nok."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Que s’échange-t-il contre de l’or ?",
+        "back": "Du sel, des tissus, du cuivre."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Les civilisations antiques africaines",
+    "resume_court": "Comprendre que le Sahara n’a jamais coupé l’Afrique en deux : la vallée du Nil, les oasis et les pistes caravanières ont permis la circulation des hommes, des marchandises et des techniques comme la métallurgie du fer.",
+    "schemas": [
+      {
+        "id": "6h-10-echanges",
+        "titre": "Les échanges entre le Nord-Est et l’Afrique de l’Ouest",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Voies d’échanges entre l’Afrique du Nord-Est et l’Afrique intérieure : la vallée du Nil, les pistes caravanières du Sahara avec le dromadaire, et la diffusion du fer entre Nok, Méroé et l’Afrique de l’Ouest ; trois flux : marchandises, hommes, techniques\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le Sahara et le Nil : des liens, pas une barrière</text>\n  <rect x=\"20\" y=\"50\" width=\"190\" height=\"62\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"115\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Afrique du Nord-Est</text><text x=\"115\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Égypte, Nubie, Éthiopie</text>\n  <rect x=\"510\" y=\"50\" width=\"190\" height=\"62\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"605\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Afrique de l’Ouest</text><text x=\"605\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Sahel, fleuve Sénégal</text>\n  <rect x=\"250\" y=\"50\" width=\"220\" height=\"62\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Sahara</text><text x=\"360\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">oasis, pistes, dromadaires</text>\n  <line x1=\"212\" y1=\"81\" x2=\"234\" y2=\"81\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"234,73 248,81 234,89\" fill=\"#0F172A\"/><line x1=\"472\" y1=\"81\" x2=\"494\" y2=\"81\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"494,73 508,81 494,89\" fill=\"#0F172A\"/>\n  <rect x=\"20\" y=\"140\" width=\"215\" height=\"130\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"127\" y=\"162\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Marchandises</text><text x=\"127\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">or, ivoire, sel</text><text x=\"127\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">tissus, cuivre, perles</text><text x=\"127\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">peaux, ébène</text><text x=\"127\" y=\"245\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">du sel contre de l’or</text>\n  <rect x=\"250\" y=\"140\" width=\"220\" height=\"130\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"162\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Hommes</text><text x=\"360\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">éleveurs, marchands</text><text x=\"360\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">migrations vers le sud</text><text x=\"360\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">quand le Sahara s’assèche</text>\n  <rect x=\"485\" y=\"140\" width=\"215\" height=\"130\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"592\" y=\"162\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Techniques</text><text x=\"592\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">métallurgie du fer</text><text x=\"592\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Nok et Méroé</text><text x=\"592\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">agriculture, poterie</text><text x=\"592\" y=\"245\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">faits ou hypothèses ?</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Le Sahara est traversé par des pistes et des oasis."
+          },
+          {
+            "num": 2,
+            "label": "Trois choses circulent : des marchandises, des hommes et des techniques."
+          },
+          {
+            "num": 3,
+            "label": "Les historiens distinguent les faits attestés des hypothèses."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-hist-11-carthage",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 11,
+    "titre_chapitre": "La civilisation carthaginoise",
+    "duree_heures": 4,
+    "objectifs_pedagogiques": [
+      "Situer Carthage et expliquer son origine phénicienne.",
+      "Décrire son organisation politique et sa puissance maritime.",
+      "Résumer les trois guerres puniques et le rôle d’Hannibal.",
+      "Expliquer ce qui devient Carthage après 146 avant J.-C."
+    ],
+    "prerequis": [
+      "Connaître les grandes périodes de l’Antiquité.",
+      "Savoir calculer une durée avant J.-C."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Dans quel pays actuel se trouve Carthage ?",
+        "options": [
+          "la Tunisie",
+          "le Sénégal",
+          "la Chine",
+          "le Brésil"
+        ],
+        "correctIndex": 0,
+        "explanation": "Près de la ville de Tunis."
+      },
+      {
+        "question": "Qui est Hannibal ?",
+        "options": [
+          "un général carthaginois",
+          "un empereur romain",
+          "un pharaon",
+          "un dieu"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il attaque Rome en passant par les Alpes."
+      },
+      {
+        "question": "Quelle ville détruit Carthage en 146 avant J.-C. ?",
+        "options": [
+          "Rome",
+          "Athènes",
+          "Axoum",
+          "Memphis"
+        ],
+        "correctIndex": 0,
+        "explanation": "À l’issue des guerres puniques."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Carthage, puissance de la Méditerranée",
+        "introduction": [
+          "Au nord de l’Afrique, sur le golfe de Tunis, une cité commerçante devient pendant six siècles l’une des plus puissantes de la Méditerranée. **Carthage** est africaine par sa position, phénicienne par ses origines et rivale de Rome par son destin."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Une fondation phénicienne",
+            "contenu": [
+              "Les **Phéniciens** sont des navigateurs et des marchands venus de la côte du Liban actuel, de villes comme Tyr et Sidon. Dès le IXe siècle avant J.-C., ils fondent des **comptoirs**, c’est-à-dire des ports d’escale, tout autour de la Méditerranée. Selon la tradition, c’est vers **814 avant J.-C.** que la princesse **Élissa**, appelée **Didon** par les Romains, quitte Tyr avec ses fidèles et fonde une ville nouvelle sur la côte de l’actuelle **Tunisie**. Son nom, **Qart Hadasht**, signifie « la ville nouvelle » ; les Romains en feront « Carthage ».",
+              "La légende raconte que Didon obtint de la terre « autant qu’une peau de bœuf pouvait en couvrir » : elle découpa la peau en fines lanières et encercla une colline, la **Byrsa**. Même si ce récit est une légende, l’archéologie confirme la présence de colons phéniciens sur ce site dès la fin du IXe siècle avant J.-C."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Une république marchande et maritime",
+            "contenu": [
+              "Carthage est une **république**, c’est-à-dire une ville sans roi. Elle est dirigée par deux magistrats élus pour un an, les **suffètes**, et par un **Sénat** formé de riches armateurs et négociants. Le peuple vote aussi sur certaines décisions. Pour se défendre, la cité paie surtout des **mercenaires**, des soldats étrangers engagés, car ses citoyens préfèrent le commerce. Elle domine la mer grâce à sa **flotte** et possède deux ports : un **port militaire** de forme ronde, pouvant abriter plus de 200 navires, et un **port de commerce** rectangulaire.",
+              "Les marchands carthaginois vendent du **blé**, de l’**huile d’olive**, du **vin**, de la **pourpre** (une teinture rouge très chère), des poteries et des objets en métal. Ils achètent l’étain, l’argent d’Espagne, l’or d’Afrique et l’ivoire. Leur réseau de **comptoirs** s’étend de la Libye à l’Espagne, en passant par la Sicile, la Sardaigne et la côte atlantique du Maroc.",
+              "Vers 500 avant J.-C., le navigateur **Hannon** quitte Carthage avec une soixantaine de bateaux pour explorer la côte atlantique de l’Afrique et y fonder des comptoirs. Son récit, le **périple d’Hannon**, a été conservé en grec. Les historiens discutent jusqu’où il est allé : certains pensent qu’il a atteint les côtes de l’actuel **Sénégal**, vers le Cap-Vert, près de Dakar, d’autres le font s’arrêter plus au nord, au Maroc, ou plus au sud, en Guinée ou au Cameroun. L’incertitude vient du récit lui-même, qui est court et imprécis."
+            ],
+            "attention": "Méthode et pièges fréquents : « punique » vient du latin « Poeni », qui désigne les Phéniciens ; les guerres puniques sont donc les guerres contre Carthage. Ne confonds pas Carthage (Tunisie) avec Alexandrie (Égypte) ou Axoum (Éthiopie), et n’oublie pas que le périple d’Hannon est un récit dont l’itinéraire exact reste discuté.",
+            "tableau": {
+              "titre": "L’organisation de Carthage",
+              "headers": [
+                "Élément",
+                "Description",
+                "Rôle"
+              ],
+              "rows": [
+                [
+                  "Suffètes",
+                  "deux magistrats élus pour un an",
+                  "dirigent la cité et rendent la justice"
+                ],
+                [
+                  "Sénat",
+                  "riches armateurs et négociants",
+                  "prend les grandes décisions"
+                ],
+                [
+                  "Armée",
+                  "mercenaires payés",
+                  "défend la ville et ses comptoirs"
+                ],
+                [
+                  "Flotte et ports",
+                  "port militaire rond, port de commerce",
+                  "assure la puissance maritime"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "6h-11-carthage"
+        ]
+      },
+      {
+        "titre": "Les guerres puniques et la fin de Carthage",
+        "introduction": [
+          "Au IIIe siècle avant J.-C., Rome et Carthage se disputent le contrôle de la Méditerranée occidentale. Leur rivalité dure plus d’un siècle."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Trois guerres entre Rome et Carthage",
+            "contenu": [
+              "La **première guerre punique** (264-241 avant J.-C.) a pour enjeu la **Sicile**. Rome, qui n’avait pas de flotte, en construit une et finit par vaincre : Carthage perd la Sicile et doit payer une lourde indemnité. La **deuxième guerre punique** (218-201) est la plus célèbre : le général carthaginois **Hannibal** traverse l’Espagne, les Pyrénées et les **Alpes** avec une armée et des éléphants, et bat les Romains à **Cannes** en 216. Mais il ne parvient pas à prendre Rome. Le général romain **Scipion** porte la guerre en Afrique et bat Hannibal à **Zama** en 202.",
+              "La **troisième guerre punique** (149-146) est une guerre d’anéantissement. À Rome, le sénateur **Caton** terminait chacun de ses discours par la phrase « Il faut détruire Carthage ». Les Romains assiègent la ville pendant trois ans. En **146 avant J.-C.**, elle est incendiée et rasée, et ses habitants sont vendus comme esclaves."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "L’Africa romaine et l’héritage de Carthage",
+            "contenu": [
+              "Rome transforme le territoire de Carthage en **province d’Afrique** (« Africa »). C’est la naissance du mot qui désigne notre continent. La région devient l’un des principaux **greniers à blé** et à **huile d’olive** de l’Empire. Un siècle plus tard, Carthage est reconstruite par les Romains et redevient une grande ville. Elle sera plus tard un centre important du christianisme, avec des penseurs comme saint Augustin.",
+              "Le souvenir de Carthage reste vivant en Afrique du Nord : le site archéologique, classé au patrimoine mondial de l’UNESCO, se visite aujourd’hui à quelques kilomètres de Tunis, et les élèves sénégalais y retrouvent les traces d’un monde africain qui commerçait déjà avec toute la Méditerranée.",
+              "L’héritage carthaginois est durable : la navigation, l’agriculture savante (le traité de Magon sur l’agriculture fut traduit par les Romains), l’architecture des ports et la mémoire d’Hannibal, souvent cité comme l’un des plus grands généraux de l’histoire."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer la durée de vie de Carthage",
+                "enonce": "Carthage est fondée vers 814 avant J.-C. et détruite en 146 avant J.-C. Combien de temps a-t-elle existé ?",
+                "etapes": [
+                  "Les deux dates sont avant J.-C. : on soustrait la plus petite à la plus grande.",
+                  "$814 - 146 = 668$."
+                ],
+                "conclusion": "Carthage a existé environ 668 ans, soit plus de six siècles."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Durée de Carthage",
+        "enonce": "Combien d’années séparent la fondation de Carthage (814 av. J.-C.) de sa destruction (146 av. J.-C.) ?",
+        "corrige_etapes": [
+          "Les deux dates sont avant J.-C. : on soustrait la plus petite à la plus grande.",
+          "$814 - 146 = 668$ ans.",
+          "La ville a donc existé plus de six siècles, de la fondation par Élissa-Didon à la destruction par Rome."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "L’expédition atlantique",
+        "enonce": "Comment s’appelle l’expédition carthaginoise qui longea les côtes atlantiques de l’Afrique ? Qui la dirige et vers quelle date ?",
+        "corrige_etapes": [
+          "C’est le périple d’Hannon, du nom du navigateur carthaginois qui la dirige.",
+          "Elle a lieu vers 500 avant J.-C., avec une soixantaine de bateaux.",
+          "Son but est d’explorer la côte et d’y fonder des comptoirs pour le commerce."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Les causes de la guerre",
+        "enonce": "Pourquoi Carthage et Rome se sont-elles affrontées lors des guerres puniques ?",
+        "corrige_etapes": [
+          "Les deux cités voulaient contrôler la Méditerranée occidentale, ses routes commerciales et ses îles, d’abord la Sicile.",
+          "Carthage était riche grâce au commerce, et Rome craignait cette concurrence.",
+          "Chaque victoire de l’une rendait l’autre plus menacée, ce qui a conduit à trois guerres successives."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Où est allé Hannon ?",
+        "enonce": "Le périple d’Hannon est un récit. Les historiens discutent jusqu’où il est allé vers le sud, peut-être jusqu’aux côtes de l’actuel Sénégal. 1) Pourquoi les historiens ne sont-ils pas certains de l’endroit atteint ? 2) Cite deux raisons pour lesquelles Carthage veut naviguer le long des côtes africaines. 3) Un historien peut-il affirmer qu’Hannon a vu le Cap-Vert ?",
+        "corrige_etapes": [
+          "1) Le récit est court, imprécis et les noms de lieux ont changé ; on ne retrouve aucune trace matérielle sûre de son passage.",
+          "2) Carthage cherche des produits comme l’or, l’ivoire et les peaux, et veut fonder des comptoirs pour étendre son commerce.",
+          "3) Non, c’est une hypothèse : il faudrait de nouvelles preuves, comme des objets carthaginois retrouvés sur place."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Les trois guerres puniques",
+        "enonce": "Complète un tableau avec les dates et le résultat de chaque guerre punique : enjeu, événement principal, issue.",
+        "corrige_etapes": [
+          "1re guerre (264-241) : enjeu la Sicile ; Rome construit une flotte et gagne, Carthage perd la Sicile.",
+          "2e guerre (218-201) : Hannibal traverse les Alpes et gagne à Cannes, mais est battu à Zama en 202 par Scipion.",
+          "3e guerre (149-146) : siège de Carthage, qui est détruite en 146 avant J.-C."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : Carthage",
+        "enonce": "Sujet : a) Qui fonde Carthage, quand et où ? b) Comment la cité est-elle gouvernée ? c) Pourquoi dit-on qu’elle est une puissance maritime ? d) Que devient son territoire après 146 avant J.-C. ?",
+        "corrige_etapes": [
+          "a) Des Phéniciens menés par Élissa (Didon) fondent Carthage vers 814 avant J.-C. sur la côte de l’actuelle Tunisie.",
+          "b) Par deux suffètes élus pour un an et par un Sénat de riches armateurs et négociants.",
+          "c) Elle possède une grande flotte, un port militaire et un port de commerce, et des comptoirs dans toute la Méditerranée.",
+          "d) Rome le transforme en province d’Africa, un grand grenier à blé et à huile d’olive."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Carthage est fondée par :",
+        "options": [
+          "des Phéniciens",
+          "des Romains",
+          "des Grecs",
+          "des Égyptiens"
+        ],
+        "correctIndex": 0,
+        "explanation": "Venus de Tyr."
+      },
+      {
+        "question": "Didon s’appelle aussi :",
+        "options": [
+          "Élissa",
+          "Cléopâtre",
+          "Candace",
+          "Hatchepsout"
+        ],
+        "correctIndex": 0,
+        "explanation": "Princesse de Tyr."
+      },
+      {
+        "question": "Les suffètes sont :",
+        "options": [
+          "deux magistrats élus",
+          "des rois",
+          "des prêtres",
+          "des esclaves"
+        ],
+        "correctIndex": 0,
+        "explanation": "Élus pour un an."
+      },
+      {
+        "question": "Hannibal traverse :",
+        "options": [
+          "les Alpes avec des éléphants",
+          "le Sahara",
+          "la mer Rouge",
+          "le Nil"
+        ],
+        "correctIndex": 0,
+        "explanation": "En 218 avant J.-C."
+      },
+      {
+        "question": "La bataille de Zama a lieu en :",
+        "options": [
+          "202 av. J.-C.",
+          "476",
+          "1960",
+          "814 av. J.-C."
+        ],
+        "correctIndex": 0,
+        "explanation": "Scipion bat Hannibal."
+      },
+      {
+        "question": "Carthage est détruite en :",
+        "options": [
+          "146 av. J.-C.",
+          "218 av. J.-C.",
+          "30 av. J.-C.",
+          "332 av. J.-C."
+        ],
+        "correctIndex": 0,
+        "explanation": "À la fin de la 3e guerre punique."
+      },
+      {
+        "question": "Que signifie « punique » ?",
+        "options": [
+          "phénicien",
+          "grec",
+          "égyptien",
+          "nubien"
+        ],
+        "correctIndex": 0,
+        "explanation": "Du latin Poeni."
+      },
+      {
+        "question": "Le territoire de Carthage devient :",
+        "options": [
+          "la province d’Africa",
+          "un royaume indépendant",
+          "une province grecque",
+          "un désert"
+        ],
+        "correctIndex": 0,
+        "explanation": "Une province romaine."
+      },
+      {
+        "question": "Le périple d’Hannon explore :",
+        "options": [
+          "la côte atlantique de l’Afrique",
+          "la mer Rouge",
+          "la Baltique",
+          "le Nil"
+        ],
+        "correctIndex": 0,
+        "explanation": "Vers 500 av. J.-C."
+      },
+      {
+        "question": "Les soldats de Carthage sont surtout :",
+        "options": [
+          "des mercenaires",
+          "des moines",
+          "des scribes",
+          "des esclaves"
+        ],
+        "correctIndex": 0,
+        "explanation": "Étrangers payés."
+      },
+      {
+        "question": "Hannon a peut-être atteint :",
+        "options": [
+          "les côtes du Sénégal",
+          "les Alpes",
+          "la Chine",
+          "l’Amérique"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les historiens en discutent."
+      }
+    ],
+    "fiche_memo": [
+      "Carthage : fondée vers 814 av. J.-C. par des Phéniciens (Élissa-Didon), en Tunisie.",
+      "République marchande : deux suffètes, un Sénat, des mercenaires, deux ports.",
+      "Périple d’Hannon vers 500 av. J.-C. le long de la côte atlantique.",
+      "Trois guerres puniques : 264-241, 218-201 (Hannibal, Zama 202), 149-146.",
+      "146 av. J.-C. : Carthage détruite par Rome.",
+      "Son territoire devient la province d’Africa, grenier à blé de Rome."
+    ],
+    "lexique": [
+      {
+        "terme": "Phénicien",
+        "definition": "Navigateur et marchand originaire de la côte du Liban."
+      },
+      {
+        "terme": "Comptoir",
+        "definition": "Port d’escale fondé pour commercer."
+      },
+      {
+        "terme": "Suffète",
+        "definition": "Magistrat élu de Carthage."
+      },
+      {
+        "terme": "Mercenaire",
+        "definition": "Soldat étranger payé pour combattre."
+      },
+      {
+        "terme": "Guerre punique",
+        "definition": "Guerre entre Rome et Carthage."
+      },
+      {
+        "terme": "Pourpre",
+        "definition": "Teinture rouge très précieuse."
+      },
+      {
+        "terme": "Province",
+        "definition": "Territoire gouverné par Rome."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Date",
+        "front": "Quand Carthage est-elle fondée ?",
+        "back": "Vers 814 av. J.-C., par Élissa (Didon)."
+      },
+      {
+        "tag": "Date",
+        "front": "Quand est-elle détruite ?",
+        "back": "En 146 av. J.-C. par Rome."
+      },
+      {
+        "tag": "Liste",
+        "front": "Qui dirige Carthage ?",
+        "back": "Deux suffètes et un Sénat."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qui est Hannibal ?",
+        "back": "Général carthaginois qui franchit les Alpes."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que le périple d’Hannon ?",
+        "back": "Une expédition le long de la côte atlantique de l’Afrique."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Que devient Carthage après 146 ?",
+        "back": "La province romaine d’Africa."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Les civilisations antiques africaines",
+    "resume_court": "Découvrir Carthage, cité fondée par des Phéniciens sur la côte de l’actuelle Tunisie : sa puissance maritime et marchande, son organisation politique, les voyages d’Hannon, les trois guerres puniques contre Rome et sa destruction en 146 avant J.-C.",
+    "schemas": [
+      {
+        "id": "6h-11-carthage",
+        "titre": "Frise et organisation de Carthage",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 310\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Frise de Carthage : fondation vers 814 avant J.-C., périple d’Hannon vers 500, première guerre punique de 264 à 241, deuxième de 218 à 201 avec Hannibal, troisième de 149 à 146 et destruction en 146 avant J.-C. ; en dessous, organisation de la cité : suffètes, Sénat, ports\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"310\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Carthage : de la fondation à la destruction (814 – 146 av. J.-C.)</text>\n  <line x1=\"40\" y1=\"90\" x2=\"680\" y2=\"90\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <line x1=\"40\" y1=\"82\" x2=\"40\" y2=\"98\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"40\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">814</text><text x=\"40\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">fondation</text><text x=\"40\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">(Élissa-Didon)</text>\n  <line x1=\"250\" y1=\"82\" x2=\"250\" y2=\"98\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"250\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">vers 500</text><text x=\"250\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">périple d’Hannon</text>\n  <line x1=\"400\" y1=\"82\" x2=\"400\" y2=\"98\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"400\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">264 – 241</text><text x=\"400\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">1re guerre punique</text><text x=\"400\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">(Sicile)</text>\n  <line x1=\"530\" y1=\"82\" x2=\"530\" y2=\"98\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"530\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">218 – 201</text><text x=\"530\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">2e guerre : Hannibal</text><text x=\"530\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">(Alpes, Zama)</text>\n  <line x1=\"655\" y1=\"82\" x2=\"655\" y2=\"98\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"655\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">149 – 146</text><text x=\"655\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">3e guerre : destruction</text>\n  <rect x=\"20\" y=\"160\" width=\"210\" height=\"130\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"125\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Pouvoir politique</text><text x=\"125\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">deux suffètes élus</text><text x=\"125\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pour un an</text><text x=\"125\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">un Sénat de riches</text><text x=\"125\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">armateurs et négociants</text><text x=\"125\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">une armée de mercenaires</text>\n  <rect x=\"255\" y=\"160\" width=\"210\" height=\"130\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Puissance maritime</text><text x=\"360\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">port militaire rond</text><text x=\"360\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">port de commerce</text><text x=\"360\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">flotte de guerre</text><text x=\"360\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">comptoirs en Afrique,</text><text x=\"360\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Sicile, Espagne</text>\n  <rect x=\"490\" y=\"160\" width=\"210\" height=\"130\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"595\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Après 146 av. J.-C.</text><text x=\"595\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Carthage est détruite</text><text x=\"595\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">province romaine d’Africa</text><text x=\"595\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">grenier à blé</text><text x=\"595\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">et à huile de Rome</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Carthage est fondée vers 814 et détruite en 146 avant J.-C."
+          },
+          {
+            "num": 2,
+            "label": "C’est une république marchande dirigée par deux suffètes et un Sénat."
+          },
+          {
+            "num": 3,
+            "label": "Après 146, son territoire devient la province romaine d’Africa."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-hist-12-exploitation-docs",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 12,
+    "titre_chapitre": "Exploitation d’images et de textes collectés par les élèves (activité complémentaire)",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Présenter un document : nature, auteur, date, thème.",
+      "Analyser un texte ou une image en relevant des indices.",
+      "Expliquer un document à l’aide du cours.",
+      "Collecter et classer des documents pour un exposé."
+    ],
+    "prerequis": [
+      "Connaître les civilisations africaines de l’Antiquité.",
+      "Savoir distinguer les différents types de sources."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Un texte d’Hérodote est :",
+        "options": [
+          "une source écrite ancienne",
+          "une photo moderne",
+          "une chanson",
+          "un objet"
+        ],
+        "correctIndex": 0,
+        "explanation": "Écrit au Ve siècle avant J.-C."
+      },
+      {
+        "question": "Que faut-il d’abord faire devant un document ?",
+        "options": [
+          "le présenter",
+          "le jeter",
+          "le copier sans lire",
+          "le recopier à l’envers"
+        ],
+        "correctIndex": 0,
+        "explanation": "On donne nature, auteur, date et thème."
+      },
+      {
+        "question": "Une photo d’un monument est :",
+        "options": [
+          "une source matérielle ou iconographique",
+          "un récit oral",
+          "une loi",
+          "une monnaie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle montre un objet ou un lieu."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "La méthode pour étudier un document",
+        "introduction": [
+          "En histoire, un texte ancien, une image, une carte ou un objet est une **preuve du passé**. Mais un document ne parle jamais tout seul : il faut savoir le **questionner**. Pour cela, on applique toujours la même méthode en trois étapes."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Présenter, analyser, expliquer",
+            "contenu": [
+              "La première étape est de **présenter** le document. On donne sa **nature** (texte, image, carte, photographie d’un objet), son **auteur** (qui l’a écrit ou fabriqué), sa **date** ou son époque et son **thème**. Ces informations permettent de savoir à quel point on peut lui faire confiance et ce qu’il peut nous apprendre. Un récit écrit par un voyageur étranger ne dit pas les mêmes choses qu’une inscription gravée par un roi. Il en va de même d’un récit de griot, transmis par la parole : il dépend de la famille qui le raconte et de la façon dont il a été transmis de génération en génération, comme dans la vallée du fleuve Sénégal.",
+              "La deuxième étape est d’**analyser**. On répond à la question : que dit le texte ou que montre l’image ? On relève les mots importants, les personnages, les lieux, les objets, les actions. Pour une image, on décrit d’abord ce qu’on voit au premier plan, puis à l’arrière-plan, puis les détails comme les vêtements, les outils, les couleurs.",
+              "La troisième étape est d’**expliquer**. On utilise le cours pour donner du sens au document : à quel événement, à quelle civilisation se rapporte-t-il ? Que nous apprend-il sur la vie de l’époque ? Enfin, on peut le **critiquer** : l’auteur est-il objectif ? Veut-il glorifier un roi ? Que ne dit-il pas ?",
+              "Cette méthode fonctionne pour tous les types de documents. Pour une **carte**, on lit le titre, la légende et l’échelle avant de repérer les lieux. Pour une **frise**, on regarde l’ordre des événements et les écarts de temps. Pour un **objet**, on note sa matière, sa forme, sa provenance et son usage probable, comme dans la fiche d’objet vue au chapitre sur les visites de musées. À force de la pratiquer, on devient capable de lire seul n’importe quelle trace du passé."
+            ],
+            "attention": "Méthode et pièges fréquents : ne recopie pas le document, reformule avec tes mots. Distingue toujours ce que dit le document de ce que tu sais par le cours. Ne dis jamais « ce document prouve tout » : il montre un point de vue à une date donnée.",
+            "tableau": {
+              "titre": "Les trois étapes de la méthode",
+              "headers": [
+                "Étape",
+                "Question à se poser",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Présenter",
+                  "Quelle est la nature, l’auteur, la date, le thème ?",
+                  "extrait d’Hérodote, Ve siècle av. J.-C., la crue du Nil"
+                ],
+                [
+                  "Analyser",
+                  "Que dit ou que montre le document ?",
+                  "les villes émergent comme des îles pendant la crue"
+                ],
+                [
+                  "Expliquer",
+                  "Que nous apprend-il avec le cours ?",
+                  "la crue fertilise l’Égypte et rythme sa vie"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Un exemple guidé : le texte d’Hérodote",
+            "contenu": [
+              "Étudions l’extrait suivant : « Quand le Nil déborde, seules les villes émergent au-dessus de l’eau, semblables à des îles. »",
+              "**Présentation** : c’est un extrait d’un récit de voyage historique, écrit par le Grec **Hérodote** au Ve siècle avant J.-C. Il parle de l’Égypte et de la crue du Nil. **Analyse** : le texte décrit la crue annuelle : l’eau recouvre la vallée et les villes, construites un peu plus haut, ressemblent à des îles. **Explication** : cette crue apporte l’eau et le limon qui assurent les récoltes égyptiennes. Hérodote écrit que l’Égypte est un « don du Nil ». C’est un témoin extérieur, grec, qui admire ce qu’il voit : il faut donc le croiser avec d’autres sources, comme les peintures égyptiennes ou les restes de canaux."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6h-12-methode"
+        ]
+      },
+      {
+        "titre": "Collecter des documents et préparer un exposé",
+        "introduction": [
+          "Les élèves peuvent aussi devenir de petits historiens en collectant eux-mêmes des documents pour illustrer une leçon."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Où chercher et comment classer",
+            "contenu": [
+              "On peut trouver des documents dans les **manuels** et les livres de la bibliothèque, au **musée**, sur des **sites officiels** comme celui des musées nationaux, et auprès des **personnes** : un ancien du quartier, un griot, un conservateur. À Dakar, par exemple, on peut photographier le monument de la Renaissance africaine ou visiter l’île de Gorée ; à Kaolack, le site des cercles de pierres est tout proche. À chaque fois, on note **qui, quand, où et pourquoi** le document a été produit.",
+              "On classe ensuite les documents par **type** : sources écrites, images, objets, témoignages oraux. On recopie la **légende** de chaque image ou on la compose soi-même. Enfin, on vérifie l’**exactitude** : une image trouvée sur internet sans source n’est pas fiable, et un témoignage doit être confronté à un autre. Il faut aussi demander l’autorisation avant de photographier une personne ou un lieu, et ne jamais emporter un objet ancien : on regarde, on note, on dessine."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Présenter un exposé",
+            "contenu": [
+              "Un bon **exposé** suit un plan simple : une introduction qui annonce le sujet, deux ou trois parties illustrées par des documents, une conclusion. On présente chaque document avec la méthode vue plus haut, on parle d’une voix claire, on regarde le public et on garde des notes courtes. Un exposé réussi montre autant le **travail de recherche** que le résultat.",
+              "Prenons un exemple concret : une classe de Thiès prépare un exposé sur les pyramides d’Égypte. Un élève apporte des photographies tirées du manuel, un autre recopie un extrait d’Hérodote, un troisième interroge son professeur d’histoire. Ils rangent leurs documents dans un classeur avec une fiche par document : nature, auteur, date, thème. Le jour de l’exposé, chaque élève présente un document en suivant les trois étapes, puis la classe pose des questions. Ce travail en équipe apprend à écouter, à partager les tâches et à respecter le temps de parole."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Analyser une image de scribe",
+                "enonce": "Une image montre un scribe égyptien assis en tailleur, un rouleau de papyrus sur les genoux. Comment l’étudier ?",
+                "etapes": [
+                  "Présentation : statue ou peinture égyptienne, auteur anonyme, Ancien Empire, thème : le métier de scribe.",
+                  "Analyse : l’homme est assis, concentré, il tient un pinceau et un papyrus déroulé.",
+                  "Explication : le scribe sait écrire et occupe une place respectée dans la société ; il note les récoltes, les impôts et les ordres du pharaon."
+                ],
+                "conclusion": "L’image montre l’importance de l’écriture dans l’organisation de l’État égyptien."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Présenter un document",
+        "enonce": "Document : extrait des « Histoires » d’Hérodote (historien grec, Ve siècle av. J.-C.) décrivant les crues du Nil. Donne la nature, l’auteur, l’époque et le thème de ce document.",
+        "corrige_etapes": [
+          "Nature : un texte, c’est-à-dire une source écrite ancienne (un extrait de récit historique).",
+          "Auteur : Hérodote, un historien grec ; époque : le Ve siècle avant J.-C.",
+          "Thème : les crues du Nil et leurs effets sur l’Égypte."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Décrire une image",
+        "enonce": "Sur une image montrant un scribe égyptien assis avec un rouleau de papyrus, que peux-tu décrire et expliquer ?",
+        "corrige_etapes": [
+          "Je décris : un homme assis en tailleur, un rouleau de papyrus sur les genoux, un pinceau à la main.",
+          "J’explique : il écrit des documents pour l’État, ce qui prouve que l’écriture est très importante.",
+          "Le scribe est un personnage respecté, car il sait lire, écrire et compter dans une société où peu de gens en sont capables."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Choisir un sujet d’exposé",
+        "enonce": "Cite un monument africain antique vu en classe sur lequel tu aimerais faire un exposé et dis pourquoi.",
+        "corrige_etapes": [
+          "Par exemple les pyramides de Gizeh : elles montrent la puissance des pharaons et l’habileté des bâtisseurs égyptiens.",
+          "On peut aussi choisir les stèles d’Axoum ou les pyramides de Méroé, qui illustrent des royaumes africains peu connus.",
+          "L’important est de choisir un sujet pour lequel on peut trouver au moins trois documents : un texte, une image et un témoignage ou un objet."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Analyser une stèle d’Axoum",
+        "enonce": "Une photographie montre une haute stèle de pierre à Axoum, avec des fausses portes et des fenêtres sculptées. Applique la méthode en trois étapes.",
+        "corrige_etapes": [
+          "Présentation : photographie d’un monument de pierre, royaume d’Axoum, entre le IIIe et le IVe siècle, thème : les tombes royales.",
+          "Analyse : la stèle est très haute, d’un seul bloc, et imite un immeuble à plusieurs étages.",
+          "Explication : un tel monument demande beaucoup d’ouvriers et d’organisation, ce qui prouve qu’Axoum est un État puissant."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Source orale et source écrite",
+        "enonce": "Pour préparer un exposé sur Dakar, un élève interroge son grand-père, qui lui raconte la ville avant l’indépendance, et lit aussi un livre d’histoire. 1) Classe ces deux documents. 2) Pourquoi vaut-il mieux croiser les deux ? 3) Donne un risque à n’utiliser qu’un seul document.",
+        "corrige_etapes": [
+          "1) Le récit du grand-père est une source orale (un témoignage) ; le livre est une source écrite.",
+          "2) Le témoignage donne des détails vécus, le livre apporte des dates et des faits vérifiés ; ensemble ils se complètent.",
+          "3) Avec une seule source, on risque de reproduire une erreur de mémoire, un oubli ou le point de vue d’un seul auteur."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : étudier un document",
+        "enonce": "Sujet : « Quand le Nil déborde, seules les villes émergent au-dessus de l’eau, semblables à des îles. » (Hérodote, Ve siècle av. J.-C.) a) Présente ce document. b) Que décrit-il ? c) Explique, avec ton cours, pourquoi la crue est importante pour l’Égypte. d) Cite une précaution à prendre quand on utilise ce témoignage.",
+        "corrige_etapes": [
+          "a) Un extrait d’un récit écrit par le Grec Hérodote au Ve siècle avant J.-C., sur l’Égypte.",
+          "b) Il décrit la crue annuelle du Nil, qui inonde la vallée.",
+          "c) La crue dépose le limon fertile et permet de cultiver : l’Égypte est un « don du Nil ».",
+          "d) Hérodote est un témoin étranger : il faut croiser son récit avec d’autres sources, comme les peintures ou les fouilles."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "La première étape de la méthode est :",
+        "options": [
+          "présenter le document",
+          "recopier",
+          "conclure",
+          "critiquer"
+        ],
+        "correctIndex": 0,
+        "explanation": "On donne nature, auteur, date, thème."
+      },
+      {
+        "question": "Analyser, c’est répondre à :",
+        "options": [
+          "que dit ou que montre le document ?",
+          "qui a gagné ?",
+          "combien coûte-t-il ?",
+          "où est-il vendu ?"
+        ],
+        "correctIndex": 0,
+        "explanation": "On relève des indices."
+      },
+      {
+        "question": "Expliquer, c’est utiliser :",
+        "options": [
+          "le cours",
+          "le hasard",
+          "une rumeur",
+          "un jeu"
+        ],
+        "correctIndex": 0,
+        "explanation": "On donne du sens au document."
+      },
+      {
+        "question": "Hérodote est :",
+        "options": [
+          "un historien grec",
+          "un pharaon",
+          "un roi d’Axoum",
+          "un scribe"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ve siècle avant J.-C."
+      },
+      {
+        "question": "Un témoignage oral est une source :",
+        "options": [
+          "orale",
+          "écrite",
+          "matérielle",
+          "numérique seulement"
+        ],
+        "correctIndex": 0,
+        "explanation": "Comme celle d’un griot."
+      },
+      {
+        "question": "Pour préparer un exposé, il faut :",
+        "options": [
+          "noter qui, quand, où, pourquoi",
+          "tout copier",
+          "ne rien noter",
+          "prendre n’importe quelle image"
+        ],
+        "correctIndex": 0,
+        "explanation": "On garde l’origine des documents."
+      },
+      {
+        "question": "Une image sans source sur internet est :",
+        "options": [
+          "peu fiable",
+          "toujours vraie",
+          "officielle",
+          "ancienne"
+        ],
+        "correctIndex": 0,
+        "explanation": "On doit vérifier."
+      },
+      {
+        "question": "Un exposé comprend :",
+        "options": [
+          "introduction, parties, conclusion",
+          "seulement un titre",
+          "une seule phrase",
+          "un dessin"
+        ],
+        "correctIndex": 0,
+        "explanation": "Plan simple."
+      },
+      {
+        "question": "Pour une image, on décrit d’abord :",
+        "options": [
+          "le premier plan",
+          "le prix",
+          "le nom du photographe",
+          "la couleur du cadre"
+        ],
+        "correctIndex": 0,
+        "explanation": "Puis l’arrière-plan et les détails."
+      },
+      {
+        "question": "La critique d’un document sert à :",
+        "options": [
+          "mesurer sa fiabilité",
+          "le détruire",
+          "le cacher",
+          "le vendre"
+        ],
+        "correctIndex": 0,
+        "explanation": "On se demande si l’auteur est objectif."
+      },
+      {
+        "question": "Un lieu de collecte de documents à Dakar est :",
+        "options": [
+          "l’île de Gorée",
+          "le désert du Sahara",
+          "la mer Rouge",
+          "les Alpes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Site historique visitable."
+      }
+    ],
+    "fiche_memo": [
+      "Un document est une preuve du passé, mais il faut le questionner.",
+      "Trois étapes : présenter (nature, auteur, date, thème), analyser, expliquer.",
+      "Reformuler plutôt que recopier.",
+      "Croiser plusieurs sources : écrites, orales, images, objets.",
+      "Noter l’origine de chaque document : qui, quand, où, pourquoi.",
+      "Un exposé : introduction, parties illustrées, conclusion."
+    ],
+    "lexique": [
+      {
+        "terme": "Document",
+        "definition": "Trace du passé étudiée par l’historien."
+      },
+      {
+        "terme": "Source écrite",
+        "definition": "Texte ancien ou inscription."
+      },
+      {
+        "terme": "Source orale",
+        "definition": "Récit transmis de bouche à oreille."
+      },
+      {
+        "terme": "Légende",
+        "definition": "Texte qui explique une image."
+      },
+      {
+        "terme": "Exposé",
+        "definition": "Présentation orale préparée sur un sujet."
+      },
+      {
+        "terme": "Critique",
+        "definition": "Examen de la fiabilité d’un document."
+      },
+      {
+        "terme": "Témoignage",
+        "definition": "Récit d’une personne qui a vécu ou vu un événement."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Méthode",
+        "front": "Trois étapes d’étude d’un document ?",
+        "back": "Présenter, analyser, expliquer."
+      },
+      {
+        "tag": "Liste",
+        "front": "Que donne-t-on en présentant ?",
+        "back": "Nature, auteur, date, thème."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’une source orale ?",
+        "back": "Un récit transmis de bouche à oreille."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Que fait-on à la fin ?",
+        "back": "On critique le document."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’une légende ?",
+        "back": "Le texte qui explique une image."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment préparer un exposé ?",
+        "back": "Introduction, parties illustrées, conclusion."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : Les civilisations antiques africaines",
+    "resume_court": "Apprendre une méthode en trois étapes pour étudier un texte ou une image d’histoire (présenter, analyser, expliquer), l’appliquer à des documents sur l’Égypte, la Nubie ou Axoum, et collecter des documents locaux pour préparer un exposé.",
+    "schemas": [
+      {
+        "id": "6h-12-methode",
+        "titre": "Méthode d’étude d’un document",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Méthode en trois étapes pour étudier un document d’histoire : présenter (nature, auteur, date, thème), analyser (que dit ou montre le document), expliquer avec le cours ; en dessous, exemple sur l’extrait d’Hérodote et sources que les élèves peuvent collecter\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Étudier un document en trois étapes</text>\n  <rect x=\"20\" y=\"40\" width=\"200\" height=\"100\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"120\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">1. Présenter</text><text x=\"120\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">nature : texte, image</text><text x=\"120\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">auteur et date</text><text x=\"120\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">thème du document</text>\n  <line x1=\"222\" y1=\"90\" x2=\"238\" y2=\"90\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"238,82 252,90 238,98\" fill=\"#0F172A\"/>\n  <rect x=\"254\" y=\"40\" width=\"212\" height=\"100\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">2. Analyser</text><text x=\"360\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">que dit le texte ?</text><text x=\"360\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">que montre l’image ?</text><text x=\"360\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">relever des mots, des détails</text>\n  <line x1=\"468\" y1=\"90\" x2=\"484\" y2=\"90\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"484,82 498,90 484,98\" fill=\"#0F172A\"/>\n  <rect x=\"500\" y=\"40\" width=\"200\" height=\"100\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"600\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">3. Expliquer</text><text x=\"600\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">utiliser le cours</text><text x=\"600\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">donner le sens et la valeur</text><text x=\"600\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">du document</text>\n  <rect x=\"20\" y=\"162\" width=\"680\" height=\"62\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Exemple : Hérodote, Ve siècle av. J.-C.</text>\n  <text x=\"360\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">« Quand le Nil déborde, seules les villes émergent, semblables à des îles. »</text>\n  <text x=\"360\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Thème : la crue du Nil, qui fertilise l’Égypte</text>\n  <rect x=\"20\" y=\"240\" width=\"680\" height=\"48\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Documents à collecter : photos de monuments, objets, récits de griots ou d’anciens</text><text x=\"360\" y=\"277\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">toujours noter : qui, quand, où, pourquoi</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Présenter, analyser puis expliquer : toujours dans cet ordre."
+          },
+          {
+            "num": 2,
+            "label": "Le texte d’Hérodote est un exemple de source écrite ancienne."
+          },
+          {
+            "num": 3,
+            "label": "Pour un exposé, on note l’origine de chaque document collecté."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "6eme-svt-01-les-composantes-de-l-environnement",
     "niveau": "6eme",
     "serie": "Tronc Commun",

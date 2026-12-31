@@ -1,0 +1,448 @@
+{
+  "id": "6eme-hist-09-ethiopie",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 9,
+  "titre_chapitre": "L’Éthiopie antique",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Situer le royaume d’Axoum et son port d’Adoulis.",
+    "Expliquer pourquoi Axoum était une puissance commerçante.",
+    "Citer des preuves de sa puissance : monnaie, stèles, écriture.",
+    "Expliquer le changement religieux du IVe siècle."
+  ],
+  "prerequis": [
+    "Connaître la Nubie et ses relations avec l’Égypte.",
+    "Savoir situer la mer Rouge."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Où se trouve le royaume d’Axoum ?",
+      "options": [
+        "dans la Corne de l’Afrique",
+        "en Amérique du Sud",
+        "en Europe du Nord",
+        "en Australie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sur les hauts plateaux d’Éthiopie."
+    },
+    {
+      "question": "Quel port permet à Axoum de commercer ?",
+      "options": [
+        "Adoulis",
+        "Dakar",
+        "Carthage",
+        "Alexandrie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Adoulis donne sur la mer Rouge."
+    },
+    {
+      "question": "Que frappe Axoum pour faciliter les échanges ?",
+      "options": [
+        "sa propre monnaie",
+        "des timbres",
+        "des cartes postales",
+        "des billets de banque"
+      ],
+      "correctIndex": 0,
+      "explanation": "Monnaie en or, argent et bronze."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Axoum, un royaume commerçant",
+      "introduction": [
+        "Du **Ier au VIIe siècle** après J.-C., le royaume d’**Axoum** domine les hauts plateaux de la Corne de l’Afrique, dans l’actuel nord de l’Éthiopie et de l’Érythrée. Ouvert sur la mer Rouge, il est l’un des États les plus riches et les plus puissants de son temps, comparé par certains textes à Rome, à la Perse et à la Chine."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Le port d’Adoulis et les routes du commerce",
+          "contenu": [
+            "Axoum est bâtie sur un plateau, à plus de 2 000 mètres d’altitude, où les pluies sont régulières et les récoltes abondantes (blé, orge, teff). Mais sa vraie richesse vient du commerce. Le port d’**Adoulis**, situé sur la **mer Rouge**, met le royaume en relation avec l’**Égypte**, le monde **méditerranéen**, l’**Arabie** et l’**Inde**. Les caravanes y apportent des produits de l’intérieur ; les navires les chargent et rapportent d’autres marchandises.",
+            "Axoum vend de l’**ivoire**, de l’**or**, des peaux, de la corne de rhinocéros, de l’ébène et de l’**encens**. Elle achète des tissus, du verre, du vin, de l’huile, des épices, des perles et de la soie. L’or lui-même vient de régions plus à l’intérieur, que les Axoumites obtiennent par un troc silencieux ou par des intermédiaires : ils déposent des produits au bord d’une rivière et les peuples de l’intérieur laissent de la poudre d’or en échange. Les marchands étrangers, grecs, arabes, indiens, y séjournent, ce qui fait du royaume un lieu de rencontre de civilisations. Un texte grec du Ier siècle, le « Périple de la mer Érythrée », décrit déjà Adoulis comme un grand marché d’ivoire.",
+            "On peut comparer Adoulis au **port de Dakar**, qui ouvre aujourd’hui le Sénégal et l’Afrique de l’Ouest sur l’océan Atlantique : un port donne à un pays les moyens d’exporter ses produits, d’importer ce qui lui manque et de s’enrichir par les taxes qu’il prélève."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les preuves de la puissance d’Axoum",
+          "contenu": [
+            "Plusieurs traces montrent qu’Axoum est un État puissant et organisé. Le roi frappe sa propre **monnaie**, en or, en argent et en bronze, avec son portrait et des inscriptions : c’est un signe d’indépendance et un moyen de faciliter les échanges, comme le franc CFA aujourd’hui en Afrique de l’Ouest. Les rois dressent aussi de grandes **stèles** de pierre, des obélisques monolithes dont la plus haute dépasse 30 mètres, pour marquer les tombes des souverains.",
+            "Le royaume possède enfin sa propre **écriture**, le **guèze**, qui s’écrit de gauche à droite et que l’on utilise encore dans l’Église éthiopienne. Les inscriptions royales sont gravées en guèze, en sabéen (langue d’Arabie) et en grec, ce qui montre l’ouverture du royaume sur le monde.",
+            "Le pouvoir est entre les mains du **roi des rois**, le **négus**, qui s’appuie sur des gouverneurs chargés de lever des impôts et de commander des armées. Axoum conquiert des régions voisines, étend son influence jusqu’au Yémen, de l’autre côté de la mer Rouge, et contrôle les routes qui descendent vers le Nil. Les fouilles montrent des palais à plusieurs étages, des tombes monumentales et des quartiers d’artisans, signes d’une ville importante pour son époque."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confonds pas Axoum, royaume ancien (Ier-VIIe siècle), avec l’Éthiopie moderne, qui s’en revendique l’héritière. Retiens aussi qu’Axoum est un royaume africain ouvert sur la mer, pas un pays isolé dans les montagnes.",
+          "tableau": {
+            "titre": "Preuves de la puissance d’Axoum",
+            "headers": [
+              "Indice",
+              "Ce qu’il montre"
+            ],
+            "rows": [
+              [
+                "Monnaie en or, argent et bronze",
+                "un pouvoir fort et indépendant, un commerce actif"
+              ],
+              [
+                "Grandes stèles de pierre",
+                "une organisation capable de grands travaux"
+              ],
+              [
+                "Écriture guèze et inscriptions en trois langues",
+                "une administration et des relations internationales"
+              ],
+              [
+                "Port d’Adoulis",
+                "une ouverture sur la mer Rouge et l’océan Indien"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "6h-09-axoum"
+      ]
+    },
+    {
+      "titre": "Le christianisme et le rayonnement d’Axoum",
+      "introduction": [
+        "Au IVe siècle, un événement transforme durablement le royaume : son roi change de religion."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Ezana et la conversion au christianisme",
+          "contenu": [
+            "Vers 330-340, le roi **Ezana** se convertit au **christianisme**, sous l’influence d’un jeune chrétien venu de Syrie, **Frumence**. Ezana en fait la religion officielle du royaume. Il le fait savoir sur sa monnaie : les pièces portent désormais une croix au lieu du disque et du croissant d’avant. Axoum devient ainsi l’un des premiers royaumes chrétiens du monde, avant la plupart des pays d’Europe.",
+            "Cette religion s’enracine durablement. Les moines traduisent la Bible en guèze, on construit des églises, et l’**Église éthiopienne** existe encore aujourd’hui. À Lalibela, bien plus tard, au XIIe siècle, des églises seront même taillées dans le roc, héritage de cette tradition chrétienne vieille de plus de mille ans. Les inscriptions d’Ezana et ses monuments sont des **sources** précieuses pour les historiens : on y lit son règne, ses victoires et ses croyances."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Le déclin d’Axoum",
+          "contenu": [
+            "À partir du VIIe siècle, la situation change. Les Arabes, qui se convertissent à l’islam, prennent le contrôle de la mer Rouge, et le commerce d’Axoum décline. Le climat devient plus sec, les sols s’épuisent et les rois déplacent la capitale vers le sud. Le royaume perd peu à peu sa puissance, mais son héritage reste vivant : la tradition chrétienne, l’écriture guèze et la mémoire d’un grand royaume africain.",
+            "Pour l’élève d’aujourd’hui, Axoum rappelle que l’Afrique a connu très tôt des États organisés, des villes, des monnaies et des écritures. Comme les royaumes du Sénégal étudiés plus tard, par exemple le Tékrour ou le Jolof, Axoum a fondé sa puissance sur le contrôle des routes commerciales et sur un souverain respecté."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer la durée d’un royaume",
+              "enonce": "Axoum existe du Ier au VIIe siècle après J.-C. Combien de siècles et environ combien d’années cela fait-il ?",
+              "etapes": [
+                "Du Ier au VIIe siècle, il y a sept siècles : $7 - 1 + 1 = 7$.",
+                "Sept siècles font environ $7 \\times 100 = 700$ ans, ou environ 600 ans si l’on compte de l’an 100 à l’an 700."
+              ],
+              "conclusion": "Le royaume d’Axoum dure plusieurs siècles, de l’ordre de 600 à 700 ans."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Les partenaires d’Axoum",
+      "enonce": "Avec quelles régions commerçait le royaume d’Axoum grâce au port d’Adoulis ?",
+      "corrige_etapes": [
+        "Avec l’Égypte et le monde méditerranéen, par la mer Rouge et le Nil.",
+        "Avec l’Arabie, d’où venaient l’encens et les épices, et avec l’Inde, d’où venaient la soie et les perles.",
+        "Axoum y vendait surtout de l’ivoire, de l’or et des peaux."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Preuves de puissance",
+      "enonce": "Cite trois éléments qui prouvent qu’Axoum était un État puissant et organisé.",
+      "corrige_etapes": [
+        "Il frappait sa propre monnaie en or, en argent et en bronze, ce qui suppose un pouvoir fort.",
+        "Il élevait de grandes stèles sculptées, ce qui demande une organisation et beaucoup de main-d’œuvre.",
+        "Il utilisait sa propre écriture, le guèze, pour ses inscriptions royales et son administration."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Le changement religieux",
+      "enonce": "Quel changement religieux majeur a lieu au IVe siècle sous Ezana ?",
+      "corrige_etapes": [
+        "Le roi Ezana se convertit au christianisme vers 330-340, sous l’influence de Frumence.",
+        "Il en fait la religion officielle du royaume et fait changer les symboles de sa monnaie.",
+        "Cette religion s’enracine et donne naissance à l’Église éthiopienne, qui existe encore aujourd’hui."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Durée et importance d’un port",
+      "enonce": "Le royaume d’Axoum (Ier-VIIe siècle) commerce par le port d’Adoulis et frappe sa propre monnaie. 1) Calcule la durée de ce royaume en siècles, puis en années. 2) Pourquoi un port est-il important pour un royaume commerçant ? 3) Aujourd’hui, le Sénégal utilise le franc CFA, monnaie commune de plusieurs pays d’Afrique de l’Ouest. Donne un avantage d’avoir une monnaie reconnue pour commercer.",
+      "corrige_etapes": [
+        "1) Du Ier au VIIe siècle, cela fait 7 siècles, soit environ 700 ans (environ 600 ans si l’on compte de l’an 100 à l’an 700).",
+        "2) Un port permet d’exporter les produits, d’importer ceux qui manquent, et de prélever des taxes qui enrichissent le royaume.",
+        "3) Une monnaie reconnue évite de changer ou de troquer à chaque échange, ce qui simplifie les paiements entre pays et inspire confiance aux marchands."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Comparer deux ports",
+      "enonce": "Compare le port d’Adoulis, au temps d’Axoum, et le port de Dakar aujourd’hui : donne deux ressemblances et une différence.",
+      "corrige_etapes": [
+        "Première ressemblance : les deux sont des portes ouvertes sur l’extérieur, qui permettent d’exporter et d’importer des marchandises.",
+        "Deuxième ressemblance : les deux enrichissent leur pays grâce aux échanges et aux taxes.",
+        "Différence : Adoulis ouvre sur la mer Rouge et l’océan Indien, Dakar sur l’océan Atlantique ; Adoulis transportait de l’ivoire et de l’encens, Dakar des conteneurs, des produits agricoles et du pétrole."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet : le royaume d’Axoum",
+      "enonce": "Sujet : a) Situe le royaume d’Axoum et donne ses dates. b) Quel port lui permet de commercer et avec qui ? c) Cite deux preuves de sa puissance. d) Que se passe-t-il au IVe siècle sous le roi Ezana ? e) Pourquoi Axoum décline-t-il à partir du VIIe siècle ?",
+      "corrige_etapes": [
+        "a) Axoum se trouve dans la Corne de l’Afrique, sur les hauts plateaux d’Éthiopie, du Ier au VIIe siècle.",
+        "b) Le port d’Adoulis, sur la mer Rouge, l’ouvre à l’Égypte, à l’Arabie, à l’Inde et à la Méditerranée.",
+        "c) Sa monnaie en or, en argent et en bronze, ses grandes stèles, son écriture guèze.",
+        "d) Ezana adopte le christianisme comme religion officielle.",
+        "e) Les Arabes dominent la mer Rouge, le commerce diminue et le climat devient plus sec."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Axoum existe du :",
+      "options": [
+        "Ier au VIIe siècle ap. J.-C.",
+        "Xe au XIVe siècle",
+        "Ier au VIIe siècle av. J.-C.",
+        "XVe au XVIIIe siècle"
+      ],
+      "correctIndex": 0,
+      "explanation": "Royaume de l’Antiquité tardive."
+    },
+    {
+      "question": "Adoulis est :",
+      "options": [
+        "un port de la mer Rouge",
+        "une montagne",
+        "un désert",
+        "un roi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Porte d’Axoum sur le commerce."
+    },
+    {
+      "question": "Le guèze est :",
+      "options": [
+        "l’écriture d’Axoum",
+        "un dieu",
+        "une monnaie",
+        "un fleuve"
+      ],
+      "correctIndex": 0,
+      "explanation": "Encore utilisée dans l’Église éthiopienne."
+    },
+    {
+      "question": "Ezana adopte :",
+      "options": [
+        "le christianisme",
+        "l’islam",
+        "le bouddhisme",
+        "le judaïsme"
+      ],
+      "correctIndex": 0,
+      "explanation": "Au IVe siècle."
+    },
+    {
+      "question": "Axoum vend surtout :",
+      "options": [
+        "de l’ivoire et de l’or",
+        "du pétrole",
+        "des voitures",
+        "du coton uniquement"
+      ],
+      "correctIndex": 0,
+      "explanation": "Produits d’Afrique intérieure."
+    },
+    {
+      "question": "Une stèle est :",
+      "options": [
+        "un grand monument de pierre dressé",
+        "un bateau",
+        "une pièce",
+        "un texte"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle marque les tombes royales."
+    },
+    {
+      "question": "La monnaie d’Axoum est en :",
+      "options": [
+        "or, argent et bronze",
+        "papier",
+        "plastique",
+        "verre"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle est frappée au nom du roi."
+    },
+    {
+      "question": "Axoum est située :",
+      "options": [
+        "dans la Corne de l’Afrique",
+        "en Afrique de l’Ouest",
+        "en Asie centrale",
+        "en Amérique"
+      ],
+      "correctIndex": 0,
+      "explanation": "Actuelle Éthiopie."
+    },
+    {
+      "question": "Les inscriptions d’Axoum sont gravées en :",
+      "options": [
+        "guèze, sabéen et grec",
+        "latin seulement",
+        "wolof",
+        "français"
+      ],
+      "correctIndex": 0,
+      "explanation": "Trois langues."
+    },
+    {
+      "question": "Le déclin d’Axoum commence au :",
+      "options": [
+        "VIIe siècle",
+        "IIe siècle",
+        "XIXe siècle",
+        "Ier siècle"
+      ],
+      "correctIndex": 0,
+      "explanation": "Avec la perte de la mer Rouge."
+    },
+    {
+      "question": "Au Sénégal, une monnaie commune est :",
+      "options": [
+        "le franc CFA",
+        "le dollar",
+        "l’euro seulement",
+        "le dinar"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle est partagée par plusieurs pays."
+    }
+  ],
+  "fiche_memo": [
+    "Axoum : royaume de la Corne de l’Afrique, du Ier au VIIe siècle.",
+    "Port d’Adoulis : commerce avec l’Égypte, l’Arabie, l’Inde et la Méditerranée.",
+    "Produits : ivoire, or, encens, peaux contre tissus, verre, épices.",
+    "Preuves de puissance : monnaie, stèles, écriture guèze.",
+    "IVe siècle : Ezana adopte le christianisme.",
+    "Déclin dès le VIIe siècle avec la perte de la mer Rouge."
+  ],
+  "lexique": [
+    {
+      "terme": "Axoum",
+      "definition": "Royaume antique de la Corne de l’Afrique."
+    },
+    {
+      "terme": "Adoulis",
+      "definition": "Port d’Axoum sur la mer Rouge."
+    },
+    {
+      "terme": "Stèle",
+      "definition": "Grand bloc de pierre dressé."
+    },
+    {
+      "terme": "Guèze",
+      "definition": "Langue et écriture d’Axoum."
+    },
+    {
+      "terme": "Monnaie",
+      "definition": "Pièce frappée par un État pour les échanges."
+    },
+    {
+      "terme": "Conversion",
+      "definition": "Changement de religion."
+    },
+    {
+      "terme": "Encens",
+      "definition": "Résine parfumée que l’on brûle."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Date",
+      "front": "Quand existe le royaume d’Axoum ?",
+      "back": "Du Ier au VIIe siècle ap. J.-C."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’Adoulis ?",
+      "back": "Le port d’Axoum sur la mer Rouge."
+    },
+    {
+      "tag": "Liste",
+      "front": "Trois preuves de puissance ?",
+      "back": "Monnaie, stèles, écriture guèze."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que le guèze ?",
+      "back": "L’écriture et la langue d’Axoum."
+    },
+    {
+      "tag": "Date",
+      "front": "Que fait Ezana au IVe siècle ?",
+      "back": "Il adopte le christianisme."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Pourquoi un port est-il utile ?",
+      "back": "Pour exporter, importer et prélever des taxes."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Les civilisations antiques africaines",
+  "resume_court": "Découvrir le royaume d’Axoum, grande puissance commerçante de la mer Rouge entre le Ier et le VIIe siècle : le port d’Adoulis, la monnaie, les stèles, l’écriture guèze et la conversion du roi Ezana au christianisme.",
+  "schemas": [
+    {
+      "id": "6h-09-axoum",
+      "titre": "Axoum et les routes de la mer Rouge",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Le royaume d’Axoum : routes commerciales du port d’Adoulis vers l’Égypte, l’Arabie, l’Inde et la Méditerranée ; exportations (ivoire, or, encens) et importations ; puissance d’Axoum (monnaie, stèles, écriture guèze) et conversion du roi Ezana au christianisme au IVe siècle\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Axoum : une puissance de la mer Rouge (Ier – VIIe siècle)</text>\n  <rect x=\"290\" y=\"90\" width=\"140\" height=\"54\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"112\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Axoum</text><text x=\"360\" y=\"130\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">capitale, hauts plateaux</text>\n  <rect x=\"290\" y=\"190\" width=\"140\" height=\"44\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Adoulis</text><text x=\"360\" y=\"225\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">port sur la mer Rouge</text>\n  <line x1=\"360\" y1=\"144\" x2=\"360\" y2=\"190\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <rect x=\"20\" y=\"60\" width=\"170\" height=\"50\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"105\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Égypte et Méditerranée</text><text x=\"105\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">verre, vin, tissus</text>\n  <rect x=\"20\" y=\"190\" width=\"170\" height=\"50\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"105\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Arabie</text><text x=\"105\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">encens, épices</text>\n  <rect x=\"530\" y=\"60\" width=\"170\" height=\"50\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"615\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Inde</text><text x=\"615\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">soie, perles, coton</text>\n  <rect x=\"530\" y=\"190\" width=\"170\" height=\"50\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"615\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">Vend : ivoire, or</text><text x=\"615\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">peaux, ébène</text>\n  <line x1=\"190\" y1=\"85\" x2=\"290\" y2=\"115\" stroke=\"#0F172A\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/>\n  <line x1=\"190\" y1=\"215\" x2=\"290\" y2=\"212\" stroke=\"#0F172A\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/>\n  <line x1=\"430\" y1=\"115\" x2=\"530\" y2=\"85\" stroke=\"#0F172A\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/>\n  <line x1=\"430\" y1=\"212\" x2=\"530\" y2=\"215\" stroke=\"#0F172A\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/>\n  <text x=\"360\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Preuves de puissance : monnaie en or, argent et bronze ; stèles ; écriture guèze</text>\n  <text x=\"360\" y=\"286\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">IVe siècle : le roi Ezana adopte le christianisme</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Le port d’Adoulis relie Axoum à l’Égypte, à l’Arabie et à l’Inde."
+        },
+        {
+          "num": 2,
+          "label": "Axoum exporte ivoire, or et encens, et importe tissus, verre et épices."
+        },
+        {
+          "num": 3,
+          "label": "Monnaie, stèles et écriture guèze montrent la puissance du royaume."
+        }
+      ]
+    }
+  ]
+}

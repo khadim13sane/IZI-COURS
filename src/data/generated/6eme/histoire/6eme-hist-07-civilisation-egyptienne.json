@@ -1,0 +1,452 @@
+{
+  "id": "6eme-hist-07-civilisation-egyptienne",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 7,
+  "titre_chapitre": "La civilisation égyptienne",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Décrire la pyramide sociale de l’Égypte ancienne.",
+    "Expliquer le rôle du scribe et de l’écriture hiéroglyphique.",
+    "Présenter les croyances : dieux, momification et jugement de l’âme.",
+    "Citer des savoirs égyptiens utiles encore aujourd’hui."
+  ],
+  "prerequis": [
+    "Connaître le Nil et les grandes périodes de l’Égypte.",
+    "Savoir ce qu’est une source historique."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Qui trouve-t-on au sommet de la société égyptienne ?",
+      "options": [
+        "le pharaon",
+        "le paysan",
+        "le scribe",
+        "l’artisan"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le pharaon est roi et dieu vivant."
+    },
+    {
+      "question": "Sur quoi les scribes écrivaient-ils ?",
+      "options": [
+        "sur du papyrus",
+        "sur du papier",
+        "sur du plastique",
+        "sur des écrans"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le papyrus est une plante du Nil."
+    },
+    {
+      "question": "Pourquoi les Égyptiens momifiaient-ils les corps ?",
+      "options": [
+        "pour les conserver pour la vie après la mort",
+        "pour les vendre",
+        "pour décorer les maisons",
+        "pour faire des remèdes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils croyaient à une vie éternelle."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Une société hiérarchisée et savante",
+      "introduction": [
+        "La civilisation égyptienne dure plus de trois mille ans. Elle repose sur une société très organisée, dirigée par le **pharaon**, et sur des savoirs qui ont permis de gérer le fleuve, de bâtir des monuments immenses et de conserver la mémoire par l’écriture."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "La pyramide sociale",
+          "contenu": [
+            "Au sommet règne le **pharaon**, roi et dieu vivant, propriétaire de toutes les terres. Il est aidé par le **vizir**, sorte de Premier ministre, par les **prêtres**, qui s’occupent des temples, et par les **hauts fonctionnaires**, qui lèvent les impôts. Viennent ensuite les **scribes**, les **artisans** (tailleurs de pierre, potiers, orfèvres), les commerçants et les soldats. En bas, les **paysans** forment l’immense majorité de la population : ils cultivent la terre et, pendant la crue, quand les champs sont sous l’eau, ils travaillent aux grands chantiers du roi.",
+            "Cette société est très **inégalitaire**, mais elle n’est pas figée : un enfant doué peut devenir scribe, puis fonctionnaire. C’est pourquoi on dit parfois que l’école des scribes était la meilleure voie pour réussir. Un texte célèbre, la « Satire des métiers », conseille d’ailleurs aux garçons d’apprendre à écrire plutôt que de devenir paysan ou forgeron."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Le scribe, l’écriture et le papyrus",
+          "contenu": [
+            "Les Égyptiens inventent vers 3200 avant J.-C. l’**écriture hiéroglyphique**, faite de dessins qui représentent des objets ou des sons. On la grave sur la pierre des temples. Pour les usages courants, on utilise une écriture plus rapide, le **hiératique**, puis le **démotique**. On écrit à l’encre sur du **papyrus**, une feuille fabriquée avec les tiges d’une plante qui pousse au bord du Nil. Le **scribe**, assis en tailleur, un rouleau sur les genoux, note les récoltes, les impôts, les lois et les prières.",
+            "Longtemps, personne n’a su lire les hiéroglyphes. C’est le Français **Champollion** qui les déchiffre en 1822, grâce à la **pierre de Rosette**, un texte gravé en trois écritures. Cette découverte permet de lire des milliers de documents et de mieux connaître l’Égypte. Le scribe ressemble au **griot** de nos régions : tous deux conservent la mémoire d’une société, l’un par l’écrit, l’autre par la parole. Au Sénégal, les griots wolof racontent depuis des siècles les généalogies et les exploits des anciens rois."
+          ],
+          "attention": "Méthode et pièges fréquents : ne dis pas qu’une source orale est « moins vraie » qu’une source écrite. Les deux sont des sources, mais il faut les comparer et les vérifier. Ne confonds pas le pharaon, qui est le roi, avec la pyramide, qui est son tombeau.",
+          "tableau": {
+            "titre": "Scribe égyptien et griot sénégalais",
+            "headers": [
+              "Critère",
+              "Scribe égyptien",
+              "Griot sénégalais"
+            ],
+            "rows": [
+              [
+                "Moyen",
+                "écriture hiéroglyphique sur papyrus",
+                "parole, chant, instrument (kora, xalam)"
+              ],
+              [
+                "Source",
+                "source écrite",
+                "source orale"
+              ],
+              [
+                "Rôle",
+                "note impôts, lois, prières",
+                "transmet généalogies et récits"
+              ],
+              [
+                "Formation",
+                "longues années à l’école des scribes",
+                "apprentissage dans la famille de griots"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "6h-07-societe"
+      ]
+    },
+    {
+      "titre": "Croyances et savoirs",
+      "introduction": [
+        "Pour les Égyptiens, la vie sur terre n’est qu’une étape. Leurs croyances expliquent la momification, les tombeaux et en grande partie les monuments qui nous sont parvenus."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Les dieux, la momification et le jugement de l’âme",
+          "contenu": [
+            "Les Égyptiens sont **polythéistes** : ils adorent de nombreux dieux. **Rê** est le dieu soleil, **Osiris** le dieu des morts, **Isis** son épouse, **Horus** leur fils à tête de faucon, **Anubis** le dieu à tête de chacal qui guide les défunts. Beaucoup de dieux ont une tête d’animal. Le pharaon est le lien entre les dieux et les hommes : il doit faire régner **Maât**, déesse de la vérité, de la justice et de l’ordre du monde.",
+            "Ils croient que l’âme survit après la mort si le corps est conservé. On pratique donc la **momification** : les spécialistes retirent les organes, conservent les poumons, le foie, l’estomac et les intestins dans des **vases canopes**, dessèchent le corps avec du natron (un sel) puis l’enveloppent de bandelettes. Le travail dure environ 70 jours. Dans l’au-delà, le défunt est jugé : son **cœur** est pesé contre la **plume de Maât**. S’il est plus léger, il a mené une vie juste et gagne la vie éternelle ; sinon, il est dévoré par un monstre.",
+            "Les morts sont déposés dans un **tombeau** : le **mastaba** (banc de pierre), la **pyramide** pour les rois de l’Ancien Empire, ou l’**hypogée** creusé dans la roche, comme dans la **Vallée des Rois** au Nouvel Empire. Ces tombes sont remplies d’objets, de nourriture et de peintures qui servent au mort dans l’autre monde. Elles sont aujourd’hui des sources précieuses pour les historiens."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Des savoirs utiles encore aujourd’hui",
+          "contenu": [
+            "Chaque année, la crue efface les limites des champs. Pour les retrouver, les **arpenteurs** mesurent les terrains avec des cordes : c’est l’origine de la **géométrie**, mot grec qui signifie « mesure de la terre ». Les Égyptiens savent calculer l’aire d’un rectangle ou d’un triangle et le volume d’une pyramide. Ils observent aussi le ciel : le retour de l’étoile Sirius annonce la crue, et ils fixent une année de **365 jours**, divisée en 12 mois de 30 jours plus 5 jours supplémentaires.",
+            "Les médecins égyptiens soignent les fractures, connaissent le pouls, utilisent le miel et les plantes pour guérir les plaies. Le papyrus Ebers, écrit vers 1550 avant J.-C., décrit plus de 700 remèdes. Le savant sénégalais **Cheikh Anta Diop**, dont l’université de Dakar porte le nom, a montré l’importance de l’Égypte dans l’histoire de l’Afrique et de ses savoirs."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer l’aire d’un champ égyptien",
+              "enonce": "Après la crue, un arpenteur retrouve un champ rectangulaire de 40 coudées de long et 25 coudées de large. Quelle est son aire ?",
+              "etapes": [
+                "L’aire d’un rectangle est $\\text{longueur} \\times \\text{largeur}$.",
+                "On calcule $40 \\times 25 = 1\\,000$."
+              ],
+              "conclusion": "Le champ mesure 1 000 coudées carrées."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Classer les groupes sociaux",
+      "enonce": "Classe du plus puissant au plus humble : paysans, pharaon, scribes, prêtres.",
+      "corrige_etapes": [
+        "Du plus puissant au plus humble : le pharaon, les prêtres, les scribes, puis les paysans.",
+        "Le pharaon est roi et dieu vivant ; les prêtres servent les dieux dans les temples.",
+        "Les scribes savent écrire et assistent l’État ; les paysans sont les plus nombreux mais travaillent la terre."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Origine de la géométrie",
+      "enonce": "Pourquoi les Égyptiens ont-ils développé la géométrie (l’arpentage) ?",
+      "corrige_etapes": [
+        "Chaque année, la crue du Nil effaçait les limites des champs et recouvrait les terres de limon.",
+        "Il fallait donc mesurer de nouveau les terrains pour que chaque paysan retrouve sa parcelle et paie le bon impôt.",
+        "Les arpenteurs ont ainsi inventé des règles pour calculer des longueurs et des aires."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Le support de l’écriture",
+      "enonce": "Sur quelle plante poussant au bord du Nil écrivait-on en Égypte ? Comment fabriquait-on la feuille ?",
+      "corrige_etapes": [
+        "On écrivait sur le papyrus, une plante qui pousse dans les marais du Nil.",
+        "On découpait la tige en fines lamelles, qu’on croisait en deux couches avant de les presser et de les faire sécher.",
+        "On obtenait une feuille souple qu’on roulait pour la ranger."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Scribe et griot",
+      "enonce": "En Égypte, les scribes écrivent en hiéroglyphes sur du papyrus. Au Sénégal, les griots transmettent la mémoire par la parole. 1) Pourquoi le scribe est-il important dans la société égyptienne ? 2) Donne une ressemblance et une différence entre un scribe et un griot. 3) Un papyrus et le récit d’un griot sont-ils des sources du même type ?",
+      "corrige_etapes": [
+        "1) Le scribe sait écrire : il note les impôts, les lois et les prières, donc l’État ne peut pas fonctionner sans lui.",
+        "2) Ressemblance : tous deux conservent la mémoire d’une société. Différence : le scribe utilise l’écrit, le griot la parole.",
+        "3) Non : le papyrus est une source écrite, le récit d’un griot est une source orale. Il faut vérifier les deux en les comparant à d’autres sources."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Le jugement de l’âme",
+      "enonce": "Raconte en quatre phrases comment un Égyptien est jugé après sa mort et explique le lien avec la momification.",
+      "corrige_etapes": [
+        "Après la mort, le défunt arrive devant Osiris dans la salle du jugement.",
+        "Son cœur est pesé dans une balance contre la plume de Maât, déesse de la vérité et de la justice.",
+        "S’il est aussi léger que la plume, il gagne la vie éternelle ; sinon un monstre le dévore.",
+        "Comme l’âme doit retrouver son corps, on le conserve par la momification et on le protège dans un tombeau."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet : l’Égypte ancienne",
+      "enonce": "Sujet : a) Cite quatre groupes sociaux égyptiens, du plus élevé au plus bas. b) Explique ce qu’est la momification et pourquoi on la pratiquait. c) Cite deux savoirs inventés ou perfectionnés par les Égyptiens. d) Qui a déchiffré les hiéroglyphes et grâce à quel document ?",
+      "corrige_etapes": [
+        "a) Pharaon, prêtres et hauts fonctionnaires, scribes, paysans (ou artisans avant les paysans).",
+        "b) La momification conserve le corps par retrait des organes, séchage au natron et bandelettes ; on la pratiquait parce qu’on croyait à la survie de l’âme.",
+        "c) La géométrie (arpentage), le calendrier de 365 jours, l’écriture et la médecine.",
+        "d) Champollion, en 1822, grâce à la pierre de Rosette qui présente le même texte en trois écritures."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Le dieu soleil égyptien s’appelle :",
+      "options": [
+        "Rê",
+        "Osiris",
+        "Horus",
+        "Anubis"
+      ],
+      "correctIndex": 0,
+      "explanation": "Rê éclaire le monde."
+    },
+    {
+      "question": "La déesse de la vérité et de la justice est :",
+      "options": [
+        "Maât",
+        "Isis",
+        "Nout",
+        "Bastet"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sa plume sert à peser le cœur."
+    },
+    {
+      "question": "La momification dure environ :",
+      "options": [
+        "70 jours",
+        "7 jours",
+        "3 ans",
+        "1 heure"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un travail long et précis."
+    },
+    {
+      "question": "Un scribe est :",
+      "options": [
+        "un homme qui sait écrire",
+        "un guerrier",
+        "un paysan",
+        "un prêtre"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il note impôts et lois."
+    },
+    {
+      "question": "Les hiéroglyphes ont été déchiffrés par :",
+      "options": [
+        "Champollion",
+        "Hérodote",
+        "Narmer",
+        "Alexandre"
+      ],
+      "correctIndex": 0,
+      "explanation": "En 1822."
+    },
+    {
+      "question": "Le papyrus est :",
+      "options": [
+        "une plante du Nil",
+        "une pierre",
+        "un métal",
+        "un animal"
+      ],
+      "correctIndex": 0,
+      "explanation": "On en fait une feuille."
+    },
+    {
+      "question": "Le tombeau des rois de l’Ancien Empire est :",
+      "options": [
+        "la pyramide",
+        "la mosquée",
+        "la cathédrale",
+        "le puits"
+      ],
+      "correctIndex": 0,
+      "explanation": "Comme celles de Gizeh."
+    },
+    {
+      "question": "L’année égyptienne compte :",
+      "options": [
+        "365 jours",
+        "300 jours",
+        "400 jours",
+        "12 jours"
+      ],
+      "correctIndex": 0,
+      "explanation": "12 mois de 30 jours et 5 jours en plus."
+    },
+    {
+      "question": "Les Égyptiens sont :",
+      "options": [
+        "polythéistes",
+        "monothéistes",
+        "athées",
+        "bouddhistes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils adorent plusieurs dieux."
+    },
+    {
+      "question": "Les vases canopes contiennent :",
+      "options": [
+        "les organes du défunt",
+        "de l’eau",
+        "des bijoux",
+        "du blé"
+      ],
+      "correctIndex": 0,
+      "explanation": "Poumons, foie, estomac et intestins."
+    },
+    {
+      "question": "Un griot transmet la mémoire par :",
+      "options": [
+        "la parole",
+        "l’écriture sur papyrus",
+        "la peinture",
+        "le dessin"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est une source orale."
+    }
+  ],
+  "fiche_memo": [
+    "Société en pyramide : pharaon, prêtres et fonctionnaires, scribes, artisans, paysans.",
+    "Écriture hiéroglyphique sur papyrus, déchiffrée par Champollion en 1822.",
+    "Polythéisme : Rê, Osiris, Isis, Horus, Anubis ; Maât, déesse de la justice.",
+    "Momification environ 70 jours ; jugement par la pesée du cœur contre la plume de Maât.",
+    "Tombeaux : mastaba, pyramide, hypogée de la Vallée des Rois.",
+    "Savoirs : géométrie, calendrier de 365 jours, médecine."
+  ],
+  "lexique": [
+    {
+      "terme": "Pharaon",
+      "definition": "Roi d’Égypte, dieu vivant."
+    },
+    {
+      "terme": "Scribe",
+      "definition": "Homme qui sait lire et écrire, au service de l’État."
+    },
+    {
+      "terme": "Hiéroglyphe",
+      "definition": "Signe dessiné de l’écriture égyptienne."
+    },
+    {
+      "terme": "Momie",
+      "definition": "Corps conservé par embaumement."
+    },
+    {
+      "terme": "Polythéisme",
+      "definition": "Croyance en plusieurs dieux."
+    },
+    {
+      "terme": "Hypogée",
+      "definition": "Tombe creusée dans la roche."
+    },
+    {
+      "terme": "Arpentage",
+      "definition": "Mesure des terrains."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un scribe ?",
+      "back": "Un homme qui sait écrire et travaille pour l’État."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que le polythéisme ?",
+      "back": "Croire en plusieurs dieux."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment est jugée l’âme ?",
+      "back": "Le cœur est pesé contre la plume de Maât."
+    },
+    {
+      "tag": "Date",
+      "front": "Quand Champollion déchiffre-t-il les hiéroglyphes ?",
+      "back": "En 1822, grâce à la pierre de Rosette."
+    },
+    {
+      "tag": "Liste",
+      "front": "Trois savoirs égyptiens ?",
+      "back": "Géométrie, calendrier de 365 jours, médecine."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que la momification ?",
+      "back": "La conservation du corps pour la vie après la mort."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Les civilisations antiques africaines",
+  "resume_court": "Comprendre comment était organisée la société égyptienne, quelles étaient ses croyances (dieux, momification, jugement de l’âme) et quels savoirs les Égyptiens ont inventés : écriture, mathématiques, calendrier, médecine.",
+  "schemas": [
+    {
+      "id": "6h-07-societe",
+      "titre": "Pyramide sociale et jugement de l’âme",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Pyramide sociale de l’Égypte ancienne : pharaon, prêtres et hauts fonctionnaires, scribes, artisans, paysans ; à droite, les étapes du jugement de l’âme devant Osiris avec la pesée du cœur contre la plume de Maât\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"190\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La société égyptienne</text>\n  <rect x=\"150\" y=\"36\" width=\"80\" height=\"38\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"190\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Pharaon</text>\n  <rect x=\"110\" y=\"78\" width=\"160\" height=\"38\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"190\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Prêtres, hauts fonctionnaires</text>\n  <rect x=\"70\" y=\"120\" width=\"240\" height=\"38\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"190\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Scribes</text>\n  <rect x=\"40\" y=\"162\" width=\"300\" height=\"38\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"190\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Artisans, commerçants, soldats</text>\n  <rect x=\"10\" y=\"204\" width=\"360\" height=\"44\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"190\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Paysans (grande majorité)</text>\n  <text x=\"190\" y=\"272\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">plus on monte, moins il y a de personnes</text>\n  <text x=\"555\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Après la mort : le jugement</text>\n  <rect x=\"400\" y=\"40\" width=\"300\" height=\"50\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"550\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1. Le corps est momifié</text><text x=\"550\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">environ 70 jours, puis tombeau</text>\n  <rect x=\"400\" y=\"106\" width=\"300\" height=\"50\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"550\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">2. Pesée du cœur</text><text x=\"550\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">cœur contre la plume de Maât</text>\n  <rect x=\"400\" y=\"172\" width=\"300\" height=\"50\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"550\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">3. Verdict d’Osiris</text><text x=\"550\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">juste : vie éternelle</text>\n  <text x=\"550\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Savoirs : hiéroglyphes, papyrus, géométrie, calendrier de 365 jours</text>\n  <text x=\"550\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">médecine et astronomie</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "La société égyptienne forme une pyramide : peu de personnes en haut, beaucoup en bas."
+        },
+        {
+          "num": 2,
+          "label": "Le jugement de l’âme explique la momification et les tombeaux."
+        },
+        {
+          "num": 3,
+          "label": "Les Égyptiens ont aussi inventé la géométrie, un calendrier et une médecine."
+        }
+      ]
+    }
+  ]
+}

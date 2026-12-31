@@ -1,0 +1,447 @@
+{
+  "id": "6eme-hist-10-relations-afrique",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 10,
+  "titre_chapitre": "Relations entre l’Afrique du Nord-Est et l’Afrique intérieure",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Montrer que le Sahara n’est pas une barrière totale.",
+    "Citer des produits et des techniques qui circulent.",
+    "Expliquer le rôle du dromadaire dans les échanges.",
+    "Distinguer les faits prouvés des hypothèses."
+  ],
+  "prerequis": [
+    "Connaître l’Égypte, la Nubie et Axoum.",
+    "Savoir calculer avec des multiplications."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel animal permet de traverser le Sahara ?",
+      "options": [
+        "le dromadaire",
+        "le cheval seulement",
+        "le cochon",
+        "la poule"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il supporte la chaleur et la soif."
+    },
+    {
+      "question": "Que transporte une caravane ?",
+      "options": [
+        "du sel, de l’or, des tissus",
+        "des voitures",
+        "des machines",
+        "du pétrole"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ce sont des marchandises précieuses."
+    },
+    {
+      "question": "Un fait prouvé par l’archéologie est :",
+      "options": [
+        "une certitude appuyée par des objets",
+        "une rumeur",
+        "une légende",
+        "une opinion"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il se fonde sur des traces matérielles."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Des routes entre le Nil, le Sahara et l’Afrique de l’Ouest",
+      "introduction": [
+        "On imagine parfois le Sahara comme un mur de sable qui aurait séparé l’Afrique du Nord et l’Afrique noire. Les historiens et les archéologues montrent le contraire : malgré la **désertification** progressive, des routes ont toujours relié l’Égypte, la Nubie et l’Éthiopie au reste du continent."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Un désert traversé par des routes",
+          "contenu": [
+            "Nous avons vu que le Sahara était vert il y a 9 000 ans, puis qu’il s’est asséché. Les populations ont alors migré vers le sud, vers le Sahel, le Nil, le Niger et le fleuve Sénégal. Mais les contacts n’ont pas disparu. Le désert est jalonné d’**oasis**, des points d’eau où l’on peut s’arrêter, et de **pistes** suivies par des éleveurs, des chasseurs et des marchands. La **vallée du Nil** constitue une autre grande route, du delta jusqu’au cœur de l’Afrique.",
+            "Ces voies permettent la circulation de trois choses : les **hommes** (éleveurs qui cherchent des pâturages, marchands, artisans), les **marchandises** et les **techniques**. Des peintures rupestres du Sahara montrent déjà des scènes de bétail et de chars, et des poteries très proches ont été trouvées à des milliers de kilomètres les unes des autres.",
+            "Dans la partie occidentale, le **fleuve Sénégal** joue le même rôle que le Nil à l’est : il offre de l’eau, des terres fertiles et une voie de circulation entre le Sahara et la côte. Saint-Louis, Podor, Matam et Bakel sont aujourd’hui encore des villes de bord de fleuve, héritières de routes très anciennes. Ces axes mettent en contact des éleveurs du désert, des cultivateurs de la vallée et des pêcheurs de l’océan."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Le dromadaire et les caravanes",
+          "contenu": [
+            "Pendant longtemps, les hommes traversent le Sahara à pied ou avec des ânes et des chevaux, ce qui limite beaucoup les charges. Le **dromadaire**, importé d’Asie, apparaît dans le Sahara vers le début de notre ère et s’y répand surtout entre le IIe et le IVe siècle. Il supporte la chaleur, peut rester plusieurs jours sans boire et porte jusqu’à 150 kg. Avec lui naissent les grandes **caravanes**, qui relient l’Afrique du Nord, la vallée du Nil et l’Afrique de l’Ouest.",
+            "On y échange le **sel** du Sahara, indispensable à la conservation des aliments, contre l’**or** de l’Afrique de l’Ouest, notamment celui des mines du Bambouk et de la Falémé, dans l’actuel Sénégal oriental. Les caravanes transportent aussi de l’ivoire, des tissus, des objets de cuivre, des perles, des peaux et des noix de kola. Les villes d’escale, comme les oasis, s’enrichissent grâce à ce commerce. Ce commerce ne s’arrête pas à la fin de l’Antiquité : il se poursuit et s’amplifie au Moyen Âge, quand naissent les grands royaumes du Sahel."
+          ],
+          "attention": "Méthode et pièges fréquents : ne dis pas que le Sahara « coupe » l’Afrique en deux. Il ralentit les échanges, mais ne les arrête jamais. Ne confonds pas le dromadaire, une seule bosse, adapté au désert, avec le chameau de Bactriane à deux bosses, d’Asie centrale.",
+          "tableau": {
+            "titre": "Ce qui circule entre le Nord-Est et l’intérieur",
+            "headers": [
+              "Type",
+              "Exemples",
+              "Moyens"
+            ],
+            "rows": [
+              [
+                "Marchandises",
+                "or, ivoire, sel, tissus, cuivre, perles",
+                "caravanes de dromadaires, bateaux sur le Nil"
+              ],
+              [
+                "Hommes",
+                "éleveurs, marchands, artisans, groupes qui migrent",
+                "pistes, oasis, vallée du Nil"
+              ],
+              [
+                "Techniques",
+                "travail du fer, agriculture, poterie",
+                "contacts entre artisans et commerçants"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "6h-10-echanges"
+      ]
+    },
+    {
+      "titre": "Techniques, parentés et prudence historique",
+      "introduction": [
+        "Les échanges ne transportent pas seulement des marchandises : ils transmettent des idées et des savoir-faire. Mais les historiens doivent toujours distinguer ce qui est prouvé de ce qui reste discuté."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "La diffusion de la métallurgie du fer",
+          "contenu": [
+            "Le fer est travaillé très tôt à **Méroé**, au Soudan, et dans la culture de **Nok**, au Nigeria, qui produit des statues de terre cuite et des outils de fer entre 500 avant J.-C. et 200 après J.-C. Les spécialistes discutent encore pour savoir si cette technique s’est diffusée à partir d’un seul centre ou si plusieurs peuples l’ont découverte séparément. Ce qui est certain, c’est que le fer se répand en Afrique centrale, orientale et occidentale, et qu’il change la vie des paysans : avec des haches de fer, on défriche la forêt ; avec des houes de fer, on cultive des sols plus durs.",
+            "Au Sénégal, des sites de la protohistoire ont livré des outils de fer et des traces de fonte. Des forgerons, détenteurs d’un savoir ancien, y occupent encore aujourd’hui une place particulière dans la société. L’arrivée du fer accompagne l’augmentation de la population et l’apparition de chefferies et de royaumes."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Faits attestés et hypothèses discutées",
+          "contenu": [
+            "Certains chercheurs, comme Cheikh Anta Diop, ont soutenu que de nombreux peuples d’Afrique de l’Ouest viennent de la vallée du Nil et ont gardé des traditions communes (royauté sacrée, totems, techniques agricoles). D’autres historiens jugent ces liens encore difficiles à démontrer. Le travail de l’historien consiste à séparer ce qui est **attesté** par des sources, comme des objets, des textes ou des fouilles, de ce qui reste une **hypothèse**.",
+            "Un **fait attesté** est, par exemple, la présence de poteries semblables dans plusieurs régions, ou la découverte de hauts-fourneaux à Méroé. Une **hypothèse** est une explication proposée, comme l’idée qu’un peuple en a transmis la technique à un autre. Pour la confirmer, il faut de nouvelles découvertes, des datations et des comparaisons.",
+            "Cette prudence est une règle de la méthode historique. Elle s’applique aussi à nos propres traditions : un récit de griot peut contenir des faits réels, mais il faut le confronter à des fouilles, à des textes écrits par des voyageurs ou à d’autres traditions orales. C’est ce croisement des sources qui permet de se rapprocher de la vérité."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer la charge et la distance d’une caravane",
+              "enonce": "Une caravane compte 30 dromadaires qui portent chacun 120 kg de sel. Elle parcourt 25 km par jour pendant 40 jours (valeurs choisies pour l’exercice). Quelle masse de sel transporte-t-elle et quelle distance parcourt-elle ?",
+              "etapes": [
+                "Masse totale : $30 \\times 120 = 3\\,600$ kg.",
+                "Distance : $25 \\times 40 = 1\\,000$ km."
+              ],
+              "conclusion": "La caravane transporte 3 600 kg de sel sur 1 000 km, soit 3,6 tonnes."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Produits échangés",
+      "enonce": "Cite trois produits qui circulaient entre l’Afrique intérieure et le Nord-Est africain.",
+      "corrige_etapes": [
+        "L’or, qui vient surtout des mines d’Afrique de l’Ouest, comme celles du Bambouk et de la Falémé.",
+        "L’ivoire, les peaux et les perles, produits de l’Afrique intérieure.",
+        "Le sel du Sahara et les tissus, qui circulent dans l’autre sens."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Utilité du fer",
+      "enonce": "Pourquoi l’arrivée des outils en fer (haches, houes) a-t-elle aidé les populations africaines ?",
+      "corrige_etapes": [
+        "Le fer est plus dur et plus résistant que la pierre ou le bois.",
+        "Les haches de fer permettent de défricher plus vite et les houes de fer de cultiver des sols plus durs, donc de produire davantage de nourriture.",
+        "Mieux nourries, les populations augmentent, et le fer fournit aussi des armes plus efficaces."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Le Sahara, pas une barrière",
+      "enonce": "Explique en deux phrases pourquoi le Sahara n’a jamais été une barrière totale.",
+      "corrige_etapes": [
+        "Le désert comporte des oasis et des pistes que les hommes empruntent depuis la préhistoire, et la vallée du Nil offre une autre route.",
+        "Avec le dromadaire, les caravanes transportent de lourdes charges sur de très longues distances, ce qui relie l’Afrique du Nord à l’Afrique de l’Ouest."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Une caravane du sel",
+      "enonce": "Une caravane transporte du sel du Sahara vers l’Afrique de l’Ouest, où elle l’échange contre de l’or. Elle compte 30 dromadaires, chacun portant 120 kg de sel, et parcourt 25 km par jour pendant 40 jours (valeurs choisies pour l’exercice). 1) Calcule la masse totale de sel transportée. 2) Calcule la distance parcourue. 3) Pourquoi le dromadaire a-t-il accéléré les échanges ?",
+      "corrige_etapes": [
+        "1) Masse totale : $30 \\times 120 = 3\\,600$ kg, soit 3,6 tonnes.",
+        "2) Distance : $25 \\times 40 = 1\\,000$ km.",
+        "3) Le dromadaire résiste à la chaleur et à la soif et porte de lourdes charges : les caravanes peuvent être plus grandes et plus régulières."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Fait ou hypothèse ?",
+      "enonce": "Classe chaque phrase en « fait attesté » ou « hypothèse » : a) Des hauts-fourneaux ont été retrouvés à Méroé. b) Le fer aurait été transmis de Méroé à toute l’Afrique de l’Ouest. c) Le dromadaire est utilisé dans le Sahara dès le IVe siècle. d) Les peuples d’Afrique de l’Ouest viennent tous de la vallée du Nil.",
+      "corrige_etapes": [
+        "a) Fait attesté : on a retrouvé les hauts-fourneaux eux-mêmes.",
+        "b) Hypothèse : on ne sait pas si le fer a été transmis ou découvert séparément.",
+        "c) Fait attesté : des os, des gravures et des textes le montrent.",
+        "d) Hypothèse : elle est discutée et demande d’autres preuves."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet : le Sahara, un trait d’union",
+      "enonce": "Sujet : a) Explique pourquoi on dit que le Sahara relie l’Afrique au lieu de la séparer. b) Quels rôles jouent la vallée du Nil et les oasis ? c) Cite deux techniques qui se diffusent. d) Une caravane compte 20 dromadaires portant 150 kg chacun : quelle charge totale transporte-t-elle ?",
+      "corrige_etapes": [
+        "a) Des routes, des oasis et la vallée du Nil permettent des échanges d’hommes, de marchandises et de techniques entre le Nord-Est et l’Afrique de l’Ouest.",
+        "b) Le Nil est une route navigable ; les oasis offrent de l’eau et des escales aux caravanes.",
+        "c) La métallurgie du fer et certaines pratiques agricoles et artistiques.",
+        "d) $20 \\times 150 = 3\\,000$ kg, soit 3 tonnes."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Une oasis est :",
+      "options": [
+        "un point d’eau dans le désert",
+        "une montagne",
+        "une ville du nord",
+        "un animal"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle sert d’escale."
+    },
+    {
+      "question": "Le dromadaire apparaît dans le Sahara :",
+      "options": [
+        "vers le début de notre ère",
+        "il y a 100 000 ans",
+        "au XXe siècle",
+        "avant la préhistoire"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il se répand ensuite."
+    },
+    {
+      "question": "Le sel est échangé contre :",
+      "options": [
+        "de l’or",
+        "du pétrole",
+        "des téléphones",
+        "des voitures"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le sel est précieux au Sahel."
+    },
+    {
+      "question": "La culture de Nok se trouve :",
+      "options": [
+        "au Nigeria",
+        "en Égypte",
+        "en Tunisie",
+        "en Éthiopie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle travaille le fer."
+    },
+    {
+      "question": "Méroé est célèbre pour :",
+      "options": [
+        "le fer",
+        "l’or du Bambouk",
+        "le pétrole",
+        "la soie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hauts-fourneaux au Soudan."
+    },
+    {
+      "question": "Un fait attesté repose sur :",
+      "options": [
+        "des sources et des objets",
+        "une rumeur",
+        "une opinion",
+        "un rêve"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il peut être vérifié."
+    },
+    {
+      "question": "Une hypothèse est :",
+      "options": [
+        "une explication à vérifier",
+        "une certitude absolue",
+        "une date",
+        "une carte"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle reste discutée."
+    },
+    {
+      "question": "L’or du Sénégal oriental vient de :",
+      "options": [
+        "la Falémé et du Bambouk",
+        "du Saloum",
+        "de Gorée",
+        "du Cap-Vert"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mines anciennes."
+    },
+    {
+      "question": "Une caravane est :",
+      "options": [
+        "un groupe de marchands avec leurs animaux",
+        "un navire",
+        "un avion",
+        "un village"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle traverse le désert."
+    },
+    {
+      "question": "La vallée du Nil est :",
+      "options": [
+        "une grande route naturelle",
+        "un obstacle infranchissable",
+        "un désert sans eau",
+        "une montagne"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle relie le delta à l’intérieur."
+    },
+    {
+      "question": "Le fer sert à fabriquer :",
+      "options": [
+        "des houes et des haches",
+        "du papier",
+        "du verre",
+        "des tissus"
+      ],
+      "correctIndex": 0,
+      "explanation": "Outils agricoles et armes."
+    }
+  ],
+  "fiche_memo": [
+    "Le Sahara a toujours été traversé : oasis, pistes, vallée du Nil.",
+    "Trois flux : hommes, marchandises, techniques.",
+    "Dromadaire et caravanes : sel contre or, ivoire, tissus.",
+    "Métallurgie du fer : Méroé et Nok ; elle change l’agriculture et la guerre.",
+    "Les mines d’or du Bambouk et de la Falémé sont au Sénégal oriental.",
+    "Toujours distinguer faits attestés et hypothèses."
+  ],
+  "lexique": [
+    {
+      "terme": "Oasis",
+      "definition": "Point d’eau avec végétation dans le désert."
+    },
+    {
+      "terme": "Caravane",
+      "definition": "Groupe de marchands voyageant avec des animaux."
+    },
+    {
+      "terme": "Désertification",
+      "definition": "Extension progressive du désert."
+    },
+    {
+      "terme": "Sahel",
+      "definition": "Bande de terres entre le Sahara et la savane."
+    },
+    {
+      "terme": "Hypothèse",
+      "definition": "Explication proposée mais pas encore prouvée."
+    },
+    {
+      "terme": "Fait attesté",
+      "definition": "Fait confirmé par des sources."
+    },
+    {
+      "terme": "Dromadaire",
+      "definition": "Animal à une bosse adapté au désert."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’une oasis ?",
+      "back": "Un point d’eau dans le désert."
+    },
+    {
+      "tag": "Liste",
+      "front": "Trois choses qui circulent ?",
+      "back": "Hommes, marchandises, techniques."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Pourquoi le dromadaire est-il utile ?",
+      "back": "Il porte de lourdes charges sur de longues distances."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’une hypothèse ?",
+      "back": "Une explication à vérifier."
+    },
+    {
+      "tag": "Liste",
+      "front": "Deux centres du fer ?",
+      "back": "Méroé et Nok."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Que s’échange-t-il contre de l’or ?",
+      "back": "Du sel, des tissus, du cuivre."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : Les civilisations antiques africaines",
+  "resume_court": "Comprendre que le Sahara n’a jamais coupé l’Afrique en deux : la vallée du Nil, les oasis et les pistes caravanières ont permis la circulation des hommes, des marchandises et des techniques comme la métallurgie du fer.",
+  "schemas": [
+    {
+      "id": "6h-10-echanges",
+      "titre": "Les échanges entre le Nord-Est et l’Afrique de l’Ouest",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Voies d’échanges entre l’Afrique du Nord-Est et l’Afrique intérieure : la vallée du Nil, les pistes caravanières du Sahara avec le dromadaire, et la diffusion du fer entre Nok, Méroé et l’Afrique de l’Ouest ; trois flux : marchandises, hommes, techniques\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le Sahara et le Nil : des liens, pas une barrière</text>\n  <rect x=\"20\" y=\"50\" width=\"190\" height=\"62\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"115\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Afrique du Nord-Est</text><text x=\"115\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Égypte, Nubie, Éthiopie</text>\n  <rect x=\"510\" y=\"50\" width=\"190\" height=\"62\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"605\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Afrique de l’Ouest</text><text x=\"605\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Sahel, fleuve Sénégal</text>\n  <rect x=\"250\" y=\"50\" width=\"220\" height=\"62\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Sahara</text><text x=\"360\" y=\"92\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">oasis, pistes, dromadaires</text>\n  <line x1=\"212\" y1=\"81\" x2=\"234\" y2=\"81\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"234,73 248,81 234,89\" fill=\"#0F172A\"/><line x1=\"472\" y1=\"81\" x2=\"494\" y2=\"81\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"494,73 508,81 494,89\" fill=\"#0F172A\"/>\n  <rect x=\"20\" y=\"140\" width=\"215\" height=\"130\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"127\" y=\"162\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Marchandises</text><text x=\"127\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">or, ivoire, sel</text><text x=\"127\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">tissus, cuivre, perles</text><text x=\"127\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">peaux, ébène</text><text x=\"127\" y=\"245\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">du sel contre de l’or</text>\n  <rect x=\"250\" y=\"140\" width=\"220\" height=\"130\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"162\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Hommes</text><text x=\"360\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">éleveurs, marchands</text><text x=\"360\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">migrations vers le sud</text><text x=\"360\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">quand le Sahara s’assèche</text>\n  <rect x=\"485\" y=\"140\" width=\"215\" height=\"130\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"592\" y=\"162\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Techniques</text><text x=\"592\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">métallurgie du fer</text><text x=\"592\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Nok et Méroé</text><text x=\"592\" y=\"220\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">agriculture, poterie</text><text x=\"592\" y=\"245\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">faits ou hypothèses ?</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Le Sahara est traversé par des pistes et des oasis."
+        },
+        {
+          "num": 2,
+          "label": "Trois choses circulent : des marchandises, des hommes et des techniques."
+        },
+        {
+          "num": 3,
+          "label": "Les historiens distinguent les faits attestés des hypothèses."
+        }
+      ]
+    }
+  ]
+}
