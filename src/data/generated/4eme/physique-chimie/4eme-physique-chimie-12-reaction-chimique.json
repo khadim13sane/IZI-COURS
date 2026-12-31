@@ -151,6 +151,20 @@
         "4) Dans une pièce fermée, le dioxygène s'épuise : la combustion devient incomplète et produit du monoxyde de carbone (CO), gaz incolore, inodore et très toxique, qui empêche le sang de transporter le dioxygène. Il faut cuisiner dehors ou dans un endroit bien aéré et ne jamais dormir près d'un réchaud allumé."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Application",
+      "titre": "La combustion du charbon de bois",
+      "enonce": "Dans de nombreuses cuisines de Dakar, on cuisine au charbon de bois, qu’on suppose ici constitué de carbone pur. La combustion complète est : $C + O_2 \\rightarrow CO_2$. On brûle 6,0 kg de charbon. Données : $M(C) = 12$ g/mol, $M(O) = 16$ g/mol. 1) Vérifiez que l’équation est équilibrée. 2) Calculez la quantité de matière de carbone brûlée. 3) Calculez la masse de dioxygène consommée puis la masse de dioxyde de carbone formée. Que vérifie-t-on ? 4) Quand la combustion est incomplète, il se forme du monoxyde de carbone (CO), gaz toxique. Quel conseil donner pour cuisiner au charbon ?",
+      "corrige_etapes": [
+        "1) Il y a 1 atome de C et 2 atomes de O de chaque côté : l’équation est équilibrée.",
+        "2) $n(C) = \\dfrac{6\\,000}{12} = 500$ mol.",
+        "3) L’équation montre que 1 mol de C consomme 1 mol de $O_2$ et forme 1 mol de $CO_2$ : $n(O_2) = 500$ mol et $n(CO_2) = 500$ mol. Masse de $O_2$ : $500 \\times 32 = 16\\,000$ g $= 16$ kg. Masse de $CO_2$ : $500 \\times 44 = 22\\,000$ g $= 22$ kg. On vérifie la conservation de la masse : $6 + 16 = 22$ kg.",
+        "4) Ne jamais cuisiner au charbon dans une pièce fermée : il faut aérer pour éviter l’intoxication par le monoxyde de carbone."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

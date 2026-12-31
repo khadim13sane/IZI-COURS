@@ -125,6 +125,18 @@
         "4) Éprouvette graduée, bécher, erlenmeyer, pipette, entonnoir, tube à essai."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Application",
+      "titre": "Phénomènes physiques et chimiques autour de nous",
+      "enonce": "Dans la cour d’une maison de Kaolack, on observe quatre situations : a) l’eau de mer s’évapore dans les salines et laisse des cristaux de sel ; b) du charbon de bois brûle dans le fourneau en dégageant de la chaleur et de la fumée ; c) du beurre de karité fond sous le soleil ; d) le toit en tôle rouille après la saison des pluies. 1) Classez chaque situation en phénomène physique ou phénomène chimique, en justifiant par le critère fondamental. 2) Pour les situations a) et c), nommez le changement d’état qui a lieu.",
+      "corrige_etapes": [
+        "1) Critère : dans un phénomène physique, aucune nouvelle substance n’apparaît ; dans un phénomène chimique, de nouvelles substances se forment. a) Physique : l’eau change d’état, le sel était déjà présent dans l’eau de mer. b) Chimique : le charbon se transforme en nouvelles substances (dioxyde de carbone, cendres). c) Physique : le beurre change d’état mais reste du beurre. d) Chimique : le fer se transforme en rouille, substance nouvelle.",
+        "2) a) L’eau passe de l’état liquide à l’état gazeux : c’est la vaporisation (évaporation). c) Le beurre passe de l’état solide à l’état liquide : c’est la fusion."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

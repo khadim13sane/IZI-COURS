@@ -159,6 +159,19 @@
         "4) Le corps humain est conducteur, et l'eau (surtout salée ou sale) l'est aussi : le courant peut passer par la personne et provoquer une électrocution mortelle. Il faut s'éloigner, empêcher les autres d'approcher et alerter la Senelec ou les sapeurs-pompiers."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Application",
+      "titre": "La lampe solaire d’un village près de Tambacounda",
+      "enonce": "Dans un village près de Tambacounda, une batterie alimente deux lampes $L_1$ et $L_2$. 1) Les lampes sont montées en dérivation : le courant débité par la batterie est $I = 0{,}50$ A et la lampe $L_1$ est traversée par $I_1 = 0{,}30$ A. Calculez l’intensité $I_2$ dans $L_2$ puis exprimez $I_1$ en mA. 2) On les remonte ensuite en série. La tension aux bornes de la batterie est $U = 6{,}0$ V et la tension aux bornes de $L_1$ est $U_1 = 2{,}5$ V. Calculez la tension $U_2$ aux bornes de $L_2$. (Toutes les valeurs sont choisies pour l’exercice.) 3) Dans le montage en série, si $L_1$ grille, que devient $L_2$ ? Et en dérivation ?",
+      "corrige_etapes": [
+        "1) Loi des nœuds : $I = I_1 + I_2$, donc $I_2 = 0{,}50 - 0{,}30 = 0{,}20$ A. Et $I_1 = 0{,}30 \\times 1\\,000 = 300$ mA.",
+        "2) Loi d’additivité des tensions en série : $U = U_1 + U_2$, donc $U_2 = 6{,}0 - 2{,}5 = 3{,}5$ V.",
+        "3) En série, le circuit est ouvert : $L_2$ s’éteint aussi. En dérivation, $L_2$ reste allumée car sa branche est indépendante."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

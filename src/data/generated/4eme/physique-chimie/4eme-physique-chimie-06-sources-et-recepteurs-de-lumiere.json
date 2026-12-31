@@ -173,6 +173,18 @@
         "4) Le kit solaire donne un éclairage plus puissant, propre et sûr (pas de fumée, pas de risque d'incendie), mais il demande un investissement initial. La lampe à pétrole coûte moins cher à l'achat, mais fume, présente un risque d'incendie et coûte du carburant."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Application",
+      "titre": "La Corniche de Dakar la nuit",
+      "enonce": "Le soir, sur la Corniche de Dakar, Mariama observe : un lampadaire allumé, la Lune, le feu du phare des Mamelles, un panneau de signalisation réfléchissant, la mer qui renvoie la lumière des lampadaires, et les étoiles. 1) Classez ces éléments en sources primaires et sources secondaires de lumière. 2) Une vitre claire de car rapide, un verre dépoli de salle de bain et un mur en béton : indiquez pour chacun s’il est transparent, translucide ou opaque.",
+      "corrige_etapes": [
+        "1) Sources primaires (elles produisent leur lumière) : le lampadaire, le feu du phare, les étoiles. Sources secondaires (elles renvoient la lumière reçue) : la Lune, le panneau réfléchissant, la mer.",
+        "2) La vitre claire est transparente (on voit nettement à travers). Le verre dépoli est translucide (il laisse passer la lumière, mais on ne distingue pas nettement les objets). Le mur en béton est opaque (il ne laisse pas passer la lumière)."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

@@ -91147,6 +91147,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "4) Éprouvette graduée, bécher, erlenmeyer, pipette, entonnoir, tube à essai."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Application",
+        "titre": "Phénomènes physiques et chimiques autour de nous",
+        "enonce": "Dans la cour d’une maison de Kaolack, on observe quatre situations : a) l’eau de mer s’évapore dans les salines et laisse des cristaux de sel ; b) du charbon de bois brûle dans le fourneau en dégageant de la chaleur et de la fumée ; c) du beurre de karité fond sous le soleil ; d) le toit en tôle rouille après la saison des pluies. 1) Classez chaque situation en phénomène physique ou phénomène chimique, en justifiant par le critère fondamental. 2) Pour les situations a) et c), nommez le changement d’état qui a lieu.",
+        "corrige_etapes": [
+          "1) Critère : dans un phénomène physique, aucune nouvelle substance n’apparaît ; dans un phénomène chimique, de nouvelles substances se forment. a) Physique : l’eau change d’état, le sel était déjà présent dans l’eau de mer. b) Chimique : le charbon se transforme en nouvelles substances (dioxyde de carbone, cendres). c) Physique : le beurre change d’état mais reste du beurre. d) Chimique : le fer se transforme en rouille, substance nouvelle.",
+          "2) a) L’eau passe de l’état liquide à l’état gazeux : c’est la vaporisation (évaporation). c) Le beurre passe de l’état solide à l’état liquide : c’est la fusion."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -91379,6 +91391,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "4) On choisit une éprouvette graduée de capacité proche de $250\\text{ mL}$. On la pose sur une table horizontale, on lit le niveau en plaçant l'œil à la hauteur du ménisque (partie basse de la surface du liquide)."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Application",
+        "titre": "Clôturer un terrain à Thiès",
+        "enonce": "Un commerçant de Thiès achète un terrain rectangulaire de longueur $L = 25{,}0$ m et de largeur $l = 12{,}5$ m (valeurs choisies pour l’exercice). Il veut l’entourer d’un grillage vendu 1 500 FCFA le mètre. 1) Calculez l’aire du terrain. 2) Calculez la longueur de grillage nécessaire et son prix. 3) Combien de chiffres significatifs la valeur $25{,}0$ m comporte-t-elle ? 4) Pour arroser ses plants, il remplit un bidon de 20 L. Exprimez ce volume en dm$^3$ puis en m$^3$.",
+        "corrige_etapes": [
+          "1) $A = L \\times l = 25{,}0 \\times 12{,}5 = 312{,}5 \\text{ m}^2$.",
+          "2) Le périmètre est $P = 2 \\times (25{,}0 + 12{,}5) = 75{,}0$ m. Prix : $75 \\times 1\\,500 = 112\\,500$ FCFA.",
+          "3) La valeur 25,0 comporte 3 chiffres significatifs (le zéro final compte car il indique la précision de la mesure).",
+          "4) $20 \\text{ L} = 20 \\text{ dm}^3$, et comme $1 \\text{ m}^3 = 1\\,000 \\text{ dm}^3$, on a $20 \\text{ dm}^3 = 0{,}020 \\text{ m}^3$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -91609,6 +91635,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "4) La masse volumique de l'huile ($0{,}91\\text{ g/cm}^3$) est inférieure à celle de l'eau ($1\\text{ g/cm}^3$) : à volume égal, l'huile est plus légère, donc elle flotte."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Application",
+        "titre": "L’huile d’arachide flotte-t-elle sur l’eau ?",
+        "enonce": "Une marchande de Touba pèse une bouteille de 1,5 L remplie d’huile d’arachide : la masse d’huile seule est de $1{,}38$ kg (valeur choisie pour l’exercice). 1) Calculez la masse volumique de l’huile en kg/L, puis en kg/m$^3$ et en g/cm$^3$. 2) Calculez sa densité par rapport à l’eau sachant que la masse volumique de l’eau est 1 kg/L. 3) Que se passe-t-il si l’on verse un peu d’huile dans un seau d’eau ? Justifiez. 4) Quelle est la masse de 5 L de cette huile ?",
+        "corrige_etapes": [
+          "1) $\\rho = \\dfrac{m}{V} = \\dfrac{1{,}38}{1{,}5} = 0{,}92$ kg/L. En kg/m$^3$ : $0{,}92 \\times 1\\,000 = 920$ kg/m$^3$. En g/cm$^3$ : $0{,}92$ g/cm$^3$.",
+          "2) $d = \\dfrac{\\rho_{huile}}{\\rho_{eau}} = \\dfrac{0{,}92}{1} = 0{,}92$ (sans unité).",
+          "3) L’huile est moins dense que l’eau ($0{,}92 < 1$) et ne se mélange pas avec elle : elle flotte à la surface en formant une couche au-dessus de l’eau.",
+          "4) $m = \\rho \\times V = 0{,}92 \\times 5 = 4{,}6$ kg."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -92128,6 +92168,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "4) Le corps humain est conducteur, et l'eau (surtout salée ou sale) l'est aussi : le courant peut passer par la personne et provoquer une électrocution mortelle. Il faut s'éloigner, empêcher les autres d'approcher et alerter la Senelec ou les sapeurs-pompiers."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Application",
+        "titre": "La lampe solaire d’un village près de Tambacounda",
+        "enonce": "Dans un village près de Tambacounda, une batterie alimente deux lampes $L_1$ et $L_2$. 1) Les lampes sont montées en dérivation : le courant débité par la batterie est $I = 0{,}50$ A et la lampe $L_1$ est traversée par $I_1 = 0{,}30$ A. Calculez l’intensité $I_2$ dans $L_2$ puis exprimez $I_1$ en mA. 2) On les remonte ensuite en série. La tension aux bornes de la batterie est $U = 6{,}0$ V et la tension aux bornes de $L_1$ est $U_1 = 2{,}5$ V. Calculez la tension $U_2$ aux bornes de $L_2$. (Toutes les valeurs sont choisies pour l’exercice.) 3) Dans le montage en série, si $L_1$ grille, que devient $L_2$ ? Et en dérivation ?",
+        "corrige_etapes": [
+          "1) Loi des nœuds : $I = I_1 + I_2$, donc $I_2 = 0{,}50 - 0{,}30 = 0{,}20$ A. Et $I_1 = 0{,}30 \\times 1\\,000 = 300$ mA.",
+          "2) Loi d’additivité des tensions en série : $U = U_1 + U_2$, donc $U_2 = 6{,}0 - 2{,}5 = 3{,}5$ V.",
+          "3) En série, le circuit est ouvert : $L_2$ s’éteint aussi. En dérivation, $L_2$ reste allumée car sa branche est indépendante."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -92413,6 +92466,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "4) Le kit solaire donne un éclairage plus puissant, propre et sûr (pas de fumée, pas de risque d'incendie), mais il demande un investissement initial. La lampe à pétrole coûte moins cher à l'achat, mais fume, présente un risque d'incendie et coûte du carburant."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Application",
+        "titre": "La Corniche de Dakar la nuit",
+        "enonce": "Le soir, sur la Corniche de Dakar, Mariama observe : un lampadaire allumé, la Lune, le feu du phare des Mamelles, un panneau de signalisation réfléchissant, la mer qui renvoie la lumière des lampadaires, et les étoiles. 1) Classez ces éléments en sources primaires et sources secondaires de lumière. 2) Une vitre claire de car rapide, un verre dépoli de salle de bain et un mur en béton : indiquez pour chacun s’il est transparent, translucide ou opaque.",
+        "corrige_etapes": [
+          "1) Sources primaires (elles produisent leur lumière) : le lampadaire, le feu du phare, les étoiles. Sources secondaires (elles renvoient la lumière reçue) : la Lune, le panneau réfléchissant, la mer.",
+          "2) La vitre claire est transparente (on voit nettement à travers). Le verre dépoli est translucide (il laisse passer la lumière, mais on ne distingue pas nettement les objets). Le mur en béton est opaque (il ne laisse pas passer la lumière)."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -92687,6 +92752,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "4) La longueur de l'ombre dépend de la hauteur du Soleil dans le ciel : elle change au cours de la journée. En mesurant au même moment, les rayons ont la même inclinaison pour le bâton et pour l'arbre."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "La hauteur d’un baobab et la vitesse de la lumière",
+        "enonce": "Près de Fatick, un élève veut connaître la hauteur d’un baobab sans y monter. Au même moment de la matinée, un piquet vertical de $H_1 = 1{,}00$ m a une ombre de $L_1 = 1{,}60$ m et le baobab a une ombre de $L_2 = 12{,}8$ m (valeurs choisies pour l’exercice). 1) Pourquoi peut-on utiliser la proportionnalité entre hauteurs et longueurs d’ombres ? 2) Calculez la hauteur du baobab. 3) La lumière se propage à $c = 300\\,000$ km/s. Combien de temps met-elle pour parcourir les environ 260 km qui séparent Dakar de Saint-Louis ?",
+        "corrige_etapes": [
+          "1) La lumière se propage en ligne droite et les rayons du Soleil, très éloigné, sont considérés parallèles : les triangles formés par l’objet, son ombre et le rayon sont semblables, donc hauteurs et ombres sont proportionnelles.",
+          "2) $\\dfrac{H_2}{L_2} = \\dfrac{H_1}{L_1}$, donc $H_2 = \\dfrac{1{,}00 \\times 12{,}8}{1{,}60} = 8{,}0$ m.",
+          "3) $t = \\dfrac{d}{c} = \\dfrac{260}{300\\,000} \\approx 8{,}7 \\times 10^{-4}$ s, soit moins d’une milliseconde."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -92942,6 +93020,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "4) Il doit viser en dessous et un peu plus loin que l'image qu'il voit (les pêcheurs expérimentés compensent cette déviation), ou se placer pour que le rayon soit presque perpendiculaire à la surface."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Application",
+        "titre": "Le miroir du coiffeur de la Médina",
+        "enonce": "Dans un salon de coiffure de la Médina, un client se tient debout à 2,0 m d’un grand miroir plan vertical. Un rayon lumineux issu de sa lampe de poche frappe le miroir en faisant un angle de $35^\\circ$ avec la surface du miroir (valeurs choisies pour l’exercice). 1) Calculez l’angle d’incidence et l’angle de réflexion. 2) Quel est l’angle entre le rayon incident et le rayon réfléchi ? 3) À quelle distance du client son image semble-t-elle se trouver ? 4) Sa taille est de 1,70 m : quelle est la hauteur minimale d’un miroir lui permettant de se voir entier ?",
+        "corrige_etapes": [
+          "1) L’angle d’incidence se mesure par rapport à la normale : $i = 90^\\circ - 35^\\circ = 55^\\circ$. D’après la loi de la réflexion, l’angle de réflexion est égal : $r = 55^\\circ$.",
+          "2) Angle entre les deux rayons : $i + r = 55^\\circ + 55^\\circ = 110^\\circ$.",
+          "3) L’image est symétrique du client par rapport au miroir : elle se trouve à 2,0 m derrière le miroir, donc à $2{,}0 + 2{,}0 = 4{,}0$ m du client.",
+          "4) Le miroir doit avoir au moins la moitié de la taille du client : $1{,}70 \\div 2 = 0{,}85$ m."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -93189,6 +93281,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "4) La distillation : on chauffe l'eau salée, la vapeur est condensée sur une paroi froide, et on récupère l'eau pure ; le sel reste dans le ballon."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Application",
+        "titre": "De l’eau de mer au sel des salines",
+        "enonce": "À Kaolack, des ouvriers laissent s’évaporer l’eau de mer dans des bassins pour récolter du sel. 1) L’eau de mer est-elle un mélange homogène ou hétérogène ? Un mélange d’eau et de sable ? Un mélange d’huile d’arachide et d’eau ? 2) Quelle méthode de séparation utilise-t-on pour obtenir le sel ? Et pour séparer l’eau d’un puits de son sable ? 3) Un élève chauffe de l’eau de mer et note la température d’ébullition : elle commence à 101 °C et monte jusqu’à 104 °C (valeurs choisies pour l’exercice). L’eau de mer est-elle un corps pur ? Justifiez en comparant à l’eau pure.",
+        "corrige_etapes": [
+          "1) L’eau de mer est un mélange homogène (on ne distingue pas ses constituants). L’eau et le sable forment un mélange hétérogène. L’huile et l’eau forment aussi un mélange hétérogène.",
+          "2) Pour obtenir le sel : l’évaporation (ou distillation si l’on veut aussi récupérer l’eau). Pour séparer l’eau et le sable : la décantation, puis la filtration.",
+          "3) L’eau pure bout à une température constante de 100 °C sous la pression normale. Ici la température varie de 101 °C à 104 °C : l’eau de mer n’est donc pas un corps pur, c’est un mélange."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -93447,6 +93552,18 @@ export const GENERATED_CHAPTERS_RAW = [
           "4) Un atome est la plus petite particule d'un élément chimique ; une molécule est un assemblage d'atomes liés ; un corps pur est une substance constituée d'une seule sorte de molécules ou d'entités (le sucre est un corps pur formé de molécules de saccharose)."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Application",
+        "titre": "L’or de Kédougou et le sel de cuisine",
+        "enonce": "Dans la région de Kédougou, des orpailleurs recherchent de l’or. Le symbole de l’or est Au. 1) Classez les corps suivants en corps simples ou corps composés et donnez le nom des atomes qui les constituent : l’or (Au), le sel de cuisine (NaCl), le dioxygène ($O_2$), l’eau ($H_2O$), le fer (Fe) de la tôle. 2) Le diamètre d’un atome d’or est d’environ $0{,}144$ nm. Combien d’atomes d’or, placés côte à côte, faudrait-il pour former une file de 1 cm ? (1 nm = $10^{-9}$ m.)",
+        "corrige_etapes": [
+          "1) Corps simples (un seul type d’atome) : l’or (atomes d’or), le dioxygène (atomes d’oxygène), le fer (atomes de fer). Corps composés (plusieurs types d’atomes) : le sel NaCl (sodium et chlore), l’eau $H_2O$ (hydrogène et oxygène).",
+          "2) $d = 0{,}144 \\text{ nm} = 1{,}44 \\times 10^{-10}$ m et $1 \\text{ cm} = 10^{-2}$ m. Nombre d’atomes : $N = \\dfrac{10^{-2}}{1{,}44 \\times 10^{-10}} \\approx 6{,}9 \\times 10^{7}$, soit près de 70 millions d’atomes."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -93733,6 +93850,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "3) $V = n \\times V_m = 0{,}5 \\times 24 = 12\\text{ L}$."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Application",
+        "titre": "Le sel du ceebu jën et l’eau du bidon",
+        "enonce": "Pour préparer le ceebu jën, une ménagère de Kaolack utilise 117 g de sel de cuisine (chlorure de sodium NaCl). On donne : $M(Na) = 23$ g/mol, $M(Cl) = 35{,}5$ g/mol, $M(H) = 1$ g/mol, $M(O) = 16$ g/mol et $N_A = 6{,}02 \\times 10^{23}$ mol$^{-1}$. 1) Calculez la masse molaire du chlorure de sodium. 2) Calculez la quantité de matière de sel utilisée, puis le nombre d’unités NaCl correspondant. 3) Elle remplit un bidon de 20 L d’eau (masse 20 kg). Calculez la quantité de matière d’eau $H_2O$ contenue dans le bidon.",
+        "corrige_etapes": [
+          "1) $M(NaCl) = 23 + 35{,}5 = 58{,}5$ g/mol.",
+          "2) $n = \\dfrac{m}{M} = \\dfrac{117}{58{,}5} = 2{,}0$ mol. Nombre d’unités : $N = n \\times N_A = 2{,}0 \\times 6{,}02 \\times 10^{23} = 1{,}204 \\times 10^{24}$.",
+          "3) $M(H_2O) = 2 \\times 1 + 16 = 18$ g/mol et $m = 20\\,000$ g. Donc $n = \\dfrac{20\\,000}{18} \\approx 1\\,111$ mol, soit environ $1{,}1 \\times 10^{3}$ mol."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -93997,6 +94127,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "4) Dans une pièce fermée, le dioxygène s'épuise : la combustion devient incomplète et produit du monoxyde de carbone (CO), gaz incolore, inodore et très toxique, qui empêche le sang de transporter le dioxygène. Il faut cuisiner dehors ou dans un endroit bien aéré et ne jamais dormir près d'un réchaud allumé."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Application",
+        "titre": "La combustion du charbon de bois",
+        "enonce": "Dans de nombreuses cuisines de Dakar, on cuisine au charbon de bois, qu’on suppose ici constitué de carbone pur. La combustion complète est : $C + O_2 \\rightarrow CO_2$. On brûle 6,0 kg de charbon. Données : $M(C) = 12$ g/mol, $M(O) = 16$ g/mol. 1) Vérifiez que l’équation est équilibrée. 2) Calculez la quantité de matière de carbone brûlée. 3) Calculez la masse de dioxygène consommée puis la masse de dioxyde de carbone formée. Que vérifie-t-on ? 4) Quand la combustion est incomplète, il se forme du monoxyde de carbone (CO), gaz toxique. Quel conseil donner pour cuisiner au charbon ?",
+        "corrige_etapes": [
+          "1) Il y a 1 atome de C et 2 atomes de O de chaque côté : l’équation est équilibrée.",
+          "2) $n(C) = \\dfrac{6\\,000}{12} = 500$ mol.",
+          "3) L’équation montre que 1 mol de C consomme 1 mol de $O_2$ et forme 1 mol de $CO_2$ : $n(O_2) = 500$ mol et $n(CO_2) = 500$ mol. Masse de $O_2$ : $500 \\times 32 = 16\\,000$ g $= 16$ kg. Masse de $CO_2$ : $500 \\times 44 = 22\\,000$ g $= 22$ kg. On vérifie la conservation de la masse : $6 + 16 = 22$ kg.",
+          "4) Ne jamais cuisiner au charbon dans une pièce fermée : il faut aérer pour éviter l’intoxication par le monoxyde de carbone."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [

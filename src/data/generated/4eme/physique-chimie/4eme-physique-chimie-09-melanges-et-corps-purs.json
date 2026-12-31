@@ -162,6 +162,19 @@
         "4) La distillation : on chauffe l'eau salée, la vapeur est condensée sur une paroi froide, et on récupère l'eau pure ; le sel reste dans le ballon."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Application",
+      "titre": "De l’eau de mer au sel des salines",
+      "enonce": "À Kaolack, des ouvriers laissent s’évaporer l’eau de mer dans des bassins pour récolter du sel. 1) L’eau de mer est-elle un mélange homogène ou hétérogène ? Un mélange d’eau et de sable ? Un mélange d’huile d’arachide et d’eau ? 2) Quelle méthode de séparation utilise-t-on pour obtenir le sel ? Et pour séparer l’eau d’un puits de son sable ? 3) Un élève chauffe de l’eau de mer et note la température d’ébullition : elle commence à 101 °C et monte jusqu’à 104 °C (valeurs choisies pour l’exercice). L’eau de mer est-elle un corps pur ? Justifiez en comparant à l’eau pure.",
+      "corrige_etapes": [
+        "1) L’eau de mer est un mélange homogène (on ne distingue pas ses constituants). L’eau et le sable forment un mélange hétérogène. L’huile et l’eau forment aussi un mélange hétérogène.",
+        "2) Pour obtenir le sel : l’évaporation (ou distillation si l’on veut aussi récupérer l’eau). Pour séparer l’eau et le sable : la décantation, puis la filtration.",
+        "3) L’eau pure bout à une température constante de 100 °C sous la pression normale. Ici la température varie de 101 °C à 104 °C : l’eau de mer n’est donc pas un corps pur, c’est un mélange."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

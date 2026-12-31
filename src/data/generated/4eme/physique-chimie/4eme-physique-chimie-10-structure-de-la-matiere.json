@@ -168,6 +168,18 @@
         "4) Un atome est la plus petite particule d'un élément chimique ; une molécule est un assemblage d'atomes liés ; un corps pur est une substance constituée d'une seule sorte de molécules ou d'entités (le sucre est un corps pur formé de molécules de saccharose)."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Application",
+      "titre": "L’or de Kédougou et le sel de cuisine",
+      "enonce": "Dans la région de Kédougou, des orpailleurs recherchent de l’or. Le symbole de l’or est Au. 1) Classez les corps suivants en corps simples ou corps composés et donnez le nom des atomes qui les constituent : l’or (Au), le sel de cuisine (NaCl), le dioxygène ($O_2$), l’eau ($H_2O$), le fer (Fe) de la tôle. 2) Le diamètre d’un atome d’or est d’environ $0{,}144$ nm. Combien d’atomes d’or, placés côte à côte, faudrait-il pour former une file de 1 cm ? (1 nm = $10^{-9}$ m.)",
+      "corrige_etapes": [
+        "1) Corps simples (un seul type d’atome) : l’or (atomes d’or), le dioxygène (atomes d’oxygène), le fer (atomes de fer). Corps composés (plusieurs types d’atomes) : le sel NaCl (sodium et chlore), l’eau $H_2O$ (hydrogène et oxygène).",
+        "2) $d = 0{,}144 \\text{ nm} = 1{,}44 \\times 10^{-10}$ m et $1 \\text{ cm} = 10^{-2}$ m. Nombre d’atomes : $N = \\dfrac{10^{-2}}{1{,}44 \\times 10^{-10}} \\approx 6{,}9 \\times 10^{7}$, soit près de 70 millions d’atomes."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

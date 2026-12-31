@@ -141,6 +141,20 @@
         "4) On choisit une éprouvette graduée de capacité proche de $250\\text{ mL}$. On la pose sur une table horizontale, on lit le niveau en plaçant l'œil à la hauteur du ménisque (partie basse de la surface du liquide)."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Application",
+      "titre": "Clôturer un terrain à Thiès",
+      "enonce": "Un commerçant de Thiès achète un terrain rectangulaire de longueur $L = 25{,}0$ m et de largeur $l = 12{,}5$ m (valeurs choisies pour l’exercice). Il veut l’entourer d’un grillage vendu 1 500 FCFA le mètre. 1) Calculez l’aire du terrain. 2) Calculez la longueur de grillage nécessaire et son prix. 3) Combien de chiffres significatifs la valeur $25{,}0$ m comporte-t-elle ? 4) Pour arroser ses plants, il remplit un bidon de 20 L. Exprimez ce volume en dm$^3$ puis en m$^3$.",
+      "corrige_etapes": [
+        "1) $A = L \\times l = 25{,}0 \\times 12{,}5 = 312{,}5 \\text{ m}^2$.",
+        "2) Le périmètre est $P = 2 \\times (25{,}0 + 12{,}5) = 75{,}0$ m. Prix : $75 \\times 1\\,500 = 112\\,500$ FCFA.",
+        "3) La valeur 25,0 comporte 3 chiffres significatifs (le zéro final compte car il indique la précision de la mesure).",
+        "4) $20 \\text{ L} = 20 \\text{ dm}^3$, et comme $1 \\text{ m}^3 = 1\\,000 \\text{ dm}^3$, on a $20 \\text{ dm}^3 = 0{,}020 \\text{ m}^3$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

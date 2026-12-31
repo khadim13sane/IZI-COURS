@@ -160,6 +160,20 @@
         "4) La masse volumique de l'huile ($0{,}91\\text{ g/cm}^3$) est inférieure à celle de l'eau ($1\\text{ g/cm}^3$) : à volume égal, l'huile est plus légère, donc elle flotte."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Application",
+      "titre": "L’huile d’arachide flotte-t-elle sur l’eau ?",
+      "enonce": "Une marchande de Touba pèse une bouteille de 1,5 L remplie d’huile d’arachide : la masse d’huile seule est de $1{,}38$ kg (valeur choisie pour l’exercice). 1) Calculez la masse volumique de l’huile en kg/L, puis en kg/m$^3$ et en g/cm$^3$. 2) Calculez sa densité par rapport à l’eau sachant que la masse volumique de l’eau est 1 kg/L. 3) Que se passe-t-il si l’on verse un peu d’huile dans un seau d’eau ? Justifiez. 4) Quelle est la masse de 5 L de cette huile ?",
+      "corrige_etapes": [
+        "1) $\\rho = \\dfrac{m}{V} = \\dfrac{1{,}38}{1{,}5} = 0{,}92$ kg/L. En kg/m$^3$ : $0{,}92 \\times 1\\,000 = 920$ kg/m$^3$. En g/cm$^3$ : $0{,}92$ g/cm$^3$.",
+        "2) $d = \\dfrac{\\rho_{huile}}{\\rho_{eau}} = \\dfrac{0{,}92}{1} = 0{,}92$ (sans unité).",
+        "3) L’huile est moins dense que l’eau ($0{,}92 < 1$) et ne se mélange pas avec elle : elle flotte à la surface en formant une couche au-dessus de l’eau.",
+        "4) $m = \\rho \\times V = 0{,}92 \\times 5 = 4{,}6$ kg."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

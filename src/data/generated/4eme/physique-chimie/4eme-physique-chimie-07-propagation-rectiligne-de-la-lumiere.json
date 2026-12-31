@@ -167,6 +167,19 @@
         "4) La longueur de l'ombre dépend de la hauteur du Soleil dans le ciel : elle change au cours de la journée. En mesurant au même moment, les rayons ont la même inclinaison pour le bâton et pour l'arbre."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "La hauteur d’un baobab et la vitesse de la lumière",
+      "enonce": "Près de Fatick, un élève veut connaître la hauteur d’un baobab sans y monter. Au même moment de la matinée, un piquet vertical de $H_1 = 1{,}00$ m a une ombre de $L_1 = 1{,}60$ m et le baobab a une ombre de $L_2 = 12{,}8$ m (valeurs choisies pour l’exercice). 1) Pourquoi peut-on utiliser la proportionnalité entre hauteurs et longueurs d’ombres ? 2) Calculez la hauteur du baobab. 3) La lumière se propage à $c = 300\\,000$ km/s. Combien de temps met-elle pour parcourir les environ 260 km qui séparent Dakar de Saint-Louis ?",
+      "corrige_etapes": [
+        "1) La lumière se propage en ligne droite et les rayons du Soleil, très éloigné, sont considérés parallèles : les triangles formés par l’objet, son ombre et le rayon sont semblables, donc hauteurs et ombres sont proportionnelles.",
+        "2) $\\dfrac{H_2}{L_2} = \\dfrac{H_1}{L_1}$, donc $H_2 = \\dfrac{1{,}00 \\times 12{,}8}{1{,}60} = 8{,}0$ m.",
+        "3) $t = \\dfrac{d}{c} = \\dfrac{260}{300\\,000} \\approx 8{,}7 \\times 10^{-4}$ s, soit moins d’une milliseconde."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

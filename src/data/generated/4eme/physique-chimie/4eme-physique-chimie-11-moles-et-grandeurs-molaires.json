@@ -170,6 +170,19 @@
         "3) $V = n \\times V_m = 0{,}5 \\times 24 = 12\\text{ L}$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Application",
+      "titre": "Le sel du ceebu jën et l’eau du bidon",
+      "enonce": "Pour préparer le ceebu jën, une ménagère de Kaolack utilise 117 g de sel de cuisine (chlorure de sodium NaCl). On donne : $M(Na) = 23$ g/mol, $M(Cl) = 35{,}5$ g/mol, $M(H) = 1$ g/mol, $M(O) = 16$ g/mol et $N_A = 6{,}02 \\times 10^{23}$ mol$^{-1}$. 1) Calculez la masse molaire du chlorure de sodium. 2) Calculez la quantité de matière de sel utilisée, puis le nombre d’unités NaCl correspondant. 3) Elle remplit un bidon de 20 L d’eau (masse 20 kg). Calculez la quantité de matière d’eau $H_2O$ contenue dans le bidon.",
+      "corrige_etapes": [
+        "1) $M(NaCl) = 23 + 35{,}5 = 58{,}5$ g/mol.",
+        "2) $n = \\dfrac{m}{M} = \\dfrac{117}{58{,}5} = 2{,}0$ mol. Nombre d’unités : $N = n \\times N_A = 2{,}0 \\times 6{,}02 \\times 10^{23} = 1{,}204 \\times 10^{24}$.",
+        "3) $M(H_2O) = 2 \\times 1 + 16 = 18$ g/mol et $m = 20\\,000$ g. Donc $n = \\dfrac{20\\,000}{18} \\approx 1\\,111$ mol, soit environ $1{,}1 \\times 10^{3}$ mol."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

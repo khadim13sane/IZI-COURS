@@ -138,6 +138,20 @@
         "4) Il doit viser en dessous et un peu plus loin que l'image qu'il voit (les pêcheurs expérimentés compensent cette déviation), ou se placer pour que le rayon soit presque perpendiculaire à la surface."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Application",
+      "titre": "Le miroir du coiffeur de la Médina",
+      "enonce": "Dans un salon de coiffure de la Médina, un client se tient debout à 2,0 m d’un grand miroir plan vertical. Un rayon lumineux issu de sa lampe de poche frappe le miroir en faisant un angle de $35^\\circ$ avec la surface du miroir (valeurs choisies pour l’exercice). 1) Calculez l’angle d’incidence et l’angle de réflexion. 2) Quel est l’angle entre le rayon incident et le rayon réfléchi ? 3) À quelle distance du client son image semble-t-elle se trouver ? 4) Sa taille est de 1,70 m : quelle est la hauteur minimale d’un miroir lui permettant de se voir entier ?",
+      "corrige_etapes": [
+        "1) L’angle d’incidence se mesure par rapport à la normale : $i = 90^\\circ - 35^\\circ = 55^\\circ$. D’après la loi de la réflexion, l’angle de réflexion est égal : $r = 55^\\circ$.",
+        "2) Angle entre les deux rayons : $i + r = 55^\\circ + 55^\\circ = 110^\\circ$.",
+        "3) L’image est symétrique du client par rapport au miroir : elle se trouve à 2,0 m derrière le miroir, donc à $2{,}0 + 2{,}0 = 4{,}0$ m du client.",
+        "4) Le miroir doit avoir au moins la moitié de la taille du client : $1{,}70 \\div 2 = 0{,}85$ m."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [
