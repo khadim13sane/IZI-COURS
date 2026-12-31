@@ -1,0 +1,451 @@
+{
+  "id": "6eme-hist-20-christianisme",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 20,
+  "titre_chapitre": "Le christianisme et son expansion dans le monde romain",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Raconter la naissance et la diffusion du christianisme.",
+    "Expliquer les persécutions, puis 313 et 392.",
+    "Décrire l’organisation des premières communautés.",
+    "Citer le rôle de l’Afrique dans l’histoire chrétienne."
+  ],
+  "prerequis": [
+    "Connaître l’Empire romain et la Palestine antique.",
+    "Savoir définir monothéisme."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Le christianisme est né :",
+      "options": [
+        "en Palestine",
+        "en Chine",
+        "au Sénégal",
+        "au Brésil"
+      ],
+      "correctIndex": 0,
+      "explanation": "Au Ier siècle apr. J.-C."
+    },
+    {
+      "question": "L’édit de Milan de 313 :",
+      "options": [
+        "autorise le christianisme",
+        "l’interdit",
+        "détruit Rome",
+        "crée l’écriture"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est Constantin qui le décide."
+    },
+    {
+      "question": "Un évêque est :",
+      "options": [
+        "le chef d’une communauté chrétienne",
+        "un empereur",
+        "un soldat",
+        "un marchand"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il dirige l’Église d’une ville."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "D’une religion persécutée à la religion officielle",
+      "introduction": [
+        "Le christianisme est aujourd’hui la religion de plusieurs milliards de personnes. À son origine, c’est un petit groupe de croyants dans une province éloignée de l’Empire romain. Comment est-il devenu, en quelques siècles, la religion de l’Empire ?"
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Naissance et diffusion",
+          "contenu": [
+            "Le christianisme naît en **Palestine**, au **Ier siècle** de notre ère, autour de l’enseignement de **Jésus de Nazareth**. Ses disciples l’appellent le **Christ**, mot grec qui signifie « l’oint », d’où le nom de **chrétiens**. Le christianisme est une religion **monothéiste**, qui prêche l’amour du prochain, le pardon et l’espérance du salut. Son livre sacré est la **Bible**, qui comprend l’Ancien Testament, repris du judaïsme, et le **Nouveau Testament**, composé des **Évangiles** et d’autres textes.",
+            "Après la mort de Jésus, ses disciples, les **apôtres**, comme **Pierre** et **Paul**, font connaître son message. Paul, citoyen romain, voyage beaucoup en Méditerranée. Les chrétiens profitent des **routes** et des **ports** de l’Empire, sûrs depuis la Pax Romana, pour se répandre. Les premières communautés se forment dans les villes : à Jérusalem, Antioche, Alexandrie, Rome et Carthage. Elles accueillent des gens de toutes conditions : des pauvres, des esclaves, des femmes, des marchands, des soldats.",
+            "Le message se diffuse d’abord par la parole : les premiers chrétiens racontent, prient ensemble et s’entraident, un peu comme dans une famille élargie ou une confrérie d’aujourd’hui. Les Évangiles sont rédigés quelques dizaines d’années après la mort de Jésus, d’abord en grec, la langue la plus parlée en Méditerranée orientale. Les textes sont copiés à la main sur des rouleaux de papyrus puis sur des livres de parchemin, ce qui coûte cher et demande des copistes patients."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confonds pas « autoriser » une religion (313) et en faire la religion « officielle » (392). Retiens aussi que les persécutions ne durent pas sans interruption : elles sont plus ou moins fortes selon les empereurs.",
+          "tableau": {
+            "titre": "Du Ier au IVe siècle",
+            "headers": [
+              "Date",
+              "Événement",
+              "Conséquence"
+            ],
+            "rows": [
+              [
+                "Ier siècle",
+                "naissance du christianisme en Palestine",
+                "les apôtres diffusent le message"
+              ],
+              [
+                "Ier – IIIe siècles",
+                "persécutions par moments",
+                "les chrétiens se cachent, certains sont martyrs"
+              ],
+              [
+                "313",
+                "édit de Milan (Constantin)",
+                "les chrétiens sont libres de pratiquer"
+              ],
+              [
+                "392",
+                "Théodose",
+                "le christianisme devient la religion officielle"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Persécutions, 313 et 392",
+          "contenu": [
+            "Les Romains tolèrent beaucoup de religions, mais ils demandent d’honorer l’empereur comme un être sacré. Les chrétiens refusent, car ils n’adorent qu’un seul Dieu : on les accuse donc de manquer de loyauté. Selon les époques, ils sont surveillés, emprisonnés, voire condamnés à mort. Ceux qui meurent pour leur foi sont appelés des **martyrs**. Malgré cela, le nombre de chrétiens augmente. Les plus grandes persécutions ont lieu sous Néron au Ier siècle, puis sous Dioclétien au début du IVe siècle, mais elles échouent : l’exemple des martyrs impressionne beaucoup de gens et donne à la foi une grande force. Pour l’historien, ces événements sont connus par des récits de chrétiens et de Romains, qu’il faut comparer entre eux comme on le fait pour tout document.",
+            "En **313**, l’empereur **Constantin** et son collègue Licinius signent l’**édit de Milan**, qui accorde la **liberté de culte** aux chrétiens et leur rend leurs biens. Constantin favorise ensuite l’Église. À la fin du IVe siècle, l’empereur **Théodose** interdit peu à peu les anciens cultes : une loi de 380 puis des lois de 391–392 font du christianisme la **religion officielle** de l’Empire. Le programme retient la date de **392**. En quatre-vingts ans, la religion persécutée est devenue celle de l’État."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Le temps entre 313 et 392",
+              "enonce": "Combien d’années séparent l’édit de Milan (313) de la reconnaissance comme religion officielle (392) ?",
+              "etapes": [
+                "Après J.-C., les années augmentent avec le temps.",
+                "On soustrait : $392 - 313 = 79$."
+              ],
+              "conclusion": "Il s’écoule 79 ans, soit presque quatre-vingts ans."
+            }
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6h-20-christianisme"
+      ]
+    },
+    {
+      "titre": "L’organisation de l’Église et l’Afrique",
+      "introduction": [
+        "Au fur et à mesure de sa croissance, la communauté chrétienne s’organise et trouve des penseurs dans toutes les régions de l’Empire, y compris en Afrique."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Évêques, basiliques et Évangiles",
+          "contenu": [
+            "Les communautés chrétiennes s’organisent dans les villes autour d’un **évêque**, qui dirige l’Église d’une ville et de la région voisine. Les fidèles se réunissent d’abord dans des maisons, puis, après 313, dans de grands édifices appelés **basiliques**, mot d’origine romaine : ce sont des halles à plusieurs nefs, auparavant utilisées pour la justice et le commerce. On y lit les **Évangiles** et on y célèbre la prière.",
+            "À partir du IVe siècle, l’**Église** joue un rôle central dans la société : elle s’occupe des pauvres, des malades et des orphelins, copie des manuscrits et fonde des écoles. Les chrétiens prennent l’habitude de compter les années à partir de la naissance de Jésus, d’où notre système « avant » et « après J.-C. » que nous utilisons depuis le début de l’année."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "L’Afrique et le christianisme",
+          "contenu": [
+            "L’Afrique joue un rôle majeur dans cette histoire. En **Égypte**, la ville d’**Alexandrie** est un grand centre de savoir chrétien. À **Carthage**, des écrivains comme **Tertullien** défendent la foi chrétienne en latin. Plus au sud, au royaume d’**Axoum**, le roi **Ezana** adopte le christianisme vers 330–340 : l’Éthiopie est l’un des plus anciens États chrétiens du monde, comme on l’a vu au chapitre 9.",
+            "Le plus célèbre penseur africain est **saint Augustin** (354–430), né à Thagaste, dans l’actuelle Algérie, et devenu **évêque d’Hippone**. Il écrit en latin des ouvrages comme les **Confessions** et influence durablement la pensée chrétienne. Cet exemple montre que l’Afrique ne reçoit pas seulement des idées : elle en produit.",
+            "Au Sénégal, une minorité de la population est chrétienne et vit en bonne entente avec la majorité musulmane. Chaque année, de nombreux musulmans participent au pèlerinage marial de **Popenguine**, organisé par l’Église catholique : cela montre le respect mutuel qui caractérise le vivre-ensemble dans le pays."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Dates et événements",
+      "enonce": "Associe chaque date à son événement : Ier siècle ; 313 ; 392.",
+      "corrige_etapes": [
+        "Ier siècle : naissance du christianisme en Palestine, autour de Jésus de Nazareth.",
+        "313 : édit de Milan, par lequel l’empereur Constantin autorise le christianisme.",
+        "392 : Théodose en fait la religion officielle de l’Empire romain."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Un penseur africain",
+      "enonce": "Savais-tu qu’un des plus grands penseurs chrétiens de l’Antiquité était africain (saint Augustin, évêque d’Hippone, en actuelle Algérie) ? Que montre cet exemple ?",
+      "corrige_etapes": [
+        "L’Afrique du Nord faisait partie de l’Empire romain et de son monde chrétien.",
+        "Des Africains ont contribué à la pensée et à la culture de l’Antiquité.",
+        "L’histoire du christianisme ne se limite donc pas à l’Europe : l’Afrique en est une terre ancienne."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Résumer le changement de statut",
+      "enonce": "Résume en 2 phrases le changement de statut des chrétiens entre le Ier et le IVe siècle.",
+      "corrige_etapes": [
+        "Du Ier au IIIe siècle, les chrétiens forment une petite minorité souvent surveillée ou persécutée parce qu’ils refusent d’adorer l’empereur.",
+        "Au IVe siècle, ils obtiennent la liberté de culte en 313, puis le christianisme devient la religion officielle de l’Empire en 392."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Autoriser ou imposer ?",
+      "enonce": "En 313, l’édit de Milan autorise le christianisme ; en 392, Théodose en fait la religion officielle de l’Empire romain. Au Sénégal, des musulmans participent chaque année au pèlerinage marial de Popenguine, organisé par l’Église catholique. 1) Calcule le temps écoulé entre 313 et 392. 2) Quelle est la différence entre « autoriser » une religion et en faire la religion « officielle » ? 3) Que montre l’exemple de Popenguine sur le vivre-ensemble au Sénégal ?",
+      "corrige_etapes": [
+        "1) $392 - 313 = 79$ ans.",
+        "2) Autoriser, c’est laisser chacun pratiquer librement ; religion officielle, c’est celle que l’État reconnaît et soutient, parfois au détriment des autres cultes.",
+        "3) Les croyants de religions différentes se respectent, se rendent visite et participent aux fêtes des uns et des autres : c’est le vivre-ensemble."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Augustin et les dates",
+      "enonce": "Saint Augustin vit de 354 à 430. 1) Quel âge a-t-il à sa mort ? 2) Est-il né avant ou après l’édit de Milan de 313 ? De combien d’années ? 3) Est-il né avant ou après l’année 392 où le christianisme devient religion officielle ?",
+      "corrige_etapes": [
+        "1) $430 - 354 = 76$ ans.",
+        "2) Après : $354 - 313 = 41$ ans après l’édit de Milan.",
+        "3) Avant : il naît 38 ans avant 392 ($392 - 354 = 38$), il a donc 38 ans en 392."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet : le christianisme et l’Empire",
+      "enonce": "Sujet : a) Où et quand naît le christianisme ? b) Pourquoi les premiers chrétiens sont-ils parfois persécutés ? c) Quelles sont les décisions de 313 et de 392 ? d) Cite un penseur africain chrétien et un lieu d’Afrique important pour le christianisme.",
+      "corrige_etapes": [
+        "a) En Palestine, au Ier siècle après J.-C., autour de Jésus de Nazareth.",
+        "b) Ils refusent d’adorer l’empereur comme un dieu, ce que les Romains considèrent comme un manque de loyauté.",
+        "c) 313 : Constantin autorise le christianisme (édit de Milan) ; 392 : Théodose en fait la religion officielle de l’Empire.",
+        "d) Saint Augustin, évêque d’Hippone ; on peut citer aussi Carthage, Alexandrie ou le royaume d’Axoum."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Le christianisme naît :",
+      "options": [
+        "au Ier siècle en Palestine",
+        "au VIIe siècle en Arabie",
+        "au Xe siècle avant J.-C. à Jérusalem",
+        "au Ve siècle à Athènes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Autour de Jésus de Nazareth."
+    },
+    {
+      "question": "Les apôtres Pierre et Paul :",
+      "options": [
+        "diffusent le message chrétien",
+        "dirigent l’armée romaine",
+        "fondent Carthage",
+        "inventent l’alphabet"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils voyagent dans l’Empire."
+    },
+    {
+      "question": "Le livre sacré des chrétiens est :",
+      "options": [
+        "la Bible",
+        "le Coran",
+        "la Torah seule",
+        "le papyrus"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ancien et Nouveau Testament."
+    },
+    {
+      "question": "Les Évangiles font partie :",
+      "options": [
+        "du Nouveau Testament",
+        "du Coran",
+        "du Code d’Hammourabi",
+        "de l’Iliade"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils racontent la vie de Jésus."
+    },
+    {
+      "question": "Les premiers chrétiens sont persécutés car ils :",
+      "options": [
+        "refusent d’adorer l’empereur",
+        "sont riches",
+        "parlent grec",
+        "sont étrangers"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils n’adorent qu’un seul Dieu."
+    },
+    {
+      "question": "L’édit de Milan date de :",
+      "options": [
+        "313",
+        "392",
+        "476",
+        "27 av. J.-C."
+      ],
+      "correctIndex": 0,
+      "explanation": "Constantin autorise le christianisme."
+    },
+    {
+      "question": "Théodose fait du christianisme la religion officielle en :",
+      "options": [
+        "392",
+        "313",
+        "212",
+        "1960"
+      ],
+      "correctIndex": 0,
+      "explanation": "Date retenue au programme."
+    },
+    {
+      "question": "Un évêque dirige :",
+      "options": [
+        "une communauté chrétienne",
+        "une légion",
+        "un port",
+        "un temple grec"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dans une ville et sa région."
+    },
+    {
+      "question": "Une basilique est :",
+      "options": [
+        "un grand édifice où l’on se réunit",
+        "une route",
+        "un bateau",
+        "un papyrus"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mot d’origine romaine."
+    },
+    {
+      "question": "Saint Augustin est évêque d’Hippone, en :",
+      "options": [
+        "Afrique du Nord",
+        "Gaule",
+        "Grèce",
+        "Chine"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dans l’actuelle Algérie."
+    },
+    {
+      "question": "Le pèlerinage de Popenguine est :",
+      "options": [
+        "un pèlerinage catholique au Sénégal",
+        "une fête musulmane",
+        "une guerre",
+        "un marché"
+      ],
+      "correctIndex": 0,
+      "explanation": "Des musulmans y participent aussi."
+    }
+  ],
+  "fiche_memo": [
+    "Christianisme : né en Palestine au Ier siècle, autour de Jésus de Nazareth.",
+    "Apôtres Pierre et Paul : diffusion le long des routes de l’Empire.",
+    "Persécutions : refus d’adorer l’empereur ; martyrs.",
+    "313 : édit de Milan (Constantin) ; 392 : religion officielle (Théodose).",
+    "Église : évêque, basilique, Évangiles (Nouveau Testament).",
+    "Afrique : Alexandrie, Carthage, Axoum ; saint Augustin, évêque d’Hippone."
+  ],
+  "lexique": [
+    {
+      "terme": "Christ",
+      "definition": "Mot grec signifiant « l’oint », nom donné à Jésus."
+    },
+    {
+      "terme": "Apôtre",
+      "definition": "Disciple chargé de diffuser le message de Jésus."
+    },
+    {
+      "terme": "Martyr",
+      "definition": "Chrétien mort pour sa foi."
+    },
+    {
+      "terme": "Évêque",
+      "definition": "Chef d’une communauté chrétienne."
+    },
+    {
+      "terme": "Basilique",
+      "definition": "Grand édifice de réunion devenu église."
+    },
+    {
+      "terme": "Évangile",
+      "definition": "Texte racontant la vie et l’enseignement de Jésus."
+    },
+    {
+      "terme": "Religion officielle",
+      "definition": "Religion reconnue et soutenue par l’État."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Date",
+      "front": "Quand naît le christianisme ?",
+      "back": "Au Ier siècle, en Palestine."
+    },
+    {
+      "tag": "Date",
+      "front": "Que décide l’édit de Milan en 313 ?",
+      "back": "La liberté de culte pour les chrétiens."
+    },
+    {
+      "tag": "Date",
+      "front": "Que décide Théodose en 392 ?",
+      "back": "Le christianisme devient la religion officielle."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un évêque ?",
+      "back": "Le chef d’une communauté chrétienne."
+    },
+    {
+      "tag": "Personnage",
+      "front": "Qui est saint Augustin ?",
+      "back": "Un penseur chrétien africain, évêque d’Hippone."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un martyr ?",
+      "back": "Un chrétien mort pour sa foi."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 4 : Les civilisations antiques de l’Europe",
+  "resume_court": "Comprendre comment le christianisme, né en Palestine au Ier siècle, se répand dans l’Empire romain malgré les persécutions, devient libre en 313 puis religion officielle à la fin du IVe siècle, et quelle place l’Afrique du Nord a tenue dans cette histoire, avec saint Augustin.",
+  "schemas": [
+    {
+      "id": "6h-20-christianisme",
+      "titre": "Le christianisme dans l’Empire romain",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Frise du christianisme dans l’Empire romain : naissance au Ier siècle en Palestine, persécutions, édit de Milan en 313 avec Constantin, religion officielle sous Théodose en 392 ; en dessous, organisation avec évêque et basilique et rôle de saint Augustin évêque d’Hippone\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le christianisme dans l’Empire romain</text>\n  <line x1=\"30\" y1=\"92\" x2=\"690\" y2=\"92\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <line x1=\"70\" y1=\"84\" x2=\"70\" y2=\"100\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"70\" y=\"74\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Ier siècle</text><text x=\"70\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">naissance en Palestine</text><text x=\"70\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">Jésus de Nazareth</text>\n  <line x1=\"260\" y1=\"84\" x2=\"260\" y2=\"100\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"260\" y=\"74\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Ier – IIIe siècles</text><text x=\"260\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">persécutions</text><text x=\"260\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">et expansion</text>\n  <line x1=\"450\" y1=\"84\" x2=\"450\" y2=\"100\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"450\" y=\"74\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">313</text><text x=\"450\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">édit de Milan</text><text x=\"450\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">Constantin : liberté</text>\n  <line x1=\"640\" y1=\"84\" x2=\"640\" y2=\"100\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"640\" y=\"74\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">392</text><text x=\"640\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">religion officielle</text><text x=\"640\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">Théodose</text>\n  <rect x=\"20\" y=\"160\" width=\"215\" height=\"126\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"127\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Une communauté</text><text x=\"127\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">dirigée par un évêque</text><text x=\"127\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">réunie dans une basilique</text><text x=\"127\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">lecture des Évangiles</text><text x=\"127\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">(Nouveau Testament)</text>\n  <rect x=\"253\" y=\"160\" width=\"215\" height=\"126\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Une Église en Afrique</text><text x=\"360\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Carthage, Alexandrie</text><text x=\"360\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Saint Augustin (354–430)</text><text x=\"360\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">évêque d’Hippone</text><text x=\"360\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">actuelle Algérie</text>\n  <rect x=\"486\" y=\"160\" width=\"214\" height=\"126\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"593\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Pourquoi persécutés ?</text><text x=\"593\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">refus d’adorer l’empereur</text><text x=\"593\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">comme un dieu</text><text x=\"593\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">amour du prochain,</text><text x=\"593\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">monothéisme</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Naissance au Ier siècle, édit de Milan en 313, religion officielle en 392."
+        },
+        {
+          "num": 2,
+          "label": "Une communauté s’organise autour d’un évêque et d’une basilique."
+        },
+        {
+          "num": 3,
+          "label": "L’Afrique donne des penseurs comme saint Augustin, évêque d’Hippone."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,450 @@
+{
+  "id": "6eme-hist-17-civilisations-grecques",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 17,
+  "titre_chapitre": "Les civilisations grecques",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Décrire la religion grecque et les Jeux olympiques.",
+    "Citer des philosophes et des savants grecs.",
+    "Reconnaître le Parthénon et les ordres d’architecture.",
+    "Relier le vocabulaire actuel à ses racines grecques."
+  ],
+  "prerequis": [
+    "Connaître les cités grecques.",
+    "Savoir définir polythéisme."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Le temple d’Athéna à Athènes est :",
+      "options": [
+        "le Parthénon",
+        "la ziggourat",
+        "la pyramide de Khéops",
+        "le Colisée"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il se trouve sur l’Acropole."
+    },
+    {
+      "question": "Pythagore et Thalès sont des :",
+      "options": [
+        "mathématiciens grecs",
+        "rois d’Égypte",
+        "dieux romains",
+        "marins phéniciens"
+      ],
+      "correctIndex": 0,
+      "explanation": "Leurs théorèmes sont étudiés au collège."
+    },
+    {
+      "question": "Les Jeux olympiques antiques avaient lieu à :",
+      "options": [
+        "Olympie",
+        "Carthage",
+        "Babylone",
+        "Dakar"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tous les quatre ans."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Croyances, fêtes, arts et savoirs",
+      "introduction": [
+        "Les Grecs n’ont pas bâti un grand empire durable, mais leur influence sur le monde est immense. Beaucoup de mots, d’idées et de jeux que nous connaissons viennent d’eux. Voyons ce que contenait leur civilisation."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les dieux de l’Olympe et les Jeux olympiques",
+          "contenu": [
+            "Les Grecs sont **polythéistes**. Ils croient que de nombreux dieux vivent sur le **mont Olympe**, la plus haute montagne de Grèce. **Zeus** est le roi des dieux. **Athéna** est la déesse de la sagesse et la protectrice d’Athènes. **Poséidon** règne sur la mer, **Apollon** sur les arts et la lumière. Ces dieux ont des qualités et des défauts humains : ils s’aiment, se disputent, se vengent. On les honore par des **sacrifices**, des prières, des fêtes et des temples.",
+            "Pour honorer Zeus, les Grecs organisent à **Olympie**, tous les **quatre ans**, les **Jeux olympiques**. La tradition en place le début en 776 av. J.-C. Des athlètes de toutes les cités viennent y courir, lutter, lancer le disque ou le javelot. Pour permettre à chacun de voyager en sécurité, on proclame une **trêve sacrée** : les guerres s’arrêtent le temps des Jeux. Le vainqueur reçoit une couronne de feuilles d’olivier, et son nom est célébré dans toute sa cité. Les concurrents sont des hommes libres, et seuls les hommes assistent aux épreuves ; les femmes ont leurs propres jeux, consacrés à la déesse Héra. Les Jeux modernes, recréés en 1896, reprennent le nom et l’esprit de ces fêtes, et Dakar a été choisie pour accueillir en 2026 les Jeux olympiques de la jeunesse."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confonds pas les dieux grecs (Zeus, Athéna) et leurs équivalents romains, qui portent d’autres noms (Jupiter, Minerve). Retiens que « polythéisme » veut dire plusieurs dieux, et que les Jeux antiques sont religieux avant d’être sportifs.",
+          "tableau": {
+            "titre": "Quelques dieux grecs",
+            "headers": [
+              "Dieu",
+              "Domaine",
+              "Lien avec une cité"
+            ],
+            "rows": [
+              [
+                "Zeus",
+                "roi des dieux, ciel et foudre",
+                "Jeux d’Olympie"
+              ],
+              [
+                "Athéna",
+                "sagesse et stratégie",
+                "protectrice d’Athènes"
+              ],
+              [
+                "Poséidon",
+                "mer et tremblements de terre",
+                "dieu des marins"
+              ],
+              [
+                "Apollon",
+                "arts, musique, lumière",
+                "sanctuaire de Delphes"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Théâtre, philosophie et sciences",
+          "contenu": [
+            "Le **théâtre** naît en Grèce lors de fêtes en l’honneur du dieu Dionysos. On y joue des **tragédies**, qui racontent des destins douloureux, et des **comédies**, qui font rire en se moquant des défauts. Les spectateurs s’assoient sur des gradins de pierre, en demi-cercle, et les acteurs portent des masques. Le mot « théâtre » est grec, tout comme « tragédie » et « comédie ».",
+            "La **philosophie**, « l’amour de la sagesse », est la recherche de la vérité par la raison. **Socrate** pose des questions à ses concitoyens pour les faire réfléchir. Son élève **Platon** fonde une école, l’Académie, et le disciple de Platon, **Aristote**, étudie à la fois la politique, la nature et la logique. Les Grecs développent aussi les **sciences** fondées sur la démonstration : **Thalès** et **Pythagore** en géométrie, **Euclide** qui rassemble les connaissances de géométrie, **Archimède** qui étudie les leviers et la poussée de l’eau, **Hippocrate** qui observe les malades et cherche des causes naturelles aux maladies, sans les attribuer aux dieux. Les Grecs inventent aussi l’**histoire** : Hérodote, déjà rencontré dans l’étude des documents, raconte les guerres médiques en interrogeant des témoins, et Thucydide raconte la guerre entre Athènes et Sparte en vérifiant les faits. Les poèmes d’**Homère**, l’**Iliade** et l’**Odyssée**, racontent la guerre de Troie et le retour d’Ulysse et restent parmi les plus grandes œuvres de la littérature."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6h-17-heritage"
+      ]
+    },
+    {
+      "titre": "L’héritage : architecture et vocabulaire",
+      "introduction": [
+        "Le legs des Grecs est visible dans les monuments comme dans la langue que nous parlons."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Le Parthénon et les ordres d’architecture",
+          "contenu": [
+            "Sur l’**Acropole**, la colline fortifiée qui domine Athènes, se dresse le **Parthénon**, temple de marbre dédié à Athéna, construit au Ve siècle av. J.-C., à l’époque de Périclès. Ce monument est le symbole de l’architecture grecque. Il est entouré de colonnes, et ses proportions sont calculées avec soin pour paraître parfaites.",
+            "On distingue trois **ordres** de colonnes, que l’on reconnaît à leur chapiteau, la partie sculptée en haut de la colonne : l’ordre **dorique**, simple et robuste, l’ordre **ionique**, orné de deux volutes en spirale, et l’ordre **corinthien**, décoré de feuilles. Le Parthénon est de style dorique. On retrouve ces colonnes dans de nombreux bâtiments publics du monde entier, des tribunaux aux banques, y compris à Dakar, dans certains édifices de style colonial."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Des mots grecs dans notre langue",
+          "contenu": [
+            "De nombreux mots de la langue française viennent du grec : **démocratie** (le pouvoir du peuple), **géométrie** (la mesure de la terre), **philosophie**, **théâtre**, **mathématiques**, **géographie**, **histoire** et même **école**, qui vient d’un mot grec signifiant « loisir consacré à l’étude ». Quand tu apprends ces mots, tu parles donc un peu grec sans le savoir.",
+            "Le Sénégal est lui aussi une République démocratique : le Président est élu par les citoyens. À Athènes, seuls les citoyens, c’est-à-dire les hommes libres athéniens, votaient ; aujourd’hui au Sénégal, tous les citoyens majeurs, hommes et femmes, peuvent voter. La démocratie a donc beaucoup évolué depuis l’Antiquité, mais son idée de départ, le pouvoir du peuple, vient bien de la Grèce."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Compter les éditions des Jeux antiques",
+              "enonce": "Si les Jeux ont lieu tous les 4 ans, combien d’éditions y a-t-il en 100 ans ?",
+              "etapes": [
+                "On divise la durée par l’intervalle entre deux éditions.",
+                "$100 \\div 4 = 25$."
+              ],
+              "conclusion": "En 100 ans, il y a 25 éditions des Jeux."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Mathématiciens grecs",
+      "enonce": "Cite deux mathématiciens grecs célèbres dont tu étudies ou étudieras les théorèmes au collège.",
+      "corrige_etapes": [
+        "Thalès, dont le théorème porte sur les droites parallèles et les proportions.",
+        "Pythagore, dont le théorème relie les côtés d’un triangle rectangle.",
+        "On peut aussi citer Euclide, auteur d’un grand traité de géométrie."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "La trêve sacrée",
+      "enonce": "Pourquoi proclamait-on une « trêve sacrée » avant les Jeux olympiques antiques ?",
+      "corrige_etapes": [
+        "Les athlètes et les spectateurs venaient de toutes les cités, parfois en guerre entre elles.",
+        "La trêve permettait de voyager en sécurité jusqu’à Olympie et de revenir chez soi.",
+        "Les Jeux étaient une fête religieuse en l’honneur de Zeus : il fallait les respecter."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Le temple d’Athènes",
+      "enonce": "Comment s’appelle le célèbre temple situé sur l’Acropole d’Athènes ? À quelle déesse est-il dédié ?",
+      "corrige_etapes": [
+        "Il s’appelle le Parthénon.",
+        "Il est dédié à Athéna, déesse de la sagesse et protectrice d’Athènes.",
+        "Il est construit en marbre, avec des colonnes de style dorique."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "La démocratie hier et aujourd’hui",
+      "enonce": "Le mot « démocratie » vient du grec : demos (le peuple) et kratos (le pouvoir). Le Sénégal est une République démocratique, où le Président est élu par les citoyens. 1) Que signifie « démocratie » ? 2) À Athènes, seuls les citoyens (hommes libres athéniens) votent. Au Sénégal, qui peut voter ? 3) Cite deux mots du vocabulaire de l’école d’origine grecque : géométrie, théâtre, philosophie, mathématiques.",
+      "corrige_etapes": [
+        "1) Le pouvoir du peuple.",
+        "2) Tous les citoyens sénégalais majeurs, hommes et femmes, inscrits sur les listes électorales ; c’est beaucoup plus large qu’à Athènes.",
+        "3) Par exemple « géométrie » et « mathématiques », ou « philosophie » et « théâtre » : ces quatre mots viennent du grec."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Compter les Jeux",
+      "enonce": "Les Jeux antiques ont lieu tous les 4 ans. 1) En 100 ans, combien d’éditions ? 2) Si une édition a lieu en 440 av. J.-C., en quelle année a lieu la suivante ? 3) Et celle d’avant ?",
+      "corrige_etapes": [
+        "1) $100 \\div 4 = 25$ éditions.",
+        "2) La suivante est 4 ans plus tard, donc en $440 - 4 = 436$ av. J.-C. (les années diminuent avec le temps).",
+        "3) La précédente est 4 ans plus tôt, donc en $440 + 4 = 444$ av. J.-C."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet : l’héritage grec",
+      "enonce": "Sujet : a) Nomme trois dieux grecs et un domaine pour chacun. b) Cite un philosophe et un savant grec. c) Décris le Parthénon. d) Donne deux domaines dans lesquels les Grecs nous ont légué un héritage.",
+      "corrige_etapes": [
+        "a) Zeus, roi des dieux ; Athéna, sagesse ; Poséidon, mer (ou Apollon, arts et lumière).",
+        "b) Philosophe : Socrate, Platon ou Aristote ; savant : Pythagore, Thalès, Euclide, Archimède ou Hippocrate.",
+        "c) Un temple de marbre à colonnes dédié à Athéna, sur l’Acropole d’Athènes, symbole de l’architecture grecque.",
+        "d) Par exemple la démocratie, le théâtre, la philosophie, les sciences, les Jeux olympiques et de nombreux mots de notre vocabulaire."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Les dieux grecs vivent sur :",
+      "options": [
+        "le mont Olympe",
+        "le Kilimandjaro",
+        "l’Acropole seulement",
+        "le Sinaï"
+      ],
+      "correctIndex": 0,
+      "explanation": "Zeus y règne."
+    },
+    {
+      "question": "Zeus est :",
+      "options": [
+        "le roi des dieux",
+        "le dieu de la mer",
+        "un philosophe",
+        "un athlète"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dieu du ciel et de la foudre."
+    },
+    {
+      "question": "Athéna est la déesse :",
+      "options": [
+        "de la sagesse",
+        "de la mer",
+        "du soleil",
+        "des morts"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle protège Athènes."
+    },
+    {
+      "question": "Les Jeux olympiques antiques avaient lieu :",
+      "options": [
+        "tous les quatre ans",
+        "chaque mois",
+        "tous les dix ans",
+        "chaque jour"
+      ],
+      "correctIndex": 0,
+      "explanation": "À Olympie."
+    },
+    {
+      "question": "Pendant les Jeux, on proclamait :",
+      "options": [
+        "une trêve sacrée",
+        "une guerre",
+        "un impôt",
+        "une fête de la mer"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les guerres s’arrêtaient."
+    },
+    {
+      "question": "Socrate, Platon et Aristote sont des :",
+      "options": [
+        "philosophes",
+        "rois",
+        "dieux",
+        "marins"
+      ],
+      "correctIndex": 0,
+      "explanation": "Amoureux de la sagesse."
+    },
+    {
+      "question": "Le théorème de Pythagore concerne :",
+      "options": [
+        "les triangles rectangles",
+        "les cercles uniquement",
+        "les fractions seules",
+        "la médecine"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un théorème de géométrie."
+    },
+    {
+      "question": "Hippocrate est connu en :",
+      "options": [
+        "médecine",
+        "architecture",
+        "navigation",
+        "théâtre"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il observe les malades."
+    },
+    {
+      "question": "Le Parthénon est situé :",
+      "options": [
+        "sur l’Acropole d’Athènes",
+        "à Rome",
+        "à Carthage",
+        "à Babylone"
+      ],
+      "correctIndex": 0,
+      "explanation": "Temple de marbre."
+    },
+    {
+      "question": "Les ordres grecs sont :",
+      "options": [
+        "dorique, ionique, corinthien",
+        "sumérien, égyptien, romain",
+        "rond, carré, plat",
+        "noir, blanc, rouge"
+      ],
+      "correctIndex": 0,
+      "explanation": "Trois styles de colonnes."
+    },
+    {
+      "question": "L’Iliade et l’Odyssée sont :",
+      "options": [
+        "des poèmes d’Homère",
+        "des lois",
+        "des temples",
+        "des cités"
+      ],
+      "correctIndex": 0,
+      "explanation": "Guerre de Troie et voyage d’Ulysse."
+    }
+  ],
+  "fiche_memo": [
+    "Dieux de l’Olympe : Zeus (roi), Athéna (sagesse), Poséidon (mer), Apollon (arts).",
+    "Jeux olympiques à Olympie tous les 4 ans, avec une trêve sacrée.",
+    "Théâtre : tragédie et comédie ; poèmes d’Homère (Iliade, Odyssée).",
+    "Philosophie : Socrate, Platon, Aristote ; sciences : Thalès, Pythagore, Euclide, Archimède, Hippocrate.",
+    "Parthénon : temple d’Athéna sur l’Acropole ; ordres dorique, ionique, corinthien.",
+    "Mots grecs : démocratie, géométrie, théâtre, philosophie, mathématiques."
+  ],
+  "lexique": [
+    {
+      "terme": "Olympe",
+      "definition": "Montagne où vivent les dieux grecs."
+    },
+    {
+      "terme": "Trêve",
+      "definition": "Arrêt temporaire des combats."
+    },
+    {
+      "terme": "Philosophie",
+      "definition": "Recherche de la sagesse par la raison."
+    },
+    {
+      "terme": "Tragédie",
+      "definition": "Pièce de théâtre au destin douloureux."
+    },
+    {
+      "terme": "Acropole",
+      "definition": "Colline fortifiée dominant la ville."
+    },
+    {
+      "terme": "Chapiteau",
+      "definition": "Partie haute et sculptée d’une colonne."
+    },
+    {
+      "terme": "Démonstration",
+      "definition": "Raisonnement qui prouve un résultat."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Lieu",
+      "front": "Où vivent les dieux grecs ?",
+      "back": "Sur le mont Olympe."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que la trêve sacrée ?",
+      "back": "L’arrêt des guerres pendant les Jeux olympiques."
+    },
+    {
+      "tag": "Monument",
+      "front": "Quel est le temple d’Athéna ?",
+      "back": "Le Parthénon, sur l’Acropole d’Athènes."
+    },
+    {
+      "tag": "Liste",
+      "front": "Cite les trois ordres grecs.",
+      "back": "Dorique, ionique, corinthien."
+    },
+    {
+      "tag": "Personnage",
+      "front": "Qui sont Socrate, Platon, Aristote ?",
+      "back": "Des philosophes grecs."
+    },
+    {
+      "tag": "Définition",
+      "front": "Que veut dire philosophie ?",
+      "back": "L’amour de la sagesse."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 4 : Les civilisations antiques de l’Europe",
+  "resume_court": "Découvrir ce que les Grecs ont légué : leurs dieux et les Jeux olympiques, le théâtre, la philosophie et les sciences, le Parthénon et les trois ordres d’architecture, les poèmes d’Homère, et reconnaître les mots de notre école qui viennent du grec.",
+  "schemas": [
+    {
+      "id": "6h-17-heritage",
+      "titre": "L’héritage des Grecs et le Parthénon",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de l’héritage grec : les dieux de l’Olympe et les Jeux olympiques, le théâtre, la philosophie avec Socrate, Platon et Aristote, les sciences avec Thalès, Pythagore, Euclide, Archimède et Hippocrate, et l’architecture du Parthénon avec trois ordres de colonnes\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">L’héritage des Grecs</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"127\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Croyances et fêtes</text><text x=\"127\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Zeus, Athéna, Poséidon, Apollon</text><text x=\"127\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">dieux de l’Olympe</text><text x=\"127\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Jeux olympiques tous les 4 ans</text><text x=\"127\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">trêve sacrée</text>\n  <rect x=\"253\" y=\"40\" width=\"215\" height=\"120\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Arts et idées</text><text x=\"360\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">théâtre : tragédie, comédie</text><text x=\"360\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">philosophie : Socrate,</text><text x=\"360\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Platon, Aristote</text><text x=\"360\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">poèmes d’Homère</text>\n  <rect x=\"486\" y=\"40\" width=\"214\" height=\"120\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"593\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Sciences</text><text x=\"593\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Thalès, Pythagore : géométrie</text><text x=\"593\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Euclide, Archimède</text><text x=\"593\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Hippocrate : médecine</text><text x=\"593\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">démonstration et observation</text>\n  <text x=\"360\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Le Parthénon, temple d’Athéna sur l’Acropole d’Athènes</text>\n  <polygon points=\"165,227 360,200 555,227\" fill=\"#DBEAFE\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"170\" y=\"228\" width=\"380\" height=\"12\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"185\" y=\"240\" width=\"14\" height=\"48\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"225\" y=\"240\" width=\"14\" height=\"48\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"265\" y=\"240\" width=\"14\" height=\"48\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"305\" y=\"240\" width=\"14\" height=\"48\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"345\" y=\"240\" width=\"14\" height=\"48\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"385\" y=\"240\" width=\"14\" height=\"48\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"425\" y=\"240\" width=\"14\" height=\"48\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"465\" y=\"240\" width=\"14\" height=\"48\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"505\" y=\"240\" width=\"14\" height=\"48\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"165\" y=\"288\" width=\"390\" height=\"10\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"320\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">trois ordres de colonnes : dorique, ionique, corinthien</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Dieux de l’Olympe et Jeux olympiques tous les quatre ans."
+        },
+        {
+          "num": 2,
+          "label": "Théâtre, philosophie et sciences : Socrate, Platon, Aristote, Thalès, Pythagore, Hippocrate."
+        },
+        {
+          "num": 3,
+          "label": "Le Parthénon, temple d’Athéna, symbole de l’architecture grecque."
+        }
+      ]
+    }
+  ]
+}

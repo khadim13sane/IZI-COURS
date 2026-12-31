@@ -1,0 +1,443 @@
+{
+  "id": "6eme-hist-16-grece-pays-periodes",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 16,
+  "titre_chapitre": "La Grèce : le pays, les hommes, les grandes périodes",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Situer la Grèce et expliquer son découpage en cités.",
+    "Citer ce qui unit les Grecs : langue, dieux, fêtes.",
+    "Classer les périodes archaïque, classique et hellénistique.",
+    "Comparer Athènes et Sparte et définir la démocratie."
+  ],
+  "prerequis": [
+    "Savoir dater avant et après J.-C.",
+    "Connaître Carthage et les Phéniciens."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Athènes est célèbre pour avoir inventé :",
+      "options": [
+        "la démocratie",
+        "les pyramides",
+        "l’écriture cunéiforme",
+        "la boussole"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le pouvoir est confié aux citoyens."
+    },
+    {
+      "question": "La Grèce antique est formée de :",
+      "options": [
+        "cités indépendantes",
+        "un seul royaume unique",
+        "un seul village",
+        "un désert"
+      ],
+      "correctIndex": 0,
+      "explanation": "Chaque cité a ses lois."
+    },
+    {
+      "question": "Alexandre le Grand conquiert :",
+      "options": [
+        "un immense empire jusqu’en Inde",
+        "seulement Dakar",
+        "l’Amérique",
+        "le Groenland"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il passe par l’Égypte et la Perse."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Le pays et les hommes",
+      "introduction": [
+        "La **Grèce** est un pays du sud-est de l’Europe, baigné par la mer Méditerranée, la mer Égée et la mer Ionienne. Dans l’Antiquité, les Grecs n’habitent pas seulement la péninsule actuelle : ils vivent aussi sur des centaines d’îles et sur les côtes de l’actuelle Turquie."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Un pays de montagnes, d’îles et de mer",
+          "contenu": [
+            "Le relief de la Grèce est très montagneux : les chaînes de montagnes séparent de petites plaines où l’on cultive le blé, l’olivier et la vigne. Les terres cultivables sont rares et les routes difficiles. En revanche, la mer est partout : aucune ville n’est très éloignée de la côte. Les Grecs deviennent donc de **grands navigateurs** et des commerçants. Ils échangent de l’huile d’olive, du vin et des poteries contre du blé, des métaux et du bois.",
+            "Quand la population augmente et que les terres manquent, une partie des habitants part fonder des **colonies** de l’autre côté de la mer : en Italie du Sud, en Sicile, sur les rives de la mer Noire, en Afrique du Nord et jusqu’à Marseille, fondée vers 600 av. J.-C. Une colonie est une nouvelle cité indépendante, qui garde des liens religieux et culturels avec sa ville d’origine. Ces voyages rapprochent les Grecs des Phéniciens et de Carthage, étudiés plus haut, qui sont leurs rivaux sur la mer.",
+            "Le relief explique aussi l’organisation politique. Comme les montagnes isolent les plaines, chaque vallée forme sa propre communauté. Les Grecs ne construisent donc pas un seul royaume, comme l’Égypte, mais des **cités-États**, que l’on appelle des **cités** ou **polis** en grec : Athènes, Sparte, Thèbes, Corinthe. Chacune a ses lois, ses magistrats, son armée et ses dieux protecteurs, et les cités se font souvent la guerre."
+          ],
+          "attention": "Méthode et pièges fréquents : ne dis pas « la Grèce était un pays » au sens actuel. À l’époque, il s’agit d’un ensemble de cités indépendantes. Pour une date avant J.-C., rappelle-toi que le siècle le plus ancien a le plus grand numéro de date : le Ve siècle av. J.-C. est avant le IVe.",
+          "tableau": {
+            "titre": "Ce qui divise et ce qui unit les Grecs",
+            "headers": [
+              "Ce qui divise",
+              "Ce qui unit"
+            ],
+            "rows": [
+              [
+                "montagnes et îles qui isolent les cités",
+                "la même langue, le grec"
+              ],
+              [
+                "des lois et des armées différentes",
+                "les mêmes dieux (Zeus, Athéna…)"
+              ],
+              [
+                "des guerres entre cités rivales",
+                "les mêmes fêtes, comme les Jeux olympiques"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Un peuple, plusieurs cités",
+          "contenu": [
+            "Malgré leurs divisions, les Grecs se sentent un seul peuple. Ils parlent la même langue, honorent les mêmes dieux et se retrouvent pour les grandes fêtes religieuses et sportives, comme les **Jeux olympiques** à Olympie. Ils appellent les autres peuples des « barbares », c’est-à-dire ceux qui ne parlent pas grec : le mot ne signifie pas encore « cruel ». Au Ve siècle av. J.-C., les cités s’unissent contre l’Empire perse, lors des guerres médiques : les victoires de Marathon (490) et de Salamine (480) sauvent leur indépendance.",
+            "On peut comparer cette situation à celle du Sénégal : le pays est un seul État, mais on y parle plusieurs langues (wolof, pulaar, sérère, diola, mandinka, soninké). Ce qui unit les Sénégalais n’est pas une langue unique, mais une histoire, des institutions et une manière de vivre ensemble. Pour les Grecs, c’était la langue, les dieux et les fêtes qui jouaient ce rôle.",
+            "Pour comprendre une cité grecque, imagine une ville comme Thiès ou Kaolack avec son marché, ses quartiers et ses autorités, mais indépendante, avec sa propre armée et ses propres lois. Une cité compte souvent quelques dizaines de milliers d’habitants seulement. Au centre se trouvent l’**agora**, la place où l’on discute, où l’on commerce et où l’on rend la justice, et sur la hauteur l’acropole, qui sert de refuge et de lieu de culte."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6h-16-grece"
+      ]
+    },
+    {
+      "titre": "Les trois périodes et la démocratie athénienne",
+      "introduction": [
+        "Les historiens découpent l’histoire grecque en trois grandes périodes, pour mieux se repérer dans plus de sept siècles."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Archaïque, classique, hellénistique",
+          "contenu": [
+            "La période **archaïque** (VIIIe–VIe siècle av. J.-C.) est celle de la naissance des cités, de la fondation des colonies et de la diffusion de l’alphabet emprunté aux Phéniciens. La période **classique** (Ve–IVe siècle av. J.-C.) est l’apogée d’Athènes : on y construit le Parthénon, on y joue du théâtre, on y réfléchit à la politique. Elle est marquée aussi par la rivalité entre Athènes et Sparte.",
+            "Au IVe siècle av. J.-C., le roi **Alexandre le Grand**, venu de Macédoine, conquiert un immense empire : il bat les Perses, entre en Égypte, où il fonde Alexandrie vers 331 av. J.-C., et atteint le fleuve Indus. Il meurt à Babylone en **323 av. J.-C.** Son empire est partagé entre ses généraux : c’est la période **hellénistique** (323–30 av. J.-C.), pendant laquelle la culture grecque se répand de l’Égypte à l’Asie. Elle prend fin en 30 av. J.-C., quand Rome conquiert l’Égypte."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Athènes, la démocratie, et Sparte",
+          "contenu": [
+            "Le mot **démocratie** vient du grec : demos, « le peuple », et kratos, « le pouvoir ». À **Athènes**, à la fin du VIe siècle et au Ve siècle av. J.-C., les citoyens se réunissent dans l’assemblée, l’**Ecclésia**, sur la colline de la **Pnyx**, pour discuter et voter les lois. Chacun peut y prendre la parole. Cet exercice du pouvoir, direct et ouvert, est une grande nouveauté. Le plus célèbre dirigeant du Ve siècle est **Périclès**.",
+            "Cette démocratie reste pourtant **limitée** : seuls les hommes adultes nés de parents athéniens sont citoyens. Les **femmes**, les **étrangers** (les métèques) et les **esclaves** ne votent pas. Elle ne concerne donc qu’une minorité des habitants. À **Sparte**, le modèle est très différent : la cité est tournée vers la guerre, les garçons reçoivent dès l’enfance une éducation militaire dure, et les hilotes, paysans dépendants, travaillent la terre à la place des citoyens guerriers."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Durée de la période hellénistique",
+              "enonce": "La période hellénistique va de 323 à 30 av. J.-C. Quelle est sa durée ?",
+              "etapes": [
+                "Avant J.-C., les années décroissent avec le temps.",
+                "On soustrait le plus petit nombre du plus grand : $323 - 30 = 293$."
+              ],
+              "conclusion": "La période hellénistique dure 293 ans."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Ce qui unit les Grecs",
+      "enonce": "Bien que divisés en cités rivales, quels points communs unissaient tous les Grecs ?",
+      "corrige_etapes": [
+        "Ils parlaient la même langue, le grec.",
+        "Ils honoraient les mêmes dieux, comme Zeus et Athéna.",
+        "Ils se retrouvaient pour les mêmes fêtes, en particulier les Jeux olympiques, et luttaient ensemble contre les Perses."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Athènes et Sparte",
+      "enonce": "Indique la différence principale entre l’organisation d’Athènes et celle de Sparte.",
+      "corrige_etapes": [
+        "Athènes est une démocratie : les citoyens se réunissent et votent les lois.",
+        "Sparte est une cité guerrière : toute la vie des citoyens est organisée pour l’armée et la discipline.",
+        "Dans les deux cités, une grande partie de la population (femmes, esclaves, hilotes) n’a pas de droits politiques."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Classer les périodes",
+      "enonce": "Classe dans l’ordre : époque hellénistique, époque archaïque, époque classique.",
+      "corrige_etapes": [
+        "1) Époque archaïque (VIIIe–VIe siècle av. J.-C.).",
+        "2) Époque classique (Ve–IVe siècle av. J.-C.).",
+        "3) Époque hellénistique (323–30 av. J.-C.), après la mort d’Alexandre le Grand."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Unité et diversité",
+      "enonce": "Les Grecs forment des centaines de cités indépendantes, mais ils partagent la même langue, les mêmes dieux et les mêmes fêtes. Le Sénégal est un seul pays où l’on parle plusieurs langues (wolof, pulaar, sérère, diola, mandinka, soninké…). 1) Qu’est-ce qui unit les Grecs malgré leurs cités séparées ? 2) Quel élément d’unité existe au Sénégal malgré la diversité des langues ? 3) Un élève dit que le Ve siècle av. J.-C. vient après le IVe siècle av. J.-C. A-t-il raison ?",
+      "corrige_etapes": [
+        "1) La langue grecque, les dieux et les fêtes communes comme les Jeux olympiques.",
+        "2) Le même État, la même histoire et les mêmes institutions, ainsi que le vivre-ensemble ; souvent aussi une langue de communication, comme le wolof dans de nombreuses villes, et le français comme langue officielle.",
+        "3) Non : avant J.-C., le Ve siècle (500–401) est plus ancien que le IVe (400–301). Le Ve siècle vient donc avant le IVe."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Dates des guerres médiques",
+      "enonce": "La bataille de Marathon a lieu en 490 av. J.-C. et celle de Salamine en 480 av. J.-C. 1) Combien d’années les séparent ? 2) Combien d’années séparent Salamine de la mort d’Alexandre le Grand en 323 av. J.-C. ?",
+      "corrige_etapes": [
+        "1) $490 - 480 = 10$ : dix ans séparent Marathon de Salamine.",
+        "2) $480 - 323 = 157$ : environ 157 ans séparent Salamine de la mort d’Alexandre.",
+        "Dans les deux cas, on soustrait, car on est avant J.-C. : le plus grand nombre est la date la plus ancienne."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet : la Grèce antique",
+      "enonce": "Sujet : a) Pourquoi la Grèce est-elle formée de cités indépendantes ? b) Cite deux cités grecques. c) Que signifie le mot « démocratie » ? d) Pourquoi la démocratie athénienne est-elle limitée ?",
+      "corrige_etapes": [
+        "a) Les montagnes et les îles isolent les plaines et les communautés : chaque vallée forme sa cité, avec ses lois et son armée.",
+        "b) Par exemple Athènes, Sparte, Thèbes ou Corinthe.",
+        "c) « Pouvoir du peuple », de demos (peuple) et kratos (pouvoir).",
+        "d) Seuls les hommes adultes nés à Athènes sont citoyens : les femmes, les étrangers et les esclaves ne votent pas."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "La Grèce antique est faite de :",
+      "options": [
+        "cités indépendantes",
+        "un seul royaume",
+        "un désert",
+        "une seule ville"
+      ],
+      "correctIndex": 0,
+      "explanation": "Polis en grec."
+    },
+    {
+      "question": "Les Grecs partagent :",
+      "options": [
+        "la langue, les dieux et les fêtes",
+        "un seul roi",
+        "une seule armée",
+        "une seule loi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils se sentent un seul peuple."
+    },
+    {
+      "question": "Athènes invente :",
+      "options": [
+        "la démocratie",
+        "l’écriture cunéiforme",
+        "les pyramides",
+        "la momification"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le pouvoir au peuple."
+    },
+    {
+      "question": "Le mot démocratie vient de :",
+      "options": [
+        "demos et kratos",
+        "sol et luna",
+        "roi et reine",
+        "mer et terre"
+      ],
+      "correctIndex": 0,
+      "explanation": "Peuple et pouvoir."
+    },
+    {
+      "question": "L’assemblée des citoyens d’Athènes s’appelle :",
+      "options": [
+        "l’Ecclésia",
+        "la ziggourat",
+        "le Sénat",
+        "le Parthénon"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle se réunit sur la Pnyx."
+    },
+    {
+      "question": "Ne sont pas citoyens à Athènes :",
+      "options": [
+        "les femmes, les étrangers et les esclaves",
+        "les hommes libres nés à Athènes",
+        "les généraux",
+        "les poètes seulement"
+      ],
+      "correctIndex": 0,
+      "explanation": "Démocratie limitée."
+    },
+    {
+      "question": "Sparte est une cité :",
+      "options": [
+        "guerrière",
+        "sans armée",
+        "sans loi",
+        "sans habitants"
+      ],
+      "correctIndex": 0,
+      "explanation": "Éducation militaire dès l’enfance."
+    },
+    {
+      "question": "La période classique est :",
+      "options": [
+        "les Ve et IVe siècles av. J.-C.",
+        "le XXe siècle apr. J.-C.",
+        "le IIIe millénaire",
+        "le Ier siècle apr. J.-C."
+      ],
+      "correctIndex": 0,
+      "explanation": "Apogée d’Athènes."
+    },
+    {
+      "question": "La période hellénistique commence en :",
+      "options": [
+        "323 av. J.-C.",
+        "476 apr. J.-C.",
+        "27 av. J.-C.",
+        "1960"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mort d’Alexandre le Grand."
+    },
+    {
+      "question": "Alexandre le Grand est le roi de :",
+      "options": [
+        "Macédoine",
+        "Carthage",
+        "Axoum",
+        "Babylone"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il conquiert l’Empire perse."
+    },
+    {
+      "question": "Marseille a été fondée par des :",
+      "options": [
+        "Grecs",
+        "Égyptiens",
+        "Vikings",
+        "Mongols"
+      ],
+      "correctIndex": 0,
+      "explanation": "Colonie grecque vers 600 av. J.-C."
+    }
+  ],
+  "fiche_memo": [
+    "Grèce : montagnes, îles et mer ; cités indépendantes (Athènes, Sparte, Thèbes, Corinthe).",
+    "Ce qui unit : langue grecque, mêmes dieux, Jeux olympiques.",
+    "Trois périodes : archaïque, classique (Ve–IVe s.), hellénistique (323–30 av. J.-C.).",
+    "Athènes : démocratie (demos et kratos), assemblée sur la Pnyx, mais ni femmes, ni étrangers, ni esclaves.",
+    "Sparte : cité guerrière, éducation militaire.",
+    "Alexandre le Grand : empire jusqu’en Égypte et en Inde, mort en 323 av. J.-C."
+  ],
+  "lexique": [
+    {
+      "terme": "Cité",
+      "definition": "Ville indépendante avec son territoire (polis)."
+    },
+    {
+      "terme": "Démocratie",
+      "definition": "Régime où le pouvoir appartient aux citoyens."
+    },
+    {
+      "terme": "Citoyen",
+      "definition": "Homme libre qui participe aux décisions de la cité."
+    },
+    {
+      "terme": "Colonie",
+      "definition": "Cité fondée loin de sa ville d’origine."
+    },
+    {
+      "terme": "Ecclésia",
+      "definition": "Assemblée des citoyens d’Athènes."
+    },
+    {
+      "terme": "Métèque",
+      "definition": "Étranger installé à Athènes."
+    },
+    {
+      "terme": "Hellénistique",
+      "definition": "Période qui suit Alexandre le Grand (323–30 av. J.-C.)."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Que signifie démocratie ?",
+      "back": "Le pouvoir du peuple."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’une cité grecque ?",
+      "back": "Une ville indépendante avec ses lois et son armée."
+    },
+    {
+      "tag": "Comparaison",
+      "front": "Athènes ou Sparte : laquelle est démocratique ?",
+      "back": "Athènes ; Sparte est une cité guerrière."
+    },
+    {
+      "tag": "Date",
+      "front": "Quand commence la période hellénistique ?",
+      "back": "En 323 av. J.-C., à la mort d’Alexandre le Grand."
+    },
+    {
+      "tag": "Lieu",
+      "front": "Où se réunit l’Ecclésia ?",
+      "back": "Sur la colline de la Pnyx, à Athènes."
+    },
+    {
+      "tag": "Liste",
+      "front": "Qui ne vote pas à Athènes ?",
+      "back": "Les femmes, les étrangers et les esclaves."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 4 : Les civilisations antiques de l’Europe",
+  "resume_court": "Situer la Grèce antique, comprendre pourquoi ses habitants forment des cités indépendantes mais partagent une même culture, distinguer les trois grandes périodes de son histoire et comparer Athènes, où naît la démocratie, et Sparte, cité guerrière.",
+  "schemas": [
+    {
+      "id": "6h-16-grece",
+      "titre": "La Grèce antique : périodes et deux cités",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Frise de la Grèce antique : période archaïque du VIIIe au VIe siècle, période classique aux Ve et IVe siècles avec la démocratie athénienne, période hellénistique de 323 à 30 avant J.-C. après Alexandre le Grand ; en dessous, comparaison entre Athènes (démocratie) et Sparte (discipline militaire)\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les trois grandes périodes de la Grèce antique</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"96\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"127\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Archaïque</text><text x=\"127\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">VIIIe – VIe s. av. J.-C.</text><text x=\"127\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">naissance des cités</text><text x=\"127\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">colonies en Méditerranée</text>\n  <line x1=\"237\" y1=\"88\" x2=\"237\" y2=\"88\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"237,80 251,88 237,96\" fill=\"#0F172A\"/>\n  <rect x=\"253\" y=\"40\" width=\"215\" height=\"96\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Classique</text><text x=\"360\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Ve – IVe s. av. J.-C.</text><text x=\"360\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Athènes : démocratie</text><text x=\"360\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Parthénon, théâtre, sciences</text>\n  <line x1=\"470\" y1=\"88\" x2=\"470\" y2=\"88\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"470,80 484,88 470,96\" fill=\"#0F172A\"/>\n  <rect x=\"486\" y=\"40\" width=\"214\" height=\"96\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"593\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Hellénistique</text><text x=\"593\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">323 – 30 av. J.-C.</text><text x=\"593\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">après Alexandre le Grand</text><text x=\"593\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">royaumes jusqu’en Égypte</text>\n  <text x=\"360\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Deux cités, deux modèles</text>\n  <rect x=\"20\" y=\"178\" width=\"335\" height=\"140\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"187\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Athènes</text><text x=\"187\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">les citoyens votent les lois</text><text x=\"187\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">assemblée sur la colline de la Pnyx</text><text x=\"187\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">commerce, arts, théâtre</text><text x=\"187\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">exclus : femmes, étrangers, esclaves</text><text x=\"187\" y=\"300\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">pouvoir au peuple (demos)</text>\n  <rect x=\"365\" y=\"178\" width=\"335\" height=\"140\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"532\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Sparte</text><text x=\"532\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">société tournée vers la guerre</text><text x=\"532\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">enfance : éducation militaire stricte</text><text x=\"532\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">les hilotes travaillent la terre</text><text x=\"532\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">peu d’ouverture aux étrangers</text><text x=\"532\" y=\"300\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">discipline et armée</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Trois périodes : archaïque, classique, hellénistique."
+        },
+        {
+          "num": 2,
+          "label": "Athènes : le peuple vote les lois, mais les femmes, les étrangers et les esclaves sont exclus."
+        },
+        {
+          "num": 3,
+          "label": "Sparte : une cité tournée vers la discipline militaire."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,446 @@
+{
+  "id": "6eme-hist-18-rome-empire",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 18,
+  "titre_chapitre": "Rome, de la cité à l’Empire",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Situer Rome et raconter sa fondation légendaire.",
+    "Classer chronologiquement royauté, République et Empire.",
+    "Décrire le fonctionnement de la République romaine.",
+    "Expliquer comment Rome conquiert la Méditerranée."
+  ],
+  "prerequis": [
+    "Connaître Carthage et les guerres puniques.",
+    "Savoir calculer des durées avant J.-C."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Le premier empereur romain est :",
+      "options": [
+        "Auguste",
+        "Hannibal",
+        "Périclès",
+        "Hammourabi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il devient empereur en 27 av. J.-C."
+    },
+    {
+      "question": "Rome est bâtie sur les bords du :",
+      "options": [
+        "Tibre",
+        "Nil",
+        "Tigre",
+        "Sénégal"
+      ],
+      "correctIndex": 0,
+      "explanation": "En Italie."
+    },
+    {
+      "question": "Les consuls dirigent Rome :",
+      "options": [
+        "pendant un an",
+        "toute leur vie",
+        "pendant 100 ans",
+        "jamais"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils sont deux et élus."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "De la cité du Tibre à la domination de la Méditerranée",
+      "introduction": [
+        "Rome est au départ une petite ville d’Italie. En quelques siècles, elle devient la capitale d’un empire qui entoure la mer Méditerranée, que les Romains appellent « notre mer » (**Mare Nostrum**). Comment une cité devient-elle une telle puissance ?"
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "La fondation légendaire et la royauté",
+          "contenu": [
+            "Selon la **légende**, Rome est fondée en **753 av. J.-C.** par **Romulus**, qui, avec son frère jumeau Rémus, aurait été élevé par une louve. Les historiens n’ont pas de preuve de cette histoire : ils savent seulement que des villages installés sur les collines au bord du **Tibre** se sont regroupés pour former une ville. C’est un bon exemple de la différence entre une **légende** et un **fait prouvé**, comme on l’a vu pour le périple d’Hannon.",
+            "Pendant plus de deux siècles, Rome est gouvernée par des **rois**. C’est la **royauté**. À la fin du VIe siècle av. J.-C., les Romains chassent leur dernier roi, jugé trop autoritaire, et décident qu’aucun homme ne portera plus le titre de roi. En **509 av. J.-C.**, la **République** commence. Le mot vient du latin res publica, « la chose publique », c’est-à-dire les affaires de tous.",
+            "Rome est située à un emplacement stratégique : elle domine une rivière facile à franchir, au milieu de la péninsule italienne. Elle est assez loin de la mer pour éviter les pirates, mais assez proche pour commercer. Ces avantages expliquent sa croissance rapide. On peut la comparer à Dakar, installée sur la presqu’île du Cap-Vert : sa position face à l’Atlantique, avec un grand port, a fait d’un petit village de pêcheurs une capitale et un carrefour. Pour une ville, le site compte beaucoup dans son histoire."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les conquêtes de l’armée romaine",
+          "contenu": [
+            "Rome possède une armée très organisée. L’unité de base est la **légion**, qui compte environ **5 000 soldats**, divisés en cohortes puis en centuries d’environ 80 hommes. Les légionnaires sont disciplinés, bien entraînés et bien équipés. Ils construisent aussi des routes, des ponts et des camps fortifiés. Quand ils arrivent dans un pays, ils savent s’y installer durablement.",
+            "Du IVe au IIIe siècle av. J.-C., Rome conquiert toute l’**Italie**. Elle affronte ensuite **Carthage**, sa grande rivale en Méditerranée occidentale : les trois **guerres puniques** (264–146 av. J.-C.) se terminent par la destruction de Carthage. Rome conquiert ensuite la Grèce, l’Égypte, l’Espagne et, au Ier siècle av. J.-C., la **Gaule**, sous le commandement de Jules César. Elle domine alors tout le bassin méditerranéen, sur trois continents : l’**Europe**, l’**Afrique** du Nord et l’**Asie** occidentale."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confonds pas les trois régimes (royauté, République, Empire) ; retiens l’ordre avec les dates 753, 509 et 27. Attention aux dates avant J.-C. : 509 est avant 27, car on compte à rebours jusqu’à la naissance de Jésus.",
+          "tableau": {
+            "titre": "Étapes de la conquête romaine",
+            "headers": [
+              "Période",
+              "Conquête",
+              "Adversaire principal"
+            ],
+            "rows": [
+              [
+                "IVe – IIIe s. av. J.-C.",
+                "toute l’Italie",
+                "peuples italiens"
+              ],
+              [
+                "264 – 146 av. J.-C.",
+                "Méditerranée occidentale",
+                "Carthage"
+              ],
+              [
+                "IIe – Ier s. av. J.-C.",
+                "Grèce, Égypte, Espagne, Gaule",
+                "royaumes hellénistiques, Gaulois"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "6h-18-rome"
+      ]
+    },
+    {
+      "titre": "De la République à l’Empire",
+      "introduction": [
+        "Le pouvoir à Rome change de forme : de partagé entre plusieurs personnes, il passe peu à peu aux mains d’un seul homme."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "La République : le Sénat et les consuls",
+          "contenu": [
+            "Sous la **République** (509–27 av. J.-C.), les citoyens élisent des **magistrats**. Les plus importants sont les deux **consuls**, élus pour **un an** : ils dirigent l’armée et la ville. Comme ils sont deux, ils se surveillent l’un l’autre, ce qui évite qu’un seul homme garde le pouvoir. Les citoyens se réunissent en assemblées pour voter les lois et élire les magistrats, un peu comme les électeurs sénégalais, qui votent dans leur commune ou leur village de Thiès à Kolda. Le **Sénat**, assemblée d’anciens magistrats et de riches familles, conseille les consuls et détient le véritable pouvoir politique et financier. Les **tribuns de la plèbe** défendent les citoyens pauvres, la plèbe, face aux riches, les patriciens.",
+            "Pourtant, cette République n’est pas une démocratie pour tous : les esclaves, très nombreux, et les femmes n’ont aucun droit politique. Au Sénégal, le Président de la République est élu pour un mandat de cinq ans ; il y a une ressemblance avec les consuls (ils sont élus et dirigent l’État) et une différence (les consuls sont deux et leur mandat dure un an)."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Les guerres civiles et Auguste",
+          "contenu": [
+            "Au Ier siècle av. J.-C., les généraux deviennent très puissants, car leurs soldats leur sont fidèles. Des **guerres civiles** opposent les généraux entre eux. **Jules César**, vainqueur en Gaule, prend le pouvoir à Rome, mais il est **assassiné** en **44 av. J.-C.** par des sénateurs qui craignent qu’il devienne roi. Son fils adoptif **Octave** finit par l’emporter sur ses rivaux. En **27 av. J.-C.**, le Sénat lui donne le titre d’**Auguste** : c’est le début de l’**Empire**.",
+            "Auguste et ses successeurs, les **empereurs**, concentrent tous les pouvoirs : commandement suprême des armées, lois, justice, religion. Ils gardent pourtant les apparences de la République : le Sénat et les magistrats existent toujours, mais ils obéissent à l’empereur. Un empereur est aussi un chef religieux : après sa mort, on l’honore parfois comme un dieu, ce que les premiers chrétiens refuseront de faire pour lui. Au IIe siècle de notre ère, sous l’empereur Trajan, l’Empire atteint son extension maximale."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Durée de la République romaine",
+              "enonce": "La République dure de 509 à 27 av. J.-C. Combien d’années ?",
+              "etapes": [
+                "Avant J.-C., on soustrait la date la plus récente de la plus ancienne.",
+                "$509 - 27 = 482$."
+              ],
+              "conclusion": "La République romaine dure 482 ans."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Les trois régimes",
+      "enonce": "Range dans l’ordre chronologique les trois régimes de Rome : Empire, Royauté, République.",
+      "corrige_etapes": [
+        "1) La Royauté, de 753 à 509 av. J.-C.",
+        "2) La République, de 509 à 27 av. J.-C.",
+        "3) L’Empire, à partir de 27 av. J.-C., avec Auguste."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "L’armée romaine",
+      "enonce": "Comment s’appelait l’unité de base de l’armée romaine ? Combien de soldats environ comptait-elle ?",
+      "corrige_etapes": [
+        "C’est la légion.",
+        "Elle compte environ 5 000 soldats.",
+        "Elle est divisée en cohortes puis en centuries, d’environ 80 hommes chacune."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Trois continents",
+      "enonce": "Cite deux continents sur lesquels s’étendait l’Empire romain.",
+      "corrige_etapes": [
+        "L’Europe, où se trouvent Rome, la Gaule et la Grèce.",
+        "L’Afrique, avec l’Afrique du Nord et l’Égypte.",
+        "L’Asie occidentale (Syrie, Palestine) ; en tout trois continents autour de la Méditerranée."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "République romaine et République du Sénégal",
+      "enonce": "Rome est une République de 509 à 27 av. J.-C. : le pouvoir est exercé par le Sénat et par des consuls élus pour un an. Le Sénégal est aussi une République : le Président de la République est élu pour un mandat de 5 ans. 1) Calcule la durée de la République romaine. 2) Donne une ressemblance et une différence entre les consuls romains et le Président sénégalais. 3) En 27 av. J.-C., quel régime remplace la République ? Qui est le premier à gouverner ainsi ?",
+      "corrige_etapes": [
+        "1) $509 - 27 = 482$ ans.",
+        "2) Ressemblance : dans les deux cas, les dirigeants sont élus. Différence : il y avait deux consuls pour un an, alors que le Sénégal a un seul Président pour cinq ans.",
+        "3) L’Empire remplace la République ; le premier empereur est Auguste."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Durée de la royauté",
+      "enonce": "Rome est fondée en 753 av. J.-C. selon la légende, et la République commence en 509 av. J.-C. 1) Combien de temps dure la royauté ? 2) Combien de temps dure la République par rapport à la royauté ? 3) Cette fondation en 753 est-elle un fait prouvé ?",
+      "corrige_etapes": [
+        "1) $753 - 509 = 244$ ans.",
+        "2) La République (482 ans) dure presque deux fois plus longtemps que la royauté : $482 \\div 244 \\approx 2$.",
+        "3) Non : c’est la date traditionnelle de la légende de Romulus ; les historiens savent seulement que des villages se sont réunis en ville."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet : de la République à l’Empire",
+      "enonce": "Sujet : a) Cite les deux premiers régimes de Rome avec leurs dates. b) Qui dirige Rome sous la République ? c) Comment Rome devient-elle maîtresse de la Méditerranée ? d) Que se passe-t-il en 27 av. J.-C. ?",
+      "corrige_etapes": [
+        "a) La royauté (753–509 av. J.-C.) puis la République (509–27 av. J.-C.).",
+        "b) Les consuls, élus pour un an, avec le Sénat, qui détient le véritable pouvoir.",
+        "c) Grâce à son armée de légions disciplinées : elle conquiert l’Italie, bat Carthage, puis la Grèce, l’Égypte et la Gaule.",
+        "d) Octave reçoit le titre d’Auguste : c’est le début de l’Empire, avec un empereur qui concentre tous les pouvoirs."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Rome est fondée, selon la légende, par :",
+      "options": [
+        "Romulus",
+        "Auguste",
+        "Hannibal",
+        "Alexandre"
+      ],
+      "correctIndex": 0,
+      "explanation": "En 753 av. J.-C."
+    },
+    {
+      "question": "La République commence en :",
+      "options": [
+        "509 av. J.-C.",
+        "27 av. J.-C.",
+        "476 apr. J.-C.",
+        "753 apr. J.-C."
+      ],
+      "correctIndex": 0,
+      "explanation": "Fin de la royauté."
+    },
+    {
+      "question": "Les consuls sont élus pour :",
+      "options": [
+        "un an",
+        "dix ans",
+        "toute la vie",
+        "un jour"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils sont deux."
+    },
+    {
+      "question": "Le Sénat est :",
+      "options": [
+        "une assemblée de notables",
+        "un temple",
+        "une armée",
+        "un port"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il conseille et dirige."
+    },
+    {
+      "question": "L’unité de base de l’armée romaine est :",
+      "options": [
+        "la légion",
+        "la ziggourat",
+        "l’agora",
+        "la polis"
+      ],
+      "correctIndex": 0,
+      "explanation": "Environ 5 000 soldats."
+    },
+    {
+      "question": "Rome détruit Carthage en :",
+      "options": [
+        "146 av. J.-C.",
+        "27 av. J.-C.",
+        "476 apr. J.-C.",
+        "1960"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fin des guerres puniques."
+    },
+    {
+      "question": "Jules César est assassiné en :",
+      "options": [
+        "44 av. J.-C.",
+        "509 av. J.-C.",
+        "212 apr. J.-C.",
+        "395 apr. J.-C."
+      ],
+      "correctIndex": 0,
+      "explanation": "Par des sénateurs."
+    },
+    {
+      "question": "Le premier empereur est :",
+      "options": [
+        "Auguste",
+        "César",
+        "Romulus",
+        "Trajan"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fils adoptif de César."
+    },
+    {
+      "question": "L’Empire commence en :",
+      "options": [
+        "27 av. J.-C.",
+        "509 av. J.-C.",
+        "753 av. J.-C.",
+        "395 apr. J.-C."
+      ],
+      "correctIndex": 0,
+      "explanation": "Avec Auguste."
+    },
+    {
+      "question": "Mare Nostrum désigne :",
+      "options": [
+        "la Méditerranée",
+        "l’océan Atlantique",
+        "le Nil",
+        "le Tibre"
+      ],
+      "correctIndex": 0,
+      "explanation": "Notre mer."
+    },
+    {
+      "question": "L’Empire romain s’étend sur :",
+      "options": [
+        "trois continents",
+        "un seul pays",
+        "l’Amérique",
+        "le pôle Nord"
+      ],
+      "correctIndex": 0,
+      "explanation": "Europe, Afrique, Asie."
+    }
+  ],
+  "fiche_memo": [
+    "Rome : fondée selon la légende en 753 av. J.-C., sur le Tibre, en Italie.",
+    "Royauté (753–509) puis République (509–27) puis Empire (Auguste, 27 av. J.-C.).",
+    "République : Sénat et deux consuls élus pour un an.",
+    "Armée : la légion, environ 5 000 soldats.",
+    "Conquêtes : Italie, Carthage (146), Grèce, Égypte, Gaule.",
+    "César assassiné en 44 ; Auguste premier empereur en 27 av. J.-C."
+  ],
+  "lexique": [
+    {
+      "terme": "République",
+      "definition": "Régime où le pouvoir est partagé et exercé par des élus."
+    },
+    {
+      "terme": "Consul",
+      "definition": "Magistrat romain élu pour un an."
+    },
+    {
+      "terme": "Sénat",
+      "definition": "Assemblée des notables de Rome."
+    },
+    {
+      "terme": "Légion",
+      "definition": "Unité de l’armée romaine, environ 5 000 hommes."
+    },
+    {
+      "terme": "Empereur",
+      "definition": "Chef unique de l’Empire romain."
+    },
+    {
+      "terme": "Plèbe",
+      "definition": "Citoyens pauvres de Rome."
+    },
+    {
+      "terme": "Guerre civile",
+      "definition": "Guerre entre citoyens d’un même État."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Date",
+      "front": "Quand commence la République romaine ?",
+      "back": "En 509 av. J.-C."
+    },
+    {
+      "tag": "Date",
+      "front": "Quand commence l’Empire ?",
+      "back": "En 27 av. J.-C., avec Auguste."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qui sont les consuls ?",
+      "back": "Deux magistrats élus pour un an."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’une légion ?",
+      "back": "L’unité de l’armée romaine, environ 5 000 soldats."
+    },
+    {
+      "tag": "Personnage",
+      "front": "Qui est Auguste ?",
+      "back": "Le premier empereur romain."
+    },
+    {
+      "tag": "Événement",
+      "front": "Que se passe-t-il en 146 av. J.-C. ?",
+      "back": "Rome détruit Carthage."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 4 : Les civilisations antiques de l’Europe",
+  "resume_court": "Suivre l’histoire de Rome depuis la légende de Romulus jusqu’à l’Empire d’Auguste : royauté, République (Sénat et consuls), conquêtes de l’armée romaine, guerre contre Carthage, guerres civiles, et passage du pouvoir partagé au pouvoir d’un seul homme.",
+  "schemas": [
+    {
+      "id": "6h-18-rome",
+      "titre": "Rome : royauté, République, Empire",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Frise des trois régimes de Rome : royauté de 753 à 509 avant J.-C., République de 509 à 27 avant J.-C. avec le Sénat et deux consuls, Empire à partir de 27 avant J.-C. avec Auguste ; repères : conquête de Carthage en 146, assassinat de César en 44\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Rome : trois régimes politiques</text>\n  <line x1=\"30\" y1=\"96\" x2=\"690\" y2=\"96\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <line x1=\"40\" y1=\"88\" x2=\"40\" y2=\"104\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"40\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">753</text>\n  <line x1=\"220\" y1=\"88\" x2=\"220\" y2=\"104\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"220\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">509</text>\n  <line x1=\"470\" y1=\"88\" x2=\"470\" y2=\"104\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"470\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">146</text>\n  <line x1=\"520\" y1=\"88\" x2=\"520\" y2=\"104\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"520\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">44</text>\n  <line x1=\"560\" y1=\"88\" x2=\"560\" y2=\"104\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"560\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">27</text>\n  <text x=\"470\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">Carthage détruite</text><text x=\"520\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">César assassiné</text>\n  <rect x=\"40\" y=\"150\" width=\"170\" height=\"92\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"125\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Royauté</text><text x=\"125\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">753 – 509 av. J.-C.</text><text x=\"125\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">des rois</text><text x=\"125\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">fondation : Romulus (légende)</text>\n  <rect x=\"225\" y=\"150\" width=\"250\" height=\"92\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"350\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">République</text><text x=\"350\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">509 – 27 av. J.-C.</text><text x=\"350\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Sénat + deux consuls élus pour un an</text><text x=\"350\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">conquête de l’Italie puis de la Méditerranée</text>\n  <rect x=\"490\" y=\"150\" width=\"200\" height=\"92\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"590\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Empire</text><text x=\"590\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">à partir de 27 av. J.-C.</text><text x=\"590\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Auguste, premier empereur</text><text x=\"590\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">tous les pouvoirs à un seul homme</text>\n  <rect x=\"40\" y=\"258\" width=\"650\" height=\"48\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"365\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Armée : la légion (environ 5 000 soldats), formée en cohortes et en centuries</text><text x=\"365\" y=\"296\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">Empire sur trois continents : Europe, Afrique, Asie</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Trois régimes : royauté (753–509), République (509–27), Empire (à partir de 27 av. J.-C.)."
+        },
+        {
+          "num": 2,
+          "label": "Sous la République, le Sénat et deux consuls élus pour un an dirigent Rome."
+        },
+        {
+          "num": 3,
+          "label": "La légion romaine compte environ 5 000 soldats."
+        }
+      ]
+    }
+  ]
+}

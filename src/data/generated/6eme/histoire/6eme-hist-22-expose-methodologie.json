@@ -1,0 +1,441 @@
+{
+  "id": "6eme-hist-22-expose-methodologie",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 22,
+  "titre_chapitre": "Exposé sur des thèmes choisis (activité complémentaire)",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Choisir et délimiter un sujet d’exposé.",
+    "Construire un plan avec introduction, deux parties et conclusion.",
+    "Préparer des supports visuels et citer ses sources.",
+    "S’entraîner à parler avec des mots-clés."
+  ],
+  "prerequis": [
+    "Connaître la méthode d’étude d’un document.",
+    "Avoir étudié plusieurs civilisations antiques."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Un exposé de 6ème dure environ :",
+      "options": [
+        "5 à 8 minutes",
+        "2 heures",
+        "10 secondes",
+        "une journée"
+      ],
+      "correctIndex": 0,
+      "explanation": "Assez long pour développer, assez court pour rester vivant."
+    },
+    {
+      "question": "À la fin d’un exposé, on :",
+      "options": [
+        "répond aux questions et cite ses sources",
+        "part sans rien dire",
+        "recommence",
+        "efface le tableau"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il faut aussi montrer son travail de recherche."
+    },
+    {
+      "question": "Sur une fiche d’exposé, il vaut mieux noter :",
+      "options": [
+        "des mots-clés",
+        "tout le texte",
+        "rien",
+        "des dessins seulement"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pour ne pas lire sa fiche."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Préparer et réussir son exposé oral",
+      "introduction": [
+        "En fin d’année de 6ème, l’**exposé** permet de réinvestir tout ce que tu as appris : par exemple sur les mégalithes du Sénégal, les pyramides d’Égypte, Méroé, Carthage, les Jeux olympiques ou les villes romaines. Il demande de la méthode, comme une enquête d’historien."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Choisir un sujet et chercher des sources",
+          "contenu": [
+            "La première étape est de **choisir un sujet précis**. « La Grèce » est trop vaste ; « Les Jeux olympiques dans la Grèce antique » est bien délimité. Un bon sujet se situe dans l’espace (où ?) et dans le temps (quand ?), et on peut y répondre en cinq à huit minutes. On peut choisir un thème proche de chez soi : les cercles de pierres de **Sine Ngayène** et de **Wanar**, inscrits à l’UNESCO avec ceux de Gambie, ou l’île de **Gorée**, que l’on peut visiter depuis Dakar.",
+            "La deuxième étape est de **chercher des informations fiables**. On consulte le manuel, des livres de la bibliothèque, des sites de musées ou d’institutions reconnues, et on interroge des personnes compétentes, comme un professeur, un conservateur ou un ancien du village. On évite de recopier un texte trouvé sur internet sans le comprendre. Un bon réflexe consiste à se poser trois questions sur chaque source : qui l’a écrite, quand, et dans quel but ? Un manuel scolaire, un livre d’historien ou un site de musée sont plus sûrs qu’un message partagé sur un réseau social, dont on ignore l’auteur. À chaque fois, on note le titre du livre ou l’adresse du site, l’auteur et la date : ce sont les **sources**, que l’on citera à la fin. Comme pour l’étude d’un document, on croise plusieurs sources pour vérifier qu’elles disent la même chose."
+          ],
+          "attention": "Méthode et pièges fréquents : ne lis pas ta fiche mot à mot, regarde ton public. Ne copie pas un texte tel quel : reformule avec tes mots. Vérifie chaque date et chaque nom, et distingue ce qui est prouvé de ce qui relève de la légende.",
+          "tableau": {
+            "titre": "Du sujet trop vaste au sujet précis",
+            "headers": [
+              "Sujet trop vaste",
+              "Sujet précis"
+            ],
+            "rows": [
+              [
+                "La Grèce",
+                "Les Jeux olympiques dans la Grèce antique"
+              ],
+              [
+                "L’Égypte",
+                "La momification et la vie après la mort"
+              ],
+              [
+                "Le Sénégal ancien",
+                "Les cercles mégalithiques de Sine Ngayène et de Wanar"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Construire le plan et les supports",
+          "contenu": [
+            "Un bon exposé de 6ème dure environ **5 à 8 minutes** et suit un plan clair. L’**introduction** présente le sujet, le situe (où ? quand ?) et annonce les deux parties. Les **deux parties** développent le sujet avec des exemples datés et des documents. La **conclusion** résume l’essentiel en quelques phrases. Pour un exposé de huit minutes, on peut prévoir une minute d’introduction, trois minutes pour chaque partie et une minute de conclusion.",
+            "On prépare aussi des **supports visuels** : une **carte** pour situer le lieu, une **frise chronologique** pour placer les dates, des images avec une légende, et peut-être un petit objet ou une maquette. Ces supports doivent être lisibles de loin : peu de texte, de gros caractères, des couleurs contrastées. Chaque support se présente à voix haute : on montre l’endroit sur la carte, on désigne la date sur la frise, on lit la légende de l’image. Avant le jour J, il faut s’entraîner chez soi, devant un miroir ou devant sa famille, en chronométrant : on découvre ainsi les passages trop longs et les mots difficiles à prononcer, comme les noms de lieux anciens. Sur la fiche personnelle, on écrit seulement des **mots-clés** et des dates, jamais des phrases entières, pour pouvoir parler librement."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6h-22-expose"
+      ]
+    },
+    {
+      "titre": "Exemple de plan et critères d’évaluation",
+      "introduction": [
+        "Prenons un exemple pour voir comment s’organise concrètement un exposé complet, puis voyons ce que le professeur évalue."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Un exposé sur les mégalithes de Sine Ngayène et de Wanar",
+          "contenu": [
+            "**Introduction** : présenter les cercles de pierres du Sénégal, situés dans la région de Kaolack et de Kaffrine, et dire qu’ils ont été érigés il y a plus d’un millénaire. **Première partie** : décrire les sites, les pierres dressées, leur nombre et leur disposition en cercles, avec une carte et des photographies. **Deuxième partie** : expliquer à quoi ils servaient, probablement à des tombes ou à des cérémonies, et comment on les a étudiés, grâce aux fouilles et à l’archéologie. **Conclusion** : résumer, dire pourquoi ces sites sont protégés par l’UNESCO et pourquoi il faut les préserver.",
+            "On termine en répondant calmement aux questions de la classe. Si on ne connaît pas la réponse, on le dit honnêtement et on propose de chercher. On cite enfin ses sources : livre, site, personne interrogée."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Répartir le temps de parole",
+              "enonce": "Un exposé dure 8 minutes : 1 minute d’introduction, 1 minute de conclusion et deux parties égales. Combien de minutes par partie ?",
+              "etapes": [
+                "On retire l’introduction et la conclusion : $8 - 1 - 1 = 6$.",
+                "On partage entre deux parties : $6 \\div 2 = 3$."
+              ],
+              "conclusion": "Chaque partie dure 3 minutes."
+            }
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Les critères d’évaluation",
+          "contenu": [
+            "Le professeur évalue plusieurs choses : le **contenu** (les informations sont-elles exactes et précises ?), le **plan** (est-il clair, avec introduction et conclusion ?), les **supports** (la carte et la frise sont-elles utiles ?), l’**oral** (voix audible, regard vers le public, mots-clés plutôt que lecture) et le respect du **temps**. On évalue aussi les **sources** citées et la qualité des réponses aux questions. Un exposé réussi montre autant le travail de recherche que le résultat.",
+            "Quand l’exposé est préparé en groupe, chacun doit parler et connaître l’ensemble du sujet. Le travail en équipe apprend à partager les tâches, à écouter les autres et à respecter le temps de parole. Après la présentation, on peut s’auto-évaluer : qu’est-ce qui a bien marché, que faut-il améliorer la prochaine fois ?"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Un plan en deux parties",
+      "enonce": "Propose un plan en 2 parties pour un exposé intitulé « Les Jeux olympiques dans la Grèce antique ».",
+      "corrige_etapes": [
+        "Introduction : situer Olympie en Grèce et annoncer le sujet (des Jeux tous les quatre ans, en l’honneur de Zeus).",
+        "Partie 1 : l’origine, le lieu et l’organisation des Jeux (la trêve sacrée, les athlètes). Partie 2 : les épreuves, les vainqueurs et l’héritage jusqu’aux Jeux modernes.",
+        "Conclusion : résumer l’importance des Jeux dans la vie religieuse et sportive des Grecs."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Deux supports visuels",
+      "enonce": "Pour un exposé sur « L’Égypte pharaonique », quels deux supports visuels choisirais-tu ?",
+      "corrige_etapes": [
+        "Une carte de l’Égypte, avec le Nil, les pyramides de Gizeh et Thèbes, pour situer le lieu.",
+        "Une frise chronologique avec l’Ancien, le Moyen et le Nouvel Empire.",
+        "On peut ajouter une photographie légendée d’une pyramide ou d’un papyrus."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Mots-clés plutôt que phrases",
+      "enonce": "Pourquoi vaut-il mieux noter des mots-clés sur sa fiche plutôt que des phrases entières ?",
+      "corrige_etapes": [
+        "Avec des mots-clés, on doit reformuler avec ses mots : on parle naturellement.",
+        "On regarde le public au lieu de lire, ce qui rend l’exposé plus vivant.",
+        "En cas de trou de mémoire, un mot suffit pour retrouver l’idée, alors qu’une phrase longue fait perdre le fil."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Sine Ngayène et Wanar",
+      "enonce": "Tu prépares un exposé de 5 à 8 minutes sur les cercles mégalithiques de Sine Ngayène et de Wanar, au Sénégal. 1) Propose un plan en deux parties avec une introduction et une conclusion. 2) Cite deux supports visuels à préparer. 3) Où peux-tu trouver des informations fiables ? Cite deux sources.",
+      "corrige_etapes": [
+        "1) Introduction : situer les sites dans le Sénégal, région de Kaolack et de Kaffrine. Partie 1 : description des cercles de pierres. Partie 2 : leur rôle probable (tombes, cérémonies) et leur protection par l’UNESCO. Conclusion : l’importance de préserver ces sites.",
+        "2) Une carte du Sénégal avec les deux sites et des photographies légendées des cercles (ou un schéma d’un cercle).",
+        "3) Le manuel d’histoire et des sites officiels (l’UNESCO, le ministère de la Culture), ou une personne compétente comme un professeur ou un guide de site."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Le temps de parole",
+      "enonce": "Un exposé dure 6 minutes. Il comprend 45 secondes d’introduction, 45 secondes de conclusion et trois parties égales. 1) Combien de secondes dure l’exposé au total ? 2) Combien de secondes pour chacune des trois parties ? 3) Convertis en minutes et secondes.",
+      "corrige_etapes": [
+        "1) $6 \\times 60 = 360$ secondes.",
+        "2) Introduction et conclusion : $45 + 45 = 90$ secondes ; il reste $360 - 90 = 270$ secondes, soit $270 \\div 3 = 90$ secondes par partie.",
+        "3) 90 secondes valent 1 minute 30 secondes pour chaque partie."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet : préparer un exposé",
+      "enonce": "Sujet : tu dois présenter un exposé de 6 à 8 minutes sur Carthage. a) Formule un titre précis. b) Donne un plan en deux parties. c) Cite deux supports visuels et deux sources. d) Donne deux conseils pour bien présenter à l’oral.",
+      "corrige_etapes": [
+        "a) Par exemple : « Carthage, cité marchande et rivale de Rome ».",
+        "b) Partie 1 : la fondation et la puissance de Carthage (port, commerce, suffètes). Partie 2 : les guerres puniques et la destruction de la ville en 146 av. J.-C. Avec une introduction et une conclusion.",
+        "c) Supports : une carte de la Méditerranée et une frise de 814 à 146 av. J.-C. Sources : le manuel d’histoire et un site de musée ou un livre de la bibliothèque.",
+        "d) Parler avec des mots-clés en regardant le public, avec une voix claire, et respecter le temps prévu."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Un exposé de 6ème dure environ :",
+      "options": [
+        "5 à 8 minutes",
+        "1 heure",
+        "30 secondes",
+        "3 heures"
+      ],
+      "correctIndex": 0,
+      "explanation": "Durée raisonnable."
+    },
+    {
+      "question": "Le plan d’un exposé comprend :",
+      "options": [
+        "introduction, deux parties, conclusion",
+        "seulement un titre",
+        "une image",
+        "un jeu"
+      ],
+      "correctIndex": 0,
+      "explanation": "Plan simple et clair."
+    },
+    {
+      "question": "L’introduction sert à :",
+      "options": [
+        "présenter et situer le sujet",
+        "terminer",
+        "remercier",
+        "poser des devoirs"
+      ],
+      "correctIndex": 0,
+      "explanation": "On dit où et quand."
+    },
+    {
+      "question": "La conclusion sert à :",
+      "options": [
+        "résumer l’essentiel",
+        "commencer",
+        "changer de sujet",
+        "ne rien dire"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle reprend les idées principales."
+    },
+    {
+      "question": "Une carte sert à :",
+      "options": [
+        "situer les lieux",
+        "compter les années",
+        "cuisiner",
+        "chanter"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle montre où se passent les faits."
+    },
+    {
+      "question": "Une frise sert à :",
+      "options": [
+        "placer les dates dans l’ordre",
+        "dessiner un animal",
+        "faire de la musique",
+        "peindre un mur"
+      ],
+      "correctIndex": 0,
+      "explanation": "Repères chronologiques."
+    },
+    {
+      "question": "Sur sa fiche, on note :",
+      "options": [
+        "des mots-clés",
+        "tout le texte",
+        "rien",
+        "des devinettes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pour parler librement."
+    },
+    {
+      "question": "Les sources fiables sont :",
+      "options": [
+        "le manuel, les livres, les sites de musées",
+        "les rumeurs",
+        "les images sans origine",
+        "les devinettes"
+      ],
+      "correctIndex": 0,
+      "explanation": "On les cite à la fin."
+    },
+    {
+      "question": "Pendant l’exposé, il faut :",
+      "options": [
+        "regarder le public",
+        "tourner le dos",
+        "murmurer",
+        "lire sans lever la tête"
+      ],
+      "correctIndex": 0,
+      "explanation": "Voix claire et regard."
+    },
+    {
+      "question": "Les cercles mégalithiques de Sine Ngayène et de Wanar sont :",
+      "options": [
+        "au Sénégal",
+        "en Grèce",
+        "à Rome",
+        "en Chine"
+      ],
+      "correctIndex": 0,
+      "explanation": "Protégés par l’UNESCO."
+    },
+    {
+      "question": "Si on ne connaît pas la réponse à une question :",
+      "options": [
+        "on le dit honnêtement",
+        "on invente",
+        "on s’enfuit",
+        "on se fâche"
+      ],
+      "correctIndex": 0,
+      "explanation": "On propose de chercher."
+    }
+  ],
+  "fiche_memo": [
+    "Exposé de 5 à 8 minutes : sujet précis (où ? quand ?).",
+    "Chercher des sources fiables et les noter pour les citer.",
+    "Plan : introduction, deux parties illustrées, conclusion.",
+    "Supports : carte, frise, images légendées.",
+    "Fiche avec mots-clés, voix claire, regard vers le public.",
+    "Répondre calmement aux questions et citer ses sources."
+  ],
+  "lexique": [
+    {
+      "terme": "Exposé",
+      "definition": "Présentation orale préparée sur un sujet."
+    },
+    {
+      "terme": "Source",
+      "definition": "Livre, site ou personne qui fournit une information."
+    },
+    {
+      "terme": "Plan",
+      "definition": "Organisation des idées en parties."
+    },
+    {
+      "terme": "Mots-clés",
+      "definition": "Mots importants qui rappellent les idées."
+    },
+    {
+      "terme": "Frise chronologique",
+      "definition": "Ligne qui place des événements dans l’ordre du temps."
+    },
+    {
+      "terme": "Légende",
+      "definition": "Texte qui explique une image ou une carte."
+    },
+    {
+      "terme": "Mégalithe",
+      "definition": "Grande pierre dressée par les hommes anciens."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Méthode",
+      "front": "Combien dure un exposé de 6ème ?",
+      "back": "Environ 5 à 8 minutes."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Quel plan suivre ?",
+      "back": "Introduction, deux parties, conclusion."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Que note-t-on sur la fiche ?",
+      "back": "Des mots-clés, pas des phrases entières."
+    },
+    {
+      "tag": "Liste",
+      "front": "Quels supports visuels préparer ?",
+      "back": "Une carte, une frise et des images légendées."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Que fait-on à la fin ?",
+      "back": "On répond aux questions et on cite ses sources."
+    },
+    {
+      "tag": "Exemple",
+      "front": "Cite un sujet d’exposé sur le Sénégal ancien.",
+      "back": "Les cercles de pierres de Sine Ngayène et de Wanar."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 4 : Les civilisations antiques de l’Europe",
+  "resume_court": "Apprendre à préparer et à présenter un exposé oral de 5 à 8 minutes : choisir un sujet précis (mégalithes du Sénégal, pyramides, Méroé, Carthage, Jeux olympiques), chercher des sources fiables, construire un plan, illustrer avec une carte et une frise, parler avec des mots-clés.",
+  "schemas": [
+    {
+      "id": "6h-22-expose",
+      "titre": "Les cinq étapes d’un exposé",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Les étapes pour réussir un exposé en histoire : choisir le sujet, chercher des sources fiables, construire le plan avec introduction, deux parties et conclusion, préparer carte et frise, s’entraîner à l’oral avec des mots-clés ; durée de 5 à 8 minutes réparties entre les parties\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Réussir son exposé en cinq étapes</text>\n  <rect x=\"14\" y=\"40\" width=\"130\" height=\"82\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"79\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1. Choisir</text><text x=\"79\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">un sujet précis</text><text x=\"79\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">où ? quand ?</text>\n  <line x1=\"146\" y1=\"82\" x2=\"146\" y2=\"82\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"146,74 160,82 146,90\" fill=\"#0F172A\"/>\n  <rect x=\"162\" y=\"40\" width=\"130\" height=\"82\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"227\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">2. Chercher</text><text x=\"227\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">sources fiables</text><text x=\"227\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">noter les titres</text>\n  <line x1=\"294\" y1=\"82\" x2=\"294\" y2=\"82\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"294,74 308,82 294,90\" fill=\"#0F172A\"/>\n  <rect x=\"310\" y=\"40\" width=\"130\" height=\"82\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"375\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">3. Planifier</text><text x=\"375\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">introduction</text><text x=\"375\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">2 parties, conclusion</text>\n  <line x1=\"442\" y1=\"82\" x2=\"442\" y2=\"82\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"442,74 456,82 442,90\" fill=\"#0F172A\"/>\n  <rect x=\"458\" y=\"40\" width=\"118\" height=\"82\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"517\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">4. Illustrer</text><text x=\"517\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">carte, frise,</text><text x=\"517\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">images légendées</text>\n  <line x1=\"578\" y1=\"82\" x2=\"578\" y2=\"82\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"578,74 592,82 578,90\" fill=\"#0F172A\"/>\n  <rect x=\"594\" y=\"40\" width=\"112\" height=\"82\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"650\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">5. Présenter</text><text x=\"650\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">mots-clés</text><text x=\"650\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">voix claire</text>\n  <text x=\"360\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Répartition d’un exposé de 8 minutes</text>\n  <rect x=\"40\" y=\"168\" width=\"60\" height=\"34\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"70\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">1 min</text>\n  <rect x=\"100\" y=\"168\" width=\"230\" height=\"34\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"215\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">partie 1 : 3 min</text>\n  <rect x=\"330\" y=\"168\" width=\"230\" height=\"34\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"445\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">partie 2 : 3 min</text>\n  <rect x=\"560\" y=\"168\" width=\"80\" height=\"34\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"600\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">1 min</text>\n  <text x=\"70\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">introduction</text><text x=\"600\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">conclusion</text>\n  <rect x=\"40\" y=\"236\" width=\"640\" height=\"70\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Sources : manuel, livre de bibliothèque, site de musée, témoignage d’un ancien</text><text x=\"360\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">toujours citer les sources à la fin</text><text x=\"360\" y=\"294\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">répondre calmement aux questions de la classe</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Choisir un sujet précis, puis chercher des sources fiables."
+        },
+        {
+          "num": 2,
+          "label": "Plan : introduction, deux parties, conclusion ; 5 à 8 minutes."
+        },
+        {
+          "num": 3,
+          "label": "Supports : carte, frise, images légendées ; fiche avec mots-clés."
+        }
+      ]
+    }
+  ]
+}

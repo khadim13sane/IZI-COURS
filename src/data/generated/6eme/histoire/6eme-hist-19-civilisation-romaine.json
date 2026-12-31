@@ -1,0 +1,446 @@
+{
+  "id": "6eme-hist-19-civilisation-romaine",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 19,
+  "titre_chapitre": "La civilisation romaine et son évolution",
+  "duree_heures": 4,
+  "objectifs_pedagogiques": [
+    "Expliquer ce qu’est la Pax Romana et le rôle des routes.",
+    "Décrire une ville romaine et ses monuments.",
+    "Définir la romanisation et la citoyenneté romaine de 212.",
+    "Citer des villes et des richesses de l’Afrique romaine."
+  ],
+  "prerequis": [
+    "Connaître l’histoire de Rome jusqu’à Auguste.",
+    "Savoir situer l’Afrique du Nord."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "La Pax Romana est :",
+      "options": [
+        "une longue période de paix dans l’Empire",
+        "une guerre",
+        "un dieu",
+        "une route"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pendant deux siècles environ."
+    },
+    {
+      "question": "Un aqueduc sert à :",
+      "options": [
+        "amener l’eau dans la ville",
+        "transporter des soldats",
+        "cuire du pain",
+        "vendre des esclaves"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pont à arches portant un canal."
+    },
+    {
+      "question": "El Jem se trouve en :",
+      "options": [
+        "Tunisie",
+        "France",
+        "Chine",
+        "Brésil"
+      ],
+      "correctIndex": 0,
+      "explanation": "On y voit un grand amphithéâtre romain."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "La paix romaine et la romanisation",
+      "introduction": [
+        "À la fin du Ier siècle av. J.-C., l’Empire est immense. Pour le faire tenir ensemble, Rome s’appuie sur la paix, sur les routes, sur la langue latine et sur un mode de vie commun. Les historiens parlent de **romanisation**."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "La Pax Romana et les routes",
+          "contenu": [
+            "Pendant près de deux siècles, aux Ier et IIe siècles de notre ère, l’Empire connaît une longue période de **paix intérieure** : la **Pax Romana**, c’est-à-dire la « paix romaine ». Les guerres se déroulent surtout aux frontières. Cette paix favorise le **commerce** : on peut voyager d’un bout à l’autre de l’Empire sans craindre les pillards, en utilisant la même monnaie et les mêmes lois.",
+            "Les Romains construisent un immense réseau de **routes pavées**, longues de dizaines de milliers de kilomètres. Elles sont d’abord militaires : les légions peuvent ainsi se déplacer rapidement pour défendre une frontière. Elles servent aussi au courrier de l’empereur, aux marchands et aux voyageurs, et des relais jalonnent leur parcours. D’où la formule : « tous les chemins mènent à Rome ». Sur mer, les navires transportent le blé, l’huile et le vin, car la Méditerranée est aussi une grande route commerciale.",
+            "Pour avoir une idée de la vitesse, imaginons qu’une légion avance de 25 kilomètres par jour. Pour aller de Dakar à Thiès, soit environ 70 kilomètres, il lui faudrait presque trois jours. Aujourd’hui, un car met environ une heure : la comparaison montre l’efficacité des routes anciennes comme la rapidité des transports modernes."
+          ],
+          "attention": "Méthode et pièges fréquents : l’Empire romain ne couvre pas toute l’Afrique. Il touche l’Afrique du Nord et l’Égypte, jusqu’au Sahara, mais il n’atteint pas le Sénégal actuel. Pour un calcul de durée de trajet, divise la distance par la vitesse, puis arrondis au jour supérieur si l’énoncé le demande.",
+          "tableau": {
+            "titre": "À quoi servent les routes romaines",
+            "headers": [
+              "Usage",
+              "Qui les utilise",
+              "Conséquence"
+            ],
+            "rows": [
+              [
+                "militaire",
+                "les légions",
+                "défendre rapidement les frontières"
+              ],
+              [
+                "administratif",
+                "le courrier de l’empereur",
+                "transmettre les ordres"
+              ],
+              [
+                "commercial",
+                "marchands et voyageurs",
+                "échanger blé, huile, vin"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Une ville romaine",
+          "contenu": [
+            "Aujourd’hui encore, les archéologues étudient ces ruines : à Timgad, on peut suivre le plan en damier des rues, et la plupart des sites sont ouverts aux visiteurs comme le sont, au Sénégal, l’île de Gorée ou les cercles de pierres de Sine Ngayène. Dans chaque province, les Romains fondent ou transforment des villes sur le même modèle. Au centre se trouve le **forum**, grande place entourée de bâtiments publics : on y fait du commerce, on y rend la justice, on y discute des affaires de la cité. On y trouve des temples, une basilique, des boutiques. Les habitants fréquentent les **thermes**, bains publics où l’on se lave, se détend et rencontre ses amis. L’eau arrive par des **aqueducs**, ponts à arches qui transportent l’eau depuis les sources parfois lointaines.",
+            "Pour se divertir, les citoyens vont au **théâtre**, au **cirque** (courses de chars) et à l’**amphithéâtre**, où se déroulent des combats de gladiateurs. L’amphithéâtre d’**El Jem**, en Tunisie, pouvait accueillir des dizaines de milliers de spectateurs et se visite encore. Les rues se croisent à angle droit, les maisons des riches ont une cour intérieure, et les quartiers pauvres sont faits d’immeubles à plusieurs étages. Cette organisation se retrouve de **Timgad**, en Algérie, jusqu’à **Volubilis**, au Maroc."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6h-19-romanisation"
+      ]
+    },
+    {
+      "titre": "Citoyenneté et Afrique romaine",
+      "introduction": [
+        "Au fil du temps, les habitants des provinces deviennent peu à peu des Romains à part entière."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "La romanisation et l’édit de Caracalla",
+          "contenu": [
+            "La **romanisation** est le processus par lequel les peuples conquis adoptent la langue latine, le droit romain et le mode de vie des villes. Les élites locales deviennent citoyens romains, parlent latin et portent la toge. Le **latin** se répand, et se transforme ensuite en français, en italien, en espagnol et en portugais. Le **droit romain** inspire encore de nombreux systèmes juridiques actuels.",
+            "En **212 apr. J.-C.**, l’empereur **Caracalla** accorde la **citoyenneté romaine** à tous les hommes libres de l’Empire. C’est l’**édit de Caracalla**. Désormais, un habitant de Carthage, de Lyon ou d’Antioche a les mêmes droits devant la loi qu’un habitant de Rome. Cette décision renforce l’unité de l’Empire, même si elle permet aussi à l’État de lever plus d’impôts. Elle ne concerne ni les esclaves, ni les peuples qui vivent hors de l’Empire."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "L’Afrique du Nord romaine",
+          "contenu": [
+            "L’**Afrique du Nord** est l’une des provinces les plus riches de l’Empire. Après la destruction de Carthage en 146 av. J.-C., la région devient la province d’**Africa**. Carthage est ensuite reconstruite par les Romains et redevient une grande ville. On y cultive du **blé** et des **oliviers** en grande quantité : l’Afrique est l’un des greniers à blé de Rome, et l’huile d’olive est exportée dans tout l’Empire.",
+            "Des cités comme **Carthage**, **Leptis Magna** ou **Timgad** prospèrent. Elles donnent à Rome des écrivains, des juristes et même un empereur, **Septime Sévère**, né à Leptis Magna et empereur de 193 à 211. Ces villes ne sont pas seulement des colonies romaines : les habitants berbères, descendants des anciens Numides, y participent à la vie politique et culturelle. Les amphores, qui contiennent l’huile et le vin, sont fabriquées par milliers dans les ateliers du pays et parfois retrouvées jusque sur des épaves au fond de la mer, ce qui prouve l’ampleur du commerce. On voit donc que l’Empire romain n’est pas qu’européen : l’Afrique en est une part essentielle."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Temps de marche d’une légion",
+              "enonce": "Une légion avance de 25 km par jour. Combien de jours pour parcourir 70 km ? Arrondis au jour supérieur.",
+              "etapes": [
+                "On divise la distance par la vitesse journalière : $70 \\div 25 = 2{,}8$.",
+                "On arrondit au jour supérieur : 3 jours."
+              ],
+              "conclusion": "Il faut 3 jours à la légion pour parcourir 70 km."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Monuments d’une ville romaine",
+      "enonce": "Cite trois monuments typiques d’une ville romaine.",
+      "corrige_etapes": [
+        "Le forum, grande place publique entourée de temples et de bâtiments.",
+        "Les thermes, ou bains publics.",
+        "L’aqueduc ou l’amphithéâtre ; on peut aussi citer le théâtre et le cirque."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Pourquoi des routes ?",
+      "enonce": "Pourquoi les Romains ont-ils construit autant de routes pavées ?",
+      "corrige_etapes": [
+        "Pour déplacer rapidement les légions vers les frontières menacées.",
+        "Pour transmettre le courrier et les ordres de l’empereur.",
+        "Pour permettre aux marchands et aux voyageurs de circuler, ce qui favorise le commerce et l’unité de l’Empire."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "L’unité juridique",
+      "enonce": "Qu’est-ce qui montre que l’Empire s’est unifié juridiquement en 212 apr. J.-C. ?",
+      "corrige_etapes": [
+        "En 212, l’édit de Caracalla accorde la citoyenneté romaine à tous les hommes libres de l’Empire.",
+        "Ils sont désormais soumis aux mêmes lois, celles du droit romain.",
+        "Un habitant de Carthage et un habitant de Rome ont alors les mêmes droits devant la loi."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Routes et distances",
+      "enonce": "Les armées romaines marchent sur de grandes routes pavées. Une légion avance de 25 km par jour (valeur choisie pour l’exercice). La route entre Dakar et Thiès mesure environ 70 km (valeur arrondie). 1) Combien de jours faut-il à une légion pour parcourir 70 km ? Arrondis au jour supérieur. 2) Un car roule à 70 km/h. Combien de temps met-il pour faire ce même trajet ? 3) Cite deux rôles des routes dans l’Empire romain.",
+      "corrige_etapes": [
+        "1) $70 \\div 25 = 2{,}8$, soit 3 jours en arrondissant au jour supérieur.",
+        "2) $70 \\div 70 = 1$ : le car met 1 heure.",
+        "3) Les routes servent à déplacer les armées et à faire circuler le courrier et le commerce."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Un empereur africain",
+      "enonce": "Septime Sévère, né à Leptis Magna (actuelle Libye), règne de 193 à 211. 1) Combien d’années dure son règne ? 2) Quelle décision importante de 212 intervient juste après sa mort ? 3) Que montre le parcours de Septime Sévère sur l’Empire ?",
+      "corrige_etapes": [
+        "1) $211 - 193 = 18$ ans de règne.",
+        "2) L’édit de Caracalla, fils de Septime Sévère, accorde la citoyenneté romaine à tous les hommes libres.",
+        "3) Un homme né dans une province africaine peut devenir empereur : l’Empire n’est pas réservé aux Italiens et l’Afrique y joue un grand rôle."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet : la romanisation",
+      "enonce": "Sujet : a) Explique ce qu’est la Pax Romana. b) Définis la romanisation et donne deux exemples. c) Cite deux richesses de l’Afrique romaine et deux villes. d) Pourquoi le Sénégal n’a-t-il pas été romanisé ?",
+      "corrige_etapes": [
+        "a) Une longue période de paix intérieure (Ier et IIe siècles), qui favorise le commerce.",
+        "b) Les peuples conquis adoptent le latin, le droit romain et le mode de vie des villes (forum, thermes, aqueducs).",
+        "c) Le blé et l’huile d’olive ; par exemple Carthage et Leptis Magna, Timgad ou El Jem.",
+        "d) Parce que l’Empire s’arrêtait au nord du Sahara : le Sénégal actuel n’en faisait pas partie."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "La Pax Romana dure environ :",
+      "options": [
+        "deux siècles",
+        "dix ans",
+        "dix siècles",
+        "un mois"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ier et IIe siècles apr. J.-C."
+    },
+    {
+      "question": "Les routes romaines sont :",
+      "options": [
+        "pavées",
+        "de sable",
+        "de glace",
+        "inexistantes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elles permettent de circuler vite."
+    },
+    {
+      "question": "Le forum est :",
+      "options": [
+        "la grande place publique",
+        "un cimetière",
+        "un navire",
+        "un fleuve"
+      ],
+      "correctIndex": 0,
+      "explanation": "Centre de la ville."
+    },
+    {
+      "question": "Les thermes sont :",
+      "options": [
+        "des bains publics",
+        "des temples",
+        "des prisons",
+        "des marchés"
+      ],
+      "correctIndex": 0,
+      "explanation": "Lieu de détente."
+    },
+    {
+      "question": "Un aqueduc amène :",
+      "options": [
+        "l’eau dans la ville",
+        "les soldats",
+        "les marchands",
+        "le blé"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pont à arches."
+    },
+    {
+      "question": "Un amphithéâtre sert à :",
+      "options": [
+        "des spectacles comme les combats de gladiateurs",
+        "cultiver le blé",
+        "stocker l’huile",
+        "enseigner la philosophie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exemple : El Jem."
+    },
+    {
+      "question": "La romanisation, c’est :",
+      "options": [
+        "adopter le latin, le droit et le mode de vie romains",
+        "détruire Rome",
+        "quitter l’Empire",
+        "inventer l’écriture"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dans les provinces."
+    },
+    {
+      "question": "L’édit de Caracalla date de :",
+      "options": [
+        "212 apr. J.-C.",
+        "212 av. J.-C.",
+        "27 av. J.-C.",
+        "1960"
+      ],
+      "correctIndex": 0,
+      "explanation": "Citoyenneté pour tous les hommes libres."
+    },
+    {
+      "question": "Septime Sévère est né à :",
+      "options": [
+        "Leptis Magna",
+        "Dakar",
+        "Athènes",
+        "Babylone"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dans l’actuelle Libye."
+    },
+    {
+      "question": "L’Afrique romaine fournit à Rome :",
+      "options": [
+        "du blé et de l’huile",
+        "de l’or du Sénégal",
+        "des pyramides",
+        "des fusées"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle est un grenier à blé."
+    },
+    {
+      "question": "Le Sénégal actuel faisait-il partie de l’Empire romain ?",
+      "options": [
+        "non",
+        "oui, entièrement",
+        "oui, comme capitale",
+        "oui, comme province"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’Empire s’arrêtait au nord du Sahara."
+    }
+  ],
+  "fiche_memo": [
+    "Pax Romana : paix intérieure aux Ier et IIe siècles, commerce florissant.",
+    "Routes pavées : armée, courrier, commerce ; « tous les chemins mènent à Rome ».",
+    "Ville romaine : forum, thermes, aqueduc, théâtre, amphithéâtre.",
+    "Romanisation : latin, droit romain, mode de vie urbain.",
+    "212 : édit de Caracalla, citoyenneté pour tous les hommes libres.",
+    "Afrique du Nord romaine : blé, huile, Carthage, Leptis Magna, Timgad, Septime Sévère."
+  ],
+  "lexique": [
+    {
+      "terme": "Pax Romana",
+      "definition": "Paix romaine aux Ier et IIe siècles."
+    },
+    {
+      "terme": "Romanisation",
+      "definition": "Adoption du mode de vie romain par les peuples conquis."
+    },
+    {
+      "terme": "Forum",
+      "definition": "Grande place publique d’une ville romaine."
+    },
+    {
+      "terme": "Thermes",
+      "definition": "Bains publics romains."
+    },
+    {
+      "terme": "Aqueduc",
+      "definition": "Pont à arches qui transporte l’eau."
+    },
+    {
+      "terme": "Amphithéâtre",
+      "definition": "Grand édifice pour les spectacles."
+    },
+    {
+      "terme": "Province",
+      "definition": "Territoire conquis et gouverné par Rome."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que la Pax Romana ?",
+      "back": "La paix romaine : deux siècles de paix intérieure."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que la romanisation ?",
+      "back": "L’adoption du latin, du droit et du mode de vie romains."
+    },
+    {
+      "tag": "Date",
+      "front": "Que se passe-t-il en 212 ?",
+      "back": "L’édit de Caracalla donne la citoyenneté à tous les hommes libres."
+    },
+    {
+      "tag": "Liste",
+      "front": "Cite des monuments romains.",
+      "back": "Forum, thermes, aqueduc, amphithéâtre."
+    },
+    {
+      "tag": "Personnage",
+      "front": "Qui est Septime Sévère ?",
+      "back": "Un empereur né à Leptis Magna, en Afrique du Nord."
+    },
+    {
+      "tag": "Lieu",
+      "front": "Que produit l’Afrique romaine ?",
+      "back": "Du blé et de l’huile d’olive."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 4 : Les civilisations antiques de l’Europe",
+  "resume_court": "Comprendre la paix romaine, le rôle des routes, la romanisation des provinces, l’aspect d’une ville romaine, la citoyenneté accordée à tous en 212, et la place de l’Afrique du Nord romaine, grenier à blé de Rome qui a donné des écrivains, des juristes et un empereur.",
+  "schemas": [
+    {
+      "id": "6h-19-romanisation",
+      "titre": "La romanisation et l’Afrique du Nord romaine",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la romanisation : routes pavées, ville romaine avec forum, thermes, aqueduc et amphithéâtre, langue latine et droit romain ; repères : Pax Romana aux Ier et IIe siècles, édit de Caracalla en 212, villes d’Afrique du Nord Carthage, Leptis Magna, Timgad, El Jem, Volubilis\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La romanisation : comment Rome transforme ses provinces</text>\n  <rect x=\"20\" y=\"40\" width=\"160\" height=\"110\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"100\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Routes pavées</text><text x=\"100\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">armée, courrier,</text><text x=\"100\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">commerce</text><text x=\"100\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">« tous les chemins</text><text x=\"100\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">mènent à Rome »</text>\n  <rect x=\"195\" y=\"40\" width=\"160\" height=\"110\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"275\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Une ville romaine</text><text x=\"275\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">forum (place centrale)</text><text x=\"275\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">thermes (bains publics)</text><text x=\"275\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">aqueduc (eau)</text><text x=\"275\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">amphithéâtre (jeux)</text>\n  <rect x=\"370\" y=\"40\" width=\"160\" height=\"110\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"450\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Langue et droit</text><text x=\"450\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">le latin</text><text x=\"450\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">le droit romain</text><text x=\"450\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">212 : édit de Caracalla</text><text x=\"450\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">citoyenneté pour tous</text>\n  <rect x=\"545\" y=\"40\" width=\"155\" height=\"110\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"622\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Pax Romana</text><text x=\"622\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Ier et IIe siècles</text><text x=\"622\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">paix à l’intérieur</text><text x=\"622\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">commerce florissant</text>\n  <text x=\"360\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Villes romaines d’Afrique du Nord</text>\n  <rect x=\"20\" y=\"192\" width=\"130\" height=\"54\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"85\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Carthage</text><text x=\"85\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Tunisie</text>\n  <rect x=\"160\" y=\"192\" width=\"130\" height=\"54\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"225\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">El Jem</text><text x=\"225\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">Tunisie, amphithéâtre</text>\n  <rect x=\"300\" y=\"192\" width=\"130\" height=\"54\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"365\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Timgad</text><text x=\"365\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Algérie</text>\n  <rect x=\"440\" y=\"192\" width=\"130\" height=\"54\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"505\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Leptis Magna</text><text x=\"505\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Libye</text>\n  <rect x=\"580\" y=\"192\" width=\"120\" height=\"54\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"640\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Volubilis</text><text x=\"640\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Maroc</text>\n  <rect x=\"20\" y=\"262\" width=\"680\" height=\"44\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"282\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Produits d’Afrique romaine : blé et huile d’olive pour nourrir Rome</text><text x=\"360\" y=\"298\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">Le Sénégal actuel est resté en dehors de l’Empire : au sud du Sahara</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Routes pavées, Pax Romana et commerce unifient l’Empire."
+        },
+        {
+          "num": 2,
+          "label": "La ville romaine : forum, thermes, aqueduc, amphithéâtre."
+        },
+        {
+          "num": 3,
+          "label": "Villes d’Afrique du Nord : Carthage, El Jem, Timgad, Leptis Magna, Volubilis."
+        }
+      ]
+    }
+  ]
+}

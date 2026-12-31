@@ -167692,6 +167692,3130 @@ export const GENERATED_CHAPTERS_RAW = [
     ]
   },
   {
+    "id": "6eme-hist-16-grece-pays-periodes",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 16,
+    "titre_chapitre": "La Grèce : le pays, les hommes, les grandes périodes",
+    "duree_heures": 4,
+    "objectifs_pedagogiques": [
+      "Situer la Grèce et expliquer son découpage en cités.",
+      "Citer ce qui unit les Grecs : langue, dieux, fêtes.",
+      "Classer les périodes archaïque, classique et hellénistique.",
+      "Comparer Athènes et Sparte et définir la démocratie."
+    ],
+    "prerequis": [
+      "Savoir dater avant et après J.-C.",
+      "Connaître Carthage et les Phéniciens."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Athènes est célèbre pour avoir inventé :",
+        "options": [
+          "la démocratie",
+          "les pyramides",
+          "l’écriture cunéiforme",
+          "la boussole"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le pouvoir est confié aux citoyens."
+      },
+      {
+        "question": "La Grèce antique est formée de :",
+        "options": [
+          "cités indépendantes",
+          "un seul royaume unique",
+          "un seul village",
+          "un désert"
+        ],
+        "correctIndex": 0,
+        "explanation": "Chaque cité a ses lois."
+      },
+      {
+        "question": "Alexandre le Grand conquiert :",
+        "options": [
+          "un immense empire jusqu’en Inde",
+          "seulement Dakar",
+          "l’Amérique",
+          "le Groenland"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il passe par l’Égypte et la Perse."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Le pays et les hommes",
+        "introduction": [
+          "La **Grèce** est un pays du sud-est de l’Europe, baigné par la mer Méditerranée, la mer Égée et la mer Ionienne. Dans l’Antiquité, les Grecs n’habitent pas seulement la péninsule actuelle : ils vivent aussi sur des centaines d’îles et sur les côtes de l’actuelle Turquie."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Un pays de montagnes, d’îles et de mer",
+            "contenu": [
+              "Le relief de la Grèce est très montagneux : les chaînes de montagnes séparent de petites plaines où l’on cultive le blé, l’olivier et la vigne. Les terres cultivables sont rares et les routes difficiles. En revanche, la mer est partout : aucune ville n’est très éloignée de la côte. Les Grecs deviennent donc de **grands navigateurs** et des commerçants. Ils échangent de l’huile d’olive, du vin et des poteries contre du blé, des métaux et du bois.",
+              "Quand la population augmente et que les terres manquent, une partie des habitants part fonder des **colonies** de l’autre côté de la mer : en Italie du Sud, en Sicile, sur les rives de la mer Noire, en Afrique du Nord et jusqu’à Marseille, fondée vers 600 av. J.-C. Une colonie est une nouvelle cité indépendante, qui garde des liens religieux et culturels avec sa ville d’origine. Ces voyages rapprochent les Grecs des Phéniciens et de Carthage, étudiés plus haut, qui sont leurs rivaux sur la mer.",
+              "Le relief explique aussi l’organisation politique. Comme les montagnes isolent les plaines, chaque vallée forme sa propre communauté. Les Grecs ne construisent donc pas un seul royaume, comme l’Égypte, mais des **cités-États**, que l’on appelle des **cités** ou **polis** en grec : Athènes, Sparte, Thèbes, Corinthe. Chacune a ses lois, ses magistrats, son armée et ses dieux protecteurs, et les cités se font souvent la guerre."
+            ],
+            "attention": "Méthode et pièges fréquents : ne dis pas « la Grèce était un pays » au sens actuel. À l’époque, il s’agit d’un ensemble de cités indépendantes. Pour une date avant J.-C., rappelle-toi que le siècle le plus ancien a le plus grand numéro de date : le Ve siècle av. J.-C. est avant le IVe.",
+            "tableau": {
+              "titre": "Ce qui divise et ce qui unit les Grecs",
+              "headers": [
+                "Ce qui divise",
+                "Ce qui unit"
+              ],
+              "rows": [
+                [
+                  "montagnes et îles qui isolent les cités",
+                  "la même langue, le grec"
+                ],
+                [
+                  "des lois et des armées différentes",
+                  "les mêmes dieux (Zeus, Athéna…)"
+                ],
+                [
+                  "des guerres entre cités rivales",
+                  "les mêmes fêtes, comme les Jeux olympiques"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Un peuple, plusieurs cités",
+            "contenu": [
+              "Malgré leurs divisions, les Grecs se sentent un seul peuple. Ils parlent la même langue, honorent les mêmes dieux et se retrouvent pour les grandes fêtes religieuses et sportives, comme les **Jeux olympiques** à Olympie. Ils appellent les autres peuples des « barbares », c’est-à-dire ceux qui ne parlent pas grec : le mot ne signifie pas encore « cruel ». Au Ve siècle av. J.-C., les cités s’unissent contre l’Empire perse, lors des guerres médiques : les victoires de Marathon (490) et de Salamine (480) sauvent leur indépendance.",
+              "On peut comparer cette situation à celle du Sénégal : le pays est un seul État, mais on y parle plusieurs langues (wolof, pulaar, sérère, diola, mandinka, soninké). Ce qui unit les Sénégalais n’est pas une langue unique, mais une histoire, des institutions et une manière de vivre ensemble. Pour les Grecs, c’était la langue, les dieux et les fêtes qui jouaient ce rôle.",
+              "Pour comprendre une cité grecque, imagine une ville comme Thiès ou Kaolack avec son marché, ses quartiers et ses autorités, mais indépendante, avec sa propre armée et ses propres lois. Une cité compte souvent quelques dizaines de milliers d’habitants seulement. Au centre se trouvent l’**agora**, la place où l’on discute, où l’on commerce et où l’on rend la justice, et sur la hauteur l’acropole, qui sert de refuge et de lieu de culte."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6h-16-grece"
+        ]
+      },
+      {
+        "titre": "Les trois périodes et la démocratie athénienne",
+        "introduction": [
+          "Les historiens découpent l’histoire grecque en trois grandes périodes, pour mieux se repérer dans plus de sept siècles."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Archaïque, classique, hellénistique",
+            "contenu": [
+              "La période **archaïque** (VIIIe–VIe siècle av. J.-C.) est celle de la naissance des cités, de la fondation des colonies et de la diffusion de l’alphabet emprunté aux Phéniciens. La période **classique** (Ve–IVe siècle av. J.-C.) est l’apogée d’Athènes : on y construit le Parthénon, on y joue du théâtre, on y réfléchit à la politique. Elle est marquée aussi par la rivalité entre Athènes et Sparte.",
+              "Au IVe siècle av. J.-C., le roi **Alexandre le Grand**, venu de Macédoine, conquiert un immense empire : il bat les Perses, entre en Égypte, où il fonde Alexandrie vers 331 av. J.-C., et atteint le fleuve Indus. Il meurt à Babylone en **323 av. J.-C.** Son empire est partagé entre ses généraux : c’est la période **hellénistique** (323–30 av. J.-C.), pendant laquelle la culture grecque se répand de l’Égypte à l’Asie. Elle prend fin en 30 av. J.-C., quand Rome conquiert l’Égypte."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Athènes, la démocratie, et Sparte",
+            "contenu": [
+              "Le mot **démocratie** vient du grec : demos, « le peuple », et kratos, « le pouvoir ». À **Athènes**, à la fin du VIe siècle et au Ve siècle av. J.-C., les citoyens se réunissent dans l’assemblée, l’**Ecclésia**, sur la colline de la **Pnyx**, pour discuter et voter les lois. Chacun peut y prendre la parole. Cet exercice du pouvoir, direct et ouvert, est une grande nouveauté. Le plus célèbre dirigeant du Ve siècle est **Périclès**.",
+              "Cette démocratie reste pourtant **limitée** : seuls les hommes adultes nés de parents athéniens sont citoyens. Les **femmes**, les **étrangers** (les métèques) et les **esclaves** ne votent pas. Elle ne concerne donc qu’une minorité des habitants. À **Sparte**, le modèle est très différent : la cité est tournée vers la guerre, les garçons reçoivent dès l’enfance une éducation militaire dure, et les hilotes, paysans dépendants, travaillent la terre à la place des citoyens guerriers."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Durée de la période hellénistique",
+                "enonce": "La période hellénistique va de 323 à 30 av. J.-C. Quelle est sa durée ?",
+                "etapes": [
+                  "Avant J.-C., les années décroissent avec le temps.",
+                  "On soustrait le plus petit nombre du plus grand : $323 - 30 = 293$."
+                ],
+                "conclusion": "La période hellénistique dure 293 ans."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Ce qui unit les Grecs",
+        "enonce": "Bien que divisés en cités rivales, quels points communs unissaient tous les Grecs ?",
+        "corrige_etapes": [
+          "Ils parlaient la même langue, le grec.",
+          "Ils honoraient les mêmes dieux, comme Zeus et Athéna.",
+          "Ils se retrouvaient pour les mêmes fêtes, en particulier les Jeux olympiques, et luttaient ensemble contre les Perses."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Athènes et Sparte",
+        "enonce": "Indique la différence principale entre l’organisation d’Athènes et celle de Sparte.",
+        "corrige_etapes": [
+          "Athènes est une démocratie : les citoyens se réunissent et votent les lois.",
+          "Sparte est une cité guerrière : toute la vie des citoyens est organisée pour l’armée et la discipline.",
+          "Dans les deux cités, une grande partie de la population (femmes, esclaves, hilotes) n’a pas de droits politiques."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Classer les périodes",
+        "enonce": "Classe dans l’ordre : époque hellénistique, époque archaïque, époque classique.",
+        "corrige_etapes": [
+          "1) Époque archaïque (VIIIe–VIe siècle av. J.-C.).",
+          "2) Époque classique (Ve–IVe siècle av. J.-C.).",
+          "3) Époque hellénistique (323–30 av. J.-C.), après la mort d’Alexandre le Grand."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Unité et diversité",
+        "enonce": "Les Grecs forment des centaines de cités indépendantes, mais ils partagent la même langue, les mêmes dieux et les mêmes fêtes. Le Sénégal est un seul pays où l’on parle plusieurs langues (wolof, pulaar, sérère, diola, mandinka, soninké…). 1) Qu’est-ce qui unit les Grecs malgré leurs cités séparées ? 2) Quel élément d’unité existe au Sénégal malgré la diversité des langues ? 3) Un élève dit que le Ve siècle av. J.-C. vient après le IVe siècle av. J.-C. A-t-il raison ?",
+        "corrige_etapes": [
+          "1) La langue grecque, les dieux et les fêtes communes comme les Jeux olympiques.",
+          "2) Le même État, la même histoire et les mêmes institutions, ainsi que le vivre-ensemble ; souvent aussi une langue de communication, comme le wolof dans de nombreuses villes, et le français comme langue officielle.",
+          "3) Non : avant J.-C., le Ve siècle (500–401) est plus ancien que le IVe (400–301). Le Ve siècle vient donc avant le IVe."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Dates des guerres médiques",
+        "enonce": "La bataille de Marathon a lieu en 490 av. J.-C. et celle de Salamine en 480 av. J.-C. 1) Combien d’années les séparent ? 2) Combien d’années séparent Salamine de la mort d’Alexandre le Grand en 323 av. J.-C. ?",
+        "corrige_etapes": [
+          "1) $490 - 480 = 10$ : dix ans séparent Marathon de Salamine.",
+          "2) $480 - 323 = 157$ : environ 157 ans séparent Salamine de la mort d’Alexandre.",
+          "Dans les deux cas, on soustrait, car on est avant J.-C. : le plus grand nombre est la date la plus ancienne."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : la Grèce antique",
+        "enonce": "Sujet : a) Pourquoi la Grèce est-elle formée de cités indépendantes ? b) Cite deux cités grecques. c) Que signifie le mot « démocratie » ? d) Pourquoi la démocratie athénienne est-elle limitée ?",
+        "corrige_etapes": [
+          "a) Les montagnes et les îles isolent les plaines et les communautés : chaque vallée forme sa cité, avec ses lois et son armée.",
+          "b) Par exemple Athènes, Sparte, Thèbes ou Corinthe.",
+          "c) « Pouvoir du peuple », de demos (peuple) et kratos (pouvoir).",
+          "d) Seuls les hommes adultes nés à Athènes sont citoyens : les femmes, les étrangers et les esclaves ne votent pas."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "La Grèce antique est faite de :",
+        "options": [
+          "cités indépendantes",
+          "un seul royaume",
+          "un désert",
+          "une seule ville"
+        ],
+        "correctIndex": 0,
+        "explanation": "Polis en grec."
+      },
+      {
+        "question": "Les Grecs partagent :",
+        "options": [
+          "la langue, les dieux et les fêtes",
+          "un seul roi",
+          "une seule armée",
+          "une seule loi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils se sentent un seul peuple."
+      },
+      {
+        "question": "Athènes invente :",
+        "options": [
+          "la démocratie",
+          "l’écriture cunéiforme",
+          "les pyramides",
+          "la momification"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le pouvoir au peuple."
+      },
+      {
+        "question": "Le mot démocratie vient de :",
+        "options": [
+          "demos et kratos",
+          "sol et luna",
+          "roi et reine",
+          "mer et terre"
+        ],
+        "correctIndex": 0,
+        "explanation": "Peuple et pouvoir."
+      },
+      {
+        "question": "L’assemblée des citoyens d’Athènes s’appelle :",
+        "options": [
+          "l’Ecclésia",
+          "la ziggourat",
+          "le Sénat",
+          "le Parthénon"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle se réunit sur la Pnyx."
+      },
+      {
+        "question": "Ne sont pas citoyens à Athènes :",
+        "options": [
+          "les femmes, les étrangers et les esclaves",
+          "les hommes libres nés à Athènes",
+          "les généraux",
+          "les poètes seulement"
+        ],
+        "correctIndex": 0,
+        "explanation": "Démocratie limitée."
+      },
+      {
+        "question": "Sparte est une cité :",
+        "options": [
+          "guerrière",
+          "sans armée",
+          "sans loi",
+          "sans habitants"
+        ],
+        "correctIndex": 0,
+        "explanation": "Éducation militaire dès l’enfance."
+      },
+      {
+        "question": "La période classique est :",
+        "options": [
+          "les Ve et IVe siècles av. J.-C.",
+          "le XXe siècle apr. J.-C.",
+          "le IIIe millénaire",
+          "le Ier siècle apr. J.-C."
+        ],
+        "correctIndex": 0,
+        "explanation": "Apogée d’Athènes."
+      },
+      {
+        "question": "La période hellénistique commence en :",
+        "options": [
+          "323 av. J.-C.",
+          "476 apr. J.-C.",
+          "27 av. J.-C.",
+          "1960"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mort d’Alexandre le Grand."
+      },
+      {
+        "question": "Alexandre le Grand est le roi de :",
+        "options": [
+          "Macédoine",
+          "Carthage",
+          "Axoum",
+          "Babylone"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il conquiert l’Empire perse."
+      },
+      {
+        "question": "Marseille a été fondée par des :",
+        "options": [
+          "Grecs",
+          "Égyptiens",
+          "Vikings",
+          "Mongols"
+        ],
+        "correctIndex": 0,
+        "explanation": "Colonie grecque vers 600 av. J.-C."
+      }
+    ],
+    "fiche_memo": [
+      "Grèce : montagnes, îles et mer ; cités indépendantes (Athènes, Sparte, Thèbes, Corinthe).",
+      "Ce qui unit : langue grecque, mêmes dieux, Jeux olympiques.",
+      "Trois périodes : archaïque, classique (Ve–IVe s.), hellénistique (323–30 av. J.-C.).",
+      "Athènes : démocratie (demos et kratos), assemblée sur la Pnyx, mais ni femmes, ni étrangers, ni esclaves.",
+      "Sparte : cité guerrière, éducation militaire.",
+      "Alexandre le Grand : empire jusqu’en Égypte et en Inde, mort en 323 av. J.-C."
+    ],
+    "lexique": [
+      {
+        "terme": "Cité",
+        "definition": "Ville indépendante avec son territoire (polis)."
+      },
+      {
+        "terme": "Démocratie",
+        "definition": "Régime où le pouvoir appartient aux citoyens."
+      },
+      {
+        "terme": "Citoyen",
+        "definition": "Homme libre qui participe aux décisions de la cité."
+      },
+      {
+        "terme": "Colonie",
+        "definition": "Cité fondée loin de sa ville d’origine."
+      },
+      {
+        "terme": "Ecclésia",
+        "definition": "Assemblée des citoyens d’Athènes."
+      },
+      {
+        "terme": "Métèque",
+        "definition": "Étranger installé à Athènes."
+      },
+      {
+        "terme": "Hellénistique",
+        "definition": "Période qui suit Alexandre le Grand (323–30 av. J.-C.)."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Que signifie démocratie ?",
+        "back": "Le pouvoir du peuple."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’une cité grecque ?",
+        "back": "Une ville indépendante avec ses lois et son armée."
+      },
+      {
+        "tag": "Comparaison",
+        "front": "Athènes ou Sparte : laquelle est démocratique ?",
+        "back": "Athènes ; Sparte est une cité guerrière."
+      },
+      {
+        "tag": "Date",
+        "front": "Quand commence la période hellénistique ?",
+        "back": "En 323 av. J.-C., à la mort d’Alexandre le Grand."
+      },
+      {
+        "tag": "Lieu",
+        "front": "Où se réunit l’Ecclésia ?",
+        "back": "Sur la colline de la Pnyx, à Athènes."
+      },
+      {
+        "tag": "Liste",
+        "front": "Qui ne vote pas à Athènes ?",
+        "back": "Les femmes, les étrangers et les esclaves."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 4 : Les civilisations antiques de l’Europe",
+    "resume_court": "Situer la Grèce antique, comprendre pourquoi ses habitants forment des cités indépendantes mais partagent une même culture, distinguer les trois grandes périodes de son histoire et comparer Athènes, où naît la démocratie, et Sparte, cité guerrière.",
+    "schemas": [
+      {
+        "id": "6h-16-grece",
+        "titre": "La Grèce antique : périodes et deux cités",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Frise de la Grèce antique : période archaïque du VIIIe au VIe siècle, période classique aux Ve et IVe siècles avec la démocratie athénienne, période hellénistique de 323 à 30 avant J.-C. après Alexandre le Grand ; en dessous, comparaison entre Athènes (démocratie) et Sparte (discipline militaire)\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les trois grandes périodes de la Grèce antique</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"96\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"127\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Archaïque</text><text x=\"127\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">VIIIe – VIe s. av. J.-C.</text><text x=\"127\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">naissance des cités</text><text x=\"127\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">colonies en Méditerranée</text>\n  <line x1=\"237\" y1=\"88\" x2=\"237\" y2=\"88\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"237,80 251,88 237,96\" fill=\"#0F172A\"/>\n  <rect x=\"253\" y=\"40\" width=\"215\" height=\"96\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Classique</text><text x=\"360\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Ve – IVe s. av. J.-C.</text><text x=\"360\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Athènes : démocratie</text><text x=\"360\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Parthénon, théâtre, sciences</text>\n  <line x1=\"470\" y1=\"88\" x2=\"470\" y2=\"88\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"470,80 484,88 470,96\" fill=\"#0F172A\"/>\n  <rect x=\"486\" y=\"40\" width=\"214\" height=\"96\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"593\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Hellénistique</text><text x=\"593\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">323 – 30 av. J.-C.</text><text x=\"593\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">après Alexandre le Grand</text><text x=\"593\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">royaumes jusqu’en Égypte</text>\n  <text x=\"360\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Deux cités, deux modèles</text>\n  <rect x=\"20\" y=\"178\" width=\"335\" height=\"140\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"187\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Athènes</text><text x=\"187\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">les citoyens votent les lois</text><text x=\"187\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">assemblée sur la colline de la Pnyx</text><text x=\"187\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">commerce, arts, théâtre</text><text x=\"187\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">exclus : femmes, étrangers, esclaves</text><text x=\"187\" y=\"300\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">pouvoir au peuple (demos)</text>\n  <rect x=\"365\" y=\"178\" width=\"335\" height=\"140\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"532\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Sparte</text><text x=\"532\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">société tournée vers la guerre</text><text x=\"532\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">enfance : éducation militaire stricte</text><text x=\"532\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">les hilotes travaillent la terre</text><text x=\"532\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">peu d’ouverture aux étrangers</text><text x=\"532\" y=\"300\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">discipline et armée</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Trois périodes : archaïque, classique, hellénistique."
+          },
+          {
+            "num": 2,
+            "label": "Athènes : le peuple vote les lois, mais les femmes, les étrangers et les esclaves sont exclus."
+          },
+          {
+            "num": 3,
+            "label": "Sparte : une cité tournée vers la discipline militaire."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-hist-17-civilisations-grecques",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 17,
+    "titre_chapitre": "Les civilisations grecques",
+    "duree_heures": 4,
+    "objectifs_pedagogiques": [
+      "Décrire la religion grecque et les Jeux olympiques.",
+      "Citer des philosophes et des savants grecs.",
+      "Reconnaître le Parthénon et les ordres d’architecture.",
+      "Relier le vocabulaire actuel à ses racines grecques."
+    ],
+    "prerequis": [
+      "Connaître les cités grecques.",
+      "Savoir définir polythéisme."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Le temple d’Athéna à Athènes est :",
+        "options": [
+          "le Parthénon",
+          "la ziggourat",
+          "la pyramide de Khéops",
+          "le Colisée"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il se trouve sur l’Acropole."
+      },
+      {
+        "question": "Pythagore et Thalès sont des :",
+        "options": [
+          "mathématiciens grecs",
+          "rois d’Égypte",
+          "dieux romains",
+          "marins phéniciens"
+        ],
+        "correctIndex": 0,
+        "explanation": "Leurs théorèmes sont étudiés au collège."
+      },
+      {
+        "question": "Les Jeux olympiques antiques avaient lieu à :",
+        "options": [
+          "Olympie",
+          "Carthage",
+          "Babylone",
+          "Dakar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Tous les quatre ans."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Croyances, fêtes, arts et savoirs",
+        "introduction": [
+          "Les Grecs n’ont pas bâti un grand empire durable, mais leur influence sur le monde est immense. Beaucoup de mots, d’idées et de jeux que nous connaissons viennent d’eux. Voyons ce que contenait leur civilisation."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les dieux de l’Olympe et les Jeux olympiques",
+            "contenu": [
+              "Les Grecs sont **polythéistes**. Ils croient que de nombreux dieux vivent sur le **mont Olympe**, la plus haute montagne de Grèce. **Zeus** est le roi des dieux. **Athéna** est la déesse de la sagesse et la protectrice d’Athènes. **Poséidon** règne sur la mer, **Apollon** sur les arts et la lumière. Ces dieux ont des qualités et des défauts humains : ils s’aiment, se disputent, se vengent. On les honore par des **sacrifices**, des prières, des fêtes et des temples.",
+              "Pour honorer Zeus, les Grecs organisent à **Olympie**, tous les **quatre ans**, les **Jeux olympiques**. La tradition en place le début en 776 av. J.-C. Des athlètes de toutes les cités viennent y courir, lutter, lancer le disque ou le javelot. Pour permettre à chacun de voyager en sécurité, on proclame une **trêve sacrée** : les guerres s’arrêtent le temps des Jeux. Le vainqueur reçoit une couronne de feuilles d’olivier, et son nom est célébré dans toute sa cité. Les concurrents sont des hommes libres, et seuls les hommes assistent aux épreuves ; les femmes ont leurs propres jeux, consacrés à la déesse Héra. Les Jeux modernes, recréés en 1896, reprennent le nom et l’esprit de ces fêtes, et Dakar a été choisie pour accueillir en 2026 les Jeux olympiques de la jeunesse."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confonds pas les dieux grecs (Zeus, Athéna) et leurs équivalents romains, qui portent d’autres noms (Jupiter, Minerve). Retiens que « polythéisme » veut dire plusieurs dieux, et que les Jeux antiques sont religieux avant d’être sportifs.",
+            "tableau": {
+              "titre": "Quelques dieux grecs",
+              "headers": [
+                "Dieu",
+                "Domaine",
+                "Lien avec une cité"
+              ],
+              "rows": [
+                [
+                  "Zeus",
+                  "roi des dieux, ciel et foudre",
+                  "Jeux d’Olympie"
+                ],
+                [
+                  "Athéna",
+                  "sagesse et stratégie",
+                  "protectrice d’Athènes"
+                ],
+                [
+                  "Poséidon",
+                  "mer et tremblements de terre",
+                  "dieu des marins"
+                ],
+                [
+                  "Apollon",
+                  "arts, musique, lumière",
+                  "sanctuaire de Delphes"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Théâtre, philosophie et sciences",
+            "contenu": [
+              "Le **théâtre** naît en Grèce lors de fêtes en l’honneur du dieu Dionysos. On y joue des **tragédies**, qui racontent des destins douloureux, et des **comédies**, qui font rire en se moquant des défauts. Les spectateurs s’assoient sur des gradins de pierre, en demi-cercle, et les acteurs portent des masques. Le mot « théâtre » est grec, tout comme « tragédie » et « comédie ».",
+              "La **philosophie**, « l’amour de la sagesse », est la recherche de la vérité par la raison. **Socrate** pose des questions à ses concitoyens pour les faire réfléchir. Son élève **Platon** fonde une école, l’Académie, et le disciple de Platon, **Aristote**, étudie à la fois la politique, la nature et la logique. Les Grecs développent aussi les **sciences** fondées sur la démonstration : **Thalès** et **Pythagore** en géométrie, **Euclide** qui rassemble les connaissances de géométrie, **Archimède** qui étudie les leviers et la poussée de l’eau, **Hippocrate** qui observe les malades et cherche des causes naturelles aux maladies, sans les attribuer aux dieux. Les Grecs inventent aussi l’**histoire** : Hérodote, déjà rencontré dans l’étude des documents, raconte les guerres médiques en interrogeant des témoins, et Thucydide raconte la guerre entre Athènes et Sparte en vérifiant les faits. Les poèmes d’**Homère**, l’**Iliade** et l’**Odyssée**, racontent la guerre de Troie et le retour d’Ulysse et restent parmi les plus grandes œuvres de la littérature."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6h-17-heritage"
+        ]
+      },
+      {
+        "titre": "L’héritage : architecture et vocabulaire",
+        "introduction": [
+          "Le legs des Grecs est visible dans les monuments comme dans la langue que nous parlons."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Le Parthénon et les ordres d’architecture",
+            "contenu": [
+              "Sur l’**Acropole**, la colline fortifiée qui domine Athènes, se dresse le **Parthénon**, temple de marbre dédié à Athéna, construit au Ve siècle av. J.-C., à l’époque de Périclès. Ce monument est le symbole de l’architecture grecque. Il est entouré de colonnes, et ses proportions sont calculées avec soin pour paraître parfaites.",
+              "On distingue trois **ordres** de colonnes, que l’on reconnaît à leur chapiteau, la partie sculptée en haut de la colonne : l’ordre **dorique**, simple et robuste, l’ordre **ionique**, orné de deux volutes en spirale, et l’ordre **corinthien**, décoré de feuilles. Le Parthénon est de style dorique. On retrouve ces colonnes dans de nombreux bâtiments publics du monde entier, des tribunaux aux banques, y compris à Dakar, dans certains édifices de style colonial."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Des mots grecs dans notre langue",
+            "contenu": [
+              "De nombreux mots de la langue française viennent du grec : **démocratie** (le pouvoir du peuple), **géométrie** (la mesure de la terre), **philosophie**, **théâtre**, **mathématiques**, **géographie**, **histoire** et même **école**, qui vient d’un mot grec signifiant « loisir consacré à l’étude ». Quand tu apprends ces mots, tu parles donc un peu grec sans le savoir.",
+              "Le Sénégal est lui aussi une République démocratique : le Président est élu par les citoyens. À Athènes, seuls les citoyens, c’est-à-dire les hommes libres athéniens, votaient ; aujourd’hui au Sénégal, tous les citoyens majeurs, hommes et femmes, peuvent voter. La démocratie a donc beaucoup évolué depuis l’Antiquité, mais son idée de départ, le pouvoir du peuple, vient bien de la Grèce."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Compter les éditions des Jeux antiques",
+                "enonce": "Si les Jeux ont lieu tous les 4 ans, combien d’éditions y a-t-il en 100 ans ?",
+                "etapes": [
+                  "On divise la durée par l’intervalle entre deux éditions.",
+                  "$100 \\div 4 = 25$."
+                ],
+                "conclusion": "En 100 ans, il y a 25 éditions des Jeux."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Mathématiciens grecs",
+        "enonce": "Cite deux mathématiciens grecs célèbres dont tu étudies ou étudieras les théorèmes au collège.",
+        "corrige_etapes": [
+          "Thalès, dont le théorème porte sur les droites parallèles et les proportions.",
+          "Pythagore, dont le théorème relie les côtés d’un triangle rectangle.",
+          "On peut aussi citer Euclide, auteur d’un grand traité de géométrie."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "La trêve sacrée",
+        "enonce": "Pourquoi proclamait-on une « trêve sacrée » avant les Jeux olympiques antiques ?",
+        "corrige_etapes": [
+          "Les athlètes et les spectateurs venaient de toutes les cités, parfois en guerre entre elles.",
+          "La trêve permettait de voyager en sécurité jusqu’à Olympie et de revenir chez soi.",
+          "Les Jeux étaient une fête religieuse en l’honneur de Zeus : il fallait les respecter."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Le temple d’Athènes",
+        "enonce": "Comment s’appelle le célèbre temple situé sur l’Acropole d’Athènes ? À quelle déesse est-il dédié ?",
+        "corrige_etapes": [
+          "Il s’appelle le Parthénon.",
+          "Il est dédié à Athéna, déesse de la sagesse et protectrice d’Athènes.",
+          "Il est construit en marbre, avec des colonnes de style dorique."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "La démocratie hier et aujourd’hui",
+        "enonce": "Le mot « démocratie » vient du grec : demos (le peuple) et kratos (le pouvoir). Le Sénégal est une République démocratique, où le Président est élu par les citoyens. 1) Que signifie « démocratie » ? 2) À Athènes, seuls les citoyens (hommes libres athéniens) votent. Au Sénégal, qui peut voter ? 3) Cite deux mots du vocabulaire de l’école d’origine grecque : géométrie, théâtre, philosophie, mathématiques.",
+        "corrige_etapes": [
+          "1) Le pouvoir du peuple.",
+          "2) Tous les citoyens sénégalais majeurs, hommes et femmes, inscrits sur les listes électorales ; c’est beaucoup plus large qu’à Athènes.",
+          "3) Par exemple « géométrie » et « mathématiques », ou « philosophie » et « théâtre » : ces quatre mots viennent du grec."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Compter les Jeux",
+        "enonce": "Les Jeux antiques ont lieu tous les 4 ans. 1) En 100 ans, combien d’éditions ? 2) Si une édition a lieu en 440 av. J.-C., en quelle année a lieu la suivante ? 3) Et celle d’avant ?",
+        "corrige_etapes": [
+          "1) $100 \\div 4 = 25$ éditions.",
+          "2) La suivante est 4 ans plus tard, donc en $440 - 4 = 436$ av. J.-C. (les années diminuent avec le temps).",
+          "3) La précédente est 4 ans plus tôt, donc en $440 + 4 = 444$ av. J.-C."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : l’héritage grec",
+        "enonce": "Sujet : a) Nomme trois dieux grecs et un domaine pour chacun. b) Cite un philosophe et un savant grec. c) Décris le Parthénon. d) Donne deux domaines dans lesquels les Grecs nous ont légué un héritage.",
+        "corrige_etapes": [
+          "a) Zeus, roi des dieux ; Athéna, sagesse ; Poséidon, mer (ou Apollon, arts et lumière).",
+          "b) Philosophe : Socrate, Platon ou Aristote ; savant : Pythagore, Thalès, Euclide, Archimède ou Hippocrate.",
+          "c) Un temple de marbre à colonnes dédié à Athéna, sur l’Acropole d’Athènes, symbole de l’architecture grecque.",
+          "d) Par exemple la démocratie, le théâtre, la philosophie, les sciences, les Jeux olympiques et de nombreux mots de notre vocabulaire."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Les dieux grecs vivent sur :",
+        "options": [
+          "le mont Olympe",
+          "le Kilimandjaro",
+          "l’Acropole seulement",
+          "le Sinaï"
+        ],
+        "correctIndex": 0,
+        "explanation": "Zeus y règne."
+      },
+      {
+        "question": "Zeus est :",
+        "options": [
+          "le roi des dieux",
+          "le dieu de la mer",
+          "un philosophe",
+          "un athlète"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dieu du ciel et de la foudre."
+      },
+      {
+        "question": "Athéna est la déesse :",
+        "options": [
+          "de la sagesse",
+          "de la mer",
+          "du soleil",
+          "des morts"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle protège Athènes."
+      },
+      {
+        "question": "Les Jeux olympiques antiques avaient lieu :",
+        "options": [
+          "tous les quatre ans",
+          "chaque mois",
+          "tous les dix ans",
+          "chaque jour"
+        ],
+        "correctIndex": 0,
+        "explanation": "À Olympie."
+      },
+      {
+        "question": "Pendant les Jeux, on proclamait :",
+        "options": [
+          "une trêve sacrée",
+          "une guerre",
+          "un impôt",
+          "une fête de la mer"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les guerres s’arrêtaient."
+      },
+      {
+        "question": "Socrate, Platon et Aristote sont des :",
+        "options": [
+          "philosophes",
+          "rois",
+          "dieux",
+          "marins"
+        ],
+        "correctIndex": 0,
+        "explanation": "Amoureux de la sagesse."
+      },
+      {
+        "question": "Le théorème de Pythagore concerne :",
+        "options": [
+          "les triangles rectangles",
+          "les cercles uniquement",
+          "les fractions seules",
+          "la médecine"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un théorème de géométrie."
+      },
+      {
+        "question": "Hippocrate est connu en :",
+        "options": [
+          "médecine",
+          "architecture",
+          "navigation",
+          "théâtre"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il observe les malades."
+      },
+      {
+        "question": "Le Parthénon est situé :",
+        "options": [
+          "sur l’Acropole d’Athènes",
+          "à Rome",
+          "à Carthage",
+          "à Babylone"
+        ],
+        "correctIndex": 0,
+        "explanation": "Temple de marbre."
+      },
+      {
+        "question": "Les ordres grecs sont :",
+        "options": [
+          "dorique, ionique, corinthien",
+          "sumérien, égyptien, romain",
+          "rond, carré, plat",
+          "noir, blanc, rouge"
+        ],
+        "correctIndex": 0,
+        "explanation": "Trois styles de colonnes."
+      },
+      {
+        "question": "L’Iliade et l’Odyssée sont :",
+        "options": [
+          "des poèmes d’Homère",
+          "des lois",
+          "des temples",
+          "des cités"
+        ],
+        "correctIndex": 0,
+        "explanation": "Guerre de Troie et voyage d’Ulysse."
+      }
+    ],
+    "fiche_memo": [
+      "Dieux de l’Olympe : Zeus (roi), Athéna (sagesse), Poséidon (mer), Apollon (arts).",
+      "Jeux olympiques à Olympie tous les 4 ans, avec une trêve sacrée.",
+      "Théâtre : tragédie et comédie ; poèmes d’Homère (Iliade, Odyssée).",
+      "Philosophie : Socrate, Platon, Aristote ; sciences : Thalès, Pythagore, Euclide, Archimède, Hippocrate.",
+      "Parthénon : temple d’Athéna sur l’Acropole ; ordres dorique, ionique, corinthien.",
+      "Mots grecs : démocratie, géométrie, théâtre, philosophie, mathématiques."
+    ],
+    "lexique": [
+      {
+        "terme": "Olympe",
+        "definition": "Montagne où vivent les dieux grecs."
+      },
+      {
+        "terme": "Trêve",
+        "definition": "Arrêt temporaire des combats."
+      },
+      {
+        "terme": "Philosophie",
+        "definition": "Recherche de la sagesse par la raison."
+      },
+      {
+        "terme": "Tragédie",
+        "definition": "Pièce de théâtre au destin douloureux."
+      },
+      {
+        "terme": "Acropole",
+        "definition": "Colline fortifiée dominant la ville."
+      },
+      {
+        "terme": "Chapiteau",
+        "definition": "Partie haute et sculptée d’une colonne."
+      },
+      {
+        "terme": "Démonstration",
+        "definition": "Raisonnement qui prouve un résultat."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Lieu",
+        "front": "Où vivent les dieux grecs ?",
+        "back": "Sur le mont Olympe."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que la trêve sacrée ?",
+        "back": "L’arrêt des guerres pendant les Jeux olympiques."
+      },
+      {
+        "tag": "Monument",
+        "front": "Quel est le temple d’Athéna ?",
+        "back": "Le Parthénon, sur l’Acropole d’Athènes."
+      },
+      {
+        "tag": "Liste",
+        "front": "Cite les trois ordres grecs.",
+        "back": "Dorique, ionique, corinthien."
+      },
+      {
+        "tag": "Personnage",
+        "front": "Qui sont Socrate, Platon, Aristote ?",
+        "back": "Des philosophes grecs."
+      },
+      {
+        "tag": "Définition",
+        "front": "Que veut dire philosophie ?",
+        "back": "L’amour de la sagesse."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 4 : Les civilisations antiques de l’Europe",
+    "resume_court": "Découvrir ce que les Grecs ont légué : leurs dieux et les Jeux olympiques, le théâtre, la philosophie et les sciences, le Parthénon et les trois ordres d’architecture, les poèmes d’Homère, et reconnaître les mots de notre école qui viennent du grec.",
+    "schemas": [
+      {
+        "id": "6h-17-heritage",
+        "titre": "L’héritage des Grecs et le Parthénon",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de l’héritage grec : les dieux de l’Olympe et les Jeux olympiques, le théâtre, la philosophie avec Socrate, Platon et Aristote, les sciences avec Thalès, Pythagore, Euclide, Archimède et Hippocrate, et l’architecture du Parthénon avec trois ordres de colonnes\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">L’héritage des Grecs</text>\n  <rect x=\"20\" y=\"40\" width=\"215\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"127\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Croyances et fêtes</text><text x=\"127\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Zeus, Athéna, Poséidon, Apollon</text><text x=\"127\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">dieux de l’Olympe</text><text x=\"127\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Jeux olympiques tous les 4 ans</text><text x=\"127\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">trêve sacrée</text>\n  <rect x=\"253\" y=\"40\" width=\"215\" height=\"120\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Arts et idées</text><text x=\"360\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">théâtre : tragédie, comédie</text><text x=\"360\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">philosophie : Socrate,</text><text x=\"360\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Platon, Aristote</text><text x=\"360\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">poèmes d’Homère</text>\n  <rect x=\"486\" y=\"40\" width=\"214\" height=\"120\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"593\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Sciences</text><text x=\"593\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Thalès, Pythagore : géométrie</text><text x=\"593\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Euclide, Archimède</text><text x=\"593\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Hippocrate : médecine</text><text x=\"593\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">démonstration et observation</text>\n  <text x=\"360\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Le Parthénon, temple d’Athéna sur l’Acropole d’Athènes</text>\n  <polygon points=\"165,227 360,200 555,227\" fill=\"#DBEAFE\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"170\" y=\"228\" width=\"380\" height=\"12\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"185\" y=\"240\" width=\"14\" height=\"48\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"225\" y=\"240\" width=\"14\" height=\"48\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"265\" y=\"240\" width=\"14\" height=\"48\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"305\" y=\"240\" width=\"14\" height=\"48\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"345\" y=\"240\" width=\"14\" height=\"48\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"385\" y=\"240\" width=\"14\" height=\"48\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"425\" y=\"240\" width=\"14\" height=\"48\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"465\" y=\"240\" width=\"14\" height=\"48\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/><rect x=\"505\" y=\"240\" width=\"14\" height=\"48\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <rect x=\"165\" y=\"288\" width=\"390\" height=\"10\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"320\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">trois ordres de colonnes : dorique, ionique, corinthien</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Dieux de l’Olympe et Jeux olympiques tous les quatre ans."
+          },
+          {
+            "num": 2,
+            "label": "Théâtre, philosophie et sciences : Socrate, Platon, Aristote, Thalès, Pythagore, Hippocrate."
+          },
+          {
+            "num": 3,
+            "label": "Le Parthénon, temple d’Athéna, symbole de l’architecture grecque."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-hist-18-rome-empire",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 18,
+    "titre_chapitre": "Rome, de la cité à l’Empire",
+    "duree_heures": 4,
+    "objectifs_pedagogiques": [
+      "Situer Rome et raconter sa fondation légendaire.",
+      "Classer chronologiquement royauté, République et Empire.",
+      "Décrire le fonctionnement de la République romaine.",
+      "Expliquer comment Rome conquiert la Méditerranée."
+    ],
+    "prerequis": [
+      "Connaître Carthage et les guerres puniques.",
+      "Savoir calculer des durées avant J.-C."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Le premier empereur romain est :",
+        "options": [
+          "Auguste",
+          "Hannibal",
+          "Périclès",
+          "Hammourabi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il devient empereur en 27 av. J.-C."
+      },
+      {
+        "question": "Rome est bâtie sur les bords du :",
+        "options": [
+          "Tibre",
+          "Nil",
+          "Tigre",
+          "Sénégal"
+        ],
+        "correctIndex": 0,
+        "explanation": "En Italie."
+      },
+      {
+        "question": "Les consuls dirigent Rome :",
+        "options": [
+          "pendant un an",
+          "toute leur vie",
+          "pendant 100 ans",
+          "jamais"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils sont deux et élus."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "De la cité du Tibre à la domination de la Méditerranée",
+        "introduction": [
+          "Rome est au départ une petite ville d’Italie. En quelques siècles, elle devient la capitale d’un empire qui entoure la mer Méditerranée, que les Romains appellent « notre mer » (**Mare Nostrum**). Comment une cité devient-elle une telle puissance ?"
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "La fondation légendaire et la royauté",
+            "contenu": [
+              "Selon la **légende**, Rome est fondée en **753 av. J.-C.** par **Romulus**, qui, avec son frère jumeau Rémus, aurait été élevé par une louve. Les historiens n’ont pas de preuve de cette histoire : ils savent seulement que des villages installés sur les collines au bord du **Tibre** se sont regroupés pour former une ville. C’est un bon exemple de la différence entre une **légende** et un **fait prouvé**, comme on l’a vu pour le périple d’Hannon.",
+              "Pendant plus de deux siècles, Rome est gouvernée par des **rois**. C’est la **royauté**. À la fin du VIe siècle av. J.-C., les Romains chassent leur dernier roi, jugé trop autoritaire, et décident qu’aucun homme ne portera plus le titre de roi. En **509 av. J.-C.**, la **République** commence. Le mot vient du latin res publica, « la chose publique », c’est-à-dire les affaires de tous.",
+              "Rome est située à un emplacement stratégique : elle domine une rivière facile à franchir, au milieu de la péninsule italienne. Elle est assez loin de la mer pour éviter les pirates, mais assez proche pour commercer. Ces avantages expliquent sa croissance rapide. On peut la comparer à Dakar, installée sur la presqu’île du Cap-Vert : sa position face à l’Atlantique, avec un grand port, a fait d’un petit village de pêcheurs une capitale et un carrefour. Pour une ville, le site compte beaucoup dans son histoire."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les conquêtes de l’armée romaine",
+            "contenu": [
+              "Rome possède une armée très organisée. L’unité de base est la **légion**, qui compte environ **5 000 soldats**, divisés en cohortes puis en centuries d’environ 80 hommes. Les légionnaires sont disciplinés, bien entraînés et bien équipés. Ils construisent aussi des routes, des ponts et des camps fortifiés. Quand ils arrivent dans un pays, ils savent s’y installer durablement.",
+              "Du IVe au IIIe siècle av. J.-C., Rome conquiert toute l’**Italie**. Elle affronte ensuite **Carthage**, sa grande rivale en Méditerranée occidentale : les trois **guerres puniques** (264–146 av. J.-C.) se terminent par la destruction de Carthage. Rome conquiert ensuite la Grèce, l’Égypte, l’Espagne et, au Ier siècle av. J.-C., la **Gaule**, sous le commandement de Jules César. Elle domine alors tout le bassin méditerranéen, sur trois continents : l’**Europe**, l’**Afrique** du Nord et l’**Asie** occidentale."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confonds pas les trois régimes (royauté, République, Empire) ; retiens l’ordre avec les dates 753, 509 et 27. Attention aux dates avant J.-C. : 509 est avant 27, car on compte à rebours jusqu’à la naissance de Jésus.",
+            "tableau": {
+              "titre": "Étapes de la conquête romaine",
+              "headers": [
+                "Période",
+                "Conquête",
+                "Adversaire principal"
+              ],
+              "rows": [
+                [
+                  "IVe – IIIe s. av. J.-C.",
+                  "toute l’Italie",
+                  "peuples italiens"
+                ],
+                [
+                  "264 – 146 av. J.-C.",
+                  "Méditerranée occidentale",
+                  "Carthage"
+                ],
+                [
+                  "IIe – Ier s. av. J.-C.",
+                  "Grèce, Égypte, Espagne, Gaule",
+                  "royaumes hellénistiques, Gaulois"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "6h-18-rome"
+        ]
+      },
+      {
+        "titre": "De la République à l’Empire",
+        "introduction": [
+          "Le pouvoir à Rome change de forme : de partagé entre plusieurs personnes, il passe peu à peu aux mains d’un seul homme."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "La République : le Sénat et les consuls",
+            "contenu": [
+              "Sous la **République** (509–27 av. J.-C.), les citoyens élisent des **magistrats**. Les plus importants sont les deux **consuls**, élus pour **un an** : ils dirigent l’armée et la ville. Comme ils sont deux, ils se surveillent l’un l’autre, ce qui évite qu’un seul homme garde le pouvoir. Les citoyens se réunissent en assemblées pour voter les lois et élire les magistrats, un peu comme les électeurs sénégalais, qui votent dans leur commune ou leur village de Thiès à Kolda. Le **Sénat**, assemblée d’anciens magistrats et de riches familles, conseille les consuls et détient le véritable pouvoir politique et financier. Les **tribuns de la plèbe** défendent les citoyens pauvres, la plèbe, face aux riches, les patriciens.",
+              "Pourtant, cette République n’est pas une démocratie pour tous : les esclaves, très nombreux, et les femmes n’ont aucun droit politique. Au Sénégal, le Président de la République est élu pour un mandat de cinq ans ; il y a une ressemblance avec les consuls (ils sont élus et dirigent l’État) et une différence (les consuls sont deux et leur mandat dure un an)."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Les guerres civiles et Auguste",
+            "contenu": [
+              "Au Ier siècle av. J.-C., les généraux deviennent très puissants, car leurs soldats leur sont fidèles. Des **guerres civiles** opposent les généraux entre eux. **Jules César**, vainqueur en Gaule, prend le pouvoir à Rome, mais il est **assassiné** en **44 av. J.-C.** par des sénateurs qui craignent qu’il devienne roi. Son fils adoptif **Octave** finit par l’emporter sur ses rivaux. En **27 av. J.-C.**, le Sénat lui donne le titre d’**Auguste** : c’est le début de l’**Empire**.",
+              "Auguste et ses successeurs, les **empereurs**, concentrent tous les pouvoirs : commandement suprême des armées, lois, justice, religion. Ils gardent pourtant les apparences de la République : le Sénat et les magistrats existent toujours, mais ils obéissent à l’empereur. Un empereur est aussi un chef religieux : après sa mort, on l’honore parfois comme un dieu, ce que les premiers chrétiens refuseront de faire pour lui. Au IIe siècle de notre ère, sous l’empereur Trajan, l’Empire atteint son extension maximale."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Durée de la République romaine",
+                "enonce": "La République dure de 509 à 27 av. J.-C. Combien d’années ?",
+                "etapes": [
+                  "Avant J.-C., on soustrait la date la plus récente de la plus ancienne.",
+                  "$509 - 27 = 482$."
+                ],
+                "conclusion": "La République romaine dure 482 ans."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Les trois régimes",
+        "enonce": "Range dans l’ordre chronologique les trois régimes de Rome : Empire, Royauté, République.",
+        "corrige_etapes": [
+          "1) La Royauté, de 753 à 509 av. J.-C.",
+          "2) La République, de 509 à 27 av. J.-C.",
+          "3) L’Empire, à partir de 27 av. J.-C., avec Auguste."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "L’armée romaine",
+        "enonce": "Comment s’appelait l’unité de base de l’armée romaine ? Combien de soldats environ comptait-elle ?",
+        "corrige_etapes": [
+          "C’est la légion.",
+          "Elle compte environ 5 000 soldats.",
+          "Elle est divisée en cohortes puis en centuries, d’environ 80 hommes chacune."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Trois continents",
+        "enonce": "Cite deux continents sur lesquels s’étendait l’Empire romain.",
+        "corrige_etapes": [
+          "L’Europe, où se trouvent Rome, la Gaule et la Grèce.",
+          "L’Afrique, avec l’Afrique du Nord et l’Égypte.",
+          "L’Asie occidentale (Syrie, Palestine) ; en tout trois continents autour de la Méditerranée."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "République romaine et République du Sénégal",
+        "enonce": "Rome est une République de 509 à 27 av. J.-C. : le pouvoir est exercé par le Sénat et par des consuls élus pour un an. Le Sénégal est aussi une République : le Président de la République est élu pour un mandat de 5 ans. 1) Calcule la durée de la République romaine. 2) Donne une ressemblance et une différence entre les consuls romains et le Président sénégalais. 3) En 27 av. J.-C., quel régime remplace la République ? Qui est le premier à gouverner ainsi ?",
+        "corrige_etapes": [
+          "1) $509 - 27 = 482$ ans.",
+          "2) Ressemblance : dans les deux cas, les dirigeants sont élus. Différence : il y avait deux consuls pour un an, alors que le Sénégal a un seul Président pour cinq ans.",
+          "3) L’Empire remplace la République ; le premier empereur est Auguste."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Durée de la royauté",
+        "enonce": "Rome est fondée en 753 av. J.-C. selon la légende, et la République commence en 509 av. J.-C. 1) Combien de temps dure la royauté ? 2) Combien de temps dure la République par rapport à la royauté ? 3) Cette fondation en 753 est-elle un fait prouvé ?",
+        "corrige_etapes": [
+          "1) $753 - 509 = 244$ ans.",
+          "2) La République (482 ans) dure presque deux fois plus longtemps que la royauté : $482 \\div 244 \\approx 2$.",
+          "3) Non : c’est la date traditionnelle de la légende de Romulus ; les historiens savent seulement que des villages se sont réunis en ville."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : de la République à l’Empire",
+        "enonce": "Sujet : a) Cite les deux premiers régimes de Rome avec leurs dates. b) Qui dirige Rome sous la République ? c) Comment Rome devient-elle maîtresse de la Méditerranée ? d) Que se passe-t-il en 27 av. J.-C. ?",
+        "corrige_etapes": [
+          "a) La royauté (753–509 av. J.-C.) puis la République (509–27 av. J.-C.).",
+          "b) Les consuls, élus pour un an, avec le Sénat, qui détient le véritable pouvoir.",
+          "c) Grâce à son armée de légions disciplinées : elle conquiert l’Italie, bat Carthage, puis la Grèce, l’Égypte et la Gaule.",
+          "d) Octave reçoit le titre d’Auguste : c’est le début de l’Empire, avec un empereur qui concentre tous les pouvoirs."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Rome est fondée, selon la légende, par :",
+        "options": [
+          "Romulus",
+          "Auguste",
+          "Hannibal",
+          "Alexandre"
+        ],
+        "correctIndex": 0,
+        "explanation": "En 753 av. J.-C."
+      },
+      {
+        "question": "La République commence en :",
+        "options": [
+          "509 av. J.-C.",
+          "27 av. J.-C.",
+          "476 apr. J.-C.",
+          "753 apr. J.-C."
+        ],
+        "correctIndex": 0,
+        "explanation": "Fin de la royauté."
+      },
+      {
+        "question": "Les consuls sont élus pour :",
+        "options": [
+          "un an",
+          "dix ans",
+          "toute la vie",
+          "un jour"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils sont deux."
+      },
+      {
+        "question": "Le Sénat est :",
+        "options": [
+          "une assemblée de notables",
+          "un temple",
+          "une armée",
+          "un port"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il conseille et dirige."
+      },
+      {
+        "question": "L’unité de base de l’armée romaine est :",
+        "options": [
+          "la légion",
+          "la ziggourat",
+          "l’agora",
+          "la polis"
+        ],
+        "correctIndex": 0,
+        "explanation": "Environ 5 000 soldats."
+      },
+      {
+        "question": "Rome détruit Carthage en :",
+        "options": [
+          "146 av. J.-C.",
+          "27 av. J.-C.",
+          "476 apr. J.-C.",
+          "1960"
+        ],
+        "correctIndex": 0,
+        "explanation": "Fin des guerres puniques."
+      },
+      {
+        "question": "Jules César est assassiné en :",
+        "options": [
+          "44 av. J.-C.",
+          "509 av. J.-C.",
+          "212 apr. J.-C.",
+          "395 apr. J.-C."
+        ],
+        "correctIndex": 0,
+        "explanation": "Par des sénateurs."
+      },
+      {
+        "question": "Le premier empereur est :",
+        "options": [
+          "Auguste",
+          "César",
+          "Romulus",
+          "Trajan"
+        ],
+        "correctIndex": 0,
+        "explanation": "Fils adoptif de César."
+      },
+      {
+        "question": "L’Empire commence en :",
+        "options": [
+          "27 av. J.-C.",
+          "509 av. J.-C.",
+          "753 av. J.-C.",
+          "395 apr. J.-C."
+        ],
+        "correctIndex": 0,
+        "explanation": "Avec Auguste."
+      },
+      {
+        "question": "Mare Nostrum désigne :",
+        "options": [
+          "la Méditerranée",
+          "l’océan Atlantique",
+          "le Nil",
+          "le Tibre"
+        ],
+        "correctIndex": 0,
+        "explanation": "Notre mer."
+      },
+      {
+        "question": "L’Empire romain s’étend sur :",
+        "options": [
+          "trois continents",
+          "un seul pays",
+          "l’Amérique",
+          "le pôle Nord"
+        ],
+        "correctIndex": 0,
+        "explanation": "Europe, Afrique, Asie."
+      }
+    ],
+    "fiche_memo": [
+      "Rome : fondée selon la légende en 753 av. J.-C., sur le Tibre, en Italie.",
+      "Royauté (753–509) puis République (509–27) puis Empire (Auguste, 27 av. J.-C.).",
+      "République : Sénat et deux consuls élus pour un an.",
+      "Armée : la légion, environ 5 000 soldats.",
+      "Conquêtes : Italie, Carthage (146), Grèce, Égypte, Gaule.",
+      "César assassiné en 44 ; Auguste premier empereur en 27 av. J.-C."
+    ],
+    "lexique": [
+      {
+        "terme": "République",
+        "definition": "Régime où le pouvoir est partagé et exercé par des élus."
+      },
+      {
+        "terme": "Consul",
+        "definition": "Magistrat romain élu pour un an."
+      },
+      {
+        "terme": "Sénat",
+        "definition": "Assemblée des notables de Rome."
+      },
+      {
+        "terme": "Légion",
+        "definition": "Unité de l’armée romaine, environ 5 000 hommes."
+      },
+      {
+        "terme": "Empereur",
+        "definition": "Chef unique de l’Empire romain."
+      },
+      {
+        "terme": "Plèbe",
+        "definition": "Citoyens pauvres de Rome."
+      },
+      {
+        "terme": "Guerre civile",
+        "definition": "Guerre entre citoyens d’un même État."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Date",
+        "front": "Quand commence la République romaine ?",
+        "back": "En 509 av. J.-C."
+      },
+      {
+        "tag": "Date",
+        "front": "Quand commence l’Empire ?",
+        "back": "En 27 av. J.-C., avec Auguste."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qui sont les consuls ?",
+        "back": "Deux magistrats élus pour un an."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’une légion ?",
+        "back": "L’unité de l’armée romaine, environ 5 000 soldats."
+      },
+      {
+        "tag": "Personnage",
+        "front": "Qui est Auguste ?",
+        "back": "Le premier empereur romain."
+      },
+      {
+        "tag": "Événement",
+        "front": "Que se passe-t-il en 146 av. J.-C. ?",
+        "back": "Rome détruit Carthage."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 4 : Les civilisations antiques de l’Europe",
+    "resume_court": "Suivre l’histoire de Rome depuis la légende de Romulus jusqu’à l’Empire d’Auguste : royauté, République (Sénat et consuls), conquêtes de l’armée romaine, guerre contre Carthage, guerres civiles, et passage du pouvoir partagé au pouvoir d’un seul homme.",
+    "schemas": [
+      {
+        "id": "6h-18-rome",
+        "titre": "Rome : royauté, République, Empire",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Frise des trois régimes de Rome : royauté de 753 à 509 avant J.-C., République de 509 à 27 avant J.-C. avec le Sénat et deux consuls, Empire à partir de 27 avant J.-C. avec Auguste ; repères : conquête de Carthage en 146, assassinat de César en 44\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Rome : trois régimes politiques</text>\n  <line x1=\"30\" y1=\"96\" x2=\"690\" y2=\"96\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <line x1=\"40\" y1=\"88\" x2=\"40\" y2=\"104\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"40\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">753</text>\n  <line x1=\"220\" y1=\"88\" x2=\"220\" y2=\"104\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"220\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">509</text>\n  <line x1=\"470\" y1=\"88\" x2=\"470\" y2=\"104\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"470\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">146</text>\n  <line x1=\"520\" y1=\"88\" x2=\"520\" y2=\"104\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"520\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">44</text>\n  <line x1=\"560\" y1=\"88\" x2=\"560\" y2=\"104\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"560\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">27</text>\n  <text x=\"470\" y=\"120\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">Carthage détruite</text><text x=\"520\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">César assassiné</text>\n  <rect x=\"40\" y=\"150\" width=\"170\" height=\"92\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"125\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Royauté</text><text x=\"125\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">753 – 509 av. J.-C.</text><text x=\"125\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">des rois</text><text x=\"125\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">fondation : Romulus (légende)</text>\n  <rect x=\"225\" y=\"150\" width=\"250\" height=\"92\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"350\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">République</text><text x=\"350\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">509 – 27 av. J.-C.</text><text x=\"350\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Sénat + deux consuls élus pour un an</text><text x=\"350\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">conquête de l’Italie puis de la Méditerranée</text>\n  <rect x=\"490\" y=\"150\" width=\"200\" height=\"92\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"590\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Empire</text><text x=\"590\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">à partir de 27 av. J.-C.</text><text x=\"590\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Auguste, premier empereur</text><text x=\"590\" y=\"226\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">tous les pouvoirs à un seul homme</text>\n  <rect x=\"40\" y=\"258\" width=\"650\" height=\"48\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"365\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Armée : la légion (environ 5 000 soldats), formée en cohortes et en centuries</text><text x=\"365\" y=\"296\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">Empire sur trois continents : Europe, Afrique, Asie</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Trois régimes : royauté (753–509), République (509–27), Empire (à partir de 27 av. J.-C.)."
+          },
+          {
+            "num": 2,
+            "label": "Sous la République, le Sénat et deux consuls élus pour un an dirigent Rome."
+          },
+          {
+            "num": 3,
+            "label": "La légion romaine compte environ 5 000 soldats."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-hist-19-civilisation-romaine",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 19,
+    "titre_chapitre": "La civilisation romaine et son évolution",
+    "duree_heures": 4,
+    "objectifs_pedagogiques": [
+      "Expliquer ce qu’est la Pax Romana et le rôle des routes.",
+      "Décrire une ville romaine et ses monuments.",
+      "Définir la romanisation et la citoyenneté romaine de 212.",
+      "Citer des villes et des richesses de l’Afrique romaine."
+    ],
+    "prerequis": [
+      "Connaître l’histoire de Rome jusqu’à Auguste.",
+      "Savoir situer l’Afrique du Nord."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "La Pax Romana est :",
+        "options": [
+          "une longue période de paix dans l’Empire",
+          "une guerre",
+          "un dieu",
+          "une route"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pendant deux siècles environ."
+      },
+      {
+        "question": "Un aqueduc sert à :",
+        "options": [
+          "amener l’eau dans la ville",
+          "transporter des soldats",
+          "cuire du pain",
+          "vendre des esclaves"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pont à arches portant un canal."
+      },
+      {
+        "question": "El Jem se trouve en :",
+        "options": [
+          "Tunisie",
+          "France",
+          "Chine",
+          "Brésil"
+        ],
+        "correctIndex": 0,
+        "explanation": "On y voit un grand amphithéâtre romain."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "La paix romaine et la romanisation",
+        "introduction": [
+          "À la fin du Ier siècle av. J.-C., l’Empire est immense. Pour le faire tenir ensemble, Rome s’appuie sur la paix, sur les routes, sur la langue latine et sur un mode de vie commun. Les historiens parlent de **romanisation**."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "La Pax Romana et les routes",
+            "contenu": [
+              "Pendant près de deux siècles, aux Ier et IIe siècles de notre ère, l’Empire connaît une longue période de **paix intérieure** : la **Pax Romana**, c’est-à-dire la « paix romaine ». Les guerres se déroulent surtout aux frontières. Cette paix favorise le **commerce** : on peut voyager d’un bout à l’autre de l’Empire sans craindre les pillards, en utilisant la même monnaie et les mêmes lois.",
+              "Les Romains construisent un immense réseau de **routes pavées**, longues de dizaines de milliers de kilomètres. Elles sont d’abord militaires : les légions peuvent ainsi se déplacer rapidement pour défendre une frontière. Elles servent aussi au courrier de l’empereur, aux marchands et aux voyageurs, et des relais jalonnent leur parcours. D’où la formule : « tous les chemins mènent à Rome ». Sur mer, les navires transportent le blé, l’huile et le vin, car la Méditerranée est aussi une grande route commerciale.",
+              "Pour avoir une idée de la vitesse, imaginons qu’une légion avance de 25 kilomètres par jour. Pour aller de Dakar à Thiès, soit environ 70 kilomètres, il lui faudrait presque trois jours. Aujourd’hui, un car met environ une heure : la comparaison montre l’efficacité des routes anciennes comme la rapidité des transports modernes."
+            ],
+            "attention": "Méthode et pièges fréquents : l’Empire romain ne couvre pas toute l’Afrique. Il touche l’Afrique du Nord et l’Égypte, jusqu’au Sahara, mais il n’atteint pas le Sénégal actuel. Pour un calcul de durée de trajet, divise la distance par la vitesse, puis arrondis au jour supérieur si l’énoncé le demande.",
+            "tableau": {
+              "titre": "À quoi servent les routes romaines",
+              "headers": [
+                "Usage",
+                "Qui les utilise",
+                "Conséquence"
+              ],
+              "rows": [
+                [
+                  "militaire",
+                  "les légions",
+                  "défendre rapidement les frontières"
+                ],
+                [
+                  "administratif",
+                  "le courrier de l’empereur",
+                  "transmettre les ordres"
+                ],
+                [
+                  "commercial",
+                  "marchands et voyageurs",
+                  "échanger blé, huile, vin"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Une ville romaine",
+            "contenu": [
+              "Aujourd’hui encore, les archéologues étudient ces ruines : à Timgad, on peut suivre le plan en damier des rues, et la plupart des sites sont ouverts aux visiteurs comme le sont, au Sénégal, l’île de Gorée ou les cercles de pierres de Sine Ngayène. Dans chaque province, les Romains fondent ou transforment des villes sur le même modèle. Au centre se trouve le **forum**, grande place entourée de bâtiments publics : on y fait du commerce, on y rend la justice, on y discute des affaires de la cité. On y trouve des temples, une basilique, des boutiques. Les habitants fréquentent les **thermes**, bains publics où l’on se lave, se détend et rencontre ses amis. L’eau arrive par des **aqueducs**, ponts à arches qui transportent l’eau depuis les sources parfois lointaines.",
+              "Pour se divertir, les citoyens vont au **théâtre**, au **cirque** (courses de chars) et à l’**amphithéâtre**, où se déroulent des combats de gladiateurs. L’amphithéâtre d’**El Jem**, en Tunisie, pouvait accueillir des dizaines de milliers de spectateurs et se visite encore. Les rues se croisent à angle droit, les maisons des riches ont une cour intérieure, et les quartiers pauvres sont faits d’immeubles à plusieurs étages. Cette organisation se retrouve de **Timgad**, en Algérie, jusqu’à **Volubilis**, au Maroc."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6h-19-romanisation"
+        ]
+      },
+      {
+        "titre": "Citoyenneté et Afrique romaine",
+        "introduction": [
+          "Au fil du temps, les habitants des provinces deviennent peu à peu des Romains à part entière."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "La romanisation et l’édit de Caracalla",
+            "contenu": [
+              "La **romanisation** est le processus par lequel les peuples conquis adoptent la langue latine, le droit romain et le mode de vie des villes. Les élites locales deviennent citoyens romains, parlent latin et portent la toge. Le **latin** se répand, et se transforme ensuite en français, en italien, en espagnol et en portugais. Le **droit romain** inspire encore de nombreux systèmes juridiques actuels.",
+              "En **212 apr. J.-C.**, l’empereur **Caracalla** accorde la **citoyenneté romaine** à tous les hommes libres de l’Empire. C’est l’**édit de Caracalla**. Désormais, un habitant de Carthage, de Lyon ou d’Antioche a les mêmes droits devant la loi qu’un habitant de Rome. Cette décision renforce l’unité de l’Empire, même si elle permet aussi à l’État de lever plus d’impôts. Elle ne concerne ni les esclaves, ni les peuples qui vivent hors de l’Empire."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "L’Afrique du Nord romaine",
+            "contenu": [
+              "L’**Afrique du Nord** est l’une des provinces les plus riches de l’Empire. Après la destruction de Carthage en 146 av. J.-C., la région devient la province d’**Africa**. Carthage est ensuite reconstruite par les Romains et redevient une grande ville. On y cultive du **blé** et des **oliviers** en grande quantité : l’Afrique est l’un des greniers à blé de Rome, et l’huile d’olive est exportée dans tout l’Empire.",
+              "Des cités comme **Carthage**, **Leptis Magna** ou **Timgad** prospèrent. Elles donnent à Rome des écrivains, des juristes et même un empereur, **Septime Sévère**, né à Leptis Magna et empereur de 193 à 211. Ces villes ne sont pas seulement des colonies romaines : les habitants berbères, descendants des anciens Numides, y participent à la vie politique et culturelle. Les amphores, qui contiennent l’huile et le vin, sont fabriquées par milliers dans les ateliers du pays et parfois retrouvées jusque sur des épaves au fond de la mer, ce qui prouve l’ampleur du commerce. On voit donc que l’Empire romain n’est pas qu’européen : l’Afrique en est une part essentielle."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Temps de marche d’une légion",
+                "enonce": "Une légion avance de 25 km par jour. Combien de jours pour parcourir 70 km ? Arrondis au jour supérieur.",
+                "etapes": [
+                  "On divise la distance par la vitesse journalière : $70 \\div 25 = 2{,}8$.",
+                  "On arrondit au jour supérieur : 3 jours."
+                ],
+                "conclusion": "Il faut 3 jours à la légion pour parcourir 70 km."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Monuments d’une ville romaine",
+        "enonce": "Cite trois monuments typiques d’une ville romaine.",
+        "corrige_etapes": [
+          "Le forum, grande place publique entourée de temples et de bâtiments.",
+          "Les thermes, ou bains publics.",
+          "L’aqueduc ou l’amphithéâtre ; on peut aussi citer le théâtre et le cirque."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Pourquoi des routes ?",
+        "enonce": "Pourquoi les Romains ont-ils construit autant de routes pavées ?",
+        "corrige_etapes": [
+          "Pour déplacer rapidement les légions vers les frontières menacées.",
+          "Pour transmettre le courrier et les ordres de l’empereur.",
+          "Pour permettre aux marchands et aux voyageurs de circuler, ce qui favorise le commerce et l’unité de l’Empire."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "L’unité juridique",
+        "enonce": "Qu’est-ce qui montre que l’Empire s’est unifié juridiquement en 212 apr. J.-C. ?",
+        "corrige_etapes": [
+          "En 212, l’édit de Caracalla accorde la citoyenneté romaine à tous les hommes libres de l’Empire.",
+          "Ils sont désormais soumis aux mêmes lois, celles du droit romain.",
+          "Un habitant de Carthage et un habitant de Rome ont alors les mêmes droits devant la loi."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Routes et distances",
+        "enonce": "Les armées romaines marchent sur de grandes routes pavées. Une légion avance de 25 km par jour (valeur choisie pour l’exercice). La route entre Dakar et Thiès mesure environ 70 km (valeur arrondie). 1) Combien de jours faut-il à une légion pour parcourir 70 km ? Arrondis au jour supérieur. 2) Un car roule à 70 km/h. Combien de temps met-il pour faire ce même trajet ? 3) Cite deux rôles des routes dans l’Empire romain.",
+        "corrige_etapes": [
+          "1) $70 \\div 25 = 2{,}8$, soit 3 jours en arrondissant au jour supérieur.",
+          "2) $70 \\div 70 = 1$ : le car met 1 heure.",
+          "3) Les routes servent à déplacer les armées et à faire circuler le courrier et le commerce."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Un empereur africain",
+        "enonce": "Septime Sévère, né à Leptis Magna (actuelle Libye), règne de 193 à 211. 1) Combien d’années dure son règne ? 2) Quelle décision importante de 212 intervient juste après sa mort ? 3) Que montre le parcours de Septime Sévère sur l’Empire ?",
+        "corrige_etapes": [
+          "1) $211 - 193 = 18$ ans de règne.",
+          "2) L’édit de Caracalla, fils de Septime Sévère, accorde la citoyenneté romaine à tous les hommes libres.",
+          "3) Un homme né dans une province africaine peut devenir empereur : l’Empire n’est pas réservé aux Italiens et l’Afrique y joue un grand rôle."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : la romanisation",
+        "enonce": "Sujet : a) Explique ce qu’est la Pax Romana. b) Définis la romanisation et donne deux exemples. c) Cite deux richesses de l’Afrique romaine et deux villes. d) Pourquoi le Sénégal n’a-t-il pas été romanisé ?",
+        "corrige_etapes": [
+          "a) Une longue période de paix intérieure (Ier et IIe siècles), qui favorise le commerce.",
+          "b) Les peuples conquis adoptent le latin, le droit romain et le mode de vie des villes (forum, thermes, aqueducs).",
+          "c) Le blé et l’huile d’olive ; par exemple Carthage et Leptis Magna, Timgad ou El Jem.",
+          "d) Parce que l’Empire s’arrêtait au nord du Sahara : le Sénégal actuel n’en faisait pas partie."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "La Pax Romana dure environ :",
+        "options": [
+          "deux siècles",
+          "dix ans",
+          "dix siècles",
+          "un mois"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ier et IIe siècles apr. J.-C."
+      },
+      {
+        "question": "Les routes romaines sont :",
+        "options": [
+          "pavées",
+          "de sable",
+          "de glace",
+          "inexistantes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elles permettent de circuler vite."
+      },
+      {
+        "question": "Le forum est :",
+        "options": [
+          "la grande place publique",
+          "un cimetière",
+          "un navire",
+          "un fleuve"
+        ],
+        "correctIndex": 0,
+        "explanation": "Centre de la ville."
+      },
+      {
+        "question": "Les thermes sont :",
+        "options": [
+          "des bains publics",
+          "des temples",
+          "des prisons",
+          "des marchés"
+        ],
+        "correctIndex": 0,
+        "explanation": "Lieu de détente."
+      },
+      {
+        "question": "Un aqueduc amène :",
+        "options": [
+          "l’eau dans la ville",
+          "les soldats",
+          "les marchands",
+          "le blé"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pont à arches."
+      },
+      {
+        "question": "Un amphithéâtre sert à :",
+        "options": [
+          "des spectacles comme les combats de gladiateurs",
+          "cultiver le blé",
+          "stocker l’huile",
+          "enseigner la philosophie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Exemple : El Jem."
+      },
+      {
+        "question": "La romanisation, c’est :",
+        "options": [
+          "adopter le latin, le droit et le mode de vie romains",
+          "détruire Rome",
+          "quitter l’Empire",
+          "inventer l’écriture"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dans les provinces."
+      },
+      {
+        "question": "L’édit de Caracalla date de :",
+        "options": [
+          "212 apr. J.-C.",
+          "212 av. J.-C.",
+          "27 av. J.-C.",
+          "1960"
+        ],
+        "correctIndex": 0,
+        "explanation": "Citoyenneté pour tous les hommes libres."
+      },
+      {
+        "question": "Septime Sévère est né à :",
+        "options": [
+          "Leptis Magna",
+          "Dakar",
+          "Athènes",
+          "Babylone"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dans l’actuelle Libye."
+      },
+      {
+        "question": "L’Afrique romaine fournit à Rome :",
+        "options": [
+          "du blé et de l’huile",
+          "de l’or du Sénégal",
+          "des pyramides",
+          "des fusées"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle est un grenier à blé."
+      },
+      {
+        "question": "Le Sénégal actuel faisait-il partie de l’Empire romain ?",
+        "options": [
+          "non",
+          "oui, entièrement",
+          "oui, comme capitale",
+          "oui, comme province"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’Empire s’arrêtait au nord du Sahara."
+      }
+    ],
+    "fiche_memo": [
+      "Pax Romana : paix intérieure aux Ier et IIe siècles, commerce florissant.",
+      "Routes pavées : armée, courrier, commerce ; « tous les chemins mènent à Rome ».",
+      "Ville romaine : forum, thermes, aqueduc, théâtre, amphithéâtre.",
+      "Romanisation : latin, droit romain, mode de vie urbain.",
+      "212 : édit de Caracalla, citoyenneté pour tous les hommes libres.",
+      "Afrique du Nord romaine : blé, huile, Carthage, Leptis Magna, Timgad, Septime Sévère."
+    ],
+    "lexique": [
+      {
+        "terme": "Pax Romana",
+        "definition": "Paix romaine aux Ier et IIe siècles."
+      },
+      {
+        "terme": "Romanisation",
+        "definition": "Adoption du mode de vie romain par les peuples conquis."
+      },
+      {
+        "terme": "Forum",
+        "definition": "Grande place publique d’une ville romaine."
+      },
+      {
+        "terme": "Thermes",
+        "definition": "Bains publics romains."
+      },
+      {
+        "terme": "Aqueduc",
+        "definition": "Pont à arches qui transporte l’eau."
+      },
+      {
+        "terme": "Amphithéâtre",
+        "definition": "Grand édifice pour les spectacles."
+      },
+      {
+        "terme": "Province",
+        "definition": "Territoire conquis et gouverné par Rome."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que la Pax Romana ?",
+        "back": "La paix romaine : deux siècles de paix intérieure."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que la romanisation ?",
+        "back": "L’adoption du latin, du droit et du mode de vie romains."
+      },
+      {
+        "tag": "Date",
+        "front": "Que se passe-t-il en 212 ?",
+        "back": "L’édit de Caracalla donne la citoyenneté à tous les hommes libres."
+      },
+      {
+        "tag": "Liste",
+        "front": "Cite des monuments romains.",
+        "back": "Forum, thermes, aqueduc, amphithéâtre."
+      },
+      {
+        "tag": "Personnage",
+        "front": "Qui est Septime Sévère ?",
+        "back": "Un empereur né à Leptis Magna, en Afrique du Nord."
+      },
+      {
+        "tag": "Lieu",
+        "front": "Que produit l’Afrique romaine ?",
+        "back": "Du blé et de l’huile d’olive."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 4 : Les civilisations antiques de l’Europe",
+    "resume_court": "Comprendre la paix romaine, le rôle des routes, la romanisation des provinces, l’aspect d’une ville romaine, la citoyenneté accordée à tous en 212, et la place de l’Afrique du Nord romaine, grenier à blé de Rome qui a donné des écrivains, des juristes et un empereur.",
+    "schemas": [
+      {
+        "id": "6h-19-romanisation",
+        "titre": "La romanisation et l’Afrique du Nord romaine",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la romanisation : routes pavées, ville romaine avec forum, thermes, aqueduc et amphithéâtre, langue latine et droit romain ; repères : Pax Romana aux Ier et IIe siècles, édit de Caracalla en 212, villes d’Afrique du Nord Carthage, Leptis Magna, Timgad, El Jem, Volubilis\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La romanisation : comment Rome transforme ses provinces</text>\n  <rect x=\"20\" y=\"40\" width=\"160\" height=\"110\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"100\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Routes pavées</text><text x=\"100\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">armée, courrier,</text><text x=\"100\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">commerce</text><text x=\"100\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">« tous les chemins</text><text x=\"100\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">mènent à Rome »</text>\n  <rect x=\"195\" y=\"40\" width=\"160\" height=\"110\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"275\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Une ville romaine</text><text x=\"275\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">forum (place centrale)</text><text x=\"275\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">thermes (bains publics)</text><text x=\"275\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">aqueduc (eau)</text><text x=\"275\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">amphithéâtre (jeux)</text>\n  <rect x=\"370\" y=\"40\" width=\"160\" height=\"110\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"450\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Langue et droit</text><text x=\"450\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">le latin</text><text x=\"450\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">le droit romain</text><text x=\"450\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">212 : édit de Caracalla</text><text x=\"450\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">citoyenneté pour tous</text>\n  <rect x=\"545\" y=\"40\" width=\"155\" height=\"110\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"622\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Pax Romana</text><text x=\"622\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Ier et IIe siècles</text><text x=\"622\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">paix à l’intérieur</text><text x=\"622\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">commerce florissant</text>\n  <text x=\"360\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Villes romaines d’Afrique du Nord</text>\n  <rect x=\"20\" y=\"192\" width=\"130\" height=\"54\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"85\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Carthage</text><text x=\"85\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Tunisie</text>\n  <rect x=\"160\" y=\"192\" width=\"130\" height=\"54\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"225\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">El Jem</text><text x=\"225\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">Tunisie, amphithéâtre</text>\n  <rect x=\"300\" y=\"192\" width=\"130\" height=\"54\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"365\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Timgad</text><text x=\"365\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Algérie</text>\n  <rect x=\"440\" y=\"192\" width=\"130\" height=\"54\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"505\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Leptis Magna</text><text x=\"505\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Libye</text>\n  <rect x=\"580\" y=\"192\" width=\"120\" height=\"54\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"640\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Volubilis</text><text x=\"640\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Maroc</text>\n  <rect x=\"20\" y=\"262\" width=\"680\" height=\"44\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"282\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Produits d’Afrique romaine : blé et huile d’olive pour nourrir Rome</text><text x=\"360\" y=\"298\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">Le Sénégal actuel est resté en dehors de l’Empire : au sud du Sahara</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Routes pavées, Pax Romana et commerce unifient l’Empire."
+          },
+          {
+            "num": 2,
+            "label": "La ville romaine : forum, thermes, aqueduc, amphithéâtre."
+          },
+          {
+            "num": 3,
+            "label": "Villes d’Afrique du Nord : Carthage, El Jem, Timgad, Leptis Magna, Volubilis."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-hist-20-christianisme",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 20,
+    "titre_chapitre": "Le christianisme et son expansion dans le monde romain",
+    "duree_heures": 4,
+    "objectifs_pedagogiques": [
+      "Raconter la naissance et la diffusion du christianisme.",
+      "Expliquer les persécutions, puis 313 et 392.",
+      "Décrire l’organisation des premières communautés.",
+      "Citer le rôle de l’Afrique dans l’histoire chrétienne."
+    ],
+    "prerequis": [
+      "Connaître l’Empire romain et la Palestine antique.",
+      "Savoir définir monothéisme."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Le christianisme est né :",
+        "options": [
+          "en Palestine",
+          "en Chine",
+          "au Sénégal",
+          "au Brésil"
+        ],
+        "correctIndex": 0,
+        "explanation": "Au Ier siècle apr. J.-C."
+      },
+      {
+        "question": "L’édit de Milan de 313 :",
+        "options": [
+          "autorise le christianisme",
+          "l’interdit",
+          "détruit Rome",
+          "crée l’écriture"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est Constantin qui le décide."
+      },
+      {
+        "question": "Un évêque est :",
+        "options": [
+          "le chef d’une communauté chrétienne",
+          "un empereur",
+          "un soldat",
+          "un marchand"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il dirige l’Église d’une ville."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "D’une religion persécutée à la religion officielle",
+        "introduction": [
+          "Le christianisme est aujourd’hui la religion de plusieurs milliards de personnes. À son origine, c’est un petit groupe de croyants dans une province éloignée de l’Empire romain. Comment est-il devenu, en quelques siècles, la religion de l’Empire ?"
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Naissance et diffusion",
+            "contenu": [
+              "Le christianisme naît en **Palestine**, au **Ier siècle** de notre ère, autour de l’enseignement de **Jésus de Nazareth**. Ses disciples l’appellent le **Christ**, mot grec qui signifie « l’oint », d’où le nom de **chrétiens**. Le christianisme est une religion **monothéiste**, qui prêche l’amour du prochain, le pardon et l’espérance du salut. Son livre sacré est la **Bible**, qui comprend l’Ancien Testament, repris du judaïsme, et le **Nouveau Testament**, composé des **Évangiles** et d’autres textes.",
+              "Après la mort de Jésus, ses disciples, les **apôtres**, comme **Pierre** et **Paul**, font connaître son message. Paul, citoyen romain, voyage beaucoup en Méditerranée. Les chrétiens profitent des **routes** et des **ports** de l’Empire, sûrs depuis la Pax Romana, pour se répandre. Les premières communautés se forment dans les villes : à Jérusalem, Antioche, Alexandrie, Rome et Carthage. Elles accueillent des gens de toutes conditions : des pauvres, des esclaves, des femmes, des marchands, des soldats.",
+              "Le message se diffuse d’abord par la parole : les premiers chrétiens racontent, prient ensemble et s’entraident, un peu comme dans une famille élargie ou une confrérie d’aujourd’hui. Les Évangiles sont rédigés quelques dizaines d’années après la mort de Jésus, d’abord en grec, la langue la plus parlée en Méditerranée orientale. Les textes sont copiés à la main sur des rouleaux de papyrus puis sur des livres de parchemin, ce qui coûte cher et demande des copistes patients."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confonds pas « autoriser » une religion (313) et en faire la religion « officielle » (392). Retiens aussi que les persécutions ne durent pas sans interruption : elles sont plus ou moins fortes selon les empereurs.",
+            "tableau": {
+              "titre": "Du Ier au IVe siècle",
+              "headers": [
+                "Date",
+                "Événement",
+                "Conséquence"
+              ],
+              "rows": [
+                [
+                  "Ier siècle",
+                  "naissance du christianisme en Palestine",
+                  "les apôtres diffusent le message"
+                ],
+                [
+                  "Ier – IIIe siècles",
+                  "persécutions par moments",
+                  "les chrétiens se cachent, certains sont martyrs"
+                ],
+                [
+                  "313",
+                  "édit de Milan (Constantin)",
+                  "les chrétiens sont libres de pratiquer"
+                ],
+                [
+                  "392",
+                  "Théodose",
+                  "le christianisme devient la religion officielle"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Persécutions, 313 et 392",
+            "contenu": [
+              "Les Romains tolèrent beaucoup de religions, mais ils demandent d’honorer l’empereur comme un être sacré. Les chrétiens refusent, car ils n’adorent qu’un seul Dieu : on les accuse donc de manquer de loyauté. Selon les époques, ils sont surveillés, emprisonnés, voire condamnés à mort. Ceux qui meurent pour leur foi sont appelés des **martyrs**. Malgré cela, le nombre de chrétiens augmente. Les plus grandes persécutions ont lieu sous Néron au Ier siècle, puis sous Dioclétien au début du IVe siècle, mais elles échouent : l’exemple des martyrs impressionne beaucoup de gens et donne à la foi une grande force. Pour l’historien, ces événements sont connus par des récits de chrétiens et de Romains, qu’il faut comparer entre eux comme on le fait pour tout document.",
+              "En **313**, l’empereur **Constantin** et son collègue Licinius signent l’**édit de Milan**, qui accorde la **liberté de culte** aux chrétiens et leur rend leurs biens. Constantin favorise ensuite l’Église. À la fin du IVe siècle, l’empereur **Théodose** interdit peu à peu les anciens cultes : une loi de 380 puis des lois de 391–392 font du christianisme la **religion officielle** de l’Empire. Le programme retient la date de **392**. En quatre-vingts ans, la religion persécutée est devenue celle de l’État."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Le temps entre 313 et 392",
+                "enonce": "Combien d’années séparent l’édit de Milan (313) de la reconnaissance comme religion officielle (392) ?",
+                "etapes": [
+                  "Après J.-C., les années augmentent avec le temps.",
+                  "On soustrait : $392 - 313 = 79$."
+                ],
+                "conclusion": "Il s’écoule 79 ans, soit presque quatre-vingts ans."
+              }
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6h-20-christianisme"
+        ]
+      },
+      {
+        "titre": "L’organisation de l’Église et l’Afrique",
+        "introduction": [
+          "Au fur et à mesure de sa croissance, la communauté chrétienne s’organise et trouve des penseurs dans toutes les régions de l’Empire, y compris en Afrique."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Évêques, basiliques et Évangiles",
+            "contenu": [
+              "Les communautés chrétiennes s’organisent dans les villes autour d’un **évêque**, qui dirige l’Église d’une ville et de la région voisine. Les fidèles se réunissent d’abord dans des maisons, puis, après 313, dans de grands édifices appelés **basiliques**, mot d’origine romaine : ce sont des halles à plusieurs nefs, auparavant utilisées pour la justice et le commerce. On y lit les **Évangiles** et on y célèbre la prière.",
+              "À partir du IVe siècle, l’**Église** joue un rôle central dans la société : elle s’occupe des pauvres, des malades et des orphelins, copie des manuscrits et fonde des écoles. Les chrétiens prennent l’habitude de compter les années à partir de la naissance de Jésus, d’où notre système « avant » et « après J.-C. » que nous utilisons depuis le début de l’année."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "L’Afrique et le christianisme",
+            "contenu": [
+              "L’Afrique joue un rôle majeur dans cette histoire. En **Égypte**, la ville d’**Alexandrie** est un grand centre de savoir chrétien. À **Carthage**, des écrivains comme **Tertullien** défendent la foi chrétienne en latin. Plus au sud, au royaume d’**Axoum**, le roi **Ezana** adopte le christianisme vers 330–340 : l’Éthiopie est l’un des plus anciens États chrétiens du monde, comme on l’a vu au chapitre 9.",
+              "Le plus célèbre penseur africain est **saint Augustin** (354–430), né à Thagaste, dans l’actuelle Algérie, et devenu **évêque d’Hippone**. Il écrit en latin des ouvrages comme les **Confessions** et influence durablement la pensée chrétienne. Cet exemple montre que l’Afrique ne reçoit pas seulement des idées : elle en produit.",
+              "Au Sénégal, une minorité de la population est chrétienne et vit en bonne entente avec la majorité musulmane. Chaque année, de nombreux musulmans participent au pèlerinage marial de **Popenguine**, organisé par l’Église catholique : cela montre le respect mutuel qui caractérise le vivre-ensemble dans le pays."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Dates et événements",
+        "enonce": "Associe chaque date à son événement : Ier siècle ; 313 ; 392.",
+        "corrige_etapes": [
+          "Ier siècle : naissance du christianisme en Palestine, autour de Jésus de Nazareth.",
+          "313 : édit de Milan, par lequel l’empereur Constantin autorise le christianisme.",
+          "392 : Théodose en fait la religion officielle de l’Empire romain."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Un penseur africain",
+        "enonce": "Savais-tu qu’un des plus grands penseurs chrétiens de l’Antiquité était africain (saint Augustin, évêque d’Hippone, en actuelle Algérie) ? Que montre cet exemple ?",
+        "corrige_etapes": [
+          "L’Afrique du Nord faisait partie de l’Empire romain et de son monde chrétien.",
+          "Des Africains ont contribué à la pensée et à la culture de l’Antiquité.",
+          "L’histoire du christianisme ne se limite donc pas à l’Europe : l’Afrique en est une terre ancienne."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Résumer le changement de statut",
+        "enonce": "Résume en 2 phrases le changement de statut des chrétiens entre le Ier et le IVe siècle.",
+        "corrige_etapes": [
+          "Du Ier au IIIe siècle, les chrétiens forment une petite minorité souvent surveillée ou persécutée parce qu’ils refusent d’adorer l’empereur.",
+          "Au IVe siècle, ils obtiennent la liberté de culte en 313, puis le christianisme devient la religion officielle de l’Empire en 392."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Autoriser ou imposer ?",
+        "enonce": "En 313, l’édit de Milan autorise le christianisme ; en 392, Théodose en fait la religion officielle de l’Empire romain. Au Sénégal, des musulmans participent chaque année au pèlerinage marial de Popenguine, organisé par l’Église catholique. 1) Calcule le temps écoulé entre 313 et 392. 2) Quelle est la différence entre « autoriser » une religion et en faire la religion « officielle » ? 3) Que montre l’exemple de Popenguine sur le vivre-ensemble au Sénégal ?",
+        "corrige_etapes": [
+          "1) $392 - 313 = 79$ ans.",
+          "2) Autoriser, c’est laisser chacun pratiquer librement ; religion officielle, c’est celle que l’État reconnaît et soutient, parfois au détriment des autres cultes.",
+          "3) Les croyants de religions différentes se respectent, se rendent visite et participent aux fêtes des uns et des autres : c’est le vivre-ensemble."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Augustin et les dates",
+        "enonce": "Saint Augustin vit de 354 à 430. 1) Quel âge a-t-il à sa mort ? 2) Est-il né avant ou après l’édit de Milan de 313 ? De combien d’années ? 3) Est-il né avant ou après l’année 392 où le christianisme devient religion officielle ?",
+        "corrige_etapes": [
+          "1) $430 - 354 = 76$ ans.",
+          "2) Après : $354 - 313 = 41$ ans après l’édit de Milan.",
+          "3) Avant : il naît 38 ans avant 392 ($392 - 354 = 38$), il a donc 38 ans en 392."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : le christianisme et l’Empire",
+        "enonce": "Sujet : a) Où et quand naît le christianisme ? b) Pourquoi les premiers chrétiens sont-ils parfois persécutés ? c) Quelles sont les décisions de 313 et de 392 ? d) Cite un penseur africain chrétien et un lieu d’Afrique important pour le christianisme.",
+        "corrige_etapes": [
+          "a) En Palestine, au Ier siècle après J.-C., autour de Jésus de Nazareth.",
+          "b) Ils refusent d’adorer l’empereur comme un dieu, ce que les Romains considèrent comme un manque de loyauté.",
+          "c) 313 : Constantin autorise le christianisme (édit de Milan) ; 392 : Théodose en fait la religion officielle de l’Empire.",
+          "d) Saint Augustin, évêque d’Hippone ; on peut citer aussi Carthage, Alexandrie ou le royaume d’Axoum."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Le christianisme naît :",
+        "options": [
+          "au Ier siècle en Palestine",
+          "au VIIe siècle en Arabie",
+          "au Xe siècle avant J.-C. à Jérusalem",
+          "au Ve siècle à Athènes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Autour de Jésus de Nazareth."
+      },
+      {
+        "question": "Les apôtres Pierre et Paul :",
+        "options": [
+          "diffusent le message chrétien",
+          "dirigent l’armée romaine",
+          "fondent Carthage",
+          "inventent l’alphabet"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils voyagent dans l’Empire."
+      },
+      {
+        "question": "Le livre sacré des chrétiens est :",
+        "options": [
+          "la Bible",
+          "le Coran",
+          "la Torah seule",
+          "le papyrus"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ancien et Nouveau Testament."
+      },
+      {
+        "question": "Les Évangiles font partie :",
+        "options": [
+          "du Nouveau Testament",
+          "du Coran",
+          "du Code d’Hammourabi",
+          "de l’Iliade"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils racontent la vie de Jésus."
+      },
+      {
+        "question": "Les premiers chrétiens sont persécutés car ils :",
+        "options": [
+          "refusent d’adorer l’empereur",
+          "sont riches",
+          "parlent grec",
+          "sont étrangers"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils n’adorent qu’un seul Dieu."
+      },
+      {
+        "question": "L’édit de Milan date de :",
+        "options": [
+          "313",
+          "392",
+          "476",
+          "27 av. J.-C."
+        ],
+        "correctIndex": 0,
+        "explanation": "Constantin autorise le christianisme."
+      },
+      {
+        "question": "Théodose fait du christianisme la religion officielle en :",
+        "options": [
+          "392",
+          "313",
+          "212",
+          "1960"
+        ],
+        "correctIndex": 0,
+        "explanation": "Date retenue au programme."
+      },
+      {
+        "question": "Un évêque dirige :",
+        "options": [
+          "une communauté chrétienne",
+          "une légion",
+          "un port",
+          "un temple grec"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dans une ville et sa région."
+      },
+      {
+        "question": "Une basilique est :",
+        "options": [
+          "un grand édifice où l’on se réunit",
+          "une route",
+          "un bateau",
+          "un papyrus"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mot d’origine romaine."
+      },
+      {
+        "question": "Saint Augustin est évêque d’Hippone, en :",
+        "options": [
+          "Afrique du Nord",
+          "Gaule",
+          "Grèce",
+          "Chine"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dans l’actuelle Algérie."
+      },
+      {
+        "question": "Le pèlerinage de Popenguine est :",
+        "options": [
+          "un pèlerinage catholique au Sénégal",
+          "une fête musulmane",
+          "une guerre",
+          "un marché"
+        ],
+        "correctIndex": 0,
+        "explanation": "Des musulmans y participent aussi."
+      }
+    ],
+    "fiche_memo": [
+      "Christianisme : né en Palestine au Ier siècle, autour de Jésus de Nazareth.",
+      "Apôtres Pierre et Paul : diffusion le long des routes de l’Empire.",
+      "Persécutions : refus d’adorer l’empereur ; martyrs.",
+      "313 : édit de Milan (Constantin) ; 392 : religion officielle (Théodose).",
+      "Église : évêque, basilique, Évangiles (Nouveau Testament).",
+      "Afrique : Alexandrie, Carthage, Axoum ; saint Augustin, évêque d’Hippone."
+    ],
+    "lexique": [
+      {
+        "terme": "Christ",
+        "definition": "Mot grec signifiant « l’oint », nom donné à Jésus."
+      },
+      {
+        "terme": "Apôtre",
+        "definition": "Disciple chargé de diffuser le message de Jésus."
+      },
+      {
+        "terme": "Martyr",
+        "definition": "Chrétien mort pour sa foi."
+      },
+      {
+        "terme": "Évêque",
+        "definition": "Chef d’une communauté chrétienne."
+      },
+      {
+        "terme": "Basilique",
+        "definition": "Grand édifice de réunion devenu église."
+      },
+      {
+        "terme": "Évangile",
+        "definition": "Texte racontant la vie et l’enseignement de Jésus."
+      },
+      {
+        "terme": "Religion officielle",
+        "definition": "Religion reconnue et soutenue par l’État."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Date",
+        "front": "Quand naît le christianisme ?",
+        "back": "Au Ier siècle, en Palestine."
+      },
+      {
+        "tag": "Date",
+        "front": "Que décide l’édit de Milan en 313 ?",
+        "back": "La liberté de culte pour les chrétiens."
+      },
+      {
+        "tag": "Date",
+        "front": "Que décide Théodose en 392 ?",
+        "back": "Le christianisme devient la religion officielle."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un évêque ?",
+        "back": "Le chef d’une communauté chrétienne."
+      },
+      {
+        "tag": "Personnage",
+        "front": "Qui est saint Augustin ?",
+        "back": "Un penseur chrétien africain, évêque d’Hippone."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un martyr ?",
+        "back": "Un chrétien mort pour sa foi."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 4 : Les civilisations antiques de l’Europe",
+    "resume_court": "Comprendre comment le christianisme, né en Palestine au Ier siècle, se répand dans l’Empire romain malgré les persécutions, devient libre en 313 puis religion officielle à la fin du IVe siècle, et quelle place l’Afrique du Nord a tenue dans cette histoire, avec saint Augustin.",
+    "schemas": [
+      {
+        "id": "6h-20-christianisme",
+        "titre": "Le christianisme dans l’Empire romain",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Frise du christianisme dans l’Empire romain : naissance au Ier siècle en Palestine, persécutions, édit de Milan en 313 avec Constantin, religion officielle sous Théodose en 392 ; en dessous, organisation avec évêque et basilique et rôle de saint Augustin évêque d’Hippone\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"300\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le christianisme dans l’Empire romain</text>\n  <line x1=\"30\" y1=\"92\" x2=\"690\" y2=\"92\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <line x1=\"70\" y1=\"84\" x2=\"70\" y2=\"100\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"70\" y=\"74\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Ier siècle</text><text x=\"70\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">naissance en Palestine</text><text x=\"70\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">Jésus de Nazareth</text>\n  <line x1=\"260\" y1=\"84\" x2=\"260\" y2=\"100\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"260\" y=\"74\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Ier – IIIe siècles</text><text x=\"260\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">persécutions</text><text x=\"260\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">et expansion</text>\n  <line x1=\"450\" y1=\"84\" x2=\"450\" y2=\"100\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"450\" y=\"74\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">313</text><text x=\"450\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">édit de Milan</text><text x=\"450\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">Constantin : liberté</text>\n  <line x1=\"640\" y1=\"84\" x2=\"640\" y2=\"100\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"640\" y=\"74\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">392</text><text x=\"640\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">religion officielle</text><text x=\"640\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">Théodose</text>\n  <rect x=\"20\" y=\"160\" width=\"215\" height=\"126\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"127\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Une communauté</text><text x=\"127\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">dirigée par un évêque</text><text x=\"127\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">réunie dans une basilique</text><text x=\"127\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">lecture des Évangiles</text><text x=\"127\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">(Nouveau Testament)</text>\n  <rect x=\"253\" y=\"160\" width=\"215\" height=\"126\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Une Église en Afrique</text><text x=\"360\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Carthage, Alexandrie</text><text x=\"360\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Saint Augustin (354–430)</text><text x=\"360\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">évêque d’Hippone</text><text x=\"360\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">actuelle Algérie</text>\n  <rect x=\"486\" y=\"160\" width=\"214\" height=\"126\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"593\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Pourquoi persécutés ?</text><text x=\"593\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">refus d’adorer l’empereur</text><text x=\"593\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">comme un dieu</text><text x=\"593\" y=\"244\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">amour du prochain,</text><text x=\"593\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">monothéisme</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Naissance au Ier siècle, édit de Milan en 313, religion officielle en 392."
+          },
+          {
+            "num": 2,
+            "label": "Une communauté s’organise autour d’un évêque et d’une basilique."
+          },
+          {
+            "num": 3,
+            "label": "L’Afrique donne des penseurs comme saint Augustin, évêque d’Hippone."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-hist-21-grandes-invasions",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 21,
+    "titre_chapitre": "Conclusion : les grandes invasions en Europe et en Afrique",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Expliquer le partage de l’Empire en 395.",
+      "Citer des peuples envahisseurs et leurs royaumes.",
+      "Situer la fin de l’Antiquité en 476.",
+      "Dire ce qui subsiste de l’héritage romain."
+    ],
+    "prerequis": [
+      "Connaître l’Empire romain et le christianisme.",
+      "Savoir calculer des durées en années."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "La chute de l’Empire romain d’Occident date de :",
+        "options": [
+          "476",
+          "27 av. J.-C.",
+          "1960",
+          "313"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le dernier empereur est déposé."
+      },
+      {
+        "question": "Constantinople était la capitale de :",
+        "options": [
+          "l’Empire romain d’Orient",
+          "l’Empire d’Occident",
+          "Carthage",
+          "l’Égypte pharaonique"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle tombe en 1453."
+      },
+      {
+        "question": "Les Vandales fondent un royaume en :",
+        "options": [
+          "Afrique du Nord",
+          "Chine",
+          "Amérique",
+          "Inde"
+        ],
+        "correctIndex": 0,
+        "explanation": "Leur capitale est Carthage."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Le partage de l’Empire et la chute de l’Occident",
+        "introduction": [
+          "À partir du IIIe siècle, l’Empire romain traverse des crises : guerres civiles, impôts lourds, frontières menacées. Au IVe et au Ve siècle, des peuples venus du nord et de l’est entrent dans l’Empire : ce sont les **grandes invasions**, ou grandes migrations."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Le partage de 395",
+            "contenu": [
+              "L’Empire est devenu trop grand pour être gouverné par un seul homme. En **395**, à la mort de l’empereur Théodose, il est divisé entre ses deux fils en deux parties : l’**Empire romain d’Occident**, avec pour capitale Rome puis Ravenne, et l’**Empire romain d’Orient**, avec pour capitale **Constantinople**, fondée par Constantin sur le Bosphore. L’Occident parle latin ; l’Orient, plus riche et plus peuplé, parle surtout grec.",
+              "Cette division n’est pas une rupture voulue : les deux empires restent liés par la religion chrétienne et par le souvenir de Rome. Mais avec le temps, leurs destins se séparent. L’Orient, protégé par de grandes murailles et par une administration solide, résiste mieux aux attaques. L’Occident, plus pauvre et plus ouvert aux invasions, s’affaiblit.",
+              "Pour une frise chronologique, il est utile de retenir quelques repères : 395 (partage), 476 (chute de l’Occident), 1453 (chute de Constantinople). Entre 395 et 476, il s’écoule moins d’un siècle, alors que l’Orient dure encore près de mille ans."
+            ],
+            "attention": "Méthode et pièges fréquents : ne dis pas que « Rome tombe » sans préciser « l’Empire d’Occident ». L’Empire d’Orient continue. Pour les durées après J.-C., on soustrait la date la plus ancienne de la plus récente : $476 - 395 = 81$.",
+            "tableau": {
+              "titre": "Les deux Empires après 395",
+              "headers": [
+                "Critère",
+                "Empire d’Occident",
+                "Empire d’Orient"
+              ],
+              "rows": [
+                [
+                  "Capitale",
+                  "Rome puis Ravenne",
+                  "Constantinople"
+                ],
+                [
+                  "Langue dominante",
+                  "latin",
+                  "grec"
+                ],
+                [
+                  "Sort",
+                  "disparaît en 476",
+                  "dure jusqu’en 1453 (Empire byzantin)"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les peuples envahisseurs et 476",
+            "contenu": [
+              "Les peuples dits « barbares » par les Romains, c’est-à-dire étrangers à l’Empire, sont d’abord des voisins avec lesquels on commerce, ou des soldats engagés dans l’armée. Poussés par la faim, par des conflits et par l’arrivée des **Huns**, cavaliers venus d’Asie centrale, ils franchissent les frontières. Les **Wisigoths** pillent Rome en 410, les **Francs** s’installent en Gaule, les **Vandales** traversent l’Espagne. Les Huns, conduits par Attila, attaquent la Gaule et l’Italie au milieu du Ve siècle. Il ne s’agit pas seulement de guerres : des familles entières se déplacent avec leurs troupeaux, cherchent des terres et souvent s’installent peu à peu. Beaucoup de ces peuples admirent Rome, adoptent son droit et sa religion chrétienne, et certains de leurs chefs deviennent même généraux de l’armée romaine. Les historiens parlent donc aujourd’hui de « migrations » autant que d’« invasions ».",
+              "Les Vandales passent en Afrique du Nord, dirigés par leur roi Genséric. En **439**, ils s’emparent de **Carthage** et y fondent un royaume. L’Afrique romaine, grenier à blé de Rome, est donc perdue pour l’Empire d’Occident, ce qui l’affaiblit davantage. Ce royaume vandale dure jusqu’en 534, quand l’Empire d’Orient le reconquiert. Calculons sa durée : $534 - 439 = 95$ ans. Cet épisode rappelle que la Méditerranée relie les trois continents : comme les marchands de Dakar d’aujourd’hui, les peuples d’alors voyagent par mer et par terre bien plus qu’on ne le croit.",
+              "En **476**, le chef germain Odoacre dépose le dernier empereur d’Occident, un jeune homme nommé Romulus Augustule. Il n’en nomme pas d’autre. Les historiens retiennent cette date pour marquer la **fin de l’Antiquité** et le début du **Moyen Âge**."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6h-21-invasions"
+        ]
+      },
+      {
+        "titre": "Un monde méditerranéen transformé",
+        "introduction": [
+          "La chute de l’Empire d’Occident ne signifie pas que tout disparaît : des royaumes nouveaux se forment et l’héritage de Rome continue."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Les royaumes et l’Empire byzantin",
+            "contenu": [
+              "L’autorité de Rome est remplacée en Occident par des **royaumes germaniques** : les **Francs** en Gaule, les **Wisigoths** en Espagne, les **Vandales** en Afrique du Nord, les **Ostrogoths** en Italie. Leurs rois s’appuient souvent sur l’administration romaine et sur l’Église, et adoptent peu à peu le christianisme.",
+              "L’**Empire romain d’Orient**, appelé aussi **Empire byzantin**, garde Constantinople comme capitale. Il survit pendant **près de mille ans**, jusqu’à la prise de la ville par les Ottomans en **1453**. Sous l’empereur Justinien, au VIe siècle, il reconquiert même une partie de l’Occident, dont l’Afrique du Nord vandale."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Ce qui reste de Rome, et l’Afrique de l’Ouest",
+            "contenu": [
+              "Plusieurs héritages romains survivent : le **latin**, qui se transforme en français, en italien et en espagnol, le **droit romain**, les routes et les villes, et surtout le **christianisme**, qui reste solidement implanté. Beaucoup de mots du français que nous parlons au Sénégal viennent donc du latin.",
+              "Pendant que l’Occident se transforme, d’autres régions du monde connaissent leur propre histoire. En Afrique de l’Ouest, au Moyen Âge, l’**empire du Ghana**, ou Wagadou, devient riche grâce au commerce de l’or et du sel à travers le Sahara, comme on l’a vu dans le chapitre sur les relations entre l’Afrique du Nord et le sud du Sahara. L’histoire du monde ne s’arrête donc pas en Europe : elle se poursuit partout, avec des rythmes différents."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Placer les dates sur une frise",
+                "enonce": "Calcule le temps entre 476 et 1960, année de l’indépendance du Sénégal.",
+                "etapes": [
+                  "Après J.-C., on soustrait : $1960 - 476 = 1484$.",
+                  "Il s’agit d’un peu moins de quinze siècles."
+                ],
+                "conclusion": "Il s’écoule 1 484 ans entre la fin de l’Empire d’Occident et l’indépendance du Sénégal."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Encadrer l’Antiquité",
+        "enonce": "Place ces deux dates charnières qui encadrent l’Antiquité : vers 3 000 av. J.-C. (écriture) et 476 apr. J.-C. (chute de Rome).",
+        "corrige_etapes": [
+          "Vers 3 000 av. J.-C. : l’invention de l’écriture marque la fin de la Préhistoire et le début de l’Antiquité.",
+          "476 apr. J.-C. : la fin de l’Empire romain d’Occident marque la fin de l’Antiquité.",
+          "Entre les deux, l’Antiquité dure environ 3 500 ans."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Deux empires",
+        "enonce": "Les deux parties de l’Empire romain tombent-elles en même temps en 476 ?",
+        "corrige_etapes": [
+          "Non : seul l’Empire d’Occident disparaît en 476.",
+          "L’Empire d’Orient, avec Constantinople, continue.",
+          "Il dure jusqu’en 1453, soit près de mille ans de plus."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "L’Afrique du Nord et les invasions",
+        "enonce": "Pourquoi l’Afrique du Nord est-elle touchée par les grandes invasions ?",
+        "corrige_etapes": [
+          "Les Vandales, après avoir traversé l’Espagne, passent en Afrique du Nord par la mer.",
+          "Ils prennent Carthage en 439 et y fondent un royaume.",
+          "La région, riche en blé et en huile, est un objectif précieux pour les envahisseurs."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Frise et calculs",
+        "enonce": "Place sur une frise chronologique ces dates : 395 (partage de l’Empire romain), 476 (fin de l’Empire romain d’Occident), 1960 (indépendance du Sénégal). 1) Calcule le temps entre 395 et 476. 2) Calcule le temps entre 476 et 1960. 3) Pourquoi 476 marque-t-elle la fin de l’Antiquité ?",
+        "corrige_etapes": [
+          "1) $476 - 395 = 81$ ans.",
+          "2) $1960 - 476 = 1484$ ans.",
+          "3) Parce que le dernier empereur d’Occident est déposé : l’Empire romain d’Occident disparaît et laisse place à des royaumes, ce qui ouvre le Moyen Âge."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "La durée de l’Empire d’Orient",
+        "enonce": "L’Empire d’Orient dure de 395 à 1453. 1) Combien d’années dure-t-il ? 2) Combien de temps survit-il à l’Empire d’Occident ? 3) Pourquoi appelle-t-on cet empire « byzantin » ?",
+        "corrige_etapes": [
+          "1) $1453 - 395 = 1058$ ans.",
+          "2) $1453 - 476 = 977$ ans de plus que l’Occident.",
+          "3) Son nom vient de Byzance, l’ancien nom de Constantinople, sa capitale."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : la fin de l’Empire romain d’Occident",
+        "enonce": "Sujet : a) Que se passe-t-il en 395 ? b) Cite trois peuples qui entrent dans l’Empire. c) Que fondent les Vandales et où ? d) Que se passe-t-il en 476 et pourquoi cette date est-elle importante ?",
+        "corrige_etapes": [
+          "a) L’Empire est partagé en Empire d’Occident et Empire d’Orient.",
+          "b) Par exemple les Wisigoths, les Francs, les Huns ou les Vandales.",
+          "c) Un royaume en Afrique du Nord, avec Carthage pour capitale, à partir de 439.",
+          "d) Le dernier empereur d’Occident est déposé : c’est la fin de l’Antiquité et le début du Moyen Âge."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "L’Empire est partagé en :",
+        "options": [
+          "395",
+          "27 av. J.-C.",
+          "1960",
+          "212"
+        ],
+        "correctIndex": 0,
+        "explanation": "À la mort de Théodose."
+      },
+      {
+        "question": "La capitale de l’Empire d’Orient est :",
+        "options": [
+          "Constantinople",
+          "Carthage",
+          "Athènes",
+          "Alexandrie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle est sur le Bosphore."
+      },
+      {
+        "question": "L’Empire d’Occident disparaît en :",
+        "options": [
+          "476",
+          "395",
+          "1453",
+          "313"
+        ],
+        "correctIndex": 0,
+        "explanation": "Fin de l’Antiquité."
+      },
+      {
+        "question": "L’Empire d’Orient dure jusqu’en :",
+        "options": [
+          "1453",
+          "476",
+          "1960",
+          "395"
+        ],
+        "correctIndex": 0,
+        "explanation": "Prise de Constantinople."
+      },
+      {
+        "question": "Les Huns sont :",
+        "options": [
+          "des cavaliers venus d’Asie centrale",
+          "des marins phéniciens",
+          "des Égyptiens",
+          "des Grecs"
+        ],
+        "correctIndex": 0,
+        "explanation": "Attila est leur chef."
+      },
+      {
+        "question": "Les Vandales fondent un royaume à :",
+        "options": [
+          "Carthage",
+          "Athènes",
+          "Babylone",
+          "Axoum"
+        ],
+        "correctIndex": 0,
+        "explanation": "En Afrique du Nord, à partir de 439."
+      },
+      {
+        "question": "Les Wisigoths pillent Rome en :",
+        "options": [
+          "410",
+          "27 av. J.-C.",
+          "1960",
+          "212"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un choc pour les Romains."
+      },
+      {
+        "question": "Les Francs s’installent en :",
+        "options": [
+          "Gaule",
+          "Égypte",
+          "Inde",
+          "Arabie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Future France."
+      },
+      {
+        "question": "Après 476 commence :",
+        "options": [
+          "le Moyen Âge",
+          "la Préhistoire",
+          "l’Antiquité",
+          "le XXe siècle"
+        ],
+        "correctIndex": 0,
+        "explanation": "Selon le découpage des historiens."
+      },
+      {
+        "question": "Le latin devient :",
+        "options": [
+          "le français, l’italien, l’espagnol",
+          "le wolof",
+          "le chinois",
+          "le grec ancien"
+        ],
+        "correctIndex": 0,
+        "explanation": "Langues romanes."
+      },
+      {
+        "question": "Un empire d’Afrique de l’Ouest riche en or et en sel est :",
+        "options": [
+          "le Ghana (Wagadou)",
+          "Rome",
+          "Carthage",
+          "Axoum"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il commerce à travers le Sahara."
+      }
+    ],
+    "fiche_memo": [
+      "395 : l’Empire est partagé en Occident (Rome, Ravenne) et Orient (Constantinople).",
+      "Grandes invasions : Wisigoths, Francs, Huns, Vandales.",
+      "439 : les Vandales prennent Carthage et fondent un royaume.",
+      "476 : fin de l’Empire d’Occident, fin de l’Antiquité, début du Moyen Âge.",
+      "L’Empire d’Orient (byzantin) dure jusqu’en 1453.",
+      "Héritage : latin, droit romain, christianisme."
+    ],
+    "lexique": [
+      {
+        "terme": "Invasion",
+        "definition": "Entrée de peuples étrangers dans un territoire."
+      },
+      {
+        "terme": "Migration",
+        "definition": "Déplacement d’un peuple vers d’autres terres."
+      },
+      {
+        "terme": "Occident",
+        "definition": "Partie ouest de l’Empire romain."
+      },
+      {
+        "terme": "Orient",
+        "definition": "Partie est de l’Empire romain."
+      },
+      {
+        "terme": "Byzantin",
+        "definition": "Qui concerne l’Empire d’Orient et Constantinople."
+      },
+      {
+        "terme": "Antiquité",
+        "definition": "Période de l’écriture à 476 apr. J.-C."
+      },
+      {
+        "terme": "Moyen Âge",
+        "definition": "Période qui commence après 476."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Date",
+        "front": "Que se passe-t-il en 395 ?",
+        "back": "L’Empire romain est partagé en deux."
+      },
+      {
+        "tag": "Date",
+        "front": "Que se passe-t-il en 476 ?",
+        "back": "L’Empire d’Occident disparaît : fin de l’Antiquité."
+      },
+      {
+        "tag": "Date",
+        "front": "Que se passe-t-il en 1453 ?",
+        "back": "Constantinople tombe : fin de l’Empire d’Orient."
+      },
+      {
+        "tag": "Lieu",
+        "front": "Quelle ville prennent les Vandales en 439 ?",
+        "back": "Carthage."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que l’Empire byzantin ?",
+        "back": "L’Empire d’Orient, dont la capitale est Constantinople."
+      },
+      {
+        "tag": "Héritage",
+        "front": "Que reste-t-il de Rome ?",
+        "back": "Le latin, le droit romain et le christianisme."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 4 : Les civilisations antiques de l’Europe",
+    "resume_court": "Comprendre pourquoi l’Empire romain est partagé en 395, comment l’Occident disparaît en 476 sous les coups des grandes invasions tandis que l’Orient survit jusqu’en 1453, quel rôle jouent les Vandales en Afrique du Nord, et ce que cette date de 476 marque dans la chronologie.",
+    "schemas": [
+      {
+        "id": "6h-21-invasions",
+        "titre": "Du partage de l’Empire à la chute de l’Occident",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Frise de la fin de l’Empire romain : partage en 395 entre Empire d’Occident et Empire d’Orient, chute de l’Empire d’Occident en 476, survie de l’Empire d’Orient jusqu’en 1453 ; en dessous, les peuples Wisigoths, Francs, Huns, Vandales et les royaumes qui en naissent\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">De l’Empire romain aux royaumes : 395 – 476</text>\n  <line x1=\"30\" y1=\"92\" x2=\"690\" y2=\"92\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <line x1=\"90\" y1=\"84\" x2=\"90\" y2=\"100\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"90\" y=\"74\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">395</text><text x=\"90\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">partage de l’Empire</text>\n  <line x1=\"260\" y1=\"84\" x2=\"260\" y2=\"100\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"260\" y=\"74\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">410</text><text x=\"260\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">Rome pillée</text><text x=\"260\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">par les Wisigoths</text>\n  <line x1=\"410\" y1=\"84\" x2=\"410\" y2=\"100\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"410\" y=\"74\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">439</text><text x=\"410\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">Vandales à Carthage</text>\n  <line x1=\"540\" y1=\"84\" x2=\"540\" y2=\"100\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"540\" y=\"74\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">476</text><text x=\"540\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">chute de l’Occident</text><text x=\"540\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">fin de l’Antiquité</text>\n  <line x1=\"670\" y1=\"84\" x2=\"670\" y2=\"100\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"670\" y=\"74\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1453</text><text x=\"670\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">chute de</text><text x=\"670\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">Constantinople</text>\n  <rect x=\"20\" y=\"160\" width=\"215\" height=\"140\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"127\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Empire d’Occident</text><text x=\"127\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">capitale : Rome puis Ravenne</text><text x=\"127\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">envahi par des peuples</text><text x=\"127\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Wisigoths, Francs, Huns</text><text x=\"127\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Vandales</text><text x=\"127\" y=\"282\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">disparaît en 476</text>\n  <rect x=\"253\" y=\"160\" width=\"215\" height=\"140\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Empire d’Orient</text><text x=\"360\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">capitale : Constantinople</text><text x=\"360\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Empire byzantin</text><text x=\"360\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">grec et chrétien</text><text x=\"360\" y=\"282\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">dure jusqu’en 1453</text>\n  <rect x=\"486\" y=\"160\" width=\"214\" height=\"140\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"593\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Nouveaux royaumes</text><text x=\"593\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Francs en Gaule</text><text x=\"593\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Wisigoths en Espagne</text><text x=\"593\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Vandales en Afrique du Nord</text><text x=\"593\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">héritage : latin,</text><text x=\"593\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">christianisme</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "395 : l’Empire est partagé en Occident et Orient."
+          },
+          {
+            "num": 2,
+            "label": "476 : l’Empire d’Occident disparaît ; 1453 : chute de Constantinople."
+          },
+          {
+            "num": 3,
+            "label": "Des royaumes germaniques remplacent l’Empire en Occident."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6eme-hist-22-expose-methodologie",
+    "niveau": "6eme",
+    "serie": "Tronc Commun",
+    "matiere": "histoire",
+    "numero_chapitre": 22,
+    "titre_chapitre": "Exposé sur des thèmes choisis (activité complémentaire)",
+    "duree_heures": 3,
+    "objectifs_pedagogiques": [
+      "Choisir et délimiter un sujet d’exposé.",
+      "Construire un plan avec introduction, deux parties et conclusion.",
+      "Préparer des supports visuels et citer ses sources.",
+      "S’entraîner à parler avec des mots-clés."
+    ],
+    "prerequis": [
+      "Connaître la méthode d’étude d’un document.",
+      "Avoir étudié plusieurs civilisations antiques."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Un exposé de 6ème dure environ :",
+        "options": [
+          "5 à 8 minutes",
+          "2 heures",
+          "10 secondes",
+          "une journée"
+        ],
+        "correctIndex": 0,
+        "explanation": "Assez long pour développer, assez court pour rester vivant."
+      },
+      {
+        "question": "À la fin d’un exposé, on :",
+        "options": [
+          "répond aux questions et cite ses sources",
+          "part sans rien dire",
+          "recommence",
+          "efface le tableau"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il faut aussi montrer son travail de recherche."
+      },
+      {
+        "question": "Sur une fiche d’exposé, il vaut mieux noter :",
+        "options": [
+          "des mots-clés",
+          "tout le texte",
+          "rien",
+          "des dessins seulement"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pour ne pas lire sa fiche."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Préparer et réussir son exposé oral",
+        "introduction": [
+          "En fin d’année de 6ème, l’**exposé** permet de réinvestir tout ce que tu as appris : par exemple sur les mégalithes du Sénégal, les pyramides d’Égypte, Méroé, Carthage, les Jeux olympiques ou les villes romaines. Il demande de la méthode, comme une enquête d’historien."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Choisir un sujet et chercher des sources",
+            "contenu": [
+              "La première étape est de **choisir un sujet précis**. « La Grèce » est trop vaste ; « Les Jeux olympiques dans la Grèce antique » est bien délimité. Un bon sujet se situe dans l’espace (où ?) et dans le temps (quand ?), et on peut y répondre en cinq à huit minutes. On peut choisir un thème proche de chez soi : les cercles de pierres de **Sine Ngayène** et de **Wanar**, inscrits à l’UNESCO avec ceux de Gambie, ou l’île de **Gorée**, que l’on peut visiter depuis Dakar.",
+              "La deuxième étape est de **chercher des informations fiables**. On consulte le manuel, des livres de la bibliothèque, des sites de musées ou d’institutions reconnues, et on interroge des personnes compétentes, comme un professeur, un conservateur ou un ancien du village. On évite de recopier un texte trouvé sur internet sans le comprendre. Un bon réflexe consiste à se poser trois questions sur chaque source : qui l’a écrite, quand, et dans quel but ? Un manuel scolaire, un livre d’historien ou un site de musée sont plus sûrs qu’un message partagé sur un réseau social, dont on ignore l’auteur. À chaque fois, on note le titre du livre ou l’adresse du site, l’auteur et la date : ce sont les **sources**, que l’on citera à la fin. Comme pour l’étude d’un document, on croise plusieurs sources pour vérifier qu’elles disent la même chose."
+            ],
+            "attention": "Méthode et pièges fréquents : ne lis pas ta fiche mot à mot, regarde ton public. Ne copie pas un texte tel quel : reformule avec tes mots. Vérifie chaque date et chaque nom, et distingue ce qui est prouvé de ce qui relève de la légende.",
+            "tableau": {
+              "titre": "Du sujet trop vaste au sujet précis",
+              "headers": [
+                "Sujet trop vaste",
+                "Sujet précis"
+              ],
+              "rows": [
+                [
+                  "La Grèce",
+                  "Les Jeux olympiques dans la Grèce antique"
+                ],
+                [
+                  "L’Égypte",
+                  "La momification et la vie après la mort"
+                ],
+                [
+                  "Le Sénégal ancien",
+                  "Les cercles mégalithiques de Sine Ngayène et de Wanar"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Construire le plan et les supports",
+            "contenu": [
+              "Un bon exposé de 6ème dure environ **5 à 8 minutes** et suit un plan clair. L’**introduction** présente le sujet, le situe (où ? quand ?) et annonce les deux parties. Les **deux parties** développent le sujet avec des exemples datés et des documents. La **conclusion** résume l’essentiel en quelques phrases. Pour un exposé de huit minutes, on peut prévoir une minute d’introduction, trois minutes pour chaque partie et une minute de conclusion.",
+              "On prépare aussi des **supports visuels** : une **carte** pour situer le lieu, une **frise chronologique** pour placer les dates, des images avec une légende, et peut-être un petit objet ou une maquette. Ces supports doivent être lisibles de loin : peu de texte, de gros caractères, des couleurs contrastées. Chaque support se présente à voix haute : on montre l’endroit sur la carte, on désigne la date sur la frise, on lit la légende de l’image. Avant le jour J, il faut s’entraîner chez soi, devant un miroir ou devant sa famille, en chronométrant : on découvre ainsi les passages trop longs et les mots difficiles à prononcer, comme les noms de lieux anciens. Sur la fiche personnelle, on écrit seulement des **mots-clés** et des dates, jamais des phrases entières, pour pouvoir parler librement."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6h-22-expose"
+        ]
+      },
+      {
+        "titre": "Exemple de plan et critères d’évaluation",
+        "introduction": [
+          "Prenons un exemple pour voir comment s’organise concrètement un exposé complet, puis voyons ce que le professeur évalue."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Un exposé sur les mégalithes de Sine Ngayène et de Wanar",
+            "contenu": [
+              "**Introduction** : présenter les cercles de pierres du Sénégal, situés dans la région de Kaolack et de Kaffrine, et dire qu’ils ont été érigés il y a plus d’un millénaire. **Première partie** : décrire les sites, les pierres dressées, leur nombre et leur disposition en cercles, avec une carte et des photographies. **Deuxième partie** : expliquer à quoi ils servaient, probablement à des tombes ou à des cérémonies, et comment on les a étudiés, grâce aux fouilles et à l’archéologie. **Conclusion** : résumer, dire pourquoi ces sites sont protégés par l’UNESCO et pourquoi il faut les préserver.",
+              "On termine en répondant calmement aux questions de la classe. Si on ne connaît pas la réponse, on le dit honnêtement et on propose de chercher. On cite enfin ses sources : livre, site, personne interrogée."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Répartir le temps de parole",
+                "enonce": "Un exposé dure 8 minutes : 1 minute d’introduction, 1 minute de conclusion et deux parties égales. Combien de minutes par partie ?",
+                "etapes": [
+                  "On retire l’introduction et la conclusion : $8 - 1 - 1 = 6$.",
+                  "On partage entre deux parties : $6 \\div 2 = 3$."
+                ],
+                "conclusion": "Chaque partie dure 3 minutes."
+              }
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Les critères d’évaluation",
+            "contenu": [
+              "Le professeur évalue plusieurs choses : le **contenu** (les informations sont-elles exactes et précises ?), le **plan** (est-il clair, avec introduction et conclusion ?), les **supports** (la carte et la frise sont-elles utiles ?), l’**oral** (voix audible, regard vers le public, mots-clés plutôt que lecture) et le respect du **temps**. On évalue aussi les **sources** citées et la qualité des réponses aux questions. Un exposé réussi montre autant le travail de recherche que le résultat.",
+              "Quand l’exposé est préparé en groupe, chacun doit parler et connaître l’ensemble du sujet. Le travail en équipe apprend à partager les tâches, à écouter les autres et à respecter le temps de parole. Après la présentation, on peut s’auto-évaluer : qu’est-ce qui a bien marché, que faut-il améliorer la prochaine fois ?"
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Un plan en deux parties",
+        "enonce": "Propose un plan en 2 parties pour un exposé intitulé « Les Jeux olympiques dans la Grèce antique ».",
+        "corrige_etapes": [
+          "Introduction : situer Olympie en Grèce et annoncer le sujet (des Jeux tous les quatre ans, en l’honneur de Zeus).",
+          "Partie 1 : l’origine, le lieu et l’organisation des Jeux (la trêve sacrée, les athlètes). Partie 2 : les épreuves, les vainqueurs et l’héritage jusqu’aux Jeux modernes.",
+          "Conclusion : résumer l’importance des Jeux dans la vie religieuse et sportive des Grecs."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Deux supports visuels",
+        "enonce": "Pour un exposé sur « L’Égypte pharaonique », quels deux supports visuels choisirais-tu ?",
+        "corrige_etapes": [
+          "Une carte de l’Égypte, avec le Nil, les pyramides de Gizeh et Thèbes, pour situer le lieu.",
+          "Une frise chronologique avec l’Ancien, le Moyen et le Nouvel Empire.",
+          "On peut ajouter une photographie légendée d’une pyramide ou d’un papyrus."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Mots-clés plutôt que phrases",
+        "enonce": "Pourquoi vaut-il mieux noter des mots-clés sur sa fiche plutôt que des phrases entières ?",
+        "corrige_etapes": [
+          "Avec des mots-clés, on doit reformuler avec ses mots : on parle naturellement.",
+          "On regarde le public au lieu de lire, ce qui rend l’exposé plus vivant.",
+          "En cas de trou de mémoire, un mot suffit pour retrouver l’idée, alors qu’une phrase longue fait perdre le fil."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Sine Ngayène et Wanar",
+        "enonce": "Tu prépares un exposé de 5 à 8 minutes sur les cercles mégalithiques de Sine Ngayène et de Wanar, au Sénégal. 1) Propose un plan en deux parties avec une introduction et une conclusion. 2) Cite deux supports visuels à préparer. 3) Où peux-tu trouver des informations fiables ? Cite deux sources.",
+        "corrige_etapes": [
+          "1) Introduction : situer les sites dans le Sénégal, région de Kaolack et de Kaffrine. Partie 1 : description des cercles de pierres. Partie 2 : leur rôle probable (tombes, cérémonies) et leur protection par l’UNESCO. Conclusion : l’importance de préserver ces sites.",
+          "2) Une carte du Sénégal avec les deux sites et des photographies légendées des cercles (ou un schéma d’un cercle).",
+          "3) Le manuel d’histoire et des sites officiels (l’UNESCO, le ministère de la Culture), ou une personne compétente comme un professeur ou un guide de site."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Le temps de parole",
+        "enonce": "Un exposé dure 6 minutes. Il comprend 45 secondes d’introduction, 45 secondes de conclusion et trois parties égales. 1) Combien de secondes dure l’exposé au total ? 2) Combien de secondes pour chacune des trois parties ? 3) Convertis en minutes et secondes.",
+        "corrige_etapes": [
+          "1) $6 \\times 60 = 360$ secondes.",
+          "2) Introduction et conclusion : $45 + 45 = 90$ secondes ; il reste $360 - 90 = 270$ secondes, soit $270 \\div 3 = 90$ secondes par partie.",
+          "3) 90 secondes valent 1 minute 30 secondes pour chaque partie."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet : préparer un exposé",
+        "enonce": "Sujet : tu dois présenter un exposé de 6 à 8 minutes sur Carthage. a) Formule un titre précis. b) Donne un plan en deux parties. c) Cite deux supports visuels et deux sources. d) Donne deux conseils pour bien présenter à l’oral.",
+        "corrige_etapes": [
+          "a) Par exemple : « Carthage, cité marchande et rivale de Rome ».",
+          "b) Partie 1 : la fondation et la puissance de Carthage (port, commerce, suffètes). Partie 2 : les guerres puniques et la destruction de la ville en 146 av. J.-C. Avec une introduction et une conclusion.",
+          "c) Supports : une carte de la Méditerranée et une frise de 814 à 146 av. J.-C. Sources : le manuel d’histoire et un site de musée ou un livre de la bibliothèque.",
+          "d) Parler avec des mots-clés en regardant le public, avec une voix claire, et respecter le temps prévu."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Un exposé de 6ème dure environ :",
+        "options": [
+          "5 à 8 minutes",
+          "1 heure",
+          "30 secondes",
+          "3 heures"
+        ],
+        "correctIndex": 0,
+        "explanation": "Durée raisonnable."
+      },
+      {
+        "question": "Le plan d’un exposé comprend :",
+        "options": [
+          "introduction, deux parties, conclusion",
+          "seulement un titre",
+          "une image",
+          "un jeu"
+        ],
+        "correctIndex": 0,
+        "explanation": "Plan simple et clair."
+      },
+      {
+        "question": "L’introduction sert à :",
+        "options": [
+          "présenter et situer le sujet",
+          "terminer",
+          "remercier",
+          "poser des devoirs"
+        ],
+        "correctIndex": 0,
+        "explanation": "On dit où et quand."
+      },
+      {
+        "question": "La conclusion sert à :",
+        "options": [
+          "résumer l’essentiel",
+          "commencer",
+          "changer de sujet",
+          "ne rien dire"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle reprend les idées principales."
+      },
+      {
+        "question": "Une carte sert à :",
+        "options": [
+          "situer les lieux",
+          "compter les années",
+          "cuisiner",
+          "chanter"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle montre où se passent les faits."
+      },
+      {
+        "question": "Une frise sert à :",
+        "options": [
+          "placer les dates dans l’ordre",
+          "dessiner un animal",
+          "faire de la musique",
+          "peindre un mur"
+        ],
+        "correctIndex": 0,
+        "explanation": "Repères chronologiques."
+      },
+      {
+        "question": "Sur sa fiche, on note :",
+        "options": [
+          "des mots-clés",
+          "tout le texte",
+          "rien",
+          "des devinettes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pour parler librement."
+      },
+      {
+        "question": "Les sources fiables sont :",
+        "options": [
+          "le manuel, les livres, les sites de musées",
+          "les rumeurs",
+          "les images sans origine",
+          "les devinettes"
+        ],
+        "correctIndex": 0,
+        "explanation": "On les cite à la fin."
+      },
+      {
+        "question": "Pendant l’exposé, il faut :",
+        "options": [
+          "regarder le public",
+          "tourner le dos",
+          "murmurer",
+          "lire sans lever la tête"
+        ],
+        "correctIndex": 0,
+        "explanation": "Voix claire et regard."
+      },
+      {
+        "question": "Les cercles mégalithiques de Sine Ngayène et de Wanar sont :",
+        "options": [
+          "au Sénégal",
+          "en Grèce",
+          "à Rome",
+          "en Chine"
+        ],
+        "correctIndex": 0,
+        "explanation": "Protégés par l’UNESCO."
+      },
+      {
+        "question": "Si on ne connaît pas la réponse à une question :",
+        "options": [
+          "on le dit honnêtement",
+          "on invente",
+          "on s’enfuit",
+          "on se fâche"
+        ],
+        "correctIndex": 0,
+        "explanation": "On propose de chercher."
+      }
+    ],
+    "fiche_memo": [
+      "Exposé de 5 à 8 minutes : sujet précis (où ? quand ?).",
+      "Chercher des sources fiables et les noter pour les citer.",
+      "Plan : introduction, deux parties illustrées, conclusion.",
+      "Supports : carte, frise, images légendées.",
+      "Fiche avec mots-clés, voix claire, regard vers le public.",
+      "Répondre calmement aux questions et citer ses sources."
+    ],
+    "lexique": [
+      {
+        "terme": "Exposé",
+        "definition": "Présentation orale préparée sur un sujet."
+      },
+      {
+        "terme": "Source",
+        "definition": "Livre, site ou personne qui fournit une information."
+      },
+      {
+        "terme": "Plan",
+        "definition": "Organisation des idées en parties."
+      },
+      {
+        "terme": "Mots-clés",
+        "definition": "Mots importants qui rappellent les idées."
+      },
+      {
+        "terme": "Frise chronologique",
+        "definition": "Ligne qui place des événements dans l’ordre du temps."
+      },
+      {
+        "terme": "Légende",
+        "definition": "Texte qui explique une image ou une carte."
+      },
+      {
+        "terme": "Mégalithe",
+        "definition": "Grande pierre dressée par les hommes anciens."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Méthode",
+        "front": "Combien dure un exposé de 6ème ?",
+        "back": "Environ 5 à 8 minutes."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Quel plan suivre ?",
+        "back": "Introduction, deux parties, conclusion."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Que note-t-on sur la fiche ?",
+        "back": "Des mots-clés, pas des phrases entières."
+      },
+      {
+        "tag": "Liste",
+        "front": "Quels supports visuels préparer ?",
+        "back": "Une carte, une frise et des images légendées."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Que fait-on à la fin ?",
+        "back": "On répond aux questions et on cite ses sources."
+      },
+      {
+        "tag": "Exemple",
+        "front": "Cite un sujet d’exposé sur le Sénégal ancien.",
+        "back": "Les cercles de pierres de Sine Ngayène et de Wanar."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 4 : Les civilisations antiques de l’Europe",
+    "resume_court": "Apprendre à préparer et à présenter un exposé oral de 5 à 8 minutes : choisir un sujet précis (mégalithes du Sénégal, pyramides, Méroé, Carthage, Jeux olympiques), chercher des sources fiables, construire un plan, illustrer avec une carte et une frise, parler avec des mots-clés.",
+    "schemas": [
+      {
+        "id": "6h-22-expose",
+        "titre": "Les cinq étapes d’un exposé",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Les étapes pour réussir un exposé en histoire : choisir le sujet, chercher des sources fiables, construire le plan avec introduction, deux parties et conclusion, préparer carte et frise, s’entraîner à l’oral avec des mots-clés ; durée de 5 à 8 minutes réparties entre les parties\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Réussir son exposé en cinq étapes</text>\n  <rect x=\"14\" y=\"40\" width=\"130\" height=\"82\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"79\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">1. Choisir</text><text x=\"79\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">un sujet précis</text><text x=\"79\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">où ? quand ?</text>\n  <line x1=\"146\" y1=\"82\" x2=\"146\" y2=\"82\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"146,74 160,82 146,90\" fill=\"#0F172A\"/>\n  <rect x=\"162\" y=\"40\" width=\"130\" height=\"82\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"227\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">2. Chercher</text><text x=\"227\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">sources fiables</text><text x=\"227\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">noter les titres</text>\n  <line x1=\"294\" y1=\"82\" x2=\"294\" y2=\"82\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"294,74 308,82 294,90\" fill=\"#0F172A\"/>\n  <rect x=\"310\" y=\"40\" width=\"130\" height=\"82\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"375\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">3. Planifier</text><text x=\"375\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">introduction</text><text x=\"375\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">2 parties, conclusion</text>\n  <line x1=\"442\" y1=\"82\" x2=\"442\" y2=\"82\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"442,74 456,82 442,90\" fill=\"#0F172A\"/>\n  <rect x=\"458\" y=\"40\" width=\"118\" height=\"82\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"517\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">4. Illustrer</text><text x=\"517\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">carte, frise,</text><text x=\"517\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">images légendées</text>\n  <line x1=\"578\" y1=\"82\" x2=\"578\" y2=\"82\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"578,74 592,82 578,90\" fill=\"#0F172A\"/>\n  <rect x=\"594\" y=\"40\" width=\"112\" height=\"82\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"650\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">5. Présenter</text><text x=\"650\" y=\"82\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">mots-clés</text><text x=\"650\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">voix claire</text>\n  <text x=\"360\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Répartition d’un exposé de 8 minutes</text>\n  <rect x=\"40\" y=\"168\" width=\"60\" height=\"34\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"70\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">1 min</text>\n  <rect x=\"100\" y=\"168\" width=\"230\" height=\"34\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"215\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">partie 1 : 3 min</text>\n  <rect x=\"330\" y=\"168\" width=\"230\" height=\"34\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"445\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">partie 2 : 3 min</text>\n  <rect x=\"560\" y=\"168\" width=\"80\" height=\"34\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"600\" y=\"190\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">1 min</text>\n  <text x=\"70\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">introduction</text><text x=\"600\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">conclusion</text>\n  <rect x=\"40\" y=\"236\" width=\"640\" height=\"70\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Sources : manuel, livre de bibliothèque, site de musée, témoignage d’un ancien</text><text x=\"360\" y=\"276\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">toujours citer les sources à la fin</text><text x=\"360\" y=\"294\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">répondre calmement aux questions de la classe</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Choisir un sujet précis, puis chercher des sources fiables."
+          },
+          {
+            "num": 2,
+            "label": "Plan : introduction, deux parties, conclusion ; 5 à 8 minutes."
+          },
+          {
+            "num": 3,
+            "label": "Supports : carte, frise, images légendées ; fiche avec mots-clés."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "6eme-svt-01-les-composantes-de-l-environnement",
     "niveau": "6eme",
     "serie": "Tronc Commun",

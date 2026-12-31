@@ -1,0 +1,447 @@
+{
+  "id": "6eme-hist-21-grandes-invasions",
+  "niveau": "6eme",
+  "serie": "Tronc Commun",
+  "matiere": "histoire",
+  "numero_chapitre": 21,
+  "titre_chapitre": "Conclusion : les grandes invasions en Europe et en Afrique",
+  "duree_heures": 3,
+  "objectifs_pedagogiques": [
+    "Expliquer le partage de l’Empire en 395.",
+    "Citer des peuples envahisseurs et leurs royaumes.",
+    "Situer la fin de l’Antiquité en 476.",
+    "Dire ce qui subsiste de l’héritage romain."
+  ],
+  "prerequis": [
+    "Connaître l’Empire romain et le christianisme.",
+    "Savoir calculer des durées en années."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "La chute de l’Empire romain d’Occident date de :",
+      "options": [
+        "476",
+        "27 av. J.-C.",
+        "1960",
+        "313"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le dernier empereur est déposé."
+    },
+    {
+      "question": "Constantinople était la capitale de :",
+      "options": [
+        "l’Empire romain d’Orient",
+        "l’Empire d’Occident",
+        "Carthage",
+        "l’Égypte pharaonique"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle tombe en 1453."
+    },
+    {
+      "question": "Les Vandales fondent un royaume en :",
+      "options": [
+        "Afrique du Nord",
+        "Chine",
+        "Amérique",
+        "Inde"
+      ],
+      "correctIndex": 0,
+      "explanation": "Leur capitale est Carthage."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Le partage de l’Empire et la chute de l’Occident",
+      "introduction": [
+        "À partir du IIIe siècle, l’Empire romain traverse des crises : guerres civiles, impôts lourds, frontières menacées. Au IVe et au Ve siècle, des peuples venus du nord et de l’est entrent dans l’Empire : ce sont les **grandes invasions**, ou grandes migrations."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Le partage de 395",
+          "contenu": [
+            "L’Empire est devenu trop grand pour être gouverné par un seul homme. En **395**, à la mort de l’empereur Théodose, il est divisé entre ses deux fils en deux parties : l’**Empire romain d’Occident**, avec pour capitale Rome puis Ravenne, et l’**Empire romain d’Orient**, avec pour capitale **Constantinople**, fondée par Constantin sur le Bosphore. L’Occident parle latin ; l’Orient, plus riche et plus peuplé, parle surtout grec.",
+            "Cette division n’est pas une rupture voulue : les deux empires restent liés par la religion chrétienne et par le souvenir de Rome. Mais avec le temps, leurs destins se séparent. L’Orient, protégé par de grandes murailles et par une administration solide, résiste mieux aux attaques. L’Occident, plus pauvre et plus ouvert aux invasions, s’affaiblit.",
+            "Pour une frise chronologique, il est utile de retenir quelques repères : 395 (partage), 476 (chute de l’Occident), 1453 (chute de Constantinople). Entre 395 et 476, il s’écoule moins d’un siècle, alors que l’Orient dure encore près de mille ans."
+          ],
+          "attention": "Méthode et pièges fréquents : ne dis pas que « Rome tombe » sans préciser « l’Empire d’Occident ». L’Empire d’Orient continue. Pour les durées après J.-C., on soustrait la date la plus ancienne de la plus récente : $476 - 395 = 81$.",
+          "tableau": {
+            "titre": "Les deux Empires après 395",
+            "headers": [
+              "Critère",
+              "Empire d’Occident",
+              "Empire d’Orient"
+            ],
+            "rows": [
+              [
+                "Capitale",
+                "Rome puis Ravenne",
+                "Constantinople"
+              ],
+              [
+                "Langue dominante",
+                "latin",
+                "grec"
+              ],
+              [
+                "Sort",
+                "disparaît en 476",
+                "dure jusqu’en 1453 (Empire byzantin)"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les peuples envahisseurs et 476",
+          "contenu": [
+            "Les peuples dits « barbares » par les Romains, c’est-à-dire étrangers à l’Empire, sont d’abord des voisins avec lesquels on commerce, ou des soldats engagés dans l’armée. Poussés par la faim, par des conflits et par l’arrivée des **Huns**, cavaliers venus d’Asie centrale, ils franchissent les frontières. Les **Wisigoths** pillent Rome en 410, les **Francs** s’installent en Gaule, les **Vandales** traversent l’Espagne. Les Huns, conduits par Attila, attaquent la Gaule et l’Italie au milieu du Ve siècle. Il ne s’agit pas seulement de guerres : des familles entières se déplacent avec leurs troupeaux, cherchent des terres et souvent s’installent peu à peu. Beaucoup de ces peuples admirent Rome, adoptent son droit et sa religion chrétienne, et certains de leurs chefs deviennent même généraux de l’armée romaine. Les historiens parlent donc aujourd’hui de « migrations » autant que d’« invasions ».",
+            "Les Vandales passent en Afrique du Nord, dirigés par leur roi Genséric. En **439**, ils s’emparent de **Carthage** et y fondent un royaume. L’Afrique romaine, grenier à blé de Rome, est donc perdue pour l’Empire d’Occident, ce qui l’affaiblit davantage. Ce royaume vandale dure jusqu’en 534, quand l’Empire d’Orient le reconquiert. Calculons sa durée : $534 - 439 = 95$ ans. Cet épisode rappelle que la Méditerranée relie les trois continents : comme les marchands de Dakar d’aujourd’hui, les peuples d’alors voyagent par mer et par terre bien plus qu’on ne le croit.",
+            "En **476**, le chef germain Odoacre dépose le dernier empereur d’Occident, un jeune homme nommé Romulus Augustule. Il n’en nomme pas d’autre. Les historiens retiennent cette date pour marquer la **fin de l’Antiquité** et le début du **Moyen Âge**."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "6h-21-invasions"
+      ]
+    },
+    {
+      "titre": "Un monde méditerranéen transformé",
+      "introduction": [
+        "La chute de l’Empire d’Occident ne signifie pas que tout disparaît : des royaumes nouveaux se forment et l’héritage de Rome continue."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Les royaumes et l’Empire byzantin",
+          "contenu": [
+            "L’autorité de Rome est remplacée en Occident par des **royaumes germaniques** : les **Francs** en Gaule, les **Wisigoths** en Espagne, les **Vandales** en Afrique du Nord, les **Ostrogoths** en Italie. Leurs rois s’appuient souvent sur l’administration romaine et sur l’Église, et adoptent peu à peu le christianisme.",
+            "L’**Empire romain d’Orient**, appelé aussi **Empire byzantin**, garde Constantinople comme capitale. Il survit pendant **près de mille ans**, jusqu’à la prise de la ville par les Ottomans en **1453**. Sous l’empereur Justinien, au VIe siècle, il reconquiert même une partie de l’Occident, dont l’Afrique du Nord vandale."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Ce qui reste de Rome, et l’Afrique de l’Ouest",
+          "contenu": [
+            "Plusieurs héritages romains survivent : le **latin**, qui se transforme en français, en italien et en espagnol, le **droit romain**, les routes et les villes, et surtout le **christianisme**, qui reste solidement implanté. Beaucoup de mots du français que nous parlons au Sénégal viennent donc du latin.",
+            "Pendant que l’Occident se transforme, d’autres régions du monde connaissent leur propre histoire. En Afrique de l’Ouest, au Moyen Âge, l’**empire du Ghana**, ou Wagadou, devient riche grâce au commerce de l’or et du sel à travers le Sahara, comme on l’a vu dans le chapitre sur les relations entre l’Afrique du Nord et le sud du Sahara. L’histoire du monde ne s’arrête donc pas en Europe : elle se poursuit partout, avec des rythmes différents."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Placer les dates sur une frise",
+              "enonce": "Calcule le temps entre 476 et 1960, année de l’indépendance du Sénégal.",
+              "etapes": [
+                "Après J.-C., on soustrait : $1960 - 476 = 1484$.",
+                "Il s’agit d’un peu moins de quinze siècles."
+              ],
+              "conclusion": "Il s’écoule 1 484 ans entre la fin de l’Empire d’Occident et l’indépendance du Sénégal."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Encadrer l’Antiquité",
+      "enonce": "Place ces deux dates charnières qui encadrent l’Antiquité : vers 3 000 av. J.-C. (écriture) et 476 apr. J.-C. (chute de Rome).",
+      "corrige_etapes": [
+        "Vers 3 000 av. J.-C. : l’invention de l’écriture marque la fin de la Préhistoire et le début de l’Antiquité.",
+        "476 apr. J.-C. : la fin de l’Empire romain d’Occident marque la fin de l’Antiquité.",
+        "Entre les deux, l’Antiquité dure environ 3 500 ans."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Deux empires",
+      "enonce": "Les deux parties de l’Empire romain tombent-elles en même temps en 476 ?",
+      "corrige_etapes": [
+        "Non : seul l’Empire d’Occident disparaît en 476.",
+        "L’Empire d’Orient, avec Constantinople, continue.",
+        "Il dure jusqu’en 1453, soit près de mille ans de plus."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "L’Afrique du Nord et les invasions",
+      "enonce": "Pourquoi l’Afrique du Nord est-elle touchée par les grandes invasions ?",
+      "corrige_etapes": [
+        "Les Vandales, après avoir traversé l’Espagne, passent en Afrique du Nord par la mer.",
+        "Ils prennent Carthage en 439 et y fondent un royaume.",
+        "La région, riche en blé et en huile, est un objectif précieux pour les envahisseurs."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Frise et calculs",
+      "enonce": "Place sur une frise chronologique ces dates : 395 (partage de l’Empire romain), 476 (fin de l’Empire romain d’Occident), 1960 (indépendance du Sénégal). 1) Calcule le temps entre 395 et 476. 2) Calcule le temps entre 476 et 1960. 3) Pourquoi 476 marque-t-elle la fin de l’Antiquité ?",
+      "corrige_etapes": [
+        "1) $476 - 395 = 81$ ans.",
+        "2) $1960 - 476 = 1484$ ans.",
+        "3) Parce que le dernier empereur d’Occident est déposé : l’Empire romain d’Occident disparaît et laisse place à des royaumes, ce qui ouvre le Moyen Âge."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "La durée de l’Empire d’Orient",
+      "enonce": "L’Empire d’Orient dure de 395 à 1453. 1) Combien d’années dure-t-il ? 2) Combien de temps survit-il à l’Empire d’Occident ? 3) Pourquoi appelle-t-on cet empire « byzantin » ?",
+      "corrige_etapes": [
+        "1) $1453 - 395 = 1058$ ans.",
+        "2) $1453 - 476 = 977$ ans de plus que l’Occident.",
+        "3) Son nom vient de Byzance, l’ancien nom de Constantinople, sa capitale."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet : la fin de l’Empire romain d’Occident",
+      "enonce": "Sujet : a) Que se passe-t-il en 395 ? b) Cite trois peuples qui entrent dans l’Empire. c) Que fondent les Vandales et où ? d) Que se passe-t-il en 476 et pourquoi cette date est-elle importante ?",
+      "corrige_etapes": [
+        "a) L’Empire est partagé en Empire d’Occident et Empire d’Orient.",
+        "b) Par exemple les Wisigoths, les Francs, les Huns ou les Vandales.",
+        "c) Un royaume en Afrique du Nord, avec Carthage pour capitale, à partir de 439.",
+        "d) Le dernier empereur d’Occident est déposé : c’est la fin de l’Antiquité et le début du Moyen Âge."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "L’Empire est partagé en :",
+      "options": [
+        "395",
+        "27 av. J.-C.",
+        "1960",
+        "212"
+      ],
+      "correctIndex": 0,
+      "explanation": "À la mort de Théodose."
+    },
+    {
+      "question": "La capitale de l’Empire d’Orient est :",
+      "options": [
+        "Constantinople",
+        "Carthage",
+        "Athènes",
+        "Alexandrie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle est sur le Bosphore."
+    },
+    {
+      "question": "L’Empire d’Occident disparaît en :",
+      "options": [
+        "476",
+        "395",
+        "1453",
+        "313"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fin de l’Antiquité."
+    },
+    {
+      "question": "L’Empire d’Orient dure jusqu’en :",
+      "options": [
+        "1453",
+        "476",
+        "1960",
+        "395"
+      ],
+      "correctIndex": 0,
+      "explanation": "Prise de Constantinople."
+    },
+    {
+      "question": "Les Huns sont :",
+      "options": [
+        "des cavaliers venus d’Asie centrale",
+        "des marins phéniciens",
+        "des Égyptiens",
+        "des Grecs"
+      ],
+      "correctIndex": 0,
+      "explanation": "Attila est leur chef."
+    },
+    {
+      "question": "Les Vandales fondent un royaume à :",
+      "options": [
+        "Carthage",
+        "Athènes",
+        "Babylone",
+        "Axoum"
+      ],
+      "correctIndex": 0,
+      "explanation": "En Afrique du Nord, à partir de 439."
+    },
+    {
+      "question": "Les Wisigoths pillent Rome en :",
+      "options": [
+        "410",
+        "27 av. J.-C.",
+        "1960",
+        "212"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un choc pour les Romains."
+    },
+    {
+      "question": "Les Francs s’installent en :",
+      "options": [
+        "Gaule",
+        "Égypte",
+        "Inde",
+        "Arabie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Future France."
+    },
+    {
+      "question": "Après 476 commence :",
+      "options": [
+        "le Moyen Âge",
+        "la Préhistoire",
+        "l’Antiquité",
+        "le XXe siècle"
+      ],
+      "correctIndex": 0,
+      "explanation": "Selon le découpage des historiens."
+    },
+    {
+      "question": "Le latin devient :",
+      "options": [
+        "le français, l’italien, l’espagnol",
+        "le wolof",
+        "le chinois",
+        "le grec ancien"
+      ],
+      "correctIndex": 0,
+      "explanation": "Langues romanes."
+    },
+    {
+      "question": "Un empire d’Afrique de l’Ouest riche en or et en sel est :",
+      "options": [
+        "le Ghana (Wagadou)",
+        "Rome",
+        "Carthage",
+        "Axoum"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il commerce à travers le Sahara."
+    }
+  ],
+  "fiche_memo": [
+    "395 : l’Empire est partagé en Occident (Rome, Ravenne) et Orient (Constantinople).",
+    "Grandes invasions : Wisigoths, Francs, Huns, Vandales.",
+    "439 : les Vandales prennent Carthage et fondent un royaume.",
+    "476 : fin de l’Empire d’Occident, fin de l’Antiquité, début du Moyen Âge.",
+    "L’Empire d’Orient (byzantin) dure jusqu’en 1453.",
+    "Héritage : latin, droit romain, christianisme."
+  ],
+  "lexique": [
+    {
+      "terme": "Invasion",
+      "definition": "Entrée de peuples étrangers dans un territoire."
+    },
+    {
+      "terme": "Migration",
+      "definition": "Déplacement d’un peuple vers d’autres terres."
+    },
+    {
+      "terme": "Occident",
+      "definition": "Partie ouest de l’Empire romain."
+    },
+    {
+      "terme": "Orient",
+      "definition": "Partie est de l’Empire romain."
+    },
+    {
+      "terme": "Byzantin",
+      "definition": "Qui concerne l’Empire d’Orient et Constantinople."
+    },
+    {
+      "terme": "Antiquité",
+      "definition": "Période de l’écriture à 476 apr. J.-C."
+    },
+    {
+      "terme": "Moyen Âge",
+      "definition": "Période qui commence après 476."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Date",
+      "front": "Que se passe-t-il en 395 ?",
+      "back": "L’Empire romain est partagé en deux."
+    },
+    {
+      "tag": "Date",
+      "front": "Que se passe-t-il en 476 ?",
+      "back": "L’Empire d’Occident disparaît : fin de l’Antiquité."
+    },
+    {
+      "tag": "Date",
+      "front": "Que se passe-t-il en 1453 ?",
+      "back": "Constantinople tombe : fin de l’Empire d’Orient."
+    },
+    {
+      "tag": "Lieu",
+      "front": "Quelle ville prennent les Vandales en 439 ?",
+      "back": "Carthage."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que l’Empire byzantin ?",
+      "back": "L’Empire d’Orient, dont la capitale est Constantinople."
+    },
+    {
+      "tag": "Héritage",
+      "front": "Que reste-t-il de Rome ?",
+      "back": "Le latin, le droit romain et le christianisme."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 4 : Les civilisations antiques de l’Europe",
+  "resume_court": "Comprendre pourquoi l’Empire romain est partagé en 395, comment l’Occident disparaît en 476 sous les coups des grandes invasions tandis que l’Orient survit jusqu’en 1453, quel rôle jouent les Vandales en Afrique du Nord, et ce que cette date de 476 marque dans la chronologie.",
+  "schemas": [
+    {
+      "id": "6h-21-invasions",
+      "titre": "Du partage de l’Empire à la chute de l’Occident",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Frise de la fin de l’Empire romain : partage en 395 entre Empire d’Occident et Empire d’Orient, chute de l’Empire d’Occident en 476, survie de l’Empire d’Orient jusqu’en 1453 ; en dessous, les peuples Wisigoths, Francs, Huns, Vandales et les royaumes qui en naissent\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">De l’Empire romain aux royaumes : 395 – 476</text>\n  <line x1=\"30\" y1=\"92\" x2=\"690\" y2=\"92\" stroke=\"#0F172A\" stroke-width=\"3\"/>\n  <line x1=\"90\" y1=\"84\" x2=\"90\" y2=\"100\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"90\" y=\"74\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">395</text><text x=\"90\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">partage de l’Empire</text>\n  <line x1=\"260\" y1=\"84\" x2=\"260\" y2=\"100\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"260\" y=\"74\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">410</text><text x=\"260\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">Rome pillée</text><text x=\"260\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">par les Wisigoths</text>\n  <line x1=\"410\" y1=\"84\" x2=\"410\" y2=\"100\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"410\" y=\"74\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">439</text><text x=\"410\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">Vandales à Carthage</text>\n  <line x1=\"540\" y1=\"84\" x2=\"540\" y2=\"100\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"540\" y=\"74\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">476</text><text x=\"540\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">chute de l’Occident</text><text x=\"540\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">fin de l’Antiquité</text>\n  <line x1=\"670\" y1=\"84\" x2=\"670\" y2=\"100\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"670\" y=\"74\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">1453</text><text x=\"670\" y=\"118\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">chute de</text><text x=\"670\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">Constantinople</text>\n  <rect x=\"20\" y=\"160\" width=\"215\" height=\"140\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"127\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Empire d’Occident</text><text x=\"127\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">capitale : Rome puis Ravenne</text><text x=\"127\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">envahi par des peuples</text><text x=\"127\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Wisigoths, Francs, Huns</text><text x=\"127\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Vandales</text><text x=\"127\" y=\"282\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">disparaît en 476</text>\n  <rect x=\"253\" y=\"160\" width=\"215\" height=\"140\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Empire d’Orient</text><text x=\"360\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">capitale : Constantinople</text><text x=\"360\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Empire byzantin</text><text x=\"360\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">grec et chrétien</text><text x=\"360\" y=\"282\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">dure jusqu’en 1453</text>\n  <rect x=\"486\" y=\"160\" width=\"214\" height=\"140\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"593\" y=\"182\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Nouveaux royaumes</text><text x=\"593\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Francs en Gaule</text><text x=\"593\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Wisigoths en Espagne</text><text x=\"593\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Vandales en Afrique du Nord</text><text x=\"593\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">héritage : latin,</text><text x=\"593\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">christianisme</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "395 : l’Empire est partagé en Occident et Orient."
+        },
+        {
+          "num": 2,
+          "label": "476 : l’Empire d’Occident disparaît ; 1453 : chute de Constantinople."
+        },
+        {
+          "num": 3,
+          "label": "Des royaumes germaniques remplacent l’Empire en Occident."
+        }
+      ]
+    }
+  ]
+}
