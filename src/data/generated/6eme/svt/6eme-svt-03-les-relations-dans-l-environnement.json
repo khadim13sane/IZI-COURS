@@ -4,249 +4,512 @@
   "serie": "Tronc Commun",
   "matiere": "svt",
   "numero_chapitre": 3,
-  "titre_chapitre": "Les relations dans l'environnement",
-  "duree_heures": 4,
+  "titre_chapitre": "Les relations dans l’environnement",
+  "duree_heures": 6,
   "objectifs_pedagogiques": [
-    "Identifier les differents types de relations observes dans l'environnement.",
-    "Decrire les differents types d'interrelations entre les etres vivants.",
-    "Analyser des documents relatifs aux chaines et reseaux alimentaires.",
-    "Decrire les actions utiles et les actions nefaste de l'homme sur l'environnement.",
-    "Comprendre la necessite de preserver les equilibres naturels."
+    "Construire une chaîne alimentaire en respectant le sens des flèches.",
+    "Distinguer producteurs, consommateurs et décomposeurs.",
+    "Reconnaître prédation, parasitisme, commensalisme et symbiose.",
+    "Évaluer les actions positives et négatives de l’Homme sur l’environnement."
   ],
   "prerequis": [
-    "Notion d'etre vivant et de milieu de vie etudiee en classe de sixieme.",
-    "Observation des elements naturels lors d'une sortie sur le terrain."
+    "Distinguer faune, flore et milieu physique.",
+    "Connaître les grands groupes d’animaux."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Que signifie la flèche dans « herbe → criquet » ?",
+      "options": [
+        "est mangé par",
+        "mange",
+        "est ami de",
+        "devient"
+      ],
+      "correctIndex": 0,
+      "explanation": "La flèche indique le sens du trajet de la nourriture."
+    },
+    {
+      "question": "Quel est toujours le premier maillon ?",
+      "options": [
+        "un végétal vert",
+        "un carnivore",
+        "un insecte",
+        "un champignon"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le végétal vert fabrique sa propre matière."
+    },
+    {
+      "question": "Quelle action humaine protège l’environnement ?",
+      "options": [
+        "le reboisement",
+        "les feux de brousse",
+        "les déchets plastiques",
+        "la déforestation"
+      ],
+      "correctIndex": 0,
+      "explanation": "Planter des arbres protège le sol et les êtres vivants."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Les relations trophiques : les chaines alimentaires",
-      "explication_complete": [
-        "Dans tout environnement naturel, les etres vivants sont relies entre eux par des relations alimentaires que l'on appelle relations trophiques. Chaque organisme se nourrit d'un autre ou sert de nourriture a un autre, constituant ainsi un maillon essentiel au sein d'une chaine alimentaire.",
-        "Une chaine alimentaire debute generalement par un producteur (un vegetal chlorophyllien capable de produire sa propre matiere organique grace a la lumiere) et se poursuit par des consommateurs primaires (herbivores), secondaires ou tertiaires (carnivores ou omnivores). Le sens des fleches dans une chaine alimentaire indique 'est mange par'."
+      "titre": "Se nourrir dans un milieu : chaînes et réseaux",
+      "introduction": [
+        "Aucun être vivant ne vit seul. Dans la savane du Niokolo-Koba, dans un champ de mil ou près d’une mare, les êtres vivants dépendent les uns des autres pour se **nourrir**, se **protéger** et se **reproduire**. Les relations les plus simples à observer sont les relations alimentaires : qui mange qui ?"
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Sens de la chaine alimentaire",
-          "contenu": "Dans une chaine alimentaire, la fleche signifie toujours 'est mange par' ou 'transmet sa matiere a'. Elle part de l'element consomme pour aller vers le consommateur."
+          "numero": "1.1",
+          "titre": "La chaîne alimentaire",
+          "contenu": [
+            "Une **chaîne alimentaire** est une suite d’êtres vivants dans laquelle chacun est mangé par le suivant. On la représente par des **flèches** : la flèche A → B se lit « A **est mangé par** B » et elle indique le trajet de la matière, de la nourriture vers celui qui la consomme. Exemple : herbe → criquet → margouillat → rapace.",
+            "Le premier maillon est toujours un **producteur** : un végétal vert qui fabrique sa propre matière organique avec de l’eau, des sels minéraux, du dioxyde de carbone et de la lumière. Les animaux sont des **consommateurs** : le **consommateur de premier ordre** mange le végétal (c’est un herbivore), le **consommateur de deuxième ordre** mange l’herbivore (c’est un carnivore) et ainsi de suite. Un animal qui mange des végétaux et des animaux est un **omnivore** (l’être humain, le phacochère).",
+            "Enfin, les **décomposeurs** (champignons, bactéries du sol) se nourrissent des cadavres, des feuilles mortes et des excréments. Ils les transforment en éléments minéraux qui retournent au sol et seront de nouveau utilisés par les plantes : la matière circule ainsi en cycle."
+          ],
+          "attention": "Méthode et pièges fréquents : n’inverse jamais le sens des flèches. La flèche A → B ne veut pas dire « A mange B » mais « A est mangé par B ». Et ne commence pas une chaîne par un animal : le premier maillon est toujours un végétal vert, sauf pour une chaîne de décomposeurs. Vérifie à la fin que chaque flèche part de la proie.",
+          "tableau": {
+            "titre": "Les rôles dans une chaîne alimentaire",
+            "headers": [
+              "Rôle",
+              "Définition",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Producteur",
+                "végétal vert qui fabrique sa matière",
+                "herbe, mil, algue verte"
+              ],
+              [
+                "Consommateur 1",
+                "herbivore, mange des végétaux",
+                "criquet, vache, chèvre"
+              ],
+              [
+                "Consommateur 2 et 3",
+                "carnivores, mangent des animaux",
+                "margouillat, rapace, lion"
+              ],
+              [
+                "Décomposeur",
+                "transforme débris et cadavres en minéraux",
+                "champignon, bactérie"
+              ]
+            ]
+          }
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Construction d'une chaine alimentaire",
-          "contenu": "A partir des etres vivants suivants : herbe, sauterelle, grenouille, serpent. La chaine alimentaire correcte est : herbe $\\rightarrow$ sauterelle $\\rightarrow$ grenouille $\\rightarrow$ serpent."
+          "numero": "1.2",
+          "titre": "Le réseau alimentaire",
+          "contenu": [
+            "Dans la nature, un même être vivant est souvent mangé par plusieurs prédateurs et mange plusieurs aliments. Les chaînes alimentaires se croisent alors et forment un **réseau alimentaire**. Par exemple, dans une mare, les algues sont mangées par des têtards et des petits poissons ; les poissons sont mangés par le héron et par le martin-pêcheur ; les têtards par les poissons et les hérons.",
+            "Dans un réseau, si un maillon **disparaît**, tout l’équilibre est touché. Si les grenouilles d’une mare disparaissent, les insectes qu’elles mangeaient se multiplient et les hérons qui s’en nourrissaient manquent de nourriture. C’est pourquoi on protège les espèces et leurs milieux, comme dans les parcs du Djoudj et du Niokolo-Koba.",
+            "Un réseau se lit en suivant chaque flèche séparément. Pour savoir qui est menacé quand une espèce disparaît, on repère d’abord ce que cette espèce mange (ses proies), puis ce qui la mange (ses prédateurs). Les espèces qui mangent plusieurs aliments s’adaptent mieux à un changement que celles qui n’ont qu’une seule source de nourriture."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Construire une chaîne alimentaire",
+              "enonce": "Remets dans l’ordre pour former une chaîne alimentaire : martin-pêcheur, algue verte, petit poisson.",
+              "etapes": [
+                "Le producteur est le végétal vert : l’algue verte, premier maillon.",
+                "Le petit poisson mange l’algue : c’est le consommateur de premier ordre.",
+                "Le martin-pêcheur mange le petit poisson : c’est le consommateur de deuxième ordre."
+              ],
+              "conclusion": "Algue verte → petit poisson → martin-pêcheur."
+            }
+          ]
         }
       ],
-      "formules": [
-        "\\text{Producteur} \\rightarrow \\text{Consommateur primaire} \\rightarrow \\text{Consommateur secondaire}"
+      "schema_ids": [
+        "6s-03-chaine"
       ]
     },
     {
-      "titre": "2. Les relations interspecifiques non trophiques",
-      "explication_complete": [
-        "Les etres vivants d'un meme milieu ne se contentent pas de se manger ; ils etablissent egalement d'autres types de relations durables ou ponctuelles appelees relations interspecifiques.",
-        "Parmi ces relations, on distingue le parasitisme (ou un organisme profite d'un autre appele hote en lui causant du tort sans le tuer immediatement), le commensalisme (ou un organisme profite d'un autre sans lui nuire ni l'aider) et la symbiose (association obligatoire ou facultative a benefice reciproque pour les deux partenaires, comme c'est le cas chez le lichen)."
+      "titre": "Les relations entre êtres vivants et l’Homme",
+      "introduction": [
+        "Au-delà de la nourriture, les êtres vivants entretiennent d’autres relations. Elles peuvent profiter aux deux, à un seul ou nuire à l’un des deux. L’Homme, lui aussi, est un être vivant qui agit sur son milieu."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Definition du parasitisme et de la symbiose",
-          "contenu": "Le parasite tire profit de son hote en l'affaiblissant. La symbiose est une association benefique et etroite entre deux especes differentes."
-        }
-      ],
-      "formules": []
-    },
-    {
-      "titre": "3. L'impact de l'homme sur l'environnement",
-      "explication_complete": [
-        "L'espece humaine agit en permanence sur son milieu de vie pour satisfaire ses besoins croissants en alimentation, en habitat et en energie. Ces actions peuvent etre utiles ou nefaste.",
-        "Les actions utiles incluent le reboisement, la creation de reserves naturelles, la lutte biologique contre les parasites et la construction de systemes de valorisation des dechets comme les digesteurs a biogaz. En revanche, les actions nefaste comprennent le feux de brousse, la pollution des eaux et de l'air par les deversements industriels ou domestiques, ainsi que le braconnage et l'abattage des arbres sans reboisement."
-      ],
-      "encadres": [
+          "numero": "2.1",
+          "titre": "Prédation, parasitisme, commensalisme et symbiose",
+          "contenu": [
+            "La **prédation** est la relation entre un **prédateur** qui tue et mange sa **proie** : le lion et l’antilope, le héron et le poisson. Le **parasitisme** est une relation où le **parasite** vit **aux dépens** d’un **hôte** et lui prend des nutriments sans le tuer tout de suite : le ver ascaris dans l’intestin humain, la tique sur une vache, le moustique qui prélève du sang.",
+            "Le **commensalisme** est une relation où l’un des deux en tire un **profit** sans **nuire** à l’autre : le pique-bœuf mange les insectes dérangés par le troupeau et trouve sa nourriture sans gêner les vaches. La **symbiose** est une association à **bénéfice réciproque** : les bactéries du genre Rhizobium vivent dans de petites boules sur les racines de l’arachide ; elles captent l’azote de l’air pour la plante et reçoivent en échange des sucres. Cette symbiose explique que l’arachide enrichisse le sol.",
+            "Pour reconnaître la relation, on se pose deux questions : **qui profite ? qui souffre ?** Si l’un profite et l’autre souffre, c’est de la prédation ou du parasitisme ; si l’un profite sans que l’autre soit touché, c’est du commensalisme ; si les deux profitent, c’est de la symbiose."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confonds pas parasitisme et prédation. Le parasite vit sur ou dans son hôte et le fait souffrir lentement ; le prédateur tue sa proie pour la manger. Ne confonds pas non plus commensalisme et symbiose : dans la symbiose, les deux partenaires tirent un bénéfice.",
+          "tableau": {
+            "titre": "Les quatre relations",
+            "headers": [
+              "Relation",
+              "Effet sur les deux êtres vivants",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Prédation",
+                "un tue et mange l’autre",
+                "lion et antilope"
+              ],
+              [
+                "Parasitisme",
+                "le parasite profite, l’hôte souffre",
+                "tique sur une vache"
+              ],
+              [
+                "Commensalisme",
+                "un profite, l’autre n’est pas gêné",
+                "pique-bœuf et troupeau"
+              ],
+              [
+                "Symbiose",
+                "les deux profitent",
+                "bactéries et racines d’arachide"
+              ]
+            ]
+          }
+        },
         {
-          "type": "ATTENTION",
-          "titre": "Les consequences des feux de brousse",
-          "contenu": "Les feux de brousse detruisent la flore, appauvrissent le sol en detruisant la microfaune et obligent les animaux a fuir ou a perir, rompant ainsi les equilibres naturels fragiles de la savane."
+          "numero": "2.2",
+          "titre": "Les actions de l’Homme sur l’environnement",
+          "contenu": [
+            "L’Homme modifie l’environnement de deux façons. Certaines actions sont **néfastes** : les **feux de brousse** détruisent la végétation et les animaux du sol ; la **déforestation** et le surpâturage appauvrissent le sol et réduisent les ressources en bois ; les **déchets plastiques** polluent les plages et blessent les animaux marins ; le rejet de produits toxiques dans les eaux pollue les poissons. Ces actions rompent l’équilibre des relations entre êtres vivants.",
+            "D’autres actions sont **bénéfiques** : le **reboisement**, par exemple la Grande Muraille Verte qui plante des arbres au Sahel ; la **protection** des milieux dans les parcs nationaux (Djoudj, Niokolo-Koba) ; le **tri** et la collecte des déchets ; la plantation de palétuviers pour restaurer la mangrove du Sine-Saloum. Chaque citoyen peut agir : planter un arbre, ne pas jeter de plastique dans la nature, économiser l’eau.",
+            "Avant d’agir sur un milieu, on doit toujours se demander quelles relations entre êtres vivants vont être modifiées. Supprimer un insecte « gênant » avec un produit toxique peut aussi priver les oiseaux de nourriture, empoisonner l’eau ou tuer des insectes utiles comme les abeilles."
+          ],
+          "tableau": {
+            "titre": "Actions de l’Homme",
+            "headers": [
+              "Action",
+              "Conséquence",
+              "Effet"
+            ],
+            "rows": [
+              [
+                "Feux de brousse",
+                "destruction de la végétation",
+                "néfaste"
+              ],
+              [
+                "Pollution plastique",
+                "plages polluées, animaux blessés",
+                "néfaste"
+              ],
+              [
+                "Reboisement",
+                "sols protégés, plus d’habitats",
+                "bénéfique"
+              ],
+              [
+                "Parcs nationaux",
+                "espèces protégées",
+                "bénéfique"
+              ]
+            ]
+          }
         }
-      ],
-      "formules": []
+      ]
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Identification des types de relations",
-      "enonce": "Recopie chaque phrase puis complete-la par le type de relation qui convient : 1- C'est une relation dans laquelle un etre vivant se nourrit aux depens d'un autre sans le tuer immediatement. 2- C'est une relation dans laquelle un etre vivant tue un autre pour le manger.",
+      "titre": "Construire une chaîne alimentaire",
+      "enonce": "Remets dans l’ordre pour former une chaîne alimentaire : héron, têtard, algue verte. Précise le rôle de chaque maillon.",
       "corrige_etapes": [
-        "1- Il s'agit du parasitisme.",
-        "2- Il s'agit de la predation."
+        "Algue verte → têtard → héron : le sens des flèches suit le trajet de la nourriture, de la proie vers celui qui la mange.",
+        "Rôles : algue verte, producteur ; têtard, consommateur de premier ordre (herbivore) ; héron, consommateur de deuxième ordre (carnivore).",
+        "On commence toujours par le végétal vert, qui fabrique sa propre matière."
       ],
-      "necessite_schema": false
+      "necessite_schema": false,
+      "description_schema": ""
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Correction de chaines alimentaires",
-      "enonce": "Reprends les chaines alimentaires suivantes en mettant les etres vivants dans l'ordre normal : a. cameleon $\\rightarrow$ fleur $\\rightarrow$ papillon $\\rightarrow$ serpent. b. boeuf $\\rightarrow$ herbe $\\rightarrow$ l'hyene.",
+      "titre": "Reconnaître la relation",
+      "enonce": "Nomme la relation dans chaque cas : a) le ver ascaris dans l’intestin d’un enfant ; b) le lion et l’antilope ; c) les bactéries sur les racines de l’arachide ; d) le pique-bœuf sur une vache.",
       "corrige_etapes": [
-        "a. Ordre correct : fleur $\\rightarrow$ papillon $\\rightarrow$ cameleon $\\rightarrow$ serpent.",
-        "b. Ordre correct : herbe $\\rightarrow$ boeuf $\\rightarrow$ l'hyene."
+        "a) Parasitisme : l’ascaris vit aux dépens de son hôte ; b) prédation : le lion tue et mange l’antilope.",
+        "c) Symbiose : la plante et les bactéries tirent chacune un bénéfice.",
+        "d) Commensalisme : l’oiseau trouve sa nourriture sans nuire à la vache."
       ],
-      "necessite_schema": false
+      "necessite_schema": false,
+      "description_schema": ""
     },
     {
       "numero": 3,
-      "type": "Approfondissement",
-      "titre": "Analyse d'une experience sur les pucerons et les fourmis",
-      "enonce": "Dans un champ de betteraves, on observe des pucerons qui sucent la seve et des fourmis qui recuperent les excrements sucrees. Des pieds de betteraves sont repartis en deux lots : le lot A est isole a l'abri des fourmis, le lot B est laisse a la portee des fourmis. Resultat : le lot A a moins de pucerons et une meilleure recolte, le lot B a plus de pucerons et une recolte reduite. Trouve la relation entre pucerons et betteraves, puis entre pucerons et fourmis.",
+      "type": "Application",
+      "titre": "Sens des flèches",
+      "enonce": "On lit « herbe → vache → être humain ». Qui est mangé par qui ? Pourquoi la flèche ne va-t-elle pas dans l’autre sens ?",
       "corrige_etapes": [
-        "1- Entre les pucerons et les pieds de betteraves, il s'agit d'une relation de parasitisme (les pucerons se nourrissent de la seve aux depens de la plante).",
-        "2- Entre les pucerons et les fourmis, il s'agit d'une association ou commensalisme/mutualisme, les fourmis protegeant les pucerons pour beneficier de leurs excrements sucrees."
+        "L’herbe est mangée par la vache, et la vache est mangée par l’être humain.",
+        "La flèche indique le trajet de la matière : elle part de l’être vivant mangé vers celui qui le mange.",
+        "Écrire « être humain → vache » serait faux, car l’être humain ne devient pas la nourriture de la vache."
       ],
-      "necessite_schema": false
+      "necessite_schema": false,
+      "description_schema": ""
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Redaction sur l'impact humain",
-      "enonce": "A partir des notions etudiees en classe, explique en quelques lignes les consequences sur l'environnement des feux de brousse et de la pollution des baies marines par les ordures.",
+      "type": "Approfondissement",
+      "titre": "Un maillon disparaît",
+      "enonce": "Dans une mare, les algues sont mangées par des têtards, les têtards par des poissons, les poissons par un héron. Que se passe-t-il si tous les poissons disparaissent ?",
       "corrige_etapes": [
-        "1- Decrire le phenomene des feux de brousse : destruction de la couverture vegetale et de la faune sauvage.",
-        "2- Decrire la pollution des baies : deversement d'ordures et de substances toxiques entrainant la mort des organismes aquatiques et la perturbation de la chaine alimentaire marine."
+        "Les têtards ne sont plus mangés par les poissons : leur nombre augmente et ils mangent beaucoup plus d’algues.",
+        "Le héron perd une partie de sa nourriture : il peut partir ou manquer de nourriture, et sa population diminue.",
+        "Cela montre qu’un maillon manquant déséquilibre tout le réseau alimentaire."
       ],
-      "necessite_schema": false
+      "necessite_schema": false,
+      "description_schema": ""
     },
     {
       "numero": 5,
       "type": "Approfondissement",
-      "titre": "La chaîne alimentaire de la mangrove du Saloum",
-      "enonce": "Dans la mangrove du Saloum, on observe les êtres vivants suivants : des algues microscopiques dans l'eau, des crevettes qui se nourrissent d'algues, des poissons qui mangent des crevettes, et des pélicans qui mangent des poissons. Les pêcheurs de la région capturent aussi des poissons.\n1) Écris une chaîne alimentaire avec ces êtres vivants, en utilisant des flèches.\n2) Quel est le producteur ? Justifie.\n3) Quel est le prédateur du poisson dans cette chaîne ? Quelle est sa proie ?\n4) Si la pêche est trop intense et que les poissons deviennent rares, que peut-il arriver aux pélicans et aux crevettes ?",
+      "titre": "Actions de l’Homme",
+      "enonce": "Cite deux actions néfastes et deux actions bénéfiques de l’Homme sur l’environnement au Sénégal, avec leur conséquence.",
       "corrige_etapes": [
-        "1) Algues → crevettes → poissons → pélicans (la flèche signifie « est mangé par »).",
-        "2) Le producteur est l'algue : c'est un être vivant végétal qui fabrique sa matière organique à partir de matière minérale.",
-        "3) Le pélican est le prédateur du poisson, et le poisson est sa proie. Le poisson est lui-même le prédateur de la crevette.",
-        "4) Les pélicans manquent de nourriture et risquent de diminuer ou de partir. Les crevettes, moins mangées, deviennent plus nombreuses. Une chaîne alimentaire est un équilibre : l'action de l'homme peut le modifier."
+        "Néfastes : les feux de brousse, qui détruisent la végétation et les petits animaux ; les déchets plastiques, qui polluent les plages et blessent les animaux.",
+        "Bénéfiques : le reboisement (Grande Muraille Verte), qui protège les sols et crée des habitats ; les parcs nationaux (Djoudj, Niokolo-Koba), qui protègent les espèces.",
+        "Chacun peut agir à son niveau : planter un arbre, trier ses déchets, éviter de brûler la végétation."
       ],
       "necessite_schema": false,
       "description_schema": ""
     },
     {
       "numero": 6,
-      "type": "Approfondissement",
-      "titre": "Le Ferlo : zébus, hérons garde-bœufs et tiques",
-      "enonce": "Dans le Ferlo, des troupeaux de zébus pâturent la savane. On observe :\n- des hérons garde-bœufs qui marchent près des zébus et mangent les insectes que les animaux font sortir de l'herbe, ainsi que des tiques posées sur leur peau ;\n- des tiques accrochées à la peau des zébus, qui sucent leur sang ;\n- un lion qui chasse un jeune zébu isolé ;\n- des zébus qui broutent l'herbe.\n1) Pour chaque relation, indique qui mange qui ou qui profite de qui.\n2) Quelle relation est un parasitisme ? Justifie.\n3) Quelle relation est une prédation ? Justifie.\n4) Construis une chaîne alimentaire de quatre maillons avec ces êtres vivants (ajoute un végétal).\n5) Si une sécheresse fait disparaître l'herbe, que se passe-t-il pour les autres maillons ?",
+      "type": "Sujet_Examen",
+      "titre": "Savane et sécheresse",
+      "enonce": "Sujet : dans la savane, on observe : herbe, criquet, margouillat, rapace, champignon sur une feuille morte. a) Construis une chaîne alimentaire de quatre maillons. b) Quel est le rôle du champignon ? c) Un feu de brousse détruit toute l’herbe : quelles conséquences pour la chaîne ?",
       "corrige_etapes": [
-        "1) Les hérons mangent les insectes et les tiques ; les tiques se nourrissent du sang des zébus ; le lion mange le zébu ; les zébus mangent l'herbe.",
-        "2) Les tiques sont des parasites : elles vivent sur le zébu et se nourrissent de son sang à ses dépens, sans le tuer tout de suite. Le héron qui mange les tiques rend service au zébu.",
-        "3) Le lion est un prédateur : il tue le zébu (sa proie) pour le manger.",
-        "4) Herbe $\\to$ zébu $\\to$ tique $\\to$ héron garde-bœufs ; ou encore herbe $\\to$ zébu $\\to$ lion. La flèche signifie « est mangé par ».",
-        "5) Sans herbe, les zébus manquent de nourriture et diminuent ; les tiques, les hérons et le lion, qui dépendent d'eux, diminuent aussi. Tout le réseau alimentaire est touché.",
-        "Conclusion : les êtres vivants d'un milieu sont reliés par des relations alimentaires."
+        "a) Herbe → criquet → margouillat → rapace : producteur, consommateur 1, consommateur 2, consommateur 3.",
+        "b) Le champignon est un décomposeur : il transforme la feuille morte en éléments minéraux qui reviennent au sol.",
+        "c) Sans herbe, le criquet n’a plus de nourriture, puis le margouillat et le rapace en manquent à leur tour : toute la chaîne est menacée."
       ],
-      "necessite_schema": false
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [
     {
-      "question": "Que signifie la fleche dans une chaine alimentaire ?",
+      "question": "La flèche « A → B » signifie :",
       "options": [
-        "est mange par",
-        "mange",
-        "est plus grand que",
-        "appartient a la meme famille"
+        "A est mangé par B",
+        "A mange B",
+        "A aide B",
+        "A devient B"
       ],
       "correctIndex": 0,
-      "explanation": "La fleche dans une chaine alimentaire indique le sens du transfert de matiere et signifie 'est mange par'."
+      "explanation": "La flèche suit le trajet de la matière."
     },
     {
-      "question": "Quel nom donne-t-on a une association obligatoire a benefice reciproque ?",
+      "question": "Le premier maillon est :",
       "options": [
-        "Le parasitisme",
-        "La symbiose",
-        "La predation",
-        "Le commensalisme"
-      ],
-      "correctIndex": 1,
-      "explanation": "La symbiose est une association biologique etroite et obligatoire ou facultative ou les deux partenaires tirent un benefice."
-    },
-    {
-      "question": "Quel organisme est un producteur dans un ecosysteme terrestre ?",
-      "options": [
-        "Le lion",
-        "L'herbe",
-        "Le criquet",
-        "Le vautour"
-      ],
-      "correctIndex": 1,
-      "explanation": "L'herbe est un vegetal chlorophyllien, elle fabrique sa propre matiere organique et joue le role de producteur."
-    },
-    {
-      "question": "Comment qualifie-t-on un animal qui se nourrit d'herbe ?",
-      "options": [
-        "Carnivore",
-        "Herbivore",
-        "Omnivore",
-        "Parasite"
-      ],
-      "correctIndex": 1,
-      "explanation": "Un animal qui se nourrit exclusivement de vegetaux ou d'herbe est un herbivore."
-    },
-    {
-      "question": "Quelle action humaine est consideree comme utile pour l'environnement ?",
-      "options": [
-        "Le feu de brousse",
-        "Le reboisement",
-        "Le braconnage",
-        "Le deversement de petrole en mer"
-      ],
-      "correctIndex": 1,
-      "explanation": "Le reboisement permet de restaurer la couverture vegetale et de lutter contre la desertification."
-    },
-    {
-      "question": "Dans le cas du lichen, l'association implique quels organismes ?",
-      "options": [
-        "Une algue et un champignon",
-        "Un oiseau et un buffle",
-        "Un puceron et une fourmi",
-        "Un lion et une gazelle"
+        "un producteur",
+        "un carnivore",
+        "un décomposeur",
+        "un omnivore"
       ],
       "correctIndex": 0,
-      "explanation": "Le lichen resulte de l'association symbiotique entre une algue et un champignon."
+      "explanation": "Le végétal vert fabrique sa matière."
+    },
+    {
+      "question": "Un herbivore est un consommateur :",
+      "options": [
+        "de premier ordre",
+        "de deuxième ordre",
+        "de troisième ordre",
+        "décomposeur"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il mange le producteur."
+    },
+    {
+      "question": "Les décomposeurs sont par exemple :",
+      "options": [
+        "les champignons et les bactéries",
+        "les lions",
+        "les criquets",
+        "les herbes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils transforment la matière morte."
+    },
+    {
+      "question": "Un réseau alimentaire est :",
+      "options": [
+        "plusieurs chaînes qui se croisent",
+        "une chaîne de deux maillons",
+        "une carte",
+        "un schéma de sol"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les chaînes se croisent."
+    },
+    {
+      "question": "Le lion qui tue une antilope pratique :",
+      "options": [
+        "la prédation",
+        "le parasitisme",
+        "la symbiose",
+        "le commensalisme"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il tue et mange sa proie."
+    },
+    {
+      "question": "Une tique sur une vache est :",
+      "options": [
+        "un parasite",
+        "un prédateur",
+        "un symbiote",
+        "un décomposeur"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle vit aux dépens de son hôte."
+    },
+    {
+      "question": "La symbiose est :",
+      "options": [
+        "un bénéfice pour les deux",
+        "un bénéfice pour un seul",
+        "une destruction",
+        "une indifférence"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les deux partenaires profitent."
+    },
+    {
+      "question": "Les bactéries des racines d’arachide captent :",
+      "options": [
+        "l’azote de l’air",
+        "l’eau de pluie",
+        "la lumière",
+        "les roches"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elles fournissent de l’azote à la plante."
+    },
+    {
+      "question": "Quelle action protège l’environnement ?",
+      "options": [
+        "le reboisement",
+        "les feux de brousse",
+        "les déchets plastiques",
+        "la déforestation"
+      ],
+      "correctIndex": 0,
+      "explanation": "Planter des arbres protège les sols."
+    },
+    {
+      "question": "La Grande Muraille Verte consiste à :",
+      "options": [
+        "planter des arbres au Sahel",
+        "construire des routes",
+        "creuser des puits",
+        "brûler la brousse"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est un projet de reboisement."
     }
   ],
   "fiche_memo": [
-    "Les etres vivants de l'environnement sont lies par des relations trophiques (alimentaires) et non trophiques.",
-    "Une chaine alimentaire commence toujours par un producteur (vegetal) et se compose de maillons successifs.",
-    "La predation est une relation ou un predateur tue une proies pour se nourrir.",
-    "Le parasitisme unit un parasite a un hote qu'il affaiblit sans le tuer immediatement.",
-    "La symbiose est une association a benefice reciproque entre deux especes.",
-    "L'activite humaine peut avoir des impacts benefiques (reboisement, biogaz) ou nefastes (pollution, feux de brousse)."
+    "Chaîne alimentaire : producteur → consommateur 1 → consommateur 2 → décomposeurs.",
+    "La flèche signifie « est mangé par ».",
+    "Prédation : tue et mange ; parasitisme : vit aux dépens ; commensalisme : un profite ; symbiose : les deux profitent.",
+    "Un réseau alimentaire réunit plusieurs chaînes qui se croisent.",
+    "Les décomposeurs recyclent la matière morte en éléments minéraux.",
+    "Actions néfastes : feux de brousse, plastique ; bénéfiques : reboisement, parcs protégés."
   ],
   "lexique": [
     {
-      "terme": "Chaine alimentaire",
-      "definition": "Suite d'etres vivants dans laquelle chacun mange celui qui le precede."
+      "terme": "Producteur",
+      "definition": "Végétal vert qui fabrique sa propre matière organique."
     },
     {
-      "terme": "Predateur",
-      "definition": "Animal qui capture, tue et devore sa proie."
+      "terme": "Consommateur",
+      "definition": "Animal qui se nourrit d’autres êtres vivants."
+    },
+    {
+      "terme": "Décomposeur",
+      "definition": "Champignon ou bactérie qui transforme la matière morte."
+    },
+    {
+      "terme": "Prédateur",
+      "definition": "Animal qui tue et mange sa proie."
     },
     {
       "terme": "Parasite",
-      "definition": "Organisme qui vit aux depens d'un autre organisme hote en lui causant du tort."
+      "definition": "Être vivant qui vit aux dépens d’un hôte."
     },
     {
       "terme": "Symbiose",
-      "definition": "Association etroite entre deux etres vivants dont chacun tire un profit."
+      "definition": "Association à bénéfice mutuel entre deux êtres vivants."
     },
     {
-      "terme": "Producteur",
-      "definition": "Etre vivant vegetal capable de produire de la matiere organique a partir de la matiere minerale."
+      "terme": "Réseau alimentaire",
+      "definition": "Ensemble de chaînes alimentaires qui se croisent."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un producteur ?",
+      "back": "Un végétal vert qui fabrique sa propre matière organique."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Que signifie la flèche d’une chaîne ?",
+      "back": "Elle signifie « est mangé par »."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un décomposeur ?",
+      "back": "Un champignon ou une bactérie qui recycle la matière morte."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que la symbiose ?",
+      "back": "Une association où les deux êtres vivants tirent profit."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment reconnaître la relation ?",
+      "back": "On cherche qui profite et qui souffre."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un réseau alimentaire ?",
+      "back": "Plusieurs chaînes alimentaires qui se croisent."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
   },
-  "partie": "SCIENCES DE LA VIE",
-  "resume_court": "Etude des relations trophiques et interspecifiques entre les etres vivants ainsi que l'impact des actions humaines sur l'environnement."
+  "partie": "Partie 1 : Thème 1, L’environnement",
+  "resume_court": "Construire une chaîne et un réseau alimentaires, distinguer producteurs, consommateurs et décomposeurs, reconnaître prédation, parasitisme, commensalisme et symbiose, et évaluer les actions positives et négatives de l’Homme sur son environnement.",
+  "schemas": [
+    {
+      "id": "6s-03-chaine",
+      "titre": "Schéma : chaîne alimentaire et décomposeurs",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma d’une chaîne alimentaire : herbe producteur, criquet consommateur de premier ordre, lézard consommateur de deuxième ordre, rapace consommateur de troisième ordre, avec des flèches qui signifient est mangé par, et les décomposeurs qui recyclent la matière\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Une chaîne alimentaire de la savane</text>\n  <rect x=\"20\" y=\"50\" width=\"140\" height=\"80\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"90\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Herbe</text><text x=\"90\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">producteur</text><text x=\"90\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">fabrique sa matière</text>\n  <line x1=\"162\" y1=\"90\" x2=\"176\" y2=\"90\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"176,82 190,90 176,98\" fill=\"#0F172A\"/>\n  <rect x=\"192\" y=\"50\" width=\"140\" height=\"80\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"262\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Criquet</text><text x=\"262\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">consommateur 1</text><text x=\"262\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">herbivore</text>\n  <line x1=\"334\" y1=\"90\" x2=\"348\" y2=\"90\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"348,82 362,90 348,98\" fill=\"#0F172A\"/>\n  <rect x=\"364\" y=\"50\" width=\"140\" height=\"80\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"434\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Margouillat</text><text x=\"434\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">consommateur 2</text><text x=\"434\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">carnivore</text>\n  <line x1=\"506\" y1=\"90\" x2=\"520\" y2=\"90\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"520,82 534,90 520,98\" fill=\"#0F172A\"/>\n  <rect x=\"536\" y=\"50\" width=\"164\" height=\"80\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"618\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Rapace</text><text x=\"618\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">consommateur 3</text><text x=\"618\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">carnivore</text>\n  <text x=\"360\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">La flèche signifie « est mangé par »</text>\n  <rect x=\"20\" y=\"180\" width=\"680\" height=\"60\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Décomposeurs : champignons et bactéries</text><text x=\"360\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">ils transforment les cadavres et débris en éléments minéraux pour le sol</text>\n  <text x=\"360\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Relations : prédation, parasitisme, commensalisme, symbiose</text>\n  <text x=\"360\" y=\"292\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Un réseau alimentaire réunit plusieurs chaînes qui se croisent</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "La flèche signifie « est mangé par » et suit le trajet de la matière."
+        },
+        {
+          "num": 2,
+          "label": "Le producteur est un végétal vert ; les consommateurs sont des animaux."
+        },
+        {
+          "num": 3,
+          "label": "Les décomposeurs recyclent la matière morte en éléments minéraux."
+        }
+      ]
+    }
+  ]
 }

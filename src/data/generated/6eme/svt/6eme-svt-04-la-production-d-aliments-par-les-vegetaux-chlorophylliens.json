@@ -5,63 +5,193 @@
   "matiere": "svt",
   "numero_chapitre": 4,
   "titre_chapitre": "La production d’aliments par les végétaux chlorophylliens",
-  "duree_heures": 4,
+  "duree_heures": 6,
   "objectifs_pedagogiques": [
-    "Démontrer la production de matière par les végétaux chlorophylliens",
-    "Expliquer des résultats expérimentaux réalisés en classe ou relatés par des documents portant sur l'importance des plantes vertes",
-    "Expliquer l'importance vitale des végétaux chlorophylliens dans la Biosphère"
+    "Citer les conditions de production de matière organique par une plante verte.",
+    "Interpréter une expérience de mise en évidence de l’amidon avec l’eau iodée.",
+    "Raisonner avec un montage témoin et un montage test.",
+    "Distinguer autotrophes et hétérotrophes."
   ],
   "prerequis": [
-    "Notion de vivant et de non-vivant",
-    "Besoin en eau et sels minéraux des plantes",
-    "Utilisation du matériel de laboratoire de base"
+    "Notion de producteur et de chaîne alimentaire.",
+    "Connaître les parties d’une plante : racines, tige, feuilles."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel réactif colore l’amidon en bleu-violet ?",
+      "options": [
+        "L’eau iodée",
+        "Le vinaigre",
+        "L’eau de javel",
+        "Le sel"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’eau iodée est le réactif de l’amidon."
+    },
+    {
+      "question": "Que rejette une plante verte à la lumière ?",
+      "options": [
+        "du dioxygène",
+        "du butane",
+        "du dioxyde de carbone seulement",
+        "de l’azote"
+      ],
+      "correctIndex": 0,
+      "explanation": "À la lumière, elle rejette du dioxygène."
+    },
+    {
+      "question": "Une chèvre est un être vivant :",
+      "options": [
+        "hétérotrophe",
+        "autotrophe",
+        "chlorophyllien",
+        "producteur"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle ne fabrique pas sa matière, elle mange des végétaux."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Définitions et notions fondamentales : autotrophie et hétérotrophie",
-      "explication_complete": [
-        "Dans la nature, l'ensemble des êtres vivants se distingue par sa manière de se procurer la matière nécessaire à sa survie, à sa croissance et à son développement. On distingue principalement les organismes autotrophes et les organismes hétérotrophes.",
-        "Un végétal chlorophyllien est une plante qui possède un pigment vert appelé la chlorophylle, contenu dans des organites cellulaires nommés chloroplastes. Grâce à ce pigment, il est capable de capter l'énergie lumineuse afin de fabriquer sa propre matière organique à partir d'éléments minéraux prélevés dans son environnement immédiat.",
-        "Une plante autotrophe (du grec autos qui signifie soi-même et trophe qui signifie nourrir) est donc un organisme vivant capable de synthétiser ses propres substances organiques (sucres, amidon, protéines) à partir de substances purement minérales ($CO_2$, eau, sels minéraux) et d'une source d'énergie externe (la lumière solaire).",
-        "À l'inverse, une plante hétérotrophe ou un animal est incapable de produire sa propre matière organique à partir de minéraux. Il dépend obligatoirement de la matière organique déjà élaborée par d'autres êtres vivants pour se nourrir. Les champignons non chlorophylliens et les animaux en sont de parfaits exemples."
+      "titre": "Comment la plante verte fabrique sa matière",
+      "introduction": [
+        "Un animal doit manger pour vivre, mais une plante verte ne mange rien : elle pousse avec de l’eau, de l’air et de la lumière. Un champ de mil, une rizière de la vallée du fleuve ou un manguier fabriquent chacun leur propre matière. Cette capacité explique pourquoi les végétaux verts sont à la base de toutes les chaînes alimentaires."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Autotrophie vs Hétérotrophie",
-          "contenu": "Seuls les végétaux dotés de chlorophylle et exposés à la lumière sont autotrophes. Tous les autres êtres vivants (animaux, champignons) sont hétérotrophes."
+          "numero": "1.1",
+          "titre": "Les conditions de fabrication de la matière organique",
+          "contenu": [
+            "La plante verte fabrique de la **matière organique**, par exemple de l’**amidon**, à partir de **matière minérale**. Pour cela, elle réunit cinq éléments. Ses **racines**, couvertes de **poils absorbants**, puisent dans le sol l’**eau** et les **sels minéraux** dissous ; cette solution, la **sève brute**, monte jusqu’aux feuilles par des vaisseaux. Les **feuilles** prélèvent le **dioxyde de carbone** (CO₂) de l’air par de minuscules ouvertures, les **stomates**. Elles captent la **lumière** du soleil grâce à la **chlorophylle**, le pigment vert contenu dans leurs cellules.",
+            "Dans la feuille verte exposée à la lumière, ces éléments sont transformés en matière organique : c’est la **photosynthèse**. Elle produit de l’amidon et rejette du **dioxygène** (O₂) dans l’air. Un résumé permet de la retenir : eau + sels minéraux + CO₂, en présence de lumière et de chlorophylle, donnent de la matière organique et du dioxygène.",
+            "La matière fabriquée circule ensuite dans toute la plante par la **sève élaborée**, qui nourrit les racines, la tige, les fleurs et les fruits. Une partie est **stockée** sous forme d’amidon dans des **réserves** : tubercules de manioc et de patate douce, graines de mil et de riz, fruits. Ces réserves servent d’aliments à l’Homme et aux animaux. Au Sénégal, l’arachide de Kaolack, les mangues de Casamance, le mil du Bassin arachidier, le riz de la vallée du fleuve Sénégal et les oignons des Niayes sont autant de réserves d’amidon et de matière organique fabriquées par des plantes vertes.",
+            "La photosynthèse a deux conséquences majeures. D’une part, elle produit toute la matière organique qui nourrit, directement ou non, les êtres vivants : sans plantes vertes, il n’y aurait ni mil, ni riz, ni viande, car les animaux se nourrissent eux-mêmes de végétaux. D’autre part, elle **renouvelle l’air** : à la lumière, les plantes absorbent du dioxyde de carbone et rejettent du dioxygène, que respirent les animaux et l’être humain. Voilà pourquoi la plantation d’arbres, comme celle de la Grande Muraille Verte, améliore la qualité de l’air et protège les sols.",
+            "Les plantes respirent aussi, jour et nuit, comme tous les êtres vivants : elles absorbent du dioxygène et rejettent du dioxyde de carbone. De jour, la photosynthèse est beaucoup plus intense que la respiration : le bilan est donc un rejet de dioxygène. De nuit, sans lumière, il n’y a plus de photosynthèse et seule la respiration continue."
+          ],
+          "attention": "Méthode et pièges fréquents : les plantes ne « mangent » pas la terre. Elles absorbent de l’eau et des sels minéraux dissous, mais la terre elle-même reste dans le sol. Ne confonds pas le gaz absorbé pour fabriquer la matière (le dioxyde de carbone) et le gaz rejeté à la lumière (le dioxygène).",
+          "tableau": {
+            "titre": "D’où vient chaque élément ?",
+            "headers": [
+              "Élément",
+              "D’où vient-il ?",
+              "Par où entre-t-il ?"
+            ],
+            "rows": [
+              [
+                "Eau",
+                "sol",
+                "racines (poils absorbants)"
+              ],
+              [
+                "Sels minéraux",
+                "sol",
+                "racines (poils absorbants)"
+              ],
+              [
+                "Dioxyde de carbone",
+                "air",
+                "feuilles (stomates)"
+              ],
+              [
+                "Lumière",
+                "soleil",
+                "feuilles, captée par la chlorophylle"
+              ],
+              [
+                "Chlorophylle",
+                "pigment vert de la plante",
+                "contenue dans les cellules des feuilles"
+              ]
+            ]
+          }
         },
         {
-          "type": "ATTENTION",
-          "titre": "Piège fréquent en évaluation",
-          "contenu": "Ne pas confondre l'eau et les sels minéraux (qui sont des substances minérales) avec les substances organiques produites par la plante comme les glucides."
+          "numero": "1.2",
+          "titre": "Autotrophes et hétérotrophes",
+          "contenu": [
+            "Un être vivant **autotrophe** fabrique sa propre matière organique à partir de matière **minérale** seulement : c’est le cas des plantes vertes et des algues. Il est un **producteur**. Un être vivant **hétérotrophe** ne sait pas le faire : il doit **consommer** de la matière organique déjà fabriquée par d’autres. Les animaux et les champignons sont hétérotrophes.",
+            "Ainsi, une chèvre qui broute de l’herbe est hétérotrophe, comme le lion qui mange une antilope. Mais l’herbe est autotrophe. Dans une chaîne alimentaire, le producteur autotrophe est donc toujours le premier maillon, et tous les autres maillons sont hétérotrophes."
+          ],
+          "tableau": {
+            "titre": "Autotrophes et hétérotrophes",
+            "headers": [
+              "Type",
+              "Source de matière",
+              "Exemples"
+            ],
+            "rows": [
+              [
+                "Autotrophe",
+                "matière minérale seule (eau, sels, CO₂) et lumière",
+                "manguier, mil, riz, algue verte"
+              ],
+              [
+                "Hétérotrophe",
+                "matière organique d’autres êtres vivants",
+                "lion, chèvre, champignon, être humain"
+              ]
+            ]
+          }
         }
       ],
-      "formules": [
-        "\\text{Substances minérales} + \\text{Lumière} \\rightarrow \\text{Substances organiques} + \\text{Dioxygène}"
+      "schema_ids": [
+        "6s-04-matiere-organique"
       ]
     },
     {
-      "titre": "2. Mise en evidence de la production de matière organique",
-      "explication_complete": [
-        "Pour démontrer que les plantes vertes produisent de la matière organique, les scientifiques réalisent des expériences basées sur le suivi de la croissance pondérale et morphologique des végétaux au cours du temps.",
-        "Lors de la germination d'une graine de haricot ou de maïs placée dans un pot de terre arrosé régulièrement, on observe une augmentation continue de la taille et de la masse sèche de la plantule dès son exposition à la lumière. Cette production de matière ne peut provenir uniquement de la graine initiale qui s'épuise.",
-        "De plus, l'analyse des échanges gazeux montre que la plante verte absorbe du dioxyde de carbone ($CO_2$) de l'air ambiant de manière proportionnelle à son activité photosynthétique. La diminution du taux de $CO_2$ dans une enceinte fermée hermétiquement prouve sa consommation par le végétal chlorophyllien en présence de lumière."
+      "titre": "Prouver par l’expérience",
+      "introduction": [
+        "En sciences, on ne se contente pas d’affirmer : on **démontre** par des expériences. Pour prouver qu’un facteur (la lumière, l’eau, le CO₂ ou la chlorophylle) est indispensable, on suit toujours la même démarche."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "METHODE",
-          "titre": "Interprétation d'un tableau de mesures de croissance",
-          "contenu": "Pour exploiter un tableau de données, il faut d'abord identifier les variables (temps en abscisse, taille ou masse en ordonnée), décrire l'évolution (augmentation, stagnation, diminution) puis l'expliquer en faisant référence aux apports nutritifs et lumineux."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Consommation de dioxyde de carbone",
-          "contenu": "Si le pourcentage de $CO_2$ passe de $90\\%$ à $0\\%$ en 8 jours dans une enceinte isolée contenant une plante verte à la lumière, cela démontre que la plante utilise activement ce gaz pour sa nutrition carbonée."
+          "numero": "2.1",
+          "titre": "Le montage témoin et le montage test",
+          "contenu": [
+            "Pour tester un facteur, on réalise deux montages **identiques**, sauf pour un seul facteur. Le **montage témoin** réunit toutes les conditions normales. Le **montage test** supprime **un seul facteur**. On compare ensuite les résultats : si la différence apparaît seulement dans le montage test, on peut en conclure que le facteur supprimé joue un rôle.",
+            "Pour mettre en évidence l’amidon, on utilise l’**eau iodée**, de couleur jaune-brun : en présence d’amidon, elle devient **bleu-violet foncé**. Avant de l’utiliser, on **décolore** la feuille dans de l’alcool chaud pour enlever la chlorophylle, qui masquerait la couleur, puis on la rince à l’eau tiède. Ce test caractérise l’amidon, mais ne prouve pas à lui seul comment il a été fabriqué.",
+            "Pour mettre en évidence le dioxygène produit, on place une plante aquatique, l’élodée, sous un entonnoir renversé dans de l’eau : à la lumière, des **bulles de gaz** montent et s’accumulent dans un tube ; à l’obscurité, le dégagement s’arrête. On peut ensuite montrer que ce gaz ravive la flamme d’une allumette incandescente, ce qui prouve qu’il s’agit de dioxygène.",
+            "Une plante placée à l’obscurité pendant plusieurs jours n’a plus d’amidon dans ses feuilles. Remise à la lumière, elle en fabrique de nouveau. On peut aussi prouver le rôle de la lumière en cachant une partie de la feuille, le rôle de la chlorophylle avec une feuille **panachée** (en partie blanche), le rôle de l’eau avec une plante que l’on n’arrose pas."
+          ],
+          "attention": "Méthode et pièges fréquents : ne change jamais deux facteurs à la fois dans un montage test, sinon on ne saurait pas lequel est responsable. Pense aussi à décolorer la feuille avant de verser l’eau iodée, sinon la chlorophylle verte masque la couleur et le résultat est impossible à lire.",
+          "tableau": {
+            "titre": "Trois expériences classiques",
+            "headers": [
+              "Facteur testé",
+              "Montage test",
+              "Résultat à l’eau iodée"
+            ],
+            "rows": [
+              [
+                "Lumière",
+                "partie de la feuille cachée par un cache noir",
+                "partie cachée jaune, partie éclairée bleu-violet"
+              ],
+              [
+                "Chlorophylle",
+                "feuille panachée : zones vertes et blanches",
+                "zones vertes bleu-violet, zones blanches jaunes"
+              ],
+              [
+                "Eau",
+                "plante non arrosée pendant plusieurs jours",
+                "plante qui se fane, peu ou pas d’amidon"
+              ]
+            ]
+          },
+          "exemples_resolus": [
+            {
+              "titre": "Rôle de la lumière",
+              "enonce": "On couvre la moitié d’une feuille avec un cache noir, on laisse la plante au soleil quelques heures, puis on décolore la feuille et on ajoute de l’eau iodée. La partie éclairée devient bleu-violet, la partie cachée reste jaune. Que conclure ?",
+              "etapes": [
+                "La partie éclairée est le montage témoin : elle a toutes les conditions, donc elle fabrique de l’amidon.",
+                "La partie cachée est le montage test : on a supprimé seulement la lumière, et il n’y a pas d’amidon.",
+                "La seule différence entre les deux parties est la lumière."
+              ],
+              "conclusion": "La lumière est indispensable à la fabrication de l’amidon par la feuille."
+            }
+          ]
         }
-      ],
-      "formules": [
-        "\\text{Dioxyde de carbone} (CO_2) + \\text{Eau} (H_2O) \\xrightarrow{\\text{Lumière}} \\text{Matière organique} + \\text{Dioxygène} (O_2)"
       ]
     }
   ],
@@ -69,162 +199,300 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Définitions et classification des végétaux",
-      "enonce": "1- Définis les mots suivants : végétal chlorophyllien, plante autotrophe, plante hétérotrophe.\n2- Cite un exemple de végétal autotrophe et un exemple de végétal hétérotrophe.",
+      "titre": "Autotrophe ou hétérotrophe ?",
+      "enonce": "Classe : manguier, lion, mil, champignon, criquet, algue verte.",
       "corrige_etapes": [
-        "1a- Végétal chlorophyllien : Plante possédant un pigment vert (la chlorophylle) lui permettant de capter l'énergie lumineuse.",
-        "1b- Plante autotrophe : Organisme capable de fabriquer sa propre matière organique à partir d'éléments minéraux et de lumière.",
-        "1c- Plante hétérotrophe : Organisme incapable de fabriquer sa matière organique et qui se nourrit de matière organique préexistante.",
-        "2- Exemple autotrophe : Le manguier ou le niébé. Exemple hétérotrophe : Un champignon comme le champignon de Paris (ou laCuscute, plante parasite sans chlorophylle)."
+        "Autotrophes : manguier, mil et algue verte, qui fabriquent leur matière avec de l’eau, des sels minéraux, du CO₂ et de la lumière.",
+        "Hétérotrophes : lion, champignon et criquet, qui consomment de la matière organique déjà fabriquée.",
+        "Le champignon n’a pas de chlorophylle : il ne peut pas être autotrophe."
       ],
-      "necessite_schema": false
+      "necessite_schema": false,
+      "description_schema": ""
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Vrai ou Faux et correction",
-      "enonce": "Parmi les affirmations suivantes, recopie les exactes et corrige les inexactes :\na) Les végétaux chlorophylliens se nourrissent de substances organiques.\nb) En présence de la lumière, les plantes vertes absorbent du dioxyde de carbone.\nc) Les végétaux chlorophylliens produisent des aliments à partir de substances organiques.\nd) Les végétaux chlorophylliens absorbent de l'oxygène pour produire des aliments.",
+      "titre": "Les cinq éléments",
+      "enonce": "Cite les cinq éléments indispensables pour qu’une feuille fabrique de l’amidon et indique par où chacun entre dans la plante.",
       "corrige_etapes": [
-        "a) Inexacte. Correction : Les végétaux chlorophylliens se nourrissent de substances minérales (eau, sels minéraux, dioxyde de carbone).",
-        "b) Exacte.",
-        "c) Inexacte. Correction : Les végétaux chlorophylliens produisent des substances organiques à partir de substances minérales.",
-        "d) Inexacte. Correction : Les végétaux chlorophylliens absorbent du dioxyde de carbone (et non de l'oxygène) pour produire des aliments."
+        "Eau et sels minéraux : puisés dans le sol par les poils absorbants des racines.",
+        "Dioxyde de carbone : pris dans l’air par les stomates des feuilles ; lumière : captée par les feuilles.",
+        "Chlorophylle : pigment vert des cellules de la feuille, qui capte la lumière et permet la photosynthèse."
       ],
-      "necessite_schema": false
+      "necessite_schema": false,
+      "description_schema": ""
     },
     {
       "numero": 3,
-      "type": "Approfondissement",
-      "titre": "Suivi de la croissance d'un plant de haricot",
-      "enonce": "Un élève sème une graine de haricot le 2 mars et mesure chaque jour la taille de la plante :\n- 4 mars : $2\\text{ mm}$\n- 5 mars : $5\\text{ mm}$\n- 6 mars : $10\\text{ mm}$\n- 7 mars : $15\\text{ mm}$\n- 8 mars : $20\\text{ mm}$\n- 9 mars : $25\\text{ mm}$\n1- Trace la courbe représentant la taille en fonction des dates.\n2- Décris l'évolution de la taille de la plante.\n3- Explique cette évolution.",
+      "type": "Application",
+      "titre": "Réactif de l’amidon",
+      "enonce": "On verse de l’eau iodée sur trois aliments : un morceau de manioc, un peu d’huile, une feuille de laitue décolorée. Seul le manioc devient bleu-violet. Que peux-tu dire ?",
       "corrige_etapes": [
-        "1- Traçage de la courbe avec les dates en abscisse ($X$) et la taille en millimètres en ordonnée ($Y$).",
-        "2- Description : La taille de la plante augmente régulièrement de façon continue pour passer de $2\\text{ mm}$ à $25\\text{ mm}$.",
-        "3- Explication : La plante absorbe l'eau, les sels minéraux du sol et utilise la lumière pour fabriquer sa propre matière organique, ce qui entraîne sa croissance en taille."
+        "Le manioc contient de l’amidon : l’eau iodée jaune-brun devient bleu-violet foncé en sa présence.",
+        "L’huile et la laitue décolorée n’en contiennent pas, ou très peu, car la couleur de l’eau iodée ne change pas.",
+        "Le manioc est un tubercule : il stocke l’amidon fabriqué par les feuilles."
       ],
-      "necessite_schema": true,
-      "description_schema": "Courbe montrant la croissance linéaire de la taille d'un plant de haricot en fonction des jours du mois de mars."
+      "necessite_schema": false,
+      "description_schema": ""
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Relation entre $CO_2$ et plantes chlorophylliennes",
-      "enonce": "Dans une enceinte hermétique contenant une plante verte exposée à la lumière, on mesure le pourcentage de $CO_2$ sur 9 jours :\nJours : 1, 2, 3, 4, 5, 6, 7, 8, 9\n$CO_2$ (\\%) : 90, 85, 70, 55, 40, 25, 10, 0, 0\n1- Trace la courbe du pourcentage de $CO_2$ en fonction du temps.\n2- Décris l'évolution de ce pourcentage.\n3- Explique cette évolution.",
+      "type": "Approfondissement",
+      "titre": "Interpréter une expérience",
+      "enonce": "Deux plantes identiques sont placées au soleil. La plante A est arrosée, la plante B n’est pas arrosée pendant quinze jours. Quel facteur est testé ? Quel est le montage témoin ? Que va-t-il se passer ?",
       "corrige_etapes": [
-        "1- Représentation graphique du pourcentage de $CO_2$ en ordonnée en fonction du temps en jours en abscisse.",
-        "2- Le pourcentage de $CO_2$ diminue progressivement du jour 1 ($90\\%$) jusqu'à s'annuler totalement au jour 8 ($0\\%$), puis se stabilise à $0\\%$.",
-        "3- Explication : La plante verte absorbe le dioxyde de carbone présent dans l'enceinte pour réaliser sa production de matière organique sous l'effet de la lumière."
+        "Le facteur testé est l’eau ; la plante A est le montage témoin, car elle a toutes les conditions normales.",
+        "La plante B se fane et peut mourir : sans eau, elle ne peut pas fabriquer de matière organique ni transporter les sels minéraux.",
+        "La seule différence entre les deux plantes est l’arrosage : on peut donc conclure que l’eau est indispensable."
       ],
-      "necessite_schema": true,
-      "description_schema": "Graphique représentant la baisse décroissante du taux de dioxyde de carbone de $90\\%$ à $0\\%$ sur une période de 9 jours."
+      "necessite_schema": false,
+      "description_schema": ""
     },
     {
       "numero": 5,
       "type": "Approfondissement",
-      "titre": "Le plant de mil à l'obscurité",
-      "enonce": "À Kaffrine, Awa plante deux plants de mil identiques dans deux pots. Le plant A est placé dehors, au soleil ; le plant B est placé dans une case fermée, sans lumière. Les deux plants sont arrosés de la même façon. Après dix jours, le plant A est vert et a grandi, tandis que le plant B est jaunâtre et chétif.\n1) Quelle condition diffère entre les deux plants ?\n2) Explique pourquoi le plant B jaunit et ne grandit presque pas.\n3) Quelles substances le plant A prélève-t-il dans son milieu pour fabriquer sa matière organique ? Où les prélève-t-il ?",
+      "titre": "La feuille panachée",
+      "enonce": "Une feuille panachée (zones vertes et zones blanches) est exposée au soleil puis testée à l’eau iodée après décoloration. Quel résultat attend-on ? Quel facteur est testé ?",
       "corrige_etapes": [
-        "1) Seule la lumière diffère : le plant A en reçoit, le plant B n'en reçoit pas.",
-        "2) Sans lumière, la plante chlorophyllienne ne peut pas fabriquer sa matière organique. La chlorophylle, qui donne la couleur verte, n'est plus maintenue ; le plant jaunit et manque de matière pour grandir.",
-        "3) Le plant A prélève l'eau et les sels minéraux par ses racines, et le dioxyde de carbone de l'air par ses feuilles. Grâce à la lumière, il les transforme en matière organique et rejette du dioxygène."
+        "Les zones vertes deviennent bleu-violet : elles contiennent de la chlorophylle et ont fabriqué de l’amidon.",
+        "Les zones blanches restent jaunes : sans chlorophylle, pas de fabrication d’amidon.",
+        "Le facteur testé est la chlorophylle ; la lumière est la même pour toute la feuille."
       ],
       "necessite_schema": false,
       "description_schema": ""
     },
     {
       "numero": 6,
-      "type": "Approfondissement",
-      "titre": "Le test à l'eau iodée sur une feuille de gombo",
-      "enonce": "Dans un jardin de Dakar, une élève recouvre la moitié d'une feuille de gombo, encore sur la plante, avec du papier aluminium, et laisse l'autre moitié au soleil pendant deux jours. Elle détache ensuite la feuille, la plonge dans l'eau chaude, puis dans l'alcool pour la décolorer, et ajoute de l'eau iodée.\nRésultat : la partie restée au soleil devient bleu-noir ; la partie couverte reste jaune-brun.\n1) Quelle substance l'eau iodée colore-t-elle en bleu-noir ?\n2) Que révèle la partie bleu-noir ? Que révèle la partie jaune-brun ?\n3) Quel facteur varie entre les deux parties de la feuille ?\n4) Quelle conclusion peux-tu tirer sur les conditions nécessaires à la fabrication de cette substance ?\n5) Écris le bilan de la photosynthèse en mots.",
+      "type": "Sujet_Examen",
+      "titre": "Un champ de mil",
+      "enonce": "Sujet : un paysan constate que le mil planté à l’ombre épaisse d’un grand arbre pousse mal. a) Quel facteur manque ? b) Décris une expérience pour le prouver. c) Quel gaz est rejeté par les plants de mil en pleine lumière ? d) Le mil est-il autotrophe ou hétérotrophe ? Justifie.",
       "corrige_etapes": [
-        "1) L'eau iodée colore l'amidon en bleu-noir.",
-        "2) La partie bleu-noir contient de l'amidon : la feuille en a fabriqué. La partie jaune-brun n'en contient pas.",
-        "3) Seule la lumière varie : une moitié est éclairée, l'autre est à l'obscurité.",
-        "4) La feuille fabrique l'amidon seulement quand elle est éclairée : la lumière est nécessaire à la photosynthèse (avec l'eau, le dioxyde de carbone et la chlorophylle).",
-        "5) Eau + dioxyde de carbone $\\xrightarrow{\\text{lumière, chlorophylle}}$ matière organique (sucres, amidon) + dioxygène.",
-        "Conclusion : les végétaux chlorophylliens fabriquent leurs aliments à la lumière."
+        "a) Il manque de la lumière : sans elle, la chlorophylle ne peut pas fabriquer de matière organique.",
+        "b) On cache une partie d’une feuille avec un cache noir, on laisse la plante au soleil, puis on décolore la feuille et on ajoute de l’eau iodée : seule la partie éclairée devient bleu-violet.",
+        "c) Le dioxygène. d) Le mil est autotrophe : il fabrique sa matière avec de l’eau, des sels minéraux, du CO₂ et de la lumière."
       ],
-      "necessite_schema": false
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [
     {
-      "question": "Qu'est-ce qu'un végétal chlorophyllien ?",
+      "question": "Une plante verte absorbe par ses feuilles :",
       "options": [
-        "Un végétal sans feuilles",
-        "Un végétal qui possède de la chlorophylle et produit sa matière",
-        "Un végétal qui se nourrit d'animaux",
-        "Un champignon souterrain"
+        "le dioxyde de carbone",
+        "le sable",
+        "l’eau du sol",
+        "les sels minéraux"
       ],
-      "correctIndex": 1,
-      "explanation": "Le végétal chlorophyllien contient de la chlorophylle et élabore sa matière organique."
+      "correctIndex": 0,
+      "explanation": "Elle prélève le CO₂ de l’air."
     },
     {
-      "question": "Quel gaz est absorbé par la plante chlorophyllienne à la lumière ?",
+      "question": "Les poils absorbants des racines prélèvent :",
       "options": [
-        "Le dioxygène",
-        "Le diazote",
-        "Le dioxyde de carbone",
-        "L'hydrogène"
+        "de l’eau et des sels minéraux",
+        "du CO₂",
+        "de la lumière",
+        "du dioxygène"
       ],
-      "correctIndex": 2,
-      "explanation": "Les plantes vertes absorbent le dioxyde de carbone pour leur nutrition carbonée."
+      "correctIndex": 0,
+      "explanation": "Ils absorbent la solution du sol."
     },
     {
-      "question": "Que signifie le terme autotrophe ?",
+      "question": "Le pigment vert des feuilles est :",
       "options": [
-        "Se nourrir des autres",
-        "Fabriquer sa propre matière organique",
-        "Vivre sans eau",
-        "Vivre dans l'obscurité"
+        "la chlorophylle",
+        "l’amidon",
+        "le dioxygène",
+        "la sève"
       ],
-      "correctIndex": 1,
-      "explanation": "Autotrophe signifie se nourrir soi-même en produisant ses propres substances organiques."
+      "correctIndex": 0,
+      "explanation": "La chlorophylle capte la lumière."
     },
     {
-      "question": "Quelle est l'énergie indispensable à la production de matière par les plantes chlorophylliennes ?",
+      "question": "Le gaz rejeté à la lumière est :",
       "options": [
-        "L'énergie mécanique",
-        "L'énergie thermique uniquement",
-        "L'énergie lumineuse",
-        "L'énergie nucléaire"
+        "le dioxygène",
+        "le dioxyde de carbone",
+        "l’azote",
+        "le butane"
       ],
-      "correctIndex": 2,
-      "explanation": "L'énergie lumineuse (solaire) est captée par la chlorophylle pour activer la photosynthèse."
+      "correctIndex": 0,
+      "explanation": "La photosynthèse rejette du dioxygène."
+    },
+    {
+      "question": "L’eau iodée devient bleu-violet en présence :",
+      "options": [
+        "d’amidon",
+        "de sel",
+        "de sucre",
+        "d’huile"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est le test de l’amidon."
+    },
+    {
+      "question": "Pourquoi décolore-t-on la feuille avant le test ?",
+      "options": [
+        "pour enlever la chlorophylle verte",
+        "pour la sécher",
+        "pour la goûter",
+        "pour la peser"
+      ],
+      "correctIndex": 0,
+      "explanation": "La chlorophylle masquerait la couleur."
+    },
+    {
+      "question": "Un montage témoin :",
+      "options": [
+        "réunit toutes les conditions",
+        "supprime tous les facteurs",
+        "n’existe pas",
+        "supprime deux facteurs"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est la référence de comparaison."
+    },
+    {
+      "question": "Une plante autotrophe est :",
+      "options": [
+        "un producteur",
+        "un parasite",
+        "un décomposeur",
+        "un carnivore"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle fabrique sa propre matière."
+    },
+    {
+      "question": "Un animal est :",
+      "options": [
+        "hétérotrophe",
+        "autotrophe",
+        "chlorophyllien",
+        "producteur"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il consomme de la matière organique."
+    },
+    {
+      "question": "La sève brute contient :",
+      "options": [
+        "de l’eau et des sels minéraux",
+        "de l’amidon",
+        "de l’huile",
+        "du dioxygène"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle monte des racines vers les feuilles."
+    },
+    {
+      "question": "Le manioc est riche en amidon car c’est :",
+      "options": [
+        "un tubercule de réserve",
+        "une feuille",
+        "une fleur",
+        "une racine pivotante creuse"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il stocke l’amidon fabriqué par les feuilles."
     }
   ],
   "fiche_memo": [
-    "Un végétal chlorophyllien possède de la chlorophylle lui conférant sa couleur verte.",
-    "Une plante autotrophe produit sa matière organique à partir d'éléments minéraux et de lumière.",
-    "Les substances minérales absorbées sont l'eau, les sels minéraux et le dioxyde de carbone.",
-    "L'augmentation de la taille et de la masse d'un plant témoigne de la production de matière.",
-    "En présence de lumière, les plantes consomment du dioxyde de carbone ($CO_2$)."
+    "Photosynthèse : eau + sels minéraux + CO₂, avec lumière et chlorophylle, donnent matière organique + dioxygène.",
+    "Racines : eau et sels minéraux (sève brute) ; feuilles : CO₂ par les stomates.",
+    "Autotrophe : fabrique sa matière avec du minéral ; hétérotrophe : consomme de la matière organique.",
+    "Test de l’amidon : eau iodée jaune-brun devient bleu-violet.",
+    "Expérience : montage témoin (toutes conditions) et montage test (un seul facteur supprimé).",
+    "La plante stocke l’amidon dans des réserves : tubercules, graines, fruits."
   ],
   "lexique": [
     {
+      "terme": "Chlorophylle",
+      "definition": "Pigment vert des feuilles qui capte la lumière."
+    },
+    {
+      "terme": "Photosynthèse",
+      "definition": "Fabrication de matière organique par la feuille verte à la lumière."
+    },
+    {
       "terme": "Autotrophe",
-      "definition": "Se dit d'un organisme capable de fabriquer sa matière organique à partir de substances minérales."
+      "definition": "Être vivant qui fabrique sa matière à partir de matière minérale."
     },
     {
       "terme": "Hétérotrophe",
-      "definition": "Se dit d'un organisme qui se nourrit de matière organique produite par d'autres êtres vivants."
+      "definition": "Être vivant qui se nourrit de matière organique d’autres êtres vivants."
     },
     {
-      "terme": "Chlorophylle",
-      "definition": "Pigment vert présent dans les chloroplastes captant l'énergie lumineuse."
+      "terme": "Amidon",
+      "definition": "Matière organique de réserve des plantes."
     },
     {
-      "terme": "Matière organique",
-      "definition": "Matière fabriquée par les êtres vivants (sucres, protéines, lipides)."
+      "terme": "Sève brute",
+      "definition": "Eau et sels minéraux qui montent des racines aux feuilles."
     },
     {
-      "terme": "Matière minérale",
-      "definition": "Substance inorganique d'origine naturelle (eau, sels minéraux, dioxyde de carbone)."
+      "terme": "Stomate",
+      "definition": "Petite ouverture des feuilles par laquelle passent les gaz."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Liste",
+      "front": "Cinq éléments de la photosynthèse ?",
+      "back": "Eau, sels minéraux, dioxyde de carbone, lumière, chlorophylle."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un autotrophe ?",
+      "back": "Un être vivant qui fabrique sa propre matière à partir de matière minérale."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment prouver la présence d’amidon ?",
+      "back": "Avec l’eau iodée : elle devient bleu-violet."
+    },
+    {
+      "tag": "Méthode",
+      "front": "À quoi sert le montage témoin ?",
+      "back": "À comparer avec le montage test où un seul facteur est supprimé."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que la photosynthèse ?",
+      "back": "La fabrication de matière organique par la feuille verte à la lumière."
+    },
+    {
+      "tag": "Définition",
+      "front": "Où la plante stocke-t-elle l’amidon ?",
+      "back": "Dans ses réserves : tubercules, graines, fruits."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
   },
-  "partie": "SCIENCES DE LA VIE",
-  "resume_court": "Étude de la capacité des végétaux chlorophylliens à produire leur propre matière organique à partir d'éléments minéraux et de lumière."
+  "partie": "Partie 2 : Thème 2, La production d’aliments",
+  "resume_court": "Citer les conditions de fabrication de la matière organique par la plante verte (eau, sels minéraux, dioxyde de carbone, lumière, chlorophylle), interpréter des expériences à l’eau iodée avec montage témoin, distinguer autotrophes et hétérotrophes.",
+  "schemas": [
+    {
+      "id": "6s-04-matiere-organique",
+      "titre": "Schéma : fabrication de matière organique par la plante verte",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la production de matière organique par une plante verte : l’eau et les sels minéraux absorbés par les racines, le dioxyde de carbone entrant par les feuilles, la lumière captée par la chlorophylle, et production d’amidon et de dioxygène\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La plante verte fabrique sa matière</text>\n  <rect x=\"20\" y=\"50\" width=\"190\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"115\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Racines</text><text x=\"115\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">eau + sels minéraux</text><text x=\"115\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">poils absorbants</text>\n  <rect x=\"20\" y=\"135\" width=\"190\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"115\" y=\"161\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Air</text><text x=\"115\" y=\"181\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">dioxyde de carbone (CO₂)</text><text x=\"115\" y=\"195\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">entre par les feuilles</text>\n  <rect x=\"20\" y=\"220\" width=\"190\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"115\" y=\"246\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Soleil</text><text x=\"115\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">lumière</text><text x=\"115\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">captée par la chlorophylle</text>\n  <line x1=\"212\" y1=\"85\" x2=\"256\" y2=\"85\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"256,77 270,85 256,93\" fill=\"#0F172A\"/><line x1=\"212\" y1=\"170\" x2=\"256\" y2=\"170\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"256,162 270,170 256,178\" fill=\"#0F172A\"/><line x1=\"212\" y1=\"255\" x2=\"256\" y2=\"255\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"256,247 270,255 256,263\" fill=\"#0F172A\"/>\n  <rect x=\"272\" y=\"50\" width=\"190\" height=\"240\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"367\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Feuille verte</text><text x=\"367\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">chlorophylle</text><text x=\"367\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">fabrique la matière</text><text x=\"367\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">organique</text><text x=\"367\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">(photosynthèse)</text>\n  <line x1=\"464\" y1=\"140\" x2=\"506\" y2=\"140\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"506,132 520,140 506,148\" fill=\"#0F172A\"/><line x1=\"464\" y1=\"190\" x2=\"506\" y2=\"190\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"506,182 520,190 506,198\" fill=\"#0F172A\"/>\n  <rect x=\"522\" y=\"110\" width=\"180\" height=\"50\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"612\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Amidon</text><text x=\"612\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">matière organique</text>\n  <rect x=\"522\" y=\"175\" width=\"180\" height=\"50\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"612\" y=\"197\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Dioxygène (O₂)</text><text x=\"612\" y=\"213\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">rejeté dans l’air</text>\n  <text x=\"612\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Test de l’amidon :</text><text x=\"612\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">eau iodée = bleu-violet</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Les racines absorbent l’eau et les sels minéraux ; les feuilles absorbent le dioxyde de carbone."
+        },
+        {
+          "num": 2,
+          "label": "La chlorophylle capte la lumière dans la feuille verte."
+        },
+        {
+          "num": 3,
+          "label": "La plante produit de l’amidon et rejette du dioxygène."
+        }
+      ]
+    }
+  ]
 }

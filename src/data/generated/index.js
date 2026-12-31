@@ -160611,63 +160611,277 @@ export const GENERATED_CHAPTERS_RAW = [
     "titre_chapitre": "Les composantes de l’environnement",
     "duree_heures": 4,
     "objectifs_pedagogiques": [
-      "Identifier les composantes de l'environnement",
-      "Classer les composantes de l'environnement selon des critères déterminés",
-      "Réaliser un herbier",
-      "Réaliser une collection d'animaux"
+      "Distinguer les composantes vivantes et non vivantes d’un environnement.",
+      "Citer les six critères qui caractérisent un être vivant.",
+      "Décrire les couches d’un sol et ses constituants.",
+      "Préparer une sortie de terrain, réaliser un herbier et rédiger un compte rendu."
     ],
     "prerequis": [
-      "Observations de la nature au cours de l'école élémentaire",
-      "Notion de vivant et de non-vivant dans le langage courant"
+      "Savoir observer et décrire ce que l’on voit.",
+      "Connaître quelques animaux et plantes de son quartier."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Lequel de ces éléments est non vivant ?",
+        "options": [
+          "Le sable",
+          "Le manguier",
+          "Le criquet",
+          "Le champignon"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le sable appartient au milieu physique : il ne naît pas, ne grandit pas, ne se reproduit pas."
+      },
+      {
+        "question": "Un baobab est-il un être vivant ?",
+        "options": [
+          "Oui, il naît, grandit, se nourrit et se reproduit",
+          "Non, il ne bouge pas",
+          "Non, il n’a pas de bouche",
+          "Seulement quand il a des feuilles"
+        ],
+        "correctIndex": 0,
+        "explanation": "Une plante est un être vivant même si elle reste fixée au sol."
+      },
+      {
+        "question": "L’ensemble des animaux d’un milieu s’appelle :",
+        "options": [
+          "la faune",
+          "la flore",
+          "le sol",
+          "l’herbier"
+        ],
+        "correctIndex": 0,
+        "explanation": "La faune désigne les animaux, la flore les végétaux."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Définition et découverte de l'environnement",
-        "explication_complete": [
-          "L'environnement désigne tout ce qui nous entoure. Il englobe l'ensemble des éléments naturels et artificiels, vivants ou non vivants, qui se trouvent dans un espace donné et interagissent entre eux.",
-          "Dans un paysage sénégalais, que ce soit dans un milieu urbain comme Dakar ou dans un milieu naturel comme une zone rurale de la Casamance, l'environnement se compose d'une multitude d'éléments variés : des êtres vivants (arbres, animaux, hommes) et des éléments non vivants (roches, eau, air, constructions humaines)."
+        "titre": "Les composantes d’un environnement",
+        "introduction": [
+          "Quand tu regardes la cour de ton collège, un marigot de Casamance ou le bord d’une route à Dakar, tu vois des arbres, des insectes, de la terre, de l’eau, des pierres. Tous ces éléments forment un **environnement**. Pour le comprendre, le biologiste commence par un travail simple : observer, nommer, puis classer ce qu’il voit. Dans ce chapitre, tu apprends à distinguer ce qui est vivant de ce qui ne l’est pas, et à observer un milieu comme un scientifique."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Définition de l'environnement",
-            "contenu": "L'environnement est l'ensemble des éléments biotiques (vivants) et abiotiques (non vivants) qui entourent un organisme ou un être humain."
-          }
-        ]
-      },
-      {
-        "titre": "2. Le monde vivant et le monde non vivant",
-        "explication_complete": [
-          "Les composantes de l'environnement peuvent être scindées en deux grandes catégories fondamentales : le monde vivant et le monde non vivant.",
-          "Un être vivant se caractérise par des propriétés biologiques précises : il naît, grandit, se nourrit, se reproduit et meurt. Il respire et réagit aux stimuli de son milieu. Exemples : les moustiques, les baobabs, les oiseaux, les humains.",
-          "Le monde non vivant, ou milieu physique, regroupe les éléments minéraux et les créations artificielles qui ne possèdent pas les attributs de la vie. Exemples : l'eau du fleuve Sénégal, le sable de la plage, les roches, l'air, ainsi que les objets fabriqués par l'homme comme les voitures ou les bâtiments."
-        ],
-        "encadres": [
-          {
-            "type": "ATTENTION",
-            "titre": "Piège fréquent sur le mouvement",
-            "contenu": "Attention, tous les êtres vivants ne se déplacent pas. Par exemple, les végétaux (arbres, fleurs, herbes) sont des êtres vivants fixés au sol qui ne se déplacent pas d'un endroit à un autre."
+            "numero": "1.1",
+            "titre": "Milieu physique et êtres vivants",
+            "contenu": [
+              "Un **environnement** (ou **milieu de vie**) est l’ensemble des éléments qui entourent un être vivant et avec lesquels il est en relation. Il comprend toujours deux grands ensembles. Le **milieu physique**, ou ensemble des composantes **non vivantes**, rassemble l’**eau**, l’**air**, le **sol**, les **roches**, mais aussi la **lumière** et la **température**. Les **êtres vivants** forment la **faune** (tous les animaux), la **flore** (tous les végétaux) et les **micro-organismes** (bactéries, certains champignons), trop petits pour être vus à l’œil nu.",
+              "Ces deux ensembles ne sont pas séparés : ils sont en **interaction**. La plante puise l’eau et les sels minéraux du sol et utilise la lumière ; l’animal respire l’air, boit l’eau et s’abrite dans les roches ou la terre ; en mourant, les êtres vivants enrichissent le sol. Au bord du fleuve Sénégal, par exemple, l’eau douce, la vase et le soleil permettent à des roseaux, des nénuphars, des poissons et des hérons de vivre ensemble.",
+              "Un environnement peut être **naturel** (forêt de Casamance, savane du Niokolo-Koba, plage de la Petite-Côte) ou **aménagé** par l’Homme (champ de mil, jardin du collège, parc de Hann à Dakar). Dans les deux cas, on retrouve les mêmes composantes ; seule leur proportion change."
+            ],
+            "attention": "Méthode et pièges fréquents : pour classer un élément, demande-toi toujours « naît-il, grandit-il, se reproduit-il ? ». Un arbre ne marche pas, mais il est vivant. Une voiture bouge et consomme du carburant, mais elle n’est pas vivante, car elle est fabriquée et ne se reproduit pas. Le feu et le vent bougent aussi sans être vivants.",
+            "tableau": {
+              "titre": "Les composantes d’un environnement",
+              "headers": [
+                "Composante",
+                "Exemples observés",
+                "Appartient à"
+              ],
+              "rows": [
+                [
+                  "Animaux",
+                  "chèvre, margouillat, criquet, héron",
+                  "faune (vivant)"
+                ],
+                [
+                  "Végétaux",
+                  "baobab, manguier, herbe, nénuphar",
+                  "flore (vivant)"
+                ],
+                [
+                  "Micro-organismes",
+                  "bactéries du sol, levures",
+                  "vivant, invisible à l’œil nu"
+                ],
+                [
+                  "Eau, air",
+                  "eau du puits, vent",
+                  "milieu physique"
+                ],
+                [
+                  "Sol, roches",
+                  "sable, argile, basalte",
+                  "milieu physique"
+                ],
+                [
+                  "Lumière, température",
+                  "soleil, chaleur de l’harmattan",
+                  "milieu physique"
+                ]
+              ]
+            }
           },
           {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Classement des éléments",
-            "contenu": "Dans la liste (Mur, Arbre, Roche, Eau, Oiseau, Papillon), les éléments vivants sont l'arbre, l'oiseau et le papillon. Les éléments non vivants sont le mur, la roche et l'eau."
+            "numero": "1.2",
+            "titre": "À quoi reconnaît-on un être vivant ?",
+            "contenu": [
+              "Un être vivant se reconnaît à plusieurs **critères** qui se retrouvent chez tous les animaux et tous les végétaux. Il **naît** (à partir d’un œuf, d’une graine ou d’un être semblable), il **se nourrit**, il **respire**, il **grandit**, il **se reproduit** et il **meurt**. Aucun de ces critères pris seul ne suffit : une pierre peut grossir par dépôt de matière, mais elle ne se nourrit pas et ne se reproduit pas.",
+              "Les végétaux sont des êtres vivants parce qu’ils remplissent les mêmes critères : une graine d’arachide germe (naissance), la plante absorbe de l’eau (nutrition), échange des gaz avec l’air (respiration), grandit, fleurit et produit des gousses (reproduction), puis se dessèche (mort). L’absence de déplacement apparent ne prouve rien.",
+              "Quand on hésite, on cherche d’abord les critères manquants. Le sable, l’eau ou la roche ne remplissent aucun critère : ils appartiennent au milieu physique. Le bois d’une table est un cas particulier : il vient d’un arbre qui a vécu, mais il n’est plus vivant."
+            ],
+            "tableau": {
+              "titre": "Les critères du vivant",
+              "headers": [
+                "Critère",
+                "Chez le manguier",
+                "Chez la chèvre"
+              ],
+              "rows": [
+                [
+                  "Naître",
+                  "germination du noyau",
+                  "naissance d’un chevreau"
+                ],
+                [
+                  "Se nourrir",
+                  "eau et sels minéraux du sol",
+                  "herbe, feuilles, eau"
+                ],
+                [
+                  "Respirer",
+                  "échanges gazeux par les feuilles",
+                  "poumons"
+                ],
+                [
+                  "Grandir",
+                  "tronc et branches plus gros",
+                  "croissance du corps"
+                ],
+                [
+                  "Se reproduire",
+                  "fleurs puis mangues avec noyau",
+                  "portée de chevreaux"
+                ],
+                [
+                  "Mourir",
+                  "dessèchement",
+                  "décès de l’animal"
+                ]
+              ]
+            },
+            "exemples_resolus": [
+              {
+                "titre": "Classer des éléments",
+                "enonce": "Classe en « vivant » ou « milieu physique » : eau du puits, tisserin, roche basaltique, cocotier, air, fourmi.",
+                "etapes": [
+                  "On teste chaque élément avec les critères du vivant : naît, se nourrit, respire, grandit, se reproduit, meurt.",
+                  "Le tisserin (oiseau), le cocotier (arbre) et la fourmi (insecte) remplissent tous les critères.",
+                  "L’eau du puits, la roche basaltique et l’air ne remplissent aucun critère."
+                ],
+                "conclusion": "Êtres vivants : tisserin, cocotier, fourmi. Milieu physique : eau du puits, roche basaltique, air."
+              }
+            ]
+          }
+        ],
+        "schema_ids": [
+          "6s-01-environnement"
+        ]
+      },
+      {
+        "titre": "Le sol, un élément essentiel du milieu",
+        "introduction": [
+          "Sous nos pieds, le sol est à la fois un **support** pour les êtres vivants, une **réserve d’eau et de sels minéraux** pour les plantes et un **abri** pour de nombreux animaux. Le comprendre aide à expliquer pourquoi certaines cultures réussissent dans un endroit et pas dans un autre."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Les couches et les constituants du sol",
+            "contenu": [
+              "Si l’on creuse une tranchée dans un jardin, on voit en général plusieurs **couches** superposées. En surface, la **litière** (feuilles mortes, brindilles) recouvre une couche sombre riche en **humus**, produit de la décomposition des débris végétaux et animaux. Vient ensuite la **terre arable**, où poussent les racines, puis une couche plus claire, mêlée de cailloux, et enfin la **roche mère** en profondeur.",
+              "Le sol est un mélange de **constituants** : des grains minéraux (**sable**, **argile**, parfois du calcaire), de l’**humus**, de l’**eau**, de l’**air** et des **êtres vivants** (vers de terre, fourmis, racines, bactéries). Le sable laisse passer l’eau et l’air mais retient peu d’eau ; l’argile retient l’eau mais devient dure et collante. Un bon sol de culture contient un mélange équilibré de sable, d’argile et d’humus.",
+              "Au Sénégal, les sols varient d’une région à l’autre. Dans le Bassin arachidier, on trouve des sols sableux assez pauvres, appelés dior ; dans les Niayes, entre Dakar et Saint-Louis, des sols sableux enrichis en humus où l’on cultive oignons et tomates ; dans la vallée du fleuve, des sols plus argileux adaptés à la riziculture."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confonds pas le sol et la roche. Le sol est la couche meuble de surface, qui contient des êtres vivants et de l’humus. La roche mère est la roche dure en profondeur. Ne dis pas non plus que la terre est entièrement non vivante : elle abrite des racines, des vers, des insectes et des milliards de bactéries.",
+            "tableau": {
+              "titre": "Trois types de sol",
+              "headers": [
+                "Sol",
+                "Constituant dominant",
+                "Propriété observée"
+              ],
+              "rows": [
+                [
+                  "Sableux",
+                  "sable",
+                  "l’eau passe vite, sol léger et pauvre"
+                ],
+                [
+                  "Argileux",
+                  "argile",
+                  "retient l’eau, collant quand il est mouillé"
+                ],
+                [
+                  "Humifère",
+                  "humus",
+                  "sombre, fertile, riche en êtres vivants"
+                ]
+              ]
+            }
           }
         ]
       },
       {
-        "titre": "3. Classification des composantes de l'environnement",
-        "explication_complete": [
-          "Pour mieux étudier l'environnement, on le classe généralement en trois grands groupes : les animaux, les végétaux et le milieu physique.",
-          "Les animaux regroupent tous les êtres vivants mobiles ou capables de se mouvoir à un moment de leur cycle de vie, se nourrissant d'autres êtres vivants (ex. : mouton, pigeon, moustique).",
-          "Les végétaux regroupent les plantes chlorophylliennes, généralement fixées au sol, capables de fabriquer leur propre matière organique (ex. : manguier, herbe, arachide).",
-          "Le milieu physique englobe l'eau, l'air, le sol et les roches qui constituent le support indispensable à la vie de ces organismes."
+        "titre": "Observer sur le terrain",
+        "introduction": [
+          "Une **sortie de terrain** permet d’observer le milieu directement. Elle se prépare avant, se déroule avec méthode et se termine par un compte rendu. L’**herbier** est un des moyens de garder une trace de ce que l’on a observé."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "METHODE",
-            "titre": "Méthode de classification",
-            "contenu": "Face à un paysage ou une image, commencez par lister tous les éléments visibles, puis posez-vous la question de leur appartenance au vivant (animaux, végétaux) ou au non-vivant (milieu physique)."
+            "numero": "3.1",
+            "titre": "Préparer la sortie et réaliser un herbier",
+            "contenu": [
+              "**Avant la sortie**, on précise le but (par exemple : relever les êtres vivants et le milieu physique près d’un marigot), le lieu, le matériel (cahier, crayon, sachets, loupe, sécateur ou ciseaux, journal) et les règles de sécurité et de respect de la nature : ne rien arracher inutilement, ne pas laisser de déchets, rester en groupe.",
+              "**Pendant la sortie**, on observe en silence, on note les éléments **vivants** (faune, flore) et **non vivants** (eau, sol, roches), on décrit le lieu (humide ou sec, ensoleillé ou ombragé) et on fait un petit schéma. Pour garder des plantes sans détruire la population, on récolte seulement une feuille ou un petit rameau.",
+              "**Après la sortie**, on réalise l’**herbier** : on fait sécher les échantillons à plat entre deux feuilles de papier journal sous un livre lourd pendant une semaine environ, puis on les colle sur une fiche cartonnée. Chaque fiche porte le **nom de la plante**, le **lieu** et la **date** de récolte, et le nom de l’élève. Le **compte rendu** rassemble le but, les observations, un schéma et une conclusion."
+            ],
+            "tableau": {
+              "titre": "Les étapes d’une sortie",
+              "headers": [
+                "Étape",
+                "Ce que l’on fait",
+                "Résultat"
+              ],
+              "rows": [
+                [
+                  "Préparer",
+                  "but, lieu, matériel, règles",
+                  "sortie organisée"
+                ],
+                [
+                  "Observer",
+                  "noter vivant et non vivant, schéma",
+                  "observations écrites"
+                ],
+                [
+                  "Récolter",
+                  "une feuille ou un rameau",
+                  "échantillons"
+                ],
+                [
+                  "Sécher et coller",
+                  "presse, fiche cartonnée",
+                  "herbier"
+                ],
+                [
+                  "Conclure",
+                  "compte rendu",
+                  "bilan de la sortie"
+                ]
+              ]
+            },
+            "exemples_resolus": [
+              {
+                "titre": "Compte rendu d’une sortie au bord d’un marigot",
+                "enonce": "Lors d’une sortie au bord d’un marigot en Casamance, on relève : eau douce et vase, palétuviers, nénuphars, crabes violonistes, tilapias, hérons, soleil. Classe ces observations.",
+                "etapes": [
+                  "On repère d’abord les éléments sans critères du vivant : l’eau douce, la vase et le soleil.",
+                  "Les palétuviers et les nénuphars sont des végétaux : ils forment la flore.",
+                  "Les crabes violonistes, les tilapias et les hérons sont des animaux : ils forment la faune."
+                ],
+                "conclusion": "Milieu physique : eau, vase, soleil. Flore : palétuviers, nénuphars. Faune : crabes violonistes, tilapias, hérons."
+              }
+            ]
           }
         ]
       }
@@ -160676,174 +160890,302 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Monde vivant et monde non vivant",
-        "enonce": "1. Quelle est la différence fondamentale entre le monde vivant et le monde non vivant ? 2. Parmi la liste suivante : Mur, Arbre, Roche, Eau, Oiseau, Papillon, Fleur, Mouche, Air, Fer, classe les éléments dans un tableau comportant deux colonnes : Eléments vivants et Eléments non vivants.",
+        "titre": "Trier vivant et milieu physique",
+        "enonce": "Classe ces éléments en « êtres vivants » ou « milieu physique » : eau du puits, tisserin, roche basaltique, cocotier, air, fourmi, sable, champignon.",
         "corrige_etapes": [
-          "1. Le monde vivant est constitué d'organismes qui naissent, grandissent, se nourrissent, se reproduisent et meurent. Le monde non vivant regroupe les éléments minéraux et les objets qui ne manifestent pas ces propriétés.",
-          "2. Tableau complété :\n- Eléments vivants : Arbre, Oiseau, Papillon, Fleur, Mouche.\n- Eléments non vivants : Mur, Roche, Eau, Air, Fer."
+          "Êtres vivants : tisserin (oiseau), cocotier (arbre), fourmi (insecte) et champignon, qui naissent, se nourrissent, grandissent et se reproduisent.",
+          "Milieu physique : eau du puits, roche basaltique, air et sable, qui ne remplissent aucun critère du vivant.",
+          "Pour classer, on teste toujours les critères : naître, se nourrir, respirer, grandir, se reproduire, mourir."
         ],
-        "necessite_schema": false
+        "necessite_schema": false,
+        "description_schema": ""
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Vrai ou Faux et correction",
-        "enonce": "Parmi les phrases suivantes, identifie les justes et corrige les fausses : 1. Un être vivant grandit, se nourrit, se reproduit et meurt. 2. Tous les êtres vivants se déplacent. 3. La fleur fait partie du vivant. 4. L'eau est une composante minérale de l'environnement. 5. L'homme ne fait pas partie des animaux.",
+        "titre": "Une voiture est-elle vivante ?",
+        "enonce": "Une voiture consomme du carburant, dégage des gaz et se déplace. Est-elle un être vivant ? Justifie ta réponse avec les critères du vivant.",
         "corrige_etapes": [
-          "1. Vraie.",
-          "2. Fausse. Correction : Tous les êtres vivants ne se déplacent pas, les végétaux sont fixés au sol.",
-          "3. Vraie.",
-          "4. Vraie.",
-          "5. Fausse. Correction : L'homme fait partie du règne animal (mammifère)."
+          "Non : une voiture est fabriquée par l’Homme, elle ne naît pas et ne grandit pas ; elle n’a donc pas un cycle de vie.",
+          "Elle ne se reproduit pas : une voiture n’en produit pas d’autres, ce sont des usines qui les fabriquent.",
+          "Consommer du carburant et se déplacer ne suffit pas : un être vivant remplit les six critères en même temps."
         ],
-        "necessite_schema": false
+        "necessite_schema": false,
+        "description_schema": ""
       },
       {
         "numero": 3,
-        "type": "Approfondissement",
-        "titre": "Recherche de l'intrus",
-        "enonce": "Recopie chaque suite de mots et souligne le mot qui n'a aucun rapport avec les autres (l'intrus) : Suite 1 : sol, arbre, roche, air, eau. Suite 2 : animal, végétal, se reproduire, roche, se nourrir. Suite 3 : herbe, champignon, arbre, eau, grenouille. Suite 4 : araignée, papillon, pommier, lézard, poule.",
+        "type": "Application",
+        "titre": "Faune, flore ou milieu physique",
+        "enonce": "Dans un jardin, on relève : héron, rosier, argile, ver de terre, eau d’arrosage, bactérie. Range chaque élément dans faune, flore, micro-organismes ou milieu physique.",
         "corrige_etapes": [
-          "Suite 1 : sol, roche, air, eau sont des éléments non vivants ; l'intrus est arbre (élément vivant).",
-          "Suite 2 : animal, végétal, se reproduire, se nourrir concernent le vivant ; l'intrus est roche.",
-          "Suite 3 : herbe, champignon, arbre, grenouille sont des êtres vivants ; l'intrus est eau.",
-          "Suite 4 : araignée, papillon, lézard, poule sont des animaux ; l'intrus est pommier (végétal)."
+          "Faune : héron et ver de terre ; flore : rosier ; micro-organismes : bactérie, invisible à l’œil nu.",
+          "Milieu physique : argile et eau d’arrosage, qui ne sont pas des êtres vivants.",
+          "Le ver de terre vit dans le sol : il fait partie du vivant même s’il reste caché sous la terre."
         ],
-        "necessite_schema": false
+        "necessite_schema": false,
+        "description_schema": ""
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Analyse d'un paysage naturel",
-        "enonce": "À partir de la liste suivante : eau, voiture, pigeon, route, roche, herbe, bâtiment, air, mouton, sol, manguier, classe ces éléments de l'environnement en trois groupes : Animaux, Végétaux, Milieu physique.",
+        "type": "Approfondissement",
+        "titre": "Lire une coupe de sol",
+        "enonce": "Dans une tranchée, on observe de haut en bas : feuilles mortes, terre noire, terre brune avec cailloux, roche dure. Nomme chaque couche et dis dans laquelle poussent surtout les racines.",
         "corrige_etapes": [
-          "Analyser chaque nom de la liste pour déterminer sa nature exacte.",
-          "Groupe Animaux : pigeon, mouton.",
-          "Groupe Végétaux : herbe, manguier.",
-          "Groupe Milieu physique : eau, voiture (artificiel mais composante de l'environnement urbain/routier), route, roche, bâtiment, air, sol."
+          "De haut en bas : litière (feuilles mortes), humus et terre arable (terre noire), couche de cailloux, roche mère (roche dure).",
+          "Les racines poussent surtout dans la terre arable, car elle est riche en humus, en eau et en sels minéraux.",
+          "La roche mère est trop dure pour que les racines puissent la pénétrer."
         ],
-        "necessite_schema": false
+        "necessite_schema": false,
+        "description_schema": ""
       },
       {
         "numero": 5,
         "type": "Approfondissement",
-        "titre": "Les composantes de l'environnement d'un village du Sine",
-        "enonce": "Karim, élève de 6ème à Fatick, décrit ce qu'il voit autour de son village : un baobab, un champ de mil, une mare, des vaches, du sable, une charrette, un puits, des oiseaux, le soleil et le vent.\n1) Classe ces éléments en trois groupes : êtres vivants, éléments non vivants naturels, objets fabriqués par l'homme.\n2) Cite deux éléments non vivants dont le baobab a besoin pour vivre.\n3) En saison sèche, la mare s'assèche. Quelles conséquences cela peut-il avoir sur les plantes et les animaux du village ?",
+        "titre": "Compléter une étiquette d’herbier",
+        "enonce": "Pour un herbier, un élève colle une feuille de manguier sur une fiche sans rien écrire. Que doit-il ajouter et pourquoi ? Cite trois informations et explique l’intérêt de chacune.",
         "corrige_etapes": [
-          "1) Êtres vivants : baobab, mil, vaches, oiseaux. Éléments non vivants naturels : mare, sable, soleil, vent. Objets fabriqués par l'homme : charrette, puits.",
-          "2) Le baobab a besoin d'eau et de lumière (soleil), ainsi que du sol (sable et sels minéraux) et de l'air.",
-          "3) Sans eau, les plantes risquent de se dessécher et les animaux ne trouvent plus de quoi boire. Ils doivent aller chercher l'eau ailleurs, et certains êtres vivants peuvent mourir : les êtres vivants dépendent des éléments non vivants de leur milieu."
+          "Le nom de la plante, pour l’identifier plus tard sans erreur ; le lieu de récolte, pour savoir dans quel milieu elle poussait.",
+          "La date de récolte, pour suivre les saisons et comparer avec d’autres échantillons ; on ajoute aussi le nom de l’élève.",
+          "Sans ces informations, la feuille n’a aucune valeur scientifique : on ne peut ni la retrouver ni la comparer."
         ],
         "necessite_schema": false,
         "description_schema": ""
       },
       {
         "numero": 6,
-        "type": "Application",
-        "titre": "Le lac de Guiers : qui vit dans cet environnement ?",
-        "enonce": "Le lac de Guiers, dans le nord du Sénégal, fournit de l'eau à la ville de Dakar. Sur ses rives, on observe : l'eau du lac, le soleil, le sable, des roseaux, des tilapias, des pélicans, des pêcheurs, des vaches qui viennent boire, ainsi que l'air et la chaleur.\n1) Définis le mot « environnement ».\n2) Classe les éléments de la liste en deux colonnes : monde vivant (composantes biotiques) et monde non vivant (composantes abiotiques).\n3) Quelles composantes sont nécessaires à la vie des tilapias ?\n4) Les pêcheurs prélèvent trop de poissons. Quelles peuvent être les conséquences pour les pélicans ?",
+        "type": "Sujet_Examen",
+        "titre": "Étudier un milieu",
+        "enonce": "Sujet : lors d’une sortie dans la cour du collège, un groupe d’élèves relève : un neem, du sable, des fourmis, une flaque d’eau, un lézard, de l’herbe sèche, un tas de cailloux. a) Dresse un tableau vivant et non vivant. b) Justifie le classement du neem. c) Propose trois règles à respecter pendant la sortie.",
         "corrige_etapes": [
-          "1) L'environnement est l'ensemble des éléments vivants et non vivants qui entourent un être vivant et avec lesquels il est en relation.",
-          "2) - Monde vivant : roseaux, tilapias, pélicans, pêcheurs, vaches.\n- Monde non vivant : eau du lac, soleil, sable, air, chaleur.",
-          "3) Les tilapias ont besoin de l'eau (leur milieu de vie et leur source de dioxygène dissous), d'une température convenable, de lumière pour que les plantes et les algues se développent, et de nourriture (végétaux, petits animaux).",
-          "4) Les pélicans se nourrissent de poissons. S'il y a moins de poissons, ils trouvent moins de nourriture : ils peuvent partir ailleurs ou diminuer en nombre. Les êtres vivants d'un même milieu dépendent les uns des autres.",
-          "Conclusion : dans un environnement, les composantes vivantes et non vivantes sont reliées entre elles."
+          "a) Vivant : neem, fourmis, lézard, herbe. Non vivant : sable, flaque d’eau, cailloux (milieu physique).",
+          "b) Le neem est un arbre : il naît d’une graine, absorbe l’eau et les sels minéraux, grandit et se reproduit par ses fruits ; c’est donc un être vivant, même immobile.",
+          "c) Rester en groupe, ne rien arracher inutilement, ne laisser aucun déchet ; on peut aussi noter tout sur le cahier et respecter les consignes du professeur."
         ],
-        "necessite_schema": false
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
       {
-        "question": "Lequel de ces éléments appartient au monde vivant ?",
+        "question": "Quel élément appartient au milieu physique ?",
         "options": [
-          "Une roche",
-          "Un baobab",
-          "L'eau du robinet",
-          "Un rocher"
+          "Le sol sableux",
+          "Le manguier",
+          "Le criquet",
+          "Le champignon"
         ],
-        "correctIndex": 1,
-        "explanation": "Le baobab est un végétal, c'est donc un être vivant."
+        "correctIndex": 0,
+        "explanation": "Le sol, l’eau, l’air et les roches forment le milieu physique."
       },
       {
-        "question": "Quelle est une caractéristique commune à tous les êtres vivants ?",
+        "question": "La faune désigne :",
         "options": [
-          "Se déplacer en marchant",
-          "Posséder des feuilles",
-          "Naître, grandir et mourir",
-          "Vivre dans l'eau"
+          "l’ensemble des animaux d’un milieu",
+          "l’ensemble des plantes",
+          "les roches",
+          "les saisons"
         ],
-        "correctIndex": 2,
-        "explanation": "Tous les êtres vivants partagent le cycle biologique de la naissance à la mort, en passant par la croissance."
+        "correctIndex": 0,
+        "explanation": "La faune regroupe tous les animaux."
       },
       {
-        "question": "L'air et l'eau font partie de quel ensemble ?",
+        "question": "La flore désigne :",
         "options": [
-          "Le monde vivant",
-          "Le milieu physique",
-          "Les végétaux",
-          "Les animaux"
+          "l’ensemble des végétaux",
+          "l’ensemble des animaux",
+          "l’eau",
+          "le sol"
         ],
-        "correctIndex": 1,
-        "explanation": "L'air et l'eau sont des éléments non vivants qui composent le milieu physique."
+        "correctIndex": 0,
+        "explanation": "La flore regroupe tous les végétaux."
       },
       {
-        "question": "Quel groupe contient uniquement des végétaux ?",
+        "question": "Quel critère n’appartient pas aux critères du vivant ?",
         "options": [
-          "Manguier, herbe, mouton",
-          "Arbre, fleur, herbe",
-          "Pigeon, papillon, manguier",
-          "Roche, sol, eau"
+          "être de couleur verte",
+          "respirer",
+          "grandir",
+          "se reproduire"
         ],
-        "correctIndex": 1,
-        "explanation": "Arbre, fleur et herbe sont tous des végétaux."
+        "correctIndex": 0,
+        "explanation": "La couleur ne définit pas le vivant."
       },
       {
-        "question": "L'homme fait-il partie du monde vivant ?",
+        "question": "Un arbre est un être vivant car :",
         "options": [
-          "Non, il fabrique des machines",
-          "Oui, c'est un être vivant appartenant aux animaux",
-          "Non, il fait partie du milieu physique",
-          "Oui, mais il n'a pas besoin d'eau"
+          "il naît, se nourrit, grandit et se reproduit",
+          "il est grand",
+          "il a des branches",
+          "il ne bouge pas"
         ],
-        "correctIndex": 1,
-        "explanation": "L'homme est un être vivant et se classe parmi les animaux (mammifères)."
+        "correctIndex": 0,
+        "explanation": "Il remplit les critères du vivant."
+      },
+      {
+        "question": "Le sol contient :",
+        "options": [
+          "sable, argile, humus, eau, air et êtres vivants",
+          "seulement des roches",
+          "uniquement de l’eau",
+          "seulement des plantes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le sol est un mélange de constituants minéraux et vivants."
+      },
+      {
+        "question": "L’humus provient :",
+        "options": [
+          "de la décomposition de débris végétaux et animaux",
+          "de la roche mère",
+          "de l’eau de pluie",
+          "du sable"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’humus est de la matière organique décomposée."
+      },
+      {
+        "question": "Quelle couche contient surtout les racines ?",
+        "options": [
+          "La terre arable",
+          "La roche mère",
+          "La litière seule",
+          "Le sable de plage"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les racines poussent dans la terre arable."
+      },
+      {
+        "question": "Un herbier sert à :",
+        "options": [
+          "conserver des plantes séchées et étiquetées",
+          "élever des poissons",
+          "mesurer la température",
+          "fabriquer de l’engrais"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un herbier est une collection de plantes séchées."
+      },
+      {
+        "question": "Sur une étiquette d’herbier, on ne note pas :",
+        "options": [
+          "le prix de la plante",
+          "le nom",
+          "le lieu",
+          "la date"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le prix est sans intérêt scientifique."
+      },
+      {
+        "question": "Quel sol retient le mieux l’eau ?",
+        "options": [
+          "argileux",
+          "sableux",
+          "rocheux sec",
+          "aucun"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’argile retient l’eau."
       }
     ],
     "fiche_memo": [
-      "L'environnement regroupe tout ce qui entoure un être vivant.",
-      "Il se divise en deux grands mondes : le monde vivant et le monde non vivant.",
-      "Les êtres vivants naissent, se nourrissent, grandissent, se reproduisent et meurent.",
-      "Les végétaux sont des êtres vivants fixés au sol, tandis que la plupart des animaux se déplacent.",
-      "Le milieu physique comprend l'eau, l'air, le sol et les roches.",
-      "On classe les éléments en trois catégories principales : animaux, végétaux et milieu physique."
+      "Environnement = milieu physique (eau, air, sol, roches, lumière, température) + êtres vivants (faune, flore, micro-organismes).",
+      "Un être vivant naît, se nourrit, respire, grandit, se reproduit et meurt.",
+      "Les végétaux sont des êtres vivants, même immobiles.",
+      "Sol = sable, argile, humus, eau, air, êtres vivants ; couches : litière, terre arable, roche mère.",
+      "Sol sableux : l’eau passe vite ; sol argileux : retient l’eau.",
+      "Herbier : récolter, sécher, coller, étiqueter (nom, lieu, date)."
     ],
     "lexique": [
       {
         "terme": "Environnement",
-        "definition": "Ensemble des éléments naturels et artificiels, vivants ou non vivants, qui entourent un organisme."
-      },
-      {
-        "terme": "Être vivant",
-        "definition": "Organisme capable de naître, grandir, se nourrir, se reproduire et mourir."
+        "definition": "Ensemble des éléments qui entourent un être vivant."
       },
       {
         "terme": "Milieu physique",
-        "definition": "Ensemble des éléments non vivants de l'environnement (eau, air, sol, roches)."
+        "definition": "Ensemble des composantes non vivantes d’un milieu."
       },
       {
-        "terme": "Végétal",
-        "definition": "Être vivant chlorophyllien, généralement fixé au sol."
+        "terme": "Faune",
+        "definition": "Ensemble des animaux d’un milieu."
       },
       {
-        "terme": "Animal",
-        "definition": "Être vivant doué de sensibilité et généralement capable de mouvement."
+        "terme": "Flore",
+        "definition": "Ensemble des végétaux d’un milieu."
+      },
+      {
+        "terme": "Humus",
+        "definition": "Matière sombre issue de la décomposition de débris végétaux et animaux."
+      },
+      {
+        "terme": "Herbier",
+        "definition": "Collection de plantes séchées, collées et étiquetées."
+      },
+      {
+        "terme": "Micro-organisme",
+        "definition": "Être vivant invisible à l’œil nu, comme une bactérie."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que la faune ?",
+        "back": "L’ensemble des animaux d’un milieu."
+      },
+      {
+        "tag": "Liste",
+        "front": "Quels sont les critères du vivant ?",
+        "back": "Naître, se nourrir, respirer, grandir, se reproduire, mourir."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que le milieu physique ?",
+        "back": "L’ensemble des composantes non vivantes : eau, air, sol, roches, lumière, température."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment savoir si un élément est vivant ?",
+        "back": "On teste les critères du vivant."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que l’humus ?",
+        "back": "La matière issue de la décomposition des débris végétaux et animaux."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Que note-t-on sur une fiche d’herbier ?",
+        "back": "Le nom de la plante, le lieu et la date de récolte."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
     },
-    "partie": "SCIENCES DE LA VIE",
-    "resume_court": "Étude des composantes de l'environnement, distinction entre le monde vivant et le monde non vivant, et classification en animaux, végétaux et milieu physique."
+    "partie": "Partie 1 : Thème 1, L’environnement",
+    "resume_court": "Distinguer le milieu physique (eau, air, sol, roches) et les êtres vivants (faune, flore, micro-organismes), reconnaître un être vivant à ses six critères, décrire les couches du sol et préparer une sortie de terrain avec un herbier.",
+    "schemas": [
+      {
+        "id": "6s-01-environnement",
+        "titre": "Schéma : milieu physique, êtres vivants et critères du vivant",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de l’environnement : le milieu physique (eau, air, sol, roches, lumière, température) et les êtres vivants (faune, flore, micro-organismes) sont en interaction, et les six critères qui caractérisent un être vivant\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">L’environnement : milieu physique et êtres vivants</text>\n  <rect x=\"20\" y=\"40\" width=\"290\" height=\"110\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"165\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Milieu physique (non vivant)</text><text x=\"165\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">eau, air, sol, roches</text><text x=\"165\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">lumière, température</text><text x=\"165\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">ex. sable, eau du puits</text>\n  <rect x=\"410\" y=\"40\" width=\"290\" height=\"110\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"555\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Êtres vivants</text><text x=\"555\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">faune (animaux), flore (végétaux)</text><text x=\"555\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">micro-organismes</text><text x=\"555\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">ex. manguier, chèvre, bactérie</text>\n  <text x=\"360\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">relations</text><text x=\"360\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-weight=\"700\">échanges</text><line x1=\"318\" y1=\"112\" x2=\"388\" y2=\"112\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"388,104 402,112 388,120\" fill=\"#0F172A\"/>\n  <rect x=\"20\" y=\"170\" width=\"680\" height=\"90\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"192\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Un être vivant : il naît, se nourrit, respire, grandit, se reproduit, meurt</text>\n  <text x=\"360\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Naître  -  Se nourrir  -  Respirer  -  Grandir  -  Se reproduire  -  Mourir</text>\n  <text x=\"360\" y=\"240\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Un arbre immobile est vivant ; une voiture qui roule ne l’est pas.</text>\n  <text x=\"360\" y=\"290\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Herbier : récolter, sécher, coller, étiqueter (nom, lieu, date)</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Le milieu physique réunit eau, air, sol, roches, lumière et température."
+          },
+          {
+            "num": 2,
+            "label": "Les êtres vivants forment la faune, la flore et les micro-organismes."
+          },
+          {
+            "num": 3,
+            "label": "Un être vivant naît, se nourrit, respire, grandit, se reproduit et meurt."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "6eme-svt-02-classification-et-repartition-des-etres-vivants",
@@ -160854,215 +161196,530 @@ export const GENERATED_CHAPTERS_RAW = [
     "titre_chapitre": "Classification et répartition des êtres vivants",
     "duree_heures": 4,
     "objectifs_pedagogiques": [
-      "Etablir une classification simple des végétaux à partir de critères à déterminer et de critères déterminés.",
-      "Etablir une classification simple des animaux à partir de critères à déterminer et de critères déterminés.",
-      "Etablir une relation entre la répartition des êtres vivants et les facteurs du milieu."
+      "Classer un animal dans son groupe à l’aide de critères observables.",
+      "Distinguer plantes à fleurs et plantes sans fleurs.",
+      "Utiliser une clé de détermination simple.",
+      "Expliquer comment l’eau, la lumière, la température et le sol influencent la répartition des êtres vivants."
     ],
     "prerequis": [
-      "Observation de l'environnement proche (cour de l'école, jardin, marigot).",
-      "Distinction entre le vivant et le non-vivant.",
-      "Vocabulaire élémentaire sur les animaux et les plantes."
+      "Distinguer vivant et non vivant.",
+      "Connaître la faune et la flore de son environnement."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel animal est un invertébré ?",
+        "options": [
+          "Le criquet",
+          "Le serpent",
+          "Le pigeon",
+          "Le thiof"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le criquet est un insecte : il n’a pas de colonne vertébrale."
+      },
+      {
+        "question": "La chauve-souris est :",
+        "options": [
+          "un mammifère",
+          "un oiseau",
+          "un reptile",
+          "un insecte"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle a des poils et allaite ses petits."
+      },
+      {
+        "question": "Quelle plante n’a pas de fleurs ?",
+        "options": [
+          "La fougère",
+          "Le manguier",
+          "L’arachide",
+          "Le mil"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les fougères et les mousses se reproduisent sans fleurs."
+      }
     ],
     "sections": [
       {
-        "titre": "I. La diversité des êtres vivants et les critères de classification",
-        "explication_complete": [
-          "Le monde vivant qui nous entoure au Sénégal est d'une immense variété. Pour s'y retrouver et étudier méthodiquement cette biodiversité, les scientifiques et les naturalistes utilisent des systèmes de classification. Classer un être vivant consiste à le regrouper avec d'autres en se basant sur des ressemblances morphologiques, anatomiques ou biologiques appelées critères.",
-          "Chez les animaux, l'un des critères fondamentaux de classification est la présence ou l'absence de squelette interne, plus particulièrement de la colonne vertébrale. On distingue ainsi les vertébrés (possédant une colonne vertébrale, comme le mouton, le margouillat ou le tilapia) et les invertébrés (dépourvus de colonne vertébrale, comme le moustique, l'escargot ou le crabe). D'autres critères viennent affiner cette classification : la présence de poils, de plumes, de quatre membres, de nageoires ou encore une peau nue.",
-          "Chez les végétaux, la classification repose sur l'observation des organes de la plante (racines, tiges, feuilles, fleurs) et sur la présence ou l'absence de chlorophylle, le pigment vert indispensable à la photosynthèse. Par exemple, les algues et les lichens possèdent des structures particulières qui les distinguent des plantes à fleurs classiques que l'on rencontre dans les savanes et les zones sahéliennes."
+        "titre": "Classer les animaux et les végétaux",
+        "introduction": [
+          "Il existe des millions d’espèces vivantes. Pour s’y retrouver, les biologistes les **classent** : ils regroupent les êtres vivants qui partagent des **caractères communs observables**, comme une colonne vertébrale, des plumes, des poils ou des fleurs. Classer, c’est ranger, mais c’est aussi comprendre ce qui rapproche deux êtres vivants."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Critère de classification",
-            "contenu": "Un critère de classification est un caractère observable (anatomique, morphologique ou physiologique) que l'on utilise pour regrouper ou séparer des êtres vivants."
+            "numero": "1.1",
+            "titre": "Vertébrés et invertébrés",
+            "contenu": [
+              "Le premier critère de classement des animaux est la présence d’une **colonne vertébrale**. Les **vertébrés** en possèdent une, ainsi qu’un squelette interne ; les **invertébrés** n’en ont pas. Les vertébrés se répartissent en **cinq classes** : les **poissons**, les **amphibiens**, les **reptiles**, les **oiseaux** et les **mammifères**. Chaque classe se reconnaît à la couverture du corps, au mode de respiration et au mode de reproduction.",
+              "Les **poissons** (thiof, tilapia, capitaine) ont le corps couvert d’**écailles**, respirent par des **branchies** et pondent des œufs dans l’eau. Les **amphibiens** (grenouille, crapaud) ont la peau nue et humide ; leurs larves, les têtards, vivent dans l’eau avec des branchies, alors que l’adulte respire avec des poumons. Les **reptiles** (margouillat, caméléon, serpent, tortue, crocodile) ont la peau couverte d’**écailles sèches** et pondent des œufs à coquille. Les **oiseaux** (pélican, tisserin, aigle) ont des **plumes**, un **bec**, des ailes et pondent des œufs à coquille dure. Les **mammifères** (vache, chèvre, mouton, être humain) ont des **poils** et les femelles possèdent des **mamelles** : elles **allaitent** leurs petits.",
+              "Les **invertébrés** sont encore plus nombreux. Les **insectes** (criquet, fourmi, moustique) ont **six pattes** et un corps en trois parties : tête, thorax, abdomen. Les **arachnides** (araignée, scorpion) ont **huit pattes**. Les **crustacés** (crabe, crevette) ont une carapace. Les **mollusques** (escargot, huître) ont un corps mou, souvent protégé par une coquille, et les **vers** (ver de terre) un corps mou et allongé."
+            ],
+            "attention": "Méthode et pièges fréquents : la chauve-souris vole, mais ce n’est pas un oiseau : elle a des poils et allaite ses petits, c’est un mammifère. Le dauphin et la baleine vivent dans l’eau, mais ils respirent avec des poumons et allaitent : ce sont des mammifères, pas des poissons. On classe toujours d’après les caractères du corps, jamais d’après le lieu de vie.",
+            "tableau": {
+              "titre": "Les cinq classes de vertébrés",
+              "headers": [
+                "Classe",
+                "Peau et respiration",
+                "Exemples"
+              ],
+              "rows": [
+                [
+                  "Poissons",
+                  "écailles, branchies",
+                  "thiof, tilapia"
+                ],
+                [
+                  "Amphibiens",
+                  "peau nue humide, branchies puis poumons",
+                  "grenouille, crapaud"
+                ],
+                [
+                  "Reptiles",
+                  "écailles sèches, poumons",
+                  "margouillat, serpent, tortue"
+                ],
+                [
+                  "Oiseaux",
+                  "plumes, poumons, ailes",
+                  "pélican, tisserin"
+                ],
+                [
+                  "Mammifères",
+                  "poils, poumons, allaitement",
+                  "chèvre, dauphin, chauve-souris"
+                ]
+              ]
+            }
           },
           {
-            "type": "ATTENTION",
-            "titre": "Piège classique en évaluation",
-            "contenu": "Ne pas confondre le milieu de vie (aquatique ou terrestre) et la classification (vertébré ou invertébré). Un animal aquatique comme la baleine est un vertébré, tandis qu'un autre comme l'écrevisse est un invertébré."
+            "numero": "1.2",
+            "titre": "Les végétaux et la clé de détermination",
+            "contenu": [
+              "Chez les végétaux, on distingue les **plantes à fleurs**, qui produisent des fleurs puis des **graines** (manguier, mil, arachide, baobab), et les **plantes sans fleurs**, qui se reproduisent autrement, par exemple avec des **spores** (fougères, mousses). Les algues, qui vivent dans l’eau, n’ont pas de fleurs non plus. Au Sénégal, la grande majorité des plantes cultivées sont des plantes à fleurs.",
+              "Pour identifier un être vivant inconnu, on utilise une **clé de détermination**. C’est une suite de questions à réponse **oui** ou **non** qui conduit pas à pas au nom de l’espèce. Par exemple : « L’animal a-t-il une colonne vertébrale ? » Si non, c’est un invertébré ; si oui, on demande : « A-t-il des plumes ? » Si oui, c’est un oiseau. Chaque question élimine un groupe jusqu’à la réponse.",
+              "Pour construire une clé, on choisit des critères **simples, visibles et opposés** : présence ou absence de poils, nombre de pattes, présence de plumes, de fleurs. Une bonne clé ne contient pas de critère flou comme « grand » ou « beau »."
+            ],
+            "tableau": {
+              "titre": "Plantes à fleurs et sans fleurs",
+              "headers": [
+                "Groupe",
+                "Reproduction",
+                "Exemples"
+              ],
+              "rows": [
+                [
+                  "Plantes à fleurs",
+                  "fleurs puis graines",
+                  "manguier, mil, arachide, baobab"
+                ],
+                [
+                  "Plantes sans fleurs",
+                  "spores",
+                  "fougères, mousses"
+                ]
+              ]
+            },
+            "exemples_resolus": [
+              {
+                "titre": "Utiliser une clé de détermination",
+                "enonce": "Identifie la classe d’un animal qui a une colonne vertébrale, des plumes et un bec : le pélican.",
+                "etapes": [
+                  "Question 1 : « A-t-il une colonne vertébrale ? » Oui : c’est un vertébré.",
+                  "Question 2 : « A-t-il des poils et des mamelles ? » Non.",
+                  "Question 3 : « A-t-il des plumes, un bec et des ailes ? » Oui."
+                ],
+                "conclusion": "Le pélican est un vertébré de la classe des oiseaux."
+              }
+            ]
           }
         ],
-        "formules": []
+        "schema_ids": [
+          "6s-02-classification"
+        ]
       },
       {
-        "titre": "II. La répartition des êtres vivants dans leur milieu",
-        "explication_complete": [
-          "La répartition des êtres vivants à la surface de la Terre, et plus particulièrement au Sénégal (de la zone sahélienne au nord jusqu'aux forêts denses de la Casamance au sud), n'est pas le fruit du hasard. Elle est étroitement liée aux conditions du milieu, appelées facteurs du milieu ou facteurs abiotiques.",
-          "Parmi ces facteurs, on note l'humidité (présence d'eau douce ou salée, pluviométrie), la température, l'ensoleillement (lumière) et la nature du sol. Certains organismes, comme les poissons ou les têtards, sont adaptés exclusivement à un milieu aquatique. D'autres, comme le baobab ou le caméléon, vivent dans le milieu terrestre.",
-          "Les êtres vivants possèdent des caractéristiques morphologiques et anatomiques qui leur permettent de survivre dans leur habitat spécifique. Par exemple, les plantes des zones arides développent des adaptations pour limiter la perte d'eau, tandis que les animaux aquatiques possèdent des nageoires et respirent grâce à des branchies."
+        "titre": "La répartition des êtres vivants",
+        "introduction": [
+          "Les êtres vivants ne sont pas répartis au hasard : on ne rencontre pas les mêmes plantes et les mêmes animaux au Ferlo, sur la Petite-Côte ou en Casamance. Leur présence dépend des **facteurs du milieu physique**."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "METHODE",
-            "titre": "Analyser la répartition d'un être vivant",
-            "contenu": "Pour comprendre pourquoi un être vivant se trouve dans un milieu précis, il faut identifier les facteurs du milieu (eau, lumière, température, nourriture) et observer comment l'animal ou la plante y est adapté."
+            "numero": "2.1",
+            "titre": "Les facteurs de répartition",
+            "contenu": [
+              "Quatre facteurs principaux agissent sur la répartition : l’**eau** (humidité), la **lumière**, la **température** et la **nature du sol**. Les cloportes et les vers de terre vivent dans les endroits humides et sombres ; les lézards recherchent le soleil pour se réchauffer ; les palétuviers poussent seulement dans les eaux salées et vaseuses ; les baobabs résistent à la sécheresse grâce à leur tronc qui stocke l’eau.",
+              "Au Sénégal, les climats varient du nord au sud. Au Ferlo, région sahélienne sèche, on trouve des **acacias** et des baobabs adaptés à la sécheresse. Dans le parc national du Niokolo-Koba, la savane arborée soutient de nombreux animaux comme les lions, les phacochères et les éléphants. En Casamance, plus pluvieuse, la **forêt** est dense et les **palétuviers** de la mangrove couvrent les bolongs. Dans la vallée du fleuve Sénégal, le parc du Djoudj accueille chaque hiver des **pélicans** et des milliers d’oiseaux migrateurs, attirés par l’eau et la nourriture.",
+              "Un être vivant ne survit que si les facteurs du milieu **conviennent à ses besoins**. Quand un facteur change (sécheresse, pollution, défrichement), certaines espèces disparaissent ou migrent."
+            ],
+            "attention": "Méthode et pièges fréquents : la répartition dépend de plusieurs facteurs en même temps. On ne peut pas conclure sur un facteur si l’on en change deux à la fois. Pour tester l’influence de l’eau, on garde la lumière, la température et le sol identiques dans les deux zones de l’expérience.",
+            "tableau": {
+              "titre": "Facteurs et exemples",
+              "headers": [
+                "Facteur",
+                "Effet",
+                "Exemple au Sénégal"
+              ],
+              "rows": [
+                [
+                  "Eau",
+                  "plus d’eau, plus de végétation",
+                  "forêt de Casamance, aride au Ferlo"
+                ],
+                [
+                  "Lumière",
+                  "les plantes vertes en ont besoin",
+                  "cloportes sous les pierres"
+                ],
+                [
+                  "Température",
+                  "certains animaux cherchent la chaleur",
+                  "lézards au soleil"
+                ],
+                [
+                  "Sol",
+                  "sable, argile, vase selon les espèces",
+                  "palétuviers sur sol vaseux salé"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Une expérience avec la boîte à choix",
+            "contenu": [
+              "Pour tester l’influence d’un facteur, on utilise une **boîte à choix**. On divise une boîte en deux zones : une moitié **sèche** et l’autre **humide**, avec le même éclairage, la même température et le même sol. On place une dizaine de cloportes au centre, on attend dix minutes, puis on **compte** les animaux dans chaque zone.",
+              "Si huit cloportes sur dix se trouvent dans la zone humide, on conclut que **l’humidité** attire les cloportes. Pour que le résultat soit fiable, on **répète** l’expérience plusieurs fois et on change la zone humide de côté pour éviter l’effet du hasard. On peut ensuite refaire l’expérience en testant la lumière : une moitié éclairée, l’autre sombre."
+            ],
+            "tableau": {
+              "titre": "Résultats d’une boîte à choix",
+              "headers": [
+                "Zone",
+                "Cloportes au départ",
+                "Cloportes après 10 minutes"
+              ],
+              "rows": [
+                [
+                  "Zone sèche",
+                  "0",
+                  "2"
+                ],
+                [
+                  "Zone humide",
+                  "0",
+                  "8"
+                ],
+                [
+                  "Centre",
+                  "10",
+                  "0"
+                ]
+              ]
+            }
           }
-        ],
-        "formules": []
+        ]
       }
     ],
     "exercices": [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Vertébrés, invertébrés et critères de répartition",
-        "enonce": "1- Cite deux exemples d'êtres vivants vertébrés et deux exemples d'invertébrés.\n2- Cite trois critères de répartition des êtres vivants dans le milieu.",
+        "titre": "Classer des animaux",
+        "enonce": "Classe ces animaux en vertébrés (précise la classe) ou invertébrés : tilapia, fourmi, caméléon, aigle, vache, grenouille.",
         "corrige_etapes": [
-          "Étape 1 : Pour les vertébrés, on peut citer le mouton et le pigeon. Pour les invertébrés, on peut citer le moustique et l'escargot.",
-          "Étape 2 : Trois critères de répartition des êtres vivants dans le milieu sont : l'humidité (présence d'eau), la température et la nature du sol ou l'ensoleillement."
+          "Vertébrés : tilapia (poisson), caméléon (reptile), aigle (oiseau), vache (mammifère), grenouille (amphibien).",
+          "Invertébré : fourmi, un insecte à six pattes et sans colonne vertébrale.",
+          "On classe chaque animal d’après sa peau, sa respiration et sa reproduction."
         ],
-        "necessite_schema": false
+        "necessite_schema": false,
+        "description_schema": ""
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Complétion des caractéristiques des végétaux et animaux",
-        "enonce": "Recopie les phrases et complète les pointillés par les termes suivants : racines, feuilles, soudées, indépendantes, tige, chlorophylle, nageoires, nue, d'écailles, ni racines, ni tiges, ni feuilles.\n- Les Lichens sont des plantes qui n'ont pas de racines et de feuilles. Ils ont de la chlorophylle qui leur permet de faire la photosynthèse.\n- Les batraciens ont une peau nue.\n- Les reptiles ont une peau couverte d'écailles.\n- Les algues n'ont ni racines, ni tiges, ni feuilles mais ont de la chlorophylle et sont des plantes chlorophylliennes.\n- Les poissons ont un corps couvert d'écailles et ils se déplacent à l'aide de nageoires.",
+        "titre": "Mammifère ou non ?",
+        "enonce": "Le dauphin vit dans l’eau et la chauve-souris vole. Sont-ils un poisson et un oiseau ? Justifie.",
         "corrige_etapes": [
-          "Étape 1 : Remplacer les tirets pour les lichens : racines, feuilles, chlorophylle.",
-          "Étape 2 : Pour les batraciens : nue.",
-          "Étape 3 : Pour les reptiles : d'écailles.",
-          "Étape 4 : Pour les algues : racines, tiges, feuilles, chlorophylle.",
-          "Étape 5 : Pour les poissons : d'écailles, nageoires."
+          "Non : le dauphin est un mammifère, car il respire avec des poumons, a la peau lisse sans écailles et allaite son petit.",
+          "La chauve-souris est aussi un mammifère : elle a des poils et allaite ses petits, elle n’a pas de plumes.",
+          "On classe d’après les caractères du corps, pas d’après le milieu de vie ni la capacité de voler ou de nager."
         ],
-        "necessite_schema": false
+        "necessite_schema": false,
+        "description_schema": ""
       },
       {
         "numero": 3,
-        "type": "Approfondissement",
-        "titre": "Tableau des caractères des animaux",
-        "enonce": "Le tableau représente quelques êtres vivants et certains de leurs caractères (Renard, souris, grenouille, canard). Pour chaque être vivant, indique la présence ou l'absence des caractères : Squelette interne, quatre membres, plumes, poils, nageoires, peau nue.",
+        "type": "Application",
+        "titre": "Plante à fleurs ou sans fleurs",
+        "enonce": "Classe : manguier, fougère, mil, mousse, arachide.",
         "corrige_etapes": [
-          "Étape 1 : Le renard possède un squelette interne, quatre membres, des poils. Il n'a ni plumes, ni nageoires, ni peau nue.",
-          "Étape 2 : La souris possède un squelette interne, quatre membres, des poils.",
-          "Étape 3 : La grenouille possède un squelette interne, quatre membres, une peau nue. Elle n'a ni plumes, ni poils, ni nageoires.",
-          "Étape 4 : Le canard possède un squelette interne, quatre membres, des plumes. Il n'a ni poils, ni nageoires, ni peau nue."
+          "Plantes à fleurs : manguier, mil, arachide, qui produisent des fleurs puis des graines.",
+          "Plantes sans fleurs : fougère et mousse, qui se reproduisent par des spores.",
+          "On vérifie la présence de fleurs et de graines pour décider du groupe."
         ],
-        "necessite_schema": false
+        "necessite_schema": false,
+        "description_schema": ""
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Classification des animaux d'un écosystème aquatique",
-        "enonce": "À partir d'un milieu aquatique (étang), classe les animaux suivants selon leur milieu de vie et leur classification (vertébré ou invertébré) : Musaraigne, Hirondelle, Grenouille, Triton, Têtard, Épinoche, Nèpe, Dytique.",
+        "type": "Approfondissement",
+        "titre": "Construire une clé",
+        "enonce": "Construis une clé de détermination à trois questions pour distinguer : criquet, margouillat, pélican, chèvre.",
         "corrige_etapes": [
-          "Étape 1 : La musaraigne est terrestre et vertébrée.",
-          "Étape 2 : L'hirondelle est terrestre (aérienne) et vertébrée.",
-          "Étape 3 : La grenouille est aquatique/terrestre (amphibie) et vertébrée.",
-          "Étape 4 : Le triton et le têtard sont aquatiques et vertébrés.",
-          "Étape 5 : L'épinoche est aquatique et vertébrée.",
-          "Étape 6 : La nèpe et le dytique sont aquatiques et invertébrés."
+          "Question 1 : « A-t-il six pattes ? » Oui : criquet (insecte). Non : on continue.",
+          "Question 2 : « A-t-il des plumes ? » Oui : pélican (oiseau). Non : on continue.",
+          "Question 3 : « A-t-il des poils ? » Oui : chèvre (mammifère). Non : margouillat (reptile, écailles sèches)."
         ],
-        "necessite_schema": true,
-        "description_schema": "Schéma simplifié d'un étang montrant différents animaux numérotés dans leur milieu naturel."
+        "necessite_schema": false,
+        "description_schema": ""
       },
       {
         "numero": 5,
-        "type": "Application",
-        "titre": "Les animaux du parc national du Niokolo-Koba",
-        "enonce": "Un guide du parc national du Niokolo-Koba (région de Tambacounda) présente à un groupe d'élèves des animaux observés dans le parc : un lion, un pélican, un varan, un tilapia, une grenouille, un criquet et un crabe d'eau douce.\n- Le lion a des poils et ses petits boivent du lait.\n- Le pélican a des plumes et des ailes.\n- Le varan a la peau couverte d'écailles sèches.\n- Le tilapia a des écailles et des nageoires.\n- La grenouille a la peau nue et humide.\n- Le criquet a le corps divisé en segments, trois paires de pattes et pas de squelette interne.\n- Le crabe a une carapace dure, cinq paires de pattes et pas de squelette interne.\n1) Quels animaux sont des vertébrés ? Lesquels sont des invertébrés ? Quel critère utilises-tu ?\n2) Range les vertébrés dans leur groupe : mammifères, oiseaux, reptiles, poissons, amphibiens.\n3) Parmi ces animaux, lesquels vivent surtout dans l'eau ? lesquels sur terre ?\n4) Associe chaque type de recouvrement du corps (poils, plumes, écailles sèches, écailles avec nageoires, peau nue) à son groupe.",
+        "type": "Approfondissement",
+        "titre": "Interpréter une expérience",
+        "enonce": "Dans une boîte à choix, on place 10 vers de terre. Après dix minutes, 9 sont dans la zone humide et 1 dans la zone sèche. Quel facteur est testé ? Quelle est la conclusion ? Pourquoi répète-t-on l’expérience ?",
         "corrige_etapes": [
-          "1) Le critère est la présence d'un squelette interne avec une colonne vertébrale. Vertébrés : lion, pélican, varan, tilapia, grenouille. Invertébrés : criquet et crabe.",
-          "2) Lion : mammifère. Pélican : oiseau. Varan : reptile. Tilapia : poisson. Grenouille : amphibien.",
-          "3) Surtout dans l'eau : tilapia, crabe d'eau douce (et le pélican s'y nourrit). Surtout sur terre : lion, varan, criquet. La grenouille vit dans les deux milieux (amphibien).",
-          "4) Le recouvrement du corps est un critère de classification : poils (mammifères), plumes (oiseaux), écailles sèches (reptiles), écailles et nageoires (poissons), peau nue et humide (amphibiens).",
-          "Conclusion : on classe les animaux avec des critères comme le squelette, le recouvrement du corps et le mode de reproduction."
+          "Le facteur testé est l’humidité, car les deux zones ne diffèrent que par l’eau ; les autres facteurs sont identiques.",
+          "Conclusion : les vers de terre sont attirés par les zones humides ; 9 sur 10 s’y regroupent.",
+          "On répète l’expérience pour vérifier que le résultat n’est pas dû au hasard et on change la zone humide de côté."
         ],
-        "necessite_schema": false
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Végétation au Sénégal",
+        "enonce": "Sujet : au Ferlo, la végétation est clairsemée avec des acacias ; en Casamance, la forêt est dense avec des palétuviers au bord des bolongs. a) Quel facteur explique la différence ? b) Pourquoi les palétuviers poussent-ils au bord des bolongs ? c) Cite un animal et un facteur qui expliquent sa présence au parc du Djoudj.",
+        "corrige_etapes": [
+          "a) La quantité d’eau (pluies) : la Casamance est beaucoup plus arrosée que le Ferlo, donc la végétation y est plus dense.",
+          "b) Les palétuviers vivent dans les eaux salées et vaseuses : les bolongs, bras de mer, leur offrent ce sol et cette eau.",
+          "c) Le pélican est présent au Djoudj en saison sèche car il y trouve de l’eau, des poissons et un lieu de repos pendant sa migration."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
       {
-        "question": "Quel critère permet de distinguer un vertébré d'un invertébré ?",
+        "question": "Les vertébrés possèdent :",
         "options": [
-          "La présence de poils",
-          "La présence d'une colonne vertébrale",
-          "Le mode de déplacement",
-          "La couleur de la peau"
-        ],
-        "correctIndex": 1,
-        "explanation": "Les vertébrés possèdent un squelette interne avec une colonne vertébrale, contrairement aux invertébrés."
-      },
-      {
-        "question": "Lequel de ces animaux est un invertébré ?",
-        "options": [
-          "Le tilapia",
-          "Le mouton",
-          "Le moustique",
-          "La grenouille"
-        ],
-        "correctIndex": 2,
-        "explanation": "Le moustique est un insecte, donc un invertébré."
-      },
-      {
-        "question": "Qu'est-ce qui caractérise les plantes chlorophylliennes ?",
-        "options": [
-          "Elles vivent uniquement sous l'eau",
-          "Elles possèdent de la chlorophylle pour faire la photosynthèse",
-          "Elles n'ont jamais de racines",
-          "Elles se déplacent activement"
-        ],
-        "correctIndex": 1,
-        "explanation": "La chlorophylle est le pigment vert qui permet aux plantes de réaliser la photosynthèse."
-      },
-      {
-        "question": "Quel facteur du milieu influence directement la répartition des êtres vivants aquatiques ?",
-        "options": [
-          "La présence d'eau",
-          "Le nombre de voitures",
-          "La hauteur des immeubles",
-          "La présence de bitume"
+          "une colonne vertébrale",
+          "six pattes",
+          "une coquille",
+          "des fleurs"
         ],
         "correctIndex": 0,
-        "explanation": "L'eau est le facteur abiotique essentiel conditionnant la vie des organismes aquatiques."
+        "explanation": "Colonne vertébrale et squelette interne."
       },
       {
-        "question": "Comment appelle-t-on la peau des batraciens ?",
+        "question": "Combien y a-t-il de classes de vertébrés ?",
         "options": [
-          "Une peau couverte d'écailles",
-          "Une peau avec des poils",
-          "Une peau nue",
-          "Une peau avec des plumes"
+          "cinq",
+          "trois",
+          "dix",
+          "deux"
         ],
-        "correctIndex": 2,
-        "explanation": "Les batraciens (comme la grenouille) possèdent une peau nue et humide."
+        "correctIndex": 0,
+        "explanation": "Poissons, amphibiens, reptiles, oiseaux, mammifères."
+      },
+      {
+        "question": "Un animal à plumes et à bec est :",
+        "options": [
+          "un oiseau",
+          "un mammifère",
+          "un reptile",
+          "un poisson"
+        ],
+        "correctIndex": 0,
+        "explanation": "Plumes et bec caractérisent les oiseaux."
+      },
+      {
+        "question": "Les mammifères allaitent leurs petits grâce à :",
+        "options": [
+          "des mamelles",
+          "des branchies",
+          "des plumes",
+          "des écailles"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les femelles ont des mamelles."
+      },
+      {
+        "question": "Un insecte possède :",
+        "options": [
+          "six pattes",
+          "huit pattes",
+          "quatre pattes",
+          "aucune patte"
+        ],
+        "correctIndex": 0,
+        "explanation": "Six pattes et trois parties du corps."
+      },
+      {
+        "question": "Le dauphin est :",
+        "options": [
+          "un mammifère",
+          "un poisson",
+          "un reptile",
+          "un amphibien"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il respire avec des poumons et allaite."
+      },
+      {
+        "question": "Quelle plante n’a pas de fleurs ?",
+        "options": [
+          "la fougère",
+          "le manguier",
+          "le mil",
+          "l’arachide"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les fougères se reproduisent par spores."
+      },
+      {
+        "question": "Une clé de détermination est :",
+        "options": [
+          "une suite de questions oui ou non",
+          "un outil de jardinage",
+          "un schéma de sol",
+          "une carte"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle conduit pas à pas à l’identification."
+      },
+      {
+        "question": "Quel facteur n’influence pas la répartition ?",
+        "options": [
+          "la couleur du ciel du soir",
+          "l’eau",
+          "la lumière",
+          "la température"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les facteurs sont l’eau, la lumière, la température et le sol."
+      },
+      {
+        "question": "Les palétuviers poussent :",
+        "options": [
+          "en eau salée vaseuse",
+          "en plein désert",
+          "au sommet des dunes sèches",
+          "dans la neige"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils vivent dans la mangrove."
+      },
+      {
+        "question": "Pour tester un seul facteur, on :",
+        "options": [
+          "change un seul facteur à la fois",
+          "change tous les facteurs",
+          "n’observe rien",
+          "compte une fois"
+        ],
+        "correctIndex": 0,
+        "explanation": "On garde les autres facteurs identiques."
       }
     ],
     "fiche_memo": [
-      "La classification des êtres vivants repose sur l'observation de critères morphologiques et anatomiques précis.",
-      "Les vertébrés possèdent un squelette interne incluant une colonne vertébrale.",
-      "Les invertébrés ne possèdent pas de colonne vertébrale (ex: insectes, mollusques, crustacés).",
-      "Chez les végétaux, la présence de chlorophylle est indispensable pour réaliser la photosynthèse.",
-      "La répartition des êtres vivants dans la nature dépend des facteurs du milieu (humidité, température, lumière, sol)."
+      "Vertébrés : colonne vertébrale, cinq classes (poissons, amphibiens, reptiles, oiseaux, mammifères).",
+      "Invertébrés : insectes (6 pattes), arachnides (8 pattes), crustacés, mollusques, vers.",
+      "Mammifères : poils et mamelles ; oiseaux : plumes et bec.",
+      "Plantes à fleurs : graines ; plantes sans fleurs : spores (fougères, mousses).",
+      "Clé de détermination : questions à réponse oui ou non.",
+      "Répartition : eau, lumière, température, sol ; on teste un facteur à la fois."
     ],
     "lexique": [
       {
         "terme": "Vertébré",
-        "definition": "Animal qui possède un squelette interne avec une colonne vertébrale."
+        "definition": "Animal possédant une colonne vertébrale."
       },
       {
         "terme": "Invertébré",
-        "definition": "Animal qui ne possède pas de colonne vertébrale."
+        "definition": "Animal sans colonne vertébrale."
       },
       {
-        "terme": "Chlorophylle",
-        "definition": "Pigment vert présent chez les végétaux leur permettant de réaliser la photosynthèse."
+        "terme": "Mammifère",
+        "definition": "Vertébré à poils dont la femelle allaite ses petits."
       },
       {
-        "terme": "Critère de classification",
-        "definition": "Caractère observable choisi pour regrouper ou séparer des êtres vivants."
+        "terme": "Spore",
+        "definition": "Cellule qui permet à une fougère ou une mousse de se reproduire."
       },
       {
-        "terme": "Milieu de vie",
-        "definition": "Lieu où vit un être vivant et qui lui fournit les conditions nécessaires à sa survie."
+        "terme": "Clé de détermination",
+        "definition": "Suite de questions qui permet d’identifier un être vivant."
+      },
+      {
+        "terme": "Facteur du milieu",
+        "definition": "Élément du milieu qui agit sur les êtres vivants, comme l’eau ou la lumière."
+      },
+      {
+        "terme": "Mangrove",
+        "definition": "Forêt de palétuviers qui pousse dans les eaux salées côtières."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un vertébré ?",
+        "back": "Un animal qui possède une colonne vertébrale."
+      },
+      {
+        "tag": "Liste",
+        "front": "Cinq classes de vertébrés ?",
+        "back": "Poissons, amphibiens, reptiles, oiseaux, mammifères."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment reconnaît-on un mammifère ?",
+        "back": "Il a des poils et la femelle allaite ses petits."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’une clé de détermination ?",
+        "back": "Une suite de questions oui ou non pour identifier un être vivant."
+      },
+      {
+        "tag": "Liste",
+        "front": "Facteurs de répartition ?",
+        "back": "Eau, lumière, température, sol."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment tester un facteur ?",
+        "back": "On change un seul facteur et on garde les autres identiques."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
     },
-    "partie": "SCIENCES DE LA VIE",
-    "resume_court": "Étude des critères de classification des animaux et des végétaux ainsi que des facteurs qui déterminent leur répartition dans l'environnement."
+    "partie": "Partie 1 : Thème 1, L’environnement",
+    "resume_court": "Classer les animaux en vertébrés (cinq classes) et invertébrés, distinguer plantes à fleurs et sans fleurs, utiliser une clé de détermination, puis expliquer la répartition des êtres vivants par l’eau, la lumière, la température et le sol.",
+    "schemas": [
+      {
+        "id": "6s-02-classification",
+        "titre": "Schéma : classes d’animaux et facteurs de répartition",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de classification : vertébrés en cinq classes (poissons, amphibiens, reptiles, oiseaux, mammifères) et invertébrés, puis les quatre facteurs qui influencent la répartition des êtres vivants : eau, lumière, température et sol\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Classer et répartir les êtres vivants</text>\n  <rect x=\"20\" y=\"40\" width=\"400\" height=\"150\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"220\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Vertébrés : colonne vertébrale</text>\n  <text x=\"100\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Poissons</text><text x=\"100\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">écailles, branchies</text>\n  <text x=\"220\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Amphibiens</text><text x=\"220\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">peau nue, humide</text>\n  <text x=\"340\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Reptiles</text><text x=\"340\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">écailles sèches</text>\n  <text x=\"160\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Oiseaux</text><text x=\"160\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">plumes, bec, ailes</text>\n  <text x=\"290\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Mammifères</text><text x=\"290\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">poils, mamelles</text>\n  <text x=\"220\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">thiof, grenouille, margouillat, pélican, vache</text>\n  <rect x=\"440\" y=\"40\" width=\"260\" height=\"150\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"570\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Invertébrés : sans colonne</text>\n  <text x=\"570\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Insectes : 6 pattes</text><text x=\"570\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Arachnides : 8 pattes</text><text x=\"570\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Crustacés : crabe, crevette</text><text x=\"570\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Mollusques : escargot</text><text x=\"570\" y=\"162\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Vers : ver de terre</text>\n  <rect x=\"20\" y=\"210\" width=\"680\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Répartition : quatre facteurs du milieu</text><text x=\"360\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">eau (humidité)  -  lumière  -  température  -  nature du sol</text><text x=\"360\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">Ferlo sec : acacias ; Casamance humide : forêt et palétuviers</text>\n  <text x=\"360\" y=\"305\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">La chauve-souris et le dauphin sont des mammifères</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Les vertébrés ont une colonne vertébrale et se répartissent en cinq classes."
+          },
+          {
+            "num": 2,
+            "label": "Les invertébrés n’ont pas de colonne vertébrale : insectes, arachnides, crustacés, mollusques, vers."
+          },
+          {
+            "num": 3,
+            "label": "L’eau, la lumière, la température et le sol influencent la répartition."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "6eme-svt-03-les-relations-dans-l-environnement",
@@ -161070,251 +161727,514 @@ export const GENERATED_CHAPTERS_RAW = [
     "serie": "Tronc Commun",
     "matiere": "svt",
     "numero_chapitre": 3,
-    "titre_chapitre": "Les relations dans l'environnement",
-    "duree_heures": 4,
+    "titre_chapitre": "Les relations dans l’environnement",
+    "duree_heures": 6,
     "objectifs_pedagogiques": [
-      "Identifier les differents types de relations observes dans l'environnement.",
-      "Decrire les differents types d'interrelations entre les etres vivants.",
-      "Analyser des documents relatifs aux chaines et reseaux alimentaires.",
-      "Decrire les actions utiles et les actions nefaste de l'homme sur l'environnement.",
-      "Comprendre la necessite de preserver les equilibres naturels."
+      "Construire une chaîne alimentaire en respectant le sens des flèches.",
+      "Distinguer producteurs, consommateurs et décomposeurs.",
+      "Reconnaître prédation, parasitisme, commensalisme et symbiose.",
+      "Évaluer les actions positives et négatives de l’Homme sur l’environnement."
     ],
     "prerequis": [
-      "Notion d'etre vivant et de milieu de vie etudiee en classe de sixieme.",
-      "Observation des elements naturels lors d'une sortie sur le terrain."
+      "Distinguer faune, flore et milieu physique.",
+      "Connaître les grands groupes d’animaux."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Que signifie la flèche dans « herbe → criquet » ?",
+        "options": [
+          "est mangé par",
+          "mange",
+          "est ami de",
+          "devient"
+        ],
+        "correctIndex": 0,
+        "explanation": "La flèche indique le sens du trajet de la nourriture."
+      },
+      {
+        "question": "Quel est toujours le premier maillon ?",
+        "options": [
+          "un végétal vert",
+          "un carnivore",
+          "un insecte",
+          "un champignon"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le végétal vert fabrique sa propre matière."
+      },
+      {
+        "question": "Quelle action humaine protège l’environnement ?",
+        "options": [
+          "le reboisement",
+          "les feux de brousse",
+          "les déchets plastiques",
+          "la déforestation"
+        ],
+        "correctIndex": 0,
+        "explanation": "Planter des arbres protège le sol et les êtres vivants."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Les relations trophiques : les chaines alimentaires",
-        "explication_complete": [
-          "Dans tout environnement naturel, les etres vivants sont relies entre eux par des relations alimentaires que l'on appelle relations trophiques. Chaque organisme se nourrit d'un autre ou sert de nourriture a un autre, constituant ainsi un maillon essentiel au sein d'une chaine alimentaire.",
-          "Une chaine alimentaire debute generalement par un producteur (un vegetal chlorophyllien capable de produire sa propre matiere organique grace a la lumiere) et se poursuit par des consommateurs primaires (herbivores), secondaires ou tertiaires (carnivores ou omnivores). Le sens des fleches dans une chaine alimentaire indique 'est mange par'."
+        "titre": "Se nourrir dans un milieu : chaînes et réseaux",
+        "introduction": [
+          "Aucun être vivant ne vit seul. Dans la savane du Niokolo-Koba, dans un champ de mil ou près d’une mare, les êtres vivants dépendent les uns des autres pour se **nourrir**, se **protéger** et se **reproduire**. Les relations les plus simples à observer sont les relations alimentaires : qui mange qui ?"
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Sens de la chaine alimentaire",
-            "contenu": "Dans une chaine alimentaire, la fleche signifie toujours 'est mange par' ou 'transmet sa matiere a'. Elle part de l'element consomme pour aller vers le consommateur."
+            "numero": "1.1",
+            "titre": "La chaîne alimentaire",
+            "contenu": [
+              "Une **chaîne alimentaire** est une suite d’êtres vivants dans laquelle chacun est mangé par le suivant. On la représente par des **flèches** : la flèche A → B se lit « A **est mangé par** B » et elle indique le trajet de la matière, de la nourriture vers celui qui la consomme. Exemple : herbe → criquet → margouillat → rapace.",
+              "Le premier maillon est toujours un **producteur** : un végétal vert qui fabrique sa propre matière organique avec de l’eau, des sels minéraux, du dioxyde de carbone et de la lumière. Les animaux sont des **consommateurs** : le **consommateur de premier ordre** mange le végétal (c’est un herbivore), le **consommateur de deuxième ordre** mange l’herbivore (c’est un carnivore) et ainsi de suite. Un animal qui mange des végétaux et des animaux est un **omnivore** (l’être humain, le phacochère).",
+              "Enfin, les **décomposeurs** (champignons, bactéries du sol) se nourrissent des cadavres, des feuilles mortes et des excréments. Ils les transforment en éléments minéraux qui retournent au sol et seront de nouveau utilisés par les plantes : la matière circule ainsi en cycle."
+            ],
+            "attention": "Méthode et pièges fréquents : n’inverse jamais le sens des flèches. La flèche A → B ne veut pas dire « A mange B » mais « A est mangé par B ». Et ne commence pas une chaîne par un animal : le premier maillon est toujours un végétal vert, sauf pour une chaîne de décomposeurs. Vérifie à la fin que chaque flèche part de la proie.",
+            "tableau": {
+              "titre": "Les rôles dans une chaîne alimentaire",
+              "headers": [
+                "Rôle",
+                "Définition",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Producteur",
+                  "végétal vert qui fabrique sa matière",
+                  "herbe, mil, algue verte"
+                ],
+                [
+                  "Consommateur 1",
+                  "herbivore, mange des végétaux",
+                  "criquet, vache, chèvre"
+                ],
+                [
+                  "Consommateur 2 et 3",
+                  "carnivores, mangent des animaux",
+                  "margouillat, rapace, lion"
+                ],
+                [
+                  "Décomposeur",
+                  "transforme débris et cadavres en minéraux",
+                  "champignon, bactérie"
+                ]
+              ]
+            }
           },
           {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Construction d'une chaine alimentaire",
-            "contenu": "A partir des etres vivants suivants : herbe, sauterelle, grenouille, serpent. La chaine alimentaire correcte est : herbe $\\rightarrow$ sauterelle $\\rightarrow$ grenouille $\\rightarrow$ serpent."
+            "numero": "1.2",
+            "titre": "Le réseau alimentaire",
+            "contenu": [
+              "Dans la nature, un même être vivant est souvent mangé par plusieurs prédateurs et mange plusieurs aliments. Les chaînes alimentaires se croisent alors et forment un **réseau alimentaire**. Par exemple, dans une mare, les algues sont mangées par des têtards et des petits poissons ; les poissons sont mangés par le héron et par le martin-pêcheur ; les têtards par les poissons et les hérons.",
+              "Dans un réseau, si un maillon **disparaît**, tout l’équilibre est touché. Si les grenouilles d’une mare disparaissent, les insectes qu’elles mangeaient se multiplient et les hérons qui s’en nourrissaient manquent de nourriture. C’est pourquoi on protège les espèces et leurs milieux, comme dans les parcs du Djoudj et du Niokolo-Koba.",
+              "Un réseau se lit en suivant chaque flèche séparément. Pour savoir qui est menacé quand une espèce disparaît, on repère d’abord ce que cette espèce mange (ses proies), puis ce qui la mange (ses prédateurs). Les espèces qui mangent plusieurs aliments s’adaptent mieux à un changement que celles qui n’ont qu’une seule source de nourriture."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Construire une chaîne alimentaire",
+                "enonce": "Remets dans l’ordre pour former une chaîne alimentaire : martin-pêcheur, algue verte, petit poisson.",
+                "etapes": [
+                  "Le producteur est le végétal vert : l’algue verte, premier maillon.",
+                  "Le petit poisson mange l’algue : c’est le consommateur de premier ordre.",
+                  "Le martin-pêcheur mange le petit poisson : c’est le consommateur de deuxième ordre."
+                ],
+                "conclusion": "Algue verte → petit poisson → martin-pêcheur."
+              }
+            ]
           }
         ],
-        "formules": [
-          "\\text{Producteur} \\rightarrow \\text{Consommateur primaire} \\rightarrow \\text{Consommateur secondaire}"
+        "schema_ids": [
+          "6s-03-chaine"
         ]
       },
       {
-        "titre": "2. Les relations interspecifiques non trophiques",
-        "explication_complete": [
-          "Les etres vivants d'un meme milieu ne se contentent pas de se manger ; ils etablissent egalement d'autres types de relations durables ou ponctuelles appelees relations interspecifiques.",
-          "Parmi ces relations, on distingue le parasitisme (ou un organisme profite d'un autre appele hote en lui causant du tort sans le tuer immediatement), le commensalisme (ou un organisme profite d'un autre sans lui nuire ni l'aider) et la symbiose (association obligatoire ou facultative a benefice reciproque pour les deux partenaires, comme c'est le cas chez le lichen)."
+        "titre": "Les relations entre êtres vivants et l’Homme",
+        "introduction": [
+          "Au-delà de la nourriture, les êtres vivants entretiennent d’autres relations. Elles peuvent profiter aux deux, à un seul ou nuire à l’un des deux. L’Homme, lui aussi, est un être vivant qui agit sur son milieu."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Definition du parasitisme et de la symbiose",
-            "contenu": "Le parasite tire profit de son hote en l'affaiblissant. La symbiose est une association benefique et etroite entre deux especes differentes."
-          }
-        ],
-        "formules": []
-      },
-      {
-        "titre": "3. L'impact de l'homme sur l'environnement",
-        "explication_complete": [
-          "L'espece humaine agit en permanence sur son milieu de vie pour satisfaire ses besoins croissants en alimentation, en habitat et en energie. Ces actions peuvent etre utiles ou nefaste.",
-          "Les actions utiles incluent le reboisement, la creation de reserves naturelles, la lutte biologique contre les parasites et la construction de systemes de valorisation des dechets comme les digesteurs a biogaz. En revanche, les actions nefaste comprennent le feux de brousse, la pollution des eaux et de l'air par les deversements industriels ou domestiques, ainsi que le braconnage et l'abattage des arbres sans reboisement."
-        ],
-        "encadres": [
+            "numero": "2.1",
+            "titre": "Prédation, parasitisme, commensalisme et symbiose",
+            "contenu": [
+              "La **prédation** est la relation entre un **prédateur** qui tue et mange sa **proie** : le lion et l’antilope, le héron et le poisson. Le **parasitisme** est une relation où le **parasite** vit **aux dépens** d’un **hôte** et lui prend des nutriments sans le tuer tout de suite : le ver ascaris dans l’intestin humain, la tique sur une vache, le moustique qui prélève du sang.",
+              "Le **commensalisme** est une relation où l’un des deux en tire un **profit** sans **nuire** à l’autre : le pique-bœuf mange les insectes dérangés par le troupeau et trouve sa nourriture sans gêner les vaches. La **symbiose** est une association à **bénéfice réciproque** : les bactéries du genre Rhizobium vivent dans de petites boules sur les racines de l’arachide ; elles captent l’azote de l’air pour la plante et reçoivent en échange des sucres. Cette symbiose explique que l’arachide enrichisse le sol.",
+              "Pour reconnaître la relation, on se pose deux questions : **qui profite ? qui souffre ?** Si l’un profite et l’autre souffre, c’est de la prédation ou du parasitisme ; si l’un profite sans que l’autre soit touché, c’est du commensalisme ; si les deux profitent, c’est de la symbiose."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confonds pas parasitisme et prédation. Le parasite vit sur ou dans son hôte et le fait souffrir lentement ; le prédateur tue sa proie pour la manger. Ne confonds pas non plus commensalisme et symbiose : dans la symbiose, les deux partenaires tirent un bénéfice.",
+            "tableau": {
+              "titre": "Les quatre relations",
+              "headers": [
+                "Relation",
+                "Effet sur les deux êtres vivants",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Prédation",
+                  "un tue et mange l’autre",
+                  "lion et antilope"
+                ],
+                [
+                  "Parasitisme",
+                  "le parasite profite, l’hôte souffre",
+                  "tique sur une vache"
+                ],
+                [
+                  "Commensalisme",
+                  "un profite, l’autre n’est pas gêné",
+                  "pique-bœuf et troupeau"
+                ],
+                [
+                  "Symbiose",
+                  "les deux profitent",
+                  "bactéries et racines d’arachide"
+                ]
+              ]
+            }
+          },
           {
-            "type": "ATTENTION",
-            "titre": "Les consequences des feux de brousse",
-            "contenu": "Les feux de brousse detruisent la flore, appauvrissent le sol en detruisant la microfaune et obligent les animaux a fuir ou a perir, rompant ainsi les equilibres naturels fragiles de la savane."
+            "numero": "2.2",
+            "titre": "Les actions de l’Homme sur l’environnement",
+            "contenu": [
+              "L’Homme modifie l’environnement de deux façons. Certaines actions sont **néfastes** : les **feux de brousse** détruisent la végétation et les animaux du sol ; la **déforestation** et le surpâturage appauvrissent le sol et réduisent les ressources en bois ; les **déchets plastiques** polluent les plages et blessent les animaux marins ; le rejet de produits toxiques dans les eaux pollue les poissons. Ces actions rompent l’équilibre des relations entre êtres vivants.",
+              "D’autres actions sont **bénéfiques** : le **reboisement**, par exemple la Grande Muraille Verte qui plante des arbres au Sahel ; la **protection** des milieux dans les parcs nationaux (Djoudj, Niokolo-Koba) ; le **tri** et la collecte des déchets ; la plantation de palétuviers pour restaurer la mangrove du Sine-Saloum. Chaque citoyen peut agir : planter un arbre, ne pas jeter de plastique dans la nature, économiser l’eau.",
+              "Avant d’agir sur un milieu, on doit toujours se demander quelles relations entre êtres vivants vont être modifiées. Supprimer un insecte « gênant » avec un produit toxique peut aussi priver les oiseaux de nourriture, empoisonner l’eau ou tuer des insectes utiles comme les abeilles."
+            ],
+            "tableau": {
+              "titre": "Actions de l’Homme",
+              "headers": [
+                "Action",
+                "Conséquence",
+                "Effet"
+              ],
+              "rows": [
+                [
+                  "Feux de brousse",
+                  "destruction de la végétation",
+                  "néfaste"
+                ],
+                [
+                  "Pollution plastique",
+                  "plages polluées, animaux blessés",
+                  "néfaste"
+                ],
+                [
+                  "Reboisement",
+                  "sols protégés, plus d’habitats",
+                  "bénéfique"
+                ],
+                [
+                  "Parcs nationaux",
+                  "espèces protégées",
+                  "bénéfique"
+                ]
+              ]
+            }
           }
-        ],
-        "formules": []
+        ]
       }
     ],
     "exercices": [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Identification des types de relations",
-        "enonce": "Recopie chaque phrase puis complete-la par le type de relation qui convient : 1- C'est une relation dans laquelle un etre vivant se nourrit aux depens d'un autre sans le tuer immediatement. 2- C'est une relation dans laquelle un etre vivant tue un autre pour le manger.",
+        "titre": "Construire une chaîne alimentaire",
+        "enonce": "Remets dans l’ordre pour former une chaîne alimentaire : héron, têtard, algue verte. Précise le rôle de chaque maillon.",
         "corrige_etapes": [
-          "1- Il s'agit du parasitisme.",
-          "2- Il s'agit de la predation."
+          "Algue verte → têtard → héron : le sens des flèches suit le trajet de la nourriture, de la proie vers celui qui la mange.",
+          "Rôles : algue verte, producteur ; têtard, consommateur de premier ordre (herbivore) ; héron, consommateur de deuxième ordre (carnivore).",
+          "On commence toujours par le végétal vert, qui fabrique sa propre matière."
         ],
-        "necessite_schema": false
+        "necessite_schema": false,
+        "description_schema": ""
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Correction de chaines alimentaires",
-        "enonce": "Reprends les chaines alimentaires suivantes en mettant les etres vivants dans l'ordre normal : a. cameleon $\\rightarrow$ fleur $\\rightarrow$ papillon $\\rightarrow$ serpent. b. boeuf $\\rightarrow$ herbe $\\rightarrow$ l'hyene.",
+        "titre": "Reconnaître la relation",
+        "enonce": "Nomme la relation dans chaque cas : a) le ver ascaris dans l’intestin d’un enfant ; b) le lion et l’antilope ; c) les bactéries sur les racines de l’arachide ; d) le pique-bœuf sur une vache.",
         "corrige_etapes": [
-          "a. Ordre correct : fleur $\\rightarrow$ papillon $\\rightarrow$ cameleon $\\rightarrow$ serpent.",
-          "b. Ordre correct : herbe $\\rightarrow$ boeuf $\\rightarrow$ l'hyene."
+          "a) Parasitisme : l’ascaris vit aux dépens de son hôte ; b) prédation : le lion tue et mange l’antilope.",
+          "c) Symbiose : la plante et les bactéries tirent chacune un bénéfice.",
+          "d) Commensalisme : l’oiseau trouve sa nourriture sans nuire à la vache."
         ],
-        "necessite_schema": false
+        "necessite_schema": false,
+        "description_schema": ""
       },
       {
         "numero": 3,
-        "type": "Approfondissement",
-        "titre": "Analyse d'une experience sur les pucerons et les fourmis",
-        "enonce": "Dans un champ de betteraves, on observe des pucerons qui sucent la seve et des fourmis qui recuperent les excrements sucrees. Des pieds de betteraves sont repartis en deux lots : le lot A est isole a l'abri des fourmis, le lot B est laisse a la portee des fourmis. Resultat : le lot A a moins de pucerons et une meilleure recolte, le lot B a plus de pucerons et une recolte reduite. Trouve la relation entre pucerons et betteraves, puis entre pucerons et fourmis.",
+        "type": "Application",
+        "titre": "Sens des flèches",
+        "enonce": "On lit « herbe → vache → être humain ». Qui est mangé par qui ? Pourquoi la flèche ne va-t-elle pas dans l’autre sens ?",
         "corrige_etapes": [
-          "1- Entre les pucerons et les pieds de betteraves, il s'agit d'une relation de parasitisme (les pucerons se nourrissent de la seve aux depens de la plante).",
-          "2- Entre les pucerons et les fourmis, il s'agit d'une association ou commensalisme/mutualisme, les fourmis protegeant les pucerons pour beneficier de leurs excrements sucrees."
+          "L’herbe est mangée par la vache, et la vache est mangée par l’être humain.",
+          "La flèche indique le trajet de la matière : elle part de l’être vivant mangé vers celui qui le mange.",
+          "Écrire « être humain → vache » serait faux, car l’être humain ne devient pas la nourriture de la vache."
         ],
-        "necessite_schema": false
+        "necessite_schema": false,
+        "description_schema": ""
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Redaction sur l'impact humain",
-        "enonce": "A partir des notions etudiees en classe, explique en quelques lignes les consequences sur l'environnement des feux de brousse et de la pollution des baies marines par les ordures.",
+        "type": "Approfondissement",
+        "titre": "Un maillon disparaît",
+        "enonce": "Dans une mare, les algues sont mangées par des têtards, les têtards par des poissons, les poissons par un héron. Que se passe-t-il si tous les poissons disparaissent ?",
         "corrige_etapes": [
-          "1- Decrire le phenomene des feux de brousse : destruction de la couverture vegetale et de la faune sauvage.",
-          "2- Decrire la pollution des baies : deversement d'ordures et de substances toxiques entrainant la mort des organismes aquatiques et la perturbation de la chaine alimentaire marine."
+          "Les têtards ne sont plus mangés par les poissons : leur nombre augmente et ils mangent beaucoup plus d’algues.",
+          "Le héron perd une partie de sa nourriture : il peut partir ou manquer de nourriture, et sa population diminue.",
+          "Cela montre qu’un maillon manquant déséquilibre tout le réseau alimentaire."
         ],
-        "necessite_schema": false
+        "necessite_schema": false,
+        "description_schema": ""
       },
       {
         "numero": 5,
         "type": "Approfondissement",
-        "titre": "La chaîne alimentaire de la mangrove du Saloum",
-        "enonce": "Dans la mangrove du Saloum, on observe les êtres vivants suivants : des algues microscopiques dans l'eau, des crevettes qui se nourrissent d'algues, des poissons qui mangent des crevettes, et des pélicans qui mangent des poissons. Les pêcheurs de la région capturent aussi des poissons.\n1) Écris une chaîne alimentaire avec ces êtres vivants, en utilisant des flèches.\n2) Quel est le producteur ? Justifie.\n3) Quel est le prédateur du poisson dans cette chaîne ? Quelle est sa proie ?\n4) Si la pêche est trop intense et que les poissons deviennent rares, que peut-il arriver aux pélicans et aux crevettes ?",
+        "titre": "Actions de l’Homme",
+        "enonce": "Cite deux actions néfastes et deux actions bénéfiques de l’Homme sur l’environnement au Sénégal, avec leur conséquence.",
         "corrige_etapes": [
-          "1) Algues → crevettes → poissons → pélicans (la flèche signifie « est mangé par »).",
-          "2) Le producteur est l'algue : c'est un être vivant végétal qui fabrique sa matière organique à partir de matière minérale.",
-          "3) Le pélican est le prédateur du poisson, et le poisson est sa proie. Le poisson est lui-même le prédateur de la crevette.",
-          "4) Les pélicans manquent de nourriture et risquent de diminuer ou de partir. Les crevettes, moins mangées, deviennent plus nombreuses. Une chaîne alimentaire est un équilibre : l'action de l'homme peut le modifier."
+          "Néfastes : les feux de brousse, qui détruisent la végétation et les petits animaux ; les déchets plastiques, qui polluent les plages et blessent les animaux.",
+          "Bénéfiques : le reboisement (Grande Muraille Verte), qui protège les sols et crée des habitats ; les parcs nationaux (Djoudj, Niokolo-Koba), qui protègent les espèces.",
+          "Chacun peut agir à son niveau : planter un arbre, trier ses déchets, éviter de brûler la végétation."
         ],
         "necessite_schema": false,
         "description_schema": ""
       },
       {
         "numero": 6,
-        "type": "Approfondissement",
-        "titre": "Le Ferlo : zébus, hérons garde-bœufs et tiques",
-        "enonce": "Dans le Ferlo, des troupeaux de zébus pâturent la savane. On observe :\n- des hérons garde-bœufs qui marchent près des zébus et mangent les insectes que les animaux font sortir de l'herbe, ainsi que des tiques posées sur leur peau ;\n- des tiques accrochées à la peau des zébus, qui sucent leur sang ;\n- un lion qui chasse un jeune zébu isolé ;\n- des zébus qui broutent l'herbe.\n1) Pour chaque relation, indique qui mange qui ou qui profite de qui.\n2) Quelle relation est un parasitisme ? Justifie.\n3) Quelle relation est une prédation ? Justifie.\n4) Construis une chaîne alimentaire de quatre maillons avec ces êtres vivants (ajoute un végétal).\n5) Si une sécheresse fait disparaître l'herbe, que se passe-t-il pour les autres maillons ?",
+        "type": "Sujet_Examen",
+        "titre": "Savane et sécheresse",
+        "enonce": "Sujet : dans la savane, on observe : herbe, criquet, margouillat, rapace, champignon sur une feuille morte. a) Construis une chaîne alimentaire de quatre maillons. b) Quel est le rôle du champignon ? c) Un feu de brousse détruit toute l’herbe : quelles conséquences pour la chaîne ?",
         "corrige_etapes": [
-          "1) Les hérons mangent les insectes et les tiques ; les tiques se nourrissent du sang des zébus ; le lion mange le zébu ; les zébus mangent l'herbe.",
-          "2) Les tiques sont des parasites : elles vivent sur le zébu et se nourrissent de son sang à ses dépens, sans le tuer tout de suite. Le héron qui mange les tiques rend service au zébu.",
-          "3) Le lion est un prédateur : il tue le zébu (sa proie) pour le manger.",
-          "4) Herbe $\\to$ zébu $\\to$ tique $\\to$ héron garde-bœufs ; ou encore herbe $\\to$ zébu $\\to$ lion. La flèche signifie « est mangé par ».",
-          "5) Sans herbe, les zébus manquent de nourriture et diminuent ; les tiques, les hérons et le lion, qui dépendent d'eux, diminuent aussi. Tout le réseau alimentaire est touché.",
-          "Conclusion : les êtres vivants d'un milieu sont reliés par des relations alimentaires."
+          "a) Herbe → criquet → margouillat → rapace : producteur, consommateur 1, consommateur 2, consommateur 3.",
+          "b) Le champignon est un décomposeur : il transforme la feuille morte en éléments minéraux qui reviennent au sol.",
+          "c) Sans herbe, le criquet n’a plus de nourriture, puis le margouillat et le rapace en manquent à leur tour : toute la chaîne est menacée."
         ],
-        "necessite_schema": false
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
       {
-        "question": "Que signifie la fleche dans une chaine alimentaire ?",
+        "question": "La flèche « A → B » signifie :",
         "options": [
-          "est mange par",
-          "mange",
-          "est plus grand que",
-          "appartient a la meme famille"
+          "A est mangé par B",
+          "A mange B",
+          "A aide B",
+          "A devient B"
         ],
         "correctIndex": 0,
-        "explanation": "La fleche dans une chaine alimentaire indique le sens du transfert de matiere et signifie 'est mange par'."
+        "explanation": "La flèche suit le trajet de la matière."
       },
       {
-        "question": "Quel nom donne-t-on a une association obligatoire a benefice reciproque ?",
+        "question": "Le premier maillon est :",
         "options": [
-          "Le parasitisme",
-          "La symbiose",
-          "La predation",
-          "Le commensalisme"
-        ],
-        "correctIndex": 1,
-        "explanation": "La symbiose est une association biologique etroite et obligatoire ou facultative ou les deux partenaires tirent un benefice."
-      },
-      {
-        "question": "Quel organisme est un producteur dans un ecosysteme terrestre ?",
-        "options": [
-          "Le lion",
-          "L'herbe",
-          "Le criquet",
-          "Le vautour"
-        ],
-        "correctIndex": 1,
-        "explanation": "L'herbe est un vegetal chlorophyllien, elle fabrique sa propre matiere organique et joue le role de producteur."
-      },
-      {
-        "question": "Comment qualifie-t-on un animal qui se nourrit d'herbe ?",
-        "options": [
-          "Carnivore",
-          "Herbivore",
-          "Omnivore",
-          "Parasite"
-        ],
-        "correctIndex": 1,
-        "explanation": "Un animal qui se nourrit exclusivement de vegetaux ou d'herbe est un herbivore."
-      },
-      {
-        "question": "Quelle action humaine est consideree comme utile pour l'environnement ?",
-        "options": [
-          "Le feu de brousse",
-          "Le reboisement",
-          "Le braconnage",
-          "Le deversement de petrole en mer"
-        ],
-        "correctIndex": 1,
-        "explanation": "Le reboisement permet de restaurer la couverture vegetale et de lutter contre la desertification."
-      },
-      {
-        "question": "Dans le cas du lichen, l'association implique quels organismes ?",
-        "options": [
-          "Une algue et un champignon",
-          "Un oiseau et un buffle",
-          "Un puceron et une fourmi",
-          "Un lion et une gazelle"
+          "un producteur",
+          "un carnivore",
+          "un décomposeur",
+          "un omnivore"
         ],
         "correctIndex": 0,
-        "explanation": "Le lichen resulte de l'association symbiotique entre une algue et un champignon."
+        "explanation": "Le végétal vert fabrique sa matière."
+      },
+      {
+        "question": "Un herbivore est un consommateur :",
+        "options": [
+          "de premier ordre",
+          "de deuxième ordre",
+          "de troisième ordre",
+          "décomposeur"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il mange le producteur."
+      },
+      {
+        "question": "Les décomposeurs sont par exemple :",
+        "options": [
+          "les champignons et les bactéries",
+          "les lions",
+          "les criquets",
+          "les herbes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ils transforment la matière morte."
+      },
+      {
+        "question": "Un réseau alimentaire est :",
+        "options": [
+          "plusieurs chaînes qui se croisent",
+          "une chaîne de deux maillons",
+          "une carte",
+          "un schéma de sol"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les chaînes se croisent."
+      },
+      {
+        "question": "Le lion qui tue une antilope pratique :",
+        "options": [
+          "la prédation",
+          "le parasitisme",
+          "la symbiose",
+          "le commensalisme"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il tue et mange sa proie."
+      },
+      {
+        "question": "Une tique sur une vache est :",
+        "options": [
+          "un parasite",
+          "un prédateur",
+          "un symbiote",
+          "un décomposeur"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle vit aux dépens de son hôte."
+      },
+      {
+        "question": "La symbiose est :",
+        "options": [
+          "un bénéfice pour les deux",
+          "un bénéfice pour un seul",
+          "une destruction",
+          "une indifférence"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les deux partenaires profitent."
+      },
+      {
+        "question": "Les bactéries des racines d’arachide captent :",
+        "options": [
+          "l’azote de l’air",
+          "l’eau de pluie",
+          "la lumière",
+          "les roches"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elles fournissent de l’azote à la plante."
+      },
+      {
+        "question": "Quelle action protège l’environnement ?",
+        "options": [
+          "le reboisement",
+          "les feux de brousse",
+          "les déchets plastiques",
+          "la déforestation"
+        ],
+        "correctIndex": 0,
+        "explanation": "Planter des arbres protège les sols."
+      },
+      {
+        "question": "La Grande Muraille Verte consiste à :",
+        "options": [
+          "planter des arbres au Sahel",
+          "construire des routes",
+          "creuser des puits",
+          "brûler la brousse"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est un projet de reboisement."
       }
     ],
     "fiche_memo": [
-      "Les etres vivants de l'environnement sont lies par des relations trophiques (alimentaires) et non trophiques.",
-      "Une chaine alimentaire commence toujours par un producteur (vegetal) et se compose de maillons successifs.",
-      "La predation est une relation ou un predateur tue une proies pour se nourrir.",
-      "Le parasitisme unit un parasite a un hote qu'il affaiblit sans le tuer immediatement.",
-      "La symbiose est une association a benefice reciproque entre deux especes.",
-      "L'activite humaine peut avoir des impacts benefiques (reboisement, biogaz) ou nefastes (pollution, feux de brousse)."
+      "Chaîne alimentaire : producteur → consommateur 1 → consommateur 2 → décomposeurs.",
+      "La flèche signifie « est mangé par ».",
+      "Prédation : tue et mange ; parasitisme : vit aux dépens ; commensalisme : un profite ; symbiose : les deux profitent.",
+      "Un réseau alimentaire réunit plusieurs chaînes qui se croisent.",
+      "Les décomposeurs recyclent la matière morte en éléments minéraux.",
+      "Actions néfastes : feux de brousse, plastique ; bénéfiques : reboisement, parcs protégés."
     ],
     "lexique": [
       {
-        "terme": "Chaine alimentaire",
-        "definition": "Suite d'etres vivants dans laquelle chacun mange celui qui le precede."
+        "terme": "Producteur",
+        "definition": "Végétal vert qui fabrique sa propre matière organique."
       },
       {
-        "terme": "Predateur",
-        "definition": "Animal qui capture, tue et devore sa proie."
+        "terme": "Consommateur",
+        "definition": "Animal qui se nourrit d’autres êtres vivants."
+      },
+      {
+        "terme": "Décomposeur",
+        "definition": "Champignon ou bactérie qui transforme la matière morte."
+      },
+      {
+        "terme": "Prédateur",
+        "definition": "Animal qui tue et mange sa proie."
       },
       {
         "terme": "Parasite",
-        "definition": "Organisme qui vit aux depens d'un autre organisme hote en lui causant du tort."
+        "definition": "Être vivant qui vit aux dépens d’un hôte."
       },
       {
         "terme": "Symbiose",
-        "definition": "Association etroite entre deux etres vivants dont chacun tire un profit."
+        "definition": "Association à bénéfice mutuel entre deux êtres vivants."
       },
       {
-        "terme": "Producteur",
-        "definition": "Etre vivant vegetal capable de produire de la matiere organique a partir de la matiere minerale."
+        "terme": "Réseau alimentaire",
+        "definition": "Ensemble de chaînes alimentaires qui se croisent."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un producteur ?",
+        "back": "Un végétal vert qui fabrique sa propre matière organique."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Que signifie la flèche d’une chaîne ?",
+        "back": "Elle signifie « est mangé par »."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un décomposeur ?",
+        "back": "Un champignon ou une bactérie qui recycle la matière morte."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que la symbiose ?",
+        "back": "Une association où les deux êtres vivants tirent profit."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment reconnaître la relation ?",
+        "back": "On cherche qui profite et qui souffre."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un réseau alimentaire ?",
+        "back": "Plusieurs chaînes alimentaires qui se croisent."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
     },
-    "partie": "SCIENCES DE LA VIE",
-    "resume_court": "Etude des relations trophiques et interspecifiques entre les etres vivants ainsi que l'impact des actions humaines sur l'environnement."
+    "partie": "Partie 1 : Thème 1, L’environnement",
+    "resume_court": "Construire une chaîne et un réseau alimentaires, distinguer producteurs, consommateurs et décomposeurs, reconnaître prédation, parasitisme, commensalisme et symbiose, et évaluer les actions positives et négatives de l’Homme sur son environnement.",
+    "schemas": [
+      {
+        "id": "6s-03-chaine",
+        "titre": "Schéma : chaîne alimentaire et décomposeurs",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma d’une chaîne alimentaire : herbe producteur, criquet consommateur de premier ordre, lézard consommateur de deuxième ordre, rapace consommateur de troisième ordre, avec des flèches qui signifient est mangé par, et les décomposeurs qui recyclent la matière\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Une chaîne alimentaire de la savane</text>\n  <rect x=\"20\" y=\"50\" width=\"140\" height=\"80\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"90\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Herbe</text><text x=\"90\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">producteur</text><text x=\"90\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">fabrique sa matière</text>\n  <line x1=\"162\" y1=\"90\" x2=\"176\" y2=\"90\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"176,82 190,90 176,98\" fill=\"#0F172A\"/>\n  <rect x=\"192\" y=\"50\" width=\"140\" height=\"80\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"262\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Criquet</text><text x=\"262\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">consommateur 1</text><text x=\"262\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">herbivore</text>\n  <line x1=\"334\" y1=\"90\" x2=\"348\" y2=\"90\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"348,82 362,90 348,98\" fill=\"#0F172A\"/>\n  <rect x=\"364\" y=\"50\" width=\"140\" height=\"80\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"434\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Margouillat</text><text x=\"434\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">consommateur 2</text><text x=\"434\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">carnivore</text>\n  <line x1=\"506\" y1=\"90\" x2=\"520\" y2=\"90\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"520,82 534,90 520,98\" fill=\"#0F172A\"/>\n  <rect x=\"536\" y=\"50\" width=\"164\" height=\"80\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"618\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Rapace</text><text x=\"618\" y=\"98\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">consommateur 3</text><text x=\"618\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">carnivore</text>\n  <text x=\"360\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">La flèche signifie « est mangé par »</text>\n  <rect x=\"20\" y=\"180\" width=\"680\" height=\"60\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"202\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Décomposeurs : champignons et bactéries</text><text x=\"360\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">ils transforment les cadavres et débris en éléments minéraux pour le sol</text>\n  <text x=\"360\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Relations : prédation, parasitisme, commensalisme, symbiose</text>\n  <text x=\"360\" y=\"292\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Un réseau alimentaire réunit plusieurs chaînes qui se croisent</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "La flèche signifie « est mangé par » et suit le trajet de la matière."
+          },
+          {
+            "num": 2,
+            "label": "Le producteur est un végétal vert ; les consommateurs sont des animaux."
+          },
+          {
+            "num": 3,
+            "label": "Les décomposeurs recyclent la matière morte en éléments minéraux."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "6eme-svt-04-la-production-d-aliments-par-les-vegetaux-chlorophylliens",
@@ -161323,63 +162243,193 @@ export const GENERATED_CHAPTERS_RAW = [
     "matiere": "svt",
     "numero_chapitre": 4,
     "titre_chapitre": "La production d’aliments par les végétaux chlorophylliens",
-    "duree_heures": 4,
+    "duree_heures": 6,
     "objectifs_pedagogiques": [
-      "Démontrer la production de matière par les végétaux chlorophylliens",
-      "Expliquer des résultats expérimentaux réalisés en classe ou relatés par des documents portant sur l'importance des plantes vertes",
-      "Expliquer l'importance vitale des végétaux chlorophylliens dans la Biosphère"
+      "Citer les conditions de production de matière organique par une plante verte.",
+      "Interpréter une expérience de mise en évidence de l’amidon avec l’eau iodée.",
+      "Raisonner avec un montage témoin et un montage test.",
+      "Distinguer autotrophes et hétérotrophes."
     ],
     "prerequis": [
-      "Notion de vivant et de non-vivant",
-      "Besoin en eau et sels minéraux des plantes",
-      "Utilisation du matériel de laboratoire de base"
+      "Notion de producteur et de chaîne alimentaire.",
+      "Connaître les parties d’une plante : racines, tige, feuilles."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel réactif colore l’amidon en bleu-violet ?",
+        "options": [
+          "L’eau iodée",
+          "Le vinaigre",
+          "L’eau de javel",
+          "Le sel"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’eau iodée est le réactif de l’amidon."
+      },
+      {
+        "question": "Que rejette une plante verte à la lumière ?",
+        "options": [
+          "du dioxygène",
+          "du butane",
+          "du dioxyde de carbone seulement",
+          "de l’azote"
+        ],
+        "correctIndex": 0,
+        "explanation": "À la lumière, elle rejette du dioxygène."
+      },
+      {
+        "question": "Une chèvre est un être vivant :",
+        "options": [
+          "hétérotrophe",
+          "autotrophe",
+          "chlorophyllien",
+          "producteur"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle ne fabrique pas sa matière, elle mange des végétaux."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Définitions et notions fondamentales : autotrophie et hétérotrophie",
-        "explication_complete": [
-          "Dans la nature, l'ensemble des êtres vivants se distingue par sa manière de se procurer la matière nécessaire à sa survie, à sa croissance et à son développement. On distingue principalement les organismes autotrophes et les organismes hétérotrophes.",
-          "Un végétal chlorophyllien est une plante qui possède un pigment vert appelé la chlorophylle, contenu dans des organites cellulaires nommés chloroplastes. Grâce à ce pigment, il est capable de capter l'énergie lumineuse afin de fabriquer sa propre matière organique à partir d'éléments minéraux prélevés dans son environnement immédiat.",
-          "Une plante autotrophe (du grec autos qui signifie soi-même et trophe qui signifie nourrir) est donc un organisme vivant capable de synthétiser ses propres substances organiques (sucres, amidon, protéines) à partir de substances purement minérales ($CO_2$, eau, sels minéraux) et d'une source d'énergie externe (la lumière solaire).",
-          "À l'inverse, une plante hétérotrophe ou un animal est incapable de produire sa propre matière organique à partir de minéraux. Il dépend obligatoirement de la matière organique déjà élaborée par d'autres êtres vivants pour se nourrir. Les champignons non chlorophylliens et les animaux en sont de parfaits exemples."
+        "titre": "Comment la plante verte fabrique sa matière",
+        "introduction": [
+          "Un animal doit manger pour vivre, mais une plante verte ne mange rien : elle pousse avec de l’eau, de l’air et de la lumière. Un champ de mil, une rizière de la vallée du fleuve ou un manguier fabriquent chacun leur propre matière. Cette capacité explique pourquoi les végétaux verts sont à la base de toutes les chaînes alimentaires."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Autotrophie vs Hétérotrophie",
-            "contenu": "Seuls les végétaux dotés de chlorophylle et exposés à la lumière sont autotrophes. Tous les autres êtres vivants (animaux, champignons) sont hétérotrophes."
+            "numero": "1.1",
+            "titre": "Les conditions de fabrication de la matière organique",
+            "contenu": [
+              "La plante verte fabrique de la **matière organique**, par exemple de l’**amidon**, à partir de **matière minérale**. Pour cela, elle réunit cinq éléments. Ses **racines**, couvertes de **poils absorbants**, puisent dans le sol l’**eau** et les **sels minéraux** dissous ; cette solution, la **sève brute**, monte jusqu’aux feuilles par des vaisseaux. Les **feuilles** prélèvent le **dioxyde de carbone** (CO₂) de l’air par de minuscules ouvertures, les **stomates**. Elles captent la **lumière** du soleil grâce à la **chlorophylle**, le pigment vert contenu dans leurs cellules.",
+              "Dans la feuille verte exposée à la lumière, ces éléments sont transformés en matière organique : c’est la **photosynthèse**. Elle produit de l’amidon et rejette du **dioxygène** (O₂) dans l’air. Un résumé permet de la retenir : eau + sels minéraux + CO₂, en présence de lumière et de chlorophylle, donnent de la matière organique et du dioxygène.",
+              "La matière fabriquée circule ensuite dans toute la plante par la **sève élaborée**, qui nourrit les racines, la tige, les fleurs et les fruits. Une partie est **stockée** sous forme d’amidon dans des **réserves** : tubercules de manioc et de patate douce, graines de mil et de riz, fruits. Ces réserves servent d’aliments à l’Homme et aux animaux. Au Sénégal, l’arachide de Kaolack, les mangues de Casamance, le mil du Bassin arachidier, le riz de la vallée du fleuve Sénégal et les oignons des Niayes sont autant de réserves d’amidon et de matière organique fabriquées par des plantes vertes.",
+              "La photosynthèse a deux conséquences majeures. D’une part, elle produit toute la matière organique qui nourrit, directement ou non, les êtres vivants : sans plantes vertes, il n’y aurait ni mil, ni riz, ni viande, car les animaux se nourrissent eux-mêmes de végétaux. D’autre part, elle **renouvelle l’air** : à la lumière, les plantes absorbent du dioxyde de carbone et rejettent du dioxygène, que respirent les animaux et l’être humain. Voilà pourquoi la plantation d’arbres, comme celle de la Grande Muraille Verte, améliore la qualité de l’air et protège les sols.",
+              "Les plantes respirent aussi, jour et nuit, comme tous les êtres vivants : elles absorbent du dioxygène et rejettent du dioxyde de carbone. De jour, la photosynthèse est beaucoup plus intense que la respiration : le bilan est donc un rejet de dioxygène. De nuit, sans lumière, il n’y a plus de photosynthèse et seule la respiration continue."
+            ],
+            "attention": "Méthode et pièges fréquents : les plantes ne « mangent » pas la terre. Elles absorbent de l’eau et des sels minéraux dissous, mais la terre elle-même reste dans le sol. Ne confonds pas le gaz absorbé pour fabriquer la matière (le dioxyde de carbone) et le gaz rejeté à la lumière (le dioxygène).",
+            "tableau": {
+              "titre": "D’où vient chaque élément ?",
+              "headers": [
+                "Élément",
+                "D’où vient-il ?",
+                "Par où entre-t-il ?"
+              ],
+              "rows": [
+                [
+                  "Eau",
+                  "sol",
+                  "racines (poils absorbants)"
+                ],
+                [
+                  "Sels minéraux",
+                  "sol",
+                  "racines (poils absorbants)"
+                ],
+                [
+                  "Dioxyde de carbone",
+                  "air",
+                  "feuilles (stomates)"
+                ],
+                [
+                  "Lumière",
+                  "soleil",
+                  "feuilles, captée par la chlorophylle"
+                ],
+                [
+                  "Chlorophylle",
+                  "pigment vert de la plante",
+                  "contenue dans les cellules des feuilles"
+                ]
+              ]
+            }
           },
           {
-            "type": "ATTENTION",
-            "titre": "Piège fréquent en évaluation",
-            "contenu": "Ne pas confondre l'eau et les sels minéraux (qui sont des substances minérales) avec les substances organiques produites par la plante comme les glucides."
+            "numero": "1.2",
+            "titre": "Autotrophes et hétérotrophes",
+            "contenu": [
+              "Un être vivant **autotrophe** fabrique sa propre matière organique à partir de matière **minérale** seulement : c’est le cas des plantes vertes et des algues. Il est un **producteur**. Un être vivant **hétérotrophe** ne sait pas le faire : il doit **consommer** de la matière organique déjà fabriquée par d’autres. Les animaux et les champignons sont hétérotrophes.",
+              "Ainsi, une chèvre qui broute de l’herbe est hétérotrophe, comme le lion qui mange une antilope. Mais l’herbe est autotrophe. Dans une chaîne alimentaire, le producteur autotrophe est donc toujours le premier maillon, et tous les autres maillons sont hétérotrophes."
+            ],
+            "tableau": {
+              "titre": "Autotrophes et hétérotrophes",
+              "headers": [
+                "Type",
+                "Source de matière",
+                "Exemples"
+              ],
+              "rows": [
+                [
+                  "Autotrophe",
+                  "matière minérale seule (eau, sels, CO₂) et lumière",
+                  "manguier, mil, riz, algue verte"
+                ],
+                [
+                  "Hétérotrophe",
+                  "matière organique d’autres êtres vivants",
+                  "lion, chèvre, champignon, être humain"
+                ]
+              ]
+            }
           }
         ],
-        "formules": [
-          "\\text{Substances minérales} + \\text{Lumière} \\rightarrow \\text{Substances organiques} + \\text{Dioxygène}"
+        "schema_ids": [
+          "6s-04-matiere-organique"
         ]
       },
       {
-        "titre": "2. Mise en evidence de la production de matière organique",
-        "explication_complete": [
-          "Pour démontrer que les plantes vertes produisent de la matière organique, les scientifiques réalisent des expériences basées sur le suivi de la croissance pondérale et morphologique des végétaux au cours du temps.",
-          "Lors de la germination d'une graine de haricot ou de maïs placée dans un pot de terre arrosé régulièrement, on observe une augmentation continue de la taille et de la masse sèche de la plantule dès son exposition à la lumière. Cette production de matière ne peut provenir uniquement de la graine initiale qui s'épuise.",
-          "De plus, l'analyse des échanges gazeux montre que la plante verte absorbe du dioxyde de carbone ($CO_2$) de l'air ambiant de manière proportionnelle à son activité photosynthétique. La diminution du taux de $CO_2$ dans une enceinte fermée hermétiquement prouve sa consommation par le végétal chlorophyllien en présence de lumière."
+        "titre": "Prouver par l’expérience",
+        "introduction": [
+          "En sciences, on ne se contente pas d’affirmer : on **démontre** par des expériences. Pour prouver qu’un facteur (la lumière, l’eau, le CO₂ ou la chlorophylle) est indispensable, on suit toujours la même démarche."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "METHODE",
-            "titre": "Interprétation d'un tableau de mesures de croissance",
-            "contenu": "Pour exploiter un tableau de données, il faut d'abord identifier les variables (temps en abscisse, taille ou masse en ordonnée), décrire l'évolution (augmentation, stagnation, diminution) puis l'expliquer en faisant référence aux apports nutritifs et lumineux."
-          },
-          {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Consommation de dioxyde de carbone",
-            "contenu": "Si le pourcentage de $CO_2$ passe de $90\\%$ à $0\\%$ en 8 jours dans une enceinte isolée contenant une plante verte à la lumière, cela démontre que la plante utilise activement ce gaz pour sa nutrition carbonée."
+            "numero": "2.1",
+            "titre": "Le montage témoin et le montage test",
+            "contenu": [
+              "Pour tester un facteur, on réalise deux montages **identiques**, sauf pour un seul facteur. Le **montage témoin** réunit toutes les conditions normales. Le **montage test** supprime **un seul facteur**. On compare ensuite les résultats : si la différence apparaît seulement dans le montage test, on peut en conclure que le facteur supprimé joue un rôle.",
+              "Pour mettre en évidence l’amidon, on utilise l’**eau iodée**, de couleur jaune-brun : en présence d’amidon, elle devient **bleu-violet foncé**. Avant de l’utiliser, on **décolore** la feuille dans de l’alcool chaud pour enlever la chlorophylle, qui masquerait la couleur, puis on la rince à l’eau tiède. Ce test caractérise l’amidon, mais ne prouve pas à lui seul comment il a été fabriqué.",
+              "Pour mettre en évidence le dioxygène produit, on place une plante aquatique, l’élodée, sous un entonnoir renversé dans de l’eau : à la lumière, des **bulles de gaz** montent et s’accumulent dans un tube ; à l’obscurité, le dégagement s’arrête. On peut ensuite montrer que ce gaz ravive la flamme d’une allumette incandescente, ce qui prouve qu’il s’agit de dioxygène.",
+              "Une plante placée à l’obscurité pendant plusieurs jours n’a plus d’amidon dans ses feuilles. Remise à la lumière, elle en fabrique de nouveau. On peut aussi prouver le rôle de la lumière en cachant une partie de la feuille, le rôle de la chlorophylle avec une feuille **panachée** (en partie blanche), le rôle de l’eau avec une plante que l’on n’arrose pas."
+            ],
+            "attention": "Méthode et pièges fréquents : ne change jamais deux facteurs à la fois dans un montage test, sinon on ne saurait pas lequel est responsable. Pense aussi à décolorer la feuille avant de verser l’eau iodée, sinon la chlorophylle verte masque la couleur et le résultat est impossible à lire.",
+            "tableau": {
+              "titre": "Trois expériences classiques",
+              "headers": [
+                "Facteur testé",
+                "Montage test",
+                "Résultat à l’eau iodée"
+              ],
+              "rows": [
+                [
+                  "Lumière",
+                  "partie de la feuille cachée par un cache noir",
+                  "partie cachée jaune, partie éclairée bleu-violet"
+                ],
+                [
+                  "Chlorophylle",
+                  "feuille panachée : zones vertes et blanches",
+                  "zones vertes bleu-violet, zones blanches jaunes"
+                ],
+                [
+                  "Eau",
+                  "plante non arrosée pendant plusieurs jours",
+                  "plante qui se fane, peu ou pas d’amidon"
+                ]
+              ]
+            },
+            "exemples_resolus": [
+              {
+                "titre": "Rôle de la lumière",
+                "enonce": "On couvre la moitié d’une feuille avec un cache noir, on laisse la plante au soleil quelques heures, puis on décolore la feuille et on ajoute de l’eau iodée. La partie éclairée devient bleu-violet, la partie cachée reste jaune. Que conclure ?",
+                "etapes": [
+                  "La partie éclairée est le montage témoin : elle a toutes les conditions, donc elle fabrique de l’amidon.",
+                  "La partie cachée est le montage test : on a supprimé seulement la lumière, et il n’y a pas d’amidon.",
+                  "La seule différence entre les deux parties est la lumière."
+                ],
+                "conclusion": "La lumière est indispensable à la fabrication de l’amidon par la feuille."
+              }
+            ]
           }
-        ],
-        "formules": [
-          "\\text{Dioxyde de carbone} (CO_2) + \\text{Eau} (H_2O) \\xrightarrow{\\text{Lumière}} \\text{Matière organique} + \\text{Dioxygène} (O_2)"
         ]
       }
     ],
@@ -161387,164 +162437,302 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Définitions et classification des végétaux",
-        "enonce": "1- Définis les mots suivants : végétal chlorophyllien, plante autotrophe, plante hétérotrophe.\n2- Cite un exemple de végétal autotrophe et un exemple de végétal hétérotrophe.",
+        "titre": "Autotrophe ou hétérotrophe ?",
+        "enonce": "Classe : manguier, lion, mil, champignon, criquet, algue verte.",
         "corrige_etapes": [
-          "1a- Végétal chlorophyllien : Plante possédant un pigment vert (la chlorophylle) lui permettant de capter l'énergie lumineuse.",
-          "1b- Plante autotrophe : Organisme capable de fabriquer sa propre matière organique à partir d'éléments minéraux et de lumière.",
-          "1c- Plante hétérotrophe : Organisme incapable de fabriquer sa matière organique et qui se nourrit de matière organique préexistante.",
-          "2- Exemple autotrophe : Le manguier ou le niébé. Exemple hétérotrophe : Un champignon comme le champignon de Paris (ou laCuscute, plante parasite sans chlorophylle)."
+          "Autotrophes : manguier, mil et algue verte, qui fabriquent leur matière avec de l’eau, des sels minéraux, du CO₂ et de la lumière.",
+          "Hétérotrophes : lion, champignon et criquet, qui consomment de la matière organique déjà fabriquée.",
+          "Le champignon n’a pas de chlorophylle : il ne peut pas être autotrophe."
         ],
-        "necessite_schema": false
+        "necessite_schema": false,
+        "description_schema": ""
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Vrai ou Faux et correction",
-        "enonce": "Parmi les affirmations suivantes, recopie les exactes et corrige les inexactes :\na) Les végétaux chlorophylliens se nourrissent de substances organiques.\nb) En présence de la lumière, les plantes vertes absorbent du dioxyde de carbone.\nc) Les végétaux chlorophylliens produisent des aliments à partir de substances organiques.\nd) Les végétaux chlorophylliens absorbent de l'oxygène pour produire des aliments.",
+        "titre": "Les cinq éléments",
+        "enonce": "Cite les cinq éléments indispensables pour qu’une feuille fabrique de l’amidon et indique par où chacun entre dans la plante.",
         "corrige_etapes": [
-          "a) Inexacte. Correction : Les végétaux chlorophylliens se nourrissent de substances minérales (eau, sels minéraux, dioxyde de carbone).",
-          "b) Exacte.",
-          "c) Inexacte. Correction : Les végétaux chlorophylliens produisent des substances organiques à partir de substances minérales.",
-          "d) Inexacte. Correction : Les végétaux chlorophylliens absorbent du dioxyde de carbone (et non de l'oxygène) pour produire des aliments."
+          "Eau et sels minéraux : puisés dans le sol par les poils absorbants des racines.",
+          "Dioxyde de carbone : pris dans l’air par les stomates des feuilles ; lumière : captée par les feuilles.",
+          "Chlorophylle : pigment vert des cellules de la feuille, qui capte la lumière et permet la photosynthèse."
         ],
-        "necessite_schema": false
+        "necessite_schema": false,
+        "description_schema": ""
       },
       {
         "numero": 3,
-        "type": "Approfondissement",
-        "titre": "Suivi de la croissance d'un plant de haricot",
-        "enonce": "Un élève sème une graine de haricot le 2 mars et mesure chaque jour la taille de la plante :\n- 4 mars : $2\\text{ mm}$\n- 5 mars : $5\\text{ mm}$\n- 6 mars : $10\\text{ mm}$\n- 7 mars : $15\\text{ mm}$\n- 8 mars : $20\\text{ mm}$\n- 9 mars : $25\\text{ mm}$\n1- Trace la courbe représentant la taille en fonction des dates.\n2- Décris l'évolution de la taille de la plante.\n3- Explique cette évolution.",
+        "type": "Application",
+        "titre": "Réactif de l’amidon",
+        "enonce": "On verse de l’eau iodée sur trois aliments : un morceau de manioc, un peu d’huile, une feuille de laitue décolorée. Seul le manioc devient bleu-violet. Que peux-tu dire ?",
         "corrige_etapes": [
-          "1- Traçage de la courbe avec les dates en abscisse ($X$) et la taille en millimètres en ordonnée ($Y$).",
-          "2- Description : La taille de la plante augmente régulièrement de façon continue pour passer de $2\\text{ mm}$ à $25\\text{ mm}$.",
-          "3- Explication : La plante absorbe l'eau, les sels minéraux du sol et utilise la lumière pour fabriquer sa propre matière organique, ce qui entraîne sa croissance en taille."
+          "Le manioc contient de l’amidon : l’eau iodée jaune-brun devient bleu-violet foncé en sa présence.",
+          "L’huile et la laitue décolorée n’en contiennent pas, ou très peu, car la couleur de l’eau iodée ne change pas.",
+          "Le manioc est un tubercule : il stocke l’amidon fabriqué par les feuilles."
         ],
-        "necessite_schema": true,
-        "description_schema": "Courbe montrant la croissance linéaire de la taille d'un plant de haricot en fonction des jours du mois de mars."
+        "necessite_schema": false,
+        "description_schema": ""
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Relation entre $CO_2$ et plantes chlorophylliennes",
-        "enonce": "Dans une enceinte hermétique contenant une plante verte exposée à la lumière, on mesure le pourcentage de $CO_2$ sur 9 jours :\nJours : 1, 2, 3, 4, 5, 6, 7, 8, 9\n$CO_2$ (\\%) : 90, 85, 70, 55, 40, 25, 10, 0, 0\n1- Trace la courbe du pourcentage de $CO_2$ en fonction du temps.\n2- Décris l'évolution de ce pourcentage.\n3- Explique cette évolution.",
+        "type": "Approfondissement",
+        "titre": "Interpréter une expérience",
+        "enonce": "Deux plantes identiques sont placées au soleil. La plante A est arrosée, la plante B n’est pas arrosée pendant quinze jours. Quel facteur est testé ? Quel est le montage témoin ? Que va-t-il se passer ?",
         "corrige_etapes": [
-          "1- Représentation graphique du pourcentage de $CO_2$ en ordonnée en fonction du temps en jours en abscisse.",
-          "2- Le pourcentage de $CO_2$ diminue progressivement du jour 1 ($90\\%$) jusqu'à s'annuler totalement au jour 8 ($0\\%$), puis se stabilise à $0\\%$.",
-          "3- Explication : La plante verte absorbe le dioxyde de carbone présent dans l'enceinte pour réaliser sa production de matière organique sous l'effet de la lumière."
+          "Le facteur testé est l’eau ; la plante A est le montage témoin, car elle a toutes les conditions normales.",
+          "La plante B se fane et peut mourir : sans eau, elle ne peut pas fabriquer de matière organique ni transporter les sels minéraux.",
+          "La seule différence entre les deux plantes est l’arrosage : on peut donc conclure que l’eau est indispensable."
         ],
-        "necessite_schema": true,
-        "description_schema": "Graphique représentant la baisse décroissante du taux de dioxyde de carbone de $90\\%$ à $0\\%$ sur une période de 9 jours."
+        "necessite_schema": false,
+        "description_schema": ""
       },
       {
         "numero": 5,
         "type": "Approfondissement",
-        "titre": "Le plant de mil à l'obscurité",
-        "enonce": "À Kaffrine, Awa plante deux plants de mil identiques dans deux pots. Le plant A est placé dehors, au soleil ; le plant B est placé dans une case fermée, sans lumière. Les deux plants sont arrosés de la même façon. Après dix jours, le plant A est vert et a grandi, tandis que le plant B est jaunâtre et chétif.\n1) Quelle condition diffère entre les deux plants ?\n2) Explique pourquoi le plant B jaunit et ne grandit presque pas.\n3) Quelles substances le plant A prélève-t-il dans son milieu pour fabriquer sa matière organique ? Où les prélève-t-il ?",
+        "titre": "La feuille panachée",
+        "enonce": "Une feuille panachée (zones vertes et zones blanches) est exposée au soleil puis testée à l’eau iodée après décoloration. Quel résultat attend-on ? Quel facteur est testé ?",
         "corrige_etapes": [
-          "1) Seule la lumière diffère : le plant A en reçoit, le plant B n'en reçoit pas.",
-          "2) Sans lumière, la plante chlorophyllienne ne peut pas fabriquer sa matière organique. La chlorophylle, qui donne la couleur verte, n'est plus maintenue ; le plant jaunit et manque de matière pour grandir.",
-          "3) Le plant A prélève l'eau et les sels minéraux par ses racines, et le dioxyde de carbone de l'air par ses feuilles. Grâce à la lumière, il les transforme en matière organique et rejette du dioxygène."
+          "Les zones vertes deviennent bleu-violet : elles contiennent de la chlorophylle et ont fabriqué de l’amidon.",
+          "Les zones blanches restent jaunes : sans chlorophylle, pas de fabrication d’amidon.",
+          "Le facteur testé est la chlorophylle ; la lumière est la même pour toute la feuille."
         ],
         "necessite_schema": false,
         "description_schema": ""
       },
       {
         "numero": 6,
-        "type": "Approfondissement",
-        "titre": "Le test à l'eau iodée sur une feuille de gombo",
-        "enonce": "Dans un jardin de Dakar, une élève recouvre la moitié d'une feuille de gombo, encore sur la plante, avec du papier aluminium, et laisse l'autre moitié au soleil pendant deux jours. Elle détache ensuite la feuille, la plonge dans l'eau chaude, puis dans l'alcool pour la décolorer, et ajoute de l'eau iodée.\nRésultat : la partie restée au soleil devient bleu-noir ; la partie couverte reste jaune-brun.\n1) Quelle substance l'eau iodée colore-t-elle en bleu-noir ?\n2) Que révèle la partie bleu-noir ? Que révèle la partie jaune-brun ?\n3) Quel facteur varie entre les deux parties de la feuille ?\n4) Quelle conclusion peux-tu tirer sur les conditions nécessaires à la fabrication de cette substance ?\n5) Écris le bilan de la photosynthèse en mots.",
+        "type": "Sujet_Examen",
+        "titre": "Un champ de mil",
+        "enonce": "Sujet : un paysan constate que le mil planté à l’ombre épaisse d’un grand arbre pousse mal. a) Quel facteur manque ? b) Décris une expérience pour le prouver. c) Quel gaz est rejeté par les plants de mil en pleine lumière ? d) Le mil est-il autotrophe ou hétérotrophe ? Justifie.",
         "corrige_etapes": [
-          "1) L'eau iodée colore l'amidon en bleu-noir.",
-          "2) La partie bleu-noir contient de l'amidon : la feuille en a fabriqué. La partie jaune-brun n'en contient pas.",
-          "3) Seule la lumière varie : une moitié est éclairée, l'autre est à l'obscurité.",
-          "4) La feuille fabrique l'amidon seulement quand elle est éclairée : la lumière est nécessaire à la photosynthèse (avec l'eau, le dioxyde de carbone et la chlorophylle).",
-          "5) Eau + dioxyde de carbone $\\xrightarrow{\\text{lumière, chlorophylle}}$ matière organique (sucres, amidon) + dioxygène.",
-          "Conclusion : les végétaux chlorophylliens fabriquent leurs aliments à la lumière."
+          "a) Il manque de la lumière : sans elle, la chlorophylle ne peut pas fabriquer de matière organique.",
+          "b) On cache une partie d’une feuille avec un cache noir, on laisse la plante au soleil, puis on décolore la feuille et on ajoute de l’eau iodée : seule la partie éclairée devient bleu-violet.",
+          "c) Le dioxygène. d) Le mil est autotrophe : il fabrique sa matière avec de l’eau, des sels minéraux, du CO₂ et de la lumière."
         ],
-        "necessite_schema": false
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
       {
-        "question": "Qu'est-ce qu'un végétal chlorophyllien ?",
+        "question": "Une plante verte absorbe par ses feuilles :",
         "options": [
-          "Un végétal sans feuilles",
-          "Un végétal qui possède de la chlorophylle et produit sa matière",
-          "Un végétal qui se nourrit d'animaux",
-          "Un champignon souterrain"
+          "le dioxyde de carbone",
+          "le sable",
+          "l’eau du sol",
+          "les sels minéraux"
         ],
-        "correctIndex": 1,
-        "explanation": "Le végétal chlorophyllien contient de la chlorophylle et élabore sa matière organique."
+        "correctIndex": 0,
+        "explanation": "Elle prélève le CO₂ de l’air."
       },
       {
-        "question": "Quel gaz est absorbé par la plante chlorophyllienne à la lumière ?",
+        "question": "Les poils absorbants des racines prélèvent :",
         "options": [
-          "Le dioxygène",
-          "Le diazote",
-          "Le dioxyde de carbone",
-          "L'hydrogène"
+          "de l’eau et des sels minéraux",
+          "du CO₂",
+          "de la lumière",
+          "du dioxygène"
         ],
-        "correctIndex": 2,
-        "explanation": "Les plantes vertes absorbent le dioxyde de carbone pour leur nutrition carbonée."
+        "correctIndex": 0,
+        "explanation": "Ils absorbent la solution du sol."
       },
       {
-        "question": "Que signifie le terme autotrophe ?",
+        "question": "Le pigment vert des feuilles est :",
         "options": [
-          "Se nourrir des autres",
-          "Fabriquer sa propre matière organique",
-          "Vivre sans eau",
-          "Vivre dans l'obscurité"
+          "la chlorophylle",
+          "l’amidon",
+          "le dioxygène",
+          "la sève"
         ],
-        "correctIndex": 1,
-        "explanation": "Autotrophe signifie se nourrir soi-même en produisant ses propres substances organiques."
+        "correctIndex": 0,
+        "explanation": "La chlorophylle capte la lumière."
       },
       {
-        "question": "Quelle est l'énergie indispensable à la production de matière par les plantes chlorophylliennes ?",
+        "question": "Le gaz rejeté à la lumière est :",
         "options": [
-          "L'énergie mécanique",
-          "L'énergie thermique uniquement",
-          "L'énergie lumineuse",
-          "L'énergie nucléaire"
+          "le dioxygène",
+          "le dioxyde de carbone",
+          "l’azote",
+          "le butane"
         ],
-        "correctIndex": 2,
-        "explanation": "L'énergie lumineuse (solaire) est captée par la chlorophylle pour activer la photosynthèse."
+        "correctIndex": 0,
+        "explanation": "La photosynthèse rejette du dioxygène."
+      },
+      {
+        "question": "L’eau iodée devient bleu-violet en présence :",
+        "options": [
+          "d’amidon",
+          "de sel",
+          "de sucre",
+          "d’huile"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est le test de l’amidon."
+      },
+      {
+        "question": "Pourquoi décolore-t-on la feuille avant le test ?",
+        "options": [
+          "pour enlever la chlorophylle verte",
+          "pour la sécher",
+          "pour la goûter",
+          "pour la peser"
+        ],
+        "correctIndex": 0,
+        "explanation": "La chlorophylle masquerait la couleur."
+      },
+      {
+        "question": "Un montage témoin :",
+        "options": [
+          "réunit toutes les conditions",
+          "supprime tous les facteurs",
+          "n’existe pas",
+          "supprime deux facteurs"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est la référence de comparaison."
+      },
+      {
+        "question": "Une plante autotrophe est :",
+        "options": [
+          "un producteur",
+          "un parasite",
+          "un décomposeur",
+          "un carnivore"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle fabrique sa propre matière."
+      },
+      {
+        "question": "Un animal est :",
+        "options": [
+          "hétérotrophe",
+          "autotrophe",
+          "chlorophyllien",
+          "producteur"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il consomme de la matière organique."
+      },
+      {
+        "question": "La sève brute contient :",
+        "options": [
+          "de l’eau et des sels minéraux",
+          "de l’amidon",
+          "de l’huile",
+          "du dioxygène"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle monte des racines vers les feuilles."
+      },
+      {
+        "question": "Le manioc est riche en amidon car c’est :",
+        "options": [
+          "un tubercule de réserve",
+          "une feuille",
+          "une fleur",
+          "une racine pivotante creuse"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il stocke l’amidon fabriqué par les feuilles."
       }
     ],
     "fiche_memo": [
-      "Un végétal chlorophyllien possède de la chlorophylle lui conférant sa couleur verte.",
-      "Une plante autotrophe produit sa matière organique à partir d'éléments minéraux et de lumière.",
-      "Les substances minérales absorbées sont l'eau, les sels minéraux et le dioxyde de carbone.",
-      "L'augmentation de la taille et de la masse d'un plant témoigne de la production de matière.",
-      "En présence de lumière, les plantes consomment du dioxyde de carbone ($CO_2$)."
+      "Photosynthèse : eau + sels minéraux + CO₂, avec lumière et chlorophylle, donnent matière organique + dioxygène.",
+      "Racines : eau et sels minéraux (sève brute) ; feuilles : CO₂ par les stomates.",
+      "Autotrophe : fabrique sa matière avec du minéral ; hétérotrophe : consomme de la matière organique.",
+      "Test de l’amidon : eau iodée jaune-brun devient bleu-violet.",
+      "Expérience : montage témoin (toutes conditions) et montage test (un seul facteur supprimé).",
+      "La plante stocke l’amidon dans des réserves : tubercules, graines, fruits."
     ],
     "lexique": [
       {
+        "terme": "Chlorophylle",
+        "definition": "Pigment vert des feuilles qui capte la lumière."
+      },
+      {
+        "terme": "Photosynthèse",
+        "definition": "Fabrication de matière organique par la feuille verte à la lumière."
+      },
+      {
         "terme": "Autotrophe",
-        "definition": "Se dit d'un organisme capable de fabriquer sa matière organique à partir de substances minérales."
+        "definition": "Être vivant qui fabrique sa matière à partir de matière minérale."
       },
       {
         "terme": "Hétérotrophe",
-        "definition": "Se dit d'un organisme qui se nourrit de matière organique produite par d'autres êtres vivants."
+        "definition": "Être vivant qui se nourrit de matière organique d’autres êtres vivants."
       },
       {
-        "terme": "Chlorophylle",
-        "definition": "Pigment vert présent dans les chloroplastes captant l'énergie lumineuse."
+        "terme": "Amidon",
+        "definition": "Matière organique de réserve des plantes."
       },
       {
-        "terme": "Matière organique",
-        "definition": "Matière fabriquée par les êtres vivants (sucres, protéines, lipides)."
+        "terme": "Sève brute",
+        "definition": "Eau et sels minéraux qui montent des racines aux feuilles."
       },
       {
-        "terme": "Matière minérale",
-        "definition": "Substance inorganique d'origine naturelle (eau, sels minéraux, dioxyde de carbone)."
+        "terme": "Stomate",
+        "definition": "Petite ouverture des feuilles par laquelle passent les gaz."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Liste",
+        "front": "Cinq éléments de la photosynthèse ?",
+        "back": "Eau, sels minéraux, dioxyde de carbone, lumière, chlorophylle."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’un autotrophe ?",
+        "back": "Un être vivant qui fabrique sa propre matière à partir de matière minérale."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Comment prouver la présence d’amidon ?",
+        "back": "Avec l’eau iodée : elle devient bleu-violet."
+      },
+      {
+        "tag": "Méthode",
+        "front": "À quoi sert le montage témoin ?",
+        "back": "À comparer avec le montage test où un seul facteur est supprimé."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que la photosynthèse ?",
+        "back": "La fabrication de matière organique par la feuille verte à la lumière."
+      },
+      {
+        "tag": "Définition",
+        "front": "Où la plante stocke-t-elle l’amidon ?",
+        "back": "Dans ses réserves : tubercules, graines, fruits."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
     },
-    "partie": "SCIENCES DE LA VIE",
-    "resume_court": "Étude de la capacité des végétaux chlorophylliens à produire leur propre matière organique à partir d'éléments minéraux et de lumière."
+    "partie": "Partie 2 : Thème 2, La production d’aliments",
+    "resume_court": "Citer les conditions de fabrication de la matière organique par la plante verte (eau, sels minéraux, dioxyde de carbone, lumière, chlorophylle), interpréter des expériences à l’eau iodée avec montage témoin, distinguer autotrophes et hétérotrophes.",
+    "schemas": [
+      {
+        "id": "6s-04-matiere-organique",
+        "titre": "Schéma : fabrication de matière organique par la plante verte",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la production de matière organique par une plante verte : l’eau et les sels minéraux absorbés par les racines, le dioxyde de carbone entrant par les feuilles, la lumière captée par la chlorophylle, et production d’amidon et de dioxygène\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">La plante verte fabrique sa matière</text>\n  <rect x=\"20\" y=\"50\" width=\"190\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"115\" y=\"76\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Racines</text><text x=\"115\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">eau + sels minéraux</text><text x=\"115\" y=\"110\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">poils absorbants</text>\n  <rect x=\"20\" y=\"135\" width=\"190\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"115\" y=\"161\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Air</text><text x=\"115\" y=\"181\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">dioxyde de carbone (CO₂)</text><text x=\"115\" y=\"195\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">entre par les feuilles</text>\n  <rect x=\"20\" y=\"220\" width=\"190\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"115\" y=\"246\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Soleil</text><text x=\"115\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">lumière</text><text x=\"115\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">captée par la chlorophylle</text>\n  <line x1=\"212\" y1=\"85\" x2=\"256\" y2=\"85\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"256,77 270,85 256,93\" fill=\"#0F172A\"/><line x1=\"212\" y1=\"170\" x2=\"256\" y2=\"170\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"256,162 270,170 256,178\" fill=\"#0F172A\"/><line x1=\"212\" y1=\"255\" x2=\"256\" y2=\"255\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"256,247 270,255 256,263\" fill=\"#0F172A\"/>\n  <rect x=\"272\" y=\"50\" width=\"190\" height=\"240\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"367\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Feuille verte</text><text x=\"367\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">chlorophylle</text><text x=\"367\" y=\"186\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">fabrique la matière</text><text x=\"367\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">organique</text><text x=\"367\" y=\"224\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">(photosynthèse)</text>\n  <line x1=\"464\" y1=\"140\" x2=\"506\" y2=\"140\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"506,132 520,140 506,148\" fill=\"#0F172A\"/><line x1=\"464\" y1=\"190\" x2=\"506\" y2=\"190\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"506,182 520,190 506,198\" fill=\"#0F172A\"/>\n  <rect x=\"522\" y=\"110\" width=\"180\" height=\"50\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"612\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Amidon</text><text x=\"612\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">matière organique</text>\n  <rect x=\"522\" y=\"175\" width=\"180\" height=\"50\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"612\" y=\"197\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Dioxygène (O₂)</text><text x=\"612\" y=\"213\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">rejeté dans l’air</text>\n  <text x=\"612\" y=\"262\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Test de l’amidon :</text><text x=\"612\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">eau iodée = bleu-violet</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Les racines absorbent l’eau et les sels minéraux ; les feuilles absorbent le dioxyde de carbone."
+          },
+          {
+            "num": 2,
+            "label": "La chlorophylle capte la lumière dans la feuille verte."
+          },
+          {
+            "num": 3,
+            "label": "La plante produit de l’amidon et rejette du dioxygène."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "6eme-svt-05-amelioration-de-la-production-d-aliments-par-les-animaux-et-",
@@ -161555,242 +162743,478 @@ export const GENERATED_CHAPTERS_RAW = [
     "titre_chapitre": "Amélioration de la production d’aliments par les animaux et les végétaux chlorophylliens",
     "duree_heures": 4,
     "objectifs_pedagogiques": [
-      "Expliquer la notion de production de matière par les animaux",
-      "Identifier les conditions nécessaires et les techniques utilisées pour améliorer la production chez les végétaux et chez les animaux",
-      "Recueillir des informations scientifiques",
-      "S’exprimer par écrit ou oralement avec rigueur scientifique"
+      "Définir et calculer un rendement agricole.",
+      "Expliquer le rôle des semences, des engrais, de l’irrigation, de la jachère et de la rotation.",
+      "Comparer élevage traditionnel et élevage moderne.",
+      "Citer les précautions pour protéger le sol, l’eau et la santé."
     ],
     "prerequis": [
-      "Besoin en aliments des êtres vivants",
-      "Rôle des végétaux chlorophylliens dans la production de matière organique",
-      "Notions de base sur l'agriculture et l'élevage au Sénégal"
+      "Savoir que la plante verte fabrique sa matière.",
+      "Connaître le rôle du sol et de l’eau."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "La jachère consiste à :",
+        "options": [
+          "laisser une terre au repos",
+          "brûler la forêt",
+          "arroser tous les jours",
+          "vendre la récolte"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un sol au repos retrouve sa fertilité."
+      },
+      {
+        "question": "Le rendement d’un champ se mesure en :",
+        "options": [
+          "kilogrammes par hectare",
+          "degrés Celsius",
+          "litres par minute",
+          "mètres"
+        ],
+        "correctIndex": 0,
+        "explanation": "On rapporte la récolte à la surface cultivée."
+      },
+      {
+        "question": "Les engrais apportent au sol :",
+        "options": [
+          "des sels minéraux",
+          "de la lumière",
+          "du dioxygène",
+          "des animaux"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les engrais fournissent les sels minéraux dont les plantes ont besoin."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Production de matière et amélioration chez les animaux",
-        "explication_complete": [
-          "La production de matière par les animaux correspond à l'augmentation de leur masse corporelle, ainsi qu'à la production de substances utiles comme le lait, les œufs ou la viande. Pour satisfaire les besoins alimentaires croissants des populations au Sénégal, l'élevage traditionnel extensif est progressivement complété ou remplacé par un élevage moderne.",
-          "L'élevage moderne repose sur des techniques scientifiques rigoureuses telles que l'insémination artificielle, la sélection rigoureuse des races, la vaccination et l'embouche. L'embouche, par exemple, consiste à placer les animaux dans un enclos afin de les engraisser rapidement grâce à une alimentation riche et contrôlée. L'insémination artificielle permet quant à elle d'introduire le sperme d'un mâle reproducteur sélectionné dans l'appareil reproducteur de la femelle, améliorant ainsi la descendance sans nécessiter la présence physique du mâle."
+        "titre": "Améliorer les récoltes",
+        "introduction": [
+          "Au Sénégal, l’agriculture nourrit une grande partie de la population, mais les récoltes dépendent des pluies et de la fertilité du sol. Quand les pluies sont irrégulières ou que le sol est épuisé, la récolte diminue. Pour nourrir davantage de personnes sans détruire les terres, les agriculteurs améliorent leurs techniques."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Conditions d'amélioration de la production animale",
-            "contenu": "L'amélioration de la production animale repose sur deux piliers fondamentaux : une alimentation équilibrée et contrôlée (apport suffisant en nutriments) ainsi qu'un suivi sanitaire rigoureux (vaccinations et soins vétérinaires réguliers)."
-          },
-          {
-            "type": "METHODE",
-            "titre": "Interprétation d'une courbe de croissance",
-            "contenu": "Pour analyser la croissance d'un animal d'élevage, il convient de repérer l'évolution de la masse en fonction du temps, d'identifier les phases de croissance rapide (période optimale d'élevage) et de déterminer le moment où le gain de masse se stabilise."
+            "numero": "1.1",
+            "titre": "Le rendement et les techniques agricoles",
+            "contenu": [
+              "Le **rendement** mesure la quantité de produit récoltée sur une surface donnée. On le calcule avec la formule $R = \\dfrac{P}{S}$, où $P$ est la production (en kilogrammes) et $S$ la surface cultivée (en hectares). Il s’exprime en **kilogrammes par hectare**. Un champ de 2 hectares qui produit 1 600 kg d’arachides a un rendement de $\\dfrac{1\\,600}{2} = 800$ kg par hectare.",
+              "Pour augmenter le rendement, on agit sur les besoins de la plante. Les **semences sélectionnées** donnent des plants plus productifs et plus résistants à la sécheresse ou aux maladies. Les **engrais** apportent les sels minéraux : le **fumier** et le **compost** sont des engrais organiques, les engrais **NPK** sont des engrais minéraux qui contiennent de l’azote (N), du phosphore (P) et du potassium (K). L’**irrigation** apporte de l’eau quand il ne pleut pas : dans les Niayes, on arrose oignons et tomates en saison sèche, et dans la vallée du fleuve Sénégal on irrigue les rizières.",
+              "Pour garder un sol fertile, on pratique la **jachère**, qui laisse une terre au repos pendant une ou plusieurs années, et la **rotation des cultures**, qui alterne mil, arachide ou niébé sur une même parcelle. L’arachide enrichit le sol en azote grâce aux bactéries de ses racines (symbiose) : le mil qui vient ensuite profite de cette réserve. La **lutte contre les ravageurs** (criquets, insectes, oiseaux granivores) protège la récolte avec des méthodes variées, y compris naturelles.",
+              "La récolte doit aussi être **conservée** : un grain mal séché ou mal stocké moisit ou est mangé par les rongeurs et les insectes. On sèche les céréales au soleil, on les stocke dans des greniers ou des sacs propres, à l’abri de l’humidité. Ces gestes simples évitent des pertes importantes et permettent de vendre plus tard, quand le prix est meilleur : un sac de 100 kg de mil bien conservé garde sa valeur et peut être vendu en FCFA quand le prix est bon."
+            ],
+            "attention": "Méthode et pièges fréquents : trop d’engrais chimiques ne donne pas de meilleures récoltes. L’excès brûle les racines, appauvrit le sol et pollue la nappe d’eau et le fleuve. Le fumier et le compost nourrissent la plante tout en améliorant la structure du sol. Une même quantité d’engrais n’est pas bonne pour tous les sols : on l’adapte.",
+            "tableau": {
+              "titre": "Les techniques d’amélioration",
+              "headers": [
+                "Technique",
+                "Action",
+                "Exemple au Sénégal"
+              ],
+              "rows": [
+                [
+                  "Semences sélectionnées",
+                  "plants plus productifs et résistants",
+                  "semences d’arachide ou de mil améliorées"
+                ],
+                [
+                  "Engrais organiques",
+                  "apportent des sels minéraux, améliorent le sol",
+                  "fumier, compost dans le Bassin arachidier"
+                ],
+                [
+                  "Engrais minéraux (NPK)",
+                  "apportent azote, phosphore, potassium",
+                  "cultures de riz et de légumes"
+                ],
+                [
+                  "Irrigation",
+                  "apporte l’eau en saison sèche",
+                  "Niayes, vallée du fleuve Sénégal"
+                ],
+                [
+                  "Jachère et rotation",
+                  "redonnent la fertilité au sol",
+                  "mil puis arachide puis jachère"
+                ]
+              ]
+            },
+            "exemples_resolus": [
+              {
+                "titre": "Calculer et comparer deux rendements",
+                "enonce": "Un champ de 1 ha produit 800 kg d’arachides sans engrais. Un champ identique avec compost et semences sélectionnées produit 1 400 kg. Calcule la différence de rendement et explique-la.",
+                "etapes": [
+                  "Le rendement du premier champ est de 800 kg par hectare et celui du second de 1 400 kg par hectare.",
+                  "La différence est $1\\,400 - 800 = 600$ kg par hectare, soit une augmentation de $\\dfrac{600}{800} = 0{,}75$, donc 75 %.",
+                  "Le compost apporte des sels minéraux et les semences sélectionnées résistent mieux : ils expliquent la hausse."
+                ],
+                "conclusion": "Le rendement augmente de 600 kg par hectare (75 %) grâce au compost et aux semences sélectionnées."
+              }
+            ]
           }
         ],
-        "formules": []
+        "schema_ids": [
+          "6s-05-production"
+        ]
       },
       {
-        "titre": "2. Amélioration de la production chez les végétaux chlorophylliens",
-        "explication_complete": [
-          "Les végétaux chlorophylliens produisent de la matière organique à partir de substances minérales prélevées dans le sol et l'air, en présence de lumière. Pour accroître les rendements agricoles, mesurés en tonnes par hectare, l'agriculture moderne met en œuvre plusieurs techniques.",
-          "Parmi ces techniques, l'utilisation d'apports nutritifs (engrais), la protection des cultures contre les ravageurs et les maladies grâce à des produits phytosanitaires, ainsi que la pratique de la lutte biologique jouent un rôle capital. La lutte biologique consiste à utiliser des organismes vivants prédateurs pour éliminer les ravageurs des cultures sans nuire à l'environnement. De plus, la jachère permet au sol de se reposer et de s'enrichir naturellement en humus."
+        "titre": "Améliorer l’élevage",
+        "introduction": [
+          "L’élevage fournit du lait, de la viande, des œufs, du cuir. Au Sénégal, de nombreuses familles élèvent des vaches, des moutons, des chèvres, des volailles. Comme pour les cultures, on peut améliorer l’élevage pour produire davantage et en bonne santé."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "ATTENTION",
-            "titre": "Utilisation des produits phytosanitaires",
-            "contenu": "Un usage excessif ou non contrôlé des produits phytosanitaires peut provoquer la pollution des sols et des ressources en eau, tout en présentant des risques pour la santé humaine et l'équilibre de l'écosystème."
+            "numero": "2.1",
+            "titre": "Élevage traditionnel et élevage moderne",
+            "contenu": [
+              "Dans l’élevage **traditionnel ou extensif**, les troupeaux se déplacent sur de longues distances à la recherche d’herbe et d’eau : c’est la **transhumance**, très présente dans le Ferlo. Les animaux sont souvent maigres en saison sèche et exposés aux maladies. La production par animal reste faible, mais l’élevage coûte peu.",
+              "Dans l’élevage **moderne, intensif ou semi-intensif**, on améliore plusieurs conditions : un **abri propre** et de l’eau à volonté ; une **alimentation équilibrée** (fourrage, paille, compléments comme le tourteau d’arachide) ; des **soins vétérinaires** et des vaccinations ; la **sélection des races** les plus productives. On élève par exemple des poules pondeuses et des poulets de chair autour de Dakar et de Thiès, des vaches laitières croisées, des moutons de race Ladoum. La production de lait, de viande ou d’œufs par animal augmente.",
+              "Chaque système a ses avantages et ses limites. Le système moderne demande plus d’argent (aliments, soins, bâtiments) et une bonne gestion. Le système traditionnel utilise des races rustiques, comme le zébu Gobra ou la vache Ndama de Casamance, résistantes à la chaleur et à certaines maladies. On peut aussi pratiquer la **pisciculture** (élevage de tilapias en étangs) pour produire du poisson."
+            ],
+            "attention": "Méthode et pièges fréquents : un élevage plus productif n’est pas toujours meilleur pour le milieu. Trop d’animaux sur une même terre provoque le surpâturage, qui détruit l’herbe et dégrade le sol. L’élevage intensif produit aussi beaucoup de déjections, à gérer pour ne pas polluer l’eau.",
+            "tableau": {
+              "titre": "Comparer les deux élevages",
+              "headers": [
+                "Critère",
+                "Élevage traditionnel",
+                "Élevage moderne"
+              ],
+              "rows": [
+                [
+                  "Alimentation",
+                  "herbe et eau recherchées au loin",
+                  "ration équilibrée, eau à volonté"
+                ],
+                [
+                  "Santé",
+                  "peu de soins, maladies fréquentes",
+                  "vaccins et soins vétérinaires"
+                ],
+                [
+                  "Production",
+                  "faible par animal",
+                  "plus élevée par animal"
+                ],
+                [
+                  "Coût",
+                  "faible",
+                  "plus élevé"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Agir en protégeant le milieu",
+            "contenu": [
+              "Améliorer la production ne doit pas abîmer l’environnement. Il faut employer les **engrais et les produits de traitement avec mesure**, respecter les doses, ne pas les jeter dans les cours d’eau, protéger les nappes d’eau et la santé des agriculteurs. On favorise les **méthodes naturelles** : fumier, compost, associations de cultures, plantation de haies et d’arbres brise-vent, comme les filaos qui fixent les dunes dans les Niayes.",
+              "Les agriculteurs et les éleveurs sont aidés par la recherche agronomique et les services de l’État, qui sélectionnent des semences, forment les producteurs et contrôlent les produits employés. Les coopératives et groupements de producteurs permettent aussi de partager le matériel, l’eau et les connaissances.",
+              "Une bonne gestion consiste à **équilibrer** production et protection. Le but n’est pas de produire le plus possible aujourd’hui, mais de **produire durablement**, afin que les terres restent fertiles pour les générations futures."
+            ]
           }
-        ],
-        "formules": []
+        ]
       }
     ],
     "exercices": [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Définitions de termes fondamentaux",
-        "enonce": "Définis les mots ou groupes de mots suivants : croisement, élevage intensif, produit phytosanitaire, insémination artificielle.",
+        "titre": "Calculer un rendement",
+        "enonce": "Un champ de 4 hectares produit 3 200 kg de mil. Calcule le rendement en kg par hectare.",
         "corrige_etapes": [
-          "Croisement : union d'un mâle et d'une femelle appartenant à des variétés ou races différentes pour obtenir des descendants aux caractéristiques améliorées.",
-          "Élevage intensif : mode d'élevage hors-sol ou en enclos restreint visant à maximiser la production de viande, de lait ou d'œufs grâce à une alimentation contrôlée.",
-          "Produit phytosanitaire : substance chimique ou biologique destinée à protéger les espèces végétales cultivées contre les parasites, les maladies et les mauvaises herbes.",
-          "Insémination artificielle : technique qui consiste à introduire artificiellement le sperme d'un mâle reproducteur dans l'appareil reproducteur de la femelle."
+          "Le rendement est le rapport de la production à la surface : $R = \\dfrac{3\\,200}{4}$.",
+          "On trouve $R = 800$ kg par hectare : chaque hectare produit en moyenne 800 kg de mil.",
+          "On exprime toujours le rendement en kilogrammes par hectare, en précisant l’unité."
         ],
-        "necessite_schema": false
+        "necessite_schema": false,
+        "description_schema": ""
       },
       {
         "numero": 2,
-        "type": "Approfondissement",
-        "titre": "Analyse de la production de lait",
-        "enonce": "Un éleveur de moutons de la race Lacaune modernise son exploitation. En 1940, la production moyenne de lait par brebis était de 400 litres par an. En 2015, elle atteint 900 litres par an. Compare ces productions et justifie l'avantage de l'élevage moderne.",
+        "type": "Application",
+        "titre": "Rôle des engrais",
+        "enonce": "À quoi servent les engrais ? Cite un engrais organique et un engrais minéral.",
         "corrige_etapes": [
-          "Étape 1 : Comparaison des données. La production est passée de 400 litres à 900 litres par an, soit une augmentation significative de 500 litres par brebis.",
-          "Étape 2 : Justification. L'élevage moderne est plus avantageux car il intègre la sélection rigoureuse des races, l'amélioration des conditions d'alimentation et les soins vétérinaires adaptés, ce qui permet d'accroître considérablement les rendements."
+          "Les engrais apportent au sol les sels minéraux dont les plantes ont besoin pour fabriquer leur matière organique.",
+          "Engrais organique : le fumier ou le compost, issus de la matière vivante ; engrais minéral : le NPK, qui contient azote, phosphore et potassium.",
+          "Le compost améliore aussi la structure du sol, ce que les engrais chimiques ne font pas."
         ],
-        "necessite_schema": false
+        "necessite_schema": false,
+        "description_schema": ""
       },
       {
         "numero": 3,
-        "type": "Sujet_Examen",
-        "titre": "Étude d'une courbe de croissance de poulet de chair",
-        "enonce": "Pour étudier l'effet d'une alimentation contrôlée, un aviculteur a suivi la masse d'un poulet de chair pendant 32 jours. Décris l'évolution du poids en fonction du temps et identifie la durée d'élevage optimale pour un meilleur rendement.",
+        "type": "Application",
+        "titre": "Rôle de l’irrigation",
+        "enonce": "Pourquoi l’irrigation permet-elle de cultiver des légumes dans les Niayes en saison sèche ?",
         "corrige_etapes": [
-          "Étape 1 : Lecture sur la courbe. La masse du poulet augmente régulièrement au fil des jours, passant de 0 gramme à la naissance jusqu'à atteindre environ 1800 grammes vers le 28e jour.",
-          "Étape 2 : Description de l'évolution. Le poids croît de manière quasi-linéaire et rapide entre le 4e et le 24e jour, puis la courbe tend vers un palier autour du 28e au 32e jour.",
-          "Étape 3 : Identification de la durée optimale. La durée d'élevage optimale est d'environ 28 jours, car au-delà, la prise de poids ralentit fortement (palier), ce qui rend l'alimentation supplémentaire moins rentable."
+          "Elle compense l’absence de pluie en apportant l’eau dont les plantes ont besoin pour absorber les sels minéraux et fabriquer leur matière.",
+          "Sans eau, la plante se fane : les racines ne peuvent plus puiser de sels minéraux et la photosynthèse s’arrête.",
+          "Elle permet donc de produire toute l’année, mais il faut gérer l’eau avec soin pour ne pas épuiser les nappes."
         ],
-        "necessite_schema": true,
-        "description_schema": "Courbe de croissance représentant la masse en grammes en ordonnée en fonction de l'âge en jours en abscisse, montrant une phase de croissance rapide suivie d'un palier."
+        "necessite_schema": false,
+        "description_schema": ""
       },
       {
         "numero": 4,
-        "type": "Application",
-        "titre": "Association de termes et définitions",
-        "enonce": "Associe chaque terme de la liste suivante à sa définition correcte : 1. Sélection, 2. Jachère, 3. Lutte biologique, 4. Embouche.",
+        "type": "Approfondissement",
+        "titre": "Comparer deux parcelles",
+        "enonce": "Une parcelle de 2 ha reçoit du compost et des semences sélectionnées et produit 3 000 kg d’arachides. Une parcelle identique, sans compost et avec des semences ordinaires, produit 1 800 kg. Calcule les deux rendements, la différence et propose une explication.",
         "corrige_etapes": [
-          "Étape 1 : Associer 'Sélection' à l'action de choisir les reproducteurs présentant les meilleurs caractères.",
-          "Étape 2 : Associer 'Jachère' au fait de laisser le sol se reposer pour qu'il s'enrichisse en humus.",
-          "Étape 3 : Associer 'Lutte biologique' à l'utilisation d'êtres vivants ennemis des ravageurs.",
-          "Étape 4 : Associer 'Embouche' à la mise en enclos des animaux pour les engraisser."
+          "Parcelle améliorée : $\\dfrac{3\\,000}{2} = 1\\,500$ kg par hectare ; parcelle ordinaire : $\\dfrac{1\\,800}{2} = 900$ kg par hectare.",
+          "La différence est $1\\,500 - 900 = 600$ kg par hectare, soit une hausse de 67 % environ ($\\dfrac{600}{900}$).",
+          "Le compost apporte des sels minéraux et les semences sélectionnées sont plus productives : les deux facteurs augmentent le rendement."
         ],
-        "necessite_schema": false
+        "necessite_schema": false,
+        "description_schema": ""
       },
       {
         "numero": 5,
         "type": "Approfondissement",
-        "titre": "L'élevage de poulets d'une ferme de Thiès",
-        "enonce": "Une ferme de Thiès démarre un élevage de 200 poussins. Au bout de six semaines, 15 poussins sont morts de maladie. Les poulets restants pèsent en moyenne $1{,}8\\text{ kg}$ chacun et sont vendus $3\\,000\\text{ F}$ la pièce (valeurs simplifiées, données à titre d'exercice).\n1) Combien de poulets sont vendus ?\n2) Calculer le pourcentage de poussins morts.\n3) Calculer la masse totale de viande produite.\n4) Calculer la recette de la vente.\n5) Cite deux mesures qui permettent de réduire la mortalité dans un poulailler.",
+        "titre": "Jachère et rotation",
+        "enonce": "Explique pourquoi un paysan alterne mil et arachide sur la même parcelle et pourquoi il laisse parfois une partie de sa terre en jachère.",
         "corrige_etapes": [
-          "1) $200 - 15 = 185$ poulets sont vendus.",
-          "2) $\\frac{15}{200} \\times 100 = 7{,}5\\ \\%$ des poussins sont morts.",
-          "3) $185 \\times 1{,}8 = 333\\text{ kg}$ de viande.",
-          "4) $185 \\times 3\\,000 = 555\\,000\\text{ F}$.",
-          "5) Vacciner les poussins et garder le poulailler propre (eau propre, litière changée) ; on peut aussi bien les nourrir et les protéger de la chaleur et des prédateurs."
+          "L’arachide s’associe à des bactéries qui captent l’azote de l’air et enrichissent le sol ; le mil qui suit profite de cet azote.",
+          "Alterner les cultures évite d’épuiser toujours les mêmes sels minéraux et limite les maladies propres à chaque plante.",
+          "La jachère laisse la terre au repos : l’herbe repousse, l’humus se reconstitue et le sol retrouve sa fertilité."
         ],
         "necessite_schema": false,
         "description_schema": ""
       },
       {
         "numero": 6,
-        "type": "Approfondissement",
-        "titre": "Deux troupeaux près de Dahra : lait et revenus",
-        "enonce": "À Dahra, dans la région de Louga, deux éleveurs possèdent chacun $10$ vaches. Le premier élève des vaches de race locale, nourries au pâturage, qui donnent en moyenne $3$ litres de lait par jour. Le second a des vaches de race améliorée, mieux nourries et soignées par un vétérinaire, qui donnent $12$ litres par jour. Le lait est vendu $400$ FCFA le litre (valeurs choisies pour l'exercice).\n1) Calcule la quantité de lait produite chaque jour par chaque troupeau.\n2) Calcule la recette journalière de chaque éleveur.\n3) De combien de FCFA la recette du second est-elle supérieure à celle du premier ?\n4) Cite trois façons d'améliorer la production de lait d'un troupeau.",
+        "type": "Sujet_Examen",
+        "titre": "Un élevage à améliorer",
+        "enonce": "Sujet : un éleveur du Ferlo possède des vaches maigres qui donnent peu de lait en saison sèche. a) Propose quatre améliorations à apporter. b) Quel risque présente un troupeau trop nombreux sur une même terre ? c) Pourquoi vaccine-t-on les animaux ?",
         "corrige_etapes": [
-          "1) Premier troupeau : $10 \\times 3 = 30\\text{ L}$. Second troupeau : $10 \\times 12 = 120\\text{ L}$.",
-          "2) Premier : $30 \\times 400 = 12\\,000\\text{ FCFA}$. Second : $120 \\times 400 = 48\\,000\\text{ FCFA}$.",
-          "3) $48\\,000 - 12\\,000 = 36\\,000\\text{ FCFA}$ de plus par jour.",
-          "4) Choisir ou croiser des races plus productives, mieux nourrir les vaches (fourrage, compléments, eau à volonté), les soigner et les vacciner, bien traire et garder le lait propre.",
-          "Conclusion : le choix de la race, l'alimentation et les soins améliorent la production animale."
+          "a) Fournir de l’eau et un abri, donner un complément alimentaire équilibré (paille, tourteau d’arachide), vacciner et soigner les animaux, choisir de meilleurs reproducteurs.",
+          "b) Le surpâturage : l’herbe est détruite, le sol est nu et fragile, l’érosion s’installe et les pâturages disparaissent.",
+          "c) Le vaccin protège les animaux contre des maladies graves, ce qui évite les pertes et améliore la production de lait et de viande."
         ],
-        "necessite_schema": false
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
       {
-        "question": "Qu'est-ce que l'embouche ?",
+        "question": "Le rendement se calcule avec :",
         "options": [
-          "Une technique de culture maraîchage",
-          "Le fait de mettre les animaux dans un enclos pour les engraisser",
-          "Une méthode de fertilisation des sols",
-          "L'arrosage automatique des plantes"
+          "production divisée par surface",
+          "surface divisée par production",
+          "production plus surface",
+          "surface moins production"
         ],
-        "correctIndex": 1,
-        "explanation": "L'embouche consiste à parquer les animaux dans un enclos et à leur fournir une alimentation riche pour les engraisser rapidement."
+        "correctIndex": 0,
+        "explanation": "R = P / S."
       },
       {
-        "question": "Quel est le rôle principal d'un produit phytosanitaire ?",
+        "question": "Un rendement s’exprime en :",
         "options": [
-          "Nourrir les animaux d'élevage",
-          "Protéger les espèces végétales cultivées contre les ravageurs",
-          "Augmenter directement la production de lait",
-          "Favoriser la reproduction des volailles"
+          "kg par hectare",
+          "kg par litre",
+          "litres par seconde",
+          "mètres"
         ],
-        "correctIndex": 1,
-        "explanation": "Les produits phytosanitaires sont destinés à protéger les cultures contre les parasites et les maladies."
+        "correctIndex": 0,
+        "explanation": "On rapporte la masse à la surface."
       },
       {
-        "question": "Que désigne la jachère en agriculture ?",
+        "question": "Un engrais organique est :",
         "options": [
-          "L'utilisation intensive d'engrais chimiques",
-          "L'arrosage des cultures en période de sécheresse",
-          "Le fait de laisser le sol se reposer pour qu'il s'enrichisse",
-          "Le labourage profond du champ"
+          "le fumier",
+          "le NPK",
+          "le sable",
+          "l’eau"
         ],
-        "correctIndex": 2,
-        "explanation": "La jachère est une période de repos accordée au sol pour restaurer sa fertilité naturelle."
+        "correctIndex": 0,
+        "explanation": "Le fumier vient de matière vivante."
       },
       {
-        "question": "Qu'appelle-t-on insémination artificielle ?",
+        "question": "Le NPK contient :",
         "options": [
-          "L'union naturelle de deux animaux",
-          "L'introduction artificielle de sperme dans l'appareil reproducteur de la femelle",
-          "La vaccination des animaux contre la peste",
-          "Le croisement de deux espèces différentes"
+          "azote, phosphore, potassium",
+          "sel, sucre, eau",
+          "fer, cuivre, zinc",
+          "carbone, oxygène, hydrogène"
         ],
-        "correctIndex": 1,
-        "explanation": "L'insémination artificielle consiste à introduire le sperme d'un mâle sélectionné dans l'appareil reproducteur de la femelle."
+        "correctIndex": 0,
+        "explanation": "N, P et K sont les trois éléments principaux."
       },
       {
-        "question": "Comment mesure-t-on généralement le rendement d'une culture végétale ?",
+        "question": "La jachère consiste à :",
         "options": [
-          "En litres de lait par an",
-          "En nombre d'œufs pondus par semaine",
-          "En tonnes de produit récolté à l'hectare",
-          "En grammes par jour"
+          "laisser une terre au repos",
+          "brûler la terre",
+          "planter des arbres seulement",
+          "arroser sans arrêt"
         ],
-        "correctIndex": 2,
-        "explanation": "Le rendement agricole s'exprime par la quantité de matière récoltée par unité de surface, par exemple en tonnes par hectare."
+        "correctIndex": 0,
+        "explanation": "Le sol retrouve sa fertilité."
       },
       {
-        "question": "Quel est l'intérêt de la lutte biologique ?",
+        "question": "L’arachide enrichit le sol en :",
         "options": [
-          "Polluer l'environnement",
-          "Utiliser des organismes vivants pour éliminer les ravageurs sans produits chimiques",
-          "Accélérer la croissance des plantes par la lumière",
-          "Remplacer l'eau par des engrais"
+          "azote",
+          "sable",
+          "argile",
+          "calcaire"
         ],
-        "correctIndex": 1,
-        "explanation": "La lutte biologique utilise des prédateurs naturels pour réguler les populations de ravageurs de manière écologique."
+        "correctIndex": 0,
+        "explanation": "Grâce aux bactéries de ses racines."
+      },
+      {
+        "question": "La transhumance est :",
+        "options": [
+          "le déplacement des troupeaux à la recherche d’eau et d’herbe",
+          "une maladie",
+          "une technique d’irrigation",
+          "un engrais"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle caractérise l’élevage extensif."
+      },
+      {
+        "question": "Un avantage de l’élevage moderne :",
+        "options": [
+          "soins vétérinaires et alimentation équilibrée",
+          "aucun coût",
+          "aucune eau nécessaire",
+          "aucune surveillance"
+        ],
+        "correctIndex": 0,
+        "explanation": "Meilleure santé et production."
+      },
+      {
+        "question": "Le surpâturage provoque :",
+        "options": [
+          "la destruction de l’herbe et du sol",
+          "plus d’herbe",
+          "plus de pluie",
+          "moins de soleil"
+        ],
+        "correctIndex": 0,
+        "explanation": "Trop d’animaux abîment le pâturage."
+      },
+      {
+        "question": "Un excès d’engrais chimiques :",
+        "options": [
+          "pollue la nappe d’eau",
+          "améliore toujours la récolte",
+          "supprime la pluie",
+          "rend le sol meuble"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’excès est polluant."
+      },
+      {
+        "question": "La pisciculture est l’élevage :",
+        "options": [
+          "de poissons",
+          "de poules",
+          "de moutons",
+          "de vaches"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle élève des poissons comme les tilapias."
       }
     ],
     "fiche_memo": [
-      "La production de matière animale englobe la croissance corporelle et la production de denrées (lait, œufs, viande).",
-      "L'élevage moderne optimise les rendements grâce à la sélection, l'alimentation contrôlée et les soins vétérinaires.",
-      "L'insémination artificielle permet d'améliorer la race animale de manière ciblée.",
-      "L'embouche est une technique d'engraissement en enclos pour une meilleure rentabilité de la viande.",
-      "L'agriculture moderne améliore les rendements végétaux (tonnes/hectare) grâce aux engrais et aux soins phytosanitaires.",
-      "La jachère permet au sol agricole de se régénérer et de s'enrichir naturellement en humus.",
-      "La lutte biologique protège les cultures en préservant l'équilibre de l'environnement."
+      "Rendement R = P / S en kilogrammes par hectare.",
+      "Techniques : semences sélectionnées, engrais, irrigation, jachère, rotation des cultures.",
+      "Engrais organiques : fumier, compost ; minéraux : NPK (azote, phosphore, potassium).",
+      "Élevage moderne : abri, alimentation équilibrée, vaccins, races sélectionnées.",
+      "Élevage traditionnel : transhumance, faibles coûts, faible production par animal.",
+      "Produire durablement : doses d’engrais mesurées, pas de surpâturage."
     ],
     "lexique": [
       {
-        "terme": "Embouche",
-        "definition": "Technique d'élevage consistant à engraisser les animaux dans un enclos avec une alimentation riche."
+        "terme": "Rendement",
+        "definition": "Quantité récoltée par unité de surface cultivée."
       },
       {
-        "terme": "Insémination artificielle",
-        "definition": "Introduction du sperme d'un mâle reproducteur dans l'appareil reproducteur d'une femelle sans accouplement direct."
+        "terme": "Engrais",
+        "definition": "Produit qui apporte des sels minéraux au sol."
+      },
+      {
+        "terme": "Irrigation",
+        "definition": "Apport d’eau aux cultures."
       },
       {
         "terme": "Jachère",
-        "definition": "Pratique agricole consistant à laisser un terrain en repos temporaire pour restaurer sa fertilité."
+        "definition": "Terre laissée au repos pour retrouver sa fertilité."
       },
       {
-        "terme": "Produit phytosanitaire",
-        "definition": "Substance utilisée pour soigner ou protéger les végétaux contre les parasites et les maladies."
+        "terme": "Rotation",
+        "definition": "Alternance de cultures sur une même parcelle."
       },
       {
-        "terme": "Lutte biologique",
-        "definition": "Méthode de protection des cultures utilisant des ennemis naturels des ravageurs."
+        "terme": "Transhumance",
+        "definition": "Déplacement saisonnier des troupeaux à la recherche d’eau et d’herbe."
       },
       {
-        "terme": "Rendement",
-        "definition": "Quantité de production agricole ou animale obtenue par unité de surface ou de temps."
+        "terme": "Surpâturage",
+        "definition": "Trop d’animaux sur un pâturage, qui détruit l’herbe."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que le rendement ?",
+        "back": "La quantité récoltée par hectare cultivé."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que la jachère ?",
+        "back": "Une terre laissée au repos pour retrouver sa fertilité."
+      },
+      {
+        "tag": "Liste",
+        "front": "Que contient un engrais NPK ?",
+        "back": "Azote, phosphore et potassium."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Pourquoi irriguer ?",
+        "back": "Pour apporter l’eau quand il ne pleut pas."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que la transhumance ?",
+        "back": "Le déplacement des troupeaux à la recherche d’eau et d’herbe."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Quel risque avec trop d’engrais chimiques ?",
+        "back": "Polluer la nappe d’eau et abîmer le sol."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
     },
-    "partie": "SCIENCES DE LA VIE",
-    "resume_court": "Étude des techniques modernes d'élevage et d'agriculture permettant d'améliorer la production de matière chez les animaux et les végétaux."
+    "partie": "Partie 2 : Thème 2, La production d’aliments",
+    "resume_court": "Calculer un rendement agricole, expliquer le rôle des semences sélectionnées, des engrais, de l’irrigation, de la jachère et de la rotation, comparer élevage traditionnel et élevage moderne au Sénégal et connaître les précautions pour protéger le sol et l’eau.",
+    "schemas": [
+      {
+        "id": "6s-05-production",
+        "titre": "Schéma : techniques pour améliorer cultures et élevage",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des moyens d’améliorer la production d’aliments : pour les cultures (semences sélectionnées, engrais, irrigation, jachère et rotation) et pour l’élevage (alimentation, soins vétérinaires, sélection des races), avec la formule du rendement égal production divisée par surface\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Produire plus et mieux, sans abîmer le milieu</text>\n  <rect x=\"20\" y=\"40\" width=\"330\" height=\"150\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"185\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Cultures</text>\n  <text x=\"185\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Semences sélectionnées</text><text x=\"185\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Engrais : fumier, compost, NPK</text><text x=\"185\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Irrigation en saison sèche</text><text x=\"185\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Jachère et rotation mil - arachide</text><text x=\"185\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">Lutte contre les ravageurs</text>\n  <rect x=\"370\" y=\"40\" width=\"330\" height=\"150\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"535\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Élevage</text>\n  <text x=\"535\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Abri propre et eau</text><text x=\"535\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Alimentation équilibrée</text><text x=\"535\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Vaccins et soins vétérinaires</text><text x=\"535\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Races sélectionnées (Gobra, Ladoum)</text><text x=\"535\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">Éviter le surpâturage</text>\n  <rect x=\"20\" y=\"210\" width=\"680\" height=\"80\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"234\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Rendement = production divisée par surface</text><text x=\"360\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Exemple : 1 400 kg d’arachides sur 1 hectare donnent 1 400 kg par hectare</text><text x=\"360\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">Trop d’engrais chimiques pollue la nappe d’eau et abîme le sol</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Les cultures s’améliorent par les semences, les engrais, l’irrigation, la jachère et la rotation."
+          },
+          {
+            "num": 2,
+            "label": "L’élevage s’améliore par l’alimentation, les soins et la sélection des races."
+          },
+          {
+            "num": 3,
+            "label": "Le rendement est le rapport de la production à la surface cultivée."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "6eme-svt-06-deplacement-chez-les-animaux-adaptation-aux-deplacements-en-",
@@ -161798,276 +163222,523 @@ export const GENERATED_CHAPTERS_RAW = [
     "serie": "Tronc Commun",
     "matiere": "svt",
     "numero_chapitre": 6,
-    "titre_chapitre": "Déplacement chez les animaux : Adaptation aux déplacements en milieu terrestre, aérien et aquatique",
-    "duree_heures": 4,
+    "titre_chapitre": "Déplacement chez les animaux : adaptation aux déplacements en milieu terrestre, aérien et aquatique",
+    "duree_heures": 8,
     "objectifs_pedagogiques": [
-      "Identifier pour chaque type de milieu les modes de déplacements à partir d'observation du réel ou de documents.",
-      "Décrire pour chaque milieu un mode de déplacement, à partir d'observation du réel ou de documents.",
-      "Décrire l'organisation du membre locomoteur pour chaque mode de déplacement.",
-      "Réaliser un schéma fonctionnel du membre locomoteur.",
-      "Relier l'organisation des organes locomoteurs et le mode de déplacement des animaux.",
-      "Déduire le type d'adaptation de l'organisation de l'appareil locomoteur.",
-      "Comparer les membres et la forme des animaux ayant des modes de déplacement différents pour ressortir le type d'adaptation."
+      "Décrire les déplacements en milieu terrestre, aquatique et aérien.",
+      "Relier la forme des organes locomoteurs au milieu de vie.",
+      "Expliquer le rôle des os, des articulations, des muscles et du système nerveux.",
+      "Expliquer le fonctionnement de deux muscles antagonistes."
     ],
     "prerequis": [
-      "Observation de l'environnement proche (faune terrestre, aérienne et aquatique).",
-      "Notion de diversité du vivant.",
-      "Premières notions sur les organes des sens et la motricité."
+      "Connaître les classes d’animaux.",
+      "Savoir distinguer les milieux de vie."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel caractère aide un poisson à nager ?",
+        "options": [
+          "un corps fuselé et des nageoires",
+          "des sabots",
+          "des plumes",
+          "des poils"
+        ],
+        "correctIndex": 0,
+        "explanation": "La forme fuselée réduit la résistance de l’eau."
+      },
+      {
+        "question": "Quel organe relie deux os et permet le mouvement ?",
+        "options": [
+          "une articulation",
+          "une feuille",
+          "une écaille",
+          "un poil"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’articulation est la zone de jonction entre deux os."
+      },
+      {
+        "question": "Que fait un muscle qui se contracte ?",
+        "options": [
+          "il se raccourcit et durcit",
+          "il s’allonge",
+          "il disparaît",
+          "il pousse l’os"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un muscle ne peut que tirer."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Adaptation aux déplacements en milieu terrestre",
-        "explication_complete": [
-          "Le milieu terrestre présente des caractéristiques physiques particulières : la gravité y est exercée pleinement et les animaux doivent trouver des appuis solides sur le sol pour se mouvoir. Les principaux modes de déplacement observés dans ce milieu sont la marche, la course, le saut et la reptation.",
-          "Chez les animaux coureurs ou sauteurs, comme le lapin, la grenouille ou le cheval, les membres postérieurs sont particulièrement développés et dotés d'une musculature puissante permettant la propulsion. On distingue ainsi des phases clés lors du saut : la détente, la suspension, puis la réception qui amortit le choc grâce aux membres antérieurs et postérieurs.",
-          "La morphologie des membres s'accorde rigoureusement avec la nature du sol et la vitesse recherchée. Par exemple, la structure osseuse et musculaire du membre postérieur du lapin ou du criquet montre une organisation en levier favorisant une détente fulgurante."
+        "titre": "Se déplacer dans différents milieux",
+        "introduction": [
+          "Pour trouver sa nourriture, fuir un danger ou retrouver un partenaire, un animal doit **se déplacer**. Un thiof nage dans l’océan, un pélican vole au-dessus du fleuve, une gazelle court dans la savane, un serpent rampe dans le sable. Chaque animal se déplace d’une façon adaptée au **milieu** où il vit. Au Sénégal, on peut le constater à Saint-Louis avec les pélicans, en Casamance avec les crocodiles et les tortues, ou à Dakar avec les pêcheurs qui pêchent le thiof au large."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Modes de déplacement terrestre",
-            "contenu": "La marche et la course impliquent des appuis continus ou alternés sur le sol, tandis que le saut combine une phase d'impulsion, une phase aérienne (suspension) et une phase de réception.",
-            "conclusion": "L'appareil locomoteur est directement adapté au type de support et à la vitesse."
+            "numero": "1.1",
+            "titre": "Les modes de déplacement",
+            "contenu": [
+              "En **milieu terrestre**, le sol offre un appui solide. Les animaux **marchent** (la vache), **courent** (le cheval, la gazelle), **sautent** (la grenouille, le criquet) ou **rampent** (le serpent) : on appelle ce dernier mode la **reptation**. En **milieu aquatique**, l’eau oppose une résistance et soutient le corps : les animaux **nagent** (le poisson, le dauphin, le canard). En **milieu aérien**, l’air offre peu d’appui : les animaux **volent** (l’oiseau, la chauve-souris, l’insecte), soit en **battant des ailes**, soit en **planant** sans battre, comme l’aigle qui profite des courants d’air chaud.",
+              "Certains animaux se déplacent dans plusieurs milieux. La grenouille saute sur la terre et nage dans l’eau. Le pélican marche sur le sol, nage sur le fleuve et vole dans les airs. La tortue marine nage dans l’océan et se traîne sur la plage pour pondre. Leur corps présente alors plusieurs adaptations.",
+              "Un animal n’a pas toujours besoin de pattes pour se déplacer : le **ver de terre** avance en allongeant et en raccourcissant son corps, l’**escargot** glisse sur un pied musculeux. Mais chez les vertébrés, le déplacement repose toujours sur le **squelette** et les **muscles**."
+            ],
+            "tableau": {
+              "titre": "Déplacements et milieux",
+              "headers": [
+                "Milieu",
+                "Modes de déplacement",
+                "Exemples"
+              ],
+              "rows": [
+                [
+                  "Terrestre",
+                  "marche, course, saut, reptation",
+                  "vache, cheval, grenouille, serpent"
+                ],
+                [
+                  "Aquatique",
+                  "nage",
+                  "thiof, dauphin, canard"
+                ],
+                [
+                  "Aérien",
+                  "vol battu, vol plané",
+                  "aigle, pélican, chauve-souris"
+                ]
+              ]
+            }
           },
           {
-            "type": "METHODE",
-            "titre": "Analyser une séquence de saut",
-            "contenu": "Pour ordonner les phases d'un saut à partir de documents iconographiques, il faut repérer la position des membres par rapport au sol : l'impulsion correspond à la flexion maximale des pattes arrière sur le sol, la suspension montre le corps dans les airs sans aucun contact, et la réception montre le premier contact des pattes avant ou de toutes les pattes avec le sol."
+            "numero": "1.2",
+            "titre": "Des organes adaptés au milieu",
+            "contenu": [
+              "L’**adaptation** est la correspondance entre la **forme** d’un organe et le **milieu** de vie de l’animal. Le **poisson**, comme le thiof, a un **corps fuselé** (allongé, pointu aux deux extrémités) qui glisse dans l’eau avec peu de résistance, des **nageoires** pour se diriger et une **queue** puissante qui le propulse. Le **pélican** et le canard ont des **pattes palmées** (doigts reliés par une membrane) qui servent de rames.",
+              "Chez les **oiseaux**, le vol est favorisé par des **ailes** larges, des **plumes** légères mais solides, des **os creux et légers** et de puissants muscles pour battre les ailes. La **chauve-souris**, un mammifère, vole avec une membrane de peau tendue entre ses doigts. En **milieu terrestre**, la gazelle et le cheval ont de **longues pattes** terminées par un **sabot** qui permet de courir vite ; la grenouille et le criquet ont des **pattes postérieures** longues et musclées repliées en Z qui se détendent comme un ressort ; le serpent a un **corps allongé et souple**, sans pattes, couvert d’écailles qui accrochent le sol.",
+              "Pour comprendre une adaptation, on pose toujours deux questions : **quel est le milieu de vie ?** et **à quoi sert cet organe dans ce milieu ?** La forme explique la fonction : un corps fuselé est utile dans l’eau, un os creux est utile dans l’air."
+            ],
+            "attention": "Méthode et pièges fréquents : ne dis pas « l’animal a des nageoires parce qu’il veut nager ». L’adaptation est le résultat d’une longue évolution : les animaux qui avaient des organes bien adaptés survivaient mieux. Et ne classe pas un animal d’après son déplacement seul : la chauve-souris vole sans être un oiseau, le dauphin nage sans être un poisson.",
+            "tableau": {
+              "titre": "Adaptations observées",
+              "headers": [
+                "Animal",
+                "Milieu",
+                "Adaptation"
+              ],
+              "rows": [
+                [
+                  "Thiof",
+                  "eau",
+                  "corps fuselé, nageoires"
+                ],
+                [
+                  "Pélican",
+                  "air et eau",
+                  "ailes larges, pattes palmées"
+                ],
+                [
+                  "Cheval, gazelle",
+                  "terre",
+                  "longues pattes, sabots pour courir"
+                ],
+                [
+                  "Grenouille",
+                  "terre et eau",
+                  "pattes arrière longues, doigts palmés"
+                ],
+                [
+                  "Serpent",
+                  "terre",
+                  "corps allongé, reptation"
+                ],
+                [
+                  "Chauve-souris",
+                  "air",
+                  "membrane de peau entre les doigts"
+                ]
+              ]
+            }
           }
         ],
-        "formules": []
+        "schema_ids": [
+          "6s-06-deplacement"
+        ]
       },
       {
-        "titre": "2. Adaptation aux déplacements en milieu aérien",
-        "explication_complete": [
-          "Le milieu aérien est caractérisé par la faible densité de l'air, ce qui impose aux animaux volants (oiseaux, chauves-souris, insectes) de développer des structures morphologiques capables de les porter et de les propulser.",
-          "La forme aérodynamique du corps et la présence d'ailes (qui sont des membres antérieurs modifiés chez les vertébrés ou des expansions cutanées chez les insectes) sont des critères fondamentaux. L'envol, le vol battu ou plané, et l'atterrissage constituent les différentes phases de la locomotion aérienne.",
-          "L'efficacité du vol dépend de paramètres précis tels que la surface des ailes, la masse corporelle et la fréquence des battements d'ailes. Un insecte lourd ou doté d'une surface alaire spécifique présente une vitesse et un nombre de battements adaptés pour vaincre la pesanteur."
+        "titre": "Comment le mouvement est produit",
+        "introduction": [
+          "Un déplacement n’est pas dû au hasard : il met en jeu plusieurs organes qui travaillent ensemble. Pour comprendre, observons le mouvement le plus simple, celui du bras qui se plie."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "ATTENTION",
-            "titre": "Confusion entre organes du vol",
-            "contenu": "Ne pas confondre l'aile d'un oiseau (membre antérieur transformé avec des plumes), l'patagium de la chauves-souris (membrane de peau tendue entre les doigts) et l'aile d'un insecte (expansion cutanée rigide). Malgré leurs structures anatomiques différentes, elles remplissent toutes la même fonction de vol."
+            "numero": "2.1",
+            "titre": "Os, articulations, muscles et nerfs",
+            "contenu": [
+              "Le **squelette** est formé d’**os** durs qui soutiennent le corps et protègent certains organes : le crâne protège le cerveau, la cage thoracique le cœur et les poumons. Deux os sont reliés par une **articulation**, zone où ils peuvent bouger l’un par rapport à l’autre, comme les deux parties d’une charnière : le coude, le genou, l’épaule. Les os sont rattachés les uns aux autres par des **ligaments**.",
+              "Les **muscles** sont attachés aux os par des **tendons**. Quand un muscle se **contracte**, il se **raccourcit**, **durcit** et **gonfle**, et il **tire** sur l’os par son tendon ; l’os pivote alors autour de l’articulation. Les muscles se contractent sous les ordres du **système nerveux** : le **cerveau** envoie un message par des **nerfs** jusqu’au muscle, qui réagit. Chez l’être humain, on sent le muscle de son bras durcir lorsqu’on soulève un cartable.",
+              "Un muscle ne peut que **tirer** : il ne peut jamais pousser un os. Pour plier puis tendre un membre, il faut donc **deux muscles opposés**, appelés **muscles antagonistes**. Au bras, quand le **biceps** (devant) se contracte, il plie le bras et le **triceps** (derrière) se relâche ; quand le triceps se contracte, il tend le bras et le biceps se relâche."
+            ],
+            "attention": "Méthode et pièges fréquents : un muscle ne « pousse » jamais un os, il ne peut que tirer en se contractant. C’est pourquoi il faut toujours deux muscles opposés pour plier puis tendre un membre. Ne confonds pas non plus le tendon (qui attache le muscle à l’os) et le ligament (qui attache deux os entre eux).",
+            "tableau": {
+              "titre": "Les organes du mouvement",
+              "headers": [
+                "Organe",
+                "Rôle",
+                "Exemple"
+              ],
+              "rows": [
+                [
+                  "Os",
+                  "soutien et protection",
+                  "humérus, crâne"
+                ],
+                [
+                  "Articulation",
+                  "mobilité entre deux os",
+                  "coude, genou"
+                ],
+                [
+                  "Muscle",
+                  "se contracte et tire sur l’os",
+                  "biceps, triceps"
+                ],
+                [
+                  "Tendon",
+                  "attache le muscle à l’os",
+                  "tendon d’Achille"
+                ],
+                [
+                  "Nerf et cerveau",
+                  "commandent la contraction",
+                  "message nerveux"
+                ]
+              ]
+            },
+            "exemples_resolus": [
+              {
+                "titre": "Plier le bras pour soulever un cartable",
+                "enonce": "Explique comment le bras se plie quand on soulève un cartable, en nommant les organes qui interviennent.",
+                "etapes": [
+                  "Le cerveau envoie un message nerveux par les nerfs jusqu’au biceps.",
+                  "Le biceps se contracte : il se raccourcit, durcit et tire sur l’os de l’avant-bras par son tendon, alors que le triceps se relâche.",
+                  "L’avant-bras pivote autour de l’articulation du coude et le bras se plie."
+                ],
+                "conclusion": "Le bras se plie grâce à la contraction du biceps, commandée par le système nerveux, et au pivot du coude."
+              }
+            ]
           },
           {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Comparaison de la vitesse de vol chez les insectes",
-            "contenu": "L'Aeschne (une libellule) possède une vitesse de vol élevée (30 km/h) pour une masse de 540 mg et 25 battements par seconde, tandis que le papillon de l'oranger vole à 10 km/h avec 10 battements par seconde. La puissance musculaire et la morphologie alaire expliquent ces performances variées."
+            "numero": "2.2",
+            "titre": "Observer et prendre soin de son corps",
+            "contenu": [
+              "On peut observer le rôle des muscles sans matériel. Place ta main sous une table et pousse vers le haut : tu sens ton biceps durcir. Mesure la circonférence de ton bras avec un mètre ruban, au repos puis contracté : elle augmente, car le muscle se raccourcit et gonfle. Cette observation montre qu’un muscle change de forme quand il travaille.",
+              "Pour garder des os et des muscles solides, les élèves de Dakar comme ceux de Kaolack doivent avoir une **alimentation équilibrée** (le lait, le poisson et les légumineuses apportent du calcium et des protéines), pratiquer une **activité physique régulière** (course, football, lutte) et **dormir suffisamment**. Il faut aussi porter correctement son cartable, avec les deux bretelles, pour protéger la colonne vertébrale."
+            ]
           }
-        ],
-        "formules": []
-      },
-      {
-        "titre": "3. Adaptation aux déplacements en milieu aquatique et convergence évolutive",
-        "explication_complete": [
-          "Le milieu aquatique offre une poussée d'Archimède qui facilite la flottaison, mais l'eau présente une résistance importante à l'avancement. Pour se déplacer efficacement dans l'eau (nage), les animaux aquatiques ou amphibies présentent un corps hydrodynamique, fusiforme, qui réduit les frottements.",
-          "Les organes locomoteurs spécialisés sont les nageoires chez les poissons, ou les pattes palmées chez les canards et les grenouilles. Ces surfaces d'appui élargies augmentent la poussée dans l'eau.",
-          "Le phénomène d'adaptation convergente se manifeste lorsque des animaux appartenant à des groupes zoologiques très différents développent des structures morphologiques similaires (comme des formes fusiformes ou des membranes interdigitales) parce qu'ils vivent dans le même milieu et partagent le même mode de déplacement."
-        ],
-        "encadres": [
-          {
-            "type": "REGLE",
-            "titre": "L'hydrodynamisme",
-            "contenu": "Le corps hydrodynamique est effilé à l'avant et à l'arrière, ce qui permet de fendre l'eau facilement et de limiter les turbulences.",
-            "conclusion": "C'est une caractéristique commune à la grande majorité des animaux nageurs."
-          },
-          {
-            "type": "METHODE",
-            "titre": "Caractériser l'adaptation convergente",
-            "contenu": "Pour identifier une adaptation convergente, il faut comparer des espèces éloignées (par exemple un oiseau comme le canard et un amphibien comme la grenouille) et observer qu'ils possèdent des organes analogues (pattes palmées) pour répondre à une même contrainte du milieu aquatique."
-          }
-        ],
-        "formules": []
+        ]
       }
     ],
     "exercices": [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Reconnaissance des modes de déplacement terrestre",
-        "enonce": "Associe chaque animal de la liste suivante à son mode de déplacement principal en milieu terrestre : Crocodile, Kangourou, Vache, Serpent, Grenouille.",
+        "titre": "Associer animal et adaptation",
+        "enonce": "Associe chaque animal à son adaptation et à son milieu : thiof, pélican, cheval, serpent.",
         "corrige_etapes": [
-          "1. Le crocodile se déplace principalement en rampant sur le sol.",
-          "2. Le kangourou se déplace par le saut grâce à ses puissants membres postérieurs.",
-          "3. La vache se déplace par la marche et la course.",
-          "4. Le serpent se déplace par la reptation.",
-          "5. La grenouille se déplace principalement par le saut sur terre."
+          "Thiof : corps fuselé et nageoires, milieu aquatique ; pélican : ailes larges et pattes palmées, il vole et nage.",
+          "Cheval : longues pattes terminées par un sabot, milieu terrestre, course ; serpent : corps allongé et souple, sans pattes, reptation.",
+          "Chaque adaptation correspond à la fonction : nager, voler, courir ou ramper."
         ],
-        "necessite_schema": false
+        "necessite_schema": false,
+        "description_schema": ""
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Les phases du saut de la grenouille",
-        "enonce": "Décris les différentes étapes du saut d'une grenouille et explique le rôle des membres postérieurs.",
+        "titre": "Modes de déplacement",
+        "enonce": "Donne le mode de déplacement de chaque animal : grenouille sur la terre, canard sur le fleuve, aigle dans le ciel, serpent dans le sable.",
         "corrige_etapes": [
-          "Étape 1 : La phase de préparation ou flexion, où les membres postérieurs sont repliés en Z sous le corps.",
-          "Étape 2 : La phase d'impulsion ou de poussée, caractérisée par la détente brusque et puissante des membres postérieurs qui propulsent le corps vers l'avant et le haut.",
-          "Étape 3 : La phase de suspension, où le corps se trouve entièrement dans les airs sans contact avec le sol.",
-          "Étape 4 : La phase de réception, assurée par les membres antérieurs et postérieurs qui amortissent le choc."
+          "Grenouille sur la terre : elle saute grâce à ses longues pattes arrière ; canard sur le fleuve : il nage avec ses pattes palmées.",
+          "Aigle dans le ciel : il vole et plane en profitant des courants d’air ; serpent dans le sable : il rampe, c’est la reptation.",
+          "On associe chaque animal à un milieu : terre, eau, air."
         ],
-        "necessite_schema": true,
-        "description_schema": "Schéma séquentiel montrant une grenouille en position de repos/flexion, puis en extension maximale lors du saut, en phase aérienne et enfin à la réception."
+        "necessite_schema": false,
+        "description_schema": ""
       },
       {
         "numero": 3,
-        "type": "Approfondissement",
-        "titre": "Comparaison de la musculature des sauteurs",
-        "enonce": "Compare la forme et la musculature des membres postérieurs du lapin, de la grenouille et du criquet. Que peut-on en conclure ?",
+        "type": "Application",
+        "titre": "Nommer les organes",
+        "enonce": "Associe chaque organe à son rôle : os, articulation, muscle, tendon, nerf.",
         "corrige_etapes": [
-          "1. Observation : Chez ces trois animaux, le membre postérieur est nettement plus long que le membre antérieur et présente une organisation segmentée (cuisse, jambe, pied/partie distale) avec des muscles volumineux et puissants fixés sur les os.",
-          "2. Conclusion : Cette organisation anatomique similaire, retrouvée chez des espèces phylogénétiquement éloignées mais partageant le même mode de locomotion (le saut), illustre une adaptation remarquable de l'appareil locomoteur à la fonction de propulsion."
+          "Os : soutient le corps et protège ; articulation : permet le mouvement entre deux os, comme une charnière.",
+          "Muscle : se contracte et tire sur l’os ; tendon : attache le muscle à l’os.",
+          "Nerf : transmet l’ordre du cerveau au muscle pour qu’il se contracte."
         ],
-        "necessite_schema": true,
-        "description_schema": "Schéma comparatif montrant les pattes postérieures d'un lapin, d'une grenouille et d'un criquet avec leurs masses musculaires et leurs segments osseux."
+        "necessite_schema": false,
+        "description_schema": ""
       },
       {
         "numero": 4,
         "type": "Approfondissement",
-        "titre": "Analyse des paramètres du vol chez les insectes",
-        "enonce": "À l'aide des notions sur le vol, explique pourquoi un insecte lourd comme l'Aeschne peut voler plus vite qu'un papillon malgré une surface alaire plus petite.",
+        "titre": "Plier et tendre le bras",
+        "enonce": "Explique ce qui se passe dans les muscles du bras quand on plie le bras puis quand on le tend.",
         "corrige_etapes": [
-          "1. Analyse des données : L'Aeschne a une vitesse de 30 km/h pour 25 battements d'ailes par seconde, tandis que le papillon de l'oranger a une vitesse de 10 km/h pour 10 battements par seconde.",
-          "2. Explication : La vitesse de vol ne dépend pas uniquement de la surface des ailes, mais surtout de la puissance de la musculature thoracique et de la fréquence des battements d'ailes. Une fréquence de battement élevée permet à l'Aeschne de générer une poussée et une vitesse supérieures."
+          "Pour plier le bras, le biceps se contracte et se raccourcit, il tire sur l’avant-bras ; le triceps se relâche.",
+          "Pour tendre le bras, le triceps se contracte et tire en arrière, le biceps se relâche.",
+          "Les deux muscles sont antagonistes : un muscle ne peut que tirer, il en faut donc deux pour des mouvements opposés."
         ],
-        "necessite_schema": false
+        "necessite_schema": false,
+        "description_schema": ""
       },
       {
         "numero": 5,
-        "type": "Sujet_Examen",
-        "titre": "Étude de l'adaptation convergente en milieu aquatique",
-        "enonce": "Le canard et la grenouille se déplacent tous deux dans l'eau grâce à des pattes palmées, alors que l'un est un oiseau et l'autre un amphibien. Explique ce phénomène biologique.",
+        "type": "Approfondissement",
+        "titre": "La grenouille, un animal polyvalent",
+        "enonce": "Pourquoi la grenouille peut-elle se déplacer à la fois sur terre et dans l’eau ? Cite deux caractères de son corps.",
         "corrige_etapes": [
-          "1. Identification du milieu et du mode de déplacement : Le canard et la grenouille évoluent en milieu aquatique et pratiquent la nage.",
-          "2. Analyse des caractères morphologiques visibles : Les deux animaux possèdent des membranes interdigitales (palmes) qui augmentent la surface d'appui dans l'eau.",
-          "3. Conclusion sur l'adaptation convergente : Bien qu'appartenant à des groupes zoologiques différents, ces animaux ont développé des structures analogues (les palmes) en réponse aux contraintes physiques identiques du milieu aquatique. C'est le phénomène d'adaptation convergente."
+          "Sur terre, ses longues pattes arrière musclées, repliées en Z, se détendent comme un ressort et lui permettent de sauter.",
+          "Dans l’eau, ses doigts palmés forment des rames efficaces et ses pattes arrière poussent comme des nageoires.",
+          "Son corps combine donc deux adaptations, ce qui lui permet de vivre dans deux milieux."
         ],
-        "necessite_schema": true,
-        "description_schema": "Schéma comparatif d'une patte de canard et d'une patte de grenouille mettant en évidence les membranes interdigitales."
+        "necessite_schema": false,
+        "description_schema": ""
       },
       {
         "numero": 6,
-        "type": "Approfondissement",
-        "titre": "Le thon et le dauphin au large de Saly",
-        "enonce": "Au large de Saly, sur la Petite-Côte, des pêcheurs voient un banc de thons et un dauphin qui nagent très vite. Le thon est un poisson ; le dauphin est un mammifère qui respire par des poumons et vient souvent à la surface. Tous deux ont un corps en forme de fuseau, une peau lisse et des nageoires. La queue du thon est verticale ; celle du dauphin est horizontale.\n1) Compare la forme du corps du thon et du dauphin. À quoi leur sert cette forme ?\n2) Ces deux animaux n'appartiennent pas au même groupe. Comment appelle-t-on ce phénomène de ressemblance entre animaux de groupes différents vivant dans le même milieu ?\n3) Quelle différence observes-tu dans leur manière de respirer ?\n4) Un dauphin nage à $36\\text{ km/h}$. Convertis cette vitesse en mètres par seconde puis calcule la distance parcourue en $30$ secondes.",
+        "type": "Sujet_Examen",
+        "titre": "Au parc du Djoudj",
+        "enonce": "Sujet : au parc du Djoudj, un élève observe un pélican qui vole, nage et marche au bord du fleuve. a) Pour chaque déplacement, cite un organe du pélican qui l’explique. b) Pourquoi les oiseaux ont-ils des os légers ? c) Explique comment le pélican bat des ailes en citant le rôle du système nerveux, des muscles et des articulations.",
         "corrige_etapes": [
-          "1) Les deux ont un corps fuselé (allongé, arrondi à l'avant, effilé à l'arrière). Cette forme réduit la résistance de l'eau et permet de nager vite avec moins d'effort.",
-          "2) C'est une adaptation convergente : des animaux de groupes différents ont des formes semblables parce qu'ils vivent dans le même milieu.",
-          "3) Le thon respire par des branchies dans l'eau, alors que le dauphin respire l'air avec des poumons et doit remonter à la surface.",
-          "4) $36\\text{ km/h} = \\dfrac{36\\,000}{3\\,600} = 10\\text{ m/s}$. En $30\\text{ s}$ : $10 \\times 30 = 300\\text{ m}$.",
-          "Conclusion : le milieu aquatique impose des adaptations au déplacement."
+          "a) Vol : ailes larges et plumes ; nage : pattes palmées qui servent de rames ; marche : pattes munies d’une articulation et de muscles.",
+          "b) Des os creux et légers diminuent la masse de l’oiseau, ce qui facilite le vol sans fatigue excessive.",
+          "c) Le cerveau envoie un message nerveux aux muscles des ailes, qui se contractent et tirent sur les os par les tendons ; les os pivotent autour des articulations, et les ailes battent grâce à l’alternance de muscles antagonistes."
         ],
-        "necessite_schema": false
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
       {
-        "question": "Quel est le principal mode de déplacement d'un serpent en milieu terrestre ?",
+        "question": "Quel mode de déplacement caractérise le serpent ?",
         "options": [
-          "La marche",
-          "Le saut",
-          "La reptation",
-          "Le vol"
-        ],
-        "correctIndex": 2,
-        "explanation": "Le serpent se déplace en rampant sur le sol, ce qui correspond au mode de déplacement appelé reptation."
-      },
-      {
-        "question": "Comment qualifie-t-on la forme du corps d'un poisson favorisant son déplacement dans l'eau ?",
-        "options": [
-          "Hydrodynamique",
-          "Aérodynamique",
-          "Sphérique",
-          "Aplatita"
+          "la reptation",
+          "le vol",
+          "la nage",
+          "la marche"
         ],
         "correctIndex": 0,
-        "explanation": "Le corps des animaux aquatiques nageurs est hydrodynamique pour réduire la résistance de l'eau."
+        "explanation": "Il rampe, sans pattes."
       },
       {
-        "question": "Quelle est la structure anatomique qui caractérise l'adaptation au vol chez les oiseaux ?",
+        "question": "Un corps fuselé est utile :",
         "options": [
-          "Des nageoires",
-          "Des ailes munies de plumes",
-          "Des pattes palmées",
-          "Une carapace"
+          "dans l’eau",
+          "dans l’air seulement",
+          "sous terre",
+          "dans le désert"
         ],
-        "correctIndex": 1,
-        "explanation": "Les oiseaux possèdent des membres antérieurs transformés en ailes et recouverts de plumes adaptés au vol."
+        "correctIndex": 0,
+        "explanation": "Il réduit la résistance de l’eau."
       },
       {
-        "question": "Qu'appelle-t-on adaptation convergente ?",
+        "question": "Les pattes palmées servent à :",
         "options": [
-          "Le fait que des animaux différents vivent dans le même milieu sans se déplacer",
-          "Le développement de structures similaires chez des espèces différentes pour un même mode de déplacement",
-          "La perte des membres chez les animaux terrestres",
-          "Le passage du milieu aquatique au milieu aérien en un jour"
+          "nager",
+          "voler",
+          "courir vite",
+          "grimper"
         ],
-        "correctIndex": 1,
-        "explanation": "L'adaptation convergente désigne l'acquisition de caractères morphologiques analogues par des espèces différentes soumises aux mêmes contraintes environnementales."
+        "correctIndex": 0,
+        "explanation": "La membrane forme une rame."
       },
       {
-        "question": "Quelles sont les trois phases successives d'un saut chez un animal comme la grenouille ?",
+        "question": "Les os des oiseaux sont :",
         "options": [
-          "Marche, course, vol",
-          "Flexion, impulsion, suspension et réception",
-          "Immersion, flottaison, plongeon",
-          "Reptation, appui, chute"
+          "creux et légers",
+          "pleins et lourds",
+          "absents",
+          "mous"
         ],
-        "correctIndex": 1,
-        "explanation": "Le saut comprend la préparation (flexion), l'impulsion (poussée), la suspension (phase aérienne) et la réception."
+        "correctIndex": 0,
+        "explanation": "Ils facilitent le vol."
       },
       {
-        "question": "Quel organe assure la surface d'appui pour la nage chez le canard ?",
+        "question": "Un muscle qui se contracte :",
         "options": [
-          "La queue",
-          "Les palmes (membranes interdigitales)",
-          "Les antennes",
-          "Le bec"
+          "se raccourcit et durcit",
+          "s’allonge",
+          "pousse l’os",
+          "disparaît"
         ],
-        "correctIndex": 1,
-        "explanation": "Le canard possède des pattes palmées dont les membranes interdigitales agissent comme des pales dans l'eau."
+        "correctIndex": 0,
+        "explanation": "Il tire sur l’os."
+      },
+      {
+        "question": "Un tendon relie :",
+        "options": [
+          "un muscle à un os",
+          "deux os",
+          "deux muscles",
+          "un os à la peau"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il attache le muscle à l’os."
+      },
+      {
+        "question": "Une articulation permet :",
+        "options": [
+          "le mouvement entre deux os",
+          "la respiration",
+          "la digestion",
+          "la vue"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est la zone de jonction mobile."
+      },
+      {
+        "question": "Les muscles antagonistes :",
+        "options": [
+          "ont des actions opposées",
+          "font la même chose",
+          "ne servent à rien",
+          "sont dans le cerveau"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ex. biceps et triceps."
+      },
+      {
+        "question": "Quand le biceps se contracte, le triceps :",
+        "options": [
+          "se relâche",
+          "se contracte aussi",
+          "disparaît",
+          "durcit"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les deux sont antagonistes."
+      },
+      {
+        "question": "Qui donne l’ordre de se contracter au muscle ?",
+        "options": [
+          "le système nerveux",
+          "les os",
+          "la peau",
+          "les poumons"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le cerveau envoie un message par les nerfs."
+      },
+      {
+        "question": "La chauve-souris vole grâce à :",
+        "options": [
+          "une membrane de peau entre ses doigts",
+          "des plumes",
+          "des nageoires",
+          "des sabots"
+        ],
+        "correctIndex": 0,
+        "explanation": "C’est un mammifère volant."
       }
     ],
     "fiche_memo": [
-      "Les animaux se déplacent dans des milieux variés (terrestre, aérien, aquatique) grâce à des organes locomoteurs adaptés.",
-      "En milieu terrestre, les modes de déplacement incluent la marche, la course, le saut et la reptation.",
-      "Le saut repose sur des membres postérieurs puissants et se déroule en plusieurs phases : flexion, impulsion, suspension et réception.",
-      "Le milieu aérien exige un corps aérodynamique et des ailes pour vaincre la pesanteur et assurer la sustentation.",
-      "En milieu aquatique, les animaux présentent un corps hydrodynamique et des organes propulseurs comme les nageoires ou les palmes.",
-      "L'adaptation convergente se produit lorsque des espèces différentes développent des structures semblables pour répondre aux mêmes exigences de déplacement dans un même milieu."
+      "Déplacements : terrestre (marche, course, saut, reptation), aquatique (nage), aérien (vol battu, vol plané).",
+      "Adaptation : la forme des organes correspond au milieu de vie.",
+      "Poisson : corps fuselé et nageoires ; oiseau : ailes, plumes, os légers ; cheval : sabots.",
+      "Mouvement : nerf, muscle, tendon, os, articulation.",
+      "Un muscle se contracte (se raccourcit, durcit) et tire ; il ne peut pas pousser.",
+      "Muscles antagonistes : biceps et triceps ont des actions opposées."
     ],
     "lexique": [
       {
-        "terme": "Aérodynamique",
-        "definition": "Qualifie la forme d'un corps qui offre le moins de résistance possible au déplacement dans l'air."
-      },
-      {
-        "terme": "Hydrodynamique",
-        "definition": "Qualifie la forme effilée d'un corps qui réduit les frottements et facilite le déplacement dans l'eau."
-      },
-      {
-        "terme": "Adaptation convergente",
-        "definition": "Phénomène évolutif par lequel des espèces éloignées acquièrent des structures morphologiques similaires en raison d'un mode de vie ou d'un milieu identique."
+        "terme": "Adaptation",
+        "definition": "Caractère qui rend un être vivant efficace dans son milieu."
       },
       {
         "terme": "Reptation",
-        "definition": "Mode de déplacement terrestre caractérisé par le ramper du corps directement sur le sol, sans l'aide de membres développés."
+        "definition": "Déplacement d’un animal qui rampe."
       },
       {
-        "terme": "Membrane interdigitale",
-        "definition": "Repli de peau tendu entre les doigts, formant une palme utile pour la nage."
+        "terme": "Articulation",
+        "definition": "Zone de jonction mobile entre deux os."
       },
       {
-        "terme": "Suspension",
-        "definition": "Phase d'un mouvement (comme le saut ou le vol) durant laquelle le corps n'est en contact avec aucun support."
+        "terme": "Tendon",
+        "definition": "Cordon qui attache un muscle à un os."
+      },
+      {
+        "terme": "Muscle antagoniste",
+        "definition": "Muscle dont l’action est opposée à celle d’un autre."
+      },
+      {
+        "terme": "Fuselé",
+        "definition": "Allongé et pointu aux extrémités, qui glisse facilement."
+      },
+      {
+        "terme": "Contraction",
+        "definition": "Raccourcissement et durcissement d’un muscle."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’une adaptation ?",
+        "back": "Un caractère qui rend un être vivant efficace dans son milieu."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Que fait un muscle qui se contracte ?",
+        "back": "Il se raccourcit, durcit et tire sur l’os."
+      },
+      {
+        "tag": "Définition",
+        "front": "Que sont des muscles antagonistes ?",
+        "back": "Deux muscles dont les actions sont opposées."
+      },
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’une articulation ?",
+        "back": "La zone de jonction mobile entre deux os."
+      },
+      {
+        "tag": "Liste",
+        "front": "Organes du mouvement ?",
+        "back": "Os, articulations, muscles, tendons, nerfs."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Pourquoi un corps fuselé ?",
+        "back": "Pour glisser dans l’eau avec peu de résistance."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
     },
-    "partie": "SCIENCES DE LA VIE",
-    "resume_court": "Étude des modes de déplacement des animaux en milieu terrestre, aérien et aquatique, et mise en évidence des adaptations morphologiques et de la convergence évolutive."
+    "partie": "Partie 3 : Thème 3, La fonction de relation : le déplacement",
+    "resume_court": "Décrire les modes de déplacement dans les milieux terrestre, aquatique et aérien, relier la forme des organes locomoteurs au milieu de vie (adaptation), puis expliquer le rôle des os, des articulations, des muscles antagonistes et du système nerveux dans le mouvement.",
+    "schemas": [
+      {
+        "id": "6s-06-deplacement",
+        "titre": "Schéma : mouvement, muscles antagonistes et adaptations",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma du mouvement : le système nerveux commande le muscle, le muscle se contracte et tire sur l’os par un tendon, l’os pivote autour de l’articulation ; le biceps et le triceps sont deux muscles antagonistes ; exemples d’adaptation au milieu terrestre, aquatique et aérien\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Comment un animal se déplace</text>\n  <rect x=\"20\" y=\"40\" width=\"150\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"95\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Système nerveux</text><text x=\"95\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">cerveau, nerfs</text><text x=\"95\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">donne l’ordre</text>\n  <line x1=\"172\" y1=\"75\" x2=\"191\" y2=\"75\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"191,67 205,75 191,83\" fill=\"#0F172A\"/>\n  <rect x=\"207\" y=\"40\" width=\"150\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"282\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Muscle</text><text x=\"282\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">se contracte</text><text x=\"282\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">raccourcit et durcit</text>\n  <line x1=\"359\" y1=\"75\" x2=\"378\" y2=\"75\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"378,67 392,75 378,83\" fill=\"#0F172A\"/>\n  <rect x=\"394\" y=\"40\" width=\"150\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"469\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Os + articulation</text><text x=\"469\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">tirés par un tendon</text><text x=\"469\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">le membre pivote</text>\n  <rect x=\"560\" y=\"40\" width=\"140\" height=\"70\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"630\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Antagonistes</text><text x=\"630\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">biceps contracté</text><text x=\"630\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">triceps relâché</text>\n  <rect x=\"20\" y=\"135\" width=\"215\" height=\"110\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"127\" y=\"157\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Milieu terrestre</text><text x=\"127\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">marche, course, saut, reptation</text><text x=\"127\" y=\"198\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pattes musclées, sabots</text><text x=\"127\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">cheval, grenouille, serpent</text>\n  <rect x=\"252\" y=\"135\" width=\"215\" height=\"110\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"157\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Milieu aquatique</text><text x=\"360\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">nage</text><text x=\"360\" y=\"198\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">corps fuselé, nageoires</text><text x=\"360\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">thiof, pattes palmées du pélican</text>\n  <rect x=\"484\" y=\"135\" width=\"216\" height=\"110\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"592\" y=\"157\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Milieu aérien</text><text x=\"592\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">vol battu ou plané</text><text x=\"592\" y=\"198\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">ailes, plumes, os légers</text><text x=\"592\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">aigle, pélican, chauve-souris</text>\n  <text x=\"360\" y=\"275\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Un muscle ne peut que tirer : il faut deux muscles opposés</text>\n  <text x=\"360\" y=\"300\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Adaptation : la forme des organes convient au milieu de vie</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Le système nerveux commande le muscle, qui tire sur l’os par un tendon."
+          },
+          {
+            "num": 2,
+            "label": "Le biceps et le triceps sont deux muscles antagonistes."
+          },
+          {
+            "num": 3,
+            "label": "Les organes locomoteurs sont adaptés au milieu terrestre, aquatique ou aérien."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "6eme-svt-07-introduction-aux-notions-de-cellules-et-division-cellulaire",

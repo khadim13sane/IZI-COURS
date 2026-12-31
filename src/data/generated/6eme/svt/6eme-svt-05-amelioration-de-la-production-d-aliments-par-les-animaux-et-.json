@@ -7,240 +7,476 @@
   "titre_chapitre": "Amélioration de la production d’aliments par les animaux et les végétaux chlorophylliens",
   "duree_heures": 4,
   "objectifs_pedagogiques": [
-    "Expliquer la notion de production de matière par les animaux",
-    "Identifier les conditions nécessaires et les techniques utilisées pour améliorer la production chez les végétaux et chez les animaux",
-    "Recueillir des informations scientifiques",
-    "S’exprimer par écrit ou oralement avec rigueur scientifique"
+    "Définir et calculer un rendement agricole.",
+    "Expliquer le rôle des semences, des engrais, de l’irrigation, de la jachère et de la rotation.",
+    "Comparer élevage traditionnel et élevage moderne.",
+    "Citer les précautions pour protéger le sol, l’eau et la santé."
   ],
   "prerequis": [
-    "Besoin en aliments des êtres vivants",
-    "Rôle des végétaux chlorophylliens dans la production de matière organique",
-    "Notions de base sur l'agriculture et l'élevage au Sénégal"
+    "Savoir que la plante verte fabrique sa matière.",
+    "Connaître le rôle du sol et de l’eau."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "La jachère consiste à :",
+      "options": [
+        "laisser une terre au repos",
+        "brûler la forêt",
+        "arroser tous les jours",
+        "vendre la récolte"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un sol au repos retrouve sa fertilité."
+    },
+    {
+      "question": "Le rendement d’un champ se mesure en :",
+      "options": [
+        "kilogrammes par hectare",
+        "degrés Celsius",
+        "litres par minute",
+        "mètres"
+      ],
+      "correctIndex": 0,
+      "explanation": "On rapporte la récolte à la surface cultivée."
+    },
+    {
+      "question": "Les engrais apportent au sol :",
+      "options": [
+        "des sels minéraux",
+        "de la lumière",
+        "du dioxygène",
+        "des animaux"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les engrais fournissent les sels minéraux dont les plantes ont besoin."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Production de matière et amélioration chez les animaux",
-      "explication_complete": [
-        "La production de matière par les animaux correspond à l'augmentation de leur masse corporelle, ainsi qu'à la production de substances utiles comme le lait, les œufs ou la viande. Pour satisfaire les besoins alimentaires croissants des populations au Sénégal, l'élevage traditionnel extensif est progressivement complété ou remplacé par un élevage moderne.",
-        "L'élevage moderne repose sur des techniques scientifiques rigoureuses telles que l'insémination artificielle, la sélection rigoureuse des races, la vaccination et l'embouche. L'embouche, par exemple, consiste à placer les animaux dans un enclos afin de les engraisser rapidement grâce à une alimentation riche et contrôlée. L'insémination artificielle permet quant à elle d'introduire le sperme d'un mâle reproducteur sélectionné dans l'appareil reproducteur de la femelle, améliorant ainsi la descendance sans nécessiter la présence physique du mâle."
+      "titre": "Améliorer les récoltes",
+      "introduction": [
+        "Au Sénégal, l’agriculture nourrit une grande partie de la population, mais les récoltes dépendent des pluies et de la fertilité du sol. Quand les pluies sont irrégulières ou que le sol est épuisé, la récolte diminue. Pour nourrir davantage de personnes sans détruire les terres, les agriculteurs améliorent leurs techniques."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Conditions d'amélioration de la production animale",
-          "contenu": "L'amélioration de la production animale repose sur deux piliers fondamentaux : une alimentation équilibrée et contrôlée (apport suffisant en nutriments) ainsi qu'un suivi sanitaire rigoureux (vaccinations et soins vétérinaires réguliers)."
-        },
-        {
-          "type": "METHODE",
-          "titre": "Interprétation d'une courbe de croissance",
-          "contenu": "Pour analyser la croissance d'un animal d'élevage, il convient de repérer l'évolution de la masse en fonction du temps, d'identifier les phases de croissance rapide (période optimale d'élevage) et de déterminer le moment où le gain de masse se stabilise."
+          "numero": "1.1",
+          "titre": "Le rendement et les techniques agricoles",
+          "contenu": [
+            "Le **rendement** mesure la quantité de produit récoltée sur une surface donnée. On le calcule avec la formule $R = \\dfrac{P}{S}$, où $P$ est la production (en kilogrammes) et $S$ la surface cultivée (en hectares). Il s’exprime en **kilogrammes par hectare**. Un champ de 2 hectares qui produit 1 600 kg d’arachides a un rendement de $\\dfrac{1\\,600}{2} = 800$ kg par hectare.",
+            "Pour augmenter le rendement, on agit sur les besoins de la plante. Les **semences sélectionnées** donnent des plants plus productifs et plus résistants à la sécheresse ou aux maladies. Les **engrais** apportent les sels minéraux : le **fumier** et le **compost** sont des engrais organiques, les engrais **NPK** sont des engrais minéraux qui contiennent de l’azote (N), du phosphore (P) et du potassium (K). L’**irrigation** apporte de l’eau quand il ne pleut pas : dans les Niayes, on arrose oignons et tomates en saison sèche, et dans la vallée du fleuve Sénégal on irrigue les rizières.",
+            "Pour garder un sol fertile, on pratique la **jachère**, qui laisse une terre au repos pendant une ou plusieurs années, et la **rotation des cultures**, qui alterne mil, arachide ou niébé sur une même parcelle. L’arachide enrichit le sol en azote grâce aux bactéries de ses racines (symbiose) : le mil qui vient ensuite profite de cette réserve. La **lutte contre les ravageurs** (criquets, insectes, oiseaux granivores) protège la récolte avec des méthodes variées, y compris naturelles.",
+            "La récolte doit aussi être **conservée** : un grain mal séché ou mal stocké moisit ou est mangé par les rongeurs et les insectes. On sèche les céréales au soleil, on les stocke dans des greniers ou des sacs propres, à l’abri de l’humidité. Ces gestes simples évitent des pertes importantes et permettent de vendre plus tard, quand le prix est meilleur : un sac de 100 kg de mil bien conservé garde sa valeur et peut être vendu en FCFA quand le prix est bon."
+          ],
+          "attention": "Méthode et pièges fréquents : trop d’engrais chimiques ne donne pas de meilleures récoltes. L’excès brûle les racines, appauvrit le sol et pollue la nappe d’eau et le fleuve. Le fumier et le compost nourrissent la plante tout en améliorant la structure du sol. Une même quantité d’engrais n’est pas bonne pour tous les sols : on l’adapte.",
+          "tableau": {
+            "titre": "Les techniques d’amélioration",
+            "headers": [
+              "Technique",
+              "Action",
+              "Exemple au Sénégal"
+            ],
+            "rows": [
+              [
+                "Semences sélectionnées",
+                "plants plus productifs et résistants",
+                "semences d’arachide ou de mil améliorées"
+              ],
+              [
+                "Engrais organiques",
+                "apportent des sels minéraux, améliorent le sol",
+                "fumier, compost dans le Bassin arachidier"
+              ],
+              [
+                "Engrais minéraux (NPK)",
+                "apportent azote, phosphore, potassium",
+                "cultures de riz et de légumes"
+              ],
+              [
+                "Irrigation",
+                "apporte l’eau en saison sèche",
+                "Niayes, vallée du fleuve Sénégal"
+              ],
+              [
+                "Jachère et rotation",
+                "redonnent la fertilité au sol",
+                "mil puis arachide puis jachère"
+              ]
+            ]
+          },
+          "exemples_resolus": [
+            {
+              "titre": "Calculer et comparer deux rendements",
+              "enonce": "Un champ de 1 ha produit 800 kg d’arachides sans engrais. Un champ identique avec compost et semences sélectionnées produit 1 400 kg. Calcule la différence de rendement et explique-la.",
+              "etapes": [
+                "Le rendement du premier champ est de 800 kg par hectare et celui du second de 1 400 kg par hectare.",
+                "La différence est $1\\,400 - 800 = 600$ kg par hectare, soit une augmentation de $\\dfrac{600}{800} = 0{,}75$, donc 75 %.",
+                "Le compost apporte des sels minéraux et les semences sélectionnées résistent mieux : ils expliquent la hausse."
+              ],
+              "conclusion": "Le rendement augmente de 600 kg par hectare (75 %) grâce au compost et aux semences sélectionnées."
+            }
+          ]
         }
       ],
-      "formules": []
+      "schema_ids": [
+        "6s-05-production"
+      ]
     },
     {
-      "titre": "2. Amélioration de la production chez les végétaux chlorophylliens",
-      "explication_complete": [
-        "Les végétaux chlorophylliens produisent de la matière organique à partir de substances minérales prélevées dans le sol et l'air, en présence de lumière. Pour accroître les rendements agricoles, mesurés en tonnes par hectare, l'agriculture moderne met en œuvre plusieurs techniques.",
-        "Parmi ces techniques, l'utilisation d'apports nutritifs (engrais), la protection des cultures contre les ravageurs et les maladies grâce à des produits phytosanitaires, ainsi que la pratique de la lutte biologique jouent un rôle capital. La lutte biologique consiste à utiliser des organismes vivants prédateurs pour éliminer les ravageurs des cultures sans nuire à l'environnement. De plus, la jachère permet au sol de se reposer et de s'enrichir naturellement en humus."
+      "titre": "Améliorer l’élevage",
+      "introduction": [
+        "L’élevage fournit du lait, de la viande, des œufs, du cuir. Au Sénégal, de nombreuses familles élèvent des vaches, des moutons, des chèvres, des volailles. Comme pour les cultures, on peut améliorer l’élevage pour produire davantage et en bonne santé."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "ATTENTION",
-          "titre": "Utilisation des produits phytosanitaires",
-          "contenu": "Un usage excessif ou non contrôlé des produits phytosanitaires peut provoquer la pollution des sols et des ressources en eau, tout en présentant des risques pour la santé humaine et l'équilibre de l'écosystème."
+          "numero": "2.1",
+          "titre": "Élevage traditionnel et élevage moderne",
+          "contenu": [
+            "Dans l’élevage **traditionnel ou extensif**, les troupeaux se déplacent sur de longues distances à la recherche d’herbe et d’eau : c’est la **transhumance**, très présente dans le Ferlo. Les animaux sont souvent maigres en saison sèche et exposés aux maladies. La production par animal reste faible, mais l’élevage coûte peu.",
+            "Dans l’élevage **moderne, intensif ou semi-intensif**, on améliore plusieurs conditions : un **abri propre** et de l’eau à volonté ; une **alimentation équilibrée** (fourrage, paille, compléments comme le tourteau d’arachide) ; des **soins vétérinaires** et des vaccinations ; la **sélection des races** les plus productives. On élève par exemple des poules pondeuses et des poulets de chair autour de Dakar et de Thiès, des vaches laitières croisées, des moutons de race Ladoum. La production de lait, de viande ou d’œufs par animal augmente.",
+            "Chaque système a ses avantages et ses limites. Le système moderne demande plus d’argent (aliments, soins, bâtiments) et une bonne gestion. Le système traditionnel utilise des races rustiques, comme le zébu Gobra ou la vache Ndama de Casamance, résistantes à la chaleur et à certaines maladies. On peut aussi pratiquer la **pisciculture** (élevage de tilapias en étangs) pour produire du poisson."
+          ],
+          "attention": "Méthode et pièges fréquents : un élevage plus productif n’est pas toujours meilleur pour le milieu. Trop d’animaux sur une même terre provoque le surpâturage, qui détruit l’herbe et dégrade le sol. L’élevage intensif produit aussi beaucoup de déjections, à gérer pour ne pas polluer l’eau.",
+          "tableau": {
+            "titre": "Comparer les deux élevages",
+            "headers": [
+              "Critère",
+              "Élevage traditionnel",
+              "Élevage moderne"
+            ],
+            "rows": [
+              [
+                "Alimentation",
+                "herbe et eau recherchées au loin",
+                "ration équilibrée, eau à volonté"
+              ],
+              [
+                "Santé",
+                "peu de soins, maladies fréquentes",
+                "vaccins et soins vétérinaires"
+              ],
+              [
+                "Production",
+                "faible par animal",
+                "plus élevée par animal"
+              ],
+              [
+                "Coût",
+                "faible",
+                "plus élevé"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Agir en protégeant le milieu",
+          "contenu": [
+            "Améliorer la production ne doit pas abîmer l’environnement. Il faut employer les **engrais et les produits de traitement avec mesure**, respecter les doses, ne pas les jeter dans les cours d’eau, protéger les nappes d’eau et la santé des agriculteurs. On favorise les **méthodes naturelles** : fumier, compost, associations de cultures, plantation de haies et d’arbres brise-vent, comme les filaos qui fixent les dunes dans les Niayes.",
+            "Les agriculteurs et les éleveurs sont aidés par la recherche agronomique et les services de l’État, qui sélectionnent des semences, forment les producteurs et contrôlent les produits employés. Les coopératives et groupements de producteurs permettent aussi de partager le matériel, l’eau et les connaissances.",
+            "Une bonne gestion consiste à **équilibrer** production et protection. Le but n’est pas de produire le plus possible aujourd’hui, mais de **produire durablement**, afin que les terres restent fertiles pour les générations futures."
+          ]
         }
-      ],
-      "formules": []
+      ]
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Définitions de termes fondamentaux",
-      "enonce": "Définis les mots ou groupes de mots suivants : croisement, élevage intensif, produit phytosanitaire, insémination artificielle.",
+      "titre": "Calculer un rendement",
+      "enonce": "Un champ de 4 hectares produit 3 200 kg de mil. Calcule le rendement en kg par hectare.",
       "corrige_etapes": [
-        "Croisement : union d'un mâle et d'une femelle appartenant à des variétés ou races différentes pour obtenir des descendants aux caractéristiques améliorées.",
-        "Élevage intensif : mode d'élevage hors-sol ou en enclos restreint visant à maximiser la production de viande, de lait ou d'œufs grâce à une alimentation contrôlée.",
-        "Produit phytosanitaire : substance chimique ou biologique destinée à protéger les espèces végétales cultivées contre les parasites, les maladies et les mauvaises herbes.",
-        "Insémination artificielle : technique qui consiste à introduire artificiellement le sperme d'un mâle reproducteur dans l'appareil reproducteur de la femelle."
+        "Le rendement est le rapport de la production à la surface : $R = \\dfrac{3\\,200}{4}$.",
+        "On trouve $R = 800$ kg par hectare : chaque hectare produit en moyenne 800 kg de mil.",
+        "On exprime toujours le rendement en kilogrammes par hectare, en précisant l’unité."
       ],
-      "necessite_schema": false
+      "necessite_schema": false,
+      "description_schema": ""
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Analyse de la production de lait",
-      "enonce": "Un éleveur de moutons de la race Lacaune modernise son exploitation. En 1940, la production moyenne de lait par brebis était de 400 litres par an. En 2015, elle atteint 900 litres par an. Compare ces productions et justifie l'avantage de l'élevage moderne.",
+      "type": "Application",
+      "titre": "Rôle des engrais",
+      "enonce": "À quoi servent les engrais ? Cite un engrais organique et un engrais minéral.",
       "corrige_etapes": [
-        "Étape 1 : Comparaison des données. La production est passée de 400 litres à 900 litres par an, soit une augmentation significative de 500 litres par brebis.",
-        "Étape 2 : Justification. L'élevage moderne est plus avantageux car il intègre la sélection rigoureuse des races, l'amélioration des conditions d'alimentation et les soins vétérinaires adaptés, ce qui permet d'accroître considérablement les rendements."
+        "Les engrais apportent au sol les sels minéraux dont les plantes ont besoin pour fabriquer leur matière organique.",
+        "Engrais organique : le fumier ou le compost, issus de la matière vivante ; engrais minéral : le NPK, qui contient azote, phosphore et potassium.",
+        "Le compost améliore aussi la structure du sol, ce que les engrais chimiques ne font pas."
       ],
-      "necessite_schema": false
+      "necessite_schema": false,
+      "description_schema": ""
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Étude d'une courbe de croissance de poulet de chair",
-      "enonce": "Pour étudier l'effet d'une alimentation contrôlée, un aviculteur a suivi la masse d'un poulet de chair pendant 32 jours. Décris l'évolution du poids en fonction du temps et identifie la durée d'élevage optimale pour un meilleur rendement.",
+      "type": "Application",
+      "titre": "Rôle de l’irrigation",
+      "enonce": "Pourquoi l’irrigation permet-elle de cultiver des légumes dans les Niayes en saison sèche ?",
       "corrige_etapes": [
-        "Étape 1 : Lecture sur la courbe. La masse du poulet augmente régulièrement au fil des jours, passant de 0 gramme à la naissance jusqu'à atteindre environ 1800 grammes vers le 28e jour.",
-        "Étape 2 : Description de l'évolution. Le poids croît de manière quasi-linéaire et rapide entre le 4e et le 24e jour, puis la courbe tend vers un palier autour du 28e au 32e jour.",
-        "Étape 3 : Identification de la durée optimale. La durée d'élevage optimale est d'environ 28 jours, car au-delà, la prise de poids ralentit fortement (palier), ce qui rend l'alimentation supplémentaire moins rentable."
+        "Elle compense l’absence de pluie en apportant l’eau dont les plantes ont besoin pour absorber les sels minéraux et fabriquer leur matière.",
+        "Sans eau, la plante se fane : les racines ne peuvent plus puiser de sels minéraux et la photosynthèse s’arrête.",
+        "Elle permet donc de produire toute l’année, mais il faut gérer l’eau avec soin pour ne pas épuiser les nappes."
       ],
-      "necessite_schema": true,
-      "description_schema": "Courbe de croissance représentant la masse en grammes en ordonnée en fonction de l'âge en jours en abscisse, montrant une phase de croissance rapide suivie d'un palier."
+      "necessite_schema": false,
+      "description_schema": ""
     },
     {
       "numero": 4,
-      "type": "Application",
-      "titre": "Association de termes et définitions",
-      "enonce": "Associe chaque terme de la liste suivante à sa définition correcte : 1. Sélection, 2. Jachère, 3. Lutte biologique, 4. Embouche.",
+      "type": "Approfondissement",
+      "titre": "Comparer deux parcelles",
+      "enonce": "Une parcelle de 2 ha reçoit du compost et des semences sélectionnées et produit 3 000 kg d’arachides. Une parcelle identique, sans compost et avec des semences ordinaires, produit 1 800 kg. Calcule les deux rendements, la différence et propose une explication.",
       "corrige_etapes": [
-        "Étape 1 : Associer 'Sélection' à l'action de choisir les reproducteurs présentant les meilleurs caractères.",
-        "Étape 2 : Associer 'Jachère' au fait de laisser le sol se reposer pour qu'il s'enrichisse en humus.",
-        "Étape 3 : Associer 'Lutte biologique' à l'utilisation d'êtres vivants ennemis des ravageurs.",
-        "Étape 4 : Associer 'Embouche' à la mise en enclos des animaux pour les engraisser."
+        "Parcelle améliorée : $\\dfrac{3\\,000}{2} = 1\\,500$ kg par hectare ; parcelle ordinaire : $\\dfrac{1\\,800}{2} = 900$ kg par hectare.",
+        "La différence est $1\\,500 - 900 = 600$ kg par hectare, soit une hausse de 67 % environ ($\\dfrac{600}{900}$).",
+        "Le compost apporte des sels minéraux et les semences sélectionnées sont plus productives : les deux facteurs augmentent le rendement."
       ],
-      "necessite_schema": false
+      "necessite_schema": false,
+      "description_schema": ""
     },
     {
       "numero": 5,
       "type": "Approfondissement",
-      "titre": "L'élevage de poulets d'une ferme de Thiès",
-      "enonce": "Une ferme de Thiès démarre un élevage de 200 poussins. Au bout de six semaines, 15 poussins sont morts de maladie. Les poulets restants pèsent en moyenne $1{,}8\\text{ kg}$ chacun et sont vendus $3\\,000\\text{ F}$ la pièce (valeurs simplifiées, données à titre d'exercice).\n1) Combien de poulets sont vendus ?\n2) Calculer le pourcentage de poussins morts.\n3) Calculer la masse totale de viande produite.\n4) Calculer la recette de la vente.\n5) Cite deux mesures qui permettent de réduire la mortalité dans un poulailler.",
+      "titre": "Jachère et rotation",
+      "enonce": "Explique pourquoi un paysan alterne mil et arachide sur la même parcelle et pourquoi il laisse parfois une partie de sa terre en jachère.",
       "corrige_etapes": [
-        "1) $200 - 15 = 185$ poulets sont vendus.",
-        "2) $\\frac{15}{200} \\times 100 = 7{,}5\\ \\%$ des poussins sont morts.",
-        "3) $185 \\times 1{,}8 = 333\\text{ kg}$ de viande.",
-        "4) $185 \\times 3\\,000 = 555\\,000\\text{ F}$.",
-        "5) Vacciner les poussins et garder le poulailler propre (eau propre, litière changée) ; on peut aussi bien les nourrir et les protéger de la chaleur et des prédateurs."
+        "L’arachide s’associe à des bactéries qui captent l’azote de l’air et enrichissent le sol ; le mil qui suit profite de cet azote.",
+        "Alterner les cultures évite d’épuiser toujours les mêmes sels minéraux et limite les maladies propres à chaque plante.",
+        "La jachère laisse la terre au repos : l’herbe repousse, l’humus se reconstitue et le sol retrouve sa fertilité."
       ],
       "necessite_schema": false,
       "description_schema": ""
     },
     {
       "numero": 6,
-      "type": "Approfondissement",
-      "titre": "Deux troupeaux près de Dahra : lait et revenus",
-      "enonce": "À Dahra, dans la région de Louga, deux éleveurs possèdent chacun $10$ vaches. Le premier élève des vaches de race locale, nourries au pâturage, qui donnent en moyenne $3$ litres de lait par jour. Le second a des vaches de race améliorée, mieux nourries et soignées par un vétérinaire, qui donnent $12$ litres par jour. Le lait est vendu $400$ FCFA le litre (valeurs choisies pour l'exercice).\n1) Calcule la quantité de lait produite chaque jour par chaque troupeau.\n2) Calcule la recette journalière de chaque éleveur.\n3) De combien de FCFA la recette du second est-elle supérieure à celle du premier ?\n4) Cite trois façons d'améliorer la production de lait d'un troupeau.",
+      "type": "Sujet_Examen",
+      "titre": "Un élevage à améliorer",
+      "enonce": "Sujet : un éleveur du Ferlo possède des vaches maigres qui donnent peu de lait en saison sèche. a) Propose quatre améliorations à apporter. b) Quel risque présente un troupeau trop nombreux sur une même terre ? c) Pourquoi vaccine-t-on les animaux ?",
       "corrige_etapes": [
-        "1) Premier troupeau : $10 \\times 3 = 30\\text{ L}$. Second troupeau : $10 \\times 12 = 120\\text{ L}$.",
-        "2) Premier : $30 \\times 400 = 12\\,000\\text{ FCFA}$. Second : $120 \\times 400 = 48\\,000\\text{ FCFA}$.",
-        "3) $48\\,000 - 12\\,000 = 36\\,000\\text{ FCFA}$ de plus par jour.",
-        "4) Choisir ou croiser des races plus productives, mieux nourrir les vaches (fourrage, compléments, eau à volonté), les soigner et les vacciner, bien traire et garder le lait propre.",
-        "Conclusion : le choix de la race, l'alimentation et les soins améliorent la production animale."
+        "a) Fournir de l’eau et un abri, donner un complément alimentaire équilibré (paille, tourteau d’arachide), vacciner et soigner les animaux, choisir de meilleurs reproducteurs.",
+        "b) Le surpâturage : l’herbe est détruite, le sol est nu et fragile, l’érosion s’installe et les pâturages disparaissent.",
+        "c) Le vaccin protège les animaux contre des maladies graves, ce qui évite les pertes et améliore la production de lait et de viande."
       ],
-      "necessite_schema": false
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [
     {
-      "question": "Qu'est-ce que l'embouche ?",
+      "question": "Le rendement se calcule avec :",
       "options": [
-        "Une technique de culture maraîchage",
-        "Le fait de mettre les animaux dans un enclos pour les engraisser",
-        "Une méthode de fertilisation des sols",
-        "L'arrosage automatique des plantes"
+        "production divisée par surface",
+        "surface divisée par production",
+        "production plus surface",
+        "surface moins production"
       ],
-      "correctIndex": 1,
-      "explanation": "L'embouche consiste à parquer les animaux dans un enclos et à leur fournir une alimentation riche pour les engraisser rapidement."
+      "correctIndex": 0,
+      "explanation": "R = P / S."
     },
     {
-      "question": "Quel est le rôle principal d'un produit phytosanitaire ?",
+      "question": "Un rendement s’exprime en :",
       "options": [
-        "Nourrir les animaux d'élevage",
-        "Protéger les espèces végétales cultivées contre les ravageurs",
-        "Augmenter directement la production de lait",
-        "Favoriser la reproduction des volailles"
+        "kg par hectare",
+        "kg par litre",
+        "litres par seconde",
+        "mètres"
       ],
-      "correctIndex": 1,
-      "explanation": "Les produits phytosanitaires sont destinés à protéger les cultures contre les parasites et les maladies."
+      "correctIndex": 0,
+      "explanation": "On rapporte la masse à la surface."
     },
     {
-      "question": "Que désigne la jachère en agriculture ?",
+      "question": "Un engrais organique est :",
       "options": [
-        "L'utilisation intensive d'engrais chimiques",
-        "L'arrosage des cultures en période de sécheresse",
-        "Le fait de laisser le sol se reposer pour qu'il s'enrichisse",
-        "Le labourage profond du champ"
+        "le fumier",
+        "le NPK",
+        "le sable",
+        "l’eau"
       ],
-      "correctIndex": 2,
-      "explanation": "La jachère est une période de repos accordée au sol pour restaurer sa fertilité naturelle."
+      "correctIndex": 0,
+      "explanation": "Le fumier vient de matière vivante."
     },
     {
-      "question": "Qu'appelle-t-on insémination artificielle ?",
+      "question": "Le NPK contient :",
       "options": [
-        "L'union naturelle de deux animaux",
-        "L'introduction artificielle de sperme dans l'appareil reproducteur de la femelle",
-        "La vaccination des animaux contre la peste",
-        "Le croisement de deux espèces différentes"
+        "azote, phosphore, potassium",
+        "sel, sucre, eau",
+        "fer, cuivre, zinc",
+        "carbone, oxygène, hydrogène"
       ],
-      "correctIndex": 1,
-      "explanation": "L'insémination artificielle consiste à introduire le sperme d'un mâle sélectionné dans l'appareil reproducteur de la femelle."
+      "correctIndex": 0,
+      "explanation": "N, P et K sont les trois éléments principaux."
     },
     {
-      "question": "Comment mesure-t-on généralement le rendement d'une culture végétale ?",
+      "question": "La jachère consiste à :",
       "options": [
-        "En litres de lait par an",
-        "En nombre d'œufs pondus par semaine",
-        "En tonnes de produit récolté à l'hectare",
-        "En grammes par jour"
+        "laisser une terre au repos",
+        "brûler la terre",
+        "planter des arbres seulement",
+        "arroser sans arrêt"
       ],
-      "correctIndex": 2,
-      "explanation": "Le rendement agricole s'exprime par la quantité de matière récoltée par unité de surface, par exemple en tonnes par hectare."
+      "correctIndex": 0,
+      "explanation": "Le sol retrouve sa fertilité."
     },
     {
-      "question": "Quel est l'intérêt de la lutte biologique ?",
+      "question": "L’arachide enrichit le sol en :",
       "options": [
-        "Polluer l'environnement",
-        "Utiliser des organismes vivants pour éliminer les ravageurs sans produits chimiques",
-        "Accélérer la croissance des plantes par la lumière",
-        "Remplacer l'eau par des engrais"
+        "azote",
+        "sable",
+        "argile",
+        "calcaire"
       ],
-      "correctIndex": 1,
-      "explanation": "La lutte biologique utilise des prédateurs naturels pour réguler les populations de ravageurs de manière écologique."
+      "correctIndex": 0,
+      "explanation": "Grâce aux bactéries de ses racines."
+    },
+    {
+      "question": "La transhumance est :",
+      "options": [
+        "le déplacement des troupeaux à la recherche d’eau et d’herbe",
+        "une maladie",
+        "une technique d’irrigation",
+        "un engrais"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle caractérise l’élevage extensif."
+    },
+    {
+      "question": "Un avantage de l’élevage moderne :",
+      "options": [
+        "soins vétérinaires et alimentation équilibrée",
+        "aucun coût",
+        "aucune eau nécessaire",
+        "aucune surveillance"
+      ],
+      "correctIndex": 0,
+      "explanation": "Meilleure santé et production."
+    },
+    {
+      "question": "Le surpâturage provoque :",
+      "options": [
+        "la destruction de l’herbe et du sol",
+        "plus d’herbe",
+        "plus de pluie",
+        "moins de soleil"
+      ],
+      "correctIndex": 0,
+      "explanation": "Trop d’animaux abîment le pâturage."
+    },
+    {
+      "question": "Un excès d’engrais chimiques :",
+      "options": [
+        "pollue la nappe d’eau",
+        "améliore toujours la récolte",
+        "supprime la pluie",
+        "rend le sol meuble"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’excès est polluant."
+    },
+    {
+      "question": "La pisciculture est l’élevage :",
+      "options": [
+        "de poissons",
+        "de poules",
+        "de moutons",
+        "de vaches"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle élève des poissons comme les tilapias."
     }
   ],
   "fiche_memo": [
-    "La production de matière animale englobe la croissance corporelle et la production de denrées (lait, œufs, viande).",
-    "L'élevage moderne optimise les rendements grâce à la sélection, l'alimentation contrôlée et les soins vétérinaires.",
-    "L'insémination artificielle permet d'améliorer la race animale de manière ciblée.",
-    "L'embouche est une technique d'engraissement en enclos pour une meilleure rentabilité de la viande.",
-    "L'agriculture moderne améliore les rendements végétaux (tonnes/hectare) grâce aux engrais et aux soins phytosanitaires.",
-    "La jachère permet au sol agricole de se régénérer et de s'enrichir naturellement en humus.",
-    "La lutte biologique protège les cultures en préservant l'équilibre de l'environnement."
+    "Rendement R = P / S en kilogrammes par hectare.",
+    "Techniques : semences sélectionnées, engrais, irrigation, jachère, rotation des cultures.",
+    "Engrais organiques : fumier, compost ; minéraux : NPK (azote, phosphore, potassium).",
+    "Élevage moderne : abri, alimentation équilibrée, vaccins, races sélectionnées.",
+    "Élevage traditionnel : transhumance, faibles coûts, faible production par animal.",
+    "Produire durablement : doses d’engrais mesurées, pas de surpâturage."
   ],
   "lexique": [
     {
-      "terme": "Embouche",
-      "definition": "Technique d'élevage consistant à engraisser les animaux dans un enclos avec une alimentation riche."
+      "terme": "Rendement",
+      "definition": "Quantité récoltée par unité de surface cultivée."
     },
     {
-      "terme": "Insémination artificielle",
-      "definition": "Introduction du sperme d'un mâle reproducteur dans l'appareil reproducteur d'une femelle sans accouplement direct."
+      "terme": "Engrais",
+      "definition": "Produit qui apporte des sels minéraux au sol."
+    },
+    {
+      "terme": "Irrigation",
+      "definition": "Apport d’eau aux cultures."
     },
     {
       "terme": "Jachère",
-      "definition": "Pratique agricole consistant à laisser un terrain en repos temporaire pour restaurer sa fertilité."
+      "definition": "Terre laissée au repos pour retrouver sa fertilité."
     },
     {
-      "terme": "Produit phytosanitaire",
-      "definition": "Substance utilisée pour soigner ou protéger les végétaux contre les parasites et les maladies."
+      "terme": "Rotation",
+      "definition": "Alternance de cultures sur une même parcelle."
     },
     {
-      "terme": "Lutte biologique",
-      "definition": "Méthode de protection des cultures utilisant des ennemis naturels des ravageurs."
+      "terme": "Transhumance",
+      "definition": "Déplacement saisonnier des troupeaux à la recherche d’eau et d’herbe."
     },
     {
-      "terme": "Rendement",
-      "definition": "Quantité de production agricole ou animale obtenue par unité de surface ou de temps."
+      "terme": "Surpâturage",
+      "definition": "Trop d’animaux sur un pâturage, qui détruit l’herbe."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que le rendement ?",
+      "back": "La quantité récoltée par hectare cultivé."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que la jachère ?",
+      "back": "Une terre laissée au repos pour retrouver sa fertilité."
+    },
+    {
+      "tag": "Liste",
+      "front": "Que contient un engrais NPK ?",
+      "back": "Azote, phosphore et potassium."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Pourquoi irriguer ?",
+      "back": "Pour apporter l’eau quand il ne pleut pas."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que la transhumance ?",
+      "back": "Le déplacement des troupeaux à la recherche d’eau et d’herbe."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Quel risque avec trop d’engrais chimiques ?",
+      "back": "Polluer la nappe d’eau et abîmer le sol."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
   },
-  "partie": "SCIENCES DE LA VIE",
-  "resume_court": "Étude des techniques modernes d'élevage et d'agriculture permettant d'améliorer la production de matière chez les animaux et les végétaux."
+  "partie": "Partie 2 : Thème 2, La production d’aliments",
+  "resume_court": "Calculer un rendement agricole, expliquer le rôle des semences sélectionnées, des engrais, de l’irrigation, de la jachère et de la rotation, comparer élevage traditionnel et élevage moderne au Sénégal et connaître les précautions pour protéger le sol et l’eau.",
+  "schemas": [
+    {
+      "id": "6s-05-production",
+      "titre": "Schéma : techniques pour améliorer cultures et élevage",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des moyens d’améliorer la production d’aliments : pour les cultures (semences sélectionnées, engrais, irrigation, jachère et rotation) et pour l’élevage (alimentation, soins vétérinaires, sélection des races), avec la formule du rendement égal production divisée par surface\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Produire plus et mieux, sans abîmer le milieu</text>\n  <rect x=\"20\" y=\"40\" width=\"330\" height=\"150\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"185\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Cultures</text>\n  <text x=\"185\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Semences sélectionnées</text><text x=\"185\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Engrais : fumier, compost, NPK</text><text x=\"185\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Irrigation en saison sèche</text><text x=\"185\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Jachère et rotation mil - arachide</text><text x=\"185\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">Lutte contre les ravageurs</text>\n  <rect x=\"370\" y=\"40\" width=\"330\" height=\"150\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"535\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Élevage</text>\n  <text x=\"535\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Abri propre et eau</text><text x=\"535\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Alimentation équilibrée</text><text x=\"535\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Vaccins et soins vétérinaires</text><text x=\"535\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Races sélectionnées (Gobra, Ladoum)</text><text x=\"535\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">Éviter le surpâturage</text>\n  <rect x=\"20\" y=\"210\" width=\"680\" height=\"80\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"234\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Rendement = production divisée par surface</text><text x=\"360\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Exemple : 1 400 kg d’arachides sur 1 hectare donnent 1 400 kg par hectare</text><text x=\"360\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">Trop d’engrais chimiques pollue la nappe d’eau et abîme le sol</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Les cultures s’améliorent par les semences, les engrais, l’irrigation, la jachère et la rotation."
+        },
+        {
+          "num": 2,
+          "label": "L’élevage s’améliore par l’alimentation, les soins et la sélection des races."
+        },
+        {
+          "num": 3,
+          "label": "Le rendement est le rapport de la production à la surface cultivée."
+        }
+      ]
+    }
+  ]
 }

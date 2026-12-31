@@ -4,274 +4,521 @@
   "serie": "Tronc Commun",
   "matiere": "svt",
   "numero_chapitre": 6,
-  "titre_chapitre": "Déplacement chez les animaux : Adaptation aux déplacements en milieu terrestre, aérien et aquatique",
-  "duree_heures": 4,
+  "titre_chapitre": "Déplacement chez les animaux : adaptation aux déplacements en milieu terrestre, aérien et aquatique",
+  "duree_heures": 8,
   "objectifs_pedagogiques": [
-    "Identifier pour chaque type de milieu les modes de déplacements à partir d'observation du réel ou de documents.",
-    "Décrire pour chaque milieu un mode de déplacement, à partir d'observation du réel ou de documents.",
-    "Décrire l'organisation du membre locomoteur pour chaque mode de déplacement.",
-    "Réaliser un schéma fonctionnel du membre locomoteur.",
-    "Relier l'organisation des organes locomoteurs et le mode de déplacement des animaux.",
-    "Déduire le type d'adaptation de l'organisation de l'appareil locomoteur.",
-    "Comparer les membres et la forme des animaux ayant des modes de déplacement différents pour ressortir le type d'adaptation."
+    "Décrire les déplacements en milieu terrestre, aquatique et aérien.",
+    "Relier la forme des organes locomoteurs au milieu de vie.",
+    "Expliquer le rôle des os, des articulations, des muscles et du système nerveux.",
+    "Expliquer le fonctionnement de deux muscles antagonistes."
   ],
   "prerequis": [
-    "Observation de l'environnement proche (faune terrestre, aérienne et aquatique).",
-    "Notion de diversité du vivant.",
-    "Premières notions sur les organes des sens et la motricité."
+    "Connaître les classes d’animaux.",
+    "Savoir distinguer les milieux de vie."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel caractère aide un poisson à nager ?",
+      "options": [
+        "un corps fuselé et des nageoires",
+        "des sabots",
+        "des plumes",
+        "des poils"
+      ],
+      "correctIndex": 0,
+      "explanation": "La forme fuselée réduit la résistance de l’eau."
+    },
+    {
+      "question": "Quel organe relie deux os et permet le mouvement ?",
+      "options": [
+        "une articulation",
+        "une feuille",
+        "une écaille",
+        "un poil"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’articulation est la zone de jonction entre deux os."
+    },
+    {
+      "question": "Que fait un muscle qui se contracte ?",
+      "options": [
+        "il se raccourcit et durcit",
+        "il s’allonge",
+        "il disparaît",
+        "il pousse l’os"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un muscle ne peut que tirer."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Adaptation aux déplacements en milieu terrestre",
-      "explication_complete": [
-        "Le milieu terrestre présente des caractéristiques physiques particulières : la gravité y est exercée pleinement et les animaux doivent trouver des appuis solides sur le sol pour se mouvoir. Les principaux modes de déplacement observés dans ce milieu sont la marche, la course, le saut et la reptation.",
-        "Chez les animaux coureurs ou sauteurs, comme le lapin, la grenouille ou le cheval, les membres postérieurs sont particulièrement développés et dotés d'une musculature puissante permettant la propulsion. On distingue ainsi des phases clés lors du saut : la détente, la suspension, puis la réception qui amortit le choc grâce aux membres antérieurs et postérieurs.",
-        "La morphologie des membres s'accorde rigoureusement avec la nature du sol et la vitesse recherchée. Par exemple, la structure osseuse et musculaire du membre postérieur du lapin ou du criquet montre une organisation en levier favorisant une détente fulgurante."
+      "titre": "Se déplacer dans différents milieux",
+      "introduction": [
+        "Pour trouver sa nourriture, fuir un danger ou retrouver un partenaire, un animal doit **se déplacer**. Un thiof nage dans l’océan, un pélican vole au-dessus du fleuve, une gazelle court dans la savane, un serpent rampe dans le sable. Chaque animal se déplace d’une façon adaptée au **milieu** où il vit. Au Sénégal, on peut le constater à Saint-Louis avec les pélicans, en Casamance avec les crocodiles et les tortues, ou à Dakar avec les pêcheurs qui pêchent le thiof au large."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Modes de déplacement terrestre",
-          "contenu": "La marche et la course impliquent des appuis continus ou alternés sur le sol, tandis que le saut combine une phase d'impulsion, une phase aérienne (suspension) et une phase de réception.",
-          "conclusion": "L'appareil locomoteur est directement adapté au type de support et à la vitesse."
+          "numero": "1.1",
+          "titre": "Les modes de déplacement",
+          "contenu": [
+            "En **milieu terrestre**, le sol offre un appui solide. Les animaux **marchent** (la vache), **courent** (le cheval, la gazelle), **sautent** (la grenouille, le criquet) ou **rampent** (le serpent) : on appelle ce dernier mode la **reptation**. En **milieu aquatique**, l’eau oppose une résistance et soutient le corps : les animaux **nagent** (le poisson, le dauphin, le canard). En **milieu aérien**, l’air offre peu d’appui : les animaux **volent** (l’oiseau, la chauve-souris, l’insecte), soit en **battant des ailes**, soit en **planant** sans battre, comme l’aigle qui profite des courants d’air chaud.",
+            "Certains animaux se déplacent dans plusieurs milieux. La grenouille saute sur la terre et nage dans l’eau. Le pélican marche sur le sol, nage sur le fleuve et vole dans les airs. La tortue marine nage dans l’océan et se traîne sur la plage pour pondre. Leur corps présente alors plusieurs adaptations.",
+            "Un animal n’a pas toujours besoin de pattes pour se déplacer : le **ver de terre** avance en allongeant et en raccourcissant son corps, l’**escargot** glisse sur un pied musculeux. Mais chez les vertébrés, le déplacement repose toujours sur le **squelette** et les **muscles**."
+          ],
+          "tableau": {
+            "titre": "Déplacements et milieux",
+            "headers": [
+              "Milieu",
+              "Modes de déplacement",
+              "Exemples"
+            ],
+            "rows": [
+              [
+                "Terrestre",
+                "marche, course, saut, reptation",
+                "vache, cheval, grenouille, serpent"
+              ],
+              [
+                "Aquatique",
+                "nage",
+                "thiof, dauphin, canard"
+              ],
+              [
+                "Aérien",
+                "vol battu, vol plané",
+                "aigle, pélican, chauve-souris"
+              ]
+            ]
+          }
         },
         {
-          "type": "METHODE",
-          "titre": "Analyser une séquence de saut",
-          "contenu": "Pour ordonner les phases d'un saut à partir de documents iconographiques, il faut repérer la position des membres par rapport au sol : l'impulsion correspond à la flexion maximale des pattes arrière sur le sol, la suspension montre le corps dans les airs sans aucun contact, et la réception montre le premier contact des pattes avant ou de toutes les pattes avec le sol."
+          "numero": "1.2",
+          "titre": "Des organes adaptés au milieu",
+          "contenu": [
+            "L’**adaptation** est la correspondance entre la **forme** d’un organe et le **milieu** de vie de l’animal. Le **poisson**, comme le thiof, a un **corps fuselé** (allongé, pointu aux deux extrémités) qui glisse dans l’eau avec peu de résistance, des **nageoires** pour se diriger et une **queue** puissante qui le propulse. Le **pélican** et le canard ont des **pattes palmées** (doigts reliés par une membrane) qui servent de rames.",
+            "Chez les **oiseaux**, le vol est favorisé par des **ailes** larges, des **plumes** légères mais solides, des **os creux et légers** et de puissants muscles pour battre les ailes. La **chauve-souris**, un mammifère, vole avec une membrane de peau tendue entre ses doigts. En **milieu terrestre**, la gazelle et le cheval ont de **longues pattes** terminées par un **sabot** qui permet de courir vite ; la grenouille et le criquet ont des **pattes postérieures** longues et musclées repliées en Z qui se détendent comme un ressort ; le serpent a un **corps allongé et souple**, sans pattes, couvert d’écailles qui accrochent le sol.",
+            "Pour comprendre une adaptation, on pose toujours deux questions : **quel est le milieu de vie ?** et **à quoi sert cet organe dans ce milieu ?** La forme explique la fonction : un corps fuselé est utile dans l’eau, un os creux est utile dans l’air."
+          ],
+          "attention": "Méthode et pièges fréquents : ne dis pas « l’animal a des nageoires parce qu’il veut nager ». L’adaptation est le résultat d’une longue évolution : les animaux qui avaient des organes bien adaptés survivaient mieux. Et ne classe pas un animal d’après son déplacement seul : la chauve-souris vole sans être un oiseau, le dauphin nage sans être un poisson.",
+          "tableau": {
+            "titre": "Adaptations observées",
+            "headers": [
+              "Animal",
+              "Milieu",
+              "Adaptation"
+            ],
+            "rows": [
+              [
+                "Thiof",
+                "eau",
+                "corps fuselé, nageoires"
+              ],
+              [
+                "Pélican",
+                "air et eau",
+                "ailes larges, pattes palmées"
+              ],
+              [
+                "Cheval, gazelle",
+                "terre",
+                "longues pattes, sabots pour courir"
+              ],
+              [
+                "Grenouille",
+                "terre et eau",
+                "pattes arrière longues, doigts palmés"
+              ],
+              [
+                "Serpent",
+                "terre",
+                "corps allongé, reptation"
+              ],
+              [
+                "Chauve-souris",
+                "air",
+                "membrane de peau entre les doigts"
+              ]
+            ]
+          }
         }
       ],
-      "formules": []
+      "schema_ids": [
+        "6s-06-deplacement"
+      ]
     },
     {
-      "titre": "2. Adaptation aux déplacements en milieu aérien",
-      "explication_complete": [
-        "Le milieu aérien est caractérisé par la faible densité de l'air, ce qui impose aux animaux volants (oiseaux, chauves-souris, insectes) de développer des structures morphologiques capables de les porter et de les propulser.",
-        "La forme aérodynamique du corps et la présence d'ailes (qui sont des membres antérieurs modifiés chez les vertébrés ou des expansions cutanées chez les insectes) sont des critères fondamentaux. L'envol, le vol battu ou plané, et l'atterrissage constituent les différentes phases de la locomotion aérienne.",
-        "L'efficacité du vol dépend de paramètres précis tels que la surface des ailes, la masse corporelle et la fréquence des battements d'ailes. Un insecte lourd ou doté d'une surface alaire spécifique présente une vitesse et un nombre de battements adaptés pour vaincre la pesanteur."
+      "titre": "Comment le mouvement est produit",
+      "introduction": [
+        "Un déplacement n’est pas dû au hasard : il met en jeu plusieurs organes qui travaillent ensemble. Pour comprendre, observons le mouvement le plus simple, celui du bras qui se plie."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "ATTENTION",
-          "titre": "Confusion entre organes du vol",
-          "contenu": "Ne pas confondre l'aile d'un oiseau (membre antérieur transformé avec des plumes), l'patagium de la chauves-souris (membrane de peau tendue entre les doigts) et l'aile d'un insecte (expansion cutanée rigide). Malgré leurs structures anatomiques différentes, elles remplissent toutes la même fonction de vol."
+          "numero": "2.1",
+          "titre": "Os, articulations, muscles et nerfs",
+          "contenu": [
+            "Le **squelette** est formé d’**os** durs qui soutiennent le corps et protègent certains organes : le crâne protège le cerveau, la cage thoracique le cœur et les poumons. Deux os sont reliés par une **articulation**, zone où ils peuvent bouger l’un par rapport à l’autre, comme les deux parties d’une charnière : le coude, le genou, l’épaule. Les os sont rattachés les uns aux autres par des **ligaments**.",
+            "Les **muscles** sont attachés aux os par des **tendons**. Quand un muscle se **contracte**, il se **raccourcit**, **durcit** et **gonfle**, et il **tire** sur l’os par son tendon ; l’os pivote alors autour de l’articulation. Les muscles se contractent sous les ordres du **système nerveux** : le **cerveau** envoie un message par des **nerfs** jusqu’au muscle, qui réagit. Chez l’être humain, on sent le muscle de son bras durcir lorsqu’on soulève un cartable.",
+            "Un muscle ne peut que **tirer** : il ne peut jamais pousser un os. Pour plier puis tendre un membre, il faut donc **deux muscles opposés**, appelés **muscles antagonistes**. Au bras, quand le **biceps** (devant) se contracte, il plie le bras et le **triceps** (derrière) se relâche ; quand le triceps se contracte, il tend le bras et le biceps se relâche."
+          ],
+          "attention": "Méthode et pièges fréquents : un muscle ne « pousse » jamais un os, il ne peut que tirer en se contractant. C’est pourquoi il faut toujours deux muscles opposés pour plier puis tendre un membre. Ne confonds pas non plus le tendon (qui attache le muscle à l’os) et le ligament (qui attache deux os entre eux).",
+          "tableau": {
+            "titre": "Les organes du mouvement",
+            "headers": [
+              "Organe",
+              "Rôle",
+              "Exemple"
+            ],
+            "rows": [
+              [
+                "Os",
+                "soutien et protection",
+                "humérus, crâne"
+              ],
+              [
+                "Articulation",
+                "mobilité entre deux os",
+                "coude, genou"
+              ],
+              [
+                "Muscle",
+                "se contracte et tire sur l’os",
+                "biceps, triceps"
+              ],
+              [
+                "Tendon",
+                "attache le muscle à l’os",
+                "tendon d’Achille"
+              ],
+              [
+                "Nerf et cerveau",
+                "commandent la contraction",
+                "message nerveux"
+              ]
+            ]
+          },
+          "exemples_resolus": [
+            {
+              "titre": "Plier le bras pour soulever un cartable",
+              "enonce": "Explique comment le bras se plie quand on soulève un cartable, en nommant les organes qui interviennent.",
+              "etapes": [
+                "Le cerveau envoie un message nerveux par les nerfs jusqu’au biceps.",
+                "Le biceps se contracte : il se raccourcit, durcit et tire sur l’os de l’avant-bras par son tendon, alors que le triceps se relâche.",
+                "L’avant-bras pivote autour de l’articulation du coude et le bras se plie."
+              ],
+              "conclusion": "Le bras se plie grâce à la contraction du biceps, commandée par le système nerveux, et au pivot du coude."
+            }
+          ]
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Comparaison de la vitesse de vol chez les insectes",
-          "contenu": "L'Aeschne (une libellule) possède une vitesse de vol élevée (30 km/h) pour une masse de 540 mg et 25 battements par seconde, tandis que le papillon de l'oranger vole à 10 km/h avec 10 battements par seconde. La puissance musculaire et la morphologie alaire expliquent ces performances variées."
+          "numero": "2.2",
+          "titre": "Observer et prendre soin de son corps",
+          "contenu": [
+            "On peut observer le rôle des muscles sans matériel. Place ta main sous une table et pousse vers le haut : tu sens ton biceps durcir. Mesure la circonférence de ton bras avec un mètre ruban, au repos puis contracté : elle augmente, car le muscle se raccourcit et gonfle. Cette observation montre qu’un muscle change de forme quand il travaille.",
+            "Pour garder des os et des muscles solides, les élèves de Dakar comme ceux de Kaolack doivent avoir une **alimentation équilibrée** (le lait, le poisson et les légumineuses apportent du calcium et des protéines), pratiquer une **activité physique régulière** (course, football, lutte) et **dormir suffisamment**. Il faut aussi porter correctement son cartable, avec les deux bretelles, pour protéger la colonne vertébrale."
+          ]
         }
-      ],
-      "formules": []
-    },
-    {
-      "titre": "3. Adaptation aux déplacements en milieu aquatique et convergence évolutive",
-      "explication_complete": [
-        "Le milieu aquatique offre une poussée d'Archimède qui facilite la flottaison, mais l'eau présente une résistance importante à l'avancement. Pour se déplacer efficacement dans l'eau (nage), les animaux aquatiques ou amphibies présentent un corps hydrodynamique, fusiforme, qui réduit les frottements.",
-        "Les organes locomoteurs spécialisés sont les nageoires chez les poissons, ou les pattes palmées chez les canards et les grenouilles. Ces surfaces d'appui élargies augmentent la poussée dans l'eau.",
-        "Le phénomène d'adaptation convergente se manifeste lorsque des animaux appartenant à des groupes zoologiques très différents développent des structures morphologiques similaires (comme des formes fusiformes ou des membranes interdigitales) parce qu'ils vivent dans le même milieu et partagent le même mode de déplacement."
-      ],
-      "encadres": [
-        {
-          "type": "REGLE",
-          "titre": "L'hydrodynamisme",
-          "contenu": "Le corps hydrodynamique est effilé à l'avant et à l'arrière, ce qui permet de fendre l'eau facilement et de limiter les turbulences.",
-          "conclusion": "C'est une caractéristique commune à la grande majorité des animaux nageurs."
-        },
-        {
-          "type": "METHODE",
-          "titre": "Caractériser l'adaptation convergente",
-          "contenu": "Pour identifier une adaptation convergente, il faut comparer des espèces éloignées (par exemple un oiseau comme le canard et un amphibien comme la grenouille) et observer qu'ils possèdent des organes analogues (pattes palmées) pour répondre à une même contrainte du milieu aquatique."
-        }
-      ],
-      "formules": []
+      ]
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Reconnaissance des modes de déplacement terrestre",
-      "enonce": "Associe chaque animal de la liste suivante à son mode de déplacement principal en milieu terrestre : Crocodile, Kangourou, Vache, Serpent, Grenouille.",
+      "titre": "Associer animal et adaptation",
+      "enonce": "Associe chaque animal à son adaptation et à son milieu : thiof, pélican, cheval, serpent.",
       "corrige_etapes": [
-        "1. Le crocodile se déplace principalement en rampant sur le sol.",
-        "2. Le kangourou se déplace par le saut grâce à ses puissants membres postérieurs.",
-        "3. La vache se déplace par la marche et la course.",
-        "4. Le serpent se déplace par la reptation.",
-        "5. La grenouille se déplace principalement par le saut sur terre."
+        "Thiof : corps fuselé et nageoires, milieu aquatique ; pélican : ailes larges et pattes palmées, il vole et nage.",
+        "Cheval : longues pattes terminées par un sabot, milieu terrestre, course ; serpent : corps allongé et souple, sans pattes, reptation.",
+        "Chaque adaptation correspond à la fonction : nager, voler, courir ou ramper."
       ],
-      "necessite_schema": false
+      "necessite_schema": false,
+      "description_schema": ""
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Les phases du saut de la grenouille",
-      "enonce": "Décris les différentes étapes du saut d'une grenouille et explique le rôle des membres postérieurs.",
+      "titre": "Modes de déplacement",
+      "enonce": "Donne le mode de déplacement de chaque animal : grenouille sur la terre, canard sur le fleuve, aigle dans le ciel, serpent dans le sable.",
       "corrige_etapes": [
-        "Étape 1 : La phase de préparation ou flexion, où les membres postérieurs sont repliés en Z sous le corps.",
-        "Étape 2 : La phase d'impulsion ou de poussée, caractérisée par la détente brusque et puissante des membres postérieurs qui propulsent le corps vers l'avant et le haut.",
-        "Étape 3 : La phase de suspension, où le corps se trouve entièrement dans les airs sans contact avec le sol.",
-        "Étape 4 : La phase de réception, assurée par les membres antérieurs et postérieurs qui amortissent le choc."
+        "Grenouille sur la terre : elle saute grâce à ses longues pattes arrière ; canard sur le fleuve : il nage avec ses pattes palmées.",
+        "Aigle dans le ciel : il vole et plane en profitant des courants d’air ; serpent dans le sable : il rampe, c’est la reptation.",
+        "On associe chaque animal à un milieu : terre, eau, air."
       ],
-      "necessite_schema": true,
-      "description_schema": "Schéma séquentiel montrant une grenouille en position de repos/flexion, puis en extension maximale lors du saut, en phase aérienne et enfin à la réception."
+      "necessite_schema": false,
+      "description_schema": ""
     },
     {
       "numero": 3,
-      "type": "Approfondissement",
-      "titre": "Comparaison de la musculature des sauteurs",
-      "enonce": "Compare la forme et la musculature des membres postérieurs du lapin, de la grenouille et du criquet. Que peut-on en conclure ?",
+      "type": "Application",
+      "titre": "Nommer les organes",
+      "enonce": "Associe chaque organe à son rôle : os, articulation, muscle, tendon, nerf.",
       "corrige_etapes": [
-        "1. Observation : Chez ces trois animaux, le membre postérieur est nettement plus long que le membre antérieur et présente une organisation segmentée (cuisse, jambe, pied/partie distale) avec des muscles volumineux et puissants fixés sur les os.",
-        "2. Conclusion : Cette organisation anatomique similaire, retrouvée chez des espèces phylogénétiquement éloignées mais partageant le même mode de locomotion (le saut), illustre une adaptation remarquable de l'appareil locomoteur à la fonction de propulsion."
+        "Os : soutient le corps et protège ; articulation : permet le mouvement entre deux os, comme une charnière.",
+        "Muscle : se contracte et tire sur l’os ; tendon : attache le muscle à l’os.",
+        "Nerf : transmet l’ordre du cerveau au muscle pour qu’il se contracte."
       ],
-      "necessite_schema": true,
-      "description_schema": "Schéma comparatif montrant les pattes postérieures d'un lapin, d'une grenouille et d'un criquet avec leurs masses musculaires et leurs segments osseux."
+      "necessite_schema": false,
+      "description_schema": ""
     },
     {
       "numero": 4,
       "type": "Approfondissement",
-      "titre": "Analyse des paramètres du vol chez les insectes",
-      "enonce": "À l'aide des notions sur le vol, explique pourquoi un insecte lourd comme l'Aeschne peut voler plus vite qu'un papillon malgré une surface alaire plus petite.",
+      "titre": "Plier et tendre le bras",
+      "enonce": "Explique ce qui se passe dans les muscles du bras quand on plie le bras puis quand on le tend.",
       "corrige_etapes": [
-        "1. Analyse des données : L'Aeschne a une vitesse de 30 km/h pour 25 battements d'ailes par seconde, tandis que le papillon de l'oranger a une vitesse de 10 km/h pour 10 battements par seconde.",
-        "2. Explication : La vitesse de vol ne dépend pas uniquement de la surface des ailes, mais surtout de la puissance de la musculature thoracique et de la fréquence des battements d'ailes. Une fréquence de battement élevée permet à l'Aeschne de générer une poussée et une vitesse supérieures."
+        "Pour plier le bras, le biceps se contracte et se raccourcit, il tire sur l’avant-bras ; le triceps se relâche.",
+        "Pour tendre le bras, le triceps se contracte et tire en arrière, le biceps se relâche.",
+        "Les deux muscles sont antagonistes : un muscle ne peut que tirer, il en faut donc deux pour des mouvements opposés."
       ],
-      "necessite_schema": false
+      "necessite_schema": false,
+      "description_schema": ""
     },
     {
       "numero": 5,
-      "type": "Sujet_Examen",
-      "titre": "Étude de l'adaptation convergente en milieu aquatique",
-      "enonce": "Le canard et la grenouille se déplacent tous deux dans l'eau grâce à des pattes palmées, alors que l'un est un oiseau et l'autre un amphibien. Explique ce phénomène biologique.",
+      "type": "Approfondissement",
+      "titre": "La grenouille, un animal polyvalent",
+      "enonce": "Pourquoi la grenouille peut-elle se déplacer à la fois sur terre et dans l’eau ? Cite deux caractères de son corps.",
       "corrige_etapes": [
-        "1. Identification du milieu et du mode de déplacement : Le canard et la grenouille évoluent en milieu aquatique et pratiquent la nage.",
-        "2. Analyse des caractères morphologiques visibles : Les deux animaux possèdent des membranes interdigitales (palmes) qui augmentent la surface d'appui dans l'eau.",
-        "3. Conclusion sur l'adaptation convergente : Bien qu'appartenant à des groupes zoologiques différents, ces animaux ont développé des structures analogues (les palmes) en réponse aux contraintes physiques identiques du milieu aquatique. C'est le phénomène d'adaptation convergente."
+        "Sur terre, ses longues pattes arrière musclées, repliées en Z, se détendent comme un ressort et lui permettent de sauter.",
+        "Dans l’eau, ses doigts palmés forment des rames efficaces et ses pattes arrière poussent comme des nageoires.",
+        "Son corps combine donc deux adaptations, ce qui lui permet de vivre dans deux milieux."
       ],
-      "necessite_schema": true,
-      "description_schema": "Schéma comparatif d'une patte de canard et d'une patte de grenouille mettant en évidence les membranes interdigitales."
+      "necessite_schema": false,
+      "description_schema": ""
     },
     {
       "numero": 6,
-      "type": "Approfondissement",
-      "titre": "Le thon et le dauphin au large de Saly",
-      "enonce": "Au large de Saly, sur la Petite-Côte, des pêcheurs voient un banc de thons et un dauphin qui nagent très vite. Le thon est un poisson ; le dauphin est un mammifère qui respire par des poumons et vient souvent à la surface. Tous deux ont un corps en forme de fuseau, une peau lisse et des nageoires. La queue du thon est verticale ; celle du dauphin est horizontale.\n1) Compare la forme du corps du thon et du dauphin. À quoi leur sert cette forme ?\n2) Ces deux animaux n'appartiennent pas au même groupe. Comment appelle-t-on ce phénomène de ressemblance entre animaux de groupes différents vivant dans le même milieu ?\n3) Quelle différence observes-tu dans leur manière de respirer ?\n4) Un dauphin nage à $36\\text{ km/h}$. Convertis cette vitesse en mètres par seconde puis calcule la distance parcourue en $30$ secondes.",
+      "type": "Sujet_Examen",
+      "titre": "Au parc du Djoudj",
+      "enonce": "Sujet : au parc du Djoudj, un élève observe un pélican qui vole, nage et marche au bord du fleuve. a) Pour chaque déplacement, cite un organe du pélican qui l’explique. b) Pourquoi les oiseaux ont-ils des os légers ? c) Explique comment le pélican bat des ailes en citant le rôle du système nerveux, des muscles et des articulations.",
       "corrige_etapes": [
-        "1) Les deux ont un corps fuselé (allongé, arrondi à l'avant, effilé à l'arrière). Cette forme réduit la résistance de l'eau et permet de nager vite avec moins d'effort.",
-        "2) C'est une adaptation convergente : des animaux de groupes différents ont des formes semblables parce qu'ils vivent dans le même milieu.",
-        "3) Le thon respire par des branchies dans l'eau, alors que le dauphin respire l'air avec des poumons et doit remonter à la surface.",
-        "4) $36\\text{ km/h} = \\dfrac{36\\,000}{3\\,600} = 10\\text{ m/s}$. En $30\\text{ s}$ : $10 \\times 30 = 300\\text{ m}$.",
-        "Conclusion : le milieu aquatique impose des adaptations au déplacement."
+        "a) Vol : ailes larges et plumes ; nage : pattes palmées qui servent de rames ; marche : pattes munies d’une articulation et de muscles.",
+        "b) Des os creux et légers diminuent la masse de l’oiseau, ce qui facilite le vol sans fatigue excessive.",
+        "c) Le cerveau envoie un message nerveux aux muscles des ailes, qui se contractent et tirent sur les os par les tendons ; les os pivotent autour des articulations, et les ailes battent grâce à l’alternance de muscles antagonistes."
       ],
-      "necessite_schema": false
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [
     {
-      "question": "Quel est le principal mode de déplacement d'un serpent en milieu terrestre ?",
+      "question": "Quel mode de déplacement caractérise le serpent ?",
       "options": [
-        "La marche",
-        "Le saut",
-        "La reptation",
-        "Le vol"
-      ],
-      "correctIndex": 2,
-      "explanation": "Le serpent se déplace en rampant sur le sol, ce qui correspond au mode de déplacement appelé reptation."
-    },
-    {
-      "question": "Comment qualifie-t-on la forme du corps d'un poisson favorisant son déplacement dans l'eau ?",
-      "options": [
-        "Hydrodynamique",
-        "Aérodynamique",
-        "Sphérique",
-        "Aplatita"
+        "la reptation",
+        "le vol",
+        "la nage",
+        "la marche"
       ],
       "correctIndex": 0,
-      "explanation": "Le corps des animaux aquatiques nageurs est hydrodynamique pour réduire la résistance de l'eau."
+      "explanation": "Il rampe, sans pattes."
     },
     {
-      "question": "Quelle est la structure anatomique qui caractérise l'adaptation au vol chez les oiseaux ?",
+      "question": "Un corps fuselé est utile :",
       "options": [
-        "Des nageoires",
-        "Des ailes munies de plumes",
-        "Des pattes palmées",
-        "Une carapace"
+        "dans l’eau",
+        "dans l’air seulement",
+        "sous terre",
+        "dans le désert"
       ],
-      "correctIndex": 1,
-      "explanation": "Les oiseaux possèdent des membres antérieurs transformés en ailes et recouverts de plumes adaptés au vol."
+      "correctIndex": 0,
+      "explanation": "Il réduit la résistance de l’eau."
     },
     {
-      "question": "Qu'appelle-t-on adaptation convergente ?",
+      "question": "Les pattes palmées servent à :",
       "options": [
-        "Le fait que des animaux différents vivent dans le même milieu sans se déplacer",
-        "Le développement de structures similaires chez des espèces différentes pour un même mode de déplacement",
-        "La perte des membres chez les animaux terrestres",
-        "Le passage du milieu aquatique au milieu aérien en un jour"
+        "nager",
+        "voler",
+        "courir vite",
+        "grimper"
       ],
-      "correctIndex": 1,
-      "explanation": "L'adaptation convergente désigne l'acquisition de caractères morphologiques analogues par des espèces différentes soumises aux mêmes contraintes environnementales."
+      "correctIndex": 0,
+      "explanation": "La membrane forme une rame."
     },
     {
-      "question": "Quelles sont les trois phases successives d'un saut chez un animal comme la grenouille ?",
+      "question": "Les os des oiseaux sont :",
       "options": [
-        "Marche, course, vol",
-        "Flexion, impulsion, suspension et réception",
-        "Immersion, flottaison, plongeon",
-        "Reptation, appui, chute"
+        "creux et légers",
+        "pleins et lourds",
+        "absents",
+        "mous"
       ],
-      "correctIndex": 1,
-      "explanation": "Le saut comprend la préparation (flexion), l'impulsion (poussée), la suspension (phase aérienne) et la réception."
+      "correctIndex": 0,
+      "explanation": "Ils facilitent le vol."
     },
     {
-      "question": "Quel organe assure la surface d'appui pour la nage chez le canard ?",
+      "question": "Un muscle qui se contracte :",
       "options": [
-        "La queue",
-        "Les palmes (membranes interdigitales)",
-        "Les antennes",
-        "Le bec"
+        "se raccourcit et durcit",
+        "s’allonge",
+        "pousse l’os",
+        "disparaît"
       ],
-      "correctIndex": 1,
-      "explanation": "Le canard possède des pattes palmées dont les membranes interdigitales agissent comme des pales dans l'eau."
+      "correctIndex": 0,
+      "explanation": "Il tire sur l’os."
+    },
+    {
+      "question": "Un tendon relie :",
+      "options": [
+        "un muscle à un os",
+        "deux os",
+        "deux muscles",
+        "un os à la peau"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il attache le muscle à l’os."
+    },
+    {
+      "question": "Une articulation permet :",
+      "options": [
+        "le mouvement entre deux os",
+        "la respiration",
+        "la digestion",
+        "la vue"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est la zone de jonction mobile."
+    },
+    {
+      "question": "Les muscles antagonistes :",
+      "options": [
+        "ont des actions opposées",
+        "font la même chose",
+        "ne servent à rien",
+        "sont dans le cerveau"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ex. biceps et triceps."
+    },
+    {
+      "question": "Quand le biceps se contracte, le triceps :",
+      "options": [
+        "se relâche",
+        "se contracte aussi",
+        "disparaît",
+        "durcit"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les deux sont antagonistes."
+    },
+    {
+      "question": "Qui donne l’ordre de se contracter au muscle ?",
+      "options": [
+        "le système nerveux",
+        "les os",
+        "la peau",
+        "les poumons"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le cerveau envoie un message par les nerfs."
+    },
+    {
+      "question": "La chauve-souris vole grâce à :",
+      "options": [
+        "une membrane de peau entre ses doigts",
+        "des plumes",
+        "des nageoires",
+        "des sabots"
+      ],
+      "correctIndex": 0,
+      "explanation": "C’est un mammifère volant."
     }
   ],
   "fiche_memo": [
-    "Les animaux se déplacent dans des milieux variés (terrestre, aérien, aquatique) grâce à des organes locomoteurs adaptés.",
-    "En milieu terrestre, les modes de déplacement incluent la marche, la course, le saut et la reptation.",
-    "Le saut repose sur des membres postérieurs puissants et se déroule en plusieurs phases : flexion, impulsion, suspension et réception.",
-    "Le milieu aérien exige un corps aérodynamique et des ailes pour vaincre la pesanteur et assurer la sustentation.",
-    "En milieu aquatique, les animaux présentent un corps hydrodynamique et des organes propulseurs comme les nageoires ou les palmes.",
-    "L'adaptation convergente se produit lorsque des espèces différentes développent des structures semblables pour répondre aux mêmes exigences de déplacement dans un même milieu."
+    "Déplacements : terrestre (marche, course, saut, reptation), aquatique (nage), aérien (vol battu, vol plané).",
+    "Adaptation : la forme des organes correspond au milieu de vie.",
+    "Poisson : corps fuselé et nageoires ; oiseau : ailes, plumes, os légers ; cheval : sabots.",
+    "Mouvement : nerf, muscle, tendon, os, articulation.",
+    "Un muscle se contracte (se raccourcit, durcit) et tire ; il ne peut pas pousser.",
+    "Muscles antagonistes : biceps et triceps ont des actions opposées."
   ],
   "lexique": [
     {
-      "terme": "Aérodynamique",
-      "definition": "Qualifie la forme d'un corps qui offre le moins de résistance possible au déplacement dans l'air."
-    },
-    {
-      "terme": "Hydrodynamique",
-      "definition": "Qualifie la forme effilée d'un corps qui réduit les frottements et facilite le déplacement dans l'eau."
-    },
-    {
-      "terme": "Adaptation convergente",
-      "definition": "Phénomène évolutif par lequel des espèces éloignées acquièrent des structures morphologiques similaires en raison d'un mode de vie ou d'un milieu identique."
+      "terme": "Adaptation",
+      "definition": "Caractère qui rend un être vivant efficace dans son milieu."
     },
     {
       "terme": "Reptation",
-      "definition": "Mode de déplacement terrestre caractérisé par le ramper du corps directement sur le sol, sans l'aide de membres développés."
+      "definition": "Déplacement d’un animal qui rampe."
     },
     {
-      "terme": "Membrane interdigitale",
-      "definition": "Repli de peau tendu entre les doigts, formant une palme utile pour la nage."
+      "terme": "Articulation",
+      "definition": "Zone de jonction mobile entre deux os."
     },
     {
-      "terme": "Suspension",
-      "definition": "Phase d'un mouvement (comme le saut ou le vol) durant laquelle le corps n'est en contact avec aucun support."
+      "terme": "Tendon",
+      "definition": "Cordon qui attache un muscle à un os."
+    },
+    {
+      "terme": "Muscle antagoniste",
+      "definition": "Muscle dont l’action est opposée à celle d’un autre."
+    },
+    {
+      "terme": "Fuselé",
+      "definition": "Allongé et pointu aux extrémités, qui glisse facilement."
+    },
+    {
+      "terme": "Contraction",
+      "definition": "Raccourcissement et durcissement d’un muscle."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’une adaptation ?",
+      "back": "Un caractère qui rend un être vivant efficace dans son milieu."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Que fait un muscle qui se contracte ?",
+      "back": "Il se raccourcit, durcit et tire sur l’os."
+    },
+    {
+      "tag": "Définition",
+      "front": "Que sont des muscles antagonistes ?",
+      "back": "Deux muscles dont les actions sont opposées."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’une articulation ?",
+      "back": "La zone de jonction mobile entre deux os."
+    },
+    {
+      "tag": "Liste",
+      "front": "Organes du mouvement ?",
+      "back": "Os, articulations, muscles, tendons, nerfs."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Pourquoi un corps fuselé ?",
+      "back": "Pour glisser dans l’eau avec peu de résistance."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
   },
-  "partie": "SCIENCES DE LA VIE",
-  "resume_court": "Étude des modes de déplacement des animaux en milieu terrestre, aérien et aquatique, et mise en évidence des adaptations morphologiques et de la convergence évolutive."
+  "partie": "Partie 3 : Thème 3, La fonction de relation : le déplacement",
+  "resume_court": "Décrire les modes de déplacement dans les milieux terrestre, aquatique et aérien, relier la forme des organes locomoteurs au milieu de vie (adaptation), puis expliquer le rôle des os, des articulations, des muscles antagonistes et du système nerveux dans le mouvement.",
+  "schemas": [
+    {
+      "id": "6s-06-deplacement",
+      "titre": "Schéma : mouvement, muscles antagonistes et adaptations",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma du mouvement : le système nerveux commande le muscle, le muscle se contracte et tire sur l’os par un tendon, l’os pivote autour de l’articulation ; le biceps et le triceps sont deux muscles antagonistes ; exemples d’adaptation au milieu terrestre, aquatique et aérien\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Comment un animal se déplace</text>\n  <rect x=\"20\" y=\"40\" width=\"150\" height=\"70\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"95\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Système nerveux</text><text x=\"95\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">cerveau, nerfs</text><text x=\"95\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">donne l’ordre</text>\n  <line x1=\"172\" y1=\"75\" x2=\"191\" y2=\"75\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"191,67 205,75 191,83\" fill=\"#0F172A\"/>\n  <rect x=\"207\" y=\"40\" width=\"150\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"282\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Muscle</text><text x=\"282\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">se contracte</text><text x=\"282\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">raccourcit et durcit</text>\n  <line x1=\"359\" y1=\"75\" x2=\"378\" y2=\"75\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"378,67 392,75 378,83\" fill=\"#0F172A\"/>\n  <rect x=\"394\" y=\"40\" width=\"150\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"469\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Os + articulation</text><text x=\"469\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">tirés par un tendon</text><text x=\"469\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">le membre pivote</text>\n  <rect x=\"560\" y=\"40\" width=\"140\" height=\"70\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"630\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Antagonistes</text><text x=\"630\" y=\"86\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">biceps contracté</text><text x=\"630\" y=\"100\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">triceps relâché</text>\n  <rect x=\"20\" y=\"135\" width=\"215\" height=\"110\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"127\" y=\"157\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Milieu terrestre</text><text x=\"127\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">marche, course, saut, reptation</text><text x=\"127\" y=\"198\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pattes musclées, sabots</text><text x=\"127\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">cheval, grenouille, serpent</text>\n  <rect x=\"252\" y=\"135\" width=\"215\" height=\"110\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"157\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Milieu aquatique</text><text x=\"360\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">nage</text><text x=\"360\" y=\"198\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">corps fuselé, nageoires</text><text x=\"360\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">thiof, pattes palmées du pélican</text>\n  <rect x=\"484\" y=\"135\" width=\"216\" height=\"110\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"592\" y=\"157\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Milieu aérien</text><text x=\"592\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">vol battu ou plané</text><text x=\"592\" y=\"198\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">ailes, plumes, os légers</text><text x=\"592\" y=\"218\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">aigle, pélican, chauve-souris</text>\n  <text x=\"360\" y=\"275\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Un muscle ne peut que tirer : il faut deux muscles opposés</text>\n  <text x=\"360\" y=\"300\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-style=\"italic\">Adaptation : la forme des organes convient au milieu de vie</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Le système nerveux commande le muscle, qui tire sur l’os par un tendon."
+        },
+        {
+          "num": 2,
+          "label": "Le biceps et le triceps sont deux muscles antagonistes."
+        },
+        {
+          "num": 3,
+          "label": "Les organes locomoteurs sont adaptés au milieu terrestre, aquatique ou aérien."
+        }
+      ]
+    }
+  ]
 }

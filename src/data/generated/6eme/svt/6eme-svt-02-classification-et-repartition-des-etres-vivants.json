@@ -7,213 +7,528 @@
   "titre_chapitre": "Classification et répartition des êtres vivants",
   "duree_heures": 4,
   "objectifs_pedagogiques": [
-    "Etablir une classification simple des végétaux à partir de critères à déterminer et de critères déterminés.",
-    "Etablir une classification simple des animaux à partir de critères à déterminer et de critères déterminés.",
-    "Etablir une relation entre la répartition des êtres vivants et les facteurs du milieu."
+    "Classer un animal dans son groupe à l’aide de critères observables.",
+    "Distinguer plantes à fleurs et plantes sans fleurs.",
+    "Utiliser une clé de détermination simple.",
+    "Expliquer comment l’eau, la lumière, la température et le sol influencent la répartition des êtres vivants."
   ],
   "prerequis": [
-    "Observation de l'environnement proche (cour de l'école, jardin, marigot).",
-    "Distinction entre le vivant et le non-vivant.",
-    "Vocabulaire élémentaire sur les animaux et les plantes."
+    "Distinguer vivant et non vivant.",
+    "Connaître la faune et la flore de son environnement."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel animal est un invertébré ?",
+      "options": [
+        "Le criquet",
+        "Le serpent",
+        "Le pigeon",
+        "Le thiof"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le criquet est un insecte : il n’a pas de colonne vertébrale."
+    },
+    {
+      "question": "La chauve-souris est :",
+      "options": [
+        "un mammifère",
+        "un oiseau",
+        "un reptile",
+        "un insecte"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle a des poils et allaite ses petits."
+    },
+    {
+      "question": "Quelle plante n’a pas de fleurs ?",
+      "options": [
+        "La fougère",
+        "Le manguier",
+        "L’arachide",
+        "Le mil"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les fougères et les mousses se reproduisent sans fleurs."
+    }
   ],
   "sections": [
     {
-      "titre": "I. La diversité des êtres vivants et les critères de classification",
-      "explication_complete": [
-        "Le monde vivant qui nous entoure au Sénégal est d'une immense variété. Pour s'y retrouver et étudier méthodiquement cette biodiversité, les scientifiques et les naturalistes utilisent des systèmes de classification. Classer un être vivant consiste à le regrouper avec d'autres en se basant sur des ressemblances morphologiques, anatomiques ou biologiques appelées critères.",
-        "Chez les animaux, l'un des critères fondamentaux de classification est la présence ou l'absence de squelette interne, plus particulièrement de la colonne vertébrale. On distingue ainsi les vertébrés (possédant une colonne vertébrale, comme le mouton, le margouillat ou le tilapia) et les invertébrés (dépourvus de colonne vertébrale, comme le moustique, l'escargot ou le crabe). D'autres critères viennent affiner cette classification : la présence de poils, de plumes, de quatre membres, de nageoires ou encore une peau nue.",
-        "Chez les végétaux, la classification repose sur l'observation des organes de la plante (racines, tiges, feuilles, fleurs) et sur la présence ou l'absence de chlorophylle, le pigment vert indispensable à la photosynthèse. Par exemple, les algues et les lichens possèdent des structures particulières qui les distinguent des plantes à fleurs classiques que l'on rencontre dans les savanes et les zones sahéliennes."
+      "titre": "Classer les animaux et les végétaux",
+      "introduction": [
+        "Il existe des millions d’espèces vivantes. Pour s’y retrouver, les biologistes les **classent** : ils regroupent les êtres vivants qui partagent des **caractères communs observables**, comme une colonne vertébrale, des plumes, des poils ou des fleurs. Classer, c’est ranger, mais c’est aussi comprendre ce qui rapproche deux êtres vivants."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Critère de classification",
-          "contenu": "Un critère de classification est un caractère observable (anatomique, morphologique ou physiologique) que l'on utilise pour regrouper ou séparer des êtres vivants."
+          "numero": "1.1",
+          "titre": "Vertébrés et invertébrés",
+          "contenu": [
+            "Le premier critère de classement des animaux est la présence d’une **colonne vertébrale**. Les **vertébrés** en possèdent une, ainsi qu’un squelette interne ; les **invertébrés** n’en ont pas. Les vertébrés se répartissent en **cinq classes** : les **poissons**, les **amphibiens**, les **reptiles**, les **oiseaux** et les **mammifères**. Chaque classe se reconnaît à la couverture du corps, au mode de respiration et au mode de reproduction.",
+            "Les **poissons** (thiof, tilapia, capitaine) ont le corps couvert d’**écailles**, respirent par des **branchies** et pondent des œufs dans l’eau. Les **amphibiens** (grenouille, crapaud) ont la peau nue et humide ; leurs larves, les têtards, vivent dans l’eau avec des branchies, alors que l’adulte respire avec des poumons. Les **reptiles** (margouillat, caméléon, serpent, tortue, crocodile) ont la peau couverte d’**écailles sèches** et pondent des œufs à coquille. Les **oiseaux** (pélican, tisserin, aigle) ont des **plumes**, un **bec**, des ailes et pondent des œufs à coquille dure. Les **mammifères** (vache, chèvre, mouton, être humain) ont des **poils** et les femelles possèdent des **mamelles** : elles **allaitent** leurs petits.",
+            "Les **invertébrés** sont encore plus nombreux. Les **insectes** (criquet, fourmi, moustique) ont **six pattes** et un corps en trois parties : tête, thorax, abdomen. Les **arachnides** (araignée, scorpion) ont **huit pattes**. Les **crustacés** (crabe, crevette) ont une carapace. Les **mollusques** (escargot, huître) ont un corps mou, souvent protégé par une coquille, et les **vers** (ver de terre) un corps mou et allongé."
+          ],
+          "attention": "Méthode et pièges fréquents : la chauve-souris vole, mais ce n’est pas un oiseau : elle a des poils et allaite ses petits, c’est un mammifère. Le dauphin et la baleine vivent dans l’eau, mais ils respirent avec des poumons et allaitent : ce sont des mammifères, pas des poissons. On classe toujours d’après les caractères du corps, jamais d’après le lieu de vie.",
+          "tableau": {
+            "titre": "Les cinq classes de vertébrés",
+            "headers": [
+              "Classe",
+              "Peau et respiration",
+              "Exemples"
+            ],
+            "rows": [
+              [
+                "Poissons",
+                "écailles, branchies",
+                "thiof, tilapia"
+              ],
+              [
+                "Amphibiens",
+                "peau nue humide, branchies puis poumons",
+                "grenouille, crapaud"
+              ],
+              [
+                "Reptiles",
+                "écailles sèches, poumons",
+                "margouillat, serpent, tortue"
+              ],
+              [
+                "Oiseaux",
+                "plumes, poumons, ailes",
+                "pélican, tisserin"
+              ],
+              [
+                "Mammifères",
+                "poils, poumons, allaitement",
+                "chèvre, dauphin, chauve-souris"
+              ]
+            ]
+          }
         },
         {
-          "type": "ATTENTION",
-          "titre": "Piège classique en évaluation",
-          "contenu": "Ne pas confondre le milieu de vie (aquatique ou terrestre) et la classification (vertébré ou invertébré). Un animal aquatique comme la baleine est un vertébré, tandis qu'un autre comme l'écrevisse est un invertébré."
+          "numero": "1.2",
+          "titre": "Les végétaux et la clé de détermination",
+          "contenu": [
+            "Chez les végétaux, on distingue les **plantes à fleurs**, qui produisent des fleurs puis des **graines** (manguier, mil, arachide, baobab), et les **plantes sans fleurs**, qui se reproduisent autrement, par exemple avec des **spores** (fougères, mousses). Les algues, qui vivent dans l’eau, n’ont pas de fleurs non plus. Au Sénégal, la grande majorité des plantes cultivées sont des plantes à fleurs.",
+            "Pour identifier un être vivant inconnu, on utilise une **clé de détermination**. C’est une suite de questions à réponse **oui** ou **non** qui conduit pas à pas au nom de l’espèce. Par exemple : « L’animal a-t-il une colonne vertébrale ? » Si non, c’est un invertébré ; si oui, on demande : « A-t-il des plumes ? » Si oui, c’est un oiseau. Chaque question élimine un groupe jusqu’à la réponse.",
+            "Pour construire une clé, on choisit des critères **simples, visibles et opposés** : présence ou absence de poils, nombre de pattes, présence de plumes, de fleurs. Une bonne clé ne contient pas de critère flou comme « grand » ou « beau »."
+          ],
+          "tableau": {
+            "titre": "Plantes à fleurs et sans fleurs",
+            "headers": [
+              "Groupe",
+              "Reproduction",
+              "Exemples"
+            ],
+            "rows": [
+              [
+                "Plantes à fleurs",
+                "fleurs puis graines",
+                "manguier, mil, arachide, baobab"
+              ],
+              [
+                "Plantes sans fleurs",
+                "spores",
+                "fougères, mousses"
+              ]
+            ]
+          },
+          "exemples_resolus": [
+            {
+              "titre": "Utiliser une clé de détermination",
+              "enonce": "Identifie la classe d’un animal qui a une colonne vertébrale, des plumes et un bec : le pélican.",
+              "etapes": [
+                "Question 1 : « A-t-il une colonne vertébrale ? » Oui : c’est un vertébré.",
+                "Question 2 : « A-t-il des poils et des mamelles ? » Non.",
+                "Question 3 : « A-t-il des plumes, un bec et des ailes ? » Oui."
+              ],
+              "conclusion": "Le pélican est un vertébré de la classe des oiseaux."
+            }
+          ]
         }
       ],
-      "formules": []
+      "schema_ids": [
+        "6s-02-classification"
+      ]
     },
     {
-      "titre": "II. La répartition des êtres vivants dans leur milieu",
-      "explication_complete": [
-        "La répartition des êtres vivants à la surface de la Terre, et plus particulièrement au Sénégal (de la zone sahélienne au nord jusqu'aux forêts denses de la Casamance au sud), n'est pas le fruit du hasard. Elle est étroitement liée aux conditions du milieu, appelées facteurs du milieu ou facteurs abiotiques.",
-        "Parmi ces facteurs, on note l'humidité (présence d'eau douce ou salée, pluviométrie), la température, l'ensoleillement (lumière) et la nature du sol. Certains organismes, comme les poissons ou les têtards, sont adaptés exclusivement à un milieu aquatique. D'autres, comme le baobab ou le caméléon, vivent dans le milieu terrestre.",
-        "Les êtres vivants possèdent des caractéristiques morphologiques et anatomiques qui leur permettent de survivre dans leur habitat spécifique. Par exemple, les plantes des zones arides développent des adaptations pour limiter la perte d'eau, tandis que les animaux aquatiques possèdent des nageoires et respirent grâce à des branchies."
+      "titre": "La répartition des êtres vivants",
+      "introduction": [
+        "Les êtres vivants ne sont pas répartis au hasard : on ne rencontre pas les mêmes plantes et les mêmes animaux au Ferlo, sur la Petite-Côte ou en Casamance. Leur présence dépend des **facteurs du milieu physique**."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "METHODE",
-          "titre": "Analyser la répartition d'un être vivant",
-          "contenu": "Pour comprendre pourquoi un être vivant se trouve dans un milieu précis, il faut identifier les facteurs du milieu (eau, lumière, température, nourriture) et observer comment l'animal ou la plante y est adapté."
+          "numero": "2.1",
+          "titre": "Les facteurs de répartition",
+          "contenu": [
+            "Quatre facteurs principaux agissent sur la répartition : l’**eau** (humidité), la **lumière**, la **température** et la **nature du sol**. Les cloportes et les vers de terre vivent dans les endroits humides et sombres ; les lézards recherchent le soleil pour se réchauffer ; les palétuviers poussent seulement dans les eaux salées et vaseuses ; les baobabs résistent à la sécheresse grâce à leur tronc qui stocke l’eau.",
+            "Au Sénégal, les climats varient du nord au sud. Au Ferlo, région sahélienne sèche, on trouve des **acacias** et des baobabs adaptés à la sécheresse. Dans le parc national du Niokolo-Koba, la savane arborée soutient de nombreux animaux comme les lions, les phacochères et les éléphants. En Casamance, plus pluvieuse, la **forêt** est dense et les **palétuviers** de la mangrove couvrent les bolongs. Dans la vallée du fleuve Sénégal, le parc du Djoudj accueille chaque hiver des **pélicans** et des milliers d’oiseaux migrateurs, attirés par l’eau et la nourriture.",
+            "Un être vivant ne survit que si les facteurs du milieu **conviennent à ses besoins**. Quand un facteur change (sécheresse, pollution, défrichement), certaines espèces disparaissent ou migrent."
+          ],
+          "attention": "Méthode et pièges fréquents : la répartition dépend de plusieurs facteurs en même temps. On ne peut pas conclure sur un facteur si l’on en change deux à la fois. Pour tester l’influence de l’eau, on garde la lumière, la température et le sol identiques dans les deux zones de l’expérience.",
+          "tableau": {
+            "titre": "Facteurs et exemples",
+            "headers": [
+              "Facteur",
+              "Effet",
+              "Exemple au Sénégal"
+            ],
+            "rows": [
+              [
+                "Eau",
+                "plus d’eau, plus de végétation",
+                "forêt de Casamance, aride au Ferlo"
+              ],
+              [
+                "Lumière",
+                "les plantes vertes en ont besoin",
+                "cloportes sous les pierres"
+              ],
+              [
+                "Température",
+                "certains animaux cherchent la chaleur",
+                "lézards au soleil"
+              ],
+              [
+                "Sol",
+                "sable, argile, vase selon les espèces",
+                "palétuviers sur sol vaseux salé"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Une expérience avec la boîte à choix",
+          "contenu": [
+            "Pour tester l’influence d’un facteur, on utilise une **boîte à choix**. On divise une boîte en deux zones : une moitié **sèche** et l’autre **humide**, avec le même éclairage, la même température et le même sol. On place une dizaine de cloportes au centre, on attend dix minutes, puis on **compte** les animaux dans chaque zone.",
+            "Si huit cloportes sur dix se trouvent dans la zone humide, on conclut que **l’humidité** attire les cloportes. Pour que le résultat soit fiable, on **répète** l’expérience plusieurs fois et on change la zone humide de côté pour éviter l’effet du hasard. On peut ensuite refaire l’expérience en testant la lumière : une moitié éclairée, l’autre sombre."
+          ],
+          "tableau": {
+            "titre": "Résultats d’une boîte à choix",
+            "headers": [
+              "Zone",
+              "Cloportes au départ",
+              "Cloportes après 10 minutes"
+            ],
+            "rows": [
+              [
+                "Zone sèche",
+                "0",
+                "2"
+              ],
+              [
+                "Zone humide",
+                "0",
+                "8"
+              ],
+              [
+                "Centre",
+                "10",
+                "0"
+              ]
+            ]
+          }
         }
-      ],
-      "formules": []
+      ]
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Vertébrés, invertébrés et critères de répartition",
-      "enonce": "1- Cite deux exemples d'êtres vivants vertébrés et deux exemples d'invertébrés.\n2- Cite trois critères de répartition des êtres vivants dans le milieu.",
+      "titre": "Classer des animaux",
+      "enonce": "Classe ces animaux en vertébrés (précise la classe) ou invertébrés : tilapia, fourmi, caméléon, aigle, vache, grenouille.",
       "corrige_etapes": [
-        "Étape 1 : Pour les vertébrés, on peut citer le mouton et le pigeon. Pour les invertébrés, on peut citer le moustique et l'escargot.",
-        "Étape 2 : Trois critères de répartition des êtres vivants dans le milieu sont : l'humidité (présence d'eau), la température et la nature du sol ou l'ensoleillement."
+        "Vertébrés : tilapia (poisson), caméléon (reptile), aigle (oiseau), vache (mammifère), grenouille (amphibien).",
+        "Invertébré : fourmi, un insecte à six pattes et sans colonne vertébrale.",
+        "On classe chaque animal d’après sa peau, sa respiration et sa reproduction."
       ],
-      "necessite_schema": false
+      "necessite_schema": false,
+      "description_schema": ""
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Complétion des caractéristiques des végétaux et animaux",
-      "enonce": "Recopie les phrases et complète les pointillés par les termes suivants : racines, feuilles, soudées, indépendantes, tige, chlorophylle, nageoires, nue, d'écailles, ni racines, ni tiges, ni feuilles.\n- Les Lichens sont des plantes qui n'ont pas de racines et de feuilles. Ils ont de la chlorophylle qui leur permet de faire la photosynthèse.\n- Les batraciens ont une peau nue.\n- Les reptiles ont une peau couverte d'écailles.\n- Les algues n'ont ni racines, ni tiges, ni feuilles mais ont de la chlorophylle et sont des plantes chlorophylliennes.\n- Les poissons ont un corps couvert d'écailles et ils se déplacent à l'aide de nageoires.",
+      "titre": "Mammifère ou non ?",
+      "enonce": "Le dauphin vit dans l’eau et la chauve-souris vole. Sont-ils un poisson et un oiseau ? Justifie.",
       "corrige_etapes": [
-        "Étape 1 : Remplacer les tirets pour les lichens : racines, feuilles, chlorophylle.",
-        "Étape 2 : Pour les batraciens : nue.",
-        "Étape 3 : Pour les reptiles : d'écailles.",
-        "Étape 4 : Pour les algues : racines, tiges, feuilles, chlorophylle.",
-        "Étape 5 : Pour les poissons : d'écailles, nageoires."
+        "Non : le dauphin est un mammifère, car il respire avec des poumons, a la peau lisse sans écailles et allaite son petit.",
+        "La chauve-souris est aussi un mammifère : elle a des poils et allaite ses petits, elle n’a pas de plumes.",
+        "On classe d’après les caractères du corps, pas d’après le milieu de vie ni la capacité de voler ou de nager."
       ],
-      "necessite_schema": false
+      "necessite_schema": false,
+      "description_schema": ""
     },
     {
       "numero": 3,
-      "type": "Approfondissement",
-      "titre": "Tableau des caractères des animaux",
-      "enonce": "Le tableau représente quelques êtres vivants et certains de leurs caractères (Renard, souris, grenouille, canard). Pour chaque être vivant, indique la présence ou l'absence des caractères : Squelette interne, quatre membres, plumes, poils, nageoires, peau nue.",
+      "type": "Application",
+      "titre": "Plante à fleurs ou sans fleurs",
+      "enonce": "Classe : manguier, fougère, mil, mousse, arachide.",
       "corrige_etapes": [
-        "Étape 1 : Le renard possède un squelette interne, quatre membres, des poils. Il n'a ni plumes, ni nageoires, ni peau nue.",
-        "Étape 2 : La souris possède un squelette interne, quatre membres, des poils.",
-        "Étape 3 : La grenouille possède un squelette interne, quatre membres, une peau nue. Elle n'a ni plumes, ni poils, ni nageoires.",
-        "Étape 4 : Le canard possède un squelette interne, quatre membres, des plumes. Il n'a ni poils, ni nageoires, ni peau nue."
+        "Plantes à fleurs : manguier, mil, arachide, qui produisent des fleurs puis des graines.",
+        "Plantes sans fleurs : fougère et mousse, qui se reproduisent par des spores.",
+        "On vérifie la présence de fleurs et de graines pour décider du groupe."
       ],
-      "necessite_schema": false
+      "necessite_schema": false,
+      "description_schema": ""
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Classification des animaux d'un écosystème aquatique",
-      "enonce": "À partir d'un milieu aquatique (étang), classe les animaux suivants selon leur milieu de vie et leur classification (vertébré ou invertébré) : Musaraigne, Hirondelle, Grenouille, Triton, Têtard, Épinoche, Nèpe, Dytique.",
+      "type": "Approfondissement",
+      "titre": "Construire une clé",
+      "enonce": "Construis une clé de détermination à trois questions pour distinguer : criquet, margouillat, pélican, chèvre.",
       "corrige_etapes": [
-        "Étape 1 : La musaraigne est terrestre et vertébrée.",
-        "Étape 2 : L'hirondelle est terrestre (aérienne) et vertébrée.",
-        "Étape 3 : La grenouille est aquatique/terrestre (amphibie) et vertébrée.",
-        "Étape 4 : Le triton et le têtard sont aquatiques et vertébrés.",
-        "Étape 5 : L'épinoche est aquatique et vertébrée.",
-        "Étape 6 : La nèpe et le dytique sont aquatiques et invertébrés."
+        "Question 1 : « A-t-il six pattes ? » Oui : criquet (insecte). Non : on continue.",
+        "Question 2 : « A-t-il des plumes ? » Oui : pélican (oiseau). Non : on continue.",
+        "Question 3 : « A-t-il des poils ? » Oui : chèvre (mammifère). Non : margouillat (reptile, écailles sèches)."
       ],
-      "necessite_schema": true,
-      "description_schema": "Schéma simplifié d'un étang montrant différents animaux numérotés dans leur milieu naturel."
+      "necessite_schema": false,
+      "description_schema": ""
     },
     {
       "numero": 5,
-      "type": "Application",
-      "titre": "Les animaux du parc national du Niokolo-Koba",
-      "enonce": "Un guide du parc national du Niokolo-Koba (région de Tambacounda) présente à un groupe d'élèves des animaux observés dans le parc : un lion, un pélican, un varan, un tilapia, une grenouille, un criquet et un crabe d'eau douce.\n- Le lion a des poils et ses petits boivent du lait.\n- Le pélican a des plumes et des ailes.\n- Le varan a la peau couverte d'écailles sèches.\n- Le tilapia a des écailles et des nageoires.\n- La grenouille a la peau nue et humide.\n- Le criquet a le corps divisé en segments, trois paires de pattes et pas de squelette interne.\n- Le crabe a une carapace dure, cinq paires de pattes et pas de squelette interne.\n1) Quels animaux sont des vertébrés ? Lesquels sont des invertébrés ? Quel critère utilises-tu ?\n2) Range les vertébrés dans leur groupe : mammifères, oiseaux, reptiles, poissons, amphibiens.\n3) Parmi ces animaux, lesquels vivent surtout dans l'eau ? lesquels sur terre ?\n4) Associe chaque type de recouvrement du corps (poils, plumes, écailles sèches, écailles avec nageoires, peau nue) à son groupe.",
+      "type": "Approfondissement",
+      "titre": "Interpréter une expérience",
+      "enonce": "Dans une boîte à choix, on place 10 vers de terre. Après dix minutes, 9 sont dans la zone humide et 1 dans la zone sèche. Quel facteur est testé ? Quelle est la conclusion ? Pourquoi répète-t-on l’expérience ?",
       "corrige_etapes": [
-        "1) Le critère est la présence d'un squelette interne avec une colonne vertébrale. Vertébrés : lion, pélican, varan, tilapia, grenouille. Invertébrés : criquet et crabe.",
-        "2) Lion : mammifère. Pélican : oiseau. Varan : reptile. Tilapia : poisson. Grenouille : amphibien.",
-        "3) Surtout dans l'eau : tilapia, crabe d'eau douce (et le pélican s'y nourrit). Surtout sur terre : lion, varan, criquet. La grenouille vit dans les deux milieux (amphibien).",
-        "4) Le recouvrement du corps est un critère de classification : poils (mammifères), plumes (oiseaux), écailles sèches (reptiles), écailles et nageoires (poissons), peau nue et humide (amphibiens).",
-        "Conclusion : on classe les animaux avec des critères comme le squelette, le recouvrement du corps et le mode de reproduction."
+        "Le facteur testé est l’humidité, car les deux zones ne diffèrent que par l’eau ; les autres facteurs sont identiques.",
+        "Conclusion : les vers de terre sont attirés par les zones humides ; 9 sur 10 s’y regroupent.",
+        "On répète l’expérience pour vérifier que le résultat n’est pas dû au hasard et on change la zone humide de côté."
       ],
-      "necessite_schema": false
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Végétation au Sénégal",
+      "enonce": "Sujet : au Ferlo, la végétation est clairsemée avec des acacias ; en Casamance, la forêt est dense avec des palétuviers au bord des bolongs. a) Quel facteur explique la différence ? b) Pourquoi les palétuviers poussent-ils au bord des bolongs ? c) Cite un animal et un facteur qui expliquent sa présence au parc du Djoudj.",
+      "corrige_etapes": [
+        "a) La quantité d’eau (pluies) : la Casamance est beaucoup plus arrosée que le Ferlo, donc la végétation y est plus dense.",
+        "b) Les palétuviers vivent dans les eaux salées et vaseuses : les bolongs, bras de mer, leur offrent ce sol et cette eau.",
+        "c) Le pélican est présent au Djoudj en saison sèche car il y trouve de l’eau, des poissons et un lieu de repos pendant sa migration."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [
     {
-      "question": "Quel critère permet de distinguer un vertébré d'un invertébré ?",
+      "question": "Les vertébrés possèdent :",
       "options": [
-        "La présence de poils",
-        "La présence d'une colonne vertébrale",
-        "Le mode de déplacement",
-        "La couleur de la peau"
-      ],
-      "correctIndex": 1,
-      "explanation": "Les vertébrés possèdent un squelette interne avec une colonne vertébrale, contrairement aux invertébrés."
-    },
-    {
-      "question": "Lequel de ces animaux est un invertébré ?",
-      "options": [
-        "Le tilapia",
-        "Le mouton",
-        "Le moustique",
-        "La grenouille"
-      ],
-      "correctIndex": 2,
-      "explanation": "Le moustique est un insecte, donc un invertébré."
-    },
-    {
-      "question": "Qu'est-ce qui caractérise les plantes chlorophylliennes ?",
-      "options": [
-        "Elles vivent uniquement sous l'eau",
-        "Elles possèdent de la chlorophylle pour faire la photosynthèse",
-        "Elles n'ont jamais de racines",
-        "Elles se déplacent activement"
-      ],
-      "correctIndex": 1,
-      "explanation": "La chlorophylle est le pigment vert qui permet aux plantes de réaliser la photosynthèse."
-    },
-    {
-      "question": "Quel facteur du milieu influence directement la répartition des êtres vivants aquatiques ?",
-      "options": [
-        "La présence d'eau",
-        "Le nombre de voitures",
-        "La hauteur des immeubles",
-        "La présence de bitume"
+        "une colonne vertébrale",
+        "six pattes",
+        "une coquille",
+        "des fleurs"
       ],
       "correctIndex": 0,
-      "explanation": "L'eau est le facteur abiotique essentiel conditionnant la vie des organismes aquatiques."
+      "explanation": "Colonne vertébrale et squelette interne."
     },
     {
-      "question": "Comment appelle-t-on la peau des batraciens ?",
+      "question": "Combien y a-t-il de classes de vertébrés ?",
       "options": [
-        "Une peau couverte d'écailles",
-        "Une peau avec des poils",
-        "Une peau nue",
-        "Une peau avec des plumes"
+        "cinq",
+        "trois",
+        "dix",
+        "deux"
       ],
-      "correctIndex": 2,
-      "explanation": "Les batraciens (comme la grenouille) possèdent une peau nue et humide."
+      "correctIndex": 0,
+      "explanation": "Poissons, amphibiens, reptiles, oiseaux, mammifères."
+    },
+    {
+      "question": "Un animal à plumes et à bec est :",
+      "options": [
+        "un oiseau",
+        "un mammifère",
+        "un reptile",
+        "un poisson"
+      ],
+      "correctIndex": 0,
+      "explanation": "Plumes et bec caractérisent les oiseaux."
+    },
+    {
+      "question": "Les mammifères allaitent leurs petits grâce à :",
+      "options": [
+        "des mamelles",
+        "des branchies",
+        "des plumes",
+        "des écailles"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les femelles ont des mamelles."
+    },
+    {
+      "question": "Un insecte possède :",
+      "options": [
+        "six pattes",
+        "huit pattes",
+        "quatre pattes",
+        "aucune patte"
+      ],
+      "correctIndex": 0,
+      "explanation": "Six pattes et trois parties du corps."
+    },
+    {
+      "question": "Le dauphin est :",
+      "options": [
+        "un mammifère",
+        "un poisson",
+        "un reptile",
+        "un amphibien"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il respire avec des poumons et allaite."
+    },
+    {
+      "question": "Quelle plante n’a pas de fleurs ?",
+      "options": [
+        "la fougère",
+        "le manguier",
+        "le mil",
+        "l’arachide"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les fougères se reproduisent par spores."
+    },
+    {
+      "question": "Une clé de détermination est :",
+      "options": [
+        "une suite de questions oui ou non",
+        "un outil de jardinage",
+        "un schéma de sol",
+        "une carte"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle conduit pas à pas à l’identification."
+    },
+    {
+      "question": "Quel facteur n’influence pas la répartition ?",
+      "options": [
+        "la couleur du ciel du soir",
+        "l’eau",
+        "la lumière",
+        "la température"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les facteurs sont l’eau, la lumière, la température et le sol."
+    },
+    {
+      "question": "Les palétuviers poussent :",
+      "options": [
+        "en eau salée vaseuse",
+        "en plein désert",
+        "au sommet des dunes sèches",
+        "dans la neige"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ils vivent dans la mangrove."
+    },
+    {
+      "question": "Pour tester un seul facteur, on :",
+      "options": [
+        "change un seul facteur à la fois",
+        "change tous les facteurs",
+        "n’observe rien",
+        "compte une fois"
+      ],
+      "correctIndex": 0,
+      "explanation": "On garde les autres facteurs identiques."
     }
   ],
   "fiche_memo": [
-    "La classification des êtres vivants repose sur l'observation de critères morphologiques et anatomiques précis.",
-    "Les vertébrés possèdent un squelette interne incluant une colonne vertébrale.",
-    "Les invertébrés ne possèdent pas de colonne vertébrale (ex: insectes, mollusques, crustacés).",
-    "Chez les végétaux, la présence de chlorophylle est indispensable pour réaliser la photosynthèse.",
-    "La répartition des êtres vivants dans la nature dépend des facteurs du milieu (humidité, température, lumière, sol)."
+    "Vertébrés : colonne vertébrale, cinq classes (poissons, amphibiens, reptiles, oiseaux, mammifères).",
+    "Invertébrés : insectes (6 pattes), arachnides (8 pattes), crustacés, mollusques, vers.",
+    "Mammifères : poils et mamelles ; oiseaux : plumes et bec.",
+    "Plantes à fleurs : graines ; plantes sans fleurs : spores (fougères, mousses).",
+    "Clé de détermination : questions à réponse oui ou non.",
+    "Répartition : eau, lumière, température, sol ; on teste un facteur à la fois."
   ],
   "lexique": [
     {
       "terme": "Vertébré",
-      "definition": "Animal qui possède un squelette interne avec une colonne vertébrale."
+      "definition": "Animal possédant une colonne vertébrale."
     },
     {
       "terme": "Invertébré",
-      "definition": "Animal qui ne possède pas de colonne vertébrale."
+      "definition": "Animal sans colonne vertébrale."
     },
     {
-      "terme": "Chlorophylle",
-      "definition": "Pigment vert présent chez les végétaux leur permettant de réaliser la photosynthèse."
+      "terme": "Mammifère",
+      "definition": "Vertébré à poils dont la femelle allaite ses petits."
     },
     {
-      "terme": "Critère de classification",
-      "definition": "Caractère observable choisi pour regrouper ou séparer des êtres vivants."
+      "terme": "Spore",
+      "definition": "Cellule qui permet à une fougère ou une mousse de se reproduire."
     },
     {
-      "terme": "Milieu de vie",
-      "definition": "Lieu où vit un être vivant et qui lui fournit les conditions nécessaires à sa survie."
+      "terme": "Clé de détermination",
+      "definition": "Suite de questions qui permet d’identifier un être vivant."
+    },
+    {
+      "terme": "Facteur du milieu",
+      "definition": "Élément du milieu qui agit sur les êtres vivants, comme l’eau ou la lumière."
+    },
+    {
+      "terme": "Mangrove",
+      "definition": "Forêt de palétuviers qui pousse dans les eaux salées côtières."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’un vertébré ?",
+      "back": "Un animal qui possède une colonne vertébrale."
+    },
+    {
+      "tag": "Liste",
+      "front": "Cinq classes de vertébrés ?",
+      "back": "Poissons, amphibiens, reptiles, oiseaux, mammifères."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment reconnaît-on un mammifère ?",
+      "back": "Il a des poils et la femelle allaite ses petits."
+    },
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’une clé de détermination ?",
+      "back": "Une suite de questions oui ou non pour identifier un être vivant."
+    },
+    {
+      "tag": "Liste",
+      "front": "Facteurs de répartition ?",
+      "back": "Eau, lumière, température, sol."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Comment tester un facteur ?",
+      "back": "On change un seul facteur et on garde les autres identiques."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
   },
-  "partie": "SCIENCES DE LA VIE",
-  "resume_court": "Étude des critères de classification des animaux et des végétaux ainsi que des facteurs qui déterminent leur répartition dans l'environnement."
+  "partie": "Partie 1 : Thème 1, L’environnement",
+  "resume_court": "Classer les animaux en vertébrés (cinq classes) et invertébrés, distinguer plantes à fleurs et sans fleurs, utiliser une clé de détermination, puis expliquer la répartition des êtres vivants par l’eau, la lumière, la température et le sol.",
+  "schemas": [
+    {
+      "id": "6s-02-classification",
+      "titre": "Schéma : classes d’animaux et facteurs de répartition",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de classification : vertébrés en cinq classes (poissons, amphibiens, reptiles, oiseaux, mammifères) et invertébrés, puis les quatre facteurs qui influencent la répartition des êtres vivants : eau, lumière, température et sol\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Classer et répartir les êtres vivants</text>\n  <rect x=\"20\" y=\"40\" width=\"400\" height=\"150\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"220\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Vertébrés : colonne vertébrale</text>\n  <text x=\"100\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Poissons</text><text x=\"100\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">écailles, branchies</text>\n  <text x=\"220\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Amphibiens</text><text x=\"220\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">peau nue, humide</text>\n  <text x=\"340\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Reptiles</text><text x=\"340\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">écailles sèches</text>\n  <text x=\"160\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Oiseaux</text><text x=\"160\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">plumes, bec, ailes</text>\n  <text x=\"290\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Mammifères</text><text x=\"290\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\">poils, mamelles</text>\n  <text x=\"220\" y=\"180\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"9\" font-style=\"italic\">thiof, grenouille, margouillat, pélican, vache</text>\n  <rect x=\"440\" y=\"40\" width=\"260\" height=\"150\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"570\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Invertébrés : sans colonne</text>\n  <text x=\"570\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Insectes : 6 pattes</text><text x=\"570\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Arachnides : 8 pattes</text><text x=\"570\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Crustacés : crabe, crevette</text><text x=\"570\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Mollusques : escargot</text><text x=\"570\" y=\"162\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Vers : ver de terre</text>\n  <rect x=\"20\" y=\"210\" width=\"680\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Répartition : quatre facteurs du milieu</text><text x=\"360\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">eau (humidité)  -  lumière  -  température  -  nature du sol</text><text x=\"360\" y=\"270\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\" font-style=\"italic\">Ferlo sec : acacias ; Casamance humide : forêt et palétuviers</text>\n  <text x=\"360\" y=\"305\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">La chauve-souris et le dauphin sont des mammifères</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Les vertébrés ont une colonne vertébrale et se répartissent en cinq classes."
+        },
+        {
+          "num": 2,
+          "label": "Les invertébrés n’ont pas de colonne vertébrale : insectes, arachnides, crustacés, mollusques, vers."
+        },
+        {
+          "num": 3,
+          "label": "L’eau, la lumière, la température et le sol influencent la répartition."
+        }
+      ]
+    }
+  ]
 }
