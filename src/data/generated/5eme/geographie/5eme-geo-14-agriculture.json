@@ -1,0 +1,468 @@
+{
+  "id": "5eme-geo-14-agriculture",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 14,
+  "titre_chapitre": "L’agriculture",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Distinguer culture vivrière et culture de rente.",
+    "Localiser les grandes zones agricoles.",
+    "Expliquer les contraintes de l’agriculture pluviale.",
+    "Présenter les solutions : irrigation, semences, engrais, mécanisation."
+  ],
+  "prerequis": [
+    "Connaître le climat et les sols du Sénégal.",
+    "Savoir lire un tableau de données."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle culture sert d’abord à nourrir les familles ?",
+      "options": [
+        "Le mil",
+        "Le coton",
+        "La canne à sucre",
+        "L’arachide d’exportation"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le mil est une culture vivrière."
+    },
+    {
+      "question": "Quelle saison permet de cultiver sans irrigation ?",
+      "options": [
+        "L’hivernage",
+        "La saison sèche",
+        "L’harmattan",
+        "Aucune"
+      ],
+      "correctIndex": 0,
+      "explanation": "La pluie tombe de juin à octobre."
+    },
+    {
+      "question": "Où cultive-t-on les légumes du littoral nord ?",
+      "options": [
+        "Dans les Niayes",
+        "Dans le Ferlo",
+        "À Kédougou",
+        "À Gorée"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les Niayes sont humides."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Cultures vivrières et cultures commerciales",
+      "introduction": [
+        "L’**agriculture** occupe encore près de la moitié des actifs du Sénégal. On distingue deux grands types de cultures selon leur usage : celles qui nourrissent les familles et celles qui sont vendues."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les cultures vivrières",
+          "contenu": [
+            "Les **cultures vivrières** sont destinées d’abord à l’alimentation de ceux qui les produisent. Le **mil** et le **sorgho** sont les céréales traditionnelles du Bassin arachidier et du Ferlo sud : on en tire le couscous, la bouillie et le *lakh*. Le **maïs** progresse au Sénégal oriental et en Haute-Casamance. Le **riz**, aliment de base des Sénégalais, est cultivé dans les rizières de bas-fond de Casamance et dans les périmètres irrigués de la vallée du fleuve Sénégal. Le **niébé**, le manioc et l’arachide de bouche complètent les repas.",
+            "Malgré ces efforts, le Sénégal produit encore moins de riz qu’il n’en consomme : le pays importe donc une grande partie de son riz, surtout du riz brisé venu d’Asie. L’autosuffisance en riz est un objectif national."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les cultures commerciales",
+          "contenu": [
+            "Les **cultures commerciales**, ou cultures de rente, sont vendues sur les marchés ou transformées dans des usines, puis souvent exportées. L’**arachide** est la plus ancienne : introduite à l’époque coloniale, elle a structuré le Bassin arachidier autour de Kaolack, Diourbel et Fatick, et fournit l’huile et les tourteaux pour le bétail. Le **coton** pousse à Tambacounda et à Kolda, où la société cotonnière l’égrène. La **canne à sucre** est cultivée à Richard-Toll, dans la vallée du fleuve, pour la Compagnie sucrière sénégalaise.",
+            "Le **maraîchage** (oignon, chou, carotte, tomate, pomme de terre) prospère dans les **Niayes**, bandes de dunes et de cuvettes humides du littoral nord entre Dakar et Saint-Louis, dont l’eau est proche de la surface. L’**arboriculture** produit des mangues, des agrumes, des bananes et l’anacarde (noix de cajou) en Casamance."
+          ],
+          "tableau": {
+            "titre": "Les principales cultures du Sénégal",
+            "headers": [
+              "Type",
+              "Cultures",
+              "Zones principales"
+            ],
+            "rows": [
+              [
+                "Vivrières",
+                "Mil, sorgho, maïs, riz, niébé, manioc",
+                "Bassin arachidier, vallée du fleuve, Casamance"
+              ],
+              [
+                "Commerciales",
+                "Arachide, coton, canne à sucre",
+                "Kaolack, Tambacounda, Richard-Toll"
+              ],
+              [
+                "Maraîchage",
+                "Oignon, chou, carotte, tomate",
+                "Niayes, vallée du fleuve"
+              ],
+              [
+                "Arboriculture",
+                "Mangue, agrumes, banane, anacarde",
+                "Casamance, Niayes, Tambacounda"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "5e-geo-14-zones-agricoles"
+      ]
+    },
+    {
+      "titre": "Une agriculture dépendante de la pluie",
+      "introduction": [
+        "La plupart des paysans sénégalais cultivent de petites exploitations familiales, avec des outils simples, dans l’espoir d’une bonne saison des pluies."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Les contraintes de l’agriculture pluviale",
+          "contenu": [
+            "L’agriculture est dite **pluviale** quand elle dépend seulement de la pluie, qui tombe de juin à octobre. Si l’hivernage commence tard, s’arrête trop tôt ou apporte trop peu d’eau, les semis sèchent et la récolte est mauvaise. Les années sèches des décennies 1970 et 1980 ont ainsi provoqué de grandes famines dans le Sahel.",
+            "D’autres obstacles s’ajoutent : l’épuisement et la salinisation des sols, l’érosion, les attaques de criquets et d’oiseaux granivores, le manque d’engrais et de semences sélectionnées, le petit nombre de tracteurs et la rareté des magasins de stockage. Les paysans vendent parfois leur récolte trop tôt, à bas prix, puis achètent plus cher du grain pendant la soudure, période difficile avant la récolte.",
+            "La vie des villages suit ce calendrier : au début de juin, après les premières pluies, les familles de Kaffrine, de Diourbel ou de Fatick sèment le mil et l’arachide à la main ou avec le semoir tiré par un cheval ou un âne. Pendant l’hivernage, on désherbe plusieurs fois avec la houe, le *daba*. À la fin d’octobre, on récolte, on bat le mil et on stocke les gerbes dans les greniers. Le reste de l’année, la saison sèche laisse les jeunes sans travail agricole, ce qui explique en partie les départs vers la ville ou le travail saisonnier dans les Niayes."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer un rendement",
+              "enonce": "Une parcelle de 4 hectares produit 3 200 kg de mil. Quel est le rendement par hectare ?",
+              "etapes": [
+                "Rendement = production divisée par la surface : $\\dfrac{3\\,200}{4} = 800$."
+              ],
+              "conclusion": "Le rendement est de 800 kg par hectare. Avec des semences sélectionnées et de l’engrais, ce chiffre peut augmenter."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Moderniser pour nourrir le pays",
+      "introduction": [
+        "L’État et les producteurs cherchent à sécuriser les récoltes pour réduire la dépendance aux importations alimentaires."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Irrigation, intrants et mécanisation",
+          "contenu": [
+            "La première solution est la **maîtrise de l’eau**. Les barrages de Diama et de Manantali, construits par l’OMVS, permettent d’irriguer de grands périmètres dans la vallée du fleuve Sénégal : on y obtient parfois deux récoltes de riz par an, contre une seule en culture pluviale. Dans l’est, le bassin de l’Anambé, autour de Kolda, fait aussi l’objet d’aménagements.",
+            "La deuxième solution est l’emploi d’**intrants** : semences certifiées, engrais, compost, produits de traitement. L’État subventionne une partie des semences et des engrais, et soutient l’achat de matériel agricole comme les semoirs, les houes attelées et les tracteurs. La troisième est la formation des paysans, le crédit agricole et la création de coopératives pour mieux stocker et vendre."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas culture vivrière (pour se nourrir, comme le mil ou le riz) et culture de rente (pour vendre, comme le coton ou la canne à sucre) ; l’arachide peut être les deux. N’écrivez pas que l’irrigation supprime la dépendance au climat : elle la réduit seulement. Pour expliquer un problème agricole, séparez les causes naturelles (pluie, sols) des causes humaines (outils, crédit, prix). Citez toujours une région précise comme exemple."
+        },
+        {
+          "numero": "3.2",
+          "titre": "Vers la souveraineté alimentaire",
+          "contenu": [
+            "La **souveraineté alimentaire** est la capacité d’un pays à produire lui-même l’essentiel de ce que sa population mange. Pour l’atteindre, le Sénégal soutient la production de riz local, d’oignon et de pomme de terre, promeut la consommation de céréales locales comme le mil et le fonio, et développe la transformation sur place : décortiqueuses, minoteries, huileries, conserveries de tomate.",
+            "Ces choix créent des emplois dans les villages, limitent la sortie de devises vers l’étranger et protègent le pays des hausses de prix mondiales.",
+            "Le Programme national d’autosuffisance en riz illustre cette stratégie : dans la vallée du fleuve, à Ross-Béthio, Podor et Matam, des unions de producteurs reçoivent des semences et de l’eau d’irrigation, et vendent leur paddy à des rizeries locales. Plus le riz local est de bonne qualité et bien présenté, plus les consommateurs de Dakar l’achètent à la place du riz importé."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Classer des cultures",
+      "enonce": "Classez en cultures vivrières ou commerciales : mil, coton, manioc, canne à sucre, riz, oignon.",
+      "corrige_etapes": [
+        "Vivrières : le mil, le manioc et le riz servent d’abord à nourrir les familles.",
+        "Commerciales : le coton et la canne à sucre sont vendus et transformés en usine.",
+        "L’oignon est un produit maraîcher vendu sur les marchés, surtout cultivé dans les Niayes et la vallée du fleuve."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Localiser les zones",
+      "enonce": "Associez chaque région à sa culture principale : Niayes, Bassin arachidier, Richard-Toll, Tambacounda.",
+      "corrige_etapes": [
+        "Les Niayes produisent surtout des légumes (oignon, chou, carotte).",
+        "Le Bassin arachidier cultive l’arachide et le mil.",
+        "Richard-Toll produit la canne à sucre et du riz irrigué ; Tambacounda cultive le coton et le maïs."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calculer un rendement",
+      "enonce": "Un paysan récolte 2 400 kg d’arachide sur 3 hectares. Calculez le rendement par hectare.",
+      "corrige_etapes": [
+        "On divise la production par la surface : $\\dfrac{2\\,400}{3} = 800$.",
+        "Le rendement est donc de 800 kg par hectare.",
+        "Un engrais adapté et des semences sélectionnées peuvent améliorer ce chiffre."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Le poids de la pluie",
+      "enonce": "Expliquez pourquoi une mauvaise saison des pluies menace les familles rurales.",
+      "corrige_etapes": [
+        "Les cultures pluviales dépendent de la pluie de juin à octobre.",
+        "Si elle est trop faible ou tardive, la récolte est mauvaise et le grain manque.",
+        "Les paysans doivent alors acheter de la nourriture plus chère ou migrer vers la ville."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Les atouts de l’irrigation",
+      "enonce": "Montrez comment l’irrigation de la vallée du fleuve Sénégal améliore la production de riz.",
+      "corrige_etapes": [
+        "Les barrages de Diama et de Manantali garantissent l’eau toute l’année.",
+        "On peut faire deux récoltes de riz par an au lieu d’une.",
+        "La production locale augmente et le pays dépend moins du riz importé."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "L’agriculture sénégalaise",
+      "enonce": "Sujet : présentez les caractéristiques de l’agriculture sénégalaise, ses difficultés et les moyens de la moderniser.",
+      "corrige_etapes": [
+        "Introduction : l’agriculture emploie près de la moitié des actifs mais reste fragile.",
+        "Première partie : les cultures vivrières (mil, riz, maïs) et commerciales (arachide, coton, canne à sucre), réparties entre Niayes, Bassin arachidier, vallée du fleuve et Casamance.",
+        "Deuxième partie : une agriculture pluviale, petite et peu équipée, exposée à la sécheresse, à l’appauvrissement des sols et au manque de stockage.",
+        "Troisième partie : irrigation, semences sélectionnées, engrais, mécanisation, transformation locale et crédit pour atteindre la souveraineté alimentaire.",
+        "Conclusion : mieux maîtriser l’eau et soutenir les producteurs permettra de nourrir le pays et de réduire les importations."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Qu’est-ce qu’une culture vivrière ?",
+      "options": [
+        "Une culture destinée d’abord à nourrir les familles",
+        "Une culture réservée à l’exportation",
+        "Une culture sous serre",
+        "Une culture sans eau"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mil, riz, maïs."
+    },
+    {
+      "question": "Quelle culture domine le Bassin arachidier ?",
+      "options": [
+        "L’arachide",
+        "Le cacao",
+        "Le café",
+        "Le thé"
+      ],
+      "correctIndex": 0,
+      "explanation": "Autour de Kaolack et Diourbel."
+    },
+    {
+      "question": "Où cultive-t-on la canne à sucre ?",
+      "options": [
+        "À Richard-Toll",
+        "À Ziguinchor",
+        "À Dakar",
+        "À Louga"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dans la vallée du fleuve."
+    },
+    {
+      "question": "Quelle région est le premier pôle maraîcher ?",
+      "options": [
+        "Les Niayes",
+        "Le Ferlo",
+        "Kédougou",
+        "Matam"
+      ],
+      "correctIndex": 0,
+      "explanation": "Oignon, chou, carotte."
+    },
+    {
+      "question": "Quelle culture est typique de Tambacounda et Kolda ?",
+      "options": [
+        "Le coton",
+        "Le thé",
+        "Le blé",
+        "Le seigle"
+      ],
+      "correctIndex": 0,
+      "explanation": "Culture commerciale."
+    },
+    {
+      "question": "Qu’est-ce que l’agriculture pluviale ?",
+      "options": [
+        "Une agriculture qui dépend de la pluie",
+        "Une agriculture irriguée",
+        "Une culture en serre",
+        "Une pêche"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle est vulnérable à la sécheresse."
+    },
+    {
+      "question": "Quel ouvrage permet d’irriguer la vallée du fleuve ?",
+      "options": [
+        "Le barrage de Manantali",
+        "Le pont Faidherbe",
+        "Le TER",
+        "Le port de Dakar"
+      ],
+      "correctIndex": 0,
+      "explanation": "Avec Diama, il est géré par l’OMVS."
+    },
+    {
+      "question": "Quelle céréale est l’aliment de base mais importée en grande partie ?",
+      "options": [
+        "Le riz",
+        "Le blé d’hiver",
+        "L’avoine",
+        "Le seigle"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le pays veut l’autosuffisance."
+    },
+    {
+      "question": "Quel est un obstacle humain à la production ?",
+      "options": [
+        "Le manque d’engrais et de matériel",
+        "La neige",
+        "Les volcans",
+        "Le manque de soleil"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les outils sont simples."
+    },
+    {
+      "question": "Que signifie souveraineté alimentaire ?",
+      "options": [
+        "Produire l’essentiel de ce que l’on mange",
+        "Importer tous les aliments",
+        "Ne plus cultiver",
+        "Vendre toute la récolte"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un objectif national."
+    },
+    {
+      "question": "Comment calcule-t-on un rendement ?",
+      "options": [
+        "Production divisée par surface",
+        "Production multipliée par prix",
+        "Surface moins production",
+        "Population divisée par surface"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il s’exprime en kg par hectare."
+    }
+  ],
+  "fiche_memo": [
+    "Vivrières : mil, sorgho, maïs, riz, niébé, manioc.",
+    "Commerciales : arachide, coton, canne à sucre, maraîchage.",
+    "Zones : Niayes, Bassin arachidier, vallée du fleuve, Sénégal oriental, Casamance.",
+    "Contraintes : pluie irrégulière, sols pauvres, manque d’équipement et de stockage.",
+    "Solutions : irrigation (Diama, Manantali), semences, engrais, mécanisation.",
+    "Objectif : souveraineté alimentaire, surtout en riz."
+  ],
+  "lexique": [
+    {
+      "terme": "Culture vivrière",
+      "definition": "Culture destinée d’abord à nourrir les familles."
+    },
+    {
+      "terme": "Culture de rente",
+      "definition": "Culture vendue ou exportée pour obtenir de l’argent."
+    },
+    {
+      "terme": "Agriculture pluviale",
+      "definition": "Agriculture qui dépend uniquement de la pluie."
+    },
+    {
+      "terme": "Irrigation",
+      "definition": "Apport d’eau aux cultures par des canaux ou des pompes."
+    },
+    {
+      "terme": "Rendement",
+      "definition": "Production obtenue par hectare cultivé."
+    },
+    {
+      "terme": "Intrants",
+      "definition": "Semences, engrais et produits utilisés pour produire."
+    },
+    {
+      "terme": "Souveraineté alimentaire",
+      "definition": "Capacité d’un pays à se nourrir par sa propre production."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce qu’une culture vivrière ?",
+      "back": "Une culture destinée d’abord à nourrir les familles."
+    },
+    {
+      "tag": "Zone",
+      "front": "Où se trouvent les Niayes ?",
+      "back": "Sur le littoral nord, entre Dakar et Saint-Louis."
+    },
+    {
+      "tag": "Culture",
+      "front": "Citez une culture commerciale.",
+      "back": "L’arachide, le coton ou la canne à sucre."
+    },
+    {
+      "tag": "Calcul",
+      "front": "Comment calcule-t-on le rendement ?",
+      "back": "Production divisée par surface en hectares."
+    },
+    {
+      "tag": "Ouvrage",
+      "front": "Quels barrages irriguent la vallée ?",
+      "back": "Diama et Manantali."
+    },
+    {
+      "tag": "Objectif",
+      "front": "Que vise la souveraineté alimentaire ?",
+      "back": "Produire soi-même l’essentiel de la nourriture."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : Les activités économiques du Sénégal",
+  "resume_court": "Distinguer les cultures vivrières et commerciales du Sénégal, localiser les grandes zones agricoles (Niayes, Bassin arachidier, vallée du fleuve, Sénégal oriental, Casamance), expliquer la dépendance aux pluies et présenter les voies de modernisation et de souveraineté alimentaire.",
+  "schemas": [
+    {
+      "id": "5e-geo-14-zones-agricoles",
+      "titre": "Schéma : les grandes zones agricoles du Sénégal",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des grandes zones agricoles du Sénégal : Niayes maraîchères, Bassin arachidier, vallée du fleuve irriguée, Sénégal oriental cotonnier et Casamance rizicole\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les grandes zones agricoles</text>\n  <rect x=\"20\" y=\"40\" width=\"210\" height=\"90\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"125\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Niayes</text><text x=\"125\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">oignon, chou, carotte</text><text x=\"125\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">maraîchage du littoral nord</text>\n  <rect x=\"255\" y=\"40\" width=\"210\" height=\"90\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Bassin arachidier</text><text x=\"360\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">arachide, mil, niébé</text><text x=\"360\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Kaolack, Diourbel, Thiès</text>\n  <rect x=\"490\" y=\"40\" width=\"210\" height=\"90\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"595\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Vallée du fleuve</text><text x=\"595\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">riz irrigué, canne à sucre</text><text x=\"595\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Richard-Toll, Podor, Matam</text>\n  <rect x=\"130\" y=\"150\" width=\"210\" height=\"90\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"235\" y=\"174\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Sénégal oriental</text><text x=\"235\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">coton, maïs, sorgho</text><text x=\"235\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Tambacounda, Kolda</text>\n  <rect x=\"380\" y=\"150\" width=\"210\" height=\"90\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"485\" y=\"174\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Casamance</text><text x=\"485\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">riz de bas-fond, fruits</text><text x=\"485\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">palmier, mangue, anacarde</text>\n  <text x=\"360\" y=\"275\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Vivrières pour se nourrir, commerciales pour vendre</text>\n  <text x=\"360\" y=\"298\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Pluie, irrigation et engrais décident de la récolte</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Les Niayes fournissent l’essentiel des légumes du pays grâce à une nappe d’eau proche de la surface."
+        },
+        {
+          "num": 2,
+          "label": "Le Bassin arachidier associe arachide commerciale et mil vivrier."
+        },
+        {
+          "num": 3,
+          "label": "La vallée du fleuve et la Casamance produisent le riz, irrigué ou de bas-fond."
+        }
+      ]
+    }
+  ]
+}

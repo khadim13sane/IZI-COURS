@@ -1,0 +1,472 @@
+{
+  "id": "5eme-geo-26-senegal-afrique-monde",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 26,
+  "titre_chapitre": "Le Sénégal dans l’Afrique et dans le monde",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Citer les organisations régionales dont le Sénégal est membre.",
+    "Expliquer l’intérêt de la coopération économique.",
+    "Présenter la diplomatie du Sénégal et son rôle dans la paix.",
+    "Donner des exemples de rayonnement culturel et sportif."
+  ],
+  "prerequis": [
+    "Connaître les voisins du Sénégal.",
+    "Connaître les échanges extérieurs et le rôle des ports."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel est le voisin du sud du Sénégal ?",
+      "options": [
+        "La Guinée-Bissau et la Guinée",
+        "Le Maroc",
+        "L’Algérie",
+        "L’Égypte"
+      ],
+      "correctIndex": 0,
+      "explanation": "Au sud : Guinée-Bissau et Guinée."
+    },
+    {
+      "question": "Quelle monnaie utilise le Sénégal ?",
+      "options": [
+        "Le franc CFA",
+        "Le dollar",
+        "Le dinar",
+        "Le rand"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle est commune à huit pays de l’UEMOA."
+    },
+    {
+      "question": "Qui est Léopold Sédar Senghor ?",
+      "options": [
+        "Le premier président du Sénégal et un poète",
+        "Un footballeur",
+        "Un navigateur",
+        "Un explorateur"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il a présidé de 1960 à 1980."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Les organisations régionales : coopérer en Afrique",
+      "introduction": [
+        "Aucun pays ne peut se développer seul. Le Sénégal est membre de plusieurs ensembles qui facilitent les échanges, la gestion commune des fleuves et la paix en Afrique de l’Ouest et dans toute l’Afrique."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Fleuves, monnaie et marché communs",
+          "contenu": [
+            "L’**OMVS** (Organisation pour la mise en valeur du fleuve Sénégal) réunit le Sénégal, le Mali, la Mauritanie et la Guinée. Elle a construit les barrages de **Diama**, près de Saint-Louis, qui bloque la remontée du sel, et de **Manantali**, au Mali, qui régularise le débit, produit de l’électricité et permet d’irriguer. L’**OMVG** fait de même pour le fleuve Gambie et le fleuve Kayanga-Géba, avec la Gambie, la Guinée et la Guinée-Bissau.",
+            "L’**UEMOA** (Union économique et monétaire ouest-africaine), créée en **1994**, regroupe huit pays : Sénégal, Côte d’Ivoire, Mali, Burkina Faso, Niger, Bénin, Togo et Guinée-Bissau. Ils partagent une monnaie, le **franc CFA** (XOF), une banque centrale, la BCEAO installée à Dakar, et un tarif douanier commun. La **CEDEAO**, fondée en **1975**, rassemble aujourd’hui douze pays d’Afrique de l’Ouest autour de la libre circulation des personnes et des biens et de la paix ; le Mali, le Burkina Faso et le Niger l’ont quittée en 2025, mais restent dans l’UEMOA. L’**Union africaine** (UA), créée en 2002, réunit les pays du continent et lance la **Zone de libre-échange continentale africaine** (ZLECAf) pour augmenter les échanges entre pays africains."
+          ],
+          "tableau": {
+            "titre": "Les organisations régionales du Sénégal",
+            "headers": [
+              "Organisation",
+              "Membres",
+              "Rôle principal"
+            ],
+            "rows": [
+              [
+                "OMVS",
+                "Sénégal, Mali, Mauritanie, Guinée",
+                "Gérer le fleuve Sénégal, barrages de Diama et de Manantali"
+              ],
+              [
+                "OMVG",
+                "Sénégal, Gambie, Guinée, Guinée-Bissau",
+                "Gérer les fleuves Gambie et Kayanga-Géba"
+              ],
+              [
+                "UEMOA",
+                "8 pays dont le Sénégal",
+                "Monnaie commune (franc CFA), tarif douanier commun"
+              ],
+              [
+                "CEDEAO",
+                "12 pays d’Afrique de l’Ouest depuis 2025",
+                "Libre circulation, commerce, paix"
+              ],
+              [
+                "Union africaine",
+                "Pays du continent africain",
+                "Paix, unité, ZLECAf"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les avantages et les limites de la coopération",
+          "contenu": [
+            "Grâce à ces organisations, un commerçant de Touba peut vendre dans les marchés de Bamako, d’Abidjan ou de Ouagadougou avec moins de taxes ; le port de Dakar sert de porte de sortie aux pays sans accès à la mer comme le Mali ; l’électricité de Manantali éclaire des villes de trois pays. Les travailleurs peuvent circuler librement dans l’espace CEDEAO avec une simple pièce d’identité.",
+            "Mais la coopération a des limites : les routes et les voies ferrées entre pays restent insuffisantes, les contrôles et les barrages sur les routes ralentissent les camions, et des différences de lois freinent les affaires. Des crises politiques ou des conflits, comme dans le Sahel, affectent aussi les échanges et la sécurité de la région."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "5e-geo-26-monde"
+      ]
+    },
+    {
+      "titre": "La diplomatie et le rayonnement du Sénégal",
+      "introduction": [
+        "Depuis l’indépendance de 1960, le Sénégal est connu pour sa stabilité politique et sa diplomatie de dialogue."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Le rôle diplomatique et la paix",
+          "contenu": [
+            "Le Sénégal est membre de l’**Organisation des Nations unies** (ONU) depuis 1960, de l’**Organisation de la coopération islamique** (OCI), qui a tenu un sommet à Dakar en 2008, et de l’**Organisation internationale de la Francophonie**, dont Léopold Sédar Senghor est l’un des fondateurs. Il siège régulièrement dans des instances de l’ONU et défend la paix, la médiation et le règlement pacifique des conflits.",
+            "Le pays envoie des **Casques bleus**, soldats et policiers, dans des missions de maintien de la paix de l’ONU en Afrique, notamment en République centrafricaine. Il a aussi joué un rôle de médiateur dans des crises, par exemple en Casamance, en Guinée-Bissau et en Gambie, où des forces de la CEDEAO sont intervenues en 2017. Dakar accueille de nombreuses ambassades et des organisations internationales."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas OMVS (qui gère le fleuve Sénégal) et UEMOA (union économique et monétaire), ni CEDEAO (douze pays) et UEMOA (huit pays). Pour chaque organisation, retenez trois éléments : le sigle développé, des membres et un rôle précis. N’écrivez pas que le franc CFA est la monnaie de toute l’Afrique : il est utilisé par huit pays de l’UEMOA et, avec une autre appellation, par six pays d’Afrique centrale."
+        },
+        {
+          "numero": "2.2",
+          "titre": "Un rayonnement culturel, intellectuel et sportif",
+          "contenu": [
+            "Le Sénégal rayonne par sa **culture** et ses **intellectuels** : Léopold Sédar Senghor, poète et premier président, et Cheikh Anta Diop, historien et savant, qui a défendu l’origine africaine de la civilisation égyptienne, sont connus dans le monde entier. Mariama Bâ, avec *Une si longue lettre*, et Sembène Ousmane, père du cinéma africain, ont marqué la littérature et le cinéma. Dakar accueille la biennale d’art contemporain **Dak’Art**, le Festival mondial des arts nègres de 1966 et le Musée des civilisations noires, ouvert en 2018.",
+            "Dans la **musique**, Youssou N’Dour et Baaba Maal font connaître le mbalax et la musique peule. En **sport**, les **Lions de la Teranga** ont remporté la Coupe d’Afrique des nations de football en 2022, le Sénégal brille au basket féminin et masculin, et la lutte reste un sport national. Dakar a été choisie pour organiser les **Jeux olympiques de la jeunesse de 2026**, les premiers organisés en Afrique."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Compter les pays de la CEDEAO qui ne sont pas dans l’UEMOA",
+              "enonce": "La CEDEAO compte 12 pays. Cinq d’entre eux (Sénégal, Côte d’Ivoire, Bénin, Togo, Guinée-Bissau) sont aussi dans l’UEMOA. Combien de pays de la CEDEAO ne sont pas dans l’UEMOA ?",
+              "etapes": [
+                "On soustrait : $12 - 5 = 7$."
+              ],
+              "conclusion": "Sept pays de la CEDEAO, comme le Nigeria, le Ghana ou la Gambie, ne font pas partie de l’UEMOA et n’utilisent pas le franc CFA."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Les enjeux pour l’avenir",
+      "introduction": [
+        "Dans un monde où les pays dépendent les uns des autres, le Sénégal doit saisir des chances et relever des défis."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Chances et défis",
+          "contenu": [
+            "Parmi les **chances** : une position géographique avancée à l’ouest du continent, entre l’Europe, l’Afrique et l’Amérique ; un grand port à Dakar et un nouveau port à Ndayane ; un aéroport international à Diass ; une jeunesse nombreuse et formée ; la découverte du pétrole et du gaz ; une démocratie stable. Le pays attire aussi des investissements et des touristes.",
+            "Parmi les **défis** : réduire la dépendance aux importations et à l’aide extérieure, transformer sur place les produits agricoles et de la pêche, créer des emplois pour les jeunes qui rêvent de partir, mieux protéger l’environnement et rendre l’intégration africaine plus réelle, avec des routes, des chemins de fer et des échanges entre pays voisins.",
+            "Pour réussir, le Sénégal compte sur l’éducation, sur sa diaspora, établie en France, en Italie, aux États-Unis et en Afrique, qui envoie chaque année des sommes importantes à ses familles, et sur l’union avec ses voisins africains."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Développer les sigles",
+      "enonce": "Donnez le nom complet des organisations suivantes : OMVS, UEMOA, CEDEAO.",
+      "corrige_etapes": [
+        "OMVS : Organisation pour la mise en valeur du fleuve Sénégal.",
+        "UEMOA : Union économique et monétaire ouest-africaine.",
+        "CEDEAO : Communauté économique des États de l’Afrique de l’Ouest."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Associer organisation et rôle",
+      "enonce": "Associez chaque organisation à son rôle : OMVS, UEMOA, Union africaine.",
+      "corrige_etapes": [
+        "OMVS : gérer le fleuve Sénégal avec les barrages de Diama et de Manantali.",
+        "UEMOA : monnaie commune (franc CFA) et tarif douanier commun.",
+        "Union africaine : paix, unité et zone de libre-échange continentale."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calculer une différence",
+      "enonce": "La CEDEAO compte 12 pays, dont 5 sont aussi dans l’UEMOA. Combien de pays sont dans la CEDEAO sans être dans l’UEMOA ?",
+      "corrige_etapes": [
+        "On soustrait : $12 - 5 = 7$.",
+        "Sept pays sont dans la CEDEAO sans être dans l’UEMOA.",
+        "Parmi eux figurent le Nigeria et le Ghana."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Intérêt de la coopération",
+      "enonce": "Expliquez en quoi appartenir à la CEDEAO et à l’UEMOA aide le Sénégal.",
+      "corrige_etapes": [
+        "Les marchandises circulent avec moins de taxes entre les pays voisins.",
+        "Une monnaie commune facilite les paiements et les échanges dans l’UEMOA.",
+        "Le port de Dakar sert aux pays enclavés comme le Mali et la paix régionale est mieux défendue."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Rayonnement du Sénégal",
+      "enonce": "Montrez par des exemples précis que le Sénégal rayonne dans le monde.",
+      "corrige_etapes": [
+        "Intellectuels : Senghor, Cheikh Anta Diop, Mariama Bâ, Sembène Ousmane.",
+        "Culture : Dak’Art, Musée des civilisations noires, musique de Youssou N’Dour et Baaba Maal.",
+        "Sport : Lions de la Teranga, basket, lutte, Jeux olympiques de la jeunesse de 2026 à Dakar."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Le Sénégal dans le monde",
+      "enonce": "Sujet : montrez que le Sénégal est ouvert sur l’Afrique et sur le monde.",
+      "corrige_etapes": [
+        "Introduction : aucun pays ne se développe seul ; le Sénégal coopère avec ses voisins et avec le monde.",
+        "Première partie : organisations régionales (OMVS, OMVG, UEMOA, CEDEAO, Union africaine) et leurs avantages.",
+        "Deuxième partie : diplomatie et paix (ONU, Francophonie, OCI, Casques bleus).",
+        "Troisième partie : rayonnement culturel, intellectuel et sportif, avec des exemples précis.",
+        "Conclusion : le Sénégal a des atouts, mais doit relever le défi de l’emploi des jeunes et de l’intégration africaine."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Que signifie UEMOA ?",
+      "options": [
+        "Union économique et monétaire ouest-africaine",
+        "Union des écoles maternelles",
+        "Union des éleveurs",
+        "Union des mers"
+      ],
+      "correctIndex": 0,
+      "explanation": "Huit pays, monnaie commune."
+    },
+    {
+      "question": "Combien de pays compte l’UEMOA ?",
+      "options": [
+        "8",
+        "12",
+        "3",
+        "54"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sénégal, Côte d’Ivoire, Mali, Burkina, Niger, Bénin, Togo, Guinée-Bissau."
+    },
+    {
+      "question": "Quelle organisation gère le fleuve Sénégal ?",
+      "options": [
+        "L’OMVS",
+        "L’OMVG",
+        "L’OCI",
+        "La FIFA"
+      ],
+      "correctIndex": 0,
+      "explanation": "Barrages de Diama et de Manantali."
+    },
+    {
+      "question": "Où est installée la BCEAO ?",
+      "options": [
+        "À Dakar",
+        "À Abidjan",
+        "À Bamako",
+        "À Paris"
+      ],
+      "correctIndex": 0,
+      "explanation": "Banque centrale des États de l’Afrique de l’Ouest."
+    },
+    {
+      "question": "Que facilite la CEDEAO ?",
+      "options": [
+        "La libre circulation des personnes et des biens",
+        "La pêche en haute mer",
+        "Les voyages dans l’espace",
+        "La chasse"
+      ],
+      "correctIndex": 0,
+      "explanation": "Douze pays aujourd’hui."
+    },
+    {
+      "question": "Que lance l’Union africaine pour commercer entre pays africains ?",
+      "options": [
+        "La ZLECAf",
+        "Le TER",
+        "Le PUDC",
+        "Le FDD"
+      ],
+      "correctIndex": 0,
+      "explanation": "Zone de libre-échange continentale."
+    },
+    {
+      "question": "Que sont les Casques bleus ?",
+      "options": [
+        "Des soldats et policiers de l’ONU pour la paix",
+        "Des pêcheurs",
+        "Des arbitres",
+        "Des commerçants"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Sénégal en envoie."
+    },
+    {
+      "question": "Qui a dirigé le Sénégal de 1960 à 1980 ?",
+      "options": [
+        "Léopold Sédar Senghor",
+        "Cheikh Anta Diop",
+        "Sembène Ousmane",
+        "Baaba Maal"
+      ],
+      "correctIndex": 0,
+      "explanation": "Poète et premier président."
+    },
+    {
+      "question": "Quelle biennale d’art se tient à Dakar ?",
+      "options": [
+        "Dak’Art",
+        "Magal",
+        "Gamou",
+        "Kazu Rajab"
+      ],
+      "correctIndex": 0,
+      "explanation": "Art contemporain africain."
+    },
+    {
+      "question": "Quels Jeux Dakar a-t-elle été choisie pour organiser en 2026 ?",
+      "options": [
+        "Les Jeux olympiques de la jeunesse",
+        "La Coupe du monde",
+        "Les Jeux de 2024",
+        "Le Tour de France"
+      ],
+      "correctIndex": 0,
+      "explanation": "Premiers Jeux olympiques organisés en Afrique."
+    },
+    {
+      "question": "Pourquoi le port de Dakar compte-t-il pour le Mali ?",
+      "options": [
+        "C’est un accès à la mer",
+        "C’est son aéroport",
+        "C’est sa capitale",
+        "C’est une mine"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Mali n’a pas de côte."
+    }
+  ],
+  "fiche_memo": [
+    "OMVS : fleuve Sénégal (Diama, Manantali). OMVG : fleuve Gambie.",
+    "UEMOA : 8 pays, franc CFA, BCEAO à Dakar. CEDEAO : 12 pays depuis 2025, libre circulation.",
+    "Union africaine : paix, unité, ZLECAf.",
+    "Monde : ONU, Casques bleus, Francophonie, OCI.",
+    "Rayonnement : Senghor, Cheikh Anta Diop, Mariama Bâ, Sembène Ousmane, Dak’Art.",
+    "Sport : Lions de la Teranga, basket, lutte, JOJ de 2026 à Dakar."
+  ],
+  "lexique": [
+    {
+      "terme": "OMVS",
+      "definition": "Organisation pour la mise en valeur du fleuve Sénégal."
+    },
+    {
+      "terme": "UEMOA",
+      "definition": "Union économique et monétaire ouest-africaine."
+    },
+    {
+      "terme": "CEDEAO",
+      "definition": "Communauté économique des États de l’Afrique de l’Ouest."
+    },
+    {
+      "terme": "Union africaine",
+      "definition": "Organisation de tous les pays du continent."
+    },
+    {
+      "terme": "ZLECAf",
+      "definition": "Zone de libre-échange continentale africaine."
+    },
+    {
+      "terme": "Casques bleus",
+      "definition": "Soldats et policiers de l’ONU pour le maintien de la paix."
+    },
+    {
+      "terme": "Diaspora",
+      "definition": "Population originaire d’un pays et installée à l’étranger."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Sigle",
+      "front": "Que signifie UEMOA ?",
+      "back": "Union économique et monétaire ouest-africaine."
+    },
+    {
+      "tag": "Nombre",
+      "front": "Combien de pays dans l’UEMOA ?",
+      "back": "Huit."
+    },
+    {
+      "tag": "Fleuve",
+      "front": "Que gère l’OMVS ?",
+      "back": "Le fleuve Sénégal et ses barrages."
+    },
+    {
+      "tag": "Monnaie",
+      "front": "Quelle monnaie commune utilise l’UEMOA ?",
+      "back": "Le franc CFA."
+    },
+    {
+      "tag": "Paix",
+      "front": "Que sont les Casques bleus ?",
+      "back": "Des soldats de l’ONU pour la paix."
+    },
+    {
+      "tag": "Culture",
+      "front": "Citez un intellectuel sénégalais.",
+      "back": "Senghor ou Cheikh Anta Diop."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 4 : Synthèse et enjeux du développement",
+  "resume_court": "Présenter la place du Sénégal en Afrique de l’Ouest et dans le monde : organisations régionales (OMVS, OMVG, UEMOA, CEDEAO, Union africaine), organisations mondiales (ONU, Francophonie, OCI), diplomatie et maintien de la paix, rayonnement culturel, intellectuel et sportif.",
+  "schemas": [
+    {
+      "id": "5e-geo-26-monde",
+      "titre": "Schéma : le Sénégal dans l’Afrique et dans le monde",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de l’appartenance du Sénégal à des ensembles régionaux et mondiaux : OMVS et OMVG autour des fleuves, UEMOA, CEDEAO, Union africaine, puis ONU, Francophonie et Organisation de la coopération islamique\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le Sénégal dans l’Afrique et dans le monde</text>\n  <rect x=\"250\" y=\"40\" width=\"220\" height=\"52\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">SÉNÉGAL</text><text x=\"360\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Dakar, capitale</text>\n  <rect x=\"20\" y=\"120\" width=\"210\" height=\"56\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"125\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Fleuves : OMVS, OMVG</text><text x=\"125\" y=\"162\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Sénégal, Gambie, Mali, Mauritanie</text>\n  <rect x=\"255\" y=\"120\" width=\"210\" height=\"56\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Afrique de l’Ouest</text><text x=\"360\" y=\"162\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">UEMOA (8 pays), CEDEAO</text>\n  <rect x=\"490\" y=\"120\" width=\"210\" height=\"56\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"595\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Afrique entière</text><text x=\"595\" y=\"162\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Union africaine, ZLECAf</text>\n  <rect x=\"20\" y=\"210\" width=\"210\" height=\"56\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"125\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Monde</text><text x=\"125\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">ONU, Casques bleus</text>\n  <rect x=\"255\" y=\"210\" width=\"210\" height=\"56\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Langue et culture</text><text x=\"360\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Francophonie, Dak’Art</text>\n  <rect x=\"490\" y=\"210\" width=\"210\" height=\"56\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"595\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Religion et sport</text><text x=\"595\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">OCI, Lions de la Teranga</text>\n  <text x=\"360\" y=\"300\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Coopérer pour se développer et rayonner</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Au centre, le Sénégal, membre de plusieurs organisations."
+        },
+        {
+          "num": 2,
+          "label": "En vert : coopération africaine (fleuves, Afrique de l’Ouest, continent)."
+        },
+        {
+          "num": 3,
+          "label": "En bleu : coopération mondiale, culturelle, religieuse et sportive."
+        }
+      ]
+    }
+  ]
+}

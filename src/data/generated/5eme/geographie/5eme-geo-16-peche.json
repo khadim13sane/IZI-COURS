@@ -1,0 +1,473 @@
+{
+  "id": "5eme-geo-16-peche",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 16,
+  "titre_chapitre": "La pêche",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Expliquer l’upwelling et le rôle du plateau continental.",
+    "Distinguer pêche artisanale, industrielle et continentale.",
+    "Présenter la transformation et la commercialisation du poisson.",
+    "Identifier les menaces de la surpêche et les solutions."
+  ],
+  "prerequis": [
+    "Connaître la façade atlantique du Sénégal.",
+    "Connaître les alizés et les courants marins."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle côte borde le Sénégal ?",
+      "options": [
+        "La côte atlantique",
+        "La côte méditerranéenne",
+        "La mer Rouge",
+        "Aucune côte"
+      ],
+      "correctIndex": 0,
+      "explanation": "Environ 700 km de côtes."
+    },
+    {
+      "question": "Avec quoi pêche-t-on le plus au Sénégal ?",
+      "options": [
+        "Des pirogues",
+        "Des paquebots",
+        "Des sous-marins",
+        "Des avions"
+      ],
+      "correctIndex": 0,
+      "explanation": "La pirogue est le symbole de la pêche artisanale."
+    },
+    {
+      "question": "Quel produit tire-t-on de la mer ?",
+      "options": [
+        "Le poisson",
+        "Le coton",
+        "Le mil",
+        "L’arachide"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thiof, sardinelle, thon."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Des conditions naturelles très favorables",
+      "introduction": [
+        "La pêche est une activité vitale pour le Sénégal : elle nourrit la population, emploie des centaines de milliers de personnes et fournit des devises. Le poisson est la première source de protéines animales de beaucoup de familles, comme le montre le plat national, le *ceebu jën*."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Le plateau continental et l’upwelling",
+          "contenu": [
+            "Le Sénégal possède environ **700 km de côtes** sur l’océan Atlantique. Devant ces côtes, le fond de la mer descend doucement sur de longues distances : c’est un large **plateau continental**, où l’eau est peu profonde et où la lumière du soleil atteint le fond. Les poissons y trouvent de la nourriture, des abris et des zones de reproduction.",
+            "Le deuxième atout est l’**upwelling**. Les alizés qui soufflent du nord-est poussent les eaux chaudes de surface vers le large, ce qui fait remonter près des côtes des eaux froides venues des profondeurs. Ces eaux sont chargées de sels minéraux, qui nourrissent le plancton, minuscules algues et animaux dont se nourrissent les sardinelles, qui à leur tour attirent les thons, les thiofs et les dorades. L’upwelling est particulièrement fort de décembre à mai, ce qui explique que les captures soient abondantes pendant la saison sèche.",
+            "À ces conditions s’ajoutent les eaux calmes des estuaires comme le Saloum et la Casamance, riches en crevettes, huîtres et poissons juvéniles, ainsi que les eaux continentales du fleuve Sénégal et de la Gambie, où l’on pêche des poissons d’eau douce."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "5e-geo-16-upwelling"
+      ]
+    },
+    {
+      "titre": "Pêche artisanale et pêche industrielle",
+      "introduction": [
+        "On distingue plusieurs formes de pêche selon les moyens utilisés et les lieux de pêche."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Une pêche artisanale dominante",
+          "contenu": [
+            "La **pêche artisanale** se pratique avec des **pirogues** en bois, souvent colorées et motorisées, équipées de filets, de lignes ou de palangres. Les marins partent pour quelques heures ou quelques jours et reviennent vendre leur poisson sur la plage. Elle fournit plus de 80 % des captures du pays. Les grands centres sont Saint-Louis (le quartier de Guet Ndar), Cayar, Dakar (Soumbédioune, Yoff), Mbour, Joal-Fadiouth, Kafountine et Djifer.",
+            "Autour de la pêche s’organise toute une filière : les **mareyeurs** achètent le poisson frais et le transportent dans des camions frigorifiques vers les marchés de l’intérieur, les **femmes transformatrices** salent, sèchent, fument ou fermentent le poisson (*kétiakh*, *métora*, *guedj*, *yeet*), les menuisiers construisent les pirogues et les mécaniciens réparent les moteurs."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer la part de la pêche artisanale",
+              "enonce": "Sur 400 000 tonnes de poisson débarquées en un an, 340 000 tonnes proviennent de la pêche artisanale. Quelle part cela représente-t-il ?",
+              "etapes": [
+                "On divise : $\\dfrac{340\\,000}{400\\,000} = 0{,}85$.",
+                "Soit $0{,}85 \\times 100 = 85\\,\\%$."
+              ],
+              "conclusion": "La pêche artisanale fournit 85 % des prises : c’est la forme dominante au Sénégal."
+            }
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Pêche industrielle, continentale et aquaculture",
+          "contenu": [
+            "La **pêche industrielle** utilise de grands navires, des chalutiers et des thoniers, équipés de chambres froides et d’appareils de détection. Ils sont basés surtout au port de Dakar et alimentent les usines de conserves, de farine de poisson et l’exportation. Elle capture surtout des espèces de haute valeur comme le thon, le merlu et les crevettes.",
+            "La **pêche continentale** se pratique dans le fleuve Sénégal, le Saloum, la Casamance et les lacs comme le lac de Guiers. Enfin, l’**aquaculture** (élevage de poissons, de crevettes ou d’huîtres) se développe en Casamance et dans la vallée du fleuve pour compléter une ressource marine qui se raréfie."
+          ],
+          "tableau": {
+            "titre": "Les formes de pêche au Sénégal",
+            "headers": [
+              "Forme",
+              "Moyens",
+              "Lieux",
+              "Destination"
+            ],
+            "rows": [
+              [
+                "Artisanale",
+                "Pirogues, filets, lignes",
+                "Mbour, Joal, Cayar, Saint-Louis",
+                "Marché local, transformation"
+              ],
+              [
+                "Industrielle",
+                "Chalutiers, thoniers",
+                "Port de Dakar",
+                "Conserveries, exportation"
+              ],
+              [
+                "Continentale",
+                "Pirogues, filets",
+                "Fleuve, Saloum, Casamance",
+                "Villages et villes proches"
+              ],
+              [
+                "Aquaculture",
+                "Bassins, cages",
+                "Casamance, vallée du fleuve",
+                "Marché local et export"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Défis : surpêche et gestion durable",
+      "introduction": [
+        "La ressource n’est pas infinie : si l’on pêche plus de poissons qu’ils ne peuvent se reproduire, les stocks s’effondrent."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Les menaces sur la ressource",
+          "contenu": [
+            "La **surpêche** est le premier danger. Le nombre de pirogues a beaucoup augmenté, des filets à mailles trop fines capturent les jeunes poissons avant leur première reproduction, et des navires étrangers, parfois sous licence ou en pêche illégale, prélèvent de grandes quantités. Résultat : les pêcheurs doivent aller plus loin, passer plus de temps en mer et rapportent moins de poissons, comme le thiof ou le mérou, devenus rares et chers.",
+            "D’autres menaces pèsent sur le milieu : la pollution par les eaux usées et les plastiques dans la baie de Hann, la destruction des mangroves qui abritent les alevins, et le réchauffement des eaux. Les accidents en mer sont fréquents, car les pirogues surchargées partent loin avec peu d’équipements de sécurité."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas pêche artisanale (pirogues, petite échelle) et pêche industrielle (grands navires) ; la première fournit pourtant la plus grande partie des captures. Ne dites pas que l’upwelling est un courant chaud : c’est une remontée d’eaux froides. Pour expliquer la surpêche, donnez la cause (trop de bateaux, filets interdits) puis la conséquence (poissons plus rares). Citez toujours un port ou une espèce précise comme exemple."
+        },
+        {
+          "numero": "3.2",
+          "titre": "Pêcher autrement pour durer",
+          "contenu": [
+            "Pour protéger la ressource, le Sénégal impose des **mailles minimales** pour les filets, des **repos biologiques** pendant lesquels certaines pêches sont interdites afin de laisser les poissons se reproduire, et des licences pour limiter le nombre de bateaux. Des **aires marines protégées**, comme celles de Joal-Fadiouth, d’Abéné et du Saloum, servent de zones de reproduction. Les communautés de pêcheurs gèrent aussi des zones locales.",
+            "L’État soutient la sécurité en mer (gilets, balises), la transformation locale du poisson pour créer des emplois, et l’aquaculture. L’objectif est de pêcher assez pour vivre aujourd’hui, mais pas trop pour que les enfants puissent encore pêcher demain : c’est le **développement durable**."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Définir les mots",
+      "enonce": "Définissez upwelling, plateau continental et repos biologique.",
+      "corrige_etapes": [
+        "L’upwelling est la remontée d’eaux froides riches en sels minéraux près des côtes.",
+        "Le plateau continental est une zone peu profonde du fond marin qui prolonge le continent.",
+        "Le repos biologique est une période d’arrêt de la pêche pour laisser les poissons se reproduire."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Citer les ports",
+      "enonce": "Citez quatre ports de pêche artisanale du Sénégal et un port de pêche industrielle.",
+      "corrige_etapes": [
+        "Pêche artisanale : Saint-Louis (Guet Ndar), Cayar, Mbour et Joal.",
+        "Pêche industrielle : le port de Dakar.",
+        "Les pirogues y débarquent le poisson frais qui est vendu ou transformé."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calculer une part",
+      "enonce": "Sur 500 000 tonnes de poisson, 400 000 tonnes viennent de la pêche artisanale. Calculez le pourcentage.",
+      "corrige_etapes": [
+        "On divise : $\\dfrac{400\\,000}{500\\,000} = 0{,}8$.",
+        "Soit $0{,}8 \\times 100 = 80\\,\\%$.",
+        "La pêche artisanale fournit donc 80 % des prises."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Le rôle des femmes",
+      "enonce": "Expliquez le rôle des femmes dans la filière du poisson.",
+      "corrige_etapes": [
+        "Elles achètent le poisson sur la plage et le revendent sur les marchés.",
+        "Elles le transforment : salage, séchage, fumage et fermentation (kétiakh, métora, guedj).",
+        "Elles créent ainsi des emplois et une valeur ajoutée qui reste dans le pays."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Les causes de la surpêche",
+      "enonce": "Montrez pourquoi le poisson devient plus rare sur les côtes sénégalaises et proposez deux solutions.",
+      "corrige_etapes": [
+        "Trop de pirogues, des filets à mailles fines et des navires étrangers capturent plus de poissons que la mer n’en produit.",
+        "Résultat : les prises baissent, les pêcheurs vont plus loin et les prix augmentent.",
+        "Solutions : repos biologique, contrôle des licences et des mailles, aires marines protégées et aquaculture."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "La pêche au Sénégal",
+      "enonce": "Sujet : présentez les atouts de la pêche sénégalaise, ses formes et les défis de la gestion durable.",
+      "corrige_etapes": [
+        "Introduction : la pêche nourrit et fait vivre des centaines de milliers de Sénégalais.",
+        "Première partie : 700 km de côtes, un large plateau continental et l’upwelling rendent la mer très poissonneuse.",
+        "Deuxième partie : la pêche artisanale (plus de 80 % des prises), la pêche industrielle à Dakar, la pêche continentale et l’aquaculture ; les femmes transforment le poisson.",
+        "Troisième partie : surpêche, pollution et pêche illégale menacent la ressource ; repos biologique, mailles minimales et aires protégées la protègent.",
+        "Conclusion : une pêche durable garantira la nourriture et les emplois des générations futures."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Comment s’appelle la remontée d’eaux froides riches en sels minéraux ?",
+      "options": [
+        "L’upwelling",
+        "L’harmattan",
+        "Le ruissellement",
+        "La mousson"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle nourrit le plancton."
+    },
+    {
+      "question": "Quelle longueur de côtes a environ le Sénégal ?",
+      "options": [
+        "700 km",
+        "70 km",
+        "7 000 km",
+        "20 km"
+      ],
+      "correctIndex": 0,
+      "explanation": "Façade atlantique."
+    },
+    {
+      "question": "Quelle forme de pêche fournit plus de 80 % des captures ?",
+      "options": [
+        "La pêche artisanale",
+        "La pêche industrielle",
+        "La pêche sous-marine",
+        "La pêche glaciaire"
+      ],
+      "correctIndex": 0,
+      "explanation": "En pirogue."
+    },
+    {
+      "question": "Quel quartier de Saint-Louis est célèbre pour ses pêcheurs ?",
+      "options": [
+        "Guet Ndar",
+        "Plateau",
+        "Médina",
+        "Almadies"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il compte des milliers de pirogues."
+    },
+    {
+      "question": "Où sont basés les chalutiers et thoniers ?",
+      "options": [
+        "Au port de Dakar",
+        "À Kédougou",
+        "À Matam",
+        "À Kolda"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pour les conserveries."
+    },
+    {
+      "question": "Que transforment surtout les femmes ?",
+      "options": [
+        "Le poisson",
+        "Le coton",
+        "Le ciment",
+        "Le pétrole"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kétiakh, métora, guedj."
+    },
+    {
+      "question": "Qu’est-ce que la surpêche ?",
+      "options": [
+        "Pêcher plus que la mer ne peut renouveler",
+        "Pêcher la nuit",
+        "Pêcher en famille",
+        "Pêcher au large"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les stocks baissent."
+    },
+    {
+      "question": "Pourquoi interdit-on les filets à mailles très fines ?",
+      "options": [
+        "Ils capturent les jeunes poissons",
+        "Ils sont trop lourds",
+        "Ils sont trop chers",
+        "Ils attirent les requins"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les alevins doivent grandir."
+    },
+    {
+      "question": "Quel est un exemple d’aire marine protégée ?",
+      "options": [
+        "Joal-Fadiouth",
+        "Tambacounda",
+        "Kédougou",
+        "Louga"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle protège la reproduction."
+    },
+    {
+      "question": "Que désigne le mareyeur ?",
+      "options": [
+        "Le commerçant de poisson frais",
+        "Le constructeur de pirogues",
+        "Le garde-côte",
+        "Le tisserand"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il transporte vers les marchés."
+    },
+    {
+      "question": "Quelle activité compense la raréfaction du poisson sauvage ?",
+      "options": [
+        "L’aquaculture",
+        "La chasse",
+        "L’orpaillage",
+        "La riziculture pluviale"
+      ],
+      "correctIndex": 0,
+      "explanation": "Élevage de poissons et de crevettes."
+    }
+  ],
+  "fiche_memo": [
+    "Atouts : 700 km de côtes, plateau continental large, upwelling.",
+    "Pêche artisanale : plus de 80 % des captures, pirogues à Saint-Louis, Cayar, Mbour, Joal.",
+    "Pêche industrielle : chalutiers et thoniers basés à Dakar, conserveries.",
+    "Femmes : mareyage et transformation (kétiakh, métora, guedj).",
+    "Menaces : surpêche, filets interdits, pêche illégale, pollution.",
+    "Solutions : repos biologique, mailles minimales, aires marines protégées, aquaculture."
+  ],
+  "lexique": [
+    {
+      "terme": "Upwelling",
+      "definition": "Remontée d’eaux froides riches en sels minéraux près des côtes."
+    },
+    {
+      "terme": "Plateau continental",
+      "definition": "Fond marin peu profond prolongeant le continent."
+    },
+    {
+      "terme": "Pêche artisanale",
+      "definition": "Pêche en pirogue à petite échelle."
+    },
+    {
+      "terme": "Pêche industrielle",
+      "definition": "Pêche en grands navires équipés."
+    },
+    {
+      "terme": "Surpêche",
+      "definition": "Capture excessive qui épuise les stocks de poissons."
+    },
+    {
+      "terme": "Repos biologique",
+      "definition": "Arrêt temporaire de la pêche pour la reproduction."
+    },
+    {
+      "terme": "Aquaculture",
+      "definition": "Élevage de poissons, crustacés ou coquillages."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Mot",
+      "front": "Qu’est-ce que l’upwelling ?",
+      "back": "Une remontée d’eaux froides riches en plancton."
+    },
+    {
+      "tag": "Chiffre",
+      "front": "Quelle part des prises vient de la pêche artisanale ?",
+      "back": "Plus de 80 %."
+    },
+    {
+      "tag": "Port",
+      "front": "Citez un port de pêche artisanale.",
+      "back": "Mbour, Joal, Cayar ou Saint-Louis."
+    },
+    {
+      "tag": "Rôle",
+      "front": "Que font les femmes dans la filière ?",
+      "back": "Elles transforment et vendent le poisson."
+    },
+    {
+      "tag": "Menace",
+      "front": "Quelle est la principale menace ?",
+      "back": "La surpêche."
+    },
+    {
+      "tag": "Solution",
+      "front": "Citez une mesure de gestion durable.",
+      "back": "Le repos biologique ou les mailles minimales."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : Les activités économiques du Sénégal",
+  "resume_court": "Expliquer pourquoi les côtes sénégalaises sont poissonneuses (plateau continental, upwelling), distinguer la pêche artisanale, la pêche industrielle et la pêche continentale, présenter la transformation du poisson et les enjeux de la surpêche et de la gestion durable.",
+  "schemas": [
+    {
+      "id": "5e-geo-16-upwelling",
+      "titre": "Schéma : l’upwelling devant les côtes sénégalaises",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de l’upwelling : les alizés poussent l’eau chaude de surface vers le large et font remonter des eaux froides riches en plancton qui attirent les poissons\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">L’upwelling, source de la richesse en poissons</text>\n  <rect x=\"40\" y=\"50\" width=\"640\" height=\"30\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Eau chaude de surface, poussée vers le large par les alizés</text>\n  <rect x=\"40\" y=\"80\" width=\"640\" height=\"150\" fill=\"#EFF6FF\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Eau froide profonde, riche en sels minéraux et en plancton</text>\n  <line x1=\"150\" y1=\"215\" x2=\"150\" y2=\"105\" stroke=\"#E85D3F\" stroke-width=\"3\"/><polygon points=\"142,115 150,95 158,115\" fill=\"#E85D3F\"/>\n  <line x1=\"300\" y1=\"215\" x2=\"300\" y2=\"105\" stroke=\"#E85D3F\" stroke-width=\"3\"/><polygon points=\"292,115 300,95 308,115\" fill=\"#E85D3F\"/>\n  <text x=\"225\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">remontée</text>\n  <rect x=\"420\" y=\"100\" width=\"240\" height=\"100\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"540\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Plancton abondant</text><text x=\"540\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">sardinelles, thiofs, thons</text><text x=\"540\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">pirogues de Mbour, Joal,</text><text x=\"540\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Cayar et Saint-Louis</text>\n  <text x=\"360\" y=\"285\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Plateau continental large + upwelling = côtes très poissonneuses</text>\n  <text x=\"360\" y=\"308\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Il faut protéger la ressource pour qu’elle dure</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Les alizés poussent l’eau chaude de surface vers le large."
+        },
+        {
+          "num": 2,
+          "label": "Des eaux froides riches en sels minéraux remontent près des côtes."
+        },
+        {
+          "num": 3,
+          "label": "Le plancton se multiplie et attire les bancs de poissons que pêchent les pirogues."
+        }
+      ]
+    }
+  ]
+}

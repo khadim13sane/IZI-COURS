@@ -1,0 +1,468 @@
+{
+  "id": "5eme-geo-24-regionalisation-developpement",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 24,
+  "titre_chapitre": "Régionalisation et développement communautaire",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Définir décentralisation et collectivité territoriale.",
+    "Présenter les étapes de la décentralisation.",
+    "Citer les compétences des communes et des départements.",
+    "Expliquer le rôle du développement communautaire."
+  ],
+  "prerequis": [
+    "Connaître les régions et les villes du Sénégal.",
+    "Connaître les disparités régionales."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Qui dirige une commune ?",
+      "options": [
+        "Le maire",
+        "Le pêcheur",
+        "Le douanier",
+        "Le pilote"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il est élu par le conseil municipal."
+    },
+    {
+      "question": "Qu’est-ce qu’une élection locale ?",
+      "options": [
+        "Un vote pour choisir les élus de sa commune",
+        "Un vote à l’étranger",
+        "Un match",
+        "Un concours"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les habitants choisissent leurs élus."
+    },
+    {
+      "question": "Que fait un GIE ?",
+      "options": [
+        "Il regroupe des personnes pour une activité économique",
+        "Il fabrique des routes",
+        "Il gère un aéroport",
+        "Il garde les frontières"
+      ],
+      "correctIndex": 0,
+      "explanation": "Groupement d’intérêt économique."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "De la régionalisation à l’Acte III de la décentralisation",
+      "introduction": [
+        "Dans un pays, l’État ne peut pas décider seul de tout ce qui concerne chaque village. La **décentralisation** est le transfert de certaines compétences et de moyens de l’État à des **collectivités territoriales** (communes, départements) dirigées par des élus locaux."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les grandes étapes",
+          "contenu": [
+            "Dès la période coloniale, des **communes** comme Saint-Louis, Gorée, Rufisque et Dakar, appelées les Quatre Communes, ont eu des élus. Après l’indépendance, une loi de **1972** a créé les communautés rurales pour gérer les affaires des villages. En **1996**, la **régionalisation** a fait des régions des collectivités territoriales et a transféré neuf domaines de compétences : éducation, santé, urbanisme, environnement, culture, jeunesse, sport, planification et domaines.",
+            "En **2013**, l’**Acte III de la décentralisation** a généralisé les **communes** sur tout le territoire (urbaines et rurales) et érigé les **départements** en collectivités territoriales, avec un Conseil départemental élu. Les anciennes communautés rurales sont devenues des communes. Le pays compte aujourd’hui plus de 550 communes et 46 départements.",
+            "Avec cette réforme, les régions ne sont plus des collectivités territoriales mais des circonscriptions administratives où l’État est représenté par le gouverneur, tandis que les communes et les départements sont dirigés par des élus."
+          ],
+          "tableau": {
+            "titre": "Les étapes de la décentralisation",
+            "headers": [
+              "Date",
+              "Réforme",
+              "Effet principal"
+            ],
+            "rows": [
+              [
+                "XIXe siècle",
+                "Les Quatre Communes",
+                "Premiers élus locaux (Saint-Louis, Gorée, Rufisque, Dakar)"
+              ],
+              [
+                "1972",
+                "Communautés rurales",
+                "Gestion locale des villages"
+              ],
+              [
+                "1996",
+                "Régionalisation",
+                "Région devenue collectivité, transfert de compétences"
+              ],
+              [
+                "2013",
+                "Acte III",
+                "Communes partout, départements collectivités"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "5e-geo-24-decentralisation"
+      ]
+    },
+    {
+      "titre": "Compétences et ressources des collectivités",
+      "introduction": [
+        "Une collectivité territoriale est une partie du territoire qui s’administre elle-même par des élus, avec un budget et des compétences propres."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Ce que font les communes et les départements",
+          "contenu": [
+            "Les collectivités reçoivent de l’État des compétences proches du quotidien : l’**état civil** (naissances, mariages, décès), la gestion des **écoles élémentaires** et parfois des collèges, les **postes de santé**, l’**assainissement** et la collecte des ordures, les **marchés**, les **routes communales**, l’eau et la culture. Le maire et le conseil municipal décident du budget, des marchés, de l’aménagement de la commune. Le conseil départemental coordonne des projets plus larges, comme des routes, des équipements sportifs et la planification.",
+            "Les habitants peuvent participer aux décisions : ils votent pour élire leurs conseillers, assistent aux réunions et signalent leurs besoins. Chaque commune élabore un **plan de développement communal** qui fixe ses priorités."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Les ressources des collectivités",
+          "contenu": [
+            "Pour agir, les collectivités disposent de **ressources propres** : impôts locaux, taxes sur les marchés, patentes, droits d’occupation, revenus de leurs biens. L’État leur verse des **dotations**, comme le Fonds de dotation de la décentralisation (FDD) et le Fonds d’équipement des collectivités territoriales (FECT), qui complètent leurs moyens.",
+            "Beaucoup de communes rurales ont peu de ressources. Elles dépendent des transferts de l’État et des partenaires, et parfois d’une diaspora généreuse. La **coopération décentralisée**, c’est-à-dire le jumelage avec des communes étrangères, apporte aussi des projets d’écoles ou de puits."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer le budget par habitant",
+              "enonce": "Une commune de 25 000 habitants dispose d’un budget annuel de 150 000 000 FCFA. Quel budget y a-t-il par habitant ?",
+              "etapes": [
+                "On divise le budget par la population : $\\dfrac{150\\,000\\,000}{25\\,000} = 6\\,000$."
+              ],
+              "conclusion": "La commune dispose de 6 000 FCFA par habitant et par an, une somme modeste pour construire des écoles, des puits et des routes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Le développement communautaire et citoyen",
+      "introduction": [
+        "Le développement local ne dépend pas seulement des élus : il repose sur la mobilisation de tous les habitants."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Les acteurs du développement communautaire",
+          "contenu": [
+            "Le **développement communautaire** est l’action de la population d’une localité pour améliorer elle-même ses conditions de vie. Il s’appuie sur les **groupements de promotion féminine** (GPF), qui gèrent des moulins à mil, des jardins maraîchers ou des tontines, sur les **groupements d’intérêt économique** (GIE), sur les **associations sportives et culturelles** (ASC) de jeunes, sur les comités de quartier, les mutuelles de santé et les banques de céréales.",
+            "La **diaspora** joue aussi un rôle important : des émigrés de Matam, de Kolda ou de Podor financent des salles de classe, des postes de santé, des forages et des mosquées dans leur village d’origine. Des organisations non gouvernementales et des partenaires étrangers soutiennent ces initiatives."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas décentralisation (transfert de compétences à des collectivités élues) et déconcentration (l’État envoie ses représentants, comme le préfet, dans les régions). Ne dites pas que le maire est nommé : il est choisi par le conseil municipal élu. Pour illustrer le développement communautaire, donnez toujours un acteur précis (GPF, GIE, jeunes, diaspora) et une réalisation concrète (puits, école, reboisement)."
+        },
+        {
+          "numero": "3.2",
+          "titre": "Limites et conditions de réussite",
+          "contenu": [
+            "La décentralisation rencontre des difficultés : manque de ressources et de personnel formé dans les communes rurales, retard dans les transferts de l’État, risque de mauvaise gestion et faible participation des citoyens. Pour réussir, il faut former les élus et les agents, rendre les budgets publics et compréhensibles, associer les femmes et les jeunes aux décisions, et aider les communes à générer leurs propres revenus.",
+            "Un développement local réussi est celui où les élus, les habitants, les associations et l’État travaillent ensemble pour répondre aux besoins concrets de la population : école, santé, eau, route, emploi.",
+            "Par exemple, dans une commune rurale du Sine-Saloum, le maire peut décider avec les chefs de village et les femmes du groupement de construire un magasin de stockage pour les récoltes de mil, un puits avec un abreuvoir pour le bétail et un petit marché couvert. Chacun contribue selon ses moyens : la commune finance la dalle, la diaspora apporte le ciment et les villageois fournissent le travail."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Définir les mots",
+      "enonce": "Définissez décentralisation, collectivité territoriale et développement communautaire.",
+      "corrige_etapes": [
+        "La décentralisation est le transfert de compétences de l’État à des collectivités locales élues.",
+        "Une collectivité territoriale est une commune ou un département qui s’administre par des élus avec un budget propre.",
+        "Le développement communautaire est l’action des habitants pour améliorer eux-mêmes leur vie locale."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Classer les compétences",
+      "enonce": "Classez parmi les compétences d’une commune : état civil, défense nationale, écoles élémentaires, marchés, monnaie nationale.",
+      "corrige_etapes": [
+        "Compétences communales : l’état civil, les écoles élémentaires et les marchés.",
+        "Compétences de l’État : la défense nationale et la monnaie.",
+        "Les communes s’occupent de ce qui touche la vie quotidienne."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calculer un budget par habitant",
+      "enonce": "Une commune de 20 000 habitants a un budget de 120 000 000 FCFA. Calculez le budget par habitant.",
+      "corrige_etapes": [
+        "On divise : $\\dfrac{120\\,000\\,000}{20\\,000} = 6\\,000$.",
+        "Le budget est de 6 000 FCFA par habitant et par an.",
+        "C’est peu pour financer écoles, routes, santé et assainissement."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Les étapes de la décentralisation",
+      "enonce": "Présentez en quelques lignes les étapes de la décentralisation au Sénégal.",
+      "corrige_etapes": [
+        "Les Quatre Communes sont les premières à avoir des élus locaux.",
+        "En 1996, la régionalisation transfère neuf domaines de compétences.",
+        "En 2013, l’Acte III généralise les communes et fait des départements des collectivités territoriales."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Le rôle des habitants",
+      "enonce": "Montrez comment les habitants participent au développement de leur localité.",
+      "corrige_etapes": [
+        "Ils votent pour leurs conseillers et assistent aux réunions de la commune.",
+        "Groupements de femmes, GIE et associations de jeunes réalisent des projets.",
+        "La diaspora finance des écoles, des puits ou des postes de santé."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Décentralisation et développement local",
+      "enonce": "Sujet : présentez la décentralisation au Sénégal et le rôle du développement communautaire.",
+      "corrige_etapes": [
+        "Introduction : pour rapprocher la décision des citoyens, le Sénégal a décentralisé son administration.",
+        "Première partie : étapes de la régionalisation de 1996 à l’Acte III de 2013 avec communes et départements élus.",
+        "Deuxième partie : compétences locales (état civil, écoles, santé, marchés), ressources (impôts locaux et dotations de l’État).",
+        "Troisième partie : développement communautaire grâce aux GPF, GIE, associations de jeunes et diaspora, avec des limites de moyens.",
+        "Conclusion : un développement local réussi repose sur l’union des élus, des habitants et de l’État."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Que signifie décentraliser ?",
+      "options": [
+        "Transférer des compétences de l’État à des collectivités",
+        "Concentrer tout à Dakar",
+        "Fermer les communes",
+        "Supprimer les élections"
+      ],
+      "correctIndex": 0,
+      "explanation": "On rapproche les décisions des citoyens."
+    },
+    {
+      "question": "Quelle réforme date de 1996 ?",
+      "options": [
+        "La régionalisation",
+        "L’Acte III",
+        "L’indépendance",
+        "Le TER"
+      ],
+      "correctIndex": 0,
+      "explanation": "Neuf domaines transférés."
+    },
+    {
+      "question": "Quelle réforme date de 2013 ?",
+      "options": [
+        "L’Acte III",
+        "La régionalisation",
+        "Les Quatre Communes",
+        "Le PUDC"
+      ],
+      "correctIndex": 0,
+      "explanation": "Communes partout, départements collectivités."
+    },
+    {
+      "question": "Qui dirige une commune ?",
+      "options": [
+        "Le maire",
+        "Le préfet",
+        "Le gouverneur",
+        "Le ministre"
+      ],
+      "correctIndex": 0,
+      "explanation": "Élu par le conseil municipal."
+    },
+    {
+      "question": "Quelle compétence est communale ?",
+      "options": [
+        "L’état civil",
+        "La défense nationale",
+        "La monnaie",
+        "La diplomatie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Naissances, mariages, décès."
+    },
+    {
+      "question": "Que sont les GPF ?",
+      "options": [
+        "Des groupements de promotion féminine",
+        "Des ports de pêche",
+        "Des usines",
+        "Des parcs nationaux"
+      ],
+      "correctIndex": 0,
+      "explanation": "Moulins, jardins, tontines."
+    },
+    {
+      "question": "Que finance souvent la diaspora ?",
+      "options": [
+        "Des écoles et des puits",
+        "Des volcans",
+        "Des glaciers",
+        "Des sous-marins"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dans le village d’origine."
+    },
+    {
+      "question": "Quelles ressources ont les collectivités ?",
+      "options": [
+        "Impôts locaux et dotations de l’État",
+        "Pétrole uniquement",
+        "Aucune",
+        "Dons des étrangers seulement"
+      ],
+      "correctIndex": 0,
+      "explanation": "FDD et FECT."
+    },
+    {
+      "question": "Que désigne la coopération décentralisée ?",
+      "options": [
+        "Le jumelage entre collectivités",
+        "Un impôt",
+        "Un marché",
+        "Une élection"
+      ],
+      "correctIndex": 0,
+      "explanation": "Projets d’écoles et de puits."
+    },
+    {
+      "question": "Quelle limite pèse sur les communes rurales ?",
+      "options": [
+        "Le manque de ressources",
+        "Le trop-plein d’argent",
+        "L’absence d’habitants",
+        "La neige"
+      ],
+      "correctIndex": 0,
+      "explanation": "Budgets faibles."
+    },
+    {
+      "question": "Que gère souvent un GIE ?",
+      "options": [
+        "Une activité économique commune",
+        "Une armée",
+        "Un aéroport",
+        "Une ambassade"
+      ],
+      "correctIndex": 0,
+      "explanation": "Groupement d’intérêt économique."
+    }
+  ],
+  "fiche_memo": [
+    "Décentralisation : transfert de compétences de l’État à des collectivités élues.",
+    "Étapes : Quatre Communes, 1972, régionalisation de 1996, Acte III de 2013.",
+    "Collectivités : communes et départements ; maire et conseil élus.",
+    "Compétences : état civil, écoles, santé de base, marchés, assainissement.",
+    "Ressources : impôts locaux, taxes, dotations de l’État.",
+    "Développement communautaire : GPF, GIE, associations de jeunes, diaspora."
+  ],
+  "lexique": [
+    {
+      "terme": "Décentralisation",
+      "definition": "Transfert de compétences de l’État aux collectivités locales."
+    },
+    {
+      "terme": "Collectivité territoriale",
+      "definition": "Commune ou département administré par des élus."
+    },
+    {
+      "terme": "Commune",
+      "definition": "Collectivité de base, dirigée par un maire."
+    },
+    {
+      "terme": "Département",
+      "definition": "Collectivité territoriale dirigée par un conseil départemental."
+    },
+    {
+      "terme": "GIE",
+      "definition": "Groupement d’intérêt économique."
+    },
+    {
+      "terme": "Développement communautaire",
+      "definition": "Action de la population pour améliorer ses conditions de vie."
+    },
+    {
+      "terme": "Plan de développement communal",
+      "definition": "Document fixant les priorités d’une commune."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Mot",
+      "front": "Que signifie décentraliser ?",
+      "back": "Donner des compétences aux collectivités locales."
+    },
+    {
+      "tag": "Date",
+      "front": "Quelle réforme date de 2013 ?",
+      "back": "L’Acte III de la décentralisation."
+    },
+    {
+      "tag": "Acteur",
+      "front": "Qui dirige une commune ?",
+      "back": "Le maire."
+    },
+    {
+      "tag": "Compétence",
+      "front": "Citez une compétence communale.",
+      "back": "L’état civil ou les écoles élémentaires."
+    },
+    {
+      "tag": "Ressource",
+      "front": "Citez une ressource locale.",
+      "back": "Les impôts locaux ou les dotations de l’État."
+    },
+    {
+      "tag": "Acteur",
+      "front": "Qui finance des projets au village ?",
+      "back": "La diaspora et les groupements."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 4 : Synthèse et enjeux du développement",
+  "resume_court": "Comprendre le principe de la décentralisation au Sénégal (régionalisation de 1996, Acte III de 2013), connaître les collectivités territoriales (communes et départements), leurs compétences et leurs ressources, et présenter le rôle des habitants, des groupements, des associations et de la diaspora dans le développement communautaire.",
+  "schemas": [
+    {
+      "id": "5e-geo-24-decentralisation",
+      "titre": "Schéma : décentralisation et développement communautaire",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la décentralisation au Sénégal : l’État transfère des compétences aux collectivités territoriales, départements et communes, qui travaillent avec les habitants, les groupements de femmes, les associations de jeunes et la diaspora\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Décentralisation et développement local</text>\n  <rect x=\"250\" y=\"40\" width=\"220\" height=\"62\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">État</text><text x=\"360\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">transfère compétences et moyens</text>\n  <rect x=\"100\" y=\"130\" width=\"220\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"210\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Département</text><text x=\"210\" y=\"174\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Conseil départemental élu</text>\n  <rect x=\"400\" y=\"130\" width=\"220\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"510\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Commune</text><text x=\"510\" y=\"174\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">maire et conseil municipal élus</text>\n  <rect x=\"20\" y=\"230\" width=\"210\" height=\"62\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"125\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Groupements de femmes</text><text x=\"125\" y=\"274\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">GPF, GIE</text>\n  <rect x=\"255\" y=\"230\" width=\"210\" height=\"62\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Associations de jeunes</text><text x=\"360\" y=\"274\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">ASC, comités de quartier</text>\n  <rect x=\"490\" y=\"230\" width=\"210\" height=\"62\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"595\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Diaspora</text><text x=\"595\" y=\"274\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">écoles, puits, santé</text>\n  <text x=\"360\" y=\"318\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Décider près des citoyens et avec eux</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "L’État transfère des compétences et des moyens aux communes et aux départements."
+        },
+        {
+          "num": 2,
+          "label": "Les élus locaux décident avec les habitants des projets de leur collectivité."
+        },
+        {
+          "num": 3,
+          "label": "Groupements de femmes, associations de jeunes et diaspora participent au développement communautaire."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,482 @@
+{
+  "id": "5eme-geo-23-disparites-regionales",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 23,
+  "titre_chapitre": "Les disparités régionales",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Définir disparité régionale.",
+    "Mesurer les contrastes entre l’ouest et l’intérieur.",
+    "Expliquer les causes des inégalités.",
+    "Présenter les politiques d’aménagement du territoire."
+  ],
+  "prerequis": [
+    "Connaître la répartition de la population.",
+    "Connaître les villes et les réseaux de transport."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle région concentre le plus d’emplois ?",
+      "options": [
+        "Dakar",
+        "Kédougou",
+        "Matam",
+        "Sédhiou"
+      ],
+      "correctIndex": 0,
+      "explanation": "La capitale attire."
+    },
+    {
+      "question": "Que signifie enclavé ?",
+      "options": [
+        "Difficile d’accès",
+        "Très riche",
+        "Très peuplé",
+        "Situé sur la côte"
+      ],
+      "correctIndex": 0,
+      "explanation": "Éloigné des routes et des marchés."
+    },
+    {
+      "question": "Quelle région est dans l’extrême sud-est ?",
+      "options": [
+        "Kédougou",
+        "Louga",
+        "Thiès",
+        "Saint-Louis"
+      ],
+      "correctIndex": 0,
+      "explanation": "Aux frontières de la Guinée et du Mali."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Constat : un fort contraste entre l’ouest et l’intérieur",
+      "introduction": [
+        "Une **disparité régionale** est une inégalité de richesse, d’équipements ou de population entre des régions d’un même pays. Le Sénégal est divisé en 14 régions, et leur niveau de développement est très inégal."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Une façade ouest privilégiée",
+          "contenu": [
+            "La **façade atlantique**, de Dakar à Thiès et Mbour, concentre la majorité des emplois formels, des usines, des banques, des universités, des hôpitaux spécialisés, des routes goudronnées et du réseau électrique. Elle abrite le port, l’aéroport et le siège de l’administration. Les revenus y sont plus élevés et la densité de population très forte : Dakar compte plusieurs milliers d’habitants par kilomètre carré.",
+            "Le **Bassin arachidier** (Diourbel, Kaolack, Fatick) et la région de Saint-Louis forment une deuxième couronne moins bien équipée mais mieux reliée que l’est. Des villes comme Touba ou Kaolack y jouent un rôle de relais."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Un intérieur et des périphéries moins équipés",
+          "contenu": [
+            "À l’inverse, plusieurs régions de l’est et du sud, comme **Kédougou, Tambacounda, Matam, Kaffrine, Sédhiou et Kolda**, connaissent un taux de pauvreté plus élevé, moins d’écoles secondaires, moins de médecins, moins de routes bitumées et moins d’électricité. La densité de population y est faible. Certaines zones, comme les îles du Saloum, le Ferlo ou les villages du Sénégal oriental, sont éloignées de tout service de santé.",
+            "Ces régions possèdent pourtant de grandes richesses : l’or de Kédougou, les terres irrigables de Matam et du fleuve, le bétail du Ferlo, les forêts de Casamance et le tourisme de nature. Ce sont leurs équipements, et non leurs ressources, qui manquent."
+          ],
+          "tableau": {
+            "titre": "Comparer deux ensembles de régions",
+            "headers": [
+              "Critère",
+              "Façade ouest (Dakar, Thiès)",
+              "Régions de l’est et du sud"
+            ],
+            "rows": [
+              [
+                "Emplois formels",
+                "Nombreux",
+                "Rares"
+              ],
+              [
+                "Routes et électricité",
+                "Bien desservies",
+                "Plus limitées"
+              ],
+              [
+                "Écoles et hôpitaux",
+                "Universités, hôpitaux spécialisés",
+                "Peu d’établissements, éloignés"
+              ],
+              [
+                "Densité",
+                "Très élevée",
+                "Faible"
+              ],
+              [
+                "Pauvreté",
+                "Plus faible",
+                "Plus forte"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "5e-geo-23-disparites"
+      ]
+    },
+    {
+      "titre": "Causes historiques et géographiques",
+      "introduction": [
+        "Ces écarts ne sont pas le fruit du hasard : ils ont plusieurs origines qui se cumulent depuis plus d’un siècle."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "L’héritage historique",
+          "contenu": [
+            "À l’époque coloniale, l’administration a construit les routes, le chemin de fer et le port là où l’on pouvait cultiver et exporter l’arachide : le long de la ligne Dakar-Saint-Louis et dans le Bassin arachidier. Dakar est devenue la capitale de l’Afrique-Occidentale française, ce qui y a concentré l’administration, les banques et les écoles. Les régions de l’est et du sud, jugées peu rentables, ont reçu peu d’investissements.",
+            "Après l’indépendance en 1960, l’attraction de Dakar s’est renforcée : les jeunes ont migré vers la capitale, qui a gagné encore plus d’emplois et d’équipements, ce qui a creusé les écarts.",
+            "Aujourd’hui encore, un élève de Kédougou ou de Matam qui veut suivre une formation supérieure rare doit souvent partir étudier à Dakar, à Saint-Louis ou à Thiès, loin de sa famille. Une femme enceinte d’un village isolé du Sénégal oriental peut devoir parcourir plusieurs dizaines de kilomètres pour atteindre un centre de santé équipé. Ces exemples montrent concrètement ce que signifie vivre loin des équipements."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Comparer deux densités",
+              "enonce": "Une région compte 4 500 000 habitants sur 550 km² et une autre 330 000 habitants sur 16 000 km². Calculez la densité de chacune.",
+              "etapes": [
+                "Première région : $\\dfrac{4\\,500\\,000}{550} \\approx 8\\,182$ habitants par km².",
+                "Seconde région : $\\dfrac{330\\,000}{16\\,000} \\approx 21$ habitants par km²."
+              ],
+              "conclusion": "La première est environ 390 fois plus dense que la seconde : les contrastes de peuplement sont énormes."
+            }
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Les contraintes naturelles et l’enclavement",
+          "contenu": [
+            "Certaines régions subissent des contraintes naturelles : la **sécheresse** et les sols pauvres du Ferlo, les crues du fleuve à Matam, les terrains accidentés du Sénégal oriental, les eaux salées du Saloum et de la Basse-Casamance. L’**enclavement** aggrave la situation : la Casamance a longtemps été séparée du reste du pays par la Gambie, Kédougou est à plus de 700 km de Dakar, et beaucoup de villages sont isolés pendant l’hivernage.",
+            "Dans la région de Casamance, un conflit armé a freiné pendant des années l’investissement et l’activité économique, même si la situation s’est améliorée."
+          ],
+          "attention": "Méthode et pièges fréquents : ne dites pas que les régions de l’est sont pauvres en ressources : elles ont de grandes richesses mais manquent d’équipements. Ne confondez pas disparité (inégalité) et exode (déplacement) : l’exode est une conséquence des disparités. Pour expliquer un écart, donnez toujours une cause historique, une cause naturelle et une cause humaine. Citez des régions précises : Dakar, Thiès, Kédougou, Matam."
+        }
+      ]
+    },
+    {
+      "titre": "Corriger les déséquilibres",
+      "introduction": [
+        "L’**aménagement du territoire** est l’ensemble des actions de l’État pour répartir plus équitablement la population, les activités et les équipements sur tout le pays."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Les politiques de rééquilibrage",
+          "contenu": [
+            "L’État crée de nouveaux **pôles régionaux** : universités à Saint-Louis, Thiès, Bambey, Ziguinchor, Kaolack et Kédougou, hôpitaux régionaux, lycées techniques, ports secs. Il réalise des **routes et des ponts** pour désenclaver les régions, comme le pont de Sénégambie, l’autoroute vers Touba et la route de Kédougou. Le **PUDC** (Programme d’urgence de développement communautaire) installe des pistes rurales, des forages, des unités de transformation et des équipements solaires dans les villages. L’**électrification rurale** étend le réseau.",
+            "L’État soutient aussi l’**agriculture irriguée** dans la vallée du fleuve, la valorisation des mines à Kédougou, le tourisme de nature en Casamance et au Saloum, et la décentralisation, qui donne plus de moyens aux communes."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Valoriser les atouts de chaque région",
+          "contenu": [
+            "Réduire les disparités ne veut pas dire que toutes les régions doivent se ressembler : chacune doit développer son atout. Kédougou et Tambacounda peuvent profiter de l’or et du coton, Matam de ses terres irrigables, Louga et le Ferlo de l’élevage, la Casamance de ses fruits, de son riz et de son tourisme, le Saloum de la pêche et de l’écotourisme.",
+            "Quand chaque région dispose d’écoles, de soins, de routes et d’emplois locaux, les jeunes restent plus facilement dans leur région d’origine, et les pressions sur Dakar diminuent.",
+            "On parle alors de développement **équilibré** : les richesses créées sont mieux partagées, les jeunes ne sont plus obligés de partir pour réussir, et l’unité du pays est renforcée. Le dernier recensement et les enquêtes sur la pauvreté permettent de suivre ces progrès région par région, afin de mieux cibler les actions de l’État et de ses partenaires."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Définir les mots",
+      "enonce": "Définissez disparité régionale, enclavement et aménagement du territoire.",
+      "corrige_etapes": [
+        "Une disparité régionale est une inégalité de richesse ou d’équipements entre régions.",
+        "L’enclavement est la difficulté d’accès d’une région éloignée des routes et des marchés.",
+        "L’aménagement du territoire est l’ensemble des actions qui répartissent mieux hommes, activités et équipements."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Comparer deux régions",
+      "enonce": "Comparez Dakar et Kédougou sur trois critères.",
+      "corrige_etapes": [
+        "Emplois et usines : nombreux à Dakar, rares à Kédougou.",
+        "Services : universités et hôpitaux spécialisés à Dakar, peu d’établissements à Kédougou.",
+        "Densité : très forte à Dakar, très faible à Kédougou."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calculer une densité",
+      "enonce": "Une région de 20 000 km² compte 400 000 habitants. Calculez sa densité.",
+      "corrige_etapes": [
+        "Densité = population divisée par superficie : $\\dfrac{400\\,000}{20\\,000} = 20$.",
+        "La densité est de 20 habitants par km².",
+        "C’est très faible comparé aux milliers d’habitants par km² de Dakar."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Les causes des écarts",
+      "enonce": "Expliquez pourquoi Dakar est mieux équipée que l’est du pays.",
+      "corrige_etapes": [
+        "L’histoire coloniale a placé le port, la capitale et les routes à l’ouest.",
+        "Après 1960, l’attraction de Dakar a renforcé les écarts avec l’exode rural.",
+        "L’éloignement et l’enclavement de l’est ont freiné les investissements."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Les solutions",
+      "enonce": "Citez trois actions de l’État pour réduire les disparités régionales.",
+      "corrige_etapes": [
+        "Créer des universités et des hôpitaux régionaux.",
+        "Construire des routes, des ponts et électrifier les villages.",
+        "Lancer le PUDC et développer l’agriculture irriguée, les mines et le tourisme locaux."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Les disparités régionales",
+      "enonce": "Sujet : montrez que le territoire sénégalais est marqué par des disparités régionales, expliquez-les et présentez les remèdes.",
+      "corrige_etapes": [
+        "Introduction : le Sénégal compte 14 régions inégalement développées.",
+        "Première partie : la façade ouest (Dakar, Thiès) concentre emplois, usines, universités et routes alors que Kédougou, Matam, Tambacounda et Sédhiou sont moins équipées.",
+        "Deuxième partie : l’histoire coloniale, l’attraction de Dakar, la sécheresse et l’enclavement expliquent ces écarts.",
+        "Troisième partie : universités régionales, routes, PUDC, électrification rurale et valorisation des atouts de chaque région les réduisent.",
+        "Conclusion : un aménagement équilibré permettra à chaque région de profiter du développement."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Qu’est-ce qu’une disparité régionale ?",
+      "options": [
+        "Une inégalité entre régions",
+        "Une région sans habitants",
+        "Un fleuve",
+        "Une route"
+      ],
+      "correctIndex": 0,
+      "explanation": "Écart de richesse et d’équipements."
+    },
+    {
+      "question": "Combien de régions compte le Sénégal ?",
+      "options": [
+        "14",
+        "3",
+        "40",
+        "100"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dakar, Thiès, Kédougou, etc."
+    },
+    {
+      "question": "Quelle façade est la plus équipée ?",
+      "options": [
+        "La façade ouest",
+        "Le sud-est",
+        "Le Ferlo",
+        "Le fleuve"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dakar-Thiès."
+    },
+    {
+      "question": "Quelle région est très éloignée de Dakar ?",
+      "options": [
+        "Kédougou",
+        "Thiès",
+        "Rufisque",
+        "Pikine"
+      ],
+      "correctIndex": 0,
+      "explanation": "À plus de 700 km."
+    },
+    {
+      "question": "Que signifie enclavement ?",
+      "options": [
+        "Difficulté d’accès",
+        "Richesse",
+        "Grande ville",
+        "Port"
+      ],
+      "correctIndex": 0,
+      "explanation": "Isolement."
+    },
+    {
+      "question": "Quel programme équipe les villages ?",
+      "options": [
+        "Le PUDC",
+        "Le TER",
+        "Le Magal",
+        "Le BRT"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pistes, forages, électricité."
+    },
+    {
+      "question": "Quelle cause a favorisé Dakar ?",
+      "options": [
+        "Le choix colonial de la capitale",
+        "La neige",
+        "Les volcans",
+        "Les glaciers"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capitale de l’AOF."
+    },
+    {
+      "question": "Quel ouvrage a désenclavé la Casamance ?",
+      "options": [
+        "Le pont de Sénégambie",
+        "Le barrage de Diama",
+        "Le TER",
+        "Le port de Dakar"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il traverse la Gambie."
+    },
+    {
+      "question": "Que créent les universités régionales ?",
+      "options": [
+        "Des pôles de formation hors de Dakar",
+        "Des usines de sucre",
+        "Des plages",
+        "Des mines"
+      ],
+      "correctIndex": 0,
+      "explanation": "Saint-Louis, Ziguinchor, Kaolack."
+    },
+    {
+      "question": "Que manque-t-il surtout aux régions de l’est ?",
+      "options": [
+        "Des équipements",
+        "Des ressources naturelles",
+        "Du soleil",
+        "D’habitants"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elles ont des richesses."
+    },
+    {
+      "question": "Quel est le but de l’aménagement du territoire ?",
+      "options": [
+        "Mieux répartir population et activités",
+        "Concentrer tout à Dakar",
+        "Fermer des régions",
+        "Supprimer les routes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Équilibre entre régions."
+    }
+  ],
+  "fiche_memo": [
+    "Disparité régionale : inégalité de richesse et d’équipements entre régions.",
+    "Façade ouest (Dakar, Thiès) très équipée ; est et sud moins équipés.",
+    "Causes : héritage colonial, attraction de Dakar, sécheresse, enclavement.",
+    "Régions moins équipées : Kédougou, Tambacounda, Matam, Kaffrine, Sédhiou, Kolda.",
+    "Solutions : universités régionales, routes, PUDC, électrification rurale.",
+    "Chaque région doit valoriser son atout : or, élevage, irrigation, tourisme, pêche."
+  ],
+  "lexique": [
+    {
+      "terme": "Disparité",
+      "definition": "Écart ou inégalité entre deux ensembles."
+    },
+    {
+      "terme": "Aménagement du territoire",
+      "definition": "Actions de l’État pour mieux répartir hommes et équipements."
+    },
+    {
+      "terme": "Enclavement",
+      "definition": "Difficulté d’accès d’une région éloignée."
+    },
+    {
+      "terme": "Densité",
+      "definition": "Nombre d’habitants par kilomètre carré."
+    },
+    {
+      "terme": "PUDC",
+      "definition": "Programme d’urgence de développement communautaire."
+    },
+    {
+      "terme": "Pôle régional",
+      "definition": "Ville ou ensemble d’équipements qui anime une région."
+    },
+    {
+      "terme": "Électrification rurale",
+      "definition": "Extension de l’électricité aux villages."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Mot",
+      "front": "Qu’est-ce qu’une disparité régionale ?",
+      "back": "Une inégalité de richesse ou d’équipements entre régions."
+    },
+    {
+      "tag": "Zone",
+      "front": "Quelle façade est la mieux équipée ?",
+      "back": "La façade ouest autour de Dakar et Thiès."
+    },
+    {
+      "tag": "Cause",
+      "front": "Citez une cause historique.",
+      "back": "Le choix colonial de Dakar comme capitale."
+    },
+    {
+      "tag": "Programme",
+      "front": "Que fait le PUDC ?",
+      "back": "Il équipe les villages en pistes, forages et énergie."
+    },
+    {
+      "tag": "Calcul",
+      "front": "Comment calcule-t-on la densité ?",
+      "back": "Population divisée par superficie."
+    },
+    {
+      "tag": "Solution",
+      "front": "Citez une solution.",
+      "back": "Créer des universités et routes régionales."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 4 : Synthèse et enjeux du développement",
+  "resume_court": "Identifier les contrastes entre la façade ouest (Dakar, Thiès) et les régions intérieures ou périphériques (Matam, Kédougou, Tambacounda, Kaffrine, Sédhiou, Kolda), expliquer leurs causes historiques, climatiques et géographiques et présenter les politiques d’aménagement du territoire.",
+  "schemas": [
+    {
+      "id": "5e-geo-23-disparites",
+      "titre": "Schéma : les disparités régionales du Sénégal",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des disparités régionales du Sénégal : une façade ouest très équipée autour de Dakar et Thiès et des régions intérieures et périphériques moins équipées, avec les moyens de rééquilibrer\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Des régions inégalement équipées</text>\n  <rect x=\"20\" y=\"42\" width=\"330\" height=\"130\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"185\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Façade ouest : Dakar – Thiès</text><text x=\"185\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">port, aéroport, universités</text><text x=\"185\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">usines et emplois formels</text><text x=\"185\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">hôpitaux spécialisés, routes</text><text x=\"185\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">forte densité de population</text>\n  <rect x=\"370\" y=\"42\" width=\"330\" height=\"130\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"535\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Intérieur et périphéries</text><text x=\"535\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Matam, Kédougou, Tambacounda</text><text x=\"535\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Kaffrine, Sédhiou, Kolda</text><text x=\"535\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">éloignement, pauvreté plus forte</text><text x=\"535\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">faible densité, peu de services</text>\n  <rect x=\"20\" y=\"190\" width=\"680\" height=\"46\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Remèdes : universités régionales, routes, électrification rurale, PUDC</text><text x=\"360\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Aménager le territoire pour répartir hommes, activités et équipements</text>\n  <text x=\"360\" y=\"275\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Les inégalités viennent de l’histoire, du climat et de l’éloignement</text>\n  <text x=\"360\" y=\"298\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Chaque région a des atouts à valoriser</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "La façade ouest concentre emplois, universités, hôpitaux et routes."
+        },
+        {
+          "num": 2,
+          "label": "Les régions de l’est et du sud sont plus éloignées, moins équipées et plus pauvres."
+        },
+        {
+          "num": 3,
+          "label": "L’aménagement du territoire cherche à répartir équipements et activités sur tout le pays."
+        }
+      ]
+    }
+  ]
+}

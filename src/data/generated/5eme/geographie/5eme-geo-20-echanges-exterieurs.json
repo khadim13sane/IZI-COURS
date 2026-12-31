@@ -1,0 +1,470 @@
+{
+  "id": "5eme-geo-20-echanges-exterieurs",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 20,
+  "titre_chapitre": "Les échanges extérieurs",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Distinguer exportation et importation.",
+    "Citer les principaux produits échangés.",
+    "Calculer et interpréter une balance commerciale.",
+    "Identifier les partenaires et les moyens de réduire le déficit."
+  ],
+  "prerequis": [
+    "Connaître les ressources agricoles, minières et halieutiques.",
+    "Savoir faire une soustraction avec de grands nombres."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Que signifie exporter ?",
+      "options": [
+        "Vendre à l’étranger",
+        "Acheter à l’étranger",
+        "Voyager",
+        "Cultiver"
+      ],
+      "correctIndex": 0,
+      "explanation": "Une exportation sort du pays."
+    },
+    {
+      "question": "Quel produit le Sénégal importe-t-il beaucoup ?",
+      "options": [
+        "Le riz",
+        "Les phosphates",
+        "Le poisson de Joal",
+        "Le sel de Kaolack"
+      ],
+      "correctIndex": 0,
+      "explanation": "On importe du riz et du pétrole."
+    },
+    {
+      "question": "Quel pays voisin est un grand client du port de Dakar ?",
+      "options": [
+        "Le Mali",
+        "Le Groenland",
+        "Le Chili",
+        "La Norvège"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il n’a pas de mer."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Ce que le Sénégal vend et achète au monde",
+      "introduction": [
+        "Aucun pays ne produit tout ce dont il a besoin. Le Sénégal **exporte** (vend à l’étranger) ce qu’il produit en abondance et **importe** (achète à l’étranger) ce qu’il ne produit pas assez. Ces échanges forment le **commerce extérieur**."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les exportations",
+          "contenu": [
+            "Les principales exportations sont les produits des mines et de l’industrie : l’**or** de Sabodala, devenu l’un des premiers produits vendus, l’**acide phosphorique** et les engrais des Industries chimiques du Sénégal, les **phosphates**, le **ciment** de Rufisque et de Pout, le **zircon**. Viennent ensuite les produits de la mer, comme les poissons, les crevettes et le thon en conserve, puis les produits agricoles et alimentaires : huile d’arachide, mangues, haricots verts, arachides, coton, sel et produits de la mer transformés.",
+            "Depuis 2024, le pétrole de Sangomar est exporté vers l’étranger, ce qui change progressivement la structure des ventes du pays. Mais le Sénégal exporte surtout des matières premières ou des produits peu transformés, dont les prix varient fortement sur les marchés mondiaux."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Les importations",
+          "contenu": [
+            "Le pays importe d’abord de l’**énergie** : produits pétroliers raffinés, gazole, essence et butane pour les transports et les centrales électriques. Il importe aussi des **machines et équipements** (camions, tracteurs, groupes électrogènes), des **véhicules**, des produits pharmaceutiques, des matériaux de construction, des tissus et des appareils électroniques.",
+            "Enfin, il importe de grandes quantités de **denrées alimentaires** : riz, blé pour le pain, sucre, huiles, produits laitiers, oignons et pommes de terre en période de pénurie. Le riz importé vient surtout d’Asie, comme l’Inde, la Thaïlande et le Vietnam, et se vend sur tous les marchés."
+          ],
+          "tableau": {
+            "titre": "Exportations et importations principales",
+            "headers": [
+              "Exportations",
+              "Importations"
+            ],
+            "rows": [
+              [
+                "Or, phosphates, acide phosphorique, zircon",
+                "Produits pétroliers raffinés, gaz butane"
+              ],
+              [
+                "Ciment, engrais",
+                "Machines, camions, véhicules, appareils électroniques"
+              ],
+              [
+                "Poissons, crustacés, thon en conserve",
+                "Riz, blé, sucre, huiles, produits laitiers"
+              ],
+              [
+                "Huile d’arachide, mangues, haricots verts",
+                "Médicaments, tissus, matériaux de construction"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "5e-geo-20-echanges"
+      ]
+    },
+    {
+      "titre": "Une balance commerciale déficitaire",
+      "introduction": [
+        "Pour savoir si un pays gagne ou perd dans ses échanges, on compare la valeur de ses ventes et celle de ses achats."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Calculer la balance commerciale",
+          "contenu": [
+            "La **balance commerciale** est la différence entre la valeur des exportations et la valeur des importations pendant une période, en général une année :",
+            "$$\\text{Balance commerciale} = \\text{Exportations} - \\text{Importations}$$",
+            "Si le résultat est positif, la balance est **excédentaire** : le pays vend plus qu’il n’achète. S’il est négatif, elle est **déficitaire** : le pays achète plus qu’il ne vend. Au Sénégal, la balance est presque toujours déficitaire, car la valeur des importations dépasse nettement celle des exportations."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer un déficit",
+              "enonce": "Au cours d’une année, un pays exporte pour 2 000 milliards de FCFA et importe pour 3 500 milliards de FCFA. Calculez sa balance commerciale.",
+              "etapes": [
+                "On applique la formule : $2\\,000 - 3\\,500 = -1\\,500$ milliards de FCFA."
+              ],
+              "conclusion": "La balance est négative : le déficit commercial est de 1 500 milliards de FCFA. Le pays doit financer cet écart avec des recettes comme les transferts de la diaspora, le tourisme, l’aide extérieure ou des emprunts."
+            }
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Pourquoi un tel déficit ?",
+          "contenu": [
+            "Le déficit s’explique par plusieurs raisons. Le pays **exporte des produits bruts**, vendus peu cher, et **importe des produits finis**, vendus plus cher : c’est l’**échange inégal**. Il dépend aussi de l’**énergie importée**, dont le prix varie sur les marchés mondiaux, et d’**aliments importés** comme le riz et le blé. Enfin, une population en croissance rapide et des villes qui s’étendent augmentent les besoins en nourriture, en véhicules et en matériaux.",
+            "Les **transferts d’argent** de la diaspora, les recettes du tourisme et les aides extérieures permettent de compenser une partie de l’écart, mais pas toujours en totalité."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas exportation (vente à l’étranger) et importation (achat à l’étranger), ni excédent (positif) et déficit (négatif). Respectez l’ordre de la soustraction : exportations moins importations, pas l’inverse. Ne dites pas que le Sénégal n’exporte rien : il vend de l’or, du poisson et des phosphates. Pour expliquer le déficit, donnez deux causes (produits bruts exportés, énergie et riz importés)."
+        }
+      ]
+    },
+    {
+      "titre": "Partenaires et perspectives",
+      "introduction": [
+        "Le Sénégal commerce avec de nombreux pays et groupes de pays. Son port et ses routes en font un pays de transit pour ses voisins."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Les grands partenaires",
+          "contenu": [
+            "En **Afrique de l’Ouest**, le **Mali** est le premier client régional : il passe par le port de Dakar et la route de Kidira pour ses importations et ses exportations. Le Sénégal vend aussi à la Côte d’Ivoire, à la Guinée, à la Gambie et au Burkina Faso, et participe au marché de l’UEMOA et de la CEDEAO. Ses échanges avec l’**Union européenne** (France, Espagne, Italie) portent sur le poisson, les fruits et les machines. La **Suisse** achète l’or, l’**Inde** l’acide phosphorique et le riz, et la **Chine** vend des machines, des véhicules et des biens de consommation et achète des matières premières.",
+            "Le trafic de Dakar vers le Mali et la Guinée, qu’on appelle **commerce de transit**, rapporte des droits de port et fait vivre des transporteurs."
+          ]
+        },
+        {
+          "numero": "3.2",
+          "titre": "Rééquilibrer les échanges",
+          "contenu": [
+            "Pour réduire le déficit, le Sénégal veut **produire plus chez lui** : cultiver plus de riz, d’oignon et de pomme de terre, développer l’élevage laitier et l’aviculture afin d’importer moins. Il veut aussi **transformer sur place** son poisson, son arachide, ses phosphates et son or pour vendre des produits à plus forte valeur. Le pétrole et le gaz doivent à terme augmenter les recettes et réduire les achats d’énergie, grâce à des centrales alimentées au gaz national.",
+            "La **zone de libre-échange continentale africaine** (ZLECAf) et la CEDEAO ouvrent de nouveaux marchés aux produits sénégalais en Afrique, ce qui diminue la dépendance vis-à-vis des pays lointains."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Définir les mots",
+      "enonce": "Définissez exportation, importation et balance commerciale.",
+      "corrige_etapes": [
+        "L’exportation est la vente de produits à l’étranger.",
+        "L’importation est l’achat de produits à l’étranger.",
+        "La balance commerciale est la différence entre la valeur des exportations et celle des importations."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Classer des produits",
+      "enonce": "Classez en exportations ou importations du Sénégal : or, riz, phosphates, essence, poisson, camions.",
+      "corrige_etapes": [
+        "Exportations : l’or, les phosphates et le poisson.",
+        "Importations : le riz, l’essence et les camions.",
+        "Le pays vend surtout des matières premières et achète de l’énergie et des produits finis."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calculer une balance",
+      "enonce": "Un pays exporte pour 1 800 milliards de FCFA et importe pour 3 000 milliards de FCFA. Calculez la balance commerciale.",
+      "corrige_etapes": [
+        "On applique la formule : $1\\,800 - 3\\,000 = -1\\,200$ milliards de FCFA.",
+        "Le résultat est négatif : la balance est déficitaire.",
+        "Le pays achète plus qu’il ne vend de 1 200 milliards de FCFA."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Les causes du déficit",
+      "enonce": "Expliquez pourquoi la balance commerciale du Sénégal est déficitaire.",
+      "corrige_etapes": [
+        "Le pays exporte des produits bruts vendus peu cher et importe des produits finis plus coûteux.",
+        "Il dépend des importations de pétrole, de riz et de blé.",
+        "La population croît vite et les besoins en nourriture, en véhicules et en matériaux augmentent."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Les partenaires",
+      "enonce": "Citez quatre partenaires commerciaux du Sénégal et dites ce que le pays échange avec chacun.",
+      "corrige_etapes": [
+        "Mali : passage par le port de Dakar et vente de produits manufacturés.",
+        "Union européenne : poisson, fruits et machines.",
+        "Suisse : achat de l’or ; Inde : acide phosphorique et riz."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Le commerce extérieur du Sénégal",
+      "enonce": "Sujet : présentez les échanges extérieurs du Sénégal, expliquez le déficit commercial et proposez des solutions.",
+      "corrige_etapes": [
+        "Introduction : le Sénégal vend et achète des produits dans le monde entier.",
+        "Première partie : exportations d’or, phosphates, poisson et produits agricoles ; importations d’énergie, de machines et de riz.",
+        "Deuxième partie : balance commerciale égale exportations moins importations, négative car on exporte du brut et on importe du fini.",
+        "Troisième partie : partenaires (Mali, Union européenne, Suisse, Inde, Chine) et solutions : produire plus de riz, transformer sur place, exploiter le gaz et le pétrole, profiter de la ZLECAf.",
+        "Conclusion : produire et transformer davantage au Sénégal rééquilibrera les échanges."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Que signifie exporter ?",
+      "options": [
+        "Vendre à l’étranger",
+        "Acheter à l’étranger",
+        "Voyager",
+        "Cultiver"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un produit sort du pays."
+    },
+    {
+      "question": "Quelle formule donne la balance commerciale ?",
+      "options": [
+        "Exportations moins importations",
+        "Importations moins exportations",
+        "Exportations plus importations",
+        "Importations divisées par exportations"
+      ],
+      "correctIndex": 0,
+      "explanation": "On soustrait les achats aux ventes."
+    },
+    {
+      "question": "Une balance négative s’appelle :",
+      "options": [
+        "Un déficit",
+        "Un excédent",
+        "Un impôt",
+        "Un salaire"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le pays achète plus qu’il ne vend."
+    },
+    {
+      "question": "Quel métal est une grande exportation ?",
+      "options": [
+        "L’or",
+        "Le charbon",
+        "Le fer",
+        "L’étain"
+      ],
+      "correctIndex": 0,
+      "explanation": "De Sabodala."
+    },
+    {
+      "question": "Quel produit alimentaire est très importé ?",
+      "options": [
+        "Le riz",
+        "Le poisson de Joal",
+        "Le sel de Kaolack",
+        "La mangue"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surtout d’Asie."
+    },
+    {
+      "question": "Quel pays est un client régional du port de Dakar ?",
+      "options": [
+        "Le Mali",
+        "Le Brésil",
+        "La Norvège",
+        "L’Australie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il n’a pas de mer."
+    },
+    {
+      "question": "Quel pays achète l’or sénégalais ?",
+      "options": [
+        "La Suisse",
+        "Le Canada",
+        "La Norvège",
+        "La Corée"
+      ],
+      "correctIndex": 0,
+      "explanation": "Grand centre de raffinage."
+    },
+    {
+      "question": "Que veut dire échange inégal ?",
+      "options": [
+        "Vendre du brut et acheter du fini",
+        "Échanger à égalité",
+        "Ne pas commercer",
+        "Vendre le même produit"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le fini coûte plus cher."
+    },
+    {
+      "question": "Comment réduire le déficit ?",
+      "options": [
+        "Produire et transformer sur place",
+        "Importer plus",
+        "Fermer les usines",
+        "Arrêter l’agriculture"
+      ],
+      "correctIndex": 0,
+      "explanation": "Moins d’achats extérieurs."
+    },
+    {
+      "question": "Quelle zone favorise le commerce africain ?",
+      "options": [
+        "La ZLECAf",
+        "L’OTAN",
+        "Le G7",
+        "L’UEFA"
+      ],
+      "correctIndex": 0,
+      "explanation": "Zone de libre-échange continentale africaine."
+    },
+    {
+      "question": "Quelle ressource récente est exportée depuis 2024 ?",
+      "options": [
+        "Le pétrole de Sangomar",
+        "Le charbon",
+        "Le cuivre",
+        "Le café"
+      ],
+      "correctIndex": 0,
+      "explanation": "Production offshore."
+    }
+  ],
+  "fiche_memo": [
+    "Exportations : or, phosphates, acide phosphorique, ciment, poisson, huile d’arachide.",
+    "Importations : produits pétroliers, machines, véhicules, riz, blé, sucre, médicaments.",
+    "Balance commerciale = exportations − importations ; négative au Sénégal.",
+    "Causes du déficit : produits bruts vendus, produits finis achetés, énergie et riz importés.",
+    "Partenaires : Mali, Union européenne, Suisse, Inde, Chine.",
+    "Solutions : produire plus de riz, transformer sur place, gaz et pétrole, ZLECAf."
+  ],
+  "lexique": [
+    {
+      "terme": "Exportation",
+      "definition": "Vente de produits à l’étranger."
+    },
+    {
+      "terme": "Importation",
+      "definition": "Achat de produits à l’étranger."
+    },
+    {
+      "terme": "Balance commerciale",
+      "definition": "Différence entre valeur des exportations et des importations."
+    },
+    {
+      "terme": "Déficit commercial",
+      "definition": "Situation où les importations dépassent les exportations."
+    },
+    {
+      "terme": "Excédent commercial",
+      "definition": "Situation où les exportations dépassent les importations."
+    },
+    {
+      "terme": "Commerce de transit",
+      "definition": "Passage des marchandises d’un pays voisin par le port d’un autre."
+    },
+    {
+      "terme": "Échange inégal",
+      "definition": "Échange de matières premières contre des produits finis plus chers."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Mot",
+      "front": "Que signifie importer ?",
+      "back": "Acheter des produits à l’étranger."
+    },
+    {
+      "tag": "Formule",
+      "front": "Comment calcule-t-on la balance commerciale ?",
+      "back": "Exportations moins importations."
+    },
+    {
+      "tag": "Produit",
+      "front": "Citez une exportation du Sénégal.",
+      "back": "L’or, les phosphates ou le poisson."
+    },
+    {
+      "tag": "Produit",
+      "front": "Citez une importation majeure.",
+      "back": "Le pétrole raffiné ou le riz."
+    },
+    {
+      "tag": "Pays",
+      "front": "Quel pays achète l’or ?",
+      "back": "La Suisse."
+    },
+    {
+      "tag": "Solution",
+      "front": "Comment réduire le déficit ?",
+      "back": "Produire et transformer davantage sur place."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : Les activités économiques du Sénégal",
+  "resume_court": "Identifier les principaux produits exportés et importés par le Sénégal, définir et calculer la balance commerciale, expliquer son déficit habituel, connaître les grands partenaires commerciaux et présenter les moyens de rééquilibrer les échanges.",
+  "schemas": [
+    {
+      "id": "5e-geo-20-echanges",
+      "titre": "Schéma : exportations, importations et balance commerciale",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des échanges extérieurs du Sénégal : exportations (or, poisson, phosphates, ciment, produits horticoles) et importations (pétrole, riz, machines, véhicules) avec la balance commerciale déficitaire\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les échanges extérieurs du Sénégal</text>\n  <rect x=\"20\" y=\"42\" width=\"300\" height=\"120\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"170\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Exportations (ventes)</text><text x=\"170\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">or, phosphates, ciment</text><text x=\"170\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">poissons et crustacés</text><text x=\"170\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">huile d’arachide, mangues</text><text x=\"170\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">surtout des matières premières</text>\n  <rect x=\"400\" y=\"42\" width=\"300\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"550\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Importations (achats)</text><text x=\"550\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">pétrole raffiné, machines</text><text x=\"550\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">véhicules, médicaments</text><text x=\"550\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">riz, blé, sucre, huiles</text><text x=\"550\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">produits finis et énergie</text>\n  <line x1=\"325\" y1=\"102\" x2=\"381\" y2=\"102\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"381,94 395,102 381,110\" fill=\"#0F172A\"/>\n  <rect x=\"20\" y=\"185\" width=\"680\" height=\"46\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"205\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Balance commerciale = exportations − importations</text><text x=\"360\" y=\"223\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Résultat négatif : déficit commercial</text>\n  <text x=\"360\" y=\"265\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Partenaires : Mali, Union européenne, Inde, Chine, Suisse</text>\n  <text x=\"360\" y=\"290\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Produire et transformer sur place réduit le déficit</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Le Sénégal exporte surtout des matières premières : or, phosphates, poissons."
+        },
+        {
+          "num": 2,
+          "label": "Il importe de l’énergie, des machines et des aliments comme le riz."
+        },
+        {
+          "num": 3,
+          "label": "La balance commerciale est la différence entre ses ventes et ses achats, et elle est généralement négative."
+        }
+      ]
+    }
+  ]
+}

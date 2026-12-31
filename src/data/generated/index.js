@@ -108687,6 +108687,6638 @@ export const GENERATED_CHAPTERS_RAW = [
     ]
   },
   {
+    "id": "5eme-geo-13-les-villes",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 13,
+    "titre_chapitre": "Les villes",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Définir urbanisation, agglomération et macrocéphalie.",
+      "Expliquer les causes de la croissance des villes sénégalaises.",
+      "Classer les principales villes selon leur fonction dominante.",
+      "Présenter les problèmes urbains et les solutions d’aménagement."
+    ],
+    "prerequis": [
+      "Connaître l’exode rural et la répartition de la population.",
+      "Savoir calculer un pourcentage."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Qu’appelle-t-on une ville ?",
+        "options": [
+          "Une grande localité où dominent les activités non agricoles",
+          "Un village de pêcheurs",
+          "Un champ cultivé",
+          "Une forêt classée"
+        ],
+        "correctIndex": 0,
+        "explanation": "Commerce, services et industrie y dominent."
+      },
+      {
+        "question": "Quelle est la capitale du Sénégal ?",
+        "options": [
+          "Dakar",
+          "Thiès",
+          "Kaolack",
+          "Saint-Louis"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dakar est aussi le premier port du pays."
+      },
+      {
+        "question": "Pourquoi les jeunes ruraux partent-ils vers les villes ?",
+        "options": [
+          "Pour chercher du travail et des services",
+          "Pour fuir la mer",
+          "Pour cultiver le mil",
+          "Pour garder les troupeaux"
+        ],
+        "correctIndex": 0,
+        "explanation": "Emplois, écoles et hôpitaux attirent."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Une urbanisation rapide mais déséquilibrée",
+        "introduction": [
+          "Une **ville** est une localité dont la population est nombreuse et dont les habitants travaillent surtout dans le commerce, les services, l’administration et l’industrie plutôt que dans les champs. L’**urbanisation** est la progression de la population vivant en ville. Au Sénégal, près d’un habitant sur deux vit aujourd’hui en milieu urbain, alors que le pays était très rural au moment de l’indépendance en 1960."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Pourquoi les villes grandissent-elles si vite ?",
+            "contenu": [
+              "Deux moteurs expliquent la croissance urbaine. Le premier est l’**accroissement naturel** : comme la population est jeune, les naissances sont nombreuses, y compris en ville. Le second est l’**exode rural** : chaque année, des jeunes quittent les campagnes du Ferlo, du fleuve, du Bassin arachidier ou de la Casamance à la recherche d’un emploi, d’une école, d’un hôpital ou simplement d’un revenu plus régulier qu’une récolte dépendant de la pluie.",
+              "À ces deux moteurs s’ajoute la **transformation de gros villages en villes**. Des localités qui n’étaient que des marchés ruraux ont dépassé le seuil de plusieurs milliers d’habitants parce qu’une route, un forage ou une usine s’y est installé. L’extension des limites des communes fait aussi passer dans la catégorie urbaine des quartiers qui étaient auparavant des villages de banlieue.",
+              "Cette croissance est rapide : en quelques décennies, la population urbaine a été multipliée par plusieurs fois. Les villes doivent donc accueillir chaque année des centaines de milliers de personnes de plus, ce qui demande de construire sans cesse des logements, des écoles, des routes, des réseaux d’eau et d’électricité."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "La macrocéphalie de Dakar",
+            "contenu": [
+              "Le réseau urbain sénégalais est dominé par une seule agglomération : **Dakar**. La région de Dakar couvre à peine 0,3 % du territoire national, mais elle abrite environ le quart des habitants du pays. Elle concentre le port, l’aéroport, les ministères, les sièges des banques, la majorité des industries, des universités et des hôpitaux spécialisés. On parle de **macrocéphalie** (littéralement « grosse tête ») lorsqu’une seule ville est beaucoup plus peuplée et plus puissante que toutes les autres.",
+              "Après Dakar, qui forme avec Pikine, Guédiawaye et Rufisque une immense agglomération, viennent **Touba**, devenue la deuxième ville du pays, puis Thiès, Kaolack, Saint-Louis, Mbour et Ziguinchor. L’écart entre Dakar et ces villes est très grand : il manque des villes moyennes capables de servir de relais et de retenir les migrants dans les régions."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer le poids de Dakar",
+                "enonce": "Un pays compte 18 millions d’habitants et la région de Dakar en compte 4,5 millions. Quelle part de la population vit à Dakar ?",
+                "etapes": [
+                  "On divise puis on exprime en pourcentage : $\\dfrac{4{,}5}{18} = 0{,}25$.",
+                  "Soit $0{,}25 \\times 100 = 25\\,\\%$."
+                ],
+                "conclusion": "Un habitant sur quatre vit dans la région de Dakar, sur une toute petite partie du territoire : c’est la macrocéphalie."
+              }
+            ]
+          }
+        ],
+        "schema_ids": [
+          "5e-geo-13-reseau-urbain"
+        ]
+      },
+      {
+        "titre": "Les fonctions des principales villes",
+        "introduction": [
+          "Chaque ville joue un rôle particulier dans l’organisation du pays. On appelle **fonction** l’activité principale qui fait vivre une ville et qui attire des habitants et des visiteurs."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Capitale, villes religieuses et carrefours",
+            "contenu": [
+              "**Dakar** cumule les fonctions : capitale politique, premier port, centre industriel, université Cheikh Anta Diop, aéroport international de Diass tout proche. **Touba**, fondée par Cheikh Ahmadou Bamba, est la métropole du mouridisme : elle accueille chaque année le grand Magal, rassemble des millions de pèlerins et possède de très grands marchés comme Ocass. **Thiès** est un carrefour ferroviaire et routier à l’entrée du Bassin arachidier, avec des industries et des écoles de formation.",
+              "**Kaolack** est un carrefour commercial au cœur du Bassin arachidier, connu pour son sel et son marché. **Saint-Louis**, ancienne capitale de l’Afrique-Occidentale française et classée au patrimoine mondial de l’UNESCO, vit de la pêche, du tourisme et de son université Gaston Berger. **Mbour** et Joal vivent de la pêche et du tourisme sur la Petite Côte. **Ziguinchor** est le pôle de la Casamance, relié à Dakar par la route et par le bateau."
+            ],
+            "tableau": {
+              "titre": "Les grandes villes et leurs fonctions",
+              "headers": [
+                "Ville",
+                "Fonction dominante",
+                "Atout principal"
+              ],
+              "rows": [
+                [
+                  "Dakar",
+                  "Capitale politique, économique et portuaire",
+                  "Port, aéroport, administration"
+                ],
+                [
+                  "Touba",
+                  "Métropole religieuse et commerciale",
+                  "Magal, grands marchés"
+                ],
+                [
+                  "Thiès",
+                  "Carrefour et ville industrielle",
+                  "Rail et routes, formation"
+                ],
+                [
+                  "Kaolack",
+                  "Carrefour commercial",
+                  "Arachide, sel, marché"
+                ],
+                [
+                  "Saint-Louis",
+                  "Ville historique et de pêche",
+                  "Patrimoine UNESCO, université"
+                ],
+                [
+                  "Ziguinchor",
+                  "Pôle régional du Sud",
+                  "Fleuve Casamance, tourisme"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Le rôle des villes moyennes",
+            "contenu": [
+              "Les villes moyennes comme Kolda, Tambacounda, Kaffrine, Louga, Matam ou Fatick relient la capitale à l’intérieur du pays. Elles possèdent un marché, un hôpital régional, un lycée et des services administratifs. Quand elles se développent, les ruraux n’ont plus besoin d’aller jusqu’à Dakar pour se soigner ou étudier : elles freinent donc l’exode rural vers la capitale. Renforcer ces villes est une priorité de l’aménagement du territoire."
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Problèmes urbains et aménagements",
+        "introduction": [
+          "Une croissance trop rapide met les villes sous pression. Les pouvoirs publics cherchent à la maîtriser tout en répondant aux besoins des habitants."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Les défis des villes sénégalaises",
+            "contenu": [
+              "L’**étalement urbain** consiste en l’extension des villes sur les terres voisines. Autour de Dakar, il se traduit par des quartiers de banlieue construits parfois sans plan, sur des terrains non lotis, comme à Keur Massar ou à Pikine. Ces quartiers manquent souvent de rues bitumées, d’eau potable, d’égouts et d’écoles proches.",
+              "Pendant l’hivernage, les **inondations** frappent les banlieues construites dans d’anciennes zones basses, les Niayes asséchées, où l’eau de pluie s’accumule faute de drainage. Les **embouteillages** font perdre des heures aux habitants, car la presqu’île du Cap-Vert est étroite et n’a que peu d’axes d’entrée. S’y ajoutent la production de déchets, la pollution de l’air et le chômage des jeunes, souvent employés dans le commerce informel."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confondez pas urbanisation (progression de la part des citadins) et croissance d’une ville (augmentation de sa population). Ne dites pas que Dakar est une région sans campagne : on y trouve aussi des zones agricoles comme les Niayes. Pour présenter un problème urbain, donnez toujours sa cause, ses conséquences et une solution. Enfin, citez des exemples précis (Pikine pour les inondations, Dakar pour les embouteillages)."
+          },
+          {
+            "numero": "3.2",
+            "titre": "Désengorger Dakar : Diamniadio, TER et BRT",
+            "contenu": [
+              "Pour soulager la capitale, l’État a créé le **pôle urbain de Diamniadio**, à une trentaine de kilomètres de Dakar : on y trouve des ministères, un centre de conférences, une université, des logements et une zone industrielle. Le **Train Express Régional (TER)** relie Dakar à Diamniadio, puis vers l’aéroport international Blaise Diagne, et le **BRT**, un bus rapide sur voie réservée, relie Dakar à Guédiawaye.",
+              "Ces projets s’accompagnent d’efforts d’assainissement, de drainage des eaux de pluie et de construction de logements sociaux. À long terme, la meilleure solution reste de développer les villes de l’intérieur, afin que Touba, Kaolack, Saint-Louis et Ziguinchor offrent assez d’emplois et de services pour retenir les jeunes."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Définir les mots",
+        "enonce": "Définissez urbanisation, macrocéphalie et étalement urbain.",
+        "corrige_etapes": [
+          "L’urbanisation est la progression de la population qui vit en ville.",
+          "La macrocéphalie est la domination d’une seule très grande ville sur tout le réseau urbain d’un pays.",
+          "L’étalement urbain est l’extension de la ville sur les terrains voisins, souvent de façon désordonnée."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Associer ville et fonction",
+        "enonce": "Associez à chaque ville sa fonction principale : Dakar, Touba, Saint-Louis, Thiès.",
+        "corrige_etapes": [
+          "Dakar : capitale politique, économique et portuaire du pays.",
+          "Touba : métropole religieuse du mouridisme et grand centre commercial.",
+          "Saint-Louis : ancienne capitale, ville de pêche, de tourisme et d’université ; Thiès : carrefour ferroviaire et routier et ville industrielle."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calculer un pourcentage",
+        "enonce": "Un pays compte 16 millions d’habitants dont 7,5 millions vivent en ville. Calculez le taux d’urbanisation.",
+        "corrige_etapes": [
+          "On divise la population urbaine par la population totale : $\\dfrac{7{,}5}{16} \\approx 0{,}47$.",
+          "Le taux d’urbanisation vaut donc $0{,}47 \\times 100 \\approx 47\\,\\%$.",
+          "Près d’un habitant sur deux vit donc en ville."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Les causes de la croissance urbaine",
+        "enonce": "Expliquez pourquoi les villes sénégalaises grandissent si vite.",
+        "corrige_etapes": [
+          "L’accroissement naturel est élevé car la population est jeune et les naissances nombreuses.",
+          "L’exode rural amène des jeunes en quête d’emploi, d’école et de soins vers Dakar et les autres villes.",
+          "Des gros villages deviennent des villes grâce à une route, un marché ou une usine."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Les problèmes des banlieues",
+        "enonce": "Citez trois problèmes des quartiers de banlieue construits trop vite et proposez une solution à chacun.",
+        "corrige_etapes": [
+          "Inondations en hivernage : construire des canaux de drainage et des bassins de rétention.",
+          "Manque d’eau et d’égouts : étendre les réseaux avant de lotir les terrains.",
+          "Embouteillages : développer le TER et le BRT et créer des emplois hors du centre de Dakar."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Les villes du Sénégal",
+        "enonce": "Sujet : montrez que le réseau urbain sénégalais est déséquilibré, puis présentez les moyens d’y remédier.",
+        "corrige_etapes": [
+          "Introduction : près d’un Sénégalais sur deux vit en ville et les villes grandissent vite.",
+          "Première partie : Dakar concentre le quart de la population, le port, les ministères et l’industrie, c’est la macrocéphalie ; les autres villes comme Touba, Thiès ou Kaolack ont des fonctions plus limitées.",
+          "Deuxième partie : cette croissance crée des problèmes : étalement urbain, inondations à Pikine, embouteillages, chômage des jeunes.",
+          "Troisième partie : les solutions sont le pôle de Diamniadio, le TER, le BRT, l’assainissement et le développement des villes moyennes.",
+          "Conclusion : mieux répartir les emplois et les services entre les régions permettra de maîtriser l’urbanisation."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Qu’appelle-t-on macrocéphalie urbaine ?",
+        "options": [
+          "La domination d’une seule très grande ville",
+          "Une ville sans habitants",
+          "Une ville de montagne",
+          "Un village de pêcheurs"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dakar est dans ce cas."
+      },
+      {
+        "question": "Quelle est la deuxième ville du Sénégal ?",
+        "options": [
+          "Touba",
+          "Ziguinchor",
+          "Matam",
+          "Kédougou"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle accueille le Magal."
+      },
+      {
+        "question": "Quel pôle urbain a été créé pour désengorger Dakar ?",
+        "options": [
+          "Diamniadio",
+          "Podor",
+          "Bakel",
+          "Kidira"
+        ],
+        "correctIndex": 0,
+        "explanation": "On y trouve ministères et université."
+      },
+      {
+        "question": "Quel train relie Dakar à Diamniadio ?",
+        "options": [
+          "Le TER",
+          "Le métro souterrain",
+          "Le téléphérique",
+          "Le tramway"
+        ],
+        "correctIndex": 0,
+        "explanation": "Train Express Régional."
+      },
+      {
+        "question": "Quelle ville est un grand carrefour du Bassin arachidier ?",
+        "options": [
+          "Kaolack",
+          "Saint-Louis",
+          "Kédougou",
+          "Podor"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle est célèbre pour son sel et son marché."
+      },
+      {
+        "question": "Quelle est la fonction de Saint-Louis ?",
+        "options": [
+          "Ville historique, de pêche et de tourisme",
+          "Capitale actuelle",
+          "Port minier",
+          "Centre pétrolier"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ancienne capitale classée à l’UNESCO."
+      },
+      {
+        "question": "Que provoque l’étalement urbain en banlieue ?",
+        "options": [
+          "Des quartiers sans réseaux suffisants",
+          "Plus de forêts",
+          "Moins d’habitants",
+          "Un climat plus froid"
+        ],
+        "correctIndex": 0,
+        "explanation": "Eau, égouts et routes manquent."
+      },
+      {
+        "question": "Quelle saison est la plus dangereuse pour les inondations en banlieue ?",
+        "options": [
+          "L’hivernage",
+          "La saison sèche",
+          "L’harmattan",
+          "La nuit"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les pluies s’accumulent dans les zones basses."
+      },
+      {
+        "question": "Quel est le rôle des villes moyennes ?",
+        "options": [
+          "Relayer Dakar dans les régions",
+          "Remplacer les villages",
+          "Fermer les écoles",
+          "Bloquer les routes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elles retiennent les migrants."
+      },
+      {
+        "question": "Quelle part de la population vit à Dakar environ ?",
+        "options": [
+          "Le quart",
+          "Le centième",
+          "Les trois quarts",
+          "La totalité"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sur 0,3 % du territoire."
+      },
+      {
+        "question": "Quel moyen de transport rapide relie Dakar à Guédiawaye ?",
+        "options": [
+          "Le BRT",
+          "Le bateau",
+          "L’avion",
+          "Le chemin de fer à vapeur"
+        ],
+        "correctIndex": 0,
+        "explanation": "Bus sur voie réservée."
+      }
+    ],
+    "fiche_memo": [
+      "Près d’un Sénégalais sur deux vit en ville ; l’urbanisation est rapide.",
+      "Causes : accroissement naturel, exode rural, villages devenus villes.",
+      "Macrocéphalie : Dakar concentre le quart de la population, le port et l’administration.",
+      "Fonctions : Touba religieuse, Thiès carrefour, Kaolack commerce, Saint-Louis histoire et pêche.",
+      "Problèmes : étalement, inondations, embouteillages, chômage des jeunes.",
+      "Solutions : Diamniadio, TER, BRT, assainissement, villes moyennes."
+    ],
+    "lexique": [
+      {
+        "terme": "Ville",
+        "definition": "Localité nombreuse où dominent commerce, services et industrie."
+      },
+      {
+        "terme": "Urbanisation",
+        "definition": "Progression de la part de la population vivant en ville."
+      },
+      {
+        "terme": "Macrocéphalie",
+        "definition": "Domination écrasante d’une seule ville sur un pays."
+      },
+      {
+        "terme": "Agglomération",
+        "definition": "Ville et banlieues qui forment un seul ensemble bâti."
+      },
+      {
+        "terme": "Étalement urbain",
+        "definition": "Extension désordonnée de la ville sur les terrains voisins."
+      },
+      {
+        "terme": "Fonction urbaine",
+        "definition": "Activité principale qui fait vivre une ville."
+      },
+      {
+        "terme": "Pôle urbain",
+        "definition": "Nouvelle ville créée pour répartir emplois et logements."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Mot",
+        "front": "Que signifie macrocéphalie ?",
+        "back": "La domination d’une seule très grande ville."
+      },
+      {
+        "tag": "Ville",
+        "front": "Quelle est la fonction de Touba ?",
+        "back": "Métropole religieuse et commerciale."
+      },
+      {
+        "tag": "Ville",
+        "front": "Pourquoi Thiès est-elle importante ?",
+        "back": "Carrefour de routes et de rail, ville industrielle."
+      },
+      {
+        "tag": "Cause",
+        "front": "Citez une cause de la croissance urbaine.",
+        "back": "L’exode rural ou l’accroissement naturel."
+      },
+      {
+        "tag": "Projet",
+        "front": "Quel pôle désengorge Dakar ?",
+        "back": "Diamniadio."
+      },
+      {
+        "tag": "Transport",
+        "front": "Que signifie TER ?",
+        "back": "Train Express Régional."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 2 : La population du Sénégal",
+    "resume_court": "Mesurer l’urbanisation du Sénégal et expliquer la croissance rapide des villes, reconnaître la macrocéphalie de Dakar, classer les grandes villes selon leurs fonctions et analyser les défis urbains (logement, inondations, transports) ainsi que les réponses apportées comme Diamniadio, le TER et le BRT.",
+    "schemas": [
+      {
+        "id": "5e-geo-13-reseau-urbain",
+        "titre": "Schéma : le réseau urbain du Sénégal",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la hiérarchie urbaine du Sénégal : Dakar en tête, puis Touba, Thiès, Kaolack, Saint-Louis, Mbour et Ziguinchor, avec leurs fonctions\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le réseau urbain du Sénégal</text>\n  <rect x=\"250\" y=\"40\" width=\"220\" height=\"62\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Dakar : capitale</text><text x=\"360\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">politique, port, industrie</text>\n  <rect x=\"40\" y=\"125\" width=\"200\" height=\"62\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"140\" y=\"149\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Touba : 2e ville</text><text x=\"140\" y=\"169\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">religieuse et commerciale</text>\n  <rect x=\"260\" y=\"125\" width=\"200\" height=\"62\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"149\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Thiès : carrefour</text><text x=\"360\" y=\"169\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">rail, route, industrie</text>\n  <rect x=\"480\" y=\"125\" width=\"200\" height=\"62\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"580\" y=\"149\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Kaolack : carrefour</text><text x=\"580\" y=\"169\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">commerce, sel, arachide</text>\n  <rect x=\"40\" y=\"210\" width=\"200\" height=\"58\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"140\" y=\"233\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Saint-Louis : ancienne</text><text x=\"140\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">capitale, pêche, tourisme</text>\n  <rect x=\"260\" y=\"210\" width=\"200\" height=\"58\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"233\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Mbour : pêche</text><text x=\"360\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">et tourisme, Petite Côte</text>\n  <rect x=\"480\" y=\"210\" width=\"200\" height=\"58\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"580\" y=\"233\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Ziguinchor : pôle</text><text x=\"580\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">du Sud, Casamance</text>\n  <text x=\"360\" y=\"300\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Un réseau urbain dominé par Dakar : c’est la macrocéphalie</text>\n  <text x=\"360\" y=\"320\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Les villes secondaires servent de relais dans les régions</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Dakar domine tout le réseau urbain par sa population et ses fonctions : c’est la macrocéphalie."
+          },
+          {
+            "num": 2,
+            "label": "Touba, Thiès et Kaolack sont de grands carrefours religieux, routiers et commerciaux."
+          },
+          {
+            "num": 3,
+            "label": "Saint-Louis, Mbour et Ziguinchor sont des relais régionaux liés à la pêche, au tourisme et à la Casamance."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-geo-14-agriculture",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 14,
+    "titre_chapitre": "L’agriculture",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Distinguer culture vivrière et culture de rente.",
+      "Localiser les grandes zones agricoles.",
+      "Expliquer les contraintes de l’agriculture pluviale.",
+      "Présenter les solutions : irrigation, semences, engrais, mécanisation."
+    ],
+    "prerequis": [
+      "Connaître le climat et les sols du Sénégal.",
+      "Savoir lire un tableau de données."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quelle culture sert d’abord à nourrir les familles ?",
+        "options": [
+          "Le mil",
+          "Le coton",
+          "La canne à sucre",
+          "L’arachide d’exportation"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le mil est une culture vivrière."
+      },
+      {
+        "question": "Quelle saison permet de cultiver sans irrigation ?",
+        "options": [
+          "L’hivernage",
+          "La saison sèche",
+          "L’harmattan",
+          "Aucune"
+        ],
+        "correctIndex": 0,
+        "explanation": "La pluie tombe de juin à octobre."
+      },
+      {
+        "question": "Où cultive-t-on les légumes du littoral nord ?",
+        "options": [
+          "Dans les Niayes",
+          "Dans le Ferlo",
+          "À Kédougou",
+          "À Gorée"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les Niayes sont humides."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Cultures vivrières et cultures commerciales",
+        "introduction": [
+          "L’**agriculture** occupe encore près de la moitié des actifs du Sénégal. On distingue deux grands types de cultures selon leur usage : celles qui nourrissent les familles et celles qui sont vendues."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les cultures vivrières",
+            "contenu": [
+              "Les **cultures vivrières** sont destinées d’abord à l’alimentation de ceux qui les produisent. Le **mil** et le **sorgho** sont les céréales traditionnelles du Bassin arachidier et du Ferlo sud : on en tire le couscous, la bouillie et le *lakh*. Le **maïs** progresse au Sénégal oriental et en Haute-Casamance. Le **riz**, aliment de base des Sénégalais, est cultivé dans les rizières de bas-fond de Casamance et dans les périmètres irrigués de la vallée du fleuve Sénégal. Le **niébé**, le manioc et l’arachide de bouche complètent les repas.",
+              "Malgré ces efforts, le Sénégal produit encore moins de riz qu’il n’en consomme : le pays importe donc une grande partie de son riz, surtout du riz brisé venu d’Asie. L’autosuffisance en riz est un objectif national."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les cultures commerciales",
+            "contenu": [
+              "Les **cultures commerciales**, ou cultures de rente, sont vendues sur les marchés ou transformées dans des usines, puis souvent exportées. L’**arachide** est la plus ancienne : introduite à l’époque coloniale, elle a structuré le Bassin arachidier autour de Kaolack, Diourbel et Fatick, et fournit l’huile et les tourteaux pour le bétail. Le **coton** pousse à Tambacounda et à Kolda, où la société cotonnière l’égrène. La **canne à sucre** est cultivée à Richard-Toll, dans la vallée du fleuve, pour la Compagnie sucrière sénégalaise.",
+              "Le **maraîchage** (oignon, chou, carotte, tomate, pomme de terre) prospère dans les **Niayes**, bandes de dunes et de cuvettes humides du littoral nord entre Dakar et Saint-Louis, dont l’eau est proche de la surface. L’**arboriculture** produit des mangues, des agrumes, des bananes et l’anacarde (noix de cajou) en Casamance."
+            ],
+            "tableau": {
+              "titre": "Les principales cultures du Sénégal",
+              "headers": [
+                "Type",
+                "Cultures",
+                "Zones principales"
+              ],
+              "rows": [
+                [
+                  "Vivrières",
+                  "Mil, sorgho, maïs, riz, niébé, manioc",
+                  "Bassin arachidier, vallée du fleuve, Casamance"
+                ],
+                [
+                  "Commerciales",
+                  "Arachide, coton, canne à sucre",
+                  "Kaolack, Tambacounda, Richard-Toll"
+                ],
+                [
+                  "Maraîchage",
+                  "Oignon, chou, carotte, tomate",
+                  "Niayes, vallée du fleuve"
+                ],
+                [
+                  "Arboriculture",
+                  "Mangue, agrumes, banane, anacarde",
+                  "Casamance, Niayes, Tambacounda"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "5e-geo-14-zones-agricoles"
+        ]
+      },
+      {
+        "titre": "Une agriculture dépendante de la pluie",
+        "introduction": [
+          "La plupart des paysans sénégalais cultivent de petites exploitations familiales, avec des outils simples, dans l’espoir d’une bonne saison des pluies."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Les contraintes de l’agriculture pluviale",
+            "contenu": [
+              "L’agriculture est dite **pluviale** quand elle dépend seulement de la pluie, qui tombe de juin à octobre. Si l’hivernage commence tard, s’arrête trop tôt ou apporte trop peu d’eau, les semis sèchent et la récolte est mauvaise. Les années sèches des décennies 1970 et 1980 ont ainsi provoqué de grandes famines dans le Sahel.",
+              "D’autres obstacles s’ajoutent : l’épuisement et la salinisation des sols, l’érosion, les attaques de criquets et d’oiseaux granivores, le manque d’engrais et de semences sélectionnées, le petit nombre de tracteurs et la rareté des magasins de stockage. Les paysans vendent parfois leur récolte trop tôt, à bas prix, puis achètent plus cher du grain pendant la soudure, période difficile avant la récolte.",
+              "La vie des villages suit ce calendrier : au début de juin, après les premières pluies, les familles de Kaffrine, de Diourbel ou de Fatick sèment le mil et l’arachide à la main ou avec le semoir tiré par un cheval ou un âne. Pendant l’hivernage, on désherbe plusieurs fois avec la houe, le *daba*. À la fin d’octobre, on récolte, on bat le mil et on stocke les gerbes dans les greniers. Le reste de l’année, la saison sèche laisse les jeunes sans travail agricole, ce qui explique en partie les départs vers la ville ou le travail saisonnier dans les Niayes."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer un rendement",
+                "enonce": "Une parcelle de 4 hectares produit 3 200 kg de mil. Quel est le rendement par hectare ?",
+                "etapes": [
+                  "Rendement = production divisée par la surface : $\\dfrac{3\\,200}{4} = 800$."
+                ],
+                "conclusion": "Le rendement est de 800 kg par hectare. Avec des semences sélectionnées et de l’engrais, ce chiffre peut augmenter."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Moderniser pour nourrir le pays",
+        "introduction": [
+          "L’État et les producteurs cherchent à sécuriser les récoltes pour réduire la dépendance aux importations alimentaires."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Irrigation, intrants et mécanisation",
+            "contenu": [
+              "La première solution est la **maîtrise de l’eau**. Les barrages de Diama et de Manantali, construits par l’OMVS, permettent d’irriguer de grands périmètres dans la vallée du fleuve Sénégal : on y obtient parfois deux récoltes de riz par an, contre une seule en culture pluviale. Dans l’est, le bassin de l’Anambé, autour de Kolda, fait aussi l’objet d’aménagements.",
+              "La deuxième solution est l’emploi d’**intrants** : semences certifiées, engrais, compost, produits de traitement. L’État subventionne une partie des semences et des engrais, et soutient l’achat de matériel agricole comme les semoirs, les houes attelées et les tracteurs. La troisième est la formation des paysans, le crédit agricole et la création de coopératives pour mieux stocker et vendre."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confondez pas culture vivrière (pour se nourrir, comme le mil ou le riz) et culture de rente (pour vendre, comme le coton ou la canne à sucre) ; l’arachide peut être les deux. N’écrivez pas que l’irrigation supprime la dépendance au climat : elle la réduit seulement. Pour expliquer un problème agricole, séparez les causes naturelles (pluie, sols) des causes humaines (outils, crédit, prix). Citez toujours une région précise comme exemple."
+          },
+          {
+            "numero": "3.2",
+            "titre": "Vers la souveraineté alimentaire",
+            "contenu": [
+              "La **souveraineté alimentaire** est la capacité d’un pays à produire lui-même l’essentiel de ce que sa population mange. Pour l’atteindre, le Sénégal soutient la production de riz local, d’oignon et de pomme de terre, promeut la consommation de céréales locales comme le mil et le fonio, et développe la transformation sur place : décortiqueuses, minoteries, huileries, conserveries de tomate.",
+              "Ces choix créent des emplois dans les villages, limitent la sortie de devises vers l’étranger et protègent le pays des hausses de prix mondiales.",
+              "Le Programme national d’autosuffisance en riz illustre cette stratégie : dans la vallée du fleuve, à Ross-Béthio, Podor et Matam, des unions de producteurs reçoivent des semences et de l’eau d’irrigation, et vendent leur paddy à des rizeries locales. Plus le riz local est de bonne qualité et bien présenté, plus les consommateurs de Dakar l’achètent à la place du riz importé."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Classer des cultures",
+        "enonce": "Classez en cultures vivrières ou commerciales : mil, coton, manioc, canne à sucre, riz, oignon.",
+        "corrige_etapes": [
+          "Vivrières : le mil, le manioc et le riz servent d’abord à nourrir les familles.",
+          "Commerciales : le coton et la canne à sucre sont vendus et transformés en usine.",
+          "L’oignon est un produit maraîcher vendu sur les marchés, surtout cultivé dans les Niayes et la vallée du fleuve."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Localiser les zones",
+        "enonce": "Associez chaque région à sa culture principale : Niayes, Bassin arachidier, Richard-Toll, Tambacounda.",
+        "corrige_etapes": [
+          "Les Niayes produisent surtout des légumes (oignon, chou, carotte).",
+          "Le Bassin arachidier cultive l’arachide et le mil.",
+          "Richard-Toll produit la canne à sucre et du riz irrigué ; Tambacounda cultive le coton et le maïs."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calculer un rendement",
+        "enonce": "Un paysan récolte 2 400 kg d’arachide sur 3 hectares. Calculez le rendement par hectare.",
+        "corrige_etapes": [
+          "On divise la production par la surface : $\\dfrac{2\\,400}{3} = 800$.",
+          "Le rendement est donc de 800 kg par hectare.",
+          "Un engrais adapté et des semences sélectionnées peuvent améliorer ce chiffre."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Le poids de la pluie",
+        "enonce": "Expliquez pourquoi une mauvaise saison des pluies menace les familles rurales.",
+        "corrige_etapes": [
+          "Les cultures pluviales dépendent de la pluie de juin à octobre.",
+          "Si elle est trop faible ou tardive, la récolte est mauvaise et le grain manque.",
+          "Les paysans doivent alors acheter de la nourriture plus chère ou migrer vers la ville."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Les atouts de l’irrigation",
+        "enonce": "Montrez comment l’irrigation de la vallée du fleuve Sénégal améliore la production de riz.",
+        "corrige_etapes": [
+          "Les barrages de Diama et de Manantali garantissent l’eau toute l’année.",
+          "On peut faire deux récoltes de riz par an au lieu d’une.",
+          "La production locale augmente et le pays dépend moins du riz importé."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "L’agriculture sénégalaise",
+        "enonce": "Sujet : présentez les caractéristiques de l’agriculture sénégalaise, ses difficultés et les moyens de la moderniser.",
+        "corrige_etapes": [
+          "Introduction : l’agriculture emploie près de la moitié des actifs mais reste fragile.",
+          "Première partie : les cultures vivrières (mil, riz, maïs) et commerciales (arachide, coton, canne à sucre), réparties entre Niayes, Bassin arachidier, vallée du fleuve et Casamance.",
+          "Deuxième partie : une agriculture pluviale, petite et peu équipée, exposée à la sécheresse, à l’appauvrissement des sols et au manque de stockage.",
+          "Troisième partie : irrigation, semences sélectionnées, engrais, mécanisation, transformation locale et crédit pour atteindre la souveraineté alimentaire.",
+          "Conclusion : mieux maîtriser l’eau et soutenir les producteurs permettra de nourrir le pays et de réduire les importations."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Qu’est-ce qu’une culture vivrière ?",
+        "options": [
+          "Une culture destinée d’abord à nourrir les familles",
+          "Une culture réservée à l’exportation",
+          "Une culture sous serre",
+          "Une culture sans eau"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mil, riz, maïs."
+      },
+      {
+        "question": "Quelle culture domine le Bassin arachidier ?",
+        "options": [
+          "L’arachide",
+          "Le cacao",
+          "Le café",
+          "Le thé"
+        ],
+        "correctIndex": 0,
+        "explanation": "Autour de Kaolack et Diourbel."
+      },
+      {
+        "question": "Où cultive-t-on la canne à sucre ?",
+        "options": [
+          "À Richard-Toll",
+          "À Ziguinchor",
+          "À Dakar",
+          "À Louga"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dans la vallée du fleuve."
+      },
+      {
+        "question": "Quelle région est le premier pôle maraîcher ?",
+        "options": [
+          "Les Niayes",
+          "Le Ferlo",
+          "Kédougou",
+          "Matam"
+        ],
+        "correctIndex": 0,
+        "explanation": "Oignon, chou, carotte."
+      },
+      {
+        "question": "Quelle culture est typique de Tambacounda et Kolda ?",
+        "options": [
+          "Le coton",
+          "Le thé",
+          "Le blé",
+          "Le seigle"
+        ],
+        "correctIndex": 0,
+        "explanation": "Culture commerciale."
+      },
+      {
+        "question": "Qu’est-ce que l’agriculture pluviale ?",
+        "options": [
+          "Une agriculture qui dépend de la pluie",
+          "Une agriculture irriguée",
+          "Une culture en serre",
+          "Une pêche"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle est vulnérable à la sécheresse."
+      },
+      {
+        "question": "Quel ouvrage permet d’irriguer la vallée du fleuve ?",
+        "options": [
+          "Le barrage de Manantali",
+          "Le pont Faidherbe",
+          "Le TER",
+          "Le port de Dakar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Avec Diama, il est géré par l’OMVS."
+      },
+      {
+        "question": "Quelle céréale est l’aliment de base mais importée en grande partie ?",
+        "options": [
+          "Le riz",
+          "Le blé d’hiver",
+          "L’avoine",
+          "Le seigle"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le pays veut l’autosuffisance."
+      },
+      {
+        "question": "Quel est un obstacle humain à la production ?",
+        "options": [
+          "Le manque d’engrais et de matériel",
+          "La neige",
+          "Les volcans",
+          "Le manque de soleil"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les outils sont simples."
+      },
+      {
+        "question": "Que signifie souveraineté alimentaire ?",
+        "options": [
+          "Produire l’essentiel de ce que l’on mange",
+          "Importer tous les aliments",
+          "Ne plus cultiver",
+          "Vendre toute la récolte"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un objectif national."
+      },
+      {
+        "question": "Comment calcule-t-on un rendement ?",
+        "options": [
+          "Production divisée par surface",
+          "Production multipliée par prix",
+          "Surface moins production",
+          "Population divisée par surface"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il s’exprime en kg par hectare."
+      }
+    ],
+    "fiche_memo": [
+      "Vivrières : mil, sorgho, maïs, riz, niébé, manioc.",
+      "Commerciales : arachide, coton, canne à sucre, maraîchage.",
+      "Zones : Niayes, Bassin arachidier, vallée du fleuve, Sénégal oriental, Casamance.",
+      "Contraintes : pluie irrégulière, sols pauvres, manque d’équipement et de stockage.",
+      "Solutions : irrigation (Diama, Manantali), semences, engrais, mécanisation.",
+      "Objectif : souveraineté alimentaire, surtout en riz."
+    ],
+    "lexique": [
+      {
+        "terme": "Culture vivrière",
+        "definition": "Culture destinée d’abord à nourrir les familles."
+      },
+      {
+        "terme": "Culture de rente",
+        "definition": "Culture vendue ou exportée pour obtenir de l’argent."
+      },
+      {
+        "terme": "Agriculture pluviale",
+        "definition": "Agriculture qui dépend uniquement de la pluie."
+      },
+      {
+        "terme": "Irrigation",
+        "definition": "Apport d’eau aux cultures par des canaux ou des pompes."
+      },
+      {
+        "terme": "Rendement",
+        "definition": "Production obtenue par hectare cultivé."
+      },
+      {
+        "terme": "Intrants",
+        "definition": "Semences, engrais et produits utilisés pour produire."
+      },
+      {
+        "terme": "Souveraineté alimentaire",
+        "definition": "Capacité d’un pays à se nourrir par sa propre production."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce qu’une culture vivrière ?",
+        "back": "Une culture destinée d’abord à nourrir les familles."
+      },
+      {
+        "tag": "Zone",
+        "front": "Où se trouvent les Niayes ?",
+        "back": "Sur le littoral nord, entre Dakar et Saint-Louis."
+      },
+      {
+        "tag": "Culture",
+        "front": "Citez une culture commerciale.",
+        "back": "L’arachide, le coton ou la canne à sucre."
+      },
+      {
+        "tag": "Calcul",
+        "front": "Comment calcule-t-on le rendement ?",
+        "back": "Production divisée par surface en hectares."
+      },
+      {
+        "tag": "Ouvrage",
+        "front": "Quels barrages irriguent la vallée ?",
+        "back": "Diama et Manantali."
+      },
+      {
+        "tag": "Objectif",
+        "front": "Que vise la souveraineté alimentaire ?",
+        "back": "Produire soi-même l’essentiel de la nourriture."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 3 : Les activités économiques du Sénégal",
+    "resume_court": "Distinguer les cultures vivrières et commerciales du Sénégal, localiser les grandes zones agricoles (Niayes, Bassin arachidier, vallée du fleuve, Sénégal oriental, Casamance), expliquer la dépendance aux pluies et présenter les voies de modernisation et de souveraineté alimentaire.",
+    "schemas": [
+      {
+        "id": "5e-geo-14-zones-agricoles",
+        "titre": "Schéma : les grandes zones agricoles du Sénégal",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des grandes zones agricoles du Sénégal : Niayes maraîchères, Bassin arachidier, vallée du fleuve irriguée, Sénégal oriental cotonnier et Casamance rizicole\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les grandes zones agricoles</text>\n  <rect x=\"20\" y=\"40\" width=\"210\" height=\"90\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"125\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Niayes</text><text x=\"125\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">oignon, chou, carotte</text><text x=\"125\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">maraîchage du littoral nord</text>\n  <rect x=\"255\" y=\"40\" width=\"210\" height=\"90\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Bassin arachidier</text><text x=\"360\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">arachide, mil, niébé</text><text x=\"360\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Kaolack, Diourbel, Thiès</text>\n  <rect x=\"490\" y=\"40\" width=\"210\" height=\"90\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"595\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Vallée du fleuve</text><text x=\"595\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">riz irrigué, canne à sucre</text><text x=\"595\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Richard-Toll, Podor, Matam</text>\n  <rect x=\"130\" y=\"150\" width=\"210\" height=\"90\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"235\" y=\"174\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Sénégal oriental</text><text x=\"235\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">coton, maïs, sorgho</text><text x=\"235\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Tambacounda, Kolda</text>\n  <rect x=\"380\" y=\"150\" width=\"210\" height=\"90\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"485\" y=\"174\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Casamance</text><text x=\"485\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">riz de bas-fond, fruits</text><text x=\"485\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">palmier, mangue, anacarde</text>\n  <text x=\"360\" y=\"275\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Vivrières pour se nourrir, commerciales pour vendre</text>\n  <text x=\"360\" y=\"298\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Pluie, irrigation et engrais décident de la récolte</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Les Niayes fournissent l’essentiel des légumes du pays grâce à une nappe d’eau proche de la surface."
+          },
+          {
+            "num": 2,
+            "label": "Le Bassin arachidier associe arachide commerciale et mil vivrier."
+          },
+          {
+            "num": 3,
+            "label": "La vallée du fleuve et la Casamance produisent le riz, irrigué ou de bas-fond."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-geo-15-elevage",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 15,
+    "titre_chapitre": "L’élevage",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Citer les espèces et les races élevées.",
+      "Comparer élevage extensif et élevage intensif.",
+      "Expliquer le rôle économique et social de l’élevage.",
+      "Présenter les contraintes et les solutions."
+    ],
+    "prerequis": [
+      "Connaître la steppe du Ferlo.",
+      "Connaître la notion de transhumance."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Que désigne la transhumance ?",
+        "options": [
+          "Le déplacement saisonnier des troupeaux",
+          "Un marché hebdomadaire",
+          "Un barrage",
+          "Une culture irriguée"
+        ],
+        "correctIndex": 0,
+        "explanation": "Surtout dans le Ferlo."
+      },
+      {
+        "question": "Quel animal est très demandé pour la Tabaski ?",
+        "options": [
+          "Le mouton",
+          "Le poisson",
+          "La girafe",
+          "Le zèbre"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le mouton est sacrifié pendant la fête."
+      },
+      {
+        "question": "Quelle zone est la plus pastorale du pays ?",
+        "options": [
+          "Le Ferlo",
+          "Les Niayes",
+          "La Petite Côte",
+          "Gorée"
+        ],
+        "correctIndex": 0,
+        "explanation": "Steppe peuplée d’éleveurs peuls."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Un cheptel abondant et deux modes d’élevage",
+        "introduction": [
+          "Le **cheptel** est l’ensemble des animaux élevés dans un pays. Le Sénégal possède plusieurs millions de bovins, de moutons et de chèvres, ainsi que des chevaux, des ânes et une volaille très nombreuse. L’élevage est une activité très ancienne, surtout chez les Peuls."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les espèces et les races",
+            "contenu": [
+              "Les **bovins** comprennent le zébu **gobra**, grand et résistant à la chaleur, élevé dans le Ferlo et le Nord, et le taurin **ndama**, plus petit, qui résiste à la mouche tsé-tsé et à la maladie du sommeil et vit au Sud, en Casamance et au Sénégal oriental. Les **ovins** sont des moutons, dont les races Touabire et Peul-peul du Nord et le célèbre mouton **ladoum**, très recherché et très cher. Les **caprins** (chèvres) vivent partout, y compris dans les villages les plus pauvres.",
+              "Les chevaux et les ânes servent à la traction des charrettes et des charrues. L’**aviculture**, élevage de poulets de chair et de poules pondeuses, s’est beaucoup développée autour de Dakar, Thiès et Mbour pour nourrir les villes."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Élevage extensif et élevage intensif",
+            "contenu": [
+              "L’**élevage extensif** domine dans le Ferlo et la vallée du fleuve. Les animaux broutent sur de vastes pâturages naturels et se déplacent selon la saison : c’est la **transhumance**. En hivernage, les troupeaux restent dans le Ferlo où l’herbe pousse et où des mares se forment ; en saison sèche, ils descendent vers le fleuve et le sud, guidés par les forages et les points d’eau. Cet élevage demande peu d’argent mais beaucoup d’espace, et il fournit des animaux maigres.",
+              "L’**élevage intensif** se développe autour des grandes villes. Les animaux restent dans des enclos ou des fermes, reçoivent du fourrage, des tourteaux d’arachide et des compléments achetés, et sont vaccinés. L’**embouche** consiste à engraisser en quelques mois des bovins et des moutons avant la vente, par exemple avant la Tabaski. Les fermes laitières et les poulaillers modernes appartiennent à la même logique : produire plus sur peu d’espace, avec plus de capital."
+            ],
+            "tableau": {
+              "titre": "Comparer les deux modes d’élevage",
+              "headers": [
+                "Critère",
+                "Élevage extensif",
+                "Élevage intensif"
+              ],
+              "rows": [
+                [
+                  "Lieu",
+                  "Ferlo, vallée du fleuve",
+                  "Périphérie de Dakar, Thiès, Kaolack"
+                ],
+                [
+                  "Alimentation",
+                  "Herbe et pâturages naturels",
+                  "Fourrage et aliments achetés"
+                ],
+                [
+                  "Mobilité",
+                  "Troupeaux déplacés (transhumance)",
+                  "Animaux en enclos, sédentaires"
+                ],
+                [
+                  "Capital",
+                  "Faible",
+                  "Élevé"
+                ],
+                [
+                  "Production",
+                  "Viande, lait, cuirs, en quantité modérée",
+                  "Viande, lait et œufs plus abondants"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "5e-geo-15-modes-elevage"
+        ]
+      },
+      {
+        "titre": "Rôle économique et social",
+        "introduction": [
+          "L’élevage fait vivre de nombreuses familles, au-delà de la simple production de viande."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Des produits et des services multiples",
+            "contenu": [
+              "L’élevage fournit la **viande**, le **lait**, les **œufs**, les **cuirs et peaux** utilisés par les tanneurs et les cordonniers, et le **fumier**, un engrais naturel qui fertilise les champs du Bassin arachidier. Les bœufs, les chevaux et les ânes assurent la **traction animale** : charrues, charrettes, transport de l’eau et des récoltes. Pour beaucoup de familles, le troupeau est aussi une **épargne vivante** : on vend un animal pour payer l’école, la santé ou une cérémonie.",
+              "Les fêtes religieuses comme la **Tabaski** provoquent une très forte demande de moutons : les marchés de bétail de Dakar, comme celui de Dahra ou de Keur Massar, se remplissent de camions venus du Ferlo et de la Mauritanie. L’élevage emploie ainsi des éleveurs, des bouviers, des commerçants, des transporteurs et des bouchers."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer le gain d’une embouche",
+                "enonce": "Un éleveur achète un mouton 60 000 FCFA, dépense 25 000 FCFA en aliment et soins, puis le vend 120 000 FCFA avant la Tabaski. Quel est son bénéfice ?",
+                "etapes": [
+                  "Coût total : $60\\,000 + 25\\,000 = 85\\,000$ FCFA.",
+                  "Bénéfice : $120\\,000 - 85\\,000 = 35\\,000$ FCFA."
+                ],
+                "conclusion": "L’éleveur gagne 35 000 FCFA par mouton, ce qui explique l’intérêt de l’embouche."
+              }
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Élevage et agriculture, des activités liées",
+            "contenu": [
+              "Agriculteurs et éleveurs sont complémentaires : après la récolte, les troupeaux mangent les résidus de culture et fument les champs. Mais la concurrence pour l’espace crée aussi des conflits : un troupeau qui entre dans un champ de mil avant la récolte provoque des disputes, parfois graves. Les **couloirs de passage** et les règles de la transhumance servent à éviter ces conflits."
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Contraintes et modernisation",
+        "introduction": [
+          "Malgré son importance, l’élevage sénégalais est freiné par plusieurs obstacles, et le pays importe encore du lait en poudre."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Les difficultés de l’élevage",
+            "contenu": [
+              "La principale contrainte est le **manque d’eau et de fourrage** pendant la saison sèche, aggravé par les sécheresses : les bêtes maigrissent, certaines meurent. Les **feux de brousse** détruisent les pâturages, les **maladies animales** (peste, charbon, trypanosomiase) déciment les troupeaux faute de vaccination suffisante, et les **vols de bétail** découragent les éleveurs. Enfin, les races locales produisent peu de lait : une vache locale donne bien moins qu’une vache de race améliorée.",
+              "Les prix des aliments pour animaux, le coût de l’électricité pour les poulaillers et la concurrence des poulets et du lait en poudre importés compliquent aussi la tâche des éleveurs."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confondez pas élevage extensif (pâturages naturels, troupeaux mobiles) et intensif (animaux nourris en enclos). Ne dites pas que la transhumance est un exode rural : les troupeaux reviennent dans leur zone de départ. N’oubliez pas que le troupeau est aussi une épargne et un moyen de travail. Pour présenter une contrainte, ajoutez toujours une solution adaptée (forage, vaccination, pare-feu)."
+          },
+          {
+            "numero": "3.2",
+            "titre": "Les voies d’amélioration",
+            "contenu": [
+              "Pour moderniser l’élevage, l’État et ses partenaires créent des **forages pastoraux** équipés d’abreuvoirs dans le Ferlo, des pare-feux contre les incendies et des campagnes de **vaccination** gratuites. Ils soutiennent l’**insémination artificielle** pour améliorer les races laitières, la culture de fourrage et la création d’**unités laitières** qui collectent le lait local, comme à Richard-Toll, à Dahra ou à Kolda. Des marchés à bétail mieux organisés, des abattoirs modernes et des circuits de froid améliorent la vente de la viande.",
+              "L’objectif est de produire plus de lait, de viande et d’œufs au Sénégal pour réduire les importations et garantir un revenu stable aux éleveurs."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Définir les mots",
+        "enonce": "Définissez cheptel, transhumance et embouche.",
+        "corrige_etapes": [
+          "Le cheptel est l’ensemble des animaux élevés dans un pays.",
+          "La transhumance est le déplacement saisonnier des troupeaux à la recherche d’eau et d’herbe.",
+          "L’embouche est l’engraissement intensif d’animaux à l’étable avant la vente."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Associer race et zone",
+        "enonce": "Associez chaque race à sa zone d’élevage : zébu gobra, taurin ndama, mouton ladoum.",
+        "corrige_etapes": [
+          "Le zébu gobra est élevé dans le Ferlo et le Nord, zones sèches.",
+          "Le taurin ndama vit au Sud car il résiste à la mouche tsé-tsé.",
+          "Le mouton ladoum est un mouton de race recherchée, vendu très cher à Dakar, notamment pour la Tabaski."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calculer un bénéfice",
+        "enonce": "Un éleveur achète un mouton 45 000 FCFA, dépense 15 000 FCFA pour le nourrir et le vend 90 000 FCFA. Calculez son bénéfice.",
+        "corrige_etapes": [
+          "Coût total : $45\\,000 + 15\\,000 = 60\\,000$ FCFA.",
+          "Bénéfice : $90\\,000 - 60\\,000 = 30\\,000$ FCFA.",
+          "L’embouche rapporte donc 30 000 FCFA par mouton à l’éleveur."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Comparer deux modes d’élevage",
+        "enonce": "Comparez l’élevage extensif et l’élevage intensif sur trois critères.",
+        "corrige_etapes": [
+          "Lieu : extensif dans le Ferlo, intensif autour des villes.",
+          "Alimentation : herbe naturelle d’un côté, fourrage et aliments achetés de l’autre.",
+          "Mobilité et capital : troupeaux mobiles et peu de capital d’un côté, animaux en enclos et plus d’investissement de l’autre."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Les liens avec l’agriculture",
+        "enonce": "Montrez que l’élevage et l’agriculture sont complémentaires mais peuvent s’opposer.",
+        "corrige_etapes": [
+          "Le fumier des troupeaux fertilise les champs et la traction animale aide à cultiver.",
+          "Après la récolte, les animaux mangent les résidus de culture.",
+          "Mais un troupeau qui entre dans un champ avant la récolte provoque des conflits ; des couloirs de passage les évitent."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "L’élevage au Sénégal",
+        "enonce": "Sujet : présentez l’élevage sénégalais, son rôle économique, ses difficultés et les moyens de l’améliorer.",
+        "corrige_etapes": [
+          "Introduction : le Sénégal possède un important cheptel et une longue tradition pastorale.",
+          "Première partie : bovins, ovins, caprins et volaille ; élevage extensif transhumant du Ferlo et élevage intensif périurbain.",
+          "Deuxième partie : viande, lait, cuirs, fumier, traction, épargne et demande de moutons pour la Tabaski.",
+          "Troisième partie : manque d’eau et de fourrage, feux de brousse, maladies, vols ; solutions par les forages, la vaccination, l’insémination et les laiteries.",
+          "Conclusion : moderniser l’élevage permettra de produire plus de lait et de viande localement et d’améliorer le revenu des éleveurs."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quelle zone est le cœur de l’élevage extensif ?",
+        "options": [
+          "Le Ferlo",
+          "Le Cap-Vert",
+          "La Basse-Casamance",
+          "Gorée"
+        ],
+        "correctIndex": 0,
+        "explanation": "Steppe de l’éleveur peul."
+      },
+      {
+        "question": "Quelle race bovine résiste à la tsé-tsé ?",
+        "options": [
+          "Le ndama",
+          "Le zébu gobra",
+          "Le ladoum",
+          "Le cheval"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle vit au Sud."
+      },
+      {
+        "question": "Qu’est-ce que l’embouche ?",
+        "options": [
+          "L’engraissement intensif des animaux",
+          "Une maladie",
+          "Une danse",
+          "Un feu de brousse"
+        ],
+        "correctIndex": 0,
+        "explanation": "Avant la vente."
+      },
+      {
+        "question": "Quel animal est le plus demandé à la Tabaski ?",
+        "options": [
+          "Le mouton",
+          "Le poisson",
+          "Le cheval",
+          "Le chameau"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sacrifice de la fête."
+      },
+      {
+        "question": "Que fournit le fumier au paysan ?",
+        "options": [
+          "Un engrais naturel",
+          "De l’eau",
+          "Du sel",
+          "Du sable"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il fertilise les champs."
+      },
+      {
+        "question": "Quel élevage s’est développé près des villes pour les poulets et les œufs ?",
+        "options": [
+          "L’aviculture",
+          "La chasse",
+          "L’élevage de rennes",
+          "La pêche"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dakar, Thiès, Mbour."
+      },
+      {
+        "question": "Que fait la transhumance ?",
+        "options": [
+          "Déplacer les troupeaux selon les saisons",
+          "Fixer les troupeaux",
+          "Vendre les récoltes",
+          "Creuser des puits"
+        ],
+        "correctIndex": 0,
+        "explanation": "Eau et pâturages."
+      },
+      {
+        "question": "Quel danger détruit les pâturages ?",
+        "options": [
+          "Les feux de brousse",
+          "La neige",
+          "Les volcans",
+          "Les icebergs"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les pare-feux les limitent."
+      },
+      {
+        "question": "Que sont les forages pastoraux ?",
+        "options": [
+          "Des points d’eau pour le bétail",
+          "Des routes",
+          "Des écoles",
+          "Des marchés"
+        ],
+        "correctIndex": 0,
+        "explanation": "Surtout dans le Ferlo."
+      },
+      {
+        "question": "À quoi servent les cuirs et peaux ?",
+        "options": [
+          "À fabriquer sacs et chaussures",
+          "À faire du sel",
+          "À irriguer",
+          "À tailler le bois"
+        ],
+        "correctIndex": 0,
+        "explanation": "Tannerie et cordonnerie."
+      },
+      {
+        "question": "Pourquoi l’insémination artificielle est-elle utile ?",
+        "options": [
+          "Elle améliore les races laitières",
+          "Elle supprime les maladies",
+          "Elle crée des pâturages",
+          "Elle remplace les forages"
+        ],
+        "correctIndex": 0,
+        "explanation": "Plus de lait par vache."
+      }
+    ],
+    "fiche_memo": [
+      "Cheptel : bovins (gobra, ndama), ovins (ladoum), caprins, volaille.",
+      "Élevage extensif : Ferlo, transhumance, pâturages naturels.",
+      "Élevage intensif : autour des villes, embouche, aviculture, laiteries.",
+      "Rôles : viande, lait, cuirs, fumier, traction, épargne, Tabaski.",
+      "Contraintes : eau, fourrage, feux, maladies, vols de bétail.",
+      "Solutions : forages, vaccination, insémination, unités laitières."
+    ],
+    "lexique": [
+      {
+        "terme": "Cheptel",
+        "definition": "Ensemble des animaux élevés dans un pays."
+      },
+      {
+        "terme": "Élevage extensif",
+        "definition": "Élevage sur de grands pâturages naturels avec peu d’intrants."
+      },
+      {
+        "terme": "Élevage intensif",
+        "definition": "Élevage en enclos avec des aliments et des soins achetés."
+      },
+      {
+        "terme": "Transhumance",
+        "definition": "Déplacement saisonnier des troupeaux."
+      },
+      {
+        "terme": "Embouche",
+        "definition": "Engraissement rapide du bétail avant la vente."
+      },
+      {
+        "terme": "Aviculture",
+        "definition": "Élevage de volailles pour la viande et les œufs."
+      },
+      {
+        "terme": "Forage pastoral",
+        "definition": "Puits profond équipé pour abreuver le bétail."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que le cheptel ?",
+        "back": "L’ensemble des animaux élevés dans un pays."
+      },
+      {
+        "tag": "Race",
+        "front": "Quelle race bovine résiste à la tsé-tsé ?",
+        "back": "Le taurin ndama."
+      },
+      {
+        "tag": "Zone",
+        "front": "Où pratique-t-on l’élevage extensif ?",
+        "back": "Dans le Ferlo et la vallée du fleuve."
+      },
+      {
+        "tag": "Mot",
+        "front": "Qu’est-ce que l’embouche ?",
+        "back": "L’engraissement intensif avant la vente."
+      },
+      {
+        "tag": "Fête",
+        "front": "Quelle fête fait monter la demande de moutons ?",
+        "back": "La Tabaski."
+      },
+      {
+        "tag": "Solution",
+        "front": "Citez un moyen de moderniser l’élevage.",
+        "back": "Forages, vaccination ou laiteries."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 3 : Les activités économiques du Sénégal",
+    "resume_court": "Identifier les espèces élevées au Sénégal et les grandes zones d’élevage, comparer l’élevage extensif transhumant du Ferlo et l’élevage intensif périurbain (embouche, aviculture, laiterie), mesurer le rôle économique et social de l’élevage et présenter ses contraintes et sa modernisation.",
+    "schemas": [
+      {
+        "id": "5e-geo-15-modes-elevage",
+        "titre": "Schéma : élevage extensif et élevage intensif",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma comparant l’élevage extensif transhumant du Ferlo et l’élevage intensif périurbain (embouche, aviculture, lait)\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Deux façons d’élever le bétail</text>\n  <rect x=\"20\" y=\"40\" width=\"325\" height=\"150\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"182\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Élevage extensif</text><text x=\"182\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Ferlo, vallée du fleuve</text><text x=\"182\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">pâturages naturels</text><text x=\"182\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">troupeaux mobiles : transhumance</text><text x=\"182\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">zébu gobra, mouton, chèvre</text><text x=\"182\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">peu de capital, beaucoup d’espace</text>\n  <rect x=\"375\" y=\"40\" width=\"325\" height=\"150\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"537\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Élevage intensif</text><text x=\"537\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">autour de Dakar, Thiès, Kaolack</text><text x=\"537\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">animaux en enclos</text><text x=\"537\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">embouche, aviculture, laiterie</text><text x=\"537\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">aliments achetés, vaccins</text><text x=\"537\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">beaucoup de capital, peu d’espace</text>\n  <rect x=\"20\" y=\"210\" width=\"680\" height=\"40\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"235\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Produits : viande, lait, cuirs et peaux, fumier, traction animale</text>\n  <text x=\"360\" y=\"285\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">La Tabaski fait monter la demande de moutons</text>\n  <text x=\"360\" y=\"305\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Forages et vaccination soutiennent les éleveurs</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "L’élevage extensif du Ferlo repose sur de grands pâturages et sur la transhumance."
+          },
+          {
+            "num": 2,
+            "label": "L’élevage intensif périurbain utilise des enclos, des aliments achetés et des vaccins."
+          },
+          {
+            "num": 3,
+            "label": "Les deux systèmes fournissent viande, lait, peaux et fumier, avec un pic de demande à la Tabaski."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-geo-16-peche",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 16,
+    "titre_chapitre": "La pêche",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Expliquer l’upwelling et le rôle du plateau continental.",
+      "Distinguer pêche artisanale, industrielle et continentale.",
+      "Présenter la transformation et la commercialisation du poisson.",
+      "Identifier les menaces de la surpêche et les solutions."
+    ],
+    "prerequis": [
+      "Connaître la façade atlantique du Sénégal.",
+      "Connaître les alizés et les courants marins."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quelle côte borde le Sénégal ?",
+        "options": [
+          "La côte atlantique",
+          "La côte méditerranéenne",
+          "La mer Rouge",
+          "Aucune côte"
+        ],
+        "correctIndex": 0,
+        "explanation": "Environ 700 km de côtes."
+      },
+      {
+        "question": "Avec quoi pêche-t-on le plus au Sénégal ?",
+        "options": [
+          "Des pirogues",
+          "Des paquebots",
+          "Des sous-marins",
+          "Des avions"
+        ],
+        "correctIndex": 0,
+        "explanation": "La pirogue est le symbole de la pêche artisanale."
+      },
+      {
+        "question": "Quel produit tire-t-on de la mer ?",
+        "options": [
+          "Le poisson",
+          "Le coton",
+          "Le mil",
+          "L’arachide"
+        ],
+        "correctIndex": 0,
+        "explanation": "Thiof, sardinelle, thon."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Des conditions naturelles très favorables",
+        "introduction": [
+          "La pêche est une activité vitale pour le Sénégal : elle nourrit la population, emploie des centaines de milliers de personnes et fournit des devises. Le poisson est la première source de protéines animales de beaucoup de familles, comme le montre le plat national, le *ceebu jën*."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Le plateau continental et l’upwelling",
+            "contenu": [
+              "Le Sénégal possède environ **700 km de côtes** sur l’océan Atlantique. Devant ces côtes, le fond de la mer descend doucement sur de longues distances : c’est un large **plateau continental**, où l’eau est peu profonde et où la lumière du soleil atteint le fond. Les poissons y trouvent de la nourriture, des abris et des zones de reproduction.",
+              "Le deuxième atout est l’**upwelling**. Les alizés qui soufflent du nord-est poussent les eaux chaudes de surface vers le large, ce qui fait remonter près des côtes des eaux froides venues des profondeurs. Ces eaux sont chargées de sels minéraux, qui nourrissent le plancton, minuscules algues et animaux dont se nourrissent les sardinelles, qui à leur tour attirent les thons, les thiofs et les dorades. L’upwelling est particulièrement fort de décembre à mai, ce qui explique que les captures soient abondantes pendant la saison sèche.",
+              "À ces conditions s’ajoutent les eaux calmes des estuaires comme le Saloum et la Casamance, riches en crevettes, huîtres et poissons juvéniles, ainsi que les eaux continentales du fleuve Sénégal et de la Gambie, où l’on pêche des poissons d’eau douce."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "5e-geo-16-upwelling"
+        ]
+      },
+      {
+        "titre": "Pêche artisanale et pêche industrielle",
+        "introduction": [
+          "On distingue plusieurs formes de pêche selon les moyens utilisés et les lieux de pêche."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Une pêche artisanale dominante",
+            "contenu": [
+              "La **pêche artisanale** se pratique avec des **pirogues** en bois, souvent colorées et motorisées, équipées de filets, de lignes ou de palangres. Les marins partent pour quelques heures ou quelques jours et reviennent vendre leur poisson sur la plage. Elle fournit plus de 80 % des captures du pays. Les grands centres sont Saint-Louis (le quartier de Guet Ndar), Cayar, Dakar (Soumbédioune, Yoff), Mbour, Joal-Fadiouth, Kafountine et Djifer.",
+              "Autour de la pêche s’organise toute une filière : les **mareyeurs** achètent le poisson frais et le transportent dans des camions frigorifiques vers les marchés de l’intérieur, les **femmes transformatrices** salent, sèchent, fument ou fermentent le poisson (*kétiakh*, *métora*, *guedj*, *yeet*), les menuisiers construisent les pirogues et les mécaniciens réparent les moteurs."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer la part de la pêche artisanale",
+                "enonce": "Sur 400 000 tonnes de poisson débarquées en un an, 340 000 tonnes proviennent de la pêche artisanale. Quelle part cela représente-t-il ?",
+                "etapes": [
+                  "On divise : $\\dfrac{340\\,000}{400\\,000} = 0{,}85$.",
+                  "Soit $0{,}85 \\times 100 = 85\\,\\%$."
+                ],
+                "conclusion": "La pêche artisanale fournit 85 % des prises : c’est la forme dominante au Sénégal."
+              }
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Pêche industrielle, continentale et aquaculture",
+            "contenu": [
+              "La **pêche industrielle** utilise de grands navires, des chalutiers et des thoniers, équipés de chambres froides et d’appareils de détection. Ils sont basés surtout au port de Dakar et alimentent les usines de conserves, de farine de poisson et l’exportation. Elle capture surtout des espèces de haute valeur comme le thon, le merlu et les crevettes.",
+              "La **pêche continentale** se pratique dans le fleuve Sénégal, le Saloum, la Casamance et les lacs comme le lac de Guiers. Enfin, l’**aquaculture** (élevage de poissons, de crevettes ou d’huîtres) se développe en Casamance et dans la vallée du fleuve pour compléter une ressource marine qui se raréfie."
+            ],
+            "tableau": {
+              "titre": "Les formes de pêche au Sénégal",
+              "headers": [
+                "Forme",
+                "Moyens",
+                "Lieux",
+                "Destination"
+              ],
+              "rows": [
+                [
+                  "Artisanale",
+                  "Pirogues, filets, lignes",
+                  "Mbour, Joal, Cayar, Saint-Louis",
+                  "Marché local, transformation"
+                ],
+                [
+                  "Industrielle",
+                  "Chalutiers, thoniers",
+                  "Port de Dakar",
+                  "Conserveries, exportation"
+                ],
+                [
+                  "Continentale",
+                  "Pirogues, filets",
+                  "Fleuve, Saloum, Casamance",
+                  "Villages et villes proches"
+                ],
+                [
+                  "Aquaculture",
+                  "Bassins, cages",
+                  "Casamance, vallée du fleuve",
+                  "Marché local et export"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Défis : surpêche et gestion durable",
+        "introduction": [
+          "La ressource n’est pas infinie : si l’on pêche plus de poissons qu’ils ne peuvent se reproduire, les stocks s’effondrent."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Les menaces sur la ressource",
+            "contenu": [
+              "La **surpêche** est le premier danger. Le nombre de pirogues a beaucoup augmenté, des filets à mailles trop fines capturent les jeunes poissons avant leur première reproduction, et des navires étrangers, parfois sous licence ou en pêche illégale, prélèvent de grandes quantités. Résultat : les pêcheurs doivent aller plus loin, passer plus de temps en mer et rapportent moins de poissons, comme le thiof ou le mérou, devenus rares et chers.",
+              "D’autres menaces pèsent sur le milieu : la pollution par les eaux usées et les plastiques dans la baie de Hann, la destruction des mangroves qui abritent les alevins, et le réchauffement des eaux. Les accidents en mer sont fréquents, car les pirogues surchargées partent loin avec peu d’équipements de sécurité."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confondez pas pêche artisanale (pirogues, petite échelle) et pêche industrielle (grands navires) ; la première fournit pourtant la plus grande partie des captures. Ne dites pas que l’upwelling est un courant chaud : c’est une remontée d’eaux froides. Pour expliquer la surpêche, donnez la cause (trop de bateaux, filets interdits) puis la conséquence (poissons plus rares). Citez toujours un port ou une espèce précise comme exemple."
+          },
+          {
+            "numero": "3.2",
+            "titre": "Pêcher autrement pour durer",
+            "contenu": [
+              "Pour protéger la ressource, le Sénégal impose des **mailles minimales** pour les filets, des **repos biologiques** pendant lesquels certaines pêches sont interdites afin de laisser les poissons se reproduire, et des licences pour limiter le nombre de bateaux. Des **aires marines protégées**, comme celles de Joal-Fadiouth, d’Abéné et du Saloum, servent de zones de reproduction. Les communautés de pêcheurs gèrent aussi des zones locales.",
+              "L’État soutient la sécurité en mer (gilets, balises), la transformation locale du poisson pour créer des emplois, et l’aquaculture. L’objectif est de pêcher assez pour vivre aujourd’hui, mais pas trop pour que les enfants puissent encore pêcher demain : c’est le **développement durable**."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Définir les mots",
+        "enonce": "Définissez upwelling, plateau continental et repos biologique.",
+        "corrige_etapes": [
+          "L’upwelling est la remontée d’eaux froides riches en sels minéraux près des côtes.",
+          "Le plateau continental est une zone peu profonde du fond marin qui prolonge le continent.",
+          "Le repos biologique est une période d’arrêt de la pêche pour laisser les poissons se reproduire."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Citer les ports",
+        "enonce": "Citez quatre ports de pêche artisanale du Sénégal et un port de pêche industrielle.",
+        "corrige_etapes": [
+          "Pêche artisanale : Saint-Louis (Guet Ndar), Cayar, Mbour et Joal.",
+          "Pêche industrielle : le port de Dakar.",
+          "Les pirogues y débarquent le poisson frais qui est vendu ou transformé."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calculer une part",
+        "enonce": "Sur 500 000 tonnes de poisson, 400 000 tonnes viennent de la pêche artisanale. Calculez le pourcentage.",
+        "corrige_etapes": [
+          "On divise : $\\dfrac{400\\,000}{500\\,000} = 0{,}8$.",
+          "Soit $0{,}8 \\times 100 = 80\\,\\%$.",
+          "La pêche artisanale fournit donc 80 % des prises."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Le rôle des femmes",
+        "enonce": "Expliquez le rôle des femmes dans la filière du poisson.",
+        "corrige_etapes": [
+          "Elles achètent le poisson sur la plage et le revendent sur les marchés.",
+          "Elles le transforment : salage, séchage, fumage et fermentation (kétiakh, métora, guedj).",
+          "Elles créent ainsi des emplois et une valeur ajoutée qui reste dans le pays."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Les causes de la surpêche",
+        "enonce": "Montrez pourquoi le poisson devient plus rare sur les côtes sénégalaises et proposez deux solutions.",
+        "corrige_etapes": [
+          "Trop de pirogues, des filets à mailles fines et des navires étrangers capturent plus de poissons que la mer n’en produit.",
+          "Résultat : les prises baissent, les pêcheurs vont plus loin et les prix augmentent.",
+          "Solutions : repos biologique, contrôle des licences et des mailles, aires marines protégées et aquaculture."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "La pêche au Sénégal",
+        "enonce": "Sujet : présentez les atouts de la pêche sénégalaise, ses formes et les défis de la gestion durable.",
+        "corrige_etapes": [
+          "Introduction : la pêche nourrit et fait vivre des centaines de milliers de Sénégalais.",
+          "Première partie : 700 km de côtes, un large plateau continental et l’upwelling rendent la mer très poissonneuse.",
+          "Deuxième partie : la pêche artisanale (plus de 80 % des prises), la pêche industrielle à Dakar, la pêche continentale et l’aquaculture ; les femmes transforment le poisson.",
+          "Troisième partie : surpêche, pollution et pêche illégale menacent la ressource ; repos biologique, mailles minimales et aires protégées la protègent.",
+          "Conclusion : une pêche durable garantira la nourriture et les emplois des générations futures."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Comment s’appelle la remontée d’eaux froides riches en sels minéraux ?",
+        "options": [
+          "L’upwelling",
+          "L’harmattan",
+          "Le ruissellement",
+          "La mousson"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle nourrit le plancton."
+      },
+      {
+        "question": "Quelle longueur de côtes a environ le Sénégal ?",
+        "options": [
+          "700 km",
+          "70 km",
+          "7 000 km",
+          "20 km"
+        ],
+        "correctIndex": 0,
+        "explanation": "Façade atlantique."
+      },
+      {
+        "question": "Quelle forme de pêche fournit plus de 80 % des captures ?",
+        "options": [
+          "La pêche artisanale",
+          "La pêche industrielle",
+          "La pêche sous-marine",
+          "La pêche glaciaire"
+        ],
+        "correctIndex": 0,
+        "explanation": "En pirogue."
+      },
+      {
+        "question": "Quel quartier de Saint-Louis est célèbre pour ses pêcheurs ?",
+        "options": [
+          "Guet Ndar",
+          "Plateau",
+          "Médina",
+          "Almadies"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il compte des milliers de pirogues."
+      },
+      {
+        "question": "Où sont basés les chalutiers et thoniers ?",
+        "options": [
+          "Au port de Dakar",
+          "À Kédougou",
+          "À Matam",
+          "À Kolda"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pour les conserveries."
+      },
+      {
+        "question": "Que transforment surtout les femmes ?",
+        "options": [
+          "Le poisson",
+          "Le coton",
+          "Le ciment",
+          "Le pétrole"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kétiakh, métora, guedj."
+      },
+      {
+        "question": "Qu’est-ce que la surpêche ?",
+        "options": [
+          "Pêcher plus que la mer ne peut renouveler",
+          "Pêcher la nuit",
+          "Pêcher en famille",
+          "Pêcher au large"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les stocks baissent."
+      },
+      {
+        "question": "Pourquoi interdit-on les filets à mailles très fines ?",
+        "options": [
+          "Ils capturent les jeunes poissons",
+          "Ils sont trop lourds",
+          "Ils sont trop chers",
+          "Ils attirent les requins"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les alevins doivent grandir."
+      },
+      {
+        "question": "Quel est un exemple d’aire marine protégée ?",
+        "options": [
+          "Joal-Fadiouth",
+          "Tambacounda",
+          "Kédougou",
+          "Louga"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle protège la reproduction."
+      },
+      {
+        "question": "Que désigne le mareyeur ?",
+        "options": [
+          "Le commerçant de poisson frais",
+          "Le constructeur de pirogues",
+          "Le garde-côte",
+          "Le tisserand"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il transporte vers les marchés."
+      },
+      {
+        "question": "Quelle activité compense la raréfaction du poisson sauvage ?",
+        "options": [
+          "L’aquaculture",
+          "La chasse",
+          "L’orpaillage",
+          "La riziculture pluviale"
+        ],
+        "correctIndex": 0,
+        "explanation": "Élevage de poissons et de crevettes."
+      }
+    ],
+    "fiche_memo": [
+      "Atouts : 700 km de côtes, plateau continental large, upwelling.",
+      "Pêche artisanale : plus de 80 % des captures, pirogues à Saint-Louis, Cayar, Mbour, Joal.",
+      "Pêche industrielle : chalutiers et thoniers basés à Dakar, conserveries.",
+      "Femmes : mareyage et transformation (kétiakh, métora, guedj).",
+      "Menaces : surpêche, filets interdits, pêche illégale, pollution.",
+      "Solutions : repos biologique, mailles minimales, aires marines protégées, aquaculture."
+    ],
+    "lexique": [
+      {
+        "terme": "Upwelling",
+        "definition": "Remontée d’eaux froides riches en sels minéraux près des côtes."
+      },
+      {
+        "terme": "Plateau continental",
+        "definition": "Fond marin peu profond prolongeant le continent."
+      },
+      {
+        "terme": "Pêche artisanale",
+        "definition": "Pêche en pirogue à petite échelle."
+      },
+      {
+        "terme": "Pêche industrielle",
+        "definition": "Pêche en grands navires équipés."
+      },
+      {
+        "terme": "Surpêche",
+        "definition": "Capture excessive qui épuise les stocks de poissons."
+      },
+      {
+        "terme": "Repos biologique",
+        "definition": "Arrêt temporaire de la pêche pour la reproduction."
+      },
+      {
+        "terme": "Aquaculture",
+        "definition": "Élevage de poissons, crustacés ou coquillages."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Mot",
+        "front": "Qu’est-ce que l’upwelling ?",
+        "back": "Une remontée d’eaux froides riches en plancton."
+      },
+      {
+        "tag": "Chiffre",
+        "front": "Quelle part des prises vient de la pêche artisanale ?",
+        "back": "Plus de 80 %."
+      },
+      {
+        "tag": "Port",
+        "front": "Citez un port de pêche artisanale.",
+        "back": "Mbour, Joal, Cayar ou Saint-Louis."
+      },
+      {
+        "tag": "Rôle",
+        "front": "Que font les femmes dans la filière ?",
+        "back": "Elles transforment et vendent le poisson."
+      },
+      {
+        "tag": "Menace",
+        "front": "Quelle est la principale menace ?",
+        "back": "La surpêche."
+      },
+      {
+        "tag": "Solution",
+        "front": "Citez une mesure de gestion durable.",
+        "back": "Le repos biologique ou les mailles minimales."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 3 : Les activités économiques du Sénégal",
+    "resume_court": "Expliquer pourquoi les côtes sénégalaises sont poissonneuses (plateau continental, upwelling), distinguer la pêche artisanale, la pêche industrielle et la pêche continentale, présenter la transformation du poisson et les enjeux de la surpêche et de la gestion durable.",
+    "schemas": [
+      {
+        "id": "5e-geo-16-upwelling",
+        "titre": "Schéma : l’upwelling devant les côtes sénégalaises",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de l’upwelling : les alizés poussent l’eau chaude de surface vers le large et font remonter des eaux froides riches en plancton qui attirent les poissons\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">L’upwelling, source de la richesse en poissons</text>\n  <rect x=\"40\" y=\"50\" width=\"640\" height=\"30\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"70\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Eau chaude de surface, poussée vers le large par les alizés</text>\n  <rect x=\"40\" y=\"80\" width=\"640\" height=\"150\" fill=\"#EFF6FF\" stroke=\"#3B82F6\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Eau froide profonde, riche en sels minéraux et en plancton</text>\n  <line x1=\"150\" y1=\"215\" x2=\"150\" y2=\"105\" stroke=\"#E85D3F\" stroke-width=\"3\"/><polygon points=\"142,115 150,95 158,115\" fill=\"#E85D3F\"/>\n  <line x1=\"300\" y1=\"215\" x2=\"300\" y2=\"105\" stroke=\"#E85D3F\" stroke-width=\"3\"/><polygon points=\"292,115 300,95 308,115\" fill=\"#E85D3F\"/>\n  <text x=\"225\" y=\"150\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"11\" font-weight=\"700\" fill=\"#E85D3F\">remontée</text>\n  <rect x=\"420\" y=\"100\" width=\"240\" height=\"100\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"540\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Plancton abondant</text><text x=\"540\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">sardinelles, thiofs, thons</text><text x=\"540\" y=\"166\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">pirogues de Mbour, Joal,</text><text x=\"540\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Cayar et Saint-Louis</text>\n  <text x=\"360\" y=\"285\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Plateau continental large + upwelling = côtes très poissonneuses</text>\n  <text x=\"360\" y=\"308\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Il faut protéger la ressource pour qu’elle dure</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Les alizés poussent l’eau chaude de surface vers le large."
+          },
+          {
+            "num": 2,
+            "label": "Des eaux froides riches en sels minéraux remontent près des côtes."
+          },
+          {
+            "num": 3,
+            "label": "Le plancton se multiplie et attire les bancs de poissons que pêchent les pirogues."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-geo-17-artisanat-industrie",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 17,
+    "titre_chapitre": "Artisanat et industrie",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Distinguer les trois grands types d’artisanat.",
+      "Localiser les pôles industriels et miniers.",
+      "Présenter les principales branches industrielles.",
+      "Expliquer les freins et les perspectives de l’industrialisation."
+    ],
+    "prerequis": [
+      "Connaître les richesses du sous-sol et les cultures commerciales.",
+      "Savoir lire un tableau."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel métier relève de l’artisanat ?",
+        "options": [
+          "Le menuisier",
+          "Le chalutier",
+          "Le douanier",
+          "Le pilote"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le menuisier fabrique à la main."
+      },
+      {
+        "question": "Quelle ville est liée à la tapisserie ?",
+        "options": [
+          "Thiès",
+          "Kédougou",
+          "Matam",
+          "Podor"
+        ],
+        "correctIndex": 0,
+        "explanation": "La manufacture des arts décoratifs."
+      },
+      {
+        "question": "Quelle matière première est exploitée à Taïba ?",
+        "options": [
+          "Les phosphates",
+          "L’or",
+          "Le coton",
+          "Le sel"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle sert à fabriquer des engrais."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Un artisanat créatif et pourvoyeur d’emplois",
+        "introduction": [
+          "L’**artisanat** regroupe les activités de fabrication, de réparation ou de service réalisées surtout à la main, par de petites entreprises souvent familiales. Il est présent dans tous les quartiers et dans tous les villages, et il est l’un des premiers employeurs du pays après l’agriculture."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Trois grands types d’artisanat",
+            "contenu": [
+              "L’**artisanat d’art** produit des objets décoratifs ou symboliques : bijoux d’or et d’argent des bijoutiers de Saint-Louis et de Kédougou, sculptures sur bois, tapisseries de la manufacture de Thiès, poteries de Casamance, cuirs, vanneries, tissages et batik. Une partie est vendue aux touristes dans les villages artisanaux de Soumbédioune, de Saly ou de Thiès.",
+              "L’**artisanat de production** fabrique des biens utiles : couturiers et tailleurs, menuisiers, forgerons, maçons, cordonniers, fabricants de pirogues et de charrettes. L’**artisanat de service** répare et entretient : mécaniciens, soudeurs, électriciens, plombiers, coiffeurs, réparateurs de téléphones. Chaque type forme des apprentis qui apprennent le métier sur le tas."
+            ],
+            "tableau": {
+              "titre": "Les trois types d’artisanat",
+              "headers": [
+                "Type",
+                "Exemples de métiers",
+                "Produits ou services"
+              ],
+              "rows": [
+                [
+                  "Artisanat d’art",
+                  "Bijoutier, tapissier, sculpteur, potier",
+                  "Bijoux, tapisseries, statues, poteries"
+                ],
+                [
+                  "Artisanat de production",
+                  "Couturier, menuisier, forgeron",
+                  "Vêtements, meubles, outils"
+                ],
+                [
+                  "Artisanat de service",
+                  "Mécanicien, soudeur, coiffeur",
+                  "Réparations, entretien, soins"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Un secteur essentiel mais fragile",
+            "contenu": [
+              "L’artisanat fait vivre de nombreuses familles et forme gratuitement ou à bas prix des jeunes qui n’ont pas poursuivi leurs études. Il conserve aussi des savoir-faire anciens, comme le tissage des pagnes ou la forge des outils. Mais beaucoup d’artisans travaillent dans l’**économie informelle**, sans protection sociale, avec des outils simples, et ont du mal à obtenir des crédits. Ils subissent la concurrence des produits importés, souvent moins chers. L’État soutient le secteur par des salons comme la Foire internationale de Dakar, des formations et des chambres des métiers."
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Une industrie concentrée sur l’axe Dakar – Thiès",
+        "introduction": [
+          "L’**industrie** transforme les matières premières en produits finis grâce à des machines et à une main-d’œuvre nombreuse. Elle comprend aussi les **mines**, qui extraient les richesses du sous-sol."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Les grandes branches industrielles",
+            "contenu": [
+              "La première branche est l’**agroalimentaire** : huileries d’arachide, qui broient les graines, sucrerie de Richard-Toll, conserveries de thon à Dakar, laiteries, minoteries, usines de boissons et de biscuits. La deuxième est la **chimie et les matériaux** : les Industries chimiques du Sénégal à Taïba transforment les phosphates en engrais et en acide phosphorique, et les cimenteries de Rufisque, de Bargny et de Pout produisent le ciment qui sert à construire les logements et les routes.",
+              "Les **industries extractives** exploitent les phosphates de Taïba et de Matam, l’or de Sabodala près de Kédougou, le zircon de la côte nord et le calcaire. Depuis 2024, les champs offshore de Sangomar (pétrole) et de Grand Tortue Ahmeyim (gaz, partagé avec la Mauritanie) ont ouvert une nouvelle ère pour l’énergie du pays."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer la valeur ajoutée",
+                "enonce": "Une huilerie achète 10 tonnes d’arachide à 5 000 000 FCFA, les transforme en huile et tourteaux vendus 8 000 000 FCFA. Quelle est la valeur ajoutée brute ?",
+                "etapes": [
+                  "Valeur ajoutée = ventes moins achats : $8\\,000\\,000 - 5\\,000\\,000 = 3\\,000\\,000$ FCFA."
+                ],
+                "conclusion": "La transformation crée 3 000 000 FCFA de richesse supplémentaire, qui paie salaires, énergie et profits."
+              }
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Où sont les usines ?",
+            "contenu": [
+              "Plus de la moitié des industries se trouvent dans la région de Dakar, autour du port, de Rufisque et de la zone industrielle de Hann-Bel Air, puis à Thiès, Mbour et Diamniadio, où un grand parc industriel a été aménagé. Cette concentration s’explique par la présence du port, de l’aéroport, du marché de la capitale, de la main-d’œuvre et de l’énergie. Les autres pôles sont liés aux richesses locales : Taïba pour les phosphates, Richard-Toll pour la canne, Kédougou pour l’or, Kaolack pour l’arachide et le sel, Saint-Louis pour la pêche et le sucre."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "5e-geo-17-poles-industriels"
+        ]
+      },
+      {
+        "titre": "Contraintes et perspectives",
+        "introduction": [
+          "L’industrie sénégalaise est jeune et reste moins développée que ses voisins plus industrialisés, ce qui limite la création d’emplois."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Les freins à l’industrialisation",
+            "contenu": [
+              "Les usines sont freinées par le **coût élevé de l’énergie** : l’électricité est chère et connaît des coupures, ce qui augmente les prix de revient. Le **marché intérieur est étroit** car la population est modeste et pauvre, et la **concurrence des produits importés**, notamment d’Asie, est forte. Le pays exporte surtout des **matières premières peu transformées** (or, phosphates, poisson congelé) et importe des produits finis plus chers : il perd ainsi une grande partie de la valeur ajoutée.",
+              "S’y ajoutent le manque de techniciens qualifiés, des difficultés d’accès au crédit pour les petites entreprises et la lourdeur de certaines procédures administratives."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confondez pas artisanat (petites unités, travail manuel) et industrie (machines, usines, grande production). Ne dites pas que l’or est une industrie manufacturière : c’est une activité extractive. Pour expliquer la concentration de l’industrie, donnez trois raisons (port, marché, énergie). Citez toujours une usine ou une ville précise (Rufisque, Taïba, Richard-Toll, Kédougou)."
+          },
+          {
+            "numero": "3.2",
+            "titre": "Les perspectives",
+            "contenu": [
+              "L’État mise sur les **parcs industriels** (Diamniadio, Sandiara), l’électrification et les énergies renouvelables (solaire, éolien), le gaz national pour produire une électricité moins chère, et la **transformation locale** des matières premières (poisson, arachide, phosphates, or). Le pétrole et le gaz offrent des recettes pour financer des routes, des écoles et des usines.",
+              "Si le Sénégal transforme davantage ses produits sur place, il créera des emplois pour les jeunes, augmentera ses exportations et réduira sa dépendance aux importations."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Classer des métiers",
+        "enonce": "Classez dans l’artisanat d’art, de production ou de service : bijoutier, couturier, mécanicien, tapissier, menuisier, coiffeur.",
+        "corrige_etapes": [
+          "Artisanat d’art : le bijoutier et le tapissier.",
+          "Artisanat de production : le couturier et le menuisier.",
+          "Artisanat de service : le mécanicien et le coiffeur."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Localiser les industries",
+        "enonce": "Associez chaque ville à son activité : Rufisque, Taïba, Richard-Toll, Kédougou.",
+        "corrige_etapes": [
+          "Rufisque : cimenterie et industries de l’axe Dakar-Thiès.",
+          "Taïba : phosphates et engrais.",
+          "Richard-Toll : sucre de canne ; Kédougou : or de Sabodala."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calculer une valeur ajoutée",
+        "enonce": "Une conserverie achète du thon pour 6 000 000 FCFA et vend ses boîtes 10 000 000 FCFA. Calculez la valeur ajoutée.",
+        "corrige_etapes": [
+          "Valeur ajoutée = ventes moins achats : $10\\,000\\,000 - 6\\,000\\,000 = 4\\,000\\,000$ FCFA.",
+          "La transformation crée 4 000 000 FCFA de richesse.",
+          "Cette somme paie les salaires, l’énergie et les profits de l’usine."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "La concentration industrielle",
+        "enonce": "Expliquez pourquoi l’industrie est concentrée à Dakar et à Thiès.",
+        "corrige_etapes": [
+          "Le port et l’aéroport facilitent l’importation des machines et l’exportation des produits.",
+          "Le marché de la capitale est le plus grand du pays, avec beaucoup de consommateurs.",
+          "On y trouve aussi de la main-d’œuvre, de l’énergie et des services."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Les freins de l’industrie",
+        "enonce": "Citez trois freins à l’industrialisation et proposez une solution à chacun.",
+        "corrige_etapes": [
+          "Énergie chère : développer le solaire, l’éolien et le gaz national.",
+          "Concurrence des importations : soutenir la qualité des produits locaux et la consommation locale.",
+          "Peu de transformation : créer des parcs industriels et des usines de transformation sur place."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "L’artisanat et l’industrie",
+        "enonce": "Sujet : présentez l’artisanat et l’industrie du Sénégal, leurs limites et leurs perspectives.",
+        "corrige_etapes": [
+          "Introduction : artisanat et industrie créent des emplois et de la richesse.",
+          "Première partie : l’artisanat d’art, de production et de service forme beaucoup de jeunes mais reste informel.",
+          "Deuxième partie : l’industrie est concentrée sur l’axe Dakar-Thiès (agroalimentaire, ciment) avec des pôles miniers à Taïba, Kédougou et Matam.",
+          "Troisième partie : énergie chère, concurrence et faible transformation freinent le secteur ; parcs industriels, gaz, pétrole et énergies renouvelables ouvrent des perspectives.",
+          "Conclusion : transformer davantage les ressources sur place créera des emplois pour les jeunes."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quel type d’artisanat fabrique des bijoux et des tapisseries ?",
+        "options": [
+          "L’artisanat d’art",
+          "L’artisanat de service",
+          "L’industrie lourde",
+          "La pêche"
+        ],
+        "correctIndex": 0,
+        "explanation": "Thiès et Saint-Louis sont connus."
+      },
+      {
+        "question": "Quel métier relève de l’artisanat de service ?",
+        "options": [
+          "Le mécanicien",
+          "Le tapissier",
+          "Le sculpteur",
+          "Le potier"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il répare et entretient."
+      },
+      {
+        "question": "Quelle ville est liée à la tapisserie ?",
+        "options": [
+          "Thiès",
+          "Kédougou",
+          "Matam",
+          "Ziguinchor"
+        ],
+        "correctIndex": 0,
+        "explanation": "Manufacture des arts décoratifs."
+      },
+      {
+        "question": "Que produisent les Industries chimiques du Sénégal ?",
+        "options": [
+          "Des engrais et de l’acide phosphorique",
+          "Du sucre",
+          "Du ciment",
+          "De l’huile"
+        ],
+        "correctIndex": 0,
+        "explanation": "À partir des phosphates de Taïba."
+      },
+      {
+        "question": "Où exploite-t-on l’or ?",
+        "options": [
+          "À Sabodala près de Kédougou",
+          "À Saint-Louis",
+          "À Gorée",
+          "À Louga"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sénégal oriental."
+      },
+      {
+        "question": "Quelle branche industrielle est la première du pays ?",
+        "options": [
+          "L’agroalimentaire",
+          "L’aéronautique",
+          "L’automobile",
+          "L’informatique"
+        ],
+        "correctIndex": 0,
+        "explanation": "Huiles, sucre, conserves."
+      },
+      {
+        "question": "Que désigne la valeur ajoutée ?",
+        "options": [
+          "La richesse créée par la transformation",
+          "Le prix d’achat",
+          "Un impôt",
+          "Un salaire"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ventes moins achats."
+      },
+      {
+        "question": "Pourquoi l’industrie est-elle surtout à Dakar ?",
+        "options": [
+          "Port, marché et énergie",
+          "Climat froid",
+          "Montagnes",
+          "Désert"
+        ],
+        "correctIndex": 0,
+        "explanation": "Atouts de la capitale."
+      },
+      {
+        "question": "Quel frein pèse sur les usines ?",
+        "options": [
+          "Le coût de l’énergie",
+          "L’excès de pluie",
+          "La neige",
+          "Le manque de soleil"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’électricité est chère."
+      },
+      {
+        "question": "Quel champ offshore produit du pétrole ?",
+        "options": [
+          "Sangomar",
+          "Taïba",
+          "Sabodala",
+          "Richard-Toll"
+        ],
+        "correctIndex": 0,
+        "explanation": "Au large de Sangomar."
+      },
+      {
+        "question": "Que faire pour créer plus d’emplois industriels ?",
+        "options": [
+          "Transformer les matières premières sur place",
+          "Exporter tout brut",
+          "Fermer les usines",
+          "Arrêter les routes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Plus de valeur ajoutée locale."
+      }
+    ],
+    "fiche_memo": [
+      "Artisanat : d’art, de production, de service ; souvent informel.",
+      "Industrie : axe Dakar-Thiès, agroalimentaire, ciment, chimie.",
+      "Mines : phosphates (Taïba, Matam), or (Kédougou), zircon.",
+      "Hydrocarbures : pétrole de Sangomar, gaz de Grand Tortue Ahmeyim.",
+      "Freins : énergie chère, concurrence, peu de transformation.",
+      "Perspectives : parcs industriels, gaz, énergies renouvelables, transformation locale."
+    ],
+    "lexique": [
+      {
+        "terme": "Artisanat",
+        "definition": "Activité de fabrication ou de service faite surtout à la main."
+      },
+      {
+        "terme": "Industrie",
+        "definition": "Transformation de matières premières par des machines dans des usines."
+      },
+      {
+        "terme": "Secteur informel",
+        "definition": "Activités non déclarées sans protection sociale."
+      },
+      {
+        "terme": "Valeur ajoutée",
+        "definition": "Richesse créée par la transformation d’un produit."
+      },
+      {
+        "terme": "Industrie extractive",
+        "definition": "Activité qui extrait les richesses du sous-sol."
+      },
+      {
+        "terme": "Matière première",
+        "definition": "Produit brut non transformé."
+      },
+      {
+        "terme": "Parc industriel",
+        "definition": "Zone aménagée pour accueillir des usines."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu’est-ce que l’artisanat ?",
+        "back": "Une activité de fabrication ou de service faite surtout à la main."
+      },
+      {
+        "tag": "Types",
+        "front": "Quels sont les trois types d’artisanat ?",
+        "back": "D’art, de production et de service."
+      },
+      {
+        "tag": "Pôle",
+        "front": "Où se concentre l’industrie ?",
+        "back": "Sur l’axe Dakar-Thiès."
+      },
+      {
+        "tag": "Mine",
+        "front": "Où exploite-t-on les phosphates ?",
+        "back": "À Taïba et à Matam."
+      },
+      {
+        "tag": "Frein",
+        "front": "Citez un frein de l’industrie.",
+        "back": "Le coût de l’énergie."
+      },
+      {
+        "tag": "Mot",
+        "front": "Qu’est-ce que la valeur ajoutée ?",
+        "back": "La richesse créée par la transformation."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 3 : Les activités économiques du Sénégal",
+    "resume_court": "Distinguer l’artisanat d’art, de production et de service, localiser les pôles industriels du Sénégal (axe Dakar-Thiès, Taïba, Kédougou, Richard-Toll, offshore), présenter les principales branches (agroalimentaire, chimie, matériaux, mines, hydrocarbures) et analyser les atouts et les freins de l’industrialisation.",
+    "schemas": [
+      {
+        "id": "5e-geo-17-poles-industriels",
+        "titre": "Schéma : pôles industriels et miniers du Sénégal",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de l’industrie sénégalaise : axe Dakar-Thiès pour l’agroalimentaire et le ciment, Taïba pour les phosphates, Kédougou pour l’or, Richard-Toll pour le sucre, Sangomar pour le pétrole\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les pôles industriels et miniers</text>\n  <rect x=\"20\" y=\"42\" width=\"330\" height=\"90\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"185\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Axe Dakar – Thiès</text><text x=\"185\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">agroalimentaire, ciment, chimie</text><text x=\"185\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Rufisque, Bargny, Diamniadio</text><text x=\"185\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">plus de la moitié des usines</text>\n  <rect x=\"370\" y=\"42\" width=\"330\" height=\"90\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"535\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Taïba et Matam</text><text x=\"535\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">phosphates et engrais</text><text x=\"535\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Industries chimiques du Sénégal</text><text x=\"535\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">acide phosphorique pour l’Inde</text>\n  <rect x=\"20\" y=\"150\" width=\"215\" height=\"90\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"127\" y=\"174\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Kédougou</text><text x=\"127\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">or de Sabodala</text><text x=\"127\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">exportation de lingots</text>\n  <rect x=\"252\" y=\"150\" width=\"215\" height=\"90\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"174\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Richard-Toll</text><text x=\"360\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">sucre de canne</text><text x=\"360\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Compagnie sucrière</text>\n  <rect x=\"485\" y=\"150\" width=\"215\" height=\"90\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"592\" y=\"174\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Offshore</text><text x=\"592\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">pétrole de Sangomar</text><text x=\"592\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">gaz du champ de GTA</text>\n  <text x=\"360\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Peu de transformation locale : on exporte surtout des matières premières</text>\n  <text x=\"360\" y=\"302\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Transformer sur place crée de la valeur ajoutée et des emplois</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "L’axe Dakar-Thiès concentre la plupart des usines agroalimentaires et les cimenteries."
+          },
+          {
+            "num": 2,
+            "label": "Taïba, Kédougou, Richard-Toll et Matam sont des pôles liés à une ressource locale (phosphates, or, canne)."
+          },
+          {
+            "num": 3,
+            "label": "Sangomar et Grand Tortue Ahmeyim ouvrent l’ère du pétrole et du gaz."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-geo-18-tourisme",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 18,
+    "titre_chapitre": "Le tourisme",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Citer les atouts du tourisme sénégalais.",
+      "Localiser les principaux pôles touristiques.",
+      "Présenter les retombées du tourisme.",
+      "Expliquer les risques et les conditions d’un tourisme durable."
+    ],
+    "prerequis": [
+      "Connaître le littoral et les parcs nationaux.",
+      "Connaître les sites historiques de Gorée et Saint-Louis."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Que désigne la teranga ?",
+        "options": [
+          "L’hospitalité sénégalaise",
+          "Un plat de poisson",
+          "Une danse",
+          "Un fleuve"
+        ],
+        "correctIndex": 0,
+        "explanation": "Valeur d’accueil."
+      },
+      {
+        "question": "Quelle île est un lieu de mémoire de la traite des esclaves ?",
+        "options": [
+          "Gorée",
+          "Carabane",
+          "Fadiouth",
+          "Ngor"
+        ],
+        "correctIndex": 0,
+        "explanation": "Classée à l’UNESCO."
+      },
+      {
+        "question": "Quel parc est un grand site pour les oiseaux migrateurs ?",
+        "options": [
+          "Le Djoudj",
+          "Le Ferlo",
+          "Les Niayes",
+          "Le Bandia"
+        ],
+        "correctIndex": 0,
+        "explanation": "Au nord, près de Saint-Louis."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "De nombreux atouts naturels et culturels",
+        "introduction": [
+          "Le **tourisme** est l’ensemble des voyages de loisir, de découverte ou d’affaires des personnes hors de leur lieu de résidence habituel. Le Sénégal est l’une des premières destinations touristiques d’Afrique de l’Ouest."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les atouts naturels et humains",
+            "contenu": [
+              "Le Sénégal est proche de l’Europe, à environ six heures de vol de Paris, et bénéficie d’un **soleil** abondant en saison sèche, au moment où l’hiver règne en Europe. Ses **700 km de plages** sont bordés de cocotiers, de dunes et de lagunes. Le **delta du Saloum**, avec ses bolongs et ses mangroves, la **Langue de Barbarie** près de Saint-Louis, le lac Rose (lac Retba) coloré par des algues et les chutes de Dindéfélo à Kédougou sont des paysages recherchés.",
+              "Le pays possède aussi de grandes réserves : le **parc national des oiseaux du Djoudj**, l’un des plus grands sites d’oiseaux migrateurs du monde, le **parc du Niokolo-Koba** avec ses éléphants, lions et hippopotames, la réserve de Bandia et celle de Fathala. Enfin, la **teranga**, c’est-à-dire l’hospitalité sénégalaise, la stabilité politique du pays et sa cuisine réputée sont des atouts humains importants."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Le patrimoine culturel et historique",
+            "contenu": [
+              "Le Sénégal compte plusieurs sites inscrits au **patrimoine mondial de l’UNESCO** : l’île de **Gorée**, symbole du souvenir de la traite des esclaves, l’île de **Saint-Louis**, ancienne capitale coloniale aux maisons à balcons, les **cercles mégalithiques** de Sénégambie à Sine Ngayène et à Wassu, le **delta du Saloum**, le **pays Bassari** et le **parc national du Niokolo-Koba**. À cela s’ajoutent les festivals : le Festival international de jazz de Saint-Louis, la Biennale de l’art africain contemporain à Dakar et les fêtes religieuses comme le Magal de Touba et le Gamou de Tivaouane."
+            ],
+            "tableau": {
+              "titre": "Quelques sites remarquables",
+              "headers": [
+                "Site",
+                "Région",
+                "Intérêt"
+              ],
+              "rows": [
+                [
+                  "Île de Gorée",
+                  "Dakar",
+                  "Mémoire de la traite, patrimoine UNESCO"
+                ],
+                [
+                  "Saint-Louis",
+                  "Nord",
+                  "Architecture coloniale, festival de jazz"
+                ],
+                [
+                  "Parc du Djoudj",
+                  "Nord",
+                  "Oiseaux migrateurs"
+                ],
+                [
+                  "Delta du Saloum",
+                  "Centre-ouest",
+                  "Mangroves, îles, écotourisme"
+                ],
+                [
+                  "Niokolo-Koba",
+                  "Est",
+                  "Grands animaux de la savane"
+                ],
+                [
+                  "Lac Rose",
+                  "Dakar",
+                  "Paysage rose, extraction du sel"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "5e-geo-18-poles-touristiques"
+        ]
+      },
+      {
+        "titre": "Les grandes régions touristiques",
+        "introduction": [
+          "Le tourisme est inégalement réparti : il se concentre sur le littoral et dans quelques sites remarquables de l’intérieur."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Le balnéaire, le culturel et l’écotourisme",
+            "contenu": [
+              "Le **tourisme balnéaire** (séjours à la plage) domine sur la **Petite Côte**, entre Rufisque et Joal, autour de Saly, de la Somone et de Pointe Sarène, et au Cap Skirring en Casamance. Le **tourisme culturel et d’affaires** se concentre à Dakar et à Gorée, où se tiennent des congrès, des salons et le musée des Civilisations noires. L’**écotourisme** (découverte de la nature, respect des habitants) se développe dans le Sine-Saloum, au Djoudj, au Niokolo-Koba et en Casamance, avec des campements villageois gérés par les habitants.",
+              "L’ouverture de l’aéroport international Blaise Diagne et les autoroutes qui relient Dakar à Mbour facilitent l’accès à ces sites. Le Sénégal accueille chaque année plus d’un million de visiteurs."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer une recette touristique",
+                "enonce": "Un hôtel de Saly compte 80 chambres louées 45 000 FCFA la nuit. Quelle est sa recette pour une nuit quand 60 chambres sont occupées ?",
+                "etapes": [
+                  "On multiplie le nombre de chambres occupées par le prix : $60 \\times 45\\,000 = 2\\,700\\,000$ FCFA."
+                ],
+                "conclusion": "L’hôtel gagne 2 700 000 FCFA pour une nuit, ce qui paie salaires, énergie, nourriture et impôts."
+              }
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Un tourisme saisonnier et fragile",
+            "contenu": [
+              "La haute saison va de novembre à avril, quand l’Europe est froide. Pendant l’hivernage, de nombreux hôtels sont presque vides et leurs employés perdent leurs revenus. Le tourisme dépend aussi des événements extérieurs : une crise sanitaire, une insécurité régionale ou la hausse du prix des billets d’avion peut réduire immédiatement le nombre de visiteurs, comme pendant la pandémie de 2020.",
+              "Pour réduire ce risque, le pays cherche à attirer aussi un tourisme intérieur et régional : les familles dakaroises passent des week-ends à Saly ou à Saint-Louis, et les fidèles se rendent chaque année à Touba, à Tivaouane ou à Popenguine. Ce tourisme religieux remplit les routes, les hôtels modestes et les marchés, même quand les voyageurs étrangers sont rares."
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Retombées et enjeux d’un tourisme durable",
+        "introduction": [
+          "Le tourisme apporte de l’argent, mais il peut aussi abîmer les sites qu’il fait découvrir."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Les retombées économiques et les problèmes",
+            "contenu": [
+              "Le tourisme crée des **emplois directs** (hôtels, restaurants, guides, taxis, agences) et **indirects** (artisans, maraîchers, pêcheurs, transporteurs). Il rapporte des **devises**, c’est-à-dire de l’argent étranger, et soutient l’artisanat qui vend ses œuvres. Il finance des routes, des aéroports et des services dans les zones touristiques.",
+              "Mais il peut causer des dégâts : érosion des plages à cause des constructions trop proches de la mer, pollution et déchets, pression sur l’eau, exploitation de la main-d’œuvre locale avec des salaires faibles et risques de dérives sociales. Une partie de l’argent repart à l’étranger lorsque les hôtels appartiennent à des groupes internationaux."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confondez pas tourisme balnéaire (plage), culturel (patrimoine) et écotourisme (nature). Ne dites pas que le tourisme est seulement bénéfique : donnez toujours ses avantages et ses inconvénients. N’écrivez pas qu’un site UNESCO est un parc : Gorée est une île historique, le Djoudj un parc naturel. Pour localiser, citez un pôle et un site précis, comme la Petite Côte et Saly."
+          },
+          {
+            "numero": "3.2",
+            "titre": "Vers un tourisme responsable",
+            "contenu": [
+              "Le **tourisme durable** cherche à protéger l’environnement, à respecter la culture locale et à faire profiter les habitants. Cela suppose de limiter les constructions sur le littoral, de gérer les déchets, de former les guides et les employés, de développer les campements villageois et d’acheter des produits locaux pour les hôtels. Les visiteurs doivent respecter les règles des parcs, ne pas laisser de plastique et traiter les habitants avec respect.",
+              "Bien géré, le tourisme peut aider à protéger les parcs, à financer la culture et à donner du travail aux jeunes de leur région d’origine.",
+              "Un exemple est celui des campements villageois du Sine-Saloum et de Casamance : les habitants y accueillent les visiteurs, vendent leurs produits et gardent la majorité des gains. Une journée dans un campement de l’île de Mar Lodj ou d’Elinkine rapporte ainsi directement aux familles du village, alors qu’un grand hôtel international laisse une partie du prix du séjour à l’étranger."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Définir les mots",
+        "enonce": "Définissez tourisme, teranga et écotourisme.",
+        "corrige_etapes": [
+          "Le tourisme est l’ensemble des voyages de loisir, de découverte ou d’affaires hors de son lieu de vie.",
+          "La teranga est l’hospitalité sénégalaise.",
+          "L’écotourisme est un tourisme de découverte de la nature qui respecte l’environnement et les habitants."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Localiser les sites",
+        "enonce": "Associez chaque site à sa région : Gorée, Djoudj, Saly, Niokolo-Koba.",
+        "corrige_etapes": [
+          "Gorée : Dakar, patrimoine UNESCO et mémoire de la traite.",
+          "Djoudj : nord, près de Saint-Louis, grand parc d’oiseaux migrateurs.",
+          "Saly : Petite Côte, tourisme balnéaire ; Niokolo-Koba : est, parc des grands animaux."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calculer une recette",
+        "enonce": "Un hôtel loue 50 chambres occupées à 40 000 FCFA la nuit. Calculez sa recette pour une nuit.",
+        "corrige_etapes": [
+          "On multiplie : $50 \\times 40\\,000 = 2\\,000\\,000$ FCFA.",
+          "La recette d’une nuit est donc de 2 000 000 FCFA.",
+          "Cette somme paie les salaires, la nourriture, l’énergie et les impôts."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Les atouts du Sénégal",
+        "enonce": "Montrez que le Sénégal possède des atouts naturels, culturels et humains pour le tourisme.",
+        "corrige_etapes": [
+          "Atouts naturels : soleil, 700 km de plages, Saloum, Djoudj et Niokolo-Koba.",
+          "Atouts culturels : Gorée, Saint-Louis, cercles mégalithiques, festivals et fêtes religieuses.",
+          "Atouts humains : la teranga, la stabilité politique et la cuisine."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Avantages et risques",
+        "enonce": "Présentez deux avantages et deux risques du tourisme pour une région comme la Petite Côte.",
+        "corrige_etapes": [
+          "Avantages : emplois directs et indirects, recettes en devises qui financent routes et services.",
+          "Risques : érosion des plages et pollution.",
+          "Risques : saisonnalité, salaires faibles, une partie des bénéfices part à l’étranger."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Le tourisme au Sénégal",
+        "enonce": "Sujet : présentez les atouts du tourisme sénégalais, ses pôles et les conditions d’un tourisme durable.",
+        "corrige_etapes": [
+          "Introduction : le Sénégal est l’une des grandes destinations touristiques d’Afrique de l’Ouest.",
+          "Première partie : soleil, plages, parcs, patrimoine UNESCO et teranga.",
+          "Deuxième partie : pôles balnéaires (Petite Côte, Cap Skirring), culturels (Dakar, Gorée, Saint-Louis) et d’écotourisme (Saloum, Djoudj, Niokolo-Koba).",
+          "Troisième partie : emplois et devises, mais aussi érosion, déchets et saisonnalité ; il faut un tourisme durable.",
+          "Conclusion : protéger la nature et la culture permettra au tourisme de durer et de profiter aux habitants."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Que signifie teranga ?",
+        "options": [
+          "Hospitalité",
+          "Tempête",
+          "Plage",
+          "Marché"
+        ],
+        "correctIndex": 0,
+        "explanation": "Valeur d’accueil sénégalaise."
+      },
+      {
+        "question": "Quel site évoque la mémoire de la traite des esclaves ?",
+        "options": [
+          "Gorée",
+          "Djoudj",
+          "Saly",
+          "Matam"
+        ],
+        "correctIndex": 0,
+        "explanation": "Classé à l’UNESCO."
+      },
+      {
+        "question": "Où se trouve Saly ?",
+        "options": [
+          "Sur la Petite Côte",
+          "À Kédougou",
+          "À Podor",
+          "Dans le Ferlo"
+        ],
+        "correctIndex": 0,
+        "explanation": "Station balnéaire."
+      },
+      {
+        "question": "Quel parc accueille les oiseaux migrateurs ?",
+        "options": [
+          "Le Djoudj",
+          "Le Niokolo-Koba",
+          "Bandia",
+          "Fathala"
+        ],
+        "correctIndex": 0,
+        "explanation": "Près de Saint-Louis."
+      },
+      {
+        "question": "Quel parc abrite éléphants et lions ?",
+        "options": [
+          "Le Niokolo-Koba",
+          "Le Djoudj",
+          "Le Saloum",
+          "Le Ferlo"
+        ],
+        "correctIndex": 0,
+        "explanation": "À l’est du pays."
+      },
+      {
+        "question": "Quelle est la haute saison touristique ?",
+        "options": [
+          "De novembre à avril",
+          "De juillet à septembre",
+          "En août",
+          "Toute l’année pareil"
+        ],
+        "correctIndex": 0,
+        "explanation": "Quand l’Europe est froide."
+      },
+      {
+        "question": "Qu’est-ce que l’écotourisme ?",
+        "options": [
+          "Un tourisme respectueux de la nature",
+          "Un tourisme de masse",
+          "Un tourisme en avion",
+          "Un tourisme sportif"
+        ],
+        "correctIndex": 0,
+        "explanation": "Campements villageois."
+      },
+      {
+        "question": "Quel est un effet négatif du tourisme ?",
+        "options": [
+          "L’érosion des plages",
+          "La hausse des pluies",
+          "La baisse du soleil",
+          "Plus de neige"
+        ],
+        "correctIndex": 0,
+        "explanation": "Constructions trop proches de la mer."
+      },
+      {
+        "question": "Que rapporte le tourisme au pays ?",
+        "options": [
+          "Des devises",
+          "Des glaciers",
+          "Du pétrole",
+          "Du coton"
+        ],
+        "correctIndex": 0,
+        "explanation": "Argent étranger."
+      },
+      {
+        "question": "Quel aéroport accueille les visiteurs ?",
+        "options": [
+          "L’aéroport Blaise Diagne",
+          "L’aéroport de Matam",
+          "L’aéroport de Podor",
+          "Aucun"
+        ],
+        "correctIndex": 0,
+        "explanation": "À Diass."
+      },
+      {
+        "question": "Quel festival est lié à Saint-Louis ?",
+        "options": [
+          "Le festival de jazz",
+          "Le Magal de Touba",
+          "Le Gamou",
+          "Le Kankurang"
+        ],
+        "correctIndex": 0,
+        "explanation": "Musique et culture."
+      }
+    ],
+    "fiche_memo": [
+      "Atouts : soleil, 700 km de plages, parcs, patrimoine UNESCO, teranga.",
+      "Pôles : Dakar-Gorée, Petite Côte (Saly), Saint-Louis, Saloum, Casamance, Niokolo-Koba.",
+      "Formes : balnéaire, culturel et d’affaires, écotourisme.",
+      "Retombées : emplois directs et indirects, devises, artisanat.",
+      "Risques : érosion, déchets, saisonnalité, bénéfices qui partent à l’étranger.",
+      "Tourisme durable : protéger la nature, former, valoriser le local."
+    ],
+    "lexique": [
+      {
+        "terme": "Tourisme",
+        "definition": "Voyage de loisir, de découverte ou d’affaires hors du lieu de vie."
+      },
+      {
+        "terme": "Teranga",
+        "definition": "Hospitalité sénégalaise."
+      },
+      {
+        "terme": "Tourisme balnéaire",
+        "definition": "Tourisme centré sur les plages et la mer."
+      },
+      {
+        "terme": "Écotourisme",
+        "definition": "Tourisme de nature respectueux de l’environnement."
+      },
+      {
+        "terme": "Patrimoine mondial",
+        "definition": "Site protégé par l’UNESCO pour sa valeur universelle."
+      },
+      {
+        "terme": "Devises",
+        "definition": "Monnaies étrangères gagnées par le pays."
+      },
+      {
+        "terme": "Tourisme durable",
+        "definition": "Tourisme qui protège la nature et profite aux habitants."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Mot",
+        "front": "Que signifie teranga ?",
+        "back": "L’hospitalité sénégalaise."
+      },
+      {
+        "tag": "Site",
+        "front": "Quel site rappelle la traite des esclaves ?",
+        "back": "L’île de Gorée."
+      },
+      {
+        "tag": "Pôle",
+        "front": "Où se trouve Saly ?",
+        "back": "Sur la Petite Côte."
+      },
+      {
+        "tag": "Parc",
+        "front": "Quel parc protège les oiseaux migrateurs ?",
+        "back": "Le Djoudj."
+      },
+      {
+        "tag": "Retombée",
+        "front": "Citez une retombée du tourisme.",
+        "back": "Des emplois et des devises."
+      },
+      {
+        "tag": "Risque",
+        "front": "Citez un risque.",
+        "back": "L’érosion des plages ou la pollution."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 3 : Les activités économiques du Sénégal",
+    "resume_court": "Identifier les atouts naturels, culturels et humains du tourisme sénégalais, localiser les grands pôles touristiques (Dakar-Gorée, Petite Côte, Saint-Louis, Sine-Saloum, Casamance, Sénégal oriental), mesurer les retombées économiques et définir les conditions d’un tourisme durable.",
+    "schemas": [
+      {
+        "id": "5e-geo-18-poles-touristiques",
+        "titre": "Schéma : les pôles touristiques du Sénégal",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des pôles touristiques du Sénégal : Dakar et Gorée, Petite Côte, Saint-Louis, Sine-Saloum, Casamance et parcs naturels\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les pôles touristiques du Sénégal</text>\n  <rect x=\"20\" y=\"42\" width=\"215\" height=\"92\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"127\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Dakar et Gorée</text><text x=\"127\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">affaires, culture, mémoire</text><text x=\"127\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Maison des Esclaves</text><text x=\"127\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Monument de la Renaissance</text>\n  <rect x=\"252\" y=\"42\" width=\"215\" height=\"92\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Petite Côte</text><text x=\"360\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Saly, Somone, Pointe Sarène</text><text x=\"360\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">plages et hôtels</text><text x=\"360\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">tourisme balnéaire</text>\n  <rect x=\"485\" y=\"42\" width=\"215\" height=\"92\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"592\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Saint-Louis</text><text x=\"592\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">patrimoine UNESCO</text><text x=\"592\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Langue de Barbarie</text><text x=\"592\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">parc du Djoudj</text>\n  <rect x=\"20\" y=\"152\" width=\"215\" height=\"92\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"127\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Sine-Saloum</text><text x=\"127\" y=\"198\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">delta, mangroves, oiseaux</text><text x=\"127\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">pirogues et campements</text><text x=\"127\" y=\"234\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">écotourisme</text>\n  <rect x=\"252\" y=\"152\" width=\"215\" height=\"92\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Casamance</text><text x=\"360\" y=\"198\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Cap Skirring, Carabane</text><text x=\"360\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">forêts et villages diolas</text><text x=\"360\" y=\"234\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">plages et culture</text>\n  <rect x=\"485\" y=\"152\" width=\"215\" height=\"92\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"592\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Sénégal oriental</text><text x=\"592\" y=\"198\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Niokolo-Koba, Kédougou</text><text x=\"592\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">pays Bassari, chutes</text><text x=\"592\" y=\"234\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">nature et culture</text>\n  <text x=\"360\" y=\"285\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Soleil, plages, patrimoine, nature et teranga : cinq atouts</text>\n  <text x=\"360\" y=\"307\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Le tourisme doit rester durable pour protéger ces sites</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Dakar, Gorée et Saint-Louis sont des pôles culturels et historiques."
+          },
+          {
+            "num": 2,
+            "label": "La Petite Côte et le Cap Skirring sont des pôles balnéaires."
+          },
+          {
+            "num": 3,
+            "label": "Le Saloum, le Djoudj, le Niokolo-Koba et le pays Bassari sont des pôles d’écotourisme."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-geo-19-transports-commerce-interieur",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 19,
+    "titre_chapitre": "Transports et commerce intérieur",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Décrire les réseaux de transport.",
+      "Expliquer le rôle des loumas et des marchés urbains.",
+      "Définir secteur informel et désenclavement.",
+      "Présenter les projets de modernisation."
+    ],
+    "prerequis": [
+      "Connaître les villes et les régions du Sénégal.",
+      "Savoir lire une carte de réseau."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel transport est le plus utilisé au Sénégal ?",
+        "options": [
+          "La route",
+          "Le téléphérique",
+          "Le métro",
+          "Le paquebot"
+        ],
+        "correctIndex": 0,
+        "explanation": "Routes, cars rapides, taxis."
+      },
+      {
+        "question": "Qu’est-ce qu’un louma ?",
+        "options": [
+          "Un marché hebdomadaire rural",
+          "Une usine",
+          "Un port",
+          "Un aéroport"
+        ],
+        "correctIndex": 0,
+        "explanation": "Diaobé en est un exemple."
+      },
+      {
+        "question": "Quel aéroport accueille les vols internationaux ?",
+        "options": [
+          "AIBD à Diass",
+          "Podor",
+          "Matam",
+          "Kédougou"
+        ],
+        "correctIndex": 0,
+        "explanation": "Aéroport international Blaise Diagne."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les infrastructures de transport",
+        "introduction": [
+          "Les **transports** permettent de déplacer les personnes et les marchandises. Un bon réseau relie les régions, rapproche les producteurs des clients et attire les investisseurs."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "La route, premier moyen de transport",
+            "contenu": [
+              "La **route** assure l’essentiel des déplacements de personnes et de marchandises. Le réseau est en **étoile** autour de Dakar : les grands axes partent de la capitale vers Saint-Louis par Louga, vers Tambacounda et Kidira par Kaolack, vers Ziguinchor en traversant la Gambie, et vers Touba. Des **autoroutes à péage** relient Dakar à Diamniadio, à l’aéroport de Diass et à Mbour, ainsi que Thiès à Touba (autoroute Ila Touba). Le **pont de Sénégambie**, ouvert à Farafenni en 2019, évite le bac et les longues attentes pour aller en Casamance.",
+              "Les habitants circulent en cars rapides, minibus, taxis, *Ndiaga Ndiaye* et charrettes. Les pistes rurales, souvent en terre, deviennent impraticables en hivernage, ce qui isole des villages entiers.",
+              "Le transport de marchandises se fait surtout par camions, depuis le port de Dakar vers Kaolack, Tambacounda, Kidira et Bamako, mais aussi par les camionnettes qui relient les villages aux louma. Les camions en surcharge abîment les routes et les accidents sont fréquents sur la route nationale 1, que beaucoup de conducteurs empruntent chaque jour."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Rail, mer, fleuve et air",
+            "contenu": [
+              "Le **chemin de fer** Dakar-Bamako, construit à l’époque coloniale, a perdu de son importance et demande une réhabilitation. Le **TER** (Train Express Régional) relie Dakar à Diamniadio puis à l’aéroport et transporte des dizaines de milliers de voyageurs par jour. Le **BRT** est un bus rapide sur voie réservée.",
+              "Le **port autonome de Dakar** est le premier port du pays et reçoit les produits importés, comme le riz et le pétrole, et exporte l’arachide, les phosphates et le poisson ; il dessert aussi le Mali. Les ports de Ziguinchor, de Kaolack et de Saint-Louis sont secondaires. Le fleuve Sénégal est navigable en saison de pluies jusqu’à Kayes, au Mali, et une liaison par bateau relie Dakar à Ziguinchor. L’**aéroport international Blaise Diagne** (AIBD), à Diass, a remplacé l’aéroport de Yoff ; des aérodromes secondaires desservent Ziguinchor, Saint-Louis, Tambacounda et Kédougou."
+            ],
+            "tableau": {
+              "titre": "Les réseaux de transport",
+              "headers": [
+                "Mode",
+                "Infrastructures",
+                "Rôle"
+              ],
+              "rows": [
+                [
+                  "Route",
+                  "Routes nationales, autoroutes, pont de Sénégambie",
+                  "Transport principal des personnes et des biens"
+                ],
+                [
+                  "Rail",
+                  "TER Dakar-Diamniadio, ligne Dakar-Bamako",
+                  "Banlieue de Dakar et fret vers le Mali"
+                ],
+                [
+                  "Mer et fleuve",
+                  "Port de Dakar, Ziguinchor, fleuve Sénégal",
+                  "Import-export, liaison avec la Casamance"
+                ],
+                [
+                  "Air",
+                  "AIBD à Diass, aérodromes régionaux",
+                  "Voyages internationaux, tourisme"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "5e-geo-19-reseaux"
+        ]
+      },
+      {
+        "titre": "Le commerce intérieur : loumas et marchés",
+        "introduction": [
+          "Le **commerce intérieur** regroupe les échanges de produits à l’intérieur du pays, des producteurs vers les consommateurs."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Les marchés ruraux : les loumas",
+            "contenu": [
+              "En milieu rural, les **loumas** sont des marchés hebdomadaires qui se tiennent un jour fixe de la semaine. Les paysans et les éleveurs y vendent leurs récoltes, leur bétail et leurs produits de cueillette, et achètent du sucre, du savon, des tissus, des outils et du pétrole. Les plus célèbres sont ceux de Diaobé, près de Kolda, qui attire des commerçants de Guinée, de Gambie et du Mali, de Dahra dans le Ferlo pour le bétail, et de Passy dans le Sine-Saloum.",
+              "Ces marchés sont des lieux de rencontre, d’information et de culture. Ils fixent les prix des produits agricoles de la saison et font vivre les transporteurs et les petits commerçants."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Le commerce en ville et le secteur informel",
+            "contenu": [
+              "En ville, le commerce combine de grands marchés traditionnels, comme Sandaga et Castor à Dakar, Ocass à Touba et le marché Zing de Kaolack, des boutiques de quartier, des supermarchés et un commerce en ligne qui progresse grâce au téléphone et au paiement mobile (Wave, Orange Money).",
+              "Une grande part du commerce relève du **secteur informel** : vendeurs ambulants, tabliers, petites boutiques non déclarées. Il fait vivre des centaines de milliers de familles et garantit des prix bas, mais ses acteurs sont peu protégés, paient peu d’impôts et manquent de crédit."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer la marge d’un commerçant",
+                "enonce": "Une commerçante de Kaolack achète 50 kg d’oignons à 400 FCFA le kilo et les revend 550 FCFA le kilo. Quel est son bénéfice ?",
+                "etapes": [
+                  "Achat : $50 \\times 400 = 20\\,000$ FCFA.",
+                  "Vente : $50 \\times 550 = 27\\,500$ FCFA.",
+                  "Bénéfice : $27\\,500 - 20\\,000 = 7\\,500$ FCFA."
+                ],
+                "conclusion": "La commerçante gagne 7 500 FCFA sur cette vente, ce qui rémunère son travail et le transport."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Enjeux : fluidité et désenclavement",
+        "introduction": [
+          "Le développement des transports et du commerce dépend des routes, de la sécurité et de la gestion des villes."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Les difficultés actuelles",
+            "contenu": [
+              "Les routes sont encombrées dans la presqu’île de Dakar, où les embouteillages font perdre des heures de travail. Les véhicules sont souvent anciens et mal entretenus, ce qui cause de nombreux accidents. Les pistes rurales sont dégradées, ce qui empêche l’évacuation des récoltes vers les marchés et fait monter le prix des produits en ville. Certaines zones restent **enclavées**, c’est-à-dire difficiles d’accès : la Casamance, longtemps coupée par la Gambie, le Sénégal oriental et les îles du Saloum."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confondez pas réseau en étoile (toutes les routes partent de Dakar) et réseau maillé. Ne dites pas que le TER relie tout le pays : il relie Dakar à Diamniadio et à l’aéroport. Ne confondez pas commerce intérieur (dans le pays) et échanges extérieurs (avec l’étranger). Pour parler d’enclavement, donnez toujours une région précise et une solution (route, pont, bateau)."
+          },
+          {
+            "numero": "3.2",
+            "titre": "Moderniser et désenclaver",
+            "contenu": [
+              "Le Sénégal construit des autoroutes, rénove les routes nationales, goudronne les pistes de production, renouvelle les bus et développe le TER et le BRT. Le **pont de Sénégambie** a désenclavé la Casamance, et le **bac et les bateaux** entre Dakar et Ziguinchor, comme l’*Aline Sitoé Diatta*, assurent une autre liaison. Le projet de réhabilitation du chemin de fer Dakar-Bamako vise à relancer le fret vers le Mali. Des **plateformes logistiques** et des marchés modernes améliorent la conservation des produits et diminuent les pertes.",
+              "Ces investissements rapprochent les régions, facilitent la vente des récoltes, font baisser les prix et attirent les entreprises.",
+              "Pour les habitants, cela se traduit très concrètement : une famille de Kolda qui peut vendre ses mangues et son maïs à Dakar en une journée au lieu de trois obtient un meilleur prix, et un producteur de la vallée du fleuve qui dispose d’un camion frigorifique peut conserver ses oignons plus longtemps. Plus le réseau est fiable, moins les produits se perdent et plus les revenus des paysans progressent."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Définir les mots",
+        "enonce": "Définissez louma, désenclavement et secteur informel.",
+        "corrige_etapes": [
+          "Un louma est un marché hebdomadaire rural.",
+          "Le désenclavement est l’ensemble des actions qui rendent une région facile d’accès.",
+          "Le secteur informel regroupe les activités non déclarées et peu protégées, comme le commerce ambulant."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Associer transports et lieux",
+        "enonce": "Associez chaque infrastructure à son rôle : port de Dakar, AIBD, TER, pont de Sénégambie.",
+        "corrige_etapes": [
+          "Le port de Dakar reçoit et exporte les marchandises.",
+          "L’AIBD accueille les vols internationaux à Diass.",
+          "Le TER relie Dakar à Diamniadio ; le pont de Sénégambie facilite le voyage vers la Casamance."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calculer un bénéfice",
+        "enonce": "Un commerçant achète 80 kg de mangues à 300 FCFA le kilo et les revend 450 FCFA le kilo. Calculez son bénéfice.",
+        "corrige_etapes": [
+          "Achat : $80 \\times 300 = 24\\,000$ FCFA.",
+          "Vente : $80 \\times 450 = 36\\,000$ FCFA.",
+          "Bénéfice : $36\\,000 - 24\\,000 = 12\\,000$ FCFA."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Le rôle des loumas",
+        "enonce": "Expliquez l’importance des loumas pour les populations rurales.",
+        "corrige_etapes": [
+          "Les paysans y vendent leurs récoltes et leur bétail.",
+          "Ils y achètent des produits fabriqués qu’on ne produit pas au village.",
+          "Ces marchés font vivre des transporteurs et favorisent les échanges entre régions et avec les pays voisins."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "L’enclavement",
+        "enonce": "Montrez comment l’enclavement freine le développement d’une région et proposez deux solutions.",
+        "corrige_etapes": [
+          "Les récoltes sont difficiles à vendre et les produits se perdent.",
+          "Les prix des produits sont plus élevés et les services (santé, école) sont plus rares.",
+          "Solutions : routes et pistes rurales goudronnées, ponts et bateaux, électrification."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Transports et commerce",
+        "enonce": "Sujet : présentez les réseaux de transport du Sénégal, le commerce intérieur et les moyens de désenclaver le pays.",
+        "corrige_etapes": [
+          "Introduction : les transports et le commerce relient les producteurs aux consommateurs.",
+          "Première partie : route en étoile autour de Dakar, autoroutes, TER, port de Dakar et AIBD.",
+          "Deuxième partie : loumas ruraux, grands marchés urbains et secteur informel font circuler les produits.",
+          "Troisième partie : embouteillages, pistes dégradées et enclavement freinent l’économie ; pont de Sénégambie, autoroutes et rail réhabilité améliorent la situation.",
+          "Conclusion : un réseau fluide rapproche les régions et soutient le développement."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quelle forme a le réseau routier autour de Dakar ?",
+        "options": [
+          "Une étoile",
+          "Un cercle fermé",
+          "Une grille régulière",
+          "Une ligne unique"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les axes partent de la capitale."
+      },
+      {
+        "question": "Quel train relie Dakar à Diamniadio ?",
+        "options": [
+          "Le TER",
+          "Le métro",
+          "Le tramway",
+          "Le téléphérique"
+        ],
+        "correctIndex": 0,
+        "explanation": "Train Express Régional."
+      },
+      {
+        "question": "Quel est le premier port du pays ?",
+        "options": [
+          "Dakar",
+          "Saint-Louis",
+          "Kaolack",
+          "Joal"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il dessert aussi le Mali."
+      },
+      {
+        "question": "Où se trouve l’AIBD ?",
+        "options": [
+          "À Diass",
+          "À Yoff",
+          "À Podor",
+          "À Matam"
+        ],
+        "correctIndex": 0,
+        "explanation": "Aéroport Blaise Diagne."
+      },
+      {
+        "question": "Quel louma est très connu ?",
+        "options": [
+          "Diaobé",
+          "Gorée",
+          "Dakar-Plateau",
+          "Sandaga"
+        ],
+        "correctIndex": 0,
+        "explanation": "Près de Kolda."
+      },
+      {
+        "question": "Que signifie désenclaver ?",
+        "options": [
+          "Rendre une région accessible",
+          "Fermer une route",
+          "Détruire un port",
+          "Vendre un champ"
+        ],
+        "correctIndex": 0,
+        "explanation": "Routes, ponts, bateaux."
+      },
+      {
+        "question": "Quel ouvrage évite le bac vers la Casamance ?",
+        "options": [
+          "Le pont de Sénégambie",
+          "Le barrage de Diama",
+          "Le pont Faidherbe",
+          "Le TER"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il traverse la Gambie."
+      },
+      {
+        "question": "Quel est un marché urbain célèbre de Dakar ?",
+        "options": [
+          "Sandaga",
+          "Djoudj",
+          "Niokolo",
+          "Bandia"
+        ],
+        "correctIndex": 0,
+        "explanation": "Centre commercial historique."
+      },
+      {
+        "question": "Que désigne le secteur informel ?",
+        "options": [
+          "Des activités non déclarées",
+          "Des banques d’État",
+          "Des usines",
+          "Des ministères"
+        ],
+        "correctIndex": 0,
+        "explanation": "Vendeurs ambulants."
+      },
+      {
+        "question": "Quel problème touche les routes de Dakar ?",
+        "options": [
+          "Les embouteillages",
+          "Le gel",
+          "Les avalanches",
+          "Les cyclones"
+        ],
+        "correctIndex": 0,
+        "explanation": "Presqu’île étroite."
+      },
+      {
+        "question": "Quel bateau relie Dakar à Ziguinchor ?",
+        "options": [
+          "L’Aline Sitoé Diatta",
+          "Le Titanic",
+          "La Santa Maria",
+          "Le France"
+        ],
+        "correctIndex": 0,
+        "explanation": "Liaison maritime."
+      }
+    ],
+    "fiche_memo": [
+      "Réseau routier en étoile autour de Dakar ; autoroutes Dakar-Mbour et Ila Touba.",
+      "Rail : TER Dakar-Diamniadio ; Dakar-Bamako à réhabiliter.",
+      "Port de Dakar, AIBD à Diass, liaison maritime Dakar-Ziguinchor.",
+      "Commerce rural : loumas (Diaobé, Dahra, Passy).",
+      "Commerce urbain : Sandaga, Castor, Ocass ; secteur informel.",
+      "Enjeux : fluidité urbaine, pistes rurales, désenclavement de la Casamance."
+    ],
+    "lexique": [
+      {
+        "terme": "Réseau en étoile",
+        "definition": "Routes qui partent toutes d’un même centre."
+      },
+      {
+        "terme": "Louma",
+        "definition": "Marché hebdomadaire rural."
+      },
+      {
+        "terme": "Désenclavement",
+        "definition": "Action rendant une région accessible."
+      },
+      {
+        "terme": "Secteur informel",
+        "definition": "Activités économiques non déclarées."
+      },
+      {
+        "terme": "Fret",
+        "definition": "Transport de marchandises."
+      },
+      {
+        "terme": "Piste rurale",
+        "definition": "Route de terre reliant les villages."
+      },
+      {
+        "terme": "Commerce intérieur",
+        "definition": "Échanges de produits à l’intérieur d’un pays."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Mot",
+        "front": "Qu’est-ce qu’un louma ?",
+        "back": "Un marché hebdomadaire rural."
+      },
+      {
+        "tag": "Réseau",
+        "front": "Quelle forme a le réseau routier ?",
+        "back": "Une étoile centrée sur Dakar."
+      },
+      {
+        "tag": "Rail",
+        "front": "Quel train dessert Diamniadio ?",
+        "back": "Le TER."
+      },
+      {
+        "tag": "Port",
+        "front": "Quel est le premier port ?",
+        "back": "Le port de Dakar."
+      },
+      {
+        "tag": "Pont",
+        "front": "Quel pont aide à aller en Casamance ?",
+        "back": "Le pont de Sénégambie."
+      },
+      {
+        "tag": "Mot",
+        "front": "Que signifie désenclaver ?",
+        "back": "Rendre une région facile d’accès."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 3 : Les activités économiques du Sénégal",
+    "resume_court": "Décrire les réseaux de transport routier, ferroviaire, maritime et fluvial, aérien du Sénégal, expliquer le rôle des loumas et des marchés urbains dans le commerce intérieur, présenter le secteur informel et les efforts de désenclavement et de modernisation.",
+    "schemas": [
+      {
+        "id": "5e-geo-19-reseaux",
+        "titre": "Schéma : transports et commerce intérieur",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des transports et du commerce intérieur du Sénégal : routes en étoile autour de Dakar, autoroutes, port, aéroport, rail, loumas ruraux et grands marchés urbains\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Transports et commerce intérieur</text>\n  <rect x=\"20\" y=\"42\" width=\"160\" height=\"100\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"100\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Routes</text><text x=\"100\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">réseau en étoile</text><text x=\"100\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">autoroutes Dakar-Mbour,</text><text x=\"100\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Ila Touba</text>\n  <rect x=\"195\" y=\"42\" width=\"160\" height=\"100\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"275\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Rail</text><text x=\"275\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">TER Dakar-Diamniadio</text><text x=\"275\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Dakar-Bamako</text><text x=\"275\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">à réhabiliter</text>\n  <rect x=\"370\" y=\"42\" width=\"160\" height=\"100\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"450\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Mer et fleuve</text><text x=\"450\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Port de Dakar</text><text x=\"450\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Ziguinchor, Kaolack</text><text x=\"450\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">fleuve Sénégal</text>\n  <rect x=\"545\" y=\"42\" width=\"155\" height=\"100\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"622\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Air</text><text x=\"622\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">AIBD à Diass</text><text x=\"622\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">aérodromes régionaux</text>\n  <rect x=\"20\" y=\"165\" width=\"330\" height=\"90\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"185\" y=\"189\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Loumas : marchés hebdomadaires</text><text x=\"185\" y=\"209\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Diaobé, Dahra, Passy</text><text x=\"185\" y=\"227\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">récoltes, bétail, produits fabriqués</text>\n  <rect x=\"370\" y=\"165\" width=\"330\" height=\"90\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"535\" y=\"189\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Marchés urbains</text><text x=\"535\" y=\"209\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Sandaga, Castor, Ocass à Touba</text><text x=\"535\" y=\"227\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">boutiques, supermarchés, commerce en ligne</text>\n  <text x=\"360\" y=\"290\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Mieux relier les zones rurales aux villes fait baisser les prix</text>\n  <text x=\"360\" y=\"312\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Désenclaver, c’est réduire l’isolement des régions</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "La route, le rail, la mer et l’air forment les quatre grands réseaux de transport."
+          },
+          {
+            "num": 2,
+            "label": "Les loumas sont les marchés hebdomadaires des zones rurales."
+          },
+          {
+            "num": 3,
+            "label": "Les marchés urbains et le secteur informel assurent la vente aux citadins."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-geo-20-echanges-exterieurs",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 20,
+    "titre_chapitre": "Les échanges extérieurs",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Distinguer exportation et importation.",
+      "Citer les principaux produits échangés.",
+      "Calculer et interpréter une balance commerciale.",
+      "Identifier les partenaires et les moyens de réduire le déficit."
+    ],
+    "prerequis": [
+      "Connaître les ressources agricoles, minières et halieutiques.",
+      "Savoir faire une soustraction avec de grands nombres."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Que signifie exporter ?",
+        "options": [
+          "Vendre à l’étranger",
+          "Acheter à l’étranger",
+          "Voyager",
+          "Cultiver"
+        ],
+        "correctIndex": 0,
+        "explanation": "Une exportation sort du pays."
+      },
+      {
+        "question": "Quel produit le Sénégal importe-t-il beaucoup ?",
+        "options": [
+          "Le riz",
+          "Les phosphates",
+          "Le poisson de Joal",
+          "Le sel de Kaolack"
+        ],
+        "correctIndex": 0,
+        "explanation": "On importe du riz et du pétrole."
+      },
+      {
+        "question": "Quel pays voisin est un grand client du port de Dakar ?",
+        "options": [
+          "Le Mali",
+          "Le Groenland",
+          "Le Chili",
+          "La Norvège"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il n’a pas de mer."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Ce que le Sénégal vend et achète au monde",
+        "introduction": [
+          "Aucun pays ne produit tout ce dont il a besoin. Le Sénégal **exporte** (vend à l’étranger) ce qu’il produit en abondance et **importe** (achète à l’étranger) ce qu’il ne produit pas assez. Ces échanges forment le **commerce extérieur**."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les exportations",
+            "contenu": [
+              "Les principales exportations sont les produits des mines et de l’industrie : l’**or** de Sabodala, devenu l’un des premiers produits vendus, l’**acide phosphorique** et les engrais des Industries chimiques du Sénégal, les **phosphates**, le **ciment** de Rufisque et de Pout, le **zircon**. Viennent ensuite les produits de la mer, comme les poissons, les crevettes et le thon en conserve, puis les produits agricoles et alimentaires : huile d’arachide, mangues, haricots verts, arachides, coton, sel et produits de la mer transformés.",
+              "Depuis 2024, le pétrole de Sangomar est exporté vers l’étranger, ce qui change progressivement la structure des ventes du pays. Mais le Sénégal exporte surtout des matières premières ou des produits peu transformés, dont les prix varient fortement sur les marchés mondiaux."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les importations",
+            "contenu": [
+              "Le pays importe d’abord de l’**énergie** : produits pétroliers raffinés, gazole, essence et butane pour les transports et les centrales électriques. Il importe aussi des **machines et équipements** (camions, tracteurs, groupes électrogènes), des **véhicules**, des produits pharmaceutiques, des matériaux de construction, des tissus et des appareils électroniques.",
+              "Enfin, il importe de grandes quantités de **denrées alimentaires** : riz, blé pour le pain, sucre, huiles, produits laitiers, oignons et pommes de terre en période de pénurie. Le riz importé vient surtout d’Asie, comme l’Inde, la Thaïlande et le Vietnam, et se vend sur tous les marchés."
+            ],
+            "tableau": {
+              "titre": "Exportations et importations principales",
+              "headers": [
+                "Exportations",
+                "Importations"
+              ],
+              "rows": [
+                [
+                  "Or, phosphates, acide phosphorique, zircon",
+                  "Produits pétroliers raffinés, gaz butane"
+                ],
+                [
+                  "Ciment, engrais",
+                  "Machines, camions, véhicules, appareils électroniques"
+                ],
+                [
+                  "Poissons, crustacés, thon en conserve",
+                  "Riz, blé, sucre, huiles, produits laitiers"
+                ],
+                [
+                  "Huile d’arachide, mangues, haricots verts",
+                  "Médicaments, tissus, matériaux de construction"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "5e-geo-20-echanges"
+        ]
+      },
+      {
+        "titre": "Une balance commerciale déficitaire",
+        "introduction": [
+          "Pour savoir si un pays gagne ou perd dans ses échanges, on compare la valeur de ses ventes et celle de ses achats."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Calculer la balance commerciale",
+            "contenu": [
+              "La **balance commerciale** est la différence entre la valeur des exportations et la valeur des importations pendant une période, en général une année :",
+              "$$\\text{Balance commerciale} = \\text{Exportations} - \\text{Importations}$$",
+              "Si le résultat est positif, la balance est **excédentaire** : le pays vend plus qu’il n’achète. S’il est négatif, elle est **déficitaire** : le pays achète plus qu’il ne vend. Au Sénégal, la balance est presque toujours déficitaire, car la valeur des importations dépasse nettement celle des exportations."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer un déficit",
+                "enonce": "Au cours d’une année, un pays exporte pour 2 000 milliards de FCFA et importe pour 3 500 milliards de FCFA. Calculez sa balance commerciale.",
+                "etapes": [
+                  "On applique la formule : $2\\,000 - 3\\,500 = -1\\,500$ milliards de FCFA."
+                ],
+                "conclusion": "La balance est négative : le déficit commercial est de 1 500 milliards de FCFA. Le pays doit financer cet écart avec des recettes comme les transferts de la diaspora, le tourisme, l’aide extérieure ou des emprunts."
+              }
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Pourquoi un tel déficit ?",
+            "contenu": [
+              "Le déficit s’explique par plusieurs raisons. Le pays **exporte des produits bruts**, vendus peu cher, et **importe des produits finis**, vendus plus cher : c’est l’**échange inégal**. Il dépend aussi de l’**énergie importée**, dont le prix varie sur les marchés mondiaux, et d’**aliments importés** comme le riz et le blé. Enfin, une population en croissance rapide et des villes qui s’étendent augmentent les besoins en nourriture, en véhicules et en matériaux.",
+              "Les **transferts d’argent** de la diaspora, les recettes du tourisme et les aides extérieures permettent de compenser une partie de l’écart, mais pas toujours en totalité."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confondez pas exportation (vente à l’étranger) et importation (achat à l’étranger), ni excédent (positif) et déficit (négatif). Respectez l’ordre de la soustraction : exportations moins importations, pas l’inverse. Ne dites pas que le Sénégal n’exporte rien : il vend de l’or, du poisson et des phosphates. Pour expliquer le déficit, donnez deux causes (produits bruts exportés, énergie et riz importés)."
+          }
+        ]
+      },
+      {
+        "titre": "Partenaires et perspectives",
+        "introduction": [
+          "Le Sénégal commerce avec de nombreux pays et groupes de pays. Son port et ses routes en font un pays de transit pour ses voisins."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Les grands partenaires",
+            "contenu": [
+              "En **Afrique de l’Ouest**, le **Mali** est le premier client régional : il passe par le port de Dakar et la route de Kidira pour ses importations et ses exportations. Le Sénégal vend aussi à la Côte d’Ivoire, à la Guinée, à la Gambie et au Burkina Faso, et participe au marché de l’UEMOA et de la CEDEAO. Ses échanges avec l’**Union européenne** (France, Espagne, Italie) portent sur le poisson, les fruits et les machines. La **Suisse** achète l’or, l’**Inde** l’acide phosphorique et le riz, et la **Chine** vend des machines, des véhicules et des biens de consommation et achète des matières premières.",
+              "Le trafic de Dakar vers le Mali et la Guinée, qu’on appelle **commerce de transit**, rapporte des droits de port et fait vivre des transporteurs."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Rééquilibrer les échanges",
+            "contenu": [
+              "Pour réduire le déficit, le Sénégal veut **produire plus chez lui** : cultiver plus de riz, d’oignon et de pomme de terre, développer l’élevage laitier et l’aviculture afin d’importer moins. Il veut aussi **transformer sur place** son poisson, son arachide, ses phosphates et son or pour vendre des produits à plus forte valeur. Le pétrole et le gaz doivent à terme augmenter les recettes et réduire les achats d’énergie, grâce à des centrales alimentées au gaz national.",
+              "La **zone de libre-échange continentale africaine** (ZLECAf) et la CEDEAO ouvrent de nouveaux marchés aux produits sénégalais en Afrique, ce qui diminue la dépendance vis-à-vis des pays lointains."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Définir les mots",
+        "enonce": "Définissez exportation, importation et balance commerciale.",
+        "corrige_etapes": [
+          "L’exportation est la vente de produits à l’étranger.",
+          "L’importation est l’achat de produits à l’étranger.",
+          "La balance commerciale est la différence entre la valeur des exportations et celle des importations."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Classer des produits",
+        "enonce": "Classez en exportations ou importations du Sénégal : or, riz, phosphates, essence, poisson, camions.",
+        "corrige_etapes": [
+          "Exportations : l’or, les phosphates et le poisson.",
+          "Importations : le riz, l’essence et les camions.",
+          "Le pays vend surtout des matières premières et achète de l’énergie et des produits finis."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calculer une balance",
+        "enonce": "Un pays exporte pour 1 800 milliards de FCFA et importe pour 3 000 milliards de FCFA. Calculez la balance commerciale.",
+        "corrige_etapes": [
+          "On applique la formule : $1\\,800 - 3\\,000 = -1\\,200$ milliards de FCFA.",
+          "Le résultat est négatif : la balance est déficitaire.",
+          "Le pays achète plus qu’il ne vend de 1 200 milliards de FCFA."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Les causes du déficit",
+        "enonce": "Expliquez pourquoi la balance commerciale du Sénégal est déficitaire.",
+        "corrige_etapes": [
+          "Le pays exporte des produits bruts vendus peu cher et importe des produits finis plus coûteux.",
+          "Il dépend des importations de pétrole, de riz et de blé.",
+          "La population croît vite et les besoins en nourriture, en véhicules et en matériaux augmentent."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Les partenaires",
+        "enonce": "Citez quatre partenaires commerciaux du Sénégal et dites ce que le pays échange avec chacun.",
+        "corrige_etapes": [
+          "Mali : passage par le port de Dakar et vente de produits manufacturés.",
+          "Union européenne : poisson, fruits et machines.",
+          "Suisse : achat de l’or ; Inde : acide phosphorique et riz."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Le commerce extérieur du Sénégal",
+        "enonce": "Sujet : présentez les échanges extérieurs du Sénégal, expliquez le déficit commercial et proposez des solutions.",
+        "corrige_etapes": [
+          "Introduction : le Sénégal vend et achète des produits dans le monde entier.",
+          "Première partie : exportations d’or, phosphates, poisson et produits agricoles ; importations d’énergie, de machines et de riz.",
+          "Deuxième partie : balance commerciale égale exportations moins importations, négative car on exporte du brut et on importe du fini.",
+          "Troisième partie : partenaires (Mali, Union européenne, Suisse, Inde, Chine) et solutions : produire plus de riz, transformer sur place, exploiter le gaz et le pétrole, profiter de la ZLECAf.",
+          "Conclusion : produire et transformer davantage au Sénégal rééquilibrera les échanges."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Que signifie exporter ?",
+        "options": [
+          "Vendre à l’étranger",
+          "Acheter à l’étranger",
+          "Voyager",
+          "Cultiver"
+        ],
+        "correctIndex": 0,
+        "explanation": "Un produit sort du pays."
+      },
+      {
+        "question": "Quelle formule donne la balance commerciale ?",
+        "options": [
+          "Exportations moins importations",
+          "Importations moins exportations",
+          "Exportations plus importations",
+          "Importations divisées par exportations"
+        ],
+        "correctIndex": 0,
+        "explanation": "On soustrait les achats aux ventes."
+      },
+      {
+        "question": "Une balance négative s’appelle :",
+        "options": [
+          "Un déficit",
+          "Un excédent",
+          "Un impôt",
+          "Un salaire"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le pays achète plus qu’il ne vend."
+      },
+      {
+        "question": "Quel métal est une grande exportation ?",
+        "options": [
+          "L’or",
+          "Le charbon",
+          "Le fer",
+          "L’étain"
+        ],
+        "correctIndex": 0,
+        "explanation": "De Sabodala."
+      },
+      {
+        "question": "Quel produit alimentaire est très importé ?",
+        "options": [
+          "Le riz",
+          "Le poisson de Joal",
+          "Le sel de Kaolack",
+          "La mangue"
+        ],
+        "correctIndex": 0,
+        "explanation": "Surtout d’Asie."
+      },
+      {
+        "question": "Quel pays est un client régional du port de Dakar ?",
+        "options": [
+          "Le Mali",
+          "Le Brésil",
+          "La Norvège",
+          "L’Australie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il n’a pas de mer."
+      },
+      {
+        "question": "Quel pays achète l’or sénégalais ?",
+        "options": [
+          "La Suisse",
+          "Le Canada",
+          "La Norvège",
+          "La Corée"
+        ],
+        "correctIndex": 0,
+        "explanation": "Grand centre de raffinage."
+      },
+      {
+        "question": "Que veut dire échange inégal ?",
+        "options": [
+          "Vendre du brut et acheter du fini",
+          "Échanger à égalité",
+          "Ne pas commercer",
+          "Vendre le même produit"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le fini coûte plus cher."
+      },
+      {
+        "question": "Comment réduire le déficit ?",
+        "options": [
+          "Produire et transformer sur place",
+          "Importer plus",
+          "Fermer les usines",
+          "Arrêter l’agriculture"
+        ],
+        "correctIndex": 0,
+        "explanation": "Moins d’achats extérieurs."
+      },
+      {
+        "question": "Quelle zone favorise le commerce africain ?",
+        "options": [
+          "La ZLECAf",
+          "L’OTAN",
+          "Le G7",
+          "L’UEFA"
+        ],
+        "correctIndex": 0,
+        "explanation": "Zone de libre-échange continentale africaine."
+      },
+      {
+        "question": "Quelle ressource récente est exportée depuis 2024 ?",
+        "options": [
+          "Le pétrole de Sangomar",
+          "Le charbon",
+          "Le cuivre",
+          "Le café"
+        ],
+        "correctIndex": 0,
+        "explanation": "Production offshore."
+      }
+    ],
+    "fiche_memo": [
+      "Exportations : or, phosphates, acide phosphorique, ciment, poisson, huile d’arachide.",
+      "Importations : produits pétroliers, machines, véhicules, riz, blé, sucre, médicaments.",
+      "Balance commerciale = exportations − importations ; négative au Sénégal.",
+      "Causes du déficit : produits bruts vendus, produits finis achetés, énergie et riz importés.",
+      "Partenaires : Mali, Union européenne, Suisse, Inde, Chine.",
+      "Solutions : produire plus de riz, transformer sur place, gaz et pétrole, ZLECAf."
+    ],
+    "lexique": [
+      {
+        "terme": "Exportation",
+        "definition": "Vente de produits à l’étranger."
+      },
+      {
+        "terme": "Importation",
+        "definition": "Achat de produits à l’étranger."
+      },
+      {
+        "terme": "Balance commerciale",
+        "definition": "Différence entre valeur des exportations et des importations."
+      },
+      {
+        "terme": "Déficit commercial",
+        "definition": "Situation où les importations dépassent les exportations."
+      },
+      {
+        "terme": "Excédent commercial",
+        "definition": "Situation où les exportations dépassent les importations."
+      },
+      {
+        "terme": "Commerce de transit",
+        "definition": "Passage des marchandises d’un pays voisin par le port d’un autre."
+      },
+      {
+        "terme": "Échange inégal",
+        "definition": "Échange de matières premières contre des produits finis plus chers."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Mot",
+        "front": "Que signifie importer ?",
+        "back": "Acheter des produits à l’étranger."
+      },
+      {
+        "tag": "Formule",
+        "front": "Comment calcule-t-on la balance commerciale ?",
+        "back": "Exportations moins importations."
+      },
+      {
+        "tag": "Produit",
+        "front": "Citez une exportation du Sénégal.",
+        "back": "L’or, les phosphates ou le poisson."
+      },
+      {
+        "tag": "Produit",
+        "front": "Citez une importation majeure.",
+        "back": "Le pétrole raffiné ou le riz."
+      },
+      {
+        "tag": "Pays",
+        "front": "Quel pays achète l’or ?",
+        "back": "La Suisse."
+      },
+      {
+        "tag": "Solution",
+        "front": "Comment réduire le déficit ?",
+        "back": "Produire et transformer davantage sur place."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 3 : Les activités économiques du Sénégal",
+    "resume_court": "Identifier les principaux produits exportés et importés par le Sénégal, définir et calculer la balance commerciale, expliquer son déficit habituel, connaître les grands partenaires commerciaux et présenter les moyens de rééquilibrer les échanges.",
+    "schemas": [
+      {
+        "id": "5e-geo-20-echanges",
+        "titre": "Schéma : exportations, importations et balance commerciale",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des échanges extérieurs du Sénégal : exportations (or, poisson, phosphates, ciment, produits horticoles) et importations (pétrole, riz, machines, véhicules) avec la balance commerciale déficitaire\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les échanges extérieurs du Sénégal</text>\n  <rect x=\"20\" y=\"42\" width=\"300\" height=\"120\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"170\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Exportations (ventes)</text><text x=\"170\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">or, phosphates, ciment</text><text x=\"170\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">poissons et crustacés</text><text x=\"170\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">huile d’arachide, mangues</text><text x=\"170\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">surtout des matières premières</text>\n  <rect x=\"400\" y=\"42\" width=\"300\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"550\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Importations (achats)</text><text x=\"550\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">pétrole raffiné, machines</text><text x=\"550\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">véhicules, médicaments</text><text x=\"550\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">riz, blé, sucre, huiles</text><text x=\"550\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">produits finis et énergie</text>\n  <line x1=\"325\" y1=\"102\" x2=\"381\" y2=\"102\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"381,94 395,102 381,110\" fill=\"#0F172A\"/>\n  <rect x=\"20\" y=\"185\" width=\"680\" height=\"46\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"205\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Balance commerciale = exportations − importations</text><text x=\"360\" y=\"223\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Résultat négatif : déficit commercial</text>\n  <text x=\"360\" y=\"265\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Partenaires : Mali, Union européenne, Inde, Chine, Suisse</text>\n  <text x=\"360\" y=\"290\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Produire et transformer sur place réduit le déficit</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Le Sénégal exporte surtout des matières premières : or, phosphates, poissons."
+          },
+          {
+            "num": 2,
+            "label": "Il importe de l’énergie, des machines et des aliments comme le riz."
+          },
+          {
+            "num": 3,
+            "label": "La balance commerciale est la différence entre ses ventes et ses achats, et elle est généralement négative."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-geo-21-jeunesse-population",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 21,
+    "titre_chapitre": "La jeunesse de la population : fardeau ou potentialité ?",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Mesurer l’importance de la jeunesse dans la population.",
+      "Identifier les charges liées à une population très jeune.",
+      "Expliquer le dividende démographique.",
+      "Proposer des priorités pour valoriser la jeunesse."
+    ],
+    "prerequis": [
+      "Connaître la pyramide des âges du Sénégal.",
+      "Connaître l’accroissement naturel."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quelle forme a la pyramide des âges du Sénégal ?",
+        "options": [
+          "Une base large et un sommet étroit",
+          "Un rectangle",
+          "Un sommet large",
+          "Un losange"
+        ],
+        "correctIndex": 0,
+        "explanation": "Population très jeune."
+      },
+      {
+        "question": "Que mesure un taux de chômage ?",
+        "options": [
+          "La part des actifs sans emploi",
+          "Le nombre de naissances",
+          "La taille d’un pays",
+          "La pluie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Part des actifs sans travail."
+      },
+      {
+        "question": "Que désigne la population active ?",
+        "options": [
+          "Les personnes en âge de travailler",
+          "Les enfants",
+          "Les personnes âgées",
+          "Les touristes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle produit des richesses."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Pourquoi parle-t-on parfois de « fardeau » ?",
+        "introduction": [
+          "Une population est jeune quand une grande partie de ses habitants est née récemment. Au Sénégal, **plus de la moitié de la population a moins de 20 ans**, et près de 40 % des habitants ont moins de 15 ans. Cette jeunesse est une réalité visible dans les écoles, les marchés et les stades."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Des besoins immenses",
+            "contenu": [
+              "Plus il y a d’enfants, plus il faut d’**écoles**, de salles de classe, d’enseignants, de manuels et de cantines. Il faut aussi des **centres de santé**, des vaccins, des soins pour les mères et les nouveau-nés. Les familles supportent des dépenses de nourriture, d’habits, de scolarité et de santé. Chaque année, de plus en plus de jeunes terminent l’école et cherchent un premier emploi.",
+              "Dans une population dont la moitié a moins de 20 ans, les **personnes à charge** (enfants et personnes âgées) sont nombreuses par rapport aux personnes en âge de travailler. C’est ce qu’on appelle un fort **taux de dépendance** : chaque adulte qui travaille fait vivre plusieurs personnes."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer un taux de dépendance",
+                "enonce": "Dans un village, il y a 600 personnes de moins de 15 ans, 50 personnes de plus de 64 ans et 350 personnes de 15 à 64 ans. Quel est le nombre de personnes à charge pour 100 actifs ?",
+                "etapes": [
+                  "Personnes à charge : $600 + 50 = 650$.",
+                  "Rapport : $\\dfrac{650}{350} \\approx 1{,}86$ soit environ $186$ pour 100 actifs."
+                ],
+                "conclusion": "Cent personnes en âge de travailler font vivre près de 186 personnes à charge : la dépendance est forte, ce qui limite l’épargne des familles."
+              }
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Chômage, sous-emploi et départ des jeunes",
+            "contenu": [
+              "Chaque année, des centaines de milliers de jeunes arrivent sur le marché du travail, alors que l’économie ne crée pas assez d’emplois formels. Beaucoup travaillent dans l’**économie informelle** (petit commerce, transport, artisanat) avec des revenus faibles et irréguliers : c’est le **sous-emploi**. Les diplômés connaissent aussi le chômage, car les formations ne correspondent pas toujours aux besoins des entreprises.",
+              "Le manque d’emplois pousse certains jeunes vers l’exode rural, l’émigration et parfois la **migration irrégulière** en pirogue vers l’Europe, avec des risques graves. Une jeunesse sans perspectives peut ainsi devenir un fardeau pour les familles et l’État, et une source de tensions sociales."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "5e-geo-21-jeunesse"
+        ]
+      },
+      {
+        "titre": "Une formidable potentialité : le dividende démographique",
+        "introduction": [
+          "Une population jeune est aussi une chance : dans les pays d’Europe ou d’Asie, la population vieillit et manque de bras. Le Sénégal dispose d’une main-d’œuvre abondante pour les décennies à venir."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Le dividende démographique",
+            "contenu": [
+              "Le **dividende démographique** est le gain de croissance économique qu’un pays obtient lorsque la part des personnes en âge de travailler augmente par rapport à celle des personnes à charge. Pour qu’il se réalise, il faut que les jeunes soient **en bonne santé, instruits, formés et employés**. Ils produisent alors des richesses, paient des impôts, consomment, épargnent et investissent.",
+              "Cet effet est possible quand la natalité baisse progressivement : les familles ont moins d’enfants à charge, investissent mieux dans chacun, et la population active devient plus nombreuse. Les pays d’Asie de l’Est, comme la Corée du Sud ou le Vietnam, ont connu ce phénomène au XXe siècle, grâce à des investissements massifs dans l’éducation."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Les atouts de la jeunesse sénégalaise",
+            "contenu": [
+              "Les jeunes Sénégalais sont dynamiques, créatifs et rapides à adopter les **technologies numériques** : paiement par téléphone, commerce en ligne, applications, réseaux sociaux. Ils se lancent dans l’entrepreneuriat, dans les start-ups de Dakar, l’agriculture moderne, la mode, la musique, le cinéma et le sport. Les champions de lutte, de football et de basket, les rappeurs, les couturiers et les développeurs informatiques font connaître le pays dans le monde.",
+              "Les jeunes ruraux peuvent aussi relancer l’agriculture grâce à des techniques modernes, des cultures de contre-saison et la transformation des produits locaux comme le bissap, le moringa et les fruits."
+            ],
+            "tableau": {
+              "titre": "Jeunesse : fardeau ou potentialité",
+              "headers": [
+                "Aspect",
+                "Si la jeunesse n’est pas formée",
+                "Si la jeunesse est formée"
+              ],
+              "rows": [
+                [
+                  "Éducation",
+                  "Échec scolaire, analphabétisme",
+                  "Compétences, diplômes, métiers"
+                ],
+                [
+                  "Emploi",
+                  "Chômage, sous-emploi, informel précaire",
+                  "Emplois décents, entreprises créées"
+                ],
+                [
+                  "Économie",
+                  "Charges pour les familles et l’État",
+                  "Croissance, impôts, innovations"
+                ],
+                [
+                  "Société",
+                  "Migration irrégulière, tensions",
+                  "Cohésion, citoyenneté, rayonnement"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "titre": "Conditions pour réussir ce pari",
+        "introduction": [
+          "Transformer la jeunesse en atout n’est pas automatique : cela demande des choix politiques, des investissements et la participation de toute la société."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Investir dans l’éducation, la santé et l’emploi",
+            "contenu": [
+              "La première priorité est l’**éducation de qualité** : plus d’écoles, des enseignants formés, des manuels, des classes moins chargées, et le maintien des filles à l’école. La deuxième est la **formation professionnelle et technique** : métiers agricoles, bâtiment, électricité, mécanique, énergies renouvelables, numérique, tourisme, transformation des produits locaux. La troisième est la **santé** : vaccination, nutrition, lutte contre le paludisme, santé de la reproduction.",
+              "Il faut aussi créer des **emplois** : soutenir les petites entreprises, faciliter l’accès au crédit, développer l’agriculture irriguée, les mines, l’énergie et les services. Les dispositifs publics, comme les programmes d’emploi des jeunes, les fonds de financement des start-ups et les incubateurs de Dakar, y contribuent."
+            ],
+            "attention": "Méthode et pièges fréquents : ne répondez pas seulement « fardeau » ou « potentialité » ; un bon devoir montre que cela dépend de la formation et de l’emploi des jeunes. Ne confondez pas population jeune (beaucoup d’enfants) et population active (personnes en âge de travailler). Donnez toujours un exemple sénégalais précis (écoles, chômage, start-up, migration en pirogue). Terminez par des propositions : éducation, formation, santé, emploi."
+          },
+          {
+            "numero": "3.2",
+            "titre": "Égalité des chances et participation",
+            "contenu": [
+              "Pour que le dividende démographique profite à tous, filles et garçons doivent avoir les mêmes chances d’étudier et de travailler. Les jeunes doivent aussi participer à la vie de leur commune, aux associations, aux mouvements citoyens et aux décisions locales. Quand une jeunesse instruite, en bonne santé et écoutée trouve sa place dans l’économie, elle devient le moteur du développement du pays."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Définir les mots",
+        "enonce": "Définissez population active, sous-emploi et dividende démographique.",
+        "corrige_etapes": [
+          "La population active est l’ensemble des personnes en âge de travailler.",
+          "Le sous-emploi est une situation où l’on travaille peu ou avec un revenu très faible.",
+          "Le dividende démographique est le gain de croissance quand les actifs bien formés sont nombreux."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Lire une donnée",
+        "enonce": "Plus de la moitié des Sénégalais a moins de 20 ans. Que signifie cette donnée pour les écoles et les emplois ?",
+        "corrige_etapes": [
+          "Il faut construire beaucoup d’écoles et former des enseignants pour accueillir tous les enfants.",
+          "Il faudra aussi créer beaucoup d’emplois quand ces jeunes grandiront.",
+          "La pression sur les familles et sur l’État est donc forte."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calculer un pourcentage",
+        "enonce": "Dans une commune de 20 000 habitants, 11 000 ont moins de 20 ans. Quel est le pourcentage de jeunes ?",
+        "corrige_etapes": [
+          "On divise : $\\dfrac{11\\,000}{20\\,000} = 0{,}55$.",
+          "Soit $0{,}55 \\times 100 = 55\\,\\%$.",
+          "Plus de la moitié des habitants de la commune a moins de 20 ans."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Les charges de la jeunesse",
+        "enonce": "Citez trois charges liées à une population très jeune.",
+        "corrige_etapes": [
+          "Construire des écoles et former des enseignants pour tous les enfants.",
+          "Assurer la santé des enfants et des mères avec des centres de santé et des vaccins.",
+          "Créer des emplois pour les jeunes qui arrivent chaque année sur le marché du travail."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Les conditions du dividende",
+        "enonce": "Expliquez à quelles conditions la jeunesse devient une force pour le Sénégal.",
+        "corrige_etapes": [
+          "Elle doit être instruite grâce à une école de qualité et à la formation professionnelle.",
+          "Elle doit être en bonne santé, grâce à la vaccination et à une bonne nutrition.",
+          "Elle doit trouver un emploi décent, grâce au crédit, aux entreprises et à l’agriculture moderne."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Fardeau ou potentialité ?",
+        "enonce": "Sujet : la jeunesse de la population sénégalaise est-elle un fardeau ou une potentialité ? Justifiez votre réponse.",
+        "corrige_etapes": [
+          "Introduction : plus de la moitié des Sénégalais a moins de 20 ans, ce qui pose un défi mais ouvre aussi des possibilités.",
+          "Première partie : fardeau si les écoles, les soins et les emplois manquent, avec chômage, sous-emploi et migration irrégulière.",
+          "Deuxième partie : potentialité si les jeunes sont bien formés : main-d’œuvre abondante, créativité, numérique, entrepreneuriat ; c’est le dividende démographique.",
+          "Troisième partie : conditions de la réussite : éducation, formation professionnelle, santé, emplois, égalité filles-garçons.",
+          "Conclusion : la jeunesse est une chance si le pays investit en elle dès maintenant."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Quelle part des Sénégalais a moins de 20 ans environ ?",
+        "options": [
+          "Plus de la moitié",
+          "Un dixième",
+          "Un centième",
+          "Aucun"
+        ],
+        "correctIndex": 0,
+        "explanation": "Population très jeune."
+      },
+      {
+        "question": "Que signifie dividende démographique ?",
+        "options": [
+          "Un gain de croissance grâce à des actifs nombreux et formés",
+          "Un impôt",
+          "Un salaire",
+          "Une naissance"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il dépend des investissements."
+      },
+      {
+        "question": "Que signifie sous-emploi ?",
+        "options": [
+          "Travailler peu ou avec un faible revenu",
+          "Ne jamais travailler",
+          "Travailler trop",
+          "Étudier"
+        ],
+        "correctIndex": 0,
+        "explanation": "Fréquent dans l’informel."
+      },
+      {
+        "question": "Quelle est une charge d’une population très jeune ?",
+        "options": [
+          "Construire des écoles",
+          "Fermer les hôpitaux",
+          "Arrêter les cultures",
+          "Interdire les transports"
+        ],
+        "correctIndex": 0,
+        "explanation": "Et former les enseignants."
+      },
+      {
+        "question": "Quel risque est lié au manque d’emplois ?",
+        "options": [
+          "La migration irrégulière",
+          "Le gel",
+          "Les volcans",
+          "La neige"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pirogues vers l’Europe."
+      },
+      {
+        "question": "Quel atout a la jeunesse sénégalaise ?",
+        "options": [
+          "L’adaptation au numérique",
+          "La peur des téléphones",
+          "Le refus du travail",
+          "L’absence d’idées"
+        ],
+        "correctIndex": 0,
+        "explanation": "Paiement mobile, start-ups."
+      },
+      {
+        "question": "Que faut-il pour valoriser la jeunesse ?",
+        "options": [
+          "Éducation, santé et emploi",
+          "Moins d’écoles",
+          "Moins de soins",
+          "Moins de formations"
+        ],
+        "correctIndex": 0,
+        "explanation": "Trois priorités."
+      },
+      {
+        "question": "Quelle formation est utile aux jeunes ?",
+        "options": [
+          "La formation professionnelle",
+          "L’arrêt des études",
+          "Aucune formation",
+          "La chasse"
+        ],
+        "correctIndex": 0,
+        "explanation": "Métiers et numérique."
+      },
+      {
+        "question": "Qu’est-ce que le taux de dépendance ?",
+        "options": [
+          "Le rapport entre personnes à charge et actifs",
+          "Le nombre de villes",
+          "La pluie annuelle",
+          "Le prix du riz"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il est élevé dans une population jeune."
+      },
+      {
+        "question": "Pourquoi l’égalité filles-garçons est-elle importante ?",
+        "options": [
+          "Pour mobiliser tous les talents",
+          "Pour fermer les écoles",
+          "Pour réduire les emplois",
+          "Pour arrêter les études"
+        ],
+        "correctIndex": 0,
+        "explanation": "Chaque jeune doit pouvoir réussir."
+      },
+      {
+        "question": "Dans quel type d’économie travaillent beaucoup de jeunes ?",
+        "options": [
+          "Dans l’informel",
+          "Dans les mines d’or uniquement",
+          "Dans l’aviation",
+          "Dans l’industrie nucléaire"
+        ],
+        "correctIndex": 0,
+        "explanation": "Commerce, transport, artisanat."
+      }
+    ],
+    "fiche_memo": [
+      "Plus de la moitié des Sénégalais a moins de 20 ans.",
+      "Charges : écoles, santé, emplois, forte dépendance.",
+      "Risques : chômage, sous-emploi, migration irrégulière.",
+      "Atouts : énergie, créativité, numérique, entrepreneuriat.",
+      "Dividende démographique : actifs nombreux, formés et employés.",
+      "Conditions : éducation, formation professionnelle, santé, emplois, égalité des chances."
+    ],
+    "lexique": [
+      {
+        "terme": "Population active",
+        "definition": "Personnes en âge de travailler qui ont ou cherchent un emploi."
+      },
+      {
+        "terme": "Dividende démographique",
+        "definition": "Gain de croissance quand les actifs formés sont nombreux."
+      },
+      {
+        "terme": "Taux de dépendance",
+        "definition": "Rapport entre personnes à charge et personnes actives."
+      },
+      {
+        "terme": "Sous-emploi",
+        "definition": "Situation de travail insuffisant ou très peu payé."
+      },
+      {
+        "terme": "Chômage",
+        "definition": "Situation d’une personne active sans emploi."
+      },
+      {
+        "terme": "Entrepreneuriat",
+        "definition": "Création et gestion d’une entreprise."
+      },
+      {
+        "terme": "Formation professionnelle",
+        "definition": "Apprentissage d’un métier."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Chiffre",
+        "front": "Quelle part a moins de 20 ans ?",
+        "back": "Plus de la moitié."
+      },
+      {
+        "tag": "Mot",
+        "front": "Qu’est-ce que le dividende démographique ?",
+        "back": "Un gain de croissance grâce à des actifs nombreux et formés."
+      },
+      {
+        "tag": "Charge",
+        "front": "Citez une charge d’une population jeune.",
+        "back": "Construire des écoles ou créer des emplois."
+      },
+      {
+        "tag": "Atout",
+        "front": "Citez un atout de la jeunesse.",
+        "back": "La créativité ou l’adaptation au numérique."
+      },
+      {
+        "tag": "Risque",
+        "front": "Quel risque pèse sur les jeunes sans emploi ?",
+        "back": "La migration irrégulière."
+      },
+      {
+        "tag": "Priorité",
+        "front": "Citez une priorité.",
+        "back": "L’éducation, la santé ou l’emploi."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 4 : Synthèse et enjeux du développement",
+    "resume_court": "Analyser le débat sur la jeunesse de la population sénégalaise : les charges que représente une population très jeune (écoles, santé, emploi) et les chances qu’elle offre (dividende démographique, créativité, numérique), puis proposer les conditions pour transformer cette jeunesse en atout.",
+    "schemas": [
+      {
+        "id": "5e-geo-21-jeunesse",
+        "titre": "Schéma : la jeunesse, fardeau ou potentialité",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma du dividende démographique : une jeunesse nombreuse est une charge si elle n’est ni formée ni employée, une force si elle est éduquée, en bonne santé et active\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Une jeunesse nombreuse : fardeau ou potentialité ?</text>\n  <rect x=\"20\" y=\"42\" width=\"300\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"170\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Fardeau si…</text><text x=\"170\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">écoles et hôpitaux insuffisants</text><text x=\"170\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">chômage et sous-emploi</text><text x=\"170\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">migration irrégulière</text><text x=\"170\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pauvreté des familles</text>\n  <rect x=\"400\" y=\"42\" width=\"300\" height=\"120\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"550\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Potentialité si…</text><text x=\"550\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">éducation de qualité</text><text x=\"550\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">formation professionnelle</text><text x=\"550\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">santé et emploi décent</text><text x=\"550\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">entrepreneuriat et numérique</text>\n  <line x1=\"325\" y1=\"102\" x2=\"381\" y2=\"102\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"381,94 395,102 381,110\" fill=\"#0F172A\"/>\n  <rect x=\"20\" y=\"185\" width=\"680\" height=\"48\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"205\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Dividende démographique : plus de travailleurs que de personnes à charge</text><text x=\"360\" y=\"223\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Il dépend des investissements faits dans la jeunesse</text>\n  <text x=\"360\" y=\"275\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Plus de la moitié des Sénégalais a moins de 20 ans</text>\n  <text x=\"360\" y=\"297\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Former les jeunes transforme la charge en force</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Sans écoles, emplois et soins, une population très jeune est une charge."
+          },
+          {
+            "num": 2,
+            "label": "Avec éducation, formation et emploi, elle devient une force productive."
+          },
+          {
+            "num": 3,
+            "label": "Le dividende démographique est la croissance gagnée quand les actifs sont nombreux et bien formés."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-geo-22-relations-villes-campagnes",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 22,
+    "titre_chapitre": "Les relations villes-campagnes",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Définir milieu urbain et milieu rural.",
+      "Présenter les échanges entre villes et campagnes.",
+      "Identifier les déséquilibres et leurs causes.",
+      "Proposer des actions pour un partenariat équilibré."
+    ],
+    "prerequis": [
+      "Connaître les villes et leurs fonctions.",
+      "Connaître l’exode rural et les activités agricoles."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Qui nourrit surtout les villes ?",
+        "options": [
+          "Les campagnes",
+          "Les mines",
+          "Les océans",
+          "Les déserts"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les paysans produisent les vivres."
+      },
+      {
+        "question": "Où trouve-t-on les grands hôpitaux et universités ?",
+        "options": [
+          "Dans les villes",
+          "Dans les champs",
+          "Sur les plages isolées",
+          "Dans le Ferlo"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les services sont concentrés en ville."
+      },
+      {
+        "question": "Que provoque l’exode rural ?",
+        "options": [
+          "Le départ des jeunes du village",
+          "La pluie",
+          "Un barrage",
+          "Un marché"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les villages perdent des bras."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Des échanges constants et complémentaires",
+        "introduction": [
+          "Le **milieu rural** est la campagne, où dominent l’agriculture, l’élevage et la pêche et où les habitants sont dispersés dans des villages. Le **milieu urbain** est la ville, où dominent le commerce, les services et l’industrie. Villes et campagnes ne vivent pas séparées : elles échangent chaque jour des produits, des personnes, de l’argent et des idées."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Ce que la campagne apporte à la ville",
+            "contenu": [
+              "La campagne fournit d’abord la **nourriture** : le mil du Bassin arachidier, le riz de la vallée du fleuve, les légumes des Niayes, le lait et la viande du Ferlo, le poisson des côtes, les mangues et les fruits de Casamance. Chaque matin, des camions et des charrettes arrivent aux marchés de Dakar, de Thiès et de Touba.",
+              "Elle fournit aussi des **matières premières** pour les usines (arachide pour les huileries, canne à sucre pour la sucrerie de Richard-Toll, coton pour les textiles, cuirs et peaux pour les tanneries), de l’**énergie** sous forme de bois et de charbon de bois, et surtout de la **main-d’œuvre** : de nombreux ouvriers, vendeurs et domestiques de la ville sont d’origine rurale."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Ce que la ville apporte à la campagne",
+            "contenu": [
+              "La ville fournit des **produits fabriqués** : outils, engrais, tissus, ciment, motos, téléphones, médicaments. Elle offre des **services spécialisés** : hôpitaux régionaux, lycées, universités, banques, administrations, gares routières et marchés où l’on vend les récoltes. Elle fournit des **emplois** aux jeunes qui y migrent, et ces derniers envoient de l’argent à leur famille restée au village : ce sont les transferts de la ville vers la campagne.",
+              "La ville est aussi un lieu de diffusion des **idées et des innovations** : nouvelles techniques agricoles, informations par la radio et par le téléphone, mobile money, formations. Beaucoup d’habitants des villes conservent des liens forts avec leur village d’origine, où ils reviennent pour les fêtes, le Magal ou la saison des cultures."
+            ],
+            "tableau": {
+              "titre": "Complémentarité entre ville et campagne",
+              "headers": [
+                "La campagne fournit",
+                "La ville fournit"
+              ],
+              "rows": [
+                [
+                  "Mil, riz, légumes, lait, viande, poisson",
+                  "Outils, engrais, tissus, ciment, médicaments"
+                ],
+                [
+                  "Arachide, coton, canne à sucre pour les usines",
+                  "Services : hôpitaux, lycées, banques, administration"
+                ],
+                [
+                  "Main-d’œuvre jeune",
+                  "Emplois, marchés pour vendre les récoltes"
+                ],
+                [
+                  "Bois, charbon, matériaux locaux",
+                  "Argent envoyé par les migrants, innovations"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "5e-geo-22-echanges-villes-campagnes"
+        ]
+      },
+      {
+        "titre": "Des tensions et des déséquilibres",
+        "introduction": [
+          "La complémentarité n’est pas toujours équilibrée : villes et campagnes ne profitent pas également de leurs échanges."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Les effets de l’exode rural et de l’étalement urbain",
+            "contenu": [
+              "L’**exode rural** vide certains villages de leurs bras valides : les champs sont moins bien cultivés, les familles dépendent de l’argent envoyé, et l’agriculture vieillit. À l’inverse, les villes grandissent vite et manquent de logements, d’eau, de transports et d’emplois : des quartiers précaires apparaissent à Pikine, à Guédiawaye ou autour de Touba.",
+              "L’**étalement urbain** consomme de bonnes terres agricoles. Autour de Dakar, de Thiès et de Mbour, des lotissements remplacent des champs, y compris dans les Niayes, qui nourrissaient la capitale en légumes. Les villes mangent ainsi une partie de la terre qui les alimente."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer la perte de terres",
+                "enonce": "Dans une commune, 1 200 hectares de champs étaient cultivés. En dix ans, 300 hectares sont devenus des lotissements. Quelle part de terres a-t-on perdue ?",
+                "etapes": [
+                  "On divise la surface perdue par la surface de départ : $\\dfrac{300}{1\\,200} = 0{,}25$.",
+                  "Soit $0{,}25 \\times 100 = 25\\,\\%$."
+                ],
+                "conclusion": "La commune a perdu 25 % de ses terres agricoles : un quart de ses champs ne produit plus de nourriture."
+              }
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Les inégalités de prix et de services",
+            "contenu": [
+              "Les paysans vendent souvent leurs produits à des **prix bas** à des intermédiaires, alors que ces produits sont revendus plus cher en ville. Ils achètent au contraire des produits fabriqués, comme les engrais, les outils ou les médicaments, à des prix élevés. Cet écart décourage les producteurs.",
+              "Les **services** sont très inégaux : un village peut être à plusieurs kilomètres du centre de santé et de l’école secondaire, sans électricité ni route goudronnée, alors que la ville dispose de tout. Cette inégalité nourrit le sentiment d’abandon et le départ des jeunes."
+            ],
+            "attention": "Méthode et pièges fréquents : ne dites pas que la ville ne dépend pas de la campagne, ni l’inverse : les deux se complètent. Ne confondez pas exode rural (départ des campagnes vers les villes) et étalement urbain (extension de la ville sur la campagne). Pour parler d’un déséquilibre, donnez toujours la cause, la conséquence et un exemple (Pikine, les Niayes, un village isolé). Équilibrez toujours avantages et inconvénients."
+          }
+        ]
+      },
+      {
+        "titre": "Vers un développement solidaire",
+        "introduction": [
+          "Pour que villes et campagnes avancent ensemble, il faut réduire l’écart de services et de revenus entre elles."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Désenclaver et équiper les campagnes",
+            "contenu": [
+              "La première action est de **désenclaver** les campagnes par des **pistes de production** et des routes goudronnées, qui permettent d’évacuer les récoltes vers les marchés sans les perdre. Il faut aussi doter les villages d’**eau potable**, d’**électricité** (réseau, solaire), de **postes de santé**, d’écoles et de collèges. Des programmes comme le PUDC et les forages ruraux améliorent déjà la vie de nombreux villages.",
+              "Les marchés ruraux, les magasins de stockage et les groupements de producteurs aident les paysans à mieux vendre leurs récoltes et à obtenir de meilleurs prix."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Transformer sur place et organiser la ville",
+            "contenu": [
+              "Installer des **unités de transformation** dans les zones rurales (décortiqueuses de riz, huileries, laiteries, séchoirs à mangues, conserveries) crée des emplois locaux et augmente le revenu des paysans. Le développement des **villes moyennes** comme Kaffrine, Tambacounda, Kolda et Matam permet aux campagnes de trouver près de chez elles des services et des marchés, sans passer par Dakar.",
+              "Dans les villes, il faut **protéger les terres agricoles** proches des agglomérations, par exemple les Niayes, planifier les lotissements et maîtriser l’étalement. En construisant ensemble des routes, des marchés et des services, villes et campagnes deviennent des partenaires solidaires."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Définir les mots",
+        "enonce": "Définissez milieu rural, milieu urbain et étalement urbain.",
+        "corrige_etapes": [
+          "Le milieu rural est la campagne, où dominent l’agriculture, l’élevage et la pêche.",
+          "Le milieu urbain est la ville, où dominent le commerce, les services et l’industrie.",
+          "L’étalement urbain est l’extension de la ville sur les terrains voisins, souvent agricoles."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Classer les échanges",
+        "enonce": "Classez : mil, hôpital, arachide, ciment, université, lait. Dites si ces éléments vont de la campagne vers la ville ou l’inverse.",
+        "corrige_etapes": [
+          "De la campagne vers la ville : le mil, l’arachide et le lait.",
+          "De la ville vers la campagne : le ciment, l’hôpital et l’université (services et produits).",
+          "Ces échanges montrent que les deux milieux se complètent."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calculer une perte",
+        "enonce": "Une commune avait 800 hectares de champs. Elle en a perdu 200 à cause de lotissements. Calculez le pourcentage perdu.",
+        "corrige_etapes": [
+          "On divise : $\\dfrac{200}{800} = 0{,}25$.",
+          "Soit $0{,}25 \\times 100 = 25\\,\\%$.",
+          "La commune a perdu un quart de ses terres agricoles."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Les effets de l’exode rural",
+        "enonce": "Expliquez les effets de l’exode rural sur les villages et sur les villes.",
+        "corrige_etapes": [
+          "Les villages perdent des bras valides et vieillissent, les champs sont moins cultivés.",
+          "Les familles restantes dépendent parfois de l’argent envoyé par les migrants.",
+          "Les villes grandissent trop vite et manquent de logements, d’eau et d’emplois."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Les solutions",
+        "enonce": "Proposez trois actions pour rapprocher les villes et les campagnes.",
+        "corrige_etapes": [
+          "Construire des pistes de production et des routes pour évacuer les récoltes.",
+          "Installer des unités de transformation et des services (eau, électricité, santé) dans les villages.",
+          "Protéger les terres agricoles autour des villes et développer les villes moyennes."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Villes et campagnes",
+        "enonce": "Sujet : montrez que les villes et les campagnes du Sénégal sont complémentaires, puis présentez les déséquilibres et les solutions.",
+        "corrige_etapes": [
+          "Introduction : villes et campagnes échangent chaque jour des produits, des personnes et de l’argent.",
+          "Première partie : la campagne fournit nourriture, matières premières et main-d’œuvre ; la ville fournit produits fabriqués, services et débouchés.",
+          "Deuxième partie : exode rural, étalement urbain sur les Niayes, prix bas pour les paysans et inégalités de services créent des déséquilibres.",
+          "Troisième partie : pistes de production, services de base, transformation locale, villes moyennes et protection des terres agricoles.",
+          "Conclusion : un développement solidaire profite à la ville comme à la campagne."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Que fournit la campagne à la ville ?",
+        "options": [
+          "Des aliments et des matières premières",
+          "Des universités",
+          "Des banques",
+          "Des ministères"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mil, légumes, arachide."
+      },
+      {
+        "question": "Que fournit la ville à la campagne ?",
+        "options": [
+          "Des produits fabriqués et des services",
+          "Du mil",
+          "Du bétail",
+          "Des légumes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Outils, hôpitaux, lycées."
+      },
+      {
+        "question": "Qu’est-ce que l’exode rural ?",
+        "options": [
+          "Le départ des campagnes vers les villes",
+          "La construction d’une usine",
+          "Un voyage touristique",
+          "Une récolte"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les jeunes quittent le village."
+      },
+      {
+        "question": "Qu’est-ce que l’étalement urbain ?",
+        "options": [
+          "L’extension de la ville sur la campagne",
+          "Le retour au village",
+          "Une récolte",
+          "Une migration saisonnière"
+        ],
+        "correctIndex": 0,
+        "explanation": "Lotissements sur les champs."
+      },
+      {
+        "question": "Quelle zone fournit les légumes à Dakar ?",
+        "options": [
+          "Les Niayes",
+          "Le Ferlo",
+          "Kédougou",
+          "Podor"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elles sont menacées par l’urbanisation."
+      },
+      {
+        "question": "À quoi sert une piste de production ?",
+        "options": [
+          "À évacuer les récoltes",
+          "À faire du tourisme",
+          "À pêcher",
+          "À couper des arbres"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle relie champs et marchés."
+      },
+      {
+        "question": "Quel est un déséquilibre fréquent ?",
+        "options": [
+          "Des services concentrés en ville",
+          "Des services partout pareils",
+          "Pas de marchés",
+          "Pas de villes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Écoles et hôpitaux surtout en ville."
+      },
+      {
+        "question": "Que fait un migrant pour sa famille restée au village ?",
+        "options": [
+          "Il envoie de l’argent",
+          "Il ferme la maison",
+          "Il vend le village",
+          "Il coupe le téléphone"
+        ],
+        "correctIndex": 0,
+        "explanation": "Transferts d’argent."
+      },
+      {
+        "question": "Quelle solution crée des emplois ruraux ?",
+        "options": [
+          "La transformation sur place",
+          "La fermeture des marchés",
+          "Le départ de tous les jeunes",
+          "L’arrêt de l’agriculture"
+        ],
+        "correctIndex": 0,
+        "explanation": "Décortiqueuses, laiteries."
+      },
+      {
+        "question": "Quelles villes aident à désengorger Dakar ?",
+        "options": [
+          "Les villes moyennes comme Kaolack et Tambacounda",
+          "Aucune",
+          "Seulement Gorée",
+          "Seulement Saly"
+        ],
+        "correctIndex": 0,
+        "explanation": "Relais régionaux."
+      },
+      {
+        "question": "Pourquoi protéger les terres autour des villes ?",
+        "options": [
+          "Pour garder une production alimentaire proche",
+          "Pour supprimer les routes",
+          "Pour fermer les marchés",
+          "Pour arrêter la pluie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elles nourrissent la population."
+      }
+    ],
+    "fiche_memo": [
+      "Complémentarité : la campagne nourrit la ville, la ville équipe la campagne.",
+      "Flux : vivres, matières premières, main-d’œuvre, produits fabriqués, services, argent.",
+      "Déséquilibres : exode rural, étalement urbain, prix bas, services inégaux.",
+      "Solutions : pistes de production, eau, électricité, santé, écoles dans les villages.",
+      "Transformation locale et villes moyennes créent des emplois près des paysans.",
+      "Protéger les terres agricoles périurbaines, comme les Niayes."
+    ],
+    "lexique": [
+      {
+        "terme": "Milieu rural",
+        "definition": "Campagne où dominent les activités agricoles."
+      },
+      {
+        "terme": "Milieu urbain",
+        "definition": "Ville où dominent commerce, services et industrie."
+      },
+      {
+        "terme": "Complémentarité",
+        "definition": "Fait de se compléter en apportant ce que l’autre n’a pas."
+      },
+      {
+        "terme": "Exode rural",
+        "definition": "Départ des campagnes vers les villes."
+      },
+      {
+        "terme": "Étalement urbain",
+        "definition": "Extension de la ville sur les terrains voisins."
+      },
+      {
+        "terme": "Piste de production",
+        "definition": "Route rurale pour évacuer les récoltes."
+      },
+      {
+        "terme": "Transformation locale",
+        "definition": "Fabrication de produits finis près des lieux de production."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Mot",
+        "front": "Que signifie complémentarité ?",
+        "back": "Chaque milieu apporte à l’autre ce qui lui manque."
+      },
+      {
+        "tag": "Flux",
+        "front": "Que fournit la campagne à la ville ?",
+        "back": "Nourriture, matières premières et main-d’œuvre."
+      },
+      {
+        "tag": "Flux",
+        "front": "Que fournit la ville à la campagne ?",
+        "back": "Produits fabriqués, services et débouchés."
+      },
+      {
+        "tag": "Problème",
+        "front": "Qu’est-ce que l’étalement urbain ?",
+        "back": "L’extension de la ville sur les terres agricoles."
+      },
+      {
+        "tag": "Exemple",
+        "front": "Quelle zone est menacée près de Dakar ?",
+        "back": "Les Niayes."
+      },
+      {
+        "tag": "Solution",
+        "front": "Citez une solution.",
+        "back": "Pistes de production ou transformation locale."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 4 : Synthèse et enjeux du développement",
+    "resume_court": "Montrer que les villes et les campagnes du Sénégal sont complémentaires, présenter les flux de produits, de personnes, d’argent et de services entre les deux milieux, identifier les déséquilibres (exode rural, étalement urbain, prix) et proposer des actions pour un développement solidaire.",
+    "schemas": [
+      {
+        "id": "5e-geo-22-echanges-villes-campagnes",
+        "titre": "Schéma : relations entre villes et campagnes",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des échanges entre villes et campagnes : produits alimentaires, matières premières et main-d’œuvre vers la ville ; produits manufacturés, services et argent vers la campagne\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Villes et campagnes : des échanges complémentaires</text>\n  <rect x=\"20\" y=\"55\" width=\"250\" height=\"140\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"145\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Campagne</text><text x=\"145\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">mil, riz, légumes, lait</text><text x=\"145\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">arachide, coton, bétail</text><text x=\"145\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">main-d’œuvre jeune</text><text x=\"145\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">peu de services</text>\n  <rect x=\"450\" y=\"55\" width=\"250\" height=\"140\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"575\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Ville</text><text x=\"575\" y=\"104\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">marchés et usines</text><text x=\"575\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">écoles, hôpitaux, banques</text><text x=\"575\" y=\"144\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">produits fabriqués</text><text x=\"575\" y=\"168\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">emplois et transferts</text>\n  <line x1=\"275\" y1=\"95\" x2=\"431\" y2=\"95\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"431,87 445,95 431,103\" fill=\"#0F172A\"/>\n  <line x1=\"445\" y1=\"150\" x2=\"289\" y2=\"150\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"289,142 275,150 289,158\" fill=\"#0F172A\"/>\n  <text x=\"360\" y=\"85\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">vivres</text><text x=\"360\" y=\"172\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">biens, services</text>\n  <text x=\"360\" y=\"235\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Exode rural et étalement urbain créent des déséquilibres</text>\n  <text x=\"360\" y=\"258\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Routes, transformation locale et services de base rapprochent</text><text x=\"360\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">les deux milieux</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "La campagne envoie à la ville nourriture, matières premières et main-d’œuvre."
+          },
+          {
+            "num": 2,
+            "label": "La ville envoie à la campagne produits fabriqués, services et argent des migrants."
+          },
+          {
+            "num": 3,
+            "label": "Exode rural, étalement urbain et écarts de prix créent des déséquilibres à corriger."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-geo-23-disparites-regionales",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 23,
+    "titre_chapitre": "Les disparités régionales",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Définir disparité régionale.",
+      "Mesurer les contrastes entre l’ouest et l’intérieur.",
+      "Expliquer les causes des inégalités.",
+      "Présenter les politiques d’aménagement du territoire."
+    ],
+    "prerequis": [
+      "Connaître la répartition de la population.",
+      "Connaître les villes et les réseaux de transport."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quelle région concentre le plus d’emplois ?",
+        "options": [
+          "Dakar",
+          "Kédougou",
+          "Matam",
+          "Sédhiou"
+        ],
+        "correctIndex": 0,
+        "explanation": "La capitale attire."
+      },
+      {
+        "question": "Que signifie enclavé ?",
+        "options": [
+          "Difficile d’accès",
+          "Très riche",
+          "Très peuplé",
+          "Situé sur la côte"
+        ],
+        "correctIndex": 0,
+        "explanation": "Éloigné des routes et des marchés."
+      },
+      {
+        "question": "Quelle région est dans l’extrême sud-est ?",
+        "options": [
+          "Kédougou",
+          "Louga",
+          "Thiès",
+          "Saint-Louis"
+        ],
+        "correctIndex": 0,
+        "explanation": "Aux frontières de la Guinée et du Mali."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Constat : un fort contraste entre l’ouest et l’intérieur",
+        "introduction": [
+          "Une **disparité régionale** est une inégalité de richesse, d’équipements ou de population entre des régions d’un même pays. Le Sénégal est divisé en 14 régions, et leur niveau de développement est très inégal."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Une façade ouest privilégiée",
+            "contenu": [
+              "La **façade atlantique**, de Dakar à Thiès et Mbour, concentre la majorité des emplois formels, des usines, des banques, des universités, des hôpitaux spécialisés, des routes goudronnées et du réseau électrique. Elle abrite le port, l’aéroport et le siège de l’administration. Les revenus y sont plus élevés et la densité de population très forte : Dakar compte plusieurs milliers d’habitants par kilomètre carré.",
+              "Le **Bassin arachidier** (Diourbel, Kaolack, Fatick) et la région de Saint-Louis forment une deuxième couronne moins bien équipée mais mieux reliée que l’est. Des villes comme Touba ou Kaolack y jouent un rôle de relais."
+            ]
+          },
+          {
+            "numero": "1.2",
+            "titre": "Un intérieur et des périphéries moins équipés",
+            "contenu": [
+              "À l’inverse, plusieurs régions de l’est et du sud, comme **Kédougou, Tambacounda, Matam, Kaffrine, Sédhiou et Kolda**, connaissent un taux de pauvreté plus élevé, moins d’écoles secondaires, moins de médecins, moins de routes bitumées et moins d’électricité. La densité de population y est faible. Certaines zones, comme les îles du Saloum, le Ferlo ou les villages du Sénégal oriental, sont éloignées de tout service de santé.",
+              "Ces régions possèdent pourtant de grandes richesses : l’or de Kédougou, les terres irrigables de Matam et du fleuve, le bétail du Ferlo, les forêts de Casamance et le tourisme de nature. Ce sont leurs équipements, et non leurs ressources, qui manquent."
+            ],
+            "tableau": {
+              "titre": "Comparer deux ensembles de régions",
+              "headers": [
+                "Critère",
+                "Façade ouest (Dakar, Thiès)",
+                "Régions de l’est et du sud"
+              ],
+              "rows": [
+                [
+                  "Emplois formels",
+                  "Nombreux",
+                  "Rares"
+                ],
+                [
+                  "Routes et électricité",
+                  "Bien desservies",
+                  "Plus limitées"
+                ],
+                [
+                  "Écoles et hôpitaux",
+                  "Universités, hôpitaux spécialisés",
+                  "Peu d’établissements, éloignés"
+                ],
+                [
+                  "Densité",
+                  "Très élevée",
+                  "Faible"
+                ],
+                [
+                  "Pauvreté",
+                  "Plus faible",
+                  "Plus forte"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "5e-geo-23-disparites"
+        ]
+      },
+      {
+        "titre": "Causes historiques et géographiques",
+        "introduction": [
+          "Ces écarts ne sont pas le fruit du hasard : ils ont plusieurs origines qui se cumulent depuis plus d’un siècle."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "L’héritage historique",
+            "contenu": [
+              "À l’époque coloniale, l’administration a construit les routes, le chemin de fer et le port là où l’on pouvait cultiver et exporter l’arachide : le long de la ligne Dakar-Saint-Louis et dans le Bassin arachidier. Dakar est devenue la capitale de l’Afrique-Occidentale française, ce qui y a concentré l’administration, les banques et les écoles. Les régions de l’est et du sud, jugées peu rentables, ont reçu peu d’investissements.",
+              "Après l’indépendance en 1960, l’attraction de Dakar s’est renforcée : les jeunes ont migré vers la capitale, qui a gagné encore plus d’emplois et d’équipements, ce qui a creusé les écarts.",
+              "Aujourd’hui encore, un élève de Kédougou ou de Matam qui veut suivre une formation supérieure rare doit souvent partir étudier à Dakar, à Saint-Louis ou à Thiès, loin de sa famille. Une femme enceinte d’un village isolé du Sénégal oriental peut devoir parcourir plusieurs dizaines de kilomètres pour atteindre un centre de santé équipé. Ces exemples montrent concrètement ce que signifie vivre loin des équipements."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Comparer deux densités",
+                "enonce": "Une région compte 4 500 000 habitants sur 550 km² et une autre 330 000 habitants sur 16 000 km². Calculez la densité de chacune.",
+                "etapes": [
+                  "Première région : $\\dfrac{4\\,500\\,000}{550} \\approx 8\\,182$ habitants par km².",
+                  "Seconde région : $\\dfrac{330\\,000}{16\\,000} \\approx 21$ habitants par km²."
+                ],
+                "conclusion": "La première est environ 390 fois plus dense que la seconde : les contrastes de peuplement sont énormes."
+              }
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Les contraintes naturelles et l’enclavement",
+            "contenu": [
+              "Certaines régions subissent des contraintes naturelles : la **sécheresse** et les sols pauvres du Ferlo, les crues du fleuve à Matam, les terrains accidentés du Sénégal oriental, les eaux salées du Saloum et de la Basse-Casamance. L’**enclavement** aggrave la situation : la Casamance a longtemps été séparée du reste du pays par la Gambie, Kédougou est à plus de 700 km de Dakar, et beaucoup de villages sont isolés pendant l’hivernage.",
+              "Dans la région de Casamance, un conflit armé a freiné pendant des années l’investissement et l’activité économique, même si la situation s’est améliorée."
+            ],
+            "attention": "Méthode et pièges fréquents : ne dites pas que les régions de l’est sont pauvres en ressources : elles ont de grandes richesses mais manquent d’équipements. Ne confondez pas disparité (inégalité) et exode (déplacement) : l’exode est une conséquence des disparités. Pour expliquer un écart, donnez toujours une cause historique, une cause naturelle et une cause humaine. Citez des régions précises : Dakar, Thiès, Kédougou, Matam."
+          }
+        ]
+      },
+      {
+        "titre": "Corriger les déséquilibres",
+        "introduction": [
+          "L’**aménagement du territoire** est l’ensemble des actions de l’État pour répartir plus équitablement la population, les activités et les équipements sur tout le pays."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Les politiques de rééquilibrage",
+            "contenu": [
+              "L’État crée de nouveaux **pôles régionaux** : universités à Saint-Louis, Thiès, Bambey, Ziguinchor, Kaolack et Kédougou, hôpitaux régionaux, lycées techniques, ports secs. Il réalise des **routes et des ponts** pour désenclaver les régions, comme le pont de Sénégambie, l’autoroute vers Touba et la route de Kédougou. Le **PUDC** (Programme d’urgence de développement communautaire) installe des pistes rurales, des forages, des unités de transformation et des équipements solaires dans les villages. L’**électrification rurale** étend le réseau.",
+              "L’État soutient aussi l’**agriculture irriguée** dans la vallée du fleuve, la valorisation des mines à Kédougou, le tourisme de nature en Casamance et au Saloum, et la décentralisation, qui donne plus de moyens aux communes."
+            ]
+          },
+          {
+            "numero": "3.2",
+            "titre": "Valoriser les atouts de chaque région",
+            "contenu": [
+              "Réduire les disparités ne veut pas dire que toutes les régions doivent se ressembler : chacune doit développer son atout. Kédougou et Tambacounda peuvent profiter de l’or et du coton, Matam de ses terres irrigables, Louga et le Ferlo de l’élevage, la Casamance de ses fruits, de son riz et de son tourisme, le Saloum de la pêche et de l’écotourisme.",
+              "Quand chaque région dispose d’écoles, de soins, de routes et d’emplois locaux, les jeunes restent plus facilement dans leur région d’origine, et les pressions sur Dakar diminuent.",
+              "On parle alors de développement **équilibré** : les richesses créées sont mieux partagées, les jeunes ne sont plus obligés de partir pour réussir, et l’unité du pays est renforcée. Le dernier recensement et les enquêtes sur la pauvreté permettent de suivre ces progrès région par région, afin de mieux cibler les actions de l’État et de ses partenaires."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Définir les mots",
+        "enonce": "Définissez disparité régionale, enclavement et aménagement du territoire.",
+        "corrige_etapes": [
+          "Une disparité régionale est une inégalité de richesse ou d’équipements entre régions.",
+          "L’enclavement est la difficulté d’accès d’une région éloignée des routes et des marchés.",
+          "L’aménagement du territoire est l’ensemble des actions qui répartissent mieux hommes, activités et équipements."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Comparer deux régions",
+        "enonce": "Comparez Dakar et Kédougou sur trois critères.",
+        "corrige_etapes": [
+          "Emplois et usines : nombreux à Dakar, rares à Kédougou.",
+          "Services : universités et hôpitaux spécialisés à Dakar, peu d’établissements à Kédougou.",
+          "Densité : très forte à Dakar, très faible à Kédougou."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calculer une densité",
+        "enonce": "Une région de 20 000 km² compte 400 000 habitants. Calculez sa densité.",
+        "corrige_etapes": [
+          "Densité = population divisée par superficie : $\\dfrac{400\\,000}{20\\,000} = 20$.",
+          "La densité est de 20 habitants par km².",
+          "C’est très faible comparé aux milliers d’habitants par km² de Dakar."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Les causes des écarts",
+        "enonce": "Expliquez pourquoi Dakar est mieux équipée que l’est du pays.",
+        "corrige_etapes": [
+          "L’histoire coloniale a placé le port, la capitale et les routes à l’ouest.",
+          "Après 1960, l’attraction de Dakar a renforcé les écarts avec l’exode rural.",
+          "L’éloignement et l’enclavement de l’est ont freiné les investissements."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Les solutions",
+        "enonce": "Citez trois actions de l’État pour réduire les disparités régionales.",
+        "corrige_etapes": [
+          "Créer des universités et des hôpitaux régionaux.",
+          "Construire des routes, des ponts et électrifier les villages.",
+          "Lancer le PUDC et développer l’agriculture irriguée, les mines et le tourisme locaux."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Les disparités régionales",
+        "enonce": "Sujet : montrez que le territoire sénégalais est marqué par des disparités régionales, expliquez-les et présentez les remèdes.",
+        "corrige_etapes": [
+          "Introduction : le Sénégal compte 14 régions inégalement développées.",
+          "Première partie : la façade ouest (Dakar, Thiès) concentre emplois, usines, universités et routes alors que Kédougou, Matam, Tambacounda et Sédhiou sont moins équipées.",
+          "Deuxième partie : l’histoire coloniale, l’attraction de Dakar, la sécheresse et l’enclavement expliquent ces écarts.",
+          "Troisième partie : universités régionales, routes, PUDC, électrification rurale et valorisation des atouts de chaque région les réduisent.",
+          "Conclusion : un aménagement équilibré permettra à chaque région de profiter du développement."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Qu’est-ce qu’une disparité régionale ?",
+        "options": [
+          "Une inégalité entre régions",
+          "Une région sans habitants",
+          "Un fleuve",
+          "Une route"
+        ],
+        "correctIndex": 0,
+        "explanation": "Écart de richesse et d’équipements."
+      },
+      {
+        "question": "Combien de régions compte le Sénégal ?",
+        "options": [
+          "14",
+          "3",
+          "40",
+          "100"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dakar, Thiès, Kédougou, etc."
+      },
+      {
+        "question": "Quelle façade est la plus équipée ?",
+        "options": [
+          "La façade ouest",
+          "Le sud-est",
+          "Le Ferlo",
+          "Le fleuve"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dakar-Thiès."
+      },
+      {
+        "question": "Quelle région est très éloignée de Dakar ?",
+        "options": [
+          "Kédougou",
+          "Thiès",
+          "Rufisque",
+          "Pikine"
+        ],
+        "correctIndex": 0,
+        "explanation": "À plus de 700 km."
+      },
+      {
+        "question": "Que signifie enclavement ?",
+        "options": [
+          "Difficulté d’accès",
+          "Richesse",
+          "Grande ville",
+          "Port"
+        ],
+        "correctIndex": 0,
+        "explanation": "Isolement."
+      },
+      {
+        "question": "Quel programme équipe les villages ?",
+        "options": [
+          "Le PUDC",
+          "Le TER",
+          "Le Magal",
+          "Le BRT"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pistes, forages, électricité."
+      },
+      {
+        "question": "Quelle cause a favorisé Dakar ?",
+        "options": [
+          "Le choix colonial de la capitale",
+          "La neige",
+          "Les volcans",
+          "Les glaciers"
+        ],
+        "correctIndex": 0,
+        "explanation": "Capitale de l’AOF."
+      },
+      {
+        "question": "Quel ouvrage a désenclavé la Casamance ?",
+        "options": [
+          "Le pont de Sénégambie",
+          "Le barrage de Diama",
+          "Le TER",
+          "Le port de Dakar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il traverse la Gambie."
+      },
+      {
+        "question": "Que créent les universités régionales ?",
+        "options": [
+          "Des pôles de formation hors de Dakar",
+          "Des usines de sucre",
+          "Des plages",
+          "Des mines"
+        ],
+        "correctIndex": 0,
+        "explanation": "Saint-Louis, Ziguinchor, Kaolack."
+      },
+      {
+        "question": "Que manque-t-il surtout aux régions de l’est ?",
+        "options": [
+          "Des équipements",
+          "Des ressources naturelles",
+          "Du soleil",
+          "D’habitants"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elles ont des richesses."
+      },
+      {
+        "question": "Quel est le but de l’aménagement du territoire ?",
+        "options": [
+          "Mieux répartir population et activités",
+          "Concentrer tout à Dakar",
+          "Fermer des régions",
+          "Supprimer les routes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Équilibre entre régions."
+      }
+    ],
+    "fiche_memo": [
+      "Disparité régionale : inégalité de richesse et d’équipements entre régions.",
+      "Façade ouest (Dakar, Thiès) très équipée ; est et sud moins équipés.",
+      "Causes : héritage colonial, attraction de Dakar, sécheresse, enclavement.",
+      "Régions moins équipées : Kédougou, Tambacounda, Matam, Kaffrine, Sédhiou, Kolda.",
+      "Solutions : universités régionales, routes, PUDC, électrification rurale.",
+      "Chaque région doit valoriser son atout : or, élevage, irrigation, tourisme, pêche."
+    ],
+    "lexique": [
+      {
+        "terme": "Disparité",
+        "definition": "Écart ou inégalité entre deux ensembles."
+      },
+      {
+        "terme": "Aménagement du territoire",
+        "definition": "Actions de l’État pour mieux répartir hommes et équipements."
+      },
+      {
+        "terme": "Enclavement",
+        "definition": "Difficulté d’accès d’une région éloignée."
+      },
+      {
+        "terme": "Densité",
+        "definition": "Nombre d’habitants par kilomètre carré."
+      },
+      {
+        "terme": "PUDC",
+        "definition": "Programme d’urgence de développement communautaire."
+      },
+      {
+        "terme": "Pôle régional",
+        "definition": "Ville ou ensemble d’équipements qui anime une région."
+      },
+      {
+        "terme": "Électrification rurale",
+        "definition": "Extension de l’électricité aux villages."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Mot",
+        "front": "Qu’est-ce qu’une disparité régionale ?",
+        "back": "Une inégalité de richesse ou d’équipements entre régions."
+      },
+      {
+        "tag": "Zone",
+        "front": "Quelle façade est la mieux équipée ?",
+        "back": "La façade ouest autour de Dakar et Thiès."
+      },
+      {
+        "tag": "Cause",
+        "front": "Citez une cause historique.",
+        "back": "Le choix colonial de Dakar comme capitale."
+      },
+      {
+        "tag": "Programme",
+        "front": "Que fait le PUDC ?",
+        "back": "Il équipe les villages en pistes, forages et énergie."
+      },
+      {
+        "tag": "Calcul",
+        "front": "Comment calcule-t-on la densité ?",
+        "back": "Population divisée par superficie."
+      },
+      {
+        "tag": "Solution",
+        "front": "Citez une solution.",
+        "back": "Créer des universités et routes régionales."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 4 : Synthèse et enjeux du développement",
+    "resume_court": "Identifier les contrastes entre la façade ouest (Dakar, Thiès) et les régions intérieures ou périphériques (Matam, Kédougou, Tambacounda, Kaffrine, Sédhiou, Kolda), expliquer leurs causes historiques, climatiques et géographiques et présenter les politiques d’aménagement du territoire.",
+    "schemas": [
+      {
+        "id": "5e-geo-23-disparites",
+        "titre": "Schéma : les disparités régionales du Sénégal",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des disparités régionales du Sénégal : une façade ouest très équipée autour de Dakar et Thiès et des régions intérieures et périphériques moins équipées, avec les moyens de rééquilibrer\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Des régions inégalement équipées</text>\n  <rect x=\"20\" y=\"42\" width=\"330\" height=\"130\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"185\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Façade ouest : Dakar – Thiès</text><text x=\"185\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">port, aéroport, universités</text><text x=\"185\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">usines et emplois formels</text><text x=\"185\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">hôpitaux spécialisés, routes</text><text x=\"185\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">forte densité de population</text>\n  <rect x=\"370\" y=\"42\" width=\"330\" height=\"130\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"535\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Intérieur et périphéries</text><text x=\"535\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Matam, Kédougou, Tambacounda</text><text x=\"535\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Kaffrine, Sédhiou, Kolda</text><text x=\"535\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">éloignement, pauvreté plus forte</text><text x=\"535\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">faible densité, peu de services</text>\n  <rect x=\"20\" y=\"190\" width=\"680\" height=\"46\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Remèdes : universités régionales, routes, électrification rurale, PUDC</text><text x=\"360\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Aménager le territoire pour répartir hommes, activités et équipements</text>\n  <text x=\"360\" y=\"275\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Les inégalités viennent de l’histoire, du climat et de l’éloignement</text>\n  <text x=\"360\" y=\"298\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Chaque région a des atouts à valoriser</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "La façade ouest concentre emplois, universités, hôpitaux et routes."
+          },
+          {
+            "num": 2,
+            "label": "Les régions de l’est et du sud sont plus éloignées, moins équipées et plus pauvres."
+          },
+          {
+            "num": 3,
+            "label": "L’aménagement du territoire cherche à répartir équipements et activités sur tout le pays."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-geo-24-regionalisation-developpement",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 24,
+    "titre_chapitre": "Régionalisation et développement communautaire",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Définir décentralisation et collectivité territoriale.",
+      "Présenter les étapes de la décentralisation.",
+      "Citer les compétences des communes et des départements.",
+      "Expliquer le rôle du développement communautaire."
+    ],
+    "prerequis": [
+      "Connaître les régions et les villes du Sénégal.",
+      "Connaître les disparités régionales."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Qui dirige une commune ?",
+        "options": [
+          "Le maire",
+          "Le pêcheur",
+          "Le douanier",
+          "Le pilote"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il est élu par le conseil municipal."
+      },
+      {
+        "question": "Qu’est-ce qu’une élection locale ?",
+        "options": [
+          "Un vote pour choisir les élus de sa commune",
+          "Un vote à l’étranger",
+          "Un match",
+          "Un concours"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les habitants choisissent leurs élus."
+      },
+      {
+        "question": "Que fait un GIE ?",
+        "options": [
+          "Il regroupe des personnes pour une activité économique",
+          "Il fabrique des routes",
+          "Il gère un aéroport",
+          "Il garde les frontières"
+        ],
+        "correctIndex": 0,
+        "explanation": "Groupement d’intérêt économique."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "De la régionalisation à l’Acte III de la décentralisation",
+        "introduction": [
+          "Dans un pays, l’État ne peut pas décider seul de tout ce qui concerne chaque village. La **décentralisation** est le transfert de certaines compétences et de moyens de l’État à des **collectivités territoriales** (communes, départements) dirigées par des élus locaux."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Les grandes étapes",
+            "contenu": [
+              "Dès la période coloniale, des **communes** comme Saint-Louis, Gorée, Rufisque et Dakar, appelées les Quatre Communes, ont eu des élus. Après l’indépendance, une loi de **1972** a créé les communautés rurales pour gérer les affaires des villages. En **1996**, la **régionalisation** a fait des régions des collectivités territoriales et a transféré neuf domaines de compétences : éducation, santé, urbanisme, environnement, culture, jeunesse, sport, planification et domaines.",
+              "En **2013**, l’**Acte III de la décentralisation** a généralisé les **communes** sur tout le territoire (urbaines et rurales) et érigé les **départements** en collectivités territoriales, avec un Conseil départemental élu. Les anciennes communautés rurales sont devenues des communes. Le pays compte aujourd’hui plus de 550 communes et 46 départements.",
+              "Avec cette réforme, les régions ne sont plus des collectivités territoriales mais des circonscriptions administratives où l’État est représenté par le gouverneur, tandis que les communes et les départements sont dirigés par des élus."
+            ],
+            "tableau": {
+              "titre": "Les étapes de la décentralisation",
+              "headers": [
+                "Date",
+                "Réforme",
+                "Effet principal"
+              ],
+              "rows": [
+                [
+                  "XIXe siècle",
+                  "Les Quatre Communes",
+                  "Premiers élus locaux (Saint-Louis, Gorée, Rufisque, Dakar)"
+                ],
+                [
+                  "1972",
+                  "Communautés rurales",
+                  "Gestion locale des villages"
+                ],
+                [
+                  "1996",
+                  "Régionalisation",
+                  "Région devenue collectivité, transfert de compétences"
+                ],
+                [
+                  "2013",
+                  "Acte III",
+                  "Communes partout, départements collectivités"
+                ]
+              ]
+            }
+          }
+        ],
+        "schema_ids": [
+          "5e-geo-24-decentralisation"
+        ]
+      },
+      {
+        "titre": "Compétences et ressources des collectivités",
+        "introduction": [
+          "Une collectivité territoriale est une partie du territoire qui s’administre elle-même par des élus, avec un budget et des compétences propres."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Ce que font les communes et les départements",
+            "contenu": [
+              "Les collectivités reçoivent de l’État des compétences proches du quotidien : l’**état civil** (naissances, mariages, décès), la gestion des **écoles élémentaires** et parfois des collèges, les **postes de santé**, l’**assainissement** et la collecte des ordures, les **marchés**, les **routes communales**, l’eau et la culture. Le maire et le conseil municipal décident du budget, des marchés, de l’aménagement de la commune. Le conseil départemental coordonne des projets plus larges, comme des routes, des équipements sportifs et la planification.",
+              "Les habitants peuvent participer aux décisions : ils votent pour élire leurs conseillers, assistent aux réunions et signalent leurs besoins. Chaque commune élabore un **plan de développement communal** qui fixe ses priorités."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Les ressources des collectivités",
+            "contenu": [
+              "Pour agir, les collectivités disposent de **ressources propres** : impôts locaux, taxes sur les marchés, patentes, droits d’occupation, revenus de leurs biens. L’État leur verse des **dotations**, comme le Fonds de dotation de la décentralisation (FDD) et le Fonds d’équipement des collectivités territoriales (FECT), qui complètent leurs moyens.",
+              "Beaucoup de communes rurales ont peu de ressources. Elles dépendent des transferts de l’État et des partenaires, et parfois d’une diaspora généreuse. La **coopération décentralisée**, c’est-à-dire le jumelage avec des communes étrangères, apporte aussi des projets d’écoles ou de puits."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Calculer le budget par habitant",
+                "enonce": "Une commune de 25 000 habitants dispose d’un budget annuel de 150 000 000 FCFA. Quel budget y a-t-il par habitant ?",
+                "etapes": [
+                  "On divise le budget par la population : $\\dfrac{150\\,000\\,000}{25\\,000} = 6\\,000$."
+                ],
+                "conclusion": "La commune dispose de 6 000 FCFA par habitant et par an, une somme modeste pour construire des écoles, des puits et des routes."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Le développement communautaire et citoyen",
+        "introduction": [
+          "Le développement local ne dépend pas seulement des élus : il repose sur la mobilisation de tous les habitants."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Les acteurs du développement communautaire",
+            "contenu": [
+              "Le **développement communautaire** est l’action de la population d’une localité pour améliorer elle-même ses conditions de vie. Il s’appuie sur les **groupements de promotion féminine** (GPF), qui gèrent des moulins à mil, des jardins maraîchers ou des tontines, sur les **groupements d’intérêt économique** (GIE), sur les **associations sportives et culturelles** (ASC) de jeunes, sur les comités de quartier, les mutuelles de santé et les banques de céréales.",
+              "La **diaspora** joue aussi un rôle important : des émigrés de Matam, de Kolda ou de Podor financent des salles de classe, des postes de santé, des forages et des mosquées dans leur village d’origine. Des organisations non gouvernementales et des partenaires étrangers soutiennent ces initiatives."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confondez pas décentralisation (transfert de compétences à des collectivités élues) et déconcentration (l’État envoie ses représentants, comme le préfet, dans les régions). Ne dites pas que le maire est nommé : il est choisi par le conseil municipal élu. Pour illustrer le développement communautaire, donnez toujours un acteur précis (GPF, GIE, jeunes, diaspora) et une réalisation concrète (puits, école, reboisement)."
+          },
+          {
+            "numero": "3.2",
+            "titre": "Limites et conditions de réussite",
+            "contenu": [
+              "La décentralisation rencontre des difficultés : manque de ressources et de personnel formé dans les communes rurales, retard dans les transferts de l’État, risque de mauvaise gestion et faible participation des citoyens. Pour réussir, il faut former les élus et les agents, rendre les budgets publics et compréhensibles, associer les femmes et les jeunes aux décisions, et aider les communes à générer leurs propres revenus.",
+              "Un développement local réussi est celui où les élus, les habitants, les associations et l’État travaillent ensemble pour répondre aux besoins concrets de la population : école, santé, eau, route, emploi.",
+              "Par exemple, dans une commune rurale du Sine-Saloum, le maire peut décider avec les chefs de village et les femmes du groupement de construire un magasin de stockage pour les récoltes de mil, un puits avec un abreuvoir pour le bétail et un petit marché couvert. Chacun contribue selon ses moyens : la commune finance la dalle, la diaspora apporte le ciment et les villageois fournissent le travail."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Définir les mots",
+        "enonce": "Définissez décentralisation, collectivité territoriale et développement communautaire.",
+        "corrige_etapes": [
+          "La décentralisation est le transfert de compétences de l’État à des collectivités locales élues.",
+          "Une collectivité territoriale est une commune ou un département qui s’administre par des élus avec un budget propre.",
+          "Le développement communautaire est l’action des habitants pour améliorer eux-mêmes leur vie locale."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Classer les compétences",
+        "enonce": "Classez parmi les compétences d’une commune : état civil, défense nationale, écoles élémentaires, marchés, monnaie nationale.",
+        "corrige_etapes": [
+          "Compétences communales : l’état civil, les écoles élémentaires et les marchés.",
+          "Compétences de l’État : la défense nationale et la monnaie.",
+          "Les communes s’occupent de ce qui touche la vie quotidienne."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calculer un budget par habitant",
+        "enonce": "Une commune de 20 000 habitants a un budget de 120 000 000 FCFA. Calculez le budget par habitant.",
+        "corrige_etapes": [
+          "On divise : $\\dfrac{120\\,000\\,000}{20\\,000} = 6\\,000$.",
+          "Le budget est de 6 000 FCFA par habitant et par an.",
+          "C’est peu pour financer écoles, routes, santé et assainissement."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Les étapes de la décentralisation",
+        "enonce": "Présentez en quelques lignes les étapes de la décentralisation au Sénégal.",
+        "corrige_etapes": [
+          "Les Quatre Communes sont les premières à avoir des élus locaux.",
+          "En 1996, la régionalisation transfère neuf domaines de compétences.",
+          "En 2013, l’Acte III généralise les communes et fait des départements des collectivités territoriales."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Le rôle des habitants",
+        "enonce": "Montrez comment les habitants participent au développement de leur localité.",
+        "corrige_etapes": [
+          "Ils votent pour leurs conseillers et assistent aux réunions de la commune.",
+          "Groupements de femmes, GIE et associations de jeunes réalisent des projets.",
+          "La diaspora finance des écoles, des puits ou des postes de santé."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Décentralisation et développement local",
+        "enonce": "Sujet : présentez la décentralisation au Sénégal et le rôle du développement communautaire.",
+        "corrige_etapes": [
+          "Introduction : pour rapprocher la décision des citoyens, le Sénégal a décentralisé son administration.",
+          "Première partie : étapes de la régionalisation de 1996 à l’Acte III de 2013 avec communes et départements élus.",
+          "Deuxième partie : compétences locales (état civil, écoles, santé, marchés), ressources (impôts locaux et dotations de l’État).",
+          "Troisième partie : développement communautaire grâce aux GPF, GIE, associations de jeunes et diaspora, avec des limites de moyens.",
+          "Conclusion : un développement local réussi repose sur l’union des élus, des habitants et de l’État."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Que signifie décentraliser ?",
+        "options": [
+          "Transférer des compétences de l’État à des collectivités",
+          "Concentrer tout à Dakar",
+          "Fermer les communes",
+          "Supprimer les élections"
+        ],
+        "correctIndex": 0,
+        "explanation": "On rapproche les décisions des citoyens."
+      },
+      {
+        "question": "Quelle réforme date de 1996 ?",
+        "options": [
+          "La régionalisation",
+          "L’Acte III",
+          "L’indépendance",
+          "Le TER"
+        ],
+        "correctIndex": 0,
+        "explanation": "Neuf domaines transférés."
+      },
+      {
+        "question": "Quelle réforme date de 2013 ?",
+        "options": [
+          "L’Acte III",
+          "La régionalisation",
+          "Les Quatre Communes",
+          "Le PUDC"
+        ],
+        "correctIndex": 0,
+        "explanation": "Communes partout, départements collectivités."
+      },
+      {
+        "question": "Qui dirige une commune ?",
+        "options": [
+          "Le maire",
+          "Le préfet",
+          "Le gouverneur",
+          "Le ministre"
+        ],
+        "correctIndex": 0,
+        "explanation": "Élu par le conseil municipal."
+      },
+      {
+        "question": "Quelle compétence est communale ?",
+        "options": [
+          "L’état civil",
+          "La défense nationale",
+          "La monnaie",
+          "La diplomatie"
+        ],
+        "correctIndex": 0,
+        "explanation": "Naissances, mariages, décès."
+      },
+      {
+        "question": "Que sont les GPF ?",
+        "options": [
+          "Des groupements de promotion féminine",
+          "Des ports de pêche",
+          "Des usines",
+          "Des parcs nationaux"
+        ],
+        "correctIndex": 0,
+        "explanation": "Moulins, jardins, tontines."
+      },
+      {
+        "question": "Que finance souvent la diaspora ?",
+        "options": [
+          "Des écoles et des puits",
+          "Des volcans",
+          "Des glaciers",
+          "Des sous-marins"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dans le village d’origine."
+      },
+      {
+        "question": "Quelles ressources ont les collectivités ?",
+        "options": [
+          "Impôts locaux et dotations de l’État",
+          "Pétrole uniquement",
+          "Aucune",
+          "Dons des étrangers seulement"
+        ],
+        "correctIndex": 0,
+        "explanation": "FDD et FECT."
+      },
+      {
+        "question": "Que désigne la coopération décentralisée ?",
+        "options": [
+          "Le jumelage entre collectivités",
+          "Un impôt",
+          "Un marché",
+          "Une élection"
+        ],
+        "correctIndex": 0,
+        "explanation": "Projets d’écoles et de puits."
+      },
+      {
+        "question": "Quelle limite pèse sur les communes rurales ?",
+        "options": [
+          "Le manque de ressources",
+          "Le trop-plein d’argent",
+          "L’absence d’habitants",
+          "La neige"
+        ],
+        "correctIndex": 0,
+        "explanation": "Budgets faibles."
+      },
+      {
+        "question": "Que gère souvent un GIE ?",
+        "options": [
+          "Une activité économique commune",
+          "Une armée",
+          "Un aéroport",
+          "Une ambassade"
+        ],
+        "correctIndex": 0,
+        "explanation": "Groupement d’intérêt économique."
+      }
+    ],
+    "fiche_memo": [
+      "Décentralisation : transfert de compétences de l’État à des collectivités élues.",
+      "Étapes : Quatre Communes, 1972, régionalisation de 1996, Acte III de 2013.",
+      "Collectivités : communes et départements ; maire et conseil élus.",
+      "Compétences : état civil, écoles, santé de base, marchés, assainissement.",
+      "Ressources : impôts locaux, taxes, dotations de l’État.",
+      "Développement communautaire : GPF, GIE, associations de jeunes, diaspora."
+    ],
+    "lexique": [
+      {
+        "terme": "Décentralisation",
+        "definition": "Transfert de compétences de l’État aux collectivités locales."
+      },
+      {
+        "terme": "Collectivité territoriale",
+        "definition": "Commune ou département administré par des élus."
+      },
+      {
+        "terme": "Commune",
+        "definition": "Collectivité de base, dirigée par un maire."
+      },
+      {
+        "terme": "Département",
+        "definition": "Collectivité territoriale dirigée par un conseil départemental."
+      },
+      {
+        "terme": "GIE",
+        "definition": "Groupement d’intérêt économique."
+      },
+      {
+        "terme": "Développement communautaire",
+        "definition": "Action de la population pour améliorer ses conditions de vie."
+      },
+      {
+        "terme": "Plan de développement communal",
+        "definition": "Document fixant les priorités d’une commune."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Mot",
+        "front": "Que signifie décentraliser ?",
+        "back": "Donner des compétences aux collectivités locales."
+      },
+      {
+        "tag": "Date",
+        "front": "Quelle réforme date de 2013 ?",
+        "back": "L’Acte III de la décentralisation."
+      },
+      {
+        "tag": "Acteur",
+        "front": "Qui dirige une commune ?",
+        "back": "Le maire."
+      },
+      {
+        "tag": "Compétence",
+        "front": "Citez une compétence communale.",
+        "back": "L’état civil ou les écoles élémentaires."
+      },
+      {
+        "tag": "Ressource",
+        "front": "Citez une ressource locale.",
+        "back": "Les impôts locaux ou les dotations de l’État."
+      },
+      {
+        "tag": "Acteur",
+        "front": "Qui finance des projets au village ?",
+        "back": "La diaspora et les groupements."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 4 : Synthèse et enjeux du développement",
+    "resume_court": "Comprendre le principe de la décentralisation au Sénégal (régionalisation de 1996, Acte III de 2013), connaître les collectivités territoriales (communes et départements), leurs compétences et leurs ressources, et présenter le rôle des habitants, des groupements, des associations et de la diaspora dans le développement communautaire.",
+    "schemas": [
+      {
+        "id": "5e-geo-24-decentralisation",
+        "titre": "Schéma : décentralisation et développement communautaire",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la décentralisation au Sénégal : l’État transfère des compétences aux collectivités territoriales, départements et communes, qui travaillent avec les habitants, les groupements de femmes, les associations de jeunes et la diaspora\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Décentralisation et développement local</text>\n  <rect x=\"250\" y=\"40\" width=\"220\" height=\"62\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">État</text><text x=\"360\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">transfère compétences et moyens</text>\n  <rect x=\"100\" y=\"130\" width=\"220\" height=\"70\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"210\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Département</text><text x=\"210\" y=\"174\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Conseil départemental élu</text>\n  <rect x=\"400\" y=\"130\" width=\"220\" height=\"70\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"510\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Commune</text><text x=\"510\" y=\"174\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">maire et conseil municipal élus</text>\n  <rect x=\"20\" y=\"230\" width=\"210\" height=\"62\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"125\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Groupements de femmes</text><text x=\"125\" y=\"274\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">GPF, GIE</text>\n  <rect x=\"255\" y=\"230\" width=\"210\" height=\"62\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Associations de jeunes</text><text x=\"360\" y=\"274\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">ASC, comités de quartier</text>\n  <rect x=\"490\" y=\"230\" width=\"210\" height=\"62\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"595\" y=\"254\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\" font-weight=\"700\">Diaspora</text><text x=\"595\" y=\"274\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">écoles, puits, santé</text>\n  <text x=\"360\" y=\"318\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Décider près des citoyens et avec eux</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "L’État transfère des compétences et des moyens aux communes et aux départements."
+          },
+          {
+            "num": 2,
+            "label": "Les élus locaux décident avec les habitants des projets de leur collectivité."
+          },
+          {
+            "num": 3,
+            "label": "Groupements de femmes, associations de jeunes et diaspora participent au développement communautaire."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-geo-25-environnement-protection",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 25,
+    "titre_chapitre": "Les problèmes d’environnement et de protection de la nature",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Nommer et localiser les principaux problèmes d’environnement.",
+      "Distinguer causes naturelles et causes humaines.",
+      "Présenter les programmes de protection de la nature.",
+      "Proposer des gestes citoyens concrets."
+    ],
+    "prerequis": [
+      "Connaître les climats et la végétation du Sénégal.",
+      "Connaître les activités économiques (agriculture, pêche)."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Qu’est-ce que la désertification ?",
+        "options": [
+          "L’avancée du désert et la perte de végétation",
+          "La construction d’une ville",
+          "Une pêche abondante",
+          "Une fête religieuse"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le sol s’appauvrit et la végétation disparaît."
+      },
+      {
+        "question": "Quelle ville du nord est menacée par la mer ?",
+        "options": [
+          "Saint-Louis",
+          "Tambacounda",
+          "Kédougou",
+          "Matam"
+        ],
+        "correctIndex": 0,
+        "explanation": "La Langue de Barbarie est fragile."
+      },
+      {
+        "question": "Que protège une aire marine protégée ?",
+        "options": [
+          "La vie dans la mer et sur la côte",
+          "Les routes",
+          "Les aéroports",
+          "Les écoles"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle limite la pêche et les pollutions."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les grands problèmes d’environnement du Sénégal",
+        "introduction": [
+          "L’**environnement** est l’ensemble des éléments naturels (sol, eau, air, végétation, faune) dans lesquels vivent les êtres humains. Au Sénégal, la sécheresse, la croissance de la population et l’exploitation des ressources fragilisent cet équilibre."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Désertification et déforestation",
+            "contenu": [
+              "La **désertification** est la dégradation des terres dans les régions sèches : le sol perd sa fertilité, la végétation disparaît et le sable avance. Elle touche surtout le **Ferlo**, au nord du pays, le **Bassin arachidier** où les sols sont épuisés par des cultures répétées, et le nord de Louga. Les causes naturelles sont la baisse des pluies depuis les grandes sécheresses des années 1970 et 1980 et le vent qui emporte la terre nue.",
+              "Les causes humaines aggravent la situation : la **déforestation**, avec la coupe du bois pour la cuisine, le charbon de bois et le défrichement pour cultiver ; les **feux de brousse** ; le **surpâturage**, quand trop d’animaux broutent une zone et empêchent l’herbe de repousser. Au sud, en Casamance et à Kolda, la forêt recule à cause du charbon de bois et de l’exploitation illégale du bois."
+            ],
+            "tableau": {
+              "titre": "Quatre problèmes, leurs causes et les zones touchées",
+              "headers": [
+                "Problème",
+                "Causes principales",
+                "Zones touchées"
+              ],
+              "rows": [
+                [
+                  "Désertification, déforestation",
+                  "Manque de pluie, coupe du bois, feux de brousse, surpâturage",
+                  "Ferlo, Bassin arachidier, Sud"
+                ],
+                [
+                  "Érosion côtière",
+                  "Montée de la mer, tempêtes, extraction de sable, constructions",
+                  "Saint-Louis, Rufisque, Bargny, Saly"
+                ],
+                [
+                  "Salinisation des terres",
+                  "Remontée de la mer dans les fleuves, baisse des pluies",
+                  "Sine-Saloum, Basse-Casamance, delta du fleuve Sénégal"
+                ],
+                [
+                  "Pollutions urbaines et industrielles",
+                  "Déchets, plastiques, eaux usées, fumées d’usines",
+                  "Dakar, baie de Hann, grandes villes"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Érosion côtière, salinisation et pollutions",
+            "contenu": [
+              "L’**érosion côtière** est le recul du rivage sous l’action des vagues. Elle menace la **Langue de Barbarie** à Saint-Louis, où des quartiers de pêcheurs ont dû être déplacés, ainsi que Rufisque, Bargny et la Petite Côte à Saly, où des maisons et des hôtels sont proches de l’eau. La montée du niveau de la mer, les tempêtes, l’extraction de sable sur les plages et les constructions trop proches de la mer expliquent ce recul.",
+              "La **salinisation** est l’augmentation du sel dans les terres et dans l’eau. Dans le **Sine-Saloum**, en **Basse-Casamance** et dans le delta du fleuve Sénégal, l’eau salée de la mer remonte dans les bras de fleuve, surtout quand les pluies sont faibles. Les rizières deviennent stériles : des familles de riziculteurs perdent leurs récoltes et doivent partir. Les **pollutions** sont fréquentes en ville : déchets plastiques qui bouchent les canaux, eaux usées, fumées des industries et des véhicules, comme dans la baie de Hann, à Dakar, où des usines rejettent leurs déchets."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "5e-geo-25-environnement"
+        ]
+      },
+      {
+        "titre": "Protéger la nature : les programmes et les acteurs",
+        "introduction": [
+          "Face à ces menaces, l’État, les collectivités, les organisations internationales et les citoyens agissent pour protéger la nature et restaurer les terres."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Les grands programmes de protection",
+            "contenu": [
+              "La **Grande Muraille Verte** est un projet de l’Union africaine : planter une bande d’arbres résistants à la sécheresse, d’environ 15 kilomètres de large, à travers le Sahel, de Dakar à Djibouti. Au Sénégal, elle traverse le **Ferlo** : on y plante des acacias et des arbres fruitiers, on aménage des puits et on restaure des terres pour les éleveurs. Dans le Sine-Saloum et en Casamance, on construit des **digues anti-sel** et de petits barrages pour empêcher l’eau salée de remonter et récupérer des rizières. On replante aussi la **mangrove**, une forêt de palétuviers qui protège les berges et nourrit les poissons et les huîtres.",
+              "Sur le littoral, on construit des **enrochements** et des digues de protection à Saint-Louis, à Rufisque et à Bargny, et l’on interdit l’extraction de sable sur certaines plages. Des **aires marines protégées** (Saint-Louis, Joal-Fadiouth, Bamboung dans le Sine-Saloum) limitent la pêche pour laisser les poissons se reproduire. Des **parcs nationaux** (Niokolo-Koba, Djoudj, Langue de Barbarie, delta du Saloum) protègent la faune et la flore, et plusieurs sont inscrits au patrimoine mondial de l’UNESCO.",
+              "Le Sénégal développe aussi des **énergies propres** pour moins brûler de bois : parcs solaires, comme celui de Bokhol dans le nord, et éoliens, comme celui de Taïba Ndiaye, près de Thiès. Le **gaz butane** et les **foyers améliorés**, qui consomment moins de charbon, réduisent la coupe des arbres. Une loi interdit les sacs plastiques minces pour limiter les déchets."
+            ]
+          },
+          {
+            "numero": "2.2",
+            "titre": "Les gestes citoyens",
+            "contenu": [
+              "Chaque habitant peut agir à son niveau : ne pas jeter de déchets dans la rue, les canaux ou la mer, trier et réutiliser le plastique, utiliser un cabas en tissu au marché, planter et arroser un arbre devant l’école ou la maison, économiser l’eau, éviter les feux de brousse et utiliser un foyer amélioré ou le gaz pour cuisiner. Lors de la journée nationale de reboisement, au moment de l’hivernage, élèves, associations et élus plantent des milliers d’arbres.",
+              "Les **associations** de quartier organisent des opérations de nettoyage appelées **Set Setal**, nées à Dakar à la fin des années 1980 : les jeunes balayent, peignent des fresques et évacuent les ordures. Ces gestes simples, répétés par des millions de personnes, comptent autant que les grands projets."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confondez pas désertification (perte de végétation et de fertilité des sols) et salinisation (excès de sel dans les terres irriguées ou côtières). Pour chaque problème, donnez toujours une cause, un lieu précis (Ferlo, Saint-Louis, Sine-Saloum, baie de Hann) et une solution. Ne dites pas que la Grande Muraille Verte est un mur de pierre : c’est une bande d’arbres plantés.",
+            "exemples_resolus": [
+              {
+                "titre": "Calculer une surface reboisée",
+                "enonce": "Un village du Ferlo plante des arbres sur 12 parcelles de 2,5 hectares chacune. Quelle surface a-t-il reboisée ?",
+                "etapes": [
+                  "On multiplie le nombre de parcelles par la surface de chacune : $12 \\times 2{,}5 = 30$."
+                ],
+                "conclusion": "Le village a reboisé 30 hectares, soit 300 000 mètres carrés, une petite contribution à la Grande Muraille Verte."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Enjeux : concilier développement et protection",
+        "introduction": [
+          "Protéger la nature ne s’oppose pas au développement : c’est la condition pour qu’il dure."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Le développement durable",
+            "contenu": [
+              "Le **développement durable** est un développement qui répond aux besoins d’aujourd’hui sans compromettre ceux des générations futures. Une agriculture qui épuise les sols, une pêche qui vide la mer ou une ville qui rejette ses déchets sans les traiter nuisent à l’avenir des enfants. Au Sénégal, le développement durable passe par une agriculture qui préserve les sols (rotation des cultures, compost, arbres dans les champs), une pêche qui respecte les périodes de repos biologique, une urbanisation maîtrisée et des énergies renouvelables.",
+              "Le pays participe aussi aux efforts mondiaux contre le **changement climatique** : il est exposé à la montée de la mer, à la sécheresse et aux inondations, comme à Dakar et dans sa banlieue en hivernage, alors qu’il rejette très peu de gaz à effet de serre. La **sensibilisation** à l’école, à la radio et dans les quartiers est donc essentielle pour changer les habitudes."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Définir les mots",
+        "enonce": "Définissez désertification, érosion côtière et salinisation.",
+        "corrige_etapes": [
+          "La désertification est la perte de végétation et de fertilité des sols dans les régions sèches.",
+          "L’érosion côtière est le recul du rivage sous l’action des vagues et de la mer.",
+          "La salinisation est l’augmentation du sel dans les terres et dans l’eau, qui rend les sols stériles."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Associer problème et lieu",
+        "enonce": "Associez chaque problème à un lieu : érosion côtière, salinisation, désertification, pollution des eaux.",
+        "corrige_etapes": [
+          "Érosion côtière : Saint-Louis (Langue de Barbarie) ou Rufisque.",
+          "Salinisation : Sine-Saloum ou Basse-Casamance.",
+          "Désertification : Ferlo. Pollution des eaux : baie de Hann à Dakar."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calculer un reboisement",
+        "enonce": "Une école plante des arbres sur 8 parcelles de 1,5 hectare. Quelle surface est reboisée ?",
+        "corrige_etapes": [
+          "On multiplie : $8 \\times 1{,}5 = 12$.",
+          "La surface reboisée est de 12 hectares.",
+          "Chaque parcelle contribue à lutter contre l’avancée du désert."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Causes humaines de la déforestation",
+        "enonce": "Expliquez comment les activités humaines accélèrent la déforestation au Sénégal.",
+        "corrige_etapes": [
+          "La coupe du bois et la production de charbon pour cuisiner suppriment les arbres.",
+          "Le défrichement pour cultiver et les feux de brousse détruisent la forêt.",
+          "Le surpâturage empêche la repousse de l’herbe et des jeunes arbres."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "La Grande Muraille Verte",
+        "enonce": "Présentez la Grande Muraille Verte et ses effets attendus au Sénégal.",
+        "corrige_etapes": [
+          "C’est une bande d’arbres résistants à la sécheresse plantée à travers le Sahel, de Dakar à Djibouti, à l’initiative de l’Union africaine.",
+          "Au Sénégal, elle traverse le Ferlo avec des acacias, des puits et des terres restaurées.",
+          "Elle retient le sol, donne du fourrage aux éleveurs et freine la désertification."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Environnement et développement durable",
+        "enonce": "Sujet : présentez les principaux problèmes d’environnement du Sénégal et les moyens de protéger la nature.",
+        "corrige_etapes": [
+          "Introduction : la sécheresse, la croissance de la population et l’exploitation des ressources fragilisent l’environnement sénégalais.",
+          "Première partie : désertification et déforestation au Ferlo et au Sud, érosion côtière à Saint-Louis et Rufisque, salinisation au Sine-Saloum, pollutions à Dakar.",
+          "Deuxième partie : causes naturelles (manque de pluie, montée de la mer) et humaines (coupe du bois, feux, surpâturage, déchets).",
+          "Troisième partie : Grande Muraille Verte, digues anti-sel, aires marines protégées, énergies propres, gestes citoyens.",
+          "Conclusion : protéger la nature est la condition d’un développement durable."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Où se situe le Ferlo ?",
+        "options": [
+          "Au nord du Sénégal",
+          "Dans les Niayes",
+          "Sur la Petite Côte",
+          "À Gorée"
+        ],
+        "correctIndex": 0,
+        "explanation": "Zone sèche d’élevage."
+      },
+      {
+        "question": "Quelle ville subit une forte érosion côtière ?",
+        "options": [
+          "Saint-Louis",
+          "Kédougou",
+          "Tambacounda",
+          "Kaffrine"
+        ],
+        "correctIndex": 0,
+        "explanation": "Langue de Barbarie."
+      },
+      {
+        "question": "Que provoque la salinisation ?",
+        "options": [
+          "La stérilité des rizières",
+          "Des récoltes plus riches",
+          "Des pluies plus fortes",
+          "De nouveaux lacs"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le sel rend les sols inutilisables."
+      },
+      {
+        "question": "Dans quelle région la salinisation est-elle forte ?",
+        "options": [
+          "Sine-Saloum",
+          "Kédougou",
+          "Matam",
+          "Tambacounda"
+        ],
+        "correctIndex": 0,
+        "explanation": "L’eau salée remonte dans les bras de mer."
+      },
+      {
+        "question": "Quel projet plante des arbres à travers le Sahel ?",
+        "options": [
+          "La Grande Muraille Verte",
+          "Le TER",
+          "Le PUDC",
+          "Le PSE"
+        ],
+        "correctIndex": 0,
+        "explanation": "Initiative de l’Union africaine."
+      },
+      {
+        "question": "Que construit-on pour freiner le sel ?",
+        "options": [
+          "Des digues anti-sel",
+          "Des stades",
+          "Des aéroports",
+          "Des ponts routiers"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elles bloquent l’eau salée."
+      },
+      {
+        "question": "Quelle forêt protège les berges du Saloum ?",
+        "options": [
+          "La mangrove",
+          "La forêt de sapins",
+          "La savane",
+          "La toundra"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les palétuviers retiennent les berges."
+      },
+      {
+        "question": "Quel parc est classé UNESCO au Sénégal ?",
+        "options": [
+          "Niokolo-Koba",
+          "Le parc de Hann",
+          "Le parc de Bel-Air",
+          "Le parc de Mbour"
+        ],
+        "correctIndex": 0,
+        "explanation": "Faune riche, dans le sud-est."
+      },
+      {
+        "question": "Quel geste aide à protéger l’environnement ?",
+        "options": [
+          "Utiliser un foyer amélioré ou le gaz",
+          "Brûler les déchets",
+          "Couper les jeunes arbres",
+          "Jeter le plastique à la mer"
+        ],
+        "correctIndex": 0,
+        "explanation": "Moins de bois coupé."
+      },
+      {
+        "question": "Que désigne le Set Setal ?",
+        "options": [
+          "Des opérations de nettoyage dans les quartiers",
+          "Un impôt",
+          "Un championnat",
+          "Un parc national"
+        ],
+        "correctIndex": 0,
+        "explanation": "Né à Dakar à la fin des années 1980."
+      },
+      {
+        "question": "Que veut le développement durable ?",
+        "options": [
+          "Répondre aux besoins actuels sans nuire aux générations futures",
+          "Épuiser les ressources vite",
+          "Arrêter toute activité",
+          "Détruire les forêts"
+        ],
+        "correctIndex": 0,
+        "explanation": "Penser à l’avenir."
+      }
+    ],
+    "fiche_memo": [
+      "Problèmes : désertification, déforestation, érosion côtière, salinisation, pollutions.",
+      "Lieux : Ferlo, Saint-Louis, Rufisque, Sine-Saloum, baie de Hann.",
+      "Causes : manque de pluie, coupe du bois, feux, surpâturage, déchets, montée de la mer.",
+      "Réponses : Grande Muraille Verte, digues anti-sel, aires marines protégées, parcs nationaux.",
+      "Énergies propres : solaire (Bokhol), éolien (Taïba Ndiaye), gaz et foyers améliorés.",
+      "Développement durable : répondre aux besoins d’aujourd’hui sans nuire à demain."
+    ],
+    "lexique": [
+      {
+        "terme": "Environnement",
+        "definition": "Ensemble des éléments naturels qui entourent les êtres vivants."
+      },
+      {
+        "terme": "Désertification",
+        "definition": "Perte de végétation et de fertilité des sols dans les zones sèches."
+      },
+      {
+        "terme": "Déforestation",
+        "definition": "Disparition des forêts à cause de la coupe et des feux."
+      },
+      {
+        "terme": "Érosion côtière",
+        "definition": "Recul du rivage sous l’action de la mer."
+      },
+      {
+        "terme": "Salinisation",
+        "definition": "Excès de sel dans les terres et dans l’eau."
+      },
+      {
+        "terme": "Aire marine protégée",
+        "definition": "Zone de mer où la pêche et les activités sont limitées."
+      },
+      {
+        "terme": "Développement durable",
+        "definition": "Développement qui préserve les ressources pour l’avenir."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Problème",
+        "front": "Qu’est-ce que la désertification ?",
+        "back": "La perte de végétation et de fertilité des sols."
+      },
+      {
+        "tag": "Lieu",
+        "front": "Où l’érosion côtière menace-t-elle la Langue de Barbarie ?",
+        "back": "À Saint-Louis."
+      },
+      {
+        "tag": "Lieu",
+        "front": "Où la salinisation est-elle forte ?",
+        "back": "Dans le Sine-Saloum et en Basse-Casamance."
+      },
+      {
+        "tag": "Projet",
+        "front": "Qu’est-ce que la Grande Muraille Verte ?",
+        "back": "Une bande d’arbres plantés à travers le Sahel."
+      },
+      {
+        "tag": "Geste",
+        "front": "Citez un geste citoyen pour la nature.",
+        "back": "Planter un arbre ou ne pas jeter de plastique."
+      },
+      {
+        "tag": "Notion",
+        "front": "Que veut le développement durable ?",
+        "back": "Protéger les ressources pour les générations futures."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 4 : Synthèse et enjeux du développement",
+    "resume_court": "Identifier les grands problèmes d’environnement du Sénégal (désertification, déforestation, érosion côtière, salinisation, pollutions), en expliquer les causes naturelles et humaines, localiser les zones touchées et présenter les moyens de protection : Grande Muraille Verte, digues anti-sel, aires marines protégées, énergies propres et gestes citoyens.",
+    "schemas": [
+      {
+        "id": "5e-geo-25-environnement",
+        "titre": "Schéma : problèmes d’environnement et protection",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des problèmes d’environnement au Sénégal et des réponses : désertification au Ferlo, érosion côtière à Saint-Louis et Rufisque, salinisation du Sine-Saloum, pollution à Dakar, et protection par la Grande Muraille Verte, les digues anti-sel, les aires marines protégées et les gestes citoyens\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Problèmes d’environnement et protection</text>\n  <rect x=\"20\" y=\"40\" width=\"320\" height=\"40\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"180\" y=\"65\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Quatre problèmes</text>\n  <rect x=\"380\" y=\"40\" width=\"320\" height=\"40\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"540\" y=\"65\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Des réponses</text>\n  <rect x=\"20\" y=\"95\" width=\"320\" height=\"50\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"180\" y=\"117\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Désertification et déforestation</text><text x=\"180\" y=\"135\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Ferlo, Bassin arachidier, Sud</text>\n  <rect x=\"20\" y=\"155\" width=\"320\" height=\"50\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"180\" y=\"177\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Érosion côtière</text><text x=\"180\" y=\"195\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Langue de Barbarie, Rufisque, Saly</text>\n  <rect x=\"20\" y=\"215\" width=\"320\" height=\"50\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"180\" y=\"237\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Salinisation des terres</text><text x=\"180\" y=\"255\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Sine-Saloum, Basse-Casamance, delta</text>\n  <rect x=\"20\" y=\"275\" width=\"320\" height=\"45\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"180\" y=\"296\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Pollutions urbaines et industrielles</text><text x=\"180\" y=\"312\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Baie de Hann, Dakar</text>\n  <rect x=\"380\" y=\"95\" width=\"320\" height=\"50\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"540\" y=\"117\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Grande Muraille Verte</text><text x=\"540\" y=\"135\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Reboisement à travers le Ferlo</text>\n  <rect x=\"380\" y=\"155\" width=\"320\" height=\"50\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"540\" y=\"177\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Protection du littoral</text><text x=\"540\" y=\"195\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Digues, enrochements, aires marines</text>\n  <rect x=\"380\" y=\"215\" width=\"320\" height=\"50\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"540\" y=\"237\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Digues anti-sel</text><text x=\"540\" y=\"255\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Barrages et récupération des terres</text>\n  <rect x=\"380\" y=\"275\" width=\"320\" height=\"45\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"540\" y=\"296\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Énergies propres et gestes citoyens</text><text x=\"540\" y=\"312\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Solaire, éolien, foyers améliorés</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Quatre problèmes : désertification et déforestation, érosion côtière, salinisation, pollutions."
+          },
+          {
+            "num": 2,
+            "label": "Face à chacun, une réponse : Grande Muraille Verte, protection du littoral, digues anti-sel, énergies propres et gestes citoyens."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5eme-geo-26-senegal-afrique-monde",
+    "niveau": "5eme",
+    "serie": "Tronc Commun",
+    "matiere": "geographie",
+    "numero_chapitre": 26,
+    "titre_chapitre": "Le Sénégal dans l’Afrique et dans le monde",
+    "duree_heures": 2,
+    "objectifs_pedagogiques": [
+      "Citer les organisations régionales dont le Sénégal est membre.",
+      "Expliquer l’intérêt de la coopération économique.",
+      "Présenter la diplomatie du Sénégal et son rôle dans la paix.",
+      "Donner des exemples de rayonnement culturel et sportif."
+    ],
+    "prerequis": [
+      "Connaître les voisins du Sénégal.",
+      "Connaître les échanges extérieurs et le rôle des ports."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel est le voisin du sud du Sénégal ?",
+        "options": [
+          "La Guinée-Bissau et la Guinée",
+          "Le Maroc",
+          "L’Algérie",
+          "L’Égypte"
+        ],
+        "correctIndex": 0,
+        "explanation": "Au sud : Guinée-Bissau et Guinée."
+      },
+      {
+        "question": "Quelle monnaie utilise le Sénégal ?",
+        "options": [
+          "Le franc CFA",
+          "Le dollar",
+          "Le dinar",
+          "Le rand"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elle est commune à huit pays de l’UEMOA."
+      },
+      {
+        "question": "Qui est Léopold Sédar Senghor ?",
+        "options": [
+          "Le premier président du Sénégal et un poète",
+          "Un footballeur",
+          "Un navigateur",
+          "Un explorateur"
+        ],
+        "correctIndex": 0,
+        "explanation": "Il a présidé de 1960 à 1980."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "Les organisations régionales : coopérer en Afrique",
+        "introduction": [
+          "Aucun pays ne peut se développer seul. Le Sénégal est membre de plusieurs ensembles qui facilitent les échanges, la gestion commune des fleuves et la paix en Afrique de l’Ouest et dans toute l’Afrique."
+        ],
+        "sous_sections": [
+          {
+            "numero": "1.1",
+            "titre": "Fleuves, monnaie et marché communs",
+            "contenu": [
+              "L’**OMVS** (Organisation pour la mise en valeur du fleuve Sénégal) réunit le Sénégal, le Mali, la Mauritanie et la Guinée. Elle a construit les barrages de **Diama**, près de Saint-Louis, qui bloque la remontée du sel, et de **Manantali**, au Mali, qui régularise le débit, produit de l’électricité et permet d’irriguer. L’**OMVG** fait de même pour le fleuve Gambie et le fleuve Kayanga-Géba, avec la Gambie, la Guinée et la Guinée-Bissau.",
+              "L’**UEMOA** (Union économique et monétaire ouest-africaine), créée en **1994**, regroupe huit pays : Sénégal, Côte d’Ivoire, Mali, Burkina Faso, Niger, Bénin, Togo et Guinée-Bissau. Ils partagent une monnaie, le **franc CFA** (XOF), une banque centrale, la BCEAO installée à Dakar, et un tarif douanier commun. La **CEDEAO**, fondée en **1975**, rassemble aujourd’hui douze pays d’Afrique de l’Ouest autour de la libre circulation des personnes et des biens et de la paix ; le Mali, le Burkina Faso et le Niger l’ont quittée en 2025, mais restent dans l’UEMOA. L’**Union africaine** (UA), créée en 2002, réunit les pays du continent et lance la **Zone de libre-échange continentale africaine** (ZLECAf) pour augmenter les échanges entre pays africains."
+            ],
+            "tableau": {
+              "titre": "Les organisations régionales du Sénégal",
+              "headers": [
+                "Organisation",
+                "Membres",
+                "Rôle principal"
+              ],
+              "rows": [
+                [
+                  "OMVS",
+                  "Sénégal, Mali, Mauritanie, Guinée",
+                  "Gérer le fleuve Sénégal, barrages de Diama et de Manantali"
+                ],
+                [
+                  "OMVG",
+                  "Sénégal, Gambie, Guinée, Guinée-Bissau",
+                  "Gérer les fleuves Gambie et Kayanga-Géba"
+                ],
+                [
+                  "UEMOA",
+                  "8 pays dont le Sénégal",
+                  "Monnaie commune (franc CFA), tarif douanier commun"
+                ],
+                [
+                  "CEDEAO",
+                  "12 pays d’Afrique de l’Ouest depuis 2025",
+                  "Libre circulation, commerce, paix"
+                ],
+                [
+                  "Union africaine",
+                  "Pays du continent africain",
+                  "Paix, unité, ZLECAf"
+                ]
+              ]
+            }
+          },
+          {
+            "numero": "1.2",
+            "titre": "Les avantages et les limites de la coopération",
+            "contenu": [
+              "Grâce à ces organisations, un commerçant de Touba peut vendre dans les marchés de Bamako, d’Abidjan ou de Ouagadougou avec moins de taxes ; le port de Dakar sert de porte de sortie aux pays sans accès à la mer comme le Mali ; l’électricité de Manantali éclaire des villes de trois pays. Les travailleurs peuvent circuler librement dans l’espace CEDEAO avec une simple pièce d’identité.",
+              "Mais la coopération a des limites : les routes et les voies ferrées entre pays restent insuffisantes, les contrôles et les barrages sur les routes ralentissent les camions, et des différences de lois freinent les affaires. Des crises politiques ou des conflits, comme dans le Sahel, affectent aussi les échanges et la sécurité de la région."
+            ]
+          }
+        ],
+        "schema_ids": [
+          "5e-geo-26-monde"
+        ]
+      },
+      {
+        "titre": "La diplomatie et le rayonnement du Sénégal",
+        "introduction": [
+          "Depuis l’indépendance de 1960, le Sénégal est connu pour sa stabilité politique et sa diplomatie de dialogue."
+        ],
+        "sous_sections": [
+          {
+            "numero": "2.1",
+            "titre": "Le rôle diplomatique et la paix",
+            "contenu": [
+              "Le Sénégal est membre de l’**Organisation des Nations unies** (ONU) depuis 1960, de l’**Organisation de la coopération islamique** (OCI), qui a tenu un sommet à Dakar en 2008, et de l’**Organisation internationale de la Francophonie**, dont Léopold Sédar Senghor est l’un des fondateurs. Il siège régulièrement dans des instances de l’ONU et défend la paix, la médiation et le règlement pacifique des conflits.",
+              "Le pays envoie des **Casques bleus**, soldats et policiers, dans des missions de maintien de la paix de l’ONU en Afrique, notamment en République centrafricaine. Il a aussi joué un rôle de médiateur dans des crises, par exemple en Casamance, en Guinée-Bissau et en Gambie, où des forces de la CEDEAO sont intervenues en 2017. Dakar accueille de nombreuses ambassades et des organisations internationales."
+            ],
+            "attention": "Méthode et pièges fréquents : ne confondez pas OMVS (qui gère le fleuve Sénégal) et UEMOA (union économique et monétaire), ni CEDEAO (douze pays) et UEMOA (huit pays). Pour chaque organisation, retenez trois éléments : le sigle développé, des membres et un rôle précis. N’écrivez pas que le franc CFA est la monnaie de toute l’Afrique : il est utilisé par huit pays de l’UEMOA et, avec une autre appellation, par six pays d’Afrique centrale."
+          },
+          {
+            "numero": "2.2",
+            "titre": "Un rayonnement culturel, intellectuel et sportif",
+            "contenu": [
+              "Le Sénégal rayonne par sa **culture** et ses **intellectuels** : Léopold Sédar Senghor, poète et premier président, et Cheikh Anta Diop, historien et savant, qui a défendu l’origine africaine de la civilisation égyptienne, sont connus dans le monde entier. Mariama Bâ, avec *Une si longue lettre*, et Sembène Ousmane, père du cinéma africain, ont marqué la littérature et le cinéma. Dakar accueille la biennale d’art contemporain **Dak’Art**, le Festival mondial des arts nègres de 1966 et le Musée des civilisations noires, ouvert en 2018.",
+              "Dans la **musique**, Youssou N’Dour et Baaba Maal font connaître le mbalax et la musique peule. En **sport**, les **Lions de la Teranga** ont remporté la Coupe d’Afrique des nations de football en 2022, le Sénégal brille au basket féminin et masculin, et la lutte reste un sport national. Dakar a été choisie pour organiser les **Jeux olympiques de la jeunesse de 2026**, les premiers organisés en Afrique."
+            ],
+            "exemples_resolus": [
+              {
+                "titre": "Compter les pays de la CEDEAO qui ne sont pas dans l’UEMOA",
+                "enonce": "La CEDEAO compte 12 pays. Cinq d’entre eux (Sénégal, Côte d’Ivoire, Bénin, Togo, Guinée-Bissau) sont aussi dans l’UEMOA. Combien de pays de la CEDEAO ne sont pas dans l’UEMOA ?",
+                "etapes": [
+                  "On soustrait : $12 - 5 = 7$."
+                ],
+                "conclusion": "Sept pays de la CEDEAO, comme le Nigeria, le Ghana ou la Gambie, ne font pas partie de l’UEMOA et n’utilisent pas le franc CFA."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titre": "Les enjeux pour l’avenir",
+        "introduction": [
+          "Dans un monde où les pays dépendent les uns des autres, le Sénégal doit saisir des chances et relever des défis."
+        ],
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Chances et défis",
+            "contenu": [
+              "Parmi les **chances** : une position géographique avancée à l’ouest du continent, entre l’Europe, l’Afrique et l’Amérique ; un grand port à Dakar et un nouveau port à Ndayane ; un aéroport international à Diass ; une jeunesse nombreuse et formée ; la découverte du pétrole et du gaz ; une démocratie stable. Le pays attire aussi des investissements et des touristes.",
+              "Parmi les **défis** : réduire la dépendance aux importations et à l’aide extérieure, transformer sur place les produits agricoles et de la pêche, créer des emplois pour les jeunes qui rêvent de partir, mieux protéger l’environnement et rendre l’intégration africaine plus réelle, avec des routes, des chemins de fer et des échanges entre pays voisins.",
+              "Pour réussir, le Sénégal compte sur l’éducation, sur sa diaspora, établie en France, en Italie, aux États-Unis et en Afrique, qui envoie chaque année des sommes importantes à ses familles, et sur l’union avec ses voisins africains."
+            ]
+          }
+        ]
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Développer les sigles",
+        "enonce": "Donnez le nom complet des organisations suivantes : OMVS, UEMOA, CEDEAO.",
+        "corrige_etapes": [
+          "OMVS : Organisation pour la mise en valeur du fleuve Sénégal.",
+          "UEMOA : Union économique et monétaire ouest-africaine.",
+          "CEDEAO : Communauté économique des États de l’Afrique de l’Ouest."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Associer organisation et rôle",
+        "enonce": "Associez chaque organisation à son rôle : OMVS, UEMOA, Union africaine.",
+        "corrige_etapes": [
+          "OMVS : gérer le fleuve Sénégal avec les barrages de Diama et de Manantali.",
+          "UEMOA : monnaie commune (franc CFA) et tarif douanier commun.",
+          "Union africaine : paix, unité et zone de libre-échange continentale."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 3,
+        "type": "Application",
+        "titre": "Calculer une différence",
+        "enonce": "La CEDEAO compte 12 pays, dont 5 sont aussi dans l’UEMOA. Combien de pays sont dans la CEDEAO sans être dans l’UEMOA ?",
+        "corrige_etapes": [
+          "On soustrait : $12 - 5 = 7$.",
+          "Sept pays sont dans la CEDEAO sans être dans l’UEMOA.",
+          "Parmi eux figurent le Nigeria et le Ghana."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Intérêt de la coopération",
+        "enonce": "Expliquez en quoi appartenir à la CEDEAO et à l’UEMOA aide le Sénégal.",
+        "corrige_etapes": [
+          "Les marchandises circulent avec moins de taxes entre les pays voisins.",
+          "Une monnaie commune facilite les paiements et les échanges dans l’UEMOA.",
+          "Le port de Dakar sert aux pays enclavés comme le Mali et la paix régionale est mieux défendue."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 5,
+        "type": "Approfondissement",
+        "titre": "Rayonnement du Sénégal",
+        "enonce": "Montrez par des exemples précis que le Sénégal rayonne dans le monde.",
+        "corrige_etapes": [
+          "Intellectuels : Senghor, Cheikh Anta Diop, Mariama Bâ, Sembène Ousmane.",
+          "Culture : Dak’Art, Musée des civilisations noires, musique de Youssou N’Dour et Baaba Maal.",
+          "Sport : Lions de la Teranga, basket, lutte, Jeux olympiques de la jeunesse de 2026 à Dakar."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Le Sénégal dans le monde",
+        "enonce": "Sujet : montrez que le Sénégal est ouvert sur l’Afrique et sur le monde.",
+        "corrige_etapes": [
+          "Introduction : aucun pays ne se développe seul ; le Sénégal coopère avec ses voisins et avec le monde.",
+          "Première partie : organisations régionales (OMVS, OMVG, UEMOA, CEDEAO, Union africaine) et leurs avantages.",
+          "Deuxième partie : diplomatie et paix (ONU, Francophonie, OCI, Casques bleus).",
+          "Troisième partie : rayonnement culturel, intellectuel et sportif, avec des exemples précis.",
+          "Conclusion : le Sénégal a des atouts, mais doit relever le défi de l’emploi des jeunes et de l’intégration africaine."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Que signifie UEMOA ?",
+        "options": [
+          "Union économique et monétaire ouest-africaine",
+          "Union des écoles maternelles",
+          "Union des éleveurs",
+          "Union des mers"
+        ],
+        "correctIndex": 0,
+        "explanation": "Huit pays, monnaie commune."
+      },
+      {
+        "question": "Combien de pays compte l’UEMOA ?",
+        "options": [
+          "8",
+          "12",
+          "3",
+          "54"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sénégal, Côte d’Ivoire, Mali, Burkina, Niger, Bénin, Togo, Guinée-Bissau."
+      },
+      {
+        "question": "Quelle organisation gère le fleuve Sénégal ?",
+        "options": [
+          "L’OMVS",
+          "L’OMVG",
+          "L’OCI",
+          "La FIFA"
+        ],
+        "correctIndex": 0,
+        "explanation": "Barrages de Diama et de Manantali."
+      },
+      {
+        "question": "Où est installée la BCEAO ?",
+        "options": [
+          "À Dakar",
+          "À Abidjan",
+          "À Bamako",
+          "À Paris"
+        ],
+        "correctIndex": 0,
+        "explanation": "Banque centrale des États de l’Afrique de l’Ouest."
+      },
+      {
+        "question": "Que facilite la CEDEAO ?",
+        "options": [
+          "La libre circulation des personnes et des biens",
+          "La pêche en haute mer",
+          "Les voyages dans l’espace",
+          "La chasse"
+        ],
+        "correctIndex": 0,
+        "explanation": "Douze pays aujourd’hui."
+      },
+      {
+        "question": "Que lance l’Union africaine pour commercer entre pays africains ?",
+        "options": [
+          "La ZLECAf",
+          "Le TER",
+          "Le PUDC",
+          "Le FDD"
+        ],
+        "correctIndex": 0,
+        "explanation": "Zone de libre-échange continentale."
+      },
+      {
+        "question": "Que sont les Casques bleus ?",
+        "options": [
+          "Des soldats et policiers de l’ONU pour la paix",
+          "Des pêcheurs",
+          "Des arbitres",
+          "Des commerçants"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le Sénégal en envoie."
+      },
+      {
+        "question": "Qui a dirigé le Sénégal de 1960 à 1980 ?",
+        "options": [
+          "Léopold Sédar Senghor",
+          "Cheikh Anta Diop",
+          "Sembène Ousmane",
+          "Baaba Maal"
+        ],
+        "correctIndex": 0,
+        "explanation": "Poète et premier président."
+      },
+      {
+        "question": "Quelle biennale d’art se tient à Dakar ?",
+        "options": [
+          "Dak’Art",
+          "Magal",
+          "Gamou",
+          "Kazu Rajab"
+        ],
+        "correctIndex": 0,
+        "explanation": "Art contemporain africain."
+      },
+      {
+        "question": "Quels Jeux Dakar a-t-elle été choisie pour organiser en 2026 ?",
+        "options": [
+          "Les Jeux olympiques de la jeunesse",
+          "La Coupe du monde",
+          "Les Jeux de 2024",
+          "Le Tour de France"
+        ],
+        "correctIndex": 0,
+        "explanation": "Premiers Jeux olympiques organisés en Afrique."
+      },
+      {
+        "question": "Pourquoi le port de Dakar compte-t-il pour le Mali ?",
+        "options": [
+          "C’est un accès à la mer",
+          "C’est son aéroport",
+          "C’est sa capitale",
+          "C’est une mine"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le Mali n’a pas de côte."
+      }
+    ],
+    "fiche_memo": [
+      "OMVS : fleuve Sénégal (Diama, Manantali). OMVG : fleuve Gambie.",
+      "UEMOA : 8 pays, franc CFA, BCEAO à Dakar. CEDEAO : 12 pays depuis 2025, libre circulation.",
+      "Union africaine : paix, unité, ZLECAf.",
+      "Monde : ONU, Casques bleus, Francophonie, OCI.",
+      "Rayonnement : Senghor, Cheikh Anta Diop, Mariama Bâ, Sembène Ousmane, Dak’Art.",
+      "Sport : Lions de la Teranga, basket, lutte, JOJ de 2026 à Dakar."
+    ],
+    "lexique": [
+      {
+        "terme": "OMVS",
+        "definition": "Organisation pour la mise en valeur du fleuve Sénégal."
+      },
+      {
+        "terme": "UEMOA",
+        "definition": "Union économique et monétaire ouest-africaine."
+      },
+      {
+        "terme": "CEDEAO",
+        "definition": "Communauté économique des États de l’Afrique de l’Ouest."
+      },
+      {
+        "terme": "Union africaine",
+        "definition": "Organisation de tous les pays du continent."
+      },
+      {
+        "terme": "ZLECAf",
+        "definition": "Zone de libre-échange continentale africaine."
+      },
+      {
+        "terme": "Casques bleus",
+        "definition": "Soldats et policiers de l’ONU pour le maintien de la paix."
+      },
+      {
+        "terme": "Diaspora",
+        "definition": "Population originaire d’un pays et installée à l’étranger."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Sigle",
+        "front": "Que signifie UEMOA ?",
+        "back": "Union économique et monétaire ouest-africaine."
+      },
+      {
+        "tag": "Nombre",
+        "front": "Combien de pays dans l’UEMOA ?",
+        "back": "Huit."
+      },
+      {
+        "tag": "Fleuve",
+        "front": "Que gère l’OMVS ?",
+        "back": "Le fleuve Sénégal et ses barrages."
+      },
+      {
+        "tag": "Monnaie",
+        "front": "Quelle monnaie commune utilise l’UEMOA ?",
+        "back": "Le franc CFA."
+      },
+      {
+        "tag": "Paix",
+        "front": "Que sont les Casques bleus ?",
+        "back": "Des soldats de l’ONU pour la paix."
+      },
+      {
+        "tag": "Culture",
+        "front": "Citez un intellectuel sénégalais.",
+        "back": "Senghor ou Cheikh Anta Diop."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    },
+    "partie": "Partie 4 : Synthèse et enjeux du développement",
+    "resume_court": "Présenter la place du Sénégal en Afrique de l’Ouest et dans le monde : organisations régionales (OMVS, OMVG, UEMOA, CEDEAO, Union africaine), organisations mondiales (ONU, Francophonie, OCI), diplomatie et maintien de la paix, rayonnement culturel, intellectuel et sportif.",
+    "schemas": [
+      {
+        "id": "5e-geo-26-monde",
+        "titre": "Schéma : le Sénégal dans l’Afrique et dans le monde",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de l’appartenance du Sénégal à des ensembles régionaux et mondiaux : OMVS et OMVG autour des fleuves, UEMOA, CEDEAO, Union africaine, puis ONU, Francophonie et Organisation de la coopération islamique\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le Sénégal dans l’Afrique et dans le monde</text>\n  <rect x=\"250\" y=\"40\" width=\"220\" height=\"52\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">SÉNÉGAL</text><text x=\"360\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Dakar, capitale</text>\n  <rect x=\"20\" y=\"120\" width=\"210\" height=\"56\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"125\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Fleuves : OMVS, OMVG</text><text x=\"125\" y=\"162\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Sénégal, Gambie, Mali, Mauritanie</text>\n  <rect x=\"255\" y=\"120\" width=\"210\" height=\"56\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Afrique de l’Ouest</text><text x=\"360\" y=\"162\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">UEMOA (8 pays), CEDEAO</text>\n  <rect x=\"490\" y=\"120\" width=\"210\" height=\"56\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"595\" y=\"142\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Afrique entière</text><text x=\"595\" y=\"162\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Union africaine, ZLECAf</text>\n  <rect x=\"20\" y=\"210\" width=\"210\" height=\"56\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"125\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Monde</text><text x=\"125\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">ONU, Casques bleus</text>\n  <rect x=\"255\" y=\"210\" width=\"210\" height=\"56\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Langue et culture</text><text x=\"360\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Francophonie, Dak’Art</text>\n  <rect x=\"490\" y=\"210\" width=\"210\" height=\"56\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"595\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Religion et sport</text><text x=\"595\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">OCI, Lions de la Teranga</text>\n  <text x=\"360\" y=\"300\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Coopérer pour se développer et rayonner</text>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "Au centre, le Sénégal, membre de plusieurs organisations."
+          },
+          {
+            "num": 2,
+            "label": "En vert : coopération africaine (fleuves, Afrique de l’Ouest, continent)."
+          },
+          {
+            "num": 3,
+            "label": "En bleu : coopération mondiale, culturelle, religieuse et sportive."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "5eme-hist-01-monde-fin-vie-siecle",
     "niveau": "5eme",
     "serie": "Tronc Commun",

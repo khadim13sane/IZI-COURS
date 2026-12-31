@@ -1,0 +1,467 @@
+{
+  "id": "5eme-geo-17-artisanat-industrie",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 17,
+  "titre_chapitre": "Artisanat et industrie",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Distinguer les trois grands types d’artisanat.",
+    "Localiser les pôles industriels et miniers.",
+    "Présenter les principales branches industrielles.",
+    "Expliquer les freins et les perspectives de l’industrialisation."
+  ],
+  "prerequis": [
+    "Connaître les richesses du sous-sol et les cultures commerciales.",
+    "Savoir lire un tableau."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel métier relève de l’artisanat ?",
+      "options": [
+        "Le menuisier",
+        "Le chalutier",
+        "Le douanier",
+        "Le pilote"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le menuisier fabrique à la main."
+    },
+    {
+      "question": "Quelle ville est liée à la tapisserie ?",
+      "options": [
+        "Thiès",
+        "Kédougou",
+        "Matam",
+        "Podor"
+      ],
+      "correctIndex": 0,
+      "explanation": "La manufacture des arts décoratifs."
+    },
+    {
+      "question": "Quelle matière première est exploitée à Taïba ?",
+      "options": [
+        "Les phosphates",
+        "L’or",
+        "Le coton",
+        "Le sel"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle sert à fabriquer des engrais."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Un artisanat créatif et pourvoyeur d’emplois",
+      "introduction": [
+        "L’**artisanat** regroupe les activités de fabrication, de réparation ou de service réalisées surtout à la main, par de petites entreprises souvent familiales. Il est présent dans tous les quartiers et dans tous les villages, et il est l’un des premiers employeurs du pays après l’agriculture."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Trois grands types d’artisanat",
+          "contenu": [
+            "L’**artisanat d’art** produit des objets décoratifs ou symboliques : bijoux d’or et d’argent des bijoutiers de Saint-Louis et de Kédougou, sculptures sur bois, tapisseries de la manufacture de Thiès, poteries de Casamance, cuirs, vanneries, tissages et batik. Une partie est vendue aux touristes dans les villages artisanaux de Soumbédioune, de Saly ou de Thiès.",
+            "L’**artisanat de production** fabrique des biens utiles : couturiers et tailleurs, menuisiers, forgerons, maçons, cordonniers, fabricants de pirogues et de charrettes. L’**artisanat de service** répare et entretient : mécaniciens, soudeurs, électriciens, plombiers, coiffeurs, réparateurs de téléphones. Chaque type forme des apprentis qui apprennent le métier sur le tas."
+          ],
+          "tableau": {
+            "titre": "Les trois types d’artisanat",
+            "headers": [
+              "Type",
+              "Exemples de métiers",
+              "Produits ou services"
+            ],
+            "rows": [
+              [
+                "Artisanat d’art",
+                "Bijoutier, tapissier, sculpteur, potier",
+                "Bijoux, tapisseries, statues, poteries"
+              ],
+              [
+                "Artisanat de production",
+                "Couturier, menuisier, forgeron",
+                "Vêtements, meubles, outils"
+              ],
+              [
+                "Artisanat de service",
+                "Mécanicien, soudeur, coiffeur",
+                "Réparations, entretien, soins"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Un secteur essentiel mais fragile",
+          "contenu": [
+            "L’artisanat fait vivre de nombreuses familles et forme gratuitement ou à bas prix des jeunes qui n’ont pas poursuivi leurs études. Il conserve aussi des savoir-faire anciens, comme le tissage des pagnes ou la forge des outils. Mais beaucoup d’artisans travaillent dans l’**économie informelle**, sans protection sociale, avec des outils simples, et ont du mal à obtenir des crédits. Ils subissent la concurrence des produits importés, souvent moins chers. L’État soutient le secteur par des salons comme la Foire internationale de Dakar, des formations et des chambres des métiers."
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Une industrie concentrée sur l’axe Dakar – Thiès",
+      "introduction": [
+        "L’**industrie** transforme les matières premières en produits finis grâce à des machines et à une main-d’œuvre nombreuse. Elle comprend aussi les **mines**, qui extraient les richesses du sous-sol."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Les grandes branches industrielles",
+          "contenu": [
+            "La première branche est l’**agroalimentaire** : huileries d’arachide, qui broient les graines, sucrerie de Richard-Toll, conserveries de thon à Dakar, laiteries, minoteries, usines de boissons et de biscuits. La deuxième est la **chimie et les matériaux** : les Industries chimiques du Sénégal à Taïba transforment les phosphates en engrais et en acide phosphorique, et les cimenteries de Rufisque, de Bargny et de Pout produisent le ciment qui sert à construire les logements et les routes.",
+            "Les **industries extractives** exploitent les phosphates de Taïba et de Matam, l’or de Sabodala près de Kédougou, le zircon de la côte nord et le calcaire. Depuis 2024, les champs offshore de Sangomar (pétrole) et de Grand Tortue Ahmeyim (gaz, partagé avec la Mauritanie) ont ouvert une nouvelle ère pour l’énergie du pays."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer la valeur ajoutée",
+              "enonce": "Une huilerie achète 10 tonnes d’arachide à 5 000 000 FCFA, les transforme en huile et tourteaux vendus 8 000 000 FCFA. Quelle est la valeur ajoutée brute ?",
+              "etapes": [
+                "Valeur ajoutée = ventes moins achats : $8\\,000\\,000 - 5\\,000\\,000 = 3\\,000\\,000$ FCFA."
+              ],
+              "conclusion": "La transformation crée 3 000 000 FCFA de richesse supplémentaire, qui paie salaires, énergie et profits."
+            }
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Où sont les usines ?",
+          "contenu": [
+            "Plus de la moitié des industries se trouvent dans la région de Dakar, autour du port, de Rufisque et de la zone industrielle de Hann-Bel Air, puis à Thiès, Mbour et Diamniadio, où un grand parc industriel a été aménagé. Cette concentration s’explique par la présence du port, de l’aéroport, du marché de la capitale, de la main-d’œuvre et de l’énergie. Les autres pôles sont liés aux richesses locales : Taïba pour les phosphates, Richard-Toll pour la canne, Kédougou pour l’or, Kaolack pour l’arachide et le sel, Saint-Louis pour la pêche et le sucre."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "5e-geo-17-poles-industriels"
+      ]
+    },
+    {
+      "titre": "Contraintes et perspectives",
+      "introduction": [
+        "L’industrie sénégalaise est jeune et reste moins développée que ses voisins plus industrialisés, ce qui limite la création d’emplois."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Les freins à l’industrialisation",
+          "contenu": [
+            "Les usines sont freinées par le **coût élevé de l’énergie** : l’électricité est chère et connaît des coupures, ce qui augmente les prix de revient. Le **marché intérieur est étroit** car la population est modeste et pauvre, et la **concurrence des produits importés**, notamment d’Asie, est forte. Le pays exporte surtout des **matières premières peu transformées** (or, phosphates, poisson congelé) et importe des produits finis plus chers : il perd ainsi une grande partie de la valeur ajoutée.",
+            "S’y ajoutent le manque de techniciens qualifiés, des difficultés d’accès au crédit pour les petites entreprises et la lourdeur de certaines procédures administratives."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas artisanat (petites unités, travail manuel) et industrie (machines, usines, grande production). Ne dites pas que l’or est une industrie manufacturière : c’est une activité extractive. Pour expliquer la concentration de l’industrie, donnez trois raisons (port, marché, énergie). Citez toujours une usine ou une ville précise (Rufisque, Taïba, Richard-Toll, Kédougou)."
+        },
+        {
+          "numero": "3.2",
+          "titre": "Les perspectives",
+          "contenu": [
+            "L’État mise sur les **parcs industriels** (Diamniadio, Sandiara), l’électrification et les énergies renouvelables (solaire, éolien), le gaz national pour produire une électricité moins chère, et la **transformation locale** des matières premières (poisson, arachide, phosphates, or). Le pétrole et le gaz offrent des recettes pour financer des routes, des écoles et des usines.",
+            "Si le Sénégal transforme davantage ses produits sur place, il créera des emplois pour les jeunes, augmentera ses exportations et réduira sa dépendance aux importations."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Classer des métiers",
+      "enonce": "Classez dans l’artisanat d’art, de production ou de service : bijoutier, couturier, mécanicien, tapissier, menuisier, coiffeur.",
+      "corrige_etapes": [
+        "Artisanat d’art : le bijoutier et le tapissier.",
+        "Artisanat de production : le couturier et le menuisier.",
+        "Artisanat de service : le mécanicien et le coiffeur."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Localiser les industries",
+      "enonce": "Associez chaque ville à son activité : Rufisque, Taïba, Richard-Toll, Kédougou.",
+      "corrige_etapes": [
+        "Rufisque : cimenterie et industries de l’axe Dakar-Thiès.",
+        "Taïba : phosphates et engrais.",
+        "Richard-Toll : sucre de canne ; Kédougou : or de Sabodala."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calculer une valeur ajoutée",
+      "enonce": "Une conserverie achète du thon pour 6 000 000 FCFA et vend ses boîtes 10 000 000 FCFA. Calculez la valeur ajoutée.",
+      "corrige_etapes": [
+        "Valeur ajoutée = ventes moins achats : $10\\,000\\,000 - 6\\,000\\,000 = 4\\,000\\,000$ FCFA.",
+        "La transformation crée 4 000 000 FCFA de richesse.",
+        "Cette somme paie les salaires, l’énergie et les profits de l’usine."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "La concentration industrielle",
+      "enonce": "Expliquez pourquoi l’industrie est concentrée à Dakar et à Thiès.",
+      "corrige_etapes": [
+        "Le port et l’aéroport facilitent l’importation des machines et l’exportation des produits.",
+        "Le marché de la capitale est le plus grand du pays, avec beaucoup de consommateurs.",
+        "On y trouve aussi de la main-d’œuvre, de l’énergie et des services."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Les freins de l’industrie",
+      "enonce": "Citez trois freins à l’industrialisation et proposez une solution à chacun.",
+      "corrige_etapes": [
+        "Énergie chère : développer le solaire, l’éolien et le gaz national.",
+        "Concurrence des importations : soutenir la qualité des produits locaux et la consommation locale.",
+        "Peu de transformation : créer des parcs industriels et des usines de transformation sur place."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "L’artisanat et l’industrie",
+      "enonce": "Sujet : présentez l’artisanat et l’industrie du Sénégal, leurs limites et leurs perspectives.",
+      "corrige_etapes": [
+        "Introduction : artisanat et industrie créent des emplois et de la richesse.",
+        "Première partie : l’artisanat d’art, de production et de service forme beaucoup de jeunes mais reste informel.",
+        "Deuxième partie : l’industrie est concentrée sur l’axe Dakar-Thiès (agroalimentaire, ciment) avec des pôles miniers à Taïba, Kédougou et Matam.",
+        "Troisième partie : énergie chère, concurrence et faible transformation freinent le secteur ; parcs industriels, gaz, pétrole et énergies renouvelables ouvrent des perspectives.",
+        "Conclusion : transformer davantage les ressources sur place créera des emplois pour les jeunes."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel type d’artisanat fabrique des bijoux et des tapisseries ?",
+      "options": [
+        "L’artisanat d’art",
+        "L’artisanat de service",
+        "L’industrie lourde",
+        "La pêche"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thiès et Saint-Louis sont connus."
+    },
+    {
+      "question": "Quel métier relève de l’artisanat de service ?",
+      "options": [
+        "Le mécanicien",
+        "Le tapissier",
+        "Le sculpteur",
+        "Le potier"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il répare et entretient."
+    },
+    {
+      "question": "Quelle ville est liée à la tapisserie ?",
+      "options": [
+        "Thiès",
+        "Kédougou",
+        "Matam",
+        "Ziguinchor"
+      ],
+      "correctIndex": 0,
+      "explanation": "Manufacture des arts décoratifs."
+    },
+    {
+      "question": "Que produisent les Industries chimiques du Sénégal ?",
+      "options": [
+        "Des engrais et de l’acide phosphorique",
+        "Du sucre",
+        "Du ciment",
+        "De l’huile"
+      ],
+      "correctIndex": 0,
+      "explanation": "À partir des phosphates de Taïba."
+    },
+    {
+      "question": "Où exploite-t-on l’or ?",
+      "options": [
+        "À Sabodala près de Kédougou",
+        "À Saint-Louis",
+        "À Gorée",
+        "À Louga"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sénégal oriental."
+    },
+    {
+      "question": "Quelle branche industrielle est la première du pays ?",
+      "options": [
+        "L’agroalimentaire",
+        "L’aéronautique",
+        "L’automobile",
+        "L’informatique"
+      ],
+      "correctIndex": 0,
+      "explanation": "Huiles, sucre, conserves."
+    },
+    {
+      "question": "Que désigne la valeur ajoutée ?",
+      "options": [
+        "La richesse créée par la transformation",
+        "Le prix d’achat",
+        "Un impôt",
+        "Un salaire"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ventes moins achats."
+    },
+    {
+      "question": "Pourquoi l’industrie est-elle surtout à Dakar ?",
+      "options": [
+        "Port, marché et énergie",
+        "Climat froid",
+        "Montagnes",
+        "Désert"
+      ],
+      "correctIndex": 0,
+      "explanation": "Atouts de la capitale."
+    },
+    {
+      "question": "Quel frein pèse sur les usines ?",
+      "options": [
+        "Le coût de l’énergie",
+        "L’excès de pluie",
+        "La neige",
+        "Le manque de soleil"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’électricité est chère."
+    },
+    {
+      "question": "Quel champ offshore produit du pétrole ?",
+      "options": [
+        "Sangomar",
+        "Taïba",
+        "Sabodala",
+        "Richard-Toll"
+      ],
+      "correctIndex": 0,
+      "explanation": "Au large de Sangomar."
+    },
+    {
+      "question": "Que faire pour créer plus d’emplois industriels ?",
+      "options": [
+        "Transformer les matières premières sur place",
+        "Exporter tout brut",
+        "Fermer les usines",
+        "Arrêter les routes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Plus de valeur ajoutée locale."
+    }
+  ],
+  "fiche_memo": [
+    "Artisanat : d’art, de production, de service ; souvent informel.",
+    "Industrie : axe Dakar-Thiès, agroalimentaire, ciment, chimie.",
+    "Mines : phosphates (Taïba, Matam), or (Kédougou), zircon.",
+    "Hydrocarbures : pétrole de Sangomar, gaz de Grand Tortue Ahmeyim.",
+    "Freins : énergie chère, concurrence, peu de transformation.",
+    "Perspectives : parcs industriels, gaz, énergies renouvelables, transformation locale."
+  ],
+  "lexique": [
+    {
+      "terme": "Artisanat",
+      "definition": "Activité de fabrication ou de service faite surtout à la main."
+    },
+    {
+      "terme": "Industrie",
+      "definition": "Transformation de matières premières par des machines dans des usines."
+    },
+    {
+      "terme": "Secteur informel",
+      "definition": "Activités non déclarées sans protection sociale."
+    },
+    {
+      "terme": "Valeur ajoutée",
+      "definition": "Richesse créée par la transformation d’un produit."
+    },
+    {
+      "terme": "Industrie extractive",
+      "definition": "Activité qui extrait les richesses du sous-sol."
+    },
+    {
+      "terme": "Matière première",
+      "definition": "Produit brut non transformé."
+    },
+    {
+      "terme": "Parc industriel",
+      "definition": "Zone aménagée pour accueillir des usines."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que l’artisanat ?",
+      "back": "Une activité de fabrication ou de service faite surtout à la main."
+    },
+    {
+      "tag": "Types",
+      "front": "Quels sont les trois types d’artisanat ?",
+      "back": "D’art, de production et de service."
+    },
+    {
+      "tag": "Pôle",
+      "front": "Où se concentre l’industrie ?",
+      "back": "Sur l’axe Dakar-Thiès."
+    },
+    {
+      "tag": "Mine",
+      "front": "Où exploite-t-on les phosphates ?",
+      "back": "À Taïba et à Matam."
+    },
+    {
+      "tag": "Frein",
+      "front": "Citez un frein de l’industrie.",
+      "back": "Le coût de l’énergie."
+    },
+    {
+      "tag": "Mot",
+      "front": "Qu’est-ce que la valeur ajoutée ?",
+      "back": "La richesse créée par la transformation."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : Les activités économiques du Sénégal",
+  "resume_court": "Distinguer l’artisanat d’art, de production et de service, localiser les pôles industriels du Sénégal (axe Dakar-Thiès, Taïba, Kédougou, Richard-Toll, offshore), présenter les principales branches (agroalimentaire, chimie, matériaux, mines, hydrocarbures) et analyser les atouts et les freins de l’industrialisation.",
+  "schemas": [
+    {
+      "id": "5e-geo-17-poles-industriels",
+      "titre": "Schéma : pôles industriels et miniers du Sénégal",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de l’industrie sénégalaise : axe Dakar-Thiès pour l’agroalimentaire et le ciment, Taïba pour les phosphates, Kédougou pour l’or, Richard-Toll pour le sucre, Sangomar pour le pétrole\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les pôles industriels et miniers</text>\n  <rect x=\"20\" y=\"42\" width=\"330\" height=\"90\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"185\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Axe Dakar – Thiès</text><text x=\"185\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">agroalimentaire, ciment, chimie</text><text x=\"185\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Rufisque, Bargny, Diamniadio</text><text x=\"185\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">plus de la moitié des usines</text>\n  <rect x=\"370\" y=\"42\" width=\"330\" height=\"90\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"535\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Taïba et Matam</text><text x=\"535\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">phosphates et engrais</text><text x=\"535\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Industries chimiques du Sénégal</text><text x=\"535\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">acide phosphorique pour l’Inde</text>\n  <rect x=\"20\" y=\"150\" width=\"215\" height=\"90\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"127\" y=\"174\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Kédougou</text><text x=\"127\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">or de Sabodala</text><text x=\"127\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">exportation de lingots</text>\n  <rect x=\"252\" y=\"150\" width=\"215\" height=\"90\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"174\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Richard-Toll</text><text x=\"360\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">sucre de canne</text><text x=\"360\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Compagnie sucrière</text>\n  <rect x=\"485\" y=\"150\" width=\"215\" height=\"90\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"592\" y=\"174\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Offshore</text><text x=\"592\" y=\"196\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">pétrole de Sangomar</text><text x=\"592\" y=\"214\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">gaz du champ de GTA</text>\n  <text x=\"360\" y=\"280\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Peu de transformation locale : on exporte surtout des matières premières</text>\n  <text x=\"360\" y=\"302\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Transformer sur place crée de la valeur ajoutée et des emplois</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "L’axe Dakar-Thiès concentre la plupart des usines agroalimentaires et les cimenteries."
+        },
+        {
+          "num": 2,
+          "label": "Taïba, Kédougou, Richard-Toll et Matam sont des pôles liés à une ressource locale (phosphates, or, canne)."
+        },
+        {
+          "num": 3,
+          "label": "Sangomar et Grand Tortue Ahmeyim ouvrent l’ère du pétrole et du gaz."
+        }
+      ]
+    }
+  ]
+}

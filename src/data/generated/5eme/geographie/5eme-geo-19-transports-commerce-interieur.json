@@ -1,0 +1,477 @@
+{
+  "id": "5eme-geo-19-transports-commerce-interieur",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 19,
+  "titre_chapitre": "Transports et commerce intérieur",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Décrire les réseaux de transport.",
+    "Expliquer le rôle des loumas et des marchés urbains.",
+    "Définir secteur informel et désenclavement.",
+    "Présenter les projets de modernisation."
+  ],
+  "prerequis": [
+    "Connaître les villes et les régions du Sénégal.",
+    "Savoir lire une carte de réseau."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel transport est le plus utilisé au Sénégal ?",
+      "options": [
+        "La route",
+        "Le téléphérique",
+        "Le métro",
+        "Le paquebot"
+      ],
+      "correctIndex": 0,
+      "explanation": "Routes, cars rapides, taxis."
+    },
+    {
+      "question": "Qu’est-ce qu’un louma ?",
+      "options": [
+        "Un marché hebdomadaire rural",
+        "Une usine",
+        "Un port",
+        "Un aéroport"
+      ],
+      "correctIndex": 0,
+      "explanation": "Diaobé en est un exemple."
+    },
+    {
+      "question": "Quel aéroport accueille les vols internationaux ?",
+      "options": [
+        "AIBD à Diass",
+        "Podor",
+        "Matam",
+        "Kédougou"
+      ],
+      "correctIndex": 0,
+      "explanation": "Aéroport international Blaise Diagne."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Les infrastructures de transport",
+      "introduction": [
+        "Les **transports** permettent de déplacer les personnes et les marchandises. Un bon réseau relie les régions, rapproche les producteurs des clients et attire les investisseurs."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "La route, premier moyen de transport",
+          "contenu": [
+            "La **route** assure l’essentiel des déplacements de personnes et de marchandises. Le réseau est en **étoile** autour de Dakar : les grands axes partent de la capitale vers Saint-Louis par Louga, vers Tambacounda et Kidira par Kaolack, vers Ziguinchor en traversant la Gambie, et vers Touba. Des **autoroutes à péage** relient Dakar à Diamniadio, à l’aéroport de Diass et à Mbour, ainsi que Thiès à Touba (autoroute Ila Touba). Le **pont de Sénégambie**, ouvert à Farafenni en 2019, évite le bac et les longues attentes pour aller en Casamance.",
+            "Les habitants circulent en cars rapides, minibus, taxis, *Ndiaga Ndiaye* et charrettes. Les pistes rurales, souvent en terre, deviennent impraticables en hivernage, ce qui isole des villages entiers.",
+            "Le transport de marchandises se fait surtout par camions, depuis le port de Dakar vers Kaolack, Tambacounda, Kidira et Bamako, mais aussi par les camionnettes qui relient les villages aux louma. Les camions en surcharge abîment les routes et les accidents sont fréquents sur la route nationale 1, que beaucoup de conducteurs empruntent chaque jour."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Rail, mer, fleuve et air",
+          "contenu": [
+            "Le **chemin de fer** Dakar-Bamako, construit à l’époque coloniale, a perdu de son importance et demande une réhabilitation. Le **TER** (Train Express Régional) relie Dakar à Diamniadio puis à l’aéroport et transporte des dizaines de milliers de voyageurs par jour. Le **BRT** est un bus rapide sur voie réservée.",
+            "Le **port autonome de Dakar** est le premier port du pays et reçoit les produits importés, comme le riz et le pétrole, et exporte l’arachide, les phosphates et le poisson ; il dessert aussi le Mali. Les ports de Ziguinchor, de Kaolack et de Saint-Louis sont secondaires. Le fleuve Sénégal est navigable en saison de pluies jusqu’à Kayes, au Mali, et une liaison par bateau relie Dakar à Ziguinchor. L’**aéroport international Blaise Diagne** (AIBD), à Diass, a remplacé l’aéroport de Yoff ; des aérodromes secondaires desservent Ziguinchor, Saint-Louis, Tambacounda et Kédougou."
+          ],
+          "tableau": {
+            "titre": "Les réseaux de transport",
+            "headers": [
+              "Mode",
+              "Infrastructures",
+              "Rôle"
+            ],
+            "rows": [
+              [
+                "Route",
+                "Routes nationales, autoroutes, pont de Sénégambie",
+                "Transport principal des personnes et des biens"
+              ],
+              [
+                "Rail",
+                "TER Dakar-Diamniadio, ligne Dakar-Bamako",
+                "Banlieue de Dakar et fret vers le Mali"
+              ],
+              [
+                "Mer et fleuve",
+                "Port de Dakar, Ziguinchor, fleuve Sénégal",
+                "Import-export, liaison avec la Casamance"
+              ],
+              [
+                "Air",
+                "AIBD à Diass, aérodromes régionaux",
+                "Voyages internationaux, tourisme"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "5e-geo-19-reseaux"
+      ]
+    },
+    {
+      "titre": "Le commerce intérieur : loumas et marchés",
+      "introduction": [
+        "Le **commerce intérieur** regroupe les échanges de produits à l’intérieur du pays, des producteurs vers les consommateurs."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Les marchés ruraux : les loumas",
+          "contenu": [
+            "En milieu rural, les **loumas** sont des marchés hebdomadaires qui se tiennent un jour fixe de la semaine. Les paysans et les éleveurs y vendent leurs récoltes, leur bétail et leurs produits de cueillette, et achètent du sucre, du savon, des tissus, des outils et du pétrole. Les plus célèbres sont ceux de Diaobé, près de Kolda, qui attire des commerçants de Guinée, de Gambie et du Mali, de Dahra dans le Ferlo pour le bétail, et de Passy dans le Sine-Saloum.",
+            "Ces marchés sont des lieux de rencontre, d’information et de culture. Ils fixent les prix des produits agricoles de la saison et font vivre les transporteurs et les petits commerçants."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Le commerce en ville et le secteur informel",
+          "contenu": [
+            "En ville, le commerce combine de grands marchés traditionnels, comme Sandaga et Castor à Dakar, Ocass à Touba et le marché Zing de Kaolack, des boutiques de quartier, des supermarchés et un commerce en ligne qui progresse grâce au téléphone et au paiement mobile (Wave, Orange Money).",
+            "Une grande part du commerce relève du **secteur informel** : vendeurs ambulants, tabliers, petites boutiques non déclarées. Il fait vivre des centaines de milliers de familles et garantit des prix bas, mais ses acteurs sont peu protégés, paient peu d’impôts et manquent de crédit."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer la marge d’un commerçant",
+              "enonce": "Une commerçante de Kaolack achète 50 kg d’oignons à 400 FCFA le kilo et les revend 550 FCFA le kilo. Quel est son bénéfice ?",
+              "etapes": [
+                "Achat : $50 \\times 400 = 20\\,000$ FCFA.",
+                "Vente : $50 \\times 550 = 27\\,500$ FCFA.",
+                "Bénéfice : $27\\,500 - 20\\,000 = 7\\,500$ FCFA."
+              ],
+              "conclusion": "La commerçante gagne 7 500 FCFA sur cette vente, ce qui rémunère son travail et le transport."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Enjeux : fluidité et désenclavement",
+      "introduction": [
+        "Le développement des transports et du commerce dépend des routes, de la sécurité et de la gestion des villes."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Les difficultés actuelles",
+          "contenu": [
+            "Les routes sont encombrées dans la presqu’île de Dakar, où les embouteillages font perdre des heures de travail. Les véhicules sont souvent anciens et mal entretenus, ce qui cause de nombreux accidents. Les pistes rurales sont dégradées, ce qui empêche l’évacuation des récoltes vers les marchés et fait monter le prix des produits en ville. Certaines zones restent **enclavées**, c’est-à-dire difficiles d’accès : la Casamance, longtemps coupée par la Gambie, le Sénégal oriental et les îles du Saloum."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas réseau en étoile (toutes les routes partent de Dakar) et réseau maillé. Ne dites pas que le TER relie tout le pays : il relie Dakar à Diamniadio et à l’aéroport. Ne confondez pas commerce intérieur (dans le pays) et échanges extérieurs (avec l’étranger). Pour parler d’enclavement, donnez toujours une région précise et une solution (route, pont, bateau)."
+        },
+        {
+          "numero": "3.2",
+          "titre": "Moderniser et désenclaver",
+          "contenu": [
+            "Le Sénégal construit des autoroutes, rénove les routes nationales, goudronne les pistes de production, renouvelle les bus et développe le TER et le BRT. Le **pont de Sénégambie** a désenclavé la Casamance, et le **bac et les bateaux** entre Dakar et Ziguinchor, comme l’*Aline Sitoé Diatta*, assurent une autre liaison. Le projet de réhabilitation du chemin de fer Dakar-Bamako vise à relancer le fret vers le Mali. Des **plateformes logistiques** et des marchés modernes améliorent la conservation des produits et diminuent les pertes.",
+            "Ces investissements rapprochent les régions, facilitent la vente des récoltes, font baisser les prix et attirent les entreprises.",
+            "Pour les habitants, cela se traduit très concrètement : une famille de Kolda qui peut vendre ses mangues et son maïs à Dakar en une journée au lieu de trois obtient un meilleur prix, et un producteur de la vallée du fleuve qui dispose d’un camion frigorifique peut conserver ses oignons plus longtemps. Plus le réseau est fiable, moins les produits se perdent et plus les revenus des paysans progressent."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Définir les mots",
+      "enonce": "Définissez louma, désenclavement et secteur informel.",
+      "corrige_etapes": [
+        "Un louma est un marché hebdomadaire rural.",
+        "Le désenclavement est l’ensemble des actions qui rendent une région facile d’accès.",
+        "Le secteur informel regroupe les activités non déclarées et peu protégées, comme le commerce ambulant."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Associer transports et lieux",
+      "enonce": "Associez chaque infrastructure à son rôle : port de Dakar, AIBD, TER, pont de Sénégambie.",
+      "corrige_etapes": [
+        "Le port de Dakar reçoit et exporte les marchandises.",
+        "L’AIBD accueille les vols internationaux à Diass.",
+        "Le TER relie Dakar à Diamniadio ; le pont de Sénégambie facilite le voyage vers la Casamance."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calculer un bénéfice",
+      "enonce": "Un commerçant achète 80 kg de mangues à 300 FCFA le kilo et les revend 450 FCFA le kilo. Calculez son bénéfice.",
+      "corrige_etapes": [
+        "Achat : $80 \\times 300 = 24\\,000$ FCFA.",
+        "Vente : $80 \\times 450 = 36\\,000$ FCFA.",
+        "Bénéfice : $36\\,000 - 24\\,000 = 12\\,000$ FCFA."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Le rôle des loumas",
+      "enonce": "Expliquez l’importance des loumas pour les populations rurales.",
+      "corrige_etapes": [
+        "Les paysans y vendent leurs récoltes et leur bétail.",
+        "Ils y achètent des produits fabriqués qu’on ne produit pas au village.",
+        "Ces marchés font vivre des transporteurs et favorisent les échanges entre régions et avec les pays voisins."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "L’enclavement",
+      "enonce": "Montrez comment l’enclavement freine le développement d’une région et proposez deux solutions.",
+      "corrige_etapes": [
+        "Les récoltes sont difficiles à vendre et les produits se perdent.",
+        "Les prix des produits sont plus élevés et les services (santé, école) sont plus rares.",
+        "Solutions : routes et pistes rurales goudronnées, ponts et bateaux, électrification."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Transports et commerce",
+      "enonce": "Sujet : présentez les réseaux de transport du Sénégal, le commerce intérieur et les moyens de désenclaver le pays.",
+      "corrige_etapes": [
+        "Introduction : les transports et le commerce relient les producteurs aux consommateurs.",
+        "Première partie : route en étoile autour de Dakar, autoroutes, TER, port de Dakar et AIBD.",
+        "Deuxième partie : loumas ruraux, grands marchés urbains et secteur informel font circuler les produits.",
+        "Troisième partie : embouteillages, pistes dégradées et enclavement freinent l’économie ; pont de Sénégambie, autoroutes et rail réhabilité améliorent la situation.",
+        "Conclusion : un réseau fluide rapproche les régions et soutient le développement."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle forme a le réseau routier autour de Dakar ?",
+      "options": [
+        "Une étoile",
+        "Un cercle fermé",
+        "Une grille régulière",
+        "Une ligne unique"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les axes partent de la capitale."
+    },
+    {
+      "question": "Quel train relie Dakar à Diamniadio ?",
+      "options": [
+        "Le TER",
+        "Le métro",
+        "Le tramway",
+        "Le téléphérique"
+      ],
+      "correctIndex": 0,
+      "explanation": "Train Express Régional."
+    },
+    {
+      "question": "Quel est le premier port du pays ?",
+      "options": [
+        "Dakar",
+        "Saint-Louis",
+        "Kaolack",
+        "Joal"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il dessert aussi le Mali."
+    },
+    {
+      "question": "Où se trouve l’AIBD ?",
+      "options": [
+        "À Diass",
+        "À Yoff",
+        "À Podor",
+        "À Matam"
+      ],
+      "correctIndex": 0,
+      "explanation": "Aéroport Blaise Diagne."
+    },
+    {
+      "question": "Quel louma est très connu ?",
+      "options": [
+        "Diaobé",
+        "Gorée",
+        "Dakar-Plateau",
+        "Sandaga"
+      ],
+      "correctIndex": 0,
+      "explanation": "Près de Kolda."
+    },
+    {
+      "question": "Que signifie désenclaver ?",
+      "options": [
+        "Rendre une région accessible",
+        "Fermer une route",
+        "Détruire un port",
+        "Vendre un champ"
+      ],
+      "correctIndex": 0,
+      "explanation": "Routes, ponts, bateaux."
+    },
+    {
+      "question": "Quel ouvrage évite le bac vers la Casamance ?",
+      "options": [
+        "Le pont de Sénégambie",
+        "Le barrage de Diama",
+        "Le pont Faidherbe",
+        "Le TER"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il traverse la Gambie."
+    },
+    {
+      "question": "Quel est un marché urbain célèbre de Dakar ?",
+      "options": [
+        "Sandaga",
+        "Djoudj",
+        "Niokolo",
+        "Bandia"
+      ],
+      "correctIndex": 0,
+      "explanation": "Centre commercial historique."
+    },
+    {
+      "question": "Que désigne le secteur informel ?",
+      "options": [
+        "Des activités non déclarées",
+        "Des banques d’État",
+        "Des usines",
+        "Des ministères"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vendeurs ambulants."
+    },
+    {
+      "question": "Quel problème touche les routes de Dakar ?",
+      "options": [
+        "Les embouteillages",
+        "Le gel",
+        "Les avalanches",
+        "Les cyclones"
+      ],
+      "correctIndex": 0,
+      "explanation": "Presqu’île étroite."
+    },
+    {
+      "question": "Quel bateau relie Dakar à Ziguinchor ?",
+      "options": [
+        "L’Aline Sitoé Diatta",
+        "Le Titanic",
+        "La Santa Maria",
+        "Le France"
+      ],
+      "correctIndex": 0,
+      "explanation": "Liaison maritime."
+    }
+  ],
+  "fiche_memo": [
+    "Réseau routier en étoile autour de Dakar ; autoroutes Dakar-Mbour et Ila Touba.",
+    "Rail : TER Dakar-Diamniadio ; Dakar-Bamako à réhabiliter.",
+    "Port de Dakar, AIBD à Diass, liaison maritime Dakar-Ziguinchor.",
+    "Commerce rural : loumas (Diaobé, Dahra, Passy).",
+    "Commerce urbain : Sandaga, Castor, Ocass ; secteur informel.",
+    "Enjeux : fluidité urbaine, pistes rurales, désenclavement de la Casamance."
+  ],
+  "lexique": [
+    {
+      "terme": "Réseau en étoile",
+      "definition": "Routes qui partent toutes d’un même centre."
+    },
+    {
+      "terme": "Louma",
+      "definition": "Marché hebdomadaire rural."
+    },
+    {
+      "terme": "Désenclavement",
+      "definition": "Action rendant une région accessible."
+    },
+    {
+      "terme": "Secteur informel",
+      "definition": "Activités économiques non déclarées."
+    },
+    {
+      "terme": "Fret",
+      "definition": "Transport de marchandises."
+    },
+    {
+      "terme": "Piste rurale",
+      "definition": "Route de terre reliant les villages."
+    },
+    {
+      "terme": "Commerce intérieur",
+      "definition": "Échanges de produits à l’intérieur d’un pays."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Mot",
+      "front": "Qu’est-ce qu’un louma ?",
+      "back": "Un marché hebdomadaire rural."
+    },
+    {
+      "tag": "Réseau",
+      "front": "Quelle forme a le réseau routier ?",
+      "back": "Une étoile centrée sur Dakar."
+    },
+    {
+      "tag": "Rail",
+      "front": "Quel train dessert Diamniadio ?",
+      "back": "Le TER."
+    },
+    {
+      "tag": "Port",
+      "front": "Quel est le premier port ?",
+      "back": "Le port de Dakar."
+    },
+    {
+      "tag": "Pont",
+      "front": "Quel pont aide à aller en Casamance ?",
+      "back": "Le pont de Sénégambie."
+    },
+    {
+      "tag": "Mot",
+      "front": "Que signifie désenclaver ?",
+      "back": "Rendre une région facile d’accès."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : Les activités économiques du Sénégal",
+  "resume_court": "Décrire les réseaux de transport routier, ferroviaire, maritime et fluvial, aérien du Sénégal, expliquer le rôle des loumas et des marchés urbains dans le commerce intérieur, présenter le secteur informel et les efforts de désenclavement et de modernisation.",
+  "schemas": [
+    {
+      "id": "5e-geo-19-reseaux",
+      "titre": "Schéma : transports et commerce intérieur",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des transports et du commerce intérieur du Sénégal : routes en étoile autour de Dakar, autoroutes, port, aéroport, rail, loumas ruraux et grands marchés urbains\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Transports et commerce intérieur</text>\n  <rect x=\"20\" y=\"42\" width=\"160\" height=\"100\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"100\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Routes</text><text x=\"100\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">réseau en étoile</text><text x=\"100\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">autoroutes Dakar-Mbour,</text><text x=\"100\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Ila Touba</text>\n  <rect x=\"195\" y=\"42\" width=\"160\" height=\"100\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"275\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Rail</text><text x=\"275\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">TER Dakar-Diamniadio</text><text x=\"275\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Dakar-Bamako</text><text x=\"275\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">à réhabiliter</text>\n  <rect x=\"370\" y=\"42\" width=\"160\" height=\"100\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"450\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Mer et fleuve</text><text x=\"450\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Port de Dakar</text><text x=\"450\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Ziguinchor, Kaolack</text><text x=\"450\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">fleuve Sénégal</text>\n  <rect x=\"545\" y=\"42\" width=\"155\" height=\"100\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"622\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Air</text><text x=\"622\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">AIBD à Diass</text><text x=\"622\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">aérodromes régionaux</text>\n  <rect x=\"20\" y=\"165\" width=\"330\" height=\"90\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"185\" y=\"189\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Loumas : marchés hebdomadaires</text><text x=\"185\" y=\"209\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Diaobé, Dahra, Passy</text><text x=\"185\" y=\"227\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">récoltes, bétail, produits fabriqués</text>\n  <rect x=\"370\" y=\"165\" width=\"330\" height=\"90\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"535\" y=\"189\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Marchés urbains</text><text x=\"535\" y=\"209\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Sandaga, Castor, Ocass à Touba</text><text x=\"535\" y=\"227\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">boutiques, supermarchés, commerce en ligne</text>\n  <text x=\"360\" y=\"290\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Mieux relier les zones rurales aux villes fait baisser les prix</text>\n  <text x=\"360\" y=\"312\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Désenclaver, c’est réduire l’isolement des régions</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "La route, le rail, la mer et l’air forment les quatre grands réseaux de transport."
+        },
+        {
+          "num": 2,
+          "label": "Les loumas sont les marchés hebdomadaires des zones rurales."
+        },
+        {
+          "num": 3,
+          "label": "Les marchés urbains et le secteur informel assurent la vente aux citadins."
+        }
+      ]
+    }
+  ]
+}

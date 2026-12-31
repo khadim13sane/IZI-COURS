@@ -1,0 +1,463 @@
+{
+  "id": "5eme-geo-25-environnement-protection",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 25,
+  "titre_chapitre": "Les problèmes d’environnement et de protection de la nature",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Nommer et localiser les principaux problèmes d’environnement.",
+    "Distinguer causes naturelles et causes humaines.",
+    "Présenter les programmes de protection de la nature.",
+    "Proposer des gestes citoyens concrets."
+  ],
+  "prerequis": [
+    "Connaître les climats et la végétation du Sénégal.",
+    "Connaître les activités économiques (agriculture, pêche)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Qu’est-ce que la désertification ?",
+      "options": [
+        "L’avancée du désert et la perte de végétation",
+        "La construction d’une ville",
+        "Une pêche abondante",
+        "Une fête religieuse"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le sol s’appauvrit et la végétation disparaît."
+    },
+    {
+      "question": "Quelle ville du nord est menacée par la mer ?",
+      "options": [
+        "Saint-Louis",
+        "Tambacounda",
+        "Kédougou",
+        "Matam"
+      ],
+      "correctIndex": 0,
+      "explanation": "La Langue de Barbarie est fragile."
+    },
+    {
+      "question": "Que protège une aire marine protégée ?",
+      "options": [
+        "La vie dans la mer et sur la côte",
+        "Les routes",
+        "Les aéroports",
+        "Les écoles"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle limite la pêche et les pollutions."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Les grands problèmes d’environnement du Sénégal",
+      "introduction": [
+        "L’**environnement** est l’ensemble des éléments naturels (sol, eau, air, végétation, faune) dans lesquels vivent les êtres humains. Au Sénégal, la sécheresse, la croissance de la population et l’exploitation des ressources fragilisent cet équilibre."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Désertification et déforestation",
+          "contenu": [
+            "La **désertification** est la dégradation des terres dans les régions sèches : le sol perd sa fertilité, la végétation disparaît et le sable avance. Elle touche surtout le **Ferlo**, au nord du pays, le **Bassin arachidier** où les sols sont épuisés par des cultures répétées, et le nord de Louga. Les causes naturelles sont la baisse des pluies depuis les grandes sécheresses des années 1970 et 1980 et le vent qui emporte la terre nue.",
+            "Les causes humaines aggravent la situation : la **déforestation**, avec la coupe du bois pour la cuisine, le charbon de bois et le défrichement pour cultiver ; les **feux de brousse** ; le **surpâturage**, quand trop d’animaux broutent une zone et empêchent l’herbe de repousser. Au sud, en Casamance et à Kolda, la forêt recule à cause du charbon de bois et de l’exploitation illégale du bois."
+          ],
+          "tableau": {
+            "titre": "Quatre problèmes, leurs causes et les zones touchées",
+            "headers": [
+              "Problème",
+              "Causes principales",
+              "Zones touchées"
+            ],
+            "rows": [
+              [
+                "Désertification, déforestation",
+                "Manque de pluie, coupe du bois, feux de brousse, surpâturage",
+                "Ferlo, Bassin arachidier, Sud"
+              ],
+              [
+                "Érosion côtière",
+                "Montée de la mer, tempêtes, extraction de sable, constructions",
+                "Saint-Louis, Rufisque, Bargny, Saly"
+              ],
+              [
+                "Salinisation des terres",
+                "Remontée de la mer dans les fleuves, baisse des pluies",
+                "Sine-Saloum, Basse-Casamance, delta du fleuve Sénégal"
+              ],
+              [
+                "Pollutions urbaines et industrielles",
+                "Déchets, plastiques, eaux usées, fumées d’usines",
+                "Dakar, baie de Hann, grandes villes"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "1.2",
+          "titre": "Érosion côtière, salinisation et pollutions",
+          "contenu": [
+            "L’**érosion côtière** est le recul du rivage sous l’action des vagues. Elle menace la **Langue de Barbarie** à Saint-Louis, où des quartiers de pêcheurs ont dû être déplacés, ainsi que Rufisque, Bargny et la Petite Côte à Saly, où des maisons et des hôtels sont proches de l’eau. La montée du niveau de la mer, les tempêtes, l’extraction de sable sur les plages et les constructions trop proches de la mer expliquent ce recul.",
+            "La **salinisation** est l’augmentation du sel dans les terres et dans l’eau. Dans le **Sine-Saloum**, en **Basse-Casamance** et dans le delta du fleuve Sénégal, l’eau salée de la mer remonte dans les bras de fleuve, surtout quand les pluies sont faibles. Les rizières deviennent stériles : des familles de riziculteurs perdent leurs récoltes et doivent partir. Les **pollutions** sont fréquentes en ville : déchets plastiques qui bouchent les canaux, eaux usées, fumées des industries et des véhicules, comme dans la baie de Hann, à Dakar, où des usines rejettent leurs déchets."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "5e-geo-25-environnement"
+      ]
+    },
+    {
+      "titre": "Protéger la nature : les programmes et les acteurs",
+      "introduction": [
+        "Face à ces menaces, l’État, les collectivités, les organisations internationales et les citoyens agissent pour protéger la nature et restaurer les terres."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Les grands programmes de protection",
+          "contenu": [
+            "La **Grande Muraille Verte** est un projet de l’Union africaine : planter une bande d’arbres résistants à la sécheresse, d’environ 15 kilomètres de large, à travers le Sahel, de Dakar à Djibouti. Au Sénégal, elle traverse le **Ferlo** : on y plante des acacias et des arbres fruitiers, on aménage des puits et on restaure des terres pour les éleveurs. Dans le Sine-Saloum et en Casamance, on construit des **digues anti-sel** et de petits barrages pour empêcher l’eau salée de remonter et récupérer des rizières. On replante aussi la **mangrove**, une forêt de palétuviers qui protège les berges et nourrit les poissons et les huîtres.",
+            "Sur le littoral, on construit des **enrochements** et des digues de protection à Saint-Louis, à Rufisque et à Bargny, et l’on interdit l’extraction de sable sur certaines plages. Des **aires marines protégées** (Saint-Louis, Joal-Fadiouth, Bamboung dans le Sine-Saloum) limitent la pêche pour laisser les poissons se reproduire. Des **parcs nationaux** (Niokolo-Koba, Djoudj, Langue de Barbarie, delta du Saloum) protègent la faune et la flore, et plusieurs sont inscrits au patrimoine mondial de l’UNESCO.",
+            "Le Sénégal développe aussi des **énergies propres** pour moins brûler de bois : parcs solaires, comme celui de Bokhol dans le nord, et éoliens, comme celui de Taïba Ndiaye, près de Thiès. Le **gaz butane** et les **foyers améliorés**, qui consomment moins de charbon, réduisent la coupe des arbres. Une loi interdit les sacs plastiques minces pour limiter les déchets."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Les gestes citoyens",
+          "contenu": [
+            "Chaque habitant peut agir à son niveau : ne pas jeter de déchets dans la rue, les canaux ou la mer, trier et réutiliser le plastique, utiliser un cabas en tissu au marché, planter et arroser un arbre devant l’école ou la maison, économiser l’eau, éviter les feux de brousse et utiliser un foyer amélioré ou le gaz pour cuisiner. Lors de la journée nationale de reboisement, au moment de l’hivernage, élèves, associations et élus plantent des milliers d’arbres.",
+            "Les **associations** de quartier organisent des opérations de nettoyage appelées **Set Setal**, nées à Dakar à la fin des années 1980 : les jeunes balayent, peignent des fresques et évacuent les ordures. Ces gestes simples, répétés par des millions de personnes, comptent autant que les grands projets."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas désertification (perte de végétation et de fertilité des sols) et salinisation (excès de sel dans les terres irriguées ou côtières). Pour chaque problème, donnez toujours une cause, un lieu précis (Ferlo, Saint-Louis, Sine-Saloum, baie de Hann) et une solution. Ne dites pas que la Grande Muraille Verte est un mur de pierre : c’est une bande d’arbres plantés.",
+          "exemples_resolus": [
+            {
+              "titre": "Calculer une surface reboisée",
+              "enonce": "Un village du Ferlo plante des arbres sur 12 parcelles de 2,5 hectares chacune. Quelle surface a-t-il reboisée ?",
+              "etapes": [
+                "On multiplie le nombre de parcelles par la surface de chacune : $12 \\times 2{,}5 = 30$."
+              ],
+              "conclusion": "Le village a reboisé 30 hectares, soit 300 000 mètres carrés, une petite contribution à la Grande Muraille Verte."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Enjeux : concilier développement et protection",
+      "introduction": [
+        "Protéger la nature ne s’oppose pas au développement : c’est la condition pour qu’il dure."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Le développement durable",
+          "contenu": [
+            "Le **développement durable** est un développement qui répond aux besoins d’aujourd’hui sans compromettre ceux des générations futures. Une agriculture qui épuise les sols, une pêche qui vide la mer ou une ville qui rejette ses déchets sans les traiter nuisent à l’avenir des enfants. Au Sénégal, le développement durable passe par une agriculture qui préserve les sols (rotation des cultures, compost, arbres dans les champs), une pêche qui respecte les périodes de repos biologique, une urbanisation maîtrisée et des énergies renouvelables.",
+            "Le pays participe aussi aux efforts mondiaux contre le **changement climatique** : il est exposé à la montée de la mer, à la sécheresse et aux inondations, comme à Dakar et dans sa banlieue en hivernage, alors qu’il rejette très peu de gaz à effet de serre. La **sensibilisation** à l’école, à la radio et dans les quartiers est donc essentielle pour changer les habitudes."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Définir les mots",
+      "enonce": "Définissez désertification, érosion côtière et salinisation.",
+      "corrige_etapes": [
+        "La désertification est la perte de végétation et de fertilité des sols dans les régions sèches.",
+        "L’érosion côtière est le recul du rivage sous l’action des vagues et de la mer.",
+        "La salinisation est l’augmentation du sel dans les terres et dans l’eau, qui rend les sols stériles."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Associer problème et lieu",
+      "enonce": "Associez chaque problème à un lieu : érosion côtière, salinisation, désertification, pollution des eaux.",
+      "corrige_etapes": [
+        "Érosion côtière : Saint-Louis (Langue de Barbarie) ou Rufisque.",
+        "Salinisation : Sine-Saloum ou Basse-Casamance.",
+        "Désertification : Ferlo. Pollution des eaux : baie de Hann à Dakar."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calculer un reboisement",
+      "enonce": "Une école plante des arbres sur 8 parcelles de 1,5 hectare. Quelle surface est reboisée ?",
+      "corrige_etapes": [
+        "On multiplie : $8 \\times 1{,}5 = 12$.",
+        "La surface reboisée est de 12 hectares.",
+        "Chaque parcelle contribue à lutter contre l’avancée du désert."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Causes humaines de la déforestation",
+      "enonce": "Expliquez comment les activités humaines accélèrent la déforestation au Sénégal.",
+      "corrige_etapes": [
+        "La coupe du bois et la production de charbon pour cuisiner suppriment les arbres.",
+        "Le défrichement pour cultiver et les feux de brousse détruisent la forêt.",
+        "Le surpâturage empêche la repousse de l’herbe et des jeunes arbres."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "La Grande Muraille Verte",
+      "enonce": "Présentez la Grande Muraille Verte et ses effets attendus au Sénégal.",
+      "corrige_etapes": [
+        "C’est une bande d’arbres résistants à la sécheresse plantée à travers le Sahel, de Dakar à Djibouti, à l’initiative de l’Union africaine.",
+        "Au Sénégal, elle traverse le Ferlo avec des acacias, des puits et des terres restaurées.",
+        "Elle retient le sol, donne du fourrage aux éleveurs et freine la désertification."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Environnement et développement durable",
+      "enonce": "Sujet : présentez les principaux problèmes d’environnement du Sénégal et les moyens de protéger la nature.",
+      "corrige_etapes": [
+        "Introduction : la sécheresse, la croissance de la population et l’exploitation des ressources fragilisent l’environnement sénégalais.",
+        "Première partie : désertification et déforestation au Ferlo et au Sud, érosion côtière à Saint-Louis et Rufisque, salinisation au Sine-Saloum, pollutions à Dakar.",
+        "Deuxième partie : causes naturelles (manque de pluie, montée de la mer) et humaines (coupe du bois, feux, surpâturage, déchets).",
+        "Troisième partie : Grande Muraille Verte, digues anti-sel, aires marines protégées, énergies propres, gestes citoyens.",
+        "Conclusion : protéger la nature est la condition d’un développement durable."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Où se situe le Ferlo ?",
+      "options": [
+        "Au nord du Sénégal",
+        "Dans les Niayes",
+        "Sur la Petite Côte",
+        "À Gorée"
+      ],
+      "correctIndex": 0,
+      "explanation": "Zone sèche d’élevage."
+    },
+    {
+      "question": "Quelle ville subit une forte érosion côtière ?",
+      "options": [
+        "Saint-Louis",
+        "Kédougou",
+        "Tambacounda",
+        "Kaffrine"
+      ],
+      "correctIndex": 0,
+      "explanation": "Langue de Barbarie."
+    },
+    {
+      "question": "Que provoque la salinisation ?",
+      "options": [
+        "La stérilité des rizières",
+        "Des récoltes plus riches",
+        "Des pluies plus fortes",
+        "De nouveaux lacs"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le sel rend les sols inutilisables."
+    },
+    {
+      "question": "Dans quelle région la salinisation est-elle forte ?",
+      "options": [
+        "Sine-Saloum",
+        "Kédougou",
+        "Matam",
+        "Tambacounda"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’eau salée remonte dans les bras de mer."
+    },
+    {
+      "question": "Quel projet plante des arbres à travers le Sahel ?",
+      "options": [
+        "La Grande Muraille Verte",
+        "Le TER",
+        "Le PUDC",
+        "Le PSE"
+      ],
+      "correctIndex": 0,
+      "explanation": "Initiative de l’Union africaine."
+    },
+    {
+      "question": "Que construit-on pour freiner le sel ?",
+      "options": [
+        "Des digues anti-sel",
+        "Des stades",
+        "Des aéroports",
+        "Des ponts routiers"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elles bloquent l’eau salée."
+    },
+    {
+      "question": "Quelle forêt protège les berges du Saloum ?",
+      "options": [
+        "La mangrove",
+        "La forêt de sapins",
+        "La savane",
+        "La toundra"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les palétuviers retiennent les berges."
+    },
+    {
+      "question": "Quel parc est classé UNESCO au Sénégal ?",
+      "options": [
+        "Niokolo-Koba",
+        "Le parc de Hann",
+        "Le parc de Bel-Air",
+        "Le parc de Mbour"
+      ],
+      "correctIndex": 0,
+      "explanation": "Faune riche, dans le sud-est."
+    },
+    {
+      "question": "Quel geste aide à protéger l’environnement ?",
+      "options": [
+        "Utiliser un foyer amélioré ou le gaz",
+        "Brûler les déchets",
+        "Couper les jeunes arbres",
+        "Jeter le plastique à la mer"
+      ],
+      "correctIndex": 0,
+      "explanation": "Moins de bois coupé."
+    },
+    {
+      "question": "Que désigne le Set Setal ?",
+      "options": [
+        "Des opérations de nettoyage dans les quartiers",
+        "Un impôt",
+        "Un championnat",
+        "Un parc national"
+      ],
+      "correctIndex": 0,
+      "explanation": "Né à Dakar à la fin des années 1980."
+    },
+    {
+      "question": "Que veut le développement durable ?",
+      "options": [
+        "Répondre aux besoins actuels sans nuire aux générations futures",
+        "Épuiser les ressources vite",
+        "Arrêter toute activité",
+        "Détruire les forêts"
+      ],
+      "correctIndex": 0,
+      "explanation": "Penser à l’avenir."
+    }
+  ],
+  "fiche_memo": [
+    "Problèmes : désertification, déforestation, érosion côtière, salinisation, pollutions.",
+    "Lieux : Ferlo, Saint-Louis, Rufisque, Sine-Saloum, baie de Hann.",
+    "Causes : manque de pluie, coupe du bois, feux, surpâturage, déchets, montée de la mer.",
+    "Réponses : Grande Muraille Verte, digues anti-sel, aires marines protégées, parcs nationaux.",
+    "Énergies propres : solaire (Bokhol), éolien (Taïba Ndiaye), gaz et foyers améliorés.",
+    "Développement durable : répondre aux besoins d’aujourd’hui sans nuire à demain."
+  ],
+  "lexique": [
+    {
+      "terme": "Environnement",
+      "definition": "Ensemble des éléments naturels qui entourent les êtres vivants."
+    },
+    {
+      "terme": "Désertification",
+      "definition": "Perte de végétation et de fertilité des sols dans les zones sèches."
+    },
+    {
+      "terme": "Déforestation",
+      "definition": "Disparition des forêts à cause de la coupe et des feux."
+    },
+    {
+      "terme": "Érosion côtière",
+      "definition": "Recul du rivage sous l’action de la mer."
+    },
+    {
+      "terme": "Salinisation",
+      "definition": "Excès de sel dans les terres et dans l’eau."
+    },
+    {
+      "terme": "Aire marine protégée",
+      "definition": "Zone de mer où la pêche et les activités sont limitées."
+    },
+    {
+      "terme": "Développement durable",
+      "definition": "Développement qui préserve les ressources pour l’avenir."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Problème",
+      "front": "Qu’est-ce que la désertification ?",
+      "back": "La perte de végétation et de fertilité des sols."
+    },
+    {
+      "tag": "Lieu",
+      "front": "Où l’érosion côtière menace-t-elle la Langue de Barbarie ?",
+      "back": "À Saint-Louis."
+    },
+    {
+      "tag": "Lieu",
+      "front": "Où la salinisation est-elle forte ?",
+      "back": "Dans le Sine-Saloum et en Basse-Casamance."
+    },
+    {
+      "tag": "Projet",
+      "front": "Qu’est-ce que la Grande Muraille Verte ?",
+      "back": "Une bande d’arbres plantés à travers le Sahel."
+    },
+    {
+      "tag": "Geste",
+      "front": "Citez un geste citoyen pour la nature.",
+      "back": "Planter un arbre ou ne pas jeter de plastique."
+    },
+    {
+      "tag": "Notion",
+      "front": "Que veut le développement durable ?",
+      "back": "Protéger les ressources pour les générations futures."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 4 : Synthèse et enjeux du développement",
+  "resume_court": "Identifier les grands problèmes d’environnement du Sénégal (désertification, déforestation, érosion côtière, salinisation, pollutions), en expliquer les causes naturelles et humaines, localiser les zones touchées et présenter les moyens de protection : Grande Muraille Verte, digues anti-sel, aires marines protégées, énergies propres et gestes citoyens.",
+  "schemas": [
+    {
+      "id": "5e-geo-25-environnement",
+      "titre": "Schéma : problèmes d’environnement et protection",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des problèmes d’environnement au Sénégal et des réponses : désertification au Ferlo, érosion côtière à Saint-Louis et Rufisque, salinisation du Sine-Saloum, pollution à Dakar, et protection par la Grande Muraille Verte, les digues anti-sel, les aires marines protégées et les gestes citoyens\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Problèmes d’environnement et protection</text>\n  <rect x=\"20\" y=\"40\" width=\"320\" height=\"40\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"180\" y=\"65\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Quatre problèmes</text>\n  <rect x=\"380\" y=\"40\" width=\"320\" height=\"40\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"540\" y=\"65\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Des réponses</text>\n  <rect x=\"20\" y=\"95\" width=\"320\" height=\"50\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"180\" y=\"117\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Désertification et déforestation</text><text x=\"180\" y=\"135\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Ferlo, Bassin arachidier, Sud</text>\n  <rect x=\"20\" y=\"155\" width=\"320\" height=\"50\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"180\" y=\"177\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Érosion côtière</text><text x=\"180\" y=\"195\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Langue de Barbarie, Rufisque, Saly</text>\n  <rect x=\"20\" y=\"215\" width=\"320\" height=\"50\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"180\" y=\"237\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Salinisation des terres</text><text x=\"180\" y=\"255\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Sine-Saloum, Basse-Casamance, delta</text>\n  <rect x=\"20\" y=\"275\" width=\"320\" height=\"45\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"180\" y=\"296\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Pollutions urbaines et industrielles</text><text x=\"180\" y=\"312\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Baie de Hann, Dakar</text>\n  <rect x=\"380\" y=\"95\" width=\"320\" height=\"50\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"540\" y=\"117\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Grande Muraille Verte</text><text x=\"540\" y=\"135\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Reboisement à travers le Ferlo</text>\n  <rect x=\"380\" y=\"155\" width=\"320\" height=\"50\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"540\" y=\"177\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Protection du littoral</text><text x=\"540\" y=\"195\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Digues, enrochements, aires marines</text>\n  <rect x=\"380\" y=\"215\" width=\"320\" height=\"50\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"540\" y=\"237\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Digues anti-sel</text><text x=\"540\" y=\"255\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Barrages et récupération des terres</text>\n  <rect x=\"380\" y=\"275\" width=\"320\" height=\"45\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"540\" y=\"296\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Énergies propres et gestes citoyens</text><text x=\"540\" y=\"312\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Solaire, éolien, foyers améliorés</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Quatre problèmes : désertification et déforestation, érosion côtière, salinisation, pollutions."
+        },
+        {
+          "num": 2,
+          "label": "Face à chacun, une réponse : Grande Muraille Verte, protection du littoral, digues anti-sel, énergies propres et gestes citoyens."
+        }
+      ]
+    }
+  ]
+}

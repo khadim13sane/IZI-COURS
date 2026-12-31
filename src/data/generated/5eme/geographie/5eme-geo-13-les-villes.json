@@ -1,0 +1,485 @@
+{
+  "id": "5eme-geo-13-les-villes",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 13,
+  "titre_chapitre": "Les villes",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Définir urbanisation, agglomération et macrocéphalie.",
+    "Expliquer les causes de la croissance des villes sénégalaises.",
+    "Classer les principales villes selon leur fonction dominante.",
+    "Présenter les problèmes urbains et les solutions d’aménagement."
+  ],
+  "prerequis": [
+    "Connaître l’exode rural et la répartition de la population.",
+    "Savoir calculer un pourcentage."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Qu’appelle-t-on une ville ?",
+      "options": [
+        "Une grande localité où dominent les activités non agricoles",
+        "Un village de pêcheurs",
+        "Un champ cultivé",
+        "Une forêt classée"
+      ],
+      "correctIndex": 0,
+      "explanation": "Commerce, services et industrie y dominent."
+    },
+    {
+      "question": "Quelle est la capitale du Sénégal ?",
+      "options": [
+        "Dakar",
+        "Thiès",
+        "Kaolack",
+        "Saint-Louis"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dakar est aussi le premier port du pays."
+    },
+    {
+      "question": "Pourquoi les jeunes ruraux partent-ils vers les villes ?",
+      "options": [
+        "Pour chercher du travail et des services",
+        "Pour fuir la mer",
+        "Pour cultiver le mil",
+        "Pour garder les troupeaux"
+      ],
+      "correctIndex": 0,
+      "explanation": "Emplois, écoles et hôpitaux attirent."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Une urbanisation rapide mais déséquilibrée",
+      "introduction": [
+        "Une **ville** est une localité dont la population est nombreuse et dont les habitants travaillent surtout dans le commerce, les services, l’administration et l’industrie plutôt que dans les champs. L’**urbanisation** est la progression de la population vivant en ville. Au Sénégal, près d’un habitant sur deux vit aujourd’hui en milieu urbain, alors que le pays était très rural au moment de l’indépendance en 1960."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Pourquoi les villes grandissent-elles si vite ?",
+          "contenu": [
+            "Deux moteurs expliquent la croissance urbaine. Le premier est l’**accroissement naturel** : comme la population est jeune, les naissances sont nombreuses, y compris en ville. Le second est l’**exode rural** : chaque année, des jeunes quittent les campagnes du Ferlo, du fleuve, du Bassin arachidier ou de la Casamance à la recherche d’un emploi, d’une école, d’un hôpital ou simplement d’un revenu plus régulier qu’une récolte dépendant de la pluie.",
+            "À ces deux moteurs s’ajoute la **transformation de gros villages en villes**. Des localités qui n’étaient que des marchés ruraux ont dépassé le seuil de plusieurs milliers d’habitants parce qu’une route, un forage ou une usine s’y est installé. L’extension des limites des communes fait aussi passer dans la catégorie urbaine des quartiers qui étaient auparavant des villages de banlieue.",
+            "Cette croissance est rapide : en quelques décennies, la population urbaine a été multipliée par plusieurs fois. Les villes doivent donc accueillir chaque année des centaines de milliers de personnes de plus, ce qui demande de construire sans cesse des logements, des écoles, des routes, des réseaux d’eau et d’électricité."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "La macrocéphalie de Dakar",
+          "contenu": [
+            "Le réseau urbain sénégalais est dominé par une seule agglomération : **Dakar**. La région de Dakar couvre à peine 0,3 % du territoire national, mais elle abrite environ le quart des habitants du pays. Elle concentre le port, l’aéroport, les ministères, les sièges des banques, la majorité des industries, des universités et des hôpitaux spécialisés. On parle de **macrocéphalie** (littéralement « grosse tête ») lorsqu’une seule ville est beaucoup plus peuplée et plus puissante que toutes les autres.",
+            "Après Dakar, qui forme avec Pikine, Guédiawaye et Rufisque une immense agglomération, viennent **Touba**, devenue la deuxième ville du pays, puis Thiès, Kaolack, Saint-Louis, Mbour et Ziguinchor. L’écart entre Dakar et ces villes est très grand : il manque des villes moyennes capables de servir de relais et de retenir les migrants dans les régions."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer le poids de Dakar",
+              "enonce": "Un pays compte 18 millions d’habitants et la région de Dakar en compte 4,5 millions. Quelle part de la population vit à Dakar ?",
+              "etapes": [
+                "On divise puis on exprime en pourcentage : $\\dfrac{4{,}5}{18} = 0{,}25$.",
+                "Soit $0{,}25 \\times 100 = 25\\,\\%$."
+              ],
+              "conclusion": "Un habitant sur quatre vit dans la région de Dakar, sur une toute petite partie du territoire : c’est la macrocéphalie."
+            }
+          ]
+        }
+      ],
+      "schema_ids": [
+        "5e-geo-13-reseau-urbain"
+      ]
+    },
+    {
+      "titre": "Les fonctions des principales villes",
+      "introduction": [
+        "Chaque ville joue un rôle particulier dans l’organisation du pays. On appelle **fonction** l’activité principale qui fait vivre une ville et qui attire des habitants et des visiteurs."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Capitale, villes religieuses et carrefours",
+          "contenu": [
+            "**Dakar** cumule les fonctions : capitale politique, premier port, centre industriel, université Cheikh Anta Diop, aéroport international de Diass tout proche. **Touba**, fondée par Cheikh Ahmadou Bamba, est la métropole du mouridisme : elle accueille chaque année le grand Magal, rassemble des millions de pèlerins et possède de très grands marchés comme Ocass. **Thiès** est un carrefour ferroviaire et routier à l’entrée du Bassin arachidier, avec des industries et des écoles de formation.",
+            "**Kaolack** est un carrefour commercial au cœur du Bassin arachidier, connu pour son sel et son marché. **Saint-Louis**, ancienne capitale de l’Afrique-Occidentale française et classée au patrimoine mondial de l’UNESCO, vit de la pêche, du tourisme et de son université Gaston Berger. **Mbour** et Joal vivent de la pêche et du tourisme sur la Petite Côte. **Ziguinchor** est le pôle de la Casamance, relié à Dakar par la route et par le bateau."
+          ],
+          "tableau": {
+            "titre": "Les grandes villes et leurs fonctions",
+            "headers": [
+              "Ville",
+              "Fonction dominante",
+              "Atout principal"
+            ],
+            "rows": [
+              [
+                "Dakar",
+                "Capitale politique, économique et portuaire",
+                "Port, aéroport, administration"
+              ],
+              [
+                "Touba",
+                "Métropole religieuse et commerciale",
+                "Magal, grands marchés"
+              ],
+              [
+                "Thiès",
+                "Carrefour et ville industrielle",
+                "Rail et routes, formation"
+              ],
+              [
+                "Kaolack",
+                "Carrefour commercial",
+                "Arachide, sel, marché"
+              ],
+              [
+                "Saint-Louis",
+                "Ville historique et de pêche",
+                "Patrimoine UNESCO, université"
+              ],
+              [
+                "Ziguinchor",
+                "Pôle régional du Sud",
+                "Fleuve Casamance, tourisme"
+              ]
+            ]
+          }
+        },
+        {
+          "numero": "2.2",
+          "titre": "Le rôle des villes moyennes",
+          "contenu": [
+            "Les villes moyennes comme Kolda, Tambacounda, Kaffrine, Louga, Matam ou Fatick relient la capitale à l’intérieur du pays. Elles possèdent un marché, un hôpital régional, un lycée et des services administratifs. Quand elles se développent, les ruraux n’ont plus besoin d’aller jusqu’à Dakar pour se soigner ou étudier : elles freinent donc l’exode rural vers la capitale. Renforcer ces villes est une priorité de l’aménagement du territoire."
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Problèmes urbains et aménagements",
+      "introduction": [
+        "Une croissance trop rapide met les villes sous pression. Les pouvoirs publics cherchent à la maîtriser tout en répondant aux besoins des habitants."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Les défis des villes sénégalaises",
+          "contenu": [
+            "L’**étalement urbain** consiste en l’extension des villes sur les terres voisines. Autour de Dakar, il se traduit par des quartiers de banlieue construits parfois sans plan, sur des terrains non lotis, comme à Keur Massar ou à Pikine. Ces quartiers manquent souvent de rues bitumées, d’eau potable, d’égouts et d’écoles proches.",
+            "Pendant l’hivernage, les **inondations** frappent les banlieues construites dans d’anciennes zones basses, les Niayes asséchées, où l’eau de pluie s’accumule faute de drainage. Les **embouteillages** font perdre des heures aux habitants, car la presqu’île du Cap-Vert est étroite et n’a que peu d’axes d’entrée. S’y ajoutent la production de déchets, la pollution de l’air et le chômage des jeunes, souvent employés dans le commerce informel."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas urbanisation (progression de la part des citadins) et croissance d’une ville (augmentation de sa population). Ne dites pas que Dakar est une région sans campagne : on y trouve aussi des zones agricoles comme les Niayes. Pour présenter un problème urbain, donnez toujours sa cause, ses conséquences et une solution. Enfin, citez des exemples précis (Pikine pour les inondations, Dakar pour les embouteillages)."
+        },
+        {
+          "numero": "3.2",
+          "titre": "Désengorger Dakar : Diamniadio, TER et BRT",
+          "contenu": [
+            "Pour soulager la capitale, l’État a créé le **pôle urbain de Diamniadio**, à une trentaine de kilomètres de Dakar : on y trouve des ministères, un centre de conférences, une université, des logements et une zone industrielle. Le **Train Express Régional (TER)** relie Dakar à Diamniadio, puis vers l’aéroport international Blaise Diagne, et le **BRT**, un bus rapide sur voie réservée, relie Dakar à Guédiawaye.",
+            "Ces projets s’accompagnent d’efforts d’assainissement, de drainage des eaux de pluie et de construction de logements sociaux. À long terme, la meilleure solution reste de développer les villes de l’intérieur, afin que Touba, Kaolack, Saint-Louis et Ziguinchor offrent assez d’emplois et de services pour retenir les jeunes."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Définir les mots",
+      "enonce": "Définissez urbanisation, macrocéphalie et étalement urbain.",
+      "corrige_etapes": [
+        "L’urbanisation est la progression de la population qui vit en ville.",
+        "La macrocéphalie est la domination d’une seule très grande ville sur tout le réseau urbain d’un pays.",
+        "L’étalement urbain est l’extension de la ville sur les terrains voisins, souvent de façon désordonnée."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Associer ville et fonction",
+      "enonce": "Associez à chaque ville sa fonction principale : Dakar, Touba, Saint-Louis, Thiès.",
+      "corrige_etapes": [
+        "Dakar : capitale politique, économique et portuaire du pays.",
+        "Touba : métropole religieuse du mouridisme et grand centre commercial.",
+        "Saint-Louis : ancienne capitale, ville de pêche, de tourisme et d’université ; Thiès : carrefour ferroviaire et routier et ville industrielle."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calculer un pourcentage",
+      "enonce": "Un pays compte 16 millions d’habitants dont 7,5 millions vivent en ville. Calculez le taux d’urbanisation.",
+      "corrige_etapes": [
+        "On divise la population urbaine par la population totale : $\\dfrac{7{,}5}{16} \\approx 0{,}47$.",
+        "Le taux d’urbanisation vaut donc $0{,}47 \\times 100 \\approx 47\\,\\%$.",
+        "Près d’un habitant sur deux vit donc en ville."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Les causes de la croissance urbaine",
+      "enonce": "Expliquez pourquoi les villes sénégalaises grandissent si vite.",
+      "corrige_etapes": [
+        "L’accroissement naturel est élevé car la population est jeune et les naissances nombreuses.",
+        "L’exode rural amène des jeunes en quête d’emploi, d’école et de soins vers Dakar et les autres villes.",
+        "Des gros villages deviennent des villes grâce à une route, un marché ou une usine."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Les problèmes des banlieues",
+      "enonce": "Citez trois problèmes des quartiers de banlieue construits trop vite et proposez une solution à chacun.",
+      "corrige_etapes": [
+        "Inondations en hivernage : construire des canaux de drainage et des bassins de rétention.",
+        "Manque d’eau et d’égouts : étendre les réseaux avant de lotir les terrains.",
+        "Embouteillages : développer le TER et le BRT et créer des emplois hors du centre de Dakar."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Les villes du Sénégal",
+      "enonce": "Sujet : montrez que le réseau urbain sénégalais est déséquilibré, puis présentez les moyens d’y remédier.",
+      "corrige_etapes": [
+        "Introduction : près d’un Sénégalais sur deux vit en ville et les villes grandissent vite.",
+        "Première partie : Dakar concentre le quart de la population, le port, les ministères et l’industrie, c’est la macrocéphalie ; les autres villes comme Touba, Thiès ou Kaolack ont des fonctions plus limitées.",
+        "Deuxième partie : cette croissance crée des problèmes : étalement urbain, inondations à Pikine, embouteillages, chômage des jeunes.",
+        "Troisième partie : les solutions sont le pôle de Diamniadio, le TER, le BRT, l’assainissement et le développement des villes moyennes.",
+        "Conclusion : mieux répartir les emplois et les services entre les régions permettra de maîtriser l’urbanisation."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Qu’appelle-t-on macrocéphalie urbaine ?",
+      "options": [
+        "La domination d’une seule très grande ville",
+        "Une ville sans habitants",
+        "Une ville de montagne",
+        "Un village de pêcheurs"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dakar est dans ce cas."
+    },
+    {
+      "question": "Quelle est la deuxième ville du Sénégal ?",
+      "options": [
+        "Touba",
+        "Ziguinchor",
+        "Matam",
+        "Kédougou"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle accueille le Magal."
+    },
+    {
+      "question": "Quel pôle urbain a été créé pour désengorger Dakar ?",
+      "options": [
+        "Diamniadio",
+        "Podor",
+        "Bakel",
+        "Kidira"
+      ],
+      "correctIndex": 0,
+      "explanation": "On y trouve ministères et université."
+    },
+    {
+      "question": "Quel train relie Dakar à Diamniadio ?",
+      "options": [
+        "Le TER",
+        "Le métro souterrain",
+        "Le téléphérique",
+        "Le tramway"
+      ],
+      "correctIndex": 0,
+      "explanation": "Train Express Régional."
+    },
+    {
+      "question": "Quelle ville est un grand carrefour du Bassin arachidier ?",
+      "options": [
+        "Kaolack",
+        "Saint-Louis",
+        "Kédougou",
+        "Podor"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle est célèbre pour son sel et son marché."
+    },
+    {
+      "question": "Quelle est la fonction de Saint-Louis ?",
+      "options": [
+        "Ville historique, de pêche et de tourisme",
+        "Capitale actuelle",
+        "Port minier",
+        "Centre pétrolier"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ancienne capitale classée à l’UNESCO."
+    },
+    {
+      "question": "Que provoque l’étalement urbain en banlieue ?",
+      "options": [
+        "Des quartiers sans réseaux suffisants",
+        "Plus de forêts",
+        "Moins d’habitants",
+        "Un climat plus froid"
+      ],
+      "correctIndex": 0,
+      "explanation": "Eau, égouts et routes manquent."
+    },
+    {
+      "question": "Quelle saison est la plus dangereuse pour les inondations en banlieue ?",
+      "options": [
+        "L’hivernage",
+        "La saison sèche",
+        "L’harmattan",
+        "La nuit"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les pluies s’accumulent dans les zones basses."
+    },
+    {
+      "question": "Quel est le rôle des villes moyennes ?",
+      "options": [
+        "Relayer Dakar dans les régions",
+        "Remplacer les villages",
+        "Fermer les écoles",
+        "Bloquer les routes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elles retiennent les migrants."
+    },
+    {
+      "question": "Quelle part de la population vit à Dakar environ ?",
+      "options": [
+        "Le quart",
+        "Le centième",
+        "Les trois quarts",
+        "La totalité"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sur 0,3 % du territoire."
+    },
+    {
+      "question": "Quel moyen de transport rapide relie Dakar à Guédiawaye ?",
+      "options": [
+        "Le BRT",
+        "Le bateau",
+        "L’avion",
+        "Le chemin de fer à vapeur"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bus sur voie réservée."
+    }
+  ],
+  "fiche_memo": [
+    "Près d’un Sénégalais sur deux vit en ville ; l’urbanisation est rapide.",
+    "Causes : accroissement naturel, exode rural, villages devenus villes.",
+    "Macrocéphalie : Dakar concentre le quart de la population, le port et l’administration.",
+    "Fonctions : Touba religieuse, Thiès carrefour, Kaolack commerce, Saint-Louis histoire et pêche.",
+    "Problèmes : étalement, inondations, embouteillages, chômage des jeunes.",
+    "Solutions : Diamniadio, TER, BRT, assainissement, villes moyennes."
+  ],
+  "lexique": [
+    {
+      "terme": "Ville",
+      "definition": "Localité nombreuse où dominent commerce, services et industrie."
+    },
+    {
+      "terme": "Urbanisation",
+      "definition": "Progression de la part de la population vivant en ville."
+    },
+    {
+      "terme": "Macrocéphalie",
+      "definition": "Domination écrasante d’une seule ville sur un pays."
+    },
+    {
+      "terme": "Agglomération",
+      "definition": "Ville et banlieues qui forment un seul ensemble bâti."
+    },
+    {
+      "terme": "Étalement urbain",
+      "definition": "Extension désordonnée de la ville sur les terrains voisins."
+    },
+    {
+      "terme": "Fonction urbaine",
+      "definition": "Activité principale qui fait vivre une ville."
+    },
+    {
+      "terme": "Pôle urbain",
+      "definition": "Nouvelle ville créée pour répartir emplois et logements."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Mot",
+      "front": "Que signifie macrocéphalie ?",
+      "back": "La domination d’une seule très grande ville."
+    },
+    {
+      "tag": "Ville",
+      "front": "Quelle est la fonction de Touba ?",
+      "back": "Métropole religieuse et commerciale."
+    },
+    {
+      "tag": "Ville",
+      "front": "Pourquoi Thiès est-elle importante ?",
+      "back": "Carrefour de routes et de rail, ville industrielle."
+    },
+    {
+      "tag": "Cause",
+      "front": "Citez une cause de la croissance urbaine.",
+      "back": "L’exode rural ou l’accroissement naturel."
+    },
+    {
+      "tag": "Projet",
+      "front": "Quel pôle désengorge Dakar ?",
+      "back": "Diamniadio."
+    },
+    {
+      "tag": "Transport",
+      "front": "Que signifie TER ?",
+      "back": "Train Express Régional."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 2 : La population du Sénégal",
+  "resume_court": "Mesurer l’urbanisation du Sénégal et expliquer la croissance rapide des villes, reconnaître la macrocéphalie de Dakar, classer les grandes villes selon leurs fonctions et analyser les défis urbains (logement, inondations, transports) ainsi que les réponses apportées comme Diamniadio, le TER et le BRT.",
+  "schemas": [
+    {
+      "id": "5e-geo-13-reseau-urbain",
+      "titre": "Schéma : le réseau urbain du Sénégal",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma de la hiérarchie urbaine du Sénégal : Dakar en tête, puis Touba, Thiès, Kaolack, Saint-Louis, Mbour et Ziguinchor, avec leurs fonctions\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Le réseau urbain du Sénégal</text>\n  <rect x=\"250\" y=\"40\" width=\"220\" height=\"62\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"360\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Dakar : capitale</text><text x=\"360\" y=\"84\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">politique, port, industrie</text>\n  <rect x=\"40\" y=\"125\" width=\"200\" height=\"62\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"140\" y=\"149\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Touba : 2e ville</text><text x=\"140\" y=\"169\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">religieuse et commerciale</text>\n  <rect x=\"260\" y=\"125\" width=\"200\" height=\"62\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"149\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Thiès : carrefour</text><text x=\"360\" y=\"169\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">rail, route, industrie</text>\n  <rect x=\"480\" y=\"125\" width=\"200\" height=\"62\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"580\" y=\"149\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Kaolack : carrefour</text><text x=\"580\" y=\"169\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">commerce, sel, arachide</text>\n  <rect x=\"40\" y=\"210\" width=\"200\" height=\"58\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"140\" y=\"233\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Saint-Louis : ancienne</text><text x=\"140\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">capitale, pêche, tourisme</text>\n  <rect x=\"260\" y=\"210\" width=\"200\" height=\"58\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"360\" y=\"233\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Mbour : pêche</text><text x=\"360\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">et tourisme, Petite Côte</text>\n  <rect x=\"480\" y=\"210\" width=\"200\" height=\"58\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"580\" y=\"233\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Ziguinchor : pôle</text><text x=\"580\" y=\"252\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">du Sud, Casamance</text>\n  <text x=\"360\" y=\"300\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Un réseau urbain dominé par Dakar : c’est la macrocéphalie</text>\n  <text x=\"360\" y=\"320\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Les villes secondaires servent de relais dans les régions</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Dakar domine tout le réseau urbain par sa population et ses fonctions : c’est la macrocéphalie."
+        },
+        {
+          "num": 2,
+          "label": "Touba, Thiès et Kaolack sont de grands carrefours religieux, routiers et commerciaux."
+        },
+        {
+          "num": 3,
+          "label": "Saint-Louis, Mbour et Ziguinchor sont des relais régionaux liés à la pêche, au tourisme et à la Casamance."
+        }
+      ]
+    }
+  ]
+}

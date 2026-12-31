@@ -1,0 +1,479 @@
+{
+  "id": "5eme-geo-15-elevage",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 15,
+  "titre_chapitre": "L’élevage",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Citer les espèces et les races élevées.",
+    "Comparer élevage extensif et élevage intensif.",
+    "Expliquer le rôle économique et social de l’élevage.",
+    "Présenter les contraintes et les solutions."
+  ],
+  "prerequis": [
+    "Connaître la steppe du Ferlo.",
+    "Connaître la notion de transhumance."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Que désigne la transhumance ?",
+      "options": [
+        "Le déplacement saisonnier des troupeaux",
+        "Un marché hebdomadaire",
+        "Un barrage",
+        "Une culture irriguée"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surtout dans le Ferlo."
+    },
+    {
+      "question": "Quel animal est très demandé pour la Tabaski ?",
+      "options": [
+        "Le mouton",
+        "Le poisson",
+        "La girafe",
+        "Le zèbre"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le mouton est sacrifié pendant la fête."
+    },
+    {
+      "question": "Quelle zone est la plus pastorale du pays ?",
+      "options": [
+        "Le Ferlo",
+        "Les Niayes",
+        "La Petite Côte",
+        "Gorée"
+      ],
+      "correctIndex": 0,
+      "explanation": "Steppe peuplée d’éleveurs peuls."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Un cheptel abondant et deux modes d’élevage",
+      "introduction": [
+        "Le **cheptel** est l’ensemble des animaux élevés dans un pays. Le Sénégal possède plusieurs millions de bovins, de moutons et de chèvres, ainsi que des chevaux, des ânes et une volaille très nombreuse. L’élevage est une activité très ancienne, surtout chez les Peuls."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les espèces et les races",
+          "contenu": [
+            "Les **bovins** comprennent le zébu **gobra**, grand et résistant à la chaleur, élevé dans le Ferlo et le Nord, et le taurin **ndama**, plus petit, qui résiste à la mouche tsé-tsé et à la maladie du sommeil et vit au Sud, en Casamance et au Sénégal oriental. Les **ovins** sont des moutons, dont les races Touabire et Peul-peul du Nord et le célèbre mouton **ladoum**, très recherché et très cher. Les **caprins** (chèvres) vivent partout, y compris dans les villages les plus pauvres.",
+            "Les chevaux et les ânes servent à la traction des charrettes et des charrues. L’**aviculture**, élevage de poulets de chair et de poules pondeuses, s’est beaucoup développée autour de Dakar, Thiès et Mbour pour nourrir les villes."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Élevage extensif et élevage intensif",
+          "contenu": [
+            "L’**élevage extensif** domine dans le Ferlo et la vallée du fleuve. Les animaux broutent sur de vastes pâturages naturels et se déplacent selon la saison : c’est la **transhumance**. En hivernage, les troupeaux restent dans le Ferlo où l’herbe pousse et où des mares se forment ; en saison sèche, ils descendent vers le fleuve et le sud, guidés par les forages et les points d’eau. Cet élevage demande peu d’argent mais beaucoup d’espace, et il fournit des animaux maigres.",
+            "L’**élevage intensif** se développe autour des grandes villes. Les animaux restent dans des enclos ou des fermes, reçoivent du fourrage, des tourteaux d’arachide et des compléments achetés, et sont vaccinés. L’**embouche** consiste à engraisser en quelques mois des bovins et des moutons avant la vente, par exemple avant la Tabaski. Les fermes laitières et les poulaillers modernes appartiennent à la même logique : produire plus sur peu d’espace, avec plus de capital."
+          ],
+          "tableau": {
+            "titre": "Comparer les deux modes d’élevage",
+            "headers": [
+              "Critère",
+              "Élevage extensif",
+              "Élevage intensif"
+            ],
+            "rows": [
+              [
+                "Lieu",
+                "Ferlo, vallée du fleuve",
+                "Périphérie de Dakar, Thiès, Kaolack"
+              ],
+              [
+                "Alimentation",
+                "Herbe et pâturages naturels",
+                "Fourrage et aliments achetés"
+              ],
+              [
+                "Mobilité",
+                "Troupeaux déplacés (transhumance)",
+                "Animaux en enclos, sédentaires"
+              ],
+              [
+                "Capital",
+                "Faible",
+                "Élevé"
+              ],
+              [
+                "Production",
+                "Viande, lait, cuirs, en quantité modérée",
+                "Viande, lait et œufs plus abondants"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "5e-geo-15-modes-elevage"
+      ]
+    },
+    {
+      "titre": "Rôle économique et social",
+      "introduction": [
+        "L’élevage fait vivre de nombreuses familles, au-delà de la simple production de viande."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Des produits et des services multiples",
+          "contenu": [
+            "L’élevage fournit la **viande**, le **lait**, les **œufs**, les **cuirs et peaux** utilisés par les tanneurs et les cordonniers, et le **fumier**, un engrais naturel qui fertilise les champs du Bassin arachidier. Les bœufs, les chevaux et les ânes assurent la **traction animale** : charrues, charrettes, transport de l’eau et des récoltes. Pour beaucoup de familles, le troupeau est aussi une **épargne vivante** : on vend un animal pour payer l’école, la santé ou une cérémonie.",
+            "Les fêtes religieuses comme la **Tabaski** provoquent une très forte demande de moutons : les marchés de bétail de Dakar, comme celui de Dahra ou de Keur Massar, se remplissent de camions venus du Ferlo et de la Mauritanie. L’élevage emploie ainsi des éleveurs, des bouviers, des commerçants, des transporteurs et des bouchers."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer le gain d’une embouche",
+              "enonce": "Un éleveur achète un mouton 60 000 FCFA, dépense 25 000 FCFA en aliment et soins, puis le vend 120 000 FCFA avant la Tabaski. Quel est son bénéfice ?",
+              "etapes": [
+                "Coût total : $60\\,000 + 25\\,000 = 85\\,000$ FCFA.",
+                "Bénéfice : $120\\,000 - 85\\,000 = 35\\,000$ FCFA."
+              ],
+              "conclusion": "L’éleveur gagne 35 000 FCFA par mouton, ce qui explique l’intérêt de l’embouche."
+            }
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Élevage et agriculture, des activités liées",
+          "contenu": [
+            "Agriculteurs et éleveurs sont complémentaires : après la récolte, les troupeaux mangent les résidus de culture et fument les champs. Mais la concurrence pour l’espace crée aussi des conflits : un troupeau qui entre dans un champ de mil avant la récolte provoque des disputes, parfois graves. Les **couloirs de passage** et les règles de la transhumance servent à éviter ces conflits."
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Contraintes et modernisation",
+      "introduction": [
+        "Malgré son importance, l’élevage sénégalais est freiné par plusieurs obstacles, et le pays importe encore du lait en poudre."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Les difficultés de l’élevage",
+          "contenu": [
+            "La principale contrainte est le **manque d’eau et de fourrage** pendant la saison sèche, aggravé par les sécheresses : les bêtes maigrissent, certaines meurent. Les **feux de brousse** détruisent les pâturages, les **maladies animales** (peste, charbon, trypanosomiase) déciment les troupeaux faute de vaccination suffisante, et les **vols de bétail** découragent les éleveurs. Enfin, les races locales produisent peu de lait : une vache locale donne bien moins qu’une vache de race améliorée.",
+            "Les prix des aliments pour animaux, le coût de l’électricité pour les poulaillers et la concurrence des poulets et du lait en poudre importés compliquent aussi la tâche des éleveurs."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas élevage extensif (pâturages naturels, troupeaux mobiles) et intensif (animaux nourris en enclos). Ne dites pas que la transhumance est un exode rural : les troupeaux reviennent dans leur zone de départ. N’oubliez pas que le troupeau est aussi une épargne et un moyen de travail. Pour présenter une contrainte, ajoutez toujours une solution adaptée (forage, vaccination, pare-feu)."
+        },
+        {
+          "numero": "3.2",
+          "titre": "Les voies d’amélioration",
+          "contenu": [
+            "Pour moderniser l’élevage, l’État et ses partenaires créent des **forages pastoraux** équipés d’abreuvoirs dans le Ferlo, des pare-feux contre les incendies et des campagnes de **vaccination** gratuites. Ils soutiennent l’**insémination artificielle** pour améliorer les races laitières, la culture de fourrage et la création d’**unités laitières** qui collectent le lait local, comme à Richard-Toll, à Dahra ou à Kolda. Des marchés à bétail mieux organisés, des abattoirs modernes et des circuits de froid améliorent la vente de la viande.",
+            "L’objectif est de produire plus de lait, de viande et d’œufs au Sénégal pour réduire les importations et garantir un revenu stable aux éleveurs."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Définir les mots",
+      "enonce": "Définissez cheptel, transhumance et embouche.",
+      "corrige_etapes": [
+        "Le cheptel est l’ensemble des animaux élevés dans un pays.",
+        "La transhumance est le déplacement saisonnier des troupeaux à la recherche d’eau et d’herbe.",
+        "L’embouche est l’engraissement intensif d’animaux à l’étable avant la vente."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Associer race et zone",
+      "enonce": "Associez chaque race à sa zone d’élevage : zébu gobra, taurin ndama, mouton ladoum.",
+      "corrige_etapes": [
+        "Le zébu gobra est élevé dans le Ferlo et le Nord, zones sèches.",
+        "Le taurin ndama vit au Sud car il résiste à la mouche tsé-tsé.",
+        "Le mouton ladoum est un mouton de race recherchée, vendu très cher à Dakar, notamment pour la Tabaski."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calculer un bénéfice",
+      "enonce": "Un éleveur achète un mouton 45 000 FCFA, dépense 15 000 FCFA pour le nourrir et le vend 90 000 FCFA. Calculez son bénéfice.",
+      "corrige_etapes": [
+        "Coût total : $45\\,000 + 15\\,000 = 60\\,000$ FCFA.",
+        "Bénéfice : $90\\,000 - 60\\,000 = 30\\,000$ FCFA.",
+        "L’embouche rapporte donc 30 000 FCFA par mouton à l’éleveur."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Comparer deux modes d’élevage",
+      "enonce": "Comparez l’élevage extensif et l’élevage intensif sur trois critères.",
+      "corrige_etapes": [
+        "Lieu : extensif dans le Ferlo, intensif autour des villes.",
+        "Alimentation : herbe naturelle d’un côté, fourrage et aliments achetés de l’autre.",
+        "Mobilité et capital : troupeaux mobiles et peu de capital d’un côté, animaux en enclos et plus d’investissement de l’autre."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Les liens avec l’agriculture",
+      "enonce": "Montrez que l’élevage et l’agriculture sont complémentaires mais peuvent s’opposer.",
+      "corrige_etapes": [
+        "Le fumier des troupeaux fertilise les champs et la traction animale aide à cultiver.",
+        "Après la récolte, les animaux mangent les résidus de culture.",
+        "Mais un troupeau qui entre dans un champ avant la récolte provoque des conflits ; des couloirs de passage les évitent."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "L’élevage au Sénégal",
+      "enonce": "Sujet : présentez l’élevage sénégalais, son rôle économique, ses difficultés et les moyens de l’améliorer.",
+      "corrige_etapes": [
+        "Introduction : le Sénégal possède un important cheptel et une longue tradition pastorale.",
+        "Première partie : bovins, ovins, caprins et volaille ; élevage extensif transhumant du Ferlo et élevage intensif périurbain.",
+        "Deuxième partie : viande, lait, cuirs, fumier, traction, épargne et demande de moutons pour la Tabaski.",
+        "Troisième partie : manque d’eau et de fourrage, feux de brousse, maladies, vols ; solutions par les forages, la vaccination, l’insémination et les laiteries.",
+        "Conclusion : moderniser l’élevage permettra de produire plus de lait et de viande localement et d’améliorer le revenu des éleveurs."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle zone est le cœur de l’élevage extensif ?",
+      "options": [
+        "Le Ferlo",
+        "Le Cap-Vert",
+        "La Basse-Casamance",
+        "Gorée"
+      ],
+      "correctIndex": 0,
+      "explanation": "Steppe de l’éleveur peul."
+    },
+    {
+      "question": "Quelle race bovine résiste à la tsé-tsé ?",
+      "options": [
+        "Le ndama",
+        "Le zébu gobra",
+        "Le ladoum",
+        "Le cheval"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle vit au Sud."
+    },
+    {
+      "question": "Qu’est-ce que l’embouche ?",
+      "options": [
+        "L’engraissement intensif des animaux",
+        "Une maladie",
+        "Une danse",
+        "Un feu de brousse"
+      ],
+      "correctIndex": 0,
+      "explanation": "Avant la vente."
+    },
+    {
+      "question": "Quel animal est le plus demandé à la Tabaski ?",
+      "options": [
+        "Le mouton",
+        "Le poisson",
+        "Le cheval",
+        "Le chameau"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sacrifice de la fête."
+    },
+    {
+      "question": "Que fournit le fumier au paysan ?",
+      "options": [
+        "Un engrais naturel",
+        "De l’eau",
+        "Du sel",
+        "Du sable"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il fertilise les champs."
+    },
+    {
+      "question": "Quel élevage s’est développé près des villes pour les poulets et les œufs ?",
+      "options": [
+        "L’aviculture",
+        "La chasse",
+        "L’élevage de rennes",
+        "La pêche"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dakar, Thiès, Mbour."
+    },
+    {
+      "question": "Que fait la transhumance ?",
+      "options": [
+        "Déplacer les troupeaux selon les saisons",
+        "Fixer les troupeaux",
+        "Vendre les récoltes",
+        "Creuser des puits"
+      ],
+      "correctIndex": 0,
+      "explanation": "Eau et pâturages."
+    },
+    {
+      "question": "Quel danger détruit les pâturages ?",
+      "options": [
+        "Les feux de brousse",
+        "La neige",
+        "Les volcans",
+        "Les icebergs"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les pare-feux les limitent."
+    },
+    {
+      "question": "Que sont les forages pastoraux ?",
+      "options": [
+        "Des points d’eau pour le bétail",
+        "Des routes",
+        "Des écoles",
+        "Des marchés"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surtout dans le Ferlo."
+    },
+    {
+      "question": "À quoi servent les cuirs et peaux ?",
+      "options": [
+        "À fabriquer sacs et chaussures",
+        "À faire du sel",
+        "À irriguer",
+        "À tailler le bois"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tannerie et cordonnerie."
+    },
+    {
+      "question": "Pourquoi l’insémination artificielle est-elle utile ?",
+      "options": [
+        "Elle améliore les races laitières",
+        "Elle supprime les maladies",
+        "Elle crée des pâturages",
+        "Elle remplace les forages"
+      ],
+      "correctIndex": 0,
+      "explanation": "Plus de lait par vache."
+    }
+  ],
+  "fiche_memo": [
+    "Cheptel : bovins (gobra, ndama), ovins (ladoum), caprins, volaille.",
+    "Élevage extensif : Ferlo, transhumance, pâturages naturels.",
+    "Élevage intensif : autour des villes, embouche, aviculture, laiteries.",
+    "Rôles : viande, lait, cuirs, fumier, traction, épargne, Tabaski.",
+    "Contraintes : eau, fourrage, feux, maladies, vols de bétail.",
+    "Solutions : forages, vaccination, insémination, unités laitières."
+  ],
+  "lexique": [
+    {
+      "terme": "Cheptel",
+      "definition": "Ensemble des animaux élevés dans un pays."
+    },
+    {
+      "terme": "Élevage extensif",
+      "definition": "Élevage sur de grands pâturages naturels avec peu d’intrants."
+    },
+    {
+      "terme": "Élevage intensif",
+      "definition": "Élevage en enclos avec des aliments et des soins achetés."
+    },
+    {
+      "terme": "Transhumance",
+      "definition": "Déplacement saisonnier des troupeaux."
+    },
+    {
+      "terme": "Embouche",
+      "definition": "Engraissement rapide du bétail avant la vente."
+    },
+    {
+      "terme": "Aviculture",
+      "definition": "Élevage de volailles pour la viande et les œufs."
+    },
+    {
+      "terme": "Forage pastoral",
+      "definition": "Puits profond équipé pour abreuver le bétail."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Qu’est-ce que le cheptel ?",
+      "back": "L’ensemble des animaux élevés dans un pays."
+    },
+    {
+      "tag": "Race",
+      "front": "Quelle race bovine résiste à la tsé-tsé ?",
+      "back": "Le taurin ndama."
+    },
+    {
+      "tag": "Zone",
+      "front": "Où pratique-t-on l’élevage extensif ?",
+      "back": "Dans le Ferlo et la vallée du fleuve."
+    },
+    {
+      "tag": "Mot",
+      "front": "Qu’est-ce que l’embouche ?",
+      "back": "L’engraissement intensif avant la vente."
+    },
+    {
+      "tag": "Fête",
+      "front": "Quelle fête fait monter la demande de moutons ?",
+      "back": "La Tabaski."
+    },
+    {
+      "tag": "Solution",
+      "front": "Citez un moyen de moderniser l’élevage.",
+      "back": "Forages, vaccination ou laiteries."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : Les activités économiques du Sénégal",
+  "resume_court": "Identifier les espèces élevées au Sénégal et les grandes zones d’élevage, comparer l’élevage extensif transhumant du Ferlo et l’élevage intensif périurbain (embouche, aviculture, laiterie), mesurer le rôle économique et social de l’élevage et présenter ses contraintes et sa modernisation.",
+  "schemas": [
+    {
+      "id": "5e-geo-15-modes-elevage",
+      "titre": "Schéma : élevage extensif et élevage intensif",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma comparant l’élevage extensif transhumant du Ferlo et l’élevage intensif périurbain (embouche, aviculture, lait)\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"320\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Deux façons d’élever le bétail</text>\n  <rect x=\"20\" y=\"40\" width=\"325\" height=\"150\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"182\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Élevage extensif</text><text x=\"182\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Ferlo, vallée du fleuve</text><text x=\"182\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">pâturages naturels</text><text x=\"182\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">troupeaux mobiles : transhumance</text><text x=\"182\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">zébu gobra, mouton, chèvre</text><text x=\"182\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">peu de capital, beaucoup d’espace</text>\n  <rect x=\"375\" y=\"40\" width=\"325\" height=\"150\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"537\" y=\"64\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Élevage intensif</text><text x=\"537\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">autour de Dakar, Thiès, Kaolack</text><text x=\"537\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">animaux en enclos</text><text x=\"537\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">embouche, aviculture, laiterie</text><text x=\"537\" y=\"148\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">aliments achetés, vaccins</text><text x=\"537\" y=\"170\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">beaucoup de capital, peu d’espace</text>\n  <rect x=\"20\" y=\"210\" width=\"680\" height=\"40\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"235\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\">Produits : viande, lait, cuirs et peaux, fumier, traction animale</text>\n  <text x=\"360\" y=\"285\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">La Tabaski fait monter la demande de moutons</text>\n  <text x=\"360\" y=\"305\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Forages et vaccination soutiennent les éleveurs</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "L’élevage extensif du Ferlo repose sur de grands pâturages et sur la transhumance."
+        },
+        {
+          "num": 2,
+          "label": "L’élevage intensif périurbain utilise des enclos, des aliments achetés et des vaccins."
+        },
+        {
+          "num": 3,
+          "label": "Les deux systèmes fournissent viande, lait, peaux et fumier, avec un pic de demande à la Tabaski."
+        }
+      ]
+    }
+  ]
+}

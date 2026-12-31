@@ -1,0 +1,474 @@
+{
+  "id": "5eme-geo-21-jeunesse-population",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 21,
+  "titre_chapitre": "La jeunesse de la population : fardeau ou potentialité ?",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Mesurer l’importance de la jeunesse dans la population.",
+    "Identifier les charges liées à une population très jeune.",
+    "Expliquer le dividende démographique.",
+    "Proposer des priorités pour valoriser la jeunesse."
+  ],
+  "prerequis": [
+    "Connaître la pyramide des âges du Sénégal.",
+    "Connaître l’accroissement naturel."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle forme a la pyramide des âges du Sénégal ?",
+      "options": [
+        "Une base large et un sommet étroit",
+        "Un rectangle",
+        "Un sommet large",
+        "Un losange"
+      ],
+      "correctIndex": 0,
+      "explanation": "Population très jeune."
+    },
+    {
+      "question": "Que mesure un taux de chômage ?",
+      "options": [
+        "La part des actifs sans emploi",
+        "Le nombre de naissances",
+        "La taille d’un pays",
+        "La pluie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Part des actifs sans travail."
+    },
+    {
+      "question": "Que désigne la population active ?",
+      "options": [
+        "Les personnes en âge de travailler",
+        "Les enfants",
+        "Les personnes âgées",
+        "Les touristes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elle produit des richesses."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "Pourquoi parle-t-on parfois de « fardeau » ?",
+      "introduction": [
+        "Une population est jeune quand une grande partie de ses habitants est née récemment. Au Sénégal, **plus de la moitié de la population a moins de 20 ans**, et près de 40 % des habitants ont moins de 15 ans. Cette jeunesse est une réalité visible dans les écoles, les marchés et les stades."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Des besoins immenses",
+          "contenu": [
+            "Plus il y a d’enfants, plus il faut d’**écoles**, de salles de classe, d’enseignants, de manuels et de cantines. Il faut aussi des **centres de santé**, des vaccins, des soins pour les mères et les nouveau-nés. Les familles supportent des dépenses de nourriture, d’habits, de scolarité et de santé. Chaque année, de plus en plus de jeunes terminent l’école et cherchent un premier emploi.",
+            "Dans une population dont la moitié a moins de 20 ans, les **personnes à charge** (enfants et personnes âgées) sont nombreuses par rapport aux personnes en âge de travailler. C’est ce qu’on appelle un fort **taux de dépendance** : chaque adulte qui travaille fait vivre plusieurs personnes."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer un taux de dépendance",
+              "enonce": "Dans un village, il y a 600 personnes de moins de 15 ans, 50 personnes de plus de 64 ans et 350 personnes de 15 à 64 ans. Quel est le nombre de personnes à charge pour 100 actifs ?",
+              "etapes": [
+                "Personnes à charge : $600 + 50 = 650$.",
+                "Rapport : $\\dfrac{650}{350} \\approx 1{,}86$ soit environ $186$ pour 100 actifs."
+              ],
+              "conclusion": "Cent personnes en âge de travailler font vivre près de 186 personnes à charge : la dépendance est forte, ce qui limite l’épargne des familles."
+            }
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Chômage, sous-emploi et départ des jeunes",
+          "contenu": [
+            "Chaque année, des centaines de milliers de jeunes arrivent sur le marché du travail, alors que l’économie ne crée pas assez d’emplois formels. Beaucoup travaillent dans l’**économie informelle** (petit commerce, transport, artisanat) avec des revenus faibles et irréguliers : c’est le **sous-emploi**. Les diplômés connaissent aussi le chômage, car les formations ne correspondent pas toujours aux besoins des entreprises.",
+            "Le manque d’emplois pousse certains jeunes vers l’exode rural, l’émigration et parfois la **migration irrégulière** en pirogue vers l’Europe, avec des risques graves. Une jeunesse sans perspectives peut ainsi devenir un fardeau pour les familles et l’État, et une source de tensions sociales."
+          ]
+        }
+      ],
+      "schema_ids": [
+        "5e-geo-21-jeunesse"
+      ]
+    },
+    {
+      "titre": "Une formidable potentialité : le dividende démographique",
+      "introduction": [
+        "Une population jeune est aussi une chance : dans les pays d’Europe ou d’Asie, la population vieillit et manque de bras. Le Sénégal dispose d’une main-d’œuvre abondante pour les décennies à venir."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Le dividende démographique",
+          "contenu": [
+            "Le **dividende démographique** est le gain de croissance économique qu’un pays obtient lorsque la part des personnes en âge de travailler augmente par rapport à celle des personnes à charge. Pour qu’il se réalise, il faut que les jeunes soient **en bonne santé, instruits, formés et employés**. Ils produisent alors des richesses, paient des impôts, consomment, épargnent et investissent.",
+            "Cet effet est possible quand la natalité baisse progressivement : les familles ont moins d’enfants à charge, investissent mieux dans chacun, et la population active devient plus nombreuse. Les pays d’Asie de l’Est, comme la Corée du Sud ou le Vietnam, ont connu ce phénomène au XXe siècle, grâce à des investissements massifs dans l’éducation."
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Les atouts de la jeunesse sénégalaise",
+          "contenu": [
+            "Les jeunes Sénégalais sont dynamiques, créatifs et rapides à adopter les **technologies numériques** : paiement par téléphone, commerce en ligne, applications, réseaux sociaux. Ils se lancent dans l’entrepreneuriat, dans les start-ups de Dakar, l’agriculture moderne, la mode, la musique, le cinéma et le sport. Les champions de lutte, de football et de basket, les rappeurs, les couturiers et les développeurs informatiques font connaître le pays dans le monde.",
+            "Les jeunes ruraux peuvent aussi relancer l’agriculture grâce à des techniques modernes, des cultures de contre-saison et la transformation des produits locaux comme le bissap, le moringa et les fruits."
+          ],
+          "tableau": {
+            "titre": "Jeunesse : fardeau ou potentialité",
+            "headers": [
+              "Aspect",
+              "Si la jeunesse n’est pas formée",
+              "Si la jeunesse est formée"
+            ],
+            "rows": [
+              [
+                "Éducation",
+                "Échec scolaire, analphabétisme",
+                "Compétences, diplômes, métiers"
+              ],
+              [
+                "Emploi",
+                "Chômage, sous-emploi, informel précaire",
+                "Emplois décents, entreprises créées"
+              ],
+              [
+                "Économie",
+                "Charges pour les familles et l’État",
+                "Croissance, impôts, innovations"
+              ],
+              [
+                "Société",
+                "Migration irrégulière, tensions",
+                "Cohésion, citoyenneté, rayonnement"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titre": "Conditions pour réussir ce pari",
+      "introduction": [
+        "Transformer la jeunesse en atout n’est pas automatique : cela demande des choix politiques, des investissements et la participation de toute la société."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Investir dans l’éducation, la santé et l’emploi",
+          "contenu": [
+            "La première priorité est l’**éducation de qualité** : plus d’écoles, des enseignants formés, des manuels, des classes moins chargées, et le maintien des filles à l’école. La deuxième est la **formation professionnelle et technique** : métiers agricoles, bâtiment, électricité, mécanique, énergies renouvelables, numérique, tourisme, transformation des produits locaux. La troisième est la **santé** : vaccination, nutrition, lutte contre le paludisme, santé de la reproduction.",
+            "Il faut aussi créer des **emplois** : soutenir les petites entreprises, faciliter l’accès au crédit, développer l’agriculture irriguée, les mines, l’énergie et les services. Les dispositifs publics, comme les programmes d’emploi des jeunes, les fonds de financement des start-ups et les incubateurs de Dakar, y contribuent."
+          ],
+          "attention": "Méthode et pièges fréquents : ne répondez pas seulement « fardeau » ou « potentialité » ; un bon devoir montre que cela dépend de la formation et de l’emploi des jeunes. Ne confondez pas population jeune (beaucoup d’enfants) et population active (personnes en âge de travailler). Donnez toujours un exemple sénégalais précis (écoles, chômage, start-up, migration en pirogue). Terminez par des propositions : éducation, formation, santé, emploi."
+        },
+        {
+          "numero": "3.2",
+          "titre": "Égalité des chances et participation",
+          "contenu": [
+            "Pour que le dividende démographique profite à tous, filles et garçons doivent avoir les mêmes chances d’étudier et de travailler. Les jeunes doivent aussi participer à la vie de leur commune, aux associations, aux mouvements citoyens et aux décisions locales. Quand une jeunesse instruite, en bonne santé et écoutée trouve sa place dans l’économie, elle devient le moteur du développement du pays."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Définir les mots",
+      "enonce": "Définissez population active, sous-emploi et dividende démographique.",
+      "corrige_etapes": [
+        "La population active est l’ensemble des personnes en âge de travailler.",
+        "Le sous-emploi est une situation où l’on travaille peu ou avec un revenu très faible.",
+        "Le dividende démographique est le gain de croissance quand les actifs bien formés sont nombreux."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Lire une donnée",
+      "enonce": "Plus de la moitié des Sénégalais a moins de 20 ans. Que signifie cette donnée pour les écoles et les emplois ?",
+      "corrige_etapes": [
+        "Il faut construire beaucoup d’écoles et former des enseignants pour accueillir tous les enfants.",
+        "Il faudra aussi créer beaucoup d’emplois quand ces jeunes grandiront.",
+        "La pression sur les familles et sur l’État est donc forte."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calculer un pourcentage",
+      "enonce": "Dans une commune de 20 000 habitants, 11 000 ont moins de 20 ans. Quel est le pourcentage de jeunes ?",
+      "corrige_etapes": [
+        "On divise : $\\dfrac{11\\,000}{20\\,000} = 0{,}55$.",
+        "Soit $0{,}55 \\times 100 = 55\\,\\%$.",
+        "Plus de la moitié des habitants de la commune a moins de 20 ans."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Les charges de la jeunesse",
+      "enonce": "Citez trois charges liées à une population très jeune.",
+      "corrige_etapes": [
+        "Construire des écoles et former des enseignants pour tous les enfants.",
+        "Assurer la santé des enfants et des mères avec des centres de santé et des vaccins.",
+        "Créer des emplois pour les jeunes qui arrivent chaque année sur le marché du travail."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Les conditions du dividende",
+      "enonce": "Expliquez à quelles conditions la jeunesse devient une force pour le Sénégal.",
+      "corrige_etapes": [
+        "Elle doit être instruite grâce à une école de qualité et à la formation professionnelle.",
+        "Elle doit être en bonne santé, grâce à la vaccination et à une bonne nutrition.",
+        "Elle doit trouver un emploi décent, grâce au crédit, aux entreprises et à l’agriculture moderne."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Fardeau ou potentialité ?",
+      "enonce": "Sujet : la jeunesse de la population sénégalaise est-elle un fardeau ou une potentialité ? Justifiez votre réponse.",
+      "corrige_etapes": [
+        "Introduction : plus de la moitié des Sénégalais a moins de 20 ans, ce qui pose un défi mais ouvre aussi des possibilités.",
+        "Première partie : fardeau si les écoles, les soins et les emplois manquent, avec chômage, sous-emploi et migration irrégulière.",
+        "Deuxième partie : potentialité si les jeunes sont bien formés : main-d’œuvre abondante, créativité, numérique, entrepreneuriat ; c’est le dividende démographique.",
+        "Troisième partie : conditions de la réussite : éducation, formation professionnelle, santé, emplois, égalité filles-garçons.",
+        "Conclusion : la jeunesse est une chance si le pays investit en elle dès maintenant."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle part des Sénégalais a moins de 20 ans environ ?",
+      "options": [
+        "Plus de la moitié",
+        "Un dixième",
+        "Un centième",
+        "Aucun"
+      ],
+      "correctIndex": 0,
+      "explanation": "Population très jeune."
+    },
+    {
+      "question": "Que signifie dividende démographique ?",
+      "options": [
+        "Un gain de croissance grâce à des actifs nombreux et formés",
+        "Un impôt",
+        "Un salaire",
+        "Une naissance"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il dépend des investissements."
+    },
+    {
+      "question": "Que signifie sous-emploi ?",
+      "options": [
+        "Travailler peu ou avec un faible revenu",
+        "Ne jamais travailler",
+        "Travailler trop",
+        "Étudier"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fréquent dans l’informel."
+    },
+    {
+      "question": "Quelle est une charge d’une population très jeune ?",
+      "options": [
+        "Construire des écoles",
+        "Fermer les hôpitaux",
+        "Arrêter les cultures",
+        "Interdire les transports"
+      ],
+      "correctIndex": 0,
+      "explanation": "Et former les enseignants."
+    },
+    {
+      "question": "Quel risque est lié au manque d’emplois ?",
+      "options": [
+        "La migration irrégulière",
+        "Le gel",
+        "Les volcans",
+        "La neige"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pirogues vers l’Europe."
+    },
+    {
+      "question": "Quel atout a la jeunesse sénégalaise ?",
+      "options": [
+        "L’adaptation au numérique",
+        "La peur des téléphones",
+        "Le refus du travail",
+        "L’absence d’idées"
+      ],
+      "correctIndex": 0,
+      "explanation": "Paiement mobile, start-ups."
+    },
+    {
+      "question": "Que faut-il pour valoriser la jeunesse ?",
+      "options": [
+        "Éducation, santé et emploi",
+        "Moins d’écoles",
+        "Moins de soins",
+        "Moins de formations"
+      ],
+      "correctIndex": 0,
+      "explanation": "Trois priorités."
+    },
+    {
+      "question": "Quelle formation est utile aux jeunes ?",
+      "options": [
+        "La formation professionnelle",
+        "L’arrêt des études",
+        "Aucune formation",
+        "La chasse"
+      ],
+      "correctIndex": 0,
+      "explanation": "Métiers et numérique."
+    },
+    {
+      "question": "Qu’est-ce que le taux de dépendance ?",
+      "options": [
+        "Le rapport entre personnes à charge et actifs",
+        "Le nombre de villes",
+        "La pluie annuelle",
+        "Le prix du riz"
+      ],
+      "correctIndex": 0,
+      "explanation": "Il est élevé dans une population jeune."
+    },
+    {
+      "question": "Pourquoi l’égalité filles-garçons est-elle importante ?",
+      "options": [
+        "Pour mobiliser tous les talents",
+        "Pour fermer les écoles",
+        "Pour réduire les emplois",
+        "Pour arrêter les études"
+      ],
+      "correctIndex": 0,
+      "explanation": "Chaque jeune doit pouvoir réussir."
+    },
+    {
+      "question": "Dans quel type d’économie travaillent beaucoup de jeunes ?",
+      "options": [
+        "Dans l’informel",
+        "Dans les mines d’or uniquement",
+        "Dans l’aviation",
+        "Dans l’industrie nucléaire"
+      ],
+      "correctIndex": 0,
+      "explanation": "Commerce, transport, artisanat."
+    }
+  ],
+  "fiche_memo": [
+    "Plus de la moitié des Sénégalais a moins de 20 ans.",
+    "Charges : écoles, santé, emplois, forte dépendance.",
+    "Risques : chômage, sous-emploi, migration irrégulière.",
+    "Atouts : énergie, créativité, numérique, entrepreneuriat.",
+    "Dividende démographique : actifs nombreux, formés et employés.",
+    "Conditions : éducation, formation professionnelle, santé, emplois, égalité des chances."
+  ],
+  "lexique": [
+    {
+      "terme": "Population active",
+      "definition": "Personnes en âge de travailler qui ont ou cherchent un emploi."
+    },
+    {
+      "terme": "Dividende démographique",
+      "definition": "Gain de croissance quand les actifs formés sont nombreux."
+    },
+    {
+      "terme": "Taux de dépendance",
+      "definition": "Rapport entre personnes à charge et personnes actives."
+    },
+    {
+      "terme": "Sous-emploi",
+      "definition": "Situation de travail insuffisant ou très peu payé."
+    },
+    {
+      "terme": "Chômage",
+      "definition": "Situation d’une personne active sans emploi."
+    },
+    {
+      "terme": "Entrepreneuriat",
+      "definition": "Création et gestion d’une entreprise."
+    },
+    {
+      "terme": "Formation professionnelle",
+      "definition": "Apprentissage d’un métier."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Chiffre",
+      "front": "Quelle part a moins de 20 ans ?",
+      "back": "Plus de la moitié."
+    },
+    {
+      "tag": "Mot",
+      "front": "Qu’est-ce que le dividende démographique ?",
+      "back": "Un gain de croissance grâce à des actifs nombreux et formés."
+    },
+    {
+      "tag": "Charge",
+      "front": "Citez une charge d’une population jeune.",
+      "back": "Construire des écoles ou créer des emplois."
+    },
+    {
+      "tag": "Atout",
+      "front": "Citez un atout de la jeunesse.",
+      "back": "La créativité ou l’adaptation au numérique."
+    },
+    {
+      "tag": "Risque",
+      "front": "Quel risque pèse sur les jeunes sans emploi ?",
+      "back": "La migration irrégulière."
+    },
+    {
+      "tag": "Priorité",
+      "front": "Citez une priorité.",
+      "back": "L’éducation, la santé ou l’emploi."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 4 : Synthèse et enjeux du développement",
+  "resume_court": "Analyser le débat sur la jeunesse de la population sénégalaise : les charges que représente une population très jeune (écoles, santé, emploi) et les chances qu’elle offre (dividende démographique, créativité, numérique), puis proposer les conditions pour transformer cette jeunesse en atout.",
+  "schemas": [
+    {
+      "id": "5e-geo-21-jeunesse",
+      "titre": "Schéma : la jeunesse, fardeau ou potentialité",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma du dividende démographique : une jeunesse nombreuse est une charge si elle n’est ni formée ni employée, une force si elle est éduquée, en bonne santé et active\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Une jeunesse nombreuse : fardeau ou potentialité ?</text>\n  <rect x=\"20\" y=\"42\" width=\"300\" height=\"120\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"170\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Fardeau si…</text><text x=\"170\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">écoles et hôpitaux insuffisants</text><text x=\"170\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">chômage et sous-emploi</text><text x=\"170\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">migration irrégulière</text><text x=\"170\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">pauvreté des familles</text>\n  <rect x=\"400\" y=\"42\" width=\"300\" height=\"120\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"550\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Potentialité si…</text><text x=\"550\" y=\"90\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">éducation de qualité</text><text x=\"550\" y=\"108\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">formation professionnelle</text><text x=\"550\" y=\"126\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">santé et emploi décent</text><text x=\"550\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">entrepreneuriat et numérique</text>\n  <line x1=\"325\" y1=\"102\" x2=\"381\" y2=\"102\" stroke=\"#0F172A\" stroke-width=\"3\"/><polygon points=\"381,94 395,102 381,110\" fill=\"#0F172A\"/>\n  <rect x=\"20\" y=\"185\" width=\"680\" height=\"48\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"205\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"12\" font-weight=\"700\">Dividende démographique : plus de travailleurs que de personnes à charge</text><text x=\"360\" y=\"223\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Il dépend des investissements faits dans la jeunesse</text>\n  <text x=\"360\" y=\"275\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Plus de la moitié des Sénégalais a moins de 20 ans</text>\n  <text x=\"360\" y=\"297\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Former les jeunes transforme la charge en force</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Sans écoles, emplois et soins, une population très jeune est une charge."
+        },
+        {
+          "num": 2,
+          "label": "Avec éducation, formation et emploi, elle devient une force productive."
+        },
+        {
+          "num": 3,
+          "label": "Le dividende démographique est la croissance gagnée quand les actifs sont nombreux et bien formés."
+        }
+      ]
+    }
+  ]
+}

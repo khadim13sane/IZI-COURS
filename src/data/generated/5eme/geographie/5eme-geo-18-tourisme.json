@@ -1,0 +1,484 @@
+{
+  "id": "5eme-geo-18-tourisme",
+  "niveau": "5eme",
+  "serie": "Tronc Commun",
+  "matiere": "geographie",
+  "numero_chapitre": 18,
+  "titre_chapitre": "Le tourisme",
+  "duree_heures": 2,
+  "objectifs_pedagogiques": [
+    "Citer les atouts du tourisme sénégalais.",
+    "Localiser les principaux pôles touristiques.",
+    "Présenter les retombées du tourisme.",
+    "Expliquer les risques et les conditions d’un tourisme durable."
+  ],
+  "prerequis": [
+    "Connaître le littoral et les parcs nationaux.",
+    "Connaître les sites historiques de Gorée et Saint-Louis."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Que désigne la teranga ?",
+      "options": [
+        "L’hospitalité sénégalaise",
+        "Un plat de poisson",
+        "Une danse",
+        "Un fleuve"
+      ],
+      "correctIndex": 0,
+      "explanation": "Valeur d’accueil."
+    },
+    {
+      "question": "Quelle île est un lieu de mémoire de la traite des esclaves ?",
+      "options": [
+        "Gorée",
+        "Carabane",
+        "Fadiouth",
+        "Ngor"
+      ],
+      "correctIndex": 0,
+      "explanation": "Classée à l’UNESCO."
+    },
+    {
+      "question": "Quel parc est un grand site pour les oiseaux migrateurs ?",
+      "options": [
+        "Le Djoudj",
+        "Le Ferlo",
+        "Les Niayes",
+        "Le Bandia"
+      ],
+      "correctIndex": 0,
+      "explanation": "Au nord, près de Saint-Louis."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "De nombreux atouts naturels et culturels",
+      "introduction": [
+        "Le **tourisme** est l’ensemble des voyages de loisir, de découverte ou d’affaires des personnes hors de leur lieu de résidence habituel. Le Sénégal est l’une des premières destinations touristiques d’Afrique de l’Ouest."
+      ],
+      "sous_sections": [
+        {
+          "numero": "1.1",
+          "titre": "Les atouts naturels et humains",
+          "contenu": [
+            "Le Sénégal est proche de l’Europe, à environ six heures de vol de Paris, et bénéficie d’un **soleil** abondant en saison sèche, au moment où l’hiver règne en Europe. Ses **700 km de plages** sont bordés de cocotiers, de dunes et de lagunes. Le **delta du Saloum**, avec ses bolongs et ses mangroves, la **Langue de Barbarie** près de Saint-Louis, le lac Rose (lac Retba) coloré par des algues et les chutes de Dindéfélo à Kédougou sont des paysages recherchés.",
+            "Le pays possède aussi de grandes réserves : le **parc national des oiseaux du Djoudj**, l’un des plus grands sites d’oiseaux migrateurs du monde, le **parc du Niokolo-Koba** avec ses éléphants, lions et hippopotames, la réserve de Bandia et celle de Fathala. Enfin, la **teranga**, c’est-à-dire l’hospitalité sénégalaise, la stabilité politique du pays et sa cuisine réputée sont des atouts humains importants."
+          ]
+        },
+        {
+          "numero": "1.2",
+          "titre": "Le patrimoine culturel et historique",
+          "contenu": [
+            "Le Sénégal compte plusieurs sites inscrits au **patrimoine mondial de l’UNESCO** : l’île de **Gorée**, symbole du souvenir de la traite des esclaves, l’île de **Saint-Louis**, ancienne capitale coloniale aux maisons à balcons, les **cercles mégalithiques** de Sénégambie à Sine Ngayène et à Wassu, le **delta du Saloum**, le **pays Bassari** et le **parc national du Niokolo-Koba**. À cela s’ajoutent les festivals : le Festival international de jazz de Saint-Louis, la Biennale de l’art africain contemporain à Dakar et les fêtes religieuses comme le Magal de Touba et le Gamou de Tivaouane."
+          ],
+          "tableau": {
+            "titre": "Quelques sites remarquables",
+            "headers": [
+              "Site",
+              "Région",
+              "Intérêt"
+            ],
+            "rows": [
+              [
+                "Île de Gorée",
+                "Dakar",
+                "Mémoire de la traite, patrimoine UNESCO"
+              ],
+              [
+                "Saint-Louis",
+                "Nord",
+                "Architecture coloniale, festival de jazz"
+              ],
+              [
+                "Parc du Djoudj",
+                "Nord",
+                "Oiseaux migrateurs"
+              ],
+              [
+                "Delta du Saloum",
+                "Centre-ouest",
+                "Mangroves, îles, écotourisme"
+              ],
+              [
+                "Niokolo-Koba",
+                "Est",
+                "Grands animaux de la savane"
+              ],
+              [
+                "Lac Rose",
+                "Dakar",
+                "Paysage rose, extraction du sel"
+              ]
+            ]
+          }
+        }
+      ],
+      "schema_ids": [
+        "5e-geo-18-poles-touristiques"
+      ]
+    },
+    {
+      "titre": "Les grandes régions touristiques",
+      "introduction": [
+        "Le tourisme est inégalement réparti : il se concentre sur le littoral et dans quelques sites remarquables de l’intérieur."
+      ],
+      "sous_sections": [
+        {
+          "numero": "2.1",
+          "titre": "Le balnéaire, le culturel et l’écotourisme",
+          "contenu": [
+            "Le **tourisme balnéaire** (séjours à la plage) domine sur la **Petite Côte**, entre Rufisque et Joal, autour de Saly, de la Somone et de Pointe Sarène, et au Cap Skirring en Casamance. Le **tourisme culturel et d’affaires** se concentre à Dakar et à Gorée, où se tiennent des congrès, des salons et le musée des Civilisations noires. L’**écotourisme** (découverte de la nature, respect des habitants) se développe dans le Sine-Saloum, au Djoudj, au Niokolo-Koba et en Casamance, avec des campements villageois gérés par les habitants.",
+            "L’ouverture de l’aéroport international Blaise Diagne et les autoroutes qui relient Dakar à Mbour facilitent l’accès à ces sites. Le Sénégal accueille chaque année plus d’un million de visiteurs."
+          ],
+          "exemples_resolus": [
+            {
+              "titre": "Calculer une recette touristique",
+              "enonce": "Un hôtel de Saly compte 80 chambres louées 45 000 FCFA la nuit. Quelle est sa recette pour une nuit quand 60 chambres sont occupées ?",
+              "etapes": [
+                "On multiplie le nombre de chambres occupées par le prix : $60 \\times 45\\,000 = 2\\,700\\,000$ FCFA."
+              ],
+              "conclusion": "L’hôtel gagne 2 700 000 FCFA pour une nuit, ce qui paie salaires, énergie, nourriture et impôts."
+            }
+          ]
+        },
+        {
+          "numero": "2.2",
+          "titre": "Un tourisme saisonnier et fragile",
+          "contenu": [
+            "La haute saison va de novembre à avril, quand l’Europe est froide. Pendant l’hivernage, de nombreux hôtels sont presque vides et leurs employés perdent leurs revenus. Le tourisme dépend aussi des événements extérieurs : une crise sanitaire, une insécurité régionale ou la hausse du prix des billets d’avion peut réduire immédiatement le nombre de visiteurs, comme pendant la pandémie de 2020.",
+            "Pour réduire ce risque, le pays cherche à attirer aussi un tourisme intérieur et régional : les familles dakaroises passent des week-ends à Saly ou à Saint-Louis, et les fidèles se rendent chaque année à Touba, à Tivaouane ou à Popenguine. Ce tourisme religieux remplit les routes, les hôtels modestes et les marchés, même quand les voyageurs étrangers sont rares."
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Retombées et enjeux d’un tourisme durable",
+      "introduction": [
+        "Le tourisme apporte de l’argent, mais il peut aussi abîmer les sites qu’il fait découvrir."
+      ],
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Les retombées économiques et les problèmes",
+          "contenu": [
+            "Le tourisme crée des **emplois directs** (hôtels, restaurants, guides, taxis, agences) et **indirects** (artisans, maraîchers, pêcheurs, transporteurs). Il rapporte des **devises**, c’est-à-dire de l’argent étranger, et soutient l’artisanat qui vend ses œuvres. Il finance des routes, des aéroports et des services dans les zones touristiques.",
+            "Mais il peut causer des dégâts : érosion des plages à cause des constructions trop proches de la mer, pollution et déchets, pression sur l’eau, exploitation de la main-d’œuvre locale avec des salaires faibles et risques de dérives sociales. Une partie de l’argent repart à l’étranger lorsque les hôtels appartiennent à des groupes internationaux."
+          ],
+          "attention": "Méthode et pièges fréquents : ne confondez pas tourisme balnéaire (plage), culturel (patrimoine) et écotourisme (nature). Ne dites pas que le tourisme est seulement bénéfique : donnez toujours ses avantages et ses inconvénients. N’écrivez pas qu’un site UNESCO est un parc : Gorée est une île historique, le Djoudj un parc naturel. Pour localiser, citez un pôle et un site précis, comme la Petite Côte et Saly."
+        },
+        {
+          "numero": "3.2",
+          "titre": "Vers un tourisme responsable",
+          "contenu": [
+            "Le **tourisme durable** cherche à protéger l’environnement, à respecter la culture locale et à faire profiter les habitants. Cela suppose de limiter les constructions sur le littoral, de gérer les déchets, de former les guides et les employés, de développer les campements villageois et d’acheter des produits locaux pour les hôtels. Les visiteurs doivent respecter les règles des parcs, ne pas laisser de plastique et traiter les habitants avec respect.",
+            "Bien géré, le tourisme peut aider à protéger les parcs, à financer la culture et à donner du travail aux jeunes de leur région d’origine.",
+            "Un exemple est celui des campements villageois du Sine-Saloum et de Casamance : les habitants y accueillent les visiteurs, vendent leurs produits et gardent la majorité des gains. Une journée dans un campement de l’île de Mar Lodj ou d’Elinkine rapporte ainsi directement aux familles du village, alors qu’un grand hôtel international laisse une partie du prix du séjour à l’étranger."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercices": [
+    {
+      "numero": 1,
+      "type": "Application",
+      "titre": "Définir les mots",
+      "enonce": "Définissez tourisme, teranga et écotourisme.",
+      "corrige_etapes": [
+        "Le tourisme est l’ensemble des voyages de loisir, de découverte ou d’affaires hors de son lieu de vie.",
+        "La teranga est l’hospitalité sénégalaise.",
+        "L’écotourisme est un tourisme de découverte de la nature qui respecte l’environnement et les habitants."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 2,
+      "type": "Application",
+      "titre": "Localiser les sites",
+      "enonce": "Associez chaque site à sa région : Gorée, Djoudj, Saly, Niokolo-Koba.",
+      "corrige_etapes": [
+        "Gorée : Dakar, patrimoine UNESCO et mémoire de la traite.",
+        "Djoudj : nord, près de Saint-Louis, grand parc d’oiseaux migrateurs.",
+        "Saly : Petite Côte, tourisme balnéaire ; Niokolo-Koba : est, parc des grands animaux."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 3,
+      "type": "Application",
+      "titre": "Calculer une recette",
+      "enonce": "Un hôtel loue 50 chambres occupées à 40 000 FCFA la nuit. Calculez sa recette pour une nuit.",
+      "corrige_etapes": [
+        "On multiplie : $50 \\times 40\\,000 = 2\\,000\\,000$ FCFA.",
+        "La recette d’une nuit est donc de 2 000 000 FCFA.",
+        "Cette somme paie les salaires, la nourriture, l’énergie et les impôts."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Les atouts du Sénégal",
+      "enonce": "Montrez que le Sénégal possède des atouts naturels, culturels et humains pour le tourisme.",
+      "corrige_etapes": [
+        "Atouts naturels : soleil, 700 km de plages, Saloum, Djoudj et Niokolo-Koba.",
+        "Atouts culturels : Gorée, Saint-Louis, cercles mégalithiques, festivals et fêtes religieuses.",
+        "Atouts humains : la teranga, la stabilité politique et la cuisine."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 5,
+      "type": "Approfondissement",
+      "titre": "Avantages et risques",
+      "enonce": "Présentez deux avantages et deux risques du tourisme pour une région comme la Petite Côte.",
+      "corrige_etapes": [
+        "Avantages : emplois directs et indirects, recettes en devises qui financent routes et services.",
+        "Risques : érosion des plages et pollution.",
+        "Risques : saisonnalité, salaires faibles, une partie des bénéfices part à l’étranger."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Le tourisme au Sénégal",
+      "enonce": "Sujet : présentez les atouts du tourisme sénégalais, ses pôles et les conditions d’un tourisme durable.",
+      "corrige_etapes": [
+        "Introduction : le Sénégal est l’une des grandes destinations touristiques d’Afrique de l’Ouest.",
+        "Première partie : soleil, plages, parcs, patrimoine UNESCO et teranga.",
+        "Deuxième partie : pôles balnéaires (Petite Côte, Cap Skirring), culturels (Dakar, Gorée, Saint-Louis) et d’écotourisme (Saloum, Djoudj, Niokolo-Koba).",
+        "Troisième partie : emplois et devises, mais aussi érosion, déchets et saisonnalité ; il faut un tourisme durable.",
+        "Conclusion : protéger la nature et la culture permettra au tourisme de durer et de profiter aux habitants."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Que signifie teranga ?",
+      "options": [
+        "Hospitalité",
+        "Tempête",
+        "Plage",
+        "Marché"
+      ],
+      "correctIndex": 0,
+      "explanation": "Valeur d’accueil sénégalaise."
+    },
+    {
+      "question": "Quel site évoque la mémoire de la traite des esclaves ?",
+      "options": [
+        "Gorée",
+        "Djoudj",
+        "Saly",
+        "Matam"
+      ],
+      "correctIndex": 0,
+      "explanation": "Classé à l’UNESCO."
+    },
+    {
+      "question": "Où se trouve Saly ?",
+      "options": [
+        "Sur la Petite Côte",
+        "À Kédougou",
+        "À Podor",
+        "Dans le Ferlo"
+      ],
+      "correctIndex": 0,
+      "explanation": "Station balnéaire."
+    },
+    {
+      "question": "Quel parc accueille les oiseaux migrateurs ?",
+      "options": [
+        "Le Djoudj",
+        "Le Niokolo-Koba",
+        "Bandia",
+        "Fathala"
+      ],
+      "correctIndex": 0,
+      "explanation": "Près de Saint-Louis."
+    },
+    {
+      "question": "Quel parc abrite éléphants et lions ?",
+      "options": [
+        "Le Niokolo-Koba",
+        "Le Djoudj",
+        "Le Saloum",
+        "Le Ferlo"
+      ],
+      "correctIndex": 0,
+      "explanation": "À l’est du pays."
+    },
+    {
+      "question": "Quelle est la haute saison touristique ?",
+      "options": [
+        "De novembre à avril",
+        "De juillet à septembre",
+        "En août",
+        "Toute l’année pareil"
+      ],
+      "correctIndex": 0,
+      "explanation": "Quand l’Europe est froide."
+    },
+    {
+      "question": "Qu’est-ce que l’écotourisme ?",
+      "options": [
+        "Un tourisme respectueux de la nature",
+        "Un tourisme de masse",
+        "Un tourisme en avion",
+        "Un tourisme sportif"
+      ],
+      "correctIndex": 0,
+      "explanation": "Campements villageois."
+    },
+    {
+      "question": "Quel est un effet négatif du tourisme ?",
+      "options": [
+        "L’érosion des plages",
+        "La hausse des pluies",
+        "La baisse du soleil",
+        "Plus de neige"
+      ],
+      "correctIndex": 0,
+      "explanation": "Constructions trop proches de la mer."
+    },
+    {
+      "question": "Que rapporte le tourisme au pays ?",
+      "options": [
+        "Des devises",
+        "Des glaciers",
+        "Du pétrole",
+        "Du coton"
+      ],
+      "correctIndex": 0,
+      "explanation": "Argent étranger."
+    },
+    {
+      "question": "Quel aéroport accueille les visiteurs ?",
+      "options": [
+        "L’aéroport Blaise Diagne",
+        "L’aéroport de Matam",
+        "L’aéroport de Podor",
+        "Aucun"
+      ],
+      "correctIndex": 0,
+      "explanation": "À Diass."
+    },
+    {
+      "question": "Quel festival est lié à Saint-Louis ?",
+      "options": [
+        "Le festival de jazz",
+        "Le Magal de Touba",
+        "Le Gamou",
+        "Le Kankurang"
+      ],
+      "correctIndex": 0,
+      "explanation": "Musique et culture."
+    }
+  ],
+  "fiche_memo": [
+    "Atouts : soleil, 700 km de plages, parcs, patrimoine UNESCO, teranga.",
+    "Pôles : Dakar-Gorée, Petite Côte (Saly), Saint-Louis, Saloum, Casamance, Niokolo-Koba.",
+    "Formes : balnéaire, culturel et d’affaires, écotourisme.",
+    "Retombées : emplois directs et indirects, devises, artisanat.",
+    "Risques : érosion, déchets, saisonnalité, bénéfices qui partent à l’étranger.",
+    "Tourisme durable : protéger la nature, former, valoriser le local."
+  ],
+  "lexique": [
+    {
+      "terme": "Tourisme",
+      "definition": "Voyage de loisir, de découverte ou d’affaires hors du lieu de vie."
+    },
+    {
+      "terme": "Teranga",
+      "definition": "Hospitalité sénégalaise."
+    },
+    {
+      "terme": "Tourisme balnéaire",
+      "definition": "Tourisme centré sur les plages et la mer."
+    },
+    {
+      "terme": "Écotourisme",
+      "definition": "Tourisme de nature respectueux de l’environnement."
+    },
+    {
+      "terme": "Patrimoine mondial",
+      "definition": "Site protégé par l’UNESCO pour sa valeur universelle."
+    },
+    {
+      "terme": "Devises",
+      "definition": "Monnaies étrangères gagnées par le pays."
+    },
+    {
+      "terme": "Tourisme durable",
+      "definition": "Tourisme qui protège la nature et profite aux habitants."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Mot",
+      "front": "Que signifie teranga ?",
+      "back": "L’hospitalité sénégalaise."
+    },
+    {
+      "tag": "Site",
+      "front": "Quel site rappelle la traite des esclaves ?",
+      "back": "L’île de Gorée."
+    },
+    {
+      "tag": "Pôle",
+      "front": "Où se trouve Saly ?",
+      "back": "Sur la Petite Côte."
+    },
+    {
+      "tag": "Parc",
+      "front": "Quel parc protège les oiseaux migrateurs ?",
+      "back": "Le Djoudj."
+    },
+    {
+      "tag": "Retombée",
+      "front": "Citez une retombée du tourisme.",
+      "back": "Des emplois et des devises."
+    },
+    {
+      "tag": "Risque",
+      "front": "Citez un risque.",
+      "back": "L’érosion des plages ou la pollution."
+    }
+  ],
+  "metadata_future": {
+    "wolof_pret": false
+  },
+  "partie": "Partie 3 : Les activités économiques du Sénégal",
+  "resume_court": "Identifier les atouts naturels, culturels et humains du tourisme sénégalais, localiser les grands pôles touristiques (Dakar-Gorée, Petite Côte, Saint-Louis, Sine-Saloum, Casamance, Sénégal oriental), mesurer les retombées économiques et définir les conditions d’un tourisme durable.",
+  "schemas": [
+    {
+      "id": "5e-geo-18-poles-touristiques",
+      "titre": "Schéma : les pôles touristiques du Sénégal",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma des pôles touristiques du Sénégal : Dakar et Gorée, Petite Côte, Saint-Louis, Sine-Saloum, Casamance et parcs naturels\" style=\"max-width:100%;height:auto;background:#FFFFFF\"><rect width=\"720\" height=\"330\" fill=\"#FFFFFF\"/>\n  <text x=\"360\" y=\"22\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"14\" font-weight=\"700\">Les pôles touristiques du Sénégal</text>\n  <rect x=\"20\" y=\"42\" width=\"215\" height=\"92\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"127\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Dakar et Gorée</text><text x=\"127\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">affaires, culture, mémoire</text><text x=\"127\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Maison des Esclaves</text><text x=\"127\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">Monument de la Renaissance</text>\n  <rect x=\"252\" y=\"42\" width=\"215\" height=\"92\" rx=\"8\" fill=\"#DBEAFE\" stroke=\"#3B82F6\" stroke-width=\"2\"/><text x=\"360\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Petite Côte</text><text x=\"360\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Saly, Somone, Pointe Sarène</text><text x=\"360\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">plages et hôtels</text><text x=\"360\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">tourisme balnéaire</text>\n  <rect x=\"485\" y=\"42\" width=\"215\" height=\"92\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"592\" y=\"66\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Saint-Louis</text><text x=\"592\" y=\"88\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">patrimoine UNESCO</text><text x=\"592\" y=\"106\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Langue de Barbarie</text><text x=\"592\" y=\"124\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">parc du Djoudj</text>\n  <rect x=\"20\" y=\"152\" width=\"215\" height=\"92\" rx=\"8\" fill=\"#D1FAE5\" stroke=\"#10B981\" stroke-width=\"2\"/><text x=\"127\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Sine-Saloum</text><text x=\"127\" y=\"198\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">delta, mangroves, oiseaux</text><text x=\"127\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">pirogues et campements</text><text x=\"127\" y=\"234\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">écotourisme</text>\n  <rect x=\"252\" y=\"152\" width=\"215\" height=\"92\" rx=\"8\" fill=\"#F1F5F9\" stroke=\"#0F172A\" stroke-width=\"2\"/><text x=\"360\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Casamance</text><text x=\"360\" y=\"198\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Cap Skirring, Carabane</text><text x=\"360\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">forêts et villages diolas</text><text x=\"360\" y=\"234\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">plages et culture</text>\n  <rect x=\"485\" y=\"152\" width=\"215\" height=\"92\" rx=\"8\" fill=\"#FDE8E3\" stroke=\"#E85D3F\" stroke-width=\"2\"/><text x=\"592\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"13\" font-weight=\"700\">Sénégal oriental</text><text x=\"592\" y=\"198\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Niokolo-Koba, Kédougou</text><text x=\"592\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">pays Bassari, chutes</text><text x=\"592\" y=\"234\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"10\">nature et culture</text>\n  <text x=\"360\" y=\"285\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"   font-size=\"12\" font-weight=\"700\" fill=\"#E85D3F\">Soleil, plages, patrimoine, nature et teranga : cinq atouts</text>\n  <text x=\"360\" y=\"307\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\"  fill=\"#0F172A\" font-size=\"11\">Le tourisme doit rester durable pour protéger ces sites</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Dakar, Gorée et Saint-Louis sont des pôles culturels et historiques."
+        },
+        {
+          "num": 2,
+          "label": "La Petite Côte et le Cap Skirring sont des pôles balnéaires."
+        },
+        {
+          "num": 3,
+          "label": "Le Saloum, le Djoudj, le Niokolo-Koba et le pays Bassari sont des pôles d’écotourisme."
+        }
+      ]
+    }
+  ]
+}
