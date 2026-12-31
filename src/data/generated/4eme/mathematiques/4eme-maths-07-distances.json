@@ -299,6 +299,19 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Une antenne-relais et la route nationale",
+      "enonce": "Un opérateur installe une antenne-relais près de Kaolack. Elle capte les téléphones dans un disque de centre $O$ et de rayon $5$ km. Sur un plan à l'échelle de $1$ cm pour $1$ km, on trace la route nationale $(d_1)$ à $3$ km de $O$, une piste $(d_2)$ à $5$ km de $O$ et une autre route $(d_3)$ à $7$ km de $O$ (valeurs choisies pour l'exercice). 1) Quel est le rayon du cercle sur le plan, en cm ? 2) Donner la position de chaque droite par rapport au cercle et le nombre de points communs. 3) Un village $V$ est situé sur $(d_1)$. Comment construire le plus court chemin entre $O$ et la route $(d_1)$ et quelle est sa longueur en km ? 4) De combien faut-il rapprocher l'antenne de la route $(d_3)$ pour qu'elle soit tangente au cercle ?",
+      "corrige_etapes": [
+        "1) Avec l'échelle $1$ cm pour $1$ km, le rayon est de $5$ cm sur le plan.",
+        "2) $(d_1)$ : $3 < 5$, donc sécante, avec $2$ points communs. $(d_2)$ : $5 = 5$, donc tangente, avec $1$ point commun. $(d_3)$ : $7 > 5$, donc extérieure, sans point commun.",
+        "3) Le plus court chemin de $O$ à la droite $(d_1)$ est le segment perpendiculaire à $(d_1)$ passant par $O$ : on trace la perpendiculaire à $(d_1)$ passant par $O$, qui coupe $(d_1)$ en $H$. La longueur $OH$ est la distance de $O$ à la route, soit $3$ km ($3$ cm sur le plan).",
+        "4) La distance de $O$ à $(d_3)$ est $7$ km. Pour être tangente, elle doit valoir $5$ km. Il faut rapprocher l'antenne de $7 - 5 = 2$ km."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

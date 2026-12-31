@@ -288,6 +288,18 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Des parcelles maraîchères carrées dans les Niayes",
+      "enonce": "Dans les Niayes, un maraîcher exploite une parcelle carrée de côté $98$ m, et son voisin une parcelle carrée de côté $52$ m. 1) Calculer de tête, avec une identité remarquable, l'aire de chaque parcelle : $98^2 = (100-2)^2$ et $52^2 = (50+2)^2$. 2) Le maraîcher agrandit sa parcelle carrée de côté $x$ mètres en ajoutant $3$ m de chaque côté : on obtient un carré de côté $x + 3$. Exprimer son aire puis la développer. 3) Calculer cette aire pour $x = 20$, puis l'augmentation de surface par rapport au carré de côté $20$ m.",
+      "corrige_etapes": [
+        "1) $98^2 = (100-2)^2 = 100^2 - 2 \\times 100 \\times 2 + 2^2 = 10\\,000 - 400 + 4 = 9\\,604$ m². $52^2 = (50+2)^2 = 2\\,500 + 200 + 4 = 2\\,704$ m².",
+        "2) Aire $= (x+3)^2 = x^2 + 2 \\times x \\times 3 + 3^2 = x^2 + 6x + 9$.",
+        "3) Pour $x = 20$ : $(20+3)^2 = 23^2 = 529$ m². Avec la forme développée : $400 + 120 + 9 = 529$ m². L'aire du carré de côté $20$ m est $400$ m² : l'augmentation est $529 - 400 = 129$ m², ce qui correspond à $6x + 9 = 120 + 9 = 129$ m²."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

@@ -84578,6 +84578,18 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": false,
         "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Des parcelles maraîchères carrées dans les Niayes",
+        "enonce": "Dans les Niayes, un maraîcher exploite une parcelle carrée de côté $98$ m, et son voisin une parcelle carrée de côté $52$ m. 1) Calculer de tête, avec une identité remarquable, l'aire de chaque parcelle : $98^2 = (100-2)^2$ et $52^2 = (50+2)^2$. 2) Le maraîcher agrandit sa parcelle carrée de côté $x$ mètres en ajoutant $3$ m de chaque côté : on obtient un carré de côté $x + 3$. Exprimer son aire puis la développer. 3) Calculer cette aire pour $x = 20$, puis l'augmentation de surface par rapport au carré de côté $20$ m.",
+        "corrige_etapes": [
+          "1) $98^2 = (100-2)^2 = 100^2 - 2 \\times 100 \\times 2 + 2^2 = 10\\,000 - 400 + 4 = 9\\,604$ m². $52^2 = (50+2)^2 = 2\\,500 + 200 + 4 = 2\\,704$ m².",
+          "2) Aire $= (x+3)^2 = x^2 + 2 \\times x \\times 3 + 3^2 = x^2 + 6x + 9$.",
+          "3) Pour $x = 20$ : $(20+3)^2 = 23^2 = 529$ m². Avec la forme développée : $400 + 120 + 9 = 529$ m². L'aire du carré de côté $20$ m est $400$ m² : l'augmentation est $529 - 400 = 129$ m², ce qui correspond à $6x + 9 = 120 + 9 = 129$ m²."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -85097,6 +85109,19 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": false,
         "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Deux commandes de charbon de bois au marché de Thiaroye",
+        "enonce": "Aminata commande $3$ sacs de charbon de bois et paie $9\\,500$ FCFA de livraison. Ibrahima commande $5$ sacs du même charbon et paie $2\\,500$ FCFA de livraison. Les deux clients paient la même somme totale. On note $x$ le prix d'un sac en FCFA (valeurs choisies pour l'exercice). 1) Exprimer en fonction de $x$ la somme payée par Aminata, puis celle payée par Ibrahima. 2) Écrire et résoudre l'équation qui traduit « même somme totale ». 3) Vérifier le résultat en calculant la somme payée par chacun. 4) Si le prix du sac passait à $4\\,000$ FCFA, lequel des deux paierait le plus ?",
+        "corrige_etapes": [
+          "1) Aminata paie $3x + 9\\,500$ et Ibrahima paie $5x + 2\\,500$.",
+          "2) $3x + 9\\,500 = 5x + 2\\,500$, donc $9\\,500 - 2\\,500 = 5x - 3x$, soit $7\\,000 = 2x$ et $x = 3\\,500$. Le sac coûte $3\\,500$ FCFA.",
+          "3) Aminata : $3 \\times 3\\,500 + 9\\,500 = 10\\,500 + 9\\,500 = 20\\,000$ FCFA. Ibrahima : $5 \\times 3\\,500 + 2\\,500 = 17\\,500 + 2\\,500 = 20\\,000$ FCFA. Les deux sommes sont égales.",
+          "4) Pour $x = 4\\,000$ : Aminata paie $3 \\times 4\\,000 + 9\\,500 = 21\\,500$ FCFA et Ibrahima $5 \\times 4\\,000 + 2\\,500 = 22\\,500$ FCFA. Ibrahima paierait le plus, car il achète plus de sacs."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -87095,6 +87120,19 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": false,
         "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Une antenne-relais et la route nationale",
+        "enonce": "Un opérateur installe une antenne-relais près de Kaolack. Elle capte les téléphones dans un disque de centre $O$ et de rayon $5$ km. Sur un plan à l'échelle de $1$ cm pour $1$ km, on trace la route nationale $(d_1)$ à $3$ km de $O$, une piste $(d_2)$ à $5$ km de $O$ et une autre route $(d_3)$ à $7$ km de $O$ (valeurs choisies pour l'exercice). 1) Quel est le rayon du cercle sur le plan, en cm ? 2) Donner la position de chaque droite par rapport au cercle et le nombre de points communs. 3) Un village $V$ est situé sur $(d_1)$. Comment construire le plus court chemin entre $O$ et la route $(d_1)$ et quelle est sa longueur en km ? 4) De combien faut-il rapprocher l'antenne de la route $(d_3)$ pour qu'elle soit tangente au cercle ?",
+        "corrige_etapes": [
+          "1) Avec l'échelle $1$ cm pour $1$ km, le rayon est de $5$ cm sur le plan.",
+          "2) $(d_1)$ : $3 < 5$, donc sécante, avec $2$ points communs. $(d_2)$ : $5 = 5$, donc tangente, avec $1$ point commun. $(d_3)$ : $7 > 5$, donc extérieure, sans point commun.",
+          "3) Le plus court chemin de $O$ à la droite $(d_1)$ est le segment perpendiculaire à $(d_1)$ passant par $O$ : on trace la perpendiculaire à $(d_1)$ passant par $O$, qui coupe $(d_1)$ en $H$. La longueur $OH$ est la distance de $O$ à la route, soit $3$ km ($3$ cm sur le plan).",
+          "4) La distance de $O$ à $(d_3)$ est $7$ km. Pour être tangente, elle doit valoir $5$ km. Il faut rapprocher l'antenne de $7 - 5 = 2$ km."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
@@ -87612,6 +87650,18 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": false,
         "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Mesurer une mare qu'on ne peut pas traverser, près de Podor",
+        "enonce": "Près de Podor, un instituteur veut connaître la largeur $AB$ d'une mare qu'on ne peut pas traverser. Il se place en un point $C$ accessible depuis $A$ et $B$ ; il mesure $CA = 130$ m et $CB = 90$ m. Il place le point $M$ au milieu de $[CA]$ et le point $N$ au milieu de $[CB]$, puis mesure $MN = 40$ m (valeurs choisies pour l'exercice). 1) Quelle propriété de la droite des milieux permet de calculer $AB$ ? Calculer $AB$. 2) Que peut-on dire des droites $(MN)$ et $(AB)$ ? 3) Calculer $CM$ et $CN$, puis le périmètre du triangle $CMN$ et celui du triangle $CAB$. Comparer.",
+        "corrige_etapes": [
+          "1) Dans le triangle $CAB$, $M$ est le milieu de $[CA]$ et $N$ le milieu de $[CB]$ : d'après le théorème de la droite des milieux, $MN = \\frac{AB}{2}$. Donc $AB = 2 \\times MN = 2 \\times 40 = 80$ m.",
+          "2) D'après le même théorème, les droites $(MN)$ et $(AB)$ sont parallèles.",
+          "3) $CM = \\frac{130}{2} = 65$ m et $CN = \\frac{90}{2} = 45$ m. Périmètre de $CMN$ : $65 + 45 + 40 = 150$ m. Périmètre de $CAB$ : $130 + 90 + 80 = 300$ m. Le périmètre du petit triangle est la moitié de celui du grand, car chaque côté est divisé par $2$."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [

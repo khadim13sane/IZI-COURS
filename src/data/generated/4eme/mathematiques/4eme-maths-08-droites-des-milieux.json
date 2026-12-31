@@ -292,6 +292,18 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Mesurer une mare qu'on ne peut pas traverser, près de Podor",
+      "enonce": "Près de Podor, un instituteur veut connaître la largeur $AB$ d'une mare qu'on ne peut pas traverser. Il se place en un point $C$ accessible depuis $A$ et $B$ ; il mesure $CA = 130$ m et $CB = 90$ m. Il place le point $M$ au milieu de $[CA]$ et le point $N$ au milieu de $[CB]$, puis mesure $MN = 40$ m (valeurs choisies pour l'exercice). 1) Quelle propriété de la droite des milieux permet de calculer $AB$ ? Calculer $AB$. 2) Que peut-on dire des droites $(MN)$ et $(AB)$ ? 3) Calculer $CM$ et $CN$, puis le périmètre du triangle $CMN$ et celui du triangle $CAB$. Comparer.",
+      "corrige_etapes": [
+        "1) Dans le triangle $CAB$, $M$ est le milieu de $[CA]$ et $N$ le milieu de $[CB]$ : d'après le théorème de la droite des milieux, $MN = \\frac{AB}{2}$. Donc $AB = 2 \\times MN = 2 \\times 40 = 80$ m.",
+        "2) D'après le même théorème, les droites $(MN)$ et $(AB)$ sont parallèles.",
+        "3) $CM = \\frac{130}{2} = 65$ m et $CN = \\frac{90}{2} = 45$ m. Périmètre de $CMN$ : $65 + 45 + 40 = 150$ m. Périmètre de $CAB$ : $130 + 90 + 80 = 300$ m. Le périmètre du petit triangle est la moitié de celui du grand, car chaque côté est divisé par $2$."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [

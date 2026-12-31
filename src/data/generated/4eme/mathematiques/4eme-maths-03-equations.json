@@ -298,6 +298,19 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Deux commandes de charbon de bois au marché de Thiaroye",
+      "enonce": "Aminata commande $3$ sacs de charbon de bois et paie $9\\,500$ FCFA de livraison. Ibrahima commande $5$ sacs du même charbon et paie $2\\,500$ FCFA de livraison. Les deux clients paient la même somme totale. On note $x$ le prix d'un sac en FCFA (valeurs choisies pour l'exercice). 1) Exprimer en fonction de $x$ la somme payée par Aminata, puis celle payée par Ibrahima. 2) Écrire et résoudre l'équation qui traduit « même somme totale ». 3) Vérifier le résultat en calculant la somme payée par chacun. 4) Si le prix du sac passait à $4\\,000$ FCFA, lequel des deux paierait le plus ?",
+      "corrige_etapes": [
+        "1) Aminata paie $3x + 9\\,500$ et Ibrahima paie $5x + 2\\,500$.",
+        "2) $3x + 9\\,500 = 5x + 2\\,500$, donc $9\\,500 - 2\\,500 = 5x - 3x$, soit $7\\,000 = 2x$ et $x = 3\\,500$. Le sac coûte $3\\,500$ FCFA.",
+        "3) Aminata : $3 \\times 3\\,500 + 9\\,500 = 10\\,500 + 9\\,500 = 20\\,000$ FCFA. Ibrahima : $5 \\times 3\\,500 + 2\\,500 = 17\\,500 + 2\\,500 = 20\\,000$ FCFA. Les deux sommes sont égales.",
+        "4) Pour $x = 4\\,000$ : Aminata paie $3 \\times 4\\,000 + 9\\,500 = 21\\,500$ FCFA et Ibrahima $5 \\times 4\\,000 + 2\\,500 = 22\\,500$ FCFA. Ibrahima paierait le plus, car il achète plus de sacs."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
