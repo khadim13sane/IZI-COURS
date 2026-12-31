@@ -102,7 +102,7 @@ export function renderSearchView(store, params = {}) {
                         </div>
                         <h3>${escapeHtml(item.title)}</h3>
                         <p style="font-size:0.92rem;color:var(--indigo-700);flex:1;">${escapeHtml(item.description)}</p>
-                        <a href="#/lecon/${encodeURIComponent(item.id)}" class="btn btn-primary">Ouvrir</a>
+                        <a href="#/lecon/${encodeURIComponent(item.id)}" class="btn btn-link">Ouvrir</a>
                       </article>
                     `;
                   })

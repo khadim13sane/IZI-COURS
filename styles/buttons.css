@@ -1,0 +1,110 @@
+/* Boutons : trois styles communs pour toutes les pages (principal, secondaire, lien).
+   Chargé en dernier. Les !important sont voulus : de nombreuses feuilles (accueil, Pass, tableau de bord,
+   mobile, admin) définissaient leurs propres boutons ; cette feuille les ramène à trois styles.
+   - Principal : corail unique (--coral-600), texte blanc, coins 12 px, hauteur 48 px.
+   - Secondaire : fond de la surface, contour 1 px corail, texte corail, mêmes coins et hauteur.
+   - Lien : sans fond ni contour, texte corail souligné.
+   Vert réservé à .btn-whatsapp ; aucun dégradé ; aucune majuscule forcée.
+   Hors périmètre : boutons-icônes, onglets, filtres, pastilles, page de retour de paiement (.pay-return-btn). */
+
+/* ---------- Principal ---------- */
+.btn-primary, .btn--primary, .btn-indigo, .btn--dark,
+.ld-btn--primary, .ld-btn--cta-hero, .ld-final-cta, .ld-hx-cta, .ld-pass-subscribe-btn,
+.public-footer-cta, .fq-mail-btn, .pass-cta, .pass-banner-btn--primary, .dash-btn--primary, .cl-cta--dark {
+  background: var(--coral-600) !important;
+  background-image: none !important;
+  color: #FFFFFF !important;
+  border: 1px solid var(--coral-600) !important;
+  border-radius: 12px !important;
+  min-height: 48px !important;
+  height: auto !important;
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-transform: none !important;
+  box-shadow: none !important;
+}
+.btn-primary:hover, .btn--primary:hover, .btn-indigo:hover, .btn--dark:hover,
+.ld-btn--primary:hover, .ld-btn--cta-hero:hover, .ld-final-cta:hover, .ld-hx-cta:hover, .ld-pass-subscribe-btn:hover,
+.public-footer-cta:hover, .fq-mail-btn:hover, .pass-cta:hover, .pass-banner-btn--primary:hover, .dash-btn--primary:hover, .cl-cta--dark:hover {
+  background: var(--coral-700) !important;
+  background-image: none !important;
+  border-color: var(--coral-700) !important;
+  color: #FFFFFF !important;
+}
+
+/* ---------- Secondaire ---------- */
+.btn-outline, .btn--outline, .btn-soft, .btn-coral,
+.ld-btn--secondary, .ld-btn-try-chapter, .pass-cta--outline, .pass-banner-btn--outline,
+.dash-btn--outline, .dash-btn--ghost, .cl-cta {
+  background: var(--bg-surface) !important;
+  background-image: none !important;
+  color: var(--coral-700) !important;
+  border: 1px solid var(--coral-600) !important;
+  border-radius: 12px !important;
+  min-height: 48px !important;
+  height: auto !important;
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-transform: none !important;
+  box-shadow: none !important;
+}
+.btn-outline:hover, .btn--outline:hover, .btn-soft:hover, .btn-coral:hover,
+.ld-btn--secondary:hover, .ld-btn-try-chapter:hover, .pass-cta--outline:hover, .pass-banner-btn--outline:hover,
+.dash-btn--outline:hover, .dash-btn--ghost:hover, .cl-cta:hover {
+  background: var(--coral-50) !important;
+  background-image: none !important;
+  border-color: var(--coral-700) !important;
+  color: var(--coral-800) !important;
+}
+
+/* ---------- Lien ---------- */
+.btn-link, .btn-ghost, .btn--ghost, .ld-btn--ghost {
+  background: transparent !important;
+  background-image: none !important;
+  color: var(--coral-700);
+  border: 0 !important;
+  border-radius: 12px !important;
+  min-height: 48px !important;
+  height: auto !important;
+  padding: 0 0.25rem !important;
+  font-weight: 700;
+  text-transform: none !important;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  box-shadow: none !important;
+}
+.btn-link:hover, .btn-ghost:hover, .btn--ghost:hover, .ld-btn--ghost:hover {
+  background: transparent !important;
+  color: var(--coral-800);
+  text-decoration: underline;
+  transform: none;
+}
+
+/* Boutons rattachés à ces trois familles : même hauteur partout, dont la variante compacte. */
+.btn, .btn-sm {
+  min-height: 48px;
+  border-radius: 12px;
+  text-transform: none;
+}
+.btn-whatsapp {
+  background: #15803D !important;
+  background-image: none !important;
+  color: #FFFFFF !important;
+  border: 1px solid #15803D !important;
+}
+.btn:focus-visible, .btn-link:focus-visible {
+  outline: 2px solid var(--coral-600);
+  outline-offset: 2px;
+}
+
+/* Le lien de l'en-tête de l'accueil garde la couleur de l'en-tête (clair sur fond sombre). */
+.ld-header .ld-btn--ghost { color: #FFFFFF; }
+.ld-header.is-scrolled-light .ld-btn--ghost { color: var(--coral-700); }
+/* Lien d'une carte : aligné à gauche. */
+.card > .btn-link { align-self: flex-start; }
