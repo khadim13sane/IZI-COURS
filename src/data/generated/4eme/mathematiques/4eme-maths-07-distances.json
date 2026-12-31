@@ -312,6 +312,19 @@
         "4) La distance de $O$ à $(d_3)$ est $7$ km. Pour être tangente, elle doit valoir $5$ km. Il faut rapprocher l'antenne de $7 - 5 = 2$ km."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Application",
+      "titre": "La portée d’une antenne relais",
+      "enonce": "Une antenne relais est placée au point $O$ et son signal porte à 4 km. Trois routes passent près de $O$ : la route $(d_1)$ à 3 km de $O$, la piste $(d_2)$ à 4 km de $O$ et la piste $(d_3)$ à 6 km de $O$ (distances choisies pour l’exercice). 1) Pour chaque route, donnez la position relative de la droite et du cercle de centre $O$ et de rayon 4 km, ainsi que le nombre de points communs. 2) Sur quelle route peut-on capter le signal tout le long d’un tronçon ? 3) Un village $M$ est situé sur $(d_1)$ ; quelle est la plus courte distance entre $O$ et un point de $(d_1)$ ?",
+      "corrige_etapes": [
+        "1) $(d_1)$ : distance $3 < 4$, la droite est sécante au cercle (2 points communs). $(d_2)$ : distance $4 = 4$, la droite est tangente au cercle (1 point commun). $(d_3)$ : distance $6 > 4$, la droite est extérieure au cercle (aucun point commun).",
+        "2) Sur $(d_1)$, sécante : une partie de la route se trouve à l’intérieur du cercle, donc dans la zone couverte. Sur $(d_2)$, un seul point est couvert ; sur $(d_3)$, aucun.",
+        "3) La plus courte distance est celle du pied $H$ de la perpendiculaire à $(d_1)$ passant par $O$ : $OH = 3$ km."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

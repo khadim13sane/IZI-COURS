@@ -283,6 +283,19 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "La pirogue de Saint-Louis et le courant",
+      "enonce": "À Saint-Louis, une pirogue part du point $A$. Le courant du fleuve la déplace jusqu’en $B$ (vecteur $\\overrightarrow{AB}$, de longueur 2 km), puis les piroguiers rament jusqu’en $C$ (vecteur $\\overrightarrow{BC}$). 1) Quel vecteur représente le déplacement total de $A$ à $C$ ? Quelle relation utilise-t-on ? 2) Les piroguiers reviennent ensuite de $C$ à $A$ (vecteur $\\overrightarrow{CA}$). Que vaut $\\overrightarrow{AB} + \\overrightarrow{BC} + \\overrightarrow{CA}$ ? 3) Une seconde pirogue est au point $M$. Elle est déplacée par le même courant, c’est-à-dire par la translation de vecteur $\\overrightarrow{AB}$, et arrive en $M'$. Quelle est la nature du quadrilatère $ABM'M$ (si $M$ n’est pas sur $(AB)$) ? Quelle est la longueur $MM'$ ?",
+      "corrige_etapes": [
+        "1) Le déplacement total est $\\overrightarrow{AC}$, d’après la relation de Chasles : $\\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{AC}$.",
+        "2) $\\overrightarrow{AB} + \\overrightarrow{BC} + \\overrightarrow{CA} = \\overrightarrow{AC} + \\overrightarrow{CA} = \\overrightarrow{0}$ : on revient au point de départ, le déplacement total est nul.",
+        "3) La translation donne $\\overrightarrow{MM'} = \\overrightarrow{AB}$ : les segments $[AB]$ et $[MM']$ sont parallèles, de même longueur et de même sens, donc $ABM'M$ est un parallélogramme. Et $MM' = AB = 2$ km."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

@@ -251,6 +251,20 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Le prix du riz au kilogramme",
+      "enonce": "Dans une boutique de Kaolack, le kilogramme de riz ordinaire est vendu 450 FCFA (prix choisi pour l’exercice). Soit $f$ l’application qui, à une masse $x$ de riz en kg, associe le prix payé en FCFA. 1) Justifiez que $f$ est linéaire et donnez $f(x)$. 2) Calculez le prix de 8 kg de riz. 3) Quelle quantité de riz peut-on acheter avec 9 000 FCFA ? 4) Donnez deux points de la droite représentant $f$.",
+      "corrige_etapes": [
+        "1) Le prix est proportionnel à la masse : $f$ est linéaire, de coefficient 450, donc $f(x) = 450x$.",
+        "2) $f(8) = 450 \\times 8 = 3\\,600$ FCFA.",
+        "3) On cherche l’antécédent de 9 000 : $450x = 9\\,000$, donc $x = \\dfrac{9\\,000}{450} = 20$ kg.",
+        "4) La droite passe par l’origine $O(0\\ ;\\ 0)$ et par $A(10\\ ;\\ 4\\,500)$, car $f(10) = 4\\,500$."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

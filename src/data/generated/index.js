@@ -84171,6 +84171,19 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": false,
         "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Le partage d’un champ près de Kaffrine",
+        "enonce": "Un champ de 24 hectares près de Kaffrine est partagé entre trois enfants. L’aîné reçoit $\\frac{1}{3}$ du champ, la cadette $\\frac{1}{4}$, et le benjamin le reste. 1) Quelle fraction du champ reçoivent l’aîné et la cadette ensemble ? 2) Quelle fraction reçoit le benjamin ? 3) Calculez la surface de chaque part en hectares.",
+        "corrige_etapes": [
+          "1) $\\dfrac{1}{3} + \\dfrac{1}{4} = \\dfrac{4}{12} + \\dfrac{3}{12} = \\dfrac{7}{12}$.",
+          "2) Le benjamin reçoit $1 - \\dfrac{7}{12} = \\dfrac{12}{12} - \\dfrac{7}{12} = \\dfrac{5}{12}$ du champ.",
+          "3) Aîné : $24 \\times \\dfrac{1}{3} = 8$ ha. Cadette : $24 \\times \\dfrac{1}{4} = 6$ ha. Benjamin : $24 \\times \\dfrac{5}{12} = 10$ ha. Vérification : $8 + 6 + 10 = 24$ ha."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -84692,6 +84705,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "3) Pour $x = 20$ : $(20+3)^2 = 23^2 = 529$ m². Avec la forme développée : $400 + 120 + 9 = 529$ m². L'aire du carré de côté $20$ m est $400$ m² : l'augmentation est $529 - 400 = 129$ m², ce qui correspond à $6x + 9 = 120 + 9 = 129$ m²."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Application",
+        "titre": "Le prix d’un terrain à Dakar",
+        "enonce": "Un terrain rectangulaire à Dakar a pour longueur $(x + 5)$ mètres et pour largeur $(x - 2)$ mètres, où $x$ est un nombre supérieur à 2. 1) Développez et réduisez l’expression de son aire $A$. 2) Calculez l’aire pour $x = 15$ de deux façons : avec l’expression développée et avec les dimensions. 3) Le mètre carré est vendu 25 000 FCFA (prix choisi pour l’exercice) : quel est le prix du terrain pour $x = 15$ ? 4) Donnez l’expression du périmètre et calculez-le pour $x = 15$.",
+        "corrige_etapes": [
+          "1) $A = (x + 5)(x - 2) = x^2 - 2x + 5x - 10 = x^2 + 3x - 10$.",
+          "2) Avec l’expression développée : $15^2 + 3 \\times 15 - 10 = 225 + 45 - 10 = 260$ m$^2$. Avec les dimensions : $(15 + 5)(15 - 2) = 20 \\times 13 = 260$ m$^2$. Les deux résultats concordent.",
+          "3) Prix : $260 \\times 25\\,000 = 6\\,500\\,000$ FCFA.",
+          "4) $P = 2[(x + 5) + (x - 2)] = 2(2x + 3) = 4x + 6$. Pour $x = 15$ : $P = 4 \\times 15 + 6 = 66$ m, ce qui correspond à $2 \\times (20 + 13) = 66$ m."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -85224,6 +85251,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "4) Pour $x = 4\\,000$ : Aminata paie $3 \\times 4\\,000 + 9\\,500 = 21\\,500$ FCFA et Ibrahima $5 \\times 4\\,000 + 2\\,500 = 22\\,500$ FCFA. Ibrahima paierait le plus, car il achète plus de sacs."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Application",
+        "titre": "Deux tarifs de taxi à comparer",
+        "enonce": "À Dakar, le taxi A fait payer 500 FCFA de prise en charge plus 150 FCFA par kilomètre, et le taxi B fait payer 200 FCFA de prise en charge plus 200 FCFA par kilomètre (tarifs choisis pour l’exercice). Soit $x$ le nombre de kilomètres parcourus. 1) Exprimez le prix à payer avec chaque taxi. 2) Pour quelle distance les deux taxis coûtent-ils le même prix ? Quel est ce prix ? 3) Quel taxi faut-il choisir pour un trajet de 10 km ? pour un trajet de 3 km ?",
+        "corrige_etapes": [
+          "1) Taxi A : $500 + 150x$. Taxi B : $200 + 200x$.",
+          "2) On résout $500 + 150x = 200 + 200x$, soit $300 = 50x$, donc $x = 6$ km. Le prix est $500 + 150 \\times 6 = 1\\,400$ FCFA ; avec B : $200 + 200 \\times 6 = 1\\,400$ FCFA.",
+          "3) Pour 10 km : A coûte $500 + 1\\,500 = 2\\,000$ FCFA et B coûte $200 + 2\\,000 = 2\\,200$ FCFA : le taxi A est moins cher. Pour 3 km : A coûte $950$ FCFA et B coûte $800$ FCFA : le taxi B est moins cher."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -85720,6 +85760,19 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": false,
         "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Le budget de Moussa à Sandaga",
+        "enonce": "Moussa a 5 000 FCFA au marché Sandaga. Il achète d’abord un cahier à 1 200 FCFA, puis veut acheter des beignets à 150 FCFA l’un avec l’argent qui reste (prix choisis pour l’exercice). Soit $x$ le nombre de beignets. 1) Écrivez l’inéquation traduisant que Moussa ne dépasse pas son budget. 2) Résolvez-la. 3) Combien de beignets peut-il acheter au maximum ? Quelle somme lui reste-t-il alors ?",
+        "corrige_etapes": [
+          "1) La dépense totale est $1\\,200 + 150x$, qui doit rester inférieure ou égale à 5 000 : $1\\,200 + 150x \\leq 5\\,000$.",
+          "2) $150x \\leq 3\\,800$, donc $x \\leq \\dfrac{3\\,800}{150} \\approx 25{,}3$.",
+          "3) Comme $x$ est un nombre entier, il peut acheter au maximum 25 beignets. Dépense : $1\\,200 + 25 \\times 150 = 4\\,950$ FCFA, il lui reste 50 FCFA. Avec 26 beignets, la dépense serait de 5 100 FCFA, ce qui dépasse son budget."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -86189,6 +86242,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "2) $r(25\\,000) = 0{,}8 \\times 25\\,000 = 20\\,000$ FCFA. Pour le prix initial : $0{,}8x = 14\\,400$, donc $x = \\frac{14\\,400}{0{,}8} = 18\\,000$ FCFA.",
           "3) Après la remise : $20\\,000$ FCFA ; après l'augmentation : $1{,}15 \\times 20\\,000 = 23\\,000$ FCFA. L'application équivalente est $x ↦ 1{,}15 \\times 0{,}8 \\, x = 0{,}92x$, et $0{,}92 \\times 25\\,000 = 23\\,000$ FCFA.",
           "Comme $0{,}92 = 1 - 0{,}08$, la variation totale est une baisse de $8\\ \\%$, et non une hausse de $15 - 20 = -5\\ \\%$ : les pourcentages ne s'additionnent pas."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Le prix du riz au kilogramme",
+        "enonce": "Dans une boutique de Kaolack, le kilogramme de riz ordinaire est vendu 450 FCFA (prix choisi pour l’exercice). Soit $f$ l’application qui, à une masse $x$ de riz en kg, associe le prix payé en FCFA. 1) Justifiez que $f$ est linéaire et donnez $f(x)$. 2) Calculez le prix de 8 kg de riz. 3) Quelle quantité de riz peut-on acheter avec 9 000 FCFA ? 4) Donnez deux points de la droite représentant $f$.",
+        "corrige_etapes": [
+          "1) Le prix est proportionnel à la masse : $f$ est linéaire, de coefficient 450, donc $f(x) = 450x$.",
+          "2) $f(8) = 450 \\times 8 = 3\\,600$ FCFA.",
+          "3) On cherche l’antécédent de 9 000 : $450x = 9\\,000$, donc $x = \\dfrac{9\\,000}{450} = 20$ kg.",
+          "4) La droite passe par l’origine $O(0\\ ;\\ 0)$ et par $A(10\\ ;\\ 4\\,500)$, car $f(10) = 4\\,500$."
         ],
         "necessite_schema": false,
         "description_schema": ""
@@ -86699,6 +86766,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "2) $\\bar{x} = \\frac{4 \\times 6 + 7 \\times 8 + 6 \\times 10 + 5 \\times 12 + 3 \\times 14}{25} = \\frac{24 + 56 + 60 + 60 + 42}{25} = \\frac{242}{25} = 9{,}68$.",
           "3) Les élèves qui ont au moins $10$ sont $6 + 5 + 3 = 14$. Leur fréquence est $\\frac{14}{25} = 0{,}56$, soit $56\\ \\%$ de la classe.",
           "4) Quand on ajoute $1$ à chaque note, la moyenne augmente de $1$ : la nouvelle moyenne est $9{,}68 + 1 = 10{,}68$. On peut le vérifier : la somme des notes augmente de $25$, et $\\frac{242 + 25}{25} = \\frac{267}{25} = 10{,}68$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Les ventes de mangues d’une marchande de Thiès",
+        "enonce": "Une marchande de Thiès note le nombre de cageots de mangues vendus chaque jour pendant 10 jours : 8 ; 10 ; 10 ; 12 ; 12 ; 12 ; 14 ; 14 ; 16 ; 18 (valeurs choisies pour l’exercice). 1) Dressez le tableau des effectifs. 2) Calculez la moyenne. 3) Déterminez la médiane, le mode et l’étendue. 4) Un cageot rapporte 3 000 FCFA : quelle recette moyenne par jour cela représente-t-il ?",
+        "corrige_etapes": [
+          "1) Valeurs : 8 (1 jour), 10 (2 jours), 12 (3 jours), 14 (2 jours), 16 (1 jour), 18 (1 jour). Effectif total : 10.",
+          "2) Somme : $8 + 2 \\times 10 + 3 \\times 12 + 2 \\times 14 + 16 + 18 = 8 + 20 + 36 + 28 + 16 + 18 = 126$. Moyenne : $\\dfrac{126}{10} = 12{,}6$ cageots par jour.",
+          "3) Les valeurs étant rangées, la médiane est la moyenne de la 5e et de la 6e valeur : $\\dfrac{12 + 12}{2} = 12$. Le mode est 12 (le plus fréquent). L’étendue est $18 - 8 = 10$.",
+          "4) $12{,}6 \\times 3\\,000 = 37\\,800$ FCFA par jour en moyenne."
         ],
         "necessite_schema": false,
         "description_schema": ""
@@ -87235,6 +87316,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "4) La distance de $O$ à $(d_3)$ est $7$ km. Pour être tangente, elle doit valoir $5$ km. Il faut rapprocher l'antenne de $7 - 5 = 2$ km."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Application",
+        "titre": "La portée d’une antenne relais",
+        "enonce": "Une antenne relais est placée au point $O$ et son signal porte à 4 km. Trois routes passent près de $O$ : la route $(d_1)$ à 3 km de $O$, la piste $(d_2)$ à 4 km de $O$ et la piste $(d_3)$ à 6 km de $O$ (distances choisies pour l’exercice). 1) Pour chaque route, donnez la position relative de la droite et du cercle de centre $O$ et de rayon 4 km, ainsi que le nombre de points communs. 2) Sur quelle route peut-on capter le signal tout le long d’un tronçon ? 3) Un village $M$ est situé sur $(d_1)$ ; quelle est la plus courte distance entre $O$ et un point de $(d_1)$ ?",
+        "corrige_etapes": [
+          "1) $(d_1)$ : distance $3 < 4$, la droite est sécante au cercle (2 points communs). $(d_2)$ : distance $4 = 4$, la droite est tangente au cercle (1 point commun). $(d_3)$ : distance $6 > 4$, la droite est extérieure au cercle (aucun point commun).",
+          "2) Sur $(d_1)$, sécante : une partie de la route se trouve à l’intérieur du cercle, donc dans la zone couverte. Sur $(d_2)$, un seul point est couvert ; sur $(d_3)$, aucun.",
+          "3) La plus courte distance est celle du pied $H$ de la perpendiculaire à $(d_1)$ passant par $O$ : $OH = 3$ km."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -87764,6 +87858,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "3) $CM = \\frac{130}{2} = 65$ m et $CN = \\frac{90}{2} = 45$ m. Périmètre de $CMN$ : $65 + 45 + 40 = 150$ m. Périmètre de $CAB$ : $130 + 90 + 80 = 300$ m. Le périmètre du petit triangle est la moitié de celui du grand, car chaque côté est divisé par $2$."
         ],
         "necessite_schema": false
+      },
+      {
+        "numero": 8,
+        "type": "Application",
+        "titre": "Mesurer la largeur d’une mare près de Ziguinchor",
+        "enonce": "Une mare s’étend entre deux points $B$ et $C$ près de Ziguinchor : on ne peut pas la traverser. Un technicien place un point $A$ sur la terre ferme, puis marque le milieu $I$ de $[AB]$ et le milieu $J$ de $[AC]$. Il mesure $IJ = 45$ m, $AB = 120$ m et $AC = 100$ m (valeurs choisies pour l’exercice). 1) Quelle propriété relie $(IJ)$ et $(BC)$ ? 2) Calculez la largeur $BC$ de la mare. 3) Calculez le périmètre du triangle $AIJ$.",
+        "corrige_etapes": [
+          "1) Dans le triangle $ABC$, $I$ et $J$ sont les milieux de deux côtés : d’après le théorème de la droite des milieux, $(IJ)$ est parallèle à $(BC)$ et $IJ = \\dfrac{1}{2}BC$.",
+          "2) $BC = 2 \\times IJ = 2 \\times 45 = 90$ m.",
+          "3) $AI = \\dfrac{120}{2} = 60$ m et $AJ = \\dfrac{100}{2} = 50$ m. Périmètre : $60 + 50 + 45 = 155$ m."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -88270,6 +88377,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "2) $G$ est aux deux tiers de la médiane : $AG = \\frac{2}{3} \\times 12 = 8$ cm et $GA' = 12 - 8 = 4$ cm.",
           "3) $G$ est sur la médiane $(AA')$. $I$ est sur la bissectrice de $\\widehat{A}$, qui est la droite $(AA')$. $O$ est sur la médiatrice de $[BC]$, qui est aussi la droite $(AA')$. Les trois points $G$, $I$ et $O$ sont donc alignés sur $(AA')$.",
           "4) $\\widehat{ABC} = \\frac{180° - 50°}{2} = 65°$. La bissectrice de $\\widehat{B}$ forme avec $(BC)$ un angle de $\\frac{65°}{2} = 32{,}5°$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Un forage à égale distance de trois villages",
+        "enonce": "Trois villages $A$, $B$ et $C$ du Sénégal ne sont pas alignés. Une ONG veut construire un forage à égale distance des trois villages. 1) Quelle droite remarquable du triangle $ABC$ faut-il tracer pour trouver tous les points à égale distance de $A$ et de $B$ ? 2) Où se trouve le point $O$ qui convient pour les trois villages ? Comment l’appelle-t-on ? 3) Si $OA = 5$ km, que valent $OB$ et $OC$ ? 4) Combien de kilomètres de tuyaux faut-il pour relier le forage aux trois villages ?",
+        "corrige_etapes": [
+          "1) Les points équidistants de $A$ et $B$ sont sur la médiatrice de $[AB]$.",
+          "2) Les trois médiatrices du triangle $ABC$ sont concourantes : leur point d’intersection $O$ est équidistant de $A$, $B$ et $C$. C’est le centre du cercle circonscrit au triangle.",
+          "3) $OB = OC = OA = 5$ km : le rayon du cercle circonscrit est 5 km.",
+          "4) $3 \\times 5 = 15$ km de tuyaux."
         ],
         "necessite_schema": false,
         "description_schema": ""
@@ -88796,6 +88917,19 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": false,
         "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Le théorème de Pythagore au quotidien",
+        "enonce": "1) Un marcheur quitte Kaolack, avance de 3 km vers l’est puis de 4 km vers le nord (en supposant les directions perpendiculaires). À quelle distance à vol d’oiseau se trouve-t-il du point de départ ? 2) Un maçon trace l’angle droit d’une maison avec une corde : il mesure 6 m sur un côté, 8 m sur l’autre et 10 m entre les deux extrémités. L’angle est-il droit ? 3) Une échelle de 2,5 m est appuyée contre un mur, son pied étant à 1,5 m du mur. À quelle hauteur touche-t-elle le mur ?",
+        "corrige_etapes": [
+          "1) Le triangle est rectangle : $d^2 = 3^2 + 4^2 = 9 + 16 = 25$, donc $d = 5$ km.",
+          "2) Le plus grand côté est 10 : $10^2 = 100$ et $6^2 + 8^2 = 36 + 64 = 100$. D’après la réciproque du théorème de Pythagore, le triangle est rectangle : l’angle est droit.",
+          "3) $h^2 = 2{,}5^2 - 1{,}5^2 = 6{,}25 - 2{,}25 = 4$, donc $h = 2$ m."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -89297,6 +89431,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "2) Comme $\\overrightarrow{AD} = \\overrightarrow{BC}$, on écrit $\\overrightarrow{AB} + \\overrightarrow{AD} = \\overrightarrow{AB} + \\overrightarrow{BC}$, et d'après Chasles, $\\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{AC}$.",
           "3) $[AC]$ et $[BD]$ sont les diagonales du parallélogramme $ADCB$ : elles se coupent en leur milieu. Le milieu $I$ de $[AC]$ est donc aussi le milieu de $[BD]$.",
           "4) $AD = BC = 24$ cm. De plus $\\overrightarrow{DC} = \\overrightarrow{AB}$ (côtés opposés), donc $DC = 7$ cm. Dans $ABC$, $25^2 = 625$ et $7^2 + 24^2 = 49 + 576 = 625$ : $ABC$ est rectangle en $B$."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "La pirogue de Saint-Louis et le courant",
+        "enonce": "À Saint-Louis, une pirogue part du point $A$. Le courant du fleuve la déplace jusqu’en $B$ (vecteur $\\overrightarrow{AB}$, de longueur 2 km), puis les piroguiers rament jusqu’en $C$ (vecteur $\\overrightarrow{BC}$). 1) Quel vecteur représente le déplacement total de $A$ à $C$ ? Quelle relation utilise-t-on ? 2) Les piroguiers reviennent ensuite de $C$ à $A$ (vecteur $\\overrightarrow{CA}$). Que vaut $\\overrightarrow{AB} + \\overrightarrow{BC} + \\overrightarrow{CA}$ ? 3) Une seconde pirogue est au point $M$. Elle est déplacée par le même courant, c’est-à-dire par la translation de vecteur $\\overrightarrow{AB}$, et arrive en $M'$. Quelle est la nature du quadrilatère $ABM'M$ (si $M$ n’est pas sur $(AB)$) ? Quelle est la longueur $MM'$ ?",
+        "corrige_etapes": [
+          "1) Le déplacement total est $\\overrightarrow{AC}$, d’après la relation de Chasles : $\\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{AC}$.",
+          "2) $\\overrightarrow{AB} + \\overrightarrow{BC} + \\overrightarrow{CA} = \\overrightarrow{AC} + \\overrightarrow{CA} = \\overrightarrow{0}$ : on revient au point de départ, le déplacement total est nul.",
+          "3) La translation donne $\\overrightarrow{MM'} = \\overrightarrow{AB}$ : les segments $[AB]$ et $[MM']$ sont parallèles, de même longueur et de même sens, donc $ABM'M$ est un parallélogramme. Et $MM' = AB = 2$ km."
         ],
         "necessite_schema": false,
         "description_schema": ""
@@ -89814,6 +89961,19 @@ export const GENERATED_CHAPTERS_RAW = [
         ],
         "necessite_schema": false,
         "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "La place hexagonale de Ziguinchor",
+        "enonce": "Une place de Ziguinchor a la forme d’un hexagone régulier $ABCDEF$ de centre $O$, où se trouve une fontaine. Six bancs sont placés aux sommets, chacun à 8 m de la fontaine (valeurs choisies pour l’exercice). 1) Calculez l’angle au centre $\\widehat{AOB}$ et l’angle au sommet de l’hexagone. 2) Quelle rotation de centre $O$ envoie le banc $A$ sur le banc $B$ ? sur le banc $C$ ? 3) Quelle est la nature du triangle $AOB$ ? En déduire la longueur $AB$ et le périmètre de la place.",
+        "corrige_etapes": [
+          "1) Angle au centre : $\\dfrac{360^\\circ}{6} = 60^\\circ$. Angle au sommet : $180^\\circ - 60^\\circ = 120^\\circ$.",
+          "2) La rotation de centre $O$ et d’angle $60^\\circ$ (dans le sens direct) envoie $A$ sur $B$ ; la rotation d’angle $120^\\circ$ envoie $A$ sur $C$.",
+          "3) $OA = OB = 8$ m et $\\widehat{AOB} = 60^\\circ$ : le triangle $AOB$ est isocèle avec un angle de $60^\\circ$, donc équilatéral et $AB = 8$ m. Périmètre de la place : $6 \\times 8 = 48$ m."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
       }
     ],
     "quiz": [
@@ -90301,6 +90461,20 @@ export const GENERATED_CHAPTERS_RAW = [
           "2) Le triangle $AHB$ est rectangle en $H$ : $AB^2 = AH^2 + HB^2 = 64 + 36 = 100$, donc $AB = 10$ cm. On a bien $A'B' = 8 \\le 10 = AB$.",
           "3) La projection orthogonale conserve le milieu : $I'$ est le milieu de $[A'B']$, donc $A'I' = \\frac{8}{2} = 4$ cm.",
           "4) Dans le triangle $ABH$, $I$ et $J$ sont les milieux de $[AB]$ et de $[AH]$ : d'après le théorème de la droite des milieux, $IJ = \\frac{HB}{2} = 3$ cm. Comme $JI' = AA' = 3$ cm, on obtient $II' = IJ + JI' = 3 + 3 = 6$ cm."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Raccorder deux villages à la route nationale",
+        "enonce": "Deux villages $A$ et $B$ sont situés du même côté d’une route droite $(d)$. On note $A'$ et $B'$ leurs projetés orthogonaux sur $(d)$ : $AA' = 3$ km, $BB' = 9$ km et $A'B' = 8$ km (valeurs choisies pour l’exercice). Un marché est construit au milieu $I$ de $[AB]$ et $I'$ est son projeté orthogonal sur $(d)$. 1) Que représentent $A'$ et $B'$ sur la route ? 2) Calculez $A'I'$. 3) Calculez la distance $AB$ entre les deux villages (on pourra tracer par $A$ la parallèle à $(d)$ qui coupe $(BB')$ en $H$). 4) Comparez $AB$ et $A'B'$ : est-ce normal ?",
+        "corrige_etapes": [
+          "1) $A'$ et $B'$ sont les points de la route les plus proches de $A$ et de $B$ (pieds des perpendiculaires à $(d)$).",
+          "2) La projection orthogonale conserve les milieux : $I'$ est le milieu de $[A'B']$, donc $A'I' = \\dfrac{8}{2} = 4$ km.",
+          "3) $AH = A'B' = 8$ km et $BH = BB' - AA' = 9 - 3 = 6$ km. Le triangle $ABH$ est rectangle en $H$ : $AB^2 = 8^2 + 6^2 = 64 + 36 = 100$, donc $AB = 10$ km.",
+          "4) $A'B' = 8$ km est inférieur à $AB = 10$ km : c’est normal, car la longueur d’un projeté orthogonal est toujours inférieure ou égale à celle du segment."
         ],
         "necessite_schema": false,
         "description_schema": ""
@@ -90798,6 +90972,19 @@ export const GENERATED_CHAPTERS_RAW = [
           "2) $V = \\frac{1}{3} \\times \\pi \\times 9^2 \\times 12 = \\frac{1}{3} \\times 972\\pi = 324\\pi$ cm$^3$, soit environ $324 \\times 3{,}14 = 1\\,017{,}36$ cm$^3$.",
           "3) $\\mathcal{A} = \\pi \\times R \\times g = \\pi \\times 9 \\times 15 = 135\\pi$ cm$^2$, soit environ $135 \\times 3{,}14 = 423{,}9$ cm$^2$.",
           "4) Le cylindre a pour volume $\\pi \\times 9^2 \\times 12 = 972\\pi$ cm$^3$. Le rapport vaut $\\frac{324\\pi}{972\\pi} = \\frac{1}{3}$ : le cône occupe le tiers du cylindre."
+        ],
+        "necessite_schema": false,
+        "description_schema": ""
+      },
+      {
+        "numero": 7,
+        "type": "Application",
+        "titre": "Un tas d’arachides à Kaolack",
+        "enonce": "Dans une usine de Kaolack, un tas d’arachides en coque a la forme d’un cône de révolution de rayon $R = 3$ m et de hauteur $h = 2$ m. On prend $\\pi \\approx 3{,}14$. 1) Calculez le volume du tas en m$^3$ puis en litres. 2) On admet qu’un m$^3$ d’arachides en coque a une masse de 350 kg (valeur choisie pour l’exercice). Quelle est la masse du tas ? 3) Un camion transporte 5 000 kg d’arachides : combien de camions faut-il au minimum pour emporter tout le tas ?",
+        "corrige_etapes": [
+          "1) $V = \\dfrac{1}{3} \\pi R^2 h = \\dfrac{1}{3} \\times 3{,}14 \\times 3^2 \\times 2 = 3{,}14 \\times 6 = 18{,}84$ m$^3$. Comme 1 m$^3$ = 1 000 L, le volume est de 18 840 L.",
+          "2) $18{,}84 \\times 350 = 6\\,594$ kg.",
+          "3) $\\dfrac{6\\,594}{5\\,000} \\approx 1{,}32$ : il faut au minimum 2 camions."
         ],
         "necessite_schema": false,
         "description_schema": ""

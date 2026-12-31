@@ -303,6 +303,19 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Le partage d’un champ près de Kaffrine",
+      "enonce": "Un champ de 24 hectares près de Kaffrine est partagé entre trois enfants. L’aîné reçoit $\\frac{1}{3}$ du champ, la cadette $\\frac{1}{4}$, et le benjamin le reste. 1) Quelle fraction du champ reçoivent l’aîné et la cadette ensemble ? 2) Quelle fraction reçoit le benjamin ? 3) Calculez la surface de chaque part en hectares.",
+      "corrige_etapes": [
+        "1) $\\dfrac{1}{3} + \\dfrac{1}{4} = \\dfrac{4}{12} + \\dfrac{3}{12} = \\dfrac{7}{12}$.",
+        "2) Le benjamin reçoit $1 - \\dfrac{7}{12} = \\dfrac{12}{12} - \\dfrac{7}{12} = \\dfrac{5}{12}$ du champ.",
+        "3) Aîné : $24 \\times \\dfrac{1}{3} = 8$ ha. Cadette : $24 \\times \\dfrac{1}{4} = 6$ ha. Benjamin : $24 \\times \\dfrac{5}{12} = 10$ ha. Vérification : $8 + 6 + 10 = 24$ ha."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

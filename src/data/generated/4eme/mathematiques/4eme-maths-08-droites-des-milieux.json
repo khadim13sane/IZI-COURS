@@ -304,6 +304,19 @@
         "3) $CM = \\frac{130}{2} = 65$ m et $CN = \\frac{90}{2} = 45$ m. Périmètre de $CMN$ : $65 + 45 + 40 = 150$ m. Périmètre de $CAB$ : $130 + 90 + 80 = 300$ m. Le périmètre du petit triangle est la moitié de celui du grand, car chaque côté est divisé par $2$."
       ],
       "necessite_schema": false
+    },
+    {
+      "numero": 8,
+      "type": "Application",
+      "titre": "Mesurer la largeur d’une mare près de Ziguinchor",
+      "enonce": "Une mare s’étend entre deux points $B$ et $C$ près de Ziguinchor : on ne peut pas la traverser. Un technicien place un point $A$ sur la terre ferme, puis marque le milieu $I$ de $[AB]$ et le milieu $J$ de $[AC]$. Il mesure $IJ = 45$ m, $AB = 120$ m et $AC = 100$ m (valeurs choisies pour l’exercice). 1) Quelle propriété relie $(IJ)$ et $(BC)$ ? 2) Calculez la largeur $BC$ de la mare. 3) Calculez le périmètre du triangle $AIJ$.",
+      "corrige_etapes": [
+        "1) Dans le triangle $ABC$, $I$ et $J$ sont les milieux de deux côtés : d’après le théorème de la droite des milieux, $(IJ)$ est parallèle à $(BC)$ et $IJ = \\dfrac{1}{2}BC$.",
+        "2) $BC = 2 \\times IJ = 2 \\times 45 = 90$ m.",
+        "3) $AI = \\dfrac{120}{2} = 60$ m et $AJ = \\dfrac{100}{2} = 50$ m. Périmètre : $60 + 50 + 45 = 155$ m."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

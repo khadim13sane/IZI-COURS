@@ -302,6 +302,19 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "Le théorème de Pythagore au quotidien",
+      "enonce": "1) Un marcheur quitte Kaolack, avance de 3 km vers l’est puis de 4 km vers le nord (en supposant les directions perpendiculaires). À quelle distance à vol d’oiseau se trouve-t-il du point de départ ? 2) Un maçon trace l’angle droit d’une maison avec une corde : il mesure 6 m sur un côté, 8 m sur l’autre et 10 m entre les deux extrémités. L’angle est-il droit ? 3) Une échelle de 2,5 m est appuyée contre un mur, son pied étant à 1,5 m du mur. À quelle hauteur touche-t-elle le mur ?",
+      "corrige_etapes": [
+        "1) Le triangle est rectangle : $d^2 = 3^2 + 4^2 = 9 + 16 = 25$, donc $d = 5$ km.",
+        "2) Le plus grand côté est 10 : $10^2 = 100$ et $6^2 + 8^2 = 36 + 64 = 100$. D’après la réciproque du théorème de Pythagore, le triangle est rectangle : l’angle est droit.",
+        "3) $h^2 = 2{,}5^2 - 1{,}5^2 = 6{,}25 - 2{,}25 = 4$, donc $h = 2$ m."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [

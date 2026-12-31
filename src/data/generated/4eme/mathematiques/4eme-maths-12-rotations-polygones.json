@@ -293,6 +293,19 @@
       ],
       "necessite_schema": false,
       "description_schema": ""
+    },
+    {
+      "numero": 7,
+      "type": "Application",
+      "titre": "La place hexagonale de Ziguinchor",
+      "enonce": "Une place de Ziguinchor a la forme d’un hexagone régulier $ABCDEF$ de centre $O$, où se trouve une fontaine. Six bancs sont placés aux sommets, chacun à 8 m de la fontaine (valeurs choisies pour l’exercice). 1) Calculez l’angle au centre $\\widehat{AOB}$ et l’angle au sommet de l’hexagone. 2) Quelle rotation de centre $O$ envoie le banc $A$ sur le banc $B$ ? sur le banc $C$ ? 3) Quelle est la nature du triangle $AOB$ ? En déduire la longueur $AB$ et le périmètre de la place.",
+      "corrige_etapes": [
+        "1) Angle au centre : $\\dfrac{360^\\circ}{6} = 60^\\circ$. Angle au sommet : $180^\\circ - 60^\\circ = 120^\\circ$.",
+        "2) La rotation de centre $O$ et d’angle $60^\\circ$ (dans le sens direct) envoie $A$ sur $B$ ; la rotation d’angle $120^\\circ$ envoie $A$ sur $C$.",
+        "3) $OA = OB = 8$ m et $\\widehat{AOB} = 60^\\circ$ : le triangle $AOB$ est isocèle avec un angle de $60^\\circ$, donc équilatéral et $AB = 8$ m. Périmètre de la place : $6 \\times 8 = 48$ m."
+      ],
+      "necessite_schema": false,
+      "description_schema": ""
     }
   ],
   "quiz": [
